@@ -1,6 +1,6 @@
 # Werewolf and Vampire Biology
 
-**Status:** RESEARCH-INFORMED PROPOSED CANON  
+**Status:** RESEARCH-INFORMED SELECTED WORKING CANON  
 **Design rule:** Both are living, independently reproducing mammalian lineages. Neither is undead, cursed, or transformed by a bite.
 
 ## 1. Shared biological rules
