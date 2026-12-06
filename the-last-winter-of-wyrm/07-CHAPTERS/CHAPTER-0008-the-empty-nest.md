@@ -1,78 +1,98 @@
-# Chapter 08 — The Empty Nest
+# Chapter 8 — The Empty Nest
 
 - **Timeline:** CR 614; age about 2
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Collapsed nursery chamber
-- **Status:** Expanded manuscript draft
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The passage opened again after the second great shift.
+The scent returned with the warm air.
 
-She followed the old scent because it had never entirely left her. The route was difficult now. A slab blocked the first turn; water had cut a channel through the grit; the ceiling hung lower where fresh cracks crossed the stone.
+She had not followed it for many sleeps. The passage to the nursery was colder now, and the pool held enough food to keep her near it. But the current changed after a deep tremor, and beneath the smell of wet stone came the familiar trace of hide, oil, and blood.
 
-She had not visited the chamber for many sleeps. The route had grown colder, and the pool had food enough to keep her near it. But the scent returned whenever the air changed. It lay beneath the smell of water and dust, faint but familiar.
+She lifted her head.
 
-She followed it.
+The scent moved through the western crack, faint but distinct. She left the pool and followed it.
 
-The first passage had narrowed. She turned sideways and pushed her shoulders through, folding the wings tight against her body. A sharp edge scraped the old membrane seam. She stopped, backed away, and tried again with one forelimb held higher.
+The passage had narrowed since her last visit. Water had cut a groove through the floor, and a slab blocked the first turn. She pushed her shoulders through the gap, folding the wings tight. The old scar along her forelimb pulled against the stone.
 
-The stone released her.
+At the next bend, she stopped.
 
-Beyond the bend, the floor sloped toward the chamber where the egg had broken. She recognised the path by the mineral smell and the low vibration beneath the floor. The air was colder than she remembered.
+The nursery smell was stronger.
 
-The nursery chamber had changed.
+She moved over the rubble, placing each foot carefully. The floor trembled beneath her claws. Dust fell from the ceiling in a fine stream. She waited until it stopped, then climbed the slope toward the chamber.
 
-The nest was buried beneath rubble. Only a pale arc of shell remained visible near the wall. She nosed it, then pushed at the loose fragments. The scent of the adult lay beneath the stone, weak but unmistakable. No warmth came from it.
+The nest was almost gone.
 
-She dug.
+Broken shell lay beneath a drift of grit. The pale fibres had darkened with damp. A slab covered the place where the adult body had fallen. Only part of one forelimb remained visible, its scales dulled by dust.
 
-Her claws moved small pieces. Larger pieces did not shift. Dust filled her nostrils. She tried from the side, then from above, but the slab that covered the old shape held fast. Her jaw found a strip of scale through a gap. She pulled. The scale came away.
+She approached.
 
-The scent rose and then thinned.
+The smell was weak but unmistakable.
 
-She held the scale between her teeth. Its surface was dry and rough. She turned it once, searching for the familiar warmth that had once reached her through the shell. There was none. Only the faint smell beneath the dust.
+She pressed her muzzle against the stone. The air beneath it was cold. No movement came through the slab. No breath stirred the dust. She nudged the exposed limb, then scraped at the edge with one foreclaw.
 
-She pushed at the slab again.
+Small fragments moved.
 
-The stone did not move.
+The slab did not.
 
-She changed position and dug at the edge. Small fragments fell away. A larger piece rolled against her forelimb, pinning it briefly. She pulled free, shook the grit from her claws, and returned to the gap.
+She dug at the side. A piece of stone broke away and rolled beneath her chest. She pushed it aside and tried again, claws finding no purchase beneath the larger weight. Her shoulder tightened. She changed position and drove both forelimbs against the rubble.
 
-The adult scent was strongest beneath the centre of the slab. She pressed her snout against the opening and breathed. The air that came out was cold.
+The stone shifted by less than the width of a claw.
+
+Dust rose. The adult scent came stronger for a moment, then thinned.
 
 She made a low sound.
 
-Nothing answered.
+The chamber returned only the faint scrape of water.
 
-She did not understand the absence as a story. There was no word in her for the adult who had warmed the egg or the body that no longer moved. There was only the familiar smell, trapped and fading, and the stone that would not yield.
+She searched along the slab until she found a gap near the wall. Something pale lay beneath the edge. She pushed her snout into the opening and caught it between her teeth.
 
-A small creature moved behind the rubble.
+A scale came free.
 
-She turned sharply. Two pale eyes appeared between the stones, then vanished. The smell was that of a burrower, but weaker than the scavenger that had driven her from the first pool. It moved through the cracks without disturbing the larger slabs.
+It was broad and curved, dark along one edge and pale beneath the dust. The smell clung to it: warm hide, old oil, the mineral scent that had surrounded the egg. She held it without moving.
 
-She waited.
+The scale had no warmth left.
 
-The creature did not emerge. She could not reach it. The chamber had become a place of narrow openings and dead ends. The old route from the nest to the warm seam was broken. The air that once carried heat from the floor now drifted toward the new fissure.
+She carried it toward the nest depression. The shell fragments clicked beneath her claws. She placed the scale where the fibres had once been thickest and lowered her head over it.
 
-She carried the scale back with her.
+A sound came from the rubble.
 
-The journey took longer than she expected. Twice she stopped to rest. The scale clicked softly against her teeth whenever she moved. At the lower passage, she set it down to drink from a trickle of water, then picked it up again.
+She turned sharply.
 
-The warm pool welcomed her with its familiar mineral smell. The water level had risen, covering the lower ledge. She climbed to the dry shelf and placed the scale beside the wall.
+A small burrower appeared between two stones. Its nose moved over the old nest material. It was not the same creature that had bitten her, but it carried a similar damp-fur scent. It paused when she faced it, then slipped beneath the slab.
 
-It had no taste.
+She struck the stone.
 
-She left it there and curled around it once before sleeping.
+The burrower vanished.
 
-In the days that followed, she returned less often to the nursery. The old chamber grew colder as the heat seam shifted beneath it. The pool remained warm, but the route between them became dangerous. A small fall blocked the lower passage, and the air that once flowed from the nest now carried only dust.
+She remained beside the scale until the air cooled. Then she lifted it again and carried it back through the passage.
 
-She visited one more time.
+The journey took longer than she expected. The scale scraped against her teeth whenever she climbed. Twice she stopped to rest. At the lower bend, a trickle crossed the floor and forced her to set it down. She drank, picked it up, and continued.
 
-The scale's scent had faded from her mouth. The adult's scent beneath the slab was weaker still. She pushed a loose fragment aside, but the gap did not widen. Her claws found only stone.
+The pool basin smelled familiar when she returned. Pale growths shone above the water. Fish moved near the warm current. The stone beneath the shelf held heat.
 
-She left the chamber and did not return for many seasons.
+She placed the scale in the hollow where she slept.
 
-The adult's scent faded from her body and from the scale. The pool became the centre of her world.
+For several days she returned to it after feeding. She nosed its edge, turned it with one claw, and curled beside it. The scent faded slowly. She licked it once, but the taste was only dust and old mineral.
 
-The empty nest remained behind her, not forgotten, but no longer reachable.
+The scale could not warm her.
+
+The adult scent beneath the slab grew weaker each time the current shifted. The nursery passage became colder. A fresh fall blocked the lower turn, and the old route narrowed until she could no longer pass.
+
+She went back once more.
+
+The rubble had settled. The exposed forelimb was gone beneath the stone. She scraped at the edge, but the slab held. The air from the gap was cold and still.
+
+She left the scale in the hollow when she returned to the pool. It remained there through many sleeps, beside the place where she rested.
+
+Later, when she moved to another chamber, she carried it with her.
+
+She did not know what the scale had been. It had belonged to a scent that had once surrounded the shell and the nest. It had no warmth now, but she kept returning to it.
+
+The old chamber was no longer reachable.
+
+The smell was fading.
+
+The scale stayed.
