@@ -3,70 +3,92 @@
 - **Timeline:** CR 616; age about 4
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Cinderfall Basin, ravine mouth
-- **Status:** Expanded manuscript draft
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The first light hurt.
+The first thing the wind took was her scent.
 
-She pushed through the final gap and emerged onto a ledge beneath a high wall of stone. The sky opened above her, pale and enormous. Wind struck her face. The air held too many scents: wet earth, distant water, grass, animal dung, flowers, and the sharp musk of creatures she could not see.
+She had reached the upper ledge before the light strengthened. The opening behind her was narrow, warm, and familiar. Ahead, the ravine fell away beneath a sky so bright that she lowered her head and blinked against it.
 
-She crouched.
+Wind moved across the ledge.
 
-For a long time she did not move. The ledge ended a few body lengths ahead. Beyond it, the ravine dropped away toward a stream that shone between trees. The far wall rose in broken shelves, some bare and pale, others dark with moss. The ceiling she knew had become a distance without a boundary.
+It carried grass, water, flowers, dung, wet soil, and the musk of animals. The smells came together, separated, and vanished before she could follow them. In the dungeon, scent stayed trapped between walls. Here it scattered.
 
-A gust passed over the ledge. It lifted the loose skin along her flank and pressed her wing membranes against her sides. She flattened herself until it passed.
+She crouched close to the stone.
 
-The air carried more information than the stone had. Water lay below. Something small moved among the roots. A herd had crossed the distant grass, leaving a broad smell of hide and dung. Above her, birds called from places she could not see.
+Below, a stream cut through the basin. Trees lined its banks. Beyond them, grassland climbed toward broken ridges. The far wall was marked with shelves and dark cracks. No ceiling closed the space. The light came from everywhere.
 
-She lifted her head.
+A bird crossed the ravine.
 
-The sky was bright enough to make her eyes narrow. She turned toward the wall and waited until the light softened behind a passing cloud. Then she looked down again.
+Its shadow passed over her head.
 
-The ravine dropped away below the ledge. Far beneath, a stream cut through the basin. Trees grew along its banks, their crowns moving in the wind. Beyond them rose ridges and dark slopes, each carrying a different smell. The ground was not one place but many, divided by cliffs, water, grass, and forest.
+She snapped upward, missed, and struck her jaw against the ledge. The bird called once and vanished beyond the cliff. She stayed still, tasting the air where it had been.
 
-A bird crossed the open space.
+The ledge held a nest beneath a shallow overhang. Two eggs lay in a cup of grass and dry stems. The parent birds were away. Their scent was sharp and fresh.
 
-Its shadow passed over her.
+Hunger pulled her closer.
 
-She snapped upward, missed, and stumbled against the ledge. The bird called once and vanished beyond the cliff. She remained with her jaws open, tasting the air where it had been.
+She approached from the side, keeping her body low. The eggs were warm. She took one between her teeth. The shell broke with little resistance, and the contents slid across her tongue.
 
-The movement had been too quick. The distance had been wrong. She lowered her head and studied the ledge. Small feathers lay near a crack. The scent was fresh, but the bird had gone.
+A cry split the air.
 
-She followed the feathers to a nest beneath a rock shelf. Two eggs rested in the shallow cup of grass and dry stems. The parent birds were away. She approached slowly, sniffed, and took one egg between her teeth.
-
-The shell cracked.
-
-The contents were warm and rich. She swallowed, then took the second. Before she finished, the parent birds returned. Their cries cut through the wind. One struck at her head; the other beat its wings against her shoulder.
-
-She snapped at the nearest movement. The bird darted away, then returned from behind. Its beak struck the membrane near her cheek. The blow stung.
+The parent birds came from above. One struck her cheek. The other beat its wings against her head, pecking at the soft skin near her eye. She snapped at the movement and caught only feathers.
 
 She backed beneath the overhang.
 
-The birds did not follow into the narrow space. They circled above the ledge, calling until the sound faded into the ravine.
+The birds followed to the edge, then stopped where the stone narrowed. They called until their voices carried down the ravine.
 
-She had eaten, but the nest was no longer quiet. She moved away from it and found a shaded crack beneath the cliff. The place smelled of dry stone and old droppings. It was not warm like the dungeon, but the rock blocked the strongest wind.
+She swallowed the second egg quickly and retreated from the nest.
 
-She settled there.
+The meal was small. The noise had drawn attention.
 
-The first night above ground was colder than the pool basin. The stone lost its warmth quickly after the light disappeared. She curled tightly, drawing her wing membranes close. Wind moved through the ravine and carried scents past the crack. Some were familiar: water, small animals, wet rock. Others had no place in her memory.
+Something moved among the trees below. She smelled it before she saw it: fur, old blood, and the sour trace of a predator. The animal paused beside the stream, nose raised toward the ledge.
 
-When the light returned, she climbed back to the ledge.
+She pressed herself into the crack.
 
-The wind lifted her wing membranes.
+The animal crossed beneath the cliff and disappeared into the trees. She waited until its scent faded, then climbed toward the outer edge again.
 
-She spread them instinctively. The air pressed against the thin skin and pulled at her shoulders. She folded them at once, startled by the force. Her claws dug into the stone.
+The wind had changed. It rose along the cliff face, warm against her belly. Her wing membranes lifted without her moving them. She spread them a little.
 
-A second gust came from below. It rose along the cliff face, warm and steady. The membrane lifted again. She leaned into it, then retreated when the gust weakened.
+The air pulled.
 
-She tested the air several times. Each gust came from a slightly different direction. Some pushed against her chest; others slipped beneath the wings. She could feel the difference, but she could not yet use it.
+Her claws tightened against the stone.
 
-Hunger pulled her from the ledge. She followed the stream's smell down a sloping path and found insects beneath wet stones. A small fish moved in a shallow pool. She waited until it crossed a narrow channel and caught it with one foreclaw.
+She folded the wings and retreated.
 
-The meal was small, but the water was easy to reach. She drank, then climbed to the shaded crack.
+The next gust came from below. It pressed beneath the membranes and lifted her chest. For a heartbeat her forefeet felt lighter. She leaned into it, then dropped flat when the current weakened.
 
-The ravine mouth became her first surface shelter. She slept where the cliff broke the wind and hunted along the stream when the light softened. She avoided the exposed ledge when the gusts grew sharp and stayed beneath the overhang during rain.
+She did not try to fly.
 
-At night, the sky filled with cold points. She watched them until the chill drove her beneath the stone.
+The ledge was narrow, and the fall below ended in broken rock. She backed toward the passage and settled beneath the wall until the light softened.
 
-The world above was vast. It could feed her. It could also see her.
+Hunger sent her down the slope later. The stream carried fish in its shallows. She caught one after waiting beside a narrow channel. The water tasted less mineral-heavy than the dungeon pool, and the fish had a sharp, clean flavour.
+
+She drank until her belly tightened.
+
+The climb back to the ledge took longer than the descent. Loose stones rolled under her hindfeet. She paused twice, listening for movement above. The birds had returned to their nest, and their calls followed her up the slope.
+
+At the overhang, she found a sheltered crack behind a stone rib. It blocked the worst of the wind and held the day's warmth. She curled there as the light faded.
+
+The first night outside was cold.
+
+The stone lost heat after the sun disappeared. Wind moved through the ravine and carried unfamiliar scents past the opening. She woke whenever something called from the dark. Once, a wingbeat passed overhead. Once, claws clicked on the ledge.
+
+She did not leave the crack.
+
+When the light returned, the world was still there.
+
+The stream moved. The trees bent. The grass carried the smell of the herd. A warm current rose along the southern wall, lifting the loose edge of her wing.
+
+She spread the membrane again.
+
+This time she did not fold it at once.
+
+The air pressed against her, then slipped away. She felt the difference in her shoulders. The ledge was not a roof, but the wind could hold weight if she found the right place.
+
+She looked down at the stream, then back toward the dark passage.
+
+The dungeon had given her walls and warmth. The ravine offered food and distance, but nothing stayed still long enough to learn by smell alone.
+
+She would have to learn the air.
