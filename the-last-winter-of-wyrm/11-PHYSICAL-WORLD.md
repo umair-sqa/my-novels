@@ -1,12 +1,12 @@
 # Physical World Atlas — The Last Winter of Wyrm
 
-**Document status:** PROPOSED WORLD CANON  
+**Document status:** SELECTED WORKING CANON  
 **Scope:** Planetary parameters, geography, continental arrangement, oceans, major landforms, and map logic.  
-**Rule:** These decisions form a coherent working baseline. They become locked canon when the author approves them.
+**Rule:** These decisions form the selected working baseline under the author's instruction to complete worldbuilding. Preserve them unless the author requests a revision.
 
 ## 1. Planetary identity
 
-- **World name:** Vaelora (proposed).
+- **World name:** Vaelora.
 - **Primary star:** One stable yellow-white sun.
 - **Natural satellite:** One large moon, responsible for the principal tidal cycle.
 - **Planet type:** Rocky terrestrial world with a broadly Earthlike surface environment.
@@ -28,7 +28,7 @@ The five continents are arranged around a broad central ocean. Their land shares
 | Theryn | 15% | Northern high-latitude continent; boreal forests, glaciated ranges, fjords, and mineral-rich shield country |
 | Ostel | 12% | Isolated south-eastern continent; cool temperate coasts, ancient uplands, steppe basins, and stormy capes |
 
-The shares are planning targets. The global SVG is a generalized reference plate; the drawn silhouettes are not equal-area measurements. The numerical shares, not pixel area, govern canon until a later GIS-grade atlas is commissioned.
+The shares are selected working targets. The global SVG is a generalized reference plate; the drawn silhouettes are not equal-area measurements. The numerical shares, not pixel area, govern canon until a later GIS-grade atlas is commissioned.
 
 ## 3. Continental profiles
 
