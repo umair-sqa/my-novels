@@ -1,65 +1,85 @@
 # Phase 2 — Ecology and Creatures Register
 
-**Status:** Research-informed species baseline selected; final quantitative ecosystem validation remains open.
+<status>COMPLETE — SELECTED WORKING CANON</status>
+
+Phase 2 has a complete conceptual and quantitative planning baseline. Its figures are internally consistent fictional estimates, not empirical measurements. They may be revised if the final map or later story events reveal a contradiction; revisions must be recorded in the continuity changelog.
 
 ## Deliverables
+
 | Area | Document | Status |
 |---|---|---|
-| Regional food chains | [17-REGIONAL-FOOD-WEBS.md](17-REGIONAL-FOOD-WEBS.md) | Drafted |
-| Ordinary and magical fauna | [18-FAUNA-CATALOGUE.md](18-FAUNA-CATALOGUE.md) | Drafted |
-| Apex predators | [19-APEX-PREDATORS-AND-COMPETITORS.md](19-APEX-PREDATORS-AND-COMPETITORS.md) | Revised using predator ecology |
-| Dragon species and life cycle | [20-DRAGON-SPECIES-AND-LIFE-CYCLE.md](20-DRAGON-SPECIES-AND-LIFE-CYCLE.md) | Research-informed baseline selected |
-| Werewolf and vampire biology | [21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md](21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md) | Research-informed baseline selected |
-| Reproduction, competition, migration | [22-REPRODUCTION-COMPETITION-AND-MIGRATION.md](22-REPRODUCTION-COMPETITION-AND-MIGRATION.md) | Revised with working values |
-| Research sources | [24-RESEARCH-SOURCES-AND-DESIGN-RATIONALE.md](24-RESEARCH-SOURCES-AND-DESIGN-RATIONALE.md) | Added |
+| Regional food chains | [17-REGIONAL-FOOD-WEBS.md](17-REGIONAL-FOOD-WEBS.md) | Complete |
+| Ordinary and magical fauna | [18-FAUNA-CATALOGUE.md](18-FAUNA-CATALOGUE.md) | Complete at worldbuilding level |
+| Apex predators | [19-APEX-PREDATORS-AND-COMPETITORS.md](19-APEX-PREDATORS-AND-COMPETITORS.md) | Complete |
+| Dragon species and life cycle | [20-DRAGON-SPECIES-AND-LIFE-CYCLE.md](20-DRAGON-SPECIES-AND-LIFE-CYCLE.md) | Selected |
+| Werewolf and vampire biology | [21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md](21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md) | Selected |
+| Reproduction, competition, migration | [22-REPRODUCTION-COMPETITION-AND-MIGRATION.md](22-REPRODUCTION-COMPETITION-AND-MIGRATION.md) | Complete |
+| Research sources and rationale | [24-RESEARCH-SOURCES-AND-DESIGN-RATIONALE.md](24-RESEARCH-SOURCES-AND-DESIGN-RATIONALE.md) | Complete |
+| Cinderfall carrying capacity | [25-CINDERFALL-CARRYING-CAPACITY.md](25-CINDERFALL-CARRYING-CAPACITY.md) | Complete planning model |
+| Dragon growth and energy budget | [26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md) | Complete planning model |
+| Life-history chronology | [27-PHASE-2-CHRONOLOGY-AND-LIFE-ANCHORS.md](27-PHASE-2-CHRONOLOGY-AND-LIFE-ANCHORS.md) | Complete |
+| Cinderfall fauna life history | [28-CINDERFALL-FAUNA-LIFE-HISTORY.md](28-CINDERFALL-FAUNA-LIFE-HISTORY.md) | Complete |
 
-## Selected working biology
+## Selected decisions
 
-### True dragon
+### True dragons
+- One rare species with regional elemental ecotypes.
+- Protagonist: female thermal/lithic ecotype.
 - Four limbs total; winged forelimbs support flight and quadrupedal ground movement.
 - Pterosaur-inspired broad wings and quadrupedal launch.
-- Adult design target: 100–140 kg, 6–8 m total length, 12–14 m wingspan.
-- Facultative mesothermy; thermal/lithic elemental affinity.
+- Adult target: 100–140 kg, 6–8 m total length, 12–14 m wingspan.
+- Facultative mesothermy; elemental reserves supplement ordinary physiology.
 - Incendiary aerosol breath: 8–12 m effective range, 1–2 second bursts, 2–3 bursts before unsafe depletion.
 - Clutch 1–2 eggs; 14–18 month incubation; breeding interval 10–15 years.
-- Sexual maturity around 30 years; prime around 45–125; senescence from roughly 130–150.
-- Typical lifespan target 160–190 years; exceptional 200–210.
+- Parental care through incubation and approximately 2–4 years after hatching.
+- Sexual maturity around 30 years; prime around 45–125; senescence from around 150.
+- Typical lifespan 160–190 years; protagonist's death around 180.
 
-### Werewolf
-- Distinct bipedal lupine-featured hominin lineage.
-- No transformation and no stable wolf-like quadrupedal gait.
+### Werewolves
+- Distinct bipedal lupine-featured mammalian hominin lineage.
+- No transformation and no wolf-like quadrupedal locomotor form.
 - Enhanced olfaction and hearing; omnivorous.
 - Usually one offspring; 8–9 month gestation; maturity around 18–20 years; lifespan target 75–95 years.
 
-### Vampire
+### Vampires
 - Distinct living nocturnal hominin lineage.
 - Facultative hematophagy; blood is supplemental, not a complete diet.
 - Anticoagulant saliva and specialized iron/protein handling.
 - Photophobia and daylight discomfort, not combustion.
 - Usually one offspring; gestation around 9 months; maturity around 18–22 years; lifespan target 85–115 years.
 
-All figures above are fictional design targets selected for story consistency, not real-world measurements.
+### Cinderfall ecology
+- Catchment planning area: 1,800 km².
+- Adult dragon hunting range: approximately 900 km².
+- Standing prey biomass: approximately 224.5 tonnes.
+- Annual edible prey production: approximately 37 tonnes.
+- Adult dragon annual edible intake: approximately 1.53 tonnes.
+- Modelled annual demand from listed predators and settlement harvest: approximately 19.37 tonnes.
+- Conservative available annual harvest allowance after reserve: approximately 29.6 tonnes.
+- Normal resident predators: two wolf packs (about 14 wolves total), about seven lynx, two cliff wyverns, one adult dragon, plus smaller predators.
 
-## Required validation before Phase 2 can be declared complete
-- [ ] Build an annual energy budget for the 120 kg adult dragon, including resting, flight, hunting, digestion, thermoregulation, and breath use.
-- [ ] Estimate prey standing biomass and annual production in the Cinderfall Basin.
-- [ ] Check whether the dragon, wolves, lynx, wyverns, and other predators can coexist at plausible densities.
-- [ ] Calculate seasonal prey bottlenecks and carcass losses to scavengers.
-- [ ] Define age-specific dragon mass and wing-area growth curves.
-- [ ] Confirm how the orphaned hatchling scenario fits the selected parental-care baseline.
-- [ ] Decide whether dragons are one species with regional ecotypes or several related species.
-- [ ] Approve or revise these proposed biological choices.
+## Quantitative consistency checks
 
-## Phase 2 exit criteria
-- [x] Food-web structures drafted for all five continents.
-- [x] Cinderfall Basin food web established at species level.
-- [x] Ordinary and magical fauna catalogue drafted.
-- [x] Apex predators and competition patterns defined.
-- [x] Research-informed dragon body plan and life-stage baseline selected.
-- [x] Werewolf and vampire biological baselines selected.
-- [x] Reproduction, competition, and migration working values selected.
-- [ ] Quantitative prey and predator validation completed.
-- [ ] Dragon energy budget and growth curve validated.
-- [ ] Author approval received.
+- [x] Adult dragon energy budget estimated at 20–30 MJ/day, midpoint 25 MJ/day.
+- [x] Food-equivalent intake estimated at 3.5–5.0 kg/day for an active adult, midpoint 4.2 kg/day.
+- [x] Annual edible intake calculated at approximately 1.53 tonnes.
+- [x] Cinderfall prey standing biomass and annual production estimated.
+- [x] Predator and settlement harvest compared with a conservative prey-production allowance.
+- [x] Seasonal bottlenecks defined for spring, summer, autumn, and winter.
+- [x] Age-specific dragon mass and wingspan curve defined.
+- [x] Orphaned hatchling reconciled with normal parental care through a nest catastrophe.
+- [x] Dragon taxonomy selected as one species with regional ecotypes.
+- [x] Key Cinderfall fauna reproduction, maturity, and lifespan values documented.
+- [x] Author delegated final selection and completion of Phase 2 decisions.
 
-**Assessment:** Phase 2 has moved beyond a loose conceptual outline. The principal species designs are now selected and documented, but the ecosystem's numerical carrying capacity and the dragon's energy budget still need calculation before final completion.
+## Scope boundaries
+
+The following belong to later phases and are not blockers for Phase 2:
+- Scaled continent, basin, and den maps.
+- Exact travel times and routes.
+- Detailed evolutionary taxonomy of all humanoid peoples.
+- Full population geography of every species across every continent.
+- Individual named animal characters and detailed animal behavior scenes.
+- Chapter-by-chapter hunt calculations.
+
+**Final assessment:** Phase 2 is complete at the level required to begin detailed chapter planning. The numbers are controlled story-design assumptions. If the scaled map changes the productive area or prey distribution, update the carrying-capacity model rather than silently changing chapter events.
