@@ -27,6 +27,6 @@
 </g>
 <g fill="#b75d42" stroke="#fff" stroke-width="3"><circle cx="386" cy="355" r="9"/></g><path d="M386 355 L430 380" stroke="#b75d42" stroke-width="2"/><text x="437" y="385" font-family="Arial" font-size="16" fill="#7d3f31">Cinderfall · Avarn</text>
 <g font-family="Arial" fill="#49636b"><text x="700" y="765" text-anchor="middle" font-size="14">Central Ocean · connected ocean basins and island corridors</text><text x="1290" y="125" text-anchor="end" font-size="13">N ↑</text></g>
-<g transform="translate(1030 745)"><rect x="0" y="0" width="200" height="8" fill="#456b78"/><rect x="100" y="0" width="100" height="8" fill="#e8f1ef" stroke="#456b78"/><text x="0" y="26" font-family="Arial" font-size="12" fill="#49636b">Schematic global placement · not a navigation or equal-area plate</text></g>
+<g transform="translate(1010 752)"><rect x="0" y="0" width="158" height="8" fill="#456b78"/><rect x="79" y="0" width="79" height="8" fill="#e8f1ef" stroke="#456b78"/><text x="79" y="24" text-anchor="middle" font-family="Arial" font-size="12" fill="#49636b">5,000 km at equator</text></g>
 <text x="70" y="795" font-family="Arial" font-size="12" fill="#58747d">Continental shares are authorial area targets; coastlines are generalized. See atlas notes for projection and spatial limitations.</text>
 </svg>
