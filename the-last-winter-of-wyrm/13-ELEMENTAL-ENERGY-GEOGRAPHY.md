@@ -1,6 +1,6 @@
 # Elemental Energy Geography — The Last Winter of Wyrm
 
-**Status:** PROPOSED WORLD CANON  
+**Status:** SELECTED WORKING CANON  
 **Purpose:** Define how elemental energy is distributed geographically before designing spellcasting or individual species.
 
 ## 1. Foundational rule
