@@ -54,3 +54,17 @@ No gods, divine intervention, reincarnation, game systems, levels, cheat skills,
 
 ## Next phase
 Phase 3 — Civilizations and intelligent species. Do not begin chapter prose until the author elects to move from worldbuilding into drafting.
+
+
+## Worldbuilding — Phase 3: Civilizations and Intelligent Species
+- [Political geography and settlements](33-POLITICAL-GEOGRAPHY-AND-SETTLEMENTS.md)
+- [Human civilizations and kingdoms](34-HUMAN-CIVILIZATIONS-AND-KINGDOMS.md)
+- [Elven societies and settlements](35-ELVEN-SOCIETIES-AND-SETTLEMENTS.md)
+- [Werewolf cultures and social structures](36-WEREWOLF-CULTURES-AND-SOCIAL-STRUCTURES.md)
+- [Vampire societies and feeding economies](37-VAMPIRE-SOCIETIES-AND-FEEDING-ECONOMIES.md)
+- [Adventurer guilds and dungeon ownership](38-ADVENTURER-GUILDS-AND-DUNGEON-OWNERSHIP.md)
+- [Magic practice and institutions](39-MAGIC-PRACTICE-AND-INSTITUTIONS.md)
+- [Trade, diplomacy, and warfare](40-TRADE-DIPLOMACY-AND-WARFARE.md)
+- [Phase 3 civilization register](41-PHASE-3-CIVILIZATION-REGISTER.md)
+
+**Phase 3 working draft complete:** the political, social, institutional, and economic framework is documented. Specific states, cities, rulers, languages, populations, and the Cinderfall charter remain provisional and require author review.
