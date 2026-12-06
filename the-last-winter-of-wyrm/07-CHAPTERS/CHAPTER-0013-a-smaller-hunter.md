@@ -3,78 +3,88 @@
 - **Timeline:** CR 621; age about 9
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Cinderfall lower grassland
-- **Status:** Expanded manuscript draft
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The carcass smelled of blood and warm fat.
+The carcass was not abandoned.
 
-She found it beside a stand of thorn trees. A young cave grazer lay on its side, one hindleg torn open. Its hide was still warm. She approached from downwind, wings half-spread, and circled until the breeze carried the scent away from her face.
+She smelled the blood before she saw the body. A young cave grazer lay beside the thorn trees, one hindleg torn open and its belly already opened by feeding. The meat was warm. Ravens watched from the branches, but no large predator scent lay fresh on the ground.
 
-The animal was dead, but the ground around it carried fresh tracks.
+She circled downwind.
 
-A pack had fed here.
+The first mouthful came away easily. She swallowed, then caught the carcass by the neck and pulled. It moved only a little through the grass. She braced her hindfeet and dragged it toward a patch of stone where she could see the approaches.
 
-She lowered her head and took a mouthful. The meat was easy to tear. She swallowed, then dragged the carcass toward a patch of stone. The body was heavy enough to catch against the grass. She pulled with her jaws, braced with her hindfeet, and moved it only a little.
+A low call came from the trees.
 
-A sound came from the trees.
+One wolf stepped into the open.
 
-The first wolf appeared at the edge of the grass. It was lean, its muzzle dark with blood. Another followed. Then three more spread into a shallow arc.
+It was lean, with a dark muzzle and a pale scar along its flank. Another appeared behind it. Then a third, farther to the left. They spread through the grass without approaching directly.
 
 She raised her wings.
 
-The wolves stopped beyond the reach of her jaws. Their noses moved. One looked at the carcass; another watched her forelimbs. They did not rush together. They shifted along the grass, testing the space between her and the food.
-
-She lowered her head and growled.
-
-The nearest wolf darted in and seized a strip of meat. She snapped at it, but the pack scattered and returned from another side. One came close enough for her claws to strike the ground beside it. The wolf leapt away, then circled back.
-
-She lunged.
-
-Her claws struck dirt. A wolf bit the soft skin behind her hindleg and released before she could turn. The pain was small. The irritation was not.
-
-She drove forward with wings open, making herself broad. The pack retreated, but did not leave. They waited beyond her reach, circling the carcass until she moved.
-
-She tried to carry the whole thing.
-
-The carcass dragged across the ground. She spread her wings and beat them once, twice. The effort lifted dust and flattened the grass, but did not raise her from the ground. Her hindfeet slipped. The body fell from her jaws.
-
-The wolves rushed forward.
-
-She struck at the nearest, caught only fur, and drove them back with a harsh snap. One wolf seized the carcass's exposed flank. Another pulled at the hindleg. Their combined weight turned the body away from her.
-
-She could not reach all of them.
-
-She backed toward a narrow cleft between two boulders. The pack followed, keeping to the open side. She moved sideways until the rock wall pressed against one wing. The cleft narrowed behind her, leaving only one approach.
-
 The wolves stopped.
 
-One came forward, low to the ground. She snapped. It retreated, but another darted toward the carcass. She lunged out of the cleft and struck the ground between them. The wolves scattered.
+One lowered its head toward the carcass. Another watched her forelimbs. Their bodies moved in small, separate shifts, testing the space between her and the food.
 
-For a moment the carcass lay alone.
+She growled.
 
-She seized the nearest portion and dragged it into the cleft. The pack followed only to the entrance. Their bodies filled the grass beyond, but the narrow stone prevented them from spreading around her.
+The nearest wolf darted in, seized a strip of meat, and sprang away. She snapped at it, catching only air. The pack scattered, then returned from two sides.
 
-She crouched over the meat.
+She lunged at the closer one.
 
-The wolves waited.
+Her claws struck dirt. A second wolf bit the soft skin behind her hindleg and released before she could turn. Pain stung. She twisted, jaws open, but the animal was already retreating.
 
-She ate quickly, tearing off strips and swallowing before the pack could find another angle. The food was already cooling. She took what she could reach, then backed deeper into the cleft when the wolves began to approach again.
+The pack had not come to fight her.
 
-They did not leave.
+It had come to take the carcass a mouthful at a time.
 
-She remained until the light softened and the wind shifted. The pack's scent drifted toward the trees. One wolf lay in the grass, watching. Another nosed the remains of the carcass.
+She spread her wings wider and drove forward. The wolves gave ground, but they did not leave. One circled behind the body while another approached the head. She could not watch both without turning.
 
-She could not guard the whole body and rest at the same time.
+She seized the carcass and tried to lift.
 
-She left the cleft through a narrow rear opening and climbed to the stone above. From there she watched the pack return to the carcass. They fed on what she had left, pulling the hide apart and carrying pieces into the grass.
+The body dragged through the grass. Her wings beat once, then again. Dust rose. Her hindfeet slipped. The carcass left the ground for less than a breath before falling hard.
 
-The wound behind her leg stung for several days. She licked it when she rested and avoided steep climbs until the soreness eased.
+The wolves rushed.
 
-The wolves had not beaten her. They had made the meal cost more than it was worth.
+One seized the exposed flank. Another pulled at the hindleg. The body turned away from her, and the pack's weight made it difficult to reach the far side.
 
-She began to check a carcass for tracks before feeding. She chose ground where a pack could not surround her, and she learned to drag food toward narrow approaches rather than defend it in open grass.
+She struck at the nearest muzzle and drove it back. The other wolves pulled again.
 
-The next time she found a kill, she did not approach from the nearest side.
+The carcass was being taken from her.
 
-She circled downwind first.
+She backed toward a cleft between two boulders. The opening was narrow, with a rear crack that climbed toward the ridge. She moved sideways until the stone pressed against one wing.
+
+The wolves followed, but the cleft prevented them from spreading around her.
+
+One came forward.
+
+She snapped.
+
+It retreated, and another tried to reach the carcass. She lunged from the opening, striking the ground between them. The wolves scattered.
+
+She seized a loose portion of meat and dragged it into the cleft. The pack followed only to the entrance. Their bodies filled the grass beyond, but they could not approach from both sides.
+
+She ate quickly.
+
+The meat was already cooling. She swallowed in hard pulls, lifting her head between bites to watch the wolves. One paced at the entrance. Another nosed the remaining carcass. The third sat in the grass, watching her with its ears forward.
+
+She could not eat and drive them away at the same time.
+
+When she had taken enough to ease the hunger, she backed deeper into the cleft. The wolves returned to the carcass.
+
+She climbed through the rear crack and reached the ridge above them. From there she watched the pack feed. They pulled the hide apart, carried pieces into the grass, and left the bones scattered near the thorn trees.
+
+The wound behind her leg stung when she walked. It was shallow, but the skin had been torn. She licked it beneath a rock shelf and rested until the soreness eased.
+
+The next time she found a carcass, she did not approach from the nearest side.
+
+She circled first.
+
+The wind carried no wolf scent. The ground narrowed between a fallen trunk and a stone bank. She dragged the carcass into the gap before feeding. When the ravens arrived, she spread her wings and drove them back. No pack came.
+
+She ate in peace, but the old lesson remained.
+
+A single hunter could be watched. A group could make her turn until the food was no longer hers.
+
+She began to choose ground before she chose a meal.
