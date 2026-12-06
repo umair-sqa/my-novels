@@ -16,6 +16,7 @@ A true dragon lives through its complete life cycle in a dungeon-based magical e
 - [Continuity ledger](08-CONTINUITY/CONTINUITY-LEDGER.md)
 - [Timeline](08-CONTINUITY/TIMELINE.md)
 - [Final hunt and death design](55-FINAL-HUNT-AND-DRAGON-DEATH-DESIGN.md)
+- [Developmental review](09-REVISION/DEVELOPMENTAL-REVIEW.md)
 
 No gods, divine intervention, reincarnation, game systems, levels, cheat skills, arbitrary power-ups, or humanoid transformation.
 
