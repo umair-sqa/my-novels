@@ -4,13 +4,14 @@ Store every chapter as a separate Markdown file using four-digit numbering:
 
 `CHAPTER-0001-short-title.md`
 
-Include chapter number, title, timeline position, POV, location, and complete manuscript text. Keep summaries in the outline, not as substitutes for chapter prose. Update continuity files in `../08-CONTINUITY/` after each chapter.
+Include chapter number, title, timeline position, POV, location, revision status, and complete manuscript text. Keep summaries in the outline, not as substitutes for chapter prose. Update continuity files after material facts are established.
 
 ## Draft status
-- Chapters 0001–0058: expanded manuscript drafts committed on `draft/the-last-winter-of-wyrm`.
-- All 58 planned chapters now exist as prose drafts.
-- All 58 chapters have prose and a complete ending. The current manuscript is approximately 39,600 words; additional expansion toward 60,000+ words is still required before calling it a full-length fantasy novel.
-- The manuscript is **not publication-ready**. Developmental editing, continuity review, and line editing remain pending.
+- Chapters 0001–0020: rewritten in storytelling revision pass 1.
+- Chapters 0021–0058: legacy draft material awaiting reconciliation with the new multi-millennial story architecture.
+- The novel is being rebuilt toward a long-form target of approximately 1,000 chapters.
+- The dragon's natural lifespan is at least 3,000 years; the former 180-year chronology is superseded.
+- The manuscript is in active structural and developmental revision and is not publication-ready.
 
 ## Drafting standard
-Each chapter must be based on an approved beat sheet, checked against the story bible and previous chapter, and followed by a continuity update. Do not describe the novel as fully finished until the revision and quality-review passes are complete.
+Follow [Storytelling Bible](../09-REVISION/STORYTELLING-BIBLE.md), the revised story bible, and the current continuity ledger. Draft scenes with clear intention, obstacle, turn, and consequence. Do not pad chapters to meet a word count. Review each batch as a continuous reading experience.
