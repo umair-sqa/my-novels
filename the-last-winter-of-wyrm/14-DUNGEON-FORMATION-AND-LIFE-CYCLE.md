@@ -1,6 +1,6 @@
 # Dungeon Formation and Life Cycle — The Last Winter of Wyrm
 
-**Status:** PROPOSED WORLD CANON  
+**Status:** SELECTED WORKING CANON  
 **Purpose:** Make dungeons a predictable natural phenomenon with ecological, geological, and social consequences.
 
 ## 1. What a dungeon is
