@@ -77,4 +77,28 @@ Sella looked at the blank portion of the map. "Then do not let the company mista
 
 That evening, Rusk carried the map to the field office. He added the water-monitoring points and marked the first barrier site. He left the lower basin blank.
 
+The final wording took another week.
+
+The company wanted the right to reinforce the upper fissure and move stone from the first gallery. Sella insisted that any work near the thermal seam required notice to the March. The fisher from Reedwater asked for a fixed schedule of water tests, not a promise to test when convenient.
+
+Rusk revised the map. He marked the measured passages in dark ink and the unverified routes in pale charcoal. The lower thermal basin remained outside the approved work area. He added a warning beside the collapsed nursery: unstable ceiling, unknown movement, no direct access.
+
+Den Varo calculated the cost of the monitoring schedule. The company could afford the first year if it delayed a second extraction crew. He recommended the delay. The council approved it, though several members complained that the charter would bring less revenue than expected.
+
+Sella signed last.
+
+"Your people will report every injury and every missing animal," she said. "Not only the ones that delay your work."
+
+Rusk nodded. "And the March will keep the right to close the route."
+
+"If the water changes, I will close it."
+
+The company accepted the condition.
+
+Outside the hall, Rusk rolled the map and tied it with cord. He looked toward the escarpment, where the upper fissure was hidden by distance and rain.
+
+He had measured the passage. He had not measured what lived beyond it.
+
+The charter gave the company permission to enter. It did not make the dungeon predictable.
+
 The charter gave the company permission to enter. It did not make the dungeon predictable.
