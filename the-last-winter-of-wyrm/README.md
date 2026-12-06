@@ -22,16 +22,19 @@ A true dragon lives through its complete life cycle in a dungeon-based magical e
 
 No gods, divine intervention, reincarnation, game systems, levels, cheat skills, arbitrary power-ups, or humanoid transformation.
 
-## Worldbuilding — Phase 1
+## Worldbuilding — Phase 1: Physical world and environment
 - [Physical world atlas](11-PHYSICAL-WORLD.md)
 - [Climate and seasons](12-CLIMATE-AND-SEASONS.md)
 - [Elemental energy geography](13-ELEMENTAL-ENERGY-GEOGRAPHY.md)
 - [Dungeon formation and life cycle](14-DUNGEON-FORMATION-AND-LIFE-CYCLE.md)
 - [Phase 1 completion register](15-PHASE-1-GEOGRAPHY-AND-ENVIRONMENT-REGISTER.md)
 - [Dragon's starting region](16-DRAGON-STARTING-REGION.md)
+- [Vaelora world map](29-VAELORA-WORLD-MAP.svg)
+- [Avarn regional map](30-AVARN-REGIONAL-MAP.svg)
+- [Cinderfall topographic map](31-CINDERFALL-TOPOGRAPHIC-MAP.svg)
+- [Phase 1 cartographic atlas](32-PHASE-1-CARTOGRAPHIC-ATLAS.md)
 
-**Phase 1 written worldbuilding:** complete.  
-**Scaled visual maps:** still required for exact travel and spatial continuity.
+**Phase 1 complete:** world, climate, elemental geography, dungeon lifecycle, and three cartographic plates are integrated. Maps are planning references, not survey-grade data.
 
 ## Worldbuilding — Phase 2: Ecology and Creatures
 - [Regional food webs](17-REGIONAL-FOOD-WEBS.md)
@@ -47,6 +50,7 @@ No gods, divine intervention, reincarnation, game systems, levels, cheat skills,
 - [Life-history chronology and age anchors](27-PHASE-2-CHRONOLOGY-AND-LIFE-ANCHORS.md)
 - [Cinderfall fauna life history](28-CINDERFALL-FAUNA-LIFE-HISTORY.md)
 
-<status>Phase 2 complete — selected working canon</status>
+**Phase 2 complete:** selected working biology and quantitative ecological planning model are documented. Values are fictional planning estimates, not empirical measurements.
 
-The biological and ecological baseline is complete for detailed chapter planning. Its quantitative values are fictional planning estimates, not empirical measurements. The scaled maps remain a separate Phase 1 cartographic task.
+## Next phase
+Phase 3 — Civilizations and intelligent species. Do not begin chapter prose until the author elects to move from worldbuilding into drafting.
