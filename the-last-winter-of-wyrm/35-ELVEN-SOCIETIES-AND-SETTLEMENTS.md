@@ -1,17 +1,13 @@
 # Elven Societies and Settlements
 
-**Status:** PROVISIONAL WORKING DESIGN  
+**Status:** SELECTED WORKING CANON  
 **Phase:** 3 — Civilizations and Intelligent Species
 
 Elves are a distinct intelligent people with their own biological history, regional variation, and political institutions. They are not a single forest kingdom, an immortal species, or a uniformly mystical population.
 
 ## 1. Biological and demographic constraints
 
-The exact elven biology has not yet been established. Until a dedicated species design is approved:
-- Do not assume immortality or ageless adulthood.
-- Do not assume all elves have identical senses or magical ability.
-- Do not assign a lifespan, gestation, fertility rate, or maturation age without documenting its consequences.
-- Treat long-lived elves, if selected later, as subject to demographic and political consequences: slower generational turnover, accumulated property, long apprenticeships, and possible institutional conservatism.
+Elven life history is now specified in [42 — Elven Biology and Life History](42-ELVEN-BIOLOGY-AND-LIFE-HISTORY.md): mortal, typical lifespan 120–160 years, maturity around 24–28, and no innate spellcasting. The social consequences are integrated below.
 
 Elven populations must remain biologically plausible and ecologically supported.
 
@@ -87,13 +83,10 @@ Possible responses include:
 
 Whether elven observers recognize the dragon's age, intelligence, or ecological role remains an open narrative choice.
 
-## 8. Open decisions
+## 8. Remaining detail
 
-- Elven lifespan, anatomy, reproduction, and developmental stages.
-- Languages, naming conventions, and regional identities.
-- Whether any communities have unusually long institutional continuity.
-- The balance of hereditary, elected, and expert authority.
-- Exact settlement names and locations.
-- Their historical relationship with humans and other lineages.
+- Exact valley dialects, family histories, and settlement populations.
+- Local variations in governance and land-use custom.
+- Specific historical disputes with neighbouring communities.
 
 Do not use "ancient" as a substitute for a coherent social history.
