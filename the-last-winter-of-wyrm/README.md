@@ -4,7 +4,7 @@
 - **Genre:** Grounded draconic fantasy / natural-history chronicle
 - **POV:** Close third-person anchored to the dragon, with rare humanoid interludes
 - **Draft progress:** 58 / 58 chapters expanded
-- **Current length:** approximately 39,600 words; working target 60,000+ words
+- **Current length:** approximately 40,700 words; working target 60,000+ words
 - **Worldbuilding:** Phases 1–7 complete to working-canon level
 
 ## Premise
@@ -18,6 +18,7 @@ A true dragon lives through its complete life cycle in a dungeon-based magical e
 - [Timeline](08-CONTINUITY/TIMELINE.md)
 - [Final hunt and death design](55-FINAL-HUNT-AND-DRAGON-DEATH-DESIGN.md)
 - [Developmental review](09-REVISION/DEVELOPMENTAL-REVIEW.md)
+- [Expansion status and production targets](09-REVISION/EXPANSION-STATUS.md)
 
 No gods, divine intervention, reincarnation, game systems, levels, cheat skills, arbitrary power-ups, or humanoid transformation.
 
