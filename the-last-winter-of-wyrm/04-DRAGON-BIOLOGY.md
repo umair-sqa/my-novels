@@ -1,70 +1,53 @@
 # Dragon Biology and Life History
 
-This file is the practical reference for drafting the protagonist's body, movement, feeding, injury, and ageing. The selected model is a four-limbed, pterosaur-inspired flyer with fictional elemental physiology.
+This file is the practical reference for drafting the protagonist's body, movement, feeding, injury, magical physiology, and ageing. The selected model is a four-limbed, pterosaur-inspired flyer with fictional elemental adaptations.
 
 ## Selected body and performance baseline
 - Four limbs total: two hindlimbs and two winged forelimbs.
-- Forelimbs function as wings in flight and support quadrupedal movement and launch on the ground.
-- Adult target: 100–140 kg, approximately 6–8 m total length, 12–14 m wingspan.
-- Wing area target: 20–24 m²; at 120 kg and 22 m², wing loading is approximately 54 N/m².
+- Forelimbs function as wings in flight and support quadrupedal movement and launch.
 - Broad high-lift wings; soaring and gliding are more efficient than continuous flapping.
-- Takeoff requires a powerful quadrupedal launch and favorable footing, wind, or terrain.
+- Takeoff is a major energetic bottleneck and depends on footing, wind, body condition, and terrain.
 - Facultative mesothermy supports active flight muscles while allowing lower resting expenditure.
 - Thermal/lithic elemental affinity supplements physiology but does not replace food, water, oxygen, or rest.
+- Existing numerical adult mass, wingspan, and growth estimates are provisional pending a revised multi-millennial growth model. Do not mechanically extend the former 180-year model.
 
-## Life history baseline
-- Incubation: 14–18 months.
-- Clutch: 1–2 eggs.
-- Breeding interval: 10–15 years for a healthy adult female.
-- Parental guarding: incubation and approximately 2–4 years after hatching.
-- Sexual maturity: approximately 30 years.
-- Prime: approximately 45–125 years.
-- Senescence: progressive from approximately 150 years.
-- Typical lifespan target: 160–190 years; exceptional individuals may reach 200–210.
-- Protagonist: female thermal/lithic ecotype; final winter around age 180.
+## Longevity — revised canon
+The protagonist is a magical true dragon with a natural lifespan of **at least 3,000 years**. This minimum is established canon. The maximum lifespan is not yet fixed.
 
-All values are fictional planning choices, not real-world measurements.
+Magical physiology slows senescence and supports tissue maintenance across millennia. It does not make the dragon immortal or invulnerable. The body still requires nutrition, hydration, oxygen, rest, thermal regulation, and elemental reserves. Injury, disease, starvation, environmental stress, and severe magical disruption can still cause lasting damage or death.
 
-## Growth and mass tracking
-Use the detailed curve in [26 — Dragon Growth and Energy Budget](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md). Key anchors:
-- Hatching: 1.2 kg, 1.4 m wingspan.
-- Age 3: 7 kg, 3.4 m wingspan.
-- Age 8: 20 kg, 5.8 m wingspan.
-- Age 17: 45 kg, 8.8 m wingspan.
-- Age 30: 85 kg, 12 m wingspan.
-- Age 50: approximately 120 kg, 13.5 m wingspan.
-- Age 150: approximately 108–118 kg, with declining muscle power.
-- Age 180: approximately 95–110 kg, with reduced launch power and joint mobility.
+Ageing should be gradual and biologically legible. The exact age boundaries for juvenile, adult, elder, and ancient stages remain OPEN until the long-life chronology and growth curve are designed. Do not use the former sexual maturity around 30, prime at 45–125, senescence from 126–150, or typical lifespan 160–190 as current canon without recalibration.
 
-Growth responds to food, disease, injury, and season. Do not treat the table as a rigid level-up schedule.
+## Early-life anchors retained for Chapters 1–20
+The opening chapters retain their existing early-life chronology:
+- Hatching in CR 612, age 0.
+- Leaves the nursery network around age 3.
+- Surface exploration and early flight competence around ages 4–8.
+- Subadult dispersal and durable den use through the later teens and twenties.
+
+These are narrative anchors for the opening arc, not a complete life-stage model. The exact physical growth curve must be reconciled with the revised longevity before later chapters are drafted.
+
+## Growth and body tracking
+Growth responds to food, disease, injury, season, magical field exposure, and development. Avoid rigid level-up milestones. For every major time skip, record approximate body size, mass, wingspan, physical capability, learned behaviours, and lasting injuries. A new quantitative growth curve must be designed for the multi-millennial lifespan.
 
 ## Energy budget
-- Adult annual average: 20–30 MJ/day; planning midpoint 25 MJ/day.
-- Edible-food equivalent: approximately 3.5–5.0 kg/day for an active adult; midpoint 4.2 kg/day.
-- Annual edible intake midpoint: approximately 1.53 tonnes.
-- Long flight and difficult hunt days can require 6–8 kg/day equivalent.
-- Deep rest can reduce the daily food-equivalent requirement to approximately 2.5–3.2 kg.
-- Meals are irregular. A 25–35 kg meal can support several days of digestion and reduced activity.
-
-These are internally selected fictional values. The dragon is a facultative mesotherm and soaring flyer, not a mammalian pursuit predator.
+The dragon remains an animal with material needs. Meals are irregular; large meals require digestion and reduced activity. Long flight and difficult hunts consume substantial energy. Deep rest reduces expenditure but does not eliminate the need for food and water. Exact adult energy estimates from the former short-life model are provisional pending recalibration.
 
 ## Flight
-Weather, wind, altitude, rain, body mass, wing condition, and energy reserves govern flight. Takeoff is a major bottleneck. Long journeys depend on thermals and ridge lift; repeated low-altitude pursuit and hovering are not sustainable default behaviors. Winged forelimbs also support ground locomotion, so injury affects more than flight.
+Weather, wind, altitude, rain, body mass, wing condition, and energy reserves govern flight. Takeoff is a major bottleneck. Long journeys depend on thermals and ridge lift; repeated low-altitude pursuit and hovering are not sustainable default behaviours. Winged forelimbs also support ground locomotion, so injury affects more than flight.
 
 ## Breath
 The working breath is a short incendiary aerosol jet produced by paired precursor glands and an oral reaction channel. Thermal elemental resonance initiates and intensifies the reaction at the outlet.
 
-- Effective range: 8–12 m.
-- Burst duration: 1–2 seconds.
-- Healthy adult output: 2–3 short bursts before unsafe heat/reserve depletion.
-- Replenishment: days, longer after heavy use or poor feeding.
-- Costs: water, oxygen, metabolic precursors, and elemental reserve.
-- Failure modes: depleted glands, damaged valves, wet/crosswind conditions, overheating, and oral-channel injury.
+- Effective range, burst duration, healthy output, and replenishment schedule remain provisional until the mature-body and reserve model is recalibrated.
+- Costs include precursor stores, oxygen, water, metabolic energy, and elemental reserve.
+- Failure modes include depleted glands, damaged valves, changed field conditions, wet/crosswind conditions, overheating, and oral-channel injury.
+- Early hatchling throat warmth is a reflexive developmental response, not mature breath and not a convenient weapon.
 
 The mechanism is a fictional extrapolation inspired by biological chemical defence, not a scaled-up real animal weapon.
 
 ## Injury and senescence
-Injuries persist and may heal incompletely. Age gradually reduces recovery speed, reserves, joint mobility, muscle power, endurance, thermoregulation, and sensory reliability. Wing and shoulder injuries are especially consequential because the forelimbs are also flight surfaces and ground supports.
+Injuries persist and may heal incompletely. Magical longevity does not guarantee perfect regeneration. Age may gradually affect recovery speed, reserves, joint mobility, muscle power, endurance, thermoregulation, and sensory reliability, but the timing and severity must be established through the revised life-history model.
 
 ## Hoard function
 The hoard is a selected thermal and sensory environment: heat-retaining stone and metal, resonant minerals, familiar textures and scents, and material arrangement affecting airflow and acoustics. Monetary value to humanoids is incidental.
