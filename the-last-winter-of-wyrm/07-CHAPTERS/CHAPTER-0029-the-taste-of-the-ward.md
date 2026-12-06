@@ -61,6 +61,34 @@ She withdrew before the pressure returned.
 
 The barrier still blocked the direct route. The creatures still moved behind it. But the wall was not the whole passage, and the cold pressure did not cover every stone.
 
+She returned to the barrier over several weeks.
+
+Each visit began at a different approach. From the upper passage, the cold pressure reached her before she saw the anchors. From the lower crack, it came later and weaker. Near the damp wall, the hum changed when water crossed the floor.
+
+She did not strike the barrier every time.
+
+Sometimes she only listened. Sometimes she rolled a small stone toward the edge of the field and watched for the flash. Once, she pushed a fragment of metal into the passage. The anchor answered with a brief pulse, then fell quiet.
+
+The strongest response came when she stood directly between two of the humming objects. The pressure tightened around her chest. When she moved to the side, it weakened. When she lowered her head near the floor, the sensation changed again.
+
+She could not see the ward. She could feel where it pressed.
+
+On one visit, a two-legged creature came through the far passage while she was testing the wall. Its lamp appeared around the bend. She withdrew into the crack and held still. The creature walked to the dark anchor, touched the metal frame, and spoke to someone behind it.
+
+A second voice answered.
+
+The creature replaced a small object at the base of the frame. The hum strengthened.
+
+She waited until the light disappeared.
+
+The ward had been repaired. The gap she had found was smaller now, but the damp wall still carried less pressure. She scraped away a loose piece of stone and found a narrow channel behind it. Warm air moved through the opening.
+
+She could not fit through.
+
+She remembered the route anyway.
+
+The barrier remained. The creatures continued to repair it. She continued to test the edges, never staying long enough for them to trap her.
+
 The ward had a shape.
 
 Shapes could be learned.
