@@ -3,72 +3,84 @@
 - **Timeline:** CR 628; age about 16
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Cinderfall upland grasslands
-- **Status:** Expanded manuscript draft
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The herd moved like weather.
+The herd changed direction before the wind did.
 
-From the ridge she watched hundreds of backs pass through the grassland. Their hooves pressed the soil flat. Their dung drew insects and birds. The smell reached her long before the first animals came into view.
-
-She did not descend among them.
-
-The old male with the broken rhythm of its gait was gone from the herd's edge. A younger animal had taken its place, heavier through the shoulders, its horns polished by years of rubbing against stone. The calves stayed close to the adults. When the wind shifted, the whole herd turned as if one body had felt the change.
+From the ridge she watched hundreds of backs move through the grass. The animals pressed the soil flat, leaving a broad track that held dung, crushed stems, and the smell of warm hide. Calves stayed between the adults. The old male with the scarred muzzle was gone. A younger animal now walked at the rear, heavier through the shoulders and quicker to turn.
 
 She followed from above.
 
-Her wings were broad enough for short powered climbs now, though the old scar still tightened in cold air. She used the southern thermal to gain height, then glided along the ridge until the current weakened. The scarred left membrane pulled when she turned sharply. She avoided the narrow gusts behind the cliff and landed on shelves where her forelimbs could take the impact.
+The southern thermal lifted her from the ridge. She glided along the cliff, keeping the left wing from opening too sharply. The scar had healed, but it tightened in cold air and pulled when she turned hard. She landed on a broad shelf and watched the herd cross a stream.
 
-A young grazer strayed near a stream crossing.
+A young grazer strayed toward the water.
 
-She dropped from the slope, using the fall to build speed. The animal saw her at the last moment and ran toward the herd. She struck with her foreclaws, but the grazer twisted. Her claws raked the flank without holding. The animal kicked free and vanished between the adults.
+She dropped.
 
-She followed for a short distance.
+The animal saw her at the last moment and ran. Her claws struck its flank, but it twisted between two adults and escaped. The herd turned together.
 
-The herd turned as one.
+Hooves struck the ground.
 
-A wall of bodies came toward her, horns lowered and hooves striking the earth. The ground trembled. She beat her wings and climbed the nearest rock face, scraping her belly against the stone as the herd passed beneath.
+The sound reached her through the shelf. A wall of bodies moved toward the stream, horns lowered, calves pressed behind them. She beat her wings and climbed the nearest rock face. The herd passed beneath, close enough that the wind from their movement stirred the grass.
 
-She remained above them until the last animals crossed the stream.
+She remained above them until the last animals crossed.
 
-The young grazer was gone. The ground held only churned mud and a few drops of blood.
+The young grazer was gone.
 
-She did not descend after the herd.
+She did not descend after the herd. The stream crossing was too open, and the animals had turned together. She moved along the ridge, searching for another trail.
 
-The stream crossing was too open. The animals had turned together, and the wind had carried her scent into their path. She moved along the ridge instead, searching for a smaller trail.
+A narrow ravine cut through the upland grass. The herd's tracks crossed it, but one set turned away from the others. The scent was weaker than the rest. The steps were uneven.
 
-A narrow ravine cut through the upland grass. The herd's tracks crossed it, but one set turned away from the others. She followed the scent downwind. The animal that had separated was not a calf. It was a thin adult with a swollen joint and a slow, uneven step.
+She followed from downwind.
 
-It moved toward a stand of thorn trees.
+The animal was an adult, not a calf. One hindleg moved stiffly, and the body carried less weight than the others. It had separated from the herd while grazing near a stand of thorn trees.
 
-She approached from above, but did not drop immediately. The ravine narrowed near the trees. A fallen trunk blocked one side, and a steep bank closed the other. The animal had only one clear path.
+She watched from the slope.
 
-She waited until it entered the narrowest part.
+The ravine narrowed ahead. A fallen trunk blocked one side, and a steep bank closed the other. The grazer would have to pass through the gap or turn back uphill.
 
-Then she descended.
+She waited.
 
-The grazer turned too late. Her foreclaws struck its shoulder, and her jaws closed behind the neck. The animal kicked against the bank. One hoof struck her chest, but the narrow ground prevented it from turning fully.
+The animal entered the narrow part and began feeding on the low branches. Its head stayed down. The stiff hindleg dragged slightly when it shifted.
 
-She held.
+She descended from the upper bank.
 
-The movement weakened, then stopped.
+The grazer heard her and turned. Its horns rose. It tried to pivot, but the fallen trunk blocked the hindquarters. She struck the shoulder with her foreclaws and closed her jaws behind the neck.
 
-She remained crouched over the body until the smell of fresh blood settled into the grass. The herd was distant now. No answering rush came from the slope.
+The animal kicked.
 
-She dragged the carcass beneath the thorn trees.
+A hoof struck her chest. The impact made her grip slip. She landed beside it, and the grazer tried to force its way uphill. The narrow bank caught its shoulder.
 
-The meal was not large, but it was enough to justify the effort. She ate in short pulls, resting between them. The old wing scar tightened when she leaned too far to the left. She shifted her stance and continued.
+She lunged again.
 
-Small birds arrived first. They landed on the thorn branches and watched. Later, a foxlike hunter came to the edge of the clearing. She raised her head. The animal stopped, waited, and then moved away when she spread her wings.
+Her jaws found the neck. She held, bracing her hindfeet against the earth. The animal's movements weakened, then stopped.
+
+She remained crouched over the body, breathing hard.
+
+The herd's smell drifted from the far slope, but no answering rush came. The ravine had hidden the struggle. She dragged the carcass beneath the thorn trees and rested before feeding.
+
+The meat was not easy to tear. She braced the body against a root and pulled until the hide opened. Her left shoulder tightened when she leaned too far. She shifted her stance and continued.
+
+Birds arrived first.
+
+They landed in the thorn branches, calling softly. A foxlike hunter appeared at the clearing's edge. She raised her head. The animal stopped, waited, then moved away when she spread her wings.
 
 She did not chase it.
 
-The carcass would draw more scavengers, and she could not remain beside it forever. She ate what she could, then moved to a rock shelf where the approach narrowed. From there she watched the remaining meat until the light faded.
+The carcass would draw more scavengers. She ate what she could, then dragged a portion toward a rock shelf where the approach narrowed. From there she could watch the remaining meat without standing beside it.
 
-The lesson was not that large prey could be taken. It was that the herd itself was a danger greater than any single animal.
+The next morning, the herd had moved farther uphill. The carcass was partly stripped. Birds and small hunters had taken the exposed flesh, but the larger bones remained.
 
-She began to watch migration paths and water crossings. The herds returned to the same valleys when the grass grew, then moved toward higher ground as the season changed. Their trails became part of her map. She learned where the animals slowed, where the ground narrowed, and where a wounded grazer might separate from the others.
+She returned to the ridge.
 
-She did not need to defeat the herd.
+The herd's tracks divided around a patch of new grass. One path led to the stream; another climbed toward the high meadow. She watched the animals choose the upper route when the sun warmed the lower slope.
 
-She needed to know where its edge would be.
+The same path would be used again.
+
+She began to recognise the order of their movement: the return to the grass after thaw, the slow climb as the lower ground dried, the gathering at the stream before the cold season. She learned where the herd slowed, where the ground narrowed, and where an injured animal might separate.
+
+She could not take the herd.
+
+She could learn its edges.
