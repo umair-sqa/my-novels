@@ -1,6 +1,6 @@
 # Trade, Diplomacy, and Warfare
 
-**Status:** PROVISIONAL WORKING DESIGN  
+**Status:** SELECTED WORKING CANON  
 **Phase:** 3 — Civilizations and Intelligent Species
 
 Civilization connects distant regions through food, materials, labour, information, and risk. Trade and warfare must remain constrained by transport, geography, seasons, and the availability of people and supplies.
@@ -111,12 +111,10 @@ Across 180 years, trade routes and political incentives change. A road that once
 
 The dragon's memory may preserve old route patterns long after the humans who built them are gone. This contrast can reinforce the novel's natural-history perspective.
 
-## 9. Open decisions
+## 9. Remaining detail
 
-- Coinage, weights, and common accounting conventions.
-- Trade routes and major ports.
-- Ship and road technology.
-- The reach and reliability of long-distance messaging.
-- Military organization and typical campaign scale.
-- Specific conflicts that occur during the protagonist's life.
-- Which economic changes directly affect Cinderfall.
+- Individual exchange rates and prices for specific years.
+- Exact shipping schedules and convoy sizes where scenes require them.
+- Detailed military strengths and named conflicts beyond the established Cinderfall chronology.
+
+The selected accounting and currency standard is in [57 — Economy, Currency, and Trade Standards](57-ECONOMY-CURRENCY-AND-TRADE-STANDARDS.md).
