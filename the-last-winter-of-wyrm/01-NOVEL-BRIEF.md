@@ -23,5 +23,5 @@ Power is conditional on the body. Nature outlasts records and legends. Territory
 ## Structure and POV
 A life-stage chronicle, primarily close third-person through the dragon's senses and knowledge. Rare humanoid interludes may document civilizational change or the hunter's research. Use episodic territory arcs and controlled time skips.
 
-## Open decisions
-Dragon species, lifespan, dimensions, reproduction, breath mechanism, geography, other dragons, and final hunter remain undecided.
+## Worldbuilding status
+The foundational decisions are now recorded as selected working canon in [58 — World Atlas and Canonical Rules](58-WORLD-ATLAS-AND-CANONICAL-RULES.md). The seven worldbuilding phases are complete to the level required for detailed chapter planning. Remaining flexibility is limited to scene-specific details such as exact minor settlement populations, local prices, individual dialogue, and incidental characters. No chapter prose has been drafted.
