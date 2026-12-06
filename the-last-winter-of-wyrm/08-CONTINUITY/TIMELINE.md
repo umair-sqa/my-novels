@@ -1,35 +1,42 @@
 # Timeline — Crownfold Reckoning
 
-**Reference:** [44 — Calendar](../44-CALENDAR-CHRONOLOGY-AND-MEASUREMENT.md) and [47 — History](../47-HISTORY-AND-180-YEAR-CHRONOLOGY.md).
+**Active scope:** Revised Chapters 1–20.  
+**Long-life canon:** The protagonist's natural lifespan is at least 3,000 years.  
+**Superseded:** The former CR 612–792 / 180-year life chronology and its final-hunt timeline.
 
-| Date / relative time | Event | Participants | Chapter | Status |
-|---|---|---|---|---|
-| CR 610–611 | Egg develops in thermally stable chamber; Cinderfall fault instability increases | Protagonist, guarding parent | Before 1 | CANON |
-| CR 611–612 | Fault shift and partial collapse destroy nest; guarding parent killed or trapped; one viable egg survives | Protagonist, guarding parent | Before 1 | CANON |
-| CR 612–615 | Hatching, cave survival, thermal pool, empty nest, upper fissure exploration | Protagonist, cave fauna | 1–10 | DRAFTED |
-| CR 616–624 | Surface emergence, flight learning, wolf contest, left-wing injury | Protagonist, fauna | 11–14 | DRAFTED |
-| CR 628–639 | Herd-edge hunting, first substantial kill, storm injury, seasonal circuit, rival avoidance | Protagonist, fauna | 15–19 | DRAFTED |
-| CR 641–642 | Selects Basalt Den; adult-range behaviour and first human traces | Protagonist | 20–21 | DRAFTED |
-| CR 644–645 | Cliff wyvern enters western range; costly contest and flank cut | Protagonist, cliff wyvern | 22–23 | DRAFTED |
-| CR 646–647 | Discovers heat-retaining metal; Brackenford activity expands along ford | Protagonist, residents | 24–25 | DRAFTED |
-| CR 649–651 | CSDC survey and limited Rhyven March charter | Halven Rusk, Sella Marr, CSDC, local council | 26–27 | DRAFTED |
-| CR 653–654 | First raid wounds dragon; she studies ward gradient and exploits one anchor | Protagonist, CSDC guards | 28–29 | DRAFTED |
-| CR 656–671 | Den and hoard development; road predation; seasonal prey stress | Protagonist, CSDC, local residents | 30–34 | DRAFTED |
-| CR 680–710 | Second breach; local archive names; quiet years; major wing injury | Protagonist, CSDC, Nessa Vale | 35–38 | DRAFTED |
-| CR 720–737 | Thermal seam shifts; range contracts; western road traffic declines | Protagonist, Cinderfall residents | 39–41 | DRAFTED |
-| CR 740 | Hoard objects and geological changes reveal decades of accumulation | Protagonist | 42 | DRAFTED |
-| CR 748 | Last great flight across basin; costly landing and prolonged recovery | Protagonist | 43 | DRAFTED |
-| CR 755 | New warden Elian Marr reconstructs evidence from inherited records and fresh signs | Elian Marr, Brackenford clerk | 44 | DRAFTED |
-| CR 762 | Harsh winter hunt succeeds but leaves forelimb strained | Protagonist, herd, wolves | 45 | DRAFTED |
-| CR 764–768 | Joint stiffness, diminished breath reserve, failed launch, sensory decline | Protagonist, local fauna | 46–49 | DRAFTED |
-| CR 770 | Teren Vale assembles CSDC maps, March records, testimony, and physical evidence | Teren Vale, archive specialists | 50 | DRAFTED |
-| CR 782 | Predecessor expedition tests dragon's remaining capabilities; casualties and serious injuries; team withdraws | Rell Vey, field team, dragon | 51 | DRAFTED |
-| CR 789 | Rockfall and altered thermal flow disrupt familiar routes | Protagonist | 52 | DRAFTED |
-| CR 791 | Last large kill restores strength temporarily but leaves dragon exposed during digestion | Protagonist, herd, scavengers | 53 | DRAFTED |
-| CR 792 | Teren Vale's expedition approaches Cinderfall by the southern route | Teren Vale, mixed expedition | 54 | DRAFTED |
-| CR 792 | Dragon detects intruders; first breath discharge; ward redirects one narrow burst but does not stop it | Protagonist, expedition | 55 | DRAFTED |
-| CR 792 | Close confrontation; second breath discharge; dragon breaks prepared barrier; fatal penetrating chest wound damages major vessels and lung root | Protagonist, Teren Vale, expedition | 56 | DRAFTED |
-| CR 792 | Dragon reaches inner chamber and dies through internal bleeding and respiratory failure; final awareness remains sensory | Protagonist | 57 | DRAFTED |
-| CR 792 onward | Scavengers arrive; CSDC, March, and residents dispute salvage and access; den becomes altered habitat | Teren Vale, CSDC, March, Brackenford, fauna | 58 | DRAFTED |
+| Date / relative time | Dragon age | Event | Chapter | Status |
+|---|---:|---|---:|---|
+| CR 610–611 | Egg | Egg develops in a thermally stable nursery; Cinderfall fault instability increases | Before 1 | Background |
+| CR 611–612 | Egg | Fault shift partially collapses the nursery; one guarding adult is trapped and dies; one viable egg survives | Before 1 | Established |
+| CR 612 | 0 | Hatching, failing heat seam, first prey, and escape from the damaged nursery | 1 | Revised draft |
+| CR 612 | 0 | Evades a narrow-bodied tunnel predator using the pool's depth and submerged shelf | 2 | Revised draft |
+| CR 612 | 0 | Learns to catch fish by waiting; injured after approaching larger cave fauna | 3 | Revised draft |
+| CR 612 | 0 | Explores a blind passage, is trapped by a collapse, and escapes through a side route | 4 | Revised draft |
+| CR 612 | Under 1 | Larger scavenger wounds her and displaces her from the first pool pocket | 5 | Revised draft |
+| CR 613 | ~1 | Finds the deeper thermal basin | 6 | Revised draft |
+| CR 613 | ~1 | Survives a ceiling predator's ambush by using deep water | 7 | Revised draft |
+| CR 614 | ~2 | Returns to the collapsed nursery and retrieves a scale from the dead adult | 8 | Revised draft |
+| CR 615 | ~3 | Food and water decline; she reaches the upper fissure and begins surface transition | 9 | Revised draft |
+| CR 615 | ~3 | Feeds on a fallen cave grazer and learns the vulnerability of digestion | 10 | Revised draft |
+| CR 616 | ~4 | Emerges into Cinderfall Basin; first surface encounters | 11 | Revised draft |
+| CR 617–620 | 5–8 | Repeated attempts produce short powered flight and controlled gliding | 12 | Revised draft |
+| CR 621 | ~9 | Wolf pack outmanoeuvres her at a carcass | 13 | Revised draft |
+| CR 624 | ~12 | Encounter with old horned grazer damages left wing membrane | 14 | Revised draft |
+| CR 628 | ~16 | Studies herd patterns and kills a vulnerable straggler | 15 | Revised draft |
+| CR 631 | ~19 | First substantial solo kill; scavenger competition follows | 16 | Revised draft |
+| CR 634 | ~22 | Storm reopens the old left-wing scar; temporary ground-hunting period | 17 | Revised draft |
+| CR 637 | ~25 | Establishes a seasonal hunting circuit and scent-marking pattern | 18 | Revised draft |
+| CR 639 | ~27 | Meets a large quadrupedal competitor in the northern forest | 19 | Revised draft |
+| CR 641 | ~29 | Finds and modifies the three-exit Basalt Den | 20 | Revised draft |
 
-All 58 planned chapters now have expanded manuscript drafts. The chronology is complete at draft level; additional scene expansion, developmental editing, and line editing remain open.
+## Future chronology
+
+The chronology after CR 641 is intentionally OPEN. It must be redesigned around:
+- a natural lifespan of at least 3,000 years;
+- a revised magical growth and senescence model;
+- multiple civilizational eras and generations;
+- long-term ecological and geological change;
+- recurring characters and institutions whose continuity is historically plausible;
+- a final ending earned by the full life history rather than inherited from the former 180-year draft.
+
+Do not reuse dates, ages, or events from the old 58-chapter chronology without explicit recalculation.
