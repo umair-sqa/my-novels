@@ -1,72 +1,80 @@
-# Chapter 06 — The Warm Pool
+# Chapter 6 — The Warm Pool
 
 - **Timeline:** CR 613; age about 1
 - **POV:** Close third-person, limited to the dragon
-- **Location:** Deeper thermal basin
-- **Status:** Expanded manuscript draft
+- **Location:** Deeper Cinderfall thermal basin
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The water grew warmer as the tunnel descended.
+The passage ended in water.
 
-She followed it through a crack in the stone, pushing her head and shoulders into a narrow cleft. The injured shoulder dragged. The torn edge of her wing membrane caught once, then slipped free. Beyond the cleft, the passage opened into a basin lit by pale growths that spread across the ceiling like frost.
+She had followed the warmer current through a crack beneath the western wall. The passage narrowed until her shoulders scraped both sides. Her injured forelimb dragged, and the old bite along the membrane stung whenever the stone caught it. Twice she had to back out and try again with her wings folded tighter.
 
-She stopped at the threshold.
+Then the floor dropped.
 
-The chamber was larger than the pocket she had left. Its ceiling rose beyond the reach of her claws, and the walls curved around a pool that filled most of the floor. Steam rose from the surface in thin threads. The water smelled of minerals, but no longer of rust. A warm current entered through a submerged crack at the far end and spread beneath the surface.
+She slid into a basin and struck the water chest-first.
 
-Small fish moved near the warm stones.
+The cold shock stole her breath. She kicked, found no floor, and surfaced beneath a ceiling crowded with pale growths. Their light trembled across a pool broad enough that she could not see the far wall clearly. Steam rose in thin threads. Somewhere beneath the surface, a current pushed against the stone.
 
-She lowered her head. The water reflected the pale growths in broken lines. When she stepped forward, the surface trembled and the fish scattered beneath the ledges. She withdrew, waited, and watched until they returned.
+She swam for the nearest ledge.
 
-Her belly tightened.
+Her claws found a submerged shelf. She dragged herself up and lay there, sides heaving. The water supported her belly; the warm rock beneath her chest eased the ache in her shoulder. Behind her, the passage remained dark.
 
-She drank first. The warmth spread through her chest, easing the ache beneath her shoulder. She stepped into the shallows, startled by the water's weight against her belly, then crouched until her limbs stopped trembling. The pool was deep enough to hide her, shallow enough to leave the far ledges exposed.
+The scavenger's scent did not reach this far.
 
-A fish brushed her foreclaw.
+She listened.
 
-She snapped too late. Her jaws struck water and closed on nothing. The fish vanished beneath a shelf. She raised her head, coughing, and watched the ripples fade.
+Water clicked against the wall. Small bodies moved beneath the ledge. A faint flutter came from high above, then stopped. She stayed still until her breathing slowed.
 
-The second time she waited.
+A fish crossed the pale patch beneath her muzzle.
 
-She kept her head still and let the water settle around her. A small fish emerged from the shadow of a submerged stone. It moved against the current, paused near her foreclaw, then crossed the pale patch of floor.
+She struck too soon. Her jaws hit water, and the fish vanished beneath a shelf. She snapped again, missed, and sent ripples across the pool. The fish did not return.
 
-She struck down.
+She lowered herself until only her nostrils remained above the surface.
 
-Her claws pinned it against the stone. It writhed between them, slick and strong for its size. She lowered her jaws and bit through the body. The taste was richer than the insects in the old pocket. She swallowed the soft parts and licked the scales from her claws.
+The water settled. A small fish emerged from a crack, holding itself against the current. It moved sideways, then drifted past her foreclaw. She pinned it to the stone and caught it in her jaws before it could wriggle free.
 
-The meal did not fill her, but it was more than the insects.
+The taste was richer than the insects in the old pocket.
 
-She searched the shallows again. The fish had retreated. Along the pool's edge, small crustaceans clung to the submerged ledges. Their shells were hard, but she could crush them between her teeth. Insects gathered where the water met the glowing growths. The basin held several kinds of food, each in a different place.
+She ate slowly. The pool carried the smell of minerals, wet stone, fish, and pale growths. Along the western edge, small crustaceans clung beneath flat stones. On a dry ledge above the water, insects gathered around the glowing folds. The basin held several kinds of food, each in a different place.
 
-She did not take all of it at once.
+She tested them.
 
-The water was warmest near the far crack. There she found fish resting in the current. Near the western wall, crustaceans hid beneath flat stones. The dry ledge above the pool held insects, and its rough surface gave her claws a firm grip. She moved between these places, learning which disturbed the water and which sent the small animals into hiding.
+The crustaceans cracked beneath her teeth. Their shells were bitter, but the soft bodies eased her hunger. The insects scattered when she moved too quickly, so she waited until they returned. The fish gathered near the submerged current, where the water warmed.
 
-The first rest lasted through the dark.
+She learned the basin by moving between those places.
 
-She slept on the dry ledge with one side against the warm stone. The water moved below her. Its sound was constant, but not loud. When she woke, the basin smelled as it had before: minerals, wet rock, fish, and the faint sour trace of small animals.
+Near the far wall, the water was warmest but too deep for her to stand. At the western ledge, she could feed without losing her footing. Beneath the pale growths, insects gathered in clusters. A low shelf gave her a dry place to rest with the pool between her and the passage.
 
-She returned the next day. And the next.
+The first night she slept on the ledge.
 
-The pool became a place of repeated smells and reliable movement. She learned where fish gathered after the water warmed, where crustaceans hid when shadows crossed the surface, and which ledges stayed dry. The scavenger's scent never reached this basin.
+A sound woke her before the next light: a soft tap above the water. She raised her head. The pale growths made broken shadows on the ceiling. One shadow shifted against the current.
 
-Her shoulder closed. The wing membrane healed into a thin pale seam. When she stretched it, the skin pulled but did not split. The bruise beneath her chest faded more slowly, leaving a stiffness that eased after she rested in the warm water.
+She watched until it became still.
 
-The basin changed with the hidden current. Sometimes the pool rose over the lower ledges. Sometimes it dropped, leaving wet trails on the stone. When the water fell, fish gathered in the deeper centre. When it rose, they spread among the submerged cracks.
+The second night she slept farther from the wall.
 
-She began to sleep near the water rather than in the old hollow. At the edge of the pool, the stone held warmth through the long dark. She could rest with her body partly submerged and her head above the surface. The water supported her belly and eased the pressure on her injured shoulder.
+The third day, she found the narrow entrance behind a curtain of mineral growth. It carried the same warm current she had followed into the basin, but the stone around it was smooth and too tight for a large body. She pressed her snout into the opening. The water flowed inward, then returned through a lower crack.
 
-For the first time, hunger did not wake her every few moments.
+A second route.
 
-She did not know the word for refuge. She knew the pool would still be there when she returned.
+She tested it only as far as her head. The passage smelled of deeper water and cold stone. She backed away before her shoulders caught.
 
-On one visit, she found the narrow cleft behind her partly blocked by a fresh fall of grit. She pushed at it with her snout. The stones shifted but did not open. She turned away and searched the chamber for another passage. A shallow channel beneath the western ledge carried a faint current of air, but it narrowed too sharply for her body.
+The pool began to feel familiar. She returned to the same ledges, waited in the same places, and learned how the fish changed their paths when the water rose. Her injured shoulder slowly loosened in the warm shallows. The torn membrane closed, leaving a pale seam that pulled when she stretched it too far.
 
-She returned to the pool.
+One day, the water dropped.
 
-The chamber had two ways in, perhaps more. She knew only the one she had used. She did not need another while the water held food and the ledges held warmth.
+The lower ledge emerged, slick with mineral crust. Fish crowded into the deeper centre. She caught two by waiting where the current narrowed, then dragged them onto the shelf. She ate one and left the other beneath a stone.
 
-She lowered herself into the shallows and watched the fish move through the pale light.
+When she returned after resting, the second fish was gone. Small tracks crossed the damp grit. A sharp smell lingered beneath the shelf.
 
-The pool was not safe because nothing could enter it. It was safe because, for now, she could feed and rest without being forced to fight for every meal.
+The basin was not empty of hunters.
+
+She moved the next meal to a higher ledge and stayed close while she ate. A ripple passed through the pool. She turned toward the ceiling.
+
+The shadow above the water moved again.
+
+This time it did not stop.
+
+She lowered herself into the shallows, watching the dark shape unfold its hooked limbs.
