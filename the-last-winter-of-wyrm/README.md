@@ -45,3 +45,7 @@ No gods, divine intervention, reincarnation, game systems, levels, cheat skills,
 - [Phase 2 completion register](23-PHASE-2-ECOLOGY-REGISTER.md)
 
 **Phase 2 conceptual framework:** drafted. Quantitative ecology and author approval remain open.
+
+- [24 — Research Sources and Design Rationale](24-RESEARCH-SOURCES-AND-DESIGN-RATIONALE.md)
+
+**Research-informed Phase 2 decisions:** selected and documented; quantitative ecosystem validation remains outstanding.
