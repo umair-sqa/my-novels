@@ -9,13 +9,13 @@
 
 The first thing the wind took was her scent.
 
-She had reached the upper ledge before the light strengthened. The opening behind her was narrow, warm, and familiar. Ahead, the ravine fell away beneath a sky so bright that she lowered her head and blinked against it.
+She reached the upper ledge before the light strengthened. The opening behind her was narrow, warm, and familiar. Ahead, the ravine fell away beneath a sky so bright that she lowered her head and blinked against it.
+
+The scale from the nursery rested between her teeth. She set it in a dry crack beside the entrance, beyond the reach of runoff, then crouched close to the stone.
 
 Wind moved across the ledge.
 
 It carried grass, water, flowers, dung, wet soil, and the musk of animals. The smells came together, separated, and vanished before she could follow them. In the dungeon, scent stayed trapped between walls. Here it scattered.
-
-She crouched close to the stone.
 
 Below, a stream cut through the basin. Trees lined its banks. Beyond them, grassland climbed toward broken ridges. The far wall was marked with shelves and dark cracks. No ceiling closed the space. The light came from everywhere.
 
