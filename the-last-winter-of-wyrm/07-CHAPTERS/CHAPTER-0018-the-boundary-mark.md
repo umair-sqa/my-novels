@@ -3,56 +3,62 @@
 - **Timeline:** CR 637; age about 25
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Cinderfall basin, stream and ridge circuit
-- **Status:** Expanded manuscript draft
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-She returned to the same places until their scents became familiar.
+The same paths began to meet.
 
-The stream crossing held fish in the warm months. The thorn slope sheltered small grazers. The ridge saddle caught the morning wind. A stand of old trees offered shade and a dry hollow beneath their roots. Between them lay the paths she used to hunt, rest, drink, and move without crossing the open valley.
+The stream crossing held fish when the water warmed. The thorn slope sheltered small grazers. The ridge saddle caught the morning current, and the old trees offered shade beneath their roots. She had used each place before, but now she moved between them in a pattern.
 
-She learned the basin by repetition.
+The route changed with the season.
 
-The fish appeared after the first warm days. The herd returned when the upper grass grew. Birds nested in the thorn trees before the heavy rains. In the lean months, snow closed the highest passes and drove smaller animals toward the stream.
+After thaw, she followed the stream. When the lower grass dried, she climbed toward the herd's upper paths. During the rains she used the tree belt, where branches broke the wind. In the cold months she returned to the warm stone above the stream.
 
-She did not travel the same route every day. The left wing still stiffened in cold weather, and a long flight after rain could pull at the scar. She walked when the wind was wrong, climbed when the ground offered a safer path, and glided only when the air could carry her to a known landing place.
+The left wing decided some of the choices for her. The scar tightened in cold air and pulled after long flights. She walked the lower paths when the wind was wrong and glided only when the landing place was familiar.
 
-The places became linked.
+Other animals began to change their routes.
 
-A warm stone above the stream led to a narrow shelf. The shelf overlooked the thorn slope. From there she could reach the ridge saddle in two glides, then descend toward the old trees. The route let her move between water, prey, and shelter without crossing the open grass.
+A foxlike hunter stopped using the pass beneath the warm stone. Two wolves crossed the stream farther downstream. The herd still moved through the grass, but it avoided the narrow saddle when her scent was fresh.
 
-She began to leave marks.
+She noticed because she returned.
 
-Her claws scored the bark of a fallen tree. Her cheek rubbed against a warm stone. She scraped loose soil from a narrow pass and left the scent of her body along the edge. The marks did not make the land hers in any absolute sense. Other animals still crossed. Wolves still hunted. The herd still moved when it needed.
+One morning, unfamiliar tracks crossed the stream.
 
-But the familiar predators learned to avoid the strongest scent.
+They were deeper than the foxlike hunter's, with a dragging line between some prints. The smell was old but strong: musk, wet fur, and a mineral tang. She followed the trail toward the old trees.
 
-A foxlike hunter stopped using the path beneath the warm stone. A pair of wolves began to cross the stream farther downstream. The changes were small. She noticed them because she returned often.
-
-One morning, a rival's tracks appeared near the stream.
-
-They were larger than the foxlike hunter's, smaller than the bear-shaped scavenger that sometimes crossed the upper slopes. One hindfoot dragged through the mud, leaving a broken line between the prints. The scent was old but strong enough to follow.
-
-She moved along the trail.
-
-It led to a den beneath the roots of the old trees. The entrance was low and partly hidden by fallen branches. She stopped downwind and listened. A faint movement came from within, followed by the smell of fur and old meat.
+The tracks led to a den beneath the roots. The entrance was low and partly hidden by fallen branches. She stopped downwind. A faint movement came from within, followed by the smell of old meat.
 
 She did not enter.
 
-The rival might be inside. The den might have a second exit. The roots and narrow passage would prevent her from turning quickly.
+The den could hold more than one body. The roots and narrow passage would prevent her from turning quickly. She walked to the entrance stone and scraped it with one foreclaw.
 
-She walked to the entrance stone and scraped it with one foreclaw. Then she rubbed her cheek against the bark above it, leaving a fresh scent. She moved away without waiting.
+Then she rubbed her cheek against the bark above it.
 
-The tracks did not return for a time.
+The scent remained when she moved away.
 
-Her range had grown wider than the nursery's entire world. She could cross from stream to ridge in a morning, but she did not fly every journey. The left wing still stiffened in cold weather. She used the ground when the wind was wrong.
+The tracks did not return for several days. When they did, they stopped at the stream and turned north. She followed only far enough to learn the direction.
 
-The marks became part of her movement. She refreshed some after rain and ignored others when the route no longer mattered. A mark near the stream faded quickly because water crossed the stone. The scent on the fallen tree lasted longer beneath its dry bark. The scrape at the pass remained visible even after the smell weakened.
+Her own route had become familiar to other noses. The scent on the warm stone warned smaller hunters away. The scrape at the pass marked a place she used often. The stream crossing carried too much water to hold a lasting mark, so she refreshed the fallen tree and the dry wall above it.
 
-She learned the seasonal order of the basin: the fish runs, the herd's return, the nesting birds, the lean months when snow closed the upper passes. Her body answered each change with hunger or rest.
+A rainstorm erased most of the scent.
 
-When a new predator crossed the ridge, she found its tracks near the warm stone. She followed only far enough to learn its direction. It had not entered the denning hollow. She left a mark at the pass and returned to the stream.
+The foxlike hunter returned to the warm stone. It approached the stream, stopped beneath the old mark, and moved on. She watched from the ridge. She did not chase it. The animal was small, and the stream was full of fish.
 
-The boundary marks were not a wall.
+She descended after it had gone and rubbed her cheek against the stone again.
 
-They were a memory written where other noses could read it.
+The mark was not a wall. It did not stop every animal. It made some pause, some turn aside, and some return only when the scent had faded.
+
+Her range was larger than the nursery passages and more complicated than the pool basin. It held food, water, shelter, and places where the wind could carry her. The paths between them were more important than any single boundary.
+
+She began to notice when a route changed.
+
+A fallen tree blocked the lower stream path. A new crack opened beneath the ridge. The herd crossed farther east after the grass grew thin. Each change altered the route she used.
+
+She adjusted.
+
+At the end of the warm season, she returned to the stone above the stream. The old scent had almost vanished. She rubbed her cheek against it, then settled on the shelf and watched the water move below.
+
+The basin did not belong to her in the way a body belonged to itself.
+
+But she had learned its paths, and other creatures had begun to learn hers.
