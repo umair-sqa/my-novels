@@ -3,50 +3,90 @@
 - **Timeline:** CR 641; age about 29
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Cinderfall western escarpment
-- **Status:** Expanded manuscript draft
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The den had three ways out.
+The first entrance was wide enough to turn around in.
 
-She found the first entrance while following a warm current along the western escarpment. The opening sat above the basin on a sloping shelf, wide enough for her shoulders and wings. The second descended into a narrow crack that carried warm air from beneath the mountain. The third was a high fissure, too tight for the largest predators but wide enough for her shoulders if she folded her wings.
+She found it above the western basin, where a warm current slipped along the escarpment and rose from a crack in the rock. The opening sat beneath a sloping shelf. Its floor was dry, and the stone held the day's warmth.
 
-She tested each entrance before sleeping.
+She stopped outside.
 
-The chamber itself was dry. Basalt walls held the day's warmth after the sun had left the slope. A shallow basin collected rainwater. The ceiling was high enough for her to turn without striking her wings, and the floor sloped toward a drain. No fresh predator scent marked the inner wall.
+The air carried old bat scent, dust, and a faint trace of fox. No fresh large predator smell. She lowered her head and listened.
 
-She entered through the broad shelf and circled the chamber.
+A soft clicking came from within.
 
-A bat colony clung to a high crack. Their smell was sharp but familiar. They scattered when she lifted her head, then returned when she settled. The floor held old bones and the dry remains of insects. No large animal had used the chamber recently.
+She entered.
 
-She moved deeper.
+The chamber widened beyond the first bend. Basalt walls curved around a dry floor, and the ceiling rose high enough for her to lift her wings without striking stone. A shallow basin had collected rainwater near the inner wall. The floor sloped toward a narrow drain.
 
-The warm-air crack was narrow. She pushed her muzzle inside and felt the current against her nostrils. It rose from below, steady but faint. The high fissure carried cooler air from the ridge. The two currents met near the chamber's centre, where the stone remained dry.
+She circled once.
 
-She rested there.
+The clicking came from a crack above. Bats clung to the ceiling, their bodies packed into the dark. They stirred when she raised her head, then settled again when she lowered it.
 
-The den was not warm enough to replace the thermal basin, but it held heat longer than the exposed shelves. The walls blocked the worst of the wind. The three entrances gave her more than one way to leave if a predator came through the broad opening.
+The den had two other openings.
 
-She returned the next day.
+One was a narrow crack near the floor. Warm air breathed from it, rising from beneath the mountain. The other was a high fissure on the far wall, too tight for a large predator but wide enough for her shoulders if she folded her wings.
 
-The first change was small. She dragged a flat stone toward the inner wall and placed it where the floor stayed warm. The stone shifted under her weight. She pushed it again until it rested against the wall. Then she carried a cluster of bones inside and left them near the entrance.
+She tested each route.
 
-The smell brought scavengers.
+The low crack descended into darkness. The air was warm but carried a mineral smell that made her throat tighten. She did not enter far. The high fissure opened onto a ledge above the ravine. Wind passed through it in a steady stream.
 
-A foxlike animal appeared at the broad opening. She lifted her head. It froze, then retreated. She dragged the bones farther inside and pushed loose grit across the entrance to disturb the tracks.
+Three ways out.
 
-The den did not make her safe. It made her harder to surprise.
+She returned to the centre of the chamber and settled where the currents met. The floor was dry. The stone held heat after the sun left the escarpment. The main entrance gave her room to spread her wings before climbing, and the high fissure offered a second exit if something entered from below.
 
-She spent the next seasons learning the air around it. A thermal rose from the southern cliff in the morning. A crosswind struck the upper shelf in late afternoon. The high fissure stayed cool even in summer. She used the first entrance for flight, the second for shelter during storms, and the third when a scent at the main opening warned her to remain hidden.
+She slept there.
 
-She tested the floor after heavy rain. Water entered through a narrow seam, but the slope carried it toward the drain. She moved the resting stone away from the damp patch. She scraped loose grit from the second entrance so that her claws could find purchase in the dark.
+A sound woke her before the next light.
 
-The chamber changed as she used it.
+Claws clicked at the main entrance.
 
-A smooth place formed beneath her chest where she rested. Her claws scored the floor near the broad entrance. The scent of her body gathered along the inner wall. She began to recognise the den by its sounds: the low echo near the high fissure, the hollow tap of a claw against the resting stone, the faint rush of air through the warm crack.
+She lifted her head. The fox scent grew stronger. A small hunter appeared at the edge of the chamber, nose low, drawn by the bat droppings and old bones. It froze when it saw her.
 
-Her body had nearly reached subadult size. The wings could carry her across the basin, but takeoff still demanded a slope or a strong headwind. Her scarred left membrane remained less flexible than the right. The den's broad entrance gave her room to open the wings before climbing.
+She rose.
 
-At night she rested with her head toward the high fissure.
+The animal retreated, but did not leave. It waited outside, watching the entrance.
 
-The den was not a nest. It was not a birthplace. It was the first place she had chosen and improved, and the first place whose routes she knew well enough to sleep without waking at every sound.
+She moved toward it. Her wings opened enough to fill the passage. The hunter slipped away down the slope.
+
+She returned to the chamber and dragged a cluster of old bones farther inside. The scent had attracted the animal. She pushed loose grit across the entrance and scraped the floor where its tracks had crossed.
+
+The den was not safe because it had walls.
+
+It was useful because she could change it.
+
+Over the next seasons she learned the currents. The southern entrance warmed first after sunrise. The high fissure stayed cool, even in summer. The low crack carried heat from below but sometimes smelled of sulphur and damp stone. She used it only when the air was steady.
+
+She moved a flat stone toward the inner wall and placed it where the floor held warmth. The stone shifted beneath her chest. She pushed it again until it rested against the basalt. She returned to it after long flights and heavy meals.
+
+The rain basin overflowed during the first storm. Water ran across the floor and collected near the resting stone. She moved the stone away from the damp patch and scraped a shallow channel toward the drain. The next rain passed without flooding the centre.
+
+Her scent gathered along the inner wall. Claw marks formed near the main entrance. The bats learned to settle again after she moved through the chamber. The foxlike hunter stopped approaching the opening.
+
+The stranger's tracks appeared on the western slope one season later.
+
+She found them before entering the den. The predator had crossed the lower shelf and paused beneath the main entrance. Its scent lingered on the stone.
+
+She climbed to the high fissure and watched the slope from above.
+
+The stranger emerged between the trees. It lifted its head toward the den, then moved along the escarpment without approaching the entrance.
+
+She did not descend.
+
+The den had more than one way out. She could leave without crossing the stranger's path. She waited until its scent moved downwind, then returned through the main entrance.
+
+The chamber held the warmth of the day.
+
+She lay on the flat stone and folded her wings. The scarred left membrane rested against her side. Outside, the basin changed with the wind: herd scent from the grassland, water from the stream, and the stranger's musk fading among the trees.
+
+The nursery had been a place she was born.
+
+The pool had been a place she survived.
+
+This chamber was different. She had found it, tested it, altered it, and learned its sounds. Its three exits connected to routes she knew. Its warmth remained after the sun went down.
+
+She slept without facing the entrance.
+
+By morning, the den smelled of her.
