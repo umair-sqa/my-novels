@@ -9,7 +9,7 @@
 
 The stranger had crossed the stream without drinking.
 
-She found the tracks in fresh mud beneath the northern ridge. They were deep, widely spaced, and marked by a dragging line where one hindfoot had passed. The smell was stronger than before: musk, wet fur, old blood, and a faint mineral tang.
+She found the tracks in fresh mud beneath the northern ridge. They were deep, widely spaced, and marked by a dragging line where one hindfoot had passed. The smell was the same mineral-edged musk she had noticed near the old trees and the carcass slope: wet fur, old blood, and a faint tang of stone.
 
 The trail led to a carcass between the pines.
 
