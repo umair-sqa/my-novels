@@ -3,78 +3,92 @@
 - **Timeline:** CR 624; age about 12
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Cinderfall ridge saddle
-- **Status:** Expanded manuscript draft
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The horned grazer did not run.
+The old male stood between her and the herd.
 
-She had followed the herd along a ridge for half a day, waiting for an animal to stray. The wind shifted twice. The herd kept together. At last an old male turned toward her, lowering its head until the long horns pointed at her chest.
+She had followed the animals along the ridge for half a day. The wind carried their scent uphill, and the narrow saddle forced them to pass within reach of the high shelves. She had waited for a young animal to stray.
 
-She backed away.
+None had.
 
-The male advanced.
+At the rear walked an old male with one uneven step. Its horns swept forward from a broad skull. The tips were worn pale, and old scars crossed its muzzle. It moved more slowly than the herd but did not fall behind.
 
-Its shoulders were high and heavy. The horns swept forward from its skull, worn pale at the tips. Old scars crossed its muzzle. It had survived enough seasons to recognise the shape of a hunter approaching from above.
+When she descended toward the saddle, it turned.
 
-She spread her wings and hissed.
+The male lowered its head.
 
-The sound moved through the ridge, but the grazer did not yield. It stamped once, scattering grit. The herd behind it shifted toward the far slope, calves pressed between the adults.
+She spread her wings and hissed. The herd shifted behind it, calves pressed between the larger bodies. The male stamped once. Grit jumped beneath its hoof.
+
+She moved to the side.
+
+The male followed.
+
+She expected it to retreat when she opened her wings fully. Instead it advanced, keeping the horns pointed toward her chest. The herd moved away behind it.
+
+She lunged.
 
 The male charged.
 
-She launched sideways.
+She launched sideways. The horns struck the rock where she had been and broke a pale chip from the ridge. She landed beyond its shoulder and snapped at the flank. Her teeth caught hide, but not deeply.
 
-The horns struck the rock beneath her and threw chips into the air. She landed hard, turned, and snapped at its flank. Her teeth found hide but not a hold. The grazer pivoted faster than its size suggested. Its hindquarters swung toward her, and one hoof struck her shoulder.
+The male pivoted.
 
-She stumbled.
+Its hindquarters struck her chest. She stumbled, and the force drove air from her lungs. She spread her wings to recover, but the left membrane tightened in the cold wind.
 
-The male turned again. She spread her wings to make herself broader, but the left membrane pulled when she opened it fully. She stepped backward, trying to reach the slope where the wind rose.
+The male charged again.
 
-The grazer followed.
+She tried to rise into the air. Her hindfeet pushed against loose grit, and the launch failed. The horns swept beneath her wing. One caught the base of the membrane and drove upward.
 
-It charged a second time. She moved toward the higher stone, but her footing slipped on loose grit. One horn caught the base of her left wing and drove upward.
+Pain tore across the left side.
 
-Pain tore through the membrane.
+She screamed and struck with her foreclaws. One claw raked the male's muzzle. Blood darkened the pale hair above its nose. The animal jerked away, then retreated toward the herd.
 
-She screamed and struck with her foreclaws. One claw raked the grazer's muzzle. The animal jerked away, blood darkening the pale hair above its nose. It stumbled, then retreated toward the herd.
+She did not follow.
 
-She did not pursue.
+The wing hung unevenly. A tear ran from the outer membrane toward the joint, missing the main support but splitting the skin along several old veins. When she tried to open it, the damaged edge fluttered and pulled against the shoulder.
 
-The wing hung unevenly. A long tear ran from the outer membrane toward the joint, missing the main support but leaving the skin loose. When she tried to spread it, the torn edge fluttered and pulled against the shoulder. She folded it close and lowered herself onto the stone.
+She lowered herself onto the ridge.
 
-The herd moved away.
+The herd moved away. The old male remained at the rear until the others reached the far slope. It shook its head once, then followed them. The blood on its muzzle dried dark.
 
-The old male remained at the rear until the others reached the next rise. It shook its head once, then followed them. The blood on its muzzle dried dark.
+She tried to stand.
 
-She stayed beneath a rock lip until the pain eased enough for her to move. The nearest shelter was a narrow shelf below the ridge. She descended on foot, placing each forelimb carefully. The damaged wing dragged against the ground when the slope narrowed. She lifted it as much as she could, but the movement made the torn membrane sting.
+The left forelimb folded beneath her.
 
-At the shelf, she drank from a shallow rain pool and settled with the injured side against the warm stone.
+She stayed where she was until the pain eased enough to move. The nearest shelter lay below the saddle, beneath a rock lip. She descended on foot, placing each forelimb carefully. The damaged wing dragged when the slope narrowed. Twice she stumbled. Once she struck the torn membrane against stone and had to stop until the pain passed.
+
+At the shelf, she found a shallow rain pool and drank. The water tasted of dust. She settled with the injured side against warm rock.
+
+The storm came that night.
+
+Rain struck the ridge and ran beneath the overhang. She shifted whenever water reached the torn edge. The membrane swelled, and the new tear stung when she tried to clean it. She could not reach the whole wound with her tongue.
 
 For many days she did not fly.
 
-The first attempt to open the wing ended in a sharp pull that made her recoil. She licked the torn edge and kept the membrane folded. She hunted small prey along the ridge and scavenged what the ravens left. When the wind brought the herd's scent, she watched from below rather than following.
+She hunted small prey along the lower slope. When the herd's scent came from above, she watched from cover rather than following. A carcass left by scavengers gave her enough food to avoid a risky hunt, but the wolves found it too. She retreated before they could surround her.
 
-The injury changed the way she moved. The winged forelimb had to support her weight when she climbed, but the membrane pulled whenever she placed it too far forward. She learned to turn with her body rather than pivot sharply on the injured side. She used the ground when she could and chose slopes that did not require a long leap.
+The wing closed slowly.
 
-The tear closed slowly.
-
-New skin drew across the wound, pale and tight. When she stretched the wing, the membrane pulled but did not split. The joint remained stiff after rest, and cold air made the scarred edge tighten.
+New skin drew across the tear, pale and tight. The scar crossed the membrane in a branching line. When she stretched the wing, the skin pulled at the shoulder. Cold made it worse.
 
 She tested the wing on a low slope.
 
-The first launch failed. Her hindfeet pushed, but the left side opened late. She slid down the stone and stopped before the ledge. She rested, waited for a stronger headwind, and tried again.
+The first launch failed. Her hindfeet pushed, but the left side opened late. She slid down the stone and struck her hip.
 
-This time the air caught both wings, though the left one trembled. She crossed a short gap and landed heavily on the far side.
+She rested until the wind steadied.
+
+The second attempt carried her across a short gap. She landed heavily, forelimbs taking most of the impact. The scar held, but the shoulder trembled.
 
 She could still fly.
 
-She could not trust the wing in the same way.
+She could no longer trust the wing to answer every movement.
 
-The old male survived. Its tracks appeared with the herd the next season, horns still high. A pale scar crossed its muzzle where her claw had struck. She smelled it before she saw it and watched the herd from a distant shelf.
+The old male survived. Its tracks appeared with the herd the next season, and the pale scar on its muzzle carried her scent. She watched it from a distant shelf. It lowered its head when the wind changed, then moved with the herd into the grass.
 
 She did not approach.
 
-The horns had not been food. The herd had not been a single body to scatter. The old male had defended its place and driven her from it.
+The ridge had not been a place to take a meal. It had been a place the herd could defend.
 
-She remembered the shape of them.
+The scar remained when the pain faded.
