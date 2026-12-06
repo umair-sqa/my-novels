@@ -1,7 +1,7 @@
 # Regional Food Webs — Vaelora
 
-**Status:** PROPOSED ECOLOGICAL CANON  
-**Scope:** Representative food webs for all five continents and the Cinderfall Basin. Species names are working names pending approval.
+**Status:** SELECTED WORKING ECOLOGICAL CANON  
+**Scope:** Representative food webs for all five continents and the Cinderfall Basin. Species names are selected working names; revise only if the author requests it.
 
 ## Ecological rules
 
