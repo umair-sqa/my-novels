@@ -1,6 +1,6 @@
 # Fauna Catalogue — Ordinary and Magical Species
 
-**Status:** PROPOSED SPECIES BASELINE  
+**Status:** SELECTED WORKING SPECIES BASELINE  
 **Naming:** Common names are working names. Scientific taxonomy can be added later if the story needs it.
 
 ## 1. Ordinary fauna
@@ -52,7 +52,7 @@ Magical fauna are organisms whose anatomy or metabolism is adapted to persistent
 
 ## 3. Cinderfall cave community
 
-The cave food web is based on fungal growth, microbial films, bat-like cave roosting species, insects, and detritus carried in by water or animals.
+The cave food web is based on fungal growth, microbial films, cave-roosting species, insects, and detritus carried in by water or animals.
 
 **Base resources:** microbial films, cave fungi, roots entering fissures, droppings, carcass fragments, and flood-borne organic matter.
 
@@ -60,7 +60,7 @@ The cave food web is based on fungal growth, microbial films, bat-like cave roos
 
 **Predators:** ember stoats, cave snakes, larger cave hunters, and opportunistic surface predators entering through open passages.
 
-The cave cannot support a large population of giant predators without a substantial food supply from outside or a documented elemental energy pathway.
+The cave cannot support a large population of giant predators without a substantial food supply from outside or a documented elemental energy pathway. The connected nursery chambers are modelled to produce 180–250 kg/year of edible small-fauna biomass in an ordinary year.
 
 ## 4. Species entry template
 
@@ -75,3 +75,5 @@ For every new species, record:
 - Migration or seasonal movement.
 - Elemental traits and physiological costs.
 - Relationship to the dragon and humanoid settlements.
+
+For the core Cinderfall prey and predator species, use [28 — Cinderfall Fauna Life History](28-CINDERFALL-FAUNA-LIFE-HISTORY.md) as the numerical reference.
