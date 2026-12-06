@@ -1,11 +1,13 @@
 # Continuity Ledger
 
-- Draft chapters completed: 0
-- Current life stage: Hatchling — not yet drafted
+- Draft chapters completed: 21 (first-draft status; not yet line-edited)
+- Current life stage: Young adult; age approximately 30 at end of Chapter 21
 - Protagonist: female thermal/lithic true dragon
 - Hatch year: CR 612
 - Planned death: CR 792, approximately age 180
-- Current age, mass, health, location, energy state, den, and territory in prose: Not established; no chapters drafted.
+- Current location: Basalt Den, western Cinderfall escarpment
+- Current territory: Cinderfall Basin core range; stream, grassland, wooded slope, ridge saddle, thermal routes
+- Current physical condition: Subadult-to-young-adult; nearly adult size but still gaining mass; scarred left wing membrane with reduced flexibility; healed superficial forelimb and shoulder wounds; no breath weapon use established.
 
 ## Biology — planning baseline
 | Attribute | Current value | Status |
@@ -19,9 +21,9 @@
 | Breath | Incendiary aerosol; 8–12 m; 1–2 second bursts; 2–3 before depletion | SELECTED WORKING CANON |
 | Incubation / clutch | 14–18 months / 1–2 eggs | SELECTED WORKING CANON |
 | Parental care | Nest guarding and 2–4 years post-hatching | SELECTED WORKING CANON |
-| Wing condition | Intact at hatching; development tracked in chapter plans | OPEN until drafted |
-| Breath reserves | Limited; recovery takes days after heavy use | SELECTED WORKING CANON |
-| Injuries / scars | None established at hatching | OPEN until drafted |
+| Wing condition | Left membrane scar from juvenile accident, reopened by storm and healed with reduced flexibility | ESTABLISHED CHAPTERS 14, 17 |
+| Breath reserves | Limited; recovery takes days after heavy use | SELECTED WORKING CANON; not yet used |
+| Injuries / scars | Healed forelimb bite, shoulder wound, rib bruise, hindleg bite, hip impact; lasting left-wing scar | ESTABLISHED CHAPTERS 1–17 |
 
 ## World and political baseline
 | Item | Selected value |
@@ -39,10 +41,16 @@
 |---|---|---:|---|
 | Final incubation | Fault shift and chamber collapse; guarding parent killed or trapped | Egg | Before 1 |
 | Hatching | Protagonist emerges | 0 | 1 |
-| Nursery departure | Cave prey supply no longer meets growth needs | About 3 | 9–11 |
-| Adult range formation | Stable core den and seasonal routes develop | 30–44 | 21–30 |
+| Early survival | Pool pocket, scavenger conflict, thermal basin, empty nest | 0–2 | 2–8 |
+| Nursery departure | Cave prey supply declines; upper fissure explored | About 3 | 9–10 |
+| Surface emergence | First open air and weather | About 4 | 11 |
+| Flight development | Gliding, early powered flight, wing injury | 5–8 | 12–14 |
+| Juvenile hunting | Herd-edge hunting, first substantial carcass, rain injury | 16–22 | 15–17 |
+| Range formation | Seasonal circuit and competitor avoidance | 25–27 | 18–19 |
+| First stable den | Basalt Den selected and improved | About 29 | 20 |
+| Adult range formation | Cinderfall core territory established; first human tracks detected | About 30 | 21 |
 | Prime begins | Peak adult condition | About 45 | 31 |
-| Senescence | Recovery, joints, and flight performance gradually decline | 126–150 | 46 onward |
+| Senescence | Recovery, joints, and flight performance decline | 126–150 | 46 onward |
 | Hunter archive | Records and field study accumulate | 155–165 | 50 |
 | Final confrontation | Prepared expedition exploits accumulated limitations | About 180 | 54–58 |
 
@@ -51,22 +59,21 @@
 |---|---|---|---|
 | Cinderfall adult range | 224.5 t standing prey biomass; 37 t annual edible prey production | 14 wolves, about 7 lynx, 2 cliff wyverns, mesopredators, winter bottlenecks | SELECTED WORKING CANON |
 | Cinderfall Wild Dungeon nursery | 180–250 kg/year edible small-fauna production | Flood, collapse, cave snakes, ember stoats, gas pockets | SELECTED WORKING CANON |
+| Thermal basin | Small fish, crustaceans, insects, warm water, glow-growth | Ceiling ambush predator; declining prey abundance | ESTABLISHED CHAPTERS 6–9 |
+| Surface range | Herds, small grazers, birds, fish, carrion; seasonal routes | Wolves, large terrestrial rival, horned herd defenders, weather, scavengers | ESTABLISHED CHAPTERS 11–21 |
 
 ## Named human and nonhuman cast
-See [53 — Cinderfall People and Organizations](../53-CINDERFALL-PEOPLE-AND-ORGANIZATIONS.md). Names and roles are selected working canon; no character has yet appeared in drafted prose.
+No named humanoid character has appeared on-page by Chapter 21. Boot-shaped tracks and scents of worked leather, metal, and smoke are first detected near the den at the end of Chapter 21. Do not identify their owners until later scenes establish them.
 
 ## Hoard
-| Object | Acquisition | Function | Location | Condition |
-|---|---|---|---|---|
-
-Populate after chapter plans or drafts establish objects. Do not invent a complete hoard inventory in advance.
+No hoard has been established. Bones and environmental debris are not a curated hoard.
 
 ## Human knowledge
 | Group / person | Known facts | Misconceptions | Last update |
 |---|---|---|---|
-| Cinderfall residents | Local losses, tracks, altered animal movement | Cause and size initially uncertain | Pre-survey |
-| CSDC | Surveyed dungeon passages, ward incidents, raid damage | Early range and intelligence estimates incomplete | CR 647 onward |
-| Late archive | Multi-generational reports and physical evidence | Records conflict and contain bias | CR 767 onward |
-| Final expedition | Inferred routes, age-related limitations, breath costs | Cannot know the dragon's private thoughts or exact physiology | CR 792 |
+| Cinderfall residents | No direct on-page contact yet; distant tracks and valley movement detected by dragon | Not established | End Chapter 21 |
+| CSDC | Not yet introduced in drafted chapters | Not established | Planned CR 647 onward |
+| Late archive | Not yet introduced | Not established | Planned CR 767 onward |
+| Final expedition | Not yet introduced | Not established | Planned CR 792 |
 
 After each drafted chapter, replace planning-only values with what actually happens in the text. Never silently erase history.
