@@ -23,7 +23,6 @@ A true dragon lives through its complete life cycle in a dungeon-based magical e
 No gods, divine intervention, reincarnation, game systems, levels, cheat skills, arbitrary power-ups, or humanoid transformation.
 
 ## Worldbuilding — Phase 1
-
 - [Physical world atlas](11-PHYSICAL-WORLD.md)
 - [Climate and seasons](12-CLIMATE-AND-SEASONS.md)
 - [Elemental energy geography](13-ELEMENTAL-ENERGY-GEOGRAPHY.md)
@@ -35,7 +34,6 @@ No gods, divine intervention, reincarnation, game systems, levels, cheat skills,
 **Scaled visual maps:** still required for exact travel and spatial continuity.
 
 ## Worldbuilding — Phase 2: Ecology and Creatures
-
 - [Regional food webs](17-REGIONAL-FOOD-WEBS.md)
 - [Ordinary and magical fauna catalogue](18-FAUNA-CATALOGUE.md)
 - [Apex predators and competitors](19-APEX-PREDATORS-AND-COMPETITORS.md)
@@ -43,9 +41,12 @@ No gods, divine intervention, reincarnation, game systems, levels, cheat skills,
 - [Werewolf and vampire biology](21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md)
 - [Reproduction, competition, and migration](22-REPRODUCTION-COMPETITION-AND-MIGRATION.md)
 - [Phase 2 completion register](23-PHASE-2-ECOLOGY-REGISTER.md)
+- [Research sources and design rationale](24-RESEARCH-SOURCES-AND-DESIGN-RATIONALE.md)
+- [Cinderfall carrying capacity](25-CINDERFALL-CARRYING-CAPACITY.md)
+- [Dragon growth and energy budget](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md)
+- [Life-history chronology and age anchors](27-PHASE-2-CHRONOLOGY-AND-LIFE-ANCHORS.md)
+- [Cinderfall fauna life history](28-CINDERFALL-FAUNA-LIFE-HISTORY.md)
 
-**Phase 2 conceptual framework:** drafted. Quantitative ecology and author approval remain open.
+<status>Phase 2 complete — selected working canon</status>
 
-- [24 — Research Sources and Design Rationale](24-RESEARCH-SOURCES-AND-DESIGN-RATIONALE.md)
-
-**Research-informed Phase 2 decisions:** selected and documented; quantitative ecosystem validation remains outstanding.
+The biological and ecological baseline is complete for detailed chapter planning. Its quantitative values are fictional planning estimates, not empirical measurements. The scaled maps remain a separate Phase 1 cartographic task.
