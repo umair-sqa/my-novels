@@ -75,4 +75,30 @@ She approached it once more after several sleeps, but did not strike. The hum be
 
 The passage remained theirs for now.
 
+The next time she approached the barrier, she did not strike it.
+
+She came through the lower fissure and stopped where the cold pressure weakened. The blocks still carried the scent of mortar. The metal frames had been reinforced, and the dead humming point had been replaced. A fresh line of dust marked where the creatures had tested the floor.
+
+She listened.
+
+Footsteps moved beyond the wall. One set crossed the passage and stopped near the gap. Another moved farther away. The voices were quieter than before.
+
+She lowered her head and smelled food.
+
+The creatures had stored meat somewhere beyond the barrier. The scent was faint, but it travelled through the cracks. She moved closer until the hum sharpened, then backed away. Her shoulder tightened where the first pulse had struck.
+
+A loose stone lay near the side passage. She pushed it forward with her snout. It rolled toward the barrier and stopped before reaching the humming objects.
+
+The ward did not answer.
+
+She waited, then nudged it again. This time the stone crossed the edge of the field. A faint pulse moved through the floor. The nearest anchor brightened, but the barrier remained still.
+
+She withdrew.
+
+The creatures had changed the wall after the first attack. They had also changed the space around it. The direct route was harder to use, and the side passage was watched more often.
+
+She returned to the den and rested beside the warm shelf. The shoulder wound had closed, but the muscle beneath it remained stiff. She could not afford another full impact against the barrier.
+
+The wall remained in place. She would have to learn it before she tried again.
+
 She had tested the wall with strength and found that strength alone was not enough.
