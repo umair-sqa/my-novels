@@ -9,7 +9,7 @@
 
 The passage ended in water.
 
-She had followed the warmer current through a crack beneath the western wall. The passage narrowed until her shoulders scraped both sides. Her injured forelimb dragged, and the old bite along the membrane stung whenever the stone caught it. Twice she had to back out and try again with her wings folded tighter.
+She had followed the warmer current through a crack beneath the western wall. The passage narrowed until her shoulders scraped both sides. Her injured left forelimb dragged, and the torn edge of its wing membrane caught once, then slipped free. Twice she had to back out and try again with her wings folded tighter.
 
 Then the floor dropped.
 
@@ -19,7 +19,7 @@ The cold shock stole her breath. She kicked, found no floor, and surfaced beneat
 
 She swam for the nearest ledge.
 
-Her claws found a submerged shelf. She dragged herself up and lay there, sides heaving. The water supported her belly; the warm rock beneath her chest eased the ache in her shoulder. Behind her, the passage remained dark.
+Her claws found a submerged shelf. She dragged herself up and lay there, sides heaving. The water supported her belly; the warm rock beneath her chest eased the ache in her left shoulder. Behind her, the passage remained dark.
 
 The scavenger's scent did not reach this far.
 
@@ -61,7 +61,7 @@ A second route.
 
 She tested it only as far as her head. The passage smelled of deeper water and cold stone. She backed away before her shoulders caught.
 
-The pool began to feel familiar. She returned to the same ledges, waited in the same places, and learned how the fish changed their paths when the water rose. Her injured shoulder slowly loosened in the warm shallows. The torn membrane closed, leaving a pale seam that pulled when she stretched it too far.
+The pool began to feel familiar. She returned to the same ledges, waited in the same places, and learned how the fish changed their paths when the water rose. Her injured left shoulder slowly loosened in the warm shallows. The torn membrane closed, leaving a pale seam that pulled when she stretched it too far.
 
 One day, the water dropped.
 
