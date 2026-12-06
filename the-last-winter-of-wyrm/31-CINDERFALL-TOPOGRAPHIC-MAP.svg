@@ -10,8 +10,8 @@
 <rect x="110" y="140" width="1200" height="1000" fill="#e4ead8" stroke="#4c6654" stroke-width="3"/>
 <!-- 5 km grid = 100px -->
 <g stroke="#9caf9b" stroke-width="1" opacity=".65">
-<path d="M110 140V1140"/><path d="M230 140V1140"/><path d="M350 140V1140"/><path d="M470 140V1140"/><path d="M590 140V1140"/><path d="M710 140V1140"/><path d="M830 140V1140"/><path d="M950 140V1140"/><path d="M1070 140V1140"/><path d="M1190 140V1140"/><path d="M1310 140V1140"/>
-<path d="M110 140H1310"/><path d="M110 265H1310"/><path d="M110 390H1310"/><path d="M110 515H1310"/><path d="M110 640H1310"/><path d="M110 765H1310"/><path d="M110 890H1310"/><path d="M110 1015H1310"/><path d="M110 1140H1310"/>
+<path d="M110 140V1140"/><path d="M210 140V1140"/><path d="M310 140V1140"/><path d="M410 140V1140"/><path d="M510 140V1140"/><path d="M610 140V1140"/><path d="M710 140V1140"/><path d="M810 140V1140"/><path d="M910 140V1140"/><path d="M1010 140V1140"/><path d="M1110 140V1140"/><path d="M1210 140V1140"/><path d="M1310 140V1140"/>
+<path d="M110 140H1310"/><path d="M110 240H1310"/><path d="M110 340H1310"/><path d="M110 440H1310"/><path d="M110 540H1310"/><path d="M110 640H1310"/><path d="M110 740H1310"/><path d="M110 840H1310"/><path d="M110 940H1310"/><path d="M110 1040H1310"/><path d="M110 1140H1310"/>
 </g>
 <!-- catchment boundary 1800 sq km approximate ellipse -->
 <path d="M250 300 Q380 185 650 205 Q960 170 1150 365 Q1280 540 1170 860 Q1030 1080 710 1080 Q400 1090 220 850 Q110 590 250 300Z" fill="none" stroke="#526c8b" stroke-width="4" stroke-dasharray="14 9"/>
@@ -28,6 +28,17 @@
 <path d="M570 650 Q690 590 850 660 Q980 700 1000 875 L900 1010 680 1010 520 900Z" fill="#b1c99a" stroke="#78946f" stroke-width="2"/><path d="M570 650 Q690 590 850 660 Q980 700 1000 875 L900 1010 680 1010 520 900Z" fill="url(#wood)"/><text x="760" y="810" font-family="Georgia" font-size="27" fill="#385b3e">ASHWOOD FOREST</text>
 <!-- grass break -->
 <path d="M980 430 Q1160 410 1300 520 L1300 1000 1120 1070 970 900 1020 700Z" fill="#d6cf9c" stroke="#a79c68" stroke-width="2"/><text x="1135" y="760" font-family="Georgia" font-size="23" fill="#716338" text-anchor="middle">EASTERN</text><text x="1135" y="789" font-family="Georgia" font-size="23" fill="#716338" text-anchor="middle">GRASS BREAK</text>
+<!-- schematic elevation contours -->
+<g fill="none" stroke="#8d8d75" stroke-width="2" opacity=".55">
+<path d="M150 210 Q280 170 430 210 T720 210 Q820 260 780 350"/>
+<path d="M160 265 Q290 220 420 265 T690 270 Q780 315 735 390"/>
+<path d="M205 330 Q330 280 445 330 T650 335 Q730 365 690 430"/>
+<path d="M260 410 Q370 365 480 410 T620 420"/>
+<path d="M400 505 Q500 470 600 505 T780 520"/>
+<path d="M530 570 Q650 530 770 575 T930 610"/>
+<path d="M600 700 Q730 660 850 700 T1010 740"/>
+<path d="M650 900 Q790 850 930 900 T1180 950"/>
+</g>
 <!-- streams -->
 <g fill="none" stroke="#4a9eb6" stroke-width="8" stroke-linecap="round">
 <path d="M330 410 Q390 520 470 620 T650 820 Q720 880 850 940"/>
@@ -52,5 +63,5 @@
 <!-- scale and north arrow -->
 <g transform="translate(1140 185)"><path d="M0 50L18 0 36 50 18 38Z" fill="#40584b"/><text x="18" y="-12" text-anchor="middle" font-family="Arial" font-size="18" fill="#40584b">N</text></g>
 <g transform="translate(170 1085)"><path d="M0 0H200M0 -9V9M100 -9V9M200 -9V9" stroke="#40584b" stroke-width="5"/><text x="100" y="30" text-anchor="middle" font-family="Arial" font-size="16" fill="#40584b">10 km</text></g>
-<text x="110" y="1190" font-family="Arial" font-size="13" fill="#586f60">Grid spacing: 5 km · Scale: 1:250,000 at 150 dpi · Contours are schematic elevation bands; no surveyed coordinates.</text>
+<text x="110" y="1190" font-family="Arial" font-size="13" fill="#586f60">Grid spacing: 5 km · Nominal scale: 1:286,000 at 150 dpi · Grid spacing: 5 km · contour lines are schematic elevation bands; no surveyed coordinates.</text>
 </svg>
