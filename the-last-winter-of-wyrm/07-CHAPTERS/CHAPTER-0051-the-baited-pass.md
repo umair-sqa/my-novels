@@ -39,13 +39,13 @@ She struck the stone with her forelimb. The vibration loosened a slab above the 
 
 The slab fell.
 
-One field hand was crushed against the lower wall and died before the healer could reach him. Another suffered a broken leg while escaping. A third took a deep cut from falling stone. The healer dragged the injured away from the open slope as the dragon's head turned toward the movement.
+One field hand was crushed against the lower wall and died before the healer could reach him. Another suffered a broken leg while escaping. A third took a deep cut from falling stone. The ward technician burned one hand when the anchor discharged against the rock. The healer dragged the injured away from the open slope as the dragon's head turned toward the movement.
 
 Captain Vey ordered withdrawal.
 
 The dragon advanced once, then stopped when the ward anchor began to hum again. She did not pursue beyond the pass. The team left equipment, rope, and the carcass behind.
 
-The survivors withdrew in disorder. The guide led the injured down the lower path. The healer splinted the broken leg and bound the other wound. Five returned without serious injury; three returned wounded, two of them requiring continued care. One field hand had died.
+The survivors withdrew in disorder. The guide led the injured down the lower path. The healer splinted the broken leg and bound the other wound. Six returned without serious injury; three returned wounded, two of them requiring continued care. One field hand had died.
 
 Rell submitted the report before the council could ask for it. He did not describe the test as a success. The anchor had not been tested against breath. The team had not measured the dragon's full flight range, and the retreat route had been less secure than the map suggested.
 
