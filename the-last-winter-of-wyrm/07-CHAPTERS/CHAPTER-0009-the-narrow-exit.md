@@ -1,74 +1,92 @@
-# Chapter 09 — The Narrow Exit
+# Chapter 9 — The Narrow Exit
 
 - **Timeline:** CR 615; age about 3
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Dungeon upper fissure
-- **Status:** Expanded manuscript draft
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The fish grew scarce.
+The fish disappeared from the warm crack.
 
-The pool still held warmth, but the small bodies that had fed along its edges were fewer. The glow-growths had retreated from the wet ledges. A dry season—or a change in the mountain's hidden water—had altered the basin. She searched longer for each meal and returned with less.
+She waited through one cooling cycle, then another. The current still entered beneath the pool, but it carried less warmth. The fish gathered in the deeper centre and did not cross the ledge where she could pin them.
 
-At first she changed where she hunted. The fish had gathered near the warm crack, so she waited there. When they stopped appearing, she searched the shallow shelves. She turned stones for crustaceans and scraped insects from the glowing folds. The meals were smaller. The time between them grew longer.
+She searched the western shelves.
 
-Her body had grown heavier. Her wings no longer folded as neatly in the narrow passage. The old route scraped her flanks, and the tight turns forced her to crawl sideways. The healed shoulder held, but it stiffened after long climbs.
+The crustaceans had become scarce. The glowing folds held fewer insects, and the ones that remained scattered deeper into the cracks. She found a small fish trapped in a shallow pocket and ate it quickly. The meal eased the hunger for less than a sleep.
 
-One day the water dropped.
+The pool was changing.
 
-The change began with a faint sucking sound beneath the pool. The current weakened. The surface lowered against the stone, exposing a line of pale mineral crust that had been underwater for many sleeps. Fish crowded into the deeper centre. The crustaceans clung to the last wet ledges.
+She returned to the hollow and nosed the scale she had carried from the nursery. Its scent had faded until it was little more than dry mineral and old hide. She turned it once, then left it beneath the shelf.
 
-She fed where she could.
+A deep tremor rolled through the basin.
 
-A new crack opened above the pool, carrying a current of colder air. Dust fell from its edge. She lifted her head and tasted the air. It carried dry grass, rain-washed soil, and something large moving beyond stone.
+The water drew away from the western ledge. A sucking sound came from beneath the floor. The pool level dropped, exposing a pale band of mineral crust. Fish crowded into the centre. The current had shifted again.
 
-She climbed toward it.
+She climbed toward the upper passage.
 
-The first slope was steep. Loose stone slid under her claws. She pushed upward, lost her grip, and fell back into the water. The impact drove air from her chest. She floated for a moment, then found the bottom and stood.
+The opening was narrower than she remembered. Her shoulders pressed against both sides, and the left wing caught on a sharp edge. She backed down, turned, and tried with the wing folded tighter. The membrane slipped through, but her chest scraped the stone.
 
-She tried again.
+Beyond the bend, cold air touched her nose.
 
-The second climb ended at a narrow ledge. She reached it with her foreclaws and pulled her chest upward. Her hindfeet scraped against the wall. One claw found a crack. She hauled herself onto the shelf and rested until her breathing slowed.
+It carried dry grass, wet soil, and a smell of many animals. She had tasted it before, faintly, from the upper shelf. Now it came strongly enough to make her nostrils widen.
 
-The passage rose beyond it.
+She climbed.
 
-She climbed until the tunnel narrowed around her shoulders. The ceiling pressed against her wing joints. She flattened the membranes and pushed through a gap barely wider than her skull. The left wing caught on a projection. She stopped, drew it close, and backed away a little. Then she turned her head and tried from the other side.
+The slope was steep and loose. Her hindfeet pushed against the stone while the winged forelimbs found cracks. Halfway up, a slab shifted beneath her. She slid backward and struck the wall with her hip.
 
-The membrane slipped free.
+She lay still until the pain eased.
 
-On the other side, a sloping passage rose toward a pale seam of daylight.
+The slope had changed. A fall of stone had opened a new crack above the old route. Wind moved through it in short gusts. She could smell the surface beyond.
 
-A sound rolled down from above: wind.
+She tried the old route again, then stopped where the ceiling pressed against her shoulders. The body that had once fit the nursery passages had grown. She could no longer turn easily in the lower tunnels.
 
-She had never felt moving air across her whole body. It lifted the loose membrane along her flank and carried scents too broad to separate. She recoiled, then edged forward again.
+A small animal crossed the upper crack.
 
-The passage smelled of dry stone and roots. A small animal had crossed it recently. Its scent was sharp and alive. Beyond that lay something much larger, a smell that changed with the wind before she could identify it.
+Its scent drifted down: fur, leaves, and fresh blood.
 
-She put one forefoot on the slope.
+Hunger pulled her upward.
 
-The stone held.
+She climbed toward the new opening, using the rough edges for purchase. The air grew colder. Light appeared above, pale and sharp. She lowered her head against it.
 
-She climbed several body lengths, then stopped where the passage narrowed again. The pale seam above was brighter than the glow-growths. It made her eyes contract. She lowered her head and breathed through her nostrils.
+The last passage was barely wide enough for her skull.
 
-The air carried no familiar water smell.
+She pushed.
 
-Behind her, the pool waited with less food than before. Ahead, the air carried living things.
+Her shoulders caught. She twisted one forelimb forward, then the other. The left membrane dragged against stone. Pain ran along the old seam. She stopped, backed down a little, and turned her body until the wing lay flat.
 
-She did not leave that day.
+The stone scraped her scales.
 
-The slope was too narrow for a safe turn near the upper seam, and her limbs had begun to tremble. She descended carefully, using the cracks she had found on the way up. Twice a stone shifted beneath her hindfeet. She waited for it to settle before continuing.
+Then she was through.
 
-At the pool, the water had risen a little. She drank and fed on the few fish that remained. The meal was small, but the familiar warmth eased the ache in her shoulders.
+Wind struck her face.
 
-She returned to the new passage after resting.
+She crouched on a narrow ledge beneath a high wall. The sky was a brightness without a ceiling. A stream shone far below, and beyond it lay grass, trees, and broken ridges. The air carried more scents than she could separate.
 
-Each visit she climbed a little farther. She learned where the stone held and where it crumbled. She found a place where the air rose steadily, and another where it turned cold against the wall. Near the top, she heard small bodies moving through dry leaves.
+She did not go farther.
 
-The wind brought the smell of rain.
+The ledge ended a few body lengths ahead. The drop beyond it was steep. A bird called from somewhere above, and the sound seemed to come from everywhere at once.
 
-She backed away before the first drops reached the opening.
+She backed into the passage.
 
-The mountain had once held every place she knew. Now the pool was changing, the old nest was sealed, and a new current carried the scent of a world beyond the stone.
+The dungeon still held warmth and familiar water. The surface held food, but also wind, distance, and open space. Her body trembled from the climb. She returned to the lower shelf and slept.
 
-The mountain was no longer enough.
+When she woke, the pool had fallen again.
+
+She climbed to the opening once more. This time she stayed on the ledge long enough to taste the wind. It carried the scent of rain from the west and a broad trail of grazing animals from the south.
+
+She descended before the light grew harsh.
+
+The next day she climbed again.
+
+She began to use the ledge as a threshold: out when the air was calm, back beneath stone when the wind became too sharp. Each visit lasted longer. She learned where the surface rock held, where loose grit slid, and where the wind rose along the cliff.
+
+The pool below continued to shrink.
+
+The old nursery was sealed. The warm basin no longer fed her reliably. The surface was not safe, but it offered more than one kind of food and more than one way to travel.
+
+She carried the scale with her when she left the lower chamber for the last time.
+
+At the ledge, she set it down and tasted the air beyond the stone.
+
+Then she climbed into the open.
