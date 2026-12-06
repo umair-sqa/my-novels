@@ -3,58 +3,94 @@
 - **Timeline:** CR 617–620; ages 5–8
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Cinderfall cliffs and upper ravines
-- **Status:** Expanded manuscript draft
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The first fall was short.
+The ledge was lower than the first one.
 
-She stepped from a low shelf, opened her wings, and dropped into the ravine. Air caught the membranes. For a heartbeat her body stopped falling. Then the current broke against the cliff, and she struck a sloping bank hard enough to knock the breath from her.
+She chose it because the slope beneath it was long and bare, with a warm current rising from the southern rock. The wind pressed against her chest. Her wings opened wider than they had the day before, the membranes stretched between the long fingers of bone.
 
-She lay among scrub and stones.
+She ran.
 
-The wings hurt most. She folded them carefully and waited until she could breathe without pain. No bone had broken. The membrane along the left edge was bruised, its thin veins dark beneath the skin. Her chest ached where it had struck the slope.
+Her hindfeet struck the slope. The winged forelimbs pushed against the ground, then opened into the air. For one breath the current held her.
 
-She climbed back to the shelf.
+Then it broke.
 
-The second attempt began lower, where the slope rose into a warm current. She ran, pushed with her hindlegs, and opened her wings. The air held her longer. She crossed a narrow gap and landed badly, but on the far side.
+She fell onto the lower bank, struck shoulder and hip, and rolled through dry grass. The impact left her breathless. One wing folded beneath her. She pulled it free and lay still until the pain settled.
 
-The landing jarred her forelimbs. She stayed crouched until the tremor passed, then turned toward the ledge she had left. The distance looked shorter from the far side. The air between the two shelves moved in a steady stream, carrying the smell of sun-warmed stone.
+The ledge above remained where it was.
 
-She tried again the next day.
+She climbed back.
 
-Some days the wind carried her. Some days it turned her sideways. Rain made the membranes heavy; cold stiffened the joints. She learned to launch into a headwind and to avoid the narrow gusts that curled behind the cliff. She learned that a glide could carry her farther than a leap, but that every landing demanded a place she could reach with tired limbs.
+The second attempt was worse. She launched too late, with the wind crossing from the side. The left membrane filled first and twisted her body. She struck the slope hard enough to scrape scales from her chest.
 
-The first successful crossing did not make the next one easy.
+She did not try again that day.
 
-A gust lifted her left wing more strongly than the right. She rolled, struck the slope, and slid through loose scree. The stones cut the skin beneath her belly. She reached a shallow shelf and remained there until the wind changed.
+The next morning the wind came from the west. She waited until the sun warmed the southern cliff. The air began to rise along the face, carrying the smell of sun-heated stone.
 
-Another time, she gained height above a narrow ravine but could not turn toward the landing shelf. The current carried her past it. She dropped onto a lower bank, hit hard, and spent the rest of the day beneath a rock lip.
+She ran.
 
-She began to study the air before she launched.
+This time the wings opened together. The slope fell away beneath her. The air pressed under the membranes, and her body moved forward instead of down.
 
-The southern cliff warmed first. A current rose along its face when the sun reached the bare stone. The northern wall stayed cold longer, and the air broke into irregular eddies where the ravine narrowed. The broad shelf above the stream offered a reliable landing, but only when the wind came from the west.
+She crossed a narrow gap.
 
-She tested each route in short movements.
+The landing shelf came too quickly. Her claws struck stone, slipped, and caught at the edge. She hauled herself onto the ledge and crouched, sides heaving.
 
-A few wingbeats could lift her from a slope. They could not keep her high for long. The muscles beneath the wings tired quickly, and the membranes trembled after repeated effort. When she found a rising current, she could spread the wings and let it carry her. When the current failed, she had to descend.
+Below, the gap looked wider than it had from above.
 
-By the end of the fourth year above ground, she could cross the smaller ravines without touching the floor. Powered flight remained brief: a few hard wingbeats to gain height, then a long glide toward a safe shelf.
+She returned to the launch slope after resting.
 
-She grew. Her body lengthened, the chest deepened, and the wings widened. The old nursery passages would no longer admit her. Her hindfeet had become stronger, and the winged forelimbs could support her weight more steadily when she climbed.
+The next attempts were not the same. Some days the current held her. Other days it turned her sideways or collapsed beneath the cliff. Rain made the membranes heavy. Cold stiffened the joints. A gust from behind could fold one wing before the other had opened.
 
-The left membrane still pulled where it had been bruised. It had healed without a visible tear, but the skin along its edge tightened in cold air. She favoured the right side when landing and avoided turning sharply while low over the ground.
+She learned to look before she leapt.
 
-From the air she saw the basin as connected pieces: stream, grassland, tree belts, scree slopes, and high ridges. Each held different prey. Each had its own wind.
+The southern cliff warmed first. A steady current rose there after the sun reached the bare rock. The northern wall stayed cold longer, and the air broke into twisting eddies where the ravine narrowed. A broad shelf above the stream offered a safe landing, but only when the wind came from the west.
 
-The stream was easiest to follow. Its bends gave her landmarks, and the trees along its banks broke the worst gusts. The grassland offered more food but fewer places to land unseen. The high ridges held warm currents, though the stone could crumble beneath her claws.
+She began with short crossings.
 
-She began to choose routes by the shape of the air rather than by the shortest line over the ground.
+A few hard wingbeats lifted her from a slope. The muscles beneath the wings tired quickly. When she found rising air, she spread the membranes and let it carry her. When the current failed, she descended toward the nearest shelf rather than trying to force herself higher.
 
-One evening, she crossed the ravine from the southern shelf and landed on a ledge she had never used. The wind fell away as soon as her claws touched stone. Below, the stream turned around a stand of dark trees. A herd moved in the grass beyond it, their backs catching the last light.
+One crossing ended in the stream.
 
-She watched them until the air cooled.
+She had gained more height than before and turned toward the far wall. A crosswind struck beneath the left wing. Her body rolled. She beat hard, but the current carried her past the landing shelf. The water rose beneath her.
 
-Then she folded her wings and climbed toward shelter.
+She hit the surface sideways.
 
-The sky had become another part of the mountain: broad, changeable, and full of passages that could carry her farther than her legs alone. She had not mastered it. She had learned where it might hold her, and where it would let her fall.
+The cold shock drove her under. She kicked, surfaced, and swam toward the bank. Her wings dragged in the water. She climbed out among reeds and stayed there until the sun warmed her back.
+
+The next day she did not launch.
+
+She watched the wind move through the grass.
+
+A flock of small birds rose from the trees. They crossed the ravine in a loose line, then turned sharply when the current changed. She watched their wings tilt. The air lifted them above the stream, then carried them toward the western wall.
+
+She climbed to the lower shelf.
+
+When the warm current rose, she opened her wings and stepped into it. She did not leap. She let the air lift the membranes, then pushed with her hindfeet.
+
+The crossing was short, but controlled.
+
+She landed on the western shelf and remained there, breathing hard. The distance back seemed smaller now, though the wind had not changed.
+
+Her body grew over the next seasons. The chest deepened. The wings widened. The old membrane scar from the nursery remained pale and tight, but it no longer limited every movement. She could cross the smaller ravines without touching the ground, though powered flight remained brief.
+
+The sky became a map of currents.
+
+She learned where air rose from warm stone, where it fell behind a ridge, and where it broke into dangerous turns. She learned that a landing place mattered before a launch. She learned that distance could be crossed only if the air and the body agreed.
+
+One evening, she glided from the southern shelf toward a ridge she had never used. The current carried her farther than expected. She passed above the stream, over a stand of dark trees, and landed on a shelf beyond the old route.
+
+The basin spread beneath her.
+
+A herd moved through the grassland. Birds circled above the trees. The stream bent around a stand of stone. The air carried scents from places she had never visited.
+
+She folded her wings.
+
+The landing had been clean. The return would be longer, and the wind was already cooling.
+
+She found a sheltered crack and rested until morning.
+
+For the first time, the world below was not a place she could only look at from the edge.
+
+It was a place she could cross.
