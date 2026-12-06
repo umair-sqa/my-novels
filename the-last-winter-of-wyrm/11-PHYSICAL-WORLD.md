@@ -6,11 +6,11 @@
 
 ## 1. Planetary identity
 
-- **World name:** Vaelora (proposed)
+- **World name:** Vaelora (proposed).
 - **Primary star:** One stable yellow-white sun.
 - **Natural satellite:** One large moon, responsible for the principal tidal cycle.
 - **Planet type:** Rocky terrestrial world with a broadly Earthlike surface environment.
-- **Gravity:** Approximately Earth-normal. This keeps large land animals, humanoid movement, and dragon flight within a familiar physical framework.
+- **Gravity:** Approximately Earth-normal.
 - **Atmosphere:** Breathable nitrogen-oxygen atmosphere for humans and elves in ordinary lowland regions; altitude, volcanic gases, dungeon emissions, and elemental anomalies can make local air hazardous.
 - **Surface:** Five major continents, numerous island chains, and one dominant interconnected ocean system.
 
@@ -28,7 +28,7 @@ The five continents are arranged around a broad central ocean. Their land shares
 | Theryn | 15% | Northern high-latitude continent; boreal forests, glaciated ranges, fjords, and mineral-rich shield country |
 | Ostel | 12% | Isolated south-eastern continent; cool temperate coasts, ancient uplands, steppe basins, and stormy capes |
 
-The proportions are a cartographic planning guide. Exact area, latitude, and coastlines will be established on a map before chapter travel distances are fixed.
+The shares are planning targets. The global SVG is a generalized reference plate; the drawn silhouettes are not equal-area measurements. The numerical shares, not pixel area, govern canon until a later GIS-grade atlas is commissioned.
 
 ## 3. Continental profiles
 
@@ -54,8 +54,6 @@ Kharad is a continent of extremes. Its interior plateau and rain-shadow deserts 
 - The Broken Stair: immense escarpments, canyons, and high passes.
 - The Ember Rift: tectonically active valley system with geothermal fields.
 
-**Natural-history role:** Kharad contains severe water and heat constraints, making migration, water access, and thermal shelter central ecological pressures.
-
 ### Mereth — 20%
 Mereth straddles the warm latitudes and is deeply indented by gulfs, deltas, and island chains. Warm seas and heavy rainfall support dense vegetation, but soils vary sharply between old weathered uplands and young volcanic ground.
 
@@ -65,8 +63,6 @@ Mereth straddles the warm latitudes and is deeply indented by gulfs, deltas, and
 - The Saffron Heights: older uplands and cloud forests.
 - The Cinder Isles: volcanic island arc with active and dormant vents.
 - The Blue Interior: inland freshwater basin and surrounding seasonal woodland.
-
-**Natural-history role:** High biodiversity, dense cover, wet-season flooding, and difficult flight corridors create a different kind of challenge from open mountain country.
 
 ### Theryn — 15%
 Theryn reaches into high northern latitudes. Glaciers, fjords, boreal forests, tundra, and mineral-rich ancient rock dominate its landscape. Winters are long; coastal regions are moderated by ocean currents.
@@ -78,8 +74,6 @@ Theryn reaches into high northern latitudes. Glaciers, fjords, boreal forests, t
 - The Long Fjords: deeply cut northern coasts.
 - The Blue Tundra: open cold plains and seasonal wetlands.
 
-**Natural-history role:** Cold tolerance, seasonal prey scarcity, shelter, and heat-retaining geology become decisive.
-
 ### Ostel — 12%
 Ostel is smaller and comparatively isolated. Its western coast is wet and stormy, while inland basins and eastern plateaus support grassland and open woodland. Ancient mountains are heavily eroded, with occasional steep volcanic remnants.
 
@@ -89,8 +83,6 @@ Ostel is smaller and comparatively isolated. Its western coast is wet and stormy
 - The Elder Uplands: eroded ancient mountains.
 - The Saltmere: inland saline lakes and seasonal marshes.
 - The Far Cape: storm-exposed southern coastline.
-
-**Natural-history role:** Isolation produces distinct endemic species and makes recolonization after ecological disruption slow.
 
 ## 4. Oceans and major water systems
 
@@ -111,13 +103,22 @@ The planet has active internal heat and a moving crust. Mountain building, volca
 
 Elemental magic does not replace geology. It can alter local conditions, accelerate unusual mineral growth, create persistent thermal or electrical anomalies, or destabilize rock where saturation is extreme. A dungeon may exploit a geological weakness, but it does not cause every mountain, cave, or volcano.
 
-## 6. Map continuity rules
+## 6. Cartographic plates
 
-Before drafting travel:
-1. Fix a world map with latitude bands, scale, coastlines, and mountain chains.
-2. Place the dragon's birth region and eventual den on the same local map.
-3. Draw watersheds, rivers, passes, forests, prey migration corridors, and dungeon sites.
-4. Set realistic travel times for walking, flight, ships, and mounted travel.
-5. Keep seasonal conditions consistent with latitude, elevation, and ocean exposure.
+- [Vaelora world map](29-VAELORA-WORLD-MAP.svg) — generalized global placement, five continents, and schematic graticule.
+- [Avarn regional map](30-AVARN-REGIONAL-MAP.svg) — Crownspine, Greenfold, Ashen Reach, and Cinderfall placement.
+- [Cinderfall topographic map](31-CINDERFALL-TOPOGRAPHIC-MAP.svg) — local terrain, catchment, streams, dungeon, hatch chamber, launch shelf, and den candidate.
+- [Phase 1 cartographic atlas](32-PHASE-1-CARTOGRAPHIC-ATLAS.md) — scale notes, spatial rules, and limitations.
 
-Do not move locations to serve a chapter without updating the map and travel ledger.
+## 7. Map continuity rules
+
+1. Use the global map for continent placement and broad climate relationships, not navigation.
+2. Use the Avarn regional map for regional orientation and approximate distances.
+3. Use the Cinderfall 5 km grid and 10 km scale bar for local spatial continuity.
+4. Place the dragon's birth region and eventual den on the same local map.
+5. Preserve watersheds, river flow, passes, forests, prey migration corridors, and dungeon sites.
+6. Set travel times according to terrain, movement mode, age, weather, wind, fatigue, and load.
+7. Keep seasonal conditions consistent with latitude, elevation, and ocean exposure.
+8. Do not move locations to serve a chapter without updating the map and travel ledger.
+
+The world map is a generalized illustrative plate; flat maps necessarily distort geographic properties. The local map's grid and scale bar are the appropriate tools for rough scene-distance planning, not the global SVG.
