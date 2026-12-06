@@ -1,51 +1,46 @@
-# World and Ecology — Phase 1 Overview
+# World and Ecology — Master Overview
 
-**Phase 1 status:** Foundational world geography and environmental rules drafted. Names and measurements marked PROVISIONAL require author approval.
+**Status:** INTEGRATED WORKING CANON  
+**Scope:** Entry point for physical geography, ecology, intelligent species, civilization, and natural laws.
 
-This file is the entry point. Detailed specifications live in the linked documents.
+This document is an overview. Detailed values and constraints live in the linked references. The master authority for cross-system rules is [58 — World Atlas and Canonical Rules](58-WORLD-ATLAS-AND-CANONICAL-RULES.md).
 
-## Phase 1 documents
-- [Physical World Atlas](11-PHYSICAL-WORLD.md) — planetary framework, five continents, oceans, landforms, geology, and map continuity.
-- [Climate and Seasons](12-CLIMATE-AND-SEASONS.md) — regional climates, seasonal phases, weather, and ecological timing.
-- [Elemental Energy Geography](13-ELEMENTAL-ENERGY-GEOGRAPHY.md) — ambient energy, elemental tendencies, gradients, and environmental costs.
-- [Dungeon Formation and Life Cycle](14-DUNGEON-FORMATION-AND-LIFE-CYCLE.md) — formation, ecological establishment, wild and owned states, and collapse.
-- [Phase 1 Register](15-PHASE-1-GEOGRAPHY-AND-ENVIRONMENT-REGISTER.md) — decisions, map requirements, and exit criteria.
-- [Dragon's Starting Region](16-DRAGON-STARTING-REGION.md) — local terrain and ecological layout for the opening life stage.
-
-## Established premises
-- One sun and one moon.
-- Five major continents.
-- No gods, pantheons, or divine intervention.
+## 1. Core premises
+- The world is Vaelora, with one sun, one moon, and five major continents.
 - Elemental magic is a natural property of the world.
-- Dungeons form where elemental energy oversaturates a territory.
-- Wild dungeons are unmanaged ecosystems; owned dungeons are managed and defended sites.
-- Biology, geology, climate, and ecology remain consequential even in magical regions.
+- Dungeons form through persistent elemental oversaturation.
+- Wild dungeons are unmanaged ecosystems; owned dungeons are legally managed sites with bounded rights.
+- Humans, elves, werewolves, and vampires are living, reproducing populations with ordinary material needs.
+- No gods, pantheons, divine intervention, reincarnation, game systems, or arbitrary power-ups.
+- Biology, geology, climate, ecology, logistics, and mortality remain consequential.
 
-## Phase 1 working map (not to scale)
+## 2. Phase references
 
-```text
-                         NORTH
-                [ THERYN — 15% ]
-             cold shield / fjords / ice
+### Phase 1 — Physical world
+[11 Physical World](11-PHYSICAL-WORLD.md) · [12 Climate](12-CLIMATE-AND-SEASONS.md) · [13 Elemental Geography](13-ELEMENTAL-ENERGY-GEOGRAPHY.md) · [14 Dungeon Lifecycle](14-DUNGEON-FORMATION-AND-LIFE-CYCLE.md) · [15 Phase 1 Register](15-PHASE-1-GEOGRAPHY-AND-ENVIRONMENT-REGISTER.md) · [16 Cinderfall Region](16-DRAGON-STARTING-REGION.md) · [32 Cartographic Atlas](32-PHASE-1-CARTOGRAPHIC-ATLAS.md)
 
-       [ AVARN — 28% ]       CENTRAL OCEAN
-       mountains / forests       ~~~~~
-       plains / volcanic belt        [ KHARAD — 25% ]
-                                     plateau / desert
-                 [ MERETH — 20% ]
-              rainforest / deltas / island arc
+### Phase 2 — Ecology and biology
+[17 Food Webs](17-REGIONAL-FOOD-WEBS.md) · [18 Fauna](18-FAUNA-CATALOGUE.md) · [19 Apex Predators](19-APEX-PREDATORS-AND-COMPETITORS.md) · [20 Dragon Biology](20-DRAGON-SPECIES-AND-LIFE-CYCLE.md) · [21 Werewolf and Vampire Biology](21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md) · [22 Reproduction and Migration](22-REPRODUCTION-COMPETITION-AND-MIGRATION.md) · [23 Phase 2 Register](23-PHASE-2-ECOLOGY-REGISTER.md) · [25 Carrying Capacity](25-CINDERFALL-CARRYING-CAPACITY.md) · [26 Dragon Energy Budget](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md) · [27 Life Anchors](27-PHASE-2-CHRONOLOGY-AND-LIFE-ANCHORS.md) · [28 Fauna Life History](28-CINDERFALL-FAUNA-LIFE-HISTORY.md)
 
-                         [ OSTEL — 12% ]
-                     cool steppe / storm coasts
-                         SOUTH
-```
+### Phase 3 — Civilizations
+[33 Political Geography](33-POLITICAL-GEOGRAPHY-AND-SETTLEMENTS.md) · [34 Human Civilizations](34-HUMAN-CIVILIZATIONS-AND-KINGDOMS.md) · [35 Elven Societies](35-ELVEN-SOCIETIES-AND-SETTLEMENTS.md) · [36 Werewolf Cultures](36-WEREWOLF-CULTURES-AND-SOCIAL-STRUCTURES.md) · [37 Vampire Societies](37-VAMPIRE-SOCIETIES-AND-FEEDING-ECONOMIES.md) · [38 Guilds](38-ADVENTURER-GUILDS-AND-DUNGEON-OWNERSHIP.md) · [39 Magic Institutions](39-MAGIC-PRACTICE-AND-INSTITUTIONS.md) · [40 Trade and Warfare](40-TRADE-DIPLOMACY-AND-WARFARE.md) · [41 Phase 3 Register](41-PHASE-3-CIVILIZATION-REGISTER.md)
 
-This is a relationship sketch, not a navigational projection. The authoritative map must be drawn to scale before long-distance travel is drafted.
+### Phase 4 — History and culture
+[42 Elven Biology](42-ELVEN-BIOLOGY-AND-LIFE-HISTORY.md) · [43 Languages and Writing](43-LANGUAGES-NAMES-AND-WRITING.md) · [44 Calendar](44-CALENDAR-CHRONOLOGY-AND-MEASUREMENT.md) · [45 Avarn States](45-AVARN-STATES-AND-POWER-STRUCTURES.md) · [46 Cinderfall Jurisdiction](46-CINDERFALL-SETTLEMENTS-AND-DUNGEON-CHARTER.md) · [47 180-Year History](47-HISTORY-AND-180-YEAR-CHRONOLOGY.md)
 
-## Climate and ecology
-Climate is governed by latitude, elevation, ocean currents, prevailing winds, mountain rain shadows, and local geology. Elemental anomalies modify local conditions but do not replace ordinary weather or physical geography.
+### Phase 5 — Material systems
+[48 Technology](48-TECHNOLOGY-CRAFT-AND-MATERIAL-CULTURE.md) · [49 Magic Limits](49-MAGIC-LAWS-AND-PRACTICAL-LIMITS.md) · [50 Medicine](50-MEDICINE-HEALTH-AND-DISEASE.md) · [51 Belief and Cosmology](51-BELIEF-PHILOSOPHY-AND-COSMOLOGY.md) · [52 Daily Life](52-DAILY-LIFE-AND-CULTURAL-PRACTICES.md) · [57 Economy and Currency](57-ECONOMY-CURRENCY-AND-TRADE-STANDARDS.md)
 
-Every dungeon and region must have a coherent water supply, food web, nutrient pathway, breeding cycle, and ecological carrying capacity. Elemental energy does not create unlimited food or matter.
+### Phase 6 — Story-facing systems
+[53 Cinderfall Cast](53-CINDERFALL-PEOPLE-AND-ORGANIZATIONS.md) · [54 Humanoid Knowledge](54-HUMANOID-KNOWLEDGE-OF-DRAGONS.md) · [55 Final Hunt](55-FINAL-HUNT-AND-DRAGON-DEATH-DESIGN.md) · [56 Other Continents](56-OTHER-CONTINENTS-AND-GLOBAL-CIVILIZATIONS.md)
 
-## Worldbuilding status
-The written Phase 1 baseline is drafted. The schematic arrangement and dragon starting region are documented; a scaled visual map remains a production task. All proposed names, calendar values, and detailed continental placements remain provisional until approved.
+### Phase 7 — Integration
+[58 Master Rules](58-WORLD-ATLAS-AND-CANONICAL-RULES.md) · [59 Completion Register](59-WORLDBUILDING-COMPLETION-REGISTER.md) · [60 Chapter Integration](60-CHAPTER-TO-WORLDBUILDING-INTEGRATION.md)
+
+## 3. Working status
+Phases 1–7 are complete to working-canon level. "Complete" means the setting has enough coherent rules, geography, ecology, cultures, institutions, history, and story-facing detail to begin chapter planning. It does not mean every settlement, person, language, price, or historical event has been exhaustively enumerated.
+
+All ecological figures are fictional planning estimates. Maps are planning references, not survey-grade GIS. The author may revise selected working decisions; until then, use them consistently.
+
+## 4. Drafting gate
+No chapter prose has been drafted. When drafting begins, reveal worldbuilding through the dragon's sensory experience and rare evidence-based humanoid interludes rather than encyclopedic exposition.
