@@ -1,6 +1,6 @@
 # Apex Predators and Large Competitors
 
-**Status:** PROPOSED ECOLOGICAL CANON  
+**Status:** RESEARCH-INFORMED PROPOSED ECOLOGICAL CANON  
 **Principle:** Apex status is local and conditional. No species dominates every habitat.
 
 ## 1. Avarn
@@ -10,6 +10,7 @@
 - Hunts deer, calves, hares, and weakened animals; scavenges when safe.
 - Packs defend denning areas and may harass a juvenile dragon but avoid a healthy adult.
 - Competition with the dragon is mainly over carcasses and vulnerable herd animals.
+- Group hunting distributes the cost and risk of taking large prey; individual food intake is not the same as total pack kill rate.
 
 ### Crown lynx
 - Solitary ambush predator of forest and rocky terrain.
@@ -18,14 +19,16 @@
 - Population density is limited by prey and territory.
 
 ### Cliff wyvern
-- Large gliding reptilian predator of the Crownspine cliffs.
+- Large gliding predator of the Crownspine cliffs.
 - Uses ledges and thermal updrafts; takes mountain goats, large birds, and carrion.
 - Smaller and more maneuverable than a mature true dragon, but less robust in a prolonged ground fight.
 - Competes for cliff nesting sites and aerial prey.
+- It is a glider with limited powered flight, not a creature that can hover or launch repeatedly without cost.
 
 ### True dragon
 - Rare, long-lived, low-density apex species.
-- Requires extensive territory and substantial prey; adults cannot be common.
+- Four-limbed pterosaur-like body plan; winged forelimbs also support ground locomotion.
+- Requires extensive prey production, suitable launch terrain, and thermal refuges.
 - Competition between adults is dangerous because injury is costly and recovery slow.
 - A dragon may retreat rather than fight over marginal resources.
 
@@ -77,6 +80,7 @@ A large coastal reptilian predator that hunts fish, seals, and carrion. It is da
 
 - Predators compete through interference (fighting), exploitation (using the same prey), and risk avoidance (changing time or place of hunting).
 - A large carcass attracts competitors; feeding time is a vulnerability.
+- Scavengers may remove substantial edible biomass before a large predator finishes feeding; a kill should not equal the predator's full food intake.
 - A dragon's presence can displace other predators, but this may increase prey numbers or cause prey to shift habitat.
 - A dragon cannot patrol every part of a huge range continuously.
 - Juveniles are vulnerable to smaller predators, parasites, starvation, falls, and weather.
@@ -85,4 +89,4 @@ A large coastal reptilian predator that hunts fish, seals, and carrion. It is da
 
 ## 7. Predator population sanity check
 
-For each region, estimate prey biomass, productive area, seasonal bottlenecks, and the number of large predators supportable. Do not populate every mountain with several dragons or every forest with multiple apex species.
+For each region, estimate prey biomass, annual prey production, productive area, seasonal bottlenecks, kill rates, scavenger losses, and the number of large predators supportable. Do not populate every mountain with several dragons or every forest with multiple apex species.
