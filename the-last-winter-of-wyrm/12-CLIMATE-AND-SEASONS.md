@@ -1,6 +1,6 @@
 # Climate, Weather, and Seasons — The Last Winter of Wyrm
 
-**Status:** PROPOSED WORLD CANON  
+**Status:** SELECTED WORKING CANON  
 **Purpose:** Establish climate logic so habitat, prey, migration, flight, and dungeon behavior remain consistent.
 
 ## 1. Climate drivers
