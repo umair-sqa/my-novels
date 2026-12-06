@@ -1,6 +1,6 @@
 # Werewolf Cultures and Social Structures
 
-**Status:** PROVISIONAL WORKING DESIGN  
+**Status:** SELECTED WORKING CANON  
 **Biological baseline:** [21 — Werewolf and Vampire Biology](21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md)
 
 Werewolves are a distinct bipedal mammalian hominin lineage. They do not transform into wolves. Their societies must reflect hands capable of tool use, strong olfaction, endurance, ordinary nutritional needs, and the practical limits of a furred body in different climates.
@@ -70,11 +70,8 @@ Werewolf trackers may be unusually effective at following a dragon's ground sign
 
 A dragon's territory may disrupt hunting grounds, grazing routes, and forest access. Some communities may seek to avoid it; others may bargain with nearby human authorities for compensation or relocation.
 
-## 8. Open decisions
+## 8. Remaining detail
 
-- Regional names, languages, and naming conventions.
-- Specific kinship, marriage, and inheritance practices.
-- Whether any communities use clan-based governance.
-- Urban and rural population distribution.
-- Legal status in different human and elven polities.
-- Whether werewolf scouts participate in the final hunter's expedition.
+- Local names, kinship terminology, and marriage customs.
+- Population distribution and specific legal cases.
+- Which individual communities contribute scouts or guides to particular expeditions.
