@@ -63,5 +63,5 @@
 <!-- scale and north arrow -->
 <g transform="translate(1140 185)"><path d="M0 50L18 0 36 50 18 38Z" fill="#40584b"/><text x="18" y="-12" text-anchor="middle" font-family="Arial" font-size="18" fill="#40584b">N</text></g>
 <g transform="translate(170 1085)"><path d="M0 0H200M0 -9V9M100 -9V9M200 -9V9" stroke="#40584b" stroke-width="5"/><text x="100" y="30" text-anchor="middle" font-family="Arial" font-size="16" fill="#40584b">10 km</text></g>
-<text x="110" y="1190" font-family="Arial" font-size="13" fill="#586f60">Grid spacing: 5 km · Nominal scale: 1:286,000 at 150 dpi · Grid spacing: 5 km · contour lines are schematic elevation bands; no surveyed coordinates.</text>
+<text x="110" y="1190" font-family="Arial" font-size="13" fill="#586f60">Grid spacing: 5 km · Nominal scale: approximately 1:295,000 at 150 dpi · Grid spacing: 5 km · contour lines are schematic elevation bands; no surveyed coordinates.</text>
 </svg>
