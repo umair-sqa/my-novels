@@ -1,89 +1,97 @@
 # Werewolf and Vampire Biology
 
-**Status:** PROPOSED SPECIES FRAMEWORK  
-**Design rule:** Werewolves and vampires are biological species, not curses, undead beings, or supernatural transformations. Their cultures and political systems will be developed in the civilization phase.
+**Status:** RESEARCH-INFORMED PROPOSED CANON  
+**Design rule:** Both are living, independently reproducing mammalian lineages. Neither is undead, cursed, or transformed by a bite.
 
 ## 1. Shared biological rules
 
-- Both species descend from living populations and reproduce biologically.
-- Neither species is created by a bite, curse, divine intervention, or spontaneous dungeon mutation.
-- They require food, water, sleep, oxygen, and ordinary tissue repair.
-- Elemental exposure may influence physiology but does not erase biological limits.
-- Their traits vary among populations; avoid treating every individual as identical.
-- They are not automatically evil, predatory toward humans, or aligned with dungeons.
+- Both lineages require food, water, oxygen, sleep, and ordinary tissue repair.
+- Neither is created by infection, curse, divine intervention, or spontaneous dungeon mutation.
+- Their traits vary among populations and individuals.
+- Elemental exposure can shape local adaptation, but does not erase biological limits.
+- Their societies and political systems belong to the civilization phase.
 
 ## 2. Werewolves — the lupine hominin lineage
 
-### Taxonomy and body plan
-Werewolves are a distinct mammalian humanoid lineage, not humans who shapeshift. They have two stable locomotor forms within one species: an upright form suited to tool use and a more quadrupedal pursuit form. Intermediate posture changes are possible through ordinary musculoskeletal movement, not magical transformation.
+### Selected body plan
 
-Their skeleton, pelvis, shoulder girdle, spine, hands, feet, and musculature are adapted for both endurance walking and short periods of fast quadrupedal movement. They do not become giant wolves.
+Werewolves are a distinct, bipedal mammalian hominin lineage with convergent wolf-like traits. They are not descended directly from modern wolves and do not transform into wolves.
+
+**They are habitual bipeds.** The previous concept of two stable locomotor forms is rejected: a human-like skeleton adapted for upright walking cannot simply switch to a wolf-like quadrupedal gallop without major anatomical compromises.
+
+Working anatomy:
+- Upright bipedal gait with a pelvis, spine, and lower limbs adapted for sustained walking and running.
+- Elongated muzzle and enlarged nasal cavity supporting strong olfaction.
+- Mobile ears and sensitive hearing.
+- Enlarged canine teeth and robust jaw muscles, but a mixed dentition suitable for omnivory.
+- Dense body hair with seasonal coat variation.
+- Strong shoulder and forearm musculature for climbing, grappling, carrying, and tool use.
+- Hands capable of precision grip; feet remain specialized for bipedal support.
+- High endurance at moderate speed, but not wolf-like sprint endurance over four legs.
 
 ### Senses and physiology
-- Strong olfaction and scent discrimination.
-- Acute hearing and good low-light vision.
-- High endurance and efficient thermoregulation in cool climates.
-- Dense hair and seasonal coat changes.
-- More robust tendons and joint stabilization than humans.
-- Higher protein and caloric requirements during growth, pregnancy, and sustained travel.
+- Olfaction is substantially better than human olfaction, especially for tracking recent trails.
+- Hearing is sensitive to high-frequency and distant sounds, but loud noise can overwhelm it.
+- Low-light vision is better than human vision but not equivalent to nocturnal predators.
+- Dense hair and body proportions favor cool and temperate environments; hot climates create heat-dissipation problems.
+- High activity, pregnancy, growth, and cold exposure increase food requirements.
 
-They are not immune to silver, ordinary weapons, disease, or blood loss. Silver has no special biological toxicity unless a future, explicit chemical mechanism is established.
+They are not immune to silver, ordinary weapons, disease, or blood loss. Silver has no special biological toxicity in this setting.
 
-### Reproduction and life history
+### Life history — provisional values
 - Live-bearing mammals with internal gestation and nursing.
-- Usually small litters (provisional 1–3).
-- Long juvenile dependency; social learning is important.
-- Maturity occurs later than in humans if lifespan is longer; exact values remain open.
-- Seasonal breeding may occur in some populations, but not as a universal rule.
-- Pack or kin-group structure is a cultural and ecological adaptation, not an irresistible instinct.
+- Usually one offspring; twins are uncommon.
+- Gestation approximately 8–9 months.
+- Sexual maturity around 18–20 years.
+- Long juvenile learning period; practical adult independence develops gradually.
+- Typical lifespan approximately 75–95 years, with variation from disease, injury, and living conditions.
 
-### Ecological role
-Werewolves are omnivorous generalists. They can hunt, forage, fish, herd, cultivate, and trade. Their endurance makes them effective in uplands and forest margins, but they remain constrained by food, climate, injury, and social cooperation.
+These values are fictional species design targets, not measurements from an existing animal.
 
-## 3. Vampires — the sanguivorous hominin lineage
+### Ecological and behavioral role
+Werewolves are omnivorous generalists. They can hunt, forage, fish, herd, cultivate, and trade. Their strong scent and endurance make them effective trackers, but they are not automatically pack-bound or compelled to hunt. Kin groups, clans, and social hierarchies are cultural outcomes.
 
-### Taxonomy and body plan
-Vampires are a distinct living mammalian hominin lineage with specialized adaptations for extracting blood and nutrient-rich fluids. They do not become bats, dissolve into mist, or survive as undead bodies.
+## 3. Vampires — the nocturnal hematophagous hominin lineage
 
-They are primarily nocturnal or crepuscular due to light sensitivity and heat management, not because sunlight burns them to ash.
+### Selected feeding strategy
+
+Vampires are **facultative hematophages**, not obligate blood-only feeders. Blood is a valuable but incomplete food source. This is more sustainable and biologically credible than requiring every meal to be blood.
+
+They are a distinct living mammalian hominin lineage. They do not become bats, dissolve into mist, or survive as undead bodies.
 
 ### Feeding physiology
-- Blood is a concentrated source of protein, iron, salts, and water, but it is not a complete diet.
-- Vampires also require other nutrients and may consume organ tissues, marrow, eggs, or prepared foods.
-- Salivary anticoagulant compounds allow feeding from small wounds; excessive feeding can cause dangerous blood loss in prey.
-- Specialized gut and kidney physiology manage iron and nitrogen waste.
-- They require regular feeding but can survive short periods on stored reserves; starvation causes weakness, anemia-like dysfunction, impaired healing, and cognitive decline.
-- They cannot feed indefinitely from a single host without harming or killing it.
+- Blood supplies water, protein, iron, and salts.
+- Blood is poor in carbohydrates and some essential vitamins and lipids; vampires must also eat ordinary food, including meat, organs, marrow, eggs, and plant foods.
+- Specialized salivary anticoagulants delay clotting at small feeding wounds.
+- Strong iron handling and renal excretion reduce iron overload.
+- Gut microbes and digestive adaptations help process a protein-heavy diet.
+- Heat and odor cues help locate superficial blood flow in suitable prey.
+- Feeding from one host too often risks anemia, infection, and injury; a sustainable population needs managed animal sources or careful feeding practices.
+- Starvation causes weakness, impaired healing, poor concentration, and reduced activity, not supernatural frenzy.
+
+These adaptations draw on real vampire-bat biology, but the humanoid lineage is a fictional extrapolation.
 
 ### Light and activity
-- Strong light sensitivity, especially glare and ultraviolet exposure.
-- Sunlight causes pain, eye injury, dehydration, and skin damage over prolonged exposure; it does not cause instant combustion.
-- Adapted pupils, protective pigmentation, and behavioral avoidance reduce exposure.
-- Night vision is better than human vision in low light but not perfect; complete darkness still requires other senses.
+- Primarily crepuscular or nocturnal, with strong photophobia and glare sensitivity.
+- Bright sunlight causes discomfort, headaches, and temporary visual impairment; prolonged exposure can cause ordinary sunburn and eye damage, not combustion.
+- They can function in daylight using shade, protective clothing, and eye coverings.
+- Low-light vision is better than human vision, but complete darkness is not transparent to them.
 
-### Reproduction and life history
+### Life history — provisional values
 - Live-bearing mammals with internal gestation and nursing.
-- Low reproductive rate because offspring require substantial parental care and reliable food access.
-- Juveniles are not born with adult feeding efficiency; they learn safe feeding and food preparation.
-- Lifespan may exceed human lifespan due to slower metabolism and repair, but not indefinitely.
-- No immortality; disease, injury, starvation, and senescence remain real.
+- Usually one offspring; twins are uncommon.
+- Gestation approximately 9 months.
+- Sexual maturity around 18–22 years.
+- Typical lifespan approximately 85–115 years.
+- No immortality; disease, injury, starvation, and senescence remain consequential.
 
-### Ecological role
-Vampires are not obligate human predators. They can obtain blood from livestock, managed animal herds, donated sources, or wild prey. Their settlements require sustainable animal husbandry, food supply, sanitation, and agreements or conflict with neighboring populations.
+### Ecological and social role
+Vampires can feed from livestock, managed animal herds, donated sources, or wild prey. Their settlements require animal husbandry, food supply, sanitation, and agreements with neighboring populations. Their feeding ecology can create political tension without making them inherently predatory toward humans.
 
 ## 4. Elemental interaction
 
-Neither species is inherently magical. Some populations may develop tolerance or affinity in regions with long-term elemental exposure, but:
-- Such adaptations are gradual and heritable only if biologically plausible.
-- They carry trade-offs.
-- They do not confer spellcasting automatically.
-- Their abilities must be specified separately from humanoid learned magic.
+Neither lineage is inherently magical. Some populations may develop tolerance or affinity in regions with long-term elemental exposure. Such adaptations must be gradual, heritable, costly, and geographically plausible. Spellcasting remains a learned cultural practice rather than an automatic biological power.
 
-## 5. Open design decisions
+## 5. Evolutionary relationship
 
-- Exact lifespan and maturation ages.
-- Werewolf body dimensions and degree of sexual dimorphism.
-- Vampire nutrient requirements and safe feeding intervals.
-- Population ranges and regional adaptations.
-- Whether either lineage has a documented evolutionary relationship with humans or shares only distant ancestry.
-- How their biology influences settlement architecture and social organization.
+For now, humans, elves, werewolves, and vampires are separate branches of a broader mammalian/hominin radiation. Do not establish exact ancestry, interbreeding compatibility, or hybrid populations until the civilization and evolutionary history work is completed.
