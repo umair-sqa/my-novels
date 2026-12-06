@@ -1,6 +1,6 @@
 # Adventurer Guilds and Dungeon Ownership
 
-**Status:** PROVISIONAL WORKING DESIGN  
+**Status:** SELECTED WORKING CANON  
 **Related systems:** [14 — Dungeon Formation and Life Cycle](14-DUNGEON-FORMATION-AND-LIFE-CYCLE.md), [33 — Political Geography and Settlements](33-POLITICAL-GEOGRAPHY-AND-SETTLEMENTS.md)
 
 Guilds exist because dangerous exploration requires repeatable training, pooled capital, records, contracts, and accountability. They are not a universal adventurer's guild with identical authority in every country.
@@ -117,11 +117,10 @@ The adventurer who eventually kills the dragon should not be an inexplicable cho
 
 The final expedition should be costly, limited, and fallible. Its success depends on preparation and the dragon's accumulated physical decline, not a miraculous weapon.
 
-## 9. Open decisions
+## 9. Remaining detail
 
-- Whether the major Crownfold guild is a single association or a federation.
-- The name and legal issuer of the Cinderfall charter.
-- Exact charter boundary and resource schedule.
-- Guild rank or certification system, if any.
-- Rescue obligations and compensation rules.
-- Which records survive long enough to inform the final hunter.
+- Exact surveyed charter boundary and resource schedule.
+- Individual guild membership, ranks, and contract terms where plot requires them.
+- Specific rescue liabilities and compensation disputes.
+
+The Cinderfall charter-holder and its selected terms are fixed in [46 — Cinderfall Settlements and Dungeon Charter](46-CINDERFALL-SETTLEMENTS-AND-DUNGEON-CHARTER.md).
