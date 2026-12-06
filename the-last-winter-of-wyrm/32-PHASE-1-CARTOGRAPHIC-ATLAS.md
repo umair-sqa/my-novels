@@ -14,7 +14,7 @@
 - Latitude and longitude guides are schematic.
 - Continental land shares remain the authorial area targets: Avarn 28%, Kharad 25%, Mereth 20%, Theryn 15%, Ostel 12%.
 - The silhouettes are illustrative and have not been measured in an equal-area GIS projection. Do not infer the stated land shares by measuring the drawn polygons.
-- The plate is for relative placement and broad climate logic, not navigation or precise distance measurement.
+- An equatorial reference bar of 5,000 km is shown. Because the plate is schematic and not a rigorous equal-area projection, use it only as a broad global reference, not for route measurement or continental area measurement.
 - A flat world map necessarily distorts some combination of shape, area, distance, and direction. A general world reference plate should not be mistaken for a navigation chart. See the USGS projection guide in the research references.
 
 ## Plate 02 — Avarn regional map
@@ -39,7 +39,7 @@
 - Local map frame: 60 × 50 km.
 - Grid spacing: 5 km.
 - Scale bar: 10 km.
-- Nominal print scale: approximately 1:286,000 at 150 dpi.
+- Nominal print scale: approximately 1:295,000 at 150 dpi.
 - Catchment planning area: approximately 1,800 km².
 - Adult dragon core hunting range: approximately 900 km².
 - Shows Crownspine upper slopes, Blackglass Escarpment, the Cinderfall Wild Dungeon, Ashwood Forest, Eastern Grass Break, three runoff streams, the main river, and Reedwater Flats.
