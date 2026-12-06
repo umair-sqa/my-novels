@@ -1,14 +1,14 @@
 # Dragon Starting Region — The Cinderfall Basin
 
-**Status:** PROPOSED LOCAL CANON  
+**Status:** SELECTED WORKING LOCAL CANON  
 **Continent:** Avarn  
-**Purpose:** Establish a coherent opening habitat for the dragon's hatchling and juvenile stages.
+**Purpose:** Establish a coherent habitat for the dragon from hatching through adult territorial life.
 
 ## 1. Location
 
 The Cinderfall Basin lies on the eastern shoulder of the Crownspine mountain system, where old volcanic uplands descend into a broad forested valley. It sits within the Ashen Reach transition zone, far enough from the active volcanic core to support a living food web, but close enough to retain geothermal heat and lithic/thermal elemental deposits.
 
-The basin is not a single dungeon chamber. It is a connected landscape of high slopes, ravines, streams, forest margins, exposed basalt, caves, and a saturated subterranean pocket.
+The basin is a connected landscape of high slopes, ravines, streams, forest margins, exposed basalt, caves, and a saturated subterranean pocket.
 
 ## 2. Terrain layout
 
@@ -21,7 +21,19 @@ From highest elevation to lowest:
 6. **The Reedwater Flats:** marshy low ground with amphibians, fish, insects, and seasonal flooding.
 7. **Eastern Grass Break:** open grassland and scrub where larger herbivores graze and predators can be seen at distance.
 
-## 3. Climate
+## 3. Spatial and population model
+
+For ecological planning, the connected Cinderfall catchment is approximately **1,800 km²**. The protagonist's adult hunting range is approximately **900 km²**.
+
+The hunting range is a mixed mosaic:
+- 405 km² Ashwood forest and woodland edge.
+- 180 km² Eastern Grass Break and meadows.
+- 225 km² Crownspine foothills and cliffs.
+- 90 km² Reedwater wetlands and streams.
+
+These are planning areas, not surveyed boundaries. Exact travel distances remain subject to the scaled map.
+
+## 4. Climate
 
 The basin has a cool temperate mountain climate:
 - Spring thaw causes high runoff, mudslides, and unstable cave water levels.
@@ -31,7 +43,7 @@ The basin has a cool temperate mountain climate:
 
 Prevailing winds generally move from the western ocean-facing slopes across the Crownspine and descend into the basin in variable gusts. Local valley winds reverse between day and night.
 
-## 4. Elemental profile
+## 5. Elemental profile
 
 - **Dominant tendency:** Thermal.
 - **Secondary tendency:** Lithic.
@@ -40,20 +52,35 @@ Prevailing winds generally move from the western ocean-facing slopes across the 
 
 The dungeon's warm chambers are not uniformly hot. Temperature and elemental concentration vary by depth, rock type, airflow, and distance from the fault.
 
-## 5. Food web outline
+## 6. Cinderfall food web and prey supply
 
-This is a habitat framework, not yet the finalized species catalogue.
+The surface food web is built on conifers, broadleaf trees, shrubs, grasses, mosses, lichens, wetland plants, and cave fungi. Herbivores include redhorn deer, slateback elk, cliff goats, burrow hares, bark mice, fish, and amphibians. Predators include greyback wolves, crown lynx, cliff wyverns, ember stoats, cave snakes, marsh otters, and the rare true dragon.
 
-- **Primary producers:** conifers, broadleaf trees, shrubs, grasses, mosses, lichens, wetland plants, and cave-adapted fungi.
-- **Small consumers:** insects, burrowing mammals, amphibians, fish, and cave invertebrates.
-- **Mid-sized prey:** forest browsers, ground birds, small herd animals, and stream fish.
-- **Large prey:** seasonal mixed-herbivore herds using the eastern grass break and lower forest margins.
-- **Predators:** pack hunters, solitary forest predators, aerial hunters, and dungeon-adapted carnivores.
-- **Scavengers and decomposers:** carrion birds, cave scavengers, insects, fungi, and microbial communities.
+The 900 km² hunting range has the following average standing prey population in the selected model:
 
-Species names, body sizes, breeding seasons, and population densities will be finalized in Phase 2. Do not draft a hunt until suitable prey species and their behavior are specified.
+| Prey group | Estimated count | Standing biomass |
+|---|---:|---:|
+| Redhorn deer | 1,400 | 91 tonnes |
+| Slateback elk | 300 | 66 tonnes |
+| Cliff goats | 700 | 31.5 tonnes |
+| Burrow hares | 7,000 | 21 tonnes |
+| Small mammals, birds, fish and amphibians | Mixed | 15 tonnes |
+| **Total** | | **224.5 tonnes** |
 
-## 6. Dungeon ecology and hazards
+Estimated annual edible prey production is approximately 37 tonnes. This is a fictional model derived from assumed annual biomass replacement rates and an edible fraction. It is not a real census.
+
+Normal resident predators:
+- Two greyback wolf packs of about seven individuals each.
+- Approximately seven adult crown lynx across the range.
+- Two resident cliff wyverns.
+- One mature true dragon in the core range.
+- Variable numbers of foxes, stoats, snakes, otters, and other small predators.
+
+The adult dragon's average annual food requirement is approximately 1.5 tonnes of edible biomass. The entire predator and settlement harvest model uses approximately 19.4 tonnes against a conservative planning allowance of 29.6 tonnes. This leaves a buffer for seasonal scarcity, natural losses, uncounted scavengers, and estimation error.
+
+See [25 — Cinderfall Carrying Capacity](25-CINDERFALL-CARRYING-CAPACITY.md) for assumptions and calculations.
+
+## 7. Dungeon ecology and hazards
 
 The Cinderfall Wild Dungeon contains:
 - Warm chambers suitable for resting and early development.
@@ -61,16 +88,16 @@ The Cinderfall Wild Dungeon contains:
 - Narrow fissures that exclude large predators but can trap a growing dragon.
 - Flood channels that swell during spring thaw.
 - Poorly ventilated pockets where gases may accumulate.
-- A few unstable fault chambers where elemental concentration fluctuates.
+- Unstable fault chambers where elemental concentration fluctuates.
 - Resident cave fauna, scavengers, and predators.
 
-The dungeon is not a safe nursery by design. It is a habitat with thermal advantages and serious risks.
+The connected nursery chambers produce approximately 180–250 kg/year of edible small-fauna biomass in an ordinary year. This can support one hatchling in its earliest years, but not a growing juvenile indefinitely.
 
-## 7. Opening-life-stage opportunities
+## 8. Opening-life-stage opportunities
 
-The region can support the planned opening beats:
+The region supports:
 - Hatching in a warm chamber.
-- Early feeding on small cave fauna.
+- Early feeding on cave invertebrates, small vertebrates, eggs, fish, and carrion fragments.
 - Encounters with scavengers and a larger predator.
 - A collapse or flood forcing movement.
 - Exit to the surface through a ravine.
@@ -78,7 +105,7 @@ The region can support the planned opening beats:
 - Hunting along the forest edge and grass break.
 - Establishment of a first den in a defensible basalt cavity.
 
-## 8. Map continuity
+## 9. Map continuity
 
 Before drafting the first chapter, create a local sketch with:
 - Scale and elevation contours.
@@ -90,35 +117,23 @@ Before drafting the first chapter, create a local sketch with:
 
 Do not assign exact travel distances until this map exists.
 
-## 9. Named local fauna — Phase 2 working roster
-
-These are proposed species names and roles; see [Fauna Catalogue](18-FAUNA-CATALOGUE.md).
+## 10. Named local fauna
 
 ### Producers and small consumers
-- Ashwood oak, black pine, berry thorn, mountain sedge, reed beds, cave fungi, and mineral microbial films.
-- Bark mice and burrow hares feed on seeds, roots, shoots, fungi, and insects.
-- Cave crickets, pale grubs, and glasswing moth larvae use fungal growth, detritus, and mineral-associated microbial films.
-- Reedwater fish and marsh amphibians feed on algae, aquatic plants, and invertebrates.
+Ashwood oak, black pine, berry thorn, mountain sedge, reed beds, cave fungi, mineral microbial films, bark mice, burrow hares, cave crickets, pale grubs, glasswing moth larvae, reedwater fish, and marsh amphibians.
 
 ### Herbivores and prey
-- **Redhorn deer:** medium-large forest-edge browser and grazer; moves between woodland cover and grassland.
-- **Slateback elk:** large herd herbivore; uses high meadows in summer and lower woodland in winter.
-- **Cliff goat:** mountain browser on ledges and steep slopes.
-- **Burrow hare:** small, fast-breeding prey animal common around scrub and forest margins.
-- **Bark mouse:** abundant small prey, especially for juvenile predators.
-- **Reedwater fish:** seasonal upstream spawner and food source for wetland predators.
+Redhorn deer, slateback elk, cliff goats, burrow hares, bark mice, and reedwater fish.
 
 ### Predators and competitors
-- **Greyback wolf:** pack hunter that follows deer and elk routes; may harass a juvenile dragon or compete over a carcass.
-- **Crown lynx:** solitary forest ambush hunter; a threat to hatchlings, not a credible opponent for an adult dragon.
-- **Cliff wyvern:** large gliding predator using escarpment updrafts; competes for ledges and aerial prey.
-- **Ember stoat:** small dungeon predator that hunts cave crickets, mice, and young cave fauna.
-- **Cave snake:** narrow-passage ambush predator; dangerous to small animals and vulnerable young.
+Greyback wolves, crown lynx, cliff wyverns, ember stoats, cave snakes, marsh otters, and the true dragon.
 
 ### Scavengers and decomposers
-Carrion crows, bone beetles, cave scavengers, fungi, and microbes exploit kills and remains. A dragon's carcass will attract these organisms and can change local predator movement.
+Carrion crows, bone beetles, cave scavengers, fungi, and microbes.
 
-## 10. Local food-chain examples
+For sizes, reproduction, maturation, and lifespan, see [28 — Cinderfall Fauna Life History](28-CINDERFALL-FAUNA-LIFE-HISTORY.md).
+
+## 11. Local food-chain examples
 
 1. Ashwood berries and seeds → bark mice → foxes and crown lynx.
 2. Mountain sedges → cliff goats → greyback wolves or cliff wyverns.
@@ -128,8 +143,8 @@ Carrion crows, bone beetles, cave scavengers, fungi, and microbes exploit kills 
 6. Cave fungi and microbial films → pale grubs and cave crickets → ember stoats and cave snakes.
 7. Any large carcass → carrion crows, bone beetles, fungi, microbes, and competing scavengers.
 
-## 11. Hatchling survival constraints
+## 12. Hatchling survival constraints
 
-A newly hatched dragon cannot safely hunt deer, elk, goats, wolves, or wyverns. Early food must consist of accessible cave invertebrates, small vertebrates, eggs, fish, and carrion fragments. The hatchling is vulnerable to ember stoats, cave snakes, flooding, cold exposure, falls, infection, and starvation.
+A newly hatched dragon cannot safely hunt deer, elk, goats, wolves, or wyverns. Early food consists of accessible cave invertebrates, small vertebrates, eggs, fish, and carrion fragments. The nursery can support one hatchling for only a limited period; by age three, the growing dragon must move into surface habitat.
 
-The first major predator encounter should be a threat the hatchling can survive through concealment, escape, or the environment—not by overpowering an adult predator.
+The protagonist's orphaning is an exceptional event. A fault shift and partial chamber collapse during final incubation killed or trapped the guarding parent. One viable egg remained in a warm pocket; the other egg or eggs failed. The second parent's fate is unknown and is not assumed to be resolved in the opening chapters.
