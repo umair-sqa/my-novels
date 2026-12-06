@@ -61,4 +61,28 @@ She followed their scent to the upper fissure.
 
 Beyond it, the air smelled of grass and distant smoke. The creatures had gone toward the surface. She returned to the den by the lower passage.
 
+She returned to the upper fissure after the next long rest.
+
+The cloth marker still hung from the projection. Its scent had weakened, but the cord remained. She touched it with one claw. The strip moved, then settled against the stone.
+
+Beyond it, the surveyors had left a narrow line of pale dust where they had measured the passage. She followed the line to the collapsed nursery and stopped. Their footprints ended before the unstable slope. One of the creatures had placed a small stone at the edge of the rubble, perhaps to mark the place where the floor had shifted.
+
+She pressed her nose to the stone.
+
+It smelled of hands and lamp oil.
+
+A faint vibration passed through the wall. She withdrew into the side passage and waited. The surveyors did not return that day, but the mountain continued to move beneath the floor. A pebble fell from the ceiling and struck the pale marker.
+
+She moved away.
+
+The next time the two-legged creatures entered, they came with more rope and a longer pole. They measured the distance to the collapse, then turned back before reaching the warm current. Their voices rose when one of them found a deep print in the dust.
+
+She remained behind the wall.
+
+The print was hers, left after she had crossed the passage during the previous season. The creatures measured it, compared it with a length of wood, and marked the wall beside it. One crouched and touched the edge, then wiped the dust from his fingers.
+
+She waited until they left.
+
+Their marks now showed where they had found her passage. The next time she used it, she chose the lower route and avoided the measured floor.
+
 The dungeon had not changed its shape for them. Yet their marks now crossed its walls, and their scent remained where only damp and old stone had been.
