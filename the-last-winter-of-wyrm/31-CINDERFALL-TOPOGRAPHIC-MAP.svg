@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1250" viewBox="0 0 1500 1250">
+<defs>
+<pattern id="wood" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M10 3L4 17H16Z" fill="#63865d" opacity=".55"/></pattern>
+<pattern id="marsh" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M0 9H18M9 0V18" stroke="#75a9a1" opacity=".5"/></pattern>
+<pattern id="rock" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 22L22 0M-5 5L5 -5M17 27L27 17" stroke="#9d8068" opacity=".35"/></pattern>
+</defs>
+<rect width="1500" height="1250" fill="#edf0df"/>
+<text x="70" y="60" font-family="Georgia" font-size="34" fill="#34483a">CINDERFALL BASIN</text><text x="72" y="90" font-family="Arial" font-size="14" letter-spacing="3" fill="#667b68">LOCAL TOPOGRAPHIC PLATE 03 · NORTH UP · 60 × 50 KM FRAME</text>
+<!-- map frame -->
+<rect x="110" y="140" width="1200" height="1000" fill="#e4ead8" stroke="#4c6654" stroke-width="3"/>
+<!-- 5 km grid = 100px -->
+<g stroke="#9caf9b" stroke-width="1" opacity=".65">
+<path d="M110 140V1140"/><path d="M230 140V1140"/><path d="M350 140V1140"/><path d="M470 140V1140"/><path d="M590 140V1140"/><path d="M710 140V1140"/><path d="M830 140V1140"/><path d="M950 140V1140"/><path d="M1070 140V1140"/><path d="M1190 140V1140"/><path d="M1310 140V1140"/>
+<path d="M110 140H1310"/><path d="M110 265H1310"/><path d="M110 390H1310"/><path d="M110 515H1310"/><path d="M110 640H1310"/><path d="M110 765H1310"/><path d="M110 890H1310"/><path d="M110 1015H1310"/><path d="M110 1140H1310"/>
+</g>
+<!-- catchment boundary 1800 sq km approximate ellipse -->
+<path d="M250 300 Q380 185 650 205 Q960 170 1150 365 Q1280 540 1170 860 Q1030 1080 710 1080 Q400 1090 220 850 Q110 590 250 300Z" fill="none" stroke="#526c8b" stroke-width="4" stroke-dasharray="14 9"/>
+<text x="260" y="1070" font-family="Arial" font-size="16" fill="#526c8b">CATCHMENT BOUNDARY · ~1,800 km²</text>
+<!-- Crownspine upper slopes and Blackglass -->
+<path d="M110 140H800L770 300 680 385 590 360 520 470 420 445 340 560 220 500 110 600Z" fill="#b9b7a9" stroke="#766f62" stroke-width="3"/>
+<path d="M110 140H800L770 300 680 385 590 360 520 470 420 445 340 560 220 500 110 600Z" fill="url(#rock)"/>
+<g fill="#f5f3e9" stroke="#777c75" stroke-width="2"><path d="M170 270l50-90 48 94zM320 330l48-95 50 100zM495 310l52-105 53 110zM650 260l44-88 46 94z"/></g>
+<text x="250" y="210" font-family="Georgia" font-size="23" fill="#55584f">CROWNSPINE UPPER SLOPES</text>
+<path d="M280 490 Q420 420 610 450 Q720 465 820 540 L780 670 620 720 430 680 300 610Z" fill="#9c8d7a" stroke="#6d5f51" stroke-width="3"/>
+<path d="M280 490 Q420 420 610 450 Q720 465 820 540 L780 670 620 720 430 680 300 610Z" fill="url(#rock)"/>
+<text x="490" y="555" font-family="Georgia" font-size="23" fill="#493f35">BLACKGLASS ESCARPMENT</text>
+<!-- Ashwood forest -->
+<path d="M570 650 Q690 590 850 660 Q980 700 1000 875 L900 1010 680 1010 520 900Z" fill="#b1c99a" stroke="#78946f" stroke-width="2"/><path d="M570 650 Q690 590 850 660 Q980 700 1000 875 L900 1010 680 1010 520 900Z" fill="url(#wood)"/><text x="760" y="810" font-family="Georgia" font-size="27" fill="#385b3e">ASHWOOD FOREST</text>
+<!-- grass break -->
+<path d="M980 430 Q1160 410 1300 520 L1300 1000 1120 1070 970 900 1020 700Z" fill="#d6cf9c" stroke="#a79c68" stroke-width="2"/><text x="1135" y="760" font-family="Georgia" font-size="23" fill="#716338" text-anchor="middle">EASTERN</text><text x="1135" y="789" font-family="Georgia" font-size="23" fill="#716338" text-anchor="middle">GRASS BREAK</text>
+<!-- streams -->
+<g fill="none" stroke="#4a9eb6" stroke-width="8" stroke-linecap="round">
+<path d="M330 410 Q390 520 470 620 T650 820 Q720 880 850 940"/>
+<path d="M560 370 Q600 500 680 590 T850 810 Q900 875 960 940"/>
+<path d="M750 430 Q760 560 850 660 T1000 880"/>
+<path d="M850 940 Q970 960 1070 1020 T1280 1070" stroke-width="12"/>
+</g>
+<g font-family="Arial" font-size="15" fill="#33788e"><text x="330" y="465">North Runoff</text><text x="555" y="405">Middle Runoff</text><text x="760" y="480">South Runoff</text><text x="1030" y="1010">Main River →</text></g>
+<!-- Reedwater flats -->
+<path d="M1010 890 Q1110 850 1300 920 L1310 1140H940Q990 1030 1010 890Z" fill="#b5d0c0" stroke="#66968d" stroke-width="2"/><path d="M1010 890 Q1110 850 1300 920 L1310 1140H940Q990 1030 1010 890Z" fill="url(#marsh)"/><text x="1115" y="1100" font-family="Georgia" font-size="22" fill="#3e7771" text-anchor="middle">REEDWATER FLATS</text>
+<!-- dungeon location under escarpment -->
+<path d="M500 610l22-16 22 16-22 16Z" fill="#b64e37" stroke="#fff" stroke-width="3"/><path d="M522 610L430 735" stroke="#a34a35" stroke-width="3"/><text x="300" y="760" font-family="Arial" font-size="17" fill="#8d4231">CINDERFALL WILD DUNGEON</text><text x="300" y="784" font-family="Arial" font-size="13" fill="#8d4231">Fault chambers below escarpment</text>
+<!-- hatch chamber and exits -->
+<circle cx="570" cy="635" r="10" fill="#e7a64c" stroke="#fff" stroke-width="3"/><text x="585" y="650" font-family="Arial" font-size="14" fill="#754d24">Hatch chamber</text>
+<path d="M535 625 Q470 680 420 730" stroke="#b64e37" stroke-width="3" stroke-dasharray="7 6" fill="none"/><text x="375" y="700" font-family="Arial" font-size="12" fill="#8d4231">Ravine exit</text>
+<!-- first den and launch shelf -->
+<path d="M720 520l14-12 14 12-14 12Z" fill="#443b33" stroke="#fff" stroke-width="2"/><text x="750" y="515" font-family="Arial" font-size="14" fill="#493f35">First den candidate</text>
+<path d="M650 450l13-22 13 22Z" fill="#fff" stroke="#655b4e" stroke-width="2"/><text x="680" y="440" font-family="Arial" font-size="13" fill="#51493e">Launch shelf</text>
+<!-- adult range -->
+<path d="M340 310 Q500 230 780 290 Q1000 360 1080 640 Q1090 880 850 990 Q590 1030 380 830 Q230 600 340 310Z" fill="none" stroke="#b66a3f" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="900" y="300" font-family="Arial" font-size="16" fill="#9b5737">ADULT CORE RANGE · ~900 km²</text>
+<!-- scale and north arrow -->
+<g transform="translate(1140 185)"><path d="M0 50L18 0 36 50 18 38Z" fill="#40584b"/><text x="18" y="-12" text-anchor="middle" font-family="Arial" font-size="18" fill="#40584b">N</text></g>
+<g transform="translate(170 1085)"><path d="M0 0H200M0 -9V9M100 -9V9M200 -9V9" stroke="#40584b" stroke-width="5"/><text x="100" y="30" text-anchor="middle" font-family="Arial" font-size="16" fill="#40584b">10 km</text></g>
+<text x="110" y="1190" font-family="Arial" font-size="13" fill="#586f60">Grid spacing: 5 km · Scale: 1:250,000 at 150 dpi · Contours are schematic elevation bands; no surveyed coordinates.</text>
+</svg>
