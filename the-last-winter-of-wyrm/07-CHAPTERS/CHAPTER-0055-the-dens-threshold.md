@@ -3,7 +3,9 @@
 - **Timeline:** CR 792; dragon age about 180
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Southern warm shelter and Basalt Den approach
-- **Status:** First manuscript draft
+- **Status:** Expanded manuscript draft
+
+---
 
 The air changed before the footfalls reached her.
 
@@ -31,7 +33,9 @@ Stone broke. The shapes scattered. A line of light crossed the passage, and the 
 
 She opened her jaws.
 
-The breath gathered behind her throat, slow and painful. She released a short incendiary burst toward the barrier. The flame rolled through the narrow passage, bright enough to turn the stone white.
+The breath gathered behind her throat, slow and painful. She drew air in. The old pressure rose, but not as it had in earlier years. She held it until the muscles beneath her jaw tightened, then released a short incendiary burst toward the barrier.
+
+The flame rolled through the narrow passage, bright enough to turn the stone white.
 
 The ward flashed.
 
@@ -39,7 +43,19 @@ The discharge bent away from the centre of the group, striking the side wall ins
 
 The two-legged creatures fell back.
 
-She stepped through the broken stone, but her forelimbs slipped on the debris. The left wing struck the wall. A sharp pain crossed the old scar.
+She stepped through the broken stone, but her forelimbs slipped on the debris. The left wing struck the wall. A sharp pain crossed the old scar. She lowered her head to steady herself and smelled blood from the broken barrier, lamp oil, and the hot metal of the anchor.
+
+A shape moved at the far end of the passage.
+
+She lunged.
+
+The shape vanished behind the bend. She struck the wall instead, sending a piece of stone down the corridor. The impact echoed through the chamber.
+
+The hunters did not flee.
+
+She could hear them moving beyond the barrier. One footfall dragged. Another came quickly, then stopped. The humming object gave a thin pulse. The air carried the scent of fear and heated metal.
+
+She gathered breath again, but the reserve did not answer quickly. The first burst had left her throat raw. She could force another, but the pressure rose slowly.
 
 The passage was no longer clear. The hunters had reached the threshold, and she had spent part of the fire she had left.
 
