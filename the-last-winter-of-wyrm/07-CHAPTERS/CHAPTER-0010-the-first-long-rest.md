@@ -75,16 +75,14 @@ She began to search for shelter before feeding heavily. A narrow approach matter
 
 When the cleft was empty, she climbed to the upper ledge.
 
+The scale from the nursery rested in a dry notch above the cleft, where she had left it before descending. Its old scent had faded, but she touched it with her muzzle before lifting it carefully between her teeth.
+
 The wind moved across her face. Below, the ravine held several routes: the stream, the grassland, the thorn trees, and the darker belt of forest. She could smell animals in all of them.
 
 Her body had grown heavier. The wings had lengthened, but they still shook after a hard climb. The left membrane pulled where it had caught the stone. She opened it halfway, then folded it again.
 
 The sky remained too large to cross.
 
-She looked down at the cleft where the carcass had been. The birds were still picking at the bones. The foxlike hunter had returned to the edge, waiting for what remained.
-
-She moved away before they noticed her.
-
-A meal could feed her. A meal could also make her helpless.
+She moved away from the cleft, carrying the scale toward the upper opening. A meal could feed her. A meal could also make her helpless.
 
 She would need to choose the place before she chose the prey.
