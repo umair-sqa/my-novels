@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+<defs><pattern id="forest" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M12 3L5 18H19Z" fill="#78946a" opacity=".35"/></pattern><pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 14L14 0" stroke="#aa8b69" stroke-width="1" opacity=".25"/></pattern></defs>
+<rect width="1400" height="1000" fill="#e9f0e6"/><text x="70" y="62" font-family="Georgia" font-size="34" fill="#2c4439">AVARN · REGIONAL ATLAS</text><text x="72" y="91" font-family="Arial" font-size="14" letter-spacing="3" fill="#657d70">PLATE 02 · CROWN SPINE AND ASHEN REACH · NORTH UP</text>
+<g stroke="#a1b6a0" stroke-width="1" opacity=".65"><path d="M100 150H1300M100 300H1300M100 450H1300M100 600H1300M100 750H1300M100 900H1300"/><path d="M250 130V900M450 130V900M650 130V900M850 130V900M1050 130V900M1250 130V900"/></g>
+<path d="M100 170 Q260 130 430 175 T760 155 T1110 170 L1300 230 1290 850 Q1100 920 920 860 T540 900 280 840 100 760Z" fill="#d4dfc7" stroke="#6e8b71" stroke-width="4"/>
+<!-- western maritime belt -->
+<path d="M100 170 Q230 145 340 195 L390 830 Q235 885 100 760Z" fill="#b7d2d2"/><path d="M130 210 Q235 260 320 330 Q250 460 325 570 Q240 690 145 740" fill="none" stroke="#709aa4" stroke-width="8"/>
+<text x="190" y="450" font-family="Georgia" font-size="25" fill="#476d79" transform="rotate(-90 190 450)">WESTERN SHALLOWS</text>
+<!-- Crownspine mountain chain -->
+<path d="M420 170 Q500 270 570 360 Q625 450 700 535 Q770 630 835 735" fill="none" stroke="#6b6255" stroke-width="70" opacity=".35"/>
+<path d="M420 170 Q500 270 570 360 Q625 450 700 535 Q770 630 835 735" fill="none" stroke="#9b9a8c" stroke-width="42" stroke-dasharray="4 15"/>
+<g fill="#f4f2e8" stroke="#777b73" stroke-width="2">
+<path d="M385 205l45-90 47 93zM485 303l52-112 53 120zM566 405l58-125 58 129zM665 530l53-116 57 123zM770 655l55-110 56 117z"/>
+</g><text x="555" y="260" font-family="Georgia" font-size="26" fill="#4e554c" transform="rotate(48 555 260)">CROWNSPINE</text>
+<!-- Greenfold forest -->
+<path d="M350 310 Q420 350 460 460 Q500 580 465 730 L340 800 290 600Z" fill="#9dbb8d"/><path d="M350 310 Q420 350 460 460 Q500 580 465 730 L340 800 290 600Z" fill="url(#forest)"/><text x="370" y="580" font-family="Georgia" font-size="24" fill="#365c40">GREENFOLD</text>
+<!-- Ashen Reach -->
+<path d="M760 280 Q900 220 1090 300 L1200 470 1120 720 930 770 820 610Z" fill="#c7b29a" stroke="#9b795e" stroke-width="3"/><path d="M760 280 Q900 220 1090 300 L1200 470 1120 720 930 770 820 610Z" fill="url(#hatch)"/><text x="1010" y="470" font-family="Georgia" font-size="29" fill="#795c43">ASHEN REACH</text>
+<!-- Sere Marches -->
+<path d="M900 760 Q1070 720 1280 800 L1290 870 960 885 820 820Z" fill="#d7c99d"/><text x="1080" y="830" font-family="Georgia" font-size="22" fill="#806d40">SERE MARCHES</text>
+<!-- Rivers -->
+<g fill="none" stroke="#4c98ad" stroke-width="5"><path d="M530 350 Q610 390 650 475 T760 610 910 690 1110 730"/><path d="M650 490 Q620 570 690 660 T840 810"/><path d="M810 560 Q850 600 920 630 T1060 650"/></g>
+<!-- Cinderfall -->
+<circle cx="895" cy="420" r="14" fill="#c05239" stroke="white" stroke-width="4"/><path d="M895 420L1030 360" stroke="#a54b37" stroke-width="3"/><text x="1040" y="355" font-family="Arial" font-size="21" fill="#874432">CINDERFALL BASIN</text><text x="1040" y="381" font-family="Arial" font-size="14" fill="#874432">Eastern Crownspine shoulder</text>
+<!-- compass and scale -->
+<g transform="translate(1240 160)" fill="#435a50"><path d="M0 48L18 0 36 48 18 37Z"/><text x="18" y="-12" text-anchor="middle" font-family="Arial" font-size="18">N</text></g>
+<g transform="translate(1050 925)"><path d="M0 0H200M0 -7V7M100 -7V7M200 -7V7" stroke="#405b53" stroke-width="4"/><text x="100" y="27" text-anchor="middle" font-family="Arial" font-size="15" fill="#405b53">200 km</text></g>
+<text x="70" y="965" font-family="Arial" font-size="12" fill="#63786b">Regional planning map · generalized terrain and drainage · scale bar applies to this plate only · exact geodetic coordinates not assigned</text>
+</svg>
