@@ -1,6 +1,6 @@
 # Apex Predators and Large Competitors
 
-**Status:** RESEARCH-INFORMED PROPOSED ECOLOGICAL CANON  
+**Status:** RESEARCH-INFORMED SELECTED WORKING CANON  
 **Principle:** Apex status is local and conditional. No species dominates every habitat.
 
 ## 1. Avarn
