@@ -1,6 +1,6 @@
 # Reproduction, Competition, and Migration
 
-**Status:** PROPOSED ECOLOGICAL FRAMEWORK
+**Status:** RESEARCH-INFORMED PROPOSED ECOLOGICAL FRAMEWORK
 
 ## 1. Reproduction across the ecosystem
 
@@ -16,15 +16,29 @@ Reproductive timing follows food availability, weather, safe nesting sites, and 
 ### Magical fauna
 Elemental adaptations do not remove reproductive costs. Specialized cave species may have low fecundity because their habitats are narrow and stable breeding sites are scarce.
 
-### True dragons
-- Low clutch size and long incubation.
-- Long juvenile dependency and delayed maturity.
-- Breeding is constrained by territory quality and body condition.
-- Adults may meet only during a limited reproductive period.
-- Offspring survival is low; successful reproduction is rare.
+### True dragons — selected baseline
+- Clutch of 1–2 eggs.
+- Breeding interval approximately 10–15 years for a healthy adult female.
+- Incubation approximately 14–18 months.
+- Parent or parents guard the nest and may remain with hatchlings for 2–4 years.
+- Sexual maturity approximately 30 years.
+- Low offspring survival; long-lived adults do not imply high population growth.
 
-### Werewolves and vampires
-Both are live-bearing mammals with extended parental care. Their reproductive rates are low enough that populations cannot recover quickly from mass mortality.
+### Werewolves — selected baseline
+- Live-bearing; usually one offspring, twins uncommon.
+- Gestation 8–9 months.
+- Sexual maturity 18–20 years.
+- Typical lifespan 75–95 years.
+- Long juvenile learning and dependency period.
+
+### Vampires — selected baseline
+- Live-bearing; usually one offspring, twins uncommon.
+- Gestation approximately 9 months.
+- Sexual maturity 18–22 years.
+- Typical lifespan 85–115 years.
+- Offspring require years of feeding supervision and cultural learning.
+
+These are fictional design values selected for internal consistency, not direct real-world estimates.
 
 ## 2. Competition
 
@@ -36,6 +50,8 @@ Competition occurs at multiple scales:
 - **Within dungeons:** breeding chambers, stable temperatures, oxygen, prey, and elemental gradients.
 
 Most competition is resolved through avoidance, timing, display, or resource partitioning. Fighting is costly. Injuries reduce future feeding and reproductive success.
+
+Solitary ambush predators and social pursuit predators should not share identical kill rates. Social hunters may share large carcasses and reduce per-individual costs, while solitary hunters may need more frequent individual kills. Scavengers can remove a substantial portion of a carcass before the original hunter finishes feeding.
 
 ## 3. Migration and seasonal movement
 
@@ -76,17 +92,21 @@ A dragon's range changes with age and body size:
 
 Dragons do not migrate on a fixed annual route unless prey or climate makes it worthwhile. Flight is expensive; the dragon should not travel vast distances without a reason.
 
-## 5. Carrying capacity
+## 5. Carrying capacity and prey biomass
 
-A habitat supports only a limited number of large predators. For every apex species, estimate:
-- Available prey biomass per season.
-- Habitat area and productivity.
-- Prey replacement rate.
-- Competition and scavenger pressure.
-- Seasonal bottlenecks.
-- Water and den availability.
+A useful first-pass ecological heuristic from comparative carnivore research found that roughly 10,000 kg of prey biomass can support around 90 kg of carnivore biomass. This is not a universal law and must not be mistaken for annual kill requirements.
 
-A dragon's territory should feel large because its food demand is large, not because a map labels it as a kingdom.
+For the proposed 120 kg adult dragon, that relationship gives a rough screening figure of about 13,300 kg of prey biomass in the relevant food system. This is only a sanity check. It does not account fully for the dragon's unusual flight costs, elemental metabolism, scavenging, prey size, seasonal productivity, or competitors.
+
+A proper range estimate must calculate:
+1. Prey standing biomass by species and season.
+2. Annual prey production and replacement.
+3. Dragon daily energy expenditure at rest, during flight, hunting, digestion, and thermoregulation.
+4. Edible fraction of kills and carcass losses to scavengers.
+5. Competing predators and human harvest.
+6. Drought, winter, migration, and other bottlenecks.
+
+Do not derive a dragon's territory from a single predator-to-prey ratio. Use the ratio only to identify obviously impossible densities.
 
 ## 6. Disease, parasites, and population regulation
 
