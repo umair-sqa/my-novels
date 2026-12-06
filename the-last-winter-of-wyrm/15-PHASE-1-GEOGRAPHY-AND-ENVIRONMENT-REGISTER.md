@@ -1,6 +1,7 @@
 # Phase 1 Geography and Environment Register
 
-**Status:** Written baseline complete; scaled visual mapping remains a production task.
+**Status:** COMPLETE FOR NOVEL PLANNING AND DRAFTING  
+**Cartographic status:** Three map plates created and integrated. They are planning maps, not survey-grade geographic data.
 
 ## Working decisions
 | Topic | Current baseline | Status |
@@ -15,30 +16,41 @@
 | Elemental tendencies | Thermal, hydric, aeric, lithic, electrical, cryic | PROPOSED |
 | Dungeon cause | Persistent elemental oversaturation | CANON from concept |
 | Dungeon life cycle | Accumulation → saturation → restructuring → ecology → maturity → decline/collapse | PROPOSED |
-| Dragon origin region | Cinderfall Basin, Avarn | PROPOSED |
+| Dragon origin region | Cinderfall Basin, Avarn | SELECTED WORKING CANON |
+| Cinderfall catchment | Approximately 1,800 km² | SELECTED PLANNING VALUE |
+| Adult dragon core range | Approximately 900 km² | SELECTED PLANNING VALUE |
 
-## Completed written components
+## Cartographic deliverables
+- [x] Vaelora global reference map with continent placement and schematic latitude/longitude guides.
+- [x] Avarn regional map with scale bar, Crownspine, Greenfold, Ashen Reach, Sere Marches, and Cinderfall marker.
+- [x] Cinderfall local map with 60 × 50 km frame, 5 km grid, scale bar, terrain zones, drainage, dungeon, hatch chamber, ravine exit, launch shelf, and first-den candidate.
+- [x] Cartographic atlas documenting map scale, use, and limitations.
+- [x] Spatial continuity rules for travel and movement.
+- [x] Climate and watershed cross-check for Cinderfall.
+
+## Completed worldbuilding components
 - [x] Planetary framework.
-- [x] Continental arrangement and land-share proportions.
+- [x] Continental arrangement and land-share targets.
 - [x] Physical and climatic identity for each continent.
 - [x] Major geological and hydrological logic.
 - [x] Regional climate and seasonal behavior.
 - [x] Elemental energy distribution and gradients.
 - [x] Dungeon formation, ecology, ownership, and collapse rules.
-- [x] Provisional local region for the dragon's opening life stage.
-- [x] Schematic global arrangement.
+- [x] Cinderfall local geography and opening habitat.
+- [x] Spatial map references and travel rules.
 
-## Remaining production work
-- [ ] Create a scaled visual world map with latitude bands, scale, coastlines, ocean basins, and continental placements.
-- [ ] Create a scaled Avarn regional map.
-- [ ] Create a local Cinderfall Basin map with elevation, waterways, prey routes, dungeon passages, and den candidates.
-- [ ] Validate travel distances against the maps.
+## Known limitations (not blockers for drafting)
+- The global world plate is generalized and is not an equal-area GIS map. Continental percentages remain numerical planning targets.
+- Avarn and Cinderfall map features are schematic planning geometry; no geodetic coordinates or surveyed elevation data are claimed.
+- The Cinderfall local grid is suitable for approximate distances. Route travel time still depends on terrain, weather, age, fatigue, and movement mode.
+- Political borders, settlement sites, shipping lanes, and exact astronomical coordinates belong to later development.
 
 ## Exit assessment
-**Phase 1 written worldbuilding: COMPLETE.**  
-**Phase 1 cartographic validation: INCOMPLETE.**
 
-The world is ready to proceed into Phase 2 ecological design, but exact travel and spatial continuity must not be treated as final until the maps are produced.
+**Phase 1 status: COMPLETE.**
+
+The geography, climate, elemental geography, dungeon lifecycle, and cartographic baseline are sufficiently established for Phase 2 and subsequent chapter planning. The maps provide stable spatial references; they do not claim survey-grade accuracy.
 
 ## Canon control
-All proposed names, calendar values, land proportions, elemental categories, and detailed geographic placements remain provisional until approved. Do not silently replace the established one-sun, one-moon, five-continent, and dungeon-oversaturation premises.
+
+The one-sun, one-moon, and dungeon-oversaturation premises are established. Vaelora, continent names and shares, calendar, elemental categories, and detailed geography remain provisional or selected working canon until explicitly approved. Do not silently change them.
