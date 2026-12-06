@@ -1,6 +1,6 @@
 # Vampire Societies and Feeding Economies
 
-**Status:** PROVISIONAL WORKING DESIGN  
+**Status:** SELECTED WORKING CANON  
 **Biological baseline:** [21 — Werewolf and Vampire Biology](21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md)
 
 Vampires are a living, facultatively hematophagous mammalian hominin lineage. Blood is a valuable but incomplete food source. They require ordinary food, water, sleep, sanitation, medical care, and sustainable reproductive conditions.
@@ -16,7 +16,7 @@ Possible supply arrangements:
 - Carefully regulated use of animal blood as a food ingredient.
 - Emergency reserves maintained under controlled storage conditions.
 
-The exact safe collection volume, storage life, and nutritional profile remain research and worldbuilding questions. Do not invent precise medical thresholds without establishing them.
+No universal safe collection volume is fixed. Each community's rules use veterinary oversight, donor consent, source records, recovery periods, and local medical judgement; avoid false numerical precision.
 
 A feeding economy also needs ordinary food. Vampires still require energy sources and nutrients not supplied adequately by blood alone.
 
@@ -80,11 +80,8 @@ A dragon's presence can threaten supply routes, livestock, and collection facili
 
 The protagonist may encounter vampire traders or scouts without understanding the institutions behind their decisions.
 
-## 8. Open decisions
+## 8. Remaining detail
 
-- Regional vampire population centres and political systems.
-- Feeding standards and legal definitions of consent.
-- How blood is preserved and transported in different climates.
-- Medical knowledge and the limits of lineage-specific treatment.
-- Social attitudes toward mixed settlements and inter-lineage households.
-- Whether vampire specialists participate in the final dragon hunt.
+- Specific local feeding ordinances and preservation methods.
+- Named vampire settlements outside the Cinderfall cast.
+- Community-level attitudes and individual participation in particular expeditions.
