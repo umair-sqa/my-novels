@@ -1,9 +1,10 @@
 # The Last Winter of Wyrm
 
-- **Status:** FIRST MANUSCRIPT DRAFT COMPLETE — revision pending
+- **Status:** EXPANDED MANUSCRIPT DRAFT — full-length expansion and editing in progress
 - **Genre:** Grounded draconic fantasy / natural-history chronicle
 - **POV:** Close third-person anchored to the dragon, with rare humanoid interludes
-- **Draft progress:** 58 / 58 chapters
+- **Draft progress:** 58 / 58 chapters expanded
+- **Current length:** approximately 39,600 words; working target 60,000+ words
 - **Worldbuilding:** Phases 1–7 complete to working-canon level
 
 ## Premise
@@ -34,6 +35,6 @@ No gods, divine intervention, reincarnation, game systems, levels, cheat skills,
 The project's seven worldbuilding phases are complete to working-canon level. Detailed references cover planetary geography, ecology, dragon biology, civilizations, history, language, practical systems, Cinderfall institutions, and final-hunt logic. See the linked world atlas and completion register in the project history.
 
 ## Manuscript status
-All 58 planned chapters have first-draft prose. The story now reaches the dragon's death in CR 792 and the subsequent ecological and political aftermath. This is not a polished novel yet.
+All 58 planned chapters now have expanded prose, and the story reaches the dragon's death in CR 792 and the subsequent ecological and political aftermath. The current manuscript is approximately 39,600 words, including chapter metadata. It has a complete narrative arc but remains shorter than the working target for a full-length fantasy novel and is not publication-ready.
 
-**Next required work:** developmental review of the complete manuscript; resolve chronology, biology, motivation, and pacing issues; expand underdeveloped chapters; then perform line editing and a final continuity audit.
+**Next required work:** deepen the pivotal scenes and character arcs to reach at least 60,000 words; then complete developmental editing, continuity QA, line editing, and copyediting.
