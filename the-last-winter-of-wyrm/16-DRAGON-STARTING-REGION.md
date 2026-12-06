@@ -1,8 +1,10 @@
+
 # Dragon Starting Region — The Cinderfall Basin
 
 **Status:** SELECTED WORKING LOCAL CANON  
 **Continent:** Avarn  
-**Purpose:** Establish a coherent habitat for the dragon from hatching through adult territorial life.
+**Map:** [31 — Cinderfall Topographic Map](31-CINDERFALL-TOPOGRAPHIC-MAP.svg)  
+**Regional context:** [30 — Avarn Regional Map](30-AVARN-REGIONAL-MAP.svg)
 
 ## 1. Location
 
@@ -23,7 +25,9 @@ From highest elevation to lowest:
 
 ## 3. Spatial and population model
 
-For ecological planning, the connected Cinderfall catchment is approximately **1,800 km²**. The protagonist's adult hunting range is approximately **900 km²**.
+The connected Cinderfall catchment is approximately **1,800 km²**. The protagonist's adult hunting range is approximately **900 km²**.
+
+The local map covers a 60 × 50 km planning frame with a 5 km grid and a 10 km scale bar. The catchment boundary and adult core range are drawn as approximate planning shapes; they are not surveyed property lines.
 
 The hunting range is a mixed mosaic:
 - 405 km² Ashwood forest and woodland edge.
@@ -31,7 +35,7 @@ The hunting range is a mixed mosaic:
 - 225 km² Crownspine foothills and cliffs.
 - 90 km² Reedwater wetlands and streams.
 
-These are planning areas, not surveyed boundaries. Exact travel distances remain subject to the scaled map.
+These are planning areas, not surveyed boundaries. Use the local map's scale bar for rough distances; measure routes along terrain rather than as straight lines.
 
 ## 4. Climate
 
@@ -107,15 +111,16 @@ The region supports:
 
 ## 9. Map continuity
 
-Before drafting the first chapter, create a local sketch with:
-- Scale and elevation contours.
-- Hatch chamber and dungeon exits.
-- Water channels and flood zones.
-- Predator territories and prey routes.
-- Surface ravine and launch shelves.
-- Forest edge, grass break, and first den candidate.
+The local map establishes the relative positions of the hatch chamber, dungeon, ravine exit, launch shelf, streams, forest, grassland, wetlands, and first-den candidate.
 
-Do not assign exact travel distances until this map exists.
+Continuity rules:
+- The hatch chamber is beneath the Blackglass Escarpment, not in the surface forest.
+- The ravine exit leads out of the dungeon toward the escarpment's lower flank.
+- The launch shelf is above the ravine and exposed to variable mountain winds.
+- The first-den candidate is a basalt cavity above the flood-prone flats.
+- The three runoff streams descend toward the basin and converge before reaching Reedwater.
+- The adult core range is an approximate 900 km² hunting territory, not a daily patrol route.
+- Use the 5 km grid for rough local distances. Actual walking routes follow terrain; flight routes depend on wind, launch access, and the dragon's age and condition.
 
 ## 10. Named local fauna
 
