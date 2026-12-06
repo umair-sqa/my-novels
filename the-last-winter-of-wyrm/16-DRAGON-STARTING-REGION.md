@@ -89,3 +89,47 @@ Before drafting the first chapter, create a local sketch with:
 - Forest edge, grass break, and first den candidate.
 
 Do not assign exact travel distances until this map exists.
+
+## 9. Named local fauna — Phase 2 working roster
+
+These are proposed species names and roles; see [Fauna Catalogue](18-FAUNA-CATALOGUE.md).
+
+### Producers and small consumers
+- Ashwood oak, black pine, berry thorn, mountain sedge, reed beds, cave fungi, and mineral microbial films.
+- Bark mice and burrow hares feed on seeds, roots, shoots, fungi, and insects.
+- Cave crickets, pale grubs, and glasswing moth larvae use fungal growth, detritus, and mineral-associated microbial films.
+- Reedwater fish and marsh amphibians feed on algae, aquatic plants, and invertebrates.
+
+### Herbivores and prey
+- **Redhorn deer:** medium-large forest-edge browser and grazer; moves between woodland cover and grassland.
+- **Slateback elk:** large herd herbivore; uses high meadows in summer and lower woodland in winter.
+- **Cliff goat:** mountain browser on ledges and steep slopes.
+- **Burrow hare:** small, fast-breeding prey animal common around scrub and forest margins.
+- **Bark mouse:** abundant small prey, especially for juvenile predators.
+- **Reedwater fish:** seasonal upstream spawner and food source for wetland predators.
+
+### Predators and competitors
+- **Greyback wolf:** pack hunter that follows deer and elk routes; may harass a juvenile dragon or compete over a carcass.
+- **Crown lynx:** solitary forest ambush hunter; a threat to hatchlings, not a credible opponent for an adult dragon.
+- **Cliff wyvern:** large gliding predator using escarpment updrafts; competes for ledges and aerial prey.
+- **Ember stoat:** small dungeon predator that hunts cave crickets, mice, and young cave fauna.
+- **Cave snake:** narrow-passage ambush predator; dangerous to small animals and vulnerable young.
+
+### Scavengers and decomposers
+Carrion crows, bone beetles, cave scavengers, fungi, and microbes exploit kills and remains. A dragon's carcass will attract these organisms and can change local predator movement.
+
+## 10. Local food-chain examples
+
+1. Ashwood berries and seeds → bark mice → foxes and crown lynx.
+2. Mountain sedges → cliff goats → greyback wolves or cliff wyverns.
+3. Grass-break forage → redhorn deer → greyback wolf pack.
+4. Grass-break forage → slateback elk calves → wolves and opportunistic large predators.
+5. Reed beds and algae → aquatic invertebrates → reedwater fish → marsh otters and wading hunters.
+6. Cave fungi and microbial films → pale grubs and cave crickets → ember stoats and cave snakes.
+7. Any large carcass → carrion crows, bone beetles, fungi, microbes, and competing scavengers.
+
+## 11. Hatchling survival constraints
+
+A newly hatched dragon cannot safely hunt deer, elk, goats, wolves, or wyverns. Early food must consist of accessible cave invertebrates, small vertebrates, eggs, fish, and carrion fragments. The hatchling is vulnerable to ember stoats, cave snakes, flooding, cold exposure, falls, infection, and starvation.
+
+The first major predator encounter should be a threat the hatchling can survive through concealment, escape, or the environment—not by overpowering an adult predator.
