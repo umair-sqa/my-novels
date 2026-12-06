@@ -1,6 +1,6 @@
 # Human Civilizations and Kingdoms
 
-**Status:** PROVISIONAL WORKING DESIGN  
+**Status:** SELECTED WORKING CANON  
 **Phase:** 3 — Civilizations and Intelligent Species
 
 Humans are widespread, politically varied, and culturally adaptive. Their advantage is not innate superiority or universal magical talent; it is the ability to build institutions, preserve techniques, specialize labour, and coordinate across generations.
@@ -21,7 +21,7 @@ Literacy and formal education are concentrated in towns and institutions but are
 
 ## 2. Avarn's Crownfold Realms
 
-**Working model:** a network of small and medium human polities rather than one unified empire.
+**Selected model:** the Kingdom of Ordel anchors the central river basin; the Rhyven March is its frontier jurisdiction. Veyrun's ports form an independent league. Full state profiles are in [45 — Avarn States and Power Structures](45-AVARN-STATES-AND-POWER-STRUCTURES.md).
 
 Each realm controls a defensible river basin, valley, road junction, coastal harbour, or agricultural plain. Rulers compete over tolls, mines, marriage alliances, succession, and access to dungeon resources.
 
@@ -85,13 +85,10 @@ Early contact is indirect: missing livestock, altered migration, tracks, damaged
 
 The dragon does not understand human law. It learns practical patterns: where people gather, which structures produce armed responses, which routes carry food, and which smells precede danger.
 
-## 8. Open decisions
+## 8. Remaining detail
 
-- Names and borders of individual Crownfold realms.
-- Succession rules and titles.
-- Languages and writing systems.
-- Religious or philosophical institutions, if any, without introducing gods or divine intervention.
-- Population, literacy, and military estimates.
-- Specific laws governing nonhuman residents and dungeon charters.
+- Exact population, literacy, and military estimates where a chapter needs them.
+- Individual monarchs and succession events beyond the established chronology.
+- Specific court cases and local statutes introduced by plot.
 
 Keep each kingdom distinct through material conditions and institutions, not just heraldry and names.
