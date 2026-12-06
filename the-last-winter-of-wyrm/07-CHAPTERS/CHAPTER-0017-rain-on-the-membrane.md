@@ -3,64 +3,76 @@
 - **Timeline:** CR 634; age about 22
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Cinderfall high ridge
-- **Status:** Expanded manuscript draft
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-Rain came sideways across the ridge.
+The storm arrived from the wrong side.
 
-She had launched before the storm thickened, trusting the warm current that usually rose from the southern slope. The sky had been clear beyond the western peaks. The wind had held steady along the cliff face, and the herd's scent had carried from the upper grassland.
+She had launched before the clouds covered the western peaks. The herd's scent lay strong across the upper grassland, and the southern cliff was already warm. The first current carried her above the ridge.
 
-She had followed it.
+Then the wind turned.
 
-The current broke beneath the cloud.
+Rain struck her from the west. The left wing filled unevenly, its old scar tightening along the outer membrane. She tried to angle toward the familiar shelf, but a gust rose from below and rolled her toward the ridge.
 
-Water slicked her membranes, and the wind pressed one wing lower than the other. She tried to turn toward the familiar shelf, but the air had changed direction. A gust struck her from below and rolled her body toward the ridge.
+She beat hard.
 
-She beat her wings.
+The scar opened.
 
-The left membrane pulled tight.
+A thin tear ran along the old seam. The left wing lost its shape. Her body dropped, striking the slope shoulder-first. She bounced through wet grass and loose stones before an outcrop stopped her.
 
-A gust caught the old scar. The tear opened along its weakest seam. Not far, but enough to change the air beneath it. Her body rolled. She struck the slope, bounced, and slid through wet grass until a stone outcrop stopped her.
+For several breaths she could not move.
 
-For a time she could not rise.
-
-Rain ran into her eyes. The wing lay against the ground, trembling. She pulled it close and tasted blood where the membrane had split. The injury was not deep, but the skin had torn around the old scar. Water gathered in the folds and made the damaged edge heavy.
+Rain ran across her eyes. The wing lay twisted beneath her, its membrane pulled against the ground. She drew it close and felt the tear drag across the skin. Blood mixed with the rainwater and ran toward her elbow.
 
 She tried to stand.
 
-Her forelimbs shook. The left one could not take her weight without pulling the torn membrane against the ground. She lowered herself again and crawled beneath the outcrop.
+The left forelimb folded.
 
-The storm lasted through the night.
+She lowered herself again, breathing through the pain. The storm pressed the wing against the slope whenever she moved. She crawled beneath the outcrop, using the right side to pull herself forward.
 
-She stayed still, drinking from the runoff and licking the wound when the rain eased. Cold made the edges stiff. The outcrop blocked most of the wind, but water ran across the stone beneath her belly. She shifted whenever the trickle reached the injured side.
+The shelter was shallow. Water ran across the floor, but the rock blocked most of the wind. She settled with the injured wing raised against the wall.
 
-A small animal came near the shelter. Its scent was sharp and damp. It paused at the edge of the outcrop, then retreated when she lifted her head.
+The herd moved somewhere beyond the ridge. Its scent came and went with the rain.
 
 She did not follow.
 
-By morning the rain had weakened, but the ridge remained slick. She waited until the wind steadied before trying to move. The first steps were slow. She kept the injured wing folded against her body and used the slope to reach lower ground.
+A small hunter approached the outcrop near dusk. It paused at the edge, nose lifted. She raised her head. The animal retreated, but not far. It waited among the grass until the rain thickened again.
 
-A narrow path led toward the stream. She followed it on foot, avoiding the exposed shelves. The herd had moved on. Only hoofprints remained in the mud, already filling with rainwater.
+She could not chase it.
 
-She found a dry hollow beneath a leaning slab and rested there.
+The night was long. Water reached the torn membrane and made the edges cold. She licked the wound when the rain eased, but could not reach the full length of the tear. The skin pulled whenever she shifted.
 
-The next attempt to open the wing stopped halfway. Pain ran from the membrane to the shoulder. She folded it again and waited. The wound had begun to close, but the new skin was tight and uneven.
+By morning the storm had weakened. The ridge remained slick, and the wind still came from the west. She waited until the current steadied before moving.
 
-For several weeks she hunted on foot and avoided steep ravines.
+The path to the stream descended through a narrow gully. She walked instead of gliding. The left wing remained folded close, and every step made the forelimb ache. Twice she stopped to rest. Once she slipped and struck her chest against a stone.
 
-Small prey became more important. She took fish from the shallow stream and caught a young grazer that strayed near the trees. She dragged each meal beneath cover. When the wind rose, she remained low. When rain returned, she sheltered rather than risk the damaged membrane.
+At the stream she drank.
 
-The food was enough, but the routes took longer.
+The water carried mud and crushed leaves. The herd's tracks had been washed thin. She found a dry hollow beneath a leaning slab and rested there until the light faded.
 
-She climbed the lower slopes instead of gliding between shelves. The old launch points remained above her, visible through gaps in the trees. She could smell the warm currents when the sun reached the rock, but she did not try them.
+The first attempt to open the wing ended in a sharp pull from membrane to shoulder. She folded it again.
 
-The membrane healed again, thicker along the scar and less flexible. The wing still carried her, but it no longer handled sudden crosswinds as well.
+For several weeks she hunted on foot.
 
-When she tested it, the left side opened a little later than the right. The difference was small on level ground. In the air, it changed the way her body turned.
+Fish in the shallow stream were easier to catch than grazers. She took small animals from the thorn slope and scavenged what the birds left. She avoided the high shelves where a missed launch would send her down the scree. When rain came, she stayed beneath stone.
 
-She began to wait for stable weather before long flights. She chose lower routes when the clouds gathered and used the high shelves only when the air was calm.
+The old routes remained visible above her. She could smell the warm currents when the sun reached the ridge, but she did not climb toward them.
 
-The sky had not changed.
+The wound closed slowly.
 
-Her body had.
+New skin drew across the tear, thicker than the membrane around it. The scar became a pale line that tightened when cold air touched it. When she opened the wing, the left side rose later than the right.
+
+She tested a short glide from a low bank.
+
+The first attempt failed. The left membrane opened unevenly, and she struck the grass below. She rested, then tried again with a stronger headwind. This time the air carried her across the narrow stream.
+
+She landed hard, but stayed upright.
+
+The wing still worked.
+
+The storm had not taken the sky from her. It had changed the cost of using it. She began to wait for stable weather before long flights and chose lower routes when clouds gathered.
+
+The next time the herd crossed the high ridge, she watched from the stream.
+
+She did not follow.
