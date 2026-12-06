@@ -1,6 +1,6 @@
 # Magic Practice and Institutions
 
-**Status:** PROVISIONAL WORKING DESIGN  
+**Status:** SELECTED WORKING CANON  
 **Foundational rule:** Magic is a natural property of Vaelora, not divine intervention or a game system.
 
 This document describes how intelligent societies study, teach, regulate, and use magic. It does not replace the elemental geography or dungeon rules in Phase 1.
@@ -14,7 +14,7 @@ This document describes how intelligent societies study, teach, regulate, and us
 - A technique that works in one elemental environment may be weaker, unstable, or dangerous in another.
 - No spell grants universal immunity to heat, cold, pressure, poison, injury, or exhaustion.
 
-The six working elemental tendencies are Thermal, Hydric, Aeric, Lithic, Electrical, and Cryic. Their final taxonomy remains provisional.
+The six selected elemental tendencies are Thermal, Hydric, Aeric, Lithic, Electrical, and Cryic. Their operational constraints are specified in [49 — Magic Laws and Practical Limits](49-MAGIC-LAWS-AND-PRACTICAL-LIMITS.md).
 
 ## 2. Two broad modes of power
 
@@ -125,13 +125,10 @@ Humanoids may misunderstand dragon abilities as spells. Their researchers can gr
 
 The final hunter's ward should have a narrow, previously demonstrated function. It should not simply cancel dragon power.
 
-## 9. Open decisions
+## 9. Remaining detail
 
-- Exact rules and measurable quantities for each discipline.
-- Whether practitioners need specialized instruments or can work unaided.
-- How much magical literacy exists outside cities.
-- Whether magic is licensed, taxed, restricted, or freely taught in each polity.
-- The reliability and limits of long-distance communication.
-- Whether any technique can store energy safely over long periods.
+- Local instrument calibration and training standards.
+- Specific licensing laws in individual polities.
+- Detailed numerical operating envelopes for rare techniques introduced by plot.
 
 Do not introduce teleportation, effortless healing, resurrection, or limitless barriers without revisiting travel, mortality, warfare, and the novel's central premise.
