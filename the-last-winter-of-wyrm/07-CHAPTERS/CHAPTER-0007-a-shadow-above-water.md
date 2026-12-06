@@ -1,84 +1,84 @@
-# Chapter 07 — A Shadow Above Water
+# Chapter 7 — A Shadow Above Water
 
 - **Timeline:** CR 613; age about 1
 - **POV:** Close third-person, limited to the dragon
-- **Location:** Thermal basin ceiling
-- **Status:** Expanded manuscript draft
+- **Location:** Deeper Cinderfall thermal basin
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The water darkened before the shadow arrived.
+The shadow had four hooks.
 
-Fish scattered beneath the ledges. The crustaceans withdrew into cracks. She lifted her head, and a broad shape crossed the faint light above the pool.
+It hung beneath the ceiling above the western ledge, folded into a shape that could have been another knot of stone. When the pale growths brightened, its outline disappeared. When they dimmed, the creature's narrow head turned toward the water.
 
-It clung to the ceiling.
+She watched from the shallows.
 
-The creature had four hooked limbs and a pair of leathery gliding flaps folded along its sides. Its head hung upside down, turning in small increments. A narrow mouth opened, showing needle teeth. The smell was sharp and musky, like wet feathers and old meat.
+A fish crossed the open patch below it. The shadow followed the fish with a small movement of its head. Its hooked feet shifted against the ceiling. A pair of leathery membranes loosened along its sides.
 
-She pressed herself into the shallows.
+The fish reached the warm current and vanished.
 
-The shadow did not move for a long time. It clung above the water, its body broken by the uneven stone. One hooked limb shifted. The membrane along its side opened a little, then folded again. Its head turned toward the dry ledge where she had left the remains of a fish.
+The creature remained.
 
-She lowered her body until the water covered her chest.
+She climbed onto the ledge. Hunger had been building since the last meal, and the fish were easiest to catch near the western wall. She moved slowly, keeping the water between her and the ceiling.
 
-The fish returned first. One crossed the open patch beneath the creature. The shadow followed it with a small movement of its head. When the fish turned toward the warm crack, the predator's body tightened.
+The shadow opened its membranes.
 
-It dropped.
+She stopped.
 
-Water burst around her. The predator struck where her head had been, claws scraping her back. She drove forward beneath the surface, eyes burning, and struck the creature's lower limb as it tried to rise. Her teeth caught a fold of skin. The predator shrieked and released her.
+The creature dropped.
 
-She kicked away.
+Water burst over her head. A hooked foot struck her back, claws scraping across the scales. She drove forward beneath the surface, turned, and snapped at the nearest limb. Her teeth caught a fold of skin. The creature shrieked and beat its membranes against the water.
 
-The water clouded with grit and blood. Her back stung where the claws had passed across the scales. She surfaced beneath a ledge and drew air in a ragged pull.
+She released it and kicked away.
 
-The creature beat its membranes against the air, gaining height only enough to cling again. It watched her. One limb hung awkwardly, bleeding into the pool.
+The predator struck the wall, caught a projection, and climbed. One limb hung lower than the others. Blood threaded into the pool.
 
-She remained in the water.
+She surfaced beneath the far ledge, drawing air in a ragged pull. Her back stung where the claws had passed. She twisted to reach the wound, but her neck could not bend far enough.
 
-Her breath came fast. The predator's wings were broader than hers, but it could not follow her beneath the surface. Its hooked limbs could grip the ceiling and the exposed walls. It could reach the ledges. It could not reach the deepest part of the pool without losing its hold.
+The predator clung above the western shelf.
 
-The creature climbed a little higher.
+It had not left.
 
-She moved toward the centre, where the water covered her shoulders. The pool was warm, but the surface felt cold against her injured back. She kept her head turned upward.
+She sank until the water covered her shoulders. The pool floor dropped away near the centre. She could paddle there, but not stand. The predator could reach the ledges and the shallow margins. It could not easily follow her into the deepest water without surrendering its grip.
 
-The predator waited.
+The creature moved along the ceiling.
 
-She waited longer.
+She moved beneath it.
 
-The first time it dropped, she had been feeding near the edge. Now she stayed where the water was deepest. The creature shifted from one ceiling rib to another, testing the distance. Its injured limb dragged against the stone.
+When it crossed the centre of the chamber, she sank. When it returned toward the ledge, she shifted to the far wall. It dropped once more, but the water was too deep. Its claws struck the surface and scraped stone.
 
-A fish passed close to her jaw. Hunger tightened her belly, but she did not strike. The predator's head turned at the movement.
+She surged upward from below.
 
-She sank until only her nostrils remained above the surface.
-
-The creature dropped again, but not as far. Its claws struck the water and scraped the ledge. She surged forward beneath it, driving her shoulder into the lower limb. The predator shrieked and beat its membranes. One hooked foot slipped. It fell sideways against the wall, then caught itself on a higher projection.
-
-She snapped at the air beneath it.
+Her shoulder hit its lower limb. The creature lost its hold and fell sideways, striking the wall. It caught itself before reaching the water, but one hooked foot slipped. She snapped at the air beneath it.
 
 Her jaws closed on nothing.
 
-The creature climbed toward a ceiling crack and disappeared into the dark. Its scent remained, mixed with blood and the damp smell of the pool.
+The predator climbed toward a narrow ceiling crack and disappeared into it.
 
-She did not chase.
+She remained in the pool.
 
-She stayed in the water until her breathing slowed. When she climbed onto the ledge, the scales along her back stung where the claws had scraped them. She twisted to lick the wound but could reach only its lower edge. The injury was shallow. It did not bleed freely.
+Her breathing slowed. The water carried the smell of blood, damp membranes, and disturbed minerals. A fish brushed her foreclaw. She did not strike until the shadow was gone.
 
-The fish returned slowly.
+The next few sleeps were uneasy.
 
-She fed from the pool's edges and kept to the deeper water until the smell faded. For several sleeps she avoided the dry ledge beneath the ceiling rib. She rested instead on a lower shelf, where the water covered her belly and the stone supported her chest.
+She rested on a lower shelf with water over her belly. When she climbed out, she kept the ceiling in view. The pale growths made shifting shapes, and she learned to distinguish their shadows from the broad body that had attacked her.
 
-The predator did not return immediately.
+The predator returned on the fourth day.
 
-She began to watch the ceiling whenever the water darkened. The pale growths made shadows that shifted when the pool moved, and she learned to separate those from the broad shape that had attacked her. She no longer fed with her head lowered for long. She listened for the faint scrape of hooked claws above.
+It did not drop immediately. It clung above the western ledge, one injured limb tucked close. She was already in the water. She watched it until it moved toward the narrow crack, then slipped beneath the surface and crossed to the far side.
 
-One day, she found a fish trapped in a shallow pocket near the western wall. She approached slowly, keeping the deeper water behind her. The fish turned once, then twice. She pinned it with a foreclaw and swallowed it.
+The creature dropped where she had been.
 
-A shadow crossed the surface.
+Its claws struck empty stone.
 
-She dropped into the water before the predator struck. Its claws hit the stone where her head had been. She moved beneath the ledge and waited.
+She drove through the water beneath it, surfaced behind the submerged shelf, and snapped once. The predator jerked away, climbed, and vanished into the ceiling crack again.
 
-The creature did not follow.
+It did not return for many days.
 
-Eventually it climbed toward a ceiling crack and disappeared. The fish returned. The water carried the scent of blood for hours.
+The wound on her back closed slowly. She could reach its lower edge with her tongue, but the upper scratches remained beyond her neck. The skin tightened when she climbed from the water. She began to rest with the injured side submerged, where the warm current eased the pull.
 
-The next time she slept, she chose a ledge with a clear view of the ceiling. The pool had food and warmth, but it also had a roof—and the roof was not empty.
+The pool remained useful. It also had a roof.
+
+She no longer fed beneath the western ledge. She watched the ceiling before climbing out, and she used the deep centre when the water darkened. The predator had taught her where it could strike.
+
+The basin had taught her where it could not.
