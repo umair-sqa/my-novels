@@ -34,10 +34,10 @@ A provisional 58-chapter macro-outline. Chapter scene plans will be created befo
 22. **The Other Flame** — Evidence of a competing apex organism or another dragon appears.
 23. **The Long Contest** — Terrain and injury turn a confrontation into a costly withdrawal.
 24. **The First Metal** — She discovers materials with useful thermal or elemental properties.
-25. **The Village at the Ford** — A settlement adapts to her hunting range.
-26. **The Surveyors** — A guild maps a wild dungeon resource.
-27. **Lines Beneath the Earth** — The dungeon becomes owned and defended.
-28. **The First Raid** — She tests the defences, is wounded, and retreats.
+25. **The Village at the Ford** — Brackenford and nearby Ashbarrow households adapt to her hunting range; the Rhyven March begins receiving reports.
+26. **The Surveyors** — The Crownspine Survey and Delvers' Company (CSDC) maps accessible passages in the Cinderfall Wild Dungeon.
+27. **Lines Beneath the Earth** — The Rhyven March grants the CSDC a limited 12-year operating charter; local rights and ecological obligations become contested.
+28. **The First Raid** — Around CR 651, she tests the CSDC defences, is wounded, and retreats.
 29. **The Taste of the Ward** — She learns to detect and exploit a ward's limitations.
 30. **A Den Takes Shape** — She establishes a more secure den and arranges her hoard.
 
@@ -65,16 +65,25 @@ A provisional 58-chapter macro-outline. Chapter scene plans will be created befo
 47. **A Breath Too Short** — The breath remains dangerous but reserves are lower.
 48. **The Narrow Sky** — Takeoff becomes difficult; familiar thermals matter.
 49. **The Missing Scent** — A sensory decline causes a costly missed warning.
-50. **The Hunter's Archive** — An adventurer studies maps, survivors' accounts, wounds, and den approaches.
-51. **The Baited Pass** — A test expedition learns the dragon's remaining capabilities at a cost.
+50. **The Hunter's Archive** — Teren Vale begins assembling CSDC maps, March records, survivors' accounts, wound reports, and den approaches.
+51. **The Baited Pass** — Teren's predecessor team tests the dragon's remaining capabilities and pays heavily for incomplete assumptions.
 52. **The Familiar Route** — Old spatial habits conflict with changed conditions.
 53. **The Last Kill** — A successful hunt gives temporary strength but leaves her exposed during recovery.
-54. **The Ascent** — The adventurer reaches the mountain through careful preparation.
-55. **The Den's Threshold** — Intruders reach the den before she can choose ideal ground.
+54. **The Ascent** — Teren Vale's mixed expedition reaches the mountain through careful preparation, tracking, engineering, and medical support.
+55. **The Den's Threshold** — The expedition reaches the den before she can choose ideal ground; its limited ward can redirect one narrow thermal discharge but cannot stop her.
 56. **Old Fire** — The fight is won through known physical limitations, not a miracle.
 57. **The Long Exhale** — Final awareness remains sensory and animal.
-58. **What Remains** — An epilogue shows the den as transformed habitat and imperfect historical record.
+58. **What Remains** — The den becomes transformed habitat; the CSDC, March, and local residents dispute salvage and responsibility while the archive remains incomplete.
 
 ## Required foreshadowing
 
 Seed wing damage and joint strain early; establish breath anatomy and recovery cost; demonstrate ward behavior before raids; keep routes and den geography consistent; and establish the hunter's knowledge well before the final encounter. The age, mass, injury, and energy anchors must agree with [26 — Dragon Growth and Energy Budget](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md).
+
+
+## Story-facing references
+
+- [Cinderfall settlements and charter](46-CINDERFALL-SETTLEMENTS-AND-DUNGEON-CHARTER.md)
+- [Cinderfall people and organizations](53-CINDERFALL-PEOPLE-AND-ORGANIZATIONS.md)
+- [Humanoid knowledge of dragons](54-HUMANOID-KNOWLEDGE-OF-DRAGONS.md)
+- [Final hunt design](55-FINAL-HUNT-AND-DRAGON-DEATH-DESIGN.md)
+- [Chapter-to-worldbuilding integration](60-CHAPTER-TO-WORLDBUILDING-INTEGRATION.md)
