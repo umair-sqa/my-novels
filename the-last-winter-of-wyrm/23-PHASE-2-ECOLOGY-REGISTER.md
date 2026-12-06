@@ -1,6 +1,6 @@
 # Phase 2 — Ecology and Creatures Register
 
-<status>COMPLETE — SELECTED WORKING CANON</status>
+**Status: COMPLETE — SELECTED WORKING CANON**
 
 Phase 2 has a complete conceptual and quantitative planning baseline. Its figures are internally consistent fictional estimates, not empirical measurements. They may be revised if the final map or later story events reveal a contradiction; revisions must be recorded in the continuity changelog.
 
@@ -70,7 +70,7 @@ Phase 2 has a complete conceptual and quantitative planning baseline. Its figure
 - [x] Orphaned hatchling reconciled with normal parental care through a nest catastrophe.
 - [x] Dragon taxonomy selected as one species with regional ecotypes.
 - [x] Key Cinderfall fauna reproduction, maturity, and lifespan values documented.
-- [x] Author delegated final selection and completion of Phase 2 decisions.
+- [x] The author delegated final selection and completion of Phase 2 decisions.
 
 ## Scope boundaries
 
