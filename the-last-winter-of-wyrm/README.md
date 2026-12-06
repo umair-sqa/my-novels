@@ -21,3 +21,15 @@ A true dragon lives through its complete life cycle in a dungeon-based magical e
 - [Continuity](08-CONTINUITY/)
 
 No gods, divine intervention, reincarnation, game systems, levels, cheat skills, arbitrary power-ups, or humanoid transformation.
+
+## Worldbuilding — Phase 1
+
+- [Physical world atlas](11-PHYSICAL-WORLD.md)
+- [Climate and seasons](12-CLIMATE-AND-SEASONS.md)
+- [Elemental energy geography](13-ELEMENTAL-ENERGY-GEOGRAPHY.md)
+- [Dungeon formation and life cycle](14-DUNGEON-FORMATION-AND-LIFE-CYCLE.md)
+- [Phase 1 completion register](15-PHASE-1-GEOGRAPHY-AND-ENVIRONMENT-REGISTER.md)
+- [Dragon's starting region](16-DRAGON-STARTING-REGION.md)
+
+**Phase 1 written worldbuilding:** complete.  
+**Scaled visual maps:** still required for exact travel and spatial continuity.
