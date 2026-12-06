@@ -1,21 +1,21 @@
 # Phase 1 Geography and Environment Register
 
-**Status:** COMPLETE FOR NOVEL PLANNING AND DRAFTING  
+**Status:** COMPLETE — SELECTED WORKING CANON  
 **Cartographic status:** Three map plates created and integrated. They are planning maps, not survey-grade geographic data.
 
 ## Working decisions
 | Topic | Current baseline | Status |
 |---|---|---|
-| World name | Vaelora | PROVISIONAL |
+| World name | Vaelora | SELECTED WORKING CANON |
 | Star and moon | One sun, one moon | CANON from concept |
-| Continents | Five major continents | PROPOSED |
-| Continental land shares | Avarn 28%, Kharad 25%, Mereth 20%, Theryn 15%, Ostel 12% | PROPOSED |
-| Gravity | Approximately Earth-normal | PROPOSED |
-| Calendar | 360-day planning calendar | PROPOSED |
-| Seasons | Four broad temperate phases; regional variation | PROPOSED |
-| Elemental tendencies | Thermal, hydric, aeric, lithic, electrical, cryic | PROPOSED |
+| Continents | Five major continents | SELECTED WORKING CANON |
+| Continental land shares | Avarn 28%, Kharad 25%, Mereth 20%, Theryn 15%, Ostel 12% | SELECTED WORKING CANON |
+| Gravity | Approximately Earth-normal | SELECTED WORKING CANON |
+| Calendar | Crownfold 360-day civil calendar with correction day | SELECTED WORKING CANON |
+| Seasons | Thaw, Highsun, Fall, Longcold; regional variation | SELECTED WORKING CANON |
+| Elemental tendencies | Thermal, hydric, aeric, lithic, electrical, cryic | SELECTED WORKING CANON |
 | Dungeon cause | Persistent elemental oversaturation | CANON from concept |
-| Dungeon life cycle | Accumulation → saturation → restructuring → ecology → maturity → decline/collapse | PROPOSED |
+| Dungeon life cycle | Accumulation → saturation → restructuring → ecology → maturity → decline/collapse | SELECTED WORKING CANON |
 | Dragon origin region | Cinderfall Basin, Avarn | SELECTED WORKING CANON |
 | Cinderfall catchment | Approximately 1,800 km² | SELECTED PLANNING VALUE |
 | Adult dragon core range | Approximately 900 km² | SELECTED PLANNING VALUE |
@@ -53,4 +53,4 @@ The geography, climate, elemental geography, dungeon lifecycle, and cartographic
 
 ## Canon control
 
-The one-sun, one-moon, and dungeon-oversaturation premises are established. Vaelora, continent names and shares, calendar, elemental categories, and detailed geography remain provisional or selected working canon until explicitly approved. Do not silently change them.
+The author delegated completion of all worldbuilding phases. Vaelora, continent names and shares, calendar, elemental categories, and detailed geography are now SELECTED WORKING CANON. Preserve them consistently unless the author requests a revision. Maps remain planning references, not survey-grade GIS.
