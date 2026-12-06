@@ -1,9 +1,9 @@
 # Political Geography and Settlements
 
-**Status:** PROVISIONAL WORKING DESIGN  
+**Status:** SELECTED WORKING CANON  
 **Phase:** 3 — Civilizations and Intelligent Species
 
-This document gives the five-continent setting a political and settlement framework without pretending that every border, ruler, or city has already been fixed. Political entities are working designs. Names, borders, populations, and dates remain open until approved.
+This document's continental framework is now specified by [45 — Avarn States](45-AVARN-STATES-AND-POWER-STRUCTURES.md), [46 — Cinderfall Settlements](46-CINDERFALL-SETTLEMENTS-AND-DUNGEON-CHARTER.md), and [56 — Other Continents](56-OTHER-CONTINENTS-AND-GLOBAL-CIVILIZATIONS.md). Minor borders, populations, and local officeholders remain flexible.
 
 ## 1. Design principles
 
@@ -84,7 +84,7 @@ Cinderfall Basin lies on the eastern shoulder of the Crownspine in Avarn. For st
 - Surveyors later obtain a limited dungeon-operating charter; this does not make the dragon's den or the whole basin their private property.
 - The dragon's range crosses ecological boundaries and may affect more than one settlement's livelihood.
 
-The exact lord, town, villages, borders, and distances remain open.
+The selected local authority, settlement names, and charter are recorded in [46 — Cinderfall Settlements and Dungeon Charter](46-CINDERFALL-SETTLEMENTS-AND-DUNGEON-CHARTER.md).
 
 ## 6. Political change over the novel's timescale
 
@@ -99,13 +99,11 @@ The protagonist lives for roughly 180 years. Political continuity should not be 
 
 The dragon experiences these changes as altered smells, sounds, structures, traffic, and patterns of intrusion—not as a human historian's timeline.
 
-## 7. Open decisions
+## 7. Remaining detail
 
-- Exact sovereign states and their names.
-- Capitals, major cities, and population estimates.
-- Borders and dynastic histories.
-- The precise authority responsible for Cinderfall.
-- Which settlements are human-majority, mixed, elven, werewolf, or vampire.
-- Whether any continental power can project force beyond its immediate region.
+- Exact surveyed borders and census figures.
+- Minor dynasties, local officeholders, and settlement populations.
+- Detailed demographic distribution by lineage.
+- Overseas powers beyond those needed for trade or plot.
 
 Do not lock these details into chapter prose until their consequences have been checked against geography, food supply, and travel time.
