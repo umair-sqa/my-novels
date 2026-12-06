@@ -33,3 +33,15 @@ No gods, divine intervention, reincarnation, game systems, levels, cheat skills,
 
 **Phase 1 written worldbuilding:** complete.  
 **Scaled visual maps:** still required for exact travel and spatial continuity.
+
+## Worldbuilding — Phase 2: Ecology and Creatures
+
+- [Regional food webs](17-REGIONAL-FOOD-WEBS.md)
+- [Ordinary and magical fauna catalogue](18-FAUNA-CATALOGUE.md)
+- [Apex predators and competitors](19-APEX-PREDATORS-AND-COMPETITORS.md)
+- [True dragon species and life cycle](20-DRAGON-SPECIES-AND-LIFE-CYCLE.md)
+- [Werewolf and vampire biology](21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md)
+- [Reproduction, competition, and migration](22-REPRODUCTION-COMPETITION-AND-MIGRATION.md)
+- [Phase 2 completion register](23-PHASE-2-ECOLOGY-REGISTER.md)
+
+**Phase 2 conceptual framework:** drafted. Quantitative ecology and author approval remain open.
