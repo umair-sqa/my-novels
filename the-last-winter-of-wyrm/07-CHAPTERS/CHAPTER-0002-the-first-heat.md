@@ -1,104 +1,96 @@
-# Chapter 02 — The First Heat
+# Chapter 2 — The First Heat
 
 - **Timeline:** CR 612; days after hatching; age 0
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Cinderfall Wild Dungeon, warm pool pocket
-- **Status:** Expanded manuscript draft
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The hollow kept its heat through the dark.
+The smell reached the hollow before the scrape.
 
-She woke because the stone had cooled beneath her left side. Her body shifted before her eyes opened. The movement brought the sore place on her forelimb against the floor, and she drew the limb close with a hiss of breath.
+She woke with her head already raised. The pool lay still beneath the pale growths. A thin current of warm air moved across the water, carrying the damp mineral scent she knew. Beneath it was another smell: cold scales, wet earth, and old meat.
 
-For a while she did not move again.
+The hunter had followed her.
 
-The chamber held several kinds of warmth. One came from the floor, slow and deep, rising through the stone beneath her belly. Another came from the water, which breathed faint steam into the air. A third was trapped in the narrow hollow where the wall bent inward. She had found that place after the first long sleep and returned to it whenever the chill reached her joints.
+She eased out from beneath the shelf. Her forelimbs trembled when she put weight on them. The small cut near her cheek had dried, but the skin pulled when she opened her jaws. She tested the narrow crack beside the hollow. It admitted her head, not her shoulders.
 
-The warmth was not the same everywhere. It thinned near the tunnel mouth and gathered beneath a shelf of dark rock. She crawled toward the shelf, stopping twice to rest. Her hindfeet pushed unevenly. The winged forelimbs dragged when she was tired, their membranes brushing the grit.
+The pool offered another route. It was deeper near the far wall, where the warm current entered through a submerged cleft. She had not gone there. The water darkened above it, and the bottom disappeared.
 
-The pool beside her had a skin of still water. She lowered her muzzle and drank from its edge, slower this time. The taste was familiar: iron, salt, and the mineral bitterness that coated the stones. A pale insect clung to the wall above the water. She snapped at it, missed, and struck her snout against rock.
+The scrape came again.
 
-The pain made her blink.
+A narrow head slid into the chamber. The creature's body followed in a slow S-curve, scales dark with moisture. Its eyes were small and pale. It paused at the pool's edge, tasting the air with a forked tongue.
 
-The insect remained where it was.
+She lowered her belly to the warm stone.
 
-Hunger made her try again. She waited until it moved, then snapped upward. Her jaws closed around one thin leg. The body tore free and fell into the pool. She plunged her head after it, came up coughing, and swallowed water with the small body. Her belly cramped. She retreated to the hollow and waited until the tightness eased.
+The hunter did not rush. It looked toward the insects, then toward the hollow where she had slept. It had found her scent there. Its head turned until both eyes faced her.
 
-The chamber was quiet except for the water and the soft movement of insects among the glowing growths. Their pale light did not warm the stone, but it showed her where small things gathered. She hunted there in short bursts, striking when a body crossed the wall or the water's edge. Sometimes she caught one. Sometimes her jaws closed on stone.
+She opened her mouth.
 
-Each failed strike hurt less than the hunger.
+A faint pressure stirred deep in her throat. Warmth gathered behind the tongue, sharper than before. She could not make it rise. The sensation made her swallow.
 
-When she had eaten three insects, she returned to the hollow. Her breathing slowed. The warmth beneath the shelf reached the sore place on her shoulder, and the tightness eased a little.
+The hunter moved.
 
-She learned the pocket by returning to the same things.
+She struck the stone with one foreclaw. The crack rang through the chamber. The creature stopped, then slid forward again.
 
-Drink at the pool. Search the glowing folds. Wait beside the narrow crack where insects crossed. Rest where the floor breathed warmth. If the air from the tunnel grew cold, move deeper beneath the shelf. If the water trembled without a sound, flatten against the stone.
+She struck a second time, harder.
 
-The last rule came from the dragging scrape.
+The hunter lunged.
 
-It returned while she was licking the residue from her claws.
+She twisted away. Its jaws snapped shut against the shelf where her neck had been. Teeth scraped stone. She stumbled into the shallows, and the water closed over her chest. The creature turned with surprising speed, its tail striking the ledge.
 
-The sound stopped at the tunnel mouth. A narrow head eased into view, low to the ground, its scales dark and damp. It tasted the air with a forked tongue. The hatchling's small wound throbbed as she tucked her forelimbs beneath her chest.
+She pushed deeper.
 
-The stranger did not rush.
+The pool floor dropped. Her hindfeet lost purchase, and she paddled awkwardly with the winged forelimbs held tight against her body. Water entered her nose. She surfaced coughing beneath an overhang.
 
-It watched the hollow, then the pool, then the small tracks crossing the grit. Its body slid forward by a claw's length. The head was longer than the pale burrower's, and the neck moved with a slow, careful strength. The smell reached her in pieces: cold scales, wet earth, old meat.
+The hunter reached the edge and lowered its head. It could not follow without leaving the stone. One forefoot entered the water, claws searching for a hold. The current tugged at its toes.
 
-She lowered herself until her belly touched the warmest stone.
+She sank.
 
-The creature moved again.
+The water was warm against her belly. She could hold her breath only briefly. Bubbles slipped from her nostrils as she moved along the submerged wall, feeling for the cleft that carried the current. Her claws touched a narrow opening. The water pulled through it.
 
-Her body wanted to run, but the passage behind her was narrow and unfamiliar. The pool lay to one side. The glowing growths rose behind a low stone rib. She shifted toward them, keeping her head pointed at the stranger.
+The passage was too small.
 
-It opened its mouth.
+She backed away, lungs tightening.
 
-She opened hers.
+Above, the hunter struck the water. Its claws scraped the stone. The blow sent ripples over her back.
 
-A thin thread of heat stirred deep in her throat, not flame, not yet. It was a reflexive warmth that gathered behind the tongue and faded before it reached her teeth. The sensation startled her. She swallowed, and the warmth vanished.
+She kicked toward the deepest shelf and found a ledge just below the surface. There she could press her chest against stone and keep her nostrils above water. The hunter could reach the shallows, but not the place where the floor fell away.
 
-The creature paused.
+It waited.
 
-She struck the stone with one foreclaw.
+Hunger made her move first. A small fish crossed the ledge. She snapped at it, missed, and sent it into the dark. The movement drew the hunter's attention. It leaned farther over the water, stretching its neck.
 
-The noise cracked through the pocket. A few pale insects scattered from the wall. The stranger drew its head back, then slid forward again, slower than before.
+She struck upward.
 
-She struck the stone a second time.
+Her jaws caught the soft skin beneath its throat. She bit and released at once. The hunter jerked back, striking its head against the ledge. A thin stream of blood entered the pool.
 
-This time the creature withdrew into the passage. Its body scraped along the wall. The smell lingered after the sound had gone.
+It hissed and retreated.
 
-She remained still.
+She did not pursue. Her lungs burned. She climbed onto the submerged shelf and dragged herself into the shallows, where she lay with her chest against the warm stone.
 
-The heat in her throat had cost almost nothing, but the effort left her breathing faster. Her chest moved in short, uneven pulls. She licked her lips. The taste of mineral dust and insect shell remained; beneath it lay a faint bitterness that had not been there before.
+The hunter circled the pool.
 
-She did not try the warmth again.
+Its blood-scent spread through the chamber. It tested the narrow approaches, pushed its head into the crack beside the hollow, and scraped the wall with its claws. The opening was too small for its shoulders. The water was too deep for its weight. It could wait, but it could not reach her without risking its own footing.
 
-The pocket seemed smaller after the stranger left. Every crack looked like an opening. Every shift in the water made her lift her head. She crawled behind the stone rib and pressed herself into the narrow space where the creature's head could not easily turn.
+She remained in the shallows until the creature withdrew.
 
-The wait lasted longer than the hunger.
+The chamber grew quiet by degrees. First the scraping stopped. Then the scent moved away from the pool. At last the current from the tunnel carried only damp stone and the faint musk of insects.
 
-At last she came out. The pool had settled. Insects moved among the glowing folds. No fresh scrape came from the tunnel.
+She climbed onto the warm shelf.
 
-She drank, then fed on what she could catch. Her strikes were clumsy at first. Once she snapped too hard and chipped a tooth against the wall. Another time she pinned an insect beneath her foreclaw and crushed it before she could eat it. The small failures accumulated, but so did the meals.
+Her throat still tasted bitter. She opened her jaws and felt the strange pressure stir once, then fade. No flame came. No heat reached beyond her teeth.
 
-When sleep returned, she curled with her injured limb protected and her snout pointed toward the tunnel.
+She drank from the pool, slower than before. A fish moved beneath the ledge. She watched it until it vanished.
 
-The warm hollow was not safe. It was simply warmer than the places beyond it.
+The next time the hunter came, she was already in the water.
 
-The dark held its breath around her. Beneath the floor, the heat moved in a slow pulse. She slept until the stone cooled again.
+It appeared at the tunnel mouth, paused, and lowered its head. She slid beneath the surface. The creature waited longer than it had before, then withdrew without striking.
 
----
+She surfaced only after the smell had faded.
 
-The next time the dragging scrape came, she woke before it reached the mouth of the passage.
+The hollow beneath the shelf was no longer her only refuge. The deep water had become another place to hide, though staying submerged cost breath and strength. She would need a way to move between them without being caught at the edge.
 
-She did not know that she had learned anything. Her body simply rose from the hollow and moved behind the stone rib. The stranger's scent passed the opening, paused, and faded.
+For now, she had learned one thing the hunter had not.
 
-She waited until the air changed back.
-
-Then she returned to the pool.
-
-The first heat had not become fire. It had not become a weapon. It was only a pressure in the throat, a brief gathering that came when the dark brought something too close.
-
-But the stranger had paused.
-
-For a hatchling with little strength and fewer places to hide, that was enough to remember.
+The pool was deeper than it looked.
