@@ -32,4 +32,4 @@
 | CR 792 | Dragon reaches inner chamber and dies through internal bleeding and respiratory failure; final awareness remains sensory | Protagonist | 57 | DRAFTED |
 | CR 792 onward | Scavengers arrive; CSDC, March, and residents dispute salvage and access; den becomes altered habitat | Teren Vale, CSDC, March, Brackenford, fauna | 58 | DRAFTED |
 
-All 58 planned chapters now have first manuscript drafts. The chronology is complete at draft level; developmental editing and continuity review remain open.
+All 58 planned chapters now have expanded manuscript drafts. The chronology is complete at draft level; additional scene expansion, developmental editing, and line editing remain open.
