@@ -15,7 +15,7 @@ The smell was already inside the chamber.
 
 Cold scales. Damp earth. Old meat.
 
-The long hunter from the nursery passage had found her again, but it was not the same narrow creature that had tested the water. This one was broader, low to the ground, with scarred flanks and a head built to crush. It moved without hurry. Its belly almost brushed the stone.
+The hunter from the nursery passage had found her again, but this one was broader, low to the ground, with scarred flanks and a head built to crush. It moved without hurry. Its belly almost brushed the stone.
 
 She backed toward the warm shelf.
 
@@ -27,11 +27,11 @@ The weak warmth stirred in her throat. It hurt more than it helped. No flame cam
 
 The scavenger lunged.
 
-She twisted away, but its shoulder struck her chest. Her forelimb hit the floor at an awkward angle. Pain flashed through the joint. She snapped at its face and caught a fold of skin beneath the jaw. The scavenger jerked back, tearing free.
+She twisted away, but its shoulder struck her chest. Her left forelimb hit the floor at an awkward angle. Pain flashed through the joint. She snapped at its face and caught a fold of skin beneath the jaw. The scavenger jerked back, tearing free.
 
 She drove forward.
 
-Her claws scraped its muzzle. The blow opened a thin line, but the creature's weight carried it into her again. Its teeth caught the edge of her wing membrane.
+Her claws scraped its muzzle. The blow opened a thin line, but the creature's weight carried it into her again. Its teeth caught the edge of her left wing membrane.
 
 The pull lifted her off the ground.
 
@@ -39,7 +39,7 @@ She screamed and twisted. The membrane stretched. For one breath she thought it 
 
 It released her.
 
-She fell into the shallows. Water closed over her head. She kicked toward the narrow gap beside the glowing growths, the one that had been too tight for the hunter's shoulders. Her damaged forelimb dragged. The opening scraped her flank as she pushed through.
+She fell into the shallows. Water closed over her head. She kicked toward the narrow gap beside the glowing growths, the one that had been too tight for the hunter's shoulders. Her damaged left forelimb dragged. The opening scraped her flank as she pushed through.
 
 The scavenger struck the stone behind her.
 
@@ -53,7 +53,7 @@ She heard it circle the pool, claws scraping, then stop beside the fish remains.
 
 She had been driven from the food she had caught.
 
-Her chest hurt when she breathed. The wing membrane burned where the teeth had pulled it. She licked the edge, but the skin was too tender to clean properly. She stayed in the gap until the scavenger's scent grew less sharp.
+Her chest hurt when she breathed. The left wing membrane burned where the teeth had pulled it. She licked the edge, but the skin was too tender to clean properly. She stayed in the gap until the scavenger's scent grew less sharp.
 
 When she emerged, the fish was gone. The insects near the water had been scattered. The scavenger had left deep claw marks across the warm shelf and a smear of blood on the stone.
 
@@ -89,7 +89,7 @@ She could return later, when it was gone. For now, the new passage offered anoth
 
 The first chamber had given her warmth and food. The scavenger had made both costly. She did not understand possession, but she understood that a place could change while she slept.
 
-She moved into the dark passage, keeping the injured wing close.
+She moved into the dark passage, keeping the injured left wing close.
 
 Behind her, the scavenger settled beside the pool.
 
