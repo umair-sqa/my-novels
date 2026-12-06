@@ -59,9 +59,9 @@ She dragged the loose portion of meat beneath the boulder and settled beside it.
 
 The first scavengers came before the light faded.
 
-Ravens landed on the far side of the trunk. A foxlike hunter approached through the trees, stopping whenever she lifted her head. Farther back, something larger moved between the trunks. She could smell it, but not see its body.
+Ravens landed on the far side of the trunk. A foxlike hunter approached through the trees, stopping whenever she lifted her head. Farther back, something larger moved between the trunks. It carried a smell unlike the fox or the wolves: musk, wet fur, and a faint mineral tang.
 
-She spread her wings.
+She raised her wings.
 
 The foxlike hunter retreated. The ravens lifted into the branches. The larger animal did not move.
 
