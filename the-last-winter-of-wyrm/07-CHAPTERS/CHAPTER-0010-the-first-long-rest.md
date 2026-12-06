@@ -2,79 +2,89 @@
 
 - **Timeline:** CR 615; age about 3
 - **POV:** Close third-person, limited to the dragon
-- **Location:** Upper dungeon shelf
-- **Status:** Expanded manuscript draft
+- **Location:** Upper dungeon shelf and ravine approach
+- **Revision:** Storytelling revision, pass 1
 
 ---
 
-The carcass was already cooling when she found it.
+The smell of blood reached her before the carcass.
 
-A small cave grazer had fallen into a fissure and broken its neck. Its hide was torn where scavengers had fed, but the belly remained. She circled it, tasting the air. No fresh predator scent. No movement in the cracks.
+She found it in a narrow cleft below the upper ledge. A cave grazer lay at the bottom, its neck bent beneath its body. The fall had broken it. One flank was torn open, and small scavengers had already taken the soft parts near the belly.
 
-The animal smelled of wet fur, grass, and blood. It was larger than the fish she had learned to catch and heavier than the burrowers that moved through the pool pocket. One hindleg lay at an angle that made the body look folded. The throat had been crushed against the stone.
+She stopped above it.
 
-She approached from the side.
+The carcass was larger than anything she had killed. It smelled of grass, wet fur, and blood. The nearest scavenger fled when she lowered her head, but another remained beneath the body, hidden between the ribs and the stone.
 
-The first bite opened the belly. Warmth and the thick smell of meat reached her. She tore at the flesh, swallowed, and pulled back when a hard piece struck her teeth. The meal was tougher than fish and richer than insects. She had to brace her foreclaws against the rock to pull it apart.
+She waited.
 
-She ate until her jaw ached.
+The small animal slipped out and vanished into a crack. She descended carefully, placing her feet on the dry edges. The cleft was narrow enough to prevent a large predator from turning, but the walls were steep. If she fell, she would land on the carcass.
 
-Then she dragged the remains beneath a low shelf.
+She reached the bottom and circled it.
 
-The carcass caught against the edge of the fissure. She pulled once, lost her footing, and slid backward. The body moved only a little. She tried from another angle, pushing with her shoulder and pulling with her jaws. The carcass scraped over the stone and settled beneath the overhang.
+No fresh predator scent. No movement beyond the small scavenger's trail.
 
-She ate again when the first hunger returned.
+She bit into the exposed flank.
 
-By the time she stopped, her belly was heavy and her limbs slow. The warmth of the meal spread through her chest, but the weight pressed against her ribs when she bent. She tried to climb the slope behind the shelf.
+The hide resisted. She braced both forelimbs against the stone and pulled. The carcass shifted, scraping against the cleft. She tore away a mouthful and swallowed. The meat was thick and warm beneath the cooling hide.
 
-The ground tilted beneath her.
+She ate too quickly.
 
-Her stomach pulled against her ribs. She slipped, struck her hip, and lay still. The meal had made her stronger, but it had also made movement costly.
+A hard piece struck her teeth. She spat it out, breathed, and began again more slowly. The meal was larger than her usual catches. Her belly tightened as it filled, and the weight made it difficult to crouch.
 
-She remained beneath the shelf.
+She tried to drag the carcass toward the upper shelf.
 
-The place was dry. A thin trickle ran along the wall and collected in a shallow basin. The overhang blocked the strongest draft from the upper passage. She could see the carcass from where she lay, and the narrow approach made it difficult for another animal to reach her without coming close.
+It caught against a stone tooth. She pulled until her claws slipped. The body moved a little, then rolled back against the wall. She tried from the other side, pushing with her shoulder, but the slope gave her no purchase.
 
-Hours passed.
+A sound came from above.
 
-The warmth of digestion spread through her body. She drank from the trickle in the stone and slept. When she woke, the carcass had drawn small scavengers. They approached, retreated, and waited for her to move.
+She froze.
 
-A pair of sharp noses appeared beyond the overhang. The animals were smaller than the cave grazer, with quick feet and pale fur. They smelled of the pool's lower passages.
+A bird stood on the ledge, watching. Another circled beyond it. Their calls carried down the cleft. The smell of the carcass had reached them.
 
-She lifted her head.
+She could not move the whole body. She could not eat it all quickly. She could not leave it unguarded without losing the meal.
 
-The scavengers froze. One took a step forward. She opened her jaws and gave a low breath through her teeth. The animals retreated, but did not leave. They waited beyond the narrow approach.
+She dragged one loose portion beneath a low overhang and ate there. The rest remained in the cleft.
 
-She did not chase them.
+Her belly grew heavy. When she tried to climb, the pressure beneath her ribs made her pause. Her hindfeet slipped on the slope. She spread her wings for balance, but the membranes were too small to lift her.
 
-Her belly was too heavy, and the slope was too steep. She lowered her head and watched until they disappeared. When she woke again, they had returned. One had taken a strip of hide from the exposed hindleg.
+She settled beneath the overhang.
+
+The stone blocked the wind. A trickle of water ran along the wall. The carcass lay close enough for her to smell, but the approach was narrow and visible from the ledge above.
+
+She slept.
+
+When she woke, the birds had descended. One pecked at the exposed flesh. She raised her head. The bird hopped back, then returned when she lowered it.
 
 She pushed herself upright.
 
-The movement pulled at her full belly. Her hindfeet slipped once before finding the stone. She spread her wings for balance, but the membranes were still too small and weak to lift her. The scavengers scattered into the cracks.
+The full belly made her slow. She took two steps toward the carcass and stopped to breathe. The birds scattered, but a foxlike hunter had appeared at the far end of the cleft. It waited beyond her reach, watching the meat.
 
-She dragged the carcass deeper beneath the shelf.
+She opened her jaws and hissed.
 
-The meal lasted several days. She returned to it after resting, tearing off smaller portions and swallowing slowly. She learned that a large feeding could buy time, but only if she found a place to rest without being driven away. She began to drag food toward cover rather than eat in the open.
+The hunter retreated a few steps.
 
-The upper shelf held a warmer current than the pool basin. It also carried the smell of open air.
+She took another mouthful, then backed beneath the overhang. She could not guard the carcass and rest at the same time. Her body demanded the meal be digested, and every movement pulled at her full belly.
 
-Her body had changed. Her legs supported her more steadily. The wings had lengthened, though the muscles beneath them still shook after climbing. Her small forelimb wound was only a pale mark now. The shoulder that had been struck by the scavenger still tightened after exertion, but it no longer stopped her from moving.
+The foxlike hunter waited.
 
-When the carcass was gone, she climbed toward the narrow exit again.
+By the next sleep, much of the exposed meat was gone. Birds had opened the softer parts. The small hunter had dragged a strip of hide away. She ate what remained within reach, then left the bones.
 
-This time she reached the last bend.
+The meal lasted several days. It also taught her that a large kill could hold her in one place after her strength had already been spent.
 
-Beyond it, wind moved through a crack too small for her body. The air brought the smell of dry leaves, distant water, and animals she had never encountered. She pressed her snout into the current and tasted the world above.
+She began to search for shelter before feeding heavily. A narrow approach mattered more than a broad view. A place to rest mattered as much as the carcass itself.
 
-A bird called somewhere beyond the stone.
+When the cleft was empty, she climbed to the upper ledge.
 
-She lifted her head toward the sound.
+The wind moved across her face. Below, the ravine held several routes: the stream, the grassland, the thorn trees, and the darker belt of forest. She could smell animals in all of them.
 
-Then the wind changed, carrying a colder smell from the open passage. She backed away and returned to the shelf.
+Her body had grown heavier. The wings had lengthened, but they still shook after a hard climb. The left membrane pulled where it had caught the stone. She opened it halfway, then folded it again.
 
-The carcass was gone. The pool still held water. The upper passage still carried unfamiliar scents. She had no reason to choose one place forever.
+The sky remained too large to cross.
 
-She rested beneath the overhang until the weight of the meal had passed.
+She looked down at the cleft where the carcass had been. The birds were still picking at the bones. The foxlike hunter had returned to the edge, waiting for what remained.
 
-When she climbed again, she would go farther.
+She moved away before they noticed her.
+
+A meal could feed her. A meal could also make her helpless.
+
+She would need to choose the place before she chose the prey.
