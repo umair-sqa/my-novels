@@ -1,62 +1,40 @@
 # Phase 3 — Civilization and Intelligent Species Register
 
-**Status:** WORKING DRAFT COMPLETE; AUTHOR REVIEW REQUIRED  
-**Scope:** Political geography, intelligent peoples, institutions, magic practice, trade, diplomacy, and warfare.
+**Status:** COMPLETE AT SELECTED WORKING-CANON LEVEL
 
-Phase 3 creates a usable civilizational framework for planning and later drafting. It does not finalize every kingdom, language, city, population, dynasty, or historical event.
+## Documents
+- [Political geography and settlements](33-POLITICAL-GEOGRAPHY-AND-SETTLEMENTS.md)
+- [Human civilizations](34-HUMAN-CIVILIZATIONS-AND-KINGDOMS.md)
+- [Elven societies](35-ELVEN-SOCIETIES-AND-SETTLEMENTS.md)
+- [Werewolf cultures](36-WEREWOLF-CULTURES-AND-SOCIAL-STRUCTURES.md)
+- [Vampire societies](37-VAMPIRE-SOCIETIES-AND-FEEDING-ECONOMIES.md)
+- [Guilds and dungeon ownership](38-ADVENTURER-GUILDS-AND-DUNGEON-OWNERSHIP.md)
+- [Magic institutions](39-MAGIC-PRACTICE-AND-INSTITUTIONS.md)
+- [Trade, diplomacy, and warfare](40-TRADE-DIPLOMACY-AND-WARFARE.md)
+- [Elven biology](42-ELVEN-BIOLOGY-AND-LIFE-HISTORY.md)
+- [Avarn states](45-AVARN-STATES-AND-POWER-STRUCTURES.md)
+- [Cinderfall settlements and charter](46-CINDERFALL-SETTLEMENTS-AND-DUNGEON-CHARTER.md)
+- [Other continental civilizations](56-OTHER-CONTINENTS-AND-GLOBAL-CIVILIZATIONS.md)
 
-## 1. Documents
+## Selected working decisions
+- Avarn's principal powers are Ordel, Rhyven March, Veyrun Free Cities, Greenward Concord, and Stonevein League.
+- The Cinderfall Wild Dungeon is chartered to the CSDC under limited rights; the surrounding basin is not company property.
+- Elves are mortal, with typical lifespan 120–160 years and maturity around 24–28.
+- Werewolves are bipedal hominins, not shapeshifters; vampires are living facultative hematophages.
+- No intelligent people is culturally uniform.
+- Guilds, rulers, settlements, and local communities have overlapping but bounded authority.
 
-- [Political Geography and Settlements](33-POLITICAL-GEOGRAPHY-AND-SETTLEMENTS.md)
-- [Human Civilizations and Kingdoms](34-HUMAN-CIVILIZATIONS-AND-KINGDOMS.md)
-- [Elven Societies and Settlements](35-ELVEN-SOCIETIES-AND-SETTLEMENTS.md)
-- [Werewolf Cultures and Social Structures](36-WEREWOLF-CULTURES-AND-SOCIAL-STRUCTURES.md)
-- [Vampire Societies and Feeding Economies](37-VAMPIRE-SOCIETIES-AND-FEEDING-ECONOMIES.md)
-- [Adventurer Guilds and Dungeon Ownership](38-ADVENTURER-GUILDS-AND-DUNGEON-OWNERSHIP.md)
-- [Magic Practice and Institutions](39-MAGIC-PRACTICE-AND-INSTITUTIONS.md)
-- [Trade, Diplomacy, and Warfare](40-TRADE-DIPLOMACY-AND-WARFARE.md)
+## Completion checklist
+- [x] Political geography and settlement patterns.
+- [x] Human political structures and Avarn's named powers.
+- [x] Elven societies and life history.
+- [x] Werewolf and vampire societies consistent with their biology.
+- [x] Guild structures and bounded dungeon rights.
+- [x] Magic institutions and operational constraints.
+- [x] Trade, diplomacy, warfare, and intercontinental exchange.
+- [x] Cinderfall settlements, charter, and local cast.
 
-## 2. Phase 3 design rules
+## Scope boundary
+This phase is complete for the novel's planning needs. Minor towns, every ruler, full grammars, and exhaustive census tables are intentionally outside scope unless a chapter requires them. The selected decisions are working canon under the author's instruction to complete worldbuilding and may be revised by the author.
 
-- No intelligent people is culturally or politically uniform.
-- Biology constrains societies but does not dictate one culture.
-- Humans, elves, werewolves, and vampires have ordinary material needs.
-- Vampires are living facultative hematophages; their feeding economy must be sustainable and consent-aware.
-- Werewolves are bipedal hominins, not shapeshifters or instinctively pack-bound.
-- Elven biology remains open until separately specified; do not assume immortality.
-- Magic is natural, learnable in some forms, and constrained by energy, materials, skill, and failure modes.
-- Dungeon ownership grants defined legal rights, not unlimited sovereignty or ecological control.
-- Trade, warfare, and travel require credible logistics.
-- The dragon is not automatically understood as intelligent, political, or supernatural by every society.
-
-## 3. Integration with the novel
-
-The civilizational framework supports:
-- Early indirect signs of the dragon's presence.
-- Village-level adaptation and livestock loss.
-- Surveying and chartering of the Cinderfall Wild Dungeon.
-- The transition from ecological disturbance to legal and commercial conflict.
-- Repeated raids and institutional responses.
-- Changing place names, rulers, roads, and memories across generations.
-- A final hunter whose knowledge comes from records, expertise, and accumulated observation.
-
-## 4. Completion checklist
-
-- [x] Establish continental political and settlement patterns at planning level.
-- [x] Define a workable human political model for Avarn.
-- [x] Establish varied elven settlement and governance possibilities.
-- [x] Extend werewolf biology into plausible social institutions.
-- [x] Extend vampire biology into a sustainable feeding economy.
-- [x] Define guild functions and bounded dungeon rights.
-- [x] Establish magic as a constrained natural and learned practice.
-- [x] Define trade, diplomacy, and warfare constraints.
-- [x] Connect Cinderfall to nearby political and economic systems.
-- [ ] Author review of provisional cultural and political decisions.
-- [ ] Select exact states, cities, languages, rulers, and Cinderfall charter.
-- [ ] Decide whether elven biology requires a dedicated specification before drafting.
-
-## 5. Explicit limitations
-
-This phase is complete as a broad planning framework, not as a fully populated historical atlas. No exact population census, dynasty list, language family, currency table, military order of battle, or comprehensive chronology has been fixed. These should be developed only where they affect the protagonist's lived experience or a specific plot event.
-
-**Drafting gate:** Phase 3 does not authorize chapter prose. The author must choose when to move from worldbuilding into chapter planning and drafting.
+**Drafting gate:** no chapter prose is included in this phase.
