@@ -1,6 +1,6 @@
 # Reproduction, Competition, and Migration
 
-**Status:** RESEARCH-INFORMED PROPOSED ECOLOGICAL FRAMEWORK
+**Status:** SELECTED WORKING ECOLOGICAL CANON
 
 ## 1. Reproduction across the ecosystem
 
@@ -12,11 +12,10 @@ Reproductive timing follows food availability, weather, safe nesting sites, and 
 - Pack predators time births so young emerge when prey is available.
 - Mountain and tundra species synchronize births with snowmelt and the brief growing season.
 - Aquatic species use spawning migrations, temperature cues, and flow conditions.
+- Detailed Cinderfall sizes, litter/clutch sizes, gestation/incubation, maturity, and lifespan are in [28 — Cinderfall Fauna Life History](28-CINDERFALL-FAUNA-LIFE-HISTORY.md).
 
-### Magical fauna
-Elemental adaptations do not remove reproductive costs. Specialized cave species may have low fecundity because their habitats are narrow and stable breeding sites are scarce.
-
-### True dragons — selected baseline
+### True dragons
+- One species with regional elemental ecotypes.
 - Clutch of 1–2 eggs.
 - Breeding interval approximately 10–15 years for a healthy adult female.
 - Incubation approximately 14–18 months.
@@ -24,14 +23,14 @@ Elemental adaptations do not remove reproductive costs. Specialized cave species
 - Sexual maturity approximately 30 years.
 - Low offspring survival; long-lived adults do not imply high population growth.
 
-### Werewolves — selected baseline
+### Werewolves
 - Live-bearing; usually one offspring, twins uncommon.
 - Gestation 8–9 months.
 - Sexual maturity 18–20 years.
 - Typical lifespan 75–95 years.
 - Long juvenile learning and dependency period.
 
-### Vampires — selected baseline
+### Vampires
 - Live-bearing; usually one offspring, twins uncommon.
 - Gestation approximately 9 months.
 - Sexual maturity 18–22 years.
@@ -90,23 +89,22 @@ A dragon's range changes with age and body size:
 - Adults defend a core den and patrol a wider seasonal range.
 - Older dragons may contract their range as flight and recovery decline.
 
+The protagonist's adult range is approximately 900 km² within a 1,800 km² catchment. The planning density is one mature dragon per 900–1,500 km² of productive mixed habitat. This is a fictional setting parameter, not a universal ecological ratio.
+
 Dragons do not migrate on a fixed annual route unless prey or climate makes it worthwhile. Flight is expensive; the dragon should not travel vast distances without a reason.
 
 ## 5. Carrying capacity and prey biomass
 
-A useful first-pass ecological heuristic from comparative carnivore research found that roughly 10,000 kg of prey biomass can support around 90 kg of carnivore biomass. This is not a universal law and must not be mistaken for annual kill requirements.
+A comparative carnivore heuristic found that prey biomass and carnivore biomass are related, but it is not a universal law and must not be mistaken for annual kill requirements. Predator density also depends on prey productivity, body size structure, functional response, habitat, and the fraction of carcasses actually available.
 
-For the proposed 120 kg adult dragon, that relationship gives a rough screening figure of about 13,300 kg of prey biomass in the relevant food system. This is only a sanity check. It does not account fully for the dragon's unusual flight costs, elemental metabolism, scavenging, prey size, seasonal productivity, or competitors.
+The Cinderfall model therefore uses annual prey production rather than a single predator-to-prey biomass ratio. Its selected baseline is:
+- Standing prey biomass: approximately 224.5 tonnes across the 900 km² hunting range.
+- Annual edible prey production: approximately 37 tonnes.
+- Adult dragon annual edible intake: approximately 1.53 tonnes.
+- Listed annual predator and settlement demand: approximately 19.37 tonnes.
+- Conservative available harvest allowance after a safety reserve: approximately 29.6 tonnes.
 
-A proper range estimate must calculate:
-1. Prey standing biomass by species and season.
-2. Annual prey production and replacement.
-3. Dragon daily energy expenditure at rest, during flight, hunting, digestion, and thermoregulation.
-4. Edible fraction of kills and carcass losses to scavengers.
-5. Competing predators and human harvest.
-6. Drought, winter, migration, and other bottlenecks.
-
-Do not derive a dragon's territory from a single predator-to-prey ratio. Use the ratio only to identify obviously impossible densities.
+The detailed assumptions and calculations are in [25 — Cinderfall Carrying Capacity](25-CINDERFALL-CARRYING-CAPACITY.md). The adult dragon energy and growth calculations are in [26 — Dragon Growth and Energy Budget](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md).
 
 ## 6. Disease, parasites, and population regulation
 
