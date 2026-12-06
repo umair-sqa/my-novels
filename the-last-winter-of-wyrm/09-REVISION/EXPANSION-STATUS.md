@@ -3,7 +3,7 @@
 - Branch: `draft/the-last-winter-of-wyrm`
 - Chapter count: 58 / 58
 - Narrative arc: complete from hatching in CR 612 to death and ecological aftermath in CR 792
-- Current manuscript length: approximately 39,600 words, including chapter headings and metadata
+- Current manuscript length: approximately 40,700 words, including chapter headings and metadata
 - Working target: at least 60,000 words for a compact full-length fantasy novel
 - Status: expanded draft; further scene expansion and editing required
 
