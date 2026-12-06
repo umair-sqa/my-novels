@@ -3,7 +3,9 @@
 - **Timeline:** CR 792; dragon age about 180
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Inner chamber of the Basalt Den
-- **Status:** First manuscript draft
+- **Status:** Expanded manuscript draft
+
+---
 
 She reached the warm shelf.
 
@@ -13,9 +15,13 @@ She tried to draw a full breath.
 
 The chest expanded unevenly. Pain gathered beneath the forelimb and spread through the ribs. Warm fluid filled the back of her throat. She swallowed, but the taste remained.
 
+She lowered herself.
+
 The old shelf held less heat than it once had. Still, the stones were familiar beneath her scales. The red stream stone lay beside the broken ring. The dense metal fragments rested where she had pushed them years before. Their positions had not changed.
 
-She lowered herself.
+She shifted to place her chest against the warmest part of the shelf. The movement pulled at the wound. Her forelimbs trembled, and the right one slipped on the smooth stone.
+
+She tried again.
 
 The left wing would not fold cleanly. Its pale scar caught against the floor. She shifted, tried again, and felt the membrane tremble. The right forelimb slipped. She pressed her jaw against the warm stone and waited for the chamber to stop turning.
 
@@ -29,7 +35,15 @@ The chamber held its warmth.
 
 She could feel the slow pulse beneath the floor, weaker than in the first years but still present. The stones pressed against her chest. Water moved somewhere beyond the wall. A small creature scratched in the outer passage.
 
-Her next breath was shorter.
+She tried to turn toward the sound.
+
+Her body did not follow.
+
+The wound beneath her chest filled each breath with pain. She drew air in short pulls, but the next one came weaker. Warm fluid gathered in her throat again. She swallowed and tasted blood.
+
+The metal fragments rested beside the shelf. One had shifted during the struggle. It lay at an angle against the red stone. She tried to move it with her snout, but her head lowered before she reached it.
+
+The next breath was shorter.
 
 She tried to lift her head again. It did not rise.
 
