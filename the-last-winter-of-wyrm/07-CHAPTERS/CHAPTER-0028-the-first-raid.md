@@ -3,7 +3,9 @@
 - **Timeline:** CR 653; age about 41
 - **POV:** Close third-person, limited to the dragon
 - **Location:** Cinderfall Wild Dungeon, thermal approach
-- **Status:** First manuscript draft
+- **Status:** Expanded manuscript draft
+
+---
 
 The new wall smelled of fresh-cut stone.
 
@@ -11,23 +13,65 @@ She found it across the passage that led from the upper fissure toward the warm 
 
 She approached at dusk.
 
+The passage had been part of her route for many seasons. It carried a warm current from the lower seam and opened toward the old nursery passages. She used it when the weather above turned cold, and the stone beneath the wall held the familiar mineral taste.
+
+Now the air stopped against the barrier.
+
 Small objects had been placed along the ground. They hummed faintly, each carrying a cold pressure that did not belong to the stone. She stopped before the first. The air around it tasted sharp.
 
 Beyond the barrier, voices moved.
 
-She struck the wall with her forelimbs. The blocks shifted but did not fall. A sharp sound cracked through the passage. Something bright flashed from the far side and struck her shoulder.
+She lowered her head and listened through the floor. Footsteps crossed the other side. A metal object struck stone, followed by a short scrape.
+
+She touched the nearest block with one claw.
+
+The hum sharpened.
+
+She withdrew.
+
+The first blow came from her forelimbs. The blocks shifted but did not fall. A sharp sound cracked through the passage. Something bright flashed from the far side and struck her shoulder.
 
 Pain flared. She recoiled, scraping her left wing against the wall. The old scar pulled tight.
 
-The barrier opened at one end. Two-legged shapes moved behind it, keeping their distance. One held a long shaft; another carried a shield marked with pale lines. The humming objects brightened.
+A voice rose beyond the barrier. Another answered. The footsteps moved away, then returned.
 
-She drove forward once more.
+The barrier opened at one end.
+
+Two-legged shapes moved behind it, keeping their distance. One held a long shaft; another carried a shield marked with pale lines. The humming objects brightened. The air tightened around her chest.
+
+She drove forward.
 
 The ground answered with a pulse. Heat burst against her chest—not her own heat, but a force pushed through the stones. It knocked her sideways. Her shoulder struck the wall. The wound opened beneath the scales.
 
-She fled through the fissure before the creatures could close the gap.
+She snapped at the nearest shape. The long shaft struck the side of her jaw and broke. The creature behind it fell backward. Another moved into the gap, raising the marked shield.
 
-Outside, she reached the stream and lowered her injured shoulder into the water. Her breath came harshly. The wound bled slowly, and the wing scar burned from the scrape.
+The humming grew louder.
+
+She struck the floor with her forelimbs. Dust jumped from the cracks. The nearest object flashed, and the pressure drove into her again. Her left shoulder folded. She dropped against the wall, claws scraping for purchase.
+
+The creatures held their line.
+
+She backed away.
+
+The gap at the barrier remained open, but the cold pressure filled it. She turned toward the lower passage, where the air carried the scent of water and a narrow current from the thermal seam.
+
+A sharp sound followed her.
+
+Something struck the stone near her hindfoot. She ran.
+
+The passage narrowed. Her wing scraped the wall, but she did not slow until the cold taste faded. Beyond the fissure, the air warmed. She reached the stream and lowered her injured shoulder into the water.
+
+Her breath came harshly.
+
+The wound bled slowly, and the wing scar burned from the scrape. She licked the blood from the scales she could reach. The water cooled the swelling but did not ease the deeper ache.
+
+She stayed beneath the bank until the light faded.
+
+When she returned to the den, the warm stones felt different against her shoulder. The injury made it difficult to settle. She shifted several times before finding a position that did not press the wound.
+
+The barrier remained in the passage.
+
+She approached it once more after several sleeps, but did not strike. The hum began before she reached the blocks. She withdrew and took the longer route through the lower fissure.
 
 The passage remained theirs for now.
 
