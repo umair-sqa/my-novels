@@ -1,12 +1,13 @@
 # Continuity Ledger
 
-- Draft chapters completed: 58 (first-draft status; not yet line-edited)
+- Draft chapters completed: 58 / 58 (expanded manuscript draft; developmental and line editing remain open)
+- Current manuscript length: approximately 39,600 words including chapter headings and metadata; expansion toward a compact full-length fantasy novel remains in progress.
 - Current story point: End of Chapter 58, CR 792; protagonist is approximately 180 years old and dead.
 - Protagonist: female thermal/lithic true dragon; four limbs, winged forelimbs, quadrupedal ground locomotion.
 - Hatch year: CR 612. Death: CR 792.
 - Final location: inner chamber of the Basalt Den / southern warm shelter, Cinderfall escarpment.
 - Final cause of death: penetrating wound beneath the forward chest, between forelimb and breastbone, damaging major vessels and the lung root. The wound causes rapid internal bleeding and respiratory failure after the dragon escapes into the inner chamber.
-- Final expedition: led by Teren Vale; mixed team of trackers, ward technician, healer, guards, and local guide. The team uses archive evidence, maps, ground-sign, terrain preparation, and a limited ward that redirects one narrow thermal discharge. The ward does not stop breath or physical force.
+- Final expedition: nine people led by Teren Vale — Teren (leader and pike), Lysa Renn (ward technician), Oren Vey and Mara Tollen (trackers), Venn Aric (healer), Dain, Corren, and Sella (guards), and Iri (local guide). Dain dies in the confrontation; Corren suffers a crushed hand and burns; Lysa is injured by the failing anchor; Oren, Mara, and Iri sustain minor cuts or bruises; Teren, Venn, and Sella survive without serious injury. The team uses archive evidence, maps, ground-sign, terrain preparation, and a limited ward that redirects one narrow thermal discharge. The ward does not stop claws, jaws, impact, or repeated breath.
 - Breath: incendiary aerosol; first deliberate on-page use occurs in Chapter 47, with further short bursts in Chapters 55–56. Late-life reserves and recovery are reduced.
 - Hoard: a curated thermal/sensory arrangement of heat-retaining stones, worked metal, and selected minerals. It is not accumulated for monetary value.
 - No humanoid communicates with the dragon; she does not understand human names, law, or institutions.
@@ -82,7 +83,7 @@
 - **Nessa Vale:** Brackenford clerk who preserves early reports.
 - **Elian Marr:** later-generation warden who reopens the Cinderfall evidence record.
 - **Teren Vale:** final hunter and archive compiler.
-- **Rell Vey:** captain of the CR 782 predecessor test expedition.
+- **Rell Vey:** captain of the CR 782 predecessor test expedition. Team: Rell, six field hands, one ward technician, one healer, and one local guide (10 total). One field hand dies; three return wounded (broken leg, deep cut, and ward burns); six return without serious injury.
 - The dragon does not know these names or understand the institutions.
 
 ## Human knowledge and evidence chain
@@ -94,5 +95,23 @@
 | Elian Marr | Inherited records, current claw marks, uncertain membrane fragment | Cannot prove age, death, or exact biology |
 | Teren Vale | Triangulated maps, records, material evidence, field signs | Cannot know private thoughts, exact age, or every hidden route |
 | Predecessor expedition | Dragon remains mobile and dangerous; baiting and ward use are risky | Test did not establish full breath reserve or complete den geography |
+
+## Final expedition roster and outcome
+
+| Person | Role | Outcome |
+|---|---|---|
+| Teren Vale | Expedition leader; uses the pike in the final opening | Survives; records the outcome |
+| Lysa Renn | Ward technician | Injured when the anchor fails |
+| Oren Vey | Tracker | Minor cuts / bruises; survives |
+| Mara Tollen | Tracker | Minor cuts / bruises; survives |
+| Venn Aric | Healer | Survives; treats the wounded |
+| Dain | Guard | Killed during the confrontation |
+| Corren | Guard | Crushed hand and burns; survives |
+| Sella | Guard | Survives without serious injury |
+| Iri | Local guide | Minor cuts / bruises; survives |
+
+## Predecessor test expedition outcome — CR 782
+
+Ten people: Captain Rell Vey, six field hands, one ward technician, one healer, and one guide. One field hand dies in the rockfall; three return wounded (one broken leg, one deep cut, and one ward burn); six return without serious injury. The anchor was prematurely triggered before any breath discharge, so the test did not establish its ability to redirect the dragon's breath.
 
 After each drafted chapter, replace planning-only values with what actually happens in the text. Never silently erase history.
