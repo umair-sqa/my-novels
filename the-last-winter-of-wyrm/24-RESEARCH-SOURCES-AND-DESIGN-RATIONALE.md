@@ -69,10 +69,42 @@ https://onlinelibrary.wiley.com/doi/10.1111/brv.13143
 
 **Novel application**
 - The 10,000:90 relationship is used only as an initial plausibility screen, never as annual food consumption or a universal law.
-- The dragon's range must be evaluated using prey standing biomass, annual prey production, dragon energy expenditure, kill frequency, edible fraction, scavenger losses, and seasonal bottlenecks.
+- The dragon's range is evaluated using prey standing biomass, annual prey production, dragon energy expenditure, kill frequency, edible fraction, scavenger losses, and seasonal bottlenecks.
 - A carcass is not equivalent to a fully consumed meal.
 
-## 4. Mammalian bipedalism and the werewolf design
+## 4. Carnivore energetics and prey production
+
+**Source:** Carbone, Teacher & Rowcliffe, *The costs of carnivory* (2007)  
+https://pubmed.ncbi.nlm.nih.gov/17227145/
+
+**Findings used**
+- Comparative carnivore energy expenditure and intake scale with body mass, but there is a notable change when predators shift from small prey to large vertebrate prey.
+- Pursuing and subduing large prey can substantially increase energy expenditure.
+- Large carnivores face energetic constraints and must use energy-conserving strategies.
+
+**Source:** Williams et al., *Hunters versus hunted: New perspectives on the energetic costs of survival at the top of the food chain* (2020)  
+https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2435.13649
+
+**Findings used**
+- Field metabolic rates differ across carnivore lineages and hunting styles.
+- Cursorial canids can sustain high aerobic output; ambush predators show a more conservative performance profile.
+- Daily energy expenditure depends on habitat, locomotion, and behavior, not body mass alone.
+
+**Source:** Farlow et al., *“Dragons” on the landscape: Modeling the abundance of large carnivorous dinosaurs* (2023)  
+https://doi.org/10.1002/ar.25024
+
+**Findings used**
+- Landscape abundance models need ecosystem productivity and individual energy requirements.
+- Predator support depends on annual prey biomass production, not simply standing prey biomass.
+- The paper's fossil-fauna estimates are model-dependent and are not transferred directly to this fantasy ecosystem.
+
+**Novel application**
+- The dragon is assigned a fictional average of 20–30 MJ/day, with 25 MJ/day as a planning midpoint.
+- At a simplified 6 MJ metabolizable energy per kg edible tissue, this corresponds to approximately 4.2 kg/day and 1.53 tonnes/year.
+- The energy budget is a controlled story-design assumption for a facultative mesothermic soaring flyer, not a measured estimate for a real animal.
+- Cinderfall's carrying-capacity model uses annual prey production and an edible fraction, with a reserve for seasonal and ecological uncertainty.
+
+## 5. Mammalian bipedalism and the werewolf design
 
 **Source:** DeSilva & McNutt, *Bipedalism*, International Encyclopedia of Biological Anthropology  
 https://cpb-us-e1.wpmucdn.com/sites.dartmouth.edu/dist/f/2053/files/2018/12/DeSilvaMcNutt_Bipedalism-21fyzkt.pdf
@@ -85,7 +117,7 @@ https://cpb-us-e1.wpmucdn.com/sites.dartmouth.edu/dist/f/2053/files/2018/12/DeSi
 - The previous proposal of two stable upright and quadrupedal forms is rejected.
 - Their tracking ability comes from enhanced olfaction and hearing, not transformation or an impossible locomotor switch.
 
-## 5. Blood-feeding mammals and vampire design
+## 6. Blood-feeding mammals and vampire design
 
 **Source:** Zepeda Mendoza et al., *Hologenomic adaptations underlying the evolution of sanguivory in the common vampire bat* (2018)  
 https://pmc.ncbi.nlm.nih.gov/articles/PMC5868727/
@@ -100,7 +132,7 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC5868727/
 - Anticoagulant saliva, iron handling, and renal adaptations are plausible inspirations; humanoid anatomy remains a fictional extrapolation.
 - Sunlight causes photophobia and ordinary exposure damage, not supernatural combustion.
 
-## 6. Limitations and confidence
+## 7. Limitations and confidence
 
 | Decision | Evidence status |
 |---|---|
@@ -112,6 +144,6 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC5868727/
 | Dragon breath glands and thermal ignition | Fictional mechanism inspired by chemical defence |
 | Bipedal werewolf lineage | Fictional extrapolation informed by locomotor anatomy |
 | Facultative blood-feeding vampire lineage | Fictional extrapolation informed by vampire-bat physiology |
-| Dragon territory and population density | Requires setting-specific ecological calculations |
+| Cinderfall population and prey-production estimates | Fictional ecological model; useful for internal consistency, not field validation |
 
 **Rule for future writing:** Never present an invented value as a verified biological fact. Use research to constrain fiction, then label the remaining extrapolation clearly.
