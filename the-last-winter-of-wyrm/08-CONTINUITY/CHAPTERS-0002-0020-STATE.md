@@ -38,6 +38,14 @@
 - No humanoid has appeared in the dragon's viewpoint.
 - The father's status and role remain unresolved.
 
+## Second-pass scene-state updates — Chapters 11–15
+
+- **Chapter 11:** The slab remains unstable; the mother stops attempting to shift it when grit falls from above. The alternate route reaches a shallow stream chamber with insects at a warm edge. A tremor causes dust and a pebble fall; no injury is established. No geological cause or recurrence interval is established.
+- **Chapter 12:** The protagonist's first insect strike fails against stone; she succeeds after observing the mother's stillness and timing. The cave grazer is observed and allowed to leave; no kill is added to this chapter.
+- **Chapter 13:** The smallest sibling is trapped on a ledge in the wind chimney. The protagonist uses a crack and body support to help it descend; the mother stabilizes the lower shelf but cannot enter the chimney. Shoulder scrapes are temporary scene consequences; no lasting injury is established.
+- **Chapter 14:** Broad-snout's Chapter 14 bite remains distinct from the Chapter 5 scrape. The bite closes over several days; weight-bearing returns gradually. The sibling changes its approach to the same narrow shelf.
+- **Chapter 15:** The mother receives a lifted scale on one forelimb. The wound is still tender at the end of the chapter; no healing rate, final scar, or functional impairment is yet established. Chapters 16–20 must carry the state forward before it can be closed.
+
 ## Review warnings
 - The mother's Chapter 15 shallow lifted scale must be tracked through Chapters 16–20; no healing/scar state is currently on-page.
 - Broad-snout's Chapter 5 nose/forefoot scrape and Chapter 14 forefoot bite are separate injuries; Chapter 7 refers back to the earlier scrape.
