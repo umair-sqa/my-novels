@@ -2,7 +2,7 @@
 
 **Authority:** Revised Story Bible, Dragon Biology, Storytelling Bible, and on-page manuscript  
 **Current manuscript scope:** Rebuilt Chapters 1–20  
-**Status:** Chapters 11–15 developmental second pass completed 2026-12-08; Chapters 16–20 remain un-revised; first-twenty gate NOT PASSED
+**Status:** Chapters 11–20 developmental second pass completed 2026-12-08; full-sequence regression review pending; first-twenty gate NOT PASSED
 
 ## Current canon
 
@@ -20,7 +20,7 @@
 
 ## Family members — on-page distinctions
 
-- **Mother:** large dark-scaled dragon with an amber eye; protective, observant, and economical in movement. Uses different vocalisations for gathering, stopping play, warning, and evacuation. Hunts, patrols, manages access to dangerous passages, and gradually allows independence. A shallow scale injury on one forelimb occurs during Chapter 15. The revised Chapter 15 ends with the limb held away from contact and the wound still scented with blood; recovery through Chapters 16–20 remains unrecorded and OPEN. Chapter 8's stone impact is a separate shoulder bruise/mark with no broken scale established.
+- **Mother:** large dark-scaled dragon with an amber eye; protective, observant, and economical in movement. Uses different vocalisations for gathering, stopping play, warning, and evacuation. Hunts, patrols, manages access to dangerous passages, and gradually allows independence. A shallow scale injury on one forelimb occurs during Chapter 15. Chapter 16 shows the wound surface closed with a pale lifted edge; the mother places the foot carefully when bracing but shows no limp or functional loss. Chapters 17–20 show the pale-edged scar remaining visible and no observed limitation. The Chapter 8 shoulder impact remains separate. Chapter 8's stone impact is a separate shoulder bruise/mark with no broken scale established.
 - **Broad-snout sibling:** physically heavier and forceful; tends to lunge first and test obstacles directly. Receives a shallow nose/forefoot scrape during Chapter 5, still referenced as an injured forefoot in Chapter 7, then a separate shallow forefoot bite in Chapter 14; the latter recovers over several days. Disperses first in Chapter 19.
 - **Smaller sibling:** narrow-headed, agile, curious, and drawn to cracks and climbing routes. Climbs into the wind chimney in Chapter 13 and is helped down by the protagonist. Remains in the family nest at Chapter 20.
 - **Protagonist:** increasingly patient and observant; learns to wait for prey, read routes and airflow, and contribute by positioning rather than relying on strength. Develops a short controlled glide in Chapter 17. Leaves the family range at age eleven.
@@ -46,18 +46,18 @@ These are observed tendencies, not immutable personality labels. Future chapters
 | 13 | CR 617, about five years | Smaller sibling climbs into a chimney and becomes trapped; protagonist helps it descend; no lasting injury established |
 | 14 | CR 618, about six years | Broad-snout rushes a burrower and receives a shallow forefoot bite; mother drives the burrower away; sibling recovers over several days |
 | 15 | CR 619, about seven years | A long-legged, pale-maned surface predator enters the outer galleries; mother drives it out and reinforces a lower opening; mother receives a shallow forelimb scale injury |
-| 16 | CR 620, about eight years | First coordinated family hunt; protagonist helps turn a cave grazer toward the mother's strike; foreleg is struck but no lasting injury is established |
-| 17 | CR 621, about nine years | Protagonist reaches the wind chimney and completes a short controlled glide using rising air; hard landing causes temporary hip pain, with no lasting injury established |
-| 18 | CR 622, about ten years | Prey becomes scarce in inner galleries; family shifts to outer hunting grounds; young contribute more actively to hunting |
-| 19 | CR 622, about ten and a half years | Broad-snout disperses through the left-hand passage after detecting another dragon's distant scent; mother permits departure; protagonist remains with mother |
-| 20 | CR 623, about eleven years | Mother escorts protagonist to the western escarpment; protagonist leaves the family territory and rests beneath a temporary overhang; mother returns to the dungeon; smallest sibling remains |
+| 16 | CR 620, about eight years | First coordinated family hunt; protagonist's flank interception redirects the cave grazer toward the mother's strike; foreleg is struck and remains weight-bearing; mother's Chapter 15 wound is closed with a pale lifted edge and careful contact, without observed limp |
+| 17 | CR 621, about nine years | Protagonist completes repeated short assisted glides across a gap in rising air; first landing causes temporary hip pain; no powered flight, hovering, calm-air launch, or long-distance flight is established; mother’s pale-edged forelimb scar remains visible without observed functional loss |
+| 18 | CR 622, about ten years | Prey becomes scarce in inner galleries; family shifts to upper routes; young contribute to a burrower hunt; mother braces the carcass with her scarred forelimb without observed limitation |
+| 19 | CR 622, about ten and a half years | Broad-snout disperses through the left-hand passage after detecting an unidentified distant dragon scent; mother permits departure; protagonist remains with mother; mother's healed pale-edged forelimb scar remains visible |
+| 20 | CR 623, about eleven years | Mother escorts protagonist to the western escarpment; protagonist leaves family range, observes but does not catch small prey, drinks from a narrow runnel, and rests beneath a temporary overhang; mother returns to dungeon; smallest sibling remains |
 
 ## Protagonist condition at end of Chapter 20
 
 - Age: approximately eleven years.
 - Development: independent young dragon, not full adult; growth, physical maturity, and reproductive maturity remain separate and incompletely modelled.
 - Flight: can perform a short controlled glide using rising air; powered flight and long-distance flight are not yet established.
-- Injuries: no persistent injury established. The Chapter 17 hip impact causes temporary pain only.
+- Injuries: Chapter 16 foreleg impact does not persist; Chapter 17 hip pain resolves before the end of Chapter 20. Mother's Chapter 15 shallow scale injury has closed by Chapter 16 and remains as a pale-edged lifted scale through Chapter 20; no functional limitation is observed. Chapter 8 shoulder impact remains distinct.
 - Feeding: catches small crustaceans, insects, and contributes to a family hunt of a cave grazer. Independent large-prey hunting is not yet established.
 - Knowledge: knows the family dungeon's nesting chamber, pool, inner galleries, alternate route, hunting galleries, wind chimney, and escarpment exit through sensory experience. Does not understand the wider basin or humanoid geography.
 - Current location: temporary sheltered overhang on a lower shelf of the western escarpment, outside the mother's core range. This is not yet a permanent den.
@@ -80,9 +80,17 @@ These are observed tendencies, not immutable personality labels. Future chapters
 
 Do not carry forward the orphaned-hatchling sequence, dead guarding parent, abandoned nest, scale retrieved from a dead adult, age-three surface exit, wolf-pack encounter, horned grazer injury, left-wing scar, Basalt Den at age 29, or the former CR 612–641 event sequence. Those events belonged to the discarded opening draft.
 
+## Developmental second-pass state — 2026-12-08
+
+- Chapters 11–15 remain in their previously accepted provisional second-pass state.
+- Chapters 16–20 now have fuller spatial staging, attempts, decisions, costs, and changed exit states. Their established outcomes are preserved.
+- Chapter 16 establishes the mother's Chapter 15 wound as closed but scarred; Chapters 17–20 maintain that visible state without claiming impaired function.
+- Chapter 20's small animal is observed but not caught. The runnel and overhang remain unproven as reliable water and permanent shelter.
+- The Chapter 17 glides remain short, assisted by rising air. No powered-flight milestone is added.
+
 ## Review gate — 2026-12-08
 
-The continuous Chapters 1–20 review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. The gate is **NOT PASSED**. Do not draft Chapters 21–40 until the developmental second pass, injury/state corrections, dungeon/fauna/geology handoff, growth/flight model, and independent-range plan are complete and re-reviewed.
+The continuous Chapters 1–20 review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. The gate is **NOT PASSED**. Do not draft Chapters 21–40 until the full-sequence regression review, atlas cross-check, and operational growth/flight handoff are complete and the review/status records explicitly pass.
 
 ## Open continuity questions
 
