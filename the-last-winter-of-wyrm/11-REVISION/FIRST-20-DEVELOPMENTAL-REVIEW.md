@@ -216,3 +216,26 @@ Still open:
 The gate remains blocked by the high-severity blueprint conflict, the substantial underdevelopment of Chapters 11–20, and the missing growth/flight and independent-range handoff needed for safe continuation. The medium-severity state and injury discrepancies must also be corrected before the first twenty can be called continuity-clean.
 
 No new canon has been invented in this review. No manuscript chapters have been rewritten during this diagnostic pass. The report records evidence, dependencies, and the minimum next actions; the next production pass should apply those actions and then run regression review before drafting beyond Chapter 20.
+
+
+## 11. Regression review — revised Chapters 11–15
+
+**Method:** Re-read the revised five-chapter batch against the current Story Book, Storytelling Bible, Dragon Biology, timeline, chapter-state records, topology/fauna registers, and the current review-book workflow (reviewer principles, evidence/severity, character/plot, worldbuilding, pacing, and chapter/batch serial audit).
+
+| Chapter | Regression result | Remaining constraint |
+|---:|---|---|
+| 11 | The slab's instability, mother's decision to stop moving it, alternate route, stream chamber, and retreat are now physically staged. | Tremor cause and route geometry remain unknown; no new recurrence rule is implied. |
+| 12 | Failed and successful insect attempts dramatize patience; the cave grazer is observed rather than converted into an unplanned kill. | The cave grazer's species and its relation to Chapter 16's herd remain unidentified. |
+| 13 | Chimney geometry, failed foothold, mother's limited access, body-supported rescue, and descent are legible. | No flight, carrying ability, or lasting injury is added. |
+| 14 | Broad-snout's bite is distinct from the Chapter 5 scrape; the recovery interval and changed behaviour are visible. | Exact healing physiology remains undescribed; do not generalise this recovery to deeper wounds. |
+| 15 | The predator's approach, mother's defensive positioning, interruption of broad-snout, retreat, and barrier work are causally clear. | Mother's lifted scale remains an active injury at chapter end; Chapters 16–20 must show its later state. |
+
+### Batch-level verdict
+
+- **Character and relationship:** The protagonist's patience and spatial observation develop through action; broad-snout's impulsiveness has a consequence; the smallest sibling's curiosity and dependence remain consistent; the mother remains protective without becoming able to enter every space or remove every risk.
+- **Causality:** No new major causal contradiction identified in the revised five chapters. The Chapter 11 tremor remains an observed event, not a defined recurring mechanism.
+- **World and biology:** Four-limbed dragon locomotion is preserved. No humanoid transformation, game mechanic, divine intervention, powered-flight milestone, or new elemental ability is introduced.
+- **Pacing and serial value:** Chapters 11–15 now offer differentiated chapter value (route change, hunting observation, rescue, injury consequence, territorial defence) rather than a repeated summary pattern. The revised batch is more fully dramatized, though it remains intentionally compact and does not use a word-count target.
+- **Evidence limits:** This is a regression review of Chapters 11–15 only. It does not replace the required full-sequence review of Chapters 1–20.
+
+**Batch disposition:** Chapters 11–15 second pass accepted provisionally. The first-twenty gate remains **NOT PASSED** because Chapters 16–20, the mother's injury recovery, atlas reconciliation, and full growth/flight model remain incomplete.
