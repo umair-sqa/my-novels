@@ -1,8 +1,8 @@
 # Continuity Ledger — Family Childhood Rebuild
 
 **Authority:** Revised Story Bible, Dragon Biology, Storytelling Bible, and on-page manuscript  
-**Current manuscript scope:** Rebuilt Chapters 1–20  
-**Status:** Chapters 11–20 developmental second pass complete; consolidated first-twenty regression review PASSED 2026-12-08 with survival-only scope restrictions
+**Current manuscript scope:** Rebuilt Chapters 1–21  
+**Status:** Chapters 11–20 developmental second pass complete; first-twenty gate PASSED 2026-12-08; Chapter 21 developmental draft accepted with no material defects
 
 ## Current canon
 
@@ -51,6 +51,14 @@ These are observed tendencies, not immutable personality labels. Future chapters
 | 18 | CR 622, about ten years | Prey becomes scarce in inner galleries; family shifts to upper routes; young contribute to a burrower hunt; mother braces the carcass with her scarred forelimb without observed limitation |
 | 19 | CR 622, about ten and a half years | Broad-snout disperses through the left-hand passage after detecting an unidentified distant dragon scent; mother permits departure; protagonist remains with mother; mother's healed pale-edged forelimb scar remains visible |
 | 20 | CR 623, about eleven years | Mother escorts protagonist to the western escarpment; protagonist leaves family range, observes but does not catch small prey, drinks from a narrow runnel, and rests beneath a temporary overhang; mother returns to dungeon; smallest sibling remains |
+
+## Chapter 21 update — CR 623, following morning
+
+- The protagonist inspects the overhang and the route between the lower stones and shelter. It offers partial wind cover but has an exposed approach and no confirmed second exit.
+- The runnel still flows during the morning and is used once. Its source, quality over time, and dry-season reliability remain unknown.
+- A small animal's scent resembles the Chapter 20 scent, but individual identity is not established. Tracks lead toward a flat slab; no animal is seen or caught.
+- No new injury, successful hunt, den, defended range, or new flight capability is established.
+- Full state: 08-CONTINUITY/CHAPTER-0021-STATE.md; review: 11-REVISION/CHAPTER-0021-REVIEW.md.
 
 ## Protagonist condition at end of Chapter 20
 
