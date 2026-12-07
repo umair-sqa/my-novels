@@ -1,6 +1,6 @@
 # Independent-Range Opening — Mini-Arc Plan
 
-**Status:** ACTIVE MINI-ARC PLAN; Chapter 21 drafted and accepted; Chapters 22–25 remain proposals  
+**Status:** ACTIVE MINI-ARC PLAN; Chapters 21–23 drafted and accepted; Chapters 24–25 remain proposals  
 **Starting authority:** End state of rebuilt Chapter 20 and INDEPENDENT-RANGE-ARC-BRIEF.md  
 **Chronology:** Begin in CR 623, first green after thaw, immediately after Chapter 20; do not import legacy CR 642 / age-30 chronology.
 
@@ -23,7 +23,9 @@ A young dragon has left the family range but has not yet earned a den or territo
 - [x] Chapter 21 drafted as The Overhang's Edge.
 - [x] Legacy Chapter 21 archived; active Chapter 21 replaced with the CR 623 survival-first continuation.
 - [x] Chapter 21 reviewed and accepted; state and timeline updated.
-- [ ] Plan and draft Chapter 22 only after rechecking Chapter 21's exit state.
+- [x] Chapter 22 drafted and accepted: the slab animal is seen but escapes; species and refuge route remain unknown.
+- [x] Chapter 23 drafted and accepted: the visible runnel is traced over a short route; source and reliability remain unknown.
+- [ ] Plan and draft Chapter 24, A Circuit of Cover, using only physically traversed routes; do not infer measured distances or claim a defended range.
 
 ## Dependency and review gates
 
@@ -40,3 +42,8 @@ A young dragon has left the family range but has not yet earned a den or territo
 The father's reproductive role, mating system, exact species taxonomy, geological tremor mechanism, internal dungeon measurements, water-source connections, numerical growth curve, adult dimensions, powered-flight age, and reproductive maturity remain open. None is required to draft this mini-arc within its current limits.
 
 | 2026-12-08 | Chapter 22 drafted and accepted. The animal is seen but escapes beneath the slab; the protagonist learns that a direct lunge and forcing the stone are unsafe. The animal and possible second refuge route remain unidentified/unconfirmed. |
+
+
+## Progress — Chapter 23 — 2026-12-08
+
+Chapter 23 follows the visible runnel from the lower shelf. The protagonist learns a short route marked by a split stone, pale slab, and low arch. Water passes beneath the arch and disappears from view. No source, destination, spring, mapped connection, dry-season reliability, or potability is established. The chapter is accepted after review. Chapter 24 remains a proposal and must begin from the actual Chapter 23 exit state.
