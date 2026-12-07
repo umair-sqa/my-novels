@@ -1,7 +1,7 @@
 # Continuity Update — Rebuilt Chapters 0002–0020
 
 **Coverage:** CR 612–623; hatching to approximately age 11  
-**Status:** Chapters 11–15 developmental second pass completed 2026-12-08; Chapters 16–20 remain pass 1; continuous review gate not passed  
+**Status:** Chapters 11–20 developmental second pass completed 2026-12-08; full-sequence regression review pending; continuous review gate not passed  
 **POV:** Close third-person, limited to the protagonist throughout
 
 ## Chapter outcomes
@@ -22,16 +22,16 @@
 | 0013 — The One Who Climbed | CR 617, about five years | Smaller sibling climbs into a chimney and becomes trapped; protagonist helps it descend |
 | 0014 — A Claw's Difference | CR 618, about six years | Broad-snout rushes a burrower and receives shallow forefoot bite; recovers over several days |
 | 0015 — The Intruder's Scent | CR 619, about seven years | Long-legged pale-maned surface predator enters outer galleries; mother drives it out and reinforces lower opening; mother receives shallow scale injury |
-| 0016 — The First Shared Hunt | CR 620, about eight years | First coordinated family hunt; protagonist helps turn a cave grazer toward mother's strike; foreleg impact but no lasting injury established |
-| 0017 — The Farthest Ridge | CR 621, about nine years | Protagonist completes short controlled glide using rising air; hard landing causes temporary hip pain only |
-| 0018 — The Season of Thin Prey | CR 622, about ten years | Prey becomes scarce in inner galleries; family shifts to outer hunting grounds; young contribute more actively |
-| 0019 — The Leaving Instinct | CR 622, about ten and a half years | Broad-snout disperses through left-hand passage after detecting another dragon's distant scent; protagonist remains with mother |
-| 0020 — Beyond the Mother's Range | CR 623, about eleven years | Mother escorts protagonist to western escarpment; protagonist leaves family territory and rests beneath temporary overhang; mother returns to dungeon |
+| 0016 — The First Shared Hunt | CR 620, about eight years | First coordinated family hunt; protagonist intercepts the grazer's route and is struck; foreleg remains weight-bearing. Mother's Chapter 15 wound is closed with a pale lifted edge; she braces carefully but shows no limp |
+| 0017 — The Farthest Ridge | CR 621, about nine years | Protagonist completes repeated short assisted glides using rising air; early hard landing causes temporary hip pain; no powered flight or calm-air takeoff is established |
+| 0018 — The Season of Thin Prey | CR 622, about ten years | Prey becomes scarce in inner galleries; family shifts toward upper routes; young contribute to a burrower hunt; mother braces carcass with scarred forelimb without observed limitation |
+| 0019 — The Leaving Instinct | CR 622, about ten and a half years | Broad-snout disperses through left-hand passage after detecting an unidentified distant dragon scent; protagonist remains with mother; mother does not pursue |
+| 0020 — Beyond the Mother's Range | CR 623, about eleven years | Mother escorts protagonist to western escarpment; protagonist observes but does not catch a small animal, drinks from a narrow runnel, and rests beneath temporary overhang; mother returns to dungeon; smallest sibling remains |
 
 ## End state at Chapter 20
 - Protagonist is an independent young dragon, not full adult.
 - She can perform a short controlled glide using rising air; powered and long-distance flight are not established.
-- The Chapter 16 foreleg impact and Chapter 17 hip impact are not established as persistent injuries; the hip pain is temporary. Mother’s Chapter 15 lifted forelimb scale has no documented recovery state by Chapter 20.
+- The Chapter 16 foreleg impact and Chapter 17 hip impact are not established as persistent injuries; the hip pain is temporary. Mother’s Chapter 15 lifted scale is closed by Chapter 16 and remains a pale-edged scar through Chapter 20; no limp or functional limitation is observed.
 - She has caught small prey and contributed to a family hunt but has not yet established independent large-prey hunting.
 - She is resting beneath a temporary overhang on the western escarpment, outside the mother's core range.
 - Mother and smaller sibling remain in the family dungeon; broad-snout sibling has dispersed.
@@ -46,8 +46,16 @@
 - **Chapter 14:** Broad-snout's Chapter 14 bite remains distinct from the Chapter 5 scrape. The bite closes over several days; weight-bearing returns gradually. The sibling changes its approach to the same narrow shelf.
 - **Chapter 15:** The mother receives a lifted scale on one forelimb. The wound is still tender at the end of the chapter; no healing rate, final scar, or functional impairment is yet established. Chapters 16–20 must carry the state forward before it can be closed.
 
+## Second-pass scene-state updates — Chapters 16–20
+
+- **Chapter 16:** The protagonist's flank interception redirects the cave grazer toward the mother's strike. The grazer knocks her sideways; she remains able to stand. Her foreleg is sore but not recorded as a persistent injury. The mother's Chapter 15 wound is now closed, leaving a pale lifted scale; she places it carefully when bracing but shows no limp or functional loss.
+- **Chapter 17:** The first fall is uncontrolled and ends on the lower shelf; later crossings are short glides made only when rising air fills both membranes. Repeated attempts cause fatigue and forefoot soreness; the hip pain eases and is not persistent at Chapter 20. No powered flight, hovering, long-distance flight, or reliable calm-air takeoff is established.
+- **Chapter 18:** A burrower hunt yields one meal. Broad-snout is struck at the shoulder but no lasting injury is established. The mother's scarred forelimb is used to steady the carcass without observed limitation. The family shifts toward upper routes rather than abandoning the old chambers.
+- **Chapter 19:** The distant dragon scent remains unidentified; its age, sex, identity, motive, and return are unknown. The mother permits broad-snout to leave and does not pursue.
+- **Chapter 20:** The protagonist does not catch the small animal. The runnel is observed and used once; permanence and water quality remain unknown. The overhang is a temporary rest site, not a den. Mother and smallest sibling remain in the family dungeon.
+
 ## Review warnings
-- The mother's Chapter 15 shallow lifted scale must be tracked through Chapters 16–20; no healing/scar state is currently on-page.
+- The mother's Chapter 15 shallow lifted scale is now tracked: closed by Chapter 16, pale-edged scar visible through Chapter 20, no observed functional limitation.
 - Broad-snout's Chapter 5 nose/forefoot scrape and Chapter 14 forefoot bite are separate injuries; Chapter 7 refers back to the earlier scrape.
 - Do not treat the protagonist's age-eleven dispersal as full physical or reproductive adulthood.
 - Do not reuse the old orphaned-hatchling, dead-parent scale, age-three surface exit, wolf-pack, horned-grazer injury, or Basalt Den sequence.
@@ -56,4 +64,4 @@
 
 ## Review gate — 2026-12-08
 
-Continuous review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. **Gate NOT PASSED.** Chapters 11–20 require a developmental second pass; growth/flight, local geography/ecology, and independent-range handoff must be validated before Chapter 21.
+Continuous review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. **Gate NOT PASSED.** Chapters 11–20 have received a developmental second pass. Full-sequence regression, final atlas reconciliation, and an operational growth/flight handoff remain required before Chapter 21.
