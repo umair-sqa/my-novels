@@ -1,46 +1,60 @@
 # Full Novel Outline — The Last Winter of Wyrm
 
-This is a provisional macro-outline and must be rebuilt around the revised multi-millennial life history. The former 58-chapter outline is **SUPERSEDED** as a chapter-by-chapter plan. Its useful locations, creatures, conflicts, and civilizational concepts may be selectively reused after continuity review. Do not preserve old chapter events merely because they already exist.
+This is a provisional macro-outline. The first twenty chapters have been rebuilt as the protagonist's family-childhood and dispersal saga. Later saga architecture remains provisional and must be developed around the multi-millennial life history. Do not add filler merely to reach a target count.
 
-## Opening saga — The Warmth Beneath the Mountain
-**Approximate span:** hatching to age 10–12  
-**Primary dramatic question:** What does a young dragon learn from belonging to a family before she must become a creature capable of surviving alone?
+## Part I — The Warmth Beneath the Mountain
+**Span:** Hatching to approximately age 11  
+**Setting:** The family territory inside the Cinderfall Wild Dungeon  
+**Dramatic movement:** From complete dependence, through family bonds and practical learning, to independent departure.
 
-The opening begins in an occupied family dungeon. The mother is alive and present; the protagonist has siblings. The dungeon is a real habitat with a thermal nesting chamber, water, prey-bearing passages, resting chambers, hunting grounds, and dangerous outer routes. The family has routines and a territorial life before the protagonist can understand any of it.
+The family consists of the protagonist, her mother, and two siblings. The father’s reproductive role and presence remain open; the opening does not assume he is dead or absent. The mother actively protects, feeds, teaches, and gradually grants the young greater access to the dungeon. The family home is a natural ecosystem, not a constructed human dungeon.
 
-The early chapters should establish:
-- Hatching and first sensory recognition of the mother, siblings, nest, and thermal environment.
-- Differences between siblings through appetite, movement, play, boldness, caution, and learning.
-- Maternal protection and care shown through physical behaviour, scent, sound, posture, feeding, and controlled access to danger.
-- The mother as a character with her own hunting, resting, territorial, and reproductive needs.
-- Safe and unsafe regions of the dungeon, with the young gradually gaining access to more distant passages.
-- Play and exploration that develop coordination, social recognition, hunting skills, and risk assessment.
-- Small ecological problems that affect the family: prey fluctuations, intruding scavengers, water or heat changes, and territorial pressure.
-- A meaningful external threat that tests the mother's protection without reducing the entire childhood to repeated attacks.
-- Sibling bonds and tensions that evolve as the young become larger and more capable.
-- The protagonist's particular strengths, limitations, preferences, fears, and early moral instincts.
-- Gradual preparation for separation, with the mother teaching through demonstration and carefully chosen opportunities.
+| Ch. | Title | Age / time | Narrative function |
+|---:|---|---|---|
+| 1 | Under the Broken Shell | Hatching, CR 612 | The protagonist hatches in the occupied nest; the mother and siblings are present; an unfamiliar movement beyond the chamber hints that the dungeon is not wholly safe |
+| 2 | The Other Heartbeats | Days 1–3 | The hatchling learns the distinct rhythms and scents of her two siblings and the mother; the clutch becomes a recognisable group |
+| 3 | Warmth Is Shared | Days 4–7 | Competition for the warmest nest space reveals sibling temperaments and the mother's quiet management of the nest |
+| 4 | The First Meal | About two weeks | The young feed together for the first time; the mother sets limits and demonstrates that food and safe access are controlled |
+| 5 | When the Mother Leaves | About two months | The mother hunts; the young test the limits of the nest and discover that her absence changes their safety |
+| 6 | The Pool Beneath the Nest | About three months | The mother introduces the lower thermal pool; the protagonist catches her first small prey |
+| 7 | Teeth at the Threshold | About five months | A long-bodied cave intruder tests the nesting territory; the mother drives it off and the young learn to read her defensive posture |
+| 8 | The Warning Call | About eight months | A geological tremor forces the family to use a safe chamber; the protagonist learns and responds to the mother's evacuation call |
+| 9 | Beyond the Warm Ring | About one year | The protagonist explores a nearby gallery with the mother's measured permission and finds a small independent feeding pocket |
+| 10 | The Changing Water | About two years | A falling pool exposes the family to resource change; the mother alters the nest and shifts the water flow |
+| 11 | The Narrowing Passage | About three years | A route becomes blocked; the mother leads the young through an alternate gallery, expanding their known map |
+| 12 | The Lessons of the Hunt | About four years | The mother demonstrates patience, concealment, and reading prey movement; the young observe rather than simply receive food |
+| 13 | The One Who Climbed | About five years | The smallest sibling climbs into a chimney and becomes trapped; the protagonist helps it descend, revealing a growing bond and practical initiative |
+| 14 | A Claw's Difference | About six years | The broad-snout sibling is bitten after rushing a burrower; the protagonist learns restraint by watching the consequences |
+| 15 | The Intruder's Scent | About seven years | A surface-ranging predator enters the outer galleries; the mother defends the boundary and the young help secure the damaged approach |
+| 16 | The First Shared Hunt | About eight years | The young contribute to a coordinated hunt; the protagonist's positioning helps turn prey toward the mother's strike |
+| 17 | The Farthest Ridge | About nine years | The protagonist reaches a wind chimney and learns a short, controlled glide; the outside world becomes a physical possibility |
+| 18 | The Season of Thin Prey | About ten years | A poor prey season pushes the family into outer hunting grounds; the young must travel farther and contribute more |
+| 19 | The Leaving Instinct | About ten and a half years | The broad-snout sibling disperses first; the protagonist experiences the pull between the familiar nest and an independent range |
+| 20 | Beyond the Mother's Range | About eleven years | The mother accompanies the protagonist to the outer escarpment; she leaves the family territory and begins independent life |
 
-The mother must not function as an exposition machine. The protagonist should learn by watching, attempting, failing, sensing consequences, and repeating behaviours. Avoid human-style family dialogue or sentimental narration. Emotional attachment should be clear through repeated sensory recognition, proximity, protective responses, reunion behaviour, and distress at absence.
+### Childhood arc rules
+- The mother is a living, active character with her own hunting, rest, territorial, and protective needs.
+- The siblings are distinct individuals. The broad-snout is physically bold and forceful; the smaller, narrow-headed sibling is curious and agile. Their traits can develop rather than remain fixed labels.
+- Family affection is expressed through recognition, scent, touch, shared warmth, feeding, play, protection, and changed behaviour.
+- Danger is real but not constant. Ordinary routines, play, exploration, learning, frustration, and quiet attachment are essential parts of the childhood.
+- The mother does not abruptly reject the protagonist. Separation is driven by growth, food demand, territorial pressure, and readiness. She prepares and escorts the young dragon but does not accompany her into the new range.
+- Leaving at age eleven is territorial independence, not full physical or reproductive adulthood.
+- The father remains an open question until the species' mating system is deliberately designed.
 
-The father's status and role remain open until reproductive ecology is resolved. Do not write him as dead or absent by default.
+## Part II — The First Range
+**Span:** Post-dispersal juvenile years  
+The protagonist explores beyond the familiar dungeon, learns surface weather and open-sky movement, makes costly hunting mistakes, encounters unfamiliar species and competing predators, and gradually establishes a small independent range. The former ravine, crosswind, herd grazer, forest competitor, and Basalt Den material may be selectively reused, but all ages and injuries must be recalculated.
 
-The protagonist leaves at approximately age 10–12 when she can survive independently and needs a territory of her own. The departure should be emotionally consequential without being a simple rejection. Her mother may help prepare her, and future returns or reunions remain possible. She is still a young, developing dragon after leaving.
-
-## Second saga — The First Range
-**Approximate span:** post-dispersal juvenile years  
-The protagonist explores beyond the familiar dungeon, learns surface weather and open-sky movement, makes costly hunting mistakes, encounters unfamiliar species and competing predators, and gradually establishes a small independent range. Earlier material involving the ravine, crosswinds, herd grazers, forest competitors, and the Basalt Den may be adapted, but all ages and injuries must be recalculated.
-
-## Third saga — A Territory of Her Own
-**Approximate span:** developing adulthood  
+## Part III — A Territory of Her Own
+**Span:** Developing adulthood  
 The protagonist learns the costs of defending a territory, encounters other dragons or apex organisms, develops a den and sensory hoard, and becomes known to nearby humanoid communities. Her relationship with the family territory may persist through visits, rivalry, resource disputes, or changing alliances.
 
-## Fourth saga — The Long Keeping
-**Approximate span:** mature life across generations  
+## Part IV — The Long Keeping
+**Span:** Mature life across generations  
 The protagonist's territory, relationships, reputation, and methods change as surrounding societies develop. She may become increasingly ruthless and feared. Her moral evolution must be gradual and demonstrated through choices, not announced by narration. She may eventually mate and raise offspring; motherhood should echo and contrast with her own upbringing without making her a copy of her mother.
 
 ## Later sagas — The Ancient World
-**Approximate span:** centuries to millennia  
+**Span:** Centuries to millennia  
 The protagonist outlives political orders, ecological regimes, rivals, allies, offspring, and descendants. Her memory, accumulated habits, hoard, and territory become records of change. The story should explore the cost of longevity without treating age as automatic wisdom or power.
 
 ## Final saga — The Last Winter
@@ -52,5 +66,4 @@ The ending remains OPEN. The former death around age 180 in CR 792 and the forme
 - Use time skips only when the skipped interval has meaningful biological, ecological, relational, or civilizational consequences.
 - Keep the protagonist's close third-person viewpoint non-human and sensory.
 - Give mother, siblings, later offspring, rivals, and supporting characters independent lives and motives.
-- Do not force tragedy into the childhood saga simply to create urgency. Ordinary routines, play, learning, affection, frustration, danger, and discovery are valid sources of narrative movement.
 - Reconcile every new outline with the Story Bible, Dragon Biology, chronology, and continuity ledger before drafting.
