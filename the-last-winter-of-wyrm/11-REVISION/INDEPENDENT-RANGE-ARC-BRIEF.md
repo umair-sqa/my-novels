@@ -13,8 +13,8 @@ She has:
 - experience catching small crustaceans and insects;
 - contributed to one family hunt by positioning a cave grazer, but no solo large-prey kill;
 - repeated short assisted glides using rising air, but no demonstrated sustained powered flight;
-- observed a small animal below, not completed a hunt;
-- found a narrow water runnel and a temporary overhang.
+- observed a small animal below, but did not catch it;
+- drank once from a narrow water runnel of unknown reliability and water quality;\n- found a temporary overhang that has not been tested through rain, high wind, or predator approach.
 
 She does **not** yet have:
 - a permanent den;
@@ -56,3 +56,12 @@ She does **not** yet have:
 ## Required planning gate
 
 Before drafting the next chapter, complete the remaining Chapters 16–20 second pass, track the mother's Chapter 15 injury through Chapter 20, reconcile local topology and observed-fauna registers with the atlas, and settle a safe growth/flight model for the next intended capability. If the model remains open, keep scenes within manuscript-anchored limits above.
+
+
+## Revised starting-state constraints — after Chapter 20 second pass
+
+The small animal in Chapter 20 retreats beneath a slab before the protagonist can judge its route. It is not a confirmed catch or a known prey species. The runnel is used once; persistence through a dry interval and water quality are unknown. The overhang has only been inspected for immediate shelter and is not yet proven against weather, falling stone, or larger predators.
+
+The mother’s Chapter 15 injury is no longer an unresolved open wound at departure: by Chapter 16 the surface is closed, leaving a pale-edged lifted scale. Chapters 17–20 show no observed limp or functional limitation. This does not establish perfect regeneration or a universal healing rate.
+
+The protagonist's Chapter 17 hip pain has resolved by Chapter 20. Her Chapter 16 foreleg impact did not become a lasting injury. No additional injury is established by the revised Chapters 16–20.
