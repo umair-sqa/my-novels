@@ -21,6 +21,5 @@
 - [Continuity](08-CONTINUITY/)
 - [Research](09-RESEARCH/)
 - [Archive](10-ARCHIVE/)
-- [Revision](11-REVISION/)
 
-Only author-approved details become canon. Omit the Revision link until a novel needs an active rebuild track.
+Follow the project's canon-status labels. Proposals and working notes do not become canon unless the author approves them. Add a link to `11-REVISION/` only when an active rebuild or revision track exists.
