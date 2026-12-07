@@ -37,6 +37,7 @@ The premise, lead, world identity, and cost-bearing shadow mechanic remain. The 
 - [Fresh Chapter 1 draft](chapters/rebuild/chapter_01_v1.md)
 - [Chapter 1 structural review](reviews/rebuild/chapter_01_v1_review.md)
 - [Chapter 1 independent validation report](reviews/rebuild/chapter_01_v1_validation.md)
+- [Web Novel review, Chapters 1–45](14-WEB-NOVEL-REVIEW-CH01-45.md)
 - [Character engines](07-CHARACTER-ENGINES.md)
 - [Mystery and reveal ledger](08-MYSTERY-AND-REVEAL-LEDGER.md)
 - [Continuity and canon decisions](09-CANON-AND-CONTINUITY.md)
@@ -50,6 +51,7 @@ The premise, lead, world identity, and cost-bearing shadow mechanic remain. The 
 - [x] Fresh Chapter 1 draft (3,615 words by whitespace count; awaiting revisions)
 - [x] Initial structural and continuity review of the new Chapter 1
 - [x] Initial cold-reader, continuity and config-based style validation ([report](reviews/rebuild/chapter_01_v1_validation.md); revisions required)
+- [x] Web Novel serial-readiness review of Chapters 1–45
 - [ ] Resolve timeline and Chapter 2 handoff findings
 - [ ] Fix mechanical style findings and rerun the complete style checker
 - [ ] Author approval before replacing the promoted Chapter 1
