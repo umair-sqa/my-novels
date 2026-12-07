@@ -1,0 +1,58 @@
+# Independent-Range Arc — Chapter 20 Handoff
+
+**Status:** Planning brief; no future events are canon
+**Starting point:** Exact end state of rebuilt Chapter 20
+**Gate:** This brief does not authorise Chapter 21. Chapters 1–20 remain under developmental revision.
+
+## Confirmed Chapter 20 exit state
+
+The protagonist is approximately eleven years old and has left the mother's family range. She is an independent young dragon, not a fully mature adult.
+
+She has:
+- sensory knowledge of the family dungeon and route to the western escarpment;
+- experience catching small crustaceans and insects;
+- contributed to one family hunt by positioning a cave grazer, but no solo large-prey kill;
+- repeated short assisted glides using rising air, but no demonstrated sustained powered flight;
+- observed a small animal below, not completed a hunt;
+- found a narrow water runnel and a temporary overhang.
+
+She does **not** yet have:
+- a permanent den;
+- a proven reliable water source;
+- a defended home range;
+- an established prey circuit;
+- demonstrated independent large-prey hunting;
+- demonstrated powered or long-distance flight;
+- knowledge of the wider basin beyond what her senses have supplied.
+
+## Immediate survival questions
+
+1. Does the runnel continue through a dry interval, and is its water safe to drink?
+2. Does the overhang protect against rain, wind, falling stone, and larger predators?
+3. Can the observed small animal be caught with her current speed, reach, and strength?
+4. How much food does she need at current size, and how long can she safely go between successful meals?
+5. Which nearby routes can be travelled on foot, and which require a glide she cannot yet reliably initiate?
+6. Does the family range's edge overlap another predator's route?
+
+## Proposed arc structure (not canon)
+
+- **Test the shelter:** inspect roof, floor, drainage, scent, and escape routes. A shelter is not a den until repeated use proves it safe.
+- **Test the water:** revisit the runnel across changing conditions; do not treat one sighting as a permanent spring.
+- **Attempt small prey:** use learned patience and terrain. A failed attempt should reveal a real limitation, not arbitrary incompetence.
+- **Establish a local circuit:** connect water, resting cover, small-prey patches, and escape routes only after physical exploration.
+- **Encounter ecological pressure:** use an existing predator or resource competitor only when its range and motive are supported by local ecology.
+- **Earn a durable range:** require repeated resource access, shelter safety, and the ability to retreat from threats before describing the territory as established.
+
+## Safeguards
+
+- Do not grant a stable den or reliable water immediately.
+- Do not jump to independent elk/deer hunting or adult dragon strength.
+- Do not convert age-eleven dispersal into full adulthood.
+- Do not introduce game systems, levels, arbitrary power-ups, divine intervention, reincarnation, or humanoid transformation.
+- Do not resolve the father's reproductive role by implication.
+- Do not force a reunion or identify the distant dragon scent from Chapter 19 without evidence.
+- Do not reuse the discarded orphaned-hatchling opening or old 180-year chronology.
+
+## Required planning gate
+
+Before drafting the next chapter, complete the remaining Chapters 16–20 second pass, track the mother's Chapter 15 injury through Chapter 20, reconcile local topology and observed-fauna registers with the atlas, and settle a safe growth/flight model for the next intended capability. If the model remains open, keep scenes within manuscript-anchored limits above.
