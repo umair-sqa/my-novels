@@ -7,12 +7,12 @@
 | Date / relative time | Dragon age | Event | Chapter |
 |---|---:|---|---:|
 | CR 612, late thaw | 0 | Protagonist hatches in an occupied family nest; mother is present; two siblings are part of the clutch | 1 |
-| CR 612, days 1–3 | Days | Begins recognising mother's and siblings' scents, rhythms, and movements | 2 |
+| CR 612, days 1–3 | Days | Third hatchling has emerged by this interval (exact emergence moment not shown); protagonist begins recognising mother's and siblings' scents, rhythms, and movements | 2 |
 | CR 612, days 4–7 | Days | Learns to share nest warmth amid sibling competition | 3 |
 | CR 612, about two weeks | Weeks | First soft-prey meal; mother regulates access and keeps young from outer chamber | 4 |
-| CR 612, about two months | Months | Mother leaves to hunt; young test the limits of the nest; broad-snout returns with a shallow nose scratch | 5 |
+| CR 612, about two months | Months | Mother leaves to hunt; young test the limits of the nest; broad-snout returns with a shallow nose scratch and raised/scraped forefoot | 5 |
 | CR 612, about three months | Months | Mother introduces lower thermal pool; protagonist catches a small crustacean | 6 |
-| CR 612, about five months | Months | Long-bodied plated cave intruder tests the pool chamber; mother drives it away | 7 |
+| CR 612, about five months | Months | Long-bodied plated cave intruder tests the pool chamber; mother drives it away; broad-snout's forefoot remains tucked close, consistent with Chapter 5 scrape | 7 |
 | CR 612, about eight months | Months | Geological tremor; mother uses evacuation call; family reaches side chamber | 8 |
 | CR 613 | ~1 | Protagonist explores nearby gallery and finds a small insect feeding pocket | 9 |
 | CR 614 | ~2 | Pool level falls; mother shifts nest and restores water flow by moving a slab | 10 |
@@ -37,6 +37,10 @@ At the end of Chapter 20:
 - Her mother and smaller sibling remain in the family dungeon.
 - Her broad-snout sibling has dispersed through another route.
 - The next arc must establish independent hunting, safe shelter, flight development, and the first durable territory.
+
+## Review gate — 2026-12-08
+
+The continuous Chapters 1–20 review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. The gate is **NOT PASSED**. Do not extend the chronology beyond CR 623 until the Chapters 11–20 second pass, growth/flight model, local geography/ecology handoff, and independent-range plan are complete and reviewed.
 
 ## Future chronology
 
