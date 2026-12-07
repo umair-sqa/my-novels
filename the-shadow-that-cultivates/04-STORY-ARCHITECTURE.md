@@ -2,80 +2,68 @@
 
 ## Structural model
 
-Use a **serial progression-mystery structure**: each major arc resolves a concrete survival or status problem while revealing one layer of the shadow's origin and the sect's institutional history.
+The existing saga plan defines three stages through Chapter 100. The rebuild preserves this architecture and improves how each chapter delivers its promise.
 
-The plot is not “Shen Li investigates the shadow.” It is “Shen Li needs something, tries to earn or take it, discovers the shadow changes the available choices, and must pay for the result.”
+| Stage | Name | Chapters | Core question |
+|---|---|---:|---|
+| 1 | The Ashen Gate Saga | 1–29 | Can Shen Li survive the investigation and learn what the shadow is? |
+| 2 | The Foundation Saga | 30–62 | Can he understand the Shade Path and build ground the sect cannot take away? |
+| 3 | The Sect Ascendancy Saga | 63–100 | Can he challenge and replace the old order without becoming its next owner? |
+| 4–9 | Regional expansion through sovereignty | 101+ | Long-range direction only; not yet a detailed chapter plan |
 
-## Five engines
+## Five narrative engines
 
-1. **Survival/status engine:** food, housing, rank, work assignments, punishments, access, and the risk of expulsion.
-2. **Progression engine:** controlled experimentation, training, failed attempts, thresholds, and costs.
-3. **Relationship engine:** Mei's agency, Zhao's shifting incentives, Yun He's conflicting duties, and the shadow's evolving behaviour.
-4. **Mystery engine:** why the shadow cultivates, why the sect records certain anomalies, what happened at the Boundary, and what the lantern systems actually detect.
-5. **Moral engine:** what Shen Li will trade for power, and whether refusing to trade another person's life is sustainable.
+1. **Survival and status:** food, housing, rank, work, punishment, access, confinement and expulsion.
+2. **Progression:** experiments, training, limits, thresholds, costs and tactical application.
+3. **Relationships:** Mei's agency, Fen's trust, Zhao's rivalry, Yun He's divided duty, the junior's record and the shadow's uncertain intent.
+4. **Mystery:** the Boundary, purge records, the village, the prior host, the guardian's house and the Shade Path.
+5. **Moral choice:** what Shen Li will trade for strength, and whether he can refuse to spend another person's life.
 
-Each chapter should advance at least two engines. Arc climaxes should force at least three to collide.
+Each chapter advances at least two engines. Major climaxes force three or more to collide.
 
-## Volume One — The Boy the Shadow Chose
+## Stage 1 — The Ashen Gate Saga (Ch1–29)
 
-**Dramatic question:** Can Shen Li survive discovery long enough to learn what his shadow is doing?
+**Movement:** anomaly → testing → institutional investigation → death-night crisis → seal branding → escape.
 
-**Shape:** A contained sect survival story that becomes a deliberate progression story.
+- Ch1–8 establish the shadow, early costs, Mei's bargain, the Quiet Lamp and the inner outline.
+- Ch9–16 turn observation into deliberate testing, define early limits, and close the orthodox cultivation path permanently.
+- Ch17–23 connect the shadow to purge records, the cousin's pressure and the drum-night death.
+- Ch24–29 turn suspicion into confinement, reveal a partial origin, force Mei's public choice, demonstrate the Cut and suspend the brand in exchange for the border-sites errand.
 
-- Opening: a public anomaly exposes Shen Li to danger.
-- Early movement: he is blamed, watched, and forced into increasingly difficult tests.
-- First turn: the shadow performs a controlled action that cannot be dismissed as coincidence.
-- Middle: Shen Li and Mei develop a practical alliance; evidence shows the sect has procedures for anomalies like his.
-- Crisis: the shadow offers a solution that would harm or endanger someone else.
-- Climax: Shen Li uses a limited, costly capability in public to prevent a deliberate injustice or immediate disaster.
-- Resolution: he gains a narrow form of leverage, not acceptance; a record or witness confirms the sect has seen this phenomenon before.
+**Stage exit:** Shen Li has chosen the anomalous path and leaves under conditional freedom. He is not free of the sect's power.
 
-**Volume end-state:** Shen Li is no longer merely hiding. He has chosen to learn the shadow's rules, and the institution has begun to choose how to use or remove him.
+## Stage 2 — The Foundation Saga (Ch30–62)
 
-## Volume Two — The Records Beneath the Sect
+**Movement:** aftermath → departure → second sites → guardian's house → price of advancement → foundation beyond the sect.
 
-**Dramatic question:** Is the Ashen Gate Sect containing the shadow, studying it, or feeding it?
+- Ch30–35 resolve the aftermath, the Cut's cost, the cousin's debt, Fen's name and departure.
+- Ch36–42 take Shen Li along the old purge road, introduce the second site and village/guardian-house evidence, and bring survivors and lantern men into the conflict.
+- Ch43–49 develop the shadow road, noon-cast and the personal price of advancement. If Chapter 45's proposed loss of Mei's voice is promoted, Chapter 46 must make it consequential.
+- Ch50–56 and Ch57–62 follow the existing source bundles; do not invent replacement beats before reviewing them.
 
-- Expand from courtyard politics to internal sect factions and old records.
-- Give Shen Li a legitimate reason to enter spaces he could not previously access.
-- Make each discovery change his strategy, not just add lore.
-- Zhao's rivalry becomes a question of inherited duty and self-preservation.
-- Mei's record-keeping becomes a form of power with risks and choices of its own.
-- Reveal an earlier case that resembles Shen Li's but differs in a crucial way.
-- Climax: a controlled experiment exposes a false official history and costs Shen Li a memory he wanted to keep.
+**Stage exit:** Shen Li should have a foundation of capability, knowledge, allies and territory that is not simply borrowed from Ashen Gate.
 
-**Volume end-state:** the sect is not the origin of the phenomenon, but it has knowingly shaped the conditions around it.
+## Stage 3 — The Sect Ascendancy Saga (Ch63–100)
 
-## Volume Three — Beyond the Boundary
+The master plan divides this stage into six bundles: Ch63–68, 69–75, 76–82, 83–89, 90–96 and 97–100. Preserve those bundle boundaries unless a later full-saga audit demonstrates a structural problem.
 
-**Dramatic question:** What does the shadow connect to, and what has crossed before?
+Shen Li's motive evolves from preventing another person from being cut first toward the dangerous belief that only he can be trusted with the lists. The narrative must challenge that belief, not reward it uncritically.
 
-- Shen Li leaves the protected geography of the sect under pressure or by necessity.
-- Field survival demands physical competence, allies, and limited shadow use.
-- New environments alter light, terrain, and shadow behaviour.
-- A second anomalous case challenges the assumption that Shen Li is unique.
-- The story expands its social and ecological scale without abandoning the cost system.
-- Climax: Shen Li discovers that the Boundary is a structure with a history and an active purpose.
+## Long-range direction (Ch101+)
 
-**Volume end-state:** the problem is larger than the sect, but Shen Li's choices—not a prophecy—have brought him into it.
+Regional expansion, coalitions, conflict among major powers, continental war, unification and sovereignty are broad direction only. Do not make detailed promises beyond the approved master plan.
 
-## Volume Four — The Price of a Name
+## Serial chapter engine
 
-**Dramatic question:** What remains of a person when memory, power, and identity can be separated?
+Every chapter needs a concrete objective, an obstacle, a choice, a result or meaningful failure, a progression/relationship/mystery consequence, and an ending that changes reader expectation.
 
-- The cost of advancement becomes relational and identity-threatening.
-- Earlier allies disagree about whether Shen Li remains himself.
-- The shadow's own pattern becomes more coherent and less predictable.
-- Shen Li learns the limits of the sect's historical knowledge.
-- Climax: he must choose between restoring something lost and preventing a wider catastrophe.
+Every 2–3 chapters should deliver an action set piece, visible advance or consequential tactical reversal. Every 3–4 chapters should include a trust or relationship beat. Resolve local questions even while central mysteries remain open.
 
-## Long-range endgame direction
+## Rebuild changes
 
-The ultimate resolution should answer:
-- whether the shadow is a cultivator, a remnant, a parasite, a parallel life, or something stranger;
-- why it can develop when Shen Li cannot;
-- why memory is the price;
-- what the Boundary protects or contains;
-- whether the shadow and Shen Li can coexist without ownership.
-
-Do not decide the final metaphysical answer prematurely. Decide the evidence chain and emotional consequence first.
+- Preserve premise and plot spine.
+- Redesign the opening to foreground progression.
+- Compress repeated investigation beats or give them new consequences.
+- Track progression through capabilities and costs, not generic ranks.
+- Give supporting characters independent choices.
+- Keep draft-stage revelations proposed until promotion.
