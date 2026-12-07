@@ -48,13 +48,13 @@ The flow continued. It did not grow stronger while she watched, and it did not s
 
 A scent crossed the shelf.
 
-The small animal from the previous evening had passed near the lower stones. Its trail touched the runnel, circled a patch of loose grit, and ended beneath a flat slab. She lowered her head and followed the marks. The animal had left no clear trail beyond the slab. The gap beneath it was too low for her muzzle.
+A small animal had passed near the lower stones. Its scent was like the one she had noticed the previous evening, though she could not know whether it was the same body. Its trail touched the runnel, circled a patch of loose grit, and ended beneath a flat slab. She lowered her head and followed the marks. The animal had left no clear trail beyond the slab. The gap beneath it was too low for her muzzle.
 
 She pushed at the edge with one claw.
 
 The slab did not move. Grit shifted beneath it, and a faint scraping sound came from the dark space. She froze.
 
-A small breath of air touched her nostrils from under the stone. The animal might still be there. She lowered her head and waited, keeping her body outside the narrow opening.
+A small breath of air touched her nostrils from under the stone. Something might still be beneath the slab. She lowered her head and waited, keeping her body outside the narrow opening.
 
 Nothing emerged.
 
