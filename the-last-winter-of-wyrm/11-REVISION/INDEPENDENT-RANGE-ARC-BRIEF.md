@@ -2,7 +2,7 @@
 
 **Status:** Planning brief; no future events are canon
 **Starting point:** Exact end state of rebuilt Chapter 20
-**Gate:** This brief does not authorise Chapter 21. Chapters 1–20 remain under developmental revision.
+**Gate:** First-twenty gate passed 2026-12-08 with survival-only restrictions. Chapter 21 has been drafted and accepted; this brief governs subsequent survival-first planning.
 
 ## Confirmed Chapter 20 exit state
 
@@ -53,9 +53,9 @@ She does **not** yet have:
 - Do not force a reunion or identify the distant dragon scent from Chapter 19 without evidence.
 - Do not reuse the discarded orphaned-hatchling opening or old 180-year chronology.
 
-## Required planning gate
+## Continuation gate and restrictions
 
-Before drafting the next chapter, complete the remaining Chapters 16–20 second pass, track the mother's Chapter 15 injury through Chapter 20, reconcile local topology and observed-fauna registers with the atlas, and settle a safe growth/flight model for the next intended capability. If the model remains open, keep scenes within manuscript-anchored limits above.
+The first-twenty gate passed on 2026-12-08 after the Chapters 16–20 second pass, injury-state reconciliation, broad-scale atlas cross-check, operational growth/flight envelope, and consolidated regression review. Chapter 21 has since been drafted and accepted. Continue in small batches from its exit state. If the numerical model remains open, keep scenes within manuscript-anchored limits above.
 
 
 ## Revised starting-state constraints — after Chapter 20 second pass
