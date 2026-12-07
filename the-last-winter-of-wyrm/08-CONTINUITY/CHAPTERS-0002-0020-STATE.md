@@ -8,7 +8,7 @@
 
 | Chapter | Timeline | Established events and state changes |
 |---|---|---|
-| 0002 — The Other Heartbeats | CR 612, days 1–3 | Third hatchling has emerged by this interval (exact emergence moment not shown); protagonist begins distinguishing the mother's and two siblings' scents, rhythms, and behaviours |
+| 0002 — The Other Heartbeats | CR 612, days 1–3 | Chapter 2 explicitly anchors that the third egg has opened since the first hatchling arrived; exact emergence moment remains unknown. Protagonist begins distinguishing the mother's and two siblings' scents, rhythms, and behaviours |
 | 0003 — Warmth Is Shared | CR 612, days 4–7 | Sibling competition for warm nest space; mother manages the hollow without harming the young |
 | 0004 — The First Meal | CR 612, about two weeks | First soft-prey meal; mother regulates access to food and blocks the outer chamber |
 | 0005 — When the Mother Leaves | CR 612, about two months | Mother hunts; broad-snout approaches a passage and returns with a shallow nose scratch and a raised/scraped forefoot; mother returns with prey and guards the entrance |
