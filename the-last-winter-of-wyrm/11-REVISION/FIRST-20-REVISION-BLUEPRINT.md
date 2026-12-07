@@ -1,67 +1,67 @@
-# First Twenty Chapters — Revision Blueprint
+# First Twenty Chapters — Active Revision Blueprint
 
-**Branch:** `draft/the-last-winter-of-wyrm`  
-**Status:** Storytelling revision pass 1 complete; developmental continuity review pending  
-**Scope:** Chapters 1–20; opening survival-and-growth arc.
+**Status:** Reconciled to current family-childhood manuscript; second-pass revision required  
+**Scope:** Chapters 1–20  
+**Governing canon:** `02-STORY-BOOK.md`, `04-DRAGON-BIOLOGY.md`, `11-REVISION/STORYTELLING-BIBLE.md`, and current manuscript  
+**Review:** `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`  
+**Gate:** Chapters 21–40 remain blocked until required work is complete and the continuous review passes.
 
-## Revision objective
+## Active story direction
 
-The first twenty chapters should read as one connected coming-of-age survival arc rather than twenty isolated demonstrations of animal behaviour. The reader should become attached to the hatchling through vulnerability, repeated sensory anchors, learned habits, setbacks, curiosity, and visible changes in how she responds to danger.
+The opening follows a female thermal/lithic true dragon from hatching in an occupied family nest through childhood, learning, sibling relationships, early hunting, a short assisted glide, and territorial dispersal at approximately eleven. Her mother is alive and actively raises her and two siblings. The family home is a naturally formed wild dungeon in Cinderfall.
 
-The dragon remains non-human. Emotional meaning is conveyed through behaviour, memory, attention, and repeated choices—not human-style internal monologues.
+The protagonist remains a four-limbed, winged, non-humanoid dragon. Cognition and emotion are shown through sensation, memory, learned routes, appetite, attachment, prediction, and behaviour. No game systems, levels, cheat skills, gods, divine intervention, reincarnation, arbitrary power-ups, or humanoid transformations.
 
-## Central dramatic question
+## Current chapter map
 
-Can a hatchling born into a collapsing nursery survive long enough to leave the dungeon and establish a territory of her own?
-
-The answer emerges through escalating, causally connected challenges. The opening also establishes the natural elemental instability of Cinderfall; no prophecy or conscious supernatural force is involved.
-
-## Chapter map and revision intent
-
-| Chapter | Title | Narrative function |
+| Chapter | Title | Established narrative function |
 |---:|---|---|
-| 1 | Under the Broken Shell | Hatching, trapped adult scent, first wound, escape from the failing nursery, and a predator following her trail. |
-| 2 | The First Heat | First close predator contest; she survives by using depth and concealment, while early throat warmth remains an unreliable reflex. |
-| 3 | A Mouthful of Stone | Learns the pool's food patterns and that larger prey can injure her; waiting becomes more effective than rushing. |
-| 4 | The Blind Passage | Explores a dangerous tunnel, is trapped by a collapse, and learns to read water, air, and vibration before committing. |
-| 5 | The Scavenger's Turn | Loses access to a familiar feeding place when a larger scavenger takes it; she escapes rather than winning by force. |
-| 6 | The Warm Pool | Finds a new basin with food, water, thermal shelter, and a new aerial threat. |
-| 7 | A Shadow Above Water | Survives an ambush by using the pool's depth and the predator's limited ability to follow. |
-| 8 | The Empty Nest | Returns to the nursery and retrieves a scale from the dead adult; sensory attachment becomes a recurring emotional anchor. |
-| 9 | The Narrow Exit | Shrinking food and shifting water force a gradual move toward the surface. |
-| 10 | The First Long Rest | A large meal reveals the cost of digestion, immobility, and defending a carcass. |
-| 11 | The Ravine Mouth | The surface expands her sensory world but exposes her to wind, distance, and new predators. |
-| 12 | Wings in the Crosswind | Flight is earned through failed launches, bad landings, observation, and small improvements. |
-| 13 | A Smaller Hunter | A wolf pack takes advantage of her inability to guard all sides of a carcass; she learns to choose terrain. |
-| 14 | The Broken Horn | A misjudged encounter with an old grazer damages the left wing and changes her future movement. |
-| 15 | The Herd's Edge | Patient observation lets her isolate a vulnerable grazer without challenging the whole herd. |
-| 16 | The First Kill Worth Keeping | A costly hunt provides several days of food but attracts scavengers and a larger competitor. |
-| 17 | Rain on the Membrane | A storm reopens the old wing scar; she must hunt and travel on foot until it heals. |
-| 18 | The Boundary Mark | Repeated routes become a home range; scent marks influence, but do not fully control, other animals. |
-| 19 | The Stranger's Tracks | A recurring large predator establishes a competing presence and an unresolved territorial question. |
-| 20 | The Basalt Den | She finds, tests, and modifies a three-exit refuge, establishing the first stable anchor of her range. |
+| 1 | Under the Broken Shell | Hatching in occupied nest; mother and clutch established; mother repels an unidentified pale intruder. |
+| 2 | The Other Heartbeats | Recognition of mother and siblings through scent, rhythm, movement, and proximity. |
+| 3 | Warmth Is Shared | Sibling competition develops into recognition and an early protective choice. |
+| 4 | The First Meal | First difficult prey handling; mother regulates access and teaches by demonstration. |
+| 5 | When the Mother Leaves | Mother hunts; broad-snout tests the passage and returns with a shallow nose/forefoot scrape. |
+| 6 | The Pool Beneath the Nest | Family explores lower thermal pool; protagonist learns current, depth, and small aquatic prey. |
+| 7 | Teeth at the Threshold | Plated cave intruder tests pool chamber; mother drives it away; broad-snout's earlier forefoot scrape remains visible. |
+| 8 | The Warning Call | Geological tremor; mother teaches evacuation call and uses a safer side chamber. |
+| 9 | Beyond the Warm Ring | Limited exploration; protagonist discovers an insect-bearing gallery and narrow pocket. |
+| 10 | The Changing Water | Pool inflow narrows; mother shifts nest and partially restores flow by moving a lodged stone. |
+| 11 | The Narrowing Passage | Slab obstructs known route; mother chooses an alternate route to a stream chamber. |
+| 12 | The Lessons of the Hunt | Protagonist observes concealment, patience, and prey-reading. |
+| 13 | The One Who Climbed | Smaller sibling is trapped in wind chimney; protagonist helps it descend. |
+| 14 | A Claw's Difference | Broad-snout rushes a burrower and receives a separate shallow forefoot bite. |
+| 15 | The Intruder's Scent | Pale-maned surface predator enters outer gallery; mother drives it out and receives a lifted scale injury. |
+| 16 | The First Shared Hunt | Protagonist contributes by positioning prey toward the mother's strike. |
+| 17 | The Farthest Ridge | Repeated short controlled glides using rising air; no powered or sustained flight established. |
+| 18 | The Season of Thin Prey | Seasonal scarcity shifts the family toward upper hunting grounds. |
+| 19 | The Leaving Instinct | Broad-snout detects unidentified distant dragon scent and disperses left. |
+| 20 | Beyond the Mother's Range | Mother accompanies protagonist to western escarpment; protagonist leaves family range and rests in a temporary overhang. |
+
+## Second-pass objectives
+
+1. Develop Chapters 11–20 with full physical staging, attempts, obstacles, decisions, costs, and relationship consequences. Preserve established events; do not pad.
+2. Give the two dispersals distinct emotional and behavioural consequences while preserving the mother's agency and the smallest sibling's continuing life.
+3. Track the broad-snout's Chapter 5 scrape separately from the Chapter 14 bite; track the mother's Chapter 15 scale injury; keep the protagonist's Chapter 16 foreleg impact and Chapter 17 temporary hip pain distinct.
+4. Anchor the third hatchling's emergence: Chapter 1 ends with the egg cracking; Chapter 2 assumes three hatchlings.
+5. Correct the Chapter 1 intruder record: the pale creature is seen and repelled, but remains unidentified.
+6. Define juvenile growth, wing/body proportions, glide progression, powered-flight prerequisites, and maturity milestones against the 3,000-year minimum lifespan.
+7. Map the family dungeon: elevations, routes, water flow, thermal zones, side chamber, pool, galleries, stream chamber, wind chimney, hunting grounds, and western escarpment.
+8. Stabilise fauna/ecological roles and define the local tremor mechanism before reusing it.
+9. Prepare the independent-range handoff from Chapter 20's actual state: temporary shelter, narrow water runnel, small prey only, no proven large-prey independence or permanent den.
 
 ## Continuity constraints
 
-- Chapters 1–10 cover hatching through approximately age 3; Chapters 11–20 cover ages 4–29.
-- These early age anchors remain in place. The later life-stage model will be redesigned for the minimum 3,000-year lifespan.
-- The dragon has four limbs: two hindlimbs and two winged forelimbs.
-- Early throat warmth is not mature incendiary breath and must not be used as a convenient weapon.
-- The dragon does not understand human names, settlements, charters, or institutions.
-- The adult at the nursery is confirmed dead beneath the slab; the other parent's fate remains unknown.
-- The left wing/shoulder injury begins during early development, is worsened by the horned grazer, and is reopened by the storm. Keep the same injury history legible.
-- Preserve ecological causality: prey, scavengers, predators, weather, water, and thermal flows affect one another.
-- Magical longevity does not need to be explained in the opening twenty chapters. It is established in canon and can be revealed naturally as the dragon matures.
+- Hatching: CR 612, late thaw. Chapter 20 ends in CR 623 at approximately age eleven.
+- Mother and both siblings remain living characters. Father and reproductive system remain OPEN; do not infer death, absence, or a fixed pair-bond.
+- Broad-snout disperses first at approximately ten and a half; smaller sibling remains with mother at Chapter 20.
+- Protagonist's dispersal is territorial independence, not physical or reproductive adulthood.
+- Age-nine flight is a short assisted glide using rising air. Powered flight, long-distance flight, and adult performance are not established.
+- Chapter 20 overhang is temporary, not a permanent den.
+- Family dungeon is natural and ecological, not an artificial game-like challenge structure.
+- The old orphaned-hatchling, dead-parent, dead-scale, wolf-pack, horned-grazer, left-wing-scar, age-three surface-exit, and Basalt Den opening are superseded.
 
-## Revision method
+## Completion criteria
 
-Pass 1 rewrote all twenty chapters. The next pass must:
-1. Read all twenty as a continuous sequence, not isolated files.
-2. Audit chapter transitions, geography, time, feeding, growth, injury, weather, and learned behaviour.
-3. Check the repeated competitor and recurring sensory motifs for meaningful progression.
-4. Remove duplicated explanations and overly similar scene endings.
-5. Update the continuity ledger only from facts established in the revised manuscript.
+The first twenty pass only when Chapters 11–20 receive the required developmental second pass; injury and hatchling-state records agree with the manuscript; blueprint, timeline, chapter states, and continuity ledger agree; local map/fauna/geology references support the next arc; growth and flight model supports age and capability; the independent-range outline begins from the actual Chapter 20 resource and skill state; and a new full-sequence developmental, continuity, causality, pacing, and serial-reading review passes.
 
-## Completion standard
-
-The first twenty chapters are not final until they pass the continuous-sequence developmental and continuity review. Chapter count and word count alone are not quality measures.
+**Do not draft Chapters 21–40 before these criteria are met.**
