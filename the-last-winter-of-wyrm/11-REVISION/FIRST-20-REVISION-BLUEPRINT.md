@@ -49,6 +49,19 @@ The protagonist remains a four-limbed, winged, non-humanoid dragon. Cognition an
 8. Stabilise fauna/ecological roles and define the local tremor mechanism before reusing it.
 9. Prepare the independent-range handoff from Chapter 20's actual state: temporary shelter, narrow water runnel, small prey only, no proven large-prey independence or permanent den.
 
+## Remediation progress — 2026-12-08
+
+- [x] Replaced the stale opening blueprint in the previous review pass; active chapter map reflects the family-childhood manuscript.
+- [x] Added the third-hatchling emergence anchor to Chapter 2 without assigning an exact emergence time.
+- [x] Expanded Chapters 11–15 in a developmental second pass, preserving their established event outcomes and POV.
+- [x] Reconciled state and ledger entries for the third hatchling and the mother's Chapter 15 injury at the end of Chapter 15.
+- [x] Added an evidence-based family-dungeon topology register and observed-fauna register; both preserve unresolved geography, geology, and species identifications.
+- [x] Added a manuscript-anchored growth/flight reconciliation and independent-range handoff brief. The old 180-year numerical schedule is explicitly excluded from current drafting.
+- [ ] Revise Chapters 16–20 and carry the mother's injury state through the Chapter 20 endpoint.
+- [ ] Reconcile the family-dungeon topology against the atlas and finish the tremor mechanism assessment without inventing a cause.
+- [ ] Complete a coherent multi-millennial growth/flight model before any scene requires a capability beyond the first-twenty evidence.
+- [ ] Run full-sequence regression review and explicitly record the gate verdict.
+
 ## Continuity constraints
 
 - Hatching: CR 612, late thaw. Chapter 20 ends in CR 623 at approximately age eleven.
