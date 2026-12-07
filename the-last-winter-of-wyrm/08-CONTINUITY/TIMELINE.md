@@ -1,6 +1,6 @@
 # Timeline — Crownfold Reckoning
 
-**Active scope:** Rebuilt Chapters 1–20.  
+**Active scope:** Rebuilt Chapters 1–20 and accepted survival-first continuation Chapters 21–23.  
 **Long-life canon:** The protagonist's natural lifespan is at least 3,000 years.  
 **Superseded:** The orphaned-hatchling opening, former age-three surface transition, former CR 612–641 opening chronology, and former CR 612–792 / 180-year life chronology.
 
@@ -57,3 +57,9 @@ The chronology after CR 623 is intentionally OPEN. It must be designed around:
 Do not reuse dates, ages, or events from the old 58-chapter chronology without explicit recalculation.
 
 2026-12-08 | Chapter 22 | The protagonist visually observes a small animal at the slab refuge, fails to catch it, detects airflow/scent at a second narrow crack, and withdraws after a transient foreclaw sting; animal identity and refuge topology remain unknown | MANUSCRIPT FACT / UNIDENTIFIED FAUNA | Record failed hunt and preserve survival limits
+
+| CR 623, later the same day as Chapter 21 | ~11 | Protagonist traces the runnel over a short visible section; water passes beneath a flat stone, reappears, and disappears beneath a low arch; source and destination remain unknown; she returns to the temporary overhang | 23 |
+
+## Current chronology endpoint
+
+At the end of Chapter 23, the protagonist remains at the temporary overhang on the lower western escarpment shelf. She can retrace a short visible section of the runnel using three local landmarks and knows where it disappears beneath a low arch. She has not found its source or destination, proven water safety or seasonal reliability, caught prey, established a den, or claimed a defended range. She has used walking and climbing only; no new flight capability is demonstrated.
