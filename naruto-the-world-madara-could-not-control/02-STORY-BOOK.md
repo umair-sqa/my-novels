@@ -1,4 +1,4 @@
-# Story Book — *The World Madara Could Not Control*
+# 1. Story Book
 
 > Export context: Current maintained reference, v1.4 batch 1 applied.
 > Source: `/workspace/naruto_staged/story_bible.md`
