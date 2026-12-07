@@ -5,7 +5,7 @@
 - **POV:** Primarily close third-person anchored to the dragon, with carefully limited humanoid interludes
 - **Long-form target:** Approximately 1,000 chapters, subject to narrative needs
 - **Dragon lifespan:** At least 3,000 years; magical longevity, not immortality
-- **Current revision:** Chapters 1–20 developmental second pass complete; first-twenty gate passed 2026-12-08; new Chapter 21 drafted and accepted for the survival-first arc
+- **Current revision:** Chapters 1–20 developmental second pass complete; first-twenty gate passed 2026-12-08; Chapters 21–23 drafted and reviewed for the survival-first arc
 - **Worldbuilding:** Seven foundational phases completed to working-canon level
 
 ## Premise
@@ -28,6 +28,6 @@ No gods, divine intervention, reincarnation, game systems, levels, cheat skills,
 The seven foundational worldbuilding phases cover planetary geography, ecology, dragon biology, civilizations, history, languages, material systems, institutions, and story-facing rules. They remain working references and must be reconciled with the revised 3,000-year minimum lifespan wherever older short-life assumptions appear.
 
 ## Manuscript status
-The previous 58-chapter manuscript was based on a 180-year life and is now legacy draft material. Chapters 1–20 have been rewritten as the opening arc. Chapters 21–58 will be selectively reused, restructured, or replaced after the multi-millennial chronology and full saga architecture are designed.
+The previous 58-chapter manuscript was based on a 180-year life and is now legacy draft material. Chapters 1–20 have been rewritten as the opening arc. Legacy Chapters 22–58 have been moved to 10-ARCHIVE; Chapter 21's former draft is also archived. Active continuation Chapters 21–23 now follow the rebuilt CR 623 survival-first arc.
 
-**Next required work:** Begin a new survival-first independent-range arc from the actual Chapter 20 endpoint. The legacy Chapters 21–58 are not active continuation canon. Keep the protagonist within demonstrated walking, climbing, small-prey, and short assisted-glide capabilities; do not import the old age-30 chronology, Basalt Den, powered flight, or wyvern conflict.
+**Current continuation:** Chapter 23, Water Between Stones, is drafted and accepted. The next proposed target is Chapter 24, A Circuit of Cover, subject to the mini-arc plan and current exit state. Legacy Chapter 22–58 drafts are archived and are not active continuation canon. Keep the protagonist within demonstrated walking, climbing, small-prey, and short assisted-glide capabilities; do not import the old age-30 chronology, Basalt Den, powered flight, or wyvern conflict.
