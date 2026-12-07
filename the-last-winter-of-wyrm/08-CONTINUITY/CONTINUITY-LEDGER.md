@@ -111,3 +111,11 @@ The continuous Chapters 1–20 review and consolidated regression are recorded i
 ## Continuity review rules
 
 After every chapter batch, check age/date, body condition, family relationships, injury, food and rest, location and route, weather/season, learned behaviour, creature ecology, and what the dragon can plausibly know. Do not add human knowledge to the dragon's viewpoint. Update this ledger only from events actually established in the manuscript.
+
+## Chapter 22 continuation state — CR 623
+
+- The protagonist visually observes a small, low-bodied animal partly emerging from beneath the slab. It has a blunt front and a dull dust-marked back; species and individual identity remain unknown.
+- A short ground lunge fails; the animal retreats beneath cover. The slab is not safely movable at her current strength and access angle.
+- A second narrow crack carries outward airflow and scent. A pebble falls inward after she scrapes loose grit; a deeper route or cavity is an inference, not confirmed topology.
+- One foreclaw receives a brief impact sting. Claw and surrounding skin remain intact, there is no blood, normal weight-bearing continues, and pain fades within the scene. No persistent injury is recorded.
+- No prey is caught. The runnel flows during this further observation, but source, quality over time, and seasonal reliability remain unknown. The overhang remains temporary shelter, not a den.
