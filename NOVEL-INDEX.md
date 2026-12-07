@@ -7,4 +7,6 @@
 
 | Naruto: The World Madara Could Not Control | [naruto-the-world-madara-could-not-control/](naruto-the-world-madara-could-not-control/) | Naruto AU / post-war political fantasy | DRAFTING | 74 chapters migrated; live review gates from source story book still apply |
 
+| The Shadow That Cultivates | [the-shadow-that-cultivates/](the-shadow-that-cultivates/) | Progression fantasy / dark cultivation mystery | REVISION | Legacy ch1–23 imported; rebuild architecture under 11-REVISION |
+
 Update this index whenever a novel is added or its status materially changes.

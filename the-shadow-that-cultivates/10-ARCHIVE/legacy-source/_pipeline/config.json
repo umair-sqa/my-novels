@@ -1,0 +1,463 @@
+{
+  "novel": "the-shadow-that-cultivates",
+  "confirmed": true,
+  "confirmed_on": "2026-11-10",
+  "paths": {
+    "chapters_dir": "chapters",
+    "archive_dir": null,
+    "drafts_dir": "_pipeline/drafts",
+    "reviews_dir": "_pipeline/reviews",
+    "gate_ledger": "_pipeline/reviews/gate_ledger.md",
+    "bible": [
+      "worldbuilding/compiled/world_bible.md",
+      "worldbuilding/compiled/rules_sheet.md",
+      "worldbuilding/compiled/CHANGELOG.md",
+      "worldbuilding/compiled/open_questions.md",
+      "worldbuilding/compiled/open_questions_2026-11-02.md",
+      "worldbuilding/compiled/decision_brief_rules_9_13_21_25_34.md",
+      "worldbuilding/story-bible/story_identity.md",
+      "worldbuilding/story-bible/genre_addendum.md",
+      "worldbuilding/story-bible/story_bible/rules.md",
+      "worldbuilding/story-bible/story_bible/voice_notes.md",
+      "worldbuilding/story-bible/story_bible/characters/shen_li.md",
+      "worldbuilding/story-bible/story_bible/characters/the_shadow.md",
+      "worldbuilding/story-bible/story_bible/characters/mei_quan.md",
+      "worldbuilding/story-bible/story_bible/characters/zhao_ren.md",
+      "worldbuilding/story-bible/story_bible/characters/elder_yun_he.md",
+      "worldbuilding/story-bible/story_bible/characters/fen.md",
+      "worldbuilding/story-bible/story_bible/characters/herb_auntie.md",
+      "worldbuilding/story-bible/story_bible/locations/bottom_courtyard.md",
+      "worldbuilding/story-bible/story_bible/locations/disciple_quarters.md",
+      "worldbuilding/story-bible/story_bible/locations/forbidden_boundary.md",
+      "worldbuilding/story-bible/story_bible/open_threads.md",
+      "worldbuilding/story-bible/story_bible/promises.md",
+      "worldbuilding/story-bible/story_bible/timeline.md"
+    ],
+    "plans": [
+      "plans/arc/saga_ch24-100_master_v1.md",
+      "plans/arc/bundles/s1-a3_ch24-29.md",
+      "plans/arc/bundles/s2-a1_ch30-35.md",
+      "plans/arc/bundles/s2-a2_ch36-42.md",
+      "plans/arc/bundles/s2-a3_ch43-49.md",
+      "plans/arc/bundles/s2-a4_ch50-56.md",
+      "plans/arc/bundles/s2-a5_ch57-62.md",
+      "plans/arc/bundles/s3-a1_ch63-68.md",
+      "plans/arc/bundles/s3-a2_ch69-75.md",
+      "plans/arc/bundles/s3-a3_ch76-82.md",
+      "plans/arc/bundles/s3-a4_ch83-89.md",
+      "plans/arc/bundles/s3-a5_ch90-96.md",
+      "plans/arc/bundles/s3-a6_ch97-100.md",
+      "plans/arc/arc_ch11-28_v2b.md",
+      "plans/checks/arc_ch11-28_check.md",
+      "plans/chapters/ch23/ch_0023_plan_v2.md",
+      "plans/chapters/ch22/ch_0022_plan_v2.md",
+      "plans/chapters/ch21/ch_0021_plan_v2.md",
+      "plans/chapters/ch20/ch_0020_plan_v2.md",
+      "plans/chapters/ch19/ch_0019_plan_v2.md",
+      "plans/chapters/ch18/ch_0018_plan_v2.md",
+      "plans/chapters/ch17/ch_0017_plan_v2.md",
+      "plans/chapters/ch16/ch_0016_plan_v2.md",
+      "plans/chapters/ch15/ch_0015_plan_v2.md",
+      "plans/chapters/ch14/ch_0014_plan_v2.md",
+      "plans/chapters/ch13/ch_0013_plan_v2.md",
+      "plans/chapters/ch12/ch_0012_plan_v2.md",
+      "plans/chapters/ch11/ch_0011_plan_v2.md",
+      "plans/chapters/ch10/ch_0010_plan_v2.md",
+      "plans/chapters/ch9/ch_0009_plan_v2.md",
+      "plans/checks/ch23_plan_check.md",
+      "plans/checks/ch22_plan_check.md",
+      "plans/checks/ch21_plan_check.md",
+      "plans/checks/ch20_plan_check.md",
+      "plans/checks/ch19_plan_check.md",
+      "plans/checks/ch18_plan_check.md",
+      "plans/checks/ch17_plan_check.md",
+      "plans/checks/ch16_plan_check.md",
+      "plans/checks/ch15_plan_check.md",
+      "plans/checks/ch14_plan_check.md",
+      "plans/checks/ch13_plan_check.md",
+      "plans/checks/ch12_plan_check.md",
+      "plans/checks/ch11_plan_check.md",
+      "plans/checks/ch10_plan_check.md",
+      "plans/checks/ch9_plan_check.md"
+    ],
+    "tracking": [
+      "worldbuilding/tracking/character_tracker.md",
+      "worldbuilding/tracking/clue_ledger.md",
+      "worldbuilding/tracking/timeline.md"
+    ],
+    "past_reviews": [],
+    "other": [
+      "source/exports/novel_progress_2026-11-07/shadow_progress.md",
+      "source/exports/shadow_overview.md",
+      "worldbuilding/story-bible/STATUS.md"
+    ],
+    "read_only": [
+      "archive",
+      "exports",
+      "provenance",
+      "publisher-screenshots",
+      "source"
+    ]
+  },
+  "chapters": {
+    "found": 23,
+    "latest": 23,
+    "missing_numbers": [],
+    "duplicates": {},
+    "filename_pattern": "ch_{N:04d}_chapter-{N}-{slug}.md",
+    "filename_examples": [
+      "ch_0021_chapter-21-corner-bunk-answered.md",
+      "ch_0022_chapter-22-debt.md",
+      "ch_0023_chapter-23-kindest-kill-revisited.md"
+    ],
+    "archive_examples": [],
+    "title_format_examples": [
+      "# Chapter 21: Corner Bunk, Answered",
+      "# Chapter 22: Debt",
+      "# Chapter 23: Kindest Kill, Revisited"
+    ],
+    "section_separator": null
+  },
+  "style": {
+    "spelling": "US",
+    "target_words": 3100,
+    "min_words": 3000,
+    "recent_median_words": 3186,
+    "limits_per_1k": [
+      {
+        "name": "did_not",
+        "regex": "\\b(?:did not|didn't|didn’t)\\b",
+        "max": 3.5
+      },
+      {
+        "name": "looked_at",
+        "regex": "\\blooked at\\b",
+        "max": 1.2
+      },
+      {
+        "name": "the_way",
+        "regex": "\\bthe way\\b",
+        "max": 0.6
+      },
+      {
+        "name": "em_dash",
+        "regex": "—",
+        "max": 1.5
+      }
+    ],
+    "max_count": [
+      {
+        "name": "didn't (plans Ch11-23: about 15, Ch23 plan: <=15)",
+        "regex": "\\bdidn[’']t\\b",
+        "max": 15
+      },
+      {
+        "name": "very (plans Ch11-22: <=8; Ch23 plan said 0, see needs_author_confirmation)",
+        "regex": "\\bvery\\b",
+        "max": 8
+      }
+    ],
+    "process_words": [
+      "\\bbible\\b",
+      "\\bP-\\d+[a-z]?\\b",
+      "\\bQ-\\d+\\b",
+      "\\bbeta\\b",
+      "\\bR\\d+\\b",
+      "\\bRule \\d+\\b",
+      "\\bD-\\d+\\b",
+      "\\bOQ-\\d+\\b",
+      "\\b(?:U|T|L|M|Z|H|W|E|BQ|DU|ARC|RC)-\\d+[a-z]?\\b",
+      "\\b(?:PENDING|PROPOSAL|CANON)\\b",
+      "\\bUmair\\b",
+      "\\bWorld Builder\\b",
+      "\\bapr ch\\d",
+      "\\bguidelines\\b"
+    ]
+  },
+  "rules": [
+    {
+      "id": "ban 'did not' (plans Ch11-22 §Constraints)",
+      "regex": "\\bdid not\\b",
+      "level": "fail",
+      "from_chapter": 11
+    },
+    {
+      "id": "ban 'the way' (plans Ch11-22)",
+      "regex": "\\bthe way\\b",
+      "level": "fail",
+      "from_chapter": 11
+    },
+    {
+      "id": "ban 'Not X. Not Y.' (plans Ch11-22)",
+      "regex": "\\bNot\\b[^.!?\\n]{1,40}[.!?][”’]?\\s+Not\\b",
+      "level": "fail",
+      "case": true,
+      "from_chapter": 11
+    },
+    {
+      "id": "ban em and en dashes (Ch18 v2 lint, Ch19-22 plans)",
+      "regex": "[—–]",
+      "level": "fail",
+      "from_chapter": 18
+    },
+    {
+      "id": "ban 'clench' (Ch19-22 plans)",
+      "regex": "\\bclench",
+      "level": "fail",
+      "from_chapter": 19
+    },
+    {
+      "id": "ban 'sums' (Ch19-22 plans)",
+      "regex": "\\bsums?\\b",
+      "level": "fail",
+      "from_chapter": 19
+    },
+    {
+      "id": "ban 'in his teeth' (Ch19-22 plans)",
+      "regex": "\\bin his teeth\\b",
+      "level": "fail",
+      "from_chapter": 19
+    },
+    {
+      "id": "ban 'feed' (Ch20-22 plans; arc guardrail)",
+      "regex": "\\bfeed(?:s|ing)?\\b",
+      "level": "fail",
+      "from_chapter": 20
+    },
+    {
+      "id": "ban 'meal' (Ch20-22 plans; arc guardrail)",
+      "regex": "\\bmeals?\\b",
+      "level": "fail",
+      "from_chapter": 20
+    },
+    {
+      "id": "ban lines starting 'Not' (Ch20-22 plans)",
+      "regex": "(?m)^[ \\t]*Not\\b",
+      "level": "fail",
+      "case": true,
+      "from_chapter": 20
+    },
+    {
+      "id": "ban 'racks' (Ch20-22 plans)",
+      "regex": "\\bracks\\b",
+      "level": "fail",
+      "from_chapter": 20
+    },
+    {
+      "id": "no scene-break markers (voice_notes; Ch20-23 plans)",
+      "regex": "(?m)^[ \\t]*(?:-{3,}|\\*[ \\t]*\\*[ \\t]*\\*|#|~|◇)[ \\t]*$(?=\\s*\\S)",
+      "level": "fail",
+      "from_chapter": 20
+    },
+    {
+      "id": "torch ban while U-11/R9 is pending (Ch17-23 plans)",
+      "regex": "\\btorch",
+      "level": "fail",
+      "from_chapter": 16
+    },
+    {
+      "id": "ban 'not X, not Y' (Ch21-22 plans)",
+      "regex": "\\bnot\\b[^,.;!?\\n]{1,30}, not\\b",
+      "level": "fail",
+      "from_chapter": 21
+    },
+    {
+      "id": "OQ-9 open: no 'inner court' (Ch21-22 plans)",
+      "regex": "\\binner[- ]court",
+      "level": "fail",
+      "from_chapter": 21
+    },
+    {
+      "id": "ban 'not X, it was Y' (Ch22-23 plans)",
+      "regex": "\\bnot\\b[^,.;!?\\n]{1,40}, (?:it|that|this) (?:was|is)\\b|\\b(?:wasn[’']t|isn[’']t)\\b[^,.;!?\\n]{1,40}, (?:it|that) (?:was|is)\\b",
+      "level": "fail",
+      "from_chapter": 22
+    },
+    {
+      "id": "ban 'which was worse' (Ch22-23 plans)",
+      "regex": "\\bwhich was worse\\b",
+      "level": "fail",
+      "from_chapter": 22
+    },
+    {
+      "id": "ban 'rota hand': Old Bao wrote the rota, the struck-scrap hand is never 'the rota hand' (Ch21-23 plans)",
+      "regex": "\\brota hand\\b",
+      "level": "fail",
+      "from_chapter": 21
+    },
+    {
+      "id": "Guardroom ruling 2026-11-10: never name a 'lower' flight, 'lower steps' (Ch22-23 plans)",
+      "regex": "\\blower steps\\b",
+      "level": "fail",
+      "from_chapter": 22
+    },
+    {
+      "id": "no reuse of the Ch21 'habits ... this mountain/sect' line (Ch22 plan §header)",
+      "regex": "\\bhabits?\\b[^.!?]{0,80}\\b(?:this|the) (?:mountain|sect)\\b",
+      "level": "fail",
+      "from_chapter": 22
+    },
+    {
+      "id": "ban 'need to' (Ch23 plan §6)",
+      "regex": "\\bneed to\\b",
+      "level": "fail",
+      "from_chapter": 23
+    },
+    {
+      "id": "ban 'furniture' (Ch23 plan §6)",
+      "regex": "\\bfurniture\\b",
+      "level": "fail",
+      "from_chapter": 23
+    },
+    {
+      "id": "no blank-face beats: 'face did nothing' (Ch23 plan §6)",
+      "regex": "\\bface (?:did|does|doing) nothing\\b",
+      "level": "fail",
+      "from_chapter": 23
+    },
+    {
+      "id": "'arithmetic' at most once (Ch23 plan §6): this hit is an extra one",
+      "regex": "(?s)\\barithmetic\\b(?=.*\\barithmetic\\b)",
+      "level": "fail",
+      "from_chapter": 23
+    },
+    {
+      "id": "curly quotes only (plans Ch11-23)",
+      "regex": "[\"']",
+      "level": "fail"
+    },
+    {
+      "id": "US spelling: 'gray', never 'grey' (Ch20 check; Ch21-22 plans)",
+      "regex": "\\bgrey",
+      "level": "fail"
+    },
+    {
+      "id": "rules_sheet #28: no system panels",
+      "regex": "\\[[^\\]\\n]{1,60}\\]|\\b(?:status (?:window|panel|screen)|system (?:panel|window|message|notification)|level(?:ed)? up)\\b",
+      "level": "fail"
+    },
+    {
+      "id": "R34 unapproved: no numbered bells except the canon 'third night bell' (arc guardrail)",
+      "regex": "\\b(?:first|second|third) bell\\b|\\b(?:first|second) night bell\\b",
+      "level": "warn",
+      "from_chapter": 11
+    },
+    {
+      "id": "Yun He is male (Ch23 check M-2; apr ch7:92)",
+      "regex": "\\b(?:Yun He|Elder Yun|[Tt]he [Ee]lder)\\b[^.!?”]{0,50}\\b(?:[Ss]he|[Hh]er|[Hh]erself)\\b",
+      "level": "warn",
+      "case": true
+    },
+    {
+      "id": "Courtyard names are capitalised (Second Yard, Mid Courtyard, Bottom Courtyard)",
+      "regex": "\\b(?:second yard|mid courtyard|bottom courtyard)\\b",
+      "level": "warn",
+      "case": true
+    },
+    {
+      "id": "the burn is on the RIGHT hand (Ch16 v2b:213; Ch21-23 plans)",
+      "regex": "\\b(?:burn(?:ed|t)|bandaged|blistered) left (?:hand|palm|fingers)\\b|\\bleft (?:hand|palm)\\b,? (?:the )?(?:burned|burnt|blistered)\\b|\\bburn (?:on|across) (?:his|the) left\\b",
+      "level": "warn",
+      "from_chapter": 10
+    },
+    {
+      "id": "U-17: no knot tied since knot 18 (Ch11); plans Ch17-23 'no knot'",
+      "regex": "\\btied (?:another|one more|a new|a fresh) knot\\b|\\bnineteen(?:th)? knots?\\b|\\bknot nineteen\\b|\\bnineteenth knot\\b",
+      "level": "warn",
+      "from_chapter": 13
+    },
+    {
+      "id": "11:06 rule: the arc's gloss on 'Advance' ('decided he's too slow') never in prose (Ch23 check)",
+      "regex": "\\btoo slow\\b",
+      "level": "warn",
+      "from_chapter": 23
+    },
+    {
+      "id": "Guidelines v1 (Oct 31): paragraphs rarely over ~70 words (voice_notes)",
+      "regex": "(?m)^(?![#<])(?:\\S+[ \\t]+){70,}\\S+",
+      "level": "warn",
+      "from_chapter": 19
+    }
+  ],
+  "sentence_rules": [
+    {
+      "id": "rules_sheet #30: the Boundary lies SOUTH of the courtyard",
+      "all": [
+        "(?i)\\b(?:boundary|markers|ash strip|purge road)\\b",
+        "(?i)\\bnorth(?:ward|wards|ern)?\\b"
+      ],
+      "level": "warn"
+    },
+    {
+      "id": "rules_sheet #6: leash ~20 paces (strain from 10-15)",
+      "all": [
+        "(?i)\\b(?:shadow|leash|outline|it ran)\\b",
+        "(?i)\\b(?:twenty-[a-z]+|thirty|forty|fifty|sixty|hundred)[- ]paces?\\b"
+      ],
+      "level": "warn"
+    },
+    {
+      "id": "rules_sheet #39: Shen Li is 17 (bible sheet's 19 is superseded)",
+      "all": [
+        "(?i)\\b(?:nineteen|19)\\b",
+        "(?i)\\b(?:years?|year-old|age)\\b"
+      ],
+      "level": "warn"
+    },
+    {
+      "id": "U-14=B: the orthodox spark/ember is gone for good (Ch16)",
+      "all": [
+        "(?i)\\b(?:his|the) (?:spark|ember)\\b",
+        "(?i)\\b(?:held|caught|flared|stayed lit|kindled|steadied)\\b"
+      ],
+      "level": "warn",
+      "from_chapter": 17
+    },
+    {
+      "id": "U-13: the drum-night death is real (2026-11-10); responsibility stays open, so the prose never says the shadow killed anyone (11:06 rule)",
+      "all": [
+        "(?i)\\bshadow\\b|\\bit\\b",
+        "(?i)\\b(?:killed|murdered)\\b",
+        "(?i)\\b(?:dead|death|body|died)\\b"
+      ],
+      "level": "warn",
+      "from_chapter": 21
+    },
+    {
+      "id": "Ch23: Lu Pan's arm is out of the sling (S-b, PROPOSAL)",
+      "all": [
+        "Lu Pan|\\bthe runner\\b",
+        "(?i)\\bsling\\b"
+      ],
+      "level": "warn",
+      "from_chapter": 24
+    },
+    {
+      "id": "Ch23: left forearm hurt (H-1 open) and right hand burned: check every left-hand carry or grip",
+      "all": [
+        "(?i)\\bleft (?:hand|arm|forearm)\\b",
+        "(?i)\\b(?:carri(?:ed|es)|carrying|haul(?:ed|ing|s)?|lift(?:ed|ing|s)?|grip(?:ped|ping|s)?|caught|clos(?:ed|ing))\\b"
+      ],
+      "level": "warn",
+      "from_chapter": 24
+    }
+  ],
+  "gate": {
+    "pass_min": 9,
+    "categories": [
+      "Opening hook",
+      "Atmosphere",
+      "Prose quality",
+      "Suspense",
+      "Mystery and foreshadowing",
+      "Character introduction",
+      "Emotional investment",
+      "Worldbuilding clarity",
+      "Magic or power-system clarity",
+      "Action readability",
+      "Pacing",
+      "Chapter ending"
+    ]
+  },
+  "needs_author_confirmation": []
+}
