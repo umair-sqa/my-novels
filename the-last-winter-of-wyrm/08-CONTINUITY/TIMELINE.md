@@ -55,3 +55,5 @@ The chronology after CR 623 is intentionally OPEN. It must be designed around:
 - a final ending earned by the full life history rather than inherited from the former 180-year draft.
 
 Do not reuse dates, ages, or events from the old 58-chapter chronology without explicit recalculation.
+
+2026-12-08 | Chapter 22 | The protagonist visually observes a small animal at the slab refuge, fails to catch it, detects airflow/scent at a second narrow crack, and withdraws after a transient foreclaw sting; animal identity and refuge topology remain unknown | MANUSCRIPT FACT / UNIDENTIFIED FAUNA | Record failed hunt and preserve survival limits
