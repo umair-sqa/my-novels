@@ -2,7 +2,7 @@
 
 - Long-form target: approximately 1,000 chapters, organised into multiple sagas, major arcs, and mini-arcs
 - Dragon longevity: natural lifespan of at least 3,000 years; exact maximum remains open
-- Current focus: new survival-first independent-range arc after the Chapter 1–20 gate passed
+- Current focus: survival-first independent-range arc; Chapter 21 drafted and accepted; Chapter 22 remains the next proposed batch
 - Chapters 1–20: developmental second pass complete; consolidated regression gate PASSED on 2026-12-08 with explicit capability and chronology restrictions
 - Chapters 21–58: legacy draft material; not reconciled with the new multi-millennial chronology and must not be treated as a continuation
 - Manuscript status: active structural and developmental rewrite; not complete or publication-ready
@@ -56,7 +56,7 @@ Continuity corrections:
 4. Review each small batch and update state, timeline, continuity, ecology, and open threads.
 5. Reconcile legacy chapters individually before reuse; do not carry forward their old dates, age, injuries, abilities, or setting assumptions.
 
-The first-twenty gate has passed for this restricted continuation. It does not settle the numerical multi-millennial growth model or authorize later flight and maturity milestones.
+The first-twenty gate has passed for this restricted continuation. Chapter 21 has been drafted and accepted after review. It does not settle the numerical multi-millennial growth model or authorize later flight and maturity milestones.
 
 ## Remediation progress — 2026-12-08
 
