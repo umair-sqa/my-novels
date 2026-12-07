@@ -1,4 +1,4 @@
-# Story Bible — Science-Based Fantasy Worldbuilding
+# Story Book — Science-Based Fantasy Worldbuilding
 
 # Future Novel Concept: Science-Based Fantasy Worldbuilding
 
