@@ -25,7 +25,7 @@
 | Chapter 1 pale intruder | Chapter 1 | Visible low pale long-snouted creature is driven away by mother; species and motive unknown | Keep unidentified unless later on-page evidence supports identification | OPEN |
 | Geological tremor mechanism | Chapters 8 and 11 | Topology register records two distinct observed tremor events; shared cause and recurrence remain unknown | Reconcile against physical-world/dungeon references; do not predict or reuse as a recurring plot trigger until mechanism is supported | OPEN / EVIDENCE REGISTERED |
 
-| Independent-range survival | Chapter 20 | Protagonist has only a temporary overhang, one observed runnel, and no successful Chapter 20 prey catch | Test shelter, water reliability, and small-prey access before establishing a den or range | ACTIVE / AUTHORIZED FOR PLANNING |
+| Independent-range survival | Chapters 20–21 | Temporary overhang partly blocks wind but has an exposed approach; runnel flows on two nearby observations; similar small-animal scent reaches a slab refuge; no catch or den | Continue survival tests within demonstrated capabilities | ACTIVE / AUTHORIZED |
 
 | Small prey beneath escarpment slab | Chapters 20–21 | A scent similar to the Chapter 20 animal reaches a slab refuge; individual and species identity unknown; no catch | Attempt only within demonstrated reach and strength; preserve uncertainty if the animal is not seen | OPEN |
 | Chapter 20 runnel | Chapters 20–21 | Flow observed on two closely spaced occasions; source, quality over time, and dry-season reliability unknown | Revisit across time and changing conditions before treating as dependable water | OPEN |
