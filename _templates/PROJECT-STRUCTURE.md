@@ -2,7 +2,7 @@
 novel-name/
 ├── README.md
 ├── 01-NOVEL-BRIEF.md
-├── 02-STORY-BIBLE.md
+├── 02-STORY-BOOK.md
 ├── 03-WORLD-AND-SETTING.md
 ├── 04-CHARACTERS.md
 ├── 05-STORY-STRUCTURE.md

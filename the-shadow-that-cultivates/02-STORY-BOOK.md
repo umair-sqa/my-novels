@@ -1,4 +1,4 @@
-# Story Bible — The Shadow That Cultivates
+# Story Book — The Shadow That Cultivates
 
 
 # Story Identity

@@ -12,7 +12,7 @@
 
 ## Project map
 - [Novel brief](01-NOVEL-BRIEF.md)
-- [Story bible](02-STORY-BIBLE.md)
+- [Story book](02-STORY-BOOK.md)
 - [World and setting](03-WORLD-AND-SETTING.md)
 - [Characters](04-CHARACTERS.md)
 - [Story structure](05-STORY-STRUCTURE.md)
