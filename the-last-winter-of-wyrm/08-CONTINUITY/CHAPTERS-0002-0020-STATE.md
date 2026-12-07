@@ -1,7 +1,7 @@
 # Continuity Update — Rebuilt Chapters 0002–0020
 
 **Coverage:** CR 612–623; hatching to approximately age 11  
-**Status:** Chapters 11–20 developmental second pass completed 2026-12-08; full-sequence regression review pending; continuous review gate not passed  
+**Status:** Chapters 11–20 developmental second pass complete 2026-12-08; consolidated first-twenty regression review PASSED with survival-only scope restrictions  
 **POV:** Close third-person, limited to the protagonist throughout
 
 ## Chapter outcomes
@@ -54,14 +54,14 @@
 - **Chapter 19:** The distant dragon scent remains unidentified; its age, sex, identity, motive, and return are unknown. The mother permits broad-snout to leave and does not pursue.
 - **Chapter 20:** The protagonist does not catch the small animal. The runnel is observed and used once; permanence and water quality remain unknown. The overhang is a temporary rest site, not a den. Mother and smallest sibling remain in the family dungeon.
 
-## Review warnings
-- The mother's Chapter 15 shallow lifted scale is now tracked: closed by Chapter 16, pale-edged scar visible through Chapter 20, no observed functional limitation.
-- Broad-snout's Chapter 5 nose/forefoot scrape and Chapter 14 forefoot bite are separate injuries; Chapter 7 refers back to the earlier scrape.
-- Do not treat the protagonist's age-eleven dispersal as full physical or reproductive adulthood.
+## Review constraints carried forward
+- Mother's Chapter 15 scale injury is closed by Chapter 16 and remains a pale-edged scar; do not invent functional impairment or perfect regeneration.
+- Broad-snout's Chapter 5 scrape and Chapter 14 bite remain separate.
+- Age-eleven dispersal is territorial independence, not physical or reproductive adulthood.
 - Do not reuse the old orphaned-hatchling, dead-parent scale, age-three surface exit, wolf-pack, horned-grazer injury, or Basalt Den sequence.
-- Creature taxonomy, dungeon map, growth curve, and family reproductive ecology remain open development tasks.
+- Numerical growth, adult dimensions, powered-flight age, reproductive ecology, fauna taxonomy, internal dungeon geometry, and tremor mechanism remain open.
 
 
 ## Review gate — 2026-12-08
 
-Continuous review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. **Gate NOT PASSED.** Chapters 11–20 have received a developmental second pass. Full-sequence regression, final atlas reconciliation, and an operational growth/flight handoff remain required before Chapter 21.
+Continuous review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. **Gate PASSED WITH SCOPE RESTRICTIONS.** Chapters 11–20 have received a developmental second pass; consolidated regression, broad-scale atlas cross-check, and operational growth/flight handoff are recorded in the review. Chapter 21 may proceed only within the survival-first envelope.
