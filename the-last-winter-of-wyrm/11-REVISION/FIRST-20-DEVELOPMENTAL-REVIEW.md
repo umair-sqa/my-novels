@@ -1,83 +1,200 @@
-# Developmental Review — Opening Twenty Chapters
+# Continuous Developmental and Continuity Review — Chapters 1–20
 
-**Review stage:** Family-childhood rebuild / first prose pass  
-**Scope:** Chapters 1–20  
-**Disposition:** New structural direction established; continuous developmental and prose review still required
+**Review date:** 2026-12-08  
+**Manuscript baseline:** `main`, family-childhood rebuild  
+**Review method:** Novel Review Prompt Book — reviewer principles, review workflow, evidence/severity format, character-development audit, plot-causality audit, worldbuilding consistency audit, continuity audit, pacing/repetition audit, and serial chapter/batch retention audit  
+**Writing standard checked:** Novel Prompt Book — project governance, continuity, developmental revision, serial storytelling, and Storytelling Bible  
+**Disposition:** **GATE NOT PASSED — do not draft Chapters 21–40 yet**
 
-## Overall assessment
+## 1. Scope and evidence coverage
 
-The opening has been rebuilt around a living dragon family. The protagonist hatches in an occupied nest with her mother and two siblings. The first twenty chapters follow her from complete dependence through sensory recognition, shared warmth, feeding, exploration, hunting lessons, sibling conflict, ecological pressure, early gliding, and eventual dispersal at approximately age eleven.
+Read the current Story Book, Storytelling Bible, Dragon Biology, current continuity ledger, timeline, chapter-state records, open-thread register, project README, revision status, the first-twenty review, the first-twenty revision blueprint, and all twenty current manuscript chapters.
 
-This replaces the former orphaned-hatchling survival sequence. The mother remains a character with agency and needs, not a device that exists only to protect or explain. The siblings are differentiated by observed behaviour. The departure is a developmental and territorial transition rather than a rejection or an arbitrary tragedy.
+The review treats the revised Story Book and current on-page family-childhood manuscript as governing over older planning material. It does not treat an old outline or legacy draft as canon merely because it remains in the repository.
 
-The new first twenty are a **first prose pass, not final manuscript quality**. The next review must read all twenty chapters as one continuous experience and check that time progression, family attachment, ecology, and character development feel earned.
+The manuscript's actual opening is a family-childhood and juvenile-dispersal arc. The protagonist hatches in an occupied nest, is raised by her mother with two siblings, learns the family dungeon, contributes to hunts, glides briefly, and leaves the family range at approximately eleven. The former orphaned-hatchling / dead-parent / early-surface opening is not the active story.
 
-## What the rebuild establishes
+## 2. Editorial verdict
 
-1. **A genuine childhood:** The protagonist experiences warmth, feeding, play, proximity, frustration, protection, exploration, and learning before independent survival.
-2. **A living mother:** She hunts, rests, patrols, manages access, responds to danger, and gradually gives the young more freedom.
-3. **Distinct siblings:** The broad-snout is physically forceful and inclined to rush; the smaller sibling is agile and curious. These tendencies should evolve rather than become one-note traits.
-4. **A coherent family habitat:** The nest, pool, inner galleries, side chamber, stream chamber, hunting routes, wind chimney, and outer escarpment establish a usable dungeon geography.
-5. **Ecological continuity:** Water levels change, prey becomes scarce, intruders use the outer galleries, and geological movement alters routes.
-6. **Earned learning:** The protagonist learns by watching, attempting, failing, adapting, and contributing to a shared hunt.
-7. **Meaningful dispersal:** The broad-snout leaves first; the protagonist leaves at approximately eleven with the mother's escort, while the smallest sibling remains.
+The rebuild has a strong, coherent emotional and ecological premise. Chapters 1–10 provide the most developed portion of the sequence: sensory orientation, sibling relationships, maternal care, food learning, pool ecology, a predator encounter, a geological hazard, exploration, and a consequential water change. The mother behaves as an animal with territory, hunger, caution, and limits. The protagonist's learning is embodied and gradual rather than expressed through human-like exposition.
 
-## Chapter-by-chapter status
+Chapters 11–20 preserve the broad developmental sequence but are not yet at the same manuscript level. Their prose is dramatically compressed: the ten chapters are generally around 440–460 words each, while most of Chapters 1–10 are roughly 1,200–1,700 words. The concern is not the numerical difference by itself. The later chapters often summarize a lesson or event instead of fully dramatizing its spatial problem, choices, reversals, sensory consequences, and relationship effects. The result is an abrupt change in reading rhythm and a weaker emotional landing for the rescue, injuries, first coordinated hunt, first glide, prey shortage, and both dispersals.
 
-| Chapters | Focus | Next review focus |
+The first twenty therefore establish the right direction, but they do not yet form a fully earned, evenly developed opening arc. This is a developmental and continuity gate failure, not a rejection of the premise.
+
+## 3. Chapter-by-chapter review
+
+| Chapter | Function and delivered value | Developmental / continuity assessment |
+|---:|---|---|
+| 1 — Under the Broken Shell | Hatching, first sensory recognition, mother and clutch, first glimpse of an external intruder | Strong sensory opening and clear family premise. The third egg is still cracking at the end; its later hatching is not explicitly anchored. The chapter-state record understates the visible intruder. |
+| 2 — The Other Heartbeats | Differentiates mother and siblings through rhythms, scent, movement, and proximity | Strong non-human characterization and attachment through behaviour. Clarify that the third hatchling has emerged during the intervening days. |
+| 3 — Warmth Is Shared | Sibling competition becomes early cooperation and recognition | One of the strongest relationship chapters. The protagonist's choice to protect the smallest sibling's food is a useful early agency beat. |
+| 4 — The First Meal | First difficult prey handling and maternal food regulation | Effective physical learning and family dynamics. Preserve the distinction between prey handling, hunger, and aggression; the scene does not need added moral explanation. |
+| 5 — When the Mother Leaves | Tests separation from maternal protection; broad-snout returns scratched | Good maternal independence and credible danger beyond the nest. The broad-snout's raised/injured forefoot is not fully captured in its state record and later resurfaces in Chapter 7. |
+| 6 — The Pool Beneath the Nest | Introduces water, depth, current, and small aquatic prey | Strong ecology and learning-through-failure. The mother's intervention is limited and physical. |
+| 7 — Teeth at the Threshold | Plated cave intruder tests the pool chamber; protagonist acts to divert it | Clear threat escalation and a meaningful protective impulse. The broad-snout's forefoot is described as injured, conflicting with the chapter-state summary that says no hatchling was injured. Reconcile with Chapter 5 rather than treating it as a new injury. |
+| 8 — The Warning Call | Geological tremor, evacuation call, refuge, learned response | Strong behavioural learning and an effective recurring call. The mother's shoulder is struck but not cut; keep this distinct from her later Chapter 15 scale injury. The geological mechanism remains insufficiently specified for reuse as a predictable hazard. |
+| 9 — Beyond the Warm Ring | First permitted independent exploration and insect pocket | Good controlled expansion of the protagonist's range and knowledge. The mother allows risk without becoming absent or omniscient. |
+| 10 — The Changing Water | Pool decline, blocked inflow, maternal intervention, nest relocation | Strongest ecological-causality sequence in the opening. The water level is only partly restored; future geography must preserve the narrowed inflow and relocated nest. |
+| 11 — The Narrowing Passage | Slab obstruction and alternate route | The event is useful, but the chapter is a compressed report. The slab, ceiling risk, route choice, and tremor deserve fuller spatial dramatization. |
+| 12 — The Lessons of the Hunt | Demonstrates concealment, waiting, and prey-reading | The lesson is clear but too directly stated at the end. Expand through a consequential attempt or a changed relationship, not a longer explanation of the same lesson. |
+| 13 — The One Who Climbed | Small sibling becomes trapped in the chimney; protagonist helps | Important sibling-care and agency beat, but rescue mechanics are compressed. The chimney geometry, footholds, risk to both young, and mother's limited access need clearer staging. |
+| 14 — A Claw's Difference | Broad-snout's impulsive attack causes a forefoot bite | A useful consequence for the sibling's risk pattern. The recovery is summarized; make the wound, temporary mobility limits, care, and changed behaviour legible. Keep separate from the earlier Chapter 5 scrape. |
+| 15 — The Intruder's Scent | Surface predator enters outer gallery; mother defends young and is injured | Strong maternal cost and territorial boundary beat. The lifted scale / forelimb injury is not visibly followed through Chapters 16–20 despite several later appearances by the mother. |
+| 16 — The First Shared Hunt | Protagonist helps direct a cave grazer toward the mother's strike | Correct developmental milestone: contribution by positioning, not overpowering prey. The actual hunt and the protagonist's foreleg impact are compressed; track recovery across the long interval before Chapter 17. |
+| 17 — The Farthest Ridge | Short controlled glide using rising air | The glide is explicitly a short, repeated, assisted crossing, not powered or sustained flight. This distinction is sound. Physical plausibility cannot be fully validated until the long-life growth and flight model is established. The hip impact is temporary in the current record. |
+| 18 — The Season of Thin Prey | Poor prey season moves the family toward upper galleries | Ecological pressure creates a credible reason for a changing range. The chapter needs fuller treatment of the failed/partial hunt, the group's resource needs, and why the higher route is preferable. |
+| 19 — The Leaving Instinct | Broad-snout detects a distant dragon scent and disperses | Strong quiet separation beat. The scent is not proof of a known individual, relationship, or social system. Preserve that uncertainty. |
+| 20 — Beyond the Mother's Range | Mother accompanies protagonist to western escarpment; protagonist begins independent life | Emotionally appropriate and consistent with dispersal rather than rejection. The overhang is explicitly temporary, and the protagonist has not established a permanent den, secure range, or independent large-prey capability. The next arc must not skip those survival constraints. |
+
+## 4. Findings
+
+### F20-01 — Active revision blueprint describes the discarded opening
+- **Type:** Continuity / Planning
+- **Severity:** High
+- **Evidence:** Confirmed
+- **Location:** `11-REVISION/FIRST-20-REVISION-BLUEPRINT.md`; compare Story Book and Chapters 1–20
+- **Observed evidence:** The blueprint still describes a collapsing nursery, dead adult, orphaned survival, dead-parent scale, wolf pack, horned grazer, left-wing injury, age-three surface exit, and a Basalt Den at Chapter 20. The current manuscript instead establishes an occupied family nest, living mother, two siblings, a lower thermal pool, family hunts, a short glide at age nine, broad-snout dispersal, and protagonist dispersal at age eleven.
+- **Why it matters:** Future drafting or review that follows this blueprint would reintroduce superseded plot events and break the family history, injury ledger, chronology, and opening premise.
+- **Recommendation:** Replace the active blueprint with a chapter map that reflects the current manuscript and its actual second-pass needs. Retain the discarded plan only as clearly labelled historical material if needed.
+- **Dependencies:** Story Book, README, expansion status, continuity ledger, timeline, all first-twenty chapters.
+
+### F20-02 — Chapters 11–20 are substantially underdeveloped relative to Chapters 1–10
+- **Type:** Pacing / Developmental structure / Prose
+- **Severity:** High
+- **Evidence:** Confirmed
+- **Location:** Chapters 11–20, especially 11–16 and 18–20
+- **Observed evidence:** Chapters 11–16 and 19–20 are approximately 440–460 words each; Chapter 17–18 are similarly compact. They often move from setup to outcome in a few paragraphs. By contrast, Chapters 3, 6, 9, and 10 develop physical action, spatial orientation, and consequence over much longer scenes.
+- **Why it matters:** The opening changes from immersive scenes to compressed summaries halfway through. Major milestones—rescue, bite injury, maternal injury, coordinated hunting, glide, seasonal scarcity, and two separations—receive less dramatic space than their structural importance warrants. The reader is told that development occurred without consistently experiencing the effort and cost.
+- **Recommendation:** Conduct a focused second-pass expansion of Chapters 11–20 using the existing events only. Add scene depth where it changes reader experience: physical geography, attempts and failures, maternal decisions, sibling reactions, injury consequences, and altered behaviour. Do not pad to a target word count or add unrelated encounters.
+- **Dependencies:** Chapters 11–20, Storytelling Bible scene design, chapter-state records, continuity ledger, timeline.
+
+### F20-03 — Chapter 1 state and continuity ledger under-report the visible intruder
+- **Type:** Continuity
+- **Severity:** Medium
+- **Evidence:** Confirmed
+- **Location:** Chapter 1; `08-CONTINUITY/CHAPTER-0001-STATE.md`; `08-CONTINUITY/CONTINUITY-LEDGER.md`
+- **Observed evidence:** The chapter shows a low pale creature with a long snout and visible eyes entering the far passage; the mother drives it away. The state record says no intruder is seen clearly, and the ledger reduces this to a small movement.
+- **Why it matters:** Later reviewers may treat the event as sound-only and miss that a physical creature was observed. Its identity remains unknown, but the encounter itself is on-page.
+- **Recommendation:** Record a visible but unidentified low pale intruder, repelled by the mother; do not assign a species or recurring identity without evidence.
+- **Dependencies:** Chapter 1 state, master continuity ledger, open threads if the creature is reused.
+
+### F20-04 — Broad-snout's Chapter 5 forefoot injury is inconsistently recorded
+- **Type:** Continuity / Character state
+- **Severity:** Medium
+- **Evidence:** Confirmed
+- **Location:** Chapters 5 and 7; `CHAPTERS-0002-0020-STATE.md`; `CONTINUITY-LEDGER.md`
+- **Observed evidence:** Chapter 5 describes a raised forefoot and the mother inspecting a shallow lifted scale. Chapter 7 again describes the broad-snout's forefoot as injured/tucked close. The Chapter 7 continuity summary says no hatchling was injured, while the ledger records only the Chapter 5 nose scratch. Chapter 14 later establishes a separate bite injury to a forefoot.
+- **Why it matters:** The early scrape and later bite can be mistaken for one wound or for contradictory injury states.
+- **Recommendation:** Record the Chapter 5 forefoot scrape as the same shallow injury referenced in Chapter 7, with no persistent disability established. Keep the Chapter 14 bite as a distinct later injury that heals over several days.
+- **Dependencies:** Chapters 5, 7, 14, chapter batch state, continuity ledger.
+
+### F20-05 — The third hatchling's emergence is implied but not shown or logged
+- **Type:** Continuity / Character
+- **Severity:** Low
+- **Evidence:** Likely
+- **Location:** End of Chapter 1 and opening of Chapter 2
+- **Observed evidence:** Chapter 1 ends with the third egg still intact and cracking. Chapter 2 begins with three established rhythms and treats the smallest sibling as already hatched.
+- **Why it matters:** The sequence is plausible within the stated first-three-day interval, but the transition is currently invisible and the timeline does not record when the third hatchling emerges.
+- **Recommendation:** Add a brief transition anchor in Chapter 2 or a short Chapter 1 closing beat, then record only the established timing. Do not add complications or alter clutch biology.
+- **Dependencies:** Chapters 1–2, chapter 1 state, timeline, family state.
+
+### F20-06 — Mother's Chapter 15 scale injury has no visible recovery state
+- **Type:** Continuity / Character state
+- **Severity:** Medium
+- **Evidence:** Confirmed
+- **Location:** Chapter 15 through Chapter 20
+- **Observed evidence:** Chapter 15 leaves a lifted scale and dark line beneath it on one forelimb. The mother continues hunting, climbing, escorting, and defending territory in later chapters, but no chapter establishes whether the wound closes, remains tender, scars, or changes her movement.
+- **Why it matters:** The mother is an active recurring character. An injury should not disappear from the reader's or continuity system's awareness merely because it is shallow.
+- **Recommendation:** Decide from the intended elapsed time and wound depth whether it heals cleanly or leaves a minor scar. Add one economical on-page recovery cue and update her state. Do not invent a lasting disability.
+- **Dependencies:** Chapters 15–20, mother character state, continuity ledger, future reunions.
+
+### F20-07 — Long-life growth and flight progression remain unvalidated at the age-nine glide
+- **Type:** Worldbuilding / Biology / Continuity
+- **Severity:** High
+- **Evidence:** Unknown
+- **Location:** Chapter 17; Dragon Biology; Story Book; future age-stage planning
+- **Observed evidence:** Chapter 17 establishes broadening wings and repeated short glides at approximately age nine. The biology reference explicitly leaves numerical growth, adult dimensions, and age-stage boundaries provisional pending a revised multi-millennial model.
+- **Why it matters:** The scene is internally understandable as a short assisted glide, but later chapters cannot safely extrapolate growth, powered flight, hunting capacity, maturity, or lifespan stages from an unvalidated model.
+- **Recommendation:** Before progressing the independent-range arc, define a coherent juvenile growth and flight progression compatible with the 3,000-year minimum lifespan. Keep the current glide limited to what is actually shown.
+- **Dependencies:** Dragon Biology, age-stage chronology, flight and body-performance rules, future outline.
+
+### F20-08 — The independent-range arc lacks a validated ecological and spatial handoff
+- **Type:** Plot / Worldbuilding / Continuity
+- **Severity:** High
+- **Evidence:** Confirmed
+- **Location:** Chapter 20 endpoint; Cinderfall map/fauna/food-web references; Open Threads
+- **Observed evidence:** The protagonist leaves with a temporary overhang, a narrow water runnel, and only small prey detected on the lower shelf. Independent large-prey hunting, a permanent den, a reliable water source, and a defensible home range are not established. The family dungeon's named routes exist in prose but no single spatial map reconciles elevations, water flow, thermal zones, and exits.
+- **Why it matters:** A continuation that jumps directly to a stable territory or competent large-prey hunting would grant resources and competence that Chapter 20 has not earned.
+- **Recommendation:** Design the next arc around immediate survival constraints and a mapped local region. Establish routes, shelter tests, food and water availability, wind exposure, predators, and the cost of failed attempts before the protagonist claims a durable range.
+- **Dependencies:** Chapters 10–20, starting-region reference, fauna/food-web register, physical-world and climate references, timeline.
+
+### F20-09 — The geological tremor's cause and recurrence limits remain open
+- **Type:** Worldbuilding / Causality
+- **Severity:** Medium
+- **Evidence:** Unknown
+- **Location:** Chapter 8 and Chapter 11; dungeon geology / elemental-energy references
+- **Observed evidence:** Chapter 8 includes a substantial tremor and a new warm-air crack. Chapter 11 includes another tremor during exploration. The manuscript does not yet establish whether these are related events, ordinary local instability, or a recurring geological cycle.
+- **Why it matters:** Reusing tremors as convenient danger could weaken ecological and geological causality.
+- **Recommendation:** Establish the local physical mechanism and plausible recurrence range in the dungeon reference before making the hazard a repeated plot trigger. Preserve uncertainty in the dragon's knowledge.
+- **Dependencies:** Chapters 8 and 11, dungeon map, geological and elemental-energy references.
+
+## 5. Character and relationship progression
+
+| Character | Established progression | Assessment |
 |---|---|---|
-| 1–4 | Hatching, recognition, warmth, first food | Sharpen sensory differentiation and make each sibling recognisable without over-labeling |
-| 5–8 | Maternal absence, pool, intruder, evacuation | Track mother’s hunting needs, intruder ecology, and the tremor's physical consequences |
-| 9–12 | Exploration, water change, blocked route, hunting observation | Verify dungeon map, seasonal timing, and gradual access permissions |
-| 13–16 | Sibling rescue, injury, territorial intruder, shared hunt | Deepen sibling personalities and track the mother's forelimb injury |
-| 17–20 | First glide, prey shortage, sibling dispersal, protagonist departure | Ensure flight is physically plausible and the separation has sufficient emotional weight |
+| Protagonist | Sensory dependence → recognition and early restraint → exploration and prey learning → sibling assistance → coordinated hunt contribution → short glide → desire for independent range | Coherent behavioural arc. Keep cognition embodied; do not translate every response into human abstract reasoning. |
+| Mother | Nest protection → controlled access and teaching → hunting/patrol costs → territorial defence and injury → gradual permission for dispersal | Strongest supporting character. Her own needs and imperfect availability are visible. Track the Chapter 15 wound. |
+| Broad-snout | Forceful competition → repeated rushing → early scrape → later bite and recovery → tests a separate range → disperses | Distinct behavioural pattern with room to evolve. Avoid reducing the sibling to a permanent reckless foil. |
+| Smallest sibling | Cautious, agile exploration → chimney risk → rescue → remains with mother | Distinguishable through size, access, and curiosity. Future development should not assume it remains dependent indefinitely. |
+| Father / other parent | Not established | Correctly unresolved. Reproductive ecology, mating system, paternal role, and parental-care patterns remain open. Do not infer death or absence. |
 
-## Required second-pass work
+## 6. Continuity and canon matrix
 
-### 1. Family attachment
-The story must make the reader feel the family bond through repeated behaviour, not sentimental explanation. Track how the protagonist recognises her mother and siblings, seeks them, responds to their absence, and changes after the broad-snout leaves.
+| Domain | Verdict | Notes |
+|---|---|---|
+| Dragon anatomy | Pass for Chapters 1–20 | Four limbs and winged forelimbs remain consistent; no humanoid transformation. |
+| Non-human viewpoint | Pass with craft watch | Close third-person remains sensory and learned. A few summary conclusions can be made more experiential. |
+| Family history | Pass with one transition gap | Living mother and two siblings are established. Third hatchling emergence needs a brief anchor. |
+| Chronology | Broadly consistent | CR 612–623 and ages hatchling to approximately eleven align with current timeline. Exact seasonal/calendar conversion should be checked against the climate calendar before adding more date-specific scenes. |
+| Growth and flight | Partial / not validated | Short assisted glide is established; full growth curve, powered flight, maturity, and adult performance remain open. |
+| Injuries | Needs correction | Broad-snout early forefoot scrape, later bite, mother's scale injury, and protagonist's temporary hip/foreleg impacts need separate tracked states. |
+| Ecology | Strong foundation, incomplete register | Water, prey, intruders, and seasonal scarcity affect behaviour. Creature taxonomy and population ecology are not yet reconciled to each on-page encounter. |
+| Geography | Partial | Main rooms and routes are named, but no definitive elevation/water/thermal map is yet linked to the chapter geography. |
+| Magic | No violation observed | No game system, divine intervention, arbitrary power-up, or convenient breath weapon appears in the reviewed chapters. |
+| Humanoid content | No violation observed | No humanoid viewpoint or human institutional knowledge enters the dragon's private viewpoint. |
+| Long-life canon | Preserved but not operationalised | 3,000-year minimum is not contradicted by the opening; the growth and life-stage model is still required for later drafting. |
 
-### 2. Mother as an independent character
-Track her food needs, patrol routes, injury recovery, rest, territorial decisions, and response to each young dragon. Avoid making her perfectly available or omniscient. Her protective choices should have costs.
+## 7. Serial reading experience
 
-### 3. Sibling individuality
-The broad-snout and smaller sibling need more than a single defining trait. Show changes in risk tolerance, cooperation, rivalry, and attachment. Future reunions should reflect the lives they lead after dispersal.
+The strongest reader-facing promises are:
+- the warmth and recognisable rhythms of the first nest;
+- the mother's protective but non-omniscient presence;
+- the siblings' distinct ways of moving through the same habitat;
+- the dungeon as a living ecosystem rather than an artificial challenge room;
+- learning through failure and embodied adaptation;
+- separation as a natural consequence of growth and territory, not rejection.
 
-### 4. Reproductive ecology
-The father's role and dragon mating system remain open. Do not invent an absent father, a dead father, or a fixed pair-bond system without first designing the species' reproductive ecology.
+The primary retention risk is a rhythm break after Chapter 10. Chapters 11–20 contain important milestones but deliver them in brief summary-like installments. This is a **reader-friction hypothesis based on the manuscript**, not a claim about measured reader retention. No platform, release cadence, analytics, or audience data were supplied, so market/platform readiness is **Unknown** and is not scored.
 
-### 5. Growth and flight
-The protagonist achieves a short controlled glide around age nine. This is not proof of powered flight or adult competence. Build a long-life growth curve and flight progression before later chapters make stronger claims.
+Do not add cliffhangers to every chapter. The quiet ending of Chapter 20 is appropriate; its emotional force will improve if the preceding separation arc is more fully dramatized.
 
-### 6. Dungeon map and ecology
-Create a consistent map for the nesting chamber, pool, galleries, side chamber, stream chamber, wind chimney, outer hunting grounds, and western escarpment. Define water flow, thermal gradients, prey cycles, intruder species, and the geological tremor process.
+## 8. Required revision sequence
 
-### 7. Chapter differentiation
-Some chapters risk reading as a sequence of lessons. The second pass should strengthen individual dramatic identities: a discovery, a relationship change, a choice, a failure, a danger, a successful contribution, or a separation. Do not make every chapter a tutorial.
+1. Reconcile and replace the obsolete first-twenty blueprint.
+2. Correct the Chapter 1 visible-intruder state and the Chapter 5/7 broad-snout injury record.
+3. Add the third hatchling's emergence anchor.
+4. Track the mother's Chapter 15 injury through Chapter 20.
+5. Expand Chapters 11–20 in a focused second pass, preserving established events and canon.
+6. Build the Cinderfall family-dungeon map and stable fauna/creature register; reconcile the two tremors with local geology.
+7. Define juvenile growth and flight progression compatible with the 3,000-year minimum.
+8. Design the independent-range arc from the actual Chapter 20 state: temporary shelter, limited water, small prey, no established den, no proven large-prey independence.
+9. Re-run developmental, continuity, causality, pacing, and serial-batch review across all twenty chapters after revisions.
 
-### 8. Separation and emotional consequence
-The protagonist leaves at age eleven. This is territorial independence, not adulthood. The mother does not reject her, but the separation must still matter. Establish whether the protagonist attempts to return, how the mother responds, and when the first reunion occurs in later planning—without prematurely resolving it in the current chapter.
+## 9. Gate decision
 
-## Continuity issues to resolve
+**Chapters 21–40 are NOT authorised by this review.**
 
-- Mother receives a shallow forelimb scale injury in Chapter 15; follow its healing if she reappears.
-- Broad-snout receives a shallow forefoot bite in Chapter 14 and disperses in Chapter 19; no lasting disability is established.
-- Protagonist's hip pain after the Chapter 17 landing is temporary; no lasting injury is established.
-- The family pool's water level falls in Chapter 10 and is partly restored by moving a slab.
-- A passage is blocked in Chapter 11; the alternate route becomes part of the family's known map.
-- A geological tremor occurs in Chapter 8; establish a consistent natural cause before reusing this hazard.
-- The protagonist's independent shelter at Chapter 20 is temporary, not a permanent den.
+The gate remains blocked by the high-severity blueprint conflict, the substantial underdevelopment of Chapters 11–20, and the missing growth/flight and independent-range handoff needed for safe continuation. The medium-severity state and injury discrepancies must also be corrected before the first twenty can be called continuity-clean.
 
-## Long-life compatibility
-
-The natural lifespan minimum of 3,000 years remains canon. Exact age-stage boundaries, growth, reproductive maturity, adult dimensions, and senescence remain open. Do not treat age eleven as full adulthood or reuse the former 180-year life model.
-
-## Next gate
-
-Before drafting Chapter 21:
-1. Complete a continuous second-pass read of Chapters 1–20.
-2. Establish the local dungeon map and creature register.
-3. Resolve the mother's Chapter 15 injury continuity.
-4. Design the long-life growth and flight model.
-5. Define the dragon reproductive system before introducing a father or mate.
-6. Plan the first independent-range arc from the protagonist's age-eleven end state.
+No new canon has been invented in this review. No manuscript chapters have been rewritten during this diagnostic pass. The report records evidence, dependencies, and the minimum next actions; the next production pass should apply those actions and then run regression review before drafting beyond Chapter 20.
