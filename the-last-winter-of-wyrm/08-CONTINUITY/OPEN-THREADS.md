@@ -29,3 +29,7 @@
 
 | Small prey beneath escarpment slab | Chapters 20–21 | A scent similar to the Chapter 20 animal reaches a slab refuge; individual and species identity unknown; no catch | Attempt only within demonstrated reach and strength; preserve uncertainty if the animal is not seen | OPEN |
 | Chapter 20 runnel | Chapters 20–21 | Flow observed on two closely spaced occasions; source, quality over time, and dry-season reliability unknown | Revisit across time and changing conditions before treating as dependable water | OPEN |
+
+| Small animal beneath escarpment slab | Chapters 20–22 | Chapter 22 visually confirms a low-bodied animal with a blunt front and dust-marked back; it escapes beneath the slab after a failed lunge | Keep species and individual identity open; any future hunt must account for its access route and the protagonist's demonstrated limits | ACTIVE / UNIDENTIFIED |
+| Possible cavity beneath slab | Chapter 22 | Outward airflow and scent emerge from a narrow crack; a dislodged pebble falls inward and movement is heard beyond it | Treat deeper route/cavity as inference until physically observed; do not add mapped connection | POSSIBLE / UNCONFIRMED |
+| Chapter 22 foreclaw impact | Chapter 22 | Brief sting after ground lunge; intact claw, no blood, normal function, pain fades in-scene | Do not carry as persistent injury unless later evidence establishes recurrence | RESOLVED IN SCENE |
