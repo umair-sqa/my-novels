@@ -20,7 +20,7 @@
 | Thread | Introduced | Latest development | Required next work | Status |
 |---|---|---|---|---|
 | First-twenty developmental gate | Chapters 1–20 review | Review found Chapters 11–20 materially compressed and the former revision blueprint stale; active blueprint is now reconciled | Complete focused developmental second pass and repeat full-sequence review before drafting Chapter 21 | BLOCKED |
-| Third hatchling emergence | Chapter 1 | Third egg is still cracking at Chapter 1 end; Chapter 2 begins with three hatchlings | Add a minimal emergence anchor within the CR 612 days 1–3 interval and update timeline/state | OPEN |
+| Third hatchling emergence | Chapters 1–2 | Chapter 1 ends with the third egg cracking; revised Chapter 2 now states the shell has opened since the first hatchling arrived | Exact emergence moment remains unknown; no further biological detail is needed unless later plot requires it | ANCHORED / TIMING OPEN |
 | Broad-snout early forefoot scrape | Chapter 5 | Chapter 5 shows raised/scraped forefoot; Chapter 7 refers to it as injured; batch state does not consistently record it | Reconcile as one shallow early scrape; keep separate from Chapter 14 bite | OPEN |
 | Chapter 1 pale intruder | Chapter 1 | Visible low pale long-snouted creature is driven away by mother; species and motive unknown | Keep unidentified unless later on-page evidence supports identification | OPEN |
 | Geological tremor mechanism | Chapters 8 and 11 | Significant tremor in Chapter 8; another tremor/dust fall in Chapter 11 | Define local physical mechanism and plausible recurrence before reusing as a hazard | OPEN |
