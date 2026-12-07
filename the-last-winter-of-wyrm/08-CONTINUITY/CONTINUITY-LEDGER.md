@@ -1,7 +1,7 @@
 # Continuity Ledger — Family Childhood Rebuild
 
 **Authority:** Revised Story Bible, Dragon Biology, Storytelling Bible, and on-page manuscript  
-**Current manuscript scope:** Rebuilt Chapters 1–21  
+**Current manuscript scope:** Rebuilt Chapters 1–20 and accepted continuation Chapters 21–23  
 **Status:** Chapters 11–20 developmental second pass complete; first-twenty gate PASSED 2026-12-08; Chapter 21 developmental draft accepted with no material defects
 
 ## Current canon
@@ -119,3 +119,17 @@ After every chapter batch, check age/date, body condition, family relationships,
 - A second narrow crack carries outward airflow and scent. A pebble falls inward after she scrapes loose grit; a deeper route or cavity is an inference, not confirmed topology.
 - One foreclaw receives a brief impact sting. Claw and surrounding skin remain intact, there is no blood, normal weight-bearing continues, and pain fades within the scene. No persistent injury is recorded.
 - No prey is caught. The runnel flows during this further observation, but source, quality over time, and seasonal reliability remain unknown. The overhang remains temporary shelter, not a den.
+
+
+## Chapter 23 continuation state — CR 623
+
+- The protagonist traces the visible runnel downhill over a short route. It passes beneath a flat stone, reappears at a lower seam, spreads over a shallow dip, and disappears beneath a low arch.
+- Three local landmarks support retracing the visible section: a split stone, a pale slab, and the low arch.
+- A small insect is seen on wet stone and retreats into a crack; its identity is unknown and it is not established as prey.
+- The protagonist drinks a small amount; similar taste to earlier observations does not prove safety or long-term quality.
+- The runnel's source, destination, dry-season flow, flood response, and connection to any other watercourse remain unknown.
+- She returns to the temporary overhang. No prey is caught, no new injury occurs, and no den, defended range, or new flight capability is established.
+
+## Legacy draft quarantine — 2026-12-08
+
+The former Chapter 22 and former Chapters 23–58 have been moved to 10-ARCHIVE as LEGACY-CHAPTER-0022 through LEGACY-CHAPTER-0058. They are not current continuation canon and require individual reconciliation before reuse.
