@@ -32,7 +32,7 @@ These are observed tendencies, not immutable personality labels. Future chapters
 | Chapter | Date / age | Established events |
 |---:|---|---|
 | 1 | CR 612, hatching | Hatches in the occupied nest; mother is present; one sibling hatches shortly after; third egg is still cracking at chapter end; a low pale long-snouted creature is visibly glimpsed and driven away by the mother; creature identity unknown |
-| 2 | CR 612, days 1–3 | The hatchling begins distinguishing the mother's and siblings' rhythms, scents, and proximity |
+| 2 | CR 612, days 1–3 | Chapter 2 anchors that the third egg has opened since the first hatchling arrived; exact emergence moment remains unknown. The hatchling begins distinguishing the mother's and siblings' rhythms, scents, and proximity |
 | 3 | CR 612, days 4–7 | The young compete for the warmest hollow; mother manages access without harming them |
 | 4 | CR 612, about two weeks | First soft prey meal; mother regulates feeding and blocks access to the outer chamber |
 | 5 | CR 612, about two months | Mother leaves to hunt; broad-snout approaches a passage and returns with a shallow nose scratch and a raised/scraped forefoot; mother returns with prey and guards the entrance |
