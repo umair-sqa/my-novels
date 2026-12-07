@@ -1,39 +1,49 @@
 # Timeline — Crownfold Reckoning
 
-**Active scope:** Revised Chapters 1–20.  
+**Active scope:** Rebuilt Chapters 1–20.  
 **Long-life canon:** The protagonist's natural lifespan is at least 3,000 years.  
-**Superseded:** The former CR 612–792 / 180-year life chronology and its final-hunt timeline.
+**Superseded:** The orphaned-hatchling opening, former age-three surface transition, former CR 612–641 opening chronology, and former CR 612–792 / 180-year life chronology.
 
-| Date / relative time | Dragon age | Event | Chapter | Status |
-|---|---:|---|---:|---|
-| CR 610–611 | Egg | Egg develops in a thermally stable nursery; Cinderfall fault instability increases | Before 1 | Background |
-| CR 611–612 | Egg | Fault shift partially collapses the nursery; one guarding adult is trapped and dies; one viable egg survives | Before 1 | Established |
-| CR 612 | 0 | Hatching, failing heat seam, first prey, and escape from the damaged nursery | 1 | Revised draft |
-| CR 612 | 0 | Evades a narrow-bodied tunnel predator using the pool's depth and submerged shelf | 2 | Revised draft |
-| CR 612 | 0 | Learns to catch fish by waiting; injured after approaching larger cave fauna | 3 | Revised draft |
-| CR 612 | 0 | Explores a blind passage, is trapped by a collapse, and escapes through a side route | 4 | Revised draft |
-| CR 612 | Under 1 | Larger scavenger wounds her and displaces her from the first pool pocket | 5 | Revised draft |
-| CR 613 | ~1 | Finds the deeper thermal basin | 6 | Revised draft |
-| CR 613 | ~1 | Survives a ceiling predator's ambush by using deep water | 7 | Revised draft |
-| CR 614 | ~2 | Returns to the collapsed nursery and retrieves a scale from the dead adult | 8 | Revised draft |
-| CR 615 | ~3 | Food and water decline; she reaches the upper fissure and begins surface transition | 9 | Revised draft |
-| CR 615 | ~3 | Feeds on a fallen cave grazer and learns the vulnerability of digestion | 10 | Revised draft |
-| CR 616 | ~4 | Emerges into Cinderfall Basin; first surface encounters | 11 | Revised draft |
-| CR 617–620 | 5–8 | Repeated attempts produce short powered flight and controlled gliding | 12 | Revised draft |
-| CR 621 | ~9 | Wolf pack outmanoeuvres her at a carcass | 13 | Revised draft |
-| CR 624 | ~12 | Encounter with old horned grazer damages left wing membrane | 14 | Revised draft |
-| CR 628 | ~16 | Studies herd patterns and kills a vulnerable straggler | 15 | Revised draft |
-| CR 631 | ~19 | First substantial solo kill; scavenger competition follows | 16 | Revised draft |
-| CR 634 | ~22 | Storm reopens the old left-wing scar; temporary ground-hunting period | 17 | Revised draft |
-| CR 637 | ~25 | Establishes a seasonal hunting circuit and scent-marking pattern | 18 | Revised draft |
-| CR 639 | ~27 | Meets a large quadrupedal competitor in the northern forest | 19 | Revised draft |
-| CR 641 | ~29 | Finds and modifies the three-exit Basalt Den | 20 | Revised draft |
+| Date / relative time | Dragon age | Event | Chapter |
+|---|---:|---|---:|
+| CR 612, late thaw | 0 | Protagonist hatches in an occupied family nest; mother is present; two siblings are part of the clutch | 1 |
+| CR 612, days 1–3 | Days | Begins recognising mother's and siblings' scents, rhythms, and movements | 2 |
+| CR 612, days 4–7 | Days | Learns to share nest warmth amid sibling competition | 3 |
+| CR 612, about two weeks | Weeks | First soft-prey meal; mother regulates access and keeps young from outer chamber | 4 |
+| CR 612, about two months | Months | Mother leaves to hunt; young test the limits of the nest; broad-snout returns with a shallow nose scratch | 5 |
+| CR 612, about three months | Months | Mother introduces lower thermal pool; protagonist catches a small crustacean | 6 |
+| CR 612, about five months | Months | Long-bodied plated cave intruder tests the pool chamber; mother drives it away | 7 |
+| CR 612, about eight months | Months | Geological tremor; mother uses evacuation call; family reaches side chamber | 8 |
+| CR 613 | ~1 | Protagonist explores nearby gallery and finds a small insect feeding pocket | 9 |
+| CR 614 | ~2 | Pool level falls; mother shifts nest and restores water flow by moving a slab | 10 |
+| CR 615 | ~3 | Familiar passage narrows; family learns an alternate route to a stream chamber | 11 |
+| CR 616 | ~4 | Mother demonstrates patient hunting and concealment | 12 |
+| CR 617 | ~5 | Smaller sibling becomes trapped in chimney; protagonist helps it descend | 13 |
+| CR 618 | ~6 | Broad-snout receives a shallow forefoot bite after rushing a burrower | 14 |
+| CR 619 | ~7 | Surface-ranging predator enters outer galleries; mother drives it out and receives a shallow scale injury | 15 |
+| CR 620 | ~8 | Protagonist contributes to first coordinated family hunt | 16 |
+| CR 621 | ~9 | Protagonist completes a short controlled glide using rising air | 17 |
+| CR 622 | ~10 | Poor prey season pushes family into outer hunting grounds | 18 |
+| CR 622 | ~10.5 | Broad-snout disperses from family territory; protagonist remains with mother and smaller sibling | 19 |
+| CR 623 | ~11 | Mother escorts protagonist to western escarpment; protagonist begins independent life beyond family range | 20 |
+
+## Current chronology endpoint
+
+At the end of Chapter 20:
+- The protagonist is approximately eleven years old.
+- She is an independent young dragon, not a fully mature adult.
+- She has achieved short controlled gliding but has not demonstrated sustained powered flight.
+- She is outside the family dungeon on the western escarpment, sheltering beneath a temporary overhang.
+- Her mother and smaller sibling remain in the family dungeon.
+- Her broad-snout sibling has dispersed through another route.
+- The next arc must establish independent hunting, safe shelter, flight development, and the first durable territory.
 
 ## Future chronology
 
-The chronology after CR 641 is intentionally OPEN. It must be redesigned around:
+The chronology after CR 623 is intentionally OPEN. It must be designed around:
 - a natural lifespan of at least 3,000 years;
 - a revised magical growth and senescence model;
+- separate milestones for territorial independence, physical maturity, and reproductive maturity;
 - multiple civilizational eras and generations;
 - long-term ecological and geological change;
 - recurring characters and institutions whose continuity is historically plausible;
