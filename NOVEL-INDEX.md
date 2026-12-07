@@ -3,5 +3,6 @@
 | Novel | Folder | Genre | Status | Progress |
 |---|---|---|---|---|
 | The Last Winter of Wyrm | [the-last-winter-of-wyrm/](the-last-winter-of-wyrm/) | Grounded draconic fantasy / natural-history chronicle | PLANNING | Worldbuilding Phases 1–7 complete to working-canon level; ready for detailed chapter planning; 0 chapters drafted |
+| Science-Based Fantasy Worldbuilding | [science-based-fantasy-worldbuilding/](science-based-fantasy-worldbuilding/) | Fantasy / cultivation, science-grounded | IDEA | Reserved concept migrated; 0 chapters |
 
 Update this index whenever a novel is added or its status materially changes.
