@@ -97,10 +97,21 @@ Applied the regex/count rules in archived `_pipeline/config.json` to the exact v
 - The prior-self warning remains a candidate clue only. Its author, origin and payoff remain OPEN.
 - No proposed later ability, lore item or reveal was promoted.
 
+## Chapter 1 → Chapter 2 handoff regression
+
+The complete legacy Chapter 2 was checked against the v2 candidate at the chronology and state-transition points:
+- Chapter 2 opens at midday, after the candidate's third-night-bell ditch event and following dawn.
+- Its line that the warden watched Shen Li's ember die at dawn now has a direct on-page referent in v2.
+- The runner's broken arm, Shen Li's shortened sleeve, Fen's silence and the suspicion around Zhao carry forward consistently.
+- Chapter 2 reveals that Shen Li used the post-drum scramble to plant the false claw marks and returned before the warden completed the count. Chapter 1 does not narrate that concealed action; the transition leaves room for the Chapter 2 reveal, though the exact movement through the scramble should be watched during a combined prose pass.
+- No Chapter 2 text was changed.
+
+**Handoff result:** PASS WITH A LOW-SEVERITY TRANSITION WATCH. This is not a full Chapters 1–5 batch review.
+
 ## Remaining work
 
 1. Obtain/run the original style checker in a working checkout and record its actual output.
-2. Read the complete Chapter 1 v2 → Chapter 2 handoff as a connected sequence, including whether Chapter 2 repeats or contradicts the new dawn check.
+2. The key Chapter 1 v2 → Chapter 2 chronology and state handoff has been checked; carry the post-drum scramble transition into the next combined prose pass.
 3. Reconcile the two archived timeline representations as a separate provenance task; do not silently rewrite either.
 4. Only after these gates, proceed to Chapter 2 rebuild and Chapters 1–5 batch review.
 
