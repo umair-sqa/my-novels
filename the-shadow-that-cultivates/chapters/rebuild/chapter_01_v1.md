@@ -4,7 +4,7 @@ At dawn, Shen Li failed to make a spark.
 
 By the third night bell, his shadow stood up without him.
 
-The first failure was ordinary. The second was not.
+The first was ordinary. The second was not.
 
 He was seventeen, two years into the Bottom Courtyard of the Ashen Gate Sect, and still near the bottom of every list that mattered. At morning ranks he held out his palms with the other charity intakes and waited for the smallest sign of qi. A spark came, wavered, and died before the second breath. The instructor marked him down. The warden would remember. The cook would measure his millet accordingly.
 
