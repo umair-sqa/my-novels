@@ -1,58 +1,75 @@
-# Chapter 21 — A Territory Is Fed
+# Chapter 21 — The Overhang's Edge
 
-- **Timeline:** CR 642; age about 30
-- **POV:** Close third-person, limited to the dragon
-- **Location:** Cinderfall Basin, Basalt Den and adult range
-- **Status:** Expanded manuscript draft
+- **Timeline:** CR 623; first green after the thaw, following Chapter 20
+- **Dragon age:** About eleven years
+- **POV:** Close third-person, limited to the protagonist
+- **Location:** Western escarpment, lower shelf beneath the temporary overhang
+- **Revision:** New independent-range sequence, developmental draft 1
 
 ---
 
-The first warm season of her thirtieth year brought the herd back through the basin.
+The stone warmed before the air did.
 
-She watched from the basalt shelf. The animals moved along the stream in a long line, calves held between the adults. The old male with the broken horn was gone. Another had taken its place, younger and heavier, its horns polished by years of rubbing against stone.
+The protagonist woke beneath the overhang with her muzzle turned toward the open shelf. A thin line of light reached across the floor. The runnel still moved beside the rock, making the same small sound it had made before darkness covered the basin.
 
-She no longer chased the herd.
+She did not rise at once.
 
-She knew where the animals would drink, where the young ones strayed, and which slopes would slow a wounded grazer. She could cross the basin in a series of glides, using the southern thermal to gain height and the western ridge to rest. The scar in her left wing still tightened in cold air, but the membrane held.
+The shelf carried several scents now that the night air had settled. Her own scales and breath lay beneath the overhang. The mother’s scent had thinned along the upper route. Below, the small animal’s smell came and went with the wind. Something older clung to the exposed stone: rain, dry dust, and the musk of creatures that had passed without entering the shelter.
 
-Her body had become broad through the chest and shoulders. The last of the juvenile leanness had gone. She was not yet at her full adult mass, but the ground no longer seemed to shift beneath her when she landed.
+The roof pressed low above her folded wings. She raised her head and touched the stone with the blunt edge of her muzzle. It was rough, but no loose grit fell. She shifted one forefoot against the floor. The rock held. A narrow crack ran along the back wall, dark and dry. She pushed her nose toward it and drew in the air. Nothing moved inside.
 
-She hunted along the herd's edge and carried the kill to a sheltered shelf. Wolves arrived after the first meal. She let them take scraps from the far side rather than waste strength driving them away. Their presence drew other scavengers, which in turn cleared what she could not eat.
+The overhang blocked the wind from one side. From the open edge, the air reached her face without obstruction. She could smell the basin, but the same opening that let the scents in gave anything below a clear path to the shelter.
 
-The range had become a system of returns: water, prey, shelter, wind, and marked passages. She defended the core when another large hunter crossed it, but she did not waste energy on every passing animal. The land fed her because she had learned how it changed.
+She stepped out.
 
-One morning, the herd crossed the stream earlier than she expected.
+The shelf sloped toward the broken rocks. She moved slowly, keeping her body close to the stone where the ground narrowed. Her wings opened a little for balance. Their edges brushed the rock once, and she folded them tighter. The drop was not far enough to require a glide, but the stones below were uneven. A careless step could turn a short descent into a fall.
 
-The water had risen after several days of rain. The usual shallow crossing was fast and brown, and the animals gathered upstream where the banks were lower. She watched from the ridge as the adults tested the current. Calves pressed between their flanks.
+She reached the first broad rock and looked back.
 
-She moved along the upper shelf.
+From there, the overhang was only a dark cut beneath the shelf. Its roof hid the rear of the hollow. The entrance remained visible from the lower stones. She could reach it by climbing the same slope she had just descended, but there was no second passage she could see.
 
-A young animal separated from the herd when the current pushed it downstream. It scrambled onto a muddy bank and stood apart, breathing hard. She descended from the rock, keeping the wind in her face.
+She tested the route upward.
 
-The herd turned.
+The first foothold crumbled. She shifted sideways and found a seam where the stone rose in a shallow step. Her claws held there. The next shelf was rough enough to grip, though one edge had broken away. She climbed without spreading her wings. When she reached the overhang, her breathing had quickened, but her legs remained steady.
 
-She stopped before the open ground. The adults bunched together, horns outward. She could have rushed the straggler, but the herd stood between her and the water. A failed approach would bring the whole mass down the slope.
+The shelter was reachable. That did not make it safe.
 
-She waited.
+She returned to the runnel.
 
-The young animal found its footing and moved toward the others. She let it go. The herd crossed farther upstream, where the bank narrowed and the water ran slower.
+Water moved through a groove no wider than her foreclaw. It gathered in a shallow bend, then slipped between two stones. She lowered her muzzle and drank. The water tasted of cold rock and the faint mineral warmth that lingered in the escarpment. No bitter scent or floating film reached her nostrils. She drank again, then lifted her head.
 
-She returned to the basalt shelf.
+The runnel continued only a short way before disappearing beneath a slab.
 
-The missed meal did not matter. She had eaten two days earlier, and the range held other prey. The important change was the crossing. The herd had used a different route because the river had risen. She marked the place with its scent and watched the water until the current began to fall.
+She crouched beside it. The stone pressed close to the ground. A thin thread of water emerged on the far side, but she could not see where it entered. She followed the groove with her eyes and nose until the rock hid it. The water might come from a crack above, from a deeper passage, or from rain stored in the mountain. The sound alone could not tell her.
 
-Later in the season, she found fresh tracks at the den entrance.
+She waited beside it.
 
-The prints were narrow, boot-shaped, and accompanied by the smell of worked leather, metal, and smoke. They led toward the warm-air fissure, then stopped where the stone grew steep.
+The flow continued. It did not grow stronger while she watched, and it did not stop. That was all she knew.
 
-She lowered her head and tasted the air.
+A scent crossed the shelf.
 
-The scent did not belong to prey. It did not belong to any creature that lived in the basin.
+The small animal from the previous evening had passed near the lower stones. Its trail touched the runnel, circled a patch of loose grit, and ended beneath a flat slab. She lowered her head and followed the marks. The animal had left no clear trail beyond the slab. The gap beneath it was too low for her muzzle.
 
-She followed the tracks to the edge of the shelf and looked down toward the distant valley. Small moving shapes crossed a pale line beside the river. They were too far away to separate.
+She pushed at the edge with one claw.
 
-A thin thread of smoke rose from the lower ground. It carried the smell of burned wood and cooked food. The scent moved with the wind, faded, then returned.
+The slab did not move. Grit shifted beneath it, and a faint scraping sound came from the dark space. She froze.
 
-She stood at the edge of the shelf for a long time.
+A small breath of air touched her nostrils from under the stone. The animal might still be there. She lowered her head and waited, keeping her body outside the narrow opening.
 
-The territory had fed her for years. Now something from beyond it had begun to notice the mountain.
+Nothing emerged.
+
+The wind changed. Her scent moved across the slab and into the cracks. Whatever sheltered beneath it would smell her before she could reach it. She withdrew a few steps and watched from behind a rock. The scent remained, but the small body did not appear.
+
+She had seen it once and failed to catch it. Now she had found where it might hide, but the opening was too small and the stone too heavy. She could dig at it, but the slab might shift against her claws. She could wait, but the wind carried her scent into the hiding place.
+
+The protagonist turned away.
+
+The sun climbed above the ridge. Warmth reached the exposed shelf, while the overhang stayed cool. She drank once more and returned beneath the roof. The shelter held her body and kept the wind from her back. Its entrance faced the open slope. The runnel still moved, but its source remained hidden. The small animal had a refuge she could not enter.
+
+She curled near the back wall, leaving her head turned toward the entrance.
+
+The overhang could hold her for another rest. The water might remain. The prey might return. None of those things had yet happened twice.
+
+She did not mark the stone with her claws. She did not settle as if it belonged to her.
+
+For now, she remembered the climb back to it.
