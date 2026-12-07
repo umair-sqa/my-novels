@@ -1,6 +1,6 @@
 # First Twenty Chapters — Active Revision Blueprint
 
-**Status:** Reconciled to current family-childhood manuscript; second-pass revision required  
+**Status:** Reconciled to current family-childhood manuscript; second-pass revision in progress (Chapters 11–15 revised; Chapters 16–20 pending); gate NOT PASSED  
 **Scope:** Chapters 1–20  
 **Governing canon:** `02-STORY-BOOK.md`, `04-DRAGON-BIOLOGY.md`, `11-REVISION/STORYTELLING-BIBLE.md`, and current manuscript  
 **Review:** `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`  
