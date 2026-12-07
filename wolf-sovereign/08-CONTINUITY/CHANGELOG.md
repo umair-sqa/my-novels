@@ -135,3 +135,12 @@
 - No chapter prose, Story Book, canon, or outline changed.
 - Scope checked for this correction: complete Chapter 5 ending (river rescue through final crossing and reunion with pack), Chapter 6 opening and available later sequence, REV-3, continuity ledger, and current project rules.
 - Remaining continuity item: Ash's hum is a confirmed manuscript phenomenon but remains unclassified; do not assign it an aura or level mechanism. The forepaw injury remains active in Chapter 6.
+
+
+## 2026-12-08 — REV-5 knowledge, witness, and relationship audit
+- Added `10-ARCHIVE/reviews/REV-5_knowledge-witness-and-relationship-audit.md`.
+- Recorded distinct knowledge states after the Chapter 5 river event: Ash knows Moss died; Burr saw Ash return and the gray form across the river (death likely inferred, not confirmed); the mother saw Ash return without Moss and tended his paw (her belief remains unknown); other adults' knowledge is not established.
+- Tracked the early relationship shifts among Ash, Burr, his mother, Hale, and the pack without assigning unsupported motives or declaring reconciliation.
+- Preserved separate mysteries: Ash's hum, Burr's altered scent/body, the wrong-sweet trail, and the abnormal carcass. Recorded Ash's cached meat as an unresolved resource state.
+- No canon, Story Book, outline, or chapter prose changed. No off-page conversation or shared pack knowledge was invented.
+- Scope limitation: this is a focused knowledge/witness/relationship audit centered on Chapters 5–6, not a full line edit or complete six-chapter audit.
