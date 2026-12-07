@@ -127,3 +127,11 @@
 
 ## v0.8.2 note · 2026-11-05 22:05 PKT
 - ch06_plan_check.md added (PASS cond. M-1 beat-2 giving/keepers). Moss logged RELAYED-UNVERIFIED. No canon change. Backup: /workspace/wolfgod_backup_ch06check_20261105_2203/.
+
+
+## 2026-12-08 — Continuity correction and ledger establishment
+- Added explicit manuscript-state entries to `08-CONTINUITY/CONTINUITY-LEDGER.md` for Moss, Ash's hum, and Ash's injured forepaw.
+- Corrected the REV-3.1 interpretation: Chapter 5 explicitly establishes Moss's death in its final sequence. Her absence from Chapter 6 is consistent with that event; it is not an unresolved post-rescue survival/status gap. REV-3.1 is withdrawn as a false positive in REV-4.
+- No chapter prose, Story Book, canon, or outline changed.
+- Scope checked for this correction: complete Chapter 5 ending (river rescue through final crossing and reunion with pack), Chapter 6 opening and available later sequence, REV-3, continuity ledger, and current project rules.
+- Remaining continuity item: Ash's hum is a confirmed manuscript phenomenon but remains unclassified; do not assign it an aura or level mechanism. The forepaw injury remains active in Chapter 6.
