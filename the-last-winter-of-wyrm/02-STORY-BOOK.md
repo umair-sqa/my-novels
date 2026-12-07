@@ -1,4 +1,4 @@
-# Story Bible — The Last Winter of Wyrm
+# Story Book — The Last Winter of Wyrm
 
 ## Canon status
 - **CANON:** explicitly supplied or approved by the author.

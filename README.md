@@ -12,7 +12,7 @@ my-novels/
 └── novel-name/
     ├── README.md
     ├── 01-NOVEL-BRIEF.md
-    ├── 02-STORY-BIBLE.md
+    ├── 02-STORY-BOOK.md
     ├── 03-WORLD-AND-SETTING.md
     ├── 04-CHARACTERS.md
     ├── 05-STORY-STRUCTURE.md
@@ -20,7 +20,8 @@ my-novels/
     ├── 07-CHAPTERS/
     ├── 08-CONTINUITY/
     ├── 09-RESEARCH/
-    └── 10-ARCHIVE/
+    ├── 10-ARCHIVE/
+    └── 11-REVISION/   # optional
 ```
 
 ## Repository rules
@@ -31,6 +32,7 @@ my-novels/
 5. Store chapters as separate files named `CHAPTER-0001-title.md` inside `07-CHAPTERS/`.
 6. Update continuity after drafting or revising chapters.
 7. Preserve useful superseded material in `10-ARCHIVE/` rather than silently deleting it.
+8. Put active rebuild or revision packages in optional `11-REVISION/`, after the standard `01`–`10` layout, so they do not collide with `09-RESEARCH/`.
 
 ## Status values
 - IDEA
