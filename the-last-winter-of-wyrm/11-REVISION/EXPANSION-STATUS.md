@@ -34,16 +34,16 @@
 The continuous review is recorded in [First Twenty Developmental Review](FIRST-20-DEVELOPMENTAL-REVIEW.md). The active [First Twenty Revision Blueprint](FIRST-20-REVISION-BLUEPRINT.md) has been reconciled to the family-childhood manuscript.
 
 High-priority blockers:
-- Chapters 11–20 are substantially compressed relative to Chapters 1–10 and need a focused developmental second pass.
-- The prior blueprint described the superseded orphaned-hatchling opening; it has now been replaced with the active family-childhood map.
-- Juvenile growth and flight progression remain unvalidated against the 3,000-year minimum lifespan.
-- The independent-range handoff at Chapter 20 lacks a mapped local territory, reliable resources, and a validated ecology/spatial reference.
+- Chapters 16–20 still require their developmental second pass; Chapters 11–15 have been revised and provisionally regression-reviewed.
+- The numerical growth/flight schedule in the legacy 180-year energy-budget file is unsafe for current canon. A manuscript-anchored reconciliation exists, but a coherent multi-millennial model is not yet selected.
+- The family-dungeon topology and observed-fauna registers now exist, but the topology has not yet been reconciled against the cartographic atlas; water-source relationships and tremor mechanism remain unknown.
+- The independent-range handoff is documented from the actual Chapter 20 endpoint, but shelter, water, prey circuit, and defensible territory remain unproven.
 
-Continuity corrections also required:
-- Chapter 1 state must record the visible but unidentified pale intruder.
-- The broad-snout's Chapter 5 forefoot scrape must be reconciled with Chapter 7 and kept distinct from the Chapter 14 bite.
-- The third hatchling's emergence between Chapters 1 and 2 needs a brief anchor.
-- The mother's Chapter 15 scale injury needs a recovery state through Chapter 20.
+Continuity corrections:
+- Chapter 1's visible but unidentified pale intruder is recorded in the chapter state and ledger.
+- The broad-snout's Chapter 5 forefoot scrape is reconciled with Chapter 7 and kept distinct from the Chapter 14 bite.
+- Chapter 2 now anchors the third hatchling's emergence; the exact moment remains unknown.
+- The mother's Chapter 15 scale injury remains active at the end of that chapter. Its recovery state through Chapters 16–20 is still required.
 
 ### Required next work
 
