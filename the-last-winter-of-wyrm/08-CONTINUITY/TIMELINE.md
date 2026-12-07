@@ -25,7 +25,7 @@
 | CR 621 | ~9 | Protagonist completes repeated short assisted glides using rising air; an early landing causes temporary hip pain; no powered flight is established; mother's pale-edged scar remains visible without observed functional loss | 17 |
 | CR 622 | ~10 | Prey scarcity shifts the family toward upper routes; a burrower hunt provides one meal; mother's scarred forelimb braces the carcass without observed limitation | 18 |
 | CR 622 | ~10.5 | Broad-snout disperses through the left route after detecting an unidentified distant dragon scent; protagonist remains with mother and smaller sibling | 19 |
-| CR 623 | ~11 | Mother escorts protagonist to western escarpment; protagonist observes but does not catch a small animal, drinks from a narrow runnel, and rests beneath a temporary overhang; mother returns to dungeon | 20 |
+| CR 623 | ~11 | Mother escorts protagonist to western escarpment; protagonist observes but does not catch a small animal, drinks from a narrow runnel, and rests beneath a temporary overhang; mother returns to dungeon | 20 |\n| CR 623, following morning | ~11 | Protagonist inspects overhang and climb route; runnel still flows during observation; similar small-animal scent/track reaches a slab refuge but no catch occurs; shelter and water remain unproven | 21 |
 
 ## Current chronology endpoint
 
@@ -40,9 +40,9 @@ At the end of Chapter 20:
 
 ## Review gate — 2026-12-08
 
-The continuous Chapters 1–20 review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. The gate is **NOT PASSED**. Do not extend the chronology beyond CR 623 until the Chapters 11–20 second pass, growth/flight model, local geography/ecology handoff, and independent-range plan are complete and reviewed.
+The Chapters 1–20 review and consolidated regression are recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. The first-twenty gate **PASSED WITH SCOPE RESTRICTIONS** on 2026-12-08. Chapter 21 is now drafted and reviewed; the new continuation remains in CR 623 and within the survival-only capability envelope.
 
-## Future chronology
+## Current chronology endpoint — Chapter 21\n\nThe protagonist remains beneath the temporary overhang on the lower western escarpment shelf. She has inspected one climb route, observed the runnel flowing on a second closely spaced occasion, and found a small-animal scent/track leading toward a slab. She has not caught prey, established a den, or confirmed reliable water. No new injury or flight capability is established.\n\n## Future chronology
 
 The chronology after CR 623 is intentionally OPEN. It must be designed around:
 - a natural lifespan of at least 3,000 years;
