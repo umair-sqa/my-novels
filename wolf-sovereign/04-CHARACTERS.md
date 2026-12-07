@@ -9,7 +9,7 @@ Book 1 uses a single POV (drafting rule from restart/postmortem guidance). See s
 See story bible §5 Species template and §8 Factions. Do not invent named cast beyond author-approved or already-drafted chapter text.
 
 ## Full references
-- [02-STORY-BIBLE.md](02-STORY-BIBLE.md)
+- [02-STORY-BOOK.md](02-STORY-BOOK.md)
 - [03-WORLD-AND-SETTING.md](03-WORLD-AND-SETTING.md)
 - Chapter plans under `10-ARCHIVE/worldbuilding/`
 
