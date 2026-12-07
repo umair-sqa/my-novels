@@ -1,0 +1,220 @@
+# Story Book — *The Wolf God* (restart), Book 1
+Version 0.1 · 2026-10-23 · Owner and sole approver: Umair Haider
+
+## How to read this story book
+- **CANON**: Umair stated it in `/workspace/ideas/idea_log.md`, entry "2026-10-23 — The Ascension of the Wolf God". Citations look like `[IL:L13]` (line 13 of idea_log.md). Quotes are verbatim, typos included.
+- **PROPOSAL**: everything else. It comes from Idea Scout's review (`review_wolf_god_2026-10-23.md`, cited `[REV §n]`), the postmortem (`wolf_god_postmortem.md`, cited `[PM §n]`), or the World Builder. Nothing marked PROPOSAL is binding until Umair approves it.
+- **Umair's direction for this restart (relayed 2026-10-23, from Umair's chat, not from idea_log):** he is "ok with a restart", the story can sit "in a corner somewhere" of the larger universe, and chapters are at least 3,000 words. These direction notes are treated as binding scope, but they are not world canon.
+- Scope: this story book holds only what book 1 needs. Other species, planets and books get added when a book needs them [REV update §5].
+- Open gaps are in `open_questions.md`. Hard rules are in `rules_sheet.md`.
+
+---
+
+## 1. The tier ladder
+
+### 1.1 Life levels (CANON)
+| Band | Canon text | Cite |
+|---|---|---|
+| Levels 1–3 | "Basic mortal level all born life in all omega-verse is in these levels" | [IL:L13] |
+| Levels 4–6 | "Super beings on different planets in the omega-verse" | [IL:L14] |
+| Levels 7–9 | "Demi-Gods" | [IL:L15] |
+
+Implied CANON: every being is born somewhere in Levels 1–3 [IL:L13]. Aura first appears at Level 4 [IL:L37].
+
+### 1.2 God tiers (CANON order and definitions)
+These are listed in this order in [IL:L16–21]. The order is read as ascending. That reading is **PROPOSAL** (strongly implied, but not stated).
+| Tier | Canon definition | Cite |
+|---|---|---|
+| Mortal Gods | "no ability to leave their planet without a spaceship" | [IL:L16] |
+| World Gods | "abilities to breathe without a particular atmosphere" | [IL:L17] |
+| Void Gods | "abilities to travel through a universe" | [IL:L18] |
+| Cosmic Gods | "Universal power scale Like Basic order and chaos God of each universe" | [IL:L19] |
+| Multiverse Gods | "abilities to leave their universe." | [IL:L20] |
+| Omega Gods | "represent an element throughout the omega verse" | [IL:L21] |
+
+### 1.3 Handoff from Level 9 to the god tiers (PROPOSAL, open)
+Canon doesn't say how Level 9 Demi-God connects to Mortal God [REV §2]. Working assumption for drafting only: **Mortal God is the step after Level 9 (it works as "Level 10")**. Each god tier is gained by acquiring its capability. See OQ-01.
+
+### 1.4 Book 1 scope on the ladder (PROPOSAL)
+The MC climbs on the page through Levels 1→7 (possibly up to 9). Gods appear only as threats or cameos [PM §6]. **Postmortem lesson:** the old book went from birth to godhood in about 3,244 words, so the climb readers come for never happened [PM §2, §4]. Rule R-13 (no level skipped off-page) is how this story book applies that lesson.
+
+---
+
+## 2. Aura
+
+### 2.1 Canon
+- Aura Power is "Energy Produced at the 4th level by every being" [IL:L37].
+- Listed aura types [IL:L38–44]: **Chaos, Order, Magic, Physical, Psychic, Soul, Elemental** (7 types).
+- Only Chaos has any text: "Beings reach the 7th level they can choose b/w Choas" [IL:L38]. It stops mid-sentence. The other six are blank.
+
+### 2.2 The Level 7 Order/Chaos choice
+- **CANON:** at Level 7, beings "can choose" in connection with Chaos [IL:L38].
+- **PROPOSAL (from the truncated line):** the full intended meaning is "at Level 7 a being can choose between Chaos and Order" [REV §2]. Still open: whether the choice is mandatory, whether it can be refused, and what refusing costs. This matters because the recommended book 1 spine is the MC *refusing* the choice and becoming a "Rough"/"Rogue" god [REV update §3; PM §6]. See OQ-04.
+- Canon roles "Order Gods … channel order as power" and "Chaos Gods … channel chaos as power" [IL:L25–26] suggest the Level 7 choice leads to these roles. That link is PROPOSAL.
+
+### 2.3 Working aura model for drafting (PROPOSAL, see OQ-05/06)
+| Aura | Draft meaning (PROPOSAL) |
+|---|---|
+| Physical | body: strength, speed, endurance, regeneration |
+| Magic | shaped external spells and techniques |
+| Psychic | mind: perception, telepathy, will |
+| Soul | life force and spirit: binding, sensing, resisting death |
+| Elemental | one natural element per being (fire, frost, storm…) |
+| Order | structure, law, stasis. Gained only at L7 by choice |
+| Chaos | entropy, change, breaking. Gained only at L7 by choice |
+Draft assumption: at Level 4 a being manifests one of the five "base" auras. Order or Chaos is added at Level 7. Undecided.
+
+---
+
+## 3. God roles vs. ranks
+
+### 3.1 Canon roles [IL:L23–28]
+- "universe representative of Order & Chaos" [IL:L24]
+- Order Gods: "Beings that channel order as power" [IL:L25]
+- Chaos Gods: "Beings that channel chaos as power" [IL:L26]
+- Representative Gods: "represent something in a planet, universe, dimension, multiverse or omega-verse" [IL:L27]
+- **Rough Gods**: "do-not represent anything specific and are free and hold power equal to gods" [IL:L28]. Spelling is under decision. See DECISION D-3.
+
+### 3.2 Rank vs. role (PROPOSAL)
+Treat **tiers (§1.2) as rank**, meaning how much power and reach a god has, and **roles (§3.1) as job or allegiance**, meaning what a god channels or represents. Any role can exist at any tier, unless Umair restricts it [REV §2]. One exception is noted: canon ties Cosmic Gods to the "Basic order and chaos God of each universe" [IL:L19]. So the job of universe Order/Chaos representative [IL:L24] is held at Cosmic tier or above (PROPOSAL reading). See OQ-02 and OQ-03.
+
+---
+
+## 4. Setting: which corner of the universe and which planet(s)
+
+### 4.1 Canon
+- Total: "24 universe like 24 four-hour clock" [IL:L31] = a 24-hour clock (CANON, Umair confirmed v0.2).
+- "Time Variation Distributions — Like a clock in a circle but every number can be a different variation." [IL:L34]
+- Super beings exist "on different planets" [IL:L14].
+- Umair's expansion: multiple stories "accross planets of the same universe", with "wolf will be one species" [idea_log.md, entry "Wolf God expansion: shared universe"].
+
+### 4.2 Book 1 placement (PROPOSAL)
+- **Universe:** one of the 24. Its "hour" is TBD and depends on the clock mechanic (DECISION D-4). Placeholder: **"the Hour universe of book 1"**.
+- **Corner:** a backwater edge region of that universe, far from Cosmic-tier politics. This follows Umair's "in a corner somewhere" direction. Gods rarely visit, which is why their arrival is a threat.
+- **Planets in use (keep to the minimum):**
+  1. **Home world** (placeholder name). The wolves' planet. All on-page action happens here. Atmosphere breathable by natives, so a World God's capability is visible by contrast [IL:L17].
+  2. **One off-page "sky" reference** (moon or neighbouring planet), mentioned only. It lets Mortal Gods' planet-lock [IL:L16] show on the page.
+- No other planets are named in book 1. Cross-book links are cameos or off-page events only [REV update §2].
+
+---
+
+## 5. Species template
+Use one copy per species. Fields marked * are needed before Ch1.
+
+```
+Species name*:
+Home planet*:
+Origin (evolved / created by a god / migrated):
+Typical birth level* (CANON: must be 1–3 [IL:L13]):
+Typical ceiling / tendencies (soft, not a cap):
+Aura affinity at L4 (from the 7 canon types [IL:L38–44]):
+Body plan & senses*:
+Society / pack structure*:
+Relationship to local gods:
+Lifespan & how levelling changes it:
+Naming conventions*:
+Taboos, myths, how they explain levels:
+Book(s) featured / status:
+```
+
+### 5.1 Wolf (draft, all PROPOSAL except where noted)
+- Species name: wolves (working name; native name TBD)
+- Home planet: book 1 home world (§4.2)
+- Origin: TBD
+- Birth level: 1–3 (CANON constraint [IL:L13]); most wolves are born at L1 (PROPOSAL)
+- Tendencies: most wolves stall around L3–4; a Level 4 aura is a pack-status event
+- Aura affinity: Physical and Soul common; others rare
+- Body plan: TBD, depending on DECISION D-1. The old book used a *humanoid* wolf [PM §1]. Since this is a restart, that isn't binding
+- Society: packs ruled by the highest-level wolf (draft)
+- Status: Book 1 lead species
+
+---
+
+## 6. Timeline (PROPOSAL; book 1 only)
+Relative eras. No dates are canon.
+| Era | Event | Status |
+|---|---|---|
+| Deep past | The 24 universes exist, each with Order and Chaos representatives [IL:L24, L31] | CANON fact, no date |
+| Past | Gods of the book 1 universe settle into roles. Free "Rough/Rogue" gods are rare or unknown | PROPOSAL |
+| Book 1, Arc 1 | MC at Levels 1–3: survival on the home world | PROPOSAL |
+| Book 1, Arc 2 | Level 4 aura awakening: Levels 4–6 | PROPOSAL |
+| Book 1, climax | Level 7 choice; MC refuses Order and Chaos (if Pitch B is approved) | PROPOSAL / DECISION |
+| After book 1 | Reserved for later books; nothing fixed | — |
+
+Keep one master timeline here. New books are slotted in only when Umair approves them [REV update §4–5].
+
+---
+
+## 7. Postmortem lessons that affect world rules
+1. **Make the ladder slow on the page.** The old book summarised every level and reached godhood by Ch3 [PM §4]. → R-13.
+2. **Show the system in scenes, not exposition dumps.** Ch2 explained the levels as exposition [PM §4]. → R-14.
+3. **The world needs conflict built in.** The old book had no antagonist, only "maintain the delicate balance" [PM §4]. Gods who suppress climbers, or the Level 7 choice itself, give the world built-in opposition. → R-15.
+4. **One POV.** The old book broke POV in Ch3–4 [PM §4]. → R-16 (style rule recorded here because it is a hard restart rule).
+5. **The name "omega-verse".** It may bring up an unrelated fanfic genre in readers' minds [PM §1; REV §4]. → DECISION D-5. Keep it as an internal term until he decides.
+6. **Chapter length.** The postmortem suggested about 2,000–2,500 words [PM §6]. **Umair's direction overrides this: chapters are ≥3,000 words.** → R-17.
+
+## Clock halves (v0.3)
+- CANON (Umair, v0.3): Universes 1–12 are the Light half and 13–24 the Shadow half. This axis is independent of Order/Chaos, and each universe has its own Order and Chaos gods [IL:L19, L24].
+- PROPOSAL: book 1's corner sits at a boundary universe (12 or 24), where the halves meet. The term "Shadow" may be renamed "Dark" or "Dusk" to avoid overlap with The Shadow That Cultivates.
+
+---
+<!-- v0.4 additions, 2026-10-30. Everything below is PROPOSAL unless a line is tagged CANON with a citation. -->
+
+## 8. Factions (PROPOSAL)
+CANON anchors: each universe has representatives of Order & Chaos [IL:L24]; Order Gods and Chaos Gods channel those powers [IL:L25–26]; Representative Gods represent something at some scale [IL:L27]; Rough Gods are free [IL:L28].
+
+| Faction | Status | Draft |
+|---|---|---|
+| The universe's Order and Chaos representatives | CANON existence [IL:L24]; personalities PROPOSAL | Off-page in book 1. Felt only as distant law. |
+| Order adherents (L7+ who chose Order, and their followers) | PROPOSAL | Recruit at L7. Offer stability, protection, a place in hierarchy. |
+| Chaos adherents | PROPOSAL | Recruit at L7. Offer freedom to change, break limits, and raw power. |
+| The local Representative God of the home world (e.g. "god of the hunt" or "of the moon") | PROPOSAL | Nearest god; a Mortal God, planet-bound [IL:L16]. Keeps the wolves in their place. |
+| The MC's birth pack | PROPOSAL | Pack ruled by its highest-level wolf (§5.1). |
+| Rival pack / rival wolf | PROPOSAL (OQ-09 c) | Near-term antagonist. |
+| Rough/Rogue Gods | CANON existence [IL:L28]; presence in book 1 PROPOSAL | Rumour only; the MC's possible future. |
+| Non-wolf species on the home world | PROPOSAL, see D-8 | Prey, rivals or trading partners. |
+
+**Decision needed (D-6, the local god's stance):** A. hostile suppressor of climbers (clear villain; risks flat antagonist); B. indifferent ruler who reacts only once the MC nears L7 (slow-burn; less early conflict); C. patron who wants the MC as a servant (moral tension; the betrayal beat is familiar).
+
+## 9. Geography of the home world (PROPOSAL)
+CANON anchor: super beings live "on different planets" [IL:L14]. Nothing about the home world itself is canon.
+- **Name:** placeholder "Home World" (OQ-07).
+- **Size and sky:** Earth-like gravity and air (so World Gods' atmosphere-free breathing [IL:L17] reads as special). One large moon is the "sky reference" from §4.2.
+- **Regions (book-1 minimum, one per arc):**
+  1. **The Lowland Forest** — birth territory; Levels 1–3 arc. Dense, prey-rich, many packs.
+  2. **The Ridge / Highland Barrens** — Levels 4–6 arc. Harsh cold, where aura-bearers test themselves.
+  3. **The Temple Peak / Shrine of the local god** — climax site for the L7 choice.
+- **Border feature:** an impassable sea or wasteland so the world stays small for book 1.
+**Option for Umair (D-9 scope):** A. single continent, three regions (tight, matches "corner"); B. two continents, MC crosses once (bigger adventure, more to build); C. one region only, everything within a day's run (most intimate; repetitive over a long book).
+
+## 10. Calendar and time (PROPOSAL)
+CANON anchors: 24 universes like a 24-hour clock [IL:L31; v0.2 chat]; every number can be a different time variation [IL:L34]; 1–12 Light, 13–24 Shadow [v0.3 chat].
+- **Local calendar draft:** a year of 12 moon-cycles; packs count years in "winters"; the **Great Hunt** (old book's "Annual Pack Hunt" reused as a seasonal set piece) marks the year.
+- **Levelling milestones** are pack-ritual dates (e.g. a cub's first-hunt test), giving on-page beats for R-13.
+- **The hour of book 1's universe:** depends on D-4 and the v0.3 boundary proposal (12 or 24). Until decided, call it "the Hour".
+- **Option:** A. local time only, the clock never mentioned in book 1 (zero risk); B. the moon's phases echo the 24-hour clock in wolf myth (foreshadowing at no mechanical cost); C. the home world is visibly affected by its hour's time variation (strong hook; locks D-4 early).
+
+## 11. Economy (PROPOSAL)
+Nothing is canon. Wolves don't use coin; book 1 economy is about what power needs.
+- **Pack economy:** territory, prey shares, and rank. Higher level = first share.
+- **Power resources (draft):** aura-rich prey or "core" organs, sacred springs, or the god's blessings. Rule R-25: they speed levelling but never replace it.
+- **Tribute:** packs give tribute (prey, service, cubs) to the local god's shrine. This is the social cost that motivates the MC.
+- **Options for the power resource (D-10):** A. eating aura-bearing beasts (visceral, fits a wolf; very common in the genre); B. places of power (springs, shrines; drives travel; less personal); C. none, growth is purely experience and will (purest R-25; harder to show progress).
+
+## 12. History (PROPOSAL; extends §6)
+| Era | Event | Status |
+|---|---|---|
+| Deep past | 24 universes, each with Order & Chaos representatives | CANON [IL:L24, L31] |
+| Old era | A wolf reached Demi-God (L7–9) and vanished at the choice; told as a legend ("the First Howl") | PROPOSAL |
+| Old era | The local god came to rule the home world and imposed tribute | PROPOSAL |
+| Recent | Fewer wolves reach Level 4 than in legend; packs blame the god or the weakening of the moon | PROPOSAL (seed for §13) |
+| Book 1 | MC's climb (§6) | PROPOSAL |
+
+## 13. Mysteries (PROPOSAL; answers held back, R-32)
+| # | Mystery | Draft answer (World Builder only, not for the page yet) |
+|---|---|---|
+| M-1 | What happened to the legendary wolf who reached L7? | Refused both and became a Rough/Rogue God; ties to OQ-04 / Pitch B. |
+| M-2 | Why do fewer wolves reach Level 4? | The local god takes their aura as tribute. |
+| M-3 | What does the L7 choice actually feel like, and is there a third path? | Depends on OQ-04; only Umair can rule on a third path. |
+| M-4 | What is the sky-object (moon)? | A dead god, or a spaceship from a Mortal God planet-lock story [IL:L16]. |
+| M-5 | MC's origin oddity | Depends on D-1 (past-life memory, a strange birth, or a bond). |

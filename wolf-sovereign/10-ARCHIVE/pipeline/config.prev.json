@@ -1,0 +1,236 @@
+{
+  "novel": "wolf-sovereign",
+  "confirmed": false,
+  "confirmed_on": null,
+  "paths": {
+    "chapters_dir": "chapters",
+    "archive_dir": null,
+    "drafts_dir": "_pipeline/drafts",
+    "reviews_dir": "_pipeline/reviews",
+    "gate_ledger": "_pipeline/reviews/gate_ledger.md",
+    "bible": [
+      "_pipeline/bible_skeleton.md"
+    ],
+    "plans": [],
+    "tracking": [
+      "notes/status-from-grok-bot.md"
+    ],
+    "past_reviews": [],
+    "other": [],
+    "read_only": [
+      "archive",
+      "exports",
+      "provenance",
+      "publisher-screenshots",
+      "source"
+    ]
+  },
+  "chapters": {
+    "found": 5,
+    "latest": 5,
+    "missing_numbers": [],
+    "duplicates": {},
+    "filename_pattern": "ch_{N:04d}_chapter-{N}-{slug}.md",
+    "filename_examples": [
+      "ch_0003_chapter-3-the-weight.md",
+      "ch_0004_chapter-4-whats-left-after-a-fire.md",
+      "ch_0005_chapter-5-shelf-ice.md"
+    ],
+    "archive_examples": [],
+    "title_format_examples": [
+      "# Chapter 3: The Weight",
+      "# Chapter 4: What’s Left After a Fire",
+      "# Chapter 5: Shelf Ice"
+    ],
+    "section_separator": "---"
+  },
+  "style": {
+    "spelling": "US",
+    "target_words": 3000,
+    "min_words": 2600,
+    "recent_median_words": 3352,
+    "limits_per_1k": [
+      {
+        "name": "did_not",
+        "regex": "\\b(?:did not|didn't|didn’t)\\b",
+        "max": 3.5
+      },
+      {
+        "name": "looked_at",
+        "regex": "\\blooked at\\b",
+        "max": 1.2
+      },
+      {
+        "name": "the_way",
+        "regex": "\\bthe way\\b",
+        "max": 0.6
+      },
+      {
+        "name": "em_dash",
+        "regex": "—",
+        "max": 0
+      }
+    ],
+    "max_count": [
+      {
+        "name": "refrain 'for a long time' (Ch1-5 max 3)",
+        "regex": "\\bfor a long time\\b",
+        "max": 3
+      },
+      {
+        "name": "refrain 'no word/name for' (Ch1-5 max 3)",
+        "regex": "\\bno (?:word|name)s? for\\b",
+        "max": 3
+      },
+      {
+        "name": "refrain 'could not read/tell' (Ch1-5 max 2)",
+        "regex": "\\b(?:could not|couldn[’']t) (?:read|tell)\\b",
+        "max": 2
+      }
+    ],
+    "process_words": [
+      "\\bbible\\b",
+      "\\boutline\\b",
+      "\\bP-\\d+\\b",
+      "\\bQ-\\d+\\b",
+      "\\bbeta\\b",
+      "\\bR\\d+\\b",
+      "\\bRule \\d+\\b",
+      "\\bD-\\d+\\b",
+      "\\bOQ-\\d+\\b",
+      "\\bstory ?book\\b",
+      "\\bWB\\b",
+      "\\bGrok\\b",
+      "\\bwolfgod\\b",
+      "\\bSQ-\\d+\\b",
+      "\\b[CST]\\d+\\b"
+    ]
+  },
+  "rules": [
+    {
+      "id": "C1 new proper noun: no adult is named in Ch1-5; log any new name in lore_log.md or cut it",
+      "regex": "(?<=[a-z,] )(?!(?:Ash|Burr|Moss|I)\\b)[A-Z][a-z’']+(?=[^\\n]*[.!?])",
+      "level": "warn",
+      "case": true
+    },
+    {
+      "id": "C2 after the Ch4 naming, narration says Ash/Burr/Moss (dialogue may still say 'the runt')",
+      "regex": "\\bthe (?:runt|big one|sister)\\b(?![^“”\\n]*”)",
+      "level": "warn",
+      "from_chapter": 5
+    },
+    {
+      "id": "C3 the rough voice, the thin voice and the young nervous one are 'it'",
+      "regex": "\\b(?:the (?:rough|thin) voice|the rough-voiced wolf|the young nervous one)\\b,?(?: \\w+){0,2}? (?:lowered|raised|lifted|shook|tilted|turned|bared|flattened|pricked|dropped|hung|cocked|swung|ducked|curled) (?:his|her) (?:head|tail|ears?|hackles|teeth|lip|muzzle|nose|chin)\\b",
+      "level": "warn"
+    },
+    {
+      "id": "C4 no side is ever named for Ash's torn ear or bad forepaw, or the young wolf's wounded shoulder",
+      "regex": "\\b(?:left|right) (?:fore|hind |back |front )?(?:paw|forepaw|foreleg|leg|ear|shoulder)s?\\b",
+      "level": "warn"
+    },
+    {
+      "id": "C5 human time or distance unit (Ch1-5 measure in lengths, paces, breaths)",
+      "regex": "\\b(?:minutes?|hours?|miles?|yards?|inch(?:es)?|weeks?|months?|o[’']clock|clock)\\b|\\b(?:feet|foot) (?:away|long|high|deep|tall|wide|off)\\b|\\bseconds?(?= later| before| after| ago| or two)|\\b(?:for|in) a second\\b",
+      "level": "warn"
+    },
+    {
+      "id": "C6 human-world object or person (none in Ch1-5)",
+      "regex": "\\b(?:knife|knives|blade|rope|glass|doors?|doorway|wheels?|coins?|road|houses?|roof|window|cloth|iron|steel|paper|needle|bowl|cup|candle|lantern|sword|arrow|spear|gun|rifle|traps?|fence|village|town|humans?|man|men|woman|women|people|person)\\b",
+      "level": "warn"
+    },
+    {
+      "id": "C7 modern idiom; the novel says cub, never pup ('dogs' is in-world, Ch6)",
+      "regex": "\\b(?:okay|yeah|kids?|mom|mum|dad|guys?|pups?|puppy|puppies)\\b",
+      "level": "warn"
+    },
+    {
+      "id": "C8 rank label: the pack's hierarchy is never named in Ch1-5",
+      "regex": "\\b(?:alpha|omega|luna|leaders?|pack ?leader|lead wolf|chief|clan|tribe)\\b",
+      "level": "warn"
+    },
+    {
+      "id": "T1 straight quote or apostrophe: Ch1-5 use curly quotes only",
+      "regex": "[\"']",
+      "level": "fail",
+      "case": true
+    },
+    {
+      "id": "T2 semicolon or exclamation mark: none in Ch1-5",
+      "regex": "[;!]",
+      "level": "warn",
+      "case": true
+    }
+  ],
+  "sentence_rules": [
+    {
+      "id": "S1 Moss died in Ch5: from Ch6 she acts only in memory",
+      "all": [
+        "\\bMoss\\b",
+        "\\b(?:says?|said|asks?|asked|answers?|answered|whispers?|whispered|calls?|called|runs?|ran|walks?|walked|bumps?|bumped|push(?:es|ed)?|nosed?|licks?|licked|growls?|growled|laughs?|laughed|stands?|stood|follows?|followed|waits?|waited)\\b"
+      ],
+      "level": "warn",
+      "from_chapter": 6
+    },
+    {
+      "id": "S2 nobody saw what happened under the ice (Ch5): no other wolf knows about Ash's heat",
+      "all": [
+        "\\b(?:Burr|[Hh]is mother|[Tt]he (?:young wolf|rough voice|thin voice))\\b",
+        "(?i)\\b(?:under the ice|the heat|the hum)\\b",
+        "(?i)\\b(?:saw|seen|knew|known|smelled|noticed|guessed|sensed)\\b"
+      ],
+      "level": "warn",
+      "from_chapter": 6
+    }
+  ],
+  "gate": {
+    "pass_min": 9,
+    "categories": [
+      "Opening hook",
+      "Atmosphere",
+      "Prose quality",
+      "Suspense",
+      "Mystery and foreshadowing",
+      "Character introduction",
+      "Emotional investment",
+      "Worldbuilding clarity",
+      "Magic or power-system clarity",
+      "Action readability",
+      "Pacing",
+      "Chapter ending"
+    ]
+  },
+  "needs_author_confirmation": [
+    "SQ-00 STALE SETUP, RERUN FIRST: while this setup ran (2026-11-09 01:35-01:43), the Grok box sync wolf-sovereign_2026-11-09.zip landed: chapters/ now has Ch6 'New Skin'; story-book/story_book.md and rules_sheet.md, outlines/book1_outline_v3.md, plans/ (ch06_plan, ch07_plan_proposal, ideas), reviews/ (beta, editor, approvals), worldbuilding/wolfgod/ (full tree), exports/ (progress md/pdf/txt), MANIFEST.md, manifest.json and a concatenated export. This config, bible_skeleton.md and the other _pipeline files were built from Ch1-5 only and are superseded; SQ-01 to SQ-08 are mostly answered by the sync. May I rerun novel-setup with --force on the with-bible path? (yes / no)",
+    "SQ-01 NO BIBLE: skeleton unconfirmed. The story book / rules sheet is on the Grok Bot box under /workspace/worldbuilding/wolfgod/ (filenames unknown, never exported; notes/status-from-grok-bot.md). Until it arrives, may the pipeline use _pipeline/bible_skeleton.md (built from Ch1-5, every line unconfirmed) as the stand-in? (yes / no)",
+    "SQ-02 MISSING CHAPTER: Ch6 'New Skin' is live on Inkstone/WebNovel but not in chapters/ (not in the local dump, per the status note). Nothing after Ch5 can be drafted or continuity-checked without it. Will you add it to chapters/ before Ch7 work starts? (yes / no)",
+    "SQ-03 MISSING OUTLINE: Outline v3 (cited as 'Outline v3:199-205' in the Ch7 hold) is only on the Grok Bot box. Will you export it into outlines/? (yes / no)",
+    "SQ-04 MISSING PLAN: the Ch7 plan proposal is at /workspace/worldbuilding/wolfgod/ch07_plan_proposal.md (sha256 f5c98444...d51528), not here. Is it approved, still a proposal, or scrapped? (approved / proposal / scrapped)",
+    "SQ-05 HELD LORE: Ch7 is on hold over lore questions tied to Outline v3:199-205. Neither the questions nor any answers are in the folder. Are they answered? (yes, and paste them / no)",
+    "SQ-06 MISSING APPROVALS: the approvals and World Builder checks (e.g. the Ch6 WB check, lines 10-18) are not synced. Do any decision IDs from them have to carry over? (yes / no)",
+    "SQ-07 MISSING REPORT: /workspace/exports/novel_progress_2026-11-07/wolf_sovereign_progress.md (+ .pdf) is not here. Do you need it imported before drafting? (yes / skip)",
+    "SQ-08 PROVENANCE: chapters/ Ch1-5 were imported from ch01_the_runt_v2.md and ch02_v2.md-ch05_v2.md (MANIFEST.md). Are these exactly the published texts? (yes / no)",
+    "SQ-09 NO PLANS FOUND: the writer will propose a plan per chapter in _pipeline/plans/ and stop for your approval. OK? (yes / no)",
+    "SQ-10 LENGTH: no source states a length. Ch1-5 run 3,145-3,459 words (median 3,352). Keep target 3,000 and minimum 2,600? (keep / give numbers)",
+    "SQ-11 'the way': Ch1-5 average 1.32 per 1k (0.60-2.23) against the default limit of 0.6; every chapter fails it. Keep 0.6 or set 1.5? (keep / 1.5)",
+    "SQ-12 'looked at': Ch2-5 run 1.27-2.39 per 1k (Ch1-5 average 1.44) against 1.2. Keep 1.2 or set 2.0? (keep / 2.0)",
+    "SQ-13 EM DASHES: Ch1-5 contain none, so I set the limit to 0 (default 1.5). Keep 0? (yes / no)",
+    "SQ-14 TYPOGRAPHY: Ch1-5 use only curly quotes (a straight quote now fails) and have no semicolons or exclamation marks (now a warning). Keep both? (yes / no)",
+    "SQ-15 REFRAIN CAPS: I capped three refrains at their Ch1-5 maximum per chapter: 'for a long time' 3, 'no word/name for' 3, 'could not read/tell' 2. Keep? (yes / no)",
+    "SQ-16 UNNAMED ADULTS: no adult has a name in Ch1-5, only a marker (the rough voice, the thin voice, the young wolf, the young nervous one, the gray-muzzled she-wolf, the white-patched male, his mother), so any new capitalized name now warns. Is that a rule? Did Ch6 name anyone? (rule / not a rule; list names)",
+    "SQ-17 PRONOUNS: the rough voice, the thin voice, the young nervous one and the mountain strangers are always 'it'; the young wolf and the white-patched male are 'he'. Deliberate? (yes / no)",
+    "SQ-18 HUMAN UNITS: Ch1-5 measure in lengths, paces and breaths, but say 'every inch' (Ch2), 'a week old at least' (Ch3) and 'an hour before' (Ch4). Allowed, or slips? (allowed / slips)",
+    "SQ-19 HUMANS: no humans, human objects or rank labels (alpha, leader) appear in Ch1-5, and drafts now warn on them. Do humans exist in this world? (yes / no / later)",
+    "SQ-20 WHO LEADS: the rough voice leads the march and picks the crossing, but the young wolf eats first (Ch4) and the pack defers to him (Ch3). Who leads? (rough voice / young wolf / keep it ambiguous)",
+    "SQ-21 CONFLICT: Ch2 says 'Every adult was there' at the giving and that the rough voice 'was the biggest wolf in the clearing', yet Ch3 introduces the young wolf, a pack member, as 'the biggest wolf he had ever seen'. Was the young wolf away (e.g. on patrol) during the giving? (yes / no)",
+    "SQ-22 SNOW: Ch5 has snow on the far bank and in the hollow, frost only on the near bank, and no snowfall on the page. Has the first snow fallen by the end of Ch5? It sets the 'before the snow' deadlines. (yes / no)",
+    "SQ-23 THE WEIGHT: Ash stayed standing under the mountain's weight (Ch2) but went down under the young wolf's (Ch3). Same force or two different ones? (same / different / secret)",
+    "SQ-24 NEW SKIN: is Burr's change in the bramble gully (Ch4) the 'new skin' the elders named in Ch1, and is Ash's heat under the ice (Ch5) his? (yes / no / not yet revealed)",
+    "SQ-25 THE GOD: 'Which god?' goes unanswered in Ch1 ('The god takes what climbs'). Must it stay unexplained in the prose? (yes / no)",
+    "SQ-26 SIDES: no side is ever given for Ash's torn ear, his bad forepaw or the young wolf's wounded shoulder. Do Ch6 or the story book fix one? (no / give sides)",
+    "SQ-27 ASH'S PAW: Ch5 leaves the forepaw turned in at the joint, and Ash thinks it will 'always ache like that, in the cold'. Permanent? (yes / no)",
+    "SQ-28 KIN: the litter's father is never mentioned. Is any adult (the young wolf, the rough voice, another) kin to the cubs? (no / say who)",
+    "SQ-29 POSSIBLE SLIP (Ch1): while she is still carrying the runt, 'She had gone back for it after him, at a run, and he had smelled it on her mouth when she caught up again.' The order of the carries doesn't add up. Intended newborn confusion, or a slip? (intended / slip)",
+    "SQ-30 PACK SIZE: at least nine adults appear by Ch3 (rough voice, thin voice, young nervous one, young wolf, mother, gray-muzzled she-wolf, white-patched male, two upper-slope hunters); Ch2 says only 'fewer than the trees'. How many adults, and is the young nervous one still with the pack in Ch5? (number; yes / no)"
+  ]
+}
