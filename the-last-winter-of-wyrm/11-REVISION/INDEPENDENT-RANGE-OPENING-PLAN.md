@@ -1,6 +1,6 @@
 # Independent-Range Opening — Mini-Arc Plan
 
-**Status:** PROPOSED PLAN; not future canon until drafted and reviewed  
+**Status:** ACTIVE MINI-ARC PLAN; Chapter 21 drafted and accepted; Chapters 22–25 remain proposals  
 **Starting authority:** End state of rebuilt Chapter 20 and INDEPENDENT-RANGE-ARC-BRIEF.md  
 **Chronology:** Begin in CR 623, first green after thaw, immediately after Chapter 20; do not import legacy CR 642 / age-30 chronology.
 
@@ -17,6 +17,13 @@ A young dragon has left the family range but has not yet earned a den or territo
 | 23 | Water Between Stones | Revisit and trace the runnel over a short route | Improve knowledge of where water can be followed; source and dry-season reliability remain unknown | Do not connect it to mapped runoff without evidence |
 | 24 | A Circuit of Cover | Explore a short foot-travel circuit linking shelter, water, and observed cover | Establish a provisional route, not a defended range | Keep within walking/climbing; no powered flight |
 | 25 | The First Return | Reassess shelter and resources after repeated use; a small-prey success may occur if earned | Decide whether the overhang is worth returning to, or whether another shelter must be sought | Do not force a successful hunt or declare a permanent den |
+
+## Progress — 2026-12-08
+
+- [x] Chapter 21 drafted as The Overhang's Edge.
+- [x] Legacy Chapter 21 archived; active Chapter 21 replaced with the CR 623 survival-first continuation.
+- [x] Chapter 21 reviewed and accepted; state and timeline updated.
+- [ ] Plan and draft Chapter 22 only after rechecking Chapter 21's exit state.
 
 ## Dependency and review gates
 
