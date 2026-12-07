@@ -13,13 +13,13 @@ A true magical dragon lives through an extraordinary multi-millennial life in a 
 
 ## Start here
 - [Manuscript chapters](07-CHAPTERS/README.md)
-- [Storytelling Bible](09-REVISION/STORYTELLING-BIBLE.md)
-- [First Twenty Revision Blueprint](09-REVISION/FIRST-20-REVISION-BLUEPRINT.md)
+- [Storytelling Bible](11-REVISION/STORYTELLING-BIBLE.md)
+- [First Twenty Revision Blueprint](11-REVISION/FIRST-20-REVISION-BLUEPRINT.md)
 - [Story book](02-STORY-BOOK.md)
 - [Dragon biology](04-DRAGON-BIOLOGY.md)
 - [Continuity ledger](08-CONTINUITY/CONTINUITY-LEDGER.md)
 - [Timeline](08-CONTINUITY/TIMELINE.md)
-- [Revision status](09-REVISION/EXPANSION-STATUS.md)
+- [Revision status](11-REVISION/EXPANSION-STATUS.md)
 
 ## Core creative rules
 No gods, divine intervention, reincarnation, game systems, levels, cheat skills, arbitrary power-ups, or humanoid transformation. Magic extends the dragon's natural lifespan but does not erase material needs, injury, fatigue, or mortality.
