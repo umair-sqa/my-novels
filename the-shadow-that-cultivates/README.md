@@ -31,12 +31,24 @@ The premise, lead, world identity, and cost-bearing shadow mechanic remain. The 
 - [Progression system](03-SHADOW-PROGRESSION-SYSTEM.md)
 - [Story architecture](04-STORY-ARCHITECTURE.md)
 - [Arc and volume roadmap](05-ARC-ROADMAP.md)
-- [Opening 20 chapter plan](06-OPENING-20-CHAPTER-PLAN.md)
+- [Initial opening plan (superseded)](06-OPENING-20-CHAPTER-PLAN.md)
+- [Complete structural audit, Chapters 1–45](12-STRUCTURAL-AUDIT-CH01-45.md)
+- [Rebuilt opening plan, Chapters 1–20](13-REBUILT-OPENING-PLAN.md)
+- [Fresh Chapter 1 draft](chapters/rebuild/chapter_01_v1.md)
 - [Character engines](07-CHARACTER-ENGINES.md)
 - [Mystery and reveal ledger](08-MYSTERY-AND-REVEAL-LEDGER.md)
 - [Continuity and canon decisions](09-CANON-AND-CONTINUITY.md)
 - [Drafting and chapter quality gate](10-DRAFTING-PROTOCOL.md)
 - [Legacy source and migration map](11-LEGACY-MIGRATION.md)
+
+## Current rebuild status
+
+- [x] Structural audit of Chapters 1–45
+- [x] Rebuilt opening plan for Chapters 1–20
+- [x] Fresh Chapter 1 draft (3,616 words; awaiting review)
+- [ ] Independent structural and continuity review of the new Chapter 1
+- [ ] Author approval before replacing the promoted Chapter 1
+- [ ] Chapter-by-chapter revision map for Chapters 2–23
 
 ## Working rules
 
