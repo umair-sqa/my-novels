@@ -33,28 +33,30 @@
 
 The continuous review is recorded in [First Twenty Developmental Review](FIRST-20-DEVELOPMENTAL-REVIEW.md). The active [First Twenty Revision Blueprint](FIRST-20-REVISION-BLUEPRINT.md) has been reconciled to the family-childhood manuscript.
 
-High-priority blockers:
-- Chapters 16–20 still require their developmental second pass; Chapters 11–15 have been revised and provisionally regression-reviewed.
-- The numerical growth/flight schedule in the legacy 180-year energy-budget file is unsafe for current canon. A manuscript-anchored reconciliation exists, but a coherent multi-millennial model is not yet selected.
-- The family-dungeon topology and observed-fauna registers now exist, but the topology has not yet been reconciled against the cartographic atlas; water-source relationships and tremor mechanism remain unknown.
-- The independent-range handoff is documented from the actual Chapter 20 endpoint, but shelter, water, prey circuit, and defensible territory remain unproven.
+Satisfied gate conditions:
+- Chapters 11–20 developmental second pass completed; batch regression for 11–15 and 16–20 plus consolidated first-twenty review recorded.
+- Hatchling emergence and injury/state records reconciled.
+- Cinderfall topology cross-checked against the local atlas at broad scale; unknown internal geometry and water-source links remain explicit.
+- Operational qualitative growth/flight envelope supports all demonstrated first-twenty capabilities and the restricted next arc. Numerical life-history values remain open.
+- Independent-range handoff begins from the actual Chapter 20 condition, not the discarded legacy state.
+
+Remaining unknowns that do not block the restricted survival arc: numerical growth curve, powered-flight age, adult dimensions, reproductive maturity, father/reproductive ecology, fauna taxonomy, tremor mechanism, exact internal dungeon geometry, and long-range territorial society.
 
 Continuity corrections:
 - Chapter 1's visible but unidentified pale intruder is recorded in the chapter state and ledger.
 - The broad-snout's Chapter 5 forefoot scrape is reconciled with Chapter 7 and kept distinct from the Chapter 14 bite.
 - Chapter 2 now anchors the third hatchling's emergence; the exact moment remains unknown.
-- The mother's Chapter 15 scale injury remains active at the end of that chapter. Its recovery state through Chapters 16–20 is still required.
+- The mother's Chapter 15 scale injury closes by Chapter 16 and remains as a pale-edged scar through Chapter 20; no functional limitation is observed.
 
-### Required next work
+### Next authorized work
 
-1. Apply the corrections above without changing canon.
-2. Complete the developmental second pass of Chapters 11–20, preserving their established events.
-3. Build the Cinderfall dungeon map and stabilise fauna/geology references.
-4. Define juvenile growth and flight progression for the multi-millennial lifespan.
-5. Plan the independent-range arc from the protagonist's actual Chapter 20 condition.
-6. Re-run developmental, continuity, causality, pacing, and serial-reading review across all twenty chapters.
+1. Plan a short survival-first independent-range batch from the Chapter 20 handoff.
+2. Test the temporary overhang, single-use runnel, local escape routes, and small-prey opportunities through on-page evidence.
+3. Keep all movement within walking, climbing, sensory learning, and short assisted gliding only when current and landing conditions are established.
+4. Review each small batch and update state, timeline, continuity, ecology, and open threads.
+5. Reconcile legacy chapters individually before reuse; do not carry forward their old dates, age, injuries, abilities, or setting assumptions.
 
-Only after the documented gate passes may drafting proceed beyond Chapter 20. The gate has now passed for a survival-first opening; later capability milestones require their own evidence and planning.
+The first-twenty gate has passed for this restricted continuation. It does not settle the numerical multi-millennial growth model or authorize later flight and maturity milestones.
 
 ## Remediation progress — 2026-12-08
 
