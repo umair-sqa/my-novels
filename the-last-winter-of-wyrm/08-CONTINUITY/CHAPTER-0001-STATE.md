@@ -1,42 +1,36 @@
 # Chapter 0001 — Continuity State
 
 **Chapter:** Under the Broken Shell  
-**Date:** CR 612, late thaw (exact day intentionally unspecified)  
+**Date:** CR 612, late thaw; exact day unspecified  
 **Age:** Hatching / day 0  
-**Location:** Cinderfall Wild Dungeon, lower thermal nursery chamber and adjoining narrow passage  
+**Location:** Cinderfall Wild Dungeon, occupied family nesting chamber  
 **POV:** Hatchling, close third-person
 
 ## Established on-page facts
 - The protagonist is a female thermal/lithic true-dragon hatchling.
-- She emerges from a viable egg in a damaged thermal nursery chamber.
-- A fault shift and partial collapse have damaged the nest and trapped or killed the guarding adult beneath a slab. The adult's exact identity/sex and the second parent's fate are not established.
-- The chamber contains a failing heat seam, mineral-heavy water, fibrous nest lining, shell fragments, and a narrow passage carrying warmer air.
-- A small pale cave animal approaches the nest; the hatchling attempts to catch it, is bitten/cut near the forelimb, and fails to capture it.
-- She eats at least two small insects / soft-bodied cave invertebrates from the nest and later from a glowing fungal pocket. Exact biomass is not measurable from prose.
-- Her wings and membranes are functional but delicate; the membrane catches briefly in a narrow passage. No lasting tear is established.
-- She leaves the nest chamber and curls beside a shallow pool in a warmer passage pocket.
-- She has not encountered the surface, humanoids, another dragon, or a named settlement.
+- She hatches in a warm, occupied nesting chamber.
+- Her mother is alive, present, and physically protects the nest.
+- Two siblings are present: one hatches shortly after the protagonist; the third egg is still cracking by the chapter's end.
+- The mother has dark overlapping scales, an amber eye, a large body, and a low chest rumble. Her scent is familiar to the hatchling from inside the egg.
+- The chamber has orange thermal seams, pale wall growths, a high ceiling, dripping water, and a shallow nest hollow.
+- A small movement is heard beyond the nesting chamber; no intruder is seen clearly and no attack occurs.
+- The protagonist has not encountered the surface, humanoids, another dragon, or a named settlement.
 
 ## Physical state at chapter end
-- Newly hatched; nominal planning baseline 1.2 kg / 1.4 m wingspan, not stated in prose.
-- Exhausted, mildly hungry, with a small superficial wound near the forelimb/wrist membrane.
-- No confirmed fracture, serious membrane injury, or breath discharge.
-- Resting in a warm hollow beside a shallow pool; no permanent den established.
+- Newly hatched; limbs and wing membranes are damp and poorly coordinated.
+- No lasting wound is established.
+- She has breathed air, tasted torn egg membrane, and begun responding to the mother's scent, touch, posture, and vocalisation.
+- She sleeps in the family nest with her siblings beneath the mother's protective position.
 
 ## Knowledge state
-- Sensory knowledge only: warmth, airflow, smells, vibration, small prey, the nest, and the adult scent.
-- No abstract understanding of parent death, geology, dungeon structure, or danger categories.
-- She is not aware of calendar time, age, or humanoid institutions.
+- Sensory knowledge only: warmth, airflow, smells, vibration, shell, nest, mother, siblings, and movement beyond the chamber.
+- No abstract understanding of parenthood, family structure, geological processes, danger categories, or calendar time.
+- She has no human language, names, or institutional knowledge.
 
-## New continuity items to carry forward
-1. The old nest chamber is damaged and may be further destabilized.
-2. The adult body remains under the slab unless a later collapse or scavenger activity changes its condition.
-3. The hatchling has found a warm pool pocket with glow-growth and small invertebrates.
-4. The narrow connecting passage is cramped; wing membranes can catch on protrusions.
-5. A small pale cave predator/scavenger has smelled and approached the nest. Its species remains unnamed pending fauna reference verification.
-6. Forelimb superficial wound: monitor healing, infection risk, and whether it affects crawling/climbing.
-7. No breath use in chapter 1.
-
-## Audit notes
-- Chapter uses no humanoid exposition or unearned dragon knowledge.
-- The exact calendar day, species names, prey weight, and adult's fate remain unspecified to avoid unsupported precision.
+## Continuity items
+1. The mother is alive and active; do not revert to the orphaned-hatchling premise.
+2. Two siblings are present; their distinct behaviours should be developed consistently.
+3. The family nest is occupied and protected, but the wider dungeon is not entirely safe.
+4. The small movement beyond the chamber remains unidentified and should not be overplayed unless it becomes relevant.
+5. The mother has not been injured in Chapter 1.
+6. No breath use or reliable hatchling weapon is established.
