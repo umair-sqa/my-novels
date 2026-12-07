@@ -1,24 +1,52 @@
 # Timeline — Crownfold Reckoning
 
-**Reference:** [44 — Calendar](../44-CALENDAR-CHRONOLOGY-AND-MEASUREMENT.md) and [47 — History](../47-HISTORY-AND-180-YEAR-CHRONOLOGY.md).
+**Active scope:** Rebuilt Chapters 1–20.  
+**Long-life canon:** The protagonist's natural lifespan is at least 3,000 years.  
+**Superseded:** The orphaned-hatchling opening, former age-three surface transition, former CR 612–641 opening chronology, and former CR 612–792 / 180-year life chronology.
 
-| Date / relative time | Event | Participants | Chapter | Status |
-|---|---|---|---|---|
-| CR 610–611 | Egg develops in a thermally stable chamber; Cinderfall fault instability increases | Protagonist, guarding parent | Before 1 | SELECTED WORKING CANON |
-| Final incubation, CR 611–612 | Fault shift and partial collapse destroy nest; guarding parent killed or trapped; one viable egg survives | Protagonist, guarding parent | Before 1 | SELECTED WORKING CANON |
-| CR 612 | Protagonist hatches in the Cinderfall Wild Dungeon | Protagonist | 1 | PLANNED |
-| CR 612–615 | Hatchling feeds on cave fauna, eggs, small vertebrates, fish, and carrion; nursery becomes insufficient | Protagonist, cave fauna | 1–10 | PLANNED |
-| CR 616–641 | Juvenile and subadult growth; surface range expands; flight and hunting develop | Protagonist, Cinderfall fauna | 11–20 | PLANNED |
-| CR 642–656 | Adult territorial range forms; local human contact intensifies | Protagonist, neighbouring predators, settlements | 21–30 | PLANNED |
-| CR 645 | Cinderfall incidents prompt formal survey proposal | Rhyven March, CSDC, local residents | 25–26 | PLANNED |
-| CR 647 | CSDC survey teams map accessible passages | CSDC, local officials | 26 | PLANNED |
-| CR 649 | Rhyven March grants limited 12-year Cinderfall operating charter | March authority, CSDC, local council | 27 | PLANNED |
-| CR 651 | First deliberate raid against chartered operation; dragon is wounded | Protagonist, CSDC personnel | 28 | PLANNED |
-| CR 657–737 | Prime territorial era; repeated raids, changing settlements, accumulated injuries | Protagonist, guilds, settlements | 31–45 | PLANNED |
-| CR 738–762 | Senescence becomes increasingly consequential; range gradually contracts | Protagonist | 46–49 | PLANNED |
-| CR 767–777 | Hunter's archive and field research begin | Teren Vale, archivists, specialists | 50–51 | PLANNED |
-| CR 782 | Costly test expedition establishes some of the dragon's remaining capabilities | Teren Vale's predecessors and team | 51–52 | PLANNED |
-| CR 790–791 | Dragon's range contracts toward familiar warm refuges | Protagonist | 52–53 | PLANNED |
-| CR 792 | Final confrontation, death, and ecological succession | Protagonist, final expedition, scavengers | 54–58 | PLANNED |
+| Date / relative time | Dragon age | Event | Chapter |
+|---|---:|---|---:|
+| CR 612, late thaw | 0 | Protagonist hatches in an occupied family nest; mother is present; two siblings are part of the clutch | 1 |
+| CR 612, days 1–3 | Days | Begins recognising mother's and siblings' scents, rhythms, and movements | 2 |
+| CR 612, days 4–7 | Days | Learns to share nest warmth amid sibling competition | 3 |
+| CR 612, about two weeks | Weeks | First soft-prey meal; mother regulates access and keeps young from outer chamber | 4 |
+| CR 612, about two months | Months | Mother leaves to hunt; young test the limits of the nest; broad-snout returns with a shallow nose scratch | 5 |
+| CR 612, about three months | Months | Mother introduces lower thermal pool; protagonist catches a small crustacean | 6 |
+| CR 612, about five months | Months | Long-bodied plated cave intruder tests the pool chamber; mother drives it away | 7 |
+| CR 612, about eight months | Months | Geological tremor; mother uses evacuation call; family reaches side chamber | 8 |
+| CR 613 | ~1 | Protagonist explores nearby gallery and finds a small insect feeding pocket | 9 |
+| CR 614 | ~2 | Pool level falls; mother shifts nest and restores water flow by moving a slab | 10 |
+| CR 615 | ~3 | Familiar passage narrows; family learns an alternate route to a stream chamber | 11 |
+| CR 616 | ~4 | Mother demonstrates patient hunting and concealment | 12 |
+| CR 617 | ~5 | Smaller sibling becomes trapped in chimney; protagonist helps it descend | 13 |
+| CR 618 | ~6 | Broad-snout receives a shallow forefoot bite after rushing a burrower | 14 |
+| CR 619 | ~7 | Surface-ranging predator enters outer galleries; mother drives it out and receives a shallow scale injury | 15 |
+| CR 620 | ~8 | Protagonist contributes to first coordinated family hunt | 16 |
+| CR 621 | ~9 | Protagonist completes a short controlled glide using rising air | 17 |
+| CR 622 | ~10 | Poor prey season pushes family into outer hunting grounds | 18 |
+| CR 622 | ~10.5 | Broad-snout disperses from family territory; protagonist remains with mother and smaller sibling | 19 |
+| CR 623 | ~11 | Mother escorts protagonist to western escarpment; protagonist begins independent life beyond family range | 20 |
 
-The exact dates of individual scenes remain subject to chapter planning. The dragon's age, the calendar year, and political chronology must not be conflated.
+## Current chronology endpoint
+
+At the end of Chapter 20:
+- The protagonist is approximately eleven years old.
+- She is an independent young dragon, not a fully mature adult.
+- She has achieved short controlled gliding but has not demonstrated sustained powered flight.
+- She is outside the family dungeon on the western escarpment, sheltering beneath a temporary overhang.
+- Her mother and smaller sibling remain in the family dungeon.
+- Her broad-snout sibling has dispersed through another route.
+- The next arc must establish independent hunting, safe shelter, flight development, and the first durable territory.
+
+## Future chronology
+
+The chronology after CR 623 is intentionally OPEN. It must be designed around:
+- a natural lifespan of at least 3,000 years;
+- a revised magical growth and senescence model;
+- separate milestones for territorial independence, physical maturity, and reproductive maturity;
+- multiple civilizational eras and generations;
+- long-term ecological and geological change;
+- recurring characters and institutions whose continuity is historically plausible;
+- a final ending earned by the full life history rather than inherited from the former 180-year draft.
+
+Do not reuse dates, ages, or events from the old 58-chapter chronology without explicit recalculation.

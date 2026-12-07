@@ -1,72 +1,95 @@
-# Continuity Ledger
+# Continuity Ledger — Family Childhood Rebuild
 
-- Draft chapters completed: 0
-- Current life stage: Hatchling — not yet drafted
-- Protagonist: female thermal/lithic true dragon
-- Hatch year: CR 612
-- Planned death: CR 792, approximately age 180
-- Current age, mass, health, location, energy state, den, and territory in prose: Not established; no chapters drafted.
+**Authority:** Revised Story Bible, Dragon Biology, Storytelling Bible, and on-page manuscript  
+**Current manuscript scope:** Rebuilt Chapters 1–20  
+**Status:** First prose rebuild complete; continuous developmental review still required
 
-## Biology — planning baseline
-| Attribute | Current value | Status |
-|---|---|---|
-| Species | One true-dragon species with regional elemental ecotypes | SELECTED WORKING CANON |
-| Sex / ecotype | Female / thermal-lithic | SELECTED WORKING CANON |
-| Body plan | Four limbs; winged forelimbs; quadrupedal ground locomotion | SELECTED WORKING CANON |
-| Adult mass / wingspan | 100–140 kg / 12–14 m; midpoint 120 kg / 13.5 m | SELECTED WORKING CANON |
-| Hatch mass / wingspan | 1.2 kg / 1.4 m | SELECTED WORKING CANON |
-| Typical lifespan | 160–190 years; protagonist about 180 | SELECTED WORKING CANON |
-| Breath | Incendiary aerosol; 8–12 m; 1–2 second bursts; 2–3 before depletion | SELECTED WORKING CANON |
-| Incubation / clutch | 14–18 months / 1–2 eggs | SELECTED WORKING CANON |
-| Parental care | Nest guarding and 2–4 years post-hatching | SELECTED WORKING CANON |
-| Wing condition | Intact at hatching; development tracked in chapter plans | OPEN until drafted |
-| Breath reserves | Limited; recovery takes days after heavy use | SELECTED WORKING CANON |
-| Injuries / scars | None established at hatching | OPEN until drafted |
+## Current canon
 
-## World and political baseline
-| Item | Selected value |
-|---|---|
-| World | Vaelora |
-| Continents | Avarn, Kharad, Mereth, Theryn, Ostel |
-| Avarn powers | Kingdom of Ordel, Rhyven March, Veyrun Free Cities, Greenward Concord, Stonevein League |
-| Cinderfall settlements | Hearthmere, Brackenford, Ashbarrow, Reedwater |
-| Dungeon operator | Crownspine Survey and Delvers' Company (CSDC) |
-| Calendar | Crownfold Reckoning; 360-day civil year with correction day |
-| Story dates | Hatching CR 612; death CR 792 |
+- Protagonist: female true dragon, thermal/lithic magical ecotype.
+- Body plan: four limbs; two hindlimbs and two winged forelimbs; quadrupedal ground movement.
+- Intelligence: extraordinary but non-human, grounded in sensation, learning, memory, and embodied prediction.
+- Longevity: natural lifespan of at least 3,000 years. Magical longevity slows ageing but does not grant immortality or erase material needs, injury, disease, fatigue, or death.
+- Hatching: CR 612, late thaw, in the occupied family nesting chamber of the Cinderfall Wild Dungeon.
+- Family: mother is alive, present, and actively raises the protagonist. The protagonist has two siblings. The mother remains in the family dungeon after the protagonist's departure.
+- Father: reproductive role, identity, presence, and involvement remain OPEN. Do not assume he is dead or absent.
+- Family home: naturally formed Cinderfall Wild Dungeon, occupied and defended by the mother. It contains a thermal nesting chamber, lower pool, prey-bearing passages, resting chambers, hunting galleries, a wind chimney, and outer territorial approaches.
+- Dispersal: protagonist leaves at approximately age 11, CR 623. This marks independent territorial life, not full adulthood.
+- Sibling dispersal: the broad-snout sibling leaves first at approximately age 10.5, CR 622. The smaller, narrow-headed sibling remains with the mother at the end of Chapter 20.
+- No gods, divine intervention, reincarnation, game systems, levels, humanoid transformation, or arbitrary power-ups.
 
-## Timeline anchors
-| Relative time | Event | Dragon age | Chapter |
-|---|---|---:|---|
-| Final incubation | Fault shift and chamber collapse; guarding parent killed or trapped | Egg | Before 1 |
-| Hatching | Protagonist emerges | 0 | 1 |
-| Nursery departure | Cave prey supply no longer meets growth needs | About 3 | 9–11 |
-| Adult range formation | Stable core den and seasonal routes develop | 30–44 | 21–30 |
-| Prime begins | Peak adult condition | About 45 | 31 |
-| Senescence | Recovery, joints, and flight performance gradually decline | 126–150 | 46 onward |
-| Hunter archive | Records and field study accumulate | 155–165 | 50 |
-| Final confrontation | Prepared expedition exploits accumulated limitations | About 180 | 54–58 |
+## Family members — on-page distinctions
 
-## Territory and ecology — planning baseline
-| Region | Food / resources | Hazards / competitors | Status |
-|---|---|---|---|
-| Cinderfall adult range | 224.5 t standing prey biomass; 37 t annual edible prey production | 14 wolves, about 7 lynx, 2 cliff wyverns, mesopredators, winter bottlenecks | SELECTED WORKING CANON |
-| Cinderfall Wild Dungeon nursery | 180–250 kg/year edible small-fauna production | Flood, collapse, cave snakes, ember stoats, gas pockets | SELECTED WORKING CANON |
+- **Mother:** large dark-scaled dragon with an amber eye; protective, observant, and economical in movement. Uses different vocalisations for gathering, stopping play, warning, and evacuation. Hunts, patrols, manages access to dangerous passages, and gradually allows independence. A shallow scale injury on one forelimb occurs during Chapter 15; healing is not yet explicitly tracked.
+- **Broad-snout sibling:** physically heavier and forceful; tends to lunge first and test obstacles directly. Receives a shallow bite to a forefoot in Chapter 14, recovers over several days, and disperses first in Chapter 19.
+- **Smaller sibling:** narrow-headed, agile, curious, and drawn to cracks and climbing routes. Climbs into the wind chimney in Chapter 13 and is helped down by the protagonist. Remains in the family nest at Chapter 20.
+- **Protagonist:** increasingly patient and observant; learns to wait for prey, read routes and airflow, and contribute by positioning rather than relying on strength. Develops a short controlled glide in Chapter 17. Leaves the family range at age eleven.
 
-## Named human and nonhuman cast
-See [53 — Cinderfall People and Organizations](../53-CINDERFALL-PEOPLE-AND-ORGANIZATIONS.md). Names and roles are selected working canon; no character has yet appeared in drafted prose.
+These are observed tendencies, not immutable personality labels. Future chapters may complicate or change them through experience.
 
-## Hoard
-| Object | Acquisition | Function | Location | Condition |
-|---|---|---|---|---|
+## Chapter chronology and established events
 
-Populate after chapter plans or drafts establish objects. Do not invent a complete hoard inventory in advance.
+| Chapter | Date / age | Established events |
+|---:|---|---|
+| 1 | CR 612, hatching | Hatches in the occupied nest; mother is present; another egg hatches nearby; two siblings are alive; a small movement beyond the chamber hints at external danger |
+| 2 | CR 612, days 1–3 | The hatchling begins distinguishing the mother's and siblings' rhythms, scents, and proximity |
+| 3 | CR 612, days 4–7 | The young compete for the warmest hollow; mother manages access without harming them |
+| 4 | CR 612, about two weeks | First soft prey meal; mother regulates feeding and blocks access to the outer chamber |
+| 5 | CR 612, about two months | Mother leaves to hunt; broad-snout approaches a passage and returns with a shallow nose scratch; mother returns with prey and guards the entrance |
+| 6 | CR 612, about three months | Mother introduces the lower thermal pool; protagonist catches a small crustacean; brief submersion causes coughing but no lasting injury |
+| 7 | CR 612, about five months | A long-bodied plated cave intruder enters the pool chamber; mother drives it away; no hatchling is injured |
+| 8 | CR 612, about eight months | A geological tremor damages the nest area; mother uses a double evacuation call; all three young reach a safer side chamber; a new wall crack carries warm air |
+| 9 | CR 613, about one year | Mother permits the protagonist into a nearby gallery; protagonist finds and feeds in a small insect pocket; broad-snout cannot fit through the narrow opening |
+| 10 | CR 614, about two years | Pool level falls as the inflow narrows; mother shifts the nest and moves a slab to restore water flow; fish scatter and the family retains access |
+| 11 | CR 615, about three years | A slab blocks a familiar passage; mother leads the young through an alternate route to a new stream chamber; another tremor causes dust fall but no injury |
+| 12 | CR 616, about four years | Mother demonstrates patient hunting and concealment; hatchlings observe prey movement and the value of waiting |
+| 13 | CR 617, about five years | Smaller sibling climbs into a chimney and becomes trapped; protagonist helps it descend; no lasting injury established |
+| 14 | CR 618, about six years | Broad-snout rushes a burrower and receives a shallow forefoot bite; mother drives the burrower away; sibling recovers over several days |
+| 15 | CR 619, about seven years | A long-legged, pale-maned surface predator enters the outer galleries; mother drives it out and reinforces a lower opening; mother receives a shallow forelimb scale injury |
+| 16 | CR 620, about eight years | First coordinated family hunt; protagonist helps turn a cave grazer toward the mother's strike; foreleg is struck but no lasting injury is established |
+| 17 | CR 621, about nine years | Protagonist reaches the wind chimney and completes a short controlled glide using rising air; hard landing causes temporary hip pain, with no lasting injury established |
+| 18 | CR 622, about ten years | Prey becomes scarce in inner galleries; family shifts to outer hunting grounds; young contribute more actively to hunting |
+| 19 | CR 622, about ten and a half years | Broad-snout disperses through the left-hand passage after detecting another dragon's distant scent; mother permits departure; protagonist remains with mother |
+| 20 | CR 623, about eleven years | Mother escorts protagonist to the western escarpment; protagonist leaves the family territory and rests beneath a temporary overhang; mother returns to the dungeon; smallest sibling remains |
 
-## Human knowledge
-| Group / person | Known facts | Misconceptions | Last update |
-|---|---|---|---|
-| Cinderfall residents | Local losses, tracks, altered animal movement | Cause and size initially uncertain | Pre-survey |
-| CSDC | Surveyed dungeon passages, ward incidents, raid damage | Early range and intelligence estimates incomplete | CR 647 onward |
-| Late archive | Multi-generational reports and physical evidence | Records conflict and contain bias | CR 767 onward |
-| Final expedition | Inferred routes, age-related limitations, breath costs | Cannot know the dragon's private thoughts or exact physiology | CR 792 |
+## Protagonist condition at end of Chapter 20
 
-After each drafted chapter, replace planning-only values with what actually happens in the text. Never silently erase history.
+- Age: approximately eleven years.
+- Development: independent young dragon, not full adult; growth, physical maturity, and reproductive maturity remain separate and incompletely modelled.
+- Flight: can perform a short controlled glide using rising air; powered flight and long-distance flight are not yet established.
+- Injuries: no persistent injury established. The Chapter 17 hip impact causes temporary pain only.
+- Feeding: catches small crustaceans, insects, and contributes to a family hunt of a cave grazer. Independent large-prey hunting is not yet established.
+- Knowledge: knows the family dungeon's nesting chamber, pool, inner galleries, alternate route, hunting galleries, wind chimney, and escarpment exit through sensory experience. Does not understand the wider basin or humanoid geography.
+- Current location: temporary sheltered overhang on a lower shelf of the western escarpment, outside the mother's core range. This is not yet a permanent den.
+- Family: mother and smaller sibling remain in the family dungeon; broad-snout sibling has dispersed. No reunion has occurred yet.
+
+## Geography and ecology established in Chapters 1–20
+
+- Family nest: thermal nesting chamber in the Cinderfall Wild Dungeon.
+- Lower thermal pool: warm water, fish, crustaceans, and a narrow inflow crack.
+- Inner galleries: insect-bearing cracks, pale growths, and small cave fauna.
+- Side chamber: safer refuge used during a geological tremor.
+- Dry streambed: route used for hunting a small cave grazer.
+- Blocked passage: a slab narrows a known route; an alternate gallery leads to a stream chamber.
+- Wind chimney: rising air connects upper galleries to a ledge; permits a short glide to a lower shelf.
+- Outer hunting grounds: prey becomes less reliable during the cold season.
+- Western escarpment: exit from the family dungeon and first threshold to independent territory.
+- Creatures: insects, small crustaceans, fish, small cave grazers, a long-bodied plated cave intruder, a burrowing cave animal, and a long-legged pale-maned surface predator. Species taxonomy remains OPEN.
+
+## Superseded material
+
+Do not carry forward the orphaned-hatchling sequence, dead guarding parent, abandoned nest, scale retrieved from a dead adult, age-three surface exit, wolf-pack encounter, horned grazer injury, left-wing scar, Basalt Den at age 29, or the former CR 612–641 event sequence. Those events belonged to the discarded opening draft.
+
+## Open continuity questions
+
+1. Establish the mother's forelimb scale injury healing and any lasting effect.
+2. Design the dragon reproductive system and decide the father's role before introducing him or asserting absence.
+3. Name and biologically define the recurring cave and surface creatures in the ecology register.
+4. Build the Cinderfall dungeon map with elevation, water flow, thermal zones, and routes.
+5. Design the multi-millennial growth curve, flight milestones, adult dimensions, reproductive maturity, and senescence.
+6. Establish how the protagonist finds a durable independent range and den after Chapter 20.
+7. Decide when and how she may revisit the family dungeon and reunite with her mother or siblings.
+
+## Continuity review rules
+
+After every chapter batch, check age/date, body condition, family relationships, injury, food and rest, location and route, weather/season, learned behaviour, creature ecology, and what the dragon can plausibly know. Do not add human knowledge to the dragon's viewpoint. Update this ledger only from events actually established in the manuscript.
