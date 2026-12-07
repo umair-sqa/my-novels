@@ -1,0 +1,653 @@
+[
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/CHANGELOG.md",
+  "original": "/workspace/worldbuilding/wolfgod/CHANGELOG.md",
+  "sha256": "0de05544bb170dc2842370899a029ae418ef9fb84da10d038ec49214af286b6f",
+  "bytes": 14056,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/REV-1_mobility.md",
+  "original": "/workspace/worldbuilding/wolfgod/REV-1_mobility.md",
+  "sha256": "b8c01692077318c8b025621222d0cb0747f30e080b5cd12c7862ff59c1875731",
+  "bytes": 8309,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/book1_outline_check.md",
+  "original": "/workspace/worldbuilding/wolfgod/book1_outline_check.md",
+  "sha256": "0129575ffbde8052cbf9a72795105e6c8f130781b55e169fbe5e95fd7a5d2f8b",
+  "bytes": 11082,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/book1_outline_draft.md",
+  "original": "/workspace/worldbuilding/wolfgod/book1_outline_draft.md",
+  "sha256": "f09e5b8898be592b641344658c157c729fed08ac68bd67678b05da194b222e5e",
+  "bytes": 37314,
+  "status": "labels appearing in file text: CANON/DRAFT/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/book1_outline_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/book1_outline_v2.md",
+  "sha256": "d1b13f239210b4c2d229badfa9852b49a8a5c090165005f0e8cf4c6b322faa8c",
+  "bytes": 38765,
+  "status": "labels appearing in file text: CANON/DRAFT/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/book1_outline_v3.md",
+  "original": "/workspace/worldbuilding/wolfgod/book1_outline_v3.md",
+  "sha256": "deecd7b5c95f84b8a97d619e5f5445322c77f8ffa6db0715b93e6a4a5162aa04",
+  "bytes": 42847,
+  "status": "labels appearing in file text: CANON/DRAFT/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/book1_outline_v3.md.bak_20261031_2306",
+  "original": "/workspace/worldbuilding/wolfgod/book1_outline_v3.md.bak_20261031_2306",
+  "sha256": "d64e1f4db53f1b8d5ac964ccbf3f36f4b2b867074b3713b02ad04cf81696a505",
+  "bytes": 42356,
+  "status": "labels appearing in file text: CANON/DRAFT/PROPOSAL (mixed labels; per-section, see file) [HISTORICAL BACKUP]"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch01_plan.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch01_plan.md",
+  "sha256": "24c50521b2e9b39e180685c0b089912c7e0864a4c65edb3d2c60bad59431d9a5",
+  "bytes": 10927,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch01_plan.md.bak_20261031_2306",
+  "original": "/workspace/worldbuilding/wolfgod/ch01_plan.md.bak_20261031_2306",
+  "sha256": "7b2c6862f76ce547dc25b9e3f3643df4255f3f748493823f7e759dda0336ceaa",
+  "bytes": 10994,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file) [HISTORICAL BACKUP]"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch01_plan_check.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch01_plan_check.md",
+  "sha256": "2eb50b31c21711fa1b2e861a0399dc92e64ed41502d5bba2506c90c1f921dac7",
+  "bytes": 3812,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch02_plan.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch02_plan.md",
+  "sha256": "ac2884b11e4990b364dc714ec4eb5ff0d1228ee1df91f6a4894b7f75866543a0",
+  "bytes": 13854,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch02_plan.md.bak_20261031_2315",
+  "original": "/workspace/worldbuilding/wolfgod/ch02_plan.md.bak_20261031_2315",
+  "sha256": "3f64ba44f43adb88f7b8287aa60b23732d2a952a38059ebc6d31884ec72ad9f9",
+  "bytes": 13833,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file) [HISTORICAL BACKUP]"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch02_plan_check.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch02_plan_check.md",
+  "sha256": "421bbaf1ad0fa981b98b9c46207bf2853dfdbdfbc070847b1acc4696d1ec3235",
+  "bytes": 4630,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch03_notes.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch03_notes.md",
+  "sha256": "b0e5b172716ccb77628380a825e3d8f6d180712472034e0ffbd92a486b89aea0",
+  "bytes": 8290,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch03_plan.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch03_plan.md",
+  "sha256": "3cb8d90a169fff34c4133dd3cd1f9e8564caa1ce85515857241f1b61b209eb22",
+  "bytes": 11933,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch03_plan.md.bak_20261102",
+  "original": "/workspace/worldbuilding/wolfgod/ch03_plan.md.bak_20261102",
+  "sha256": "16106e37ef671a46818839d350a61a141615667920d941ff2fab435b74f1d515",
+  "bytes": 11048,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file) [HISTORICAL BACKUP]"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch03_plan_check.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch03_plan_check.md",
+  "sha256": "96bc2fdda67c0da6a352cef7c806f0a9ea873686ab1b24c9b0c30334ebe4629d",
+  "bytes": 6854,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch03_v1_to_v2.diff",
+  "original": "/workspace/worldbuilding/wolfgod/ch03_v1_to_v2.diff",
+  "sha256": "988957d603f15184cd86bbe15cd6241f99cc43332a0b0f42aa4b3022f29ea4ad",
+  "bytes": 8585,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch04_notes.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch04_notes.md",
+  "sha256": "7181b2edc13166bdf5c137941264b1e394ee88dd62467e57bd00b32a6b897f13",
+  "bytes": 7333,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch04_plan.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch04_plan.md",
+  "sha256": "7064b986bc00c408652f4d0be54e047f5e3cc67803e2caa5da55b62030f43173",
+  "bytes": 12726,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch04_plan_check.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch04_plan_check.md",
+  "sha256": "c9cf2302a222dda86a54675ede99f5b6e678b8c341023f9ebf1f31857a25f0e8",
+  "bytes": 8641,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch04_plan_check.md.bak_20261102_2120",
+  "original": "/workspace/worldbuilding/wolfgod/ch04_plan_check.md.bak_20261102_2120",
+  "sha256": "dd827887169744da22c0d6a075110eff85f35db166563f8a249161f4ec37fc8c",
+  "bytes": 7219,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file) [HISTORICAL BACKUP]"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch04_v1_to_v2.diff",
+  "original": "/workspace/worldbuilding/wolfgod/ch04_v1_to_v2.diff",
+  "sha256": "1fee91c032c6f62004837d8e54464b9c570bf0fe9d99bdd514a321cf62f4554d",
+  "bytes": 3804,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch05_notes.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch05_notes.md",
+  "sha256": "42a6c0ad5af0dbe43d9765a8a6ad5a585ae95394f33a5f702c8dbb05c2fa0d5c",
+  "bytes": 2787,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch05_plan.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch05_plan.md",
+  "sha256": "1a535c90d2e28a59fb19678b173c0f531d259a61f4b1d5c10077d21a37389c2e",
+  "bytes": 5605,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch05_plan_check.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch05_plan_check.md",
+  "sha256": "ad136c7c3f59367645aca98990c4842e453b0a165131f57aa771e74a5bec7c83",
+  "bytes": 2150,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch05_v1_to_v2.diff",
+  "original": "/workspace/worldbuilding/wolfgod/ch05_v1_to_v2.diff",
+  "sha256": "86a267b058c0aa218c06a2cda6af2d486d255dbc3ff4a5ba9ec16bd0b8127b65",
+  "bytes": 7817,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch06_notes.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch06_notes.md",
+  "sha256": "35309f413f189d59026cd589975fd8ec121e0a11594da11344ef3416199b5c98",
+  "bytes": 2426,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch06_plan.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch06_plan.md",
+  "sha256": "00057bc0607eb8427b7377040abdb6dec30e22c5553b80676b04d822dbeaacc3",
+  "bytes": 7539,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch06_plan_check.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch06_plan_check.md",
+  "sha256": "77de047b0b63009994cf4328bf04dfe41c59abf60f89ccdb593c0faa77c4d360",
+  "bytes": 2554,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch06_selfcheck.py",
+  "original": "/workspace/worldbuilding/wolfgod/ch06_selfcheck.py",
+  "sha256": "7baaa95be0dcb954ee9a6de577fd8516a8c798e32b288a2b9ff141e134a1c055",
+  "bytes": 1954,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch06_v1_to_v2.diff",
+  "original": "/workspace/worldbuilding/wolfgod/ch06_v1_to_v2.diff",
+  "sha256": "f3f28ab7dec07e7bee479eb75dc9f3d6f8b6cf22fa3cb122ba9407fdcdc59ffa",
+  "bytes": 32846,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/ch07_plan_proposal.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch07_plan_proposal.md",
+  "sha256": "f5c98444c0742e062565fdeec2e1f70dce2043c455c743be4966cf17d8d51528",
+  "bytes": 3662,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/foreshadowing.md",
+  "original": "/workspace/worldbuilding/wolfgod/foreshadowing.md",
+  "sha256": "12efd6c4d00ae9878917a3c296581c4a885731324d75f9ebc006e16cf68f2454",
+  "bytes": 2895,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/open_questions.md",
+  "original": "/workspace/worldbuilding/wolfgod/open_questions.md",
+  "sha256": "ea8a8209121bab3c280d3469ac708492b0a11478f043f7e7525eb56e60d17ccb",
+  "bytes": 17163,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/proposals_q1-20.md",
+  "original": "/workspace/worldbuilding/wolfgod/proposals_q1-20.md",
+  "sha256": "a5f0a8614fb814e3f67ed4cd63943825c72c10887a104d315243a44cc00dce0a",
+  "bytes": 27326,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/rank_capability_table.md",
+  "original": "/workspace/worldbuilding/wolfgod/rank_capability_table.md",
+  "sha256": "dd7da06643edcbc71805d7863bd8b05e4b8ce2837c6128e502e68953ff0d0f02",
+  "bytes": 3612,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/rank_mechanics.md",
+  "original": "/workspace/worldbuilding/wolfgod/rank_mechanics.md",
+  "sha256": "13aec3559fc1520763998c2433c586715ae3a42a2e8cb648d78ab7bf205b262c",
+  "bytes": 9599,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/rules_sheet.md",
+  "original": "/workspace/worldbuilding/wolfgod/rules_sheet.md",
+  "sha256": "f366bcfeaa7fe2b64b6ea13b52d5097c434abfab597d74bf9f30b140d44b9f91",
+  "bytes": 8579,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/rules_sheet.md.bak_20261031",
+  "original": "/workspace/worldbuilding/wolfgod/rules_sheet.md.bak_20261031",
+  "sha256": "e61e296376bb4b59a650961b9602ed362ffb2e13c59a619795b7d4bd8d5feff3",
+  "bytes": 4386,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file) [HISTORICAL BACKUP]"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/story_book.md",
+  "original": "/workspace/worldbuilding/wolfgod/story_book.md",
+  "sha256": "58e4e7db7fc9ab4b0dbd2311c9be59dc187248d81073175b464c4ee04be13e77",
+  "bytes": 23974,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/story_book.md.bak_20261031",
+  "original": "/workspace/worldbuilding/wolfgod/story_book.md.bak_20261031",
+  "sha256": "15bce846e0320954e4d49f6492bc6aa350b9f435c6b0535d5d16c32f7a9af398",
+  "bytes": 16160,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file) [HISTORICAL BACKUP]"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch01_notes.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch01_notes.md",
+  "sha256": "134bf08a828a97a51662593fbf43786cce2186e50a97e3efe644f13e7d26549b",
+  "bytes": 2776,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch01_the_runt.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch01_the_runt.md",
+  "sha256": "082de4e80d720ae2a06c1edbb8269244156e6ba3f3c76157170837e6c03a7fe3",
+  "bytes": 18107,
+  "status": "SUPERSEDED VERSION (superseded by v2 per approvals log); UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch01_the_runt_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch01_the_runt_v2.md",
+  "sha256": "d61c1d7c9387bb9b3ae280185d517fddfc4df6003d0a638b7ad5a3416b613058",
+  "bytes": 18391,
+  "status": "CURRENT CHAPTER \u2014 Ch1 v2: Editor PASS + Beta diff PASS (approvals log); live per 7 Nov progress export (6 chapters published) (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch02_notes.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch02_notes.md",
+  "sha256": "e8c06aec8f4a7443c2b20f5587f0d41ebbd21382cc310ad5808c35894114dfb7",
+  "bytes": 3232,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch02_v1.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch02_v1.md",
+  "sha256": "d014a706ab9d41f2745400e53dfe9e2e974eccf5be9b0f98b43c3abca6e08845",
+  "bytes": 16366,
+  "status": "SUPERSEDED VERSION (superseded by v2 per approvals log); UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch02_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch02_v2.md",
+  "sha256": "528d3b93b2878e90c7c30621031647296fab7bf84dd978d4919d1e4beca6520f",
+  "bytes": 16454,
+  "status": "CURRENT CHAPTER \u2014 Ch2 v2: Editor PASS + Beta diff PASS; live per 7 Nov progress export (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch03_notes.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch03_notes.md",
+  "sha256": "b0e5b172716ccb77628380a825e3d8f6d180712472034e0ffbd92a486b89aea0",
+  "bytes": 8290,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch03_v1.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch03_v1.md",
+  "sha256": "2c5267f636d1d0aa3cebdcd8935cd871dc76ef68e744d41107e3bad5048eac52",
+  "bytes": 18306,
+  "status": "SUPERSEDED VERSION (superseded by v2 per approvals log); UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch03_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch03_v2.md",
+  "sha256": "a44fe7bc642014cccd858858ef2df6903fab69500d1c9e15aad14a52c3007eba",
+  "bytes": 18323,
+  "status": "CURRENT CHAPTER \u2014 Ch3 v2: Editor PASS + Beta diff PASS; live per 7 Nov progress export (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch04_notes.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch04_notes.md",
+  "sha256": "7181b2edc13166bdf5c137941264b1e394ee88dd62467e57bd00b32a6b897f13",
+  "bytes": 7333,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch04_v1.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch04_v1.md",
+  "sha256": "e7a287a154510872cbef44d7ea0d58ef84d48b4d881308b9955ce00e37428ebb",
+  "bytes": 17046,
+  "status": "SUPERSEDED VERSION (superseded by v2 per approvals log); UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch04_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch04_v2.md",
+  "sha256": "8166e1a78b899f727ece2d0f93eda77fa2a3aaf3ebb8f0f7861234bb7f0ec2db",
+  "bytes": 17517,
+  "status": "CURRENT CHAPTER \u2014 Ch4 v2: Editor PASS + Beta diff PASS; live per 7 Nov progress export (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch05_notes.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch05_notes.md",
+  "sha256": "42a6c0ad5af0dbe43d9765a8a6ad5a585ae95394f33a5f702c8dbb05c2fa0d5c",
+  "bytes": 2787,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch05_v1.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch05_v1.md",
+  "sha256": "8102a7b56d85309e4925307008881be915847b4c358a8e1c3059021736a0cb72",
+  "bytes": 16973,
+  "status": "SUPERSEDED VERSION (superseded by v2 per approvals log); UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch05_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch05_v2.md",
+  "sha256": "bac6b64ebbdba4dcb4ee6ddc78e5695655a1a7e47cb286ccb0be581ed81e5aec",
+  "bytes": 17145,
+  "status": "CURRENT CHAPTER \u2014 Ch5 v2: LIVE as chapter 0005 (approvals log 4 Nov 22:10 PKT) (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch06_notes.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch06_notes.md",
+  "sha256": "35309f413f189d59026cd589975fd8ec121e0a11594da11344ef3416199b5c98",
+  "bytes": 2426,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch06_v1.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch06_v1.md",
+  "sha256": "badc5d4027b434220dfe9bec69f450fc2b0844f6fea215f9d5e25663ff2b5716",
+  "bytes": 20499,
+  "status": "SUPERSEDED VERSION (superseded by v2 per approvals log); UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/worldbuilding/wolfgod/chapters/ch06_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch06_v2.md",
+  "sha256": "fcdddf02ab9ebffdfde0d70f1746b40ff7c2863187606309cb7ca456fcb4635f",
+  "bytes": 20046,
+  "status": "CURRENT CHAPTER \u2014 Ch6 v2: Beta PASS, handed to Publisher; live 5 Nov 10:22 PM PKT per 7 Nov progress export (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/chapters/ch01_the_runt_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch01_the_runt_v2.md",
+  "sha256": "d61c1d7c9387bb9b3ae280185d517fddfc4df6003d0a638b7ad5a3416b613058",
+  "bytes": 18391,
+  "status": "CURRENT CHAPTER \u2014 Ch1 v2: Editor PASS + Beta diff PASS (approvals log); live per 7 Nov progress export (6 chapters published) (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/chapters/ch02_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch02_v2.md",
+  "sha256": "528d3b93b2878e90c7c30621031647296fab7bf84dd978d4919d1e4beca6520f",
+  "bytes": 16454,
+  "status": "CURRENT CHAPTER \u2014 Ch2 v2: Editor PASS + Beta diff PASS; live per 7 Nov progress export (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/chapters/ch03_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch03_v2.md",
+  "sha256": "a44fe7bc642014cccd858858ef2df6903fab69500d1c9e15aad14a52c3007eba",
+  "bytes": 18323,
+  "status": "CURRENT CHAPTER \u2014 Ch3 v2: Editor PASS + Beta diff PASS; live per 7 Nov progress export (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/chapters/ch04_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch04_v2.md",
+  "sha256": "8166e1a78b899f727ece2d0f93eda77fa2a3aaf3ebb8f0f7861234bb7f0ec2db",
+  "bytes": 17517,
+  "status": "CURRENT CHAPTER \u2014 Ch4 v2: Editor PASS + Beta diff PASS; live per 7 Nov progress export (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/chapters/ch05_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch05_v2.md",
+  "sha256": "bac6b64ebbdba4dcb4ee6ddc78e5695655a1a7e47cb286ccb0be581ed81e5aec",
+  "bytes": 17145,
+  "status": "CURRENT CHAPTER \u2014 Ch5 v2: LIVE as chapter 0005 (approvals log 4 Nov 22:10 PKT) (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/chapters/ch06_v2.md",
+  "original": "/workspace/worldbuilding/wolfgod/chapters/ch06_v2.md",
+  "sha256": "fcdddf02ab9ebffdfde0d70f1746b40ff7c2863187606309cb7ca456fcb4635f",
+  "bytes": 20046,
+  "status": "CURRENT CHAPTER \u2014 Ch6 v2: Beta PASS, handed to Publisher; live 5 Nov 10:22 PM PKT per 7 Nov progress export (no CANON/PROPOSAL/DRAFT file label)"
+ },
+ {
+  "package_path": "wolf-sovereign/story-book/story_book.md",
+  "original": "/workspace/worldbuilding/wolfgod/story_book.md",
+  "sha256": "58e4e7db7fc9ab4b0dbd2311c9be59dc187248d81073175b464c4ee04be13e77",
+  "bytes": 23974,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/story-book/rules_sheet.md",
+  "original": "/workspace/worldbuilding/wolfgod/rules_sheet.md",
+  "sha256": "f366bcfeaa7fe2b64b6ea13b52d5097c434abfab597d74bf9f30b140d44b9f91",
+  "bytes": 8579,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/outlines/book1_outline_v3.md",
+  "original": "/workspace/worldbuilding/wolfgod/book1_outline_v3.md",
+  "sha256": "deecd7b5c95f84b8a97d619e5f5445322c77f8ffa6db0715b93e6a4a5162aa04",
+  "bytes": 42847,
+  "status": "labels appearing in file text: CANON/DRAFT/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/plans/ch07_plan_proposal.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch07_plan_proposal.md",
+  "sha256": "f5c98444c0742e062565fdeec2e1f70dce2043c455c743be4966cf17d8d51528",
+  "bytes": 3662,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/plans/ch06_plan.md",
+  "original": "/workspace/worldbuilding/wolfgod/ch06_plan.md",
+  "sha256": "00057bc0607eb8427b7377040abdb6dec30e22c5553b80676b04d822dbeaacc3",
+  "bytes": 7539,
+  "status": "labels appearing in file text: CANON/PROPOSAL (mixed labels; per-section, see file)"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/approvals/wolfgod_approvals.md",
+  "original": "/workspace/approvals/wolfgod_approvals.md",
+  "sha256": "ee7804a368886df2526a8000449c33a86d3e1498243b82e1b3839d484e8bb104",
+  "bytes": 6602,
+  "status": "file text label: CANON"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch01_v1_beta.md",
+  "original": "/workspace/reviews/wolfgod_ch01_v1_beta.md",
+  "sha256": "f00d7caf721d292784fa2a6a33ff84f886166287b8832eaf8077a563abbf8631",
+  "bytes": 4698,
+  "status": "file text label: CANON"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch02_v1_beta.md",
+  "original": "/workspace/reviews/wolfgod_ch02_v1_beta.md",
+  "sha256": "b544f6ba242dfefd0ead38e78071d84d7faed357ad0b9253a0f36fc260c1ac30",
+  "bytes": 3719,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch03_v1_beta.md",
+  "original": "/workspace/reviews/wolfgod_ch03_v1_beta.md",
+  "sha256": "55107b845f77559e7dacc5f33716fe0a898741cf5cfa7e42df9c339d0267e317",
+  "bytes": 8721,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch03_v1_editor.md",
+  "original": "/workspace/reviews/wolfgod_ch03_v1_editor.md",
+  "sha256": "76f2319082b49876c5e771f0c07780a622abde121df7f58a569f5c79a6596077",
+  "bytes": 2956,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch03_v2_beta.md",
+  "original": "/workspace/reviews/wolfgod_ch03_v2_beta.md",
+  "sha256": "da7502a7fc223b7a1b4a3c35dcc1280fd907da3f203948cbf3c8da2bc51609f3",
+  "bytes": 2635,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch03_v2_editor.md",
+  "original": "/workspace/reviews/wolfgod_ch03_v2_editor.md",
+  "sha256": "7b64e28c6809b6e43945b226735ea8923fb537fd59e80fcc9f0be0aa9ca8947c",
+  "bytes": 2273,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch04_v1_beta.md",
+  "original": "/workspace/reviews/wolfgod_ch04_v1_beta.md",
+  "sha256": "996beeb0c0ccbde673b8dc8d2dbcfb1dee9bdeb4b8845df6770de22aafae31ac",
+  "bytes": 6897,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch04_v1_editor.md",
+  "original": "/workspace/reviews/wolfgod_ch04_v1_editor.md",
+  "sha256": "d2e83dac58036e68d6a0dc3423861e7a98b56bf3d32fb8b211b02c09ef606c52",
+  "bytes": 2697,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch04_v2_beta.md",
+  "original": "/workspace/reviews/wolfgod_ch04_v2_beta.md",
+  "sha256": "e724ac714f522acbc7addaabb6299f8aaaf2dbc5116339673d03e66fcc64012d",
+  "bytes": 1860,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch04_v2_editor.md",
+  "original": "/workspace/reviews/wolfgod_ch04_v2_editor.md",
+  "sha256": "a10067067603ab36420274d83fd7dd4a77787d3022f768666a975baa46f90107",
+  "bytes": 2121,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch05_v1_beta.md",
+  "original": "/workspace/reviews/wolfgod_ch05_v1_beta.md",
+  "sha256": "a565dde8e73dd0f5dae0f5041651e918d12a36ccb2453e4f42663b3a9c839122",
+  "bytes": 5781,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch05_v2_beta.md",
+  "original": "/workspace/reviews/wolfgod_ch05_v2_beta.md",
+  "sha256": "bec95a228d142ce5446a7991c94f7f23a0049e3b30d982e3b988caefc792d0cb",
+  "bytes": 822,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch06_v1_beta.md",
+  "original": "/workspace/reviews/wolfgod_ch06_v1_beta.md",
+  "sha256": "ba7aef5b044e007962ae1e4730bcd2d16b8a420f33775e954329c566893f7b0f",
+  "bytes": 5527,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_ch06_v2_beta.md",
+  "original": "/workspace/reviews/wolfgod_ch06_v2_beta.md",
+  "sha256": "8d78fce8a58f69e7c7cca02ef063d85d1c67a85b0690dadcce78757706297079",
+  "bytes": 1447,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_review_ch01.md",
+  "original": "/workspace/wolfgod_review_ch01.md",
+  "sha256": "96a20186848f9148e12cbae12404bc73087c9e82e5eb9fce2672c39c2bd7a2a8",
+  "bytes": 6631,
+  "status": "file text label: PROPOSAL"
+ },
+ {
+  "package_path": "wolf-sovereign/reviews/wolfgod_review_ch02.md",
+  "original": "/workspace/wolfgod_review_ch02.md",
+  "sha256": "ac1c620cc52c9dafb6ded3ec44f7c62c5095f4de9746d195c48b5e7e6ca513f4",
+  "bytes": 2620,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/exports/wolf_sovereign_progress.md",
+  "original": "/workspace/exports/novel_progress_2026-11-07/wolf_sovereign_progress.md",
+  "sha256": "2b17c9c01d46f3161aadadea4191fef44dc22a090c6029bfcddcde294f084224",
+  "bytes": 10233,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/exports/wolf_sovereign_progress.pdf",
+  "original": "/workspace/exports/novel_progress_2026-11-07/wolf_sovereign_progress.pdf",
+  "sha256": "4a814500cce3213a044b101c2e076b5373ab49f556768eace9a3a44cf3293cde",
+  "bytes": 53965,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/exports/wolf_sovereign_progress.txt",
+  "original": "/workspace/exports/novel_progress_2026-11-07/wolf_sovereign_progress.txt",
+  "sha256": "068ec0f2698d9c31b6f523bd77bc249ec441fe62135473f7dfb2bba8d8461c18",
+  "bytes": 10292,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/plans/ideas/wolf_god_raw.md",
+  "original": "/workspace/ideas/wolf_god_raw.md",
+  "sha256": "9a9f16f2908ba4bff5d0e04845ca28c81a07405bfe4d58659e116ca0c635324d",
+  "bytes": 5998,
+  "status": "UNLABELED"
+ },
+ {
+  "package_path": "wolf-sovereign/Wolf_Sovereign_current_concatenated.md",
+  "original": "GENERATED (mechanical concatenation)",
+  "sha256": "66771f937cbd2996f8efea6bc98a20264b5a7b4656c4cc45c9c360950d9ec0a1",
+  "bytes": 215348,
+  "status": "GENERATED"
+ }
+]

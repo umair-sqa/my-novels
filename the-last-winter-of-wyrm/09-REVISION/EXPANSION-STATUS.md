@@ -19,7 +19,7 @@
 ## Current production standards
 
 1. Follow [Storytelling Bible](STORYTELLING-BIBLE.md).
-2. Follow the revised [Story Bible](../02-STORY-BIBLE.md) and [Dragon Biology](../04-DRAGON-BIOLOGY.md).
+2. Follow the revised [Story Bible](../02-STORY-BOOK.md) and [Dragon Biology](../04-DRAGON-BIOLOGY.md).
 3. Keep dragon chapters in close third-person limited to the dragon's sensory and learned experience.
 4. Keep humanoid interludes limited to what their viewpoint characters can observe, infer, or document.
 5. Do not add humanoid speech or human institutional understanding to the dragon.

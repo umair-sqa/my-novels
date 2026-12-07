@@ -1,0 +1,38 @@
+# Chapter 28, beta read (v1)
+File: _pipeline/drafts/chapter_28_v1.md · SHA-256: c90e960f2b2ec3986c3f26b0651475bb8cf3ba8c8d569cef5c03176c9dd53b85 · Words: 3234 · Read: 2026-11-10
+Cold, with one caveat: `lore_log.md` (allowed, for status checks) holds L-028 to L-032, which summarize this chapter's staging, and I read it before the chapter. Ch24–27 background comes from the rules.md D-items and the lore log, because continuity.md stops at Ch23. No plans, reports, `*_review_*` files, past beta reports or other chapters were opened. (The caller pointed to my own past reports; the skill forbids them.)
+
+## Story so far (what the reader knew)
+Shen Li, seventeen, a charity intake in the Ashen Gate Sect's Bottom Courtyard, is bound to a shadow on the Forbidden Shade Path. It acts on its own; steady light pins it, a seal-lantern flare holds it, and large acts cost him memory. His right palm is burned, his left forearm cracked and splinted. A Second Yard watchman died on the drum night. Elder Yun He holds the case and keeps a sealed brand order in his sleeve, unexecuted while his case is open and nobody is hurt. In the guardroom Shen Li learned to let the inner outline travel; at the ash the elder called the shadow a severed cultivation, and Shen Li described the one face he remembers from his village gateway. Ch27 cleared him of the death; Mei confessed her old night-log lie and lost her desk. Open: the killer, and the brand's sender.
+
+## Scores
+| # | Category | Score | Evidence |
+|---|---|---|---|
+| 1 | Opening hook | 9 | "The elder had lit his lantern before the yard was dark enough to need it." A concrete image and a question (why early, what is he braced for). Line 2 fixes the hand-off at the foot of the steps. |
+| 2 | Atmosphere | 9 | "The sky had closed over at dusk, and no moon came through it" (l.49); "the row's breath smoked in the light" (l.51); the hum "several at once, each a little off the next" (l.35); "each iron foot meet the ground" (l.87). Cold and moonless, with no season named, so it stays true to the unanchored calendar. |
+| 3 | Prose quality | 9 | style_check clean (did_not 1.55/1k, 0 dashes, no warns); two similes (l.153, l.169); short lines under pressure ("Shen Li chose." / "Four places. Nothing else on that ground."). One tic: "for once" ×3 (l.21, 63, 87). |
+| 4 | Suspense | 9 | Every section has a live question: the elder goes up without his junior; the hum "was coming down"; the count while the elder is fetched ("If he did anything before the elder stood on this square, the pole would open again", l.83); the shadow wants "as far up each man as the man went" (l.131) against the spoken terms. The stakes are nameable: the brand, and anyone hurt ends the waiting. |
+| 5 | Mystery and foreshadowing | 9 | The lattice lines match the rubbing ("He had seen those lines once already today", l.93), with no gloss; the sheet's paper is "white, fine in the grain" (l.41); Zhao is "dressed and belted, his hair combed for a morning that was hours off. Nobody had turned the Second Yard out." (l.75); Lu Pan leaves unseen (l.215); the elder "had been kept talking a long time" (l.183). |
+| 6 | Character introduction | 9 | Each new role gets one stroke: the man with the pole "hadn't spared him a glance, and didn't start now" (l.57); the holder avoids the palm ("Somebody had told him about the palm", l.103); the bearer goes last, "opening and shutting his hand" (l.213). The returning cast stays distinct: Fen speaks "to the dark over the barracks roof" (fen.md: "to the air rather than to a face"), and the warden is "a man who read everything aloud" (l.45). |
+| 7 | Emotional investment | 10 | "'Yours,' he told the dark over the barracks roof, and went back in." (l.225), then "a road, and a gateway, and nobody standing in it" (l.229). The Ch26 face is gone, and the chapter never names it or explains it. Also Mei passing the stores "without turning her head toward it" (l.11). |
+| 8 | Worldbuilding clarity | 9 | Sect procedure is shown in use. The sheet goes to the warden, who reads it silently and writes. Shen Li works the record ("Write that I came out when I was told." / "And whose case I'm held on."), and the elder settles jurisdiction ("On a boy held on my word, in a case under my seal."). Nothing is lectured. |
+| 9 | Magic or power-system clarity | 9 | Limits are stated in use: "Pinned, it could only lean" (l.135); "He couldn't send it anywhere… He could choose where he stopped holding." (l.139); "one drip, exactly there" (l.153). Costs appear on the page: a whole memory with "no edges to it" (l.169), nosebleed, fog, knees, the residue line, and the pole man's flare cost ("breathed out once, long and slow", l.65). |
+| 10 | Action readability | 9 | Positions are fixed before the act: facing down the yard, lantern at his back, right-hand holder at elbow and wrist, left-hand holder on the splint, bearer in front with the iron chest-high. Then come four named places and four visible results: the hum drops, the lattice lines part, both hands open, the iron rings. One wobble: the bearer "leaning in… with all his weight" then "sat down hard" (l.163). |
+| 11 | Pacing | 9 | Three beats: the dusk hand-off, the sweep and the ring, the Cut and the claim, then a short aftermath to dawn. The night is summarized only where nothing happens (l.231). Attention dipped briefly from lights out to the midnight check (l.17–31), which is short and needed. |
+| 12 | Chapter ending | 9 | "each rank opened round it and closed again beyond, and nobody in the Bottom Courtyard set a foot on it." The brand wasn't set on him, but his mark is now set in the yard, in daylight, before everyone. The private night becomes a public fact, shown as an outward image with no reaction line. (Read cold, I can't compare its shape with the Ch24–27 endings.) |
+
+## Must-fixes
+1. "the watch drum came round and beat its half hours over the three of them" (l.231): this gives the watch drum a half-hour interval. Canon has only "the watch drum that keeps night hours", the bell sheet (RS #34 [P]) is still pending, and the 11:06 rule says prose asserts nothing a pending item would decide. It would also retro-time Ch25's chalk record, which ran "at every watch drum". (source: `_pipeline/rules.md` §World law RS #34 and §The 11:06 rule; `continuity.md` §Calendar and seasons.) **Fix:** "beat the night hours over the three of them". If an already-passed chapter established a half-hour drum, cite it and this item falls away.
+
+## Verdict: FAIL
+Lowest: 9 (eleven categories; Emotional investment 10) · pass_min: 9 · must-fixes: 1
+
+## Smallest change to reach 9 (FAIL only)
+- No category is below 9. The only blocker is must-fix 1: replace "beat its half hours" with "beat the night hours". After that edit, the new bytes go back through the gate.
+
+## Non-blocking notes
+- "the tail of the rice line" (l.7) is at dusk; continuity.md calls the midday line the "rice line" and the dusk line the "evening line". Consider "evening line".
+- "for once" ×3 (l.21, 63, 87) and "considered" ×2 (l.115, 183) read as tics.
+- l.163: leaning in, then sitting down, reads backwards. "his legs went, and he sat down hard" would fix it. Iron dropped on packed earth thuds more than it "rang".
+- l.35: the hum is heard from up the yard through the barracks wall, while BR Notes Ch.7–8 have "faint hum up close". Several lanterns on a quiet night make it plausible, but don't lean on the distance.
+- Lore: L-028 to L-032 are `proposed`, and they fall under D-20 and D-23 (approved for the Ch24–29 drafts, "as planned"). The lattice-to-rubbing match states no meaning, so it stays within D-22.

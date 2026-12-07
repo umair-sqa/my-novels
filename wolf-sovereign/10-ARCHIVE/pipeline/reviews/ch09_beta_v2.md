@@ -1,0 +1,40 @@
+# Chapter 09, beta read (v2)
+File: wolf-sovereign/_pipeline/drafts/chapter_09_v2.md · SHA-256: 8f4cf7423cf12b4bc573565ac959e40d0997938653de8b840856fd531b5bb92f · Words: 3256 · Read: 2026-11-11
+Not fully cold: I saw two summaries of what was planned. `config.json` (read before the chapter, as required) lists the Ch7–9 plan defaults in `needs_author_confirmation` ("the strangers come for elk meat in Ch9; Ash stops faking the bow; Burr turns"). `lore_log.md` L-012 to L-017 and L-025 to L-032 (read after the cold read, for statuses) describe the planned Ch9 beats. I opened no plan, writer's report, review file or other chapter.
+
+## Story so far (what the reader knew)
+Ash, the gray runt with a torn ear and crooked forepaw, hides what happened to him under the river ice: a hum in his bones, bursts of speed, far hearing. His sister Moss died of the cold after the river. His brother Burr has grown heavier and smells dense and strange. At the giving, the mountain's weight flattened every wolf but left Ash standing in its cold, and he has bowed on purpose since. Made a stayer for the elk hunt, Ash slipped out, bit through an elk's hind cord on the hard line, felt a second heartbeat start under his own, and Burr took the throat. Then Ash ate before the first eaters. The rough voice bit across his muzzle: "The runt eats last." Burr said nothing about the leg. Two haunches lie on the open slope, unexplained. Hale, a young she-wolf, silences the adults wherever she goes.
+
+## Scores
+| # | Category | Score | Evidence |
+|---|---|---|---|
+| 1 | Opening hook | 9 | "Ash woke with snow packed hard along his back and his jaws stuck shut." Then the scab splits and the blood "froze in the fur before he had finished tasting it". It's a concrete image that raises the question of why he is alone on the rim. L9 answers it (the heap closes against him). No recap. |
+| 2 | Atmosphere | 9 | "The pack’s breath stood straight up over the hollow, and the sun had not yet cleared the trees" (L143). "Two long dents lay in the crust where the haunches had been, rimed pink at the edges and bright in the first sun" (L235). Night air slides off the slope onto the rim (L7). True to early winter: crust, rime, dung frozen in lumps (L29). |
+| 3 | Prose quality | 9 | Within every limit: did not 0.61/1k, looked at 0.92, the way 0, em dash 0, one "as if". The rhythm varies: "It was not enough. He finished all of it." (L59). Weak spot: Hale's tag recurs seven times ("very straight" L65, L295, L321; "neat" L41, L115, L157, L229), and "kept" and "stayed" appear nine times each. |
+| 4 | Suspense | 9 | Every section has a live question: who the guarded drift is for (L19–21, L129–131); what the adults won't say near Hale (L99–109); whether Ash will bow (L193–201); whether he'll use the hum to dodge Burr, "faster than any limping runt, in front of every eye on the slope" (L273). The stakes are nameable: exposure, his place in the pack, Hale. The first half (L25–135) runs lower, on hunger and the strip (L33). |
+| 5 | Mystery and foreshadowing | 10 | Hale goes flat before anything happens: "Nothing had happened yet. The strangers were still in the trees." (L157). The stranger's nose passes over the cut cord "without stopping" (L169). It sees him standing and looks through him (L207–211). His mother looks at his legs: "She could not have seen." (L225–227). The young wolf trails the strangers "with his tail high" (L223). Five threads move forward fairly, and none is answered. |
+| 6 | Character introduction | 9 | Each wolf is set apart by one trait. The thin voice is "slow on its stiff back legs" (L27). The rough voice's head hangs "below its shoulders" while the young wolf "held his head high" (L151). Hale's front feet sit "exactly side by side" (L65). Burr "ran straight, as he always had" (L271). The strangers are pale and smell of "stone and high wind" (L141, L163). The white-patched male is marked here only by his laugh. |
+| 7 | Emotional investment | 9 | "Her face had been in the snow with the rest. She could not have seen." (L227) lands through what is left unsaid. "It was the bow he had kept from the mountain. He gave it to Burr, on purpose." (L293). "The bite on his face had hurt less than that." (L213) comes close to telling. |
+| 8 | Worldbuilding clarity | 9 | The giving is shown working, never explained. The haunches are buried and guarded, and a young one is turned off with "lifted his lip and nothing else" (L129). The strangers nose the meat and carry it off without a word (L165–171). The eating order plays out at the carcass (L39–43). "Ash had seen meat kept like that in the clearing below the den" (L135) links back to the Ch2 giving without a lecture. |
+| 9 | Magic or power-system clarity | 9 | Limits and costs are visible. The weight flattens even the strangers (L205), while Ash gets only cold (L189–191). He holds the hum down because speed would be seen (L273–275). The second beat holds his legs under Burr, but "The crooked paw screamed" (L285), and afterwards "The paw would not take his weight at first" and his back aches in "two long bars" (L313). The feat changes a decision: Burr steps off and goes to the young wolf (L303–307). |
+| 10 | Action readability | 9 | "At the last stride Burr reared. He dropped on Ash from above, both forelegs across his back behind the shoulders" (L277). The strangers' pickup is blocked by who and where: one noses, and "Two of the others came down past it" (L165–169). Everyone's place on the slope is set before the weight falls (L149–153). |
+| 11 | Pacing | 9 | Three movements: the mark at the carcass and Hale (L1–135), the giving and the weight (L139–231), then Burr's turn and the coda (L235–329). The days of waiting get one short summary section (L121–135), and the confrontations are staged. Dip: the eating order at the carcass (L39–41) repeats Ch8's order almost line for line. |
+| 12 | Chapter ending | 9 | "He lay down there with his face to the trees the strangers had gone up through, and kept his head up." It's daylight ("full light", L313), and he makes a move: he leaves his own place for Hale's end of the rim. The chapter's head-down/head-up motif turns, and the line points at the strangers' trees and at Hale. Quiet, not sharp: it pulls by direction rather than by an open question. |
+
+## Must-fixes
+None.
+
+- Mechanical: `style_check.py` shows 0 FAIL and one warn (3,256 words, under the 3,300 target; the 3,000 minimum of R-17 is met). No process words, guardrail words, outline names, curly-quote faults or side-naming hits.
+- Continuity checked against the bible and the story so far: four strangers (Ch2); the stayers (Ch7); the eating order and the bite on both jaws (Ch8); pronouns ("it" for the rough voice, the thin voice and the strangers); the strip under the split stone left alone (Ch8). No breaks.
+- Hard rules: one POV, held. M-5 is shown, not answered. Hale's fear is shown, not explained (M-1). No meat causes a change (S-1/S4). No stated pack law (M-2). S2 holds: Burr feels only resistance.
+- Lore: the chapter adds no new named person, place, technique, rule or number. Its world material is logged as `proposed` (L-012 to L-017, L-025 to L-032) and printed felt and unexplained, as `lore_log.md` allows. None of it is `approved`, so canon (R-42) still waits on the author.
+
+Notes that don't block the PASS (a reader may notice them):
+- L151 "his pale eyes on the trees": Ash stands behind the whole pack, so he can see the young wolf's head angle but not his eyes.
+- L163 "pale against the snow": pale wolves don't stand out against snow. The phrase reads oddly.
+- L241 "The white-patched male showed his teeth.": it isn't clear whether this is a grin or a threat.
+- Hale's "neat" and "very straight" tag: one fewer of each (for example L229 and L295) would keep the motif without the drumbeat.
+
+## Verdict: PASS
+Lowest: Opening hook 9 (11 categories tied at 9) · pass_min: 9 · must-fixes: 0
+This PASS covers SHA-256 8f4cf7423cf12b4bc573565ac959e40d0997938653de8b840856fd531b5bb92f only. Any edit voids it.

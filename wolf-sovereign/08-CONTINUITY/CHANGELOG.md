@@ -1,0 +1,129 @@
+# Changelog — Wolf God story book
+
+## v0.1 — 2026-10-23
+- Created the story book for the Wolf God restart (book 1): `story_book.md` (tier ladder, aura and Level 7 choice, roles vs. ranks, setting corner and planets, species template plus wolf draft, timeline, postmortem lessons).
+- Added `rules_sheet.md` with 22 numbered rules (12 CANON from idea_log.md, 2 DIRECTION from Umair, 8 PROPOSAL).
+- Added `open_questions.md`: 5 decisions for Umair (D-1 to D-5, options only) and 10 gaps (OQ-01 to OQ-10, with recommendations).
+- Sources: idea_log.md (CANON), review_wolf_god_2026-10-23.md (PROPOSAL), wolf_god_postmortem.md (context).
+- Nothing here was approved by Umair yet. Only the idea_log citations are canon.
+
+## v0.2 — 2026-10-23 00:21 (PKT)
+- Change: "24 four-hour clock" in idea_log is a 24-hour clock. CANON.
+- Rationale: Umair confirmed in World Builder chat ("yes it's 24-hour clock").
+- Affected: clock mechanic entries (the mechanic itself is still open).
+- Effective version: v0.2
+
+## v0.3 — 2026-10-23 00:23 (PKT)
+- Change: CANON clock structure. Universes 1-12 are the Light half and 13-24 the Shadow half. Light/Shadow is its own axis, independent of Order/Chaos, so any universe can lean either way. Each number is still its own variation [IL:L34].
+- Rationale: Umair proposed the 1-12 light / 13-24 shadow split, then left the Order/Chaos linkage to World Builder ("upto you"). A separate axis keeps every universe from being predetermined.
+- Still PROPOSAL: book 1's corner sits at a boundary (12 or 24); "shadow" vs "dark/dusk" wording, since "shadow" overlaps with The Shadow That Cultivates.
+- Affected: clock mechanic, setting.
+- Effective version: v0.3
+
+## v0.4 — 2026-10-30 (PKT)
+- Change: Added story_book §8 Factions, §9 Geography, §10 Calendar, §11 Economy, §12 History, §13 Mysteries (all PROPOSAL, with CANON anchors cited). Added rules R-25 to R-32 (PROPOSAL). Fixed R-23 label ("[C]") and added R-24; both chat-sourced rules marked PENDING UMAIR for a written source. Rules sheet header bumped to v0.4. Added D-6 to D-11 to open_questions.md.
+- Rationale: fill the gap areas needed before planning; keep the book at planning/story book stage per pipeline v3 until canon locks. No new CANON added.
+- Affected: Wolf God book 1 (no chapters drafted; none affected).
+- Effective version: v0.4
+
+## v0.5 — 2026-10-31 (PKT)
+- Change: Logged R-33 to R-36 as DIRECTION craft rules from `/workspace/pipeline/writing_guidelines_v1.md` (seeded and costed promotions; opposition with its own agenda; originality; paragraph/combat rules).
+- Change: story_book.md header fixed from v0.1 to v0.5; rules_sheet header set to v0.5.
+- Change: R-23 (Light 1–12 / Shadow 13–24) and R-24 (24-hour clock) restored to CANON. Source: Umair's own words in World Builder chat (v0.2/v0.3). D-11 stays open only as housekeeping (copying them into idea_log.md).
+- Change: §1.4 aligned to OQ-10 a (L1→7, ending on the refusal; PROPOSAL). §5.1 body plan now points to OQ-08. §13 M-2 reconciled with D-6 B (tribute compact; Warden indifferent).
+- Change: open_questions D-12 (L7 refusal mechanism; placeholder A), D-13 (envoy origin vs R-29), D-14 (ordinals on the page). Foreshadowing: the M-4 moon-song payoff marked as deferred to a later book.
+- Change: Added book1_outline_check.md (outline sha256 f09e5b88…2e5e, verdict FAIL with must-fixes).
+- Rationale: Umair's instructions of 2026-10-31; checked the outline against the story book.
+- Affected: Wolf God book 1 outline (draft 0.1); no chapters drafted.
+- Effective version: v0.5
+- Backup: /workspace/wolfgod_backup_v0.4_20261031/
+
+## v0.6 — 2026-10-31 22:03 (PKT)
+- Change: CANON rank ladder (Umair quote relayed by Manager): Planetary, System, Galaxy, Galactic Cluster, Cosmic, Void, Void Walker, Multiversal, Omegaverse class (the Author is the only Omegaverse class).
+  - Oct 31 2026 22:02 PKT, verbatim: "for ranks we can make them planetary, system, galaxy, milky way, cosmic, Void, Void walker, multiversal, omegaverse class(Author is the only omegaverse class)"
+  - Oct 31 2026 22:03 PKT, verbatim: "ok agree" (per Manager: agreeing to replace "milky way" with "Galactic Cluster").
+- Files: idea_log.md (appended a dated entry at lines 55–57, no existing lines edited); story_book.md §14 + header v0.6; rules_sheet.md R-37/R-38 + header v0.6; open_questions.md D-15 to D-20.
+- Also: story_book §14.3 ladder improvement ideas (comments on Manager's 5 suggestions + 5 new PROPOSALs).
+- Rationale: Umair's own words. How the ladder maps onto Levels and tiers, and the "god" rename, stay PROPOSAL/PENDING UMAIR. Nothing was renamed.
+- Affected: Wolf God book 1 (outline names only: the Warden's tier label). Other omega-verse books may be affected later.
+- Also (22:05 PKT): foreshadowing.md M-4 row now says payoff deferred to a later book (the v0.5 edit hadn't applied); book1_outline_check.md gained a v2 section (sha256 d1b13f23…faa8c, PASS). Backup: /workspace/wolfgod_backup_v0.6_foreshadowing_20261031_2205.md
+- Effective version: v0.6
+- Backup: /workspace/wolfgod_backup_v0.5_20261031_2203/
+
+## v0.6.1 — 2026-10-31 22:05 (PKT)
+- Change: CANON (Umair quote relayed by Manager), verbatim, Oct 31 2026 22:05 PKT: "yeah but the wolf will be from a small clan planetary will have turned into a myth and a new name I suppose." The MC is from a small clan; in his corner, Planetary rank is a myth with a different local name. The name stays PROPOSAL (hedged "I suppose").
+- Files: idea_log.md (appended at line 63); story_book §14.4 (name options, recommended Sky-Wolf); rules_sheet R-39 + header v0.6.1; open_questions D-21 (Warden vs myth), D-22 (clan vs outline).
+- Rationale: Umair's own words; reconciliations left to him.
+- Affected: Wolf God book 1 outline (Warden label, birth pack framing); no chapters drafted.
+- Effective version: v0.6.1
+- Backup: /workspace/wolfgod_backup_v0.6_20261031_2205b/
+
+## v0.7 · 2026-10-31 (22:06 PKT)
+- Change: Umair approved D-15 to D-20 — Oct 31 2026 22:06 PKT, relayed by Manager, scope World Builder's recommendations on D-15–D-20: "Approve all". Logged verbatim at idea_log.md:65 (append only, with a supersession note; no earlier lines edited).
+  - D-15 A: ranks replace the old god tiers above L9. D-16 A: L1–9 below Planetary; Planetary planet-bound; R-29 stands. D-17 A: Void = mastery of a whole universe (above Cosmic), Void Walker = crossing universes; replaces OQ-02. D-18 A: Omega Gods → top Multiversal element representatives; Author is the only Omegaverse class. D-19: Warden relabelled Planetary (was Mortal God). D-20 A: "god" → Sovereign in story book files (Order/Chaos Sovereigns, Unbound Sovereigns for "Rough" Gods, the Warden-Sovereign, "Planetary Sovereign" etc.); working title "The Ascension of the Wolf Sovereign".
+- Files: story_book.md (header v0.7, title line, §1.2 rewritten as the approved rank table, §1.3 resolved, global rename outside quotes, Warden-Sovereign, §14.1–14.3 kept as historical v0.6 analysis with a pointer); rules_sheet.md (v0.7; R-4, R-6, R-10, R-11, R-38 rewritten, R-38 now CANON; rename elsewhere); open_questions.md (D-15–D-20 APPROVED, D-3 moot, OQ-01 resolved, OQ-02 superseded, v0.7 status list; D-15–D-20 decision text left un-renamed as history); foreshadowing.md (rename); idea_log.md (append).
+- Verbatim canon quotes and IL line citations kept unchanged inside quotation marks so citations still resolve. "Demi-God" (L7–9) not renamed — flagged PENDING UMAIR.
+- Unchanged: 22:05 clan/myth note stays CANON; D-21, D-22, myth name, D-3 residual, D-5, D-12–D-14, ladder ideas stay PROPOSAL/PENDING. Writer's outline files not edited.
+- Rationale: Umair's own words (relayed).
+- Affected: Wolf God book 1 outline v2 (needs writer update) and all future chapters; title.
+- Addendum 22:09 PKT (folded into v0.7), relayed by Manager, logged at idea_log.md:71–73:
+  - On god: "change to soverign" — confirms D-20 A.
+  - On Moon-Walker: "yes" — CANON: Moon-Walker is the clan's mythic name for Planetary (story_book §14.4, R-40).
+  - On D-21/D-22: "approved" — CANON: D-21 A (Warden is a true Planetary nobody recognises); D-22 A (Ash's birth pack is a small tribute-paying pack). open_questions marked APPROVED.
+  - New D-23 PENDING UMAIR: keep folk phrase "the god on the Peak" (placeholder) or "the Sovereign on the Peak".
+- Effective version: v0.7
+- Backup: /workspace/wolfgod_backup_v0.6.1_20261031_2207/
+
+## v0.7 addendum · 2026-10-31 22:12 PKT
+- Change: outline v3 check appended to book1_outline_check.md (sha256 5379fc19…731b2 verified; PASS; 3 minor narration wording fixes recommended; OQ-03 note confirmed correct). No story book content changed.
+- Rationale: pipeline v3 outline gate. Affected: book 1 outline v3. Effective version: v0.7.
+
+## v0.7 addendum · 2026-10-31 22:18 PKT
+- Change: new proposals_q1-20.md (Q1–27 plus three open items, all PROPOSAL; summary of 30 numbered items for approval). Outline v3 post-fix sha256 d64e1f4d…a505 recorded in book1_outline_check.md.
+- Rationale: Umair's questions via Manager (22:14 and 22:16 PKT). Affected: book 1 outline (Q27 continuity fixes, Burr L7 conflict). Effective version: v0.7 (no canon changed).
+
+## v0.7 addendum · 2026-10-31 22:22 PKT
+- Change: new rank_mechanics.md (canon vs mapping vs RQ-1–26 for Umair); proposals Q2, Q3, Q4, Q8, Q22, Q23, Q24, Q25 and D-12 A put ON HOLD.
+- Rationale: Umair via Manager 22:20 PKT ("First, focus on clarifying the rank hierarchy… Don't lock in the order-chaos choice"). No canon changed; outline structure untouched. Effective version: v0.7.
+
+## v0.8 · 2026-10-31 22:25 PKT
+- Change: Umair's 22:23 direction logged (idea_log.md:75–77; R-41 CANON, paraphrase): every rank can leave its domain, with scaled reach/endurance/influence. IL:16 / R-5 marked SUPERSEDED-PENDING-WORDING (RQ-27); R-29 rewording PENDING (RQ-28); R-38's planet-bound clause annotated. RQ-15 resolved (Galactic Cluster CANON). rank_mechanics.md §9: scaled ladder, capability matrix (PROPOSAL), holes H-1–H-14 (DO NOT CANONIZE), RQ-27–32.
+- Rationale: Umair voice direction relayed by Manager, 22:23 PKT.
+- Affected: book 1. The Warden may now be able to reach its moon (outline unchanged); Moon-Walker; proposals Q24. Effective version: v0.8.
+- Backup: /workspace/wolfgod_backup_v0.8_*.
+
+## v0.8.1 · 2026-10-31 22:27 PKT
+- Change: v0.8 reverted to PROPOSAL. R-41 and the IL:75 direction were reclassified (correction appended at idea_log.md:78–81). R-5 / IL:16 restored as active CANON. R-29 and R-38 restored to their v0.7 text. Conflict note C-1 (R-41 vs R-5) added. The mobility material moved to REV-1_mobility.md (FOR UMAIR'S EXPLICIT APPROVAL); rank_mechanics §9 is now a pointer. New R-42: canon frozen until explicit approval; changes go out as REV-n proposals. Unchanged: Galactic Cluster (CANON), Sovereign, Moon-Walker, D-15–D-22.
+- Rationale: Umair via Manager ~22:25 PKT: "Keep canon frozen until explicit approval…"
+- Affected: none. The outline is unchanged. Effective version: v0.8.1. Backup: /workspace/wolfgod_backup_v0.8.1_20261031_2225/.
+
+## v0.8.2 — 2026-10-31 22:44 (PKT)
+- Change: R-42 addendum quoting Umair (22:44, voice, relayed by Manager): separation first, approval explicit, then canon; the freeze covers all nine ranks (no add/remove/rename, no reach/endurance/influence change without explicit approval). Also logged in idea_log.
+- Rationale: Umair standing instruction.
+- Affected: rank system; no chapters.
+- Effective version: v0.8.2
+- v0.8.2 addendum: R-42 addendum 2 quoting Umair (22:44): separate, review, approve, canonize; nothing becomes canon by repetition, inclusion, or accident.
+
+## v0.8.2 note · 2026-10-31 23:08 PKT
+- Change: story_book.md header label synced from 0.7 to 0.8.2 (label only; no content change). ch01_plan_check.md added (PASS). DEF-1 "A pack elder's pocket notes" logged as DEFERRED in open_questions.md, with Manager's relay that the freeze is locked for the whole series.
+- Rationale: writer's flag W-2 (ch01_plan.md:100); Umair, 10:45 PM PKT call, relayed by Manager.
+- Affected: none. No canon change. Effective version: v0.8.2. Backup: /workspace/wolfgod_backup_v0.8.3_20261031_2306/.
+
+## v0.8.2 note · 2026-10-31 23:18 PKT
+- Change: writing_guidelines_v1.md line 49 note added (the 11:06 PM rule: prose asserts no unresolved lore). ch02_plan_check.md added (PASS). foreshadowing.md gets three PROPOSAL rows (the cold; bowing on purpose; the Ch1 musk-and-blood intruder).
+- Rationale: Umair 11:06 PM PKT, relayed by Manager and confirmed 11:14 PM; the Ch2 plan check.
+- Affected: Ch1, Ch2 seeds. No canon change. Effective version: v0.8.2. Backup: /workspace/wolfgod_backup_ch02check_20261031_2315/.
+
+## v0.8.2 note · 2026-11-02 20:55 PKT
+- Change: ch03_plan_check.md added (PASS, conditional on M-1 Crag wording and M-2 beat 4 contrast). F-3 (pack leader) and D-8 (Crag-kin) logged PENDING UMAIR. F-4 pronoun rule proposed (style, PROPOSAL).
+- Rationale: Ch3 plan check. Affected: Ch3. No canon change. Effective version: v0.8.2. Backup: /workspace/wolfgod_backup_ch03check_20261102_2051/.
+
+## v0.8.2 note · 2026-11-02 21:05 PKT
+- Change: ch04_plan_check.md added (PASS, conditional on M-1 OQ-07 mis-citation and M-2 beat numbering). Logged PENDING UMAIR: character names (A recommended, flagged); wolf naming conventions; the meaning of "Ash"; F-3's knock-on to Ch8. Noted: OQ-07 covers planet names only; "all names are placeholders" is outline-only (v3:49).
+- Rationale: Ch4 plan check. Affected: Ch4. No canon change. Effective version: v0.8.2. Backup: /workspace/wolfgod_backup_ch04check_20261102_2103/.
+
+## v0.8.2 note · 2026-11-04 22:05 PKT
+- ch05_plan_check.md added (PASS conditional on M-1 death not causal, M-2 no pack rule stated). No canon change. Backup: /workspace/wolfgod_backup_ch05check_20261104_2203/.
+
+## v0.8.2 note · 2026-11-05 22:05 PKT
+- ch06_plan_check.md added (PASS cond. M-1 beat-2 giving/keepers). Moss logged RELAYED-UNVERIFIED. No canon change. Backup: /workspace/wolfgod_backup_ch06check_20261105_2203/.

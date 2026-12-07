@@ -1,0 +1,372 @@
+{
+  "novel": "wolf-sovereign",
+  "confirmed": true,
+  "confirmed_on": "2026-11-11",
+  "confirmed_note": "Author (Umair) chose 'Refresh and draft' on 2026-11-11: drafting proceeds on the defaults recorded in decisions.md (marked DEFAULT). Every default stays open for author review. Canon is still frozen (rules_sheet R-42): a default is a drafting choice, never canon.",
+  "paths": {
+    "chapters_dir": "chapters",
+    "archive_dir": "chapters/archive",
+    "drafts_dir": "_pipeline/drafts",
+    "reviews_dir": "_pipeline/reviews",
+    "gate_ledger": "_pipeline/reviews/gate_ledger.md",
+    "bible": [
+      "story-book/story_book.md",
+      "story-book/rules_sheet.md",
+      "worldbuilding/wolfgod/open_questions.md",
+      "worldbuilding/wolfgod/rank_mechanics.md",
+      "worldbuilding/wolfgod/rank_capability_table.md",
+      "worldbuilding/wolfgod/foreshadowing.md",
+      "worldbuilding/wolfgod/CHANGELOG.md",
+      "worldbuilding/wolfgod/proposals_q1-20.md",
+      "worldbuilding/wolfgod/REV-1_mobility.md"
+    ],
+    "plans": [
+      "_pipeline/plans/ch07_plan.md",
+      "_pipeline/plans/ch08_plan.md",
+      "_pipeline/plans/ch09_plan.md",
+      "plans/ch07_plan_proposal.md",
+      "plans/ch06_plan.md",
+      "outlines/book1_outline_v3.md",
+      "worldbuilding/wolfgod/ch06_plan_check.md",
+      "worldbuilding/wolfgod/ch05_plan.md",
+      "worldbuilding/wolfgod/ch05_plan_check.md",
+      "worldbuilding/wolfgod/ch04_plan.md",
+      "worldbuilding/wolfgod/ch04_plan_check.md",
+      "worldbuilding/wolfgod/ch03_plan.md",
+      "worldbuilding/wolfgod/ch03_plan_check.md",
+      "worldbuilding/wolfgod/ch02_plan.md",
+      "worldbuilding/wolfgod/ch02_plan_check.md",
+      "worldbuilding/wolfgod/ch01_plan.md",
+      "worldbuilding/wolfgod/ch01_plan_check.md",
+      "worldbuilding/wolfgod/book1_outline_check.md",
+      "plans/ideas/wolf_god_raw.md"
+    ],
+    "tracking": [
+      "notes/status-from-grok-bot.md",
+      "reviews/approvals/wolfgod_approvals.md",
+      "worldbuilding/wolfgod/ch06_notes.md",
+      "worldbuilding/wolfgod/ch05_notes.md",
+      "worldbuilding/wolfgod/ch04_notes.md",
+      "worldbuilding/wolfgod/ch03_notes.md"
+    ],
+    "past_reviews": [
+      "reviews/wolfgod_ch01_v1_beta.md",
+      "reviews/wolfgod_ch02_v1_beta.md",
+      "reviews/wolfgod_ch03_v1_beta.md",
+      "reviews/wolfgod_ch03_v1_editor.md",
+      "reviews/wolfgod_ch03_v2_beta.md",
+      "reviews/wolfgod_ch03_v2_editor.md",
+      "reviews/wolfgod_ch04_v1_beta.md",
+      "reviews/wolfgod_ch04_v1_editor.md",
+      "reviews/wolfgod_ch04_v2_beta.md",
+      "reviews/wolfgod_ch04_v2_editor.md",
+      "reviews/wolfgod_ch05_v1_beta.md",
+      "reviews/wolfgod_ch05_v2_beta.md",
+      "reviews/wolfgod_ch06_v1_beta.md",
+      "reviews/wolfgod_ch06_v2_beta.md",
+      "reviews/wolfgod_review_ch01.md",
+      "reviews/wolfgod_review_ch02.md"
+    ],
+    "other": [
+      "MANIFEST.md",
+      "manifest.json",
+      "Wolf_Sovereign_current_concatenated.md",
+      "worldbuilding/wolfgod/chapters/",
+      "worldbuilding/wolfgod/book1_outline_draft.md",
+      "worldbuilding/wolfgod/book1_outline_v2.md",
+      "worldbuilding/wolfgod/ch06_selfcheck.py"
+    ],
+    "read_only": [
+      "archive",
+      "exports",
+      "provenance",
+      "publisher-screenshots",
+      "source",
+      "chapters",
+      "story-book",
+      "outlines",
+      "plans",
+      "reviews",
+      "notes",
+      "worldbuilding",
+      "MANIFEST.md",
+      "manifest.json",
+      "Wolf_Sovereign_current_concatenated.md"
+    ],
+    "_note": "archive_dir chapters/archive exists and is empty; promotion copies the old file there first. Story book and rules sheet are the bible, but only lines tagged CANON bind; PROPOSAL lines are never printed as fact (rules_sheet R-42; the 11:06 rule). Published chapters govern continuity (ch03_plan_check F-6).",
+    "_other_note": "All read-only. MANIFEST/manifest.json: sync inventory with hashes. The concatenated file is an export of Ch1-6. worldbuilding/wolfgod/chapters/ holds Grok-box chapter versions v1/v2 and per-chapter notes (the v2 files equal chapters/). Outline draft/v2 are superseded by outlines/book1_outline_v3.md. The *.bak_* files and *_v1_to_v2.diff files are history. ch06_selfcheck.py is a Grok-era script, not used."
+  },
+  "chapters": {
+    "found": 6,
+    "latest": 6,
+    "missing_numbers": [],
+    "duplicates": {},
+    "filename_pattern": "ch_{N:04d}_chapter-{N}-{slug}.md",
+    "filename_examples": [
+      "ch_0004_chapter-4-whats-left-after-a-fire.md",
+      "ch_0005_chapter-5-shelf-ice.md",
+      "ch_0006_chapter-6-new-skin.md"
+    ],
+    "archive_examples": [],
+    "title_format_examples": [
+      "# Chapter 4: What’s Left After a Fire",
+      "# Chapter 5: Shelf Ice",
+      "# Chapter 6: New Skin"
+    ],
+    "section_separator": "---"
+  },
+  "style": {
+    "spelling": "US",
+    "target_words": 3300,
+    "min_words": 3000,
+    "recent_median_words": 3352,
+    "limits_per_1k": [
+      {
+        "name": "did_not",
+        "regex": "\\b(?:did not|didn't|didn’t)\\b",
+        "max": 3.5
+      },
+      {
+        "name": "looked_at",
+        "regex": "\\blooked at\\b",
+        "max": 2.5,
+        "note": "DEFAULT 2026-11-11 (SQ-12): Ch4-6 run 2.39/1.81/2.47; a ceiling, not a target"
+      },
+      {
+        "name": "the_way",
+        "regex": "\\bthe way\\b",
+        "max": 1.0,
+        "note": "DEFAULT 2026-11-11 (SQ-11): Ch4-6 run 0.90/0.60/0.27; Grok-era target was few"
+      },
+      {
+        "name": "em_dash",
+        "regex": "—",
+        "max": 0
+      }
+    ],
+    "max_count": [
+      {
+        "name": "refrain 'for a long time' (Ch1-6 max 3)",
+        "regex": "\\bfor a long time\\b",
+        "max": 3
+      },
+      {
+        "name": "refrain 'no word/name for' (Ch1-6 max 3)",
+        "regex": "\\bno (?:word|name)s? for\\b",
+        "max": 3
+      },
+      {
+        "name": "refrain 'could not read/tell' (Ch1-6 max 2)",
+        "regex": "\\b(?:could not|couldn[’']t) (?:read|tell)\\b",
+        "max": 2
+      },
+      {
+        "name": "tic 'did not / had no need to' (fixed twice by beta, Ch3 v1 L275 and Ch4 v1 L363; Ch1-6 have 0)",
+        "regex": "\\b(?:did not|didn[’']t|had no|no) need to\\b",
+        "max": 0
+      },
+      {
+        "name": "tic 'Not X. Not Y.' pair (beta tic list; Ch1-6 have 0)",
+        "regex": "\\bNot [^.!?\\n”]{1,40}\\. Not\\b",
+        "max": 0,
+        "case": true
+      },
+      {
+        "name": "paragraph over 70 words (plan style target; Ch1-6 have 0)",
+        "regex": "(?m)^(?:[^\\s]+[ ]+){70,}[^\\s]+",
+        "max": 0
+      },
+      {
+        "name": "'as if' (simile budget is 4 per chapter; Ch1-6 use 0-2 'as if')",
+        "regex": "\\bas if\\b",
+        "max": 2
+      }
+    ],
+    "process_words": [
+      "\\bCANON\\b",
+      "\\bD-\\d+\\b",
+      "\\bDIR-\\d\\b",
+      "\\bF\\d-\\d+\\b",
+      "\\bGrok\\b",
+      "\\bM-\\d\\b",
+      "\\bManager\\b",
+      "\\bOQ-\\d+\\b",
+      "\\bP-\\d+\\b",
+      "\\bPENDING\\b",
+      "\\bPROPOSAL\\b",
+      "\\bQ-\\d+\\b",
+      "\\bR\\d+\\b",
+      "\\bRule \\d+\\b",
+      "\\bS-\\d\\b",
+      "\\bSQ-\\d+\\b",
+      "\\bUmair\\b",
+      "\\bWB\\b",
+      "\\bWorld Builder\\b",
+      "\\b[CST]\\d+\\b",
+      "\\bbeta\\b",
+      "\\bbible\\b",
+      "\\boutline\\b",
+      "\\bstory ?book\\b",
+      "\\bwolfgod\\b"
+    ],
+    "length_note": "rules_sheet R-17 [DIRECTION]: chapters are at least 3,000 words. Grok-era plans target ~3,300 (ch05/ch06 plans). Ch1-6 run 3,140-3,649 body words."
+  },
+  "rules": [
+    {
+      "id": "C1 new proper noun: only Ash, Burr, Moss, Hale are named (Hale from Ch6); log any new name in lore_log.md or cut it",
+      "regex": "(?<=[a-z,] )(?!(?:Ash|Burr|Moss|Hale|I)\\b)[A-Z][a-z’']+(?=[^\\n]*[.?])",
+      "level": "warn",
+      "case": true
+    },
+    {
+      "id": "C2 after the Ch4 naming, narration says Ash/Burr/Moss (dialogue may still say 'the runt', as the rough voice does in Ch6)",
+      "regex": "\\bthe (?:runt|big one|sister)\\b(?![^“”\\n]*”)",
+      "level": "warn",
+      "from_chapter": 5
+    },
+    {
+      "id": "C3 voice-only wolves are 'it' (ch03_plan_check F-4): the rough voice, the thin voice, the young nervous one, the strangers",
+      "regex": "\\b(?:the (?:rough|thin) voice|the rough-voiced wolf|the young nervous one)\\b,?(?: \\w+){0,2}? (?:lowered|raised|lifted|shook|tilted|turned|bared|flattened|pricked|dropped|hung|cocked|swung|ducked|curled) (?:his|her) (?:head|tail|ears?|hackles|teeth|lip|muzzle|nose|chin)\\b",
+      "level": "warn"
+    },
+    {
+      "id": "C4 no side is ever named for Ash's torn ear or bad forepaw, or the young wolf's wounded shoulder",
+      "regex": "\\b(?:left|right) (?:fore|hind |back |front )?(?:paw|forepaw|foreleg|leg|ear|shoulder)s?\\b",
+      "level": "warn"
+    },
+    {
+      "id": "C5 human time or distance unit (Ch1-6 measure in lengths, paces, breaths)",
+      "regex": "\\b(?:minutes?|hours?|miles?|yards?|inch(?:es)?|weeks?|months?|o[’']clock|clock)\\b|\\b(?:feet|foot) (?:away|long|high|deep|tall|wide|off)\\b|\\bseconds?(?= later| before| after| ago| or two)|\\b(?:for|in) a second\\b",
+      "level": "warn"
+    },
+    {
+      "id": "C6 human-world object or person (none in Ch1-6; humans are not on the page, SQ-19 default)",
+      "regex": "\\b(?:knife|knives|blade|rope|glass|doors?|doorway|wheels?|coins?|road|houses?|roof|window|cloth|iron|steel|paper|needle|bowl|cup|candle|lantern|sword|arrow|spear|gun|rifle|traps?|fence|village|town|humans?|man|men|woman|women|people|person)\\b",
+      "level": "warn"
+    },
+    {
+      "id": "C7 modern idiom; the novel says cub, never pup ('dogs' is in-world speech, Ch6)",
+      "regex": "\\b(?:okay|yeah|kids?|mom|mum|dad|guys?|pups?|puppy|puppies)\\b",
+      "level": "warn"
+    },
+    {
+      "id": "C8 rank label: the pack's hierarchy is shown, never labelled (ch04_plan_check C4-5, F-3)",
+      "regex": "\\b(?:alpha|omega|luna|leaders?|pack ?leader|lead wolf|chief|clan|tribe)\\b",
+      "level": "warn"
+    },
+    {
+      "id": "T1 straight quote or apostrophe: Ch1-6 use curly quotes only",
+      "regex": "[\"']",
+      "level": "fail",
+      "case": true
+    },
+    {
+      "id": "T2 semicolon or exclamation mark: none in Ch1-6",
+      "regex": "[;!]",
+      "level": "warn",
+      "case": true
+    },
+    {
+      "id": "L1 frozen lore word on the page (guardrails, ch05/ch06 plans; 11:06 rule; Ch7-9 hybrid direction): aura, tribute, Sovereign, Demi-God, Warden, Planetary, Moon-Walker, shrine, Great Hunt, Crag-kin, Order/Chaos as powers",
+      "regex": "\\b(?:auras?|tributes?|Sovereigns?|Demi-?Gods?|Warden|Planetary|Moon-Walker|shrines?|shrine-keepers?|Great Hunt|Crag-kin)\\b",
+      "level": "fail"
+    },
+    {
+      "id": "L2 near-lore word (ch06_plan_check M-1, S-1; hybrid direction): keepers, core, level, rank, step(s) as a stage, 'chosen'/'given' of wolves. Warn: read each hit; ordinary uses (level ground, rank smell) are fine",
+      "regex": "\\b(?:keepers?|cores?|levels?|ranks?|ranked)\\b",
+      "level": "warn"
+    },
+    {
+      "id": "L3 outline placeholder name on the page (adults stay unnamed; ch05_plan_check F5-1; ch04_notes item 1): Thorn, Old Brand, Sedge, Lichen, Wren",
+      "regex": "\\b(?:Thorn|Brand|Sedge|Lichen|Wren)\\b",
+      "level": "fail",
+      "case": true
+    },
+    {
+      "id": "L4 'god' in narration (D-23 PENDING; Ch1 prints it only in elders' dialogue)",
+      "regex": "\\bgods?\\b(?![^“”\\n]*”)",
+      "level": "warn"
+    },
+    {
+      "id": "L5 'grey' (US spelling 'gray'; ch03_plan_check F-1)",
+      "regex": "\\bgrey\\b",
+      "level": "fail"
+    },
+    {
+      "id": "L6 'the moon' (D-4 PENDING; decorative only, the Ch2 song and sky; no counting or mechanics)",
+      "regex": "\\bmoons?\\b",
+      "level": "warn"
+    }
+  ],
+  "sentence_rules": [
+    {
+      "id": "S1 Moss died in Ch5: from Ch6 she acts only in memory",
+      "all": [
+        "\\bMoss\\b",
+        "\\b(?:says?|said|asks?|asked|answers?|answered|whispers?|whispered|calls?|called|runs?|ran|walks?|walked|bumps?|bumped|push(?:es|ed)?|nosed?|licks?|licked|growls?|growled|laughs?|laughed|stands?|stood|follows?|followed|waits?|waited)\\b"
+      ],
+      "level": "warn",
+      "from_chapter": 6
+    },
+    {
+      "id": "S2 nobody saw what happened under the ice (Ch5), and nobody else knows about Ash's heat or the hum (F5-10)",
+      "all": [
+        "\\b(?:Burr|Hale|[Hh]is mother|[Tt]he (?:young wolf|rough voice|thin voice|white-patched male|gray-muzzled she-wolf))\\b",
+        "(?i)\\b(?:under the ice|the heat|the hum)\\b",
+        "(?i)\\b(?:saw|seen|knew|known|smelled|noticed|guessed|sensed|felt)\\b"
+      ],
+      "level": "warn",
+      "from_chapter": 6
+    },
+    {
+      "id": "S3 Hale and being given/chosen/taken in one sentence (ch06_plan_check M-1: fear shown, never explained)",
+      "all": [
+        "\\bHale\\b",
+        "(?i)\\b(?:given|giving|chosen|choose|taken|sent|list|mountain)\\b"
+      ],
+      "level": "warn",
+      "from_chapter": 7
+    },
+    {
+      "id": "S4 eating and a change in Ash in one sentence (ch06_plan_check S-1; D-10 PENDING: never say eating does anything)",
+      "all": [
+        "(?i)\\b(?:ate|eaten|eat|eating|swallowed|meat|bite)\\b",
+        "(?i)\\b(?:the heat|the hum|second heart|heartbeat|stronger|changed|change)\\b"
+      ],
+      "level": "warn",
+      "from_chapter": 7
+    }
+  ],
+  "gate": {
+    "pass_min": 9,
+    "categories": [
+      "Opening hook",
+      "Atmosphere",
+      "Prose quality",
+      "Suspense",
+      "Mystery and foreshadowing",
+      "Character introduction",
+      "Emotional investment",
+      "Worldbuilding clarity",
+      "Magic or power-system clarity",
+      "Action readability",
+      "Pacing",
+      "Chapter ending"
+    ],
+    "note": "Same bar as the Grok-era scorecard (Manager Nov 5): every category >= 9 (reviews/wolfgod_ch06_v1_beta.md)."
+  },
+  "needs_author_confirmation": [
+    "NON-BLOCKING (defaulted 2026-11-11): AD-3 direction for Ch7-9: you said 'you decide'; Claude chose HYBRID (Ch7 = the Grok Ch7 proposal; Ch8-9 keep the outline's events, felt only; no core/aura/tribute/keepers/Great Hunt; adults unnamed). Keep HYBRID, or switch to the outline as written (which needs rulings on OQ-05, D-10, M-2/D-6 and the names Thorn/Old Brand/Sedge)? (keep / switch)",
+    "NON-BLOCKING (defaulted 2026-11-11): Plan defaults in _pipeline/plans/ch07_plan.md, ch08_plan.md and ch09_plan.md (titles 'Before the Long Run' / 'Hard Ground' / 'Marked'; Hale kept with the stayers; the rough voice marks Ash; the strangers come for elk meat in Ch9; Ash stops faking the bow; Burr turns). Approve, or list changes. (approve / changes)",
+    "NON-BLOCKING (defaulted 2026-11-11): L4 seed gap: the outline seeds Ash's L4 by showing the young wolf's frost aura in Ch7 (OQ-05). HYBRID drops it, so nothing seeds L4 before Ch12 yet. Rule on OQ-05, or approve a felt-only substitute later? (rule / later)",
+    "NON-BLOCKING (defaulted 2026-11-11): SQ-11 / SQ-12: style limits 'the way' 1.0 per 1k and 'looked at' 2.5 per 1k, set from Ch4-6. Keep? (keep / give numbers)",
+    "NON-BLOCKING (defaulted 2026-11-11): SQ-14 / SQ-15 / SQ-18: semicolons and exclamation marks warn; refrain caps 3/3/2; 'every inch', 'a week old' and 'an hour before' treated as slips. Keep? (keep / change)",
+    "NON-BLOCKING (defaulted 2026-11-11): SQ-19 / SQ-28 / SQ-30: no humans on the page; no adult kin but the mother; pack size unnumbered. Keep? (keep / change)",
+    "NON-BLOCKING (defaulted 2026-11-11): SQ-20 / F-3: the rough voice acts with authority and is never labelled, and it marks Ash in Ch8 (outline: Old Brand). Is the rough voice Old Brand? (yes / no / later)",
+    "NON-BLOCKING (defaulted 2026-11-11): SQ-21: the young wolf was away on patrol during the Ch2 giving. Keep? (yes / no)",
+    "NON-BLOCKING (defaulted 2026-11-11): SQ-26: sides are never named for the ear, the paw or the wound. Keep? (yes / give sides)",
+    "NON-BLOCKING (defaulted 2026-11-11): SQ-29: the Ch1 carry order is read as newborn confusion. Keep? (yes / slip)",
+    "NON-BLOCKING (defaulted 2026-11-11): Names: Burr, Ash and Hale are still PROPOSAL names, and Moss is CONFIRMED in the approvals ledger but RELAYED-UNVERIFIED per the World Builder. Approve all four? (yes / renames)",
+    "NON-BLOCKING (defaulted 2026-11-11): writing_guidelines_v1.md (Grok box /workspace/pipeline/) was never synced. Its paragraph and combat rules (R-36) are known only through citations. Export it? (yes / skip)"
+  ]
+}
