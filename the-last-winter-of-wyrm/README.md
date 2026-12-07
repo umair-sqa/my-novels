@@ -30,4 +30,4 @@ The seven foundational worldbuilding phases cover planetary geography, ecology, 
 ## Manuscript status
 The previous 58-chapter manuscript was based on a 180-year life and is now legacy draft material. Chapters 1–20 have been rewritten as the opening arc. Chapters 21–58 will be selectively reused, restructured, or replaced after the multi-millennial chronology and full saga architecture are designed.
 
-**Next required work:** Complete the developmental and continuity review of Chapters 1–20, redesign the full chronology and long-life biology, then map the larger saga and arc structure before continuing the remaining chapters.
+**Next required work:** Apply the 2026-12-08 Chapters 1–20 review findings, complete the developmental second pass of Chapters 11–20, validate the growth/flight model and independent-range handoff, and repeat the full continuity/developmental gate. Chapters 21–40 must not begin until that gate passes.
