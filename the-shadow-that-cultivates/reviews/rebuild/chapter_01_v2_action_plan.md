@@ -89,8 +89,8 @@ Do not draft/rewrite Chapters 2–20 until v2 Chapter 1 has passed review and th
 ## V2 completion record — 2026-12-08
 
 **Candidate:** `chapters/rebuild/chapter_01_v2.md`  
-**Git blob SHA:** `8b8fdd7bfdf9992701e253f6fb3254db2964d2c3`  
-**Body word count:** 3,724  
+**Git blob SHA:** `361ba156f84da1e366118248019c73e50ace7436`  
+**Body word count:** 3,728  
 **Status:** Internal review PASS WITH OPEN VALIDATION ITEMS; NOT author-approved, NOT canon-promoted.
 
 ### Changes applied
@@ -101,7 +101,7 @@ Do not draft/rewrite Chapters 2–20 until v2 Chapter 1 has passed review and th
 - Applied configured prose-count reductions, curly punctuation, and paragraph splits.
 
 ### Config-based checks on exact v2 blob
-- Body words: 3,724 (minimum 3,000; target 3,100).
+- Body words: 3,728 (minimum 3,000; target 3,100).
 - `did not` family: 3 / 3.5 per 1,000 maximum.
 - `looked at`: 2 / 1.2 per 1,000 maximum.
 - `the way`: 0 / 0.6 per 1,000 maximum.
