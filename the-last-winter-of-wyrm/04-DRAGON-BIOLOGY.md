@@ -1,6 +1,6 @@
 # Dragon Biology and Life History
 
-This file is the practical reference for drafting the protagonist's body, movement, feeding, injury, magical physiology, and ageing. The selected model is a four-limbed, pterosaur-inspired flyer with fictional elemental adaptations.
+This file is the practical reference for drafting the protagonist's body, movement, feeding, injury, magical physiology, reproduction, parental care, and ageing. The selected model is a four-limbed, pterosaur-inspired flyer with fictional elemental adaptations.
 
 ## Selected body and performance baseline
 - Four limbs total: two hindlimbs and two winged forelimbs.
@@ -16,16 +16,28 @@ The protagonist is a magical true dragon with a natural lifespan of **at least 3
 
 Magical physiology slows senescence and supports tissue maintenance across millennia. It does not make the dragon immortal or invulnerable. The body still requires nutrition, hydration, oxygen, rest, thermal regulation, and elemental reserves. Injury, disease, starvation, environmental stress, and severe magical disruption can still cause lasting damage or death.
 
-Ageing should be gradual and biologically legible. The exact age boundaries for juvenile, adult, elder, and ancient stages remain OPEN until the long-life chronology and growth curve are designed. Do not use the former sexual maturity around 30, prime at 45–125, senescence from 126–150, or typical lifespan 160–190 as current canon without recalibration.
+Ageing should be gradual and biologically legible. Exact age boundaries for juvenile, adult, elder, and ancient stages remain OPEN until the long-life chronology and growth curve are designed. Do not use the former sexual maturity around 30, prime at 45–125, senescence from 126–150, or typical lifespan 160–190 as current canon without recalibration.
 
-## Early-life anchors retained for Chapters 1–20
-The opening chapters retain their existing early-life chronology:
-- Hatching in CR 612, age 0.
-- Leaves the nursery network around age 3.
-- Surface exploration and early flight competence around ages 4–8.
-- Subadult dispersal and durable den use through the later teens and twenties.
+## Reproduction, nesting, and parental care — selected working model
+The protagonist is born into a clutch and is raised in a family territory. The mother incubates and guards the eggs in a stable thermal nesting chamber, then remains an active protector and teacher during the early juvenile period. Her care is expressed through dragon-appropriate behaviour: positioning her body to block threats or drafts, controlling access to dangerous passages, moving or presenting food when the young cannot obtain it safely, using calls, scent, posture, touch, and demonstrations, and intervening when a threat exceeds the hatchlings' abilities.
 
-These are narrative anchors for the opening arc, not a complete life-stage model. The exact physical growth curve must be reconciled with the revised longevity before later chapters are drafted.
+Do not portray the mother as constantly hovering over every hatchling. Care changes as the young develop. She gradually allows exploration, watches from defensible positions, corrects dangerous behaviour, and exposes the juveniles to manageable risks. She can misjudge, become tired, be distracted by hunting or territorial duties, and have individual preferences. She is a character with her own needs and agency, not a tutorial device.
+
+The protagonist has siblings. The clutch size is not fixed yet. Siblings must be distinguishable through behaviour, appetite, risk tolerance, play, learning speed, preferred microhabitats, and relationships. Competition for food, warmth, and space is natural, but sibling life should also include play, familiarity, cooperation, comfort, and attachment.
+
+The father's reproductive role, presence, and long-term involvement are OPEN. Do not infer absence or death. Before defining this, establish whether adult dragons form enduring pairs, seasonal associations, territorial partnerships, or another credible mating system. If a father appears, his involvement should follow that model and be individually characterized.
+
+The family dungeon is a naturally formed wild dungeon that the mother has occupied and made into a stable nesting territory. It includes a thermal nesting chamber, water access, prey-bearing passages, resting sites, hunting routes, and defensible approaches. The mother defends a core territory but cannot make every passage safe. The dungeon remains an ecosystem with competing organisms, resource fluctuations, geological hazards, and seasonal changes.
+
+### Juvenile development and dispersal
+The protagonist is expected to leave the family territory at approximately **10–12 years old**. This is a provisional developmental window selected for the story, not a universal or exact biological deadline. Separation occurs when increasing body size, food demand, hunting range, and territorial needs make permanent co-residence increasingly costly. Sibling dispersal may happen at different times and through different routes.
+
+The mother does not simply reject or expel a child she no longer loves. She may encourage independence, tolerate a period of return visits, defend the young dragon during a dangerous transition, or help her learn the surrounding range. The precise departure circumstances should emerge from character, ecology, and plot. Leaving the nest marks social and territorial independence, not full physical or reproductive adulthood.
+
+Physical growth, flight competence, territorial independence, sexual maturity, and full adult size are separate developmental processes. Do not make all of them happen at age 10–12. The exact ages for later milestones remain OPEN pending a full growth and reproductive model.
+
+## Early-life anchors
+The previous orphaned-hatchling opening and nursery-collapse sequence are **SUPERSEDED**. The new opening begins in an occupied family nest with the mother present and siblings alive. The exact hatch date remains CR 612 unless the chronology revision establishes a reason to change it. The old departure from the nursery around age 3 is no longer current canon.
 
 ## Growth and body tracking
 Growth responds to food, disease, injury, season, magical field exposure, and development. Avoid rigid level-up milestones. For every major time skip, record approximate body size, mass, wingspan, physical capability, learned behaviours, and lasting injuries. A new quantitative growth curve must be designed for the multi-millennial lifespan.
