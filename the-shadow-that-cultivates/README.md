@@ -23,4 +23,4 @@ Shen Li cannot cultivate normally, but his shadow cultivates independently. Powe
 - [Archive](10-ARCHIVE/)
 
 ## Migration note
-Restructured to the my-novels standard layout. Existing rebuild architecture docs were moved under `11-REVISION/`. Full legacy source imported from [`umair-sqa/novels-in-progress`](https://github.com/umair-sqa/novels-in-progress).
+Restructured to the my-novels standard layout. Existing rebuild architecture docs live under optional `11-REVISION/` (official template slot after `01`–`10`). Full legacy source imported from [`umair-sqa/novels-in-progress`](https://github.com/umair-sqa/novels-in-progress).

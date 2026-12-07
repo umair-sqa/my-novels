@@ -21,5 +21,6 @@
 - [Continuity](08-CONTINUITY/)
 - [Research](09-RESEARCH/)
 - [Archive](10-ARCHIVE/)
+- [Revision](11-REVISION/)
 
-Only author-approved details become canon.
+Only author-approved details become canon. Omit the Revision link until a novel needs an active rebuild track.
