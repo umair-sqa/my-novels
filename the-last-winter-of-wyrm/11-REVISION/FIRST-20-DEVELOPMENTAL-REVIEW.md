@@ -191,6 +191,24 @@ Do not add cliffhangers to every chapter. The quiet ending of Chapter 20 is appr
 8. Design the independent-range arc from the actual Chapter 20 state: temporary shelter, limited water, small prey, no established den, no proven large-prey independence.
 9. Re-run developmental, continuity, causality, pacing, and serial-batch review across all twenty chapters after revisions.
 
+## 10. Remediation log — 2026-12-08, second production pass
+
+Completed after the diagnostic review:
+- Chapters 11–15 revised with fuller spatial staging, physical attempts, obstacles, choices, and consequences. No new major encounter or altered chapter outcome was introduced.
+- Chapter 2 now anchors that the third egg has opened since the first hatchling arrived; the exact moment remains unknown.
+- Timeline and batch-state records reflect the anchor and the Chapters 11–15 revised scene states.
+- The mother’s Chapter 15 wound remains open at the end of that chapter; it is not marked healed until Chapters 16–20 establish a recovery state.
+- Added `08-CONTINUITY/CINDERFALL-FAMILY-DUNGEON-REGISTER.md` and `OBSERVED-FAUNA-REGISTER.md`. These are evidence registers, not measured maps or new species canon. The Chapter 8/11 tremor mechanism remains unknown.
+- Added `JUVENILE-GROWTH-AND-FLIGHT-RECONCILIATION.md` and `INDEPENDENT-RANGE-ARC-BRIEF.md`. They record only demonstrated capabilities and identify the old 180-year numerical schedule as unsafe for current drafting.
+
+Still open:
+- Chapters 16–20 need their developmental second pass and the mother’s injury must be tracked through the endpoint.
+- The topology must be checked against the atlas; exact route geometry and tremor mechanism remain unverified.
+- A coherent numerical multi-millennial growth/flight model remains unselected. No powered-flight milestone or adult dimensions are authorised by this pass.
+- The independent-range plan remains a proposal, not future canon.
+
+**Current disposition: GATE NOT PASSED. Chapters 21–40 remain unauthorised.**
+
 ## 9. Gate decision
 
 **Chapters 21–40 are NOT authorised by this review.**
