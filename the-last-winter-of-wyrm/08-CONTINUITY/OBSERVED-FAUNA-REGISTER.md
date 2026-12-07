@@ -29,3 +29,5 @@
 No animal response in Chapters 8 or 11 establishes that fauna can predict tremors. Do not make creatures flee before future tremors unless the story establishes a sensory cue and demonstrates it consistently.
 
 The Chapter 1 pale intruder, Chapter 7 plated cave intruder, Chapter 14/18 burrower, Chapter 12/16 cave grazer, and Chapter 15 pale-maned predator remain separate descriptive entries. No new species has been canonised by this register.
+
+| Small animal below escarpment slab — visual observation | Ch. 22 | Low to ground; blunt front; two dark points turned toward open shelf; dull dust-marked back; retreats beneath slab | Potential small prey | Unidentified; do not equate with any named catalogue species or assume same individual as Chapter 20 scent |
