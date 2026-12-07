@@ -12,7 +12,7 @@
 
 ## Project map
 - [Novel brief](01-NOVEL-BRIEF.md)
-- [Story bible](02-STORY-BIBLE.md)
+- [Story book](02-STORY-BOOK.md)
 - [World and setting](03-WORLD-AND-SETTING.md)
 - [Characters](04-CHARACTERS.md)
 - [Story structure](05-STORY-STRUCTURE.md)
@@ -21,5 +21,6 @@
 - [Continuity](08-CONTINUITY/)
 - [Research](09-RESEARCH/)
 - [Archive](10-ARCHIVE/)
+- [Revision](11-REVISION/)
 
-Only author-approved details become canon.
+Only author-approved details become canon. Omit the Revision link until a novel needs an active rebuild track.
