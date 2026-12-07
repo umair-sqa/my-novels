@@ -38,3 +38,5 @@ A young dragon has left the family range but has not yet earned a den or territo
 ## Explicitly unresolved
 
 The father's reproductive role, mating system, exact species taxonomy, geological tremor mechanism, internal dungeon measurements, water-source connections, numerical growth curve, adult dimensions, powered-flight age, and reproductive maturity remain open. None is required to draft this mini-arc within its current limits.
+
+| 2026-12-08 | Chapter 22 drafted and accepted. The animal is seen but escapes beneath the slab; the protagonist learns that a direct lunge and forcing the stone are unsafe. The animal and possible second refuge route remain unidentified/unconfirmed. |
