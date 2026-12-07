@@ -9,7 +9,7 @@
 ## Established events
 
 - The protagonist returns to the slab refuge identified by scent and tracks in Chapter 21.
-- She observes a small animal emerge partially from beneath the slab. It has a low body, a blunt front, and a dull dust-marked back; no species or individual identity is established.
+- She observes a small animal emerge partially from beneath the slab. It appears low to the ground, with a dull back carrying dust and darker marks; no further anatomy or species identity is established.
 - A short lunge fails because the animal retreats beneath the slab before she can reach it.
 - The slab does not shift under her claw. The gap is too low for her head and unsafe to force.
 - A narrow crack at the far side carries a faint outward airflow and the animal's scent. Scraping loose grit dislodges a pebble inward and produces movement/sound beyond the visible opening.
