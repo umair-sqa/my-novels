@@ -4,7 +4,7 @@
 **Manuscript baseline:** `main`, family-childhood rebuild  
 **Review method:** Novel Review Prompt Book — reviewer principles, review workflow, evidence/severity format, character-development audit, plot-causality audit, worldbuilding consistency audit, continuity audit, pacing/repetition audit, and serial chapter/batch retention audit  
 **Writing standard checked:** Novel Prompt Book — project governance, continuity, developmental revision, serial storytelling, and Storytelling Bible  
-**Disposition:** **GATE NOT PASSED — do not draft Chapters 21–40 yet**
+**Final disposition:** **FIRST-TWENTY GATE PASSED WITH SCOPE RESTRICTIONS — 2026-12-08.** See the consolidated regression and final gate decision in Section 13. The earlier NOT PASSED verdicts in Sections 9 and 11 are historical review-stage decisions and are superseded by Section 13.
 
 ## 1. Scope and evidence coverage
 
