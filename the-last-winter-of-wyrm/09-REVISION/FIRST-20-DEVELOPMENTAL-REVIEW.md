@@ -1,90 +1,83 @@
 # Developmental Review — Opening Twenty Chapters
 
-**Review stage:** First storytelling rewrite / pass 1  
+**Review stage:** Family-childhood rebuild / first prose pass  
 **Scope:** Chapters 1–20  
-**Disposition:** Promising revised opening; pass 2 continuity and prose review required
+**Disposition:** New structural direction established; continuous developmental and prose review still required
 
 ## Overall assessment
 
-The revised opening now has a clearer continuous progression: a hatchling escapes a failing nursery, loses access to an early refuge, finds a second basin, confronts predators, returns to the remains of the adult that guarded the egg, reaches the surface, learns to fly, suffers a lasting wing injury, studies prey and competitors, and establishes a den.
+The opening has been rebuilt around a living dragon family. The protagonist hatches in an occupied nest with her mother and two siblings. The first twenty chapters follow her from complete dependence through sensory recognition, shared warmth, feeding, exploration, hunting lessons, sibling conflict, ecological pressure, early gliding, and eventual dispersal at approximately age eleven.
 
-This is a stronger causal sequence than the former chain of short vignettes. The chapters contain more immediate objectives, obstacles, tactical choices, and consequences. The scale from the dead adult gives the opening a recurring physical and sensory anchor without requiring human-style thought.
+This replaces the former orphaned-hatchling survival sequence. The mother remains a character with agency and needs, not a device that exists only to protect or explain. The siblings are differentiated by observed behaviour. The departure is a developmental and territorial transition rather than a rejection or an arbitrary tragedy.
 
-The opening twenty are **not final**. They have received a substantial rewrite, but need a continuous-sequence read and a second developmental pass.
+The new first twenty are a **first prose pass, not final manuscript quality**. The next review must read all twenty chapters as one continuous experience and check that time progression, family attachment, ecology, and character development feel earned.
 
-## What improved
+## What the rebuild establishes
 
-1. **Stronger forward motion:** Several chapter endings now create a concrete next problem rather than merely stating a lesson.
-2. **Causal survival arc:** The hatchling's moves from nursery to first pool, second basin, upper fissure, and surface are motivated by changing food, water, predators, and geology.
-3. **Emotional anchor:** The adult's scale is retrieved and carried forward. This provides a material reminder of the lost parent.
-4. **Earned capability:** Flight develops through repeated failed attempts, weather observation, and short controlled glides.
-5. **Consequential injury:** The left wing injury changes how she hunts and travels; the storm later reopens the same scar.
-6. **Territorial progression:** The seasonal circuit and scent marks emerge from repeated use rather than an abstract claim of ownership.
-7. **Recurring opposition:** The large quadrupedal forest predator is foreshadowed before its direct encounter and remains unresolved at Chapter 20.
-8. **Long-life compatibility:** The first twenty chapters remain early-life material and do not rely on the superseded 180-year lifespan.
-
-## Remaining findings
-
-### 1. Sentence and chapter-ending pattern
-Some chapters still use a repeated pattern of a short declarative observation followed by an explicit thematic conclusion. This can become predictable across twenty chapters.
-
-**Pass 2 action:** Remove explanatory closing lines when the scene's physical consequence already communicates the point. Vary chapter endings: image, decision, unanswered danger, quiet recognition, or an action that carries into the next chapter.
-
-### 2. The adult's scale needs continued narrative purpose
-The scale is an effective emotional object, but it must not become a token that appears only when the story needs sentiment.
-
-**Pass 2 action:** Track where she stores and carries it. Let its scent, texture, damage, and placement change naturally. Use it sparingly; do not force it into every chapter.
-
-### 3. The thermal disturbance is established but not yet legible as a long-term thread
-The failing nursery heat seam, water movement, and changing pool levels imply a larger geological/elemental process.
-
-**Pass 2 action:** Decide what the natural disturbance actually is in the setting reference. Seed consistent observable signs, but do not turn it into a prophecy or conscious force. The dragon should perceive effects, not explain geology.
-
-### 4. Creature identity and ecology need a reference register
-Several predators appear in the opening: a narrow tunnel hunter, a larger scavenger, a ceiling ambush predator, wolf packs, and a large quadrupedal forest competitor.
-
-**Pass 2 action:** Give each a stable ecological role, body plan, habitat, diet, sensory signature, and behaviour. Ensure that recurring creatures are recognisably the same individuals or species where intended.
-
-### 5. Growth and magical longevity remain under-specified
-The revised canon establishes a minimum 3,000-year natural lifespan, but the exact growth curve, maturity, adult body, and senescence model are still open.
-
-**Pass 2 action:** Build a long-life biology and magical maintenance model before drafting later life stages. Do not mechanically multiply the former short-life growth table.
-
-### 6. The first surface years could use more individualised encounters
-The surface chapters introduce birds, wolves, herd grazers, and a forest predator. They are useful, but their behaviours should feel species-specific rather than interchangeable obstacles.
-
-**Pass 2 action:** Deepen selected ecological relationships across later chapters. Do not add more creatures merely for variety.
-
-### 7. Spatial continuity needs a map check
-The route from the lower nursery to the first pool, second basin, upper fissure, ravine mouth, hunting circuit, and Basalt Den must remain geographically consistent.
-
-**Pass 2 action:** Add these locations and connections to the Cinderfall local map. Keep entrance orientation, elevation, water flow, and travel time consistent.
+1. **A genuine childhood:** The protagonist experiences warmth, feeding, play, proximity, frustration, protection, exploration, and learning before independent survival.
+2. **A living mother:** She hunts, rests, patrols, manages access, responds to danger, and gradually gives the young more freedom.
+3. **Distinct siblings:** The broad-snout is physically forceful and inclined to rush; the smaller sibling is agile and curious. These tendencies should evolve rather than become one-note traits.
+4. **A coherent family habitat:** The nest, pool, inner galleries, side chamber, stream chamber, hunting routes, wind chimney, and outer escarpment establish a usable dungeon geography.
+5. **Ecological continuity:** Water levels change, prey becomes scarce, intruders use the outer galleries, and geological movement alters routes.
+6. **Earned learning:** The protagonist learns by watching, attempting, failing, adapting, and contributing to a shared hunt.
+7. **Meaningful dispersal:** The broad-snout leaves first; the protagonist leaves at approximately eleven with the mother's escort, while the smallest sibling remains.
 
 ## Chapter-by-chapter status
 
-| Chapters | Status | Next review focus |
+| Chapters | Focus | Next review focus |
 |---|---|---|
-| 1–5 | Rewritten | Hatchling vulnerability, predator identities, injury continuity, first refuge loss |
-| 6–10 | Rewritten | Thermal basin geography, ceiling predator, adult scale, forced surface transition |
-| 11–15 | Rewritten | Surface ecology, flight progression, herd behaviour, wing injury |
-| 16–20 | Rewritten | Carcass ecology, storm injury, range marking, recurring competitor, den geography |
+| 1–4 | Hatching, recognition, warmth, first food | Sharpen sensory differentiation and make each sibling recognisable without over-labeling |
+| 5–8 | Maternal absence, pool, intruder, evacuation | Track mother’s hunting needs, intruder ecology, and the tremor's physical consequences |
+| 9–12 | Exploration, water change, blocked route, hunting observation | Verify dungeon map, seasonal timing, and gradual access permissions |
+| 13–16 | Sibling rescue, injury, territorial intruder, shared hunt | Deepen sibling personalities and track the mother's forelimb injury |
+| 17–20 | First glide, prey shortage, sibling dispersal, protagonist departure | Ensure flight is physically plausible and the separation has sufficient emotional weight |
 
-## Continuity checks completed
+## Required second-pass work
 
-- The protagonist remains a four-limbed dragon with winged forelimbs.
-- The adult under the nursery slab is dead; the other parent's fate remains unknown.
-- The adult's scale is retrieved in Chapter 8 and carried through the surface transition.
-- The left wing/shoulder injury is introduced in Chapter 5, aggravated in Chapter 14, and reopened in Chapter 17.
-- The early throat warmth is not mature breath.
-- The dragon does not understand human names, settlements, or institutions.
-- The old 180-year lifespan and CR 792 death are no longer active canon.
-- Chapter 20 ends with the protagonist at approximately age 29 in the Basalt Den.
+### 1. Family attachment
+The story must make the reader feel the family bond through repeated behaviour, not sentimental explanation. Track how the protagonist recognises her mother and siblings, seeks them, responds to their absence, and changes after the broad-snout leaves.
+
+### 2. Mother as an independent character
+Track her food needs, patrol routes, injury recovery, rest, territorial decisions, and response to each young dragon. Avoid making her perfectly available or omniscient. Her protective choices should have costs.
+
+### 3. Sibling individuality
+The broad-snout and smaller sibling need more than a single defining trait. Show changes in risk tolerance, cooperation, rivalry, and attachment. Future reunions should reflect the lives they lead after dispersal.
+
+### 4. Reproductive ecology
+The father's role and dragon mating system remain open. Do not invent an absent father, a dead father, or a fixed pair-bond system without first designing the species' reproductive ecology.
+
+### 5. Growth and flight
+The protagonist achieves a short controlled glide around age nine. This is not proof of powered flight or adult competence. Build a long-life growth curve and flight progression before later chapters make stronger claims.
+
+### 6. Dungeon map and ecology
+Create a consistent map for the nesting chamber, pool, galleries, side chamber, stream chamber, wind chimney, outer hunting grounds, and western escarpment. Define water flow, thermal gradients, prey cycles, intruder species, and the geological tremor process.
+
+### 7. Chapter differentiation
+Some chapters risk reading as a sequence of lessons. The second pass should strengthen individual dramatic identities: a discovery, a relationship change, a choice, a failure, a danger, a successful contribution, or a separation. Do not make every chapter a tutorial.
+
+### 8. Separation and emotional consequence
+The protagonist leaves at age eleven. This is territorial independence, not adulthood. The mother does not reject her, but the separation must still matter. Establish whether the protagonist attempts to return, how the mother responds, and when the first reunion occurs in later planning—without prematurely resolving it in the current chapter.
+
+## Continuity issues to resolve
+
+- Mother receives a shallow forelimb scale injury in Chapter 15; follow its healing if she reappears.
+- Broad-snout receives a shallow forefoot bite in Chapter 14 and disperses in Chapter 19; no lasting disability is established.
+- Protagonist's hip pain after the Chapter 17 landing is temporary; no lasting injury is established.
+- The family pool's water level falls in Chapter 10 and is partly restored by moving a slab.
+- A passage is blocked in Chapter 11; the alternate route becomes part of the family's known map.
+- A geological tremor occurs in Chapter 8; establish a consistent natural cause before reusing this hazard.
+- The protagonist's independent shelter at Chapter 20 is temporary, not a permanent den.
+
+## Long-life compatibility
+
+The natural lifespan minimum of 3,000 years remains canon. Exact age-stage boundaries, growth, reproductive maturity, adult dimensions, and senescence remain open. Do not treat age eleven as full adulthood or reuse the former 180-year life model.
 
 ## Next gate
 
-Before starting Chapters 21 onward:
-1. Complete the second-pass continuity and prose edit of Chapters 1–20.
-2. Establish the local Cinderfall geography and creature register.
-3. Design the 3,000+ year dragon growth, magical longevity, maturity, and senescence model.
-4. Build the long-form saga and arc architecture around the new lifespan.
-5. Reuse or discard legacy Chapters 21–58 only after the new architecture is approved internally for consistency.
+Before drafting Chapter 21:
+1. Complete a continuous second-pass read of Chapters 1–20.
+2. Establish the local dungeon map and creature register.
+3. Resolve the mother's Chapter 15 injury continuity.
+4. Design the long-life growth and flight model.
+5. Define the dragon reproductive system before introducing a father or mate.
+6. Plan the first independent-range arc from the protagonist's age-eleven end state.
