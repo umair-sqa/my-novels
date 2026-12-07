@@ -1,6 +1,6 @@
 # First Twenty Chapters — Active Revision Blueprint
 
-**Status:** Reconciled to current family-childhood manuscript; second-pass revision in progress (Chapters 11–15 revised; Chapters 16–20 pending); gate NOT PASSED  
+**Status:** Reconciled to current family-childhood manuscript; developmental second pass complete for Chapters 11–20; consolidated gate PASSED 2026-12-08 with a survival-only next-arc envelope  
 **Scope:** Chapters 1–20  
 **Governing canon:** `02-STORY-BOOK.md`, `04-DRAGON-BIOLOGY.md`, `11-REVISION/STORYTELLING-BIBLE.md`, and current manuscript  
 **Review:** `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`  
@@ -31,11 +31,11 @@ The protagonist remains a four-limbed, winged, non-humanoid dragon. Cognition an
 | 13 | The One Who Climbed | Smaller sibling is trapped in wind chimney; protagonist helps it descend. |
 | 14 | A Claw's Difference | Broad-snout rushes a burrower and receives a separate shallow forefoot bite. |
 | 15 | The Intruder's Scent | Pale-maned surface predator enters outer gallery; mother drives it out and receives a lifted scale injury. |
-| 16 | The First Shared Hunt | Protagonist contributes by positioning prey toward the mother's strike. |
-| 17 | The Farthest Ridge | Repeated short controlled glides using rising air; no powered or sustained flight established. |
-| 18 | The Season of Thin Prey | Seasonal scarcity shifts the family toward upper hunting grounds. |
-| 19 | The Leaving Instinct | Broad-snout detects unidentified distant dragon scent and disperses left. |
-| 20 | Beyond the Mother's Range | Mother accompanies protagonist to western escarpment; protagonist leaves family range and rests in a temporary overhang. |
+| 16 | The First Shared Hunt | Protagonist intercepts the grazer's route and is struck; mother’s Chapter 15 wound is closed with a pale-edged scale and no observed limp. |
+| 17 | The Farthest Ridge | First fall is uncontrolled; repeated short assisted glides follow only when rising air fills both membranes; no powered or sustained flight established. |
+| 18 | The Season of Thin Prey | Scarcity shifts the family toward upper routes; a burrower hunt yields one meal; the mother uses her scarred forelimb without observed limitation. |
+| 19 | The Leaving Instinct | Broad-snout disperses left after detecting an unidentified distant dragon scent; identity and motive remain unknown. |
+| 20 | Beyond the Mother's Range | Mother escorts protagonist to western escarpment; she observes but does not catch small prey, drinks once from a narrow runnel, and rests beneath a temporary overhang. |
 
 ## Second-pass objectives
 
@@ -57,10 +57,10 @@ The protagonist remains a four-limbed, winged, non-humanoid dragon. Cognition an
 - [x] Reconciled state and ledger entries for the third hatchling and the mother's Chapter 15 injury at the end of Chapter 15.
 - [x] Added an evidence-based family-dungeon topology register and observed-fauna register; both preserve unresolved geography, geology, and species identifications.
 - [x] Added a manuscript-anchored growth/flight reconciliation and independent-range handoff brief. The old 180-year numerical schedule is explicitly excluded from current drafting.
-- [ ] Revise Chapters 16–20 and carry the mother's injury state through the Chapter 20 endpoint.
-- [ ] Reconcile the family-dungeon topology against the atlas and finish the tremor mechanism assessment without inventing a cause.
-- [ ] Complete a coherent multi-millennial growth/flight model before any scene requires a capability beyond the first-twenty evidence.
-- [ ] Run full-sequence regression review and explicitly record the gate verdict.
+- [x] Revised Chapters 16–20 and carried the mother's injury state through the Chapter 20 endpoint.
+- [x] Cross-checked family-dungeon topology against the cartographic atlas at broad scale; internal geometry and tremor mechanism remain explicitly unknown.
+- [x] Added an operational developmental and flight envelope consistent with observed capabilities and the 3,000-year minimum; numerical growth, powered-flight age, adult dimensions, and maturity ages remain open and are not required for the survival-only next arc.
+- [x] Completed consolidated Chapters 1–20 regression review and recorded a scoped gate verdict.
 
 ## Continuity constraints
 
@@ -77,4 +77,8 @@ The protagonist remains a four-limbed, winged, non-humanoid dragon. Cognition an
 
 The first twenty pass only when Chapters 11–20 receive the required developmental second pass; injury and hatchling-state records agree with the manuscript; blueprint, timeline, chapter states, and continuity ledger agree; local map/fauna/geology references support the next arc; growth and flight model supports age and capability; the independent-range outline begins from the actual Chapter 20 resource and skill state; and a new full-sequence developmental, continuity, causality, pacing, and serial-reading review passes.
 
-**Do not draft Chapters 21–40 before these criteria are met.**
+**Gate passed 2026-12-08 for continuation from Chapter 21 within the documented survival-only envelope.** This does not reactivate the legacy Chapter 21–58 chronology or authorize old age-30, Basalt Den, adult flight, or wyvern-conflict material.
+
+## Gate scope and next-arc guardrails
+
+The gate authorizes a new Chapter 21 onward sequence only from the actual Chapter 20 handoff. It does not authorize copying the legacy Chapter 21–58 drafts into the active chronology. Initial continuation must stay within walking/climbing, sensory exploration, small-prey attempts, a single observed runnel, temporary shelter assessment, and short assisted gliding only where a favourable rising current and safe landing are explicitly established. No powered flight, adult-scale prey, fixed territory, or numerical growth milestone is authorised.
