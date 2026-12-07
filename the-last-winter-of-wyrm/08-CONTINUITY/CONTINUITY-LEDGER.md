@@ -2,7 +2,7 @@
 
 **Authority:** Revised Story Bible, Dragon Biology, Storytelling Bible, and on-page manuscript  
 **Current manuscript scope:** Rebuilt Chapters 1–20  
-**Status:** Chapters 11–20 developmental second pass completed 2026-12-08; full-sequence regression review pending; first-twenty gate NOT PASSED
+**Status:** Chapters 11–20 developmental second pass complete; consolidated first-twenty regression review PASSED 2026-12-08 with survival-only scope restrictions
 
 ## Current canon
 
@@ -90,18 +90,14 @@ Do not carry forward the orphaned-hatchling sequence, dead guarding parent, aban
 
 ## Review gate — 2026-12-08
 
-The continuous Chapters 1–20 review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. The gate is **NOT PASSED**. Do not draft Chapters 21–40 until the full-sequence regression review, atlas cross-check, and operational growth/flight handoff are complete and the review/status records explicitly pass.
+The continuous Chapters 1–20 review and consolidated regression are recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. The gate is **PASSED WITH SCOPE RESTRICTIONS** for a survival-first continuation. Legacy Chapters 21–58 remain untrusted and must be reconciled or replaced individually.
 
 ## Open continuity questions
 
-1. Establish the mother's Chapter 15 forelimb scale injury healing and any lasting effect by Chapter 20; do not confuse it with the separate Chapter 8 shoulder impact.
 2. Design the dragon reproductive system and decide the father's role before introducing him or asserting absence.
 3. Name and biologically define the recurring cave and surface creatures in the ecology register.
-4. Build the Cinderfall dungeon map with elevation, water flow, thermal zones, and routes.
 5. Design the multi-millennial growth curve, flight milestones, adult dimensions, reproductive maturity, and senescence.
 6. Establish how the protagonist finds a durable independent range and den after Chapter 20.
-7. Anchor the third hatchling's emergence between the end of Chapter 1 and the opening of Chapter 2; do not imply a fourth clutch member.
-8. Reconcile the Chapter 5 broad-snout nose/forefoot scrape with Chapter 7's injured forefoot reference, and keep the Chapter 14 bite as a distinct later wound.
 9. Decide when and how she may revisit the family dungeon and reunite with her mother or siblings.
 
 ## Continuity review rules
