@@ -3,211 +3,157 @@
 - **Timeline:** Crownfold Reckoning (CR) 612; late thaw, before first full green
 - **Dragon age:** Hatching; day 0
 - **POV:** Close third-person, limited to the hatchling
-- **Location:** Cinderfall Wild Dungeon, lower thermal nursery chamber
-- **Revision:** Storytelling revision, pass 2
+- **Location:** Cinderfall Wild Dungeon, family nesting chamber
+- **Revision:** Family-childhood opening, pass 1
 
 ---
 
-The warmth went out beneath her before the shell broke.
+Warmth held her from every side.
 
-For a while, she waited.
+It pressed through the shell beneath her belly, gathered along her curled spine, and lingered where the small claws of her folded feet touched the inner membrane. The warmth had a rhythm. Sometimes it deepened until the whole egg seemed to breathe around her. Sometimes it thinned, then returned with a low vibration that travelled through the nest and into her bones.
 
-Heat had always pressed through the egg from below. It softened the damp lining, eased the tight curl of her body, and filled the dark with a steady pulse she could feel against her belly. When the deep stone shivered, the warmth sometimes faltered. It had always come back.
+Something larger shifted nearby.
 
-This time the cold kept spreading.
+The egg rocked.
 
-She flexed. A claw scraped the inside of the shell. Her tail struck the curved wall, cramped and clumsy. She pushed with both forelimbs and found no room to extend them.
+She flexed in the dark. One hindfoot struck the shell. A claw dragged over the smooth inner wall, then caught in the soft lining. The movement cost more than she expected. She stopped, drawing in the faint air held inside the egg.
 
-A crack snapped beneath her snout.
+A deep sound passed through the stone.
 
-The sound jolted through the egg. She went still. Another tremor rolled up from the stone, and the shell tipped against the nest. The crack widened. A thin thread of air touched her nostrils.
+Not the small clicks that came from the walls. Not the distant trickle of water. This sound was close enough to tremble through the shell. The warmth changed with it, spreading from below and settling along her side.
 
-It stank of wet rock.
+A scent seeped through the shell's pores: mineral heat, old stone, and something alive. It was heavy and familiar. She had known it before she could move, before the cramped dark had become a place she could press against.
 
-She pressed her head against the split and shoved. A shell flake broke inward, scraping her cheek. She recoiled, then struck again. The opening widened enough for one eye, then the blunt ridge above it.
+The egg shifted again.
 
-Light hurt.
+A second vibration answered from somewhere beyond it. Smaller. Uneven. A thin scrape, then a soft knock against the nest lining.
 
-Not the pale warmth she knew from the egg, but a weak, shifting glow that showed dark stone and drifting dust. She pushed harder. Her shoulders caught. The shell held fast around her ribs.
+She pushed toward the sound.
 
-The next tremor lifted one side of the nest.
+Her snout met the shell. She pressed harder. The wall gave nothing. She drew back as far as the cramped space allowed and struck again. A tiny crack opened above her nose.
 
-She twisted with it.
+Air touched her.
 
-The shell broke open.
+The new scent was sharper than the air inside the egg: damp rock, warm mineral dust, and the thick living smell that surrounded the nest. She pushed at the crack with her brow. A flake broke inward and scraped her snout.
 
-She slid out headfirst, struck the stone with her jaw, and sprawled among the fragments. Her legs kicked without finding purchase. The wings along her forelimbs unfolded in a damp, tangled rush, membranes clinging to her flanks. She dragged air into her lungs.
+She recoiled.
+
+The larger presence moved. The nest dipped beneath the egg, and the warmth pressed close again. A low rumble rolled through the chamber. It was not the deep sound in the mountain. It came from the living thing beside her.
+
+The shell trembled.
+
+She pushed once more.
+
+The crack lengthened with a dry snap. A narrow wedge broke away, and the dark opened into a thin line of orange light. She blinked against it. Her eye could make little of the brightness: blurred stone, a shifting shadow, a pale shape close to the shell.
+
+She struck the opening with her snout.
+
+Another piece fell away.
+
+The air beyond tasted of water and life. She pushed her head through the gap, but the shell held around her shoulders. Her forelimbs flexed. The thin membranes along them dragged against the inner lining. She twisted, scraped one shoulder, and stopped when the pressure became pain.
+
+A warm breath moved over her.
+
+The scent was everywhere now. It covered the shell, the nest, the stone beneath her. A broad shadow lowered over the opening. Something touched the broken edge with careful pressure, then withdrew.
+
+The shell shifted.
+
+A fracture ran from the opening down one side. She pushed as the larger presence nudged again. The shell split with a brittle crack, and she slid forward onto the nest.
+
+Her jaw struck the lining. Her hindfeet kicked free. One winged forelimb unfolded awkwardly, the membrane sticking to her flank before it peeled away. She dragged air into her lungs.
 
 The first breath burned.
 
-The second came easier, though it brought dust with it. She coughed and drew her head low between her forelimbs. Her throat tasted of mineral grit.
+The second brought the chamber into sharper focus. Orange seams glowed beneath dark stone. Pale growths clung to the walls. The ceiling rose beyond the reach of the light, where water gathered and fell in slow, separate drops.
 
-The chamber was larger than the space inside the shell. Its ceiling vanished into darkness. Pale growths traced the walls, and a narrow seam of dull orange ran through the floor. The seam brightened near one end and faded toward the other. Cold gathered along the dead stretch.
+She lay among the shell pieces, sides working.
 
-The nest lay in a shallow hollow beside it.
+The larger creature was beside her.
 
-She crawled toward the brighter stone. Her foreclaws slid over broken shell. One hindfoot folded beneath her, and she pitched sideways. Her belly struck the floor. Pain flared along the fresh scrape on her cheek.
+It was immense. Its body blocked much of the chamber's warmth and light. Dark scales overlapped along its neck and shoulders, each edge catching the orange glow. The head lowered until one eye filled her sight: a deep amber surface, ringed by ridged plates. Air moved from its nostrils in a slow, hot stream.
 
-She stayed down until the room stopped moving.
+The hatchling drew her head back.
 
-A smell reached her through the dust.
+The great head remained still.
 
-Scale oil. Warm stone. Old blood.
+A sound rolled from its chest, low enough to vibrate the nest. The hatchling's limbs loosened. The pressure in her body eased. She knew the scent. She knew the warmth. The great shape had been near her for all the dark time before this one.
 
-The scent was familiar in a way the chamber was not. It drew her head around.
+A small movement brushed her hindfoot.
 
-A broad slab had fallen across the far side of the nest hollow. Beneath it, a scaled body lay half hidden. One forelimb extended into the open, its claws pressed crookedly against the floor. Dust covered the scales. The hide beneath the shoulder had darkened where blood had dried.
+She twisted.
 
-She crawled toward it.
+Another shell was splitting beside her. A blunt snout pushed through, pale with membrane and dampness. A claw appeared, withdrew, then struck the shell again. The second hatchling made a thin, rough sound.
 
-The slab left a low gap near the forelimb. She pushed her muzzle beneath the edge and breathed in. The familiar scent was strongest there, but the air against her nose was cold.
+The great head turned.
 
-She nudged the limb.
+The mother shifted her forelimb around the nest. Her claws settled against the stone without touching the eggs that remained. The movement blocked a draft crossing the hollow. Her body made a wall of warmth along the outer edge.
 
-No movement.
+The first hatchling tried to stand.
 
-She pressed harder, rubbing her brow against the stone. The slab answered with a grind. Dust sifted down. She withdrew, shook her head, and tried from the side where the rock narrowed.
+Her forefeet slid apart. Her chest dropped against the nest. She gathered her limbs beneath her and pushed again. This time she rose, swaying, the folded edges of her wings trembling against her sides.
 
-Her claws scraped. A chip broke loose.
+The mother watched.
 
-The slab did not rise.
+A third egg rocked near the warmest part of the hollow. Something inside struck the shell twice, paused, then struck again. The mother lowered her muzzle and breathed over it. The shell stopped moving for a moment.
 
-She put both forefeet against it and shoved. Her hindquarters slipped. The stone gave a short, heavy sound, then settled exactly where it had been.
+The hatchling's stomach tightened.
 
-The scent remained. The body did not move.
+A faint, sharp smell came from the torn membrane beside her. She lowered her snout. The material clung to her tongue, slick and bitter. She pulled at it with her teeth. It tore. She swallowed without knowing what it was, then nosed through the broken shell for more.
 
-A pebble ticked against the floor behind her.
-
-She turned.
-
-At the passage mouth, something pale withdrew into a crack. She saw only a narrow shape and two points of reflected light. Then the smell came: damp fur, sour waste, and the sharp trace of a small animal that fed on what others left behind.
-
-The hatchling lowered herself.
-
-The creature was not large. She could smell that much. Its movements were quick, and it had come close enough to leave its scent in the nest hollow. Her stomach tightened. She had eaten nothing.
-
-An insect moved in the torn nest lining.
-
-She snapped too soon and caught only fibres. The insect vanished under a shell fragment. She struck at the fragment with one claw, split it, and found the soft body beneath. Her jaws closed. Bitter fluid spread over her tongue.
-
-She swallowed.
-
-The ache below her ribs loosened for a moment.
-
-A scrape sounded from the passage.
-
-The pale head appeared again. It held still beyond the loose stones. Its nose worked, tasting the air. The hatchling's jaws parted. She could feel the creature's hunger in the way it watched the broken nest, though she had no word for it.
-
-She lunged.
-
-Her forelegs tangled beneath her. Her jaws closed on air, and her snout struck the wall hard enough to make her eyes water. The small animal darted away, its claws whispering over stone.
-
-She pushed after it.
-
-The passage narrowed almost at once. The creature slipped through a crack that admitted only its head. She forced her muzzle toward the opening. Cold air moved through it, carrying the smell of water and living things.
-
-Behind her, the floor gave a deep, uneven thrum.
+The mother made a short sound.
 
 The hatchling froze.
 
-A thin line of dust fell from the ceiling. Then came a crack like a branch breaking under a great weight. The orange seam beneath the nest flickered. Heat touched her belly, vanished, then returned in a weak pulse.
+The sound came again, softer. The great muzzle touched the back of her neck. Warm air passed over her scales. The mother nudged her toward a shallow depression in the nest where the stone held steady heat.
 
-The slab moved.
+The hatchling stumbled into it.
 
-It shifted a claw's width and crushed down again. The trapped limb disappeared beneath its edge. The smell of blood surged into the hollow.
+Her sibling's shell cracked wider. The small head emerged, followed by one forelimb. The hatchling watched as the sibling struggled, its claws scraping uselessly against the shell's inner curve. The mother did not break it open. She waited, her head close, while the young creature worked.
 
-She turned back.
+The hatchling's own limbs trembled. She lowered her belly to the warm lining and watched.
 
-The new gap beneath the slab was wider now, but the body beyond it remained still. She pressed her snout against the stone, searching for the warm breath that should have come from the other side.
+A sound came from beyond the nesting chamber.
 
-Only cold air touched her nostrils.
+A scrape, then a series of quick taps.
 
-Another vibration rolled through the chamber. The slab grated across the floor. The ceiling answered with a shower of grit.
+The mother's head lifted.
 
-The small hunter came out of its crack.
+The change was immediate. Her neck rose. The plates along it tightened, and her forelimbs shifted until her body covered the nest's outer approach. The warmth that had surrounded the hatchling moved away with her.
 
-It no longer kept its distance. It moved low, circling the nest fragments, pausing wherever her scent was strongest. Its pale coat was dust-streaked. A narrow scar crossed the bridge of its snout.
+The hatchling raised her head.
 
-The hatchling swung toward it.
+At the far passage, a pale shape slipped between two stones. It was low to the ground, narrow through the body, with a long snout that tested the air. Its eyes caught the orange seam-light. It stopped when the mother's shadow reached across the floor.
 
-The creature stopped just beyond her reach.
+The mother exhaled.
 
-Her throat tightened. A pressure gathered deep behind her tongue, sudden and hot. She opened her jaws. Warmth rose through her mouth and lit the back of her throat with a brief orange tremble.
+The sound was not the low rumble she had used beside the eggs. It struck the chamber with a hard, rasping force. The pale creature flattened itself. Its claws clicked against the stone as it backed into the passage.
 
-The small hunter flinched.
+The mother took one step.
 
-The light vanished before she could draw breath around it. A dry, bitter taste spread over her tongue. She coughed once. Nothing followed.
+The pale shape vanished.
 
-The hunter watched her again.
+She remained between the nest and the passage for several breaths. Her head turned slightly, listening. Then she returned to the hollow and settled with her body angled around the young.
 
-It took one step.
+The hatchling had not moved.
 
-She struck the floor with her foreclaw. The impact stung her toes. The creature sprang sideways, but did not flee.
+The mother touched her muzzle to the hatchling's brow. The pressure was brief, familiar, and warm. The hatchling leaned into it before her legs could fold beneath her.
 
-The chamber lurched.
+The second sibling had freed its head and shoulders. It dragged itself into the nest, breathing in quick, uneven pulls. The mother shifted to make room. The third egg remained whole, its surface warm beneath the orange light.
 
-A section of the ceiling broke free and crashed between them. Stone fragments burst across the floor. The hunter vanished behind the dust. The hatchling scrambled backward, wings half open, claws slipping over the smooth nest hollow.
+The hatchling's eyes began to close.
 
-The passage behind the fallen slab began to close.
+The chamber was not silent. Water ticked from the ceiling. Small things moved behind the walls. Far below, the mountain groaned through its stone. The mother breathed beside the nest, each exhale carrying the scents of scale, heat, and the broad world beyond the shell.
 
-A new current of air crossed her face from the narrow tunnel at the opposite wall. It carried dampness, insects, and the mineral smell she had noticed beyond the crack. The air was warmer than the chamber, and it moved steadily outward.
+The hatchling curled against the warm hollow.
 
-She turned toward it.
+When her sibling pressed close, she shifted away. The sibling followed, bumping its head against her side. She pushed back with one forefoot. It answered with a clumsy kick.
 
-The opening was low and tight. Her shoulders barely fit. She crawled inside, dragging her belly over rough stone. A sharp projection caught the edge of one wing membrane.
+The mother made a low sound.
 
-She pulled.
+Both hatchlings stilled.
 
-Pain cut across the thin skin.
+Her forelimb rested along the edge of the nest. One claw lay beside the broken shell, curved inward to keep it from rolling into the hollow. Her head remained raised toward the passage, but the steady warmth of her body reached the young.
 
-She stopped at once. The tunnel pressed against her ribs; backing out would drag the wound across the stone. She folded the wing as far as it would go, twisted her body, and eased herself backward until the membrane slipped free.
+The hatchling slept beneath it.
 
-A bead of blood darkened the rock.
-
-The ceiling groaned behind her.
-
-She moved forward again, slower this time. Her claws found shallow ridges in the tunnel floor. The passage sloped down, and the air grew wetter. Pale growths clung to the walls, giving off enough light to show the next bend.
-
-Water ticked somewhere below.
-
-She reached the end of the slope and lowered her head.
-
-A pool filled the hollow beneath a shelf of black stone. Its surface shifted where a warm current entered through a crack at the far wall. Insects skimmed the edges. Small pale shapes stirred beneath the water.
-
-The hatchling hesitated at the lip.
-
-Behind her, stone collapsed with a grinding roar. Dust rushed down the passage and rolled across the pool. She flattened herself against the shelf, claws spread, wings clamped tight to her sides.
-
-The sound went on, then dwindled into a series of heavy knocks.
-
-When the dust thinned, the tunnel behind her was darker. The warm current still moved across the water, but it carried a new smell from the passage: damp fur, old meat, and the faint trace of blood.
-
-The small hunter had survived the collapse.
-
-She edged beneath the shelf. The stone there held a steady warmth, enough to ease the shivering in her limbs. Her cheek throbbed. Her wing stung where the membrane had caught. Her stomach had begun to ache again.
-
-She curled against the rock and drew her injured wing close.
-
-Sleep came in fragments. Each time the pool rippled, her eyes opened. Each time the tunnel shifted, she lifted her head. The pale growths dimmed and brightened with the passing currents.
-
-At last, the chamber settled into quiet.
-
-She slept.
-
-A sound woke her.
-
-Not stone. Not water.
-
-A slow scrape from the passage mouth, followed by a pause long enough for her to smell what had made it.
-
-Damp fur. Waste. Blood from the fallen chamber.
-
-The pale hunter was outside the pool's reach.
-
-Its scent thickened at the entrance. Then the water moved—not from the current, but from something touching the edge.
-
-The hatchling pressed deeper beneath the shelf.
-
-A narrow shadow crossed the pool's weak light.
-
-The hunter had found her again.
+Outside the nesting chamber, something moved through the dungeon and kept its distance.
