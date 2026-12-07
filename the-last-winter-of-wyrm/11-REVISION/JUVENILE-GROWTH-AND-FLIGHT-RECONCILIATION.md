@@ -55,3 +55,25 @@ Before future powered-flight or adult-performance scenes are drafted, the revise
 - responses to poor nutrition, injury, disease, and prolonged scarcity.
 
 No numerical adult dimensions, age of powered flight, reproductive age, or senescence boundary is selected here. Those remain OPEN pending a coherent model that replaces the 180-year schedule.
+
+
+## Operational development framework — added 2026-12-08
+
+This framework is deliberately qualitative. The current biology reference does not support reliable numerical growth rates, adult dimensions, powered-flight age, or reproductive maturity. Those values remain unknown; no age-scaling from the superseded 180-year model is permitted.
+
+| Developmental process | Observable progression | Constraints and evidence required before advancing |
+|---|---|---|
+| Skeletal and body growth | Increasing body size and load-bearing capacity are shown through fit in resting spaces, passage clearance, gait, and recovery after exertion | Record visible comparisons and consequences; do not assign mass or dimensions without a recalibrated model |
+| Wing development | Membrane integrity, span control, folding, and resistance to abrasion improve through use | Winged forelimbs remain ground supports; any injury affects both locomotion and flight |
+| Ground movement | Climbing, turning, braking, and launch posture improve with strength and learned route choice | Steep or unstable terrain remains hazardous; no unexplained agility increase |
+| Assisted gliding | Requires a favourable rising current, suitable launch/landing surfaces, and sufficient membrane control | Demonstrated at about nine; short distance only; fatigue and hard landings matter |
+| Powered flight | Not yet demonstrated | Must be supported by a defined muscle/bone/wing-loading model, takeoff mechanics, energy cost, and an on-page progression; do not infer it from gliding |
+| Sustained travel | Not yet demonstrated | Requires reliable launch, endurance, thermal conditions, water/food planning, and safe landing access |
+| Territorial independence | Reached at about eleven through dispersal from the family range | Does not imply adult size, reproductive maturity, powered flight, or independent large-prey hunting |
+| Physical/reproductive maturity | Unknown | Must be designed separately from territorial independence and in conjunction with reproductive ecology |
+
+### Current safe drafting envelope
+
+The protagonist may walk, climb, investigate shelter, drink, rest, and attempt small prey within demonstrated reach and strength. She may use a short assisted glide only when a favourable rising current and safe landing are established in the scene. She may not yet perform powered takeoff, sustained flight, hovering, long-distance aerial travel, or solo large-prey hunting as an established capability.
+
+The 3,000-year minimum lifespan is compatible with a long juvenile and adult development, but it does not itself determine the rate of growth. The exact numerical curve remains an authorial/worldbuilding design task rather than a gap to fill by guesswork.
