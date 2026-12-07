@@ -7,7 +7,7 @@
 | Date / relative time | Dragon age | Event | Chapter |
 |---|---:|---|---:|
 | CR 612, late thaw | 0 | Protagonist hatches in an occupied family nest; mother is present; two siblings are part of the clutch | 1 |
-| CR 612, days 1–3 | Days | Third hatchling has emerged by this interval (exact emergence moment not shown); protagonist begins recognising mother's and siblings' scents, rhythms, and movements | 2 |
+| CR 612, days 1–3 | Days | Third hatchling is established as emerged by this interval; Chapter 2 now anchors that the shell opened after the first hatchling arrived, while the exact moment remains unknown; protagonist begins recognising mother's and siblings' scents, rhythms, and movements | 2 |
 | CR 612, days 4–7 | Days | Learns to share nest warmth amid sibling competition | 3 |
 | CR 612, about two weeks | Weeks | First soft-prey meal; mother regulates access and keeps young from outer chamber | 4 |
 | CR 612, about two months | Months | Mother leaves to hunt; young test the limits of the nest; broad-snout returns with a shallow nose scratch and raised/scraped forefoot | 5 |
