@@ -2,8 +2,8 @@
 
 - Long-form target: approximately 1,000 chapters, organised into multiple sagas, major arcs, and mini-arcs
 - Dragon longevity: natural lifespan of at least 3,000 years; exact maximum remains open
-- Current focus: second-pass developmental revision and continuity correction of rebuilt Chapters 1–20
-- Chapters 1–20: first prose rebuild exists; continuous review completed on 2026-12-08; gate not passed
+- Current focus: new survival-first independent-range arc after the Chapter 1–20 gate passed
+- Chapters 1–20: developmental second pass complete; consolidated regression gate PASSED on 2026-12-08 with explicit capability and chronology restrictions
 - Chapters 21–58: legacy draft material; not reconciled with the new multi-millennial chronology and must not be treated as a continuation
 - Manuscript status: active structural and developmental rewrite; not complete or publication-ready
 
@@ -29,7 +29,7 @@
 
 ## First-twenty review gate — 2026-12-08
 
-**Disposition: BLOCKED. Do not draft Chapters 21–40.**
+**Disposition: PASSED for continuation from Chapter 21 within the survival-only envelope.** The legacy Chapter 21–58 drafts remain untrusted historical material and are not continuation canon.
 
 The continuous review is recorded in [First Twenty Developmental Review](FIRST-20-DEVELOPMENTAL-REVIEW.md). The active [First Twenty Revision Blueprint](FIRST-20-REVISION-BLUEPRINT.md) has been reconciled to the family-childhood manuscript.
 
@@ -54,11 +54,11 @@ Continuity corrections:
 5. Plan the independent-range arc from the protagonist's actual Chapter 20 condition.
 6. Re-run developmental, continuity, causality, pacing, and serial-reading review across all twenty chapters.
 
-Only after all criteria pass may drafting proceed beyond Chapter 20.
+Only after the documented gate passes may drafting proceed beyond Chapter 20. The gate has now passed for a survival-first opening; later capability milestones require their own evidence and planning.
 
 ## Remediation progress — 2026-12-08
 
-Chapters 11–15 have received a developmental second pass. Chapter 2 now anchors the third hatchling's emergence without fixing an exact moment. Continuity state, timeline, and ledger entries were updated. Evidence-based Cinderfall topology, observed-fauna, growth/flight reconciliation, and independent-range planning records were added. Chapters 16–20 remain pass 1; the mother's Chapter 15 injury is still unresolved beyond that chapter. The first-twenty gate remains BLOCKED.
+Chapters 11–20 have received developmental second passes. Chapter 2 anchors the third hatchling's emergence without fixing an exact moment. The mother's Chapter 15 injury is tracked as closed with a pale-edged scar by Chapter 16 and no observed functional limitation through Chapter 20. Continuity state, timeline, ledger, map crosswalk, growth/flight envelope, and independent-range handoff were updated. Consolidated regression review passed for a restricted survival-first continuation.
 
 ## Remaining manuscript work
 
