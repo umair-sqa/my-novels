@@ -29,20 +29,20 @@
 
 ## Current chronology endpoint
 
-At the end of Chapter 20:
-- The protagonist is approximately eleven years old.
-- She is an independent young dragon, not a fully mature adult.
-- She has achieved short controlled gliding but has not demonstrated sustained powered flight.
-- She is outside the family dungeon on the western escarpment, sheltering beneath a temporary overhang.
-- Her mother and smaller sibling remain in the family dungeon.
-- Her broad-snout sibling has dispersed through another route.
-- The next arc must begin with survival tests: establish whether the runnel persists, assess the overhang and escape routes, attempt small prey within demonstrated capability, and map a local foot-travel circuit. No durable territory, powered flight, or large-prey kill is established.
+At the end of Chapter 21:
+- The protagonist is approximately eleven years old and remains an independent young dragon, not a fully mature adult.
+- She can perform short assisted glides in rising air; no powered or sustained flight is demonstrated.
+- She remains beneath the temporary overhang on the lower western escarpment shelf.
+- The runnel flowed during two closely spaced observations, but source and reliability remain unknown.
+- A similar small-animal scent and track reaches a slab refuge; no prey is caught.
+- No den, defended territory, or independent large-prey kill is established.
+- Mother and smallest sibling remain in the family dungeon; broad-snout remains dispersed.
 
 ## Review gate — 2026-12-08
 
 The Chapters 1–20 review and consolidated regression are recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. The first-twenty gate **PASSED WITH SCOPE RESTRICTIONS** on 2026-12-08. Chapter 21 is now drafted and reviewed; the new continuation remains in CR 623 and within the survival-only capability envelope.
 
-## Current chronology endpoint — Chapter 21\n\nThe protagonist remains beneath the temporary overhang on the lower western escarpment shelf. She has inspected one climb route, observed the runnel flowing on a second closely spaced occasion, and found a small-animal scent/track leading toward a slab. She has not caught prey, established a den, or confirmed reliable water. No new injury or flight capability is established.\n\n## Future chronology
+## Future chronology
 
 The chronology after CR 623 is intentionally OPEN. It must be designed around:
 - a natural lifespan of at least 3,000 years;
@@ -54,5 +54,3 @@ The chronology after CR 623 is intentionally OPEN. It must be designed around:
 - a final ending earned by the full life history rather than inherited from the former 180-year draft.
 
 Do not reuse dates, ages, or events from the old 58-chapter chronology without explicit recalculation.
-
-| CR 623, following morning | ~11 | Protagonist inspects the overhang and climb route; runnel still flows during observation; animal scent/track reaches a slab refuge but no catch occurs; shelter and water remain unproven | 21 |
