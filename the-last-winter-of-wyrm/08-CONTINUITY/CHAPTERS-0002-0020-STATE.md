@@ -1,19 +1,19 @@
 # Continuity Update — Rebuilt Chapters 0002–0020
 
 **Coverage:** CR 612–623; hatching to approximately age 11  
-**Status:** Family-childhood rebuild, first prose pass  
+**Status:** First prose pass; continuous review completed 2026-12-08; developmental gate not passed  
 **POV:** Close third-person, limited to the protagonist throughout
 
 ## Chapter outcomes
 
 | Chapter | Timeline | Established events and state changes |
 |---|---|---|
-| 0002 — The Other Heartbeats | CR 612, days 1–3 | Protagonist begins distinguishing the mother's and two siblings' scents, rhythms, and behaviours |
+| 0002 — The Other Heartbeats | CR 612, days 1–3 | Third hatchling has emerged by this interval (exact emergence moment not shown); protagonist begins distinguishing the mother's and two siblings' scents, rhythms, and behaviours |
 | 0003 — Warmth Is Shared | CR 612, days 4–7 | Sibling competition for warm nest space; mother manages the hollow without harming the young |
 | 0004 — The First Meal | CR 612, about two weeks | First soft-prey meal; mother regulates access to food and blocks the outer chamber |
-| 0005 — When the Mother Leaves | CR 612, about two months | Mother hunts; broad-snout approaches a passage and returns with a shallow nose scratch; mother returns with prey and guards the entrance |
+| 0005 — When the Mother Leaves | CR 612, about two months | Mother hunts; broad-snout approaches a passage and returns with a shallow nose scratch and a raised/scraped forefoot; mother returns with prey and guards the entrance |
 | 0006 — The Pool Beneath the Nest | CR 612, about three months | Mother introduces lower thermal pool; protagonist catches a small crustacean; brief submersion causes coughing but no lasting injury |
-| 0007 — Teeth at the Threshold | CR 612, about five months | Long-bodied plated cave intruder enters the pool chamber; mother drives it away; no hatchling is injured |
+| 0007 — Teeth at the Threshold | CR 612, about five months | Long-bodied plated cave intruder enters the pool chamber; mother drives it away; broad-snout's forefoot remains tucked close, consistent with the Chapter 5 scrape; no new injury is established |
 | 0008 — The Warning Call | CR 612, about eight months | Geological tremor damages nest area; mother uses double evacuation call; young reach a side chamber; new wall crack carries warm air |
 | 0009 — Beyond the Warm Ring | CR 613, about one year | Mother permits protagonist into a nearby gallery; protagonist finds and feeds in an insect pocket; broad-snout cannot fit through the narrow opening |
 | 0010 — The Changing Water | CR 614, about two years | Pool level falls as inflow narrows; mother shifts nest and moves a slab to restore water flow |
@@ -31,7 +31,7 @@
 ## End state at Chapter 20
 - Protagonist is an independent young dragon, not full adult.
 - She can perform a short controlled glide using rising air; powered and long-distance flight are not established.
-- No persistent injury is established.
+- The Chapter 16 foreleg impact and Chapter 17 hip impact are not established as persistent injuries; the hip pain is temporary. Mother’s Chapter 15 lifted forelimb scale has no documented recovery state by Chapter 20.
 - She has caught small prey and contributed to a family hunt but has not yet established independent large-prey hunting.
 - She is resting beneath a temporary overhang on the western escarpment, outside the mother's core range.
 - Mother and smaller sibling remain in the family dungeon; broad-snout sibling has dispersed.
@@ -39,7 +39,13 @@
 - The father's status and role remain unresolved.
 
 ## Review warnings
-- The mother's shallow forelimb scale injury from Chapter 15 requires follow-up if she appears again.
+- The mother's Chapter 15 shallow lifted scale must be tracked through Chapters 16–20; no healing/scar state is currently on-page.
+- Broad-snout's Chapter 5 nose/forefoot scrape and Chapter 14 forefoot bite are separate injuries; Chapter 7 refers back to the earlier scrape.
 - Do not treat the protagonist's age-eleven dispersal as full physical or reproductive adulthood.
 - Do not reuse the old orphaned-hatchling, dead-parent scale, age-three surface exit, wolf-pack, horned-grazer injury, or Basalt Den sequence.
 - Creature taxonomy, dungeon map, growth curve, and family reproductive ecology remain open development tasks.
+
+
+## Review gate — 2026-12-08
+
+Continuous review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. **Gate NOT PASSED.** Chapters 11–20 require a developmental second pass; growth/flight, local geography/ecology, and independent-range handoff must be validated before Chapter 21.
