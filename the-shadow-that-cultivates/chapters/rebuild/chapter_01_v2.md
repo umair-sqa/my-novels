@@ -8,7 +8,7 @@ The first was ordinary. The second was not.
 
 He was seventeen, two years into the Bottom Courtyard of the Ashen Gate Sect, and still near the bottom of every list that mattered. At morning ranks he held out his palms with the other charity intakes and waited for the smallest sign of qi.
 
-A spark came, wavered, and died before the second breath. The instructor marked him down. The warden would remember. The cook would measure his millet accordingly.
+On the better mornings, a spark came, wavered, and died before the second breath. The instructor marked him down. The warden would remember. The cook would measure his millet accordingly.
 
 Shen Li had learned not to look at the boys whose sparks caught.
 
