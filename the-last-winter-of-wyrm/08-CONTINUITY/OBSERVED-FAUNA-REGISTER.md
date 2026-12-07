@@ -1,7 +1,7 @@
 # Cinderfall Observed Fauna — First-Twenty Register
 
 **Status:** Evidence register; identifications intentionally unresolved
-**Scope:** Rebuilt Chapters 1–20
+**Scope:** Rebuilt Chapters 1–20 and accepted survival-first continuation Chapters 21–23
 **Rule:** A descriptive label is not a species identification. Do not silently equate visually similar or generically named creatures.
 
 | Manuscript label | Evidence | Observed traits and behaviour | Supported role | Identification |
@@ -30,4 +30,5 @@ No animal response in Chapters 8 or 11 establishes that fauna can predict tremor
 
 The Chapter 1 pale intruder, Chapter 7 plated cave intruder, Chapter 14/18 burrower, Chapter 12/16 cave grazer, and Chapter 15 pale-maned predator remain separate descriptive entries. No new species has been canonised by this register.
 
-| Small animal below escarpment slab — visual observation | Ch. 22 | Low to ground; blunt front; two dark points turned toward open shelf; dull dust-marked back; retreats beneath slab | Potential small prey | Unidentified; do not equate with any named catalogue species or assume same individual as Chapter 20 scent |
+| Small animal beneath escarpment slab — visual observation | Ch. 22 | Partially emerges from beneath slab; low body; back carries dust and darker marks; retreats beneath cover | Potential small prey | Unidentified; do not add anatomy not shown on-page or equate with a named catalogue species |
+| Small insect on wet stone | Ch. 23 | Stands on wet stone with legs spread wide; moves into a crack when the protagonist's shadow crosses it | Incidental observation; not established as prey | Unidentified; no species or food-web role beyond observation assigned |
