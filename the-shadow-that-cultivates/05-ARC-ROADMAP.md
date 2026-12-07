@@ -1,50 +1,44 @@
 # 05 — Arc and Volume Roadmap
 
-This is the planning map, not a fixed chapter count. Chapter ranges are provisional and should be adjusted after the opening is redrafted and word-count expectations are calibrated.
+**Source of truth:** `plans/arc/saga_ch24-100_master_v1.md` and the chapter bundles in the legacy source repository. This file summarizes the current roadmap; it does not replace the source plans.
 
-## Volume One: The Boy the Shadow Chose
+## Stage 1 — The Ashen Gate Saga (Ch1–29)
 
-| Arc | Provisional range | External objective | Progression payoff | Cost / consequence |
-|---|---:|---|---|---|
-| 1. The Incident | 1–8 | Survive the first anomaly and avoid immediate punishment | Prove the shadow can act beyond a visual trick | First consequential memory loss; surveillance begins |
-| 2. The Test | 9–16 | Keep access to food, work, and a place in the sect | Establish repeatable Reach/retreat tests and the orthodox failure's finality | A relationship detail is lost; public record becomes dangerous |
-| 3. The Leash | 17–25 | Resist being turned into an institutional specimen | First reliable Hold under controlled conditions | The shadow reveals an unsettling preference; Mei pays a cost for helping |
-| 4. The Witness | 26–34 | Prevent an innocent from taking blame for the anomaly | Tactical Pattern use and first deliberate countermeasure | Shen Li becomes identifiable to a faction |
-| 5. The First Claim | 35–45 | Survive a sect-level confrontation and choose what to reveal | A substantial threshold, earned through training and a controlled risk | A permanent memory gap; leverage gained at the cost of freedom |
+| Arc | Chapters | Function | Exit condition |
+|---|---:|---|---|
+| 1.1 — Discovery and first test | 1–12 | Shadow anomaly, early costs, Mei's bargain, Quiet Lamp, first controlled public test | Shen Li knows the shadow can be tested but cannot be trusted or freely controlled |
+| 1.2 — Records and the death | 13–23 | Grey case, wall duty, orthodox spark failure, cousin, gate mark, purge tallies, drum-night crisis | The inquiry becomes a direct threat; Shen Li's status and the shadow's cost change |
+| 1.3 — The Seal and the Escape | 24–29 | Seal branding, Two Outlines, partial origin, Clean Rota, the Cut, suspended brand | Shen Li leaves under the border-sites errand with the sect still holding leverage |
 
-**Volume One minimum reader contract:** by the end, Shen Li has at least two repeatable shadow capabilities, one clearly understood limitation, one deeply consequential cost, a concrete tactical victory, and a changed institutional status.
+## Stage 2 — The Foundation Saga (Ch30–62)
 
-## Volume Two: The Records Beneath the Sect
+| Arc | Chapters | Function | Required payoff |
+|---|---:|---|---|
+| 2.1 — The Aftermath | 30–35 | Recovery, transfer pressure, cousin's debt, Fen's name, departure | Leave Ashen Gate with a real cost, a record and conditional freedom |
+| 2.2 — The Old Road and Second Site | 36–42 | Purge road, second site, remnant reading, village, guardian's house, survivors, lantern men | Connect the shadow to the old purge and establish that the world beyond the sect contains evidence and people |
+| 2.3 — The Price of Advancement | 43–49 | Shadow road, noon-cast, frame test, memory cost and consequences | Each advance makes Shen Li stronger and visibly marked; the cost affects identity and relationships |
+| 2.4 | 50–56 | Follow the existing source bundle | Do not invent a replacement arc before reviewing the bundle |
+| 2.5 | 57–62 | Follow the existing source bundle | Deliver the Foundation Saga exit state: a basis Shen Li can defend and build on |
 
-| Arc | Objective | Escalation | Required payoff |
-|---|---|---|---|
-| 6. Restricted Access | Gain entry to a controlled archive or training space | Access is conditional on observation | A reliable historical parallel |
-| 7. The Other Case | Establish what happened to the previous anomaly | Testimony conflicts with official records | One source is exposed as deliberately incomplete |
-| 8. The Price of Proof | Prove the sect altered a record | Evidence places an ally at risk | Shen Li makes a costly public choice |
-| 9. The Sect Divides | Navigate factions with incompatible goals | No faction is purely safe | A factional victory that changes the sect hierarchy |
+## Stage 3 — The Sect Ascendancy Saga (Ch63–100)
 
-## Volume Three: Beyond the Boundary
+| Arc | Chapters | Function |
+|---|---:|---|
+| 3.1 | 63–68 | Existing source bundle; retain its arc question and exit state |
+| 3.2 | 69–75 | Existing source bundle; retain its arc question and exit state |
+| 3.3 | 76–82 | Existing source bundle; retain its arc question and exit state |
+| 3.4 | 83–89 | Existing source bundle; retain its arc question and exit state |
+| 3.5 | 90–96 | Existing source bundle; retain its arc question and exit state |
+| 3.6 | 97–100 | Existing source bundle; close the stage's institutional conflict and establish the next scale |
 
-| Arc | Objective | Escalation | Required payoff |
-|---|---|---|---|
-| 10. Forced Departure | Leave sect-controlled territory | The shadow is less reliable in unfamiliar conditions | First field survival win without relying on the shadow |
-| 11. The Second Shadow | Find another anomalous case | Similar symptoms, different cost | The protagonist's uniqueness is reframed |
-| 12. Boundary Country | Understand the structures beyond the sect | Geography and ecology affect power | A meaningful boundary mechanism reveal |
+## Long-range saga (Ch101+)
 
-## Volume Four: The Price of a Name
-
-| Arc | Objective | Escalation | Required payoff |
-|---|---|---|---|
-| 13. Borrowed Histories | Recover or verify lost memories | Other people hold incompatible versions | A relationship changes permanently |
-| 14. The Shadow's Pattern | Decide whether the shadow is making choices | It can act against immediate advantage | A clear expression of intent without exposition |
-| 15. No One Owns the Name | Reach the final threshold | Power, identity, and responsibility converge | The central mystery resolves through an earned choice |
+The master plan sketches regional expansion, coalition, four powers, continental war, unification and sovereignty. These are direction labels only; no detailed chapter-level promises should be made until that stage is audited.
 
 ## Arc exit criteria
 
-An arc is not complete because a planned number of chapters has been written. It exits only when:
-- the external objective is resolved or irreversibly transformed;
-- a progression milestone or failed threshold changes future options;
-- the cost has consequences beyond the scene where it is paid;
-- at least one relationship or status changes;
-- the arc's key question receives a useful answer;
-- the next arc's problem is caused by the prior arc's outcome.
+An arc is complete only when its external objective is resolved or transformed; a progression milestone or failed threshold changes future options; the cost has consequences beyond its scene; a relationship or status changes; its local question receives an answer; and the next arc's problem is caused by the prior arc's outcome.
+
+## Current 45-chapter position
+
+The audited manuscript reaches the middle of Arc 2.3. Chapters 43–45 have strong review results, but new lore entries L-138–L-140 remain proposed. If the author promotes Chapter 45's memory loss, Chapter 46 must pay it immediately and concretely.
