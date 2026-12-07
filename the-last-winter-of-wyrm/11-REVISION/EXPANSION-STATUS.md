@@ -2,9 +2,10 @@
 
 - Long-form target: approximately 1,000 chapters, organised into multiple sagas, major arcs, and mini-arcs
 - Dragon longevity: natural lifespan of at least 3,000 years; exact maximum remains open
-- Current focus: survival-first independent-range arc; Chapter 21 drafted and accepted; Chapter 22 remains the next proposed batch
+- Current focus: survival-first independent-range arc; Chapters 21–23 drafted and accepted; Chapter 24 is the next proposed chapter
 - Chapters 1–20: developmental second pass complete; consolidated regression gate PASSED on 2026-12-08 with explicit capability and chronology restrictions
-- Chapters 21–58: legacy draft material; not reconciled with the new multi-millennial chronology and must not be treated as a continuation
+- Active continuation: Chapters 21–23 are the rebuilt CR 623 survival-first arc.
+- Legacy Chapter 21 and legacy Chapters 22–58 are preserved in 10-ARCHIVE; they are not current continuation canon
 - Manuscript status: active structural and developmental rewrite; not complete or publication-ready
 
 ## Canon changes
@@ -56,7 +57,7 @@ Continuity corrections:
 4. Review each small batch and update state, timeline, continuity, ecology, and open threads.
 5. Reconcile legacy chapters individually before reuse; do not carry forward their old dates, age, injuries, abilities, or setting assumptions.
 
-The first-twenty gate has passed for this restricted continuation. Chapter 21 has been drafted and accepted after review. It does not settle the numerical multi-millennial growth model or authorize later flight and maturity milestones.
+The first-twenty gate has passed for this restricted continuation. Chapters 21–23 have been drafted and accepted after review. They do not settle the numerical multi-millennial growth model or authorize later flight and maturity milestones.
 
 ## Remediation progress — 2026-12-08
 
@@ -75,8 +76,17 @@ Chapters 11–20 have received developmental second passes. Chapter 2 anchors th
 
 Chapter count and word count are not completion criteria by themselves. A chapter is complete only when it serves a clear narrative purpose, delivers an engaging reader experience, and leaves meaningful consequences for the story.
 
+## Legacy chapter quarantine — 2026-12-08
+
+The former Chapter 22, The Other Flame, and legacy Chapters 23–58 were moved from the active chapter directory into 10-ARCHIVE with LEGACY-CHAPTER filenames. This removes duplicate chapter numbering and prevents the superseded CR 642 / age-30 and 180-year continuity from appearing to be the active continuation. The old drafts are preserved for selective, evidence-led reuse only.
+
 ## Chapter 22 progress — 2026-12-08
 
 Chapter 22, The Animal Beneath the Slab, is drafted and accepted after review. The protagonist sees a small unidentified animal, fails to catch it, and learns that the slab cannot safely be forced and that a late direct lunge is ineffective. A second crack carries scent and airflow, but deeper topology remains unconfirmed. The foreclaw sting resolves within the scene. No prey meal, permanent den, reliable water source, or new flight capability is established.
 
 Next authorized work: Chapter 23 may follow the runnel only over physically traversable ground and must not infer a source, mapped connection, or year-round reliability without evidence.
+
+
+## Chapter 23 progress — 2026-12-08
+
+Chapter 23, Water Between Stones, is drafted and accepted after review. The protagonist traces the runnel over a short visible route, observes it pass beneath a flat stone and disappear under a low arch, and remembers three local landmarks. She does not discover a source, destination, spring, mapped connection, or reliable water supply. A small insect is observed but remains unidentified. No new injury, food intake, den, territory, or flight capability is established. Next proposed work: Chapter 24, A Circuit of Cover, using only routes physically traversed and avoiding measured distances or a declared defended range.
