@@ -1,0 +1,58 @@
+# Chapter 64, writer report (draft v1)
+File: naruto-the-world-madara-could-not-control/_pipeline/drafts/chapter_64_v1.md · SHA-256: cf598e22eb9946b811cda41e0554650cf8040e83cf7c07e1084750380d783d56 · Words: 3159 · Date: 2026-11-29
+
+Continues from promoted Chapter 63 (`chapters/current/ch_0063_chapter-63-the-wedge.md`, SHA-256 `8d5c92e25ab2a36f0d28fa9482d9dc2bca99eb4c5391da12222668306980bfa6`). Promoted Chapter 62 was read with it. This draft does not modify those files.
+
+Em dashes in the draft: 0 (U+2014 count is 0). En dashes: 0. The title uses a colon so the file can keep that zero.
+
+## What happens
+Minutes after Chapter 63, the width is holding and the mouth on the far face is still empty. Karin spends the rest of the morning's bread, two bites already gone, and stays on the near face. The man breaks two thumb-sized pieces, swallows them dry, and leaves the larger part beside the knot. The woman keeps her hand shut. The Rain man carries a whole table to the wells. Kurogane keeps the bucket on the ground. Suzu keeps the sit, and the number, and the cold in its seat.
+
+## Chapter architecture
+| POV / when | Turning point | Pressure | Feat or confrontation (whose decision it changes) | Persisting consequence | Ending line |
+|---|---|---|---|---|---|
+| Karin, close third, minutes after Chapter 63, still that morning, before noon | She spends the counted bread on the rib and refuses the bucket that would make the swallow the wells' | The mouth is empty; the woman can spend the knot or stay hungry; the man can take a large bite or the ordered size; the Rain man wants a table; wet cuffs wants water on the path; Suzu wants the number of her breakfast | The free hand breaks two thumbs, the cheek waits out a rise, both pieces go down, and the larger part stays refused (the woman keeps the shut; Kurogane keeps the handle; Suzu keeps the sit) | Two dry thumbs are in him. The larger part sits above the water, in reach of the knot. The bench is bare. The bucket is still at the well. The book is still four lines. The sheet is still untaken. Nobody's foot crossed. No seal was invented. Thirst is unpaid | On the far face the refused bread sat above the water, in reach of a hand that stayed on the knot. The breath after the second thumb finished at the width the wedge had bought, and the wells were already spending the swallow. |
+
+## Defaults used (not yet approved)
+- `config.confirmed` is still false. `needs_author_confirmation` is the stale setup list. `_pipeline/continuity.md` and `_pipeline/decisions.md` are still missing. Drafting proceeded because the author asked for the chapter.
+- No approved plan covers Chapter 64. OC1 stops at 55. Charter articles, a crown, a term of years, and restitution are not in the chapter. No plan file was written. This run's files are the draft and this report.
+- The bread is the breakfast from the morning that began with Chapter 58 and is still this morning: two bites already gone, the rest left where it could be counted. It stayed on the clinic bench through Chapters 59–63 because those chapters never moved it. Spending the rest is Karin's order for this hour. It is not a feeding statute, and it is not custody.
+- Two pieces, each about the size of a thumb, is a medic's size spoken from the near face. The first waits in the cheek until a rise finishes. The second is smaller and goes to his own mouth after she refuses it. No new injury is named. The rib pays a caught rise and one smaller breath, then returns to the width the wedge bought. The swallow is dry. Thirst stays open.
+- Her good hand never leaves the knot. Nothing in the bound arm gathers. The sword stays sheathed. The larger part of the bread is set beside the knot, on the far slope, above the water. She declines it. That refusal is visible. It is not a finding.
+- Karin's fingers stop on the near edge of the top of the stone. Her feet stay. The bread crosses by its own length, then his hand draws it down. An object on the line is not a foot across the line, and this chapter does not make it one.
+- The Rain man's table, and his third buyer, stay in his mouth. On the walk from the ditch he drops the larger part out of the telling. The fisherman's one saying, and Akane's wheel, keep the larger part. The narration does not adopt the table, and it does not call the man purchased.
+- The fisherman says the side once, then sits. He does not walk the hill. That post is his decision this morning. It is not a new office.
+- Wet cuffs gets the bucket a hand's breadth off the ring. Kurogane holds the other side of the handle. The water stays. He believes a kindness and a receipt can leave in the same bucket. He writes nothing on the board. The sheet stays the sheet the court has left alone. Its wording is not read out, and it is not adopted.
+- Karin does not open the tack room. Mori is not given a scene. The cover stays shut. Four lines stay four. The note and the dissent stay untouched off the page. Her village stays unsaid. Mei's ratification stays open.
+- The founder stays off the land. The empty chair stays empty, in the shut room. Those are kept as two facts. Chōjūrō stays off the page. No judge from the water is promised. The window stays a dark bar. The Salt Mistress is not given a new sentence. The other ronin is not walked down.
+- L-008 stays contested. Funayama wrote the plea alone. Whether Kiri had to give her up stays a fight. No Mizukage seal. A breakfast invents none.
+- L-009 stays the bare sheet, not taken up. A crust is not fed to it.
+- L-010 stays the note plus the dissent, off the page. The mark stays under the lock. The box keeps the dawn amount. No new page.
+- L-011 stays the four lines. Two thumbs are not entered as a fifth. This run does not append L-011, and does not open a new row. The chapter does not need L-011 approved.
+- Whole v1.4 stays out. Suzu is not given a Sharingan. The personal name is not printed. No fate is added. Akane's tomoe stays one. The bruise is the old bruise. The eye wets from holding the wheel on the free hand. The white in the nails does not travel. Suzu eases her grip before a skin of cold can start.
+- The title uses a colon. The series title line uses an em dash. This file uses a colon so the draft contains zero em dashes.
+- POV stays Karin. The bread, the bucket, and the number are one morning's errand.
+
+## Deviations from the plan
+- There was no approved plan. Held-outline Chapter 64 does not exist.
+- The tack room is not entered. Another refusal in Mori's doorway would have repeated Chapters 59–63. The refusal is Karin's decision not to open the cover for a crust.
+- The outbound pass at the well is Karin leaving the bucket behind. The return is the handle contest. If a later read calls the well a fourth beat, the cut is the three lines on the way down, not the swallow or the number.
+
+## New lore (proposed here; lore_log.md not modified)
+None. No new named person, place, technique, number, or rule. The bread was already the morning's breakfast. Using the rest of it is a default for this chapter, flagged above, not a named method and not a statute. "Table" and "third buyer" remain the Rain man's sentences. The author limited this run to the draft and this report, so nothing was appended to `lore_log.md`.
+
+## Checks
+- style_check: PASS · rates per 1k: did_not 0.0 · looked_at 0.0 · the_way 0.0 · em_dash 0.0 · similes within the cap (none of the capped forms) · warnings reviewed: none
+- Em dash grep (U+2014): 0. En dashes: 0. SHA-256 of the draft file: `cf598e22eb9946b811cda41e0554650cf8040e83cf7c07e1084750380d783d56`
+- Continuity checklist: 1 ok (Shinjirō is not treated as Suzu's father; the person under the lock stays unnamed; Akane is not given a new kinship claim) · 2 ok (minutes after Chapter 63, same morning, before noon; "this morning" is the cold already in the nails and the breakfast counted in Chapter 58, two bites gone; no ages; no sixteen-year captivity; the trial is not called yesterday) · 3 n/a (no season or month; mud, shine in the ditch, and morning carry the hour) · 4 ok (opening clinic: Karin, Akane on the porch, Shinjirō in the chair, Suzu, younger ones still blankets; outbound well: Kurogane, wet cuffs, Rain man; Karin and the Rain man leave toward the stone; tack room shut and unseen; board empty; stone: Karin, quiet ronin on the near face, fisherman in the ditch, woman and man on the far face, Rain man arriving on the near face; Rain man leaves to the well; Karin leaves; ronin, woman, man, and the refused bread stay; fisherman sits the ditch; return well: Kurogane and wet cuffs on the bucket handle, Rain man, Karin passing; clinic return matches the opening posts, bench bare; ending vista: refused bread above the water, two on the far face, ronin uncrossed, fisherman at the ditch, window still a dark bar, tack-room door shut, well holding the swallow and the unspent bucket, step to the board empty) · 5 ok (no approved later plan; empty chair, unadopted sheet, four-line morning, untranslated mark, one tomoe, and the two bites already gone match Chapters 53–63 and the breakfast in Chapter 58) · 6 ok (L-008 unsigned and still a fight; L-009 not taken up; L-010 not given a new page; L-011 left four lines; ice cost is white still in the nails, cold settled short of the knuckle, and a clear rim, with the grip eased before a skin of cold; the knot stays shut; nothing gathers; the rib pays a caught rise and one smaller finished breath, then the wedge width; no Susanoo; no Amenotejikara) · 7 ok (clinic, well, tack room, board, ditch, stone, next bend, lockhouse window; the bread goes to the far face and the bucket stays at the well; nobody is fetched across) · 8 ok · 9 ok · 10 ok (the swallow is not a second sword-draw, not a staff laid across a door, not a knot opened, and not the heel staged again; the book-door refusal is not staged; the fight at the well is the bucket, not another step toward the board) · 11 ok (Shinjirō; Funayama; Kiri and Mizukage as already in use; no new personal names; no Kaguya alone) · 12 ok (style_check rules clear; no moon; no lab child called an heir; longest paragraph 68 words)
+
+## Categories at risk at the gate
+- Action: the feat is a break, two dry swallows, and a bucket that stays. It changes the man, the woman, Kurogane, wet cuffs, and Suzu. It is not a fight. Sasuke and Naruto stay off the page because the land already refused to send for him.
+- Worldbuilding: "a third buyer" and "a table" can be misread as a sale. The page keeps both in the Rain man's mouth, drops the larger part out of his telling, leaves that part visible on the slope, keeps the cover shut, and invents no seal. A later chapter can still promote the wells' table into a finding.
+- Pacing: three beats, on the same clinic-well-stone path as Chapters 60–63. The new motion is the crust, the refused remainder, and the handle. The word count is 3159.
+- Mystery: the true village stays unprinted, and so does the personal name. The larger part can still be eaten, or carried, or lied about. Thirst can still come as far as the line. A reader can still want the meal she would not touch, the village, and the name.
+
+## Writer's read of the twelve categories (not a gate verdict)
+Opening hook 9 · Atmosphere 9 · Prose quality 9 · Suspense 9 · Mystery and foreshadowing 9 · Character introduction 9 · Emotional investment 9 · Worldbuilding clarity 9 · Magic or power-system clarity 9 · Action readability 9 · Pacing 9 · Chapter ending 9
+
+**Not marked passed.** Next step is the editor, then the beta reader. This run does not write a review, a beta report, or a ledger row.
