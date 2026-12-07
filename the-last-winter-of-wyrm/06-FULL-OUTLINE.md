@@ -1,89 +1,56 @@
 # Full Novel Outline — The Last Winter of Wyrm
 
-A provisional 58-chapter macro-outline. Chapter scene plans will be created before drafting; do not add filler merely to reach a target count. The full age anchors are recorded in [27 — Phase 2 Chronology and Life Anchors](27-PHASE-2-CHRONOLOGY-AND-LIFE-ANCHORS.md).
+This is a provisional macro-outline and must be rebuilt around the revised multi-millennial life history. The former 58-chapter outline is **SUPERSEDED** as a chapter-by-chapter plan. Its useful locations, creatures, conflicts, and civilizational concepts may be selectively reused after continuity review. Do not preserve old chapter events merely because they already exist.
 
-## Part I — The First Hunger (Hatching to age 3)
+## Opening saga — The Warmth Beneath the Mountain
+**Approximate span:** hatching to age 10–12  
+**Primary dramatic question:** What does a young dragon learn from belonging to a family before she must become a creature capable of surviving alone?
 
-1. **Under the Broken Shell** — A female hatchling emerges in a thermally active wild-dungeon chamber.
-2. **The First Heat** — She learns to regulate her body while a predator approaches.
-3. **A Mouthful of Stone** — She tests mineral crusts and small living prey.
-4. **The Blind Passage** — Scent and vibration lead her into a damaged tunnel; the collapse reveals the fault shift that destroyed the nest.
-5. **The Scavenger's Turn** — She survives a scavenger's attack while weakened.
-6. **The Warm Pool** — She finds a reliable feeding site.
-7. **A Shadow Above Water** — She encounters a larger aerial predator.
-8. **The Empty Nest** — The remains establish that a guarding parent was trapped or killed during the final-incubation collapse; the other parent's fate remains unknown.
-9. **The Narrow Exit** — Deteriorating conditions and the nursery's limited prey supply force movement toward the surface.
-10. **The First Long Rest** — A substantial meal teaches the vulnerability of digestion.
+The opening begins in an occupied family dungeon. The mother is alive and present; the protagonist has siblings. The dungeon is a real habitat with a thermal nesting chamber, water, prey-bearing passages, resting chambers, hunting grounds, and dangerous outer routes. The family has routines and a territorial life before the protagonist can understand any of it.
 
-## Part II — The Shape of the Range (Ages 4–29)
+The early chapters should establish:
+- Hatching and first sensory recognition of the mother, siblings, nest, and thermal environment.
+- Differences between siblings through appetite, movement, play, boldness, caution, and learning.
+- Maternal protection and care shown through physical behaviour, scent, sound, posture, feeding, and controlled access to danger.
+- The mother as a character with her own hunting, resting, territorial, and reproductive needs.
+- Safe and unsafe regions of the dungeon, with the young gradually gaining access to more distant passages.
+- Play and exploration that develop coordination, social recognition, hunting skills, and risk assessment.
+- Small ecological problems that affect the family: prey fluctuations, intruding scavengers, water or heat changes, and territorial pressure.
+- A meaningful external threat that tests the mother's protection without reducing the entire childhood to repeated attacks.
+- Sibling bonds and tensions that evolve as the young become larger and more capable.
+- The protagonist's particular strengths, limitations, preferences, fears, and early moral instincts.
+- Gradual preparation for separation, with the mother teaching through demonstration and carefully chosen opportunities.
 
-11. **The Ravine Mouth** — The juvenile reaches the surface and meets weather and distance.
-12. **Wings in the Crosswind** — Repeated attempts lead to controlled gliding and early powered flight.
-13. **A Smaller Hunter** — A pack predator drives her from a carcass.
-14. **The Broken Horn** — A territorial contest leaves a lasting injury.
-15. **The Herd's Edge** — She learns to approach large herbivores.
-16. **The First Kill Worth Keeping** — A large meal attracts scavengers and competitors.
-17. **Rain on the Membrane** — A wing injury makes flight dangerous.
-18. **The Boundary Mark** — She establishes a reliable hunting circuit.
-19. **The Stranger's Tracks** — A rival predator forces a detour.
-20. **The Basalt Den** — She finds a defensible chamber with multiple exits.
+The mother must not function as an exposition machine. The protagonist should learn by watching, attempting, failing, sensing consequences, and repeating behaviours. Avoid human-style family dialogue or sentimental narration. Emotional attachment should be clear through repeated sensory recognition, proximity, protective responses, reunion behaviour, and distress at absence.
 
-## Part III — The Mountain's Claim (Ages 30–44)
+The father's status and role remain open until reproductive ecology is resolved. Do not write him as dead or absent by default.
 
-21. **A Territory Is Fed** — A range forms around prey, water, shelter, and flight routes.
-22. **The Other Flame** — Evidence of a competing apex organism or another dragon appears.
-23. **The Long Contest** — Terrain and injury turn a confrontation into a costly withdrawal.
-24. **The First Metal** — She discovers materials with useful thermal or elemental properties.
-25. **The Village at the Ford** — Brackenford and nearby Ashbarrow households adapt to her hunting range; the Rhyven March begins receiving reports.
-26. **The Surveyors** — The Crownspine Survey and Delvers' Company (CSDC) maps accessible passages in the Cinderfall Wild Dungeon.
-27. **Lines Beneath the Earth** — The Rhyven March grants the CSDC a limited 12-year operating charter; local rights and ecological obligations become contested.
-28. **The First Raid** — Around CR 651, she tests the CSDC defences, is wounded, and retreats.
-29. **The Taste of the Ward** — She learns to detect and exploit a ward's limitations.
-30. **A Den Takes Shape** — She establishes a more secure den and arranges her hoard.
+The protagonist leaves at approximately age 10–12 when she can survive independently and needs a territory of her own. The departure should be emotionally consequential without being a simple rejection. Her mother may help prepare her, and future returns or reunions remain possible. She is still a young, developing dragon after leaving.
 
-## Part IV — The Long Keeping (Ages 45–125)
+## Second saga — The First Range
+**Approximate span:** post-dispersal juvenile years  
+The protagonist explores beyond the familiar dungeon, learns surface weather and open-sky movement, makes costly hunting mistakes, encounters unfamiliar species and competing predators, and gradually establishes a small independent range. Earlier material involving the ravine, crosswinds, herd grazers, forest competitors, and the Basalt Den may be adapted, but all ages and injuries must be recalculated.
 
-31. **The Road Tax** — She opportunistically attacks trade routes.
-32. **The Guild's Answer** — The owned dungeon authority adapts its defences.
-33. **Bone Season** — Prey migration makes hunting more costly.
-34. **The Hoard's Warmth** — The hoard becomes a selected thermal and sensory environment.
-35. **The Second Breach** — A later raid succeeds through learned tactics but leaves a cost.
-36. **Names for the Shadow** — An interlude shows the dragon acquiring different names across generations.
-37. **The Quiet Years** — Successful seasons pass; mass and scars accumulate.
-38. **The White Scar** — A major injury heals incompletely.
-39. **The Failing Spring** — A dungeon's elemental cycle shifts, degrading the den's heat source.
-40. **A Smaller Circuit** — Defending the territory becomes increasingly expensive.
-41. **The Empty Road** — Human traffic changes and old feeding strategies lose value.
-42. **The Stone That Remembers** — Hoard objects and geological changes reveal decades.
-43. **The Last Great Flight** — A long flight demands an unusually long recovery.
-44. **The New Warden** — A new generation studies historical raid records.
-45. **The Winter Herd** — A harsh season forces a risky feeding decision.
+## Third saga — A Territory of Her Own
+**Approximate span:** developing adulthood  
+The protagonist learns the costs of defending a territory, encounters other dragons or apex organisms, develops a den and sensory hoard, and becomes known to nearby humanoid communities. Her relationship with the family territory may persist through visits, rivalry, resource disputes, or changing alliances.
 
-## Part V — The Last Winter (Ages 126–180)
+## Fourth saga — The Long Keeping
+**Approximate span:** mature life across generations  
+The protagonist's territory, relationships, reputation, and methods change as surrounding societies develop. She may become increasingly ruthless and feared. Her moral evolution must be gradual and demonstrated through choices, not announced by narration. She may eventually mate and raise offspring; motherhood should echo and contrast with her own upbringing without making her a copy of her mother.
 
-46. **The Stiffening Joint** — Cold and old injuries make movement painful.
-47. **A Breath Too Short** — The breath remains dangerous but reserves are lower.
-48. **The Narrow Sky** — Takeoff becomes difficult; familiar thermals matter.
-49. **The Missing Scent** — A sensory decline causes a costly missed warning.
-50. **The Hunter's Archive** — Teren Vale begins assembling CSDC maps, March records, survivors' accounts, wound reports, and den approaches.
-51. **The Baited Pass** — Teren's predecessor team tests the dragon's remaining capabilities and pays heavily for incomplete assumptions.
-52. **The Familiar Route** — Old spatial habits conflict with changed conditions.
-53. **The Last Kill** — A successful hunt gives temporary strength but leaves her exposed during recovery.
-54. **The Ascent** — Teren Vale's mixed expedition reaches the mountain through careful preparation, tracking, engineering, and medical support.
-55. **The Den's Threshold** — The expedition reaches the den before she can choose ideal ground; its limited ward can redirect one narrow thermal discharge but cannot stop her.
-56. **Old Fire** — The fight is won through known physical limitations, not a miracle.
-57. **The Long Exhale** — Final awareness remains sensory and animal.
-58. **What Remains** — The den becomes transformed habitat; the CSDC, March, and local residents dispute salvage and responsibility while the archive remains incomplete.
+## Later sagas — The Ancient World
+**Approximate span:** centuries to millennia  
+The protagonist outlives political orders, ecological regimes, rivals, allies, offspring, and descendants. Her memory, accumulated habits, hoard, and territory become records of change. The story should explore the cost of longevity without treating age as automatic wisdom or power.
 
-## Required foreshadowing
+## Final saga — The Last Winter
+The ending remains OPEN. The former death around age 180 in CR 792 and the former final-hunt sequence are superseded. The eventual conclusion must be earned by the protagonist's multi-millennial history, accumulated relationships, choices, physical limits, and the world's established mortality rules. No prophecy, divine intervention, arbitrary weakness, or sudden unearned power change.
 
-Seed wing damage and joint strain early; establish breath anatomy and recovery cost; demonstrate ward behavior before raids; keep routes and den geography consistent; and establish the hunter's knowledge well before the final encounter. The age, mass, injury, and energy anchors must agree with [26 — Dragon Growth and Energy Budget](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md).
-
-
-## Story-facing references
-
-- [Cinderfall settlements and charter](46-CINDERFALL-SETTLEMENTS-AND-DUNGEON-CHARTER.md)
-- [Cinderfall people and organizations](53-CINDERFALL-PEOPLE-AND-ORGANIZATIONS.md)
-- [Humanoid knowledge of dragons](54-HUMANOID-KNOWLEDGE-OF-DRAGONS.md)
-- [Final hunt design](55-FINAL-HUNT-AND-DRAGON-DEATH-DESIGN.md)
-- [Chapter-to-worldbuilding integration](60-CHAPTER-TO-WORLDBUILDING-INTEGRATION.md)
+## Structural requirements
+- Target architecture: approximately 1,000 chapters, not a quota.
+- Build chapters from compelling scenes with objectives, resistance, turns, consequences, and meaningful exit-state changes.
+- Use time skips only when the skipped interval has meaningful biological, ecological, relational, or civilizational consequences.
+- Keep the protagonist's close third-person viewpoint non-human and sensory.
+- Give mother, siblings, later offspring, rivals, and supporting characters independent lives and motives.
+- Do not force tragedy into the childhood saga simply to create urgency. Ordinary routines, play, learning, affection, frustration, danger, and discovery are valid sources of narrative movement.
+- Reconcile every new outline with the Story Bible, Dragon Biology, chronology, and continuity ledger before drafting.
