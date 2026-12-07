@@ -123,3 +123,9 @@ A separate archived `worldbuilding/story-bible/story_bible/timeline.md` describe
 - 2026-12-08: created `chapter_01_v2.md` as a separate rebuild candidate; no promoted chapter or canon file changed.
 - 2026-12-08: completed structural, progression, continuity, prose and Web Novel serial-readiness review; findings are in `chapter_01_v2_review.md`.
 - 2026-12-08: v2 remains draft-stage. Next gate is a focused Chapter 1–2 handoff regression and availability of the original style checker. Do not start Chapter 2 rewrite until those checks and the v2 gate are accepted.
+
+
+### Candidate continuity record
+- Added `reviews/rebuild/chapter_01_v2_continuity_delta.md` as a draft-only state ledger for Chapter 1 v2.
+- It records Shen Li's state, injuries/costs, character knowledge, evidence, progression demonstration and unresolved chronology without mutating canon continuity files.
+- This candidate ledger must not be merged into `08-CONTINUITY` or the Story Book until the author accepts the rebuild.
