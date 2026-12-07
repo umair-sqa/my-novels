@@ -21,11 +21,11 @@
 | CR 617 | ~5 | Smaller sibling becomes trapped in chimney; protagonist helps it descend | 13 |
 | CR 618 | ~6 | Broad-snout receives a shallow forefoot bite after rushing a burrower | 14 |
 | CR 619 | ~7 | Surface-ranging predator enters outer galleries; mother drives it out and receives a shallow scale injury | 15 |
-| CR 620 | ~8 | Protagonist contributes to first coordinated family hunt | 16 |
-| CR 621 | ~9 | Protagonist completes a short controlled glide using rising air | 17 |
-| CR 622 | ~10 | Poor prey season pushes family into outer hunting grounds | 18 |
-| CR 622 | ~10.5 | Broad-snout disperses from family territory; protagonist remains with mother and smaller sibling | 19 |
-| CR 623 | ~11 | Mother escorts protagonist to western escarpment; protagonist begins independent life beyond family range | 20 |
+| CR 620 | ~8 | Protagonist intercepts a cave grazer's route and is struck; mother’s Chapter 15 scale wound is closed with a pale lifted edge, with careful contact but no observed limp | 16 |
+| CR 621 | ~9 | Protagonist completes repeated short assisted glides using rising air; an early landing causes temporary hip pain; no powered flight is established; mother's pale-edged scar remains visible without observed functional loss | 17 |
+| CR 622 | ~10 | Prey scarcity shifts the family toward upper routes; a burrower hunt provides one meal; mother's scarred forelimb braces the carcass without observed limitation | 18 |
+| CR 622 | ~10.5 | Broad-snout disperses through the left route after detecting an unidentified distant dragon scent; protagonist remains with mother and smaller sibling | 19 |
+| CR 623 | ~11 | Mother escorts protagonist to western escarpment; protagonist observes but does not catch a small animal, drinks from a narrow runnel, and rests beneath a temporary overhang; mother returns to dungeon | 20 |
 
 ## Current chronology endpoint
 
@@ -36,7 +36,7 @@ At the end of Chapter 20:
 - She is outside the family dungeon on the western escarpment, sheltering beneath a temporary overhang.
 - Her mother and smaller sibling remain in the family dungeon.
 - Her broad-snout sibling has dispersed through another route.
-- The next arc must establish independent hunting, safe shelter, flight development, and the first durable territory.
+- The next arc must begin with survival tests: establish whether the runnel persists, assess the overhang and escape routes, attempt small prey within demonstrated capability, and map a local foot-travel circuit. No durable territory, powered flight, or large-prey kill is established.
 
 ## Review gate — 2026-12-08
 
