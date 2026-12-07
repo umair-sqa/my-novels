@@ -1,6 +1,6 @@
 # Chapter 1 v2 — Rebuild Action Plan
 
-**Status:** ACTIVE REBUILD TASK / NOT APPROVED FOR CANON  
+**Status:** V2 DRAFT COMPLETED / REVIEWED WITH OPEN VALIDATION ITEMS / NOT APPROVED FOR CANON  
 **Base candidate:** `chapters/rebuild/chapter_01_v1.md`  
 **Base revision:** `7ce37608a116daab6ae9e0b74cf4d748ae412acc`  
 **Legacy reference:** `07-CHAPTERS/CHAPTER-0001-the-shadow-stood-first.md`  
@@ -86,10 +86,40 @@ A v2 draft can be marked **review-pass** only when:
 
 Do not draft/rewrite Chapters 2–20 until v2 Chapter 1 has passed review and the candidate's opening chronology is fixed. After that gate, revise Chapter 2 next, then review Chapters 1–5 as a connected serial unit. A larger batch up to 20 is appropriate only when each chapter's predecessor, successor, and canon dependencies are available and the batch can be fully reviewed.
 
-## Run log
+## V2 completion record — 2026-12-08
 
-### 2026-12-07 — Initial v1 validation reconciliation
-- Confirmed v1 hash and reproduced word count, negative-construction count, straight punctuation count, em dash count, and overlong paragraph count.
-- Confirmed the existing validation report's high-severity chronology and Chapter 2 handoff issues.
-- No manuscript, canon, timeline, or mystery ledger files changed in this run.
-- Next action: produce Chapter 1 v2 as a separate draft after checking archived timeline and shadow-rule source material; re-review against the exact resulting file.
+**Candidate:** `chapters/rebuild/chapter_01_v2.md`  
+**Git blob SHA:** `8b8fdd7bfdf9992701e253f6fb3254db2964d2c3`  
+**Body word count:** 3,724  
+**Status:** Internal review PASS WITH OPEN VALIDATION ITEMS; NOT author-approved, NOT canon-promoted.
+
+### Changes applied
+- Reframed the opening to establish Shen Li's chronic dawn spark failure without placing a spark check before the third-night-bell ditch incident.
+- Added the failed spark check at the post-incident dawn ranks, explicitly satisfying Chapter 2's “ember die at dawn” reference.
+- Added a thin-outline baseline and a comparative post-intervention density change, retaining the existing Weight tell only.
+- Clarified Zhao's fall as force transmitted through the already entangled shadow line; no detached telekinesis or new ability is asserted.
+- Applied configured prose-count reductions, curly punctuation, and paragraph splits.
+
+### Config-based checks on exact v2 blob
+- Body words: 3,724 (minimum 3,000; target 3,100).
+- `did not` family: 3 / 3.5 per 1,000 maximum.
+- `looked at`: 2 / 1.2 per 1,000 maximum.
+- `the way`: 0 / 0.6 per 1,000 maximum.
+- Em dash: 3 / 1.5 per 1,000 maximum.
+- `didn't`: 0 / 15 maximum.
+- `very`: 4 / 8 maximum.
+- Straight apostrophes: 0; straight double quotes: 0.
+- Paragraphs over 70 words: 0.
+- Configured process/review terms: none detected.
+
+These are direct regex/count checks against the archived `_pipeline/config.json`; they are **not** a run of the original `style_check.py`, which was not present at the configured path. No complete checker pass or SHA-256 is claimed. The Git blob SHA above is not a SHA-256 digest.
+
+### Chronology resolution and remaining archive conflict
+V2 keeps the ditch incident at the third night bell before the dawn drum, then shows the dawn lamp check and the spark check. This matches archived `worldbuilding/tracking/timeline.md` v4's Day 0 night → dawn lamp check sequence and gives Chapter 2's dawn ember line an on-page referent.
+
+A separate archived `worldbuilding/story-bible/story_bible/timeline.md` describes a “Pre-1” shadow twitch on Day 0 night and Chapter 1 events on Day 1 pre-dawn to morning. That archive representation conflicts with the tracking timeline and the legacy Chapter 1's third-night-bell ditch event. It remains an archive/source conflict; neither file was altered. V2 does not resolve the underlying historical discrepancy by inventing an extra day or moving the ditch incident.
+
+### Run log
+- 2026-12-08: created `chapter_01_v2.md` as a separate rebuild candidate; no promoted chapter or canon file changed.
+- 2026-12-08: completed structural, progression, continuity, prose and Web Novel serial-readiness review; findings are in `chapter_01_v2_review.md`.
+- 2026-12-08: v2 remains draft-stage. Next gate is a focused Chapter 1–2 handoff regression and availability of the original style checker. Do not start Chapter 2 rewrite until those checks and the v2 gate are accepted.
