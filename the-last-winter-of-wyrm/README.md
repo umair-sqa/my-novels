@@ -5,7 +5,7 @@
 - **POV:** Primarily close third-person anchored to the dragon, with carefully limited humanoid interludes
 - **Long-form target:** Approximately 1,000 chapters, subject to narrative needs
 - **Dragon lifespan:** At least 3,000 years; magical longevity, not immortality
-- **Current revision:** Chapters 1–20 rewritten in storytelling revision pass 1
+- **Current revision:** Chapters 1–20 rebuild; developmental second pass completed for Chapters 11–15; Chapters 16–20 pending; first-twenty gate not passed
 - **Worldbuilding:** Seven foundational phases completed to working-canon level
 
 ## Premise
