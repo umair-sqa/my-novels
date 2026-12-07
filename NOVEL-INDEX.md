@@ -9,4 +9,6 @@
 
 | The Shadow That Cultivates | [the-shadow-that-cultivates/](the-shadow-that-cultivates/) | Progression fantasy / dark cultivation mystery | REVISION | Legacy ch1–23 imported; rebuild architecture under 11-REVISION |
 
+| Science-Based Fantasy Worldbuilding | [science-based-fantasy-worldbuilding/](science-based-fantasy-worldbuilding/) | Fantasy / cultivation, science-grounded | IDEA | Reserved concept migrated; 0 chapters |
+
 Update this index whenever a novel is added or its status materially changes.
