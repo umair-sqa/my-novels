@@ -1,7 +1,7 @@
 # Chapter 1 v2 — Rebuild Review
 
 **Draft:** `chapters/rebuild/chapter_01_v2.md`  
-**Git blob SHA:** `8b8fdd7bfdf9992701e253f6fb3254db2964d2c3`  
+**Git blob SHA:** `361ba156f84da1e366118248019c73e50ace7436`  
 **Base:** `chapter_01_v1.md` (`7ce37608a116daab6ae9e0b74cf4d748ae412acc`)  
 **Status:** INTERNAL REVIEW PASS WITH OPEN VALIDATION ITEMS — NOT AUTHOR-APPROVED; NOT CANON-PROMOTED.
 
@@ -76,7 +76,7 @@ Applied the regex/count rules in archived `_pipeline/config.json` to the exact v
 
 | Check | Result | Config threshold |
 |---|---:|---:|
-| Body words | 3,724 | minimum 3,000; target 3,100 |
+| Body words | 3,728 | minimum 3,000; target 3,100 |
 | `did not` / `didn't` family | 3 (0.81 / 1,000) | max 3.5 / 1,000 |
 | `looked at` | 2 (0.54 / 1,000) | max 1.2 / 1,000 |
 | `the way` | 0 | max 0.6 / 1,000 |
