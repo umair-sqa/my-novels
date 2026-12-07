@@ -54,3 +54,5 @@ The chronology after CR 623 is intentionally OPEN. It must be designed around:
 - a final ending earned by the full life history rather than inherited from the former 180-year draft.
 
 Do not reuse dates, ages, or events from the old 58-chapter chronology without explicit recalculation.
+
+| CR 623, following morning | ~11 | Protagonist inspects the overhang and climb route; runnel still flows during observation; animal scent/track reaches a slab refuge but no catch occurs; shelter and water remain unproven | 21 |
