@@ -1,76 +1,64 @@
 # 03 — Shadow Progression System
 
-## Design goal
+## Design principle
 
-The shadow must be a progression system readers can learn, anticipate, and fear. It is not a second body that grants arbitrary powers. It has a distinct operating logic, visible constraints, and costs that can be forecast imperfectly but never ignored.
+The shadow advances through observable tells and capabilities, not a conventional numbered cultivation ladder. Shen Li's orthodox cultivation does not advance with it. Never translate a shadow milestone into an orthodox rank or imply that his spark has recovered.
 
-## Two cultivation tracks
+A progression beat must show trigger, capability, limitation, cost, counter and consequence.
 
-### Shen Li — orthodox track
+## Established operating rules
 
-- His orthodox spark fails permanently in the established early story.
-- He can still improve physical conditioning, weapon technique, observation, tactics, and knowledge.
-- These skills matter; he should remain dangerous through competence even when the shadow cannot act.
-- Shadow growth does not automatically restore orthodox cultivation or confer orthodox rank.
+1. **Light constrains it.** Steady light pins or limits the shadow. Open flame and unstable torchlight do not behave like steady light.
+2. **Range is limited.** The early leash reaches roughly twenty paces at its extreme; strain begins earlier.
+3. **Control is incomplete.** Shen Li can restrain, release or recall it in limited ways. Its bearing and preferences are not fully his to choose.
+4. **Shadow contact matters.** It affects objects through another shadow or through Shen Li; do not let it move arbitrary objects without a visible route.
+5. **Dark-on-dark movement is felt, not seen.** In shade, Shen Li may feel its movement but cannot visually track its edges.
+6. **Hunger returns on a cycle.** The ash can sate it temporarily; the pull returns within about a day and has a southward bearing in the early story.
+7. **Costs are real.** Small acts take memory edges (names, counts); larger acts may take a whole memory. Lost time is distinct from memory fog.
+8. **No full daylight possession through Chapter 29.** Any later daylight exception must be explicit and costly.
+9. **Intent remains ambiguous.** The shadow may learn or prefer, but do not give it explanatory dialogue before the evidence earns that conclusion.
 
-### The shadow — anomalous track
+## Progression ladder from the existing saga plan
 
-The shadow develops its own structure and capabilities. Its growth is associated with deliberate tests, contact with unusual boundaries/materials, and repeated controlled exertion. The precise metaphysics should unfold in stages.
+**CANON** = established in promoted Chapters 1–23. **DRAFT / PROPOSED** = appears in later draft architecture and must not be treated as confirmed canon until promotion.
 
-## Operating laws (current canon + controlled clarifications)
-
-1. **Light constrains behaviour.** Steady light can pin or limit the shadow. Open flame and unstable light are less reliable constraints. The exact rule must remain consistent with the established rules sheet and Ch1–8 continuity.
-2. **Range is limited.** Early range is approximately twenty paces at the extreme, with reliable control substantially shorter. Range is not a free upgrade; it must be trained.
-3. **Control is effortful.** Shen Li can influence or restrain behaviour but does not have complete command. Panic and distraction degrade precision.
-4. **Advancement is independent.** The shadow's development is not the same as Shen Li's orthodox cultivation.
-5. **Holding and being pulled back are different events.** Existing continuity distinguishes the cost of deliberate restraint from the cost of involuntary retraction. Preserve this distinction.
-6. **Memory is vulnerable.** Strong exertion can consume memories, beginning with details and names and eventually threatening meaningful relational knowledge. Memory loss is not a convenient reset button.
-7. **No free rescue.** The shadow cannot solve a physical problem without an enabling condition, cost, or exposure risk.
-8. **The shadow's intent is legible only in fragments.** It may appear to learn or choose, but early chapters should not give it fluent dialogue or human-like exposition.
-
-## Proposed visible stages
-
-These stage names are architecture labels, not necessarily in-world terminology.
-
-| Stage | Reader-visible capability | Limitation | Story purpose |
-|---|---|---|---|
-| I. Stirring | Small deviations from expected shadow behaviour; brief extension | Very short duration; hard to repeat | Establish anomaly and danger |
-| II. Reach | Deliberate extension and simple contact with nearby objects/surfaces | Range, light, and concentration constrain it | First tactical uses |
-| III. Hold | Maintain a shape or grip under pressure | Increasing memory risk; cannot sustain complex force | First costly combat/survival wins |
-| IV. Pattern | Repeat a learned action with greater consistency | Pattern can be disrupted; behaviour may become predictable | Training payoff and tactical creativity |
-| V. Divide | Sustain more than one limited point of contact or influence | High cognitive burden and severe cost | Broaden options without raw power inflation |
-| VI. Threshold | Interact with deeper structures/boundaries | Exposure to the origin mechanism and loss of control | Transition from sect conflict to wider mystery |
-
-Do not assign fixed level numbers until the story's complete causal model is approved. Reader-facing progression can use named milestones and observable tests without importing a generic rank ladder.
+| Tell / capability | First appearance | Demonstration | Cost / counter | Status |
+|---|---:|---|---|---|
+| Steady | Ch1–2 | Does not flicker with torch flame as an ordinary shadow should | Makes the anomaly visible | CANON |
+| Weight | Ch1–12 | Becomes denser after decisive acts in darkness; leaves residue | Hunger; seal-lantern detection | CANON |
+| Inner outline | Ch8 | A denser inner shape takes a bearing under steady lamplight | Outer shadow pinned by steady light | CANON |
+| Recall / release | Ch16 | Limited deliberate release and recall by count | Strain, blood-thread/nausea, memory fog; light remains a counter | DRAFT / verify rules wording |
+| Chosen-point cold | Ch11–12 | Cold held on one selected point for a short count | Nausea and range limits | DRAFT / verify approved text |
+| Two Outlines | Ch25 | Inner outline travels a short distance inside the leash while outer remains pinned | Fog, hunger, strain; seal-lantern flare holds both | PROPOSED |
+| The Cut | Ch28 | Through shadow contact, cuts a hold or grip; intended use is non-lethal | Whole memory; requires contact; full sun counters it | PROPOSED |
+| Remnant reading | Ch37 | At real residue sites, feels impressions (fear, heat, direction) | Nausea and others' fear; never grants memories or skills | PROPOSED |
+| Shadow road | Ch43 | Moves from one touching shadow to another | Leash strain; gaps of light break the road | PROPOSED |
+| Noon-cast | Ch44 | Shadow retains abnormal length under noon conditions | Sun-sickness; seal lanterns still pin | PROPOSED |
+| Daylight act | Ch46 | One deliberate full daylight act | Severe lasting loss; master-plan default is loss of warmth in hands | PROPOSED |
+| Second satiation | Ch51 | A site beyond the sect can sate hunger and alter the leash | Site must be defended | PROPOSED |
+| Long leash | Ch59 | Leash stretches under strain for one act | Rib strain, eye spike, days of fog | PROPOSED |
+| Severed Cut | Ch94 | Cut applied against purge craft itself | Master-plan default cost: the village's name | PROPOSED |
 
 ## Cost model
 
-Costs should be selected by the action and stage; avoid using one repeated symptom as shorthand.
+- **Memory edges:** names, counts, recent sequence, spatial detail.
+- **Whole memories:** faces, places or relationships; only when the act warrants it.
+- **Lost time:** a missing interval must not be casually explained as sleep.
+- **Physical strain:** nausea, blood, numbness, tremor, pain and exhaustion; vary and tie to the action.
+- **Relational cost:** forgetting a voice or shared detail changes how Shen Li responds to someone who remembers him.
+- **Moral cost:** the shadow's efficient solution may injure or kill someone Shen Li would protect.
+- **Exposure cost:** residue and witnesses give the institution evidence.
 
-- **Immediate:** fatigue, tremor, pain, sensory distortion, temporary disorientation.
-- **Cognitive:** loss of recent sequence, names, spatial detail, learned associations.
-- **Relational:** forgetting a shared promise, a person's voice, or why someone matters.
-- **Practical:** losing a route, instruction, or procedural detail at the worst time.
-- **Moral:** the shadow's easiest path may exploit another person's fear, injury, or vulnerability.
-- **Institutional:** visible anomalies create evidence that can be used against Shen Li.
+## Required progression ledger
 
-No cost should be introduced solely for melodrama. It must follow from exertion, exposure, or a seeded rule. A cost may be severe, but its rule must be narratively fair.
+For each significant use, record chapter, trigger, environment, range, duration, control, visible/felt evidence, result, cost, residue, counter and changed future option.
 
-## The shadow's character arc
+A breakthrough is valid only if it changes at least one future option and creates at least one new constraint.
 
-It begins as a survival mechanism that appears to answer need. Over time it displays preferences, learned patterns, and responses to Shen Li's restraint. Whether this constitutes consciousness is a central mystery. The narrative must preserve plausible competing interpretations until evidence forces a conclusion.
+## Guardrails
 
-## Progression ledger required per chapter
-
-Every use or training attempt records:
-- capability attempted;
-- environmental conditions (light, surface, range, witnesses);
-- duration and degree of control;
-- result;
-- cost paid;
-- evidence left behind;
-- what Shen Li believes he learned;
-- what the reader can reasonably infer;
-- next test.
-
-A breakthrough is not valid unless it changes at least one future option and creates at least one new constraint.
+- No generic levels, system panels or arbitrary rank names.
+- No unearned rescue ability.
+- No memory restoration without a rule and a cost.
+- No visual tracking of movement in darkness.
+- Keep draft-stage lore proposed until explicit author promotion.
