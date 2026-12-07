@@ -4,52 +4,60 @@
 - **Dragon age:** About ten and a half years
 - **POV:** Close third-person, limited to the protagonist
 - **Location:** Upper hunting grounds and outer boundary
-- **Revision:** Family-childhood rebuild, pass 1
+- **Revision:** Developmental second pass
 
 ---
 
-The broad-snout began sleeping apart.
+Broad-snout began sleeping apart.
 
-It no longer curled into the hollow beside the mother. It chose a shelf near the upper gallery, where the air moved more freely and the scent of the outside world was strongest. It ate quickly, rested lightly, and spent long stretches testing the routes beyond the family range.
+At first it chose the shelf nearest the upper gallery only when the nest grew crowded. Later it remained there after the others returned to the warm hollow. It ate quickly and rested lightly. When the mother led the young through the upper hunting grounds, broad-snout ranged ahead and waited at turns where the outside air entered.
 
-The mother watched.
+The protagonist followed it one morning.
 
-The protagonist followed the broad-snout once. They crossed the upper hunting ground and reached a split in the stone where two passages opened toward different sides of the mountain. The broad-snout pressed its muzzle to the left-hand route.
+They crossed the hunting ground and reached a split in the stone. Two passages opened beyond the fork. The right-hand route carried the familiar scent of the family chambers. The left-hand route descended toward a ravine whose air moved colder and more freely.
 
-A new scent lay there.
+Broad-snout pressed its muzzle to the left passage.
 
-Not prey. Not the mother. Another large dragon had passed through the distant galleries, leaving a trace of hot mineral and old scale oil. The broad-snout lifted its head and gave a low call.
+A scent lay there.
 
-The protagonist stepped closer.
+Not prey. Not the mother. It was the trace of another large dragon: hot mineral, old scale oil, and something dry beneath both. The scent had thinned with distance. It did not tell the protagonist how long ago the creature had passed, how large it was, or whether it would return.
 
-The scent stirred something in her chest. It was a challenge, or a warning, or simply the trace of a creature that did not belong to their nest. She could not tell.
+Broad-snout lifted its head and gave a low call.
 
-The broad-snout moved into the passage.
+The protagonist stepped closer. The smell tightened her throat. It might mean a neighbour. It might mean danger. It might be only a passing body that had found another route through the mountain.
+
+Broad-snout moved down the left passage.
 
 The mother appeared behind them.
 
-She did not rush. She walked to the fork and placed herself across the left-hand route. Her head lowered until it was level with the broad-snout's. The sibling held its ground.
+She did not rush. She walked to the fork and stood across the route. Her body filled most of the opening, but she left a narrow space beside the wall. Broad-snout lowered its head. The mother lowered hers until their muzzles were level.
 
-A long moment passed.
+The protagonist waited behind them.
 
-The mother turned her head toward the right-hand passage, the one that led back to the nest. The broad-snout did not follow. It pressed its muzzle against the mother's jaw, then stepped around her.
+The mother's breath carried the familiar scents of the nest and the upper galleries. Beneath them was the sharper smell of the old injury on her forelimb. The lifted scale had healed into a pale-edged mark. She planted the foot without hesitation, but when she shifted her weight, the scarred edge did not press against the stone.
 
-The mother allowed it.
+Broad-snout held its ground.
 
-The sibling went a short distance down the left-hand passage and stopped on a shelf above the lower ravine. It looked back once. The mother remained at the fork. The protagonist stood beside her.
+The mother turned her head toward the right-hand passage. The gesture opened the way home. Broad-snout did not take it.
 
-The broad-snout did not return that night.
+For a long time, neither moved.
 
-The nest felt larger without its weight against the warm stone. The smallest sibling searched the hollow twice, then settled beside the protagonist. The mother lay across the entrance, but her head remained turned toward the upper gallery.
-
-The next day, the broad-snout's scent was faint.
+Then broad-snout touched its muzzle to the mother's jaw. The mother remained still. It stepped around her and continued down the left passage.
 
 The mother did not follow.
 
-The protagonist returned to the fork and stood where the sibling had stood. The air from the left-hand passage touched her face. It carried the smell of open stone and a wide, unfamiliar range.
+The protagonist moved to the opening. Beyond the fork, broad-snout stopped on a shelf above the lower ravine. It looked back once. The mother stood at the threshold, neither calling it forward nor blocking its way.
 
-She wanted to follow.
+Broad-snout descended out of sight.
 
-She also wanted the warmth of the nest.
+That night the nest felt wider. The hollow beside the mother held only the smallest sibling. It searched the warm stone twice, then settled against the protagonist's side. The mother lay across the entrance, her head turned toward the upper gallery.
 
-For the first time, the two wants pulled in different directions.
+The next day, broad-snout's scent was faint at the fork. The mother sniffed the passage, then returned to the nest. She did not pursue.
+
+The protagonist went to the shelf where her sibling had stood. The outside air moved across her face. It carried the mineral trace of the other dragon and the fading scent of broad-snout.
+
+She wanted to follow the trail.
+
+She also wanted the warmth of the hollow, the small body pressed against her side, and the mother's steady breathing near the entrance.
+
+The two wants did not cancel each other. They pulled in different directions, and neither had yet become stronger.
