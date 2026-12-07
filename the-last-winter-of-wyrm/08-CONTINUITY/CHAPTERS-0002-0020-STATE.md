@@ -1,7 +1,7 @@
 # Continuity Update — Rebuilt Chapters 0002–0020
 
 **Coverage:** CR 612–623; hatching to approximately age 11  
-**Status:** First prose pass; continuous review completed 2026-12-08; developmental gate not passed  
+**Status:** Chapters 11–15 developmental second pass completed 2026-12-08; Chapters 16–20 remain pass 1; continuous review gate not passed  
 **POV:** Close third-person, limited to the protagonist throughout
 
 ## Chapter outcomes
