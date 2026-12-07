@@ -3,47 +3,55 @@
 - **Timeline:** CR 622; late cold season
 - **Dragon age:** About ten years
 - **POV:** Close third-person, limited to the protagonist
-- **Location:** Outer hunting grounds and family territory
-- **Revision:** Family-childhood rebuild, pass 1
+- **Location:** Outer hunting grounds and upper routes of family territory
+- **Revision:** Developmental second pass
 
 ---
 
-The prey moved away from the warm galleries.
+The prey did not vanish all at once.
 
-The small grazers that had fed near the inner streambed were gone. Their tracks led toward the upper passages, where colder air entered through cracks in the mountain. The fish had thinned in the lower pool. Even the beetles beneath the pale growths were harder to find.
+First the fish became harder to catch in the lower pool. Then the small grazers stopped scraping the mineral crust near the inner streambed. Their tracks appeared farther up the passages, where colder air entered through cracks in the mountain. Insects still gathered at the warm seams, but fewer moved when the young nosed beneath the pale growths.
 
-The mother changed the hunting route.
+The mother changed the route.
 
-She took the young through passages they had only smelled before. The broad-snout walked ahead, testing each turn. The smallest stayed close to the wall. The protagonist moved between them, following the mother's scent and the fresh marks her claws left in the dust.
+She took them through galleries they had smelled from a distance but rarely entered. The stone rose in long shelves, broken by narrow cracks and dry chambers. Broad-snout went ahead, testing every turn with its muzzle. The smallest stayed near the wall. The protagonist followed the mother's scent and the fresh marks her claws left in the dust.
 
-They found a burrower near a dry chamber.
+They found a burrower near a chamber where the roof dipped low.
 
-It was larger than the ones the hatchlings had caught before. Its body was low and thick, with digging claws and a mouth strong enough to crush shell. The mother circled downwind. The young spread along the chamber edge.
+It was thicker than the one broad-snout had bitten the previous year. Its digging claws had packed damp earth around the entrance to a crack. The animal held itself low, head angled toward the young. Its body blocked the narrowest route.
 
-The burrower sensed them and bolted.
+The mother circled downwind.
 
-The broad-snout lunged too soon. The animal turned and struck its shoulder. The sibling stumbled. The smallest darted behind a stone spur, cutting off the burrower's easiest escape.
+The young spread along the chamber edge. The protagonist chose a place beside a stone spur. From there she could see the burrower's hindquarters and the dark opening behind it. Broad-snout moved closer. The smallest remained beyond the spur, where the animal could not reach it without turning.
 
-The protagonist saw the opening.
+The burrower bolted.
 
-She crossed the chamber and struck at the animal's hindleg. Her teeth caught only loose hide, but the burrower turned away from the broad-snout. The mother reached it before it could enter a narrow crack.
+Broad-snout lunged too soon. The animal twisted and struck its shoulder with the hard side of its head. The sibling stumbled into the wall. The smallest darted behind the spur, cutting off the easiest escape.
+
+The protagonist saw the opening and crossed the chamber.
+
+She caught the burrower's hindleg with her teeth. The hide slipped between them. The animal kicked free and turned toward broad-snout again. The mother reached it before it could enter the crack. Her forelimbs closed around its body and held it against the stone until its struggle stopped.
 
 The hunt ended quickly.
 
-The mother did not feed at once. She stood over the carcass, breathing hard. The young gathered, but she held them back until she had inspected the chamber and the passages beyond.
+The mother did not feed. She stood over the carcass, breathing hard, and listened to the passages beyond. The young gathered, but she kept them back with her body until the chamber had gone quiet. Only then did she lower her head.
+
+The pale lifted scale on her forelimb showed when she shifted her grip. It had become a fixed mark among the darker plates. She used the foot normally to steady the carcass, though she avoided scraping that side against the roughest edge.
 
 The burrower was enough for one meal, not several days.
 
-The mother divided it. The broad-snout received the largest piece, though it had taken the hardest blow. The smallest ate slowly. The protagonist pulled at the tougher hide and worked until she freed a strip of meat.
+The mother opened it and divided the meat. Broad-snout received a substantial portion after the blow to its shoulder. The smallest ate slowly, pausing whenever the larger sibling moved. The protagonist pulled at a strip of tougher hide and braced it against the stone. Her foreleg from the previous hunt no longer hurt, but she remembered how the grazer had knocked her sideways. She chose a stable foothold before pulling.
 
-They carried what remained toward the nest.
+They carried what remained toward the upper route.
 
-On the return route, the mother stopped at a fork. One passage led back to the familiar warm chambers. The other climbed toward the upper galleries where the prey had gone.
+At a fork, the mother stopped. One passage led back toward the familiar warm chambers. The other climbed toward the galleries where the prey had moved. The air from the higher route was colder, but it carried fresh animal scent.
 
-She looked at the young, then took the higher route.
+The mother waited.
 
-The protagonist followed without waiting.
+The protagonist looked down the old passage. She knew its turns: the pool, the narrow inflow, the warm hollow, the crack where insects gathered. Those places had not changed beyond recognition. They had simply begun offering less.
 
-The broad-snout came after her. The smallest hesitated, then hurried to catch up.
+She followed the mother uphill.
 
-Behind them, the old route cooled in the dark. The family range was changing, and the young were being asked to change with it.
+Broad-snout came after her. The smallest hesitated at the fork, then hurried to catch up. The mother took the lead again, choosing a route wide enough for all three young to pass without crowding.
+
+Behind them, the old chambers remained warm. The family had not abandoned them. It was learning how far it must travel to feed.
