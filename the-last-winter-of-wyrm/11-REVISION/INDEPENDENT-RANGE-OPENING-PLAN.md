@@ -1,0 +1,33 @@
+# Independent-Range Opening — Mini-Arc Plan
+
+**Status:** PROPOSED PLAN; not future canon until drafted and reviewed  
+**Starting authority:** End state of rebuilt Chapter 20 and INDEPENDENT-RANGE-ARC-BRIEF.md  
+**Chronology:** Begin in CR 623, first green after thaw, immediately after Chapter 20; do not import legacy CR 642 / age-30 chronology.
+
+## Reader promise
+
+A young dragon has left the family range but has not yet earned a den or territory. The opening independent-range mini-arc turns survival into a sequence of sensory tests, failed assumptions, learned routes, and small earned gains. The world should feel larger than her current competence.
+
+## Proposed chapter sequence
+
+| Chapter | Working title | Immediate narrative function | Exit-state target | Guardrail |
+|---:|---|---|---|---|
+| 21 | The Overhang's Edge | Inspect temporary shelter, approaches, floor, roof, wind exposure, and runnel | Understand immediate shelter advantages and vulnerabilities; still no den | Do not claim safety through weather or predator conditions not experienced |
+| 22 | The Animal Beneath the Slab | Attempt to intercept the small rock-dwelling animal observed in Chapter 20 | Learn a specific prey limitation, whether or not a catch occurs | Keep animal unidentified; no sudden speed or strength |
+| 23 | Water Between Stones | Revisit and trace the runnel over a short route | Improve knowledge of where water can be followed; source and dry-season reliability remain unknown | Do not connect it to mapped runoff without evidence |
+| 24 | A Circuit of Cover | Explore a short foot-travel circuit linking shelter, water, and observed cover | Establish a provisional route, not a defended range | Keep within walking/climbing; no powered flight |
+| 25 | The First Return | Reassess shelter and resources after repeated use; a small-prey success may occur if earned | Decide whether the overhang is worth returning to, or whether another shelter must be sought | Do not force a successful hunt or declare a permanent den |
+
+## Dependency and review gates
+
+1. Chapter 21 must establish only what can be inspected during the immediate morning after Chapter 20.
+2. Chapter 22 must use a specific observed limitation from the attempt; do not add a new species identity.
+3. Chapter 23 must distinguish a single observed flow from reliable water access.
+4. Chapter 24 must use only routes actually traversed and avoid precise map distances.
+5. Chapter 25 must account for food intake, rest, weather, injury, and any new knowledge before calling the circuit sustainable.
+6. Review every chapter against the current Story Book, Dragon Biology, Storytelling Bible, continuity ledger, timeline, fauna register, and relevant review-book checks.
+7. Reassess whether the numerical growth model becomes necessary before any new flight, body-size, or maturity milestone. Until then, remain inside the Chapter 20 capability envelope.
+
+## Explicitly unresolved
+
+The father's reproductive role, mating system, exact species taxonomy, geological tremor mechanism, internal dungeon measurements, water-source connections, numerical growth curve, adult dimensions, powered-flight age, and reproductive maturity remain open. None is required to draft this mini-arc within its current limits.
