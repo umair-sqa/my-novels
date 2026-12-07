@@ -239,3 +239,82 @@ No new canon has been invented in this review. No manuscript chapters have been 
 - **Evidence limits:** This is a regression review of Chapters 11–15 only. It does not replace the required full-sequence review of Chapters 1–20.
 
 **Batch disposition:** Chapters 11–15 second pass accepted provisionally. The first-twenty gate remains **NOT PASSED** because Chapters 16–20, the mother's injury recovery, atlas reconciliation, and full growth/flight model remain incomplete.
+
+
+## 12. Developmental second pass — revised Chapters 16–20
+
+**Date:** 2026-12-08  
+**Method:** Draft-scene workflow and developmental-edit workflow from the current Novel Prompt Book; regression against the Story Book, Storytelling Bible, Dragon Biology, timeline, continuity ledger, chapter-state file, topology/fauna registers, and current Novel Review Prompt Book workflow and prompts for character/relationship continuity, plot causality, pacing, world consistency, and serial batch retention.
+
+| Chapter | Revision delivered | Regression result | Constraint carried forward |
+|---:|---|---|---|
+| 16 — The First Shared Hunt | Expanded the hunt's route, herd response, protagonist's interception, failed grip, mother's strike, feeding order, and foreleg impact. | The protagonist contributes by changing the prey's route, not by overpowering it. | No solo large-prey capability; protagonist's foreleg remains weight-bearing. Mother's Chapter 15 wound is closed with a pale lifted scale; careful contact but no observed limp. |
+| 17 — The Farthest Ridge | Staged the chimney climb, unstable first fall, mother's access limit, current observation, repeated attempts, fatigue, and short successful glides. | The first fall is not mislabelled as flight; later crossings require favourable rising air and controlled landings. | No powered flight, hovering, calm-air takeoff, or long-distance flight. Temporary hip pain resolves before Chapter 20. |
+| 18 — The Season of Thin Prey | Expanded seasonal scarcity, route choice, burrower encounter, broad-snout's impulsive approach, mother's kill, feeding, and shift toward upper routes. | One successful hunt supplies one meal; the family changes route rather than magically solving scarcity. | No species identification beyond descriptive register; old chambers are not abandoned. Mother's scarred forelimb shows no observed functional limitation. |
+| 19 — The Leaving Instinct | Expanded the fork, uncertain distant scent, mother's positioning, broad-snout's decision, and protagonist's divided attachment. | Broad-snout's departure remains voluntary dispersal; the mother neither chases nor forces the decision. | Distant dragon identity, sex, age, motive, and return remain unknown. |
+| 20 — Beyond the Mother's Range | Expanded the familiar route, farewell, descent, prey observation, water discovery, shelter inspection, and quiet exit state. | The protagonist leaves through an established route with maternal escort; the mother returns to the nest. | The small animal is not caught; runnel reliability and quality are unknown; overhang is temporary, not a den. |
+
+### Batch-level findings
+
+- **Character / relationship:** The protagonist's competence grows through route-reading, patience, and small contributions. Broad-snout's dispersal follows its own risk-taking and attraction to the outside scent. The smallest sibling remains with the mother. The mother's protection and limits remain animal and territorial rather than human-parental exposition.
+- **Causality:** The hunt outcomes follow from positioning, herd movement, terrain, and the mother's intervention. The glides follow from observed airflow and repeated attempts. Scarcity changes the family's route but does not create an unexplained abundance or disappearance of prey.
+- **Injury continuity:** The mother's Chapter 15 wound is shown closed by Chapter 16 as a pale-edged lifted scale and remains visible through Chapter 20 without an observed limp or functional limitation. This is a specific manuscript fact, not a universal healing rule. The Chapter 16 foreleg impact and Chapter 17 hip impact do not persist at the endpoint.
+- **Biology / flight:** Four-limbed anatomy and winged forelimb ground support are preserved. The only aerial capability demonstrated is short assisted gliding in rising air. No numerical growth, adult dimension, powered-flight age, or reproductive maturity has been invented.
+- **Ecology:** Cave grazer and burrower remain descriptive labels, not species identities. Scarcity is seasonal and route-dependent. The family consumes the burrower as one meal and continues to need a wider prey circuit.
+- **Serial value:** Chapters 16–20 now deliver differentiated turns: cooperative hunting, first controlled glide, scarcity-driven range change, sibling dispersal, and protagonist dispersal. Chapter 20 retains a quiet close rather than an artificial cliffhanger. Retention statements remain editorial risk hypotheses; no analytics or platform data were supplied.
+
+**Batch disposition:** Chapters 16–20 second pass accepted. No new blocker was identified for a survival-first continuation that stays within the Chapter 20 capability and resource envelope.
+
+## 13. Consolidated Chapters 1–20 regression and gate decision
+
+### Scope and method
+
+This is a consolidated regression disposition, not a claim that every unchanged paragraph was re-line-edited again in this run.
+
+- Chapters 1–10: carried forward from the original continuous review; Chapter 2's third-hatchling emergence anchor remains present. No chapter text in this range was changed during the current second-pass batch.
+- Chapters 11–15: carried forward from the prior five-chapter developmental second pass and its documented provisional regression review.
+- Chapters 16–20: revised and reviewed in the batch above.
+- Canon and continuity: checked against the current Story Book, Storytelling Bible, Dragon Biology, timeline, chapter-state record, continuity ledger, open threads, and current local geography/ecology references.
+- World map: Cinderfall topology N1–N17 was cross-checked against the local topographic map and cartographic atlas. The dungeon's broad placement below the Blackglass Escarpment and the western escarpment handoff are compatible. The map does not provide internal chamber geometry, exact route bearings, or a plotted Chapter 20 runnel.
+- Growth/flight: the operational qualitative model now supports all capabilities demonstrated through Chapter 20 and restricts the next arc to those capabilities. Numerical growth rates, adult dimensions, powered-flight age, and reproductive maturity remain open.
+
+### Regression matrix
+
+| Domain | Result | Evidence / remaining limit |
+|---|---|---|
+| Family premise and hatching | PASS | Occupied nest, living mother, two siblings; third hatchling explicitly emerged by Chapter 2. Exact emergence moment remains unknown. |
+| Father / reproduction | OPEN, NON-BLOCKING | Role and mating system remain undecided; no inference of death or absence. No next-arc scene requires resolution. |
+| Injury state | PASS | Broad-snout's Chapter 5 scrape remains separate from Chapter 14 bite; mother's Chapter 15 wound closes by Chapter 16 and scars; protagonist's Chapter 16/17 impacts are temporary. |
+| Chronology | PASS FOR CH. 1–20 | CR 612–623 and age anchors remain consistent. The former CR 612–792 / age-180 chronology is not used. |
+| Anatomy and viewpoint | PASS | Four-limbed true dragon; close third-person sensory/learned cognition; no humanoid transformation or human knowledge leakage identified. |
+| Flight and growth | PASS WITH RESTRICTIONS | Current envelope supports climbing, walking, and short assisted gliding only. Numerical growth and later flight milestones remain open and cannot be invented. |
+| Cinderfall geography | PASS AT BROAD SCALE | Dungeon placement and escarpment context reconcile with the atlas; internal elevations, exact distances, and water connections remain unknown. |
+| Fauna and ecology | PASS WITH UNKNOWNS | Observed-fauna register distinguishes descriptions from taxonomy. No unsupported species equivalence added. |
+| Geological hazards | PASS WITH RESTRICTIONS | Chapter 8 and 11 tremors remain separate observations; no cause or recurrence interval assigned. Do not use as a convenient recurring trigger. |
+| Independent-range handoff | PASS FOR SURVIVAL ARC | Starts with temporary overhang, one-use runnel, uncaught small animal, no permanent den, and no independent large-prey kill. |
+| Magic / prohibited concepts | PASS | No game system, levels, divine intervention, reincarnation, arbitrary power-up, or humanoid transformation. |
+| Serial chapter value | PASS FOR OPENING ARC | Chapters 11–20 now have distinct scene functions and consequences; no universal word-count or cliffhanger rule imposed. Platform/analytics readiness remains Unknown. |
+
+### Remaining open items — explicitly not gate blockers
+
+1. Numerical multi-millennial growth curve, adult mass/wingspan, powered-flight age, and reproductive maturity.
+2. Father's role and the dragon reproductive system.
+3. Species-level identities for descriptive fauna.
+4. Internal dungeon elevations, exact bearings/distances, water-source links, and tremor mechanism.
+5. Reliability and quality of the Chapter 20 runnel; safety of the overhang through weather and predator pressure.
+6. The identity and motive of the distant dragon scent.
+7. Long-form saga architecture beyond the initial independent-range arc.
+
+These are genuine unknowns, not silently resolved facts. The next restricted survival arc can proceed without them if it avoids scenes that depend on their answers.
+
+### Gate decision
+
+**FIRST-TWENTY DEVELOPMENTAL AND CONTINUITY GATE: PASSED — 2026-12-08, WITH SCOPE RESTRICTIONS.**
+
+The developmental second pass for Chapters 11–20 is complete. The identified hatchling and injury-state discrepancies are reconciled. Cinderfall topology has been cross-checked against the cartographic atlas at the scale the source supports. An operational growth/flight envelope and a Chapter 20 independent-range handoff now support a limited next step. The consolidated regression review found no unresolved contradiction that prevents a survival-first Chapter 21.
+
+**Authorized next work:** plan and draft a small opening batch for the independent-range arc, beginning with shelter, water, and small-prey tests. Keep the protagonist within demonstrated ground movement, climbing, sensory learning, and short assisted-glide limits.
+
+**Not authorized by this gate:** importing legacy Chapters 21–58 as continuation canon; age-30 chronology; Basalt Den; adult-range hunting; powered or sustained flight; wyvern conflict; or any capability requiring the unresolved numerical growth model. The legacy drafts must be independently reconciled or replaced.
+
+No father/reproductive decision, species identity, geological mechanism, or numerical growth value has been invented in this review.
