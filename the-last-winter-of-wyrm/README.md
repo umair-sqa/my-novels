@@ -5,7 +5,7 @@
 - **POV:** Primarily close third-person anchored to the dragon, with carefully limited humanoid interludes
 - **Long-form target:** Approximately 1,000 chapters, subject to narrative needs
 - **Dragon lifespan:** At least 3,000 years; magical longevity, not immortality
-- **Current revision:** Chapters 1–20 rebuild; developmental second pass completed for Chapters 11–15; Chapters 16–20 pending; first-twenty gate not passed
+- **Current revision:** Chapters 1–20 developmental second pass complete; first-twenty gate passed 2026-12-08 for a survival-first continuation with strict capability limits
 - **Worldbuilding:** Seven foundational phases completed to working-canon level
 
 ## Premise
@@ -30,4 +30,4 @@ The seven foundational worldbuilding phases cover planetary geography, ecology, 
 ## Manuscript status
 The previous 58-chapter manuscript was based on a 180-year life and is now legacy draft material. Chapters 1–20 have been rewritten as the opening arc. Chapters 21–58 will be selectively reused, restructured, or replaced after the multi-millennial chronology and full saga architecture are designed.
 
-**Next required work:** Apply the 2026-12-08 Chapters 1–20 review findings, complete the developmental second pass of Chapters 11–20, validate the growth/flight model and independent-range handoff, and repeat the full continuity/developmental gate. Chapters 21–40 must not begin until that gate passes.
+**Next required work:** Begin a new survival-first independent-range arc from the actual Chapter 20 endpoint. The legacy Chapters 21–58 are not active continuation canon. Keep the protagonist within demonstrated walking, climbing, small-prey, and short assisted-glide capabilities; do not import the old age-30 chronology, Basalt Den, powered flight, or wyvern conflict.
