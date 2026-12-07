@@ -46,8 +46,8 @@ Preserve filenames and source provenance. If multiple versions exist, do not cho
 
 - [x] Target repository and branch created.
 - [x] Rebuild architecture package created.
-- [ ] Canonical source inventory completed.
-- [ ] Final manuscript and PDF inspected.
+- [x] Canonical source inventory completed (legacy pack imported under `10-ARCHIVE/legacy-source/`).
+- [x] Legacy chapters 1–23 imported into `07-CHAPTERS/` (PDF inspection still optional).
 - [ ] Full Chapter 1–45 keep/rewrite/re-sequence map completed.
 - [ ] Opening 20 outline validated against legacy canon.
 - [ ] New Chapter 1 drafted and reviewed.
