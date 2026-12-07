@@ -2,7 +2,7 @@
 
 **Authority:** Revised Story Bible, Dragon Biology, Storytelling Bible, and on-page manuscript  
 **Current manuscript scope:** Rebuilt Chapters 1–20  
-**Status:** First prose rebuild complete; continuous developmental review still required
+**Status:** Continuous developmental/continuity review completed 2026-12-08; gate not passed; second-pass corrections required
 
 ## Current canon
 
@@ -20,8 +20,8 @@
 
 ## Family members — on-page distinctions
 
-- **Mother:** large dark-scaled dragon with an amber eye; protective, observant, and economical in movement. Uses different vocalisations for gathering, stopping play, warning, and evacuation. Hunts, patrols, manages access to dangerous passages, and gradually allows independence. A shallow scale injury on one forelimb occurs during Chapter 15; healing is not yet explicitly tracked.
-- **Broad-snout sibling:** physically heavier and forceful; tends to lunge first and test obstacles directly. Receives a shallow bite to a forefoot in Chapter 14, recovers over several days, and disperses first in Chapter 19.
+- **Mother:** large dark-scaled dragon with an amber eye; protective, observant, and economical in movement. Uses different vocalisations for gathering, stopping play, warning, and evacuation. Hunts, patrols, manages access to dangerous passages, and gradually allows independence. A shallow scale injury on one forelimb occurs during Chapter 15; healing remains unrecorded through Chapter 20. Chapter 8's stone impact is a separate shoulder bruise/mark with no broken scale established.
+- **Broad-snout sibling:** physically heavier and forceful; tends to lunge first and test obstacles directly. Receives a shallow nose/forefoot scrape during Chapter 5, still referenced as an injured forefoot in Chapter 7, then a separate shallow forefoot bite in Chapter 14; the latter recovers over several days. Disperses first in Chapter 19.
 - **Smaller sibling:** narrow-headed, agile, curious, and drawn to cracks and climbing routes. Climbs into the wind chimney in Chapter 13 and is helped down by the protagonist. Remains in the family nest at Chapter 20.
 - **Protagonist:** increasingly patient and observant; learns to wait for prey, read routes and airflow, and contribute by positioning rather than relying on strength. Develops a short controlled glide in Chapter 17. Leaves the family range at age eleven.
 
@@ -31,13 +31,13 @@ These are observed tendencies, not immutable personality labels. Future chapters
 
 | Chapter | Date / age | Established events |
 |---:|---|---|
-| 1 | CR 612, hatching | Hatches in the occupied nest; mother is present; another egg hatches nearby; two siblings are alive; a small movement beyond the chamber hints at external danger |
+| 1 | CR 612, hatching | Hatches in the occupied nest; mother is present; one sibling hatches shortly after; third egg is still cracking at chapter end; a low pale long-snouted creature is visibly glimpsed and driven away by the mother; creature identity unknown |
 | 2 | CR 612, days 1–3 | The hatchling begins distinguishing the mother's and siblings' rhythms, scents, and proximity |
 | 3 | CR 612, days 4–7 | The young compete for the warmest hollow; mother manages access without harming them |
 | 4 | CR 612, about two weeks | First soft prey meal; mother regulates feeding and blocks access to the outer chamber |
-| 5 | CR 612, about two months | Mother leaves to hunt; broad-snout approaches a passage and returns with a shallow nose scratch; mother returns with prey and guards the entrance |
+| 5 | CR 612, about two months | Mother leaves to hunt; broad-snout approaches a passage and returns with a shallow nose scratch and a raised/scraped forefoot; mother returns with prey and guards the entrance |
 | 6 | CR 612, about three months | Mother introduces the lower thermal pool; protagonist catches a small crustacean; brief submersion causes coughing but no lasting injury |
-| 7 | CR 612, about five months | A long-bodied plated cave intruder enters the pool chamber; mother drives it away; no hatchling is injured |
+| 7 | CR 612, about five months | A long-bodied plated cave intruder enters the pool chamber; mother drives it away; broad-snout's forefoot is still held close, consistent with the earlier Chapter 5 scrape; no new hatchling injury is established |
 | 8 | CR 612, about eight months | A geological tremor damages the nest area; mother uses a double evacuation call; all three young reach a safer side chamber; a new wall crack carries warm air |
 | 9 | CR 613, about one year | Mother permits the protagonist into a nearby gallery; protagonist finds and feeds in a small insect pocket; broad-snout cannot fit through the narrow opening |
 | 10 | CR 614, about two years | Pool level falls as the inflow narrows; mother shifts the nest and moves a slab to restore water flow; fish scatter and the family retains access |
@@ -80,15 +80,21 @@ These are observed tendencies, not immutable personality labels. Future chapters
 
 Do not carry forward the orphaned-hatchling sequence, dead guarding parent, abandoned nest, scale retrieved from a dead adult, age-three surface exit, wolf-pack encounter, horned grazer injury, left-wing scar, Basalt Den at age 29, or the former CR 612–641 event sequence. Those events belonged to the discarded opening draft.
 
+## Review gate — 2026-12-08
+
+The continuous Chapters 1–20 review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. The gate is **NOT PASSED**. Do not draft Chapters 21–40 until the developmental second pass, injury/state corrections, dungeon/fauna/geology handoff, growth/flight model, and independent-range plan are complete and re-reviewed.
+
 ## Open continuity questions
 
-1. Establish the mother's forelimb scale injury healing and any lasting effect.
+1. Establish the mother's Chapter 15 forelimb scale injury healing and any lasting effect by Chapter 20; do not confuse it with the separate Chapter 8 shoulder impact.
 2. Design the dragon reproductive system and decide the father's role before introducing him or asserting absence.
 3. Name and biologically define the recurring cave and surface creatures in the ecology register.
 4. Build the Cinderfall dungeon map with elevation, water flow, thermal zones, and routes.
 5. Design the multi-millennial growth curve, flight milestones, adult dimensions, reproductive maturity, and senescence.
 6. Establish how the protagonist finds a durable independent range and den after Chapter 20.
-7. Decide when and how she may revisit the family dungeon and reunite with her mother or siblings.
+7. Anchor the third hatchling's emergence between the end of Chapter 1 and the opening of Chapter 2; do not imply a fourth clutch member.
+8. Reconcile the Chapter 5 broad-snout nose/forefoot scrape with Chapter 7's injured forefoot reference, and keep the Chapter 14 bite as a distinct later wound.
+9. Decide when and how she may revisit the family dungeon and reunite with her mother or siblings.
 
 ## Continuity review rules
 
