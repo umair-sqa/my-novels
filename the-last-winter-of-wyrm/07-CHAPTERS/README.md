@@ -14,4 +14,4 @@ Include chapter number, title, timeline position, POV, location, revision status
 - The manuscript is in active structural and developmental revision and is not publication-ready.
 
 ## Drafting standard
-Follow [Storytelling Bible](../11-REVISION/STORYTELLING-BIBLE.md), the Story Book, Dragon Biology, and the current continuity ledger. Draft scenes with clear intention, obstacle, turn, and consequence. Do not pad chapters to meet a word count. Review each batch as a continuous reading experience.
+Follow [Storytelling Bible](../11-REVISION/STORYTELLING-BIBLE.md), [Story Book](../02-STORY-BOOK.md), Dragon Biology, and the current continuity ledger. Draft scenes with clear intention, obstacle, turn, and consequence. Do not pad chapters to meet a word count. Review each batch as a continuous reading experience.
