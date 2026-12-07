@@ -66,3 +66,26 @@ The drawing does not establish exact adjacency or bearings where the chapters do
 5. Add distances only after route geometry and map scale are verified.
 
 This register adds no new species, chamber, water source, geological mechanism, or route distance.
+
+
+## Atlas cross-check — 2026-12-08
+
+The topology has been checked against `31-CINDERFALL-TOPOGRAPHIC-MAP.svg` and `32-PHASE-1-CARTOGRAPHIC-ATLAS.md`.
+
+### Supported broad-scale correspondence
+
+- The family dungeon is placed beneath the Blackglass Escarpment within the Cinderfall Basin; this agrees with the atlas note that the Cinderfall Wild Dungeon occupies fault chambers below the escarpment.
+- The nesting chamber (N1) corresponds only at broad scale to the map's labelled hatch-chamber marker. The map does not plot the internal chamber network.
+- The western escarpment exit and lower shelf (N16–N17) are compatible with the escarpment-and-ravine setting, but the local route, exact bearing, elevation, and distance are not drawn or measured in the source plate.
+- The map's separate launch-shelf and first-den-candidate markers are planning features. They are **not** identified with the Chapter 17 wind chimney, Chapter 20 overhang, or any specific internal node without further evidence.
+- The atlas shows three runoff streams descending toward the main river and Reedwater Flats. It does not establish that the lower thermal pool inflow, stream-chamber stream, or Chapter 20 runnel belongs to any particular mapped runoff channel.
+
+### Geology and tremor reconciliation
+
+The physical-world reference describes an active crust, old volcanic terrain, geothermal features, and local elemental anomalies. The dungeon reference allows geological or hydrological concentration to create a wild dungeon. The cartographic atlas locates the dungeon beneath the escarpment in fault chambers. Together these establish a plausible regional geological context, but they do **not** identify the specific cause of either Chapter 8 or Chapter 11 tremor, prove that both share a fault, or establish a recurrence interval.
+
+**Safe drafting rule:** The protagonist may observe local cracks, unstable slabs, warm-air movement, water changes, and airflow. Do not identify a fault, map a subsurface fracture, connect separate water sources, or predict tremors until a dedicated geological model supplies evidence.
+
+### Cross-check disposition
+
+**Broad-scale atlas reconciliation: COMPLETE.** Internal chamber geometry, node elevations, exact bearings/distances, individual water-source connections, and tremor mechanism remain **UNKNOWN**. The evidence topology is sufficient for local survival planning only if prose stays within sensory-known routes and does not claim measured geography.
