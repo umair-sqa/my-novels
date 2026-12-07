@@ -10,6 +10,8 @@
 
 The nest had three rhythms now.
 
+The third egg was no longer intact. Its shell had opened since the first hatchling arrived, and the smallest sibling now moved among them. The exact moment had passed without the protagonist noticing; she knew only the new rhythm beside her.
+
 The first belonged to the mother.
 
 It was the easiest to find. Her breathing moved the air across the hollow in long, warm waves. When she slept, a faint vibration travelled through her chest and into the stone beneath the nest. When she woke, the vibration stopped before her eyes opened. One claw would shift. A nostril would widen. Then the great head would rise, slow and certain, as if the chamber had been waiting for it.
