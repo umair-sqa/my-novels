@@ -2,7 +2,7 @@
 
 **Authority:** Revised Story Bible, Dragon Biology, Storytelling Bible, and on-page manuscript  
 **Current manuscript scope:** Rebuilt Chapters 1–20  
-**Status:** Continuous developmental/continuity review completed 2026-12-08; gate not passed; second-pass corrections required
+**Status:** Chapters 11–15 developmental second pass completed 2026-12-08; Chapters 16–20 remain un-revised; first-twenty gate NOT PASSED
 
 ## Current canon
 
