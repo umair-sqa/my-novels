@@ -4,7 +4,7 @@
 **Scope:** Chapters 1–20  
 **Governing canon:** `02-STORY-BOOK.md`, `04-DRAGON-BIOLOGY.md`, `11-REVISION/STORYTELLING-BIBLE.md`, and current manuscript  
 **Review:** `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`  
-**Gate:** Chapters 21–40 remain blocked until required work is complete and the continuous review passes.
+**Gate:** Passed 2026-12-08 for a restricted new continuation from Chapter 21; legacy Chapters 21–58 are not active canon.
 
 ## Active story direction
 
