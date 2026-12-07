@@ -34,7 +34,7 @@ She did not rush. She walked to the fork and stood across the route. Her body fi
 
 The protagonist waited behind them.
 
-The mother's breath carried the familiar scents of the nest and the upper galleries. Beneath them was the sharper smell of the old injury on her forelimb. The lifted scale had healed into a pale-edged mark. She planted the foot without hesitation, but when she shifted her weight, the scarred edge did not press against the stone.
+The mother's breath carried the familiar scents of the nest and the upper galleries. Beneath them was the dry mineral scent around the pale-edged scale on her forelimb. The lifted scale had healed into a pale-edged mark. She planted the foot without hesitation, but when she shifted her weight, the scarred edge did not press against the stone.
 
 Broad-snout held its ground.
 
