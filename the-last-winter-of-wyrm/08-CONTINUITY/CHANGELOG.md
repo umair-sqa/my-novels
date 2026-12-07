@@ -32,3 +32,5 @@
 
 | 2026-12-08 | Legacy Chapter 21 | Archived the CR 642 / age-30 / Basalt Den draft and replaced the active Chapter 21 with a new CR 623 survival-first chapter, titled The Overhang's Edge | ARCHIVE + REVISED DRAFT | Prevent the superseded 180-year chronology from continuing after the rebuilt Chapter 20 |
 | 2026-12-08 | Chapter 21 review and continuity | Added Chapter 21 review and state records; updated timeline, continuity ledger, open threads, and mini-arc plan | REVIEW / ACCEPTED | Record shelter, water, and prey uncertainties without claiming a den or successful hunt |
+
+| 2026-12-08 | Chapter 22 and review | Drafted and accepted The Animal Beneath the Slab; recorded failed hunt, visible but unidentified animal, possible deeper refuge as inference only, transient foreclaw sting, and continued runnel observation | REVIEW / ACCEPTED | Advance the independent-range arc through an earned failure without inventing species, topology, reliable water, or new capability |
