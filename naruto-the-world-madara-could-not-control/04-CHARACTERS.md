@@ -22,4 +22,4 @@ Extracted from the maintained story bible during migration. Labels from source r
 - **Team Hawk (AU, decided):** see story bible founding and Team Hawk sections.
 
 ## Full character and faction detail
-See [02-STORY-BIBLE.md](02-STORY-BIBLE.md) and [03-WORLD-AND-SETTING.md](03-WORLD-AND-SETTING.md) for founding cast, tribunal composition, kingdom citizenship rules, and faction politics.
+See [02-STORY-BOOK.md](02-STORY-BOOK.md) and [03-WORLD-AND-SETTING.md](03-WORLD-AND-SETTING.md) for founding cast, tribunal composition, kingdom citizenship rules, and faction politics.

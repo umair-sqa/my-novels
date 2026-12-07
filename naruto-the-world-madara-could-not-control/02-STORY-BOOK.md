@@ -3,7 +3,7 @@
 > Export context: Current maintained reference, v1.4 batch 1 applied.
 > Source: `/workspace/naruto_staged/story_bible.md`
 
-# Story Bible — *The World Madara Could Not Control*
+# Story Book — *The World Madara Could Not Control*
 
 ## Premise & Divergence
 AU of the Fourth Shinobi World War. Canon holds up to the moment Madara casts the Infinite Tsukuyomi. **Kaguya Ōtsutsuki existed in ancient history as in canon and remains sealed and dormant. She plays no part in the Fourth War, and nobody on Earth knows she or her seal exists.** Hagoromo, Hamura-era history as it touches the Sage, Indra, Ashura, and the Sharingan's origin remain canon. Black Zetsu is purely Madara's creation (his will made flesh). Right after the Tsukuyomi, Zetsu betrays Madara and is absorbed. Naruto and Sasuke fight Madara; he comes to doubt through what he sees them do, never through speeches. The Tsukuyomi ends in three beats, Madara dies of his own choice, and the story continues into the founding of an independent Uchiha kingdom.
