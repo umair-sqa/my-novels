@@ -56,6 +56,10 @@ Continuity corrections also required:
 
 Only after all criteria pass may drafting proceed beyond Chapter 20.
 
+## Remediation progress — 2026-12-08
+
+Chapters 11–15 have received a developmental second pass. Chapter 2 now anchors the third hatchling's emergence without fixing an exact moment. Continuity state, timeline, and ledger entries were updated. Evidence-based Cinderfall topology, observed-fauna, growth/flight reconciliation, and independent-range planning records were added. Chapters 16–20 remain pass 1; the mother's Chapter 15 injury is still unresolved beyond that chapter. The first-twenty gate remains BLOCKED.
+
 ## Remaining manuscript work
 
 1. Design the full 3,000+ year chronology and revised dragon life-history model.
