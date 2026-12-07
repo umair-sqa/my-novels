@@ -74,3 +74,9 @@ Chapters 11–20 have received developmental second passes. Chapter 2 anchors th
 ## Quality rule
 
 Chapter count and word count are not completion criteria by themselves. A chapter is complete only when it serves a clear narrative purpose, delivers an engaging reader experience, and leaves meaningful consequences for the story.
+
+## Chapter 22 progress — 2026-12-08
+
+Chapter 22, The Animal Beneath the Slab, is drafted and accepted after review. The protagonist sees a small unidentified animal, fails to catch it, and learns that the slab cannot safely be forced and that a late direct lunge is ineffective. A second crack carries scent and airflow, but deeper topology remains unconfirmed. The foreclaw sting resolves within the scene. No prey meal, permanent den, reliable water source, or new flight capability is established.
+
+Next authorized work: Chapter 23 may follow the runnel only over physically traversable ground and must not infer a source, mapped connection, or year-round reliability without evidence.
