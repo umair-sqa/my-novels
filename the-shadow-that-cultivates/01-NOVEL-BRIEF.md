@@ -10,7 +10,7 @@ Seventeen-year-old outer-sect disciple Shen Li lives under rank, records, survei
 - Preserve core identity: lead, shadow mechanic, sect pressure, moral refusal to deliberately sacrifice innocents at story opening.
 - Legacy manuscript is source material, not unquestionable canon.
 - Do not invent missing canon; mark PROVISIONAL/OPEN.
-- Rebuild docs live under `09-REVISION/`; legacy chapters and source packs live under `07-CHAPTERS/` and `10-ARCHIVE/`.
+- Rebuild docs live under `11-REVISION/`; legacy chapters and source packs live under `07-CHAPTERS/` and `10-ARCHIVE/`.
 
 ## Status
 Architecture rebuild in progress in this repository, with full legacy import from novels-in-progress completed on this branch.
@@ -64,4 +64,4 @@ Every 2–4 chapters should deliver at least one clear payoff: a new controlled 
 
 The reader may know less than Shen Li, but should not be confused about basic ca
 
-…(see 09-REVISION/01-STORY-MANDATE.md for full text)
+…(see 11-REVISION/01-STORY-MANDATE.md for full text)

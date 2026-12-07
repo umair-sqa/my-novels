@@ -4,7 +4,7 @@
 - **Status:** REVISION
 - **Primary genre:** Progression fantasy / dark cultivation mystery
 - **POV / tense:** Close third / first-person legacy mix per source drafts; rebuild track defines preferred voice
-- **Draft progress:** 23 legacy chapters in `07-CHAPTERS/`; rebuild Chapter 1 draft in `09-REVISION/chapters/rebuild/`
+- **Draft progress:** 23 legacy chapters in `07-CHAPTERS/`; rebuild Chapter 1 draft in `11-REVISION/chapters/rebuild/`
 
 ## Premise
 Shen Li cannot cultivate normally, but his shadow cultivates independently. Power arrives with cost while Ashen Gate Sect systems of rank, records, surveillance, and punishment tighten around him.
@@ -19,8 +19,8 @@ Shen Li cannot cultivate normally, but his shadow cultivates independently. Powe
 - [Chapters (legacy manuscript)](07-CHAPTERS/)
 - [Continuity](08-CONTINUITY/)
 - [Research](09-RESEARCH/)
-- [Revision / rebuild track](09-REVISION/)
+- [Revision / rebuild track](11-REVISION/)
 - [Archive](10-ARCHIVE/)
 
 ## Migration note
-Restructured to the my-novels standard layout. Existing rebuild architecture docs were moved under `09-REVISION/`. Full legacy source imported from [`umair-sqa/novels-in-progress`](https://github.com/umair-sqa/novels-in-progress).
+Restructured to the my-novels standard layout. Existing rebuild architecture docs were moved under `11-REVISION/`. Full legacy source imported from [`umair-sqa/novels-in-progress`](https://github.com/umair-sqa/novels-in-progress).

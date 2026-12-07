@@ -7,7 +7,7 @@ Legacy manuscript chapters migrated from novels-in-progress (`chapters/`), renam
 ## Status
 - Legacy chapters present: 0001–0023 (23 files)
 - These are archival source for the rebuild track; do not treat them as automatically approved new-canon prose.
-- Fresh rebuild drafts live under `../09-REVISION/chapters/rebuild/`.
+- Fresh rebuild drafts live under `../11-REVISION/chapters/rebuild/`.
 
 ## Chapter index
 - [0001 — The Shadow Stood First](CHAPTER-0001-the-shadow-stood-first.md)

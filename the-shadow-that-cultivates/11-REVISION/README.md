@@ -1,6 +1,6 @@
 # Revision / Rebuild Track
 
-Option A rebuild package previously stored at the novel root has been moved here so the novel folder matches the my-novels standard layout (`01`–`10`).
+Option A rebuild package previously stored at the novel root lives here as `11-REVISION/`, after the standard `01`–`10` layout. It is numbered `11` so it does not collide with standard `09-RESEARCH/`.
 
 Key docs:
 - Story mandate, reader promise, progression system, architecture, arc roadmap

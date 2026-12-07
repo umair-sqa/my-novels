@@ -320,4 +320,4 @@ Approved by Umair on 2026-10-20 (Asia/Karachi; recorded 2026-10-20T12:29:00Z). `
 
 
 ## Rebuild architecture (active)
-See `09-REVISION/` for story mandate, reader promise, progression system, architecture, arc roadmap, character engines, mystery ledger, and drafting protocol.
+See `11-REVISION/` for story mandate, reader promise, progression system, architecture, arc roadmap, character engines, mystery ledger, and drafting protocol.
