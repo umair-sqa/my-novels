@@ -122,7 +122,7 @@ A separate archived `worldbuilding/story-bible/story_bible/timeline.md` describe
 ### Run log
 - 2026-12-08: created `chapter_01_v2.md` as a separate rebuild candidate; no promoted chapter or canon file changed.
 - 2026-12-08: completed structural, progression, continuity, prose and Web Novel serial-readiness review; findings are in `chapter_01_v2_review.md`.
-- 2026-12-08: v2 remains draft-stage. Next gate is a focused Chapter 1–2 handoff regression and availability of the original style checker. Do not start Chapter 2 rewrite until those checks and the v2 gate are accepted.
+- 2026-12-08: v2 remains draft-stage. Chapter 1–2 chronology/state handoff has now been checked: PASS WITH A LOW-SEVERITY POST-DRUM SCRAMBLE TRANSITION WATCH. Next gate is availability/execution of the original style checker and resolution of the archive timeline provenance conflict. Do not start Chapter 2 rewrite until those checks and the v2 gate are accepted.
 
 
 ### Candidate continuity record
