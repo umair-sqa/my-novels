@@ -3,60 +3,87 @@
 **Branch:** `draft/ember-of-the-fallen-leaf-ch01-20`  
 **Planning authority:** `CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.1.md`  
 **Chronology:** `08-CONTINUITY/CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.1.md`  
-**Status:** Expanded architecture committed for author review. Existing Chapters 5–20 v0.4 are unapproved source drafts from the superseded 20-chapter structure. Their content must be selectively remapped and revised; they are not yet a complete 29-chapter manuscript.
+**Active manuscript:** `07-CHAPTERS/`  
+**Archived source drafts:** `10-ARCHIVE/CH05-20-V0.4/`
 
-## Approval state
+## Current status
 
-- Chapter 1 is author-approved and must remain unchanged.
-- Chapter 2 v0.3 is author-approved in conversation, but the active branch still contains stale v0.2. Do not overwrite or present the stale copy as approved. Exact synchronization remains pending.
-- Chapters 3–4 are author-approved and should remain unchanged.
-- All new or remapped chapters in the expanded structure are draft/unapproved until the author reviews them.
-- PR #15 must remain open and draft/unmerged.
+The expanded 29-chapter sequence is now installed in the active `07-CHAPTERS` directory.
 
-## Expanded sequence and source mapping
+- Chapter 1 is author-approved and unchanged.
+- Chapter 2 v0.3 is author-approved in conversation, but the active branch still contains stale v0.2. The exact approved v0.3 text has not been synchronized. Do not treat the branch copy as approved.
+- Chapters 3–4 are author-approved and unchanged.
+- Chapters 5–29 are active author-review drafts, version v0.5. They are not approved.
+- The original v0.4 drafts of Chapters 5–20 were copied intact to `10-ARCHIVE/CH05-20-V0.4/` before their old active paths were cleared. They remain available for comparison and source reuse.
+- The nine inserted chapter drafts are also retained in `11-REVISION/EXPANDED-CHAPTER-DRAFTS/` as staging history. The active copies are in `07-CHAPTERS/`.
+- PR #15 remains open, draft, and unmerged.
 
-| New chapter | Working title | Relative time | Source / current state | Approval |
-|---:|---|---|---|---|
-| 1 | The Stray Spark | Day 0 | Existing approved manuscript | Approved |
-| 2 | Subterranean Descent | Day 0 | Branch file is stale v0.2; approved v0.3 sync pending | Approved v0.3; sync pending |
-| 3 | Fire and Lightning | Day 0–1 | Existing approved manuscript | Approved |
-| 4 | The Truth of the Night | Night 1 | Existing approved manuscript | Approved |
-| 5 | The Tremor in the Pillars | Days 2–3 | Existing v0.4 draft; revise against expanded architecture | Unapproved |
-| 6 | A Village That Wakes | Days 3–7 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0006-a-village-that-wakes-v0.1.md` | Draft v0.1; unapproved |
-| 7 | The Ashes Beneath the Archive | Week 2 | Existing Chapter 6 v0.4 is source material; remap/revise | Unapproved |
-| 8 | What the Village Remembers | Weeks 2–3 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0008-what-the-village-remembers-v0.1.md` | Draft v0.1; unapproved |
-| 9 | A Compact of Uneasy Hands | Weeks 3–4 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0009-a-compact-of-uneasy-hands-v0.1.md` | Draft v0.1; unapproved |
-| 10 | A Name Beneath the Seal | Weeks 5–6 | Existing Chapter 7 v0.4 is source material; remap/revise | Unapproved |
-| 11 | A Place at the Table | Days after release | Existing Chapter 8 v0.4 is source material; widen naturally | Unapproved |
-| 12 | A House Being Rebuilt | Month 2 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0012-a-house-being-rebuilt-v0.1.md` | Draft v0.1; unapproved |
-| 13 | The Cost of an Empty Sleeve | Months 2–3 | Existing Chapter 9 v0.4 is source material; expand lived consequences | Unapproved |
-| 14 | The Serpent's Terms | Around Month 3 | Existing Chapter 10 v0.4 is source material; retain uncertainty | Unapproved |
-| 15 | A Remedy with Teeth | Months 3–4 | Existing Chapter 11 v0.4 is source material; deepen medical review | Unapproved |
-| 16 | The Days Before an Answer | Month 4 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0016-the-days-before-an-answer-v0.1.md` | Draft v0.1; unapproved |
-| 17 | The Clan Chief's Choice | Months 4–5 | Existing Chapter 12 v0.4 is source material; remap/revise | Unapproved |
-| 18 | The Living Wood | Around Month 5 | Existing Chapter 13 v0.4 is source material; treatment scene | Unapproved |
-| 19 | The First Month | First month after treatment | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0019-the-first-month-v0.1.md` | Draft v0.1; unapproved |
-| 20 | Two Hands, New Roots | Following months | Existing Chapter 14 v0.4 is source material; split and expand recovery | Unapproved |
-| 21 | The Work of a Village | Later Year 1 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0021-the-work-of-a-village-v0.1.md` | Draft v0.1; unapproved |
-| 22 | A Roof Reclaimed | Later Year 1 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0022-a-roof-reclaimed-v0.1.md` | Draft v0.1; unapproved |
-| 23 | The Long Way Home | Approaching Year 2 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0023-the-long-way-home-v0.1.md` | Draft v0.1; unapproved |
-| 24 | The Name in the Archive | Around Year 2 | Existing Chapter 15 v0.4 is source material; remap/revise | Unapproved |
-| 25 | The Person Behind the Record | Following days | Existing Chapter 16 v0.4 is source material; remap/revise | Unapproved |
-| 26 | Permission to Open the Past | Following weeks | Existing Chapter 17 v0.4 is source material; remap/revise | Unapproved |
-| 27 | The Road to the Forgotten Vault | Expedition days 1–2 | Existing Chapter 18 v0.4 is source material; remap/revise | Unapproved |
-| 28 | The Warring States Lock | Expedition days 2–3 | Existing Chapter 19 v0.4 is source material; remap/revise | Unapproved |
-| 29 | The Unsealed Echo | End of expedition | Existing Chapter 20 v0.4 is source material; remap/revise | Unapproved |
+## Active 29-chapter sequence
+
+| Ch. | Title | Relative time | Active manuscript | Source / revision note | Approval |
+|---:|---|---|---|---|---|
+| 1 | The Stray Spark | Day 0 | `CHAPTER-0001-the-stray-spark.md` | Approved opening; unchanged | Approved |
+| 2 | Subterranean Descent | Day 0 | `CHAPTER-0002-subterranean-descent.md` | Branch copy is stale v0.2; exact approved v0.3 sync pending | Approved v0.3; sync pending |
+| 3 | Fire and Lightning | Day 0–1 | `CHAPTER-0003-fire-and-lightning.md` | Approved pursuit and containment | Approved |
+| 4 | The Truth of the Night | Night 1 | `CHAPTER-0004-the-truth-of-the-night.md` | Approved massacre account and Ren's decision to stay | Approved |
+| 5 | The Tremor in the Pillars | Days 2–3 | `CHAPTER-0005-the-tremor-in-the-pillars.md` | Prior v0.4 draft carried forward; now marked expanded-sequence v0.5 | Unapproved |
+| 6 | A Village That Wakes | Days 3–7 | `CHAPTER-0006-a-village-that-wakes.md` | New prose: market, village routines, Naruto's duties, Shikamaru, Iruka | Unapproved |
+| 7 | The Ashes Beneath the Archive | Week 2 | `CHAPTER-0007-the-ashes-beneath-the-archive.md` | Prior v0.4 Chapter 6 remapped; week-two anchor added | Unapproved |
+| 8 | What the Village Remembers | Weeks 2–3 | `CHAPTER-0008-what-the-village-remembers.md` | New prose: Ino, Shikamaru, residents' conflicting personal memories | Unapproved |
+| 9 | A Compact of Uneasy Hands | Weeks 3–4 | `CHAPTER-0009-a-compact-of-uneasy-hands.md` | New prose: implementation schedule attached to the provisional compact; not completed restitution | Unapproved |
+| 10 | A Name Beneath the Seal | Weeks 5–6 | `CHAPTER-0010-a-name-beneath-the-seal.md` | Prior v0.4 Chapter 7 remapped; sixth-week anchor added | Unapproved |
+| 11 | A Place at the Table | Days after release | `CHAPTER-0011-a-place-at-the-table.md` | Prior v0.4 Chapter 8 remapped; post-release transition tightened to avoid duplicate meal | Unapproved |
+| 12 | A House Being Rebuilt | Month 2 | `CHAPTER-0012-a-house-being-rebuilt.md` | New prose: first key, partial handover, repair work, incomplete archive | Unapproved |
+| 13 | The Cost of an Empty Sleeve | Months 2–3 | `CHAPTER-0013-the-cost-of-an-empty-sleeve.md` | Prior v0.4 Chapter 9 remapped; time anchor and pause style corrected | Unapproved |
+| 14 | The Serpent's Terms | Around Month 3 | `CHAPTER-0014-the-serpents-terms.md` | Prior v0.4 Chapter 10 remapped; timing anchor added | Unapproved |
+| 15 | A Remedy with Teeth | Months 3–4 | `CHAPTER-0015-a-remedy-with-teeth.md` | Prior v0.4 Chapter 11 remapped; fourth-month anchor and pause style corrected | Unapproved |
+| 16 | The Days Before an Answer | Month 4 | `CHAPTER-0016-the-days-before-an-answer.md` | New prose: distinct multi-day deliberation before consent | Unapproved |
+| 17 | The Clan Chief's Choice | Months 4–5 | `CHAPTER-0017-the-clan-chiefs-choice.md` | Rewritten to focus on informed consent; duplicate hesitation scenes removed | Unapproved |
+| 18 | The Living Wood | Around Month 5 | `CHAPTER-0018-the-living-wood.md` | Prior v0.4 Chapter 13 remapped; procedure explicitly one week after consent | Unapproved |
+| 19 | The First Month | First month after treatment | `CHAPTER-0019-the-first-month.md` | New prose: staged immediate recovery milestones | Unapproved |
+| 20 | Two Hands, New Roots | Following months | `CHAPTER-0020-two-hands-new-roots.md` | Rewritten from v0.4 Chapter 14; now covers later rehabilitation and limited Mokuton manifestation, not first-month repetition | Unapproved |
+| 21 | The Work of a Village | Later Year 1 | `CHAPTER-0021-the-work-of-a-village.md` | New prose: Ren's bounded contribution to public maintenance | Unapproved |
+| 22 | A Roof Reclaimed | Later Year 1 | `CHAPTER-0022-a-roof-reclaimed.md` | New prose: cumulative restoration over a season | Unapproved |
+| 23 | The Long Way Home | Approaching Year 2 | `CHAPTER-0023-the-long-way-home.md` | New prose: established routines, peer relationships, familiar Konoha | Unapproved |
+| 24 | The Name in the Archive | Around Year 2 | `CHAPTER-0024-the-name-in-the-archive.md` | Prior v0.4 Chapter 15 remapped; retains the two-year Hikari placement | Unapproved |
+| 25 | The Person Behind the Record | Following days | `CHAPTER-0025-the-person-behind-the-record.md` | Prior v0.4 Chapter 16 remapped; unknowns about Hikari remain unknown | Unapproved |
+| 26 | Permission to Open the Past | Following weeks | `CHAPTER-0026-permission-to-open-the-past.md` | Prior v0.4 Chapter 17 remapped; limited inspection authorization | Unapproved |
+| 27 | The Road to the Forgotten Vault | Expedition days 1–2 | `CHAPTER-0027-the-road-to-the-forgotten-vault.md` | Prior v0.4 Chapter 18 remapped; journey remains operationally constrained | Unapproved |
+| 28 | The Warring States Lock | Expedition days 2–3 | `CHAPTER-0028-the-warring-states-lock.md` | Prior v0.4 Chapter 19 remapped; staged seal work and failure costs retained | Unapproved |
+| 29 | The Unsealed Echo | End of expedition | `CHAPTER-0029-the-unsealed-echo.md` | Prior v0.4 Chapter 20 remapped; five-period pause convention corrected | Unapproved |
 
 ## Revision priorities
 
 1. Protect approved Chapters 1, 3, and 4. Synchronize Chapter 2 only from the exact approved v0.3 text.
-2. Rebuild Chapters 5–12 so Konoha is an inhabited, functioning community and restitution develops through public, administrative, and domestic consequences.
-3. Expand Chapters 13–20 so Sasuke's treatment is a decision and recovery arc experienced over months, not a short medical subplot.
-4. Draft Chapters 21–23 to make the first year and approach to Year 2 feel lived rather than skipped.
-5. Remap Chapters 24–29 to the Hikari arc while preserving the source's approximate two-year placement and her agency.
-6. After each batch, run character/plot, knowledge/relationship, chronology, pacing, world/power, and storytelling-quality checks. Update the chronology ledger and continuity ledger.
-7. Keep the PR draft and unmerged until explicit author approval.
+2. Conduct a full transition and relationship review across the active 29 chapters, especially Chapters 5–12 and 19–24.
+3. Continue widening Konoha through recurring responsibilities, public routines, friendships, residents, and village recovery rather than cameos.
+4. Keep the treatment arc chronologically distinct: investigation, consent, procedure, first month, later rehabilitation, and longer-term function.
+5. Preserve the near-two-year Hikari discovery point and do not rush the later revival/cosmic arcs into this opening.
+6. Re-run character/plot, knowledge/relationship, chronology, pacing, world/power, and storytelling-quality audits after each revision batch.
+7. Keep PR #15 open, draft, and unmerged until explicit author approval.
 
-## Important limitation in the current branch
+## Review artifacts
 
-This register and the new architecture are structural changes. Nine inserted chapters (6, 8, 9, 12, 16, 19, 21, 22, and 23) now exist as staged v0.1 prose under `11-REVISION/EXPANDED-CHAPTER-DRAFTS/`, with scoped review notes. The active manuscript files still use the old 1–20 filenames and v0.4 headers for Chapters 5–20. The staged drafts are not yet integrated into `07-CHAPTERS`, and the repository is not yet a finished or correctly numbered 1–29 manuscript. Remapping and further prose revision must be performed in controlled batches so the repository does not contain ambiguous duplicate chapter numbers or silently overwrite approved text.
+- `11-REVISION/CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.1.md`
+- `08-CONTINUITY/CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.1.md`
+- `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CH06-08-09-REVIEW-v0.1.md`
+- `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CH12-16-19-21-23-REVIEW-v0.1.md`
+
+## Mechanical and structural checks performed
+
+- Confirmed the active chapter directory contains exactly Chapters 1–29, with no duplicate sequence numbers or missing chapter numbers.
+- Chapters 1–5 and 6–29 were individually fetched for title, word count, header, em dash, and ellipsis checks.
+- No em dashes were found in active chapters.
+- Three-dot pauses found in carried-forward Chapters 13, 15, and 29 were converted to the project convention of exactly five periods. Chapter 19 already uses five periods.
+- Chapter 1 remained unchanged (blob SHA `f0e2ffc82f50e66b4e9d73b885227315b9eb2e0e`).
+- Chapters 3–4 remained unchanged.
+- The old v0.4 Chapters 5–20 were copied to `10-ARCHIVE/CH05-20-V0.4/` before their old active paths were deleted.
+- This is not yet a final full-manuscript developmental or line edit. Chapters 5–29 remain unapproved, and downstream continuity still requires another complete sequential read.
+
+## Known limitations
+
+- Chapter 2 remains a stale branch copy; do not edit it as approved until the exact v0.3 text is recovered and synchronized.
+- The individual civilian recollections in Chapter 8, the maintenance assignment in Chapter 21, the light-touch supervision change, and specific restoration deadlines are draft-level additions, not independently confirmed canon.
+- The exact absolute calendar date and season sequence remain undefined; relative timing is the active model.
+- The Orochimaru exchange and detailed serum mechanics remain subject to author review.
+- Hikari's exact age, branch history, motive, sealing rationale, and psychological condition remain unknown unless supported by the source dossier or later evidence.
