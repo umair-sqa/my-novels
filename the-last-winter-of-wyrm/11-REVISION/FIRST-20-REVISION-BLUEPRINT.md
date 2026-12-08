@@ -1,10 +1,10 @@
 # First Twenty Chapters — Active Revision Blueprint
 
-**Status:** Reconciled to current family-childhood manuscript; developmental second pass complete for Chapters 11–20; consolidated gate PASSED 2026-12-08 with a survival-only next-arc envelope  
+**Status:** Historical consolidated review passed 2026-12-08; current operational gate NOT PASSED / HOLD per latest author instruction pending fresh revalidation  
 **Scope:** Chapters 1–20  
 **Governing canon:** `02-STORY-BOOK.md`, `04-DRAGON-BIOLOGY.md`, `11-REVISION/STORYTELLING-BIBLE.md`, and current manuscript  
 **Review:** `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`  
-**Gate:** Passed 2026-12-08 for a restricted new continuation from Chapter 21; legacy Chapters 21–58 are not active canon.
+**Historical review disposition:** Section 13 records a restricted pass dated 2026-12-08. **Current operational gate:** NOT PASSED / HOLD per the latest author instruction. Legacy Chapters 21–58 are not active canon.
 
 ## Active story direction
 
@@ -77,8 +77,13 @@ The protagonist remains a four-limbed, winged, non-humanoid dragon. Cognition an
 
 The first twenty pass only when Chapters 11–20 receive the required developmental second pass; injury and hatchling-state records agree with the manuscript; blueprint, timeline, chapter states, and continuity ledger agree; local map/fauna/geology references support the next arc; growth and flight model supports age and capability; the independent-range outline begins from the actual Chapter 20 resource and skill state; and a new full-sequence developmental, continuity, causality, pacing, and serial-reading review passes.
 
-**Gate passed 2026-12-08 for continuation from Chapter 21 within the documented survival-only envelope.** This does not reactivate the legacy Chapter 21–58 chronology or authorize old age-30, Basalt Den, adult flight, or wyvern-conflict material.
+**Historical Section 13 review pass: 2026-12-08. Current operational gate: NOT PASSED / HOLD** per the latest author instruction, pending a fresh consolidated regression and matching status-record release. This does not reactivate the legacy Chapter 21–58 chronology or authorize old age-30, Basalt Den, adult flight, or wyvern-conflict material.
 
 ## Gate scope and next-arc guardrails
 
 The gate authorizes a new Chapter 21 onward sequence only from the actual Chapter 20 handoff. It does not authorize copying the legacy Chapter 21–58 drafts into the active chronology. Initial continuation must stay within walking/climbing, sensory exploration, small-prey attempts, a single observed runnel, temporary shelter assessment, and short assisted gliding only where a favourable rising current and safe landing are explicitly established. No powered flight, adult-scale prey, fixed territory, or numerical growth milestone is authorised.
+
+
+## Current operational hold — 2026-12-08
+
+Do not draft or import Chapters 21–40. The earlier Section 13 pass remains historical evidence, but the current author instruction explicitly sets the gate to NOT PASSED. Re-run the complete first-twenty regression and update the review, this blueprint, the batch state, and expansion status to one matching final verdict before release. Safe documentation and continuity work may continue without advancing chapter chronology.
