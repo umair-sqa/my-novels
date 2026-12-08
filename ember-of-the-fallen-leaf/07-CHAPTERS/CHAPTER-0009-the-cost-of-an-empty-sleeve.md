@@ -78,6 +78,36 @@ Sasuke picked up the practice blades again. "I can still lead. I can still fight
 
 "Then let me make it."
 
+The next morning, Ren watched Sasuke lead the district's small security detail through an inspection of the eastern storehouses. The work was not difficult, but it required the chief to read the seal marks, direct the guards, and keep track of the inventory while a worker carried the boxes.
+
+One of the guards handed Sasuke a scroll and a brush.
+
+Sasuke held the scroll against the wall with his shoulder, opened it with his hand, and began to mark the damaged seal locations. The brush slipped once. He adjusted his grip and continued.
+
+Ren stepped closer.
+
+"Would it help if I held the scroll?"
+
+Sasuke did not look up. "Yes."
+
+The simple answer caught Ren off guard. He held the paper steady while Sasuke finished the list.
+
+When they were done, Sasuke rolled it closed.
+
+"Thank you."
+
+Ren nodded. He had expected another refusal. Instead, Sasuke had asked for a specific kind of help and accepted it without allowing that help to become a judgment about his condition.
+
+The distinction stayed with Ren.
+
+Later, one of the younger guards asked Sasuke whether the district's old two-handed defensive forms should be removed from the training schedule. Sasuke told him to keep them, then showed the guard how to adapt the opening movement without changing the purpose of the technique.
+
+"Do not teach someone to think a missing hand means the whole form is useless," Sasuke said. "Teach them to understand what the form is trying to accomplish."
+
+Ren watched the demonstration from the steps.
+
+He understood the lesson. He did not yet know how to apply it to the person he wanted Sasuke to become.
+
 The conversation ended there, but the question did not.
 
 That afternoon Sakura arrived to review Sasuke's medical status. She examined the shoulder, checked his range of motion, and asked about phantom pain, balance, fatigue, and the strain of compensating during prolonged activity. Sasuke answered plainly. He did not minimize the difficulty, but he did not dramatize it either.
