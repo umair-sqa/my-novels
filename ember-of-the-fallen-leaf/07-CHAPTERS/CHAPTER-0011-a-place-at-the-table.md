@@ -4,21 +4,33 @@
 
 The gathering took place the evening after Sasuke's formal release.
 
-By the time they left the restaurant, Naruto had eaten enough for two people and complained that the portions were smaller than he remembered.
+They had not gone far from the Hokage's office when Naruto began arguing that the district was too quiet for a first evening out.
 
-"They're the same size," Sakura said.
+"You're the one who asked where he wanted to go," Sakura said.
 
-"Then I must be hungrier."
+"I thought he'd choose a restaurant."
 
-"You ordered three bowls."
+"I chose the district," Sasuke replied.
 
-"Exactly."
+Naruto looked at Ren. "You heard that. He's already making plans."
 
-Sasuke walked beside them, carrying the folded copy of his pardon inside his cloak. He had said little during the meal. Naruto had filled most of the silences, sometimes with stories from the war, sometimes with complaints about Kakashi's paperwork. Sakura corrected him whenever he exaggerated.
+Ren glanced toward the eastern quarter. "The district will still be there tomorrow."
 
-Ren listened.
+Sasuke looked at him.
 
-He was still learning which parts of Naruto's conversation required an answer and which only required him to let the story finish.
+Ren amended, "But I suppose you want to see what has changed."
+
+"I do."
+
+Naruto sighed. "Fine. But we're bringing food. I'm not spending the evening eating hospital leftovers."
+
+Sakura folded her arms. "You are not in charge of the menu."
+
+"Nobody said I was."
+
+"You were about to."
+
+Ren listened. He was still learning which parts of Naruto's conversation required an answer and which only required him to let the story finish.
 
 At the edge of the market street, Naruto slowed.
 
