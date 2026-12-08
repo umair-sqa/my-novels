@@ -30,3 +30,7 @@
 
 | 2026-12-08 | Chapter 0034 and review | Drafted and accepted *The Run After Rain* with watchpoints; protagonist reaches the known runnel pocket after runoff narrows, waits for visible grit to thin, drinks several mouthfuls, and returns to the temporary overhang | DRAFT / ACCEPTED WITH WATCHPOINTS | Advance water access under a changed post-rain condition without claiming potability, source, or long-term reliability |
 | 2026-12-08 | Chapter 0034 continuity | Added Chapter 34 state and review; extended timeline, continuity ledger, open threads, expansion status, and project README | CONTINUITY UPDATE | Record one post-rain drinking event and preserve unknown water quality, source, route-wide footing, and food security |
+
+
+| 2026-12-08 | First-twenty operational gate revalidation | Preserved the prior Section 13 restricted pass as historical evidence while recording the latest author-directed operational gate as NOT PASSED / HOLD in the review, blueprint, expansion status, and Chapters 2–20 state record | GATE HOLD | Do not draft, revise, or import Chapters 21–40 until a fresh consolidated regression and matching release verdict are recorded across all required status documents |
+| 2026-12-08 | Chapter index reconciliation | Corrected the chapter index to include Chapter 34 and aligned project README / independent-range handoff with the current operational hold | DOCUMENTATION UPDATE | Chapter 34 remains the manuscript endpoint; no Chapter 35 events or new canon were introduced |
