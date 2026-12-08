@@ -8,7 +8,7 @@ The latch had swollen in the damp. Sasuke tried it once with his remaining hand,
 
 Ren stepped forward.
 
-"I can—"
+"I can....."
 
 "Don't."
 
@@ -102,7 +102,7 @@ The examination took longer than he expected. When Sakura emerged, she closed th
 
 "I don't know."
 
-"Could Hashirama cells—"
+"Could Hashirama cells....."
 
 "Do not finish that sentence as if you have discovered a treatment." Her voice was calm, but firm. "Regeneration is not the same as restoring a limb. I would need to know what tissue remains, what the cells would do, and how his body might respond. His Rinnegan and other chakra reserves complicate the picture. They do not make him immune to failure."
 
