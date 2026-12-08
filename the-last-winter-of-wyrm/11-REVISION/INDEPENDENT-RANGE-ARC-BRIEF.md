@@ -2,7 +2,7 @@
 
 **Status:** Planning brief; no future events are canon
 **Starting point:** Exact end state of rebuilt Chapter 20
-**Gate:** First-twenty gate passed 2026-12-08 with survival-only restrictions. Chapter 21 has been drafted and accepted; this brief governs subsequent survival-first planning.
+**Gate:** NOT PASSED / HOLD. The historical restricted PASS dated 2026-12-08 is retained in the developmental review, but the current author-directed hold controls. This brief is a planning reference only; it does not authorize drafting, revising, or importing Chapters 21–40.
 
 ## Confirmed Chapter 20 exit state
 
@@ -55,7 +55,7 @@ She does **not** yet have:
 
 ## Continuation gate and restrictions
 
-The first-twenty gate passed on 2026-12-08 after the Chapters 16–20 second pass, injury-state reconciliation, broad-scale atlas cross-check, operational growth/flight envelope, and consolidated regression review. Chapter 21 has since been drafted and accepted. Continue in small batches from its exit state. If the numerical model remains open, keep scenes within manuscript-anchored limits above.
+The 2026-12-08 restricted PASS is historical only. The current operational gate remains NOT PASSED / HOLD. Do not draft, revise, or import Chapters 21–40 until a fresh consolidated regression and matching release verdict are recorded in the developmental review, active blueprint, combined chapter-state record, and expansion status. This brief may guide future planning only after that release. If the numerical model remains open, any later approved scenes must stay within the manuscript-anchored limits above.
 
 
 ## Revised starting-state constraints — after Chapter 20 second pass
