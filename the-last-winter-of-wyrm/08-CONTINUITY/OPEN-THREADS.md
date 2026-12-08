@@ -52,3 +52,10 @@
 | Pale scree fan | One fragment shifts beneath minimal contact | Treat as locally unstable; do not assume a safe crossing or route beyond it | OPEN / LOCAL HAZARD |
 | Temporary overhang | Remains the resting place after Chapter 31 | Continue treating as temporary and exposed; no den or defended range | ACTIVE |
 | Water runnel | Not visited in Chapter 31 | Source, quality, and reliability remain unknown; resume only when route conditions permit | ACTIVE / UNVERIFIED |
+
+
+## Documentation dependency — 2026-12-08
+
+| Thread | Latest development | Required next work | Status |
+|---|---|---|---|
+| Storytelling Bible reference | The Story Book links to 09-REVISION/STORYTELLING-BIBLE.md, but that path returned 404 during the Chapter 31 run | Locate the authoritative Storytelling Bible file or correct the Story Book reference; do not recreate or infer its contents | OPEN / DOCUMENTATION |
