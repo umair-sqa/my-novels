@@ -153,3 +153,13 @@
 - Preserved separate mysteries: Ash's hum, Burr's altered scent/body, the wrong-sweet trail, and the abnormal carcass. Recorded Ash's cached meat as an unresolved resource state.
 - No canon, Story Book, outline, or chapter prose changed. No off-page conversation or shared pack knowledge was invented.
 - Scope limitation: this is a focused knowledge/witness/relationship audit centered on Chapters 5–6, not a full line edit or complete six-chapter audit.
+
+
+## 2026-12-08 — REV-8 pipeline reconciliation and Chapter 11 continuity repair
+- Added `10-ARCHIVE/reviews/REV-8_pipeline-state-reconciliation-and-chapter-11-continuity-repair.md`.
+- Corrected the previous cycle's stale claim that Chapters 7–9 were awaiting drafting authorization: archived `pipeline/decisions.md` records AD-1 “Refresh and draft”, AD-2 “Full gate”, AD-3 delegated HYBRID direction, and SQ-09/SQ-10 defaults. These authorize drafting on defaults without canonization.
+- Reconciled active chapters (1–6) against archived pipeline work: Chapters 7–11 have archived plans/drafts; these are not active published chapters.
+- Identified a conflict between the Chapter 9 beta report's elapsed-time hard FAIL and the gate ledger's PASS entry. The report's specific evidence remains unresolved and requires a corrected version and fresh gate.
+- Created `10-ARCHIVE/pipeline/drafts/chapter_11_v3.md` with one minimal elapsed-time correction (“morning” → “day”) against Chapter 11 v2. Approximate count 3,245 words; above the 3,000 minimum, below the 3,300 target.
+- Chapter 11 v3 is a revision candidate only; its v2 PASS/FAIL records do not transfer to v3. Fresh editor/revision/beta and independent continuity checks remain required.
+- No canon, Story Book, active outline, or active published chapter prose changed. Rank mechanics and Q1–Q5 remain proposals; mysteries remain unresolved.
