@@ -1,3 +1,14 @@
+## 2026-12-08 — REV-12 progression and core-resource design proposal
+
+- Added `10-ARCHIVE/worldbuilding/wolfgod/REV-12_progression-and-core-resource-design.md`.
+- Reconciled current main Story Book v0.8.2, world/rules records, Draft 0.3 full outline, pipeline decisions/config/rules, Chapter 7–8 DEFAULT plans, continuity/open-thread/timeline records, REV-10 and REV-11.
+- Read and applied Novel Prompt Book's README and worldbuilding consistency audit; applied the progression/serial planning principles already represented in Q1 and the Chapter 7–8 project plans.
+- Read and applied Novel Review Prompt Book's review workflow, reviewer principles, and evidence/severity guide.
+- Compared trial-only, resource-triggered, and readiness + threshold-demand + optional-catalyst + cost models. Recommended the third as a PROPOSAL, with failure modes, anti-exploit limits, and downstream effects.
+- Explicitly preserved Chapter 8's guardrail: the second-heartbeat change is not attributed to the elk, trial, or meal; no “core” or resource mechanics were inserted into prose.
+- Separated L4 aura/body transition as a distinct future dependency. Chapter 10 fever was not reclassified as resource poisoning.
+- No manuscript prose, Story Book, canon, full outline, chapter plan, or active chapter status changed. No candidate promoted.
+
 ## 2026-12-08 — REV-10 active manuscript and pipeline reconciliation
 
 - Added `10-ARCHIVE/reviews/REV-10_main-branch-manuscript-and-pipeline-reconciliation.md`.
