@@ -28,7 +28,9 @@
 | CR 623 | ~11 | Mother escorts protagonist to western escarpment; protagonist observes but does not catch a small animal, drinks from a narrow runnel, and rests beneath a temporary overhang; mother returns to dungeon | 20 |
 | CR 623, following morning | ~11 | Protagonist inspects overhang and climb route; runnel still flows during observation; similar small-animal scent/track reaches a slab refuge but no catch occurs; shelter and water remain unproven | 21 |
 
-| CR 623, following day(s) | ~11 | Protagonist tests a higher wall recess during a local wind shift; a tilted slab sheds grit under load and is avoided; the recess offers reduced wind but low clearance and one observed entrance; she returns to the familiar overhang; no food or water obtained | 26 |\n\n## Current chronology endpoint
+| CR 623, following day(s) | ~11 | Protagonist tests a higher wall recess during a local wind shift; a tilted slab sheds grit under load and is avoided; the recess offers reduced wind but low clearance and one observed entrance; she returns to the familiar overhang; no food or water obtained | 26 |
+
+## Current chronology endpoint
 
 At the end of Chapter 26:
 - The protagonist is approximately eleven years old and remains an independent young dragon, not a fully mature adult.
@@ -70,6 +72,8 @@ At the end of Chapter 24, the protagonist remains at the temporary overhang on t
 
 | CR 623, after Chapter 24 | ~11 | Protagonist retraces the cleft and known climb, inspects the overhang's resting space and exposed approach, and elects to use it provisionally. No prey, water, den, defended range, or new flight capability established | 25 |
 
-| CR 623, following local wind shift | ~11 | Protagonist inspects a higher wall recess; a tilted slab sheds grit under load and is avoided; the recess offers reduced wind but low clearance and one observed entrance; she returns to the familiar overhang. No prey or water obtained; no new flight capability | 26 |\n\n## Current chronology endpoint — Chapter 26
+| CR 623, following local wind shift | ~11 | Protagonist inspects a higher wall recess; a tilted slab sheds grit under load and is avoided; the recess offers reduced wind but low clearance and one observed entrance; she returns to the familiar overhang. No prey or water obtained; no new flight capability | 26 |
+
+## Current chronology endpoint — Chapter 26
 
 The protagonist remains at the temporary overhang. She has retraced the cleft route and inspected the resting space, confirming partial wind cover and an exposed lower approach. She elects to use it for temporary rest while continuing to search. The runnel source and reliability, slab animal identity, alternate exits, and fauna traffic remain unknown. Chapter 26 adds a higher recess as an unverified shelter candidate; the tilted slab nearby shifts under load. She returns to the overhang. No food or water gain, permanent den, defended range, or new flight capability is established.
