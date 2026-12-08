@@ -58,3 +58,19 @@ The protagonist remains about eleven, within established walking and climbing ca
 ## Chapter 30 handoff
 
 The protagonist remains about eleven, within established walking and climbing capability and the prior short assisted-glide envelope. The temporary overhang remains her resting place but is exposed to some wind directions. The higher recess reduced direct wind under one observed gust but is low and awkward to turn in. The visible runnel was not visited during the wind episode; its source and reliability remain unknown. The Chapter 28 insect feeding remains small and not dependable. No den, defended territory, powered flight, or new biological milestone exists.
+
+
+## Progress — Chapter 31
+
+- [x] Chapter 31, *A Trail Across the Scree*, drafted and accepted with minor watchpoints.
+- The protagonist leaves the overhang after the stronger wind weakens and takes the upper route.
+- She observes incomplete paired impressions, a short drag mark, and faint animal scent leading toward loose scree.
+- A fragment shifts beneath her forefoot; she withdraws rather than pursue an unsafe slope.
+- The track-maker remains unidentified; no prey or water is acquired.
+- [ ] Do not repeat track observation without new evidence or a safe, materially different approach.
+- [ ] Food security remains unresolved; Chapter 28's insect feeding is small and not dependable.
+- [ ] Keep runnel source/reliability unknown and temporary overhang status unchanged.
+
+## Chapter 31 handoff
+
+The protagonist remains about eleven, within established walking and climbing capability and the prior short assisted-glide envelope. She is returning toward the broken block above the temporary overhang. The higher recess remains a condition-specific windbreak. She has one small insect feeding from Chapter 28 and no later food capture. The upper-shelf track-maker is unidentified; the pale scree fan is locally unstable. No permanent den, defended range, reliable food/water supply, powered flight, or new biological milestone exists.
