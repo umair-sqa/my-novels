@@ -3,7 +3,7 @@
 - **Folder:** `ember-of-the-fallen-leaf`
 - **Status:** DRAFTING
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** Chapter 1 v2 approved; source Chapters 2–5 imported and awaiting review
+- **Current manuscript:** Chapter 1 v2 approved; source Chapters 2–5 and project references are identified in the supplied ZIP but are not yet copied into individual repository files.
 - **Protagonist name:** Unresolved. Chapter 4 says Hikaru; Chapter 5 says Ren; character dossier says pending.
 
 ## Project files
@@ -11,7 +11,10 @@
 - [Approved Chapter 1](07-CHAPTERS/CHAPTER-0001-the-stray-spark.md)
 - [Continuity ledger](08-CONTINUITY/CONTINUITY-LEDGER.md)
 - [Chapter 1 revision and approval log](11-REVISION/CH01-REVISION-LOG.md)
-- [Source material bundle](SOURCE-MATERIAL.tar.xz) contains the converted novel brief, Story Book, world and setting, character dossiers, story structure, full outline, original Chapter 1, and source Chapters 2–5.
+
+## Source package status
+
+The supplied ZIP contains the novel brief, Story Book, world and setting notes, character dossiers, story structure, full outline, original Chapter 1, and source Chapters 2–5. These remain available in the uploaded source archive; the current repository branch contains the approved Chapter 1 and its project governance records, not the full source-document migration.
 
 ## Writing and review methodology
 
@@ -23,6 +26,6 @@ Use the [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book) and 
 - Use `.....` for interruptions, sudden changes in thought, and abrupt pauses.
 - Prefer natural dialogue and causal character reactions. Characters must not reference information they have not learned.
 
-## Source and migration notes
+## Migration notes
 
-The project documents and source Chapters 2–5 were converted from the author's supplied ZIP and packaged in `SOURCE-MATERIAL.tar.xz`. The original Chapter 1 is retained in that bundle as a reference. The active Chapter 1 is the author-approved v2 draft, with the Naruto dialogue correction discussed in chat.
+The active Chapter 1 is the author-approved v2 draft, with the Naruto dialogue correction discussed in chat. The original Chapter 1 and Chapters 2–5 have not been copied into this branch yet. The protagonist naming conflict is recorded in the continuity ledger and remains unresolved.
