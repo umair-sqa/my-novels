@@ -383,3 +383,28 @@ This local fix does not constitute the fresh full-sequence Chapters 1–20 regre
 - Keep father's reproductive role open.
 - Keep species-level fauna identities, internal dungeon measurements, water-source links, and tremor mechanism unknown.
 - Continue only documentation and continuity remediation that does not advance or revise Chapters 21–40.
+
+
+## 17. Current-main reference-governance regression — 2026-12-09
+
+**Starting main HEAD:** `92742047c77d1c957be0544b9c40300891246cd2`. The current branch tree was inspected directly. It contains Chapters 1–34, the combined state record for Chapters 2–20, a separate Chapter 1 state, and individual state/review artifacts for Chapters 21–34. The latter remain quarantined by `11-REVISION/EXPANSION-STATUS.md`; their presence does not authorize continuation. The Story Book, Storytelling Bible, active blueprint, Chapters 1–20, state records, timeline, continuity ledger, open threads, changelog, dungeon/fauna registers, growth/flight record, and expansion status were checked. Current writing and review workflows were fetched from both prompt-book repositories.
+
+### Confirmed reference defect corrected
+
+`47-HISTORY-AND-180-YEAR-CHRONOLOGY.md` was still labelled **SELECTED WORKING CANON**, despite containing a CR 792 ending, age-180 lifespan, and age-stage chronology that conflict with the current Story Book's minimum 3,000-year lifespan and CR 612–623 family-childhood opening. Its header now classifies the document as **SUPERSEDED LEGACY CHRONOLOGY — NOT CURRENT CANON; RETAINED FOR AUDIT HISTORY ONLY**. The legacy content remains intact for provenance; it must not be used for current drafting. Historical background entries may only be reconsidered individually after reconciliation with current world history.
+
+### Status-label correction
+
+The review's opening disposition previously called the historical Section 13 restricted pass the “Final disposition,” while later controlling records correctly stated NOT PASSED / HOLD. The opening now distinguishes the historical 2026-12-08 Section 13 review pass from the current operational NOT PASSED / HOLD status. Section 13 itself remains historical evidence and has not been rewritten as a current release.
+
+### Scope and limitations
+
+- Chapters 1–10 were fetched and checked against the Story Book and Chapter 1 state; Chapter 2 explicitly anchors the third hatchling's emergence within the intervening days without fixing an exact moment.
+- Chapters 11–20 and the combined state were inspected; the already documented second-pass work and injury/flight distinctions remain intact.
+- The N1–N17 register remains a broad topology, not a measured floor plan. Water-source connections, precise internal geometry, species identifications, and tremor mechanism remain unknown.
+- The qualitative juvenile capability envelope remains appropriate; the numerical model in `26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md` is already marked superseded. No new growth or reproductive canon was introduced.
+- This pass corrected reference governance and did not constitute a fresh sentence-level rewrite of all twenty chapters or a new release authorization.
+
+### Current gate
+
+**FIRST-TWENTY GATE: NOT PASSED / HOLD.** Chapters 21–34 remain quarantined continuation artifacts. Do not draft, revise, canon-promote, or import Chapters 21–40 until the author-directed release condition is satisfied in the review, blueprint, combined state, and expansion status. No Chapter 35 material was created in this run.
