@@ -19,3 +19,10 @@ The protagonist remains at the temporary overhang on the lower western escarpmen
 ## Current chronology endpoint — Chapter 29
 
 The protagonist remains at the temporary overhang on the lower western escarpment shelf. The Chapter 28 insect seam is drier on this return and no insects are visible; the cause and recurrence conditions remain unknown. She inspects only a short additional section of the visible runnel and withdraws from a shifting stone. No food is captured. The runnel's source, quality, and long-term reliability remain unknown. The slab animal remains unidentified and uncaught. She has no den, defended territory, or new flight capability.
+
+
+| CR 623, later after Chapter 29 | ~11 | Wind drives loose grit into the temporary overhang; protagonist avoids the exposed descent, briefly tests the higher recess from Chapter 26 under the changed gust, waits near its entrance, then returns to the overhang | 30 |
+
+## Current chronology endpoint — Chapter 30
+
+The protagonist remains at the temporary overhang on the lower western escarpment shelf. During a stronger wind episode, she found that the previously observed higher recess reduced direct wind and dust under that specific gust direction. Its roof is low, turning space limited, and structural/weather safety unproven. She used it briefly as a windbreak, then returned to the overhang. No food was captured, the runnel was not visited during the wind, and no den, defended territory, or new capability was established.
