@@ -25,7 +25,7 @@
 
 | Thread | Latest development | Required next work | Status |
 |---|---|---|---|
-| Food security | Chapter 29 produces no food capture; the small Chapter 28 feeding remains the only independent-range success | Pursue a materially different resource, route, or survival problem; do not repeat the same inspection unchanged | ACTIVE |
+| Food security | Chapter 29 produces no food capture; the small feedings in Chapters 28 and 33 are the only confirmed independent-range captures; neither establishes a reliable supply | Pursue a materially different resource, route, or survival problem; do not repeat the same inspection unchanged | ACTIVE |
 | Insect seam beside runnel | Exposed patch is drier on the Chapter 29 return; no insects are visible | Keep cause, identity, recurrence, and water dependence unknown; do not infer a seasonal cycle from two observations | OPEN / UNVERIFIED |
 | Nearby runnel route | One stone shifts on a short exposed section beyond the previous observation point | Treat this footing as unstable; do not extend the route without new evidence | OPEN / LOCAL HAZARD |
 | Water runnel | Flow observed again and used for drinking | Source, quality, and dry-interval reliability remain unknown | ACTIVE / UNVERIFIED |
@@ -37,7 +37,7 @@
 
 | Thread | Latest development | Required next work | Status |
 |---|---|---|---|
-| Food security | No food captured in Chapter 30; Chapter 28 remains the only small independent-range feeding in this sequence | Pursue a materially different prey/resource opportunity or consequence; do not repeat the insect seam or slab interception unchanged | ACTIVE |
+| Food security | No food captured in Chapter 30; Chapters 28 and 33 contain separate, very small independent-range feedings; neither establishes a reliable supply | Pursue a materially different prey/resource opportunity or consequence; do not repeat the insect seam or slab interception unchanged | ACTIVE |
 | Temporary overhang | Wind and grit entered more directly during Chapter 30 | Treat as usable but exposed; do not assume all-weather protection | ACTIVE |
 | Higher recess | Briefly reduced direct wind and dust under one observed gust direction; low roof and limited turning space remain | Do not call it a den or safe storm shelter; test further only if a distinct event justifies it | OPEN / CONDITION-SPECIFIC |
 | Water runnel | Not visited during Chapter 30 wind episode; source and reliability remain unknown | Resume observation only when route conditions permit; do not infer drought or source | ACTIVE / UNVERIFIED |
@@ -47,7 +47,7 @@
 
 | Thread | Latest development | Required next work | Status |
 |---|---|---|---|
-| Food security | No capture in Chapter 31; Chapter 28 remains the only small independent-range feeding in this sequence | Pursue a materially different opportunity or consequence; do not repeat the same insect seam or slab interception | ACTIVE |
+| Food security | No capture in Chapter 31; Chapters 28 and 33 contain separate, very small independent-range feedings; neither establishes a reliable supply | Pursue a materially different opportunity or consequence; do not repeat the same insect seam or slab interception | ACTIVE |
 | Unidentified upper-shelf track | Incomplete paired impressions, short drag mark, and faint animal scent lead toward loose scree | Keep identity, size, passage time, and destination unknown; revisit only with new evidence and a safe approach | OPEN / UNIDENTIFIED |
 | Pale scree fan | One fragment shifts beneath minimal contact | Treat as locally unstable; do not assume a safe crossing or route beyond it | OPEN / LOCAL HAZARD |
 | Temporary overhang | Remains the resting place after Chapter 31 | Continue treating as temporary and exposed; no den or defended range | ACTIVE |
@@ -58,14 +58,14 @@
 
 | Thread | Latest development | Required next work | Status |
 |---|---|---|---|
-| Storytelling Bible reference | The Story Book links to 09-REVISION/STORYTELLING-BIBLE.md, but that path returned 404 during the Chapter 31 run | Locate the authoritative Storytelling Bible file or correct the Story Book reference; do not recreate or infer its contents | OPEN / DOCUMENTATION |
+| Storytelling Bible reference | The Chapter 31 run initially checked an incorrect path; the authoritative file is 11-REVISION/STORYTELLING-BIBLE.md and is linked by the Story Book and active blueprint | No further action; retain the authoritative path | RESOLVED |
 
 
 ## Chapter 32 update — 2026-12-08
 
 | Thread | Latest development | Required next work | Status |
 |---|---|---|---|
-| Food security | No food captured in Chapter 32; Chapter 28 remains the only small independent-range feeding in this sequence | Seek a materially distinct, evidence-supported food opportunity; do not force success or repeat the same seam/track observations | ACTIVE |
+| Food security | No food captured in Chapter 32; Chapters 28 and 33 contain separate, very small independent-range feedings; neither establishes a reliable supply | Seek a materially distinct, evidence-supported food opportunity; do not force success or repeat the same seam/track observations | ACTIVE |
 | Temporary overhang | During one shower, deeper resting hollow did not visibly flood, but entrance runoff crossed the lowest approach and the rear floor became damp | Treat as limited rain cover only; do not call it storm-safe or a den; test other conditions only when plot-relevant | ACTIVE / CONDITION-LIMITED |
 | Wet lower route | Rain darkened the shelf and runoff carried loose grains; protagonist did not descend to the runnel | Post-rain footing and route stability remain unknown; reassess cautiously when needed | OPEN / UNVERIFIED |
 | Water runnel | Not visited during Chapter 32 rain | Source, quality, and reliability remain unknown; do not infer effect of rainfall on water quality | ACTIVE / UNVERIFIED |
