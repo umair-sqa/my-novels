@@ -5,7 +5,7 @@
 - **POV:** Primarily close third-person anchored to the dragon, with carefully limited humanoid interludes
 - **Long-form target:** Approximately 1,000 chapters, subject to narrative needs
 - **Dragon lifespan:** At least 3,000 years; magical longevity, not immortality
-- **Current revision:** Chapters 1–20 developmental second pass complete; first-twenty gate passed 2026-12-08; Chapters 21–24 drafted and reviewed for the survival-first arc
+- **Current revision:** Chapters 1–20 developmental second pass complete; first-twenty gate passed 2026-12-08; Chapters 21–26 drafted and reviewed for the survival-first arc
 - **Worldbuilding:** Seven foundational phases completed to working-canon level
 
 ## Premise
@@ -30,4 +30,4 @@ The seven foundational worldbuilding phases cover planetary geography, ecology, 
 ## Manuscript status
 The previous 58-chapter manuscript was based on a 180-year life and is now legacy draft material. Chapters 1–20 have been rewritten as the opening arc. Legacy Chapters 22–58 have been moved to 10-ARCHIVE; Chapter 21's former draft is also archived. Active continuation Chapters 21–24 now follow the rebuilt CR 623 survival-first arc.
 
-**Current continuation:** Chapter 24, A Circuit of Cover, is drafted and accepted. The next proposed target is Chapter 25, The First Return, subject to the mini-arc plan and current exit state. Legacy Chapter 22–58 drafts are archived and are not active continuation canon. Keep the protagonist within demonstrated walking, climbing, small-prey, and short assisted-glide capabilities; do not import the old age-30 chronology, Basalt Den, powered flight, or wyvern conflict.
+**Current continuation:** Chapter 26, Where the Wind Turns, is drafted and accepted with watchpoints. The protagonist still uses the temporary overhang; a higher recess is only a candidate shelter. The next chapter should follow current exit-state evidence, not legacy outlines. Legacy Chapter 22–58 drafts are archived and are not active continuation canon. Keep the protagonist within demonstrated walking, climbing, small-prey, and short assisted-glide capabilities; do not import the old age-30 chronology, Basalt Den, powered flight, or wyvern conflict.
