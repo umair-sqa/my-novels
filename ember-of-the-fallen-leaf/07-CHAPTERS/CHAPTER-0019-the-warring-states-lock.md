@@ -1,6 +1,6 @@
 # Chapter 19: The Warring States Lock
 
-<small>Draft v0.2 · Structural rewrite · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
 The entrance did not open when they first approached it.
 
@@ -36,13 +36,17 @@ Nao approached the outer ring.
 
 "Do not cross the first mark."
 
-Tetsu examined the symbols. "The outer barrier is active. The middle ring is drawing energy from the center."
+Tetsu examined the symbols.
+
+"The outer barrier is active. The middle ring is drawing energy from the center."
 
 "Can we shut it down?" Sasuke asked.
 
 "Not all at once. If we remove the suppression before stabilizing the shell, the stored energy could surge into the occupant."
 
-Sakura crouched near the edge of the marked circle. "We need to know whether the shell is supporting her or restraining her."
+Sakura crouched near the edge of the marked circle.
+
+"We need to know whether the shell is supporting her or restraining her."
 
 Ren looked at the figure.
 
@@ -50,7 +54,9 @@ Ren looked at the figure.
 
 "We don't know," Nao replied.
 
-Sasuke studied the inscriptions around the platform. "These marks describe containment."
+Sasuke studied the inscriptions around the platform.
+
+"These marks describe containment."
 
 "Do they say why?" Ren asked.
 
@@ -60,7 +66,9 @@ A section of the wall had been damaged. Several lines were missing. Tetsu pointe
 
 "This part is intact. It says the subject was sealed after a bloodline conflict. The seal was intended to prevent her from being used again."
 
-Ren looked at him. "Used by whom?"
+Ren looked at him.
+
+"Used by whom?"
 
 "The record doesn't say."
 
@@ -78,13 +86,19 @@ Nao caught him before he hit the floor.
 
 "Stop!" Sakura ordered.
 
-Tetsu held his wrist. "I'm fine."
+Tetsu held his wrist.
+
+"I'm fine."
 
 "That wasn't what I asked."
 
-The specialist took a breath. "The channel is connected to the central shell. I thought it was independent."
+The specialist took a breath.
 
-Sasuke examined the pattern. "The later repair joined the two circuits."
+"The channel is connected to the central shell. I thought it was independent."
+
+Sasuke examined the pattern.
+
+"The later repair joined the two circuits."
 
 "Can you separate them?" Ren asked.
 
@@ -98,15 +112,21 @@ Tetsu sat against the wall while Sakura checked his wrist. The injury was not se
 
 "I should have considered that."
 
-Sasuke crouched beside the diagram. "The person who made the repair may have wanted the outer circuit to remain dependent on the inner one."
+Sasuke crouched beside the diagram.
+
+"The person who made the repair may have wanted the outer circuit to remain dependent on the inner one."
 
 "Or the repair may have been designed to prevent the inner layer from failing," Sakura said. "We cannot assign motive from the result."
 
-Ren examined the old marks. "The later hand changed the way the seal works, but we don't know whether it changed the purpose."
+Ren examined the old marks.
+
+"The later hand changed the way the seal works, but we don't know whether it changed the purpose."
 
 "Exactly," Sasuke said.
 
-Tetsu wrapped his wrist again. "I can continue mapping. I should not handle the stabilizing tags until my hand stops shaking."
+Tetsu wrapped his wrist again.
+
+"I can continue mapping. I should not handle the stabilizing tags until my hand stops shaking."
 
 Nao took over the placement while Tetsu dictated the sequence. It cost them another hour, but the work became steadier. The failure had changed the team's arrangement. It had not made the specialist useless.
 
@@ -126,7 +146,9 @@ Ren looked at her.
 
 Ren felt the ember stir.
 
-Nao noticed. "Your energy may be able to stabilize the heat channels. The inscriptions respond to a frequency similar to the one we detected around you."
+Nao noticed.
+
+"Your energy may be able to stabilize the heat channels. The inscriptions respond to a frequency similar to the one we detected around you."
 
 Ren did not move.
 
@@ -181,3 +203,4 @@ Ren lowered his head.
 They had not discovered a forgotten weapon.
 
 They had found someone who might still be waiting.
+
