@@ -1,3 +1,5 @@
+> **Correction — REV-9 (2026-12-08):** The Chapter 9 elapsed-time hard-FAIL statement below is incorrect and is withdrawn. `ch09_beta_v2.md` records PASS with zero must-fixes, and its SHA-256 matches `gate_ledger.md`. The elapsed-time FAIL belongs to Chapter 11 v2's independent review; Chapter 11 v3 fixes that specific wording but still requires its own full gate. See [REV-9](REV-9_pipeline-evidence-correction-and-chapter-11-v3-continuity-check.md).
+
 # REV-8 — Pipeline State Reconciliation and Chapter 11 Continuity Repair
 
 **Date:** 2026-12-08  
