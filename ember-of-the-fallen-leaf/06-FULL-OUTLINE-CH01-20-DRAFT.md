@@ -1,7 +1,7 @@
 # Ember of the Fallen Leaf
 ## Revised First 20 Chapters — Structural Outline v0.3
 
-**Status:** Active revision blueprint. Chapter 1 remains author-approved and unchanged. Chapters 2–20 are unapproved and will be revised in batches on the isolated draft branch.  
+**Status:** Historical structural outline v0.3; superseded for scene-level planning by [CH02-20-DYNAMIC-STORY-ARCHITECTURE-v0.1.md](11-REVISION/CH02-20-DYNAMIC-STORY-ARCHITECTURE-v0.1.md). Retained as revision history. Chapter 1 remains author-approved and unchanged. Chapters 2–20 remain unapproved.  
 **Canon authority:** Author-confirmed project setup and decisions; current manuscript evidence where compatible.  
 **Writing target:** Approximately 1,500–2,500 words per chapter where the story warrants it. Length is not a quota. Do not pad scenes. Draft scene by scene, with clear POV, objective, resistance, emotional movement, and changed exit state.
 
