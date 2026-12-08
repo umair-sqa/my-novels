@@ -52,3 +52,15 @@ Chapter 23 follows the visible runnel from the lower shelf. The protagonist lear
 ## Progress — Chapter 24 — 2026-12-08
 
 Chapter 24 is accepted after continuity and serial-chapter review. It adds a physically traversed route from the overhang approach through a cleft to a narrow shelf above the hidden runnel section. The protagonist rejects an unstable loose-stone slope. The route is remembered as an ordered sequence of landmarks, not measured or treated as a closed loop. The overhang remains exposed; no den, reliable water, prey catch, or new flight capability is established. Chapter 25 remains a proposal and must reassess food, rest, exposure, and shelter using only established evidence.
+
+
+## Chapter 25 completion and mini-arc reassessment — 2026-12-08
+
+- [x] Chapter 25, The First Return, drafted and accepted after developmental, continuity, and serial-chapter review.
+- The protagonist retraces the known cleft and climb, inspects the overhang, and chooses it as a provisional rest site.
+- The overhang remains exposed; no second exit, secure den, defended range, successful hunt, or new water access is established.
+- The planned 21–25 opening sequence is complete. Do not extend it mechanically. The next arc plan must be based on the actual Chapter 25 exit state and avoid repeating another shelter-inspection chapter without a distinct new objective.
+
+## Chapter 25 handoff
+
+The protagonist has a familiar but exposed temporary rest site and one physically retraced route. She has not caught the slab animal, established a reliable water source, or secured food independence. The next chapter should introduce a genuinely new survival question or consequence only where supported by established ecology and demonstrated capability. Do not force a successful hunt or a new shelter discovery.
