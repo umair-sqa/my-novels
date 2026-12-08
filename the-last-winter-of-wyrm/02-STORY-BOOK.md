@@ -62,7 +62,7 @@ The final ending is OPEN for redesign. The previous ending in which the dragon d
 ## Narrative structure and POV
 A life-stage chronicle with episodic territory arcs and controlled time skips. Primarily close third-person through the dragon's senses and learned experience. Rare, clearly separated humanoid interludes may show records, institutional responses, civilizational change, or independent character stories. No humanoid viewpoint knows the dragon's private thoughts.
 
-The active drafting standard is [Storytelling Bible](09-REVISION/STORYTELLING-BIBLE.md). The opening saga must make the family dungeon and childhood emotionally and ecologically convincing before the protagonist's separation. The first twenty chapters are being redesigned as a connected childhood-and-independence arc.
+The active drafting standard is [Storytelling Bible](11-REVISION/STORYTELLING-BIBLE.md). The opening saga must make the family dungeon and childhood emotionally and ecologically convincing before the protagonist's separation. The first twenty chapters are being redesigned as a connected childhood-and-independence arc.
 
 ## Motifs
 Heat retained in stone and metal; scent trails erased by rain; scars as records; familiar routes becoming difficult; generations changing the names of places; water and wind reshaping a home range; the den and hoard outlasting individual memories; the remembered warmth and sounds of the first nest.
@@ -74,4 +74,4 @@ Heat retained in stone and metal; scent trails erased by rain; scars as records;
 4. [Timeline](08-CONTINUITY/TIMELINE.md)
 5. Detailed biology, geography, ecology, magic, and institutional references linked from the project README.
 
-The author may revise selected working decisions. Until revised, use them consistently. Where older documents conflict with the revised 3,000-year minimum lifespan or the family-childhood premise, this revised Story Bible takes precedence pending the full chronology update.
+The author may revise selected working decisions. Until revised, use them consistently. Where the master atlas or older references conflict with the revised 3,000-year minimum lifespan, family-childhood premise, or active manuscript, this Story Book and `04-DRAGON-BIOLOGY.md` govern those story-specific decisions. The atlas remains authoritative for geography and setting rules that do not conflict with these revisions. Stale atlas figures must be marked superseded or provisional rather than silently reused.
