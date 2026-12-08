@@ -42,6 +42,44 @@ Sasuke looked at him. "It isn't a person."
 
 "No. But it was built by someone. There may be a way to understand the intention."
 
+The division of work exposed how much each of them lacked.
+
+Sasuke brought the old formulae to Nao, who had been asked to review them without assuming that the modern copies preserved the original sequence. She found two places where the linework had been altered. The changes might have strengthened the seal, or they might have changed its purpose.
+
+"Can you tell which?" Sasuke asked.
+
+"Not yet. I need to compare the marks at the site."
+
+Ren spread the energy notations across a second table. He recognized one repeated pattern, but not the sequence around it. When he focused on the paper, the ember beneath his sternum stirred faintly.
+
+He drew his hand back.
+
+Sakura noticed. "Did you feel the same response?"
+
+"Yes."
+
+"Does that tell you what the seal does?"
+
+"No. It tells me the pattern is familiar to the energy inside me. Nothing more."
+
+"Then write that exact distinction in the report."
+
+Ren did.
+
+Sakura's medical review was less satisfying. The records used words such as preservation, stillness, and suspension, but none described a verified process. She could not determine how the occupant's body might respond after release.
+
+"If the seal has kept her alive, waking her could still be dangerous," she said. "If it has been suppressing her, leaving it in place may also be dangerous. We don't know which risk is greater."
+
+"Can the team monitor her before opening it?" Sasuke asked.
+
+"Only if the chamber allows us to observe her without disturbing the system. The records do not prove that it does."
+
+Ren looked between them. "So we may reach the chamber and still have to leave."
+
+"Yes," Sakura said.
+
+The answer disappointed him. It also made the mission clearer.
+
 They divided the work. Sasuke studied the old formulas and compared them with known Uchiha sealing patterns. Ren followed the energy notations and looked for evidence of the same unfamiliar resonance he had felt in Konoha. Sakura examined the references to bodily preservation and marked every conclusion that lacked direct evidence.
 
 The first disagreement came from a single word.
