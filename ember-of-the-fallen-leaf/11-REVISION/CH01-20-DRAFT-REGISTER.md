@@ -2,14 +2,14 @@
 
 Branch: `draft/ember-of-the-fallen-leaf-ch01-20`  
 Target: Chapters 1–20  
-Status: **Structural rewrite and first scene-expansion pass completed for Chapters 2–20. Formal developmental/continuity review and style-baseline calibration completed for Chapters 1–5; targeted revisions and author decisions remain open. Chapters 6–20 still require formal review. Ember Writing Style Guide v1.0 is the project-specific style profile for future drafting. All Chapters 2–20 remain unapproved.**
+Status: **Author-approved manuscripts: Chapters 1 and 3–4. Chapter 2 is author-approved at v0.3, but the exact approved text has not yet been synchronized to this branch; the repository copy remains stale v0.2 and must not be treated as approved. Chapters 5–20 remain unapproved. Developmental/continuity reviews and style-baseline calibration are diagnostic artifacts, not manuscript approval.**
 
 | Chapter | Title | File | Current draft state | Approx. words | Approval |
 |---|---|---|---|---:|---|
 | 1 | The Stray Spark | `CHAPTER-0001-the-stray-spark.md` | Approved manuscript, unchanged; advisory opening review v0.1 completed | 794 | Approved |
-| 2 | Subterranean Descent | `CHAPTER-0002-subterranean-descent.md` | Structural rewrite v0.2; developmental review v0.1 completed, findings open | 2,955 | Pending |
-| 3 | Fire and Lightning | `CHAPTER-0003-fire-and-lightning.md` | Structural rewrite v0.3; developmental review v0.1 completed, findings open | 1,831 | Pending |
-| 4 | The Truth of the Night | `CHAPTER-0004-the-truth-of-the-night.md` | Structural rewrite v0.2; developmental review v0.1 completed, findings open | 1,404 | Pending |
+| 2 | Subterranean Descent | `CHAPTER-0002-subterranean-descent.md` | Repository copy v0.2 is stale; author-approved v0.3 text awaits exact synchronization | 2,955 (stale copy) | Approved v0.3; sync pending |
+| 3 | Fire and Lightning | `CHAPTER-0003-fire-and-lightning.md` | Revised aerial-pursuit version v0.2; Naruto pursues on the ground, Sasuke intercepts with flying Susanoo | 3188 | Approved |
+| 4 | The Truth of the Night | `CHAPTER-0004-the-truth-of-the-night.md` | Revised version v0.2; massacre truth, Ren's decision to stay, and private night conference | 3574 | Approved |
 | 5 | The Tremor in the Pillars | `CHAPTER-0005-the-tremor-in-the-pillars.md` | Structural rewrite v0.2; developmental review v0.1 completed, findings open | 1,559 | Pending |
 | 6 | The District Without Voices | `CHAPTER-0006-the-district-without-voices.md` | Scene expansion v0.3 | 1,541 | Pending |
 | 7 | The Terms of Release | `CHAPTER-0007-the-terms-of-release.md` | Scene expansion v0.3 | 1,353 | Pending |
@@ -38,15 +38,15 @@ The old early-Hikari and White Zetsu resurrection sequence has been removed from
 
 ## Quality status and remaining work
 
-The structural rewrite and first scene-expansion pass are complete for Chapters 2–20. Chapters 2–5 have received an initial formal developmental/continuity diagnostic, and Chapters 1–5 have been used to calibrate the project-specific writing style. They are **not final manuscript-ready chapters yet**. See [CH02-05 Developmental Review v0.1](CH02-05-DEVELOPMENTAL-REVIEW-v0.1.md), [CH01-05 Style Baseline Audit v0.1](CH01-05-STYLE-BASELINE-AUDIT-v0.1.md), and [Ember Writing Style Guide v1.0](EMBER-WRITING-STYLE-GUIDE-v1.0.md).
+The structural rewrite and first scene-expansion pass are complete for Chapters 2–20. Chapters 1, 3, and 4 are author-approved. Chapter 2 is author-approved at v0.3, but the current GitHub file remains an older v0.2 copy until the exact approved text is synchronized. Chapters 5–20 remain unapproved. Chapters 2–5 have received an initial formal developmental/continuity diagnostic, and Chapters 1–5 have been used to calibrate the project-specific writing style. See [CH02-05 Developmental Review v0.1](CH02-05-DEVELOPMENTAL-REVIEW-v0.1.md), [CH01-05 Style Baseline Audit v0.1](CH01-05-STYLE-BASELINE-AUDIT-v0.1.md), and [Ember Writing Style Guide v1.0](EMBER-WRITING-STYLE-GUIDE-v1.0.md).
 
 - Chapters 2–20 currently range from approximately 1,039 to 2,955 words. Chapter length is not a pass/fail criterion; the shorter chapters need review to determine whether their dramatic material supports further scene development.
 - Chapter 1 has received a separate advisory opening review and remains approved. Its main development notes are that Ren's obsession is under-signalled, Kurama's source-defined recognition is absent from the opening clash, the execution report could be more clearly framed as rumour, and Ren's distinctive Sharingan/Ember eye imagery is not described. These findings do not change Chapter 1 approval or its text.
 - The Chapters 2–5 review now identifies eight prioritized findings. In addition to the technical/structural issues listed in the review, a high-priority character-arc finding is that Ren's defining obsession with Uchiha continuity loses force too quickly after Sasuke refuses extraction. His decision not to physically force Sasuke out must not be mistaken for emotional acceptance of Sasuke's choices or a resolution of the bloodline conflict.
 - The review also tracks Kurama's absent early sensory response, Ren's promised but not yet completed repair, and the compact's signatories/authority as notes or open decisions rather than confirmed defects. The source Story Book deliberately delays disclosure of Ren's infertility; do not expose it during the opening siege merely to explain his behavior.
 - Chapters 6–20 have not yet received formal review. Full-batch pacing, prose, setup/payoff, and serial-readiness checks remain outstanding.
-- The new style guide is calibrated against Chapters 1–5. It does not authorize changes to Chapter 1 and does not mark Chapters 2–5 as approved. Its main style targets are Ren's subjective narrative presence, varied chapter endings, more scene-driven exposition in Chapter 4, differentiated dialogue strategies, and continued use of environmental storytelling and tactical clarity.
-- The original source package is available in the user's Library and was used for this review. It is not yet migrated into the active repository branch. Specific Hikari history and exact vault mechanics remain provisional where the supplied sources do not settle them.
+- The new style guide is calibrated against Chapters 1–5. It does not authorize changes to Chapter 1. Chapters 3 and 4 are now author-approved; Chapter 2's approved v0.3 text still needs to replace the stale v0.2 repository copy. Its main style targets remain Ren's subjective narrative presence, varied chapter endings, differentiated dialogue strategies, and continued use of environmental storytelling and tactical clarity.
+- The original source package is available in the user's Library and was used for this review. It is not yet migrated into the active repository branch. The exact author-approved Chapter 2 v0.3 text must be recovered from its prior drafting conversation before its GitHub manuscript file can safely be synchronized. Specific Hikari history and exact vault mechanics remain provisional where the supplied sources do not settle them.
 - Orochimaru's exact exchange, and the detailed serum formulation/protocol, remain draft-level details requiring author review.
 - The current chapters must not be treated as approved merely because they have been expanded or passed basic mechanical checks.
 
@@ -80,7 +80,7 @@ The structural rewrite and first scene-expansion pass are complete for Chapters 
 
 - Chapter 1 is approved and must remain unchanged unless the author requests a revision.
 - Use EMBER-WRITING-STYLE-GUIDE-v1.0.md as the project-specific style profile when drafting and revising; it supplements, and does not replace, the Novel Prompt Book or canon records.
-- Chapters 2–20 remain unapproved.
+- Chapters 1, 3, and 4 are author-approved. Chapter 2 is author-approved at v0.3, but its current repository copy is stale v0.2 and must not be used as the approved manuscript. Chapters 5–20 remain unapproved.
 - Ren Uchiha is the protagonist's canonical birth name; Raiden is his Temple of the Sun name. Hikari Uchiha is a separate character.
 - Use exactly five periods (`.....`) for intentional interruptions. Do not use em dashes in manuscript prose.
 - Ren begins with his base three-tomoe Sharingan. Do not awaken his Mangekyō in this block.
