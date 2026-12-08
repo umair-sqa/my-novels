@@ -88,3 +88,17 @@ The protagonist remains about eleven, within established walking and climbing ca
 ## Chapter 32 handoff
 
 The protagonist remains about eleven, within established walking/climbing capability and the prior short assisted-glide envelope. She rests at the temporary overhang. During one shower, the deeper hollow did not visibly flood, but the entrance carried runoff and the rear floor became damp. The lower route is wet and untested after rain. The runnel was not visited; source, quality, and reliability remain unknown. Food security remains unresolved; Chapter 28's small insect feeding is still the only confirmed independent-range feeding. The Chapter 31 track-maker remains unidentified. No injury, new capability, permanent den, or defended range exists.
+
+## Progress — Chapter 33
+
+- [x] Chapter 33, *What the Rain Loosened*, drafted and accepted with watchpoints.
+- After the Chapter 32 shower, the protagonist follows the wall-side shelf and avoids the still-wet lower route.
+- She observes several very small moving creatures beneath a damp projecting lip; after one failed attempt, she catches and swallows one.
+- A second movement retreats beyond reach; she does not force access.
+- The capture is a very small feeding, not a substantial meal or dependable supply. Identity and relationship to the Chapter 28 insects remain unknown.
+- [ ] Change the survival problem or resource strategy next; avoid another near-identical small-creature capture.
+- [ ] Reassess the lower route and runnel only when a clear need justifies cautious exploration; source, quality, and reliability remain unknown.
+
+## Chapter 33 handoff
+
+The protagonist remains about eleven, within established walking and climbing capability and the prior short assisted-glide envelope. She rests at the temporary overhang. The Chapter 32 shower left the entrance runoff thinner but the floor damp; the lower route remains wet and unverified. She has the small Chapter 28 insect feeding and a separate very small Chapter 33 capture from an unidentified wall-side creature; neither establishes reliable food. The slab animal and Chapter 31 track-maker remain unidentified. No water was acquired in Chapter 33. No injury, new capability, permanent den, or defended range exists.
