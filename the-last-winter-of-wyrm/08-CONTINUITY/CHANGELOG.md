@@ -34,3 +34,6 @@
 
 | 2026-12-08 | First-twenty operational gate revalidation | Preserved the prior Section 13 restricted pass as historical evidence while recording the latest author-directed operational gate as NOT PASSED / HOLD in the review, blueprint, expansion status, and Chapters 2–20 state record | GATE HOLD | Do not draft, revise, or import Chapters 21–40 until a fresh consolidated regression and matching release verdict are recorded across all required status documents |
 | 2026-12-08 | Chapter index reconciliation | Corrected the chapter index to include Chapter 34 and aligned project README / independent-range handoff with the current operational hold | DOCUMENTATION UPDATE | Chapter 34 remains the manuscript endpoint; no Chapter 35 events or new canon were introduced |
+
+
+| 2026-12-08 | Canon-reference regression cleanup | Corrected stale atlas longevity, lifespan, growth, breath, and ending figures to superseded/provisional status; corrected Storytelling Bible path and clarified story-specific reference precedence; synchronized novel index with the current Chapter 34 endpoint and operational hold | DOCUMENTATION / CONTINUITY CORRECTION | Prevent obsolete 180-year and uncalibrated body/performance figures from leaking into new drafting; preserve the NOT PASSED / HOLD release restriction |
