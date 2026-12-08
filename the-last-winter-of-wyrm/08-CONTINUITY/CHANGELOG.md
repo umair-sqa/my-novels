@@ -40,3 +40,6 @@
 
 
 | 2026-12-08 | Chapter 0012 focused regression | Removed the explanatory moral at the end of *The Lessons of the Hunt*; the final return-route insect retreats beneath its root and the protagonist follows the mother without an additional capture | PROSE REVISION / ACCEPTED | Keep the learning embodied; no plot, prey, timeline, or character-state change; first-twenty gate remains NOT PASSED / HOLD pending fresh consolidated regression |
+
+
+| 2026-12-08 | Chapters 28–34 continuity regression | Corrected stale open-thread and timeline summaries that continued to describe Chapter 28 as the only independent-range feeding after Chapter 33; marked the Storytelling Bible path dependency resolved at 11-REVISION/STORYTELLING-BIBLE.md | CONTINUITY CORRECTION | Preserve both small feeding events without implying dependable food; retain unknown fauna identity and water ecology |
