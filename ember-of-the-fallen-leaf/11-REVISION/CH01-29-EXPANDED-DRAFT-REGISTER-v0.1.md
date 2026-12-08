@@ -13,7 +13,7 @@ The expanded 29-chapter sequence is now installed in the active `07-CHAPTERS` di
 - Chapter 1 is author-approved and unchanged.
 - Chapter 2 v0.3 is author-approved in conversation, but the active branch still contains stale v0.2. The exact approved v0.3 text has not been synchronized. Do not treat the branch copy as approved.
 - Chapters 3–4 are author-approved and unchanged.
-- Chapters 5–29 are active author-review drafts, version v0.5. They are not approved.
+- Chapters 5–29 are active author-review drafts and remain unapproved. The expanded-sequence baseline is v0.5; Chapter 17 was subsequently revised to v0.6 after the transition review.
 - The original v0.4 drafts of Chapters 5–20 were copied intact to `10-ARCHIVE/CH05-20-V0.4/` before their old active paths were cleared. They remain available for comparison and source reuse.
 - The nine inserted chapter drafts are also retained in `11-REVISION/EXPANDED-CHAPTER-DRAFTS/` as staging history. The active copies are in `07-CHAPTERS/`.
 - PR #15 remains open, draft, and unmerged.
@@ -38,7 +38,7 @@ The expanded 29-chapter sequence is now installed in the active `07-CHAPTERS` di
 | 14 | The Serpent's Terms | Around Month 3 | `CHAPTER-0014-the-serpents-terms.md` | Prior v0.4 Chapter 10 remapped; timing anchor added | Unapproved |
 | 15 | A Remedy with Teeth | Months 3–4 | `CHAPTER-0015-a-remedy-with-teeth.md` | Prior v0.4 Chapter 11 remapped; fourth-month anchor and pause style corrected | Unapproved |
 | 16 | The Days Before an Answer | Month 4 | `CHAPTER-0016-the-days-before-an-answer.md` | New prose: distinct multi-day deliberation before consent | Unapproved |
-| 17 | The Clan Chief's Choice | Months 4–5 | `CHAPTER-0017-the-clan-chiefs-choice.md` | Rewritten to focus on informed consent; duplicate hesitation scenes removed | Unapproved |
+| 17 | The Clan Chief's Choice | Months 4–5 | `CHAPTER-0017-the-clan-chiefs-choice.md` | Rewritten v0.6 to focus on informed consent; duplicate hesitation and consultation scenes removed | Unapproved |
 | 18 | The Living Wood | Around Month 5 | `CHAPTER-0018-the-living-wood.md` | Prior v0.4 Chapter 13 remapped; procedure explicitly one week after consent | Unapproved |
 | 19 | The First Month | First month after treatment | `CHAPTER-0019-the-first-month.md` | New prose: staged immediate recovery milestones | Unapproved |
 | 20 | Two Hands, New Roots | Following months | `CHAPTER-0020-two-hands-new-roots.md` | Rewritten from v0.4 Chapter 14; now covers later rehabilitation and limited Mokuton manifestation, not first-month repetition | Unapproved |
