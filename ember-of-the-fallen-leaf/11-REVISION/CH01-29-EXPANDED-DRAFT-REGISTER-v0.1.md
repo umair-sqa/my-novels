@@ -28,18 +28,18 @@
 | 9 | A Compact of Uneasy Hands | Weeks 3–4 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0009-a-compact-of-uneasy-hands-v0.1.md` | Draft v0.1; unapproved |
 | 10 | A Name Beneath the Seal | Weeks 5–6 | Existing Chapter 7 v0.4 is source material; remap/revise | Unapproved |
 | 11 | A Place at the Table | Days after release | Existing Chapter 8 v0.4 is source material; widen naturally | Unapproved |
-| 12 | A House Being Rebuilt | Month 2 | New chapter required; district restoration and first limited handovers | Not drafted |
+| 12 | A House Being Rebuilt | Month 2 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0012-a-house-being-rebuilt-v0.1.md` | Draft v0.1; unapproved |
 | 13 | The Cost of an Empty Sleeve | Months 2–3 | Existing Chapter 9 v0.4 is source material; expand lived consequences | Unapproved |
 | 14 | The Serpent's Terms | Around Month 3 | Existing Chapter 10 v0.4 is source material; retain uncertainty | Unapproved |
 | 15 | A Remedy with Teeth | Months 3–4 | Existing Chapter 11 v0.4 is source material; deepen medical review | Unapproved |
-| 16 | The Days Before an Answer | Month 4 | New chapter required; Sasuke's deliberation and ordinary life | Not drafted |
+| 16 | The Days Before an Answer | Month 4 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0016-the-days-before-an-answer-v0.1.md` | Draft v0.1; unapproved |
 | 17 | The Clan Chief's Choice | Months 4–5 | Existing Chapter 12 v0.4 is source material; remap/revise | Unapproved |
 | 18 | The Living Wood | Around Month 5 | Existing Chapter 13 v0.4 is source material; treatment scene | Unapproved |
-| 19 | The First Month | First month after treatment | New chapter required; immediate recovery | Not drafted |
+| 19 | The First Month | First month after treatment | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0019-the-first-month-v0.1.md` | Draft v0.1; unapproved |
 | 20 | Two Hands, New Roots | Following months | Existing Chapter 14 v0.4 is source material; split and expand recovery | Unapproved |
-| 21 | The Work of a Village | Later Year 1 | New chapter required; wider Konoha life and Ren's growing place | Not drafted |
-| 22 | A Roof Reclaimed | Later Year 1 | New chapter required; accumulated restitution progress | Not drafted |
-| 23 | The Long Way Home | Approaching Year 2 | New chapter required; relationships, routines, and changed village | Not drafted |
+| 21 | The Work of a Village | Later Year 1 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0021-the-work-of-a-village-v0.1.md` | Draft v0.1; unapproved |
+| 22 | A Roof Reclaimed | Later Year 1 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0022-a-roof-reclaimed-v0.1.md` | Draft v0.1; unapproved |
+| 23 | The Long Way Home | Approaching Year 2 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0023-the-long-way-home-v0.1.md` | Draft v0.1; unapproved |
 | 24 | The Name in the Archive | Around Year 2 | Existing Chapter 15 v0.4 is source material; remap/revise | Unapproved |
 | 25 | The Person Behind the Record | Following days | Existing Chapter 16 v0.4 is source material; remap/revise | Unapproved |
 | 26 | Permission to Open the Past | Following weeks | Existing Chapter 17 v0.4 is source material; remap/revise | Unapproved |
@@ -59,4 +59,4 @@
 
 ## Important limitation in the current branch
 
-This register and the new architecture are structural changes. Three inserted chapters (6, 8, and 9) now exist as staged v0.1 prose under `11-REVISION/EXPANDED-CHAPTER-DRAFTS/`, with a scoped review note. The active manuscript files still use the old 1–20 filenames and v0.4 headers for Chapters 5–20. The staged drafts are not yet integrated into `07-CHAPTERS`, and the repository is not yet a finished or correctly numbered 1–29 manuscript. Remapping and further prose revision must be performed in controlled batches so the repository does not contain ambiguous duplicate chapter numbers or silently overwrite approved text.
+This register and the new architecture are structural changes. Nine inserted chapters (6, 8, 9, 12, 16, 19, 21, 22, and 23) now exist as staged v0.1 prose under `11-REVISION/EXPANDED-CHAPTER-DRAFTS/`, with scoped review notes. The active manuscript files still use the old 1–20 filenames and v0.4 headers for Chapters 5–20. The staged drafts are not yet integrated into `07-CHAPTERS`, and the repository is not yet a finished or correctly numbered 1–29 manuscript. Remapping and further prose revision must be performed in controlled batches so the repository does not contain ambiguous duplicate chapter numbers or silently overwrite approved text.
