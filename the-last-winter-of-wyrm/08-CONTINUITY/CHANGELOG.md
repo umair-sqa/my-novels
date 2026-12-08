@@ -37,3 +37,6 @@
 
 
 | 2026-12-08 | Canon-reference regression cleanup | Corrected stale atlas longevity, lifespan, growth, breath, and ending figures to superseded/provisional status; corrected Storytelling Bible path and clarified story-specific reference precedence; synchronized novel index with the current Chapter 34 endpoint and operational hold | DOCUMENTATION / CONTINUITY CORRECTION | Prevent obsolete 180-year and uncalibrated body/performance figures from leaking into new drafting; preserve the NOT PASSED / HOLD release restriction |
+
+
+| 2026-12-08 | Chapter 0012 focused regression | Removed the explanatory moral at the end of *The Lessons of the Hunt*; the final return-route insect retreats beneath its root and the protagonist follows the mother without an additional capture | PROSE REVISION / ACCEPTED | Keep the learning embodied; no plot, prey, timeline, or character-state change; first-twenty gate remains NOT PASSED / HOLD pending fresh consolidated regression |
