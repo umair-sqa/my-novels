@@ -102,7 +102,7 @@ Naruto held up a hand. "I'm not making fun of you. I'm saying you usually decide
 
 "No." Naruto set the reports down. "I just don't want you refusing because you think you have to prove you can live with it. And I don't want Ren pushing you because he thinks the clan needs you fixed."
 
-Ren's gaze sharpened. "I am not—"
+Ren's gaze sharpened. "I am not....."
 
 "You're both doing it," Naruto said. "One of you is trying to carry everything alone. The other is trying to carry him."
 
