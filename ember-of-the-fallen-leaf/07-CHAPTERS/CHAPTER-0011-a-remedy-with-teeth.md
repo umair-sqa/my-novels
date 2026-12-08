@@ -1,191 +1,332 @@
 # Chapter 11: A Remedy with Teeth
 
-<small>Draft v0.2 · Structural rewrite · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
-Sakura read Orochimaru's preliminary report twice.
+Orochimaru's first report arrived four days later.
 
-The first time, she frowned at the concentration figures. The second, she stopped at a note describing the expected regenerative response and asked Ren to explain exactly what Orochimaru had said about systemic failure.
+It was shorter than Ren expected and more cautious than he liked.
 
-"He said the subject needs to survive the initial surge."
+The proposed serum could stimulate aggressive tissue regeneration. The formulation would use concentrated Hashirama-cell material in an unbuffered carrier, designed to provoke a regenerative response strong enough to replace missing tissue. The report did not claim that a human limb had been restored with this exact process. It listed the risks: rejection, uncontrolled growth, systemic inflammation, organ failure, and death.
 
-"That's not a medical plan."
+At the bottom, Orochimaru had written that Sasuke's unusual chakra condition might improve compatibility.
 
-"I know."
+*Might.*
 
-"Does he?"
+Ren read that word several times.
 
-Ren did not answer.
+He took the report to Sakura.
 
-Sasuke sat on the examination table with the report balanced on his knee. "What do you think?"
+She read it once without speaking, then returned to the first page.
 
-"I think the formulation is plausible enough to investigate and dangerous enough that nobody should touch it yet."
+"Where is the formulation?"
 
-Orochimaru's report described an unbuffered serum designed to trigger aggressive tissue regeneration. The concentration was far beyond what would be considered safe for an ordinary shinobi. The report also acknowledged that there was no established human protocol for restoring an amputated limb with this formulation.
+"Not included."
 
-Sakura tapped the page.
+"Where is the concentration data?"
 
-"This is not a proven treatment. It is a proposal based on biological research and an assumption about your ability to survive the reaction."
+"Attached in the second packet."
 
-"My chakra reserves are substantial," Sasuke said.
+"Where is the evidence that the carrier can be controlled once the cells begin multiplying?"
 
-"That is one factor. It is not a substitute for evidence."
+Ren opened the packet.
 
-Ren stood near the window. He had expected Sakura to object. He had not expected how much he would want her to find a way through the objections.
+Sakura scanned the figures.
 
-"What would you need?" he asked.
+"These are projections."
 
-"Independent review of the formulation. A clear explanation of the expected tissue response. A way to monitor organ function during administration. A way to stop or manage uncontrolled growth. And a procedure space where we can respond immediately if his body begins to fail."
+"Yes."
 
-"Orochimaru can provide the formulation."
+"Not results."
 
-"He can provide his formulation. I need to know what is in it and what each component is expected to do."
+"Yes."
 
-Sasuke looked at the report again. "If the cells are compatible, the treatment may work."
+She looked up.
 
-"May," Sakura repeated. "And if it doesn't, the consequences could be permanent or fatal."
+"Did Orochimaru tell you that?"
 
-Ren's hands tightened.
+"He said the process was experimental."
 
-Sasuke noticed. "You asked for the report. You got it."
+"Then at least he didn't lie about that."
 
-"I want you to have the option."
+Sasuke sat near the window, reading the same report. He had asked to attend the consultation but had not yet given an opinion.
 
-"You want me to take it."
+"What do you think?" he asked.
 
-"I want you to be able to choose."
+Sakura placed the pages in order.
 
-"Then stop looking as if the answer has already been decided."
+"I think it is worth investigating. I do not think it is ready to be used."
 
-Ren looked down.
+"Why?"
 
-Sakura closed the report. "This is not a decision for today. I will request the underlying research. Orochimaru can explain his assumptions to me directly, with the Hokage's authorization. Until then, there will be no serum in this hospital."
+"Because the report explains what the serum is supposed to do. It does not yet show that the response can be stopped when it goes wrong. It also assumes that your chakra reserves will help contain the reaction. That's plausible. It isn't proof."
 
-Kakashi arrived that afternoon. He had already received Orochimaru's message and wanted to know whether the proposed treatment created a security concern.
+Sasuke looked at the final page.
 
-"It could change Sasuke's capabilities," Sakura said. "But the immediate concern is medical."
+"Could it work?"
 
-"Could it be weaponized?"
+"Possibly."
 
-"Anything that alters regeneration can be weaponized. That doesn't mean this treatment should be approved or rejected on that basis."
+"Could it kill me?"
 
-Kakashi looked at Sasuke. "The village will not force you to accept it. If you do, we need to understand what risks we're permitting inside our walls."
+"Yes."
 
-"That is reasonable," Sasuke replied.
+Ren's shoulders tightened.
 
-Ren was less satisfied. "If it works, he could regain more than an arm."
+Sakura noticed.
 
-Sasuke turned toward him. "You mean the clan would gain a stronger chief."
+"Don't react as if the answer should be different because you dislike it."
+
+"I don't."
+
+"Good. Then we can discuss it."
+
+She marked the sections that required independent review and prepared a list for Orochimaru. The questions concerned the carrier, the expected sequence of cell growth, the signs of rejection, and the point at which the infusion could be stopped.
+
+Ren watched her write.
+
+"How long will that take?"
+
+"Until I have answers I can use."
+
+"That could take weeks."
+
+"It could."
+
+"We're not going to get any closer if we wait forever."
+
+Sakura set down her brush.
+
+"And we won't get closer if we put an unverified serum into his body because you're impatient."
+
+Sasuke folded the report.
+
+"Enough. She will review it. We will wait for the answers."
+
+Ren said nothing.
+
+***
+
+Orochimaru joined the next consultation through a secure communication seal.
+
+Sakura sat at the table with two medical-nin and the full report. Sasuke had chosen to attend. Ren remained near the wall, where he could listen without turning the exchange into an argument.
+
+Orochimaru appeared in the projection, hands folded inside his sleeves.
+
+"Haruno Sakura. I understand you have concerns."
+
+"I have questions."
+
+"Those are often more useful."
+
+She began with the formulation.
+
+"Your report assumes that the Hashirama-cell response can be directed toward the missing limb. What evidence supports that?"
+
+"Prior regenerative work and the observed behaviour of the samples."
+
+"Which samples?"
+
+Orochimaru named them. Sakura checked each against her notes.
+
+"None of these involved restoring a limb after this length of time."
+
+"Correct."
+
+"Then that part remains an extrapolation."
+
+"An informed one."
+
+"Still an extrapolation."
+
+Orochimaru smiled faintly.
+
+"You're very determined to make my work sound uncertain."
+
+"It's uncertain. That doesn't make it useless."
+
+Sasuke watched the projection.
+
+"What would happen if the cells began growing beyond the target area?"
+
+"Uncontrolled proliferation is a known risk. The carrier can be withdrawn, but the response may continue after administration stops."
+
+"Can it be reversed?"
+
+"Not reliably."
+
+Sakura added a note.
+
+"What would you use to identify the first signs of that response?"
+
+Orochimaru answered. The second medical-nin asked a question about the carrier. The third challenged a concentration estimate. Orochimaru corrected one figure and admitted that another depended on a model that had not been tested in a compatible subject.
+
+Sakura did not hide her dissatisfaction.
+
+"Then we cannot call that a safeguard."
+
+"No. We can call it an unresolved variable."
+
+"Good. Put that in the final report."
+
+Orochimaru's eyes shifted toward Sasuke.
+
+"You seem remarkably patient with this process."
+
+"I have no reason to hurry."
+
+"Your arm would disagree."
+
+"My arm is not making the decision."
+
+For a moment, Orochimaru studied him. Then he gave a soft laugh.
+
+"Very well. I will send the revised formulation and the underlying calculations. You may decide whether they satisfy your standards."
+
+The communication ended.
+
+Sakura gathered the notes.
+
+"He answered more than I expected."
+
+"Do you trust him?" Ren asked.
+
+"No."
+
+Ren frowned.
+
+"I trust the data only where I can verify it. I don't need to trust his personality to examine his work."
+
+Sasuke stood.
+
+"How long until you can give me a recommendation?"
+
+"After I review the revised formulation. I won't promise a date until I know how much is missing."
+
+He nodded.
+
+The meeting was over.
+
+***
+
+Kakashi requested a separate security review.
+
+He wanted to know whether the procedure could alter Sasuke's abilities, whether Orochimaru could interfere with the serum after it entered the hospital, and who would control the formulation.
+
+Sakura answered the questions she could.
+
+"The immediate goal is tissue regeneration. We cannot promise any other change."
+
+"What if it increases his chakra capacity?"
+
+"Then we'll observe that if it happens. We aren't approving the treatment on the assumption that it will."
+
+Kakashi looked at Sasuke.
+
+"If the procedure succeeds, the village may treat the result as a change in the balance of power."
+
+"That is the village's concern," Sasuke replied. "The decision about my body is mine."
+
+Kakashi nodded.
+
+"I agree. The security team will control access to the serum and the treatment room. They will not control your consent."
+
+Ren looked at the report.
+
+"If it works, he could regain more than an arm."
+
+Sasuke turned toward him.
+
+"You mean the clan would gain a stronger chief."
 
 "I mean you would regain something you lost."
 
-"Both can be true. Only one is my reason to accept."
+"Both may be true. Only one is my reason to accept."
 
 The distinction settled over the room.
 
-Naruto arrived late, carrying a stack of mission reports he had been asked to deliver to Kakashi. He stopped when he saw the medical documents.
+Naruto arrived late, carrying a bundle of mission reports. He stopped when he saw the documents.
 
-"Is this about Sasuke's arm?"
+"Still talking about the arm?"
 
-"Yes," Sakura said.
+"Still talking about the treatment," Sakura replied.
 
-Naruto looked at Sasuke. "You thinking about doing it?"
+Naruto set the reports down.
+
+He looked at Sasuke.
+
+"You thinking about doing it?"
 
 "I'm thinking."
 
-"That's new."
+"That's a change."
 
-Sasuke's eye narrowed.
+Sasuke narrowed his eye.
 
-Naruto held up a hand. "I'm not making fun of you. I'm saying you usually decide before the rest of us know there's a question."
+Naruto raised both hands. "I'm not making fun of you. I just remember when you'd decide something and tell everyone after."
 
 "Would you prefer I decide without hearing the risks?"
 
-"No." Naruto set the reports down. "I just don't want you refusing because you think you have to prove you can live with it. And I don't want Ren pushing you because he thinks the clan needs you fixed."
+"No." Naruto leaned back against the desk. "I just don't want you refusing because you think you have to prove you can live with it. And I don't want Ren pushing you because he thinks the clan needs you fixed."
 
-Ren's gaze sharpened. "I am not....."
+Ren's expression tightened.
+
+"I'm not..."
 
 "You're both doing it," Naruto said. "One of you is trying to carry everything alone. The other is trying to carry him."
 
 Sakura looked away to hide a brief smile.
 
-Sasuke did not respond. Naruto picked up the mission reports and handed them to Kakashi.
+Sasuke did not respond.
+
+Naruto picked up the reports again.
 
 "That's all I had to say."
 
-The next several days were spent reviewing the evidence. Sakura questioned Orochimaru through a secure channel. He answered some questions in detail and dismissed others as premature. She rejected two assumptions in his model and requested clarification on the expected interaction between the regenerative cells and Sasuke's existing chakra network.
+He left before the discussion could turn into an argument.
 
-The first technical conference took place over a secure communication seal. Sakura sat at the consultation table with the report, a blank sheet, and two medical-nin who had agreed to help her check the formulation's assumptions.
+***
 
-Orochimaru appeared in the seal's projection with the same faint smile he had worn during Ren's visit.
+The revised formulation arrived the following week.
 
-"You're the one who has decided my work needs a second opinion."
+Sakura spent two days reviewing it with the medical team. She rejected one assumption, requested clarification on the carrier's interaction with Sasuke's chakra network, and added a monitoring plan that would let her track the regenerative response in stages.
 
-"I'm the one responsible for the patient," Sakura replied. "I need the concentration, the carrier, the expected sequence of tissue response, and the evidence supporting each step."
+The final report did not call the treatment safe.
 
-"Evidence is a generous word for preliminary research."
+It described what was known, what was inferred, and what remained unknown. It also listed the conditions under which Sakura would stop the procedure, even if that meant the arm was not fully restored.
 
-"Then label the preliminary research. Don't write an expected outcome as though it has already been demonstrated."
+She placed the report in front of Sasuke.
 
-Orochimaru's eyes narrowed with amusement. "You are very strict."
-
-"I am responsible for what happens after the serum enters his body. You are responsible for telling me what you made."
-
-The conversation lasted longer than Ren expected. Sakura rejected the idea that Sasuke's chakra reserves alone could be treated as a safeguard. She asked what signs would indicate uncontrolled regeneration and which observations were based on prior samples rather than projections.
-
-Orochimaru answered some questions directly. For others, he said the response could not be known until the formulation was tested in a compatible subject.
-
-"Then it remains an unknown," Sakura said. "We will not build the emergency plan around a guess."
-
-When the communication ended, one of the medical-nin looked at her notes.
-
-"Do you think he is hiding something?"
-
-"I think he likes being the only person in the room who knows the answer. That is not the same as proof that he is hiding something."
-
-She marked the unresolved points and sent the list to Kakashi for the next review.
-
-Orochimaru did not appreciate being corrected.
-
-That made Sakura more confident in the need for independent oversight.
-
-Kakashi asked for a separate security assessment before any treatment could be scheduled. He wanted to know whether the serum could alter Sasuke's abilities, whether Orochimaru could interfere with the process remotely, and who would control the formulation once it entered the hospital.
-
-Sakura answered the questions she could. She refused to speculate on the ones she could not.
-
-"If the treatment succeeds, Sasuke may regain capabilities that have been absent since the war," Kakashi said.
-
-"That is a possible outcome," Sakura replied. "The immediate goal is tissue regeneration. Any other effect must be observed rather than promised."
-
-Kakashi looked toward Sasuke. "You understand that a successful procedure may attract attention."
-
-"I already attract attention."
-
-"More than you do now."
-
-"Then the village can decide how to respond when there is something real to respond to."
-
-Kakashi accepted the answer. He did not approve the procedure yet. He approved the continued review and arranged for the medical team to control access to the serum.
-
-Ren spent the time helping with the district inventory. He carried boxes, repaired a damaged shelf, and sat with the clerk while she compared old property numbers against the village records. The work was slow and physical. It gave him something to do with his hands when he wanted to ask Sasuke whether he had made a decision.
-
-At the end of the week, Sakura placed a revised report on the table.
-
-"I am not calling this safe," she said. "I am saying the risks are better characterized than they were. We can design monitoring and emergency measures. We still cannot guarantee the outcome."
-
-Sasuke read the report.
+"I am not recommending that you take the serum," she said. "I am saying we now have enough information to make a decision about whether the risk is worth considering."
 
 "What happens if I refuse?"
 
-"Then we continue with rehabilitation and adapt your care to the arm you have."
+"We continue rehabilitation. You adapt to the arm you have. There is no penalty."
 
 "And if I accept?"
 
-"We prepare. You decide when you understand the remaining uncertainty. I will supervise the procedure, but I will stop it if the response becomes uncontrollable."
+"We prepare a controlled procedure. I lead it. Orochimaru provides technical consultation, but he does not administer the serum. You can withdraw consent before we begin."
+
+Sasuke read the report.
+
+Ren stood by the window, saying nothing.
+
+Sakura watched Sasuke finish the final page.
+
+"Do you understand the remaining risks?"
+
+"Yes."
+
+"Do you understand that we may have to stop before the arm is complete?"
+
+"Yes."
+
+"Then take the time you need."
 
 Sasuke folded the report.
 
-"Then I need time."
+"I will."
 
-Ren nodded.
+Ren did not ask how long.
 
-For the first time, he did not ask how much.
+He had learned that a possibility was not the same as permission.
+
