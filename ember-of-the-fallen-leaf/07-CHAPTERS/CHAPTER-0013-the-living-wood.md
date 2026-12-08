@@ -196,4 +196,49 @@ It moved again, barely.
 
 Sasuke watched it with an expression Ren could not read.
 
+Sakura did not let the room turn into a celebration.
+
+She checked the circulation again, recorded the colour and temperature of the new tissue, and ordered continued monitoring. The second medic moved the emergency equipment closer. The container was sealed and removed for controlled storage.
+
+Ren waited until Sakura finished before speaking.
+
+"Can I stay?"
+
+"You can sit. You cannot touch the arm, and you cannot ask him to move it."
+
+Ren pulled a chair beside the bed.
+
+Sasuke's eyes closed. The strain had left him pale, and each breath came carefully.
+
+A while later, the door opened and Naruto entered with a paper bag.
+
+"I brought food."
+
+Sakura looked at the bag. "He cannot eat that yet."
+
+"I brought it for everyone."
+
+"Then everyone can wait."
+
+Naruto set the bag on the counter and looked at Sasuke. "You still with us?"
+
+Sasuke opened one eye. "Unfortunately."
+
+Naruto's grin appeared and vanished quickly. He looked at the restored arm, then at the monitoring seals.
+
+"Does it hurt?"
+
+"Yes."
+
+"Can you feel your fingers?"
+
+"Yes."
+
+"Then I'll stop asking."
+
+Sakura gave Naruto a brief nod. He had understood when to leave the questions alone.
+
+The room settled again. Ren remained beside the bed, watching the rise and fall of Sasuke's breathing. He had wanted the arm restored so badly that he had imagined the moment as an ending.
+
+It was not an ending. It was a patient under observation, a medical team refusing to relax too soon, and a man who had chosen a risk now waiting to learn what that choice had cost him.
 The clan had gained nothing yet. Sasuke had gained a possibility, and the work of learning how to live with it was only beginning.
