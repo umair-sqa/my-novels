@@ -2,7 +2,7 @@
 
 <small>Expanded sequence revision v0.5 · Author review draft · Unapproved</small>
 
-The treatment room had been prepared before dawn.
+A week after Sasuke signed the consent form, the treatment room was prepared before dawn.
 
 Sakura checked the equipment herself. A second medical-nin reviewed the monitoring seals, while a third confirmed the emergency supplies. Orochimaru's serum remained inside a sealed container on the metal tray.
 
