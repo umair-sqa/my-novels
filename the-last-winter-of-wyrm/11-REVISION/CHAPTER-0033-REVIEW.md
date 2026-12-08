@@ -55,3 +55,41 @@
 
 ## Scope
 This is a single-chapter review, not a batch or full-novel reassessment. Editorial and serial-readiness verdicts are separate. No target platform, release cadence, or reader analytics were supplied; platform fit and actual retention are unknown.
+
+## Chapter-level Web Novel scorecard
+
+**Metadata:** Chapter scope only; grounded draconic fantasy / natural-history chronicle; audience, platform, language, and release cadence not supplied. Platform fit is **Unknown**. No reader analytics supplied.
+
+**Separate verdicts**
+- **Editorial quality:** Strong for this developmental draft, with a low-severity repetition watchpoint.
+- **Serial-readiness:** Promising; the chapter delivers a small new resource observation and a changed exit state, but the broader food-security arc remains unresolved.
+- **Platform-specific fit:** Not assessed.
+
+| Dimension | Score | Evidence and reader-facing impact | Confidence / priority |
+|---|---:|---|---|
+| Opening promise and positioning | N/A | Not assessable from one middle chapter | N/A |
+| First-chapter engagement | N/A | Outside scope | N/A |
+| Early-chapter promise validation | N/A | Outside scope | N/A |
+| Chapter value and progression | 7/10 | New post-rain wall-side food observation; one small capture changes the resource record without solving hunger | Medium / preserve |
+| Momentum and rhythm | 6/10 | A second small-creature feeding after Chapter 28 risks a repeated reward shape if continued | Medium / watch |
+| Chapter endings and hooks | 7/10 | Ends on a modest discovery and unresolved food need rather than a forced cliffhanger | Medium / preserve |
+| Genre-specific reward loop | N/A | This is not progression-system fiction | N/A |
+| Character attachment and agency | 7/10 | Hunger motivates exploration; she waits, adapts after failure, and refuses unsafe forced access | Medium / preserve |
+| Payoff cadence and promise tracking | Unknown | Requires a wider chapter batch and promise ledger | Unknown |
+| Arc satisfaction | Unknown | Independent-range arc remains in progress | Unknown |
+| Reader comprehension and accessibility | 8/10 | Spatial approach, wall lip, and retreat are clearly staged | Medium / preserve |
+| Distinctiveness | 6/10 | Natural-history survival lens is distinctive; small-prey beats need variation | Medium / watch |
+| Long-form sustainability | Unknown | One chapter cannot establish long-range sustainability | Unknown |
+| Editorial craft and prose | 7/10 | Sensory details inform action; action remains restrained and legible | Medium / preserve |
+| Continuity and causal integrity | 8/10 | Rain aftermath and prior shelter state are respected; unknown ecology remains unknown | High / preserve |
+
+### Reader-risk hypotheses
+- **Low confidence / low-to-medium impact:** Another immediate small-creature capture could make food progression feel repetitive. Next chapter should change the survival question or resource scale, not repeat a nearly identical capture.
+- **Low confidence / low impact:** The post-rain exposure of creatures may invite an ecological explanation. Keep the mechanism open until repeated observations support one.
+
+### Promise / payoff update
+| Promise / question | Introduced | Latest status | Reader effect |
+|---|---|---|---|
+| Independent food security | Chapters 20 onward | One small Chapter 28 insect feeding and one separate tiny Chapter 33 capture; no reliable supply | Progress is visible but still precarious |
+| Runnel reliability | Chapter 20 | Not visited after Chapter 32 rain; source and quality unknown | Maintains a practical unresolved need |
+| Temporary shelter suitability | Chapter 20 | One shower and one wind condition observed; not a proven den | Shelter remains provisional |
