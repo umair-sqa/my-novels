@@ -6,7 +6,7 @@ The noodle shop owner had stopped asking whether Ren wanted the usual.
 
 He simply set the bowl down when Ren reached the counter.
 
-The first time Ren had come there, the man had watched the two guards behind him and asked Naruto whether the stranger was allowed to eat inside. Now he only pointed at the empty seat beside Sasuke.
+The first time Ren had come there, the owner had looked past him at the guards before asking how many bowls they wanted. Now he only pointed at the empty seat beside Sasuke.
 
 "You're late today."
 
@@ -144,7 +144,7 @@ At the corner near the old Academy, Iruka stood with two students carrying a sta
 
 "Good evening," Ren replied.
 
-One of the students looked at his eyes, then at the Uchiha crest on his sleeve.
+One of the students looked at his eyes, then at Sasuke.
 
 "Are you the one who can fly?"
 
