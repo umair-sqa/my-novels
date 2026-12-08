@@ -1,143 +1,137 @@
-# Chapter 6: The Ashes Beneath the Archive
+# Chapter 6: The District Without Voices
 
-<small>Draft v0.1 · Unapproved · For author review</small>
+<small>Draft v0.2 · Structural rewrite · Unapproved</small>
 
-The first morning in Konoha began with paperwork.
+The first visit to the Uchiha district was delayed twice.
 
-Ren sat across from a clerk in the temporary Hokage administration building while a stack of forms grew between them. The clerk had asked for his name, birthplace, age, family registration, known relatives, and the name of the village that had trained him.
+The first time, the medical team refused to clear Ren for the walk. The second, the audit captain postponed the inspection because the village's property office had not supplied the original boundary records.
 
-Ren had answers for only some of those questions.
+By the time the escort arrived, Ren had begun to suspect that the district would be easier to enter if he broke through another wall.
 
-"Birthplace?" the clerk repeated.
+He kept that thought to himself.
 
-"The Uchiha district."
+Sasuke waited beside the gate with Kakashi and a clerk carrying a stack of inventory forms. He wore a plain dark cloak. The empty sleeve had been pinned neatly against his side.
 
-"That is not a village."
+"You're late," Sasuke said.
 
-"It is where I was born."
+"The village is thorough."
 
-The clerk glanced at the form, then at the ANBU standing beside the door. The masked shinobi offered no assistance.
+"The village is cautious."
 
-"Training affiliation?"
+"Those are not always different things."
 
-"Temple of the Sun."
+Sasuke gave him a brief look, then turned toward the gate.
 
-"Location?"
-
-"Beyond the southern sea. I cannot give you a country name."
-
-The clerk sighed and wrote *unverified* in the margin.
-
-Ren watched the brush move. He had crossed an ocean to reach this village, fought Naruto Uzumaki beneath its streets, and agreed to remain under the Hokage's supervision. Yet a missing birthplace was apparently the detail that threatened to stop everything.
-
-When the session ended, Kakashi met him in the corridor.
-
-"Your registration will take time," the Hokage said.
-
-"I noticed."
-
-"Most people do not arrive through a roof."
-
-"Most people are not told their clan's last heir is about to be executed."
-
-Kakashi's visible eye curved slightly.
-
-"Fair enough. The audit team is ready. Sasuke asked to accompany you."
-
-Ren looked toward the courtyard. Sasuke waited beside a pair of ANBU. His expression gave away nothing.
-
-They travelled to the Uchiha district under escort.
-
-The gates had been sealed after the massacre. The clan crest remained above the entrance, its red and white fan faded beneath years of dust. The hinges resisted when the guards opened them.
+The hinges groaned when the guards opened them.
 
 Ren stepped through.
 
 The silence was immediate.
 
-No children ran between the houses. No voices drifted from the training grounds. The street was empty except for weeds pushing through cracks in the paving stones.
+No children ran between the houses. No voices drifted from the training grounds. The street was empty except for weeds pushing through cracks in the paving stones. The clan crest remained above the entrance, its red and white fan faded beneath years of dust.
 
-He had imagined returning many times. In those memories, he had always been alone. He had not expected the place to feel so crowded with everything that was missing.
+Ren had imagined returning many times. In those memories, the district had been full of people who recognized him. He had not imagined how much space the absence would occupy.
 
-Sasuke stopped beside him.
+A worker carrying a tool box crossed the street and stopped when he saw them.
 
-"Do you remember it?"
+"Are we supposed to clear the houses today?" he asked the clerk.
 
-"Some of it."
+"Only the structures listed on the first inspection sheet. Do not remove personal effects."
 
-Ren looked toward a narrow lane.
+The worker looked toward Ren. "We were told the district was abandoned."
 
-"I remember running there. I remember the smell of food from the houses. I remember the riverbank."
+"It was not abandoned," Ren said.
 
-He did not say that he remembered the night it all ended.
+The man shifted the tool box. "I meant nobody lived here."
 
-The audit team began opening the nearest buildings. They recorded structural damage, missing fixtures, and signs of unauthorized entry. A Root seal was found beneath the floor of one residence. Another building contained an empty weapons cabinet with the locks cut away.
+Sasuke answered before Ren could. "Then say that."
 
-Ren followed the team into the archive hall.
+The worker flushed. "Understood."
 
-The shelves were still standing, but many had been stripped. Dust covered the floor. Several scroll cases remained behind a secondary seal, their labels written in an older hand.
+He moved on.
 
-Sasuke examined the register.
+Ren watched him go. "You don't have to correct every person."
 
-"These were not listed in the village inventory."
+"I know."
 
-"Then they were hidden."
+"Then why?"
 
-"Or overlooked."
+"Because words become records. Records become excuses."
 
-Ren looked at him.
+They began at the nearest residence. The clerk read the property number while the audit captain checked the outer wall. Ren entered only after the structure was declared safe.
 
-"Does that distinction matter?"
+A low table stood in the front room. A child's wooden toy lay beneath one side, protected from the worst of the dust by a fallen cloth. The kitchen shelves were empty. The courtyard had been overtaken by weeds.
 
-"It matters if you intend to accuse someone."
+Ren picked up the toy.
 
-Ren held his reply. Sasuke was right. The archive needed to be recovered, not turned into another battlefield.
+He did not recognize it.
 
-At the back of the hall, a narrow cabinet stood behind a collapsed shelf. Its lock had rusted, but the sealing formula around it remained active.
+"Record it," he said.
 
-The audit captain approached.
+The clerk wrote a line on the inventory sheet. "Owner unknown."
 
-"We should wait for the sealing corps."
+"Not owner. Household."
 
-Ren crouched before the cabinet.
+She paused, then corrected the wording.
 
-The formula was old, but its structure was familiar. It did not drain energy. It responded to a specific chakra signature.
+Sasuke watched from the doorway.
 
-Sasuke placed two fingers against the outer inscription.
+They moved through three more houses. Some had been maintained. Others had been stripped of furniture and fittings. In one, the family shrine had been removed but the outline of its frame remained on the wall. In another, the roof had been repaired with timber that did not match the original construction.
 
-The seal flickered.
+The clerk recorded each discrepancy.
 
-A small compartment opened with a dry click.
+At the archive hall, the audit captain stopped them at the entrance.
 
-Inside lay a thin bundle of documents wrapped in dark cloth. The top sheet carried the Uchiha crest and a date from the Warring States period.
+"This section remains under village seal until the joint review panel is formed."
 
-Ren unfolded it carefully.
+Ren looked at the closed doors. "The compact grants access to surviving clan records."
 
-Most of the writing had faded. One name remained clear.
+"It grants access through the agreed process. The seal was renewed last year. I cannot remove it on my own authority."
 
-**Hikari Uchiha.**
+Sasuke stepped forward. "Then record the refusal and the reason."
 
-Sasuke leaned closer.
+The captain hesitated.
 
-"Do you know that name?"
+"That is all?" Ren asked.
 
-"No."
+"For today," Sasuke said. "We need a record of what is withheld before we can challenge it."
 
-The document contained a brief reference to a sealed chamber, but the location had been written in a separate notation. Someone had marked the record with a warning and then hidden it behind the cabinet's seal.
+Ren looked at the doors again. He wanted to burn the seal away. He wanted to walk through the archive and put every scroll back where it belonged. Instead, he watched the clerk write the captain's explanation into the register.
 
-Ren read the final line twice.
+It felt like losing slowly.
 
-*Do not open the chamber without understanding why she was placed inside.*
+At midday, they stopped beside the old training ground. A maintenance crew was replacing a section of fencing. One of the workers had brought lunch wrapped in cloth. He offered a portion to the clerk, who declined, then looked toward Ren.
 
-The archive hall seemed colder.
+"Do you want some?"
 
-Sasuke folded the paper.
+Ren hesitated.
 
-"We will need the rest of the record."
+The food was ordinary rice and vegetables. There was no ceremony in the offer. The man was simply eating and had brought more than he needed.
 
-Ren looked at the empty shelves.
+"Thank you," Ren said.
 
-"Then we find it."
+He sat on the low wall and ate.
 
-For the first time since entering the district, the silence no longer felt like an ending.
+Sasuke remained standing until the worker offered him a portion too. After a moment, he accepted.
 
-It felt like a question.
+The clerk checked the next sheet. "We can finish the southern row today. The eastern houses will need structural inspection."
+
+"Then we'll return," Ren said.
+
+The audit captain glanced at him. "You don't need to attend every inspection."
+
+"I do if the inventory is supposed to be accurate."
+
+"That will slow the process."
+
+"Then the process will be accurate more slowly."
+
+Sasuke's mouth shifted, almost a smile.
+
+They left the district before dusk. At the gate, Ren looked back once. The houses had not changed. The toy had been logged, the archive remained sealed, and the workers had returned to repairing the fence.
+
+Nothing had been restored.
+
+But the village had begun recording what it had taken responsibility for, and Ren had begun learning the difference between patience and surrender.
+
+He would return tomorrow.
