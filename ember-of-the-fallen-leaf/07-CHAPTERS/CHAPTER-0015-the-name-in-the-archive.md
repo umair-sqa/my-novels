@@ -2,7 +2,7 @@
 
 <small>Draft v0.2 · Structural rewrite · Unapproved</small>
 
-The name appeared on a page that had been catalogued twice and understood neither time.
+By the following spring, Sasuke could use his restored arm through a full day of ordinary work, though strenuous training still left it aching. The archive project had continued through the intervening months, one damaged register at a time.\n\nThe name appeared on a page that had been catalogued twice and understood neither time.
 
 Ren found it while reconciling the damaged Warring States register with the newer inventory. The first clerk had marked the page as a list of sealed weapons. The second had filed it under disputed clan property. Neither note explained the symbol beside the name.
 
