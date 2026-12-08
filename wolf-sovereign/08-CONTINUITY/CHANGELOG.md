@@ -1,3 +1,12 @@
+## 2026-12-08 — REV-10 active manuscript and pipeline reconciliation
+
+- Added `10-ARCHIVE/reviews/REV-10_main-branch-manuscript-and-pipeline-reconciliation.md`.
+- Re-inspected active Story Book, rules, outline, character/world records, six active chapters, continuity files, archive pipeline configuration, author decisions, chapter plans/drafts/reports/reviews, and rank/progression proposals.
+- Confirmed active manuscript remains Chapters 1–6; Chapters 7–11 are archived candidates, not promoted chapters.
+- Confirmed AD-1/AD-2 authorize the default/full-gate workflow only for Chapters 7–9. Chapter 10 lacks the remaining full-gate evidence; Chapter 11 v3 has only a focused elapsed-time regression check; Chapter 12 has no current authorization from those decisions.
+- Applied the writing and review prompt-book progression, outline, scene, drafting, continuity, worldbuilding, evidence/severity, pacing, magic-system, and serial-batch methods.
+- No prose, canon, Story Book, outline, or chapter plans changed. No candidate was promoted.
+
 ## 2026-12-08 — REV-7 chapter dependency and authorization audit
 
 - Added `10-ARCHIVE/reviews/REV-7_chapters-7-12-dependency-and-authorization-audit.md`.
