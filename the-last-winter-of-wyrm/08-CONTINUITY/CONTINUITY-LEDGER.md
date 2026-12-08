@@ -1,7 +1,7 @@
 # Continuity Ledger — Family Childhood Rebuild
 
 **Authority:** Revised Story Bible, Dragon Biology, Storytelling Bible, and on-page manuscript  
-**Current manuscript scope:** Rebuilt Chapters 1–20 and accepted continuation Chapters 21–24  
+**Current manuscript scope:** Rebuilt Chapters 1–20 and accepted continuation Chapters 21–26  
 **Status:** Chapters 11–20 developmental second pass complete; first-twenty gate PASSED 2026-12-08; Chapter 21 developmental draft accepted with no material defects
 
 ## Current canon
@@ -152,3 +152,4 @@ The former Chapter 22 and former Chapters 23–58 have been moved to 10-ARCHIVE 
 - No new injury, food intake, drinking event, den, defended range, reliable water, or new flight capability is established.
 - Route passability is confirmed only under the conditions shown; weather-dependent safety and fauna traffic remain unknown.
 - Full state: 08-CONTINUITY/CHAPTER-0025-STATE.md; review: 11-REVISION/CHAPTER-0025-REVIEW.md.
+\n\n## Chapter 26 update\n- The protagonist remains about eleven and within walking/climbing capability; no new flight milestone.\n- The temporary overhang remains the chosen rest place. A higher recess is a candidate, not a den.\n- A tilted slab shifted grit under load and was avoided. The rear crack's destination and structural stability remain unknown.\n- No prey or water was obtained in Chapter 26. Hunger and water reliability remain active constraints.\n
