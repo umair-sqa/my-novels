@@ -23,3 +23,8 @@ Chapter 30, *Shelter from the Turning Wind*, is drafted and accepted with minor 
 ## Current continuation — Chapter 31
 
 Chapter 31, *A Trail Across the Scree*, is drafted and accepted with minor watchpoints. After the wind weakens, the protagonist takes the upper route and observes incomplete paired impressions, a short drag mark, and a faint animal scent on a sloping shelf. The marks lead toward a pale fan of loose scree. A fragment shifts beneath her forefoot, so she withdraws rather than follow an unsafe slope. The track-maker remains unidentified; no prey is captured. She returns toward the broken block. Food security, water source/reliability, permanent shelter, and defended territory remain unresolved. Do not identify the animal or treat the scree as traversable without new evidence.
+
+
+## Current continuation — Chapter 32
+
+Chapter 32, *Rain at the Mouth*, is drafted and accepted with minor watchpoints. Rain crosses the lower western escarpment shelf. The protagonist returns to the temporary overhang by the known wall-side route, observes runoff crossing the lowest part of its entrance, and finds the deeper resting hollow damp but not visibly flooded during this one shower. She waits rather than descend to the runnel over wet footing. No food or water is acquired. The overhang offers limited protection from direct rain under this observed condition only; it is not a proven storm shelter or permanent den. Runnel source, quality, and reliability remain unknown; food security and defended territory remain unresolved.
