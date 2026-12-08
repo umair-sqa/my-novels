@@ -1,7 +1,7 @@
 # Continuity Update — Rebuilt Chapters 0002–0020
 
 **Coverage:** CR 612–623; hatching to approximately age 11  
-**Status:** Chapters 11–20 developmental second pass complete 2026-12-08; consolidated first-twenty regression review PASSED with survival-only scope restrictions  
+**Status:** Chapters 11–20 developmental second pass recorded complete 2026-12-08; historical consolidated review PASSED WITH SCOPE RESTRICTIONS; current operational gate NOT PASSED / HOLD per latest author instruction  
 **POV:** Close third-person, limited to the protagonist throughout
 
 ## Chapter outcomes
@@ -65,3 +65,8 @@
 ## Review gate — 2026-12-08
 
 Continuous review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`. **Gate PASSED WITH SCOPE RESTRICTIONS.** Chapters 11–20 have received a developmental second pass; consolidated regression, broad-scale atlas cross-check, and operational growth/flight handoff are recorded in the review. Chapter 21 may proceed only within the survival-first envelope.
+
+
+## Current operational gate hold — 2026-12-08
+
+The prior consolidated review result is retained as historical evidence. The latest author instruction explicitly sets the current first-twenty gate to NOT PASSED. No Chapters 21–40 are authorised until a fresh regression and matching verdict are recorded in the review, active blueprint, this state record, and expansion status. This hold is procedural and does not alter the on-page injury, hatchling, chronology, or capability facts above.
