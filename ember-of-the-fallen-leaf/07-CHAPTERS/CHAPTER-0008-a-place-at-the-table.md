@@ -1,62 +1,64 @@
 # Chapter 8: A Place at the Table
 
-<small>Draft v0.3 · Scene expansion · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
-Sakura refused to let Sasuke leave the hospital until she had checked his blood pressure, reviewed the old injury notes, and confirmed that the long period of confinement had not created a problem he was ignoring.
+By the time they left the restaurant, Naruto had eaten enough for two people and complained that the portions were smaller than he remembered.
 
-Sasuke endured the examination with the patience of someone who had already decided it was unnecessary.
+"They're the same size," Sakura said.
 
-Naruto sat on the counter and offered unhelpful commentary.
+"Then I must be hungrier."
 
-"He's always like this," he told Sakura. "You should see him when he has a fever."
+"You ordered three bowls."
 
-"I can hear you," Sasuke said.
+"Exactly."
 
-"That's why I said it."
+Sasuke walked beside them, carrying the folded copy of his pardon inside his cloak. He had said little during the meal. Naruto had filled most of the silences, sometimes with stories from the war, sometimes with complaints about Kakashi's paperwork. Sakura corrected him whenever he exaggerated.
 
-Sakura finished writing. "You can go. But if you ignore the follow-up appointment, I'll come find you."
+Ren listened.
 
-"Understood."
+He was still learning which parts of Naruto's conversation required an answer and which only required him to let the story finish.
 
-"That wasn't a request."
+At the edge of the market street, Naruto slowed.
 
-"I understood that too."
+"So, what now?"
 
-Ren waited outside the examination room. He had expected the pardon to feel larger. Instead, the afternoon had been filled with paperwork, medical questions, and Naruto arguing about lunch.
+Sasuke looked toward the eastern quarter.
 
-When Sasuke emerged, Sakura handed him a small packet of instructions.
+"The district."
 
-"Keep these."
+Naruto's expression fell slightly. "You really don't know how to take a day off."
 
-"I know how to read."
+"I've had enough days off."
 
-"Then it should be easy."
+"You've had days in a cell."
 
-Naruto laughed. Sasuke gave him a look.
+"Those were not days off."
 
-They returned to the Uchiha district near sunset. The gate remained open now, though the outer seal inspection was not complete. Workers were finishing repairs along the main path. A pair of children from a nearby street had stopped to watch them carry timber into one of the empty houses.
+Naruto looked at Ren, as if asking him to intervene.
 
-One of them pointed at Sasuke.
+Ren considered it. "The district will still be there tomorrow."
 
-"Is that the Uchiha?"
+Sasuke glanced at him.
 
-The other whispered something.
+Ren amended, "But I suppose you want to see it."
 
-Sasuke kept walking.
+"I want to see what has changed."
 
-Ren slowed. "You could tell them."
+Naruto sighed. "Fine. But if we're going there, we're bringing food. I'm not eating another meal in that hospital."
 
-"Tell them what?"
+Sakura folded her arms. "You are not in charge of the menu."
 
-"That you're the Clan Chief."
+"Nobody said I was."
 
-"They can learn it when it matters."
+"You were about to."
 
-The children went back to watching the workers.
+***
 
-At the compound, the clerk had arranged a simple meal in the courtyard. There were no banners, no formal guests, and no speech prepared. Kakashi had sent a note saying he would come if his meeting ended in time. Sakura had been invited, though Ren did not know whether she would accept. Naruto had invited himself.
+The district gate stood open.
 
-The food had been brought from a nearby restaurant. Rice, grilled fish, vegetables, and a large pot of soup sat on a low table. Someone had placed a small vase of flowers near the wall.
+The workers had finished repairing one section of the main path, and a pair of lanterns had been hung near the entrance. The light was uneven, but it reached farther than the old guard lamps had.
+
+Maki had arranged a simple meal in the courtyard. There were no banners or formal guests. A low table held rice, grilled fish, vegetables, and a pot of soup. Someone had placed a small vase of flowers near the wall.
 
 Ren looked at it.
 
@@ -68,39 +70,79 @@ Naruto raised a hand. "Me."
 
 "They're flowers. They're allowed."
 
-Sasuke sat at the table. For a moment, he looked as if he might stand again and leave. Then he reached for a bowl.
+Sasuke sat at the table. For a moment, he seemed uncertain where to put himself. There were no guards to one side of him and no official asking when he would return to his room. He pulled a bowl closer and began eating.
 
-Naruto began talking about an argument with a shopkeeper. Sakura arrived halfway through the story and corrected three details. Kakashi came later, apologizing for being late and accepting a bowl without removing his flak jacket.
+Naruto noticed, but wisely said nothing.
 
-The conversation wandered. Naruto complained about the hospital food. Sakura asked Kakashi whether the council had approved the revised audit language. Kakashi said the review panel still needed a neutral specialist. Ren described the argument over the archive seal, and Sasuke explained why the clerk had been right to record the refusal rather than break it.
+Maki brought out another dish and greeted Sasuke with a formal bow.
 
-"That sounds painfully slow," Naruto said.
+"Uchiha-sama. The kitchen is not finished, but we thought you might want to eat here."
 
-"It is," Ren replied.
+"Thank you, Maki."
 
-"Then why are you smiling?"
+She looked toward Ren. "And you, Clan Elder."
 
-Ren realized he was.
+Ren still found the title strange when someone else used it.
 
-He looked down at his bowl. "I don't know."
+"Thank you."
 
-Sakura noticed the bandage around his wrist. "Are you still having the chest episodes?"
+Maki returned to the kitchen.
 
-"One. It passed."
+Conversation came slowly at first. Naruto complained about the restaurant. Sakura told him that he had ordered too much. Kakashi arrived late, apologized, and took the only empty place.
 
-"That isn't an answer."
+He had left his Hokage hat behind. Ren noticed the difference more than he expected.
 
-"It is the only one I have."
+"How is the review of the massacre records proceeding?" Sasuke asked.
 
-"Then you need a proper assessment. Not a guess."
+Kakashi set down his chopsticks.
 
-Ren nodded. He had learned that arguing with Sakura about medical questions was a waste of energy.
+"The first casualty lists and council summaries have been released. The sealed directive is still under review."
 
-A worker appeared at the courtyard entrance carrying the repaired door panel from the eastern house. He stopped when he saw the gathering.
+"By whom?"
+
+"The records authority and my office. The cross-reference Maki found doesn't identify the original storage location yet."
+
+Ren looked up. "How long?"
+
+Kakashi did not pretend to know.
+
+"I'll ask for an update tomorrow. I won't give you a date I can't keep."
+
+Ren appreciated the answer more than he wanted to.
+
+Sakura asked about the medical report from the previous day's assessment. Ren told her the chest pressure had not returned. She looked unconvinced, so he added that he had not flown or used high-output techniques.
+
+"Good," she said. "Keep doing that."
+
+Naruto leaned toward Sasuke.
+
+"See? You can follow instructions."
+
+Sasuke looked at him. "You should try it."
+
+"I follow instructions."
+
+Sakura made a small sound.
+
+"Most of the time," Naruto corrected.
+
+Kakashi listened with the quiet amusement of someone who had heard the same argument many times.
+
+The meal continued. For a while, the conversation stayed away from tribunals, old records, and the people who had made decisions about the Uchiha. Naruto told a story about getting lost during a reconstruction patrol and ending up at a supply depot where the workers mistook him for a delivery runner. Sakura corrected the details again. Sasuke pointed out that Naruto had left out the part where he had carried the wrong crate to the wrong district.
+
+"That was one time."
+
+"Three times," Sakura said.
+
+Ren found himself smiling.
+
+He did not know the story, but he could follow the rhythm of it. They had known each other long enough to argue without needing to explain why. Their familiarity did not mean they agreed. It meant the disagreement had somewhere to go.
+
+A worker appeared at the courtyard entrance carrying a repaired door panel.
 
 "Sorry. I was told this could be delivered tonight."
 
-Sasuke pointed to the storage room. "Set it inside. The left wall is clear."
+Sasuke pointed toward the storage room. "Set it inside. The left wall is clear."
 
 The worker shifted the panel against his shoulder. "It's heavier than it looks."
 
@@ -116,7 +158,7 @@ They lifted the panel together. Ren took more of the weight than necessary, and 
 
 Ren eased his hold.
 
-"Better," the worker said.
+"Better."
 
 When they returned, Naruto had taken the last piece of fish.
 
@@ -130,11 +172,11 @@ When they returned, Naruto had taken the last piece of fish.
 
 Sakura pushed a small plate toward Ren without comment.
 
-The exchange was so ordinary that Ren almost missed the feeling it left behind. No one had asked him what he was doing there. No one had demanded that he prove his name. For a little while, he had simply been a person helping move a door.
+The exchange was so ordinary that Ren almost missed the feeling it left behind. No one had asked him to prove his name. No one had demanded that he explain the Temple or the fire. For a little while, he had simply been a person helping move a door.
 
-After the meal, Naruto challenged Sasuke to a short spar in the courtyard. Sasuke refused. Naruto insisted that he had only meant a light exchange. Sakura told both of them that if either returned to the hospital with an avoidable injury, she would personally make their recovery unpleasant.
+After the meal, Naruto challenged Sasuke to shogi. Sasuke refused. Naruto insisted that he had only meant a quick game. Sakura said she would leave if either of them tried to turn the evening into a competition.
 
-They settled for a game of shogi.
+They played anyway.
 
 Ren watched from the edge of the veranda. Sasuke moved with one hand, slower than he might have before. Naruto made a careless opening and lost a piece almost immediately.
 
@@ -144,7 +186,7 @@ Ren watched from the edge of the veranda. Sasuke moved with one hand, slower tha
 
 "You're not."
 
-Naruto leaned over the board. "You know, you could pretend to be gracious."
+Naruto leaned over the board. "You could pretend to be gracious."
 
 "I could."
 
@@ -164,31 +206,43 @@ Ren looked across the courtyard. Sasuke was explaining a move to Naruto, who was
 
 "I thought it would feel like coming home."
 
-Kakashi followed his gaze. "Maybe home is not a place that recognizes you immediately. Maybe it is a place you have to help make livable."
+Kakashi followed his gaze. "Maybe home isn't something that recognizes you immediately. Maybe it's something people make, a little at a time."
 
 Ren considered that.
 
-A worker crossed the courtyard carrying a repaired door panel. He asked where it should be stored. Sasuke pointed toward the eastern room. The worker nodded and went on.
+The worker crossed the courtyard again, carrying a box of fittings. He asked Sasuke where they should be stored. Sasuke pointed toward the eastern room. The worker nodded and went on.
 
-No one bowed. No one announced the restoration of the clan.
+No one bowed. No one announced that the clan had returned.
 
 The work continued.
 
-When the gathering ended, Sakura helped the clerk pack the remaining food. Naruto left with Kakashi, still arguing about the shogi game. Sasuke remained on the veranda.
+When the gathering ended, Sakura helped Maki pack the remaining food. Naruto left with Kakashi, still arguing about the shogi game. Sasuke remained on the veranda.
 
 Ren stood beside him.
 
-"You should have stayed in the hospital longer," Ren said.
+"How does it feel?" Ren asked.
 
-"I was there long enough."
+Sasuke looked at him. "What?"
 
-"That is not what Sakura said."
+"Being out."
 
-"Sakura says many things."
+Sasuke considered the question.
 
-Ren glanced at the empty sleeve. "I want to help with your arm."
+"Different."
 
-Sasuke looked toward the courtyard. "Then help me find out what is possible. Don't decide what I should accept."
+"Better?"
+
+"Yes."
+
+Ren waited, but Sasuke offered nothing more.
+
+The empty sleeve was pinned neatly against his side. Ren noticed how his gaze followed the worker carrying the last box, then moved to the papers Maki had left on the table.
+
+"I want to help with your arm," Ren said.
+
+Sasuke did not look at him.
+
+"Then help me find out what is possible. Don't decide what I should accept."
 
 "I won't."
 
@@ -202,7 +256,7 @@ Sasuke nodded.
 
 Across the district, a hammer struck wood. The sound carried through the evening, steady and unremarkable.
 
-The clan was not restored. Its people were not back. The archive remained partly sealed, and the restitution process had only begun.
+The clan's people were not back. The archive remained partly sealed, and the questions about the massacre were still unanswered. The meal had not made the village innocent or the past easier to carry.
 
 But Sasuke was no longer in custody. There was food on the table, work waiting in the morning, and a place where the two surviving Uchiha could sit without being watched through a cell door.
 
