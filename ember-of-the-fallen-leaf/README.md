@@ -3,8 +3,8 @@
 - **Folder:** `ember-of-the-fallen-leaf`
 - **Status:** DRAFTING
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** Chapter 1 remains approved and unchanged. Chapters 3–4 are author-approved on the separate review branch `draft/ember-of-the-fallen-leaf-ch01-20`. Chapter 2 v0.3 is also author-approved, but the branch still contains a stale v0.2 copy because the exact approved text has not yet been synchronized. Chapters 5–20 have now been revised as v0.4 drafts for author review and remain unapproved. Nothing has been merged into `main`.
-- **Draft quality status:** The current author-approved chapters are 1 and 3–4. Chapter 2 v0.3 remains approved but unsynchronized. Chapters 5–20 have received a new continuity- and character-focused revision pass, using the source Story Book, current architecture, and the project-specific writing style. They are ready for author review, not manuscript approval. Further independent developmental, prose, and serial-readiness reviews remain outstanding.
+- **Current manuscript:** Chapter 1 remains approved and unchanged. Chapters 3–4 are author-approved on this review branch. Chapter 2 v0.3 is also author-approved, but the branch still contains a stale v0.2 copy because the exact approved text has not yet been synchronized. Chapters 5–20 v0.4 are unapproved source drafts under the superseded 20-chapter sequence. The active planning structure is now 29 chapters; remapping and new prose are in progress. Nothing has been merged into `main`.
+- **Draft quality status:** The current author-approved chapters are 1 and 3–4. Chapter 2 v0.3 remains approved but unsynchronized. The earlier Chapters 5–20 v0.4 pass is retained as source material, not a final chapter sequence. A 29-chapter architecture and relative chronology/ensemble ledger now replace the compressed 20-chapter plan. Chapters 5–29 must be remapped and drafted/revised in controlled batches; none are approved. Independent developmental, prose, and serial-readiness reviews remain outstanding.
 - **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
 
 ## Project files
@@ -12,8 +12,11 @@
 - [Approved Chapter 1](07-CHAPTERS/CHAPTER-0001-the-stray-spark.md)
 - [Approved Chapter 3](07-CHAPTERS/CHAPTER-0003-fire-and-lightning.md)
 - [Approved Chapter 4](07-CHAPTERS/CHAPTER-0004-the-truth-of-the-night.md)
-- [Chapters 1–20 Draft Register](11-REVISION/CH01-20-DRAFT-REGISTER.md)
-- [Chapters 5–20 Revision Handoff v0.4](11-REVISION/CH05-20-REVISION-HANDOFF-v0.4.md)
+- [Expanded 29-Chapter Architecture v0.1](11-REVISION/CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.1.md)
+- [Expanded 29-Chapter Draft Register v0.1](11-REVISION/CH01-29-EXPANDED-DRAFT-REGISTER-v0.1.md)
+- [Chronology and Ensemble Ledger v0.1](08-CONTINUITY/CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.1.md)
+- [Historical 20-Chapter Draft Register](11-REVISION/CH01-20-DRAFT-REGISTER.md)
+- [Historical Chapters 5–20 Revision Handoff v0.4](11-REVISION/CH05-20-REVISION-HANDOFF-v0.4.md)
 - [Continuity ledger](08-CONTINUITY/CONTINUITY-LEDGER.md)
 - [Chapter 1 revision and approval log](11-REVISION/CH01-REVISION-LOG.md)
 - [Ember Writing Style Guide v1.0](11-REVISION/EMBER-WRITING-STYLE-GUIDE-v1.0.md)
@@ -36,4 +39,4 @@ Use the [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book) and 
 
 ## Migration notes
 
-The active Chapter 1 is the author-approved version and remains unchanged. Chapters 3–4 are also author-approved and synced. Chapter 2 v0.3 has been approved in conversation, but its exact text still needs to replace the stale v0.2 repository copy. Chapters 5–20 are revised v0.4 drafts awaiting the author's review. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
+The active Chapter 1 is the author-approved version and remains unchanged. Chapters 3–4 are also author-approved and synced. Chapter 2 v0.3 has been approved in conversation, but its exact text still needs to replace the stale v0.2 repository copy. Chapters 5–20 v0.4 are historical, unapproved source drafts awaiting remapping into the expanded 29-chapter sequence. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
