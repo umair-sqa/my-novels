@@ -272,7 +272,7 @@ Naruto raised both hands. "I'm not making fun of you. I just remember when you'd
 
 Ren's expression tightened.
 
-"I'm not..."
+"I'm not....."
 
 "You're both doing it," Naruto said. "One of you is trying to carry everything alone. The other is trying to carry him."
 
