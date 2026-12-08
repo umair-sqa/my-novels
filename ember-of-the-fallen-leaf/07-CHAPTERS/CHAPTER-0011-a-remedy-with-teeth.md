@@ -148,6 +148,24 @@ Orochimaru did not appreciate being corrected.
 
 That made Sakura more confident in the need for independent oversight.
 
+Kakashi asked for a separate security assessment before any treatment could be scheduled. He wanted to know whether the serum could alter Sasuke's abilities, whether Orochimaru could interfere with the process remotely, and who would control the formulation once it entered the hospital.
+
+Sakura answered the questions she could. She refused to speculate on the ones she could not.
+
+"If the treatment succeeds, Sasuke may regain capabilities that have been absent since the war," Kakashi said.
+
+"That is a possible outcome," Sakura replied. "The immediate goal is tissue regeneration. Any other effect must be observed rather than promised."
+
+Kakashi looked toward Sasuke. "You understand that a successful procedure may attract attention."
+
+"I already attract attention."
+
+"More than you do now."
+
+"Then the village can decide how to respond when there is something real to respond to."
+
+Kakashi accepted the answer. He did not approve the procedure yet. He approved the continued review and arranged for the medical team to control access to the serum.
+
 Ren spent the time helping with the district inventory. He carried boxes, repaired a damaged shelf, and sat with the clerk while she compared old property numbers against the village records. The work was slow and physical. It gave him something to do with his hands when he wanted to ask Sasuke whether he had made a decision.
 
 At the end of the week, Sakura placed a revised report on the table.
