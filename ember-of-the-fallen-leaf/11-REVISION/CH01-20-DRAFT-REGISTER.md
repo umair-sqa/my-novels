@@ -6,7 +6,7 @@ Status: **Structural rewrite and first scene-expansion pass completed for Chapte
 
 | Chapter | Title | File | Current draft state | Approx. words | Approval |
 |---|---|---|---|---:|---|
-| 1 | The Stray Spark | `CHAPTER-0001-the-stray-spark.md` | Approved manuscript, unchanged | 794 | Approved |
+| 1 | The Stray Spark | `CHAPTER-0001-the-stray-spark.md` | Approved manuscript, unchanged; advisory opening review v0.1 completed | 794 | Approved |
 | 2 | Subterranean Descent | `CHAPTER-0002-subterranean-descent.md` | Structural rewrite v0.2; developmental review v0.1 completed, findings open | 2,955 | Pending |
 | 3 | Fire and Lightning | `CHAPTER-0003-fire-and-lightning.md` | Structural rewrite v0.3; developmental review v0.1 completed, findings open | 1,831 | Pending |
 | 4 | The Truth of the Night | `CHAPTER-0004-the-truth-of-the-night.md` | Structural rewrite v0.2; developmental review v0.1 completed, findings open | 1,404 | Pending |
@@ -41,6 +41,7 @@ The old early-Hikari and White Zetsu resurrection sequence has been removed from
 The structural rewrite and first scene-expansion pass are complete for Chapters 2–20. Chapters 2–5 have received an initial formal developmental/continuity diagnostic, but they are **not final manuscript-ready chapters yet**. See [CH02-05 Developmental Review v0.1](CH02-05-DEVELOPMENTAL-REVIEW-v0.1.md).
 
 - Chapters 2–20 currently range from approximately 1,039 to 2,955 words. Chapter length is not a pass/fail criterion; the shorter chapters need review to determine whether their dramatic material supports further scene development.
+- Chapter 1 has received a separate advisory opening review and remains approved. Its main development notes are that Ren's obsession is under-signalled, Kurama's source-defined recognition is absent from the opening clash, the execution report could be more clearly framed as rumour, and Ren's distinctive Sharingan/Ember eye imagery is not described. These findings do not change Chapter 1 approval or its text.
 - The Chapters 2–5 review now identifies eight prioritized findings. In addition to the technical/structural issues listed in the review, a high-priority character-arc finding is that Ren's defining obsession with Uchiha continuity loses force too quickly after Sasuke refuses extraction. His decision not to physically force Sasuke out must not be mistaken for emotional acceptance of Sasuke's choices or a resolution of the bloodline conflict.
 - The review also tracks Kurama's absent early sensory response, Ren's promised but not yet completed repair, and the compact's signatories/authority as notes or open decisions rather than confirmed defects. The source Story Book deliberately delays disclosure of Ren's infertility; do not expose it during the opening siege merely to explain his behavior.
 - Chapters 6–20 have not yet received formal review. Full-batch pacing, prose, setup/payoff, and serial-readiness checks remain outstanding.
@@ -69,6 +70,7 @@ The structural rewrite and first scene-expansion pass are complete for Chapters 
 
 ## Completed review artifacts
 
+- [Chapter 1 Opening Review v0.1](CH01-OPENING-REVIEW-v0.1.md) - advisory, canon-aware assessment of the opening hook, Ren's motive, opening clash, presentation, and Chapter 1–5 handoff. Chapter 1 remains approved and unchanged.
 - [Chapters 2–5 Developmental Review v0.1](CH02-05-DEVELOPMENTAL-REVIEW-v0.1.md) - character/plot, knowledge/relationship, pacing/repetition, world/power-system, and storytelling diagnosis. No chapter prose was modified in this review.
 
 ## Canon and style safeguards
