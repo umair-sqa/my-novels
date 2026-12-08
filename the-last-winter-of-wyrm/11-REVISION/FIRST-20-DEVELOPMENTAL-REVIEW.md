@@ -201,13 +201,16 @@ Completed after the diagnostic review:
 - Added `08-CONTINUITY/CINDERFALL-FAMILY-DUNGEON-REGISTER.md` and `OBSERVED-FAUNA-REGISTER.md`. These are evidence registers, not measured maps or new species canon. The Chapter 8/11 tremor mechanism remains unknown.
 - Added `JUVENILE-GROWTH-AND-FLIGHT-RECONCILIATION.md` and `INDEPENDENT-RANGE-ARC-BRIEF.md`. They record only demonstrated capabilities and identify the old 180-year numerical schedule as unsafe for current drafting.
 
-Still open:
-- Chapters 16–20 need their developmental second pass and the mother’s injury must be tracked through the endpoint.
-- The topology must be checked against the atlas; exact route geometry and tremor mechanism remain unverified.
-- A coherent numerical multi-millennial growth/flight model remains unselected. No powered-flight milestone or adult dimensions are authorised by this pass.
-- The independent-range plan remains a proposal, not future canon.
+Interim checklist status — superseded by the later batch records below:
+- Chapters 16–20: developmental second pass subsequently completed and reviewed in Section 12.
+- Mother's Chapter 15 injury: tracked through Chapter 20 in the manuscript and batch state; closed by Chapter 16 as a pale-edged lifted scale, with no observed limp or functional limitation.
+- Atlas reconciliation: subsequently completed at broad scale in the topology register; internal geometry and exact water links remain unknown.
+- Growth/flight: qualitative operational envelope subsequently recorded; numerical growth, adult dimensions, powered-flight age, and reproductive maturity remain open.
+- Independent-range handoff: subsequently recorded from the actual Chapter 20 state.
 
-**Current disposition: GATE NOT PASSED. Chapters 21–40 remain unauthorised.**
+The remaining release requirement is not an uncompleted second pass: it is the fresh consolidated regression and matching current release disposition required by Section 14. The historical Section 13 PASS remains historical evidence; the operational status remains NOT PASSED / HOLD until the required current revalidation is recorded.
+
+
 
 ## 9. Gate decision
 
@@ -329,3 +332,16 @@ This is an authorization hold, not a claim that the documented manuscript remedi
 **Why the operational gate remains held:** the latest author instruction explicitly supplies NOT PASSED as the current gate state. No later author-approved gate release is present in the repository. The prior Section 13 pass cannot silently override that current instruction.
 
 **Required before Chapters 21–40 resume:** run a fresh first-twenty regression against the current main branch, resolve any newly identified actionable defects, and record one matching final verdict in this review, the active revision blueprint, `CHAPTERS-0002-0020-STATE.md`, and `EXPANSION-STATUS.md`. Until then, do not draft, revise, or import Chapters 21–40. Independent documentation and continuity corrections may continue without advancing the manuscript chronology.
+
+
+## 15. Focused Chapter 12 line-level regression — 2026-12-08
+
+**Scope:** Chapter 12 ending only; no plot event, prey outcome, character state, chronology, or capability changed.
+
+- **Finding:** The previous final sentence explicitly stated the lesson after the chapter had already dramatized the mother's patience and the protagonist's successful timed strike.
+- **Classification:** Confirmed local redundancy; low severity.
+- **Revision:** Removed the explanatory moral. The return-route insect now retreats beneath its root before the protagonist strikes; she leaves it and follows the mother. The learning remains embodied in observation, timing, and a changed choice rather than being restated as an abstract lesson.
+- **Regression:** The chapter still contains the earlier failed strike, successful timed capture, observed cave grazer, and mother's prevention of an unsafe pursuit. No additional feeding is recorded. Chapter 12's timeline, prey register, and character state are unchanged.
+- **Verdict:** Focused prose revision accepted. No downstream continuity update required.
+
+This local fix does not constitute the fresh full-sequence Chapters 1–20 regression required by Section 14 and does not change the NOT PASSED / HOLD status.
