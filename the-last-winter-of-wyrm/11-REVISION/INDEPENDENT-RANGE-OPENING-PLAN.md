@@ -74,3 +74,17 @@ The protagonist remains about eleven, within established walking and climbing ca
 ## Chapter 31 handoff
 
 The protagonist remains about eleven, within established walking and climbing capability and the prior short assisted-glide envelope. She is returning toward the broken block above the temporary overhang. The higher recess remains a condition-specific windbreak. She has one small insect feeding from Chapter 28 and no later food capture. The upper-shelf track-maker is unidentified; the pale scree fan is locally unstable. No permanent den, defended range, reliable food/water supply, powered flight, or new biological milestone exists.
+
+
+## Progress — Chapter 32
+
+- [x] Chapter 32, *Rain at the Mouth*, drafted and accepted with minor watchpoints.
+- Rain tests the temporary overhang under one observed shower. Runoff crosses the lowest part of the entrance; the deeper resting hollow becomes damp but does not visibly flood.
+- The protagonist waits rather than descend to the runnel while the lower route is wet. No food or water is acquired.
+- The overhang remains temporary; no storm-safety, permanent-den, or defended-territory claim is established.
+- [ ] Pursue a materially distinct, evidence-supported food opportunity or survival consequence; do not repeat track, insect-seam, or shelter observations without new information.
+- [ ] Keep post-rain route stability, runnel quality/reliability, and long-duration shelter performance unknown.
+
+## Chapter 32 handoff
+
+The protagonist remains about eleven, within established walking/climbing capability and the prior short assisted-glide envelope. She rests at the temporary overhang. During one shower, the deeper hollow did not visibly flood, but the entrance carried runoff and the rear floor became damp. The lower route is wet and untested after rain. The runnel was not visited; source, quality, and reliability remain unknown. Food security remains unresolved; Chapter 28's small insect feeding is still the only confirmed independent-range feeding. The Chapter 31 track-maker remains unidentified. No injury, new capability, permanent den, or defended range exists.
