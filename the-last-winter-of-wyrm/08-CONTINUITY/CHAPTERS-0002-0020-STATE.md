@@ -44,7 +44,7 @@
 - **Chapter 12:** The protagonist's first insect strike fails against stone; she succeeds after observing the mother's stillness and timing. The cave grazer is observed and allowed to leave; no kill is added to this chapter.
 - **Chapter 13:** The smallest sibling is trapped on a ledge in the wind chimney. The protagonist uses a crack and body support to help it descend; the mother stabilizes the lower shelf but cannot enter the chimney. Shoulder scrapes are temporary scene consequences; no lasting injury is established.
 - **Chapter 14:** Broad-snout's Chapter 14 bite remains distinct from the Chapter 5 scrape. The bite closes over several days; weight-bearing returns gradually. The sibling changes its approach to the same narrow shelf.
-- **Chapter 15:** The mother receives a lifted scale on one forelimb. The wound is still tender at the end of the chapter; no healing rate, final scar, or functional impairment is yet established. Chapters 16–20 must carry the state forward before it can be closed.
+- **Chapter 15 exit state:** The mother receives a lifted scale on one forelimb; the wound remains tender at the end of this chapter. This is a chapter-end snapshot, not the later/current state. Chapter 16 subsequently establishes that the surface has closed, leaving a pale lifted edge; Chapters 17–20 preserve that mark without an observed limp or functional limitation. No universal healing rate or perfect regeneration is established.
 
 ## Second-pass scene-state updates — Chapters 16–20
 
