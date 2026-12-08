@@ -1,3 +1,14 @@
+## 2026-12-09 — Rewrite Chapter 6 v1 independent editorial review
+
+- Added `10-ARCHIVE/pipeline/rewrite/reviews/chapter_06_v1_editorial_review.md` (commit `b6bd7614ae899376e1c60c3168d85451b7f501f5`).
+- Reconciled current main project authority, active manuscript inventory, Story Book, Rules Sheet, full outline, continuity ledger, open questions, rewrite rules, rewrite canon reconciliation, Chapter 6 plan/check, candidate v1, writer notes, opening sample notes, existing beta review, decisions and approval records.
+- Read and applied the writing prompt book's power-system design, progression-arc, structure/outline, serial-chapter planning, scene-drafting, developmental-edit, worldbuilding-consistency and storytelling-quality modules. Applied the review prompt book's ordered workflow, reviewer principles, evidence/severity, worldbuilding audit, web-novel model and chapter/batch retention audit.
+- Chapter 6 v1 candidate was read in full (4,087 whitespace-separated tokens as recorded in the existing beta review). Editorial diagnostic: PASS with low-priority watch items only; no prose rewrite recommended.
+- Recorded the shared wrong-sweet scent between the high-rock trail and elders' carcass as intentional/verify, the one-beat thick-air sensation as subjective and non-generalizable, Hale's social status as unresolved, and the candidate's use of still-pending names as not canon approval.
+- Kept editorial verdict, existing beta PASS, production authorization, canon status and promotion status separate. AD-1/AD-2/AD-3 remain scoped to Chapters 7–9; the rewrite rules still identify rewrite Chapter 6 as the next chapter. No Chapter 6 production gate or promotion was claimed.
+- No manuscript prose, Story Book, Rules Sheet, outline, plan, canon or authoritative continuity facts changed.
+- Next safe action: reconcile the rewrite Chapter 6 authorization/adoption status before treating the candidate as definitive; then proceed to rewrite Chapter 7 per the rewrite coverage map, preserving the cached strip, hum, crooked paw, Hale, Burr's unexplained change and unresolved high-rock trail.
+
 ## 2026-12-08 — REV-16 Chapter 11 v3 diagnostic review
 
 - Added `10-ARCHIVE/reviews/REV-16_chapter-11-v3-diagnostic-review.md` for the current archived Chapter 11 v3 candidate.
