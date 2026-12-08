@@ -26,3 +26,7 @@
 | 2026-12-08 | Chapter 0033 continuity | Added Chapter 33 state and review; extended timeline, continuity ledger, open threads, chapter index, expansion status, and project README | CONTINUITY UPDATE | Record one very small capture; keep fauna identity, relation to Chapter 28 insects, water source, post-rain footing, and shelter permanence unresolved |
  
 | 2026-12-08 | Chapter 0033 fauna register | Added a descriptive, unidentified wall-lip observation for the very small creatures seen after rain; one capture is recorded without equating them with Chapter 28 insects | CONTINUITY UPDATE | Preserve evidence boundaries; no species, population, recurrence, or moisture dependence is canonised |
+
+
+| 2026-12-08 | Chapter 0034 and review | Drafted and accepted *The Run After Rain* with watchpoints; protagonist reaches the known runnel pocket after runoff narrows, waits for visible grit to thin, drinks several mouthfuls, and returns to the temporary overhang | DRAFT / ACCEPTED WITH WATCHPOINTS | Advance water access under a changed post-rain condition without claiming potability, source, or long-term reliability |
+| 2026-12-08 | Chapter 0034 continuity | Added Chapter 34 state and review; extended timeline, continuity ledger, open threads, expansion status, and project README | CONTINUITY UPDATE | Record one post-rain drinking event and preserve unknown water quality, source, route-wide footing, and food security |
