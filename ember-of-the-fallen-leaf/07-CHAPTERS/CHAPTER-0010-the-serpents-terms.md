@@ -44,6 +44,18 @@ The meeting was arranged through an intermediary who had worked with the village
 
 The laboratory was built into a hillside, its entrance concealed behind a narrow stone passage. Ren felt the faint pressure of several barriers before he reached the door.
 
+The escort checked the entrance before allowing Ren to pass. A detection tag was placed against the stone, then another at the edge of the door. The readings were returned to Kakashi's office through the sealed report scroll.
+
+"You can wait here," Ren told the ANBU.
+
+"We were ordered to remain within reach."
+
+"Then remain within reach. You don't need to stand behind my chair."
+
+The masked shinobi took a position near the entrance.
+
+Ren entered alone.
+
 Orochimaru was waiting inside.
 
 "Ren Uchiha," he said, his pale eyes moving over Ren's face. "Or should I call you Raiden?"
