@@ -14,3 +14,7 @@
 
 | 2026-12-08 | Chapter 0030 and review | Drafted and accepted *Shelter from the Turning Wind* with minor watchpoints; protagonist briefly uses the higher recess as a windbreak during a stronger gust and returns to the temporary overhang | DRAFT / ACCEPTED WITH WATCHPOINTS | Change the survival problem from food scarcity to immediate shelter choice without establishing a permanent den or safe storm shelter |
 | 2026-12-08 | Chapter 0030 continuity | Added Chapter 30 state and review; extended timeline, continuity ledger, open threads, chapter index, project status, independent-range plan, and project README | CONTINUITY UPDATE | Record condition-specific wind protection; keep food security, water reliability, and shelter permanence unresolved |
+
+
+| 2026-12-08 | Chapter 0031 and review | Drafted and accepted *A Trail Across the Scree* with minor watchpoints; protagonist observes incomplete paired impressions and faint animal scent, then withdraws from unstable scree | DRAFT / ACCEPTED WITH WATCHPOINTS | Advance survival exploration through an uncertain prey-trail clue without identifying fauna, forcing pursuit, or granting new capability |
+| 2026-12-08 | Chapter 0031 continuity | Added Chapter 31 state and review; extended timeline, continuity ledger, open threads, chapter index, expansion status, independent-range plan, and project README | CONTINUITY UPDATE | Record the local scree hazard and unknown track-maker; preserve food, water, shelter, and territory constraints |
