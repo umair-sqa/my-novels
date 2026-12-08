@@ -54,6 +54,42 @@ The security representative objected. "That creates a deadlock."
 
 Kakashi considered the proposal.
 
+The first council member asked whether the team had a reliable estimate of how long the journey would take.
+
+"Not until we compare the old route with the current terrain," Sasuke said. "The maps are older than the village."
+
+"Then the mission could exceed its authorization window."
+
+"Set a return date and require an update if we cannot meet it," Sakura said. "Do not force the team to choose between a safe route and an arbitrary deadline."
+
+The security representative turned to the sealing division.
+
+"What happens if the occupant attacks the team?"
+
+"We defend ourselves without destroying the chamber if possible," Nao replied. "If we cannot keep the team or the occupant safe, we withdraw."
+
+"And if withdrawal is impossible?"
+
+"Then the mission commander makes the immediate decision. The medical lead and sealing lead retain authority over their respective stop conditions."
+
+The representative was not satisfied. "You are dividing command."
+
+"We are dividing expertise," Sasuke said. "I will not ask Sakura to decide how to read a seal. I will not ask Nao to decide whether a body can survive a procedure."
+
+Kakashi folded his hands.
+
+"The village needs a clear chain of command, but it also needs specialists who can stop an action outside their competence. Sasuke will coordinate the mission. The medical and sealing leads can call a stop within their area of responsibility. If there is a disagreement, the default is to withdraw unless immediate withdrawal would clearly endanger the occupant."
+
+The council member tapped the map.
+
+"And if the site is within another nation's territory?"
+
+"The ANBU escort will confirm the boundary before the team proceeds," Kakashi said. "If the site is claimed, the mission stops and the village opens diplomatic contact. We are not authorized to violate another nation's territory."
+
+Ren looked at the map. The mark was faint, and no current village claimed responsibility for the ruins. That was not the same as proof that no one did.
+
+He added the boundary check to the written plan.
+
 The council discussed the risks for another hour. They questioned whether the site lay within another nation's claimed territory, whether the team could carry the necessary equipment, and what would happen if the occupant refused to come with them.
 
 Ren answered the questions he could. When asked whether Hikari would be expected to return to the Uchiha district, he said no.
