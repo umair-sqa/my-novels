@@ -21,3 +21,4 @@ Include chapter number, title, timeline position, POV, location, revision status
 Follow [Storytelling Bible](../11-REVISION/STORYTELLING-BIBLE.md), [Story Book](../02-STORY-BOOK.md), Dragon Biology, and the current continuity ledger. Draft scenes with clear intention, obstacle, turn, and consequence. Do not pad chapters to meet a word count. Review each batch as a continuous reading experience.
 
 - Current continuation must start from Chapter 20's actual state: temporary overhang, unverified runnel, uncaught small prey, no permanent den, and short assisted gliding only.
+\n\n## Chapter 26\n- [Chapter 26 — Where the Wind Turns](CHAPTER-0026-where-the-wind-turns.md) — accepted with watchpoints.\n
