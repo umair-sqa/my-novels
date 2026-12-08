@@ -1,3 +1,16 @@
+## 2026-12-08 — Chapter 9 v2 editorial and revision gate
+
+- Added `10-ARCHIVE/pipeline/reviews/chapter_09_v2_review.md` and `chapter_09_v2_revision.md`.
+- Reconciled current main tree, active Chapters 1–6, Story Book v0.8.2, Rules Sheet, Draft 0.3 outline, continuity/timeline/open threads, AD-1/AD-2/AD-3 and HY-1–HY-4, Chapter 9 DEFAULT plan, v2 candidate, writer report, v1 editorial findings, v2 beta report and gate ledger.
+- Read and applied Novel Prompt Book scene design, serial-chapter planning, developmental edit, power-system, progression-arc, ecology/species, continuity and storytelling-craft prompts. Applied Review Prompt Book's ordered workflow, reviewer principles, evidence/severity, web-novel model and chapter/batch retention audit.
+- Chapter 9 v2 editorial result: PASS. The v1 must-fix and should-fix changes are recorded in the v2 writer report. No additional structural or line change is justified.
+- Chapter 9 v2 revision stage: PASS/no-op. Existing beta v2 PASS and gate-ledger entry record the same reported candidate SHA; beta was not rerun.
+- Recorded the carcass handoff as satisfied: daily feeding depletes the line carcass; the two cached haunches are separately taken. Carry this state into Chapter 10.
+- Recorded knowledge boundaries: Hale witnesses Ash stand; the mother's face is down during the weight; Burr's knowledge is limited to the resistance he physically feels. Preserve the unresolved weight, Hale's fear, hum and second beat.
+- Chapter 9 candidate now has writer, editor, revision and beta evidence under AD-1/AD-2. It remains archived and is not promoted to the active manuscript.
+- Chapter 10 is not covered by AD-1/AD-2. Its DEFAULT plan extends HYBRID beyond the authorized range, and D-10/Q1 remain unresolved. No Chapter 10 prose or plan was approved by this run.
+- No active manuscript, Story Book, canon, full outline or chapter plan changed.
+
 ## 2026-12-08 — REV-14 Chapter 8 v2 editorial and continuity review
 
 - Added `10-ARCHIVE/reviews/REV-14_chapter-8-v2-editorial-and-continuity-review.md` for archived Chapter 8 v2 (SHA-256 `580cf2884fcf5239f9fff0dc3fda75dce09bac203c92b3cfabb11e36d433dfb5`, 3,443 reported words).
