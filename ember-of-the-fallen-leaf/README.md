@@ -3,8 +3,8 @@
 - **Folder:** `ember-of-the-fallen-leaf`
 - **Status:** DRAFTING
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** Chapter 1 v2 remains approved. First-pass prose drafts for Chapters 2–20 are on the separate review branch `draft/ember-of-the-fallen-leaf-ch01-20`; they are not approved and are not merged into `main`.
-- **Draft quality status:** Chapter 2 is approximately 3,087 words. Chapters 3–20 are shorter first-pass drafts that require expansion and editorial review before approval.
+- **Current manuscript:** Chapter 1 v2 remains approved and unchanged. Structurally rewritten and scene-expanded drafts for Chapters 2–20 are on the separate review branch `draft/ember-of-the-fallen-leaf-ch01-20`; they remain unapproved and unmerged into `main`.
+- **Draft quality status:** Chapters 2–20 have received a structural rewrite and first scene-expansion pass. A full developmental, continuity, prose, and serial-readiness review is still outstanding. See `11-REVISION/CH01-20-DRAFT-REGISTER.md` for current word counts and remaining gates.
 - **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
 
 ## Project files
