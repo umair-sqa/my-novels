@@ -43,3 +43,5 @@
 
 
 | 2026-12-08 | Chapters 28–34 continuity regression | Corrected stale open-thread and timeline summaries that continued to describe Chapter 28 as the only independent-range feeding after Chapter 33; marked the Storytelling Bible path dependency resolved at 11-REVISION/STORYTELLING-BIBLE.md | CONTINUITY CORRECTION | Preserve both small feeding events without implying dependable food; retain unknown fauna identity and water ecology |
+
+| 2026-12-09 | Chapters 1–12 focused regression | Read all twelve current manuscripts against Story Book, Storytelling Bible, Dragon Biology, Chapter 1 state, combined Chapters 2–20 state, timeline, continuity ledger, open threads, and current review/blueprint; recorded a scoped pass with watchpoints | REGRESSION REVIEW | No newly confirmed material contradiction; retain unknown third-hatchling emergence moment, distinguish Chapter 8 shoulder impact from Chapter 15 lifted-scale injury, and do not equate the Chapter 10 water-control slab with Chapter 11 passage slab; first-twenty gate remains NOT PASSED / HOLD |
