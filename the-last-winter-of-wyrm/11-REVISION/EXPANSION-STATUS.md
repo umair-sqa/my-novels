@@ -49,3 +49,10 @@ Chapter 33, *What the Rain Loosened*, is drafted and accepted with watchpoints a
 The creatures remain unidentified. Their relationship to the Chapter 28 insects, abundance, recurrence, and moisture dependence are unknown. The capture is a very small feeding, not a substantial meal or dependable supply. No water, injury, new capability, den, or defended territory is established.
 
 Next work should change the survival problem or resource strategy rather than repeat another small-creature capture. The runnel remains unvisited since the rain; source, quality, and reliability remain unknown. Post-rain lower-route footing is unverified.
+
+
+## Chapter 34 — 2026-12-08
+
+Chapter 34, *The Run After Rain*, is drafted and accepted with watchpoints after continuity, causal, worldbuilding, storytelling-quality, and Web Novel chapter review. After the Chapter 32 shower, the protagonist waits until runoff at the overhang entrance narrows, then retraces the known wall-side route. She observes faster-than-remembered flow carrying visible grit at the previously used runnel pocket. After waiting for the visible cloudiness to thin, she drinks several mouthfuls and returns to the temporary overhang. This is one post-rain use, not proof of potability or dependable water. The runnel's source, quality, full course, and dry-interval reliability remain unknown. An isolated click above the shelf has no identified source. No food, injury, new capability, den, or defended territory is established.
+
+Next work should not repeat the same runnel visit immediately. Advance a materially different survival decision or new evidence; do not turn visible settling into a claim of safe water.
