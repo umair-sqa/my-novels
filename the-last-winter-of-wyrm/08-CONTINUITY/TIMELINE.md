@@ -1,6 +1,6 @@
 # Timeline — Crownfold Reckoning
 
-**Active scope:** Rebuilt Chapters 1–20 and accepted survival-first continuation Chapters 21–24.  
+**Active scope:** Rebuilt Chapters 1–20 and accepted survival-first continuation Chapters 21–26.  
 **Long-life canon:** The protagonist's natural lifespan is at least 3,000 years.  
 **Superseded:** The orphaned-hatchling opening, former age-three surface transition, former CR 612–641 opening chronology, and former CR 612–792 / 180-year life chronology.
 
@@ -28,14 +28,14 @@
 | CR 623 | ~11 | Mother escorts protagonist to western escarpment; protagonist observes but does not catch a small animal, drinks from a narrow runnel, and rests beneath a temporary overhang; mother returns to dungeon | 20 |
 | CR 623, following morning | ~11 | Protagonist inspects overhang and climb route; runnel still flows during observation; similar small-animal scent/track reaches a slab refuge but no catch occurs; shelter and water remain unproven | 21 |
 
-## Current chronology endpoint
+| CR 623, following day(s) | ~11 | Protagonist tests a higher wall recess during a local wind shift; a tilted slab sheds grit under load and is avoided; the recess offers reduced wind but low clearance and one observed entrance; she returns to the familiar overhang; no food or water obtained | 26 |\n\n## Current chronology endpoint
 
-At the end of Chapter 21:
+At the end of Chapter 26:
 - The protagonist is approximately eleven years old and remains an independent young dragon, not a fully mature adult.
 - She can perform short assisted glides in rising air; no powered or sustained flight is demonstrated.
 - She remains beneath the temporary overhang on the lower western escarpment shelf.
 - The runnel flowed during two closely spaced observations, but source and reliability remain unknown.
-- A similar small-animal scent and track reaches a slab refuge; no prey is caught.
+- A similar small-animal scent and track reaches a slab refuge; no prey is caught. A higher wall recess is inspected but not trusted as shelter.
 - No den, defended territory, or independent large-prey kill is established.
 - Mother and smallest sibling remain in the family dungeon; broad-snout remains dispersed.
 
