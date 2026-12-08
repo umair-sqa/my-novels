@@ -1,6 +1,7 @@
 # History and the 180-Year Chronology
 
-**Status:** SELECTED WORKING CANON
+**Status:** SUPERSEDED LEGACY CHRONOLOGY — NOT CURRENT CANON; RETAINED FOR AUDIT HISTORY ONLY  
+**Supersession:** The 180-year lifespan, CR 792 ending, age-stage schedule, and dependent political-generation / Cinderfall incident chronology below are retired. Do not use these dates or events in current drafting. The current protagonist hatches in CR 612 and has a natural lifespan of at least 3,000 years; current chronology must follow the approved Story Book and active timeline. Historical background entries may be reconsidered individually only after reconciliation with current world history.
 
 ## 1. Dating convention
 The timeline uses Crownfold Reckoning (CR), defined in [44 — Calendar, Chronology, and Measurement](44-CALENDAR-CHRONOLOGY-AND-MEASUREMENT.md). The protagonist hatches in CR 612. Her final winter falls in CR 792, at approximately age 180.
