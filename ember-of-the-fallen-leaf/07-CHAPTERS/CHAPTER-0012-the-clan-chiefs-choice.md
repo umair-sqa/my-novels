@@ -1,8 +1,8 @@
 # Chapter 12: The Clan Chief's Choice
 
-<small>Draft v0.2 · Structural rewrite · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
-Sasuke spent the next three days doing everything except deciding.
+Sasuke spent the next three days doing everything except discussing the serum.
 
 He reviewed the district's restoration schedule. He met with Kakashi about the clan's standing in the village. He corrected a security plan that placed the new patrol route too close to the archive. He trained with Naruto in the mornings and refused to let Ren carry his equipment.
 
@@ -12,55 +12,61 @@ Ren noticed it each time Sasuke reached for something.
 
 He stopped asking.
 
-On the fourth morning, Naruto found Sasuke at the training ground, working through a sequence that ended with a two-handed seal. He adapted the final movement, reset his stance, and tried again.
+On the fourth morning, Naruto found Sasuke at the training ground, working through a sequence that ended with a two-handed seal. He changed the final movement, reset his stance, and tried again.
 
-"You've been doing that for an hour," Naruto said.
+"How many times?" Naruto asked.
 
-"Then you can tell I've improved."
+"How many times what?"
 
-"Or that you're stubborn."
+"That sequence. You've been doing it since I got here."
 
-Sasuke lowered his hand. "What do you want?"
+"Then you can see that I'm improving."
 
-Naruto tossed him a bottle of water. "To talk."
+Naruto sat on the edge of the platform.
+
+"Or you're stubborn."
+
+Sasuke lowered his hand.
+
+"What do you want?"
+
+"To talk."
 
 "About the treatment?"
 
 "About you."
 
-Sasuke drank.
+Sasuke took the water bottle Naruto offered.
 
-Naruto sat on the edge of the platform. "You don't have to take it."
+Naruto looked toward the practice posts.
+
+"You don't have to take it."
 
 "I know."
 
 "And you don't have to refuse it to prove you can manage."
 
-Sasuke looked toward the far fence.
+Sasuke looked at him.
 
-Naruto continued. "I spent a long time thinking I had to carry everything myself. Sometimes I still do. It doesn't make me stronger. It just makes it harder for people to help."
+"Is that what you think I'm doing?"
 
-"You're comparing your choices to mine."
+"I don't know. That's why I'm asking."
 
-"I'm saying I know what it looks like when someone turns a decision into a punishment."
+Naruto rubbed the back of his neck.
 
-Sasuke's expression tightened. "You think I'm punishing myself?"
+"When I was trying to control Kurama's chakra, I kept thinking that if I couldn't do it quickly, I'd put everyone at risk. I didn't want anyone to see me lose control. I thought I had to figure it out alone."
 
-"I think you might be. I don't know. That's why I'm asking."
-
-Naruto picked at a loose splinter in the training platform.
-
-"When I had to learn to control Kurama's chakra, I kept thinking that if I couldn't do it quickly, I'd be putting everyone at risk."
-
-Sasuke glanced at him. "You were."
+"You were putting people at risk."
 
 "Thanks."
 
 "You asked."
 
-Naruto tossed the splinter aside. "I was also scared. I didn't want to tell anyone because then they'd look at me like I was a problem to manage."
+Naruto smiled briefly.
 
-Sasuke looked toward the field.
+"I was also scared. I didn't want people looking at me like I was a problem they had to manage."
+
+Sasuke looked at the field.
 
 "People still do."
 
@@ -70,19 +76,25 @@ Sasuke looked toward the field.
 
 "No," Naruto said. "It doesn't."
 
-He stood and picked up the practice blades. "I'm not telling you to take the serum. I'm telling you not to decide based on how other people might look at you afterward."
+He stood and picked up one of the practice blades.
 
-Sasuke accepted the blades with his remaining hand.
+"I'm not telling you to take the serum. I'm telling you not to decide based on what other people might think afterward."
+
+Sasuke accepted the blade with his remaining hand.
 
 "You're getting better at conversations."
 
 "Don't tell Sakura. She'll expect me to keep doing it."
 
-The question remained between them.
+They returned to the exercise.
 
-Later that day, Sakura met Sasuke in the hospital's consultation room. She had arranged the revised report, the monitoring plan, and a list of questions he could ask before making a decision.
+***
 
-"I want to be clear," she said. "My recommendation is not that you take the serum. My recommendation is that you decide based on what we know, not on what Ren wants or what the clan expects."
+Later that day, Sakura met Sasuke in the hospital's consultation room.
+
+She had arranged the revised report, the monitoring plan, and a list of questions he could ask before making a decision.
+
+"My recommendation is that you decide based on what we know, not on what Ren wants or what the clan expects," she said.
 
 Sasuke studied her.
 
@@ -96,19 +108,33 @@ Sasuke studied her.
 
 Sasuke nodded.
 
-Sakura looked down at her notes. "There is something else. If you lose control of the process, I may have to make decisions quickly. I need to know that you understand I will prioritize keeping you alive, even if that means stopping the regeneration before the arm is complete."
+Sakura glanced at her notes.
+
+"If the response becomes uncontrollable, I may have to stop it before the arm is complete. I need to know you understand that."
 
 "Understood."
 
-"And you can withdraw consent before we begin."
+"I need you to say it because you mean it, not because you want to end the conversation."
+
+Sasuke met her eyes.
+
+"I understand the risk. I want the treatment if the safeguards are in place. Proceed."
+
+Sakura held his gaze for another moment, then nodded.
+
+"I'll begin preparing the team. The procedure won't happen today."
 
 "I know."
 
-She looked at him. "I need you to say it because you mean it, not because you want to end the conversation."
+"Good. Then don't go training for three hours."
 
-Sasuke met her eyes. "I understand the risk. I want the treatment. If the safeguards are in place, proceed."
+Sasuke stood.
 
-Sakura held his gaze for another moment, then nodded.
+"I have work."
+
+"Of course you do."
+
+***
 
 Ren learned of the decision from Sasuke himself.
 
@@ -116,7 +142,9 @@ They were in the archive room, sorting the records that had been returned for re
 
 "I've decided."
 
-Ren did not reach for the paper. "You want to proceed?"
+Ren did not reach for the paper.
+
+"You want to proceed?"
 
 "Yes."
 
@@ -134,7 +162,9 @@ Ren nodded slowly.
 
 Sasuke watched him.
 
-Ren took a breath. "I wanted this for you. I also wanted it because I was afraid of what the clan would become if you remained limited. That was not fair to you."
+Ren took a breath.
+
+"I wanted this for you. I also wanted it because I was afraid of what the clan would become if you remained limited. That was not fair to you."
 
 "No."
 
@@ -144,27 +174,39 @@ Ren took a breath. "I wanted this for you. I also wanted it because I was afraid
 
 Ren accepted the answer.
 
-Sasuke gathered the records. "You can help by making sure the district work continues while I'm in treatment. You are Clan Elder. Act like one."
+Sasuke gathered the records.
+
+"You can help by making sure the district work continues while I'm in treatment. You're Clan Elder. Act like one."
 
 "I will."
 
-"And don't promise the others that I'll recover."
+"And don't promise anyone that I'll recover."
 
 Ren looked at the report.
 
 "I won't."
 
+Sasuke returned to the file.
+
+The decision had not made their disagreement disappear. Ren still wanted Sasuke restored. Sasuke still wanted to be treated as a person rather than the answer to a clan problem. The difference was that this time the choice had come from Sasuke.
+
+That mattered.
+
+***
+
 That evening, Sasuke went to the compound office and reviewed the next month's restoration schedule. He moved one inspection because the western roof crew needed another day. He assigned Ren to the archive review and asked that the security detail be rotated so the same guards were not stationed at the district gate every night.
 
 Ren brought the revised list.
 
-"You should be resting," he said.
+"You should be resting."
 
 "I am sitting."
 
 "That isn't the same thing."
 
-Sasuke marked the final line. "You sound like Sakura."
+Sasuke marked the final line.
+
+"You sound like Sakura."
 
 "She is usually right."
 
@@ -172,7 +214,9 @@ Sasuke marked the final line. "You sound like Sakura."
 
 "Don't make me say it."
 
-Sasuke set the brush down. "The district doesn't stop because I am having a procedure. The workers need decisions. Maki needs someone to sign the archive requests. The guards need a schedule."
+Sasuke set the brush down.
+
+"The district doesn't stop because I'm having a procedure. The workers need decisions. Maki needs someone to sign the archive requests. The guards need a schedule."
 
 "I can handle those."
 
@@ -188,4 +232,7 @@ Sasuke signed the consent document himself.
 
 When he set the brush down, his hand was steady.
 
-The choice had not made him less afraid. It had made the fear his to carry.
+The choice had not made him less afraid.
+
+It had made the fear his to carry.
+
