@@ -2,9 +2,9 @@
 
 - Long-form target: approximately 1,000 chapters, organised into multiple sagas, major arcs, and mini-arcs
 - Dragon longevity: natural lifespan of at least 3,000 years; exact maximum remains open
-- Current focus: survival-first independent-range arc; Chapters 21–23 drafted and accepted; Chapter 24 is the next proposed chapter
+- Current focus: survival-first independent-range arc; Chapters 21–24 drafted and accepted; Chapter 25 is the next proposed chapter
 - Chapters 1–20: developmental second pass complete; consolidated regression gate PASSED on 2026-12-08 with explicit capability and chronology restrictions
-- Active continuation: Chapters 21–23 are the rebuilt CR 623 survival-first arc.
+- Active continuation: Chapters 21–24 are the rebuilt CR 623 survival-first arc.
 - Legacy Chapter 21 and legacy Chapters 22–58 are preserved in 10-ARCHIVE; they are not current continuation canon
 - Manuscript status: active structural and developmental rewrite; not complete or publication-ready
 
@@ -90,3 +90,8 @@ Next authorized work: Chapter 23 may follow the runnel only over physically trav
 ## Chapter 23 progress — 2026-12-08
 
 Chapter 23, Water Between Stones, is drafted and accepted after review. The protagonist traces the runnel over a short visible route, observes it pass beneath a flat stone and disappear under a low arch, and remembers three local landmarks. She does not discover a source, destination, spring, mapped connection, or reliable water supply. A small insect is observed but remains unidentified. No new injury, food intake, den, territory, or flight capability is established. Next proposed work: Chapter 24, A Circuit of Cover, using only routes physically traversed and avoiding measured distances or a declared defended range.
+
+
+## Chapter 24 progress — 2026-12-08
+
+Chapter 24, A Circuit of Cover, is drafted and accepted after continuity and serial-chapter review. The protagonist physically traverses a short route through the packed strip, low shoulder, cleft, and narrow shelf, rejects an unstable loose-stone slope, and returns to the temporary overhang. The route is a remembered sequence of landmarks, not a closed safe circuit. No new injury, food intake, drinking event, reliable water source, den, defended territory, or flight capability is established. Next proposed work: Chapter 25, The First Return, must account for food, rest, exposure, and shelter limits before any sustainability claim.
