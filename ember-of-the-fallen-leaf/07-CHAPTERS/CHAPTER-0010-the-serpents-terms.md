@@ -122,6 +122,30 @@ Orochimaru approached a cabinet and removed a sealed scroll. He did not open it.
 
 "Then study the compatibility."
 
+Orochimaru's attention moved from the medical notes to Ren's hands.
+
+"Your control is unusual. No hand signs, no visible formula, and yet the energy changes shape with very little movement."
+
+"The monks taught me to control it directly."
+
+"Did they teach you what it is?"
+
+"No."
+
+"Then you may be carrying a research question far more interesting than the one you brought me."
+
+"That is not what we're discussing."
+
+"Not yet."
+
+Ren felt the barriers in the room shift. The movement was subtle, but deliberate. He did not raise his own energy.
+
+"If you want to study the way I use it, ask. I will decide whether to answer. You will not take a sample or test it without permission."
+
+Orochimaru smiled. "You have learned to negotiate."
+
+"I have learned what happens when I don't."
+
 Orochimaru tilted his head. "And what do I receive?"
 
 Ren had expected the question. He had no intention of offering Sasuke's body, the clan's records, or access to his own blood.
