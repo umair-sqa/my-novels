@@ -3,7 +3,8 @@
 - **Folder:** `ember-of-the-fallen-leaf`
 - **Status:** DRAFTING
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** Chapter 1 v2 approved; source Chapters 2–5 and project references are identified in the supplied ZIP but are not yet copied into individual repository files.
+- **Current manuscript:** Chapter 1 v2 remains approved. First-pass prose drafts for Chapters 2–20 are on the separate review branch `draft/ember-of-the-fallen-leaf-ch01-20`; they are not approved and are not merged into `main`.
+- **Draft quality status:** Chapter 2 is approximately 3,087 words. Chapters 3–20 are shorter first-pass drafts that require expansion and editorial review before approval.
 - **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
 
 ## Project files
@@ -28,4 +29,4 @@ Use the [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book) and 
 
 ## Migration notes
 
-The active Chapter 1 is the author-approved v2 draft, with the Naruto dialogue correction discussed in chat. The original Chapter 1 and Chapters 2–5 have not been copied into this branch yet. Ren Uchiha is the confirmed protagonist name; source references to Hikaru are to be corrected during migration.
+The active Chapter 1 is the author-approved v2 draft, with the Naruto dialogue correction discussed in chat. The first twenty-chapter draft set is tracked in `11-REVISION/CH01-20-DRAFT-REGISTER.md`, with the working sequence in `06-FULL-OUTLINE-CH01-20-DRAFT.md`. Ren Uchiha is the confirmed protagonist name; the prior source reference to Hikaru has been corrected in the new Chapter 4 draft.
