@@ -83,3 +83,12 @@ The Chapter 31 review's stated Storytelling Bible retrieval limitation was cause
 | Wet lower route | Remains visibly damp after Chapter 32 shower; protagonist does not descend to the runnel | Reassess only when needed and cautiously; do not assume the footing has stabilised | OPEN / UNVERIFIED |
 | Water runnel | Not visited in Chapters 32–33 | Source, quality, and reliability remain unknown | ACTIVE / UNVERIFIED |
 | Temporary overhang | Remains the resting place; entrance runoff has thinned, rear floor remains damp from the shower | Keep temporary; one shower does not establish all-weather safety or a den | ACTIVE / CONDITION-LIMITED |
+
+
+## Chapter 34 update — 2026-12-08
+
+| Thread | Latest development | Required next work | Status |
+|---|---|---|---|
+| Water runnel | After rain, flow at the known pocket is faster than remembered and initially carries visible grit; protagonist waits for cloudiness to thin and drinks several mouthfuls | Keep quality/potability, source, full course, and dry-interval reliability unknown; do not treat visual settling as proof of safety | ACTIVE / UNVERIFIED |
+| Post-rain access | Known wall-side route is retraced after entrance runoff narrows; footing is tested locally | Do not generalize this observation to the whole lower shelf or future storms | ACTIVE / LOCAL OBSERVATION |
+| Food security | No food acquired in Chapter 34; prior small feedings remain insufficient | Next chapter should change the survival decision or introduce new evidence rather than repeat the same water-pocket visit | ACTIVE |
