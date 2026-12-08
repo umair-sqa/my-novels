@@ -78,7 +78,7 @@ She looked at Ren.
 
 "Ren."
 
-"Your eyes..."
+"Your eyes....."
 
 "I'm Uchiha too."
 
