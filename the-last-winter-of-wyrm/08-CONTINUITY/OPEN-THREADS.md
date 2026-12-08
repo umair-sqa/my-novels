@@ -36,3 +36,12 @@
 
 | Chapter 23 runnel trace | Chapter 23 | Protagonist follows a short visible section; water passes beneath stone and disappears beneath a low arch; three local landmarks are remembered | Revisit across changed conditions before treating flow as dependable; do not infer source or mapped connection | ACTIVE / SOURCE AND RELIABILITY UNKNOWN |
 | Legacy Chapter 22–58 material | Earlier draft architecture | Superseded age-30 / CR 642+ chronology and old life-arc events archived under LEGACY-CHAPTER filenames | Reuse only after individual canon and chronology reconciliation | ARCHIVED / NOT ACTIVE CANON |
+
+
+## Chapter 24 thread updates — 2026-12-08
+
+| Thread | Latest development | Required next work | Status |
+|---|---|---|---|
+| Independent-range route | Chapter 24 establishes one traversed sequence through the packed strip, low shoulder, cleft, and narrow shelf; unstable loose-stone slope rejected | Reassess route only after repeated use and changed conditions; do not call it a closed or safe circuit | ACTIVE / SINGLE TRAVERSAL |
+| Temporary shelter | Overhang remains reachable but exposed; cleft is a passage/pause point, not a resting chamber | Evaluate exposure and alternatives without assuming predator or weather safety | ACTIVE / UNPROVEN |
+| Runnel | Damp mark seen above hidden section, but no active flow or connection observed from that shelf | Keep source, destination, seasonal reliability, and quality unknown | OPEN |
