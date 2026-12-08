@@ -1,6 +1,6 @@
 # Chapter 5: The Tremor in the Pillars
 
-<small>Revision v0.4 · Author review draft · Unapproved</small>
+<small>Expanded sequence revision v0.5 · Author review draft · Unapproved</small>
 
 Ren had barely finished washing when someone knocked on his door.
 
