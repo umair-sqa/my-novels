@@ -3,13 +3,15 @@
 - **Folder:** `ember-of-the-fallen-leaf`
 - **Status:** DRAFTING
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** Chapter 1 v2 remains approved and unchanged. Structurally rewritten and scene-expanded drafts for Chapters 2–20 are on the separate review branch `draft/ember-of-the-fallen-leaf-ch01-20`; they remain unapproved and unmerged into `main`.
-- **Draft quality status:** Chapters 2–20 have received a structural rewrite and first scene-expansion pass. Chapter 1 has received an advisory opening review but remains approved and unchanged. Chapters 2–5 have received developmental/continuity and storytelling-style baseline diagnostics; targeted findings remain open, and Chapters 6–20 still require formal review. The project-specific Writing Style Guide v1.0 is now the drafting style profile. A full prose and serial-readiness review remains outstanding. See the draft register and the opening, developmental, style-baseline, and style-guide records in 11-REVISION.
+- **Current manuscript:** Chapter 1 remains approved and unchanged. Chapters 3–4 are author-approved on the separate review branch `draft/ember-of-the-fallen-leaf-ch01-20`. Chapter 2 v0.3 is also author-approved, but the branch still contains a stale v0.2 copy because the exact approved text has not yet been synchronized. Chapters 5–20 remain unapproved. Nothing has been merged into `main`.
+- **Draft quality status:** Chapters 1, 3, and 4 are author-approved. Chapter 2 v0.3 is author-approved but still needs synchronization to the branch; the existing v0.2 repository copy is stale and must not be treated as approved. Chapters 5–20 remain unapproved. Chapters 2–5 have received developmental/continuity and storytelling-style baseline diagnostics; Chapters 6–20 still require formal review. The project-specific Writing Style Guide v1.0 remains the drafting style profile. A full prose and serial-readiness review remains outstanding. See the draft register and the opening, developmental, style-baseline, and style-guide records in 11-REVISION.
 - **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
 
 ## Project files
 
 - [Approved Chapter 1](07-CHAPTERS/CHAPTER-0001-the-stray-spark.md)
+- [Approved Chapter 3](07-CHAPTERS/CHAPTER-0003-fire-and-lightning.md)
+- [Approved Chapter 4](07-CHAPTERS/CHAPTER-0004-the-truth-of-the-night.md)
 - [Continuity ledger](08-CONTINUITY/CONTINUITY-LEDGER.md)
 - [Chapter 1 revision and approval log](11-REVISION/CH01-REVISION-LOG.md)
 - [Ember Writing Style Guide v1.0](11-REVISION/EMBER-WRITING-STYLE-GUIDE-v1.0.md)
