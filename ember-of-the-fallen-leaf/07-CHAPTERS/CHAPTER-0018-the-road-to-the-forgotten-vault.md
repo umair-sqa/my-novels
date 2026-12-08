@@ -1,0 +1,143 @@
+# Chapter 18: The Road to the Forgotten Vault
+
+<small>Draft v0.2 · Structural rewrite · Unapproved</small>
+
+They left Konoha before sunrise.
+
+The team was small by design: Sasuke, Ren, Sakura, the sealing specialists Nao and Tetsu, and an ANBU escort. The route crossed the eastern road before turning into a region where old clan borders had long since lost their meaning.
+
+Ren carried the medical pack until Sakura took it from him.
+
+"You are not the medic."
+
+"I can carry it."
+
+"You can also overheat yourself trying to prove something. Give it here."
+
+He handed it over.
+
+Sasuke watched from the road marker. "You should listen to her."
+
+"I was listening."
+
+"You were arguing."
+
+"Those are not mutually exclusive."
+
+Naruto would have laughed. Sasuke only turned and continued walking.
+
+The first day passed without incident. They followed the trade road until midday, then left it for a narrow track through the forest. Nao checked the route markers while Tetsu compared the old map with the terrain. The region had changed since the Warring States period. A river had shifted its course, and a section of the old road had collapsed into a ravine.
+
+They stopped earlier than planned.
+
+"We can cross the lower stream," Tetsu said, "but the packs will get wet."
+
+Sakura checked the medical supplies. "Not those."
+
+Ren looked toward the slope. "I can carry the packs across."
+
+"One at a time?" Sasuke asked.
+
+"All of them."
+
+"And then what will you have left for the rest of the journey?"
+
+Ren looked at him.
+
+Sakura pointed toward the stream. "We'll use the rope and cross in pairs. The equipment stays dry. Nobody needs to prove anything."
+
+The crossing took longer than expected. Tetsu slipped once and soaked his lower leg. Nao laughed before helping him up. For a moment, the expedition felt less like a mission and more like a group of tired people trying not to lose their supplies in cold water.
+
+They camped on the far bank.
+
+Sakura assigned watches and checked Tetsu's ankle. Ren gathered dry branches while Sasuke prepared the fire. The two of them worked without speaking until Ren noticed Sasuke struggling to tie a knot with one hand.
+
+He stepped closer, then stopped.
+
+Sasuke looked up. "You can help."
+
+Ren held the cord steady while Sasuke finished the knot.
+
+"Thank you," Sasuke said.
+
+The words were quiet and ordinary. Ren found himself thinking about them long after the fire had settled.
+
+The next day, the forest thinned. Stone markers appeared along the slope, each bearing a worn symbol. The first had been carved with an older version of the Uchiha fan. The second was broken in half. The third had been turned face down.
+
+Nao brushed away the moss.
+
+"These aren't route markers."
+
+"Warnings?" Sakura asked.
+
+"Possibly."
+
+Sasuke studied the marks. "They were placed to be recognized by someone who knew the old clan symbols."
+
+Ren touched the edge of the carving. The ember beneath his sternum stirred, but the sensation was faint.
+
+"Something is ahead."
+
+Sasuke glanced at him. "Can you tell what?"
+
+"No."
+
+They continued more slowly.
+
+A rainstorm arrived before they reached the ravine. The track became slick, and the ANBU escort found a safer route along the ridge. By the time they descended, the light was fading.
+
+The entrance was built into the hillside. Most of the outer wall had collapsed, but a circular stone doorway remained intact. Eight shallow grooves surrounded a central seal. Several markings had been worn away.
+
+Ren felt the same pressure he had sensed in the archive, only stronger.
+
+He stopped.
+
+Sakura noticed. "Symptoms?"
+
+"Not pain. A response."
+
+"Then don't approach the entrance."
+
+Ren stayed where he was.
+
+Tetsu placed a detection tag against the stone. The paper darkened, then curled at the edges.
+
+"There's energy inside," he said. "Some chakra. The rest is difficult to classify."
+
+Nao examined the upper frame. "The structure has been repaired more recently than the rest of the wall."
+
+"How much more recently?" Sasuke asked.
+
+"After the founding of Konoha, perhaps. I need to inspect the formula."
+
+Sasuke looked at the entrance.
+
+"Someone knew the chamber was here."
+
+"Or someone knew the seal needed maintenance," Sakura said.
+
+They established camp outside the ravine and covered the equipment against the rain. The specialists agreed not to touch the entrance until morning.
+
+Ren remained awake for the first watch. The forest smelled of wet leaves and stone. Beyond the firelight, the circular doorway was barely visible.
+
+Sasuke joined him.
+
+"You think she's alive," Ren said.
+
+"I think the records justify finding out."
+
+"You're avoiding the question."
+
+"I'm refusing to answer one we cannot know."
+
+Ren looked toward the dark entrance.
+
+"If she is alive, she has been alone for longer than I can imagine."
+
+"If she is alive, she may have a reason to stay where she is."
+
+Ren nodded. He did not like the possibility. He no longer dismissed it.
+
+When the watch ended, he woke Nao and returned to his bedroll.
+
+At dawn, they would begin with the outer seal. Nothing beyond that had been promised.
