@@ -318,3 +318,14 @@ The developmental second pass for Chapters 11–20 is complete. The identified h
 **Not authorized by this gate:** importing legacy Chapters 21–58 as continuation canon; age-30 chronology; Basalt Den; adult-range hunting; powered or sustained flight; wyvern conflict; or any capability requiring the unresolved numerical growth model. The legacy drafts must be independently reconciled or replaced.
 
 No father/reproductive decision, species identity, geological mechanism, or numerical growth value has been invented in this review.
+
+
+## 14. Operational gate status — 2026-12-08
+
+**Current operational disposition: NOT PASSED / HOLD.** The consolidated regression in Section 13 records a historical review pass on 2026-12-08. The current author instruction for this run explicitly states that the first-twenty gate is NOT PASSED. That instruction governs release authorization until a fresh consolidated review and the corresponding status records explicitly agree. Section 13 is preserved as the historical result; it is not deleted or rewritten.
+
+This is an authorization hold, not a claim that the documented manuscript remediation was undone. The evidence currently present still records: the third hatchling's emergence anchored in Chapter 2 with exact moment unknown; the broad-snout's Chapter 5 scrape kept separate from the Chapter 14 bite; the mother's Chapter 15 wound closed by Chapter 16 as a pale-edged lifted scale with no observed limp through Chapter 20; the Chapters 11–20 second pass; evidence-limited Cinderfall topology and fauna registers; a qualitative growth/flight envelope compatible with the 3,000-year minimum; and an independent-range handoff from Chapter 20.
+
+**Why the operational gate remains held:** the latest author instruction explicitly supplies NOT PASSED as the current gate state. No later author-approved gate release is present in the repository. The prior Section 13 pass cannot silently override that current instruction.
+
+**Required before Chapters 21–40 resume:** run a fresh first-twenty regression against the current main branch, resolve any newly identified actionable defects, and record one matching final verdict in this review, the active revision blueprint, `CHAPTERS-0002-0020-STATE.md`, and `EXPANSION-STATUS.md`. Until then, do not draft, revise, or import Chapters 21–40. Independent documentation and continuity corrections may continue without advancing the manuscript chronology.
