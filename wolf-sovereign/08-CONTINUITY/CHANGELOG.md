@@ -1,3 +1,15 @@
+## 2026-12-08 — REV-16 Chapter 11 v3 diagnostic review
+
+- Added `10-ARCHIVE/reviews/REV-16_chapter-11-v3-diagnostic-review.md` for the current archived Chapter 11 v3 candidate.
+- Reconciled the current main active chapter inventory (Chapters 1–6), Story Book v0.8.2, Rules Sheet v0.7, full outline Draft 0.3, world/setting, pipeline decisions/config, Chapter 10 v2 handoff, Chapter 11 DEFAULT plan, candidate v3, continuity ledger, open threads, and prior review inventory.
+- Read and applied the current writing prompts for power-system design, progression arc, structure/outline, scene design, serial-chapter planning, scene drafting, developmental edit and line-edit restraint. Read and applied the review workflow, reviewer principles, evidence/severity, knowledge/relationship continuity, worldbuilding consistency and web-novel chapter/batch audit.
+- Candidate diagnostic: broadly coherent; no mandatory prose rewrite identified. The candidate delivers the planned thaw, Hale pressure, bounded high-rocks scout, Burr's ambiguous silence, mother's unresolved climb fragment and daylight ending.
+- Measured candidate at 3,255 whitespace-delimited words; mechanical checks: 0 em dashes, semicolons, exclamation marks, paragraphs over 70 words, and checked banned lore terms. These checks do not substitute for a line edit or beta read.
+- Recorded REV16-01 (low/possible: “the talk that had named her” may imply a formal naming/selection act), REV16-02 (note/intentional-verify: practical leadership shift remains unnamed), and REV16-03 (low/possible: concentrated negative-observation motif; preserve purposeful uses).
+- Explicitly distinguished diagnostic editorial assessment from production-gate status. Current decisions.md scopes AD-1/AD-2/AD-3 to Chapters 7–9; Chapter 11 plan remains DEFAULT. No Chapter 11 production-gate PASS, canon approval, outline approval, or promotion was recorded.
+- No candidate prose, active manuscript, Story Book, full outline, authoritative continuity ledger, or canon changed.
+- Next safe action: retain the Chapter 11 v3 findings as candidate-only evidence; do not run a full gate or promote without an author-decision record extending authorization beyond Chapters 7–9. Chapter 12 must preserve the limited gap, Burr's narrow knowledge, the buried bird scrap and unresolved mysteries.
+
 ## 2026-12-08 — Chapter 9 v2 editorial and revision gate
 
 - Added `10-ARCHIVE/pipeline/reviews/chapter_09_v2_review.md` and `chapter_09_v2_revision.md`.
