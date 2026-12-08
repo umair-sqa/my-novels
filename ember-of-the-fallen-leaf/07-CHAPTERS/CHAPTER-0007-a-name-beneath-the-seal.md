@@ -1,131 +1,125 @@
-# Chapter 7: A Name Beneath the Seal
+# Chapter 7: The Terms of Release
 
-<small>Draft v0.1 · Unapproved · For author review</small>
+<small>Draft v0.2 · Structural rewrite · Unapproved</small>
 
-The name appeared in three different records.
+The hearing was not held in the council chamber.
 
-Hikari Uchiha.
+Kakashi chose a smaller room in the administration building, with enough space for the representatives of the allied leadership and no public gallery. Naruto waited outside. Ren had been told he could attend as Sasuke's clan elder, but not speak unless asked.
 
-The first reference described her as a child from the Warring States period. The second called her a sealed combat asset. The third contained no description at all, only a location mark and a warning that the seal must remain undisturbed.
+He disliked the restriction.
 
-Ren placed the documents across the archive table.
+He understood it.
 
-"Three records, three different descriptions."
+Sasuke stood beside the table, dressed in the same dark clothes he had worn to the district. His posture was straight, his expression unreadable. The missing arm made the formal arrangement of the room look slightly wrong, though no one else seemed to notice.
 
-Sasuke examined the oldest page.
+The discussion began with the record of Sasuke's surrender and the crimes he had acknowledged. The representatives reviewed the conditions under which he had remained in custody after the war. No one pretended those events had been minor. No one treated his final role in stopping the larger threat as if it erased everything that came before.
 
-"Or three people describing the same person for different reasons."
+Ren listened.
 
-The audit captain stood near the doorway. He had agreed to let them inspect the recovered material, but every document still had to be registered before it could leave the district.
+He had expected someone to accuse Sasuke of being unworthy of release. Instead, the questions were narrower and harder: whether the conditions of his confinement had been met, whether he posed an immediate danger, and what obligations would follow if he were pardoned.
 
-"These records were never included in the Root inventory," he said. "We will need to determine whether they were hidden by the clan or removed from another archive."
+Sasuke answered each question himself.
 
-"Can you trace the seal?" Ren asked.
+When one representative asked whether he intended to resume independent operations beyond the village, Sasuke said, "Not without informing the Hokage."
 
-"Not from this room."
+"That is not the same as saying you will remain."
 
-Sasuke lifted the second document.
+"No," Sasuke replied. "I will not promise something I do not intend to keep."
 
-"Read the wording."
+Ren glanced at Kakashi. The Hokage's expression did not change.
 
-Ren did.
+Another representative turned to the record of the war. "You have offered to cooperate with the village and the allied nations. What does that cooperation mean in practice?"
 
-*The vessel is to remain in stasis until the bloodline's appointed guardian can judge the threat.*
+"It means I will answer for what I did. It means I will not use my power to force political decisions. It means I will help prevent the next threat when I am able."
 
-He frowned.
+"And if the village asks you to do something you consider unjust?"
 
-"Vessel?"
+"Then I will say so."
 
-"That is not how a person should be recorded."
+The room fell quiet.
 
-The second page contained a diagram of a containment chamber. Its central circle was surrounded by eight smaller marks, each connected by a line. Some of the symbols resembled sealing formulas used during the Warring States period. Others were unfamiliar.
+Ren felt a strange urge to intervene, to explain that Sasuke had already suffered enough, that the village had no right to keep him any longer. He held his tongue. Sasuke had not asked him to speak.
 
-Ren traced the outer ring without touching the ink.
+The final decision was not immediate. The representatives withdrew to review the terms, leaving Sasuke, Kakashi, and Ren in the room.
 
-"Could this be a barrier?"
+Ren leaned closer. "You could have promised to stay."
 
-"Possibly. It may also be a suppression array."
+"I could have lied."
 
-"Why would the clan seal one of its own?"
+"It might have helped."
 
-Sasuke did not answer.
+"It would have helped them make a decision about someone who doesn't exist."
 
-They searched the remaining records for references to Hikari. A damaged scroll mentioned a battle between two Uchiha branches. Another described a technique that had been forbidden because it consumed the user's life force. Neither explained why a child had been sealed away.
+Ren looked away.
 
-The absence of information troubled Ren more than the warnings.
+Sasuke sat. "You think release means everything is settled."
 
-He knew what it meant to be reduced to a story told by strangers. He had spent years hearing the massacre described as a political incident, a necessary act, or a tragedy with no surviving witnesses. None of those descriptions had captured the life he had lost.
+"I think you should be free."
 
-He did not want to repeat that mistake with someone else.
+"Those are different things."
 
-"We need to know who she was," he said.
+The door opened. Kakashi returned with the representatives.
 
-Sasuke rolled the scroll closed.
+The decision was read without celebration. Sasuke's formal pardon was granted, subject to the obligations recorded in the agreement: cooperation with the Hokage, disclosure of significant cross-border activity, and accountability for any future actions that threatened the village or allied nations. The document did not erase the past. It ended his voluntary confinement under the post-war arrangement.
 
-"We need to know what the seal will do if we open it."
+Sasuke listened until the final line.
 
-"That too."
+Then he signed.
 
-"Those are not the same question."
+For a moment, no one moved.
 
-Ren looked at him.
+Ren had imagined this day as a victory. He had pictured Sasuke walking out of the cell with the weight of the clan restored to his shoulders. The reality was quieter. A document lay on the table. A man had signed his name. The past remained where it was.
 
-Sasuke continued.
+Outside, Naruto straightened when the door opened.
 
-"If she was sealed as a weapon, she may wake believing the war is still happening. If the array suppresses her chakra, breaking it carelessly could injure her. We cannot assume she will understand who we are."
+"Well?"
 
-Ren glanced at the warning.
+Sasuke handed him the copy.
 
-"Then we learn the seal before we touch it."
+Naruto read the first lines, then looked up. "You're out."
 
-The audit captain cleared his throat.
+"Yes."
 
-"The Hokage will need to authorize an expedition beyond the village. The location is not within Konoha's territory."
+Naruto grinned, but it did not last. "You know, you could look a little happier."
 
-"How far?" Sasuke asked.
+"I am."
 
-The captain showed them the map.
+"Could've fooled me."
 
-The mark lay beyond the eastern border of the Land of Fire, in a region that had changed hands several times during the Warring States period. No current village claimed responsibility for the ruins.
+Ren stepped closer. "Clan Chief."
 
-Kakashi reviewed the documents that evening.
+Sasuke looked at him.
 
-He read every page before speaking.
+"The district is waiting."
 
-"I can authorize a limited investigation," he said. "But I will not approve the removal of a sealed person without a plan for her safety."
+"Then we should go back."
 
-"Agreed," Sasuke replied.
+Naruto shook his head. "Not before we eat. I already told Sakura I'd bring him by the hospital for a check, and she said if I tried to skip it she'd make me regret it."
 
-Ren nodded.
+Sasuke's expression tightened. "I don't need a hospital visit."
 
-Kakashi looked at him.
+"Your medical record says otherwise," Naruto replied.
 
-"That includes you. No burning through the entrance because the door takes too long to open."
+Ren looked between them. "You are both very difficult."
 
-"I understand."
+"You're one to talk," Naruto said.
 
-"Do you?"
+For the first time since the hearing began, Sasuke's mouth curved.
 
-Ren did not answer.
+They left together.
 
-Kakashi placed the map on the table.
+The pardon had not repaired the clan's homes, returned its archives, or answered the questions Ren carried about the massacre. It had not made Sasuke's choices harmless. But it had ended one part of the waiting.
 
-"You will travel with Sasuke, two sealing specialists, and an ANBU escort. Your objective is to inspect the chamber, identify the array, and report back. Nothing more."
+Outside, the afternoon was bright.
 
-Ren studied the location.
+Sasuke paused on the steps and looked toward the village.
 
-A person had been waiting there for centuries. Perhaps she was alive. Perhaps the records were wrong. Perhaps the seal held something that should never be released.
+"Where now?" Naruto asked.
 
-He folded the map.
+Sasuke glanced at Ren.
 
-"We will find out."
+"Home," he said.
 
-Sasuke watched him.
+Ren did not ask which home he meant.
 
-"And if she does not want to come with us?"
-
-Ren looked up.
-
-"Then we listen."
-
-It was the first answer Sasuke seemed willing to accept.
+He followed.
