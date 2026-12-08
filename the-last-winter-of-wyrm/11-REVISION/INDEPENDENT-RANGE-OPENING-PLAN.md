@@ -102,3 +102,8 @@ The protagonist remains about eleven, within established walking/climbing capabi
 ## Chapter 33 handoff
 
 The protagonist remains about eleven, within established walking and climbing capability and the prior short assisted-glide envelope. She rests at the temporary overhang. The Chapter 32 shower left the entrance runoff thinner but the floor damp; the lower route remains wet and unverified. She has the small Chapter 28 insect feeding and a separate very small Chapter 33 capture from an unidentified wall-side creature; neither establishes reliable food. The slab animal and Chapter 31 track-maker remain unidentified. No water was acquired in Chapter 33. No injury, new capability, permanent den, or defended range exists.
+
+
+## Operational hold — 2026-12-08
+
+The Chapter 20 handoff and Chapters 21–34 manuscript records remain historical continuation material. The latest author instruction sets the first-twenty gate to NOT PASSED. Do not draft Chapter 35 or otherwise advance Chapters 21–40 until a fresh consolidated first-twenty review and matching status-record release are completed. The current exit state remains Chapter 34; no future event is canonised by this hold.
