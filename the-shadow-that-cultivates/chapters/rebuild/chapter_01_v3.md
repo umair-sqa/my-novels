@@ -26,7 +26,9 @@ He did not call out. Eleven sleepers, one warden, and a lot of questions. Charit
 
 The shadow turned toward the shutter.
 
-A length of old spear wrapping held the latch shut. Shen Li had tied it there himself a week ago, winding the cloth around the iron so the shutter would not open and moonlight would not fall across his corner. A half-awake bunkmate might see him lifting the floorboard. The board hid a village token. It was the only thing he had brought away from the purge road that still belonged to him.
+A length of old spear wrapping held the latch shut. Shen Li had tied it there himself a week ago, winding the cloth around the iron so the shutter would not open and moonlight would not fall across his corner. A half-awake bunkmate might see him lifting the floorboard.
+
+The board hid a village token. It was the only thing he had brought away from the purge road that still belonged to him.
 
 The shadow crossed the aisle and laid one hand over the thin shape the latch strip cast on the boards. Its fingers moved. The real wrapping began to loosen, turn by turn, though the shadow had not touched it.
 
@@ -46,7 +48,7 @@ The side door stood unlatched. He had not heard it open.
 
 Outside, the wash troughs held black water with a skin of ash from the evening fires. Torches burned along the west wall. Between the spear racks, their light broke into slanted pieces, every post wearing two or three shadows at once, each one shivering with its flame.
 
-His walked straight through all of them.
+His shadow walked straight through all of them.
 
 At the edge of a torch’s circle, it stopped and leaned toward the light with the care Shen Li saved for Zhao Ren: slowly, ready to be hit. The flame jumped. The shadow held its shape. Every other shadow along the racks shivered with the fire. His lay flat and steady on the ground.
 
