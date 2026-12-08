@@ -74,8 +74,6 @@ The protagonist looked toward the place where the grazer had stood. Its scent re
 
 The mother moved between her and the trail.
 
-On the return route, the protagonist found another insect beneath a root. She lowered herself and waited. The insect moved toward the edge, paused, and turned. Her jaws closed without striking the stone.
+On the return route, the protagonist found another insect beneath a root. She lowered herself and waited. The insect moved toward the edge, paused, then slipped back beneath the root. Her jaws stayed closed.
 
-The mother continued ahead.
-
-The lesson was not the strike. It was the waiting that made the strike possible.
+The mother continued ahead. The protagonist lifted her head and followed, leaving the insect to its hiding place.
