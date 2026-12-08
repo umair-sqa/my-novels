@@ -2,15 +2,15 @@
 
 Branch: `draft/ember-of-the-fallen-leaf-ch01-20`  
 Target: Chapters 1–20  
-Status: **Structural rewrite and first scene-expansion pass completed for Chapters 2–20. The batch still requires developmental/continuity/serial review and author approval.**
+Status: **Structural rewrite and first scene-expansion pass completed for Chapters 2–20. Formal developmental/continuity review completed for Chapters 2–5 only; targeted revisions and author decisions remain open. Chapters 6–20 still require formal review. All Chapters 2–20 remain unapproved.**
 
 | Chapter | Title | File | Current draft state | Approx. words | Approval |
 |---|---|---|---|---:|---|
 | 1 | The Stray Spark | `CHAPTER-0001-the-stray-spark.md` | Approved manuscript, unchanged | 794 | Approved |
-| 2 | Subterranean Descent | `CHAPTER-0002-subterranean-descent.md` | Structural rewrite v0.2 | 2,955 | Pending |
-| 3 | Fire and Lightning | `CHAPTER-0003-fire-and-lightning.md` | Structural rewrite and style correction v0.3 | 1,831 | Pending |
-| 4 | The Truth of the Night | `CHAPTER-0004-the-truth-of-the-night.md` | Structural rewrite v0.2 | 1,404 | Pending |
-| 5 | The Tremor in the Pillars | `CHAPTER-0005-the-tremor-in-the-pillars.md` | Structural rewrite v0.2 | 1,559 | Pending |
+| 2 | Subterranean Descent | `CHAPTER-0002-subterranean-descent.md` | Structural rewrite v0.2; developmental review v0.1 completed, findings open | 2,955 | Pending |
+| 3 | Fire and Lightning | `CHAPTER-0003-fire-and-lightning.md` | Structural rewrite v0.3; developmental review v0.1 completed, findings open | 1,831 | Pending |
+| 4 | The Truth of the Night | `CHAPTER-0004-the-truth-of-the-night.md` | Structural rewrite v0.2; developmental review v0.1 completed, findings open | 1,404 | Pending |
+| 5 | The Tremor in the Pillars | `CHAPTER-0005-the-tremor-in-the-pillars.md` | Structural rewrite v0.2; developmental review v0.1 completed, findings open | 1,559 | Pending |
 | 6 | The District Without Voices | `CHAPTER-0006-the-district-without-voices.md` | Scene expansion v0.3 | 1,541 | Pending |
 | 7 | The Terms of Release | `CHAPTER-0007-the-terms-of-release.md` | Scene expansion v0.3 | 1,353 | Pending |
 | 8 | A Place at the Table | `CHAPTER-0008-a-place-at-the-table.md` | Scene expansion v0.3 | 1,244 | Pending |
@@ -38,12 +38,13 @@ The old early-Hikari and White Zetsu resurrection sequence has been removed from
 
 ## Quality status and remaining work
 
-The structural rewrite and first scene-expansion pass are complete for Chapters 2–20. They are **not final manuscript-ready chapters yet**.
+The structural rewrite and first scene-expansion pass are complete for Chapters 2–20. Chapters 2–5 have received an initial formal developmental/continuity diagnostic, but they are **not final manuscript-ready chapters yet**. See [CH02-05 Developmental Review v0.1](CH02-05-DEVELOPMENTAL-REVIEW-v0.1.md).
 
 - Chapters 2–20 currently range from approximately 1,039 to 2,955 words. Chapter length is not a pass/fail criterion; the shorter chapters need review to determine whether their dramatic material supports further scene development.
-- A full batch-level developmental review has not yet been completed.
-- Character knowledge, relationship progression, causality, timeline, power-system constraints, setup/payoff, repetition, prose, and chapter-to-chapter transitions still require formal review against the review prompt book.
-- The authoritative source Story Book, character dossiers, and world/setting notes are referenced by the project README but are not present in the active branch. Specific Hikari history and exact vault mechanics therefore remain provisional.
+- The Chapters 2–5 review identified seven prioritized findings: implied physical-impact shielding from the Flame Cloak; an unshown Sasuke blindfold/Rinnegan state transition; repeated identity questions in Chapter 4; unclear civilian evacuation/barrier geometry; an under-explained secure communication channel; a Chapter 5 anomaly-scene deviation from the current architecture; and a repeated reflective chapter-ending pattern.
+- The review also tracks Kurama's absent early sensory response, Ren's promised but not yet completed repair, and the compact's signatories/authority as notes or open decisions rather than confirmed defects.
+- Chapters 6–20 have not yet received formal review. Full-batch pacing, prose, setup/payoff, and serial-readiness checks remain outstanding.
+- The original source package is available in the user's Library and was used for this review. It is not yet migrated into the active repository branch. Specific Hikari history and exact vault mechanics remain provisional where the supplied sources do not settle them.
 - Orochimaru's exact exchange, and the detailed serum formulation/protocol, remain draft-level details requiring author review.
 - The current chapters must not be treated as approved merely because they have been expanded or passed basic mechanical checks.
 
@@ -58,13 +59,17 @@ The structural rewrite and first scene-expansion pass are complete for Chapters 
 
 ## Review and release gates
 
-1. Run character/plot and knowledge/relationship continuity reviews in batches of 1–5 chapters.
-2. Run pacing, repetition, and scene-function audits across the full sequence.
-3. Run worldbuilding and power-system consistency checks against available confirmed canon.
-4. Run prose/storytelling quality and serial chapter/batch audits after structural issues are addressed.
-5. Resolve or explicitly carry author decisions and missing-source unknowns.
+1. Review and resolve the Chapters 2–5 findings, after author decisions where canon or intent is unclear.
+2. Run the same character/plot and knowledge/relationship review for Chapters 6–10, then continue in controlled batches.
+3. Complete pacing, repetition, and scene-function audits across the full sequence.
+4. Run worldbuilding and power-system consistency checks against the full source package and current approved canon.
+5. Run prose/storytelling quality and serial chapter/batch audits after structural issues are addressed.
 6. Re-run regression checks for all changed chapters and update the continuity ledger and this register.
 7. Obtain the author's explicit approval before merging manuscript chapters into `main`.
+
+## Completed review artifacts
+
+- [Chapters 2–5 Developmental Review v0.1](CH02-05-DEVELOPMENTAL-REVIEW-v0.1.md) - character/plot, knowledge/relationship, pacing/repetition, world/power-system, and storytelling diagnosis. No chapter prose was modified in this review.
 
 ## Canon and style safeguards
 
