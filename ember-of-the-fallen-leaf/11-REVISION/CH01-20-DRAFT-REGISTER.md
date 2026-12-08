@@ -7,7 +7,7 @@ Status: **Initial manuscript draft set created. Not approved and not merged.**
 | Chapter | Title | Draft status | Approx. words | Approval |
 |---|---|---|---:|---|
 | 1 | The Stray Spark | Existing approved manuscript, unchanged | Existing | Approved |
-| 2 | Subterranean Descent | Draft v0.1 | 3,087 | Pending |
+| 2 | Subterranean Descent | Structural rewrite v0.2 | ~2,950 | Pending author review |
 | 3 | Fire and Lightning | Draft v0.1 | 1,198 | Pending |
 | 4 | The Truth of the Night | Draft v0.1 | 1,379 | Pending |
 | 5 | The Tremor in the Pillars | Draft v0.1 | 1,053 | Pending |
