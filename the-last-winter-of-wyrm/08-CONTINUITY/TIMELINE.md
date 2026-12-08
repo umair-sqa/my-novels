@@ -26,3 +26,10 @@ The protagonist remains at the temporary overhang on the lower western escarpmen
 ## Current chronology endpoint — Chapter 30
 
 The protagonist remains at the temporary overhang on the lower western escarpment shelf. During a stronger wind episode, she found that the previously observed higher recess reduced direct wind and dust under that specific gust direction. Its roof is low, turning space limited, and structural/weather safety unproven. She used it briefly as a windbreak, then returned to the overhang. No food was captured, the runnel was not visited during the wind, and no den, defended territory, or new capability was established.
+
+
+| CR 623, later after Chapter 30 | ~11 | After the wind weakens, protagonist takes upper route, observes incomplete paired impressions, a short drag mark, and faint animal scent on a sloping shelf; a fragment shifts underfoot near the loose scree fan, so she withdraws toward the broken block without reaching the runnel or capturing food | 31 |
+
+## Current chronology endpoint — Chapter 31
+
+The protagonist remains in the lower western escarpment area, returning toward the broken block above her temporary overhang. She has observed incomplete paired impressions, a short drag mark, and faint animal scent leading toward a pale scree fan. The track-maker, species, size, passage time, destination, and return behaviour remain unknown. One fragment shifted beneath her forefoot; she did not cross the unstable slope. No food or water was acquired. The temporary overhang remains her resting place; the higher recess is only a condition-specific windbreak. No injury, new capability, den, or defended territory is established.
