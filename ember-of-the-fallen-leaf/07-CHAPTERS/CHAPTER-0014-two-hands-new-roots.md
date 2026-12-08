@@ -28,6 +28,30 @@ Sakura checked the shoulder and made him repeat the range-of-motion exercises. R
 
 Ren went inside.
 
+The first days were measured in small tasks.
+
+Sasuke could lift a cup, but not hold it comfortably for long. He could write a short note, but the pressure of the brush made his fingers ache. He tried to fasten his cloak without assistance and grew irritated when the new hand failed to coordinate with the old habit.
+
+On the fourth day, Sakura gave him a set of simple exercises and told him to stop when the pain changed from ordinary strain to sharp discomfort.
+
+"How do I tell the difference?"
+
+"You tell me what you feel, and I decide whether to examine it."
+
+"That isn't an answer."
+
+"It's the answer you have until you learn to describe it accurately."
+
+Sasuke looked dissatisfied, but completed the exercise.
+
+Ren brought him the district reports each morning. At first he placed them within easy reach without comment. On the third day, Sasuke asked him to leave the papers on the far end of the table.
+
+"I can reach them."
+
+Ren moved the stack.
+
+It was a small correction. He began to understand that helping Sasuke would require more listening than anticipation.
+
 The recovery continued over the following weeks. Sasuke learned to hold a cup without spilling, fasten the clasp of his cloak, and write with both hands when the old habits returned. Some days the arm responded well. On others, pain and fatigue forced him to stop.
 
 He disliked being watched.
