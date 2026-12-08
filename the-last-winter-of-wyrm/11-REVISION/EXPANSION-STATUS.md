@@ -12,3 +12,10 @@ Next work should change the survival problem or introduce a materially distinct 
 Chapter 28, *The Warm Seam*, is drafted and accepted with watchpoints after developmental, continuity, and serial-chapter review. The protagonist changes the food problem rather than repeating the slab interception: she observes several tiny insects on a damp, sunlit stone seam beside the visible runnel and catches and swallows several after one failed attempt. The amount is small and does not establish a substantial meal or dependable supply. Insect identity, recurrence, and ecological dependence remain unknown. She drinks from the runnel and returns to the temporary overhang. No den, defended territory, or new capability is established.
 
 Next work should test recurrence under a meaningfully different condition or pursue another distinct resource. Do not repeatedly harvest the same patch as if inexhaustible. Keep the slab animal unidentified and uncaught unless new evidence or a materially different approach justifies revisiting it.
+
+
+## Chapter 29 — 2026-12-08
+
+Chapter 29, *When the Stone Dries*, is drafted and accepted with watchpoints after developmental, causal, worldbuilding, and serial-chapter review. The protagonist returns to the Chapter 28 damp seam under a drier surface condition and sees no insects. She declines to break the crust or dig into the pinholes, follows only a short additional stretch of the visible runnel, and withdraws when one stone shifts under her foreclaw. She returns to the temporary overhang without food capture. The cause of insect absence, recurrence conditions, runnel source/reliability, and other prey availability remain unknown. No new capability, den, or defended territory is established.
+
+Next work should pursue a materially different resource, route, or survival problem. Do not repeat the same seam inspection unchanged or infer an insect life cycle from two observations.
