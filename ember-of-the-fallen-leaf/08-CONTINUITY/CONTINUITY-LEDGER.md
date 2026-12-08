@@ -10,7 +10,7 @@
 - Any "Hikaru Uchiha" reference to the protagonist in source material is a naming inconsistency, not an alternate identity. Do not confuse it with **Hikari Uchiha**, the separate historical character introduced in Chapter 15.
 - Ren is an Uchiha survivor with primordial Ember/Sun-fire power, trained by the Temple of the Sun.
 - Chakra and magic are the same underlying energy source, differentiated by mastery and method. Ren's signless control is not a separate energy system.
-- Ren begins this block with a base three-tomoe Sharingan. No Mangekyō awakening occurs in Chapters 1–20.
+- Ren begins this block with a base three-tomoe Sharingan. No Mangekyō awakening occurs in the expanded opening Chapters 1–29.
 - Ren's power has meaningful limits: human durability, vulnerability to physical injury and sealing, energy depletion, and cardiovascular/thermal strain from sustained high output.
 - Ren's signature abilities include Flame Cloak, Light Strike Array, and Laguna Blade. High-output attacks must not become cost-free solutions.
 - Ren believes Sasuke is facing execution and returns to extract him. The execution report is false.
@@ -19,10 +19,10 @@
 - Chapter 2 begins with the impact of that clash. The author-approved Chapter 2 v0.3 text is not yet synchronized to the branch; the existing repository copy is stale v0.2 and must not be treated as approved.
 - Sasuke is Clan Chief; Ren is Clan Elder, as established in the provisional Restitution Compact. The practical scope of their roles is still being established.
 - The compact begins an audit and restoration process. It is not completed restitution.
-- Sasuke's formal pardon/release is distinct from his temporary physical release in Chapter 3 and from the restitution compact. His formal pardon is granted in Chapter 7.
+- Sasuke's formal pardon/release is distinct from his temporary physical release in Chapter 3 and from the restitution compact. His formal pardon is granted in expanded Chapter 10 (the former v0.4 Chapter 7).
 - Sasuke's serum treatment and recovery precede Hikari's discovery and unsealing.
 - The serum is an unbuffered, highly concentrated Hashirama-cell regenerative formulation. It is dangerous to ordinary shinobi. Sasuke survives through his unusual Rinnegan/Six Paths/Indra chakra state, regrows his left arm in living tissue, and develops an initial Mokuton manifestation. Recovery and control are not instantaneous.
-- Hikari's archive discovery and unsealing occur around the two-year point, after Sasuke's treatment and initial recovery. Her awakening does not create trust, obligation, or a bloodline agreement.
+- Hikari's archive discovery occurs in expanded Chapter 24 and her unsealing in expanded Chapter 29, around the two-year point after Sasuke's treatment and initial recovery. Her awakening does not create trust, obligation, or a bloodline agreement.
 - White Zetsu capture/revival, Gaara's later agreement, Kishō Tensei, animal vitality, and mass Uchiha resurrection remain outside Chapters 1–20.
 - The Eight Pillars and Eldwurms remain unnamed and unexplained in this opening. The early resonance is mysterious and must not become a cosmology exposition.
 
@@ -53,10 +53,11 @@
 
 ## Timeline guidance
 
-- Chapters 1–5: first several days after Ren's arrival.
-- Chapters 6–8: following weeks, including the massacre-record review, district access, formal pardon, and first ordinary gathering.
-- Chapters 9–14: Year 1, covering the medical investigation, informed consent, treatment, rehabilitation, and the first limited Mokuton manifestation. The exact duration of recovery should remain credible and consistent.
-- Chapters 15–20: around Year 2, consistent with the Story Book's placement of Hikari's discovery and rescue roughly two years after Ren's arrival. The expedition and first contact occur after the preceding research and authorization.
+- Expanded Chapters 1–5: Ren's arrival through the first several days.
+- Expanded Chapters 6–12: the first weeks and Month 2, including village life, documentary review, public response, the implementation schedule, Sasuke's formal pardon, social re-entry, and first district handovers.
+- Expanded Chapters 13–20: Months 2–10 and following recovery, including the missing-arm question, medical research, informed consent, treatment, the first post-operative month, later rehabilitation, and the first limited Mokuton manifestation.
+- Expanded Chapters 21–23: later Year 1 through the approach to Year 2, showing Konoha's wider life, accumulated restitution, and Ren's developed routines and relationships.
+- Expanded Chapters 24–29: around Year 2 and the following expedition, consistent with the Story Book's placement of Hikari's discovery and rescue roughly two years after Ren's arrival. The expedition and first contact occur after research and authorization.
 - Preserve the author's broader chronology: Sasuke's treatment and recovery happen before Hikari's discovery/unsealing. The wider bloodline-union discussion and later resurrection project do not belong in this opening block.
 
 ## Provisional story details requiring author review
