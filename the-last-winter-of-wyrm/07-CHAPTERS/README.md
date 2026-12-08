@@ -11,6 +11,7 @@ Include chapter number, title, timeline position, POV, location, revision status
 - Chapter 0021: The Overhang's Edge; CR 623 survival-first continuation, reviewed and accepted.
 - Chapter 0022: The Animal Beneath the Slab; CR 623, reviewed and accepted.
 - Chapter 0023: Water Between Stones; CR 623, reviewed and accepted.
+- Chapter 0024: A Circuit of Cover; CR 623, reviewed and accepted.
 - Superseded legacy Chapter 0021 and legacy Chapters 0022–0058 are preserved under 10-ARCHIVE with LEGACY-CHAPTER filenames; do not treat them as current continuation canon.
 - The novel is being rebuilt toward a long-form target of approximately 1,000 chapters.
 - The dragon's natural lifespan is at least 3,000 years; the former 180-year chronology is superseded.
