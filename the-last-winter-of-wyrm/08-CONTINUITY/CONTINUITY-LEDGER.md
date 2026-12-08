@@ -1,7 +1,7 @@
 # Continuity Ledger — Family Childhood Rebuild
 
 **Authority:** Revised Story Bible, Dragon Biology, Storytelling Bible, and on-page manuscript  
-**Current manuscript scope:** Rebuilt Chapters 1–20 and accepted continuation Chapters 21–23  
+**Current manuscript scope:** Rebuilt Chapters 1–20 and accepted continuation Chapters 21–24  
 **Status:** Chapters 11–20 developmental second pass complete; first-twenty gate PASSED 2026-12-08; Chapter 21 developmental draft accepted with no material defects
 
 ## Current canon
@@ -133,3 +133,12 @@ After every chapter batch, check age/date, body condition, family relationships,
 ## Legacy draft quarantine — 2026-12-08
 
 The former Chapter 22 and former Chapters 23–58 have been moved to 10-ARCHIVE as LEGACY-CHAPTER-0022 through LEGACY-CHAPTER-0058. They are not current continuation canon and require individual reconciliation before reuse.
+
+
+## Chapter 24 update — CR 623
+
+- The protagonist physically traverses the packed strip, low shoulder, cleft, and narrow shelf, then returns to the temporary overhang.
+- She tests and rejects a loose-stone slope as unstable; no fall or injury occurs.
+- The damp mark above the low arch is observed but does not establish active flow or a connection.
+- A faint small-animal-like scent is not located; no movement or identity is attributed to the animal.
+- Exit condition: no new injury, food intake, drinking event, shelter upgrade, den, defended range, or flight capability. The route is a remembered sequence of traversed landmarks, not a proven closed circuit.
