@@ -110,7 +110,7 @@ Naruto folded his arms.
 
 The room went quiet.
 
-"Every residence, shrine, training ground, and archive that belonged to the clan. Every record seized by Root. Every asset that was confiscated after the massacre. I want a full inventory and the restoration of what can be restored."
+"Every residence, shrine, training ground, and archive that belonged to the clan. Every record that belonged to the Uchiha, wherever it ended up. Every asset that was confiscated after the massacre. I want a full inventory and the restoration of what can be restored."
 
 Kakashi leaned back.
 
