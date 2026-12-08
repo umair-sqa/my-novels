@@ -1,74 +1,52 @@
 # Chapter 10: The Serpent's Terms
 
-<small>Draft v0.2 · Structural rewrite · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
-Ren told Sasuke about the inquiry the following morning.
+Kakashi did not approve the meeting immediately.
 
-He did not present it as a solution. He showed him the copied medical references, explained what he had learned from Sakura, and named the one person he wanted to consult.
+He asked where Ren had found the references, what he intended to request, and whether Sasuke knew about the proposed consultation. When Ren answered the last question, Kakashi looked toward the Hokage's window.
 
-"Orochimaru," Sasuke said.
+"At least this time you've asked before acting."
 
-"Yes."
+"I am trying to avoid repeating my mistakes."
 
-"Why?"
+"Keep trying."
 
-"Because he has worked with Hashirama's cells more extensively than anyone else I can reach."
+The Hokage arranged the contact through an intermediary who had worked with Orochimaru during the war. Ren was given the location only after the laboratory agreed to receive him. An ANBU escort would accompany him and remain within reach. The meeting was authorized as a medical inquiry, not an exchange of favors.
 
-"That is not a recommendation."
+Sakura sent a list of questions with him.
 
-"I know."
+Ren read it on the journey.
 
-Sasuke turned a page. The notes were careful, with uncertainty marked beside every claim.
+The questions were precise: the source and concentration of the regenerative cells, the carrier solution, the expected tissue response, known rejection patterns, and what could be done if growth became uncontrolled.
 
-"You haven't contacted him?"
+There was no question asking Orochimaru to promise success.
 
-"Not yet."
+***
 
-"Good."
+The laboratory entrance was concealed behind a narrow stone passage in a wooded hillside. Ren felt the barriers before he reached the door. Several layers overlapped, each one registering the escort before the next allowed passage.
 
-Ren waited.
+The ANBU checked the threshold.
 
-Sasuke closed the notebook. "If you go, you tell Sakura what you learn. You don't bring back a vial and call it medicine."
+"Your authorization covers the consultation room only," the shinobi said. "We remain outside."
 
-"I won't."
-
-"And you do not make a deal involving the clan."
-
-"I won't."
-
-Sasuke studied him. "You say that easily."
-
-"I am trying to learn to mean it."
-
-The meeting was arranged through an intermediary who had worked with the village during the war. Ren was not given a precise location until the morning of departure. Kakashi approved the contact under supervision, with an escort that would remain outside the laboratory. Sasuke did not go. He had district obligations and refused to let the search for his arm become the centre of his life.
-
-The laboratory was built into a hillside, its entrance concealed behind a narrow stone passage. Ren felt the faint pressure of several barriers before he reached the door.
-
-The escort checked the entrance before allowing Ren to pass. A detection tag was placed against the stone, then another at the edge of the door. The readings were returned to Kakashi's office through the sealed report scroll.
-
-"You can wait here," Ren told the ANBU.
-
-"We were ordered to remain within reach."
-
-"Then remain within reach. You don't need to stand behind my chair."
-
-The masked shinobi took a position near the entrance.
+"Understood."
 
 Ren entered alone.
 
-Orochimaru was waiting inside.
+Orochimaru waited beside a table covered in sealed containers. His pale face held the faint, unsettling smile Ren remembered from the reports.
 
-"Ren Uchiha," he said, his pale eyes moving over Ren's face. "Or should I call you Raiden?"
+"Ren Uchiha. Or do you prefer Raiden?"
 
-"Ren is fine."
+"Ren."
 
-"How disappointing. The other name has a better sound."
+"How disappointing. Raiden has a more interesting sound."
 
-Ren did not respond.
+Ren did not sit until Orochimaru gestured toward the chair.
 
-Orochimaru gestured toward a chair. "You requested a discussion about regenerative medicine."
+"You asked about regenerative medicine," Orochimaru said. "Specifically, Hashirama's cells."
 
-"I need to know whether Hashirama cells can restore a lost limb."
+"I want to know whether they can restore a lost limb."
 
 "Many things can be made to grow. The more interesting question is whether the growth can be controlled."
 
@@ -76,55 +54,97 @@ Orochimaru gestured toward a chair. "You requested a discussion about regenerati
 
 "Sometimes."
 
-Ren remained standing. "I am not asking for a lecture."
+Ren placed Sakura's questions on the table.
 
-"Then you have come to the wrong place."
+"Then let's start with what you know."
 
-Orochimaru smiled and moved to a table covered in sealed containers. Some held tissue samples. Others contained cloudy fluids whose labels were too small for Ren to read.
+Orochimaru glanced at the pages.
 
-"Hashirama's cells are unusually vigorous. They can encourage regeneration, but they can also overwhelm the host. Ordinary subjects may experience rejection, uncontrolled tissue growth, or systemic failure. A concentrated formulation would be even less forgiving."
+"Your medical adviser is thorough."
 
-"What if the subject has an unusually powerful chakra network?"
+"She is responsible for the patient."
 
-"That changes the variables. It does not remove the danger."
+"And you?"
 
-Ren thought of Sasuke's Rinnegan, the Six Paths chakra, and the Indra inheritance that remained within him. Those things mattered. They were not guarantees.
+"I'm responsible for asking whether a treatment is possible. Sasuke decides whether to accept it."
 
-"I want you to develop an unbuffered, highly concentrated regenerative serum."
+Orochimaru looked up.
 
-Orochimaru's expression became attentive.
+"Ah. Sasuke."
 
-"For whom?"
+"Yes."
+
+"You must be the Uchiha who descended on Konoha believing they were about to execute him."
+
+Ren did not react.
+
+"That is not what we're discussing."
+
+"On the contrary. It tells me something about how you make decisions."
+
+"Then you know I am trying to make a different one."
+
+Orochimaru's smile widened slightly.
+
+He moved to a cabinet and removed a sealed scroll.
+
+"Hashirama's cells are unusually vigorous. They can encourage regeneration, but they can also overwhelm the host. Rejection, uncontrolled tissue growth, systemic failure. The more concentrated the formulation, the narrower the margin for error."
+
+"Could a concentrated formulation restore the arm?"
+
+"It might. A buffered serum would be easier to manage, but its regenerative effect may be insufficient for a limb that has been absent for this long. An unbuffered formulation would be more potent and far less forgiving."
+
+"That's what I want you to investigate."
+
+"An unbuffered concentration?"
+
+"Yes. Highly concentrated. Enough to attempt regeneration, not a diluted treatment designed to make the numbers look safer."
+
+Orochimaru tilted his head.
+
+"You ask for something that could kill the subject."
+
+"I am asking whether it can be made to work. I am not asking you to administer it."
+
+"How considerate."
+
+"How practical."
+
+Orochimaru gave a soft laugh.
+
+"Who is the subject?"
 
 "Sasuke Uchiha."
 
-"Ah."
+"Naturally."
 
-The sound carried more interest than surprise.
+The older shinobi's attention sharpened. He moved the scroll to one side and looked at Ren more closely.
 
-"You want to restore his arm."
+"His Rinnegan, his Six Paths chakra, and the remnants of his inherited power may alter the way his body responds. That makes him an unusual candidate. It does not make him immune to failure."
 
-"I want a treatment that could do so. He will decide whether to accept it. Sakura will review the formulation and supervise any procedure."
+"Can you assess compatibility?"
 
-"How considerate. You have brought a dangerous request and already assigned someone to stop me from enjoying it."
+"I can review the available information and formulate a hypothesis. A reliable conclusion would require more than a file."
 
-"I am serious."
+"What would you need?"
 
-"So am I."
+"His medical records. A sample of his blood. Perhaps a tissue sample from the remaining limb."
 
-Orochimaru approached a cabinet and removed a sealed scroll. He did not open it.
+"No samples without his consent."
 
-"An unbuffered concentration would be lethal to most people. The body would need to survive an initial regenerative surge before the tissue could stabilize. If the subject's chakra system cannot contain the response, the growth may become destructive."
+Orochimaru's eyes narrowed with amusement.
 
-"Could Sasuke survive it?"
+"Then your investigation may be slower than mine."
 
-"His physiology is unusual. His Rinnegan, Six Paths chakra, and the remnants of his inherited power may provide a means of surviving the process. But I cannot certify that from a conversation."
+"It will be his decision."
 
-"Then study the compatibility."
+"Very well. There are other ways to begin. I can review the records Sakura provides, then request additional information through the Hokage's office."
 
-Orochimaru's attention moved from the medical notes to Ren's hands.
+Ren nodded.
 
-"Your control is unusual. No hand signs, no visible formula, and yet the energy changes shape with very little movement."
+Orochimaru's gaze moved to his hands.
+
+"Your own abilities remain curious. No hand signs, no visible formula, and yet your energy changes shape with very little movement."
 
 "The monks taught me to control it directly."
 
@@ -132,85 +152,115 @@ Orochimaru's attention moved from the medical notes to Ren's hands.
 
 "No."
 
-"Then you may be carrying a research question far more interesting than the one you brought me."
+"Then perhaps the question you brought me is not the most interesting one."
 
-"That is not what we're discussing."
+"It is the one I came to discuss."
 
-"Not yet."
+"For now."
 
-Ren felt the barriers in the room shift. The movement was subtle, but deliberate. He did not raise his own energy.
+The barriers shifted. Ren felt the adjustment around the room, subtle but deliberate. He did not raise his own energy.
 
 "If you want to study the way I use it, ask. I will decide whether to answer. You will not take a sample or test it without permission."
 
-Orochimaru smiled. "You have learned to negotiate."
+Orochimaru's smile remained.
+
+"You have learned to negotiate."
 
 "I have learned what happens when I don't."
 
-Orochimaru tilted his head. "And what do I receive?"
+"What do you offer in return for my work?"
 
-Ren had expected the question. He had no intention of offering Sasuke's body, the clan's records, or access to his own blood.
+Ren had expected the question. He had already decided what he would not trade.
 
-"You receive a difficult problem worth solving."
+"Nothing that belongs to Sasuke. Nothing from the clan archives. No access to my blood or body."
 
-"That is not payment."
+"Then you offer nothing."
 
-"It is what I can offer without compromising the person this treatment is meant to help."
+"I offer a difficult problem worth solving, and a consultation about my energy control if I decide it is useful. Observation only. No experiments."
 
-Orochimaru's smile widened. "You are either more principled than I expected or less practical."
+Orochimaru studied him.
 
-"Both may be true."
+"An unusual form of payment."
 
-For a time, Orochimaru said nothing. Then he set the scroll on the table.
+"It's the only one I can offer without making decisions for someone else."
 
-"I will examine the available research and determine whether a formulation is possible. I want to observe your energy control during a later consultation. No tissue samples, no blood, and no access to the clan archives unless Sasuke and the Hokage authorize it."
+For several seconds, Orochimaru said nothing.
+
+Then he placed the scroll on the table.
+
+"I will examine the available research and determine whether a formulation is possible. In return, I want one supervised observation session with you at a later date. You may refuse any procedure or sampling. I will not claim that observation gives me the right to conduct experiments."
 
 Ren considered the terms.
 
-"Observation only. No experiments on me."
+"Observation only. No samples, no tests, no access to clan records."
 
 "Agreed."
 
-"And the serum is not to be administered without Sakura's review and Sasuke's consent."
+"The serum is not to be administered without Sakura's review and Sasuke's consent."
 
 "Your conditions are tedious."
 
 "They are conditions."
 
-Orochimaru gave a thin laugh. "Very well. I will contact the Hokage's office when I have something worth discussing."
+Orochimaru gave a thin laugh.
 
-Ren did not leave with a vial. He left with a conditional agreement to investigate a formulation and a warning that the proposed concentration could kill its recipient.
+"Very well. I will contact the Hokage's office when I have something worth discussing."
 
-On the journey back, the escort asked whether the meeting had been successful.
+Ren left without a vial or a promise of a cure.
+
+The ANBU escort checked the passage before they departed.
+
+"Successful?" the shinobi asked.
 
 "Not yet."
 
-"Did he agree?"
+"He agreed to investigate?"
 
-"To study the possibility."
+"He agreed to see whether a formulation is possible. He hasn't shown us anything."
 
-"That sounds like success."
+"That's a start."
 
-"It sounds like a question."
+"It's a question."
 
-When Ren returned to Konoha, Sasuke was waiting in the district courtyard. He looked at the empty hands first.
+***
+
+When Ren returned to Konoha, Sasuke was waiting in the district courtyard.
+
+He looked at Ren's empty hands first.
 
 "Nothing?"
 
-"Nothing to administer. He agreed to investigate a formulation. The risks are severe."
+"Nothing to administer. He agreed to investigate a formulation. The risks are severe, and he hasn't established whether your body can tolerate it."
 
-Ren gave him the notes and repeated the terms, including the observation Orochimaru had requested.
+Ren gave him the notes, including the request for a limited observation of Ren's energy control.
 
-Sasuke read them without comment.
+Sasuke read them.
 
-"You told him I would decide."
+"He wants to study you."
 
-"Yes."
+"He wants to observe how I shape energy. I agreed to one supervised session, if I decide to proceed."
 
-"And Sakura?"
+"Why?"
 
-"She will review everything before it goes further."
+"Because it's the only thing I can offer without making a deal on your behalf."
 
 Sasuke handed the notes back.
+
+"Did he ask for my records?"
+
+"Yes. I told him he would need your consent and the Hokage's authorization."
+
+"Good."
+
+Ren hesitated.
+
+"He thinks your chakra might help you survive the response."
+
+"Thinks?"
+
+"That is all he can say at this point."
+
+Sasuke folded the report.
 
 "Then we wait for evidence."
 
