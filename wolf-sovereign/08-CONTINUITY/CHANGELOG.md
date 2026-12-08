@@ -214,3 +214,11 @@
 - Confirmed Chapter 7 v2 supports Chapter 8's hard-line route, seep hazard, cache relocation, and knowledge boundaries. No hum mechanism or unresolved lore was asserted.
 - Existing Chapter 7 v2 beta PASS remains distinct from the editor/revision/beta full-gate requirement. No candidate promotion performed.
 - No manuscript prose, canon, Story Book, or outline changed.
+
+## 2026-12-08 — Chapter 7 v2 revision gate (no-op)
+
+- Added `10-ARCHIVE/pipeline/reviews/chapter_07_v2_revision.md`.
+- Reconciled current main Story Book v0.8.2, Rules Sheet, Draft 0.3 outline, Chapter 6 active manuscript, Chapter 7 DEFAULT plan and v2 candidate, Chapter 8 plan/candidate handoff, continuity ledger, pipeline decisions (AD-1/AD-2/AD-3 and HY-1–HY-4), REV-11, and the recorded beta gate result.
+- Applied revision-after-diagnosis, evidence/severity, downstream dependency, and serial chapter-value/payoff checks. REV-11 contains no must-fix; no textual edit was justified. Revision stage recorded as PASS/no-op.
+- Chapter 7 v2 has recorded evidence for writer, editor (REV-11), revision (this record), and beta (existing gate ledger). The beta result was not rerun in this cycle.
+- Candidate remains archived; no promotion, canon change, Story Book change, or outline authorization was made. No Chapter 8/9 gate status was inferred.
