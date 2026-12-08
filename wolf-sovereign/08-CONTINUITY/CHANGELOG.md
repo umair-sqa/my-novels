@@ -246,3 +246,13 @@
 - Applied revision-after-diagnosis, evidence/severity, downstream dependency, and serial chapter-value/payoff checks. REV-11 contains no must-fix; no textual edit was justified. Revision stage recorded as PASS/no-op.
 - Chapter 7 v2 has recorded evidence for writer, editor (REV-11), revision (this record), and beta (existing gate ledger). The beta result was not rerun in this cycle.
 - Candidate remains archived; no promotion, canon change, Story Book change, or outline authorization was made. No Chapter 8/9 gate status was inferred.
+
+
+## 2026-12-08 — REV-15 Chapter 10 v2 diagnostic review
+
+- Added `10-ARCHIVE/pipeline/reviews/chapter_10_v2_diagnostic_REV-15.md` after inspecting the current main-branch manuscript inventory, Story Book, rules, full outline, continuity/open-thread records, pipeline decisions, Chapter 10 plan and full Chapter 10 v2 candidate.
+- Applied writing-book foundation/progression, serial planning, scene craft and continuity modules, plus reviewer workflow, evidence/severity, character/plot, pacing, worldbuilding and serial chapter/batch criteria.
+- Diagnostic review found no justified rewrite. Recorded the strip-to-fever temporal association as a medium-severity intentional/verify ambiguity: sequence invites a causal inference, but the text does not establish causation and D-10 remains pending.
+- Preserved the second heartbeat, hum, Hale's limited knowledge, and the absence of a new step as unresolved manuscript facts.
+- Formal production gate was not run or passed. AD-1/AD-2 explicitly authorize Chapters 7–9; Chapter 10's DEFAULT plan/draft is not proof that the full gate authorization was extended.
+- No manuscript prose, Story Book, canon, or outline changed. Chapter 10 remains an archived candidate.
