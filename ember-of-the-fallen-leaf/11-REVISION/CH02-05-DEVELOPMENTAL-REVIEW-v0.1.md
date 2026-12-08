@@ -134,6 +134,20 @@ The water, sealing tags, ember response, later vibration, and brief line in the 
 - **Recommendation:** Keep the strongest one or two reflective closings. Let the others end on a concrete decision, relationship beat, unresolved practical consequence, or image that carries the same emotional meaning without explaining it again. Do not replace them with forced cliffhangers.
 - **Dependencies:** Chapters 2-5 as a batch; review the endings again after any revisions.
 
+### F-08. Ren's central clan-continuity obsession loses its force too quickly
+
+- **Type:** Character arc / motivation continuity
+- **Severity:** High
+- **Evidence:** Confirmed against the supplied source Story Book and character dossier; likely gap in current chapter execution
+- **Location:** Chapters 2-5, especially Chapter 2's final decision to leave Sasuke in custody, Chapter 4's "I want to help" exchange, and Chapter 5's acceptance of the Clan Elder role
+- **Source basis:** The Novel Brief describes Ren as consumed by an obsessive need to revive the Uchiha bloodline. The Story Book says his permanent infertility makes Sasuke the sole remaining vessel capable of continuing the line and calls this a consuming psychological obsession. The character dossier repeats that this obsession drives his return and says his agreement to stand down is conditional on full clan restitution.
+- **Observed in current drafts:** Ren initially says he has come to get Sasuke out because he believes the Uchiha's last heir is in danger. After Sasuke says he chose custody, Ren asks what he is supposed to do, then promises not to drag Sasuke out. Chapter 4 moves to wanting to help with Sasuke's arm. Chapter 5 gives Ren a clan office and restoration work. The drafts do not yet show the deeper conflict continuing: Ren's fear that Sasuke may choose a life that does not continue the clan, his inability to regard the matter as settled, or the personal desperation behind his fixation.
+- **Why it matters:** The immediate rescue premise is disproven, but the core motivation is not. The false execution rumor removes the immediate deadline; it does not remove Ren's infertility, his belief that the bloodline ends with him unless Sasuke continues it, or the burden he has placed on Sasuke. As written, Ren's tactical restraint can read as emotional acceptance. That softens a defining flaw and makes the change toward respecting Sasuke's agency feel too easy and too complete.
+- **Recommendation:** Separate three things: (1) Ren stops physically forcing Sasuke to leave; (2) Ren continues to believe Sasuke's choices threaten the clan's future; (3) Ren gradually learns that preserving the clan cannot mean controlling Sasuke's body or life. Let Ren leave Chapter 2 restrained but unconvinced, angry, frightened, and without a solution. Let Chapter 4 or 5 expose more of the disagreement through a concrete question about the clan's future, not a sudden biography dump. Make the Clan Elder appointment a practical outlet for his obsession, not a cure for it. The later infertility reveal should deepen/recontextualize the earlier fixation; do not reveal it prematurely in the opening siege, because the Story Book explicitly delays that truth.
+- **Character-boundary caution:** Do not solve this by making Sasuke a passive reproductive vessel. Sasuke must be allowed to reject Ren's assumptions, define what the clan means to him, and decide what future he personally wants. The conflict should be difficult precisely because Ren's grief is understandable while his claim over Sasuke's future is not legitimate.
+- **Dependencies:** Chapters 2-5; Ren's later infertility reveal; Hikari's discovery and agency; the later bloodline-union proposal; Sasuke's relationship and personal future.
+- **Author decision:** Confirm that Ren's obsession should remain psychologically active after he gives up the immediate forced rescue, with its full cause revealed later as planned by the source Story Book.
+
 ## 5. Notes to carry forward (not confirmed defects)
 
 ### N-01. Kurama's recognition is not represented in the current batch
@@ -185,7 +199,8 @@ No cut or expansion is recommended solely to hit a word-count target. The priori
 4. **Resolve F-04:** Clarify how the barrier team protects civilians while constraining Ren's route.
 5. **Author decision on F-06 and N-01:** Confirm whether Chapter 5's spontaneous anomaly is the intended design and whether Kurama should have a subtle response.
 6. **Address F-07:** Vary the chapter-ending function while preserving the home/belonging motif.
-7. **Carry N-02 and N-03 forward:** Show Ren's promised repair and clarify compact authority before later scenes rely on it.
+7. **Address F-08:** Preserve the clan-continuity obsession as an active unresolved conflict after Ren agrees not to force Sasuke out; keep the infertility reveal delayed.
+8. **Carry N-02 and N-03 forward:** Show Ren's promised repair and clarify compact authority before later scenes rely on it.
 
 ## 9. Regression checklist after revision
 
@@ -197,6 +212,7 @@ No cut or expansion is recommended solely to hit a word-count target. The priori
 - Naruto's and Kurama's knowledge is distinct; neither explains the anomaly prematurely.
 - The resonance remains unnamed and unexplained. No Eight Pillars/Eldwurms exposition is added to this opening batch.
 - Ren's injury, energy strain, and the guard/civilian damage remain consequential.
+- Ren's tactical restraint is not misrepresented as emotional acceptance of Sasuke's choices about the clan's future; his central obsession remains active and is developed gradually.
 - The compact remains an audit/restoration process, not completed restitution.
 - Chapter 4's dialogue does not repeat Chapter 2 information without a clear purpose.
 - Chapter endings do not all resolve into the same explanatory reflection.
