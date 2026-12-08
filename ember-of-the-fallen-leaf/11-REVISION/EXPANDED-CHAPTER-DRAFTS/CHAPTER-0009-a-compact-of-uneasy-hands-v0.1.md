@@ -8,7 +8,7 @@ The first inventory had been accepted. The district access map had been revised.
 
 None of it gave Ren the records he wanted.
 
-The meeting notice arrived before breakfast. This time, it carried a list of attendees and a copy of the proposed compact.
+The meeting notice arrived before breakfast. This time, it carried a list of attendees and a proposed implementation schedule to attach to the provisional compact.
 
 Ren read the document at the table.
 
@@ -40,7 +40,7 @@ Ren folded the copy.
 
 ***
 
-Kakashi had chosen a larger room this time. The table was long enough that no one had to sit shoulder to shoulder. A second copy of the compact lay at each place.
+Kakashi had chosen a larger room this time. The table was long enough that no one had to sit shoulder to shoulder. A copy of the proposed implementation schedule lay at each place.
 
 Shikamaru was there with a folder of schedules. Ino sat beside him with the barrier team's latest report. Maki had brought a narrow box of document slips and a register. Homura and Koharu occupied the far side of the table. Kakashi stood until everyone had taken a seat.
 
@@ -238,9 +238,9 @@ He signed first. Homura and Koharu signed after him. Shikamaru and Maki signed a
 
 Ren held the pen for a moment longer than necessary.
 
-The compact did not give him the district. It did not return a single scroll, answer a question about the massacre, or restore a name to the casualty list.
+The schedule did not give him the district. It did not return a single scroll, answer a question about the massacre, or restore a name to the casualty list.
 
-It gave him dates, offices, and a record of who had agreed to do what.
+It attached dates, responsible offices, and review points to the provisional compact. The signatures confirmed who had accepted those tasks. They did not certify that the work was finished.
 
 He signed as Clan Elder.
 
@@ -270,7 +270,7 @@ Shikamaru continued toward the operations office.
 
 Maki remained near the entrance, speaking with a clerk about the catalogue copies. Ino had already returned to the barrier station.
 
-Ren looked at the signed copy in his hand.
+Ren looked at the signed schedule in his hand.
 
 "Twenty-one days."
 
@@ -288,4 +288,4 @@ It would make its promises easier to measure.
 
 For now, Sasuke seemed to think that mattered.
 
-Ren folded the document and followed him down the steps.
+Ren folded the schedule and followed him down the steps.
