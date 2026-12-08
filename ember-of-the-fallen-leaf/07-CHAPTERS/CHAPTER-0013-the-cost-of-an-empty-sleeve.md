@@ -120,7 +120,7 @@ The examination took longer than he expected. When Sakura emerged, she closed th
 
 "I don't know."
 
-"Could Hashirama cells..."
+"Could Hashirama cells....."
 
 "Don't finish that sentence as if you've discovered a treatment."
 
