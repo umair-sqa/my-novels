@@ -36,3 +36,10 @@ Chapter 33, *What the Rain Loosened*, is drafted and accepted with watchpoints. 
 ## Current continuation — Chapter 34
 
 Chapter 34, *The Run After Rain*, is drafted and accepted with watchpoints. After the Chapter 32 shower, the protagonist retraces the known wall-side route once runoff narrows, observes faster-than-remembered flow carrying visible grit at the previously used runnel pocket, waits for the visible cloudiness to thin, and drinks several mouthfuls. She returns to the temporary overhang. This is one observed post-rain use, not proof of potability or reliable supply. The runnel's source, quality, and dry-interval reliability remain unknown. No food, injury, new capability, permanent den, or defended territory is established. Continue with a materially different survival decision or new evidence rather than repeating the same water-pocket visit.
+
+
+## Current operational status — 2026-12-08
+
+**Active manuscript endpoint:** Chapter 34, *The Run After Rain* (CR 623; approximately age eleven). The protagonist drank several mouthfuls from the previously used runnel pocket after visible grit thinned. Water quality, source, and reliability remain unknown; no food, injury, new capability, permanent den, or defended territory was established.
+
+**First-twenty release gate:** NOT PASSED / HOLD per the latest author instruction. The earlier Section 13 restricted pass is retained as a historical review result, but no Chapters 21–40 may be drafted, revised, or imported until a fresh consolidated regression and matching status records explicitly release the gate. Continue only safe documentation and continuity work in the meantime.
