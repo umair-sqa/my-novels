@@ -33,3 +33,10 @@ The protagonist remains at the temporary overhang on the lower western escarpmen
 ## Current chronology endpoint — Chapter 31
 
 The protagonist remains in the lower western escarpment area, returning toward the broken block above her temporary overhang. She has observed incomplete paired impressions, a short drag mark, and faint animal scent leading toward a pale scree fan. The track-maker, species, size, passage time, destination, and return behaviour remain unknown. One fragment shifted beneath her forefoot; she did not cross the unstable slope. No food or water was acquired. The temporary overhang remains her resting place; the higher recess is only a condition-specific windbreak. No injury, new capability, den, or defended territory is established.
+
+
+| CR 623, later in the first green after the thaw | ~11 | Rain crosses the lower western escarpment. Protagonist returns to the temporary overhang by the known wall-side route, observes runoff crossing its lowest entrance and passing toward the outer edge, then waits through the shower. The deeper resting hollow becomes damp but does not visibly flood during this event. She does not descend to the runnel while the lower route is wet; no food or water is acquired | 32 |
+
+## Current chronology endpoint — Chapter 32
+
+The protagonist remains at the temporary overhang. During one observed shower, the overhang kept direct rain from the deeper resting area, but runoff crossed the lowest entrance and dampness reached the rear floor. The deeper hollow did not visibly flood during this event. The overhang is not proven safe in prolonged or heavy storms, against falling stone, or against predator approach. The lower route is wet and its post-rain stability is unknown. The runnel was not visited; its source, quality, and reliability remain unknown. No food or water was acquired. The Chapter 28 small insect feeding remains the only confirmed independent-range feeding. No injury, new capability, den, or defended territory is established.
