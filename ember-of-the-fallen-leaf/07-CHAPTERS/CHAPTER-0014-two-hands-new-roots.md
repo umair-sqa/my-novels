@@ -94,6 +94,28 @@ Sasuke looked at the root.
 
 "I know."
 
+Sasuke's first attempt to use both hands for a familiar task ended with a cup tipping over.
+
+He caught it before it fell, but the water spilled across the table. Ren reached for a cloth. Sasuke took it first.
+
+"Leave it."
+
+Ren let go.
+
+Sasuke wiped the table with his restored hand, slower than he wanted. The fingers cramped before he finished. He set the cloth down and flexed them once.
+
+"Again tomorrow," he said.
+
+Ren nodded. He did not tell him that the cup had nearly fallen. Sasuke had been there.
+
+During the second week, Sakura added light resistance exercises. Sasuke complained that the progress was too slow. She told him that speed was not the measure of recovery and made him repeat the movement more carefully.
+
+The first time he managed to fasten his cloak without help, he did not mention it. Ren noticed the clasp was closed when Sasuke came out of the house.
+
+He said nothing.
+
+That was becoming a form of respect.
+
 The news did not remain private for long. A medical report reached Kakashi's office. The council requested a briefing. The security division wanted to know whether the new ability created a threat or a strategic advantage.
 
 Kakashi refused to describe it as either until Sasuke could demonstrate control.
