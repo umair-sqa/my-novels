@@ -42,7 +42,7 @@ The final mark released.
 
 The shell dissolved into a fine mist.
 
-The young woman inside drew a breath.
+The figure inside drew a breath.
 
 Her eyes opened.
 
@@ -246,6 +246,93 @@ Ren did not reach for her.
 
 Together, they left the chamber.
 
+Outside, the morning light fell across the ravine. Hikari stopped beneath the open sky and looked at the trees, the distant hills, and the unfamiliar sunlight. Her breathing remained shallow.
+
+Sakura set the medical pack on the ground several paces away.
+
+"I can examine you when you are ready. I won't come closer unless you ask."
+
+Hikari looked at the pack, then at Sakura.
+
+"No restraints?"
+
+"None."
+
+"Do you have them?"
+
+"Yes," Sakura said. "For emergencies. They are not for you unless you become an immediate danger to yourself or someone else, and I would tell you before using anything I could."
+
+Hikari studied her face, searching for the answer behind the words.
+
+"Leave the pack there."
+
+Sakura stepped back.
+
+Ren glanced toward the path. "We have a camp outside the ravine. There is water, shelter, and room to rest. We can stay here if you want."
+
+"How far is the village?"
+
+"Several days by road."
+
+Hikari looked back at the chamber entrance. Dust drifted from the cracked stone.
+
+"Not there," she said.
+
+"We won't take you back inside," Sasuke replied.
+
+She looked at him. "I meant the village."
+
+Sasuke nodded once. "Then we won't go there now."
+
+The answer seemed to surprise her. She had expected an argument, perhaps an explanation of why the clan needed her. Instead, Sasuke turned to the ANBU escort and ordered them to establish a temporary camp beyond the ravine.
+
+Hikari watched the masked shinobi move away.
+
+"Who are they?"
+
+"People assigned to protect the mission," Sasuke said.
+
+"Protect you?"
+
+"Everyone."
+
+Hikari did not look convinced.
+
+Sakura waited until Hikari glanced toward the pack again. "There is water and a clean cloth. You can take them yourself. I can explain what I would like to examine, and you can decide whether to let me."
+
+Hikari moved slowly to the pack, took the water, and left the rest untouched.
+
+She drank only a little.
+
+When she returned to the place where she had stopped, she looked at Ren.
+
+"You said your clan was destroyed."
+
+"Yes."
+
+"Who did it?"
+
+Ren held her gaze. "It is a long story. I will tell you what I know. I won't pretend I know everything."
+
+"Not now."
+
+"All right."
+
+Hikari sat on a flat stone. The movement seemed to cost her more strength than she wanted them to see.
+
+No one moved to help.
+
+After a while, she asked for a cloak. Sasuke removed his own and placed it on the ground within her reach. She waited until he stepped away before picking it up and draping it over her shoulders.
+
+It was not trust. It was shelter from the cold.
+
+The team began preparing camp beyond the ravine. Hikari watched them without speaking, measuring each movement and every distance between herself and the people who had opened the chamber.
+
+She had not agreed to return to Konoha. She had not agreed to join the clan. She had not even agreed to answer their questions.
+
+But she had chosen to leave the chamber, to drink water, and to remain where she could see the sky.
+
+For now, those were the terms they would respect.
 Outside, the morning light fell across the ravine. Hikari stopped beneath the open sky and looked at the trees, the distant hills, and the unfamiliar sunlight. Her breathing remained shallow.
 
 No one spoke.
