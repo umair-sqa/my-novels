@@ -26,3 +26,10 @@ Next work should pursue a materially different resource, route, or survival prob
 Chapter 30, *Shelter from the Turning Wind*, is drafted and accepted with minor watchpoints after developmental, causal, worldbuilding, storytelling-quality, and serial-chapter review. Stronger wind drives grit into the temporary overhang. The protagonist avoids the exposed route to the runnel and briefly revisits the higher recess first observed in Chapter 26. Under the observed gust direction, the recess reduces direct wind and dust, but its low roof and limited turning space remain constraints. She waits near the entrance facing outward, then returns to the overhang. No injury, food capture, water acquisition, den, defended territory, or new flight capability is established.
 
 Next work should pursue a materially different food/resource opportunity or consequence rather than repeating shelter tests. The higher recess remains a condition-specific windbreak, not a proven storm shelter or permanent den.
+
+
+## Chapter 31 — 2026-12-08
+
+Chapter 31, *A Trail Across the Scree*, is drafted and accepted with minor watchpoints after plot/causal, worldbuilding, storytelling-quality, and serial-chapter review. After the wind weakens, the protagonist takes the upper route and observes incomplete paired impressions, a short drag mark, and faint animal scent on a sloping shelf. The marks lead toward a pale fan of loose scree. A fragment shifts beneath her forefoot, so she withdraws rather than follow the unstable slope. Track-maker identity, species, size, passage time, destination, and return behaviour remain unknown. No food or water is acquired; no injury, den, defended territory, or new flight capability is established.
+
+Next work should turn the uncertain trail into a distinct choice or consequence only if a safe approach becomes available. Do not repeat track observation without new information, identify the animal from incomplete evidence, or treat the scree as traversable.
