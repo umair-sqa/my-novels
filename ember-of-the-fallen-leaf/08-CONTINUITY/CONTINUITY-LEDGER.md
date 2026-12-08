@@ -1,5 +1,7 @@
 # Continuity Ledger
 
+> **Active planning update (2026-12-09):** This ledger's 20-chapter sequence and timeline below are retained as historical continuity notes from the previous structure. They are superseded for current chapter numbering and relative chronology by [the expanded 29-chapter architecture](../11-REVISION/CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.1.md) and [the chronology and ensemble ledger](CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.1.md). The confirmed project facts and canon safeguards below remain active unless explicitly revised. Do not use the old Chapters 5–20 table as the current chapter order.
+
 ## Confirmed project facts
 
 - The opening takes place after the Fourth Great Ninja War.
