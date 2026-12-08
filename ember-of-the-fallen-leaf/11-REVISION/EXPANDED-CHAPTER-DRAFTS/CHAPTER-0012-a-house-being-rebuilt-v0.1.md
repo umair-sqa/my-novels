@@ -2,7 +2,7 @@
 
 <small>Expanded sequence draft v0.1 · Author review draft · Unapproved</small>
 
-The first key was handed to Sasuke on a morning when the sky threatened rain.
+By the second month of the district audit, the first key was ready to be handed back to Sasuke. The sky threatened rain that morning.
 
 It opened a room at the eastern end of the compound, one that had been used to store recovered timber and damaged household fittings. The repair crew had cleared it the previous afternoon. The floor had been checked, the ceiling braced, and the door rehung with hinges that did not match the originals.
 
