@@ -268,3 +268,14 @@
 - Preserved the second heartbeat, hum, Hale's limited knowledge, and the absence of a new step as unresolved manuscript facts.
 - Formal production gate was not run or passed. AD-1/AD-2 explicitly authorize Chapters 7–9; Chapter 10's DEFAULT plan/draft is not proof that the full gate authorization was extended.
 - No manuscript prose, Story Book, canon, or outline changed. Chapter 10 remains an archived candidate.
+
+
+## 2026-12-08 — REV-17 Chapter 12 dependency and scene-design package
+
+- Added `10-ARCHIVE/worldbuilding/wolfgod/REV-17_chapter12-dependency-and-scene-design.md`.
+- Reconciled the current project README/brief, Story Book v0.8.2, Rules Sheet v0.7/R-42, character and structure records, full outline Draft 0.3, pipeline decisions/config/continuity, open questions, rank mechanics, REV-12/REV-13, Chapter 6 active text, Chapter 7–9 plans, and Chapter 10–11 plans and candidates.
+- Confirmed that Chapter 10's plan/candidate retains the fever/resource ambiguity and keeps the bird scrap ordinary; Chapter 11's plan keeps that scrap buried. Draft 0.3 Chapter 12 still describes a hoarded core. Recorded this as a high-severity drafting dependency, not as a manuscript contradiction or a reason to rewrite prior prose.
+- Compared three L4 body architectures, three progression/resource grammars, and three Sedge-death models. Recommended (provisionally) coupled Aura/dual-form awakening, readiness + threshold demand + optional catalyst + cost, and Sedge's deliberate physical intervention. Defined capability boundaries, costs, failure cases, tactical and political dependencies, and downstream effects.
+- Added a six-scene Chapter 12 architecture as a proposal only. It is not an authorized chapter plan and does not authorize prose drafting.
+- Applied the Novel Prompt Book's structure/outline, scene-drafting, storytelling-quality, and worldbuilding-consistency workflows; applied the Novel Review Prompt Book's ordered review, evidence/severity, author-intent, dependency, and serial chapter/batch safeguards.
+- No canon, Story Book, Rules Sheet, full outline, active manuscript, Chapter 10–11 candidate, or author decision register was changed. REV-12/REV-13 remain proposals. Chapter 12 remains blocked pending explicit author decisions and a formal authorized plan.
