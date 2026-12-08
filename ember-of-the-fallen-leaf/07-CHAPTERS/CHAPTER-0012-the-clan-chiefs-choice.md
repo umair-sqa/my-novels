@@ -154,6 +154,34 @@ Ren looked at the report.
 
 "I won't."
 
+That evening, Sasuke went to the compound office and reviewed the next month's restoration schedule. He moved one inspection because the western roof crew needed another day. He assigned Ren to the archive review and asked that the security detail be rotated so the same guards were not stationed at the district gate every night.
+
+Ren brought the revised list.
+
+"You should be resting," he said.
+
+"I am sitting."
+
+"That isn't the same thing."
+
+Sasuke marked the final line. "You sound like Sakura."
+
+"She is usually right."
+
+"Usually?"
+
+"Don't make me say it."
+
+Sasuke set the brush down. "The district doesn't stop because I am having a procedure. The workers need decisions. Maki needs someone to sign the archive requests. The guards need a schedule."
+
+"I can handle those."
+
+"I know. That's why I'm giving them to you."
+
+Ren took the papers.
+
+For a moment, the treatment seemed less like a private medical decision and more like one responsibility among many. Sasuke was not surrendering his role while he faced the risk. He was arranging for the work to continue.
+
 The procedure was scheduled for the following week, after Sakura completed the final review. Kakashi approved the secure medical arrangements. Orochimaru would provide the formulation and remain available for technical consultation, but Sakura would direct the treatment.
 
 Sasuke signed the consent document himself.
