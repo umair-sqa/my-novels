@@ -27,3 +27,19 @@ The protagonist remains about eleven, within walking and climbing capability and
 ## Chapter 28 handoff
 
 The protagonist remains about eleven, within established walking and climbing capability and the prior short assisted-glide envelope. She has an exposed temporary overhang, a visible runnel of unknown source/reliability, an unidentified uncaught animal at the slab refuge, and one small insect feeding from a damp sunlit seam. No substantial meal, reliable prey supply, permanent den, defended range, powered flight, or new biological milestone exists.
+
+
+## Progress — Chapter 29
+
+- [x] Chapter 29, *When the Stone Dries*, drafted and accepted with watchpoints.
+- The protagonist returns to the Chapter 28 insect seam under a drier surface condition and sees no insects.
+- She declines to break the crust or dig into the pinholes because their contents and structure remain unknown.
+- She inspects only a short additional stretch of the visible runnel and withdraws from one shifting stone.
+- No food is captured; the Chapter 28 feeding remains small and does not establish a reliable supply.
+- [ ] Pursue a materially different food opportunity, route, or survival problem; do not repeat the same seam inspection unchanged.
+- [ ] Keep insect identity, recurrence, water dependence, and runnel source/reliability unknown.
+- [ ] Reassess the higher recess only when a distinct condition makes the test narratively and practically useful.
+
+## Chapter 29 handoff
+
+The protagonist remains about eleven, within established walking and climbing capability and the prior short assisted-glide envelope. She has an exposed temporary overhang, a visible runnel of unknown source/reliability, an unidentified uncaught small animal at the slab refuge, one prior small insect feeding, and a dry insect seam with no visible activity on the latest return. No substantial meal, reliable prey supply, permanent den, defended range, powered flight, or new biological milestone exists.
