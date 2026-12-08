@@ -2,7 +2,7 @@
 
 Branch: `draft/ember-of-the-fallen-leaf-ch01-20`  
 Target: Chapters 1–20  
-Status: **Structural rewrite and first scene-expansion pass completed for Chapters 2–20. Formal developmental/continuity review completed for Chapters 2–5 only; targeted revisions and author decisions remain open. Chapters 6–20 still require formal review. All Chapters 2–20 remain unapproved.**
+Status: **Structural rewrite and first scene-expansion pass completed for Chapters 2–20. Formal developmental/continuity review and style-baseline calibration completed for Chapters 1–5; targeted revisions and author decisions remain open. Chapters 6–20 still require formal review. Ember Writing Style Guide v1.0 is the project-specific style profile for future drafting. All Chapters 2–20 remain unapproved.**
 
 | Chapter | Title | File | Current draft state | Approx. words | Approval |
 |---|---|---|---|---:|---|
@@ -38,13 +38,14 @@ The old early-Hikari and White Zetsu resurrection sequence has been removed from
 
 ## Quality status and remaining work
 
-The structural rewrite and first scene-expansion pass are complete for Chapters 2–20. Chapters 2–5 have received an initial formal developmental/continuity diagnostic, but they are **not final manuscript-ready chapters yet**. See [CH02-05 Developmental Review v0.1](CH02-05-DEVELOPMENTAL-REVIEW-v0.1.md).
+The structural rewrite and first scene-expansion pass are complete for Chapters 2–20. Chapters 2–5 have received an initial formal developmental/continuity diagnostic, and Chapters 1–5 have been used to calibrate the project-specific writing style. They are **not final manuscript-ready chapters yet**. See [CH02-05 Developmental Review v0.1](CH02-05-DEVELOPMENTAL-REVIEW-v0.1.md), [CH01-05 Style Baseline Audit v0.1](CH01-05-STYLE-BASELINE-AUDIT-v0.1.md), and [Ember Writing Style Guide v1.0](EMBER-WRITING-STYLE-GUIDE-v1.0.md).
 
 - Chapters 2–20 currently range from approximately 1,039 to 2,955 words. Chapter length is not a pass/fail criterion; the shorter chapters need review to determine whether their dramatic material supports further scene development.
 - Chapter 1 has received a separate advisory opening review and remains approved. Its main development notes are that Ren's obsession is under-signalled, Kurama's source-defined recognition is absent from the opening clash, the execution report could be more clearly framed as rumour, and Ren's distinctive Sharingan/Ember eye imagery is not described. These findings do not change Chapter 1 approval or its text.
 - The Chapters 2–5 review now identifies eight prioritized findings. In addition to the technical/structural issues listed in the review, a high-priority character-arc finding is that Ren's defining obsession with Uchiha continuity loses force too quickly after Sasuke refuses extraction. His decision not to physically force Sasuke out must not be mistaken for emotional acceptance of Sasuke's choices or a resolution of the bloodline conflict.
 - The review also tracks Kurama's absent early sensory response, Ren's promised but not yet completed repair, and the compact's signatories/authority as notes or open decisions rather than confirmed defects. The source Story Book deliberately delays disclosure of Ren's infertility; do not expose it during the opening siege merely to explain his behavior.
 - Chapters 6–20 have not yet received formal review. Full-batch pacing, prose, setup/payoff, and serial-readiness checks remain outstanding.
+- The new style guide is calibrated against Chapters 1–5. It does not authorize changes to Chapter 1 and does not mark Chapters 2–5 as approved. Its main style targets are Ren's subjective narrative presence, varied chapter endings, more scene-driven exposition in Chapter 4, differentiated dialogue strategies, and continued use of environmental storytelling and tactical clarity.
 - The original source package is available in the user's Library and was used for this review. It is not yet migrated into the active repository branch. Specific Hikari history and exact vault mechanics remain provisional where the supplied sources do not settle them.
 - Orochimaru's exact exchange, and the detailed serum formulation/protocol, remain draft-level details requiring author review.
 - The current chapters must not be treated as approved merely because they have been expanded or passed basic mechanical checks.
@@ -70,12 +71,15 @@ The structural rewrite and first scene-expansion pass are complete for Chapters 
 
 ## Completed review artifacts
 
+- [Ember Writing Style Guide v1.0](EMBER-WRITING-STYLE-GUIDE-v1.0.md) - project-specific narrative identity, POV, character voice, prose, scene craft, action, exposition, emotional progression, serial momentum, house style, and drafting checklist.
+- [Chapters 1–5 Style Baseline Audit v0.1](CH01-05-STYLE-BASELINE-AUDIT-v0.1.md) - evidence-based calibration of the approved opening and current unapproved drafts; diagnostic only, no chapter prose changed.
 - [Chapter 1 Opening Review v0.1](CH01-OPENING-REVIEW-v0.1.md) - advisory, canon-aware assessment of the opening hook, Ren's motive, opening clash, presentation, and Chapter 1–5 handoff. Chapter 1 remains approved and unchanged.
 - [Chapters 2–5 Developmental Review v0.1](CH02-05-DEVELOPMENTAL-REVIEW-v0.1.md) - character/plot, knowledge/relationship, pacing/repetition, world/power-system, and storytelling diagnosis. No chapter prose was modified in this review.
 
 ## Canon and style safeguards
 
 - Chapter 1 is approved and must remain unchanged unless the author requests a revision.
+- Use EMBER-WRITING-STYLE-GUIDE-v1.0.md as the project-specific style profile when drafting and revising; it supplements, and does not replace, the Novel Prompt Book or canon records.
 - Chapters 2–20 remain unapproved.
 - Ren Uchiha is the protagonist's canonical birth name; Raiden is his Temple of the Sun name. Hikari Uchiha is a separate character.
 - Use exactly five periods (`.....`) for intentional interruptions. Do not use em dashes in manuscript prose.
