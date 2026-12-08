@@ -26,3 +26,9 @@
 - Current active manuscript endpoint: Chapter 32. During one shower, runoff crosses the lowest part of the temporary overhang entrance and passes toward the outer edge. The deeper resting hollow becomes damp but does not visibly flood. The protagonist waits rather than descend to the wet runnel route. No food or water is acquired; the overhang remains temporary, and longer-storm safety is unknown.
 - Chapter 0033: What the Rain Loosened; CR 623, accepted with watchpoints.
 - Current active manuscript endpoint: Chapter 33. After the Chapter 32 shower, the protagonist observes several tiny unidentified creatures beneath a damp wall-side stone lip and catches one after a failed attempt. This is a very small feeding, not a dependable supply. She does not visit the runnel; post-rain footing remains unverified. No new capability, den, or defended territory is established.
+
+
+- Chapter 0034: The Run After Rain; CR 623, accepted with watchpoints.
+- Current active manuscript endpoint: Chapter 34. The protagonist returns to the known runnel after the Chapter 32 shower, waits for visible grit to thin, drinks several mouthfuls, and returns to the temporary overhang. Water quality, source, and reliability remain unknown. No food, injury, new capability, permanent den, or defended territory is established.
+
+**Production gate:** First-twenty gate currently NOT PASSED / HOLD per the latest author instruction. Do not draft Chapters 21–40 until a fresh consolidated review and matching status records explicitly pass.
