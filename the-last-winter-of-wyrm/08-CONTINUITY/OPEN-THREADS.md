@@ -31,3 +31,13 @@
 | Water runnel | Flow observed again and used for drinking | Source, quality, and dry-interval reliability remain unknown | ACTIVE / UNVERIFIED |
 | Small animal at slab refuge | Still unidentified and uncaught | Revisit only with a genuinely different approach or new evidence; do not repeat the same interception | ACTIVE / UNIDENTIFIED |
 | Temporary overhang | Remains the chosen rest place after Chapter 29 | Continue treating as temporary and exposed; no den or defended range | ACTIVE |
+
+
+## Chapter 30 update — 2026-12-08
+
+| Thread | Latest development | Required next work | Status |
+|---|---|---|---|
+| Food security | No food captured in Chapter 30; Chapter 28 remains the only small independent-range feeding in this sequence | Pursue a materially different prey/resource opportunity or consequence; do not repeat the insect seam or slab interception unchanged | ACTIVE |
+| Temporary overhang | Wind and grit entered more directly during Chapter 30 | Treat as usable but exposed; do not assume all-weather protection | ACTIVE |
+| Higher recess | Briefly reduced direct wind and dust under one observed gust direction; low roof and limited turning space remain | Do not call it a den or safe storm shelter; test further only if a distinct event justifies it | OPEN / CONDITION-SPECIFIC |
+| Water runnel | Not visited during Chapter 30 wind episode; source and reliability remain unknown | Resume observation only when route conditions permit; do not infer drought or source | ACTIVE / UNVERIFIED |
