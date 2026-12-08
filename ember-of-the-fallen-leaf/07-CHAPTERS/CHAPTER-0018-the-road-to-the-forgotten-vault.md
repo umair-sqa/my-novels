@@ -84,6 +84,42 @@ Sasuke glanced at him. "Can you tell what?"
 
 They continued more slowly.
 
+The delay forced them to change the second day's route.
+
+The old map showed a narrow crossing between two ridges. When they reached the marker, the path ended at a washout where rainwater had cut through the slope. The ANBU escort checked the far side and returned with a shake of the head.
+
+"We cannot cross here with the medical pack."
+
+Tetsu studied the map. "There should be a bridge."
+
+"There isn't one now," Nao replied.
+
+Ren looked down into the ravine. "I can fly the equipment across."
+
+Sakura tightened the strap on the pack. "You can fly yourself across. That does not mean you can carry all of this without exhausting yourself."
+
+"We lose half a day taking the ridge."
+
+"Then we lose half a day."
+
+Sasuke examined the route. "The ridge is longer but stable. We take it."
+
+Ren looked at him. "The chamber has been sealed for centuries. Another few hours won't matter."
+
+"Then there is no reason to risk the supplies."
+
+The team followed the ridge. The climb was slower than the crossing would have been, and the rain made the stone slippery. Tetsu's ankle began to ache again. He denied it until Sakura stopped the group and checked the bandage.
+
+"You're not protecting the mission by hiding an injury," she said.
+
+"I'm not hiding it."
+
+"You didn't tell me."
+
+Tetsu looked away. Nao took part of his equipment without waiting for him to offer it.
+
+They reached the ravine after sunset, tired and behind schedule but with the supplies intact.
+
 A rainstorm arrived before they reached the ravine. The track became slick, and the ANBU escort found a safer route along the ridge. By the time they descended, the light was fading.
 
 The entrance was built into the hillside. Most of the outer wall had collapsed, but a circular stone doorway remained intact. Eight shallow grooves surrounded a central seal. Several markings had been worn away.
