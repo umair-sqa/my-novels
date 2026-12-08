@@ -37,3 +37,6 @@
 
 | 2026-12-08 | Legacy Chapters 0022–0058 | Moved the former Chapter 22 and former Chapters 23–58 from the active chapter directory into 10-ARCHIVE as LEGACY-CHAPTER-0022 through LEGACY-CHAPTER-0058; preserved all original blob content | ARCHIVE / SUPERSEDED | Remove duplicate chapter numbering and prevent the CR 642 / age-30, 180-year draft from being mistaken for active continuation |
 | 2026-12-08 | Chapter 0023 and review | Drafted and accepted Water Between Stones; recorded the short visible runnel route, three landmarks, hidden course beneath a low arch, unidentified insect, and unresolved water source/reliability | REVIEW / ACCEPTED | Advance survival learning without inventing a spring, mapped connection, potable source, prey identity, den, or new capability |
+
+
+| 2026-12-08 | Chapter 0024 and review | Drafted and accepted A Circuit of Cover; recorded the physically traversed route through packed grit, low shoulder, cleft, and narrow shelf, plus rejection of an unstable slope | REVIEW / ACCEPTED | Advance route knowledge without inventing a closed circuit, safe water, prey, den, territory, or new flight capability |
