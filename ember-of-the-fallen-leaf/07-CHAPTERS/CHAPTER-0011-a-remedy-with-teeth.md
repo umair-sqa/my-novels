@@ -114,6 +114,36 @@ Sasuke did not respond. Naruto picked up the mission reports and handed them to 
 
 The next several days were spent reviewing the evidence. Sakura questioned Orochimaru through a secure channel. He answered some questions in detail and dismissed others as premature. She rejected two assumptions in his model and requested clarification on the expected interaction between the regenerative cells and Sasuke's existing chakra network.
 
+The first technical conference took place over a secure communication seal. Sakura sat at the consultation table with the report, a blank sheet, and two medical-nin who had agreed to help her check the formulation's assumptions.
+
+Orochimaru appeared in the seal's projection with the same faint smile he had worn during Ren's visit.
+
+"You're the one who has decided my work needs a second opinion."
+
+"I'm the one responsible for the patient," Sakura replied. "I need the concentration, the carrier, the expected sequence of tissue response, and the evidence supporting each step."
+
+"Evidence is a generous word for preliminary research."
+
+"Then label the preliminary research. Don't write an expected outcome as though it has already been demonstrated."
+
+Orochimaru's eyes narrowed with amusement. "You are very strict."
+
+"I am responsible for what happens after the serum enters his body. You are responsible for telling me what you made."
+
+The conversation lasted longer than Ren expected. Sakura rejected the idea that Sasuke's chakra reserves alone could be treated as a safeguard. She asked what signs would indicate uncontrolled regeneration and which observations were based on prior samples rather than projections.
+
+Orochimaru answered some questions directly. For others, he said the response could not be known until the formulation was tested in a compatible subject.
+
+"Then it remains an unknown," Sakura said. "We will not build the emergency plan around a guess."
+
+When the communication ended, one of the medical-nin looked at her notes.
+
+"Do you think he is hiding something?"
+
+"I think he likes being the only person in the room who knows the answer. That is not the same as proof that he is hiding something."
+
+She marked the unresolved points and sent the list to Kakashi for the next review.
+
 Orochimaru did not appreciate being corrected.
 
 That made Sakura more confident in the need for independent oversight.
