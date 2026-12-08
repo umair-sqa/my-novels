@@ -66,3 +66,10 @@ At the end of Chapter 24, the protagonist remains at the temporary overhang on t
 
 
 | CR 623, following Chapter 23 | ~11 | Protagonist traverses a route from the overhang approach through packed grit, a low shoulder, a cleft, and a narrow shelf above the hidden runnel section; rejects an unstable loose-stone slope and returns to the overhang. No water source, prey, den, closed safe circuit, or defended range is established | 24 |
+
+
+| CR 623, after Chapter 24 | ~11 | Protagonist retraces the cleft and known climb, inspects the overhang's resting space and exposed approach, and elects to use it provisionally. No prey, water, den, defended range, or new flight capability established | 25 |
+
+## Current chronology endpoint — Chapter 25
+
+The protagonist remains at the temporary overhang. She has retraced the cleft route and inspected the resting space, confirming partial wind cover and an exposed lower approach. She elects to use it for temporary rest while continuing to search. The runnel source and reliability, slab animal identity, alternate exits, and fauna traffic remain unknown. No food or water gain, permanent den, defended range, or new flight capability is established.
