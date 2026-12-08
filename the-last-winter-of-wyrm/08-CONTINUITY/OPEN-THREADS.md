@@ -74,3 +74,12 @@
 ## Documentation dependency resolution — 2026-12-08
 
 The Chapter 31 review's stated Storytelling Bible retrieval limitation was caused by an incorrect path assumption during that run. The authoritative file exists at 11-REVISION/STORYTELLING-BIBLE.md, matching the Story Book's link and the active revision blueprint. It was fetched and checked for Chapter 32. No missing Storytelling Bible document needs reconstruction.
+## Chapter 33 update — 2026-12-08
+
+| Thread | Latest development | Required next work | Status |
+|---|---|---|---|
+| Food security | Chapter 33 yields one very small unidentified creature after the Chapter 28 insect feeding; neither event establishes a reliable supply | Change the survival problem or resource strategy next; avoid another near-identical small-creature capture without a new ecological or tactical development | ACTIVE |
+| Damp wall-side crease | Several tiny moving creatures observed beneath a projecting lip; one caught, another movement retreats beyond reach | Keep identity, relation to Chapter 28 insects, abundance, and recurrence unknown; do not force access or infer moisture dependence | OPEN / UNIDENTIFIED |
+| Wet lower route | Remains visibly damp after Chapter 32 shower; protagonist does not descend to the runnel | Reassess only when needed and cautiously; do not assume the footing has stabilised | OPEN / UNVERIFIED |
+| Water runnel | Not visited in Chapters 32–33 | Source, quality, and reliability remain unknown | ACTIVE / UNVERIFIED |
+| Temporary overhang | Remains the resting place; entrance runoff has thinned, rear floor remains damp from the shower | Keep temporary; one shower does not establish all-weather safety or a den | ACTIVE / CONDITION-LIMITED |
