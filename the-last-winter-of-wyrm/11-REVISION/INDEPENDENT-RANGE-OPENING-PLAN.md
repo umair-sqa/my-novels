@@ -44,7 +44,14 @@ The father's reproductive role, mating system, exact species taxonomy, geologica
 | 2026-12-08 | Chapter 22 drafted and accepted. The animal is seen but escapes beneath the slab; the protagonist learns that a direct lunge and forcing the stone are unsafe. The animal and possible second refuge route remain unidentified/unconfirmed. |
 
 
-## Progress — Chapter 26\n\n- [x] Chapter 25, The First Return, completed and accepted; overhang remains temporary, no den or prey supply established.\n- [x] Chapter 26, Where the Wind Turns, drafted and accepted with watchpoints. A higher recess is inspected but remains unverified; a tilted slab is avoided after grit shifts.\n- [ ] Reassess the higher recess under different conditions before relying on it.\n- [ ] Advance food security without forcing a successful hunt.\n\n## Progress — Chapter 23 — 2026-12-08
+## Progress — Chapter 26
+
+- [x] Chapter 25, The First Return, completed and accepted; overhang remains temporary, no den or prey supply established.
+- [x] Chapter 26, Where the Wind Turns, drafted and accepted with watchpoints. A higher recess is inspected but remains unverified; a tilted slab is avoided after grit shifts.
+- [ ] Reassess the higher recess under different conditions before relying on it.
+- [ ] Advance food security without forcing a successful hunt.
+
+## Progress — Chapter 23 — 2026-12-08
 
 Chapter 23 follows the visible runnel from the lower shelf. The protagonist learns a short route marked by a split stone, pale slab, and low arch. Water passes beneath the arch and disappears from view. No source, destination, spring, mapped connection, dry-season reliability, or potability is established. The chapter is accepted after review. Chapter 24 remains a proposal and must begin from the actual Chapter 23 exit state.
 
@@ -64,4 +71,11 @@ Chapter 24 is accepted after continuity and serial-chapter review. It adds a phy
 ## Chapter 25 handoff
 
 The protagonist has a familiar but exposed temporary rest site and one physically retraced route. She has not caught the slab animal, established a reliable water source, or secured food independence. The next chapter should introduce a genuinely new survival question or consequence only where supported by established ecology and demonstrated capability. Do not force a successful hunt or a new shelter discovery.
-\n\n## Progress — Chapter 26\n\n- [x] Chapter 25, The First Return, completed and accepted; the overhang remains temporary and no food supply or den is established.\n- [x] Chapter 26, Where the Wind Turns, drafted and accepted with watchpoints. The protagonist inspects a higher recess but does not rely on it; a nearby tilted slab shifts under load and is avoided.\n- [ ] Reassess the higher recess under different conditions before any sustained use.\n- [ ] Advance food security without forcing a successful hunt.\n
+
+
+## Progress — Chapter 26
+
+- [x] Chapter 25, The First Return, completed and accepted; the overhang remains temporary and no food supply or den is established.
+- [x] Chapter 26, Where the Wind Turns, drafted and accepted with watchpoints. The protagonist inspects a higher recess but does not rely on it; a nearby tilted slab shifts under load and is avoided.
+- [ ] Reassess the higher recess under different conditions before any sustained use.
+- [ ] Advance food security without forcing a successful hunt.
