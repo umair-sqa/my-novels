@@ -1,3 +1,17 @@
+## Continuation-artifact quarantine — 2026-12-09
+
+**Classification:** Chapters 21–34 and their associated state/review records already exist in the repository. Their presence and chapter-level review dispositions are historical repository facts; they are **not** authorization to continue the novel and do not satisfy the first-twenty release gate.
+
+Until the first-twenty gate is explicitly released in all controlling records:
+
+- Treat Chapters 21–34, their individual state files, and their chapter reviews as **quarantined continuation artifacts** for audit/reference only.
+- Do not draft, revise, canon-promote, re-sequence, or import any additional Chapter 21–40 material.
+- Do not interpret “accepted” in an individual chapter review as approval to publish or continue the sequence. Those are local review dispositions, subordinate to the novel-level production gate.
+- Do not silently delete or rewrite these existing artifacts. Preserve them so their provenance and any continuity dependencies can be assessed after the gate review.
+- The active canon and authorized opening sequence remain Chapters 1–20. The Chapter 20 exit condition is the only permitted starting point for any future continuation planning.
+
+This classification resolves the apparent conflict between existing continuation files and the current author instruction. It does not change events in those files into canon, and it does not alter the NOT PASSED / HOLD decision.
+
 ## Current operational gate — 2026-12-08
 
 **FIRST-TWENTY GATE: NOT PASSED / HOLD.** The current author instruction explicitly identifies the gate as NOT PASSED. Section 13 of the developmental review and the previous blueprint recorded a historical restricted pass on 2026-12-08, but no current author-approved release supersedes this hold. Do not draft, revise, or import Chapters 21–40 until a fresh consolidated regression and matching final status are recorded in the review, blueprint, batch state, and this file. This hold does not change confirmed canon or erase the documented Chapters 11–20 remediation.
