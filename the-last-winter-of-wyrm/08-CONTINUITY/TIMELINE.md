@@ -1,6 +1,6 @@
 # Timeline — Crownfold Reckoning
 
-**Active scope:** Rebuilt Chapters 1–20 and accepted survival-first continuation Chapters 21–23.  
+**Active scope:** Rebuilt Chapters 1–20 and accepted survival-first continuation Chapters 21–24.  
 **Long-life canon:** The protagonist's natural lifespan is at least 3,000 years.  
 **Superseded:** The orphaned-hatchling opening, former age-three surface transition, former CR 612–641 opening chronology, and former CR 612–792 / 180-year life chronology.
 
@@ -62,4 +62,7 @@ Do not reuse dates, ages, or events from the old 58-chapter chronology without e
 
 ## Current chronology endpoint
 
-At the end of Chapter 23, the protagonist remains at the temporary overhang on the lower western escarpment shelf. She can retrace a short visible section of the runnel using three local landmarks and knows where it disappears beneath a low arch. She has not found its source or destination, proven water safety or seasonal reliability, caught prey, established a den, or claimed a defended range. She has used walking and climbing only; no new flight capability is demonstrated.
+At the end of Chapter 24, the protagonist remains at the temporary overhang on the lower western escarpment shelf. She can retrace the visible runnel section and one physically traversed route through the packed strip, low shoulder, cleft, and narrow shelf. She rejected an unstable loose-stone descent. The water source and reliability remain unknown; no prey has been caught, no den or defended range exists, and no new flight capability is demonstrated.
+
+
+| CR 623, following Chapter 23 | ~11 | Protagonist traverses a route from the overhang approach through packed grit, a low shoulder, a cleft, and a narrow shelf above the hidden runnel section; rejects an unstable loose-stone slope and returns to the overhang. No water source, prey, den, closed safe circuit, or defended range is established | 24 |
