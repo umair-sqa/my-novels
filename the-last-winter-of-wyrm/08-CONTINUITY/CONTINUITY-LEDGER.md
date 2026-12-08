@@ -58,3 +58,16 @@
 - A small fragment shifts beneath her forefoot; she tests the firmer inner edge and withdraws rather than cross the loose fan.
 - No food or water is acquired; no injury, new capability, den, or defended territory is established.
 - Full state: 08-CONTINUITY/CHAPTER-0031-STATE.md; review: 11-REVISION/CHAPTER-0031-REVIEW.md.
+
+
+## Chapter 32 update — CR 623
+
+- Rain crosses the lower western escarpment while the protagonist is returning toward the temporary overhang.
+- She waits beneath the broken block's shallow projection, then uses the known wall-side route during a lull.
+- Runoff crosses the lowest part of the overhang entrance and passes toward the outer edge; she crosses at a raised, visibly firmer point.
+- The deeper resting hollow becomes damp at the surface but does not visibly flood during this one shower.
+- She waits rather than descend toward the runnel while the lower route is wet.
+- No food or water is acquired; no injury or new movement capability is established.
+- The overhang's protection is limited to the observed shower; prolonged-storm performance, drainage, roof stability, falling-stone risk, and predator safety remain unknown.
+- Runnel source, quality, and reliability remain unknown. The overhang remains temporary; no den or defended territory is established.
+- Full state: 08-CONTINUITY/CHAPTER-0032-STATE.md; review: 11-REVISION/CHAPTER-0032-REVIEW.md.
