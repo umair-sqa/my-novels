@@ -1,3 +1,12 @@
+## 2026-12-08 — REV-7 chapter dependency and authorization audit
+
+- Added `10-ARCHIVE/reviews/REV-7_chapters-7-12-dependency-and-authorization-audit.md`.
+- Reconciled active Chapters 1–6, Story Book, Rules Sheet, current full-outline draft, open questions, chapter-plan inventory, approvals ledger, and REV-6.
+- Confirmed that the revised Chapter 7 plan remains unapproved and that no active scene plans exist for Chapters 8–12.
+- Mapped actual low-level dependencies: core/resource and step mechanics (Ch8/10/12), tribute authority and selection procedure (Ch9/11/12), and L4 body/aura transition (Ch12–20).
+- Distinguished those dependencies from later-only D-12 (L7 refusal), D-13 (envoy origin), and unrelated high-rank mobility questions.
+- No canon, manuscript prose, Story Book, outline, or chapter plans changed. Drafting remains paused under the explicit pipeline gate pending author authorization.
+
 # Changelog — Wolf God story book
 
 ## v0.1 — 2026-10-23
