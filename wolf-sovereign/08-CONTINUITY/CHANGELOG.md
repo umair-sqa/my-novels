@@ -181,3 +181,13 @@
 - Confirmed Chapter 10's final gate remains unknown in the reviewed ledger; do not infer PASS from its writer report.
 - Reconfirmed AD-1/AD-2 authorize the Chapter 7–9 drafting workflow on defaults, not canonization or automatic extension to Chapter 12. Active published chapters remain 1–6.
 - No manuscript prose, Story Book, approved canon, or outline changed.
+
+## 2026-12-08 — REV-11 Chapter 7 v2 editorial review
+
+- Added `10-ARCHIVE/reviews/REV-11_chapter-7-v2-editorial-review.md`.
+- Re-read Chapter 7 v2 in full against its DEFAULT plan, Chapter 6, Chapter 8 DEFAULT plan, current Story Book/rules, Outline Draft 0.3, continuity records, v1 editorial findings, v2 beta report, and gate ledger.
+- Editorial verdict: PASS with non-blocking watch items. The checked v1 must-fix and should-fixes are materially resolved in v2; no Critical, Major, or Moderate finding was identified.
+- Recorded minor/observational watch items for Hale's implicit selection outcome and the young wolf's non-assistance; preserved both as intentional/unknown rather than inventing motives or explanatory dialogue.
+- Confirmed Chapter 7 v2 supports Chapter 8's hard-line route, seep hazard, cache relocation, and knowledge boundaries. No hum mechanism or unresolved lore was asserted.
+- Existing Chapter 7 v2 beta PASS remains distinct from the editor/revision/beta full-gate requirement. No candidate promotion performed.
+- No manuscript prose, canon, Story Book, or outline changed.
