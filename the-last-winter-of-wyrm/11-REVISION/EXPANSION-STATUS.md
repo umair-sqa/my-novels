@@ -19,3 +19,10 @@ Next work should test recurrence under a meaningfully different condition or pur
 Chapter 29, *When the Stone Dries*, is drafted and accepted with watchpoints after developmental, causal, worldbuilding, and serial-chapter review. The protagonist returns to the Chapter 28 damp seam under a drier surface condition and sees no insects. She declines to break the crust or dig into the pinholes, follows only a short additional stretch of the visible runnel, and withdraws when one stone shifts under her foreclaw. She returns to the temporary overhang without food capture. The cause of insect absence, recurrence conditions, runnel source/reliability, and other prey availability remain unknown. No new capability, den, or defended territory is established.
 
 Next work should pursue a materially different resource, route, or survival problem. Do not repeat the same seam inspection unchanged or infer an insect life cycle from two observations.
+
+
+## Chapter 30 — 2026-12-08
+
+Chapter 30, *Shelter from the Turning Wind*, is drafted and accepted with minor watchpoints after developmental, causal, worldbuilding, storytelling-quality, and serial-chapter review. Stronger wind drives grit into the temporary overhang. The protagonist avoids the exposed route to the runnel and briefly revisits the higher recess first observed in Chapter 26. Under the observed gust direction, the recess reduces direct wind and dust, but its low roof and limited turning space remain constraints. She waits near the entrance facing outward, then returns to the overhang. No injury, food capture, water acquisition, den, defended territory, or new flight capability is established.
+
+Next work should pursue a materially different food/resource opportunity or consequence rather than repeating shelter tests. The higher recess remains a condition-specific windbreak, not a proven storm shelter or permanent den.
