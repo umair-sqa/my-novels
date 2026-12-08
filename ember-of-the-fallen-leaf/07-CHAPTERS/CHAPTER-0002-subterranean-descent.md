@@ -384,7 +384,7 @@ Ren looked at him.
 
 Naruto's expression was no longer mocking.
 
-"Maybe I don't know what it's like to lose the Uchiha clan. But I know what it's like to grow up alone. I know what it's like to have people decide what you are before they even try to understand you."
+"Maybe I don't know what it's like to lose the Uchiha clan. But I know what it's like to grow up alone. I know what it's like to have people judge you, to decide who you are, without ever bothering to know you."
 
 Ren's eyes narrowed.
 
