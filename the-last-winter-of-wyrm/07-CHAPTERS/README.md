@@ -12,3 +12,7 @@
 
 - Chapter 0029: When the Stone Dries; CR 623, accepted with watchpoints.
 - Current active manuscript endpoint: Chapter 29. The protagonist returns to the Chapter 28 insect seam under a drier condition and sees no insects; she inspects only a short runnel extension, withdraws from a shifting stone, and returns to the temporary overhang without food capture. Insect recurrence and water source/reliability remain unknown.
+
+
+- Chapter 0030: Shelter from the Turning Wind; CR 623, accepted with minor watchpoints.
+- Current active manuscript endpoint: Chapter 30. Stronger wind drives grit into the temporary overhang; the protagonist briefly tests the higher recess as a condition-specific windbreak, then returns to the overhang. No food or water is acquired, and no den, defended territory, injury, or new capability is established.
