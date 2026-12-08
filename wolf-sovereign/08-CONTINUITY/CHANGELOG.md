@@ -1,3 +1,14 @@
+## 2026-12-08 — REV-14 Chapter 8 v2 editorial and continuity review
+
+- Added `10-ARCHIVE/reviews/REV-14_chapter-8-v2-editorial-and-continuity-review.md` for archived Chapter 8 v2 (SHA-256 `580cf2884fcf5239f9fff0dc3fda75dce09bac203c92b3cfabb11e36d433dfb5`, 3,443 reported words).
+- Reconciled the current main tree, active manuscript inventory, Story Book v0.8.2, Rules Sheet, world/character/structure records, Draft 0.3 full outline, continuity/timeline/open threads, decisions/configuration, Chapter 7–9 plans, Chapter 8 writer report, v1 editorial review, v2 beta review, and pipeline gate ledger.
+- Applied the writing prompt book's serial chapter planning, scene drafting, developmental/line editing, continuity, plot-causality, worldbuilding, power-system, progression-arc, and outline modules; applied the review prompt book's ordered workflow, reviewer principles, evidence/severity, knowledge/relationship, pacing, magic-system, web-novel, and chapter/batch retention modules.
+- Editorial result: PASS for the archived Chapter 8 v2 candidate. Verified the six v1 editorial should-fixes are present. No structural rewrite or prose change is justified.
+- Recorded REV14-01 (low / possible: concentration of “Nobody” / negative-observation beats; optional only) and REV14-02 (low / likely: Chapter 9 should account for the remaining elk carcass left “to come back to”).
+- Added `10-ARCHIVE/pipeline/reviews/chapter_08_v2_revision.md` recording a no-op revision PASS. Existing Chapter 8 v2 beta PASS matches the exact candidate SHA. AD-2 writer/editor/revision/beta stages are therefore evidenced as complete for this archived candidate only.
+- No active manuscript prose, Story Book, canon, full outline, chapter plan, or authoritative continuity-ledger facts changed. Candidate not promoted.
+- Next safe action: continue Chapter 9's authorized DEFAULT workflow and carry the remaining-carcass disposition into its continuity handoff; preserve meat-only giving and unresolved mysteries.
+
 ## 2026-12-08 — REV-13 Level 4 aura and body-transition design proposal
 
 - Added `10-ARCHIVE/worldbuilding/wolfgod/REV-13_level4-aura-and-body-transition-design.md`.
