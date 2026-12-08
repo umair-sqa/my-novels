@@ -47,5 +47,5 @@
 - Do not treat scree as safely traversable.
 - Preserve walking/climbing and previously established short assisted-glide envelope only.
 
-## Scope limitation
-The Storytelling Bible file referenced by the Story Book was not retrievable at its linked path during this run. The review relies on the available Story Book, Dragon Biology, manuscript, and continuity records; the missing reference was not reconstructed.
+## Scope correction — 2026-12-08
+The Storytelling Bible is present at 11-REVISION/STORYTELLING-BIBLE.md, matching the Story Book's reference and the active revision blueprint. It was fetched and checked in the subsequent Chapter 32 run. The earlier retrieval limitation was a path-resolution mistake, not a missing project source. Chapter 31's verdict and substantive findings are unchanged.
