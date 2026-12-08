@@ -22,10 +22,10 @@
 | 3 | Fire and Lightning | Day 0–1 | Existing approved manuscript | Approved |
 | 4 | The Truth of the Night | Night 1 | Existing approved manuscript | Approved |
 | 5 | The Tremor in the Pillars | Days 2–3 | Existing v0.4 draft; revise against expanded architecture | Unapproved |
-| 6 | A Village That Wakes | Days 3–7 | New chapter required | Not drafted |
+| 6 | A Village That Wakes | Days 3–7 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0006-a-village-that-wakes-v0.1.md` | Draft v0.1; unapproved |
 | 7 | The Ashes Beneath the Archive | Week 2 | Existing Chapter 6 v0.4 is source material; remap/revise | Unapproved |
-| 8 | What the Village Remembers | Weeks 2–3 | New chapter required | Not drafted |
-| 9 | A Compact of Uneasy Hands | Weeks 3–4 | New chapter required; expand the compact into a real process | Not drafted |
+| 8 | What the Village Remembers | Weeks 2–3 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0008-what-the-village-remembers-v0.1.md` | Draft v0.1; unapproved |
+| 9 | A Compact of Uneasy Hands | Weeks 3–4 | Staged draft: `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CHAPTER-0009-a-compact-of-uneasy-hands-v0.1.md` | Draft v0.1; unapproved |
 | 10 | A Name Beneath the Seal | Weeks 5–6 | Existing Chapter 7 v0.4 is source material; remap/revise | Unapproved |
 | 11 | A Place at the Table | Days after release | Existing Chapter 8 v0.4 is source material; widen naturally | Unapproved |
 | 12 | A House Being Rebuilt | Month 2 | New chapter required; district restoration and first limited handovers | Not drafted |
@@ -59,4 +59,4 @@
 
 ## Important limitation in the current branch
 
-This register and the new architecture are structural changes. The existing active manuscript files still use the old 1–20 filenames and v0.4 headers for Chapters 5–20. Those files are not yet a finished or correctly numbered 1–29 sequence. The remapping and new prose must be performed in controlled batches so the repository does not temporarily contain ambiguous duplicate chapter numbers or silently overwrite approved text.
+This register and the new architecture are structural changes. Three inserted chapters (6, 8, and 9) now exist as staged v0.1 prose under `11-REVISION/EXPANDED-CHAPTER-DRAFTS/`, with a scoped review note. The active manuscript files still use the old 1–20 filenames and v0.4 headers for Chapters 5–20. The staged drafts are not yet integrated into `07-CHAPTERS`, and the repository is not yet a finished or correctly numbered 1–29 manuscript. Remapping and further prose revision must be performed in controlled batches so the repository does not contain ambiguous duplicate chapter numbers or silently overwrite approved text.
