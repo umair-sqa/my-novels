@@ -166,4 +166,37 @@ Orochimaru.
 
 Ren closed the notebook.
 
+Before leaving the archive, Ren checked the references one more time. The earliest notes did not describe limb restoration. They described survival after catastrophic injury, tissue rejection, and the difficulty of containing regenerative growth once it began.
+
+He copied none of the claims that lacked a source. Beside one passage, he wrote *unverified*. Beside another, *not applicable to Sasuke without examination*.
+
+Maki watched him from the other end of the table.
+
+"You're being careful."
+
+"I'm trying."
+
+"Most people who arrive here looking for a cure already know what they want to hear."
+
+Ren closed the record. "I know what I want. That doesn't make it true."
+
+Maki returned to her own work.
+
+When Ren left the archive, he found Sasuke in the courtyard speaking with the security detail. He waited until the guards had gone.
+
+"I found references to Hashirama-cell regeneration," Ren said. "Nothing that proves it can restore your arm."
+
+"Then why continue?"
+
+"Because there is enough to ask a specialist. Not enough to ask you to accept anything."
+
+Sasuke watched him for a moment.
+
+"Good. Ask your questions. Bring the answers back. Do not turn them into a decision for me."
+
+"I won't."
+
+Sasuke returned to the house.
+
+Ren remained in the courtyard, looking at the hand that had not been lost and the arm that had. He had to remind himself that the decision belonged to Sasuke even if the hope had become his own.
 He would speak to Sasuke before taking another step. This time, he would not let concern become an excuse to act without him.
