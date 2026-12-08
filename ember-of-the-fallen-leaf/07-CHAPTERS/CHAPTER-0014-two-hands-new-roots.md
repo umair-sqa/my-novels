@@ -1,6 +1,6 @@
 # Chapter 14: Two Hands, New Roots
 
-<small>Draft v0.2 · Structural rewrite · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
 The first week after the treatment was not a victory.
 
@@ -34,7 +34,7 @@ Sasuke could lift a cup, but not hold it comfortably for long. He could write a 
 
 On the fourth day, Sakura gave him a set of simple exercises and told him to stop when the pain changed from ordinary strain to sharp discomfort.
 
-"How do I tell the difference?"
+"How do I tell the difference?" Sasuke asked.
 
 "You tell me what you feel, and I decide whether to examine it."
 
@@ -60,6 +60,8 @@ He disliked needing help more.
 
 Ren learned to offer it once and wait for the answer.
 
+***
+
 The first sign of Wood Style appeared during a rehabilitation exercise.
 
 Sasuke was standing in the courtyard with one hand pressed against the soil. Sakura had asked him to focus on the chakra flow through the restored arm, not to force any technique. The ground shifted beneath his palm.
@@ -70,7 +72,7 @@ It was no longer than Ren's finger.
 
 Sasuke stared at it.
 
-Sakura crouched beside him. "Did you intend that?"
+"Did you intend that?" Sakura asked.
 
 "No."
 
@@ -88,39 +90,43 @@ Ren approached, careful not to step on the new growth.
 
 "Possibly," Sasuke said.
 
-Sakura examined the soil and the chakra trace. "We need repeated observations before naming the mechanism. The cells may have changed how your body expresses its chakra. That doesn't mean you can control it yet."
+Sakura examined the soil and the chakra trace.
+
+"We need repeated observations before naming the mechanism. The cells may have changed how your body expresses its chakra. That doesn't mean you can control it yet."
 
 Sasuke looked at the root.
 
 "I know."
 
-Sasuke's first attempt to use both hands for a familiar task ended with a cup tipping over.
+The root was cut away only after Sakura recorded it. She kept a small sample of the soil and asked Sasuke to describe what he had felt. He gave her a precise account: pressure in the palm, a pull along the forearm, and an instinctive response to the ground beneath him. He could not reproduce it on command.
 
-He caught it before it fell, but the water spilled across the table. Ren reached for a cloth. Sasuke took it first.
+"Then we don't train it yet," Sakura said.
 
-"Leave it."
+Sasuke looked at her.
 
-Ren let go.
+"Why?"
 
-Sasuke wiped the table with his restored hand, slower than he wanted. The fingers cramped before he finished. He set the cloth down and flexed them once.
+"Because we don't know whether the response came from you, the tissue, or the serum's lingering effect. I want another examination before you try again."
 
-"Again tomorrow," he said.
+"I can feel the difference."
 
-Ren nodded. He did not tell him that the cup had nearly fallen. Sasuke had been there.
+"You can feel something. That's not the same as understanding it."
 
-During the second week, Sakura added light resistance exercises. Sasuke complained that the progress was too slow. She told him that speed was not the measure of recovery and made him repeat the movement more carefully.
+Ren watched Sasuke consider the answer.
 
-The first time he managed to fasten his cloak without help, he did not mention it. Ren noticed the clasp was closed when Sasuke came out of the house.
+"Fine," Sasuke said at last.
 
-He said nothing.
+Sakura made a note.
 
-That was becoming a form of respect.
+***
 
-The news did not remain private for long. A medical report reached Kakashi's office. The council requested a briefing. The security division wanted to know whether the new ability created a threat or a strategic advantage.
+The recovery took longer than any of them wanted.
 
-Kakashi refused to describe it as either until Sasuke could demonstrate control.
+By the end of the first month, Sasuke could use the hand for ordinary tasks, though long periods of writing or training still caused pain. He had begun rehabilitation with light resistance, and the new arm was slowly learning the movements the rest of his body remembered.
 
-At the briefing, one council member called the result a military asset.
+He also began to notice when people watched it.
+
+The first public discussion came during a briefing at the Hokage's office. A medical report had reached the council. One member called the result a military asset.
 
 Sasuke's expression went cold.
 
@@ -130,11 +136,13 @@ Sasuke's expression went cold.
 
 "You called my body an asset."
 
-Kakashi intervened before the exchange could harden. "The report will state the medical outcome and the observed manifestation. It will not classify an ability that has not been tested."
+Kakashi intervened before the exchange could harden.
+
+"The report will state the medical outcome and the observed manifestation. It will not classify an ability that has not been tested."
 
 The council was not satisfied, but the wording stood.
 
-Later, Ren found Sasuke in the courtyard, practicing the simplest grip exercises.
+Ren found Sasuke in the courtyard afterward, repeating a basic grip exercise.
 
 "How does it feel?" Ren asked.
 
@@ -144,13 +152,17 @@ Later, Ren found Sasuke in the courtyard, practicing the simplest grip exercises
 
 "What answer were you expecting?"
 
-Ren looked at the restored hand. "I thought you might be happy."
+Ren looked at the restored hand.
+
+"I thought you might be happy."
 
 "I am."
 
 "You don't look it."
 
-Sasuke flexed his fingers. "I can feel the difference. I can feel the pain. I can feel how much work remains. I don't need to perform happiness for you."
+Sasuke flexed his fingers.
+
+"I can feel the difference. I can feel the pain. I can feel how much work remains. I don't need to perform happiness for you."
 
 Ren nodded.
 
@@ -166,7 +178,9 @@ Sasuke considered him, then returned to the exercise.
 
 Ren sat on the low wall.
 
-After a while, Sasuke held out the practice cup. "Take this."
+After a while, Sasuke held out the practice cup.
+
+"Take this."
 
 Ren accepted it.
 
@@ -178,36 +192,48 @@ Sasuke took the cup with his restored hand. Water trembled against the rim, but 
 
 It was a small movement. No one applauded.
 
-The next morning, the archive clerk brought a bundle of records that had been found behind a collapsed shelf. Most were damaged inventories, but one cross-reference pointed to an older register from the Warring States period. The name was partly obscured by water damage.
+***
 
-Sasuke studied the page.
+The months that followed were not quiet, but they were steadier.
 
-"Have you seen this mark before?" he asked Ren.
+Sasuke's hand gained strength. The shoulder no longer stiffened after every session, and he gradually returned to longer training periods. The Wood Style manifestation remained unpredictable. A second attempt produced only a faint green trace beneath the soil. A third produced nothing at all.
 
-Ren leaned closer.
+Sakura refused to call it mastery.
 
-"No. But it matches the notation on the old cabinet."
+Sasuke did not ask her to.
 
-The clerk placed the remaining pages on the table.
+Ren continued the archive work. The first batch of massacre records had been copied and indexed. The sealed directive remained under review, and the lower register Maki had requested had not yet been released. The provisional compact had created a process, not an answer.
 
-"There's a name in the margin," she said. "I couldn't confirm it."
+One afternoon, Maki brought a bundle of cross-references from the Warring States section.
 
-Ren read the surviving characters.
+"These weren't part of the massacre records," she said. "They were found while we compared the older branch registers."
 
-Hikari.
+Sasuke set down his brush.
 
-Sasuke looked at the warning beneath it. The ink had faded, but one line remained legible.
+"What do they refer to?"
 
-*Do not open the chamber without understanding why she was placed inside.*
+"I don't know yet. One mark appears beside a name in two separate catalogues. The entries were filed under different dates."
 
-Neither spoke for a while.
+Ren leaned over the page.
 
-The restored arm had given Sasuke a new set of possibilities and a new set of questions. The archive had done the same for the clan.
+The mark was unfamiliar, but something about its shape reminded him of the circular pattern he had seen during the first resonance.
 
-Ren closed the register.
+"Can we trace it?"
 
-"We find out who she was before we decide anything."
+"Possibly. The lower index is incomplete, and the original bundle is too fragile to open without preservation work."
 
-Sasuke nodded.
+Sasuke looked at the notation.
 
-"That is the first sensible thing you've said about this."
+"Then have it preserved first."
+
+Maki nodded.
+
+Ren read the name in the margin. It was partly obscured, with only the first few strokes visible.
+
+They had another archive to investigate.
+
+The restored arm had given Sasuke a new set of possibilities and a new set of questions. The records had done the same for the clan.
+
+Neither result had made the work easier.
+
+They had only made the next step possible.
