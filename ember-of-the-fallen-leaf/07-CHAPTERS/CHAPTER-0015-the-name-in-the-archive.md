@@ -1,18 +1,26 @@
 # Chapter 15: The Name in the Archive
 
-<small>Draft v0.2 · Structural rewrite · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
-By the following year, Sasuke could use his restored arm through a full day of ordinary work, though strenuous training still left it aching. The archive project had continued through the intervening months, one damaged register at a time.
+By the following spring, Sasuke could use his restored arm through a full day of ordinary work. Strenuous training still left it aching, and Sakura continued to monitor the shoulder, but the worst of the recovery had passed.
+
+The archive work had taken longer.
+
+The lower index had been preserved in sections. Several cross-references led nowhere. Others pointed to entries that had been copied, reclassified, or placed in the wrong period. Maki had refused to let anyone treat an old catalogue label as proof of what a document contained.
+
+Ren had learned not to argue with her about that.
 
 The name appeared on a page that had been catalogued twice and understood neither time.
 
-Ren found it while reconciling the damaged Warring States register with the newer inventory. The first clerk had marked the page as a list of sealed weapons. The second had filed it under disputed clan property. Neither note explained the symbol beside the name.
+He found it while reconciling the damaged Warring States register with the newer inventory. The first clerk had marked the page as a list of sealed weapons. The second had filed it under disputed clan records. Neither note explained the symbol beside the entry.
 
 Hikari Uchiha.
 
-Ren read it aloud.
+Ren read the name silently before speaking it aloud.
 
-Sasuke looked up from the opposite end of the table. "Where?"
+Sasuke looked up from the opposite end of the table.
+
+"Where?"
 
 Ren turned the register.
 
@@ -24,29 +32,33 @@ Sasuke read the line twice.
 
 "Who wrote this?"
 
-"The ink is different from the original entry. We need the archive clerk to compare it."
-
-The clerk, an older woman named Maki, came over with her magnifying lens. She studied the page without touching it.
-
-"The lower note was added later. The paper is the same, but the ink isn't."
+"The ink is different from the original entry," Maki said. "The paper is the same, but the lower note was added later."
 
 "How much later?" Ren asked.
 
 "Not enough to date it. It could be decades. It could be a century."
 
-Ren pointed to the branch mark. "Does this identify her family?"
+Ren pointed to the branch mark.
+
+"Does this identify her family?"
 
 "Possibly. The notation was used by more than one branch."
 
-Sasuke turned to the next page. "Then we don't know whether she was sealed by her own branch or by someone else."
+Sasuke turned to the next page.
 
-Maki nodded. "We don't even know whether the chamber was built for her."
+"Then we don't know whether she was sealed by her own branch or by someone else."
+
+Maki nodded.
+
+"We don't even know whether the chamber was built for her."
 
 Ren looked at the name again. He had expected the archive to return familiar faces: names from his childhood, household records, perhaps a list of relatives who had been away during the massacre. Instead, it had given him someone who might have lived centuries before Konoha existed.
 
 "Could she still be alive?" he asked.
 
-Maki hesitated. "The record says sealed. It doesn't say dead."
+Maki hesitated.
+
+"The record says sealed. It doesn't say dead."
 
 Sasuke closed the register.
 
@@ -58,9 +70,11 @@ They spent the rest of the morning comparing references. One scroll described a 
 
 Maki made them stop before moving to the next drawer.
 
-"Which document is the original?" she asked.
+"Which document is the original?"
 
-Ren pointed to the oldest register. "That one."
+Ren pointed to the oldest register.
+
+"That one."
 
 "How do you know?"
 
@@ -80,11 +94,13 @@ Ren disliked being corrected in front of him. He disliked more that Maki was rig
 
 "Then we record the classification as uncertain," he said.
 
-Maki nodded. "That is all I can do until the paper is examined."
+Maki nodded.
 
-They spent the next hour comparing the documents by ink, paper, and handwriting. The process was slow, and it produced no new answer about Hikari. It did establish that at least one of the claims in the current archive catalogue had been carried forward without verification.
+"That is all I can do until the paper is examined."
 
-When Maki placed the sheets into separate preservation sleeves, Ren asked whether the work could be completed before the council reviewed the expedition request.
+They spent the next hour comparing the documents by ink, paper, and handwriting. The process was slow, and it produced no new answer about Hikari. It did establish that at least one claim in the current archive catalogue had been carried forward without verification.
+
+When Maki placed the sheets into separate preservation sleeves, Ren asked whether the work could be completed before the council reviewed any expedition request.
 
 "Not all of it," she said. "But enough to show which claims are supported and which are not."
 
@@ -106,9 +122,9 @@ Ren wanted to treat the contradictions as evidence of deliberate concealment. Sa
 
 "Someone wrote that word."
 
-"That is not the same thing?"
+"That isn't the same thing?"
 
-"No. It tells us how the writer saw her. It does not tell us who she was."
+"No. It tells us how the writer saw her. It doesn't tell us who she was."
 
 Ren disliked the distinction because he knew it was necessary.
 
@@ -134,9 +150,9 @@ Later, Sasuke found Ren in the courtyard, staring at the register copy.
 
 "You're already thinking about opening the chamber."
 
-"I am thinking about the possibility that someone is alive."
+"I'm thinking about the possibility that someone is alive."
 
-"And I am thinking about the possibility that the record is wrong."
+"And I'm thinking about the possibility that the record is wrong."
 
 "Would you leave it sealed if there were a chance?"
 
@@ -157,3 +173,4 @@ Ren folded the copy.
 It was not enough to satisfy him.
 
 It was enough to stop him from making a promise.
+
