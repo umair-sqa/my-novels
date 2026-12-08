@@ -1,6 +1,6 @@
 # Chapter 13: The Living Wood
 
-<small>Draft v0.2 · Structural rewrite · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
 The treatment room had been prepared before dawn.
 
@@ -8,23 +8,29 @@ Sakura checked the equipment herself. A second medical-nin reviewed the monitori
 
 Before Sasuke arrived, Sakura made the team review the stop conditions again.
 
-The second medical-nin read each item aloud while the third checked the monitoring seals against the procedure notes. The formulation remained unopened. Its container carried Orochimaru's seal and a separate identification mark from the Hokage's office.
+The second medic read each item aloud while the third checked the monitoring seals against the procedure notes. The formulation remained unopened. Its container carried Orochimaru's seal and a separate identification mark from the Hokage's office.
 
 Sakura compared both marks with the report.
 
-"These match," she said.
+"These match."
 
-The second medic looked at the procedure table. "The emergency seal is ready."
+The second medic looked at the procedure table.
+
+"The emergency seal is ready."
 
 "Show me."
 
 He demonstrated the placement. Sakura checked the distance and adjusted it by a small amount.
 
-Ren watched the preparations from the doorway. The room had the careful, almost domestic quality of a place where people had done the same work many times. Every instrument had a place. Every person knew what to check. It did not make the treatment safe. It made the uncertainty less chaotic.
+Ren watched from the doorway. The room had the careful, almost domestic quality of a place where people had done the same work many times. Every instrument had a place. Every person knew what to check.
+
+It did not make the treatment safe.
+
+It made the uncertainty less chaotic.
 
 Kakashi arrived before Sasuke.
 
-"Are you ready?" he asked Sakura.
+"Are you ready?"
 
 "As ready as we can be."
 
@@ -34,7 +40,9 @@ Kakashi arrived before Sasuke.
 
 Kakashi accepted the answer.
 
-Ren looked at the sealed container. "What if the process becomes uncontrollable?"
+Ren looked at the sealed container.
+
+"What if the process becomes uncontrollable?"
 
 "Then I do what I can to keep him alive."
 
@@ -44,9 +52,15 @@ Ren looked at the sealed container. "What if the process becomes uncontrollable?
 
 Ren lowered his eyes.
 
-Ren stood beyond the marked line.
+Sakura checked the clock.
 
-He had been told not to interfere unless Sakura asked. He had agreed. That did not make waiting easier.
+"Ren, you need to stand beyond the marked line. You are not part of the treatment team."
+
+"I know."
+
+"Then don't make me remind you."
+
+He took his place.
 
 Sasuke entered under his own power.
 
@@ -68,11 +82,13 @@ Sakura reviewed the procedure once more. She explained the expected stages, the 
 
 "One. If the regeneration begins spreading beyond the missing limb?"
 
-"We stop the infusion and manage the response. We have measures prepared, but I cannot guarantee they will be enough."
+"We stop the infusion and manage the response. We have measures prepared, but I cannot guarantee they'll be enough."
 
 "Understood."
 
-Sakura looked toward Ren. "You can speak to him now. Briefly."
+Sakura looked toward Ren.
+
+"You can speak to him now. Briefly."
 
 Ren stepped closer.
 
@@ -82,13 +98,23 @@ Ren stepped closer.
 
 "I know. I needed to say it."
 
-Sasuke's eye rested on him. "Then don't make me reassure you."
+Sasuke's eye rested on him.
+
+"Then don't make me reassure you."
 
 Ren nodded and stepped back.
 
 Orochimaru's voice came through the communication seal. He confirmed the serum's concentration and the order of administration. Sakura repeated the formulation details back to him, correcting one timing instruction before proceeding.
 
-The first portion entered Sasuke's bloodstream.
+"Your timing is conservative," Orochimaru remarked.
+
+"It's the timing I approved."
+
+"Naturally."
+
+Sakura closed the first seal.
+
+The serum entered Sasuke's bloodstream.
 
 For several seconds, nothing happened.
 
@@ -104,9 +130,13 @@ Sasuke's breathing changed. Beneath the skin of his left shoulder, the tissue be
 
 "Reduce the flow."
 
-Orochimaru's voice came through the seal. "The cells are responding. Do not interrupt too early."
+Orochimaru's voice came through the seal.
 
-Sakura ignored him. "I am directing the procedure."
+"The cells are responding. Do not interrupt too early."
+
+Sakura did not look at the projection.
+
+"I am directing the procedure."
 
 The flow slowed.
 
@@ -134,7 +164,7 @@ Ren took one step before he stopped himself.
 
 Sakura's hands moved quickly. She adjusted the infusion and pressed a stabilizing seal against Sasuke's chest. The pattern around his shoulder shifted. For a moment, the new tissue darkened, then returned to a living colour.
 
-"Hold the line," she said.
+"Hold the line."
 
 The serum container emptied.
 
@@ -144,15 +174,15 @@ His left hand lay open on the sheet.
 
 It was not yet moving.
 
-Sakura checked the pulse at the wrist, then the fingers. "There is circulation."
+Sakura checked the pulse at the wrist, then the fingers.
+
+"There is circulation."
 
 "Can he move it?" Ren asked.
 
 "Not yet."
 
-Sasuke's eyes opened.
-
-He stared at the hand.
+Sasuke's eyes opened. He stared at the hand.
 
 "Don't try to use it," Sakura said. "You have a new limb, not a trained one. The nerves and muscles need time to stabilize."
 
@@ -166,11 +196,15 @@ He stopped.
 
 Ren let out a breath he had not realized he was holding. His knees felt weak, but he remained standing.
 
-Orochimaru's voice returned. "An interesting result."
+Orochimaru's voice returned.
+
+"An interesting result."
 
 Sakura closed the communication seal.
 
-The second medic checked the readings again. "The regenerative response has slowed. His chakra network is still active, but the immediate surge is over."
+The second medic checked the readings again.
+
+"The regenerative response has slowed. His chakra network is still active, but the immediate surge is over."
 
 "Continue observation," Sakura said. "No one leaves him unattended."
 
@@ -180,7 +214,9 @@ Sasuke looked at him.
 
 "Don't say it."
 
-Ren swallowed. "I wasn't going to."
+Ren swallowed.
+
+"I wasn't going to."
 
 "You were."
 
@@ -189,14 +225,6 @@ Ren swallowed. "I wasn't going to."
 For the first time that morning, Sasuke's expression shifted.
 
 The arm was restored. The danger had not vanished. Sakura had not declared the treatment a success beyond the immediate result, and no one knew what long-term complications might appear.
-
-Ren looked at the hand resting on the sheet.
-
-It moved again, barely.
-
-Sasuke watched it with an expression Ren could not read.
-
-Sakura did not let the room turn into a celebration.
 
 She checked the circulation again, recorded the colour and temperature of the new tissue, and ordered continued monitoring. The second medic moved the emergency equipment closer. The container was sealed and removed for controlled storage.
 
@@ -214,15 +242,21 @@ A while later, the door opened and Naruto entered with a paper bag.
 
 "I brought food."
 
-Sakura looked at the bag. "He cannot eat that yet."
+Sakura looked at the bag.
+
+"He cannot eat that yet."
 
 "I brought it for everyone."
 
 "Then everyone can wait."
 
-Naruto set the bag on the counter and looked at Sasuke. "You still with us?"
+Naruto set the bag on the counter and looked at Sasuke.
 
-Sasuke opened one eye. "Unfortunately."
+"You still with us?"
+
+Sasuke opened one eye.
+
+"Unfortunately."
 
 Naruto's grin appeared and vanished quickly. He looked at the restored arm, then at the monitoring seals.
 
@@ -241,4 +275,6 @@ Sakura gave Naruto a brief nod. He had understood when to leave the questions al
 The room settled again. Ren remained beside the bed, watching the rise and fall of Sasuke's breathing. He had wanted the arm restored so badly that he had imagined the moment as an ending.
 
 It was not an ending. It was a patient under observation, a medical team refusing to relax too soon, and a man who had chosen a risk now waiting to learn what that choice had cost him.
+
 The clan had gained nothing yet. Sasuke had gained a possibility, and the work of learning how to live with it was only beginning.
+
