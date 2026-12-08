@@ -279,3 +279,18 @@
 - Added a six-scene Chapter 12 architecture as a proposal only. It is not an authorized chapter plan and does not authorize prose drafting.
 - Applied the Novel Prompt Book's structure/outline, scene-drafting, storytelling-quality, and worldbuilding-consistency workflows; applied the Novel Review Prompt Book's ordered review, evidence/severity, author-intent, dependency, and serial chapter/batch safeguards.
 - No canon, Story Book, Rules Sheet, full outline, active manuscript, Chapter 10–11 candidate, or author decision register was changed. REV-12/REV-13 remain proposals. Chapter 12 remains blocked pending explicit author decisions and a formal authorized plan.
+
+
+## 2026-12-08 — REV-18 integrated Chapter 10–11 candidate and serial review
+
+- Added `10-ARCHIVE/reviews/REV-18_ch10-11-integrated-candidate-and-serial-review.md`.
+- Re-fetched and read both complete current-main archived candidates: Chapter 10 v2 (3,338 words; blob SHA `a1b57aabedd05f691bf76dc73276ac8aab231df4`) and Chapter 11 v3 (3,255 words; blob SHA `49c9b62779bd8a86092e9ca36242e44eb8f6db9c`). Both exceed the 3,000-word minimum.
+- Reconciled both candidates with their DEFAULT plans, Story Book v0.8.2, Rules Sheet/R-42, Draft 0.3 outline, decision register, continuity ledger, Chapter 6 active manuscript, and REV-12/REV-13/REV-17.
+- Completed an integrated character/plot, pacing/repetition, world/system, prose/voice, continuity, and web-novel serial-value diagnostic. Found effective rhythm contrast between Chapter 10's inward survival/relationship focus and Chapter 11's social pressure/reconnaissance. No mandatory rewrite was justified.
+- Recorded REV18-01 (Medium, Intentional/verify): Hale's “It isn't food” may be read as an unapproved progression rule or unsupported knowledge. Preserve pending interpretation; do not add system exposition.
+- Recorded REV18-02 (Low): “The talk that had named her” may imply literal naming; optional clarity adjustment only.
+- Recorded REV18-03 (Note): fever duration is deliberately sensory/unanchored; preserve unless a later chronology dependency requires precision.
+- Recorded REV18-04 (Low, Intentional/verify): Chapter 11's designation of Hale must not be treated as proof of formal selection/tribute mechanics.
+- Confirmed strip eaten, ordinary bird scrap buried and still present, fever cause unknown, hum/second beat unexplained, Hale/Burr knowledge bounded, and wrong-sweet trail used as planned. Chapter 12's hoarded-core outline reference remains unreconciled with Ch10–11 candidate continuity.
+- This is diagnostic review only. AD-1/AD-2 authorize the full four-stage gate for Chapters 7–9; no equivalent gate authorization was established for Chapters 10–11. No production-gate status was inferred, no candidate promoted, and no prose/canon/Story Book/Rules Sheet/outline changed.
+- Applied Novel Prompt Book usage, structure/outline, scene drafting, storytelling-quality and worldbuilding-consistency workflows; applied Novel Review Prompt Book's ordered workflow, reviewer principles, evidence/severity, and chapter/batch serial audit. No platform readiness or measured retention claim made.
