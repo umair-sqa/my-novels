@@ -42,3 +42,10 @@ Chapter 32, *Rain at the Mouth*, is drafted and accepted with minor watchpoints 
 The overhang offers limited protection from direct rain under this observed condition only. Its performance in prolonged/heavy storms, drainage, roof stability, falling-stone risk, and predator safety remain unknown. The lower route's post-rain stability and the runnel's source, quality, and reliability remain unknown.
 
 Next work should pursue a materially distinct food opportunity or a consequential survival choice supported by new evidence. Do not repeat the same track observation, insect-seam inspection, or shelter test without a new condition or result.
+## Chapter 33 — 2026-12-08
+
+Chapter 33, *What the Rain Loosened*, is drafted and accepted with watchpoints after continuity, causal, worldbuilding, storytelling-quality, and serial-chapter review. After the Chapter 32 shower, the protagonist tests the raised entrance crossing and follows the wall-side shelf rather than descend over the still-wet lower route. She observes several very small moving creatures beneath a projecting stone lip. Her first attempt fails; she waits and catches one, while another movement retreats beyond reach. She stops rather than force access.
+
+The creatures remain unidentified. Their relationship to the Chapter 28 insects, abundance, recurrence, and moisture dependence are unknown. The capture is a very small feeding, not a substantial meal or dependable supply. No water, injury, new capability, den, or defended territory is established.
+
+Next work should change the survival problem or resource strategy rather than repeat another small-creature capture. The runnel remains unvisited since the rain; source, quality, and reliability remain unknown. Post-rain lower-route footing is unverified.
