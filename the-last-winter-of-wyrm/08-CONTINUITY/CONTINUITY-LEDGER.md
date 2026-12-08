@@ -34,3 +34,16 @@
 - No new injury, capability, den, or defended territory is established.
 - Insect absence cause and recurrence remain unknown; do not infer a seasonal or water-dependent life cycle.
 - Full state: 08-CONTINUITY/CHAPTER-0029-STATE.md; review: 11-REVISION/CHAPTER-0029-REVIEW.md.
+
+
+## Chapter 30 update — CR 623
+
+- Wind enters the temporary overhang more directly than in prior observations and carries loose grit across its floor.
+- Protagonist avoids the exposed descent toward the runnel while the gusts make footing and visibility less comfortable.
+- She revisits the higher recess first observed in Chapter 26. Under the observed gust direction, it reduces direct wind and dust.
+- The roof remains low, the floor pebbled, and turning space awkward; she waits briefly near the entrance facing outward so she can leave without turning.
+- She returns to the temporary overhang without injury.
+- The recess is only a condition-specific windbreak observation, not a proven storm shelter, permanent den, or mapped passage.
+- No food or water is acquired in Chapter 30; the Chapter 28 insect feeding remains small and non-reliable.
+- No new injury, capability, territory, or geological mechanism is established.
+- Full state: 08-CONTINUITY/CHAPTER-0030-STATE.md; review: 11-REVISION/CHAPTER-0030-REVIEW.md.
