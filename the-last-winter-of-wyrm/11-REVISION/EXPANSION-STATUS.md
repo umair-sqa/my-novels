@@ -2,9 +2,9 @@
 
 - Long-form target: approximately 1,000 chapters, organised into multiple sagas, major arcs, and mini-arcs
 - Dragon longevity: natural lifespan of at least 3,000 years; exact maximum remains open
-- Current focus: survival-first independent-range arc; Chapters 21–24 drafted and accepted; Chapter 25 is the next proposed chapter
+- Current focus: survival-first independent-range arc; Chapters 21–26 drafted and reviewed; Chapter 26 accepted with watchpoints
 - Chapters 1–20: developmental second pass complete; consolidated regression gate PASSED on 2026-12-08 with explicit capability and chronology restrictions
-- Active continuation: Chapters 21–24 are the rebuilt CR 623 survival-first arc.
+- Active continuation: Chapters 21–26 are the rebuilt CR 623 survival-first arc.
 - Legacy Chapter 21 and legacy Chapters 22–58 are preserved in 10-ARCHIVE; they are not current continuation canon
 - Manuscript status: active structural and developmental rewrite; not complete or publication-ready
 
@@ -51,7 +51,7 @@ Continuity corrections:
 
 ### Next authorized work
 
-1. Plan a short survival-first independent-range batch from the Chapter 20 handoff.
+1. Continue from the Chapter 26 exit state: test the higher recess under a different condition before relying on it, or return to the overhang while pursuing food opportunities.
 2. Test the temporary overhang, single-use runnel, local escape routes, and small-prey opportunities through on-page evidence.
 3. Keep all movement within walking, climbing, sensory learning, and short assisted gliding only when current and landing conditions are established.
 4. Review each small batch and update state, timeline, continuity, ecology, and open threads.
