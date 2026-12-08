@@ -45,3 +45,10 @@
 | Independent-range route | Chapter 24 establishes one traversed sequence through the packed strip, low shoulder, cleft, and narrow shelf; unstable loose-stone slope rejected | Reassess route only after repeated use and changed conditions; do not call it a closed or safe circuit | ACTIVE / SINGLE TRAVERSAL |
 | Temporary shelter | Overhang remains reachable but exposed; cleft is a passage/pause point, not a resting chamber | Evaluate exposure and alternatives without assuming predator or weather safety | ACTIVE / UNPROVEN |
 | Runnel | Damp mark seen above hidden section, but no active flow or connection observed from that shelf | Keep source, destination, seasonal reliability, and quality unknown | OPEN |
+
+
+## Chapter 25 update — 2026-12-08
+
+- **Temporary overhang:** Protagonist elects to reuse it for rest after inspecting its interior and exposed lower approach. Status remains TEMPORARY / NOT A DEN. Weather resilience, fauna traffic, and alternate exits remain UNKNOWN.
+- **Traversed route:** Cleft and known climb retraced under current conditions. Status remains PROVISIONAL ROUTE; no safe loop or all-weather passability established.
+- **Food and water:** No new intake in Chapter 25. Slab animal remains unidentified and uncaught; runnel source and reliability remain unknown.
