@@ -82,3 +82,16 @@
 - The capture is a very small feeding, not a substantial meal or dependable food source.
 - No injury, new capability, den, or defended territory is established.
 - Full state: 08-CONTINUITY/CHAPTER-0033-STATE.md; review: 11-REVISION/CHAPTER-0033-REVIEW.md.
+
+
+## Chapter 34 update — CR 623
+
+- Protagonist waits until entrance runoff narrows, tests the raised crossing, and descends by the known wall-side route.
+- She observes faster-than-remembered runnel flow carrying pale grit in cloudy swirls.
+- At the previously used shallow pocket, she sees a trickle enter and leave; no source or connection is established.
+- First tongue contact carries grit. She waits until visible cloudiness thins, then drinks several mouthfuls with pauses.
+- An isolated click is heard above the shelf; its source is unknown and it is not attributed to fauna or a geological event.
+- She returns by the same route to the temporary overhang; no food is acquired.
+- Water quality, potability, source, full course, dry-interval reliability, and seasonal persistence remain unknown.
+- No injury, new movement capability, den, or defended territory is established.
+- Full state: 08-CONTINUITY/CHAPTER-0034-STATE.md; review: 11-REVISION/CHAPTER-0034-REVIEW.md.
