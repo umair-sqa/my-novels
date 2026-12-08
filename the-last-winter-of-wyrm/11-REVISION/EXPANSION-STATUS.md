@@ -95,3 +95,8 @@ Chapter 23, Water Between Stones, is drafted and accepted after review. The prot
 ## Chapter 24 progress — 2026-12-08
 
 Chapter 24, A Circuit of Cover, is drafted and accepted after continuity and serial-chapter review. The protagonist physically traverses a short route through the packed strip, low shoulder, cleft, and narrow shelf, rejects an unstable loose-stone slope, and returns to the temporary overhang. The route is a remembered sequence of landmarks, not a closed safe circuit. No new injury, food intake, drinking event, reliable water source, den, defended territory, or flight capability is established. Next proposed work: Chapter 25, The First Return, must account for food, rest, exposure, and shelter limits before any sustainability claim.
+
+
+## Chapter 25 progress — 2026-12-08
+
+Chapter 25, The First Return, is drafted and accepted after review. The protagonist retraces the previously traversed route, inspects the overhang's resting space and exposed approach, and chooses provisional reuse for rest. The 21–25 opening mini-arc is complete and requires reassessment before extending. No den, defended range, prey gain, water gain, or new flight capability is established.
