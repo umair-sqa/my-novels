@@ -19,3 +19,15 @@
 | Small animal at slab refuge | Still unidentified and uncaught after Chapters 22 and 27 | Do not repeat the same interception; revisit only with a genuinely different method or new evidence | ACTIVE / UNIDENTIFIED |
 | Water runnel | Flow observed again and used for drinking | Source, quality, and dry-interval reliability remain unknown | ACTIVE / UNVERIFIED |
 | Temporary overhang | Remains the chosen rest place after Chapter 28 | Continue treating as temporary and exposed; no den or defended range | ACTIVE |
+
+
+## Chapter 29 update — 2026-12-08
+
+| Thread | Latest development | Required next work | Status |
+|---|---|---|---|
+| Food security | Chapter 29 produces no food capture; the small Chapter 28 feeding remains the only independent-range success | Pursue a materially different resource, route, or survival problem; do not repeat the same inspection unchanged | ACTIVE |
+| Insect seam beside runnel | Exposed patch is drier on the Chapter 29 return; no insects are visible | Keep cause, identity, recurrence, and water dependence unknown; do not infer a seasonal cycle from two observations | OPEN / UNVERIFIED |
+| Nearby runnel route | One stone shifts on a short exposed section beyond the previous observation point | Treat this footing as unstable; do not extend the route without new evidence | OPEN / LOCAL HAZARD |
+| Water runnel | Flow observed again and used for drinking | Source, quality, and dry-interval reliability remain unknown | ACTIVE / UNVERIFIED |
+| Small animal at slab refuge | Still unidentified and uncaught | Revisit only with a genuinely different approach or new evidence; do not repeat the same interception | ACTIVE / UNIDENTIFIED |
+| Temporary overhang | Remains the chosen rest place after Chapter 29 | Continue treating as temporary and exposed; no den or defended range | ACTIVE |
