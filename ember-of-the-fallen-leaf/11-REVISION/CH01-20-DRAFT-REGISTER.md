@@ -11,8 +11,8 @@ Status: **Chapters 1 and 3–4 are author-approved. Chapter 2 v0.3 is author-app
 | 3 | Fire and Lightning | `CHAPTER-0003-fire-and-lightning.md` | Revised aerial-pursuit version v0.2; Naruto pursues on the ground, Sasuke intercepts with flying Susanoo | 3,188 | Approved |
 | 4 | The Truth of the Night | `CHAPTER-0004-the-truth-of-the-night.md` | Revised version v0.2; massacre truth, Ren's decision to stay, and private night conference | 3,574 | Approved |
 | 5 | The Tremor in the Pillars | `CHAPTER-0005-the-tremor-in-the-pillars.md` | Revision v0.4; Tsunade's assessment, accountability meeting, provisional compact, first unexplained resonance | 1,960 | For author review |
-| 6 | The Ashes Beneath the Archive | `CHAPTER-0006-the-district-without-voices.md` | Revision v0.4; casualty records, conflicting entries, and restricted source documents | 1,512 | For author review |
-| 7 | A Name Beneath the Seal | `CHAPTER-0007-the-terms-of-release.md` | Revision v0.4; formal pardon is separate from physical release and restitution | 1,156 | For author review |
+| 6 | The Ashes Beneath the Archive | `CHAPTER-0006-the-ashes-beneath-the-archive.md` | Revision v0.4; casualty records, conflicting entries, and restricted source documents | 1,512 | For author review |
+| 7 | A Name Beneath the Seal | `CHAPTER-0007-a-name-beneath-the-seal.md` | Revision v0.4; formal pardon is separate from physical release and restitution | 1,156 | For author review |
 | 8 | A Place at the Table | `CHAPTER-0008-a-place-at-the-table.md` | Revision v0.4; ordinary post-release meal and early belonging without declaring the clan restored | 1,477 | For author review |
 | 9 | The Cost of an Empty Sleeve | `CHAPTER-0009-the-cost-of-an-empty-sleeve.md` | Revision v0.4; Ren asks before intervening; Sasuke's bodily autonomy and medical options | 1,083 | For author review |
 | 10 | The Serpent's Terms | `CHAPTER-0010-the-serpents-terms.md` | Revision v0.4; supervised consultation, Orochimaru's conditional research, no instant serum | 1,302 | For author review |
