@@ -1,249 +1,296 @@
-# Chapter 6: The District Without Voices
+# Chapter 6: The Ashes Beneath the Archive
 
-<small>Draft v0.3 · Scene expansion · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
-The first visit to the Uchiha district was delayed twice.
+The archive clerk arrived with the records just after the morning bell.
 
-The first time, the medical team refused to clear Ren for the walk. The second, the audit captain postponed the inspection because the village's property office had not supplied the original boundary records.
+She carried two document cases and a ledger thick enough to strain the leather at its spine. A second clerk followed with a sealed evidence box. They set the materials on the table in the temporary review room and checked the seals against Kakashi's authorization.
 
-By the time the escort arrived, Ren had begun to suspect that the district would be easier to enter if he broke through another wall.
+Ren watched the procedure.
 
-He kept that thought to himself.
+"These are the original records?"
 
-Sasuke waited beside the gate with Kakashi and a clerk carrying a stack of inventory forms. He wore a plain dark cloak. The empty sleeve had been pinned neatly against his side.
+"Where the originals survived," the older clerk replied. "The copies are marked separately. We won't treat a copied summary as an original simply because it has an official stamp."
 
-"You're late," Sasuke said.
+"Your name?"
 
-"The village is thorough."
+"Maki. I maintain the district and property registers."
 
-"The village is cautious."
+"Who maintained the massacre records?"
 
-"Those are not always different things."
+Maki glanced at Sasuke before answering.
 
-Sasuke gave him a brief look, then turned toward the gate.
-
-The hinges groaned when the guards opened them.
-
-Ren stepped through.
-
-The silence was immediate.
-
-No children ran between the houses. No voices drifted from the training grounds. The street was empty except for weeds pushing through cracks in the paving stones. The clan crest remained above the entrance, its red and white fan faded beneath years of dust.
-
-Ren had imagined returning many times. In those memories, the district had been full of people who recognized him. He had not imagined how much space the absence would occupy.
-
-A worker carrying a tool box crossed the street and stopped when he saw them.
-
-"Are we supposed to clear the houses today?" he asked the clerk.
-
-"Only the structures listed on the first inspection sheet. Do not remove personal effects."
-
-The worker looked toward Ren. "We were told the district was abandoned."
-
-"It was not abandoned," Ren said.
-
-The man shifted the tool box. "I meant nobody lived here."
-
-Sasuke answered before Ren could. "Then say that."
-
-The worker flushed. "Understood."
-
-He moved on.
-
-Ren watched him go. "You don't have to correct every person."
-
-"I know."
-
-"Then why?"
-
-"Because words become records. Records become excuses."
-
-The clerk introduced herself as Maki while she sorted the papers. She had worked in the village archive for years and had been assigned to reconcile the district's original property numbers with the post-war inventory.
-
-"Some of the numbers changed when the village reorganized the records," she explained. "I cannot promise that every change was improper. Some houses were repaired, some were used for storage, and some were marked unsafe."
-
-"Who authorized that?" Ren asked.
-
-"The records list offices, not always individuals."
+"Different offices handled different parts. The police records, the casualty reports, the ANBU movement logs, the council summaries. They were never kept in one place."
 
 "Convenient."
 
-Maki did not look offended. "Sometimes. Sometimes the person who signed the form did not make the decision. That's why we are here to compare the records."
+"Complicated," she corrected. "Sometimes the result is the same."
 
-They began at the nearest residence. Maki read the property number while the audit captain checked the outer wall. Ren entered only after the structure was declared safe.
+Sasuke opened the first case.
 
-A low table stood in the front room. A child's wooden toy lay beneath one side, protected from the worst of the dust by a fallen cloth. The kitchen shelves were empty. The courtyard had been overtaken by weeds.
+"Let's begin."
 
-Ren picked up the toy.
+The oldest folder contained the official casualty list. Names, household addresses, ages where known, and a short notation for each death. The writing was neat and impersonal. Some entries had been added later. Others had no confirmed recovery location.
 
-He did not recognize it.
+Ren read the first page.
 
-"Record it," he said.
+Then the second.
 
-Maki wrote a line on the inventory sheet. "Owner unknown."
+He recognized a few names.
 
-"Not owner. Household."
+Not faces. Not voices. Just names he had heard before the night everything disappeared.
 
-She paused, then corrected the wording.
+His eyes moved down the columns. He stopped at a household marked as unaccounted for.
 
-Sasuke watched from the doorway.
+"Why is this family listed twice?"
 
-Ren turned the toy over. Its paint had faded, and one wooden wheel was missing. He could almost remember a child dragging something similar along the street, but the memory would not give him a face.
+Maki leaned over the table.
 
-"Did you know this family?" Sasuke asked.
+"The first record was compiled from the initial sweep. The second came from a later verification."
+
+"Then why were both kept?"
+
+"Because neither was formally superseded."
+
+"Which one is correct?"
+
+"We have not established that."
+
+Ren looked at the name again. "How many entries are like this?"
+
+Maki opened a second ledger.
+
+"At least seventeen in the material I have reviewed. The figure may change when the other offices release their copies."
+
+Sasuke turned another page. "Do the records identify who confirmed each death?"
+
+"Sometimes. The police list identifies the reporting unit. The hospital list identifies the person who confirmed the body. The ANBU summaries use operation codes."
+
+"Then we need the reports behind the summaries."
+
+Maki nodded. "That is part of the request."
+
+Ren moved to the evidence box. Its seal had been checked twice before the clerk opened it. Inside were several small objects wrapped separately: a damaged crest plate, a child's wooden toy, a hair ornament, and a strip of cloth marked with a household number.
+
+Ren did not recognize any of them.
+
+"Why were these kept?"
+
+"Recovered from the district after the massacre," Maki said. "The original descriptions are inconsistent. Some were entered as personal effects, some as unclaimed property."
+
+"Who claimed them?"
+
+"No surviving claimant was recorded."
+
+Ren looked at Sasuke.
+
+Sasuke studied the list without touching the objects.
+
+"We don't know whose they were," he said. "Don't assign them to a family because the crest is familiar."
+
+Ren disliked how easily the answer came. He knew Sasuke was right.
+
+Maki placed a blank sheet beside the box.
+
+"We can mark them for further identification. If either of you recognizes something later, we amend the record. We don't overwrite the original entry."
+
+Ren nodded.
+
+They continued.
+
+The casualty list was not the only account. A police inventory described the weapons recovered from the compound. A medical ledger counted bodies brought to the hospital. A village report summarized the operation as an internal clan incident. The language changed from document to document, but all of them shared one omission.
+
+There was almost nothing about the order itself.
+
+Ren tapped the official report.
+
+"Where is the authorization?"
+
+Maki searched the index.
+
+"This entry refers to a sealed directive."
+
+"Where?"
+
+"Not in this collection."
+
+"Who holds it?"
+
+"The transfer record points to a restricted office. The office code changed after the war."
+
+Ren looked up.
+
+"Can you identify the office?"
+
+"Not from this register. There is a cross-reference in the old custody ledger. I'll need to request that file."
+
+"Then request it."
+
+"I already have. The request is pending review."
+
+Ren pushed the folder back.
+
+"How long?"
+
+Maki did not answer immediately.
+
+"Longer than either of us wants."
+
+Sasuke closed the report.
+
+"Who is reviewing it?"
+
+"The records authority and the Hokage's office. The sealed material was not included in the first release."
+
+Ren looked at the file again.
+
+"They know exactly what we're looking for."
+
+"They know what the request asks for," Maki replied. "That doesn't mean they know what the record contains."
+
+Ren could not tell whether she was defending the village or simply refusing to claim what she did not know.
+
+He was beginning to understand that those could sound alike.
+
+***
+
+The district visit took place that afternoon.
+
+The gate opened with a groan. Beyond it, the street was quiet, but not untouched. Work crews had repaired sections of the road. Some houses remained unsafe, and the old police headquarters was still closed behind a protective barrier.
+
+Ren walked beside Sasuke.
+
+He had expected the district to hurt. He had not expected the details to be so ordinary. A door hanging slightly out of line. A rain barrel cracked near the base. A child's chalk mark half-erased by weather. Evidence that people had lived here, not only that they had died.
+
+He stopped outside one house.
+
+"Do you remember it?"
+
+Sasuke looked at the doorway.
 
 "No."
 
-"Then we leave the field unknown."
+Ren studied the window.
 
-Ren placed the toy inside the preservation box. He wanted to put it back where he had found it. He also knew it would be damaged if they left it on the floor.
+"I thought I might."
 
-The box clicked shut.
+"You were young."
 
-They moved through three more houses. Some had been maintained. Others had been stripped of furniture and fittings. In one, the family shrine had been removed but the outline of its frame remained on the wall. In another, the roof had been repaired with timber that did not match the original construction.
+"So were you."
 
-Maki recorded each discrepancy.
+Sasuke said nothing.
 
-At the eastern end of the row, she stopped at a doorway and checked a note in the ledger.
+A worker approached with a clipboard.
 
-"This building is listed as temporary storage for the village's post-war relief supplies."
+"The structural team can inspect the east row tomorrow. We need someone to confirm which buildings should be preserved as they are, and which can be repaired."
 
-Ren looked inside. Empty shelves lined the walls. Several faded marks on the floor suggested that heavy crates had once stood there.
+Ren glanced at the houses.
 
-"Who gave permission?"
+"Why would we leave any of them as they are?"
 
-"The record refers to a temporary assignment."
+"Because some may have historical value," Sasuke answered. "We shouldn't remove what we haven't examined."
 
-"How temporary?"
+The worker looked relieved to have a clear instruction.
 
-Maki scanned the page. "There is no end date."
+"Then we'll mark them for assessment."
 
-"Then it was not temporary."
+Ren watched him leave.
 
-The audit captain stepped forward. "The village used the space because it was dry and structurally sound. The supplies were moved when the eastern warehouse reopened."
+"You care about the buildings?"
 
-"Was rent paid?"
+"I care about not destroying evidence."
 
-"I don't know."
+That answer made more sense to Ren.
 
-"Was the clan asked?"
+They reached the old police headquarters. The protective seal had been renewed recently. The markings were modern, but the stone beneath them was older and cracked.
 
-"The clan did not have an active representative at the time."
+A guard approached.
 
-Sasuke looked at the captain. "That does not answer the question."
+"The archive section remains closed. The authorization covers the inventory room, not the sealed records below."
 
-The captain took a breath. "No. I cannot show you an authorization from the clan."
+Ren's expression hardened.
 
-Ren felt his anger rise. Here was a concrete example, not a rumour or a suspicious gap. He wanted the captain to admit that the village had taken what it wanted.
+"We have a joint review authorization."
 
-But the man was not the person who had made the decision. He was the one standing in front of them with the records they needed.
+"Not for this section. The restriction is listed in the document."
 
-"Put it in the disputed-property list," Sasuke said.
+Sasuke looked at the guard.
 
-Ren looked at him. "And leave it there?"
+"Show us the restriction."
 
-"Until we know what the records say. We cannot make a claim disappear by refusing to record it."
+The guard produced a copy. Sasuke read it, then handed it to Maki.
 
-Maki added the entry. The audit captain signed beside it.
+"Record the refusal and the exact wording. We'll challenge it through the review panel."
 
-At the archive hall, the same captain stopped them at the entrance.
+Ren looked at the sealed entrance.
 
-"This section remains under village seal until the joint review panel is formed."
+"We are standing outside our own records."
 
-Ren looked at the closed doors. "The compact grants access to surviving clan records."
+"Yes," Sasuke said.
 
-"It grants access through the agreed process. The seal was renewed last year. I cannot remove it on my own authority."
+"And you're willing to walk away?"
 
-Sasuke stepped forward. "Then record the refusal and the reason."
+"For today."
 
-The captain hesitated.
+Ren's anger rose. He wanted to tear the seal from the stone. The pressure beneath his sternum stirred faintly, and he remembered the thin line of light in the assessment room.
 
-"That is all?" Ren asked.
+He forced his breath to slow.
 
-"For today," Sasuke said. "We need a record of what is withheld before we can challenge it."
+The guard had not written the restriction. Maki had not created it. If he burned through the entrance, he would give the village a reason to close every door they had just opened.
 
-Ren looked at the doors again. He wanted to burn the seal away. He wanted to walk through the archive and put every scroll back where it belonged. Instead, he watched Maki write the captain's explanation into the register.
+"Record the names of everyone who authorized this restriction," Ren said.
 
-It felt like losing slowly.
+Maki wrote it down.
 
-"You're satisfied with this?" Ren asked when they stepped away.
+They left the headquarters without entering.
 
-"No."
+On the way back, Sasuke stopped beside the old training ground. Two weathered posts remained at the northern edge, split down the middle. He touched one with his restored hand.
 
-"Then why act as if it is enough?"
+"I used to train here."
 
-"Because it is the next step, not the end."
+Ren looked at the posts.
 
-Ren looked at the seal. "You sound like Kakashi."
+"With Itachi?"
 
-"That was not meant as an insult."
+"Sometimes."
 
-At midday, they stopped beside the old training ground. A maintenance crew was replacing a section of fencing. One of the workers had brought lunch wrapped in cloth. He offered a portion to Maki, who declined, then looked toward Ren.
+The answer was brief. It carried more than Sasuke seemed willing to say.
 
-"Do you want some?"
+Ren looked away first.
 
-Ren hesitated.
+At the gate, Maki gave them copies of the day's inventory.
 
-The food was ordinary rice and vegetables. There was no ceremony in the offer. The man was simply eating and had brought more than he needed.
+"The next review will take several days. I can't promise the restricted files will be released."
 
-"Thank you," Ren said.
+"Then tell us when the answer comes," Ren said.
 
-He sat on the low wall and ate.
+"I will."
 
-Sasuke remained standing until the worker offered him a portion too. After a moment, he accepted.
+Maki hesitated.
 
-The worker glanced at the old training posts. "We were asked to replace these too. Most of them are rotten."
+"One more thing. The transfer code on the sealed directive appears in another register. It may be a clerical reference, not an office name. I don't want you to read more into it than it proves."
 
-"Don't remove the two at the north side," Sasuke said.
+"Where is the other register?"
 
-The worker looked over. "They're split."
+"In the lower archive. The request is pending."
 
-"They were split before the massacre. The clan used them for balance drills."
+Ren looked toward the headquarters.
 
-"Are they safe?"
+The first day had given him names, conflicting casualty entries, and a reference to an order that remained out of reach.
 
-"No. Mark them for removal after the inventory. I want the wood preserved if possible."
+It had not given him an answer.
 
-The worker considered this, then nodded. "I'll write it down."
+He folded the copy carefully and put it inside his coat.
 
-Ren looked toward the posts. "You remember them?"
+"Then that's where we go next."
 
-"Yes."
+Sasuke glanced at him.
 
-"Then why didn't you say so earlier?"
+"After the review is approved."
 
-"Because nobody asked."
+Ren did not argue.
 
-Sasuke returned to his lunch.
+The records were not the dead. They could not tell him what his family had said in their final moments. But they could show who had written the order, who had carried it, who had known, and who had chosen not to stop it.
 
-The clerk checked the next sheet. "We can finish the southern row today. The eastern houses will need structural inspection."
+That was enough reason to return.
 
-"Then we'll return," Ren said.
-
-The audit captain glanced at him. "You don't need to attend every inspection."
-
-"I do if the inventory is supposed to be accurate."
-
-"That will slow the process."
-
-"Then the process will be accurate more slowly."
-
-Sasuke's mouth shifted, almost a smile.
-
-They left the district before dusk. At the gate, Maki handed Ren a copy of the day's notes.
-
-"These are not the final claims," she said. "They're the records of what we saw. The review panel will decide what can be established."
-
-Ren read the entries. The toy. The relief store. The archive seal. The two training posts. Small things, none of them capable of restoring what had been lost.
-
-"Thank you," he said.
-
-Maki looked surprised, then nodded.
-
-The houses had not changed. The toy had been logged, the archive remained sealed, and the workers had returned to repairing the fence.
-
-Nothing had been restored.
-
-But the village had begun recording what it had taken responsibility for, and Ren had begun learning the difference between patience and surrender.
-
-He would return tomorrow.
