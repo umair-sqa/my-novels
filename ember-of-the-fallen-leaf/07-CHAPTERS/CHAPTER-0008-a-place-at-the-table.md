@@ -1,6 +1,6 @@
 # Chapter 8: A Place at the Table
 
-<small>Draft v0.2 · Structural rewrite · Unapproved</small>
+<small>Draft v0.3 · Scene expansion · Unapproved</small>
 
 Sakura refused to let Sasuke leave the hospital until she had checked his blood pressure, reviewed the old injury notes, and confirmed that the long period of confinement had not created a problem he was ignoring.
 
@@ -95,6 +95,42 @@ Sakura noticed the bandage around his wrist. "Are you still having the chest epi
 "Then you need a proper assessment. Not a guess."
 
 Ren nodded. He had learned that arguing with Sakura about medical questions was a waste of energy.
+
+A worker appeared at the courtyard entrance carrying the repaired door panel from the eastern house. He stopped when he saw the gathering.
+
+"Sorry. I was told this could be delivered tonight."
+
+Sasuke pointed to the storage room. "Set it inside. The left wall is clear."
+
+The worker shifted the panel against his shoulder. "It's heavier than it looks."
+
+Ren stood. "I'll take the far end."
+
+The worker glanced at Sasuke, unsure whether to wait for permission.
+
+Sasuke noticed. "He can help."
+
+They lifted the panel together. Ren took more of the weight than necessary, and the worker had to adjust his grip.
+
+"Careful," the man said. "If you carry the whole thing, I'm going to walk into the doorframe."
+
+Ren eased his hold.
+
+"Better," the worker said.
+
+When they returned, Naruto had taken the last piece of fish.
+
+"That was mine," Ren said.
+
+"You left it."
+
+"I was carrying a door."
+
+"Then the door got your fish."
+
+Sakura pushed a small plate toward Ren without comment.
+
+The exchange was so ordinary that Ren almost missed the feeling it left behind. No one had asked him what he was doing there. No one had demanded that he prove his name. For a little while, he had simply been a person helping move a door.
 
 After the meal, Naruto challenged Sasuke to a short spar in the courtyard. Sasuke refused. Naruto insisted that he had only meant a light exchange. Sakura told both of them that if either returned to the hospital with an avoidable injury, she would personally make their recovery unpleasant.
 
