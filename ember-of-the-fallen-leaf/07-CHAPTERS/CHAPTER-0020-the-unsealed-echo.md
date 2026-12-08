@@ -1,6 +1,6 @@
 # Chapter 20: The Unsealed Echo
 
-<small>Draft v0.2 · Structural rewrite · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
 The decision to open the chamber came after sunrise.
 
@@ -56,33 +56,13 @@ The woman rose unsteadily.
 
 Her hair fell across her face. Her clothes were old, preserved by the seal. Her eyes moved from Sasuke to Sakura, then to Ren.
 
-"Where is he?" she demanded.
+"Where am I?"
 
 Her voice was hoarse.
 
-"Who?" Sasuke asked.
+"You're in a sealed chamber," Sasuke replied. "We opened it."
 
-"The commander."
-
-"There is no commander here."
-
-She looked at the walls. The symbols. The platform. The seal.
-
-Her breathing quickened.
-
-"They brought me back."
-
-Ren took one step forward.
-
-"You're safe."
-
-Her eyes snapped toward him.
-
-"Don't come closer."
-
-He stopped.
-
-Sasuke lowered his hand.
+"Who are you?"
 
 "My name is Sasuke Uchiha."
 
@@ -104,6 +84,90 @@ She looked at Ren.
 
 Confusion and anger crossed her face so quickly that Ren could not separate them.
 
+"Which branch?"
+
+Sasuke glanced at Ren, then back to her.
+
+"The clan has changed. The records we found place you in the Warring States period."
+
+She shook her head.
+
+"No."
+
+Her breathing quickened.
+
+"How long?"
+
+"We don't know the exact date you were sealed," Sasuke said. "The records are incomplete."
+
+"How long?"
+
+"Centuries may have passed."
+
+She looked at the walls. The symbols. The platform. The seal.
+
+Her gaze moved to the barrier, then to the doorway.
+
+"Don't come closer."
+
+Ren stopped.
+
+Sasuke lowered his hand.
+
+"No one will touch you."
+
+The woman looked at the damaged seal.
+
+"They brought me back."
+
+"No," Sasuke said. "We found your record. We came to determine whether someone was inside."
+
+"Why?"
+
+"Because we didn't know whether you were alive."
+
+Her chakra struck the barrier again. Cracks spread across the ancient stone. Nao tried to reinforce the barrier, but the pressure was growing.
+
+Ren felt the ember stir. He could stop the surge with heat. He could overwhelm the chamber and force the energy back toward the platform.
+
+But that would mean treating her as another threat to contain.
+
+He lowered his hands.
+
+Sakura moved half a step forward, then stopped when the woman's gaze snapped toward her.
+
+"I'm a medic," Sakura said. "You're injured. I won't touch you without permission."
+
+"Don't lie."
+
+"I'm not."
+
+"Everyone says that before they put the seals on."
+
+Sakura glanced at the markings around the platform.
+
+"Those seals are still active. We won't use them on you."
+
+The woman's breathing remained uneven.
+
+Ren spoke carefully.
+
+"We found your name in the clan records. Hikari Uchiha."
+
+She froze.
+
+"Who told you that name?"
+
+"The archive."
+
+Hikari looked at Sasuke.
+
+"Is that what they called me?"
+
+"It's the name in the oldest record we found."
+
+She looked down at her hands. The chakra around them trembled.
+
 "Where is the clan?"
 
 Sasuke did not answer immediately.
@@ -112,85 +176,11 @@ The silence told her enough.
 
 She screamed.
 
-Chakra struck the barrier again. Cracks spread across the ancient stone. Nao tried to reinforce the barrier, but the pressure was growing. Tetsu moved toward the outer controls.
+Chakra struck the barrier again. This time the outer ring cracked.
 
-Ren felt the ember stir. He could stop the surge with heat. He could overwhelm the chamber and force the energy back toward the platform.
+Sakura glanced at the readings.
 
-But that would mean treating her as another threat to contain.
-
-He lowered his hands.
-
-"Your name is Hikari, isn't it?"
-
-The woman froze.
-
-"Who told you that?"
-
-"We found your record in the clan archive."
-
-"That archive should have burned."
-
-"Some of it survived."
-
-She looked at Sasuke.
-
-"What year is it?"
-
-Sasuke gave her the answer.
-
-Hikari stared at him.
-
-"No."
-
-"I'm sorry."
-
-"No!"
-
-Her chakra struck the barrier again. This time the outer ring cracked.
-
-Sakura moved closer, but stopped when Hikari's gaze snapped toward her.
-
-"I'm a medic," Sakura said. "You're injured. I won't touch you without permission."
-
-Hikari's breathing remained uneven. Her eyes moved across the chamber, searching for an exit.
-
-Ren spoke carefully.
-
-"My name is Ren Uchiha. I was born after the clan was destroyed. I survived the massacre, but I was taken far from the village."
-
-Hikari looked at him.
-
-"How many?"
-
-"How many what?"
-
-"How many survived?"
-
-Ren swallowed.
-
-"I know of Sasuke. And myself."
-
-"Two?"
-
-"That is what we believed."
-
-She looked down at her hands. The chakra around them trembled.
-
-"Then why wake me?"
-
-Ren had no answer ready.
-
-Sasuke stepped beside him, leaving enough space between himself and Hikari.
-
-"We found a record that suggested someone was alive inside this chamber. We came to determine whether it was true. We did not know what you would want."
-
-"Choice," Hikari said. The word sounded unfamiliar in her mouth.
-
-"Yes," Sasuke replied. "You can refuse to come with us. You can refuse to answer questions. We will explain what we know, but we won't pretend to know everything."
-
-The barrier groaned.
-
-Sakura glanced at the readings. "The chamber is no longer supporting her. She needs medical attention, but she can decide whether we approach. We cannot keep this space stable much longer."
+"The chamber is no longer supporting her. She needs medical attention, but she can decide whether we approach. We cannot keep this space stable much longer."
 
 Hikari looked at the open passage.
 
@@ -216,7 +206,9 @@ Hikari watched him for a long time.
 
 "Water," she said.
 
-Sakura looked toward the supply pack. "I can bring it to the edge of the platform."
+Sakura looked toward the supply pack.
+
+"I can bring it to the edge of the platform."
 
 "Put it down. Then move away."
 
@@ -228,7 +220,9 @@ The chakra around her began to recede.
 
 The barrier cracked again.
 
-Sasuke looked toward the passage. "We need to leave now."
+Sasuke looked toward the passage.
+
+"We need to leave now."
 
 Hikari stared at the exit.
 
@@ -246,11 +240,13 @@ Ren did not reach for her.
 
 Together, they left the chamber.
 
-Outside, the morning light fell across the ravine. Hikari stopped beneath the open sky and looked at the trees, the distant hills, and the unfamiliar sunlight. Her breathing remained shallow.
+***
+
+Outside, morning light fell across the ravine. Hikari stopped beneath the open sky and looked at the trees, the distant hills, and the unfamiliar sunlight. Her breathing remained shallow.
 
 Sakura set the medical pack on the ground several paces away.
 
-"I can examine you when you are ready. I won't come closer unless you ask."
+"I can examine you when you're ready. I won't come closer unless you ask."
 
 Hikari looked at the pack, then at Sakura.
 
@@ -260,7 +256,7 @@ Hikari looked at the pack, then at Sakura.
 
 "Do you have them?"
 
-"Yes," Sakura said. "For emergencies. They are not for you unless you become an immediate danger to yourself or someone else, and I would tell you before using anything I could."
+"Yes," Sakura said. "For emergencies. They are not for you unless you become an immediate danger to yourself or someone else. I would tell you before using anything I could."
 
 Hikari studied her face, searching for the answer behind the words.
 
@@ -268,7 +264,9 @@ Hikari studied her face, searching for the answer behind the words.
 
 Sakura stepped back.
 
-Ren glanced toward the path. "We have a camp outside the ravine. There is water, shelter, and room to rest. We can stay here if you want."
+Ren glanced toward the path.
+
+"We have a camp outside the ravine. There is water, shelter, and room to rest. We can stay here if you want."
 
 "How far is the village?"
 
@@ -280,9 +278,13 @@ Hikari looked back at the chamber entrance. Dust drifted from the cracked stone.
 
 "We won't take you back inside," Sasuke replied.
 
-She looked at him. "I meant the village."
+She looked at him.
 
-Sasuke nodded once. "Then we won't go there now."
+"I meant the village."
+
+Sasuke nodded once.
+
+"Then we won't go there now."
 
 The answer seemed to surprise her. She had expected an argument, perhaps an explanation of why the clan needed her. Instead, Sasuke turned to the ANBU escort and ordered them to establish a temporary camp beyond the ravine.
 
@@ -298,7 +300,9 @@ Hikari watched the masked shinobi move away.
 
 Hikari did not look convinced.
 
-Sakura waited until Hikari glanced toward the pack again. "There is water and a clean cloth. You can take them yourself. I can explain what I would like to examine, and you can decide whether to let me."
+Sakura waited until Hikari glanced toward the pack again.
+
+"There is water and a clean cloth. You can take them yourself. I can explain what I would like to examine, and you can decide whether to let me."
 
 Hikari moved slowly to the pack, took the water, and left the rest untouched.
 
@@ -312,7 +316,9 @@ When she returned to the place where she had stopped, she looked at Ren.
 
 "Who did it?"
 
-Ren held her gaze. "It is a long story. I will tell you what I know. I won't pretend I know everything."
+Ren held her gaze.
+
+"It is a long story. I will tell you what I know. I won't pretend I know everything."
 
 "Not now."
 
@@ -324,7 +330,9 @@ No one moved to help.
 
 After a while, she asked for a cloak. Sasuke removed his own and placed it on the ground within her reach. She waited until he stepped away before picking it up and draping it over her shoulders.
 
-It was not trust. It was shelter from the cold.
+It was not trust.
+
+It was shelter from the cold.
 
 The team began preparing camp beyond the ravine. Hikari watched them without speaking, measuring each movement and every distance between herself and the people who had opened the chamber.
 
@@ -333,20 +341,3 @@ She had not agreed to return to Konoha. She had not agreed to join the clan. She
 But she had chosen to leave the chamber, to drink water, and to remain where she could see the sky.
 
 For now, those were the terms they would respect.
-Outside, the morning light fell across the ravine. Hikari stopped beneath the open sky and looked at the trees, the distant hills, and the unfamiliar sunlight. Her breathing remained shallow.
-
-No one spoke.
-
-After a while, she asked, "How long was I asleep?"
-
-Sasuke answered.
-
-Hikari closed her eyes.
-
-The world had continued without her.
-
-Ren stood a short distance away, giving her room to breathe. The clan had not been restored by waking her. She had not agreed to become part of it. She had not forgiven the people who sealed her or trusted the people who had opened the chamber.
-
-She had accepted a cup of water.
-
-For now, that was the only beginning she had chosen.
