@@ -2,64 +2,69 @@
 
 Branch: `draft/ember-of-the-fallen-leaf-ch01-20`  
 Target: Chapters 1–20  
-Status: **Structural rewrite pass completed for Chapters 2–20. All revised chapters remain unapproved and unmerged.**
+Status: **Structural rewrite and first scene-expansion pass completed for Chapters 2–20. The batch still requires developmental/continuity/serial review and author approval.**
 
-| Chapter | Title | File | Draft status | Approx. words | Approval |
+| Chapter | Title | File | Current draft state | Approx. words | Approval |
 |---|---|---|---|---:|---|
 | 1 | The Stray Spark | `CHAPTER-0001-the-stray-spark.md` | Approved manuscript, unchanged | 794 | Approved |
-| 2 | Subterranean Descent | `CHAPTER-0002-subterranean-descent.md` | Structural rewrite v0.2 | 2,955 | Pending author review |
-| 3 | Fire and Lightning | `CHAPTER-0003-fire-and-lightning.md` | Structural rewrite v0.3 | 1,831 | Pending |
+| 2 | Subterranean Descent | `CHAPTER-0002-subterranean-descent.md` | Structural rewrite v0.2 | 2,955 | Pending |
+| 3 | Fire and Lightning | `CHAPTER-0003-fire-and-lightning.md` | Structural rewrite and style correction v0.3 | 1,831 | Pending |
 | 4 | The Truth of the Night | `CHAPTER-0004-the-truth-of-the-night.md` | Structural rewrite v0.2 | 1,404 | Pending |
 | 5 | The Tremor in the Pillars | `CHAPTER-0005-the-tremor-in-the-pillars.md` | Structural rewrite v0.2 | 1,559 | Pending |
-| 6 | The District Without Voices | `CHAPTER-0006-the-district-without-voices.md` | Structural rewrite v0.2 | 884 | Pending |
-| 7 | The Terms of Release | `CHAPTER-0007-the-terms-of-release.md` | Structural rewrite v0.2 | 814 | Pending |
-| 8 | A Place at the Table | `CHAPTER-0008-a-place-at-the-table.md` | Structural rewrite v0.2 | 1,030 | Pending |
-| 9 | The Cost of an Empty Sleeve | `CHAPTER-0009-the-cost-of-an-empty-sleeve.md` | Structural rewrite v0.2 | 871 | Pending |
-| 10 | The Serpent's Terms | `CHAPTER-0010-the-serpents-terms.md` | Structural rewrite v0.2 | 973 | Pending |
-| 11 | A Remedy with Teeth | `CHAPTER-0011-a-remedy-with-teeth.md` | Structural rewrite v0.2 | 988 | Pending |
-| 12 | The Clan Chief's Choice | `CHAPTER-0012-the-clan-chiefs-choice.md` | Structural rewrite v0.2 | 820 | Pending |
-| 13 | The Living Wood | `CHAPTER-0013-the-living-wood.md` | Structural rewrite v0.2 | 831 | Pending |
-| 14 | Two Hands, New Roots | `CHAPTER-0014-two-hands-new-roots.md` | Structural rewrite v0.2 | 824 | Pending |
-| 15 | The Name in the Archive | `CHAPTER-0015-the-name-in-the-archive.md` | Structural rewrite v0.2 | 741 | Pending |
-| 16 | The Person Behind the Record | `CHAPTER-0016-the-person-behind-the-record.md` | Structural rewrite v0.2 | 754 | Pending |
-| 17 | Permission to Open the Past | `CHAPTER-0017-permission-to-open-the-past.md` | Structural rewrite v0.2 | 799 | Pending |
-| 18 | The Road to the Forgotten Vault | `CHAPTER-0018-the-road-to-the-forgotten-vault.md` | Structural rewrite v0.2 | 849 | Pending |
-| 19 | The Warring States Lock | `CHAPTER-0019-the-warring-states-lock.md` | Structural rewrite v0.2 | 958 | Pending |
-| 20 | The Unsealed Echo | `CHAPTER-0020-the-unsealed-echo.md` | Structural rewrite v0.2 | 1,133 | Pending |
+| 6 | The District Without Voices | `CHAPTER-0006-the-district-without-voices.md` | Scene expansion v0.3 | 1,541 | Pending |
+| 7 | The Terms of Release | `CHAPTER-0007-the-terms-of-release.md` | Scene expansion v0.3 | 1,353 | Pending |
+| 8 | A Place at the Table | `CHAPTER-0008-a-place-at-the-table.md` | Scene expansion v0.3 | 1,244 | Pending |
+| 9 | The Cost of an Empty Sleeve | `CHAPTER-0009-the-cost-of-an-empty-sleeve.md` | Scene expansion v0.3 | 1,383 | Pending |
+| 10 | The Serpent's Terms | `CHAPTER-0010-the-serpents-terms.md` | Scene expansion v0.3 | 1,185 | Pending |
+| 11 | A Remedy with Teeth | `CHAPTER-0011-a-remedy-with-teeth.md` | Scene expansion v0.3 | 1,442 | Pending |
+| 12 | The Clan Chief's Choice | `CHAPTER-0012-the-clan-chiefs-choice.md` | Scene expansion v0.3 | 1,149 | Pending |
+| 13 | The Living Wood | `CHAPTER-0013-the-living-wood.md` | Scene expansion v0.3 | 1,315 | Pending |
+| 14 | Two Hands, New Roots | `CHAPTER-0014-two-hands-new-roots.md` | Scene expansion v0.3 | 1,180 | Pending |
+| 15 | The Name in the Archive | `CHAPTER-0015-the-name-in-the-archive.md` | Scene expansion and formatting correction v0.3 | 1,045 | Pending |
+| 16 | The Person Behind the Record | `CHAPTER-0016-the-person-behind-the-record.md` | Scene expansion v0.3 | 1,039 | Pending |
+| 17 | Permission to Open the Past | `CHAPTER-0017-permission-to-open-the-past.md` | Scene expansion v0.3 | 1,133 | Pending |
+| 18 | The Road to the Forgotten Vault | `CHAPTER-0018-the-road-to-the-forgotten-vault.md` | Scene expansion v0.3 | 1,104 | Pending |
+| 19 | The Warring States Lock | `CHAPTER-0019-the-warring-states-lock.md` | Scene expansion v0.3 | 1,134 | Pending |
+| 20 | The Unsealed Echo | `CHAPTER-0020-the-unsealed-echo.md` | Scene expansion v0.3 | 1,656 | Pending |
 
-## Editorial status
+## Sequence status
 
-The revised chapters now follow the corrected story order:
+1. **Chapters 2–5:** first encounter, pursuit, accountability, Ren's background, first resonance, and provisional Restitution Compact.
+2. **Chapters 6–8:** district audit, Sasuke's formal pardon and release, and first ordinary gathering.
+3. **Chapters 9–14:** missing arm, Orochimaru inquiry, medical review, informed consent, serum procedure, recovery, and first Mokuton manifestation.
+4. **Chapters 15–20:** later archive discovery of Hikari, conflicting records, authorization, expedition, seal investigation, and Hikari's first contact after awakening.
 
-1. **Chapters 2–5:** first encounter, pursuit, accountability, first resonance, and provisional Restitution Compact.
-2. **Chapters 6–8:** district audit, Sasuke's formal pardon and release, and the clan's first ordinary gathering.
-3. **Chapters 9–14:** Sasuke's missing arm, Ren's inquiry with Orochimaru, Sakura's medical review, Sasuke's informed choice, treatment, recovery, and first Mokuton manifestation.
-4. **Chapters 15–20:** later archive discovery of Hikari, research, authorization, expedition, seal investigation, and Hikari's first contact after awakening.
+The old early-Hikari and White Zetsu resurrection sequence has been removed from this opening block. White Zetsu research and mass Uchiha resurrection remain for a later arc, consistent with the author's master timeline.
 
-The old early-Hikari and White Zetsu resurrection sequence has been removed from this opening block. White Zetsu research and mass Uchiha resurrection remain for a later arc, consistent with the master timeline.
+## Quality status and remaining work
 
-## Length and next drafting pass
+The structural rewrite and first scene-expansion pass are complete for Chapters 2–20. They are **not final manuscript-ready chapters yet**.
 
-These are **structural rewrites**, not final publication-length chapters. Chapters 6–20 are currently approximately 741–1,133 words each, with several below 1,000. Chapters 4 and 5 are approximately 1,400–1,560 words. The next prose pass should expand the shorter chapters through additional consequential scene work, not padding. A working target of roughly 1,500–2,500 words per chapter remains appropriate where the dramatic material supports it.
-
-Do not treat structural sequence completion or file creation as author approval.
+- Chapters 2–20 currently range from approximately 1,039 to 2,955 words. Chapter length is not a pass/fail criterion; the shorter chapters need review to determine whether their dramatic material supports further scene development.
+- A full batch-level developmental review has not yet been completed.
+- Character knowledge, relationship progression, causality, timeline, power-system constraints, setup/payoff, repetition, prose, and chapter-to-chapter transitions still require formal review against the review prompt book.
+- The authoritative source Story Book, character dossiers, and world/setting notes are referenced by the project README but are not present in the active branch. Specific Hikari history and exact vault mechanics therefore remain provisional.
+- Orochimaru's exact exchange, and the detailed serum formulation/protocol, remain draft-level details requiring author review.
+- The current chapters must not be treated as approved merely because they have been expanded or passed basic mechanical checks.
 
 ## Open author decisions and provisional details
 
-- The exact exchange Orochimaru receives for developing the serum remains provisional. The current draft uses limited observation of Ren's energy control, without access to his body or clan records.
-- The serum's exact formulation and medical protocol are draft-level mechanics. The confirmed outcome is that Sasuke survives, regrows his left arm, and later manifests Mokuton.
-- Hikari's exact age, branch, history, motives, and reason for being sealed remain unresolved. The recovered records are contradictory; do not resolve the mystery without the authoritative source Story Book/dossier.
-- Exact vault geography and seal mechanics remain provisional pending the correct source archive.
-- Ren's infertility and the later bloodline-union proposal are not resolved in Chapters 1–20.
+- Orochimaru's exact exchange for developing the serum.
+- Exact serum formulation and medical protocol beyond the author's confirmed outcome.
+- Hikari's detailed history, age, branch, motives, and reason for being sealed.
+- Exact vault geography and seal mechanics.
+- Ren's infertility and later bloodline-union proposal remain outside this opening block.
 - The first resonance remains unexplained. Do not name or explain the Eight Pillars or Eldwurms in this block.
 
 ## Review and release gates
 
-1. Run chapter-level character, plot, knowledge, and relationship continuity reviews.
-2. Expand short chapters into full scenes while preserving the new dramatic architecture.
-3. Run pacing/repetition, world/system, prose, and serial-retention audits on manageable batches.
-4. Recheck injuries, medical states, timeline, knowledge, relationships, power costs, and unresolved decisions after each batch.
-5. Obtain the author's explicit approval before merging any manuscript chapters into `main`.
+1. Run character/plot and knowledge/relationship continuity reviews in batches of 1–5 chapters.
+2. Run pacing, repetition, and scene-function audits across the full sequence.
+3. Run worldbuilding and power-system consistency checks against available confirmed canon.
+4. Run prose/storytelling quality and serial chapter/batch audits after structural issues are addressed.
+5. Resolve or explicitly carry author decisions and missing-source unknowns.
+6. Re-run regression checks for all changed chapters and update the continuity ledger and this register.
+7. Obtain the author's explicit approval before merging manuscript chapters into `main`.
 
 ## Canon and style safeguards
 
@@ -68,7 +73,7 @@ Do not treat structural sequence completion or file creation as author approval.
 - Ren Uchiha is the protagonist's canonical birth name; Raiden is his Temple of the Sun name. Hikari Uchiha is a separate character.
 - Use exactly five periods (`.....`) for intentional interruptions. Do not use em dashes in manuscript prose.
 - Ren begins with his base three-tomoe Sharingan. Do not awaken his Mangekyō in this block.
-- Preserve his glass-cannon limitations and the costs of sustained high-output abilities.
+- Preserve his glass-cannon limitations and costs of sustained high-output abilities.
 - Sasuke's treatment precedes Hikari's discovery and unsealing.
 - Hikari's consent and agency remain explicit. Awakening does not imply trust or a bloodline agreement.
-- Do not perform the mass Uchiha resurrection within these twenty chapters.
+- Do not perform mass Uchiha resurrection within these twenty chapters.
