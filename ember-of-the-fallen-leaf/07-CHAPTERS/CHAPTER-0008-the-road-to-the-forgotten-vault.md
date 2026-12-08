@@ -1,155 +1,173 @@
-# Chapter 8: The Road to the Forgotten Vault
+# Chapter 8: A Place at the Table
 
-<small>Draft v0.1 · Unapproved · For author review</small>
+<small>Draft v0.2 · Structural rewrite · Unapproved</small>
 
-The expedition left Konoha before sunrise.
+Sakura refused to let Sasuke leave the hospital until she had checked his blood pressure, reviewed the old injury notes, and confirmed that the long period of confinement had not created a problem he was ignoring.
 
-Sasuke travelled without ceremony. His cloak was plain, his equipment minimal, and his expression unchanged by the cold morning air. Ren carried a small pack supplied by the village and wore a sealing tag around his wrist that allowed the ANBU escort to track his location.
+Sasuke endured the examination with the patience of someone who had already decided it was unnecessary.
 
-He disliked the tag.
+Naruto sat on the counter and offered unhelpful commentary.
 
-He understood why it was there.
+"He's always like this," he told Sakura. "You should see him when he has a fever."
 
-The two sealing specialists introduced themselves as Nao and Tetsu. Both had worked with the village barrier division. Neither seemed eager to discuss Ren's abilities.
+"I can hear you," Sasuke said.
 
-They crossed the eastern road and left the main trade route before noon. The terrain grew rougher as they entered a stretch of forest that had once been contested by several minor clans.
+"That's why I said it."
 
-Ren kept to the ground.
+Sakura finished writing. "You can go. But if you ignore the follow-up appointment, I'll come find you."
 
-Sasuke noticed.
+"Understood."
 
-"You could fly."
+"That wasn't a request."
 
-"Not for the entire journey."
+"I understood that too."
 
-"Your Flame Cloak seemed stable during the attack."
+Ren waited outside the examination room. He had expected the pardon to feel larger. Instead, the afternoon had been filled with paperwork, medical questions, and Naruto arguing about lunch.
 
-"Stable is not the same as free. Every correction costs energy. Sustained flight drains me faster than walking."
+When Sasuke emerged, Sakura handed him a small packet of instructions.
 
-"Then why use it?"
+"Keep these."
 
-"When it matters."
+"I know how to read."
 
-Sasuke accepted the answer.
+"Then it should be easy."
 
-They continued in silence until Nao raised a hand. The group stopped beside a shallow stream.
+Naruto laughed. Sasuke gave him a look.
 
-"Something crossed here recently."
+They returned to the Uchiha district near sunset. The gate remained open now, though the outer seal inspection was not complete. Workers were finishing repairs along the main path. A pair of children from a nearby street had stopped to watch them carry timber into one of the empty houses.
 
-Tetsu crouched to inspect the mud.
+One of them pointed at Sasuke.
 
-"Large animal?"
+"Is that the Uchiha?"
 
-"Could be."
+The other whispered something.
 
-Ren looked toward the trees. He could smell damp leaves and old wood. Beneath them lay a faint metallic scent, almost like heated stone.
+Sasuke kept walking.
 
-"There's a structure nearby," he said.
+Ren slowed. "You could tell them."
 
-Nao looked at him.
+"Tell them what?"
 
-"You sensed it?"
+"That you're the Clan Chief."
 
-"Not exactly. The air changes."
+"They can learn it when it matters."
 
-Sasuke closed his Rinnegan for a moment, then opened it again.
+The children went back to watching the workers.
 
-"He's right. There is a barrier ahead."
+At the compound, the clerk had arranged a simple meal in the courtyard. There were no banners, no formal guests, and no speech prepared. Kakashi had sent a note saying he would come if his meeting ended in time. Sakura had been invited, though Ren did not know whether she would accept. Naruto had invited himself.
 
-They approached carefully.
+The food had been brought from a nearby restaurant. Rice, grilled fish, vegetables, and a large pot of soup sat on a low table. Someone had placed a small vase of flowers near the wall.
 
-The first marker was a stone post covered in moss. A symbol had been carved into its surface: a fan with one broken edge. Ren brushed away the moss.
+Ren looked at it.
 
-The mark was Uchiha.
+"Who brought those?"
 
-Not the modern crest. An older variation.
+Naruto raised a hand. "Me."
 
-Sasuke studied it.
+"They're crooked."
 
-"This predates the village."
+"They're flowers. They're allowed."
 
-"How old?"
+Sasuke sat at the table. For a moment, he looked as if he might stand again and leave. Then he reached for a bowl.
 
-"Older than the founding of Konoha."
+Naruto began talking about an argument with a shopkeeper. Sakura arrived halfway through the story and corrected three details. Kakashi came later, apologizing for being late and accepting a bowl without removing his flak jacket.
 
-Tetsu inspected the base of the post.
+The conversation wandered. Naruto complained about the hospital food. Sakura asked Kakashi whether the council had approved the revised audit language. Kakashi said the review panel still needed a neutral specialist. Ren described the argument over the archive seal, and Sasuke explained why the clerk had been right to record the refusal rather than break it.
 
-"There are no active seals here."
+"That sounds painfully slow," Naruto said.
 
-"Then why mark the path?" Nao asked.
+"It is," Ren replied.
 
-Sasuke looked deeper into the forest.
+"Then why are you smiling?"
 
-"To tell the people who knew the symbol where not to go."
+Ren realized he was.
 
-The trail descended through a narrow ravine. The trees thinned, revealing a stone wall built into the hillside. Most of it had collapsed, but a circular entrance remained intact.
+He looked down at his bowl. "I don't know."
 
-Ren felt the ember beneath his sternum stir.
+Sakura noticed the bandage around his wrist. "Are you still having the chest episodes?"
 
-He stopped.
+"One. It passed."
 
-Sasuke turned.
+"That isn't an answer."
 
-"What is it?"
+"It is the only one I have."
 
-"Something behind the wall."
+"Then you need a proper assessment. Not a guess."
 
-"Can you identify it?"
+Ren nodded. He had learned that arguing with Sakura about medical questions was a waste of energy.
 
-"No."
+After the meal, Naruto challenged Sasuke to a short spar in the courtyard. Sasuke refused. Naruto insisted that he had only meant a light exchange. Sakura told both of them that if either returned to the hospital with an avoidable injury, she would personally make their recovery unpleasant.
 
-The entrance bore eight shallow grooves arranged around a central seal. The pattern resembled the diagram from the archive, though several marks had been worn away.
+They settled for a game of shogi.
 
-Nao opened her kit.
+Ren watched from the edge of the veranda. Sasuke moved with one hand, slower than he might have before. Naruto made a careless opening and lost a piece almost immediately.
 
-"We should establish a perimeter before touching anything."
+"You're distracted," Sasuke said.
 
-Tetsu placed two detection tags against the stone. The paper darkened, then curled at the edges.
+"I'm letting you win."
 
-"There's energy inside."
+"You're not."
 
-"Chakra?" Ren asked.
+Naruto leaned over the board. "You know, you could pretend to be gracious."
 
-"Some of it. But the structure is old enough that I can't classify all the readings."
+"I could."
 
-Sasuke placed his palm against the entrance.
+Kakashi sat beside Ren with a cup of tea.
 
-The seal reacted.
+"How does it feel?" he asked.
 
-A low vibration passed through the hillside. Dust fell from the upper stones.
+"What?"
 
-Ren felt the ember answer, but he forced it down. He would not repeat the mistake of the prison breach.
+"Being Clan Elder."
 
-"Do not open it yet," Sasuke said.
+Ren looked across the courtyard. Sasuke was explaining a move to Naruto, who was pretending not to listen.
 
-Ren nodded.
+"It feels like I have been given a list of things I cannot finish."
 
-They spent the remaining daylight mapping the entrance and identifying the surviving formulas. The work was slow. Several seals had been layered over one another, and the outer ring appeared to have been repaired at least twice.
+"That's often what responsibility feels like."
 
-The last repair was much newer than the rest.
+"I thought it would feel like coming home."
 
-"Someone came here after the founding of Konoha," Tetsu said.
+Kakashi followed his gaze. "Maybe home is not a place that recognizes you immediately. Maybe it is a place you have to help make livable."
 
-"How much later?" Sasuke asked.
+Ren considered that.
 
-"Hard to say. The paper is gone, but the ink formula resembles records from the early village period."
+A worker crossed the courtyard carrying a repaired door panel. He asked where it should be stored. Sasuke pointed toward the eastern room. The worker nodded and went on.
 
-Ren looked at the entrance.
+No one bowed. No one announced the restoration of the clan.
 
-"Someone knew she was here."
+The work continued.
 
-"Or someone knew the seal needed maintenance," Sasuke replied.
+When the gathering ended, Sakura helped the clerk pack the remaining food. Naruto left with Kakashi, still arguing about the shogi game. Sasuke remained on the veranda.
 
-They established camp outside the ravine.
+Ren stood beside him.
 
-That night, Ren remained awake while the others slept. The forest was quiet. He could hear the stream, the movement of insects, and the occasional shift of a branch in the wind.
+"You should have stayed in the hospital longer," Ren said.
 
-He thought about the person inside the mountain.
+"I was there long enough."
 
-If she was alive, she had been alone longer than he had been alive.
+"That is not what Sakura said."
 
-He did not know what she would say when she woke.
+"Sakura says many things."
 
-He only knew that he would not decide her future before she had a chance to speak.
+Ren glanced at the empty sleeve. "I want to help with your arm."
 
-At dawn, they would begin opening the seal.
+Sasuke looked toward the courtyard. "Then help me find out what is possible. Don't decide what I should accept."
+
+"I won't."
+
+"And don't make the clan's future depend on one treatment."
+
+Ren understood the warning.
+
+"I won't do that either."
+
+Sasuke nodded.
+
+Across the district, a hammer struck wood. The sound carried through the evening, steady and unremarkable.
+
+The clan was not restored. Its people were not back. The archive remained partly sealed, and the restitution process had only begun.
+
+But Sasuke was no longer in custody. There was food on the table, work waiting in the morning, and a place where the two surviving Uchiha could sit without being watched through a cell door.
+
+Ren stayed on the veranda until the lanterns were lit.
