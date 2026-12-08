@@ -71,3 +71,14 @@
 - The overhang's protection is limited to the observed shower; prolonged-storm performance, drainage, roof stability, falling-stone risk, and predator safety remain unknown.
 - Runnel source, quality, and reliability remain unknown. The overhang remains temporary; no den or defended territory is established.
 - Full state: 08-CONTINUITY/CHAPTER-0032-STATE.md; review: 11-REVISION/CHAPTER-0032-REVIEW.md.
+## Chapter 33 update — CR 623
+
+- After the Chapter 32 shower, protagonist leaves the temporary overhang and tests the raised entrance crossing before proceeding along the wall-side shelf.
+- She avoids the wet lower route to the runnel; no water is acquired and post-rain footing remains unverified.
+- At a shallow wall shelf beyond the familiar bend, she observes several very small moving creatures beneath a projecting stone lip.
+- Her first capture attempt fails; after waiting, she catches and swallows one creature.
+- Another movement retreats beneath the lip. She stops rather than force her muzzle into the narrow space.
+- Identity, taxonomic group, relation to Chapter 28 insects, abundance, recurrence, and moisture dependence remain unknown.
+- The capture is a very small feeding, not a substantial meal or dependable food source.
+- No injury, new capability, den, or defended territory is established.
+- Full state: 08-CONTINUITY/CHAPTER-0033-STATE.md; review: 11-REVISION/CHAPTER-0033-REVIEW.md.
