@@ -6,3 +6,7 @@
 
 | 2026-12-08 | Chapter 0028 and review | Drafted and accepted *The Warm Seam* with watchpoints; protagonist catches and swallows several tiny insects at a damp, sunlit stone seam beside the runnel after one failed attempt | DRAFT / ACCEPTED WITH WATCHPOINTS | Deliver a distinct, modest food acquisition without implying a sustainable supply or identifying fauna |
 | 2026-12-08 | Chapter 0028 continuity | Added Chapter 28 state and review; extended timeline, continuity ledger, fauna register, open threads, chapter index, project status, and README | CONTINUITY UPDATE | Record a small feeding while keeping insect ecology, water source/reliability, and permanent shelter unresolved |
+
+
+| 2026-12-08 | Chapter 0029 and review | Drafted and accepted *When the Stone Dries* with watchpoints; protagonist returns to the Chapter 28 insect seam under a drier condition, sees no insects, avoids digging, and withdraws from a shifting stone along a short runnel extension | DRAFT / ACCEPTED WITH WATCHPOINTS | Test food recurrence without inventing insect ecology or treating one small feeding as a reliable supply |
+| 2026-12-08 | Chapter 0029 continuity | Added Chapter 29 state and review; extended timeline, continuity ledger, open threads, chapter index, project status, independent-range plan, and project README | CONTINUITY UPDATE | Record the negative observation and local unstable footing while keeping cause, water source, fauna identity, and shelter status unresolved |
