@@ -170,7 +170,7 @@ The medic placed two fingers against Ren's neck. Her expression changed.
 
 "Possibly. That doesn't make it harmless. You need observation."
 
-"I don't need—"
+"I don't need....."
 
 "You do," she said, closing her kit. "You can disagree after your heart stops trying to outrun you."
 
