@@ -40,3 +40,5 @@
 
 
 | 2026-12-08 | Chapter 0024 and review | Drafted and accepted A Circuit of Cover; recorded the physically traversed route through packed grit, low shoulder, cleft, and narrow shelf, plus rejection of an unstable slope | REVIEW / ACCEPTED | Advance route knowledge without inventing a closed circuit, safe water, prey, den, territory, or new flight capability |
+
+| 2026-12-08 | Chapter 0025 and continuity | Drafted and reviewed The First Return; protagonist retraces known route, inspects overhang, and chooses provisional reuse while retaining exposed-approach limitations; state, timeline, ledger, open threads, and mini-arc plan updated | MANUSCRIPT FACT | Continue survival-first arc without prematurely establishing a den or territory |
