@@ -345,3 +345,41 @@ This is an authorization hold, not a claim that the documented manuscript remedi
 - **Verdict:** Focused prose revision accepted. No downstream continuity update required.
 
 This local fix does not constitute the fresh full-sequence Chapters 1–20 regression required by Section 14 and does not change the NOT PASSED / HOLD status.
+
+
+## 16. Consolidated revalidation against current main — 2026-12-09
+
+**Baseline:** `main` at `ffca1950b2e8a62da11550e689a8599ef6185ee5`. A commit comparison from the previously recorded Wyrm review baseline `6ce0315da885d4a8ca720a2738b96b70899cbfa5` to this HEAD shows two intervening commits, both confined to `wolf-sovereign/`; no Wyrm project file changed in that interval.
+
+**Evidence used:** the current Chapter 1–12 and Chapter 13–20 scoped regression reports dated 2026-12-09, the current Story Book, Storytelling Bible, Dragon Biology, active blueprint, combined Chapters 2–20 state, Chapter 1 state, timeline, continuity ledger, open threads, dungeon and fauna registers, growth/flight reconciliation, independent-range briefs, expansion status, and changelog. The current branch directory inventory confirms Chapters 1–34, the combined state file for Chapters 2–20, and the separate Chapter 1 and Chapters 21–34 state files. There are no separate per-chapter state files for Chapters 2–20; the combined record is the current format.
+
+### Consolidated findings
+
+| Domain | Revalidation | Evidence / limit |
+|---|---|---|
+| Chapters 1–12 | Scoped regression retained | The current scoped report records all twelve manuscripts checked; no new material contradiction reported. |
+| Chapters 13–20 | Scoped regression retained | The current scoped report records all eight manuscripts checked; no new material contradiction reported. |
+| Third hatchling | Consistent | Chapter 1 ends with the third egg still cracking; Chapter 2 establishes three hatchlings while leaving the exact emergence moment unknown. |
+| Injury chronology | Manuscript facts consistent; state wording corrected | Chapter 15 wound is tender at that chapter's exit; Chapter 16 later shows closure with a pale lifted edge, retained through Chapter 20 without observed functional loss. The combined state previously phrased the Chapter 15 snapshot as though no later healing state had yet been established. |
+| Broad-snout injuries | Consistent | Chapter 5 scrape and Chapter 14 bite remain distinct; the combined state and scoped report preserve separate recovery tracks. |
+| Flight and life stage | Restricted / consistent | Short assisted glides under rising air only; no powered flight or adulthood at dispersal. Numerical growth, adult dimensions, and maturity milestones remain open. |
+| Cinderfall geography and fauna | Evidence-limited | N1–N17 and observed-fauna registers remain descriptive; exact internal geometry, species identities, water connections, and tremor mechanism remain unknown. |
+| Independent-range handoff | Correct starting facts; planning authorization corrected | Chapter 20 establishes an uncaught small animal, one runnel use, and temporary overhang. It does not establish reliable food, potable water, or a den. |
+| Release status | NOT PASSED / HOLD | Review, blueprint, expansion status, and combined state retain the author-directed hold. The independent-range arc brief contained stale language implying the gate had passed and Chapter 21 was authorized; corrected in this run. |
+
+### Corrections applied
+
+1. Clarified the Chapter 15 injury entry in `CHAPTERS-0002-0020-STATE.md` as a chapter-end snapshot and explicitly connected it to the later Chapter 16–20 recovery state.
+2. Corrected `INDEPENDENT-RANGE-ARC-BRIEF.md` so its gate language matches the active NOT PASSED / HOLD status. Removed the stale instruction to continue from Chapter 21 and repaired a literal escaped newline in the capability list.
+3. No manuscript chapter was changed. No new biological, geological, ecological, or reproductive canon was introduced.
+
+### Gate disposition
+
+**FIRST-TWENTY GATE: NOT PASSED / HOLD.** This consolidated revalidation confirms that the two scoped manuscript reviews and current continuity records do not show a newly identified material contradiction in Chapters 1–20. It does not override the explicit author-directed hold or convert historical Section 13 PASS into current authorization. The corrected injury-state wording and arc-brief status must be committed and verified; Chapters 21–40 remain frozen until the author-directed release condition is met in all controlling records.
+
+### Remaining open work
+
+- Preserve the qualitative growth/flight envelope; do not invent numerical growth, adult size, powered-flight age, or reproductive maturity.
+- Keep father's reproductive role open.
+- Keep species-level fauna identities, internal dungeon measurements, water-source links, and tremor mechanism unknown.
+- Continue only documentation and continuity remediation that does not advance or revise Chapters 21–40.
