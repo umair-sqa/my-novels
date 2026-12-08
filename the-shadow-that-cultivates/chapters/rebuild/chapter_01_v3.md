@@ -26,7 +26,7 @@ He did not call out. Eleven sleepers, one warden, and a lot of questions. Charit
 
 The shadow turned toward the shutter.
 
-A length of old spear wrapping held the latch shut. Shen Li had tied it there himself a week ago, winding the cloth around the iron so the shutter would not open and moonlight would not fall across his corner. A half-awake bunkmate might see him lifting the floorboard. The board hid a village token, the only thing he had brought away from the purge road that still belonged to him.
+A length of old spear wrapping held the latch shut. Shen Li had tied it there himself a week ago, winding the cloth around the iron so the shutter would not open and moonlight would not fall across his corner. A half-awake bunkmate might see him lifting the floorboard. The board hid a village token. It was the only thing he had brought away from the purge road that still belonged to him.
 
 The shadow crossed the aisle and laid one hand over the thin shape the latch strip cast on the boards. Its fingers moved. The real wrapping began to loosen, turn by turn, though the shadow had not touched it.
 
@@ -38,7 +38,7 @@ Pray: the scripture boards had not covered this.
 
 That left the stupid option. He took it, barefoot.
 
-The token beneath the loose board had gone hot. He felt it through the wood when his heel came down, a coal pressed to the arch of his foot. It was a lump of blackened metal off the purge road, edges melted, stamped with a gate mark no one in this sect could read. It warmed sometimes. He had decided years ago that this meant nothing, because the alternative meant something.
+The token beneath the loose board had gone hot. He felt it through the wood when his heel came down, a coal pressed to the arch of his foot. A lump of blackened metal off the purge road, it had melted edges and a gate mark no one in this sect could read. It warmed sometimes. He had decided years ago that this meant nothing, because the alternative meant something.
 
 He left it there. If this was a dream, he wanted to wake with empty hands. If it was not, he wanted them free.
 
@@ -224,7 +224,7 @@ That small competence frightened him more than the ditch. It knew the room. It h
 
 In the far row, Fen lay curled to the wall with his blanket over his head. His hands, half out from under it, were clean.
 
-Shen Li stopped beside the bunk. Fen's shoulders moved beneath the blanket. Alive, then. Unhurt enough to breathe quietly. He wanted to say something that would make the boy feel less alone, but there was no safe sentence for what had happened.
+Shen Li stopped beside the bunk. Fen’s shoulders moved beneath the blanket. Alive, then. Unhurt enough to breathe quietly. He wanted to say something that would make the boy feel less alone, but there was no safe sentence for what had happened.
 
 “Sleep,” he whispered.
 
