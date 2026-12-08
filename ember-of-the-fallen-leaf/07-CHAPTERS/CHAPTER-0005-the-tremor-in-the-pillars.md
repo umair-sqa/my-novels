@@ -142,7 +142,7 @@ But those objections did not erase the original injustice.
 
 "I did not ask for it tonight."
 
-"I can authorize an audit. The compound will be inspected, the surviving archives located, and the Root holdings reviewed. The council will have to ratify the final transfer."
+"I can authorize an audit. The compound will be inspected, the surviving archives located, and any records held in restricted village facilities reviewed. The council will have to ratify the final transfer."
 
 Ren inclined his head.
 
