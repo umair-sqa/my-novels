@@ -48,6 +48,36 @@ Sasuke's expression tightened. "You think I'm punishing myself?"
 
 "I think you might be. I don't know. That's why I'm asking."
 
+Naruto picked at a loose splinter in the training platform.
+
+"When I had to learn to control Kurama's chakra, I kept thinking that if I couldn't do it quickly, I'd be putting everyone at risk."
+
+Sasuke glanced at him. "You were."
+
+"Thanks."
+
+"You asked."
+
+Naruto tossed the splinter aside. "I was also scared. I didn't want to tell anyone because then they'd look at me like I was a problem to manage."
+
+Sasuke looked toward the field.
+
+"People still do."
+
+"Sometimes. But not everyone."
+
+"That doesn't make it easier."
+
+"No," Naruto said. "It doesn't."
+
+He stood and picked up the practice blades. "I'm not telling you to take the serum. I'm telling you not to decide based on how other people might look at you afterward."
+
+Sasuke accepted the blades with his remaining hand.
+
+"You're getting better at conversations."
+
+"Don't tell Sakura. She'll expect me to keep doing it."
+
 The question remained between them.
 
 Later that day, Sakura met Sasuke in the hospital's consultation room. She had arranged the revised report, the monitoring plan, and a list of questions he could ask before making a decision.
