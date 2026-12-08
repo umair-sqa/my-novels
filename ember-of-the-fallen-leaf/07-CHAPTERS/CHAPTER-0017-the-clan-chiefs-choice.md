@@ -1,170 +1,150 @@
 # Chapter 17: The Clan Chief's Choice
 
-<small>Expanded sequence revision v0.5 · Author review draft · Unapproved</small>
+<small>Expanded sequence revision v0.6 · Author review draft · Unapproved</small>
 
-Sasuke spent the next three days doing everything except discussing the serum.
+The decision meeting took place on the fifth day after Sasuke's first consultation.
 
-He reviewed the district's restoration schedule. He met with Kakashi about the clan's standing in the village. He corrected a security plan that placed the new patrol route too close to the archive. He trained with Naruto in the mornings and refused to let Ren carry his equipment.
+He arrived at the hospital carrying the report Sakura had prepared. He had marked three passages and written questions in the margins. Ren walked beside him. Naruto was already inside, speaking with Shizune near the consultation room. Kakashi stood by the window with a sealed folder from the Hokage's office.
 
-The report from Sakura remained folded in the inner pocket of his cloak.
+Sakura closed the door.
 
-Ren noticed it each time Sasuke reached for something.
+"Before we begin, I want to be clear. This is not a consent form review. You can still decide not to proceed."
 
-He stopped asking.
-
-On the fourth morning, Naruto found Sasuke at the training ground, working through a sequence that ended with a two-handed seal. He changed the final movement, reset his stance, and tried again.
-
-"How many times?" Naruto asked.
-
-"How many times what?"
-
-"That sequence. You've been doing it since I got here."
-
-"Then you can see that I'm improving."
-
-Naruto sat on the edge of the platform.
-
-"Or you're stubborn."
-
-Sasuke lowered his hand.
-
-"What do you want?"
-
-"To talk."
-
-"About the treatment?"
-
-"About you."
-
-Sasuke took the water bottle Naruto offered.
-
-Naruto looked toward the practice posts.
-
-"You don't have to take it."
+Sasuke placed the report on the table.
 
 "I know."
 
-"And you don't have to refuse it to prove you can manage."
+"Then tell me what you understand the risks to be."
 
-Sasuke looked at him.
+Sasuke looked down at the notes.
 
-"Is that what you think I'm doing?"
+"Rejection. Uncontrolled cell growth. Damage to organs or the chakra network. The serum may have to be stopped before the arm is fully regenerated. Stopping the infusion may not stop the response already underway."
 
-"I don't know. That's why I'm asking."
+Sakura nodded.
 
-Naruto rubbed the back of his neck.
+"What else?"
 
-"When I was trying to control Kurama's chakra, I kept thinking that if I couldn't do it quickly, I'd put everyone at risk. I didn't want anyone to see me lose control. I thought I had to figure it out alone."
+"The treatment may fail. The arm may not function normally even if the tissue regenerates. There may be effects we have not predicted."
 
-"You were putting people at risk."
+"Correct."
 
-"Thanks."
+Shizune placed a second document beside the report.
 
-"You asked."
+"This is the monitoring plan. It covers the immediate procedure and the first stages of recovery. We will continue observation after the initial danger has passed."
 
-Naruto smiled briefly.
+Sasuke read the headings.
 
-"I was also scared. I didn't want people looking at me like I was a problem they had to manage."
+"Who has authority to stop the treatment?"
 
-Sasuke looked at the field.
+"I do," Sakura said. "The medical team can call for an immediate stop if they see a condition that meets the criteria. I make the clinical decision to terminate the procedure. No one from the security detail or Orochimaru's team can overrule that."
 
-"People still do."
+"And if I ask you to continue?"
 
-"Sometimes. But not everyone."
+"I can still stop it."
 
-"That doesn't make it easier."
+Sasuke accepted the answer.
 
-"No," Naruto said. "It doesn't."
+Kakashi opened the folder.
 
-He stood and picked up one of the practice blades.
+"The serum will be transferred under seal. The hospital team will verify the container and its contents before administration. Orochimaru will be available through the communication seal, but he will not enter the treatment room or direct the medical staff. The security detail will control access, not your decision."
 
-"I'm not telling you to take the serum. I'm telling you not to decide based on what other people might think afterward."
+"Who can enter?"
 
-Sasuke accepted the blade with his remaining hand.
+"Medical staff, the approved technical consultant through the seal, and the people Sakura authorizes. Ren and Naruto can wait outside."
 
-"You're getting better at conversations."
+Ren looked at the table.
 
-"Don't tell Sakura. She'll expect me to keep doing it."
+"Why am I listed?"
 
-They returned to the exercise.
+"Because you arranged the consultation," Kakashi replied. "That does not make you part of the treatment."
 
-***
+"I understand."
 
-Later that day, Sakura met Sasuke in the hospital's consultation room.
+Sakura turned back to Sasuke.
 
-She had arranged the revised report, the monitoring plan, and a list of questions he could ask before making a decision.
+"You have another option. You can continue rehabilitation with the arm you have now. We don't know how much function you can regain through adaptation, but refusing the serum does not end your treatment."
 
-"My recommendation is that you decide based on what we know, not on what Ren wants or what the clan expects," she said.
+Sasuke looked at his left sleeve.
 
-Sasuke studied her.
+"How much could I recover without it?"
 
-"Do you think it will work?"
+"Some strength and coordination in your remaining shoulder and torso. We can improve balance and adapt your technique. I cannot tell you that you will regain the functions of a second arm."
 
-"I think there is a credible possibility of regeneration. I also think your body may react in ways we cannot fully predict. Your Rinnegan and Six Paths chakra may help you survive the response. They may also complicate it. I cannot promise either outcome."
+"Could I return to ordinary duties?"
 
-"Would you perform it?"
+"Yes. You already have. There will be limits, and some tasks will remain harder."
 
-"If you choose it, and if the final preparation meets the safeguards we've agreed on. I will not do it if Orochimaru withholds information or changes the formulation without telling us."
+Sasuke looked at the monitoring plan again.
+
+"And if I take the serum?"
+
+"We have a credible chance of regenerating the missing limb. We do not have proof that it will work safely."
+
+The room remained quiet.
+
+Naruto stood near the window, arms folded. He did not try to persuade Sasuke. Ren kept his eyes on the paper, where the unanswered questions had been written in Sasuke's hand.
+
+"Is there anything else you need to know?" Sakura asked.
+
+Sasuke turned the last page.
+
+"Only this. If the arm grows but I cannot use it, will you still consider the procedure complete?"
+
+"No," Sakura said. "The procedure is complete when the immediate medical response is over. Recovery is a separate process. I won't call it a success until we know what function you've regained and what complications remain."
 
 Sasuke nodded.
 
-Sakura glanced at her notes.
+He set the report down.
 
-"If the response becomes uncontrollable, I may have to stop it before the arm is complete. I need to know you understand that."
+"I want to proceed."
 
-"Understood."
+Sakura did not reach for the consent form.
 
-"I need you to say it because you mean it, not because you want to end the conversation."
+"Tell me why."
 
-Sasuke met her eyes.
+"Because I want to know what I can regain. I am tired of adapting around a loss that may be treatable. I understand that the treatment could kill me, leave the arm incomplete, or create a different problem. I am not doing it for the village or the clan."
 
-"I understand the risk. I want the treatment if the safeguards are in place. Proceed."
+He looked at Ren.
 
-Sakura held his gaze for another moment, then nodded.
+"And I am not doing it because he asked."
 
-"I'll begin preparing the team. The procedure won't happen today."
+Ren lowered his gaze.
 
-"I know."
+Sasuke turned back to Sakura.
 
-"Good. Then don't go training for three hours."
+"I choose the treatment under the conditions we have discussed."
 
-Sasuke stood.
+Sakura studied him for a moment, then slid the consent document across the table.
 
-"I have work."
+"Read it once more. Ask anything you need."
 
-"Of course you do."
+He did.
+
+Then he signed.
 
 ***
 
-Ren learned of the decision from Sasuke himself.
+The others left the room before Ren spoke.
 
-They were in the archive room, sorting the records that had been returned for review. Ren had been comparing two damaged registers when Sasuke placed the folded report beside his hand.
-
-"I've decided."
-
-Ren did not reach for the paper.
-
-"You want to proceed?"
+"You want to proceed," he said.
 
 "Yes."
 
-"Because you want your arm back?"
-
-"Because I want to see what I can do with it. Because the loss affects more than combat. Because I am tired of adapting around something that may be treatable."
-
-Ren nodded slowly.
+Ren looked at the signed form.
 
 "I am glad."
 
-"Do not make this about the clan."
+"Don't turn that into a promise."
 
 "I won't."
 
-Sasuke watched him.
+Sasuke gathered the report.
 
-Ren took a breath.
+"I wanted the arm back before I knew what the serum could do. That hasn't changed. But I know what I am agreeing to now."
 
-"I wanted this for you. I also wanted it because I was afraid of what the clan would become if you remained limited. That was not fair to you."
+Ren nodded.
+
+"I wanted it for you. I also wanted it because I was afraid of what the clan would become if you remained limited. That was not fair to you."
 
 "No."
 
@@ -174,49 +154,9 @@ Ren took a breath.
 
 Ren accepted the answer.
 
-Sasuke gathered the records.
+Sasuke handed him the next month's district schedule.
 
-"You can help by making sure the district work continues while I'm in treatment. You're Clan Elder. Act like one."
-
-"I will."
-
-"And don't promise anyone that I'll recover."
-
-Ren looked at the report.
-
-"I won't."
-
-Sasuke returned to the file.
-
-The decision had not made their disagreement disappear. Ren still wanted Sasuke restored. Sasuke still wanted to be treated as a person rather than the answer to a clan problem. The difference was that this time the choice had come from Sasuke.
-
-That mattered.
-
-***
-
-That evening, Sasuke went to the compound office and reviewed the next month's restoration schedule. He moved one inspection because the western roof crew needed another day. He assigned Ren to the archive review and asked that the security detail be rotated so the same guards were not stationed at the district gate every night.
-
-Ren brought the revised list.
-
-"You should be resting."
-
-"I am sitting."
-
-"That isn't the same thing."
-
-Sasuke marked the final line.
-
-"You sound like Sakura."
-
-"She is usually right."
-
-"Usually?"
-
-"Don't make me say it."
-
-Sasuke set the brush down.
-
-"The district doesn't stop because I'm having a procedure. The workers need decisions. Maki needs someone to sign the archive requests. The guards need a schedule."
+"The work does not stop while I'm in treatment. Maki needs someone to sign the archive requests. The inspection dates have to be kept. The guards need a rotation."
 
 "I can handle those."
 
@@ -224,15 +164,22 @@ Sasuke set the brush down.
 
 Ren took the papers.
 
-For a moment, the treatment seemed less like a private medical decision and more like one responsibility among many. Sasuke was not surrendering his role while he faced the risk. He was arranging for the work to continue.
+"Then I will."
 
-The procedure was scheduled for the following week, after Sakura completed the final review. Kakashi approved the secure medical arrangements. Orochimaru would provide the formulation and remain available for technical consultation, but Sakura would direct the treatment.
+"Don't promise anyone that I'll recover."
 
-Sasuke signed the consent document himself.
+"I won't."
 
-When he set the brush down, his hand was steady.
+***
+
+That evening, Sasuke went through the schedule with Ren in the compound office. He moved one inspection because the western roof crew needed another day. He assigned Ren to the archive review and asked him to rotate the security detail so the same guards were not stationed at the district gate every night.
+
+When the work was done, Sasuke signed the final page.
+
+The procedure was scheduled for the following week, after Sakura's team completed the preparations. Kakashi approved the secure medical arrangements. Orochimaru would provide the formulation and remain available for technical consultation, but Sakura would direct the treatment.
+
+Sasuke set the pen down.
 
 The choice had not made him less afraid.
 
 It had made the fear his to carry.
-
