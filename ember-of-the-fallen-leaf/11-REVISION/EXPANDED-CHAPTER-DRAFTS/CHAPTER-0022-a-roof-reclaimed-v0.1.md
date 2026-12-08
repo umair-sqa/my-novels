@@ -2,7 +2,7 @@
 
 <small>Expanded sequence draft v0.1 · Author review draft · Unapproved</small>
 
-The roof stopped leaking before the room was ready.
+The second stage of the compound restoration had taken most of a season. By the time the roof stopped leaking, the room beneath it was still not ready.
 
 Ren noticed it during the first heavy rain after the repair. Water struck the tiles in an even rush, ran into the new gutter, and fell beyond the foundation. No drip reached the floor. The repaired beam held without a sound.
 
