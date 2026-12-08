@@ -13,7 +13,7 @@
 - Ren believes Sasuke is facing execution and returns to extract him. The execution report is false.
 - Sasuke's confinement is not an execution sentence. He chose to remain in custody while the post-war political and pardon process was settled.
 - Chapter 1 is author-approved and must remain unchanged unless the author explicitly requests a revision. It ends at the first clash with Naruto.
-- Chapter 2 begins with the impact of that clash. Chapter 2 v0.2 is a structural rewrite and remains unapproved.
+- Chapter 2 begins with the impact of that clash. The author-approved Chapter 2 v0.3 text is not yet synchronized to the branch; the existing repository copy is stale v0.2 and must not be treated as approved.
 - Sasuke is Clan Chief; Ren is Clan Elder, as established in the provisional Restitution Compact.
 - The compact begins an audit and restoration process. It is not completed restitution.
 - Sasuke's formal pardon/release is distinct from restitution and occurs in Chapter 7.
@@ -28,8 +28,9 @@
 | Chapters | Story state |
 |---|---|
 | 1 | Approved opening; Ren's first clash with Naruto |
-| 2–3 | Ren reaches Sasuke, learns he chose confinement, leaves without him, is pursued and contained |
-| 4–5 | Ren's background is elicited through questions; first resonance occurs; provisional Restitution Compact establishes Sasuke as Clan Chief and Ren as Clan Elder |
+| 2–3 | Ren reaches Sasuke and learns his confinement is voluntary. Ren leaves without him; Naruto pursues on the ground while Ren flies. The village barrier delays but cannot contain Ren. Kakashi temporarily releases Sasuke from physical restraints, and Sasuke meets Ren in the air using Susanoo. Ren agrees to stay for further discussion; Sasuke's formal pardon remains separate. |
+| 4 | Ren learns from Sasuke how the Uchiha massacre happened, including Itachi's role, Danzo's order, and Obito's assistance. Ren decides to remain in Konoha to seek answers and build a future with Sasuke. Kakashi, Tsunade, Homura, and Koharu confer privately that night and prepare for a morning meeting. |
+| 5 | The first resonance occurs; the provisional Restitution Compact establishes Sasuke as Clan Chief and Ren as Clan Elder |
 | 6–8 | First supervised district audit; Sasuke's formal pardon and release; small private gathering and ordinary restoration work |
 | 9–11 | Ren investigates a possible arm-restoration treatment with Orochimaru; Sakura audits the risks; Ren discloses the proposal |
 | 12–14 | Sasuke gives informed consent; Sakura supervises the serum procedure; Sasuke regrows his arm, begins rehabilitation, and manifests limited Wood Style |
@@ -68,5 +69,7 @@ The active project README refers to a source archive containing the authoritativ
 ## Approval and branch status
 
 - Chapter 1: approved and unchanged.
-- Chapters 2–20: unapproved drafts pending author review.
+- Chapter 2: author-approved v0.3, but the current branch copy remains stale v0.2 pending exact-text synchronization.
+- Chapters 3–4: author-approved and synchronized to this branch.
+- Chapters 5–20: unapproved drafts pending author review.
 - Keep PR #15 open, draft, and unmerged until the author explicitly approves the manuscript work.
