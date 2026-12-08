@@ -10,3 +10,7 @@
 
 | 2026-12-08 | Chapter 0029 and review | Drafted and accepted *When the Stone Dries* with watchpoints; protagonist returns to the Chapter 28 insect seam under a drier condition, sees no insects, avoids digging, and withdraws from a shifting stone along a short runnel extension | DRAFT / ACCEPTED WITH WATCHPOINTS | Test food recurrence without inventing insect ecology or treating one small feeding as a reliable supply |
 | 2026-12-08 | Chapter 0029 continuity | Added Chapter 29 state and review; extended timeline, continuity ledger, open threads, chapter index, project status, independent-range plan, and project README | CONTINUITY UPDATE | Record the negative observation and local unstable footing while keeping cause, water source, fauna identity, and shelter status unresolved |
+
+
+| 2026-12-08 | Chapter 0030 and review | Drafted and accepted *Shelter from the Turning Wind* with minor watchpoints; protagonist briefly uses the higher recess as a windbreak during a stronger gust and returns to the temporary overhang | DRAFT / ACCEPTED WITH WATCHPOINTS | Change the survival problem from food scarcity to immediate shelter choice without establishing a permanent den or safe storm shelter |
+| 2026-12-08 | Chapter 0030 continuity | Added Chapter 30 state and review; extended timeline, continuity ledger, open threads, chapter index, project status, independent-range plan, and project README | CONTINUITY UPDATE | Record condition-specific wind protection; keep food security, water reliability, and shelter permanence unresolved |
