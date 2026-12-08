@@ -1,6 +1,6 @@
 # Independent-Range Opening — Mini-Arc Plan
 
-**Status:** ACTIVE MINI-ARC PLAN; Chapters 21–24 drafted and accepted; Chapter 25 remains a proposal  
+**Status:** ACTIVE MINI-ARC PLAN; Chapters 21–25 drafted and accepted; Chapter 26 drafted and accepted with watchpoints  
 **Starting authority:** End state of rebuilt Chapter 20 and INDEPENDENT-RANGE-ARC-BRIEF.md  
 **Chronology:** Begin in CR 623, first green after thaw, immediately after Chapter 20; do not import legacy CR 642 / age-30 chronology.
 
@@ -44,7 +44,7 @@ The father's reproductive role, mating system, exact species taxonomy, geologica
 | 2026-12-08 | Chapter 22 drafted and accepted. The animal is seen but escapes beneath the slab; the protagonist learns that a direct lunge and forcing the stone are unsafe. The animal and possible second refuge route remain unidentified/unconfirmed. |
 
 
-## Progress — Chapter 23 — 2026-12-08
+## Progress — Chapter 26\n\n- [x] Chapter 25, The First Return, completed and accepted; overhang remains temporary, no den or prey supply established.\n- [x] Chapter 26, Where the Wind Turns, drafted and accepted with watchpoints. A higher recess is inspected but remains unverified; a tilted slab is avoided after grit shifts.\n- [ ] Reassess the higher recess under different conditions before relying on it.\n- [ ] Advance food security without forcing a successful hunt.\n\n## Progress — Chapter 23 — 2026-12-08
 
 Chapter 23 follows the visible runnel from the lower shelf. The protagonist learns a short route marked by a split stone, pale slab, and low arch. Water passes beneath the arch and disappears from view. No source, destination, spring, mapped connection, dry-season reliability, or potability is established. The chapter is accepted after review. Chapter 24 remains a proposal and must begin from the actual Chapter 23 exit state.
 
