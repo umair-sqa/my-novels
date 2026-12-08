@@ -163,3 +163,12 @@
 - Created `10-ARCHIVE/pipeline/drafts/chapter_11_v3.md` with one minimal elapsed-time correction (“morning” → “day”) against Chapter 11 v2. Approximate count 3,245 words; above the 3,000 minimum, below the 3,300 target.
 - Chapter 11 v3 is a revision candidate only; its v2 PASS/FAIL records do not transfer to v3. Fresh editor/revision/beta and independent continuity checks remain required.
 - No canon, Story Book, active outline, or active published chapter prose changed. Rank mechanics and Q1–Q5 remain proposals; mysteries remain unresolved.
+
+
+## 2026-12-08 — REV-9 pipeline evidence correction and Chapter 11 v3 focused check
+- Added `10-ARCHIVE/reviews/REV-9_pipeline-evidence-correction-and-chapter-11-v3-continuity-check.md`.
+- Corrected REV-8's false claim that Chapter 9 beta v2 contained an elapsed-time hard FAIL. The actual Chapter 9 beta report says “Must-fixes: None” and PASS; its report SHA-256 matches the gate ledger. The elapsed-time FAIL was in the independent Chapter 11 v2 review.
+- Verified Chapter 11 v3 replaces the disputed “morning” baseline with “day”. The specific elapsed-time finding passes regression; v3 still has no verified full-gate PASS.
+- Confirmed Chapter 10's final gate remains unknown in the reviewed ledger; do not infer PASS from its writer report.
+- Reconfirmed AD-1/AD-2 authorize the Chapter 7–9 drafting workflow on defaults, not canonization or automatic extension to Chapter 12. Active published chapters remain 1–6.
+- No manuscript prose, Story Book, approved canon, or outline changed.
