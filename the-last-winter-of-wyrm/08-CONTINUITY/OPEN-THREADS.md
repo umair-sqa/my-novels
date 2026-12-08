@@ -41,3 +41,14 @@
 | Temporary overhang | Wind and grit entered more directly during Chapter 30 | Treat as usable but exposed; do not assume all-weather protection | ACTIVE |
 | Higher recess | Briefly reduced direct wind and dust under one observed gust direction; low roof and limited turning space remain | Do not call it a den or safe storm shelter; test further only if a distinct event justifies it | OPEN / CONDITION-SPECIFIC |
 | Water runnel | Not visited during Chapter 30 wind episode; source and reliability remain unknown | Resume observation only when route conditions permit; do not infer drought or source | ACTIVE / UNVERIFIED |
+
+
+## Chapter 31 update — 2026-12-08
+
+| Thread | Latest development | Required next work | Status |
+|---|---|---|---|
+| Food security | No capture in Chapter 31; Chapter 28 remains the only small independent-range feeding in this sequence | Pursue a materially different opportunity or consequence; do not repeat the same insect seam or slab interception | ACTIVE |
+| Unidentified upper-shelf track | Incomplete paired impressions, short drag mark, and faint animal scent lead toward loose scree | Keep identity, size, passage time, and destination unknown; revisit only with new evidence and a safe approach | OPEN / UNIDENTIFIED |
+| Pale scree fan | One fragment shifts beneath minimal contact | Treat as locally unstable; do not assume a safe crossing or route beyond it | OPEN / LOCAL HAZARD |
+| Temporary overhang | Remains the resting place after Chapter 31 | Continue treating as temporary and exposed; no den or defended range | ACTIVE |
+| Water runnel | Not visited in Chapter 31 | Source, quality, and reliability remain unknown; resume only when route conditions permit | ACTIVE / UNVERIFIED |
