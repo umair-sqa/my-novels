@@ -31,3 +31,8 @@ Chapter 32, *Rain at the Mouth*, is drafted and accepted with minor watchpoints.
 ## Current continuation — Chapter 33
 
 Chapter 33, *What the Rain Loosened*, is drafted and accepted with watchpoints. After the Chapter 32 shower, the protagonist follows the wall-side shelf, avoids the still-wet lower route, and catches one very small unidentified creature beneath a damp stone lip after a failed attempt. This is a minor feeding, not a substantial meal or dependable food supply. The creature's identity and relationship to the Chapter 28 insects remain unknown. She does not visit the runnel; its source, quality, and reliability remain unknown. The temporary overhang remains her resting place; no new capability, den, or defended territory is established. Continue with a materially different survival problem or resource strategy rather than another near-identical small-creature capture.
+
+
+## Current continuation — Chapter 34
+
+Chapter 34, *The Run After Rain*, is drafted and accepted with watchpoints. After the Chapter 32 shower, the protagonist retraces the known wall-side route once runoff narrows, observes faster-than-remembered flow carrying visible grit at the previously used runnel pocket, waits for the visible cloudiness to thin, and drinks several mouthfuls. She returns to the temporary overhang. This is one observed post-rain use, not proof of potability or reliable supply. The runnel's source, quality, and dry-interval reliability remain unknown. No food, injury, new capability, permanent den, or defended territory is established. Continue with a materially different survival decision or new evidence rather than repeating the same water-pocket visit.
