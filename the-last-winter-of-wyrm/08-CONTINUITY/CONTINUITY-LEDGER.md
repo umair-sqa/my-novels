@@ -142,3 +142,13 @@ The former Chapter 22 and former Chapters 23–58 have been moved to 10-ARCHIVE 
 - The damp mark above the low arch is observed but does not establish active flow or a connection.
 - A faint small-animal-like scent is not located; no movement or identity is attributed to the animal.
 - Exit condition: no new injury, food intake, drinking event, shelter upgrade, den, defended range, or flight capability. The route is a remembered sequence of traversed landmarks, not a proven closed circuit.
+
+
+## Chapter 25 update — CR 623
+
+- Protagonist retraces the previously traversed cleft and packed-grit route, then climbs to the overhang using the known seam.
+- She inspects the resting space and recognises that the lower approach is not fully visible from the resting area; no second exit is confirmed.
+- She elects to use the overhang as a provisional rest place while continuing to search for better shelter.
+- No new injury, food intake, drinking event, den, defended range, reliable water, or new flight capability is established.
+- Route passability is confirmed only under the conditions shown; weather-dependent safety and fauna traffic remain unknown.
+- Full state: 08-CONTINUITY/CHAPTER-0025-STATE.md; review: 11-REVISION/CHAPTER-0025-REVIEW.md.
