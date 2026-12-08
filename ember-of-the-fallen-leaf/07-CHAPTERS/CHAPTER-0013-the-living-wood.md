@@ -6,6 +6,44 @@ The treatment room had been prepared before dawn.
 
 Sakura checked the equipment herself. A second medical-nin reviewed the monitoring seals, while a third confirmed the emergency supplies. Orochimaru's serum remained inside a sealed container on the metal tray.
 
+Before Sasuke arrived, Sakura made the team review the stop conditions again.
+
+The second medical-nin read each item aloud while the third checked the monitoring seals against the procedure notes. The formulation remained unopened. Its container carried Orochimaru's seal and a separate identification mark from the Hokage's office.
+
+Sakura compared both marks with the report.
+
+"These match," she said.
+
+The second medic looked at the procedure table. "The emergency seal is ready."
+
+"Show me."
+
+He demonstrated the placement. Sakura checked the distance and adjusted it by a small amount.
+
+Ren watched the preparations from the doorway. The room had the careful, almost domestic quality of a place where people had done the same work many times. Every instrument had a place. Every person knew what to check. It did not make the treatment safe. It made the uncertainty less chaotic.
+
+Kakashi arrived before Sasuke.
+
+"Are you ready?" he asked Sakura.
+
+"As ready as we can be."
+
+"Can you stop it?"
+
+"I can stop the administration. I cannot promise that stopping it will reverse what has already begun."
+
+Kakashi accepted the answer.
+
+Ren looked at the sealed container. "What if the process becomes uncontrollable?"
+
+"Then I do what I can to keep him alive."
+
+"And if that means the arm isn't complete?"
+
+"Then the arm isn't complete."
+
+Ren lowered his eyes.
+
 Ren stood beyond the marked line.
 
 He had been told not to interfere unless Sakura asked. He had agreed. That did not make waiting easier.
