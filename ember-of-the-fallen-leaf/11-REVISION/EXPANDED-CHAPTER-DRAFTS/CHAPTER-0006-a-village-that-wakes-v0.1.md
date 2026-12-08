@@ -22,15 +22,7 @@ Ren opened the door. The same shinobi who had escorted him the previous evening 
 
 "Uzumaki Naruto."
 
-Ren looked at the bandage.
-
-"Did I do that?"
-
-The guard glanced down. "A piece of the barrier frame came loose during the pursuit. You didn't strike me."
-
-It was an answer, not reassurance.
-
-Ren nodded and followed him.
+Ren studied him for a moment, then followed him.
 
 Naruto stood outside with his hands behind his head. He wore an orange jacket and looked as if he had been awake for hours.
 
@@ -246,7 +238,7 @@ Naruto gave him a quick nod and ran toward the eastern street.
 
 Ren watched him disappear between the buildings.
 
-The two guards remained. One had finished his meal. The other was still eating, keeping his injured arm away from the bowl.
+The two guards remained. One had finished his meal. The other was still eating, keeping one eye on the street.
 
 Ren looked at him.
 
