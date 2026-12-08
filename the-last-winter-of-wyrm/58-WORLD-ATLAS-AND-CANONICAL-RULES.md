@@ -32,7 +32,7 @@ The author's instruction to complete worldbuilding authorizes the assistant to s
 - Crownfold civil calendar: 360-day year, twelve 30-day months, with occasional intercalary correction.
 - Temperate Avarn seasonal phases: Thaw, Highsun, Fall, Longcold.
 - Regional climates differ; tropical and arid regions do not share identical seasonal rhythms.
-- Protagonist hatches CR 612 and dies around CR 792.
+- Protagonist hatches in CR 612. The revised minimum natural lifespan is at least 3,000 years; the exact upper limit and eventual death date are OPEN. The former CR 792 death date is SUPERSEDED.
 
 ## 5. Elemental system
 Six working tendencies: Thermal, Hydric, Aeric, Lithic, Electrical, Cryic. Ambient energy varies by location and time. Biological and prepared magical interactions are distinct. Magic has source, range, duration, precision, cost, failure modes, and environmental consequences. It cannot create matter, erase mortality, or provide limitless energy.
@@ -50,19 +50,17 @@ No hybrid fertility or exact ancestry is assumed.
 ## 8. Dragon
 - Female true dragon, thermal/lithic ecotype.
 - Four limbs: two hindlimbs and two winged forelimbs; forelimbs support flight and quadrupedal movement.
-- Adult target mass ~120 kg; wingspan ~13.5 m; total length ~6–8 m.
-- Hatching mass ~1.2 kg; hatching wingspan ~1.4 m.
-- Typical lifespan target 160–190 years; protagonist dies around 180.
-- Short incendiary aerosol breath: 8–12 m, 1–2 second bursts, limited to 2–3 healthy adult bursts before depletion.
-- Breath consumes precursor stores, water, oxygen, and elemental reserve.
+- Numerical adult mass, wingspan, total length, hatching mass, and hatching wingspan are PROVISIONAL / UNRECONCILED; do not use as drafting constraints until a multi-millennial growth model is approved.
+- Natural lifespan: at least 3,000 years (revised canon); maximum lifespan and exact senescence schedule remain OPEN. The former 160–190-year lifespan and age-180 death are SUPERSEDED.
+- Breath: a short incendiary aerosol mechanism is described in `04-DRAGON-BIOLOGY.md`; effective range, burst duration, mature output, and replenishment schedule remain PROVISIONAL pending recalibration. Do not use the former 8–12 m / 1–2 second / 2–3 burst figures as established values.
+- Breath costs include precursor stores, water, oxygen, metabolic energy, and elemental reserve.
 - Hoard is a thermal and sensory environment, not merely money.
 - No humanoid transformation or learned spellcasting.
 
 ## 9. Cinderfall ecological baseline
 - Catchment ~1,800 km²; adult range ~900 km².
-- Standing prey biomass ~224.5 tonnes; annual edible prey production ~37 tonnes.
-- Adult dragon annual edible intake ~1.53 tonnes at planning midpoint.
-- All ecological numbers are fictional planning estimates, not empirical measurements.
+- Standing prey biomass and annual edible prey production are fictional planning estimates, not empirical measurements; retain only as broad ecological placeholders pending local register reconciliation.
+- Adult dragon annual edible intake (~1.53 tonnes in the former model) is PROVISIONAL / SUPERSEDED for active calculations until body mass, growth, and energy requirements are recalibrated for multi-millennial longevity.
 - Prey, predators, disease, weather, migration, and elemental stability regulate populations.
 
 ## 10. Civilizations
@@ -72,4 +70,4 @@ Avarn's principal powers: Kingdom of Ordel, Rhyven March, Veyrun Free Cities, Gr
 Most Avarn societies use a late-medieval to early-renaissance material economy with watermills, windmills, sailing ships, advanced craft, limited printing, and uneven mechanical clocks. No modern industry, electricity grid, modern firearms, antibiotics, teleportation, or instant communication.
 
 ## 12. Narrative constraints
-Close third-person through the dragon; rare humanoid interludes. No chapter prose until the author elects to begin drafting. Every time skip tracks age, body, injuries, den, prey, territory, and political change. The final hunter wins through accumulated evidence, preparation, terrain, teamwork, and senescence—not prophecy or a miracle.
+Close third-person through the dragon; rare, clearly separated humanoid interludes may cover external records or institutional responses without revealing the dragon's private thoughts. Drafting is active under the current Story Book and Storytelling Bible. Every time skip tracks age, body, injuries, den, prey, territory, and relevant political change. The former age-180 ending and senescence-driven final-hunter resolution are SUPERSEDED; the eventual ending remains OPEN pending the multi-millennial life-history design.
