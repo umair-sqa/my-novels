@@ -1,267 +1,243 @@
 # Chapter 4: The Truth of the Night
 
-<small>Draft v0.1 · Unapproved · For author review</small>
+<small>Draft v0.2 · Structural rewrite · Unapproved</small>
 
-The courtyard outside the detention ward smelled of wet stone and scorched metal.
+Morning arrived without ceremony.
 
-Ren stood beneath the open night sky while the ANBU perimeter settled around him. No one had removed their masks. No one had lowered their weapons. Naruto waited near the entrance, arms folded, while Kakashi spoke quietly with the barrier captain.
+Ren woke in the secure room with his injured wrist throbbing beneath the bandage and a dull ache behind his sternum. For a moment, he did not recognize the ceiling. Then he heard footsteps beyond the door and remembered the alarms, the barrier, Naruto's grip, and Sasuke's voice telling them not to take him back to the cell.
 
-Ren could have counted at least twelve shinobi within striking distance.
+A medic entered with a tray.
 
-He could also feel more beyond the walls.
+"You're awake."
 
-The village had not relaxed. It had simply decided that a conversation was less dangerous than another exchange of attacks.
+"I was."
 
-A door opened.
+"Your pulse was irregular for most of the night. It has improved, but you're not cleared for strenuous activity."
 
-Sasuke emerged between two guards.
+"How long?"
 
-The white blindfold was gone. His remaining eye was dark, steady, and fixed on Ren. The chains had been removed from his wrists, but sealing cuffs remained around them. His empty sleeve moved slightly in the night breeze.
+"That depends on whether you listen."
 
-Ren straightened.
+Ren sat up. The room tilted slightly, then settled.
 
-For several seconds, neither spoke.
+The medic checked his pulse and changed the wrap around his wrist. She asked about pain, dizziness, heat beneath the skin, and whether he had experienced similar symptoms before. Ren answered what he could. When she asked whether his power had caused the irregular rhythm, he said he did not know.
 
-Sasuke studied the stranger's face, the Sharingan, and the fading traces of heat around his shoulders.
+"That's the first useful answer you've given me," she said.
 
-"You said you came for me," Sasuke began.
+He looked at her.
 
-"I did."
+"Don't take it as praise. I still have to report that you are medically unfit to leave supervision."
 
-"Why?"
+She collected the tray and left.
 
-"Because I heard you were going to be executed."
+Naruto arrived not long after, carrying two paper parcels. He set them on the table.
 
-"Who told you?"
+"Breakfast."
 
-"People beyond the borders. Traders. Travellers. Shinobi who had left the allied camps. The same story reached every port I passed."
+Ren glanced at the parcels. "Is this another medical order?"
 
-"And you believed them."
+"No. It's food. You eat it."
 
-"I believed enough of them to act."
+"You're very direct."
 
-Sasuke's expression did not change.
+"People keep telling me that."
 
-"You should have investigated before attacking."
+Naruto sat opposite him and opened his own parcel. Rice, grilled fish, and pickled vegetables. The smell made Ren realize how hungry he was.
 
-Ren looked away.
+For several minutes, neither spoke.
 
-"I know that now."
+"That woman from last night," Naruto said eventually. "The one with the kids. Her shop window cracked when the barrier team dropped the first screen. Nobody was hurt, but she's angry."
 
-Naruto glanced at Kakashi. The Hokage said nothing.
+"She has reason."
 
-Sasuke stepped closer.
+"Yeah." Naruto pulled a piece of fish apart with his chopsticks. "The guard you hit in the ward has a bruised shoulder and a concussion. He'll recover, but he's off duty."
 
-"Do you know why I am here?"
+Ren lowered his chopsticks.
 
-"Because you surrendered."
+"I did not intend to injure him."
 
-"That is part of it."
+"I know. That doesn't fix his shoulder."
 
-"Then tell me the rest."
+"No."
 
-Sasuke looked toward the damaged entrance.
+Naruto watched him, as if waiting to see whether the admission would turn into an excuse. It did not.
 
-"After the war, I chose to remain in custody while the nations considered what should happen next. I have committed crimes that cannot be dismissed because I fought against Madara at the end. I tried to control the world through force. I intended to kill the Five Kage. I placed Naruto in a position where he had to stop me."
+"Are you going to make me pay for the window?" Ren asked.
 
-Ren's jaw tightened.
+"That's Kakashi's decision. But you should probably offer."
 
-"You helped save the world."
+"I will."
 
-"That does not erase what came before."
+Naruto nodded, then returned to his food. The silence that followed was less hostile than the one before it, but not comfortable.
 
-"You were a child when the massacre happened."
+"Why did Sasuke tell you to stop?" Ren asked.
 
-Sasuke's eye sharpened.
+Naruto's expression changed.
 
-"Do not use my family's deaths to excuse what I chose to do afterward."
+"Because he knows what happens when I decide I can solve something by hitting it harder."
 
-The words struck harder than Ren expected.
+"Is that all?"
 
-He had imagined Sasuke as a prisoner waiting for the village to punish him. He had not considered that Sasuke might be the one insisting on the punishment.
+"No." Naruto stared at the food. "He also knows you weren't going to stop while you thought he needed saving."
 
-"Your confinement is voluntary?" Ren asked.
+Ren considered that.
 
-"It is temporary. The Sixth Hokage and the allied leadership are working through the political consequences. I will leave when the arrangements are settled."
+"You care about him."
 
-"Then the execution rumor was false."
+"Of course I do."
 
-"Yes."
+"Then why let him remain there?"
 
-Ren looked at the ground.
+Naruto looked up. "Because he asked us to. Because making his choices for him isn't the same as helping him. And because the village has people who still have to live with what he did."
 
-The journey across the sea returned to him in fragments: every warning, every hurried conversation, every night spent pushing his body through unfamiliar skies. He had crossed an ocean to prevent an execution that had never been ordered.
+Ren had no answer.
 
-He had broken into a village that had just survived a war.
+Naruto stood, gathered his parcel, and paused at the door.
 
-He had nearly destroyed the chamber where Sasuke was held.
+"Don't mistake me bringing breakfast for forgiveness."
 
-And Sasuke had asked him to stop.
+"I won't."
 
-"I should have confirmed it," Ren said.
+"Good."
 
-"Yes."
+After he left, Ren sat with the remaining food. He had crossed the sea carrying a story about Sasuke's execution. The truth had been more complicated, and the people who knew it had not been waiting for a stranger to arrive and settle it.
 
-There was no comfort in Sasuke's answer.
+Later that morning, Kakashi came with Sasuke.
 
-Naruto shifted his weight. "Well, at least we got that part straightened out."
+Sasuke entered without guards inside the room, though two ANBU remained beyond the door. His empty sleeve was pinned neatly at the shoulder. He looked tired, but not weakened.
 
-Ren looked at him.
+Ren stood.
 
-"Do you always talk when people are trying to think?"
+"Sit," Sasuke said.
 
-"Usually. It helps."
+Ren sat.
 
-Kakashi gave Naruto a brief glance.
-
-"Let's continue somewhere less damaged."
-
-They moved into a secure room adjoining the courtyard. It had a table, several chairs, and a reinforced window looking over the village. Two ANBU remained outside. Kakashi took the seat nearest the door, while Naruto leaned against the wall.
+Kakashi took the chair nearest the door. "This is not a formal hearing. It's an opportunity to establish what we know and what happens next. Ren, you will answer questions. Sasuke, you can leave whenever you choose."
 
 Sasuke remained standing.
 
-"Who are you?" he asked.
-
-Ren hesitated.
-
-The question should have been simple. He had carried his name across every sea and border. Yet saying it here, in front of the last living Uchiha he had known about, felt like opening a sealed room.
+"Start with your name," he said.
 
 "Ren Uchiha."
 
-Sasuke repeated it quietly.
+"The monks called you Raiden?"
 
-"Ren."
-
-"The monks who found me called me Raiden."
-
-"Found you where?"
-
-"Beyond the southern reefs. Far from the Elemental Nations."
-
-Kakashi's posture changed slightly.
+"Yes. They found me beyond the southern reefs and gave me that name."
 
 "How did you get there?"
 
-Ren looked down at his hands.
+Ren looked at his hands. The bandage crossed the wrist where Naruto had caught him.
 
-"During the massacre, I was trapped in the outer quarter. I was young. I had no training that could have helped me against the people who came that night."
+"During the massacre, I was in the outer quarter. I was young. I remember running, then fire. Not a technique. Something opened inside me. The ground disappeared. I remember clouds, cold, and water."
 
-The room became still.
+"Your power carried you across the sea?"
 
-"I remember fire," Ren continued. "Not the fire of a technique. Something inside me opened. I could not control it. The ground disappeared beneath me, and the next thing I remember clearly was falling through clouds."
+"I don't know. I remember falling through the sky. The rest is what the monks told me after they found me."
 
-Naruto's expression softened.
+Kakashi leaned forward. "They trained you?"
 
-"You were thrown that far?"
+"They kept me alive first. I could not control the heat. My body burned from the inside, and the monks had to cool me without extinguishing whatever was keeping me alive. They taught me breath control, stillness, and how to feel the energy before it moved."
 
-"I don't know how far. I only know I survived the fall into the sea."
-
-He described the coast without naming every detail: black rock, salt wind, a shore where no familiar village crest flew. The monks had found him half-conscious and burned by the energy that still moved beneath his skin.
-
-"They called the power an ember," he said. "They did not understand it at first. Neither did I. They taught me to breathe, to control the heat, to keep it from consuming me."
-
-"That is where you learned to fly?" Naruto asked.
-
-"Not at first. Flight came later. So did the lightning."
-
-Kakashi's eye narrowed.
-
-"How long were you with them?"
+"How long?"
 
 "Years."
 
-"And you never tried to return?"
+"And the flight?"
 
-"I did not know where I was. By the time I could travel safely, I had no reliable information about the nations. I learned what I could from ships and merchants. The massacre had become a story people told as if every Uchiha had died."
+"Later. The Flame Cloak reduces friction around my body. It lets me move through the air, but it does not make me invulnerable. I can still be injured. Sustained output drains me, and if I force too much power through my body, the heat and strain can damage my heart."
 
-Sasuke's expression remained unreadable.
+Sasuke's gaze remained fixed on him.
 
-"Why didn't you search for survivors?"
+"Your lightning?"
 
-"I did. I found nothing."
+"Atmospheric compression. The monks called it a blade of light. I learned to shape it into a narrow strike."
 
-"You found me."
+"Can you use it without the cloak?"
 
-"After hearing you were going to die."
+"Yes. But the cloak helps me manage the heat."
 
-"Because you believed a rumor."
+Kakashi made a note. "And the columns of fire?"
 
-Ren accepted the accusation with a small nod.
+"Light Strike Array. I won't use it in a populated area."
 
-Kakashi folded his hands.
+"That is not an answer to whether you can control it."
 
-"Your power is not a known form of Fire Release. It also doesn't behave like ordinary chakra nature transformation. Do you know what it is?"
+"It is an answer to what I am willing to risk."
 
-"No. The monks called it the Sun's flame. I have never met anyone who could explain its origin."
+Sasuke finally took a seat.
 
-Naruto's gaze drifted toward Ren's chest.
+"Why didn't you come back sooner?"
 
-"Kurama thinks it might be older than the chakra we know."
+Ren had expected the question. He had not found a way to make the answer less shameful.
 
-Ren's eyes sharpened.
+"I did not know where I was. I did not know whether the Elemental Nations still existed as I remembered them. I learned fragments from ships and merchants. By the time I could travel safely, the massacre had become a story told as if every Uchiha had died."
 
-"Your beast recognized it?"
+"And you accepted that?"
 
-"He felt something when we fought. He hasn't explained much."
+"I searched for survivors. I found none."
 
-Sasuke studied Ren again.
+"Until you heard I was going to be executed."
 
-"Your power has limits."
+"Yes."
 
-Ren did not answer.
+"Then you believed the first version of the story that gave you a reason to act."
 
-"I saw you hesitate when Naruto caught your wrist. Your flames weakened. You were protecting your own body from the lightning you were preparing to release."
+Ren looked at him. "Yes."
 
-Ren's fingers flexed.
+Sasuke did not soften.
 
-"That is not something I intended to show."
-
-"It is something you should understand. You are powerful, but not invulnerable."
-
-Kakashi nodded.
-
-"That matters. If you remain in the village, we need to know what risks your abilities create."
-
-"I will answer what I can."
-
-"Good," Kakashi said. "For now, you will remain under Hokage supervision while we investigate your identity and the damage caused by your arrival. You will not enter restricted areas or approach Sasuke's holding ward without permission."
-
-Ren looked toward Sasuke.
+Kakashi closed his notebook. "Your identity and history will need independent verification. Your abilities will need controlled assessment. You will remain under supervision, and you will not enter restricted areas or approach Sasuke's holding ward without permission."
 
 "I did not come here to become a prisoner."
 
-"Then don't behave like an invading force," Sasuke replied.
+"Then don't behave like an invading force," Sasuke said.
 
-Naruto let out a breath that might have been a laugh.
+Ren looked at his empty sleeve.
 
-Ren looked at the window. Beyond it, Konoha's rooftops stretched into the dark. The village was scarred, but it was alive. People were repairing walls and replacing tiles. Lights remained on in houses that had lost family members during the war.
+"How long have you been without your arm?"
 
-He had expected to find a place that had forgotten the Uchiha.
+"Long enough."
 
-Instead, he had found a place still trying to survive its own history.
+"Does it trouble you?"
 
-"What happens to the clan?" Ren asked.
+"Of course it does."
 
-Sasuke's eye moved to him.
+The bluntness caught Ren off guard.
 
-"The clan?"
+Sasuke continued. "It affects balance, reach, hand signs, and ordinary tasks. I have adapted. That does not mean it is nothing."
 
-"Our name. Our home. Everything that was taken."
+Ren's eyes lingered on the sleeve. "I want to help."
 
-Kakashi did not answer immediately.
+"Then learn what help means before offering it."
 
-"That is a larger discussion," he said. "But it is one we can have."
+Kakashi stood. "There will be time for that discussion. First, the village needs an account of last night's damage. You will provide a statement. We will also arrange a meeting about your clan's property and records. That process will not erase what happened here."
 
-Ren's expression hardened.
+"I understand."
 
-"Then we will have it."
+Sasuke moved toward the door.
 
-Sasuke looked at him for a long moment.
+"One more thing," Ren said.
 
-"First, you need to understand what remains."
+Sasuke stopped.
 
-Ren nodded.
+"Do you remember the district?"
 
-For once, he did not interrupt.
+"Yes."
 
-Outside, the alarms finally began to fall silent.
+"Will you take me there?"
+
+"Not today."
+
+"Why?"
+
+"Because you are still under medical observation, and because the district is not a place you can enter and leave unchanged."
+
+Ren absorbed that.
+
+Sasuke opened the door.
+
+"Rest. We will talk again when there is something worth deciding."
+
+After they left, Ren sat beside the untouched second cup of tea. He had told them the truth about the fire, the monks, and the years beyond the sea. The facts had not made him known to them. They had only given the others more questions.
+
+For the first time, he understood that returning to the clan would not be the same as returning home.
