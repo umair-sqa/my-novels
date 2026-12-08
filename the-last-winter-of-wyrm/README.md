@@ -18,3 +18,8 @@ Chapter 29, *When the Stone Dries*, is drafted and accepted with watchpoints. Th
 ## Current continuation — Chapter 30
 
 Chapter 30, *Shelter from the Turning Wind*, is drafted and accepted with minor watchpoints. Stronger wind drives grit into the temporary overhang. The protagonist avoids the exposed route, briefly tests the higher recess first observed in Chapter 26, and finds that it reduces direct wind and dust under this gust direction. Its low roof and limited turning space remain constraints. She returns to the temporary overhang without food or water acquisition. The recess is not a proven storm shelter or den. Food security, runnel source/reliability, permanent shelter, and defended territory remain unresolved. Continue from this exit state; do not repeat shelter testing without a materially different condition or consequence.
+
+
+## Current continuation — Chapter 31
+
+Chapter 31, *A Trail Across the Scree*, is drafted and accepted with minor watchpoints. After the wind weakens, the protagonist takes the upper route and observes incomplete paired impressions, a short drag mark, and a faint animal scent on a sloping shelf. The marks lead toward a pale fan of loose scree. A fragment shifts beneath her forefoot, so she withdraws rather than follow an unsafe slope. The track-maker remains unidentified; no prey is captured. She returns toward the broken block. Food security, water source/reliability, permanent shelter, and defended territory remain unresolved. Do not identify the animal or treat the scree as traversable without new evidence.
