@@ -2,7 +2,7 @@
 
 <small>Draft v0.2 · Structural rewrite · Unapproved</small>
 
-By the following spring, Sasuke could use his restored arm through a full day of ordinary work, though strenuous training still left it aching. The archive project had continued through the intervening months, one damaged register at a time.\n\nThe name appeared on a page that had been catalogued twice and understood neither time.
+By the following year, Sasuke could use his restored arm through a full day of ordinary work, though strenuous training still left it aching. The archive project had continued through the intervening months, one damaged register at a time.\n\nThe name appeared on a page that had been catalogued twice and understood neither time.
 
 Ren found it while reconciling the damaged Warring States register with the newer inventory. The first clerk had marked the page as a list of sealed weapons. The second had filed it under disputed clan property. Neither note explained the symbol beside the name.
 
@@ -53,6 +53,48 @@ Sasuke closed the register.
 "No," Ren said. "But it is enough to investigate."
 
 They spent the rest of the morning comparing references. One scroll described a conflict between two Uchiha branches. Another used the term *sealed combat asset*. A third contained a diagram of a circular chamber, but the location notation was incomplete.
+
+Maki made them stop before moving to the next drawer.
+
+"Which document is the original?" she asked.
+
+Ren pointed to the oldest register. "That one."
+
+"How do you know?"
+
+"The ink is older."
+
+"That tells you the ink is older. It doesn't tell you whether the page is original or copied from something older."
+
+Ren looked at the page again.
+
+Maki brought two sheets from the preservation table and placed them beside the register. One contained a copied branch mark. The other had the same mark written in a different hand.
+
+"These were both filed as originals," she said. "One is a copy. The other may be a later correction. If we treated the labels as facts, we'd build a history out of mistakes."
+
+Sasuke looked at Ren.
+
+Ren disliked being corrected in front of him. He disliked more that Maki was right.
+
+"Then we record the classification as uncertain," he said.
+
+Maki nodded. "That is all I can do until the paper is examined."
+
+They spent the next hour comparing the documents by ink, paper, and handwriting. The process was slow, and it produced no new answer about Hikari. It did establish that at least one of the claims in the current archive catalogue had been carried forward without verification.
+
+When Maki placed the sheets into separate preservation sleeves, Ren asked whether the work could be completed before the council reviewed the expedition request.
+
+"Not all of it," she said. "But enough to show which claims are supported and which are not."
+
+"Will the council accept that?"
+
+"They don't have to accept it. They do have to see what we found."
+
+Sasuke closed the register.
+
+"Then we bring them the evidence, not the conclusion."
+
+Ren looked once more at Hikari's name. It remained the only part of the entry that seemed certain.
 
 The records did not agree.
 
