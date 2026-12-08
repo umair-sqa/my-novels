@@ -3,6 +3,7 @@
 ## Confirmed project facts
 
 - The opening takes place after the Fourth Great Ninja War.
+- The Uchiha Police Force was Konoha's police force. Do not imply that a separate, non-Uchiha Konoha police unit existed; attribute police records from the massacre period to the Uchiha Police Force.
 - The protagonist's canonical birth name is **Ren Uchiha**. The Temple of the Sun monks named him **Raiden**.
 - Any "Hikaru Uchiha" reference to the protagonist in source material is a naming inconsistency, not an alternate identity. Do not confuse it with **Hikari Uchiha**, the separate historical character introduced in Chapter 15.
 - Ren is an Uchiha survivor with primordial Ember/Sun-fire power, trained by the Temple of the Sun.
