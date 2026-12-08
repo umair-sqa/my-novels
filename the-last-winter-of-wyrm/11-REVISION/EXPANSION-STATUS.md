@@ -33,3 +33,12 @@ Next work should pursue a materially different food/resource opportunity or cons
 Chapter 31, *A Trail Across the Scree*, is drafted and accepted with minor watchpoints after plot/causal, worldbuilding, storytelling-quality, and serial-chapter review. After the wind weakens, the protagonist takes the upper route and observes incomplete paired impressions, a short drag mark, and faint animal scent on a sloping shelf. The marks lead toward a pale fan of loose scree. A fragment shifts beneath her forefoot, so she withdraws rather than follow the unstable slope. Track-maker identity, species, size, passage time, destination, and return behaviour remain unknown. No food or water is acquired; no injury, den, defended territory, or new flight capability is established.
 
 Next work should turn the uncertain trail into a distinct choice or consequence only if a safe approach becomes available. Do not repeat track observation without new information, identify the animal from incomplete evidence, or treat the scree as traversable.
+
+
+## Chapter 32 — 2026-12-08
+
+Chapter 32, *Rain at the Mouth*, is drafted and accepted with minor watchpoints after continuity, causal, worldbuilding, storytelling-quality, and serial-chapter review. Rain crosses the lower western escarpment. The protagonist returns to the temporary overhang by the known wall-side route, observes runoff crossing the lowest entrance, and finds the deeper resting hollow damp but not visibly flooded during this one shower. She waits rather than descend to the runnel over wet footing. No food or water is acquired; no injury, new capability, den, or defended territory is established.
+
+The overhang offers limited protection from direct rain under this observed condition only. Its performance in prolonged/heavy storms, drainage, roof stability, falling-stone risk, and predator safety remain unknown. The lower route's post-rain stability and the runnel's source, quality, and reliability remain unknown.
+
+Next work should pursue a materially distinct food opportunity or a consequential survival choice supported by new evidence. Do not repeat the same track observation, insect-seam inspection, or shelter test without a new condition or result.
