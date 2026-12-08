@@ -59,3 +59,18 @@
 | Thread | Latest development | Required next work | Status |
 |---|---|---|---|
 | Storytelling Bible reference | The Story Book links to 09-REVISION/STORYTELLING-BIBLE.md, but that path returned 404 during the Chapter 31 run | Locate the authoritative Storytelling Bible file or correct the Story Book reference; do not recreate or infer its contents | OPEN / DOCUMENTATION |
+
+
+## Chapter 32 update — 2026-12-08
+
+| Thread | Latest development | Required next work | Status |
+|---|---|---|---|
+| Food security | No food captured in Chapter 32; Chapter 28 remains the only small independent-range feeding in this sequence | Seek a materially distinct, evidence-supported food opportunity; do not force success or repeat the same seam/track observations | ACTIVE |
+| Temporary overhang | During one shower, deeper resting hollow did not visibly flood, but entrance runoff crossed the lowest approach and the rear floor became damp | Treat as limited rain cover only; do not call it storm-safe or a den; test other conditions only when plot-relevant | ACTIVE / CONDITION-LIMITED |
+| Wet lower route | Rain darkened the shelf and runoff carried loose grains; protagonist did not descend to the runnel | Post-rain footing and route stability remain unknown; reassess cautiously when needed | OPEN / UNVERIFIED |
+| Water runnel | Not visited during Chapter 32 rain | Source, quality, and reliability remain unknown; do not infer effect of rainfall on water quality | ACTIVE / UNVERIFIED |
+| Upper-shelf track-maker | Chapter 31 impressions and scent remain the only evidence; Chapter 32 does not revisit them | Keep identity and route unknown; do not repeat observation without new evidence | ACTIVE / UNIDENTIFIED |
+
+## Documentation dependency resolution — 2026-12-08
+
+The Chapter 31 review's stated Storytelling Bible retrieval limitation was caused by an incorrect path assumption during that run. The authoritative file exists at 11-REVISION/STORYTELLING-BIBLE.md, matching the Story Book's link and the active revision blueprint. It was fetched and checked for Chapter 32. No missing Storytelling Bible document needs reconstruction.
