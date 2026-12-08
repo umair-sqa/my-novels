@@ -146,7 +146,7 @@ Naruto leaned forward, studying the fingers.
 
 "It is."
 
-"I know. I just meant..."
+"I know. I just meant....."
 
 "Don't."
 
