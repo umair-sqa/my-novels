@@ -276,6 +276,8 @@ Sasuke stood near the wall, watching the readings. Naruto leaned beside him, arm
 
 The first vibration came so quietly that Ren thought it was the pulse in his injured chest.
 
+A brief gold flare stirred around Naruto's shoulder. It vanished before Ren could make sense of it. Naruto's expression sharpened, then settled into an alert stillness.
+
 Then the water in the specialist's cup trembled.
 
 The sensor tags lifted from the table.
