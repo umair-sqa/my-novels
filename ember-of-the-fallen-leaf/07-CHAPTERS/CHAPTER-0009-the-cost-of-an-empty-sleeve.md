@@ -1,116 +1,100 @@
 # Chapter 9: The Cost of an Empty Sleeve
 
-<small>Draft v0.2 · Structural rewrite · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
-The first time Ren saw Sasuke struggle with the district gate, he pretended not to notice.
+The gate stuck halfway open.
 
-The latch had swollen in the damp. Sasuke tried it once with his remaining hand, adjusted his grip, then braced the door with his shoulder. The wood shifted but did not open.
+Sasuke tested the latch once, shifted his grip, and braced the wood with his shoulder. The swollen hinge gave a little, then caught again.
 
 Ren stepped forward.
 
-"I can....."
+Sasuke glanced at him.
 
 "Don't."
 
-Sasuke changed his footing and pushed again. The latch gave with a sharp crack. The gate swung inward, striking the stop.
+Ren stopped.
 
-Ren stopped where he was.
+Sasuke changed his footing and pushed again. The latch snapped free. The gate swung inward and struck the stop.
 
-Sasuke glanced at him. "You were saying?"
+"Tell the worker the hinge needs replacing," Sasuke said.
 
-"That the hinge needs repair."
+"I was going to."
 
-"Then tell the worker."
+"Then you can tell him."
 
-They continued into the compound.
+They continued through the compound.
 
-The moment stayed with Ren longer than it should have. Sasuke had opened the gate. The problem was solved. Yet Ren could not stop seeing the adjustment, the extra movement, the way Sasuke had used his shoulder to compensate for what was missing.
+Ren had seen the same adjustment several times since Sasuke's release. A clasp that needed a different grip. A scroll held against a wall while Sasuke wrote. A familiar seal altered because the old movement no longer worked. Sasuke did not hide the inconvenience. He simply adapted and continued.
 
-At the training ground, the same thing happened again.
+Ren found that harder to watch than he had expected.
 
-Sasuke was reviewing a set of old defensive forms with two younger shinobi assigned to the district's security detail. He demonstrated a turn, then corrected one of their stances. When he reached the sequence that required a two-handed seal, he altered it without comment.
+At the training ground, Sasuke was reviewing a defensive sequence with two shinobi assigned to the district. When the form reached the two-handed seal, he changed the movement and demonstrated an alternative.
+
+One of the younger shinobi copied it.
+
+"That's different from the manual," the boy said.
+
+"Then update the manual."
 
 Ren watched from the veranda.
 
-"You keep looking at my arm," Sasuke said without turning.
+Sasuke completed the sequence, corrected the boy's stance, and began again. The missing arm limited him. It did not make him helpless.
 
-Ren looked away. "I was watching your form."
+When the guards left, Sasuke collected the practice blades.
 
-"Then watch the form."
+"You're watching again," he said.
 
-The younger shinobi finished their practice and left. Sasuke collected the practice blades with one hand.
+"I was watching the form."
 
-"You've adapted," Ren said.
+"Then you saw it."
 
-"I had to."
+Ren walked down the steps.
 
-"That doesn't mean you should have to keep adapting."
+"How much has it changed?"
 
-Sasuke placed the blades against the wall. "What are you asking?"
+"Enough."
 
-"That we look for a way to restore it."
+"That isn't an answer."
 
-"No."
+"It's the one I have."
 
-The answer came too quickly.
+Ren looked at the empty sleeve.
 
-Ren's expression tightened. "You haven't heard what I have in mind."
+"Would you want to restore it?"
 
-"I've heard enough to know you are already treating my body like a problem assigned to you."
+Sasuke placed the blades against the wall.
 
-"The clan needs its chief."
+"Why are you asking?"
 
-"The clan needs a chief who can decide for himself."
+"Because I don't know."
 
-Ren stepped closer. "You cannot deny that the missing arm limits you."
+Sasuke studied him.
 
-"I don't deny it. I live with it."
+"Yes. I would like to have it back. That doesn't mean I want someone deciding how to do it for me."
 
-"Those are not the same thing."
+Ren nodded.
 
-"No. They aren't. One is a fact. The other is your dissatisfaction."
+"Then let Sakura examine you again. Find out what is possible."
 
-Ren fell silent.
+"She already has."
 
-Sasuke picked up the practice blades again. "I can still lead. I can still fight. I can still make decisions. If you want to help, stop measuring me against the person I was before."
+"Then ask what else can be done."
 
-"I want you to have a choice."
+"That is different from asking you to arrange a treatment."
 
-"Then let me make it."
+Ren felt the rebuke.
 
-The next morning, Ren watched Sasuke lead the district's small security detail through an inspection of the eastern storehouses. The work was not difficult, but it required the chief to read the seal marks, direct the guards, and keep track of the inventory while a worker carried the boxes.
+"I understand."
 
-One of the guards handed Sasuke a scroll and a brush.
+Sasuke picked up the blades. "Do you?"
 
-Sasuke held the scroll against the wall with his shoulder, opened it with his hand, and began to mark the damaged seal locations. The brush slipped once. He adjusted his grip and continued.
+Ren had no answer that would improve the conversation.
 
-Ren stepped closer.
+***
 
-"Would it help if I held the scroll?"
+Sakura arrived that afternoon.
 
-Sasuke did not look up. "Yes."
-
-The simple answer caught Ren off guard. He held the paper steady while Sasuke finished the list.
-
-When they were done, Sasuke rolled it closed.
-
-"Thank you."
-
-Ren nodded. He had expected another refusal. Instead, Sasuke had asked for a specific kind of help and accepted it without allowing that help to become a judgment about his condition.
-
-The distinction stayed with Ren.
-
-Later, one of the younger guards asked Sasuke whether the district's old two-handed defensive forms should be removed from the training schedule. Sasuke told him to keep them, then showed the guard how to adapt the opening movement without changing the purpose of the technique.
-
-"Do not teach someone to think a missing hand means the whole form is useless," Sasuke said. "Teach them to understand what the form is trying to accomplish."
-
-Ren watched the demonstration from the steps.
-
-He understood the lesson. He did not yet know how to apply it to the person he wanted Sasuke to become.
-
-The conversation ended there, but the question did not.
-
-That afternoon Sakura arrived to review Sasuke's medical status. She examined the shoulder, checked his range of motion, and asked about phantom pain, balance, fatigue, and the strain of compensating during prolonged activity. Sasuke answered plainly. He did not minimize the difficulty, but he did not dramatize it either.
+She examined Sasuke's shoulder, checked his range of motion, and asked about phantom pain, balance, fatigue, and the strain of compensating during prolonged activity. Sasuke answered plainly. He did not minimize the difficulty, but he did not dramatize it.
 
 Ren remained near the doorway.
 
@@ -122,19 +106,25 @@ Sakura noticed.
 
 "And he is my patient. You can wait outside."
 
-Sasuke gave a small nod. Ren left.
+Sasuke gave a small nod.
+
+Ren left.
 
 The examination took longer than he expected. When Sakura emerged, she closed the door behind her.
 
-"His body has adapted in several ways," she said. "That doesn't mean the loss has stopped affecting him. There are tasks he cannot perform as easily. There are others he has learned to do differently."
+"His body has adapted in several ways," she said. "That doesn't mean the loss has stopped affecting him. There are tasks he can't perform as easily. There are others he's learned to do differently."
 
 "Can it be restored?"
 
 "I don't know."
 
-"Could Hashirama cells....."
+"Could Hashirama cells..."
 
-"Do not finish that sentence as if you have discovered a treatment." Her voice was calm, but firm. "Regeneration is not the same as restoring a limb. I would need to know what tissue remains, what the cells would do, and how his body might respond. His Rinnegan and other chakra reserves complicate the picture. They do not make him immune to failure."
+"Don't finish that sentence as if you've discovered a treatment."
+
+Her voice was calm, but firm.
+
+"Regeneration isn't the same as restoring a limb. I'd need to know what tissue remains, what the cells would do, and how his body might respond. His Rinnegan and unusual chakra reserves complicate the picture. They don't make him immune to failure."
 
 Ren absorbed the rebuke.
 
@@ -142,31 +132,39 @@ Ren absorbed the rebuke.
 
 "If Sasuke asks me to. Not because the clan wants an intact chief."
 
-Ren looked through the narrow window in the door. Sasuke was fastening the clasp on his cloak.
+Ren looked through the narrow window in the door. Sasuke was fastening the clasp on his cloak with deliberate care.
 
-"I understand."
+"I want him to have a choice."
 
-"Do you?" Sakura asked. "Because I know what it is to want someone back the way they were. It can make you call a risk a gift."
+"Then let him have one. Don't turn the possibility of a cure into another obligation."
 
-Ren turned toward her.
+Sakura gathered her notes.
 
-Sakura's expression had softened, but not enough to hide the warning.
-
-"If you find something, bring it to me before you bring it to him. I will review the evidence. I will not promise a cure."
+"If you find anything, bring it to me before you bring it to him. I'll review the evidence. I won't promise a cure."
 
 "Agreed."
 
-That evening, Ren sat alone in the archive room with the old medical records. Most described ordinary injuries and battlefield treatment. A few referenced regenerative research conducted during the war. Hashirama Senju's cells appeared repeatedly, usually beside warnings about rejection, uncontrolled growth, or the difficulty of maintaining a stable balance.
+She paused.
+
+"One more thing. If he asks you not to intervene, respect that."
+
+Ren met her eyes.
+
+"I will."
+
+***
+
+That evening, Ren sat in the archive room with the old medical records. Most described ordinary injuries and battlefield treatment. A few referenced regenerative research conducted during the war. Hashirama Senju's cells appeared repeatedly, usually beside warnings about rejection, uncontrolled growth, or the difficulty of maintaining a stable balance.
 
 Ren copied the references into a separate notebook.
 
-He did not yet have a treatment. He did not have permission to use one. He had only a question and the name of the one person who might know how to answer it.
+He did not yet have a treatment. He did not have permission to use one. He had only a question and the name of someone who might know more than the surviving records did.
 
 Orochimaru.
 
 Ren closed the notebook.
 
-Before leaving the archive, Ren checked the references one more time. The earliest notes did not describe limb restoration. They described survival after catastrophic injury, tissue rejection, and the difficulty of containing regenerative growth once it began.
+Before leaving the archive, he checked the references one more time. The earliest notes did not describe limb restoration. They described survival after catastrophic injury, tissue rejection, and the difficulty of containing regenerative growth once it began.
 
 He copied none of the claims that lacked a source. Beside one passage, he wrote *unverified*. Beside another, *not applicable to Sasuke without examination*.
 
@@ -178,7 +176,9 @@ Maki watched him from the other end of the table.
 
 "Most people who arrive here looking for a cure already know what they want to hear."
 
-Ren closed the record. "I know what I want. That doesn't make it true."
+Ren closed the record.
+
+"I know what I want. That doesn't make it true."
 
 Maki returned to her own work.
 
@@ -186,17 +186,49 @@ When Ren left the archive, he found Sasuke in the courtyard speaking with the se
 
 "I found references to Hashirama-cell regeneration," Ren said. "Nothing that proves it can restore your arm."
 
-"Then why continue?"
+Sasuke studied him.
 
-"Because there is enough to ask a specialist. Not enough to ask you to accept anything."
+"Then why tell me?"
 
-Sasuke watched him for a moment.
+"Because there may be someone who can explain the research. I want to ask him what is possible. If you don't want me to, I won't."
 
-"Good. Ask your questions. Bring the answers back. Do not turn them into a decision for me."
+Sasuke considered the offer.
+
+"Who?"
+
+"Orochimaru."
+
+Sasuke's expression tightened slightly.
+
+"That isn't a name I'd choose for a medical consultation."
+
+"I know."
+
+"Why him?"
+
+"He has worked with Hashirama's cells more extensively than anyone else I can reach."
+
+"That still isn't a recommendation."
+
+"No."
+
+Sasuke looked toward the house.
+
+"If you speak to him, don't make a deal involving me, the clan, or the archive. And don't bring back a vial and call it medicine."
 
 "I won't."
 
-Sasuke returned to the house.
+"Tell Sakura what you learn."
 
-Ren remained in the courtyard, looking at the hand that had not been lost and the arm that had. He had to remind himself that the decision belonged to Sasuke even if the hope had become his own.
-He would speak to Sasuke before taking another step. This time, he would not let concern become an excuse to act without him.
+"I will."
+
+Sasuke gave a short nod.
+
+"Then ask your questions. Bring the answers back. The decision stays with me."
+
+Ren inclined his head.
+
+"I understand."
+
+He meant to keep that promise.
+
