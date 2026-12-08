@@ -1,122 +1,154 @@
-# Chapter 7: The Terms of Release
+# Chapter 7: A Name Beneath the Seal
 
-<small>Draft v0.3 · Scene expansion · Unapproved</small>
+<small>Revision v0.4 · Author review draft · Unapproved</small>
 
-The hearing was not held in the council chamber.
+The hearing began with a statement from Sasuke.
 
-Kakashi chose a smaller room in the administration building, with enough space for the representatives of the allied leadership and no public gallery. Naruto waited outside. Ren had been told he could attend as Sasuke's clan elder, but not speak unless asked.
+He did not ask for the room to forgive him. He did not argue that ending the war had erased what he had done before it. He confirmed the terms of his voluntary confinement, acknowledged the crimes already entered into the post-war record, and stated that he was prepared to continue answering for them outside the detention ward.
 
-He disliked the restriction.
+Ren sat behind him.
 
-He understood it.
+He had been told he could attend as the appointed Clan Elder. He had not been given a speaking role. The distinction irritated him less than it would have a week ago.
 
-Sasuke stood beside the table, dressed in the same dark clothes he had worn to the district. His posture was straight, his expression unreadable. The missing arm made the formal arrangement of the room look slightly wrong, though no one else seemed to notice.
+Kakashi chaired the meeting. Two representatives of the allied post-war review panel sat opposite Sasuke, with a legal clerk between them. Tsunade attended as a senior medical authority. Sakura had been asked to provide an assessment of Sasuke's health after the prolonged confinement.
 
-Kakashi sat at the head of the table. Two representatives from the allied leadership occupied the opposite side, accompanied by a legal clerk who had brought the post-war custody records. Sakura had been invited as a medical observer. She sat near the door with her notes folded in her lap.
+Naruto waited outside.
 
-The discussion began with the record of Sasuke's surrender and the crimes he had acknowledged. The representatives reviewed the conditions under which he had remained in custody after the war. No one pretended those events had been minor. No one treated his final role in stopping the larger threat as if it erased everything that came before.
+The first representative reviewed Sasuke's surrender and the conditions under which he had remained in custody.
 
-Ren listened.
-
-He had expected someone to accuse Sasuke of being unworthy of release. Instead, the questions were narrower and harder: whether the conditions of his confinement had been met, whether he posed an immediate danger, and what obligations would follow if he were pardoned.
-
-One representative turned a page.
-
-"Your surrender was voluntary, but your confinement has continued while the allied leadership considered the consequences of your actions. You understand that the pardon would not declare those actions justified?"
+"Your confinement was voluntary," he said. "But it was not without purpose. The allied leadership needed time to determine how your actions would be addressed."
 
 "I understand."
 
-"Nor would it erase the harm caused to those you targeted."
+"The fact that you fought in the war does not erase your earlier actions."
 
-"I understand that too."
+"I know."
 
-Ren's hands tightened on his knees. He wanted to say that Sasuke had paid enough. He wanted to remind the room that the world had been saved. He did neither.
+"Nor does release declare those actions justified."
 
-Sasuke answered each question himself.
+Sasuke did not hesitate.
 
-When one representative asked whether he intended to resume independent operations beyond the village, Sasuke said, "Not without informing the Hokage."
+"I am not asking you to declare them justified."
 
-"That is not the same as saying you will remain."
+Ren watched the clerk write the answer into the record.
 
-"No," Sasuke replied. "I will not promise something I do not intend to keep."
+The questions continued. They asked whether Sasuke intended to leave the village, whether he would cooperate with future security investigations, and whether he accepted that his actions could still be reviewed if he violated the terms of release.
 
-Ren glanced at Kakashi. The Hokage's expression did not change.
+Sasuke answered carefully.
 
-Another representative turned to the record of the war. "You have offered to cooperate with the village and the allied nations. What does that cooperation mean in practice?"
+When the clerk read a clause requiring disclosure of significant cross-border operations, Sasuke stopped him.
 
-"It means I will answer for what I did. It means I will not use my power to force political decisions. It means I will help prevent the next threat when I am able."
+"Define significant."
 
-"And if the village asks you to do something you consider unjust?"
+The representative looked up.
 
-"Then I will say so."
+"Any activity that could affect the security of the allied nations."
 
-The room fell quiet.
+"That includes speaking to another village's leader."
 
-The legal clerk glanced down at the terms. "The proposed release includes notification of significant cross-border activity, cooperation with the Hokage on security matters, and accountability for future actions that threaten the village or allied nations."
+"It could."
 
-Sasuke read the page himself.
+"Then the clause is too broad."
 
-"What does significant mean?"
+The representative folded his hands.
 
-The clerk hesitated. "Travel, contact with hostile organizations, intervention in another nation's internal affairs."
-
-"Contact with another village's leader?"
-
-"Not necessarily."
-
-"Then the wording is too broad."
-
-One of the representatives frowned. "You are negotiating the conditions of your pardon?"
+"You are asking for freedom while negotiating its conditions."
 
 "I am asking what I am agreeing to."
 
-Kakashi took the document and marked the clause. "We'll narrow the language. It should distinguish ordinary diplomatic contact from operations that could create an international incident."
+Kakashi leaned forward.
 
-The representative looked displeased, but did not object.
+"The wording should distinguish ordinary travel and diplomatic contact from operations that could create an international incident. We can revise it."
 
-Ren had expected the room to be a place where Sasuke was judged. It was also a place where the terms of his future were being written. The difference mattered.
+The representative looked toward his colleague. After a quiet exchange, he nodded.
 
-The hearing paused while the revised wording was prepared. Sakura stepped into the corridor. Ren followed after a moment.
+The clerk marked the clause for revision.
 
-"Are you here to argue for him?" she asked.
+Ren had expected the hearing to be an argument about whether Sasuke deserved to leave. Instead, Sasuke was making sure the release would not become another kind of confinement.
 
-"No. I was told not to speak."
+During the break, Ren stepped into the corridor.
 
-"That has never stopped you from wanting to."
+Sakura stood by the window, reviewing her medical notes.
 
-Ren looked toward the closed door. "They speak as if he is the same person who surrendered."
+"Do you think they'll release him?" Ren asked.
 
-"They have to consider what he did."
+"That is what the hearing is for."
 
-"He has spent all this time in custody."
+"You know what I mean."
 
-"And he chose to remain while the process was settled. That does not make the consequences disappear."
+Sakura set the notes down.
 
-Ren was quiet.
+"I want him out. I also want the terms to be clear enough that no one can use them to put him back in a cell because they don't like something he said."
 
-Sakura folded her arms. "I want him to leave too. But I don't want the village to pretend there is nothing to account for. That would make his release fragile. One accusation, one political change, and they could put him back under a different name."
+Ren looked toward the closed door.
 
-"You think conditions will protect him?"
+"Do you think the conditions will protect him?"
 
-"I think clearly written conditions are better than vague promises. They won't protect him from everyone. They may protect him from arbitrary decisions."
+"They'll make arbitrary decisions harder. They won't protect him from every consequence."
+
+"Would you trust them?"
+
+"I would trust written terms more than a promise made in a room full of people who might change their minds."
 
 Ren considered that.
 
-"Do you believe he is ready?"
+Sakura glanced at him.
 
-Sakura glanced through the small window in the door. "I believe he should be allowed to decide what he does with his life. I don't know whether he is ready for all the things waiting outside."
+"You look disappointed."
 
-The representatives returned. The final wording was read aloud. Sasuke checked the revised clause and asked one more question about how disagreements would be handled. Kakashi confirmed that any dispute about the terms would be reviewed through the Hokage's office and the allied leadership, not left to an individual guard or village department.
+"I thought the hearing would be simpler."
 
-The decision was read without celebration. Sasuke's formal pardon was granted, subject to the obligations recorded in the agreement: cooperation with the Hokage, disclosure of significant cross-border operations, and accountability for any future actions that threatened the village or allied nations. The document did not erase the past. It ended his voluntary confinement under the post-war arrangement.
+"Then you don't understand how much damage one person can do, even when they believe they're doing the right thing."
 
-Sasuke listened until the final line.
+Ren knew she was not speaking only about Sasuke.
+
+He looked away.
+
+"I want him free."
+
+"So do I."
+
+"But you don't think that should end the discussion."
+
+"No. I think that's when a different discussion starts."
+
+The door opened. The clerk called them back.
+
+The revised terms were read aloud. Sasuke would be formally pardoned and released from the post-war custody arrangement. The pardon did not erase the record of his actions or declare them justified. It established his obligations going forward: cooperation with the Hokage on significant security matters, notice of operations beyond the village when they could affect allied security, and accountability for future actions that threatened the village or its allies. Disputes over the terms would go through the Hokage's office and the allied review panel.
+
+Sasuke read the document himself.
+
+"Who can suspend these terms?"
+
+The clerk explained the review process.
+
+"Can a village guard detain me for refusing an order that isn't covered here?"
+
+"No. Any such action would require a separate legal basis."
+
+"Then include that."
+
+The representative looked displeased, but Kakashi supported the clarification. It was added.
+
+Sasuke read the final version one last time.
 
 Then he signed.
 
-For a moment, no one moved.
+The clerk applied the official seal.
 
-Ren had imagined this day as a victory. He had pictured Sasuke walking out of the cell with the weight of the clan restored to his shoulders. The reality was quieter. A document lay on the table. A man had signed his name. The past remained where it was.
+No one applauded.
+
+For several seconds, Sasuke looked at the document as if he were waiting for the next instruction. Then he stood and returned the pen.
+
+Kakashi extended a hand.
+
+"You're released, Sasuke."
+
+Sasuke looked at him.
+
+"I know."
+
+The answer was not ungrateful. It was simply all he had.
 
 Outside, Naruto straightened when the door opened.
 
@@ -124,70 +156,83 @@ Outside, Naruto straightened when the door opened.
 
 Sasuke handed him the copy.
 
-Naruto read the first lines, then looked up. "You're out."
+Naruto read the first lines. His expression changed, and a grin spread across his face.
+
+"You're out."
 
 "Yes."
 
-Naruto grinned, but it did not last. "You know, you could look a little happier."
+"You're really out."
 
-"I am."
+"Naruto."
 
-"Could've fooled me."
+"Sorry." Naruto folded the paper carefully and handed it back. "I just wanted to hear it twice."
 
-Ren stepped closer. "Clan Chief."
+Sasuke's mouth shifted.
+
+Ren stepped closer.
+
+"Clan Chief."
 
 Sasuke looked at him.
 
-"The district is waiting."
+"The records are waiting."
 
-"Then we should go back."
+"They'll still be there tomorrow."
 
-Naruto shook his head. "Not before we eat. I already told Sakura I'd bring him by the hospital for a check, and she said if I tried to skip it she'd make me regret it."
+Ren nodded.
 
-Sasuke's expression tightened. "I don't need a hospital visit."
+Naruto glanced between them.
 
-"Your medical record says otherwise," Naruto replied.
+"Can the records wait until after lunch? I know a place that makes decent ramen, and I haven't eaten since morning."
 
-Ren looked between them. "You are both very difficult."
+"You haven't eaten because you forgot," Sakura said from behind them.
 
-"You're one to talk," Naruto said.
+Naruto turned.
 
-For the first time since the hearing began, Sasuke's mouth curved.
+"I was busy."
 
-They left together.
+"You were talking."
 
-At the hospital, Sakura's follow-up check took less time than she had threatened. She confirmed that Sasuke's condition had not deteriorated, then handed him a short list of routine checks.
+"That's part of being busy."
 
-"You're not in custody anymore," she said. "That doesn't mean your body has recovered from being kept in a controlled environment."
+Tsunade emerged last. She looked at Sasuke, then at the signed release.
 
-"I know."
+"Your medical follow-up remains in place. Release from custody is not release from common sense."
 
-"Then show up next week."
+Sasuke inclined his head.
 
-Sasuke folded the paper and put it away.
+"Understood."
 
-Naruto leaned toward Ren. "She always does that."
+"Good. Don't make me chase you."
 
-"Does what?"
+Naruto laughed. Sasuke looked toward the exit.
 
-"Acts like she isn't worried."
+Ren followed them out.
 
-Sakura heard him. "And you act like you aren't an idiot."
+The afternoon light struck the steps. No guard moved to block Sasuke's way. No one asked him to turn around.
 
-Naruto grinned. Sasuke left before the argument could continue.
+He paused at the bottom.
 
-The pardon had not repaired the clan's homes, returned its archives, or answered the questions Ren carried about the massacre. It had not made Sasuke's choices harmless. But it had ended one part of the waiting.
+For a moment, Ren thought he might look toward the detention ward. Instead, Sasuke looked toward the village road.
 
-Outside, the afternoon was bright.
+"Where do you want to go?" Naruto asked.
 
-Sasuke paused on the steps and looked toward the village.
+Sasuke considered the question.
 
-"Where now?" Naruto asked.
+"Somewhere to eat."
 
-Sasuke glanced at Ren.
+Naruto's grin returned.
 
-"Home," he said.
+"Now you're talking."
 
-Ren did not ask which home he meant.
+They walked down the steps together.
 
-He followed.
+Ren remained a pace behind them. The hearing had not answered the questions about the massacre. It had not made the elders innocent, Itachi's choices understandable, or the dead any less dead.
+
+But it had ended the waiting that had brought him to Konoha.
+
+Sasuke was no longer held beneath the village.
+
+What they did with that freedom was still undecided.
+
