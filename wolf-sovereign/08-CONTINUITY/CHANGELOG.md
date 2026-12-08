@@ -1,3 +1,15 @@
+## 2026-12-08 — REV-13 Level 4 aura and body-transition design proposal
+
+- Added `10-ARCHIVE/worldbuilding/wolfgod/REV-13_level4-aura-and-body-transition-design.md`.
+- Reconciled current main project README/brief, Story Book v0.8.2, Rules Sheet, Draft 0.3 full outline, open threads, timeline, continuity ledger, decisions/config, Chapter 7–9 DEFAULT plans, gate ledger, rank mechanics, REV-12, and available active manuscript material.
+- Confirmed six active chapters; archived Chapter 7–9 candidates remain distinct from the active manuscript. AD-1/AD-2 authorization remains scoped to Chapters 7–9. Draft 0.3 remains not approved as a whole.
+- Read and applied the Novel Prompt Book power-system design, worldbuilding consistency audit, scene drafting, and storytelling quality audit prompts. Applied its staged workflow and scene goal/conflict/change method.
+- Read and applied the Novel Review Prompt Book's ordered workflow, reviewer principles, evidence/severity definitions, magic-system audit, Web Novel review model, and chapter/batch retention audit.
+- Compared aura-only, coupled dual-form, and species-maturation models for L4. Recommended coupled Physical Aura + bounded dual-form as a proposal only, with access, capabilities, non-capabilities, costs, recovery, failure modes, exploit checks, and downstream chapter dependencies.
+- Kept Ash's hum unclassified; did not attribute it to Physical Aura. Preserved the injured forepaw and did not define the Chapter 10 resource as a core or as the cause of L4.
+- Identified Chapter 12 as not ready for drafting: the outline is unapproved, no current Chapter 12 scene plan was found, and the L4/body/resource causal sequence remains provisional.
+- No manuscript prose, Story Book, canon, full outline, chapter plan, or active chapter status changed.
+
 ## 2026-12-08 — REV-12 progression and core-resource design proposal
 
 - Added `10-ARCHIVE/worldbuilding/wolfgod/REV-12_progression-and-core-resource-design.md`.
