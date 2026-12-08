@@ -43,3 +43,18 @@ The protagonist remains about eleven, within established walking and climbing ca
 ## Chapter 29 handoff
 
 The protagonist remains about eleven, within established walking and climbing capability and the prior short assisted-glide envelope. She has an exposed temporary overhang, a visible runnel of unknown source/reliability, an unidentified uncaught small animal at the slab refuge, one prior small insect feeding, and a dry insect seam with no visible activity on the latest return. No substantial meal, reliable prey supply, permanent den, defended range, powered flight, or new biological milestone exists.
+
+
+## Progress — Chapter 30
+
+- [x] Chapter 30, *Shelter from the Turning Wind*, drafted and accepted with minor watchpoints.
+- Stronger wind carries grit into the temporary overhang; the protagonist avoids the exposed descent.
+- She briefly tests the Chapter 26 higher recess under the changed gust direction. It reduces direct wind and dust in this observed condition, but its low roof and restricted turning space remain limitations.
+- She waits near the entrance facing outward and returns to the temporary overhang.
+- No food or water is acquired; no den, defended territory, injury, or new capability is established.
+- [ ] Next chapter should move to a materially different food/resource opportunity or consequence; do not repeat shelter testing without a distinct new condition.
+- [ ] Keep the higher recess a provisional windbreak, not a permanent den or proven storm shelter.
+
+## Chapter 30 handoff
+
+The protagonist remains about eleven, within established walking and climbing capability and the prior short assisted-glide envelope. The temporary overhang remains her resting place but is exposed to some wind directions. The higher recess reduced direct wind under one observed gust but is low and awkward to turn in. The visible runnel was not visited during the wind episode; its source and reliability remain unknown. The Chapter 28 insect feeding remains small and not dependable. No den, defended territory, powered flight, or new biological milestone exists.
