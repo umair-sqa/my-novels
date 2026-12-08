@@ -1,8 +1,8 @@
 # Protagonist Growth Curve and Energy Budget
 
-**Status:** SELECTED WORKING MODEL  
+**Status:** SUPERSEDED LEGACY MODEL — NOT CURRENT CANON  
 **Reference individual:** One thermal/lithic true dragon, target adult mass 120 kg.  
-**Purpose:** Keep growth, hunting, flight, breath use, injury, and senescence consistent across the 58-chapter life chronicle.
+**Historical purpose:** Former 58-chapter / approximately 180-year life chronicle. Retained for audit history only; do not use its numerical values for current drafting.
 
 ## 1. Growth curve
 
@@ -125,3 +125,8 @@ Ageing is cumulative and uneven:
 - The dragon chooses familiar routes because they reduce uncertainty, even when those routes become strategically predictable.
 
 These changes explain how a prepared hunter can defeat the dragon without an arbitrary weakness. The hunter exploits a narrower performance margin, not a sudden loss of all power.
+
+
+## Canon status correction — 2026-12-08
+
+This entire numerical schedule is historical legacy material. Its 120 kg adult target, age-specific mass and wingspan, powered-flight suggestion at age eight, reproductive maturity around thirty, and senescence/death schedule are not approved for the revised story with a natural lifespan of at least 3,000 years. Do not cite these figures as selected working canon or use them to plan scenes. The active drafting constraint is 11-REVISION/JUVENILE-GROWTH-AND-FLIGHT-RECONCILIATION.md. A replacement quantitative model requires a separate, internally coherent design; do not scale this table mechanically.
