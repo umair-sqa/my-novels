@@ -15,6 +15,7 @@
 - [Expanded 29-Chapter Architecture v0.1](11-REVISION/CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.1.md)
 - [Expanded 29-Chapter Draft Register v0.1](11-REVISION/CH01-29-EXPANDED-DRAFT-REGISTER-v0.1.md)
 - [Chronology and Ensemble Ledger v0.1](08-CONTINUITY/CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.1.md)
+- [Expanded 29-Chapter Integration Review v0.1](11-REVISION/CH01-29-INTEGRATION-REVIEW-v0.1.md)
 - [Expanded Chapter Draft Staging and Review Notes](11-REVISION/EXPANDED-CHAPTER-DRAFTS/)
 - [Archived v0.4 Chapters 5–20](10-ARCHIVE/CH05-20-V0.4/)
 - [Review of Expanded Chapters 6, 8, and 9](11-REVISION/EXPANDED-CHAPTER-DRAFTS/CH06-08-09-REVIEW-v0.1.md)
