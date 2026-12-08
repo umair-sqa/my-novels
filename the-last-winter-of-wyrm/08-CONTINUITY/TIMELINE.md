@@ -12,3 +12,10 @@ The protagonist remains at the temporary overhang on the lower western escarpmen
 ## Current chronology endpoint — Chapter 28
 
 The protagonist remains at the temporary overhang on the lower western escarpment shelf. She has made a small independent-range insect capture at a damp, sunlit stone seam beside the visible runnel. This is a confirmed small feeding, not a substantial meal or reliable supply. The insect identity, population, recurrence, and dependence on the runnel remain unknown. The runnel's source and reliability remain unknown. The slab animal remains unidentified and uncaught. She has no den, defended territory, or new flight capability.
+
+
+| CR 623, later after Chapter 28 | ~11 | Protagonist returns to the insect seam; exposed stone is drier and no insects are visible. She follows the visible runnel a short distance, finds one shifting stone, withdraws, and returns to the temporary overhang without food capture | 29 |
+
+## Current chronology endpoint — Chapter 29
+
+The protagonist remains at the temporary overhang on the lower western escarpment shelf. The Chapter 28 insect seam is drier on this return and no insects are visible; the cause and recurrence conditions remain unknown. She inspects only a short additional section of the visible runnel and withdraws from a shifting stone. No food is captured. The runnel's source, quality, and long-term reliability remain unknown. The slab animal remains unidentified and uncaught. She has no den, defended territory, or new flight capability.
