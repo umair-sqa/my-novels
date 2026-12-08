@@ -4,7 +4,7 @@
 - **Status:** DRAFTING
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
 - **Current manuscript:** Chapter 1 v2 approved; source Chapters 2–5 and project references are identified in the supplied ZIP but are not yet copied into individual repository files.
-- **Protagonist name:** Unresolved. Chapter 4 says Hikaru; Chapter 5 says Ren; character dossier says pending.
+- **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
 
 ## Project files
 
@@ -28,4 +28,4 @@ Use the [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book) and 
 
 ## Migration notes
 
-The active Chapter 1 is the author-approved v2 draft, with the Naruto dialogue correction discussed in chat. The original Chapter 1 and Chapters 2–5 have not been copied into this branch yet. The protagonist naming conflict is recorded in the continuity ledger and remains unresolved.
+The active Chapter 1 is the author-approved v2 draft, with the Naruto dialogue correction discussed in chat. The original Chapter 1 and Chapters 2–5 have not been copied into this branch yet. Ren Uchiha is the confirmed protagonist name; source references to Hikaru are to be corrected during migration.
