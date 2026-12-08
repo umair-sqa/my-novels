@@ -76,7 +76,7 @@ Naruto set the food on the table.
 
 "I'm not avoiding it."
 
-"You haven't spoken to Sakura since she gave you the report."
+"You haven't gone back to Sakura with your questions."
 
 "I've read it."
 
