@@ -47,3 +47,14 @@
 - No food or water is acquired in Chapter 30; the Chapter 28 insect feeding remains small and non-reliable.
 - No new injury, capability, territory, or geological mechanism is established.
 - Full state: 08-CONTINUITY/CHAPTER-0030-STATE.md; review: 11-REVISION/CHAPTER-0030-REVIEW.md.
+
+
+## Chapter 31 update — CR 623
+
+- After the Chapter 30 wind episode weakens, protagonist takes the upper route and passes the higher recess without entering.
+- She observes incomplete paired impressions in dust, a short drag mark, and faint animal scent on a sloping shelf.
+- The marks lead toward a pale fan of loose scree and disappear among fragments.
+- Track-maker identity, species, size, passage time, destination, and return behaviour remain unknown. The inference that an unidentified animal crossed toward the broken slope is not a confirmed identification.
+- A small fragment shifts beneath her forefoot; she tests the firmer inner edge and withdraws rather than cross the loose fan.
+- No food or water is acquired; no injury, new capability, den, or defended territory is established.
+- Full state: 08-CONTINUITY/CHAPTER-0031-STATE.md; review: 11-REVISION/CHAPTER-0031-REVIEW.md.
