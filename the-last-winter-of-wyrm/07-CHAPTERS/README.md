@@ -20,3 +20,7 @@
 
 - Chapter 0031: A Trail Across the Scree; CR 623, accepted with minor watchpoints.
 - Current active manuscript endpoint: Chapter 31. The protagonist observes incomplete paired impressions and a faint animal scent on the upper shelf, but withdraws from loose scree after a fragment shifts. Track-maker identity and destination remain unknown; no food is captured, and no new injury, capability, den, or territory is established.
+
+
+- Chapter 0032: Rain at the Mouth; CR 623, accepted with minor watchpoints.
+- Current active manuscript endpoint: Chapter 32. During one shower, runoff crosses the lowest part of the temporary overhang entrance and passes toward the outer edge. The deeper resting hollow becomes damp but does not visibly flood. The protagonist waits rather than descend to the wet runnel route. No food or water is acquired; the overhang remains temporary, and longer-storm safety is unknown.
