@@ -90,6 +90,26 @@ Sasuke examined the pattern. "The later repair joined the two circuits."
 
 "Not with the method we used."
 
+Tetsu sat against the wall while Sakura checked his wrist. The injury was not severe, but the impact had left his hand trembling.
+
+"I should have seen the connection," he said.
+
+"You saw a line that looked separate," Nao replied. "The repair changed it."
+
+"I should have considered that."
+
+Sasuke crouched beside the diagram. "The person who made the repair may have wanted the outer circuit to remain dependent on the inner one."
+
+"Or the repair may have been designed to prevent the inner layer from failing," Sakura said. "We cannot assign motive from the result."
+
+Ren examined the old marks. "The later hand changed the way the seal works, but we don't know whether it changed the purpose."
+
+"Exactly," Sasuke said.
+
+Tetsu wrapped his wrist again. "I can continue mapping. I should not handle the stabilizing tags until my hand stops shaking."
+
+Nao took over the placement while Tetsu dictated the sequence. It cost them another hour, but the work became steadier. The failure had changed the team's arrangement. It had not made the specialist useless.
+
 The first attempt had cost them a stabilizing tag and several hours. More importantly, the shell had reacted to the intervention.
 
 Sakura checked the readings again.
@@ -138,7 +158,7 @@ Ren took his place only after Nao confirmed that his energy would not touch the 
 
 By nightfall, the outer ring had dimmed. The shell became clearer, revealing the figure's face.
 
-A young woman.
+A woman.
 
 Her hair rested against the platform. Her skin was pale, but not lifeless. A faint pulse moved beneath her throat.
 
