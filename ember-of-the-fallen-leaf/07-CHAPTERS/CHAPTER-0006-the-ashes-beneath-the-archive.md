@@ -98,7 +98,7 @@ Ren nodded.
 
 They continued.
 
-The casualty list was not the only account. A police inventory described the weapons recovered from the compound. A medical ledger counted bodies brought to the hospital. A village report summarized the operation as an internal clan incident. The language changed from document to document, but all of them shared one omission.
+The casualty list was not the only account. An inventory kept by the Uchiha Police Force described the weapons recovered from the compound. A medical ledger counted bodies brought to the hospital. Separate ANBU records and village reports documented the operation from the units and offices responsible for them. The language changed from document to document, but all of them shared one omission.
 
 There was almost nothing about the order itself.
 
