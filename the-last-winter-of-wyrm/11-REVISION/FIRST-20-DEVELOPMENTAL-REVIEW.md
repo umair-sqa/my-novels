@@ -4,7 +4,7 @@
 **Manuscript baseline:** `main`, family-childhood rebuild  
 **Review method:** Novel Review Prompt Book — reviewer principles, review workflow, evidence/severity format, character-development audit, plot-causality audit, worldbuilding consistency audit, continuity audit, pacing/repetition audit, and serial chapter/batch retention audit  
 **Writing standard checked:** Novel Prompt Book — project governance, continuity, developmental revision, serial storytelling, and Storytelling Bible  
-**Final disposition:** **FIRST-TWENTY GATE PASSED WITH SCOPE RESTRICTIONS — 2026-12-08.** See the consolidated regression and final gate decision in Section 13. The earlier NOT PASSED verdicts in Sections 9 and 11 are historical review-stage decisions and are superseded by Section 13.
+**Historical disposition:** Section 13 records a restricted review pass dated 2026-12-08. **Current operational disposition:** **NOT PASSED / HOLD**, as required by the current author instruction and reflected in the active blueprint, expansion status, and chapter-state record. Section 13 remains historical evidence only; it does not release the current production hold.
 
 ## 1. Scope and evidence coverage
 
