@@ -1,7 +1,14 @@
 
 
+## Chapter 27 — 2026-12-08
+
+Chapter 27, *The Narrowest Opening*, is drafted and accepted with watchpoints after developmental, continuity, and serial-chapter review. The protagonist observes an unidentified low-bodied animal use a narrow seam near the slab refuge, attempts an interception, and fails because the animal reaches an opening beyond her muzzle and forelimb access. She does not force the stone. The seam is not connected to the previously observed crack. She returns to the temporary overhang and drinks from the visible runnel. No prey, den, defended territory, injury, or new flight capability is established.
+
+Next work should change the survival problem or introduce a materially distinct food opportunity. Do not repeat the same slab interception with only cosmetic variation. The higher recess remains untested under a second condition; its stability and escape suitability remain unknown.
+
+
 ## Chapter 28 — 2026-12-08
 
-Chapter 28, *The Warm Seam*, is drafted and accepted with watchpoints after developmental, continuity, and serial-chapter review. The protagonist changes the food problem rather than repeating the slab interception: she observes several tiny insects on a damp, sunlit stone seam beside the visible runnel and catches/swallow several after one failed attempt. The amount is small and does not establish a substantial meal or dependable supply. Insect identity, recurrence, and ecological dependence remain unknown. She drinks from the runnel and returns to the temporary overhang. No den, defended territory, or new capability is established.
+Chapter 28, *The Warm Seam*, is drafted and accepted with watchpoints after developmental, continuity, and serial-chapter review. The protagonist changes the food problem rather than repeating the slab interception: she observes several tiny insects on a damp, sunlit stone seam beside the visible runnel and catches and swallows several after one failed attempt. The amount is small and does not establish a substantial meal or dependable supply. Insect identity, recurrence, and ecological dependence remain unknown. She drinks from the runnel and returns to the temporary overhang. No den, defended territory, or new capability is established.
 
 Next work should test recurrence under a meaningfully different condition or pursue another distinct resource. Do not repeatedly harvest the same patch as if inexhaustible. Keep the slab animal unidentified and uncaught unless new evidence or a materially different approach justifies revisiting it.
