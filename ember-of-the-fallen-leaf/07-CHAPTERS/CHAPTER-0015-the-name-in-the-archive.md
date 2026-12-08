@@ -2,7 +2,7 @@
 
 <small>Revision v0.4 · Author review draft · Unapproved</small>
 
-By the following spring, Sasuke could use his restored arm through a full day of ordinary work. Strenuous training still left it aching, and Sakura continued to monitor the shoulder, but the worst of the recovery had passed.
+Nearly two years after Ren's arrival, Sasuke could use his restored arm through a full day of ordinary work. Strenuous training still left it aching, and Sakura continued to monitor the shoulder, but the worst of the recovery had passed.
 
 The archive work had taken longer.
 
