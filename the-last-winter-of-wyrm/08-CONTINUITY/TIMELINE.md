@@ -45,3 +45,10 @@ The protagonist remains at the temporary overhang. During one observed shower, t
 ## Current chronology endpoint — Chapter 33
 
 The protagonist remains at the temporary overhang on the lower western escarpment shelf. After the Chapter 32 shower, she observed several very small moving creatures beneath a damp wall-side stone lip and caught and swallowed one. The creatures' identity and relationship, if any, to the Chapter 28 insects remain unknown. The capture is a very small feeding, not a substantial meal or dependable supply. She did not visit the runnel; its source, quality, and reliability remain unknown. The lower route remains wet and post-rain footing is unverified. No injury, new capability, den, or defended territory is established.
+
+
+| CR 623, after Chapter 33 | ~11 | Protagonist retraces the known wall-side route after runoff narrows; observes faster-than-remembered runnel flow carrying visible grit, waits for cloudiness to thin at the previously used pocket, drinks several mouthfuls, and returns to the temporary overhang. Water quality/source/reliability remain unknown | 34 |
+
+## Current chronology endpoint — Chapter 34
+
+The protagonist remains at the temporary overhang on the lower western escarpment shelf. After the Chapter 32 shower, she reaches the previously used runnel pocket by the known wall-side route. Flow is faster than remembered and initially carries visible grit; she waits until the visible cloudiness thins, then drinks several mouthfuls. This is one observed post-rain use, not proof of safe or potable water, source, or long-term reliability. An isolated click is heard above the shelf, source unknown. No food, injury, new capability, den, or defended territory is established.
