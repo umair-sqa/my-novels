@@ -1,178 +1,226 @@
 # Chapter 5: The Tremor in the Pillars
 
-<small>Draft v0.1 · Unapproved · For author review</small>
+<small>Draft v0.2 · Structural rewrite · Unapproved</small>
 
-Silence lingered in the secure room after the alarms stopped.
+By the third day, Ren had learned the secure room's small routines.
 
-Ren stood near the window, looking down at the village. The rooftops were broken in places, and several streets remained closed behind temporary barriers. Workers moved beneath lantern light, carrying timber and stone toward buildings that had not yet been repaired.
+The morning medic checked his pulse before breakfast. A guard brought fresh water at noon. Kakashi's clerk arrived with forms that required answers Ren could not provide. Naruto appeared whenever he had a spare moment, usually with food and usually pretending the visit was incidental.
 
-He had expected to find ruins.
+Sasuke did not come.
 
-He had not expected to find people rebuilding them.
+Ren told himself he was not waiting.
 
-A faint vibration passed through the floor.
+On the third afternoon, the clerk returned with a document folder and a wooden box. She placed both on the table.
 
-Naruto straightened.
+"The Hokage wants your statement on the damage, and the provisional audit agreement is ready for discussion."
 
-"Hey. Did you feel that?"
+Ren opened the folder. The first pages listed the detention ward, damaged barriers, roof repairs, medical expenses, and the guard's injury. The final page contained a blank space for his acknowledgment.
 
-Kakashi looked toward the ceiling.
+"Who pays for this?"
 
-"An aftershock?"
+"That is still being discussed. The village has not assessed the full cost."
 
-"No," Sasuke said.
+"I can work."
 
-His Rinnegan had opened.
+The clerk looked up. "You don't know what the village will require."
 
-The violet eye focused on an empty patch of air beside the window. For a fraction of a second, a thin silver-gold line appeared across the space. It was so narrow that Kakashi might have mistaken it for a reflection.
+"Then tell me when you do."
 
-Then it vanished.
+She slid a second document toward him. It outlined a joint inventory of the Uchiha district and surviving clan property. The village would provide access to the records, while clan representatives could inspect the recovered assets and challenge omissions.
 
-Ren felt the ember beneath his sternum stir.
+"This is not restitution," she said. "It is the start of an audit. Nothing has been returned by signing this."
 
-The response was immediate and involuntary. Heat spread through his chest, but it did not rise toward his hands. It moved inward, as if something deep within him had recognized a distant call.
+Ren read the clauses carefully.
 
-He pressed one palm against his ribs.
+"Who decides which records remain restricted?"
 
-"What is that?"
+"The Hokage's office, for now."
 
-Naruto's expression changed.
+"Then the village can keep anything it wants."
 
-Inside him, Kurama had risen. The Nine-Tails stood in the dark of Naruto's inner world, all nine tails held still.
+"The proposal allows the clan to request review."
 
-*That resonance again,* Kurama said.
+"By the same office that decides."
 
-Naruto frowned.
+The clerk did not become defensive. She turned to a marked paragraph.
 
-*You know what it is?*
+"That's why the Hokage asked for comments before the meeting. If you want a different mechanism, propose one."
 
-*I know what it isn't. It isn't the God Tree. It isn't the chakra of the Ten-Tails.*
+Ren looked at her. "You expect me to negotiate?"
 
-*Then what is it?*
+"I expect you to read what you're signing."
 
-Kurama's gaze remained fixed on Ren's distant presence.
+He returned to the document. It was not enough. It was also more than he had expected to receive from a village that had treated his family as a problem to be managed.
 
-*Something older.*
+"I want a representative from the clan to inspect every withheld item," he said. "And a neutral specialist if there is a dispute."
 
-Naruto looked back at the young Uchiha.
+"I'll record that as a proposal. It isn't agreed."
 
-"Kurama says your power is connected to something older than the chakra tree."
+"Good."
 
-Ren lowered his hand.
+The clerk gathered the forms. "You are easier to work with when you remember that."
 
-"I don't know what that means."
+Ren almost smiled.
 
-"Neither do I."
+After she left, he carried the wooden box to the window. It contained a few recovered items from the outer quarter: a cracked hairpin, a child's carved bird, a strip of red cloth, and a metal clasp bearing the fan crest. None had been identified. The clerk had asked him to help determine whether they belonged in the family archive or the damage inventory.
 
-Sasuke continued watching the empty space.
+He turned the carved bird over in his hand.
 
-"The disturbance wasn't an illusion. My Rinnegan detected a distortion in the space around us."
+The memory came without warning.
 
-Kakashi moved closer to the window.
+A child's voice. Bare feet against warm boards. Someone laughing in the kitchen.
 
-"Can you locate its source?"
+Then the room changed.
 
-"No. It disappeared before I could trace it."
+The air tightened around his chest.
 
-"Was it connected to Ren?"
+Ren set the bird down.
 
-Sasuke considered the question.
+A low vibration passed through the floor. The water in his cup trembled, forming rings that moved against the direction of the table's slight tilt. The light beyond the window dimmed, though no cloud crossed the sun.
 
-"It reacted when his energy changed. That does not prove he caused it."
+The ember beneath his sternum answered.
 
-Ren looked between them.
+Not with heat.
 
-"My power has never done that before."
+With recognition.
 
-"Perhaps it has," Sasuke said. "You may simply never have been near someone capable of sensing it."
+For an instant, he sensed immense pressure moving through the world. Something vast and distant had shifted in its sleep.
 
-The answer settled uneasily in the room.
+His fingers began to glow.
 
-Kakashi pulled a chair away from the table.
+He forced his hands open.
 
-"Whatever this is, we will investigate it later. Right now, the village needs to address the damage from tonight."
+The room's sealing tags flickered. One of the guards called through the door.
 
-Ren turned from the window.
+"Ren? Are you all right?"
 
-"Then let us address the clan."
+"I don't know."
 
-Kakashi's visible eye narrowed slightly.
+The answer came out rough.
 
-"Go on."
+The door opened. The guard entered with one hand near his weapon, followed by the medic. She saw the glow around Ren's fingers and stopped.
 
-"I will remain in Konoha under your supervision. I will not attack your guards or attempt to remove Sasuke from custody. But I will not live here as a guest who must be grateful for whatever scraps the village offers."
+"Sit down."
 
-Naruto folded his arms.
+"I need to know what that was."
 
-"What do you want?"
+"You need to sit down first."
 
-"The Uchiha district returned."
+The vibration faded. The water settled. The light returned.
 
-The room went quiet.
+Ren remained standing for another breath, then lowered himself into the chair. The medic checked his pulse. It was fast, but no longer irregular.
 
-"Every residence, shrine, training ground, and archive that belonged to the clan. Every record that belonged to the Uchiha, wherever it ended up. Every asset that was confiscated after the massacre. I want a full inventory and the restoration of what can be restored."
+"Did you release chakra?" she asked.
 
-Kakashi leaned back.
+"No."
 
-"Some of those records may have been destroyed. Others may have been transferred into classified archives."
+"Did you feel pain?"
 
-"Then find them."
+"Pressure. Here." He touched the center of his chest. "Like something answered me."
 
-"That will take time."
+The medic exchanged a glance with the guard.
 
-"Then begin."
+"Could it be your own energy reacting to stress?"
 
-Naruto glanced at Kakashi.
+"Possibly."
 
-"He's not wrong."
+"Good. We start with what we can test."
 
-The Hokage looked toward him.
+Ren looked toward the window. "It didn't feel like mine."
 
-"Naruto."
+The medic made a note but did not argue.
 
-"Everything that belonged to the Uchiha shouldn't have become village property just because the clan was gone. If we're serious about not repeating the past, we should give it back."
+Kakashi arrived before evening. He listened to the account without interrupting, then asked the guard and medic to describe what they had seen. Their reports differed in small ways. The tags had flickered. The water had moved. The glow had appeared around Ren's hands. None had felt the pressure he described.
 
-Kakashi was silent for several seconds.
+"Have you experienced this before?" Kakashi asked.
 
-He knew what the council would say. Homura and Koharu would object to returning a district and its records to a clan whose history included a coup attempt. The security division would raise concerns about forbidden techniques. The financial office would dispute ownership of assets that had been absorbed into village accounts.
+"No."
 
-But those objections did not erase the original injustice.
+"Did it resemble the energy you use?"
 
-"Full restitution cannot be completed tonight," Kakashi said.
+"Only at the edge. The rest felt older."
 
-"I did not ask for it tonight."
+Kakashi did not write that down immediately.
 
-"I can authorize an audit. The compound will be inspected, the surviving archives located, and any records held in restricted village facilities reviewed. The council will have to ratify the final transfer."
+"Older than what?"
 
-Ren inclined his head.
+"I don't know."
 
-"That is a beginning."
+"Then we leave it there until we know more."
 
-"There will be conditions. You will remain under supervision until the security review is complete. The compound's seals will be checked before anyone is allowed to occupy it."
+Ren disliked the answer. He also recognized the discipline in it.
 
-"Agreed."
+Sasuke arrived after sunset. He had been reviewing the audit proposal with Kakashi and had heard about the incident.
 
-Sasuke had remained quiet throughout the exchange.
+"Show me where you felt it."
 
-Now he stepped closer to the table.
+Ren touched his chest.
 
-"As the son of Fugaku Uchiha, I will retain the title of Clan Chief," he said. "I will handle the clan's standing with Konoha and the other nations once my pardon is finalized."
+Sasuke watched him for a moment. "Did it respond to your Sharingan?"
 
-His gaze shifted to Ren.
+"I wasn't using it."
 
-"While I am away, you will serve as Clan Elder. You will oversee the restoration of the district, protect the records, and prepare the compound for the return of our people."
+"Then don't activate it now. We don't know what we're dealing with. There is no reason to add another variable."
 
-Ren held his gaze.
+Ren lowered his gaze. "It felt like something calling."
 
-"You are certain?"
+"Or something reacting."
 
-"I am."
+"Do you believe me?"
 
-The responsibility was larger than Ren had expected. He had come to save Sasuke. He had not expected to be given the authority to rebuild what remained of the clan.
+"I believe you felt something. I don't know what caused it."
 
-He bowed.
+That distinction was familiar now.
 
-"As you command, Clan Chief."
+Kakashi placed the provisional compact on the table. "We can discuss the audit terms tomorrow. Tonight, I want the incident recorded and the room checked for residual effects. No experiments."
+
+Ren nodded.
+
+The next morning, the three of them reviewed the compact. It established a joint audit, access to surviving Uchiha records, a process for challenging withheld property, and a separate accounting of the damage caused by Ren's arrival. It did not settle ownership of every building, determine the final compensation, or grant Ren unrestricted access to the village.
+
+Ren challenged two clauses. Kakashi accepted one amendment and deferred the other for council review.
+
+"Why not sign it now?" Ren asked.
+
+"Because the revised wording needs to be checked," Kakashi replied. "A compact that means something different to each side is not an agreement."
+
+Ren looked at Sasuke.
+
+Sasuke had read the document without comment. Now he placed one finger beside the section identifying the clan's representatives.
+
+"As the son of Fugaku Uchiha, I will serve as Clan Chief," he said. "I will represent the clan in its dealings with Konoha and the other nations once my legal status is settled."
+
+Ren looked at him.
+
+"Your pardon has not been finalized."
+
+"I know. This appointment does not erase that process. It establishes who speaks for the clan while the process continues."
+
+Sasuke turned the page.
+
+"Ren Uchiha will serve as Clan Elder. He will oversee the district restoration, safeguard the recovered records, and coordinate the clan's interests during my absence or when I cannot attend."
+
+Ren stared at the words.
+
+"You are giving me responsibility before the village has even accepted my identity."
+
+"I am recognizing it. The village can verify your identity. It cannot decide whether you are Uchiha."
+
+Kakashi watched them. "The compact can record the clan's chosen leadership, subject to the village's legal review. It won't grant powers beyond the audit and restoration work."
+
+"That is understood," Sasuke said.
+
+Ren's throat tightened. He had crossed the sea to save the last Uchiha he knew. Now Sasuke was asking him to help carry a name that had nearly disappeared.
+
+"I accept," Ren said.
+
+Sasuke nodded once. "Then act like an elder. Protect the people and the records. Don't turn every disagreement into a fight."
+
+Ren almost answered sharply. He stopped himself.
+
+"I will try."
+
+The compact was signed after the revised clauses were read aloud. It began the audit and restoration process. It did not complete restitution, settle every claim, or release Sasuke from custody.
 
 A second vibration passed through the floor.
 
@@ -180,11 +228,11 @@ This time, the window glass trembled.
 
 Kakashi turned sharply.
 
-The silver-gold line appeared again, farther away, visible above the rooftops for the briefest instant. It stretched across the night sky like a hairline crack in a mirror.
+For the briefest instant, a thin silver-gold line appeared above the rooftops, stretching across the night sky like a hairline crack in a mirror.
 
 Then the stars returned to their places.
 
-Naruto stared upward.
+Naruto, who had arrived with a message from the medical team, stared upward.
 
 "Okay. That one wasn't underground."
 
@@ -196,9 +244,7 @@ Ren felt the ember settle.
 
 It was not calm. It was waiting.
 
-Kakashi looked from Sasuke to Ren.
-
-"We will discuss the district at first light. Until then, nobody leaves the compound without an escort."
+Kakashi looked from Sasuke to Ren. "We will record what happened. We will not chase it without evidence."
 
 Ren nodded.
 
