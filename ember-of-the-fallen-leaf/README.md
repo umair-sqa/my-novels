@@ -17,6 +17,7 @@
 - [Chronology and Ensemble Ledger v0.1](08-CONTINUITY/CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.1.md)
 - [Staged Expanded Chapter Drafts: 6, 8, and 9](11-REVISION/EXPANDED-CHAPTER-DRAFTS/)
 - [Review of Expanded Chapters 6, 8, and 9](11-REVISION/EXPANDED-CHAPTER-DRAFTS/CH06-08-09-REVIEW-v0.1.md)
+- [Review of Expanded Chapters 12, 16, 19, and 21–23](11-REVISION/EXPANDED-CHAPTER-DRAFTS/CH12-16-19-21-23-REVIEW-v0.1.md)
 - [Historical 20-Chapter Draft Register](11-REVISION/CH01-20-DRAFT-REGISTER.md)
 - [Historical Chapters 5–20 Revision Handoff v0.4](11-REVISION/CH05-20-REVISION-HANDOFF-v0.4.md)
 - [Continuity ledger](08-CONTINUITY/CONTINUITY-LEDGER.md)
@@ -41,4 +42,4 @@ Use the [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book) and 
 
 ## Migration notes
 
-The active Chapter 1 is the author-approved version and remains unchanged. Chapters 3–4 are also author-approved and synced. Chapter 2 v0.3 has been approved in conversation, but its exact text still needs to replace the stale v0.2 repository copy. Chapters 5–20 v0.4 are historical, unapproved source drafts awaiting remapping into the expanded 29-chapter sequence. New Chapters 6, 8, and 9 are currently staged for review outside the active manuscript directory. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
+The active Chapter 1 is the author-approved version and remains unchanged. Chapters 3–4 are also author-approved and synced. Chapter 2 v0.3 has been approved in conversation, but its exact text still needs to replace the stale v0.2 repository copy. Chapters 5–20 v0.4 are historical, unapproved source drafts awaiting remapping into the expanded 29-chapter sequence. New Chapters 6, 8, 9, 12, 16, 19, 21, 22, and 23 are currently staged for review outside the active manuscript directory. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
