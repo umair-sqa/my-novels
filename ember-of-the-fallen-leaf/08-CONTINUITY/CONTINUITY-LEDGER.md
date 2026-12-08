@@ -7,7 +7,7 @@
 - The opening takes place after the Fourth Great Ninja War.
 - The Uchiha Police Force was Konoha's police force. Do not imply that a separate, non-Uchiha Konoha police unit existed; attribute police records from the massacre period to the Uchiha Police Force.
 - The protagonist's canonical birth name is **Ren Uchiha**. The Temple of the Sun monks named him **Raiden**.
-- Any "Hikaru Uchiha" reference to the protagonist in source material is a naming inconsistency, not an alternate identity. Do not confuse it with **Hikari Uchiha**, the separate historical character introduced in Chapter 15.
+- Any "Hikaru Uchiha" reference to the protagonist in source material is a naming inconsistency, not an alternate identity. Do not confuse it with **Hikari Uchiha**, the separate historical character introduced in expanded Chapter 24.
 - Ren is an Uchiha survivor with primordial Ember/Sun-fire power, trained by the Temple of the Sun.
 - Chakra and magic are the same underlying energy source, differentiated by mastery and method. Ren's signless control is not a separate energy system.
 - Ren begins this block with a base three-tomoe Sharingan. No Mangekyō awakening occurs in the expanded opening Chapters 1–29.
@@ -23,7 +23,7 @@
 - Sasuke's serum treatment and recovery precede Hikari's discovery and unsealing.
 - The serum is an unbuffered, highly concentrated Hashirama-cell regenerative formulation. It is dangerous to ordinary shinobi. Sasuke survives through his unusual Rinnegan/Six Paths/Indra chakra state, regrows his left arm in living tissue, and develops an initial Mokuton manifestation. Recovery and control are not instantaneous.
 - Hikari's archive discovery occurs in expanded Chapter 24 and her unsealing in expanded Chapter 29, around the two-year point after Sasuke's treatment and initial recovery. Her awakening does not create trust, obligation, or a bloodline agreement.
-- White Zetsu capture/revival, Gaara's later agreement, Kishō Tensei, animal vitality, and mass Uchiha resurrection remain outside Chapters 1–20.
+- White Zetsu capture/revival, Gaara's later agreement, Kishō Tensei, animal vitality, and mass Uchiha resurrection remain outside Chapters 1–29.
 - The Eight Pillars and Eldwurms remain unnamed and unexplained in this opening. The early resonance is mysterious and must not become a cosmology exposition.
 
 ## Current chapter sequence and continuity
@@ -67,7 +67,7 @@
 - Homura's and Koharu's exact knowledge of Danzo's order, timing, and degree of involvement remain questions for the in-story record review. Do not resolve those questions by assuming either elder's complete innocence or complete knowledge.
 - Hikari's exact age, branch, motives, combat history, psychological condition, and reason for being sealed remain unresolved beyond the Story Book's description of her as a Warring States-era Uchiha sealed in deep stasis as a weaponized young person. The recovered records are contradictory by design; do not invent a definitive account before the source material or in-story evidence supports it.
 - The vault's exact geography and seal mechanics remain provisional. Use the current expedition evidence only until further source detail or approved discovery establishes more.
-- Ren's infertility and later bloodline proposal are not disclosed or resolved in Chapters 1–20. Do not introduce a marriage/union agreement in Chapter 20.
+- Ren's infertility and later bloodline proposal are not disclosed or resolved in Chapters 1–29. Do not introduce a marriage/union agreement in Chapter 29.
 
 ## Manuscript style decisions
 
