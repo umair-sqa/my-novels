@@ -16,3 +16,7 @@
 
 - Chapter 0030: Shelter from the Turning Wind; CR 623, accepted with minor watchpoints.
 - Current active manuscript endpoint: Chapter 30. Stronger wind drives grit into the temporary overhang; the protagonist briefly tests the higher recess as a condition-specific windbreak, then returns to the overhang. No food or water is acquired, and no den, defended territory, injury, or new capability is established.
+
+
+- Chapter 0031: A Trail Across the Scree; CR 623, accepted with minor watchpoints.
+- Current active manuscript endpoint: Chapter 31. The protagonist observes incomplete paired impressions and a faint animal scent on the upper shelf, but withdraws from loose scree after a fragment shifts. Track-maker identity and destination remain unknown; no food is captured, and no new injury, capability, den, or territory is established.
