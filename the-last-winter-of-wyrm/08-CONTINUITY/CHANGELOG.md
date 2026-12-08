@@ -51,3 +51,7 @@
 
 
 | 2026-12-09 | Continuation-artifact quarantine | Classified pre-existing Chapters 21–34 and their state/review records as audit-only continuation artifacts pending first-twenty gate release; clarified that chapter-level acceptance is not novel-level authorization | PRODUCTION-GATE CLARIFICATION | Preserve existing files for provenance; do not draft, revise, canon-promote, re-sequence, or import Chapters 21–40 until all controlling gate records explicitly release the sequence |
+
+
+| 2026-12-09 | Legacy chronology governance correction | Reclassified `47-HISTORY-AND-180-YEAR-CHRONOLOGY.md` from selected working canon to superseded audit-only material; clarified that its CR 792 ending, age stages, and dependent historical sequence cannot govern current drafting | CANON-REFERENCE CORRECTION | Prevent the retired 180-year model from conflicting with the Story Book's 3,000-year minimum lifespan and current CR 612–623 opening chronology |
+| 2026-12-09 | First-twenty review disposition clarification | Changed the review document's top-level disposition label to distinguish the historical restricted Section 13 pass from the current NOT PASSED / HOLD operational status | GOVERNANCE / STATUS CLARIFICATION | Preserve historical review evidence without presenting it as current production authorization |
