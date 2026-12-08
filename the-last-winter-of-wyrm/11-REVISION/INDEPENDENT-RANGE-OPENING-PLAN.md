@@ -1,6 +1,6 @@
 # Independent-Range Opening — Mini-Arc Plan
 
-**Status:** ACTIVE MINI-ARC PLAN; Chapters 21–23 drafted and accepted; Chapters 24–25 remain proposals  
+**Status:** ACTIVE MINI-ARC PLAN; Chapters 21–24 drafted and accepted; Chapter 25 remains a proposal  
 **Starting authority:** End state of rebuilt Chapter 20 and INDEPENDENT-RANGE-ARC-BRIEF.md  
 **Chronology:** Begin in CR 623, first green after thaw, immediately after Chapter 20; do not import legacy CR 642 / age-30 chronology.
 
@@ -25,7 +25,7 @@ A young dragon has left the family range but has not yet earned a den or territo
 - [x] Chapter 21 reviewed and accepted; state and timeline updated.
 - [x] Chapter 22 drafted and accepted: the slab animal is seen but escapes; species and refuge route remain unknown.
 - [x] Chapter 23 drafted and accepted: the visible runnel is traced over a short route; source and reliability remain unknown.
-- [ ] Plan and draft Chapter 24, A Circuit of Cover, using only physically traversed routes; do not infer measured distances or claim a defended range.
+- [x] Chapter 24, A Circuit of Cover, drafted and accepted. The protagonist traverses a short route through the packed strip, low shoulder, cleft, and narrow shelf; she rejects an unstable slope and returns to the temporary overhang. No closed safe circuit or defended range is established.
 
 ## Dependency and review gates
 
@@ -47,3 +47,8 @@ The father's reproductive role, mating system, exact species taxonomy, geologica
 ## Progress — Chapter 23 — 2026-12-08
 
 Chapter 23 follows the visible runnel from the lower shelf. The protagonist learns a short route marked by a split stone, pale slab, and low arch. Water passes beneath the arch and disappears from view. No source, destination, spring, mapped connection, dry-season reliability, or potability is established. The chapter is accepted after review. Chapter 24 remains a proposal and must begin from the actual Chapter 23 exit state.
+
+
+## Progress — Chapter 24 — 2026-12-08
+
+Chapter 24 is accepted after continuity and serial-chapter review. It adds a physically traversed route from the overhang approach through a cleft to a narrow shelf above the hidden runnel section. The protagonist rejects an unstable loose-stone slope. The route is remembered as an ordered sequence of landmarks, not measured or treated as a closed loop. The overhang remains exposed; no den, reliable water, prey catch, or new flight capability is established. Chapter 25 remains a proposal and must reassess food, rest, exposure, and shelter using only established evidence.
