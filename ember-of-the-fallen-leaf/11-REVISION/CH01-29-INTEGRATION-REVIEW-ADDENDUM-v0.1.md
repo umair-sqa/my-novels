@@ -17,14 +17,13 @@ No chapter prose or approval status was changed.
 ## 2. Repository and PR state at review
 
 - PR #15 is **open**, **draft**, and **unmerged**; its base is `main`.
-- GitHub currently reports the PR as **not mergeable**.
-- PR head: `8e25a158572c0b2eba9c259d253a48d311435c39`.
-- The PR contains 72 changed files, 17,670 additions, and 18 deletions.
-- Comparing the PR branch with `main` reports the branch as diverged: 245 commits ahead and 74 behind.
+- The first metadata check reported `mergeable: false`. After the review-only addendum commit, GitHub recalculated the current status as **mergeable: true** (latest PR metadata checked at 2026-12-09 07:24 UTC). This status does not mean the manuscript review is complete or authorize a merge.
+- PR head: `dd2659c86ee678363886b5f774fde16d41dcbfbd` (the review-only addendum commit).
+- The PR contains 73 changed files, 17,845 additions, and 18 deletions.
+- Comparing the PR branch with `main` reports the branch as diverged: 246 commits ahead and 74 behind.
 - The project branch `ember-of-the-fallen-leaf` is a separate, older project-state branch. Its README still records the protagonist's name as unresolved; the PR working branch and current continuity ledger identify Ren Uchiha.
 
-The PR must remain draft and unmerged. The branch divergence and non-mergeable status are repository integration concerns; do not attempt a merge or branch synchronization as part of this manuscript review.
-
+The PR must remain draft and unmerged. The branch divergence is a repository integration concern; do not attempt a merge or branch synchronization as part of this manuscript review.
 ## 3. Review comments verified
 
 All three review comments are present as top-level PR conversation comments:
