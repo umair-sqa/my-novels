@@ -508,3 +508,29 @@ No new confirmed material continuity contradiction was found in the targeted Cha
 6. The age-nine event remains assisted gliding only; powered flight is not authorized by the revised life-history document.
 
 **FIRST-TWENTY OPERATIONAL GATE: NOT PASSED / HOLD.** This reference correction closes F20-10 only. It does not resolve the quantitative growth model, physical-world dependencies, or final consolidated gate.
+
+
+## 22. Nursery carrying-capacity reference regression — 2026-12-09
+
+### Finding F20-11 — Legacy nursery yield claim did not account for the established three-hatchling family
+
+- **Type:** Worldbuilding / Ecology / Canon governance
+- **Severity:** High
+- **Evidence:** Confirmed
+- **Location:** 16-DRAGON-STARTING-REGION.md; 28-CINDERFALL-FAUNA-LIFE-HISTORY.md; 23-PHASE-2-ECOLOGY-REGISTER.md; Chapters 1–5; Story Book and Dragon Biology.
+- **Observed evidence:** The current manuscript establishes a living mother and three hatchlings. The older regional references stated that 180–250 kg/year of nursery small-fauna production could support one hatchling and that by age three the dragon must move into surface habitat. They did not account for the three-hatchling clutch, other cave consumers, the mother's documented prey deliveries, or an independently validated hatchling energy model. The previous per-hatchling 0.1–0.3 kg/day figure is also not validated against the revised 3,000-year-minimum physiology.
+- **Why it matters:** Future drafting could incorrectly infer that the family cannot survive in its nest, force an unsupported early surface exit, or revive the discarded orphaned-hatchling / nest-catastrophe premise to reconcile the numbers.
+- **Correction:** The starting-region and fauna references now mark nursery sufficiency as unresolved. The conditional three-hatchling arithmetic is retained only as a screening comparison, not as a validated requirement. Maternal prey contributions, accessible production, competing consumers, seasonality, and growth-dependent intake remain unquantified. The old age-three exit rationale and orphaned-hatchling explanation are explicitly superseded. The Phase 2 register now distinguishes still-useful non-dragon ecology from the retired dragon quantitative model.
+- **Dependencies:** Dragon growth/energy model, Cinderfall cave food web, carrying capacity, maternal foraging range, early chapter feeding evidence, and the family dungeon ecology.
+- **Disposition:** **Reference contradiction corrected; ecological budget remains OPEN.** No manuscript events changed.
+
+### Regression safeguards
+
+1. Preserve the living mother and three-hatchling family established in Chapters 1–2.
+2. Do not infer starvation, parental death, nest collapse, failed eggs, or an age-three surface exit from the old nursery estimate.
+3. Treat 180–250 kg/year as a provisional ecosystem production estimate, not the family's accessible annual ration.
+4. Do not use the former 0.1–0.3 kg/day per-hatchling value as validated physiology.
+5. Separate cave production, maternal prey deliveries, other cave consumers, and seasonal availability in any future model.
+6. Keep the 3,000-year minimum, four-limbed anatomy, assisted-glide-only Chapter 17 evidence, and unresolved father/reproductive system intact.
+
+**FIRST-TWENTY OPERATIONAL GATE: NOT PASSED / HOLD.** This reference correction closes F20-11 as a documentation contradiction only. It does not complete the quantitative growth/energy model, release the production gate, or authorize Chapters 21–40.
