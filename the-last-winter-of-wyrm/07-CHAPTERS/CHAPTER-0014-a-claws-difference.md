@@ -4,52 +4,58 @@
 - **Dragon age:** About six years
 - **POV:** Close third-person, limited to the protagonist
 - **Location:** Lower hunting gallery
-- **Revision:** Family-childhood rebuild, pass 1
+- **Revision:** Developmental revision — pass 2
 
 ---
 
-The broad-snout sibling had grown stronger.
+The broad-snout had grown strong enough to move prey almost as large as itself.
 
-It could drag prey almost as large as itself and hold its place when the others crowded close. It also struck first. When food appeared, it lunged. When a passage opened, it entered. When the mother gave a warning call, it sometimes moved only after the second note.
+It had also grown impatient.
 
-The protagonist had learned to wait.
+When food appeared, it lunged. When a passage opened, it entered. When the mother gave a warning call, it sometimes waited for the second note.
 
-They found a burrower in the lower hunting gallery, its hindquarters caught beneath a fallen root. The mother approached from the front. The hatchlings watched from behind a ridge of stone.
+The protagonist had learned to watch what happened after the first movement.
+
+They found a burrower in the lower hunting gallery. Its hindquarters were caught beneath a fallen root, and its digging claws churned the dust into little clouds. The mother approached from the front. The young watched from behind a ridge.
 
 The burrower twisted and snapped.
 
-The mother struck once, pinning its head. The animal kicked free of the root and rushed sideways. The broad-snout charged after it.
+The mother pinned its head with one forelimb. The animal kicked free of the root and darted sideways. The broad-snout charged after it.
 
 The protagonist stayed low.
 
-The burrower darted beneath a shelf where the stone narrowed. The broad-snout forced its head into the opening. Its shoulders caught. It strained, claws scraping. The burrower turned and bit the exposed forefoot.
+The burrower slipped beneath a shelf where the stone narrowed. The broad-snout thrust its head into the opening. Its shoulders caught. It strained, claws scraping, while the burrower turned and bit the exposed forefoot.
 
-The sibling shrieked and pulled back.
+The sibling shrieked and tore backward.
 
 Blood spotted the stone.
 
-The mother drove the burrower from the shelf with a hard sweep of her forelimb. It vanished into a crack too narrow for her to follow. She turned to the broad-snout and caught its injured foot between her jaws.
+The mother swept the burrower away from the opening. It vanished into a crack too narrow for her to follow. She turned immediately to the broad-snout and took the injured foot between her jaws.
 
-The sibling struggled.
-
-The mother held it until the kicking stopped. She licked the wound, then pressed the foot against the warm stone. The bite was shallow, but the sibling would not put weight on it.
+The sibling kicked once. The mother held it until it stopped, then licked the wound. The bite was shallow, but the broad-snout would not put weight on the foot.
 
 The protagonist approached the crack.
 
-The mother blocked her with one winged forelimb.
+The mother blocked her with one winged forelimb. Beyond it, the burrower's scent remained sharp. The protagonist could hear claws scratching deeper in the stone.
 
-The protagonist stopped. She could smell the burrower beyond the stone, its fear sharp and close. Her own jaws parted. She wanted to follow.
+She wanted to follow.
 
-The mother's eye fixed on her.
+The mother shifted her weight, and the injured foot came into view. Blood had gathered between two scales. The broad-snout's head rested low against the floor.
 
-A low rumble passed through the floor. The protagonist lowered her head and stepped back.
+The protagonist looked from the wound to the crack.
 
-For several days the broad-snout stayed near the nest. It snapped at the others when they came close, but the smallest sibling slept against its flank anyway. The mother brought food to the hollow and made the injured one wait until the others had eaten.
+Then she stepped back.
 
-The protagonist watched the wound close.
+For several days the broad-snout stayed near the nest. It snapped when the others came too close, though the smallest continued to sleep against its flank. The mother brought food to the hollow. The injured sibling ate slowly, guarding each piece as if the others might take it.
 
-When the broad-snout finally walked without limping, it went straight to the lower gallery. It stopped at the shelf where the burrower had escaped.
+The protagonist began taking the wider route around the lower gallery. She could still smell the burrower beyond the shelf, but she no longer put her head into the gap. Sometimes she found fresh scratches near the opening. Once, she heard movement and waited until it faded.
 
-This time it did not put its head inside.
+When the broad-snout finally walked without limping, it went straight to the shelf.
 
-The protagonist passed it and followed the scent trail along the wall. The route bent toward a wider chamber. The broad-snout came after her, keeping its shoulders clear of the narrow gap.
+It stopped at the narrow entrance. Its nostrils moved over the stone. The forefoot that had been bitten lifted briefly, then settled.
+
+The protagonist passed it and followed the scent along the wall instead. The route bent toward a wider chamber, where the floor dipped and the ceiling rose. The broad-snout watched her for a moment.
+
+Then it came after her, keeping its shoulders clear of the gap.
+
+The protagonist did not look back. She could still hear the burrower moving somewhere behind the stone, but there was no need to put her foot where its teeth could reach.
