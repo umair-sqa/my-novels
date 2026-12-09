@@ -42,5 +42,7 @@ Phases 1–7 are complete to working-canon level. "Complete" means the setting h
 
 All ecological figures are fictional planning estimates. Maps are planning references, not survey-grade GIS. The author may revise selected working decisions; until then, use them consistently.
 
-## 4. Drafting gate
-No chapter prose has been drafted. When drafting begins, reveal worldbuilding through the dragon's sensory experience and rare evidence-based humanoid interludes rather than encyclopedic exposition.
+## 4. Manuscript and drafting status
+Chapters 1–20 are drafted and form the authorized opening sequence under the current first-twenty review process. Chapters 21–34 also exist as repository artifacts, but `11-REVISION/EXPANSION-STATUS.md` classifies them and their associated state/review records as quarantined continuation material for audit/reference only; their presence or chapter-level acceptance does not authorize continuation. The first-twenty operational gate remains **NOT PASSED / HOLD** until the controlling review and status records explicitly release it.
+
+For any authorized drafting or revision, reveal worldbuilding through the dragon's sensory experience and rare evidence-based humanoid interludes rather than encyclopedic exposition. Preserve the distinction between manuscript facts, established canon, provisional proposals, and unknowns.
