@@ -109,3 +109,6 @@
 
 
 | 2026-12-10 | Fresh full Chapters 1–20 regression | Re-fetched and read all twenty current manuscripts and controlling continuity/world references at main HEAD 934d9e3; rechecked hatching, injury, flight, water/geology, and Chapter 20 independent-range constraints; no new confirmed material contradiction found | REGRESSION REVIEW / HOLD | Preserve all unresolved biological and geological questions; do not treat this review as release authorization; Chapters 21–40 remain frozen |
+
+
+| 2026-12-10 | Project README governance correction | Clarified that Chapters 1–20 are the only active authorized manuscript and Chapter 20 is the sole approved narrative endpoint; relabelled Chapter 27–34 entries as quarantined continuation artifacts and corrected the historical Chapter 34 endpoint wording | GOVERNANCE / CONTINUITY | Prevent README headings and historical “accepted” labels from being mistaken for continuation authorization; preserve artifact provenance without canon promotion |
