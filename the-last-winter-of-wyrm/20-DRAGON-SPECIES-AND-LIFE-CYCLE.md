@@ -1,6 +1,6 @@
 # True Dragons — Species Biology and Life Cycle
 
-**Status:** SELECTED WORKING CANON  
+**Status:** SELECTED WORKING CANON for the four-limbed body plan and broad flight mechanics; numerical dimensions, developmental chronology, and reproductive parameters are provisional or OPEN as labelled below.  
 **Selection rationale:** A pterosaur-inspired four-limbed flyer is the strongest fit for a biologically grounded dragon. The animal remains fictional; elemental physiology is the explicit speculative component.
 
 ## 1. Species model and protagonist
@@ -31,14 +31,12 @@ This body plan creates meaningful trade-offs: powerful wings are also the foreli
 
 ## 3. Size and flight envelope
 
-**Adult target:**
-- Adult mass: 100–140 kg; design midpoint 120 kg.
-- Total body length: 6–8 m, including tail.
-- Wingspan: 12–14 m.
-- Total wing area: 20–24 m².
-- Broad, high-lift wings suited to thermal and ridge soaring rather than continuous high-speed flapping.
+**Provisional adult design envelope — NOT CURRENT CANON:**
+- Earlier planning targets proposed adult mass of 100–140 kg, body length of 6–8 m, wingspan of 12–14 m, and wing area of 20–24 m².
+- These figures are retained as unvalidated design hypotheses only. They are not approved dimensions and must not drive juvenile growth, flight capability, or energy calculations until reconciled with the multi-millennial model.
+- Broad, high-lift wings suited to thermal and ridge soaring rather than continuous high-speed flapping remain part of the selected qualitative flight design.
 
-At the midpoint (120 kg and 22 m²), nominal wing loading is about 54 N/m². This is a design target, not a measured biological prediction.
+The former 120 kg / 22 m² midpoint and derived wing-loading calculation are likewise provisional, not measured or approved biological values.
 
 **Flight behavior**
 - Takeoff is the most demanding phase. The dragon prefers elevated ledges, steep slopes, strong headwinds, or thermal updrafts.
@@ -84,37 +82,36 @@ This is a fictional extrapolation inspired by biological chemical-defense system
 
 ## 5. Life stages and chronology
 
-The protagonist's life is designed to span approximately 175–185 years.
+**The former 175–185-year life chronology and all age bands below are SUPERSEDED.** The protagonist's established natural lifespan is at least 3,000 years; the maximum remains OPEN. Do not use the old final-winter age, stage boundaries, or powered-flight timing.
 
-| Stage | Approximate age | Biological condition |
+The current manuscript supports only these early-life anchors:
+
+| Stage / event | Age evidence | Established condition |
 |---|---:|---|
-| Egg | 0–16 months | Embryonic development in a thermally stable nest |
-| Hatchling | 0–3 years after hatching | Small, vulnerable, dependent on shelter and accessible prey |
-| Juvenile | 4–17 | Rapid growth, climbing, gliding, early powered flight |
-| Subadult | 18–29 | Wider range, muscle development, dispersal and territorial learning |
-| Young adult | 30–44 | Reproductive maturity and full hunting capacity |
-| Prime | 45–125 | Peak combined strength, experience, and recovery |
-| Mature | 126–149 | Slower recovery and early loss of performance margin |
-| Senescent | 150–185+ | Progressive mobility, sensory, endurance, and healing decline |
+| Egg and hatching | CR 612; exact incubation duration OPEN | Protagonist hatches in an occupied, thermally stable family nest; the current clutch yields three hatchlings across Chapters 1–2. |
+| Early hatchling | Birth to approximately 3 years | Small, vulnerable, dependent on shelter, maternal protection, and accessible prey; climbing and route learning develop gradually. |
+| Growing juvenile | Approximately 4–9 years in current chapters | Learns prey timing, climbs, assists a sibling through body support, contributes to a family hunt, and by about nine performs short assisted glides using rising air. No powered flight is established. |
+| Dispersing juvenile | Approximately 10–12 years | Territorial separation is expected in this flexible window. Chapter 20 shows departure at about eleven, but not full physical or reproductive adulthood or proven independent survival competence. |
 
-A rare individual may reach 200–210 years. The protagonist's final winter occurs around age 180.
-
-Growth is not linear. Juvenile growth is rapid when food is abundant, then slows as the skeleton reaches adult dimensions. Adult mass fluctuates with season, injury, and prey availability. The detailed growth curve is in [26 — Dragon Growth and Energy Budget](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md).
+Physical growth, wing development, muscle power, flight competence, territorial independence, physical maturity, and reproductive maturity are separate processes. Exact age boundaries, growth rates, adult dimensions, and senescence remain OPEN pending a coherent model compatible with the 3,000-year minimum. The manuscript-anchored limits are recorded in `11-REVISION/JUVENILE-GROWTH-AND-FLIGHT-RECONCILIATION.md`.
 
 ## 6. Reproduction and parental investment
 
-**Selected baseline**
-- Oviparous; eggs are laid in a warm, stable, defensible nest.
-- Typical clutch: 1–2 eggs.
-- A healthy adult female may breed once every 10–15 years, not annually.
-- Incubation: 14–18 months.
-- Courtship involves scent, vocal resonance, thermal display, and assessment of territory.
-- Pair association is seasonal rather than lifelong by default.
-- One or both adults guard the nest; parental care may continue for 2–4 years after hatching.
-- A parent may die, be displaced, or abandon a compromised nest. An unguarded hatchling is exceptional, not normal.
-- Juvenile mortality is high. A clutch does not imply that offspring reach adulthood.
+**Established for the current story:**
+- True dragons are oviparous; the protagonist hatches from an egg.
+- The current Cinderfall family clutch yields three hatchlings, as established by Chapters 1–2. This does not determine the species-wide clutch-size range.
+- The mother incubates and guards the eggs in a stable, defensible thermal nest and actively protects and raises the hatchlings.
 
-Egg development depends on temperature, moisture, oxygen exchange, and maternal condition. Elemental warmth can stabilize incubation but cannot replace embryonic metabolism.
+**OPEN / not yet selected:**
+- Species-wide clutch-size range and frequency of clutches.
+- Incubation duration and breeding interval.
+- Courtship pattern, pair association, and whether mating partners remain associated.
+- The father's identity, presence, reproductive contribution, and parental involvement.
+- Species-wide parental-care duration and reproductive maturity.
+
+Earlier numerical proposals of 1–2 eggs, a 10–15-year breeding interval, 14–18-month incubation, seasonal pairing, 2–4 years of parental care, and sexual maturity around age 30 are not approved current canon. They remain unvalidated legacy proposals and must not be used as fixed facts. Do not infer the father's absence or death.
+
+Egg development depends on temperature, moisture, oxygen exchange, and maternal condition. Elemental warmth may stabilize incubation but cannot replace embryonic metabolism.
 
 ## 7. Territory and population density
 
