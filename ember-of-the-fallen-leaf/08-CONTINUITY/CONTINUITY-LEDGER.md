@@ -16,7 +16,7 @@
 - Ren believes Sasuke is facing execution and returns to extract him. The execution report is false.
 - Sasuke's confinement is not an execution sentence. He chose to remain in custody while the post-war political and pardon process was settled.
 - Chapter 1 is author-approved and must remain unchanged unless the author explicitly requests a revision. It ends at the first clash with Naruto.
-- Chapter 2 begins with the impact of that clash. The author-approved Chapter 2 v0.3 text is not yet synchronized to the branch; the existing repository copy is stale v0.2 and must not be treated as approved.
+- Chapter 2 begins with the impact of that clash. The previously author-approved v0.3 prose was lost from the chat and could not be recovered. At the author's direction, the stale v0.2 branch copy was rewritten as a v0.4 reconstruction candidate. The candidate is not approved and must not be treated as a reproduction of v0.3.
 - Sasuke is Clan Chief; Ren is Clan Elder, as established in the provisional Restitution Compact. The practical scope of their roles is still being established.
 - The compact begins an audit and restoration process. It is not completed restitution.
 - Sasuke's formal pardon/release is distinct from his temporary physical release in Chapter 3 and from the restitution compact. His formal pardon is granted in expanded Chapter 10 (the former v0.4 Chapter 7).
@@ -31,7 +31,7 @@
 | Chapters | Story state |
 |---|---|
 | 1 | Approved opening; Ren descends into Konoha and clashes with Naruto |
-| 2 | Ren reaches Sasuke and learns his confinement is voluntary. The author-approved v0.3 manuscript remains to be synchronized; current repository copy is stale v0.2. |
+| 2 | Ren reaches Sasuke and learns his confinement is voluntary. The missing v0.3 was reconstructed as a v0.4 candidate from the recoverable v0.2 draft and author-approved dialogue. Candidate awaits author review. |
 | 3 | Ren leaves the detention ward and flies through Konoha. Naruto pursues effectively across rooftops and with chakra-arm reach but cannot sustain flight. The barrier delays and drains Ren at its edge but cannot contain him. Kakashi recognizes the depleted village cannot afford escalation and temporarily releases Sasuke from physical restraints. Sasuke meets Ren in the air using Susanoo. Ren agrees to remain for a conversation. |
 | 4 | Ren learns from Sasuke how the Uchiha massacre happened, including Itachi's role, Danzo's order, and Obito's assistance. Ren decides to remain in Konoha to seek answers and build a future with Sasuke. Naruto relates to Ren's rescue impulse through his own history of trying to bring Sasuke back. Kakashi, Tsunade, Homura, and Koharu confer privately that night and prepare for a morning meeting. |
 | 5 | Tsunade examines Ren and insists on recovery rather than further reckless use of power. Ren and Sasuke question the elders about the massacre and request original records. Homura and Koharu distinguish their own knowledge and responsibility from facts not yet established. A provisional audit/access compact is signed; it is not completed restitution or Sasuke's formal pardon. A controlled sensor assessment produces a brief, unexplained spatial disturbance. Naruto shows a subtle sensory response; no one explains the cause. |
@@ -82,7 +82,7 @@
 ## Source and approval status
 
 - Chapter 1: approved and unchanged.
-- Chapter 2: author-approved v0.3, but the current branch copy remains stale v0.2 pending exact-text synchronization.
+- Chapter 2: the former v0.3 approval is recorded in project history, but its exact prose was not recovered. A v0.4 reconstruction candidate now replaces the stale v0.2 branch copy; it is not approved.
 - Chapters 3–4: author-approved and synchronized to this branch.
 - Chapters 5–20: revised v0.4 drafts, not yet author-approved.
 - Keep PR #15 open, draft, and unmerged until the author explicitly approves the manuscript work.
