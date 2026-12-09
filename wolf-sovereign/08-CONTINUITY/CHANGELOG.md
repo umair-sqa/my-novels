@@ -331,3 +331,16 @@
 - Applied Novel Prompt Book power-system, progression, structure, scene design, serial planning, drafting, developmental/line revision, continuity, worldbuilding and storytelling craft workflows; applied Novel Review Prompt Book’s ordered passes, evidence/severity, knowledge/relationship, magic-system and serial batch model.
 - No manuscript prose, Story Book, Rules Sheet, full outline, chapter plan, canon decision, character record or continuity facts changed. No Chapter 29 prose drafted; no chapter promoted.
 - Next safe action: obtain explicit authorization for Ch29’s event structure and bounded shielding proposal, then write a formal scene plan. The no-transfer option remains a proposal/default, not approved canon.
+
+
+## 2026-12-09 — REV-21 Chapter 29 proposal regression and dependency audit
+
+- Added `10-ARCHIVE/reviews/REV-21_chapter29-proposal-regression-and-dependency-audit.md`.
+- Reconciled the global `main` HEAD with Wolf Sovereign path-specific history; the latest global commit is an unrelated Wyrm change, while the latest Wolf Sovereign commit before this audit was `d101dbed`.
+- Re-inspected the active manuscript inventory, Story Book, Rules Sheet, full outline, continuity records, legacy decisions, rewrite rules/canon reconciliation, rewrite bible copies, Chapter 28 v2 and its existing review, and both Chapter 29 proposal documents.
+- Read and applied current Novel Prompt Book power-system, structure/outline, progression, scene design, serial planning, drafting, developmental editing and continuity modules; read and applied the Review Prompt Book ordered workflow, reviewer principles, evidence/severity and web-novel chapter/batch model.
+- Found the Chapter 29 bridge in the existing proposal needs revision: Chapter 28 already shows Hale holding the four remaining young coats, so a generic delegation beat risks repeating an established state. The proposal should make Ash's departure a new choice with a distinct cost, while preserving the two missing coats and travel/geography uncertainty.
+- Found attacker identity/count and ledge geography are not established by Chapter 28 v2; the outline's three L5 attackers and Thorn's band remain proposed structural inputs.
+- Found the single-impact Soul Aura proposal still needs a concrete destination for redirected force so it cannot read as energy cancellation. Recommended a physically visible force path only as a proposal, not canon.
+- No Chapter 29 prose drafted. No canon, Story Book, Rules Sheet, outline, plan, character record, or continuity fact changed. Existing Chapter 28 PASS was inspected, not rerun.
+- Next safe action: revise the provisional Chapter 29 scene plan for the bridge, attacker geometry, and force destination, then retain the hold pending explicit structural and Soul Aura authorization.
