@@ -378,3 +378,16 @@
 - Read the Novel Prompt Book README, usage guide and Novel Director entry point; read the Review Prompt Book README, ordered review workflow, reviewer principles, evidence/severity guide, Web Novel review model and prompt index. Applied source precedence, evidence calibration, diagnosis-before-editing and separate editorial/serial verdicts.
 - No manuscript, Story Book, Rules Sheet, outline, canon, or chapter promotion changed. No style script or SHA-256 recomputation is claimed.
 - Next safe action: hash the exact current Chapter 6 bytes; if matching, carry forward the beta gate; otherwise rerun affected checks, then prepare rewrite Ch7 from the old-book source and coverage map.
+
+
+## 2026-12-09 — REV-25 Chapter 10 v1 candidate diagnostic and authorization boundary
+
+- Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-25_ch10-v1-candidate-diagnostic-and-authorization-boundary.md`.
+- Reconciled current main README, Story Book v0.8.2, Rules Sheet v0.7, full outline Draft 0.3, binding rewrite rules, decisions, Chapter 10 DEFAULT plan, Chapter 10 v1 candidate, Chapter 11 DEFAULT plan, and the existing continuity/review history.
+- Corrected stale REV-24 production framing: archived Chapters 7–9 v2 have subsequent review/revision evidence; Chapter 10 v1 exists as a candidate; Chapter 11 v3 has a diagnostic review. Active manuscript inventory remains Chapters 1–6.
+- Read and applied Novel Prompt Book README/usage, structure-and-outline, developmental-edit, line-edit, continuity-audit and storytelling-quality-audit prompts. Read and applied Review Prompt Book ordered workflow, reviewer principles, evidence/severity, Web Novel model and chapter/batch retention audit.
+- Measured Chapter 10 v1 at 3,495 whitespace-delimited words; 146 paragraphs; no paragraphs over 70 words; 0 em dashes, semicolons or exclamation marks in the limited mechanical scan. These are not a full style script or beta gate.
+- Diagnostic: no mandatory prose rewrite identified. Preserved the non-causal separation between eating the strip and the later fever; D-10 and Q1 remain pending. Flagged Hale's “It isn't food” as possible knowledge-boundary ambiguity and the candidate's active ending as a deliberate departure from the plan's proposed endpoint, requiring Chapter 11 continuity carry-forward.
+- Confirmed AD-1/AD-2/AD-3 in decisions.md remain scoped to Chapters 7–9. Chapter 10 plan describes HYBRID extension, but no durable decision amendment extending the full gate was found. Candidate remains diagnostic-only; no writer/editor/revision/beta PASS, promotion or canon approval claimed.
+- No manuscript prose, Story Book, Rules Sheet, full outline, authoritative continuity ledger, chapter plan or canon changed. Only this diagnostic report and changelog entry were added.
+- Next safe action: obtain/locate durable authorization extending the Chapter 7–9 full-gate scope to Chapter 10; then run the exact full gate if authorized. Carry the candidate's final pursuit of Burr into Chapter 11 continuity. Keep D-10, Q1 and the strip/fever relationship unresolved.
