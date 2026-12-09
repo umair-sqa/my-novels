@@ -1,3 +1,14 @@
+## 2026-12-09 — REV-33 current-main Chapter 6 authority and candidate identity audit
+
+- Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-33_current-main-ch06-authority-and-candidate-identity-audit.md`.
+- Re-fetched current-main README, Story Book v0.8.2, Rules Sheet v0.7, Story Structure, full outline Draft 0.3, decisions, continuity summary, binding rewrite rules, rewrite canon reconciliation, Chapter 6 plan, active manuscript Chapter 6, rewrite Chapter 6 v1 candidate, its beta record, editorial review and existing changelog.
+- Confirmed active manuscript Chapter 6 and rewrite candidate v1 are different texts. The beta PASS is bound to the candidate's recorded SHA-256 and 4,087-word version; the editorial diagnostic also scopes only to that candidate. Neither verdict transfers to the active manuscript.
+- Confirmed rewrite rules designate rewrite Chapter 6 as next. Legacy AD-1/AD-2/AD-3 are scoped to Chapters 7–9 of a separate pipeline and do not authorize rewrite candidate adoption.
+- Read and applied the actual available Novel Prompt Book usage/Novel Director, power-system design, structure/outline, scene drafting, developmental edit, line edit, continuity, worldbuilding audit and storytelling quality materials. Read and applied Review Prompt Book workflow, reviewer principles, evidence/severity, web-novel model and chapter/batch audit. Dedicated progression-arc and serial-chapter prompt paths did not resolve at the probed paths and are not claimed as read.
+- Candidate's existing editorial review found no structural rewrite requirement; preserve its cost-bearing hare test, Hale observation, unresolved wrong-sweet trail, Burr ambiguity and failed carcass-strip bite if that candidate is adopted. These remain candidate/plan facts, not new Story Book canon.
+- No independent beta SHA-256 recomputation, style script, fresh beta gate or publication gate was run. No manuscript prose, Story Book, Rules Sheet, outline, plan, decision register or canon changed.
+- Next safe action: establish explicit adoption status for rewrite Chapter 6 v1; then verify exact bytes against the beta record if adopted, or fully review the active Chapter 6 if it remains the intended text. Proceed to rewrite Chapter 7 only after that gate.
+ 
 ## 2026-12-09 — REV-26 Chapter 10 v2 → Chapter 11 v3 handoff regression
 
 - Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-26_ch10v2-ch11v3-handoff-regression.md`.
