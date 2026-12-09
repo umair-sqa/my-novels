@@ -92,3 +92,13 @@ The Chapter 31 review's stated Storytelling Bible retrieval limitation was cause
 | Water runnel | After rain, flow at the known pocket is faster than remembered and initially carries visible grit; protagonist waits for cloudiness to thin and drinks several mouthfuls | Keep quality/potability, source, full course, and dry-interval reliability unknown; do not treat visual settling as proof of safety | ACTIVE / UNVERIFIED |
 | Post-rain access | Known wall-side route is retraced after entrance runoff narrows; footing is tested locally | Do not generalize this observation to the whole lower shelf or future storms | ACTIVE / LOCAL OBSERVATION |
 | Food security | No food acquired in Chapter 34; prior small feedings remain insufficient | Next chapter should change the survival decision or introduce new evidence rather than repeat the same water-pocket visit | ACTIVE |
+
+
+## Reproductive ecology and family history — open design thread
+
+| Thread | Latest evidence | Required next work | Status |
+|---|---|---|---|
+| Current Cinderfall clutch | Chapters 1–2 establish three hatchlings in the protagonist's family clutch; the exact emergence moment of the third remains unknown within the days 1–3 interval | Preserve the three-hatchling manuscript fact; do not infer a species-wide clutch-size rule from one family | CONFIRMED LOCAL FACT / SPECIES RANGE OPEN |
+| Species-wide clutch size and reproductive cycle | Older references proposed 1–2 eggs, a 10–15-year breeding interval, and 14–18-month incubation; these values are no longer approved | Design from the species biology and longevity model before using numerical reproductive parameters | OPEN |
+| Pairing and paternal role | No father is established in the current opening; absence, death, identity, contribution, and ongoing involvement are unknown | Design the mating/pair-association model first; do not imply that the father is absent or dead | OPEN / AUTHOR-CANON DEPENDENCY |
+| Reproductive maturity and parental-care duration | Former age-30 maturity and 2–4-year parental-care values are unvalidated legacy proposals | Reconcile with the 3,000-year minimum, slow maturation, clutch ecology, and observed family care before assigning ages | OPEN |
