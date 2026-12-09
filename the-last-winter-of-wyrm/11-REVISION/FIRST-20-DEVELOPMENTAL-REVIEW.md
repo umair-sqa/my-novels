@@ -589,3 +589,26 @@ No new confirmed material continuity contradiction was found in the targeted Cha
 - **Regression:** Search all operational references for “900–1,500 km²,” “one mature dragon,” and claims that the 900 km² envelope is validated. Preserve historical records but prevent them from governing new drafting. Do not infer Chapter 20 food shortage or alter the dispersal motive.
 
 **Disposition:** Species-reference contradiction corrected. Numerical dragon density and territory size remain OPEN. First-twenty gate remains NOT PASSED / HOLD; no continuation authorization is implied.
+
+
+## 21. Timeline authorization-boundary regression — 2026-12-09
+
+**Baseline:** Current main HEAD before this correction: 63d6f43bd944dab8623f45204727c0a3d3c5a86d. Comparison with the prior Wyrm-specific review commit 549aeabb951d2da0b9ff920a4a9d7d2a89c83678 shows the two intervening commits changed only wolf-sovereign/; no Wyrm files changed in that interval.
+
+### Finding F20-16 — Timeline layout can imply quarantined events are active chronology
+
+- **Type:** Continuity governance / chronology provenance
+- **Severity:** Medium
+- **Evidence:** Confirmed
+- **Location:** 08-CONTINUITY/TIMELINE.md, continuation entries for Chapters 27–34 and the later first-twenty anchor table.
+- **Observed evidence:** The timeline begins with post-Chapter-20 continuation entries and labels Chapter 34 as the current chronology endpoint, then later appends the authorized Chapters 1–20 anchors. The expansion-status record correctly quarantines Chapters 21–34, but the timeline itself did not state that boundary at its top. A reader opening the timeline could mistake the later continuation artifacts for the active narrative sequence.
+- **Why it matters:** Timeline inclusion is a record of repository content, not authorization or canon approval. Without a prominent boundary, downstream planning can accidentally treat quarantined events as facts when evaluating the Chapter 20 handoff.
+- **Correction:** Added a top-level authorization boundary identifying Chapters 1–20 as the active authorized chronology and Chapters 21–34 as audit-only continuation artifacts. Explicitly directs future planning to the Chapter 20 endpoint and prohibits treating timeline presence as canon promotion.
+- **Regression:** The Chapter 1–20 anchor table remains unchanged. The Chapters 21–34 artifact entries remain intact and clearly quarantined. No manuscript chapter, event, character state, resource, ability, or date was changed.
+- **Dependencies:** Active blueprint, combined Chapters 2–20 state, expansion status, independent-range brief, open-thread register, future chronology updates.
+
+### Review-method limitation
+
+The existing targeted Chapters 11–20 manuscript regression and scoped Chapters 1–12 / 13–20 reports remain the evidence base for manuscript quality. This F20-16 pass is a focused chronology-governance correction, not a new sentence-level review of all twenty chapters and not a new consolidated release review.
+
+**Disposition:** F20-16 corrected in the timeline and changelog. **FIRST-TWENTY GATE: NOT PASSED / HOLD.** Chapters 21–34 remain quarantined; Chapters 21–40 remain unauthorized.
