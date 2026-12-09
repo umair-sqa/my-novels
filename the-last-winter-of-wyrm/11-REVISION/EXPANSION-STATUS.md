@@ -51,3 +51,12 @@ The first twenty chapters have been rewritten in pass 1. The [First Twenty Revis
 ## Quality rule
 
 Chapter count and word count are not completion criteria by themselves. A chapter is complete only when it serves a clear narrative purpose, delivers an engaging reader experience, and leaves meaningful consequences for the story.
+
+
+## Deep POV review branch — 2026-12-09
+
+- Working branch: `revision/the-last-winter-of-wyrm-deep-pov`, based on `review/the-last-winter-of-wyrm-ch1-20`.
+- Completed a baseline review of rebuilt Chapters 1–20 using the Novel Prompt Book, its Organic Pacing and Deep POV module, and the Novel Review Prompt Book's evidence-led workflow.
+- Review result: targeted revision required; Chapters 1–20 are not declared final. Chapters 11–20 are materially compressed relative to Chapters 1–10, and the departure sequence needs more emotional/causal space.
+- Drafted two exploratory age-eleven continuations, Chapters 21–22, in `11-REVISION/EXPLORATORY-DRAFTS/`. These are separate from the legacy Chapter 21–58 files and have not been promoted into the active chapter sequence.
+- See [Opening 20 Review and Deep POV Plan](OPENING-20-REVIEW-AND-DEEP-POV-PLAN.md) and [Exploratory Drafts](EXPLORATORY-DRAFTS/README.md).
