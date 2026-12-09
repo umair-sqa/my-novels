@@ -15,3 +15,10 @@ Include chapter number, title, timeline position, POV, location, revision status
 
 ## Drafting standard
 Follow [Storytelling Bible](../11-REVISION/STORYTELLING-BIBLE.md), [Story Book](../02-STORY-BOOK.md), Dragon Biology, and the current continuity ledger. Draft scenes with clear intention, obstacle, turn, and consequence. Do not pad chapters to meet a word count. Review each batch as a continuous reading experience.
+
+
+## Revision workspace — Deep POV continuation
+
+The opening 20 chapters have received a baseline evidence-led review recorded in [Opening 20 Review and Deep POV Plan](../11-REVISION/OPENING-20-REVIEW-AND-DEEP-POV-PLAN.md). The review identifies targeted improvements; it does not declare the opening final.
+
+New Chapters 21–22 are stored separately in [Exploratory Drafts](../11-REVISION/EXPLORATORY-DRAFTS/README.md). They are fresh age-eleven continuations from the Chapter 20 exit state. They do not replace the legacy Chapter 21–58 files in this directory and are not yet promoted into the active chapter sequence.
