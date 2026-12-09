@@ -1,7 +1,7 @@
-# Cinderfall Observed Fauna — First-Twenty Register
+# Cinderfall Observed Fauna — Evidence Register
 
 **Status:** Evidence register; identifications intentionally unresolved
-**Scope:** Rebuilt Chapters 1–20 and accepted survival-first continuation Chapters 21–23
+**Scope:** Primary canon evidence from rebuilt Chapters 1–20, with separately labelled observations from quarantined continuation artifacts (Chapters 22, 23, 28, and 33). Post-Chapter-20 entries are audit-only and do not extend the authorized opening, establish continuation canon, or release the first-twenty gate.
 **Rule:** A descriptive label is not a species identification. Do not silently equate visually similar or generically named creatures.
 
 | Manuscript label | Evidence | Observed traits and behaviour | Supported role | Identification |
@@ -37,3 +37,8 @@ The Chapter 1 pale intruder, Chapter 7 plated cave intruder, Chapter 14/18 burro
 | Tiny insects on damp sunlit escarpment seam | Ch. 28 | Several tiny bodies cross a wet stone line; retreat into pinholes or beneath a thin crust when shadow/wind crosses the patch; protagonist catches and eats several | Confirmed small food capture; amount is limited | Unidentified; do not assign species, life cycle, population size, or dependence on runnel without evidence |
 
 | Very small moving creatures beneath damp wall lip | Ch. 33 | Several tiny moving shapes observed beneath a projecting stone lip after rain; one emerges onto a damp strip and is caught and swallowed; another movement retreats deeper beneath the lip | Confirmed single very small feeding | Unidentified; not confirmed to be insects or the same kind as the Chapter 28 seam fauna; no species, abundance, recurrence, or moisture dependence established |
+
+
+## Provenance boundary for post-Chapter-20 observations
+
+The entries labelled Chapters 22, 23, 28, and 33 are retained solely to describe what exists in the quarantined continuation manuscripts. They are not part of the Chapters 1–20 fauna baseline and must not be used to infer that the first-twenty gate passed or that Chapters 21–40 are authorized. Keep these observations distinct from the opening's established ecology unless a future author-approved release explicitly adopts the relevant continuation material. Their descriptive identities remain unresolved.
