@@ -12,7 +12,7 @@
 | 0003 — Warmth Is Shared | CR 612, days 4–7 | Sibling competition for warm nest space; mother manages the hollow without harming the young |
 | 0004 — The First Meal | CR 612, about two weeks | First soft-prey meal; mother regulates access to food and blocks the outer chamber |
 | 0005 — When the Mother Leaves | CR 612, about two months | Mother hunts; broad-snout approaches a passage and returns with a shallow nose scratch and a raised/scraped forefoot; mother returns with prey and guards the entrance |
-| 0006 — The Pool Beneath the Nest | CR 612, about three months | Mother introduces lower thermal pool; protagonist catches a small crustacean; brief submersion causes coughing but no lasting injury |
+| 0006 — The Pool Beneath the Nest | CR 612, about three months | Mother introduces lower thermal pool; protagonist briefly submerges and recovers; she catches and eats a small crustacean, then later catches and eats a small fish at the shallow shelf; no lasting injury |
 | 0007 — Teeth at the Threshold | CR 612, about five months | Long-bodied plated cave intruder enters the pool chamber; mother drives it away; broad-snout's forefoot remains tucked close, consistent with the Chapter 5 scrape; no new injury is established |
 | 0008 — The Warning Call | CR 612, about eight months | Geological tremor damages nest area; mother uses double evacuation call; young reach a side chamber; new wall crack carries warm air |
 | 0009 — Beyond the Warm Ring | CR 613, about one year | Mother permits protagonist into a nearby gallery; protagonist finds and feeds in an insect pocket; broad-snout cannot fit through the narrow opening |
