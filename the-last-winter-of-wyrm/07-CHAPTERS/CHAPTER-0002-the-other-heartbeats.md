@@ -162,16 +162,4 @@ The protagonist fitted herself into that space.
 
 The mother's breathing passed over her head. Beyond the nest, the dungeon continued to make its small noises: water in the lower channels, insects behind the roots, claws moving somewhere beyond the chamber. The hatchling could not tell which sounds belonged to danger and which belonged to the ordinary movement of the world.
 
-But she knew the three rhythms in the hollow.
-
-The mother's slow breath.
-
-The broad-snout's restless shifting.
-
-The smallest sibling's thin, uneven sleep.
-
-When one changed, the others answered. When the mother moved, the nest changed with her. The hatchling's own heartbeat beat among theirs, quick and still learning its strength.
-
-She slept with her forefoot resting against the smallest sibling's tail.
-
-The mother remained awake at the entrance.
+The three rhythms had become familiar enough that she no longer needed to search for them. The mother's breath moved the air; the broad-snout shifted even in sleep; the smallest made a faint sound whenever the draft reached its face. Her own heartbeat quickened when one of them moved, then settled when the nest grew still. She slept with her forefoot against the smallest sibling's tail. The mother remained awake at the entrance.
