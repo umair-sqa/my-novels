@@ -482,3 +482,29 @@ This is a fresh targeted manuscript regression of Chapters 11–20 plus a depend
 No new confirmed material continuity contradiction was found in the targeted Chapters 11–20 pass. Existing F20-01 and F20-03–F20-06 documentation corrections remain supported; F20-02 retains scene-level quality watchpoints; F20-07 remains open for a numerical multi-millennial growth model; F20-08 remains a broad, evidence-limited handoff; and F20-09 remains open because the tremor mechanism is unknown.
 
 **FIRST-TWENTY OPERATIONAL GATE: NOT PASSED / HOLD.** This manuscript regression does not override the current author-directed hold, does not convert the historical Section 13 restricted PASS into release authorization, and does not authorize Chapters 21–40. No new canon is introduced by this review.
+
+
+## 21. Reproductive-reference regression — 2026-12-09
+
+### Finding F20-10 — Species-life-history references contradicted the established three-hatchling manuscript and retained retired age parameters
+
+- **Type:** Worldbuilding / Reproductive continuity / Canon governance
+- **Severity:** High
+- **Evidence:** Confirmed
+- **Location:** Chapters 1–2; `02-STORY-BOOK.md`; `04-DRAGON-BIOLOGY.md`; `20-DRAGON-SPECIES-AND-LIFE-CYCLE.md`; `22-REPRODUCTION-COMPETITION-AND-MIGRATION.md`
+- **Observed evidence:** Chapters 1–2 establish the protagonist and two siblings as three hatchlings in the current Cinderfall family clutch. The Story Book and Dragon Biology left the species-wide clutch range open, but the species life-cycle reference stated a typical clutch of 1–2 eggs and the reproduction register repeated that limit. The same species life-cycle reference retained a 175–185-year lifespan, age-stage boundaries ending near 180, early powered flight, and age-30 reproductive maturity, despite the Story Book's 3,000-year minimum and Dragon Biology's explicit OPEN status for later developmental and reproductive milestones.
+- **Why it matters:** A future drafting session could incorrectly treat the current family as biologically impossible, or reintroduce the retired 180-year chronology and age-30 maturity model. These conflicts directly affect clutch history, the father's unresolved reproductive role, growth, flight, and the long-life arc.
+- **Correction:** The current family clutch is now recorded as three hatchlings, explicitly as a manuscript fact rather than a species-wide rule. The species-wide clutch range, incubation duration, breeding interval, pairing system, paternal contribution, parental-care duration, reproductive maturity, later life-stage boundaries, and maximum lifespan remain OPEN. The 175–185-year chronology and associated age schedule are explicitly SUPERSEDED. Adult dimensions and derived wing-loading values are labelled unvalidated provisional design targets.
+- **Dependencies:** Story Book, Dragon Biology, species/life-cycle reference, reproduction register, growth/flight reconciliation, future family history and reproductive ecology.
+- **Disposition:** **RESOLVED as a reference contradiction; underlying reproductive biology remains OPEN.**
+
+### Regression safeguards
+
+1. The three hatchlings in the current nest are confirmed by manuscript; this does not establish a universal clutch size.
+2. The third hatchling's exact emergence moment remains unknown within the Chapter 1–2 interval.
+3. The father is neither declared absent nor dead. His identity, reproductive contribution, pairing context, and parental involvement remain unresolved.
+4. Do not reuse age-30 sexual maturity, 10–15-year breeding interval, 14–18-month incubation, or 2–4-year parental-care duration as fixed canon.
+5. The 3,000-year minimum remains established; the upper lifespan and age-stage boundaries remain open.
+6. The age-nine event remains assisted gliding only; powered flight is not authorized by the revised life-history document.
+
+**FIRST-TWENTY OPERATIONAL GATE: NOT PASSED / HOLD.** This reference correction closes F20-10 only. It does not resolve the quantitative growth model, physical-world dependencies, or final consolidated gate.
