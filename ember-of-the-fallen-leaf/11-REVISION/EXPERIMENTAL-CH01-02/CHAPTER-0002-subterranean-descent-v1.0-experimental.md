@@ -8,21 +8,19 @@ For an instant, Ren thought he had enough force.
 
 Then a third arm came around from the side.
 
-He saw the movement in the reflection on Naruto's cloak. Ren dropped his shoulder. The chakra fist struck the wall where his head had been, showering him with fragments. The blow broke his stance, and Naruto used the opening.
+He caught the movement in the reflection on Naruto's cloak and dropped his shoulder. The chakra fist struck the wall where his head had been. Stone burst across the corridor. The blow broke Ren's stance, and Naruto used the opening.
 
-A punch caught Ren beneath the ribs.
+A punch caught him beneath the ribs.
 
-His back hit the opposite wall. The impact drove the breath from his lungs. Cracks spread through the stone behind him, and the Flame Cloak flared in reflex, throwing dust away from his face.
+His back hit the opposite wall. The impact emptied his lungs. Cracks spread through the stone, and the Flame Cloak flared in reflex, throwing dust away from his face.
 
-Pain followed a heartbeat later.
+Pain arrived a heartbeat later.
 
-Ren pushed himself upright.
-
-Naruto had not advanced. The golden arms remained raised, but the young man was watching him rather than attacking.
+Naruto did not press the advantage. His golden arms stayed raised, but he watched Ren instead of striking again.
 
 "Stay down for a second."
 
-Ren drew a breath. It hurt.
+Ren dragged in a breath. It hurt.
 
 "Move."
 
@@ -30,17 +28,15 @@ Naruto stared at him. "You really don't make this easy."
 
 "You're in my way."
 
-"Yeah. That's usually what happens when someone tries to break into a prison."
+"Yeah. That's usually what happens when someone breaks into a prison."
 
-Ren looked past him. The door was still intact. The presence beyond it had not moved far, but the seals were thick enough to blur the edges of what he could sense.
+Ren looked past him. The titanium door remained at the end of the passage. The presence behind it was faint, but unmistakable. He had followed it across an ocean. He was not turning back now.
 
-He had spent months following scraps of information. He had crossed the sea with a name and a rumour. Now he was standing a few paces from the person he had come to find, and Naruto Uzumaki was treating this like a disagreement that could be settled by waiting.
-
-Ren pushed away from the wall.
+He pushed away from the wall.
 
 Naruto's expression sharpened. "Don't."
 
-Ren feinted toward the left side of the corridor. One chakra arm swept across to block him. He changed direction before it arrived, folded the Flame Cloak tight against his body, and slipped beneath the second arm. His shoulder brushed the wall. A golden hand caught the back of his coat.
+Ren feinted left. One chakra arm swept across to block him. He changed direction before it arrived, folded the Flame Cloak close to his body, and slipped beneath the second arm. His shoulder scraped the wall. A golden hand caught the back of his coat.
 
 The fabric tore.
 
@@ -48,7 +44,7 @@ Ren dropped low and sent a short burst of heat into the floor behind him. The st
 
 Ren reached the door.
 
-The sealing formulas brightened as he approached. He held the lightning spear close to the seam and studied the pattern before striking. The outer lines were designed to take an impact and carry the force away from the centre. He could see the channels disappearing into the frame.
+The sealing formulas brightened as he approached. He held the lightning spear near the seam and studied the pattern before striking. The outer lines were designed to take an impact and carry the force away from the centre. He could see the channels disappearing into the frame.
 
 He drove the spear into the metal.
 
@@ -68,19 +64,19 @@ Ren glanced at the damaged floor. "Your people built a door that redirects force
 
 "That's what I'm worried about."
 
-Ren placed his palm against the titanium. He could melt through it, but the seals were tied into the surrounding structure. The ceiling had already taken damage from the breach and the fight. If he poured enough heat into the door, he might bring half the corridor down with it.
+Ren placed his palm against the titanium. He could melt through it, but the seals were tied into the surrounding structure. The ceiling had already taken damage from the breach and their fight. If he poured enough heat into the door, he might bring the corridor down with it.
 
-He looked at the guards.
+He looked back.
 
-One was sitting against the wall while a medic pressed a cloth to his forehead. The other two were trying to move a fallen section of stone away from the passage. None of them had a clear route out.
+One guard was sitting against the wall while a medic pressed a cloth to his forehead. Two others were trying to move a fallen section of stone away from the passage. None of them had a clear route out.
 
 Ren's jaw tightened.
 
-He had not crossed an ocean to turn back because of a damaged ceiling.
+He had not crossed an ocean to stop at a lock.
 
 He drew the heat inward, concentrating it against one point. The metal darkened, then began to glow.
 
-"Hey!" Naruto shouted. "Don't do that!"
+"Hey! Don't do that!" Naruto shouted.
 
 Ren kept his palm in place.
 
@@ -98,15 +94,15 @@ A blast of hot air and broken metal rolled into the chamber beyond. Ren twisted 
 
 Ren landed on one knee.
 
-The room was circular, built from black stone. Four pillars stood around a raised platform. Chains ran from each pillar to restraints fixed at the platform's centre. Sealing script covered the walls and floor. Some of it had already begun to flicker.
+The chamber was circular, built from black stone. Four pillars stood around a raised platform. Chains ran from each pillar to restraints fixed at the platform's centre. Sealing script covered the walls and floor. Some of it had already begun to flicker.
 
 A man sat in the restraints.
 
 Black hair framed a pale face. A white blindfold, marked with talismans, covered his eyes. One sleeve hung empty at his side. His wrists and ankles were bound, but his posture was straight.
 
-Ren stopped breathing.
+Ren stopped.
 
-He had pictured this moment in too many ways. Sasuke standing, Sasuke injured, Sasuke furious, Sasuke refusing to acknowledge him. He had imagined arriving in time to pull him out of a cell, imagined the two of them leaving the village before anyone could stop them.
+He had pictured this moment in too many ways. Sasuke standing. Sasuke injured. Sasuke furious. Sasuke refusing to acknowledge him. He had imagined arriving in time to pull him out of a cell and leaving before anyone could stop them.
 
 He had not imagined this stillness.
 
@@ -118,11 +114,11 @@ Ren took a step forward. "It's me. I've come to get you out."
 
 "Don't move," Naruto called from the doorway.
 
-Two shadow clones appeared in the dust behind him. One moved between Ren and the platform. The other went straight to the damaged entrance, checking the cracked ceiling and the fallen stone.
+Two shadow clones appeared in the dust behind him. One moved between Ren and the platform. The other went to the damaged entrance, checking the cracked ceiling and fallen stone.
 
 Ren barely noticed.
 
-Sasuke's face had not changed. His attention moved over Ren's features, then settled on the fire around his shoulders.
+Sasuke's attention moved over Ren's face, then settled on the fire around his shoulders.
 
 "Who are you?"
 
@@ -136,7 +132,7 @@ A pause.
 
 "Yes."
 
-Sasuke turned his head a fraction. "Put out your fire."
+Sasuke's head tilted slightly. "Put out your fire."
 
 Ren glanced down. The Flame Cloak had spread farther than he intended. Its light moved over the chains and the seals at Sasuke's feet.
 
@@ -176,7 +172,7 @@ Naruto looked at him. "He broke through the entrance and nearly brought the corr
 
 "Then you understand why I'm not letting him near you."
 
-Sasuke's head turned back toward Ren. "You said you came to get me out."
+Sasuke turned back toward Ren. "You said you came to get me out."
 
 "Yes."
 
@@ -186,83 +182,29 @@ Ren frowned. "Because you're here."
 
 "That isn't an answer."
 
-"You're chained beneath the Hokage Monument. You're blindfolded. They took your arm."
+"You're chained beneath the Hokage Monument. They took your arm. What else am I supposed to think?"
 
 "I know what happened to me."
 
 Ren's eyes moved to the empty sleeve. He had seen the reports, but the sight of it was different. The cloth rested against Sasuke's side as if the arm might still be there. Ren looked away before his expression could betray him.
 
-"They told me you were being held until the nations decided whether you would live."
+"I came to bring you home."
 
-"Who told you that?"
+"Where is home?"
 
-"Does it matter?"
+Ren had an answer. He had carried it for years. A name, a district, a clan that should have been more than two people. But standing in front of Sasuke, he realized he had never asked what the other man meant by the word.
 
-"It matters to me."
+"Where the Uchiha belong."
 
-Ren's frustration rose. "I came all this way to find you. I wasn't going to wait for an official letter."
+Sasuke's face did not change. "You don't know me."
 
-"Then you should have asked someone who knew."
+"I'm your kin."
 
-"I tried."
+"That doesn't mean you know what I want."
 
-"And you believed the first person who gave you an address."
-
-Ren's mouth tightened. "I believed the only person who could tell me where you were."
-
-Naruto made a small sound under his breath. "That's not exactly reassuring."
-
-Ren ignored him. "Are you saying they aren't going to execute you?"
-
-"I'm saying you don't know enough to decide what is happening here."
+Ren took another step. Naruto's chakra arm shifted to block him.
 
 "Then tell me."
-
-Sasuke was silent for a moment. The blindfold made it difficult to read his expression, but Ren could see the tension in his jaw.
-
-"I agreed to remain in custody while the post-war process is settled."
-
-"You agreed?"
-
-"Yes."
-
-"Why?"
-
-"Because I have things to answer for."
-
-"You helped save the world."
-
-"And I committed crimes before that."
-
-"You were trying to change it."
-
-"I was trying to force it to become what I wanted." Sasuke's voice stayed level. "Do not make what I did noble because you want me to be innocent."
-
-Ren stared at him.
-
-The answer did not fit the story he had carried across the sea. He had expected denial, perhaps anger, perhaps an explanation of how the village had betrayed him. He had not expected Sasuke to accept the chains as a consequence of his own decisions.
-
-"You're still an Uchiha," Ren said.
-
-"That doesn't change what I did."
-
-"There are two of us."
-
-Sasuke's head tilted.
-
-"Two names where there should have been a clan," Ren continued. "I heard you were alive, and I thought....." He stopped. The words had sounded clearer in his head. "I thought I could bring you home."
-
-"Home to where?"
-
-Ren had no answer ready.
-
-He had imagined the district, the name, the people who would come after them. He had imagined a future with more than one Uchiha in it. He had not imagined being asked where that future was supposed to begin.
-
-"The clan can be rebuilt," he said.
-
-"That is not what I asked."
-
-Naruto's gaze shifted between them. For once, he did not interrupt.
 
 A low groan passed through the chamber.
 
@@ -280,7 +222,7 @@ His chakra arms surged upward. Two caught the falling stone before it could stri
 
 Ren turned toward the nearest pillar.
 
-The seal network was drawing energy away from the cracked stone. He could feel the current moving through the channels, uneven and strained. If he forced more heat into the fracture, he might split the pillar. If he could follow the channels instead, he might keep the crack from spreading.
+The seal network was drawing energy away from the cracked stone. He could feel the current moving through the channels, uneven and strained. If he forced more heat into the fracture, he might split the pillar. If he followed the existing channels, he might keep the crack from spreading.
 
 "Don't use a large technique," Sasuke called.
 
@@ -348,35 +290,19 @@ Ren looked from the chains to Naruto. "You're leaving him here?"
 
 "For now," Sasuke said.
 
-"After everything you did in the war, they still keep you locked up?"
+Ren's hands tightened. He wanted to break the chains. He wanted to take Sasuke away from the village and ask questions later. The room, the guards, the damaged seals, all of it had become secondary to the sight of his kinsman sitting bound beneath the monument.
 
-"I agreed to remain here."
+But Sasuke had not asked him to do it.
 
-"Why would you agree to that?"
+"Ren Uchiha," Sasuke said. "You said that was your name."
 
-"Because I have things to answer for."
+"Yes."
 
-Ren shook his head. "You saved them."
+"Where were you raised?"
 
-"That doesn't erase everything else."
+"Beyond the sea. At the Temple of the Sun. They called me Raiden."
 
-"You don't owe them your life."
-
-"That isn't for you to decide."
-
-The words settled between them.
-
-Ren's fingers curled. The last sparks of lightning faded from his hand. He wanted to argue. He wanted to tell Sasuke that a clan could not survive if its last members kept choosing to disappear into their own guilt. He wanted to pull the chains apart and make the decision himself.
-
-But the platform was damaged. The guards were injured. Naruto stood ready to stop him, and Sasuke had already made his answer clear.
-
-"Who are you?" Sasuke asked again.
-
-Ren swallowed the rest of what he wanted to say.
-
-"Ren Uchiha. I was raised beyond the sea. At the Temple of the Sun. They called me Raiden."
-
-Naruto looked at him. "So you're really an Uchiha?"
+Naruto looked between them. "So you're really an Uchiha?"
 
 Ren gave him a flat look. "You saw my eyes."
 
@@ -384,7 +310,7 @@ Ren gave him a flat look. "You saw my eyes."
 
 Under different circumstances, Ren might have answered. The remark was too close to a joke to be an insult, and Naruto looked entirely serious about it.
 
-Sasuke interrupted before Ren could decide. "Your chakra is unfamiliar."
+Sasuke interrupted. "Your chakra is unfamiliar."
 
 "It's my power."
 
@@ -392,15 +318,7 @@ Sasuke interrupted before Ren could decide. "Your chakra is unfamiliar."
 
 "The Temple taught me to use it."
 
-"How?"
-
-Ren hesitated. He could explain the breath, the focus, the way the heat answered intention. He could describe the years of practice and the mistakes that had left scars across his hands. None of that would help now.
-
-"Not here."
-
-Sasuke gave a small nod. "Then not here."
-
-Naruto glanced toward the ceiling. "I'd really prefer not to have this conversation under the part that's still falling apart."
+"Then we can discuss it later."
 
 A voice called from the passage. The barrier team had arrived. They were setting supports around the broken entrance and preparing to inspect the pillars.
 
