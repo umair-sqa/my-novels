@@ -146,7 +146,11 @@ For a moment, he only stared at Ren. His head tilted slightly, as though trying 
 
 Ren stopped.
 
-"Sasuke, it's me. Ren Uchiha."
+"Ren Uchiha."
+
+Sasuke's expression shifted. "Uchiha.....?"
+
+"Yes."
 
 Ren looked at the Flame Cloak around his shoulders. It wavered in the disturbed air.
 
@@ -200,15 +204,9 @@ There were two of them, as far as Ren knew. Two names where there should have be
 
 The chain at Sasuke's wrist shifted against the dais.
 
-"Who are you?" Sasuke asked.
+Sasuke kept his gaze on Ren. "You said you're an Uchiha."
 
-Ren turned back to him.
-
-The question was not hostile. That made it worse. Sasuke was looking at him as a stranger who had broken into a village, injured its guards, and demanded that he leave.
-
-"Ren Uchiha."
-
-Sasuke repeated the name once. "Ren."
+"I am."
 
 "The monks who raised me called me Raiden."
 
