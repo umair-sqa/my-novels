@@ -43,3 +43,8 @@ Chapter 34, *The Run After Rain*, is drafted and accepted with watchpoints. Afte
 **Active manuscript endpoint:** Chapter 34, *The Run After Rain* (CR 623; approximately age eleven). The protagonist drank several mouthfuls from the previously used runnel pocket after visible grit thinned. Water quality, source, and reliability remain unknown; no food, injury, new capability, permanent den, or defended territory was established.
 
 **First-twenty release gate:** NOT PASSED / HOLD per the latest author instruction. The earlier Section 13 restricted pass is retained as a historical review result, but no Chapters 21–40 may be drafted, revised, or imported until a fresh consolidated regression and matching status records explicitly release the gate. Continue only safe documentation and continuity work in the meantime.
+
+
+## Current operational status — 2026-12-10
+
+A fresh full-manuscript regression re-read Chapters 1–20 and the controlling state, timeline, continuity, ecology, growth/flight, and revision references at main HEAD `934d9e34817861925260420b394b7f47c8dd915a`. No new confirmed material contradiction was found in that pass. This is not a release decision: **FIRST-TWENTY GATE remains NOT PASSED / HOLD** under the current author instruction. Chapters 21–34 and their state/review artifacts remain quarantined; do not draft, revise, canon-promote, re-sequence, or import Chapters 21–40 until the author-directed release condition is met in the review, active blueprint, combined state, and expansion status. Chapter 20 remains the only authorized narrative endpoint for any future planning.
