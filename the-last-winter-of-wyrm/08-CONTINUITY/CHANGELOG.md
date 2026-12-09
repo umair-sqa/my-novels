@@ -64,3 +64,6 @@
 | 2026-12-09 | Independent-range brief formatting regression | Replaced a literal escaped newline that joined the runnel and temporary-overhang bullets; restored two distinct list items without changing Chapter 20 facts or arc scope | DOCUMENTATION CORRECTION | Preserve the NOT PASSED / HOLD gate; planning brief remains non-authorizing and no future events are canon |
 
 | 2026-12-09 | Project README continuation-label clarification | Renamed the Chapter 27–34 entries from “Current continuation” to “Continuation record”; Chapter 34 remains the active manuscript endpoint in the separate operational-status section | DOCUMENTATION CORRECTION | Prevent historical chapter summaries from appearing to authorize a continuation point; first-twenty gate remains NOT PASSED / HOLD |
+
+
+| 2026-12-09 | Observed-fauna register scope correction | Reclassified the file as an evidence register covering Chapters 1–20 plus separately labelled audit-only observations from quarantined Chapters 22, 23, 28, and 33; clarified that post-Chapter-20 observations do not expand opening canon or release the production gate | CONTINUITY DOCUMENTATION | Keep continuation observations segregated until an explicit author-approved release; preserve unidentified fauna and evidence boundaries |
