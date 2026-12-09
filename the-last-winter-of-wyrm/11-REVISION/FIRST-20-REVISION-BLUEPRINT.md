@@ -87,3 +87,14 @@ The gate authorizes a new Chapter 21 onward sequence only from the actual Chapte
 ## Current operational hold — 2026-12-08
 
 Do not draft or import Chapters 21–40. The earlier Section 13 pass remains historical evidence, but the current author instruction explicitly sets the gate to NOT PASSED. Re-run the complete first-twenty regression and update the review, this blueprint, the batch state, and expansion status to one matching final verdict before release. Safe documentation and continuity work may continue without advancing chapter chronology.
+
+
+## Reproductive-reference reconciliation — 2026-12-09
+
+The current Cinderfall clutch is three hatchlings, confirmed by Chapters 1–2. This is a manuscript fact for this family only; it does not establish a species-wide clutch-size range. The former species-life-history and reproduction-register limit of 1–2 eggs has been withdrawn as an unsupported universal cap.
+
+The former 175–185-year chronology, age-30 reproductive maturity, 10–15-year breeding interval, 14–18-month incubation, and 2–4-year parental-care schedule are not current canon. The age schedule is superseded; the reproductive values remain unvalidated proposals and are not to be used as facts. Species-wide clutch range, incubation duration, breeding interval, pairing, paternal contribution, parental-care duration, reproductive maturity, and maximum lifespan remain OPEN. Adult dimensions and derived wing-loading values remain provisional until a coherent multi-millennial model is approved.
+
+This correction does not infer the father's absence or death and does not change the Chapter 1–20 manuscript chronology.
+
+**Operational gate remains NOT PASSED / HOLD.** This reference cleanup does not authorize Chapters 21–40.
