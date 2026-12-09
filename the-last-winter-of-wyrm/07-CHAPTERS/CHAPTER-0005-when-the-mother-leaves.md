@@ -98,7 +98,7 @@ She came through the passage with a limp-bodied cave grazer hanging from her jaw
 
 The broad-snout emerged around the bend.
 
-It was breathing hard. A shallow scratch marked its nose, and one forefoot was held slightly above the stone. Its head remained high, as if it had not yet decided whether to retreat or charge.
+It was breathing hard. A shallow scratch marked its nose, and a thin scrape crossed the scales above one foreclaw. It held that foot just clear of the stone, testing the weight without setting it down. Its head remained high, as if it had not yet decided whether to retreat or charge.
 
 The mother crossed to it.
 
@@ -112,7 +112,7 @@ Something retreated into the deeper galleries.
 
 The mother returned alone.
 
-She examined the broad-snout's foot again. The scratch was shallow, but a thin edge of scale had lifted. She nudged the sibling toward the warm hollow and waited until it lay down. Then she inspected the protagonist, smelling the dust on her face and the stone marks along her snout.
+She examined the broad-snout's foot again. The scrape had lifted only the edge of one small scale; no deeper wound showed beneath it. She nudged the sibling toward the warm hollow and waited until it lay down. Then she inspected the protagonist, smelling the dust on her face and the stone marks along her snout.
 
 The protagonist leaned into the mother's muzzle.
 
@@ -146,11 +146,7 @@ The sound came again, farther away.
 
 The mother remained still until the echoes faded. Then she lowered her head, but did not close her eyes.
 
-The protagonist watched her for a long time.
-
-The mother could leave the nest. She could cross the dark passages and return with food. She could find dangers before they reached the hollow. But the space she left behind cooled, and the sounds beyond the bend did not stop simply because she was gone.
-
-The protagonist pressed her cheek against the mother's foreleg.
+The protagonist watched the entrance. The mother's body blocked it now, but the clicking had not been driven far enough away for the sound to disappear from memory. She pressed her cheek against the mother's foreleg and kept one eye on the dark.
 
 The great dragon shifted enough to shelter her from the draft.
 
