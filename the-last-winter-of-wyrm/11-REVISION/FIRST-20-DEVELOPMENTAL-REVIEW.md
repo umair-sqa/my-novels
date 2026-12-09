@@ -18,7 +18,7 @@ The manuscript's actual opening is a family-childhood and juvenile-dispersal arc
 
 The rebuild has a strong, coherent emotional and ecological premise. Chapters 1–10 provide the most developed portion of the sequence: sensory orientation, sibling relationships, maternal care, food learning, pool ecology, a predator encounter, a geological hazard, exploration, and a consequential water change. The mother behaves as an animal with territory, hunger, caution, and limits. The protagonist's learning is embodied and gradual rather than expressed through human-like exposition.
 
-Chapters 11–20 preserve the broad developmental sequence but are not yet at the same manuscript level. Their prose is dramatically compressed: the ten chapters are generally around 440–460 words each, while most of Chapters 1–10 are roughly 1,200–1,700 words. The concern is not the numerical difference by itself. The later chapters often summarize a lesson or event instead of fully dramatizing its spatial problem, choices, reversals, sensory consequences, and relationship effects. The result is an abrupt change in reading rhythm and a weaker emotional landing for the rescue, injuries, first coordinated hunt, first glide, prey shortage, and both dispersals.
+Chapters 11–20 preserve the broad developmental sequence but remain shorter and more compressed than Chapters 1–10. A fresh fetch of the ten current manuscripts on 2026-12-09 returned approximately 621–902 whitespace-delimited words per chapter (including chapter metadata), not the 440–460 words stated in this earlier review. The older figure is stale and must not be used as a current measurement. The developmental concern remains qualitative: several chapters still summarize portions of an event rather than fully dramatizing spatial problems, choices, reversals, sensory consequences, and relationship effects. The disparity in length is evidence to inspect, not a target to pad toward; revisions should be driven by missing scene work and reader comprehension.
 
 The first twenty therefore establish the right direction, but they do not yet form a fully earned, evenly developed opening arc. This is a developmental and continuity gate failure, not a rejection of the premise.
 
@@ -408,3 +408,10 @@ The review's opening disposition previously called the historical Section 13 res
 ### Current gate
 
 **FIRST-TWENTY GATE: NOT PASSED / HOLD.** Chapters 21–34 remain quarantined continuation artifacts. Do not draft, revise, canon-promote, or import Chapters 21–40 until the author-directed release condition is satisfied in the review, blueprint, combined state, and expansion status. No Chapter 35 material was created in this run.
+
+
+## 18. Measurement correction — 2026-12-09
+
+The word-count statement in Section 2 (440–460 words per chapter for Chapters 11–20) was based on an earlier manuscript state and is superseded. The ten current Chapter 11–20 files were fetched from `main` and counted using whitespace-delimited tokens, including frontmatter/metadata: Ch. 11 848; Ch. 12 791; Ch. 13 902; Ch. 14 745; Ch. 15 744; Ch. 16 844; Ch. 17 778; Ch. 18 694; Ch. 19 621; Ch. 20 745. These are approximate file word counts, not prose-only counts. This correction does not change the qualitative developmental findings or release status. No arbitrary word-count target is imposed.
+
+The active growth/flight reconciliation remains a manuscript-anchored qualitative framework. The numerical growth/energy file is superseded and must not be used to infer powered-flight age, adult dimensions, reproductive maturity, or lifespan stages. The atlas remains a schematic planning reference; it does not supply internal dungeon elevations, route distances, or water-source connections absent from the manuscript.
