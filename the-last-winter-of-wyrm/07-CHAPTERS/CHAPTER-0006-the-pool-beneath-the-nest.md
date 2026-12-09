@@ -176,6 +176,4 @@ When the hatchlings had finished, she led them back up the passage. The protagon
 
 The sound followed them toward the nest.
 
-Water had always been beneath the hollow.
-
-Now the protagonist knew the path to it, the taste of its small prey, and the place where the current could pull her under. She also knew that the mother would not always stop her from trying. Some dangers were held back. Others had to be felt before they could be recognised.
+The sound of the pool followed them up the passage. Water moved beneath the nest as it always had, but now she could picture the dark shelf below it—and the deeper hollow where the current had pulled at her belly.
