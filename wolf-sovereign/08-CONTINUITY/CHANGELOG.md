@@ -1,3 +1,15 @@
+## 2026-12-09 — REV-24 current-main production reconciliation
+
+- Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-24_current-main-production-reconciliation.md`.
+- Re-fetched current project README, Story Book v0.8.2, Rules Sheet v0.7, full outline Draft 0.3, binding rewrite rules/coverage map, Chapter 6 v1 candidate, REV-23 and this changelog from main.
+- Corrected prior path assumptions: the Rules Sheet is `03-WORLD-AND-SETTING.md`; the outline is `06-FULL-OUTLINE.md`; rewrite rules are under `10-ARCHIVE/pipeline/rewrite/`.
+- Confirmed the binding rewrite sequence remains Ch6 next, then Ch7–11 carrying old-book Ch7–11 coverage. Later Ch25–29 proposal material does not supersede it.
+- Re-read Novel Prompt Book README, usage guide, structure/outline, developmental-edit and continuity-audit prompts; re-read Review Prompt Book README, ordered workflow, reviewer principles, evidence/severity and Web Novel review model.
+- Explicitly recorded specialist prompt path probes that did not resolve; did not claim those individual prompts were read.
+- Chapter 6 remains a candidate with prior favorable reviews, but adoption/promotion and exact byte identity against the beta SHA-256 remain unverified. No fresh style-check or hash-verification claim made.
+- No manuscript prose, Story Book, Rules Sheet, outline, canon, candidate or plan changed. Added only this diagnostic report and changelog entry.
+- Next safe action: locate exact Chapter 6 plan/check/adoption records, verify candidate bytes using the beta's byte convention, then proceed to Chapter 7 only after the Chapter 6 production gate is established.
+
 ## 2026-12-09 — REV-22 rewrite authority and numbering conflict audit
 
 - Added `10-ARCHIVE/reviews/REV-22_rewrite-authority-and-numbering-conflict-audit.md`.
