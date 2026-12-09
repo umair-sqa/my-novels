@@ -3,29 +3,46 @@
 - **Folder:** `ember-of-the-fallen-leaf`
 - **Status:** DRAFTING
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** Chapter 1 v2 approved; source Chapters 2–5 and project references are identified in the supplied ZIP but are not yet copied into individual repository files.
+- **Current manuscript:** The active `07-CHAPTERS/` directory contains the expanded 29-chapter sequence. Chapter 1 remains approved and unchanged; Chapters 3–4 are author-approved. The previously author-approved Chapter 2 v0.3 text was lost from the chat and could not be recovered. The stale v0.2 branch manuscript has been replaced with a reconstructed v0.4 candidate, which is **not approved** and requires author review. Chapters 5–29 are expanded-sequence author-review drafts and remain unapproved. The earlier v0.4 Chapters 5–20 are preserved in the archive. Nothing has been merged into `main`.
+- **Draft quality status:** The 29-chapter sequence has been structurally installed and mechanically checked for numbering, titles, em dashes, and pause punctuation. Chapters 5–29 remain unapproved. Chapter 17 has a v0.6 revision; other expanded chapters are v0.5. The full manuscript still needs a continuous developmental, character/relationship, prose, and serial-readiness review.
 - **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
 
 ## Project files
 
 - [Approved Chapter 1](07-CHAPTERS/CHAPTER-0001-the-stray-spark.md)
+- [Chapter 2 reconstruction candidate v0.4](07-CHAPTERS/CHAPTER-0002-subterranean-descent.md)
+- [Approved Chapter 3](07-CHAPTERS/CHAPTER-0003-fire-and-lightning.md)
+- [Approved Chapter 4](07-CHAPTERS/CHAPTER-0004-the-truth-of-the-night.md)
+- [Expanded 29-Chapter Architecture v0.1](11-REVISION/CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.1.md)
+- [Expanded 29-Chapter Draft Register v0.1](11-REVISION/CH01-29-EXPANDED-DRAFT-REGISTER-v0.1.md)
+- [Chronology and Ensemble Ledger v0.1](08-CONTINUITY/CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.1.md)
+- [Expanded 29-Chapter Integration Review v0.1](11-REVISION/CH01-29-INTEGRATION-REVIEW-v0.1.md)
+- [Expanded Chapter Draft Staging and Review Notes](11-REVISION/EXPANDED-CHAPTER-DRAFTS/)
+- [Archived v0.4 Chapters 5–20](10-ARCHIVE/CH05-20-V0.4/)
+- [Review of Expanded Chapters 6, 8, and 9](11-REVISION/EXPANDED-CHAPTER-DRAFTS/CH06-08-09-REVIEW-v0.1.md)
+- [Review of Expanded Chapters 12, 16, 19, and 21–23](11-REVISION/EXPANDED-CHAPTER-DRAFTS/CH12-16-19-21-23-REVIEW-v0.1.md)
+- [Historical 20-Chapter Draft Register](11-REVISION/CH01-20-DRAFT-REGISTER.md)
+- [Historical Chapters 5–20 Revision Handoff v0.4](11-REVISION/CH05-20-REVISION-HANDOFF-v0.4.md)
 - [Continuity ledger](08-CONTINUITY/CONTINUITY-LEDGER.md)
 - [Chapter 1 revision and approval log](11-REVISION/CH01-REVISION-LOG.md)
+- [Ember Writing Style Guide v1.0](11-REVISION/EMBER-WRITING-STYLE-GUIDE-v1.0.md)
+- [Chapters 1–5 Style Baseline Audit v0.1](11-REVISION/CH01-05-STYLE-BASELINE-AUDIT-v0.1.md)
 
 ## Source package status
 
-The supplied ZIP contains the novel brief, Story Book, world and setting notes, character dossiers, story structure, full outline, original Chapter 1, and source Chapters 2–5. These remain available in the uploaded source archive; the current repository branch contains the approved Chapter 1 and its project governance records, not the full source-document migration.
+The supplied ZIP contains the novel brief, Story Book, world and setting notes, character dossiers, story structure, full outline, original Chapter 1, and source Chapters 2–5. These source materials remain available in the uploaded archive and Library. The active branch contains the manuscript revisions and project governance records, not a full migration of every source document.
 
 ## Writing and review methodology
 
-Use the [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book) and [Novel Review Prompt Book](https://github.com/umair-sqa/novel-review-prompt-book). For this crossover, apply the fanfiction module, Novel Director, serial chapter planner, dialogue guidance, engaging-prose guidance, and storytelling quality audit as appropriate. Review with the canon-first plot consistency and pacing audits. The author retains all canon and approval decisions.
+Use the [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book) and [Novel Review Prompt Book](https://github.com/umair-sqa/novel-review-prompt-book). The [Ember Writing Style Guide](11-REVISION/EMBER-WRITING-STYLE-GUIDE-v1.0.md) is the project-specific style profile; it supplements, rather than replaces, the Story Book and canon records. Apply the fanfiction module, Novel Director, scene-drafting guidance, character-through-action, emotional storytelling, exposition, immersion, tension, transitions, and storytelling-quality audit where relevant. Review with canon-first plot consistency, knowledge/relationship continuity, world and power-system consistency, pacing, prose/repetition, and character-voice audits. The author retains all canon and approval decisions.
 
 ## Author-approved style rules
 
 - No em dashes in active manuscript chapters.
-- Use `.....` for interruptions, sudden changes in thought, and abrupt pauses.
+- Use exactly five periods (`.....`) for intentional interruptions, sudden changes in thought, and abrupt pauses.
 - Prefer natural dialogue and causal character reactions. Characters must not reference information they have not learned.
+- Keep character voices grounded in their established Naruto characterization; original plot developments must not turn canon characters into devices for Ren's convenience.
 
 ## Migration notes
 
-The active Chapter 1 is the author-approved v2 draft, with the Naruto dialogue correction discussed in chat. The original Chapter 1 and Chapters 2–5 have not been copied into this branch yet. Ren Uchiha is the confirmed protagonist name; source references to Hikaru are to be corrected during migration.
+The active Chapter 1 is the author-approved version and remains unchanged. Chapters 3–4 are also author-approved and synced. The earlier Chapter 2 v0.3 approval is recorded in the project history, but its exact prose could not be recovered. At the author's direction, the stale v0.2 branch copy was rewritten as a v0.4 reconstruction candidate. This candidate uses the recoverable v0.2 manuscript as source material and preserves the author's accepted Naruto dialogue, but it is not a reproduction of the missing v0.3 and is not approved. Chapters 5–20 v0.4 are historical, unapproved source drafts preserved under `10-ARCHIVE/CH05-20-V0.4/`. Their content has been selectively remapped into the active expanded sequence; Chapter 20 was rewritten to separate later rehabilitation from the first month. The nine inserted chapters are integrated in `07-CHAPTERS/`; their staging copies remain in the revision directory. The expanded 29-chapter integration review is recorded in `11-REVISION/CH01-29-INTEGRATION-REVIEW-v0.1.md`. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
