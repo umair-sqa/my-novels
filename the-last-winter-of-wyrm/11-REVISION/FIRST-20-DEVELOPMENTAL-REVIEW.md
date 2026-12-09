@@ -612,3 +612,15 @@ No new confirmed material continuity contradiction was found in the targeted Cha
 The existing targeted Chapters 11–20 manuscript regression and scoped Chapters 1–12 / 13–20 reports remain the evidence base for manuscript quality. This F20-16 pass is a focused chronology-governance correction, not a new sentence-level review of all twenty chapters and not a new consolidated release review.
 
 **Disposition:** F20-16 corrected in the timeline and changelog. **FIRST-TWENTY GATE: NOT PASSED / HOLD.** Chapters 21–34 remain quarantined; Chapters 21–40 remain unauthorized.
+
+
+## 21. Focused Chapter 11 ending regression — 2026-12-09
+
+**Scope:** Final paragraph sequence of Chapter 11 only.
+
+- **Finding F20-18:** The prior ending stated a generalized lesson about familiar and unfamiliar routes after the chapter had already shown the mother's risk assessment, evacuation, and choice of an alternate passage.
+- **Classification:** Confirmed local over-explanation; low severity. This follows the Storytelling Bible's instruction to avoid explaining a lesson after the scene has shown it.
+- **Revision:** Replaced the abstract route-safety summary with the protagonist looking back at dust still sifting from the blocked passage, hearing the stream through the colder passage, and following the mother at the next bend.
+- **Preserved facts:** The slab remains unstable; the alternate route reaches the stream chamber; the tremor causes dust and a pebble to fall; no injury occurs; the mother does not return to inspect the chamber; no geological cause or recurrence interval is added.
+- **Continuity impact:** None to chronology, character state, route topology, fauna, water-source identity, or capability. No state/timeline/ledger change is required.
+- **Regression verdict:** Focused prose correction accepted. Chapter 11's spatial and causal sequence remains intact. This is not a full first-twenty release review and does not change the NOT PASSED / HOLD gate.
