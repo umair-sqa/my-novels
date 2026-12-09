@@ -11,7 +11,7 @@
 The expanded 29-chapter sequence is now installed in the active `07-CHAPTERS` directory.
 
 - Chapter 1 is author-approved and unchanged.
-- Chapter 2 v0.3 is author-approved in conversation, but the active branch still contains stale v0.2. The exact approved v0.3 text has not been synchronized. Do not treat the branch copy as approved.
+- The former Chapter 2 v0.3 approval is recorded in project history, but its exact prose was lost and could not be recovered. At the author's direction, the stale v0.2 branch copy was rewritten as a v0.4 reconstruction candidate. The candidate is not approved and is not represented as the missing v0.3.
 - Chapters 3–4 are author-approved and unchanged.
 - Chapters 5–29 are active author-review drafts and remain unapproved. The expanded-sequence baseline is v0.5; Chapter 17 was subsequently revised to v0.6 after the transition review.
 - The original v0.4 drafts of Chapters 5–20 were copied intact to `10-ARCHIVE/CH05-20-V0.4/` before their old active paths were cleared. They remain available for comparison and source reuse.
@@ -23,7 +23,7 @@ The expanded 29-chapter sequence is now installed in the active `07-CHAPTERS` di
 | Ch. | Title | Relative time | Active manuscript | Source / revision note | Approval |
 |---:|---|---|---|---|---|
 | 1 | The Stray Spark | Day 0 | `CHAPTER-0001-the-stray-spark.md` | Approved opening; unchanged | Approved |
-| 2 | Subterranean Descent | Day 0 | `CHAPTER-0002-subterranean-descent.md` | Branch copy is stale v0.2; exact approved v0.3 sync pending | Approved v0.3; sync pending |
+| 2 | Subterranean Descent | Day 0 | `CHAPTER-0002-subterranean-descent.md` | Reconstructed as v0.4 from recoverable v0.2 source and accepted author dialogue; new candidate, not a reproduction of v0.3 | Author review required |
 | 3 | Fire and Lightning | Day 0–1 | `CHAPTER-0003-fire-and-lightning.md` | Approved pursuit and containment | Approved |
 | 4 | The Truth of the Night | Night 1 | `CHAPTER-0004-the-truth-of-the-night.md` | Approved massacre account and Ren's decision to stay | Approved |
 | 5 | The Tremor in the Pillars | Days 2–3 | `CHAPTER-0005-the-tremor-in-the-pillars.md` | Prior v0.4 draft carried forward; now marked expanded-sequence v0.5 | Unapproved |
@@ -54,7 +54,7 @@ The expanded 29-chapter sequence is now installed in the active `07-CHAPTERS` di
 
 ## Revision priorities
 
-1. Protect approved Chapters 1, 3, and 4. Synchronize Chapter 2 only from the exact approved v0.3 text.
+1. Protect approved Chapters 1, 3, and 4. Review the Chapter 2 v0.4 reconstruction candidate before treating it as active approved prose.
 2. Conduct a full transition and relationship review across the active 29 chapters, especially Chapters 5–12 and 19–24.
 3. Continue widening Konoha through recurring responsibilities, public routines, friendships, residents, and village recovery rather than cameos.
 4. Keep the treatment arc chronologically distinct: investigation, consent, procedure, first month, later rehabilitation, and longer-term function.
@@ -82,7 +82,7 @@ The expanded 29-chapter sequence is now installed in the active `07-CHAPTERS` di
 
 ## Known limitations
 
-- Chapter 2 remains a stale branch copy; do not edit it as approved until the exact v0.3 text is recovered and synchronized.
+- Chapter 2's missing v0.3 text was not recovered. The active file is a v0.4 reconstruction candidate and remains unapproved pending author review.
 - The individual civilian recollections in Chapter 8, the maintenance assignment in Chapter 21, the light-touch supervision change, and specific restoration deadlines are draft-level additions, not independently confirmed canon.
 - The exact absolute calendar date and season sequence remain undefined; relative timing is the active model.
 - The Orochimaru exchange and detailed serum mechanics remain subject to author review.
