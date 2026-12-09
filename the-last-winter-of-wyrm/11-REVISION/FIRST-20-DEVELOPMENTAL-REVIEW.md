@@ -636,3 +636,19 @@ The existing targeted Chapters 11–20 manuscript regression and scoped Chapters
 - **Meaning preserved:** The bite has healed; the sibling's altered approach to the narrow shelf remains visible. No injury duration, anatomy, route, or event changed.
 - **Regression:** Chapter 5's scrape remains separate from the Chapter 14 bite; the bite still closes over several days; broad-snout's changed behaviour remains consistent with the scene. No state, timeline, or fauna-register update is required.
 - **Disposition:** Focused low-severity prose refinement accepted. This does not close the wider repetition watchpoint or change the first-twenty operational gate.
+
+
+## 24. Chapter 6 prey-state completeness — 2026-12-10
+
+**Finding F20-20 — Chapter 6 state omitted a second on-page capture**
+
+- **Type:** Continuity / state-ledger accuracy
+- **Severity:** Low
+- **Evidence:** Confirmed
+- **Location:** Chapter 6, final third; `08-CONTINUITY/CHAPTERS-0002-0020-STATE.md`, Chapter 0006 row.
+- **Observed evidence:** The manuscript records two successful captures: the protagonist pins and eats a small crustacean, then later catches and eats a small fish from the shallow current. The combined state row recorded only the crustacean.
+- **Why it matters:** The chapter-state summary understated the protagonist's demonstrated early aquatic-prey experience. Later summaries could misstate what she had already caught or treat the Chapter 10 fish capture as her first.
+- **Correction:** Updated the Chapter 6 state row to record both captures and retain the brief submersion/coughing recovery. No species identity, food quantity, repeatability, or broader fishing competence is inferred.
+- **Dependencies:** Chapter 6 manuscript; observed-fauna register; Chapter 10 pool changes; later independent-range skill assessment.
+- **Regression:** Chapter 6 establishes one small crustacean and one small fish capture in the lower thermal pool. It does not establish reliable fishing, a dependable food supply, or independent large-prey hunting.
+- **Disposition:** State-record omission corrected. First-twenty operational gate remains NOT PASSED / HOLD.
