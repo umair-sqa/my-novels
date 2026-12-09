@@ -20,7 +20,7 @@
 - Newly hatched; limbs and wing membranes are damp and poorly coordinated.
 - No lasting wound is established.
 - She has breathed air, tasted torn egg membrane, and begun responding to the mother's scent, touch, posture, and vocalisation.
-- She sleeps in the family nest with the hatchlings already emerged beneath the mother's protective position.
+- At chapter end, she rests in the family nest beneath the mother's protective position. The second hatchling has emerged; the third egg is still cracking. The third hatchling's emergence is anchored only to the Chapter 1–2 interval, as confirmed by Chapter 2 (days 1–3); the exact emergence moment is unknown.
 
 ## Knowledge state
 - Sensory knowledge only: warmth, airflow, smells, vibration, shell, nest, mother, siblings, and the movement and scent of the pale creature beyond the chamber.
