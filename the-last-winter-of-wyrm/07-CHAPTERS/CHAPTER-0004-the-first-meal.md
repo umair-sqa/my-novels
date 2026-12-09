@@ -162,12 +162,4 @@ She tried to climb over. The mother looked back, amber eye fixed on her. The hat
 
 The mother lifted her tail and guided her back toward the nest.
 
-The hatchling returned to the hollow. Her belly was full, her jaws ached from pulling, and the taste of the prey remained along her tongue. The broad-snout slept almost at once. The smallest curled beneath the mother's forelimb.
-
-Beyond them, the mother listened to the passage.
-
-The protagonist lowered her head beside her siblings. She had eaten from the body of a living creature that had fought her. She had learned that food could move, resist, and hurt. She had also learned that the mother could make it still, divide it, and decide when the young were ready to approach.
-
-The scent of meat faded from the stone.
-
-The warmth did not.
+Her belly was full. Her jaws ached from pulling, and the prey's bristled hide still caught between her teeth. The broad-snout slept almost at once. The smallest curled beneath the mother's forelimb. Beyond them, the mother listened to the passage. The protagonist worked her tongue along the sore places in her mouth. Somewhere beyond the hollow, claws clicked against stone. She lifted her head before the mother moved.
