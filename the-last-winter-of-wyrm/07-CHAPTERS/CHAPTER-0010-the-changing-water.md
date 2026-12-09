@@ -132,8 +132,4 @@ The mother slept nearby, one forelimb stretched toward the passage.
 
 The protagonist returned to the warm lining.
 
-The water had fallen, and the mother had changed the nest. The stone had shifted, and the pool had risen. The protagonist had not moved the slab, but she had found the narrowing channel and learned the smell of the water trapped behind it.
-
-The dungeon had changed beneath their feet.
-
-The family had changed with it.
+The current ran more strongly than it had that morning, but the old waterline remained exposed above the basin. The mother did not test the lodged stone again. She settled where she could watch both the pool and the passage. The protagonist listened to the altered flow. It was not the sound she remembered, and she could not tell whether it would last.
