@@ -436,3 +436,49 @@ This section reconciles older findings in Section 4 against the current active r
 The active blueprint no longer contains the discarded opening as an active plan; the third-hatchling interval, visible Chapter 1 intruder, broad-snout injury distinctions, and maternal injury progression now have explicit ledger/timeline anchors. These corrections close specific documentation findings only. They do not by themselves establish the full first-twenty editorial, developmental, ecological, or serial-readiness gate.
 
 **Current operational disposition remains NOT PASSED / HOLD.** Chapters 21–34 remain quarantined continuation artifacts; Chapters 21–40 remain unauthorized.
+
+
+## 20. Current-main Chapters 11–20 manuscript regression — 2026-12-09
+
+### Scope and method
+
+The current `main` manuscripts for Chapters 11–20 were fetched from `07-CHAPTERS/`. The pass checked the revised scenes against the Story Book, Storytelling Bible, Dragon Biology, active first-twenty blueprint, combined Chapters 2–20 state, Chapter 1 state, timeline, continuity ledger, open threads, Cinderfall topology and fauna registers, juvenile growth/flight reconciliation, independent-range brief, and the existing Chapters 1–12 regression. The current Novel Director, scene-drafting, serial-planning, developmental-edit, continuity/worldbuilding-audit, reviewer-principles, evidence/severity, and Web Novel review workflows were consulted.
+
+This is a fresh targeted manuscript regression of Chapters 11–20 plus a dependency check against the already recorded Chapters 1–12 scope. It is not represented as a new line-by-line rewrite of Chapters 1–10 or a full prose edit of unchanged passages.
+
+### Chapter-by-chapter regression
+
+| Chapter | Manuscript event checked | Regression result |
+|---|---|---|
+| 11 — The Narrowing Passage | Mother stops forcing the unstable slab, evacuates the young, and leads them through the alternate gallery to the stream chamber; a separate tremor causes dust and pebble fall | No new injury or geological explanation is added. The Chapter 10 pool-control slab is not identified as the Chapter 11 passage slab. Tremor cause and recurrence remain unknown. |
+| 12 — The Lessons of the Hunt | Protagonist observes the mother's stillness and timing, succeeds at a small insect strike, then leaves a later insect beneath its root | Current ending is embodied in action; the prior explanatory moral was removed in the recorded focused regression. No large-prey competence is implied. |
+| 13 — The One Who Climbed | Smallest sibling becomes trapped; mother cannot enter the chimney, stabilizes the lower shelf, and protagonist uses body support and a foothold to help the sibling descend | Rescue geometry, limited maternal access, risk, and the protagonist's inability to carry the sibling are legible. No flight or carrying ability is added. Shoulder scrapes are temporary; no lasting injury is established. |
+| 14 — A Claw's Difference | Broad-snout is bitten on the forefoot after forcing its shoulders into the burrower's narrow refuge; mother tends it and the sibling gradually changes its approach | This is distinct from the Chapter 5 scrape referenced in Chapter 7. The bite closes over several days; temporary weight-bearing difficulty and recovery are recorded. |
+| 15 — The Intruder's Scent | Pale-maned surface predator enters the outer gallery; mother drives it away and receives a lifted scale injury | Chapter-end state is a tender lifted scale with a dark line beneath it. The injury is not prematurely marked healed in this chapter. The predator remains unidentified. |
+| 16 — The First Shared Hunt | Protagonist redirects a cave grazer's route; mother's strike completes the kill; protagonist is knocked aside and has a sore but weight-bearing foreleg | Contribution is positioning, not solo prey takedown. The mother's Chapter 15 wound is now closed with a pale lifted edge; no limp or functional loss is observed. The protagonist's impact is not a persistent injury. |
+| 17 — The Farthest Ridge | First fall is uncontrolled; later short crossings occur only when rising air fills both membranes; repeated attempts cause fatigue and temporary hip pain | The manuscript distinguishes falling from gliding. No powered takeoff, hovering, calm-air launch, sustained flight, or long-distance flight is demonstrated. Hip pain is temporary and resolves by Chapter 20. |
+| 18 — The Season of Thin Prey | Inner prey becomes less available; family shifts to upper routes; a family burrower hunt yields one meal | Scarcity changes the family's route rather than making prey vanish. Broad-snout's shoulder impact is recorded as an impact with no lasting injury established. The mother's scarred forelimb is used without observed functional limitation. |
+| 19 — The Leaving Instinct | Broad-snout follows an unknown large-dragon scent and leaves by the left route | The scent does not establish identity, sex, age, relationship, motive, or return. The mother permits dispersal and does not pursue. |
+| 20 — Beyond the Mother's Range | Mother escorts protagonist to the western escarpment; protagonist observes but does not catch a small animal, drinks once from the runnel, and rests beneath a temporary overhang | Correct starting condition: no prey capture, no proven reliable water, no permanent den, no defended range, no independent large-prey kill, and no powered flight. |
+
+### Cross-reference findings
+
+- **Third hatchling:** Chapter 1 ends while the third egg is cracking; Chapter 2 establishes three hatchlings during days 1–3. Exact emergence moment remains unknown. No biology or precise time is added.
+- **Mother's injury:** Chapter 15 exit is tender; Chapter 16 shows closure and a pale lifted edge; Chapters 17–20 retain the mark without observed limp or functional limitation. The separate Chapter 8 shoulder impact is not conflated with this wound.
+- **Broad-snout injuries:** Chapter 5 scrape/Chapter 7 tucked forefoot, Chapter 14 bite/recovery, and Chapter 18 shoulder impact remain distinct events. No persistent Chapter 18 shoulder injury is established.
+- **Protagonist injuries:** Chapter 16 foreleg impact and Chapter 17 hip impact remain separate; neither is persistent at Chapter 20.
+- **Water and geology:** Chapter 10's pool inflow remains narrowed after partial restoration. Chapter 11's blocked passage and tremor are separate observations; no shared slab, water source, fault, or recurrence mechanism is inferred.
+- **Flight and longevity:** The age-nine event remains short assisted gliding, compatible with the established four-limbed flyer anatomy and 3,000-year minimum lifespan. The numerical growth curve, adult dimensions, powered-flight age, and maturity boundaries remain open.
+- **Cinderfall map:** N1–N17 is an evidence topology, not a measured floor plan. The lower pool, stream chamber, and Chapter 20 runnel are not assumed to share a source. The atlas supports broad placement only.
+
+### Developmental and serial watchpoints
+
+1. Chapters 11–20 now dramatize the major physical beats more fully than the earlier compact versions: evacuation and route choice, prey timing, chimney rescue, injury/recovery, territorial defence, cooperative hunting, assisted glide, scarcity, sibling dispersal, and protagonist dispersal. No padding or fixed word-count target is recommended.
+2. Several chapter endings use paired contrastive statements (notably Chapters 11, 14, 15, 17, and 18). This may be a deliberate thematic cadence. Record as **Intentional / verify — low-severity craft watchpoint**, not a defect; vary only if a later batch-level prose audit confirms the pattern has become monotonous.
+3. The quiet Chapter 20 ending is appropriate to the separation arc. Do not add an artificial cliffhanger or convert the departure into full adulthood.
+
+### Regression disposition
+
+No new confirmed material continuity contradiction was found in the targeted Chapters 11–20 pass. Existing F20-01 and F20-03–F20-06 documentation corrections remain supported; F20-02 retains scene-level quality watchpoints; F20-07 remains open for a numerical multi-millennial growth model; F20-08 remains a broad, evidence-limited handoff; and F20-09 remains open because the tremor mechanism is unknown.
+
+**FIRST-TWENTY OPERATIONAL GATE: NOT PASSED / HOLD.** This manuscript regression does not override the current author-directed hold, does not convert the historical Section 13 restricted PASS into release authorization, and does not authorize Chapters 21–40. No new canon is introduced by this review.
