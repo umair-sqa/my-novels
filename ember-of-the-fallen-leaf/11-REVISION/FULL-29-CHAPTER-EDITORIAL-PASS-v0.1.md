@@ -60,11 +60,11 @@ Do not turn this into a blanket preference for unexplained events. Dramatize or 
 | 4 | Author-approved | Pending full-chapter review | Not started |
 | 5 | Author-review draft | Pending full-chapter review | Not started |
 | 6 | Author-review draft | Pending full-chapter review | Not started |
-| 7 | Author-review draft | Pending full-chapter review | Not started |
+| 7 | Author-review draft | Targeted continuity correction; full review pending | Candidate edit: corrected Sasuke's hand reference |
 | 8 | Author-review draft | Pending full-chapter review | Not started |
 | 9 | Author-review draft | Pending full-chapter review | Not started |
 | 10 | Author-review draft | Pending full-chapter review | Not started |
-| 11 | Author-review draft | Pending full-chapter review | Not started |
+| 11 | Author-review draft | Targeted repetition correction; full review pending | Candidate edit: removed duplicated release-night exchange |
 | 12 | Author-review draft | Pending full-chapter review | Not started |
 | 13 | Author-review draft | Pending full-chapter review | Not started |
 | 14 | Author-review draft | Pending full-chapter review | Not started |
@@ -83,6 +83,13 @@ Do not turn this into a blanket preference for unexplained events. Dramatize or 
 | 27 | Author-review draft | Pending full-chapter review | Not started |
 | 28 | Author-review draft | Pending full-chapter review | Not started |
 | 29 | Author-review draft | Pending full-chapter review | Not started |
+
+## Work completed so far
+
+- Created this review branch from the current `main` head.
+- Chapter 7: changed “restored hand” to “remaining hand” because Sasuke's arm restoration occurs later in the sequence.
+- Chapter 11: removed the repeated exchange about visiting the district and bringing food; the scene now proceeds from the first conversation to the district gathering.
+- These are candidate edits only. The full review of all 29 chapters, the remaining targeted revisions, and the continuous final read-through are not complete.
 
 ## Required output when the pass is complete
 
