@@ -354,3 +354,15 @@
 - Found the single-impact Soul Aura proposal still needs a concrete destination for redirected force so it cannot read as energy cancellation. Recommended a physically visible force path only as a proposal, not canon.
 - No Chapter 29 prose drafted. No canon, Story Book, Rules Sheet, outline, plan, character record, or continuity fact changed. Existing Chapter 28 PASS was inspected, not rerun.
 - Next safe action: revise the provisional Chapter 29 scene plan for the bridge, attacker geometry, and force destination, then retain the hold pending explicit structural and Soul Aura authorization.
+
+
+## 2026-12-09 — REV-23 Chapter 6 candidate identity and rewrite handoff
+
+- Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-23_ch06-candidate-identity-and-rewrite-handoff.md`.
+- Re-fetched current main Chapter 6 rewrite candidate, binding rewrite rules, existing beta review, editorial review, Story Book, Rules Sheet, full outline, and continuity records.
+- Verified current candidate is 4,087 whitespace-delimited words and its Git blob SHA is `073dde0ce7050196a0fd9b4c1c54a94ce0cc4acb`; the beta report records 4,087 words and a separate SHA-256 digest.
+- Corrected REV-22's hash-comparison framing: Git blob SHA and file SHA-256 are different identifiers and cannot be compared directly. The current file's SHA-256 was not recomputed in this run, so byte identity with the beta-reviewed version remains Unknown; matching word counts alone do not prove identity.
+- Reconfirmed the binding rewrite rules place rewrite Ch6 next and require old-book Ch7–11 plot carry in sequence. Later Ch25–29 proposals do not supersede that coverage map.
+- Read the Novel Prompt Book README, usage guide and Novel Director entry point; read the Review Prompt Book README, ordered review workflow, reviewer principles, evidence/severity guide, Web Novel review model and prompt index. Applied source precedence, evidence calibration, diagnosis-before-editing and separate editorial/serial verdicts.
+- No manuscript, Story Book, Rules Sheet, outline, canon, or chapter promotion changed. No style script or SHA-256 recomputation is claimed.
+- Next safe action: hash the exact current Chapter 6 bytes; if matching, carry forward the beta gate; otherwise rerun affected checks, then prepare rewrite Ch7 from the old-book source and coverage map.
