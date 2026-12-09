@@ -244,7 +244,7 @@ Maki wrote it down.
 
 They left the headquarters without entering.
 
-On the way back, Sasuke stopped beside the old training ground. Two weathered posts remained at the northern edge, split down the middle. He touched one with his restored hand.
+On the way back, Sasuke stopped beside the old training ground. Two weathered posts remained at the northern edge, split down the middle. He touched one with his remaining hand.
 
 "I used to train here."
 
