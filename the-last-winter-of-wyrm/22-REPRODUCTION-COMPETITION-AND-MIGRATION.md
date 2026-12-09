@@ -16,11 +16,10 @@ Reproductive timing follows food availability, weather, safe nesting sites, and 
 
 ### True dragons
 - One species with regional elemental ecotypes.
-- Clutch of 1–2 eggs.
-- Breeding interval approximately 10–15 years for a healthy adult female.
-- Incubation approximately 14–18 months.
-- Parent or parents guard the nest and may remain with hatchlings for 2–4 years.
-- Sexual maturity approximately 30 years.
+- The current Cinderfall family clutch yields three hatchlings in Chapters 1–2; this is a manuscript fact, not a species-wide clutch-size rule.
+- Species-wide clutch-size range, breeding interval, incubation duration, pair association, and reproductive maturity remain OPEN.
+- The mother guards the current nest and actively raises the hatchlings. Species-wide parental-care duration remains OPEN.
+- Earlier values of 1–2 eggs, 10–15 years between clutches, 14–18 months of incubation, 2–4 years of parental care, and maturity around age 30 are unvalidated legacy proposals, not current selected canon.
 - Low offspring survival; long-lived adults do not imply high population growth.
 
 ### Werewolves
