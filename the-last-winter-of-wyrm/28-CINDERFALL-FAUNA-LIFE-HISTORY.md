@@ -33,9 +33,9 @@ The Cinderfall Wild Dungeon is not a self-sustaining giant-predator ecosystem. I
 
 For the nursery chambers, use an estimated **180–250 kg/year of edible small-fauna production** across the connected warm-cave network in an ordinary year. This includes cave crickets, grubs, blind mice, eggs, and small scavenged remains. It is a working estimate, not a measured yield.
 
-One hatchling's early requirement is approximately 0.1–0.3 kg/day, or roughly 36–110 kg/year. The nursery can support one hatchling through the earliest stage if it is not heavily depleted by other cave predators. It cannot support a growing juvenile indefinitely.
+The opening manuscript establishes three hatchlings in the current Cinderfall family. The earlier 0.1–0.3 kg/day estimate was stated per hatchling, but it has not been validated against the revised multi-millennial dragon physiology. If used only as a provisional screening range, three hatchlings would imply 0.3–0.9 kg/day combined (approximately 110–329 kg/year), before accounting for other cave consumers. This overlaps and can exceed the provisional 180–250 kg/year production estimate; it is not evidence that the nursery can or cannot support the family.
 
-By age three, the dragon's intake approaches the upper limit of the local cave food supply. Its emergence into surface habitat is therefore ecologically necessary, not simply a plot choice.
+The production estimate is not a measured yield, and the accessible share, competition, maternal prey deliveries from outside the nursery, seasonal variation, and actual hatchling energy requirements are not quantified. Therefore family-level nursery sufficiency and any age-specific need to leave the underground habitat remain **OPEN**. Do not infer starvation, a fixed surface-exit age, or a feeding failure from these figures.
 
 ## 4. Reproductive timing in Cinderfall
 
