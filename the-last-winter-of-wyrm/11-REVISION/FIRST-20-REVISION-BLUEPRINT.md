@@ -114,3 +114,10 @@ The dragon-specific numerical model in the old Phase 2 register is now explicitl
 The 25-Cinderfall model still used the retired 180-year dragon intake (4.2 kg/day / 1,533 kg/year), diet shares, and 900–1,500 km² density rule. These are not current canon. The model now presents the non-dragon demand subtotal separately (17,837 kg/year under provisional fictional inputs) and labels dragon-inclusive carrying capacity, dragon food share, kill frequency, and territorial density OPEN pending a revised multi-millennial energy model. The 28-fauna reference no longer directs readers to the superseded 26 energy-budget file as current dragon authority.
 
 This is a reference-model correction only. It does not infer food shortage in Chapters 1–20, change the Chapter 20 dispersal motive, validate the 900 km² range envelope, or authorize continuation. **Operational gate remains NOT PASSED / HOLD.**
+
+
+## Territorial-density reference correction — 2026-12-09
+
+F20-14 found that Section 7 of the dragon species/life-cycle reference still described the former 900–1,500 km² mature-dragon density rule as selected planning after F20-12 had retired it. Section 7 now marks dragon density and biological territory size OPEN. The 900 km² Cinderfall figure is only an unvalidated legacy geographic envelope, not a proven territory or carrying-capacity result. Future work must derive territory and density from the revised multi-millennial energy model, prey accessibility, seasonal reserves, and movement ecology.
+
+**Operational gate remains NOT PASSED / HOLD.** This reference correction does not change Chapter 20 or authorize Chapters 21–40.
