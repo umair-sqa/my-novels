@@ -136,3 +136,11 @@ F20-14 found that Section 7 of the dragon species/life-cycle reference still des
 - The healed bite and changed route behaviour remain intact; no new event, capability, injury, or canon is introduced.
 - The wider contrastive-ending pattern remains an intentional/verify craft watchpoint for a future batch-level prose audit.
 - **Operational gate remains NOT PASSED / HOLD.** No continuation authorization is implied.
+
+
+## Chapter 6 state-record reconciliation — 2026-12-10
+
+- [x] Corrected the combined Chapter 2–20 state: Chapter 6 includes both the protagonist's small crustacean capture and a later small fish capture, as shown in the current manuscript.
+- The correction records only two observed successful captures; it does not establish reliable fishing, prey abundance, food sufficiency, or a repeatable capability.
+- Added F20-20 to the continuous developmental review. No manuscript text, chronology, or canon was changed.
+- **Operational gate remains NOT PASSED / HOLD.**
