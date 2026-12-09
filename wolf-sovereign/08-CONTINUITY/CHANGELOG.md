@@ -448,3 +448,16 @@
 - Reconfirmed rewrite rules designate rewrite Chapter 6 as next. Rewrite Chapter 7 v2 exists but was not fully reviewed; the full outline's proposed Ch7 is not authorized to override the rebrand coverage map.
 - Recorded path-layout documentation drift and specialist prompt paths that returned 404. No manuscript, Story Book, Rules Sheet, outline, chapter plan, or canon changed.
 - Next safe action: verify rewrite Chapter 6 v1 against its exact review digest and adoption record, then fully inspect rewrite Chapter 7 v2 and its plan/reviews before any promotion.
+
+
+## 2026-12-09 — REV-32: current-main Chapter 28 to Chapter 29 handoff
+
+- Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-32_current-main-ch28-ch29-handoff-and-sequence-reconciliation.md` (report commit `82f87e54f5f16c9983323340155de89e9fad265d`).
+- Re-inspected current main: active manuscript inventory, Story Book v0.8.2, Rules Sheet v0.7, full Draft 0.3 outline, rewrite rules, decisions, canon reconciliation, continuity ledger/open threads/timeline, rewrite draft/review inventories, and Ch28 v2 plus its review and Ch29 design/scene proposals.
+- Confirmed rewrite candidates exist through Ch28 v2. Ch28 v2 currently has 3,062 whitespace-delimited words and 158 non-empty paragraphs; the historical review records a 12-category PASS at 9/9 with zero must-fixes. This run did not recompute the review SHA-256 or rerun `style_check.py`; PASS remains historical evidence.
+- Corrected REV-31's stale production assumption: the `REWRITE_RULES.md` “next chapter to draft: Ch6” line conflicts with the current candidate inventory and later review history. It was not edited because it is a governance document and the author must authorize that reconciliation.
+- Reconciled Ch29's actual dependencies: structural authorization, old she-wolf/Lichen identity, attacker and ledge geography, and the fate/location of the two taken young coats. Unrelated global rank/clock questions do not block the local design.
+- Extended the existing provisional Soul Aura design with a force-accounting comparison. Recommended a one-target, immediate-range, single-impact redirection onto the Soul user’s own body; no force erasure, group barrier, healing, Aura transfer, or automatic death cost. This remains a proposal, not canon.
+- Read and applied available Novel Prompt Book power-system, progression, structure, scene/serial planning, drafting, developmental/line revision, continuity, worldbuilding and storytelling-craft modules; applied Review Prompt Book workflow, reviewer principles, evidence/severity, web-novel model and chapter/batch audit. Three specialist review prompt paths returned 404 and were not claimed as retrieved.
+- No manuscript, Story Book, Rules Sheet, outline, canon, chapter plan, or continuity fact was changed. No Chapter 29 prose drafted. No platform-readiness or measured-retention claim made.
+- Next safe action: obtain explicit approval/revision of the Chapter 29 structural beats and bounded Soul impact-redirection proposal; reconcile attacker/ledge geography and the two taken coats; then clear the scene plan before drafting.
