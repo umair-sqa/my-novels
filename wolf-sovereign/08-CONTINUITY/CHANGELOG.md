@@ -439,3 +439,12 @@
 - Read and applied writing modules for power-system design, progression arc, structure/outline, scene design, serial chapter planning, drafting, developmental/line revision, continuity/worldbuilding audit and storytelling craft. Read and applied review workflow, reviewer principles, evidence/severity and web-novel serial review model/chapter-batch prompt.
 - No manuscript, Story Book, Rules Sheet, outline, chapter plan, canon decision or continuity fact changed. No Chapter 7 prose drafted; no style script, fresh SHA-256, beta gate, or platform-readiness claim made.
 - Next safe action: establish rewrite Ch6 adoption status; authorize Route A or B for Ch7; if B, resolve only D-10 and public F-3/M-2 dependencies before clearing the chapter plan.
+
+
+## 2026-12-09 — REV-31: main-branch source and Chapter 6 gate reconciliation
+- Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-31_main-branch-source-and-ch06-gate-reconciliation.md` (commit `90694dca694e10db025e51a7100ca7c4f93e7706`).
+- Re-fetched the Story Book, full outline, rewrite rules, Rules Sheet, canon reconciliation, active Chapter 6, rewrite Chapter 6 v1, rewrite Chapter 7 v2 opening, and this changelog from `main`.
+- Confirmed active manuscript Chapter 6 (3,654 whitespace tokens; blob `f031ed46...`) is not identical to rewrite Chapter 6 v1 (4,087 whitespace tokens; blob `073dde0c...`). Historical review PASS evidence remains attached only to the exact reviewed candidate; no adoption inferred.
+- Reconfirmed rewrite rules designate rewrite Chapter 6 as next. Rewrite Chapter 7 v2 exists but was not fully reviewed; the full outline's proposed Ch7 is not authorized to override the rebrand coverage map.
+- Recorded path-layout documentation drift and specialist prompt paths that returned 404. No manuscript, Story Book, Rules Sheet, outline, chapter plan, or canon changed.
+- Next safe action: verify rewrite Chapter 6 v1 against its exact review digest and adoption record, then fully inspect rewrite Chapter 7 v2 and its plan/reviews before any promotion.
