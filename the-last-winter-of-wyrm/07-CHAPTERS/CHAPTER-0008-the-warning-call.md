@@ -132,18 +132,4 @@ She crossed the hollow and entered the side chamber. The broad-snout followed, t
 
 The mother watched them.
 
-The next tremor came much later. It was smaller, no more than a shiver beneath the floor. The mother gave the double call once.
-
-All three hatchlings moved.
-
-The protagonist reached the side chamber first. The broad-snout followed close behind. The smallest stumbled at the entrance, and the protagonist turned back, pressing her shoulder against its flank until it found its footing.
-
-The mother came last.
-
-She settled across the entrance and listened to the mountain.
-
-The hatchlings remained beneath the arch. The protagonist's chest still beat quickly, but she no longer stared at the broken stone. She watched the mother's head, waiting for the next movement.
-
-The double call had become a sound with a place attached to it.
-
-When it came, she knew where to go.
+Much later, a smaller tremor shivered through the floor. The mother gave the double call. The protagonist was already moving. She reached the arch and turned when the smallest stumbled, bracing its flank until it found its footing. The broad-snout crowded in behind them. The mother came last and settled across the entrance, listening. Dust sifted from the damaged ceiling. The protagonist kept her eyes on the mother's head. The call no longer meant only danger; it meant this place, this route, and the others moving with her.
