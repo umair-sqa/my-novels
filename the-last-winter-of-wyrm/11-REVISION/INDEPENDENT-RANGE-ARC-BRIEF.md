@@ -14,7 +14,8 @@ She has:
 - contributed to one family hunt by positioning a cave grazer, but no solo large-prey kill;
 - repeated short assisted glides using rising air, but no demonstrated sustained powered flight;
 - observed a small animal below, but did not catch it;
-- drank once from a narrow water runnel of unknown reliability and water quality;\n- found a temporary overhang that has not been tested through rain, high wind, or predator approach.
+- drank once from a narrow water runnel of unknown reliability and water quality;
+- found a temporary overhang that has not been tested through rain, high wind, or predator approach.
 
 She does **not** yet have:
 - a permanent den;
