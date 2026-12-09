@@ -66,8 +66,6 @@ The protagonist flattened herself. The stream shivered. A pebble bounced from th
 
 They reached the wider gallery before the chamber roof shed its dust. Nothing struck them. The mother did not return to inspect the damage.
 
-The blocked passage remained behind them. When the protagonist looked back, the gap seemed smaller than before. The air that had carried the scent of prey now smelled mostly of stone.
+The blocked passage remained behind them. When the protagonist looked back, the gap seemed smaller than before. Dust still sifted through the distant opening, and the air that had carried the scent of prey smelled mostly of stone.
 
-The old route had not become safe because it was familiar. The new one was not safe because it was open.
-
-But the mother had found a way around the danger, and the stream still ran beyond it.
+At the next bend, the mother stopped and listened. The stream's thin rush reached them through the colder passage. She moved on, and the young followed.
