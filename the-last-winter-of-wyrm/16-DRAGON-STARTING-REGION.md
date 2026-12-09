@@ -80,7 +80,7 @@ Normal resident predators:
 - One mature true dragon in the core range.
 - Variable numbers of foxes, stoats, snakes, otters, and other small predators.
 
-The adult dragon's average annual food requirement is approximately 1.5 tonnes of edible biomass. The entire predator and settlement harvest model uses approximately 19.4 tonnes against a conservative planning allowance of 29.6 tonnes. This leaves a buffer for seasonal scarcity, natural losses, uncounted scavengers, and estimation error.
+The adult-dragon intake and aggregate predator/settlement demand figures in the earlier carrying-capacity model are **legacy planning estimates, not validated requirements for the revised 3,000-year-minimum dragon life history**. Do not use them as current dragon canon or as a juvenile feeding schedule. The non-dragon prey-population estimates remain planning assumptions; the combined harvest balance must be recalculated after the dragon's growth and energy model is redesigned.
 
 See [25 — Cinderfall Carrying Capacity](25-CINDERFALL-CARRYING-CAPACITY.md) for assumptions and calculations.
 
@@ -95,7 +95,7 @@ The Cinderfall Wild Dungeon contains:
 - Unstable fault chambers where elemental concentration fluctuates.
 - Resident cave fauna, scavengers, and predators.
 
-The connected nursery chambers produce approximately 180–250 kg/year of edible small-fauna biomass in an ordinary year. This can support one hatchling in its earliest years, but not a growing juvenile indefinitely.
+The connected nursery chambers have a provisional estimate of 180–250 kg/year of edible small-fauna production in an ordinary year. The opening establishes three hatchlings in this family, so the former statement that this yield supports one hatchling is not an adequate family-level carrying-capacity assessment. The current estimate does not establish how much biomass is accessible to the family after competition, how much the mother brings from outside the nursery, or whether the three hatchlings' changing requirements can be met. Treat nursery sufficiency as **unresolved**; do not infer starvation, a nest catastrophe, or a required surface-exit age from this estimate alone.
 
 ## 8. Opening-life-stage opportunities
 
@@ -150,6 +150,8 @@ For sizes, reproduction, maturation, and lifespan, see [28 — Cinderfall Fauna 
 
 ## 12. Hatchling survival constraints
 
-A newly hatched dragon cannot safely hunt deer, elk, goats, wolves, or wyverns. Early food consists of accessible cave invertebrates, small vertebrates, eggs, fish, and carrion fragments. The nursery can support one hatchling for only a limited period; by age three, the growing dragon must move into surface habitat.
+The current opening manuscript establishes a living family nest: the mother guards and feeds the protagonist and two siblings. Chapter 1 shows the third egg cracking; Chapter 2 establishes that the third hatchling has emerged during days 1–3, without fixing the exact moment.
 
-The protagonist's orphaning is an exceptional event. A fault shift and partial chamber collapse during final incubation killed or trapped the guarding parent. One viable egg remained in a warm pocket; the other egg or eggs failed. The second parent's fate is unknown and is not assumed to be resolved in the opening chapters.
+Newly hatched dragons cannot safely hunt deer, elk, goats, wolves, or wyverns. Early food must be accessible at hatchling scale and may include cave invertebrates, small vertebrates, eggs, fish, and carrion fragments, as shown or supported by the opening. The mother also brings prey to the nest. The available evidence does not quantify the share supplied by nursery production versus maternal foraging, nor establish the family's total early-life food budget.
+
+The former orphaned-hatchling, dead-parent, nest-catastrophe, and failed-sibling-egg explanation is **SUPERSEDED** and must not be used. The father's identity, presence, reproductive contribution, and parental role remain OPEN; do not infer absence or death.
