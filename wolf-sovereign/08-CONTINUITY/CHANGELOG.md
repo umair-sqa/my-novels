@@ -1,3 +1,15 @@
+## 2026-12-09 — REV-34 Chapter 29 Soul Aura mechanics and causal handoff audit
+
+- Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-34_ch29_soul-aura-mechanics-and-causal-handoff-audit.md`.
+- Reconciled current-main active manuscript inventory (Chapters 1–6), Story Book v0.8.2, Rules Sheet v0.7, full outline Draft 0.3, active continuity records, rewrite authority/canon reconciliation, rewrite candidates through Chapter 28 v2, Chapter 28 v2 review, Chapter 29 scene proposal, Soul Aura design proposal and gate ledger.
+- Confirmed Chapter 28 v2 leaves four young coats with Hale; Burr has taken two; the unnamed old she-wolf pursues the two alone on three good legs. It does not identify her as Lichen, place her at a ledge, identify attackers or depict shielding.
+- Identified a mechanical gap in the existing Soul Aura proposal: it says force is not erased but does not fully specify where the redirected impulse goes. Compared environmental deflection, direct impulse interception onto the Soul user, and stored-force models. Recommended direct one-impact interception onto the user as a narrowly bounded proposal; no force deletion, storage, healing, area barrier, remote protection, repeat use in the immediate exchange, or Aura transfer.
+- Preserved the Chapter 28→29 causal bridge requirement: Ash must follow a legible trail, Hale must actively accept responsibility for the four, and the ledge geometry/attacker vectors must be clear. The existing proposal remains unapproved.
+- Read and applied the actual Novel Prompt Book power-system, progression, structure, scene, serial pacing/planning, drafting, developmental/line revision, continuity, worldbuilding and storytelling-craft prompts. Read and applied the Review Prompt Book ordered workflow, reviewer principles, evidence/severity, character/plot, pacing/repetition, magic/worldbuilding and web-novel chapter/batch review materials.
+- Editorial and serial assessments are separate. Retention observations are hypotheses only; no analytics or platform-readiness claim.
+- No manuscript prose, Story Book, Rules Sheet, outline, character record, chapter plan, canon, or adoption status changed.
+- Next safe action: resolve the rewrite-track authority discrepancy; obtain explicit structural and Soul Aura decisions; reconcile attacker identities and ledge geography; then clear a scene-by-scene Chapter 29 plan before drafting.
+
 ## 2026-12-09 — REV-33 current-main Chapter 6 authority and candidate identity audit
 
 - Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-33_current-main-ch06-authority-and-candidate-identity-audit.md`.
