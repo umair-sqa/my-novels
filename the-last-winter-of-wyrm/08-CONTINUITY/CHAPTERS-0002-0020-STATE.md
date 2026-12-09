@@ -16,7 +16,7 @@
 | 0007 — Teeth at the Threshold | CR 612, about five months | Long-bodied plated cave intruder enters the pool chamber; mother drives it away; broad-snout's forefoot remains tucked close, consistent with the Chapter 5 scrape; no new injury is established |
 | 0008 — The Warning Call | CR 612, about eight months | Geological tremor damages nest area; mother uses double evacuation call; young reach a side chamber; new wall crack carries warm air |
 | 0009 — Beyond the Warm Ring | CR 613, about one year | Mother permits protagonist into a nearby gallery; protagonist finds and feeds in an insect pocket; broad-snout cannot fit through the narrow opening |
-| 0010 — The Changing Water | CR 614, about two years | Pool level falls as inflow narrows; mother shifts nest and moves a slab to restore water flow |
+| 0010 — The Changing Water | CR 614, about two years | Pool level falls as inflow narrows; mother shifts nest and moves a lodged slab, partly restoring the flow; the inflow remains narrowed |
 | 0011 — The Narrowing Passage | CR 615, about three years | Slab blocks a familiar passage; mother leads the young through an alternate gallery to a stream chamber; no injury |
 | 0012 — The Lessons of the Hunt | CR 616, about four years | Mother demonstrates patient hunting, concealment, and reading prey movement |
 | 0013 — The One Who Climbed | CR 617, about five years | Smaller sibling climbs into a chimney and becomes trapped; protagonist helps it descend |
