@@ -128,3 +128,11 @@ F20-14 found that Section 7 of the dragon species/life-cycle reference still des
 - [x] Chapter 11 ending refined to remove a generalized route-safety lesson after the scene already demonstrated the mother's decision. The replacement stays within the protagonist's sensory viewpoint and preserves the unstable slab, alternate route, stream chamber, and separate tremor outcomes.
 - This is a local prose refinement, not a new event or a change to the Chapter 11 state. The wider Chapters 11–20 second pass remains recorded above; unresolved developmental watchpoints in Chapters 13–20 still require the final integrated review.
 - **Operational gate remains NOT PASSED / HOLD.** No continuation authorization is implied.
+
+
+## Focused second-pass refinement — 2026-12-09 (Chapter 14)
+
+- [x] Varied the Chapter 14 ending to avoid another aphoristic paired-contrast close. The revised final image shows broad-snout following the wider route close to the wall and placing its forefeet on open stone.
+- The healed bite and changed route behaviour remain intact; no new event, capability, injury, or canon is introduced.
+- The wider contrastive-ending pattern remains an intentional/verify craft watchpoint for a future batch-level prose audit.
+- **Operational gate remains NOT PASSED / HOLD.** No continuation authorization is implied.
