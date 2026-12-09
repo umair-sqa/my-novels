@@ -534,3 +534,24 @@ No new confirmed material continuity contradiction was found in the targeted Cha
 6. Keep the 3,000-year minimum, four-limbed anatomy, assisted-glide-only Chapter 17 evidence, and unresolved father/reproductive system intact.
 
 **FIRST-TWENTY OPERATIONAL GATE: NOT PASSED / HOLD.** This reference correction closes F20-11 as a documentation contradiction only. It does not complete the quantitative growth/energy model, release the production gate, or authorize Chapters 21–40.
+
+
+## F20-12 — Dragon-inclusive carrying-capacity result still depends on retired energy assumptions
+- **Type:** Worldbuilding / Ecology / Continuity
+- **Severity:** Medium
+- **Evidence:** Confirmed
+- **Location:** `25-CINDERFALL-CARRYING-CAPACITY.md`, Sections 3–7; cross-reference `26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md` and `28-CINDERFALL-FAUNA-LIFE-HISTORY.md`
+- **Observed evidence:** The carrying-capacity file still included an adult-dragon intake of 4.2 kg/day (1,533 kg/year), a dragon diet allocation, a 52%/65% demand conclusion, and a 900–1,500 km² dragon-density rule. The linked growth/energy file explicitly labels its 120 kg adult, 25 MJ/day midpoint, age schedule, and derived food values as a superseded 180-year model.
+- **Why it matters:** The old dragon demand made the Cinderfall predator budget appear quantitatively balanced and supported a numerical territory-density rule that the revised 3,000-year-minimum physiology has not validated. Reusing those outputs would silently reintroduce retired assumptions into later ecological and territorial planning.
+- **Recommendation:** Keep prey-production and non-dragon demand estimates as provisional fictional planning values; exclude retired dragon demand from the arithmetic; mark dragon-inclusive carrying capacity, diet share, kill frequency, and territorial density OPEN until the revised energy model exists. Correct downstream references so they do not point readers to the retired model as current authority.
+- **Dependencies:** `04-DRAGON-BIOLOGY.md`; `11-REVISION/JUVENILE-GROWTH-AND-FLIGHT-RECONCILIATION.md`; `25-CINDERFALL-CARRYING-CAPACITY.md`; `26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md`; `28-CINDERFALL-FAUNA-LIFE-HISTORY.md`; Chapter 20 independent-range handoff.
+- **Disposition:** Reference contradiction corrected in this run. Non-dragon subtotal recalculated; dragon-inclusive ecological sufficiency remains OPEN. No manuscript event or canon fact changed.
+
+### Regression safeguards
+1. Do not use 4.2 kg/day, 1.53 tonnes/year, the former diet percentages, or the 900–1,500 km² density rule as current dragon facts.
+2. Treat the 17,837 kg/year non-dragon subtotal as an arithmetic result from provisional fictional inputs, not a validated population viability analysis.
+3. Do not infer that the Chapter 1–20 family was underfed or that the Chapter 20 dispersal was caused by a quantified food deficit.
+4. Keep the three-hatchling nursery budget separate from adult-range carrying capacity; maternal deliveries and accessible cave production remain unquantified.
+5. Preserve the 3,000-year minimum, four-limbed anatomy, assisted-glide-only Chapter 17 evidence, and open reproductive/father questions.
+
+**FIRST-TWENTY OPERATIONAL GATE: NOT PASSED / HOLD.** F20-12 closes a cross-reference and model-status contradiction only. It does not complete the revised dragon energy model or release Chapters 21–40.
