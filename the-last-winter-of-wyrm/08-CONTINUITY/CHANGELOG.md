@@ -99,3 +99,5 @@
 
 
 | 2026-12-09 | Chapter 1 third-hatchling end-state correction | Corrected the Chapter 1 state record: only the second hatchling has emerged by the chapter end; the third egg is still cracking. The third hatchling's emergence remains anchored to the Chapter 1–2 interval (Chapter 2, days 1–3), with exact timing unknown | CONTINUITY STATE CORRECTION | Do not imply the third hatchling has emerged by the Chapter 1 endpoint; preserve the Chapter 2 interval anchor and do not invent an exact emergence moment |
+
+| 2026-12-09 | Chapter 0011 focused ending refinement (F20-18) | Removed the generalized route-safety lesson after the scene had already shown the mother's evacuation decision; replaced it with dust at the blocked passage, the stream's sound, and the young following the mother | PROSE REVISION / ACCEPTED | Preserve the unstable slab, alternate route, stream chamber, tremor effects, and all existing state; no new geology, injury, or route connection; first-twenty gate remains NOT PASSED / HOLD |
