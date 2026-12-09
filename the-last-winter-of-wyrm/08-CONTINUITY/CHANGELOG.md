@@ -96,3 +96,6 @@
 
 
 | 2026-12-09 | Timeline authorization-boundary clarification | Added an explicit distinction between the active authorized Chapters 1–20 chronology and the retained Chapters 21–34 continuation-artifact entries; the latter remain audit-only while the first-twenty gate is NOT PASSED / HOLD | CONTINUITY GOVERNANCE CORRECTION | Use Chapter 20 as the only active narrative endpoint; do not treat timeline presence as chapter authorization or canon promotion |
+
+
+| 2026-12-09 | Chapter 1 third-hatchling end-state correction | Corrected the Chapter 1 state record: only the second hatchling has emerged by the chapter end; the third egg is still cracking. The third hatchling's emergence remains anchored to the Chapter 1–2 interval (Chapter 2, days 1–3), with exact timing unknown | CONTINUITY STATE CORRECTION | Do not imply the third hatchling has emerged by the Chapter 1 endpoint; preserve the Chapter 2 interval anchor and do not invent an exact emergence moment |
