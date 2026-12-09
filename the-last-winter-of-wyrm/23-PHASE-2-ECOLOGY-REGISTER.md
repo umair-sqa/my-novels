@@ -13,12 +13,12 @@ The non-dragon regional food-web and fauna planning material remains a working r
 | Apex predators | [19-APEX-PREDATORS-AND-COMPETITORS.md](19-APEX-PREDATORS-AND-COMPETITORS.md) | Complete |
 | Dragon species and life cycle | [20-DRAGON-SPECIES-AND-LIFE-CYCLE.md](20-DRAGON-SPECIES-AND-LIFE-CYCLE.md) | Revised manuscript-anchored baseline; quantitative model OPEN |
 | Werewolf and vampire biology | [21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md](21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md) | Selected |
-| Reproduction, competition, migration | [22-REPRODUCTION-COMPETITION-AND-MIGRATION.md](22-REPRODUCTION-COMPETITION-AND-MIGRATION.md) | Complete |
+| Reproduction, competition, migration | [22-REPRODUCTION-COMPETITION-AND-MIGRATION.md](22-REPRODUCTION-COMPETITION-AND-MIGRATION.md) | Ordinary-fauna model selected; dragon reproductive parameters OPEN |
 | Research sources and rationale | [24-RESEARCH-SOURCES-AND-DESIGN-RATIONALE.md](24-RESEARCH-SOURCES-AND-DESIGN-RATIONALE.md) | Complete |
-| Cinderfall carrying capacity | [25-CINDERFALL-CARRYING-CAPACITY.md](25-CINDERFALL-CARRYING-CAPACITY.md) | Complete planning model |
+| Cinderfall carrying capacity | [25-CINDERFALL-CARRYING-CAPACITY.md](25-CINDERFALL-CARRYING-CAPACITY.md) | Prey estimates retained; dragon-inclusive harvest balance requires recalculation |
 | Dragon growth and energy budget | [26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md) | SUPERSEDED legacy model; do not use |
 | Life-history chronology | [27-PHASE-2-CHRONOLOGY-AND-LIFE-ANCHORS.md](27-PHASE-2-CHRONOLOGY-AND-LIFE-ANCHORS.md) | Complete |
-| Cinderfall fauna life history | [28-CINDERFALL-FAUNA-LIFE-HISTORY.md](28-CINDERFALL-FAUNA-LIFE-HISTORY.md) | Complete |
+| Cinderfall fauna life history | [28-CINDERFALL-FAUNA-LIFE-HISTORY.md](28-CINDERFALL-FAUNA-LIFE-HISTORY.md) | Non-dragon life histories retained; three-hatchling nursery budget OPEN |
 
 ## Selected decisions
 
