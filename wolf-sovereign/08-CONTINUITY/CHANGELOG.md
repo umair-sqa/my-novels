@@ -427,3 +427,15 @@
 - Confirmed Moss is dead; Ash's forepaw remains injured; the hum's mechanism and aura/level classification remain unknown; the rejected scrap remains unresolved under D-10/Q1.
 - Added only REV-28 and this changelog entry. No manuscript, Story Book, Rules Sheet, outline, chapter plan, canon decision or continuity fact changed. No style script, SHA-256 comparison, beta review or full serial gate claimed.
 - Next safe action: establish which Chapter 6 text is the authorized production version and run its checks against that exact file; then obtain explicit authorization for the Chapter 7 structural alternative or resolve the dependencies required by the existing outline before planning/drafting.
+
+
+## 2026-12-09 — REV-29 Chapter 7 dependency decision package
+
+- Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-29_ch07-dependency-decision-package.md`.
+- Re-inspected current main Story Book, Rules Sheet, full outline, rewrite rules, Ch6 plan/candidate/reviews/gate ledger, Ch7 proposal, continuity ledger/open threads/timeline, and prior REV-28.
+- Confirmed rewrite rules designate rewrite Ch6 as next and keep the rewrite archive separate from active `07-CHAPTERS`. Ch6 v1 gate ledger records PASS (12 categories 9, zero must-fixes) with a SHA-256 entry; no independent digest recomputation was performed. No adoption record was found.
+- Confirmed Ch7 proposal is not cleared for prose and materially changes chapter purpose. Compared alternate-proposal route with outline-faithful route; recommended outline fidelity, conditional on narrow decisions.
+- Developed provisional D-10 resource options and recommended bounded aura-bearing prey as a catalyst (not an automatic level award); analyzed F-3 as social mark unless approved otherwise; recommended keeping M-2's hidden compact unresolved while showing only public keeper behavior. All remain proposals; no canon inferred.
+- Read and applied writing modules for power-system design, progression arc, structure/outline, scene design, serial chapter planning, drafting, developmental/line revision, continuity/worldbuilding audit and storytelling craft. Read and applied review workflow, reviewer principles, evidence/severity and web-novel serial review model/chapter-batch prompt.
+- No manuscript, Story Book, Rules Sheet, outline, chapter plan, canon decision or continuity fact changed. No Chapter 7 prose drafted; no style script, fresh SHA-256, beta gate, or platform-readiness claim made.
+- Next safe action: establish rewrite Ch6 adoption status; authorize Route A or B for Ch7; if B, resolve only D-10 and public F-3/M-2 dependencies before clearing the chapter plan.
