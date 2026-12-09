@@ -1,3 +1,17 @@
+## 2026-12-09 — REV-26 Chapter 10 v2 → Chapter 11 v3 handoff regression
+
+- Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-26_ch10v2-ch11v3-handoff-regression.md`.
+- Reconciled current main README/inventory, Story Book v0.8.2, Rules Sheet v0.7, Draft 0.3 full outline, durable decisions, pipeline continuity summary, Ch10/11 plans, Ch10 v1/v2 candidates, Ch11 v3 candidate, REV-16, REV-25 and this changelog.
+- Corrected the version scope of REV-25: it diagnosed Ch10 v1. Current Ch10 v2 (blob `a1b57aabedd05f691bf76dc73276ac8aab231df4`) is the latest fetched candidate and is the version referenced by the Ch11 plan.
+- Confirmed a Ch10 v2 → Ch11 v3 spatial/chronological handoff gap: Ch10 v2 ends with Ash following Burr and the young wolf away from the rim; Ch11 v3 opens with Ash waking on the rim. The Ch11 plan assumes a return that is not shown in the current Ch10 v2 ending or Ch11 opening.
+- Compared three repair options. Recommended a brief, viewpoint-bound return bridge in Ch11, preserving Ch10 v2's more active ending; this remains a proposal and was not applied.
+- Rechecked candidate metrics: Ch10 v2 3,338 words / 128 paragraphs / max 68 words; Ch11 v3 3,255 words / 107 paragraphs / max 67 words. Both have zero em dashes, semicolons and exclamation marks in the scan. This is not the full style script or a beta review.
+- Carried REV16-01 forward as low/possible (“talk that had named her”); preserved REV16-02/03 as intentional / monitor. D-10, Q1, M-1/M-2, Hale's knowledge, Burr's silence and the high-rocks mystery remain unresolved.
+- Read and applied the relevant Novel Prompt Book usage, structure, scene-drafting, developmental/line-edit, continuity, worldbuilding and storytelling-craft materials; read and applied the Review Prompt Book ordered workflow, reviewer principles, evidence/severity, web-novel model and chapter/batch audit. Dedicated progression/serial planning prompt path probes were not retrievable and are not claimed as freshly read; no new system design was needed for this handoff.
+- AD-1/AD-2/AD-3 remain scoped to Chapters 7–9 in the durable decisions file. Ch10/11 candidates remain diagnostic-only; no full gate, adoption, promotion or canon approval was claimed.
+- No manuscript prose, chapter plan, Story Book, Rules Sheet, full outline, decision register or canon changed.
+- Next safe action: if scope is authorized, add the minimal Ch11 return bridge and update its plan, then run the full authorized production gate against exact candidate hashes.
+
 ## 2026-12-09 — REV-24 current-main production reconciliation
 
 - Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-24_current-main-production-reconciliation.md`.
