@@ -1,12 +1,12 @@
 # Cinderfall Basin — Quantitative Ecology and Carrying Capacity
 
-**Status:** SELECTED WORKING MODEL  
+**Status:** PROVISIONAL NON-DRAGON RESOURCE ACCOUNTING; DRAGON-INCLUSIVE CARRYING CAPACITY OPEN  
 **Purpose:** Give the protagonist a prey base and predator community that can plausibly persist through ordinary years and seasonal stress.  
 **Important:** These are fictional population estimates built from ecological accounting. They are not observations or real-world census data.
 
 ## 1. Spatial model
 
-For planning, define the Cinderfall ecological catchment as approximately **1,800 km²**. The protagonist's main adult hunting range covers approximately **900 km²**, with a core den and several seasonal routes. The outer edge of its range may overlap with the occasional hunting routes of neighboring predators and another dragon, but the core den is not shared.
+For planning, define the Cinderfall ecological catchment as approximately **1,800 km²**. The **900 km²** figure is retained only as a provisional adult-range planning envelope from the earlier setting model. It is not a validated territory size or carrying-capacity result for the revised multi-millennial dragon. The outer edge of its range may overlap with the occasional hunting routes of neighboring predators and another dragon, but the core den is not shared.
 
 The 900 km² hunting range is a mixed landscape, not 900 km² of equally productive grassland:
 
@@ -61,7 +61,7 @@ The following is the normal-year population target. It is not a claim that every
 | Greyback wolves | 2 packs, about 7 each | Deer, elk calves, hares, carrion |
 | Crown lynx | About 7 adults | Hares, young deer, birds, small mammals |
 | Cliff wyverns | 2 resident adults | Goats, birds, small prey and carrion |
-| True dragons | 1 adult in the core range | Deer, goats, vulnerable elk, carrion |
+| True dragons | 1 adult in the core range (scenario placeholder only) | Deer, goats, vulnerable elk, carrion; demand not quantified |
 | Foxes, stoats, snakes, otters and other mesopredators | Variable | Small mammals, fish, eggs, carrion |
 
 Two wolf packs are enough to create recurring competition without making wolves an implausibly dense wall of predators. Seven lynx is an approximate regional total; they are solitary and use overlapping peripheral habitat only where prey allows. The two cliff wyverns are the principal resident aerial competitors. Their nesting success should vary rather than produce a stable large colony.
@@ -72,35 +72,26 @@ Use the following annual consumption budget:
 
 | Consumer | Working intake assumption | Annual edible biomass |
 |---|---|---:|
-| Adult dragon | 4.2 kg/day average | 1,533 kg |
 | 14 greyback wolves | 1.8 kg/individual/day average | 9,198 kg |
 | 7 crown lynx | 0.8 kg/individual/day average | 2,044 kg |
 | 2 cliff wyverns | 1.5 kg/individual/day average | 1,095 kg |
 | Smaller predators and aquatic hunters | Guild allowance | 2,500 kg |
 | Human/settlement harvest | Seasonal allowance | 3,000 kg |
-| **Total** | | **19,370 kg/year** |
+| **Non-dragon subtotal** | | **17,837 kg/year** |
 
-The daily intakes are annualized averages, not fixed meals. Wolves share large carcasses, may fast between kills, and eat different prey sizes. Wyverns and the dragon also feed irregularly. The table is a biomass accounting tool, not a feeding schedule.
+The daily intakes are annualized fictional planning assumptions, not fixed meals. Wolves share large carcasses, may fast between kills, and eat different prey sizes. Wyverns also feed irregularly. This table excludes dragon demand because the former dragon intake was derived from the superseded 180-year model.
 
-Against approximately 37 tonnes of annual edible prey production, the listed consumers use about 52%. Retain at least 20% of edible production as an ecological safety margin for unusually harsh winters, disease, inaccessible prey, uncounted scavenger demand, and estimation error. The resulting conservative planning allowance is about 29.6 tonnes. The listed annual demand uses about 65% of that allowance.
+Against approximately 36,965 kg/year of estimated edible prey production, the listed non-dragon consumers and settlement harvest total 17,837 kg/year (about 48.3% of gross estimated production). Retaining 20% as a provisional ecological reserve leaves about 29,572 kg/year; the listed subtotal is about 60.3% of that remainder. These ratios do **not** establish full carrying-capacity viability: uncounted scavengers, age structure, migration, prey accessibility, production uncertainty, and the dragon's revised demand remain unresolved.
 
-**Conclusion:** The proposed community is viable in an ordinary year under these assumptions, but it is not immune to drought, severe winter, disease, migration failure, or prey collapse. It has a meaningful safety margin without being ecologically empty.
+**Conclusion:** The non-dragon subtotal is arithmetically below the provisional reserve-adjusted allowance under these assumptions. Dragon-inclusive carrying capacity is **NOT VALIDATED** and must not be described as balanced or viable until the revised dragon energy model is built.
 
-## 5. Dragon's share of the food web
+## 5. Dragon's share of the food web — OPEN
 
-The adult dragon consumes approximately 1.5 tonnes of edible biomass per year in this model. This is about 4% of estimated annual edible prey production.
+The former estimate of approximately 1.5 tonnes of edible biomass per year, its 4% share, and the former prey-diet percentages were derived from the superseded dragon energy model in `26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md`. They are **retired planning assumptions**, not current dragon requirements or selected canon.
 
-The dragon should not eat only large adult deer. Its annual diet is provisionally distributed as follows:
+Do not calculate the dragon's share, kill frequency, prey composition, or adult territory from those figures. Rebuild these only after a revised multi-millennial model defines body mass by stage, field energy expenditure, growth costs, flight/launch costs, digestion, reserve use, and seasonal activity. Until then, this document's annual demand table is explicitly a non-dragon subtotal.
 
-- 35% redhorn deer, especially isolated adults and animals in poor condition.
-- 20% cliff goats, mainly where terrain favors an ambush or a short pursuit.
-- 15% elk calves, injured animals, and occasional vulnerable adults.
-- 10% hares, fish, birds, and other smaller prey.
-- 20% carrion, abandoned kills, and opportunistic feeding.
-
-This is a narrative diet budget, not a rigid biological preference. In a hard winter, the proportions change with access and risk.
-
-A typical successful large-prey kill may provide several days of food. The dragon cannot consume an entire large carcass immediately. It must guard, revisit, cache, or abandon portions, and scavengers may take a meaningful share.
+A large carcass may provide food over multiple days, but edible yield, caching losses, scavenger access, and dragon consumption remain to be modelled from the revised physiology.
 
 ## 6. Seasonal stress test
 
@@ -130,17 +121,11 @@ A typical successful large-prey kill may provide several days of food. The drago
 
 **Winter rule:** Do not make prey vanish completely. Make prey harder to find, more concentrated, and more dangerous to pursue.
 
-## 7. Territorial density
+## 7. Dragon territorial density — OPEN
 
-Use one mature true dragon per approximately **900–1,500 km² of productive mixed habitat** as the initial population rule. The figure is a setting-specific design choice based on the selected adult food budget and the need for low adult density.
+The former rule of one mature dragon per approximately 900–1,500 km² was derived from the retired adult energy budget. It is not a validated density rule for the revised lifespan and growth model. Keep the 900 km² mapped adult-range envelope as a provisional cartographic scenario only; do not use it to infer prey sufficiency, exclusivity, or the protagonist's eventual territory.
 
-- A core den is defended more strongly than the entire hunting range.
-- Outer routes can overlap.
-- Juveniles and subadults may occupy marginal habitat and be displaced by adults.
-- A neighboring dragon is a rare event, not a routine weekly encounter.
-- A second adult should not be added to Cinderfall without increasing prey production or reducing the first dragon's access.
-
-The dragon's range is not a perfect circle. It follows topography, water, prey routes, launch shelves, and thermal refuges.
+A future density model must account for the revised adult energy requirement, prey production and accessibility, overlapping ranges, breeding ecology, juvenile dispersal, and seasonal refuges. Until then, no numerical dragon density or food-web share is selected.
 
 ## 8. Population feedback
 
