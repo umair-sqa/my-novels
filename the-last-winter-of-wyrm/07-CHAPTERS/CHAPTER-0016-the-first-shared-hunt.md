@@ -4,54 +4,70 @@
 - **Dragon age:** About eight years
 - **POV:** Close third-person, limited to the protagonist
 - **Location:** Outer hunting galleries
-- **Revision:** Family-childhood rebuild, pass 1
+- **Revision:** Developmental revision — pass 2
 
 ---
 
 The mother let them follow the hunt.
 
-She chose a route that passed through broad chambers and ended near a dry streambed. The hatchlings were larger now. Their wings had gained strength, though the membranes still folded awkwardly when they ran. The broad-snout could hold down small prey. The smallest could reach cracks the others could not enter.
+She chose a route through broad chambers and down to a dry streambed. The hatchlings were larger now. The broad-snout could hold down small prey; the smallest could reach cracks the others could not enter. The protagonist had learned to use the walls, but she had never helped bring down anything larger than a burrower.
 
-The protagonist had learned to use the walls.
+The mother stopped at a bend.
 
-The mother stopped at a bend and lowered her head. A herd of small cave grazers moved beyond the streambed, scraping mineral crust from the stone. Their hooves clicked softly. One had a limp.
+Beyond the streambed, cave grazers scraped mineral crust from the stone. Their hooves clicked softly. One moved unevenly, its rear foot dragging a little behind the others.
 
 The mother looked back.
 
 The hatchlings lowered themselves.
 
-The hunt began with no sound.
+She moved along the far wall, keeping the wind and the stone between her and the herd. The protagonist stayed near the streambed, where a shelf concealed most of her body. The broad-snout crept too close. A pebble rolled from beneath its claw.
 
-The mother moved along the far wall. The protagonist stayed near the streambed, where a shelf concealed her body. The broad-snout crept too close and sent a pebble rolling. The grazers lifted their heads.
+The herd lifted their heads.
 
 The mother froze.
 
-The herd settled again, but the limping animal moved away from the others. The mother shifted her path, guiding it toward the narrow end of the chamber.
+The protagonist held still. Dust tickled her nostrils. The broad-snout's tail twitched once, then stopped. After several breaths, the grazers returned to feeding, though the limping one had moved away from the others.
 
-The protagonist saw the opening before the mother reached it. She moved along the streambed and stopped at the gap. The grazer came toward her, head down, limping foot dragging behind.
+The mother shifted her path.
+
+The protagonist saw the narrow gap before the mother reached it. If the grazer continued along the streambed, it would pass between the shelf and a low spur of rock. She moved into the shadow and waited.
+
+The animal came toward her, head down. Its dragging foot left a broken line in the dust.
 
 She lunged.
 
-Her jaws caught the animal's flank, not its throat. It kicked and knocked her sideways. The protagonist lost her grip. The grazer turned toward the gap.
+Her jaws caught its flank, not its throat. The grazer kicked hard. Its body slammed into her shoulder and knocked her sideways. Pain flashed down her foreleg. She lost her grip.
+
+The animal turned toward the gap.
 
 The mother struck from the opposite side.
 
-The animal fell against the stone. The mother pinned it with one forelimb and ended its struggle quickly.
+Her jaws closed behind the grazer's skull. One forelimb pinned its body against the stone. The struggle ended quickly, but the last kick struck the protagonist's foreleg before the animal went still.
 
-The hatchlings approached.
+She backed away, breathing hard.
 
-The protagonist's mouth tasted of dust and blood. Her foreleg hurt where the grazer had struck it, but she could still stand. The mother lowered her head and inspected the scrape. Then she began opening the carcass.
+The mother held the carcass until the movements stopped. Then she lowered her head and inspected the place where the grazer had struck the protagonist. The foreleg stung. She could still put weight on it, though the first step made her pull it back.
 
-The broad-snout tore at the first exposed meat. The smallest waited, watching the mother. The protagonist found the place where her teeth had caught the hide and pulled.
+The mother touched the scrape with her muzzle. The protagonist flinched. The mother paused, then began opening the carcass.
 
-The carcass shifted.
+The broad-snout tore at the first exposed meat. The smallest waited, watching the mother's movements. The protagonist found the place where her teeth had caught the hide. She pulled.
 
-For a moment the mother held it steady. Then she released her grip and let the hatchling work.
+The carcass shifted beneath her jaws.
 
-The protagonist tore away a strip of meat.
+The mother held it steady. The protagonist braced her feet and pulled again. A strip of hide tore free, exposing the meat beneath. The mother released the carcass.
 
-She had not brought the grazer down. She had changed where it could run, and the mother had used the opening.
+The protagonist took the strip.
 
-They fed together beside the dry streambed. The mother ate last, as she often did, but this time she did not need to move the food toward them.
+She had not brought the grazer down. Her first bite had been badly placed, and the animal had nearly escaped. But it had turned where she wanted it to turn. The mother's strike had found it there.
 
-The protagonist had found her place in the hunt.
+The broad-snout shoved in beside her. She snapped at its shoulder, and it backed away with a rumble. The smallest approached from the other side, keeping clear of the larger jaws.
+
+They fed beside the dry streambed. The mother ate last, though she did not need to move the food toward them. The protagonist's foreleg ached when she leaned on it. She changed her stance and continued tearing at the meat.
+
+On the return route, the mother slowed whenever the protagonist's steps shortened. She did not carry her. The protagonist kept pace, though she placed the sore foot carefully.
+
+At the nest, the smallest pressed beneath her wing. The broad-snout smelled the blood on her muzzle and nudged her shoulder, asking for the taste of the hunt.
+
+The protagonist folded her wing over the smaller sibling.
+
+Her foreleg still hurt. The smell of the grazer remained in her mouth. She had found a place in the hunt, but she had also learned how easily a body could be thrown aside when prey fought back.
