@@ -121,3 +121,10 @@ This is a reference-model correction only. It does not infer food shortage in Ch
 F20-14 found that Section 7 of the dragon species/life-cycle reference still described the former 900–1,500 km² mature-dragon density rule as selected planning after F20-12 had retired it. Section 7 now marks dragon density and biological territory size OPEN. The 900 km² Cinderfall figure is only an unvalidated legacy geographic envelope, not a proven territory or carrying-capacity result. Future work must derive territory and density from the revised multi-millennial energy model, prey accessibility, seasonal reserves, and movement ecology.
 
 **Operational gate remains NOT PASSED / HOLD.** This reference correction does not change Chapter 20 or authorize Chapters 21–40.
+
+
+## Focused second-pass refinement — 2026-12-09
+
+- [x] Chapter 11 ending refined to remove a generalized route-safety lesson after the scene already demonstrated the mother's decision. The replacement stays within the protagonist's sensory viewpoint and preserves the unstable slab, alternate route, stream chamber, and separate tremor outcomes.
+- This is a local prose refinement, not a new event or a change to the Chapter 11 state. The wider Chapters 11–20 second pass remains recorded above; unresolved developmental watchpoints in Chapters 13–20 still require the final integrated review.
+- **Operational gate remains NOT PASSED / HOLD.** No continuation authorization is implied.
