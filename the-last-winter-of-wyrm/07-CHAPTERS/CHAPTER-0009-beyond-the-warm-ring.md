@@ -150,6 +150,4 @@ Then she returned to the nest.
 
 The warm ring was still crowded. The broad-snout still occupied too much space. The smallest still found the gaps. But beyond the hollow, the dungeon had begun to open into places the protagonist could reach by herself.
 
-The mother had not made the whole world safe.
-
-She had shown the hatchling where to begin.
+The protagonist paused at the entrance to the narrow gallery. The small creature's scent still threaded through the crack, but the air rising from below carried a colder, deeper smell. She listened. Nothing moved close enough to reveal itself. She backed away before curiosity could draw her farther in. Behind her, the mother shifted but did not touch her. The route to the insects remained open; the dark below it did not.
