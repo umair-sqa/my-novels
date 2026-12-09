@@ -118,3 +118,10 @@ The Chapter 31 review's stated Storytelling Bible retrieval limitation was cause
 |---|---|---|---|
 | Dragon-inclusive carrying capacity | The former 4.2 kg/day adult intake, 1.53 t/year food share, and 900–1,500 km² density rule in the Cinderfall model depended on the superseded 180-year energy schedule | Build the revised multi-millennial dragon energy model first; then recompute adult/juvenile demand, prey share, kill frequency, seasonal reserve needs, and defensible range density. Keep non-dragon prey/demand arithmetic separate and provisional | OPEN / MODEL DEPENDENCY |
 | Non-dragon Cinderfall demand subtotal | Current model arithmetic gives 17,837 kg/year against approximately 36,965 kg/year gross edible production under fictional planning inputs | Treat the ratio as an accounting screen only; validate age structure, migration, prey accessibility, uncounted consumers, and harvest assumptions before calling the region viable | OPEN / PROVISIONAL MODEL |
+
+
+## Dragon territorial-density dependency — 2026-12-09
+
+| Thread | Latest evidence | Required next work | Status |
+|---|---|---|---|
+| Mature dragon territory size and density | F20-14 removed the stale 900–1,500 km² density rule from the species reference; 900 km² remains only an unvalidated legacy map envelope | Derive territory size, overlap, and mature population density only after revised energy demand, prey accessibility, seasonal reserves, and movement ecology are modelled; audit operational references for the retired numerical rule | OPEN / MODEL DEPENDENCY |
