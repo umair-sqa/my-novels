@@ -102,3 +102,11 @@ The Chapter 31 review's stated Storytelling Bible retrieval limitation was cause
 | Species-wide clutch size and reproductive cycle | Older references proposed 1–2 eggs, a 10–15-year breeding interval, and 14–18-month incubation; these values are no longer approved | Design from the species biology and longevity model before using numerical reproductive parameters | OPEN |
 | Pairing and paternal role | No father is established in the current opening; absence, death, identity, contribution, and ongoing involvement are unknown | Design the mating/pair-association model first; do not imply that the father is absent or dead | OPEN / AUTHOR-CANON DEPENDENCY |
 | Reproductive maturity and parental-care duration | Former age-30 maturity and 2–4-year parental-care values are unvalidated legacy proposals | Reconcile with the 3,000-year minimum, slow maturation, clutch ecology, and observed family care before assigning ages | OPEN |
+
+
+## Nursery carrying-capacity reconciliation — 2026-12-09
+
+| Thread | Latest evidence | Required next work | Status |
+|---|---|---|---|
+| Three-hatchling nursery food budget | Chapters 1–2 establish three hatchlings. The 180–250 kg/year small-fauna estimate and earlier per-hatchling intake estimate do not establish the accessible family food budget; maternal prey deliveries and competition are unquantified | Rebuild the nursery budget for three growing hatchlings, separate cave production from maternal foraging, validate hatchling energy needs against revised dragon physiology, and preserve seasonal/competition uncertainty | OPEN / ECOLOGICAL DEPENDENCY |
+| Legacy surface-exit rationale | Older references said nursery production supports one hatchling and implied a required move to surface by age three; this is not supported by the current family-childhood manuscript | Do not use the old one-hatchling claim, orphaning premise, or age-three surface-exit rationale. Reassess only after a supported family-level budget exists | SUPERSEDED / DO NOT USE |
