@@ -1,3 +1,13 @@
+## 2026-12-09 — REV-22 rewrite authority and numbering conflict audit
+
+- Added `10-ARCHIVE/reviews/REV-22_rewrite-authority-and-numbering-conflict-audit.md`.
+- Reconciled the active manuscript (Chapters 1–6), Story Book v0.8.2, Rules Sheet v0.7, Draft 0.3 full outline, continuity records, legacy decisions, rewrite rules/coverage map, Chapter 6 candidate/plan/check/reviews, and later numbered Chapter 27–29 candidate/proposal records.
+- Identified a confirmed production-authority conflict: binding rewrite rules and coverage map designate rewrite Chapter 6 as next and map rewrite Ch7 onward to old-book Ch7–11; separate archived candidates and REV-19–REV-21 describe a later Ch25–29 rewrite sequence without a located author decision superseding that coverage map. Kept the later candidates archived/provisional; did not treat Chapter 29 as the next rewrite chapter.
+- Confirmed Chapter 6 v1 has an existing beta PASS and independent editorial PASS, but the beta record's SHA-256 is not freshly matched to the current fetched candidate. No style script or SHA-256 recomputation was run; no fresh gate PASS claimed.
+- Read and applied Novel Prompt Book Novel Director, power-system, progression, outline, scene design, drafting, developmental/line editing, continuity, worldbuilding and storytelling-quality modules where retrievable; applied Review Prompt Book ordered workflow, reviewer principles, evidence/severity, Web Novel model and chapter/batch audit.
+- No manuscript prose, canon, Story Book, Rules Sheet, full outline, binding rewrite rules, or candidate promotion changed. Added only the diagnostic report and this changelog entry.
+- Next safe action: reconcile the current Chapter 6 candidate's exact hash and gate evidence against its plan and beta record; then follow the binding rewrite coverage map into Chapter 7. Keep Ch25–29 proposal material out of production until Umair authorizes the sequence and structural events.
+
 ## 2026-12-09 — Rewrite Chapter 6 v1 independent editorial review
 
 - Added `10-ARCHIVE/pipeline/rewrite/reviews/chapter_06_v1_editorial_review.md` (commit `b6bd7614ae899376e1c60c3168d85451b7f501f5`).
