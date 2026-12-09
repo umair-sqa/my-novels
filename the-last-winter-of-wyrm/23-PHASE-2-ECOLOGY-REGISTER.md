@@ -1,8 +1,8 @@
 # Phase 2 — Ecology and Creatures Register
 
-**Status: COMPLETE — SELECTED WORKING CANON**
+**Status: PARTIALLY SUPERSEDED — NON-DRAGON ECOLOGY REFERENCE; DRAGON QUANTITATIVE MODEL RETIRED**
 
-Phase 2 has a complete conceptual and quantitative planning baseline. Its figures are internally consistent fictional estimates, not empirical measurements. They may be revised if the final map or later story events reveal a contradiction; revisions must be recorded in the continuity changelog.
+The non-dragon regional food-web and fauna planning material remains a working reference. The former dragon growth, energy, reproductive, and life-stage values in this register belong to the superseded 180-year/orphaned-hatchling model and must not control current drafting. Current dragon authority is `02-STORY-BOOK.md`, `04-DRAGON-BIOLOGY.md`, `20-DRAGON-SPECIES-AND-LIFE-CYCLE.md`, and `11-REVISION/JUVENILE-GROWTH-AND-FLIGHT-RECONCILIATION.md`. The revised 3,000-year-minimum model still lacks validated numerical growth and energy values.
 
 ## Deliverables
 
@@ -11,29 +11,24 @@ Phase 2 has a complete conceptual and quantitative planning baseline. Its figure
 | Regional food chains | [17-REGIONAL-FOOD-WEBS.md](17-REGIONAL-FOOD-WEBS.md) | Complete |
 | Ordinary and magical fauna | [18-FAUNA-CATALOGUE.md](18-FAUNA-CATALOGUE.md) | Complete at worldbuilding level |
 | Apex predators | [19-APEX-PREDATORS-AND-COMPETITORS.md](19-APEX-PREDATORS-AND-COMPETITORS.md) | Complete |
-| Dragon species and life cycle | [20-DRAGON-SPECIES-AND-LIFE-CYCLE.md](20-DRAGON-SPECIES-AND-LIFE-CYCLE.md) | Selected |
+| Dragon species and life cycle | [20-DRAGON-SPECIES-AND-LIFE-CYCLE.md](20-DRAGON-SPECIES-AND-LIFE-CYCLE.md) | Revised manuscript-anchored baseline; quantitative model OPEN |
 | Werewolf and vampire biology | [21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md](21-WEREWOLF-AND-VAMPIRE-BIOLOGY.md) | Selected |
 | Reproduction, competition, migration | [22-REPRODUCTION-COMPETITION-AND-MIGRATION.md](22-REPRODUCTION-COMPETITION-AND-MIGRATION.md) | Complete |
 | Research sources and rationale | [24-RESEARCH-SOURCES-AND-DESIGN-RATIONALE.md](24-RESEARCH-SOURCES-AND-DESIGN-RATIONALE.md) | Complete |
 | Cinderfall carrying capacity | [25-CINDERFALL-CARRYING-CAPACITY.md](25-CINDERFALL-CARRYING-CAPACITY.md) | Complete planning model |
-| Dragon growth and energy budget | [26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md) | Complete planning model |
+| Dragon growth and energy budget | [26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md) | SUPERSEDED legacy model; do not use |
 | Life-history chronology | [27-PHASE-2-CHRONOLOGY-AND-LIFE-ANCHORS.md](27-PHASE-2-CHRONOLOGY-AND-LIFE-ANCHORS.md) | Complete |
 | Cinderfall fauna life history | [28-CINDERFALL-FAUNA-LIFE-HISTORY.md](28-CINDERFALL-FAUNA-LIFE-HISTORY.md) | Complete |
 
 ## Selected decisions
 
-### True dragons
-- One rare species with regional elemental ecotypes.
-- Protagonist: female thermal/lithic ecotype.
-- Four limbs total; winged forelimbs support flight and quadrupedal ground movement.
-- Pterosaur-inspired broad wings and quadrupedal launch.
-- Adult target: 100–140 kg, 6–8 m total length, 12–14 m wingspan.
-- Facultative mesothermy; elemental reserves supplement ordinary physiology.
-- Incendiary aerosol breath: 8–12 m effective range, 1–2 second bursts, 2–3 bursts before unsafe depletion.
-- Clutch 1–2 eggs; 14–18 month incubation; breeding interval 10–15 years.
-- Parental care through incubation and approximately 2–4 years after hatching.
-- Sexual maturity around 30 years; prime around 45–125; senescence from around 150.
-- Typical lifespan 160–190 years; protagonist's death around 180.
+### True dragons — current authority supersedes this register
+- The current family clutch has three hatchlings, established by Chapters 1–2; this is not a species-wide clutch-size rule.
+- The protagonist is a female thermal/lithic true dragon with four limbs; the winged forelimbs support flight and quadrupedal ground movement.
+- Natural lifespan is at least 3,000 years; maximum lifespan remains OPEN.
+- The current manuscript supports short assisted glides at about age nine, not powered flight.
+- Species-wide clutch size, incubation duration, breeding interval, pairing, paternal contribution, parental-care duration, reproductive maturity, adult dimensions, numerical growth, energy requirements, and senescence boundaries remain OPEN or provisional as recorded in the current Dragon Biology and revision references.
+- All earlier dragon age schedules, adult performance values, energy budgets, and reproductive values in this Phase 2 register are historical proposals only. The former orphaned-hatchling / nest-catastrophe explanation is SUPERSEDED.
 
 ### Werewolves
 - Distinct bipedal lupine-featured mammalian hominin lineage.
@@ -53,24 +48,20 @@ Phase 2 has a complete conceptual and quantitative planning baseline. Its figure
 - Adult dragon hunting range: approximately 900 km².
 - Standing prey biomass: approximately 224.5 tonnes.
 - Annual edible prey production: approximately 37 tonnes.
-- Adult dragon annual edible intake: approximately 1.53 tonnes.
-- Modelled annual demand from listed predators and settlement harvest: approximately 19.37 tonnes.
-- Conservative available annual harvest allowance after reserve: approximately 29.6 tonnes.
+- Former adult-dragon annual edible intake (approximately 1.53 tonnes) is an unvalidated legacy estimate and is excluded from current dragon canon.
+- The former combined predator/settlement demand and harvest-allowance balance is not currently validated because it includes the retired dragon energy budget; recalculate after the revised dragon model is designed.
 - Normal resident predators: two wolf packs (about 14 wolves total), about seven lynx, two cliff wyverns, one adult dragon, plus smaller predators.
 
 ## Quantitative consistency checks
 
-- [x] Adult dragon energy budget estimated at 20–30 MJ/day, midpoint 25 MJ/day.
-- [x] Food-equivalent intake estimated at 3.5–5.0 kg/day for an active adult, midpoint 4.2 kg/day.
-- [x] Annual edible intake calculated at approximately 1.53 tonnes.
+- [x] Historical adult dragon energy and food-equivalent estimates documented; **SUPERSEDED and not current canon**.
 - [x] Cinderfall prey standing biomass and annual production estimated.
 - [x] Predator and settlement harvest compared with a conservative prey-production allowance.
 - [x] Seasonal bottlenecks defined for spring, summer, autumn, and winter.
-- [x] Age-specific dragon mass and wingspan curve defined.
-- [x] Orphaned hatchling reconciled with normal parental care through a nest catastrophe.
+- [x] Former age-specific dragon mass and wingspan curve retained for audit; **SUPERSEDED**.
+- [x] Former orphaned-hatchling / nest-catastrophe premise identified as **SUPERSEDED**; current family-childhood manuscript controls.
 - [x] Dragon taxonomy selected as one species with regional ecotypes.
 - [x] Key Cinderfall fauna reproduction, maturity, and lifespan values documented.
-- [x] The author delegated final selection and completion of Phase 2 decisions.
 
 ## Scope boundaries
 
@@ -82,4 +73,4 @@ The following belong to later phases and are not blockers for Phase 2:
 - Individual named animal characters and detailed animal behavior scenes.
 - Chapter-by-chapter hunt calculations.
 
-**Final assessment:** Phase 2 is complete at the level required to begin detailed chapter planning. The numbers are controlled story-design assumptions. If the scaled map changes the productive area or prey distribution, update the carrying-capacity model rather than silently changing chapter events.
+**Current assessment:** The non-dragon food-web and fauna planning baseline remains usable with its stated fictional-estimate limits. The dragon-specific quantitative model is not complete for the revised story. The Cinderfall carrying-capacity balance must be recalculated after juvenile/adult dragon energy needs are redesigned; the three-hatchling nursery budget is unresolved. Do not use the retired dragon numbers or orphaned-hatchling premise.
