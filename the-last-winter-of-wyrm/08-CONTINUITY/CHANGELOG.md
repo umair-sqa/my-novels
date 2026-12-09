@@ -87,3 +87,6 @@
 
 
 | 2026-12-09 | Cinderfall carrying-capacity claim precision (F20-13) | Replaced the broad “internally balanced” claim with the precise status: only the provisional non-dragon demand subtotal is arithmetically reconciled; the full ecosystem and dragon-inclusive carrying capacity remain NOT VALIDATED | ECOLOGY MODEL-STATUS CORRECTION | Do not infer ecological viability from the non-dragon subtotal; preserve all dragon energy, density, nursery sufficiency, and population viability unknowns; first-twenty gate remains NOT PASSED / HOLD |
+
+
+| 2026-12-09 | Dragon territorial-density reference correction (F20-14) | Removed the stale 900–1,500 km² mature-dragon density rule from the operational species reference; retained 900 km² only as an unvalidated legacy geographic envelope | BIOLOGY / ECOLOGY REFERENCE CORRECTION | Keep mature territory size, overlap, and population density OPEN until the revised multi-millennial energy and prey-accessibility model exists; do not change Chapter 20 dispersal motive or authorize continuation |
