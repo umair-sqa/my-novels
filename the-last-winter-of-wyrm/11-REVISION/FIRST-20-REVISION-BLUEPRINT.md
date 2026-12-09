@@ -98,3 +98,12 @@ The former 175–185-year chronology, age-30 reproductive maturity, 10–15-year
 This correction does not infer the father's absence or death and does not change the Chapter 1–20 manuscript chronology.
 
 **Operational gate remains NOT PASSED / HOLD.** This reference cleanup does not authorize Chapters 21–40.
+
+
+## Nursery carrying-capacity reconciliation — 2026-12-09
+
+The current Cinderfall family has three hatchlings. The earlier regional claim that the 180–250 kg/year nursery small-fauna estimate supports one hatchling, and the linked mandatory surface-exit-by-age-three rationale, are not supported by a family-level budget. The revised starting-region and fauna references now mark nursery sufficiency OPEN. Maternal prey deliveries, competing cave consumers, accessible production, seasonal variation, and hatchling energy requirements remain to be modelled separately. The old orphaned-hatchling / nest-catastrophe explanation remains SUPERSEDED.
+
+The dragon-specific numerical model in the old Phase 2 register is now explicitly historical/superseded; non-dragon food-web and fauna planning material remains a working reference. This does not change manuscript events or canon beyond removing unsupported inferences.
+
+**Operational gate remains NOT PASSED / HOLD.** No Chapters 21–40 are authorized.
