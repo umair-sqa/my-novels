@@ -652,3 +652,44 @@ The existing targeted Chapters 11–20 manuscript regression and scoped Chapters
 - **Dependencies:** Chapter 6 manuscript; observed-fauna register; Chapter 10 pool changes; later independent-range skill assessment.
 - **Regression:** Chapter 6 establishes one small crustacean and one small fish capture in the lower thermal pool. It does not establish reliable fishing, a dependable food supply, or independent large-prey hunting.
 - **Disposition:** State-record omission corrected. First-twenty operational gate remains NOT PASSED / HOLD.
+
+
+## 23. Fresh full-manuscript and state regression — 2026-12-10
+
+**Baseline:** `main` at `934d9e34817861925260420b394b7f47c8dd915a`. The current tree, all twenty active manuscript files, Chapter 1 state, combined Chapters 2–20 state, Story Book, Storytelling Bible, Dragon Biology, active blueprint, timeline, continuity ledger, open threads, changelog, Cinderfall topology/fauna registers, growth/flight reconciliation, independent-range brief, and expansion status were fetched from this baseline. Current writing and review workflows were retrieved from both prompt-book repositories, including Novel Director, scene design, scene drafting, developmental editing, ecology/species design, continuity audit, revision impact analysis, review workflow, evidence/severity, and worldbuilding consistency.
+
+### Fresh manuscript checks
+
+All twenty current Chapter 1–20 files were read in this run. The check focused on the previously identified high-impact dependencies rather than repeating sentence-level edits without cause.
+
+| Dependency | Current result | Boundary |
+|---|---|---|
+| Family premise / third hatchling | Consistent | Chapter 1 ends with the third egg cracking; Chapter 2 establishes three hatchlings in days 1–3. Exact emergence moment remains unknown. |
+| Chapter 1 pale intruder | Consistent | Visible and repelled; species and motive remain unknown. No link to later intruders is established. |
+| Broad-snout Chapter 5 / 7 forefoot | Consistent | Chapter 7's tucked forefoot is the earlier Chapter 5 scrape; no persistent disability is established. |
+| Broad-snout Chapter 14 bite | Distinct | Separate later injury, with recovery over several days. |
+| Mother's Chapter 15 injury | Consistent | Tender at Chapter 15 exit; closed by Chapter 16 with a pale lifted edge, retained through Chapter 20 without observed limp or functional limitation. |
+| Protagonist Chapter 16 / 17 impacts | Distinct | Foreleg impact and temporary hip pain are separate; neither persists at Chapter 20. |
+| Chapter 17 flight | Consistent with restriction | Short assisted glides using rising air only; no powered flight, hovering, or sustained travel. |
+| Chapter 10 / 11 water and tremor | Evidence-limited | Pool inflow remains narrowed after partial restoration; stream chamber source remains unconnected. Chapter 8 and 11 tremors remain separate observations with unknown mechanism. |
+| Chapter 20 independent-range state | Consistent | Uncaught small animal, one runnel use, temporary overhang; no dependable food/water, permanent den, defended range, or independent large-prey kill. |
+| POV / prohibited concepts | No new violation observed | Four-limbed true dragon and close sensory viewpoint remain intact; no game system, divine intervention, reincarnation, arbitrary power-up, or humanoid transformation found. |
+
+### Developmental review
+
+The Chapter 11–20 second-pass scene outcomes remain present in the manuscripts and combined state. The chapters now stage the key physical decisions and consequences more fully than the compact pre-revision versions. The remaining craft concern is not a word-count deficit: Chapter 19 is the shortest of the ten, but its sibling dispersal is dramatized through the fork, scent, mother's positioning, contact, departure, and next-day absence. No padding or compulsory length increase is recommended. Chapter 20's quiet separation ending remains appropriate.
+
+The injury, hatching, flight, and Chapter 20 resource constraints are internally consistent across manuscript and state records. The N1–N17 topology and fauna register remain appropriately evidence-limited. The current qualitative growth/flight envelope is sufficient to prevent capability inflation in planning, but it is not a numerical multi-millennial physiology model.
+
+### Remaining open design work
+
+1. **F20-07:** A quantitative multi-millennial growth/energy model, adult dimensions, powered-flight prerequisites/age, and separate physical/reproductive maturity remain open. Do not reuse the superseded 180-year schedule.
+2. **F20-08:** Internal dungeon elevations, route measurements, exact water connections, and independent-range resource reliability remain unknown. The broad topology is adequate only for sensory-local planning.
+3. **F20-09:** The Chapter 8 and 11 tremor mechanism, shared cause, and recurrence remain unknown. Do not use tremors as predictable plot devices.
+4. Species-wide reproductive ecology and the father's role remain open; no inference of absence or death is permitted.
+
+### Current operational disposition
+
+**FIRST-TWENTY GATE: NOT PASSED / HOLD.** This fresh full-manuscript check found no new confirmed material contradiction in Chapters 1–20 and confirms that the previously corrected hatching, injury, state, and reference discrepancies remain reconciled. It is not an author release and does not override the explicitly required NOT PASSED status. The open quantitative/world-model work remains documented, and the gate may only change when the author-directed release condition is met in the review, active blueprint, combined state, and expansion status together.
+
+Chapters 21–34 remain quarantined continuation artifacts. Do not draft, revise, canon-promote, re-sequence, or import Chapters 21–40. No future events are made canon by this regression.
