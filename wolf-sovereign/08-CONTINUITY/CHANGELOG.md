@@ -405,3 +405,14 @@
 - Confirmed AD-1/AD-2/AD-3 in decisions.md remain scoped to Chapters 7–9. Chapter 10 plan describes HYBRID extension, but no durable decision amendment extending the full gate was found. Candidate remains diagnostic-only; no writer/editor/revision/beta PASS, promotion or canon approval claimed.
 - No manuscript prose, Story Book, Rules Sheet, full outline, authoritative continuity ledger, chapter plan or canon changed. Only this diagnostic report and changelog entry were added.
 - Next safe action: obtain/locate durable authorization extending the Chapter 7–9 full-gate scope to Chapter 10; then run the exact full gate if authorized. Carry the candidate's final pursuit of Burr into Chapter 11 continuity. Keep D-10, Q1 and the strip/fever relationship unresolved.
+
+
+## 2026-12-09 — REV-27 rewrite-track authority reconciliation
+
+- Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-27_rewrite-track-authority-and-ch06-gate.md`.
+- Re-fetched current main README, Story Book v0.8.2, Rules Sheet v0.7, full outline Draft 0.3, decisions, active continuity summary, binding rewrite rules, rewrite canon reconciliation, Chapter 6 rewrite plan/check, Chapter 6 candidate, and its existing beta/editorial records.
+- Corrected the production-track framing: archived legacy pipeline Chapters 10–11 are separate from the binding rebrand rewrite sequence. The rewrite rules explicitly designate rewrite Chapter 6 as next, carrying old-book Chapter 6 plot material. The legacy candidates do not supersede that map.
+- Confirmed Chapter 6 v1 remains a 4,087-word candidate with existing plan-check PASS, beta PASS and editorial diagnostic PASS. The current Git blob SHA is `073dde0ce7050196a0fd9b4c1c54a94ce0cc4acb`; the beta record cites a file SHA-256. These hash formats are not directly comparable, and the current file SHA-256 was not recomputed. Exact byte identity remains Unknown.
+- Re-read and applied Novel Prompt Book README/usage, power-system design, structure/outline, scene drafting and storytelling-quality audit. Applied Review Prompt Book review workflow and evidence/severity guide. Dedicated progression-arc and serial-chapter-planning prompt paths did not resolve at the attempted filenames and are not claimed as freshly read.
+- Retained the existing Chapter 6 candidate unchanged; no duplicate draft, canon change, Story Book/Rules Sheet/outline edit, or candidate promotion. No fresh beta or style-script run claimed.
+- Next safe action: verify current candidate bytes against the beta SHA-256; if identical, proceed only with the required adoption/production authorization; if different, inspect changed lines and rerun affected checks, then follow the rewrite coverage map into Chapter 7.
