@@ -72,11 +72,7 @@ The larger creature was beside her.
 
 It was immense. Its body blocked much of the chamber's warmth and light. Dark scales overlapped along its neck and shoulders, each edge catching the orange glow. The head lowered until one eye filled her sight: a deep amber surface, ringed by ridged plates. Air moved from its nostrils in a slow, hot stream.
 
-The hatchling drew her head back.
-
-The great head remained still.
-
-A sound rolled from its chest, low enough to vibrate the nest. The hatchling's limbs loosened. The pressure in her body eased. She knew the scent. She knew the warmth. The great shape had been near her for all the dark time before this one.
+She drew her head back. The great head remained still. A low sound rolled from its chest, vibrating through the nest. Her limbs loosened. The scent was familiar, though the shape above her was too large and bright to understand.
 
 A small movement brushed her hindfoot.
 
@@ -140,7 +136,7 @@ The mother touched her muzzle to the hatchling's brow. The pressure was brief, f
 
 The second sibling had freed its head and shoulders. It dragged itself into the nest, breathing in quick, uneven pulls. The mother shifted to make room. The third egg remained whole, its surface warm beneath the orange light.
 
-The hatchling's eyes began to close.
+Her eyes began to close.
 
 The chamber was not silent. Water ticked from the ceiling. Small things moved behind the walls. Far below, the mountain groaned through its stone. The mother breathed beside the nest, each exhale carrying the scents of scale, heat, and the broad world beyond the shell.
 
