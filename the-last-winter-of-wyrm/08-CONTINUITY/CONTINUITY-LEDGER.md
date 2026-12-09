@@ -57,7 +57,7 @@ These are observed tendencies, not immutable personality labels. Future chapters
 - Age: approximately eleven years.
 - Development: independent young dragon, not full adult; growth, physical maturity, and reproductive maturity remain separate and incompletely modelled.
 - Flight: can perform a short controlled glide using rising air; powered flight and long-distance flight are not yet established.
-- Injuries: no persistent injury established. The Chapter 17 hip impact causes temporary pain only.
+- Injuries: no persistent protagonist injury established. The Chapter 16 foreleg impact causes immediate soreness without an established lasting impairment. The Chapter 17 hip impact causes temporary pain; she rests from chimney practice before later completing a short controlled glide. The mother's Chapter 15 forelimb scale injury is still visibly darker/flattened at Chapter 20; full recovery is not yet confirmed.
 - Feeding: catches small crustaceans, insects, and contributes to a family hunt of a cave grazer. Independent large-prey hunting is not yet established.
 - Knowledge: knows the family dungeon's nesting chamber, pool, inner galleries, alternate route, hunting galleries, wind chimney, and escarpment exit through sensory experience. Does not understand the wider basin or humanoid geography.
 - Current location: temporary sheltered overhang on a lower shelf of the western escarpment, outside the mother's core range. This is not yet a permanent den.
