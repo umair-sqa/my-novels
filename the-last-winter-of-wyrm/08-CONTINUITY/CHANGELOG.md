@@ -90,3 +90,6 @@
 
 
 | 2026-12-09 | Dragon territorial-density reference correction (F20-14) | Removed the stale 900–1,500 km² mature-dragon density rule from the operational species reference; retained 900 km² only as an unvalidated legacy geographic envelope | BIOLOGY / ECOLOGY REFERENCE CORRECTION | Keep mature territory size, overlap, and population density OPEN until the revised multi-millennial energy and prey-accessibility model exists; do not change Chapter 20 dispersal motive or authorize continuation |
+
+
+| 2026-12-09 | Chronology snapshot forward-reference correction — Chapters 28–32 | Removed later Chapter 33 feeding knowledge from the Chapter 28 timeline endpoint and Chapter 29–32 open-thread snapshots; each historical snapshot now records only feedings established by that point | CONTINUITY / CHRONOLOGY CORRECTION | Preserve strict sequence knowledge; Chapter 33 remains recorded at its own entry and later snapshots may reference it |
