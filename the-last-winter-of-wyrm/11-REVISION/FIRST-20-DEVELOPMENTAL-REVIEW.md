@@ -624,3 +624,15 @@ The existing targeted Chapters 11–20 manuscript regression and scoped Chapters
 - **Preserved facts:** The slab remains unstable; the alternate route reaches the stream chamber; the tremor causes dust and a pebble to fall; no injury occurs; the mother does not return to inspect the chamber; no geological cause or recurrence interval is added.
 - **Continuity impact:** None to chronology, character state, route topology, fauna, water-source identity, or capability. No state/timeline/ledger change is required.
 - **Regression verdict:** Focused prose correction accepted. Chapter 11's spatial and causal sequence remains intact. This is not a full first-twenty release review and does not change the NOT PASSED / HOLD gate.
+
+
+## 23. Focused Chapter 14 ending refinement — 2026-12-09
+
+**Scope:** Final three sentences of Chapter 14 only. The repetition/prose workflow was applied to the documented low-severity watchpoint about paired contrastive endings across Chapters 11–20.
+
+- **Observed pattern:** Chapter 14 ended with the aphoristic contrast, “The wound had closed. The passage had not become wider.” The image is clear, but it repeats a contrastive closing construction also used for distinct thematic purposes in other revised chapters.
+- **Decision:** Treat the broader pattern as an intentional/verify craft watchpoint, not a manuscript-wide defect. Make one local variation where the physical character behaviour already supplies the consequence.
+- **Revision:** Replaced the abstract contrast with the broad-snout following the protagonist along the wider route, close to the wall and placing each forefoot on open stone.
+- **Meaning preserved:** The bite has healed; the sibling's altered approach to the narrow shelf remains visible. No injury duration, anatomy, route, or event changed.
+- **Regression:** Chapter 5's scrape remains separate from the Chapter 14 bite; the bite still closes over several days; broad-snout's changed behaviour remains consistent with the scene. No state, timeline, or fauna-register update is required.
+- **Disposition:** Focused low-severity prose refinement accepted. This does not close the wider repetition watchpoint or change the first-twenty operational gate.
