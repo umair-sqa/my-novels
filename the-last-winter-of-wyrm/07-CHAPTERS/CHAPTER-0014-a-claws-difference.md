@@ -68,6 +68,4 @@ Its head lowered toward the opening.
 
 For a moment the old urge gathered in its shoulders. Then it stepped back and followed the wall instead.
 
-The protagonist passed it and took the wider route toward the next chamber. The broad-snout came after her, keeping its shoulders clear of the narrow gap.
-
-The wound had closed. The passage had not become wider.
+The protagonist passed it and took the wider route toward the next chamber. The broad-snout followed close to the wall, placing each forefoot on the open stone.
