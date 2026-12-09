@@ -144,3 +144,15 @@ F20-14 found that Section 7 of the dragon species/life-cycle reference still des
 - The correction records only two observed successful captures; it does not establish reliable fishing, prey abundance, food sufficiency, or a repeatable capability.
 - Added F20-20 to the continuous developmental review. No manuscript text, chronology, or canon was changed.
 - **Operational gate remains NOT PASSED / HOLD.**
+
+
+## Fresh full-manuscript regression — 2026-12-10
+
+- [x] Re-fetched and read all twenty current Chapter 1–20 manuscripts from `main` at `934d9e34817861925260420b394b7f47c8dd915a`.
+- [x] Rechecked the Story Book, Storytelling Bible, Dragon Biology, both active state records, timeline, continuity ledger, open threads, dungeon/fauna registers, growth/flight reconciliation, independent-range brief, expansion status, and changelog.
+- [x] Re-read current relevant drafting and review workflows from both prompt-book repositories.
+- [x] Regression confirmed the third-hatchling interval, Chapter 1 visible intruder, broad-snout's separate injuries, mother's Chapter 15 recovery, Chapter 17 assisted-glide limit, and Chapter 20 resource/shelter constraints.
+- [x] No new confirmed material contradiction was found in this pass. The Chapter 11–20 second-pass work remains recorded; no arbitrary word-count target or padding is recommended.
+- [ ] Quantitative multi-millennial growth/energy model and adult performance parameters remain open.
+- [ ] Internal dungeon geometry, exact water-source connections, and tremor mechanism remain open.
+- [ ] Final release decision remains **NOT PASSED / HOLD** per the author instruction. This regression is not release authorization; Chapters 21–40 remain frozen.
