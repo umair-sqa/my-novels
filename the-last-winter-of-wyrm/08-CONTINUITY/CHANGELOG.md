@@ -70,3 +70,7 @@
 
 
 | 2026-12-09 | Chapter 10 water-flow state reconciliation | Corrected the combined Chapters 2–20 state from an unqualified “restore water flow” to “partly restoring the flow; the inflow remains narrowed,” matching the Cinderfall dungeon register's explicit partial-restoration record | CONTINUITY CORRECTION | Preserve the narrowed inflow and do not imply the lower pool returned to its former level; no new hydrological source or connection is inferred |
+
+
+| 2026-12-09 | Current-main Chapters 11–20 manuscript regression | Re-fetched and checked the ten revised opening manuscripts against the current canon, state, timeline, continuity, ecology, growth/flight, and review references; recorded chapter-level regression and remaining watchpoints in Section 20 | REGRESSION REVIEW | No new confirmed contradiction; preserve the 3,000-year minimum, unknown biology/geology, and current NOT PASSED / HOLD; no Chapters 21–40 authorized |
+| 2026-12-09 | Chapter directory index quarantine clarification | Replaced stale repeated “Current active manuscript endpoint” labels for Chapters 27–33 with quarantined continuation snapshots and labelled Chapter 34 as the latest existing quarantined manuscript file; added explicit gate/quarantine header | DOCUMENTATION / PRODUCTION-GATE CLARIFICATION | Preserve all chapter files and summaries; individual chapter acceptance is not production authorization; first-twenty gate remains NOT PASSED / HOLD |
