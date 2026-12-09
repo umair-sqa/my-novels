@@ -94,7 +94,7 @@ The mother held her position.
 
 The hatchlings did not move.
 
-Water dripped from the shelf. The smallest remained behind the stone spur, only its eyes and the narrow tip of its snout visible. The broad-snout stood with its belly low and its injured forefoot tucked close. The protagonist's chest moved too quickly. Her mouth tasted of pool water.
+Water dripped from the shelf. The smallest remained behind the stone spur, only its eyes and the narrow tip of its snout visible. The broad-snout stood with its belly low, water running from its chest and jaw. The protagonist's chest moved too quickly. Her mouth tasted of pool water.
 
 The mother turned.
 
