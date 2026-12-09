@@ -1,5 +1,14 @@
+# Timeline and Chronology Register
 
+## Canon and authorization boundary
 
+**Active authorized manuscript chronology:** Chapters 1–20, ending in CR 623 at approximately age eleven. This is the only current narrative endpoint approved for continuity and future planning.
+
+**Quarantined continuation-artifact chronology:** The Chapter 21–34 entries below are retained solely to preserve the provenance and auditability of existing repository artifacts. They are not authorized story chronology, must not be canon-promoted, and must not be used to advance the active timeline while the first-twenty gate is NOT PASSED / HOLD. Their presence here records what those files contain, not approval of their events.
+
+For active planning, use the Chapter 20 endpoint and the independent-range handoff brief. Do not draft, revise, import, or re-sequence Chapters 21–40 until the review, blueprint, combined chapter-state record, and expansion status all carry a matching release decision.
+
+## Quarantined continuation-artifact chronology — Chapters 21–34 (audit only)
 | CR 623, after the local wind shift in Chapter 26 | ~11 | Protagonist approaches slab refuge with wind carrying her scent away; observes low-bodied animal use a narrow seam, fails to intercept it, and withdraws rather than force the rock. Drinks from the visible runnel and returns to temporary overhang; no prey captured or topology connection established | 27 |
 
 ## Current chronology endpoint — Chapter 27
@@ -52,6 +61,10 @@ The protagonist remains at the temporary overhang on the lower western escarpmen
 ## Current chronology endpoint — Chapter 34
 
 The protagonist remains at the temporary overhang on the lower western escarpment shelf. After the Chapter 32 shower, she reaches the previously used runnel pocket by the known wall-side route. Flow is faster than remembered and initially carries visible grit; she waits until the visible cloudiness thins, then drinks several mouthfuls. This is one observed post-rain use, not proof of safe or potable water, source, or long-term reliability. An isolated click is heard above the shelf, source unknown. No new food is acquired in Chapter 34; the two earlier very small independent-range feedings are recorded in Chapters 28 and 33 and neither establishes a dependable supply. No injury, new capability, den, or defended territory is established.
+## Active authorized chronology anchors — Chapters 1–20 (manuscript facts)
+
+The following anchors define the current authorized opening. They do not validate or incorporate the quarantined continuation-artifact entries above.
+
 ## First-twenty chronology anchors — 2026-12-09
 
 | Period | Age / chapter | Confirmed event | Boundary / unknown |
