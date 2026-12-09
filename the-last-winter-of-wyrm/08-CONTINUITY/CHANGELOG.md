@@ -104,3 +104,5 @@
 
 
 | 2026-12-09 | Chapter 0014 focused ending refinement | Replaced the aphoristic “wound closed / passage not wider” ending with a concrete image of broad-snout following the wider route close to the wall after its forefoot bite heals | PROSE REVISION / ACCEPTED | Preserve the Chapter 5 scrape versus Chapter 14 bite distinction and the sibling's changed approach; no state/timeline change; first-twenty gate remains NOT PASSED / HOLD |
+
+| 2026-12-10 | Chapter 6 prey-state completeness (F20-20) | Corrected the combined Chapters 2–20 state to include both the small crustacean and later small fish captured and eaten in Chapter 6 | CONTINUITY STATE CORRECTION | Record only the two observed captures; do not infer reliable fishing, prey abundance, food sufficiency, or independent hunting competence; first-twenty gate remains NOT PASSED / HOLD |
