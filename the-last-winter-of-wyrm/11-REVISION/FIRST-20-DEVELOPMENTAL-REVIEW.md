@@ -555,3 +555,20 @@ No new confirmed material continuity contradiction was found in the targeted Cha
 5. Preserve the 3,000-year minimum, four-limbed anatomy, assisted-glide-only Chapter 17 evidence, and open reproductive/father questions.
 
 **FIRST-TWENTY OPERATIONAL GATE: NOT PASSED / HOLD.** F20-12 closes a cross-reference and model-status contradiction only. It does not complete the revised dragon energy model or release Chapters 21–40.
+
+
+## 21. Cinderfall carrying-capacity claim precision — 2026-12-09
+
+**Finding F20-13 — Model-status overstatement**
+
+- **Type:** Worldbuilding / ecology
+- **Severity:** Low
+- **Evidence:** Confirmed
+- **Location:** `25-CINDERFALL-CARRYING-CAPACITY.md`, Section 10
+- **Observed evidence:** Sections 4–7 correctly state that the listed non-dragon demand is only an arithmetic subtotal, that dragon demand is excluded, and that dragon-inclusive carrying capacity is NOT VALIDATED. Section 10 nevertheless called the model “internally balanced at the level required for story planning.”
+- **Why it matters:** The broad claim could be read as validating the entire predator-prey system, contradicting the document's explicit limitations and inviting later drafts to treat Cinderfall as a proven viable ecosystem.
+- **Correction:** Replaced the broad claim with a precise statement: only the non-dragon subtotal is arithmetically reconciled against provisional production and reserve assumptions; the full ecosystem is not internally balanced or validated. No population estimate or manuscript event was changed.
+- **Dependencies:** Carrying-capacity sections 4–7; fauna life-history reference; F20-11 nursery sufficiency; F20-12 retirement of legacy dragon demand.
+- **Regression:** Future references must not call Cinderfall balanced, viable, or dragon-inclusive until dragon energy demand, age structure, migration, prey replacement, scavenger demand, and uncertainty are modelled and stress-tested.
+
+**Disposition:** Documentation contradiction corrected. Dragon-inclusive carrying capacity remains OPEN. First-twenty gate remains NOT PASSED / HOLD; no continuation authorization is implied.
