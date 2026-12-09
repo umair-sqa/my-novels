@@ -572,3 +572,20 @@ No new confirmed material continuity contradiction was found in the targeted Cha
 - **Regression:** Future references must not call Cinderfall balanced, viable, or dragon-inclusive until dragon energy demand, age structure, migration, prey replacement, scavenger demand, and uncertainty are modelled and stress-tested.
 
 **Disposition:** Documentation contradiction corrected. Dragon-inclusive carrying capacity remains OPEN. First-twenty gate remains NOT PASSED / HOLD; no continuation authorization is implied.
+
+
+## 22. Stale dragon territorial-density rule in species reference — 2026-12-09
+
+**Finding F20-14 — Superseded density assumption remained operational**
+
+- **Type:** Worldbuilding / ecology / continuity governance
+- **Severity:** Medium
+- **Evidence:** Confirmed
+- **Location:** `20-DRAGON-SPECIES-AND-LIFE-CYCLE.md`, Section 7
+- **Observed evidence:** The current Cinderfall carrying-capacity reference and F20-12 explicitly retire the former 900–1,500 km² mature-dragon density rule because it depended on the superseded 180-year energy model. Section 7 of the species/life-cycle reference still called that density “selected planning” and described the protagonist's 900 km² range as modelled, allowing the obsolete assumption to re-enter future planning.
+- **Why it matters:** Territory size and adult density determine prey demand, overlap, migration, and the plausibility of neighboring dragons. Retaining the stale figure as selected planning undermines the corrected carrying-capacity model and could silently constrain later arcs.
+- **Correction:** Reclassified dragon density as OPEN. The 900 km² figure is permitted only as an unvalidated legacy geographic envelope, not a biological territory, viable range, or density result. A mature-territory model must follow the revised energy and prey-accessibility model.
+- **Dependencies:** Story Book; Dragon Biology; juvenile growth/flight reconciliation; Cinderfall carrying-capacity reference; non-dragon prey/demand assumptions; independent-range planning.
+- **Regression:** Search all operational references for “900–1,500 km²,” “one mature dragon,” and claims that the 900 km² envelope is validated. Preserve historical records but prevent them from governing new drafting. Do not infer Chapter 20 food shortage or alter the dispersal motive.
+
+**Disposition:** Species-reference contradiction corrected. Numerical dragon density and territory size remain OPEN. First-twenty gate remains NOT PASSED / HOLD; no continuation authorization is implied.
