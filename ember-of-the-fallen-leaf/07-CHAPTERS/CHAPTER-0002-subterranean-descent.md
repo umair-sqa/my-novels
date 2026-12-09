@@ -198,6 +198,8 @@ Ren looked at Naruto. The blond shinobi's face had lost some of its anger. What 
 
 Ren's fingers tightened. "I am his kinsman."
 
+There were two of them, as far as Ren knew. Two names where there should have been a clan. He had treated that fact as an answer in itself. Sasuke was making him see it was only a fact.
+
 "That doesn't mean you get to decide for him."
 
 The chain at Sasuke's wrist shifted against the dais.
