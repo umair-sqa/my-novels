@@ -174,10 +174,4 @@ When the mother returned, she did not lie down in the hollow. She settled beside
 
 The broad-snout pressed against her foreleg. The smallest curled against the protagonist. She allowed it.
 
-The warmth beneath the stone was shared by all three, though not evenly. The mother’s body held the cold away. The broad-snout occupied too much space. The smallest found the gaps. The protagonist learned where to place her feet and how to turn without losing the warmth she had found.
-
-By the end of the seventh day, she no longer fought for the centre every time.
-
-Not because she had stopped wanting it.
-
-Because she had begun to recognise the shapes that belonged beside her.
+The next time the mother rose, the protagonist still watched the centre of the hollow. She wanted it. When the broad-snout settled there first, she started to push beneath its chest—then stopped. The narrow space beside its flank was warm enough, and the smallest was already curling into it. She lowered herself there, keeping one forefoot against the broad-snout so it could not roll across her. The centre remained out of reach. She slept anyway.
