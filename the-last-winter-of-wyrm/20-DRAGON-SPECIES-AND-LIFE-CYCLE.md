@@ -115,9 +115,9 @@ Egg development depends on temperature, moisture, oxygen exchange, and maternal 
 
 ## 7. Territory and population density
 
-The selected planning density is one mature dragon per approximately **900–1,500 km² of productive mixed habitat**. The protagonist's Cinderfall hunting range is modelled at 900 km².
+**Dragon density is OPEN.** The former planning rule of one mature dragon per approximately 900–1,500 km², and the use of a 900 km² Cinderfall hunting range as a validated biological territory, are retired as operational assumptions because they were derived from the superseded 180-year energy model. The 900 km² figure may remain on legacy planning maps as an unvalidated geographic envelope only; it does not establish territory size, prey sufficiency, or population density.
 
-A dragon defends a core den and key resources, not every point in its range. Outer hunting routes may overlap with another dragon's routes. Adult density is extremely low. The population model is documented in [25 — Cinderfall Carrying Capacity](25-CINDERFALL-CARRYING-CAPACITY.md).
+A dragon is expected to defend a core den and key resources rather than every point in a range, but the extent, overlap, and spacing of mature territories require the revised multi-millennial energy, prey-accessibility, seasonal reserve, and movement model. Do not quote a numerical density or infer that the Cinderfall catchment supports one adult dragon until those dependencies are resolved. See [25 — Cinderfall Carrying Capacity](25-CINDERFALL-CARRYING-CAPACITY.md).
 
 ## 8. Mortality and senescence
 
