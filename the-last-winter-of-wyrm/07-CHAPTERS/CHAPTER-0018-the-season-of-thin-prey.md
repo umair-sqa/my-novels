@@ -4,13 +4,13 @@
 - **Dragon age:** About ten years
 - **POV:** Close third-person, limited to the protagonist
 - **Location:** Outer hunting grounds and family territory
-- **Revision:** Family-childhood rebuild, pass 1
+- **Revision:** Developmental revision — pass 2
 
 ---
 
 The prey moved away from the warm galleries.
 
-The small grazers that had fed near the inner streambed were gone. Their tracks led toward the upper passages, where colder air entered through cracks in the mountain. The fish had thinned in the lower pool. Even the beetles beneath the pale growths were harder to find.
+The small grazers that fed near the inner streambed were gone. Their tracks led toward the upper passages, where colder air entered through cracks in the mountain. Fish had thinned in the lower pool. Even the beetles beneath the pale growths were harder to find.
 
 The mother changed the hunting route.
 
@@ -22,28 +22,38 @@ It was larger than the ones the hatchlings had caught before. Its body was low a
 
 The burrower sensed them and bolted.
 
-The broad-snout lunged too soon. The animal turned and struck its shoulder. The sibling stumbled. The smallest darted behind a stone spur, cutting off the burrower's easiest escape.
+The broad-snout lunged too soon. The animal turned and struck its shoulder. The sibling stumbled, claws scraping across the floor. The smallest darted behind a stone spur, cutting off the burrower's easiest escape.
 
 The protagonist saw the opening.
 
-She crossed the chamber and struck at the animal's hindleg. Her teeth caught only loose hide, but the burrower turned away from the broad-snout. The mother reached it before it could enter a narrow crack.
+She crossed the chamber and struck at the animal's hindleg. Her teeth caught only loose hide. The burrower turned away from the broad-snout, giving the mother room to close the distance.
+
+The mother reached it before it could enter a narrow crack.
 
 The hunt ended quickly.
 
-The mother did not feed at once. She stood over the carcass, breathing hard. The young gathered, but she held them back until she had inspected the chamber and the passages beyond.
+She did not feed at once. She stood over the carcass, breathing hard. The young gathered, but she held them back until she had inspected the chamber and the passages beyond. Her gaze lingered on the crack where the burrower had nearly escaped.
 
-The burrower was enough for one meal, not several days.
+The animal was enough for one meal, not several days.
 
 The mother divided it. The broad-snout received the largest piece, though it had taken the hardest blow. The smallest ate slowly. The protagonist pulled at the tougher hide and worked until she freed a strip of meat.
+
+The mother shifted her weight. Her injured forelimb—the one with the lifted scale from the pale-maned intruder—rested more lightly against the ground. The scale had darkened and flattened, but the skin around it still pulled when she braced against the carcass. She changed position before tearing another piece.
+
+The protagonist watched the movement. The wound had not stopped the mother from hunting, but it had not vanished either.
 
 They carried what remained toward the nest.
 
 On the return route, the mother stopped at a fork. One passage led back to the familiar warm chambers. The other climbed toward the upper galleries where the prey had gone.
 
-She looked at the young, then took the higher route.
+She tested the air along the higher route. The scent of cold stone and distant animals moved down it. Then she started upward.
 
 The protagonist followed without waiting.
 
-The broad-snout came after her. The smallest hesitated, then hurried to catch up.
+The broad-snout came after her. The smallest hesitated at the fork, looking toward the warm passage. The mother paused. She did not call again. She waited until the smallest hurried to catch up.
 
-Behind them, the old route cooled in the dark. The family range was changing, and the young were being asked to change with it.
+Behind them, the old route cooled in the dark.
+
+The protagonist glanced back once. The familiar gallery still smelled of home, but the prey scent was fading there. Ahead, the upper passage held new tracks and unfamiliar air.
+
+The family range was changing. The mother had chosen to follow the food rather than wait for it to return.
