@@ -90,7 +90,7 @@ The first formula flickered.
 
 Behind him, Naruto took a step.
 
-"Hey. Whatever you're planning, stop."
+"Hey, stop!"
 
 Ren kept his palm in place.
 
@@ -136,21 +136,17 @@ Two shadow clones appeared at the broken entrance. One moved between Ren and the
 
 Ren barely registered them.
 
-"Stand up," he said. "I'm getting you out."
+"Come on, let's get you out of here."
 
 Sasuke did not move.
 
-Ren waited. The chains should have fallen. Sasuke should have risen. The door should have been behind them, the way out open.
+For a moment, he only stared at Ren. His head tilted slightly, as though trying to make sense of what he was seeing beneath the dust and fading light.
 
-Instead, Sasuke spoke.
+"Wait..... who are you?"
 
-"Stop."
+Ren stopped.
 
-The word was quiet enough that Ren almost mistook it for a breath.
-
-"What?"
-
-"Put out your fire."
+"Sasuke, it's me. Ren Uchiha."
 
 Ren looked at the Flame Cloak around his shoulders. It wavered in the disturbed air.
 
