@@ -32,40 +32,6 @@ Sakura folded her arms. "You are not in charge of the menu."
 
 Ren listened. He was still learning which parts of Naruto's conversation required an answer and which only required him to let the story finish.
 
-At the edge of the market street, Naruto slowed.
-
-"So, what now?"
-
-Sasuke looked toward the eastern quarter.
-
-"The district."
-
-Naruto's expression fell slightly. "You really don't know how to take a day off."
-
-"I've had enough days off."
-
-"You've had days in a cell."
-
-"Those were not days off."
-
-Naruto looked at Ren, as if asking him to intervene.
-
-Ren considered it. "The district will still be there tomorrow."
-
-Sasuke glanced at him.
-
-Ren amended, "But I suppose you want to see it."
-
-"I want to see what has changed."
-
-Naruto sighed. "Fine. But if we're going there, we're bringing food. I'm not eating another meal in that hospital."
-
-Sakura folded her arms. "You are not in charge of the menu."
-
-"Nobody said I was."
-
-"You were about to."
-
 ***
 
 The district gate stood open.
