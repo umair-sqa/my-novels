@@ -95,3 +95,15 @@
 - Water quality, potability, source, full course, dry-interval reliability, and seasonal persistence remain unknown.
 - No injury, new movement capability, den, or defended territory is established.
 - Full state: 08-CONTINUITY/CHAPTER-0034-STATE.md; review: 11-REVISION/CHAPTER-0034-REVIEW.md.
+## First-twenty foundation reconciliation — 2026-12-09
+
+- **Chapter 1 intruder:** A low, pale, long-snouted creature with visible eyes is glimpsed at the far passage. The mother repels it. It remains unidentified; its motive and any later identity are unknown. This is a visible encounter, not merely an unexplained sound or small movement.
+- **Third hatchling:** Chapter 1 ends while the third egg is cracking. Chapter 2 establishes three hatchlings during the first-days interval. Exact emergence time is not shown and remains unknown; do not assign a precise hour or biological cause.
+- **Broad-snout, Chapter 5:** A shallow nose scratch and raised/scraped forefoot are recorded. Chapter 7's tucked forefoot is consistent with this same earlier scrape; no persistent disability is established.
+- **Broad-snout, Chapter 14:** A later shallow forefoot bite from the burrower is a separate injury, with recovery over several days. Do not merge it with the Chapter 5 scrape.
+- **Mother, Chapter 15:** A lifted scale on one forelimb is tender at Chapter 15's exit. Chapter 16 subsequently establishes closure with a pale lifted edge; Chapters 17–20 retain the mark without an observed limp or functional limitation.
+- **Protagonist, Chapters 16–17:** The Chapter 16 foreleg impact and Chapter 17 hip impact are separate events. The hip pain eases and is not persistent at Chapter 20.
+- **Chapter 17 flight:** Repeated short assisted glides occur only when rising air fills both membranes. No powered flight, hovering, long-distance flight, or reliable calm-air takeoff is established.
+- **Chapter 20 exit:** The small animal is observed but not caught. The protagonist drinks once from the narrow runnel and rests beneath a temporary overhang. No reliable food supply, potable water, permanent den, defended territory, or independent large-prey capability is established.
+
+These are manuscript-backed state anchors, not new biological, taxonomic, geological, or reproductive canon.
