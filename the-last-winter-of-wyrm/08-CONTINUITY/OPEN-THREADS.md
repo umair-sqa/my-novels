@@ -110,3 +110,11 @@ The Chapter 31 review's stated Storytelling Bible retrieval limitation was cause
 |---|---|---|---|
 | Three-hatchling nursery food budget | Chapters 1–2 establish three hatchlings. The 180–250 kg/year small-fauna estimate and earlier per-hatchling intake estimate do not establish the accessible family food budget; maternal prey deliveries and competition are unquantified | Rebuild the nursery budget for three growing hatchlings, separate cave production from maternal foraging, validate hatchling energy needs against revised dragon physiology, and preserve seasonal/competition uncertainty | OPEN / ECOLOGICAL DEPENDENCY |
 | Legacy surface-exit rationale | Older references said nursery production supports one hatchling and implied a required move to surface by age three; this is not supported by the current family-childhood manuscript | Do not use the old one-hatchling claim, orphaning premise, or age-three surface-exit rationale. Reassess only after a supported family-level budget exists | SUPERSEDED / DO NOT USE |
+
+
+## Dragon-inclusive Cinderfall carrying capacity — 2026-12-09
+
+| Thread | Latest evidence | Required next work | Status |
+|---|---|---|---|
+| Dragon-inclusive carrying capacity | The former 4.2 kg/day adult intake, 1.53 t/year food share, and 900–1,500 km² density rule in the Cinderfall model depended on the superseded 180-year energy schedule | Build the revised multi-millennial dragon energy model first; then recompute adult/juvenile demand, prey share, kill frequency, seasonal reserve needs, and defensible range density. Keep non-dragon prey/demand arithmetic separate and provisional | OPEN / MODEL DEPENDENCY |
+| Non-dragon Cinderfall demand subtotal | Current model arithmetic gives 17,837 kg/year against approximately 36,965 kg/year gross edible production under fictional planning inputs | Treat the ratio as an accounting screen only; validate age structure, migration, prey accessibility, uncounted consumers, and harvest assumptions before calling the region viable | OPEN / PROVISIONAL MODEL |
