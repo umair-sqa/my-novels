@@ -81,3 +81,10 @@ Next work should not repeat the same runnel visit immediately. Advance a materia
 The opening establishes a living mother and three hatchlings. The old statement that the 180–250 kg/year nursery small-fauna estimate supports one hatchling, together with a mandatory surface transition by age three, is not a valid current family-level conclusion. The accessible share, other cave consumers, maternal prey deliveries, seasonal variation, and revised hatchling energy requirements are not quantified. The region and fauna references now mark family-level nursery sufficiency as OPEN. This is a worldbuilding dependency, not a reason to alter Chapters 1–20 or invent starvation, parental death, or a nest catastrophe.
 
 **First-twenty gate remains NOT PASSED / HOLD.** No continuation drafting or import is authorized.
+
+
+## F20-12 model dependency — 2026-12-09
+
+The Cinderfall carrying-capacity reference has been corrected to exclude the retired 180-year adult-dragon intake, diet allocation, and numerical territorial-density rule. The non-dragon accounting subtotal remains provisional; dragon-inclusive carrying capacity is OPEN pending the revised multi-millennial growth/energy model. This correction does not establish a food shortage in the opening, change the Chapter 20 dispersal motive, or alter any manuscript event.
+
+**FIRST-TWENTY GATE: NOT PASSED / HOLD.** This remediation does not release Chapters 21–40. Chapters 21–34 remain quarantined continuation artifacts.
