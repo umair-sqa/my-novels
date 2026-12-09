@@ -49,6 +49,6 @@ The production estimate is not a measured yield, and the accessible share, compe
 
 ## 5. Population model links
 
-Use the companion [Cinderfall Carrying Capacity model](25-CINDERFALL-CARRYING-CAPACITY.md) for standing population estimates and annual biomass production. Use [Dragon Growth and Energy Budget](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md) for the protagonist's changing requirements.
+Use the companion [Cinderfall Carrying Capacity model](25-CINDERFALL-CARRYING-CAPACITY.md) for provisional standing-population estimates and the explicitly non-dragon annual biomass subtotal. Do **not** use [Dragon Growth and Energy Budget](26-DRAGON-GROWTH-AND-ENERGY-BUDGET.md) for current dragon requirements; it is a superseded 180-year model. For dragon development, use [Dragon Biology](04-DRAGON-BIOLOGY.md) and [Juvenile Growth and Flight Reconciliation](11-REVISION/JUVENILE-GROWTH-AND-FLIGHT-RECONCILIATION.md), while numerical energy needs remain OPEN.
 
 The population counts are not fixed annual census values. Seasonal births, deaths, migration, and weather cause normal fluctuations. Do not imply that the same number of animals occupies every habitat every month.
