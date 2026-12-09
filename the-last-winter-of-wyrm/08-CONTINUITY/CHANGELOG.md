@@ -93,3 +93,6 @@
 
 
 | 2026-12-09 | Chronology snapshot forward-reference correction — Chapters 28–32 | Removed later Chapter 33 feeding knowledge from the Chapter 28 timeline endpoint and Chapter 29–32 open-thread snapshots; each historical snapshot now records only feedings established by that point | CONTINUITY / CHRONOLOGY CORRECTION | Preserve strict sequence knowledge; Chapter 33 remains recorded at its own entry and later snapshots may reference it |
+
+
+| 2026-12-09 | Timeline authorization-boundary clarification | Added an explicit distinction between the active authorized Chapters 1–20 chronology and the retained Chapters 21–34 continuation-artifact entries; the latter remain audit-only while the first-twenty gate is NOT PASSED / HOLD | CONTINUITY GOVERNANCE CORRECTION | Use Chapter 20 as the only active narrative endpoint; do not treat timeline presence as chapter authorization or canon promotion |
