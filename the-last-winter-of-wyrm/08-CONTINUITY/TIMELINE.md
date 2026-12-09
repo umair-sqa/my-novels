@@ -52,3 +52,19 @@ The protagonist remains at the temporary overhang on the lower western escarpmen
 ## Current chronology endpoint — Chapter 34
 
 The protagonist remains at the temporary overhang on the lower western escarpment shelf. After the Chapter 32 shower, she reaches the previously used runnel pocket by the known wall-side route. Flow is faster than remembered and initially carries visible grit; she waits until the visible cloudiness thins, then drinks several mouthfuls. This is one observed post-rain use, not proof of safe or potable water, source, or long-term reliability. An isolated click is heard above the shelf, source unknown. No new food is acquired in Chapter 34; the two earlier very small independent-range feedings are recorded in Chapters 28 and 33 and neither establishes a dependable supply. No injury, new capability, den, or defended territory is established.
+## First-twenty chronology anchors — 2026-12-09
+
+| Period | Age / chapter | Confirmed event | Boundary / unknown |
+|---|---|---|---|
+| CR 612, late thaw | Hatching / Ch. 1 | Protagonist hatches in occupied family nest; second sibling hatches shortly after; third egg is still cracking at chapter end | Third hatchling's exact emergence moment is not shown |
+| CR 612, days 1–3 | Ch. 2 | Three hatchlings are established; the third egg has opened during the interval | Do not infer an exact hour, mechanism, or additional clutch biology |
+| CR 612, about two months | Ch. 5 | Broad-snout returns with a shallow nose scratch and raised/scraped forefoot after testing a passage | No persistent disability established |
+| CR 612, about five months | Ch. 7 | Broad-snout's forefoot remains tucked close, consistent with the Chapter 5 scrape | No new Chapter 7 hatchling injury |
+| CR 618 | About six years / Ch. 14 | Broad-snout receives a separate shallow forefoot bite from a burrower | Distinct from Chapter 5 scrape; recovery occurs over several days |
+| CR 619 | About seven years / Ch. 15 | Mother receives a tender lifted scale on one forelimb while defending the outer gallery | Injury remains tender at Chapter 15 exit |
+| CR 620 | About eight years / Ch. 16 | Mother's wound is closed, leaving a pale lifted edge; protagonist is struck in the foreleg during the coordinated hunt | No persistent functional loss observed |
+| CR 621 | About nine years / Ch. 17 | Protagonist makes repeated short assisted glides using rising air; first uncontrolled fall causes temporary hip pain | Powered flight and calm-air takeoff not established |
+| CR 622 | About ten and a half / Ch. 19 | Broad-snout disperses through the left-hand route after detecting an unidentified distant dragon scent | Other dragon's identity, motive, and return remain unknown |
+| CR 623 | About eleven / Ch. 20 | Mother escorts protagonist to western escarpment; protagonist observes but does not catch small prey, drinks once from a narrow runnel, and rests beneath a temporary overhang | No reliable food/water, permanent den, defended territory, or independent large-prey kill established |
+
+The Chapter 20 condition remains the only valid starting state for any future independent-range planning. The chronology above records manuscript events only; it does not define numerical growth or reproductive milestones.
