@@ -3,13 +3,14 @@
 - **Folder:** `ember-of-the-fallen-leaf`
 - **Status:** DRAFTING
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** The active `07-CHAPTERS/` directory contains the expanded 29-chapter sequence. Chapter 1 remains approved and unchanged; Chapters 3–4 are author-approved. Chapter 2 v0.3 is author-approved but the branch still contains stale v0.2 pending exact synchronization. Chapters 5–29 are expanded-sequence author-review drafts and remain unapproved. The earlier v0.4 Chapters 5–20 are preserved in the archive. Nothing has been merged into `main`.
+- **Current manuscript:** The active `07-CHAPTERS/` directory contains the expanded 29-chapter sequence. Chapter 1 remains approved and unchanged; Chapters 3–4 are author-approved. The previously author-approved Chapter 2 v0.3 text was lost from the chat and could not be recovered. The stale v0.2 branch manuscript has been replaced with a reconstructed v0.4 candidate, which is **not approved** and requires author review. Chapters 5–29 are expanded-sequence author-review drafts and remain unapproved. The earlier v0.4 Chapters 5–20 are preserved in the archive. Nothing has been merged into `main`.
 - **Draft quality status:** The 29-chapter sequence has been structurally installed and mechanically checked for numbering, titles, em dashes, and pause punctuation. Chapters 5–29 remain unapproved. Chapter 17 has a v0.6 revision; other expanded chapters are v0.5. The full manuscript still needs a continuous developmental, character/relationship, prose, and serial-readiness review.
 - **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
 
 ## Project files
 
 - [Approved Chapter 1](07-CHAPTERS/CHAPTER-0001-the-stray-spark.md)
+- [Chapter 2 reconstruction candidate v0.4](07-CHAPTERS/CHAPTER-0002-subterranean-descent.md)
 - [Approved Chapter 3](07-CHAPTERS/CHAPTER-0003-fire-and-lightning.md)
 - [Approved Chapter 4](07-CHAPTERS/CHAPTER-0004-the-truth-of-the-night.md)
 - [Expanded 29-Chapter Architecture v0.1](11-REVISION/CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.1.md)
@@ -44,4 +45,4 @@ Use the [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book) and 
 
 ## Migration notes
 
-The active Chapter 1 is the author-approved version and remains unchanged. Chapters 3–4 are also author-approved and synced. Chapter 2 v0.3 has been approved in conversation, but its exact text still needs to replace the stale v0.2 repository copy. Chapters 5–20 v0.4 are historical, unapproved source drafts preserved under `10-ARCHIVE/CH05-20-V0.4/`. Their content has been selectively remapped into the active expanded sequence; Chapter 20 was rewritten to separate later rehabilitation from the first month. The nine inserted chapters are integrated in `07-CHAPTERS/`; their staging copies remain in the revision directory. The expanded 29-chapter integration review is recorded in `11-REVISION/CH01-29-INTEGRATION-REVIEW-v0.1.md`. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
+The active Chapter 1 is the author-approved version and remains unchanged. Chapters 3–4 are also author-approved and synced. The earlier Chapter 2 v0.3 approval is recorded in the project history, but its exact prose could not be recovered. At the author's direction, the stale v0.2 branch copy was rewritten as a v0.4 reconstruction candidate. This candidate uses the recoverable v0.2 manuscript as source material and preserves the author's accepted Naruto dialogue, but it is not a reproduction of the missing v0.3 and is not approved. Chapters 5–20 v0.4 are historical, unapproved source drafts preserved under `10-ARCHIVE/CH05-20-V0.4/`. Their content has been selectively remapped into the active expanded sequence; Chapter 20 was rewritten to separate later rehabilitation from the first month. The nine inserted chapters are integrated in `07-CHAPTERS/`; their staging copies remain in the revision directory. The expanded 29-chapter integration review is recorded in `11-REVISION/CH01-29-INTEGRATION-REVIEW-v0.1.md`. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
