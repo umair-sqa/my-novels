@@ -107,3 +107,10 @@ The current Cinderfall family has three hatchlings. The earlier regional claim t
 The dragon-specific numerical model in the old Phase 2 register is now explicitly historical/superseded; non-dragon food-web and fauna planning material remains a working reference. This does not change manuscript events or canon beyond removing unsupported inferences.
 
 **Operational gate remains NOT PASSED / HOLD.** No Chapters 21–40 are authorized.
+
+
+## Dragon-inclusive carrying-capacity reconciliation — 2026-12-09
+
+The 25-Cinderfall model still used the retired 180-year dragon intake (4.2 kg/day / 1,533 kg/year), diet shares, and 900–1,500 km² density rule. These are not current canon. The model now presents the non-dragon demand subtotal separately (17,837 kg/year under provisional fictional inputs) and labels dragon-inclusive carrying capacity, dragon food share, kill frequency, and territorial density OPEN pending a revised multi-millennial energy model. The 28-fauna reference no longer directs readers to the superseded 26 energy-budget file as current dragon authority.
+
+This is a reference-model correction only. It does not infer food shortage in Chapters 1–20, change the Chapter 20 dispersal motive, validate the 900 km² range envelope, or authorize continuation. **Operational gate remains NOT PASSED / HOLD.**
