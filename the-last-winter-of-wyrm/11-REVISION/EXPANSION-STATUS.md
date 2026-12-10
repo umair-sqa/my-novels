@@ -1,4 +1,9 @@
-# Continuation-artifact quarantine and release status
+
+
+## Current continuation authorization — 2026-12-11
+
+**AUTHOR CLEARANCE RECEIVED:** The author explicitly instructed that Chapters 21–34 be made ready. This supersedes the prior blanket quarantine/hold recorded below. Chapters 21–34 have now undergone a sequential continuation audit. Current verdict: **PASS WITH WATCHPOINTS — READY FOR CONTINUATION**. See `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md` for chapter-level findings, the Chapter 30 correction, scope, and remaining design constraints. This is not a publication or market-readiness claim. F20-07, F20-08, and F20-09 remain open and must not be invented.
+# Continuation Release Status — Chapters 1–34
 
 **Current first-twenty gate:** PASS WITH SCOPE RESTRICTIONS, dated 2026-12-11. The decision covers only the existing Chapters 1–20 manuscripts.
 
