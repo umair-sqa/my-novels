@@ -152,3 +152,10 @@ Only after an author-approved restructure:
 **Gate first. Continuation second. Canon integration last.**
 
 No restructuring of Chapters 21–34 should begin while Chapters 1–20 remain under the explicit NOT PASSED / HOLD decision. No audit finding, local review verdict, or branch commit changes the status of quarantined material.
+
+
+## 6. Phase 1 additional check — F20-02 and macro-outline alignment
+
+The first-twenty developmental review records F20-02 as **second pass recorded; quality watchpoints remain**. The earlier 440–460-word figure is superseded by the later measured counts. The 2026-12-10 regression says Chapters 11–20 now stage the major physical decisions more fully, does not impose a word-count target, and specifically finds Chapter 19’s concise dispersal adequately dramatized. Therefore the final gate review must assess scene-level causality, physical staging, emotional consequence, and reader engagement; it must not expand chapters to match a word-count benchmark.
+
+Use `06-FULL-OUTLINE.md` as a provisional macro-outline: Part I ends with dispersal around age eleven; Part II is a longer first-range progression. Chapters 21–34 do not yet demonstrate the full Part II promise, but they are not expected to resolve the entire arc by Chapter 34. This is a planning boundary, not a reason to force plot beats into quarantined material.
