@@ -1,3 +1,8 @@
+
+
+## Consolidated continuation gate — 2026-12-11
+
+**Current scope:** Chapters 1–34. The original first-twenty gate below remains valid only for Chapters 1–20. Following explicit author clearance, Chapters 21–34 were reviewed sequentially against the current manuscripts, chapter reviews and states, Story Book, Dragon Biology, Storytelling Bible, outline, timeline, continuity ledger, open threads, expansion status, and independent-range handoff. **Continuation verdict: PASS WITH WATCHPOINTS — READY FOR CONTINUATION.** One pre-rain knowledge error in Chapter 30 was corrected and its review/state records updated. No other material canon or continuity defect requiring prose changes was found. This does not mean publication-ready or market-validated. See `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`.
 # Chapter Pipeline — Final Release-Readiness Report
 
 **Project:** The Last Winter of Wyrm  
