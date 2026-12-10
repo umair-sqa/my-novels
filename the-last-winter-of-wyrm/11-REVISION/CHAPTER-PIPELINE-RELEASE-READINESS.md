@@ -1,3 +1,11 @@
+## Integrated Chapters 1–34 decision — 2026-12-11
+
+**Unified verdict:** **PASS WITH SCOPE RESTRICTIONS — APPROVED FOR CONTINUED MANUSCRIPT DEVELOPMENT; NOT PUBLICATION-READY.** The active Chapters 1–34 manuscripts have now been reconciled as one sequence. No confirmed critical/high continuity contradiction was found across chronology, family/character states, injuries, anatomy, capabilities, or resource facts. The Chapter 20–21 handoff and Chapter 34 endpoint are consistent. A medium pacing watchpoint remains across Chapters 21–31: several chapters repeat an approach/test/withdraw/return rhythm. The next arc must materially change the survival problem or deepen its consequences. See `11-REVISION/CHAPTERS-01-34-INTEGRATED-RELEASE-AUDIT-2026-12-11.md` for scope, findings, restrictions, and the exact Chapter 34 handoff. No manuscript prose or canon was changed by this integrated audit.
+
+**Interpretation:** Chapters 1–20 retain their PASS WITH SCOPE RESTRICTIONS gate; Chapters 21–34 retain their PASS WITH WATCHPOINTS — READY FOR CONTINUATION gate. The combined decision authorizes continued manuscript development from Chapter 34. It does not certify publication polish, platform fit, or commercial readiness.
+
+---
+
 
 
 ## Consolidated continuation gate — 2026-12-11
