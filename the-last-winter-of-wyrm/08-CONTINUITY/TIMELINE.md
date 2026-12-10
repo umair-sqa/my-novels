@@ -1,14 +1,19 @@
+
+
+## Current authorization boundary — 2026-12-11
+
+The author has explicitly authorized preparation and release review of Chapters 21–34. The former continuation quarantine is superseded. Chapters 21–34 are now part of the approved manuscript chronology following Chapter 20, subject to the scoped **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** gate recorded in `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`. Historical quarantine labels below describe the earlier state only; they no longer govern the active chronology. Open growth/flight, detailed geography/resource reliability, and tremor-mechanism dependencies remain unresolved.
 # Timeline and Chronology Register
 
 ## Canon and authorization boundary
 
-**Active authorized manuscript chronology:** Chapters 1–20, ending in CR 623 at approximately age eleven. This is the only current narrative endpoint approved for continuity and future planning.
+**Historical first-twenty scope:** Chapters 1–20, ending in CR 623 at approximately age eleven. The approved continuation chronology now extends through Chapter 34 under the separate 2026-12-11 gate.
 
 **Quarantined continuation-artifact chronology:** The Chapter 21–34 entries below are retained solely to preserve the provenance and auditability of existing repository artifacts. They are not authorized story chronology and must not be canon-promoted. The 2026-12-11 PASS for Chapters 1–20 does not release or validate these continuation artifacts. Separate explicit author clearance and a continuation-specific gate are required before any of these events can enter active canon.
 
 For future planning, use only the Chapter 20 endpoint and the independent-range handoff brief. The first-twenty PASS does not authorize drafting, revising, importing, or re-sequencing Chapters 21–40. Such work requires separate explicit author direction and a continuation-specific audit and release decision.
 
-## Quarantined continuation-artifact chronology — Chapters 21–34 (audit only)
+## Approved continuation chronology — Chapters 21–34
 | CR 623, after the local wind shift in Chapter 26 | ~11 | Protagonist approaches slab refuge with wind carrying her scent away; observes low-bodied animal use a narrow seam, fails to intercept it, and withdraws rather than force the rock. Drinks from the visible runnel and returns to temporary overhang; no prey captured or topology connection established | 27 |
 
 ## Current chronology endpoint — Chapter 27
