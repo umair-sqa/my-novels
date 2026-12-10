@@ -12,7 +12,7 @@
 **Audit date:** 2026-12-11  
 **Target range:** Existing Chapters 1–20  
 **Final gate:** **PASS WITH SCOPE RESTRICTIONS**  
-**Continuation status:** Chapters 21–34 remain quarantined; not promoted or revised.
+**Continuation status at this report's original first-twenty audit:** Not yet assessed; a separate 2026-12-11 continuation gate now covers Chapters 21–34.
 
 ## 1. Lifecycle execution
 
