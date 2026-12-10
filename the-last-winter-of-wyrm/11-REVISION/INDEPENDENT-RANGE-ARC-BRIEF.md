@@ -1,3 +1,8 @@
+
+
+## Updated authorization — 2026-12-11
+
+The author has explicitly authorized Chapters 21–34 to be prepared and made ready. The previous NOT PASSED / HOLD wording below is historical and superseded for this range by the continuation-specific **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** gate. Chapters 21–34 are now the approved continuation sequence after Chapter 20. Their events are established manuscript facts for this branch; unknown fauna, water reliability, topology, and shelter safety remain unknown. See `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`.
 # Independent-Range Arc — Chapter 20 Handoff
 
 **Status:** Planning brief; no future events are canon
