@@ -66,9 +66,9 @@ The protagonist remains at the temporary overhang on the lower western escarpmen
 ## Current chronology endpoint — Chapter 34
 
 The protagonist remains at the temporary overhang on the lower western escarpment shelf. After the Chapter 32 shower, she reaches the previously used runnel pocket by the known wall-side route. Flow is faster than remembered and initially carries visible grit; she waits until the visible cloudiness thins, then drinks several mouthfuls. This is one observed post-rain use, not proof of safe or potable water, source, or long-term reliability. An isolated click is heard above the shelf, source unknown. No new food is acquired in Chapter 34; the two earlier very small independent-range feedings are recorded in Chapters 28 and 33 and neither establishes a dependable supply. No injury, new capability, den, or defended territory is established.
-## Active authorized chronology anchors — Chapters 1–20 (manuscript facts)
+## Historical first-twenty chronology anchors — Chapters 1–20 (manuscript facts)
 
-The following anchors define the current authorized opening. They do not validate or incorporate the quarantined continuation-artifact entries above.
+The following anchors define the first-twenty opening sequence. Chapters 21–34 are separately approved under the continuation gate documented above.
 
 ## First-twenty chronology anchors — 2026-12-09
 
@@ -85,4 +85,4 @@ The following anchors define the current authorized opening. They do not validat
 | CR 622 | About ten and a half / Ch. 19 | Broad-snout disperses through the left-hand route after detecting an unidentified distant dragon scent | Other dragon's identity, motive, and return remain unknown |
 | CR 623 | About eleven / Ch. 20 | Mother escorts protagonist to western escarpment; protagonist observes but does not catch small prey, drinks once from a narrow runnel, and rests beneath a temporary overhang | No reliable food/water, permanent den, defended territory, or independent large-prey kill established |
 
-The Chapter 20 condition remains the only valid starting state for any future independent-range planning. The chronology above records manuscript events only; it does not define numerical growth or reproductive milestones.
+The Chapter 20 condition remains the starting state for the independent-range arc. Chapter 34 is the current continuation endpoint. The chronology records manuscript events only; it does not define numerical growth or reproductive milestones.
