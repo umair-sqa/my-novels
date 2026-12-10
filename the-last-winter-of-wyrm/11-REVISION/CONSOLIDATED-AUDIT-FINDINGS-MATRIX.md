@@ -72,3 +72,15 @@
 ## D. Cross-reference note
 
 The individual chapter reviews for 21–34 frequently record “accepted with watchpoints.” Those are local chapter dispositions. They are subordinate to the controlling quarantine and first-twenty gate. This matrix therefore does not reinterpret any local acceptance as canon promotion or continuation authorization.
+
+
+## E. Regression-status and full-outline reconciliation
+
+| ID | Severity | Reference / evidence | Finding | Disposition |
+|---|---|---|---|---|
+| F20-02 | **Watch** | `FIRST-20-DEVELOPMENTAL-REVIEW.md` Sections 2, 19–20; Ch. 11 lines 11–71; Ch. 13 lines 49–85; Ch. 14 lines 17–71; Ch. 16 lines 27–75; Ch. 17 lines 25–69; Ch. 19 lines 31–63; Ch. 20 lines 27–65 | The older compact-draft concern is not a current word-count defect. The second pass is recorded and the 2026-12-10 regression says major physical decisions are more fully staged; the remaining issue is qualitative scene-level review of causality, emotional consequence, and reader engagement. | Do not pad. The final first-twenty gate review must explicitly accept, revise, or retain the watchpoint based on current scenes. |
+| OUTLINE-01 | **Watch** | `06-FULL-OUTLINE.md`, Part I and Part II; Ch. 20 lines 27–65; Ch. 21–34 manuscripts | The outline is provisional: Part I ends around age eleven with dispersal; Part II is a longer first-range progression toward surface-weather/open-sky learning, costly hunting mistakes, unfamiliar species/competitors, and gradual small-range establishment. The current 21–34 artifacts remain an early resource-access sequence and do not yet demonstrate the full Part II promise. | Not a contradiction and not a licence to force plot beats. Preserve Chapter 20’s limits and keep the continuation quarantined. Any later arc plan must show progression toward the outline’s promise without inventing abilities or canon. |
+| F20-16 | **Minor / resolved** | `08-CONTINUITY/TIMELINE.md`; `EXPANSION-STATUS.md` | The timeline now explicitly identifies Chapters 1–20 as active authorized chronology and Chapters 21–34 as audit-only artifacts. | Treat timeline entries for 21–34 as provenance, not active chronology or canon. |
+| F20-20 | **Minor / resolved** | Ch. 6 lines 77–127 and 159–173; combined state correction recorded 2026-12-10 | Chapter 6 contains both a small crustacean and later fish capture; the combined state omission was corrected. | Keep both captures in the state record; infer neither reliable fishing nor food sufficiency. |
+
+The 2026-12-10 fresh regression reports no new confirmed material contradiction in Chapters 1–20. It is not a new release authorization. The scoped 1–12 and 13–20 reports likewise state that their results do not release the gate. Individual chapter reviews for 21–34 remain local review dispositions subordinate to the quarantine.
