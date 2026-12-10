@@ -7,15 +7,15 @@
 
 **Current first-twenty gate:** PASS WITH SCOPE RESTRICTIONS, dated 2026-12-11. The decision covers only the existing Chapters 1–20 manuscripts.
 
-**Independent continuation quarantine:** Chapters 21–34 and their associated state/review records remain quarantined audit artifacts. Their presence, prior chapter-level reviews, and this first-twenty PASS do not promote them to active canon. Do not revise, import, resequence, or publish those chapters without separate explicit author direction and a continuation-specific gate decision.
+**Continuation gate:** Chapters 21–34 are approved continuation manuscripts under the separate 2026-12-11 **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** decision. Their manuscript events are active for this branch. This is not publication approval.
 
-The Chapter 20 endpoint remains the only valid handoff fact pattern for any future planning: approximately age eleven; an uncaught small animal observed; one drink from a visible runnel; temporary overhang only; no permanent den, defended territory, reliable independent food/water, or independent large-prey capability.
+The Chapter 20 endpoint remains the historical starting handoff for the independent-range sequence. The current continuation endpoint is Chapter 34; see the consolidated audit for its exact exit state.
 
-Open dependencies remain open: numerical multi-millennial growth and flight parameters (F20-07), detailed internal geography and independent-range resource reliability (F20-08), and tremor cause/recurrence (F20-09). These are non-blocking for the completed Chapters 1–20 scope, but no later story event may assume answers that are not yet approved.
+Open dependencies remain open: numerical multi-millennial growth and flight parameters (F20-07), detailed internal geography and independent-range resource reliability (F20-08), and tremor cause/recurrence (F20-09). These remain open for all future drafting; no later story event may assume answers that are not yet approved.
 
 ## Historical operational hold — 2026-12-08
 
-**FIRST-TWENTY GATE: NOT PASSED / HOLD.** The current author instruction explicitly identifies the gate as NOT PASSED. Section 13 of the developmental review and the previous blueprint recorded a historical restricted pass on 2026-12-08, but no current author-approved release supersedes this hold. Do not draft, revise, or import Chapters 21–40 until a fresh consolidated regression and matching final status are recorded in the review, blueprint, batch state, and this file. This hold does not change confirmed canon or erase the documented Chapters 11–20 remediation.
+**HISTORICAL HOLD — 2026-12-08:** This operational hold was superseded by the first-twenty gate dated 2026-12-11 and, for Chapters 21–34, by the separate author-authorized continuation gate dated 2026-12-11. It is retained for audit history only. This hold does not change confirmed canon or erase the documented Chapters 11–20 remediation.
 
 
 
