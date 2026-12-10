@@ -10,8 +10,6 @@ Open dependencies remain open: numerical multi-millennial growth and flight para
 
 ## Historical operational hold — 2026-12-08
 
-## Historical operational hold — 2026-12-08
-
 **FIRST-TWENTY GATE: NOT PASSED / HOLD.** The current author instruction explicitly identifies the gate as NOT PASSED. Section 13 of the developmental review and the previous blueprint recorded a historical restricted pass on 2026-12-08, but no current author-approved release supersedes this hold. Do not draft, revise, or import Chapters 21–40 until a fresh consolidated regression and matching final status are recorded in the review, blueprint, batch state, and this file. This hold does not change confirmed canon or erase the documented Chapters 11–20 remediation.
 
 
