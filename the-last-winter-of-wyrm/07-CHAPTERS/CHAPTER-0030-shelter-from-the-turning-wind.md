@@ -4,7 +4,7 @@
 - **Dragon age:** About eleven years
 - **POV:** Close third-person, limited to the protagonist
 - **Location:** Lower western escarpment shelf, temporary overhang and higher recessed shelf
-- **Revision:** Independent-range survival sequence, developmental draft 1
+- **Revision:** Independent-range survival sequence, developmental draft 2; pre-rain knowledge corrected 2026-12-11
 
 ---
 
