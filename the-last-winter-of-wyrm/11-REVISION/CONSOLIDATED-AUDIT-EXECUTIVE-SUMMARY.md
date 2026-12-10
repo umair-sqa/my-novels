@@ -100,3 +100,12 @@ The branch contains four companion files:
 ## 7. Change-control statement
 
 No manuscript chapter, canon reference, continuity record, prior regression report, or `EXPANSION-STATUS.md` was edited by this audit. No quarantined event was promoted to canon. No chapter was rewritten, re-sequenced, or imported. The branch is documentation-only and is not merged to `main`.
+
+
+## Addendum — outline and first-twenty finding-status reconciliation
+
+The full outline is a **provisional macro-outline**. Part I covers hatching through approximately age eleven and the family-childhood/dispersal movement; Part II, “The First Range,” covers the longer post-dispersal progression toward surface-weather/open-sky learning, costly hunting mistakes, unfamiliar species/competitors, and gradual establishment of a small range. Chapters 21–34 are only quarantined early survival artifacts. Their current content does not establish that the Part II promise has been fulfilled, but this is not a contradiction or a reason to force an unearned territory, powered flight, or predator encounter into the opening mini-arc.
+
+The existing first-twenty developmental review’s F20-02 is now recorded as **SECOND PASS RECORDED; QUALITY WATCHPOINTS REMAIN**. The 2026-12-10 regression confirms that Chapters 11–20 stage their major physical decisions more fully than the earlier compact drafts and expressly rejects arbitrary word-count targets. The remaining requirement is a qualitative final integrated judgment of staging, causality, emotional consequence, and reader engagement—not expansion to match Chapters 1–10 by length. Chapter 19’s concise dispersal is already dramatized through the fork, scent, maternal positioning, contact, departure, and next-day absence.
+
+The 2026-12-10 review also confirms that F20-01 and F20-03–F20-06, F20-10–F20-14, F20-16, F20-18, and F20-20 are reference/state corrections or bounded findings, not new manuscript contradictions. F20-07, F20-08, and F20-09 remain open design dependencies. None changes the current NOT PASSED / HOLD decision.
