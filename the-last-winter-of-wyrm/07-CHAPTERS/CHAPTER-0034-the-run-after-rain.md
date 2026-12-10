@@ -52,4 +52,4 @@ The route back was no easier than the route down. She used the same wall-side st
 
 She settled beneath the roof with her forefeet tucked close to her chest. The water had eased the dryness in her mouth, but it had not answered the other questions. The last thin runoff line disappeared into the stone's shallow dip.
 
-The fragment's click above the shelf did not repeat. She could not place it among the familiar sounds of water and wind. She lowered her head, but kept one ear ridge turned toward the open slope.
+She lowered her head, keeping one ear ridge turned toward the shelf. The click had no source she could identify; the water's movement remained the only sound she could place.
