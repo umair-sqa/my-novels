@@ -55,8 +55,4 @@ A gust moved along the shelf. Dust lifted from the impressions and drifted over 
 
 She returned to the darker strip and climbed back toward the broken block. The route was slower than the open slope, but each foothold was visible. At the bend, she paused and looked down toward the runnel. The water still made its thin sound beneath the stones. She could reach it by the familiar way when the exposed shelf was calmer.
 
-The tracks had shown her that something larger than the insects used the upper shelf. They had not shown her what it was, where it rested, or whether it could be approached.
-
-She carried the direction of the marks in her memory.
-
-For now, the loose slope remained between her and whatever had crossed it.
+The tracks had shown her that something larger than the insects used the upper shelf. They had not shown her what it was, where it rested, or whether it could be approached. As she climbed away, the wind lifted dust from the impressions and carried it over the edge. The marks were already becoming harder to distinguish. She kept their direction in memory, but did not follow them.

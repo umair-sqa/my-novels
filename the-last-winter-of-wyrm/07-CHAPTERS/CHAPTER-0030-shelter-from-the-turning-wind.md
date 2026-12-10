@@ -70,8 +70,4 @@ When the air eased, she backed out and returned to the familiar overhang by the 
 
 Inside the overhang, she chose a place farther from the entrance than before. Grit still crossed the floor, but the stone behind her broke the push.
 
-She curled her forelimbs close and listened.
-
-The wind kept moving over the rock. It might turn again before the light changed. She had found another place to wait, but neither shelter promised safety in every weather.
-
-For now, waiting was better than crossing the open shelf.
+She curled her forelimbs close and listened. The wind continued to press through the entrance, but the wall broke enough of its force for her to rest without grit striking her muzzle. She had tested the higher recess and returned by choice; its tighter space was not worth the uncertain protection. The runnel and the lower shelf could wait until the gusts eased.
