@@ -1,10 +1,10 @@
 # First Twenty Chapters — Active Revision Blueprint
 
-**Status:** Historical consolidated review passed 2026-12-08; current operational gate NOT PASSED / HOLD per latest author instruction pending fresh revalidation  
+**Status:** FIRST-TWENTY GATE: PASS WITH SCOPE RESTRICTIONS (2026-12-11); applies only to Chapters 1–20. Chapters 21–34 remain quarantined pending separate explicit clearance  
 **Scope:** Chapters 1–20  
 **Governing canon:** `02-STORY-BOOK.md`, `04-DRAGON-BIOLOGY.md`, `11-REVISION/STORYTELLING-BIBLE.md`, and current manuscript  
 **Review:** `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`  
-**Historical review disposition:** Section 13 records a restricted pass dated 2026-12-08. **Current operational gate:** NOT PASSED / HOLD per the latest author instruction. Legacy Chapters 21–58 are not active canon.
+**Historical review disposition:** Section 13 records a restricted pass dated 2026-12-08; an operational HOLD was recorded on 2026-12-08 and revalidated on 2026-12-10. **Current operational gate:** PASS WITH SCOPE RESTRICTIONS for Chapters 1–20 only, dated 2026-12-11. Legacy chapters are not active canon; Chapters 21–34 remain quarantined.
 
 ## Active story direction
 
@@ -84,7 +84,7 @@ The first twenty pass only when Chapters 11–20 receive the required developmen
 The gate authorizes a new Chapter 21 onward sequence only from the actual Chapter 20 handoff. It does not authorize copying the legacy Chapter 21–58 drafts into the active chronology. Initial continuation must stay within walking/climbing, sensory exploration, small-prey attempts, a single observed runnel, temporary shelter assessment, and short assisted gliding only where a favourable rising current and safe landing are explicitly established. No powered flight, adult-scale prey, fixed territory, or numerical growth milestone is authorised.
 
 
-## Current operational hold — 2026-12-08
+## Historical operational hold — 2026-12-08
 
 Do not draft or import Chapters 21–40. The earlier Section 13 pass remains historical evidence, but the current author instruction explicitly sets the gate to NOT PASSED. Re-run the complete first-twenty regression and update the review, this blueprint, the batch state, and expansion status to one matching final verdict before release. Safe documentation and continuity work may continue without advancing chapter chronology.
 
@@ -156,3 +156,12 @@ F20-14 found that Section 7 of the dragon species/life-cycle reference still des
 - [ ] Quantitative multi-millennial growth/energy model and adult performance parameters remain open.
 - [ ] Internal dungeon geometry, exact water-source connections, and tremor mechanism remain open.
 - [ ] Final release decision remains **NOT PASSED / HOLD** per the author instruction. This regression is not release authorization; Chapters 21–40 remain frozen.
+
+
+## Current first-twenty release decision — 2026-12-11
+
+**FIRST-TWENTY GATE: PASS WITH SCOPE RESTRICTIONS.** This fresh author-directed audit covers the existing Chapters 1–20 only. No unresolved Blocker or Major manuscript defect remains. F20-02 is retained as a qualitative Watch item; F20-07, F20-08, and F20-09 remain genuine OPEN design dependencies that do not block the completed opening but strictly constrain any future continuation.
+
+The Chapter 20 endpoint remains limited to the observed state: uncaught small prey, one use of the visible runnel, a temporary overhang, no permanent den, no defended territory, no reliable independent food or water, and no independent large-prey capability. Chapter 17 remains short assisted gliding only.
+
+**Quarantine remains in force:** Chapters 21–34 are not part of this release decision. Do not revise, import, resequence, or promote them as canon under this first-twenty PASS. Any continuation requires separate explicit author direction and a separate release review.
