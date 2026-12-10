@@ -5,9 +5,9 @@
 The author has explicitly authorized Chapters 21–34 to be prepared and made ready. The previous NOT PASSED / HOLD wording below is historical and superseded for this range by the continuation-specific **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** gate. Chapters 21–34 are now the approved continuation sequence after Chapter 20. Their events are established manuscript facts for this branch; unknown fauna, water reliability, topology, and shelter safety remain unknown. See `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`.
 # Independent-Range Arc — Chapter 20 Handoff
 
-**Status:** Planning brief; no future events are canon
+**Status:** Historical Chapter 20 handoff brief; Chapters 21–34 are now approved manuscript events
 **Starting point:** Exact end state of rebuilt Chapter 20
-**Gate:** NOT PASSED / HOLD. The historical restricted PASS dated 2026-12-08 is retained in the developmental review, but the current author-directed hold controls. This brief is a planning reference only; it does not authorize drafting, revising, or importing Chapters 21–40.
+**Historical gate note:** The former NOT PASSED / HOLD wording was superseded by the author's explicit 2026-12-11 clearance and the continuation-specific PASS WITH WATCHPOINTS gate. See the consolidated audit.
 
 ## Confirmed Chapter 20 exit state
 
@@ -61,7 +61,7 @@ She does **not** yet have:
 
 ## Continuation gate and restrictions
 
-The 2026-12-08 restricted PASS is historical only. The current operational gate remains NOT PASSED / HOLD. Do not draft, revise, or import Chapters 21–40 until a fresh consolidated regression and matching release verdict are recorded in the developmental review, active blueprint, combined chapter-state record, and expansion status. This brief may guide future planning only after that release. If the numerical model remains open, any later approved scenes must stay within the manuscript-anchored limits above.
+This brief records the starting state at Chapter 20. The approved continuation now runs through Chapter 34. Use `08-CONTINUITY/CHAPTER-0034-STATE.md` and `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md` for the current handoff. If the numerical model remains open, future scenes must stay within the manuscript-anchored limits above.
 
 
 ## Revised starting-state constraints — after Chapter 20 second pass
@@ -71,3 +71,8 @@ The small animal in Chapter 20 retreats beneath a slab before the protagonist ca
 The mother’s Chapter 15 injury is no longer an unresolved open wound at departure: by Chapter 16 the surface is closed, leaving a pale-edged lifted scale. Chapters 17–20 show no observed limp or functional limitation. This does not establish perfect regeneration or a universal healing rate.
 
 The protagonist's Chapter 17 hip pain has resolved by Chapter 20. Her Chapter 16 foreleg impact did not become a lasting injury. No additional injury is established by the revised Chapters 16–20.
+
+
+## Current continuation endpoint — Chapter 34
+
+The protagonist is approximately eleven years old and remains an independent developing juvenile. She has returned to the temporary overhang after drinking several mouthfuls from the visible runnel pocket following rain. The runnel's source, potability, and long-term reliability remain unknown. Food remains scarce: the Chapter 28 insects and the separate Chapter 33 creature were only small feedings. The slab animal remains unidentified and uncaught. The higher recess is only a condition-specific windbreak. No permanent den, defended range, large-prey capability, or sustained powered flight is established.
