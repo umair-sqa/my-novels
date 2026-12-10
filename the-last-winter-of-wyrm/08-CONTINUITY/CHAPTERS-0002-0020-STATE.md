@@ -1,7 +1,7 @@
 # Continuity Update — Rebuilt Chapters 0002–0020
 
 **Coverage:** CR 612–623; hatching to approximately age 11  
-**Status:** Chapters 11–20 developmental second pass recorded complete 2026-12-08; current first-twenty gate PASS WITH SCOPE RESTRICTIONS (2026-12-11); Chapters 21–34 remain quarantined  
+**Status:** Chapters 11–20 developmental second pass recorded complete 2026-12-08; current first-twenty gate PASS WITH SCOPE RESTRICTIONS (2026-12-11); Chapters 21–34 separately cleared for continuation on 2026-12-11  
 **POV:** Close third-person, limited to the protagonist throughout
 
 ## Chapter outcomes
@@ -69,7 +69,7 @@ Continuous review is recorded in `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`.
 
 ## Historical operational gate hold — 2026-12-08
 
-The prior consolidated review result is retained as historical evidence. The latest author instruction explicitly sets the current first-twenty gate to NOT PASSED. No Chapters 21–40 are authorised until a fresh regression and matching verdict are recorded in the review, active blueprint, this state record, and expansion status. This hold is procedural and does not alter the on-page injury, hatchling, chronology, or capability facts above.
+Historical hold from 2026-12-08. It was superseded by the first-twenty gate dated 2026-12-11 and the separate author-authorized Chapters 21–34 continuation gate. It is retained for audit history only.
 
 
 ## Current release gate — 2026-12-11
@@ -78,4 +78,4 @@ The prior consolidated review result is retained as historical evidence. The lat
 
 F20-07 (quantitative growth/flight), F20-08 (detailed independent-range spatial/ecological model), and F20-09 (tremor mechanism/recurrence) remain OPEN design dependencies, not established facts. They do not contradict the completed Chapters 1–20 and must not be extrapolated into new capabilities, geography, or causal explanations.
 
-Chapters 21–34 remain quarantined continuation artifacts. This first-twenty PASS does not promote them or authorize their revision or import.
+Chapters 21–34 are governed by the separate continuation-specific **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** gate dated 2026-12-11. See `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`. This first-twenty PASS remains limited to Chapters 1–20.
