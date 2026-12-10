@@ -3,7 +3,7 @@
 **Project:** The Last Winter of Wyrm  
 **Repository:** `umair-sqa/my-novels`  
 **Working branch:** `novel/chapter-pipeline`  
-**Base:** Current `main` at branch creation  
+**Base:** `main` at branch creation, commit `149c6058b71b28a9b6018488fed2a6990656779a`  
 **Audit date:** 2026-12-11  
 **Target range:** Existing Chapters 1–20  
 **Final gate:** **PASS WITH SCOPE RESTRICTIONS**  
@@ -49,9 +49,9 @@ These remain OPEN and must not be silently converted into canon:
 | Finding | Current disposition | Restriction |
 |---|---|---|
 | F20-02 — developmental depth in Chapters 11–20 | Watch — Ch. 11 lines 11–71; Ch. 13 lines 49–85; Ch. 14 lines 17–71; Ch. 16 lines 27–75; Ch. 17 lines 25–69; Ch. 19 lines 31–63; Ch. 20 lines 27–65 | Second pass is recorded. Retain scene-level attention to causality, physical staging, emotional consequence, and reader engagement. Do not pad by word count. |
-| F20-07 — quantitative multi-millennial growth/flight model | Open design dependency; non-blocking for Chapters 1–20 | No numerical growth, adult dimensions, powered-flight age, or maturity milestones may be inferred from the Chapter 17 glide. |
-| F20-08 — detailed independent-range geography/ecology | Open design dependency; non-blocking for Chapters 1–20 | No exact internal elevations, water connections, dependable resource supply, stable den, or defended territory may be inferred from Chapter 20. |
-| F20-09 — tremor cause and recurrence | Open design dependency / Watch | Chapters 8 and 11 remain separate observed events. Do not invent a shared mechanism or predictive recurrence. |
+| F20-07 — quantitative multi-millennial growth/flight model | Open design dependency; non-blocking for Chapters 1–20; Ch. 17 lines 11–69 | No numerical growth, adult dimensions, powered-flight age, or maturity milestones may be inferred from the Chapter 17 glide. |
+| F20-08 — detailed independent-range geography/ecology | Open design dependency; non-blocking for Chapters 1–20; Ch. 20 lines 27–65 | No exact internal elevations, water connections, dependable resource supply, stable den, or defended territory may be inferred from Chapter 20. |
+| F20-09 — tremor cause and recurrence | Open design dependency / Watch; Ch. 8 lines 19–149; Ch. 11 lines 11–71 | Chapters 8 and 11 remain separate observed events. Do not invent a shared mechanism or predictive recurrence. |
 | Reproductive ecology and paternal role | Open / non-blocking | Do not infer father's death or absence, species-wide clutch size, mating system, or reproductive maturity. |
 
 The 2026-12-08 consolidated review explicitly classified these unresolved items as non-blocking for the restricted opening/survival-first scope. The 2026-12-10 full-manuscript regression found no new confirmed material contradiction. The 2026-12-11 audit revalidated the same bounded manuscript facts and updates the current operational gate in accordance with the latest author direction.
