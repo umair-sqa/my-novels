@@ -6,7 +6,8 @@ Store every chapter as a separate Markdown file using four-digit numbering:
 
 ## Migrated manuscript status
 - Source: `novels-in-progress/naruto-the-world-madara-could-not-control/chapters/current/`
-- Chapters present: 0001–0074 (74 files)
+- Chapters present: 0001–0077 (77 files)
+- Chapters 0075-0077 synced Dec 11, 2026 from novels-in-progress `chapters/current`. File bytes are unchanged from that source.
 - Prior archive/staged drafts preserved under `../10-ARCHIVE/`
 - Publication and review gates from the source story book still apply; presence here is not automatic release approval.
 
@@ -85,3 +86,6 @@ Store every chapter as a separate Markdown file using four-digit numbering:
 - [0072 — The Stalk](CHAPTER-0072-the-stalk.md)
 - [0073 — The Spoke](CHAPTER-0073-the-spoke.md)
 - [0074 — The Lip](CHAPTER-0074-the-lip.md)
+- [0075: The Boards](CHAPTER-0075-the-boards.md)
+- [0076: The Wool](CHAPTER-0076-the-wool.md)
+- [0077: The Frame](CHAPTER-0077-the-frame.md)

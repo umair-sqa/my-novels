@@ -1,0 +1,348 @@
+{
+  "novel": "naruto-the-world-madara-could-not-control",
+  "confirmed": false,
+  "confirmed_on": null,
+  "paths": {
+    "chapters_dir": "07-CHAPTERS",
+    "archive_dir": "chapters/archive",
+    "drafts_dir": "_pipeline/drafts",
+    "reviews_dir": "_pipeline/reviews",
+    "gate_ledger": "_pipeline/reviews/gate_ledger.md",
+    "bible": [
+      "story-book/naruto-the-world-madara-could-not-control-current-story-book.md",
+      "story-book/story-book-update-v14-decisions-approved-for-batch-1.md",
+      "story-book/story-book-update-v13-rev-2-kaguya-ōtsutsuki-and-status-labels.md"
+    ],
+    "plans": [
+      "outlines/chapter-outline-ch36-44-the-charter-proposal-rev-3.md",
+      "outlines/chapter-outline-ch36-46-the-charter-proposal-rev-2.md",
+      "outlines/chapter-outline-ch36-55-the-charter-proposal.md",
+      "outlines/chapter-outline-v2-chapters-16-35-the-lab-children.md",
+      "plans/revamp-plan-chapters-1-15.md"
+    ],
+    "tracking": [],
+    "past_reviews": [
+      "reviews/naruto-ch-36-55-2130-b-batch-review.md",
+      "reviews/naruto-ch26-35-2130-batch-review.md",
+      "reviews/naruto-supplied-ch19-25-batch-review.md",
+      "reviews/writer-qc-review-ch19-v2-iron-and-ch20-v2-land-of-rice-2026-11-08-pkt.md",
+      "reviews/review-chapter-outline-ch36-44-the-charter-proposal-rev-3.md",
+      "reviews/review-chapter-outline-ch36-46-the-charter-proposal-rev-2.md",
+      "reviews/batch-2-review-chapters-21-25.md",
+      "reviews/batch-1-review-chapters-16-20.md",
+      "reviews/review-report-original-ch1-15-and-the-revamp.md"
+    ],
+    "other": [
+      "story-book/naruto-story-book-compiled-v13.md",
+      "outlines/chapter-outline-ch36-44-the-charter-proposal-rev-3__from-writer.md",
+      "exports/naruto-released-chapters-16-18.md"
+    ],
+    "read_only": [
+      "archive",
+      "exports",
+      "provenance",
+      "publisher-screenshots",
+      "source"
+    ]
+  },
+  "chapters": {
+    "found": 55,
+    "latest": 55,
+    "missing_numbers": [],
+    "duplicates": {},
+    "filename_pattern": "CHAPTER-{N:04d}-{slug}.md",
+    "filename_examples": [
+      "CHAPTER-0075-the-boards.md",
+      "CHAPTER-0076-the-wool.md",
+      "CHAPTER-0077-the-frame.md"
+    ],
+    "archive_examples": [
+      "ch_0023_chapter-23-grass__v1.md",
+      "ch_0024_chapter-24-winter-stores__v1.md",
+      "ch_0025_chapter-25-the-hokage__v1.md"
+    ],
+    "title_format_examples": [
+      "# Chapter 19 — Iron",
+      "# Chapter 20 — Land of Rice",
+      "# Chapter 55 — The Trial"
+    ],
+    "section_separator": "---",
+    "published_through": 20,
+    "held_drafts": "21-55"
+  },
+  "style": {
+    "spelling": "US",
+    "target_words": 3000,
+    "min_words": 2000,
+    "recent_median_words": 2234,
+    "limits_per_1k": [
+      {
+        "name": "did_not",
+        "regex": "\\b(?:did not|didn't|didn’t)\\b",
+        "max": 3.5
+      },
+      {
+        "name": "looked_at",
+        "regex": "\\blooked at\\b",
+        "max": 1.2
+      },
+      {
+        "name": "the_way",
+        "regex": "\\bthe way\\b",
+        "max": 0.6
+      },
+      {
+        "name": "em_dash",
+        "regex": "—",
+        "max": 1.5
+      }
+    ],
+    "max_count": [
+      {
+        "name": "dattebayo (Rule 26)",
+        "regex": "dattebayo",
+        "max": 1
+      },
+      {
+        "name": "similes (status log: similes <=4 per chapter)",
+        "regex": "\\b(?:as if|as though|like a|like an)\\b",
+        "max": 4
+      }
+    ],
+    "process_words": [
+      "\\bbible\\b",
+      "\\b[Ss]tory[- ]book\\b",
+      "\\b[Oo]utline (?:v\\d|rev\\b|Ch\\d)|\\bchapter outline\\b",
+      "\\bbeta\\b",
+      "\\bP-\\d+\\b",
+      "\\bQ-\\d+\\b",
+      "\\bD-\\d+\\b",
+      "\\bOQ-\\d+\\b",
+      "\\b[XTCR]-\\d+\\b",
+      "\\bR\\d+\\b",
+      "\\bA-7\\b",
+      "\\bRule \\d+\\b",
+      "\\bPROPOSAL\\b",
+      "\\bUNRESOLVED\\b",
+      "§",
+      "\\bInkstone\\b|\\bWebNovel\\b"
+    ]
+  },
+  "rules": [
+    {
+      "id": "Rule 27: Kaguya Otsutsuki is never named (no chapter names her; Q-33)",
+      "regex": "\\b(?:Ō|O)tsutsuki\\b",
+      "level": "fail",
+      "case": true
+    },
+    {
+      "id": "Rule 27: only Hamura's line knows of the seal; read any Hamura mention",
+      "regex": "\\bHamura\\b",
+      "level": "warn",
+      "case": true
+    },
+    {
+      "id": "Rule 30: 'Kaguya clan', never 'Kaguya' alone (given names allowed)",
+      "regex": "\\bKaguya\\b(?![- ]clan)(?! [A-ZĀ-Ž]\\w+)",
+      "level": "fail",
+      "case": true
+    },
+    {
+      "id": "Rule 2: Hagoromo never appears or gives anything",
+      "regex": "\\bHagoromo\\b",
+      "level": "warn",
+      "case": true
+    },
+    {
+      "id": "A-7: Sasuke never called king before Founding Day",
+      "regex": "\\b(?:King Sasuke|Sasuke the king|[Mm]y king|[Oo]ur king|[Yy]our king|[Tt]he young king|[Hh]is [Mm]ajesty|[Yy]our [Mm]ajesty)\\b",
+      "level": "fail",
+      "case": true,
+      "before_chapter": 39
+    },
+    {
+      "id": "A-7: read every 'king' before Founding Day (denials such as Ch10 'There's no king.' are fine)",
+      "regex": "\\bking\\b",
+      "level": "warn",
+      "before_chapter": 39
+    },
+    {
+      "id": "living Uchiha exist: never 'the last Uchiha' (Obito, Shinjiro alive)",
+      "regex": "\\blast (?:of the )?Uchiha\\b(?! to\\b| who\\b)",
+      "level": "fail",
+      "from_chapter": 21
+    },
+    {
+      "id": "living Uchiha exist: published epithet, author to rule (Ch1, Ch3, Ch11)",
+      "regex": "\\blast (?:of the )?Uchiha\\b(?! to\\b| who\\b)",
+      "level": "warn",
+      "before_chapter": 21
+    },
+    {
+      "id": "Sixth Well, never 'Root Six' (published Ch1, Ch14)",
+      "regex": "\\bRoot Six\\b",
+      "level": "fail",
+      "case": true
+    },
+    {
+      "id": "Q-12: the martial art is never named",
+      "regex": "Engetsu|円月",
+      "level": "fail"
+    },
+    {
+      "id": "Sarada reserved for the sequel",
+      "regex": "\\bSarada\\b",
+      "level": "fail",
+      "case": true
+    },
+    {
+      "id": "Rule 19: nobody reaches Black or Red in this book; chakra skin starts at Black",
+      "regex": "\\b(?:reached|reach|reaches|passed|made|earned|tested at|holds|held) (?:Black|Red)\\b|\\bchakra skin\\b",
+      "level": "fail",
+      "case": true
+    },
+    {
+      "id": "Rule 24: no clones or cell-growing for the nine",
+      "regex": "\\bcell[- ]?(?:grown|growing|cultured?)\\b|\\bcloned\\b",
+      "level": "warn"
+    },
+    {
+      "id": "Karin's catchphrase retired after its one use (Ch14)",
+      "regex": "only telling you because I noticed|[Ii]t['’]s not a job",
+      "level": "fail",
+      "case": true,
+      "from_chapter": 16
+    },
+    {
+      "id": "tic: 'You didn't ask' already used twice (Ch8, Ch18)",
+      "regex": "\\byou didn['’]t ask\\b",
+      "level": "warn",
+      "from_chapter": 19
+    },
+    {
+      "id": "OC3 R-4: no army clause in the treaty (clause seven is 'no hidden village')",
+      "regex": "\\barmy clause\\b|\\bstanding army\\b",
+      "level": "warn"
+    },
+    {
+      "id": "gray right-eye vision is an unapproved motif (RV-19 24-A)",
+      "regex": "\\bgr[ae]y (?:edges?|at the edges?|vision|creeping)\\b|\\bbleeds? gr[ae]y\\b",
+      "level": "warn"
+    },
+    {
+      "id": "Writing Guidelines v1: no Indra/Ashura epithets for Sasuke and Naruto",
+      "regex": "\\b(?:Indra|Ashura)['’]s (?:child|heir|son|reincarnation|line|blood)\\b",
+      "level": "warn"
+    },
+    {
+      "id": "D-8: the Raikage stays off the page until his arm is decided (canon: left forearm lost before the war)",
+      "regex": "\\b(?:Raikage|A)['’]s (?:arms|fists|hands|left (?:arm|hand|fist|forearm))\\b|\\bRaikage\\b[^.!?\\n]{0,80}\\b(?:his arms|both arms|his fists|both fists|both hands|his left (?:arm|hand|fist|forearm))\\b",
+      "level": "warn"
+    }
+  ],
+  "sentence_rules": [
+    {
+      "id": "Rule 32: the Kaguya-clan children are never linked to the moon",
+      "all": [
+        "(?i)\\bmoon(?:light|lit|rise)?\\b",
+        "\\b(?:Kaguya|Sayo|Mio|Shun|Kaito|Daichi|Natsu|Yuzu)\\b"
+      ],
+      "level": "fail"
+    },
+    {
+      "id": "Q-21: Kakashi's former Sharingan is never mentioned (incl. 'one visible eye')",
+      "all": [
+        "\\bKakashi\\b",
+        "(?i)\\b(?:Sharingan|(?:his|Kakashi['’]s) (?:left |covered |missing |bandaged |one |good |visible |only )?eye(?: socket)?|eye ?patch|one[- ]eyed|bandage over his (?:left )?eye)\\b"
+      ],
+      "level": "warn"
+    },
+    {
+      "id": "Rule 23: the nine are never heirs (a faction may claim it; narration may not grant it)",
+      "all": [
+        "(?i)\\bheirs?\\b",
+        "\\b(?:Akane|Ren|Hotaru|Suzu|Shun|Kaito|Daichi|Natsu|Yuzu)\\b"
+      ],
+      "level": "warn"
+    },
+    {
+      "id": "Mori Tetsu is 31 (published Ch19)",
+      "all": [
+        "\\bMori\\b",
+        "(?i)\\b(?:twenty|thirty|forty|fifty|sixty)(?:-\\w+)? years\\b"
+      ],
+      "level": "warn"
+    },
+    {
+      "id": "T-1: Shinjiro held about ten years, never sixteen",
+      "all": [
+        "Shinjir",
+        "(?i)\\bsixteen years\\b"
+      ],
+      "level": "fail"
+    },
+    {
+      "id": "Q-41: pre-v1.4 ages for the younger five",
+      "all": [
+        "\\b(?:Daichi|Shun|Kaito|Natsu|Yuzu)\\b",
+        "(?i)\\b(?:fifteen|fourteen|thirteen)\\b"
+      ],
+      "level": "warn"
+    },
+    {
+      "id": "Madara: eighty years (boyhood battlefield) and seventy years (planning) never merged",
+      "all": [
+        "Madara",
+        "(?i)\\b(?:eighty|seventy) years\\b"
+      ],
+      "level": "warn"
+    },
+    {
+      "id": "Rule 28: no beast-unease beats",
+      "all": [
+        "(?i)\\b(?:Kurama|Shukaku|Matatabi|Gyūki|Saiken|Isobu|Chōmei|Kokuō|Son Gokū|tailed beasts?|the fox|Nine-Tails)\\b",
+        "(?i)\\b(?:uneas\\w*|restless\\w*|stirr(?:ed|ing)|flinch\\w*|shiver\\w*|prickl\\w*|bristl\\w*|sens(?:ed|es|ing) something)\\b"
+      ],
+      "level": "warn"
+    },
+    {
+      "id": "no new romance or wedding beats (Sakura, Karin)",
+      "all": [
+        "(?i)\\b(?:kiss\\w*|wedding|marr(?:y|ied|iage))\\b",
+        "\\b(?:Sakura|Karin)\\b"
+      ],
+      "level": "warn"
+    },
+    {
+      "id": "OC3 R-4: clause seven is 'no hidden village', not an army ban",
+      "all": [
+        "(?i)\\bclause (?:seven|7)\\b",
+        "(?i)\\barmy\\b"
+      ],
+      "level": "warn"
+    }
+  ],
+  "gate": {
+    "pass_min": 9,
+    "categories": [
+      "Opening hook",
+      "Atmosphere",
+      "Prose quality",
+      "Suspense",
+      "Mystery and foreshadowing",
+      "Character introduction",
+      "Emotional investment",
+      "Worldbuilding clarity",
+      "Magic or power-system clarity",
+      "Action readability",
+      "Pacing",
+      "Chapter ending"
+    ]
+  },
+  "needs_author_confirmation": [
+    "paths.bible",
+    "paths.plans",
+    "style.min_words / target_words",
+    "rules (none yet)"
+  ]
+}
