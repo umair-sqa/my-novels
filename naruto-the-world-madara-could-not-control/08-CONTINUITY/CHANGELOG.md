@@ -70,3 +70,5 @@
 
 
 ---
+
+2026-12-11: Chapters 75-77 synced into `07-CHAPTERS/`, and the active pipeline moved to `_pipeline/` in this folder. `10-ARCHIVE/pipeline/` stays the historical snapshot.
