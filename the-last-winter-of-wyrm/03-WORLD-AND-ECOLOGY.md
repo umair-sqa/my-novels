@@ -1,3 +1,8 @@
+
+
+## Continuation authorization update — 2026-12-11
+
+The author has explicitly authorized preparation of Chapters 21–34. The prior statement that these artifacts remain quarantined is superseded by the continuation-specific audit and **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** gate in `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`. The current manuscript chronology now extends through Chapter 34 on `novel/chapter-pipeline`; this does not resolve the open quantitative growth/flight, detailed geography/resource reliability, or tremor-mechanism dependencies.
 # World and Ecology — Master Overview
 
 **Status:** INTEGRATED WORKING CANON  
