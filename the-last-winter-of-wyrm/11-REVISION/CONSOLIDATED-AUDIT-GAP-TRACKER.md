@@ -82,3 +82,30 @@ The Story Book defines the protagonist as an extraordinarily intelligent but non
 - `08-CONTINUITY/OPEN-THREADS.md` and `OBSERVED-FAUNA-REGISTER.md` for unresolved and quarantined observations.
 - `JUVENILE-GROWTH-AND-FLIGHT-RECONCILIATION.md` for the current qualitative movement envelope.
 - `11-REVISION/STORYTELLING-BIBLE.md` for non-human POV, scene construction, emotional accessibility, and pacing.
+
+
+## 6. First-twenty developmental-depth reconciliation (F20-02)
+
+**Status:** Second pass recorded; quality watchpoints remain. **Severity:** Watch, not an automatic Blocker.
+
+The older review’s 440–460-word estimate for Chapters 11–20 is explicitly superseded by the 2026-12-09 measurement correction. Current approximate file counts are Ch. 11 848, 12 791, 13 902, 14 745, 15 744, 16 844, 17 778, 18 694, 19 621, and 20 745 words including metadata. These counts are not quality criteria. The 2026-12-10 full regression states that the second-pass scenes are more fully staged and that no padding or compulsory length increase is recommended.
+
+The remaining gate check is qualitative: confirm that each major event lets the reader experience the relevant spatial problem, attempt, cost, maternal/sibling response, and changed behaviour. The most important scene checks are Chapter 11’s blocked route/evacuation (lines 11–71), Chapter 13’s rescue (49–85), Chapter 14’s injury/recovery (17–71), Chapter 16’s coordinated hunt and impact (27–75), Chapter 17’s assisted-glide sequence (25–69), Chapter 19’s dispersal (31–63), and Chapter 20’s departure/resource handoff (27–65). Chapter 19 is concise but its departure is dramatized; do not expand it solely because it is the shortest chapter.
+
+**Required disposition:** The final consolidated first-twenty review must explicitly record whether any remaining scene-level compression harms comprehension, emotional consequence, or arc progression. Do not treat an older word-count estimate as current evidence, and do not rewrite a scene merely to equalize chapter lengths.
+
+## 7. Full-outline alignment
+
+`06-FULL-OUTLINE.md` is explicitly a provisional macro-outline. Part I spans hatching to approximately age eleven and ends with the protagonist’s dispersal. Part II, “The First Range,” describes a longer post-dispersal progression: surface weather and open-sky movement, costly hunting mistakes, unfamiliar species and competitors, and gradual establishment of a small independent range. The quarantined Chapters 21–34 do not yet deliver the whole Part II promise; they are an early survival/resource-access sequence. This is an incomplete arc promise, not a manuscript contradiction. Do not force powered flight, a permanent den, a predator conflict, or a successful large-prey kill to make the current mini-arc appear complete.
+
+## 8. Regression corrections already recorded elsewhere
+
+- F20-01, F20-03–F20-06: resolved blueprint/state/continuity corrections.
+- F20-10: reproductive-reference contradiction corrected; underlying reproductive ecology remains open.
+- F20-11: nursery carrying-capacity overstatement corrected; actual family budget remains open.
+- F20-12–F20-14: retired dragon demand/density assumptions removed from active model claims; dragon-inclusive carrying capacity remains open.
+- F20-16: timeline authorization boundary corrected; Chapters 21–34 remain audit-only.
+- F20-18: focused Chapter 11 ending over-explanation corrected.
+- F20-20: Chapter 6 state corrected to include both observed captures.
+
+These are not evidence that the first-twenty production gate has passed. The current controlling disposition remains NOT PASSED / HOLD.
