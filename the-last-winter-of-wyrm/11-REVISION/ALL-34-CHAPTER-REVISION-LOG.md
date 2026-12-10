@@ -20,20 +20,20 @@
 |---|---|---|
 | 1–10 | Retained; no new manuscript edits | The current manuscripts already contain the prior developmental pass. The reviewed concerns are either already handled in text or are state/ledger corrections rather than chapter prose defects. |
 | 11–20 | Retained; no new manuscript edits | The second-pass developmental work and 2026-12-10 regression are already recorded. No new material contradiction was found; no arbitrary length expansion is warranted. |
-| 21 | Revised | Replaced the abstract, repeated closing reflection with a concrete reminder that the overhang remains exposed and the water/prey uncertainties remain unresolved. |
+| 21 | Revised | Combined repeated shelter/entrance observations into one concise close, retaining the open approach and unresolved water/prey conditions. |
 | 22 | Revised | Reframed the ending as a specific tactical lesson from the failed interception and foreclaw sting, rather than another generalized statement about needing a better attempt. |
-| 23 | Revised | Clarified that the watercourse landmarks form a remembered local route, not knowledge of the source; removed the repeated shelter/water aphorism. Timeline wording now places this observation later on the same day as Chapter 22. |
+| 23 | Revised | Removed the repeated shelter/water aphorism and ended on the visible limit of the runnel's course. Timeline wording now places this observation later on the same day as Chapter 22. |
 | 24 | Revised | Replaced the generic “knowing the way back” close with the actual limit of the cleft route: it bypasses part of the loose slope but does not reach the unstable descent. |
 | 25 | Revised | Made the return decision explicit: the overhang is easier to turn and reach, but its approach remains exposed and it provides no dependable food. |
 | 26 | Revised | Distinguished the higher recess as a brief windbreak rather than a viable sleeping place, based on its narrow entrance, lack of turning room, and proximity to the wing joints. |
-| 27 | Revised | Replaced the generic hunger conclusion with a decision to stop repeating the inaccessible interception and redirect attention toward the damp runnel-side stone, leading into the distinct Chapter 28 food observation. |
-| 28 | Revised | Replaced the generic “less blind” ending with the actual cost/limit of the capture: a few insects ease hunger only slightly, the pinholes remain inaccessible, and the patch is not a dependable supply. |
+| 27 | Revised | Compressed the repeated failed-interception recap into one decision: stop another scrape against the inaccessible seam and return to the overhang. |
+| 28 | Revised | Removed repeated food-sufficiency commentary from the ending; the final image is the insects withdrawing beneath cover, leaving the patch's recurrence uncertain. |
 | 29 | Revised | Made the protagonist's resource decision explicit: she stops spending effort scraping at an unobservable patch and leaves it undisturbed. |
-| 30 | Revised | Replaced a generic waiting conclusion with the reason she chooses the overhang over the tighter recess and postpones the exposed lower route until the gusts ease. |
+| 30 | Revised | Removed repeated wind/shelter assessment; the ending makes the decision to remain in the roomier overhang until the gusts ease. |
 | 31 | Revised | Replaced the repeated “for now” reflection with the immediate consequence that wind is erasing the impressions; she retains their direction but does not follow unstable scree. |
-| 32 | Revised | Removed the repeated summary of what the overhang can and cannot do; retained the one-shower limitation and made the post-rain footing decision the closing action. |
-| 33 | Revised | Replaced the generic rain/food summary with a quiet, evidence-limited ending: a drop strikes the searched crease and no movement answers it. |
-| 34 | Revised | Reordered the opening so thirst motivates the return to the runnel; varied the ending by carrying forward the unexplained click without assigning it a source. |
+| 32 | Revised | Retained the one-shower limitation and ended on runoff carrying grit away and the decision not to descend until footing can be read. |
+| 33 | Revised | Removed repeated statements about the tiny capture; the chapter now closes on a drop striking the searched crease with no movement in response. |
+| 34 | Revised | Reordered the opening so thirst motivates the return to the runnel; the ending preserves the unexplained click without repeating the earlier statement that it did not recur. |
 
 ## Audit items resolved by this pass
 
@@ -52,6 +52,10 @@
 - **Shelter durability and territorial security:** Still unknown. The overhang remains temporary and exposed; the higher recess remains condition-specific.
 - **Track-maker and small-creature identities:** Remain unidentified.
 - **First-twenty production gate:** Remains NOT PASSED / HOLD until the author-directed consolidated release criteria are completed in the controlling records. This revision does not change that gate.
+
+## Final prose regression pass
+
+A second copy-edit pass checked revised endings against the paragraphs immediately before them. Duplicate statements about shelter limitations, failed attempts, and resource uncertainty were tightened where an earlier replacement had repeated information. No new event, creature identity, resource, injury, capability, or timeline duration was introduced.
 
 ## Regression checklist
 
