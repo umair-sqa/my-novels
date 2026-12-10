@@ -23,7 +23,7 @@ No manuscript prose was changed merely to create visible revision activity. No u
 
 ## 2. Release-gate verdict and blocking criteria
 
-<badge>PASS WITH SCOPE RESTRICTIONS</badge>
+**PASS WITH SCOPE RESTRICTIONS**
 
 The current Chapters 1–20 opening is release-ready at the manuscript level. This is a scoped decision, not a declaration that every worldbuilding question in the larger novel has been resolved.
 
@@ -48,7 +48,7 @@ These remain OPEN and must not be silently converted into canon:
 
 | Finding | Current disposition | Restriction |
 |---|---|---|
-| F20-02 — developmental depth in Chapters 11–20 | Watch | Second pass is recorded. Retain scene-level attention to causality, physical staging, emotional consequence, and reader engagement. Do not pad by word count. |
+| F20-02 — developmental depth in Chapters 11–20 | Watch — Ch. 11 lines 11–71; Ch. 13 lines 49–85; Ch. 14 lines 17–71; Ch. 16 lines 27–75; Ch. 17 lines 25–69; Ch. 19 lines 31–63; Ch. 20 lines 27–65 | Second pass is recorded. Retain scene-level attention to causality, physical staging, emotional consequence, and reader engagement. Do not pad by word count. |
 | F20-07 — quantitative multi-millennial growth/flight model | Open design dependency; non-blocking for Chapters 1–20 | No numerical growth, adult dimensions, powered-flight age, or maturity milestones may be inferred from the Chapter 17 glide. |
 | F20-08 — detailed independent-range geography/ecology | Open design dependency; non-blocking for Chapters 1–20 | No exact internal elevations, water connections, dependable resource supply, stable den, or defended territory may be inferred from Chapter 20. |
 | F20-09 — tremor cause and recurrence | Open design dependency / Watch | Chapters 8 and 11 remain separate observed events. Do not invent a shared mechanism or predictive recurrence. |
