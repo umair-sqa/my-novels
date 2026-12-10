@@ -9,7 +9,7 @@ This document's original verdict remains limited to Chapters 1–20. The former 
 **Manuscript baseline:** `main`, family-childhood rebuild  
 **Review method:** Novel Review Prompt Book — reviewer principles, review workflow, evidence/severity format, character-development audit, plot-causality audit, worldbuilding consistency audit, continuity audit, pacing/repetition audit, and serial chapter/batch retention audit  
 **Writing standard checked:** Novel Prompt Book — project governance, continuity, developmental revision, serial storytelling, and Storytelling Bible  
-**Historical disposition:** Section 13 records a restricted review pass dated 2026-12-08. **Prior operational disposition:** NOT PASSED / HOLD, recorded 2026-12-08 and in the 2026-12-10 revalidation. **Current operational disposition (2026-12-11): PASS WITH SCOPE RESTRICTIONS for Chapters 1–20 only**, following the author-directed fresh pipeline audit documented in Section 25. Chapters 21–34 remain quarantined; this decision does not promote them.
+**Historical disposition:** Section 13 records a restricted review pass dated 2026-12-08. **Prior operational disposition:** NOT PASSED / HOLD, recorded 2026-12-08 and in the 2026-12-10 revalidation. **Current operational disposition (2026-12-11): PASS WITH SCOPE RESTRICTIONS for Chapters 1–20 only**, following the author-directed fresh pipeline audit documented in Section 25. Chapters 21–34 were outside this review's scope; their separate 2026-12-11 continuation gate is documented in `CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`.
 
 ## 1. Scope and evidence coverage
 
