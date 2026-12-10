@@ -64,4 +64,4 @@ She stayed beneath the roof.
 
 The overhang had kept the direct rain from reaching the place where she rested. It had not kept the entrance dry, and the damp had reached the rear floor. She had not tested it in a longer storm, against falling stone, or with another animal approaching. It remained usable under this one shower, nothing more.
 
-She watched the runoff thin across the raised entrance. The lower route had changed colour beneath the rain, and the loose grains no longer lay where she remembered them. She would not descend until she could read the footing again.
+She watched the runoff thin across the raised entrance. A few grains moved with it and disappeared at the outer lip. The lower route had changed colour beneath the rain; she would not descend until she could read the footing again.
