@@ -8,7 +8,7 @@
 
 ---
 
-Her throat felt dry before she reached the entrance.
+Her throat felt dry when she woke beneath the overhang.
 
 The dampness had begun to leave the rear wall, but the entrance still held the smell of wet grit. She waited until the light reached the raised crossing. The shallow runoff line had narrowed to a dark trace. A few grains lay against its lower edge, and one pebble rested where she remembered bare stone. She touched the raised point with a forefoot. It did not move.
 

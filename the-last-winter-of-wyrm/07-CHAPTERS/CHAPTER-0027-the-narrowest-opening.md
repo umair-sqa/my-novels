@@ -94,4 +94,4 @@ She had come closer to understanding its refuge. She had not come closer to eati
 
 When the light shifted, she rose and drank from the runnel. The water moved as before. She returned to the overhang without marking the stone or settling her body as if the place were hers.
 
-The narrow opening remained below, holding whatever it held. She turned away from it before another attempt could become another scrape against stone. Her attention shifted to the damp line beside the runnel, where the morning light reached the rock.
+The narrow opening remained below, holding whatever it held. She turned away from it before another attempt could become another scrape against stone. Her attention shifted to the damp line beside the runnel, where light reached the rock.

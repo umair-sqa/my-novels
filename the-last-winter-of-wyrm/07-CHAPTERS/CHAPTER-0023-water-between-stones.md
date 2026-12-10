@@ -1,6 +1,6 @@
 # Chapter 23 — Water Between Stones
 
-- **Timeline:** CR 623; later on the day following Chapter 21
+- **Timeline:** CR 623; later the same day as Chapter 22, following Chapter 21
 - **Dragon age:** About eleven years
 - **POV:** Close third-person, limited to the protagonist
 - **Location:** Lower western escarpment shelf, below the temporary overhang
