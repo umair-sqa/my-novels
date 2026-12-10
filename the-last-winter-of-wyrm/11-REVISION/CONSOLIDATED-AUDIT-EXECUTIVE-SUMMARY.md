@@ -9,7 +9,7 @@
 
 ## 1. Executive decision
 
-<badge>FIRST-TWENTY GATE: NOT PASSED / HOLD</badge>
+**FIRST-TWENTY GATE: NOT PASSED / HOLD**
 
 The current manuscripts for Chapters 1–20 remain broadly consistent with the active Story Book, Dragon Biology reference, Storytelling Bible, Full Outline, and the latest continuity/regression records. The reviewed regression reports record no newly confirmed material contradiction in the first twenty chapters. The previously reconciled third-hatchling interval, Chapter 1 intruder observation, separate injuries, Chapter 6 food captures, Chapter 17 assisted-glide limit, and Chapter 20 dispersal state remain supported by the manuscripts.
 
