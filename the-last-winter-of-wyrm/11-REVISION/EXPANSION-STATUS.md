@@ -1,20 +1,21 @@
-## Continuation-artifact quarantine — 2026-12-09
 
-**Classification:** Chapters 21–34 and their associated state/review records already exist in the repository. Their presence and chapter-level review dispositions are historical repository facts; they are **not** authorization to continue the novel and do not satisfy the first-twenty release gate.
 
-Until the first-twenty gate is explicitly released in all controlling records:
+## Current continuation authorization — 2026-12-11
 
-- Treat Chapters 21–34, their individual state files, and their chapter reviews as **quarantined continuation artifacts** for audit/reference only.
-- Do not draft, revise, canon-promote, re-sequence, or import any additional Chapter 21–40 material.
-- Do not interpret “accepted” in an individual chapter review as approval to publish or continue the sequence. Those are local review dispositions, subordinate to the novel-level production gate.
-- Do not silently delete or rewrite these existing artifacts. Preserve them so their provenance and any continuity dependencies can be assessed after the gate review.
-- The active canon and authorized opening sequence remain Chapters 1–20. The Chapter 20 exit condition is the only permitted starting point for any future continuation planning.
+**AUTHOR CLEARANCE RECEIVED:** The author explicitly instructed that Chapters 21–34 be made ready. This supersedes the prior blanket quarantine/hold recorded below. Chapters 21–34 have now undergone a sequential continuation audit. Current verdict: **PASS WITH WATCHPOINTS — READY FOR CONTINUATION**. See `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md` for chapter-level findings, the Chapter 30 correction, scope, and remaining design constraints. This is not a publication or market-readiness claim. F20-07, F20-08, and F20-09 remain open and must not be invented.
+# Continuation Release Status — Chapters 1–34
 
-This classification resolves the apparent conflict between existing continuation files and the current author instruction. It does not change events in those files into canon, and it does not alter the NOT PASSED / HOLD decision.
+**Current first-twenty gate:** PASS WITH SCOPE RESTRICTIONS, dated 2026-12-11. The decision covers only the existing Chapters 1–20 manuscripts.
 
-## Current operational gate — 2026-12-08
+**Continuation gate:** Chapters 21–34 are approved continuation manuscripts under the separate 2026-12-11 **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** decision. Their manuscript events are active for this branch. This is not publication approval.
 
-**FIRST-TWENTY GATE: NOT PASSED / HOLD.** The current author instruction explicitly identifies the gate as NOT PASSED. Section 13 of the developmental review and the previous blueprint recorded a historical restricted pass on 2026-12-08, but no current author-approved release supersedes this hold. Do not draft, revise, or import Chapters 21–40 until a fresh consolidated regression and matching final status are recorded in the review, blueprint, batch state, and this file. This hold does not change confirmed canon or erase the documented Chapters 11–20 remediation.
+The Chapter 20 endpoint remains the historical starting handoff for the independent-range sequence. The current continuation endpoint is Chapter 34; see the consolidated audit for its exact exit state.
+
+Open dependencies remain open: numerical multi-millennial growth and flight parameters (F20-07), detailed internal geography and independent-range resource reliability (F20-08), and tremor cause/recurrence (F20-09). These remain open for all future drafting; no later story event may assume answers that are not yet approved.
+
+## Historical operational hold — 2026-12-08
+
+**HISTORICAL HOLD — 2026-12-08:** This operational hold was superseded by the first-twenty gate dated 2026-12-11 and, for Chapters 21–34, by the separate author-authorized continuation gate dated 2026-12-11. It is retained for audit history only. This hold does not change confirmed canon or erase the documented Chapters 11–20 remediation.
 
 
 
@@ -80,11 +81,11 @@ Next work should not repeat the same runnel visit immediately. Advance a materia
 
 The opening establishes a living mother and three hatchlings. The old statement that the 180–250 kg/year nursery small-fauna estimate supports one hatchling, together with a mandatory surface transition by age three, is not a valid current family-level conclusion. The accessible share, other cave consumers, maternal prey deliveries, seasonal variation, and revised hatchling energy requirements are not quantified. The region and fauna references now mark family-level nursery sufficiency as OPEN. This is a worldbuilding dependency, not a reason to alter Chapters 1–20 or invent starvation, parental death, or a nest catastrophe.
 
-**First-twenty gate remains NOT PASSED / HOLD.** No continuation drafting or import is authorized.
+**Historical hold — 2026-12-09:** Superseded by the first-twenty PASS WITH SCOPE RESTRICTIONS dated 2026-12-11 and the separate Chapters 21–34 continuation gate. Retained for audit history only.
 
 
 ## F20-12 model dependency — 2026-12-09
 
 The Cinderfall carrying-capacity reference has been corrected to exclude the retired 180-year adult-dragon intake, diet allocation, and numerical territorial-density rule. The non-dragon accounting subtotal remains provisional; dragon-inclusive carrying capacity is OPEN pending the revised multi-millennial growth/energy model. This correction does not establish a food shortage in the opening, change the Chapter 20 dispersal motive, or alter any manuscript event.
 
-**FIRST-TWENTY GATE: NOT PASSED / HOLD.** This remediation does not release Chapters 21–40. Chapters 21–34 remain quarantined continuation artifacts.
+**Historical hold — 2026-12-09:** Superseded by the first-twenty gate and author-authorized continuation gate dated 2026-12-11. Chapters 21–34 are no longer quarantined; see the consolidated audit.

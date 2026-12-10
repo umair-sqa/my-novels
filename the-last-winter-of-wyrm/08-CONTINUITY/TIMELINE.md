@@ -1,14 +1,19 @@
+
+
+## Current authorization boundary — 2026-12-11
+
+The author has explicitly authorized preparation and release review of Chapters 21–34. The former continuation quarantine is superseded. Chapters 21–34 are now part of the approved manuscript chronology following Chapter 20, subject to the scoped **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** gate recorded in `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`. Historical quarantine labels below describe the earlier state only; they no longer govern the active chronology. Open growth/flight, detailed geography/resource reliability, and tremor-mechanism dependencies remain unresolved.
 # Timeline and Chronology Register
 
 ## Canon and authorization boundary
 
-**Active authorized manuscript chronology:** Chapters 1–20, ending in CR 623 at approximately age eleven. This is the only current narrative endpoint approved for continuity and future planning.
+**Historical first-twenty scope:** Chapters 1–20, ending in CR 623 at approximately age eleven. The approved continuation chronology now extends through Chapter 34 under the separate 2026-12-11 gate.
 
-**Quarantined continuation-artifact chronology:** The Chapter 21–34 entries below are retained solely to preserve the provenance and auditability of existing repository artifacts. They are not authorized story chronology, must not be canon-promoted, and must not be used to advance the active timeline while the first-twenty gate is NOT PASSED / HOLD. Their presence here records what those files contain, not approval of their events.
+**Approved continuation chronology:** Chapters 21–34 are part of the active manuscript chronology under the 2026-12-11 author-authorized continuation gate. Earlier quarantine wording is historical only.
 
-For active planning, use the Chapter 20 endpoint and the independent-range handoff brief. Do not draft, revise, import, or re-sequence Chapters 21–40 until the review, blueprint, combined chapter-state record, and expansion status all carry a matching release decision.
+For future planning, use the Chapter 34 exit state as the current endpoint. The Chapter 20 handoff remains historical context for the start of the independent-range arc.
 
-## Quarantined continuation-artifact chronology — Chapters 21–34 (audit only)
+## Approved continuation chronology — Chapters 21–34
 | CR 623, after the local wind shift in Chapter 26 | ~11 | Protagonist approaches slab refuge with wind carrying her scent away; observes low-bodied animal use a narrow seam, fails to intercept it, and withdraws rather than force the rock. Drinks from the visible runnel and returns to temporary overhang; no prey captured or topology connection established | 27 |
 
 ## Current chronology endpoint — Chapter 27
@@ -61,9 +66,9 @@ The protagonist remains at the temporary overhang on the lower western escarpmen
 ## Current chronology endpoint — Chapter 34
 
 The protagonist remains at the temporary overhang on the lower western escarpment shelf. After the Chapter 32 shower, she reaches the previously used runnel pocket by the known wall-side route. Flow is faster than remembered and initially carries visible grit; she waits until the visible cloudiness thins, then drinks several mouthfuls. This is one observed post-rain use, not proof of safe or potable water, source, or long-term reliability. An isolated click is heard above the shelf, source unknown. No new food is acquired in Chapter 34; the two earlier very small independent-range feedings are recorded in Chapters 28 and 33 and neither establishes a dependable supply. No injury, new capability, den, or defended territory is established.
-## Active authorized chronology anchors — Chapters 1–20 (manuscript facts)
+## Historical first-twenty chronology anchors — Chapters 1–20 (manuscript facts)
 
-The following anchors define the current authorized opening. They do not validate or incorporate the quarantined continuation-artifact entries above.
+The following anchors define the first-twenty opening sequence. Chapters 21–34 are separately approved under the continuation gate documented above.
 
 ## First-twenty chronology anchors — 2026-12-09
 
@@ -80,4 +85,4 @@ The following anchors define the current authorized opening. They do not validat
 | CR 622 | About ten and a half / Ch. 19 | Broad-snout disperses through the left-hand route after detecting an unidentified distant dragon scent | Other dragon's identity, motive, and return remain unknown |
 | CR 623 | About eleven / Ch. 20 | Mother escorts protagonist to western escarpment; protagonist observes but does not catch small prey, drinks once from a narrow runnel, and rests beneath a temporary overhang | No reliable food/water, permanent den, defended territory, or independent large-prey kill established |
 
-The Chapter 20 condition remains the only valid starting state for any future independent-range planning. The chronology above records manuscript events only; it does not define numerical growth or reproductive milestones.
+The Chapter 20 condition remains the starting state for the independent-range arc. Chapter 34 is the current continuation endpoint. The chronology records manuscript events only; it does not define numerical growth or reproductive milestones.

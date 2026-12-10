@@ -2,7 +2,7 @@
 
 **Scope:** Chapter 30 only, checked against Chapters 26–29, Chapter 29 state, current Story Book, Dragon Biology, Storytelling Bible, timeline, continuity ledger, open threads, and independent-range handoff.  
 **Methods:** Novel Review Prompt Book — reviewer principles, review workflow, plot/causal logic, worldbuilding consistency, storytelling quality audit, and Web Novel chapter/batch retention audit.  
-**Verdict:** **ACCEPTED WITH MINOR WATCHPOINTS**  
+**Verdict:** **ACCEPTED WITH MINOR WATCHPOINTS — REVISED 2026-12-11**  
 **Editorial quality:** Pass for this developmental draft.  
 **Serial-readiness:** Pass with a quiet-chapter watchpoint; no platform-specific or analytics claim is made.
 
@@ -54,3 +54,8 @@
 5. Keep juvenile capability within the established walking, climbing, and prior short assisted-glide envelope.
 
 **Reviewer disposition:** No blocking defect. Accept Chapter 30 with the above watchpoints.
+
+
+## 2026-12-11 continuity correction
+
+The manuscript previously stated that the overhang was already known to shelter her from rain. Chapters 20–29 contain no rain test; Chapter 32 is the first observed shower. The sentence has been corrected to limit prior knowledge to direct-sun cover and leave rain performance unknown. The Chapter 32 rain test remains the first evidence. No plot beat or canon fact was changed.

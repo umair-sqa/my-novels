@@ -4,7 +4,7 @@
 - **Dragon age:** About eleven years
 - **POV:** Close third-person, limited to the protagonist
 - **Location:** Lower western escarpment shelf, temporary overhang and higher recessed shelf
-- **Revision:** Independent-range survival sequence, developmental draft 1
+- **Revision:** Independent-range survival sequence, developmental draft 2; pre-rain knowledge corrected 2026-12-11
 
 ---
 
@@ -24,7 +24,7 @@ Her belly tightened. She had not found food on the last outing. The small insect
 
 She waited until the next push eased.
 
-The overhang did not shake. No stone fell. The sound was a low rush over the outer lip, with loose grains ticking against the entrance. She knew the place could shelter her from rain and direct sun. She had not tested it against a wind that came straight through the opening.
+The overhang did not shake. No stone fell. The sound was a low rush over the outer lip, with loose grains ticking against the entrance. The roof had kept direct sun off her resting place. She had not yet seen what rain would do beneath it, and she had not tested it against a wind that came straight through the opening.
 
 The higher recess came back to her.
 

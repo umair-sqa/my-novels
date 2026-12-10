@@ -1,10 +1,15 @@
+
+
+## Scope clarification — 2026-12-11
+
+This document's original verdict remains limited to Chapters 1–20. The former statement that Chapters 21–34 remain quarantined is superseded by the author's explicit clearance and the separate continuation-specific **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** gate. See `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`; do not treat this first-twenty review as the evidence for that separate range.
 # Continuous Developmental and Continuity Review — Chapters 1–20
 
 **Review date:** 2026-12-08  
 **Manuscript baseline:** `main`, family-childhood rebuild  
 **Review method:** Novel Review Prompt Book — reviewer principles, review workflow, evidence/severity format, character-development audit, plot-causality audit, worldbuilding consistency audit, continuity audit, pacing/repetition audit, and serial chapter/batch retention audit  
 **Writing standard checked:** Novel Prompt Book — project governance, continuity, developmental revision, serial storytelling, and Storytelling Bible  
-**Historical disposition:** Section 13 records a restricted review pass dated 2026-12-08. **Current operational disposition:** **NOT PASSED / HOLD**, as required by the current author instruction and reflected in the active blueprint, expansion status, and chapter-state record. Section 13 remains historical evidence only; it does not release the current production hold.
+**Historical disposition:** Section 13 records a restricted review pass dated 2026-12-08. **Prior operational disposition:** NOT PASSED / HOLD, recorded 2026-12-08 and in the 2026-12-10 revalidation. **Current operational disposition (2026-12-11): PASS WITH SCOPE RESTRICTIONS for Chapters 1–20 only**, following the author-directed fresh pipeline audit documented in Section 25. Chapters 21–34 were outside this review's scope; their separate 2026-12-11 continuation gate is documented in `CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`.
 
 ## 1. Scope and evidence coverage
 
@@ -693,3 +698,48 @@ The injury, hatching, flight, and Chapter 20 resource constraints are internally
 **FIRST-TWENTY GATE: NOT PASSED / HOLD.** This fresh full-manuscript check found no new confirmed material contradiction in Chapters 1–20 and confirms that the previously corrected hatching, injury, state, and reference discrepancies remain reconciled. It is not an author release and does not override the explicitly required NOT PASSED status. The open quantitative/world-model work remains documented, and the gate may only change when the author-directed release condition is met in the review, active blueprint, combined state, and expansion status together.
 
 Chapters 21–34 remain quarantined continuation artifacts. Do not draft, revise, canon-promote, re-sequence, or import Chapters 21–40. No future events are made canon by this regression.
+
+
+## 25. Author-directed chapter pipeline and fresh release gate — 2026-12-11
+
+**Scope:** Existing Chapters 1–20 only. No initial drafting was required. Chapters 21–34 remain quarantined continuation artifacts.
+
+**Workflow:** Re-read the active Story Book, Dragon Biology reference, Storytelling Bible, Full Outline, timeline, continuity ledger, open threads, Chapter 1 state, combined Chapters 2–20 state, observed-fauna register, active blueprint, expansion status, and the twenty current chapter manuscripts. Reconcile against the 2026-12-10 full-manuscript regression. Re-run manuscript structure and placeholder checks on the branch baseline.
+
+### Audit results
+
+- **Canon / POV:** The opening remains the family-childhood and juvenile-dispersal arc. The protagonist remains a four-limbed, non-humanoid true dragon. All twenty chapter headers declare close third-person limited to the protagonist; no POV change or knowledge leakage was identified in the fresh review.
+- **Chronology:** CR 612–623 and the age progression from hatching to approximately eleven remain consistent with the current timeline and combined state.
+- **Injuries:** Broad-snout's Chapter 5 scrape and Chapter 14 bite remain distinct; mother's Chapter 15 lifted scale closes by Chapter 16 and persists as a pale-edged scar without an observed limp; protagonist's Chapter 16 foreleg impact and Chapter 17 temporary hip pain remain separate and resolved by Chapter 20.
+- **Anatomy / capability:** Four-limbed winged-forelimb anatomy is maintained. Chapter 17 demonstrates short assisted glides only when rising air fills both membranes; no powered takeoff, hovering, sustained flight, or adulthood is claimed.
+- **Ecology / resources:** Chapter 6 records both the crustacean and later fish capture. Chapter 20 records an uncaught small animal, one runnel drink, and a temporary overhang. No reliable independent food supply, potable water, permanent den, defended range, or large-prey competence is claimed.
+- **Pacing / character:** The chapters retain distinct functions and cumulative development from dependence, sibling recognition and competition, prey learning, exploration, protective action, family cooperation, injury cost, assisted gliding, seasonal scarcity, and dispersal. The second-pass staging in Chapters 11–20 remains in place. F20-02 remains a qualitative Watch item; no word-count padding is required.
+- **Formatting:** All twenty files have one `# Chapter N — Title` header, the same five metadata fields, and a single Markdown scene-break marker after metadata. The scan found no TODO, TBD, FIXME, placeholder, insertion marker, or explicit author/editor meta-note.
+- **Quarantine:** Chapters 21–34 were not drafted, revised, imported, resequenced, or canon-promoted.
+
+### Regression disposition
+
+| Finding | Current disposition |
+|---|---|
+| F20-01 — superseded opening in active blueprint | RESOLVED |
+| F20-02 — Chapters 11–20 developmental depth | SECOND PASS RECORDED; qualitative Watch remains |
+| F20-03 — Chapter 1 intruder state | RESOLVED |
+| F20-04 — broad-snout Chapter 5/7 injury state | RESOLVED; Chapter 14 bite remains distinct |
+| F20-05 — third hatchling transition | RESOLVED within the Chapter 1–2 interval; exact moment remains unknown |
+| F20-06 — mother's Chapter 15 injury progression | RESOLVED through Chapter 16 closure and scar persistence |
+| F20-07 — quantitative multi-millennial growth/flight model | OPEN BY DESIGN; non-blocking for Chapters 1–20; no numerical extrapolation authorized |
+| F20-08 — detailed spatial/ecological independent-range model | OPEN BY DESIGN; non-blocking for Chapters 1–20; Chapter 20 resource limits remain explicit |
+| F20-09 — tremor mechanism / recurrence | OPEN BY DESIGN; non-blocking for Chapters 1–20; Chapter 8 and 11 remain separate observed events |
+| F20-16 — timeline authorization boundary | RESOLVED |
+| F20-18 — Chapter 11 ending over-explanation | LOCAL PROSE FIX RECORDED |
+| F20-20 — Chapter 6 prey-state completeness | RESOLVED |
+
+### Gate decision — 2026-12-11
+
+**FIRST-TWENTY GATE: PASS WITH SCOPE RESTRICTIONS.**
+
+No unresolved Blocker or Major defect remains in the Chapters 1–20 manuscripts. The remaining open biological, ecological, spatial, and geological questions are genuine design unknowns and are not required to interpret the completed opening arc. They remain explicitly open and must not be filled with invented values or treated as established facts.
+
+This PASS applies only to the existing Chapters 1–20 manuscript baseline. It does not release Chapters 21–34, adopt their events as canon, or authorize new continuation drafting. Any continuation work requires separate author direction and its own audit/release decision.
+
+**Revision disposition:** No manuscript prose or chapter-state event required correction in this pass. No change was made merely to create visible revision activity. The continuity and gate-control records are updated to reflect this fresh, scope-limited decision.
