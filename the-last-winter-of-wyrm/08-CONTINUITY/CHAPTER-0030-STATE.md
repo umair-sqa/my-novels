@@ -4,7 +4,7 @@
 **Dragon age:** About eleven years  
 **POV:** Close third-person, limited to the protagonist  
 **Location:** Lower western escarpment shelf; temporary overhang and higher recessed shelf  
-**Status:** Developmental draft 1; review completed with minor watchpoints
+**Status:** Revised developmental draft 2; continuity correction completed 2026-12-11
 
 ## Established events
 - Wind enters the temporary overhang more directly than in the protagonist's previous observations, carrying loose grit across its floor.
@@ -27,9 +27,9 @@
 - **Territory:** No den, defended range, or ownership established.
 
 ## Evidence classification
-- **Confirmed manuscript facts:** Wind and grit enter the overhang; the protagonist visits the previously observed higher recess; the recess reduces direct wind during the observed gust; she exits without injury.
+- **Confirmed manuscript facts:** Wind and grit enter the overhang; before the first rain test in Chapter 32, the protagonist has only observed the roof blocking direct sun; she visits the previously observed higher recess; the recess reduces direct wind during the observed gust; she exits without injury.
 - **Inference:** The recess may be useful as a short-duration refuge under similar wind direction.
-- **Unknown:** Wind pattern duration, seasonal weather, recess stability under prolonged exposure, rear-crack topology, predator access, and water availability during continued wind.
+- **Unknown:** Overhang performance in rain (not tested until Chapter 32), wind pattern duration, seasonal weather, recess stability under prolonged exposure, rear-crack topology, predator access, and water availability during continued wind.
 - **Not established:** Permanent den, safe storm shelter, second exit, connected passage, new flight capability, or reliable food/water supply.
 
 ## Review
