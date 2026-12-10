@@ -1,3 +1,8 @@
+
+
+## Scope clarification — 2026-12-11
+
+This document's original verdict remains limited to Chapters 1–20. The former statement that Chapters 21–34 remain quarantined is superseded by the author's explicit clearance and the separate continuation-specific **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** gate. See `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`; do not treat this first-twenty review as the evidence for that separate range.
 # Continuous Developmental and Continuity Review — Chapters 1–20
 
 **Review date:** 2026-12-08  
