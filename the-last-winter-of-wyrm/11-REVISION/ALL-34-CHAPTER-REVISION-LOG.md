@@ -67,7 +67,8 @@ A second copy-edit pass checked revised endings against the paragraphs immediate
 - [x] Preserve the small scale of the Chapter 28 and Chapter 33 feedings.
 - [x] Preserve uncertainty around water safety, source, and reliability.
 - [x] Preserve unknown fauna and track-maker identities.
-- [x] Keep `main` untouched; all edits are isolated on the revision branch.
+- [x] Verify the branch still contains all 34 chapter files; Chapters 1–20 match `main` byte-for-byte, and only Chapters 21–34 have manuscript changes.
+- [x] Verify `main` remains at its original base commit; all edits are isolated on the revision branch.
 - [ ] Final integrated regression of all 34 revised manuscripts and downstream continuity records.
 - [ ] Author review and approval before any merge or canon promotion.
 
