@@ -78,30 +78,23 @@ The 2026-12-08 consolidated review explicitly classified these unresolved items 
 | F20-18 — Chapter 11 ending over-explanation | Local prose refinement recorded |
 | F20-20 — Chapter 6 prey-state completeness | Resolved |
 
-## 4. Quarantined continuation chapters
+## 4. Historical continuation hold — superseded 2026-12-11
 
-Chapters 21–34 remain audit-only artifacts. Their prior Major continuation-arc findings are not cleared by this report. This PASS applies only to Chapters 1–20 and does not authorize:
-- Revising or importing Chapters 21–34.
-- Treating individual chapter reviews as canon approval.
-- Extending the active timeline beyond Chapter 20.
-- Drafting Chapters 35 onward.
-- Treating the Chapter 20 runnel or overhang as proven safe or reliable resources.
-
-Any continuation requires separate explicit author direction, a continuation-specific audit, and a separate release decision.
+This report originally assessed Chapters 1–20 only and retained a continuation hold. That hold was superseded by the author's explicit instruction to prepare Chapters 21–34 and the separate continuation-specific **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** decision. The current continuation scope, findings, and remaining restrictions are recorded in `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`.
 
 ## 5. Changes committed on the working branch
 
 Documentation and continuity-control updates only:
 
 1. `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md` — appended the 2026-12-11 fresh pipeline audit and current gate decision; preserved prior historical review/hold records.
-2. `11-REVISION/FIRST-20-REVISION-BLUEPRINT.md` — aligned the current gate status and reaffirmed the Chapters 21–34 quarantine.
+2. `11-REVISION/FIRST-20-REVISION-BLUEPRINT.md` — retains first-twenty scope; the separate continuation gate now covers Chapters 21–34.
 3. `08-CONTINUITY/CHAPTERS-0002-0020-STATE.md` — recorded the current scope-limited gate without changing chapter events or state facts.
-4. `11-REVISION/EXPANSION-STATUS.md` — recorded the current first-twenty PASS and made continuation quarantine independent of that PASS.
-5. `08-CONTINUITY/TIMELINE.md` — clarified that the first-twenty PASS does not authorize continuation drafting or canon promotion.
+4. `11-REVISION/EXPANSION-STATUS.md` — records the first-twenty PASS and the separate Chapters 21–34 continuation PASS WITH WATCHPOINTS.
+5. `08-CONTINUITY/TIMELINE.md` — records the approved chronology through Chapter 34.
 6. `11-REVISION/CHAPTER-PIPELINE-RELEASE-READINESS.md` — this final report.
 
-**Manuscript changes:** None required. All 20 chapter files remain byte-for-byte unchanged.  
-**Quarantined chapter changes:** None.  
+**Original first-twenty audit manuscript changes:** None. The separate continuation audit corrected one continuity sentence in Chapter 30; see the consolidated audit.  
+**Continuation quarantine:** Removed for Chapters 21–34 by explicit author clearance and a separate gate.  
 **Main branch:** Untouched.  
 **Direct push to main:** None.  
 **Pull request:** Not created.
@@ -109,9 +102,9 @@ Documentation and continuity-control updates only:
 ## 6. Merge and release preconditions
 
 - Merge only the reviewed documentation/control updates from `novel/chapter-pipeline` after verifying the PR diff remains limited to the six files above.
-- Do not merge or promote Chapters 21–34 as part of this release.
+- Chapters 21–34 may be included in a release of the continuation branch only after review of the complete PR diff and the author's desired publication scope.
 - Preserve all OPEN design dependencies and capability/resource restrictions.
 - If preparing a publication package, confirm whether the target is e-book, web serial, or print; this audit validates manuscript Markdown hygiene, not platform-specific front matter, navigation, pagination, or typography.
-- Any future continuation must receive its own author-approved scope, continuity plan, developmental audit, and release gate.
+- Chapters 35 onward require their own scope, continuity handoff, developmental audit, and release gate.
 
 **Final decision:** Chapters 1–20 PASS WITH SCOPE RESTRICTIONS. The working branch is ready for PR review and merge of the scoped documentation/control changes only; no direct merge to `main` has been performed.
