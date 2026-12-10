@@ -56,4 +56,4 @@ The seam held beneath her claws. She used the same holds as before, but did not 
 
 She could now find the runnel by its sound and by three marks along its short visible course. She knew where it passed under the flat stone and where it disappeared beneath the low arch. She had not found its source. She had not followed it to an open pool or a larger stream. The rock still kept most of its path from her.
 
-She folded her wings and rested, keeping the channel within sight whenever she lifted her head. The split stone marked the first bend; the pale slab stood above the little pool; the low arch hid the last visible stretch. She repeated their order until she could picture the route without looking down. The water's source remained beyond that map.
+She folded her wings and rested. The water continued to move beneath the low arch, out of sight.

@@ -66,6 +66,4 @@ The protagonist turned away.
 
 The sun climbed above the ridge. Warmth reached the exposed shelf, while the overhang stayed cool. She drank once more and returned beneath the roof. The shelter held her body and kept the wind from her back. Its entrance faced the open slope. The runnel still moved, but its source remained hidden. The small animal had a refuge she could not enter.
 
-She curled near the back wall, leaving her head turned toward the entrance.
-
-The shelter had become familiar, but its entrance remained open to the slope. She kept her head turned toward it, listening past the thin runnel sound for anything moving below. The small animal had left no trail she could follow, and the water still disappeared beneath stone. She had learned how to return to the overhang. She had not learned what would come to it.
+She curled near the back wall with her head turned toward the entrance. The runnel's thin sound reached her beneath the wind, while the small animal's scent had already faded. She had learned how to return to the overhang. She had not learned what might reach it.
