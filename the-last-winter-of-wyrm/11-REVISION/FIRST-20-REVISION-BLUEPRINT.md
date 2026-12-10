@@ -5,11 +5,11 @@
 This blueprint remains the active revision record for Chapters 1–20 only. The former quarantine of Chapters 21–34 is superseded by explicit author clearance and the separate continuation-specific **PASS WITH WATCHPOINTS — READY FOR CONTINUATION** gate in `11-REVISION/CHAPTERS-21-34-CONSOLIDATED-AUDIT.md`. The first-twenty verdict does not itself certify Chapters 21–34.
 # First Twenty Chapters — Active Revision Blueprint
 
-**Status:** FIRST-TWENTY GATE: PASS WITH SCOPE RESTRICTIONS (2026-12-11); applies only to Chapters 1–20. Chapters 21–34 remain quarantined pending separate explicit clearance  
+**Status:** FIRST-TWENTY GATE: PASS WITH SCOPE RESTRICTIONS (2026-12-11); applies only to Chapters 1–20. Chapters 21–34 are governed by the separate 2026-12-11 continuation gate  
 **Scope:** Chapters 1–20  
 **Governing canon:** `02-STORY-BOOK.md`, `04-DRAGON-BIOLOGY.md`, `11-REVISION/STORYTELLING-BIBLE.md`, and current manuscript  
 **Review:** `11-REVISION/FIRST-20-DEVELOPMENTAL-REVIEW.md`  
-**Historical review disposition:** Section 13 records a restricted pass dated 2026-12-08; an operational HOLD was recorded on 2026-12-08 and revalidated on 2026-12-10. **Current operational gate:** PASS WITH SCOPE RESTRICTIONS for Chapters 1–20 only, dated 2026-12-11. Legacy chapters are not active canon; Chapters 21–34 remain quarantined.
+**Historical review disposition:** Section 13 records a restricted pass dated 2026-12-08; an operational HOLD was recorded on 2026-12-08 and revalidated on 2026-12-10. **Current operational gate:** PASS WITH SCOPE RESTRICTIONS for Chapters 1–20 only, dated 2026-12-11. Legacy chapters are not active canon; Chapters 21–34 are covered by a separate continuation-specific gate.
 
 ## Active story direction
 
