@@ -70,8 +70,4 @@ She turned back toward the overhang.
 
 The creatures beneath the wall might remain there. They might have moved deeper when the stone dried. She had seen only a few, and the one she caught had not made the place a food source she could count on.
 
-At the entrance, she crossed the raised point as before. The damp floor waited beneath the roof. She settled with her head toward the open shelf and the wall-side bend beyond it.
-
-The rain had left small movements where the stone held moisture. She had found one and taken it.
-
-Outside, the last drops continued to fall.
+At the entrance, she crossed the raised point as before. The damp floor waited beneath the roof. She settled with her head toward the wall-side bend. A drop fell from the projecting lip and struck the crease she had searched. No small movement answered it.

@@ -8,13 +8,13 @@
 
 ---
 
-The dampness had begun to leave the rear wall, but the entrance still held the smell of wet grit.
+Her throat felt dry before she reached the entrance.
 
-She waited until the light reached the raised crossing. The shallow runoff line had narrowed to a dark trace. A few grains lay against its lower edge, and one pebble rested where she remembered bare stone. She touched the raised point with a forefoot. It did not move.
+The dampness had begun to leave the rear wall, but the entrance still held the smell of wet grit. She waited until the light reached the raised crossing. The shallow runoff line had narrowed to a dark trace. A few grains lay against its lower edge, and one pebble rested where she remembered bare stone. She touched the raised point with a forefoot. It did not move.
 
 The runnel had been beyond reach since the rain.
 
-Her throat felt dry. She could wait longer, but waiting would not tell her whether the lower shelf had settled. She needed to look before she could choose.
+She could wait longer, but waiting would not tell her whether the lower shelf had settled. She needed to look before she could choose.
 
 She descended along the wall.
 
@@ -50,8 +50,6 @@ The sound did not repeat. She held still until the water's movement was the only
 
 The route back was no easier than the route down. She used the same wall-side strip and tested the raised crossing before stepping over the dark trace at the entrance. The overhang waited beyond it, unchanged.
 
-She settled beneath the roof with her forefeet tucked close to her chest. The water had eased the dryness in her mouth. It had not answered the other questions. The rain had changed the flow, and she had found a way to drink without stepping into the moving channel. That was all she knew.
+She settled beneath the roof with her forefeet tucked close to her chest. The water had eased the dryness in her mouth, but it had not answered the other questions. The last thin runoff line disappeared into the stone's shallow dip.
 
-Beyond the entrance, the last thin runoff line disappeared into the stone's shallow dip.
-
-She watched until it was no longer visible, then rested.
+The fragment's click above the shelf did not repeat. She could not place it among the familiar sounds of water and wind. She lowered her head, but kept one ear ridge turned toward the open slope.
