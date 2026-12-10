@@ -68,8 +68,4 @@ The sun climbed above the ridge. Warmth reached the exposed shelf, while the ove
 
 She curled near the back wall, leaving her head turned toward the entrance.
 
-The overhang could hold her for another rest. The water might remain. The prey might return. None of those things had yet happened twice.
-
-She did not mark the stone with her claws. She did not settle as if it belonged to her.
-
-For now, she remembered the climb back to it.
+The shelter had become familiar, but its entrance remained open to the slope. She kept her head turned toward it, listening past the thin runnel sound for anything moving below. The small animal had left no trail she could follow, and the water still disappeared beneath stone. She had learned how to return to the overhang. She had not learned what would come to it.
