@@ -4,9 +4,9 @@
 
 **Active authorized manuscript chronology:** Chapters 1–20, ending in CR 623 at approximately age eleven. This is the only current narrative endpoint approved for continuity and future planning.
 
-**Quarantined continuation-artifact chronology:** The Chapter 21–34 entries below are retained solely to preserve the provenance and auditability of existing repository artifacts. They are not authorized story chronology, must not be canon-promoted, and must not be used to advance the active timeline while the first-twenty gate is NOT PASSED / HOLD. Their presence here records what those files contain, not approval of their events.
+**Quarantined continuation-artifact chronology:** The Chapter 21–34 entries below are retained solely to preserve the provenance and auditability of existing repository artifacts. They are not authorized story chronology and must not be canon-promoted. The 2026-12-11 PASS for Chapters 1–20 does not release or validate these continuation artifacts. Separate explicit author clearance and a continuation-specific gate are required before any of these events can enter active canon.
 
-For active planning, use the Chapter 20 endpoint and the independent-range handoff brief. Do not draft, revise, import, or re-sequence Chapters 21–40 until the review, blueprint, combined chapter-state record, and expansion status all carry a matching release decision.
+For future planning, use only the Chapter 20 endpoint and the independent-range handoff brief. The first-twenty PASS does not authorize drafting, revising, importing, or re-sequencing Chapters 21–40. Such work requires separate explicit author direction and a continuation-specific audit and release decision.
 
 ## Quarantined continuation-artifact chronology — Chapters 21–34 (audit only)
 | CR 623, after the local wind shift in Chapter 26 | ~11 | Protagonist approaches slab refuge with wind carrying her scent away; observes low-bodied animal use a narrow seam, fails to intercept it, and withdraws rather than force the rock. Drinks from the visible runnel and returns to temporary overhang; no prey captured or topology connection established | 27 |
