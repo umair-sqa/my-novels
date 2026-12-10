@@ -70,6 +70,4 @@ The overhang gave her shade. It did not give her food.
 
 She settled with her forelimbs folded beneath her chest and kept her head raised toward the slope. Hunger remained, quiet but present. The dry seam had not become useless forever. It had only failed her today.
 
-She would have to look again, or find another place.
-
-For now, she rested without tearing at the stone.
+She turned her head from the pinholes. The patch had offered food once and none today; scraping at it would not make the hidden bodies appear. She climbed the last stretch to the overhang and settled with the runnel's thin sound below her. Hunger remained, but she had stopped spending effort on an opening she could not see into.

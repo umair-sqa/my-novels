@@ -70,8 +70,6 @@ On the climb back, her stomach was no longer empty, but it was not full. The ins
 
 At the overhang she paused before entering. The roof still blocked the wind from one side. The lower approach remained open, and the shelter offered no second exit. She settled near the rear wall, facing the entrance.
 
-The runnel continued below. The warm seam beside it might hold insects again when the light reached the stone. She had eaten a few, but she did not know whether they would return tomorrow, whether the wet patch would dry, or whether a larger creature also used the place.
+The runnel continued below. The warm seam might hold insects again when the light reached the stone, but the pinholes had hidden more than she could reach. She had eaten a few; the small sharp taste lingered, while the hollow beneath her ribs did not.
 
-For now, she had found something her body could catch.
-
-It was not enough to make the shelf safe. It was enough to make the next search less blind.
+She left the patch without breaking its crust. The next meal would have to come from somewhere else, or from the same stone under a condition she had not yet seen.
