@@ -4,7 +4,7 @@
 - **Status:** DRAFTING
 - **Primary genre:** Naruto AU / political fantasy / post-war founding saga
 - **POV / tense:** Close third-person; past tense; canon-true voices
-- **Target length:** Long-form serial (79 promoted chapters in `07-CHAPTERS/`)
+- **Manuscript length:** Long-form serial; 79 promoted chapters are currently in `07-CHAPTERS/`
 - **Draft progress:** 79 promoted chapter files in `07-CHAPTERS/`
 
 ## Premise
