@@ -4,7 +4,7 @@
 >
 > **CURRENT MANUSCRIPT GATES (2026-12-11):** Chapters 1–20 have **PASS WITH SCOPE RESTRICTIONS**. Chapters 21–34 have **PASS WITH WATCHPOINTS — READY FOR CONTINUED MANUSCRIPT DEVELOPMENT**. The latter are still quarantined continuation drafts, not canon and not publication-approved.
 >
-> **REVISION BRANCH:** [PR #19](https://github.com/umair-sqa/my-novels/pull/19) contains a minimal-impact editorial revision candidate for Chapters 21–34. Its revised text still needs a branch-specific integrated regression and your review before merge. The continuation audit does not promote any chapter.
+> **REVISION:** [PR #19](https://github.com/umair-sqa/my-novels/pull/19) merged on 2026-12-12. Its revised Chapters 21–34 passages received a focused manual regression against the integrated audit and governing canon references. Chapters 21–34 remain quarantined continuation drafts, not canon; the merge does not promote them. See the [revision log](11-REVISION/ALL-34-CHAPTER-REVISION-LOG.md).
 >
 > **PUBLICATION STATUS:** Not publication-ready. The restricted manuscript pass is not a platform-compliance, copyedit, commercial-readiness, or external-publication approval. Open biology, ecology, water, and shelter questions remain deliberately unresolved.
 
@@ -12,7 +12,7 @@
 
 ## Quarantined continuation artifacts — historical exit-state notes
 
-The Chapter 27–34 summaries below preserve the baseline exit states used by the continuation audit. They are not canon promotion records. For revised candidate text and chapter-specific editorial changes, consult [PR #19](https://github.com/umair-sqa/my-novels/pull/19) and its revision log. Where an older note says the sequence is held pending the first-twenty gate, the 2026-12-11 integrated audit supersedes that older status: continuation development is permitted under watchpoints, but publication and canon promotion remain separate decisions.
+The Chapter 27–34 summaries below preserve the baseline exit states used by the continuation audit. They are not canon promotion records. For the merged revised text and chapter-specific editorial changes, consult [PR #19](https://github.com/umair-sqa/my-novels/pull/19) and the [revision log](11-REVISION/ALL-34-CHAPTER-REVISION-LOG.md). Where an older note says the sequence is held pending the first-twenty gate, the 2026-12-11 integrated audit supersedes that older status: continuation development is permitted under watchpoints, but publication and canon promotion remain separate decisions.
 
 ## Quarantined continuation artifact — Chapter 27 (audit only; not active canon)
 
