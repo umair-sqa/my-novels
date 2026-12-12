@@ -5,7 +5,7 @@
 - **Primary genre:** Naruto AU / political fantasy / post-war founding saga
 - **POV / tense:** Close third-person; past tense; canon-true voices
 - **Target length:** Long-form serial (77 chapters in 07-CHAPTERS)
-- **Draft progress:** 77 chapters in `07-CHAPTERS/`
+- **Draft progress:** 79 promoted chapter files in `07-CHAPTERS/`
 
 ## Premise
 AU of the Fourth Shinobi World War. Canon holds to Madara's Infinite Tsukuyomi. Kaguya stays sealed in ancient history and never enters the war. After Zetsu's betrayal and Madara's death, Naruto and Sasuke's choices force the founding of an independent Uchiha kingdom under law.
