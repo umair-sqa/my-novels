@@ -56,4 +56,3 @@ The seam held beneath her claws. She used the same holds as before, but did not 
 
 She could now find the runnel by its sound and by three marks along its short visible course. She knew where it passed under the flat stone and where it disappeared beneath the low arch. She had not found its source. She had not followed it to an open pool or a larger stream. The rock still kept most of its path from her.
 
-She folded her wings and rested. The water continued to move beneath the low arch, out of sight.
