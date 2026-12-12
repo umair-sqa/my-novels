@@ -60,6 +60,4 @@ The old resting place was easier to enter and leave. It gave her room to turn, a
 
 She settled near the rear wall, facing the entrance. The air still moved across the shelf, but less of it reached her body.
 
-The higher pocket remained in her memory: the cool current in its crack, the dry floor, the roof that forced her head low. She would not sleep there yet. She would need to approach it again, in another wind, before trusting the stone.
-
-For now, the overhang was still the place she knew.
+The higher pocket had changed the pressure of the wind against her scales, but not the shape of its limits: one narrow way in, no room to turn, and a roof close to her wing joints. She kept it in memory as a place to wait briefly, not a place to sleep.

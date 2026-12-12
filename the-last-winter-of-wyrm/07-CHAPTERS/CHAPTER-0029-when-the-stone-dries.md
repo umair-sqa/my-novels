@@ -70,6 +70,3 @@ The overhang gave her shade. It did not give her food.
 
 She settled with her forelimbs folded beneath her chest and kept her head raised toward the slope. Hunger remained, quiet but present. The dry seam had not become useless forever. It had only failed her today.
 
-She would have to look again, or find another place.
-
-For now, she rested without tearing at the stone.

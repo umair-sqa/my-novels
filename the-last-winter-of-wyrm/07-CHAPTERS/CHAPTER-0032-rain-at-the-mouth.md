@@ -62,8 +62,6 @@ The outer shelf shone. The familiar broken block was visible through the thinnin
 
 She stayed beneath the roof.
 
-The overhang had kept the direct rain from reaching the place where she rested. It had not kept the entrance dry, and the damp had reached the rear floor. She had not tested it in a longer storm, against falling stone, or with another animal approaching. It was still only the place she knew.
+The overhang had kept the direct rain from reaching the place where she rested. It had not kept the entrance dry, and the damp had reached the rear floor. She had not tested it in a longer storm, against falling stone, or with another animal approaching. It remained usable under this one shower, nothing more.
 
-For now, she had learned where the water crossed its mouth.
-
-She settled again, facing the shelf. Hunger remained. The rain had changed the route to the runnel, not answered the need that drew her there.
+She watched the runoff thin across the raised entrance. A few grains moved with it and disappeared at the outer lip. The lower route had changed colour beneath the rain; she would not descend until she could read the footing again.

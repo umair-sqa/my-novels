@@ -86,10 +86,6 @@ From the higher shelf she could see the slab's upper surface. It lay flat agains
 
 The protagonist settled near the overhang's mouth. The animal had been real; she had seen its head and part of its body. She had reached the place where it hid and had struck too late. The stone protected it better than her speed could overcome.
 
-She could return when the wind came from another direction. She could watch the far edge rather than the near one. She could search for a route that did not require lifting the slab.
-
-But the animal had not become food merely because she knew where it sheltered.
-
 She folded her wings and rested with her forefeet beneath her chest. The sting in one claw faded as the shelf cooled. Below, the runnel continued to move. Beneath the slab, the small animal remained out of reach.
 
-For the next attempt, she would need more than a faster lunge.
+She had learned the cost of putting her foot beneath a weight she could not move. Next time she would watch the opening before she chose where to strike. For now, she kept the sore claw clear of the stone and let the failed attempt settle into memory.

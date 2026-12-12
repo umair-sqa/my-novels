@@ -62,6 +62,4 @@ She had found a way to move between several places without crossing the loose sl
 
 She rested until the light shifted across the floor.
 
-Then she rose and looked once more toward the broken block, fixing its shape against the pale slab and the dark cleft beyond. If she returned, she would know where to begin.
-
-For now, knowing the way back was enough.
+She rose and left the unstable descent untouched.
