@@ -43,4 +43,4 @@ my-novels/
 - ON-HOLD
 - COMPLETED
 
-See [NOVEL-INDEX.md](NOVEL-INDEX.md) for the catalogue. This repository stores the novels; the prompt book stores the reusable process.
+See [NOVEL-INDEX.md](NOVEL-INDEX.md) for the catalogue and [RELEASE-REGISTER.md](RELEASE-REGISTER.md) for the current manuscript, approval, canon, and release gates. This repository stores the novels; the prompt book stores the reusable process.
