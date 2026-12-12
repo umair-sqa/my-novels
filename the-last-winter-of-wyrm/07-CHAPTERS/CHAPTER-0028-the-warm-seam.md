@@ -70,4 +70,3 @@ On the climb back, her stomach was no longer empty, but it was not full. The ins
 
 At the overhang she paused before entering. The roof still blocked the wind from one side. The lower approach remained open, and the shelter offered no second exit. She settled near the rear wall, facing the entrance.
 
-She left the patch without breaking its crust. Behind her, the insects withdrew beneath the thin cover until no movement crossed the exposed stone.
