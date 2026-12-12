@@ -11,7 +11,7 @@
 - `02-STORY-BOOK.md`, `04-DRAGON-BIOLOGY.md`, and `11-REVISION/STORYTELLING-BIBLE.md` govern story facts and prose.
 - The protagonist remains a four-limbed, pterosaur-inspired true dragon with close-third sensory POV. No humanoid transformation, reincarnation, game mechanics, divine intervention, arbitrary power increase, or unsupported flight capability is introduced.
 - The 3,000-year minimum lifespan supersedes the old 180-year chronology. Numerical growth, adult dimensions, reproductive maturity, and adult flight parameters remain open.
-- Chapters 21–34 remain quarantined continuation drafts pending the separate first-twenty production gate. The author's approval authorizes this editorial revision pass; it does not silently promote these chapters to canon.
+- Chapters 21–34 remain quarantined continuation drafts, not canon. The 2026-12-11 controlling audit records Chapters 1–20 as PASS WITH SCOPE RESTRICTIONS and Chapters 21–34 as PASS WITH WATCHPOINTS for continued manuscript development. These are manuscript/continuation gates only, not canon promotion or publication approval. This branch's revised Chapters 21–34 still require a fresh integrated regression and author acceptance before merge or promotion.
 - No new prey species, food source, magical ability, injury, route, shelter, or plot event was introduced by this pass.
 
 ## Chapter disposition
@@ -22,18 +22,18 @@
 | 11–20 | Retained; no new manuscript edits | The second-pass developmental work and 2026-12-10 regression are already recorded. No new material contradiction was found; no arbitrary length expansion is warranted. |
 | 21 | Revised | Combined repeated shelter/entrance observations into one concise close, retaining the open approach and unresolved water/prey conditions. |
 | 22 | Revised | Reframed the ending as a specific tactical lesson from the failed interception and foreclaw sting, rather than another generalized statement about needing a better attempt. |
-| 23 | Revised | Removed the repeated shelter/water aphorism and ended on the visible limit of the runnel's course. Timeline wording now places this observation later on the same day as Chapter 22. |
-| 24 | Revised | Replaced the generic “knowing the way back” close with the actual limit of the cleft route: it bypasses part of the loose slope but does not reach the unstable descent. |
-| 25 | Revised | Made the return decision explicit: the overhang is easier to turn and reach, but its approach remains exposed and it provides no dependable food. |
+| 23 | Revised | Removed the duplicated final water-course observation because the preceding paragraph already establishes where the runnel disappears. The chapter now ends on that established limit. Timeline wording places this observation later on the same day as Chapter 22. |
+| 24 | Revised | Removed the repetitive route recap at the end and retained a concise decision not to test the unstable descent. The earlier chapter text already establishes the cleft's limits. |
+| 25 | Revised | Made the return beneath the roof explicit after the protagonist briefly reassesses the shelf. The overhang remains easier to turn and reach, but its approach remains exposed and it provides no dependable food. |
 | 26 | Revised | Distinguished the higher recess as a brief windbreak rather than a viable sleeping place, based on its narrow entrance, lack of turning room, and proximity to the wing joints. |
-| 27 | Revised | Compressed the repeated failed-interception recap into one decision: stop another scrape against the inaccessible seam and return to the overhang. |
-| 28 | Revised | Removed repeated food-sufficiency commentary from the ending; the final image is the insects withdrawing beneath cover, leaving the patch's recurrence uncertain. |
-| 29 | Revised | Made the protagonist's resource decision explicit: she stops spending effort scraping at an unobservable patch and leaves it undisturbed. |
+| 27 | Revised | Corrected an accidental second climb to the overhang after the protagonist was already there. Hunger redirects her attention toward the damp stone beside the runnel; she does not descend again. |
+| 28 | Revised | Removed a post-return paragraph that made the protagonist leave the patch and observe the insects after she had already reached the overhang. The chapter now ends at her established resting position; the small feeding remains unchanged. |
+| 29 | Revised | Removed a second climb/settlement and repeated hunger summary that duplicated the preceding return to the overhang. The chapter now ends when the protagonist recognizes that the dry patch has failed her today. |
 | 30 | Revised | Removed repeated wind/shelter assessment; the ending makes the decision to remain in the roomier overhang until the gusts ease. |
-| 31 | Revised | Replaced the repeated “for now” reflection with the immediate consequence that wind is erasing the impressions; she retains their direction but does not follow unstable scree. |
+| 31 | Revised | Removed a second description of wind erasing the impressions, which had already occurred in the preceding paragraph. The fading scent and the earlier decision not to follow the scree remain the ending evidence. |
 | 32 | Revised | Retained the one-shower limitation and ended on runoff carrying grit away and the decision not to descend until footing can be read. |
 | 33 | Revised | Removed repeated statements about the tiny capture; the chapter now closes on a drop striking the searched crease with no movement in response. |
-| 34 | Revised | Reordered the opening so thirst motivates the return to the runnel; the ending preserves the unexplained click without repeating the earlier statement that it did not recur. |
+| 34 | Revised | Reordered the opening so thirst motivates the return to the runnel. Removed a repeated closing interpretation of the unexplained click; the earlier on-page event remains unresolved and the final image is the runoff disappearing into stone. |
 
 ## Audit items resolved by this pass
 
@@ -51,7 +51,7 @@
 - **Water source, quality, and long-term reliability:** Still unknown. The protagonist drinks from the observed runnel; the manuscript does not certify it as safe.
 - **Shelter durability and territorial security:** Still unknown. The overhang remains temporary and exposed; the higher recess remains condition-specific.
 - **Track-maker and small-creature identities:** Remain unidentified.
-- **First-twenty production gate:** Remains NOT PASSED / HOLD until the author-directed consolidated release criteria are completed in the controlling records. This revision does not change that gate.
+- **First-twenty manuscript gate:** PASS WITH SCOPE RESTRICTIONS per `11-REVISION/CHAPTER-PIPELINE-RELEASE-READINESS.md` and the 2026-12-11 integrated audit. This is not unconditional publication approval. Chapters 21–34 remain non-canon continuation drafts; the revised branch text still needs its own integrated regression and author decision.
 
 ## Final prose regression pass
 
