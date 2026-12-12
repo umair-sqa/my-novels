@@ -1,7 +1,7 @@
 # The Shadow That Cultivates
 
 - **Folder:** `the-shadow-that-cultivates`
-- **Status:** REVISION
+- **Status:** PAUSED / REBUILD PLANNED
 - **Primary genre:** Progression fantasy / dark cultivation mystery
 - **POV / tense:** Close third / first-person legacy mix per source drafts; rebuild track defines preferred voice
 - **Draft progress:** 23 legacy chapters in `07-CHAPTERS/`; rebuild Chapter 1 draft in `11-REVISION/chapters/rebuild/`
@@ -22,6 +22,10 @@ Shen Li cannot cultivate normally, but his shadow cultivates independently. Powe
 - [Research](09-RESEARCH/)
 - [Revision / rebuild track](11-REVISION/)
 - [Archive](10-ARCHIVE/)
+
+## Current work status
+
+**PAUSED — rebuild planned.** The false-claw-mark timing discrepancy is deliberately deferred to the rebuild. Neither the before-dawn-drum nor post-drum-scramble version is selected as canon. Preserve the existing v3 candidate and both archived tracking records unchanged until the rebuilt opening reconciles the event order and receives author approval.
 
 ## Current rebuild candidate
 
