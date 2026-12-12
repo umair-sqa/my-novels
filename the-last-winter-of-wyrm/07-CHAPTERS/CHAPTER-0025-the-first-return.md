@@ -58,4 +58,4 @@ She folded her limbs beneath her and rested with her head turned toward the entr
 
 When the light shifted, she rose and moved to the shelf again. The climb had cost effort, but her legs were steady. She could return here after another circuit if the route remained passable. She would not sleep deeply while the lower approach stayed open.
 
-The overhang remained the better resting place: she could turn beneath its roof, reach the entrance without squeezing through stone, and climb back by a route she knew. Its open approach still left her exposed, and the lower shelf offered no dependable food. She settled facing the entrance, not the rear wall, and listened to the wind moving over the slope.
+The overhang remained the better resting place: she could turn beneath its roof, reach the entrance without squeezing through stone, and climb back by a route she knew. Its open approach still left her exposed, and the lower shelf offered no dependable food. She climbed back beneath the roof, then settled facing the entrance and listened to the wind moving over the slope.
