@@ -15,7 +15,7 @@
 - Limitation: maps are planning geometry, not surveyed GIS.
 
 ## Phase 2 — Ecology and biology
-**Status: COMPLETE**
+**Status: FOUNDATION COMPLETE; MULTI-MILLENNIAL DRAGON MODEL OPEN**
 - Regional food webs and fauna catalogue.
 - Apex predators and competitors.
 - Dragon body plan and qualitative flight/physiology principles.
