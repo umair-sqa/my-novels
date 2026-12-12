@@ -1,6 +1,12 @@
-# Final Hunt and Dragon Death — Design Specification
+# Final Hunt and Dragon Death — Legacy Design Record
 
-**Status:** SELECTED WORKING CANON — scene execution remains unwritten  
+> **Status: LEGACY / NOT CURRENT CANON.** This document was written for the superseded 180-year lifespan and CR 792 ending. Its age-180 conditions, named hunter Teren Vale, expedition roster assumptions, specific ward implementation, timing, and encounter details must not be used as the current endgame. The final death and its agent/mechanism remain open for redesign under the multi-millennial life history. See [Full-Series Arc Plan](11-REVISION/FULL-SERIES-ARC-PLAN.md).
+
+> **Potentially reusable principles only:** a mortal ending should be physically credible; old limitations must accumulate gradually; any hunter's knowledge needs a documented evidence chain; tools and wards must retain narrow costs and failure modes; the dragon remains dangerous; and the aftermath must show ecological and social consequences. These are planning principles, not authorization to reuse the old scene.
+
+---
+
+**Historical status:** Prior working draft; superseded where it depends on the 180-year chronology or named expedition  
 **Related:** [27 — Phase 2 Chronology](27-PHASE-2-CHRONOLOGY-AND-LIFE-ANCHORS.md), [47 — History](47-HISTORY-AND-180-YEAR-CHRONOLOGY.md), [54 — Humanoid Knowledge](54-HUMANOID-KNOWLEDGE-OF-DRAGONS.md)
 
 ## 1. Conditions at age 180
