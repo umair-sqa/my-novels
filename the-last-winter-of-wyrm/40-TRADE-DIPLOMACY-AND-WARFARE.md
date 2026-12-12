@@ -107,7 +107,7 @@ A rational authority may tolerate a dragon if the cost of removal exceeds the co
 
 ## 8. The long view
 
-Across 180 years, trade routes and political incentives change. A road that once carried ore may be abandoned; a river town may grow around a safer crossing; a guild may merge with a state office; a border may shift after a succession crisis.
+Across the protagonist's multi-millennial lifespan, trade routes and political incentives change repeatedly. A road that once carried ore may be abandoned; a river town may grow around a safer crossing; a guild may merge with a state office; a border may shift after a succession crisis. Human institutions and records, not a single human witness, must carry continuity across generations.
 
 The dragon's memory may preserve old route patterns long after the humans who built them are gone. This contrast can reinforce the novel's natural-history perspective.
 

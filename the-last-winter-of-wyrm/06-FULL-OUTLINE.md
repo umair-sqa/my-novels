@@ -1,6 +1,8 @@
 # Full Novel Outline — The Last Winter of Wyrm
 
-This is a provisional macro-outline. The first twenty chapters have been rebuilt as the protagonist's family-childhood and dispersal saga. Later saga architecture remains provisional and must be developed around the multi-millennial life history. Do not add filler merely to reach a target count.
+**Current use:** The detailed chapter outline for Part I, Chapters 1–20, remains the current outline for the authorized opening saga. For the complete proposed series architecture beyond Chapter 20, use [Full-Series Arc Plan](11-REVISION/FULL-SERIES-ARC-PLAN.md).
+
+**Planning boundary:** The short later-part descriptions below are historical placeholders only. They are superseded by the provisional 11-saga map in the Full-Series Arc Plan. Do not use the old 180-year chapter-to-age assumptions or legacy 58-chapter chronology. The new plan remains provisional and does not create canon.
 
 ## Part I — The Warmth Beneath the Mountain
 **Span:** Hatching to approximately age 11  
@@ -41,6 +43,8 @@ The family consists of the protagonist, her mother, and two siblings. The father
 - Leaving at age eleven is territorial independence, not full physical or reproductive adulthood.
 - The father remains an open question until the species' mating system is deliberately designed.
 
+
+> **Legacy outline note:** The former Parts II–IV and later-saga sketches below are retained only as historical planning notes. They do not control current chronology, life-stage ages, or chapter sequence. Rebuild them from the Full-Series Arc Plan and current biological model before use.
 ## Part II — The First Range
 **Span:** Post-dispersal juvenile years  
 The protagonist explores beyond the familiar dungeon, learns surface weather and open-sky movement, makes costly hunting mistakes, encounters unfamiliar species and competing predators, and gradually establishes a small independent range. The former ravine, crosswind, herd grazer, forest competitor, and Basalt Den material may be selectively reused, but all ages and injuries must be recalculated.

@@ -88,7 +88,7 @@ The selected local authority, settlement names, and charter are recorded in [46 
 
 ## 6. Political change over the novel's timescale
 
-The protagonist lives for roughly 180 years. Political continuity should not be assumed across that span.
+The protagonist's natural lifespan is at least 3,000 years, though her maximum lifespan and exact death date remain OPEN. Political continuity cannot be assumed across that span: institutions may persist, but rulers, borders, laws, trade routes, settlement patterns, and records will change repeatedly. Use the Full-Series Arc Plan for the multi-millennial story architecture; do not use the retired 180-year chronology.
 
 - Local rulers die, inherit, are deposed, or lose authority.
 - Roads shift as bridges fail, forests regrow, and trade routes change.
