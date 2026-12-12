@@ -11,7 +11,7 @@
 - `02-STORY-BOOK.md`, `04-DRAGON-BIOLOGY.md`, and `11-REVISION/STORYTELLING-BIBLE.md` govern story facts and prose.
 - The protagonist remains a four-limbed, pterosaur-inspired true dragon with close-third sensory POV. No humanoid transformation, reincarnation, game mechanics, divine intervention, arbitrary power increase, or unsupported flight capability is introduced.
 - The 3,000-year minimum lifespan supersedes the old 180-year chronology. Numerical growth, adult dimensions, reproductive maturity, and adult flight parameters remain open.
-- Chapters 21–34 remain quarantined continuation drafts, not canon. The 2026-12-11 controlling audit records Chapters 1–20 as PASS WITH SCOPE RESTRICTIONS and Chapters 21–34 as PASS WITH WATCHPOINTS for continued manuscript development. These are manuscript/continuation gates only, not canon promotion or publication approval. This branch's revised Chapters 21–34 still require a fresh integrated regression and author acceptance before merge or promotion.
+- Chapters 21–34 remain quarantined continuation drafts, not canon. The 2026-12-11 controlling audit records Chapters 1–20 as PASS WITH SCOPE RESTRICTIONS and Chapters 21–34 as PASS WITH WATCHPOINTS for continued manuscript development. These are manuscript/continuation gates only, not canon promotion or publication approval. On 2026-12-12, all modified Chapter 21–34 passages were checked against the controlling integrated audit, Story Book, Dragon Biology, and Storytelling Bible. No new blocker or high-severity continuity conflict was found in the revisions. The author authorized PR #19 to merge on 2026-12-12. This merge authorization does not promote Chapters 21–34 to canon or grant publication approval.
 - No new prey species, food source, magical ability, injury, route, shelter, or plot event was introduced by this pass.
 
 ## Chapter disposition
@@ -51,7 +51,7 @@
 - **Water source, quality, and long-term reliability:** Still unknown. The protagonist drinks from the observed runnel; the manuscript does not certify it as safe.
 - **Shelter durability and territorial security:** Still unknown. The overhang remains temporary and exposed; the higher recess remains condition-specific.
 - **Track-maker and small-creature identities:** Remain unidentified.
-- **First-twenty manuscript gate:** PASS WITH SCOPE RESTRICTIONS per `11-REVISION/CHAPTER-PIPELINE-RELEASE-READINESS.md` and the 2026-12-11 integrated audit. This is not unconditional publication approval. Chapters 21–34 remain non-canon continuation drafts; the revised branch text still needs its own integrated regression and author decision.
+- **First-twenty manuscript gate:** PASS WITH SCOPE RESTRICTIONS per `11-REVISION/CHAPTER-PIPELINE-RELEASE-READINESS.md` and the 2026-12-11 integrated audit. This is not unconditional publication approval. Chapters 21–34 remain non-canon continuation drafts; their revised passages received a focused regression against the integrated baseline on 2026-12-12. The merge does not change their canon status.
 
 ## Final prose regression pass
 
@@ -69,8 +69,10 @@ A second copy-edit pass checked revised endings against the paragraphs immediate
 - [x] Preserve unknown fauna and track-maker identities.
 - [x] Verify the branch still contains all 34 chapter files; Chapters 1–20 match `main` byte-for-byte, and only Chapters 21–34 have manuscript changes.
 - [x] Verify `main` remains at its original base commit; all edits are isolated on the revision branch.
-- [ ] Final integrated regression of all 34 revised manuscripts and downstream continuity records.
-- [ ] Author review and approval before any merge or canon promotion.
+- [x] Focused regression of all modified Chapter 21–34 passages against the 2026-12-11 integrated Chapters 1–34 audit and governing canon references on 2026-12-12; no new blocker or high-severity continuity conflict was found.
+- [x] Author authorization to merge PR #19 received on 2026-12-12. This authorization applies to merging the revision candidate only; it does not approve canon promotion or publication.
+- [ ] Repeat a full-sequence audit after any material plot, chronology, or continuity changes.
+- [ ] Obtain separate author approval before any canon promotion or external publication.
 
 ## Scope note
 
