@@ -44,7 +44,7 @@ A chapter-level PASS does not automatically satisfy the other stages. Archived o
 ### The Shadow That Cultivates
 - The rebuild architecture is stored under `11-REVISION/`; the 23 chapter files in `07-CHAPTERS/` are legacy material.
 - The Chapter 1 v3 review says the candidate passed its focused internal gate but retains open validation items, including the Chapter 1–2 handoff watch and missing execution of the original checker.
-- The older archived story-bible timeline and tracking timeline disagree about the opening incident's day assignment and claw-mark timing. Neither has been silently selected as rebuild canon.
+- The Day 0 night / Day 1 pre-dawn labels may reflect differing day-boundary conventions; the material unresolved conflict is whether the false-claw-mark operation occurs before the dawn drum or during the post-drum scramble. Chapter 1 v3 uses the latter, but remains an unapproved candidate.
 - The Chapter 1 v3 candidate remains separate from the active manuscript until the author accepts it.
 
 ### Ember of the Fallen Leaf
@@ -60,7 +60,7 @@ A chapter-level PASS does not automatically satisfy the other stages. Archived o
 ## Decisions still requiring the author
 
 1. **Ember:** Supply the exact previously approved Chapter 2 v0.3 file or identify its authoritative source. The current v0.4 must remain unapproved until this is resolved or you explicitly choose to review/adopt a new version.
-2. **Shadow:** Choose whether the rebuild should adopt the chronology represented in Chapter 1 v3 (third-night-bell incident before the following dawn drum) or retain a different timeline. The archived timeline variants conflict and are not adequate authority by themselves.
+2. **Shadow:** Should the false-claw-mark operation occur before the dawn drum (one archived tracker) or during the post-drum scramble (the other archived tracker and the Chapter 1 v3 candidate review)? The day labels around the preceding night may simply reflect different day-boundary conventions.
 3. **Wolf:** No choice is required to keep current main Chapter 6 authoritative. A decision is needed only if you want the separate archived rewrite candidate adopted instead.
 
 ## Operating rule
