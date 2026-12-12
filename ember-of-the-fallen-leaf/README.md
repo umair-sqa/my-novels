@@ -3,9 +3,13 @@
 - **Folder:** `ember-of-the-fallen-leaf`
 - **Status:** DRAFTING
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** The active `07-CHAPTERS/` directory contains the expanded 29-chapter sequence merged by [PR #15](https://github.com/umair-sqa/my-novels/pull/15) on Dec 9, 2026. Chapter 1 remains approved and unchanged; Chapters 3–4 are author-approved. The previously approved Chapter 2 v0.3 text was recorded as approved but its exact contents were not recovered. The active Chapter 2 v0.4 is an unapproved reconstruction candidate. Chapters 5–29 remain author-review drafts and are not approved. The earlier v0.4 Chapters 5–20 are preserved in the archive.
+- **Current manuscript:** The active `07-CHAPTERS/` directory contains the expanded 29-chapter sequence merged by [PR #15](https://github.com/umair-sqa/my-novels/pull/15) on Dec 9, 2026. Chapter 1 remains approved and unchanged; Chapters 3–4 are author-approved. The previously approved Chapter 2 v0.3 text was not recovered. The author has authorized a fresh rebuild using the current Chapter 2 v0.4 reconstruction as the working source. This rebuild is paused for now; the current v0.4 remains an unapproved reconstruction candidate and must not be relabelled as v0.3. Chapters 5–29 remain author-review drafts and are not approved. The earlier v0.4 Chapters 5–20 are preserved in the archive.
 - **Draft quality status:** The expanded sequence has mechanical checks recorded for numbering, titles, em dashes, and pause punctuation. Those checks and the structural integration review do not constitute a full developmental, continuity, voice, prose, or serial-readiness approval. Chapters 5–29 remain unapproved. Chapter 17 has a v0.6 revision; other expanded chapters are v0.5. The full manuscript still needs a continuous developmental, character/relationship, prose, and serial-readiness review.
 - **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
+
+## Current work status
+
+**PAUSED — Chapter 2 rebuild planned.** When work resumes, use the current v0.4 reconstruction as source material, then produce a fresh canon-checked Chapter 2. Validate it against the Story Book, full outline, Ren's character arc, Sasuke's autonomy, Sakura's medical authority, chronology, power-system limits, and the adjacent approved Chapters 1, 3 and 4. Do not treat the working v0.4 as approved or as a recovered copy of v0.3. Do not alter approval status until the rebuilt chapter passes review and the author approves that exact version.
 
 ## Project files
 
