@@ -23,6 +23,10 @@ Shen Li cannot cultivate normally, but his shadow cultivates independently. Powe
 - [Revision / rebuild track](11-REVISION/)
 - [Archive](10-ARCHIVE/)
 
+## Current work status
+
+**PAUSED — rebuild planned.** The false-claw-mark timing discrepancy is deliberately deferred to the rebuild. Neither the before-dawn-drum nor post-drum-scramble version is selected as canon. Preserve the existing v3 candidate and both archived tracking records unchanged until the rebuilt opening reconciles the event order and receives author approval.
+
 ## Current rebuild candidate
 
 - [Chapter 1 v3 candidate](https://github.com/umair-sqa/my-novels/blob/rebuild/shadow-ch1-v3-focused-revision/the-shadow-that-cultivates/chapters/rebuild/chapter_01_v3.md) — internal review PASS WITH OPEN VALIDATION ITEMS; not author-approved and not canon-promoted.
