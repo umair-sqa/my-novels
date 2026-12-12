@@ -39,14 +39,17 @@ The Rhyven March grants the CSDC a renewable 12-year operating charter after sur
 
 It does not grant ownership of the basin, unrestricted access to village water or grazing, ownership of all living organisms, permission to pollute public water, sovereignty over residents, or automatic rights to destroy animals outside immediate safety necessity.
 
-## 7. Story sequence
-- Dragon age ~33: local tracks and incidents prompt a survey proposal.
-- Age ~35: CSDC teams map accessible passages and identify useful deposits.
-- Age ~37: the March grants the 12-year charter after local objections and safety conditions.
-- Age ~39: the dragon tests the operation and is wounded by a prepared defensive response.
-- Age ~40–44: the company changes ward placement, patrol routines, and access schedules; the dragon learns recurring patterns.
+## 7. Story sequence — provisional, not age-anchored
 
-This supports Chapters 25–30. Exact calendar years align in the master timeline.
+The following event order is a possible Cinderfall institutional arc, not a fixed chronology:
+
+- Local tracks, livestock incidents, route changes, or dungeon disturbances prompt a survey proposal.
+- CSDC teams map accessible passages and identify a plausible resource or research value.
+- The March considers and may grant a limited operating charter after local objections, access-rights review, and safety conditions.
+- The dragon encounters the changed human activity and responds according to her territorial habits, sensory evidence, and available capabilities.
+- The company changes ward placement, patrol routines, access schedules, and environmental procedures; the dragon may learn recurring patterns in return.
+
+The former ages around 33–44 and their specific chapter assignments belong to the superseded 180-year chronology. Do not reuse them. The charter event belongs where the developing story's biological, territorial, ecological, and civilizational conditions make it causal. Exact calendar years and chapter numbers remain OPEN until the multi-millennial timeline is designed.
 
 ## 8. Environmental obligations
 The charter requires water-quality monitoring, no extraction during documented breeding periods in marked sensitive chambers, ventilation and gas monitoring, incident reports after collapse or surge, compensation review for proven village damage, and emergency closure authority for the March warden. The company may evade or underfund some obligations; that is institutional failure, not a contradiction in the charter.
