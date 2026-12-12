@@ -1,10 +1,18 @@
 # The Last Winter of Wyrm — Project Status
 
-> **ACTIVE CANON / AUTHORIZED MANUSCRIPT:** Chapters 1–20 only. Chapter 20 is the sole authorized narrative endpoint.
+> **ACTIVE CANON / AUTHORIZED MANUSCRIPT:** Chapters 1–20 only. Chapter 20 remains the sole canon-authorized narrative endpoint.
 >
-> **PRODUCTION GATE:** FIRST-TWENTY NOT PASSED / HOLD. Chapters 21–34 and their state/review records are retained as quarantined historical continuation artifacts only. Their individual “accepted” labels do not authorize continuation or canon promotion. Do not draft, revise, import, re-sequence, or promote Chapters 21–40 until all controlling release records explicitly pass.
+> **CURRENT MANUSCRIPT GATES (2026-12-11):** Chapters 1–20 have **PASS WITH SCOPE RESTRICTIONS**. Chapters 21–34 have **PASS WITH WATCHPOINTS — READY FOR CONTINUED MANUSCRIPT DEVELOPMENT**. The latter are still quarantined continuation drafts, not canon and not publication-approved.
+>
+> **REVISION BRANCH:** [PR #19](https://github.com/umair-sqa/my-novels/pull/19) contains a minimal-impact editorial revision candidate for Chapters 21–34. Its revised text still needs a branch-specific integrated regression and your review before merge. The continuation audit does not promote any chapter.
+>
+> **PUBLICATION STATUS:** Not publication-ready. The restricted manuscript pass is not a platform-compliance, copyedit, commercial-readiness, or external-publication approval. Open biology, ecology, water, and shelter questions remain deliberately unresolved.
 
 
+
+## Quarantined continuation artifacts — historical exit-state notes
+
+The Chapter 27–34 summaries below preserve the baseline exit states used by the continuation audit. They are not canon promotion records. For revised candidate text and chapter-specific editorial changes, consult [PR #19](https://github.com/umair-sqa/my-novels/pull/19) and its revision log. Where an older note says the sequence is held pending the first-twenty gate, the 2026-12-11 integrated audit supersedes that older status: continuation development is permitted under watchpoints, but publication and canon promotion remain separate decisions.
 
 ## Quarantined continuation artifact — Chapter 27 (audit only; not active canon)
 
