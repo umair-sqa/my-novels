@@ -1,8 +1,9 @@
 # Worldbuilding Completion Register
 
-**Status:** ALL PLANNING PHASES BUILT TO WORKING-CANON LEVEL  
+**Status:** WORLD-BUILDING FOUNDATION COMPLETE; MULTI-MILLENNIAL DRAGON LIFE-HISTORY RECONCILIATION OPEN  
 **Project:** The Last Winter of Wyrm  
-**Draft chapters:** 0
+**Manuscript status:** Chapters 1–20 are the authorized canon baseline; Chapters 21–34 are non-canon continuation drafts. See the [Release Register](../RELEASE-REGISTER.md).  
+**Series architecture:** [Full-Series Arc Plan](11-REVISION/FULL-SERIES-ARC-PLAN.md) — provisional, not new canon.
 
 ## Phase 1 — Physical world and environment
 **Status: COMPLETE**
@@ -17,7 +18,8 @@
 **Status: COMPLETE**
 - Regional food webs and fauna catalogue.
 - Apex predators and competitors.
-- Dragon body plan, growth, breath, energy, reproduction, senescence.
+- Dragon body plan and qualitative flight/physiology principles.
+- **OPEN:** multi-millennial growth curve, energy budget, adult dimensions, powered-flight milestones, reproductive parameters, and senescence schedule. The old 180-year model is superseded.
 - Werewolf and vampire biology.
 - Cinderfall carrying capacity and prey life histories.
 - Limitation: ecological quantities are fictional estimates, not empirical census data.
@@ -36,7 +38,7 @@
 - Crownfold calendar and dating.
 - Avarn language families and naming conventions.
 - Other continental political structures.
-- 180-year chronology.
+- Crownfold calendar and historical reference records; the old 180-year chronology is superseded and cannot govern current drafting. The multi-millennial life chronology remains OPEN.
 - Daily life, belief, philosophy, and mourning.
 - Limitation: no full constructed languages or encyclopedic national histories.
 
@@ -52,18 +54,19 @@
 **Status: COMPLETE AT PLANNING LEVEL**
 - Local settlements and jurisdiction.
 - CSDC charter and operating terms.
-- Named local officials, surveyors, record keepers, and final expedition.
+- Local officials, surveyors, and record-keeping institutions.
 - Humanoid knowledge chain.
-- Final hunt logic and aftermath.
+- **OPEN / legacy:** final hunter, final expedition roster, final-hunt chronology, and fatal mechanism require redesign for the multi-millennial life.
 - Limitation: characters' full scene arcs and dialogue are part of chapter planning, not general worldbuilding.
 
 ## Phase 7 — Integration and continuity audit
-**Status: COMPLETE FOR WORLD-BUILDING HANDOFF**
+**Status: FOUNDATION COMPLETE; LIFE-HISTORY INTEGRATION UPDATE REQUIRED**
 - Master atlas and canonical rules.
 - Cross-reference and consistency rules.
 - Chapter-to-worldbuilding integration matrix.
 - Known limitations and remaining drafting decisions.
-- No chapters drafted.
+- Current 1–20 canon and 21–34 continuation boundaries.
+- Multi-millennial chronology, biology, and final-hunt integration still require an updated cross-reference pass.
 
 ## Completion standard
 "Complete" means the setting has enough coherent rules, geography, ecology, cultures, institutions, history, and story-facing detail to begin detailed chapter planning without inventing foundational world rules mid-scene. It does not mean every settlement, person, language, price, or historical event in Vaelora has been exhaustively enumerated.
