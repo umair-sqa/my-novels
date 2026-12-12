@@ -6,6 +6,8 @@
 >
 > **REVISION:** [PR #19](https://github.com/umair-sqa/my-novels/pull/19) merged on 2026-12-12. Its revised Chapters 21–34 passages received a focused manual regression against the integrated audit and governing canon references. Chapters 21–34 remain quarantined continuation drafts, not canon; the merge does not promote them. See the [revision log](11-REVISION/ALL-34-CHAPTER-REVISION-LOG.md).
 >
+> **FULL-SERIES ROADMAP:** [Provisional Full-Series Arc Plan](11-REVISION/FULL-SERIES-ARC-PLAN.md). It maps the multi-millennial story into 11 flexible sagas and includes a proposed launch/release workflow. It is a planning proposal, not new canon; later arcs and exact ages remain subject to author approval and unresolved biology.
+>
 > **PUBLICATION STATUS:** Not publication-ready. The restricted manuscript pass is not a platform-compliance, copyedit, commercial-readiness, or external-publication approval. Open biology, ecology, water, and shelter questions remain deliberately unresolved.
 
 
