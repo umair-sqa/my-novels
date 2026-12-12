@@ -37,14 +37,15 @@ Guild standards:
 Local measures persist. Survey reports state the standard used.
 
 ## 4. Dragon age
-The protagonist's age is measured in elapsed years since hatching:
-- Age 0: hatching.
-- Age 3: nursery departure.
-- Age 30: sexual maturity and adult range formation.
-- Age 45: prime begins.
-- Age 126: late-life transition begins.
-- Age 150: clear senescent decline.
-- Age 180: final winter and death.
+
+The protagonist's age is measured in elapsed years since hatching.
+
+- Age 0: hatching in CR 612.
+- Approximately age 11 in CR 623: the protagonist leaves the family range. This is territorial independence, not physical or reproductive adulthood.
+- The Story Book establishes a natural lifespan of at least 3,000 years. The maximum lifespan and eventual death date remain OPEN.
+- Exact ages for physical maturity, reproductive maturity, powered flight, prime, and senescence remain OPEN pending a coherent multi-millennial growth and life-history model.
+
+The former ages for nursery departure at 3, sexual maturity at 30, prime at 45, senescence at 126/150, and death at 180 are SUPERSEDED. Do not use them as current chronology. See [Full-Series Arc Plan](11-REVISION/FULL-SERIES-ARC-PLAN.md) for provisional life-stage architecture.
 
 ## 5. Date notation
 Use the form Year 042, Month 07, Day 12, or the compact form Y042.07.12. Dragon age remains separately recorded. Never equate the dragon's age with the current political year unless the timeline explicitly defines the relationship.
