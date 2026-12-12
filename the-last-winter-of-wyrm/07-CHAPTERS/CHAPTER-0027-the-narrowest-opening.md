@@ -90,10 +90,4 @@ She climbed to the overhang.
 
 The route took longer than she wanted. Her breathing deepened by the time she reached the shelf, but her legs remained steady. She settled beneath the roof with her head turned toward the lower stones. The wind passed over the entrance and carried the animal's scent away.
 
-She had come closer to understanding its refuge. She had not come closer to eating it.
-
-When the light shifted, she rose and drank from the runnel. The water moved as before. She returned to the overhang without marking the stone or settling her body as if the place were hers.
-
-The narrow opening remained below, holding whatever it held.
-
-She would have to find food somewhere her body could reach.
+She had come closer to understanding its refuge. She had not come closer to eating it. Hunger turned her attention from the seam to the damp stone beside the runnel. She climbed back to the overhang without another attempt.

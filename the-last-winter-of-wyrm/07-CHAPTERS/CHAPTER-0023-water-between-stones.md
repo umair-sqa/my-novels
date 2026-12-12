@@ -1,6 +1,6 @@
 # Chapter 23 — Water Between Stones
 
-- **Timeline:** CR 623; later on the day following Chapter 21
+- **Timeline:** CR 623; later the same day as Chapter 22, following Chapter 21
 - **Dragon age:** About eleven years
 - **POV:** Close third-person, limited to the protagonist
 - **Location:** Lower western escarpment shelf, below the temporary overhang
@@ -56,8 +56,4 @@ The seam held beneath her claws. She used the same holds as before, but did not 
 
 She could now find the runnel by its sound and by three marks along its short visible course. She knew where it passed under the flat stone and where it disappeared beneath the low arch. She had not found its source. She had not followed it to an open pool or a larger stream. The rock still kept most of its path from her.
 
-The overhang gave her a place to rest while she watched the slope. The water gave her a route to check again.
-
-Neither had promised to remain.
-
-She folded her wings and rested, keeping the channel within sight whenever she lifted her head. The next change in weather might tell her more than another hour of watching the same thin thread. Until then, she would remember the stones that showed it and the places where it vanished.
+She folded her wings and rested. The water continued to move beneath the low arch, out of sight.
