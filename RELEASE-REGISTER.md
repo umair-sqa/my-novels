@@ -39,7 +39,7 @@ A chapter-level PASS does not automatically satisfy the other stages. Archived o
 - Chapters 1–20 retain PASS WITH SCOPE RESTRICTIONS.
 - Chapters 21–34 have PASS WITH WATCHPOINTS and are allowed to continue as manuscript development, while remaining outside canon until separately approved.
 - The audit explicitly says the 34-chapter sequence is not publication-ready. The next arc must change the survival problem or deepen its consequences; do not repeat the same shelter/resource inspection loop.
-- PR #19 is a revision candidate, not a merged or canon-promoted release.
+- PR #19 merged on 2026-12-12. The revised passages in Chapters 21–34 received a focused manual regression against the integrated audit and governing canon references. The merge is not canon promotion: Chapters 21–34 remain quarantined continuation drafts, and Chapters 1–20 remain the active canon baseline.
 
 ### The Shadow That Cultivates
 - The rebuild architecture is stored under `11-REVISION/`; the 23 chapter files in `07-CHAPTERS/` are legacy material.
