@@ -20,6 +20,7 @@ AU of the Fourth Shinobi World War. Canon holds to Madara's Infinite Tsukuyomi. 
 - [Chapters](07-CHAPTERS/)
 - [Continuity](08-CONTINUITY/)
 - [Research](09-RESEARCH/)
+- [Complete Naruto franchise character directory](09-RESEARCH/COMPLETE-NARUTO-FRANCHISE-CHARACTER-DIRECTORY.md) — reference-only; does not override approved AU canon.
 - [Archive](10-ARCHIVE/)
 
 ## Migration note
