@@ -45,4 +45,6 @@ Each manifest retains the prior folder slug as a legacy alias and release-state 
 - [Human-readable novel index](NOVEL-INDEX.md)
 - [Release register](RELEASE-REGISTER.md)
 - [Migration manifest](MIGRATION-MANIFEST.json)
+- [Migration verification report](MIGRATION-VERIFICATION.md)
+- [Migration rollback plan](MIGRATION-ROLLBACK.md)
 - [Unregistered content inventory](UNREGISTERED-CONTENT-INVENTORY.md)
