@@ -1,5 +1,5 @@
 # Chapter 82, writer report (draft v1)
-PR: pending
+PR: https://github.com/umair-sqa/my-novels/pull/33
 File: naruto-the-world-madara-could-not-control/_pipeline/drafts/chapter_82_v1.md · SHA-256: 07e7a61dc5647d1762b84335cf19fd384083726ef3a700f2e029c10f7d0f94ec · Words: 3224 · Date: 2026-12-13
 
 Continues from Chapter 81, "The Barrow" (`_pipeline/drafts/chapter_81_v1.md` on main, SHA-256 `00cafb44893fce388710d8aebd409220c89c7b80c26ac932040f3d444a1ad574`). No promoted `07-CHAPTERS/CHAPTER-0081-the-barrow.md` is on main. The previous promoted chapters are Chapter 80, "The Cord" (`07-CHAPTERS/CHAPTER-0080-the-cord.md`), Chapter 79, "The Slope", and Chapter 78, "The Shelves". The review `_pipeline/reviews/ch81_review_v1.md` was read, including the non-blocking should-fixes. This run does not modify those files.
