@@ -1,5 +1,5 @@
 # Chapter 83, writer report (draft v1)
-PR: pending
+PR: https://github.com/umair-sqa/my-novels/pull/35
 File: naruto-the-world-madara-could-not-control/_pipeline/drafts/chapter_83_v1.md · SHA-256: 1f45dbe463440af3ac161d68ee43b149faa27639220d7b4d79d80e1547b21b32 · Words: 3000 · Date: 2026-12-13
 
 Continues from Chapter 82 v2, "The Seep" (`_pipeline/drafts/chapter_82_v2.md` on main, SHA-256 `0e5c98334fd10d540d40571c04cb4d1f17935dab08c0eafd295ead2da9cde341`). No promoted `07-CHAPTERS/CHAPTER-0082-the-seep.md` is on main. Promoted Chapter 81 is `07-CHAPTERS/CHAPTER-0081-the-barrow.md`. Chapters 79 and 80 were read in `07-CHAPTERS/`. The reviews `_pipeline/reviews/ch82_review_v1.md` and `_pipeline/reviews/ch82_review_v2.md` were read. v1 failed for replaying the one-small-trade shape. v2 passed on the seep, the horse's drink, the refused lie, and the shorter nick. This chapter does not continue from `chapter_82_v1.md`. This run does not modify Chapter 82.
