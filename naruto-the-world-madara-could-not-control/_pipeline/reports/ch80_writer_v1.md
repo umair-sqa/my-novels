@@ -1,4 +1,5 @@
 # Chapter 80, writer report (draft v1)
+PR: https://github.com/umair-sqa/my-novels/pull/29
 File: naruto-the-world-madara-could-not-control/_pipeline/drafts/chapter_80_v1.md · SHA-256: 05cf9851c264ef1b9969bc88987e5566135cd1f658db43076e80cdea13433ebb · Words: 3007 · Date: 2026-12-13
 
 Continues from promoted Chapter 79, "The Slope" (`07-CHAPTERS/CHAPTER-0079-the-slope.md`, SHA-256 `1dd7f9399703fab884e8e02ba5c78a78a2f8f57c4acd8bbb38f5640a4e0f0120`). The previous chapter beside it is promoted Chapter 78, "The Shelves". The pair, the brim's uncollected bargain, the flag still up, and the grade he was standing on were checked against Chapter 79. The green on the spoke, the chalk woman's gap, and the unpriced fall were checked against Chapter 75 and Chapter 78. The review `_pipeline/reviews/ch79_review_v1.md` was read for what that page left unverified. This run does not modify those files.
