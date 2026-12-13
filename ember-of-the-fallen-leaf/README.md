@@ -13,6 +13,8 @@
 
 ## Project files
 
+- [Complete Naruto franchise character directory](09-RESEARCH/COMPLETE-NARUTO-FRANCHISE-CHARACTER-DIRECTORY.md) — reference-only; use only where compatible with this crossover's Story Book and author-approved continuity.
+
 - [Approved Chapter 1](07-CHAPTERS/CHAPTER-0001-the-stray-spark.md)
 - [Chapter 2 reconstruction candidate v0.4](07-CHAPTERS/CHAPTER-0002-subterranean-descent.md)
 - [Approved Chapter 3](07-CHAPTERS/CHAPTER-0003-fire-and-lightning.md)
