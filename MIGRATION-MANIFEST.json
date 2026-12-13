@@ -83,10 +83,13 @@
     "classification": "retained-import-staging"
   },
   "invariants": [
-    "Every existing project blob retains its SHA and internal relative path; only the project root prefix changes.",
-    "No chapter manuscript or archive/revision file content is rewritten.",
-    "No release state, approval, canon or publication record is rewritten.",
+    "Every existing project manuscript, chapter, archive, revision, continuity and research file retains its original blob SHA and internal relative path.",
+    "The Naruto and Ember project README files were intentionally updated to link to the shared-universe library; root index, governance and README files were updated for the new layout.",
+    "No release state, chapter approval, canon decision or external publication record was rewritten.",
     "All unregistered content is retained and inventoried.",
-    "Naruto shared directory is marked research-only and unverified; PR #37 remains open and unmerged."
-  ]
+    "The shared Naruto directory is labelled research-only and unverified; PR #37 remains open and unmerged."
+  ],
+  "movedExistingProjectBlobCount": 1612,
+  "readmePathUpdates": 2,
+  "releaseStateHandling": "No encrypted state migration performed. Existing project folder slugs remain stable release-state keys; app compatibility resolver retains those keys."
 }
