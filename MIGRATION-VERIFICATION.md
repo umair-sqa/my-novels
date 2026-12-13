@@ -4,11 +4,11 @@
 **Source repository:** `umair-sqa/my-novels`  
 **Source commit:** `055f3bf3cb174215b2b863d13a974e666c015926`  
 **Migration branch:** `feature/universe-aware-repository-layout`  
-**Migration commit at report creation:** `17edaf1bfe064819b37617f6df666c6c9577c814`
+**Migration branch head:** `002f1280e0376ee307c15731d1d5425870333a27`
 
 ## Repository structure
 
-The recursive Git tree was complete (not truncated): 1,798 entries at source and 1,820 entries on the migration branch. All six registered project directories and their `project.json` manifests exist in the target sections. No legacy root project folders remain on the migration branch.
+The recursive Git tree was complete (not truncated): 1,798 entries at source and 1,822 entries on the migration branch. All six registered project directories and their `project.json` manifests exist in the target sections. No legacy root project folders remain on the migration branch.
 
 | Project | Target path | Chapter files present |
 |---|---|---:|
@@ -59,7 +59,7 @@ The Novel Release Manager branch includes:
 - Pinned universe references and shared character-source links.
 - Node syntax checks, resolver unit tests and ZIP archive integrity tests.
 
-The GitHub Actions run for the latest app branch commit must be green before the app PR is merged. Live serverless endpoint and browser UI regression have not been performed because no deployment was authorized. This report does not claim the deployed site has been tested.
+GitHub Actions passed on app branch commit `88ba120ea8dee6ecd2f2964913d3e9bd1f75365f` (run [49165894996](https://github.com/umair-sqa/novel-release-manager/actions/runs/49165894996)): all 7 tests passed, including 5 resolver/path compatibility tests and 2 ZIP archive integrity tests. Live serverless endpoint and browser UI regression have not been performed because no deployment was authorized. This report does not claim the deployed site has been tested.
 
 ## Open verification gates
 
