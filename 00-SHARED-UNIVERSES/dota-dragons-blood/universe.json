@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "universeId": "dota-dragons-blood",
+  "name": "DOTA: Dragon's Blood",
+  "type": "franchise",
+  "version": "1.0.0",
+  "versionMeaning": "Local workspace placeholder version; not an official franchise version.",
+  "status": "reference-library-incomplete",
+  "canonAuthority": "Shared reference layer only. No verified character or lore dossier was found in the repository snapshot.",
+  "characterSource": {
+    "authority": "shared-library-only",
+    "path": null,
+    "status": "not-imported"
+  },
+  "adoptionPolicy": "Projects pin an exact version. Add verified source material to this shared library and require explicit project adoption for future versions."
+}

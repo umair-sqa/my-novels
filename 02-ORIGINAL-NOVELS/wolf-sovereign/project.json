@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "projectId": "wolf-sovereign",
+  "title": "Wolf Sovereign",
+  "type": "original",
+  "status": "DRAFTING / CHAPTER 6 AUTHORITY SET",
+  "genre": "Progression fantasy / Sovereign ascent",
+  "storage": {
+    "path": "02-ORIGINAL-NOVELS/wolf-sovereign",
+    "chapterDirectory": "07-CHAPTERS"
+  },
+  "legacy": {
+    "folderSlug": "wolf-sovereign",
+    "storagePath": "wolf-sovereign",
+    "stateKey": "wolf-sovereign",
+    "compatibility": "read-alias"
+  },
+  "universes": [],
+  "canonGovernance": {
+    "franchiseSource": "shared-universe-library",
+    "projectOverridesPath": null,
+    "projectOriginals": "project-owned",
+    "proposalsRequireAuthorPromotion": true,
+    "automaticUniverseUpgrade": false
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "sourceOfTruth": "Each project's project.json; this index is the portfolio navigation catalogue.",
+  "projects": [
+    {
+      "projectId": "naruto-the-world-madara-could-not-control",
+      "title": "Naruto: The World Madara Could Not Control",
+      "type": "fanfiction",
+      "status": "DRAFTING / SERIAL RELEASE",
+      "genre": "Naruto AU / post-war political fantasy",
+      "path": "01-FANFICTION/naruto-the-world-madara-could-not-control",
+      "manifest": "01-FANFICTION/naruto-the-world-madara-could-not-control/project.json",
+      "legacyFolderSlug": "naruto-the-world-madara-could-not-control",
+      "stateKey": "naruto-the-world-madara-could-not-control",
+      "universes": [
+        {
+          "universeId": "naruto",
+          "version": "1.0.0",
+          "relationship": "adapted-franchise"
+        }
+      ]
+    },
+    {
+      "projectId": "ember-of-the-fallen-leaf",
+      "title": "Ember of the Fallen Leaf",
+      "type": "fanfiction",
+      "status": "PAUSED / REBUILD PLANNED",
+      "genre": "Naruto × DOTA: Dragon's Blood crossover / cosmic progression fantasy",
+      "path": "01-FANFICTION/ember-of-the-fallen-leaf",
+      "manifest": "01-FANFICTION/ember-of-the-fallen-leaf/project.json",
+      "legacyFolderSlug": "ember-of-the-fallen-leaf",
+      "stateKey": "ember-of-the-fallen-leaf",
+      "universes": [
+        {
+          "universeId": "naruto",
+          "version": "1.0.0",
+          "relationship": "crossover-source"
+        },
+        {
+          "universeId": "dota-dragons-blood",
+          "version": "1.0.0",
+          "relationship": "crossover-source"
+        }
+      ]
+    },
+    {
+      "projectId": "the-last-winter-of-wyrm",
+      "title": "The Last Winter of Wyrm",
+      "type": "original",
+      "status": "REVISION / NOT PUBLICATION-READY",
+      "genre": "Grounded draconic fantasy / natural-history chronicle",
+      "path": "02-ORIGINAL-NOVELS/the-last-winter-of-wyrm",
+      "manifest": "02-ORIGINAL-NOVELS/the-last-winter-of-wyrm/project.json",
+      "legacyFolderSlug": "the-last-winter-of-wyrm",
+      "stateKey": "the-last-winter-of-wyrm",
+      "universes": []
+    },
+    {
+      "projectId": "the-shadow-that-cultivates",
+      "title": "The Shadow That Cultivates",
+      "type": "original",
+      "status": "PAUSED / REBUILD PLANNED",
+      "genre": "Progression fantasy / dark cultivation mystery",
+      "path": "02-ORIGINAL-NOVELS/the-shadow-that-cultivates",
+      "manifest": "02-ORIGINAL-NOVELS/the-shadow-that-cultivates/project.json",
+      "legacyFolderSlug": "the-shadow-that-cultivates",
+      "stateKey": "the-shadow-that-cultivates",
+      "universes": []
+    },
+    {
+      "projectId": "wolf-sovereign",
+      "title": "Wolf Sovereign",
+      "type": "original",
+      "status": "DRAFTING / CHAPTER 6 AUTHORITY SET",
+      "genre": "Progression fantasy / Sovereign ascent",
+      "path": "02-ORIGINAL-NOVELS/wolf-sovereign",
+      "manifest": "02-ORIGINAL-NOVELS/wolf-sovereign/project.json",
+      "legacyFolderSlug": "wolf-sovereign",
+      "stateKey": "wolf-sovereign",
+      "universes": []
+    },
+    {
+      "projectId": "science-based-fantasy-worldbuilding",
+      "title": "Science-Based Fantasy Worldbuilding",
+      "type": "original",
+      "status": "IDEA",
+      "genre": "Fantasy / cultivation, science-grounded",
+      "path": "02-ORIGINAL-NOVELS/science-based-fantasy-worldbuilding",
+      "manifest": "02-ORIGINAL-NOVELS/science-based-fantasy-worldbuilding/project.json",
+      "legacyFolderSlug": "science-based-fantasy-worldbuilding",
+      "stateKey": "science-based-fantasy-worldbuilding",
+      "universes": []
+    }
+  ]
+}

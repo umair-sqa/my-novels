@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "versioning": "Pinned per project; no automatic upgrades.",
+  "universes": [
+    {
+      "universeId": "naruto",
+      "name": "Naruto",
+      "type": "franchise",
+      "version": "1.0.0",
+      "path": "00-SHARED-UNIVERSES/naruto",
+      "status": "reference-library",
+      "characterSource": "00-SHARED-UNIVERSES/naruto/01-CHARACTERS/COMPLETE-NARUTO-FRANCHISE-CHARACTER-DIRECTORY.md"
+    },
+    {
+      "universeId": "dota-dragons-blood",
+      "name": "DOTA: Dragon's Blood",
+      "type": "franchise",
+      "version": "1.0.0",
+      "path": "00-SHARED-UNIVERSES/dota-dragons-blood",
+      "status": "reference-library-incomplete",
+      "characterSource": null
+    }
+  ]
+}

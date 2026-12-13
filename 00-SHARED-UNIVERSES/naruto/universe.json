@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "universeId": "naruto",
+  "name": "Naruto",
+  "type": "franchise",
+  "version": "1.0.0",
+  "versionMeaning": "Local workspace reference-library snapshot; not an official franchise version.",
+  "status": "reference-library",
+  "canonAuthority": "Shared franchise reference layer only. Project-specific AU adaptations, approved project canon, chronology and author decisions remain project-owned.",
+  "characterSource": {
+    "authority": "shared-library-only",
+    "path": "01-CHARACTERS/COMPLETE-NARUTO-FRANCHISE-CHARACTER-DIRECTORY.md",
+    "status": "research-reference-unverified",
+    "provenance": "Author-supplied source from open PR #37; the duplicated project copies are not authoritative.",
+    "rule": "Reference index only. Verify uncertain or media-specific entries against primary sources before manuscript use."
+  },
+  "adoptionPolicy": "Projects pin an exact version; updates require impact review and explicit project adoption. No automatic upgrades."
+}

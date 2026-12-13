@@ -1,46 +1,48 @@
-# My Novels
+# My Novels & Shared Universes
 
-A central home for every original novel project written and developed here. Each novel lives in its own self-contained folder.
+GitHub is the source of truth for manuscripts, project canon, shared franchise references and release evidence. The Novel Release Manager reads this repository; it does not publish chapters.
+
+## Repository layout
 
 ```text
 my-novels/
-├── README.md
+├── 00-SHARED-UNIVERSES/
+│   ├── naruto/
+│   └── dota-dragons-blood/
+├── 01-FANFICTION/
+│   ├── naruto-the-world-madara-could-not-control/
+│   └── ember-of-the-fallen-leaf/
+├── 02-ORIGINAL-NOVELS/
+│   ├── the-last-winter-of-wyrm/
+│   ├── the-shadow-that-cultivates/
+│   ├── wolf-sovereign/
+│   └── science-based-fantasy-worldbuilding/
+├── novelcrafter-import/     # retained, unregistered import staging
+├── PROJECT-INDEX.json
+├── UNIVERSE-INDEX.json
 ├── NOVEL-INDEX.md
-├── _templates/
-│   ├── NOVEL-README-TEMPLATE.md
-│   └── PROJECT-STRUCTURE.md
-└── novel-name/
-    ├── README.md
-    ├── 01-NOVEL-BRIEF.md
-    ├── 02-STORY-BOOK.md
-    ├── 03-WORLD-AND-SETTING.md
-    ├── 04-CHARACTERS.md
-    ├── 05-STORY-STRUCTURE.md
-    ├── 06-FULL-OUTLINE.md
-    ├── 07-CHAPTERS/
-    ├── 08-CONTINUITY/
-    ├── 09-RESEARCH/
-    ├── 10-ARCHIVE/
-    └── 11-REVISION/   # optional
+└── RELEASE-REGISTER.md
 ```
 
-## Repository rules
-1. One folder per novel, using lowercase hyphenated names.
-2. Keep each novel's canon, outline, drafts, continuity, and research inside its folder.
-3. Reusable writing methodology belongs in the separate [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book).
-4. Mark facts as `CANON`, `PROVISIONAL`, or `OPEN`. Suggestions are not canon until approved.
-5. Store chapters as separate files named `CHAPTER-0001-title.md` inside `07-CHAPTERS/`.
-6. Update continuity after drafting or revising chapters.
-7. Preserve useful superseded material in `10-ARCHIVE/` rather than silently deleting it.
-8. Put active rebuild or revision packages in optional `11-REVISION/`, after the standard `01`–`10` layout, so they do not collide with `09-RESEARCH/`.
+## Governance
 
-## Status values
-- IDEA
-- PLANNING
-- READY
-- DRAFTING
-- REVISION
-- ON-HOLD
-- COMPLETED
+1. Every registered project has a stable `projectId` in its `project.json`; this ID is independent of its physical folder.
+2. `PROJECT-INDEX.json` is the portfolio catalogue. Each `project.json` is the individual project manifest.
+3. Projects pin exact shared-universe versions. Updating a library never silently changes project pins.
+4. Franchise character references have one authoritative shared-library location. Project-specific adaptations remain within the project. Original characters remain project-owned.
+5. Research, proposals and unverified material are not automatically canon.
+6. Chapter presence, editorial review, author approval, canon promotion and external publication are separate states. See `RELEASE-REGISTER.md`.
+7. Preserve superseded, archived and imported material unless an explicit author decision authorizes removal.
 
-See [NOVEL-INDEX.md](NOVEL-INDEX.md) for the catalogue and [RELEASE-REGISTER.md](RELEASE-REGISTER.md) for the current manuscript, approval, canon, and release gates. This repository stores the novels; the prompt book stores the reusable process.
+## Compatibility
+
+Each manifest retains the prior folder slug as a legacy alias and release-state key. The Release Manager supports both legacy root paths and the new organized paths during the compatibility period. Internal project-relative paths are preserved.
+
+## Indexes
+
+- [Project index](PROJECT-INDEX.json)
+- [Universe index](UNIVERSE-INDEX.json)
+- [Human-readable novel index](NOVEL-INDEX.md)
+- [Release register](RELEASE-REGISTER.md)
+- [Migration manifest](MIGRATION-MANIFEST.json)
+- [Unregistered content inventory](UNREGISTERED-CONTENT-INVENTORY.md)

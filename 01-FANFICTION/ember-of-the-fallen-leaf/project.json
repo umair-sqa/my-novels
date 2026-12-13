@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "projectId": "ember-of-the-fallen-leaf",
+  "title": "Ember of the Fallen Leaf",
+  "type": "fanfiction",
+  "status": "PAUSED / REBUILD PLANNED",
+  "genre": "Naruto × DOTA: Dragon's Blood crossover / cosmic progression fantasy",
+  "storage": {
+    "path": "01-FANFICTION/ember-of-the-fallen-leaf",
+    "chapterDirectory": "07-CHAPTERS"
+  },
+  "legacy": {
+    "folderSlug": "ember-of-the-fallen-leaf",
+    "storagePath": "ember-of-the-fallen-leaf",
+    "stateKey": "ember-of-the-fallen-leaf",
+    "compatibility": "read-alias"
+  },
+  "universes": [
+    {
+      "universeId": "naruto",
+      "version": "1.0.0",
+      "relationship": "crossover-source"
+    },
+    {
+      "universeId": "dota-dragons-blood",
+      "version": "1.0.0",
+      "relationship": "crossover-source"
+    }
+  ],
+  "canonGovernance": {
+    "franchiseSource": "shared-universe-library",
+    "projectOverridesPath": "12-UNIVERSE-ADAPTATIONS",
+    "projectOriginals": "project-owned",
+    "proposalsRequireAuthorPromotion": true,
+    "automaticUniverseUpgrade": false
+  }
+}

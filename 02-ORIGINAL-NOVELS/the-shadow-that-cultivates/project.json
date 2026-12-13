@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "projectId": "the-shadow-that-cultivates",
+  "title": "The Shadow That Cultivates",
+  "type": "original",
+  "status": "PAUSED / REBUILD PLANNED",
+  "genre": "Progression fantasy / dark cultivation mystery",
+  "storage": {
+    "path": "02-ORIGINAL-NOVELS/the-shadow-that-cultivates",
+    "chapterDirectory": "07-CHAPTERS"
+  },
+  "legacy": {
+    "folderSlug": "the-shadow-that-cultivates",
+    "storagePath": "the-shadow-that-cultivates",
+    "stateKey": "the-shadow-that-cultivates",
+    "compatibility": "read-alias"
+  },
+  "universes": [],
+  "canonGovernance": {
+    "franchiseSource": "shared-universe-library",
+    "projectOverridesPath": null,
+    "projectOriginals": "project-owned",
+    "proposalsRequireAuthorPromotion": true,
+    "automaticUniverseUpgrade": false
+  }
+}
