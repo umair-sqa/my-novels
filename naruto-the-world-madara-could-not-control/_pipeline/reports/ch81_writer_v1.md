@@ -1,5 +1,5 @@
 # Chapter 81, writer report (draft v1)
-
+PR: https://github.com/umair-sqa/my-novels/pull/31
 File: naruto-the-world-madara-could-not-control/_pipeline/drafts/chapter_81_v1.md · SHA-256: 00cafb44893fce388710d8aebd409220c89c7b80c26ac932040f3d444a1ad574 · Words: 3007 · Date: 2026-12-13
 
 Continues from Chapter 80, "The Cord" (`_pipeline/drafts/chapter_80_v1.md` on main, SHA-256 `05cf9851c264ef1b9969bc88987e5566135cd1f658db43076e80cdea13433ebb`). No promoted `07-CHAPTERS/CHAPTER-0080-the-cord.md` is on main. The previous promoted chapter is Chapter 79, "The Slope" (`07-CHAPTERS/CHAPTER-0079-the-slope.md`, SHA-256 `1dd7f9399703fab884e8e02ba5c78a78a2f8f57c4acd8bbb38f5640a4e0f0120`). Chapters 77 and 78 were read in `07-CHAPTERS/`. The review `_pipeline/reviews/ch80_review_v1.md` was read, including the non-blocking should-fixes. This run does not modify those files.
