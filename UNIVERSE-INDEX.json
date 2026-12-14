@@ -6,10 +6,11 @@
       "universeId": "naruto",
       "name": "Naruto",
       "type": "franchise",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "path": "00-SHARED-UNIVERSES/naruto",
-      "status": "reference-library",
-      "characterSource": "00-SHARED-UNIVERSES/naruto/01-CHARACTERS/COMPLETE-NARUTO-FRANCHISE-CHARACTER-DIRECTORY.md"
+      "status": "reference-library-expanded",
+      "characterSource": "00-SHARED-UNIVERSES/naruto/01-CHARACTERS/COMPLETE-NARUTO-FRANCHISE-CHARACTER-DIRECTORY.md",
+      "adoptionPolicy": "Projects must explicitly adopt this version; no automatic upgrades."
     },
     {
       "universeId": "dota-dragons-blood",
