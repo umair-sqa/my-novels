@@ -1,4 +1,5 @@
 # Chapter 84, writer report (draft v1)
+PR: https://github.com/umair-sqa/my-novels/pull/39
 File: naruto-the-world-madara-could-not-control/_pipeline/drafts/chapter_84_v1.md · SHA-256: 40a62283c157b6be217029be1938928f9a6b14151e8b87d48ea294998c84c415 · Words: 3001 · Date: 2026-12-14
 
 Continues from Chapter 83 v2, "The Rein" (`07-CHAPTERS/CHAPTER-0083-the-rein.md` on main, SHA-256 `9a7e339b818b4e25df9de79964688904d54f2a036061b6c1c26b610f04ebfba0`, byte-identical to `_pipeline/drafts/chapter_83_v2.md`). Same day, the sun already low on the packed lines. This chapter does not continue from `chapter_83_v1.md`.
