@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "projectId": "the-last-winter-of-wyrm",
+  "title": "The Last Winter of Wyrm",
+  "type": "original",
+  "status": "REVISION / NOT PUBLICATION-READY",
+  "genre": "Grounded draconic fantasy / natural-history chronicle",
+  "storage": {
+    "path": "02-ORIGINAL-NOVELS/the-last-winter-of-wyrm",
+    "chapterDirectory": "07-CHAPTERS"
+  },
+  "legacy": {
+    "folderSlug": "the-last-winter-of-wyrm",
+    "storagePath": "the-last-winter-of-wyrm",
+    "stateKey": "the-last-winter-of-wyrm",
+    "compatibility": "read-alias"
+  },
+  "universes": [],
+  "canonGovernance": {
+    "franchiseSource": "shared-universe-library",
+    "projectOverridesPath": null,
+    "projectOriginals": "project-owned",
+    "proposalsRequireAuthorPromotion": true,
+    "automaticUniverseUpgrade": false
+  }
+}

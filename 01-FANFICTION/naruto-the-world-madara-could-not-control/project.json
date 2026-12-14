@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "projectId": "naruto-the-world-madara-could-not-control",
+  "title": "Naruto: The World Madara Could Not Control",
+  "type": "fanfiction",
+  "status": "DRAFTING / SERIAL RELEASE",
+  "genre": "Naruto AU / post-war political fantasy",
+  "storage": {
+    "path": "01-FANFICTION/naruto-the-world-madara-could-not-control",
+    "chapterDirectory": "07-CHAPTERS"
+  },
+  "legacy": {
+    "folderSlug": "naruto-the-world-madara-could-not-control",
+    "storagePath": "naruto-the-world-madara-could-not-control",
+    "stateKey": "naruto-the-world-madara-could-not-control",
+    "compatibility": "read-alias"
+  },
+  "universes": [
+    {
+      "universeId": "naruto",
+      "version": "1.0.0",
+      "relationship": "adapted-franchise"
+    }
+  ],
+  "canonGovernance": {
+    "franchiseSource": "shared-universe-library",
+    "projectOverridesPath": "12-UNIVERSE-ADAPTATIONS",
+    "projectOriginals": "project-owned",
+    "proposalsRequireAuthorPromotion": true,
+    "automaticUniverseUpgrade": false
+  }
+}

@@ -50,3 +50,8 @@ Use the [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book) and 
 ## Migration notes
 
 The active Chapter 1 is the author-approved version and remains unchanged. Chapters 3–4 are also author-approved and synced. The earlier Chapter 2 v0.3 approval is recorded in the project history, but its exact prose could not be recovered. At the author's direction, the stale v0.2 branch copy was rewritten as a v0.4 reconstruction candidate. This candidate uses the recoverable v0.2 manuscript as source material and preserves the author's accepted Naruto dialogue, but it is not a reproduction of the missing v0.3 and is not approved. Chapters 5–20 v0.4 are historical, unapproved source drafts preserved under `10-ARCHIVE/CH05-20-V0.4/`. Their content has been selectively remapped into the active expanded sequence; Chapter 20 was rewritten to separate later rehabilitation from the first month. The nine inserted chapters are integrated in `07-CHAPTERS/`; their staging copies remain in the revision directory. The expanded 29-chapter integration review is recorded in `11-REVISION/CH01-29-INTEGRATION-REVIEW-v0.1.md`. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
+
+
+## Shared universe references
+
+This crossover pins the shared [Naruto reference library](../../00-SHARED-UNIVERSES/naruto/README.md) and [DOTA: Dragon's Blood reference library](../../00-SHARED-UNIVERSES/dota-dragons-blood/README.md). Crossover chronology, character adaptations, cosmology, power-system interactions, cross-world travel and unresolved conflicts belong to this project's adaptation layer. Flag conflicts; do not invent automatic reconciliations.

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "projectId": "science-based-fantasy-worldbuilding",
+  "title": "Science-Based Fantasy Worldbuilding",
+  "type": "original",
+  "status": "IDEA",
+  "genre": "Fantasy / cultivation, science-grounded",
+  "storage": {
+    "path": "02-ORIGINAL-NOVELS/science-based-fantasy-worldbuilding",
+    "chapterDirectory": "07-CHAPTERS"
+  },
+  "legacy": {
+    "folderSlug": "science-based-fantasy-worldbuilding",
+    "storagePath": "science-based-fantasy-worldbuilding",
+    "stateKey": "science-based-fantasy-worldbuilding",
+    "compatibility": "read-alias"
+  },
+  "universes": [],
+  "canonGovernance": {
+    "franchiseSource": "shared-universe-library",
+    "projectOverridesPath": null,
+    "projectOriginals": "project-owned",
+    "proposalsRequireAuthorPromotion": true,
+    "automaticUniverseUpgrade": false
+  }
+}

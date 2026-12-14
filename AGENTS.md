@@ -6,17 +6,17 @@ Always use the Auto model for every cloud agent, subagent or helper launched for
 
 Only `naruto-the-world-madara-could-not-control` uses this pipeline. `the-shadow-that-cultivates` and `wolf-sovereign` are under the author's own rebuild. Do not write, review, or promote in those folders until he says so.
 
-From Dec 11, 2026, Naruto drafting, review, promotion, and ledger work happens in this repo. The live pipeline is `naruto-the-world-madara-could-not-control/_pipeline/`. The copy under `naruto-the-world-madara-could-not-control/10-ARCHIVE/pipeline/` is a historical snapshot. Do not write there, and do not push to novels-in-progress.
+From Dec 11, 2026, Naruto drafting, review, promotion, and ledger work happens in this repo. The live pipeline is `01-FANFICTION/naruto-the-world-madara-could-not-control/_pipeline/`. The copy under `01-FANFICTION/naruto-the-world-madara-could-not-control/10-ARCHIVE/pipeline/` is a historical snapshot. Do not write there, and do not push to novels-in-progress.
 
 ### Where files go
 
-- Drafts: `naruto-the-world-madara-could-not-control/_pipeline/drafts/chapter_NN_vK.md`
-- Writer reports: `naruto-the-world-madara-could-not-control/_pipeline/reports/`
-- Reviews and the gate ledger: `naruto-the-world-madara-could-not-control/_pipeline/reviews/` and `naruto-the-world-madara-could-not-control/_pipeline/reviews/gate_ledger.md`
-- Promoted chapters: `naruto-the-world-madara-could-not-control/07-CHAPTERS/CHAPTER-NNNN-slug.md`
+- Drafts: `01-FANFICTION/naruto-the-world-madara-could-not-control/_pipeline/drafts/chapter_NN_vK.md`
+- Writer reports: `01-FANFICTION/naruto-the-world-madara-could-not-control/_pipeline/reports/`
+- Reviews and the gate ledger: `01-FANFICTION/naruto-the-world-madara-could-not-control/_pipeline/reviews/` and `01-FANFICTION/naruto-the-world-madara-could-not-control/_pipeline/reviews/gate_ledger.md`
+- Promoted chapters: `01-FANFICTION/naruto-the-world-madara-could-not-control/07-CHAPTERS/CHAPTER-NNNN-slug.md`
 - Style check: `python3 .claude/skills/novel-chapter-writer/scripts/style_check.py <file>`
 
-The checker loads `naruto-the-world-madara-could-not-control/_pipeline/config.json` when the file sits inside that novel folder. Pass `--config` with that same path when you need to name it. Style checks and seven-word scans read the chapter corpus in `07-CHAPTERS/` (`CHAPTER-NNNN-slug.md`), using `paths.chapters_dir` and `chapters.filename_pattern` in that config.
+The checker loads `01-FANFICTION/naruto-the-world-madara-could-not-control/_pipeline/config.json` when the file sits inside that novel folder. Pass `--config` with that same path when you need to name it. Style checks and seven-word scans read the chapter corpus in `07-CHAPTERS/` (`CHAPTER-NNNN-slug.md`), using `paths.chapters_dir` and `chapters.filename_pattern` in that config.
 
 Agents write only inside that novel's `_pipeline/`. Existing chapter files stay read-only except when the author explicitly says to promote. One novel per run. Do not carry names, rules, or lore from another novel. Missing material is never invented as canon.
 
@@ -47,9 +47,9 @@ The hard rules in `_pipeline/rules.md` are must-fixes. These prose gates are the
 ### Promotion and ledger
 
 1. Hash the draft. The ledger must show PASS for that exact SHA-256.
-2. Copy the draft bytes unchanged to `naruto-the-world-madara-could-not-control/07-CHAPTERS/CHAPTER-NNNN-slug.md`. Make the slug from the title: lowercase, words joined by hyphens.
+2. Copy the draft bytes unchanged to `01-FANFICTION/naruto-the-world-madara-could-not-control/07-CHAPTERS/CHAPTER-NNNN-slug.md`. Make the slug from the title: lowercase, words joined by hyphens.
 3. Check that the new file's SHA-256 equals the passed hash.
-4. Append a PROMOTED row to `naruto-the-world-madara-could-not-control/_pipeline/reviews/gate_ledger.md`.
+4. Append a PROMOTED row to `01-FANFICTION/naruto-the-world-madara-could-not-control/_pipeline/reviews/gate_ledger.md`.
 5. Publishing stays with the author.
 
 Do not write into `10-ARCHIVE/`. If a promoted file for that chapter already exists, stop and ask the author before replacing it. Do not invent a `chapters/archive` folder.

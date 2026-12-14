@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "baseCommit": "055f3bf3cb174215b2b863d13a974e666c015926",
+  "migrationType": "path-only-preserving-existing-blob-identities",
+  "registeredProjectCount": 6,
+  "movedBlobCount": 1612,
+  "projects": [
+    {
+      "projectId": "naruto-the-world-madara-could-not-control",
+      "legacyPath": "naruto-the-world-madara-could-not-control",
+      "newPath": "01-FANFICTION/naruto-the-world-madara-could-not-control",
+      "blobCount": 459,
+      "chapterFilesPresent": 83,
+      "stateKey": "naruto-the-world-madara-could-not-control",
+      "pinnedUniverses": [
+        {
+          "universeId": "naruto",
+          "version": "1.0.0",
+          "relationship": "adapted-franchise"
+        }
+      ]
+    },
+    {
+      "projectId": "ember-of-the-fallen-leaf",
+      "legacyPath": "ember-of-the-fallen-leaf",
+      "newPath": "01-FANFICTION/ember-of-the-fallen-leaf",
+      "blobCount": 75,
+      "chapterFilesPresent": 29,
+      "stateKey": "ember-of-the-fallen-leaf",
+      "pinnedUniverses": [
+        {
+          "universeId": "naruto",
+          "version": "1.0.0",
+          "relationship": "crossover-source"
+        },
+        {
+          "universeId": "dota-dragons-blood",
+          "version": "1.0.0",
+          "relationship": "crossover-source"
+        }
+      ]
+    },
+    {
+      "projectId": "the-last-winter-of-wyrm",
+      "legacyPath": "the-last-winter-of-wyrm",
+      "newPath": "02-ORIGINAL-NOVELS/the-last-winter-of-wyrm",
+      "blobCount": 185,
+      "chapterFilesPresent": 34,
+      "stateKey": "the-last-winter-of-wyrm",
+      "pinnedUniverses": []
+    },
+    {
+      "projectId": "the-shadow-that-cultivates",
+      "legacyPath": "the-shadow-that-cultivates",
+      "newPath": "02-ORIGINAL-NOVELS/the-shadow-that-cultivates",
+      "blobCount": 486,
+      "chapterFilesPresent": 23,
+      "stateKey": "the-shadow-that-cultivates",
+      "pinnedUniverses": []
+    },
+    {
+      "projectId": "wolf-sovereign",
+      "legacyPath": "wolf-sovereign",
+      "newPath": "02-ORIGINAL-NOVELS/wolf-sovereign",
+      "blobCount": 390,
+      "chapterFilesPresent": 6,
+      "stateKey": "wolf-sovereign",
+      "pinnedUniverses": []
+    },
+    {
+      "projectId": "science-based-fantasy-worldbuilding",
+      "legacyPath": "science-based-fantasy-worldbuilding",
+      "newPath": "02-ORIGINAL-NOVELS/science-based-fantasy-worldbuilding",
+      "blobCount": 17,
+      "chapterFilesPresent": 0,
+      "stateKey": "science-based-fantasy-worldbuilding",
+      "pinnedUniverses": []
+    }
+  ],
+  "unregistered": {
+    "path": "novelcrafter-import",
+    "blobCount": 9,
+    "classification": "retained-import-staging"
+  },
+  "invariants": [
+    "Every existing project manuscript, chapter, archive, revision, continuity and research file retains its original blob SHA and internal relative path.",
+    "The Naruto and Ember project README files were intentionally updated to link to the shared-universe library; root index, governance and README files were updated for the new layout.",
+    "No release state, chapter approval, canon decision or external publication record was rewritten.",
+    "All unregistered content is retained and inventoried.",
+    "The shared Naruto directory is labelled research-only and unverified; PR #37 remains open and unmerged."
+  ],
+  "movedExistingProjectBlobCount": 1612,
+  "readmePathUpdates": 2,
+  "releaseStateHandling": "No encrypted state migration performed. Existing project folder slugs remain stable release-state keys; app compatibility resolver retains those keys."
+}
