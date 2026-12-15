@@ -3,7 +3,7 @@
 > Export context: Current maintained reference. Historical source-based CANON labels are not blanket approvals; see the label migration and unresolved questions.
 > Source: `/workspace/worldbuilding/naruto/world_bible.md`
 
-# World Bible: *Naruto: The World Madara Could Not Control*
+# World Bible: *Naruto: Uchiha Sovereign — No System, No Kaguya*
 Compiled Oct 22, 2026 (PKT) from /workspace/naruto_staged (source files untouched).
 
 **Tags.** **[CANON: file § section / Ch]** means the item is stated in the source. **[PROPOSAL]** means my own gap-fill. Proposals are NOT canon and need Umair's approval.
