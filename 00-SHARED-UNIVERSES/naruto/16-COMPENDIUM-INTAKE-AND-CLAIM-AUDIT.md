@@ -158,3 +158,43 @@ The intake contains:
 - Retain Section G as a useful drafting template, but validate every filled field against the exact scene-time chapter before use.
 
 **Editorial note:** The import is intentionally non-destructive. It adds a research source to the library; it does not claim that the document is complete, fact-checked or ready to be used as unqualified canon.
+
+
+## 9. Third supplement intake — relationships, dialogue, abilities, chronology and evidence
+
+**Source:** author-supplied “Naruto Encyclopedia Supplement: Comprehensive Writing Reference” uploaded 2026-12-15.  
+**Repository destination:** [18 — Relationships, dialogue, abilities, timeline and evidence supplement](18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md).  
+**Import status:** preserved verbatim as a separate research intake. It has not been independently fact-checked and its claims have not been promoted into verified reference chapters.
+
+### Imported coverage
+
+- **Section 1 — Character relationship evolution:** chronological relationship stages for Naruto/Sasuke, Kakashi/Team 7, Sasuke/Sakura and Naruto/Hinata.
+- **Section 2 — Character dialogue evidence:** categorized dialogue samples and voice notes for Naruto, Sasuke, Sakura, Kakashi and Hinata, organized by conversational register.
+- **Section 3 — Character ability progression:** chronological progression trackers for Sasuke, Naruto, Sakura and Kakashi.
+- **Section 4 — Timeline and age cross-reference:** a relative-year chronology and a character age/rank/status matrix.
+- **Section 5 — Source-level evidence register:** proposed canon hierarchy, epistemic labels, confidence ratings and unresolved-contradiction notes.
+
+### Intake handling and verification rules
+
+1. Preserve the submitted wording and structure so the author can continue adding missing evidence.
+2. Treat dialogue samples as **candidate evidence**, not verified verbatim quotations, until checked against the exact manga translation/edition or named supplemental work. Record translation variance where relevant.
+3. Separate direct quotation, paraphrase, editorial voice analysis and scene-context summary. Never present a paraphrase as a verbatim line.
+4. Verify relationship stages against the actual sequence of events; avoid retroactively assigning a character knowledge or emotional understanding before the relevant reveal.
+5. Audit ages and dates against source-specific evidence. Keep relative chronology assumptions separate from explicitly stated dates, birthdays and ages.
+6. Track ability acquisition, first demonstration, mastery, temporary grants, borrowed powers, losses and later restoration as separate events.
+7. Treat databook, novel, film and anime claims as their own evidence classes. Do not silently elevate them to original manga evidence.
+8. Keep confidence labels provisional until a source and exact locator have been checked.
+9. Do not let this intake overwrite the existing chronology, character directory, technique reference, approved project Story Books or project AU decisions.
+10. Promote claims individually only after source-level verification and editorial approval.
+
+### Priority audit queue
+
+- Verify all relationship chronology and interpretive labels in Section 1, especially claims about motives, emotional states and what characters understood at each point.
+- Check every dialogue sample in Section 2 for exact wording, translation, speaker, addressee, context and chapter/episode/volume locator. Several entries may be paraphrases or composites rather than verbatim manga dialogue.
+- Audit the ability acquisition and progression dates in Section 3, including age/arc placement, technique names, temporary power states, prerequisites and claimed limits.
+- Reconcile Section 4's Year 0 anchor and all relative-year calculations with explicit canonical dates and age statements. Mark inferred calendar years as estimates.
+- Recheck Section 5's canon tiers and contradiction resolutions. A source hierarchy is an editorial policy, not proof that every listed item has the asserted continuity status.
+- Add precise volume/chapter/page or episode/timecode locators and record the translation or edition used.
+- Where the supplement's claims conflict with the shared library or other intake documents, record the conflict; do not silently choose a winner.
+
+**Editorial note:** This second supplement broadens the research base but does not make the Naruto library fact-complete. The new material remains an author-editable research intake pending verification. Existing project-pinned universe versions and project-owned canon remain unchanged.
