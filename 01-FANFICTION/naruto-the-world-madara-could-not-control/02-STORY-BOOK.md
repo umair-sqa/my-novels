@@ -1,6 +1,6 @@
 # 1. Story Book
 
-> Export context: Current maintained reference, v1.4 batch 1 applied.
+> Export context: Current maintained reference, v1.4 batch 1 applied; Chapters 55–83 continuity addendum added on audit branch 2026-12-15.
 > Source: `/workspace/naruto_staged/story_bible.md`
 
 # Story Book — *The World Madara Could Not Control*
@@ -9,7 +9,7 @@
 AU of the Fourth Shinobi World War. Canon holds up to the moment Madara casts the Infinite Tsukuyomi. **Kaguya Ōtsutsuki existed in ancient history as in canon and remains sealed and dormant. She plays no part in the Fourth War, and nobody on Earth knows she or her seal exists.** Hagoromo, Hamura-era history as it touches the Sage, Indra, Ashura, and the Sharingan's origin remain canon. Black Zetsu is purely Madara's creation (his will made flesh). Right after the Tsukuyomi, Zetsu betrays Madara and is absorbed. Naruto and Sasuke fight Madara; he comes to doubt through what he sees them do, never through speeches. The Tsukuyomi ends in three beats, Madara dies of his own choice, and the story continues into the founding of an independent Uchiha kingdom.
 
 ## Locked Decisions
-- **No Kaguya in the Fourth War, no hidden mastermind.** Zetsu's betrayal is its own literal reading of Madara's will: a dream made perfect has no need of the dreamer. It tries to take over the Ten-Tails vessel and keep the dream sealed forever.
+- **No Kaguya Ōtsutsuki appearance or intervention in the Fourth War; no hidden mastermind.** Kaguya Ōtsutsuki exists in ancient history and remains sealed and dormant. Zetsu's betrayal is its own literal reading of Madara's will: a dream made perfect has no need of the dreamer. It tries to take over the Ten-Tails vessel and keep the dream sealed forever.
 - **Zetsu's absorption (defined, modest effect):** (a) Madara inherits Zetsu's decades of *observation* — fragments of the real world as it went on without him (Obito's grief, Nagato, Konoha's ordinary life), surfacing unbidden in combat; (b) the forced re-merger leaves a hairline seam in his control of the Ten-Tails: his hold is total but now takes deliberate will. No power boost. No second personality.
 - **Release, three beats:** (1) Madara knowingly releases the tailed beasts — canon: a jinchūriki dies when his beast is extracted. His Ten-Tails hold breaks, the God Tree withers, but the genjutsu persists through the moon's reflection of his Rinne Sharingan. (2) Madara spends what remains of his Rinne Sharingan to *disrupt* the reflection: a gap, not an ending. (3) Naruto and Sasuke finish it with Six Paths Yin and Yang chakra and the Rat seal. Madara dies directly from (1).
 - **Pivotal echo:** Sasuke shielding Naruto (Susanoo around Naruto, at the cost of his own defense) — Ashura/Indra, Hashirama/Madara inverted.
@@ -276,3 +276,42 @@ Fields per character: Fear / Philosophy / Short-term goal / Long-term goal / Pla
 
 
 ---
+
+
+---
+
+## Current manuscript continuity addendum — Chapters 55–83 (2026-12-15)
+
+This addendum summarizes the current manuscript without changing the approved AU foundations above. It is a narrative continuity aid, not a new canon decision. Chapter files and gate records remain the source for exact scene wording.
+
+### Post-trial arc (Chapters 55–67)
+
+Chapter 55 closes the Salt Mistress's trial. She is found guilty on the pages read, but the court sets no custody term because the Kiri judge's chair is empty and the Mizukage has supplied no seal. The court orders continued marginal annotations under court control, not public disclosure. Two injured outsiders arrive at the border after the hearing and refuse to cross.
+
+Chapters 56–60 follow Karin's effort to protect Suzu's access to the ledger line concerning her mother while preserving the court's record. Suzu sees the line, but it identifies a person and a cellar; it does not establish the mother's fate. The Salt Mistress offers an untranslated mark for the court book. Rumor at the wells turns an ambiguous mark, a torn paper, and a shouted Kiri/house claim into a stronger accusation than the evidence supports. Mori refuses to convert the rumor into a finding. The two outsiders remain on the far side of the border and refuse a fetch or hearing.
+
+Chapters 61–67 extend the physical crisis at the border and along the road. The woman's bound arm and the man's ribs/breath remain active constraints. Karin observes and offers limited help without crossing the line or making the outsiders' choices into a public rescue. Carts/horse traffic, the rut and the narrowing road increase the danger. Suzu's Ice Release cold and Akane's Sharingan strain continue to constrain what Karin and the others can do. The legal dispute remains unresolved.
+
+### Road and witness sequence (Chapters 68–83)
+
+Chapters 68–77 follow Karin through the fold, side, latch, bright, stalk, spoke, lip, boards, wool, and frame. The story tracks the way a witness's face and an account of an event can travel independently of the people involved. Sounds and actions without an identified owner remain unassigned. The route is intentionally sensory and spatial, but the reader needs stronger orientation cues.
+
+Chapters 78–83 shift focalization to an unnamed male traveller moving with a horse and a brimmed rider. The traveller keeps two accounts/sentences separate and refuses to assign an unowned sound or action to a speaker. A woman with a low barrow and two wax-sealed jars witnesses an event but does not turn it into a sworn account. Chapter 82 introduces a seep and a man at a reed; Chapter 83 features a stem strike, a bolting horse, a lost rein, a catch and handoff, then a quiet unidentified disturbance ahead.
+
+### Live continuity constraints
+
+- The Kiri judge's chair remains empty; Funayama's paper is not the Mizukage's seal.
+- The Salt Mistress remains in custody with no term set; her guilt finding is not a new statute.
+- Court margins and Karin's locked clinic copy remain distinct from public rumor.
+- Suzu has seen the line concerning her mother; her mother's survival/fate and the untranslated buyer mark remain unresolved.
+- The two outsiders remain unnamed and their refusal to cross remains meaningful.
+- Do not equate the Rain man's shouted house/Kiri claim with the untranslated mark or a proven buyer.
+- Keep all unassigned sounds, strikes, calls, ticks, and speakers unassigned.
+- The two accounts in Chapters 78–83 remain separate and unidentified.
+- Chapter 81–83 scene details called proposals in the gate records remain proposals, not world rules or AU canon.
+- Kaguya Ōtsutsuki exists and remains sealed/dormant. She does not appear or intervene in the Fourth War. Black Zetsu remains Madara's independent creation.
+- White Zetsu origin remains Q-36, pending author approval; see the open-questions register and the Chapters 55–83 audit.
+
+## Chapter 55–83 audit pointer
+
+See [CH55-83-DEVELOPMENTAL-AND-CONTINUITY-AUDIT.md](08-CONTINUITY/CH55-83-DEVELOPMENTAL-AND-CONTINUITY-AUDIT.md) for the chapter inventory, promotion/publication distinctions, open-thread register, Q-36 proposal, and developmental findings.
