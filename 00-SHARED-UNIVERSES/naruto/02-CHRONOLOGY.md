@@ -74,3 +74,19 @@
 - Do not merge anime-only arcs into the manga chronology without an explicit label.
 - Do not treat all theatrical films as occurring in one internally consistent timeline.
 - Record the point of divergence for every AU and list which later events are retained, altered or excluded.
+
+## 10. Additional chronology anchors from the compendium
+
+Use these as event clusters to research, not as a dated calendar:
+
+- **First Kage era:** the first Five Kage meeting and the distribution of tailed beasts are part of the political history of the hidden villages. Verify the exact sequence and participants before assigning dates.
+- **First Shinobi World War:** Hashirama's death, Tobirama's leadership and the circumstances of his final mission belong to this broad era; the precise order and timing should be sourced.
+- **Second War:** the conflict in Amegakure, Hanzō's encounter with Jiraiya, Tsunade and Orochimaru, and the naming of the Sannin are key anchors.
+- **Third War:** Sakumo Hatake's mission, Team Minato's Kannabi Bridge mission, Obito's apparent death, Rin's death and Minato's rise to Hokage are related but should not be collapsed into one event.
+- **Pre-series Konoha:** the Nine-Tails attack, Hyūga Affair and Uchiha crisis are separate events with different participants, motives and political consequences.
+- **Post-war transition:** Kakashi's Hokage era, Sasuke's atonement journey, The Last, Naruto's marriage and the next-generation transition should be recorded as separate event records with source labels.
+- **Boruto / Two Blue Vortex:** preserve manga chapter sequence and current publication status. Keep anime-original arcs, novel adaptations and manga events in separate tracks.
+
+## 11. Event record format
+
+For each chronology event, capture: event ID; relative date/age only if sourced; era; location; source medium; manga chapter / anime episode / novel chapter / film timestamp or scene reference; participants; what each participant knew at the time; political context; ability/technology state; confidence; and any project AU divergence. A reader's knowledge is not automatically a character's knowledge.
