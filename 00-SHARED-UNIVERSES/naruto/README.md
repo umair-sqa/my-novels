@@ -1,6 +1,6 @@
 # Naruto Shared Universe Reference Library
 
-**Library version:** 1.4.0  
+**Library version:** 1.5.0  
 **Status:** Expanded working reference; research-led, with continuity labels and explicit verification gaps.  
 **Last reviewed:** 2026-12-15
 
@@ -28,6 +28,7 @@ This folder is the shared reference layer for Naruto-related projects in my-nove
 | [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md) | What remains incomplete and how to verify it |
 | [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md) | Tab routing, editorial decisions and claims withheld pending verification |
 | [17 — Voice, knowledge, infrastructure and mechanics intake](17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md) | Author-supplied character voice, knowledge-state, village, clan, era infrastructure and technique reference; unverified research intake |
+| [18 — Relationships, dialogue, abilities, timeline and evidence supplement](18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md) | Author-supplied relationship evolution, dialogue samples, ability progression, age chronology and evidence register; unverified research intake |
 
 ## Canon governance
 
