@@ -310,8 +310,19 @@ Chapters 78–83 shift focalization to an unnamed male traveller moving with a h
 - The two accounts in Chapters 78–83 remain separate and unidentified.
 - Chapter 81–83 scene details called proposals in the gate records remain proposals, not world rules or AU canon.
 - Kaguya Ōtsutsuki exists and remains sealed/dormant. She does not appear or intervene in the Fourth War. Black Zetsu remains Madara's independent creation.
-- White Zetsu origin remains Q-36, pending author approval; see the open-questions register and the Chapters 55–83 audit.
+- White Zetsu origin is APPROVED AU CANON under Q-36; see the approved origin addendum below and the open-questions register.
 
 ## Chapter 55–83 audit pointer
 
 See [CH55-83-DEVELOPMENTAL-AND-CONTINUITY-AUDIT.md](08-CONTINUITY/CH55-83-DEVELOPMENTAL-AND-CONTINUITY-AUDIT.md) for the chapter inventory, promotion/publication distinctions, open-thread register, Q-36 proposal, and developmental findings.
+
+
+## White Zetsu Army — Approved AU Canon (Q-36, 2026-12-15)
+
+1. The original White Zetsu were humans caught in Kaguya Ōtsutsuki's ancient Infinite Tsukuyomi, bound to the God Tree, and gradually transformed over years.
+2. They are an ancient population stored with the Demonic Statue / Ten-Tails' husk. Their existence and storage do not give Kaguya Ōtsutsuki an active, conscious, or directing role in the Fourth Shinobi World War.
+3. In this AU, Madara personally discovers and accesses the stored White Zetsu population when he summons the statue. Black Zetsu does not secretly release them.
+4. Madara's later propagation of the army through statue chakra and Hashirama-derived material is separate from the ancient human transformation.
+5. Black Zetsu remains Madara's independent creation and has no causal role in the White Zetsu's ancient origin or release.
+
+**Governance:** All five points were explicitly approved by Umair on 2026-12-15 and are APPROVED AU CANON. Do not merge the White Zetsu population with Black Zetsu or imply Kaguya intervenes in the Fourth War. Exact army numbers, production rates, and detailed biological mechanics remain unspecified unless separately established.
