@@ -38,14 +38,14 @@
 | Q-33 | Do readers learn about the seal before the characters (dramatic irony) or alongside them (mystery)? | UNRESOLVED |
 | Q-34 | **Is the moon the seal's location?** Answering yes upgrades every [moon] item to APPROVED AU CANON. | UNRESOLVED (priority) |
 | Q-35 | Privately, is Kurama's "a lock… you're holding the keys" connected to her seal? On the page it stays about the Tsukuyomi thread. | UNRESOLVED |
-| Q-36 | **What is the White Zetsu army's origin in this AU?** Canon's origin runs through Kaguya Ōtsutsuki; cannot assume unchanged. Blocks Brief §6 human-form (PROPOSAL, blocked by Q-36). | UNRESOLVED (blocking) |
+| Q-36 | **What is the White Zetsu army's origin in this AU?** | ANSWERED — APPROVED AU CANON (Umair approval, 2026-12-15) |
 | Q-37 | WebNovel subtitle "No Kaguya" now reads as "she never existed." Replace? Options: drop / "war ends without Kaguya" / "No Kaguya Arc." Rec: drop from title. | UNRESOLVED |
 
 ### Research needed
 | # | Item | Label |
 |---|---|---|
 | R-1 | Canon relationship between her sealing, the Ten-Tails' husk (Gedō Mazō) and the moon | RESEARCH NEEDED |
-| R-2 | Canon origin of the White Zetsu army (input to Q-36) | RESEARCH NEEDED |
+| R-2 | Canon origin of the White Zetsu army (input to Q-36) | SECONDARY-SOURCE CROSS-CHECK COMPLETE; primary manga panel audit not recorded |
 | R-3 | State of Hamura's line in *The Last* | RESEARCH NEEDED |
 
 ### Contradiction still open (v1.3 did not override)
@@ -104,13 +104,13 @@ The following threads were extracted from the promoted manuscripts and their gat
 
 ### Q-36 — White Zetsu army origin
 
-**Status remains: UNRESOLVED — proposed answer awaiting Umair's approval.**
+**Status: ANSWERED — APPROVED AU CANON (Umair approval, 2026-12-15).**
 
-Recommended minimal-retcon proposal:
+Approved AU canon:
 - The original White Zetsu were humans caught in Kaguya Ōtsutsuki's ancient Infinite Tsukuyomi, bound to the God Tree and transformed over years.
 - They remain an ancient legacy stored with the Demonic Statue / Ten-Tails' husk. This does not give Kaguya any active role in the Fourth War.
 - In this AU, Madara personally discovers/accesses the stored population when he summons the statue; Black Zetsu does not secretly release them.
 - Madara's later propagation of the army through statue chakra and Hashirama-derived material is separate from the ancient transformation.
 - Black Zetsu remains Madara's independent creation and has no causal role in the White Zetsu's origin or release.
 
-This preserves the most canon material while changing only the mechanism that depended on Black Zetsu's canon agency. Do not mark Q-36 answered until Umair approves this or supplies another origin.
+Umair explicitly approved this origin on 2026-12-15. Treat all five points above as APPROVED AU CANON. This resolves the human-origin blocker in Brief §6. Do not reintroduce Black Zetsu as the secret releaser or connect his creation to the White Zetsu population.
