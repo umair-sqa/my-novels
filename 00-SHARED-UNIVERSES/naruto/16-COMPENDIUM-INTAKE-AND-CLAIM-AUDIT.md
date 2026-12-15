@@ -117,3 +117,86 @@ This audit records the author's supplied material and editorial decisions. It do
 Claim | Continuity label | Source title | Chapter / episode / volume / page | Confidence | Notes
 
 A fan wiki, search result or this audit may help locate a source, but should not replace the source itself.
+
+
+## 8. Second compendium intake — voice, knowledge, infrastructure and mechanics
+
+**Source:** author-supplied “Naruto Canon Reference Library — Voice, Knowledge, Infrastructure & Mechanics” uploaded 2026-12-15.  
+**Repository destination:** [17 — Voice, knowledge, infrastructure and mechanics intake](17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md).  
+**Import status:** preserved as supplied; not canon-verified and not promoted into the established reference chapters.
+
+The intake contains:
+- Section A: 12 character voice profiles with era shifts, behavioral notes and dialogue/source pointers.
+- Section B: character knowledge and reveal-awareness matrices.
+- Section C: hidden-village infrastructure, facilities and organizations.
+- Section D: clan genealogy and family relationships.
+- Section E: era-specific education, civilian life, technology, medical infrastructure, scientific tools and mission administration.
+- Section F: technique mechanics for Shadow Clone, Rasengan, Chidori, Sharingan/Mangekyō/Susanoo, Sage Mode, Flying Thunder God, Edo Tensei and Eight Gates.
+- Section G: reusable scene-time character knowledge and voice lookup template, plus two filled examples.
+
+### Intake handling rules
+
+1. Preserve the submitted document intact so the author can continue researching missing information.
+2. Treat all entries as **UNVERIFIED RESEARCH INTAKE** until each claim is checked against its cited primary source.
+3. Chapter numbers written in the intake are source pointers, not proof that the cited chapter supports the entire adjacent claim.
+4. Separate what a character witnessed, was told, believed, inferred and actually knew. Do not collapse these states into one “knows” label.
+5. Distinguish named institutions, formal military units, locations, administrative functions and editorial inference.
+6. Genealogy must distinguish confirmed biological descent, unnamed intermediate generations, adoption, household membership and uncertain relationships.
+7. Technique rules must distinguish general mechanics, user-specific limits, demonstrated exceptions and unverified universal statements.
+8. Keep manga, Boruto manga, anime adaptation, anime-original, film and supplemental-source evidence separately labeled.
+9. Do not let this intake overwrite existing character records, source classifications, approved project Story Books or project AU decisions.
+10. Promote only individually verified and editorially approved claims into the appropriate canonical reference documents.
+
+### Audit queue
+
+- Validate the named character knowledge states and reveal timing in Section B.
+- Verify each village facility and organizational designation in Section C; avoid treating inferred functions as formal units.
+- Recheck lineage and succession claims in Section D, including unnamed generations and adoption/household relationships.
+- Source-check Academy curriculum, medical-nin rules, technology chronology and funding assertions in Section E.
+- Recheck technique prerequisites, chakra costs, duration, range, counters and exceptions in Section F.
+- Treat Section A voice descriptions as editorial character-analysis hypotheses; strengthen them with contextual dialogue evidence rather than treating broad traits as immutable rules.
+- Retain Section G as a useful drafting template, but validate every filled field against the exact scene-time chapter before use.
+- Resolve cross-intake citation drift for Kakashi's "rules are scum / abandon friends" maxim: file 17 cites Ch. 16 / Ch. 242; file 18 cites Ch. 8. Record the exact scene(s) and edition; do not silently prefer one locator.
+
+**Editorial note:** The import is intentionally non-destructive. It adds a research source to the library; it does not claim that the document is complete, fact-checked or ready to be used as unqualified canon.
+
+
+## 9. Third supplement intake — relationships, dialogue, abilities, chronology and evidence
+
+**Source:** author-supplied “Naruto Encyclopedia Supplement: Comprehensive Writing Reference” uploaded 2026-12-15.  
+**Repository destination:** [18 — Relationships, dialogue, abilities, timeline and evidence supplement](18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md).  
+**Import status:** preserved verbatim as a separate research intake. It has not been independently fact-checked and its claims have not been promoted into verified reference chapters.
+
+### Imported coverage
+
+- **Section 1 — Character relationship evolution:** chronological relationship stages for Naruto/Sasuke, Kakashi/Team 7, Sasuke/Sakura and Naruto/Hinata.
+- **Section 2 — Character dialogue evidence:** categorized dialogue samples and voice notes for Naruto, Sasuke, Sakura, Kakashi and Hinata, organized by conversational register.
+- **Section 3 — Character ability progression:** chronological progression trackers for Sasuke, Naruto, Sakura and Kakashi.
+- **Section 4 — Timeline and age cross-reference:** a relative-year chronology and a character age/rank/status matrix.
+- **Section 5 — Source-level evidence register:** proposed canon hierarchy, epistemic labels, confidence ratings and unresolved-contradiction notes.
+
+### Intake handling and verification rules
+
+1. Preserve the submitted wording and structure so the author can continue adding missing evidence.
+2. Treat dialogue samples as **candidate evidence**, not verified verbatim quotations, until checked against the exact manga translation/edition or named supplemental work. Record translation variance where relevant.
+3. Separate direct quotation, paraphrase, editorial voice analysis and scene-context summary. Never present a paraphrase as a verbatim line.
+4. Verify relationship stages against the actual sequence of events; avoid retroactively assigning a character knowledge or emotional understanding before the relevant reveal.
+5. Audit ages and dates against source-specific evidence. Keep relative chronology assumptions separate from explicitly stated dates, birthdays and ages.
+6. Track ability acquisition, first demonstration, mastery, temporary grants, borrowed powers, losses and later restoration as separate events.
+7. Treat databook, novel, film and anime claims as their own evidence classes. Do not silently elevate them to original manga evidence.
+8. Keep confidence labels provisional until a source and exact locator have been checked.
+9. Do not let this intake overwrite the existing chronology, character directory, technique reference, approved project Story Books or project AU decisions.
+10. Promote claims individually only after source-level verification and editorial approval.
+
+### Priority audit queue
+
+- Verify all relationship chronology and interpretive labels in Section 1, especially claims about motives, emotional states and what characters understood at each point.
+- Check every dialogue sample in Section 2 for exact wording, translation, speaker, addressee, context and chapter/episode/volume locator. Several entries may be paraphrases or composites rather than verbatim manga dialogue.
+- Audit the ability acquisition and progression dates in Section 3, including age/arc placement, technique names, temporary power states, prerequisites and claimed limits.
+- Reconcile Section 4's Year 0 anchor and all relative-year calculations with explicit canonical dates and age statements. Mark inferred calendar years as estimates.
+- Recheck Section 5's canon tiers and contradiction resolutions. A source hierarchy is an editorial policy, not proof that every listed item has the asserted continuity status.
+- Add precise volume/chapter/page or episode/timecode locators and record the translation or edition used.
+- Where the supplement's claims conflict with the shared library or other intake documents, record the conflict; do not silently choose a winner.
+- Resolve the Kakashi maxim chapter-locator conflict with file 17 (Ch. 8 vs Ch. 16 / Ch. 242) before either citation is treated as settled.
+
+**Editorial note:** This second supplement broadens the research base but does not make the Naruto library fact-complete. The new material remains an author-editable research intake pending verification. Existing project-pinned universe versions and project-owned canon remain unchanged.

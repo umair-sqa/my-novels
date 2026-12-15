@@ -1,6 +1,6 @@
 # Naruto Shared Universe Reference Library
 
-**Library version:** 1.3.0  
+**Library version:** 1.5.0  
 **Status:** Expanded working reference; research-led, with continuity labels and explicit verification gaps.  
 **Last reviewed:** 2026-12-15
 
@@ -27,6 +27,8 @@ This folder is the shared reference layer for Naruto-related projects in my-nove
 | [14 — Story arc and media chronology](14-STORY-ARC-AND-MEDIA-CHRONOLOGY.md) | Part I, Shippuden, Blank Period, Boruto, films and side media |
 | [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md) | What remains incomplete and how to verify it |
 | [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md) | Tab routing, editorial decisions and claims withheld pending verification |
+| [17 — Voice, knowledge, infrastructure and mechanics intake](17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md) | Author-supplied character voice, knowledge-state, village, clan, era infrastructure and technique reference; unverified research intake |
+| [18 — Relationships, dialogue, abilities, timeline and evidence supplement](18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md) | Author-supplied relationship evolution, dialogue samples, ability progression, age chronology and evidence register; unverified research intake |
 
 ## Canon governance
 
@@ -40,9 +42,9 @@ This folder is the shared reference layer for Naruto-related projects in my-nove
 
 ## Coverage and limitations
 
-Version 1.3.0 incorporates the author's supplied research documents, including a second nine-section world-building bible, into the existing structure. The character directory supplied on 2026-12-15 substantially overlaps the already imported character index; it has not been duplicated or silently treated as a new verified roster.
+Version 1.5.0 adds two author-supplied writing-reference supplements as separately preserved research intakes: [17 — Voice, knowledge, infrastructure and mechanics](17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md) and [18 — Relationships, dialogue, abilities, timeline and evidence](18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md). Their claims are not yet source-audited and must not be treated as verified library canon. The character directory supplied on 2026-12-15 substantially overlaps the already imported character index; it has not been duplicated or silently treated as a new verified roster.
 
-This is an organized working reference, not exhaustive franchise knowledge. The character directory and imported compendium claims remain research aids. Chapter/episode ranges, minor character affiliations, bloodline classifications, film placements and Boruto-era developments require source-level verification. See [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md) and [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md).
+This is an organized working reference, not exhaustive franchise knowledge. The character directory and imported intake claims remain research aids. Chapter/episode ranges, minor character affiliations, bloodline classifications, film placements and Boruto-era developments require source-level verification. See [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md) and [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md).
 
 ## Project adoption
 
@@ -50,4 +52,4 @@ The Naruto fanfiction project has its own story book, world bible, chronology, c
 
 ## Copyright and use
 
-These notes are original summaries and indexing aids. They do not reproduce manga chapters, scripts, episode transcripts or substantial copyrighted dialogue. Naruto is created by Masashi Kishimoto and published by Shueisha; see the source register for official references.
+These notes are original summaries and indexing aids. They do not reproduce manga chapters, scripts or episode transcripts. Unverified research intakes may retain short candidate dialogue samples and paraphrases for voice calibration; those lines are research aids only, not verified verbatim quotations, and must be checked against the cited edition before manuscript use. Naruto is created by Masashi Kishimoto and published by Shueisha; see the source register for official references.

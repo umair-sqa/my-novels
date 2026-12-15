@@ -6,12 +6,16 @@
       "universeId": "naruto",
       "name": "Naruto",
       "type": "franchise",
-      "version": "1.3.0",
+      "version": "1.5.0",
       "path": "00-SHARED-UNIVERSES/naruto",
-      "status": "expanded-working-reference",
+      "status": "expanded-working-reference-with-unverified-intakes",
       "characterSource": "00-SHARED-UNIVERSES/naruto/01-CHARACTERS/COMPLETE-NARUTO-FRANCHISE-CHARACTER-DIRECTORY.md",
       "adoptionPolicy": "Projects must explicitly adopt this version; no automatic upgrades.",
-      "auditDocument": "00-SHARED-UNIVERSES/naruto/16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md"
+      "auditDocument": "00-SHARED-UNIVERSES/naruto/16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md",
+      "supplementalIntakes": [
+        "00-SHARED-UNIVERSES/naruto/17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md",
+        "00-SHARED-UNIVERSES/naruto/18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md"
+      ]
     },
     {
       "universeId": "dota-dragons-blood",
