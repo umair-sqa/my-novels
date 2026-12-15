@@ -59,3 +59,22 @@ For every location added to a project, record:
 - Source medium and chapter/episode/volume.
 - Whether the location is current, former, destroyed or uncertain at the story's point in time.
 - Any project-specific map or distance as **AU / PROJECT DETAIL**, not franchise canon.
+
+## 7. Additional locations and regional index
+
+The supplied compendium names several useful locations for a broader gazetteer. Keep these as individual entries and verify their source layer before treating them as shared-world facts:
+
+- **Yugakure / Land of Hot Water:** associated with Hidan's origin and later side-story material.
+- **Hoshigakure / Land of Bears:** anime-original village and Star Training material.
+- **Land of Tea, Land of Birds and Land of the Sea:** anime-original mission settings; retain their episode/arc provenance.
+- **Land of Snow / Land of Spring:** film setting; retain the *Ninja Clash in the Land of Snow* label.
+- **Land of Demons:** film setting associated with Shion and Mōryō.
+- **Land of the Sky / Soragakure:** film-associated setting in *Bonds*; do not conflate with manga-established hidden villages.
+- **Land of Silence:** novel-associated location in *Shikamaru Hiden*.
+- **Land of Redaku:** novel and later adaptation context in the Retsuden storyline.
+- **Land of Valleys:** Boruto-era location; verify the exact manga/anime source and facility chronology.
+- **Hell Valley:** associated with Chinoike clan material; preserve its side-story source context.
+
+## 8. Location gazetteer fields
+
+For every named place, record canonical spelling/transliteration; location type (country, village, district, landmark, dimension); parent country; known neighbours; terrain/climate only when shown or stated; political authority; village affiliation; first appearance; source medium; era-specific status; routes and travel duration only when explicitly supported; and map confidence. Do not turn descriptive prose or a single establishing shot into a precise atlas.
