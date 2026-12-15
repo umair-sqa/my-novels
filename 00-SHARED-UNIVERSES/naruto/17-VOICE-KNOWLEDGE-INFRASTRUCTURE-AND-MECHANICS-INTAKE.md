@@ -1,6 +1,8 @@
+> **Repository status:** UNVERIFIED RESEARCH INTAKE. This file preserves an author-supplied research document. It is not source-audited, not promoted into the numbered reference chapters, and not project canon. Treat every claim, chapter citation and dialogue sample as a pointer to verify. See [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md) §8.
+
 **Naruto Canon Reference Library — Voice, Knowledge, Infrastructure & Mechanics**
 
-**Canon Verification Policy:** All entries prioritize Tier 1 Primary Manga Canon (Naruto Ch. 1–700, Naruto Gaiden Ch. 700+1–700+10, Minato One-Shot, Boruto: Naruto Next Generations Ch. 1–80, Boruto: Two Blue Vortex). Unverified fanon claims (exact travel times between villages, universal ryo-to-yen conversions, 1:1:1 Sage Mode energy ratios, unsupported biological Sharingan theories, unestablished underground layouts, and blanket pre-war technology bans) are strictly excluded.
+**Source-claimed verification policy (not a repository endorsement):** The submitted document states that entries prioritize Tier 1 Primary Manga Canon (Naruto Ch. 1–700, Naruto Gaiden Ch. 700+1–700+10, Minato One-Shot, Boruto: Naruto Next Generations Ch. 1–80, Boruto: Two Blue Vortex) and that certain unverified fanon claims (exact travel times between villages, universal ryo-to-yen conversions, 1:1:1 Sage Mode energy ratios, unsupported biological Sharingan theories, unestablished underground layouts, and blanket pre-war technology bans) are excluded. That policy is the source author's claim. The shared library still requires claim-by-claim source verification before manuscript use or promotion.
 
 **Section A: Character Voice Encyclopedia (12 Priority Profiles)**
 

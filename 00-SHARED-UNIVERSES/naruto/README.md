@@ -42,9 +42,9 @@ This folder is the shared reference layer for Naruto-related projects in my-nove
 
 ## Coverage and limitations
 
-Version 1.4.0 incorporates the author's supplied research documents, including the voice, knowledge, infrastructure and mechanics compendium, as a separately preserved research intake. Its claims are not yet source-audited. The character directory supplied on 2026-12-15 substantially overlaps the already imported character index; it has not been duplicated or silently treated as a new verified roster.
+Version 1.5.0 adds two author-supplied writing-reference supplements as separately preserved research intakes: [17 — Voice, knowledge, infrastructure and mechanics](17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md) and [18 — Relationships, dialogue, abilities, timeline and evidence](18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md). Their claims are not yet source-audited and must not be treated as verified library canon. The character directory supplied on 2026-12-15 substantially overlaps the already imported character index; it has not been duplicated or silently treated as a new verified roster.
 
-This is an organized working reference, not exhaustive franchise knowledge. The character directory and imported compendium claims remain research aids. Chapter/episode ranges, minor character affiliations, bloodline classifications, film placements and Boruto-era developments require source-level verification. See [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md) and [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md).
+This is an organized working reference, not exhaustive franchise knowledge. The character directory and imported intake claims remain research aids. Chapter/episode ranges, minor character affiliations, bloodline classifications, film placements and Boruto-era developments require source-level verification. See [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md) and [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md).
 
 ## Project adoption
 
@@ -52,4 +52,4 @@ The Naruto fanfiction project has its own story book, world bible, chronology, c
 
 ## Copyright and use
 
-These notes are original summaries and indexing aids. They do not reproduce manga chapters, scripts, episode transcripts or substantial copyrighted dialogue. Naruto is created by Masashi Kishimoto and published by Shueisha; see the source register for official references.
+These notes are original summaries and indexing aids. They do not reproduce manga chapters, scripts or episode transcripts. Unverified research intakes may retain short candidate dialogue samples and paraphrases for voice calibration; those lines are research aids only, not verified verbatim quotations, and must be checked against the cited edition before manuscript use. Naruto is created by Masashi Kishimoto and published by Shueisha; see the source register for official references.

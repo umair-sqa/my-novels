@@ -156,6 +156,7 @@ The intake contains:
 - Recheck technique prerequisites, chakra costs, duration, range, counters and exceptions in Section F.
 - Treat Section A voice descriptions as editorial character-analysis hypotheses; strengthen them with contextual dialogue evidence rather than treating broad traits as immutable rules.
 - Retain Section G as a useful drafting template, but validate every filled field against the exact scene-time chapter before use.
+- Resolve cross-intake citation drift for Kakashi's "rules are scum / abandon friends" maxim: file 17 cites Ch. 16 / Ch. 242; file 18 cites Ch. 8. Record the exact scene(s) and edition; do not silently prefer one locator.
 
 **Editorial note:** The import is intentionally non-destructive. It adds a research source to the library; it does not claim that the document is complete, fact-checked or ready to be used as unqualified canon.
 
@@ -196,5 +197,6 @@ The intake contains:
 - Recheck Section 5's canon tiers and contradiction resolutions. A source hierarchy is an editorial policy, not proof that every listed item has the asserted continuity status.
 - Add precise volume/chapter/page or episode/timecode locators and record the translation or edition used.
 - Where the supplement's claims conflict with the shared library or other intake documents, record the conflict; do not silently choose a winner.
+- Resolve the Kakashi maxim chapter-locator conflict with file 17 (Ch. 8 vs Ch. 16 / Ch. 242) before either citation is treated as settled.
 
 **Editorial note:** This second supplement broadens the research base but does not make the Naruto library fact-complete. The new material remains an author-editable research intake pending verification. Existing project-pinned universe versions and project-owned canon remain unchanged.
