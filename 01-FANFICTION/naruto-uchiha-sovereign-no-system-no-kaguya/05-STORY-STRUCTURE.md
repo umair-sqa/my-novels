@@ -1,4 +1,4 @@
-# Story Structure — Naruto: The World Madara Could Not Control
+# Story Structure — Naruto: Uchiha Sovereign — No System, No Kaguya
 
 Primary structure sources migrated from the source story book and outlines folder.
 
@@ -10,7 +10,7 @@ See the full legacy roadmap and outline updates archived below and expanded in `
 > Export context: Legacy outline, retained in full for context, NOT a current publication list. Chapter numbering, ages and events superseded by v1.4 do not override the current Story Bible. Later-arc renumbering remains unresolved.
 > Source: `/workspace/naruto_staged/chapter_outline.md`
 
-# Chapter Outline — *The World Madara Could Not Control*
+# Chapter Outline — *Uchiha Sovereign — No System, No Kaguya*
 
 ## Act I — The Battle (streamlined from Draft Parts I–VIII; repeated beats cut)
 *Time: one night into dawn.*
