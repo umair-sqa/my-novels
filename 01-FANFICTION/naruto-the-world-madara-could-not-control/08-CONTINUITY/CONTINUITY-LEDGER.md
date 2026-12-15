@@ -45,3 +45,26 @@ Live ledger: `/workspace/naruto_staged/foreshadowing.md` (updated 2026-11-06 PKT
 
 
 ---
+
+
+---
+
+## Additional manuscript threads — Chapters 55–83 (2026-12-15)
+
+This section tracks open threads, not canon upgrades. See `OPEN-THREADS.md` and `CH55-83-DEVELOPMENTAL-AND-CONTINUITY-AUDIT.md` for the full register.
+
+| Seed / thread | First/current range | Payoff requirement | Status |
+|---|---|---|---|
+| Kiri judge's empty chair and missing Mizukage seal | Ch55–60 | A valid judge/authority must arrive or the refusal must be resolved without inventing jurisdiction. | UNRESOLVED |
+| Salt Mistress's custody and court margins | Ch55–58 onward | Keep guilt, custody, annotations, and any eventual release as separate legal questions. | ACTIVE |
+| Suzu's mother's line and fate | Ch56–59 | The ledger entry is not proof of survival/death or buyer identity. | UNRESOLVED |
+| Untranslated mark vs. Rain man's Kiri/house rumor | Ch58–60 | Keep evidence, rumor, inference, and court findings distinct. | UNRESOLVED |
+| Two outsiders' refusal and physical condition | Ch55–67 | Do not turn their refusal into consent, petition, or a rescue narrative. | UNRESOLVED |
+| Suzu's cold / Akane's eye strain | Ch56–77 | Preserve established costs and medical continuity; no arbitrary reset. | ACTIVE |
+| Karin's face carried in another account | Ch68–77 | Identify the carrier/audience only when the manuscript does so. | UNRESOLVED |
+| Unassigned sounds, strikes, calls, ticks | Ch68–83 | Keep speakers/owners unassigned as required by gate notes. | UNRESOLVED |
+| Two accounts/sentences | Ch78–83 | Keep the two accounts distinct; do not merge or explain them prematurely. | UNRESOLVED |
+| Barrow woman, waxed jars, seep/reed details | Ch81–82 | Scene-level details remain proposals, not world rules. | PROPOSAL |
+| Horse bolt, rein catch, quiet ahead | Ch83 | Do not add a second yank/injury or identify the quiet disturbance without evidence. | PROPOSAL / UNRESOLVED |
+
+**Canon governance:** Chapters 64–83 passed their chapter gates and were promoted under the standing approval rule. That approval does not convert every new default, unowned sound, inferred relationship, or setting detail into approved AU canon. Use the approval files and gate ledger for the exact exclusions.

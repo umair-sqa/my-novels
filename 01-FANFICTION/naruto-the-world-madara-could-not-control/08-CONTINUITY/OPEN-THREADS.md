@@ -38,14 +38,14 @@
 | Q-33 | Do readers learn about the seal before the characters (dramatic irony) or alongside them (mystery)? | UNRESOLVED |
 | Q-34 | **Is the moon the seal's location?** Answering yes upgrades every [moon] item to APPROVED AU CANON. | UNRESOLVED (priority) |
 | Q-35 | Privately, is Kurama's "a lock… you're holding the keys" connected to her seal? On the page it stays about the Tsukuyomi thread. | UNRESOLVED |
-| Q-36 | **What is the White Zetsu army's origin in this AU?** Canon's origin runs through Kaguya Ōtsutsuki; cannot assume unchanged. Blocks Brief §6 human-form (PROPOSAL, blocked by Q-36). | UNRESOLVED (blocking) |
+| Q-36 | **What is the White Zetsu army's origin in this AU?** | ANSWERED — APPROVED AU CANON (Umair approval, 2026-12-15) |
 | Q-37 | WebNovel subtitle "No Kaguya" now reads as "she never existed." Replace? Options: drop / "war ends without Kaguya" / "No Kaguya Arc." Rec: drop from title. | UNRESOLVED |
 
 ### Research needed
 | # | Item | Label |
 |---|---|---|
 | R-1 | Canon relationship between her sealing, the Ten-Tails' husk (Gedō Mazō) and the moon | RESEARCH NEEDED |
-| R-2 | Canon origin of the White Zetsu army (input to Q-36) | RESEARCH NEEDED |
+| R-2 | Canon origin of the White Zetsu army (input to Q-36) | SECONDARY-SOURCE CROSS-CHECK COMPLETE; primary manga panel audit not recorded |
 | R-3 | State of Hamura's line in *The Last* | RESEARCH NEEDED |
 
 ### Contradiction still open (v1.3 did not override)
@@ -71,3 +71,46 @@ Still PROPOSAL/UNRESOLVED after v1.4 batch 1: T-5 (later arcs renumber), T-6 (ea
 
 
 ---
+
+
+---
+
+## Chapters 55–83 continuity threads (audit update, 2026-12-15)
+
+The following threads were extracted from the promoted manuscripts and their gate/approval records. “Promoted” does not mean that every new scene detail has become a worldbuilding rule or approved AU canon.
+
+| ID | Thread | Status |
+|---|---|---|
+| N-55-01 | Kiri judge / empty chair / missing Mizukage seal | UNRESOLVED. Funayama's paper does not supply the missing seal. |
+| N-55-02 | Salt Mistress's custody term | UNRESOLVED. Guilty finding and continuing custody; no term set. |
+| N-55-03 | Court margins and clinic copy | ACTIVE. Court book is authoritative; clinic copy remains locked; no public disclosure. |
+| N-56-01 | Suzu's mother's fate | UNRESOLVED. Suzu has seen the line concerning her; a name beside a cellar does not prove survival or death. |
+| N-56-02 | Untranslated mark / buyer identity | UNRESOLVED. Do not equate the mark with the Rain man's shouted Kiri/house claim. |
+| N-56-03 | Two outsiders at the border | UNRESOLVED. Woman with bound arm/sword and injured man remain unnamed; their refusal to cross remains meaningful. |
+| N-59-01 | Rain man's rumor and torn paper | UNRESOLVED. Distinguish heard words, partial paper, inference, and court finding. |
+| N-61-01 | Injured man's physical condition | ACTIVE / UNRESOLVED. Track breath, ribs, foot, and recovery only as shown. |
+| N-61-02 | Woman's bound arm and knot | ACTIVE / UNRESOLVED. Do not imply healing or add unshown injury stages. |
+| N-64-01 | Suzu's Ice Release cold | ACTIVE. Managed, not cured; nail/knuckle progression remains a medical constraint. |
+| N-64-02 | Akane's Sharingan strain | ACTIVE. Preserve the one-tomoe/one-wheel state and the cost of use. |
+| N-68-01 | Karin's face carried in another person's account | UNRESOLVED. Carrier, audience, and intended consequence are not identified. |
+| N-68-02 | Unassigned sounds, strikes, calls, and witnesses | UNRESOLVED. Preserve gate-ledger restrictions; do not assign owners without manuscript evidence. |
+| N-78-01 | Two separate accounts/sentences | UNRESOLVED. Keep them separate and unidentified. |
+| N-81-01 | Barrow woman / two wax-sealed jars | PROPOSAL-LEVEL scene facts; not canon or a sworn statement. |
+| N-82-01 | Seep, reed man, nick, spare reed, younger green | PROPOSAL-LEVEL scene facts; not canon. |
+| N-83-01 | Horse bolt, rein catch, handoff | PROPOSAL-LEVEL scene facts; one event only; no general rule about the burned hand. |
+| N-83-02 | Quiet disturbance ahead | UNRESOLVED and unidentified; do not label it a cart, voice, strike, call, or tick. |
+| N-83-03 | Chapter 77→78 POV/identity bridge | UNRESOLVED. Add orientation without inventing identity or relationship. |
+| N-83-04 | Shinjirō's question and Suzu's unspent word | OPEN / UNSPENT. Do not silently answer in continuity notes. |
+
+### Q-36 — White Zetsu army origin
+
+**Status: ANSWERED — APPROVED AU CANON (Umair approval, 2026-12-15).**
+
+Approved AU canon:
+- The original White Zetsu were humans caught in Kaguya Ōtsutsuki's ancient Infinite Tsukuyomi, bound to the God Tree and transformed over years.
+- They remain an ancient legacy stored with the Demonic Statue / Ten-Tails' husk. This does not give Kaguya any active role in the Fourth War.
+- In this AU, Madara personally discovers/accesses the stored population when he summons the statue; Black Zetsu does not secretly release them.
+- Madara's later propagation of the army through statue chakra and Hashirama-derived material is separate from the ancient transformation.
+- Black Zetsu remains Madara's independent creation and has no causal role in the White Zetsu's origin or release.
+
+Umair explicitly approved this origin on 2026-12-15. Treat all five points above as APPROVED AU CANON. This lifts the former World Bible Rule 29 / human-origin blocker; any later human-form or Zetsu-derived mechanism still needs separate author approval and must stay consistent with the five points above. Do not reintroduce Black Zetsu as the secret releaser or connect his creation to the White Zetsu population.

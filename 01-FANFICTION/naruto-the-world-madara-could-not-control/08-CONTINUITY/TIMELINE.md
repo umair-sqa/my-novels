@@ -277,3 +277,20 @@ Editor must-fixes; only named lines changed. Bases v2/v5 untouched.
 
 
 ---
+
+
+---
+
+## Current manuscript sequence — Chapters 55–83 (relative chronology, 2026-12-15)
+
+This is a relative sequence only. It does not assign calendar dates or elapsed days where the manuscripts do not establish them.
+
+1. **Ch55, trial:** The Salt Mistress is found guilty on the pages read. Custody continues without a term; the Kiri judge's chair is empty and no Mizukage seal is supplied. Two outsiders arrive at the border after the hearing and refuse to cross.
+2. **Ch56, morning after:** Karin secures the clinic copy of the court margin. The outsiders refuse the stone/hearing; Mori records the refusal and stands down the fetch.
+3. **Ch57, later light / following morning:** Suzu is shown the line concerning her mother when her condition permits. The line does not establish her mother's fate.
+4. **Ch58–60:** The Salt Mistress offers an untranslated mark for the court book. Rumor at the wells turns a partial paper and a Kiri/house claim into a stronger allegation. Mori refuses to turn rumor into a finding; the outsiders remain on the far face.
+5. **Ch61–67:** The physical danger at the border and road increases. The woman's bound arm and the man's ribs/breath remain active constraints. Karin's limited intervention, traffic on the road, and the changing light create a long sequence of choices without a formal crossing or hearing.
+6. **Ch68–77:** Karin moves through the fold/side/road/boards and back toward the clinic, while the account of an event and her face travel independently. Suzu's cold remains a live constraint. Sounds and actions without identified owners remain unassigned.
+7. **Ch78–83:** Focalization shifts to an unnamed male traveller with a horse and a brimmed rider. He keeps two accounts separate. A barrow woman observes an event without swearing to an interpretation; a seep/reed encounter follows; the horse bolts after a stem strike, the rein is caught and handed back, and a quiet unidentified disturbance lies ahead.
+
+**Chronology limits:** The manuscripts use changing light and physical states to order events, but the exact elapsed time across Ch61–83 is not fixed here. Do not convert the relative sequence into exact dates, distances, or a calendar without source evidence.

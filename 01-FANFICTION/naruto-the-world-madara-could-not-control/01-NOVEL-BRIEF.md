@@ -22,4 +22,4 @@ Law after war. Power with limits. Trust without agreement. Founding a people wit
 Close third-person with canon-true character voices. Political and legal consequences are as weighty as combat. Chapters target roughly 2,000–3,000 words with concrete scene turns.
 
 ## Status
-Migrated from `umair-sqa/novels-in-progress`. Live manuscript through Chapter 74 in this folder; publication/review status from the source story book should be consulted before treating later chapters as released.
+Migrated from `umair-sqa/novels-in-progress`. Live manuscript through Chapter 83 in this folder (83 files, Chapters 0001–0083). Chapters 55–83 are promoted per the gate ledger. Promotion/target scheduling is not proof of external publication; verify Inkstone/WebNovel separately before labeling chapters published.

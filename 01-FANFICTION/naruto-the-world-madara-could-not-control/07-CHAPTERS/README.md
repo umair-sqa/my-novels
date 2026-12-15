@@ -7,7 +7,7 @@ Store every chapter as a separate Markdown file using four-digit numbering:
 ## Migrated manuscript status
 - Source: `novels-in-progress/naruto-the-world-madara-could-not-control/chapters/current/`
 - Chapters present: 0001–0083 (83 files)
-- Chapters 0075-0077 synced Dec 11, 2026 from novels-in-progress `chapters/current`. File bytes are unchanged from that source.
+- Chapters 0075–0083 are present in the migrated active directory as of 2026-12-15. Gate ledger records promotion; Chapter 83 v2 passed on exact hash and has a target slot of 2027-01-07 11:35 AM PKT. Public publication is not verified by file presence or scheduling.
 - Prior archive/staged drafts preserved under `../10-ARCHIVE/`
 - Publication and review gates from the source story book still apply; presence here is not automatic release approval.
 

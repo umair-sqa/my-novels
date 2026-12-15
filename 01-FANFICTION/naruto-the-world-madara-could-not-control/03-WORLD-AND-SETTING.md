@@ -234,7 +234,7 @@ Abbreviations: SB = story_bible.md, BA = bible_additions.md, OL = chapter_outlin
 | The moon's crack and dent | Permanent, noticed every night | SB; Ch9 |
 
 | Kaguya Ōtsutsuki's seal | UNRESOLVED. Unknown on Earth; kept by Hamura's line. Location pending Q-34. | Author, 6 Nov 2026 |
-| White Zetsu army origin (AU) | UNRESOLVED (blocking Q-36). Brief §6 human-form = PROPOSAL, blocked. | Author, 6 Nov 2026 |
+| White Zetsu army origin (AU) | APPROVED AU CANON (Q-36, 2026-12-15). Ancient humans via Kaguya Ōtsutsuki's Infinite Tsukuyomi; stored with the Demonic Statue; Madara personally accesses them; Black Zetsu is not releaser/originator. Exact army numbers, production rates, and detailed biological mechanics remain unspecified. Any later human-form / Zetsu-derived mechanism still needs separate author approval. | Author, 2026-12-15 |
 
 ## 9. Writer's decisions (Umair), with sources
 - Locked: Obito survives and is tried by the Five Kage plus the tribunal. The kingdom is a constitutional monarchy. Release in three beats. [CANON: SB § Locked Decisions]
@@ -295,7 +295,7 @@ Abbreviations: SB = story_bible.md, BA = bible_additions.md, OL = chapter_outlin
 
 27. Kaguya Ōtsutsuki stays sealed and dormant (location: PROPOSAL, the moon; Q-34). No one revives her or attempts to. No character on Earth knows of her or speculates about her. Only Hamura's line knows. (SB § Kaguya Ōtsutsuki)
 28. The beasts' unease is individual, rare and unexplained; never a recurring signal, never triggered by Kaguya-related material, never discussed. *(Author direction, 6 Nov 2026)*
-29. Zetsu-derived material is not an established biological foundation for anything, including the Brief §6 human-form proposal, until Q-36 is resolved.
+29. White Zetsu origin is APPROVED AU CANON under Q-36 (Story Book addendum, 2026-12-15): ancient humans transformed through Kaguya Ōtsutsuki's Infinite Tsukuyomi and stored with the Demonic Statue; Madara personally accesses them; Black Zetsu is not their originator or secret releaser. Exact army numbers, production rates, and detailed biological mechanics remain unspecified. New human-form or Zetsu-derived mechanisms must stay consistent with that origin and still require separate author approval.
 30. Write "Kaguya Ōtsutsuki" for her and "the Kaguya clan" for Kimimaro's line. Never "Kaguya" alone. *(PROPOSAL)*
 31. If the Second Bloom is approved, it never draws on, touches, or explains her seal. *(PROPOSAL, tied to Brief §7)*
 
