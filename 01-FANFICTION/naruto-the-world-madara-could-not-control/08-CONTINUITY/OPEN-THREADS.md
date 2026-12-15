@@ -113,4 +113,4 @@ Approved AU canon:
 - Madara's later propagation of the army through statue chakra and Hashirama-derived material is separate from the ancient transformation.
 - Black Zetsu remains Madara's independent creation and has no causal role in the White Zetsu's origin or release.
 
-Umair explicitly approved this origin on 2026-12-15. Treat all five points above as APPROVED AU CANON. This resolves the human-origin blocker in Brief §6. Do not reintroduce Black Zetsu as the secret releaser or connect his creation to the White Zetsu population.
+Umair explicitly approved this origin on 2026-12-15. Treat all five points above as APPROVED AU CANON. This lifts the former World Bible Rule 29 / human-origin blocker; any later human-form or Zetsu-derived mechanism still needs separate author approval and must stay consistent with the five points above. Do not reintroduce Black Zetsu as the secret releaser or connect his creation to the White Zetsu population.

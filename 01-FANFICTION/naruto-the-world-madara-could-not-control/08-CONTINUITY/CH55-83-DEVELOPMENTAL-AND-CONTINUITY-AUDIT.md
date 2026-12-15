@@ -3,15 +3,15 @@
 **Audit date:** 2026-12-15  
 **Repository/ref:** `umair-sqa/my-novels` / `audit/naruto-ch55-83-lore-continuity` (branched from `main`)  
 **Scope:** Chapters 55–83, current Story Book, World Bible, open questions, continuity ledger, chapter inventory, and gate ledger.  
-**Change policy:** No chapter manuscript text was edited. No proposal was promoted to AU canon. No publication outside the repository was performed or verified.
+**Change policy:** No chapter manuscript text was edited. No publication outside the repository was performed or verified. Scene-level proposals from Chapters 55–83 remain proposals. The only AU-canon promotion in this audit is **Q-36** (White Zetsu origin), after Umair's explicit approval on 2026-12-15.
 
 ## Executive findings
 
-1. The active chapter directory contains **83 chapter files (0001–0083)**. The Novel Brief still says the live manuscript ends at Chapter 74; that metadata is stale.
+1. The active chapter directory contains **83 chapter files (0001–0083)**. This audit branch also updates the Novel Brief and chapter inventory from the stale Chapter 74 endpoint to Chapter 83.
 2. Chapters 55–83 are present in the active chapter directory and promoted according to the gate ledger. Chapters 64 onward use the author's standing instruction: a chapter that passes all 12 review categories at 9+, has no hard fail, passes the exact-hash/mechanical checks, and has zero em dashes is pre-approved for promotion.
 3. Chapter 83 v1 failed its score gate; Chapter 83 v2 passed all 12 categories with zero must-fixes and was promoted. Its target WebNovel slot is **2027-01-07 at 11:35 AM PKT**. Promotion and scheduling are not proof of external publication; live publication was not verified.
 4. The Story Book already correctly states that **Kaguya Ōtsutsuki existed in ancient history and remains sealed and dormant**. It also correctly states that she does not intervene in the Fourth War and that Black Zetsu is Madara's creation. Some shorthand such as “No Kaguya in the Fourth War” is too easy to misread as “Kaguya never existed”; this audit clarifies that it means no appearance or intervention in the war.
-5. **Q-36 is now answered and approved.** Umair approved the recorded White Zetsu origin on 2026-12-15; the Story Book and open-question register have been updated.
+5. **Q-36 is now answered and approved.** Umair approved the recorded White Zetsu origin on 2026-12-15; the Story Book, open-question register, and World Bible mystery/rules entries have been updated.
 6. Chapters 56–83 develop a coherent concern with testimony, custody, privacy, rumor, and the difference between an observed event and an interpretation. The main developmental risk is that the same boundary/withholding motif is repeated for many chapters without enough visible change in the external situation.
 7. The transition from Karin's viewpoint in Chapter 77 to the unnamed male traveller/horse thread in Chapter 78 is not sufficiently anchored. The identities of the man, the brim, the woman whose face travels in the account, and the two “sentences” remain deliberately unassigned in the gate notes. The audit preserves that uncertainty.
 
