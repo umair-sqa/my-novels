@@ -56,3 +56,41 @@ Games and animated specials may introduce characters, missions, techniques or al
 ## 6. Copyright note
 
 Use short summaries and metadata. Do not store full novel text, manga pages, scripts, or substantial dialogue in this reference library.
+
+
+## 7. Additional novel and game entries from the supplied compendium
+
+### Novel discovery list — verify bibliographic details
+- **Jinraiden: The Day the Wolf Howled** — Sasuke-focused story associated with Itachi's medicine and legacy.
+- **Kakashi Hiden: Lightning in the Icy Sky** — Kakashi's transition-era story.
+- **Shikamaru Hiden: A Cloud Drifting in Silent Darkness** — Shikamaru and the Land of Silence.
+- **Sakura Hiden: Thoughts of Love, Riding Upon a Spring Breeze** — Sakura-focused post-war story.
+- **Gaara Hiden: A Sandstorm Mirage** — Gaara and Sunagakure's political/family pressures.
+- **Akatsuki Hiden: Evil Flowers in Full Bloom** — anthology-style Akatsuki stories.
+- **Konoha Shinden: Steam Ninja Scrolls** — Mirai, Kakashi and Might Guy.
+- **Naruto Shinden, Sasuke Shinden and Shikamaru Shinden** — next-generation domestic and character stories.
+- **Kakashi Retsuden, Sasuke Retsuden and Naruto Retsuden** — Redaku/Polar Particles storyline.
+
+The source's “31+ volumes across five primary series” count is not adopted as verified. Establish the complete bibliography from publisher catalogues, including Japanese and translated editions, credited authors, publication dates and series groupings.
+
+### In-universe books
+*Tale of the Utterly Gutsy Shinobi* is an in-universe novel written by Jiraiya and has narrative significance. Distinguish the fictional book inside Naruto from the real-world Naruto novel line.
+
+### Game-original material
+- **Ultimate Ninja Storm Revolution:** the supplied compendium identifies *Creation of the Akatsuki*, *The Two Uchiha* and Mecha-Naruto material.
+- **Ultimate Ninja Storm Connections:** the supplied compendium identifies Hikari Uchiha/Nanashi, Yachihoko, Merz and the Zero Syndicate.
+- **Dragon Blade Chronicles** and **Shinobi Striker:** retain their own game continuity and mechanics.
+
+These are game-story records, not shared manga canon. Claims that a game sequence was “Kishimoto-supervised” or that a game-only ability is canon require an attributable official source. Do not elevate a detail solely because it appears in a licensed game.
+
+## 8. Novel adaptation crosswalk
+
+When an anime arc adapts a novel, track:
+1. The original novel title and credited author.
+2. The novel's publication date and edition.
+3. The anime episode range and official adaptation label.
+4. Material omitted, changed or added by the anime.
+5. Whether the event is also independently established in manga.
+6. Which source the fanfiction project chooses to follow.
+
+A novel adaptation does not automatically make every detail manga canon, and a shared title does not prove a scene-by-scene adaptation.

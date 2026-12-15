@@ -61,3 +61,25 @@ The Summoning Technique commonly uses a contract and blood signature, with chakr
 - Distinguish sealed, extracted, free, reincarnated or otherwise altered states.
 - Do not treat the beasts as one collective personality.
 - Record whether a scene is manga, anime, film or Boruto material.
+
+
+## 7. Host and status tracking additions
+
+The submitted compendium provides a useful starter host list, but it is not a complete succession register. Maintain a separate row for each host and each state change rather than placing multiple names in one timeless “host” cell.
+
+| Bijū | Additional host/history entries to verify | Notes |
+|---|---|---|
+| Shukaku | Bunpuku; Gaara | Record the extraction and later status separately. |
+| Isobu | Rin Nohara; Yagura | Rin's temporary sealing and Yagura's later status are different events. |
+| Kurama | Mito Uzumaki; Kushina Uzumaki; Naruto Uzumaki | Track Yin/Yang halves, extraction, cooperation and later sequel-era developments separately. |
+| Other bijū | Prior hosts and temporary chakra manifestations | Do not assume the named jinchūriki list is exhaustive. |
+
+## 8. Summoning and sage-domain research checklist
+
+The three best-known sage animal domains are Mount Myōboku (toads), Ryūchi Cave (snakes) and Shikkotsu Forest (slugs). Keep their training methods, natural-energy conditions and summoning contracts distinct. Do not assume every summon is a sage, every contract grants Sage Mode, or every animal species shares one universal contract rule.
+
+For every summon, record the summoner, contract evidence, first appearance, species/name, demonstrated abilities, personality, size, communication, source medium and whether the relationship remains active at the scene's date.
+
+## 9. Boruto-era entities — terminology guardrail
+
+Keep these terms separate unless the cited chapter explicitly equates them: **Ten-Tails**, **Divine Tree**, **Claw Grime**, **God Tree**, and **sentient Shinju**. Two Blue Vortex introduces later developments that must not be back-projected into Naruto-era knowledge. Track each Shinju's origin, target, personality, abilities and current status from the manga chapter that establishes it.

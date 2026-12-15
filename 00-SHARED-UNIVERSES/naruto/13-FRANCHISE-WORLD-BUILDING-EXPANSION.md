@@ -107,3 +107,8 @@ Keep original manga, anime adaptation, anime-original arcs, films, novels, side 
 
 ## 12. Fanfiction scene checklist
 Before drafting, establish the story era, pinned universe version, allowed source layers, character knowledge state, available techniques/technology, current political state and whether each detail is canon, adaptation-only, uncertain or approved AU. Project AU decisions belong in the project's Story Book and continuity ledger, never in shared canon.
+
+
+## 13. Second compendium intake
+
+A second author-supplied world-building bible has been routed into the topic-specific files listed in the README. Its Google Docs Tab 1–9 navigation was not copied as a parallel folder structure. Use 16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md to see which claims were withheld, qualified or marked for verification. This expansion document remains a research synthesis, not a claim that every listed detail is confirmed manga continuity.

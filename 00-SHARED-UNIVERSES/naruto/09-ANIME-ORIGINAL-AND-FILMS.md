@@ -74,3 +74,33 @@ For each film, capture:
 - Films can be licensed and official while still being separate continuity.
 - A later manga retelling may supersede or alter a film version.
 - Never use filler-only characters or events as if every manga character knows them.
+
+
+## 7. Additional film-only and adaptation material
+
+The supplied compendium identifies recurring film-only concepts that belong in film records, not the shared manga power system by default:
+
+- **Land of Snow / Land of Spring:** Chakra Armor and geothermal technology are film-specific elements.
+- **Stone of Gelel:** treat the stone, its life-force properties and associated mutations as film continuity.
+- **Land of Demons / Mōryō:** priestess prophecy and the demon-army premise belong to the fourth film.
+- **Zero-Tails / Reibi and Sky Ninja:** retain the *Bonds* film label.
+- **Chimera Technique and Hiruko's acquired abilities:** retain the *The Will of Fire* film label; do not add Swift, Dark or Steel Release to the manga bloodline index as confirmed manga abilities.
+- **Ryūmyaku and Loran time travel:** retain *The Lost Tower* film continuity.
+- **Limited Tsukuyomi / alternate-world versions:** retain *Road to Ninja* continuity.
+- **Tenseigan and Toneri:** The Last is an official transition-era film; cite the film for its specific events rather than relabelling the film's details as manga-panel events.
+
+## 8. OVA, short and special index — provisional
+
+The supplied source names the following items. This is a discovery list, not a verified complete catalogue:
+
+- *Find the Four-Leaf Red Clover!*
+- *Mission: Protect the Waterfall Village!*
+- *Chūnin Exam on Fire! Naruto vs. Konohamaru!*
+- *Sunny Side Battle!* — game/special context; verify the exact release format.
+- *The Day Naruto Became Hokage* — short special associated with the inauguration period.
+
+For each item, capture official title, release date, medium, source continuity, synopsis, characters and any later adaptation. Do not infer manga canon from a short's official release.
+
+## 9. Anime episode guide policy
+
+Episode ranges in the supplied compendium are **provisional**. The source includes inconsistent or overlapping boundaries and sometimes labels mixed manga-adaptation/novel-adaptation arcs as a single continuity. Keep the arc index in 14-STORY-ARC-AND-MEDIA-CHRONOLOGY.md and verify each episode against official episode listings before publishing exact ranges.
