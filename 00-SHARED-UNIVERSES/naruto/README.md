@@ -25,7 +25,8 @@ This folder is the shared reference layer for Naruto-related projects in my-nove
 | [12 — Source register](12-SOURCE-REGISTER.md) | Primary references and verification policy |
 | [13 — Detailed world-building expansion](13-FRANCHISE-WORLD-BUILDING-EXPANSION.md) | Expanded cosmology, geography, chakra, factions, artifacts and culture |
 | [14 — Story arc and media chronology](14-STORY-ARC-AND-MEDIA-CHRONOLOGY.md) | Part I, Shippuden, Blank Period, Boruto, films and side media |
-| [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md)\n| [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md) | Tab routing, editorial decisions and claims withheld pending verification | | What remains incomplete and how to verify it |
+| [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md) | What remains incomplete and how to verify it |
+| [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md) | Tab routing, editorial decisions and claims withheld pending verification |
 
 ## Canon governance
 
