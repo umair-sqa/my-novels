@@ -96,3 +96,23 @@ Use **confirmed**, **inferred**, **anime-original**, **novel/film**, or **unclea
 - Track inheritance separately from training, transplantation, experimentation and artificial modification.
 - A transplanted dōjutsu does not make its recipient a member of the source clan.
 - Label anime-original and novel-only clan history.
+
+
+## 6. Additional lineage and ability claims — handling rules
+
+The supplied compendium adds the Hatake, Kazekage, Yotsuki, Iburi, Tsuchigumo, Kedōin, Fūma and other minor lineages. Add these as separate entries only after recording the exact source and continuity. A shared clan name across different stories does not by itself prove the groups are the same family or share one history.
+
+### Important corrections and cautions
+- **Uchiha “Curse of Hatred”:** treat this as an in-story explanation/ideological framing, not a universal biological rule that determines every Uchiha's personality.
+- **Sharingan awakening:** do not use the compendium's literal “brain secretes chakra into the optic nerves” wording as a verified physiological mechanism. Use the source's description of emotional response and ocular chakra without inventing medical detail.
+- **Mangekyō awakening:** do not reduce it to a single mandatory trigger phrased as “witnessing the death of the closest person.” Record the manga's emotional/trauma context and each user's actual circumstances.
+- **Eternal Mangekyō:** do not state that only a biological sibling transplant can produce it unless the cited source establishes that restriction. Record the known transplant relationship and outcome.
+- **Rinnegan:** Madara's awakening through the relevant chakra/lineage circumstances is not a general rule that every Indra/Asura descendant can reproduce. Sasuke's case has a distinct Six Paths intervention.
+- **Nature combinations:** the submitted element pairings for several releases are not uniformly established in the manga. Ice Release has a clear Wind/Water association; other combinations and manifestations need source-by-source verification. Lava Release, Magnet Release and related abilities can vary by user and medium.
+- **Wood Release:** do not infer that every user has the same origin, control or potency as Hashirama.
+- **Kaguya clan:** this is a human shinobi clan associated with Shikotsumyaku; do not conflate it with Kaguya Ōtsutsuki.
+- **Kekkei genkai vs. hiden:** inherited bloodline abilities, secret clan techniques, transplanted eyes, experiments and learned techniques are different categories.
+
+## 7. Additional clan dossier fields
+
+For each clan, record: source label; first appearance; country/village; known members by era; confirmed family relationships; clan head; branch-house rules; political role; customs explicitly shown; inherited abilities; hiden techniques; known exceptions; survival/status; and unresolved claims. Leave unknown fields blank or mark **UNCLEAR** rather than filling them by inference.
