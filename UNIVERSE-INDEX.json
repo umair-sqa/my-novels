@@ -6,9 +6,9 @@
       "universeId": "naruto",
       "name": "Naruto",
       "type": "franchise",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "00-SHARED-UNIVERSES/naruto",
-      "status": "reference-library-expanded",
+      "status": "expanded-working-reference",
       "characterSource": "00-SHARED-UNIVERSES/naruto/01-CHARACTERS/COMPLETE-NARUTO-FRANCHISE-CHARACTER-DIRECTORY.md",
       "adoptionPolicy": "Projects must explicitly adopt this version; no automatic upgrades."
     },
