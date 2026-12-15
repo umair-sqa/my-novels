@@ -3,17 +3,22 @@
   "universeId": "naruto",
   "name": "Naruto",
   "type": "franchise",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "versionMeaning": "Local workspace reference-library snapshot; not an official franchise version.",
-  "status": "reference-library-expanded",
-  "lastReviewed": "2026-12-14",
+  "status": "expanded-working-reference",
+  "lastReviewed": "2026-12-15",
   "canonAuthority": "Shared franchise reference layer only. Project-specific AU adaptations, approved project canon, chronology and author decisions remain project-owned.",
   "coverage": {
     "core": ["Naruto manga", "Naruto anime adaptation", "Naruto: Shippuden manga/anime era"],
     "sequel": ["Boruto manga", "Boruto: Naruto Next Generations anime", "Boruto: Two Blue Vortex"],
     "relatedMedia": ["theatrical films", "light novels", "side manga and gaiden", "OVAs", "specials", "games"],
-    "completeness": "Working reference, not exhaustive; entries require source-level verification."
+    "completeness": "Expanded working reference, not exhaustive; imported claims require source-level verification."
   },
+  "referenceDocuments": [
+    "13-FRANCHISE-WORLD-BUILDING-EXPANSION.md",
+    "14-STORY-ARC-AND-MEDIA-CHRONOLOGY.md",
+    "15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md"
+  ],
   "characterSource": {
     "authority": "shared-library-only",
     "path": "01-CHARACTERS/COMPLETE-NARUTO-FRANCHISE-CHARACTER-DIRECTORY.md",
