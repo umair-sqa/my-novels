@@ -1,5 +1,7 @@
 # Naruto: Uchiha Sovereign — No System, No Kaguya
 
+- **Former working title:** Naruto: The World Madara Could Not Control
+
 - **Folder:** `naruto-uchiha-sovereign-no-system-no-kaguya`
 - **Status:** DRAFTING
 - **Primary genre:** Naruto AU / political fantasy / post-war founding saga
