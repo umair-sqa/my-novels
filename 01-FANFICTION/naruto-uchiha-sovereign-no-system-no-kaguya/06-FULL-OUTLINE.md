@@ -1,4 +1,4 @@
-# Full Outline — Naruto: The World Madara Could Not Control
+# Full Outline — Naruto: Uchiha Sovereign — No System, No Kaguya
 
 ## Chapter Outline v2 (Ch16–35 proposal)
 
