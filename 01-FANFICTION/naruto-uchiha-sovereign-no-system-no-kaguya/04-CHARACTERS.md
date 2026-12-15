@@ -1,4 +1,4 @@
-# Characters — Naruto: The World Madara Could Not Control
+# Characters — Naruto: Uchiha Sovereign — No System, No Kaguya
 
 Extracted from the maintained story bible during migration. Labels from source remain authoritative.
 
