@@ -144,7 +144,7 @@ Umair is the real reader. The fics he finishes are comedic meta stories where ca
 - A home that does not depend on a throne or a bloodline.
 
 ## Open / Sequel Threads
-- Kaguya Ōtsutsuki's seal: dormant, kept by Hamura's line, sensed vaguely by the beasts, unknown to everyone else. Location, effects and reveal are UNRESOLVED (Q-30 to Q-36).
+- Kaguya Ōtsutsuki's seal: dormant, kept by Hamura's line, sensed vaguely by the beasts, unknown to everyone else. Location, effects and reveal are UNRESOLVED (Q-30 to Q-35); White Zetsu origin is separately resolved under Q-36.
 - Stolen-Sharingan trafficking network beyond treaty states (Obito's investigation), and Shiohama House’s ledgers.
 - Kaguya Sayo’s fate; Kirigakure’s interest in the Kaguya-blood children.
 - The registry question: will any narrower registry ever meet the safeguards?
@@ -314,7 +314,7 @@ Chapters 78–83 shift focalization to an unnamed male traveller moving with a h
 
 ## Chapter 55–83 audit pointer
 
-See [CH55-83-DEVELOPMENTAL-AND-CONTINUITY-AUDIT.md](08-CONTINUITY/CH55-83-DEVELOPMENTAL-AND-CONTINUITY-AUDIT.md) for the chapter inventory, promotion/publication distinctions, open-thread register, Q-36 proposal, and developmental findings.
+See [CH55-83-DEVELOPMENTAL-AND-CONTINUITY-AUDIT.md](08-CONTINUITY/CH55-83-DEVELOPMENTAL-AND-CONTINUITY-AUDIT.md) for the chapter inventory, promotion/publication distinctions, open-thread register, approved Q-36 White Zetsu origin, and developmental findings.
 
 
 ## White Zetsu Army — Approved AU Canon (Q-36, 2026-12-15)
