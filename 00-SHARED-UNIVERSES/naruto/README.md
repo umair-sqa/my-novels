@@ -1,28 +1,31 @@
 # Naruto Shared Universe Reference Library
 
-**Library version:** 1.1.0  
-**Status:** Expanded reference snapshot; research-led, with source and continuity labels.  
-**Last reviewed:** 2026-12-14
+**Library version:** 1.2.0  
+**Status:** Expanded working reference; research-led, with continuity labels and explicit verification gaps.  
+**Last reviewed:** 2026-12-15
 
-This folder is the shared reference layer for Naruto-related projects in `my-novels`. It organizes franchise background independently from any one fanfiction's alternate-universe decisions.
+This folder is the shared reference layer for Naruto-related projects in my-novels. It organizes franchise background independently from any one fanfiction's alternate-universe decisions.
 
 ## Start here
 
 | Document | Purpose |
 |---|---|
-| [00 — Overview and canon policy](00-OVERVIEW-AND-CANON.md) | Scope, source hierarchy, canon labels, use rules |
-| [01 — Character directory](01-CHARACTERS/README.md) | Character index and its limitations |
+| [00 — Overview and canon policy](00-OVERVIEW-AND-CANON.md) | Scope, source hierarchy, canon labels and use rules |
+| [01 — Character directory](01-CHARACTERS/README.md) | Broad multi-media character index; unverified discovery aid |
 | [02 — Chronology](02-CHRONOLOGY.md) | Historical eras and major story sequence |
-| [03 — Geography and nations](03-GEOGRAPHY-AND-NATIONS.md) | Lands, hidden villages, locations |
-| [04 — Shinobi society and organizations](04-SHINOBI-SOCIETY-AND-ORGANIZATIONS.md) | Village systems, ranks, missions, factions |
+| [03 — Geography and nations](03-GEOGRAPHY-AND-NATIONS.md) | Lands, hidden villages and locations |
+| [04 — Shinobi society and organizations](04-SHINOBI-SOCIETY-AND-ORGANIZATIONS.md) | Village systems, ranks, missions and factions |
 | [05 — Clans and bloodlines](05-CLANS-AND-BLOODLINES.md) | Major clans, kekkei genkai and lineage notes |
-| [06 — Chakra and techniques](06-CHAKRA-AND-TECHNIQUES.md) | Chakra theory, nature transformations, jutsu |
-| [07 — Tailed beasts and summons](07-TAILED-BEASTS-AND-SUMMONS.md) | Bijū, jinchūriki, summoning traditions |
-| [08 — Character and relationship map](08-CHARACTERS-AND-RELATIONSHIPS.md) | Core cast, affiliations, relationships |
-| [09 — Anime-original arcs and films](09-ANIME-ORIGINAL-AND-FILMS.md) | Adaptation-only material, films, continuity cautions |
+| [06 — Chakra and techniques](06-CHAKRA-AND-TECHNIQUES.md) | Chakra theory, nature transformations and jutsu |
+| [07 — Tailed beasts and summons](07-TAILED-BEASTS-AND-SUMMONS.md) | Bijū, jinchūriki and summoning traditions |
+| [08 — Character and relationship map](08-CHARACTERS-AND-RELATIONSHIPS.md) | Core cast, affiliations and relationships |
+| [09 — Anime-original arcs and films](09-ANIME-ORIGINAL-AND-FILMS.md) | Adaptation-only material, films and continuity cautions |
 | [10 — Novels and side media](10-NOVELS-AND-SIDE-MEDIA.md) | Light novels, gaiden, games and spin-offs |
 | [11 — Glossary](11-TERMINOLOGY-GLOSSARY.md) | Names, titles, terms and transliteration |
 | [12 — Source register](12-SOURCE-REGISTER.md) | Primary references and verification policy |
+| [13 — Detailed world-building expansion](13-FRANCHISE-WORLD-BUILDING-EXPANSION.md) | Expanded cosmology, geography, chakra, factions, artifacts and culture |
+| [14 — Story arc and media chronology](14-STORY-ARC-AND-MEDIA-CHRONOLOGY.md) | Part I, Shippuden, Blank Period, Boruto, films and side media |
+| [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md) | What remains incomplete and how to verify it |
 
 ## Canon governance
 
@@ -36,12 +39,14 @@ This folder is the shared reference layer for Naruto-related projects in `my-nov
 
 ## Coverage and limitations
 
-This is an organized working reference, not an exhaustive transcription of the franchise or a complete episode-by-episode encyclopedia. The existing character directory is a broad imported index and is explicitly unverified. Use the source register to validate details. Expand entries when a writing project actually needs deeper coverage.
+Version 1.2.0 incorporates the author's four supplied research documents into the existing structure. The character directory supplied on 2026-12-15 substantially overlaps the already imported character index; it has not been duplicated or silently treated as a new verified roster.
+
+This is an organized working reference, not exhaustive franchise knowledge. The character directory and imported compendium claims remain research aids. Chapter/episode ranges, minor character affiliations, bloodline classifications, film placements and Boruto-era developments require source-level verification. See [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md).
 
 ## Project adoption
 
-The Naruto fanfiction project currently has its own story book, world bible, chronology, character notes and AU decisions. Those project-owned documents remain authoritative for that story. The project must explicitly adopt a later shared-library version before relying on new entries as its baseline. The current novel project remains pinned to its previously selected version until the author approves an adoption update.
+The Naruto fanfiction project has its own story book, world bible, chronology, character notes and AU decisions. Those project-owned documents remain authoritative for that story. The project must explicitly adopt a later shared-library version before relying on new entries as its baseline. No automatic project canon upgrade is performed by this library update.
 
 ## Copyright and use
 
-These notes are original summaries and indexing aids. They do not reproduce manga chapters, scripts, episode transcripts, or substantial copyrighted dialogue. Naruto is created by Masashi Kishimoto and published by Shueisha; see the source register for official references.
+These notes are original summaries and indexing aids. They do not reproduce manga chapters, scripts, episode transcripts or substantial copyrighted dialogue. Naruto is created by Masashi Kishimoto and published by Shueisha; see the source register for official references.
