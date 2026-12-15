@@ -117,3 +117,44 @@ This audit records the author's supplied material and editorial decisions. It do
 Claim | Continuity label | Source title | Chapter / episode / volume / page | Confidence | Notes
 
 A fan wiki, search result or this audit may help locate a source, but should not replace the source itself.
+
+
+## 8. Second compendium intake — voice, knowledge, infrastructure and mechanics
+
+**Source:** author-supplied “Naruto Canon Reference Library — Voice, Knowledge, Infrastructure & Mechanics” uploaded 2026-12-15.  
+**Repository destination:** [17 — Voice, knowledge, infrastructure and mechanics intake](17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md).  
+**Import status:** preserved as supplied; not canon-verified and not promoted into the established reference chapters.
+
+The intake contains:
+- Section A: 12 character voice profiles with era shifts, behavioral notes and dialogue/source pointers.
+- Section B: character knowledge and reveal-awareness matrices.
+- Section C: hidden-village infrastructure, facilities and organizations.
+- Section D: clan genealogy and family relationships.
+- Section E: era-specific education, civilian life, technology, medical infrastructure, scientific tools and mission administration.
+- Section F: technique mechanics for Shadow Clone, Rasengan, Chidori, Sharingan/Mangekyō/Susanoo, Sage Mode, Flying Thunder God, Edo Tensei and Eight Gates.
+- Section G: reusable scene-time character knowledge and voice lookup template, plus two filled examples.
+
+### Intake handling rules
+
+1. Preserve the submitted document intact so the author can continue researching missing information.
+2. Treat all entries as **UNVERIFIED RESEARCH INTAKE** until each claim is checked against its cited primary source.
+3. Chapter numbers written in the intake are source pointers, not proof that the cited chapter supports the entire adjacent claim.
+4. Separate what a character witnessed, was told, believed, inferred and actually knew. Do not collapse these states into one “knows” label.
+5. Distinguish named institutions, formal military units, locations, administrative functions and editorial inference.
+6. Genealogy must distinguish confirmed biological descent, unnamed intermediate generations, adoption, household membership and uncertain relationships.
+7. Technique rules must distinguish general mechanics, user-specific limits, demonstrated exceptions and unverified universal statements.
+8. Keep manga, Boruto manga, anime adaptation, anime-original, film and supplemental-source evidence separately labeled.
+9. Do not let this intake overwrite existing character records, source classifications, approved project Story Books or project AU decisions.
+10. Promote only individually verified and editorially approved claims into the appropriate canonical reference documents.
+
+### Audit queue
+
+- Validate the named character knowledge states and reveal timing in Section B.
+- Verify each village facility and organizational designation in Section C; avoid treating inferred functions as formal units.
+- Recheck lineage and succession claims in Section D, including unnamed generations and adoption/household relationships.
+- Source-check Academy curriculum, medical-nin rules, technology chronology and funding assertions in Section E.
+- Recheck technique prerequisites, chakra costs, duration, range, counters and exceptions in Section F.
+- Treat Section A voice descriptions as editorial character-analysis hypotheses; strengthen them with contextual dialogue evidence rather than treating broad traits as immutable rules.
+- Retain Section G as a useful drafting template, but validate every filled field against the exact scene-time chapter before use.
+
+**Editorial note:** The import is intentionally non-destructive. It adds a research source to the library; it does not claim that the document is complete, fact-checked or ready to be used as unqualified canon.
