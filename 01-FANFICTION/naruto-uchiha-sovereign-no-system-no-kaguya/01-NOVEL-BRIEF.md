@@ -1,4 +1,4 @@
-# Novel Brief — Naruto: The World Madara Could Not Control
+# Novel Brief — Naruto: Uchiha Sovereign — No System, No Kaguya
 
 ## Reader promise
 An AU Naruto continuation after the Infinite Tsukuyomi: Madara falls without Kaguya entering the Fourth War, and the survivors build a lawful Uchiha kingdom under real political, legal, and personal costs.
