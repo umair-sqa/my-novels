@@ -3,9 +3,9 @@
   "universeId": "naruto",
   "name": "Naruto",
   "type": "franchise",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "versionMeaning": "Local workspace reference-library snapshot; not an official franchise version.",
-  "status": "expanded-working-reference-with-unverified-intake",
+  "status": "expanded-working-reference-with-unverified-intakes",
   "lastReviewed": "2026-12-15",
   "canonAuthority": "Shared franchise reference layer only. Project-specific AU adaptations, approved project canon, chronology and author decisions remain project-owned.",
   "coverage": {
@@ -34,7 +34,8 @@
     "14-STORY-ARC-AND-MEDIA-CHRONOLOGY.md",
     "15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md",
     "16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md",
-    "17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md"
+    "17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md",
+    "18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md"
   ],
   "characterSource": {
     "authority": "shared-library-only",
@@ -58,13 +59,19 @@
     "projectCanon": "Project-owned story books, approved dossiers, chronology and author decisions take precedence for each individual story."
   },
   "adoptionPolicy": "Projects pin an exact version; updates require impact review and explicit project adoption. No automatic upgrades.",
-  "completeness": "The 2026-12-15 voice, knowledge, infrastructure and mechanics compendium is preserved as an unverified author-supplied research intake; claims require source-level audit before factual adoption.",
+  "completeness": "Two author-supplied supplements are preserved as unverified research intakes: voice/knowledge/infrastructure/mechanics, and relationship evolution/dialogue/ability progression/timeline/evidence. Claims require source-level audit before factual adoption.",
   "supplementalIntakes": [
     {
       "path": "17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md",
       "status": "author-supplied-research-intake-unverified",
       "provenance": "Uploaded by author on 2026-12-15; imported without factual correction or canon promotion.",
       "rule": "Use as a research worksheet only. Verify each claim against the relevant primary source before manuscript use or promotion into verified reference material."
+    },
+    {
+      "path": "18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md",
+      "status": "author-supplied-research-intake-unverified",
+      "provenance": "Uploaded by author on 2026-12-15; imported verbatim without factual correction or canon promotion.",
+      "rule": "Use as a research worksheet only. Verify relationship chronology, dialogue wording/context, ages, ability milestones and source hierarchy against the cited primary or supplemental source before manuscript use or promotion into verified reference material."
     }
   ]
 }
