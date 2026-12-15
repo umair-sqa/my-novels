@@ -11,7 +11,7 @@
 2. Chapters 55–83 are present in the active chapter directory and promoted according to the gate ledger. Chapters 64 onward use the author's standing instruction: a chapter that passes all 12 review categories at 9+, has no hard fail, passes the exact-hash/mechanical checks, and has zero em dashes is pre-approved for promotion.
 3. Chapter 83 v1 failed its score gate; Chapter 83 v2 passed all 12 categories with zero must-fixes and was promoted. Its target WebNovel slot is **2027-01-07 at 11:35 AM PKT**. Promotion and scheduling are not proof of external publication; live publication was not verified.
 4. The Story Book already correctly states that **Kaguya Ōtsutsuki existed in ancient history and remains sealed and dormant**. It also correctly states that she does not intervene in the Fourth War and that Black Zetsu is Madara's creation. Some shorthand such as “No Kaguya in the Fourth War” is too easy to misread as “Kaguya never existed”; this audit clarifies that it means no appearance or intervention in the war.
-5. **Q-36, the White Zetsu army's origin, remains an author decision.** A canon-preserving proposal is recorded below, but it is not marked approved. This avoids silently inventing a lore answer.
+5. **Q-36 is now answered and approved.** Umair approved the recorded White Zetsu origin on 2026-12-15; the Story Book and open-question register have been updated.
 6. Chapters 56–83 develop a coherent concern with testimony, custody, privacy, rumor, and the difference between an observed event and an interpretation. The main developmental risk is that the same boundary/withholding motif is repeated for many chapters without enough visible change in the external situation.
 7. The transition from Karin's viewpoint in Chapter 77 to the unnamed male traveller/horse thread in Chapter 78 is not sufficiently anchored. The identities of the man, the brim, the woman whose face travels in the account, and the two “sentences” remain deliberately unassigned in the gate notes. The audit preserves that uncertainty.
 
@@ -53,9 +53,9 @@ The phrase “No Kaguya in the Fourth War” should always be expanded to “No 
 - Its absorption by Madara produces only the already-defined observation fragments and the control seam; no power boost and no second personality.
 - This origin is independent of the White Zetsu population.
 
-### White Zetsu army — Q-36 proposal, not approved
+### White Zetsu army — Q-36 approved AU canon (2026-12-15)
 
-**Recommended minimal-retcon answer for author review:**
+**Approved AU canon:**
 
 1. Preserve the original White Zetsu's ancient human origin: people caught in Kaguya Ōtsutsuki's ancient Infinite Tsukuyomi, bound to the God Tree, and gradually transformed over years.
 2. Preserve their storage in the Demonic Statue / Ten-Tails' husk as an ancient legacy. This does not mean Kaguya is active, conscious, or directing events during the Fourth War.
@@ -63,7 +63,7 @@ The phrase “No Kaguya in the Fourth War” should always be expanded to “No 
 4. Madara's cultivation/propagation of the army through the statue's chakra and Hashirama-derived material remains a separate mechanism from the original humans' transformation. Any exact numbers, process, or timing should be checked against the manga before being stated as fact.
 5. Black Zetsu remains a separate Madara-created entity and has no causal role in the White Zetsu's ancient origin or release.
 
-This is the most economical fit with the current premise: Kaguya exists and acted in ancient history, but she remains sealed and does not intervene in the war; Black Zetsu is Madara's creation; and the White Zetsu army can still exist at the opening of the fanfiction. **Q-36 must remain UNRESOLVED until Umair explicitly approves or changes this proposal.**
+Umair explicitly approved these five points on 2026-12-15. Q-36 is ANSWERED — APPROVED AU CANON. Kaguya Ōtsutsuki remains sealed and does not intervene in the war; Black Zetsu remains Madara's independent creation. Exact army numbers, production rates, and detailed biological mechanics remain unspecified.
 
 ## 3. Narrative continuity: Chapters 55–83
 
@@ -158,4 +158,4 @@ Chapter 78 changes focalization to an unnamed male traveller moving with a horse
 - This was a repository-backed continuity and developmental audit, not an external publication check.
 - The manuscript files were inspected and the gate ledger/approval records were used for promotion status.
 - Chapter-specific proposals remain proposals even though the chapters passed their prose/review gates.
-- The audit does not independently verify every Naruto canon claim against the original manga. Q-36's canon reference was researched as a secondary-source cross-check and still needs author approval for the AU adaptation.
+- The audit does not independently verify every Naruto canon claim against the original manga. Q-36's underlying canon reference was cross-checked against secondary sources; a primary manga panel audit was not recorded. The AU adaptation itself is now author-approved.
