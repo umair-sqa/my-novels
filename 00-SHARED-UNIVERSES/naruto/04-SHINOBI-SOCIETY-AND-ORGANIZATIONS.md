@@ -77,3 +77,25 @@ A later-era technological field that changes how shinobi use and reproduce techn
 - Anbu, Root and other covert units should not be treated as interchangeable.
 - A character's rank at one point in the chronology may differ from their later rank.
 - Political authority should be attributed to the correct office: daimyo, Kage, council, clan head or military commander.
+
+
+## 8. Additional governance and military research from the compendium
+
+### Civil and military authority
+The source material correctly highlights a dual-authority model: the **daimyō** governs the country as its civil ruler, while the **Kage** leads the hidden village's shinobi institution. The exact balance of funding, appointment influence, command and veto power must be established for the relevant country and era. Do not universalize one country's arrangement to all five.
+
+### Mission economy
+Mission grades run from D through S and broadly communicate expected difficulty, risk and strategic importance. The submitted compendium's specific ryo price bands and the conversion “1 ryo ≈ 10 yen” are **not accepted as a universal canon rate card**. The source does not establish a stable, franchise-wide fee schedule. Record an amount only when a scene or named source gives it.
+
+### Roles that are not ranks
+Hunter-nin, medical-nin, sensor-nin, barrier specialists, interrogators, intelligence operatives and ANBU describe duties, specializations or organizations; they should not be inserted into a single promotion ladder. “Sannin” is an honorific/title associated with Jiraiya, Tsunade and Orochimaru, not a formal rank above Kage.
+
+### Technology by era
+The compendium notes an intentional mixture of older and modern technologies. Treat each item as **era- and medium-specific**: radios, television, computers, trains, prosthetics and scientific ninja tools do not appear uniformly across every location or period. Do not claim that firearms or vehicles are universally absent unless a specific source supports that statement.
+
+### Claims requiring verification
+- The exact legal authority of a daimyō over Kage selection.
+- Standard village budgets, mission compensation and the economic impact of contract allocation.
+- The existence and remit of a post-war “Shinobi Union” as a formal standing institution.
+- The precise rank equivalence and command authority of ANBU, Root and specialist units.
+- The claimed nationwide technology timeline and the scope of Boruto-era infrastructure.
