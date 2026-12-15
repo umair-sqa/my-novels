@@ -68,3 +68,21 @@ For each new fact, record:
 Claim | Label | Source title | Chapter/episode/volume/page | Confidence | Notes
 
 A URL alone is not enough for a disputed detail. Record the exact source location whenever available.
+
+
+## 7. Second world-building bible intake (2026-12-15)
+
+A further author-supplied file, Naruto Complete World-Building Bible, was reviewed. It contained nine topical tabs: architecture/canon taxonomy; geography; chakra/combat; politics/economy; timeline; clans/factions; bijū/summons; anime/arc guide; films/novels/OVAs/games.
+
+Its tab structure was treated as source navigation, not as a required repository layout. The material was routed into existing topic documents:
+- 02-CHRONOLOGY.md
+- 03-GEOGRAPHY-AND-NATIONS.md
+- 04-SHINOBI-SOCIETY-AND-ORGANIZATIONS.md
+- 05-CLANS-AND-BLOODLINES.md
+- 06-CHAKRA-AND-TECHNIQUES.md
+- 07-TAILED-BEASTS-AND-SUMMONS.md
+- 09-ANIME-ORIGINAL-AND-FILMS.md
+- 10-NOVELS-AND-SIDE-MEDIA.md
+- 14-STORY-ARC-AND-MEDIA-CHRONOLOGY.md
+
+Editorial disposition and the main unsupported, overgeneralized or continuity-mixed claims are documented in 16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md. This source is **author-supplied research**, not a primary-source citation. Its exact arc ranges, totals, mission fees, physiological claims, media classifications and several power-system mechanics remain provisional until checked against primary material.
