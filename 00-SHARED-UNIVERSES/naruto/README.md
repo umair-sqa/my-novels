@@ -39,7 +39,7 @@ This folder is the shared reference layer for Naruto-related projects in my-nove
 
 ## Coverage and limitations
 
-Version 1.3.0 incorporates the author's supplied research documents, including a second nine-section world-building bible into the existing structure. The character directory supplied on 2026-12-15 substantially overlaps the already imported character index; it has not been duplicated or silently treated as a new verified roster.
+Version 1.3.0 incorporates the author's supplied research documents, including a second nine-section world-building bible, into the existing structure. The character directory supplied on 2026-12-15 substantially overlaps the already imported character index; it has not been duplicated or silently treated as a new verified roster.
 
 This is an organized working reference, not exhaustive franchise knowledge. The character directory and imported compendium claims remain research aids. Chapter/episode ranges, minor character affiliations, bloodline classifications, film placements and Boruto-era developments require source-level verification. See [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md) and [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md).
 
