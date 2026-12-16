@@ -1,6 +1,6 @@
 # Chapter 66, writer report: Six Packets
 File: arc05-the-salt-sale/chapter_66.md
-Gate: verdict: PASS   words: 2222   sha256: d7d7f8be1b46ceb3961e226b177cf84e5d5bf1ddf3c24bdd9d0de6bca95cd670
+Gate: verdict: PASS   words: 2228   sha256: e4e7593592508c2cafb63b26f4825ff9c3e97fdc368ec9b0f5c9b2e33515af00
 
 ## What happens
 Naruto runs down the man in wool's boat, smothers a porter's tag with a clone, ties the three porters, and tows the boat back past the giant holding the barge. Sakura returns driving the physician's split boat and names him a witness for Iron. Sasuke lowers the barge and kneels bleeding from the left eye; Sakura heals it. The strangers' skiff returns Toki, who went in after the porters; Darui has him write the giant and its cost. At grey light Naruto hands out the six packets at the same hour (Mist's goes to Chōjūrō for Mei, the sixth to Sasuke for the bench). The man in wool never met his principals; the five villages hold him jointly, forum to be named; the physician goes to Iron. Funayama writes asking the bench to try Kanoe in public with one Mist judge beside its three. At the shingle twenty Mist coast guard wait; Naruto's gold stops a drawn blade. Hook: Darui wants an hour with the keeper; Toki's questions are about what the giant costs and who pays when it fails.

@@ -198,7 +198,7 @@ Sasuke went through it slowly, start to finish, and a second time. He creased it
 
 They brought the barge in on the evening slack, towed by the salt boats, her patched hull riding low. The shingle bank below the salt flats came out of the dusk grey and long, with a single house standing on it, half built.
 
-Naruto knew that house. He'd seen it drawn in pencil, pinned to a cabin wall.
+Beside Naruto, Sasuke went still at the rail. He kept his good eye on that house until the hull touched stone.
 
 There were people waiting on the stones.
 
