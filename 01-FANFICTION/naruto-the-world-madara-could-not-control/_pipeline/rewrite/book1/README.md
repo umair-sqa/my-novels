@@ -1,0 +1,44 @@
+# Uchiha Sovereign, Book 1 (the rewrite)
+
+The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are drafts: nothing here is promoted into `07-CHAPTERS` (which still holds the old chapters 1 to 83, untouched) and nothing is published.
+
+## Arcs
+
+| Arc | Folder | Chapters | State |
+|---|---|---|---|
+| 1. The War's Last Night | `arc01-the-wars-last-night/` | 1 to 7 | drafted, all pass the prose gate |
+| 2. Founding | `arc02-founding/` | 8 to 19 | in progress |
+| 3. The Lab Children | `arc03-the-lab-children/` | 20 to 43 | not started |
+| 4. Charter and Crown | `arc04-charter-and-crown/` | 44 to 55 | not started |
+| 5. The Salt Sale | `arc05-the-salt-sale/` | 56 to 67 | not started |
+| 6. Trial and the Border | `arc06-trial-and-the-border/` | 68 to 80 | not started |
+
+## Chapters
+
+| No. | Title | POV | File |
+|---|---|---|---|
+| 1 | The Moon Lit Red | Sasuke | `arc01-the-wars-last-night/chapter_01.md` (v7, locked by Umair as the style reference) |
+| 2 | The Dream | Naruto, Madara | `arc01-the-wars-last-night/chapter_02.md` |
+| 3 | Four Shadows | Sasuke | `arc01-the-wars-last-night/chapter_03.md` |
+| 4 | The Weight of Ten Tails | Naruto | `arc01-the-wars-last-night/chapter_04.md` |
+| 5 | A Dead World | Madara | `arc01-the-wars-last-night/chapter_05.md` |
+| 6 | Wood | Naruto, Madara | `arc01-the-wars-last-night/chapter_06.md` |
+| 7 | Dawn | Sasuke | `arc01-the-wars-last-night/chapter_07.md` |
+
+## Inside each arc folder
+
+- `chapter_NN.md`: the current draft of each chapter.
+- `plans/chNN_plan.md`: the plan the chapter was written from.
+- `reports/chNN_writer_vK.md`: writer reports. Reports written before Dec 16's reorganisation give the old path (`_pipeline/drafts/chapter_NN_vK.md`); the SHA-256 in them still matches the moved file unless a later report says otherwise.
+- `versions/`: earlier drafts kept for comparison (chapter 1 v1 to v6 and the quality-level samples).
+- `canon-deviations.md` (arc 1): where chapter 1 leaves canon.
+
+## Checking a chapter
+
+The stock prose gate and shape map look in `07-CHAPTERS` and `_pipeline/drafts`, which can't see arc folders. Use:
+
+```
+python3 _pipeline/rewrite/book1/check.py _pipeline/rewrite/book1/arc02-founding/chapter_08.md
+```
+
+It uses the rules and limits in `_pipeline/config.json` unchanged, checks seven-word overlap against every old chapter and every other Book 1 chapter, and maps the shape of the last five Book 1 chapters. It writes throwaway configs to `.gate/` and `.shape/` (git-ignored).
