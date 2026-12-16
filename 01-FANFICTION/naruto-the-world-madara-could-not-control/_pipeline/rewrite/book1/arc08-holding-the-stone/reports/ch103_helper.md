@@ -1,0 +1,3 @@
+What happens: On 28 July Suzu brings ice to the clinic and is cornered in the lane by the marked fisherman walking with empty open eyes and humming; frost crawls up her arms into a hard ice coat and she holds him without cutting. She cannot release the coat. Closes on: Karin and Hisame arrive. The ice won't come off her arms.
+Added: Night continuity from ch102 (sealed well cover, two Whites, Kakashi's order keeping children from the worst); Hisame's prior rule to freeze ground/call; ice coat as unintended shell. Feeling shown on body only.
+Check: verdict PASS, 2138 words, sha256 c15423a9714cb07fb7784e0ee147fdbecf41ce961f40ffbe7c7a88006684d066.
