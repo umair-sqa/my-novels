@@ -100,7 +100,9 @@ Tane read them the order. He had to shout it twice over the water.
 
 Then they joined hands.
 
-Akane had watched it once before, last April, a wall of it over the meadow and the whole crowd, and she'd been sure every bit of it would stay with her. The silence hadn't. Four people on a riverbank with their arms out. A light that rose between them with no sound at all and ran away to either side along the bank, white and gold, a single drawn line in the dark.
+Akane had watched it once before, last April, a wall of it over the meadow and the whole crowd, and she'd been sure every bit of it would stay with her. The silence hadn't.
+
+Four people on a riverbank with their arms out. A light that rose between them with no sound at all and ran away to either side along the bank, white and gold, a single drawn line in the dark.
 
 The river hit it.
 
