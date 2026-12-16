@@ -65,7 +65,7 @@ This arc replaces the testimony chapters with a live fight of about 14,000 words
 
 | New ch. | Working title | What happens | Ends on |
 | --- | --- | --- | --- |
-| 1 | The Moon Lit Red | Madara pulls the Ten-Tails out of Obito and becomes its host. Madara names what he would build. | The moon turns red. |
+| 1 | The Moon Lit Red | As in canon, Madara summons the Outer Path statue, and its chains rip the Ten-Tails out of Obito. Obito is left alive but broken. Madara becomes the Ten-Tails' host and names what he would build. | The moon turns red. |
 | 2 | The Dream | He casts the Infinite Tsukuyomi. Sasuke's Susanoo shields Team 7. Black Zetsu looks at the moon, not at Madara. | Everyone else on the field is asleep. Only three are left awake to fight. |
 | 3 | Four Shadows | Limbo. Naruto senses the shadows, Sasuke sees them. They land real hits, and Madara sees in them the brothers he lost. | Madara stops holding back. |
 | 4 | The Weight of Ten Tails | Truth-Seeking Balls and Six Paths power. He beats them both, fairly. Black Zetsu slips away, and nobody sees him go. | Sasuke goes down and doesn't get up. |

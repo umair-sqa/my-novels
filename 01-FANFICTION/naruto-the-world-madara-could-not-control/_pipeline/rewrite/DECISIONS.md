@@ -20,6 +20,7 @@ Chapter numbers are the NEW rewrite count unless marked "old".
 - D-13. Madara survives. Like Hagoromo, he frees the tailed beasts' chakra but keeps the Ten-Tails' body inside himself, which weakens him a little. Nobody stops him, and he walks away. After the war he lives offstage in the land his terms name, rarely seen. His terms make Sasuke its keeper.
 - D-14. Because Madara won and walked away, people judge the Uchiha a little less harshly. Show it in how envoys treat Sasuke.
 - D-15. Hagoromo's gift happens off the page before chapter 1 and is never used to seal Kaguya. It fades over up to a year; the more it's used, the sooner it goes. Forced hard, it lasts about six months. Strong in Arc 2, thinning in Arc 3 (last big uses: lab raid about ch 27, custody standoff about ch 32), gone by Founding Day in Arc 4.
+- D-17. Canon's route for the Ten-Tails (author's pick, Dec 16, 2026, in the chapter 1 thread): Madara summons the Outer Path statue and its chains rip the Ten-Tails out of Obito, as in canon. He does not pull it straight out of Obito. Obito survives the extraction, broken, and lies dying through the battle until Naruto heals him in ch 7 (D-20).
 - D-16. Old battle material: keep the palm seals and Madara freeing the beasts. Cut Zetsu's strike, Madara's death at dawn, the boys releasing the Tsukuyomi, the roots maze, the dusk-dark Kusanagi, the orb-against-orb exchange, Indra's Arrow learned from a tablet. Say "jinchuriki" where old chapter 6 says the extraction kills "hosts".
 
 ## Obito, the revivals and Sasuke's eyes (Arc 2)
