@@ -1,6 +1,6 @@
 # Chapter 79, writer report: The Mark
 File: arc06-trial-and-the-border/chapter_79.md
-Gate: verdict: PASS   words: 2046   sha256: e1f9944544470ce2fb9e737363f2b1939047d56157e9339d5b8562a1bd312bcd
+Gate: verdict: PASS   words: 2046   sha256: 184bb387da61a5c4e228a5ef3a921ccd894fd31bf0d4bd43f22d1037cba0d4f5
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 79)
 
 ## What happens

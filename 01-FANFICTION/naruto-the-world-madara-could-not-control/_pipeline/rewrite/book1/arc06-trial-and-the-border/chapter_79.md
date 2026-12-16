@@ -164,7 +164,7 @@ He could read it now. The eye simply knew.
 
 The woman's breath stopped.
 
-"Over and over. Right to the centre." He followed it in, to where the circle closed. "And at the middle there's a name."
+"Over and over. Right to the center." He followed it in, to where the circle closed. "And at the middle there's a name."
 
 "Read it."
 
