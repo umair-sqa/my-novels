@@ -1,5 +1,5 @@
 # Chapter 4, writer report (draft v1)
-File: _pipeline/drafts/chapter_04_v1.md · SHA-256: 92a011053b245c80131684e31f3865e11b87734ba8fae465042f58d5e89ea11b · Words: 2,029 (gate count) · Date: 2026-12-16
+File: _pipeline/drafts/chapter_04_v1.md · SHA-256: 88b5d87c2efc49a3ee486b6434768bc8365961dd90206a3d15ec16a324e4e451 · Words: 2,029 (gate count) · Date: 2026-12-16
 Continues from: chapter_03_v1.md (SHA cd1aa202...afbbad). Plan used: _pipeline/plans/ch04_rewrite_plan_proposal.md, ARC-PLAN Arc 1 ch4, DECISIONS D-11, D-12, D-16, voice.md.
 
 ## What happens

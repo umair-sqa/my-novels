@@ -148,11 +148,11 @@ At some point in this part of the fight, Naruto glanced up at Madara's face and 
 
 He had no time to think about it. An orb the size of a house was already falling toward him. He ran.
 
+That is the only reason he knows it was gone by then. He saw the empty shoulders, and then he was running.
+
 He ran past a cocoon with a dark-haired girl inside it, her face peaceful and empty under the white wrapping. Hinata. He knew her by the shape of her hands. Then he was past her and the orb hit where he had been, and the ground jumped under his feet.
 
 All of them were in there. Iruka. Granny Tsunade. Every single person who had ever stood up for him. They were all hanging in the roots, dreaming, and the only thing between them and forever was two half-dead teenagers.
-
-That is the only reason he knows it was gone by then. He saw the empty shoulders, and then he was running.
 
 The end came fast.
 
