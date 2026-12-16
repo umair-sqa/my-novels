@@ -16,13 +16,13 @@ Minato pushed the window up from outside.
 
 "Put your shoes on. And a coat. It's cold where we're going." His father's face was very calm, which Naruto had learned this spring was a bad sign. "Akane just broke the seal."
 
-Naruto was in his shoes before the sentence finished. He pulled his jacket on inside out, didn't stop to fix it, and grabbed the headband off the hook by the door.
+Naruto was in his shoes before the sentence finished. He pulled his jacket on inside out, left it that way, and grabbed the headband off the hook by the door.
 
 "What happened?"
 
 "I don't know yet." Minato held out his hand. "Hold on. You'll want to shut your eyes the first time."
 
-Naruto took the hand. He didn't shut his eyes.
+Naruto took the hand. He kept his eyes wide open.
 
 The room folded.
 
@@ -40,7 +40,7 @@ Minato's eyes went over the yard once. Naruto watched him take it in: the broken
 
 "Mina," Naruto said.
 
-"She'll live." Karin didn't look up. "She held on to Suzu. She wouldn't let go. So he cut her."
+"She'll live." Karin kept her eyes on the girl. "She held on to Suzu. She wouldn't let go. So he cut her."
 
 Then Naruto saw the two strangers.
 
@@ -54,7 +54,7 @@ His father walked down off the porch, through the crowd, and stopped in front of
 
 "Hokage," she said.
 
-"You're the one who helped Kenzō at the stone." Minato's voice stayed gentle. "Thank you."
+"You helped Kenzō at the stone." Minato's voice stayed gentle. "Thank you."
 
 The woman blinked. It was plainly the last thing she'd expected him to say.
 
@@ -68,6 +68,8 @@ Minato turned back to the porch.
 
 He was gone before Naruto could answer, in a yellow flicker that left the lantern flames bent sideways.
 
+Naruto stood in the dripping yard with his jacket on inside out and his father's hand still warm on his shoulder, and turned his jacket the right way round, slowly, because his hands needed something to do.
+
 ---
 
 A hawk came in out of the north while they were still arguing about which way to go.
@@ -76,11 +78,11 @@ It dropped onto the porch rail half dead, soaked and ragged, with a scrap of tid
 
 Sasuke's handwriting. Cramped and angry and slanting downhill.
 
-*Ice-maker taken two nights ago by the swordsman. She went willing. He showed her a page. She hums Suzu's four notes. Keep Suzu inside. Keep her warm. Wake Kenzō. I'm coming.*
+The ice woman was gone from Fuyu's, it said. The swordsman had come for her, shown her something on paper, and she'd walked out after him of her own accord. She hummed Suzu's tune, the four notes, the same ones. Then three orders in a row, *inside, warm, wake Kenzō*, and at the bottom, pressed so hard the pencil had gone through the chart: *I'm coming.*
 
 Naruto read it twice. Somewhere in the middle of the second time his hand closed and crumpled the edge of it.
 
-"Two nights ago," he said. "He sent this two nights ago."
+"Three nights ago," he said. "He sent this three nights ago."
 
 "Rain," Akane said. "The hawks can't fly in that weather."
 
@@ -110,7 +112,7 @@ They all turned. The stranger woman had come up to the porch steps. She held her
 
 They went at first light. Naruto, Karin, Kenzō, and the two strangers.
 
-Akane tried to stop Karin going. Karin said something very short to her that Naruto didn't catch, and Akane stepped aside.
+Akane tried to stop Karin going. Karin said something very short to her that Naruto was too far off to catch, and Akane stepped aside.
 
 The woman led. She walked with her palm held out in front of her, and every hundred strides or so she stopped and turned a slow quarter circle until the ring flared. Then she set off again on the new line, limping, and never once asked anyone to slow down.
 
@@ -120,7 +122,7 @@ The first time Naruto sent clones down both forks. One found a road man dragging
 
 The second time, the woman stood at the fork with her palm out for a long minute and then walked down the left-hand way without a word. Naruto sent a clone down the right anyway. It came back an hour later to say there'd been a man waiting there with a bow and a strip of dark cloth, and he'd run.
 
-"Good," the woman said. She didn't turn round.
+"Good," the woman said, without turning round.
 
 By midday they reached a gorge with the bridge gone. Naruto put his hands together and a trunk grew out of the near bank, thick as a house post, and leaned slowly over the drop until its crown dug into the far side.
 
@@ -134,7 +136,37 @@ The young man in Kenzō's coat laughed, and then held his side, and then laughed
 
 ---
 
-He fell into step beside the woman on the far side of the gorge, because somebody had to.
+Karin went down soon after they'd crossed the gorge.
+
+She didn't fall, exactly. She just sat, all at once, on a rock by the path, with her bitten arm in her lap and her face the colour of old paper. Naruto crouched in front of her.
+
+"I'm fine," Karin said.
+
+"You're grey."
+
+"I'm always pale. It's my colouring." She tried to stand and sat down again. "I gave most of it to Mina. And some to him, before." She jerked her chin at the young man in the coat. "It comes back. It's slow."
+
+Naruto put his hand on her shoulder.
+
+Kurama stirred in him, grumbling, and then let it go: a slow warm tide of orange chakra down Naruto's arm and into her. Karin gasped. Her back straightened. Colour came into her face from the neck up, two red spots high on her cheeks.
+
+"Ugh," she said. "It's so loud. Your chakra's so *loud*."
+
+"You're welcome."
+
+"I didn't say thank you." She stood up, steady now, and stalked off after the woman, and then turned round halfway and said it anyway, crossly, over her shoulder.
+
+Kenzō walked beside Naruto for a while after that, saying nothing, the practice spear on his shoulder.
+
+"The blade," he said finally. "It cut Mina and it went through my chakra like it wasn't there. What do I do, if it comes at me?"
+
+"Get out of the way."
+
+"Is that all?"
+
+"That's most of fighting, honestly." Naruto glanced at him. Kenzō was a head shorter than him and trying hard to look taller. "The rest is getting back up after."
+
+He fell into step beside the woman a little further on, because somebody had to.
 
 "So," he said. "Names."
 
@@ -162,7 +194,9 @@ It was in a hollow under a rock face, half a day northwest of the land, where an
 
 Naruto went flat on his belly beside her and looked down.
 
-A small fire. Two road men sitting by it with their backs to the rock, dark cloth round their arms. And a little way off from the fire, on a fallen log, the ice-maker from Rain. Grey streak at her temple. Burn scar on the back of her left hand. Round her throat, where there had been a rope the night before, there was a collar now. Black iron, close-fitting, written all over in white.
+A small fire. Two road men sitting by it with their backs to the rock, dark cloth round their arms. And a little way off from the fire, on a fallen log, the ice-maker from Rain, the grey streak plain in her hair even by firelight.
+
+Round her throat, where there had been a rope the night before, there was a collar now. Black iron, close-fitting, written all over in white.
 
 She wasn't humming.
 
@@ -170,6 +204,6 @@ Suzu sat beside her in her nightgown with a man's coat over it, holding the ice-
 
 Across the fire, the tall man in the hood sat with the long canvas bundle across his knees. As Naruto watched, he set down the cup he'd been drinking from, and began, unhurriedly, to unwrap the blade.
 
-He didn't look up.
+His eyes stayed on the blade.
 
 "Come down, envoy," he said, to the dark above him. "I've been waiting for you since noon."
