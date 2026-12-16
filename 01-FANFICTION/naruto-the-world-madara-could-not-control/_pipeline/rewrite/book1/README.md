@@ -28,6 +28,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 9 | Item Two | Naruto | `arc02-founding/chapter_09.md` |
 | 10 | The Signing | Kakashi | `arc02-founding/chapter_10.md` |
 | 11 | Road South | Sasuke | `arc02-founding/chapter_11.md` |
+| 12 | White | Hibiki | `arc02-founding/chapter_12.md` |
 
 ## Inside each arc folder
 
