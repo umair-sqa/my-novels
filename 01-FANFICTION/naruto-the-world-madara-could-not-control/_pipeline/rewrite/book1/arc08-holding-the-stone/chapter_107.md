@@ -4,21 +4,27 @@
 
 ---
 
-Karin counted wrong threads before she counted heads.
+Kakashi set Minato's sealed minute on Mori's plank and left his hand on the wax until the whole long house saw it.
+
+"Noon on the first of September," he said. Dust still clung to his sandals. The leaf plate sat crooked. Two plain eyes tracked faces, then hands.
+
+"Same hour as your stone. Homura gets his hearing. Minato wrote it so nobody claims the road invented the date."
+
+Karin counted wrong threads while that landed.
 
 The long house held August heat under its rafters. Boiled rice and wet sandals thickened the air. Marked palms sat in rows on the floor mats. Families pressed in behind them.
+
+September's noon sat on the plank between the rice smell and the open hands, as solid as the wax.
 
 Hayato's Whites stood at both doors with spears grounded. Mori sat on a stool with Okabe's brush ready. Ukai's arms were folded tight enough to bleach the knuckles.
 
 Kenzō held the far end with the spear planted. The Black coat still sat new beneath his forearms from the first of the month. The soft woman from the Count was not in the room. She waited at the ferry lodging, as she had waited since the second, soft mouth and branded palm and an offer that had outlived its day.
 
-Kakashi leaned on the wall near the north shutter. Road dust still clung faint to his sandals.
-
-The leaf plate sat crooked on his brow. Two plain eyes tracked the room. He tipped his head and read hands before faces.
+Kakashi leaned on the wall near the north shutter after the minute left his fingers. He tipped his head and read the room as he read a road: feet first, then the places people looked when they did not want to look at a calendar.
 
 Karin's sensing was already a mess of fine north lines. More than four now. More than she could name without a clinic list and a quiet hour.
 
-Each ring hummed the same stolen note. While the room filled, the hum climbed a half step.
+Each brand hummed the same stolen note. While the room filled, the hum climbed a half step.
 
 She had woken three more marked palms since the second of August alone. A carter on the west ditch. A woman who sold onions by the wells. A White who had drawn night duty on the sealed well and woken with a ring that made Hayato pull him off the cover without a speech.
 

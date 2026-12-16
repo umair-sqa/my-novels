@@ -4,9 +4,9 @@
 
 ---
 
-Hinata opened the Byakugan when the first marked palm left its pallet.
+Every marked palm on the land still held its coin of pale fire when night came down. The light the soft woman had called up at the stone had sunk under the skin and stayed there, bright enough to walk by.
 
-The light in every branded hand had sunk under the skin after the soft woman's bow and stayed there, a coin of pale fire in each ring. By nightfall the coins pulled. Feet followed.
+Hinata opened the Byakugan when the first of those palms left its pallet. By then the coins pulled. Feet followed.
 
 She stood on the clinic step with Karin at her shoulder and watched the east row begin to walk.
 
@@ -86,11 +86,13 @@ Hinata's fingers cramped. She switched hands. She pressed knots closer to the pa
 
 "Dawn," she told herself. "Only dawn."
 
-Kenzō went to one knee once when three walkers hit his coat together. Black flared. He shoved up and stood and put the spear shaft out again. His mouth bled where he had bitten it. He spat red into the mud and kept the line.
+Kenzō went to one knee once when three walkers hit his coat together. Black flared. He shoved up and stood and put the spear shaft out again. His mouth bled where he had bitten it. He spat red into the mud and kept the line. Sweat ran under the full coat and turned the sheen dull, then bright again when he forced more Black up through the fatigue.
 
 "Heir," Hayato called. "Drop the coat for ten breaths and you cook. Keep it and you cook slower. Choose."
 
 "I keep it," Kenzō said.
+
+A walker slipped on meltwater and went down hard on one knee. Hinata caught the knot above that palm and pressed until the hum broke long enough for Kakashi to turn the body away from the stone. The north pull took the walker again within ten steps, slower, still aimed at the rock. Mud stuck to Kakashi's sandals and to the walker's cuffs alike; nobody wiped it.
 
 Suzu's ice climbed a walker's shin and stopped at the knee on Hisame's hiss. The girl's frost knuckles had gone raw. Akane appeared long enough to shove a waterskin at her and vanish back toward the long-house latch where eight other faces waited in the dark.
 
@@ -108,15 +110,15 @@ Hinata's sight blurred. She blinked blood out of one pale eye and kept the Byaku
 
 She pressed. The braid shuddered. Walkers slowed. Ice held. Black held. Kakashi moved another body out of a crushing angle between two humming chests.
 
-Hour by hour the lane became a ledger of almost-falls. A White slipped and caught himself.
+Hour by hour the lane became a ledger of almost-falls. A White slipped and caught himself. Another White took his place at the stone's left flank before the walkers could lean into the gap.
 
-Jūgo appeared with spare water and a birdless quiet, lifting a fallen walker back to his feet without a strike. Shinjirō took a turn holding a humming woman by the sleeves until Suzu's frost caught her heels.
+Jūgo appeared with spare water and a birdless quiet, lifting a fallen walker back to his feet without a strike. Shinjirō took a turn holding a humming woman by the sleeves until Suzu's frost caught her heels. The woman's humming never rose. Her feet still pointed at the rock.
 
-Mori watched from a stool someone had dragged into the mud and said nothing. Okabe wrote names by lantern when he could read the faces.
+Mori watched from a stool someone had dragged into the mud and said nothing. Okabe wrote names by lantern when he could read the faces. When he could not, he left a blank and a charcoal mark for dawn.
 
-Hinata lost count of the knots. She kept pressing anyway. Her sleeves stuck to her arms with sweat. Karin's hand found her shoulder once and squeezed and let go.
+Hinata lost count of the knots. She kept pressing anyway. Her sleeves stuck to her arms with sweat. Karin's hand found her shoulder once and squeezed and let go. Somewhere behind the long-house latch a child coughed and Akane's fork tapped wood once, a keep-quiet order that carried through the dark.
 
-The night stretched.
+The night stretched. Crickets quit. Dew gathered on spear shafts and on Suzu's ice until both shone the same dull gray. The well bell stayed silent between the hours Kakashi had told the Whites to ring only for fire or a broken cover.
 
 ---
 
@@ -138,11 +140,11 @@ Kakashi made a slow circuit of the lane with Hayato, checking unmarked first, th
 
 "Alive," Kakashi said. "Ugly. Alive."
 
-Genta's goats complained from their far tether. A shutter banged once on the clinic and then stayed. The soft woman was nowhere in the dawn lane. The ferry lodging window stayed dark. The counting had been done without her standing to watch it, and the ring in every walked palm still hummed a thin leftover note when Karin brushed past.
+Genta's goats complained from their far tether. A shutter banged once on the clinic and then stayed. The soft woman was nowhere in the dawn lane. The ferry lodging window stayed dark.
 
-Hinata walked toward the stone on stiff legs. The ring of people opened for her. Dew wet the rock. Dawn made the scars on its face plain.
+Hinata walked toward the stone on stiff legs. The crowd opened for her. Dew wet the rock. Dawn made the scars on its face plain.
 
-Kenzō sat on top of the rock with the spear laid over his thighs and Black gone from his skin. His eyes were open. They did not track her when she stopped in front of him.
+Kenzō sat on top of the rock with the spear laid over his thighs and Black gone from his skin. Barefoot. Cold to the shins. His eyes were open. They did not track her when she stopped in front of him.
 
 "Kenzō," she said.
 
@@ -150,22 +152,10 @@ He blinked. His mouth worked.
 
 "I was at the line," he said. Slow. "Then I was here."
 
-His palms lay open on the spear shaft. In the center of his right hand a pale ring sat fresh and shallow, the skin lifted in a clean circle that had not been there when the soft woman bowed. Hinata's stomach dropped. She left the Byakugan shut. She already knew what Karin would feel when she threw her sensing at that palm.
+His palms lay open on the spear shaft. In the center of his right hand a pale circle sat fresh and shallow, the skin lifted clean where no mark had been when the soft woman bowed.
 
 Karin was already there. Glasses fogged. Fingers hovering over the heir's hand without touching.
 
 "When," Karin whispered.
 
-Kenzō shook his head once. The motion was small and lost.
-
-Around them the land counted walkers in low voices. Okabe wrote names. Mori watched the stone. Akane held the long-house door with her fork across it and her jaw locked. Suzu leaned on Hisame and watched her own arms to see if the ice coat would climb again. It stayed down. Frost only ghosted her knuckles.
-
-Hinata looked from Kenzō's new ring to the north road and to the faint place in her memory where a thread had run up all summer. The dawn wind moved the alder. Somewhere a goat bell rang like an ordinary morning.
-
-Kakashi tipped his head at the heir's open palm and said nothing for a long breath.
-
-"Write him with the walked," he said at last. "Then we figure out the rest before Homura's noon gets louder."
-
-Hinata nodded. Her pale eyes stung. She kept her hands quiet so they would not shake in front of the children watching from the annex slit.
-
-By dawn Kenzō was sitting on the stone, barefoot and cold to the shins, and could not say how he had got there.
+Kenzō shook his head once. The motion was small and lost. He could not say how he had got onto the stone.
