@@ -44,7 +44,7 @@ Akane had come out onto the stable step at some point, her fork stuck through he
 
 At first light the four of them were out in the frosted meadow again, as they had been every dawn since the first snow.
 
-Sasuke watched from the riverbank with his hands in his sleeves. Kenzō stood at the south mark, a stake with a rag tied round it. Hayato took the east, Asa the middle, Kurogane the north, stamping and blowing into his fists.
+Sasuke watched from the riverbank with his hands in his sleeves. Kenzō stood at the south mark, a stake with a rag tied round it. Hayato took the east. Asa took the middle; nine days ago she had passed Purple out here with only Kenzō watching, and she still held herself as if the frost might take it back. Kurogane took the north, stamping and blowing into his fists.
 
 "On my breath," Kenzō called. "Together this time."
 

@@ -244,7 +244,7 @@ For a while the runner said nothing. Then, as though he had judged this might al
 
 "And what were you told?"
 
-"Nothing. No one came." The empty eyes never shifted. "Our senior says it's a trial. That the lord is watching to see if we hold the post without the mark." His fingers tightened on the spear. "We've held it. When does the next order come?"
+"Nothing. No one came." The empty eyes never shifted. "Our senior says it's a trial. That the lord is watching to see if we hold the post without the mark." His fingers curled inside the wood that held them. "We've held it. When does the next order come?"
 
 No one answered.
 
