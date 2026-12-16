@@ -100,7 +100,7 @@ Tane read them the order. He had to shout it twice over the water.
 
 Then they joined hands.
 
-Akane had watched it once before, last April, above the whole crowd on the ridge, and she'd been sure every bit of it would stay with her. The silence hadn't. Four people on a riverbank with their arms out. A light that rose between them with no sound at all and ran away to either side along the bank, white and gold, a single drawn line in the dark.
+Akane had watched it once before, last April, a wall of it over the meadow and the whole crowd, and she'd been sure every bit of it would stay with her. The silence hadn't. Four people on a riverbank with their arms out. A light that rose between them with no sound at all and ran away to either side along the bank, white and gold, a single drawn line in the dark.
 
 The river hit it.
 
@@ -146,7 +146,7 @@ Four pairs of hands dropped.
 
 In a heartbeat the glow died, a shutter slammed on a lamp. The river roared through the gap it left, a noise like a wall falling, and rolled across the strip in one brown sheet. It took the seed rows, the tent poles, the hen's basket, the pine.
 
-Kenzō sat down where he stood. Hayato went to his knees. Asa tipped sideways, and Ukai, who had walked down from the stable after Mori, caught her under the arms. Kurogane stayed on his feet longest, swaying, both arms still raised toward the water, staring at it. Then he sat down in the mud, very slowly, a man lowering himself into a hot bath.
+Kenzō sat down where he stood. Hayato went to his knees. Asa tipped sideways, and Ukai, who had followed Tane down to the bank, caught her under the arms. Kurogane stayed on his feet longest, swaying, both arms still raised toward the water, staring at it. Then he sat down in the mud, very slowly, a man lowering himself into a hot bath.
 
 Nobody drowned. The worst hurt on the land that night was Hibiki's forearm.
 
