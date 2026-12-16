@@ -49,6 +49,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 30 | Brother | Akane, Sasuke, Hibiki | `arc03-the-lab-children/chapter_30.md` |
 | 31 | Pebbles | Sasuke, Mori | `arc03-the-lab-children/chapter_31.md` |
 | 32 | Sand | Gaara | `arc03-the-lab-children/chapter_32.md` |
+| 33 | The Last Door | Sasuke, Suigetsu, Mei | `arc03-the-lab-children/chapter_33.md` |
 
 ## Inside each arc folder
 
