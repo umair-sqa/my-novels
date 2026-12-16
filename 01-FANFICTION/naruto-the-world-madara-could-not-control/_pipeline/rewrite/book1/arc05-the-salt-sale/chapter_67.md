@@ -124,7 +124,7 @@ Kurotsuchi unfolded her arms and came over.
 
 The strangers came down to the shingle when the light was going.
 
-The woman walked with her stiff knee swinging out at every step and her cold chakra going ahead of her, a draught across the stones. The man came behind with one arm pressed to his side. Neither spared a glance for the cutters, or the guards, or at the townspeople still drifting home up the cliff road.
+The woman walked with her stiff knee swinging out at every step and her cold chakra going ahead of her, a draught across the stones. The man came behind with one arm pressed to his side. Neither spared a glance for the cutters, or the guards, or the townspeople still drifting home up the cliff road.
 
 Kanoe had taken her seat on the lid of the sea chest, beside the drawn-up boats. Two of Mist's guards stood a polite distance off. Sasuke had been standing beside her for an hour while she watched the tide go out, and neither of them had said anything.
 
