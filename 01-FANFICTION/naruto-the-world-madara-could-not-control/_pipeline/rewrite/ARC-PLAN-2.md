@@ -333,6 +333,24 @@ Umair's spine for the middle: the arcs don't march straight to the war. Sasuke's
 - **Cost and limits.** A gate needs a Rinnegan to open the first time and a team of sealers to keep it. It can be shut from either side. The clan's portals work the same way, which is why the gates are also the way the war comes in.
 - **Why it matters.** The land sells gates under the Gate Treaty. Each great nation gets worlds of its own, so the old wars over land and water stop. The same nations become the alliance, and the outposts feed its army.
 
+### Claiming a world: the council bid
+
+Umair: once a world is found, the Dawn Council decides who gets it, and the nations bid for it. Small nations get picks too, and every claimant has to explore and win its own world.
+
+- **Finding.** Sasuke opens a road and a survey team (land scouts, Sai's ink birds, Shun's sensors) maps the world: water, soil, ore, natural energy, and what lives there. The survey goes on Okabe's register before anyone may speak for it.
+- **The bid.** Claims are heard at the border stone in a session of the Council. A claimant brings what it will pay toward the gate (seal-steel, grain, sealers, coin) and what it can send to win the world. Great nations bid in strength; small nations bid in need and in skill (Rain's sensors, Waterfall's medics, Frost's fleet, Iron's spears). The bench writes the rules: one major world per great nation, then rounds by lot and bid, and a seat held back in every round for the small nations so the great ones can't buy every road.
+- **Winning it.** The winner gets a gate licence and a season to hold the world. It explores, fights the native beasts and settles at its own cost. If it fails, the world goes back to the table.
+- **Politics.** Bids become the new rivalry: Stone and Cloud outbid each other for ore worlds, Mist trades sealers for a water world, Sand wants a green one and can't pay, and the land quietly sides with the small nations. Bribes, a stolen survey and one claim fought over in the Council all feed the alliance's tensions before the war forces it together.
+- **The land's line.** The land keeps the gates and never bids for more than its own outposts. That is the bargain that lets the nations trust it.
+
+### Which world fights are on the page
+
+Every world is won by a fight, but most are told in passing. The book varies them: a few huge set pieces, some smaller scraps, and many in a line or a paragraph ("Stone sent two thousand to Ironfall in spring; by autumn they had a quarry and forty graves").
+
+| On the page (full scenes) | Short scenes | In passing |
+| --- | --- | --- |
+| Greenreach (the Old Bull), Thunderhead (Crown Eel), Long Night (the Hollow), Ashen Plain (Furnace Wolf), the Lost Outpost (Arc 27) | Saltglass (Glass Tide, Mist and Suzu), Ironfall (Hive Mountain, Stone with Kurogane's spears), one small nation's world (Rain's) | most minor outposts: Cloud's, Sand's, Konoha's grain worlds, Waterfall's, Frost's, the timber and ice worlds; told as reports at Council, letters home, or numbers on Okabe's register |
+
 ### The beasts of the wild worlds
 
 Umair: the wild worlds have no people, but they have creatures, and the creatures won't give up their land. Every world is won by a fight, and some fights are big enough to test Naruto and Sasuke. These are the set pieces of the middle books and the proving ground for the forms.
@@ -364,6 +382,7 @@ Umair: the wild worlds have no people, but they have creatures, and the creature
 - **The Gate Treaty.** The land licenses gates to the great nations, each of which gets a major world of its own, on the condition that nobody goes to war over resources again. Iron hosts the signing. The gates make the land rich and the alliance possible.
 - Farms that feed millions; mines for Masu's seal-steel; a cold world for Hisame's ice stores.
 - Kingdom building at world scale: charters for each outpost, Iron's samurai as escorts, the villages fighting over shares.
+- **The first bids.** A green world found and put to the Council: Stone, Cloud and Sand all want it; Rain, a small nation, takes it on a held-back seat and has to win it alone. Most other claims are settled in a line.
 - The worlds are won one fight at a time: the Glass Tide at Saltglass, the Hive Mountain at Ironfall.
 - Close: an outpost's animals run in one direction all night, away from something on the horizon.
 
@@ -556,3 +575,4 @@ The enemy side: Black Zetsu (Books 2 and 3); Kaguya (Book 3); Momoshiki and Kins
 14. About thirty worlds: six major outposts (the land and each great nation), about twenty minor (How many worlds).
 15. The gates and the Gate Treaty: seal-ring pairs from Minato's formula and Sasuke's eye, licensed to the nations so they stop fighting over resources (Arc 19).
 16. The beasts of the wild worlds: living sage-beasts, some strong enough to challenge Naruto and Sasuke; several become allies (Book 4).
+17. The council bid: the Dawn Council hands out found worlds by bid, with a seat held back for small nations; most world fights told in passing, five on the page (Claiming a world).
