@@ -150,11 +150,11 @@ She had asked Kaji what it was for. Kaji had said weddings, probably, and gone b
 
 The paint was very good too. Hibiki had tried to paint the fan once, on a scrap of board behind the stable, when nobody was watching. Hers had come out lopsided, a spoon with a fat handle. These were perfect. Somebody had practiced.
 
-Her one had taken a whole afternoon. These were twelve, and every single one was right.
+Hers had taken a whole afternoon. These twelve had been done in one night.
 
 Sagi had walked in from the south at dusk the evening before, bent under a heavy pack. Hibiki had watched Kurogane meet him at the edge of the camp and hold him by both arms, and then take him inside his own tent. She had wondered then what was in the pack. Now she knew.
 
-The yard went still, a whole row at a time. Two hundred people in quilted coats stood frozen with their palms half raised for drill, and the light never came to any of them. The yard had gone silent.
+The yard went still, a whole row at a time. Two hundred people in quilted coats stood with their palms half raised for drill, and not one of them finished the motion. The only sound was the river.
 
 Ren came out of the stable, read every banner aloud in a level voice, from left to right, and stopped when he had read all twelve. Hotaru, behind him, squeezed her eyes shut. Kaito's spurs slid out through the cuffs of his coat with a small dry sound. Natsu studied the cloth for a long time, then studied his pouch, and kept his mouth shut.
 
@@ -164,7 +164,7 @@ Then Hibiki turned to find Sasuke.
 
 He had the big iron rice pot in both arms, carrying it to the fire as he did every morning. He set it down on the ground in the middle of the yard. He did that carefully, so it wouldn't tip. Then he straightened and walked toward the Grass line.
 
-The Grass men were ready. Thirty of them stood in a loose row in front of the poles. Each one held his wooden drilling spear upright at his side, the ones they used at dusk. They kept the points up at the sky. Hibiki could tell they knew they didn't have to.
+The Grass men were ready. Thirty of them stood in a loose row in front of the poles. Each one held his wooden drilling spear upright at his side, the ones they used at dusk. They kept the points up at the sky. Hibiki could tell they knew they wouldn't need to lower them.
 
 Kurogane stood at the center of the row, with Sagi just behind his shoulder.
 

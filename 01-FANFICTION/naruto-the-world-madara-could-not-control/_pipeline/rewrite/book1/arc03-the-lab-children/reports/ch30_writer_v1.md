@@ -1,5 +1,5 @@
 # Chapter 30, writer report (draft v1)
-File: arc03-the-lab-children/chapter_30.md · SHA-256: 7dfecbc39319f53b1af6cbbffb88c9eecd0d7f76646b9d8413e50f8c0e2a8ce8 · Words: 2132 · Date: 2026-12-16
+File: arc03-the-lab-children/chapter_30.md · SHA-256: d8bbe7e0f2f0aaf640ecadd205b7c153de04f8b0c5f76152186434edfcca8b7b · Words: 2131 · Date: 2026-12-16
 Plan/Source: plans/ch30_plan.md; old CHAPTER-0028 Brother, first half, fully reworded. Second half (Pebble Ordinance) moves to ch31.
 
 ## What happens
