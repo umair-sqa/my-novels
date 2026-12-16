@@ -1,5 +1,5 @@
 # Chapter 07, writer report (draft v1)
-File: _pipeline/drafts/chapter_07_v1.md · SHA-256: 844e664f854686e7fc9da678fbe4297a351847dddcfd4681d1cf2ed3cc543993 · Words: 2013 (gate count) · Date: 2026-12-16
+File: _pipeline/drafts/chapter_07_v1.md · SHA-256: d602090416dc2c02522eca63029f1bc560b613aa833d5d683cfb6d030648c13c · Words: 2013 (gate count) · Date: 2026-12-16
 Continues from: chapter_06_v1.md (SHA 79945f90...). Plan used: plans/ch07_rewrite_plan_proposal.md, rewrite/ARC-PLAN.md Arc 1, DECISIONS.md, voice.md (locked style guide).
 
 ## What happens

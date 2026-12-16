@@ -184,7 +184,7 @@ The grove took Madara in. A flash of dark robe between young trunks. White hair 
 
 Then nothing. Only the leaves moving.
 
-Sasuke stood there with his fists clenched and his chest heaving, his broken ribs screaming at him.
+Sasuke stood there with his fists clenched and his chest heaving, his new-knit ribs screaming at him.
 
 Naruto came up beside him. He didn't say anything. He stood shoulder to shoulder with Sasuke and stared at the gap in the trees where Madara had gone.
 
