@@ -66,7 +66,7 @@ Kenzō did not turn at once. He kept the spear across the well. When he did turn
 
 "I saw you throw a good lantern into a hole," Kakashi said. "Expensive habit for an heir."
 
-"In the water. Black. An eye." Kenzō's voice came out flatter than he meant. "Pale. Watching."
+"In the water. Black. An eye." The words left him thin and dry. "Pale. Watching."
 
 Kakashi came to the rim without hurry. He put one hand on the stone and leaned the same way Kenzō had. He stayed there a long count. Then he drew back.
 

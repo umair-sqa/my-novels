@@ -148,7 +148,7 @@ Mori came to the door, took in the chalk, and did not change his face. Okabe app
 
 "I note it," Okabe said.
 
-"Who saw who put it there?" Kenzō's voice came out flatter than he meant.
+"Who saw who put it there?" Kenzō kept the question short and hard.
 
 Ukai had already stepped into the lane. He walked three doors up and three back, asking. Faces came to thresholds. Hands turned out empty. A grandmother swore she had slept with one eye open and heard nothing. A boy said he had dreamed of scratching, then caught his mother's eye and said he had dreamed of nothing at all.
 
