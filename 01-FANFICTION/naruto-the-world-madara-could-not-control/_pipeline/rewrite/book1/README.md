@@ -59,6 +59,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 40 | The Envoy's Letters | Sasuke, Naruto | `arc03-the-lab-children/chapter_40.md` |
 | 41 | Four Hundred | Gaara, Sasuke, Akane | `arc03-the-lab-children/chapter_41.md` |
 | 42 | Founding Day | Sasuke, Naruto, Mina | `arc03-the-lab-children/chapter_42.md` |
+| 43 | The First Ring | Akane, Sasuke, Shun | `arc03-the-lab-children/chapter_43.md` |
 
 ## Inside each arc folder
 
