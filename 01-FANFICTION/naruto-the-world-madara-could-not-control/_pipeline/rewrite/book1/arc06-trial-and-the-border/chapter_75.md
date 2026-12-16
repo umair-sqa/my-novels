@@ -36,7 +36,9 @@ Naruto had been gone seventeen days. He knew the land in spring sun, with Suzu f
 
 "Suzu," Akane said, before anyone asked her anything. "Taken an hour ago. Out of her bed. The ice woman from Rain called her and she went."
 
-Minato's eyes went over the yard once. Naruto watched him take it in: the braziers burning for nothing, the guard lying on a stretcher by the back door, Karin sitting on the step with her sleeve rolled up and a long ugly bite-mark on her forearm. And a small girl asleep on a pallet beside Karin, with a grey stain across her arm and ribs that made Naruto's stomach turn over.
+Minato's eyes went over the yard once. Naruto watched him take it in: the braziers burning for nothing, the guard lying on a stretcher by the back door, Karin sitting on the step with her sleeve rolled up and a long ugly bite-mark on her forearm.
+
+And a small girl asleep on a pallet beside Karin, with a grey stain across her arm and ribs that made Naruto's stomach turn over.
 
 "Mina," Naruto said.
 
@@ -196,7 +198,7 @@ Naruto went flat on his belly beside her and looked down.
 
 A small fire. Two road men sitting by it with their backs to the rock, dark cloth round their arms. And a little way off from the fire, on a fallen log, the ice-maker from Rain, the grey streak plain in her hair even by firelight.
 
-Karin had said they led her on a rope. Round her throat now there was a collar now. Black iron, close-fitting, written all over in white.
+Karin had said they led her on a rope. Round her throat now there was a collar instead. Black iron, close-fitting, written all over in white.
 
 She wasn't humming.
 
