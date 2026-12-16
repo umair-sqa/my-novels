@@ -175,12 +175,6 @@ Umair's "ninja process": a way to give ordinary people the use of ninjutsu, so a
 
 So the land's art and Naruto's gift together are the kingdom-building payoff: defense as a civic skill any citizen can learn (story book), spread to the whole world.
 
---- | --- | --- |
-| Book 2 | the land: small guard (clause seven), a few Purples, Enjin teams of four; five villages each on their own | the Count: branded sleepwalkers, a few elders, Zetsu's hand |
-| Book 3 | the land's knightly orders: first Blacks and Reds; the five villages rebuild the Allied Shinobi Forces for Kaguya; Iron's samurai | Kaguya's army: every branded person the Count ever counted, and Zetsu grown from her new tree |
-| Book 4 | the Dawn Council's standing force; sage schools at four places; first form-users; Frost coast fleet | scouts (Momoshiki, Kinshiki, Urashiki); converts on Earth |
-| Book 5 | **Default, his to change:** about 120,000: 85,000 shinobi of the five villages, 8,000 Iron samurai, 6,000 knights and Enjin teams of the land, 12,000 levies from Rain, Grass, Waterfall and Frost, the medical corps, the sage corps; form-users in the hundreds | the hundred, their descendants and converts; Zetsu in the hundreds of thousands |
-
 **Default, his to change:** the alliance wins its fronts by Enjin barriers holding the Zetsu while form-users and sage teams cut through, and by Natsu's and Okabe's count of the living, which keeps track of every soldier and every civilian.
 
 ---
@@ -258,8 +252,6 @@ The five villages hunt what is left of the Count. Book 2 ends.
 - Kenzō's thread: Sasuke follows it with the eye and, for one breath, reads a seal written across the moon. *Asleep. Held. Not dead.*
 - Sasuke tells Naruto and Madara, and nobody else. **Default, his to change:** the secret is kept for eight years.
 - Book 2 close: winter on the land, Madara gone again, and in the Count's stolen ledger, far underground, a black hand turns to a page headed with a single name: *Kaito.*
-
----
 
 ---
 
@@ -341,10 +333,26 @@ Umair's spine for the middle: the arcs don't march straight to the war. Sasuke's
 - **Cost and limits.** A gate needs a Rinnegan to open the first time and a team of sealers to keep it. It can be shut from either side. The clan's portals work the same way, which is why the gates are also the way the war comes in.
 - **Why it matters.** The land sells gates under the Gate Treaty. Each great nation gets worlds of its own, so the old wars over land and water stop. The same nations become the alliance, and the outposts feed its army.
 
+### The beasts of the wild worlds
+
+Umair: the wild worlds have no people, but they have creatures, and the creatures won't give up their land. Every world is won by a fight, and some fights are big enough to test Naruto and Sasuke. These are the set pieces of the middle books and the proving ground for the forms.
+
+**How they work (so they feel like Naruto's world).** Where nobody has ever drawn on natural energy, the animals have. The strongest beasts of each world are living sage-beasts: natural energy is their body, the way chakra is a summon's. That is why sage feels different out there, and why these beasts can stand up to a tailed beast. Ninjutsu thrown at them gets swallowed by the land they stand on; only Sage Art and forms really hurt them. So every world teaches the alliance what the Ōtsutsuki fight will need. **Default, his to change:** the beasts can be fought, driven off or bargained with; several become allies, the way the toads and snakes did.
+
+| World (working name) | Apex beast | What it does | Who it tests | What it proves |
+| --- | --- | --- | --- | --- |
+| Greenreach (first world) | the Old Bull, a forest-sized horned beast that roots like a tree | regrows from its own roots; drains chakra through the ground | Naruto | sage on a new world; why ninjutsu fails |
+| Saltglass | the Glass Tide, a sea that hunts as one animal | swallows whole fleets; becomes water when cut | Mei, Suzu, Hisame | ice forms (Rime, Glacier) |
+| Thunderhead | a sky full of living storms led by the Crown Eel | lightning as body and breath | Sasuke, Kakashi, Toki | Storm Crown, Live Wire, Arc |
+| Ironfall | the Hive Mountain, stone insects by the billion with one mind | swarms; ate the first mining crew | Kurogane, Kurotsuchi, the guard | Enjin lines against swarms (rehearsal for Zetsu battalions) |
+| Ashen Plain | the Furnace Wolf, a pack-mother of fire-beasts | heat that melts armor | Akane, the nine | Ember Coat; Second Sun |
+| Long Night | the Hollow, a world-sized beast asleep under the ice | wakes when gates open; nearly a tailed beast's match for Naruto and Sasuke together | Naruto and Sasuke | the first Worn Kurama and Worn Susanoo side by side |
+
 ### Arc 18: The Open Road (ch 257 to 272)
 
 - After Kaguya, Sasuke's left eye remembers her dimensions. He learns to open a road from one of them to a real place: a planet under a strange sun.
 - The first crossing: Sasuke, Naruto, Kakashi and a small team. A wild world, green and loud, with animals and no people.
+- The Old Bull: the first beast that doesn't give way. Naruto's ninjutsu sinks into the ground under it. A long, real fight, and a draw.
 - Natural energy there tastes different. Naruto's Sage Mode nearly takes him; Jūgo, brought along, reads it.
 - The Dawn Council's first quarrel: whose is a world with nobody in it? Okabe: "Nobody's. So we write it down before somebody else does."
 - Close: on the way home, Sasuke sees other roads branching off in the dark, and one of them is already open.
@@ -356,6 +364,7 @@ Umair's spine for the middle: the arcs don't march straight to the war. Sasuke's
 - **The Gate Treaty.** The land licenses gates to the great nations, each of which gets a major world of its own, on the condition that nobody goes to war over resources again. Iron hosts the signing. The gates make the land rich and the alliance possible.
 - Farms that feed millions; mines for Masu's seal-steel; a cold world for Hisame's ice stores.
 - Kingdom building at world scale: charters for each outpost, Iron's samurai as escorts, the villages fighting over shares.
+- The worlds are won one fight at a time: the Glass Tide at Saltglass, the Hive Mountain at Ironfall.
 - Close: an outpost's animals run in one direction all night, away from something on the horizon.
 
 ### Arc 20: Sage Art and the Kindling (ch 289 to 304)
@@ -386,7 +395,9 @@ Umair's spine for the middle: the arcs don't march straight to the war. Sasuke's
 - The discovery: a Red dancing an element in the skin, with sage breathing done for real. Suzu's Rime first.
 - Kakashi's Live Wire with the Flying Thunder God. **Default, his to change:** this is Kakashi's new power.
 - Toki's Arc; Akane's Ember Coat; Hisame's Glacier; Sasuke's Storm Crown.
-- Each character's form, earned one at a time, with its cost on the page. Form schools open on the land and in the outposts.
+- Each character's form, earned one at a time, with its cost on the page, mostly on the wild worlds: Thunderhead's storms for the lightning forms, the Ashen Plain for fire.
+- The Hollow wakes under the ice of Long Night when a gate opens. Naruto and Sasuke fight it side by side, Worn Kurama and Worn Susanoo, and only just win.
+- Form schools open on the land and in the outposts.
 
 ---
 
@@ -544,3 +555,4 @@ The enemy side: Black Zetsu (Books 2 and 3); Kaguya (Book 3); Momoshiki and Kins
 13. Exploring wild worlds as the spine of the middle books, with outposts that feed the army (Arcs 18 to 21).
 14. About thirty worlds: six major outposts (the land and each great nation), about twenty minor (How many worlds).
 15. The gates and the Gate Treaty: seal-ring pairs from Minato's formula and Sasuke's eye, licensed to the nations so they stop fighting over resources (Arc 19).
+16. The beasts of the wild worlds: living sage-beasts, some strong enough to challenge Naruto and Sasuke; several become allies (Book 4).
