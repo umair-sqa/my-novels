@@ -62,6 +62,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 43 | The First Ring | Akane, Sasuke, Shun | `arc03-the-lab-children/chapter_43.md` |
 | 44 | The Border Stone | Genta, Sasuke | `arc04-charter-and-crown/chapter_44.md` |
 | 45 | Two Reports | Sasuke, Naruto, Akane | `arc04-charter-and-crown/chapter_45.md` |
+| 46 | The Clerk's Hand | Sai, Naruto | `arc04-charter-and-crown/chapter_46.md` |
 
 ## Inside each arc folder
 
