@@ -67,6 +67,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 46 | The Clerk's Hand | Sai, Naruto | `arc04-charter-and-crown/chapter_46.md` |
 | 47 | Inspection | Darui, Kurogane | `arc04-charter-and-crown/chapter_47.md` |
 | 48 | The Iron Road | Naruto, Sasuke | `arc04-charter-and-crown/chapter_48.md` |
+| 49 | The Summit Table | Sasuke | `arc04-charter-and-crown/chapter_49.md` |
 
 ## Inside each arc folder
 
