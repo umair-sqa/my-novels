@@ -238,6 +238,21 @@
       "id": "D-8: the Raikage stays off the page until his arm is decided (canon: left forearm lost before the war)",
       "regex": "\\b(?:Raikage|A)['’]s (?:arms|fists|hands|left (?:arm|hand|fist|forearm))\\b|\\bRaikage\\b[^.!?\\n]{0,80}\\b(?:his arms|both arms|his fists|both fists|both hands|his left (?:arm|hand|fist|forearm))\\b",
       "level": "warn"
+    },
+    {
+      "id": "Hybrid style (voice.md): no stage pauses in dialogue",
+      "regex": "\\bA pause\\.|\\blet (?:a|the) beat pass\\b|\\blet (?:that|it) sit\\b",
+      "level": "warn"
+    },
+    {
+      "id": "Hybrid style (voice.md): no narrator decoding a line",
+      "regex": "\\bin a tone that made it\\b|\\bin the voice of (?:somebody|someone|a man|a woman) who\\b",
+      "level": "warn"
+    },
+    {
+      "id": "Hybrid style (voice.md): no adverb speech tags, show it on the face",
+      "regex": "\\b(?:said|asked|shouted|yelled|muttered|whispered|snapped|replied|called)\\s+(?!only\\b|early\\b)\\w+ly\\b",
+      "level": "warn"
     }
   ],
   "sentence_rules": [
