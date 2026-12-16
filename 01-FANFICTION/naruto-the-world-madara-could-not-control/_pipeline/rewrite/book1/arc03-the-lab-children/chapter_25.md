@@ -62,9 +62,9 @@ He neither turned nor slowed. At the door of the low house he stepped aside, hel
 
 She stayed outside and watched through the gap.
 
-It was a court of some kind, with a long bench, a writing table, and two men in grey with their hair tied up high. The older one had a face full of folds. He took a sealed letter down off a shelf above the door and handed it over without a word.
+It was a court of some kind, with a long bench, a writing table, and two men in gray with their hair tied up high. The older one had a face full of folds. He took a sealed letter down off a shelf above the door and handed it over without a word.
 
-The keeper broke the wax standing up and read it. Then he read it again. The younger of the grey men had stopped writing to watch him.
+The keeper broke the wax standing up and read it. Then he read it again. The younger of the gray men had stopped writing to watch him.
 
 "The lord of Iron asks favors of no one," said the older man, after a while. "I have known him since I carried his ink."
 
@@ -94,7 +94,7 @@ Over the next two days Akane worked out who on the land wanted what.
 
 The woman from Mist wanted Suzu. She did not hide it.
 
-She came to the stable window at dusk in a grey cloak and stood outside with her arms in her sleeves, watching frost climb the inside of the glass while Suzu hummed. When Akane stared back at her, the woman returned the stare, level and unbothered.
+She came to the stable window at dusk in a gray cloak and stood outside with her arms in her sleeves, watching frost climb the inside of the glass while Suzu hummed. When Akane stared back at her, the woman returned the stare, level and unbothered.
 
 That night she sat by her own small fire at the edge of the riverbed and wrote a letter. She sealed it with a Mist stamp and gave it to a courier riding east, in front of everyone. Her contract hung on the old sign by the road. Akane had made the loud girl read it to her. It said the woman could.
 
@@ -188,7 +188,7 @@ She did not move.
 
 "Keep it," he said. "Nobody who came through that door handled one better."
 
-Akane snatched it. She clutched it to her ribs in both hands and walked back across the frost to the stable, fast, and did not turn around. She lay awake until the window went grey. Each time she lifted her head, he was still on the rim of the well, facing the yard.
+Akane snatched it. She clutched it to her ribs in both hands and walked back across the frost to the stable, fast, and did not turn around. She lay awake until the window went gray. Each time she lifted her head, he was still on the rim of the well, facing the yard.
 
 ---
 

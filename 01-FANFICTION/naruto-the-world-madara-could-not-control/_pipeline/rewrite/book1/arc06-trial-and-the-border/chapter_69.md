@@ -58,7 +58,7 @@ A merchant house in the Land of Rice, eleven times. A minute of the Leaf council
 
 A Cloud trading family on the north coast. Darui stood. Toki stood beside him with his oilskin notebook shut against his chest. A Stone quarry boss, three entries. Kurotsuchi stood with a jaw like a shut door.
 
-Then the Water coast, page after page of it, and Funayama stood for every one of them, grey to the lips, his hands at his sides.
+Then the Water coast, page after page of it, and Funayama stood for every one of them, gray to the lips, his hands at his sides.
 
 At the end of each decade, Okabe read the same entry.
 
@@ -142,7 +142,7 @@ Nobody on the floor made a sound. Somewhere at the back a baby fussed and was hu
 
 "Mistress Kanoe." Mori spoke very quietly. "Is the line true?"
 
-"It's true." Kanoe stood with her hands loose. She'd turned to face Akane fully, and her face was grey and still. "I carried that crate."
+"It's true." Kanoe stood with her hands loose. She'd turned to face Akane fully, and her face was gray and still. "I carried that crate."
 
 Akane had promised Karin she would ask nothing. She'd meant it at the time.
 

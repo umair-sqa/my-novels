@@ -166,7 +166,7 @@ Koharu went nowhere near the board. She walked from the stable straight to her p
 
 Mizuchi bowed to the bench until his forehead nearly touched his knees.
 
-"I'll take this to my Mizukage. She'll accept it. My council, I can't promise." He straightened, grey around the mouth. "They'll ask me who gave me a swordsman. I'd like an answer to that myself."
+"I'll take this to my Mizukage. She'll accept it. My council, I can't promise." He straightened, gray around the mouth. "They'll ask me who gave me a swordsman. I'd like an answer to that myself."
 
 ---
 
@@ -204,7 +204,7 @@ Naruto hung off Sasuke's shoulder to read it, chin digging in.
 
 "Does anybody here?"
 
-Sasuke's gaze travelled the planks. Trust note, Ordinance, ruling. A roll of names in red and green and blue chalk with one black word at the foot of it. Mifune's year, three months gone. Spring, coming whether they were ready or not.
+Sasuke's gaze traveled the planks. Trust note, Ordinance, ruling. A roll of names in red and green and blue chalk with one black word at the foot of it. Mifune's year, three months gone. Spring, coming whether they were ready or not.
 
 "Then we learn," he said.
 

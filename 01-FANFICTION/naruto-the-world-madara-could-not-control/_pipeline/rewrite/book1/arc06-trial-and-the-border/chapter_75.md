@@ -38,7 +38,7 @@ Naruto had been gone seventeen days. He knew the land in spring sun, with Suzu f
 
 Minato's eyes went over the yard once. Naruto watched him take it in: the braziers burning for nothing, the guard lying on a stretcher by the back door, Karin sitting on the step with her sleeve rolled up and a long ugly bite-mark on her forearm.
 
-And a small girl asleep on a pallet beside Karin, with a grey stain across her arm and ribs that made Naruto's stomach turn over.
+And a small girl asleep on a pallet beside Karin, with a gray stain across her arm and ribs that made Naruto's stomach turn over.
 
 "Mina," Naruto said.
 
@@ -106,7 +106,7 @@ Somewhere up there the trail simply stopped. A blank patch in the world, cold an
 
 "I can find it."
 
-They all turned. The stranger woman had come up to the porch steps. She held her right palm up toward the north, and in the centre of it, Naruto saw a ring of raised white scar, and he saw it glow.
+They all turned. The stranger woman had come up to the porch steps. She held her right palm up toward the north, and in the center of it, Naruto saw a ring of raised white scar, and he saw it glow.
 
 "There's something of theirs with him," she said. "Whatever it is, it pulls. I can follow it." She lowered her hand. "Seal-cloth won't hide that from me."
 
@@ -140,17 +140,17 @@ The young man in Kenzō's coat laughed, and then held his side, and then laughed
 
 Karin went down soon after they'd crossed the gorge.
 
-She didn't fall, exactly. She just sat, all at once, on a rock by the path, with her bitten arm in her lap and her face the colour of old paper. Naruto crouched in front of her.
+She didn't fall, exactly. She just sat, all at once, on a rock by the path, with her bitten arm in her lap and her face the color of old paper. Naruto crouched in front of her.
 
 "I'm fine," Karin said.
 
-"You're grey."
+"You're gray."
 
-"I'm always pale. It's my colouring." She tried to stand and sat down again. "I gave most of it to Mina. And some to him, before." She jerked her chin at the young man in the coat. "It comes back. It's slow."
+"I'm always pale. It's my coloring." She tried to stand and sat down again. "I gave most of it to Mina. And some to him, before." She jerked her chin at the young man in the coat. "It comes back. It's slow."
 
 Naruto put his hand on her shoulder.
 
-Kurama stirred in him, grumbling, and then let it go: a slow warm tide of orange chakra down Naruto's arm and into her. Karin gasped. Her back straightened. Colour came into her face from the neck up, two red spots high on her cheeks.
+Kurama stirred in him, grumbling, and then let it go: a slow warm tide of orange chakra down Naruto's arm and into her. Karin gasped. Her back straightened. Color came into her face from the neck up, two red spots high on her cheeks.
 
 "Ugh," she said. "It's so loud. Your chakra's so *loud*."
 
@@ -196,7 +196,7 @@ It was in a hollow under a rock face, half a day northwest of the land, where an
 
 Naruto went flat on his belly beside her and looked down.
 
-A small fire. Two road men sitting by it with their backs to the rock, dark cloth round their arms. And a little way off from the fire, on a fallen log, the ice-maker from Rain, the grey streak plain in her hair even by firelight.
+A small fire. Two road men sitting by it with their backs to the rock, dark cloth round their arms. And a little way off from the fire, on a fallen log, the ice-maker from Rain, the gray streak plain in her hair even by firelight.
 
 Karin had said they led her on a rope. Round her throat now there was a collar instead. Black iron, close-fitting, written all over in white.
 

@@ -22,9 +22,9 @@ Out in the yard Sai noted the time in the margin of his sketchbook. Yamato said 
 
 ---
 
-The house turned out to be a granary on a hilltop above the paddies, plain timber and grey tile, the kind of shed a traveler forgets while still passing it.
+The house turned out to be a granary on a hilltop above the paddies, plain timber and gray tile, the kind of shed a traveler forgets while still passing it.
 
-The rice inside had rotted where it lay since summer. It sat in grey drifts along the walls, and the stink met them at the door. Karin went in first. She dropped to her knees in the husks, laid both palms on the boards, and shut her eyes.
+The rice inside had rotted where it lay since summer. It sat in gray drifts along the walls, and the stink met them at the door. Karin went in first. She dropped to her knees in the husks, laid both palms on the boards, and shut her eyes.
 
 Her face went still in a way Sakura had learned to read on the road.
 
@@ -86,7 +86,7 @@ His first throw was at Sakura, the closest. Two kunai flew together, one at her 
 
 The boy had already backed to the door with the short sword drawn. He ran his left palm down the flat of the blade, and the steel began to sing.
 
-Sakura knew the trick from the Sound files. Chakra pumped into a blade until it rang. In an open field it would only have been loud. Down here the note went into the rock. Grit sifted from the ceiling in thin grey threads. A crack crawled out of the corner above the door, slowly, then less slowly.
+Sakura knew the trick from the Sound files. Chakra pumped into a blade until it rang. In an open field it would only have been loud. Down here the note went into the rock. Fine gray grit trickled down from overhead. A crack crawled out of the corner above the door, slowly, then less slowly.
 
 "The ceiling," Karin said behind her, high and quick. "Sasuke, the kids are right under it, if that comes down it comes down on them."
 

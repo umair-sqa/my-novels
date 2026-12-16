@@ -20,7 +20,7 @@ The hut door was open. Lamplight came out in a yellow wedge across the boards, a
 
 ---
 
-Ishi was the guard. He lay on the hut's only bed under two coats, young, Rain grey, with a face the colour of tallow. Someone had stitched him with fishing line from the collarbone to the bottom of the ribs, a long diagonal cut, and the skin round the stitches had gone a flat, dead grey.
+Ishi was the guard. He lay on the hut's only bed under two coats, young, Rain gray, with a face the color of tallow. Someone had stitched him with fishing line from the collarbone to the bottom of the ribs, a long diagonal cut, and the skin round the stitches had gone a flat, dead gray.
 
 He crouched by the bed to study it. The ripples turned in his left eye, slow through the red haze, and he saw the wound for what it was: a cut with a hole in it where the chakra should have been, as if someone had scooped the life out of the flesh with a spoon.
 
@@ -30,7 +30,7 @@ He crouched by the bed to study it. The ripples turned in his left eye, slow thr
 
 "Two nights back. Middle of the night." Fuyu set the crossbow down at last, carefully, on the table.
 
-"Man came across the bridge in the rain, hood up, a long bundle across his shoulders. Polite. Asked for the woman from the Mist coast, the one who makes ice. He asked for her by her face. Never said a name. Grey streak here." He touched his own temple. "Burn scar on the back of the left hand."
+"Man came across the bridge in the rain, hood up, a long bundle across his shoulders. Polite. Asked for the woman from the Mist coast, the one who makes ice. He asked for her by her face. Never said a name. Gray streak here." He touched his own temple. "Burn scar on the back of the left hand."
 
 "You said no."
 

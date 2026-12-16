@@ -2,7 +2,7 @@
 
 *April. The toll-board shed, the land.*
 
-"A day's labour each," Ukai said. "On the common fields, under the field captain, before the barley's in."
+"A day's labor each," Ukai said. "On the common fields, under the field captain, before the barley's in."
 
 The twenty-two Grass men shuffled on the benches of the toll-board shed. Some of them still had frost-mud on their knees from the run down the old road that morning. The cousin of Sagi's, the one who had lowered his spear at the Cloud line, had the last seat on the row, chin raised at the rafters.
 

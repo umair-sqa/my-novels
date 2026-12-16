@@ -22,7 +22,7 @@ For a time the lantern chain overhead did all the talking. Then something in her
 
 "So you've brought a better price," she said. "Go on. I've never once refused to hear one."
 
-"Withdraw the lot. Sell nothing. Put nothing in a market street either." He held her eyes. "Follow the Leaf's grey book. Sealed copies, tonight, through the joint envoy, to all five villages at the same hour, wax matched to your chest. A sixth for our bench. Those pages hold the mothers of the nine, and the nine are that court's to keep."
+"Withdraw the lot. Sell nothing. Put nothing in a market street either." He held her eyes. "Follow the Leaf's gray book. Sealed copies, tonight, through the joint envoy, to all five villages at the same hour, wax matched to your chest. A sixth for our bench. Those pages hold the mothers of the nine, and the nine are that court's to keep."
 
 "And afterward?"
 
@@ -140,7 +140,7 @@ Violet light broke the sea on the port side, far down, and climbed.
 
 It rose around him before it rose out of the water. Ribs first, closing over him like hands folding shut. He was standing on nothing, and then he was standing inside a great curved chest of light, his boots set on a floor of it, with the night outside gone violet at the edges.
 
-The giant came up out of the sea around him, shoulders, arms long as the barge was wide, a crowned and armoured head with the water sheeting off it, until the black swell lapped at its hips and its shoulders towered over the mast.
+The giant came up out of the sea around him, shoulders, arms long as the barge was wide, a crowned and armored head with the water sheeting off it, until the black swell lapped at its hips and its shoulders towered over the mast.
 
 He felt the eyes of every person on that deck. Few of them had ever seen the whole of it. He didn't let himself care.
 
@@ -148,7 +148,7 @@ He bent, and the giant bent with him, and he drove the giant's two vast palms do
 
 The barge rose. He felt it in his own arms, both halves, the climbing bow and the sinking stern, cradled together in two cupped palms. White water spilled from every breach and crashed back into the dark. The deck that had been breaking apart came slowly level and stayed there. Lanterns swung back to rest. Nothing slid.
 
-The whole ship hung above the swell, streaming water, in a light the colour of an old bruise.
+The whole ship hung above the swell, streaming water, in a light the color of an old bruise.
 
 The weight went straight into his left eye.
 
@@ -174,7 +174,7 @@ Above, one hard gust snuffed the deckhouse blaze in a single breath. Temari, bac
 
 At the stern hatch that led down to Kanoe's cabin, Funayama was going below, fast and sure, a man who'd made up his mind. Chōjūrō came after him and caught his sleeve.
 
-Sasuke couldn't hear them. He could see Chōjūrō's ears burning red, his grip steady on the councillor's arm, his mouth moving close to the old man's ear. Funayama turned. They stood like that in the hatch, the grey councillor and the gangly young swordsman, with violet light across both their faces.
+Sasuke couldn't hear them. He could see Chōjūrō's ears burning red, his grip steady on the councillor's arm, his mouth moving close to the old man's ear. Funayama turned. They stood like that in the hatch, the gray councillor and the gangly young swordsman, with violet light across both their faces.
 
 Then Funayama gave a single nod. The two of them went down together and reappeared with Kanoe's sea chest slung between them, the councillor at the front handle, the boy at the back. Kanoe came up after it, soaked to the hips, strands of salt-white hair fallen across her face, her fingers on the lid.
 

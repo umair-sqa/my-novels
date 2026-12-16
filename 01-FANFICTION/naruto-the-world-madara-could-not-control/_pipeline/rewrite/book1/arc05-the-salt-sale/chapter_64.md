@@ -8,7 +8,7 @@ It sat at the head of the long table under a hanging lamp, iron-banded, black wi
 
 Forty years should have needed a bigger box. Naruto kept wanting to measure it with his hands.
 
-Kanoe stood beside it with her fingers laced in front of her coat. At her shoulder waited an old man, thin as a rake handle, grey-faced, his long hands folded at his belt. The house physician. Naruto only noticed the hands because Sakura hadn't taken her eyes off them since they'd walked in.
+Kanoe stood beside it with her fingers laced in front of her coat. At her shoulder waited an old man, thin as a rake handle, gray-faced, his long hands folded at his belt. The house physician. Naruto only noticed the hands because Sakura hadn't taken her eyes off them since they'd walked in.
 
 "The house is grateful you came," Kanoe said. "I'll keep this short. Nobody here wants to chat with me."
 
@@ -24,7 +24,7 @@ Funayama went through Mist's page twice without a flicker. When he put it down h
 
 Kurotsuchi read Stone's, went scarlet, then white, and creased it small. "Gramps reads this one himself." Temari read Sand's in silence. Her free hand found the table edge and held it hard enough to whiten the knuckles.
 
-Sakura read the Leaf's page. Naruto read it with her, over her shoulder. He knew most of those names already, from the grey book in the archive. Most. A few were new, and his stomach turned over.
+Sakura read the Leaf's page. Naruto read it with her, over her shoulder. He knew most of those names already, from the gray book in the archive. Most. A few were new, and his stomach turned over.
 
 Kanoe came round last to the man in plain wool and held out a sheet. He kept his gloved hands where they were.
 
@@ -92,9 +92,9 @@ Toki's pencil stopped. Funayama's head turned. Even the man in wool brought his 
 
 For a second Naruto could only hold the draft. Then he took up the brush and added Cloud's sum to the joint slip in his awful handwriting. Beside *Leaf*, *Sand* and *Stone*, he wrote *Cloud*, and handed it up.
 
-Funayama sat with his hands folded and his long grey face toward the chest. Chōjūrō bent and murmured something into his ear. Behind them both the hooded man stood against the wall, his long canvas load still tied on, as he had all night, and touched nothing.
+Funayama sat with his hands folded and his long gray face toward the chest. Chōjūrō bent and murmured something into his ear. Behind them both the hooded man stood against the wall, his long canvas load still tied on, as he had all night, and touched nothing.
 
-The big councillor's gaze travelled the table: Darui's draft on the joint slip, the man in wool, then Sasuke at the far end, who hadn't written a single figure all evening and plainly never would. Then he gave one small shake of his head and wrote his own slip alone. Mist bid for Mist. His council had sent him for nothing else.
+The big councillor's gaze traveled the table: Darui's draft on the joint slip, the man in wool, then Sasuke at the far end, who hadn't written a single figure all evening and plainly never would. Then he gave one small shake of his head and wrote his own slip alone. Mist bid for Mist. His council had sent him for nothing else.
 
 Kanoe read the round. She named a number.
 

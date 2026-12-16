@@ -200,13 +200,13 @@ She huffed through her nose, which from Akane counted as a laugh. Her eyes went 
 
 After a while Natsu came too, leaning his whole weight on her hip, and the three of them watched the meadow.
 
-Near the middle, Asa the Rain speaker knelt over a soup pot, ladle in her fist, laughing at something her neighbour had said. A strip of cloth was wound round her knuckles.
+Near the middle, Asa the Rain speaker knelt over a soup pot, ladle in her fist, laughing at something her neighbor had said. A strip of cloth was wound round her knuckles.
 
 Natsu pulled at Sasuke's sleeve.
 
 "What's that?" He pointed west.
 
-On the ridge, a thread of smoke had gone up. Then another beside it. Then a whole row of them, thin and grey, climbing into the bright sky.
+On the ridge, a thread of smoke had gone up. Then another beside it. Then a whole row of them, thin and gray, climbing into the bright sky.
 
 At the top of their climb, every thread bent over and started down.
 

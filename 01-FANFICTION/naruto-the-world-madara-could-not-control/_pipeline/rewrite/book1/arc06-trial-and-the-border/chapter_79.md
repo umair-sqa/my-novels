@@ -196,7 +196,7 @@ Sasuke's eye was still open. He saw the thread from the ring go taut. Saw someth
 
 "Kirie." Toma was up on his knees. "Kirie, what is it?"
 
-She lifted her face. It was grey with pain. Her eyes found Sasuke, and the red eye that had just read her, and fear showed in her face, plain, the first he'd ever seen there.
+She lifted her face. It was gray with pain. Her eyes found Sasuke, and the red eye that had just read her, and fear showed in her face, plain, the first he'd ever seen there.
 
 "They felt it," she said through her teeth. "Your eye in the seal. They felt it go in."
 

@@ -20,7 +20,7 @@ Akane sat without moving.
 
 Two papers lay across her knees.
 
-The first was a grey folder, sealed with the Hokage's stamp. Sakura had carried it up the road on the day she came back, and put it into Akane's hands with both of her own, and said only, "He sent it to you. Nobody else has read it."
+The first was a gray folder, sealed with the Hokage's stamp. Sakura had carried it up the road on the day she came back, and put it into Akane's hands with both of her own, and said only, "He sent it to you. Nobody else has read it."
 
 The Fourth had been asking every morning for Root's rooms to be opened. On the fortieth morning, someone had finally handed him a key.
 
@@ -134,7 +134,7 @@ Hibiki was the one who counted the banners, because she counted everything.
 
 There were twelve.
 
-She saw them when she came out of Kaji's mother's hut with her hands full of kindling. The sky was going from black to grey, and the dawn yard was filling up for drill. Then people began to stop.
+She saw them when she came out of Kaji's mother's hut with her hands full of kindling. The sky was going from black to gray, and the dawn yard was filling up for drill. Then people began to stop.
 
 Overnight, along the front of the Grass tents, someone had planted twelve tall poles in a line. Down each one fell a length of thick crimson cloth, longer than a man. On every strip, in white paint, someone had made the fan of the Uchiha clan, big and clean.
 

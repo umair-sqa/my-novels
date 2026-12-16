@@ -56,7 +56,7 @@ Kurotsuchi set down her bowl and put Stone's clause on the table too, before he'
 
 Naruto swallowed a mouthful too fast. "Yeah. Leaf too. Obviously."
 
-So at noon Sasuke stood on the shingle with the grey sea at his back and Naruto at his shoulder. Darui sat on an upturned boat. Toki stood beside him with a fresh notebook bought that morning in the market, its spine still stiff. Kurotsuchi kept a little apart, arms folded. Half of Salt Town had come down the cliff road to watch.
+So at noon Sasuke stood on the shingle with the gray sea at his back and Naruto at his shoulder. Darui sat on an upturned boat. Toki stood beside him with a fresh notebook bought that morning in the market, its spine still stiff. Kurotsuchi kept a little apart, arms folded. Half of Salt Town had come down the cliff road to watch.
 
 Sakura had left at first light, north to Iron with the physician and an escort. She'd changed his bandage on the inn step before she went and told him to keep it on until the red cleared.
 

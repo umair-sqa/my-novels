@@ -108,7 +108,7 @@ Temari first, with two Sand clerks and a crate of her own paper, because she did
 
 Darui arrived on foot with Toki, who had a new notebook, oilskin bound, and held it up at Sasuke from fifty paces away without a word.
 
-Funayama and Chōjūrō came by the coast road on the thirteenth, Funayama in his long grey coat, Chōjūrō with Hiramekarei strapped on and a guard of four behind him.
+Funayama and Chōjūrō came by the coast road on the thirteenth, Funayama in his long gray coat, Chōjūrō with Hiramekarei strapped on and a guard of four behind him.
 
 Naruto came last, at dusk on the fourteenth, with Shikamaru trailing behind him complaining about the road.
 
@@ -138,7 +138,7 @@ He found Sasuke on the bench-house roof. He climbed up without asking and sat do
 
 "He keeps saying that. Then he goes back and stares at the road some more."
 
-Sasuke had noticed. He'd noticed something else too: the four guards Chōjūrō had brought were coastal Mist, grey coats and shaved temples, and the hooded swordsman wasn't among them.
+Sasuke had noticed. He'd noticed something else too: the four guards Chōjūrō had brought were coastal Mist, gray coats and shaved temples, and the hooded swordsman wasn't among them.
 
 "Funayama's man," he said. "The one with the long bundle."
 
@@ -174,7 +174,7 @@ Mori laid the custody book on the table and looked out over the floor. Then he t
 
 "Mist's judge?"
 
-Funayama stood. His face was grey, the skin under his eyes darker than yesterday. "He's on the road. He's a careful man, Magistrate. He's never been late to a sitting in thirty years."
+Funayama stood. His face was gray, the skin under his eyes darker than yesterday. "He's on the road. He's a careful man, Magistrate. He's never been late to a sitting in thirty years."
 
 "Then we'll give him an hour."
 

@@ -2,7 +2,7 @@
 
 *February into March. The Taki road, the five villages, the treaty land.*
 
-Sai and Sasuke ran him down at grey light on the second day, where the Taki road dropped to a ford under the first fall.
+Sai and Sasuke ran him down at gray light on the second day, where the Taki road dropped to a ford under the first fall.
 
 The boy had run two nights without a stop, and it showed. He stood thigh-deep in the black water, swaying, his bad leg trembling under him. In his fist was a sliver of iron off the lockhouse stove door, rubbed to a point on the stones. At the scrape of their sandals on the bank he spun round.
 
@@ -56,7 +56,7 @@ They started back at noon. The boy rode the first hour on Sai's back, then made 
 
 The boy chewed on that for a mile. Sai hummed something tuneless under his breath.
 
-On the second evening they topped the last rise. Below lay the land: the stable roof, the board by the well, grey smoke drifting off the Grass families' cook fires. The boy stopped dead in the road and gripped Sasuke's sleeve.
+On the second evening they topped the last rise. Below lay the land: the stable roof, the board by the well, gray smoke drifting off the Grass families' cook fires. The boy stopped dead in the road and gripped Sasuke's sleeve.
 
 "That old sheet," he said. "The first one up on the board. It says whoever lives on the land and asks." His throat moved. "I sleep in the lockhouse. Am I in that?"
 

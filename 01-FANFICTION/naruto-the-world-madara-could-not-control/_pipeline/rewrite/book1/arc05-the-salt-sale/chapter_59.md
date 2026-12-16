@@ -6,7 +6,7 @@ Rain's answer came on the twenty-fourth day, in a paper hat.
 
 The courier was a girl of maybe fifteen with a wide oiled-paper brim tied under her chin and a satchel she held against her stomach with both arms. She stood in the fort's doorway dripping and refused to come any closer to the fire until Sasuke had read what she'd brought.
 
-It was one sheet, folded in thirds, sealed with Rain's plain grey wax.
+It was one sheet, folded in thirds, sealed with Rain's plain gray wax.
 
 *To the keeper of the land, under the eye mandate.*
 
@@ -54,7 +54,7 @@ Then he went and stood in the yard too, in the rain, for a long while. The man s
 
 They walked south for twelve days.
 
-Rain's high country was all ridges and wet black slate. The rain never stopped. It changed. Some days it came straight down, heavy and warm as bathwater. Some days it turned to sleet and needled sideways off the peaks. On the ninth day it snowed for an hour and then rained on the snow, and the whole world went grey slush to the knee.
+Rain's high country was all ridges and wet black slate. The rain never stopped. It changed. Some days it came straight down, heavy and warm as bathwater. Some days it turned to sleet and needled sideways off the peaks. On the ninth day it snowed for an hour and then rained on the snow, and the whole world went gray slush to the knee.
 
 The woman's knee got worse. She kept that to herself. Sasuke started taking the lead on the steep descents and stopping at the bottom of each one to retie a boot that didn't need retying.
 
@@ -70,9 +70,9 @@ It was the most she'd told him. He gave her the last of the rice without asking,
 
 On the eleventh day they came over a ridge and saw the dam.
 
-It filled the valley from wall to wall, a curved grey face of stone that must have taken a generation to build. Behind it lay a long flat reservoir the colour of pewter. Sasuke took a moment to understand what he was seeing at the near end, where the water was shallow. Roof ridges.
+It filled the valley from wall to wall, a curved gray face of stone that must have taken a generation to build. Behind it lay a long flat reservoir the color of pewter. Sasuke took a moment to understand what he was seeing at the near end, where the water was shallow. Roof ridges.
 
-A row of them, just under the surface, grey with weed. A temple gate, standing up out of the water to its crossbeam. A drowned village.
+A row of them, just under the surface, gray with weed. A temple gate, standing up out of the water to its crossbeam. A drowned village.
 
 "They flooded it for the mill towns," the woman said. "Forty years ago. Moved everyone downstream and paid them in scrip that was worthless by spring."
 
@@ -88,7 +88,7 @@ The ninth had a door of new black iron, and no hinges showing at all.
 
 Sasuke let his eyes open the rest of the way.
 
-The hillside went grey and thin to him, thin enough to see through. Behind the iron door, the hill was hollow for a long way back. There were rooms. There were shapes on shelves. And there were people, warm smudges of chakra, sitting quite still in a room near the front.
+The hillside went gray and thin to him, thin enough to see through. Behind the iron door, the hill was hollow for a long way back. There were rooms. There were shapes on shelves. And there were people, warm smudges of chakra, sitting quite still in a room near the front.
 
 He counted them. Then he counted again.
 
@@ -116,7 +116,7 @@ The woman's voice cracked across the yard. "Don't."
 
 He stopped with his weight on his back foot.
 
-She came down off the ridge as fast as her knee allowed and crouched beside the line. Up close it was salt. Coarse grey sea salt, laid in a channel cut into the stone, a finger wide and perfectly straight.
+She came down off the ridge as fast as her knee allowed and crouched beside the line. Up close it was salt. Coarse gray sea salt, laid in a channel cut into the stone, a finger wide and perfectly straight.
 
 "Salt seal," she said. "The coast families use these. It sleeps as long as it's wet. Rain falls on it, it stays asleep. Something crosses it while it's wet, the water carries the print of whoever crossed. Anyone holding the other end of the seal knows who came, how heavy, how much chakra." She wiped rain off her nose. "And in Rain, it's always wet."
 
@@ -128,7 +128,7 @@ Sasuke studied the salt. Then the sky, which was pouring. Then the man, who had 
 
 "Coats," Sasuke said.
 
-They stood shoulder to shoulder over the line, the two strangers and him, with their three coats held out flat between them in their fists, a roof of oilcloth. The rain drummed on the oilcloth. Water sheeted off the edges in front and behind. Under the coats, the salt began slowly to dry. It went from grey to pale, then to a brittle white crust.
+They stood shoulder to shoulder over the line, the two strangers and him, with their three coats held out flat between them in their fists, a roof of oilcloth. The rain drummed on the oilcloth. Water sheeted off the edges in front and behind. Under the coats, the salt began slowly to dry. It went from gray to pale, then to a brittle white crust.
 
 The drying went on and on. Sasuke's arms shook. The man's arms shook worse; he had something wrong in his left shoulder that he hadn't mentioned. The woman hummed under her breath, tunelessly, the same three notes over and over, and neither of the others asked her to stop.
 
@@ -166,7 +166,7 @@ The door drank.
 
 That was the only word for it. The warm pulse in the iron leapt toward his hand and began to pull. A seal accepting a key takes a touch. This took more, with ten years of hunger behind it.
 
-Blood went out of his palm faster than a cut that size should bleed. His left eye burned and filled and ran wet down his cheek, and the hillside swam grey and red.
+Blood went out of his palm faster than a cut that size should bleed. His left eye burned and filled and ran wet down his cheek, and the hillside swam gray and red.
 
 He held on.
 

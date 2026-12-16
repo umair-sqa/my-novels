@@ -150,7 +150,7 @@ Sakura hit him before he got his knees under him. Yamato pressed the heels of bo
 
 "And?"
 
-Naruto had covered the road from the Leaf in a day and a half. Twigs stuck out of his hair. His trousers were grey with road dust to the knee, and a scrape along one cheek was already closing.
+Naruto had covered the road from the Leaf in a day and a half. Twigs stuck out of his hair. His trousers were gray with road dust to the knee, and a scrape along one cheek was already closing.
 
 "You did it again," Sasuke said. "Stood up in a room I wasn't in."
 

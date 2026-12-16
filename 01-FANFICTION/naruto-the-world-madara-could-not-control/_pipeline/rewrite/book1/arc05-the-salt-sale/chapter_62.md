@@ -52,7 +52,7 @@ Sasuke looked at the pair of them. No village, no names, one bad knee and a cage
 
 She studied him for a breath. "Soon. Give me a little longer."
 
-She hooked his good arm across her own neck, and the two of them limped off southward and downhill, into the grey. Neither of them turned round.
+She hooked his good arm across her own neck, and the two of them limped off southward and downhill, into the gray. Neither of them turned round.
 
 Sasuke stood in the wet until he couldn't see them. Then he sat on a rock at the fork, got out paper, and started a letter for Naruto. He already knew it would run to pages.
 
@@ -116,17 +116,17 @@ Minato sat with his elbows on the desk and his chin on his laced fingers. "It's 
 
 Minato's eyebrows went up.
 
-"We put one party on that boat," Naruto said. "Under the mandate. Five villages, one seat at the table, one voice making the bids. If we get the books, they get opened in five places at the same hour, out loud. Nobody sits on them. Nobody gets to be the village that knows." He jabbed a finger at the invitation. "Same as the grey book. Six copies, one bell, noon."
+"We put one party on that boat," Naruto said. "Under the mandate. Five villages, one seat at the table, one voice making the bids. If we get the books, they get opened in five places at the same hour, out loud. Nobody sits on them. Nobody gets to be the village that knows." He jabbed a finger at the invitation. "Same as the gray book. Six copies, one bell, noon."
 
 "And a village that refuses?"
 
 "Has to stand on that deck next to the other four and say why it needed a private bid."
 
-His father went quiet for a while, studying him across the desk with a faint, odd expression, the one he'd worn the day Naruto came back from the archive with his arms full of grey books.
+His father went quiet for a while, studying him across the desk with a faint, odd expression, the one he'd worn the day Naruto came back from the archive with his arms full of gray books.
 
 "Write to them," Minato said.
 
-Naruto wrote five letters that night under the joint envoy's seals, word for word the same. He'd learned from the grey book that the words had to match.
+Naruto wrote five letters that night under the joint envoy's seals, word for word the same. He'd learned from the gray book that the words had to match.
 
 Answers came over ten days.
 
@@ -160,7 +160,7 @@ Kakashi read it from the ladder, upside down, without bothering to climb down. A
 
 Sai had stopped copying. He set the brush across his ink stone, very straight.
 
-"The handler I lost," he said. "At the salt landing in the summer. He went aboard with a man in a grey coat." He tipped his head toward the paper. "A salt barge. I couldn't see her name. She was low in the water, and white with it, the whole hull."
+"The handler I lost," he said. "At the salt landing in the summer. He went aboard with a man in a gray coat." He tipped his head toward the paper. "A salt barge. I couldn't see her name. She was low in the water, and white with it, the whole hull."
 
 "The same one?"
 

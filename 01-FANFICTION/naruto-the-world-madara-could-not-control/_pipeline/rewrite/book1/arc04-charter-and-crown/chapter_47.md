@@ -14,7 +14,7 @@ They had walked up from the white tents at dawn, just the two of them, with no e
 
 Sasuke was waiting at the stone.
 
-He waited on his own side of the line with his hands empty and his coat buttoned to the throat against the cold. He was taller than Darui remembered from the summit before the war, and thinner, and something about him had gone quieter. The eyes were the same, though. Grey-black, with nothing turning in them.
+He waited on his own side of the line with his hands empty and his coat buttoned to the throat against the cold. He was taller than Darui remembered from the summit before the war, and thinner, and something about him had gone quieter. The eyes were the same, though. Gray-black, with nothing turning in them.
 
 "Envoy," Sasuke said.
 
@@ -48,7 +48,7 @@ He saw the dawn yard next, because Kenzō was in it.
 
 Forty people sat on mats in rows on the frozen ground, their hands open on their knees. Most of them wore white cords at the wrist. A few wore yellow. They were farmers and Rain refugees and Grass men, mostly, with a sprinkling of old women and a boy of about twelve who kept sneaking looks at the visitors when he should have been watching his hands.
 
-Kenzō walked the rows. He was still grey under the eyes from the barrier, and he moved a little carefully, but his voice was steady.
+Kenzō walked the rows. He was still gray under the eyes from the barrier, and he moved a little carefully, but his voice was steady.
 
 "Breathe out," he said. "Longer than that. You're not trying to make it come. You're trying to stop chasing it off."
 
@@ -160,13 +160,13 @@ Kurogane walked to the south camp after midnight with a lantern he didn't light.
 
 He was steady on his feet again, mostly. His legs still shook going uphill. He went the long way round, behind the barley rows, where nobody from the inn would see him, and he came out at the far edge of the camp where a covered cart had stood since the evening after Founding Day.
 
-The man in the grey coat was sitting on the cart's tail, eating an apple.
+The man in the gray coat was sitting on the cart's tail, eating an apple.
 
 "You're up," he said. "Good. I was told you'd be in bed a month."
 
-"I was told you'd gone." Kurogane stopped two paces off. "Twenty-two men on that ridge, paid in coin with no stamp. My men tell me a grey coat paid them."
+"I was told you'd gone." Kurogane stopped two paces off. "Twenty-two men on that ridge, paid in coin with no stamp. My men tell me a gray coat paid them."
 
-"Grey coats are common." The stranger finished the apple and tossed the core into the dark.
+"Gray coats are common." The stranger finished the apple and tossed the core into the dark.
 
 "Sixty Cloud on your doorstep. Your king goes north to the snow next week to sign away the wall you raised, and he'll leave you a fence and a rule that says nobody carries a spear to the stone." He patted the canvas beside him. "Somebody on this land should be able to hold a road, captain. Since nobody else seems to want to."
 

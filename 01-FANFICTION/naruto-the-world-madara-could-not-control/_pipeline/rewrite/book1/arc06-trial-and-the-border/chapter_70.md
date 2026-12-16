@@ -108,7 +108,7 @@ Suzu didn't move.
 
 "There's more," Karin said. "Underneath. In the margin. Different ink." She held the sheet closer to the window. "*Sister came asking. Year six.*"
 
-The stones in Suzu's hands had started to steam faintly. Karin watched the thin grey thread of it rise off the rag between her fingers, and the frost come and go on her knuckles, and come again.
+The stones in Suzu's hands had started to steam faintly. Karin watched the thin gray thread of it rise off the rag between her fingers, and the frost come and go on her knuckles, and come again.
 
 "Tsurara," Suzu said.
 

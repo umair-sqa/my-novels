@@ -70,7 +70,7 @@ The captain did not rise. "My lady, the council..."
 
 They met under the high ceiling where the fog liked to gather, nine councillors along a curved table.
 
-Funayama opened. He was a big grey man of sixty with a soft voice, who had outlasted two Mizukage and voted against every reform Mei brought, always with the same mild regret. She believed every word he said, and so did everyone else, which was the trouble.
+Funayama opened. He was a big gray man of sixty with a soft voice, who had outlasted two Mizukage and voted against every reform Mei brought, always with the same mild regret. She believed every word he said, and so did everyone else, which was the trouble.
 
 "The girl's mother was born in this village," he said.
 
@@ -130,7 +130,7 @@ Mei turned.
 
 "You. Me. The armory master. Any councillor with a reason he'll accept."
 
-The envoy left two days later, and Mei watched from the window. A slender jōnin named Mizuchi at the head, Funayama's man, decent by every account. A clerk with a document case. Four guards in plain grey. And last, walking, a tall man with his hood up and a long canvas bundle tied across his back, exactly the length of a blade.
+The envoy left two days later, and Mei watched from the window. A slender jōnin named Mizuchi at the head, Funayama's man, decent by every account. A clerk with a document case. Four guards in plain gray. And last, walking, a tall man with his hood up and a long canvas bundle tied across his back, exactly the length of a blade.
 
 "No one hauls one of the Seven onto that land to win," Mei said. "They carry it there to make him draw. If he kills the bearer, the world remembers only what he used to be. If he holds back, then Kiri steel came out on neutral soil in the hands of Kiri's own envoy, and my mandate is worth less than that ledger's ash."
 
@@ -194,7 +194,7 @@ Two shapes dropped off the sake house roof.
 
 Sagi never saw them touch the ground. He saw the fire-user's hands torn apart before he could finish a second set of signs, and the man doubled over someone's knee. The torch went hissing into the trough. A third raider rose off his feet and came down flat in the drift by someone who had not been standing there a moment before.
 
-One breath, start to finish. Then the two shapes were back up the wall and gone over the ridge of the roof, grey against grey. Neither spoke a word, and neither wore a forehead protector.
+One breath, start to finish. Then the two shapes were back up the wall and gone over the ridge of the roof, gray against gray. Neither spoke a word, and neither wore a forehead protector.
 
 The rest of the raiders fled. The old men threw snow and coats on the burning thatch and saved most of the grain, and then stood panting in their nightshirts, staring up at the empty roofline.
 

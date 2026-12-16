@@ -48,11 +48,11 @@ Yamato had called it a mistake, in his careful voice. Sasuke had heard him out a
 
 He stepped into the fall. It hit his shoulders like a dropped door, and then he was through, soaked, standing in a low, deep hall full of lamps. They burned in rows of niches up both walls, dozens of small flames. Lamp oil and damp rock thickened every breath.
 
-Four masked guards faced him across the floor with steel out. Another waited at their backs under the arch to the rear room. He was older, lean, his hair gone grey, and his face was bare.
+Four masked guards faced him across the floor with steel out. Another waited at their backs under the arch to the rear room. He was older, lean, his hair gone gray, and his face was bare.
 
 "Danzō is dead," Sasuke said. "Since before the war ended. I killed him myself. That's why the seal on your tongues is gone. Nobody has come because nobody is left to give the order."
 
-The grey man studied him, unblinking, for a long time.
+The gray man studied him, unblinking, for a long time.
 
 "An enemy would say exactly that," he said.
 
@@ -62,7 +62,7 @@ The grey man studied him, unblinking, for a long time.
 
 "There isn't one. There never will be." Sasuke let his hands hang loose. "Lower your blades and bring the children out, and no one bleeds. The alliance will hold you. You'll be fed. People will want to talk to you."
 
-"Then you aren't his," the grey man said, and lifted a hand.
+"Then you aren't his," the gray man said, and lifted a hand.
 
 Every tag on the roof caught light together.
 
@@ -90,7 +90,7 @@ Kōhei took him from the side at full speed. Both of them went over the edge int
 
 "He's breathing," Kōhei said.
 
-The grey man was gone.
+The gray man was gone.
 
 ---
 
@@ -108,9 +108,9 @@ Sasuke was in the shaft before the boy finished.
 
 The shelf stuck out over the lip of the third fall. Beside it the whole river tipped over the edge into darkness, and the noise was so vast it pushed on his ribs.
 
-The grey man stood at the far end holding a child against his chest. Natsu was seven and small for seven, and he had both fists wrapped around a cloth pouch. He wasn't crying. His eyes were huge.
+The gray man stood at the far end holding a child against his chest. Natsu was seven and small for seven, and he had both fists wrapped around a cloth pouch. He wasn't crying. His eyes were huge.
 
-"Nothing Root owns ever leaves," the grey man said. He didn't raise his voice. Sasuke heard every word. "Those were his orders."
+"Nothing Root owns ever leaves," the gray man said. He didn't raise his voice. Sasuke heard every word. "Those were his orders."
 
 He shifted backward a single pace. Nothing remained behind his heel but spray.
 
@@ -124,9 +124,9 @@ So he fixed his left eye on Natsu, and then on a broken chunk of ice by his own 
 
 The ringed eye turned.
 
-There was a soft pop, air folding wrong. The grey man was clutching a block of ice. Natsu stood beside Sasuke's boots with his pouch in both hands, blinking up.
+There was a soft pop, air folding wrong. The gray man was clutching a block of ice. Natsu stood beside Sasuke's boots with his pouch in both hands, blinking up.
 
-The grey man stared at the ice. He stared at the boy ten paces away. For once his face held no orders at all.
+The gray man stared at the ice. He stared at the boy ten paces away. For once his face held no orders at all.
 
 Then the rim crumbled under his heel.
 
@@ -138,7 +138,7 @@ Heat bloomed in his right palm, green and heavy, smelling of rain on fresh-cut t
 
 Sasuke knelt with his palm on the frozen shelf, breathing hard. He could feel the root's load in the muscles of his own arm.
 
-He pulled. The root pulled with him. It drew the grey man back over the rim and set him down on the shelf, where he lay staring straight up at the sky with his eyes wide.
+He pulled. The root pulled with him. It drew the gray man back over the rim and set him down on the shelf, where he lay staring straight up at the sky with his eyes wide.
 
 Seri hadn't moved an inch.
 
@@ -202,7 +202,7 @@ The girl shook her head against the boy's sleeve.
 
 So he counted, and she walked blind through a burning hall with her hand in his. Her eyes stayed shut when the heat hit her face. They stayed shut when a lamp cracked beside her feet and she lurched so hard she almost fell. They stayed shut when the fall crashed over her and she screamed.
 
-She opened them only outside, on the wet stones by the pool, in the grey of first light, with no flame anywhere. They were red, the pattern whirling fast. She stared into nothing for a long while.
+She opened them only outside, on the wet stones by the pool, in the gray of first light, with no flame anywhere. They were red, the pattern whirling fast. She stared into nothing for a long while.
 
 The smaller boy came out last, Sakura's palm resting on his back.
 
@@ -220,7 +220,7 @@ A moment later, the boy went on his own.
 
 Yamato came through the water after everyone else. As he released the jutsu, the trunks behind him groaned and sank, and the Lantern's roof crashed down into the hall in one piece with a boom that shook the rocks underfoot. When the dust settled, no lamp burned inside. The Lantern had gone dark.
 
-Yamato stood by the pool, drenched and grey with grit, and let his gaze climb the cliff to the shelf. A thick pale root still hung over the rim up there, coiled around empty air.
+Yamato stood by the pool, drenched and gray with grit, and let his gaze climb the cliff to the shelf. A thick pale root still hung over the rim up there, coiled around empty air.
 
 He stared at it in silence. At last his eyes came round to Sasuke.
 
@@ -234,7 +234,7 @@ Seri went through them first, as agreed, and took every sheet that bore a Taki n
 
 An hour after sunrise, he found it.
 
-A single page in a grey folder. A number headed it. Sai knew that number. It was the second of the nine scratched into the cot frame beneath the Sixth Well, the one with a name carved next to it.
+A single page in a gray folder. A number headed it. Sai knew that number. It was the second of the nine scratched into the cot frame beneath the Sixth Well, the one with a name carved next to it.
 
 *No. 2. Female. Sire: S. (held). Dam: H. (held). Entered in Leaf register as stillborn. Retained.*
 

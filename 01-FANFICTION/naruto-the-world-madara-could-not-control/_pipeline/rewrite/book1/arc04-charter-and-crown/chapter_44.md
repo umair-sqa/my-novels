@@ -28,7 +28,7 @@ He stepped over the stone, made a grab for the rope halter, missed, and was reac
 
 "Carrying a weapon over a border," said a calm voice. "That's a poor start to your morning."
 
-There were three of them. Grey field jackets, flak vests, forehead plates with the cloud mark. The one who held him was broad and scarred down one cheek, with a captain's knot on his shoulder, and his grip stayed loose, easy, almost friendly. Two more stood on the road behind him, relaxed, hands nowhere near their blades.
+There were three of them. Gray field jackets, flak vests, forehead plates with the cloud mark. The one who held him was broad and scarred down one cheek, with a captain's knot on his shoulder, and his grip stayed loose, easy, almost friendly. Two more stood on the road behind him, relaxed, hands nowhere near their blades.
 
 "It's light," Genta said. His voice cracked high, and his ears went hot. "It's just light. It's for my hands."
 
@@ -56,7 +56,7 @@ Kurogane eyed his boots across the room. They stayed where they were.
 
 Sasuke stood in the doorway with his arms folded. He had come for a reason, and the reason was the paper in his sleeve: a courier's copy of a protest, very polite, two pages, which Minato had sent from the Leaf to the Rivers daimyō about the sixty Cloud shinobi now living a quarter mile from a Fire ally.
 
-The last line said that a company of soldiers parked on a neighbour's border, during a quarrel about whether that neighbour had soldiers, was an interesting way to make the argument. Sasuke had opened it on the toll-board bench and laughed out loud, once, and Okabe had stared at him.
+The last line said that a company of soldiers parked on a neighbor's border, during a quarrel about whether that neighbor had soldiers, was an interesting way to make the argument. Sasuke had opened it on the toll-board bench and laughed out loud, once, and Okabe had stared at him.
 
 He hadn't laughed in a while. He wanted to show Kurogane.
 
@@ -150,7 +150,7 @@ Behind him, on the slope, Hōjō said something to his men, and the six went bac
 
 Kenzō met him halfway up the old road.
 
-He had run too, which he should not have done, and he was grey to the lips, as grey as Kurogane, holding his side. He planted himself in the road and stayed there.
+He had run too, which he should not have done, and he was gray to the lips, as gray as Kurogane, holding his side. He planted himself in the road and stayed there.
 
 "You walked into sixty Cloud shinobi," he said. "Alone. With your hands out."
 

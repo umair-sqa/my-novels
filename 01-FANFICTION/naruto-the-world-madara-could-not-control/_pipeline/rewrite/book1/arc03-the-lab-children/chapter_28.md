@@ -2,7 +2,7 @@
 
 *Late December. The land, then the Land of Waterfalls.*
 
-The Taki courier wore a grey rain cape that hung to his ankles, and he dripped on the stable floor the whole time he waited. Sai drew him while he dripped. A narrow face, a cape the color of wet slate, a hand that kept hold of the message case until the keeper himself reached for it.
+The Taki courier wore a gray rain cape that hung to his ankles, and he dripped on the stable floor the whole time he waited. Sai drew him while he dripped. A narrow face, a cape the color of wet slate, a hand that kept hold of the message case until the keeper himself reached for it.
 
 The message fit on a strip of paper no wider than two fingers.
 
@@ -156,7 +156,7 @@ He stayed there, breathing hard through his nose, long enough for the older of h
 
 They started up at full dark.
 
-Three falls lay between the shelter and the cave, and every alcove was lit. Taki had come out to watch, exactly as Shiraito had intended. People stood in their doorways along the stair and on the slick rocks over the water, grey capes and pale faces, and nobody said a word.
+Three falls lay between the shelter and the cave, and every alcove was lit. Taki had come out to watch, exactly as Shiraito had intended. People stood in their doorways along the stair and on the slick rocks over the water, gray capes and pale faces, and nobody said a word.
 
 At the lowest fall Sasuke halted, turned toward the water, and bent from the waist.
 

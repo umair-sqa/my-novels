@@ -120,7 +120,7 @@ The hood never moved.
 
 ---
 
-The sky was going grey when Sasuke climbed over the fort's broken wall.
+The sky was going gray when Sasuke climbed over the fort's broken wall.
 
 He took the top room of the gate tower. Its roof had held through the wars, and only one corner of the floor was wet. He swept it out with a cedar branch. He dragged two fallen roof beams up the stairs, broke them into lengths over his knee, and built a fire in the old soldiers' hearth, small enough to last till dark. He set water on to heat.
 
@@ -128,7 +128,7 @@ Then he took the white cloth out of his coat, the one they'd left knotted to a s
 
 Anyone walking up from the valley would see it long before they saw him.
 
-He settled against the wall beside the hearth, laid the sword over his knees, and waited out the whole grey day.
+He settled against the wall beside the hearth, laid the sword over his knees, and waited out the whole gray day.
 
 The soldiers who'd held this tower had left their names on the plaster by the hearth. Leaf names, scratched with knife points. Under them, in a different hand, Stone names, and a tally of days that ran to forty-one and then stopped. Under those, Sand. Somebody had drawn a crude cat. Somebody else, later, had drawn a moustache on it.
 
@@ -138,7 +138,7 @@ He sat with that for a while. He thought about a man in a ruined field at the en
 
 Twice he got up and went to the window. Twice he made himself sit down again. Naruto would have laughed at him. Naruto would have gone down the hill at noon, shouting, and probably made friends with them by supper.
 
-The rain eased in the afternoon to a thin grey mist. The fire burned down and he fed it. The water steamed.
+The rain eased in the afternoon to a thin gray mist. The fire burned down and he fed it. The water steamed.
 
 The two of them reached the foot of the hill as the light went.
 

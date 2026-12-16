@@ -4,7 +4,7 @@
 
 The Cloud inspectors were due on the twentieth. They walked in on the fourth, before breakfast, with frost still on their sandals.
 
-Akane spotted them from the river strip, where she was on her knees with a seed bag and a pointed stick. Three grey coats on the old road, notebooks in their sleeves. The one in front was Toki. She knew his walk from the harvest, short steps and a straight back, someone under orders to see everything.
+Akane spotted them from the river strip, where she was on her knees with a seed bag and a pointed stick. Three gray coats on the old road, notebooks in their sleeves. The one in front was Toki. She knew his walk from the harvest, short steps and a straight back, someone under orders to see everything.
 
 She stood up, wiped her hands down her trousers, and went to find Tane.
 
@@ -184,7 +184,7 @@ He closed it.
 
 Toki's mouth twitched. He turned for the door. Then he stopped there, one hand on the frame, and turned halfway back.
 
-"One more thing. It's in the report, but you should hear it from a person." He spoke to the floor. "A salt boat put in at our harbour last week. The master left a sealed letter with the harbour office, addressed to the Raikage. It was an invitation. A seat at a sale, on a barge, at the new moon."
+"One more thing. It's in the report, but you should hear it from a person." He spoke to the floor. "A salt boat put in at our harbor last week. The master left a sealed letter with the harbor office, addressed to the Raikage. It was an invitation. A seat at a sale, on a barge, at the new moon."
 
 Tane's hands went flat on the table.
 

@@ -86,7 +86,7 @@ Her nail came down on the little eye beside the Sixth Well. "Shut. That mark mea
 
 "Danzō's people liked bells."
 
-"We noticed." Her nail travelled to the bottom of the strip. One last place, a shut eye beside it, and after the eye a little row of characters in no script Sasuke could read. "Rain. Three weeks' walk south. We call it the Cold House. Its door has three locks, each laid by somebody different. The third is written in that."
+"We noticed." Her nail traveled to the bottom of the strip. One last place, a shut eye beside it, and after the eye a little row of characters in no script Sasuke could read. "Rain. Three weeks' walk south. We call it the Cold House. Its door has three locks, each laid by somebody different. The third is written in that."
 
 Sasuke went very still.
 
@@ -152,7 +152,7 @@ When the hawk dropped from the sill and was gone into the wet black, the man fol
 
 ---
 
-Supper was whatever they'd carried. Dried fish from the man's bag, cold rice from Sasuke's. The woman dug a twist of rough grey salt out of an inner pocket and laid it on the floor in the middle of the three of them with great care. It meant something to them. Sasuke could tell that much.
+Supper was whatever they'd carried. Dried fish from the man's bag, cold rice from Sasuke's. The woman dug a twist of rough gray salt out of an inner pocket and laid it on the floor in the middle of the three of them with great care. It meant something to them. Sasuke could tell that much.
 
 Afterward the man sat a hand's width further from her than before, and his shoulders came down.
 

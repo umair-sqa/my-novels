@@ -192,7 +192,7 @@ The third letter cost him two drafts. He fed both to the brazier.
 
 *By the end of that year, I would like to see a first page of law that needs no one from Iron to hold it up. I have no power to make you write it. I am asking.*
 
-Each went into oilskin under his seal. When the courier went out, the snow was coming so thick that the yard lamps had turned to soft yellow smudges, and the south gate was a grey shape inside a darker grey.
+Each went into oilskin under his seal. When the courier went out, the snow was coming so thick that the yard lamps had turned to soft yellow smudges, and the south gate had faded to a dim shape inside a darker gray.
 
 He was the last rider through. By the next morning, the pass had shut behind him.
 

@@ -6,7 +6,7 @@
 
 By morning Kenzō had built a roof.
 
-Karin came down the old road with a basket on each arm and found it there in the grey light, just past the stone on the north verge: four poles cut from the alder by the ditch, a tarp from the grain shed lashed over them, and a bed of bracken underneath where the hurt man lay with Kenzō's good coat pulled up to his ears.
+Karin came down the old road with a basket on each arm and found it there in the gray light, just past the stone on the north verge: four poles cut from the alder by the ditch, a tarp from the grain shed lashed over them, and a bed of bracken underneath where the hurt man lay with Kenzō's good coat pulled up to his ears.
 
 Kenzō himself was asleep sitting up against the stone, on the home side, with his practice spear across his knees and dew on his hair.
 
@@ -44,9 +44,9 @@ Karin pulled her sleeve up and held her arm out over the stone. "Ribs first. The
 
 The woman moved to stop him and he waved her off. He propped himself on one elbow, grunting, and set his teeth in Karin's forearm, gently, with the face of a man taking a pill he'd been warned about.
 
-Her chakra went out of her in a long pull. She watched the grey round the cut. It shrank a finger's width and then held, stubborn, while the edges of the wound pinked over. The drained place in the middle stayed drained. A hole in a sock, she thought. The darning goes round it and never through.
+Her chakra went out of her in a long pull. She watched the gray round the cut. It shrank a finger's width and then held, stubborn, while the edges of the wound pinked over. The drained place in the middle stayed drained. A hole in a sock, she thought. The darning goes round it and never through.
 
-He let go. His colour was better. Hers was worse.
+He let go. His color was better. Hers was worse.
 
 "That's enough for today," she said.
 
@@ -108,7 +108,7 @@ Karin opened her mouth and closed it again. It was a fair question. It was the q
 
 She found out on the first of May, at the evening basket.
 
-The woman's right hand had been wrapped since the first night. Grey cloth, wound from the knuckles to the wrist, filthy now and starting to fray.
+The woman's right hand had been wrapped since the first night. Gray cloth, wound from the knuckles to the wrist, filthy now and starting to fray.
 
 She used the hand for everything, ate with it, tucked the coat round the hurt man with it, but she never once took the wrapping off. When she'd shut Kenzō's chakra down that first night, it was that palm she'd raised.
 
@@ -130,7 +130,7 @@ The woman looked down at her hand for a long moment. The light was going orange 
 
 She began to unwind the cloth.
 
-It came away in grey loops, and under it the skin of her palm was fine and pale except for one place. In the centre, where the lines of the hand cross, someone had burned a ring. It was the size of a coin and perfectly round, a raised white welt with smooth skin inside it. An empty circle.
+It came away in gray loops, and under it the skin of her palm was fine and pale except for one place. In the center, where the lines of the hand cross, someone had burned a ring. It was the size of a coin and perfectly round, a raised white welt with smooth skin inside it. An empty circle.
 
 Karin had seen that circle a hundred times in the last month. In the margin of the sixth copy, by the lot of four children sold every decade to a buyer who never gave a name.
 
@@ -192,7 +192,7 @@ Behind the tarp the hurt man had gone quiet. Karin could feel him listening, the
 
 ---
 
-On the second of May, at dusk, Karin brought Suzu to the clinic porch, because the girl had been inside four days and was going grey from it, and because the tally on the back of the door had held steady for once.
+On the second of May, at dusk, Karin brought Suzu to the clinic porch, because the girl had been inside four days and was going gray from it, and because the tally on the back of the door had held steady for once.
 
 Kenzō had asked her on the walk home the night before what the woman had shown her. She'd told him all of it. He'd said nothing for the whole length of the long field, and then he'd said he would sleep at the stone again, and she hadn't argued.
 

@@ -20,7 +20,7 @@ The cold chakra held steady ahead of her, and it never wavered. The other one wa
 
 ---
 
-The border stone was a grey hump in the dark beside the old road. Akane's rag hung off its stick, limp with dew.
+The border stone was a gray hump in the dark beside the old road. Akane's rag hung off its stick, limp with dew.
 
 The woman was standing on the road side of it with the lantern light just reaching her boots. She'd put herself between the dark and the man, and when she turned her head toward them, Karin felt the cold of her chakra roll across the ditch like a draught from an open door.
 
@@ -30,7 +30,7 @@ Karin got to the stone and dropped to her knees in the mud.
 
 "Lamp," she said. Kenzō held it up.
 
-There was blood all down the man's front. His old binding was still round his ribs, grey and stiff, but there was a new wound above it, a long diagonal cut from the left shoulder down across the chest, packed with moss and somebody's torn sleeve. The moss was black.
+There was blood all down the man's front. His old binding was still round his ribs, gray and stiff, but there was a new wound above it, a long diagonal cut from the left shoulder down across the chest, packed with moss and somebody's torn sleeve. The moss was black.
 
 "How long?"
 
@@ -42,7 +42,7 @@ There was blood all down the man's front. His old binding was still round his ri
 
 Karin stared up at her.
 
-The woman's face was grey in the lamplight, older than at the coast, with lines dug in round her mouth. Her bad knee was locked straight. She was holding herself up on it with what looked like nothing but will.
+The woman's face was gray in the lamplight, older than at the coast, with lines dug in round her mouth. Her bad knee was locked straight. She was holding herself up on it with what looked like nothing but will.
 
 "Cross, and you count us," the woman said. "That's your rule. Your keeper told me so on the shingle. Anyone who steps over and asks."
 
@@ -54,7 +54,7 @@ The man stirred under her hand. His eyes opened a crack, unfocused, and then fou
 
 "Red," he said. "The clinic one."
 
-Then his chakra dipped again, further than before, and he went grey to the lips.
+Then his chakra dipped again, further than before, and he went gray to the lips.
 
 Karin made up her mind.
 
@@ -66,7 +66,7 @@ The stone came up to her ribs. She had to stretch to reach him, one knee in the 
 
 "Kenzō, hold the lamp lower. There. Don't move."
 
-She peeled back the moss. The cut was clean-edged and deep, and the meat of it had a strange grey look, as if something had been taken out of the wound besides blood.
+She peeled back the moss. The cut was clean-edged and deep, and the meat of it had a strange gray look, as if something had been taken out of the wound besides blood.
 
 "What made this?"
 

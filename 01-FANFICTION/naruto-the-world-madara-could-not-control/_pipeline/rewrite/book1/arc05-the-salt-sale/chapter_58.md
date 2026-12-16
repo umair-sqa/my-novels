@@ -4,7 +4,7 @@
 
 The last door in Danzō's archive had eleven tags on it, and Naruto counted every one twice because counting was better than thinking.
 
-Snow had come in on everybody's boots and turned to grey water on the stone. Six people stood in the corridor. Kakashi, slouched, his one eye half shut. Sai, holding a lamp. Two clerks from the daimyō's office with a scroll that said the room could open. Homura, very straight. Koharu, leaning on a stick she hadn't needed in the summer.
+Snow had come in on everybody's boots and turned to gray water on the stone. Six people stood in the corridor. Kakashi, slouched, his one eye half shut. Sai, holding a lamp. Two clerks from the daimyō's office with a scroll that said the room could open. Homura, very straight. Koharu, leaning on a stick she hadn't needed in the summer.
 
 "The ruling's read," the older clerk said. "The Hokage's people may break the seals, in the presence of the council."
 
@@ -24,7 +24,7 @@ Sai lifted the lamp. Nobody moved.
 
 ---
 
-Kakashi carried it to the reading table in the outer room and set it down as if it might break. It was a thick account book with a grey cloth cover, the kind any rice merchant used. No title. The spine had been sewn twice.
+Kakashi carried it to the reading table in the outer room and set it down as if it might break. It was a thick account book with a gray cloth cover, the kind any rice merchant used. No title. The spine had been sewn twice.
 
 He opened it.
 
@@ -54,7 +54,7 @@ Koharu sat down in the nearest chair. Her stick slid off her knee and clattered 
 
 "What was?" Naruto said.
 
-Her eyes stayed on the grey cover. "We were afraid it would be this."
+Her eyes stayed on the gray cover. "We were afraid it would be this."
 
 ---
 

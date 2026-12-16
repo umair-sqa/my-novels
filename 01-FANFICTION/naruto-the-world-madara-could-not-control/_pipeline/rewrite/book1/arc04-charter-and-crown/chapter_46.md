@@ -2,7 +2,7 @@
 
 *April. The paper district, Konoha.*
 
-Rain came down on the paper district before dawn, fine and steady, and turned every gutter in that corner of the Leaf into a small grey river.
+Rain came down on the paper district before dawn, fine and steady, and turned every gutter in that corner of the Leaf into a small gray river.
 
 Sai sat on a roof ridge above it with his knees drawn up and his ink stone tucked inside his coat to keep it dry. He had been sitting there for six hours. Below him, across a lane narrow enough to jump, a lamp burned in an upstairs window of a tidy two-room house with a plum tree in a tub by the door.
 
@@ -10,7 +10,7 @@ He had followed the handler for nine days. Across the Rivers road, through two b
 
 Sai had let him go a second time, with a small ink sparrow riding the eaves behind him to see where he went. The house was more interesting.
 
-The lamp went out at last. A minute later the door opened and a small, neat man in a council clerk's grey coat stepped out under an oiled umbrella, locked the door behind him, checked the lock, and went off toward the tower with his head down against the rain.
+The lamp went out at last. A minute later the door opened and a small, neat man in a council clerk's gray coat stepped out under an oiled umbrella, locked the door behind him, checked the lock, and went off toward the tower with his head down against the rain.
 
 Sai knew the face. Everyone who'd ever carried paper into the council office knew the face. Tsuneo had sat at the first desk inside the door for twenty-two years. He had a cough in winter and a sweet for every child who came in with a parent, and he wrote the finest hand in the building.
 
@@ -40,7 +40,7 @@ Minato sat at the head. Homura sat at his right, upright, arms folded into his s
 
 Along the wall, under the window, a broad woman in Stone's brown travelling cloak sat on a bench she'd been offered and had refused twice before accepting. She had sat under the canvas by Jūgo's plank table on Founding Day with a notebook open on her knee. She had come four hundred miles to hear this.
 
-And at the far end, in a plain chair with an ANBU on either side of it, sat Tsuneo in his grey coat, his hands resting on his knees, as neat as he'd been at his desk every morning for twenty-two years.
+And at the far end, in a plain chair with an ANBU on either side of it, sat Tsuneo in his gray coat, his hands resting on his knees, as neat as he'd been at his desk every morning for twenty-two years.
 
 "Envoy," Minato said. "Go ahead."
 

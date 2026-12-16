@@ -4,7 +4,7 @@
 
 Toki had been told to arrive without warning, so he arrived without warning, and nobody on the land so much as looked up.
 
-There were three of them, in grey, with Cloud's mark on their plates and notebooks in their sleeves. They walked in along the old road at midday, bright and cold, in the tenth month, two days into the second harvest, exactly as the settlement allowed. Toki had rehearsed what he'd say at the gate. There was no gate.
+There were three of them, in gray, with Cloud's mark on their plates and notebooks in their sleeves. They walked in along the old road at midday, bright and cold, in the tenth month, two days into the second harvest, exactly as the settlement allowed. Toki had rehearsed what he'd say at the gate. There was no gate.
 
 There were fields, gold and stubbled, running out on both sides of the road to the treeline. There were people in all of them. Rain women in wide hats, Grass men with sickles, Sand children running sheaves to the carts, a big quiet man with birds on his shoulders loading a wagon by himself. Somebody was singing. Somebody else was telling them to stop.
 
@@ -46,7 +46,7 @@ Before it began, a girl of about ten came in from the yard and walked straight u
 
 "I've brought it back," said Mio. "It's autumn."
 
-She opened her hand. A grey river pebble sat in it, smooth and a little damp.
+She opened her hand. A gray river pebble sat in it, smooth and a little damp.
 
 Mori remembered. In the spring she'd been a season short of the vote, and somebody had told her to keep her pebble and bring it back. He'd heard that somebody. He'd thought it was the kind of thing grown men say to children and then forget.
 
@@ -64,7 +64,7 @@ Then Kurogane stood up in front of the three of them, in the cleared straw where
 
 He told it as he might have told it at a fire. He had heard Cloud was on the border. He had heard the founder had gone to Iron to sign away the barrier. He had been on his back with a wound, and he'd lain there for nine days listening to men talk.
 
-A grey coat had come with carts. The steel had been good, and free, and Kurogane had known it was too good, and had taken it anyway.
+A gray coat had come with carts. The steel had been good, and free, and Kurogane had known it was too good, and had taken it anyway.
 
 "I believed the road needed holding," he said. "I still believe it. I'd hold it again."
 
@@ -96,7 +96,7 @@ Okabe wanted it on paper, every clause, before anyone said a word about it aloud
 
 At noon he left them arguing and walked out to the wells, because the circle was voting on the rota and a judge had no business missing it. Forty people stood in the cold. Two pots sat on the well rim, one for the east well first, one for the west.
 
-Mio came last. She held the grey pebble up so everyone could see it, dropped it into the east pot, and said, "East," loud enough to carry to the toll board.
+Mio came last. She held the gray pebble up so everyone could see it, dropped it into the east pot, and said, "East," loud enough to carry to the toll board.
 
 Nobody laughed. The clerk wrote her name in the tally. Mio's ears went pink, and she walked off fast with her hands in her pockets and her shoulders very straight.
 
@@ -126,7 +126,7 @@ Akane studied him. Her face stayed very still. Then she lifted her chin a fracti
 
 The first frost ended Iron's year.
 
-Okabe packed in an afternoon. He had come with a brush case, four changes of clothes, and one book, and he left with the same, plus a wool scarf the Grass grandmothers had knitted him without asking, in a colour he clearly thought was too bright.
+Okabe packed in an afternoon. He had come with a brush case, four changes of clothes, and one book, and he left with the same, plus a wool scarf the Grass grandmothers had knitted him without asking, in a color he clearly thought was too bright.
 
 He stood in the inn doorway with the case at his feet and took a long while over the yard. The two wells. The toll board, with his own handwriting on it. The houses Jūgo had raised. The stable where he'd sat in judgment on goats and guards and a hundred armed men.
 
@@ -156,7 +156,7 @@ He thought about going up. He stayed where he was a little longer, arms crossed 
 
 When he finally turned to go back up, there was someone else on the road, coming the other way.
 
-He came slowly, out of the south, in the last of the light. A thin young man, much thinner than Mori remembered, with road dust grey to the knees and a sketchbook strapped flat against his back. His face was as calm as ever. His hands were not quite still.
+He came slowly, out of the south, in the last of the light. A thin young man, much thinner than Mori remembered, with road dust gray to the knees and a sketchbook strapped flat against his back. His face was as calm as ever. His hands were not quite still.
 
 Sai had been gone eleven weeks.
 

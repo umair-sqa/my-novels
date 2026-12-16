@@ -18,7 +18,7 @@ The ice-maker sat on the floor.
 
 She'd been on the floor since they carried Suzu in. Karin had offered her a chair three times and a pallet once. Each time the woman shook her head and stayed where she was, by the head of the cot, with her back against the wall and her scarred hands in her lap.
 
-The collar was gone. It had taken Naruto most of an hour in the hollow, with a borrowed brush and Sasuke's eye reading the white script over his shoulder, line by line. The iron had left a band of skin round her throat, pale and soft as the inside of a wrist, and above it, the grey thread from the blade.
+The collar was gone. It had taken Naruto most of an hour in the hollow, with a borrowed brush and Sasuke's eye reading the white script over his shoulder, line by line. The iron had left a band of skin round her throat, pale and soft as the inside of a wrist, and above it, the gray thread from the blade.
 
 Karin had healed the thread down to a hair. It wouldn't go further. She'd stopped trying.
 
@@ -28,7 +28,7 @@ Karin had healed the thread down to a hair. It wouldn't go further. She'd stoppe
 
 "You said that this morning."
 
-The woman lifted her eyes. They were the same color as Suzu's when the girl was frightened, that pale clear grey with a little blue at the bottom.
+The woman lifted her eyes. They were the same color as Suzu's when the girl was frightened, that pale clear gray with a little blue at the bottom.
 
 "I've waited eleven years," she said. "I can wait for soup."
 
@@ -100,7 +100,7 @@ Karin understood before the end of it. She could see the end coming.
 
 "Our cold isn't free," Hisame said. "You know that now. You felt it go out of you in the hollow. We pay for it with our own heat. She'd made enough ice for a whole winter in three days." She looked down at Suzu, finally, straight. "She kept you inside her coat. Against her skin. All the heat she had left, she kept for you."
 
-The frost had come up on the blankets, white over the grey wool. Karin reached under and changed the stones without a word, and Suzu let her, and the frost went back a little.
+The frost had come up on the blankets, white over the gray wool. Karin reached under and changed the stones without a word, and Suzu let her, and the frost went back a little.
 
 "On the fourth morning the ice went soft," Hisame said. "They broke through. She was sitting against the far wall with her coat buttoned up. You were inside it, asleep. Warm." She swallowed. "She wasn't."
 
@@ -136,7 +136,7 @@ Karin leaned over and wiped the girl's face with the corner of the sheet, once, 
 
 "He said he'd take me to her." Hisame met Karin's eyes without flinching. "He was lying about why. I knew it by the second day. I went anyway. He was going to the right place."
 
-"He made you sing her out of the house," Karin said. Her voice came out harder than she'd meant. "Mina's got a grey mark on her arm the size of my hand."
+"He made you sing her out of the house," Karin said. Her voice came out harder than she'd meant. "Mina's got a gray mark on her arm the size of my hand."
 
 Hisame took it. She didn't look away and she didn't make an excuse.
 

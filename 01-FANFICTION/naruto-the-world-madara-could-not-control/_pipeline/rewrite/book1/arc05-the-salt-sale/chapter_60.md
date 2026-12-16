@@ -12,7 +12,7 @@ The room beyond was warm and low and lit by four oil lamps hung from the beams. 
 
 One look settled it. No masks, no matching gear, no flat dead faces. Root had never trained these people.
 
-Two of them were women. One was a big man with a smith's forearms and a short sledge leaning on his chair. One was a thin grey-bearded fellow in a Mist fisherman's quilted jacket who still had his chopsticks in his hand.
+Two of them were women. One was a big man with a smith's forearms and a short sledge leaning on his chair. One was a thin gray-bearded fellow in a Mist fisherman's quilted jacket who still had his chopsticks in his hand.
 
 The bearded one was the voice.
 
@@ -112,9 +112,9 @@ He'd expected one villain. One master's desk. One ledger with one name at the to
 
 It wasn't that.
 
-It was forty years of a business. Shelves of ordinary grey account books, cousins of the one in Naruto's letter. Buyers by the hundred.
+It was forty years of a business. Shelves of ordinary gray account books, cousins of the one in Naruto's letter. Buyers by the hundred.
 
-A lord in Rice who bought a pair for his son's wedding gift. A physicians' hall in the Land of Tea that bought failed fittings by the crate, to practise on. A collector in Iron with a taste for one clan's colouring. A Kiri family that had paid, twice, to buy back their own grandchildren's eyes, and been sold the wrong pair the second time.
+A lord in Rice who bought a pair for his son's wedding gift. A physicians' hall in the Land of Tea that bought failed fittings by the crate, to practise on. A collector in Iron with a taste for one clan's coloring. A Kiri family that had paid, twice, to buy back their own grandchildren's eyes, and been sold the wrong pair the second time.
 
 And between all of them, the salt. The broker. The shipping, the storage, the keeping of things fresh. The person in the middle who made sure everybody got what they'd paid for and took a little off every sale.
 
@@ -150,7 +150,7 @@ It was a single sheet of good white paper, folded once, and his name was on the 
 
 He read it standing up. Then he read it again by the lamp, slowly, as carefully as he'd read Naruto's.
 
-When he came out into the front room, the woman was waiting by the steps with her arms folded. The man was propped against the wall, grey-faced, his ribs bound tight. The six keepers watched from their row.
+When he came out into the front room, the woman was waiting by the steps with her arms folded. The man was propped against the wall, gray-faced, his ribs bound tight. The six keepers watched from their row.
 
 Sasuke handed the woman the letter. She read it fast. The man read it over her shoulder, wincing.
 

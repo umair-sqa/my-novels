@@ -24,7 +24,7 @@ Her palms were empty. She was frowning at them as if they owed her money.
 
 Sasuke stopped there and waited, the pot steady against his hip. He didn't tell her how. Naruto figured she'd heard how from half the land by now, a hundred times, mostly from people who hadn't meant to teach her anything. Hibiki. Kaito. The Rain grandmother with three teeth. Kenzō, behind the stable, with a stick.
 
-The light came up in one go. A small, pale glow cupped between her two hands, the colour of a lamp seen through a paper screen.
+The light came up in one go. A small, pale glow cupped between her two hands, the color of a lamp seen through a paper screen.
 
 Akane stared at it.
 
@@ -164,7 +164,7 @@ A man and a woman, both dressed for walking, with no village mark on them anywhe
 
 Naruto stopped. He kept the gold down, but he could feel it waiting close under his skin.
 
-"We reached the camp in the hills before Cloud's scouts did," the woman said, in a voice that gave nothing away. "The one off the river road. We left the banner where they'd find it. The grey coat had already cleared out. We've been a step behind him for longer than you have."
+"We reached the camp in the hills before Cloud's scouts did," the woman said, in a voice that gave nothing away. "The one off the river road. We left the banner where they'd find it. The gray coat had already cleared out. We've been a step behind him for longer than you have."
 
 "Why?" Sasuke asked.
 

@@ -12,7 +12,7 @@ He topped the last ridge on the second evening, just as the light was going.
 
 The field lay below him, white and flat, a mile past the border stone on the Rivers side. Kurogane's company stood across the eastern half in two long ranks. Red banners with the Uchiha fan hung limp from poles at either end, and the new steel caught the last of the sun all down the line, so bright that it hurt.
 
-Hōjō's sixty stood in the west in a tight grey block. They hadn't drawn yet. Every hand was resting on a hilt.
+Hōjō's sixty stood in the west in a tight gray block. They hadn't drawn yet. Every hand was resting on a hilt.
 
 A late snow had come down over these hills two nights before. Between the two companies, about three hundred yards of it lay untouched. Nobody had put a foot in it.
 
@@ -28,7 +28,7 @@ He kept his voice low. The field was so quiet that it carried anyway.
 
 A big man came forward from the Grass front rank, walked ten paces, and stopped.
 
-Kurogane looked older than he had on Founding Day. The grey hadn't left his face since the barrier. But his shoulders were square, and he held his sword sheathed at his hip with his hand nowhere near it.
+Kurogane looked older than he had on Founding Day. The gray hadn't left his face since the barrier. But his shoulders were square, and he held his sword sheathed at his hip with his hand nowhere near it.
 
 "Envoy," he said. "We haven't come to fight. We've come to hold the road."
 
@@ -68,7 +68,7 @@ The fox's chakra came up through him in a roar, gold and furious, and closed rou
 
 He closed a hand round each one before it could go off. The field filled with muffled thunder, small fires smothered inside fists of light. Four. Seven. Ten.
 
-The last one was almost on top of the grey block, and a Cloud jounin in the front row had his arm up over his face, and the gold hand closed round it so close to him that the heat singed his sleeve.
+The last one was almost on top of the gray block, and a Cloud jounin in the front row had his arm up over his face, and the gold hand closed round it so close to him that the heat singed his sleeve.
 
 The thunder stopped. Smoke drifted over the snow.
 
@@ -86,7 +86,7 @@ The man dropped the blade in the snow.
 
 Naruto walked back out into the field carrying a thrower under each arm, and lowered them onto the snow between the two companies, gently, one and then the other.
 
-They lay there blinking up at both lines. Neither of them wore Grass colours or Cloud grey. They wore plain brown wool and nothing else, and one of them was bleeding a little from the nose.
+They lay there blinking up at both lines. Neither of them wore Grass colors or Cloud gray. They wore plain brown wool and nothing else, and one of them was bleeding a little from the nose.
 
 "These two," Naruto said. "Look at them. Both of you. Have a really good look."
 
@@ -136,7 +136,7 @@ Naruto let the cloak sink until it was only a glow round his shoulders. Then he 
 
 The one with the bloody nose spat red into the snow and said nothing. The other one was younger, barely older than Naruto, and his hands were shaking.
 
-"A man in a grey coat," the young one said. "On the Iron road, a month back. He gave us half the money and the tags. Said to lie up in the thorn and wait for a bird." He swallowed. "Said when the bird came, we throw at the Cloud camp that same dusk, and run, and the field does the rest."
+"A man in a gray coat," the young one said. "On the Iron road, a month back. He gave us half the money and the tags. Said to lie up in the thorn and wait for a bird." He swallowed. "Said when the bird came, we throw at the Cloud camp that same dusk, and run, and the field does the rest."
 
 "When did it come?"
 
@@ -144,11 +144,11 @@ The one with the bloody nose spat red into the snow and said nothing. The other 
 
 Naruto thought of the loft on that narrow Iron street, and an empty perch, and Sai standing on a stair with a candle that wouldn't keep still.
 
-"Where's the grey coat now?"
+"Where's the gray coat now?"
 
 The young man shook his head. "He said he'd watch."
 
-Kurogane hadn't moved from his ten paces. His hand was still well clear of his sword, and his face had gone grey to the lips, and he was staring at the two men lying between the lines.
+Kurogane hadn't moved from his ten paces. His hand was still well clear of his sword, and his face had gone gray to the lips, and he was staring at the two men lying between the lines.
 
 "I had no idea," he said. "Envoy. I swear I had no idea they were there."
 
@@ -178,7 +178,7 @@ There was a third man.
 
 He was out past the scrub, past the treeline, a long way off, moving south along the riverbank in no particular hurry. His chakra was thin and dry and oddly smooth. It felt nothing like Grass, or Cloud, or the Leaf, or anywhere Naruto had ever been.
 
-The man in the grey coat. It had to be.
+The man in the gray coat. It had to be.
 
 Naruto sent a clone after him, then three more. They hit the trees at a dead run.
 

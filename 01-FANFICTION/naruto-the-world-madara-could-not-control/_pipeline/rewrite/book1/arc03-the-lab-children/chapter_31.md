@@ -122,7 +122,7 @@ On the third night Kurogane came to the inn.
 
 He knocked, which nobody on the land ever did, and waited to be asked in. He sat down across the wobbly table from the two magistrates with his hands folded and declined the tea.
 
-"A question of law," he said. "If the second jar is heavier, will the bench honour it?"
+"A question of law," he said. "If the second jar is heavier, will the bench honor it?"
 
 Okabe pinched the bridge of his nose. "The bench counts pebbles. It has no pebble of its own."
 

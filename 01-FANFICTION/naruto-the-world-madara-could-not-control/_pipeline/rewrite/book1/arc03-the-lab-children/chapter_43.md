@@ -26,7 +26,7 @@ Akane searched the riverbank for Sasuke. Natsu stood there alone with both fists
 
 He went up the ridge's face in four strides and came over the lip low.
 
-They were twenty or so, spread along the crest behind a screen of brush, the next arrows already on the string. Grey jackets with nothing sewn on them. Good bows. Somebody had paid for good bows.
+They were twenty or so, spread along the crest behind a screen of brush, the next arrows already on the string. Gray jackets with nothing sewn on them. Good bows. Somebody had paid for good bows.
 
 The heat came into his left eye on its own, the rings turning up out of habit, and he shut it down. Two watchers sat under that dome with their notebooks. Every one of these men would stand before Okabe by nightfall. He kept both eyes black.
 
@@ -64,7 +64,7 @@ Down by Jūgo's plank table, the Cloud and Stone watchers had come to their feet
 
 "Who paid you?"
 
-"Grey coat. Coins with no stamp." The man shrugged against a root. "Never gave a name, and I never asked one."
+"Gray coat. Coins with no stamp." The man shrugged against a root. "Never gave a name, and I never asked one."
 
 Naruto's clones were already tying hands behind backs. One of them came up beside Sasuke and followed his gaze down the slope.
 
@@ -76,9 +76,9 @@ Naruto's clones were already tying hands behind backs. One of them came up besid
 
 The dome came down all at once, like a breath let out.
 
-Kenzō sat on the grass where he stood and put both hands on his knees. Hayato went down onto all fours. Asa's ladle fell first. Then she slumped against the neighbour who'd been laughing with her a minute before.
+Kenzō sat on the grass where he stood and put both hands on his knees. Hayato went down onto all fours. Asa's ladle fell first. Then she slumped against the neighbor who'd been laughing with her a minute before.
 
-Kurogane stayed up longest. His men had gathered round him, close enough to catch him, and he stood there swaying with his teeth bared and his face the colour of whey, refusing. Three breaths. Four. Then his knees gave, and Sagi got under his arm before he hit the dirt.
+Kurogane stayed up longest. His men had gathered round him, close enough to catch him, and he stood there swaying with his teeth bared and his face the color of whey, refusing. Three breaths. Four. Then his knees gave, and Sagi got under his arm before he hit the dirt.
 
 Karin was already moving, glasses crooked, skirts in her fist.
 
@@ -102,7 +102,7 @@ Karin studied him over her glasses. Then she nodded once and turned back to her 
 
 Okabe held court at dusk on the stable step, because the paper said anyone the land held had to be heard by sundown, and the paper was barely a day old.
 
-Twenty-two men in grey jackets sat in the mud of the yard with their hands tied in front. Naruto's clones had gone. Only Naruto himself remained, sitting on a rain barrel, eating a rice ball and watching the prisoners with his chin on his fist.
+Twenty-two men in gray jackets sat in the mud of the yard with their hands tied in front. Naruto's clones had gone. Only Naruto himself remained, sitting on a rain barrel, eating a rice ball and watching the prisoners with his chin on his fist.
 
 Okabe read each man the charge in the same dry voice he'd used for the crown article that morning. Fire on a crowd with intent to harm. Each man answered, or shrugged. The leader with the burned hand answered for all of them in one breath.
 
@@ -144,7 +144,7 @@ The note came after dark, folded twice and sealed by both watchers together. The
 
 It was polite. It was very short.
 
-*Today this land raised a barrier its own neighbours would have called impossible a month ago. Ronin and a Grass captain raised it, over a crowd, in a heartbeat. Cloud and Stone do not doubt it saved lives today. We do not doubt what else such a thing could guard.*
+*Today this land raised a barrier its own neighbors would have called impossible a month ago. Ronin and a Grass captain raised it, over a crowd, in a heartbeat. Cloud and Stone do not doubt it saved lives today. We do not doubt what else such a thing could guard.*
 
 *Trained barrier ranks, sworn to a crown and set on Fire Country's border, are a hidden village by another name. Until safeguards are agreed, Cloud and Stone will not recognize the Charter sworn at noon. Our traders will keep off every road into this land.*
 

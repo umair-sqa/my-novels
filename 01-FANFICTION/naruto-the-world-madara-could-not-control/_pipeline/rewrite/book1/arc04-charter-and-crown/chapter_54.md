@@ -26,7 +26,7 @@ Sasuke followed the finger. South and east, along the river, to where the river 
 
 "Rain," he said.
 
-"Past Rain. Toward the coast." Sai turned the page over. "I lost him there. A man in a grey coat met him at the landing and they went aboard together, and the barge left before I could get onto it."
+"Past Rain. Toward the coast." Sai turned the page over. "I lost him there. A man in a gray coat met him at the landing and they went aboard together, and the barge left before I could get onto it."
 
 Sasuke read the three things once each, from the first word to the last. Then he sat with his forearms on the trestle and stayed there, still as the lamp flame, for a long time.
 
@@ -160,7 +160,7 @@ For one breath she was inside his guard.
 
 Then the fork was in his fingers, and she was flat on her back in the frost, and he was standing over her. It had taken less time than a dropped grain of rice takes to land.
 
-He put his free hand to his side, under the ribs, and brought it up into the grey light.
+He put his free hand to his side, under the ribs, and brought it up into the gray light.
 
 There was a cut in his coat. It went through the shirt underneath, a finger long and thin as a thread, and on the skin below it a single bead of red.
 

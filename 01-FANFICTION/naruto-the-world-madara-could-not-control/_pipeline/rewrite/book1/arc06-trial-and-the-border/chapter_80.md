@@ -6,7 +6,7 @@
 
 Mist's judge came on the twenty-sixth of May, five weeks late, with his left arm still in a sling.
 
-Naruto saw him first because he was on the bench-house roof again, fixing the same loose board he'd fixed in April. A small grey man on a hired horse, coming up the old road at a walk with two Mist guards behind him and Chōjūrō walking at his stirrup. The horse looked tired. The judge looked worse.
+Naruto saw him first because he was on the bench-house roof again, fixing the same loose board he'd fixed in April. A small gray man on a hired horse, coming up the old road at a walk with two Mist guards behind him and Chōjūrō walking at his stirrup. The horse looked tired. The judge looked worse.
 
 He got down without help. He took in the mud court, and the long bench, and the empty chair at its end with the Water country's mark scratched into its back, and said nothing for a while.
 
@@ -48,7 +48,7 @@ Kanoe's face stayed flat. Naruto saw her hand go to the edge of the table, and g
 
 Hisame's turn came on the third morning.
 
-It was shorter. There wasn't much to argue. Hisame stood in the mud in front of the bench with her scarred hands at her sides and said yes to everything Okabe read, in a flat clear voice. Yes, she'd sung. Yes, she'd known what the singing would do. Yes, a seven-year-old girl had a grey patch on her arm because of it.
+It was shorter. There wasn't much to argue. Hisame stood in the mud in front of the bench with her scarred hands at her sides and said yes to everything Okabe read, in a flat clear voice. Yes, she'd sung. Yes, she'd known what the singing would do. Yes, a seven-year-old girl had a gray patch on her arm because of it.
 
 "Does anyone speak for the girl?" Mori asked.
 
@@ -58,7 +58,7 @@ There was a small commotion at the back. Then Mina came out from behind Akane's 
 
 Mori blinked. "Go on."
 
-Mina held up her arm. The grey patch had shrunk in three weeks, but it was still there, the size of a big coin, dull and flat against the brown of her skin.
+Mina held up her arm. The gray patch had shrunk in three weeks, but it was still there, the size of a big coin, dull and flat against the brown of her skin.
 
 "It doesn't hurt now," she said. "It just looks funny." She glanced sideways at Hisame and back. "Karin says she can make ice in the summer. Out of nothing. For the milk."
 
@@ -198,7 +198,7 @@ At the border stone Kenzō was waiting, spear grounded, standing up very straigh
 
 And on the stone, where nobody had left anything the night before, lay a letter.
 
-Naruto saw it first. Plain paper, folded small. Sealed with a blob of wax that had no color at all, the dull clear grey of tallow. Pressed into the wax, perfectly round, an empty circle.
+Naruto saw it first. Plain paper, folded small. Sealed with a blob of wax that had no color at all, the dull clear gray of tallow. Pressed into the wax, perfectly round, an empty circle.
 
 Kenzō had gone white. "That wasn't there," he said. "I swear it wasn't there. I was here all night. Nobody came near the stone."
 

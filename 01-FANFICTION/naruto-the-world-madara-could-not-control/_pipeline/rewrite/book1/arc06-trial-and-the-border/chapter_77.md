@@ -12,7 +12,7 @@ Mina had been shouting. There had been a sound like someone tearing wet cloth, a
 
 After that she'd been awake for all of it. That was worse.
 
-They'd walked through the dark and then through a grey morning. The tall man went in front with the end of a rope wound round his fist, and the rope ran back to the woman's wrists. Two road men walked behind, arguing about money in low voices whenever they thought the tall man couldn't hear.
+They'd walked through the dark and then through a gray morning. The tall man went in front with the end of a rope wound round his fist, and the rope ran back to the woman's wrists. Two road men walked behind, arguing about money in low voices whenever they thought the tall man couldn't hear.
 
 The woman's fingers were cold, the same as Suzu's.
 
@@ -26,7 +26,7 @@ At noon the tall man had put the iron collar on the woman and taken the rope off
 
 "Why did you sing at me?"
 
-The woman had studied her for a long time. Her eyes were grey, Suzu thought, or blue, or the color ice goes when it's thick.
+The woman had studied her for a long time. Her eyes were gray, Suzu thought, or blue, or the color ice goes when it's thick.
 
 "Because he showed me your page," she'd said. "And I had to know if it was true."
 
@@ -60,11 +60,11 @@ He laughed and picked the cup up and drank it himself.
 
 At dusk the loud one came.
 
-Suzu saw it from behind the log, with the woman's arm round her. He came down the slope all at once, a lot of him, shouting, and the road men threw grey cloth and the shouting ones burst into smoke wherever it touched. Then a purple light dropped out of the sky, a giant made of bones and fire, and the quiet one was inside it.
+Suzu saw it from behind the log, with the woman's arm round her. He came down the slope all at once, a lot of him, shouting, and the road men threw gray cloth and the shouting ones burst into smoke wherever it touched. Then a purple light dropped out of the sky, a giant made of bones and fire, and the quiet one was inside it.
 
 "Wait," the woman whispered in her ear. "Wait. Stay down."
 
-Suzu stayed down. She watched the tall man cut the purple giant's spear in half. She watched the bones go grey and crumble away to nothing in the smoke.
+Suzu stayed down. She watched the tall man cut the purple giant's spear in half. She watched the bones go gray and crumble away to nothing in the smoke.
 
 She watched the loud one and the quiet one put the giant away and come in small and fast, side by side, and she thought, *they're winning*, right up until the tall man reached back and caught the woman by the collar.
 
@@ -74,7 +74,7 @@ Now the loud one was standing in the embers with his sleeve cut off, breathing h
 
 The tall man's sword was touching the woman's throat.
 
-Suzu could see the grey from where she stood. It came out from under the edge of the blade in a thin line, like a crack spreading in a pond, and every time the woman breathed it spread a little further. The woman had her eyes shut.
+Suzu could see the gray from where she stood. It came out from under the edge of the blade in a thin line, like a crack spreading in a pond, and every time the woman breathed it spread a little further. The woman had her eyes shut.
 
 She hadn't squeezed twice. Her hand had just let go.
 
@@ -90,7 +90,7 @@ Sasuke's left eye was red. Suzu could see rings in it turning, slow, the way wat
 
 Sasuke didn't shut it.
 
-The grey spread.
+The gray spread.
 
 ---
 
@@ -118,7 +118,7 @@ The air between the blade and the woman's throat went white.
 
 It happened so fast that afterward nobody agreed on what they'd seen. Suzu saw it best, because it came out of her.
 
-A sheet of ice, thin as a fingernail, slid between the sword's edge and the woman's skin. It was there and then it was thicker, and then it was a block, clear and blue-white, and the blade was inside it. The grey line on the woman's throat stopped spreading.
+A sheet of ice, thin as a fingernail, slid between the sword's edge and the woman's skin. It was there and then it was thicker, and then it was a block, clear and blue-white, and the blade was inside it. The gray line on the woman's throat stopped spreading.
 
 The tall man pulled.
 
@@ -164,13 +164,13 @@ Kenzō went.
 
 ---
 
-The woman was on her knees beside the log. Karin was with her, hands at the grey line on her throat. The collar was still on. The woman hadn't looked at Karin once. She was looking at Suzu.
+The woman was on her knees beside the log. Karin was with her, hands at the gray line on her throat. The collar was still on. The woman hadn't looked at Karin once. She was looking at Suzu.
 
 "Hyōton," she said.
 
 Suzu had never heard the word.
 
-"Ice Release." The woman's voice was hoarse, and it shook, and Suzu had never once heard it shake all day. "Cold water is one thing. This is ice, made new. Out of nothing but what's in you." She swallowed against the grey line. "That's our clan's. That's ours."
+"Ice Release." The woman's voice was hoarse, and it shook, and Suzu had never once heard it shake all day. "Cold water is one thing. This is ice, made new. Out of nothing but what's in you." She swallowed against the gray line. "That's our clan's. That's ours."
 
 Suzu stared at her.
 

@@ -14,7 +14,7 @@ Two weeks out from Suna, she tried once more.
 
 They topped the last hill in early afternoon, and the column bunched up behind him and went quiet.
 
-Everyone had described the land's western boundary as a dry gully, rocks and thornbush, something a child could hop across in summer. The thaw had found it first. Snowmelt had poured off the northern hills in one push, and now the gully was a brown river two hundred paces wide, shouldering grey slabs of ice along as if they weighed nothing.
+Everyone had described the land's western boundary as a dry gully, rocks and thornbush, something a child could hop across in summer. The thaw had found it first. Snowmelt had poured off the northern hills in one push, and now the gully was a brown river two hundred paces wide, shouldering gray slabs of ice along as if they weighed nothing.
 
 The far bank was crowded. A few hundred people stood along the waterline. Gaara picked them out one at a time.
 
@@ -28,7 +28,7 @@ Then he spread his fingers, and the sand rose.
 
 ---
 
-It poured from the gourd, lifted off the bank, shook loose from the hems and hoods of four hundred travellers, and ran out across the flood in a flat grey band that stiffened as it went. A cart's width. Two hundred paces long. Brown water slapped at its edges and found no gap.
+It poured from the gourd, lifted off the bank, shook loose from the hems and hoods of four hundred travellers, and ran out across the flood in a flat gray band that stiffened as it went. A cart's width. Two hundred paces long. Brown water slapped at its edges and found no gap.
 
 "Walk," Gaara said. "Keep moving. Eyes on the far side."
 
@@ -38,7 +38,7 @@ The first carts were past the middle when he heard it.
 
 Upstream, beyond the bend, the ice had jammed in some narrow place and backed the river up behind it. Now the jam broke all at once.
 
-A grinding thunder came round the bend ahead of it. Then the thing itself: a moving wall of broken slabs higher than a roof, rolling end over end in the brown water, aimed at the centre of the road where a cart packed with children had just reached the deepest stretch.
+A grinding thunder came round the bend ahead of it. Then the thing itself: a moving wall of broken slabs higher than a roof, rolling end over end in the brown water, aimed at the center of the road where a cart packed with children had just reached the deepest stretch.
 
 He could keep the road. He couldn't keep the road and stop that too.
 

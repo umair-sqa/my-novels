@@ -20,7 +20,7 @@ Two of the land's three judges were home that night. The third was asleep in a s
 
 Kenzō came first, in his coat with his hair still flat on one side. Okabe came second, fully dressed, with his ink stone in a cloth under his arm. Mori Tetsu came last, from the far end of the bench house where Iron's magistrates slept, and he had a pen behind his ear before he sat down.
 
-The clone told it plainly. Kurogane's hundred under red banners. Cloud's sixty across the snow. Two men in the thorn with a white sheet over them, twelve tags, and the cloak. A grey coat who had paid them on the Iron road and then gone somewhere nobody could feel him.
+The clone told it plainly. Kurogane's hundred under red banners. Cloud's sixty across the snow. Two men in the thorn with a white sheet over them, twelve tags, and the cloak. A gray coat who had paid them on the Iron road and then gone somewhere nobody could feel him.
 
 When he got to the banners Tane set her cup down.
 
@@ -168,7 +168,7 @@ Then he put a hand on the hilt at his hip. Every man in his front rank tensed. S
 
 He didn't draw it. He unbuckled the whole sword, scabbard and all, and held it across both palms.
 
-"This came off a cart from the Iron road," he said. "From the man in the grey coat. I took it. I gave his steel to my men and told them it would keep them alive." His mouth worked. "I'll give this up. To the king. When he walks back over that stone and looks at me, I'll put it in his hands and nobody else's."
+"This came off a cart from the Iron road," he said. "From the man in the gray coat. I took it. I gave his steel to my men and told them it would keep them alive." His mouth worked. "I'll give this up. To the king. When he walks back over that stone and looks at me, I'll put it in his hands and nobody else's."
 
 "The court can take it," said Kenzō.
 

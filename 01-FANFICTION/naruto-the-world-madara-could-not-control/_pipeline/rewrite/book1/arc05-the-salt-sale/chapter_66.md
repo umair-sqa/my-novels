@@ -138,7 +138,7 @@ Across the deck, Kurotsuchi climbed up out of the hold coated in white dust to t
 
 ---
 
-The sun came up grey, low on the water, with no warmth in it.
+The sun came up gray, low on the water, with no warmth in it.
 
 A salt boat brought Shikamaru and Sai out from the cliff at first light. Sai went straight to the stern and stood over the patched hull for a long time without a word, his hand flat on the rail.
 
@@ -198,13 +198,13 @@ Sasuke went through it slowly, start to finish, and a second time. He creased it
 
 ---
 
-They brought the barge in on the evening slack, towed by the salt boats, her patched hull riding low. The shingle bank below the salt flats came out of the dusk grey and long, with a single house standing on it, half built.
+They brought the barge in on the evening slack, towed by the salt boats, her patched hull riding low. The shingle bank below the salt flats came out of the dusk gray and long, with a single house standing on it, half built.
 
 Beside Naruto, Sasuke went still at the rail. He kept his good eye on that house until the hull touched stone.
 
 There were people waiting on the stones.
 
-A score of them, in Mist's grey coastal coats, standing in two lines where the stones met the water. Two cutters lay drawn up on the beach behind them. Their captain stood out front with his arms folded.
+A score of them, in Mist's gray coastal coats, standing in two lines where the stones met the water. Two cutters lay drawn up on the beach behind them. Their captain stood out front with his arms folded.
 
 Funayama made a small sound in his throat.
 

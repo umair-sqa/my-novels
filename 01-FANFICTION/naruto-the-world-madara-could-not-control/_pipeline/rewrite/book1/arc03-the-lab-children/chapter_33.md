@@ -154,7 +154,7 @@ Mei studied him. Then she laughed once, short and warm.
 
 Nobody knocked. The door simply swung in.
 
-Funayama filled most of it, broad and grey and soft-spoken as drizzle. Two councillors followed at his shoulder, and a hunter-nin captain in a white mask came last and stopped just inside the frame. Funayama dipped his head to Mei. The envoy might have been a coat stand.
+Funayama filled most of it, broad and gray and soft-spoken as drizzle. Two councillors followed at his shoulder, and a hunter-nin captain in a white mask came last and stopped just inside the frame. Funayama dipped his head to Mei. The envoy might have been a coat stand.
 
 "Forgive the interruption. I hear the treaty land asks to bring a party onto our coast." He laced his soft fingers. "Our own envoy is already on the road under that very mandate. He carries Kiri's petition for the little Yuki girl. A second party under a foreign flag, on Mist shore, would muddy that petition past cleaning."
 

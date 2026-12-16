@@ -60,7 +60,7 @@ Hōjō came back the next night. And the one after.
 
 Hōjō turned his bowl in his hands.
 
-"Twenty-six years in grey," he said. "Two Raikage. If a hundred of their men had marched over a border, either of them would have been there by dark, roaring." He blew on his tea. "This one sits and writes."
+"Twenty-six years in gray," he said. "Two Raikage. If a hundred of their men had marched over a border, either of them would have been there by dark, roaring." He blew on his tea. "This one sits and writes."
 
 "They're not his men," said the envoy. "That's sort of the point. Ask him. He'll tell you for an hour."
 
@@ -76,7 +76,7 @@ Sasuke listened to them standing up, at the window.
 
 On the first evening, after the first slip, he'd asked the hawk-master for paper. He wrote five words, standing, without sitting down to do it, and handed the slip over unfolded. Minato had been near enough to read it. He'd glanced at it, and then at Sasuke's face, and said nothing, and later Sasuke saw him at the far end of the corridor, smiling at a wall.
 
-On the second evening Darui laid the first report from the field flat at the table's centre, where all five villages could see it, and set his finger on one line.
+On the second evening Darui laid the first report from the field flat at the table's center, where all five villages could see it, and set his finger on one line.
 
 "A hundred men," he said, "from the Charter land. Armed, under that crest." He didn't look at Sasuke. "Over the stone, onto Rivers ground, facing my captain. That's a march. Everything Cloud came here afraid of. All of it, right there."
 
@@ -116,7 +116,7 @@ The fisherman, the one the land called its judge.
 
 The Grass line saw a moment later, and a ripple went down it, and men who'd been crouched at their fires stood up. A week unshaven, all of them. Their steel lay grounded in the snow, where Tane had told them to put it.
 
-The envoy didn't get up. He sat at the centre of the snow with the fox's light round him gone thin and patchy, like a lamp nearly out of oil, and he lifted one hand and grinned and stayed where he was. Hōjō suspected his legs had stopped taking orders around the sixth day.
+The envoy didn't get up. He sat at the center of the snow with the fox's light round him gone thin and patchy, like a lamp nearly out of oil, and he lifted one hand and grinned and stayed where he was. Hōjō suspected his legs had stopped taking orders around the sixth day.
 
 The king walked out onto the snow.
 
@@ -142,13 +142,13 @@ Then he turned to his sixty and raised one hand, palm flat. Behind him, sixty bl
 
 Kurogane walked out from among his men by himself.
 
-He carried the grey coat's sword flat across both hands. He walked straight to the king, knelt in the snow, and lifted it.
+He carried the gray coat's sword flat across both hands. He walked straight to the king, knelt in the snow, and lifted it.
 
 "To you," he said. His voice had gone to gravel. "To nobody else."
 
 The king took it.
 
-He held it a moment, weighing it. Hōjō saw his eyes go down the scabbard, to the plain grey wrapping on the hilt, Iron road steel, the kind that came off a cart. Something moved in his jaw.
+He held it a moment, weighing it. Hōjō saw his eyes go down the scabbard, to the plain gray wrapping on the hilt, Iron road steel, the kind that came off a cart. Something moved in his jaw.
 
 Then he turned round, in front of both companies, and the envoy, and Tane in her apron, and Akane with her hand near her belt, and held the sword out to the old fisherman with the court's seal pinned to his coat.
 

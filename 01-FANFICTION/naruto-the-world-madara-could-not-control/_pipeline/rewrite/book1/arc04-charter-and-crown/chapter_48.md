@@ -4,7 +4,7 @@
 
 Koharu lasted one day in the palanquin.
 
-On the second morning she came out of the inn at the foot of the pass with her travelling cloak buttoned to the chin, walked past the four bearers without a word, and held out her hand to the stable boy for the reins of the grey mare.
+On the second morning she came out of the inn at the foot of the pass with her travelling cloak buttoned to the chin, walked past the four bearers without a word, and held out her hand to the stable boy for the reins of the gray mare.
 
 "Elder," Naruto said. "It's sixty miles of switchbacks."
 
@@ -12,7 +12,7 @@ On the second morning she came out of the inn at the foot of the pass with her t
 
 The bearers looked at each other. Naruto waved them back toward the Leaf with the empty box and a note for his father, and got on his own horse, which he hated.
 
-They rode north into the snow line. The pines thinned. The road narrowed to a shelf cut into grey stone, with a drop on the left that Naruto stopped looking at after the first hour.
+They rode north into the snow line. The pines thinned. The road narrowed to a shelf cut into gray stone, with a drop on the left that Naruto stopped looking at after the first hour.
 
 Sai had gone ahead before dawn. His ink sparrow still sat on the handler's shoulder somewhere up this road, small as a thumbprint, and Sai followed it up the mountain like a man reeling in a line.
 

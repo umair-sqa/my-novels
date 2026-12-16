@@ -28,7 +28,7 @@ Sasuke ran toward the quiet.
 
 He came out on top of a rock face as the light went.
 
-Below him was a hollow, bowl-shaped, with an old charcoal pit black in the middle and a small fire beside it. Two men in patched coats by the fire. A woman on a log in an iron collar, grey streak at her temple. Beside her, in a nightgown and a man's coat, Suzu.
+Below him was a hollow, bowl-shaped, with an old charcoal pit black in the middle and a small fire beside it. Two men in patched coats by the fire. A woman on a log in an iron collar, gray streak at her temple. Beside her, in a nightgown and a man's coat, Suzu.
 
 And across the fire, rising to his feet with a long bare blade in his hand, a tall man in a hood.
 
@@ -44,7 +44,7 @@ Naruto stopped on the floor of the hollow, twenty paces from the fire.
 
 "Both."
 
-The tall man smiled. He had a lean, ordinary face, clean-shaven, a little tired, the face of a man who'd sell you a horse at a fair price. The blade in his hand was as long as Naruto was tall, single-edged, grey as old ice. It made no sound at all when he turned it. The firelight went into it and didn't come out.
+The tall man smiled. He had a lean, ordinary face, clean-shaven, a little tired, the face of a man who'd sell you a horse at a fair price. The blade in his hand was as long as Naruto was tall, single-edged, gray as old ice. It made no sound at all when he turned it. The firelight went into it and didn't come out.
 
 "I'll make you an offer," he said.
 
@@ -106,7 +106,7 @@ He came up and lit the Susanoo's ribs round himself, just the ribs, small and ti
 
 The tall man cut them.
 
-The blade went into the violet bone and stuck there for a heartbeat. Sasuke felt it drink. A slow pull, out of the ribs and up the blade, and the violet went grey where the steel touched it, the same flat grey he'd seen round Ishi's wound on Fuyu's bed. Then the rib cracked and fell apart into nothing.
+The blade went into the violet bone and stuck there for a heartbeat. Sasuke felt it drink. A slow pull, out of the ribs and up the blade, and the violet went gray where the steel touched it, the same flat gray he'd seen round Ishi's wound on Fuyu's bed. Then the rib cracked and fell apart into nothing.
 
 The tall man stepped back and smiled at the blade.
 
@@ -192,7 +192,7 @@ Away from both of them. He spun out of the gap between them like a door swinging
 
 The long blade came round in a flat arc and stopped.
 
-It stopped against the ice-maker's throat, just above the iron collar, so close that Sasuke saw the grey begin. A thread of it, hair-fine, spreading out from where the edge touched her skin.
+It stopped against the ice-maker's throat, just above the iron collar, so close that Sasuke saw the gray begin. A thread of it, hair-fine, spreading out from where the edge touched her skin.
 
 She stayed still and silent. Her scarred hand was still in Suzu's, and Suzu's knuckles had gone white around it.
 
@@ -208,6 +208,6 @@ Sasuke stood very still, both hands empty.
 
 He didn't shut the eye.
 
-The grey on the ice-maker's throat spread another hair. She closed her eyes.
+The gray on the ice-maker's throat spread another hair. She closed her eyes.
 
 And Suzu let go of her hand, and stood up.

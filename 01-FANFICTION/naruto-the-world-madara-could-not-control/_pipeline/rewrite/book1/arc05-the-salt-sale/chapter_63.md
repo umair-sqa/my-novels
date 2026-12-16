@@ -2,7 +2,7 @@
 
 *Late March. The Water coast.*
 
-The town was a scatter of grey roofs on a spit of shingle under the cliffs, with drying racks for fish on every flat surface and the smell of brine thick enough to taste. Everyone who'd arrived that week claimed to be there for the fish.
+The town was a scatter of gray roofs on a spit of shingle under the cliffs, with drying racks for fish on every flat surface and the smell of brine thick enough to taste. Everyone who'd arrived that week claimed to be there for the fish.
 
 Sasuke came down the cliff path at dusk. Chōjūrō was waiting at the bottom, alone, sword on his back, holding a folded paper out in front of him with both hands.
 
@@ -22,13 +22,13 @@ He hesitated, then added, lower, "The man behind Funayama's chair. The one with 
 
 The town had one decent inn, and every party had rooms in it, and no one was admitting to anything.
 
-Cloud had the top floor. At supper four grey coats took the corner table and ate fish as if it were paperwork. The tall one at the head of the table sat very loose and very still, heavy-lidded, a man who could move fast if he thought it worth the bother. Darui. Sasuke remembered him from Iron, from the day the ceiling came down, and he remembered black lightning.
+Cloud had the top floor. At supper four gray coats took the corner table and ate fish as if it were paperwork. The tall one at the head of the table sat very loose and very still, heavy-lidded, a man who could move fast if he thought it worth the bother. Darui. Sasuke remembered him from Iron, from the day the ceiling came down, and he remembered black lightning.
 
 Toki sat beside him with his notebook open by his bowl. He caught Sasuke's eye, flushed, and bent over his fish.
 
 Darui held Sasuke's gaze across the room for exactly as long as manners asked. Then he went back to his supper.
 
-Mist had the back rooms over the water. Funayama came down late, big and grey and soft-spoken, and gave Sasuke a bow so correct it could have been measured with a ruler. He sat with his back to the wall. Behind his chair, standing, was the tall man from the far spit, hood up, the long canvas bundle still tied across his shoulders.
+Mist had the back rooms over the water. Funayama came down late, big and gray and soft-spoken, and gave Sasuke a bow so correct it could have been measured with a ruler. He sat with his back to the wall. Behind his chair, standing, was the tall man from the far spit, hood up, the long canvas bundle still tied across his shoulders.
 
 At a small table near the fire, by himself, sat a man of no particular age in good plain wool. His hands were very clean.
 
@@ -50,7 +50,7 @@ The crunch of her sandals carried down the beach well before she reached him; sh
 
 "Why you?"
 
-"Because I'm following somebody too." She held her hands up in the dark, palms toward him, and turned them over. "Konoha's grey book says *fitted* on every other line for forty years. That's work, done by a pair of hands. Very good hands. Somebody who knew the right salt to keep a thing alive on the road and the right silk to close it with."
+"Because I'm following somebody too." She held her hands up in the dark, palms toward him, and turned them over. "Konoha's gray book says *fitted* on every other line for forty years. That's work, done by a pair of hands. Very good hands. Somebody who knew the right salt to keep a thing alive on the road and the right silk to close it with."
 
 Her hands went back into her lap. "The apothecary behind the fish market has sold one preserving salt and one grade of silk to the same house since before I was born. Twenty-two years of slips, one buyer. The house physician." She tilted her head toward him. "He sails with the barge. He never misses a sale."
 
@@ -158,7 +158,7 @@ The man in plain wool and his three porters stepped down into theirs as easily a
 
 Sasuke went last, alone. Tane's letter for the land had gone ahead of him: the court would bid for no one's name at any price, and its keeper would come anyway. Kanoe's answer had arrived the next day. A boat would be sent.
 
-He rode in its stern with his sword laid across his thighs. The town dwindled to a handful of lamps, and then the cliffs swallowed those. Beneath the hull the water darkened from shallow grey to a black that breathed cold up through the planks.
+He rode in its stern with his sword laid across his thighs. The town dwindled to a handful of lamps, and then the cliffs swallowed those. Beneath the hull the water darkened from shallow gray to a black that breathed cold up through the planks.
 
 Past the last headland the oarsman shipped his blades, let them drift, and broke his silence once.
 
@@ -180,7 +180,7 @@ She had greeted each party at the rail. From the boat he had seen the shape of i
 
 "You sent a boat."
 
-"Boats can go back empty." Her eyes travelled from his boots to his face, measuring, exactly as they had on the far spit in January. "Every other guest tonight is here with a purse. Yours is the one price I never managed to read."
+"Boats can go back empty." Her eyes traveled from his boots to his face, measuring, exactly as they had on the far spit in January. "Every other guest tonight is here with a purse. Yours is the one price I never managed to read."
 
 She stepped aside. Through the open deckhouse door he could see a long table, a sealed iron chest at its head, and around it five villages' envoys and one man in wool, every head swinging round to him.
 

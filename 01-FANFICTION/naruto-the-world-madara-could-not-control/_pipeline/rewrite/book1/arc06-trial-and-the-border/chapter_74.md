@@ -106,7 +106,7 @@ The long field was white under a thin moon, every stalk of stubble furred and gl
 
 Beyond the ditch, in a pale mist that hung waist-deep over the old road, stood a woman.
 
-Grey streak at her temple. Hands tied in front of her with a rope that ran back into the dark. She was humming with her eyes closed, and with every long note the mist around her thickened and the frost crept further over the field toward the girl.
+Gray streak at her temple. Hands tied in front of her with a rope that ran back into the dark. She was humming with her eyes closed, and with every long note the mist around her thickened and the frost crept further over the field toward the girl.
 
 "Suzu!" Karin screamed.
 
@@ -124,7 +124,7 @@ Out of the mist behind the ice-maker stepped a tall man in a hood, a canvas bund
 
 ---
 
-He moved without hurry. That was the worst of it, afterward. He didn't run. He stepped over the ditch, drew a hand's length of grey blade out of the canvas, and swept it at Mina in the same easy movement a farmer uses to clear nettles.
+He moved without hurry. That was the worst of it, afterward. He didn't run. He stepped over the ditch, drew a hand's length of gray blade out of the canvas, and swept it at Mina in the same easy movement a farmer uses to clear nettles.
 
 Mina was seven. She was holding Suzu's hand. She didn't let go.
 
@@ -142,7 +142,7 @@ Karin reached Mina and went down on her knees.
 
 The cut was shallow. That was the first thing. A child's arm, a child's ribs, and the blade had barely kissed them.
 
-The second thing was the grey. It was spreading from the edges of the cut as she watched, flat and dull, a stain soaking outward through clean skin. Mina's chakra was small, as children's are, and it was draining out of the wound faster than Karin had ever felt anything drain.
+The second thing was the gray. It was spreading from the edges of the cut as she watched, flat and dull, a stain soaking outward through clean skin. Mina's chakra was small, as children's are, and it was draining out of the wound faster than Karin had ever felt anything drain.
 
 The man at the stone was a grown man, and his cut had taken days to hurt him. This was on a girl who weighed less than a sack of rice.
 
@@ -158,11 +158,11 @@ Mina's lip trembled. "You'll be cross."
 
 Mina bit.
 
-Karin poured herself into the bite. She shut her eyes and let it go, all of it, everything she had, into the small hot mouth on her arm. She felt the grey hesitate. She felt it stop spreading. She felt it, slowly, give back a finger's width of skin.
+Karin poured herself into the bite. She shut her eyes and let it go, all of it, everything she had, into the small hot mouth on her arm. She felt the gray hesitate. She felt it stop spreading. She felt it, slowly, give back a finger's width of skin.
 
 Somewhere above her, metal rang. A man grunted. Someone fell.
 
-She kept her eyes shut. The edges of the world were going grey, and the cold had got into her knees through the frost, and her arm was a long bright ache from wrist to shoulder. She held on.
+She kept her eyes shut. The edges of the world were going gray, and the cold had got into her knees through the frost, and her arm was a long bright ache from wrist to shoulder. She held on.
 
 Mina's breath came quick and shallow against her skin, then less quick. Then, at last, a long shaky sigh, the sound a child makes when she has finished crying and is about to fall asleep.
 
@@ -188,7 +188,7 @@ The mist thinned and lay down and was gone, and the old road was empty under the
 
 ---
 
-Kenzō came up the field at a stumbling run with blood down one side of his face and both boys behind him, alive. He stopped when he saw Mina, and went down on one knee beside her, and put his big shaking hand very gently on her hair. She was asleep. The grey round the cut had stopped where Karin had stopped it.
+Kenzō came up the field at a stumbling run with blood down one side of his face and both boys behind him, alive. He stopped when he saw Mina, and went down on one knee beside her, and put his big shaking hand very gently on her hair. She was asleep. The gray round the cut had stopped where Karin had stopped it.
 
 He stood up again slowly. Then he saw the woman, standing in the long field with her palm still raised.
 

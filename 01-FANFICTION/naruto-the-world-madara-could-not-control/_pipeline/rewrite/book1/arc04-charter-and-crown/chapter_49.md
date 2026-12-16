@@ -112,7 +112,7 @@ The old man himself sat motionless.
 
 Slowly, the great hand closed into a fist.
 
-Then Sasuke released it. It vanished between one breath and the next, and the snow light came back grey across the papers.
+Then Sasuke released it. It vanished between one breath and the next, and the snow light came back gray across the papers.
 
 He stayed on his feet, steady. His eyes, when the hall could see them again, were dark and clear, and nothing ran from them. His breathing hadn't changed.
 
@@ -162,13 +162,13 @@ Someone flung the rear door open.
 
 Three samurai came in, the last two carrying a man by the arms. Sasuke knew him at once.
 
-It was Shinjirō, the courier, who had been a dead man in the Leaf's books for eleven years and then nobody's man at all since the Hokage signed his discharge. His lips were grey. His legs had stopped working somewhere on the pass, and he was trying to talk before anyone had let him into the room.
+It was Shinjirō, the courier, who had been a dead man in the Leaf's books for eleven years and then nobody's man at all since the Hokage signed his discharge. His lips were gray. His legs had stopped working somewhere on the pass, and he was trying to talk before anyone had let him into the room.
 
 "King," he said. "The captain."
 
 Sasuke reached him before the samurai had loosened their grip.
 
-"Kurogane's marching," Shinjirō said. The words came out in pieces, with breath between them. "Three days ago. A hundred with him. The man in the grey coat brought steel, spearheads, swords. The captain said the talks would sign away the land's only shield while sixty of Cloud's sat on our step. Said the road needed holding, and he'd hold it." He dragged in air.
+"Kurogane's marching," Shinjirō said. The words came out in pieces, with breath between them. "Three days ago. A hundred with him. The man in the gray coat brought steel, spearheads, swords. The captain said the talks would sign away the land's only shield while sixty of Cloud's sat on our step. Said the road needed holding, and he'd hold it." He dragged in air.
 
 "They crossed the stone. Rivers side. Toward Cloud's camp. I ran."
 
@@ -184,7 +184,7 @@ Darui pulled a hawk slip from his case and wrote on it fast, in a cramped hand. 
 
 "I'm telling Hōjō to hold," Darui said. "Hold unless he's fired on. That's the best I can do from here." He held the slip up between two fingers. "You could be there before my hawk. You know it. I know it. Everybody at this table knows it."
 
-Darui was right. Sasuke felt the whole flight waiting behind his eyes: the armor rising, the wings opening, a long violet line across the southern sky, the border by dusk. A hundred of his own people with steel in their hands, sixty of Cloud's, and somewhere between them a man in a grey coat who wanted exactly this.
+Darui was right. Sasuke felt the whole flight waiting behind his eyes: the armor rising, the wings opening, a long violet line across the southern sky, the border by dusk. A hundred of his own people with steel in their hands, sixty of Cloud's, and somewhere between them a man in a gray coat who wanted exactly this.
 
 With Shinjirō's weight on his arm, he let every piece of it run through him.
 
