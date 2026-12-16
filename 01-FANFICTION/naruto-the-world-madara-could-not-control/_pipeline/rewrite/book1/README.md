@@ -30,6 +30,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 11 | Road South | Sasuke | `arc02-founding/chapter_11.md` |
 | 12 | White | Hibiki | `arc02-founding/chapter_12.md` |
 | 13 | Two Days Out | Karin | `arc02-founding/chapter_13.md` |
+| 14 | Court of Borrowed Chairs | Sasuke | `arc02-founding/chapter_14.md` |
 
 ## Inside each arc folder
 
