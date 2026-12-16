@@ -4,7 +4,7 @@
 
 The waterfall at the head of the ravine had stopped falling years ago, and nobody had told the moss.
 
-It still grew in a long green beard down the dry cliff, around a dark mouth in the rock. Two Hyūga sat on a boulder below it with a flask between them, The alliance had set them there when the war ended, to keep a record of every visitor. One of them noted Sasuke's arrival in a little book. The other poured tea.
+It still grew in a long green beard down the dry cliff, around a dark mouth in the rock. Two Hyūga sat on a boulder below it with a flask between them. The alliance had set them there when the war ended, to keep a record of every visitor. One of them noted Sasuke's arrival in a little book. The other poured tea.
 
 "Nobody's stopping us," Suigetsu said.
 
@@ -192,7 +192,7 @@ Then he was gone down the dry streambed, quick, so nobody got a good look at him
 
 ---
 
-In the morning Orochimaru sat them down at his table again, under the same lamp. He held the mandate up to the lamp and read the struck-through line twice, turning the paper in his fingers.
+In the morning Orochimaru sat them down at his table again, under the same lamp. He held the mandate up to the flame and read the struck-through line twice, turning the paper in his fingers.
 
 "Someone fought for this," he murmured. "How *touching*." He set it down. "Very well. One conversation bought one address. I keep my word when it amuses me."
 

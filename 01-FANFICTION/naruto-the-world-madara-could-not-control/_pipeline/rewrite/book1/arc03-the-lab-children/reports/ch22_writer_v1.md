@@ -1,5 +1,5 @@
 # Chapter 22, writer report (draft v1)
-File: arc03-the-lab-children/chapter_22.md · SHA-256: 1186cffcca3af3d4fabe6af19fdc35d928ce9d64cf302140e3402f16c4b17d15 · Words: 2051 · Date: 2026-12-16
+File: arc03-the-lab-children/chapter_22.md · SHA-256: 8bdcf0f41504ec884ac8cefb3a2652a5eb6d3b780eb0865bdbbcabbf57e87162 · Words: 2051 · Date: 2026-12-16
 Plan: plans/ch22_plan.md. Source: old 07-CHAPTERS ch18 (rewritten; no seven-word runs kept).
 
 ## What happens
