@@ -1,0 +1,3 @@
+What happens: Kenzō POV, 1 July. Dawn at the stone, practice yard with Hayato and the yard master, then a common-store nanny vs beans dispute at the bench. Evening: tally scratches on doorframes and an empty chalk circle on the bench-house door; nobody saw who. Hook: Rain ferry fisherman wakes screaming with a faint ring burned into his palm.
+Added: brown nanny on a short lead (goat dispute staging); lost sandal hung on the stone's stick; Hisame's step hitch at the chalk (sets up ch97 without naming debts).
+Check: verdict PASS, 2106 words, sha256 ec141a61fc83f35d11b871ed1ab5bd5b26e3b36856f0977f22d23eb7b7e3e7f7.
