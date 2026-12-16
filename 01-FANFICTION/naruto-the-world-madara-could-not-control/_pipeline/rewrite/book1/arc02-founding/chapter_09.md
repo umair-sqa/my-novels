@@ -1,0 +1,203 @@
+# Chapter 9: Item Two
+
+*June. The fourth day after the war.*
+
+The alliance tent had been a field hospital until yesterday, and it still smelled like one.
+
+Somebody had dragged in every chair left standing on the plain, and every one was different: camp stools, a bench, a carved seat from some lord's tent, three crates and a wheelbarrow turned on its end.
+
+The five Kage seats at the front were real chairs, with backs, and one of them was empty. Darui sat on a crate beside the empty one with his elbows on his knees, looking like a man who'd been told to keep it warm and had decided not to.
+
+Naruto sat at the back on an upturned bucket. Sasuke stood beside him, because Sasuke wouldn't sit on a bucket.
+
+Getting in had taken a while. People kept stopping to stare at Sasuke, and Naruto had braced for the usual kind of staring, the kind he remembered from Konoha after Sasuke left. Cold. Sideways. The kind that said traitor without saying it.
+
+It was a different kind now.
+
+A big Mist jōnin with a scarred chin had stepped back out of the doorway to let them through.
+
+A Sand girl with her arm in a sling had given Sasuke a stiff little nod, as if she wasn't sure she was allowed to. Two Stone ninja by the water barrel had stopped talking, and then, after he passed, started again, low and fast, and one of them had glanced back over her shoulder with something that looked almost like curiosity.
+
+Only the Konoha elders, seated near the front, had watched him the old way.
+
+Sasuke had walked through all of it without turning his head. But Naruto had seen his shoulders. They'd gone stiff at the Mist jōnin, and stayed stiff the whole way.
+
+At a folding table up front, a clerk from Cloud unrolled his agenda. He was a narrow, careful man with a beautiful reading voice, and he guarded that agenda like Naruto's old landlord used to guard the rent book.
+
+"Day four," the clerk read. "Item one. The tailed beasts."
+
+He looked up over his spectacles.
+
+"Since nobody present can catch them, and nobody present is volunteering to try, item one is closed."
+
+A ripple of tired laughter went round the tent. Naruto felt Kurama, deep down, give a satisfied snort.
+
+"Item two." The clerk's voice changed. "The terms set by Uchiha Madara."
+
+The laughing stopped.
+
+---
+
+The old Tsuchikage floated up out of his chair and drifted to the front with a folded paper in his hand.
+
+"I wrote them down myself," Ōnoki said. "While he spoke. I wanted to be certain of every word, since I expect to be arguing about them until I die." He gave the paper to the clerk. "Read it plainly. He didn't decorate it, so neither will we."
+
+The clerk unfolded it. He cleared his throat.
+
+"First. The tailed beasts are free. No village will seal them again."
+
+Over by the Sand delegation, Gaara closed his eyes for a moment. Darui let out a slow breath through his nose. Nobody objected. Naruto suspected nobody dared.
+
+"Second. I will live in the land named below. No one will seek me there."
+
+"Generous," muttered someone from Mist.
+
+"Third. The land is the river country south of the Valley of the End, from the falls to the old road. Fire and Rivers will give it up."
+
+Naruto's stomach dropped.
+
+He knew that river. He had been there once, at twelve, in the rain.
+
+Two stone giants stood over the falls, one on each side, as tall as hills. Hashirama on one bank. Madara on the other. The water roared down between them, white and endless, and on the rocks at the bottom of it, a long time ago, he had lain on his back with a hole in his chest and watched Sasuke walk away.
+
+He turned his head. Sasuke was staring at the clerk, very still.
+
+Of course it was there. Of all the places in the world.
+
+Across the tent, a man in brown silk and a man in gray silk looked at each other. Naruto had seen them all week and never heard either one say a word. The daimyō's envoys. Now both of them winced, at the same moment, in exactly the same way.
+
+"Fourth. The land belongs to no village. It keeps its own law. Anyone may live there."
+
+The clerk paused. He read the next line to himself first. His eyebrows went up.
+
+"Fifth. Its keeper is Uchiha Sasuke."
+
+Every head in the tent turned.
+
+Naruto knew without looking. He knew exactly what Sasuke's face was doing, because it was doing nothing at all, the same nothing it did when something hit him hard.
+
+He looked anyway. Sasuke stood with his arms folded and his chin up, and a muscle jumped once in his jaw.
+
+---
+
+The tent went loud all at once.
+
+One of the Konoha elders was on his feet, the dry one with the bad hip. Sasuke was a Leaf shinobi, he said. The Leaf had a home for him already. The Leaf had made a generous offer only yesterday. With respect to the late enemy, Konoha took no orders about its own people from a man who had tried to end the world.
+
+"He's not late," said Darui.
+
+The elder stopped.
+
+"He's not dead," Darui said again, louder. "That's the problem with all of this. If he were dead, we could ignore him." He jerked his thumb at the empty chair. "The boss would tell you the same, if he were here, and then he'd break the table. An Uchiha with his own ground and his own law. Cloud remembers how the last one went."
+
+"The last one," Ōnoki said dryly, "is the one writing the terms."
+
+He drifted a little higher, which Naruto had learned meant the old man was enjoying himself.
+
+"Every country I ever saw start with one strong man and a good idea," Ōnoki went on, "was run by his grandson's soldiers inside a hundred years. Three of them, I've watched go that way. I don't say it to be cruel, boy." His eyes went past the elders, past the Kage, to the back of the tent. "I say it because I'd like to see yours go differently."
+
+Sasuke's jaw tightened. "I didn't ask for it."
+
+"No," said Ōnoki. "I noticed that. So did he, I expect."
+
+Mei had been sitting very still with one finger against her lips. Now she smiled, and Naruto liked that smile even less than her silence.
+
+"A land with its own law," she said, "for anyone who wants it. Lovely. I'd cry if I had the time." She tipped her head. "Who feeds them? Who builds the walls? Who catches the bandits on that old road? Because I've seen that country from the coast, and there's nothing there but rocks, river and two very large statues."
+
+Nobody answered. Mei let the silence go on just long enough to hurt.
+
+Granny Tsunade hadn't spoken once. Her fingers drummed the arm of her chair, and her mouth was pressed into a flat line. Naruto had known her long enough to read that one. There was something she badly wanted to say, and she was swallowing it on purpose.
+
+Shikamaru, slouched against a tent pole near the Leaf seats with a bandage around his head, raised one lazy hand.
+
+"Clause five doesn't say for how long," he said. "Keeper for a year? For life? Somebody should ask."
+
+"Somebody could ask him," Darui said. "Go ahead. He's in the trees."
+
+Nobody volunteered.
+
+The tent flap opened at the back, letting in a slice of bright noon. Kakashi ducked inside and stayed by the entrance, the way he always did, half in and half out. He had plainly not slept since the moon went white.
+
+"Sorry," he said to the room. "I was sitting with a patient." His eye found Naruto's and held it. "He's awake. He asked me what the terms say."
+
+"What did you tell him?" Tsunade asked.
+
+"That I'd find out," Kakashi said, "and then decide how much of it he's strong enough to hear."
+
+"I'm not mocking," she said gently. "I'm doing him the honor of taking it seriously. Hardly anyone else here will."
+
+---
+
+A voice came from the side of the tent, where the medics stood.
+
+"Who writes it down for people with no clan?"
+
+Sakura was standing there with her burn kit hugged to her chest. Her ears had gone pink. Her voice was steady.
+
+"I asked that yesterday," she said. "There's a girl on my line from Grass whose village is gone. There's about four hundred more like her. Nobody's sending them a box." She looked straight at the back of the tent. "Is this the page for them?"
+
+The room turned again, this time to Sasuke.
+
+Naruto watched him. For a moment Sasuke looked like a man who had braced for a punch from the front and been hit from the side. Then his arms came unfolded.
+
+"If it says anyone," Sasuke said, "then it means anyone. Otherwise it's the old district again, with more walls."
+
+Sakura gave one short nod and stared down at her kit.
+
+Gaara spoke into the quiet. "There are people from Grass in our camp too. And Rain. And Waterfall. They took the war from both sides." His pale eyes moved to Sasuke. "If they came, would they count as anyone?"
+
+"Yes."
+
+"Then Suna will honor these terms," said Gaara, and folded his hands.
+
+Naruto grinned. He couldn't help it. He leaned over toward Sasuke.
+
+"See? That's two. You've got Gaara and you've got Sakura. That's basically a country."
+
+"Shut up," said Sasuke, but not as hard as usual.
+
+Darui rubbed the back of his neck. He looked at the empty chair beside him, then at Sasuke, then at Gaara.
+
+"Cloud's not saying yes," he said finally. "Put that down. But Cloud's not saying no either. We wait till the boss gets a look at it." He sighed. "He's going to break the table."
+
+---
+
+Up front, the clerk had kept reading to himself while the room argued. He'd gone a little pale.
+
+"There is a sixth," he said.
+
+Ōnoki nodded. "Read it."
+
+The tent quieted again, slowly, a field going still before rain.
+
+"Sixth," the clerk read. "The keeper holds no seat in any hidden village, so long as he holds the land."
+
+Naruto's grin stopped.
+
+"And if the land leaves his hand, by his choice or by yours, these terms end." The clerk swallowed. "And I return."
+
+Nobody spoke. Somewhere outside, a cook was banging a pot, very far away.
+
+No seat in any hidden village.
+
+Naruto heard it twice, once with his ears and once somewhere lower down, the second time in Sasuke's voice. The Sasuke from before the moon went red, the one who'd walked onto the battlefield with his Susanoo blazing and told all of them, in front of everyone, what he was going to be.
+
+*I'll become Hokage.*
+
+He turned on the bucket.
+
+Sasuke hadn't moved. He stood with his arms at his sides, looking at the paper in the clerk's hand as if he could burn it from there. His left hand had closed. The crescent in it would be pressing into his fingers.
+
+"Sasuke," Naruto said.
+
+Sasuke didn't answer.
+
+Around them the tent had started to move again. Chairs scraped. Somebody laughed too loudly at nothing. Over by the Leaf seats, the dry elder was leaning in to whisper to the other one, and both of them kept glancing toward the back of the tent with their faces carefully arranged.
+
+They'd heard it too. Naruto could see it on them. An Uchiha who could never sit in the Hokage's chair. Some of them, he realized, were relieved.
+
+Something hot climbed up his throat. He stood up off the bucket.
+
+At the front of the tent, the Fire envoy stood up, smoothing his brown silk.
+
+"We ask the chair," he said, "for a recess until tomorrow."
