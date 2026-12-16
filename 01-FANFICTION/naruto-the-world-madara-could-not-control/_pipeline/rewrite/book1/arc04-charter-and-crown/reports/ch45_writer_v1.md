@@ -1,5 +1,5 @@
 # Chapter 45, writer report (draft v1)
-File: arc04-charter-and-crown/chapter_45.md · SHA-256: 589aa5fa4641c1de9b712cadf5c26eb1b27c29a7aa0298e83862e6d76238d714 · Words: 2,040 · Date: 2026-12-16
+File: arc04-charter-and-crown/chapter_45.md · SHA-256: add10c11b6b27ad647c33bdb6446598b6000d39dce06d998ef5595bb72a59c7d · Words: 2,049 · Date: 2026-12-16
 Continues from: chapter 44. Plan: plans/ch45_plan.md. Source: old chapter 40 (Two Reports), middle part, reworked because Hatoji already confessed in ch39.
 
 ## What happens
@@ -20,4 +20,4 @@ Opens on a court ruling (dialogue). Four sections, four POVs (Ukai's room, Sasuk
 - The forged report was written in the council clerk's hand.
 
 ## Checks
-Prose gate PASS, 2,040 words.
+Prose gate PASS, 2,049 words.

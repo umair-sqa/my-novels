@@ -70,9 +70,9 @@ Naruto read Hōjō's report a week later, in the narrow guest room the tower kep
 
 It came in Cloud's courier bag and went through the joint envoy's channel, which meant through him, which meant someone in Cloud had wanted him to have it. The captain wrote like a man walking: short steps, one after another.
 
-*The founder came alone. He did not use his eyes. He shut them. He walked into my six with his hands empty and offered me his own wrist. I could have taken it. I chose to give the boy back.
+*The founder came alone. He did not use his eyes. He shut them. He walked into my six with his hands empty and offered me his own wrist. I could have taken it. I chose to give the boy back.*
 
-That afternoon he put his own spearmen before his own judge. I saw the dome go up over the meadow on Founding Day. I have now seen this as well. Both go in this report.*
+*That afternoon he put his own spearmen before his own judge. I saw the dome go up over the meadow on Founding Day. I have now seen this as well. Both go in this report.*
 
 He went through it a second time. After that he took his five-sealed letter downstairs to the council records room and asked the clerk for the border file.
 
@@ -176,7 +176,7 @@ It lay on the gravel by Suigetsu's slowly re-forming feet: a flat leather satche
 
 Karin held the note to the moon. She read it, and then she handed it to Akane without a word.
 
-It was the same neat hand as the one in the founder's coat. Akane knew it by the tails on the letters.
+Akane had seen that hand once, the night the founder spread his note out on the clinic table for all of them. She knew it by the tails on the letters.
 
 *If the box comes back empty again, the teacher goes home in it.*
 
