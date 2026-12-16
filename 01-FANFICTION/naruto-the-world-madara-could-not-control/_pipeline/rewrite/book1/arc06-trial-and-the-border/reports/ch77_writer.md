@@ -1,6 +1,6 @@
 # Chapter 77, writer report: Ice
 File: arc06-trial-and-the-border/chapter_77.md
-Gate: verdict: PASS   words: 2010   sha256: e6dcc42844f0b46ce0a6bbd56bd50e73f4e3ebf7a8699abdb89fe04410608410
+Gate: verdict: PASS   words: 2011   sha256: 3012300073a89d81f62a4399460ae7fe7c6995e9348df5fdc6c5662fbf201d20
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 77)
 
 ## What happens

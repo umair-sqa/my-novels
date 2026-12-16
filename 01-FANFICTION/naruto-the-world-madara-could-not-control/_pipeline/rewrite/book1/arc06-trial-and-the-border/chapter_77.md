@@ -16,7 +16,7 @@ They'd walked through the dark and then through a grey morning. The tall man wen
 
 The woman's fingers were cold, the same as Suzu's.
 
-There was a hard burned ring in the middle of her right palm that pressed into Suzu's own. Suzu had held that hand the whole way because the woman had held hers first, and because there wasn't anything else to hold.
+Old white scars ran over her knuckles, smooth and shiny, and Suzu could feel their ridges under her thumb. Suzu had held that hand the whole way because the woman had held hers first, and because there wasn't anything else to hold.
 
 At noon the tall man had put the iron collar on the woman and taken the rope off. The woman had let him. She'd tipped her chin up for it and stood quite still while he did the clasp.
 
