@@ -43,6 +43,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 24 | Land of Rice | Sakura | `arc03-the-lab-children/chapter_24.md` |
 | 25 | Akane | Akane | `arc03-the-lab-children/chapter_25.md` |
 | 26 | Red Cloth | Chōjūrō, Mei, Sagi | `arc03-the-lab-children/chapter_26.md` |
+| 27 | Winter Stores | Sasuke, Mori | `arc03-the-lab-children/chapter_27.md` |
 
 ## Inside each arc folder
 
