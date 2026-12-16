@@ -1,6 +1,6 @@
 # Chapter 71, writer report: The Border Stone
 File: arc06-trial-and-the-border/chapter_71.md
-Gate: verdict: PASS   words: 2021   sha256: a5dbd685c753b3b4ec54575a1dd69702f0ec53c1a16a4f0e231ceac0eb3ac5b6
+Gate: verdict: PASS   words: 2020   sha256: f6e696b4f6b820e28da3f97340275a6c0608bea9bddb88c10b2ded42cf8aa59d
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 71)
 
 ## What happens

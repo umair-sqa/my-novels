@@ -102,7 +102,7 @@ Kenzō shifted his weight, just a little, toward the stone. The woman's free han
 
 Kenzō's chakra went out.
 
-Karin felt it go out, the bright hard knot of him snuffed flat between one heartbeat and the next. He gasped and his knees nearly went and the lantern swung wildly on its handle.
+Karin felt it vanish, the bright hard knot of him snuffed flat between one heartbeat and the next. He gasped and his knees nearly went and the lantern swung wildly on its handle.
 
 "He's holding a lamp," Karin said through her teeth. "That's all he's doing. Let him have it back."
 
