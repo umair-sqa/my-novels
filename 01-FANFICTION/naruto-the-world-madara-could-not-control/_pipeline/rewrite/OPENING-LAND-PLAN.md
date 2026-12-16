@@ -1,5 +1,7 @@
 # Plan: bring Sasuke's land into chapters 1 to 5
 
+
+**Status (Dec 16):** written into ch 2, 3, 4, 5 and 7 (commit a048dfe), all passing the gate. Ch 7 names Hashirama: "Land. Where Hashirama and I finished it." Ban stays in ch 9.
 Dec 16. Plan only; no chapter changed. Chapter 1 stays locked. Same chapter count. Each change is a short insert, so every chapter keeps its shape and stays over 2,000 words.
 
 ## The problem
