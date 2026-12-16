@@ -64,11 +64,11 @@ Naruto skidded to a stop beside him. "You okay?"
 
 "Then I'm fine and bleeding."
 
-Naruto didn't smile. He was staring at Obito, still twitching on the stone, and his face had gone very quiet.
+Naruto didn't smile. His eyes had gone to Madara, and a muscle jumped in his jaw.
 
-"I talked to him," Naruto said. "When we were pulling the beasts out. He was just a kid who lost someone. Like you were." His hands curled into fists. "I'm not watching him die like this."
+"Once that thing's all the way inside him, we're done," Naruto said. He cracked his knuckles, one hand, then the other. "So we hit him before it gets there."
 
-Sasuke didn't have an answer for that. He never did, with Naruto. The idiot cared about everyone, even the people trying to kill him.
+Sasuke wiped the blood off his chin with the back of his wrist. For once the idiot had the whole plan in one sentence.
 
 He pushed himself up off the wall. Every breath felt like swallowing glass. Didn't matter. He'd fought Itachi on worse. He'd fought Danzo on worse. He'd fought *Naruto* on worse, and that was saying something.
 
@@ -78,7 +78,7 @@ He pushed himself up off the wall. Every breath felt like swallowing glass. Didn
 
 Two figures appeared at the rim of the crater.
 
-Sakura got there first. The diamond on her forehead had opened, black seal lines spreading across her face. She didn't wait for orders. She jumped straight over the edge, landed on a falling slab of rock, kicked it in half to slow herself, and hit the ground next to Obito just as the last coil left his chest.
+Sakura got there first. The diamond on her forehead had opened, black seal lines spreading across her face. She didn't wait for orders. She jumped straight over the edge, landed on a falling slab of rock, kicked it in half to slow herself, and hit the crater floor ten paces from Madara, fists already up, just as the last coil left Obito's chest.
 
 The black mass hung over Madara's hand for one heartbeat.
 
@@ -90,25 +90,17 @@ Sasuke felt it in his teeth. That much chakra in one body. It shouldn't have bee
 
 Obito collapsed and didn't get up.
 
-Sakura's hands were on him instantly, green light pouring out. "His insides are shredded," she said, fast and flat. "I can hold him. I can't fix it."
+Sakura was at Sasuke's side before the dust settled. She pressed a glowing palm flat against his ribs, and her mouth went thin. "Two broken. Hold still."
 
-"You're wasting your time," Obito rasped. "Go help someone who deserves it."
+"Later," Sasuke said.
 
-"I decide what I waste my time on," Sakura snapped. "Lie still."
+"Now," Sakura snapped, and three seconds later the grinding in his chest was gone.
 
-Sakura gritted her teeth and pushed more chakra into him. Honestly, she didn't know why she was doing it. This was the man who started the war. The man who'd gotten Neji killed, and so many others. Part of her wanted to let him go.
+Kakashi slid down the slope and landed at Naruto's shoulder, a kunai already turning between his fingers. One glance at Madara, and the lazy droop went out of his shoulders.
 
-But she was a medic. Lady Tsunade had drilled one rule into her head before anything else: you don't get to choose who deserves to live. You just keep them breathing.
+"Well," he said. "That's everyone."
 
-So she kept him breathing.
-
-Kakashi came down the slope behind her and stopped at Obito's head. For a long moment he just stood there, the same way he'd stood at the memorial stone every morning for years.
-
-"Obito," he said quietly. It was the voice of a man who had run out of every other voice.
-
-Obito's one good eye found him. "Don't."
-
-"Too late," Kakashi said, and knelt.
+Sasuke rolled his shoulder and felt nothing grind. Four of them now, against one man.
 
 ---
 
@@ -188,7 +180,7 @@ And he laughed. A real laugh, surprised out of him, short and almost young.
 
 That laugh would stay with Sasuke for years. On bad nights he'd turn it over in his head. A man who could still be surprised could still change his mind. But he didn't know that yet. Right then, he only knew he hated being found *interesting*.
 
-"He's enjoying this," Sakura said, still holding Obito together.
+"He's enjoying this," Sakura said, and her brows drew down hard.
 
 "That's never a good sign," Kakashi said.
 

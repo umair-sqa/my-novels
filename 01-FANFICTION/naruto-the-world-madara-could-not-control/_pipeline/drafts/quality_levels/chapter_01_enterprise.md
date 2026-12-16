@@ -10,29 +10,27 @@ Sasuke remembers the hands.
 
 The first was the Sage's. Old, dry, warm, it closed around his left hand in a white place with no floor, and when it let go there was a crescent burned into his palm and a ringed eye open above it. He still felt that grip when the white tore away and the battlefield came back.
 
-The second hand was Madara's, and it was inside Obito.
+The second hand was Madara's, and it was taking Obito's eye.
 
-It had gone in to the wrist. Madara stood at the bottom of a fresh crater with his arm sunk in Obito's chest, pulling, and something black and heavy came out with it, coil after coil, rope made of night. Obito's heels hammered the stone. The sound he made would stay in Sasuke's ears for years, a low wet sound of something being taken back.
+Obito lay on his back at the bottom of a fresh crater, gray-faced and hollow. An hour ago the Alliance had torn every tailed beast out of him, all nine, and left him barely able to lift his head. Madara crouched over him without hurry and set a thumb against his left socket. When the hand came away, it held a Rinnegan, ringed and violet.
 
-The Ten-Tails. Obito had carried it all night. Madara was reclaiming it like a loan come due.
-
-Madara's left eye was a Rinnegan, ringed and violet. His right eye stayed shut. Sasuke filed that away without knowing why.
+Madara fitted it into his own left eye and blinked twice, frowning slightly, until it sat right. His right eye stayed shut. Sasuke filed that away without knowing why.
 
 A third hand lay along Madara's other arm. Black Zetsu, flat and glistening, its face shoved up out of the black near his shoulder, its fingers spread across his sleeve the way a rider settles on a horse.
 
-"Slowly," it said. "Let the beast come whole."
+"Now the beasts," it said, and its grin split wider.
 
-Naruto hit the ground beside him in a spray of grit. Gold came off him in sheets, the Sage's half of the gift, and black orbs drifted behind his back. On his right palm, through all that light, a sun.
+The earth behind Madara broke open. A statue climbed out of it, gray and hunched and enormous, eyes bound, ribs pressing through its stone hide. Its jaw fell open. Chains came out of it, dozens of them, each as thick as an old cedar, and went snaking across the plain toward the nine great shapes still staggering there.
 
-"Sasuke." Naruto's voice was flat with effort. "That kills a jinchūriki. He's killing him."
+Naruto hit the ground beside him in a spray of grit. Gold came off him in sheets, the Sage's half of the gift, and black orbs drifted behind his back. On his right palm, through all that light, a sun. Under the gold his face had gone the color of ash.
 
-An hour ago, Sasuke would have let Obito die and slept fine. He checked. He still felt that way. It changed nothing.
+"Sasuke." Naruto's voice was flat with effort. "Those are my friends out there. Shukaku. Gyūki. All of them. He's pulling them back in."
 
 "I know."
 
 They traded one glance.
 
-Naruto's eyes went to the left wall. Sasuke's went to the right. Three years spent trying to kill each other had left them fluent in each other, and fluency was faster than words.
+Naruto's gaze went to the left wall. Sasuke's went to the right. Three years spent trying to kill each other had left them fluent in each other, and fluency was faster than words.
 
 Naruto went first. He came straight down the middle, loud and blazing, shouting something that was mostly Sasuke's name, and every sense Madara owned turned toward the noise.
 
@@ -42,7 +40,7 @@ The world jumped. Heat, wind, the reek of opened earth, and Madara's spine an ar
 
 It went in. He felt it grate on bone.
 
-Madara's hand stayed in Obito.
+Madara didn't so much as sway.
 
 The head turned, only the head. One ringed eye looked down at Sasuke from very close, unhurried, faintly curious, an old general watching a boy climb a wall too tall for him.
 
@@ -62,11 +60,11 @@ Naruto was there before the dust settled. "You okay?"
 
 "Then I'm fine and bleeding."
 
-Naruto let it go. His eyes were on Obito, still jerking on the stone, and his face had shut like a door.
+Naruto let it go. Out on the plain the first chain had found the One-Tail, and the sand giant was sliding backward across the trenches, claws tearing furrows a man could lie down in. Naruto's jaw locked as he watched.
 
-"I was in there with him," Naruto said. "When we pulled out the beasts. He's just a kid who lost somebody." His hands curled. "Like you were."
+"They fought for us today," he said. His hands curled until the knuckles cracked. "Every one. If they go in that thing, we lose."
 
-Sasuke had never found an answer for that part of Naruto, the part that looked at an enemy and saw a kid. He stopped trying. He shoved off the wall and stood.
+Sasuke shoved off the wall and stood. His ribs ground together, and he bared his teeth and let them.
 
 "Then stop talking," he said, "and stand next to me."
 
@@ -74,27 +72,21 @@ Sasuke had never found an answer for that part of Naruto, the part that looked a
 
 Two figures came over the lip of the crater at a dead run.
 
-Sakura led. The diamond on her brow had opened and black seal lines raced down her cheeks. She took the edge at full speed, landed on a sliding slab, broke it in two with her heel to kill her momentum, and dropped to her knees beside Obito just as the last coil tore free.
+Sakura led. The diamond on her brow had opened and black seal lines raced down her cheeks. She took the edge at full speed, landed on a sliding slab, broke it in two with her heel to kill her momentum, and came down beside Sasuke in a crouch, fists up.
 
-The black hung over Madara's palm for one heartbeat.
+Out on the field the chains had all nine now. The beasts fought. The Eight-Tails set its whole weight against the iron, and the iron held. One by one they were reeled in, shrinking as they came, and the statue's jaw took each of them whole.
 
-Then it went into him through a wound that opened and shut, and the crater rang, one vast struck bell, and every stone in it hummed.
+Then the statue folded in on itself. Stone ribs, bound face, open mouth, all of it slumped into a black flood that crossed the crater floor and climbed into Madara through his open palm. The crater rang, one vast struck bell, and every stone in it hummed.
 
-Obito fell and stayed fallen.
+Sakura's hand was flat on Sasuke's side before the ringing stopped. Green light flooded in. Her lips pressed thin. "Two ribs. Hold still."
 
-Sakura's hands were on his chest before the ringing stopped. Green light flooded into him. "Everything inside is torn," she said, level and fast. "I can hold him. I can't fix him."
+"Later."
 
-"You're wasting her." Obito's voice was nearly gone. "Save the ones who earned it."
+"Now." Three seconds, and the grinding in his chest was gone.
 
-"I decide what I waste," Sakura said. "Lie still."
+Kakashi came down the slope after her and landed at Naruto's shoulder, a kunai already walking across his knuckles. He took one long look at Madara, and the slouch left his spine.
 
-Kakashi came down the slope after her. He stopped at Obito's head and stood with his hands empty at his sides, exactly as he had stood at a memorial stone every morning for most of his life. He had always come to that stone late. Tonight he was early.
-
-"Obito," he said, once and very quietly, in the voice of somebody who had used up all his other voices.
-
-Obito's one remaining eye found him. "Don't."
-
-"Too late," Kakashi said. He knelt and put his hand on Obito's shoulder, and left it there.
+"Well," he said. "That's everyone."
 
 ---
 
@@ -104,7 +96,7 @@ White ran into his hair from the roots. Two horns broke through his brow. A blac
 
 Black Zetsu poured off his arm and stood beside him, nearly the shape of a man.
 
-"You are the host," it said. "Now we finish. You still lack your other eye, and I know where the boy hid it." It was already sinking. "I'll bring it."
+"You are the host," it said. "All of them, in one vessel. Now we finish. You still lack your other eye, and I know where the boy hid it." It was already sinking. "I'll bring it."
 
 Madara hadn't told it to go.
 
@@ -130,7 +122,7 @@ He could see whose hand it would have to be.
 
 Then the word dream arrived, and the breath was over, and Sasuke told himself he had never had it.
 
-"You're not giving anything back," Naruto said. Quiet. Quiet was worse. "You're taking the part where they choose. My teacher spent his whole life believing people could understand each other. You have no right to call him wrong while everybody's asleep."
+"You're not giving anything back," Naruto said. Quiet. Quiet was worse, and his fists were shaking. "You're taking the part where they choose. My teacher spent his whole life believing people could understand each other. You have no right to call him wrong while everybody's asleep."
 
 Madara gave him half a glance and moved on.
 
@@ -139,6 +131,8 @@ Madara gave him half a glance and moved on.
 The stone beside Madara darkened and rippled. Black Zetsu's face surfaced in it, only the face, speaking up through solid rock.
 
 "Fugaku's younger boy," it said, pleasantly. "The one whose brother butchered the clan in a single night." A pause it enjoyed. "For the village, they say."
+
+Heat climbed Sasuke's neck. His lip peeled back from his teeth.
 
 Sasuke knew the truth now. He had heard it from Itachi's own mouth, fought at his side, watched him go. His brother had carried the clan's blood alone so the village could live and his little brother could hate him and survive it.
 
@@ -158,7 +152,7 @@ Madara's own Susanoo rose to meet it, blue and armored, head to heel, a giant ca
 
 Then a white seam split it from hip to shoulder, and a whole plate sheared away and burned to nothing in the air.
 
-Madara studied the crack.
+Madara touched the crack with two fingers. One brow went up.
 
 He laughed. It came out of him startled, short, almost young.
 
@@ -166,11 +160,11 @@ He laughed. It came out of him startled, short, almost young.
 
 Sasuke kept that laugh. On bad nights he took it out and turned it over. A man who could still be surprised could still change his mind. He didn't know that yet. All he knew then was that he hated being found interesting.
 
-"He's enjoying it," Sakura said, without lifting her hands from Obito, in a tone that made it a diagnosis.
+"He's enjoying it," Sakura said, cracking her knuckles, in a tone that made it a diagnosis.
 
 "That's never a good sign," said Kakashi.
 
-Naruto was already gathering the next one. So was Sasuke. Neither of them said so.
+Naruto was already gathering the next one. So was Sasuke. Naruto caught his eye and grinned, crooked and frightened, and Sasuke's own mouth twitched before he could stop it.
 
 Then the last hand came.
 
