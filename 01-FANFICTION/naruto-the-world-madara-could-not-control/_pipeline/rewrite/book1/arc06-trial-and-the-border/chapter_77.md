@@ -26,7 +26,7 @@ At noon the tall man had put the iron collar on the woman and taken the rope off
 
 "Why did you sing at me?"
 
-The woman had studied her for a long time. Her eyes were grey, Suzu thought, or blue, or the colour ice goes when it's thick.
+The woman had studied her for a long time. Her eyes were grey, Suzu thought, or blue, or the color ice goes when it's thick.
 
 "Because he showed me your page," she'd said. "And I had to know if it was true."
 
