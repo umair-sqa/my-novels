@@ -1,5 +1,5 @@
 # Chapter 24, writer report (draft v1)
-File: arc03-the-lab-children/chapter_24.md · SHA-256: c680b8c636f151a9e248ac165b619b2d9a14adbe341c27d65ac9c304c0741091 · Words: 2409 · Date: 2026-12-16
+File: arc03-the-lab-children/chapter_24.md · SHA-256: 4069e58879a99430f3127c41914ed2e3f4ef96b88e7ba737ede3cf8388ebd958 · Words: 2409 · Date: 2026-12-16
 Plan: plans/ch24_plan.md. Source: old 07-CHAPTERS ch20 "Land of Rice" (rewritten in Sakura's POV; no seven-word runs kept).
 
 ## What happens

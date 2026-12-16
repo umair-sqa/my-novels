@@ -210,7 +210,7 @@ Another step. "She's too cold. Look at her lips. One more night like that and sh
 
 The red eyes darted to Sakura, then returned to Sasuke.
 
-"Medic," Sakura said, touching her own chest. "Those are my reasons. His reason is a name scratched on a bed, which he has been carrying around for a month."
+"Medic," Sakura said, touching her own chest. "Those are my reasons. His reason is a name scratched on a bed, which he has been carrying around for weeks."
 
 The fork didn't move for a long, long moment.
 
