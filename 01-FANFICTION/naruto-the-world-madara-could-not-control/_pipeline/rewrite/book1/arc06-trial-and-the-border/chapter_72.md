@@ -158,7 +158,7 @@ The bowman put the bow down on the gravel, very slowly, and sat on it.
 
 The spearman talked once he'd coughed up enough of the ford.
 
-They'd been paid in the valley, two nights back, by a hooded man with a canvas bundle and a woman beside him with her hands tied in front. Paid in gold coins with nothing stamped on either face. One coin each to wait at the ford one day and slow down whoever came after. A second coin each if they kept him till dark.
+They'd been paid at this ford yesterday at dawn, by a hooded man with a canvas bundle and a woman beside him with her hands tied in front. Paid in gold coins with nothing stamped on either face. One coin each to wait at the ford one day and slow down whoever came after. A second coin each if they kept him till dark.
 
 "The cloth was his," the spearman said, shivering. "He said it'd stop your tricks. He said you'd be tired."
 

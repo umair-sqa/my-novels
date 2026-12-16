@@ -1,6 +1,6 @@
 # Chapter 72, writer report: Rain
 File: arc06-trial-and-the-border/chapter_72.md
-Gate: verdict: PASS   words: 2017   sha256: 9c29551719fcdac8b7620f682e6e59ae1300d9eac915f0026a136dbc06069f00
+Gate: verdict: PASS   words: 2017   sha256: 10bf35b62635b0bee2f0560dc15e7897be06f628ed7c7703b3729e531d265dfb
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 72)
 
 ## What happens
