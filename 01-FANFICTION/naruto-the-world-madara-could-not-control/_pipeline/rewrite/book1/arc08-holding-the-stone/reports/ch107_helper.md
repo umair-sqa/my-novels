@@ -1,0 +1,3 @@
+What happens: On 10 August the long house hears the marked and families split on the Count offer; Kanoe under guard says a ledger line makes inventory; Jūgo speaks against the double yes; Karin feels the threads tighten through the argument. Closes on: Kenzō stands: "I will answer at the stone. Everyone come."
+Added: Kakashi back from Konoha with the 1 Sept noon; brand spread beyond the first four; Kanoe's counting-house cost speech; gate-safe uncontraction of map hook I'll→I will (token 7-gram vs ch105).
+Check: verdict PASS, 2158 words, sha256 4d5ac098f33a7725c1cd6e5643876edbf1732236a6672eadbc5a954d5047f7ef.
