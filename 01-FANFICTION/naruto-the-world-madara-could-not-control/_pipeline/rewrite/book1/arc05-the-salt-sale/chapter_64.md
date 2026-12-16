@@ -32,7 +32,7 @@ Kanoe came round last to the man in plain wool and held out a sheet. He kept his
 
 "They're in them as money," Kanoe said. She set the page face down by his elbow and returned to the head of the table.
 
-On a bench by the back wall, his three porters sat on a bench with their hands on their knees. They hadn't eaten anything in town. They didn't touch the bread on the table now.
+Against the back wall, his three porters sat on a bench with their hands on their knees. They hadn't eaten anything in town. They didn't touch the bread on the table now.
 
 ---
 
@@ -82,7 +82,7 @@ Naruto knew a question when he heard one, even with no question mark on it.
 
 "Same hour," he said. "Every village at once. That's the whole point."
 
-Darui held his gaze for a slow count of five. Then they slid to the man in wool, smiling up at the lamp, and to the sealed chest, and down to the bulge in his own jacket where Cloud's page sat folded.
+Darui held his gaze for a slow count of five. Then his eyes slid to the man in wool, smiling up at the lamp, and to the sealed chest, and down to the bulge in his own jacket where Cloud's page sat folded.
 
 "Cloud can't outbid blank gold," he said. "We're done trying. I'd sooner four villages read it than one stranger keeps it." He dug a treasury draft out of an inner pocket and slid it down the boards to Naruto. "Count Cloud in with you."
 
@@ -114,7 +114,7 @@ A salt hand came round with a jug. Naruto waved it off, got up, and walked the l
 
 Sasuke's half-shut eyes didn't open. "A question."
 
-"A question." Naruto crouched by his chair so their heads were level. "We just put four villages' money on the table and lost. Sakura's sitting next to the guy who did the cutting. Temari's about to throw her fan at somebody. And you've got a question."
+"A question." Naruto crouched by his chair so their heads were level. "We just put four villages' money on the table and lost. Sakura just took tea from the guy who did the cutting. Temari's about to throw her fan at somebody. And you've got a question."
 
 "Yes."
 
