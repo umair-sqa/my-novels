@@ -172,7 +172,7 @@ He didn't draw it. He unbuckled the whole sword, scabbard and all, and held it a
 
 "The court can hang me if it likes. It isn't getting the sword."
 
-Tane studied him a long while. Then her gaze went up to the banners, at the black fans stitched by women she'd taught to sew, and back at him.
+Tane studied him a long while. Then her gaze went up to the banners, to the black fans stitched by women she'd taught to sew, and back at him.
 
 "Then you'll keep it," she said, "until he comes. And you'll keep your men off the Cloud side of this snow until he comes. And you'll eat." She turned. "Karin's bringing pots."
 

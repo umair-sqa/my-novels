@@ -1,5 +1,5 @@
 # Chapter 51, writer report (draft v1)
-File: arc04-charter-and-crown/chapter_51.md · SHA-256: 8c7157b0b7fb9bfc1230ae0569018e258cc65cb721a3da9c4ba634474ef55513 · Words: 2,182 · Gate: PASS
+File: arc04-charter-and-crown/chapter_51.md · SHA-256: 8f06d3e0ff58e1429d29f871d8d8e671fbbbfc6eb876d6fbf0a512a9f839c93b · Words: 2,182 · Gate: PASS
 Continues from ch50 The Field. Plan: plans/ch51_plan.md. Source: old 42 "The Edge", middle part.
 
 ## What happens
