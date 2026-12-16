@@ -1,6 +1,6 @@
 # Chapter 68, writer report: Custody
 File: arc06-trial-and-the-border/chapter_68.md
-Gate: verdict: PASS   words: 2191   sha256: b2f746597c02e88bff44a83deba2aa6abf8c70284a0b304d798abc5313ee6632
+Gate: verdict: PASS   words: 2193   sha256: 8b857eaedd4606caab1a18d25fb32a0ba465eae430d8bd51dd34006cf4da4c9d
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 68)
 
 ## What happens

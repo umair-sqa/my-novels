@@ -198,7 +198,7 @@ Sasuke was already moving.
 
 Sasuke stopped at the edge of the sail with his hands shut. Naruto had half risen from the front bench. Their eyes met across the floor, and Naruto, very slightly, shook his head.
 
-Sasuke sat on the end of the witnesses' bench. Akane's gaze was on him from the front bench. He kept his own on the table.
+Sasuke sat down on the bare clay at the sail's edge. Akane's gaze was on him from the front bench. He kept his own on the table.
 
 "This court will not wait for Mist," Mori said. "The chair is held. It stays held. Mistress Kanoe."
 
