@@ -2,7 +2,7 @@
 
 *June. The same red night, an hour after the casting.*
 
-Ask Sasuke about the rematch and he gives you four words.
+Ask Sasuke about the rematch, years later at his own table above the falls, and he gives you four words.
 
 "He had four shadows."
 

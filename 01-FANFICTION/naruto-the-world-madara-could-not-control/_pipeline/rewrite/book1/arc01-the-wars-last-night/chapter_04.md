@@ -60,7 +60,13 @@ He landed one. A gold-wrapped fist across the jaw. Madara's head turned with it.
 
 Madara turned it back. Blood had split his lower lip.
 
-He gave Naruto a long, considering stare. One corner of his mouth moved. Then he hit him four times faster than Naruto could see.
+"He's gonna be Hokage!" Naruto yelled, and jabbed a thumb back at the violet giant. "You hear me? So you're going down!"
+
+Madara's eyes moved off Naruto, past him, to Sasuke, and stopped there.
+
+"Hokage," he said, slowly, as if testing its weight. "An Uchiha. In the Senju's chair."
+
+He looked at Sasuke one breath longer than the fight allowed. Then his eyes came back to Naruto. One corner of his mouth moved, and he hit him four times faster than Naruto could see.
 
 ---
 

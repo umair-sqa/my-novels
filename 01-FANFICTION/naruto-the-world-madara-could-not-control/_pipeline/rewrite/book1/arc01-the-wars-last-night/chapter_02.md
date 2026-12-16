@@ -104,6 +104,14 @@ He pulled back fast. His palm was sweating.
 
 "Then we make it something."
 
+Naruto stared at the back of his head. "You told everybody you'd be Hokage. Like an hour ago. In front of the whole army."
+
+"I remember."
+
+"So you can't be Hokage of a bunch of cocoons. That's just sad."
+
+Sasuke's shoulders went stiff. "Then I'll wake them first."
+
 Behind Naruto, somebody's breath rattled.
 
 He turned. Sakura was on her knees in the narrow space with Obito's head across her thighs. Both her hands were green over his chest, and her teeth were sunk into her lower lip so hard the skin had gone white.

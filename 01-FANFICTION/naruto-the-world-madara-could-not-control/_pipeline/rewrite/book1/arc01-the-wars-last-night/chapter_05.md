@@ -54,6 +54,10 @@ Under the rice terraces of the Land of Fire. Under the cold pine slopes of the n
 
 All of it running one way. All of it flowing in toward the trunk.
 
+One thread he followed farther than the rest. It ran south and west, days of road away, to a gorge where a river fell between two stone men. One of them wore his face. The roots ran under the falls and on into the country below them: broken ground, burned farms, a road nobody kept. Nobody's land.
+
+He looked at it longer than he had looked at anything that night.
+
 Madara took his hand off the ground.
 
 He stayed crouched for a moment longer. Then he stood, brushed the gray dust from his palm, and kept walking.

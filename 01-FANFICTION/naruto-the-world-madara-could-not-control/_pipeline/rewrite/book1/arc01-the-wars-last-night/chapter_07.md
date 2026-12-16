@@ -164,7 +164,7 @@ Sasuke made himself stand. It hurt. He did it anyway, and Sakura grabbed his arm
 
 Madara looked down at him. Up close, in the daylight, he was just a tall man with long white hair and a tired face and blood dried on his shoulder.
 
-"They will tell you what I left you," Madara said. "Land. And whoever comes to live on it." His eyes dropped to Sasuke's closed left hand, then came back up to his face. "Keep it."
+"They will tell you what I left you," Madara said. "Land. Where Hashirama and I finished it. And whoever comes to live on it." His eyes dropped to Sasuke's closed left hand, then came back up to his face. "Keep it."
 
 Sasuke stared at him. "What?"
 
