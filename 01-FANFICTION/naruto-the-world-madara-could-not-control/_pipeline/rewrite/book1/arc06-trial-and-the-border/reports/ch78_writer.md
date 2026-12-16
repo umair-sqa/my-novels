@@ -1,6 +1,6 @@
 # Chapter 78, writer report: Tsurara
 File: arc06-trial-and-the-border/chapter_78.md
-Gate: verdict: PASS   words: 2177   sha256: 5fcc97d61bb21f301b18d0d3ba5f0feda3b7f30c12b32628cfb065b64eab2d9a
+Gate: verdict: PASS   words: 2214   sha256: 571e5399941539443dd247571a77d7c2a9083ad25a4e32fc790b2c949b4c624e
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 78)
 
 ## What happens

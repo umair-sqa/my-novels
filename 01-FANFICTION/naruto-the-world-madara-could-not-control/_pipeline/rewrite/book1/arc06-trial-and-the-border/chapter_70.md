@@ -14,6 +14,10 @@ Karin shook the glass, wiped it on her apron and tried again under the girl's ar
 
 "Fish are fine."
 
+Eight days since the trial, and the hunt for the swordsman had come to nothing. Chōjūrō's people had dragged the river below the second ferry and walked both banks to the Rain line. Sasuke had gone out twice himself, a day each time, and come back with less of his clause left and nothing to show for it.
+
+Shikamaru had gone home with the Leaf minute in his jacket, and word had come back four days later that Homura was confined to his house while the Hokage read it.
+
 Karin put two fingers on the inside of Suzu's wrist. The pulse was steady and slow, slower than it ought to be in a child of eleven who had just run up the clinic steps. Her nail beds were pale. There was frost in the creases of her sleeves, the thin dry kind that came off on your fingers like flour.
 
 "You haven't eaten breakfast for three days," Karin said.
@@ -38,7 +42,7 @@ Suzu studied the floor.
 
 "He's read it," she said finally. "The man with the long bundle. Akane says the Mist copy had my page in it. So he's read it, and Kanoe's read it, and the bench has read it, and Akane has." Her voice wobbled and steadied. "Everybody's read it except me."
 
-Karin opened her mouth. Then she shut it, because there wasn't anything true to say back.
+Karin had nothing true to say back, so she said nothing.
 
 ---
 
@@ -106,7 +110,7 @@ Karin read it aloud. She used her bone-setting voice, even and not fast.
 
 Suzu didn't move.
 
-"There's more," Karin said. "Underneath. In the margin. Different ink." She held the sheet closer to the window. "*Sister came asking. Year six.*"
+"There's more," Karin said. "Underneath. In the margin. Different ink." She held the sheet closer to the window. "*Sister came asking. Year three.*"
 
 The stones in Suzu's hands had started to steam faintly. Karin watched the thin gray thread of it rise off the rag between her fingers, and the frost come and go on her knuckles, and come again.
 
@@ -128,9 +132,9 @@ They brought Kanoe down from the loft.
 
 She came down the ladder slowly, Tane steadying her from below, and stood in the middle of the bench-house in her black coat. She took in Suzu with the stones in her hands, and Karin with the sheet, and her face settled into a hard, flat calm.
 
-"The margin note," Mori said. "Year six. Your hand?"
+"The margin note," Mori said. "Year three. Your hand?"
 
-"Mine." Kanoe held out her palm for the sheet, read it once and handed it back. "A woman came to the counting house the sixth winter after the child went to Rice. Thin. Bad coat. Cold hands." Her gaze rested on Suzu's hands, on the steam. "She asked after a Yuki woman held at Shiohama, and a baby. I told her I sold salt."
+"Mine." Kanoe held out her palm for the sheet, read it once and handed it back. "A woman came to the counting house the third winter after the child went to Rice. Thin. Bad coat. Cold hands." Her gaze rested on Suzu's hands, on the steam. "She asked after a Yuki woman held at Shiohama, and a baby. I told her I sold salt."
 
 "And then?" Okabe asked.
 
@@ -144,7 +148,7 @@ Suzu's hands had tightened on the stones until her knuckles were white. "Where d
 
 Kanoe turned to her. Something passed across her face and was gone.
 
-"I don't know where she went that winter," she said. "Two winters after, the Cold House took on a woman from that coast to keep the jars cold. She made ice out of the air, with no water to hand. She asked for the work."
+"I don't know where she went that winter," she said. "The next spring, the Cold House took on a woman from that coast to keep the jars cold. She made ice out of the air, with no water to hand. She asked for the work."
 
 She paused. "She never asked for more wages either. I remember that, because everyone asks for more wages. I never set eyes on her. Fuyu's people paid her by the hand."
 

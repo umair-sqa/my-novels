@@ -1,6 +1,6 @@
 # Chapter 73, writer report: What They Carry
 File: arc06-trial-and-the-border/chapter_73.md
-Gate: verdict: PASS   words: 2011   sha256: 64fe6faeb61a89378bc4e34b22076b1b4c6046a604dcf71d9c4dfbd2197968be
+Gate: verdict: PASS   words: 2003   sha256: f54ac955a5b7a00deb36dd933b4a58ac00f755ab97ee30c407b1531cca3c69aa
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 73)
 
 ## What happens

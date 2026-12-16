@@ -44,6 +44,8 @@ The judge nodded slowly. Then he pulled the verdict toward him, uncapped his bru
 
 Kanoe's face stayed flat. Naruto saw her hand go to the edge of the table, and grip it, and stay there.
 
+The swordsman was the judge's other errand. He went south two days later in irons, walking between the two Mist guards, and the gray blade went with them in a box lined with seal-cloth that Okabe had nailed shut himself.
+
 ---
 
 Hisame's turn came on the third morning.
@@ -66,7 +68,7 @@ Mina held up her arm. The gray patch had shrunk in three weeks, but it was still
 
 "Then she should make ice for the milk," Mina said. "All summer. And I get the first bit."
 
-Somebody on the back bench laughed and turned it into a cough. Mori's mouth did something complicated.
+Somebody on the back bench laughed and turned it into a cough. Mori became very interested in the paper.
 
 The bench conferred. It didn't take long.
 

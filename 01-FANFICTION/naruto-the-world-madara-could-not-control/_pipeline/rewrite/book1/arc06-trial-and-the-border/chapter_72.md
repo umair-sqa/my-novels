@@ -40,6 +40,8 @@ Sasuke's eyes went back to the cut.
 
 "Then the hooded man said he'd brought something for her," Fuyu went on. "He made a point of it. And she came out of the back room before anybody called her, because she'd heard him say it."
 
+Fuyu rubbed his face. "He'd been ten days in the river towns, asking after an old man with a mud court's prisoners. Somebody finally sold him the road."
+
 "What did he show her?"
 
 "A paper. Folded." The old man's eyes narrowed on him. "She read it by the door. Then she put on her coat and went with him. She went quiet as a lamb. Never even turned round to me."
@@ -68,7 +70,7 @@ The five traded glances.
 
 "Anything else?"
 
-The bearded one opened his mouth, then closed it again. He glanced at the smith.
+The bearded one glanced at the smith and left it to him.
 
 "She sang," the smith said. "Just sounds. When she worked the ice. Same little tune every time, over and over, under her breath. Drove us mad."
 
@@ -88,7 +90,7 @@ The smith hummed it again, red to the ears. Behind Sasuke, in the doorway, Fuyu 
 
 He sat up half the night at Fuyu's table with a stub of pencil and the back of an old tide chart.
 
-*Ice-maker taken two nights ago by the swordsman. She went willing. He showed her a page. She hums Suzu's four notes. Keep Suzu inside. Keep her warm. Wake Kenzō. I'm coming.*
+*Ice-maker taken two nights ago by the swordsman. She went willing. He showed her Suzu's page. He knows where she is. She hums Suzu's four notes. Keep Suzu inside. Keep her warm. Wake Kenzō. I'm coming.*
 
 He read it twice, crossed out *Keep her warm* because Karin would only shout at him for telling her, then wrote it in again.
 

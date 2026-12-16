@@ -1,6 +1,6 @@
 # Chapter 75, writer report: The Hunt
 File: arc06-trial-and-the-border/chapter_75.md
-Gate: verdict: PASS   words: 2030   sha256: 5ec1d6439260f6108fa75a50ad0ec5a9231fdda80cbad2ff997aacb1fe26d70a
+Gate: verdict: PASS   words: 2052   sha256: 9970761780f693ff89b8330ddaba8af2b3eb2d88370fc7f90316fea95241df12
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 75)
 
 ## What happens

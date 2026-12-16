@@ -60,7 +60,7 @@ Karin sat down on the stool and turned to the woman on the floor. "Go on, then."
 
 She said it to Suzu, very plainly, as though handing her something across a counter.
 
-"There were two of us. Two girls, in a fishing house on the cold side of the Water coast. My sister was the older. Her name was Tsurara." She stopped. Her mouth worked once. "You know that name."
+"There were two of us. Two girls, in a fishing house on the cold side of the Water coast. My sister was the older. Her name was Tsurara." She stopped and swallowed. "You know that name."
 
 Suzu nodded against the pillow.
 
@@ -120,7 +120,7 @@ Karin leaned over and wiped the girl's face with the corner of the sheet, once, 
 
 "They'd changed the name on the house twice. I went in as a girl looking for work, and I asked, and I asked, and she heard me asking, and she took me out behind the drying sheds and told me."
 
-*Sister came asking. Year six.* Karin remembered the different ink in the margin, cramped and brown. Somebody in that house had written down that a girl had come asking questions. Somebody had thought it worth a line.
+*Sister came asking. Year three.* Karin remembered the margin note in Kanoe's cramped brown hand. After Shiohama the girl had gone on to the counting house and asked again, and Kanoe had written her down.
 
 "She told me they took you away to Rice the same week," Hisame said. "After that I lost you. The books that said where you went were kept in a house in Rain. The Cold House. So I went there." A small shrug. "They needed someone to keep the jar rooms cold. I'm good at cold."
 
@@ -130,11 +130,15 @@ Karin leaned over and wiped the girl's face with the corner of the sheet, once, 
 
 "And then the swordsman," Karin said.
 
-"And then the swordsman." Hisame's face did something complicated. "He came to the old man's hut in the rain. He had a page. Your page. He held it up by the lamp so I could read it, and it said the girl was living, and it said where."
+"And then the swordsman." Hisame let out a slow breath. "He came to the old man's hut in the rain. He had a page. Your page. He held it up by the lamp so I could read it, and it said the girl was living, and it said where."
 
 "You went with him."
 
 "He said he'd take me to her." Hisame met Karin's eyes without flinching. "He was lying about why. I knew it by the second day. I went anyway. He was going to the right place."
+
+"You could have sent word," Karin said. "To the keeper. To anyone."
+
+"And had him tuck her away somewhere I'd never find her?" Hisame's mouth twisted. "I'd spent years being told no by people keeping her safe. I wasn't asking one more."
 
 "He made you sing her out of the house," Karin said. Her voice came out harder than she'd meant. "Mina's got a gray mark on her arm the size of my hand."
 
@@ -186,7 +190,7 @@ Hisame went white.
 
 Karin saw it happen. All the color left the woman's face at once, as if somebody had pulled a plug. Her hand clamped down on Suzu's so hard that the girl gasped. Frost shot out across the clinic floor in a single white line, straight at the stranger's boots, and stopped there.
 
-The stranger woman stood still. Her pale eyes went from the frost to Hisame's face, and something in her own face closed like a door.
+The stranger woman stood still. Her pale eyes went from the frost to Hisame's face, and her own face went flat and careful.
 
 "You," Hisame said. Her voice had gone to almost nothing.
 

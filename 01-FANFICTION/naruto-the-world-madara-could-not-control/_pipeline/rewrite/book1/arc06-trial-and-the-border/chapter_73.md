@@ -100,7 +100,7 @@ Her eyes went to Karin's forearm, to the fresh bite there, and stayed.
 
 "How do you know?"
 
-Karin opened her mouth and closed it again. It was a fair question. It was the question.
+It was a fair question. It was the question, and Karin had no answer to it.
 
 "I'll find out," she said.
 
@@ -206,7 +206,7 @@ The tune never changed. Two steps up, one down, and the last held long.
 
 The rail under Kenzō's hand went white.
 
-Karin opened her mouth to tell Suzu to stop. Then she closed it again, because something at the very edge of her sensing had moved.
+Karin was about to tell Suzu to stop when something at the very edge of her sensing moved.
 
 It was far. A mile, perhaps more, out past the stone and the ditch and the alder line, in the wooded dark to the north where the old road bent. A chakra she didn't know. Cold. A deep, slow cold, the cold at the bottom of a well.
 

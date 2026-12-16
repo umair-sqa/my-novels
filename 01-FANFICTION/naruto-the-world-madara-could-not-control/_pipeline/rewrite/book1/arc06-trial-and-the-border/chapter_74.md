@@ -14,6 +14,12 @@ The woman was standing under her tarp beyond the stone with her bare palm held u
 
 "I've never met her." The woman's eyes stayed on the trees. "But that's a Water coast chakra, and it's singing your girl's tune. So yes."
 
+Karin's head came round. "Her tune?"
+
+"Up, up, down, long." The woman said it flatly, like a line off a list. "You can hear it from here, if you've got the ears."
+
+Karin could hear nothing at all. She had never sung those four notes for this woman, either. She put that away to think about later, and later never came.
+
 "Sasuke went to fetch her. For the bench."
 
 "Then your keeper's too late." She closed her hand over the ring. "Somebody fetched her first."
@@ -93,6 +99,8 @@ Up, up, down, long. Over and over, low and patient, a mother at a cot.
 Suzu's bed was empty. So was Mina's end of it.
 
 The back door stood open on the night. Kurogane lay across the step outside it, face down, breathing, with a strip of dark cloth knotted round his wrist. Someone had tied it there since supper. Seal-cloth. His chakra was a candle somebody had pinched out.
+
+She had felt nobody come. Whoever had knelt on this step and knotted that cloth had been wrapped in the same stuff, and to her sensing the yard had stayed empty all night. Out front, Hayato's chakra still sat by the door, steady and bored. He had heard nothing either.
 
 Karin went over him barefoot and into the yard.
 

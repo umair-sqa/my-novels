@@ -178,6 +178,8 @@ The stranger woman's ring was pulling at it. He could see the thread from here, 
 
 *Something of theirs.*
 
+He could have pulled it into his own hand from here. That meant taking his eye off the blade for a breath, and the blade was the thing that killed people.
+
 "Naruto," he said. "His belt."
 
 Naruto went for the belt.

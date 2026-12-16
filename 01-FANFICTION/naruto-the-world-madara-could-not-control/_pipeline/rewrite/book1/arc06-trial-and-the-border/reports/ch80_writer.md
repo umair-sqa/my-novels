@@ -1,6 +1,6 @@
 # Chapter 80, writer report: North
 File: arc06-trial-and-the-border/chapter_80.md
-Gate: verdict: PASS   words: 2035   sha256: 598969bf1665e90b7ec1baf4f52fdc02c5b882bba66b1571d9c6edbe139c183b
+Gate: verdict: PASS   words: 2077   sha256: 5dd328c9f27d5de0214569246e51aa87c032f886cc59a5aca46484c4a89b86ed
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 80)
 
 ## What happens

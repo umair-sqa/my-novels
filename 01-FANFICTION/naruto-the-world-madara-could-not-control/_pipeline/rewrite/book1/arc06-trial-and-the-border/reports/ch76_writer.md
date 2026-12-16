@@ -1,6 +1,6 @@
 # Chapter 76, writer report: Side by Side
 File: arc06-trial-and-the-border/chapter_76.md
-Gate: verdict: PASS   words: 2005   sha256: 1f5459ea93b36f61d42fe01e2a35883b84e5d46e6336d69c5d4f1e501ae1f389
+Gate: verdict: PASS   words: 2036   sha256: f32fc3fd6234f823071c164fb5d5fb2bdf421c24091d7abf8cfbb0e6621971a3
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 76)
 
 ## What happens

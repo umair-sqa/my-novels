@@ -30,11 +30,11 @@ The room folded.
 
 The land smelled of wet charcoal and melting frost.
 
-They came down on the clinic porch, beside Akane, who was standing with a three-pronged kunai in one fist and a lantern in the other and a face like a shut door. The yard was full of people. Braziers burned at the corners of the building. Water dripped off every eave, and the long field below the clinic glittered and ran.
+They came down on the clinic porch, beside Akane, who was standing with a three-pronged kunai in one fist and a lantern in the other and a face that gave nothing away. The yard was full of people. Braziers burned at the corners of the building. Water dripped off every eave, and the long field below the clinic glittered and ran.
 
 Naruto had been gone seventeen days. He knew the land in spring sun, with Suzu frosting the grain bins and Kenzō showing off with his spear. He didn't know this.
 
-"Suzu," Akane said, before anyone asked her anything. "Taken an hour ago. Out of her bed. The ice woman from Rain called her and she went."
+"Suzu," Akane said, before anyone asked her anything. "Taken half an hour ago. Out of her bed. The ice woman from Rain called her and she went." Her fist tightened on the kunai. "I went after her first. I broke this when I lost her in the mist."
 
 Minato's eyes went over the yard once. Naruto watched him take it in: the braziers burning for nothing, the guard lying on a stretcher by the back door, Karin sitting on the step with her sleeve rolled up and a long ugly bite-mark on her forearm.
 

@@ -1,6 +1,6 @@
 # Chapter 74, writer report: The Bite
 File: arc06-trial-and-the-border/chapter_74.md
-Gate: verdict: PASS   words: 2015   sha256: bc0720319cb5852f30ae53c8464a454673fc5105f8b502a6b7a4ca4d1ba59121
+Gate: verdict: PASS   words: 2126   sha256: 6ffbc15f9307c331d490cd93cfc335036de3df54b7480fba61768e26528c8dce
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 74)
 
 ## What happens
