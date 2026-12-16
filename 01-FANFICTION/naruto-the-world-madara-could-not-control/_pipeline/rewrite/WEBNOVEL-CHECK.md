@@ -39,7 +39,7 @@ Alternatives, if he wants one:
 >
 > He doesn't rule. He leaves terms.
 >
-> Three days later, Sasuke learns what they say. A strip of ruined land at the Valley of the End is his to keep. He must live there. He can never hold a seat in any hidden village, so the promise he made Naruto on the battlefield, that he would be Hokage, is gone before he signs.
+> Three days later, Sasuke gets the terms: a strip of ruined land at the Valley of the End, and a lifetime ban from any village seat. The promise he made Naruto on the battlefield, that he would be Hokage, is dead before he signs.
 >
 > No army. No village. Forty refugees, a trade in stolen eyes, and five nations waiting for the last Uchiha to fail.
 >
@@ -82,3 +82,21 @@ Against each point in the guide:
 5. **Chapter 5: trim the repeated explanation of Madara's change** so the walk stays tense.
 
 Chapter 1 is locked as the style reference, and another task owns the chapter files, so none of these are made yet. Each waits on Umair's yes.
+
+## 5. Outside check and what changed (Dec 16)
+
+ChatGPT and Gemini both backed the title, the blurb and the ch 2, 7 and 9 fixes. Their only splits were on ch 5 and on the ch 9 joke.
+
+| Item | ChatGPT | Gemini | Outcome |
+| --- | --- | --- | --- |
+| Title | Keep | Keep | Kept |
+| Blurb | Keep; make the ban read as exile | Keep; tighten paragraph 4 | Paragraph 4 rewritten (above) |
+| Ch 7: Madara names the land | Keep | Keep | Made |
+| Ch 2: open on Madara | Keep | Keep | Made |
+| Ch 9: end on Sasuke's bleeding hand | Keep | Keep | Made |
+| Ch 5: cut the garden paragraphs | Revise: one visible beat tying the dead dream to his choice | Keep | Made as drafted; the stone he skips with nobody there is that beat |
+| Ch 9: item one joke | Keep | Cut | Kept: names the chapter, holds the 2,000-word floor |
+
+Chapters 2, 5, 7 and 9 pass the prose gate and are on branch rewrite/uchiha-sovereign-book1 (commits 7c3ce59, 643151a). Reviews summed up in book1/reviews/webnovel-check_chatgpt-gemini.md on that branch.
+
+Not acted on: both say the land and the Hokage ban arrive late (ch 8 and 9, about 16,000 words in); Gemini suggests folding ch 1 to 7 into 3 or 4. Both say the remembered opening line on every chapter can get repetitive.
