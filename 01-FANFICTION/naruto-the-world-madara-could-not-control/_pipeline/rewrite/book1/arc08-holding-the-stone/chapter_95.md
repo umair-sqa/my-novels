@@ -178,17 +178,13 @@ Kenzō's gaze ran from the chalk to the scratches to the road that ran north. Hi
 
 Okabe wrote. Kenzō stood with the spear and kept his face steady for the lane.
 
-Hisame passed at the end of the lane with a bucket from the cold store, scarred hands firm on the rope handle. She saw the chalk. Her step hitched once. Then she went on without a word, and Suzu, behind her with a smaller bucket, frowned at her back and said nothing either.
-
-Kenzō almost called after Hisame. The hitch in her step had been too sharp for simple surprise. He let her go. Questions could wait for daylight, and daylight would bring enough of them.
+Hisame passed at the end of the lane with a bucket from the cold store, scarred hands firm on the rope handle. She saw the chalk and kept walking. Suzu, behind her with a smaller bucket, frowned at her back and said nothing either.
 
 ---
 
 Night came slow and heavy.
 
 He took the late watch at the stone himself. Hayato offered to split it. Kenzō sent him to sleep and sat alone with a lamp and the frogs and the empty road.
-
-The chalk circle sat behind his eyes whenever he blinked. The crossed tally. The letter's one line, remembered whole, promising a count.
 
 He checked the stone's flat top twice. Nothing new. He walked twenty paces up the road and twenty back. Dew found his hair. Somewhere in the east row a baby cried and stopped.
 
@@ -200,4 +196,4 @@ The ferry rope creaked. Water slapped the piles. Ordinary sounds. He waited for 
 
 Lights flared in windows behind him. Someone shouted his name from the bench-house roof. Kenzō was already on his feet with the lamp and the spear, boots hitting the path down to the water, when the sound shaped itself into a wordless scream and would not stop.
 
-Down on the ferry step the Rain fisherman sat holding his right hand out away from his body, the fingers spread stiff. In the middle of the palm, faint and pink as a new burn, was a ring.
+Down on the ferry step the Rain fisherman who worked the land's rope sat holding his right hand out away from his body, fingers spread stiff, still half in the sleep he had woken from. In the middle of the palm, faint and pink as a new burn, was a ring.
