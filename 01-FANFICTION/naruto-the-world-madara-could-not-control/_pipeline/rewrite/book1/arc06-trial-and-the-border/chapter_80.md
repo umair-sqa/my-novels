@@ -58,7 +58,7 @@ There was a small commotion at the back. Then Mina came out from behind Akane's 
 
 Mori blinked. "Go on."
 
-Mina held up her arm. The grey patch had shrunk since May, but it was still there, the size of a big coin, dull and flat against the brown of her skin.
+Mina held up her arm. The grey patch had shrunk in three weeks, but it was still there, the size of a big coin, dull and flat against the brown of her skin.
 
 "It doesn't hurt now," she said. "It just looks funny." She glanced sideways at Hisame and back. "Karin says she can make ice in the summer. Out of nothing. For the milk."
 
