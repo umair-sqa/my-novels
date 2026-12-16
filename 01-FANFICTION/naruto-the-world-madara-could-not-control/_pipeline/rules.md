@@ -21,6 +21,10 @@ binding until the author confirms (see `config.json` → `needs_author_confirmat
 | ChN Lx | `07-CHAPTERS/CHAPTER-00NN-….md`, line x |
 | INK | `_shared/publisher-screenshots/dde8e987_ab96dcfe….png` (Inkstone book page, 9 Nov 2026 00:48 GMT+8: "Published (20)") |
 
+## Rewrite from chapter 1 (Dec 16, 2026): read before anything below
+
+The author is rewriting the novel from chapter 1. For rewrite chapters, `_pipeline/rewrite/DECISIONS.md` (the settled decisions, in the author's words) and `_pipeline/rewrite/ARC-PLAN.md` (the arc and chapter plan in the new count) come first. Where they disagree with the story book, outlines, revamp plan or held chapters below, they win. The rules below still apply wherever the rewrite files say nothing.
+
 ## Status of the text (read this first)
 
 - **Published: Ch1–20.** Inkstone lists 20 published chapters; Ch19 and Ch20 went live 9 Nov 00:38 / 00:47 GMT+8 (INK). The folder's Ch19/Ch20 match the approved hashes `02f3be43…` / `73d41665…` (RV-36 L36).
