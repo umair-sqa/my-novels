@@ -34,7 +34,7 @@ There was blood all down the man's front. His old binding was still round his ri
 
 "How long?"
 
-"Three days." The woman's voice was rough with no sleep. "It closed. It opened again yesterday on the hill."
+"Since the middle of the month." The woman's voice was rough with no sleep. "It closed. It opened again yesterday on the hill."
 
 "Bring him over the stone."
 
@@ -132,7 +132,7 @@ She took it after a moment and spread it over the sleeping man, tucking the coll
 
 Karin wrapped a strip of rag round her own forearm and tied it off with her teeth. She took a long time over it, giving herself a minute.
 
-"Three days ago," she said. "The second ferry."
+"The middle of the month," she said. "The second ferry."
 
 "Yes."
 
@@ -198,7 +198,7 @@ Karin went very still.
 
 "He went north," she said slowly. "After the ferry."
 
-"Up the Rain road. We followed him two days. He wasn't hiding his trail." The woman shifted her bad leg. "Then this one opened up on the hill, and I had a choice."
+"Up the Rain road. We followed him, slowly, the two of us hurt. He wasn't hiding his trail." The woman shifted her bad leg. "Then this one opened up on the hill, and I had a choice."
 
 "You came here."
 
