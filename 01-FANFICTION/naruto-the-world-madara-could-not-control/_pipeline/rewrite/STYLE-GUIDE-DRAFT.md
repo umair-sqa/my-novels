@@ -1,6 +1,6 @@
-# Uchiha Sovereign: writing style guide (draft)
+# Uchiha Sovereign: writing style guide
 
-Draft, Dec 16 2026. Built from three critiques of the eight chapter 1 drafts (ChatGPT, Gemini, Claude) plus Umair's own notes. Style only: nothing here changes the plot or the arc plan. Adopted on trial into `voice.md` (branch only) after Umair said "try it"; chapter 1 v6 is the first draft written to it.
+Dec 16 2026. Built from three critiques of the eight chapter 1 drafts (ChatGPT, Gemini, Claude) plus Umair's own notes. Style only: nothing here changes the plot or the arc plan. Locked by Umair on Dec 16, 2026 ("This is good let’s lock it") and written into `voice.md`. Chapter 1 v7 is the reference chapter.
 
 Draft letters used by the critiques: A low, B medium, C high (v2), D professional, E enterprise, F v3, G v4 hybrid, H v5 free.
 
@@ -102,6 +102,6 @@ Cut on sight: characters naming their own feelings ("I'm scared", "I'm so angry"
 - **Madara:** arrogant, unhurried, can be philosophical, but talks to the people in front of him, not to an audience.
 - **Black Zetsu:** sly, needling, enjoys the wound it opens.
 
-## Next step
+## Status
 
-If Umair approves, these rules replace the "Hybrid style" block in `voice.md`, the Sasuke line there changes to match his rule, and chapter 1 v6 is written against this guide.
+Locked Dec 16 2026. These rules replaced the "Hybrid style" block in `voice.md`, and the Sasuke line there matches his rule. Chapter 1 v7 is written to this guide.
