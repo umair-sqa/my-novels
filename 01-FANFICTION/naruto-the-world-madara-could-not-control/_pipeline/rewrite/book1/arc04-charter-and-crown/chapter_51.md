@@ -14,7 +14,7 @@ Tane let out a breath she'd been holding since Shinjirō left for Iron.
 
 ---
 
-There were four of them on the bench that night, and the fifth was asleep in a samurai's guest room two hundred miles north.
+Two of the land's three judges were home that night. The third was asleep in a samurai's guest room two hundred miles north. Tane fetched both of them, and she fetched Kenzō as well, because he was the heir, and because she wasn't going to sit through this as the only council seat in the room.
 
 Kenzō came first, in his coat with his hair still flat on one side. Okabe came second, fully dressed, with his ink stone in a cloth under his arm. Mori Tetsu came last, from the far end of the bench house where Iron's magistrates slept, and he had a pen behind his ear before he sat down.
 
@@ -52,7 +52,7 @@ Okabe read every clause twice. He corrected one word, the word *company* to the 
 
 It was short. Kurogane of the Grass camp was called before the court, on the king's return, to answer for taking a hundred armed men over the border stone without the court's word. Until then his men would put up their steel, and nobody on the land would carry it past the stone for any reason.
 
-All four of them signed. Okabe sanded it and blew on it.
+Both judges signed. Kenzō and Tane put their names underneath for the council, as witnesses. Okabe sanded it and blew on it.
 
 "Someone has to carry this," he said.
 
