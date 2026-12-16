@@ -263,7 +263,7 @@ About eight years pass. Sasuke and Naruto are near thirty. The land is a small c
 
 - The land eight years on: schools, the cold store, the bench now five judges, the knightly orders a few hundred strong.
 - The nine grown. Akane commands the guard. Shun runs the sensor watch. Ren reads people for the bench. Natsu is Okabe's clerk. Kaito is a quiet man who hides his bones.
-- **Hotaru's eyes.** Root damaged them in the lab, and she always keeps her lids shut. Sakura heals them, and she opens them for the first time. **Default, his to change:** her own Sharingan wakes, and it sees farther than anyone's. (Obito's eye is gone: Sasuke took it whole in ch 18, Kamui with it, D-76.)
+- **Hotaru's eyes.** Root damaged them in the lab, and she always keeps her lids shut. Sakura heals them, and she opens them for the first time. **Default, his to change:** her own Sharingan wakes, and it sees farther than anyone's. (Obito's one awakened Rinnegan is gone: Sasuke absorbed it whole in ch 18, Kamui with it, D-76.)
 - **Default, his to change:** canon marriages. Naruto married Hinata; Sasuke married Sakura; their daughter is small. (D-60 says "Naruto and Sasuke are married". Claude reads that as each married, to Hinata and Sakura. If he meant something else, this is the place to change it.)
 - **Toki**, the Cloud inspector from ch 53, now Cloud's envoy on the land: quick, grinning, half friend and half spy, and the fastest lightning user anyone has seen (seed of Arc).
 - Close: Hotaru opens her eyes and sees, a world away, a black hand in a dark room, looking back.
