@@ -57,6 +57,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 38 | Citizens | Shun, Sasuke, Mori, Naruto, Minato | `arc03-the-lab-children/chapter_38.md` |
 | 39 | The Founder's Terms | Sasuke, Hibiki, Akane, Mori, Shun | `arc03-the-lab-children/chapter_39.md` |
 | 40 | The Envoy's Letters | Sasuke, Naruto | `arc03-the-lab-children/chapter_40.md` |
+| 41 | Four Hundred | Gaara, Sasuke, Akane | `arc03-the-lab-children/chapter_41.md` |
 
 ## Inside each arc folder
 
