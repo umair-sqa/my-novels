@@ -32,6 +32,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 13 | Two Days Out | Karin | `arc02-founding/chapter_13.md` |
 | 14 | Court of Borrowed Chairs | Sasuke | `arc02-founding/chapter_14.md` |
 | 15 | The Stone | Naruto | `arc02-founding/chapter_15.md` |
+| 16 | What He Asked | Gaara | `arc02-founding/chapter_16.md` |
 
 ## Inside each arc folder
 
