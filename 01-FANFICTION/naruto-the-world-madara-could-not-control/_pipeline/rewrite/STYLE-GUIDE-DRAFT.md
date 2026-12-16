@@ -17,7 +17,7 @@ Full rankings. ChatGPT: E, H, G, B, C, F, D, A. Gemini: G, H, E, B, F, C, D, A.
 
 ## Where all three agree
 
-1. **A's spoken lines are right; A's narration is not.** The lines are short, loud and aimed at each other ("I know that, idiot." / "I'll decide who I help. Stay still."). What sinks A is everything around them: adverb tags, canon recaps, telling the feeling.
+1. **A's spoken lines are right; A's narration is not.** The lines are short, loud and aimed at each other, and they carry wants and orders, not named feelings ("I know that, idiot." / "I'll decide who I help. Stay still."). What sinks A is everything around them: adverb tags, canon recaps, telling the feeling.
 2. **D mutes everyone.** Naruto "didn't shout it", Naruto "kept his voice level", Sakura speaks "in a tone that made it a diagnosis". The narrator carries the feeling, so the characters go flat.
 3. **Abstract metaphors are not body language.** "A door being shut from the inside", "a man noticing a moth", "the voice of somebody who had used up his other voices". Show the jaw, the eyes, the hands instead.
 4. **The narrator should not explain what the scene already showed.** "Fluency was faster than words" after the glance has already done it. "Sasuke filed that away without knowing why."
@@ -38,12 +38,14 @@ Full rankings. ChatGPT: E, H, G, B, C, F, D, A. Gemini: G, H, E, B, F, C, D, A.
 ## The rules
 
 ### 1. Dialogue
-Characters say what they feel and want, out loud, in their own voice. They answer each other, interrupt, snap. Plain "said" or no tag. No adverb tags.
+Characters say what they want and what they'll do, short and in their own voice. They answer each other, interrupt, snap. Feelings are never said out loud (Umair, Dec 16): no one names their own anger, fear or grief. The feeling shows on the face and body, and in what the line does (a snap, a dare, an order). Plain "said" or no tag. No adverb tags.
 
 - Before (D): "That kills a jinchūriki." Naruto kept his voice level. "Sasuke. That kills him."
 - After: "He's ripping it out of him! Sasuke, that kills him!"
 - Before (A): "I know that, idiot," Sasuke said coldly.
 - After: "I know, idiot. I've got eyes." Sasuke didn't look at him. His eyes were on Madara's back.
+- Before (feeling said): "I'm so angry he's talking about Itachi like that!"
+- After (feeling shown): Sasuke's lip peeled back from his teeth. "Say his name again."
 
 ### 2. Description and scene setting
 Open each scene with two or three concrete details (light, sound, smell, ground), then move. No canon recaps, no lore lectures.
@@ -89,12 +91,12 @@ End on a jolt that pulls into the next chapter, and let it land on a person: a f
 - After: The moon turned red. Naruto's hand closed on Sasuke's shoulder, hard enough to hurt. "Sasuke. Don't look at it."
 
 ### 9. Cut list
-Cut on sight: adverb tags (said coldly, asked worriedly); stage pauses ("A pause.", "He let a beat pass."); the narrator decoding a line ("in a tone that made it a diagnosis"); loud characters going quiet for effect; aphorisms that restate the scene ("fluency was faster than words"); "filed that away without knowing why"; flash-forwards mid-fight; more than one big metaphor per scene.
+Cut on sight: characters naming their own feelings ("I'm scared", "I'm so angry"); adverb tags (said coldly, asked worriedly); stage pauses ("A pause.", "He let a beat pass."); the narrator decoding a line ("in a tone that made it a diagnosis"); loud characters going quiet for effect; aphorisms that restate the scene ("fluency was faster than words"); "filed that away without knowing why"; flash-forwards mid-fight; more than one big metaphor per scene.
 
 ## How each lead sounds (style only)
 
 - **Sasuke:** short, hot, proud. Snaps, dares, moves first. Never calm, never docile.
-- **Naruto:** loud, earnest, emotional; exclamations fine; "Pervy Sage".
+- **Naruto:** loud, earnest; exclamations fine, but the feeling is on his face, not in his words; "Pervy Sage".
 - **Sakura:** decisive, medical first, gives orders, pushes back.
 - **Kakashi:** dry, tired, tactical; feeling shown in posture, not speeches.
 - **Madara:** arrogant, unhurried, can be philosophical, but talks to the people in front of him, not to an audience.
