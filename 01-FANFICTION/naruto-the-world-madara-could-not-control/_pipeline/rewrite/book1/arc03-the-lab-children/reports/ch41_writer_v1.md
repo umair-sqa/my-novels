@@ -1,5 +1,5 @@
 # Chapter 41, writer report (draft v1)
-File: arc03-the-lab-children/chapter_41.md · SHA-256: cb2dc486fca900fdfbc3c2af91e026b84d0da421946e72e16a979ebcfd89f1b3 · Words: 2122 · Date: Dec 16
+File: arc03-the-lab-children/chapter_41.md · SHA-256: de471bc79f41e0c8edd41acd2b1350e9dfcfac8c045b50a2e4fe4ebec087cc44 · Words: 2119 · Date: Dec 16
 Continues from ch40 (commit 50f5a49). Plan: plans/ch41_plan.md. Source: old CHAPTER-0038, fresh wording.
 
 ## What happens
@@ -16,4 +16,4 @@ Continues from ch40 (commit 50f5a49). Plan: plans/ch41_plan.md. Source: old CHAP
 Arc 3 runs about two old chapters ahead of the arc plan's split. Remap kept: 42 = old 39 Founding Day, 43 = old 40 Two Reports. Arc 4 (44-55) then draws on old 41-44 plus new material.
 
 ## Checks
-Gate PASS, 2122 words.
+Gate PASS, 2119 words.

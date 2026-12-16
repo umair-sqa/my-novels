@@ -68,7 +68,7 @@ Sasuke wiped his cheek with his thumb. "No." He tipped his head toward Tane, who
 
 ---
 
-That night the seven of the circle crowded into the inn, since Suna's children had the stable.
+The circle met at the inn that night, since Suna's children had the stable.
 
 Seven sat round a table with one short leg. Tane. Kenzō. The Rain speaker, whose name was Asa. Kaji the carpenter. Old Hamada for the Rivers families. Karin, who still hadn't forgiven anybody for anything. Kurogane, with his sparrow asleep in a fold of his collar.
 
