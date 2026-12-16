@@ -146,7 +146,7 @@ Kanoe turned to her. Something passed across her face and was gone.
 
 "I don't know where she went that winter," she said. "Two winters after, the Cold House took on a woman from that coast to keep the jars cold. She made ice with her hands, no seal, no water. She asked for the work."
 
-She paused. "She never asked for more wages either. I remember that, because everyone asks for more wages." "I never set eyes on her. Fuyu's people paid her by the hand."
+She paused. "She never asked for more wages either. I remember that, because everyone asks for more wages. I never set eyes on her. Fuyu's people paid her by the hand."
 
 The room had gone very quiet.
 
@@ -154,7 +154,7 @@ The room had gone very quiet.
 
 Kanoe inclined her head. "You tied them in the meltwater. One of them made ice." She turned back to the girl. "If you want to know about the sister, child, ask that one."
 
-Mori's pen had stopped. "The six went to Rain. To the old man's custody, by this bench's own order."
+Mori's brush had stopped. "The six went to Rain. To the old man's custody, by this bench's own order."
 
 "North," Akane said.
 
@@ -228,7 +228,7 @@ She sat up.
 
 They were at the border stone. She knew them. She'd felt them twice before, across the river at Hanare and on the shingle at the coast, and she'd have known them anywhere.
 
-One was cold. Deep and very cold, cold right to the bottom, like reaching into a well in winter and finding no bottom.
+One was cold. Deep and very cold, cold through and through, like reaching into a well in winter and finding no bottom.
 
 The other was flickering. It flared and dropped and flared again, weaker every time, a lamp somebody was trying to keep lit in a draught.
 
