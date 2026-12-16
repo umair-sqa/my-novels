@@ -52,6 +52,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 33 | The Last Door | Sasuke, Suigetsu, Mei | `arc03-the-lab-children/chapter_33.md` |
 | 34 | Spring Tide | Shinjirō, Sakura, Sasuke | `arc03-the-lab-children/chapter_34.md` |
 | 35 | Three Days | Akane, Shinjirō, Sakura, Sasuke | `arc03-the-lab-children/chapter_35.md` |
+| 36 | Claims | Mori, Naruto, Akane, Suigetsu | `arc03-the-lab-children/chapter_36.md` |
 
 ## Inside each arc folder
 
