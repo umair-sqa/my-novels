@@ -37,6 +37,8 @@ Chapter numbers are the NEW rewrite count unless marked "old".
   - Sasuke gets Hashirama's cells from Obito in ch 18, with the Rinnegan. He first uses Wood Style in the lab raid (about ch 27). This is an AU change: canon Sasuke has no Hashirama cells.
 - D-28. Naruto's sage art makes him very powerful without the tailed beasts; Sasuke needed the beasts for Indra's Arrow. The Rinnegan is what evens them.
 
+- D-29. Kakashi's eye (author's answer, Dec 16, 2026): Madara takes his Sharingan before the casting, and it stays gone, as in canon. A new power for Kakashi is to be planned later (O-9).
+
 ## The kingdom
 
 - D-30. Every system from the story book, world bible and outlines stays: treaty, land and settlers, temporary tribunal, Recovery Mandate, Pebble Ordinance and custody bench, Sharingan Act, decoy registry, hospital, hired shinobi, Engetsu-ryu, Enjin barrier, Charter, royal house, peerage, knightly orders, economy. Where each lands is in `ARC-PLAN.md`.
@@ -73,5 +75,5 @@ Chapter numbers are the NEW rewrite count unless marked "old".
 - O-5. Confirm 2,000 words per chapter and update `config.json` target_words to match.
 - O-6. Canon check: the 40,000 dead figure (D-23).
 - O-8. Run-up on the page: does ch 1 show canon's run-up (the statue, Gai, Hagoromo, the first fight) or open at the moon with it told in short remembered lines? Claude suggests opening at the moon.
-- O-9. Kakashi's Sharingan: Madara took it before the casting. Does Kakashi end the war without it, as in canon, or does Madara return it with his terms? Claude suggests leaving it gone.
+- O-9. Kakashi's new power: to plan later (his Sharingan stays gone, D-29).
 - O-7. The story book's chapter numbers and timeline still use the old count; renumber as arcs land.

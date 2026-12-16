@@ -23,10 +23,11 @@ You settled how the war ends on your call on December 16; that is in Arc 1. You 
     - **Sasuke** gets Hashirama's cells from Obito, whose body was half built from them. They pass to him in chapter 18, when he takes Obito's Rinnegan. He first uses Wood Style in the lab raid (chapter 27). In canon Sasuke has no Hashirama cells, so this is your AU's change.
 11. **Canon until the Infinite Tsukuyomi:** everything up to Madara casting it happens as in canon. The story splits in the next moment: Black Zetsu doesn't stab Madara, and Kaguya never comes out.
 
-Two questions for you, from keeping canon until the Infinite Tsukuyomi:
+**Kakashi's eye:** settled December 16. Madara takes his Sharingan before the casting, and it stays gone, as in canon. A new power for Kakashi is to plan later. This also drops the old idea that the kingdom keeps Obito's other eye, because Obito has no other eye left.
+
+One question for you, from keeping canon until the Infinite Tsukuyomi:
 
 - **The run-up:** does chapter 1 show canon's run-up on the page (the statue, Gai, Hagoromo, the first fight), or open at the moon with that told in short remembered lines? I suggest opening at the moon, since readers know the run-up and the story splits there.
-- **Kakashi's eye:** Madara took Kakashi's Sharingan before the casting. Does Kakashi end the war without it, as in canon, or does Madara give it back with his terms? I suggest leaving it gone. This also drops the old idea that the kingdom keeps Obito's other eye, because Obito has no other eye left.
 
 Two smaller choices can wait for their arcs: whether treaty clause 7 forbids an army (Arc 3), and who is heir presumptive while Sasuke is away (Arc 4).
 
