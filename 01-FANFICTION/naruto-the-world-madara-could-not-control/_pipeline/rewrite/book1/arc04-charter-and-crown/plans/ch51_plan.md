@@ -1,0 +1,9 @@
+# Chapter 51 plan: The Court's Word
+Source: old 42 "The Edge", middle part (midwife carries the court's summons, Purples refuse the barrier, sword only to the king). Old ronin and Rain speaker become Hayato and Asa; old Sagi's role is gone.
+Shape: differs from 48-50 (travel, table, battle). This one is a night court and a long walk, Tane POV with one Karin section. No fight.
+1. Tane POV, the bench house at night. A Naruto clone arrives soaked, tells the four left on the court (Tane, Kenzō, Mori Tetsu, Okabe; Ukai is at Iron) what happened. Charter: the guard is raised only when the court calls it, and only on the land. A hundred went over the stone armed. Mori writes the summons; Okabe checks every clause; Kenzō asks to carry it, Tane says she will: the long tent is hers, she delivered half of it.
+2. Karin POV, dawn at the river. Naruto shows her where the third chakra went out. Prints in the mud stop. She casts her sense out as far as it reaches. "He didn't run. He just stopped being there."
+3. Tane POV, the field. She walks across the snow with Akane and three Purples (Kenzō, Hayato, Asa) behind her. Reads the summons to Kurogane in front of his men. He asks the three to raise the barrier over the company: Cloud is still there, and the grey coat. Kenzō refuses: the court calls it; Hayato and Asa stand with him. Kurogane will answer the court, and give his sword to the king and nobody else. Will not march home while Cloud stands a mile from the wells.
+4. Tane tends the young thrower's nose. Dusk. A bird from Iron with Sasuke's note, a few words: hold the field, both of them. Kurogane hears "both".
+Hook: Kurogane understands the king is holding him the same as Cloud.
+Rest: the_way, looked at, stood, eyes, grey. Proposed lore: court quorum of four may issue a summons while a member is away.
