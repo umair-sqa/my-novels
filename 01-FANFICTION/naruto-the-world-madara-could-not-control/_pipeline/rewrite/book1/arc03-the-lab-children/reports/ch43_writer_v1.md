@@ -1,5 +1,5 @@
 # Chapter 43, writer report (draft v1)
-File: arc03-the-lab-children/chapter_43.md · SHA-256: 4d79cb469b8f0b4018c452126f85a85d2c2d904ec6260037ccb808a342e0f3e7 · Words: 2,025 · Date: 2026-12-16
+File: arc03-the-lab-children/chapter_43.md · SHA-256: 7003cde040422cd064f6a74f748859e7549ee6dc1e11f56b1890542341789f73 · Words: 2,025 · Date: 2026-12-16
 Continues from: chapter 42 (Founding Day). Plan: plans/ch43_plan.md. Source: old chapter 39 (Founding Day), second half, told in fresh wording. Last chapter of Arc 3.
 
 ## What happens

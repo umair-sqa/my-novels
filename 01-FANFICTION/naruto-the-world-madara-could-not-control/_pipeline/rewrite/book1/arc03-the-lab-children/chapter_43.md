@@ -146,7 +146,7 @@ It was polite. It was very short.
 
 *Today this land raised a barrier its own neighbours would have called impossible a month ago. Ronin and a Grass captain raised it, over a crowd, in a heartbeat. Cloud and Stone do not doubt it saved lives today. We do not doubt what else such a thing could guard.*
 
-*Trained barrier ranks, sworn to a crown and set on Fire Country's border, are a hidden village by another name. Until safeguards are agreed, Cloud and Stone will not recognize the Charter adopted this morning. Our traders will keep off every road into this land.*
+*Trained barrier ranks, sworn to a crown and set on Fire Country's border, are a hidden village by another name. Until safeguards are agreed, Cloud and Stone will not recognize the Charter sworn at noon. Our traders will keep off every road into this land.*
 
 No threat sat anywhere in it. Paper and roads, and nothing more.
 
@@ -164,7 +164,7 @@ He crossed the yard to the guest house. Mifune's window still showed a lamp. He 
 
 ---
 
-Mifune's lamp was still burning, and he was still dressed. He'd been expecting someone.
+Mifune opened the door himself, still in his day clothes. He'd been expecting someone.
 
 The two watchers came when he sent for them, in sleeping robes with coats thrown over, the Cloud man carrying his own copy of the note. They stopped inside the door. Sasuke stayed on his feet in the middle of the mat, and the room felt small with four people and one lamp in it.
 
