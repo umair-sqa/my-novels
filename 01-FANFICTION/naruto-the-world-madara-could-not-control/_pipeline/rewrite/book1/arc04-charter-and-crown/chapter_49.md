@@ -1,12 +1,14 @@
 # Chapter 49: The Summit Table
 
+*Late April. Mifune's hall, the Land of Iron.*
+
 The windows of the summit hall were white with snow light, and every face at Mifune's table had turned toward Sasuke before he sat down.
 
 He'd chosen the seat himself the night before: the long side opposite the Kage, with nobody on his left or right. Ukai had refused a cushion and brought a three-legged stool from the kitchens instead, and now he perched on it at Sasuke's shoulder in his two coats, palms on his knees, his gaze going round the room like a man counting nets.
 
 Mifune sat at the head. Ōnoki sat very straight on a cushion that had been padded twice, with Kurotsuchi standing behind him and pretending not to watch his back. Mei smiled at everyone in turn. Gaara sat still, with Kankurō against the wall.
 
-Minato had put on the wide Hokage hat for the occasion, and looked faintly embarrassed under it. Koharu sat at his right in a straight-backed chair, her stick across her knees.
+Minato had put on the wide Hokage hat for the occasion, and kept touching the brim. Koharu sat at his right in a straight-backed chair, her stick across her knees.
 
 Darui sat alone for Cloud, with a case of documents at his elbow and his two notebooks hidden somewhere inside his jacket.
 
@@ -82,7 +84,7 @@ Then she inclined her head, very slightly.
 
 "Withdrawn," she said.
 
-Darui's brush had gone still over his page. His face, turned toward Sasuke, wasn't hostile, quite. He had the look of someone on a cliff path at night, very aware of the edge.
+Darui's brush had gone still over his page. His face, turned toward Sasuke, had the look of someone on a cliff path at night, very aware of the edge.
 
 "You know why we're all up here," he said. "In the cold. With you." He laid his brush down flat. "Nobody here forgot what you can do. That's why we came."
 
@@ -128,7 +130,7 @@ Down at the far end, Naruto got to his feet.
 
 ---
 
-Something in the room moved. It was quieter than the violet hand, and it landed harder.
+Every head at the table turned to the far end.
 
 "So add me," Naruto said.
 

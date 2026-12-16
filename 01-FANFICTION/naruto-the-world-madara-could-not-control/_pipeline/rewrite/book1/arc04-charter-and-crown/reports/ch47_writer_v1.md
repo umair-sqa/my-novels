@@ -13,3 +13,6 @@ Darui inspects the land for Cloud: the fined Grass men, the dawn yard and Kenzō
 
 ## Checks
 Prose gate PASS, 2,000 words.
+
+## Review revision (Arc 4 review by ChatGPT and Gemini)
+Month header added; small fixes from the Arc 4 review (see reviews/arc04_fixes.md). Gate: PASS. Words: 2002. SHA-256: 0fe32f032f798ae500f8c66a549fa72b44982ac959de61311fe1e58c215ef726

@@ -1,5 +1,7 @@
 # Chapter 47: Inspection
 
+*April. The treaty land.*
+
 Darui had been told to count everything, so he started with the goats.
 
 There were eleven on the west field that morning. One of them had a rope halter and a torn ear and was standing on a border stone, looking pleased with itself. Darui wrote *goats, 11* in the first notebook, and under it, after some thought, *one of them is a problem*.
@@ -70,7 +72,7 @@ Afterward Kenzō opened a ledger for him on the yard bench. It was bound in old 
 
 "Four people made it. Four people spent a week flat on their backs after."
 
-Darui wrote *4* in the first notebook, and then, in the second one, *he's proud of them and it hurts him and he doesn't want me to see either*.
+Darui wrote *4* in the first notebook, and then, in the second one, *he counted Asa twice, then looked at the fence for a while*.
 
 "In a year?" he asked.
 
@@ -144,7 +146,7 @@ Darui laughed out loud, once, short.
 
 "Good."
 
-"He'll respect it. Same thing, with him." Darui stood and stretched until his back cracked. "I'll lead Cloud's table at Iron. Hōjō's sixty stay where they are until it's signed. That's the boss's order, and I can't change it." He paused. "Your big captain. The Grass one."
+"He'll respect it. Same thing, with him." Darui stood and stretched until his back cracked. "I'll lead Cloud's table at Iron. Hōjō's sixty stay where they are until it's signed. That's the boss's order, and I can't change it." He rolled one shoulder. "Your big captain. The Grass one."
 
 "Kurogane."
 

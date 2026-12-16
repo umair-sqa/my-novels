@@ -14,3 +14,6 @@ Kakashi to Minato; the Kumo envoy to Darui; Sagi to Shinjirō; the bleeding eye 
 
 ## Checks
 Prose gate PASS.
+
+## Review revision (Arc 4 review by ChatGPT and Gemini)
+Month header added; small fixes from the Arc 4 review (see reviews/arc04_fixes.md). Gate: PASS. Words: 2236. SHA-256: 936b553f0df52acbbe77704eb22fe3a2b0c718beb33358ea898753b71110868d

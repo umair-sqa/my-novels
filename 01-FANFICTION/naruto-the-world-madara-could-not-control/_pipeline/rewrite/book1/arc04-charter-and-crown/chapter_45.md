@@ -1,5 +1,7 @@
 # Chapter 45: Two Reports
 
+*April. The toll-board shed, the land.*
+
 "A day's labour each," Ukai said. "On the common fields, under the field captain, before the barley's in."
 
 The twenty-two Grass men shuffled on the benches of the toll-board shed. Some of them still had frost-mud on their knees from the run down the old road that morning. The cousin of Sagi's, the one who had lowered his spear at the Cloud line, had the last seat on the row, chin raised at the rafters.
@@ -46,7 +48,7 @@ Sasuke set it down.
 
 "Who gets this?"
 
-"A carter takes it to the dry riverbed below the west field. Someone meets him there. I've never seen the face." He paused. "I've put a mark in the corner of every page since the day you read my contract. A small hook, under the date. If they ever show you a report of mine without it, it isn't mine."
+"A carter takes it to the dry riverbed below the west field. Someone meets him there. I've never seen the face." Hatoji wet his lips. "I've put a mark in the corner of every page since the day you read my contract. A small hook, under the date. If they ever show you a report of mine without it, it isn't mine."
 
 Sasuke turned the fair copy over. There, under the date, a tiny hooked stroke, almost nothing.
 

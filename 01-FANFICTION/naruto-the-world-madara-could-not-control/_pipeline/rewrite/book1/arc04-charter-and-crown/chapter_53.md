@@ -1,5 +1,7 @@
 # Chapter 53: Second Harvest
 
+*October. The second harvest, the land.*
+
 Toki had been told to arrive without warning, so he arrived without warning, and nobody on the land so much as looked up.
 
 There were three of them, in grey, with Cloud's mark on their plates and notebooks in their sleeves. They walked in along the old road at midday, bright and cold, in the tenth month, two days into the second harvest, exactly as the settlement allowed. Toki had rehearsed what he'd say at the gate. There was no gate.
@@ -8,7 +10,7 @@ There were fields, gold and stubbled, running out on both sides of the road to t
 
 The dawn yard was empty. Its rows of beaten earth lay bare in the sun, with a rice pot upside down on a post at the end, drying.
 
-The toll board stood where Hōjō's report had said it would. Pinned to it, under a stone to keep the wind off, was a long sheet in a flat, even hand. Every White on the land, by name. Every Yellow. Four Purples, and a line under the fourth, and the number from the treaty written beside the line, and the date.
+The toll board stood where Hōjō's report had said it would. Pinned to it, under a stone to keep the wind off, was a long sheet in a flat, even hand. Every White on the land, by name. Every Yellow. Four Purples, and a line under the fourth, and an 8 beside the line for the treaty's cap, and the date.
 
 Toki copied it out word for word, standing in the road with his breath smoking. The sun had moved a hand's width by the time he finished.
 
@@ -24,7 +26,7 @@ She turned, saw him, and pinched his cheek.
 
 "Eat," she said.
 
-It was the word she'd used every night of the standoff, walking the snow line with a pot on her hip and a ladle in her fist, while Cloud's officers pretended not to see. Toki had been certain, that week, that the land would starve before his company did. He'd eaten three bowls of her soup on the fifth night and been ashamed of it until morning.
+It was the word she'd used every night of the standoff, walking the snow line with a pot on her hip and a ladle in her fist, while Cloud's officers pretended not to see. Toki had been certain, that week, that the land would starve before his company did. He'd eaten three bowls of her soup on the fifth night and lain awake till morning with his jaw tight.
 
 She pressed a fistful of roasted millet into his hand, warm from somewhere, and went back to the boy.
 
@@ -68,11 +70,11 @@ A grey coat had come with carts. The steel had been good, and free, and Kurogane
 
 He looked at each of the three judges in turn: Okabe, dry and patient; Ukai, the fisherman, with his hands folded on the bench; Mori last.
 
-"But I took a stranger's steel to do it, and I took it over the stone, and the court never called. That was wrong. I knew it was wrong at the time. I did it because I was frightened for my people, and that is my excuse, and it isn't enough."
+"But I took a stranger's steel to do it, and I took it over the stone, and the court never called. That was wrong. I knew it was wrong at the time. I did it because I thought Cloud would burn our tents with our children in them, and that is my excuse, and it isn't enough."
 
 Okabe set his brush down. "Who paid for the steel?"
 
-"Nobody." Kurogane's mouth twisted. "That was the part that frightened me afterwards. Steel that good, and nobody wanted a copper for it."
+"Nobody." Kurogane's mouth twisted. "That was the part that kept me awake afterwards. Steel that good, and nobody wanted a copper for it."
 
 Ukai leaned forward. His fisherman's hands were cracked across the knuckles from the cold. "Your hundred. Did any of them ask you where it came from?"
 
@@ -84,7 +86,7 @@ Ukai leaned forward. His fisherman's hands were cracked across the knuckles from
 
 Ukai sat back and said nothing more.
 
-The stable was very quiet. At the back, Sasuke's face did nothing at all.
+The stable was very quiet. At the back, Sasuke had one hand clamped on the doorframe, and the old wood under his fingers had started to smoke.
 
 ---
 

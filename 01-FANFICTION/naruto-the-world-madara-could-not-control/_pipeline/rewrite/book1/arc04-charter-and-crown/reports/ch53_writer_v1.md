@@ -17,3 +17,6 @@ Hook: Sai back after eleven weeks: "I need to show him where they've been sendin
 
 ## Checks
 Gate PASS, 2,036 words. Warning about Mori's age is a false positive (Okabe speaks the "twenty-six years" line).
+
+## Review revision (Arc 4 review by ChatGPT and Gemini)
+Month header added; small fixes from the Arc 4 review (see reviews/arc04_fixes.md). Gate: PASS. Words: 2069. SHA-256: 0d6c451cfbd95b33619142b96ae56e8ec651ff11ce1c8f0d9e8dc8bd21637ea4

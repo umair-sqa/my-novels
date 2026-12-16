@@ -17,3 +17,6 @@ Continues from: chapter_53.md (Second Harvest). Plan: plans/ch54_plan.md.
 
 ## Checks
 Gate PASS, 2,023 words.
+
+## Review revision (Arc 4 review by ChatGPT and Gemini)
+Month header added; small fixes from the Arc 4 review (see reviews/arc04_fixes.md). Gate: PASS. Words: 2037. SHA-256: e64b7e7d9f1efdc85f2a5efc75295702cb32249961bfdd0bf88fd8c57af12754

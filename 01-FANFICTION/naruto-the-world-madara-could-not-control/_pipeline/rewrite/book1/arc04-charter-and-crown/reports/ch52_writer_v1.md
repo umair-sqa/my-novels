@@ -16,3 +16,6 @@ Hook: a second fan banner from the grey coat's empty camp, never washed, made fo
 
 ## Checks
 Gate PASS, 2,045 words.
+
+## Review revision (Arc 4 review by ChatGPT and Gemini)
+Month header added; small fixes from the Arc 4 review (see reviews/arc04_fixes.md). Gate: PASS. Words: 2092. SHA-256: 7389dd8d162441c481e523448a762e1f92cc873c830dc7dd19e1829ad3995d87

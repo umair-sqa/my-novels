@@ -1,5 +1,7 @@
 # Chapter 48: The Iron Road
 
+*Late April. The Iron road.*
+
 Koharu lasted one day in the palanquin.
 
 On the second morning she came out of the inn at the foot of the pass with her travelling cloak buttoned to the chin, walked past the four bearers without a word, and held out her hand to the stable boy for the reins of the grey mare.
@@ -108,7 +110,7 @@ Then Sasuke picked it up and ate.
 
 The last delegations came in slowly through the snow.
 
-Gaara arrived first, with Kankurō, both of them wrapped to the eyes in Suna wool and visibly offended by the weather. Mei came the next afternoon in a palanquin with heated stones in it, and stepped out laughing at something one of her guards had said. Ōnoki came last of the Kage, carried on a litter, with Kurotsuchi walking beside it and scolding the bearers on every step.
+Gaara arrived first, with Kankurō, both of them wrapped to the eyes in Suna wool and glaring at the sky. Mei came the next afternoon in a palanquin with heated stones in it, and stepped out laughing at something one of her guards had said. Ōnoki came last of the Kage, carried on a litter, with Kurotsuchi walking beside it and scolding the bearers on every step.
 
 Cloud came between them. Darui walked in at the head of eight jounin, with snow on his shoulders and both notebooks in his jacket, and saw Sasuke across the courtyard. He lifted one hand, palm out, at the height of his chest. Sasuke lifted his the same.
 
@@ -136,7 +138,7 @@ Minato went very still.
 
 "Who are the birds for?" he asked.
 
-"He hasn't said. He hasn't said anything to anyone." Sai paused. "He sits at the dye shop window and watches the summit road. He's been doing it for two days."
+"He hasn't said. He hasn't said anything to anyone." Sai turned a page in his sketchbook. "He sits at the dye shop window and watches the summit road. He's been doing it for two days."
 
 ---
 

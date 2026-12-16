@@ -1,5 +1,7 @@
 # Chapter 46: The Clerk's Hand
 
+*April. The paper district, Konoha.*
+
 Rain came down on the paper district before dawn, fine and steady, and turned every gutter in that corner of the Leaf into a small grey river.
 
 Sai sat on a roof ridge above it with his knees drawn up and his ink stone tucked inside his coat to keep it dry. He had been sitting there for six hours. Below him, across a lane narrow enough to jump, a lamp burned in an upstairs window of a tidy two-room house with a plum tree in a tub by the door.
@@ -142,7 +144,7 @@ Naruto sat on the edge of the desk. It was a habit his father had stopped tellin
 
 Naruto stared at him. Nothing useful came out.
 
-"I said yes," said Minato. "She wants her own look at it this time. She's been reading it secondhand from a liar for four months." He paused. "And I think she'd like to look at Sasuke once without a clerk in between."
+"I said yes," said Minato. "She wants her own look at it this time. She's been reading it secondhand from a liar for four months." He looked out at the rain. "And I think she'd like to look at Sasuke once without a clerk in between."
 
 "She'll hate it."
 

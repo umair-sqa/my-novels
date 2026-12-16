@@ -1,5 +1,7 @@
 # Chapter 44: The Border Stone
 
+*April. The west field, four days after Founding Day.*
+
 The goat had eaten half a fence and was working on the other half when Genta caught up with it.
 
 He came over the last rise blowing hard, a coil of rope over one shoulder, a little ball of pale light cupped between his palms. The light was the only warm thing on the whole west field. Dawn frost still lay in the ruts, and the goat stood at the very edge of the land, chewing, pleased with itself, one hoof up on the border stone.
@@ -8,7 +10,7 @@ He came over the last rise blowing hard, a coil of rope over one shoulder, a lit
 
 The goat considered him and went on chewing.
 
-He'd been a White for eleven days. Before that he had been the loudest boy in the Grass camp, the one who'd charged Kurogane's own men with a sharpened stick, the one Sasuke had once lifted off his feet by his scarf. Nobody let him forget any of it.
+He'd been a White for eleven days. Before that he had been the loudest boy in the Grass camp, the one who'd charged the king's back with a wooden spear, the one Sasuke had once lifted off his feet by his scarf. Nobody let him forget any of it.
 
 But eleven days ago he had sat in the dawn yard with his hands open and something had come into them that was his, and since then he carried it everywhere, because it kept his fingers from going stiff and because he liked the look on people's faces when they saw it.
 
@@ -82,7 +84,7 @@ Sasuke stopped at the stone.
 
 He was breathing hard, and he was aware of everything at once: the boy's white face, the little light still guttering in his hands, the goat behind him chewing, the scrape of the captain's boots as he turned to face the land.
 
-"Founder," the captain said. He gave a small, correct bow. "Hōjō. I command the escort for Cloud's delegates to Iron. This young man carried a technique across the line, and we're within our rights to hold him until the talks decide what that technique is." He paused. "Your Charter will have to answer for it there."
+"Founder," the captain said. He gave a small, correct bow. "Hōjō. I command the escort for Cloud's delegates to Iron. This young man carried a technique across the line, and we're within our rights to hold him until the talks decide what that technique is." He glanced up the road toward the hills. "Your Charter will have to answer for it there."
 
 "He was chasing a goat."
 
@@ -92,7 +94,7 @@ The feet behind Sasuke arrived. He knew without looking how many: twenty, maybe 
 
 Hōjō tipped his chin at them. "Well. That's a weapon."
 
-Heat came into Sasuke's left eye, as it always did now when he was angry, a pressure behind the bone like a hand pushing from inside. The rings wanted to turn. He could feel how easy it would be. The boy over here and the captain over there, a lump of rock left in Hōjō's fist. Nobody hurt. One breath.
+Heat came into Sasuke's left eye, the way it always did now, a pressure behind the bone like a hand pushing from inside. The rings wanted to turn. He could feel how easy it would be. The boy over here and the captain over there, a lump of rock left in Hōjō's fist. Nobody hurt. One breath.
 
 Hōjō saw it in his face. He had a soldier's eye for faces.
 
@@ -154,7 +156,7 @@ He had run too, which he should not have done, and he was grey to the lips, as g
 
 "Six."
 
-"Sixty were behind them." Kenzō's voice shook, and it was not from the running. "You named me heir four days ago, with six hundred people watching. And this morning the heir got to stand behind a fence and watch the crown offer itself up as a hostage."
+"Sixty were behind them." Kenzō's voice shook. He'd had his breath back for a while. "You named me heir four days ago, with six hundred people watching. And this morning the heir got to stand behind a fence and watch the crown offer itself up as a hostage."
 
 "It worked."
 

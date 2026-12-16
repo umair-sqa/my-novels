@@ -1,5 +1,7 @@
 # Chapter 55: Road Out
 
+*November. The dawn yard, then the south road.*
+
 Naruto had come the night before, with nothing to carry and nowhere he had to be, and so he was awake before anyone to watch the dawn yard fill.
 
 The joint envoy could stand anywhere. He picked the fence by the woodpile, where the frost was thinnest, and blew on his hands.
@@ -12,7 +14,7 @@ Naruto knew where she'd go. He'd seen it on every visit for more than a year: th
 
 She went past the back row.
 
-She went past the next one, and the one after that, with the whole yard pretending very hard not to watch. Then she stepped into a gap halfway along, with Kaito on one side and a Sand girl Naruto half remembered was called Mina on the other, and held her hands out over the frozen dirt, palms down, like everybody else.
+She went past the next one, and the one after that, with the whole yard pretending very hard not to watch. Then she stepped into a gap halfway along, with Kaito on one side and a Sand girl Naruto half remembered was called Mio on the other, and held her hands out over the frozen dirt, palms down, like everybody else.
 
 Nobody said anything. Naruto understood why. The first person to say anything would be the person who made her stop.
 
@@ -28,7 +30,7 @@ Akane stared at it.
 
 Sasuke tipped the pot. One grain fell, struck the light, and bounced.
 
-The whole yard let its breath out together. It wasn't a cheer. It was quieter and bigger than a cheer, six hundred people exhaling into the cold at once, and the cloud of it hung over the rows for a moment in the first sun.
+The whole yard let its breath out together, six hundred people at once, quieter than any cheer, and the cloud of it hung over the rows for a moment in the first sun.
 
 Akane kept her eyes on her hands. Her mouth had come open a little. Her face had gone soft at the edges in a way Naruto had never seen it go, and she didn't seem to know it had.
 
@@ -120,7 +122,7 @@ Akane stood at the end of the line with her arms folded. She'd said what she had
 
 Naruto was sitting on a rock where the old road met the flats when Sasuke came down.
 
-He got up and fell in beside him without asking. They walked south together through the mud, past the place where two armies had trampled the snow flat for a week and the melt had turned it all to brown soup.
+He got up and fell in beside him without asking. They walked south together through the mud, past the field where two armies had sat a week in the spring snow. It was stubble now, cut and gleaned, and the mud was autumn's.
 
 "Kakashi-sensei says they'll unseal another room of Danzō's stuff when it thaws," Naruto said. "The council gave up fighting him. Koharu switched her vote."
 
@@ -162,7 +164,7 @@ A man and a woman, both dressed for walking, with no village mark on them anywhe
 
 Naruto stopped. He kept the gold down, but he could feel it waiting close under his skin.
 
-"We reached the camp in the hills before Cloud's scouts did," the woman said, in a voice that gave nothing away. "The one off the river road. We left the banner where they'd find it."
+"We reached the camp in the hills before Cloud's scouts did," the woman said, in a voice that gave nothing away. "The one off the river road. We left the banner where they'd find it. The grey coat had already cleared out. We've been a step behind him for longer than you have."
 
 "Why?" Sasuke asked.
 
@@ -180,7 +182,9 @@ Naruto took a single step toward the stone. The mud hissed under his heel.
 
 "So why are we standing here?"
 
-Sasuke considered the two of them across the stone. The white cloth. Their open hands, which hadn't moved. The road behind them, running south and east toward a river full of salt barges, toward a landing where Sai had lost a man, toward a code on a list that nobody in the Leaf could read.
+Sasuke's hand had gone to his sword hilt on its own. He took it away, slowly.
+
+He considered the two of them across the stone. The white cloth. Their open hands, which hadn't moved. The road behind them, running south and east toward a river full of salt barges, toward a landing where Sai had lost a man, toward a code on a list that nobody in the Leaf could read.
 
 "If we take them, they'll tell us nothing," he said. "And we'll be standing here with two people who won't talk and no road." His eyes stayed on them. "If they go, they go somewhere. And I follow."
 

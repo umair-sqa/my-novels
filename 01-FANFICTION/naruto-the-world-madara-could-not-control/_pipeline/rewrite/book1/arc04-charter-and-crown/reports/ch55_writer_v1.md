@@ -15,3 +15,6 @@ Continues from: chapter_54.md (Teacher). Plan: plans/ch55_plan.md. Last chapter 
 
 ## Checks
 Gate PASS, 2,346 words.
+
+## Review revision (Arc 4 review by ChatGPT and Gemini)
+Month header added; small fixes from the Arc 4 review (see reviews/arc04_fixes.md). Gate: PASS. Words: 2377. SHA-256: 4069d612777806046fad8fce403c17576f9bcfcc8080500118d8906aa2589894

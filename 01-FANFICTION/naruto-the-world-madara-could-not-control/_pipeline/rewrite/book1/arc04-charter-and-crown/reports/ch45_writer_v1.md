@@ -21,3 +21,6 @@ Opens on a court ruling (dialogue). Four sections, four POVs (Ukai's room, Sasuk
 
 ## Checks
 Prose gate PASS, 2,049 words.
+
+## Review revision (Arc 4 review by ChatGPT and Gemini)
+Month header added; small fixes from the Arc 4 review (see reviews/arc04_fixes.md). Gate: PASS. Words: 2057. SHA-256: e966ae94c37f518bd34b5b0343734050b16d02ecb8effa9efc82bd4426900b2c

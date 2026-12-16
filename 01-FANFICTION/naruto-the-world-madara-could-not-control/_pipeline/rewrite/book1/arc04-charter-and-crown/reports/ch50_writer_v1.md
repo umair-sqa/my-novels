@@ -12,3 +12,6 @@ Naruto runs two days from Iron in sage mode and walks into the empty snow betwee
 
 ## Checks
 Prose gate PASS.
+
+## Review revision (Arc 4 review by ChatGPT and Gemini)
+Month header added; small fixes from the Arc 4 review (see reviews/arc04_fixes.md). Gate: PASS. Words: 2069. SHA-256: cca8ea2f07375dbefc45146bfb1b4182342b7a5052cbef268005d9badc7f32c6

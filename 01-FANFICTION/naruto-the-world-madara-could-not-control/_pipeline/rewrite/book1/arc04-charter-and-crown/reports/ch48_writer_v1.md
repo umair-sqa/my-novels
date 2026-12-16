@@ -13,3 +13,6 @@ Koharu rides the switchbacks to Iron and asks Naruto what Sasuke eats. Sasuke wa
 
 ## Checks
 Prose gate PASS, 2,007 words.
+
+## Review revision (Arc 4 review by ChatGPT and Gemini)
+Month header added; small fixes from the Arc 4 review (see reviews/arc04_fixes.md). Gate: PASS. Words: 2016. SHA-256: 9258b1c1b770e7d9983b19d04897677fce3bee6799bf0c90a50ec4308b4ad804

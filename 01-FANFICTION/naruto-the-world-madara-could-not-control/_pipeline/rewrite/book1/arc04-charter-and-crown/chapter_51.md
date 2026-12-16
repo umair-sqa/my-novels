@@ -1,5 +1,7 @@
 # Chapter 51: The Court's Word
 
+*Late April. The land, then the field.*
+
 The knock came a little after midnight, and Tane was already awake, because babies kept their own hours and so did she.
 
 She opened the bench house door with a lamp in one hand. A blond boy stood in the rain, soaked to the skin, steam coming off his shoulders in the cold. He was breathing hard. Behind him the mud of the road shone in the lamplight with one line of footprints in it, running straight.

@@ -15,3 +15,6 @@ Plan: plans/ch46_plan.md. Source: old chapter 40, last third.
 
 ## Checks
 Prose gate PASS, 2008 words.
+
+## Review revision (Arc 4 review by ChatGPT and Gemini)
+Month header added; small fixes from the Arc 4 review (see reviews/arc04_fixes.md). Gate: PASS. Words: 2017. SHA-256: ca0b435004fdb5934ad1f6e48395ebbe813017a1627861e369483da8715cfbc3

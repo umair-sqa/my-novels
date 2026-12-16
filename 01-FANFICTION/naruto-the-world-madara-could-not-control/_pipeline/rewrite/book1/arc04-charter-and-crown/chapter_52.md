@@ -1,5 +1,7 @@
 # Chapter 52: The Eighth Day
 
+*Late April into May. The field.*
+
 The first morning, the women came across the snow with pots.
 
 Hōjō watched them come, arms folded, from the head of his block. There were eleven of them, Rain women in oiled capes and Grass grandmothers in quilted coats and two Sand girls who couldn't have been more than fourteen, and they carried the pots between them on poles, steaming. A red-haired woman in glasses walked at the head of the line, shouting at everybody.
@@ -58,7 +60,7 @@ Hōjō came back the next night. And the one after.
 
 Hōjō turned his bowl in his hands.
 
-"Twenty-six years in grey," he said. "Two Raikage. If a hundred of their men had marched over a border, either of them would have been there by dark, roaring." He paused. "This one sits and writes."
+"Twenty-six years in grey," he said. "Two Raikage. If a hundred of their men had marched over a border, either of them would have been there by dark, roaring." He blew on his tea. "This one sits and writes."
 
 "They're not his men," said the envoy. "That's sort of the point. Ask him. He'll tell you for an hour."
 
@@ -94,7 +96,7 @@ They wrote both halves in.
 
 On the fourth morning they put their seals to it, and it cost what it cost.
 
-The land would keep a small guard: Purples capped at a number written in the treaty, the roll published each season on every toll board in five countries. Any signatory could send inspectors to the yard, and Cloud could send them without warning.
+The land would keep a small guard: Purples capped at eight, the number written into the treaty, the roll published each season on every toll board in five countries. Any signatory could send inspectors to the yard, and Cloud could send them without warning.
 
 Sasuke swore the oath on the armor standing, in front of Mifune and every delegate, and in Ōnoki's clause, beside his own name, there was a second name, with a blank space under it waiting for a seal. Kurogane Hōsen's company would carry no steel over any border for a full year, until Founding Day came round again.
 
@@ -125,6 +127,8 @@ Then he walked on without a word, and behind him two Grass men went quietly to t
 He stopped beside the envoy, untied the cord on the roll, and began to read.
 
 He read every line. The guard and its number. The published roll. Who could inspect, and Cloud's right to come unannounced. The oath, with two names under it. The clause about Kurogane's company, which he read in exactly the same voice as the rest. The recognition. The nine. His voice wasn't loud. It reached both lines anyway, across all that hush.
+
+Then he crouched and held the roll down, open at the oath. Naruto bit his thumb, the way he would for a summoning, and pressed it into the blank space under the second name, which was his.
 
 When he finished, Hōjō set down his tea and walked out across the snow.
 

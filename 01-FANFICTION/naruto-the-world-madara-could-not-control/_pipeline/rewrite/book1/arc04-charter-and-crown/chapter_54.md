@@ -1,5 +1,7 @@
 # Chapter 54: Teacher
 
+*October. The inn's back room, the stable, the yard.*
+
 Sai wouldn't sit until Sasuke did.
 
 They had the inn's back room to themselves, past midnight, with one lamp and the trestle cleared of everything but what had come in that week. Sai had eaten two bowls of Karin's soup standing up, under her eye, and then refused the third. His hands had finally gone still on the second bowl.
@@ -42,9 +44,9 @@ Sai nodded, as if that answered something, and went.
 
 In the morning, before he spoke to anyone else, Sasuke walked to the stable and asked the court to hear him.
 
-The three of them sat behind the bench in their coats with their breath showing. Mori in the middle. Ukai on the left, rubbing his cracked knuckles. Okabe's seat on the right was empty for the first time in a year, and somebody had put a jar of dried grass on it, which nobody had moved.
+The judges sat behind the bench in their coats with their breath showing. Mori in the middle. Ukai on the left, rubbing his cracked knuckles. Okabe's seat on the right was empty for the first time in a year, and somebody had put a jar of dried grass on it, which nobody had moved.
 
-That left two. Two was enough to listen.
+That left two. Two could hear him out. Anything binding would wait for a third.
 
 Sasuke stood in the straw and told them what was on the trestle. He kept it short. He told them about the banner, and the list from the Leaf, and where the barges went.
 

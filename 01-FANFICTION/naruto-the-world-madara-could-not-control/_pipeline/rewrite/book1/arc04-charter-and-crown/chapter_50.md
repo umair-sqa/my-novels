@@ -1,10 +1,12 @@
 # Chapter 50: The Field
 
+*Late April. The Iron pass, then the field below the land.*
+
 Naruto ran for two days without stopping to sleep.
 
 He came down off the Iron pass in sage mode, with the toad's orange smudged round his eyes and the whole mountain humming under his feet, and he held it until the snow turned to slush and the slush turned to mud. Then he ate four rice balls standing up in a waystation yard, drank a bucket of water, and took it up again.
 
-He could feel them long before he could see them. A hundred people bunched tight on one side, hot and frightened. Sixty on the other, cooler, packed close as fists. And between them, nothing. A wide cold gap in the world, like a held breath.
+He could feel them long before he could see them. A hundred people bunched tight on one side, hot and ragged, breath held too long. Sixty on the other, cooler, packed close as fists. And between them, nothing. A wide cold gap in the world, like a held breath.
 
 He topped the last ridge on the second evening, just as the light was going.
 
@@ -12,7 +14,7 @@ The field lay below him, white and flat, a mile past the border stone on the Riv
 
 Hōjō's sixty stood in the west in a tight grey block. They hadn't drawn yet. Every hand was resting on a hilt.
 
-Between the two companies, about three hundred yards of snow lay untouched. Nobody had put a foot in it.
+A late snow had come down over these hills two nights before. Between the two companies, about three hundred yards of it lay untouched. Nobody had put a foot in it.
 
 Naruto went down the slope at a walk. He crossed the line of the Grass flank without looking at anybody, walked out into the empty snow, and stopped in the middle of it.
 
@@ -42,7 +44,7 @@ Kurogane's jaw worked.
 
 "I'm a lot of men, actually," said Naruto. "That's sort of my whole thing."
 
-Somebody in the Grass line laughed, high and nervous, and was hushed.
+Somebody in the Grass line laughed, too high, and was hushed.
 
 Across the field, Captain Hōjō hadn't moved. He stood at the front of his block with his feet planted and his eyes on Kurogane, and Naruto could feel his chakra in sage mode, tight and cold, wound like a spring.
 
@@ -186,6 +188,8 @@ Naruto held his breath.
 
 And between one heartbeat and the next, the chakra wasn't there.
 
-It went out whole. It hadn't faded, or slipped under the water, or gone round a bend. One moment a man stood on the riverbank in the dusk. The next, the place where he'd been was empty. The world simply closed over it.
+It went out whole. It hadn't faded, or slipped under the water, or gone round a bend. One moment a man stood on the riverbank in the dusk. The next, the place where he'd been was empty.
+
+Naruto had felt a space technique once, in the war: a twist in the air like water going down a drain. There was no twist here. Sage sense found no seam and no pull, only a riverbank with nobody on it.
 
 Out on the bank, Naruto's four clones skidded to a stop in the mud and stood staring at nothing.
