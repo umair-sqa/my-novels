@@ -70,6 +70,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 49 | The Summit Table | Sasuke | `arc04-charter-and-crown/chapter_49.md` |
 | 50 | The Field | Naruto | `arc04-charter-and-crown/chapter_50.md` |
 | 51 | The Court's Word | Tane, Karin | `arc04-charter-and-crown/chapter_51.md` |
+| 52 | The Eighth Day | Hōjō, Sasuke | `arc04-charter-and-crown/chapter_52.md` |
 
 ## Inside each arc folder
 
