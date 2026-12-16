@@ -168,7 +168,7 @@ It should have been closing already. Everything on Madara closed. Every cut Sasu
 
 This one crawled. The edges drew together a hair at a time, and the blood kept coming.
 
-Sasuke swallowed. His voice came out rough. "The gold. It's the gold. When you hit him with it, it stays."
+Sasuke swallowed. His voice came out rough. "The gold. It's the old man's chakra, the Sage's. When you hit him with it, it stays."
 
 Naruto skidded to a stop beside him, chest heaving. "So we just keep hitting him with it?"
 

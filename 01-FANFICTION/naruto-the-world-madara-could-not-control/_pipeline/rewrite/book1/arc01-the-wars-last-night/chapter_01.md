@@ -46,7 +46,7 @@ The swap pulled at him afterward, a dull ache behind the left eye. His vision sw
 
 Naruto's staff hit from the front in the same breath.
 
-Madara went skidding backward across the rock, heels carving two pale lines, black robe torn from shoulder to hip. He stopped at the edge of a crater. He touched the cut with two fingers and studied the blood on them.
+Madara went skidding backward across the rock, heels carving two pale lines, black robe torn from shoulder to hip. He stopped at the edge of a crater. He touched the cut with two fingers and studied the blood on them. Under the torn cloth the skin was already sealing, edge to edge, before the blood could run.
 
 One brow went up. That was all.
 

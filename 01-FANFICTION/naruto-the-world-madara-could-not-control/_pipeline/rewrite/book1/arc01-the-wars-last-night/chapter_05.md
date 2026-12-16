@@ -26,7 +26,7 @@ He walked on.
 
 His shoulder ached where the Uchiha boy's sword had gone in. He put two fingers to it under the robe. The wound was still open. It had shrunk to the width of a thumb, and it wept slowly, a thin warm line down the inside of his arm. Anything else in the world would have closed by now.
 
-The other one's gold was still in it. He could feel it in there, small and bright and stubborn, refusing to leave.
+The other one's gold was still in it. He could feel it in there, small and bright and stubborn, refusing to leave. The Sage's chakra. His body knew how to close any wound but one made with that.
 
 He let his hand fall.
 
