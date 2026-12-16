@@ -1,5 +1,5 @@
 # Chapter 47, writer report (draft v1)
-File: arc04-charter-and-crown/chapter_47.md · SHA-256: c7783f4456eb4b22774f35c0893112529246cb62e951f0ae8984ffc54aa6527c · Words: 2,000 · Date: 2026-12-16
+File: arc04-charter-and-crown/chapter_47.md · SHA-256: db2a9dad22c002a851e966d3fcdf7f0b3b6cc546e6fb36f220f60334267b277b · Words: 2,000 · Date: 2026-12-16
 Plan: plans/ch47_plan.md. New chapter, no old source.
 
 ## What happens

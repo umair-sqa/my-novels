@@ -42,7 +42,7 @@ One of the Grass men straightened, saw the cloud on Hōjō's forehead plate, and
 
 ---
 
-He saw the dawn yard first, because Kenzō was in it.
+He saw the dawn yard next, because Kenzō was in it.
 
 Forty people sat on mats in rows on the frozen ground, their hands open on their knees. Most of them wore white cords at the wrist. A few wore yellow. They were farmers and Rain refugees and Grass men, mostly, with a sprinkling of old women and a boy of about twelve who kept sneaking looks at the visitors when he should have been watching his hands.
 
