@@ -184,7 +184,7 @@ Koharu said nothing. She had turned to the window. From there she could see the 
 
 ---
 
-That evening a fresh sheet went up beside the ruling, and Okabe nailed it there with his own hands while the land watched. Tane and Ukai and Kenzō stood with him, and Mori held the lamp. It went up under the ruling, beside the Ordinance and the bench's nine old notes and the trust note gone soft with weather.
+That evening a fresh sheet went up beside the ruling, and Okabe nailed it there with his own hands while the land watched. Tane and Ukai and Kenzō stood with him, and Mori held the lamp. It hung beside the Ordinance and the bench's nine old notes and the trust note gone soft with weather.
 
 *From the bench. Everything decided this morning stands on a single ordinance and on a forum five villages accepted ahead of time. Nobody can appeal it. A judge on this case was also a party to it, until he left his seat. This land is bound by the ruling only because it agreed to be.*
 
@@ -208,7 +208,7 @@ Sasuke's gaze travelled the planks. Trust note, Ordinance, ruling. A roll of nam
 
 "Then we learn," he said.
 
-Akane had stopped beside him with the clinic chest under her arm. She'd carried it everywhere for eleven days. Her gaze stayed on Okabe's sheet.
+Akane had stopped beside him with the clinic chest under her arm. She'd carried it everywhere for close to two weeks. Her gaze stayed on Okabe's sheet.
 
 "We?"
 
@@ -220,10 +220,10 @@ Naruto grinned and went off to find his bed. Sasuke stayed. So did she.
 
 When the yard had emptied, Akane lowered the chest into the snow between their boots.
 
-"The Leaf man who teaches reading," she said. "The one who never turns a page. Eleven nights ago he picked this lock while Karin was out delivering a Grass baby. I caught him with the lid up."
+"The Leaf man who teaches reading," she said. "The one who never turns a page. Two weeks back he picked this lock while Karin was out delivering a Grass baby. I caught him with the lid up."
 
 Sasuke turned his head very slowly.
 
-"Eleven nights," he said.
+"Two weeks," he said.
 
 "You were busy being a judge." She met his eyes, red into ringed. "He smiled at me and walked off. He's still in the schoolroom. He's teaching Natsu his letters."
