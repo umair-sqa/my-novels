@@ -160,7 +160,7 @@ The last dawn of March, three people passed Purple.
 
 Sasuke made no announcement. He never did, for any rank. Once the rice pots were scraped, the three walked up to the front of the rows and did what the rank asks, out in the frost, with two hundred settlers and four hundred newcomers and the two watchers with their notebooks all looking on.
 
-Kenzō went first, steady and unhurried, as he did everything. After him came the ronin who'd earned Yellow at his elbow in the first winter.
+Kenzō went first, steady and unhurried, as he did everything. After him came Hayato, the ronin who'd earned Yellow at his elbow in the first winter.
 
 Last was Kurogane Hōsen.
 
