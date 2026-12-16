@@ -1,5 +1,5 @@
 # Chapter 17, writer report (draft v1)
-File: arc02-founding/chapter_17.md · SHA-256: 577edb158a11b8bad27c900eea5adba847fd9301b896040221e948a36fb8d8ef · Words: 2,127 · Date: 2026-12-16
+File: arc02-founding/chapter_17.md · SHA-256: 4d1c5a10d67c06b7bf68146ea7fffcf55870c965c2b4c530cea3db034d8d68b4 · Words: 2,127 · Date: 2026-12-16
 Continues from: chapter_16.md. Plan: plans/ch17_plan.md.
 
 ## What happens

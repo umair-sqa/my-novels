@@ -8,7 +8,7 @@ Fifty-eight. Steady. Too slow for a man his size who had slept badly, and she kn
 
 "Breathe in," she said.
 
-Obito breathed in. Under her other palm, flat on his back, his chakra moved like a river under ice. Most of it ran where it should. A thin, cold thread of it ran the wrong direction, up the side of his neck and into the left eye, and did not come back.
+Obito breathed in. Under her other palm, flat on his back, his chakra moved like a river under ice. Most of it ran where it should. A thin, cold thread of it ran the wrong direction, up the side of his neck and into the right eye, and did not come back.
 
 She had found that thread the day she arrived with Lady Tsunade's crates. It had been a trickle then. This morning it was the width of a finger.
 
