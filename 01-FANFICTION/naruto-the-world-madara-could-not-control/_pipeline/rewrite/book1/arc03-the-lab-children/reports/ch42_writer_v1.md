@@ -1,5 +1,5 @@
 # Chapter 42, writer report (draft v1)
-File: arc03-the-lab-children/chapter_42.md · SHA-256: 782ef3a25278c1e36704ccf3c8e935191507d677b8d958b826de83094db3bd87 · Words: 2,010 · Date: 2026-12-16
+File: arc03-the-lab-children/chapter_42.md · SHA-256: 8b69d927b25b2c9f7e203ba9e1b5173b36d1a42aebf7f51a27848372472148d5 · Words: 2,013 · Date: 2026-12-16
 Continues from: chapter 41 (Four Hundred). Plan: plans/ch42_plan.md. Source: old chapter 39 (Founding Day), first half, told in fresh wording.
 
 ## What happens
@@ -23,4 +23,4 @@ Ceremony chapter with a quiet open and a hard cut at the end. Turn: the volley. 
 - Asa passed Purple nine days before Founding Day.
 
 ## Checks
-Prose gate PASS, 2,010 words, no fails. Warnings: under the 3,000 config target, 6-word echoes only.
+Prose gate PASS, 2,013 words, no fails. Warnings: under the 3,000 config target, 6-word echoes only.

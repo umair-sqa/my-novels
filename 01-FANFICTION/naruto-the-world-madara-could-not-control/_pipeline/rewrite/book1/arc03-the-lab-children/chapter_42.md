@@ -136,7 +136,7 @@ That afternoon the whole land went down to the riverside meadow to celebrate. No
 
 Fires, food, so much shouting the crows gave up and left. Children everywhere you looked.
 
-The nine, the Grass orphans, Mina hugging her cloth bag, a hundred more whose names Sasuke was still learning. Jūgo had nailed barn planks into a table that ran half the meadow. Suigetsu stood on a stump teaching small boys to spit water clean over a cart, while Karin yelled at him from the clinic tent to quit it.
+There were the nine, the Grass orphans, Mina hugging her cloth bag, and a hundred more whose names Sasuke was still learning. Jūgo had nailed barn planks into a table that ran half the meadow. Suigetsu stood on a stump teaching small boys to spit water clean over a cart, while Karin yelled at him from the clinic tent to quit it.
 
 The Suna families hung back at first. Then less. By the third soup pot Mina's mother was ladling for the Rain grandmothers.
 
@@ -176,7 +176,7 @@ She huffed through her nose, which from Akane counted as a laugh. Her eyes went 
 
 After a while Natsu came too, leaning his whole weight on her hip, and the three of them watched the meadow.
 
-Near the middle, Asa the Rain speaker knelt over a soup pot, ladle in her fist, laughing at something her neighbour had said. Nine days ago, alone in the dawn frost with only Kenzō watching, she'd passed Purple. She'd told her own family. Kenzō had kept it to himself as well. That was how he was.
+Near the middle, Asa the Rain speaker knelt over a soup pot, ladle in her fist, laughing at something her neighbour had said. Nine days ago, alone in the dawn frost with only Kenzō watching, she'd passed Purple. She'd told only her own family, and Kenzō had kept it to himself. That was how he was.
 
 Natsu pulled at Sasuke's sleeve.
 
