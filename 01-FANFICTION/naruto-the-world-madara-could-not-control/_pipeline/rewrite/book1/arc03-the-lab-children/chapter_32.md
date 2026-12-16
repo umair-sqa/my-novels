@@ -48,7 +48,7 @@ It was a lamp, a cheap clay one with a smoking wick, held in two hands by a girl
 
 Gaara glanced toward the salamander. "My brother is helping."
 
-She considered the puppet, and Kankurō behind it, and seemed to decide that this counted for something but not a great deal. "My name is Sayo," she said. "I'm from a village you don't know. It's gone now."
+She considered the puppet, and Kankurō behind it, and seemed to decide that this counted for something but not a great deal. "My name is Mio," she said. "I'm from a village you don't know. It's gone now."
 
 "I'm sorry."
 
@@ -60,7 +60,7 @@ The wind threw itself on the eastern face. Gaara fed the knot behind his eye and
 
 "It isn't that place," he said, at last. "Yet."
 
-Sayo nodded as if this were a reasonable answer, and carried her lamp back across the dark to wherever her mother was. Gaara watched the small flame go until the shapes of sleepers swallowed it.
+Mio nodded as if this were a reasonable answer, and carried her lamp back across the dark to wherever her mother was. Gaara watched the small flame go until the shapes of sleepers swallowed it.
 
 Kankurō said nothing for a long while. Then, very low: "Yet?"
 
@@ -200,7 +200,7 @@ Behind the veil, so slightly that only Gaara caught it, Baki smiled.
 
 Past midnight Gaara walked the outer market alone. The families lay in rows under the stall awnings, packed close for warmth.
 
-Sayo had found a heap of grain sacks and fallen asleep on top of it with her cloth bag for a pillow. Her mother sat up beside her, wide awake, and watched the Kazekage step between the sleepers. Fear sat in her face, and under it something steadier that she kept to herself.
+Mio had found a heap of grain sacks and fallen asleep on top of it with her cloth bag for a pillow. Her mother sat up beside her, wide awake, and watched the Kazekage step between the sleepers. Fear sat in her face, and under it something steadier that she kept to herself.
 
 Kankurō caught up with him by the cistern.
 
