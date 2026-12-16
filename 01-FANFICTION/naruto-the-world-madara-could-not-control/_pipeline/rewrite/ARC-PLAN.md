@@ -2,24 +2,31 @@
 
 Exported Dec 16, 2026 from the Claude Doc of the same name (https://claude.ai/artifact/TtLMVLYhrPUVN77XKu36Ed). The settled decisions are logged in `DECISIONS.md` beside this file; where the two differ, `DECISIONS.md` wins. Chapter numbers here are the NEW rewrite count unless marked old.
 
+
 The rewrite tells Book 1 in about 80 chapters of about 2,000 words each, across six arcs. It opens with a live, near-canon battle that Madara wins, and ends the war with his change of heart. You settled the main decisions on December 16; they are listed first.
 
 ## Decisions you settled
 
-You settled how the war ends on your call on December 16; that is in Arc 1. You also chose these ten on December 16.
+You settled how the war ends on your call on December 16; that is in Arc 1. You also chose these eleven on December 16.
 
 1. **Obito: no trial.** Once his Rinnegan finishes waking, he uses it to revive the dead, and dies doing it.
 2. **Who comes back:** a few hundred at most, everyone killed after the Ten-Tails returned, such as Neji, Shikaku and Inoichi. Then, as his penance, Obito brings back Minato. Last, he chooses to bring back Kushina too. She is the one exception to his rule. She has no body, so the Rinnegan takes far more from him. His hair turns white, like Nagato's, and his body fails. Everyone else who died earlier stays dead, about 40,000 of the alliance.
 3. **Madara after the war:** he lives offstage, in the land his terms name, and is rarely seen. His terms make Sasuke its keeper.
-4. **Obito's eyes:** Obito's body is so worn by Kushina's revival that Sasuke's Yin power takes his Rinnegan whole. Sasuke gains the Rinne Sharingan in both eyes, far beyond canon, with no cost on his sight. The eyes level the field with Naruto, whose sage art needs no tailed beast to reach its peak. Sasuke's power is why the kingdom can stand. Obito's other eye stays in the kingdom's keeping.
-5. **How the battle is told:** live from chapter 1, in seven chapters, but as something remembered. Each chapter opens on a short line from after the war, then drops into the fight. The kingdom idea is planted inside it.
-6. **Canon:** Hagoromo's gift happens off the page before chapter 1, and is never used to seal Kaguya. It fades over up to a year. The more it's used, the sooner it goes; forced hard, it lasts about six months.
+4. **Obito's eyes:** as in canon, Madara takes his Rinnegan back from Obito before the casting. After Naruto heals Obito, a new Rinnegan wakes in Obito's own remaining eye. Kushina's revival wears his body down so far that Sasuke's Yin power takes it whole. Sasuke already has one Rinnegan from Hagoromo's gift, as in canon, so he ends with the Rinne Sharingan in both eyes, with no cost on his sight. The eyes level the field with Naruto, whose sage art needs no tailed beast to reach its peak. Sasuke's power is why the kingdom can stand.
+5. **How the battle is told:** canon holds until Madara casts the Infinite Tsukuyomi (decision 11). The rematch after it is told live in seven chapters, but as something remembered. Each chapter opens on a short line from after the war, then drops into the fight. The kingdom idea is planted inside it.
+6. **Hagoromo's gift:** as in canon, Naruto and Sasuke receive it before the casting. It is never used to seal Kaguya. It fades over up to a year. The more it's used, the sooner it goes; forced hard, it lasts about six months.
 7. **Book 1 ending:** Road Out. Sasuke leaves Konoha, though he told Naruto he'd become Hokage. The war changed him. Madara beat them and he nearly died. He watched the strongest man win, then choose not to rule.
 8. **The strangers and the buyer:** the strangers are survivors hunting the same buyer. The buyer is a hidden order outside the moon.
 9. **Ages and calendar:** 17 at the war and 18 by Founding Day. The war falls in early summer. Each chapter shows its month under the title.
 10. **Wood Style for both:** Naruto and Sasuke each gain Wood Style on top of their powers. They stay level with each other, never one above. It doesn't fade with Hagoromo's gift.
     - **Naruto** inherits Asura's power, as Hashirama did before him. Hagoromo's gift wakes it in chapter 6: Madara finds nothing growing in the dead world, then wood grows where Naruto gets up. That is part of what cracks Madara.
     - **Sasuke** gets Hashirama's cells from Obito, whose body was half built from them. They pass to him in chapter 18, when he takes Obito's Rinnegan. He first uses Wood Style in the lab raid (chapter 27). In canon Sasuke has no Hashirama cells, so this is your AU's change.
+11. **Canon until the Infinite Tsukuyomi:** everything up to Madara casting it happens as in canon. The story splits in the next moment: Black Zetsu doesn't stab Madara, and Kaguya never comes out.
+
+Two questions for you, from keeping canon until the Infinite Tsukuyomi:
+
+- **The run-up:** does chapter 1 show canon's run-up on the page (the statue, Gai, Hagoromo, the first fight), or open at the moon with that told in short remembered lines? I suggest opening at the moon, since readers know the run-up and the story splits there.
+- **Kakashi's eye:** Madara took Kakashi's Sharingan before the casting. Does Kakashi end the war without it, as in canon, or does Madara give it back with his terms? I suggest leaving it gone. This also drops the old idea that the kingdom keeps Obito's other eye, because Obito has no other eye left.
 
 Two smaller choices can wait for their arcs: whether treaty clause 7 forbids an army (Arc 3), and who is heir presumptive while Sasuke is away (Arc 4).
 
@@ -46,37 +53,41 @@ Six arcs, about 80 chapters. Arcs 1 to 5 keep the story you have and tighten it.
 
 This arc replaces the testimony chapters with a live fight of about 14,000 words in seven chapters. It is told as something remembered: each chapter opens on a short line from after the war, then drops into the fight as it happens. It uses what you settled on December 16:
 
-- **Madara wins.** He beats Naruto and Sasuke fairly, then sees the world under the Infinite Tsukuyomi is dead, not reborn. That changes his heart.
-- **Black Zetsu vanishes.** He claims to be Madara's will but serves Kaguya. Once Madara is the Ten-Tails' host, her seal weakens and his work is done. He slips away, and nobody knows where.
-- **Madara survives.** Like Hagoromo, he frees the tailed beasts' chakra but keeps the Ten-Tails' body inside himself. It weakens him a little. He has won, so nobody stops him, and he walks away.
-- **Obito wakes a Rinnegan.** Left dying after losing the Ten-Tails, he is healed by Naruto's Yang chakra. The healing slowly wakes a Rinnegan in one of his eyes.
+- **Canon, up to the moon.** Before the casting, everything happens as in canon. Madara seals the beasts with the Outer Path statue and becomes the Ten-Tails' host. Naruto loses Kurama's Yang half and gets the Yin half through Obito. Sasuke is stabbed and survives. Both receive Hagoromo's gift. Gai opens the Eighth Gate. Naruto and Sasuke push Madara back. Madara takes Kakashi's Sharingan, takes his second Rinnegan back from Obito, and casts the Infinite Tsukuyomi.
+- **The split.** Black Zetsu doesn't stab Madara. He claims to be Madara's will but serves Kaguya, and the moment is wrong. He watches the moon, then slips away during the fight. Nobody knows where.
+- **Madara wins the rematch.** With both Rinnegan, the moon up and the world asleep, he beats Naruto and Sasuke fairly. Then he sees the dreaming world is dead, not reborn. That changes his heart.
+- **Madara survives.** Like Hagoromo, he frees the tailed beasts' chakra but keeps the Ten-Tails' body inside himself. Kurama's Yang half goes back to Naruto. It weakens Madara a little. He has won, so nobody stops him, and he walks away.
+- **Obito wakes a Rinnegan.** Weak after losing the Ten-Tails and his Rinnegan, Obito is near death by the end. Naruto heals him with Yang chakra, and the healing slowly wakes a Rinnegan in Obito's remaining eye.
 
 ### Who has what
 
-| Fighter | Canon powers to use | Limits to respect |
+| Fighter | At the split (canon) | Limits to respect |
 | --- | --- | --- |
-| Madara | Ten-Tails' host, Rinnegan, Limbo shadows, Truth-Seeking Balls, Perfect Susanoo, Six Paths Senjutsu | Limbo shadows are unseen to all but the Rinnegan and Sage senses |
-| Naruto | Six Paths Sage Mode, Kurama's chakra, Truth-Seeking Balls, the Yang seal on his palm | Can sense Limbo but cannot see it |
-| Sasuke | Rinnegan, Amenotejikara space swap, Perfect Susanoo, Kagutsuchi flames, the Yin seal on his palm | The Rinnegan tires him fast; the swap needs line of sight |
-| Obito | Kamui; a Rinnegan that wakes slowly after Naruto heals him | Dying through the battle; too weak to fight |
-| Black Zetsu | Hides inside Madara's chakra; serves Kaguya | Cannot win a fight alone; leaves once her seal weakens |
+| Madara | Ten-Tails' host, both Rinnegan and the Rinne Sharingan on his brow, Limbo shadows, Truth-Seeking Balls, Perfect Susanoo, Six Paths Senjutsu | Limbo shadows are unseen to all but the Rinnegan and Sage senses |
+| Naruto | Six Paths Sage Mode with Hagoromo's gift, Kurama's Yin half, Truth-Seeking Balls, the sun seal on his palm | Can sense Limbo but cannot see it |
+| Sasuke | Rinnegan in his left eye from Hagoromo's gift, Mangekyō in his right, Amenotejikara, Perfect Susanoo, the moon seal on his palm | The Rinnegan tires him fast; the swap needs line of sight |
+| Kakashi | No Sharingan: Madara took it before the casting | Fights as a plain shinobi now |
+| Obito | Kamui in his remaining eye; his Rinnegan taken by Madara | Weak through the battle; too weak to fight |
+| Black Zetsu | Hides inside Madara's chakra; serves Kaguya | Cannot win a fight alone; leaves instead of striking |
 
 ### Chapter beats
 
 | New ch. | Working title | What happens | Ends on |
 | --- | --- | --- | --- |
-| 1 | The Moon Lit Red | As in canon, Madara summons the Outer Path statue, and its chains rip the Ten-Tails out of Obito. Obito is left alive but broken. Madara becomes the Ten-Tails' host and names what he would build. | The moon turns red. |
-| 2 | The Dream | He casts the Infinite Tsukuyomi. Sasuke's Susanoo shields Team 7. Black Zetsu looks at the moon, not at Madara. | Everyone else on the field is asleep. Only three are left awake to fight. |
-| 3 | Four Shadows | Limbo. Naruto senses the shadows, Sasuke sees them. They land real hits, and Madara sees in them the brothers he lost. | Madara stops holding back. |
+| 1 | The Moon Lit Red | Canon's last minutes. Madara returns with both Rinnegan and names what he would build. He casts the Infinite Tsukuyomi. Sasuke's Susanoo shields Team 7 and Obito. | The moon lights the world, and everyone else is asleep. |
+| 2 | The Dream | The split. Black Zetsu reaches for Madara's back, and stops. He looks at the moon, not at Madara. Madara turns to the five left awake. | Madara steps down to finish it. |
+| 3 | Four Shadows | The rematch. Limbo again, now with both eyes. Naruto senses the shadows, Sasuke sees them. They land real hits, and Madara sees in them the brothers he lost. | Madara stops holding back. |
 | 4 | The Weight of Ten Tails | Truth-Seeking Balls and Six Paths power. He beats them both, fairly. Black Zetsu slips away, and nobody sees him go. | Sasuke goes down and doesn't get up. |
 | 5 | A Dead World | Madara walks the silent world and finds nothing growing. Ōnoki's words come back: it would take just as long to grow up again. | Behind him, Naruto gets up. |
 | 6 | Wood | Naruto stands, with Sasuke beside him, and wood grows where he stands. Madara sees Hashirama in him, and it cracks him. | Madara releases the Tsukuyomi himself, and won't say why. |
-| 7 | Dawn | Madara frees the beasts' chakra and keeps the Ten-Tails' body. Naruto heals the dying Obito with Yang chakra. Madara sets his terms and walks away. Sasuke watches the man who won choose not to rule. | A ring forms in Obito's eye. |
+| 7 | Dawn | Madara frees the beasts' chakra, and Kurama's Yang half returns to Naruto. He keeps the Ten-Tails' body. Naruto heals the dying Obito with Yang chakra. Madara sets his terms and walks away. Sasuke watches the man who won choose not to rule. | A ring forms in Obito's remaining eye. |
 
 ### What to keep and cut from the old battle
 
-- **Keep:** the palm seals, Madara freeing the beasts.
-- **Cut:** Zetsu's strike, Madara's death at dawn, the boys releasing the Tsukuyomi, the roots maze, the dusk-dark Kusanagi, the orb against orb exchange, Indra's Arrow learned from a tablet.
+- **Keep:** the palm seals, Madara freeing the beasts, inner thoughts that change no events (Madara's curiosity, Zetsu stirring early, Sasuke's "One land. One law.").
+- **Cut:** Zetsu's strike, Madara's death at dawn, the boys releasing the Tsukuyomi, the roots maze, the dusk-dark Kusanagi, the orb against orb exchange, Indra's Arrow learned from a tablet, and Zetsu's taunt about Itachi and the massacre, which canon doesn't have.
+- **Canon wording:** follow what Madara says and does before the casting, in our own words. Don't copy translated lines from the manga or anime.
+- **Unconfirmed:** a Susanoo arrow fired with Naruto's Rasenshuriken against Madara. I couldn't find it in canon before the casting; as far as I know their joint attacks come in the Kaguya fight. Leave it out of chapter 1 unless a source shows it.
 - **Fix:** old chapter 6 says Madara's extraction kills hosts. In canon it kills jinchūriki only. Say jinchūriki.
 
 ## Arcs 2 to 4: founding, the lab children, the Charter
