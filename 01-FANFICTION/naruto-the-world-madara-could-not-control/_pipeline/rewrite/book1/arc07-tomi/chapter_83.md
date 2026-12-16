@@ -18,7 +18,7 @@ They went down.
 
 The lanes were narrow and wet. Children watched them from doorways and vanished when Sasuke's face turned. On nearly every doorframe Naruto saw the pale circle stamped or scratched, empty in the middle. Debt marks. Claim marks. The same family as Mika's wrist and the clear wax on the letter under Sasuke's shirt.
 
-A woman blocked the honest dock before they reached the crane.
+A woman blocked the crane pier before they reached the water.
 
 She was maybe forty, hard through the mouth, hair knotted back with a fishbone pin. Oilskin coat. Boots that had walked every board of this harbor twice. She took in Naruto's Leaf jacket, then Sasuke's eye, then their packs, and planted herself in the gap between pier and lane.
 
@@ -104,7 +104,7 @@ The afternoon crowd had thickened. Fishwives called prices. A man with a branded
 
 Naruto watched a mother press her child's hand closed when they passed the counting-house steps, hiding a mark. Sasuke saw it too. His stride shortened, then lengthened. He filed the child for later and refused to stop for every wound on the street.
 
-A gull stole a fish from an open crate and the stevedore swore without heat, too tired for real anger. Someone laughed farther down the pier and cut the laugh short when the counting-house door opened a handspan and closed again.
+A gull stole a fish from an open crate and the stevedore swore without heat, mouth flat, shoulders already turning back to the next lid. Someone laughed farther down the pier and cut the laugh short when the counting-house door opened a handspan and closed again.
 
 Saeko was on the crane, shouting at a stevedore about a rope that had frayed. When she saw them she jerked her head toward a side shed. Inside, under a canvas, she kept her own accounts: a thin book bound in sailcloth, numbers in a hard square hand. She let them look for the length of a held breath.
 
@@ -163,7 +163,7 @@ The brass bell under the counting-house eaves had not yet rung for real. The wat
 
 Toma.
 
-He was on his knees, one hand pressed to his side, blood seeping between his fingers and into the newer boards Saeko was so proud of. His other hand gripped a boat hook hard enough to whiten the knuckles. His face was gray. When he saw them he tried to stand and made it halfway.
+He was on his knees, one hand pressed to his side, blood seeping between his fingers and into the newer boards Saeko scrubbed every dawn. His other hand gripped a boat hook hard enough to whiten the knuckles. His face was gray. When he saw them he tried to stand and made it halfway.
 
 "You," he rasped. "Took your time."
 
