@@ -18,3 +18,4 @@ Fixes from the ChatGPT and Gemini reviews (reviews/arc01-02_*.md). Writer report
 - arc02-founding/chapter_19.md: verdict: PASS   words: 2040   sha256: 0a36db4458fc09b60dd13f9bde5f81cd76151df89634f6a18573a37733dd76a3
 - arc03-the-lab-children/chapter_20.md: verdict: PASS   words: 2238   sha256: 65caa0d41f8c3121b6da47f85f807abe913226bb89fa35760335e6598012945a
 - arc03-the-lab-children/chapter_36.md: verdict: PASS   words: 2369   sha256: 37ffc2f56988e0fc32511302723174c56dec22f6bd81011297a052e80cc07fb1
+- arc02-founding/chapter_08.md: verdict: PASS   words: 2023   sha256: fec46188eee651ddb9f9148dd438515b9e4ae2002ea912f5ef5879072f9e3237 (Hibiki's age now ten or eleven, to match ch11 and ch16)

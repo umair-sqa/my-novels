@@ -94,7 +94,7 @@ She saw Sasuke coming and her whole face changed. Then she went back to the stre
 
 Before he could ask whose, a small, hot, bandaged hand was pushed into his.
 
-It belonged to a girl of nine or so, from Grass by her clothes, with a burned left hand and a stare like a closed door. Sakura nodded once at the two of them and moved on.
+It belonged to a girl of ten or eleven, from Grass by her clothes, with a burned left hand and a stare like a closed door. Sakura nodded once at the two of them and moved on.
 
 The girl studied him from his boots to his hair.
 
