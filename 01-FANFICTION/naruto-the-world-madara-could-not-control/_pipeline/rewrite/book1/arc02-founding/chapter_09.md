@@ -184,20 +184,16 @@ Naruto heard it twice, once with his ears and once somewhere lower down, the sec
 
 *I'll become Hokage.*
 
-He turned on the bucket.
+Over by the Leaf seats, the dry elder leaned in to whisper to the other one. Both of them kept glancing toward the back of the tent with their faces carefully arranged.
 
-Sasuke hadn't moved. He stood with his arms at his sides, looking at the paper in the clerk's hand as if he could burn it from there. His left hand had closed. The crescent in it would be pressing into his fingers.
+They'd heard it too. Naruto could see it on them. An Uchiha who could never sit in the Hokage's chair. Some of them were relieved.
 
-"Sasuke," Naruto said.
+Naruto's fingers dug into his knees. He stayed on the bucket, because if he stood up now he would say something to those two old men that Granny Tsunade would spend a month apologizing for.
 
-Sasuke didn't answer.
+He turned to Sasuke instead.
 
-Around them the tent had started to move again. Chairs scraped. Somebody laughed too loudly at nothing. Over by the Leaf seats, the dry elder was leaning in to whisper to the other one, and both of them kept glancing toward the back of the tent with their faces carefully arranged.
+"Sasuke," he said.
 
-They'd heard it too. Naruto could see it on them. An Uchiha who could never sit in the Hokage's chair. Some of them, he realized, were relieved.
+Sasuke hadn't moved. He stood with his arms at his sides and his eyes on the paper in the clerk's hand, as if he could burn it from there.
 
-Something hot climbed up his throat. He stood up off the bucket.
-
-At the front of the tent, the Fire envoy stood up, smoothing his brown silk.
-
-"We ask the chair," he said, "for a recess until tomorrow."
+His left hand had closed, so hard the nails bit into the crescent. A thin line of red ran out between his fingers.

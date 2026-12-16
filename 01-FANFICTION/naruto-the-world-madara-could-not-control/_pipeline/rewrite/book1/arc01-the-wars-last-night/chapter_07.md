@@ -164,7 +164,7 @@ Sasuke made himself stand. It hurt. He did it anyway, and Sakura grabbed his arm
 
 Madara looked down at him. Up close, in the daylight, he was just a tall man with long white hair and a tired face and blood dried on his shoulder.
 
-"They will tell you what I left you," Madara said. "Keep it."
+"They will tell you what I left you," Madara said. "Land. And whoever comes to live on it." His eyes dropped to Sasuke's closed left hand, then came back up to his face. "Keep it."
 
 Sasuke stared at him. "What?"
 
@@ -178,7 +178,7 @@ Something hot went up Sasuke's spine.
 
 Madara kept walking.
 
-"Come back and finish it! Rule it, if you want it! Or fight me! Do something!" His voice cracked straight down the middle. "You can't just win and then leave!"
+"Come back and finish it! I don't want your land! Rule it yourself, or fight me! Do something!" His voice cracked straight down the middle. "You can't just win and then leave!"
 
 The grove took Madara in. A flash of dark robe between young trunks. White hair in the sunlight.
 

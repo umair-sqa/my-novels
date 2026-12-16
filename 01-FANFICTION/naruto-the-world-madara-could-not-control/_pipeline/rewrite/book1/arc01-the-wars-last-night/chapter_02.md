@@ -8,6 +8,54 @@ He always skips the quiet.
 
 ---
 
+The quiet was the first thing Madara noticed.
+
+He had heard war for most of his life, first as a boy at the edge of it and then from the middle. Somewhere in those years he had stopped hearing it, as a man stops hearing his own heart. Now it was gone, and the silence rang in his ears.
+
+Every soul under the sky was dreaming. Every one of them had what it wanted.
+
+He stood on the broken slab and breathed. His chest rose and fell. The air tasted of cedar ash and cold.
+
+From up here he could see the whole field at once. The trenches cut across it in long dark lines. The white tents still burned their lamps for nobody. The Tree stood black over all of it, and its roots spread out among the sleepers, patient, finding every ankle.
+
+Somewhere in that dream, he supposed, a boy named Izuna was still alive. Thousands of boys like him. He found he had no need to go and see.
+
+Something shifted at his back.
+
+The black thing had been with him so long he felt it as he felt his own shadow. It had ridden across his shoulders since the statue, wrapped into his robe, whispering. Now it slid. Fingers settled on his spine between the shoulder blades, light as cloth.
+
+Then the fingers drew together. They pressed and went hard, all of them, into a single point against the skin over his heart.
+
+Madara stood still.
+
+The point stayed there for one breath. For two.
+
+Then it eased. The fingers spread flat again, and the weight on his back went still.
+
+He turned his head.
+
+Zetsu wasn't watching him. Its single yellow eye was turned up to the moon, wide and fixed, and its mouth hung a little open. Its half-face had gone slack.
+
+"Well?" Madara said.
+
+The eye rolled down to him. The mouth closed and found its smile again.
+
+"Forgive me. It's beautiful, Madara." Its voice was the same oil it had always been. "I was only admiring your work. You've waited so long."
+
+Madara studied it. One eye, then the other, narrowed a fraction and held.
+
+It had whispered for years that it was his will. A will had no business stopping with its fingers on a man's heart to stare at the sky.
+
+He let it be. He turned back to the field.
+
+Below the slab, a shape of violet armor still stood among the sleepers, small and stubborn, its ribs glowing. The red light beat against it and slid off.
+
+So. The Uchiha boy's armor had held.
+
+He hadn't spared the boy a thought since the casting. He thought about him now, and the corner of his mouth moved.
+
+---
+
 Inside the Susanoo it smelled of hot stone and blood.
 
 Red light leaked through the seams in the violet armor and lay across everyone in stripes. Across Sakura's hair. Across Kakashi's knuckles and the dust on Obito's cheek. Across Naruto's own hands, when he lifted them, and they were still red underneath it, and not all of that was the moon.
@@ -24,7 +72,7 @@ Sasuke's jaw flexed. Sweat was running out of his hair and into his collar, and 
 
 Naruto pressed both palms flat against it.
 
-The field had stopped. A minute ago it had been noise from the trenches to the tents, shouting and steel and somebody screaming for a medic. Now nothing out there moved but the roots.
+The field had stopped. Now nothing out there moved but the roots.
 
 They came up white out of the cracked earth. Thin as string at first, then thicker, feeling along the ground for ankles. Lee was still standing over Gai with his face tipped up to the sky, rings and tomoe turning in his eyes. A root found his heel and started up his leg in a slow spiral.
 
@@ -85,56 +133,6 @@ Obito's throat moved once. Nothing else did.
 Sakura shot Naruto a look over the top of Obito's head, sharp and wet at once. Her glow went brighter.
 
 "Naruto," Sasuke said, low and hard. "He's moving."
-
----
-
-The quiet was the first thing Madara noticed.
-
-He had heard war for most of his life, first as a boy at the edge of it and then from the middle. Somewhere in those years he had stopped hearing it, as a man stops hearing his own heart. Now it was gone, and the silence rang in his ears.
-
-Every soul under the sky was dreaming. Every one of them had what it wanted.
-
-He stood on the broken slab and breathed. His chest rose and fell. The air tasted of cedar ash and cold.
-
-From up here he could see the whole field at once. The trenches cut across it in long dark lines. The white tents still burned their lamps for nobody. The Tree stood black over all of it, and its roots spread out among the sleepers, patient, finding every ankle.
-
-Somewhere in that dream, he supposed, a boy named Izuna was still alive. Thousands of boys like him. He found he had no need to go and see.
-
-Something shifted at his back.
-
-The black thing had been with him so long he felt it as he felt his own shadow. It had ridden across his shoulders since the statue, wrapped into his robe, whispering. Now it slid. Fingers settled on his spine between the shoulder blades, light as cloth.
-
-Then the fingers drew together. They pressed and went hard, all of them, into a single point against the skin over his heart.
-
-Madara stood still.
-
-The point stayed there for one breath. For two.
-
-Then it eased. The fingers spread flat again, and the weight on his back went still.
-
-He turned his head.
-
-Zetsu wasn't watching him. Its single yellow eye was turned up to the moon, wide and fixed, and its mouth hung a little open. Its half-face had gone slack.
-
-"Well?" Madara said.
-
-The eye rolled down to him. The mouth closed and found its smile again.
-
-"Forgive me. It's beautiful, Madara." Its voice was the same oil it had always been. "I was only admiring your work. You've waited so long."
-
-Madara studied it. One eye, then the other, narrowed a fraction and held.
-
-It had whispered for years that it was his will. A will had no business stopping with its fingers on a man's heart to stare at the sky.
-
-He let it be. He turned back to the field.
-
-Below the slab, a shape of violet armor still stood among the sleepers, small and stubborn, its ribs glowing. The red light beat against it and slid off.
-
-So. The Uchiha boy's armor had held.
-
-He hadn't spared the boy a thought since the casting. He thought about him now, and the corner of his mouth moved.
-
----
 
 Madara came to the very edge of the slab and stood there with his hands loose at his sides.
 

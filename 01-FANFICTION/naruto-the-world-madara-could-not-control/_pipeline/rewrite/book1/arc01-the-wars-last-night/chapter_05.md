@@ -124,11 +124,9 @@ This was the world he had made. He had promised it peace and he had given it pea
 
 And nothing would ever grow here again.
 
-He had told himself the dream was a garden. He had believed it for more years than most men live. Every fallen friend, every burned clan house, every betrayal, he had swallowed all of it, because at the end there would be a garden. Everyone would have what they wanted, forever.
+He looked back over his shoulder. Far off across the gray field and the hanging sleepers, the great trunk stood black against the red moon, and every root under the world ran toward it.
 
-But a garden was a thing someone tended. Seed went into the ground because someone wanted bread next year. Children were born because someone wanted a future with their face in it. A man skipped a stone because there was another man beside him to beat.
-
-Take the wanting away and you had this. A gray field. A smiling child who would never be five. A stream full of fish carrying them politely toward the sea.
+He crouched at the edge of the water and put his hand in. It was cold. Nothing touched his fingers but the current and one small dead fish, which turned once against his knuckles and went on downstream. He kept his hand in the water until the cold reached his wrist.
 
 His jaw had set hard. The ache of it ran up into his temples.
 
