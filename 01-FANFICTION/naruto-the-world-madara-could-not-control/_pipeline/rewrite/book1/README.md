@@ -38,6 +38,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 19 | First Harvest | Naruto | `arc02-founding/chapter_19.md` |
 | 20 | The Sixth Well | Karin | `arc03-the-lab-children/chapter_20.md` |
 | 21 | The Leaf Council | Minato | `arc03-the-lab-children/chapter_21.md` |
+| 22 | The Snake's Price | Sasuke | `arc03-the-lab-children/chapter_22.md` |
 
 ## Inside each arc folder
 
