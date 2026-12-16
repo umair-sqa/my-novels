@@ -1,5 +1,5 @@
 # Chapter 18, writer report (draft v1)
-File: arc02-founding/chapter_18.md · SHA-256: 3b28330c8e65ca06816ceddd6ec70772e2039f9e0365dec4c8b9ac07bd16101c · Words: 2008 · Date: 2026-12-16
+File: arc02-founding/chapter_18.md · SHA-256: 4cc9f430a42f38af3a3bd7a939b6eb441abab209f0628f013a653dcbcc50b5a5 · Words: 2007 · Date: 2026-12-16
 Continues from: chapter_17.md. Plan: plans/ch18_plan.md.
 
 ## What happens
@@ -17,4 +17,4 @@ Continues from: chapter_17.md. Plan: plans/ch18_plan.md.
 - Naruto (via Kurama, implied) senses it and turns back.
 
 ## Checks
-Gate PASS, 2008 words. No Kaguya, statue, Raikage on page, Kakashi eye, or last-Uchiha line.
+Gate PASS, 2007 words. No Kaguya, statue, Raikage on page, Kakashi eye, or last-Uchiha line.

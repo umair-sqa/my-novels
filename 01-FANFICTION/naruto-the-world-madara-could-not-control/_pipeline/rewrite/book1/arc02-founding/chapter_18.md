@@ -134,7 +134,7 @@ Sasuke came.
 
 "I don't want it."
 
-"You'll need it. They won't leave this place alone while you hold it with one good eye."
+"You'll need it. They won't leave this place alone while you've only got one of these."
 
 Sasuke's jaw locked. "You could have stopped at three hundred."
 
