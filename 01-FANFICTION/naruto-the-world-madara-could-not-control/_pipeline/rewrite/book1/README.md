@@ -7,9 +7,9 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | Arc | Folder | Chapters | State |
 |---|---|---|---|
 | 1. The War's Last Night | `arc01-the-wars-last-night/` | 1 to 7 | drafted, all pass the prose gate |
-| 2. Founding | `arc02-founding/` | 8 to 19 | in progress |
-| 3. The Lab Children | `arc03-the-lab-children/` | 20 to 43 | not started |
-| 4. Charter and Crown | `arc04-charter-and-crown/` | 44 to 55 | not started |
+| 2. Founding | `arc02-founding/` | 8 to 19 | drafted, reviewed, all pass the prose gate |
+| 3. The Lab Children | `arc03-the-lab-children/` | 20 to 43 | drafted, reviewed, all pass the prose gate |
+| 4. Charter and Crown | `arc04-charter-and-crown/` | 44 to 55 | in progress |
 | 5. The Salt Sale | `arc05-the-salt-sale/` | 56 to 67 | not started |
 | 6. Trial and the Border | `arc06-trial-and-the-border/` | 68 to 80 | not started |
 
@@ -58,8 +58,9 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 39 | The Founder's Terms | Sasuke, Hibiki, Akane, Mori, Shun | `arc03-the-lab-children/chapter_39.md` |
 | 40 | The Envoy's Letters | Sasuke, Naruto | `arc03-the-lab-children/chapter_40.md` |
 | 41 | Four Hundred | Gaara, Sasuke, Akane | `arc03-the-lab-children/chapter_41.md` |
-| 42 | Founding Day | Sasuke, Naruto, Mina | `arc03-the-lab-children/chapter_42.md` |
+| 42 | Founding Day | Sasuke, Naruto, Mio | `arc03-the-lab-children/chapter_42.md` |
 | 43 | The First Ring | Akane, Sasuke, Shun | `arc03-the-lab-children/chapter_43.md` |
+| 44 | The Border Stone | Genta, Sasuke | `arc04-charter-and-crown/chapter_44.md` |
 
 ## Inside each arc folder
 
