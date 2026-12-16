@@ -3,6 +3,8 @@
 Exported Dec 16, 2026 from the Claude Doc of the same name (https://claude.ai/artifact/TtLMVLYhrPUVN77XKu36Ed). The settled decisions are logged in `DECISIONS.md` beside this file; where the two differ, `DECISIONS.md` wins. Chapter numbers here are the NEW rewrite count unless marked old.
 
 
+**Book split (decided Dec 16, the author left it to Claude):** Book 1 is Arcs 1 to 4, chapters 1 to 55, and ends on Road Out (ch 55), the ending the author set. Arcs 5 and 6 happen after Sasuke leaves (old 45 "Following" opens on the road after he goes), so they open Book 2. Numbering runs straight through, so Book 2 starts at ch 56. Their arc plans below stand as written.
+
 The rewrite tells Book 1 in about 80 chapters of about 2,000 words each, across six arcs. It opens with a live, near-canon battle that Madara wins, and ends the war with his change of heart. You settled the main decisions on December 16; they are listed first.
 
 ## Decisions you settled
@@ -29,7 +31,7 @@ One question for you, from keeping canon until the Infinite Tsukuyomi:
 
 - **The run-up:** does chapter 1 show canon's run-up on the page (the statue, Gai, Hagoromo, the first fight), or open at the moon with that told in short remembered lines? I suggest opening at the moon, since readers know the run-up and the story splits there.
 
-Two smaller choices can wait for their arcs: whether treaty clause 7 forbids an army (Arc 3), and who is heir presumptive while Sasuke is away (Arc 4).
+Treaty clause 7 is settled (Dec 16, the author's word): a small guard, no army. Heir presumptive while Sasuke is away: Kenzō, as drafted in Arc 3.
 
 ## The arcs at a glance
 
@@ -182,7 +184,7 @@ Every system you wrote in the story book, world bible and outlines stays in the 
 - **The tribunal** first sat for Obito's trial. With no trial, its first case is the children's custody in Arc 3.
 - **The Recovery Mandate** rested on Obito's sentence to help trace stolen eyes. I suggest it rests on Obito's last request instead, made to the Kage before he revives the dead.
 
-## Arcs 5 and 6: the salt sale, the trial and the border
+## Arcs 5 and 6: the salt sale, the trial and the border (Book 2, chapters 56 to 80)
 
 ### Arc 5: The Salt Sale (new 56 to 67)
 

@@ -4,14 +4,16 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 
 ## Arcs
 
+Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so they open Book 2; their folders stay here for now and the numbering runs straight through.
+
 | Arc | Folder | Chapters | State |
 |---|---|---|---|
 | 1. The War's Last Night | `arc01-the-wars-last-night/` | 1 to 7 | drafted, all pass the prose gate |
 | 2. Founding | `arc02-founding/` | 8 to 19 | drafted, reviewed, all pass the prose gate |
 | 3. The Lab Children | `arc03-the-lab-children/` | 20 to 43 | drafted, reviewed, all pass the prose gate |
 | 4. Charter and Crown | `arc04-charter-and-crown/` | 44 to 55 | in progress |
-| 5. The Salt Sale | `arc05-the-salt-sale/` | 56 to 67 | not started |
-| 6. Trial and the Border | `arc06-trial-and-the-border/` | 68 to 80 | not started |
+| 5. The Salt Sale (Book 2) | `arc05-the-salt-sale/` | 56 to 67 | not started |
+| 6. Trial and the Border (Book 2) | `arc06-trial-and-the-border/` | 68 to 80 | not started |
 
 ## Chapters
 

@@ -59,6 +59,11 @@ Chapter numbers are the NEW rewrite count unless marked "old".
 - D-52. Keep Sasuke's fire (author's rule). He thinks things through, but he is an impulsive, courageous teenager who once stormed the Kage Summit. If someone crosses a line, he fights. Never docile. Keep the drama and emotion. Keep the restraint scenes the review praised (old 31, 34, 41), but show him fighting the urge.
 - D-53. Cut the tics ("very", "stayed"), name the unnamed (the quiet ronin, the midwife, the fisherman), and update the story book as each arc lands.
 
+## Settled Dec 16 (afternoon)
+
+- D-64. Treaty clause 7: a small guard for the land, no army (the author's word, "Small guard").
+- D-65. Book 1 ends at ch 55, Road Out. Arcs 5 and 6 (ch 56 to 80) open Book 2, because they happen after Sasuke leaves. The author left this to Claude. Numbering runs straight through (D-63).
+
 ## Later books (notes only, not planned)
 
 - D-60. Years later the world learns Kaguya is sealed, not dead. By then Naruto and Sasuke are married, Sasuke has children, and the nine Uchiha children are grown. The world unites against her.
@@ -68,7 +73,6 @@ Chapter numbers are the NEW rewrite count unless marked "old".
 
 ## Open
 
-- O-1. Treaty clause 7: does it forbid an army? (Arc 3; Claude leans to a small guard, no army.)
 - O-2. Who is heir presumptive, and who rules while Sasuke is away? (Arc 4.)
 - O-3. Arc 6 flow: the author's to give.
 - O-4. Confirm D-32 (Recovery Mandate tied to Obito's last request).
