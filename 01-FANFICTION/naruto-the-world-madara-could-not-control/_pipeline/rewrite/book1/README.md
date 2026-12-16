@@ -13,7 +13,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 3. The Lab Children | `arc03-the-lab-children/` | 20 to 43 | drafted, reviewed, all pass the prose gate |
 | 4. Charter and Crown | `arc04-charter-and-crown/` | 44 to 55 | drafted, reviewed, all pass the prose gate |
 | 5. The Salt Sale (Book 2) | `arc05-the-salt-sale/` | 56 to 67 | drafted, all pass the prose gate, review pending |
-| 6. Trial and the Border (Book 2) | `arc06-trial-and-the-border/` | 68 to 80 | not started |
+| 6. Trial and the Border (Book 2) | `arc06-trial-and-the-border/` | 68 to 80 | drafted, all pass the prose gate, review pending |
 
 ## Chapters
 
@@ -86,11 +86,24 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 65 | Salt Water | Sasuke | `arc05-the-salt-sale/chapter_65.md` |
 | 66 | Six Packets | Naruto | `arc05-the-salt-sale/chapter_66.md` |
 | 67 | Counted | Sasuke | `arc05-the-salt-sale/chapter_67.md` |
+| 68 | Custody | Sasuke | `arc06-trial-and-the-border/chapter_68.md` |
+| 69 | The Trial | Akane | `arc06-trial-and-the-border/chapter_69.md` |
+| 70 | Old Enough | Karin | `arc06-trial-and-the-border/chapter_70.md` |
+| 71 | The Border Stone | Karin | `arc06-trial-and-the-border/chapter_71.md` |
+| 72 | Rain | Sasuke | `arc06-trial-and-the-border/chapter_72.md` |
+| 73 | What They Carry | Karin | `arc06-trial-and-the-border/chapter_73.md` |
+| 74 | The Bite | Karin | `arc06-trial-and-the-border/chapter_74.md` |
+| 75 | The Hunt | Naruto | `arc06-trial-and-the-border/chapter_75.md` |
+| 76 | Side by Side | Sasuke | `arc06-trial-and-the-border/chapter_76.md` |
+| 77 | Ice | Suzu | `arc06-trial-and-the-border/chapter_77.md` |
+| 78 | Tsurara | Karin | `arc06-trial-and-the-border/chapter_78.md` |
+| 79 | The Mark | Sasuke | `arc06-trial-and-the-border/chapter_79.md` |
+| 80 | North | Naruto | `arc06-trial-and-the-border/chapter_80.md` |
 
 ## Inside each arc folder
 
 - `chapter_NN.md`: the current draft of each chapter.
-- `plans/chNN_plan.md`: the plan the chapter was written from.
+- `plans/chNN_plan.md`: the plan the chapter was written from (arc 6 uses one map, `plans/arc06_map.md`).
 - `reports/chNN_writer_vK.md`: writer reports. Reports written before Dec 16's reorganisation give the old path (`_pipeline/drafts/chapter_NN_vK.md`); the SHA-256 in them still matches the moved file unless a later report says otherwise.
 - `versions/`: earlier drafts kept for comparison (chapter 1 v1 to v6 and the quality-level samples).
 - `canon-deviations.md` (arc 1): where chapter 1 leaves canon.
