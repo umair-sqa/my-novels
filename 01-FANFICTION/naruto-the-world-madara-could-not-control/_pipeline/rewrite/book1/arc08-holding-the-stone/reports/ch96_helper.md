@@ -1,0 +1,3 @@
+What happens: Karin POV, 2 to 4 July. She examines the fisherman's shallow new ring and feels a thin chakra thread running north. Two days later child Asa wakes with one; Akane wants her behind the guard, the mother refuses, Karin brokers long-house for both. Third night: wool-carder and a yard hand mark too. Hook: Karin counts four threads, all pulling the same way.
+Added: Name collision noted: map child Asa (with mother) is on page; adult Rain-speaker Asa (arcs 3–5) kept off page. Staging: wool-carder and yard hand as third and fourth marked; Mina sits with Asa; herb box between Akane and mother.
+Check: verdict PASS, 2109 words, sha256 37964a165d01b5ba77909cfbd885569cae12bb599c1fe151616807bb3be43f6e.

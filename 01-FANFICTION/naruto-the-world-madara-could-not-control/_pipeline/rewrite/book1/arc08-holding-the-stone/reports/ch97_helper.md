@@ -1,0 +1,3 @@
+What happens: Hisame POV, 6 July. She and Suzu run the cold store under the hill; Suzu frosts fish while Hisame teaches by doing. Genta brings common milk. At the store door Hisame finds fresh tally cuts and an empty-circle smear, recognizes the hand from north books, goes still. Suzu turns her palm and sees the old burn scar (ring). They scrub lane doorframes; Hisame names the mark a debt called in.
+Added: Rain delivery count (sixteen); Hisame warming Suzu's wrists; Mina's first-block claim overheard; Hisame promising the scar story later in the cold (bridges to ch101). Note: child Asa named only as Karin's prior case (map ch96); Rain speaker Asa kept off page.
+Check: verdict PASS, 2138 words, sha256 aa302def7447f191dd96d10a555be0eae052b0eec081a14b63e375de47d444c8.
