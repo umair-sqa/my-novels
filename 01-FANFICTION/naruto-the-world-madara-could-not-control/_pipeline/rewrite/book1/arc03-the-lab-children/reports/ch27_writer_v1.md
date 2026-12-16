@@ -1,5 +1,5 @@
 # Chapter 27, writer report (draft v1)
-File: arc03-the-lab-children/chapter_27.md · SHA-256: 489017629f08d856315253ee3f46fc0af300c493e364dae0a819764ed5029199 · Words: 2948 · Date: 2026-12-16
+File: arc03-the-lab-children/chapter_27.md · SHA-256: 28defae4190a46dbdc30ef4a51e8ac792b08da3002f7f471276518f8ae889990 · Words: 2948 · Date: 2026-12-16
 Plan/Source: plans/ch27_plan.md; old CHAPTER-0024 Winter Stores, envoy beat from old CHAPTER-0025 recast for Minato.
 
 ## What happens

@@ -150,7 +150,7 @@ The test for Yellow had been on the board since the first snow. Light round the 
 
 By midmonth five people had done it.
 
-The two ronin who'd been first at White were first again. Another ronin followed them, and then a fourth, who finished, smiled, and sat down abruptly in a drift. Kaji the carpenter managed it on a morning when his hands were steady and walked around for the rest of the morning with his hand in front of his face, staring at his own finger.
+The two ronin who'd been first at White were first again. Another ronin followed them, and then a fourth, who finished, smiled, and sat down abruptly in a drift. Kaji the carpenter managed it on a morning when his hands were steady and walked around for the rest of the day with his hand in front of his face, staring at his own finger.
 
 Kurogane made six.
 
