@@ -53,6 +53,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 34 | Spring Tide | Shinjirō, Sakura, Sasuke | `arc03-the-lab-children/chapter_34.md` |
 | 35 | Three Days | Akane, Shinjirō, Sakura, Sasuke | `arc03-the-lab-children/chapter_35.md` |
 | 36 | Claims | Mori, Naruto, Akane, Suigetsu | `arc03-the-lab-children/chapter_36.md` |
+| 37 | Who Protects Us From You | Sasuke, Mori, Akane, Naruto | `arc03-the-lab-children/chapter_37.md` |
 
 ## Inside each arc folder
 
