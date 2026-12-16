@@ -55,6 +55,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 36 | Claims | Mori, Naruto, Akane, Suigetsu | `arc03-the-lab-children/chapter_36.md` |
 | 37 | Who Protects Us From You | Sasuke, Mori, Akane, Naruto | `arc03-the-lab-children/chapter_37.md` |
 | 38 | Citizens | Shun, Sasuke, Mori, Naruto, Minato | `arc03-the-lab-children/chapter_38.md` |
+| 39 | The Founder's Terms | Sasuke, Hibiki, Akane, Mori, Shun | `arc03-the-lab-children/chapter_39.md` |
 
 ## Inside each arc folder
 
