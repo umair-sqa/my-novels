@@ -1,6 +1,6 @@
 # Uchiha Sovereign: writing style guide (draft)
 
-Draft, Dec 16 2026. Built from three critiques of the eight chapter 1 drafts (ChatGPT, Gemini, Claude) plus Umair's own notes. Style only: nothing here changes the plot or the arc plan. Not yet adopted; `voice.md` is unchanged until Umair says yes.
+Draft, Dec 16 2026. Built from three critiques of the eight chapter 1 drafts (ChatGPT, Gemini, Claude) plus Umair's own notes. Style only: nothing here changes the plot or the arc plan. Adopted on trial into `voice.md` (branch only) after Umair said "try it"; chapter 1 v6 is the first draft written to it.
 
 Draft letters used by the critiques: A low, B medium, C high (v2), D professional, E enterprise, F v3, G v4 hybrid, H v5 free.
 
