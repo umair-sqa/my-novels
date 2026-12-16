@@ -61,6 +61,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 42 | Founding Day | Sasuke, Naruto, Mio | `arc03-the-lab-children/chapter_42.md` |
 | 43 | The First Ring | Akane, Sasuke, Shun | `arc03-the-lab-children/chapter_43.md` |
 | 44 | The Border Stone | Genta, Sasuke | `arc04-charter-and-crown/chapter_44.md` |
+| 45 | Two Reports | Sasuke, Naruto, Akane | `arc04-charter-and-crown/chapter_45.md` |
 
 ## Inside each arc folder
 

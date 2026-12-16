@@ -1,0 +1,23 @@
+# Chapter 45, writer report (draft v1)
+File: arc04-charter-and-crown/chapter_45.md · SHA-256: 589aa5fa4641c1de9b712cadf5c26eb1b27c29a7aa0298e83862e6d76238d714 · Words: 2,040 · Date: 2026-12-16
+Continues from: chapter 44. Plan: plans/ch45_plan.md. Source: old chapter 40 (Two Reports), middle part, reworked because Hatoji already confessed in ch39.
+
+## What happens
+1. Ukai fines the 22 Grass men a day's labour; Kurogane sends the exact sum by Natsu.
+2. Hatoji brings his report to be read before it goes. It is exact ("held them shut while I counted three"). He marks every page with a small hook under the date. Natsu asked who finishes what a founder starts.
+3. Konoha, a week later: Naruto compares Hōjō's report with a council-file report in Hatoji's name that says the founder used his eyes. Different hand, no hook. Minato: someone takes it off the road; he gives Sai leave.
+4. The decoy box: Akane's idea, Karin's fake records of nine children. The handler at the dry riverbed is caught by Suigetsu and Akane's fork; Sai lets him run and follows. His satchel holds blank council stock and a note in the ch39 clerk's hand: "If the box comes back empty again, the teacher goes home in it." Hatoji: Natsu's lesson is at sunrise.
+
+## Chapter architecture
+Opens on a court ruling (dialogue). Four sections, four POVs (Ukai's room, Sasuke, Naruto, Akane). Turn: two reports of one quarter hour. Hook: the threat to Hatoji.
+
+## Defaults used
+- Old 40's decoy trap kept, but Hatoji is a willing double because he confessed in ch39.
+
+## New lore (proposed)
+- The "usual road": a carter to a contact at the dry riverbed below the west field.
+- Hatoji's hook mark under the date on every page.
+- The forged report was written in the council clerk's hand.
+
+## Checks
+Prose gate PASS, 2,040 words.
