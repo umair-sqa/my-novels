@@ -1,0 +1,35 @@
+# Arc 8 map: Holding the Stone (ch 95 to 110)
+
+Built on ARC-PLAN-2.md, Arc 8. Book 2 continues. Year three, early July to late August, on the land, while Sasuke and Naruto are in the north (Arc 7 runs alongside: they reach Tōmi in mid June and learn of Haruka by early July).
+
+## Where things stand
+- Kenzō is heir and holds the border stone while the keeper is away. Clause nine: Sasuke must stand at the stone by 1 September or Konoha may move to call the land vacant.
+- On the land: Akane (guardian of the nine), the nine children (Shun the sensor, Ren, Natsu, Kaito, Mina, Hotaru, Daichi and the rest; check names against arcs 3 to 6), Shinjirō, Karin, Jūgo, the bench (Mori, Okabe, Ukai), Kanoe (held twelve years, keeps the common store's books under guard), Hisame and Suzu (11, Ice Release, latent Sharingan), Genta, Asa, Hayato and the Engetsu yard.
+- The empty-circle people (the Count; never call them that on the land until a character has heard the word from the north) wrote: "You read it. Now we come to count you."
+- Konoha: Minato is Hokage again. Homura sits at his right and has never liked the land.
+
+## Never on the page in this arc
+"Kaguya", "Ōtsutsuki", "last Uchiha". Black Zetsu is never named: only a black shape. No forms; only the seed of Suzu's ice coat. Nobody on the land can cut a brand thread. Kakashi has no Sharingan (gone, as in canon): two ordinary eyes, a new habit of tilting his head.
+
+## Chapters
+| Ch | Title | POV | Date | Beat | Hook |
+| --- | --- | --- | --- | --- | --- |
+| 95 | Heir's Morning | Kenzō | 1 July | Kenzō's day as heir: the stone at dawn, the yard, a dispute over a goat at the bench. Overnight, tally marks scratched on doorframes up the lane, and an empty circle chalked on the bench house door. Nobody saw who. | A Rain fisherman who works the land's ferry wakes screaming: a ring burned faint into his palm. |
+| 96 | The Thread | Karin | 2 to 4 July | Karin examines the fisherman. The ring is shallow, new. She feels a thin thread of chakra running out of it, north. Two days later a child, Asa, wakes with one too. Akane wants the child moved behind the guard; the mother won't let her go. | By the third night Karin counts four threads, all pulling the same way. |
+| 97 | The Cold Store | Hisame | 6 July | Hisame and Suzu run the cold store under the hill; Suzu's frost keeps the fish. Hisame teaches by doing, few words. She sees the tally marks and goes very still: she knows that hand. Suzu notices the old burn scar on Hisame's palm. | Hisame, scrubbing a doorframe clean: "That mark means a debt called in." |
+| 98 | Toad Post | Kenzō | 8 July | A toad from Naruto: Tōmi, the ledger stone, "Uchiha, H." Kenzō has to tell Akane her mother's name was in a ledger. Akane wants to go north at once. Kenzō says no as heir and she nearly hits him. | A Konoha hawk the same evening: Homura has asked the council to name a date for clause nine. |
+| 99 | Minato's Eyes | Kakashi | 12 July | Kakashi walks in as Minato's eyes, lazy and sharp. He tours the yard, the bench, the clinic. Without the Sharingan he watches people's feet and hands instead. He likes Kenzō and doesn't say so. | On his lodging door in the morning: three tally marks, fresh, and one already crossed out. |
+| 100 | White Eyes | Hinata | 16 July | Hinata arrives with the Hyūga clinic exchange (healers, not fighters). Shy with the nine, steady with the sick. She opens her Byakugan in the clinic and sees the threads from every marked palm running north. | One thread, fainter than the rest, doesn't run north. It runs up. She can't tell from whom. |
+| 101 | What Hisame Burned | Suzu | 20 July | Suzu asks about the scar. Hisame tells her, in the cold store, plainly: she was branded once, years ago, taking the Count's wages near the books, and she burned it off with a hot pan rather than be walked. It cost her the feeling in two fingers. | Suzu: "Then it can come off." Hisame: "It came off me. It doesn't come off a child." |
+| 102 | The Well | Kenzō | 24 July | Night watch. Kenzō hears water move in the old well behind the bench house where there is no wind. He looks down: a black shape on the water's skin, with a pale eye in it, watching him. He throws his lantern. It's gone. Kakashi, behind him, saw it too. | Kakashi: "Don't tell the children yet. Tell me everything else." |
+| 103 | Sleepwalker | Suzu | 28 July | The marked begin to walk at night. Suzu, bringing ice to the clinic, is cornered in the lane by the fisherman, eyes open and empty, humming. She panics and ice crawls up her own arms into a coat, hard as a shell. She holds him with it without hurting him. | Karin and Hisame arrive. The ice won't come off her arms. |
+| 104 | Black | Kenzō | 1 August | Kenzō's Engetsu test for Black, Kakashi watching beside the yard master. Chakra held in the skin for the first time on the land: it hurts, it holds. The yard cheers. Hinata sees it with the Byakugan and doesn't look away. | At the stone that evening a stranger waits with a letter sealed in clear wax. |
+| 105 | The Offer | Akane | 2 August | The Count's agent (new; a soft, polite woman, branded herself, no fear of the guard) offers in front of the bench: every brand on the land lifted, every child free, if the land signs itself into the Count's ledger. A day to answer. | Asa's mother comes to Akane that night: "Say yes." |
+| 106 | Motion | Kakashi | 4 to 8 August | Kakashi runs to Konoha by road. Council: Homura's motion read in full; Shikamaru takes the land's side as a clerk would, by the clause; Minato can't vote. Date set. | The hearing is set for 1 September at noon, the same hour as the stone. |
+| 107 | Forty Hands | Karin | 10 August | Meeting in the long house. The marked and their families split: take the offer or hold. Kanoe, under guard, says what being counted costs. Jūgo speaks for once. Karin feels the threads tighten while they argue. | Kenzō stands: "I'll answer at the stone. Everyone come." |
+| 108 | At the Stone | Kenzō | 12 August | The whole land at the border stone. Kenzō refuses, the spear upright, in front of the agent and everyone. The agent isn't angry. | She bows: "Then we will count you." Every marked palm on the land lights at once. |
+| 109 | Night of Threads | Hinata | 12 to 13 August | That night every marked person walks toward the stone together. Nobody may hurt them. Kakashi moves people, Hinata finds the threads' knots and presses them, Suzu's ice holds feet to the ground, Kenzō in Black skin stands in the way. They hold till dawn. Nobody dies. | At dawn they count who walked. Kenzō is sitting on the stone and doesn't remember how he got there. |
+| 110 | Forty-One | Shun | 14 to 20 August | Shun, the sensor among the nine, counts the marked with Karin's help, palm by palm, a quiet careful chapter. Forty. Kenzō refuses to be counted. Shun counts him anyway. | Forty-one. The forty-first is Kenzō, and his ring is the one that runs up. |
+
+## War plants in this arc
+Kenzō as commander and the land's first Black; Suzu's ice coat (seed of the Rime form); Hinata's sight on the threads; Karin's sensing; Shun's count; Kakashi as Minato's eyes.
