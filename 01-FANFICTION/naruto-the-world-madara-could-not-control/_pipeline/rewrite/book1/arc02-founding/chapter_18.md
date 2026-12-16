@@ -190,6 +190,8 @@ He lay on his back in the wet grass with his eyes shut, and listened.
 
 Kushina was crying, quietly, steadily. Minato's voice, low, close to her. Sakura saying his name. Karin saying it louder. Somebody running.
 
+And under the voices, somewhere behind his right eye, a room. Square-cut gray stone with no ceiling and no end, empty and quiet. It had been Obito's. Now he could find the door to it without looking.
+
 He opened his eyes.
 
 Both of them.

@@ -1,6 +1,6 @@
-# Uchiha Sovereign: plan to the ending (ch 81 to 548)
+# Uchiha Sovereign: final plan to the ending (ch 81 to 548)
 
-Proposal, December 16. Built from the open threads at the end of ch 80, from DECISIONS D-60 to D-63, and from Umair's direction on the call the same night: the final war is against the Ōtsutsuki clan (the original hundred, their descendants and their converts), and our side hurts them with Extreme Elemental Forms and Sage Art. Every line here is Claude's proposal until Umair changes or confirms it. Lines marked **Default, his to change** are choices that set direction rather than fill a gap; writing goes on with them until he says otherwise.
+Final plan, December 16, finalized at Umair's ask on the call ("send the arc plan as a finalization"). Built from the open threads at the end of ch 80, from DECISIONS D-60 to D-63, and from Umair's direction on the call the same night: the final war is against the Ōtsutsuki clan (the original hundred, their descendants and their converts), and our side hurts them with Extreme Elemental Forms and Sage Art. Writing follows this plan. Lines marked **Default, his to change** are choices that set direction; they stand until he changes one, and he can change any of them at any time.
 
 The Dragon Ball continuation (D-62) is left out on purpose. The story ends in the Naruto world.
 
@@ -116,7 +116,7 @@ Sasuke and Naruto apply the same rule to their summoned power: compress the gian
 
 - **Worn Susanoo** (Sasuke): the Susanoo pulled tight as plate, with its blade in his hand. First flicker in Arc 9 (six breaths in the Count's cells); taught for real by Madara in Book 4.
 - **Worn Kurama** (Naruto): Kurama's chakra as armor instead of a giant fox, with Sage Art and Six Paths. Naruto and Kurama build it together.
-- **Hotaru's Kamui Coat** (Obito's eyes): intangibility worn for minutes rather than a breath.
+- **Sasuke's Kamui** (taken with Obito's eye in ch 18): a stone room behind his right eye. Worn, it lets him pass through a blow; opened wide, it carries a squad out of a falling front.
 
 ### Sage Art: the four places
 
@@ -263,10 +263,10 @@ About eight years pass. Sasuke and Naruto are near thirty. The land is a small c
 
 - The land eight years on: schools, the cold store, the bench now five judges, the knightly orders a few hundred strong.
 - The nine grown. Akane commands the guard. Shun runs the sensor watch. Ren reads people for the bench. Natsu is Okabe's clerk. Kaito is a quiet man who hides his bones.
-- **Obito's eyes** come out of their seal for Hotaru, whose own eyes Root damaged in the lab (she always kept her lids shut). **Default, his to change:** Hotaru receives them, and with them Kamui.
+- **Hotaru's eyes.** Root damaged them in the lab, and she always keeps her lids shut. Sakura heals them, and she opens them for the first time. **Default, his to change:** her own Sharingan wakes, and it sees farther than anyone's. (Obito's eye is gone: Sasuke took it whole in ch 18, Kamui with it, D-76.)
 - **Default, his to change:** canon marriages. Naruto married Hinata; Sasuke married Sakura; their daughter is small. (D-60 says "Naruto and Sasuke are married". Claude reads that as each married, to Hinata and Sakura. If he meant something else, this is the place to change it.)
 - **Toki**, the Cloud inspector from ch 53, now Cloud's envoy on the land: quick, grinning, half friend and half spy, and the fastest lightning user anyone has seen (seed of Arc).
-- Close: Hotaru opens Obito's eyes and sees, a world away, a black hand in a dark room, looking back.
+- Close: Hotaru opens her eyes and sees, a world away, a black hand in a dark room, looking back.
 
 ### Arc 13: Sired U. (ch 175 to 188)
 
@@ -303,7 +303,7 @@ About eight years pass. Sasuke and Naruto are near thirty. The land is a small c
 ### Arc 17: The Count of the Living (ch 239 to 256)
 
 - Kaguya awake: dimensions, bones, the ash that kills. Team 7 with Madara; Hinata and Neji; Kushina and Karin's chains; Minato and Kakashi moving people out of collapsing worlds.
-- Sasuke and Kirie turn the brand back on its maker: the leash runs both ways. Okabe's register of the living is the list for cutting the branded free; Hotaru's Kamui hides them.
+- Sasuke and Kirie turn the brand back on its maker: the leash runs both ways. Okabe's register of the living is the list for cutting the branded free; Sasuke's Kamui hides them.
 - Naruto and Sasuke seal her again with the husk. **Default, his to change:** Madara gives up the husk to make the seal and lives, mortal now, old and without the Ten-Tails.
 - **The Dawn Council** is founded at the border stone (D-61). Ishiki sits on it.
 - Book 3 close: Ishiki, alone with Sasuke and Naruto: "She was one of us. The rest of us will want what she stole."
@@ -328,7 +328,7 @@ Umair's spine for the middle: the arcs don't march straight to the war. Sasuke's
 
 ### The gates
 
-- **What they are.** A pair of seal rings, cut in stone and keyed to each other, one on each world. Built from Minato's Flying Thunder God formula, widened by Sasuke's Rinnegan so the road stays open without him.
+- **What they are.** A pair of seal rings, cut in stone and keyed to each other, one on each world. Built from Minato's Flying Thunder God formula, widened by Sasuke's Rinnegan and by the Kamui he took from Obito's eye, so the road stays open without him.
 - **Who can make them.** At first only Sasuke can key a pair; by Book 5 a gate corps of sealers (Uzumaki-trained, Karin and Kushina among the teachers) can maintain them, and Sasuke keys new ones.
 - **Cost and limits.** A gate needs a Rinnegan to open the first time and a team of sealers to keep it. It can be shut from either side. The clan's portals work the same way, which is why the gates are also the way the war comes in.
 - **Why it matters.** The land sells gates under the Gate Treaty. Each great nation gets worlds of its own, so the old wars over land and water stop. The same nations become the alliance, and the outposts feed its army.
@@ -378,7 +378,7 @@ Umair: the wild worlds have no people, but they have creatures, and the creature
 ### Arc 19: Outposts (ch 273 to 288)
 
 - The land's founding done again, at a bigger scale: settlers, a bench, a register, a stone at the edge. Kenzō and Hibiki run the first outpost.
-- **The gates.** Sasuke's eye can open a road, but only while he holds it. Minato shows him how the Flying Thunder God fixes a place in a seal. Sasuke studies the formula with the Rinnegan and widens it: a pair of seal rings, one on each world, keyed to each other, that hold a road open without him. The first gate stands at the land.
+- **The gates.** Sasuke's eye can open a road, but only while he holds it. Minato shows him how the Flying Thunder God fixes a place in a seal. Sasuke studies the formula with the Rinnegan and widens it with Kamui, the room between places he took from Obito: a pair of seal rings, one on each world, keyed to each other, that hold a road open without him. The first gate stands at the land.
 - **The Gate Treaty.** The land licenses gates to the great nations, each of which gets a major world of its own, on the condition that nobody goes to war over resources again. Iron hosts the signing. The gates make the land rich and the alliance possible.
 - Farms that feed millions; mines for Masu's seal-steel; a cold world for Hisame's ice stores.
 - Kingdom building at world scale: charters for each outpost, Iron's samurai as escorts, the villages fighting over shares.
@@ -426,7 +426,7 @@ Umair: the wild worlds have no people, but they have creatures, and the creature
 
 - **Stations.** Sasuke's Chibaku Tensei makes small moons on purpose: stone bodies set in a ring above the atmosphere.
 - **The shield.** Enjin barrier teams anchored on the stations, linked into one ring around the planet. Masu's seal-steel holds the anchors.
-- **Getting there.** Flying Thunder God seals on every station; Hotaru's Kamui for emergencies.
+- **Getting there.** Flying Thunder God seals on every station; Sasuke's Kamui for emergencies.
 - **Air and water.** Wind-users and Yamato's wood keep the stations breathing; Hisame's ice holds water.
 - **The moon.** Hamura's old city inside the moon, found empty, becomes the forward base; the Hyūga, Hamura's line, open it.
 - The first station crews; the first dead in the cold.
@@ -495,7 +495,7 @@ How the world climbs, arc by arc, to the scale of the last book.
 | Arcs | Kingdom | Knowledge and reach | Army | Forms and power |
 | --- | --- | --- | --- | --- |
 | 7 to 11 | the land survives clause nine; a small guard | the script read; the moon seal seen | a few hundred on the land; Enjin teams of four | Engetsu Black on the land; seeds: Suzu's ice coat, the six-breath worn Susanoo, Kakashi's lightning skin |
-| 12 to 15 | a small country; seat at Iron | Ishiki; Hamura's lock | knightly orders in the hundreds; first Reds | Obito's eyes to Hotaru; Suzu's Sharingan |
+| 12 to 15 | a small country; seat at Iron | Ishiki; Hamura's lock | knightly orders in the hundreds; first Reds | Hotaru's eyes healed; Suzu's Sharingan |
 | 16 to 17 | the Dawn Council founded | the god tree studied | Allied Forces rebuilt, about 90,000 | Kaguya fought with old power; the leash turned |
 | 18 to 19 | outposts on wild worlds; the Gate Treaty | Sasuke's roads, then fixed gates from the Flying Thunder God formula | settlers by the hundred thousand | sage on another world |
 | 20 to 21 | outpost charters | the dead world; the truth about the clan | the Kindling begins: thousands | Sage Art at five places |
@@ -511,7 +511,7 @@ Who brings what to the war against the hundred, and where the story sets it up. 
 
 | Character | What they bring | Form or power | Front | Set up in |
 | --- | --- | --- | --- | --- |
-| Sasuke | Rinne Sharingan, Wood Release, Amaterasu; reads their script; opens roads and keys the gates; builds the stations | Worn Susanoo; Storm Crown | the moon; the Ten | Arcs 9, 20, 23 |
+| Sasuke | Rinne Sharingan, Kamui (Obito's), Wood Release, Amaterasu; reads their script; opens roads and keys the gates; builds the stations | Worn Susanoo; Storm Crown | the moon; the Ten | Arcs 9, 20, 23 |
 | Naruto | Kurama whole, Six Paths, Sage Art, Wood Release; the first Kindler; holds the alliance together | Worn Kurama; Hurricane Eye | the moon; the Ten | Arcs 18, 20, 22 |
 | Kurama | the other half of Naruto's power | Worn Kurama | the Ten | throughout |
 | Madara | teaches the worn Susanoo; dies taking one of the Ten | Pyre | the moon | Arcs 9, 20, 33 |
@@ -535,7 +535,7 @@ Who brings what to the war against the hundred, and where the story sets it up. 
 | Kurogane | baron; his spears hold the bridge | Bedrock | river towns | Arc 31 |
 | Akane | captain of the guard; leads the nine | Ember Coat | the land | Arcs 12, 16 |
 | The nine together | linked by Enjin | Second Sun | the land | Arc 23 |
-| Hotaru | Obito's eyes, Kamui | Kamui Coat | rescue | Arc 12 |
+| Hotaru | her own healed eyes; a Sharingan that sees across a front | | the land; spotting | Arc 12 |
 | Shun | sensor watch | | the land | Arcs 8, 12 |
 | Ren | reads people; finds converts in the alliance | | command | Arcs 12, 24 |
 | Natsu | keeps the count of the living | | command | Arc 12 |
@@ -561,7 +561,7 @@ The enemy side: Black Zetsu (Books 2 and 3); Kaguya (Book 3); Momoshiki and Kins
 
 1. Kakashi's new power: Flying Thunder God and the Live Wire form (Arcs 10 and 23).
 2. Sasuke keeps the moon secret for eight years (Arc 11).
-3. Hotaru receives Obito's eyes (Arc 12).
+3. Hotaru's damaged eyes are healed and her own Sharingan wakes (Arc 12). Obito's eye and Kamui went to Sasuke in ch 18 (his call, D-76).
 4. Canon marriages: Naruto and Hinata, Sasuke and Sakura (Arc 12).
 5. Suzu's "Sired U." is Shinjirō (Arc 13).
 6. Ishiki was one of the Ten (Arc 15).
