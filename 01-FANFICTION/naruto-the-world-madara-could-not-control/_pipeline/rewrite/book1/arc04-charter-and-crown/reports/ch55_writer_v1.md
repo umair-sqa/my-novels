@@ -1,5 +1,5 @@
 # Chapter 55, writer report (draft v1)
-File: arc04-charter-and-crown/chapter_55.md · SHA-256: 6b62c34a9bbbe5d23e47a4b07d3060fc32f2b14d38a91ac17c0c55026d3b9c01 · Words: 2,346 · Date: 2026-12-16
+File: arc04-charter-and-crown/chapter_55.md · SHA-256: 8e543561d032a74d90ba1fc8b428155c96ad92b1c8386138f8d60851b3b358ce · Words: 2345 · Date: 2026-12-16
 Continues from: chapter_54.md (Teacher). Plan: plans/ch55_plan.md. Last chapter of Book 1.
 
 ## What happens

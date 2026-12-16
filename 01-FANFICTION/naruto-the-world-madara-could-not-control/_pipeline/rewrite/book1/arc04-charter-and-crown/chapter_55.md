@@ -212,7 +212,7 @@ He pulled the stick out of the mud, untied the white cloth, and tucked it into h
 
 "Write," Naruto called after him. "A real letter."
 
-Sasuke halted. Mud to the ankles, the land behind him, the road ahead, and two small figures a long way down it, still walking. He turned his head a little.
+Sasuke halted. Mud to the ankles, the land behind him, the road ahead, and two small figures a long way down it, still walking. He gave it some thought.
 
 "More than five words," he said, and went on.
 
