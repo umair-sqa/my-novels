@@ -1,6 +1,6 @@
 # Chapter 69, writer report: The Trial
 File: arc06-trial-and-the-border/chapter_69.md
-Gate: verdict: PASS   words: 2217   sha256: d3c185add4a217ed1b9bd7be0156b3f8b0a9f9439f845076f8ffc1c1a8bf86be
+Gate: verdict: PASS   words: 2216   sha256: b11a6c7a5739c43251981012b6f791f31461d858d597ecab4f6ee1e3aec86390
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 69)
 
 ## What happens

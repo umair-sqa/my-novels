@@ -54,11 +54,9 @@ Okabe read the names.
 
 Akane had thought she'd want to see their faces. She found she couldn't stop watching the envoys instead.
 
-A merchant house in the Land of Rice, eleven times. 
+A merchant house in the Land of Rice, eleven times. A minute of the Leaf council, signed in a hand Okabe named as Homura's, and Shikamaru stood up as it was read and stayed on his feet.
 
-A minute of the Leaf council, signed in a hand Okabe named as Homura's, and Shikamaru stood up as it was read and stayed on his feet. A Cloud trading family on the north coast.
-
-Darui stood. Toki stood beside him with his oilskin notebook shut against his chest. A Stone quarry boss, three entries. Kurotsuchi stood with a jaw like a shut door.
+A Cloud trading family on the north coast. Darui stood. Toki stood beside him with his oilskin notebook shut against his chest. A Stone quarry boss, three entries. Kurotsuchi stood with a jaw like a shut door.
 
 Then the Water coast, page after page of it, and Funayama stood for every one of them, grey to the lips, his hands at his sides.
 
@@ -212,7 +210,7 @@ Tane and Kenzō walked Kanoe back to the bench-house along the side of the bench
 
 At the second row she stopped.
 
-Suzu was sitting on the end, wrapped in one of Karin's blankets, with her hands tucked inside it. Her face was pinched and white. Kanoe looked down at her, and Akane saw her lips move once before any sound came out.
+Suzu was sitting on the end, wrapped in one of Karin's blankets, with her hands tucked inside it. Her face was pinched and white. Kanoe looked down at her. Akane saw Kanoe's lips move once before any sound came out.
 
 "You have her hands," Kanoe said.
 
