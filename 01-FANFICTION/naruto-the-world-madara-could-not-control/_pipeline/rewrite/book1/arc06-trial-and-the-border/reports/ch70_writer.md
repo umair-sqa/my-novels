@@ -1,6 +1,6 @@
 # Chapter 70, writer report: Old Enough
 File: arc06-trial-and-the-border/chapter_70.md
-Gate: verdict: PASS   words: 2072   sha256: a1cc69febbbc7a68bdf93c4471fbf2a67113971ff6f5e392f840615aa940c652
+Gate: verdict: PASS   words: 2074   sha256: 021ec51e60724057435f2099714c96e8c58ea30fd23b8b26d8c2412c6904d728
 Plan: arc06-trial-and-the-border/plans/arc06_map.md (row 70)
 
 ## What happens

@@ -144,7 +144,7 @@ Suzu's hands had tightened on the stones until her knuckles were white. "Where d
 
 Kanoe turned to her. Something passed across her face and was gone.
 
-"I don't know where she went that winter," she said. "Two winters after, the Cold House took on a woman from that coast to keep the jars cold. She made ice with her hands, no seal, no water. She asked for the work."
+"I don't know where she went that winter," she said. "Two winters after, the Cold House took on a woman from that coast to keep the jars cold. She made ice out of the air, with no water to hand. She asked for the work."
 
 She paused. "She never asked for more wages either. I remember that, because everyone asks for more wages. I never set eyes on her. Fuyu's people paid her by the hand."
 
