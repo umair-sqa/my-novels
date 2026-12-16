@@ -160,7 +160,7 @@ Naruto thought he'd be shouted at. He'd half been hoping for it. Instead the old
 
 Naruto said nothing.
 
-"We were told there'd been a coup coming. We were told it had been dealt with. We were told the eyes had been burned with the bodies, out of respect." His mouth pressed thin. "I signed the minute that said so. I believed it for thirty years because believing it was easier."
+"We were told there'd been a coup coming. We were told it had been dealt with. We were told the eyes had been burned with the bodies, out of respect." His mouth pressed thin. "I signed the minute that said so. I believed it for ten years because believing it was easier."
 
 "Is that why you wanted a month?"
 
