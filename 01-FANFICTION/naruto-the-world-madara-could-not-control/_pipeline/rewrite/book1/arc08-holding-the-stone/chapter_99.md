@@ -150,7 +150,7 @@ Karin's mouth almost softened. Almost. "Get out of my doorway. You're letting th
 
 On the porch Kenzō waited with the spear. "Well?"
 
-"She's angry in the useful direction," Kakashi said. "Keep her."
+"Her jaw's locked the useful way," Kakashi said. "Keep her."
 
 Kenzō's shoulders eased a fraction. He turned toward the lane without answering, which Kakashi took as agreement from a man who spent agreement carefully.
 
@@ -194,7 +194,7 @@ He almost told Kenzō he was doing fine. He kept the sentence behind his teeth a
 
 They gave him a narrow room off the long house, one shutter, one pallet, a peg for a vest, a bowl for washing. The door had a clean face. No marks. He checked the frame with two fingers anyway, lazy and thorough, and found only old paint and a splinter.
 
-Evening settled warm and loud with frogs. From the wells came the slap of a bucket and a woman's laugh cut short. He wrote Minato a short page by lamp: yard holds; bench notes; four rings; heir stands; Homura will hate the tone of this. He sanded it, folded it, and set it for the morning hawk.
+Evening settled warm and loud with frogs. From the wells came the slap of a bucket and a woman's laugh cut short. He wrote Minato a short page by lamp: yard holds; bench notes; four rings; heir stands; Homura's pen will go stiff over the tone of this. He sanded it, folded it, and set it for the morning hawk.
 
 Outside, Genta walked past with a lantern and a goat on a rope, muttering apologies to both. Kakashi listened until the lantern light thinned and the long house bell marked the watch.
 

@@ -76,13 +76,13 @@ Hinata sat back on her heels and opened the Byakugan.
 
 The clinic leapt into clarity. Walls thinned. Cots became outlines of breath and pulse.
 
-Karin's chakra sat tight and bright behind her glasses. The fisherman's pathways ran clean except at the palm, where a thin thread of foreign chakra left the ring and ran out through the north wall. The building might as well have been painted air.
+Karin's chakra sat tight and bright behind her glasses. The fisherman's pathways ran clean except at the palm, where a thin thread of foreign chakra left the brand and ran out through the north wall. The building might as well have been painted air.
 
 Asa's thread did the same. Same color. Same pull. North.
 
 Hinata turned her head slowly. Two more marked lay on the far cots.
 
-An older woman with a cooking burn treated beside the ring. A boy from the ferry crew who had woken with his mark three nights ago.
+An older woman with a cooking burn treated beside that mark. A boy from the ferry crew who had woken with his brand three nights ago.
 
 Four threads. All north. All thin. All singing the same quiet wrong note.
 
@@ -152,7 +152,7 @@ Hinata cleaned the drop herself. Work stayed work.
 
 Near dusk Akane brought Shun back alone.
 
-"He senses," Akane said. "He wants to know if your sight and his feeling match. One question. Then he goes."
+"He senses," Akane said. "He wants to know if your sight and his sensing match. One question. Then he goes."
 
 Shun stood very straight. "When you open them, do the threads have a sound?"
 
@@ -219,7 +219,3 @@ The fisherman. Asa. The woman. The boy.
 The unmarked sleepers. Karin in the next room. Her own hands.
 
 The thread kept rising. Its root stayed blurred. Whoever carried it stood half a step out of true.
-
-She closed the Byakugan. The dark clinic rushed back. Her temples ached. Sweat cooled at her hairline.
-
-She lit one lamp with careful fingers and wrote what she had seen on a scrap for Karin: four north, one up, source unclear. Then she stood very still and listened to the marked breathe, and could not tell which breath the sky was counting.

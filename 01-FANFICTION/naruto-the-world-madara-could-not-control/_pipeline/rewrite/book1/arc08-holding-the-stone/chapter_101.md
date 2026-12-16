@@ -92,7 +92,7 @@ Hisame went on.
 
 She breathed once through her nose.
 
-"I woke with my feet on the Cold House stair and my hand on the rail with no memory of standing up. The tug had me. The ring in my palm was warm."
+"I woke with my feet on the Cold House stair and my hand on the rail with no memory of standing up. The tug had me. The mark in my palm was warm."
 
 Suzu's frost crept over the bench between them in a thin white lace. Hisame put her good fingers on it and pressed until it went to water.
 
@@ -110,7 +110,7 @@ Silence held a while.
 
 Suzu swallowed. "Did it stop. The walking."
 
-"For me," Hisame said. "The tug died when the ring died. I wrapped the hand in salt cloth and I went to work the next day with my sleeve down. They asked. I said a stove accident. They wrote a new line in a wage book and they left the burned hand alone after. A burned worker is a loss on a page. They hate losses."
+"For me," Hisame said. "The tug died when the brand died. I wrapped the hand in salt cloth and I went to work the next day with my sleeve down. They asked. I said a stove accident. They wrote a new line in a wage book and they left the burned hand alone after. A burned worker is a loss on a page. They cross those out and move on."
 
 "You stayed."
 
@@ -124,7 +124,7 @@ They stood again because sitting made the story sit too. Hisame went back to the
 
 Suzu worked. The questions kept pushing up anyway.
 
-"The child," she said, without turning. "Asa. She's smaller than Mina. She's got the ring."
+"The child," she said, without turning. "Asa. She's smaller than Mina. She's marked."
 
 "I know."
 
@@ -146,7 +146,7 @@ Hisame held her scarred palm in that light so Suzu could see every ridge.
 
 Her voice stayed flat.
 
-"A child does not choose the ring. A child does not hold a red pan and keep it there. A child's hand is small. The seal sits deeper than you think. I got lucky, and I got crippled, and those are the same fact."
+"A child does not choose that mark. A child does not hold a red pan and keep it there. A child's hand is small. The seal sits deeper than you think. I got lucky, and I got crippled, and those are the same fact."
 
 Suzu's chin came up. "Hinata sees the threads. She said one runs up. Karin says north. Somebody can cut them."
 
@@ -160,7 +160,7 @@ Suzu's fists shook once and went still. Frost filmed the doorframe. Hisame wiped
 
 Suzu stared at the scar. Her own hand lifted toward it again. She pressed it flat against her leg.
 
-She thought of Asa's small fist closed around a rice ball in the long-house yard, the faint ring showing when the fingers opened. She thought of the ferry man's scream that first morning, carried up from the water. She thought of Hisame on the clinic floor in May, scarred knuckles in her lap, saying plain things about a salt cellar and a coat and a baby kept warm.
+She thought of Asa's small fist closed around a rice ball in the long-house yard, the pale circle showing when the fingers opened. She thought of the ferry man's scream that first morning, carried up from the water. She thought of Hisame on the clinic floor in May, scarred knuckles in her lap, saying plain things about a salt cellar and a coat and a baby kept warm.
 
 "You should have told me sooner," Suzu said.
 
