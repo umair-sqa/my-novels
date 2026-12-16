@@ -1,0 +1,546 @@
+# Uchiha Sovereign: plan to the ending (ch 81 to 548)
+
+Proposal, December 16. Built from the open threads at the end of ch 80, from DECISIONS D-60 to D-63, and from Umair's direction on the call the same night: the final war is against the Ōtsutsuki clan (the original hundred, their descendants and their converts), and our side hurts them with Extreme Elemental Forms and Sage Art. Every line here is Claude's proposal until Umair changes or confirms it. Lines marked **Default, his to change** are choices that set direction rather than fill a gap; writing goes on with them until he says otherwise.
+
+The Dragon Ball continuation (D-62) is left out on purpose. The story ends in the Naruto world.
+
+## The shape in one paragraph
+
+The order that bought children and eyes (Kanoe's buyers, the empty circle on clear wax) has served something asleep for centuries, and Black Zetsu speaks for it. What sleeps is Kaguya, sealed inside the Ten-Tails' husk that Madara carries and locked from the moon. Book 2 breaks the order's hold on the north. Book 3 jumps about eight years: the world learns what sleeps, she wakes, and the united world seals her again; the Dawn Council is founded. Book 4: Sasuke's eye opens roads to wild planets with no people on them; the alliance builds outposts there, and down one road finds a dead world harvested by Kaguya's clan. Their scouts come, our ninjutsu fails against them, and the world learns Sage Art and the Extreme Elemental Forms. Book 5 builds the sky (stations as a shield, the moon as a base) and the army, a hundred million strong, fed by the outposts. Book 6 is the final war against the Ōtsutsuki clan and its Zetsu army, a war of million-strong battalions fought in space and on the moon, ending in a truce with some of the hundred and the destruction of the rest.
+
+## Sizes
+
+About 2,000 words a chapter, a hook at every end, numbered straight through (D-63).
+
+| Book | Chapters | Arcs | About |
+| --- | --- | --- | --- |
+| Book 2: The Count (continued) | 81 to 160 | 7 to 11 | the order, Haruka, clause nine, Black Zetsu escapes |
+| Book 3: The Long Peace | 161 to 256 | 12 to 17 | eight years on; Kaguya wakes and is sealed; the Dawn Council |
+| Book 4: The Wild Worlds | 257 to 352 | 18 to 23 | roads to empty planets; outposts; the Kindling; a dead world and the truth; the scouts; the forms |
+| Book 5: The Ring | 353 to 448 | 24 to 29 | stations and the moon base; converts; a hundred battalions; a lost outpost; the first of the Ten |
+| Book 6: The Hundred | 449 to 548 | 30 to 35 | the final war, on the outposts, in space and on the moon |
+
+548 chapters in all, about 1.1 million words. The final war alone is 100 chapters.
+
+## The rule for everything from here on
+
+Umair's rule: the novel ends in a very big war, so every character must be set up to be useful in it.
+
+1. Every new character comes in with one thing the war will need: a skill, a place, a debt, a grudge or a loyalty. Their first arc shows it once, small.
+2. Every arc plants at least two war roles and pays off at least one earlier plant.
+3. The old cast is pointed toward the war too. Each one has a thread that ends on the battlefield (roster below).
+4. The war is fought on fronts, so a minor character can matter on one front without a scene with the Ten.
+5. Nobody comes in only to die. Deaths in the war land on people the reader has known for a long time.
+6. The world is built up to the war's scale on the page, arc by arc: the kingdom, knowledge and the means to reach space, the army, and the forms (see The road to the war).
+
+## The secret under the story (so the planting stays honest)
+
+- **The prison.** Kaguya was sealed by her sons in the Ten-Tails' husk. Madara took the husk from the moon in the war and still carries it, weakened (D-3). So she sleeps inside Madara. The moon holds the second half of the seal, a lock Hamura laid. Box and lock: both must break for her to wake.
+- **The Count.** Families of the far north who have kept faith with "the one who sleeps" since before the villages. Her Voice (Black Zetsu) promised them the fruit: eat it and become gods. Their mark is an empty circle, the moon with nobody in it. They buy and breed bloodlines (Uchiha eyes, Yuki ice, the bone clan, Hyūga, Uzumaki) because her return needs a body and a key, and they brand what they own with a ring of her script: *counted, held, ours*. The brand is a leash.
+- **Black Zetsu** is the Count's Voice. He fled after the war (D-60) and has worked the north since.
+- **Why Sasuke's eye reads the script.** The Rinne Sharingan came from Hagoromo, and the script is his mother's. That is the hook Kurama raised on the roof in ch 80.
+- **Kaito** descends from Sayo of the bone clan (ch 20). The bone clan descends from her. He is the blood the Count wants most.
+- **The clan behind her** (Umair's design, from Boruto's lore). The Ōtsutsuki are less a family than an alliance of rogues who took the name. Anyone who eats a chakra fruit and meets the clan's requirements becomes one. At the top stand the original hundred; the top ten of those are terribly strong, and the rest are about Kinshiki's level. Below them are descendants of the hundred who travel as explorers and planters, like Momoshiki, Kinshiki and Urashiki: real strength, far less than the hundred. Below those are converts.
+- **How they make armies.** When the clan takes a world, it plants a god tree, puts the world to sleep and grows its people into Zetsu. That is where the clan's armies come from, and where Kaguya got the idea for hers. The hundred arrive with Zetsu harvested from dead worlds: foot soldiers in million-strong battalions. Black Zetsu was one of a kind and has no place among them. The soldiers carry extra powers bred in from the worlds they were grown from (see Armies).
+- **Why Earth matters to them.** Kaguya and Ishiki came to plant Earth's tree. She betrayed Ishiki, ate the fruit herself and kept the world. To the clan, Earth is an unpaid harvest and a deserter's hideout.
+- **Ishiki** survives, small, inside a wandering monk (Jigen, as in later canon). **Default, his to change:** he was one of the Ten before Kaguya betrayed him. He helps for his own reasons; after Kaguya he sits on the Dawn Council (D-61) and is the one who tells the world what is coming.
+
+Naming on the page: never "Kaguya" or "Ōtsutsuki" until Arc 15. Until then: "the one who sleeps", "the bone clan's mother", "the empty circle".
+
+---
+
+## The power system: Extreme Elemental Forms
+
+### The foundation (Naruto's own rules)
+
+Chakra is two energies mixed: physical energy from the body's cells, and spiritual energy from the mind and will. Taijutsu trains the first. Genjutsu, at heart, is the second: strengthening your own spirit so another's can't push into it. Ninjutsu releases the mix as a nature (fire, wind, lightning, earth, water). Sage Art adds a third energy from outside, the planet's natural energy, at the risk of turning to stone.
+
+An Extreme Elemental Form uses all three at once:
+
+1. **Body.** A chakra nature held in the skin instead of thrown. This is the Engetsu chakra skin (Black and Red ranks) carrying an element. Taijutsu discipline keeps it from tearing the user apart.
+2. **Spirit.** The user's own color (Engetsu's Personal rank) and will shape the element. This is why two people with the same element get different forms: the form is the element as that person.
+3. **Nature.** Sage Art feeds the form from the world, so it can run longer than the body could carry and can strike what plain chakra can't.
+
+Without nature energy a form is still strong; it beats a jōnin. With it, it hurts an Ōtsutsuki.
+
+### Why it works on the Ōtsutsuki
+
+- They absorb released ninjutsu (Momoshiki's palms). A form is never released. It stays on the body, so there is nothing to swallow.
+- Their bodies shrug off chakra that comes from the user alone. Natural energy is the world's own, and the clan can't seal it out of a body that belongs to the world. Converts and Zetsu, grown from fruit, are hurt by it worst of all.
+
+### Where it comes from in the story
+
+Sasuke built Engetsu from what he saw in the war: the Eight Gates' body control, Sage Mode's stillness, the Raikage's lightning armor, Madara's footwork. The ranks run White, Yellow, Purple, Black (chakra skin begins), Red (full-body skin), then a Personal color. The element dances were taught as festival forms, "not combat". The forms are the discovery that the dances were never only for festivals: a Red practitioner with a personal color who dances an element inside the chakra skin, with sage breathing done for real, wears the element.
+
+So the forms grow out of something every reader has already seen on the land: the ranks, the dances, the skin.
+
+### Three registers: one element, many forms
+
+The same element can take more than one form, depending on where the user holds it.
+
+| Register | Where the element is held | What it gives | Cost |
+| --- | --- | --- | --- |
+| **Skin** | worn on and in the body | speed, strikes, defense | minutes; burns stamina |
+| **Body** | the body itself becomes the element for a moment | can't be cut, moves as the element moves | under a minute; pathway burns |
+| **Sky** | the element around the user, at the scale of weather or land | battlefield control | seconds of command, days in bed afterward |
+
+### Forms by element (original names; inspirations noted for planning only)
+
+| Element | Form | Register | Look and use | Who | Inspiration |
+| --- | --- | --- | --- | --- | --- |
+| Lightning | **Live Wire** | Skin | lightning sewn into the skin, crackling at the joints; impossible speed, strikes that land before the sound | Kakashi (purple) | Luck Voltia's worn lightning |
+| Lightning | **Arc** | Body | the body flashes to lightning and back, jumping between points | Toki | Luck's form against the devils |
+| Lightning | **Storm Crown** | Sky | a storm gathered overhead and commanded; bolts called down by the dozen | Sasuke (grown from Kirin) | Thor |
+| Lightning | **Black Current** | Skin | heavy black lightning, slow and crushing | Darui | |
+| Fire | **Ember Coat** | Skin | fire close as cloth, hot enough to melt a blade | Akane | |
+| Fire | **Pyre** | Body | the body becomes a column of fire | Madara (once, at the end) | |
+| Fire | **Second Sun** | Sky | the nine, linked by Enjin, raise one fire over a battlefield | the nine together | |
+| Water / ice | **Rime** | Skin | ice armor and frost blades; cold that slows enemy chakra | Suzu | |
+| Water / ice | **Meltwater** | Body | the body becomes water and can't be cut | Suigetsu | |
+| Water / ice | **Glacier** | Sky | ice raised at the scale of a valley: walls, bridges, a frozen sea | Hisame | |
+| Water / boil | **Scald Veil** | Sky | boiling mist that eats armor and skin | Mei | |
+| Wind | **Gale Coat** | Skin | wind worn tight; flight in short bursts, blades from every limb | Temari | |
+| Wind | **Hurricane Eye** | Sky | the user at the calm center of a storm that cuts | Naruto | |
+| Earth | **Bedrock** | Skin | stone skin, immovable footing | Kurogane | |
+| Earth | **Quicklime Walk** | Body | the body becomes setting stone; seals what it touches | Kurotsuchi | |
+| Wood | **Grove** | Skin | living bark that regrows as it breaks | Yamato | |
+| Wood | **Old Forest** | Sky | a forest raised in a breath | Naruto and Sasuke | Hashirama |
+| Sand | **Dune** | Body | the body becomes sand | Gaara | |
+| Bone | **Ivory** | Skin | bone grown as plate under the skin, sage-hardened | Kaito | |
+| Gentle Fist | **Lion Coat** | Skin | the twin lions worn as a coat | Hinata | |
+| Healing | **Hundred Coat** | Skin | Hundred Healings worn as a skin that mends as it is cut | Sakura | |
+
+### Armors: the giants worn
+
+Sasuke and Naruto apply the same rule to their summoned power: compress the giant into a skin.
+
+- **Worn Susanoo** (Sasuke): the Susanoo pulled tight as plate, with its blade in his hand. First flicker in Arc 9 (six breaths in the Count's cells); taught for real by Madara in Book 4.
+- **Worn Kurama** (Naruto): Kurama's chakra as armor instead of a giant fox, with Sage Art and Six Paths. Naruto and Kurama build it together.
+- **Hotaru's Kamui Coat** (Obito's eyes): intangibility worn for minutes rather than a breath.
+
+### Sage Art: the four places
+
+| Place | Line | Who learns there |
+| --- | --- | --- |
+| Mount Myōboku (toads) | the oldest method | Naruto, Minato, Kakashi's teams |
+| Ryūchi Cave (snakes) | Orochimaru's road | Sasuke, Suigetsu |
+| Shikkotsu Forest (slugs) | Tsunade's line | Sakura, the medical corps |
+| **The land (new)** | Jūgo's clan method of drawing nature energy, made safe on soil where Wood Release grew | the land's knights, the nine, anyone who asks |
+
+The land becoming the fourth sage place is why the world's war ends up there.
+
+### Hard rules
+
+- The Sharingan gives no shortcut through ranks or forms (existing Engetsu rule).
+- Forms are earned on the page across Book 4. Nobody gets one in Book 2. Only seeds show there.
+- Every form has a cost the medical corps tracks. Holding one past its limit burns pathways; holding sage past its limit starts the stone.
+- Converts can't learn forms: fruit chakra isn't of the world.
+
+---
+
+## Armies
+
+The hundred bring Zetsu harvested from dead worlds: million-strong battalions of foot soldiers. Our side has to be built, on the page, to meet them.
+
+### Their Zetsu
+
+Plain foot soldiers, grown on a god tree, with no will of their own. **Default, his to change:** each world they were grown from left its mark, so the battalions come in kinds:
+
+| Kind | Extra power | Answer on our side |
+| --- | --- | --- |
+| Drinkers | soak up released ninjutsu, like their masters in small | forms and taijutsu; Engetsu skin |
+| Shells | stone hide from a rock world | Live Wire, Quicklime, sage-weighted blows |
+| Swarmers | split into many small bodies when cut | Glacier, Scald Veil, fire |
+| Void-walkers | breathe in empty space; carry the war off the ground | the station shield; Kamui; Flying Thunder God |
+| Grafted | wear a dead world's kekkei genkai | sensors; Ren and the Byakugan to spot them |
+
+### Our side, by book
+
+| Book | Ours | Theirs |
+| --- | --- | --- |
+| Book 2 | the land: a small guard (clause seven), a few Purples, Enjin teams of four; five villages each on their own | the Count: branded sleepwalkers, a few elders, Zetsu's hand |
+| Book 3 | the land's knightly orders (first Blacks and Reds); the Allied Shinobi Forces rebuilt against Kaguya, about 90,000; Iron's samurai | Kaguya's army: every branded person the Count ever counted, and Zetsu grown from her new tree |
+| Book 4 | the Dawn Council's standing force; Engetsu taught free in every land; sage corps at four places; first form-users; the Frost fleet; the first station crews | scouts (Momoshiki, Kinshiki, Urashiki) and converts on Earth |
+| Book 5 | about 100 million (Umair's figure): a hundred battalions of a million each, drawn from a world of one to two billion people through the Kindling and the Engetsu orders; 110,000 career shinobi and 12,000 Iron samurai as officers; the sage corps; form-users by the thousand; station and moon crews; Naruto's and Sasuke's wood and shadow clones | the hundred, their descendants and converts, and Zetsu battalions in the hundreds of millions |
+
+### The Kindling: how everyone gets ninjutsu
+
+Umair's "ninja process": a way to give ordinary people the use of ninjutsu, so a world of one to two billion can field an army of a hundred million. Nothing in the repo names it yet, so this is a proposal; **Default, his to change:** the name *the Kindling*.
+
+- **Foundation.** Everyone has chakra; most people's network is closed, untrained since birth. In the war Naruto shared Kurama's chakra with the whole alliance for a few hours, and every soldier felt their own network open. The Kindling makes that opening permanent and safe.
+- **How it is done.** Three steps, each from something already in the story. Engetsu's White and Yellow ranks train the body to hold chakra (physical). A Kindler (Naruto, and later anyone trained in Six Paths sensing and Yin-Yang release) lays a hand on the person and lights the closed network with a spark of their own chakra, as Naruto did in the war (spiritual). The person sits a night on sage soil (the land first, then the other sage places) so the network settles with the world's energy and doesn't burn out (natural).
+- **What it gives.** One nature and the basic ninjutsu of it within a season; a lifetime to grow. Engetsu ranks and forms follow for those who train.
+- **The danger.** Opening a closed network wrong burns it. The medical corps sets the limits; the bench writes the law (who may kindle, consent, no children under twelve).
+- **Politics.** The villages lose their monopoly on ninjutsu. This is the hidden-village question the treaty raised in Book 1, now worldwide, and it drives the Dawn Council's fights in Books 4 and 5.
+
+So the land's art and Naruto's gift together are the kingdom-building payoff: defense as a civic skill any citizen can learn (story book), spread to the whole world.
+
+--- | --- | --- |
+| Book 2 | the land: small guard (clause seven), a few Purples, Enjin teams of four; five villages each on their own | the Count: branded sleepwalkers, a few elders, Zetsu's hand |
+| Book 3 | the land's knightly orders: first Blacks and Reds; the five villages rebuild the Allied Shinobi Forces for Kaguya; Iron's samurai | Kaguya's army: every branded person the Count ever counted, and Zetsu grown from her new tree |
+| Book 4 | the Dawn Council's standing force; sage schools at four places; first form-users; Frost coast fleet | scouts (Momoshiki, Kinshiki, Urashiki); converts on Earth |
+| Book 5 | **Default, his to change:** about 120,000: 85,000 shinobi of the five villages, 8,000 Iron samurai, 6,000 knights and Enjin teams of the land, 12,000 levies from Rain, Grass, Waterfall and Frost, the medical corps, the sage corps; form-users in the hundreds | the hundred, their descendants and converts; Zetsu in the hundreds of thousands |
+
+**Default, his to change:** the alliance wins its fronts by Enjin barriers holding the Zetsu while form-users and sage teams cut through, and by Natsu's and Okabe's count of the living, which keeps track of every soldier and every civilian.
+
+---
+
+## Book 2: The Count (continued), ch 81 to 160
+
+### Arc 7: Tōmi (ch 81 to 94), June to July, year three
+
+Sasuke and Naruto walk north to the Frost coast. Kirie and Toma went ahead a week earlier, following the pull of the ring. Clause nine runs: Sasuke must be back at the border stone by 1 September.
+
+- The road north: what the letter means; Naruto's weekly reports to Minato; the eye aches as the ring's pull gets stronger.
+- Tōmi: a cold harbor that lives on fish and debt. Every family owes the counting house, and the debt books carry the empty circle. Some of the poorest carry small ring brands, sold for a winter's rice.
+- **New: Saeko**, Tōmi's harbormaster, a hard widow who runs the only honest dock and owes the counting house more than anyone. War role: the Frost coast fleet.
+- **New: the Tallyman**, the counting house's master in Tōmi, polite, frightened of something above him.
+- Kirie found and lost: the ring drags her to the house where she was raised; Toma follows her in.
+- Sasuke reads a ledger-stone in the counting house cellar: names, prices, and one entry for *the land*, every soul on it, priced.
+- Naruto breaks the town's debt in the open, which frees the branded and makes enemies.
+- Turn: Kirie comes out of the house changed. She has heard the Voice.
+- Close: the Tallyman gives up one name before he dies: *Uchiha Haruka, held at the Well, beyond the ice.* Akane's mother (ch 30) is alive.
+
+War plants: Saeko's fleet; the brands as a leash; Toma's stubborn loyalty; Sasuke learning the script.
+
+### Arc 8: Holding the Stone (ch 95 to 110), July and August, the land
+
+Kenzō holds the border while the keeper is away. The Count comes to count the land, as promised.
+
+- Small things appear on stones and doorframes overnight: tally marks, an empty circle.
+- One by one, people wake with a ring mark burned faint into a palm: first a Rain fisherman, then a child. Karin can sense a thread from each going north.
+- Hisame and Suzu run the cold store; Hisame's past with the Count comes out (she was branded once and burned it off herself).
+- Konoha: Homura moves to have the land declared vacant under clause nine. **Kakashi** comes as Minato's eyes.
+- **Hinata** comes with the Hyūga clinic exchange; her Byakugan sees the threads leading north, and something else, faint, leading up.
+- Kenzō's test as heir: a Count agent offers to take the brands off everyone if the land signs itself over. Kenzō refuses at the stone, with the whole land watching.
+- Black Zetsu glimpsed: a black shape in the well behind the bench house, then gone.
+- Kenzō passes Black, the first on the land to hold chakra skin. Suzu, cornered by a sleepwalker, freezes a coat of ice onto her own arms without meaning to: the first sight of a worn element.
+- Close: Shun, the sensor among the nine, counts the marked: forty-one, and the forty-first is Kenzō.
+
+War plants: Kenzō as commander and the land's first Black; Suzu's ice coat (seed of the Rime form); Hinata's sight on the threads; Karin's sensing.
+
+### Arc 9: The Well (ch 111 to 126), July into August, beyond the ice
+
+Sasuke, Naruto, Kirie and Toma cross the ice to the Count's seat. Saeko's boat takes them as far as the floe.
+
+- The Well: an old stone ring open to the sky, built for watching the moon. The Count's elders, the Matron of the Stairs who raised Kirie, and the children of the lamps.
+- **Haruka** found in the lowest cells, alive, half blind, still sharp. War role: an adult Uchiha with Root training and twenty years of knowing the Count from inside.
+- The Voice speaks from the well. Black Zetsu, shown in full for the first time.
+- **Madara** steps back onto the page. He came north on his own, because the husk dreams when the Count sings. First meeting of Sasuke and Madara since the war.
+- In the low cells there is no room for a giant Susanoo. Sasuke pulls it in tight, ribs and arm only, close as a coat. It holds for six breaths and nearly cracks him open. Madara sees it and says nothing.
+- Battle in the ring: Naruto and Sasuke against the Count's elders while Madara faces Zetsu. Zetsu escapes into the earth with the Count's great ledger, the book of everyone they ever branded.
+- Kirie chooses: she burns the brand out of her own hand with Sasuke's black flame. It costs her the hand's use. Toma carries her out.
+- Close: Madara, on the ice, to Sasuke: "She dreams louder every year. When she wakes, she wakes in me."
+
+War plants: Haruka; the first worn Susanoo; Kirie's free hand; Madara's warning; the stolen ledger; the Matron (taken prisoner).
+
+### Arc 10: Clause Nine (ch 127 to 142), August to 1 September
+
+The race home. Everything Homura and the Count started in Arc 8 comes due.
+
+- The Count, now without its seat, hits the land with what it has left: branded people walked to the border at night like sleepwalkers.
+- Kakashi learns the Flying Thunder God from Minato, in a hurry, to move people out of the sleepwalkers' way. His lightning starts to stay in his skin after a strike instead of leaving: the seed of his form. **Default, his to change:** Kakashi's new power is the Flying Thunder God plus, later, the Live Wire form (see the power system).
+- Sasuke and Naruto come south by sea and road; storms, a Frost port that will not let them land, Saeko's debt repaid.
+- Konoha council hearing on clause nine; Minato and Kushina on the land's side; Shikamaru builds the case.
+- 1 September: Sasuke reaches the stone with the last hour left. Kenzō hands him the spear.
+- Sasuke reads the forty-one brands and cuts the threads one by one. It nearly blinds him.
+- Close: Kenzō's brand does not come off. It was laid differently. It points up.
+
+War plants: Kakashi's teleport and his lightning skin; Minato and Kushina on the land's side; Shikamaru; the thread that points up.
+
+### Arc 11: The Empty Circle (ch 143 to 160), autumn and winter
+
+The five villages hunt what is left of the Count. Book 2 ends.
+
+- The Matron's trial on the land, with judges from three villages. Kanoe testifies; her buyers are named at last.
+- A five-village sweep of the Count's houses: Gaara in the desert caravans, Mei on the coast, Darui in the mountain mines, Kurotsuchi in the quarries. Each finds branded people and an empty well.
+- Haruka and Akane: mother and daughter, eleven years apart and strangers.
+- Kenzō's thread: Sasuke follows it with the eye and, for one breath, reads a seal written across the moon. *Asleep. Held. Not dead.*
+- Sasuke tells Naruto and Madara, and nobody else. **Default, his to change:** the secret is kept for eight years.
+- Book 2 close: winter on the land, Madara gone again, and in the Count's stolen ledger, far underground, a black hand turns to a page headed with a single name: *Kaito.*
+
+---
+
+---
+
+## Book 3: The Long Peace, ch 161 to 256
+
+About eight years pass. Sasuke and Naruto are near thirty. The land is a small country with a charter, a guard and a seat at Iron. The first Reds stand at the border.
+
+### Arc 12: Grown (ch 161 to 174)
+
+- The land eight years on: schools, the cold store, the bench now five judges, the knightly orders a few hundred strong.
+- The nine grown. Akane commands the guard. Shun runs the sensor watch. Ren reads people for the bench. Natsu is Okabe's clerk. Kaito is a quiet man who hides his bones.
+- **Obito's eyes** come out of their seal for Hotaru, whose own eyes Root damaged in the lab (she always kept her lids shut). **Default, his to change:** Hotaru receives them, and with them Kamui.
+- **Default, his to change:** canon marriages. Naruto married Hinata; Sasuke married Sakura; their daughter is small. (D-60 says "Naruto and Sasuke are married". Claude reads that as each married, to Hinata and Sakura. If he meant something else, this is the place to change it.)
+- **Toki**, the Cloud inspector from ch 53, now Cloud's envoy on the land: quick, grinning, half friend and half spy, and the fastest lightning user anyone has seen (seed of Arc).
+- Close: Hotaru opens Obito's eyes and sees, a world away, a black hand in a dark room, looking back.
+
+### Arc 13: Sired U. (ch 175 to 188)
+
+- Suzu, nineteen, Ice Release, in Mist with Hisame, rebuilding the Yuki under Mist law. Chōjūrō is Mizukage.
+- The record: *sired U.* **Default, his to change:** U. is Shinjirō. Root sold his issue as it sold eyes; the S. chart in ch 20 was his. Suzu is the child he never knew. Her Sharingan wakes when she learns it.
+- Tsurara's fate, from the Shiohama records.
+- A branded faction inside Mist.
+- Close: the Count's old wells all over the world fill with black water on the same night.
+
+### Arc 14: Black Zetsu's Hand (ch 189 to 204)
+
+- Zetsu works through the stolen ledger: every branded family, every bought bloodline. People vanish in a pattern only Okabe sees, because he counts.
+- The attempt on Kaito; Akane's guard holds; Kaito's bones come out in front of everyone.
+- Kirie, now the land's teacher of the script, is the only one besides Sasuke who can read Zetsu's marks.
+- **New: Masu**, a Frost-born smith who forges seal-steel, the one metal the brand can't climb. War role: the alliance's armor and chains in both wars.
+- Close: Zetsu takes Haruka. She lets herself be taken. She has a plan.
+
+### Arc 15: The Bone Clan (ch 205 to 220)
+
+- **Ishiki arrives**, inside the monk Jigen, at the border stone, asking to see the man with the moon eye.
+- The reveal: who the bone clan's mother was. Kaguya and the Ōtsutsuki named on the page at last.
+- Sasuke's eight-year secret comes out. Anger at the summit; Naruto stands with him.
+- Haruka's plan pays: from inside the Count's last well she sends Akane the place where the moon's lock can be reached from the ground.
+- Close: the world learns Kaguya is sealed, not dead (D-60), and unites.
+
+### Arc 16: The Moon Breaks (ch 221 to 238)
+
+- The summit at Iron: five villages, the land, Iron, the Frost coast, Rain, and Ishiki at a chair nobody wants him in. The Allied Shinobi Forces rebuilt.
+- Zetsu breaks the lock from the last well; Haruka dies opening the well to Akane's guard.
+- Every brand the Count ever laid wakes at once. Tens of thousands of sleepwalkers turn toward the land.
+- The husk tears its way out of Madara at the border stone and roots: a new god tree. Madara holds the trunk with everything he has.
+- Close: she opens her eyes.
+
+### Arc 17: The Count of the Living (ch 239 to 256)
+
+- Kaguya awake: dimensions, bones, the ash that kills. Team 7 with Madara; Hinata and Neji; Kushina and Karin's chains; Minato and Kakashi moving people out of collapsing worlds.
+- Sasuke and Kirie turn the brand back on its maker: the leash runs both ways. Okabe's register of the living is the list for cutting the branded free; Hotaru's Kamui hides them.
+- Naruto and Sasuke seal her again with the husk. **Default, his to change:** Madara gives up the husk to make the seal and lives, mortal now, old and without the Ten-Tails.
+- **The Dawn Council** is founded at the border stone (D-61). Ishiki sits on it.
+- Book 3 close: Ishiki, alone with Sasuke and Naruto: "She was one of us. The rest of us will want what she stole."
+
+---
+
+## Book 4: The Wild Worlds, ch 257 to 352
+
+Umair's spine for the middle: the arcs don't march straight to the war. Sasuke's eye opens roads to other planets, wild worlds with no people on them. The alliance explores, settles and farms them, which is how a world can later feed and supply an army of a hundred million. Out there, slowly, they find out what the Ōtsutsuki are.
+
+### How many worlds
+
+**Default, his to change:** by the war, about thirty worlds are reached through the gates.
+
+| Tier | How many | What they are |
+| --- | --- | --- |
+| Home | 1 | Earth |
+| Major outposts | 6 | one held by the land and one by each great nation under the Gate Treaty; grain, towns, training grounds; each has a gate pair, a bench and a garrison |
+| Minor outposts | about 20 | mines (seal-steel ore), ice worlds for water, a wild sage world, timber, a live-fire range; small crews, one gate each |
+| Found, not settled | several | the dead world (Arc 21) and others the clan harvested; studied, never settled |
+| Lost | 1 | the outpost the clan takes (Arc 27) |
+
+### The gates
+
+- **What they are.** A pair of seal rings, cut in stone and keyed to each other, one on each world. Built from Minato's Flying Thunder God formula, widened by Sasuke's Rinnegan so the road stays open without him.
+- **Who can make them.** At first only Sasuke can key a pair; by Book 5 a gate corps of sealers (Uzumaki-trained, Karin and Kushina among the teachers) can maintain them, and Sasuke keys new ones.
+- **Cost and limits.** A gate needs a Rinnegan to open the first time and a team of sealers to keep it. It can be shut from either side. The clan's portals work the same way, which is why the gates are also the way the war comes in.
+- **Why it matters.** The land sells gates under the Gate Treaty. Each great nation gets worlds of its own, so the old wars over land and water stop. The same nations become the alliance, and the outposts feed its army.
+
+### Arc 18: The Open Road (ch 257 to 272)
+
+- After Kaguya, Sasuke's left eye remembers her dimensions. He learns to open a road from one of them to a real place: a planet under a strange sun.
+- The first crossing: Sasuke, Naruto, Kakashi and a small team. A wild world, green and loud, with animals and no people.
+- Natural energy there tastes different. Naruto's Sage Mode nearly takes him; Jūgo, brought along, reads it.
+- The Dawn Council's first quarrel: whose is a world with nobody in it? Okabe: "Nobody's. So we write it down before somebody else does."
+- Close: on the way home, Sasuke sees other roads branching off in the dark, and one of them is already open.
+
+### Arc 19: Outposts (ch 273 to 288)
+
+- The land's founding done again, at a bigger scale: settlers, a bench, a register, a stone at the edge. Kenzō and Hibiki run the first outpost.
+- **The gates.** Sasuke's eye can open a road, but only while he holds it. Minato shows him how the Flying Thunder God fixes a place in a seal. Sasuke studies the formula with the Rinnegan and widens it: a pair of seal rings, one on each world, keyed to each other, that hold a road open without him. The first gate stands at the land.
+- **The Gate Treaty.** The land licenses gates to the great nations, each of which gets a major world of its own, on the condition that nobody goes to war over resources again. Iron hosts the signing. The gates make the land rich and the alliance possible.
+- Farms that feed millions; mines for Masu's seal-steel; a cold world for Hisame's ice stores.
+- Kingdom building at world scale: charters for each outpost, Iron's samurai as escorts, the villages fighting over shares.
+- Close: an outpost's animals run in one direction all night, away from something on the horizon.
+
+### Arc 20: Sage Art and the Kindling (ch 289 to 304)
+
+- The four sage places on Earth, and a fifth on the wild world where Naruto nearly turned to stone.
+- Jūgo's method made safe on the land: the fourth sage place. The medical corps' limits.
+- The Kindling tried on the land first, then in the outposts: a hundred volunteers, then a thousand. One death, and the law that follows.
+- The villages fight it at the Dawn Council; the land does it anyway, openly, for anyone who asks.
+- Madara, mortal, comes to the land and teaches Sasuke what a worn Susanoo needs.
+
+### Arc 21: The Dead World (ch 305 to 320)
+
+- Down one of the other roads: a world that had people once. A god tree's stump the size of a mountain range. Fields of empty Zetsu husks in rows.
+- Records in the dead world's own writing; Kirie and Sasuke read the script carved over them, the same as the brand.
+- Ishiki, brought there, tells the truth at last: the hundred, the Ten, the explorers, the converts, the Zetsu battalions, and Earth as their unpaid harvest.
+- The threat becomes real to the Council.
+- Close: in the husk fields, one husk is warm.
+
+### Arc 22: Scouts (ch 321 to 336)
+
+- **Momoshiki and Kinshiki** find the outposts first, then Earth. They swallow ninjutsu. The alliance loses badly; an outpost burns.
+- Naruto and Sasuke win at a cost, in the first full Worn Kurama and a Worn Susanoo that holds for a minute.
+- Momoshiki's portal proves the clan travels between worlds the same way Sasuke does. Shikamaru: "Then they'll come from up there. We need to be up there first."
+- Close: Momoshiki, dying, leaves a mark on someone.
+
+### Arc 23: Extreme Elemental Forms (ch 337 to 352)
+
+- The discovery: a Red dancing an element in the skin, with sage breathing done for real. Suzu's Rime first.
+- Kakashi's Live Wire with the Flying Thunder God. **Default, his to change:** this is Kakashi's new power.
+- Toki's Arc; Akane's Ember Coat; Hisame's Glacier; Sasuke's Storm Crown.
+- Each character's form, earned one at a time, with its cost on the page. Form schools open on the land and in the outposts.
+
+---
+
+## Book 5: The Ring, ch 353 to 448
+
+### Arc 24: Sky Works (ch 353 to 368)
+
+- **Stations.** Sasuke's Chibaku Tensei makes small moons on purpose: stone bodies set in a ring above the atmosphere.
+- **The shield.** Enjin barrier teams anchored on the stations, linked into one ring around the planet. Masu's seal-steel holds the anchors.
+- **Getting there.** Flying Thunder God seals on every station; Hotaru's Kamui for emergencies.
+- **Air and water.** Wind-users and Yamato's wood keep the stations breathing; Hisame's ice holds water.
+- **The moon.** Hamura's old city inside the moon, found empty, becomes the forward base; the Hyūga, Hamura's line, open it.
+- The first station crews; the first dead in the cold.
+
+### Arc 25: Converts (ch 369 to 384)
+
+- **Urashiki** plants a fruit from the husk's last seed; some of the Count's survivors eat it and become converts. A war at home against people the reader has met.
+- Kirie's test: a fruit offered to her, and the brand's old pull.
+
+### Arc 26: Battalions (ch 385 to 400)
+
+- The Kindling reaches a hundred million. The army is raised: a hundred battalions of a million, named, with career shinobi and samurai as officers.
+- The outposts feed it: grain worlds, training worlds, a world for live-fire drills.
+- What a hundred million soldiers cost a world: the bench's war laws, Natsu's register of the living.
+
+### Arc 27: The Lost Outpost (ch 401 to 416)
+
+- The clan takes an outpost world and plants a tree on it. The settlers are being grown into Zetsu.
+- The rescue: the first battle against Zetsu battalions, and the first sight of their kinds (see Armies).
+- Some get out. Some don't.
+
+### Arc 28: The First of the Ten (ch 417 to 432)
+
+- One of the Ten comes to judge the Earth, and tests the station ring.
+- The alliance's first victory over one of the hundred, and a death the reader has known for a long time.
+
+### Arc 29: Eve (ch 433 to 448)
+
+- The last council. Each front given its commander. Madara on the moon base, looking at the stars.
+- Book 5 close: beyond the moon, the sky fills with lights.
+
+---
+
+## Book 6: The Hundred, ch 449 to 548: the final war
+
+### Arc 30: The Sky Opens (ch 449 to 464)
+
+The hundred arrive with their descendants, their converts and Zetsu battalions in the hundreds of millions. They hit the outposts and the station ring at once. The Dawn Council goes to war.
+
+### Arc 31: The Ring (ch 465 to 484)
+
+The war above the world and in the outposts: stations hold or fall one by one. Enjin teams in the cold, Flying Thunder God relays, Kamui evacuations. Some battalions break through to the ground, and the ground fronts open: Gaara's desert, Mei and Suzu's coast, Darui's mountains, Kurotsuchi's quarries, Mifune and Kurogane at the river towns, Saeko's fleet at sea, Kenzō and Akane at the land.
+
+### Arc 32: The Moon (ch 485 to 504)
+
+The main armies collide on the moon. A hundred battalions against theirs, form-users and sage teams cutting through while Enjin lines hold. The Ten take the field. Duels: Naruto, Sasuke, Kakashi, Minato, Sakura, Hinata, the nine, Ishiki. Losses.
+
+### Arc 33: Madara's Last Walk (ch 505 to 518)
+
+Madara's Pyre on the moon. **Default, his to change:** he dies taking one of the Ten with him.
+
+### Arc 34: Truce or Ruin (ch 519 to 534)
+
+Umair's two endings, combined. **Default, his to change:** the alliance proves it can kill the hundred, and the hundred split. Ishiki and the Dawn Council strike a truce with the ones willing to leave Earth and its outposts alone forever; the hard core of the Ten refuse and are destroyed.
+
+### Arc 35: Dawn (ch 535 to 548)
+
+Aftermath. The dead counted. The Dawn Council's charter for a world with outposts under other suns and a ring of stations overhead. The land's place in it. Kenzō. The last chapter at the border stone at dawn, Okabe reading the count of the living aloud. The sky left open.
+
+---
+
+## The road to the war
+
+How the world climbs, arc by arc, to the scale of the last book.
+
+| Arcs | Kingdom | Knowledge and reach | Army | Forms and power |
+| --- | --- | --- | --- | --- |
+| 7 to 11 | the land survives clause nine; a small guard | the script read; the moon seal seen | a few hundred on the land; Enjin teams of four | Engetsu Black on the land; seeds: Suzu's ice coat, the six-breath worn Susanoo, Kakashi's lightning skin |
+| 12 to 15 | a small country; seat at Iron | Ishiki; Hamura's lock | knightly orders in the hundreds; first Reds | Obito's eyes to Hotaru; Suzu's Sharingan |
+| 16 to 17 | the Dawn Council founded | the god tree studied | Allied Forces rebuilt, about 90,000 | Kaguya fought with old power; the leash turned |
+| 18 to 19 | outposts on wild worlds; the Gate Treaty | Sasuke's roads, then fixed gates from the Flying Thunder God formula | settlers by the hundred thousand | sage on another world |
+| 20 to 21 | outpost charters | the dead world; the truth about the clan | the Kindling begins: thousands | Sage Art at five places |
+| 22 to 23 | form schools | portals proved | millions kindled | Worn Kurama and Susanoo; Extreme Elemental Forms |
+| 24 to 26 | station crews; war laws | stations, the shield ring, the moon base | a hundred battalions of a million | forms by the thousand |
+| 27 to 29 | a world at war footing | the clan's trees seen working | the army blooded | the first of the Ten killed |
+| 30 to 35 | the Council at war | the ring, the outposts and the moon | everything | everything |
+
+
+## Final war roster
+
+Who brings what to the war against the hundred, and where the story sets it up. New characters are marked **new**.
+
+| Character | What they bring | Form or power | Front | Set up in |
+| --- | --- | --- | --- | --- |
+| Sasuke | Rinne Sharingan, Wood Release, Amaterasu; reads their script; opens roads and keys the gates; builds the stations | Worn Susanoo; Storm Crown | the moon; the Ten | Arcs 9, 20, 23 |
+| Naruto | Kurama whole, Six Paths, Sage Art, Wood Release; the first Kindler; holds the alliance together | Worn Kurama; Hurricane Eye | the moon; the Ten | Arcs 18, 20, 22 |
+| Kurama | the other half of Naruto's power | Worn Kurama | the Ten | throughout |
+| Madara | teaches the worn Susanoo; dies taking one of the Ten | Pyre | the moon | Arcs 9, 20, 33 |
+| Minato | Flying Thunder God across all fronts and stations; co-designer of the gates | | the ring | Arcs 10, 19, 24 |
+| Kushina | Adamantine sealing chains | | the Ten | Arcs 10, 17 |
+| Karin | Uzumaki chains, sensing; teaches the gate corps | | the land | Arcs 8, 17 |
+| Kakashi | Flying Thunder God from Minato; tactics | Live Wire | the Ten; rescue | Arcs 10, 23 |
+| Sakura | head of the medical corps | Hundred Coat | the land | Arcs 12, 20 |
+| Hinata | Byakugan, Hamura's line; opens the moon city | Lion Coat | the moon | Arcs 8, 24 |
+| Neji | Byakugan, Hamura's line | | the Ten | Arc 17 |
+| Shikamaru | alliance chief of staff | | command | Arcs 10, 16 |
+| Temari | the wind line | Gale Coat | desert | Arc 23 |
+| Gaara | the desert front | Dune | desert | Arc 11 |
+| Mei | the coast's Kage-level fire and water | Scald Veil | coast | Arc 11 |
+| Chōjūrō | Mizukage; Mist's forces | | coast | Arc 13 |
+| Darui | Cloud's front | Black Current | mountains | Arc 11 |
+| Toki | Cloud's envoy; the fastest lightning alive | Arc | mountains | Arcs 12, 23 |
+| Kurotsuchi | Stone's front | Quicklime Walk | quarries | Arc 11 |
+| Mifune | Iron's samurai | | river towns | Arc 16 |
+| Kenzō | heir; commands the land's knights | | the land | Arcs 8, 10 |
+| Kurogane | baron; his spears hold the bridge | Bedrock | river towns | Arc 31 |
+| Akane | captain of the guard; leads the nine | Ember Coat | the land | Arcs 12, 16 |
+| The nine together | linked by Enjin | Second Sun | the land | Arc 23 |
+| Hotaru | Obito's eyes, Kamui | Kamui Coat | rescue | Arc 12 |
+| Shun | sensor watch | | the land | Arcs 8, 12 |
+| Ren | reads people; finds converts in the alliance | | command | Arcs 12, 24 |
+| Natsu | keeps the count of the living | | command | Arc 12 |
+| Kaito | bone clan blood; the body their bones answer to | Ivory | the Ten | Arcs 14, 15 |
+| Suzu | Ice Release, a waking Sharingan | Rime | coast | Arcs 8, 13, 23 |
+| Hisame | Ice Release at the scale of land | Glacier | coast | Arcs 8, 23 |
+| Shinjirō | Sharingan; guards his children on the field | | the land | Arc 13 |
+| Kirie | reads the script on the dead world; resists the fruit | | converts | Arcs 7, 9, 21, 25 |
+| Toma | stubborn, strong; carries Kirie anywhere | | converts | Arcs 7, 9 |
+| Okabe, Mori, Ukai | the bench; law of the Dawn Council | | command | Arcs 8, 17 |
+| Tane, Hibiki | field surgery; the shelters | | the land | Arc 31 |
+| Kanoe | knows the old buyers' roads | | sea | Arc 11 |
+| Sai, Yamato | ink scouts; wood walls | Grove (Yamato) | all fronts | Arcs 11, 23 |
+| Suigetsu, Jūgo | water; Jūgo's sage method for the land | Meltwater (Suigetsu) | the land | Arc 20 |
+| Orochimaru | knows what was done to the nine; sage at Ryūchi | | research | Arcs 15, 20 |
+| Saeko **new** | the Frost coast fleet | | sea | Arc 7 |
+| Masu **new** | seal-steel armor, chains and station anchors | | the ring | Arcs 14, 24 |
+| Ishiki **new to the story** | knows the hundred; brokers the truce | | the Ten; the truce | Arcs 15, 21, 34 |
+
+The enemy side: Black Zetsu (Books 2 and 3); Kaguya (Book 3); Momoshiki and Kinshiki (Book 4); Urashiki and the first of the Ten (Book 5); the Ten and the rest of the hundred, their converts and their Zetsu (Book 6). The Ten get names when they come on the page.
+
+## Defaults for Umair to change (summary)
+
+1. Kakashi's new power: Flying Thunder God and the Live Wire form (Arcs 10 and 23).
+2. Sasuke keeps the moon secret for eight years (Arc 11).
+3. Hotaru receives Obito's eyes (Arc 12).
+4. Canon marriages: Naruto and Hinata, Sasuke and Sakura (Arc 12).
+5. Suzu's "Sired U." is Shinjirō (Arc 13).
+6. Ishiki was one of the Ten (Arc 15).
+7. Madara gives the husk for Kaguya's seal and lives; he dies in the final war (Arcs 17 and 33).
+8. The Zetsu kinds and their extra powers (Armies).
+9. The name *the Kindling* and how it works (Armies).
+10. The sky works: Chibaku Tensei stations, an Enjin shield ring, Hamura's moon city as the base (Arc 24).
+11. The ending: a truce with some of the hundred, the rest destroyed (Arc 34).
+12. The size: 548 chapters; Book 6 is the war.
+13. Exploring wild worlds as the spine of the middle books, with outposts that feed the army (Arcs 18 to 21).
+14. About thirty worlds: six major outposts (the land and each great nation), about twenty minor (How many worlds).
+15. The gates and the Gate Treaty: seal-ring pairs from Minato's formula and Sasuke's eye, licensed to the nations so they stop fighting over resources (Arc 19).

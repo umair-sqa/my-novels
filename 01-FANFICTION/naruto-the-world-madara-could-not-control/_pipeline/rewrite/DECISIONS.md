@@ -81,3 +81,16 @@ Chapter numbers are the NEW rewrite count unless marked "old".
 - O-8. Run-up on the page: does ch 1 show canon's run-up (the statue, Gai, Hagoromo, the first fight) or open at the moon with it told in short remembered lines? Claude suggests opening at the moon.
 - O-9. Kakashi's new power: to plan later (his Sharingan stays gone, D-29).
 - O-7. The story book's chapter numbers and timeline still use the old count; renumber as arcs land.
+
+## The rest of the novel (December 16, evening)
+
+Plan: `ARC-PLAN-2.md` (ch 81 to 548, Books 2 to 6). Umair's words on the call are decided; Claude's defaults are marked PROPOSAL.
+
+- D-66. Umair: the novel ends in a very big final war; every character is introduced so they are useful in it. The plan carries a final-war roster.
+- D-67. Umair: the final war is against the Ōtsutsuki clan, an alliance of rogues who took the name. Anyone who eats a fruit and meets the requirements can become one. The original hundred stand at the top; their top ten are extremely strong, the rest about Kinshiki's level. Explorers like Momoshiki are descendants of the hundred. The war ends in a truce with them or their destruction.
+- D-68. Umair: our side hurts them with Extreme Elemental Forms combined with Sage Art. One element can take more than one form (lightning: a Thor-like storm form and a Luck Voltia-like worn form). Built on Naruto's own rules: physical and spiritual energy (chakra) plus natural energy (Sage Art). Sasuke wears his Susanoo as armor, Naruto wears Kurama's power, others get their own. Grounded in the Engetsu ranks (chakra skin, personal color, element dances).
+- D-69. Umair: the enemy army is Zetsu foot soldiers with extra powers, in million-strong battalions; that is how the clan takes worlds and where Kaguya got the idea. Black Zetsu was unique and has no place among them.
+- D-70. Umair: a space war. Our side builds stations outside the atmosphere as a shield; the main armies collide on the moon.
+- D-71. Umair: a "ninja process" gives everyone ninjutsu, so a world of one to two billion fields about 100 million soldiers. PROPOSAL: named the Kindling.
+- D-72. Umair: the middle arcs explore wild planets with no people, through Sasuke's Rinnegan; major and minor outposts feed the army; out there they learn the Ōtsutsuki are a real threat. Permanent gates come from Minato's Flying Thunder God formula, widened by Sasuke; the gates are licensed to the great nations so they stop fighting over resources.
+- D-73. PROPOSAL defaults, listed at the end of `ARC-PLAN-2.md`: Kakashi's power (Flying Thunder God plus the Live Wire form), Hotaru receives Obito's eyes, canon marriages, Suzu's sire is Shinjirō, Ishiki was one of the Ten, Madara lives through Kaguya's sealing and dies in the final war, about thirty worlds (six major), the truce-plus-destruction ending, 548 chapters.
