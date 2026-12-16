@@ -4,7 +4,7 @@ Continues from: chapter 41 (Four Hundred). Plan: plans/ch42_plan.md. Source: old
 
 ## What happens
 1. Night before Founding Day: Naruto brings Sasuke a birthday bowl at the second well. The old Hokage promise comes up; Sasuke gives no answer. Minato's vest is still in the drawer.
-2. Morning: Mina brings a pebble and says the one-season voting wait is a bad rule. Sasuke tells her to say so to the circle in autumn.
+2. Morning: Mio brings a pebble and says the one-season voting wait is a bad rule. Sasuke tells her to say so to the circle in autumn.
 3. The vote, the crown article, the oath. Kurogane kneels and calls him king; Sasuke sends him out of the mud. The two watchers stop writing.
 4. The council picks Kenzō as heir. Mifune bows to him as to an equal. Eight ronin swear as knights-probationer. Kurogane is named steward, which people call baron.
 5. The festival in the riverside meadow. Naruto with Mifune and the watchers. Sasuke and Akane on the bank; Shun keeps looking west.

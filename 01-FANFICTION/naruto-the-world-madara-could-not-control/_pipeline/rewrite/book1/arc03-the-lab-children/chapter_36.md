@@ -30,7 +30,7 @@ It was short, in Minato's tidy hand.
 
 *The council files this claim over my objection. My objection is on record in the Leaf. The council signed the clause that gives these children's future to your bench. So did I. The Leaf will keep what it signed.*
 
-Okabe read it twice. Then he walked out to the toll board and pinned it up where anyone could read it.
+Okabe tucked it into his sleeve without a word. Then he walked out to the toll board and pinned it up where anyone could read it.
 
 Under *Who brought it*, Mori wrote: *Lady Koharu, for the Leaf council.* Under *With*: *four ANBU. One envoy, against.*
 

@@ -232,7 +232,7 @@ Mori kept quiet. One corner of his mouth refused to go back down.
 
 At noon they nailed a copy of the renewal to the board in the road, under the water ruling, so that anybody could read it.
 
-Kurogane read it twice, slowly, his thumb tapping the edge of the board. Then he turned to the two magistrates with his warmest smile.
+Kurogane ran a finger down it line by line, his thumb tapping the edge of the board. Then he turned to the two magistrates with his warmest smile.
 
 "A year," he said. "And if they've no law at the end of it, and you've both gone home." He tilted his head toward the rows, the frost, the open road east. "Who keeps the peace?"
 

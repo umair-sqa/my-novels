@@ -96,13 +96,19 @@ Green filled the hut. The rattle in the girl's chest had caught and locked. Her 
 
 Sasuke filled the doorway.
 
-"I can't do both." Sakura's voice came through her teeth. Her hands had started shaking, and she hated that more than anything else in the room. "Hold the bone back and open her throat at once? I'm nearly empty. Give me chakra. Yours. Now."
+"I can't do both." Sakura's voice came through her teeth. Her hands had started shaking, and she shoved them harder into the girl's ribs to stop it. "Hold the bone back and open her throat at once? I'm nearly empty."
 
-He was on his knees across the pallet from her before she finished, and his hand came down over the backs of hers.
+Sasuke looked at the diamond on her forehead.
 
-She felt him hesitate. Then the chakra came.
+"Use it."
 
-It came slowly, like water poured into cupped hands by someone who can't see how big the hands are. Careful at the start. Then steadier, a broad warm flood, more than she had ever been handed in her life, kept just short of what would have swamped her. Her green went white at the edges.
+"That's every drop I've put by since the war. It's for the next one."
+
+"Then spend it on her." He was already across the hut, dropping onto Daichi's pallet. He caught the boy's wrists and pinned them flat so the spurs couldn't tear any further. "Now, Sakura!"
+
+She shut her eyes. The seal opened.
+
+Black lines crawled out from the diamond and down her cheeks to her jaw. Her green went white at the edges, then pure white, and the light in the hut doubled. The heat coming off her hands reached Sasuke where he knelt.
 
 She pushed. The thickened ridges inside the ribcage gave under her palms, grudging, a little at a time, like ice letting go of a riverbank. With her free hand she found the narrow place in the small throat and opened it.
 
@@ -110,19 +116,23 @@ The girl's whole body jerked.
 
 A cough tore out of her, wet and ugly, the best sound anyone in that hut would ever hear. A second one. Then air went in, clean, deep, and came back out with nothing rattling behind it. The gray drained from her lips. Her face went blotchy and furious, her eyes flew open, and she began to wail at the ceiling.
 
-Sakura let herself drop back until she was sitting on her own feet, and ground both palms into her eyes.
+The black lines crept back up Sakura's face and folded into the diamond. It had gone pale. She let herself drop back until she was sitting on her own feet, and ground both palms into her eyes.
 
-Shinjirō sank down beside the pallet as if somebody had cut a rope inside him. He had never once held this child. He gathered her up now and pressed her to his chest while she screamed in his ear. Daichi crawled across the floor and wrapped his arms around the pair of them, spurs and all.
+Shinjirō sank down beside the pallet as if somebody had cut a rope inside him. He had never once held this child. He gathered her up now and pressed her to his chest while she screamed in his ear. Across the hut, Daichi's spurs had sunk back under his skin. Sasuke let go of his wrists, and the boy crawled over and wrapped his arms around the pair of them.
 
-Sasuke drew his hand back.
+Sasuke stayed where he was, on one knee, breathing hard.
 
-Sakura kept her face in her palms. "Where did you learn to do that?"
+Sakura spoke through her fingers. "You know how many months that was?"
 
-"Naruto." His voice was rough. "In the war. He gave it to everyone. I was watching."
+"You said. Since the war."
+
+"And you just told me to throw it away."
+
+"You didn't throw it anywhere." He jerked his chin at the screaming child. "It's right there. Listen to her."
 
 She laughed once, wetly, into her hands.
 
-"Well," she said. "It shows."
+"Shut up," she said. "I'm listening."
 
 ---
 

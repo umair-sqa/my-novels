@@ -14,6 +14,10 @@ He lifted his chin toward the toll board by the bench-house, where the nine note
 
 Kurogane's smile softened. "You never asked either. When you were the heir of your house, did anyone ask you?"
 
+"Keep my house out of your mouth." It came out of Sasuke too fast and too loud, and the whole dawn yard heard it crack.
+
+Kurogane only bowed his head a little, as if he'd been handed something.
+
 Somebody in the rows let out a breath. Sasuke heard it as clearly as a shout.
 
 "Pull them down if you like." Kurogane opened both hands. "Who here could stop you? Nobody. We all heard the driver. We know what came up out of the snow on that pass."

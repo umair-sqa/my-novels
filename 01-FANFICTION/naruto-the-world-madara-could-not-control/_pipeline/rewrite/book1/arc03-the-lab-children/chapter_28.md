@@ -12,7 +12,7 @@ The message fit on a strip of paper no wider than two fingers.
 
 "Or a trap," said Sai, "written politely."
 
-Okabe read the strip twice, laid it on the trestle beside the letter with the snake on it, and folded his hands over both.
+Okabe held the strip close to the lamp, laid it on the trestle beside the letter with the snake on it, and folded his hands over both.
 
 "It's a bill," the old magistrate said. "She means to read it out to him in person."
 
@@ -142,7 +142,13 @@ Every person in that shelter knew the keeper had bent his head to nobody since b
 
 Shiraito's two shinobi wore a look Sai had sketched twice already this winter, once on the Rice chamberlain and once on a wagon driver at a mountain pass. It was the face of a man waiting to learn what becomes of people who make such requests.
 
-Sasuke's lips pressed thin. A muscle in his cheek jumped once.
+Sasuke was on his feet before Sakura's fingers found his sleeve.
+
+"Bow." His voice cracked up high on it. "To a waterfall."
+
+"To the people standing beside it," Shiraito said.
+
+He stayed there, breathing hard through his nose, long enough for the older of her two to slide a hand toward his kunai pouch. Sakura's grip tightened. Sasuke glared at the man's hand, then at Shiraito, then dropped back onto the mat. A muscle in his cheek jumped once.
 
 "Agreed," he said.
 
@@ -238,7 +244,7 @@ For a while the runner said nothing. Then, as though he had judged this might al
 
 "And what were you told?"
 
-"Nothing. No one came." The empty eyes never shifted. "Our senior says it's a trial. That the lord is watching to see if we hold the post without the mark." A pause. "We've held it. When does the next order come?"
+"Nothing. No one came." The empty eyes never shifted. "Our senior says it's a trial. That the lord is watching to see if we hold the post without the mark." His fingers tightened on the spear. "We've held it. When does the next order come?"
 
 No one answered.
 

@@ -62,7 +62,7 @@ On the second evening they topped the last rise. Below lay the land: the stable 
 
 Sasuke started to answer and had nothing to give him. Sai's eyes stayed on the ruts.
 
-They went down the slope with the boy's arm hooked over Sasuke's shoulders. Sasuke's free hand had closed into a fist, and it stayed closed the whole way. At the well he left the boy with Sakura and went straight to the board, read the old sheet twice, and found nothing in it that answered.
+They went down the slope with the boy's arm hooked over Sasuke's shoulders. Sasuke's free hand had closed into a fist, and it stayed closed the whole way. At the well he left the boy with Sakura and went straight to the board, ripped the old sheet down and spread it on the well rim, and found nothing in it that answered.
 
 He took a nail from his pocket and pinned a scrap under it. *Lockhouse? Ask the circle.*
 
@@ -150,7 +150,7 @@ Darui let out a long breath, like a man paying off a bet, and signed.
 
 "Figured. I'm fine."
 
-Ōnoki sat very straight behind his desk, as old men do when their backs hurt and they won't let anybody see it. He read the four seals slowly and twice before he raised his eyes.
+Ōnoki sat very straight behind his desk, as old men do when their backs hurt and they won't let anybody see it. He turned each of the four seals to the window before he raised his eyes.
 
 "You know why Stone fears that land, boy?"
 

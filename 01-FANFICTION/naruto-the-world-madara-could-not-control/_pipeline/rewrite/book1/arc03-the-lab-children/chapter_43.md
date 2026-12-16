@@ -150,7 +150,7 @@ It was polite. It was very short.
 
 No threat sat anywhere in it. Paper and roads, and nothing more.
 
-Sasuke read it twice in the stable doorway by the light of Akane's lamp. She'd come to hold it for him without being asked.
+Sasuke read it in the stable doorway by the light of Akane's lamp. She'd come to hold it for him without being asked.
 
 "They're scared of the light," she said.
 

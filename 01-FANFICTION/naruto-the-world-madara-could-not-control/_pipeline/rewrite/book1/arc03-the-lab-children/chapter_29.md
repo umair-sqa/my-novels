@@ -246,7 +246,7 @@ And under that, in red ink, in handwriting Sai had known his whole life, one wor
 
 *Permitted. D.*
 
-Sai read it twice. Then he carried it out into the morning, handed it to Sasuke without speaking, and stood next to him while he read.
+Sai went through it to the last line. Then he carried it out into the morning, handed it to Sasuke without speaking, and stood next to him while he read.
 
 On the stones by the pool, the tall boy kept his grip on the girl. The smaller boy sat bundled in Sakura's cloak. Natsu was showing Seri his bottle caps, one after another, and she nodded gravely at each.
 

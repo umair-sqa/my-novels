@@ -36,7 +36,7 @@ Her face went still in a way Sakura had learned to read on the road.
 
 Sai already had a page open. Three flicks of the brush each, and three ink rats peeled off the paper and slid down through the crack into the dark. He shut his eyes and rode along with them.
 
-"Writing on the walls. Seals," he reported. "Something under the third stair, and under the seventh. An iron door at the bottom with the man in front of it." A pause. "Sound headband. Young. Very thin."
+"Writing on the walls. Seals," he reported. "Something under the third stair, and under the seventh. An iron door at the bottom with the man in front of it." His eyes moved under the lids. "Sound headband. Young. Very thin."
 
 "How thin?" Sakura asked.
 

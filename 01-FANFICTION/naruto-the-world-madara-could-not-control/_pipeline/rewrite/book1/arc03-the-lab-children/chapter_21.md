@@ -122,7 +122,7 @@ Then Naruto got to his feet.
 
 He was at the back of the chamber on a stool, beside his mother. Nobody had put him on the list. Minato felt the room turn, felt half of it see a war hero and half of it see a weapon nobody could order to a chair anymore.
 
-His son had a speech. He had worked on it for two days at the kitchen table, and Kushina had read it twice and said it was good.
+His son had a speech. He had worked on it for two days at the kitchen table, and Kushina had heard it four times over supper and said it was good.
 
 Naruto left it in his pocket.
 

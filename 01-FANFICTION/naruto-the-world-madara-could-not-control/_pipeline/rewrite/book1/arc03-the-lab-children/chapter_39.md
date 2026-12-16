@@ -80,7 +80,7 @@ Hibiki could read now. She got up and read it.
 
 *Five. Any of the Mandate's villages may send its own people here to watch what we teach and what we do.*
 
-*Six. The written law is adopted on Founding Day, a year from the war.*
+*Six. The written law is adopted on Founding Day, in the spring after the war.*
 
 *Sasuke.*
 

@@ -10,7 +10,7 @@ Opens at night, quiet, Naruto and Sasuke at the second well (last two openings w
 1. One hour past midnight: Sasuke turns eighteen; only Naruto knew. Warm rice, pickled plum. "Tomorrow they make you king." "Tomorrow they make me something the court can try." Doubt: Naruto reminds him he once said he'd be Hokage. Sasuke has no answer he likes. Akane in the stable door, goes back in.
 2. Noon: the founding paper passes by pebble, citizens of a full season. Okabe reads the crown article and the oath; Sasuke says it back. No throne. Kurogane kneels: "My king." "Under the paper. Get up." Mifune and the two watchers write nothing, which is worse.
 3. Stable, an hour on: two counts; Tane reads Kenzō. He bows to the council, the doors, then to Mifune, who dismissed him eighteen years ago; Mifune bows back as to an equal. Eight knights-probationer kneel. Grass names Kurogane its steward; by dusk people call him baron.
-4. Meadow by the riverbed: six hundred, Jūgo's plank table, Suigetsu teaching spitting, Mina. Asa with a ladle; she passed Purple nine days ago and told only her own family. Smoke off the western ridge: forty arrows with paper tags, falling on the children. Four people stand up at once.
+4. Meadow by the riverbed: six hundred, Jūgo's plank table, Suigetsu teaching spitting, Mio. Asa with a ladle; she passed Purple nine days ago and told only her own family. Smoke off the western ridge: forty arrows with paper tags, falling on the children. Four people stand up at once.
 
 ## Must not
 Name feelings; stage pauses; Kaguya; Kakashi's eye. Sasuke does not use his eyes on anyone in this chapter.

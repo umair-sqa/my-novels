@@ -42,7 +42,31 @@ Akane had come out onto the stable step at some point, her fork stuck through he
 
 ---
 
-In the morning, before the jars came out, Mina found Sasuke on the board's step and held up a pebble.
+At first light the four of them were out in the frosted meadow again, as they had been every dawn since the first snow.
+
+Sasuke watched from the riverbank with his hands in his sleeves. Kenzō stood at the south mark, a stake with a rag tied round it. Hayato took the east, Asa the middle, Kurogane the north, stamping and blowing into his fists.
+
+"On my breath," Kenzō called. "Together this time."
+
+They put their palms to the ground. Light ran out from each of them, thin and pale, and crawled across the frost toward the others. Three lines met. The fourth, from the north, arrived a heartbeat late.
+
+The dome went up anyway. It hung over the empty meadow, shivering like a soap bubble, for the space of two breaths.
+
+Then it split down the north side and blew apart into sparks.
+
+Kurogane swore at the sky. Hayato sat down in the frost. Asa had her knuckles pressed to her mouth, and they were bleeding where the ground had skinned them.
+
+"Again," Kenzō said.
+
+"You said that yesterday," Kurogane told him. "And the day before."
+
+"Then I'll say it tomorrow." Kenzō wiped his hands on his coat and walked back to his stake. "Again."
+
+They tried it twice more. It fell twice more. When the sun cleared the ridge they gave up and went to wash for the founding, and Sasuke stood a while longer looking at the four dark patches where their hands had melted the frost.
+
+---
+
+In the morning, before the jars came out, Mio found Sasuke on the board's step and held up a pebble.
 
 It was a good one. Flat and white, from the riverbed. She'd been carrying it in her cloth bag for a week.
 
@@ -54,7 +78,7 @@ It was a good one. Flat and white, from the riverbed. She'd been carrying it in 
 
 "She counts," Sasuke said. "She just waits a season to vote. That's the rule they wrote."
 
-Mina frowned at the pebble. Her chin pushed out.
+Mio frowned at the pebble. Her chin pushed out.
 
 "That's a bad rule."
 
@@ -136,9 +160,9 @@ That afternoon the whole land went down to the riverside meadow to celebrate. No
 
 Fires, food, so much shouting the crows gave up and left. Children everywhere you looked.
 
-There were the nine, the Grass orphans, Mina hugging her cloth bag, and a hundred more whose names Sasuke was still learning. Jūgo had nailed barn planks into a table that ran half the meadow. Suigetsu stood on a stump teaching small boys to spit water clean over a cart, while Karin yelled at him from the clinic tent to quit it.
+There were the nine, the Grass orphans, Mio hugging her cloth bag, and a hundred more whose names Sasuke was still learning. Jūgo had nailed barn planks into a table that ran half the meadow. Suigetsu stood on a stump teaching small boys to spit water clean over a cart, while Karin yelled at him from the clinic tent to quit it.
 
-The Suna families hung back at first. Then less. By the third soup pot Mina's mother was ladling for the Rain grandmothers.
+The Suna families hung back at first. Then less. By the third soup pot Mio's mother was ladling for the Rain grandmothers.
 
 Ren had climbed onto the stable roof to count heads. He came down twice to report a new total to Tane, who hadn't asked.
 
@@ -176,7 +200,7 @@ She huffed through her nose, which from Akane counted as a laugh. Her eyes went 
 
 After a while Natsu came too, leaning his whole weight on her hip, and the three of them watched the meadow.
 
-Near the middle, Asa the Rain speaker knelt over a soup pot, ladle in her fist, laughing at something her neighbour had said. Nine days ago, alone in the dawn frost with only Kenzō watching, she'd passed Purple. She'd told only her own family, and Kenzō had kept it to himself. That was how he was.
+Near the middle, Asa the Rain speaker knelt over a soup pot, ladle in her fist, laughing at something her neighbour had said. A strip of cloth was wound round her knuckles.
 
 Natsu pulled at Sasuke's sleeve.
 

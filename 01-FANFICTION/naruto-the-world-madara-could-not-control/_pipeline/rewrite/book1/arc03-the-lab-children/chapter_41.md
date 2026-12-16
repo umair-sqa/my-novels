@@ -6,7 +6,7 @@ Gaara had meant to turn back at the Grass border. He was still walking.
 
 Sand was useless in mud. It clotted on his sandals and wouldn't answer. The column crawled at the speed of its worst axle and its slowest grandmother, through villages that had seen too many armies pass, and every one of them watched the carts go by with the same arithmetic in its eyes. How many mouths. How many blades.
 
-A girl of about seven had attached herself to his left side outside Suna and stayed there. Mina. She carried a cloth bag against her chest with both arms and never set it down. On the third day she'd asked him whether this was the place where you got counted if you asked. He'd said, "Not yet."
+A girl of about seven had attached herself to his left side outside Suna and stayed there. Mio. She carried a cloth bag against her chest with both arms and never set it down. On the third day she'd asked him whether this was the place where you got counted if you asked. He'd said, "Not yet."
 
 Two weeks out from Suna, she tried once more.
 
@@ -52,7 +52,7 @@ Water mounded behind the arm, brown and roaring, climbing. The arm stayed put. O
 
 "Faster now," Gaara said, low.
 
-The children's cart lurched across the deep part and up the far bank. The next followed it, and the next. Mina crossed holding her mother's hand and walking backward for half of it, gaping upstream. A quarter hour on, the final cart rolled onto dry ground. Gaara crossed behind it alone, letting his road crumble into the water a step behind his heels.
+The children's cart lurched across the deep part and up the far bank. The next followed it, and the next. Mio crossed holding her mother's hand and walking backward for half of it, gaping upstream. A quarter hour on, the final cart rolled onto dry ground. Gaara crossed behind it alone, letting his road crumble into the water a step behind his heels.
 
 When his sandal touched the far bank, the arm let go.
 
@@ -60,7 +60,7 @@ The ice came through roaring, tore through the empty stretch where his road had 
 
 Under the awning, the Cloud watcher had stopped writing. The Stone watcher had never started. Both had their eyes on the river. Then they turned them on Sasuke, who stood with the heel of one hand pressed to the corner of his eye. When he took it away there was a thread of red on his cheek.
 
-Mina tugged Gaara's sleeve and pointed straight at Sasuke.
+Mio tugged Gaara's sleeve and pointed straight at Sasuke.
 
 "Is it him?" she asked. "The one who counts?"
 
@@ -70,7 +70,7 @@ Sasuke wiped his cheek with his thumb. "No." He tipped his head toward Tane, who
 
 The circle met at the inn that night, since Suna's children had the stable.
 
-Seven sat round a table with one short leg. Tane. Kenzō. The Rain speaker, whose name was Asa. Kaji the carpenter. Old Hamada for the Rivers families. Karin, who still hadn't forgiven anybody for anything. Kurogane, with his sparrow asleep in a fold of his collar.
+Seven sat round a table with one short leg. Tane. Kenzō. The Rain speaker, whose name was Asa. Kaji the carpenter. Old Hamada for the Rivers families. Karin, who still hadn't forgiven anybody for anything. Kurogane, his beard still wet from the river.
 
 They'd roughed out the first article already, on who counted. The second had stalled them for two nights.
 
@@ -102,7 +102,7 @@ Sasuke drew a folded sheet from inside his coat and dropped it in the middle of 
 
 He tapped the sheet. "The crown answers to the founding paper. The court can try the crown. The crown commands no armed men, under any name. It can't raise a levy or a tax the council hasn't voted. There's more. Read it."
 
-Kurogane read it. He read it again. Nothing in his face moved.
+Kurogane read it to the bottom. Nothing in his face moved.
 
 "You've fenced yourself in," he said.
 
