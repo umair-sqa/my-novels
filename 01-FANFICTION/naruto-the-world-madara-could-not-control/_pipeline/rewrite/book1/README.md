@@ -41,6 +41,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 22 | The Snake's Price | Sasuke | `arc03-the-lab-children/chapter_22.md` |
 | 23 | Iron | Mifune, Mori | `arc03-the-lab-children/chapter_23.md` |
 | 24 | Land of Rice | Sakura | `arc03-the-lab-children/chapter_24.md` |
+| 25 | Akane | Akane | `arc03-the-lab-children/chapter_25.md` |
 
 ## Inside each arc folder
 
