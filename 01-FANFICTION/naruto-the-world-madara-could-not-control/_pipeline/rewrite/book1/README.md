@@ -47,6 +47,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 28 | The Second Price | Sai | `arc03-the-lab-children/chapter_28.md` |
 | 29 | The Lantern | Shun, Sasuke, Sai | `arc03-the-lab-children/chapter_29.md` |
 | 30 | Brother | Akane, Sasuke, Hibiki | `arc03-the-lab-children/chapter_30.md` |
+| 31 | Pebbles | Sasuke, Mori | `arc03-the-lab-children/chapter_31.md` |
 
 ## Inside each arc folder
 
