@@ -150,6 +150,8 @@ Minato let him finish. Then he pulled a clean sheet off the pile and wrote one l
 
 He signed it and passed it down the table. Homura read it. He sat down.
 
+Koharu didn't vote. She'd brought her stick that day, and she kept both hands folded on it the whole meeting, her eyes on the grain of the table.
+
 Homura caught Naruto on the stairs afterward.
 
 Naruto thought he'd be shouted at. He'd half been hoping for it. Instead the old man stopped two steps above him, so their faces were level, and stood there in the cold stairwell with his breath showing.
@@ -169,8 +171,6 @@ The old man didn't answer that. He put one gloved hand on the rail.
 "Karin will be."
 
 Homura nodded once, and went on up the stairs, slowly, one hand on the rail to the top.
-
-Koharu didn't vote. She'd brought her stick that day, and she kept both hands folded on it the whole meeting, her eyes on the grain of the table.
 
 ---
 
