@@ -44,6 +44,10 @@ She laughed, short and dry. "That's a much smaller promise than it sounds, keepe
 
 "Everyone else aboard tonight is lying to you. I'm the exception."
 
+"And between tonight and your bench?" Her fingers tightened on the desk's edge. "Whoever sent blank gold will want me quiet before I'm ever heard. Forty years of stock, keeper, and I'd hand it all over for a chair in a mud court."
+
+"Until the bench sits, anyone who wants you comes through me." He let the words sit there. "Ask the man in wool if he'd like to try."
+
 The wick spat. Under the floor the sea leaned against the hull and leaned away.
 
 Kanoe turned from him, knelt at the sea chest by the bunk, and threw back its lid. It was packed with oilcloth bundles, each one tied and sealed with white wax.
@@ -78,7 +82,7 @@ Sasuke followed him to the deckhouse door and stood there while the boat pulled 
 
 He walked to the rail and ran his eyes the length of the deck. Lanterns. Coiled lines. The boats in their chocks. The midships hatch, standing open on black.
 
-The three porters had left during round two to see to the boat. Nobody had thrown them a rope, and there was no second boat waiting alongside.
+The three porters had gone below during round two, as buyers' porters always did, to clear room in the hold for whatever their master won. Nobody had thought twice about it. Nobody had thrown them a rope, and there was no second boat waiting alongside.
 
 "Naruto," he said.
 
@@ -178,7 +182,7 @@ Funayama set his end on the deck and left the lid shut. He kept both hands on it
 
 Sasuke counted the deck from inside the giant's chest, because counting was what he did.
 
-Darui at the starboard rail, one hand braced on a stay. The rest of Cloud's party beside him, and a gap at their end where a narrow figure with a notebook should have stood. Funayama and Chōjūrō on the chest. Kanoe. Temari at the hatch. Kurotsuchi below. The salt hands along the high rail.
+Darui at the starboard rail, one hand braced on a stay. The rest of Cloud's party beside him, and a gap at their end where a narrow figure with a notebook should have stood. Funayama and Chōjūrō on the chest. Funayama's hooded man at the stern rail, bone dry, the bundle still tied across his back. Kanoe. Temari at the hatch. Kurotsuchi below. The salt hands along the high rail.
 
 Sakura was gone. So was the house physician.
 

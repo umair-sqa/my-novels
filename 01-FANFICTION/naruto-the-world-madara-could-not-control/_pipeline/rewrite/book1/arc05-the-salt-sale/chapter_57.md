@@ -12,7 +12,7 @@ The woman walked past him to the hearth and crouched in front of it, palms out t
 
 "Yes."
 
-"And you spent today sweeping a floor and boiling water." She turned her head. In the firelight her face was lined and weathered and very tired, and somewhere at the corner of the mouth a joke was trying to get out. "You have a strange way of scaring people."
+"And you spent today sweeping a floor and boiling water." She turned her head. In the firelight her face was lined and weathered, the creases round her eyes dug deep by the walk, and somewhere at the corner of the mouth a joke was trying to get out. "You have a strange way of scaring people."
 
 "Scaring you was never the point." He tipped his chin at the dry boards across the fire. "You needed to see how close I could get. Then you needed to watch me keep my hands in my lap."
 
@@ -28,7 +28,7 @@ The woman held the cup under her chin. Her eyes went to the rafters and stayed t
 
 "Where we're from," she said, "a name goes on a ticket. Somebody writes it down, somebody prices it, and after that the rest of you is easy to find." Her palm came up, flat, before he could argue.
 
-"Earn them and we'll trade. That day isn't here. Don't sulk about it. Eight days of you has been kinder than most of my life. But you asked, so that's the honest answer."
+"Earn them and we'll trade. That day isn't here. Don't glare at me about it. Eight days of you has been kinder than most of my life. But you asked, so that's the honest answer."
 
 "Fine. Then what are you hunting?"
 

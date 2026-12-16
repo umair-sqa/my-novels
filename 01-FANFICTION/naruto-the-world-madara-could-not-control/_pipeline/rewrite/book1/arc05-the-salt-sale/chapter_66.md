@@ -78,7 +78,7 @@ The physician sat very straight. His long hands were folded inside the blanket.
 
 ---
 
-The giant brought the barge down while the two boats came in under it.
+The giant brought the barge down while the two boats came in alongside.
 
 Naruto watched from below. It lowered her a hand's width at a time, so slowly that the swell rose to meet the keel before the keel seemed to move. She settled. Water took her weight. Kurotsuchi's lime patches darkened along the hull and held. The barge rocked once, heavy and low, and stayed afloat.
 
@@ -140,6 +140,8 @@ Across the deck, Kurotsuchi climbed up out of the hold coated in white dust to t
 
 The sun came up grey, low on the water, with no warmth in it.
 
+A salt boat brought Shikamaru and Sai out from the cliff at first light. Sai went straight to the stern and stood over the patched hull for a long time without a word, his hand flat on the rail.
+
 Kanoe's sea chest sat on the deckhouse table with its lid open. Six oilcloth packets lay in a row on the boards beside it, each sealed with white wax, each the same thickness.
 
 Kanoe stood behind them in a borrowed coat. Her own was drying on the rail. Her salt-white hair was down for once, and she hadn't pinned it back.
@@ -152,7 +154,7 @@ Then he carried them one by one, in the order the treaty named the villages.
 
 The first went into Sakura's hands, and she tucked it inside her vest unopened. Temari got the next for the Sand. Kurotsuchi weighed hers in her palm and nodded once. Darui took Cloud's and passed it straight to Toki.
 
-Funayama took Mist's packet in both hands. He looked down at it for a long moment. Then he turned and held it out to Chōjūrō.
+Funayama took Mist's packet in both hands. He looked down at it for a long moment. Then he turned and held it out to Chōjūrō. The hooded man behind him followed the packet with his eyes until it was inside Chōjūrō's coat.
 
 "For the Mizukage," he said. "From your hand to hers. Nobody else's."
 

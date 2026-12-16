@@ -28,6 +28,8 @@ Funayama talked to him for a long while, too quietly to carry.
 
 The captain lifted a hand. The two lines broke up and went back to their cutters to wait.
 
+Funayama's hooded man went with them. He walked up the cliff road behind the guard, unhurried, the bundle on his back, and Sasuke watched him until the dark took him. Chōjūrō watched too, and kept a hand on his own sword strap.
+
 Chōjūrō came back up the shingle with the paper and gave it to Sasuke. Sasuke passed it straight to Kanoe.
 
 She read Funayama's small upright hand to the end. Her fingers weren't quite steady on it.
@@ -108,7 +110,7 @@ His eyes came properly open for once and settled on Sasuke. "Cloud inspects the 
 
 "No argument?"
 
-"You saw it. In your place I'd want to look too."
+Sasuke knotted the bandage back over his eye with one hard jerk. "You saw it. In your place I'd want to look too." He jerked his chin at Toki. "Bring a dry notebook next time."
 
 Darui thought about that. Something happened at one corner of his mouth.
 
@@ -164,6 +166,8 @@ They came to the border stone on the second day of April, in a thin rain that co
 
 Mist had let her go. Funayama's paper had gone to the Mizukage by Chōjūrō's hand, along with Mist's packet, and the answer had come back in four words that the coast guard captain read out on the shingle without expression: *Into the land's keeping.* Until the bench sat, she was the land's to hold.
 
+Chōjūrō told them later what the Mizukage had said over Mist's packet. She would rather hear Mist's buyers named aloud in another country's court than bury them in her own.
+
 So Kanoe walked inland with Sasuke and Naruto and her sea chest on a handcart, in her own dried black coat with her hair pinned flat again.
 
 On the second morning of the walk, Naruto dropped back beside Sasuke while she went on ahead with the cart.
@@ -188,7 +192,7 @@ Toward noon Kanoe let them catch up. She'd heard. She kept her hands on the cart
 
 Nobody said anything to that, and she seemed glad of it.
 
-The stone stood where it always had, half sunk in the mud at the edge of the old road, with the white cloth still knotted to a stick beside it.
+The stone stood where it always had, half sunk in the mud at the edge of the old road, with a new white rag knotted to a stick where the old one had hung. Akane had tied it there in November, the week after he took the first.
 
 Three people were waiting. Mori Tetsu in his good coat, the custody book under one arm, wrapped in oilcloth against the wet. Tane, leaning on the stone with his breath steaming. And Akane, in a coat too big for her, with mud to the knees.
 

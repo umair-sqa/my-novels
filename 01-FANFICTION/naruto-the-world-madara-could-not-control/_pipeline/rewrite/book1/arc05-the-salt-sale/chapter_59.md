@@ -2,7 +2,7 @@
 
 *Late December. The high country of Rain.*
 
-Rain's answer came on the sixth day, in a paper hat.
+Rain's answer came on the twenty-fourth day, in a paper hat.
 
 The courier was a girl of maybe fifteen with a wide oiled-paper brim tied under her chin and a satchel she held against her stomach with both arms. She stood in the fort's doorway dripping and refused to come any closer to the fire until Sasuke had read what she'd brought.
 
@@ -152,7 +152,7 @@ Then he took his hand back off the iron as if it had burned him.
 
 He didn't answer. He was looking at his own palm.
 
-The code at the bottom of Danzō's list had never been a script. It was a signature.
+The code at the bottom of Danzō's list was a signature.
 
 The door was keyed to a kind of chakra, and only that kind would turn it. Danzō had built himself a lock that only one family in the world could open. Then he'd made sure, one week ten years ago, that every member of that family was dead or gone. Then he'd kept the eyes, and the blood that came with them, and the key had been his alone.
 

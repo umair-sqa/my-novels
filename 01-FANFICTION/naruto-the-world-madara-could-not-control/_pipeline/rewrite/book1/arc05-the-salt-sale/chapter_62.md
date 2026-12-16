@@ -38,7 +38,7 @@ The woman stopped at the split and looked down the southern road a while. Her kn
 
 "You've got nothing to bid."
 
-"No." Something in her face hardened, very quietly. "But every buyer in those books will be standing on one deck. I'd like to see them."
+"No." Her jaw set. "But every buyer in those books will be standing on one deck. I'd like to see them."
 
 The man leaned against a tree with his eyes closed and one arm wrapped round his side. He grunted, which seemed to mean yes.
 
@@ -170,7 +170,7 @@ Naruto folded the invitation into his vest. "You can ask my dad for a seat."
 
 ---
 
-At dawn the next day a hawk landed on Naruto's windowsill, soaked and furious, with a fat tube on its leg.
+At dawn the next day a hawk landed on Naruto's windowsill, soaked, feathers puffed out, snapping at his fingers, with a fat tube on its leg.
 
 Sasuke had never sent him anything half so long. Three close pages, small hard writing, both sides. The fort, the Cold House, the jars, six keepers handed over breathing. The books, and what they came to. A market, with every village in it as a buyer, and plenty of people with no village at all. The empty circles, one every few years, and the single word beside each. *Unstamped.*
 

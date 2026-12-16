@@ -50,7 +50,7 @@ He sat a long time after the hawk had gone, chewing the dried fish he hadn't wan
 
 ---
 
-On the sixth day he lost his temper.
+On the sixth day his hands moved before his head did.
 
 It happened in a village of stone huts on a saddle, twenty houses and a well, where the road narrowed between two walls. The strangers had passed through at noon. Sasuke came through two hours later and found three men in old Rain flak jackets standing round a boy of maybe twelve, who had a goat on a rope and a split lip.
 

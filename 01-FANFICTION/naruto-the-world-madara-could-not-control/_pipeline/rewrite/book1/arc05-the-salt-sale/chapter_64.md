@@ -58,7 +58,7 @@ He finished the pour clean. The cloth stayed dry.
 
 "And you trained under who?"
 
-"Under nobody, these days." He studied her with something close to gentleness. "I did the fitting they paid me for, girl. Alive, nearly always. More of them lived than you'd guess."
+"Under nobody, these days." His voice dropped half a register. "I did the fitting they paid me for, girl. Alive, nearly always. More of them lived than you'd guess."
 
 He moved on to Cloud's end with the pot. Sakura set her cup down on the cloth without drinking from it. Her hands went into her lap and stayed there, and her eyes stayed on the old man's fingers at the next place. Naruto started to lean toward her. She gave the smallest shake of her head. He sat back.
 
@@ -92,7 +92,7 @@ Toki's pencil stopped. Funayama's head turned. Even the man in wool brought his 
 
 For a second Naruto could only hold the draft. Then he took up the brush and added Cloud's sum to the joint slip in his awful handwriting. Beside *Leaf*, *Sand* and *Stone*, he wrote *Cloud*, and handed it up.
 
-Funayama sat with his hands folded and his long grey face toward the chest. Chōjūrō bent and murmured something into his ear.
+Funayama sat with his hands folded and his long grey face toward the chest. Chōjūrō bent and murmured something into his ear. Behind them both the hooded man stood against the wall, his long canvas load still tied on, as he had all night, and touched nothing.
 
 The big councillor's gaze travelled the table: Darui's draft on the joint slip, the man in wool, then Sasuke at the far end, who hadn't written a single figure all evening and plainly never would. Then he gave one small shake of his head and wrote his own slip alone. Mist bid for Mist. His council had sent him for nothing else.
 
@@ -122,13 +122,13 @@ Sasuke's half-shut eyes didn't open. "A question."
 
 One side of Sasuke's mouth twitched, very nearly a smile. "Go back to your seat, envoy."
 
-Naruto went. He didn't feel any better. He did, very slightly, feel less alone.
+Naruto went. His shoulders came down a little on the walk back to his seat.
 
 ---
 
 Sasuke got to his feet.
 
-For two rounds he'd sat at the low end with the sheathed blade resting over his knees and his eyes half shut. The money had gone past him on slips. He hadn't touched a brush.
+For two rounds he'd sat at the low end with the sheathed blade across his knees, thumbing the guard up a finger's width and snapping it back down. Kurotsuchi had twice told him to stop it. The money had gone past him on slips. He hadn't touched a brush.
 
 Now every face in the room turned to him at once, and he felt each of them doing the same sum.
 

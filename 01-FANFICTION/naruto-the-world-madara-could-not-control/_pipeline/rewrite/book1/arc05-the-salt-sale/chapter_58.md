@@ -84,7 +84,7 @@ Naruto had braced for that face. He'd seen it in the summer, at the archive door
 
 "That's six," Kakashi said from the door.
 
-"Four villages, the land, and one for Dad's desk. The book itself stays in its cupboard." Naruto counted it out on his fingers and frowned. "Okay, that's six. The title's wrong. Whatever. Six."
+"Four villages, the land, and one for Dad's desk. The book itself stays in its cupboard." Naruto counted it out on his fingers and frowned. "Okay, that's six. Six, then."
 
 Homura's jaw worked. "If you send that book out of this village without the council's consent, I'll move to have the Leaf's seal struck from your letter."
 
@@ -120,7 +120,7 @@ Around midnight Kakashi's brush slowed, then stopped. His head tipped forward an
 
 Naruto wrote too, that night. He took one sheet of the good paper and wrote to Sasuke. He tried four times.
 
-In the end he wrote: *We opened the last room. There's a book. Your district is in it. I'm sending a copy to the land's court, not to you, because you're going to read it anyway and I want Karin there when you do. Don't do anything stupid in Rain.*
+In the end he wrote: *We opened the last room. There's a book. Your district is in it. I'm sending a copy to the land's court. You're going to read it anyway, and I want Karin there when you do. Don't do anything stupid in Rain.*
 
 He sat over it until the candle guttered, and added, *Come home when you can.*
 

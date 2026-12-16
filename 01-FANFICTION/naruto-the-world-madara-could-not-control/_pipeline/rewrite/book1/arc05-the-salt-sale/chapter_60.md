@@ -6,17 +6,17 @@ Sasuke kicked the door the rest of the way open.
 
 It was a stupid thing to do. His palm was still bleeding, his left eye was a smear, and he'd lost more blood to the iron than he wanted to think about. The woman said his name, sharp, a name she'd never used before. He went through anyway.
 
-Somebody in there had called him early, in a shopkeeper's voice, the one kept for parcels. It had made him angry in a clean, simple way that felt better than standing in the rain.
+Somebody in there had called him early, in a shopkeeper's voice, the one kept for parcels. His hand had gone to his hilt by itself, and that was simpler than standing in the rain.
 
 The room beyond was warm and low and lit by four oil lamps hung from the beams. A long table. Six bowls of rice. Six people, who had stood up from the bowls.
 
-They weren't Root. He saw that at once. No masks, no matching gear, no flat dead faces.
+One look settled it. No masks, no matching gear, no flat dead faces. Root had never trained these people.
 
 Two of them were women. One was a big man with a smith's forearms and a short sledge leaning on his chair. One was a thin grey-bearded fellow in a Mist fisherman's quilted jacket who still had his chopsticks in his hand.
 
 The bearded one was the voice.
 
-"Spring," he said again, a little sadly. "We'd planned the garden."
+"Spring," he said again. His eyes went to a seed box on the windowsill. "We'd planned the garden."
 
 "Who told you I'd come?"
 
@@ -48,7 +48,7 @@ Then the stranger woman stepped through the doorway behind him.
 
 She didn't make a seal. She simply turned her head and looked at the ice-maker, steady and level, and lifted one hand a little, palm down, as if she were calming a dog.
 
-The cold stopped climbing. The ice-maker's seal held, her fingers locked, her face straining, and nothing came out of it at all. Something had closed over her chakra, flat and final. She stared at her own hands. Then at the stranger in the doorway, with sudden open fear.
+The cold stopped climbing. The ice-maker's seal held, her fingers locked, her face straining, and nothing came out of it at all. Something had closed over her chakra, flat and final. She stared at her own hands. Then at the stranger in the doorway, and she backed into the wall, her breath fogging fast.
 
 Sasuke had no time to wonder about it. The sledge was coming again.
 
