@@ -28,3 +28,9 @@ Run `python3 check.py <file>` from this folder. Line 2 must say PASS. Fix and re
 
 ## Commit
 Commit only the chapter files and `<arc folder>/reports/chNN_helper.md` (three lines: what happens, anything you added, the check result).
+
+## Lessons from Arcs 7 and 8 (read these)
+- The map's hook column is a note to you, not text. Never paste it as the last line. Write the hook as a scene line in past tense, in the chapter's voice.
+- End on the hook. No mood or summary paragraph after it.
+- No named feelings anywhere, dialogue included: fear, afraid, frightened, angry, proud, hated, grateful. Show the face, hands, breath.
+- Each chapter does its own map beat once; don't start the next chapter's beat.
