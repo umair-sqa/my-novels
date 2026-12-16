@@ -73,6 +73,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 52 | The Eighth Day | Hōjō, Sasuke | `arc04-charter-and-crown/chapter_52.md` |
 | 53 | Second Harvest | Toki, Mori | `arc04-charter-and-crown/chapter_53.md` |
 | 54 | Teacher | Sasuke | `arc04-charter-and-crown/chapter_54.md` |
+| 55 | Road Out | Naruto, Sasuke | `arc04-charter-and-crown/chapter_55.md` |
 
 ## Inside each arc folder
 
