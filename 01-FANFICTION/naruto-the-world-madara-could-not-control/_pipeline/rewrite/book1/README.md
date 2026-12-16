@@ -39,6 +39,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 20 | The Sixth Well | Karin | `arc03-the-lab-children/chapter_20.md` |
 | 21 | The Leaf Council | Minato | `arc03-the-lab-children/chapter_21.md` |
 | 22 | The Snake's Price | Sasuke | `arc03-the-lab-children/chapter_22.md` |
+| 23 | Iron | Mifune, Mori | `arc03-the-lab-children/chapter_23.md` |
 
 ## Inside each arc folder
 
