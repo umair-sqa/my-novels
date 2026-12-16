@@ -1,0 +1,3 @@
+What happens: Kenzō POV, 8 July. A toad from Naruto reports Tōmi, the ledger stone, and "Uchiha, H." Kenzō tells the bench, then Akane that the line is Haruka. Akane wants to go north at once; Kenzō refuses as heir; her fist stops short of his face. They send a hard reply with the toad. Same evening a Konoha hawk: Homura has asked the council to name a date for clause nine.
+Added: Okabe copies the reply (bring her or burn the house); Hayato/Genta stone watch beats; frost vent from the cold-store hill as background. Note: Asa name collision unused this chapter (child Asa is ch96; Rain speaker Asa stays off page).
+Check: verdict PASS, 2127 words, sha256 ea9c522d5eaa1f5b4d0f3c6d36a05cec8a711bbdc0e4331426d865d8b227ec2f.
