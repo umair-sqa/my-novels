@@ -106,7 +106,7 @@ It wasn't over. The lie had come out, and the true thing was still standing in t
 
 Koharu inclined her head. "We still go."
 
-Homura unfolded his arms for the first time since noon. He looked down the table at the pairs of sheets, the hooked ones and the clean ones, and his face was older than it had been at noon.
+Homura unfolded his arms for the first time since noon. He looked down the table at the pairs of sheets, the hooked ones and the clean ones, and his face looked older than it had an hour before.
 
 "I'll write to Cloud myself," he said. "And to Stone." He nodded toward the bench under the window without quite meeting the woman's eyes. "Before your report gets home. I'd rather they hear it from the fool than about him."
 
@@ -130,9 +130,9 @@ Naruto read it twice, and then a third time, slower.
 
 "Smart."
 
-"Very." Minato dipped his brush, signed at the foot, and blotted the seal with care. He held the sheet up and blew on it, as he'd once blown on Naruto's first scroll when Naruto was nine and impatient and wouldn't wait. "There. He's nobody's now except his own."
+"Very." Minato dipped his brush, signed at the foot, and blotted the seal with care. He held the sheet up and blew on it until the ink went dull. "There. He's nobody's now except his own."
 
-Naruto sat on the edge of the desk. It was a habit his father had stopped telling him off for.
+Naruto sat on the edge of the desk. It was a habit his father had stopped telling him off for. Three months ago he'd have stood. Three months ago he still hadn't known what to call the man.
 
 "Koharu came up an hour ago," Minato said.
 

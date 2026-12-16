@@ -1,5 +1,5 @@
 # Chapter 46, writer report (draft v1)
-File: arc04-charter-and-crown/chapter_46.md · SHA-256: ab281f16572ad16b54715e72dbb0cbeff4496ed2aa64b69efce00ae14e24f411 · Words: 2,002 · Date: 2026-12-16
+File: arc04-charter-and-crown/chapter_46.md · SHA-256: dc6da8e4704fe99f84ea7ba233f790e75ac37aea66bc928cd281b2f2da8ce95d · Words: 2008 · Date: 2026-12-16
 Plan: plans/ch46_plan.md. Source: old chapter 40, last third.
 
 ## What happens
@@ -14,4 +14,4 @@ Plan: plans/ch46_plan.md. Source: old chapter 40, last third.
 - The handler is riding to Iron ahead of the summit.
 
 ## Checks
-Prose gate PASS, 2,002 words.
+Prose gate PASS, 2008 words.
