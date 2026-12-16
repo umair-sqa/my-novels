@@ -188,7 +188,7 @@ The sound reached Naruto first. It was like a thousand people gasping at once, v
 
 Then another. Then a hundred more.
 
-They came down all over the plain, in ones and twos and heaps. A Sand ninja with his gourd still strapped to his back sat up and stared at his own hands. Two Cloud shinobi landed in a tangle and lay there holding on to each other.
+They came down all over the plain, in ones and twos and heaps. A Sand ninja with a scroll case still strapped to his back sat up and stared at his own hands. Two Cloud shinobi landed in a tangle and lay there holding on to each other.
 
 An old Leaf medic in a torn flak vest started to cry, loudly, without any shame at all, and went on crying while she crawled to the next cocoon and began tearing at it with her fingers.
 

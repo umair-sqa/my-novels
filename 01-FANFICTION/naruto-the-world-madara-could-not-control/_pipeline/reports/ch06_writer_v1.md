@@ -1,5 +1,5 @@
 # Chapter 6, writer report (draft v1)
-File: _pipeline/drafts/chapter_06_v1.md · SHA-256: 60886465ae488a64a6bd32192ea05321c05b848127005722526436a51b85a11b · Words: 2,014 (gate count) · Date: 2026-12-16
+File: _pipeline/drafts/chapter_06_v1.md · SHA-256: 79945f90524f782c2303c49d97b6f19a5bbdb3bb5253d38184d41069037ffe47 · Words: 2,014 (gate count) · Date: 2026-12-16
 Continues from: chapter_05_v1.md. Plan used: plans/ch06_rewrite_plan_proposal.md, ARC-PLAN Arc 1 ch6, D-11, wood-style decision (Naruto wakes it here).
 
 ## What happens
