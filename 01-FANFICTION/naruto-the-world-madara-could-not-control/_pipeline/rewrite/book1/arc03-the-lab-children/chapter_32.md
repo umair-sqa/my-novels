@@ -148,7 +148,7 @@ Baki lifted one hand from the table. The room went quiet at once, since Baki spo
 
 "That land gets to say *anybody*," he said, "for one reason, and Suna lacks it." He tapped Naruto's pages. "Who would march on them? Name me the Kage. Two boys finished the war between them."
 
-"One sleeps in that stable. The other sends him four pages at a time. Every caravan driver between here and the Rivers road still tells how the first one held up a falling mountainside on a winter pass while the millet wagons ran underneath."
+"One of them keeps that land. The other lives on it beside him and sends us four pages at a time. Every caravan driver between here and the Rivers road still tells how the first one held up a falling mountainside on a winter pass while the millet wagons ran underneath."
 
 He leaned back. "Their door stays open because nobody alive can kick it in. Ours is the door of a dry village that the daimyō begrudges. Open it to anybody who asks, and by summer every hungry family between us and Rain will be camped in the outer market, and all we'll have to put across the road is ourselves."
 
@@ -164,7 +164,7 @@ Gaara sat with that for a long time. The light in the round room had turned the 
 
 Baki's brow creased under the veil.
 
-"Three days," Gaara said. "Nobody there comes close to him. Possibly nobody anywhere.
+"Three days," Gaara said. "Only Naruto on that land could stand against him. Possibly nobody else alive.
 
 "If a law were only a strong man's word, he could have planted himself in that yard and said *this is how it will be*, and it would have been, and nobody living could have argued." He laid his palm on the letter.
 

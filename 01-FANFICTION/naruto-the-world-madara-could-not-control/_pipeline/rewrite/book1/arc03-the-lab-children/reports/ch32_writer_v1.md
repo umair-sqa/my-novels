@@ -1,5 +1,5 @@
 # Chapter 32, writer report (draft v1)
-File: arc03-the-lab-children/chapter_32.md · SHA-256: 254574dbf6642f02f11edd86cfa7aa2b809b8fa306d752196ac9fe89a6c5c8bf · Words: 2,552 · Date: 2026-12-16
+File: arc03-the-lab-children/chapter_32.md · SHA-256: d072242f8be34cac837e1f87f075ba5040c111bd0f0426ce7810f10c0a6720dc · Words: 2,563 · Date: 2026-12-16
 Plan/Source: plans/ch32_plan.md, from old CHAPTER-0029 Suna, retold in fresh words and a new order (opens inside the dome).
 
 ## What happens
@@ -13,4 +13,4 @@ Plan/Source: plans/ch32_plan.md, from old CHAPTER-0029 Suna, retold in fresh wor
 Sayo (named here). Ebizō's sister's house as his last "winter" question. Water allowance set ten years ago.
 
 ## Checks
-check.py: PASS, 2,552 words.
+check.py: PASS, 2,563 words.
