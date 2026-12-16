@@ -60,7 +60,7 @@ He landed one. A gold-wrapped fist across the jaw. Madara's head turned with it.
 
 Madara turned it back. Blood had split his lower lip.
 
-"He's gonna be Hokage!" Naruto yelled, and jabbed a thumb back at the violet giant. "You hear me? So you're going down!"
+"Oi, Sasuke!" Naruto yelled over his shoulder at the violet giant. "You told the whole army you'd be Hokage! You gonna let me beat you to this one too?"
 
 Madara's eyes moved off Naruto, past him, to Sasuke, and stopped there.
 
