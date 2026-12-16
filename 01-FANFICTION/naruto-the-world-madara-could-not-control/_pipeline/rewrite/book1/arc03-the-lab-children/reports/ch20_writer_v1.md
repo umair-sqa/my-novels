@@ -1,5 +1,5 @@
 # Chapter 20, writer report (draft v1)
-File: arc03-the-lab-children/chapter_20.md · SHA-256: 671147592f7fe02269817e222f9d1a5c2ef76ed190d3e33e35008c6d745a0886 · Words: 2227 · Date: 2026-12-16
+File: arc03-the-lab-children/chapter_20.md · SHA-256: 5d29acf0c7ca0b202053c8e05f8bad1efa6aa4e374bdd8a597d32ddf33ba0cf5 · Words: 2227 · Date: 2026-12-16
 Continues from: arc02-founding/chapter_19.md. Plan: plans/ch20_plan.md. Source: old ch16 "The Sixth Well", Outline v2 §5.2.
 
 ## What happens

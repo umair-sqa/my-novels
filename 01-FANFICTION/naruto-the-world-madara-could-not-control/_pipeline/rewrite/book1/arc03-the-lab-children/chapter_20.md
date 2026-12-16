@@ -154,7 +154,7 @@ Karin laid her whole hand flat on the wood and shut her eyes. The trail was old.
 
 "Weeks," she said. "Four or five. Adults moved them at night, quickly. The little ones were carried." She breathed. "They were scared. Nobody was bleeding."
 
-She looked up.
+She took her hand off the wood.
 
 "Sasuke. That was before the harvest. That's before anyone read his page."
 
