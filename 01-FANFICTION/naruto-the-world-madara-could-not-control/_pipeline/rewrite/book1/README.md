@@ -123,6 +123,14 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 100 | White Eyes | Hinata | `arc08-holding-the-stone/chapter_100.md` |
 | 101 | What Hisame Burned | Suzu | `arc08-holding-the-stone/chapter_101.md` |
 | 102 | The Well | Kenzō | `arc08-holding-the-stone/chapter_102.md` |
+| 103 | Sleepwalker | Suzu | `arc08-holding-the-stone/chapter_103.md` |
+| 104 | Black | Kenzō | `arc08-holding-the-stone/chapter_104.md` |
+| 105 | The Offer | Akane | `arc08-holding-the-stone/chapter_105.md` |
+| 106 | Motion | Kakashi | `arc08-holding-the-stone/chapter_106.md` |
+| 107 | Forty Hands | Karin | `arc08-holding-the-stone/chapter_107.md` |
+| 108 | At the Stone | Kenzō | `arc08-holding-the-stone/chapter_108.md` |
+| 109 | Night of Threads | Hinata | `arc08-holding-the-stone/chapter_109.md` |
+| 110 | Forty-One | Shun | `arc08-holding-the-stone/chapter_110.md` |
 
 ## Inside each arc folder
 

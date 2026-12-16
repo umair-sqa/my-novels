@@ -1,0 +1,3 @@
+What happens: On the night of 12 to 13 August every marked person walks toward the stone; Kakashi clears unmarked people from their path; Hinata presses thread knots; Suzu ices ankles; Kenzō holds in Black without cutting; all survive till dawn. Closes on: At dawn they count who walked. Kenzō is sitting on the stone and doesn't remember how he got there.
+Added: Shun's night count of forty bright ones; Kenzō's new palm ring discovered at dawn; soft woman absent from the dawn lane; well cover still guarded.
+Check: verdict PASS, 2103 words, sha256 f764e6b1a28d927a7207ff5270bc4f8ab50322e58afb282e5dfe1fe0c0d5e963.
