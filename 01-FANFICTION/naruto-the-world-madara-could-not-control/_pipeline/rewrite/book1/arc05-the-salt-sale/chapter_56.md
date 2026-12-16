@@ -74,7 +74,7 @@ The second one drew a knife. Sasuke kicked it out of his hand without letting go
 
 "The road," Sasuke said into the big man's ear, "is nobody's."
 
-He let go. The man scrambled up and went after his friend, holding his arm, and the one without a knife went after both of them.
+He let go. The man scrambled up and went after his friend, holding his arm, and the one who'd lost his knife went after both of them.
 
 The boy sat in the mud with his goat in his lap and stared.
 
@@ -96,7 +96,7 @@ The weather in that country had two settings, wet and wetter, and it changed bet
 
 By the seventh day the damp had got into his boots and his coat seams and the strap of the sword. Grass gave way to black rock, and the rock streamed in a thousand thin white threads down toward water he could hear somewhere below and never find.
 
-Twice he crossed old battlefields, long grown over, where the trenches still showed as long soft dips under the grass. The small village here had never fought its own wars. It had been the floor the great ones fought on.
+Twice he crossed old battlefields, long grown over, where the trenches still showed as long soft dips under the grass. Rain's own village had always been small. Its country had been the floor the great villages fought on.
 
 His left eye ached in the wet, a steady pressure behind the bone, as it had since the ice jam last spring. He let it ache.
 
