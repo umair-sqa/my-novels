@@ -196,7 +196,7 @@ A moth bumped the shutter and fell quiet. Hinata turned on her side and listened
 
 Before dawn she rose again, washed, and went into the main room on quiet feet. The marked slept. Asa's mother slept sitting up with her hand on the girl's wrist. The fisherman snored with his branded palm on his chest, pinning it there in a grip that would never hold a thread.
 
-Hinata stood in the middle of the floor and opened the Byakugan again.
+Hinata took the clinic's open space and opened the Byakugan again.
 
 The threads woke into sight at once. Four pale lines leaving four palms, running through wall and hill and dark, all of them aiming north along the same invisible road.
 

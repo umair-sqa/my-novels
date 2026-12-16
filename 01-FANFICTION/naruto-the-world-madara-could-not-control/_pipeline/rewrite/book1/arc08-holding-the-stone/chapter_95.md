@@ -54,7 +54,7 @@ The bench-house smelled of ink and old tea.
 
 Mori sat behind the table with his face that barely moved. Okabe had a sheet open and a brush wet. Ukai leaned on the wall with his arms folded, eyes on the door.
 
-The nanny stood in the middle of the floor and chewed a corner of somebody's hem. Genta held the lead tight. The woman who owned the beans stood opposite with her fists on her hips and a purple stain up both wrists.
+The nanny planted herself between the benches and chewed a corner of somebody's hem. Genta held the lead tight. The woman who owned the beans stood opposite with her fists on her hips and a purple stain up both wrists.
 
 "She ate half a row," the woman said. "Half. I counted."
 
