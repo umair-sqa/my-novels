@@ -160,11 +160,11 @@ The girl stared. Her mouth opened and shut.
 
 "Old."
 
-"It looks like the fisherman," Suzu said. Her eyes had gone to the empty circle ghost on the wood and back to the palm. "Like Asa's mother showed Karin. The ring."
+"It looks like the fisherman," Suzu said. Her eyes had gone to the empty circle ghost on the wood and back to the palm. "Like Asa's mother showed Karin. Same shape."
 
 Hisame's jaw set. She drew her hand back and wiped it once on her trousers, as if oil clung there.
 
-"It was a ring," she said. "Once."
+"It was that shape," she said. "Once."
 
 "How."
 
@@ -220,8 +220,6 @@ Suzu's voice came small. "When you say later."
 
 Suzu nodded once. The stubborn chin held.
 
-Hisame rinsed the cloth in the pail, wrung it, and set her palm once more against the clean wet wood where the three cuts still lived under the grain. The spacing matched the old ones under her memory. The kick at the end of each cut matched. Her fingers, the two that felt less, rested over the middle mark and told her only what she already carried.
+Hisame rinsed the cloth in the pail, wrung it, and set her palm once more against the clean wet wood. She scrubbed again until the grain showed pale.
 
-She spoke without raising her voice, for Suzu and for the woman in the doorway and for anyone else the lane had listening.
-
-"That mark," Hisame said, scrubbing the doorframe until the wood showed pale, "means a debt called in."
+"That mark," Hisame said, without raising her voice, "means a debt called in."

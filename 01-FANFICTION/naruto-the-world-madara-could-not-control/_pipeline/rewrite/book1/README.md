@@ -15,7 +15,8 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 5. The Salt Sale (Book 2) | `arc05-the-salt-sale/` | 56 to 67 | drafted, all pass the prose gate, review pending |
 | 6. Trial and the Border (Book 2) | `arc06-trial-and-the-border/` | 68 to 80 | drafted, all pass the prose gate, review pending |
 | 7. Tōmi (Book 2) | `arc07-tomi/` | 81 to 94 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed (`reviews/arc07_review.md`), all pass the prose gate |
-| 8. Holding the Stone (Book 2) | `arc08-holding-the-stone/` | 95 to 110 | in progress |
+| 8. Holding the Stone (Book 2) | `arc08-holding-the-stone/` | 95 to 110 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor; ChatGPT review to come |
+| 9. The Well (Book 2) | `arc09-the-well/` | 111 to 126 | map written, drafting next |
 
 ## Chapters
 

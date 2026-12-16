@@ -160,7 +160,7 @@ Akane's mouth was a thin line. She lowered her hand by degrees. When it reached 
 
 "For how long."
 
-"Until he writes again. Or until September forces the stone." Kenzō swallowed. "I hate it too."
+"Until he writes again. Or until September forces the stone." Kenzō swallowed. His jaw locked until the muscle jumped. He wiped his mouth with the back of his wrist as if the words had left a taste.
 
 Akane searched his face. Whatever she found there, she kept without naming it. She turned on her heel, walked three steps into the sun, and stopped with her back to him.
 
@@ -190,11 +190,15 @@ Mori read the copy once. "Harsh."
 
 "I note that too," Okabe said, and sealed the tube.
 
-The toad took the reply at noon and left in a dusty hop that somehow still looked offended. Ukai watched it go from the ferry path and shook his head.
+The toad took the reply at noon and left in a dusty hop that somehow still looked offended. Ukai watched it go from the ferry path and shook his head. Kenzō waited until the toad was past the north bend before he let his shoulders drop.
 
 Kenzō spent the afternoon at the stone.
 
-Hayato came by with water and kept his questions behind his teeth. Genta brought a report about a goat in the wrong pen and went away again when Kenzō only nodded. A Grass aunt stopped to ask if the heir needed shade; he thanked her and stayed in the sun.
+Heat sat on the old road in a flat shimmer. Ants worked a line across the border cut. He counted them once for something to do with his eyes, then stopped, because counting felt too close to the north books. A cart rolled south with empty baskets. The driver nodded at the spear and did not ask questions. Kenzō nodded back and kept his mouth shut.
+
+Hayato came by with water and kept his questions behind his teeth. Genta brought a report about a goat in the wrong pen and went away again when Kenzō only nodded. A Grass aunt stopped to ask if the heir needed shade; he thanked her and stayed in the sun until sweat ran into his collar.
+
+From the yard he heard Akane call the next form, voice flat, poles knocking wood. Ren answered her. Hotaru did not. The sound of training went on as if the scroll had never opened. Kenzō planted the spear harder and watched the empty road instead.
 
 Karin crossed once from clinic to bench house, glasses high on her head, and slowed when she saw his face.
 
@@ -212,17 +216,11 @@ Karin's mouth twitched. "Good. Means she heard you." She tipped her chin at the 
 
 "Tell me if that changes." She went on, already reaching for the clinic door with her other hand.
 
-Toward evening the heat broke a little. Cicadas started in the trees. Kenzō rolled his shoulders and kept the spear grounded, eyes on the track.
-
-He thought about the ledger line. He thought about a woman he had never met whose name sat in a cellar under a Frost harbor. He thought about Akane's fist stopping short of his face. September sat behind all of it. A spear looked thin against a whole north.
+Toward evening the heat broke a little. Cicadas started in the trees. Kenzō rolled his shoulders and kept the spear grounded, eyes on the track. Dust stuck to the damp on his wrists. He rubbed it off on his trousers and found his hands still wanted something to hold besides wood.
 
 Hayato returned once more with a second waterskin and a strip of dried fish. Kenzō ate standing. The ronin waited until the skin was empty, then took it back without comment and went to walk the lane marks before dark.
 
 Kenzō set the spear across his knees for a stretch, then stood again. The border needed a body on it, upright, visible. He meant to be that body until the lamps came on.
-
-From the cold-store hill a thin white breath of frost lifted once and settled. Hisame's summer work held. Suzu would be there again at dawn. The land kept its small machines running while the big ones sat far north with a ledger stone and a name that had just cracked open a yard fight.
-
-Kenzō rubbed the stone with his boot sole, clearing dust from the old cut of the border mark. A sparrow landed on the rail, tilted its head at him, and left. He almost laughed. Almost.
 
 He was still on his feet when the Konoha hawk came in from the southwest.
 
@@ -230,12 +228,6 @@ It was a dark bird with a message cylinder on its leg, Leaf seal clear even at d
 
 Kenzō untied the cylinder. The hand inside was a clerk's hand, neat and without flourishes. Homura Mitokado's name sat at the foot above the Hokage office mark.
 
-He read it twice.
-
-Okabe would need it. Mori would need it. Akane would need it, and she would take it the same way she had taken the toad's news: flat, sharp, already moving in her head toward the next hard thing.
-
-Kenzō looked north, where Sasuke and Naruto were walking into ice with a name in their pockets. Then he looked at the stone under his boots, and at the spear in his hand, and at the hawk waiting for a perch or a shove.
-
-He folded the letter once. His mouth had gone dry again.
+He read it twice. His mouth went dry.
 
 Homura had asked the council to name a date for clause nine.

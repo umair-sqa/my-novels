@@ -4,13 +4,17 @@
 
 ---
 
-Shun counted with his eyes nearly closed and his hands open on his knees.
+Shun had seen Kenzō on the stone at dawn of the thirteenth: barefoot, cold to the shins, a new pale circle in the right palm, and no clear word for the walk that put him there.
 
-The clinic table held a blank sheet, a brush, and a dish of ink. Karin sat opposite with her glasses low and her sensing held in a narrow beam. Between them the first marked palm of the morning lay flat: the fisherman's, ring shallow, thread still humming north after the night of walks.
+Karin had ordered Kenzō off the rock before the sun cleared the alder. Hayato's stick had finished the order. The new mark stayed. The list waited.
+
+Two days later Shun counted with his eyes nearly closed and his hands open on his knees.
+
+The clinic table held a blank sheet, a brush, and a dish of ink. Karin sat opposite with her glasses low and her sensing held in a narrow beam. Between them the first marked palm of the morning lay flat: the fisherman's, brand shallow, thread still humming north after the night of walks.
 
 "Say when you have it," Karin said.
 
-Shun nodded. He let his sense slip out in the short careful reach Akane allowed him. The ring made a thin wrong note. The thread ran out of it toward the stone road and then farther, a wire under the world.
+Shun nodded. He let his sense slip out in the short careful reach Akane allowed him. The mark made a thin wrong note. The thread ran out of it toward the stone road and then farther, a wire under the world.
 
 "One," he said.
 
@@ -34,7 +38,7 @@ Shun sat through each hand. He refused to rush. Rushing made him jump, and jumpi
 
 The wool-carder stared at the wall and left her hand on the table until Shun said the next number.
 
-Asa arrived holding her mother's sleeve. The small palm she offered was marked neat. The ring sat neat in the center. Shun's sense found the thread and the leftover night-pull still wound in it. He kept his face flat so the mother would miss the flinch in his shoulders.
+Asa arrived holding her mother's sleeve. The small palm she offered was marked neat. The pale circle sat neat in the center. Shun's sense found the thread and the leftover night-pull still wound in it. He kept his face flat so the mother would miss the flinch in his shoulders.
 
 "Four," he said earlier in the day for someone else. Later, "eleven." Later, "nineteen."
 
@@ -78,7 +82,7 @@ Kenzō had left the stone after dawn on the thirteenth under Karin's order and H
 
 Shun heard that answer through the wall and filed it under work still open.
 
-Mori sent a second note on the sixteenth. Okabe delivered it. Kenzō's reply came back shorter: stone first, list later. Karin muttered that lists never waited on pride and sanded the sheet harder than ink required.
+Mori sent a second note on the sixteenth. Okabe delivered it. Kenzō's reply came back shorter: stone first, list later. Karin's jaw set. She sanded the sheet harder than ink required and kept the brush moving whether the heir walked in or not.
 
 Between palms he drank barley tea and washed his face in the rinse basin. The water smelled of boiled cloth. His sensing kept snagging on the upward note whether he wanted it or not, a mosquito at the edge of hearing. He shook his hands out and went back to north threads that behaved.
 
@@ -168,10 +172,10 @@ Shun sat back. His head hurt. The list was complete. Forty north. One up. Forty-
 
 He kept his sense on the upward thread a moment longer, mapping it, and then he pulled in because Akane's hand settled on his hair and left again, permission and limit in one touch.
 
-Kenzō closed his fist over the ring and took his spear. He went out into the August glare without another word. The clinic smelled of ink and boiled cloth. Karin capped the dish.
+Kenzō closed his fist over the mark and took his spear. He went out into the August glare without another word. The clinic smelled of ink and boiled cloth. Karin capped the dish.
 
 Shun kept his eyes on the last line until the characters steadied. The brush hairs still held a bead of ink. The dish lid clicked when Karin set it true.
 
-Outside, August light lay hard on the lane, and somewhere far under that light a wire ran up where no road went. He folded the scrap of hash marks and pushed it under the finished sheet. Forty north hashes. One mark set apart at the bottom in a different stroke. He would sleep later with the blanket over his head and both hands loose for once.
+He folded the scrap of hash marks and pushed it under the finished sheet. Forty north hashes. One mark set apart at the bottom in a different stroke.
 
-Forty-one. The forty-first was Kenzō, and his was the ring that ran up.
+Forty-one. Kenzō's was the ring that ran up.

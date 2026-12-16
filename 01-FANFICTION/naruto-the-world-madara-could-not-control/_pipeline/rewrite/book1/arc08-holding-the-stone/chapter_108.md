@@ -68,9 +68,9 @@ Kenzō filed the composure without blessing it. Hayato had taught him to watch w
 
 "My answer is no," Kenzō said.
 
-A murmur moved the ring. The ferry boy shut his eyes. The wool-carder's fingers dug into her skirt. The yard hand who had spoken for holding nodded once, hard. Asa's mother pressed her daughter's head into her stomach and shook.
+A murmur moved the crowd. The ferry boy shut his eyes. The wool-carder's fingers dug into her skirt. The yard hand who had spoken for holding nodded once, hard. Asa's mother pressed her daughter's head into her stomach and shook.
 
-Someone in the east-row cluster started to speak and stopped. Someone near the clinic crates whispered the word Count and then the word ledger and then went quiet when Karin turned her head. The Whites at the woman's flanks kept their spear points low and ready. Hayato rapped his stick once against a fence post, a yard master's warning to keep the ring from collapsing inward.
+Someone in the east-row cluster started to speak and stopped. Someone near the clinic crates whispered the word Count and then the word ledger and then went quiet when Karin turned her head. The Whites at the woman's flanks kept their spear points low and ready. Hayato rapped his stick once against a fence post, a yard master's warning to keep the circle from collapsing inward.
 
 The woman's eyelids lowered a fraction. Then they opened again, clear and mild.
 
@@ -96,11 +96,11 @@ Silence held. A goat bell clanked far back. Wind moved the alder leaves. The sto
 
 Kakashi's head tipped. He watched the woman's hands.
 
-They stayed open. Fingers loose. Nothing curled into a seal. Nothing reached for a pouch. The branded palm turned a little more toward the sun, and the ring in it looked shallow and old and ordinary until Karin made a small choked sound.
+They stayed open. Fingers loose. Nothing curled into a seal. Nothing reached for a pouch. The branded palm turned a little more toward the sun, and the mark in it looked shallow and old and ordinary until Karin made a small choked sound.
 
 "Threads," Karin said. "All of them. Listening."
 
-Hinata opened the Byakugan. Veins rose. Pale eyes swept the ring of marked palms and the faint lines running north, and the one faint line that ran up.
+Hinata opened the Byakugan. Veins rose. Pale eyes swept the circle of marked palms and the faint lines running north, and the one faint line that ran up.
 
 Her mouth parted. She said nothing. The pale eyes had already spoken. Kenzō had heard enough about that upward thread to feel it in his sleep.
 
@@ -110,7 +110,7 @@ Ren's shoulders squared. Mina touched the smaller gray patch on her arm and kept
 
 The soft woman drew a slow breath. Her shoulders stayed low. Her mouth stayed soft.
 
-Whatever moved behind her eyes stayed off her face. Heat stayed down. Her voice stayed soft. She wore the calm of a person finishing a polite errand in the correct order.
+Whatever moved behind her eyes stayed off her face. Heat stayed down. Her voice stayed soft. Her shoulders stayed low, and she finished the errand in the order a clerk practiced.
 
 "I see," she said.
 
@@ -144,7 +144,7 @@ The woman smiled with her lips only. Soft. Polite. Her eyes stayed on his face w
 
 She took one step closer to the rock. Whites tensed. Kenzō held up his free hand and they held their places.
 
-She stopped at spear length. The gray coat hung neat. The branded palm rose in a small open show of the ring, the same show she had given the bench on the second. No strike in it.
+She stopped at spear length. The gray coat hung neat. The branded palm rose in a small open show of the pale circle, the same show she had given the bench on the second. No strike in it.
 
 "You hold well," she said. "Heirs who hold well make clean entries."
 
@@ -160,15 +160,15 @@ The woman bowed.
 
 The bow was the same shallow exact bend she had used at the bench-house door. Hair neat. Coat neat. Soft mouth neat at the bottom of the bow.
 
-When she rose, her eyes were clear. Her voice was still the market-price voice, gentle enough for a sick neighbor and precise enough for a ledger. The ring in her palm caught one more scrap of sun and threw it back toward the marked row.
+When she rose, her eyes were clear. Her voice was still the market-price voice, gentle enough for a sick neighbor and precise enough for a ledger. The pale circle in her palm caught one more scrap of sun and threw it back toward the marked row.
 
 Kenzō's Black plate hummed under his skin. The nine under the alder went silent. Breath held across nine chests. Kakashi's weight shifted to the balls of his feet without a sound. Karin grabbed Hinata's wrist hard enough to leave a mark.
 
-The soft woman finished rising. She faced the heir and the stone and every open branded hand in the ring. Cicadas started in the ditch grass, late and loud. A child under the alder made a thin sound and swallowed it. The bird on Jūgo's finger fluffed once and froze.
+The soft woman finished rising. She faced the heir and the stone and every open branded hand in the crowd. Cicadas started in the ditch grass, late and loud. A child under the alder made a thin sound and swallowed it. The bird on Jūgo's finger fluffed once and froze.
 
 Kenzō left the spear where it stood. He left Black at the thin plate and called no more. He stood in the refusal he had chosen and waited for the circle's next tool to show its edge.
 
-The marked palms in the ring had begun to twitch without their owners meaning them to. Fingers opened. Fingers closed. The fisherman's wife grabbed her husband's wrist and could not stop the tremor in it. Asa turned her face into her mother's stomach. The ferry boy's jaw worked on nothing.
+The marked palms around the stone had begun to twitch without their owners meaning them to. Fingers opened. Fingers closed. The fisherman's wife grabbed her husband's wrist and could not stop the tremor in it. Asa turned her face into her mother's stomach. The ferry boy's jaw worked on nothing.
 
 Karin's glasses had fogged. She wiped them on her sleeve and threw her sensing wider anyway, jaw locked, tracking every wrong note as it climbed toward a single pitch.
 

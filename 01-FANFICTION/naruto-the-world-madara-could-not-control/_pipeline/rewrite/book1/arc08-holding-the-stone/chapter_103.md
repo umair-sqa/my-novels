@@ -100,7 +100,7 @@ The fisherman's weight settled back onto his heels and stayed there.
 
 "Stay," she said through her teeth.
 
-He stayed. Held. Humming. Eyes open. Unhurt. The ring in his palm pressed white against the frost web and never broke the skin.
+He stayed. Held. Humming. Eyes open. Unhurt. The brand in his palm pressed white against the frost web and never broke the skin.
 
 Suzu's own breath fogged inside the shell. She could not lower her arms. The ice had become the arms. The coat had become her.
 
@@ -192,12 +192,6 @@ Behind them the lane held still. Crickets. The well guards' quiet. The fisherman
 
 Suzu stood inside the shell with her arms locked out and her breath fogging the collar and nowhere left to put her hands.
 
-On the clinic step a second lamp lit. Hinata's small shape showed in the doorway, pale eyes catching gold. She waited for Karin's word, sleeves rolled, healer first.
-
-Kenzō's spear butt struck mud somewhere up the lane. Kakashi would be with him or behind him, head tilted, watching feet and hands. The heir would want a report. The Leaf man would want the children kept from the worst of it a little longer.
-
-Suzu had the fisherman's empty gaze already, an inch from her ice.
-
 She tried one more pull. The coat answered with a bright sting at her collarbone and nothing else.
 
 Hisame's scarred palm stayed near without forcing. Karin's glasses had slid; she shoved them up with a wet wrist and kept her other hand on the man's pulse.
@@ -206,6 +200,6 @@ Hisame's scarred palm stayed near without forcing. Karin's glasses had slid; she
 
 Suzu nodded once. The ice nodded with her, a stiff white bow.
 
-The lanterns hissed. The hum went on. The plates held.
+The lanterns hissed. The plates held. Suzu pulled again until her buried fingers tried to curl and failed.
 
 The fisherman sagged at last, and Karin caught him. Suzu tried to let her arms drop. The ice stayed on them, white and hard as shell, and would not come off.

@@ -94,7 +94,7 @@ Kenzō picked his spear up. The dark behind the bench-house felt closer than it 
 
 "Do we open it," he said.
 
-"Leave it shut tonight," Kakashi said. "You already fed it fire. If anything answers, I want daylight and Karin and the Hyūga girl in the same breath." He glanced toward the loft shutter. "And I want the bench asleep until we have words that won't start a panic vote."
+"Leave it shut tonight," Kakashi said. "You already fed it fire. If anything answers, I want daylight and Karin and the Hyūga girl in the same breath." He glanced toward the loft shutter. "And I want the bench asleep until we have words that won't empty the loft in a rush."
 
 Kenzō nodded once. His neck felt stiff. "Mori will want it noted."
 
@@ -122,7 +122,7 @@ Kenzō's jaw worked. "Was it human."
 
 They passed the clinic. A night lamp burned low in Karin's window. Kenzō almost knocked. Kakashi's fingers flicked once, a small stop. They went on.
 
-At the long house a child coughed and settled. Shun's sensing, if he was awake, would find two shinobi shapes and Kenzō with his chakra pulled in tight. Kenzō pulled it in tighter. He had learned that much from the yard and from nights at the stone: bright fear draws things.
+At the long house a child coughed and settled. Shun's sensing, if he was awake, would find two shinobi shapes and Kenzō with his chakra pulled in tight. Kenzō pulled it in tighter. He had learned that much from the yard and from nights at the stone: a bright open pulse draws things.
 
 Akane's shutters were dark. Good. If she woke she would ask questions with a fork still in her hand from habit, and he would answer, and the whole loft would hear.
 
@@ -184,7 +184,7 @@ They made one more pass by the well. Kakashi checked the latch with his fingers.
 
 A moth bumped the dark air near Kenzō's face. He flinched, and his ears went hot. Kakashi pretended not to see it, which was a kindness, and also a lie they both accepted.
 
-"In the morning," Kenzō said, "I note it with Mori. I call Karin. I ask Hinata to look at the shaft if she will. I keep Asa's mother from hearing the word eye until we have something better than fear to hand her."
+"In the morning," Kenzō said, "I note it with Mori. I call Karin. I ask Hinata to look at the shaft if she will. I keep Asa's mother from hearing the word eye until we have a steadier word to hand her."
 
 "Good list," Kakashi said. "Add: replace my lantern. You owe the Hokage's eyes a light."
 

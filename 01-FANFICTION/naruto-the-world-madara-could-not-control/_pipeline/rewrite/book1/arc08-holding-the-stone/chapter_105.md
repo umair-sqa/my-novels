@@ -36,7 +36,7 @@ Ukai's arms folded tighter. Okabe wrote. Kenzō's spear tip did not dip.
 
 Akane watched the woman's face. The mouth stayed soft. The eyes stayed open and steady on Mori, then on Kenzō, then on the Whites' spear points without a flinch.
 
-When a White shifted and the shaft scraped floorboard, the woman's shoulders never rose. Her breath never shortened. She stood in a room of armed strangers with a brand in her palm and the calm of someone who had already priced the risk and paid it.
+When a White shifted and the shaft scraped floorboard, the woman's shoulders never rose. Her breath never shortened. She stood in a room of armed strangers with a brand in her palm, weight even, mouth soft, as if she had already priced the risk and paid it.
 
 "You walk onto held land with a brand of your own," Karin said from the doorway. Glasses flashed. "And you expect us to listen."
 
@@ -66,7 +66,7 @@ Kenzō's voice came hard from the stone end. "We answer to the keeper."
 
 Akane's hand found the fork hilt. "You offer a collar and call it a lift."
 
-The woman turned that soft mouth toward her. "I offer sleep without open eyes. I have worn the ring myself for twelve years. I still sleep. I still walk where I choose in daylight. The night walk is a tool. Tools can be set down when a ledger line is signed."
+The woman turned that soft mouth toward her. "I offer sleep without open eyes. I have worn this brand myself for twelve years. I still sleep. I still walk where I choose in daylight. The night walk is a tool. Tools can be set down when a ledger line is signed."
 
 "Show the brand," Karin said.
 
@@ -166,7 +166,7 @@ She halted at the bottom step. Her mouth opened. Closed. Opened again.
 
 Akane kept the fork across her knees. "The heir answers tomorrow."
 
-"My girl hummed before moonrise," the mother said. "Karin held her. I held her. The thread still pulled." Her hands shook on the shawl. "You guard the nine. You know what a night walk costs. That woman can take the ring off. She said so in front of Mori."
+"My girl hummed before moonrise," the mother said. "Karin held her. I held her. The thread still pulled." Her hands shook on the shawl. "You guard the nine. You know what a night walk costs. That woman can take a brand off. She said so in front of Mori."
 
 "She said so in front of a ledger," Akane said.
 

@@ -6,13 +6,15 @@
 
 Kenzō stood barefoot on the chalk with the practice spear grounded and the noon heat heavy on his shoulders.
 
-The yard had cleared a ring. Whites lined the fence. Yellows stood behind them with light already sparking in a few palms. Genta had the goats tied off under the alder so they would not walk the chalk. Hayato waited at the ring's edge with his stick and his chalk board, mouth flat.
+The yard had cleared a chalk circle. Whites lined the fence. Yellows stood behind them with light already sparking in a few palms. Genta had the goats tied off under the alder so they would not walk the chalk. Hayato waited at the circle's edge with his stick and his chalk board, mouth flat.
 
 Kakashi leaned on the fence post beside the yard master. Hitai-ate slanted. Both ordinary eyes open. Head tilted a fraction, watching Kenzō's feet first, then his hands, then the set of his jaw.
 
 Hinata stood farther back near the clinic path with her hands quiet in her sleeves. Karin had given her an hour. The Hyūga girl had come without being asked twice.
 
-Four days since the fisherman walked and Suzu sealed him in frost. Karin had thawed that coat by slow heat until skin showed again. Suzu still flexed her fingers, checking they answered. Hisame kept her close to the cold store.
+Four days since the fisherman walked and Suzu sealed him in frost. The ice had locked her arms that night and would not come off.
+
+Karin worked slow heat through the plates, hour by hour, until skin showed again. Suzu still flexed her fingers at every pause in the day, checking they answered, as if the shell might climb them once more. Hisame kept her close to the cold store and watched her wrists whenever the girl carried a trough lid.
 
 The well cover stayed shut. The marked still hummed some nights. The land still needed an heir who could hold more than a spear and a calendar.
 
@@ -42,7 +44,7 @@ The burn was pressure. A thousand tiny needles turning under the surface at once
 
 Kenzō held.
 
-The burn climbed his neck and locked along his jaw. His vision narrowed to the chalk line at his toes. Somewhere outside the ring a Yellow whispered. Hayato's stick tapped once on the dirt, a warning to the whisperer.
+The burn climbed his neck and locked along his jaw. His vision narrowed to the chalk line at his toes. Somewhere outside the circle a Yellow whispered. Hayato's stick tapped once on the dirt, a warning to the whisperer.
 
 Kakashi did not whisper. He watched Kenzō's feet. The left heel had started to lift. Kenzō drove it down.
 
@@ -56,7 +58,7 @@ He kept the spear up. He kept his mouth shut. His breath came short through his 
 
 "Strike him," Hayato said.
 
-A Yellow stepped into the ring with a padded stick, eyes wide. He glanced at Hayato. Hayato nodded.
+A Yellow stepped into the chalk with a padded stick, eyes wide. He glanced at Hayato. Hayato nodded.
 
 The stick hit Kenzō's left forearm where the coat was thickest.
 
@@ -90,7 +92,7 @@ Hayato offered a hand. Kenzō took it and stood.
 
 ---
 
-Kakashi pushed off the fence and came into the ring without hurry. He stopped at spear length and tipped his head, studying Kenzō's hands, the residual tremor in the fingers, how the heir's weight sat on both feet again.
+Kakashi pushed off the fence and came onto the chalk without hurry. He stopped at spear length and tipped his head, studying Kenzō's hands, the residual tremor in the fingers, how the heir's weight sat on both feet again.
 
 "Hurts," Kakashi said.
 
@@ -120,7 +122,7 @@ He sat on the rail and drank. Water ran down his chin. He scrubbed it off on his
 
 It had happened. The land had a skin now, and it was his.
 
-Akane stood at the long-house end of the lane with her arms folded, nine heads bobbing behind her in various states of forbidden curiosity. Frost filmed the rail under Suzu's palms. Shun's eyes were half shut, listening. Natsu held a bottle cap up for luck. Akane's stare pinned them all in place and still let Kenzō see she had watched the ring.
+Akane stood at the long-house end of the lane with her arms folded, nine heads bobbing behind her in various states of forbidden curiosity. Frost filmed the rail under Suzu's palms. Shun's eyes were half shut, listening. Natsu held a bottle cap up for luck. Akane's stare pinned them all in place and still let Kenzō see she had watched the test.
 
 He nodded to her. She nodded back, sharp. Then she herded the nine inside before Hayato could shout at them.
 
@@ -142,6 +144,8 @@ Hayato, without turning from the Whites, lifted his stick in agreement.
 
 Kenzō stayed in the shade. The leftover burn ran under his forearms in slow waves. He flexed his fingers and felt ordinary skin answer. Black waited underneath for the next time he called it. First on the land. His to keep.
 
+He watched Hayato reset the chalk line and bark a White into a lower guard. Dust rose off the rail where the Yellows had pounded it. Somewhere past the clinic fence a goat complained and Genta answered with a soft curse. Ordinary yard noise returned, and under it the heat of the coat still sat in Kenzō's bones like a second pulse.
+
 ---
 
 By late afternoon the tremor had left his hands.
@@ -158,7 +162,7 @@ The road bent. The alders opened. The stone came into view with the evening ligh
 
 A stranger stood beside it.
 
-She was no Rain carter, no Grass aunt, no yard White. A woman in a clean gray travel coat with her hair tied back and her hands empty at her sides. She stood with the calm of someone who believed manners opened doors. Her sandals were only lightly dusted. She had not come far on foot today, or she had cleaned them for the meeting.
+She was no Rain carter, no Grass aunt, no yard White. A woman in a clean gray travel coat with her hair tied back and her hands empty at her sides. Her shoulders stayed level. Her mouth stayed soft. She held her weight as if manners opened doors. Her sandals were only lightly dusted. She had not come far on foot today, or she had cleaned them for the meeting.
 
 Kenzō's spear tip dipped to guard without his deciding. Black chakra twitched in his forearms and he pressed it down. Karin had said ten minutes and he had given her an afternoon, and he still felt cooked.
 
@@ -173,13 +177,3 @@ Kenzō's grip whitened on the spear.
 He had seen clear wax before, when a letter went north in a pocket on keeper business. He had seen empty circles chalked on doors. He had heard Karin name threads. He had watched a black shape watch him from well water.
 
 Now clear wax waited at his stone in a stranger's hand.
-
-Behind him, far down the lane, a goat bell rang. The yard was packing up. Kakashi would still be somewhere with his head tilted. Hinata would be back at clinic linen. The land went on making ordinary evening noise while the border grew a new person.
-
-Kenzō left the letter in her hand for now. He planted the spear and set his feet in the stance Hayato had drilled into him before Black had a name on this strip.
-
-The woman waited without shifting. Her eyes stayed on his face. Her empty hands made no threat. The clear wax made the threat for her.
-
-Evening insects rose out of the ditch. The stone held its cool. Clause nine sat in the coolness: first of September, keeper or vacancy, Homura's weather.
-
-Kenzō breathed once through his nose. The leftover burn of the coat answered along his forearms. The yard's cheer still rang faintly in his ears. The stick had stopped. The skin had held. The evening had brought its own test to the rock.

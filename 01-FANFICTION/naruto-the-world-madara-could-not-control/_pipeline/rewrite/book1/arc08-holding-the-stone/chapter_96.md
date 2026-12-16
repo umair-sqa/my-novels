@@ -24,7 +24,7 @@ The land came first, the usual map of warm sparks: sleepers in the east row, Ken
 
 A thread.
 
-Thin. Fine as hair. Running out of the ring and away from her, north, so straight she could have drawn it with a brush. It did not end where her sensing usually frayed. It kept going, a line of stolen chakra vanishing into distance.
+Thin. Fine as hair. Running out of the mark and away from her, north, so straight she could have drawn it with a brush. It did not end where her sensing usually frayed. It kept going, a line of stolen chakra vanishing into distance.
 
 Her mouth went dry. She pulled back and wiped her hands on her apron.
 
@@ -36,7 +36,7 @@ Akane's eyes narrowed. "Same people as the chalk."
 
 "I don't know their names." Karin pushed her glasses up. "I know the direction. It's the same direction the empty-circle letter pointed when the keeper left."
 
-The fisherman flexed his fingers. The ring whitened and pinked. "Can you take it off?"
+The fisherman flexed his fingers. The pale circle whitened and pinked. "Can you take it off?"
 
 "No."
 
@@ -56,7 +56,7 @@ She scrubbed the table twice. The smell of boiled cloth rose off the basin. Outs
 
 She checked him again at noon and again at dusk.
 
-The ring did not deepen. The thread did not thicken. It simply stayed, a quiet theft, and every time she touched it her stomach turned over once and settled.
+The mark did not deepen. The thread did not thicken. It simply stayed, a quiet theft, and every time she touched it her stomach turned over once and settled.
 
 Shun came to the clinic step on the second morning without being called. He stood with both hands tucked into his sleeves, head tipped, listening.
 
@@ -86,7 +86,7 @@ The girl was small, maybe seven, barefoot, with a braid coming loose and her lef
 
 Karin took the child's wrist.
 
-The ring was there. Shallow. New. The same pale circle, the same clean edge. When Karin threw her sensing in, the thread leapt out to meet her, north again, twin to the fisherman's, so fine she almost missed it against the brighter noise of the nine in the yard.
+It was there. Shallow. New. The same pale circle, the same clean edge. When Karin threw her sensing in, the thread leapt out to meet her, north again, twin to the fisherman's, so fine she almost missed it against the brighter noise of the nine in the yard.
 
 Asa's fingers shook in her grip. Karin made her own hands gentle. Asa's kept shaking.
 
@@ -168,7 +168,7 @@ She counted the wrong threads one by one, pulse by pulse.
 
 One from the ferry man. One from Asa.
 
-Then, near midnight, a third woke in the east row: an old wool-carder who sat up with a cry her grandson heard through the wall. Karin felt the ring bloom and the thread stitch itself north before she had her sandals on. By the time she reached the house the mark was already there, shallow and clean, and the old woman's mouth was a flat line of endurance.
+Then, near midnight, a third woke in the east row: an old wool-carder who sat up with a cry her grandson heard through the wall. Karin felt the brand bloom and the thread stitch itself north before she had her sandals on. By the time she reached the house the mark was already there, shallow and clean, and the old woman's mouth was a flat line of endurance.
 
 "I know," the woman said. "I heard about the girl. Don't make a fuss."
 
@@ -194,6 +194,4 @@ Akane came to the doorway near the end of the watch and took in the room without
 
 "How many."
 
-Karin put her glasses back on. The lamp smoked. Outside, the frogs had gone quiet for once, and the pull north felt almost loud enough to hear.
-
-By the third night she had counted four threads, and all four pulled the same way.
+Karin put her glasses back on. By the third night she had counted four threads, and all four pulled the same way.
