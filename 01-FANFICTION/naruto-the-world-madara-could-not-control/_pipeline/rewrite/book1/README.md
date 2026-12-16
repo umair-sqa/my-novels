@@ -35,6 +35,7 @@ The rewritten Book 1, one folder per arc, from `rewrite/ARC-PLAN.md`. These are 
 | 16 | What He Asked | Gaara | `arc02-founding/chapter_16.md` |
 | 17 | The Price | Sakura | `arc02-founding/chapter_17.md` |
 | 18 | Mikoto's Face | Sasuke | `arc02-founding/chapter_18.md` |
+| 19 | First Harvest | Naruto | `arc02-founding/chapter_19.md` |
 
 ## Inside each arc folder
 
