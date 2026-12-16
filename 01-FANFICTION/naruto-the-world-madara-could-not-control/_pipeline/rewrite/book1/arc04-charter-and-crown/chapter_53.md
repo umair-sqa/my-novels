@@ -88,7 +88,7 @@ The stable was very quiet. At the back, Sasuke's face did nothing at all.
 
 ---
 
-The court deliberated through the afternoon in the bench house, with the door shut and a kettle going.
+The court went out to deliberate before the sun was high, in the bench house, with the door shut and a kettle going.
 
 Okabe wanted it on paper, every clause, before anyone said a word about it aloud. Ukai wanted to know what would happen to Kurogane's men, the hundred, who had only done what they were told. Mori listened to both of them, and drank his tea, and wrote.
 

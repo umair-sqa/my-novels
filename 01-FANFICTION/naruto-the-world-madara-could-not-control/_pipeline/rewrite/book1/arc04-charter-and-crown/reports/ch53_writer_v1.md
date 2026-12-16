@@ -1,5 +1,5 @@
 # Chapter 53, writer report (draft v1)
-File: arc04-charter-and-crown/chapter_53.md · SHA-256: 504d321043d179b32f2e8b43e84f53bd4180e3286765be1053ea2c0368fe9a06 · Words: 2,036 · Date: 2026-12-16
+File: arc04-charter-and-crown/chapter_53.md · SHA-256: 586c5bbc0823972a7703dc51720e1b2e73af616db6557d83a673645b89310fd2 · Words: 2041 · Date: 2026-12-16
 Continues from: chapter_52.md (The Eighth Day). Plan: plans/ch53_plan.md.
 
 ## What happens
