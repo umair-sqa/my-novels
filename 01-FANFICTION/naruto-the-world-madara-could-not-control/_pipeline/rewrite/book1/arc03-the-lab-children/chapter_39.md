@@ -224,6 +224,10 @@ Shun pushed his blanket off and sat up in the dark.
 
 Across the stable, Akane was already reaching for the fork.
 
-Shun put his hands down slowly and stared at them.
+Shun held still and followed the light as far as he could. It limped a little on the left side. It always had.
 
-"Nobody told me to say that," he said.
+"It's the youngest one," he said. "The boy from the cave, with the leg."
+
+He felt it hit the Taki road and swing toward the falls.
+
+"He's going back there."

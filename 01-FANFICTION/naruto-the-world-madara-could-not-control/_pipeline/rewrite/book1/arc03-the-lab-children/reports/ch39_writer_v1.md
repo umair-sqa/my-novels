@@ -1,5 +1,5 @@
 # Chapter 39, writer report (draft v1)
-File: arc03-the-lab-children/chapter_39.md · SHA-256: 2509638de27185fa39560c7a9c973014c24b2722c9edfae97b031f6868827e3b · Words: 2019 · Date: Dec 16
+File: arc03-the-lab-children/chapter_39.md · SHA-256: b13eb09affe755a55f3a1a9b98fd975448d614c1c8eb6b34ed94b52dff7c849c · Words: 2054 · Date: Dec 16
 Continues from ch38 (commit 73bfea8). Plan: plans/ch39_plan.md. Source: old CHAPTER-0036 first half, fresh wording.
 
 ## What happens
@@ -9,10 +9,10 @@ Continues from ch38 (commit 73bfea8). Plan: plans/ch39_plan.md. Source: old CHAP
 4. Akane (night): "What's four for?" Sasuke admits he nearly used his eyes on the teacher. "Then I'll go on asking."
 5. Mori: drafting circle of seven by pebbles; Tane and Kenzō leave the bench to sit on it; Kaji, Rain speaker, Rivers grandfather; Karin fourth after the scalpel; Kurogane third; Sasuke stays off.
 6. Sasuke/Naruto (well): three things before Iron's year is up; Cloud first, then Stone; Naruto may sit the jōnin exam ("Ask me in a month").
-7. Shun: wakes, one of the lockhouse's five lights gone north. Hook.
+7. Shun: wakes, the youngest Root guard (the boy with the leg) has gone over the lockhouse wall toward the Taki road. Hook.
 
 ## Inventions
 - Teacher's name Hatoji; unsealed council note; seventh contract line. Lockhouse (Kaji's stone, walls a forearm thick) holding the Lantern's five guards since December. Minato wants Naruto to sit the jōnin exam.
 
 ## Checks
-Gate PASS, 2019 words.
+Gate PASS, 2054 words.
