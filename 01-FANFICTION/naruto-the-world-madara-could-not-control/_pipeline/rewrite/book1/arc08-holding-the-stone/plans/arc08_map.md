@@ -9,7 +9,7 @@ Built on ARC-PLAN-2.md, Arc 8. Book 2 continues. Year three, early July to late 
 - Konoha: Minato is Hokage again. Homura sits at his right and has never liked the land.
 
 ## Never on the page in this arc
-"Kaguya", "Ōtsutsuki", "last Uchiha". Black Zetsu is never named: only a black shape. No forms; only the seed of Suzu's ice coat. Nobody on the land can cut a brand thread. Kakashi has no Sharingan (gone, as in canon): two ordinary eyes, a new habit of tilting his head.
+"Kaguya", "Ōtsutsuki", "last Uchiha". Black Zetsu is never named: only a black shape. No forms; only the seed of Suzu's ice coat. Nobody on the land can cut a brand thread. Kakashi has no Sharingan: Naruto healed the empty socket in year one (ch 15 to 17) and it grew back a plain eye. Two ordinary eyes, a habit of tilting his head.
 
 ## Chapters
 | Ch | Title | POV | Date | Beat | Hook |

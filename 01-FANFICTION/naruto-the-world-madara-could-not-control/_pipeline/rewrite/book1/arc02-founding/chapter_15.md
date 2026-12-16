@@ -190,6 +190,18 @@ When Naruto finally asked about the stone, Kakashi told him in a few short sente
 
 Naruto didn't have anything to say to that. He leaned his shoulder against Kakashi's, the way he used to when he was twelve and too tired to walk home, and Kakashi let him.
 
+After a while Naruto said, "Can I see it?"
+
+Kakashi knew what he meant. He hooked a thumb under the slanted headband and pushed it up. The lid beneath lay sunk and still over an empty socket, a pale scar running down through the brow where Madara's fingers had gone in.
+
+Naruto put his palm over it before he could think better of it. The Yang chakra came easily these days. It rose warm and heavy and soaked through his hand into the bone.
+
+Kakashi sat very still. His other eye closed.
+
+"Probably won't do anything," Naruto said.
+
+"Probably," Kakashi said, and kept his head where it was.
+
 ---
 
 Naruto woke on the step in the middle of the night with somebody saying his name.

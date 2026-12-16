@@ -49,6 +49,17 @@ Naming on the page: never "Kaguya" or "Ōtsutsuki" until Arc 15. Until then: "th
 
 ---
 
+## Madara through the story (Umair, Dec 17)
+
+Madara is alive to the final war and keeps the Rinnegan in both eyes (ch 6: the third eye on his brow closed when he let the dream go; his own two eyes stay ringed). Besides Sasuke he is the only person who can open a road between worlds, and he does it his own way, alone.
+
+- **Book 2 (Arc 9):** comes north on his own when the husk dreams; faces Black Zetsu at the Well; warns Sasuke on the ice.
+- **Book 3 (Arcs 16 and 17):** carries the husk until it tears out of him; gives it up for Kaguya's seal and lives, mortal, without the Ten-Tails. His eyes stay.
+- **Book 4, the wild worlds:** while the Council argues, Madara is already walking the far roads with his own Rinnegan. The road Sasuke sees "already open" at the close of Arc 18 is Madara's. He scouts worlds nobody has reached and comes back with what he saw, never with a claim (he wants no world). He finds the Dead World first and takes Sasuke there (Arc 21). He teaches the worn Susanoo (Arc 20). At the Long Night he watches Naruto and Sasuke fight the Hollow and steps in only once, with Limbo, when it nearly kills them both. In Arc 22 he is the first to meet a scout and walk away alive, and that is how the land learns how strong the scouts are.
+- **Book 5:** at Sky Works (Arc 24) his falling stars, rock pulled down from orbit by the Rinnegan, become the shield stations' first heavy weapon and the way their hulls are built from asteroid stone. He trains the stations' crews against the Outer Path's pull. At the Lost Outpost (Arc 27) he and Sasuke hold two roads open at once to bring the survivors home.
+- **Book 6:** commands his own front on the moon with the Uchiha who chose to follow him. Duels with one of the Ten (Rinnegan against the Ōtsutsuki's own eyes). Pyre in Arc 33.
+- **Kept consistent with the written chapters:** he is offstage from ch 7 to the end of Arc 8 and appears first in Arc 9.
+
 ## The power system: Extreme Elemental Forms
 
 ### The foundation (Naruto's own rules)
@@ -373,7 +384,7 @@ Umair: the wild worlds have no people, but they have creatures, and the creature
 - The Old Bull: the first beast that doesn't give way. Naruto's ninjutsu sinks into the ground under it. A long, real fight, and a draw.
 - Natural energy there tastes different. Naruto's Sage Mode nearly takes him; Jūgo, brought along, reads it.
 - The Dawn Council's first quarrel: whose is a world with nobody in it? Okabe: "Nobody's. So we write it down before somebody else does."
-- Close: on the way home, Sasuke sees other roads branching off in the dark, and one of them is already open.
+- Close: on the way home, Sasuke sees other roads branching off in the dark, and one of them is already open. (Madara's: he has been walking the wild worlds alone with his own Rinnegan.)
 
 ### Arc 19: Outposts (ch 273 to 288)
 
@@ -514,7 +525,7 @@ Who brings what to the war against the hundred, and where the story sets it up. 
 | Sasuke | Rinne Sharingan, Kamui (Obito's), Wood Release, Amaterasu; reads their script; opens roads and keys the gates; builds the stations | Worn Susanoo; Storm Crown | the moon; the Ten | Arcs 9, 20, 23 |
 | Naruto | Kurama whole, Six Paths, Sage Art, Wood Release; the first Kindler; holds the alliance together | Worn Kurama; Hurricane Eye | the moon; the Ten | Arcs 18, 20, 22 |
 | Kurama | the other half of Naruto's power | Worn Kurama | the Ten | throughout |
-| Madara | teaches the worn Susanoo; dies taking one of the Ten | Pyre | the moon | Arcs 9, 20, 33 |
+| Madara | both Rinnegan; scouts the far roads alone; falling stars for the stations; teaches the worn Susanoo; his own front on the moon; dies taking one of the Ten | Pyre; Limbo; falling stars | the moon | Arcs 9, 17, 18 to 24, 27, 33 |
 | Minato | Flying Thunder God across all fronts and stations; co-designer of the gates | | the ring | Arcs 10, 19, 24 |
 | Kushina | Adamantine sealing chains | | the Ten | Arcs 10, 17 |
 | Karin | Uzumaki chains, sensing; teaches the gate corps | | the land | Arcs 8, 17 |

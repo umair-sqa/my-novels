@@ -42,7 +42,7 @@ Naruto opened his mouth. Shut it. Then he swung around, found Sakura in the hut'
 
 He grinned, settled the tube on his shoulder, and jogged to catch the mule. Tsunade didn't turn around. She lifted one hand over her shoulder as the party went up the road, and kept it there until the trees took her.
 
-Sakura glanced at Kakashi. He turned a page.
+Sakura glanced at Kakashi. He turned a page. He wore the headband straight now. The left eye under it had come back over the last fortnight, grown under Naruto's palm one evening at a time, and it was gray and plain and watered in the wind. Sakura kept catching herself checking it for red. There was never any.
 
 Behind her, in the dark of the hut, Obito said, "Good."
 
