@@ -88,7 +88,9 @@ One of the Konoha elders was on his feet, the dry one with the bad hip. Sasuke w
 
 The elder stopped.
 
-"He's not dead," Darui said again, louder. "That's the problem with all of this. If he were dead, we could ignore him." He jerked his thumb at the empty chair. "The boss would tell you the same, if he were here, and then he'd break the table. An Uchiha with his own ground and his own law. Cloud remembers how the last one went."
+"He's not dead," Darui said again, louder. "That's the problem with all of this. If he were dead, we could ignore him." He jerked his thumb at the empty chair. "The boss would tell you the same, if the medics in Kumo would let him off his cot. He's torn his stitches twice trying."
+
+He scowled at the chair. "Then he'd break the table. An Uchiha with his own ground and his own law. Cloud remembers how the last one went."
 
 "The last one," Ōnoki said dryly, "is the one writing the terms."
 
@@ -123,8 +125,6 @@ The tent flap opened at the back, letting in a slice of bright noon. Kakashi duc
 "What did you tell him?" Tsunade asked.
 
 "That I'd find out," Kakashi said, "and then decide how much of it he's strong enough to hear."
-
-"I'm not mocking," she said gently. "I'm doing him the honor of taking it seriously. Hardly anyone else here will."
 
 ---
 

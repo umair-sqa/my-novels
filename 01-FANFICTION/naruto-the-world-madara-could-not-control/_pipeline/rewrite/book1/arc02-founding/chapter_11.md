@@ -30,7 +30,7 @@ Sasuke thought about lying. He was too tired to make it a good one.
 
 "Sharingan. Some lightning. A little fire." He jumped a rut in the road and felt his ribs register a complaint. "Susanoo for maybe five breaths, if I want to fall over after."
 
-"I can make clones," Naruto said. "Like, ten. Kurama's asleep. When I poke him he just rolls over."
+"I can make clones," Naruto said. "Like, ten. Kurama's asleep. Getting both halves of him back in one belly wore him out, he says. When I poke him he just rolls over."
 
 "Ten's enough."
 
@@ -164,7 +164,7 @@ She thought about that. "Is it nice?"
 
 "I don't know," Sasuke said. "I haven't seen it."
 
-Naruto laughed out loud. He laughed so hard he had to sit down on a cart shaft, holding his side, and the cart creaked under him. Two of the Grass children laughed too, because he had, and then a few of the adults, tiredly, the laugh of people who had been afraid for a whole day and had just been told the place they were walking to might be terrible.
+Naruto laughed out loud. He laughed so hard he had to sit down on a cart shaft, holding his side, and the cart creaked under him. Two of the Grass children laughed too, because he had, and then a few of the adults, thin and cracked, people who had walked all day with their shoulders up round their ears and had just been told the place ahead might be terrible.
 
 ---
 

@@ -14,7 +14,7 @@ Naruto had been walking behind the mule, kicking a pebble, sulking about the tub
 
 He went. He dropped the pebble and turned and ran, and Granny Tsunade shouted his name behind him, and he didn't stop. He ran down out of the hills with the mandate banging against his spine, and kept running when his legs began to burn, and when they stopped burning he ran some more. The sun went across the sky and down the other side of it.
 
-Kurama said nothing more the whole way. That scared Naruto worse than anything the fox could have said. He kept asking, out loud, in gasps, what had happened, who was hurt, was it Sakura, was it Kakashi-sensei, was it Sasuke. The fox only lay curled up in the heat of his belly and kept that terrible silence, and Naruto ran harder.
+Kurama said nothing more the whole way. Naruto's mouth went dry and stayed dry. He kept asking, out loud, in gasps, what had happened, who was hurt, was it Sakura, was it Kakashi-sensei, was it Sasuke. The fox only lay curled up in the heat of his belly and kept that terrible silence, and Naruto ran harder.
 
 He came over the last rise at dusk.
 
@@ -84,9 +84,9 @@ Kushina came last, holding Minato's hand. She stopped at the edge of the grave a
 
 Then she bent, and picked up a handful of dirt, and let it fall.
 
-"He gave me back," she said, to nobody in particular. "I'll hate him tomorrow."
+"He gave me back," she said, to nobody in particular. Her other hand had locked white around Minato's fingers. She wiped the dirt off her palm on her skirt, hard, twice, and said nothing else.
 
-Across the grave, Sasuke opened his eyes. Naruto saw them for the first time in daylight: both ringed now, pale and even, the same on each side. Sasuke caught him staring, and shut them again.
+Across the grave, Sasuke opened his eyes. Naruto saw them for the first time in daylight: both ringed now, pale and even, six black tomoe set in the rings of each. The same on each side. Sasuke caught him staring, and shut them again.
 
 ---
 
@@ -158,7 +158,7 @@ His mother's hand found his, down in the grass between them, and squeezed once.
 
 That night Naruto climbed up onto the stable roof.
 
-Sasuke was there, as always, up on the ridge with an elbow propped on one knee. When Naruto sat down beside him, he turned his head. Both eyes were ringed now, pale purple and still in the dark. Naruto had been trying not to stare at them for three days.
+Sasuke was there, as always, up on the ridge with an elbow propped on one knee. When Naruto sat down beside him, he turned his head. Both eyes were ringed now, pale purple and still in the dark, the tomoe sitting quiet in the rings. Naruto had been trying not to stare at them for three days.
 
 "Stop it," Sasuke said.
 

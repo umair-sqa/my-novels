@@ -20,7 +20,7 @@ He was off the boulder and across the grass before he had decided to move.
 
 Nobody did. Kakashi stood where he was, beside the man in the white coat. Sakura was kneeling at Obito's back with both hands flat on him and her lips pressed white. Yamato had his arms folded so tight his knuckles showed.
 
-Sasuke got there himself. He dropped to one knee in front of Obito and took hold of his collar with his good hand, and the cloth was wet with blood.
+Sasuke got there himself. He dropped to one knee in front of Obito and took hold of his collar with his right hand, and the cloth was wet with blood.
 
 "You're held on this land," Sasuke said. "The letter says so. Five seals. You don't get to walk out of it."
 
@@ -32,7 +32,11 @@ Obito's eye was shut. The lid twitched.
 
 "So do I." The eye stayed closed. "Sit down, Sasuke. Hold on, if you want. Just don't pull."
 
-Sasuke's fingers stayed knotted in the collar. Somewhere behind him a Grass woman on the dike had started to pray, low and fast. He could hear every word of it, and every breath of the three hundred on the grass, and the falls, which had come back.
+Sasuke pulled anyway. He hauled at the collar and at the thread of chakra he could see running out of Obito's chest, both at once, and Obito's whole body jerked and his mouth opened on a sound with no voice in it.
+
+Sakura's hand clamped down on Sasuke's wrist. "You'll tear him in half." Her lips had gone white. "Let go of him, Sasuke. Now."
+
+His fingers stayed knotted in the cloth for two more breaths. Somewhere behind him a Grass woman on the dike had started to pray, low and fast. He could hear every word of it, and every breath of the three hundred on the grass, and the falls, which had come back.
 
 He let go of the cloth. He stayed down on one knee, with his hand still lifted, a few inches from Obito's chest.
 
@@ -158,7 +162,7 @@ Obito breathed out. He didn't breathe in.
 
 Nobody moved for a long time. The falls roared. On the dike, the Grass woman had stopped praying.
 
-Sasuke got up. He walked three steps away across the grass, and stopped, and stood there facing the river, his good hand opening and closing at his side. The three hundred were watching him. He could feel every pair of eyes. He drove his heel into the turf, once, hard enough to split it.
+Sasuke got up. He walked three steps away across the grass, and stopped, and stood there facing the river, his right hand opening and closing at his side. The three hundred were watching him. He could feel every pair of eyes. He drove his heel into the turf, once, hard enough to split it.
 
 Then he came back.
 
@@ -192,7 +196,9 @@ Both of them.
 
 Sakura was leaning over him. Her face had gone white. Karin, beside her, had one hand clamped over her mouth, and over Karin's shoulder Kushina was staring at him with her wet eyes very round.
 
-"Sasuke," Sakura said. "Your eyes."
+"Sasuke," Sakura said. "Your eyes." She leaned closer, close enough that he could feel her breath. "Rings in both. And tomoe in the rings, six to each eye. Can you see me?"
+
+"Better than before."
 
 He knew. He could feel them, the pair of them, cool and heavy and even in his head, like two stones of the same weight in two hands.
 

@@ -206,11 +206,11 @@ Sasuke turned his head and glared. Naruto just kept grinning.
 
 Behind them, a sparrow landed in one of the new saplings and shook the dew off its wings. It sat there on a branch that had not existed yesterday, cocked its head at the two of them, and started to sing.
 
-He had always known what power was for. You took it. You held it. Whoever was strongest made the rules, and everyone else lived inside them. One land. One law. That was the whole lesson his life had ever taught him.
+The strongest man in the world had just put the world down and walked into the trees.
 
-And the strongest man in the world had just put the world down and walked into the trees.
+Sasuke pressed his palm flat over his cracked ribs and held it there. He stared at the gap in the saplings where Madara had gone. One branch still swung where a shoulder had brushed it. His jaw worked. He watched that branch until it hung still.
 
-He didn't understand it. He couldn't make it fit anywhere. It sat in his chest next to the cracked ribs, sharp and wrong, and he knew with a cold sinking certainty that it was going to stay there.
+Then he went on watching the dark between the trunks. Any second now the man would turn around and walk back out of it to finish the job.
 
 "Sasuke," said Sakura, behind him, in a very strange voice. "Sasuke. Look."
 

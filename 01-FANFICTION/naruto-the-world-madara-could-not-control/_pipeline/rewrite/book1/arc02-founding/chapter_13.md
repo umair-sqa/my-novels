@@ -106,7 +106,7 @@ Then he wandered off in the Mist woman's direction. She plainly couldn't stand h
 
 ---
 
-On a hot afternoon in the fourth week, a Grass boy swung a scythe too wide and opened his own leg below the knee.
+On a hot afternoon in her fourth week on the land, a Grass boy swung a scythe too wide and opened his own leg below the knee.
 
 He was nine, and he'd been showing off for his cousins, and the blood came out of him fast and dark and wouldn't stop. His mother was screaming. Somebody was running for Sasuke. Somebody else was trying to tie a belt around the leg and doing it wrong.
 
@@ -168,7 +168,7 @@ She kept walking, and she didn't look back, and she felt him watching her until 
 
 ---
 
-Naruto's letter came in the seventh week, written in pencil across a Leaf requisition sheet, upside down to the printing.
+Naruto's letter came in her seventh week, written in pencil across a Leaf requisition sheet, upside down to the printing.
 
 *Couldn't come last week, sorry!! Granny caught me at the gate and now there's a desk with my name on it. She says it's a temporary desk. She said it scary. I'll be there next week, promise. Save me rice. The eating kind. Keep the throwing kind.*
 

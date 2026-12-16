@@ -60,7 +60,11 @@ Naruto had taken a patch of dirt on the shade's rim, with his knees drawn up. Ga
 
 Sasuke was nowhere near.
 
-Gaara found him later, by looking for the place farthest from the sail where a person could still see it. He was up on the stable roof, sitting on the ridge with one knee drawn up, the low sun behind him. He stayed where he was. His eyes never left the sail.
+Gaara found him later, by looking for the place farthest from the sail where a person could still see it. He was up on the stable roof, sitting on the ridge with one knee drawn up, the low sun behind him. His eyes never left the sail.
+
+"You could come down," Gaara said from the eaves.
+
+"I wrote myself out of it." Sasuke's hand was clamped on the ridge tiles. "I come down there, I'll put somebody through a wall. Then it's the Uchiha who wrecked his kinsman's hearing." A tile cracked under his fingers. He didn't look at it. "Go sit in your chair."
 
 They brought Obito out at the first hour of the afternoon.
 

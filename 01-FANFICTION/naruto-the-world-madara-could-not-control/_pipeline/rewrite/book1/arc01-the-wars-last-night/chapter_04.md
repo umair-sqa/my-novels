@@ -124,7 +124,7 @@ Naruto lay in the dirt with his ears ringing.
 
 *Get up,* said a deep voice inside him. *Now.*
 
-Kurama. Half of Kurama, the half Naruto had always had. It sounded tired.
+Kurama. The half his father had pushed into him on this same field, still new, still strange. It sounded tired.
 
 Naruto got up.
 
@@ -132,7 +132,7 @@ The gold around his body had changed. It flickered at the edges now, like a cand
 
 "Hey," he called across the field. "Sasuke. You good?"
 
-A long silence.
+No answer came back. Naruto had his mouth open to yell it again.
 
 "Fine," Sasuke's voice came back. It was hoarse and very flat.
 
@@ -140,7 +140,7 @@ The Susanoo was smaller now. Half of it again. The bow was gone.
 
 ---
 
-Later, Naruto would try very hard to remember when the black thing left.
+Naruto never saw the black thing leave.
 
 It had been there on Madara's shoulders at the start. He was sure of that. A dark lump wrapped around the man, staring up at the moon with its one yellow eye. Sasuke had mentioned it. Madara had never once looked at it.
 

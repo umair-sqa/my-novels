@@ -58,7 +58,7 @@ Nobody had announced anything. People came anyway. Shikamaru stood near the bank
 
 Yamato walked two steps behind Obito with a hand loose at his side. Karin had come down from the clinic with her sleeves rolled. Settlers lined the top of the dike, Grass and Rain and the Iron ronin, all in a row as if for a market.
 
-Sasuke sat on a boulder at the water's edge with his bandaged arm across his knees.
+Sasuke sat on a boulder at the water's edge with his forearms across his knees.
 
 Obito walked out to the middle of the field and knelt in the wet grass. He held up his cuffed hands to Yamato. Yamato looked at Kakashi. Kakashi nodded, once, and the cuffs came off.
 

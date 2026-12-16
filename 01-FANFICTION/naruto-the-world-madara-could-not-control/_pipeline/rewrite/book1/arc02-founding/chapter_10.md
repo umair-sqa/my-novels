@@ -204,7 +204,7 @@ Then the flap at the back tore open.
 
 A Sand runner came through it at a dead sprint, a boy no older than Lee, dust to the knees. He skidded to a stop in front of Gaara and bent double.
 
-"Lord Kazekage," he gasped. "The Grass families. Forty of them, the ones who heard *anyone*. They left at dawn. Down the old road, south."
+"Lord Kazekage," he gasped. "The Grass people. Forty of them, the ones who heard *anyone*. They left at dawn. Down the old road, south."
 
 Gaara was already on his feet. "And?"
 

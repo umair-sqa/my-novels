@@ -16,7 +16,7 @@ Obito sat on the cot with his cuffed wrists on his knees and watched him.
 
 "Yeah. It's good, though. Jūgo grew the onions." Naruto pushed the second bowl across the floor with his foot. "I'm not leaving till it's empty. I can sit here all day. Ask anyone."
 
-A long pause. Then Obito picked up the bowl.
+Obito's eye went from the bowl to Naruto's face and back. Then he picked it up.
 
 He ate slowly, a few grains at a time, as though his throat had forgotten the job. Naruto kept talking so the man wouldn't have to. When the bowl was empty, he took it and went out, and on the step he found Yamato looking at him with both eyes open.
 

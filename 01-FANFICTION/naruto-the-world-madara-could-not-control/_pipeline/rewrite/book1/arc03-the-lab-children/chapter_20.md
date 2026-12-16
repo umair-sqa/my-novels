@@ -58,7 +58,7 @@ Suigetsu looked back down the empty path. "Friends of ours?"
 
 He gave no answer. He crouched at the rim instead and opened his eyes.
 
-Both of them were ringed now, gray rings on pale violet, the right one still strange to her after a month. She felt his chakra go out of him in a thread, thin and exact. The script on the rim lifted off the stone one line at a time and lay down undone. She counted ten breaths.
+Both of them were ringed now, gray rings on pale violet with the black tomoe sitting in them, the right one still strange to her after a month. She felt his chakra go out of him in a thread, thin and exact. The script on the rim lifted off the stone one line at a time and lay down undone. She counted ten breaths.
 
 "Show-off," Suigetsu said.
 

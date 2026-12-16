@@ -62,7 +62,11 @@ The carpenter found Sasuke by the stable. His name was Kaji, and he was the one 
 
 "Who's fighting? We're sleeping." Kaji leaned on the stable door. "You've cut the grandmother off from her girl. You've put the Rain lot in the stink. People want to be near their people, Keeper. If you scatter them, they won't sleep, and if they don't sleep, you'll have your fight. Just not the one you planned for."
 
-Sasuke stood there looking at his string for a long while. Hibiki, who was sitting on the water trough, watched his jaw work.
+"They'll sleep where they're put." Sasuke's voice cracked up a notch. "I walked every line of that. If somebody comes over the wall at night, every tent can see every other tent."
+
+"And nobody can see their mother." Kaji didn't move off the door. "Go and ask the grandmother where she'd rather die, Keeper. In a straight row, or next to her girl."
+
+Sasuke kicked the nearest stake. It went over, string and all. Hibiki, who was sitting on the water trough, watched his jaw work while he stared at it.
 
 Then he walked out into the dark and started pulling up pegs.
 

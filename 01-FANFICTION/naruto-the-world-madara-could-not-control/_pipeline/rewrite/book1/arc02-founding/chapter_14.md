@@ -16,7 +16,7 @@ The council had been chosen the night before.
 
 Every adult in the land had dropped a pebble into one of a row of bowls, each bowl with a name scratched on the rim. Suigetsu counted the pebbles. Karin counted them again behind him, out loud, because she said a man who collected swords could not be trusted with small round objects. The numbers came out the same.
 
-Three bowls had the most. A Grass midwife with forearms like a smith's. A Rain fisherman whose river had dried up years ago and who had come south looking for another one. And the quiet ronin from the dawn yard, the first after Hibiki to hold White, who in two months had said perhaps a dozen words and now had to say a great many more.
+Three bowls had the most. Tane, a Grass midwife with forearms like a smith's. Ukai, a Rain fisherman whose river had dried up years ago and who had come south looking for another one. And Kenzō, the quiet ronin from the dawn yard, the first after Hibiki to hold White, who in two months had said perhaps a dozen words and now had to say a great many more.
 
 Kurogane's name was on none of the bowls.
 
@@ -79,6 +79,12 @@ The fisherman nodded slowly. "And there's a Grass boy who called a Rain girl som
 "Is the bucket before this court?" the elder magistrate asked.
 
 "No," said both speakers at once.
+
+"Then carve both names on the post," Sasuke said. "Grass and Rain. Same size. Done."
+
+"And next spring, when somebody's name gets scratched deeper in the night?" Tane asked.
+
+Sasuke opened his mouth. He shut it again, and glared at the post.
 
 At last the midwife offered the fix any crowded household already used. Turn and turn about, one day Grass, one day Rain, notched on a stick that hung by the well. Anyone who had worked on the well, digging or hauling, from any tent, drew on any morning they liked.
 

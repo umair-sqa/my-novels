@@ -82,7 +82,7 @@ This root was brown and young, smooth-skinned, alive. It curled up out of the ro
 
 "What," Naruto said, "is that?"
 
-*Don't know,* said a deep tired voice inside him. A long pause. *But it's coming out of you, kid.*
+*Don't know,* said a deep tired voice inside him. The fox shifted, huge and slow, somewhere under his ribs. *But it's coming out of you, kid.*
 
 Naruto lifted one foot, very carefully, and set it down a pace to the left.
 
@@ -160,7 +160,9 @@ His arm stopped at shoulder height and stayed there.
 
 Naruto saw it.
 
-He would tell people later that he saw it, and they never believed him, and he never could explain it any better than this. Madara lifted the staff to finish them. And then his face just broke.
+Madara lifted the staff to finish them. And then his face just broke.
+
+Naruto, flat on his back with the staff's long shadow across his chest, forgot to breathe.
 
 There were no tears. It was smaller than that. A crack, the kind you get in a cup. Something went across his face from the corner of one eye to the corner of his mouth, and for a second Naruto saw somebody much younger standing there. Somebody who had lost a thing he couldn't get back.
 

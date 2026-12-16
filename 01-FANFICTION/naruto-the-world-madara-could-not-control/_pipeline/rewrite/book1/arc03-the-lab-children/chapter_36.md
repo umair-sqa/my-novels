@@ -98,7 +98,7 @@ They read the claims in the stable, because nowhere else would hold the land.
 
 Akane took the floor at the front, last in the line of children, so she could keep every one of them in sight. Jūgo had dragged the cots into the snow and set planks across two trestles for the bench. People packed in between the stalls and stood in the doorway with snow blowing past their ankles. Shinjirō sat behind the children with Yuzu buttoned inside his coat.
 
-Six places on the plank bench. Okabe. Mori. The midwife. The fisherman. The quiet ronin. At the end, the keeper.
+Six places on the plank bench. Okabe. Mori. Tane the midwife. Ukai the fisherman. Kenzō, the quiet ronin. At the end, the keeper.
 
 He sat.
 
