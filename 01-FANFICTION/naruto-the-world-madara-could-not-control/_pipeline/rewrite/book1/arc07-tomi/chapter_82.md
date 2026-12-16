@@ -62,7 +62,7 @@ Behind him Naruto's voice rose, cheerful and loud. "So while my friend stretches
 
 Sasuke walked. The Frost road was harder underfoot than the southern track, packed gravel and old cart ruts. Wind came off the hills with a smell of ice and fish.
 
-He kept his left eye half open and let the ripples show him what they wanted. Threads of old fear in the ditches. Chalk ghosts on the mile posts. Ahead, something small and bright and wrong, a debt written on skin.
+He kept his left eye half open and let the ripples show him what they wanted. Old threads in the ditches, gone gray. Chalk ghosts on the mile posts. Ahead, something small and bright and wrong, a debt written on skin.
 
 A mile post had five scratches and a longer sixth, same hand as the waystone south of here. Sasuke touched the cuts. His fingertip came away clean. Fresh enough that rain had not yet softened the edges.
 
@@ -74,7 +74,7 @@ Before her on a board lay spools of thread, three clay cups, and a twist of drie
 
 She saw him and went still.
 
-Sasuke stopped at the edge of her tarp. Rain ticked on the cloth. He waited. He had learned, on the land, that speaking first could make a frightened person run.
+Sasuke stopped at the edge of her tarp. Rain ticked on the cloth. He waited. He had learned, on the land, that speaking first could send a cornered person running.
 
 The girl's chin lifted. "Thread's two marks. Cups are one. Seaweed's for cooking. Don't chew it."
 

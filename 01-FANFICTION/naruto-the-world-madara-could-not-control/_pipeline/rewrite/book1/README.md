@@ -14,6 +14,8 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 4. Charter and Crown | `arc04-charter-and-crown/` | 44 to 55 | drafted, reviewed, all pass the prose gate |
 | 5. The Salt Sale (Book 2) | `arc05-the-salt-sale/` | 56 to 67 | drafted, all pass the prose gate, review pending |
 | 6. Trial and the Border (Book 2) | `arc06-trial-and-the-border/` | 68 to 80 | drafted, all pass the prose gate, review pending |
+| 7. Tōmi (Book 2) | `arc07-tomi/` | 81 to 94 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed (`reviews/arc07_review.md`), all pass the prose gate |
+| 8. Holding the Stone (Book 2) | `arc08-holding-the-stone/` | 95 to 110 | in progress |
 
 ## Chapters
 
@@ -99,6 +101,28 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 78 | Tsurara | Karin | `arc06-trial-and-the-border/chapter_78.md` |
 | 79 | The Mark | Sasuke | `arc06-trial-and-the-border/chapter_79.md` |
 | 80 | North | Naruto | `arc06-trial-and-the-border/chapter_80.md` |
+| 81 | Clear Wax | Naruto | `arc07-tomi/chapter_81.md` |
+| 82 | Rice for a Winter | Sasuke | `arc07-tomi/chapter_82.md` |
+| 83 | Tōmi | Naruto | `arc07-tomi/chapter_83.md` |
+| 84 | The Stair House | Sasuke | `arc07-tomi/chapter_84.md` |
+| 85 | Sleepwalkers | Naruto | `arc07-tomi/chapter_85.md` |
+| 86 | The Tallyman | Sasuke | `arc07-tomi/chapter_86.md` |
+| 87 | The Ledger Stone | Sasuke | `arc07-tomi/chapter_87.md` |
+| 88 | Wooden Town | Naruto | `arc07-tomi/chapter_88.md` |
+| 89 | The Matron's Lesson | Kirie | `arc07-tomi/chapter_89.md` |
+| 90 | Tally Day | Naruto | `arc07-tomi/chapter_90.md` |
+| 91 | Fog | Sasuke | `arc07-tomi/chapter_91.md` |
+| 92 | What She Heard | Toma | `arc07-tomi/chapter_92.md` |
+| 93 | The Floe | Sasuke | `arc07-tomi/chapter_93.md` |
+| 94 | Held at the Well | Naruto | `arc07-tomi/chapter_94.md` |
+| 95 | Heir's Morning | Kenzō | `arc08-holding-the-stone/chapter_95.md` |
+| 96 | The Thread | Karin | `arc08-holding-the-stone/chapter_96.md` |
+| 97 | The Cold Store | Hisame | `arc08-holding-the-stone/chapter_97.md` |
+| 98 | Toad Post | Kenzō | `arc08-holding-the-stone/chapter_98.md` |
+| 99 | Minato's Eyes | Kakashi | `arc08-holding-the-stone/chapter_99.md` |
+| 100 | White Eyes | Hinata | `arc08-holding-the-stone/chapter_100.md` |
+| 101 | What Hisame Burned | Suzu | `arc08-holding-the-stone/chapter_101.md` |
+| 102 | The Well | Kenzō | `arc08-holding-the-stone/chapter_102.md` |
 
 ## Inside each arc folder
 

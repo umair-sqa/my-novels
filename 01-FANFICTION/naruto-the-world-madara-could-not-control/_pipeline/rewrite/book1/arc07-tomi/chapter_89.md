@@ -98,7 +98,7 @@ Kirie stood. The room tilted. She put her branded palm flat on the stamped wall 
 
 *A door that opens when I say. A mouth that can teach other mouths. A hand that raises when sleepers forget their north.*
 
-The Voice thinned, almost kind. *And a name you keep eating. Say it to me. Practice. The Matron hates names. I collect them.*
+The Voice thinned, almost kind. *And a name you keep eating. Say it to me. Practice. The Matron scrapes names off paper. I collect them.*
 
 Kirie's lips parted. The name of the man from Little Crab filled her mouth. She shut it. Bit her tongue until she tasted copper. "No."
 
@@ -130,7 +130,7 @@ Kirie wrote. Raised. Fled. Returned. Her handwriting was still the house's handw
 
 "And if I refuse."
 
-"Then the Voice takes the lesson out of my hands." The Matron's eyes flicked, quick fear under the ink-dry calm. "I prefer my hands."
+"Then the Voice takes the lesson out of my hands." The Matron's eyes flicked, a short crack in the ink-dry calm. "I prefer my hands."
 
 On her way to the stair she passed the room of small slates. Yesterday's children's sums still marked the boards: rice by the bag, ice by the plate, a widow's dock lease carried forward in a neat cruel hand. Kirie wiped one board clean with her sleeve because a blank slate was the only kindness the house understood.
 
@@ -166,9 +166,9 @@ Kirie's branded hand tightened on the bar. The Voice pressed at the edges of her
 
 "Then we steal morning." A wet cough. He was still bleeding. "Sasuke and Naruto are on the east roofs with enough clones to confuse a census. Saeko has the channel. I have this door. You have the bar. Do the arithmetic that gets you out."
 
-Kirie almost smiled. The almost hurt. "You always did hate the desk."
+Kirie almost smiled. The almost hurt. "You always did spit on the desk."
 
-"I hate the desk. I like you. Open."
+"I spit on the desk. I like you. Open."
 
 The Voice slid back in, silk over chalk. *Open for me, child. Or open for meat. Both doors lead to holding. Choose which leash you kiss.*
 
@@ -176,14 +176,18 @@ Kirie's jaw set. She thought of the skiff. Of the loud boy's gold held down. Of 
 
 She thought of a winter's rice and a twelve-year-old peddler on the Frost road. Of her own palm, circled, owned. Of the name she would not give the Voice.
 
-She gave the bar to her own hands instead.
+She put both hands on the bar. Iron bit her palms. Behind the door three scrapes waited, then two, then the wet hitch of a man who would not leave the seam.
 
-Iron slid. Wood eased. Cold alley air rushed in with the smell of nets and blood and the stubborn man who refused to learn the house's columns.
+She listened once more for the Matron's pointer on the upper boards. Silence. The lamp in the lesson room burned steady. The brand in her palm hummed north and up, a hitch trying to finish her before morning.
+
+Kirie breathed through her nose. Raised. Fled. Returned. The soft name stayed behind her teeth, unspent, hers.
+
+She gave the bar to her own hands.
+
+Iron slid. Wood eased. Cold alley air rushed in with the smell of nets and blood.
 
 He stood there, gray-faced, boat hook in one fist, the other pressed to his side. His eyes found her face and then her branded hand and then the empty air behind her for the Matron.
 
 "Quick," he whispered. "Before the bell."
 
-Kirie stepped into the alley. The brand pulled north and up so hard her knees dipped. She locked them. Behind her the Stair House listened. Ahead, fog. Roofs. A loud boy somewhere making too many of himself on purpose.
-
-She left the back door unbarred, swinging wide on its old hinges, a black mouth in the timber. She walked into the fog with the man whose name she still kept unspent held hard between her teeth, a last true sum the desk would never get to write.
+She left the back door unbarred for him.

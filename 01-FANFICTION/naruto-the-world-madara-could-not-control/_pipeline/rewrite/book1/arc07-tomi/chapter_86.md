@@ -18,7 +18,7 @@ Sasuke did not drink. "You write brands on children."
 
 "Sums of debts." The Tallyman lifted his cup. The surface trembled. "In Tōmi those are the same column."
 
-Sasuke opened his left eye a slit. Threads ran from the shelves, from the bell rope, from the Tallyman's own left palm where a ring brand sat small and faded under the cuff. The standing ends all went north and up. The Tallyman's thread was tighter than most. Frightened of something above him. Held by it.
+Sasuke opened his left eye a slit. Threads ran from the shelves, from the bell rope, from the Tallyman's own left palm where a ring brand sat small and faded under the cuff. The standing ends all went north and up. The Tallyman's thread was tighter than most. His glance kept going up, to the ceiling and the floor above it. Held by it.
 
 "You're leashed too," Sasuke said.
 
@@ -26,7 +26,7 @@ The cup clicked against the saucer. "Everyone useful is. Useless people float." 
 
 "We haven't drunk," Naruto said.
 
-"A figure of speech. Forgive me. I am nervous." The admission sat oddly clean in the polite room. "There is a hand above my hand. When it closes, I count faster. When it opens, I sleep badly. Last night it spoke through a thrall and called you Keeper. I would like to buy peace before it speaks again."
+"A figure of speech. Forgive me. My hands are not steady tonight." The admission sat oddly clean in the polite room. "There is a hand above my hand. When it closes, I count faster. When it opens, I sleep badly. Last night it spoke through a thrall and called you Keeper. I would like to buy peace before it speaks again."
 
 Sasuke's mouth flattened. "Buy."
 
@@ -46,7 +46,7 @@ Sasuke leaned in. "What's the price for looking away."
 
 Naruto's hands hit the table hard enough to jump the cups. "Then your purchase is trash."
 
-The Tallyman did not flinch at the noise. He flinched at the north wall, afraid the noise might wake something in the grain. "Trash keeps towns alive through winter. Idealism feeds gulls."
+The Tallyman did not flinch at the noise. He flinched at the north wall, as if the noise might wake something in the grain. "Trash keeps towns alive through winter. Idealism feeds gulls."
 
 Sasuke stood. The left eye opened fully. Blood welled. "Show me Kirie's page."
 
@@ -134,9 +134,9 @@ Sasuke crushed the page in his fist, hard enough to crease it. Chakra prickled u
 
 "I put a proposal in front of you. The book is still empty of him. For now." The Tallyman folded his stained cuffs over his wrists, hiding the faded brand. "Decide before supper. After supper the Matron finishes Kirie's sums, and the Count's next thrall will not ask for tea."
 
-Naruto leaned down until his face was close to the Tallyman's. "You're scared of upstairs and you're still selling kids."
+Naruto leaned down until his face was close to the Tallyman's. "You can't look at your own ceiling and you're still selling kids."
 
-"Yes," the Tallyman whispered. "That is what fear looks like when it has learned arithmetic."
+"Yes," the Tallyman whispered. "That's a leash that learned arithmetic."
 
 Sasuke took the page. He took Kirie's ledger number in his head. He took the cellar mention and put it next to midnight's open doors.
 
@@ -158,7 +158,7 @@ Naruto walked ten steps before he spoke. "He priced me."
 
 Naruto's mouth worked. "Kirie isn't. Toma isn't. That boy last night isn't."
 
-"Then we stop buying their peace." Sasuke looked toward the counting house, then toward the Stair House, then down at the boards under which a cellar waited. "Tonight we read the stone he was too scared to name."
+"Then we stop buying their peace." Sasuke looked toward the counting house, then toward the Stair House, then down at the boards under which a cellar waited. "Tonight we read the stone he wouldn't name."
 
 Naruto's grin came back crooked. "Thieves."
 

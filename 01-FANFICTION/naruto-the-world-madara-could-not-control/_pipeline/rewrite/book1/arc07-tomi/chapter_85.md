@@ -30,7 +30,7 @@ Behind them Sasuke landed in the alley without a sound and came up on Naruto's o
 
 "I do."
 
-They walked with the line as far as the fish docks. The sleepers stepped onto Saeko's honest planks without seeing them, and Saeko stood at the crane with a boat hook across her body, unmarked, furious, blocking the end of the pier so nobody walked into the black water. Toma sat propped against a pile, gray-faced, watching every branded wrist go by for one that was Kirie's.
+They walked with the line as far as the fish docks. The sleepers stepped onto Saeko's honest planks without seeing them, and Saeko stood at the crane with a boat hook across her body, unmarked, mouth a hard line, blocking the end of the pier so nobody walked into the black water. Toma sat propped against a pile, gray-faced, watching every branded wrist go by for one that was Kirie's.
 
 "She isn't in the line," Toma called, voice raw. "I'd know."
 
@@ -104,7 +104,7 @@ The runner looked at Sasuke's eye, then at the blood, then found another lane. T
 
 They went back to the line.
 
-Near the salt houses the hum thickened. More children. More thin wrists. Naruto's gold kept rising and he kept pushing it down, afraid a flare would wake the wrong thing. Kurama grumbled, patient and angry. *Collars,* the fox said. *Ugly work. Hold the small one. Break the hand later.*
+Near the salt houses the hum thickened. More children. More thin wrists. Naruto's gold kept rising and he kept pushing it down, in case a flare woke the wrong thing. Kurama grumbled, low and patient. *Collars,* the fox said. *Ugly work. Hold the small one. Break the hand later.*
 
 "Working on it," Naruto muttered.
 
