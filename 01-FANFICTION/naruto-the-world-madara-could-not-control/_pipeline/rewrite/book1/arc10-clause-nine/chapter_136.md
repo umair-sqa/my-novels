@@ -26,7 +26,7 @@ She spoke plain. Kitchen plain. No council polish.
 
 "Noon tomorrow is a clock," she told the porch. "Clocks do not get to own your children. We hold the strip. You hold each other. That is the whole speech."
 
-Natsu lined bottle caps on the rail in red and blue and yellow. Ren recited door counts under his breath. Hotaru sat with her eyes shut and her face turned toward the north road as if sound lived there.
+Natsu sorted bottle caps along the porch board in red and blue and yellow. Ren recited door counts under his breath. Hotaru sat with her eyes shut and her face turned toward the north road as if sound lived there.
 
 Kushina watched that turn and filed it without comment.
 
@@ -142,19 +142,19 @@ Kushina took her hand back and returned to the pot.
 
 Near dusk the yard smelled of rice steam and boiled cloth.
 
-Kushina stood at the long-house rail with a ladle and watched Akane finish the children's bowls before her own. Ren counted spoons. Natsu argued for a fourth bottle cap color that did not exist. Hotaru ate with her eyes shut and her face still angled, faintly, toward the north.
+Kushina stood by the long-house steps with a ladle and watched Akane finish the children's bowls before her own. Ren counted spoons. Natsu argued for a fourth bottle cap color that did not exist. Hotaru ate with her eyes shut and her face still angled, faintly, toward the north.
 
 Kenzō walked past with the spear and nodded at the steam. Karin shouted about clean hands from the clinic door. Ordinary strip noise. Under it, August's last evening ran toward a noon that already carried Homura's calendar marks in every advisor's sleeve.
 
 Kushina ate standing. Mothers often did.
 
-She counted the nine by the scrape of spoons and the small arguments over the last grain. Alive. Fed. Still on the strip. That inventory mattered more than Homura's slate and more than any rider's traveling pen.
+She counted the nine by the scrape of spoons and the small arguments over the last grain. Alive. Fed. Still on the strip. That inventory mattered more than Homura's slate and more than any rider's traveling pen. She scraped one more spoon clean and set it with the others before the kettle cooled.
 
 She washed the ladle, set it to dry, and caught Akane reaching for the cord coil again. Kushina wiped her hands and followed without asking leave. The north road waited with its pale dust and its long empty length.
 
 They stopped at the same place. Scrub on the left. Packed dirt ahead. The sky going copper over Fire country haze.
 
-A hawk turned high and drifted west. Ordinary sky traffic. Akane tracked it once and then put her eyes back on the road, where the real answers came on foot or hoof or not at all.
+A hawk turned high and drifted west. Ordinary sky traffic. Akane tracked it once and then put her eyes back on the road, where the real answers came on foot or hoof or not at all. Kushina let the hawk go without comment and kept her own watch on the pale strip.
 
 Akane's weight went forward. Kushina planted her feet and let the wind push her hair against her cheek.
 
@@ -174,6 +174,4 @@ Akane's breath went thin. Her fork hand eased and then hung empty at her side. K
 
 The rider slowed at the scrub line, eyes already past them toward the border stone and the spear and the lane he had orders to ink.
 
-Dust held on the north road at dusk around Homura's scribe and his horse. Behind them the pale track ran empty into haze.
-
-Kushina's eyes stayed on that vacant stretch. Akane's did too, fork forgotten against her hip, waiting on a second dust that still refused to rise.
+Dust held on the north road at dusk around Homura's scribe and his horse.

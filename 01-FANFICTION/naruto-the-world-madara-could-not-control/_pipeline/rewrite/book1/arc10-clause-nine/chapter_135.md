@@ -152,7 +152,7 @@ Fire Country roads opened in long pale strips between hedges.
 
 Naruto matched Sasuke's pace and then pushed it a half step, because pushing made Sasuke show teeth and go faster. Dust rose behind their sandals. Afternoon slid toward copper. Farm dogs barked and fell behind. A cart driver swore without heat as they cut past his mule.
 
-Naruto talked between breaths because silence made the miles longer.
+Naruto kept a running chatter under the run so the empty road would not swallow them.
 
 "Akane's going to count our heads and then count them again."
 
@@ -236,8 +236,6 @@ Naruto dropped with him. Hands on Sasuke's shoulders. He tore a clean strip from
 
 "Left," Sasuke said. Voice thin. "Dark."
 
-Blood soaked the cloth. The lid twitched and gave back no tomoe, no light, no thread. They stayed on the rise while the hedges lost their edges and the south road went to ash color under a rising moon.
-
-Naruto counted breaths. Sasuke counted nothing out loud. The left eye stayed dead through the first quarter hour, through the second, through the turn when night insects took the cicadas' place.
+Blood soaked the cloth. The lid twitched and gave back no tomoe, no light, no thread. Naruto held pressure while the first quarter hour passed, then the second, then the turn when night insects took the cicadas' place.
 
 When the hour finally broke, the eye was still dark.
