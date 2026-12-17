@@ -154,7 +154,7 @@ The bleed-through was faint and backward. Kirie read it in the reverse without s
 
 It was a circle with a line through it, at an angle. A crescent cut across a full ring.
 
-"It's the sign for the moon's turning," said Kirie. "He used it on the calendar pages. The night when the moon's old phase ends and the new one starts. He only ever used it for dates." She traced it with one finger, a hair above the paper. "He's never used it for a place before."
+"It's his mark for the moon's turning," said Kirie. "He used it on the calendar pages. The night when the moon's old phase ends and the new one starts. He only ever used it for dates." She traced it with one finger, a hair above the paper. "He's never used it for a place before."
 
 ---
 
