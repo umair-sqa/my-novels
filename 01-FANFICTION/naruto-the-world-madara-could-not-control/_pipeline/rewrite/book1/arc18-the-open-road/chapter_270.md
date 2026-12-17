@@ -36,7 +36,7 @@ There was a bare patch in the white round his feet where he had been walking in 
 
 "No."
 
-"I sat on the bench with Kenzō last night. I heard what you said. One road, it's warm, somebody's been walking it." Naruto pulled his hands out of his pockets. "You think it's him. If it's him, you want me there."
+"Kenzō told me what you said on the bench. One road, it's warm, somebody's been walking it." Naruto pulled his hands out of his pockets. "You think it's him. If it's him, you want me there."
 
 "If it's him, I want you here."
 
@@ -54,7 +54,7 @@ Naruto's mouth opened. Then it closed.
 
 "That's not as good as you think it sounds."
 
-Sasuke almost smiled. He gripped Naruto's shoulder, once, and let go.
+Sasuke's hand paused on Naruto's shoulder. He gripped it once, then let go.
 
 "Dark," he said. "I'm back by dark."
 
@@ -78,7 +78,7 @@ He closed his right eye. The yard went away. The frost and the post and Kenzō o
 
 There was no floor.
 
-He had known that. He had felt it on the ice world in July, at the end, when the light went. Knowing was a different thing from standing on nothing with his whole weight and no sense at all of which way was down.
+He had known that. He had felt it on the ice world in August, at the end, when the light went. Knowing was a different thing from standing on nothing with his whole weight and no sense at all of which way was down.
 
 His stomach turned over.
 
@@ -96,7 +96,7 @@ At home the eye showed him the roads as flat lines on a map. Here they had depth
 
 Most were gray. Most were cold, and when he let his attention touch one, it was like touching the handle of a pan left out in the snow. Shut. Dead at the far end. He knew, without being able to say how he knew, that there had been worlds at the end of those roads, once, and the worlds were gone, and the roads had stayed.
 
-Her roads. Kaguya's. The old woman had walked all of these, a long time ago, with her white hair and her horns and her hunger, and eaten whatever she found at the end of them.
+Her roads. Kaguya's. The Ōtsutsuki woman had walked all of these, a long time ago, with her white hair and her horns and her hunger, and eaten whatever she found at the end of them.
 
 A few were faintly warm. He could feel a pulse in those, slow and far off. Greenreach was one of the warm ones; he could feel it behind him, bright and heavy and green. There were two others, very far away, that were warm in a different way, thin and sour. He marked them and left them for another day.
 
@@ -132,7 +132,7 @@ He was a grown man with a daughter in the house behind him who sorted her rice g
 
 He was also the only person living who could walk this.
 
-He thought about the note Madara had left. *Gone walking.* And under it, the part about the boy. A handful of words, on a piece of paper left on a bed. As if Sasuke were still sixteen and somebody could send him anywhere or keep him anywhere.
+He thought about the note Madara had left. *Gone walking.* And under it, the part about the boy. A handful of words, on a strip of paper held down by a stone on a shelf. As if Sasuke were still sixteen and somebody could send him anywhere or keep him anywhere.
 
 He turned onto the road.
 
@@ -150,7 +150,7 @@ He stopped and looked at the mend for a long time.
 
 He had not known that could be done. He had not thought of it. He had been finding roads all summer and walking them or not walking them. It had not once crossed his mind that a dead one could be made to carry weight again.
 
-Something moved in his chest that he did not have a name for, and he set his jaw and went on.
+His throat tightened. He swallowed once, set his jaw, and went on.
 
 ---
 

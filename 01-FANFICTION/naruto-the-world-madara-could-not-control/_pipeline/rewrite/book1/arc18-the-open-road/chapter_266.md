@@ -36,7 +36,7 @@ The plan was Jūgo's, mostly, and Naruto's, partly, and Sakura had argued about 
 
 "Explain it to me again."
 
-So he explained it again. In the war, he'd learned to reach into the tailed beasts, not with his hands but with the fox's chakra, and meet them in that strange inside place where they had faces and voices. He'd done it with all nine. It was how they'd all been able to talk to each other in the end.
+So he explained it again. During the war, he'd learned to reach into the tailed beasts through the fox's chakra, meeting them in that strange inside place where they had faces and voices. He'd done it with all nine. It was how they'd all been able to talk to each other in the end.
 
 "The bull's not a tailed beast," Sakura said.
 
@@ -68,7 +68,7 @@ Sasuke stood up and put his cup on the bench. "One hour," he said, to both of th
 
 ---
 
-When Sasuke opened the door, the bull lay across it as before. Naruto had started to think of that spot as its chair, like the Raikage's at the white table. It raised its huge head as they came through, Jūgo first, and watched them with its small old eyes, and chewed.
+When Sasuke opened the door, the bull lay across it as before. Naruto had started to think of that spot as its chair, like the Raikage's at the white table. It raised its huge head as they came through, Jūgo first, and watched them with its small dark eyes, and chewed.
 
 It was hot and still. Far off in the west the clouds were piling up into towers, purple and white, but no wind came from them.
 
@@ -122,7 +122,7 @@ Then the bull showed him the yard. The drill post. Sasuke, with his eye open. Th
 
 The pictures went cold for a moment. Something very old drew in on itself, a hand closing.
 
-*It's thinking about what we'll do,* Kurama said quietly. It's seen fields before, somewhere. It knows what fields are. Fields eat forests.*
+*It's thinking about what we'll do,* Kurama said quietly. *It's seen fields before, somewhere. It knows what fields are. Fields eat forests.*
 
 ---
 

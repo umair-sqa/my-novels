@@ -12,7 +12,7 @@ On the fourth day he had been hungrier, and he had not put it back.
 
 They tasted of salt and mud. He cooked them on a flat stone over a fire of the twisted gray wood that grew in the cracks of the canyon walls, and he ate them with his fingers, sitting on a ledge above the water with his back against the warm rock.
 
-Sakura would have had a great deal to say about it. *Eat nothing there.* He had heard her tell the boy that, twice, through the wall of the room behind the bench-house.
+Sakura would have had a great deal to say about it. He had heard her through his wall, the summer he slept behind the bench-house, telling a farmer what he could and could not put in his mouth.
 
 He was eighty-three years old, by his own counting, and he had not obeyed a rule set for him since he was seven.
 
@@ -38,7 +38,7 @@ He did not look at that one while he ate.
 
 His knee hurt. It had hurt since the third world, where the ground had been ice under snow and he had gone down hard on it. It hurt now when he climbed and when he sat and when the cold came at night, and in the mornings it was stiff until he had walked a mile.
 
-It troubled him less than he had expected.
+He favored it less than he had expected to.
 
 For a long time, longer than most men lived, he had not been able to feel his own body properly. There had been the cells, and the husk, and the Ten-Tails' power running under everything like water under ice. His wounds had closed before he noticed them. He had stopped noticing hunger, or cold, or the ache of a long walk, because they had stopped being able to touch him.
 

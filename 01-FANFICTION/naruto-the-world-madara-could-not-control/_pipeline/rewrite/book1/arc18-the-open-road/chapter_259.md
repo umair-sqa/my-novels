@@ -58,7 +58,7 @@ Small things came out to see him. A lizard the size of a cat, bright blue along 
 
 Jūgo stood still for it. He made a sound in his throat, very low.
 
-The red animal turned its nose toward Kakashi and sniffed at him too, and then at Naruto. It had no fear of them at all. When Naruto put his hand out, it licked his fingers, considered him for a moment longer, and wandered off.
+The red animal turned its nose toward Kakashi and sniffed at him too, and then at Naruto. It kept its ears forward and stayed put. When Naruto put his hand out, it licked his fingers, considered him for a moment longer, and wandered off.
 
 "It's never met anybody," Jūgo said. His voice was very soft. "Nothing here has. They don't know to run."
 
@@ -130,7 +130,7 @@ Kakashi turned that over. "Madara's note."
 
 They kept to the edge of the forest all afternoon and went no further than Kakashi could pace back.
 
-He mapped as they walked. A stream with clean cold water that none of them drank. A stand of trees with blue-black fruit hanging in bunches, which Naruto stared at for a long time and did not pick, saying "Sakura" under his breath like a prayer.
+He mapped as they walked. A stream with clean cold water that none of them drank. A stand of trees with blue-black fruit hanging in bunches, which Naruto stared at for a long time and did not pick, muttering "Sakura" under his breath with every step.
 
 They found a clearing where the grass had been pressed flat in a wide circle, recently, by something heavy that had lain down there to sleep. Sasuke crouched at its edge and put his palm on the flattened stems.
 

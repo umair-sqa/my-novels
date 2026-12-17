@@ -38,7 +38,7 @@ Okabe balanced the blue book across his knees, wrote the date, and under it: *Ma
 
 Sasuke unrolled the paper on the table.
 
-It was the copy he had drawn at dawn on the ninth, on Hibiki's good paper, in charcoal. The land at the left edge. The lines going out into nothing. Eleven marks at the ends of them, seven rings and four dots. A small cross where the mend was. A double line where the seam was pinned open on the red world.
+It was the copy he had drawn at dawn on the ninth, on Hibiki's good paper, in charcoal. The land at the left edge. The lines going out into nothing. Eleven marks at the ends of them: seven rings, three dots, and one ring cut deeper than the rest. A small cross where the mend was. A double line where the seam was pinned open on the red world.
 
 Nobody spoke for a while. The lamp hissed.
 

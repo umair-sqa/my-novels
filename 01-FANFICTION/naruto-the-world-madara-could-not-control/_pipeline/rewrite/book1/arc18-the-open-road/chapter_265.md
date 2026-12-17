@@ -64,7 +64,7 @@ Suigetsu spat. "It's water."
 
 "It's somebody else's water."
 
-"It's very good water," Suigetsu said sadly. He wiped his mouth. "I could just taste it. I wouldn't swallow."
+"It's very good water," Suigetsu said, letting his shoulders drop. He wiped his mouth. "I could just taste it. I wouldn't swallow."
 
 "You'd swallow."
 
@@ -158,7 +158,7 @@ Hōki wrote everything. Shun saw him count the white stones Darui had put down, 
 
 ---
 
-They turned back toward the forest an hour before sunset. Shun was tired in a good way, his head full of the plain, the slow brown river and the herd and the huge warm calm of the ground.
+They turned back toward the forest an hour before sunset. Shun's legs ached, loose and heavy, his head full of the plain, the slow brown river and the herd and the huge warm calm of the ground.
 
 They were walking along the riverbank to the place where the forest came down to the water when he stopped.
 
@@ -180,6 +180,6 @@ The others gathered on the bank above them. Nobody said anything. Hōki had stop
 
 "Cold," Kakashi said quietly. "Days cold."
 
-He turned and looked up at Shun. His one plain eye and his old one were both very steady.
+He turned and looked up at Shun. Both his plain gray eyes were steady.
 
 "Somebody's been here."

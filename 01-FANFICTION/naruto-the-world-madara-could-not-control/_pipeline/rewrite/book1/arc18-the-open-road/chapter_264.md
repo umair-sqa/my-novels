@@ -16,7 +16,7 @@ Then they started arriving, and he stopped writing for a while and watched.
 
 ---
 
-The Raikage came first, by lightning, and nearly blew Okabe's pencils off the table. He was in a foul mood. He sat down in his chair so hard it creaked, and put his one hand flat on the wood, and stared at the empty chair across from him, which was Kurotsuchi's.
+The Raikage came first, by lightning, and nearly blew Okabe's pencils off the table. His jaw was set and his brows hung low. He sat down in his chair so hard it creaked, and put his one hand flat on the wood, and stared at the empty chair across from him, which was Kurotsuchi's.
 
 Gaara came on foot out of a small whirl of sand, and nodded to the Raikage, and sat.
 
@@ -104,7 +104,7 @@ Kurotsuchi's face went red, then white. She opened her mouth.
 
 The Raikage laid his palm on the wood again, quieter this time.
 
-"He's right," the Raikage said. "I hate it. He's right." He turned his head to Kurotsuchi. "You stole a stick out of a tub, girl. He can steal a mountain. Sit down."
+"He's right," the Raikage said. "It sticks in my throat. He's right." He turned his head to Kurotsuchi. "You stole a stick out of a tub, girl. He can steal a mountain. Sit down."
 
 She was already sitting. But she sat back.
 
@@ -140,11 +140,11 @@ It was past one, and hot, and the cranes had gone over twice more, when Kirie le
 
 He studied the table. The Raikage scowling at Kurotsuchi. Chōjūrō's clerks still arguing about the hour. Saeko fanning herself with a fold of linen. Gaara with his eyes closed. Sasuke, still as the tree. The monk, smiling.
 
-He thought about the book he'd kept all July, the long count of the living and the dead, the people who'd walked home and the people who'd stayed. He'd written every name in it. He'd learned, in July, that a thing left unwritten for long it became whatever the loudest man at the table said it was.
+He thought about the book he'd kept all July, the long count of the living and the dead, the people who'd walked home and the people who'd stayed. He'd written every name in it. He'd learned, in July, that a thing left unwritten for long became whatever the loudest man at the table said it was.
 
 He stood up.
 
-The table went quiet, mostly from surprise. He'd never stood up at a Council before. He was only the clerk.
+The table went quiet, heads coming up from the pale wood. He'd never stood up at a Council before. He was only the clerk.
 
 "Begging your pardon," Okabe said. His voice cracked a little and he cleared his throat. "The record needs a word. For whose it is. And I think the true word, right now, is *nobody's*."
 

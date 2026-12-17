@@ -20,7 +20,7 @@ The eye was gone. Both his eyes were his own now, plain and gray, and they saw a
 
 "I'd like to point out," he said, "that I was your student once."
 
-"You still are," said Minato cheerfully. "Again."
+"You still are," said Minato, dipping the brush again. "Again."
 
 Kakashi picked the brush back up.
 
@@ -82,7 +82,7 @@ He stepped through the seam behind Kakashi and stopped.
 
 Kakashi saw him take it in. The huge orange sun and the green sky at its edges. The giant trees, the noise, the thick hot sweet air. He saw the Hokage's face go slack, and very young, and he saw his throat move.
 
-The bull was lying across the door. It lifted its head and turned one small old eye on Minato, and chewed.
+The bull was lying across the door. It lifted its head and turned one heavy-lidded eye on Minato, and chewed.
 
 Minato stood still for a long moment. Then, without a word, he bowed to it. He did it properly, the full slow bow from the waist that the Hokage gave to the Daimyō at the New Year, and held it for a breath, and straightened.
 
@@ -122,7 +122,7 @@ He was gone before Kakashi could answer. There was a soft clap of air, and the H
 
 He came back the same way, in a clap of air, with leaves in his hair.
 
-"The thirtieth," he said. "It's past the bend. You can't see it from here. Find it."
+"The fortieth," he said. "The last one." "It's past the bend. You can't see it from here. Find it."
 
 Kakashi shut his eyes. He listened.
 
@@ -130,7 +130,7 @@ At first there was nothing but the green roar of the place, the loud chakra in e
 
 He landed badly, in a thicket, on one knee, with thorns in his sleeve.
 
-He pulled himself free and stood. The thirtieth stake was beside him, its red cord running away in both directions. And just across the cord, very close, stood a ring of old trees with smooth silver bark, taller and quieter than anything round them. The light under them was gold and still.
+He pulled himself free and stood. The fortieth stake was beside him, its red cord running away in both directions. And just across the cord, very close, stood a ring of old trees with smooth silver bark, taller and quieter than anything round them. The light under them was gold and still.
 
 He felt it at once: the weight of attention, from somewhere far behind him, from a great gray shape lying across a door. Watching where he'd come down.
 

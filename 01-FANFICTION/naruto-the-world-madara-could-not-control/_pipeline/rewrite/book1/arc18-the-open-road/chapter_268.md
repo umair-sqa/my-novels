@@ -146,7 +146,7 @@ He sat there with the black arm out and the bird on it, in the cool green hollow
 
 ---
 
-They came back to the door at dusk. Kakashi with his empty sack, and his line twelve stakes longer. Akatsuchi and the diggers, filthy to the elbows. Hōki, writing.
+They came back to the door at dusk. Kakashi with his empty sack, and twelve trampled stakes set straight again. Akatsuchi and the diggers, filthy to the elbows. Hōki, writing.
 
 The old bull walked Jūgo back as far as the trees and stopped there, as it always did, and lay down in the grass with a long groan of wood. The calf lay down beside it and leaned against its side.
 

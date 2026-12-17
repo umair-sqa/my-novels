@@ -14,7 +14,7 @@ Sasuke still had Naruto by the collar. He didn't let go. His left eye was open, 
 
 "I'm taking him home."
 
-"If you take him home, it stays in him." Jūgo kept his voice low and even, the same voice he used on the hill farm for frightened animals. "At home there's nowhere for it to go. The ground there is quiet. It won't take it back. Here the ground wants it back. Let him sit on it."
+"If you take him home, it stays in him." Jūgo kept his voice low and even, the same voice he used on the hill farm for skittish animals. "At home there's nowhere for it to go. The ground there is quiet. It won't take it back. Here the ground wants it back. Let him sit on it."
 
 Sasuke turned his head. He looked straight at Jūgo for a long breath, with both eyes, the plain one and the ringed one. Jūgo had stood in front of that stare in a prison and on a battlefield and in a kitchen with a child pulling at his sleeve, and he knew what Sasuke was weighing, and he waited.
 
@@ -94,7 +94,7 @@ The storm passed in half an hour. When it was gone the forest was dripping and s
 
 By dusk it was gone from his fingers, too, except for the very tips, which stayed faintly gray and hard, and the knuckles, which stayed rough.
 
-"Will that go?" Naruto asked. He was sitting up properly now, turning his hands over and back. His face was his own again, tired and pale and puzzled.
+"Will that go?" Naruto asked. He was sitting up properly now, turning his hands over and back. His face was his own again, tired and pale, brows drawn tight.
 
 "In a few days," Jūgo said. He was guessing. He thought it was a good guess. "Mine did."
 

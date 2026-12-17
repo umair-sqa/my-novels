@@ -122,7 +122,7 @@ He swept a cut along the bull's flank the length of a house, and the sap came ou
 
 Each time, the bull leaned. Each time, the Susanoo went back.
 
-"Sasuke!" That was Jūgo, from the roots, his big voice cutting across the clearing. "It's calm. It's still calm. Whatever you're doing, it isn't angry."
+"Sasuke!" That was Jūgo, from the roots, his big voice cutting across the clearing. "It's breathing the same. Its head's still low. Whatever you're doing, it hasn't moved to strike."
 
 He heard. He kept cutting.
 

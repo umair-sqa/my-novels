@@ -64,9 +64,9 @@ He counted them twice, as Okabe would have.
 
 "The dots are dead," said Madara. "Hers. She came, she ate, she left. Some of them a very long time ago. One of them I could still smell the smoke. The rings are alive."
 
-"Seven rings."
+"Seven rings," said Sasuke. "And one more at the end, cut deep."
 
-"Seven." Madara touched them one by one with the point of his knife.
+"Seven," said Madara, as if he had not heard the rest. He touched them one by one with the point of his knife.
 
 "The wet one with your bull. This one. A world of salt flats with nothing on it but birds, millions of them, that all take off at once when the wind changes. A cold one with forests of something like pine, a hundred times the height of the trees at home.
 
@@ -114,7 +114,7 @@ Madara shrugged. "Then anybody can walk it. Your farmers. Your little sensor. Th
 
 "Hibiki."
 
-"I've never met her. Naruto writes to me about her." Madara's mouth moved again. "He writes to me about everybody. He leaves them on the bed in my old room, back of the bench-house. I go back and read them sometimes."
+"I've never met her. Naruto writes to me about her." Madara's lips twitched. "He writes to me about everybody. He leaves them on the mat in my old room, back of the bench-house. I go back and read them sometimes."
 
 Sasuke stared at him.
 
@@ -180,7 +180,7 @@ Naruto's jaw worked. Nothing came out of it.
 
 "He what?"
 
-"The ones you leave on his bed. He goes back for them. When his knee's bad, he says."
+"The ones you leave on his mat. He goes back for them. When his knee's bad, he says."
 
 Naruto stared at him. A breath went by, and another. Then he put his face in both hands and made a sound into them that might have been a laugh, and his shoulders shook, and Sasuke sat beside him under the blanket and let him.
 
@@ -202,7 +202,7 @@ Naruto nodded slowly, as if that settled something.
 
 He slept very little.
 
-At first light on the ninth he was at the kitchen table with a sheet of Hibiki's good paper and a stick of charcoal, drawing it out from memory before he lost any of it. The land on the left. The lines. The splits. Eleven marks. Seven rings, four dots. The mend. The pinned seam.
+At first light on the ninth he was at the kitchen table with a sheet of Hibiki's good paper and a stick of charcoal, drawing it out from memory before he lost any of it. The land on the left. The lines. The splits. Eleven marks. Seven rings, three dots, and the last ring. The mend. The pinned seam.
 
 Sakura came down with their daughter on her hip and stood behind him and watched him draw. She kept her silence. After a while she laid her free hand against his nape and left it there.
 

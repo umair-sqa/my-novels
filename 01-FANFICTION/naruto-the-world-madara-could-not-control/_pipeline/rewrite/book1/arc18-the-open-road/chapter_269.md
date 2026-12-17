@@ -18,7 +18,7 @@ Okabe was already on his stool by the post with the blue book on his knee and a 
 
 ---
 
-The Council had agreed to it on the twenty-sixth of September, seven hands to one, with the Rain envoy watching under her umbrella and saying nothing, as usual. The bargain line in Greenreach would be marked in stone, from the door to the far end, where Naruto said the silver trees stood. Kōgetsu would cut the stones, because Kōgetsu had the door.
+The Council had agreed to it on the twenty-sixth of September, seven hands to one, with the monk abstaining and the Rain envoy watching under her umbrella and saying nothing, as usual. The bargain line in Greenreach would be marked in stone, from the door to the far end, where Naruto said the silver trees stood. Kōgetsu would cut the stones, because Kōgetsu had the door.
 
 Each stone would carry the land's mark, because, as Gaara had put it, quietly, somebody's mark had to be on it, and it might as well be the mark of whoever had promised.
 
@@ -54,7 +54,7 @@ He'd been living on the far side for eleven days. He had built himself a hut at 
 
 "Morning," said Jūgo. He looked well. He looked, Kenzō thought, younger.
 
-The old bull lay stretched over the door, as usual. The calf lay sprawled on the old bull, more or less, sprawled over its foreleg with its legs in the air, asleep. Neither of them got up. Kenzō and the Purples had to walk round them to reach the trees.
+The old bull lay stretched over the door, as usual. The calf lay slumped over the old bull's foreleg with its hooves in the air, asleep. Neither of them got up. Kenzō and the Purples had to walk round them to reach the trees.
 
 The calf opened one eye as Kenzō went past, and closed it again.
 
@@ -100,7 +100,7 @@ The calf stared at him with its small new eyes. Then it lay down on the ninth st
 
 At the spring hollow the line turned in, round the pool and the mossy stones, and the bull was there.
 
-Kenzō hadn't heard it come. One moment the hollow was empty, and the next the old bull was standing on the far side of the pool, its legs in the water, chewing, watching them with its small old eyes. Kenzō felt the Purples go still behind him.
+Kenzō hadn't heard it come. One moment the hollow was empty, and the next the old bull was standing on the far side of the pool, its legs in the water, chewing, watching them with its slow dark eyes. Kenzō felt the Purples go still behind him.
 
 "Keep working," said Kakashi quietly, without turning round. "It's checking. That's all."
 
@@ -150,7 +150,7 @@ Sasuke sat down on the other end of the bench with his own cup. He didn't say an
 
 "It signed," said Kenzō.
 
-Sasuke almost smiled.
+Sasuke's mouth tugged up at one side.
 
 Then he went quiet again. His gaze stayed on the drill post, and on the empty air over it where the door opened. His left eye was open. Kenzō had learned to notice that.
 

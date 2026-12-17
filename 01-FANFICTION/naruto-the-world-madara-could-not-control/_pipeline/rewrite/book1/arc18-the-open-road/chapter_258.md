@@ -36,7 +36,7 @@ Naruto stood up slowly and looked down the yard. Air. Dust. A hen on the fence. 
 
 They talked in the kitchen, because it was going to rain and Sakura had said that if anyone tracked mud on her floor she'd break his legs and set them herself.
 
-Kakashi was already at the table. He'd come in on the sixth, Sasuke said, and had been sleeping in the bench-house loft and reading the clinic's books and drinking all the tea. He had one of the books open now, face down by his cup, and both his eyes, the old one and the new plain one, were half shut.
+Kakashi was already at the table. He'd come in on the sixth, Sasuke said, and had been sleeping in the bench-house loft and reading the clinic's books and drinking all the tea. He had one of the books open now, face down by his cup, and both his plain gray eyes were half shut.
 
 "Yo," he said.
 
@@ -138,7 +138,7 @@ Minato didn't answer for a long time. Naruto stood by the stove with the kettle 
 
 Minato turned to Naruto.
 
-Naruto put the kettle down. He thought about it honestly, because his father was looking at him with Kushina's patience, which was worse than anybody's anger. He thought about fifty people in the yard. He thought about Kurotsuchi's flag.
+Naruto put the kettle down. He thought about it honestly, because his father was looking at him with Kushina's long steady stare, which could shut a room up faster than shouting. He thought about fifty people in the yard. He thought about Kurotsuchi's flag.
 
 "He's right about the order," Naruto said. "Five first. But you tell them the minute we're back. The same night, before anybody sleeps. And you tell them you knew."
 

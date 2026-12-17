@@ -32,7 +32,7 @@ She said most things about Madara like that now, briskly, without looking up, wh
 
 She sat down across from him and pulled the bread board toward her own place.
 
-"He left you a note," she said. "He left me nothing. I've decided to be insulted about it."
+"He left you a note," she said. "He left me nothing. Next time he climbs this hill I'm hiding his boots."
 
 "He told me not to follow him."
 
@@ -164,7 +164,7 @@ He had perhaps minutes.
 
 He put his fingers into the seam and pushed.
 
-It gave. It was like pushing his hand through a curtain of warm water. His hand went through to the wrist, and something wet struck the back of it, and then again, and then many times, small cool taps.
+It gave. Warm water parted round his fingers. His hand went through to the wrist, and something wet struck the back of it, and then again, and then many times, small cool taps.
 
 Rain.
 

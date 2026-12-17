@@ -86,7 +86,7 @@ The bull was lying in front of the seam. It lay with its legs folded under it, a
 
 The others came through one by one behind him and stopped. Nobody spoke. Jūgo put a hand out and laid it flat on the bull's flank, and held it there.
 
-The huge head came round. The small old eyes found them. Then, with a groan of wood and a long hiss of breath, the bull got up.
+The huge head came round. The dark wet eyes, set deep in moss, found them and held. Then, with a groan of wood and a long hiss of breath, the bull got up.
 
 It took a long time to stand. Its front legs first, and the moss on its shoulders rocking, and the two little trees on its back swaying. Then its back legs. When it was up the five of them were standing in its shadow, and the sun hadn't risen high enough yet to get over it.
 
@@ -94,7 +94,7 @@ It took a long time to stand. Its front legs first, and the moss on its shoulder
 
 The bull put its head down and pushed him.
 
-There was no anger in it. It was the slow push a cow gives a calf that's standing in front of the gate. The broad flat front of its skull, between the horns, came down and pressed against Naruto's whole body, and he slid backward through the mud toward the seam with his heels digging trenches.
+It was the slow push a cow gives a calf that's standing in front of the gate. The broad flat front of its skull, between the horns, came down and pressed against Naruto's whole body, and he slid backward through the mud toward the seam with his heels digging trenches.
 
 He made a clone out of habit. It took the push and popped. He made ten. The bull walked through them as if they were grass.
 
@@ -176,7 +176,7 @@ He tried to. He reached for the place where he usually shut the door, and the do
 
 "Naruto!"
 
-Sasuke had him by the collar. Sasuke's face was inches away, bloodless, the left eye ringed and bright. Behind him the bull had lifted its head and was watching them both with its small old eyes, chewing, without any hurry at all.
+Sasuke had him by the collar. Sasuke's face was inches away, bloodless, the left eye ringed and bright. Behind him the bull had lifted its head and was watching them both with its dark eyes, chewing slowly, in no hurry of any kind.
 
 "Look at your hands," Sasuke said.
 
