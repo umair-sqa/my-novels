@@ -1,6 +1,6 @@
 # Chapter 53: Second Harvest
 
-*October. The second harvest, the land.*
+*October. The second harvest, Kōgetsu.*
 
 Toki had been told to arrive without warning, so he arrived without warning, and nobody on the land so much as looked up.
 

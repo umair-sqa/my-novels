@@ -1,6 +1,6 @@
 # Chapter 17: The Price
 
-*October. The land, the next morning.*
+*October. Kōgetsu, the next morning.*
 
 Sakura took his pulse before the sun was up, kneeling on the packed dirt floor of the stone hut with two fingers on his wrist and the lamp turned low.
 

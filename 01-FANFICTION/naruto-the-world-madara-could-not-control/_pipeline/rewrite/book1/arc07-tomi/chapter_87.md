@@ -40,7 +40,7 @@ Naruto stopped beside him. "That's not a book."
 
 Town names. Harbor debts. Mika's line, small. Saeko's dock, held. Stair House intakes by year. A column for barefoot checkers. A column for thralls who spoke with borrowed mouths. Then a wider block of carving, deeper, newer at the edges:
 
-*The land.*
+*Kōgetsu.*
 
 Every soul on it, priced. Mori. Okabe. Akane. Karin. Hisame. Suzu. Kenzō. Names he knew and names he had only seen on Okabe's bench pages. A sum at the bottom that made his vision swim. The Count had written his home as a ledger entry and set a number on the people who ate rice in his yard.
 

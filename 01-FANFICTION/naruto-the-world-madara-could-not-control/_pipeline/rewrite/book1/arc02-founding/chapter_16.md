@@ -1,6 +1,6 @@
 # Chapter 16: What He Asked
 
-*October. The land.*
+*October. Kōgetsu.*
 
 Gaara walked the last stretch, because he wanted to see the place before anyone told him what to think of it.
 

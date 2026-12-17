@@ -1,6 +1,6 @@
 # Chapter 164: Keeper
 
-*The land. April, year eleven.*
+*Kōgetsu. April, year eleven.*
 
 ---
 

@@ -19,7 +19,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 9. The Well (Book 2) | `arc09-the-well/` | 111 to 126 | done (Cursor drafts, Cursor review `reviews/arc09_review.md`, ChatGPT review `reviews/arc09_chatgpt.md`, Claude final pass) |
 | 10. Clause Nine (Book 2) | `arc10-clause-nine/` | 127 to 142 | done (Cursor first drafts, Claude final pass; reviewed by Cursor and ChatGPT, see reviews/arc10_review.md and reviews/arc10_chatgpt.md) |
 | 11. The Empty Circle (Book 2 ends) | `arc11-the-empty-circle/` | 143 to 160 | all 18 drafted (Cursor first drafts, Claude final pass, gate PASS); reviews next |
-| 12. Grown (Book 3 begins) | `arc12-grown/` | 161 to 174 | 161 to 167 drafted (Cursor first drafts, Claude final pass); 168 to 174 next |
+| 12. Grown (Book 3 begins) | `arc12-grown/` | 161 to 174 | 161 to 167 drafted (Cursor first drafts, Claude final pass); 170 to 174 Cursor drafts, gate PASS, final pass next; 168 and 169 with Gemini |
 
 ## Chapters
 
@@ -192,6 +192,11 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 165 | The Lids | Hotaru | `arc12-grown/chapter_165.md` |
 | 166 | Successor | Naruto | `arc12-grown/chapter_166.md` |
 | 167 | Bone Work | Kaito | `arc12-grown/chapter_167.md` |
+| 170 | The Healing | Sakura | `arc12-grown/chapter_170.md` |
+| 171 | First Light | Hotaru | `arc12-grown/chapter_171.md` |
+| 172 | Spotter | Akane | `arc12-grown/chapter_172.md` |
+| 173 | The Seat | Kenzō | `arc12-grown/chapter_173.md` |
+| 174 | Looking Back | Hotaru | `arc12-grown/chapter_174.md` |
 
 ## Inside each arc folder
 

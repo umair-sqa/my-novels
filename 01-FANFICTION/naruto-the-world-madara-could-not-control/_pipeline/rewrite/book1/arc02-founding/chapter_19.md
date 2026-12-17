@@ -1,6 +1,6 @@
 # Chapter 19: First Harvest
 
-*October. The land.*
+*October. Kōgetsu.*
 
 Kurama woke him on the road at noon.
 

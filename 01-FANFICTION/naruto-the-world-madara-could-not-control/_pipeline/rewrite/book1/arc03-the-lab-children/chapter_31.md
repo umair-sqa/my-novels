@@ -1,6 +1,6 @@
 # Chapter 31: Pebbles
 
-*The first days of January. The land.*
+*The first days of January. Kōgetsu.*
 
 "Ours," Kurogane said, before Sasuke could answer. "Grass hands cut it. Grass coin paid for it, coin we went without boots to save. Grass brushes put the paint on."
 

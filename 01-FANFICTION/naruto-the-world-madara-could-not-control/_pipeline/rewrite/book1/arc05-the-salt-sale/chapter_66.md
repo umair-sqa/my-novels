@@ -1,6 +1,6 @@
 # Chapter 66: Six Packets
 
-*Nobody's water, then the land's shingle. Late March.*
+*Nobody's water, then Kōgetsu's shingle. Late March.*
 
 ---
 

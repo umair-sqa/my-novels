@@ -1,6 +1,6 @@
 # Chapter 162: Drill
 
-*The land. March, year eleven.*
+*Kōgetsu. March, year eleven.*
 
 ---
 

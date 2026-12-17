@@ -1,6 +1,6 @@
 # Chapter 80: North
 
-*The land. Late May to early June.*
+*Kōgetsu. Late May to early June.*
 
 ---
 

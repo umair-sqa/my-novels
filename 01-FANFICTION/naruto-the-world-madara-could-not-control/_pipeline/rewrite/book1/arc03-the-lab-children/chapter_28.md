@@ -1,6 +1,6 @@
 # Chapter 28: The Second Price
 
-*Late December. The land, then the Land of Waterfalls.*
+*Late December. Kōgetsu, then the Land of Waterfalls.*
 
 The Taki courier wore a gray rain cape that hung to his ankles, and he dripped on the stable floor the whole time he waited. Sai drew him while he dripped. A narrow face, a cape the color of wet slate, a hand that kept hold of the message case until the keeper himself reached for it.
 

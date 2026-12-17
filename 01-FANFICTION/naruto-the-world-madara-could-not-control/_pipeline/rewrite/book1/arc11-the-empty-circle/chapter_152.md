@@ -1,6 +1,6 @@
 # Chapter 152: Strangers
 
-*Long house, the strip. October, year three.*
+*Long house, Kōgetsu. October, year three.*
 
 ---
 

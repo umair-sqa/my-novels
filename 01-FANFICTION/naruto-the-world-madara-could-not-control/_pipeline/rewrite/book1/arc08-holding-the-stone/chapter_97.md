@@ -1,6 +1,6 @@
 # Chapter 97: The Cold Store
 
-*The land. 6 July, year three.*
+*Kōgetsu. 6 July, year three.*
 
 ---
 

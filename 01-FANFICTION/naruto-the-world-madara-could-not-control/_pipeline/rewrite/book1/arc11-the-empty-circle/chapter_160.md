@@ -1,6 +1,6 @@
 # Chapter 160: Kaito
 
-*The strip, then far underground. Midwinter, year three.*
+*Kōgetsu, then far underground. Midwinter, year three.*
 
 ---
 

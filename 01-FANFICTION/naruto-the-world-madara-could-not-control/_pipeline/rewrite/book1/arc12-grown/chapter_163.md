@@ -1,6 +1,6 @@
 # Chapter 163: Five Judges
 
-*The land. April, year eleven.*
+*Kōgetsu. April, year eleven.*
 
 ---
 

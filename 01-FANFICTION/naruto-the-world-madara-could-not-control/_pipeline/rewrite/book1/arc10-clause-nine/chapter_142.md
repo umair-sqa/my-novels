@@ -1,6 +1,6 @@
 # Chapter 142: Points Up
 
-*The strip road and border stone. 2 September, year three.*
+*The Kōgetsu road and border stone. 2 September, year three.*
 
 ---
 

@@ -1,6 +1,6 @@
 # Chapter 131: Two Days
 
-*The land. 14 to 16 August, year three.*
+*Kōgetsu. 14 to 16 August, year three.*
 
 ---
 

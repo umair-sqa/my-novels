@@ -1,6 +1,6 @@
 # Chapter 69: The Trial
 
-*The land, the threshing floor. 15 to 16 April.*
+*Kōgetsu, the threshing floor. 15 to 16 April.*
 
 ---
 

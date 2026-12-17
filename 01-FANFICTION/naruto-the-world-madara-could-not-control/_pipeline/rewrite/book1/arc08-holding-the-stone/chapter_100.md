@@ -1,6 +1,6 @@
 # Chapter 100: White Eyes
 
-*The land. 16 July, year three.*
+*Kōgetsu. 16 July, year three.*
 
 ---
 

@@ -1,6 +1,6 @@
 # Chapter 50: The Field
 
-*Late April. The Iron pass, then the field below the land.*
+*Late April. The Iron pass, then the field below Kōgetsu.*
 
 Naruto ran for two days without stopping to sleep.
 

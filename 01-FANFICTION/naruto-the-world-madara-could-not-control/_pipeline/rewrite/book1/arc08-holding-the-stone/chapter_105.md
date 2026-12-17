@@ -1,6 +1,6 @@
 # Chapter 105: The Offer
 
-*The land, bench-house. 2 August, year three.*
+*Kōgetsu, bench-house. 2 August, year three.*
 
 ---
 

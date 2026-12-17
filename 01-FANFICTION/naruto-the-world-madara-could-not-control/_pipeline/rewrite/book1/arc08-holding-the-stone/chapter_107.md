@@ -1,6 +1,6 @@
 # Chapter 107: Forty Hands
 
-*The land, long house. 10 August, year three.*
+*Kōgetsu, long house. 10 August, year three.*
 
 ---
 

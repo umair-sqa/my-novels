@@ -1,6 +1,6 @@
 # Chapter 79: The Mark
 
-*The land. 7 May.*
+*Kōgetsu. 7 May.*
 
 ---
 

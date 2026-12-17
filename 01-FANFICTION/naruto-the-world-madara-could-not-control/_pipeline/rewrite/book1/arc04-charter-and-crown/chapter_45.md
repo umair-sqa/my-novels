@@ -1,6 +1,6 @@
 # Chapter 45: Two Reports
 
-*April. The toll-board shed, the land.*
+*April. The toll-board shed, Kōgetsu.*
 
 "A day's labor each," Ukai said. "On the common fields, under the field captain, before the barley's in."
 

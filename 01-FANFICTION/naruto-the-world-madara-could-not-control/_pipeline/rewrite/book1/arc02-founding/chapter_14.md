@@ -1,6 +1,6 @@
 # Chapter 14: Court of Borrowed Chairs
 
-*August. The land.*
+*August. Kōgetsu.*
 
 Every chair in the court belonged to somebody else, and they all had to go back by dark.
 

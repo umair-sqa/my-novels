@@ -1,6 +1,6 @@
 # Chapter 153: Same Hands
 
-*Drill yard, the strip. Late October, year three.*
+*Drill yard, Kōgetsu. Late October, year three.*
 
 ---
 

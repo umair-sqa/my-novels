@@ -1,6 +1,6 @@
 # Chapter 25: Akane
 
-*Late November. The land.*
+*Late November. Kōgetsu.*
 
 Akane touched the fork under the blanket every time the cart wheel hit a rut, and on that road there were a great many ruts.
 

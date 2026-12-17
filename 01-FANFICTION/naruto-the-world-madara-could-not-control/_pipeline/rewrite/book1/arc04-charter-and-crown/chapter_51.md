@@ -1,6 +1,6 @@
 # Chapter 51: The Court's Word
 
-*Late April. The land, then the field.*
+*Late April. Kōgetsu, then the field.*
 
 The knock came a little after midnight, and Tane was already awake, because babies kept their own hours and so did she.
 

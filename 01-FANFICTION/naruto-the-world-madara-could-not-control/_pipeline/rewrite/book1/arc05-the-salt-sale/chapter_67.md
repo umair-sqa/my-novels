@@ -1,6 +1,6 @@
 # Chapter 67: Counted
 
-*Mist's shingle, then the land's border stone. Late March into early April.*
+*Mist's shingle, then Kōgetsu's border stone. Late March into early April.*
 
 ---
 

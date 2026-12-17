@@ -1,6 +1,6 @@
 # Chapter 13: Two Days Out
 
-*July. The land.*
+*July. Kōgetsu.*
 
 Karin ran the last mile, because she wanted to be angry in person and walking would have taken the edge off it.
 

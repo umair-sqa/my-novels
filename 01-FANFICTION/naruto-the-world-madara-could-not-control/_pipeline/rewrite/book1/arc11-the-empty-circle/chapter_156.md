@@ -1,6 +1,6 @@
 # Chapter 156: Three People
 
-*The strip road and the stone. The next day.*
+*The Kōgetsu road and the stone. The next day.*
 
 ---
 

@@ -1,6 +1,6 @@
 # Chapter 40: The Envoy's Letters
 
-*February into March. The Taki road, the five villages, the treaty land.*
+*February into March. The Taki road, the five villages, Kōgetsu.*
 
 Sai and Sasuke ran him down at gray light on the second day, where the Taki road dropped to a ford under the first fall.
 

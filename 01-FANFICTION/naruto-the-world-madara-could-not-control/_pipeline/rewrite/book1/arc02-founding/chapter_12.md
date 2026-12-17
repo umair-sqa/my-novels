@@ -1,6 +1,6 @@
 # Chapter 12: White
 
-*June into July. The land.*
+*June into July. Kōgetsu.*
 
 The first thing Hibiki saw of the land was a sign.
 

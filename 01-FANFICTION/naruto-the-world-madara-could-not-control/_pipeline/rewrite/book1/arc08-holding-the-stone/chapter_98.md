@@ -1,6 +1,6 @@
 # Chapter 98: Toad Post
 
-*The land. 8 July, year three.*
+*Kōgetsu. 8 July, year three.*
 
 ---
 

@@ -1,6 +1,6 @@
 # Chapter 103: Sleepwalker
 
-*The land. Night of 28 July, year three.*
+*Kōgetsu. Night of 28 July, year three.*
 
 ---
 

@@ -1,6 +1,6 @@
 # Chapter 96: The Thread
 
-*The land. 2 to 4 July, year three.*
+*Kōgetsu. 2 to 4 July, year three.*
 
 ---
 

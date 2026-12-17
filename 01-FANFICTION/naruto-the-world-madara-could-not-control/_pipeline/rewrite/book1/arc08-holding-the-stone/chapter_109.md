@@ -1,6 +1,6 @@
 # Chapter 109: Night of Threads
 
-*The land. Night of 12 August into dawn of 13 August, year three.*
+*Kōgetsu. Night of 12 August into dawn of 13 August, year three.*
 
 ---
 

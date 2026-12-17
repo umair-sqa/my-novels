@@ -1,6 +1,6 @@
 # Chapter 104: Black
 
-*The land, practice yard. 1 August, year three.*
+*Kōgetsu, practice yard. 1 August, year three.*
 
 ---
 

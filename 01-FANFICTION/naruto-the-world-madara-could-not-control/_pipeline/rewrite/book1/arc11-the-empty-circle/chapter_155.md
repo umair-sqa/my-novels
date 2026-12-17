@@ -1,6 +1,6 @@
 # Chapter 155: Up
 
-*The strip, then the sky. November, the full moon, year three.*
+*Kōgetsu, then the sky. November, the full moon, year three.*
 
 ---
 

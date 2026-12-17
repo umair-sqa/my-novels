@@ -1,6 +1,6 @@
 # Chapter 158: First Snow
 
-*The strip. December, year three.*
+*Kōgetsu. December, year three.*
 
 ---
 

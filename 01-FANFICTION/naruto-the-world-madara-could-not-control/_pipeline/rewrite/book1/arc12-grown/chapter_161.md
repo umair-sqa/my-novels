@@ -1,6 +1,6 @@
 # Chapter 161: Envoy
 
-*The land. March, year eleven.*
+*Kōgetsu. March, year eleven.*
 
 ---
 

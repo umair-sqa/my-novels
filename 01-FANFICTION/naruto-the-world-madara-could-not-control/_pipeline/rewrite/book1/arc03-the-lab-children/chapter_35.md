@@ -1,6 +1,6 @@
 # Chapter 35: Three Days
 
-*Late January into February. The treaty land, and a beach on the Mist coast.*
+*Late January into February. Kōgetsu, and a beach on the Mist coast.*
 
 On the second night of the snow, the reading teacher's lamp went out early, and Akane noticed.
 

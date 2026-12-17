@@ -1,6 +1,6 @@
 # Chapter 68: Custody
 
-*The land, the threshing floor by the wells. 3 to 15 April.*
+*Kōgetsu, the threshing floor by the wells. 3 to 15 April.*
 
 ---
 

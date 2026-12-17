@@ -1,6 +1,6 @@
 # Chapter 30: Brother
 
-*The last nights of December. The land.*
+*The last nights of December. Kōgetsu.*
 
 Ren sat cross-legged at the end of Akane's cot and told her her own number.
 

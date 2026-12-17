@@ -1,6 +1,6 @@
 # Chapter 136: Eve
 
-*The land. 30 to 31 August, year three.*
+*Kōgetsu. 30 to 31 August, year three.*
 
 ---
 

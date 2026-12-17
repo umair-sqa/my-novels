@@ -1,6 +1,6 @@
 # Chapter 74: The Bite
 
-*The land. Night of 2 May to the small hours of 4 May.*
+*Kōgetsu. Night of 2 May to the small hours of 4 May.*
 
 ---
 

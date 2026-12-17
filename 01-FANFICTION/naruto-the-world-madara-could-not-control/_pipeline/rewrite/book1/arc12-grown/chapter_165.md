@@ -1,6 +1,6 @@
 # Chapter 165: The Lids
 
-*The land. May, year eleven.*
+*Kōgetsu. May, year eleven.*
 
 ---
 

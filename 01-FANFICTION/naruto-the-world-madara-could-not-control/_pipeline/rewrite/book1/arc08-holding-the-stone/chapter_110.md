@@ -1,6 +1,6 @@
 # Chapter 110: Forty-One
 
-*The land. 14 to 20 August, year three.*
+*Kōgetsu. 14 to 20 August, year three.*
 
 ---
 

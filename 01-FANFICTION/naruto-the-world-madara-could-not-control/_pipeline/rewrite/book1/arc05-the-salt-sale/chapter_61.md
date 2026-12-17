@@ -1,6 +1,6 @@
 # Chapter 61: High Water
 
-*Early March. The land.*
+*Early March. Kōgetsu.*
 
 The Cloud inspectors were due on the twentieth. They walked in on the fourth, before breakfast, with frost still on their sandals.
 

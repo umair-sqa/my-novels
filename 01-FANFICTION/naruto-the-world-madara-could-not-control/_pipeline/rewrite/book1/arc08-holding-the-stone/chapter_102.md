@@ -1,6 +1,6 @@
 # Chapter 102: The Well
 
-*The land, behind the bench-house. Night of 24 July, year three.*
+*Kōgetsu, behind the bench-house. Night of 24 July, year three.*
 
 ---
 

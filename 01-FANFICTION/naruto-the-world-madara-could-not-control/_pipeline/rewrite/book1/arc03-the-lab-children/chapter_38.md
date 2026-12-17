@@ -1,6 +1,6 @@
 # Chapter 38: Citizens
 
-*February. The treaty land.*
+*February. Kōgetsu.*
 
 Two days the five judges had sat behind the inn's closed door, and Shun was the one awake when the three came.
 

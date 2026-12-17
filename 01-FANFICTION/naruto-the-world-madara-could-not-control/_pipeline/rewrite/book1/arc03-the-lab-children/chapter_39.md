@@ -1,6 +1,6 @@
 # Chapter 39: The Founder's Terms
 
-*February. The treaty land.*
+*February. Kōgetsu.*
 
 The schoolroom was a lean-to off the back of the inn, and its lamp was still lit.
 

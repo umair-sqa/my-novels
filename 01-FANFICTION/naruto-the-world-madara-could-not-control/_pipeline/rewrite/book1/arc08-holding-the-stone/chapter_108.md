@@ -1,6 +1,6 @@
 # Chapter 108: At the Stone
 
-*The land, border stone. 12 August, year three.*
+*Kōgetsu, border stone. 12 August, year three.*
 
 ---
 

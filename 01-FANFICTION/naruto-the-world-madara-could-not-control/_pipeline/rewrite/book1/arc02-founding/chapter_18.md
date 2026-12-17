@@ -1,6 +1,6 @@
 # Chapter 18: Mikoto's Face
 
-*October. The land, the same hour.*
+*October. Kōgetsu, the same hour.*
 
 The road ran north out of the river, straight through the falls and the statues and the hills behind them, and nobody else on the field could see it.
 

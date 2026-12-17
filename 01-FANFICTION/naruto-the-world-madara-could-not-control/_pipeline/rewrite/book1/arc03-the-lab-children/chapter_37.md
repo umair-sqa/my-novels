@@ -1,6 +1,6 @@
 # Chapter 37: Who Protects Us From You
 
-*February. The treaty land.*
+*February. Kōgetsu.*
 
 Mizuchi stood up with his papers, and the stable went quiet for Kiri.
 

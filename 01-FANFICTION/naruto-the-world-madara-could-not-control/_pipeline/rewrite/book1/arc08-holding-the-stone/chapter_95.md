@@ -1,6 +1,6 @@
 # Chapter 95: Heir's Morning
 
-*The land. 1 July, year three.*
+*Kōgetsu. 1 July, year three.*
 
 ---
 

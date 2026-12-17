@@ -1,6 +1,6 @@
 # Chapter 99: Minato's Eyes
 
-*The land. 12 July, year three.*
+*Kōgetsu. 12 July, year three.*
 
 ---
 

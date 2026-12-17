@@ -1,6 +1,6 @@
 # Chapter 27: Winter Stores
 
-*December. The land.*
+*December. Kōgetsu.*
 
 The cold came down off the northern hills in a single night and stayed.
 

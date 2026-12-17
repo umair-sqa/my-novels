@@ -1,6 +1,6 @@
 # Chapter 71: The Border Stone
 
-*The land, the east boundary. Night of 28 April.*
+*Kōgetsu, the east boundary. Night of 28 April.*
 
 ---
 

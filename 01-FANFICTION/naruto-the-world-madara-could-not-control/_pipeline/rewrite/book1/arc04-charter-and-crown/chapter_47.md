@@ -1,6 +1,6 @@
 # Chapter 47: Inspection
 
-*April. The treaty land.*
+*April. Kōgetsu.*
 
 Darui had been told to count everything, so he started with the goats.
 

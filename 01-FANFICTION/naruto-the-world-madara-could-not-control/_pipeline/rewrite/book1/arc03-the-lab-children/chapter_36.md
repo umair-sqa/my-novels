@@ -1,6 +1,6 @@
 # Chapter 36: Claims
 
-*February. The treaty land.*
+*February. Kōgetsu.*
 
 Mori Tetsu kept the docket, and the docket for the children's case filled up in four days.
 

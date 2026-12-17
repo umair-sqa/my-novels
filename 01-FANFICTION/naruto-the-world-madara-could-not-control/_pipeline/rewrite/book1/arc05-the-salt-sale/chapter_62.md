@@ -1,6 +1,6 @@
 # Chapter 62: The Invitation
 
-*March. The Rain border, the land, Konoha.*
+*March. The Rain border, Kōgetsu, Konoha.*
 
 The border post was one stone hut built onto the middle of a footbridge, with a gorge underneath that went down into cloud. Sasuke heard the river at the bottom long before he saw the hut.
 

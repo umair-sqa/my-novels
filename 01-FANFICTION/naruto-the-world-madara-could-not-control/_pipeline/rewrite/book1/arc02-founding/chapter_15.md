@@ -1,6 +1,6 @@
 # Chapter 15: The Stone
 
-*September. The land.*
+*September. Kōgetsu.*
 
 Naruto ate breakfast on the step every morning, with two bowls.
 

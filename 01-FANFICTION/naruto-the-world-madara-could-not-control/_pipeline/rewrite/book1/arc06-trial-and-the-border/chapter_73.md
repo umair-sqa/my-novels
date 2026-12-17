@@ -1,6 +1,6 @@
 # Chapter 73: What They Carry
 
-*The land, the border stone and the clinic. 29 April to 2 May.*
+*Kōgetsu, the border stone and the clinic. 29 April to 2 May.*
 
 ---
 

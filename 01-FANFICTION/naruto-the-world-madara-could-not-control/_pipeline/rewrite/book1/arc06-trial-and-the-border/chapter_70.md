@@ -1,6 +1,6 @@
 # Chapter 70: Old Enough
 
-*The land, the clinic and the bench-house. 24 to 27 April.*
+*Kōgetsu, the clinic and the bench-house. 24 to 27 April.*
 
 ---
 
