@@ -32,7 +32,7 @@ Natsu thought about that, and wrote *ten* on the slate.
 
 ---
 
-Kirie came in with her scarf wound to the chin and her book under her arm, her burned hand inside her sleeve as always. She set a bundle of copied sheets on the table.
+Late that morning, with thaw mud on her boots, Kirie came into the bench-house with her scarf wound to the chin and her book under her arm, her burned hand inside her sleeve as always. She set a bundle of copied sheets on the table.
 
 "Every collar I could copy without touching the stone," she said. "East wells, north well, the one behind the bench-house. The new cuts are the same hand as before. The east well was hard. Water has started to fill the lower strokes."
 

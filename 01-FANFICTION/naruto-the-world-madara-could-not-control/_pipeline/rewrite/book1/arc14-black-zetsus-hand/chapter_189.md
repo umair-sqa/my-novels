@@ -226,7 +226,7 @@ Naruto tightened the last strap.
 
 "And nobody goes down alone," he added. "Find a broken seal, you yell for help. Don't try to be clever."
 
-A White nodded and ran toward the eastern lane.
+A White turned and ran toward the eastern lane.
 
 Sasuke turned back to Natsu. "You have the measurements?"
 

@@ -38,7 +38,7 @@ The clinic door opened. A White stepped in with sleet melting on his shoulders.
 
 ---
 
-The boy came in on a wooden stretcher.
+Late that morning, with sleet striking the windows, the boy came in on a wooden stretcher.
 
 He was small, perhaps nine, with dark hair stuck to his forehead and a wool coat buttoned wrong across his chest. His eyes were open. They moved with the swing of the stretcher, following the ceiling beams as the riders carried him in.
 

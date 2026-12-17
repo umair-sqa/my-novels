@@ -214,7 +214,7 @@ Akane followed them out.
 
 ---
 
-Haruka sat on the long-house porch with a blanket tucked over her knees and a cup steaming on the boards beside her. Snow had drifted along the porch edge and left a strip of bare wood under the roof.
+Later that morning, Haruka sat on the long-house porch with a blanket tucked over her knees and a cup steaming on the boards beside her. Snow had drifted along the porch edge and left a strip of bare wood under the roof.
 
 Her face turned toward the steps before Akane reached them.
 

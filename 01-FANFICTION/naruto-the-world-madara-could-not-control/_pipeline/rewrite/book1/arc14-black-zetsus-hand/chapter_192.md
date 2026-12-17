@@ -136,7 +136,7 @@ Kirie followed Masu inside.
 
 ---
 
-The workroom smelled of old timber and lamp oil.
+By late morning the wind pressed at the narrow window of the workroom beside the cold store. The air smelled of old timber and lamp oil.
 
 A narrow window faced the yard, and the bench under it was scored from years of repairs. Masu had already laid three bars across the wood and was coiling the last of the rope.
 

@@ -384,7 +384,7 @@ Akane watched the Whites finish.
 
 Haruka turned her face toward the yard.
 
-"He hated loose ends. If a family moved, he wanted the new address. If a child died, he wanted the name crossed through. If a ship sank, he wanted the chain accounted for."
+"He left no loose ends. If a family moved, he entered the new address. If a child died, he had the name crossed through. If a ship sank, he had the chain accounted for."
 
 "Why?"
 

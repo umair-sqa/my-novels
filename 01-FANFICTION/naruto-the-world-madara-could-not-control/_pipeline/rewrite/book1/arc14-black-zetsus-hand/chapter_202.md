@@ -68,7 +68,7 @@ Homura's mouth thinned. "And if it worsens?"
 
 ---
 
-Naruto ran home.
+Out of the gate in the rain, Naruto ran home.
 
 He had never liked horses and horses had never liked him, so he took the north road on foot at a pace that had the gate guards shading their eyes to follow him, and was across the border stones before the mud on his sandals had time to dry. The ditches by the road were full and talking. Somewhere a frog had started early.
 

@@ -34,7 +34,7 @@ Kenzō's eyes went to the long-house well, twenty paces off across the mud. Its 
 
 ---
 
-Inside the shed, a lamp was lit. Kaito had not gone to bed. Through the open hand's width of the door she could see him sitting on his cot with his boots on and his sleeves rolled to the elbow. Masu's guards were buckled on both forearms. He was looking at the floor.
+That night, rain drummed on the woodshed roof, and a lamp burned beside Kaito's cot. Kaito had not gone to bed. Through the open hand's width of the door she could see him sitting on his cot with his boots on and his sleeves rolled to the elbow. Masu's guards were buckled on both forearms. He was looking at the floor.
 
 "Kaito."
 

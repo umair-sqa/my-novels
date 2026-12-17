@@ -188,7 +188,7 @@ Kurotsuchi broke the silence.
 
 She laid one finger on the map.
 
-"That's exactly why I can't accept it. A man who can open any wall can't be checked by the people behind it. We can't review his choices after the fact. We can't send a guard to stop him at a border. And we can't build a commission on the hope that he'll always agree with us."
+"That's exactly why I can't accept it. A man who can open any wall can't be checked by the people behind it. We can't review his choices after the fact. We can't send a guard to stop him at a border. And we can't build a commission on the assumption that he'll always agree with us."
 
 Naruto leaned forward. "Nobody's asking you to build it around him."
 
