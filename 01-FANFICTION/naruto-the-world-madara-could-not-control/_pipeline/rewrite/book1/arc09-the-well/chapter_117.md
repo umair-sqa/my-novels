@@ -12,9 +12,9 @@ The left eye gave her only a smear of gray. The right took edges when the light 
 
 Three sets of boots on the mid stair. Soft soles. Leaf weight. One heavy, one light, one that tried not to exist and failed.
 
-She had heard that last gait before, years ago, in a compound yard under summer cicadas. Fugaku's boy. Grown into the walk, still putting the same hard strike into the heel.
+She had heard that last gait before, years ago, in a compound yard under summer cicadas. The clan head's younger son. Grown into the walk, still putting the same hard strike into the heel.
 
-"You walk like Fugaku's boy," she said, without turning her head.
+The words she had just thrown at him hung in the cold between them. She did not take them back.
 
 The steps stopped.
 

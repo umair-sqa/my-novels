@@ -152,7 +152,7 @@ She was twelve at most, hair braided in the three twists Stair House required, l
 
 "Kirie," the girl said.
 
-Toma's boot slipped. He caught himself on the hook. Naruto's head snapped between them. Sasuke's eye opened a fraction wider and then narrowed again.
+Toma's boot slipped. He caught himself on the hook. Naruto's head snapped between them. Sasuke cracked his left eye wider, then shut it hard.
 
 Kirie halted. The hitch in her hand pulsed once, pleased. "You have my name."
 

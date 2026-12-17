@@ -20,7 +20,7 @@ Naruto grinned once, tight. "Race you."
 
 "Quiet race. Fine."
 
-They crossed the black rock to the shaft stair. The ring wall rose around them, moon-pale at the rim. Carved dates caught starlight in shallow cuts. Naruto did not read them. Sasuke's eye opened a slit and shut again, blood already ready at the corner.
+They crossed the black rock to the shaft stair. The ring wall rose around them, moon-pale at the rim. Carved dates caught starlight in shallow cuts. Naruto did not read them. Sasuke cracked his left eye to a slit and shut it, blood already ready at the corner.
 
 Wind from the open sky pushed at their backs, then died as they stepped under the shaft lip. The Well's heart was a throat of stone. Rope marks scored the first posts where sledges and lamp poles had rubbed for years. Naruto put his palm on the rail and felt cold grit. Condensation beaded on the inner face of the rim and dropped past them into dark with soft ticks.
 
@@ -58,7 +58,7 @@ On a fifth landing a brass bell hung over a tally desk, twin to the one in Tōmi
 
 "I'm starting."
 
-A side door stood ajar on that landing. Inside, ink pots sat capped in a row and a drying rack held pages stamped with empty circles. Naruto leaned in far enough to read one heading: *land nights*. Dates marched under it in a hand he did not know. Sasuke's eye opened a hair, then shut.
+A side door stood ajar on that landing. Inside, ink pots sat capped in a row and a drying rack held pages stamped with empty circles. Naruto leaned in far enough to read one heading: *land nights*. Dates marched under it in a hand he did not know. Sasuke cracked his left eye a hair, then shut it.
 
 "Not the great one," Sasuke said. "Copy work."
 
