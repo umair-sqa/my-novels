@@ -48,7 +48,7 @@ The print showed no blood and no drag mark. A walk with balance left in it.
 
 "Why. The ice already knows we're loud."
 
-"The ice isn't what worries me."
+"The ice isn't the part that walks."
 
 Naruto stood. He put himself at Toma's shoulder and reached for the trace again. Toma shifted away and kept the rope.
 
@@ -268,4 +268,4 @@ A tune. Low. One note held and then another, the same river of sound he had hear
 
 He set his palm flat to the ice.
 
-At night the ice under the tent hummed, the same tune the sleepwalkers hummed on the quay.
+The plate answered through skin and bone, note after note, sleepwalker music climbing from the white into his hand.

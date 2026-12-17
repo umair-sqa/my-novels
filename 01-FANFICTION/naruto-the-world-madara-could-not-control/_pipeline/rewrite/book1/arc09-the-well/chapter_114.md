@@ -1,6 +1,6 @@
 # Chapter 114: The Ring
 
-*The Well beyond the ice. 15 July, year three.*
+*Black rock ring above the ice. 15 July, year three.*
 
 ---
 
@@ -64,7 +64,7 @@ Naruto muttered, "I want off that menu."
 
 They climbed the terrace path in the open. Boots on black stone. Wind in the shaft.
 
-Somewhere below, water moved with a slow thick sound foreign to ordinary wells. Sasuke's Rinnegan read the drop and the holding wire wound through it and set both aside for later.
+Somewhere below, water moved with a slow thick sound foreign to ordinary wells. Sasuke's Rinne Sharingan read the drop and the holding wire wound through it and set both aside for later.
 
 A boy with a lamp stepped aside to let them pass and tipped his pole in the house nod. Kirie returned it. Toma's free hand hovered at her elbow and never quite settled.
 
@@ -90,13 +90,15 @@ Naruto climbed up beside him and peered. "Looks like chicken scratch with a dipl
 
 "Moon calendar," Sasuke said. "Nights counted. Held nights marked heavier."
 
-Kirie came to the curb without climbing. Her branded hand rose a finger-width and the script seemed to lean toward her, or his eye lied. Toma stayed on the terrace below, hook ready, face tipped up toward a rim that might fall.
+Kirie came to the curb without climbing. Her branded hand rose a finger-width and the script seemed to lean toward her, or his eye lied. Toma stayed on the terrace below, hook ready, face tipped up toward a rim that might fall. Grit skated along the curb under his glove. He brushed it aside and kept reading the next band.
 
 Sasuke walked the curve.
 
 Each band held a sequence. Full moon. Thin moon. Dark.
 
-Then numbers running down toward a single night written deeper than the rest, the grooves black with old oil or old blood or both. He found the same deep night again ten paces on. Again after that. The whole rim was a chorus of countdowns aimed at one date.
+Then numbers running down toward a single night written deeper than the rest, the grooves black with old oil or old blood or both. He found the same deep night again ten paces on. Again after that.
+
+He matched the deep cut against the next band with a finger held just off the stone, not touching, and the grooves agreed. The whole rim was a chorus of countdowns aimed at one date.
 
 His mouth went dry. He kept walking.
 
@@ -122,7 +124,7 @@ The elder's gaze flicked to Kirie. "Does your escort speak for you."
 
 "They walk because I walk," Kirie said. "The Voice wanted me home. Home includes the rim."
 
-A pause the wind filled. The elder lowered the hand a fraction.
+Wind filled the space between them. The elder lowered the hand a fraction.
 
 "Read, then," the elder said. "Reading is also a kind of holding."
 
@@ -146,13 +148,13 @@ Naruto whistled low. "So the whole building is a clock."
 
 Below them on a middle terrace a line of children practiced raising small palms toward the shaft while a thin woman tapped a whalebone pointer on stone. Stair House manners under an open sky. Kirie watched for three breaths and then turned her face away, mild again, weather settling over a lesson.
 
-Toma saw that turn. His shoulders climbed. He said nothing. His knuckles whitened on the hook.
+Toma saw that turn. His shoulders climbed. He said nothing. His grip locked on the hook until the wood creaked.
 
 Sasuke kept his eyes on the carved night and forced his feet to finish the circuit. Heat rose in his chest and pushed him toward the shaft mouth, toward fire, toward whatever waited at the bottom. He held the heat down.
 
 Haruka was below. The great ledger was below. The date on the rim said they were already late in the only measure that mattered.
 
-He stopped at a section where five lines met in a star of grooves around the deep night. His glove hovered. He kept from touching. The Rinnegan read the count down to days he could hold in one hand.
+He stopped at a section where five lines met in a star of grooves around the deep night. His glove hovered. He kept from touching. The Rinne Sharingan read the count down to days he could hold in one hand.
 
 A flake of old oil clung to his glove tip from a groove he had brushed. He rubbed it off on his cloak and left a dark smear. The smear smelled faintly of fish lamp and iron.
 
@@ -168,7 +170,7 @@ Kirie spoke from the terrace, voice soft enough that only the rim carried it up.
 
 "On the land the marked palms will light," she said. "Here the shaft will sing louder."
 
-Sasuke's head snapped toward her. "You knew the date."
+Sasuke turned on her hard. "You knew the date."
 
 "I knew a finish waited," she said. "The rim writes which night. My brand only pulls."
 
@@ -186,18 +188,14 @@ Naruto's grin had gone thin. "So we came to a calendar that wants us late."
 
 On the far side an open stair led down into the upper terraces toward houses with ink-stained steps and closed doors. People watched from those doors in silence. A bell somewhere lower in the bowl struck once, bronze and slow, and the children on the practice terrace raised their palms together on the note.
 
-Sasuke stood on the rim a breath longer and let his eye finish one more pass of the nearest band. The deep night sat under his glove. The count under it was short enough to make his teeth itch.
+Sasuke stood on the rim a breath longer and let his eye finish one more pass of the nearest band. The deep night sat under his glove. The count under it was short enough to make his teeth itch. He checked the numbers twice, then a third time, hunting for a band that aimed somewhere else and finding none.
 
-He dropped back to the terrace beside Kirie and Toma. Naruto landed after him with a grunt.
+He dropped back to the terrace beside Kirie and Toma. Naruto landed after him with a grunt. Grit from the rim stuck to Sasuke's glove; he brushed it off on his cloak and left a dark smear that smelled of lamp oil.
 
 "Well?" Naruto said.
 
-Sasuke tipped his chin at the carved stone circling the sky. His eye still streamed. He wiped it with his sleeve and left a red streak on the cloth.
+Sasuke tipped his chin at the carved stone. His eye still streamed. He wiped it with his sleeve and left a red streak on the cloth.
 
-Around them the Well held its quiet: terraces, lamps, shaft, rim. A cook fire popped. A lamp child shifted a pole. Wind moved through the open circle and down the shaft with a sound that wanted a name and would not get one from him.
+A cook fire popped on the terrace below. Toma's hand found Kirie's sleeve and stayed there. Kirie let him. Her branded palm stayed open toward the shaft, and Sasuke put his body half a step between that palm and the nearest doorway.
 
-The moon was a pale coin even in day, thin and waiting. Sasuke's learned eye kept dragging back to the grooves, to the deep night written again and again until the rock itself seemed to lean toward it.
-
-Toma's hand found Kirie's sleeve and stayed there. Kirie let him. Her branded palm stayed open toward the shaft, mild in the house manner, and Sasuke put his body half a step between that palm and the nearest elder without making a speech about it.
-
-"Every line on the rim counts down to the same night," he said. "And it is not far off."
+"Same night on every band," Sasuke said. "Close enough to taste."
