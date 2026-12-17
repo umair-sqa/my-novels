@@ -16,7 +16,7 @@ Two.
 
 "It's alive."
 
-"It's alive," Tane agreed. She didn't sound surprised. She'd grown up on a hill farm in the Land of Hot Water, Sakura had learned, and had pulled lambs out of ewes in the snow since she was nine, and very little surprised her. "So's the one by the pool. One beat in two minutes. The little brown one by the stones, I couldn't find anything."
+"It's alive," Tane agreed. She didn't sound surprised. She'd been a midwife in Grass before the war, and had pulled babies into the world in barns and ditches and once in a snowdrift, and very little surprised her. "So's the one by the pool. One beat in two minutes. The little brown one by the stones, I couldn't find anything."
 
 Sakura straightened up on her knees and turned to the plain.
 
