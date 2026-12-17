@@ -2,7 +2,7 @@
 
 *June into July. Kōgetsu.*
 
-The first thing Hibiki saw of the land was a sign.
+Late on a June morning, with the heat already shaking off the old road, the first thing Hibiki saw of the land was a sign.
 
 It stood by the side of the old road where it crossed a dry riverbed, tall as two men, painted a long time ago and mostly peeled since. Under the peeling there were prices. She worked them out while the carts creaked past. An ox cart cost four. A man walking cost one. A pig cost two, which seemed unfair to the man.
 
@@ -46,7 +46,7 @@ Hibiki watched Sasuke watch the road until it was empty. Then she went and found
 
 ---
 
-The first week, everybody fought.
+The first week, in long June days that stayed light until late, everybody fought.
 
 It started with string. Sasuke spent the whole first afternoon walking up and down the riverbank with a ball of it and a sharp stick, pegging out rows. Straight rows, wide lanes, every tent where someone in the inn's one upstairs window could see it. He worked fast and he didn't ask anyone, and when he finished it looked very neat.
 
@@ -78,11 +78,11 @@ Except Sasuke. In the morning Hibiki found him sitting in the inn's upstairs win
 
 ---
 
-The well took four days.
+The well took four days of digging under a hard white sun.
 
 It was full of silt to halfway, hard and gray. Eleven people dug in turns while everybody else carried the buckets of muck away. Hibiki carried buckets until her arms shook. On the fourth day the water came up brown, then gray, then clear, and Kaji's mother took the first cup. She sipped, made a face, announced that it tasted of rust, and drank the rest. Everybody cheered.
 
-More people came. Every few days a new group walked down the old road past the sign. Rain families. Waterfall fishermen who had lost their river. Some ronin from Iron, who stood around looking suspicious of everything. Children nobody knew, brought by grown ups who weren't their parents.
+More people came as June turned into July. Every few days a new group walked down the old road past the sign. Rain families. Waterfall fishermen who had lost their river. Some ronin from Iron, who stood around looking suspicious of everything. Children nobody knew, brought by grown ups who weren't their parents.
 
 Hibiki met every one of them at the sign.
 
@@ -108,7 +108,7 @@ So now Hibiki had a list too, and a stub of pencil, and a job.
 
 ---
 
-The dawn yard started in the fifth week.
+The dawn yard started in the fifth week, in the cool gray hour before the July heat.
 
 Sasuke stood on the flat stretch past the stable, near the riverbed, when the sky was going pale, and he said anyone could come, and on the first morning sixty people did.
 
@@ -136,7 +136,7 @@ Hibiki stared at the two grains for a long time.
 
 ---
 
-The hires came in the sixth week, because clause eight said the land could hire and the villages wanted it to.
+The hires came in the sixth week, when the tents already ran in rows past the stable, because clause eight said the land could hire and the villages wanted it to.
 
 A thin Leaf chūnin with ink on his fingers, who taught reading in the afternoons. A quiet woman from Mist with a sealing kit, who walked the edges of the land every day and wrote things down. Sasuke nailed their contracts to the old sign, right over the prices, where anyone could read them.
 
@@ -160,7 +160,7 @@ Kurogane's smile got a little warmer. It was the smile grown ups gave her when s
 
 ---
 
-That night Hibiki couldn't sleep.
+That night was warm and still, and Hibiki couldn't sleep.
 
 She got up and went to the edge of the Grass tents to look at the stars, and she saw the fires instead. Three of them, far apart. The Leaf chūnin sat by one at the east edge with a book in his lap. He never turned a page.
 

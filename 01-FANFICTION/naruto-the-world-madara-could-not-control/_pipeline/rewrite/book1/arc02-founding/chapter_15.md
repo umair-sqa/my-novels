@@ -2,7 +2,7 @@
 
 *September. Kōgetsu.*
 
-Naruto ate breakfast on the step every morning, with two bowls.
+Naruto ate breakfast on the step every morning, with two bowls, while the first cool mornings of September came down off the hills.
 
 The step belonged to a stone hut by the second well. Kaji had walled it in three days, with one small window up high and a door that locked from the outside. Yamato sat on an upturned crate beside the door with his arms folded and his eyes half shut, and he looked asleep, and he never was.
 
@@ -58,7 +58,7 @@ Naruto sat very still on the step for a while after that.
 
 ---
 
-The envoys came on the tenth day to argue about what Obito was owed, and they argued under Jūgo's sail, because there was nowhere else with shade.
+The envoys came on the tenth day, under a clear sky with the summer heat finally going out of it, to argue about what Obito was owed, and they argued under Jūgo's sail, because there was nowhere else with shade.
 
 There were five of them, one for each village. The Sand envoy was a tired woman who had clearly been sent because she was patient. The Mist envoy kept her hands folded in her sleeves. The Stone envoy was young and very stiff about it.
 
@@ -114,7 +114,7 @@ Sasuke straightened up. For a second his face was doing something complicated, a
 
 ---
 
-The headaches started in the second week.
+The headaches started in the second week, when the nights had turned cool enough for blankets.
 
 Naruto heard them before he saw them. A sound through the hut wall at night, a breath pulled in hard through the teeth and held. In the morning Obito's face was gray, and he kept his eye shut against the light from the high window.
 
@@ -204,7 +204,7 @@ Kakashi sat very still. His other eye closed.
 
 ---
 
-Naruto woke on the step in the middle of the night with somebody saying his name.
+Naruto woke on the step in the cold middle of the night, with dew on his sleeve and somebody saying his name.
 
 It was coming through the door, quiet and steady.
 

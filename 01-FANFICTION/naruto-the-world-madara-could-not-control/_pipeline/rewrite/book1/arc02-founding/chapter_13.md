@@ -2,7 +2,7 @@
 
 *July. Kōgetsu.*
 
-Karin ran the last mile, because she wanted to be angry in person and walking would have taken the edge off it.
+Karin ran the last mile in the July noon heat, because she wanted to be angry in person and walking would have taken the edge off it.
 
 She came over the rise with her pack bouncing and her glasses fogged, and the first thing she saw was a white board by the road, blank as a new page. The second thing she saw was Sasuke standing in front of it with a sack of rice and two hundred people behind him.
 
@@ -70,7 +70,7 @@ The girl gave one short nod. "Hibiki," she said, and went back to the well.
 
 ---
 
-Jūgo asked if he could fix the stable roof.
+A few days later, on a hot clear morning, Jūgo asked if he could fix the stable roof.
 
 He asked it standing in front of Sasuke with his big hands folded, like a boy asking to borrow a book. Sasuke said yes. It took Jūgo nine days, working on his own and starting before the sun was up, because he said the children stared at him less in the dark.
 
@@ -156,7 +156,7 @@ The Grass boy with the healed shin was the first one through it. He knocked.
 
 ---
 
-She felt it before she saw it, that evening, walking back toward the tents.
+She felt it before she saw it, that evening, walking back toward the tents while the light went orange over the riverbed.
 
 Attention. Steady and cool, from the edge of the Grass camp. When she turned her head, Kurogane was sitting outside his tent with a whetstone and a short sword, and his eyes came off her a moment too late.
 
@@ -168,7 +168,7 @@ She kept walking, and she didn't look back, and she felt him watching her until 
 
 ---
 
-Naruto's letter came in her seventh week, written in pencil across a Leaf requisition sheet, upside down to the printing.
+Naruto's letter came in her seventh week, on a gray morning that smelled of rain, written in pencil across a Leaf requisition sheet, upside down to the printing.
 
 *Couldn't come last week, sorry!! Granny caught me at the gate and now there's a desk with my name on it. She says it's a temporary desk. She said it scary. I'll be there next week, promise. Save me rice. The eating kind. Keep the throwing kind.*
 
@@ -186,7 +186,7 @@ That same week he decided the land needed a court.
 
 Mifune had offered two magistrates from Iron, on loan for a season, neutral, to sit until the land could train its own. Someone had to go and fetch them from the border post. Three days east, three days back.
 
-They left at dawn. Sasuke and the three of them, walking the old road east with packs on, past the white board with its two contracts nailed to it.
+They left at dawn, with mist still lying in the riverbed. Sasuke and the three of them, walking the old road east with packs on, past the white board with its two contracts nailed to it.
 
 Karin was reaching as she walked. She always did on a road, out of habit, counting what came and went. The camp fell away behind them, two hundred small lights shrinking. The riverbed. The scrub. The edge of the land, where the surveyors' stakes stood in the dirt with ribbons tied to them.
 

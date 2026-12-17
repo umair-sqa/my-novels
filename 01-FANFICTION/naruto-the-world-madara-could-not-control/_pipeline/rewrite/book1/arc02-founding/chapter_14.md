@@ -2,7 +2,7 @@
 
 *August. Kōgetsu.*
 
-Every chair in the court belonged to somebody else, and they all had to go back by dark.
+In the shade of Jūgo's sail, on a hot August morning, every chair in the court belonged to somebody else, and they all had to go back by dark.
 
 Sasuke sat on a three-legged milking stool from a Rain tent. The two magistrates from Iron had a bench lent by the Grass carpenter, Kaji, who had built it in an afternoon and kept walking past to see whether it was holding.
 
@@ -110,13 +110,19 @@ Across the bench, the younger of the two Iron men let his face do something, sma
 
 Kaji brought nails. The record went up on the white board under the two contracts, and people came by all evening to read it, some of them twice. Everything else on that board had arrived from outside. This was the land's own hand.
 
-The chairs all went back before dark. Kaji counted his bench home himself.
+Near sunset Kenzō came back from the stable with a pot of red paint, the same red the old toll keeper had used for his prices. He asked nobody. He stood on Kaji's bench and brushed one word across the top of the white board, in letters as tall as his hand: Kōgetsu.
+
+Sasuke read it from the well. "Crimson moon," he said.
+
+"The last night of the war," Kenzō said. "Everyone on the road saw it hang red over the hills until morning." He stepped down and wiped the brush on the grass. "A place should have a name before strangers give it one."
+
+The chairs all went back before dark, as the sun dropped behind the western hills. Kaji counted his bench home himself.
 
 After dark the children of both camps argued at the rope over which camp had come out ahead. Every one of them was sure. Sasuke stood in the dark by the well and listened to them argue, and the tightness in his jaw went out of it, a little.
 
 ---
 
-Six days later a runner jogged in from the east road with five village armbands stacked up one sleeve, sweating under all of them.
+Six days later, in the dusty heat of late afternoon, a runner jogged in from the east road with five village armbands stacked up one sleeve, sweating under all of them.
 
 His satchel held a single letter, closed with five different seals. Sasuke broke them under Jūgo's sail while the midwife and the fisherman leaned in. He went through it twice. On the second pass he read slowly, searching each sentence for its price.
 
@@ -150,7 +156,7 @@ Karin had been watching Sasuke all evening with her head on one side, the look s
 
 ---
 
-They brought Obito on the eighth day of the next month, at noon, in a cart.
+They brought Obito on the eighth day of the next month, at noon, in a cart, with the first dry leaves skittering along the east road.
 
 Six guards walked around it, from four villages. Leading them was a Leaf jōnin with wide, unblinking eyes. Sasuke had seen him once before, years ago, through a hole he had blasted in the roof of one of Orochimaru's bases. Yamato. Whatever needed pinning, in this land or any other, his trees could pin.
 
