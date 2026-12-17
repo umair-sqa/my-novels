@@ -34,7 +34,7 @@ Koharu nodded slowly, as if she'd been handed a figure for a ledger. She didn't 
 
 ---
 
-Sasuke came up from the south on foot.
+Higher up, the Iron road still lay under old snow, gray and pitted, with the sky a hard blue above the switchbacks. Sasuke came up from the south on foot.
 
 He'd sent the cart back at the last waystation, because Ukai's knees couldn't take the jolting on the switchbacks and walking was quicker anyway. The old fisherman trudged beside him in two coats and a borrowed scarf, muttering about the cold the whole way, and refusing every offer to rest.
 
@@ -108,7 +108,7 @@ Then Sasuke picked it up and ate.
 
 ---
 
-The last delegations came in slowly through the snow.
+The last delegations came in slowly through the snow. For three days the pass stayed open in the mornings and closed again by late afternoon, when the cloud came down.
 
 Gaara arrived first, with Kankurō, both of them wrapped to the eyes in Suna wool and glaring at the sky. Mei came the next afternoon in a palanquin with heated stones in it, and stepped out laughing at something one of her guards had said. Ōnoki came last of the Kage, carried on a litter, with Kurotsuchi walking beside it and scolding the bearers on every step.
 

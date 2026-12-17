@@ -54,6 +54,8 @@ The scrub on the Grass flank exploded with movement.
 
 ---
 
+The field below Kōgetsu was half snow and half black mud that afternoon, and the light had already started to go yellow.
+
 The throwers had hidden in a dip Naruto had missed, behind a stand of thorn, where two men must have lain since before dawn under a white sheet. They came up to their knees and threw in one smooth motion, hard and low and flat. Twelve tags streamed smoke over the snow, all of them flying at Hōjō's block.
 
 From the Grass flank. From exactly where the hundred stood.
@@ -172,7 +174,7 @@ Naruto let that go. He was busy.
 
 ---
 
-Sage mode was still running under the cloak, quiet as a second heartbeat, and something in it had snagged.
+Full dark had come down over the field, and the camp fires along the Grass line burned low and red. Sage mode was still running under the cloak, quiet as a second heartbeat, and something in it had snagged.
 
 There was a third man.
 

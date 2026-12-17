@@ -112,7 +112,7 @@ Naruto was quiet a long time.
 
 ---
 
-Tane walked out onto the field at noon, and she walked out alone, with five people behind her.
+The rain had cleared by noon, leaving the snow on the field gray and wet and the sky washed pale. Tane walked out onto the field at noon, and she walked out alone, with five people behind her.
 
 That was how she'd asked it. Akane on her left with the fork at her belt, a little back. Kenzō, Hayato and Asa in a line behind, Purple cords plain on their wrists and nothing in their hands. They kept ten paces off all across the snow, so that anybody watching from either line would see one Grass woman in a brown apron coming to talk, and her people waiting.
 

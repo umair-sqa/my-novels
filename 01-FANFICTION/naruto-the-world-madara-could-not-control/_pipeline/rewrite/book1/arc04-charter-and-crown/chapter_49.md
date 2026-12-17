@@ -2,7 +2,7 @@
 
 *Late April. Mifune's hall, the Land of Iron.*
 
-The windows of the summit hall were white with snow light, and every face at Mifune's table had turned toward Sasuke before he sat down.
+The summit sat at midmorning, with the braziers along the walls fed since dawn. The windows of the summit hall were white with snow light, and every face at Mifune's table had turned toward Sasuke before he sat down.
 
 He'd chosen the seat himself the night before: the long side opposite the Kage, with nobody on his left or right. Ukai had refused a cushion and brought a three-legged stool from the kitchens instead, and now he perched on it at Sasuke's shoulder in his two coats, palms on his knees, his gaze going round the room like a man counting nets.
 
