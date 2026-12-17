@@ -156,7 +156,7 @@ They made no move to climb it. They stood against it in a long patient line, pre
 
 "I don't know," said Kaito. "Nobody ever asked me to before."
 
-He set his jaw and shifted his feet wider in the dirt. Masu came down the lane behind him with her hammer and stood at his back, close, one big hand flat between his shoulder blades. She said nothing. Every so often she pressed, and Kaito let out a breath he had been holding, and the fence grew another spur.
+He set his jaw and shifted his feet wider in the dirt. Masu came down the lane behind him with her hammer and stood at his back, close, one big hand flat between his shoulder blades. She said nothing. Every so often she pressed, and Kaito's breath went out of him slow and long, and the fence grew another spur.
 
 Kenzō went back up the lane to Moriyama, who had got loose again, and caught him, and walked him back, and held him. Then again. Then again. Somewhere in the second half hour he stopped saying the old man's name, and just held him, and let the old man's feet walk against his shins.
 
