@@ -4,7 +4,7 @@
 
 ---
 
-The footbridge had a new gap in it.
+Late on the last day of April, the footbridge at Fuyu's post had a new gap in it.
 
 Sasuke saw it from the last bend of the gorge path, through rain that came sideways off the cliff. Three planks were gone from the middle of the span, a few strides short of the hut, and the hand rope on that side hung loose and swinging over a long drop into cloud.
 
@@ -136,7 +136,7 @@ The road was all downhill from there, and he took it at his old war pace, the on
 
 ---
 
-The ford was at the bottom of the valley where the stream widened over gravel, with alder on both banks. He saw the two men before they saw him, which told him most of what he needed to know about them.
+By midafternoon he came down to the ford, at the bottom of the valley where the stream widened over gravel, with alder on both banks. He saw the two men before they saw him, which told him most of what he needed to know about them.
 
 They were hirelings. Road men in patched coats with a fire going on the near bank and a pot on it. One had a bow, unstrung. The other had a short spear and a strip of dark cloth wound round his forearm, written on in white.
 

@@ -46,7 +46,7 @@ Karin had nothing true to say back, so she said nothing.
 
 ---
 
-She found Akane at the stone trough behind the granary, scrubbing out the clinic's basins with sand.
+That afternoon she found Akane at the stone trough behind the granary, scrubbing out the clinic's basins with sand.
 
 Akane listened to the whole of it with her hands in the cold water. She didn't stop scrubbing.
 

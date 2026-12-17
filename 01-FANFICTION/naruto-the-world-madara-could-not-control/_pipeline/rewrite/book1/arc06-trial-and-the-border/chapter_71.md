@@ -4,7 +4,7 @@
 
 ---
 
-Karin ran past the bench-house with one sandal on and the other in her hand.
+Karin ran through the cold dark past the bench-house with one sandal on and the other in her hand.
 
 Kenzō was on the step with his spear across his knees and a lamp at his feet. He was on his feet before she reached him.
 

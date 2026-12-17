@@ -102,7 +102,7 @@ Karin had no answer for that. She went back inside and shut the clinic door hard
 
 ---
 
-The envoys came in over the last three days.
+The envoys came up the old road through the spring mud over the last three days.
 
 Temari first, with two Sand clerks and a crate of her own paper, because she didn't trust anyone else's. Kurotsuchi rode in from the west on a borrowed mule with her grandfather's seal in a pouch round her neck and complained about the mule for an hour.
 
