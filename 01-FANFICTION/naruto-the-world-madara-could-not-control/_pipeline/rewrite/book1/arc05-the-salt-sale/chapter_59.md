@@ -2,7 +2,7 @@
 
 *Late December. The high country of Rain.*
 
-Rain's answer came on the twenty-fourth day, in a paper hat.
+Rain's answer reached the old border fort midmorning on the twenty-fourth day, in a paper hat.
 
 The courier was a girl of maybe fifteen with a wide oiled-paper brim tied under her chin and a satchel she held against her stomach with both arms. She stood in the fort's doorway dripping and refused to come any closer to the fire until Sasuke had read what she'd brought.
 
@@ -52,7 +52,7 @@ Then he went and stood in the yard too, in the rain, for a long while. The man s
 
 ---
 
-They walked south for twelve days.
+They left the fort at first light the next day and walked south for twelve days.
 
 Rain's high country was all ridges and wet black slate. The rain never stopped. It changed. Some days it came straight down, heavy and warm as bathwater. Some days it turned to sleet and needled sideways off the peaks. On the ninth day it snowed for an hour and then rained on the snow, and the whole world went gray slush to the knee.
 
@@ -96,7 +96,7 @@ He counted them. Then he counted again.
 
 ---
 
-The first seal was Root's.
+Late in the afternoon, with sleet ticking on the black iron above the drowned village, Sasuke started on the first seal. It was Root's.
 
 Sasuke knew it the moment he got close. A knot of chakra folded nine times on itself, sunk into the iron at chest height. He'd seen its cousins in the granary cellar and at the Sixth Well and in the Leaf's own archive. Root built them all the same way, because Root had been taught by one man who never changed his mind about anything.
 
@@ -140,7 +140,7 @@ They lowered the coats. Their arms were trembling. The rain hit the salt, and th
 
 ---
 
-The third seal had no shape at all.
+By the time he reached the third seal the light was going over the reservoir, and that one had no shape at all.
 
 It wasn't on the iron. It was in it, all through it, a faint warm pulse under the black. Sasuke put his palm flat to the door and closed his eyes and followed it.
 

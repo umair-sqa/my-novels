@@ -2,7 +2,7 @@
 
 *November. The Rivers hills, then the Land of Rain.*
 
-The strangers never once checked behind them.
+In the first cold week of November, out on the long brown hills of the Rivers country, the strangers never once checked behind them.
 
 Sasuke kept a half day back for the first week, sometimes less, and they knew it. He could tell because of where they slept.
 
@@ -50,7 +50,7 @@ He sat a long time after the hawk had gone, chewing the dried fish he hadn't wan
 
 ---
 
-On the sixth day his hands moved before his head did.
+On the sixth day, in the gray middle of the afternoon on the edge of Rain, his hands moved before his head did.
 
 It happened in a village of stone huts on a saddle, twenty houses and a well, where the road narrowed between two walls. The strangers had passed through at noon. Sasuke came through two hours later and found three men in old Rain flak jackets standing round a boy of maybe twelve, who had a goat on a rope and a split lip.
 
@@ -92,7 +92,7 @@ He scowled up at them. After a moment he lifted a hand back.
 
 ---
 
-The weather in that country had two settings, wet and wetter, and it changed between them without warning.
+The weather in the Land of Rain had two settings, wet and wetter, and it changed between them without warning.
 
 By the seventh day the damp had got into his boots and his coat seams and the strap of the sword. Grass gave way to black rock, and the rock streamed in a thousand thin white threads down toward water he could hear somewhere below and never find.
 
@@ -120,7 +120,7 @@ The hood never moved.
 
 ---
 
-The sky was going gray when Sasuke climbed over the fort's broken wall.
+The sky was going gray with evening when Sasuke climbed over the fort's broken wall, and rain hissed on the stones of the empty yard.
 
 He took the top room of the gate tower. Its roof had held through the wars, and only one corner of the floor was wet. He swept it out with a cedar branch. He dragged two fallen roof beams up the stairs, broke them into lengths over his knee, and built a fire in the old soldiers' hearth, small enough to last till dark. He set water on to heat.
 

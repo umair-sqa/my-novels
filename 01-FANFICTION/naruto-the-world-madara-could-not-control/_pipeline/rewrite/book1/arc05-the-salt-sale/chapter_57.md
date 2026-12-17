@@ -2,6 +2,8 @@
 
 *Late November. A ruined border fort in the Land of Rain.*
 
+Full dark had settled over the ruined fort, and the gate tower room smelled of cedar smoke and wet wool.
+
 "Forty paces," Sasuke said. "You had the watch. Your eyes were on the south the whole time."
 
 The man said nothing to that. His hood dripped. His hands stayed open where Sasuke could see them.
@@ -52,7 +54,7 @@ The woman lifted the lid and recoiled. A corner of the man's lips twitched, the 
 
 ---
 
-The fire popped. Rain ticked on the roof.
+Later the fire popped in the old soldiers' hearth. Rain ticked on the roof.
 
 Sasuke thought about a cellar that smelled of old grain and lamp oil. Little cots in a line, each with a chalk number by the foot. A girl who'd taken her name off a medicine jar because it was the only label in the room that seemed to be about her.
 
@@ -102,7 +104,9 @@ The man leaned forward for the first time. The woman's breath went out of her sl
 
 ---
 
-For an hour they went over the door. He had her draw each lock in the ash with a stick, then draw it again with her eyes shut, then made the man draw it. Their pictures of the first two agreed. Neither of them could draw the third. It slid out of his head, the man said, a minute after he stopped looking at it.
+For an hour after that, with the fire burned down to red, they went over the door.
+
+He had her draw each lock in the ash with a stick, then draw it again with her eyes shut, then made the man draw it. Their pictures of the first two agreed. Neither of them could draw the third. It slid out of his head, the man said, a minute after he stopped looking at it.
 
 "You'll manage it," the woman said.
 
@@ -152,7 +156,7 @@ When the hawk dropped from the sill and was gone into the wet black, the man fol
 
 ---
 
-Supper was whatever they'd carried. Dried fish from the man's bag, cold rice from Sasuke's. The woman dug a twist of rough gray salt out of an inner pocket and laid it on the floor in the middle of the three of them with great care. It meant something to them. Sasuke could tell that much.
+Supper came late that night, and it was whatever they'd carried. Dried fish from the man's bag, cold rice from Sasuke's. The woman dug a twist of rough gray salt out of an inner pocket and laid it on the floor in the middle of the three of them with great care. It meant something to them. Sasuke could tell that much.
 
 Afterward the man sat a hand's width further from her than before, and his shoulders came down.
 

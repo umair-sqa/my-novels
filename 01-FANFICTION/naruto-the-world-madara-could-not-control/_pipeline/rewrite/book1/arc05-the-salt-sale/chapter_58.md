@@ -2,7 +2,7 @@
 
 *December. Konoha.*
 
-The last door in Danzō's archive had eleven tags on it, and Naruto counted every one twice because counting was better than thinking.
+On a snowy December day in Konoha, the last door in Danzō's archive had eleven tags on it, and Naruto counted every one twice because counting was better than thinking.
 
 Snow had come in on everybody's boots and turned to gray water on the stone. Six people stood in the corridor. Kakashi, slouched, both eyes half shut. Sai, holding a lamp. Two clerks from the daimyō's office with a scroll that said the room could open. Homura, very straight. Koharu, leaning on a stick she hadn't needed in the summer.
 
@@ -58,7 +58,7 @@ Her eyes stayed on the gray cover. "We were afraid it would be this."
 
 ---
 
-Homura asked for a month.
+Homura asked for a month, while the snow kept coming down past the tower windows.
 
 He asked properly, upstairs in the tower, with his hands behind his back and his chin up. A month for the council to consider how such a record should be released.
 
@@ -92,7 +92,7 @@ Homura's jaw worked. "If you send that book out of this village without the coun
 
 ---
 
-Writing, as it turned out, was the problem.
+That evening, in the archive's outer room under a row of oil lamps, writing turned out to be the problem.
 
 Naruto's handwriting looked like a fox had walked across the page in the rain. Everybody said so. Sakura said so at length, standing over his shoulder on the first night, before she took the brush out of his hand and sat down in his chair.
 
@@ -126,7 +126,7 @@ He sat over it until the candle guttered, and added, *Come home when you can.*
 
 ---
 
-On the fourth morning there were seven Narutos in the Hokage's office.
+On the fourth morning, with fresh snow on the sills, there were seven Narutos in the Hokage's office.
 
 Six of them had a sealed copy strapped across their backs.
 
@@ -174,7 +174,7 @@ Homura nodded once, and went on up the stairs, slowly, one hand on the rail to t
 
 ---
 
-Sai found it that night.
+Sai found it that night, back in the archive with the lamps turned low.
 
 Naruto was half asleep over the original, his cheek on his arm, when Sai's lamp came down next to him and Sai's finger came down on a page near the back.
 
