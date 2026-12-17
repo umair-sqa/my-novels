@@ -1,0 +1,3 @@
+What happens: Sasuke POV, 17 July. Fight in the low cells against thread-pulled branded guards; worn Susanoo (ribs and one arm, close as a coat) for six breaths, nearly cracks him; they carry Haruka up through a collapsing passage with the ledger door blocked; end on Madara in red armor sitting on the Well rim watching.
+Added: Breath-by-breath coat costs; lamp children freed on the stair; counting-room skirmish and ceiling collapse burying the sticking door; sight of Madara before any talk.
+Check: verdict PASS, 2100 words, sha256 58b45324180c428c9e37e3e778746bad9d09ede8259b1cdeb45999c8bb583adb.

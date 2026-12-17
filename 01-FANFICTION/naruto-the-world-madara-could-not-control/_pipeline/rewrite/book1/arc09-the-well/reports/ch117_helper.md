@@ -1,0 +1,3 @@
+What happens: Haruka POV, 17 July, lowest cells. Eleven years of counting stairs; Root cover in Hot Water and how she was sold; Leaf tests for Sasuke and Naruto; news that Akane, Ren, and Hotaru live on the land (hands still, no tears); she will not leave without the great ledger's door. Ends on the cell bell ringing one stroke at a time.
+Added: Leaf test details (chestnut seller, gate password, Third stump, monument facing, Fugaku dining hall); ledger location as two turns river-side with sticking hinge; black-hide ledger and three-man Voice warning; fixed 7-gram overlap after full-set check.
+Check: verdict PASS, 2119 words, sha256 8e72e94e0a43a22e83586301fb0cb39bd78ca0dbf6a4d40c16ec6a27051e853e.

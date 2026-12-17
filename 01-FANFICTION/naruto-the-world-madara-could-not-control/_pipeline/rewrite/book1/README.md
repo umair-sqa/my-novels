@@ -14,9 +14,9 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 4. Charter and Crown | `arc04-charter-and-crown/` | 44 to 55 | drafted, reviewed, all pass the prose gate |
 | 5. The Salt Sale (Book 2) | `arc05-the-salt-sale/` | 56 to 67 | drafted, all pass the prose gate, review pending |
 | 6. Trial and the Border (Book 2) | `arc06-trial-and-the-border/` | 68 to 80 | drafted, all pass the prose gate, review pending |
-| 7. Tōmi (Book 2) | `arc07-tomi/` | 81 to 94 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed (`reviews/arc07_review.md`), all pass the prose gate |
-| 8. Holding the Stone (Book 2) | `arc08-holding-the-stone/` | 95 to 110 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor; ChatGPT review to come |
-| 9. The Well (Book 2) | `arc09-the-well/` | 111 to 126 | map written, drafting next |
+| 7. Tōmi (Book 2) | `arc07-tomi/` | 81 to 94 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc07_review.md`, `reviews/arc07_chatgpt.md`), all pass the prose gate |
+| 8. Holding the Stone (Book 2) | `arc08-holding-the-stone/` | 95 to 110 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc08_review.md`, `reviews/arc08_chatgpt.md`) |
+| 9. The Well (Book 2) | `arc09-the-well/` | 111 to 126 | in progress (Cursor first drafts, Claude final pass) |
 
 ## Chapters
 
@@ -132,6 +132,14 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 108 | At the Stone | Kenzō | `arc08-holding-the-stone/chapter_108.md` |
 | 109 | Night of Threads | Hinata | `arc08-holding-the-stone/chapter_109.md` |
 | 110 | Forty-One | Shun | `arc08-holding-the-stone/chapter_110.md` |
+| 111 | Floe Edge | Sasuke | `arc09-the-well/chapter_111.md` |
+| 112 | White Road | Naruto | `arc09-the-well/chapter_112.md` |
+| 113 | Children of the Lamps | Kirie | `arc09-the-well/chapter_113.md` |
+| 114 | The Ring | Sasuke | `arc09-the-well/chapter_114.md` |
+| 115 | The Matron of the Stairs | Toma | `arc09-the-well/chapter_115.md` |
+| 116 | Lowest Cells | Naruto | `arc09-the-well/chapter_116.md` |
+| 117 | Haruka | Haruka | `arc09-the-well/chapter_117.md` |
+| 118 | Six Breaths | Sasuke | `arc09-the-well/chapter_118.md` |
 
 ## Inside each arc folder
 

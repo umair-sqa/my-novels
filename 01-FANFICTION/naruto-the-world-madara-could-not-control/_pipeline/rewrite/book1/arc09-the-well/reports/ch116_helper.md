@@ -1,0 +1,3 @@
+What happens: Naruto POV, night of 17 July. Kirie keeps the Matron talking; Naruto and Sasuke descend the shaft past counting rooms into low black-rock cells. Sage sense finds one life still pushing back at the bottom. They open Haruka's cell; she turns at Sasuke's step. Hook: "You walk like Fugaku's boy."
+Added: copy-room "land nights" pages (not the great ledger); lamp-pole stamp on a lower landing; wet corridor stretch (staging only). Left Haruka's tests and the children reveal for ch 117; fixed 7-gram overlap after full-set check.
+Check: verdict PASS, 2114 words, sha256 95c8805e8c44bc5b6e2b66e5143a3f383aedb0940cc7b35abde3abb3c46f8f44.
