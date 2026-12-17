@@ -72,7 +72,7 @@ Sasuke leaned on the doorframe and heard all of it. He kept his arms folded and 
 
 ---
 
-He kept the goodbyes short. Everyone on the land knew by now that he had no talent for them.
+By early afternoon a thin sun had come out over the yard, and the frost had gone to mud along the paths. He kept the goodbyes short. Everyone on the land knew by now that he had no talent for them.
 
 Jūgo put a heavy hand on his shoulder and kept it there a while. One of Jūgo's sparrows crossed over onto Sasuke's coat, changed its mind, and went home.
 
@@ -120,7 +120,7 @@ Akane stood at the end of the line with her arms folded. She'd said what she had
 
 ---
 
-Naruto was sitting on a rock where the old road met the flats when Sasuke came down.
+The flats south of Kōgetsu were brown stubble and standing water under a low gray sky. Naruto was sitting on a rock where the old road met the flats when Sasuke came down.
 
 He got up and fell in beside him without asking. They walked south together through the mud, past the field where two armies had sat a week in the spring snow. It was stubble now, cut and gleaned, and the mud was autumn's.
 

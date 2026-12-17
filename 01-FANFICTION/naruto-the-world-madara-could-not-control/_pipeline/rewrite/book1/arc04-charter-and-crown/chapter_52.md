@@ -2,7 +2,7 @@
 
 *Late April into May. The field.*
 
-The first morning, the women came across the snow with pots.
+The first morning, the women came across the snow with pots. The sun was just up behind them, and the steam off the rice showed white against the dark Grass coats.
 
 Hōjō watched them come, arms folded, from the head of his block. There were eleven of them, Rain women in oiled capes and Grass grandmothers in quilted coats and two Sand girls who couldn't have been more than fourteen, and they carried the pots between them on poles, steaming. A red-haired woman in glasses walked at the head of the line, shouting at everybody.
 
@@ -140,7 +140,7 @@ Then he turned to his sixty and raised one hand, palm flat. Behind him, sixty bl
 
 ---
 
-Kurogane walked out from among his men by himself.
+The sun was well up by then, and the snow on the field had started to shine. Kurogane walked out from among his men by himself.
 
 He carried the gray coat's sword flat across both hands. He walked straight to the king, knelt in the snow, and lifted it.
 

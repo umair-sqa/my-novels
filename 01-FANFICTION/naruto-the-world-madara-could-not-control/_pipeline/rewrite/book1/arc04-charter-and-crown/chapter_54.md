@@ -66,7 +66,7 @@ Mori took his time answering. He folded his arms into his sleeves, and Sasuke sa
 
 ---
 
-He asked them at dusk, in the bench house, with the seven council seats full and the door open so the yard could hear.
+He asked them at dusk, in the bench house, with the seven council seats full and the door open so the yard could hear. Woodsmoke from the evening fires drifted in through it, along with the October cold.
 
 He wanted three things and said so. The regency should come out of the officers the council already had, so nobody had to run for anything in the snow. No judge on it, so the court could still say no to it.
 

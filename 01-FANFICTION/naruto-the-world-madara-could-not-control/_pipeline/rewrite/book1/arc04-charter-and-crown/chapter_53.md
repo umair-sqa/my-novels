@@ -40,7 +40,7 @@ The fourth line was Toki's. *They are harvesting.*
 
 ---
 
-Mori Tetsu presided over Kurogane's trial on the first morning after the harvest was in, in the stable, because the stable was where the land kept its court.
+Mori Tetsu presided over Kurogane's trial on the first morning after the harvest was in, in the stable, because the stable was where the land kept its court. The loft above the bench was stacked to the beams with new straw, and it smelled of dust and sun.
 
 Before it began, a girl of about ten came in from the yard and walked straight up to the bench with her fist closed.
 
