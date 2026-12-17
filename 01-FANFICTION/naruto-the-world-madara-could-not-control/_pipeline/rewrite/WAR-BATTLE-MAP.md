@@ -46,7 +46,7 @@ Every arc mixes kinds: a duel, a siege or defense, a rescue, a sabotage or betra
 
 - **The rest of the hundred** (about ninety, Kinshiki's level): fought by form-user teams of four to six. A few get scenes; most are counted on Okabe's register as they fall.
 - **Descendants and converts**: Urashiki's survivors, branded families, Count loyalists. Fights at home, against faces the reader knows.
-- **Zetsu battalions** in the hundreds of millions. **Default, his to change (Dec 17):** 300 battalions of a million, 300 million Zetsu, three to one against our 100 million, plus about half a million descendants and converts. In five kinds (Drinkers, Shells, Swarmers, Void-walkers, Grafted; see Armies in ARC-PLAN-2.md).
+- **Zetsu battalions** in the hundreds of millions. **Umair, Dec 17 ("Yes sounds good."):** 300 battalions of a million, 300 million Zetsu, three to one against our 100 million, plus about half a million descendants and converts. In five kinds (Drinkers, Shells, Swarmers, Void-walkers, Grafted; see Armies in ARC-PLAN-2.md).
 
 ## Edo Tensei: the Summoned (Umair's idea, Dec 17)
 
