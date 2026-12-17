@@ -10,6 +10,8 @@ Dawn had given them a gray sky and a tide chart Kanoe corrected twice before Mis
 
 Spray licked the black rock. Gulls argued somewhere above the cliff. The air smelled of salt, wet rope, and the faint mineral heat Mei kept ready behind her teeth. Mist curled off the water in soft sheets that answered her without being asked.
 
+Farther along the cliff a fishing buoy knocked wood on wood with every swell. Ordinary coast noise. Mei filed it as cover and as a reminder that Mist villages still ate breakfast while she walked someone else's ledger into the dark.
+
 Shun waited a pace behind with sensing thrown wide and charcoal already smeared across his palm from rewriting ranges. Two Mist jonin held the skiff line. Chōjūrō kept the rear with his blade still sheathed and his ears pink from the cold.
 
 Kanoe's coat was buttoned to the throat. Iron linked her wrists to a short lead Mei held with hostess care. Salt-white hair stayed pinned high. Her mouth stayed thin.
@@ -32,6 +34,10 @@ They entered the low mouth with the tide pushing at their calves.
 
 Mei fed mist ahead in a warm veil that drank sound and returned the shape of rock. Lava slept under her tongue, patient. Kanoe walked without stumbling. Cave memory lived in her feet even in chains.
 
+Chōjūrō bumped a low shelf with his shoulder and muttered an apology to stone. Mei did not turn. Mist coast work rewarded quiet feet more than loud courage, and she already had enough loud courage in the skiff's memory of his seasickness.
+
+Shun's charcoal scratched once against his palm as he rewrote a range. The north braid here sat thinner than the desert house had, or else the water muddied it. He kept both guesses and spoke neither until he had bodies to match them.
+
 The turn came where the rock sweated cold. A lamp burned in a niche cut for it. Beyond the lamp the cave opened into a chamber the sea still claimed twice a day. Shelves of stone held dry crates above the wet line. Nets. Rope. A rack of small coats.
 
 Four children sat on a dry ledge with their knees drawn up. Three adults stood between them and the water, branded palms open in a bargain posture. Wrist rings on two. Palm rings on the rest. Shallow. Count work.
@@ -50,7 +56,7 @@ Kanoe watched without blinking. "The tall one sold for Mist silver last spring. 
 
 "Useful," Mei said. "Shun, read."
 
-Shun moved along the line with two fingers above each brand. He named north. He named shallow. He named the empty-circle hitch without needing Kirie's paper lessons to hear it.
+Shun moved along the line with two fingers above each brand. He named north. He named shallow. He named the empty-circle hitch without needing Kirie's paper lessons to hear it. Each name went onto charcoal and then onto the clean pad at his belt so Mist clerks could copy without inventing.
 
 "They wait for a cutter," he said. "I can hold the count. I cannot open the rings."
 
@@ -88,11 +94,15 @@ Handholds. A rope. Tar smears fresher than the hatch.
 
 Mei sealed the marked adults from the chamber in mist cuffs and set two jonin on the hatch with orders to count breaths and invent nothing. She crouched at the rim and let a thread of mist explore the first lengths. Tar. Cold. Empty. The mist came back without a pulse to name.
 
+She sent a second ribbon farther, past the first ladder joint, and tasted pitch on the return. Fresh enough to shine if they had brought a dry lamp. Old enough that whoever wore it had already chosen a direction that did not include the cave mouth.
+
 "We hold the house," Mei said. "We feed the small ones. We leave the shaft for the land's reading and the cutter's hands. Mist throws nobody down a throat that already swallowed its clerks."
 
 She stood and rolled her shoulders. Lava cooled behind her teeth. Mist thinned toward ordinary sea fog.
 
 Mei tasted the cave air once more before she left the hatch. Salt. Tar. Old lamp soot. The Count's quiet winters had a smell, and this was it.
+
+A jonin lowered a weighted line on her nod and called depths in flat tens until the weight kissed bottom and came up sticky. The sinker brought black rock grit and the same tar that had painted the wall prints. Cloth stayed missing. Ledger scraps stayed missing. Whoever went down had taken their paper with them or eaten it in the dark.
 
 Kanoe's eyes stayed on the shaft. "A gray coat left my old quay in August with two men and a hum. If your desert report named a gray coat and a song, you are late to the same guest."
 
@@ -104,7 +114,11 @@ Chōjūrō returned along the wet rock with a second skiff line and a sack of dr
 
 Mei had him check the children's mouths for the sleepwalkers' hum and their palms for fresh ink. Both came back clean of song and wet with salt. Good enough for a skiff. Good enough for rice. Brands would wait for a cutter who could still see.
 
+She had him stack the dry rice where the children could reach it without crossing the hatch rope, then set one jonin to count breaths and another to count bowls. Two counts beat one when shaking hands invented numbers.
+
 Kanoe watched that work with a face that had sold quieter nights than this. Mei kept the lead in her fingers and the smile on her mouth. Warmth was a blade if you held it right.
+
+Before they left the well ledge Mei had Shun mark the hatch frame with Mist chalk and land charcoal both, so whichever village arrived next could not pretend the shaft had been a surprise.
 
 ---
 
@@ -142,24 +156,4 @@ Shun's charcoal fingers smeared the thwart. "From the strip."
 
 Kanoe's chains shifted. "I carried salt. I left that name off my table. She kept some pages away on purpose."
 
-Mei filed the refusal as a fact and rolled the page into a dry tube from her sleeve. She sealed it with a drop of cooled stone.
-
-"Jonin," she called toward the cave. "Children to the skiff. Marked adults roped separate. Shun keeps the count."
-
-Mei had ordered the second skiff to stay a spear-cast out until the branded adults were roped. Distance kept panic from teaching the children a new song. Distance also kept Mist blades where she could see them.
-
-On the skiff line a jonin wrapped a child's branded palm in clean cloth so spray would not sting the ring raw. Shun nodded at the wrap and kept counting. Numbers were his mercy. Mei approved of mercies that fit in a column.
-
-The jonin moved. Dry rice found small hands. Mist rope found branded elbows. Shun wiped charcoal on his trousers and rewrote the count on clean skin. Seven from the cave. Two from the boat. Nine marked waiting. Four children due rice. One page due Okabe.
-
-Mei stepped into the first boat last. She set the sealed tube dry under the thwart beside the waxed book. Spray tapped the hull. Behind them the hatch stayed open under Mist eyes. Ahead, gray water waited for a sail that would never leave with these coats and these names.
-
-Kanoe watched the tube at Mei's belt. "You will send that to the strip."
-
-"I will send that to the strip," Mei said. "And a copy to Nara, because he likes paper that makes Homura sit down."
-
-Mei rested two fingers on the sealed tube. The Matron's mild hand lived inside it now, out of the spray.
-
-The branded crew in the bilge kept their eyes on the tube. Mei let them. Paper scared clerks harder than lava when the hand on it belonged to a Matron. She tapped the thwart once where the page had clung and left a clean wet mark over the ghost of ink. Salt water did the rest of the erasing for her.
-
-She looked once more at the thwart where the page had clung, freckled and exact, listing a child from the land who was never found.
+Mei pinned the page flat to the thwart with two fingers so spray could not take the Matron's mild hand, listing a child from the land who was never found.
