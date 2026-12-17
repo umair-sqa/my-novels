@@ -25,8 +25,26 @@ shape = os.path.join(skills, "serial-chapter-planner/scripts/chapter_shape.py")
 if not os.path.exists(gate):
     sys.exit("STOP: prose gate not found. Set SKILLS to the folder holding novel-prose-gate.")
 
+# D-82 (Umair, Dec 17): from Arc 15 on, Kaguya and the Ōtsutsuki are named and the
+# bone clan is shown as hers. config.json is left as it is (07-CHAPTERS and Arcs 1 to 14
+# keep the veiled naming); this script drops Rules 27, 30 and 32 for arc15 and later.
+import re as _re
+_m = _re.search(r"/arc(\d+)-", os.path.abspath(sys.argv[1]))
+NAMED = bool(_m and int(_m.group(1)) >= 15)
+LIFTED = ("Rule 27", "Rule 30", "Rule 32")
+
+def _lift(x):
+    if isinstance(x, list):
+        return [_lift(i) for i in x
+                if not (isinstance(i, dict) and str(i.get("id", "")).startswith(LIFTED))]
+    if isinstance(x, dict):
+        return {k: _lift(v) for k, v in x.items()}
+    return x
+
 def write(path, chapters_dir, drafts_dir):
     cfg = json.loads(json.dumps(base))
+    if NAMED:
+        cfg = _lift(cfg)
     cfg["paths"]["chapters_dir"] = chapters_dir
     cfg["paths"]["drafts_dir"] = drafts_dir
     os.makedirs(os.path.dirname(path), exist_ok=True)

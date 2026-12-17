@@ -12,7 +12,7 @@ Built on ARC-PLAN-2.md, Arc 15. Book 3, The Long Peace. 31 March to late May of 
 - Only Sasuke, Naruto and Madara know what sleeps on the moon (eight years, Arc 11).
 
 ## Gate limits that shape this arc (his rules in config.json; flagged to him)
-- The gate bans the names Kaguya and Ōtsutsuki, and bans any sentence that links Kaito, Daichi, Natsu, Sayo, Yuzu or Shun to the moon or the seal (Rules 27, 30, 32). ARC-PLAN-2 says Arc 15 names her at last. **Default until he says otherwise:** she is named only by what people call her ("the one who sleeps", "the clan's mother", "the woman in the moon" spoken by Ishiki without a name), and no sentence puts a bone-clan name beside the moon. If he lifts the rules, ch 214 and 220 get the names in one pass.
+- Naming (D-82, Umair Dec 17): from this arc on, Kaguya Ōtsutsuki and the Ōtsutsuki are named on the page, and the bone clan is shown as hers. check.py drops Rules 27, 30, 32 for arc15+.
 
 ## Defaults used here (his to change)
 - Haruka's count reaches the land as pulses along her thread. Hotaru sees them; Ren reads the rhythm as a person's breathing and counting; Kirie and Okabe turn the numbers into a map (steps and turns, the drill she taught).
