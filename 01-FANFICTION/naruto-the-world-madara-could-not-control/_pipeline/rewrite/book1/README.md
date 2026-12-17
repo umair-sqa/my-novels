@@ -16,7 +16,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 6. Trial and the Border (Book 2) | `arc06-trial-and-the-border/` | 68 to 80 | drafted, all pass the prose gate, review pending |
 | 7. Tōmi (Book 2) | `arc07-tomi/` | 81 to 94 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc07_review.md`, `reviews/arc07_chatgpt.md`), all pass the prose gate |
 | 8. Holding the Stone (Book 2) | `arc08-holding-the-stone/` | 95 to 110 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc08_review.md`, `reviews/arc08_chatgpt.md`) |
-| 9. The Well (Book 2) | `arc09-the-well/` | 111 to 126 | in progress (Cursor first drafts, Claude final pass) |
+| 9. The Well (Book 2) | `arc09-the-well/` | 111 to 126 | drafted (Cursor first drafts, Claude final pass); reviews pending |
 
 ## Chapters
 
@@ -140,6 +140,14 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 116 | Lowest Cells | Naruto | `arc09-the-well/chapter_116.md` |
 | 117 | Haruka | Haruka | `arc09-the-well/chapter_117.md` |
 | 118 | Six Breaths | Sasuke | `arc09-the-well/chapter_118.md` |
+| 119 | The Man on the Rim | Madara | `arc09-the-well/chapter_119.md` |
+| 120 | The Voice | Naruto | `arc09-the-well/chapter_120.md` |
+| 121 | The Elders | Sasuke | `arc09-the-well/chapter_121.md` |
+| 122 | Ledger Gone | Toma | `arc09-the-well/chapter_122.md` |
+| 123 | Black Flame | Kirie | `arc09-the-well/chapter_123.md` |
+| 124 | What Is Left | Naruto | `arc09-the-well/chapter_124.md` |
+| 125 | Fugaku's Boy | Haruka | `arc09-the-well/chapter_125.md` |
+| 126 | On the Ice | Sasuke | `arc09-the-well/chapter_126.md` |
 
 ## Inside each arc folder
 
