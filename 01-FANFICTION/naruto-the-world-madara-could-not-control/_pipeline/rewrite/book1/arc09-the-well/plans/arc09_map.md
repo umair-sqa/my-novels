@@ -39,3 +39,4 @@ Haruka (adult Uchiha, Root training, years inside the Count); the first worn Sus
 - Arc 8 runs at the same time on the land. The 12 August date in 124 must match ch 108 (the stone, every marked palm lit).
 - Madara speaks little and never explains himself fully. He is not a villain here and not a friend.
 - Sasuke's fire: he goes for Madara in 119 before thinking, and is stopped by Madara not fighting back, never by a lecture.
+- Voices (from the Arc 7 ChatGPT review): the Matron instructs and corrects like a schoolteacher; the Voice is short, strange and never explains itself; the Tallyman is gone. Keep the brand and counting imagery to what each scene needs.

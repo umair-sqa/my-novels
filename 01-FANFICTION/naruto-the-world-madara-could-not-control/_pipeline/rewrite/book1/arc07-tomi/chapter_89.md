@@ -154,7 +154,7 @@ His name stayed behind her teeth.
 
 She put her mouth near the seam of the door. "You should be in a boat."
 
-"I should be a lot of things." His voice, rough, close, stubborn. "Open. Or I break it and the Matron prices my bones."
+"I should be a lot of things." His voice, rough, close, stubborn. "I came along the tar gutter from the notch. Nobody watches a gutter." "Open. Or I break it and the Matron prices my bones."
 
 "She already has."
 
@@ -164,7 +164,7 @@ Kirie's branded hand tightened on the bar. The Voice pressed at the edges of her
 
 "They will finish me at the morning bell," she said.
 
-"Then we steal morning." A wet cough. He was still bleeding. "Sasuke and Naruto are on the east roofs with enough clones to confuse a census. Saeko has the channel. I have this door. You have the bar. Do the arithmetic that gets you out."
+"Then we steal morning." A wet cough. He was still bleeding. "Naruto's clones are on the east roofs, enough to confuse a census. The real two are under the stair landing, waiting for the lamps to turn. Saeko has the channel. I have this door. You have the bar. Do the arithmetic that gets you out."
 
 Kirie almost smiled. The almost hurt. "You always did spit on the desk."
 

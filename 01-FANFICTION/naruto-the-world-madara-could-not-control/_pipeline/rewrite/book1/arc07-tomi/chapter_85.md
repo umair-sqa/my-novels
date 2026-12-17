@@ -62,7 +62,7 @@ Sasuke stood in the doorway watching the river of bodies. His left eye opened a 
 
 "Can you cut it."
 
-"Tonight I can only see it." The admission cost him. His fist hit the doorframe once, quiet. "The eye reads. Cutting comes later. I hate that."
+"Tonight I can only see it." The admission cost him. His fist hit the doorframe once, quiet. "The eye reads. Cutting comes later."
 
 Naruto's jaw worked. He tucked his jacket around the boy. "Then we keep them from the water and we go see the man with the ink when the sun's up."
 

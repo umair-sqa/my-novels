@@ -138,7 +138,7 @@ The second day a fog bank tried to turn them. Kirie's hand twitched toward a fal
 
 On the third day they found Saeko's first cache: dried fish, a coil of rope, a note in her square hand that said only *Dock still holds. Don't die stupid.*
 
-Naruto laughed into the wind until his eyes watered. "I love that woman."
+Naruto laughed into the wind until his eyes watered. "Marry me, Saeko," he called after her, and she threw a fish head at him.
 
 "She'd charge you interest for saying so," Toma said.
 
