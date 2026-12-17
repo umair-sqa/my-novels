@@ -1,5 +1,7 @@
 # Chapter 239: Ash
 
+*3 July, year twelve. Just after sunrise, the light still low and red across the barley; the god tree at the border stone.*
+
 Hinata had her Byakugan open before Kaguya's eyes finished opening.
 
 She did it without deciding to. Her hands came up and her fingers pressed at her temples, and the veins rose around her eyes, and the field went thin and gray and shot through with light. The barley became a pale wash. The people on it became shapes of moving blue. The tree became something she had no word for.
