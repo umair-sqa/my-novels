@@ -150,7 +150,7 @@ Hibiki turned from the window and pushed through the crowd to the south door and
 
 The old bull was coming out of the forest.
 
-It came down to the ford, huge in the starlight, its four great horns sweeping forward like the prow of a ship, and it walked through the river without slowing, and came up into the clearing. It walked between the houses. Its shoulders were higher than the bench-house roof. People drew back from the door. Hibiki stood where she was.
+It came down to the ford, huge in the starlight, its great pale horns spread wide as a street, and it walked through the river without slowing, and came up into the clearing. It walked between the houses. Its shoulders were higher than the bench-house roof. People drew back from the door. Hibiki stood where she was.
 
 The bull came past her, close enough to touch. She could smell it: moss, and wet bark, and old leaves.
 

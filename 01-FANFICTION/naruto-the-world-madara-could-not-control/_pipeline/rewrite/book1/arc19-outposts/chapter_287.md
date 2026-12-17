@@ -8,7 +8,7 @@ Naruto had read the letter forty times, and the first line still made him laugh.
 
 He was reading it again at dawn, sitting on a sack of Greenreach barley in the doorway of the Gate Hall, elbows propped on his knees, the brown paper held in both hands. It was soft now from folding. The red dust had mostly worn off it onto his fingers.
 
-*Your bull has the horns on wrong. They come forward. There are four of them. You drew two, pointing back. I have seen it from a hill. Also you write too much. Also your kanji for "moon" is a child's.*
+*Your bull has the horns on wrong. They sweep out sideways, wide enough to span a street. You drew them pointing up, a goat's. I have seen it from a hill. Also you write too much. Also your kanji for "moon" is a child's.*
 
 *I have read all of them.*
 
