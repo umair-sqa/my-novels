@@ -136,7 +136,7 @@ He thought of the Count's ledgers, and the forty years of Uchiha children sold o
 
 "And the ones who are born to it," he said slowly. "A little. A grandmother, a great-grandfather."
 
-"Then the door is already half built." The monk's eyes were on him, mild and interested. "For those, a slow method like yours might take them a great deal further than three. In time. If they live long enough." He shrugged his thin shoulders. "I wouldn't know. We never cared to try. We had our own eyes."
+"Then the door is already half built." The monk's eyes were on him, mild and steady. "For those, a slow method like yours might take them a great deal further than three. In time. If they live long enough." He shrugged his thin shoulders. "I wouldn't know. We never cared to try. We had our own eyes."
 
 "Three is a great deal." The monk tipped his head. "And your young man went dark because you opened the door before the room behind it was built. Build the room first. Then the door. The eye will open itself, when there's somewhere for it to open into."
 
@@ -174,6 +174,6 @@ There was one more question. It had been at the back of his mind since the first
 
 "And if something wanted to wear one?" Kakashi kept his eyes on the plain. "Something that already had a soul, and needed a body to put it in."
 
-Ishiki turned his head and looked up at him for a while. A thing shifted behind the soft brown eyes. Interest, Kakashi thought. Or recognition.
+Ishiki turned his head and looked up at him for a while. A thing shifted behind the soft brown eyes. His chin tipped up a fraction. Recognition, Kakashi thought, maybe.
 
 "An empty house," Ishiki said. "Anybody could live in it."

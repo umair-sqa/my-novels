@@ -48,7 +48,7 @@ The posts went on too.
 
 Every few hundred paces another rose beside the paving, black and squared, cut with the clan's tally. *Counted. Held. Ours.* And a number. And the signs Kirie had taught him to read in the library: planted, growing, ripe, eaten. Most of them had the cut straight across. Eaten.
 
-The numbers went down. Thirty-four. Thirty-three. A side road went off to the left at thirty-one, into a darker dark, and the post beside it had a sign Sasuke didn't know, a hand closed into a fist.
+The numbers went down. Thirty-four. Thirty-three. A side road went off to the left at thirty-one, into a darker dark, and the post beside it had the closed hand on it, the sign Kirie had read in the hall. Kept.
 
 "What's that one?" he said.
 
@@ -96,7 +96,7 @@ They went four posts. Then the hand came out and closed round Sasuke's forearm a
 
 Somewhere past twenty, Madara started to talk about the war. Small things. The snow that came early the winter Izuna was hurt.
 
-A Senju archer who had sung under the walls at night so that both camps could hear, and who nobody on either side would shoot. A peach tree in the valley of the End that Hashirama had planted as a joke, and that was still there, as far as Madara knew, though he had never gone back to look.
+A Senju archer who had sung under the walls at night so that both camps could hear, and who nobody on either side would shoot. A peach tree in the Valley of the End that Hashirama had planted as a joke, and that was still there, as far as Madara knew, though he had never gone back to look.
 
 Sasuke listened. He didn't ask questions. He had the impression that the old man was setting things down, one at a time, somewhere they would keep.
 
@@ -110,7 +110,7 @@ Sasuke didn't answer.
 
 "Somebody will. In time." Madara's grip tightened slightly. "I walked into a war once because I had to see what was at the end of it. My brother's people, and my cousins, and everyone they ever knew, walked in behind me." He breathed for a while. "There was nothing at the end of it. There never is. Only more road."
 
-Sasuke looked down at him. Madara was gazing straight ahead into the starless black, his face gray and lined and very calm.
+Sasuke looked down at him. Madara was gazing straight ahead into the starless black, his face gray and lined, the mouth loose and still.
 
 "I'm only telling you," said Madara. "You'll do as you like. You always have. Of all we share, it's the one thing I'd keep."
 

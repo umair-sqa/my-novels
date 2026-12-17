@@ -158,7 +158,7 @@ Madara stopped at the top of the dip.
 
 "There," he said.
 
-Sasuke opened his eye.
+Sasuke opened his left eye.
 
 There was a road in the dip.
 

@@ -116,11 +116,11 @@ Naruto lasted another quarter of a mile. Then he lengthened his stride and caugh
 
 "You knew about this. The fields. You knew they were somewhere."
 
-"I knew there were fields." The monk kept walking. "There are always fields. I had no way to know which one Madara would find, or whether it would be one I'd seen. There are a great many." He turned his head and smiled up at Naruto, gently. "You're very angry with me."
+"I knew there were fields." The monk kept walking. "There are always fields. I had no way to know which one Madara would find, or whether it would be one I'd seen. There are a great many." He turned his head and smiled up at Naruto, gently. "You've been grinding your teeth since we left the hall."
 
-"Yes."
+Naruto's jaw tightened.
 
-"Good," said Ishiki. "Stay angry. It will help you remember what I tell you."
+"Good," said Ishiki. "Keep doing that. It will help you remember what I tell you."
 
 He went on walking. Naruto stopped dead in the dust and let him go ahead, and Kakashi came up beside him and kept walking, and after a moment Naruto came too.
 

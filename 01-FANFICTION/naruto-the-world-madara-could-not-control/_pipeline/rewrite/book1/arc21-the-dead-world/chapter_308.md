@@ -32,7 +32,7 @@ There was no dust here. Kirie noticed that before anything else. In the eaten wo
 
 "Older than the other," said Sasuke.
 
-There were no bowls on the tables here. There were no tables. The houses stood open and empty, bare rooms of stone with stone benches built into their walls, and nothing in them at all. Whatever had been wood or cloth or bone had gone to nothing long ago.
+There were no bowls in these houses, and no tables either. The houses stood open and empty, bare rooms of stone with stone benches built into their walls, and nothing in them at all. Whatever had been wood or cloth or bone had gone to nothing long ago.
 
 Only the stone was left. And the writing on it.
 

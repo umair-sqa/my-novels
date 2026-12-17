@@ -194,7 +194,7 @@ Ishiki lifted his head and waited.
 
 "Then tell your clan."
 
-"They aren't my clan anymore." The monk's soft voice stayed low under his. "And they don't ask what's owed. They come and take it. That's what the cut on the stone means. Never ripe, never eaten. Owed."
+"They aren't my clan anymore." The monk's soft voice stayed low under his. "And they don't ask what's owed. They come and take it. That's what the sign at the end of the line means. Never ripe, never eaten. Owed."
 
 He looked up at Naruto, and at Sasuke, very still beside the fire, and at the others.
 

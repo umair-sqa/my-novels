@@ -34,7 +34,7 @@ By evening she had turned sixty tablets. Every one had it.
 
 She sat back on her heels on the blanket and pressed her good hand flat against the small of her back. Outside the door one of the Purples was stamping his feet and saying something to his partner about soup. The lamp hissed.
 
-She couldn't read it. She knew the clan's tally by now as well as she knew her own handwriting, but the people's script she had only ever traced with her eyes. And this third hand was cramped and hurried, an old person's writing or a frightened person's.
+She couldn't read it. She knew the clan's tally by now as well as she knew her own handwriting, but the people's script she had only ever traced with her eyes. And this third hand was cramped and hurried, an old person's writing, or a hand that shook.
 
 She went to find the monk.
 

@@ -14,7 +14,7 @@ Sasuke came down the hall from the stair with his cloak open and no breakfast in
 
 "You asked me how many." Okabe tapped the document case under his arm. "I don't send other people to count what I'll have to sign."
 
-Sasuke studied him a moment longer with the mismatched eyes. Then he lifted a hand, and the eighth bay folded open.
+Sasuke studied him a moment longer with both ringed eyes. Then he lifted a hand, and the eighth bay folded open.
 
 The cold came through first. Okabe had been told about it, and Kirie had written it down for him in her careful hand, and he had read her notes twice in bed by lamplight. It made no difference. The air was dry in a way that went straight into the joints. It smelled of nothing at all.
 

@@ -138,7 +138,7 @@ Ishiki considered this for a while.
 
 "Barley, probably," said Naruto. "Everybody grows barley."
 
-Tane laughed. It was a short surprised sound, and it went across the empty square and came back off the walls of the houses, and one of the Purples by the library door turned his head toward it as if he had forgotten what it was.
+Tane laughed. It broke out short and loud, and it went across the empty square and came back off the walls of the houses, and one of the Purples by the library door turned his head toward it as if he had forgotten what it was.
 
 ---
 

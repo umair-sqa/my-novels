@@ -94,7 +94,7 @@ Tane wrote it down. *17 Feb, third ring. Hyūga Rinko can see the place.* She un
 
 On the twenty-first, Rinko lit one.
 
-It was a Leaf baker, a cheerful round woman who had volunteered because she said somebody had to be first at things.
+It was a Leaf baker, a round woman with flour on her sleeves who had volunteered because she said somebody had to be first at things.
 
 Karin had her hand over Rinko's hand the whole way through, and Naruto stood behind both of them with gold low around his fingers in case it went wrong, and Tane knelt in the snow on the other side with the pulse at the baker's wrist under two fingers.
 
@@ -146,7 +146,7 @@ Tane stopped in front of him.
 
 Kōta's ears went red. His chin stayed up.
 
-"I fetched Naruto," he said. "In December. When Sasuke came back through with the old man and he couldn't stand. I ran all the way to the bench-house and got Naruto. Nobody else was there." He held out the paper. "I'll sit all night. I'll do whatever you say."
+"I fetched Naruto," he said. "In December. When Sasuke came back through with the old man and he couldn't stand. I ran all the way across the drill yard and got Naruto. Nobody else was there." He held out the paper. "I'll sit all night. I'll do whatever you say."
 
 Tane didn't take the paper.
 

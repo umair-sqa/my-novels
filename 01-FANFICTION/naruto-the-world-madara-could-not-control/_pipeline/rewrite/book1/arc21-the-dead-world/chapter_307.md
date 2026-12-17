@@ -40,7 +40,7 @@ Its ribbed sides went up into the cloud and vanished there, so that Sasuke could
 
 Between the roots, the ground was laid out in lines.
 
-He saw the lines first from a long way off: faint pale stripes across the plain, very straight, very close together, running from the foot of the stump out toward them. At first he took them for furrows. A field ploughed and left.
+He saw the lines first from a long way off: faint pale stripes across the plain, very straight, very close together, running from the foot of the stump out toward them. At first he took them for furrows. A field plowed and left.
 
 Then they came close enough to see what lay in the furrows.
 
@@ -110,7 +110,9 @@ He let it stand. There was nothing to argue with.
 
 They walked along the rows toward the stump.
 
-The rows ran on and on. Sasuke tried to count them where they crossed the plain, a farmer counting rice terraces from a hill, and lost his count at three hundred, and stopped.Each row was a cradle wide and ran from the stump's root out across the plain until it went faint in the gray light. There were rows beyond the rows. On every side, between every pair of roots.
+The rows ran on and on. Sasuke tried to count them where they crossed the plain, a farmer counting rice terraces from a hill, and lost his count at three hundred, and stopped.
+
+Each row was a cradle wide and ran from the stump's root out across the plain until it went faint in the gray light. There were rows beyond the rows. On every side, between every pair of roots.
 
 Neither of them spoke. The pull came up out of the ground, slow and steady. Kirie's breath was shorter. He slowed for her and she pretended not to notice.
 

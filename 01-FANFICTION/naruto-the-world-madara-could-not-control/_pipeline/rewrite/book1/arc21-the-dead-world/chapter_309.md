@@ -98,7 +98,7 @@ He reached down through himself into the warm red place at the bottom of his own
 
 *Just a little. Just enough so he can get to Sakura.*
 
-The fox was silent. Then, grudging and furious, a great hot weight shifted in the dark and pressed against him, and the thread in his hands thickened.
+The fox was silent. Then, slowly, with a growl under it, a great hot weight shifted in the dark and pressed against him, and the thread in his hands thickened.
 
 Madara gasped.
 
@@ -194,7 +194,7 @@ Naruto held it.
 
 "Yes."
 
-"I mean it. Karin can take the forty for a few nights. I'm coming."
+"I mean it. Karin can light the farmers on her own for a few nights. I'm coming."
 
 "I said yes." Sasuke turned and looked out at the dark yard, at the gray end of night coming up behind the white tree. "We go back on the twenty-seventh. You and me, and Kirie if she can stand. And Kakashi."
 

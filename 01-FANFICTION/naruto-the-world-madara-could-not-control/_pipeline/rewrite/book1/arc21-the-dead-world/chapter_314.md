@@ -6,17 +6,17 @@ Chōjūrō had read Okabe's paper on the boat home from the shipyards, and then 
 
 The number was not wrong. Okabe didn't write wrong numbers.
 
-So on the third day of the new year he stood in the Gate Hall in the dark with nine other people who governed most of the living world, and waited for a thirty-year-old man with mismatched eyes to open a door into a dead one.
+So on the third day of the new year he stood in the Gate Hall in the dark with nine other people who governed most of the living world, and waited for a thirty-year-old man with ringed eyes to open a door into a dead one.
 
 The Raikage was stamping his feet. Kurotsuchi had her arms folded and her chin down in her collar. Gaara stood very still, with sand moving restlessly inside his gourd.
 
-Mifune had come in his travelling armor and had already bowed once to the empty eighth bay, as if it were a shrine. Saeko of Frost had brought furs. The Rain envoy had brought her umbrella, though there was no rain on the far side and everyone had told her so.
+Mifune had come in his traveling armor and had already bowed once to the empty eighth bay, as if it were a shrine. Saeko of Frost had brought furs. The Rain envoy had brought her umbrella, though there was no rain on the far side and everyone had told her so.
 
 Minato waited off to one side, Kakashi at his shoulder. He wore no hat. His hair was very fair in the lamplight, and he was looking at the floor.
 
 Sasuke came down the hall at six with Naruto beside him and the monk padding barefoot behind.
 
-"One hour on the ground," Sasuke said. "Then we go in to the stone and sit. Anybody who goes gray, says so, and goes back through. Nobody touches the husks. Nobody picks anything up." He studied the Raikage for a moment. "Nobody."
+"One hour on the ground," Sasuke said. "Then we go in to the stone and sit. Anybody who goes gray says so and goes back through. Nobody touches the husks. Nobody picks anything up." He studied the Raikage for a moment. "Nobody."
 
 The Raikage grunted. "I heard you the first time."
 
