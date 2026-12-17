@@ -108,6 +108,8 @@ Kenzō turned.
 
 Hinata stood where she had stood, sleeves still quiet, Byakugan open. The veins around her pale eyes stood out faint against the heat flush on her cheeks. She had watched the coat form and the stick land and the coat hold, and she had never looked away.
 
+Once, while the Black held, a thread so faint she nearly lost it rose from the patch of yard where he stood and went straight up. Then the coat dropped, and she could not find it again.
+
 Their eyes met. She bowed, small and precise. Kenzō tipped the spear in answer because his mouth had gone busy with leftover pain and leftover air.
 
 Karin appeared at Hinata's shoulder with a waterskin and a scowl ready for anyone who wasted clinic time. She shoved the skin at Kenzō when he reached the fence.

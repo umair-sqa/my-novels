@@ -126,6 +126,8 @@ In the last dark before gray, Hinata pressed one more knot and felt the braid go
 
 Gray began at the eastern ditch while the humming still ran.
 
+Karin felt it first, on her knees by the stone. Far to the north the pull let go at its source, all at once. Whatever was counting had what it came for.
+
 One by one the coins of light in the palms flickered. The pull slackened. Suzu's ice cracked and released ankles without tearing skin. Kenzō's Black peeled inward and dropped him to a sit against the stone before he could catch himself. Walkers blinked. Some fell to their knees. Some stared at their own glowing hands as the glow went out and left only the shallow rings behind.
 
 Asa started crying in ordinary child gasps. Her mother pulled her close and shook hard enough to rattle teeth. The fisherman stared at the ice cuffs melting around his feet and then at Suzu and then at nothing, mouth open on a hum that had nowhere left to go.

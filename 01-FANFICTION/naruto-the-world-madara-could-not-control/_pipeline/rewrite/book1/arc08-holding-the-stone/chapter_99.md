@@ -78,7 +78,7 @@ Mori's mouth moved a hair. "We keep what happens."
 
 "Something's been happening at night," Ukai said. He pushed a sheet across. Tally marks, copied from doorframes up the lane. An empty circle chalked once on the bench-house door itself, scrubbed since, the chalk ghost still faint in the grain.
 
-Kakashi tilted his head over the sheet. He watched Ukai's hands. Steady. Annoyed. The annoyance of a man who wanted a name and had only marks.
+Kakashi tilted his head over the sheet. He watched Ukai's hands. Steady, with a thumb that kept rubbing the same corner of the sheet. A man who wanted a name and had only marks.
 
 "Four branded palms," Okabe said. "Karin's count as of yesterday evening. Threads of chakra from each, pulling north. She can feel them. We cannot cut them."
 

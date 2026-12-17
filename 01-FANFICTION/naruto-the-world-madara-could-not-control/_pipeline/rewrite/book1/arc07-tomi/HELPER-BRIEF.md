@@ -34,3 +34,4 @@ Commit only the chapter files and `<arc folder>/reports/chNN_helper.md` (three l
 - End on the hook. No mood or summary paragraph after it.
 - No named feelings anywhere, dialogue included: fear, afraid, frightened, angry, proud, hated, grateful. Show the face, hands, breath.
 - Each chapter does its own map beat once; don't start the next chapter's beat.
+- Give each POV its own way of noticing (from the Arc 8 ChatGPT review): Hinata sees chakra and anatomy, Hisame cold and hands, Akane positions and threats, Kenzō duties and boundaries, Sasuke threads and script, Naruto people's faces and food. Don't give every POV the same "jaw tightened, knuckles white" beat.

@@ -16,7 +16,7 @@ By midmorning the land stood in a wide ring around the stone.
 
 Kenzō had walked the stone at dawn alone first, his morning habit, spear grounded, breath counted, Black held down until the day asked for it. He had watched the lane fill and had let it. An heir who answered in a closet answered nothing.
 
-He had sent a White to the ferry lodging at sunup with a plain word: midmorning, the rock, the whole strip watching. The soft woman had come on her own feet. She had brought no escort and no second letter. The clear wax was already spent on the second of August. Today needed only a mouth and a crowd.
+He had sent a White to the ferry lodging at sunup with a plain word: midmorning, the rock, the whole strip watching. The soft woman had come on her own feet. She had brought no escort and no second letter. The letter in clear wax had done its work on the first of August, and the offer had followed on the second. Today needed only a mouth and a crowd.
 
 Marked palms hung open at their sides. Families stood behind them. Akane held the nine in a tight knot under the alder. Mori, Okabe, and Ukai took a short plank bench. Hayato rested his stick across his knees.
 
