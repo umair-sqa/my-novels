@@ -196,7 +196,7 @@ Her mother's hand on the rail was slower now. Every rung. Slower.
 
 "I am counting," said Haruka, very faintly. "You're the one who's slowing down."
 
-Akane laughed, there on the ladder in the dark. It came out of her like a sob, cracked in half, in the dark.
+Akane laughed, there on the ladder in the dark. It came out of her like a sob, cracked in half.
 
 ---
 
