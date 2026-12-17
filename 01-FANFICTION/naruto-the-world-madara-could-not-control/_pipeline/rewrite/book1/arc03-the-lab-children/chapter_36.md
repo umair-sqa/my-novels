@@ -2,7 +2,7 @@
 
 *February. Kōgetsu.*
 
-Mori Tetsu kept the docket, and the docket for the children's case filled up in four days.
+February held Kōgetsu in deep snow, with paths dug shoulder-high between the tents and the bench house. Mori Tetsu kept the docket, and the docket for the children's case filled up in four days.
 
 He had a clean sheet for it, ruled in his own hand. A line for each claimant. A column for what they asked. A column for who brought it, and one for what they brought with them, because Okabe said that column mattered more than the court liked to admit.
 
@@ -58,7 +58,7 @@ He looked down his columns. Then, at the foot of the sheet, in smaller writing, 
 
 ---
 
-Naruto ate standing up. He always did when something bothered him.
+That night the inn smelled of wet wool and boiled barley, and snow ticked against the shutters. Naruto ate standing up. He always did when something bothered him.
 
 The inn's one table wobbled under the elbows of the bench. Okabe had his hands folded on it. Mori's brush hovered. Sasuke sat at the end with both palms flat on the wood, which was how Naruto had learned to tell he was angry.
 
@@ -94,7 +94,7 @@ Okabe watched him a long moment. Then he wet the brush, put a few words on the p
 
 ---
 
-They read the claims in the stable, because nowhere else would hold the land.
+At midmorning the next day the sky was low and white, and the yard was trampled to slush by the crowd. They read the claims in the stable, because nowhere else would hold the land.
 
 Akane took the floor at the front, last in the line of children, so she could keep every one of them in sight. Jūgo had dragged the cots into the snow and set planks across two trestles for the bench. People packed in between the stalls and stood in the doorway with snow blowing past their ankles. Shinjirō sat behind the children with Yuzu buttoned inside his coat.
 
@@ -144,7 +144,7 @@ Sagi read the Grass petition last, every word, all the way to *kingdom*. Nobody 
 
 ---
 
-The tall man's door had a gap under it, and Suigetsu had spent most of the evening lying on the corridor boards with one eye to that gap.
+The inn's upstairs corridor was dark and cold enough to see his breath. The tall man's door had a gap under it, and Suigetsu had spent most of the evening lying on the corridor boards with one eye to that gap.
 
 He saw boots. He saw the bundle's shadow on the floor, leaned in the corner. Around the time the inn's lamps went down, the boots crossed to the stair and went down it, and Suigetsu heard the supper bowls start up below.
 

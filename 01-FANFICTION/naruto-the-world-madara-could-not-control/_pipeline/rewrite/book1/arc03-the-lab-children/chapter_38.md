@@ -2,7 +2,7 @@
 
 *February. Kōgetsu.*
 
-Two days the five judges had sat behind the inn's closed door, and Shun was the one awake when the three came.
+It was the dead of a February night in Kōgetsu, with the fires in the yard sunk low and a hard frost on the snow. Two days the five judges had sat behind the inn's closed door, and Shun was the one awake when the three came.
 
 He lay on his cot under the stable rafters with his blanket pulled to his chin and his eyes open. Every morning Karin gave him an hour in the clinic, with a cup of tea she made him finish first. Reach out a little. Feel the edge of the next person. Stop when your head starts to ring.
 
@@ -58,7 +58,7 @@ The light went out of his skin by slow degrees. His chest heaved.
 
 ---
 
-Since midnight Sasuke had kept his usual seat at the second well, legs over the edge.
+The stars over the second well were sharp and very cold. Since midnight Sasuke had kept his usual seat at the second well, legs over the edge.
 
 He'd felt the three leave the fires. He'd felt Shun wake, and Akane, and he'd sat there with both hands on the well's stone lip and let her have it, because she'd have had it. Under his right palm the old stone had cracked straight across.
 
@@ -148,7 +148,7 @@ Mori's brush was already moving.
 
 ---
 
-Naruto heard Kurogane before he saw him.
+By late morning the sun was out on the snow, hard enough to make the yard glare. Naruto heard Kurogane before he saw him.
 
 The captain had gone out to the toll board while Mori was still pinning the ruling to it, and he planted himself in front of it and pitched his voice for the whole yard.
 
@@ -170,7 +170,7 @@ Mizuchi bowed to the bench until his forehead nearly touched his knees.
 
 ---
 
-Eleven days on, in Konoha, Minato put his name to a single page. Two elders watched him do it from the far side of the desk.
+Eleven days on, in Konoha, on a wet afternoon with the first thaw dripping off the tower eaves, Minato put his name to a single page. Two elders watched him do it from the far side of the desk.
 
 "Over the council's objection," Homura said.
 

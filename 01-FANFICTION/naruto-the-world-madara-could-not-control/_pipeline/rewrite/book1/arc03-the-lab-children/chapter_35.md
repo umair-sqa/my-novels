@@ -2,7 +2,7 @@
 
 *Late January into February. Kōgetsu, and a beach on the Mist coast.*
 
-On the second night of the snow, the reading teacher's lamp went out early, and Akane noticed.
+Snow had been falling on Kōgetsu for two days, soft and steady, burying the rota stick to its middle notch. On the second night of the snow, the reading teacher's lamp went out early, and Akane noticed.
 
 She had stopped sleeping the night the team left for the coast. She walked instead. Round the stable, past the frozen trough, along the rota stick with its notches, the fork riding at her hip.
 
@@ -40,7 +40,7 @@ Karin listened without a word. Then she knelt, pulled the chest out from under t
 
 ---
 
-Through a crack in the hut door, Shinjirō watched two young men decide not to fight.
+The sea was flat and gray that morning, and a thin crust of ice edged the shingle where the waves had dried. Through a crack in the hut door, Shinjirō watched two young men decide not to fight.
 
 It was the first morning on the beach. The envoy's clerk had brought a letter up the shingle on a tray, and Sasuke had read it on the step. Then he walked down to the envoy's fire with it and held it out.
 
@@ -88,7 +88,7 @@ He talked about the Police barracks, and the old woman who sold sweet chestnuts 
 
 ---
 
-Halfway through the second night, the small chest went still under Sakura's hands. She was moving before that silence had lasted a full second.
+The fire in the fisher's hut had burned to a red bed, and the wind off the Mist coast pushed cold through every gap in the walls. Halfway through the second night, the small chest went still under Sakura's hands. She was moving before that silence had lasted a full second.
 
 "No," she said, very low, and was on her knees with both palms flat on the tiny ribs.
 
@@ -136,7 +136,7 @@ She laughed once, wetly, into her hands.
 
 ---
 
-By the third morning the wailing had turned to talk, and the first full sentence Yuzu said to anyone was a demand for fish.
+The third morning came up clear, with low sun on the wet stones and gulls loud over the spit. By then the wailing had turned to talk, and the first full sentence Yuzu said to anyone was a demand for fish.
 
 Sakura missed it. She had finally gone under, propped in the corner with her chin on her chest, the first real sleep since the salt house. She missed Shinjirō's laugh, rusty and much too loud, a sound he plainly hadn't made in years. She missed Daichi tearing out the door and down the stones to tell the Mizukage's swordsman, of every person on that beach, about the fish.
 
@@ -158,7 +158,7 @@ Chōjūrō had seen it as well. His knife had gone still inside the fish.
 
 ---
 
-Yuzu came home lying on a litter. They followed the shore north for four days, then cut inland over the hills, and the whole trip took nine.
+Yuzu came home lying on a litter, in the middle of a bright February afternoon, with the snow on the road packed hard and blue in the shade. They followed the shore north for four days, then cut inland over the hills, and the whole trip took nine.
 
 Akane saw them from the stable door. The whole land had come out into the snow, more than two hundred people lining the road without a word.
 

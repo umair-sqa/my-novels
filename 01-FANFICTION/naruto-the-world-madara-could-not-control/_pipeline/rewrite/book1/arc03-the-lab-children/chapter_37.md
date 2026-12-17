@@ -2,7 +2,7 @@
 
 *February. Kōgetsu.*
 
-Mizuchi stood up with his papers, and the stable went quiet for Kiri.
+By midmorning the stable roof was shedding last night's snow in slow wet slides. Mizuchi stood up with his papers, and the stable went quiet for Kiri.
 
 Sasuke had the end plank. From there he could see the whole long room at once. The children sat in their row at the front, with Naruto cross-legged beside them and chalk dust to his elbows. Koharu's four masks lined the left-hand stalls. The Grass men were packed by the door, the Rain families on hay bales at the back.
 
@@ -90,7 +90,7 @@ Okabe sat quiet for a long breath. His eyes went to the end of the bench, where 
 
 ---
 
-Akane counted before she moved.
+It was past noon now. Gray light came through the open stable door, and the crowd's breath hung under the rafters. Akane counted before she moved.
 
 She did it with her eyes alone, the count she'd kept every night under the granary. Ren at her left hip, reading the room. Hotaru with her lids squeezed shut. Shun under his blanket even here. Suzu, silent today. Kaito with his sleeves tugged down to the knuckles. Natsu, chalk in his fist. Daichi, elbows tucked in tight. Yuzu, on their father's shoulder.
 
