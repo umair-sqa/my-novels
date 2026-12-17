@@ -4,7 +4,7 @@
 
 ---
 
-On the night of 30 March, in hard rain, she had swallowed the ring on the porch steps, between the fourth step and the fifth.
+In the hard rain she had swallowed the ring on the porch steps, between the fourth step and the fifth.
 
 It went down hard, a cold smooth weight with no edge anywhere on it, and sat under her breastbone for a while, deciding. Then it went on down. Haruka set her cane on the fifth step and breathed through her nose until her throat stopped trying to bring it back.
 

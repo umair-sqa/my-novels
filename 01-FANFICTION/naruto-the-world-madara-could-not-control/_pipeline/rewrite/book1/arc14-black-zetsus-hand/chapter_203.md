@@ -213,6 +213,6 @@ She turned her face toward her daughter's voice.
 
 For a moment she said nothing, and Akane, running, saw her mother's lips finish the number she had been on.
 
-Then Haruka spoke, quite calmly, in the same flat tone she used on the drill line on any ordinary morning, and Akane one of her pupils.
+Then Haruka spoke, quite calmly, in the flat tone she used on the drill line every morning, with Akane one more pupil in the row.
 
 "Count the steps."
