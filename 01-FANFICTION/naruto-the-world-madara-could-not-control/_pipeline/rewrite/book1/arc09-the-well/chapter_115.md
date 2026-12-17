@@ -20,7 +20,7 @@ Toma's jaw worked. "She is not your girl."
 
 "She was." The Matron set a bowl in front of Kirie first. "Raised. Fled. Returned. The columns remember even when mouths forget."
 
-Kirie's face stayed calm. She took the spoon. She did not look at Toma when she swallowed.
+Kirie's shoulders stayed level. She took the spoon. She did not look at Toma when she swallowed.
 
 Naruto lifted his bowl and sniffed. "This is actual food. I was ready for chalk soup."
 
@@ -50,7 +50,7 @@ Toma watched Kirie's hands. Steady. Too steady. He wanted her to spit, to stand,
 
 Naruto's grin went thin. "We've heard that speech. It ends bad for the speaker."
 
-"Does it." The Matron turned her face to him with the same calm she used for tide tables. "Naruto Uzumaki. Fox of the Leaf. Written in the Tallyman's last clean hand at two hundred bars of Leaf gold, or the living beast if gold fails. A pleasant number. Round. Easy to teach children."
+"Does it." The Matron turned her face to him with the flat eyes she used for tide tables. "Naruto Uzumaki. Fox of the Leaf. Written in the Tallyman's last clean hand at two hundred bars of Leaf gold, or the living beast if gold fails. A pleasant number. Round. Easy to teach children."
 
 Naruto's knuckles whitened on the spoon. Sasuke's mouth flattened. Toma felt the air leave the room and come back hotter.
 
@@ -118,7 +118,7 @@ Toma lay on a pallet in a terrace room with a slit window on the open ring. Star
 
 Naruto snored once and stopped when Sasuke kicked his ankle. Sasuke kept the wall at his spine and his eye shut, listening to threads Toma could not see.
 
-Toma kept watch. He tracked Kirie's breathing. He tracked the door latch. He turned the Matron's kind voice over in his head until it wore a groove. Cold hands. Ink thumb. Offers that smelled like rope dressed as kindness.
+Toma kept watch. He tracked Kirie's breathing. He tracked the door latch. He turned the Matron's kind voice over in his head until it wore a groove. Cold hands. Gray print on every cup. Offers that smelled like rope dressed as kindness.
 
 Wind pressed the slit window. On the terraces below, a sleeper hummed three notes and went quiet when a lamp child whispered. Toma's hand found the boat hook under his blanket and rested there.
 
@@ -142,7 +142,7 @@ Near dawn the Matron sent a child with lamp and broth. The girl set the cups dow
 
 Toma's throat tightened. "You stay off that path now."
 
-Kirie opened her eyes then. Calm. Weather-clear. "I heard you last night. I left your no standing."
+Kirie opened her eyes then. Weather-clear, hands still under her cheek. "I heard you last night. I left your no standing."
 
 "Good," Toma said. He meant more and kept it behind his teeth, as she had taught him to keep soft names.
 
@@ -154,7 +154,7 @@ They walked the terraces under escort of two lamp children who never spoke. Blac
 
 Toma kept Kirie on his left and the boat hook loose in his right. Naruto tried a joke on a boy with a lamp pole and got a blank stare for pay. Sasuke's eye leaked when he glanced at the shaft mouth too long.
 
-The Matron met them at noon with tea and a lesson slate for a class of seven. She taught addition while they stood in the doorway. Kind voice. Cold pointer. Ink thumb correcting a child's seven into a cleaner seven.
+The Matron met them at noon with tea and a lesson slate for a class of seven. She taught addition while they stood in the doorway. Kind voice. Cold pointer. A gray nail correcting a child's seven into a cleaner seven.
 
 "Guests may watch," she said. "Watching is free. Belonging costs."
 
@@ -186,7 +186,7 @@ Sasuke's chair legs scraped. "We're done eating."
 
 "Then I clear now."
 
-She rose and began to clear. Bowl. Cup. Slate. The lamp made a small circle of gold on her ink-stained thumb as she stacked the clay. Wind from the shaft stair moved her gray hair. Children hummed somewhere on a lower terrace, thin and half awake.
+She rose and began to clear. Bowl. Cup. Slate. The lamp made a small circle of gold on her thumb as she stacked the clay. Wind from the shaft stair moved her gray hair. Children sang three thin notes somewhere on a lower terrace, half awake.
 
 Naruto watched her hands. Sasuke watched the stair. Kirie watched the empty air above the Matron's shoulder, listening past the room.
 
