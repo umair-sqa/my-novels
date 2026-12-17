@@ -2,7 +2,7 @@
 
 *October. Kōgetsu.*
 
-Gaara came down off the hills in the late afternoon, with the October sun already low behind him. He walked the last stretch himself, because he wanted to see the place before anyone told him what to think of it.
+Gaara came down off the hills in the late afternoon, with the October sun already low behind him and the millet in the near field heavy and turning gold. He walked the last stretch himself, because he wanted to see Kōgetsu before anyone told him what to think of it.
 
 His sand carried his gourd and his pack and left his feet free. The road came down off the hills between scrub and dry riverbed, past a line of surveyors' stakes with faded ribbons, and then the land opened out in front of him. Tents. A stable with a new roof. Two wells. A strip of green along a wall, where somebody had been watering seedlings by hand.
 
@@ -26,7 +26,7 @@ A girl of eleven or so was standing at his elbow with a pencil behind her ear. S
 
 ---
 
-That night, under a clear cold sky, Gaara climbed onto the stable roof.
+That night, under a clear cold sky, with the smell of cut straw drifting in off the fields and his breath just showing in the air, Gaara climbed onto the stable roof at the edge of the camp.
 
 Sasuke was already up there, sitting on the ridge with his arms around one knee, watching the stone hut by the second well. A lamp burned inside it. Naruto was asleep on its step, flat on his back, one arm flung out across the dirt.
 
@@ -48,11 +48,11 @@ Sasuke's jaw tightened. His eyes stayed on the lamp in the hut.
 
 ---
 
-The meeting was held at midmorning under a patched sail with a fish sewn on it, on chairs borrowed from the tents.
+The meeting was held at midmorning on the open ground between the two wells, under a patched sail with a fish sewn on it, on chairs borrowed from the tents. The night's chill had not yet gone out of the air, and dry leaves from the windbreak had blown in across the dirt.
 
 Ōnoki had a crate and was complaining about his back. Mei had the cane chair, and somehow made it look like a throne. Tsunade arrived last, at noon, with Shizune half a pace behind her and a face like weather coming in. She took the milking stool without comment and folded her arms.
 
-Darui sat on the ground, cross-legged, with his long sword across his knees.
+Darui sat on the ground with his legs crossed and his long sword across his knees.
 
 "The Raikage sends his regards," he said, in the tone of a man reading off a card. "And his apologies. And he says Cloud's word is my word today." He scratched his jaw. "So be nice to me."
 
@@ -60,7 +60,7 @@ Naruto had taken a patch of dirt on the shade's rim, with his knees drawn up. Ga
 
 Sasuke was nowhere near.
 
-Gaara found him later, by looking for the place farthest from the sail where a person could still see it. He was up on the stable roof, sitting on the ridge with one knee drawn up, the low sun behind him. His eyes never left the sail.
+Gaara found him later, by looking for the place farthest from the sail where a person could still see it. He was up on the stable roof, sitting on the ridge with one knee drawn up, the noon sun hard and white on the tiles around him. His eyes never left the sail.
 
 "You could come down," Gaara said from the eaves.
 
@@ -78,7 +78,7 @@ Gaara felt the sand in his gourd shift, very slightly, as it did near deep water
 
 ---
 
-Obito lowered himself onto the bare ground in the middle of the circle and rested the iron cuffs on his knees.
+By then the shadow of the sail had begun to slide east across the dirt, and the afternoon had turned warm and still, the way October afternoons in Kōgetsu did before the cold came back at dusk. Obito lowered himself onto the bare ground in the middle of the circle and rested the iron cuffs on his knees.
 
 "I kept eyes," he said.
 
@@ -118,11 +118,11 @@ Obito looked down at the disc. Gaara watched his face, and saw nothing on it, an
 
 ---
 
-The shade was quiet for a long time after that.
+The shade was quiet for a long time after that. Out past the edge of the sail, the wind lifted chaff off the stubble fields and let it fall again.
 
 Then Obito told them what he wanted.
 
-A team, drawn from all five villages, sworn to all five together, answering to no single Kage. Its work would be to find the eyes he had sold and the children who had been taken since, and to bring them back. And whatever it found, eyes or children, would go to none of the villages. It would come here, to the land, which belonged to nobody.
+A team, drawn from all five villages, sworn to all five together, answering to no single Kage. Its work would be to find the eyes he had sold and the children who had been taken since, and to bring them back. And whatever it found, eyes or children, would go to none of the villages. It would come here, to Kōgetsu, which belonged to nobody.
 
 "That's it," Obito said. "That's my request."
 
@@ -150,7 +150,7 @@ Darui scratched at his jaw again, slower this time.
 
 Everyone looked at Tsunade.
 
-She sat on the milking stool with her hands on her knees, and Gaara saw her look past Obito, past the circle, to the stable roof where a dark-haired boy sat on the ridge with the sun behind him. Her gaze rested there a while. Then it moved to Naruto, standing in the middle of the shade with a stolen child's coin on his hand.
+She sat on the milking stool with her hands on her knees, and Gaara saw her look past Obito, past the circle, to the stable roof where a boy with dark hair sat on the ridge in the hard light. Her gaze rested there a while. Then it moved to Naruto, standing in the middle of the shade with a stolen child's coin on his hand.
 
 "Leaf agrees," she said. "Damn you."
 
@@ -172,9 +172,9 @@ She nodded once, hard, and slipped back out into the sun.
 
 ---
 
-Afterward, with the October afternoon already cooling, when the Kage had gone off in ones and twos to argue about who would lead it, Gaara stayed behind.
+Afterward, late in the day, with the October afternoon already cooling and the borrowed chairs standing empty under the sail, when the Kage had gone off in ones and twos to argue about who would lead it, Gaara stayed behind.
 
-Obito was still sitting on the ground. Yamato stood behind him, patient. The sun had moved, and half of Obito was in the light now, and the eye in the light was very hard to look at for long.
+Obito was still sitting on the ground. Yamato stood behind him with his hands folded. The sun had moved, and half of Obito was in the light now, and the eye in the light was very hard to look at for long.
 
 Gaara sat down on the dirt across from him, without his chair, and let his sand settle quietly back into the gourd.
 
