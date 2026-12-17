@@ -1,6 +1,6 @@
 # Arc 10 review and fix brief (for a helper agent)
 
-You are the arc editor for Arc 10 (chapters 127 to 142, folder arc10-clause-nine/). Read first: ../STYLE-GUIDE-DRAFT.md, ../../voice.md, arc10-clause-nine/plans/arc09_map.md, arc07-tomi/HELPER-BRIEF.md (hard rules and the lessons sections), arc09-the-well/chapter_126.md, then all of 127 to 142 in order.
+You are the arc editor for Arc 10 (chapters 127 to 142, folder arc10-clause-nine/). Read first: ../STYLE-GUIDE-DRAFT.md, ../../voice.md, arc10-clause-nine/plans/arc10_map.md, arc07-tomi/HELPER-BRIEF.md (hard rules and the lessons sections), arc09-the-well/chapter_126.md, then all of 127 to 142 in order.
 
 ## Write the review
 Save reviews/arc10_review.md: per chapter, 3 to 6 lines (what works, what fails, the fix you made). Then a short arc section: continuity, pacing, character voices, whether each chapter's hook pays off in the next.
