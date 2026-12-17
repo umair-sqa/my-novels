@@ -4,7 +4,7 @@
 
 ---
 
-The annex smelled of boiled cloth and rice that had gone soft in the pot.
+In the gray morning of the third, the annex smelled of boiled cloth and rice that had gone soft in the pot.
 
 Naruto sat on a stool with his sleeves rolled and gold low in his palms. Sasuke lay on the cot with both eyes wrapped in clean linen. Blood had already marked two thin lines through the new wrap. The cloth drank it and stayed warm under Naruto's fingers.
 
@@ -72,7 +72,7 @@ Sasuke's head tipped a fraction toward the voice. "If she says lie still for a m
 
 ---
 
-Sakura arrived on the fourth with dust on her boots and a leaf plate that had traveled hard.
+Sakura arrived on the afternoon of the fourth with dust on her boots and a leaf plate that had traveled hard.
 
 She filled the annex doorway and owned it before she spoke. Kakashi tipped his head from the porch rail and gave her the floor. Naruto stood so fast the stool scraped.
 

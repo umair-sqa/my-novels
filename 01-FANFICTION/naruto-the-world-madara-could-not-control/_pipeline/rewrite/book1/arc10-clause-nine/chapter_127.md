@@ -4,7 +4,7 @@
 
 ---
 
-Ice clung to the rails of Saeko's boat when the hull kissed the dugout shelf.
+Early on the twenty-third, ice clung to the rails of Saeko's boat when the hull kissed the dugout shelf.
 
 Naruto had one foot on the boards and one still on the dugout lip. Madara's last words from the floe still sat in his ears: she wakes in me.
 

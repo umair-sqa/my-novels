@@ -74,7 +74,7 @@ Kenzō's free hand tightened on the spear shaft until the grain bit. He kept the
 
 ---
 
-Kushina sat on the long-house step with her back to the open door and her palms resting empty on her thighs.
+Later that day Kushina sat on the long-house step with her back to the open door and her palms resting empty on her thighs.
 
 Akane stood opposite with the nine behind her in a ragged line. Suzu's knuckles still held a frost ghost. Shun's eyes stayed half shut. Asa clung to her mother's sleeve at the edge of the group, small palm turned in against her skirt.
 

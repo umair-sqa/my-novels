@@ -150,7 +150,7 @@ Naruto's grin flashed. "Theater is free. Paper costs sleep."
 
 ---
 
-Sakura's letter arrived on a toad that smelled of clinic soap and road dust.
+That afternoon, Sakura's letter arrived on a toad that smelled of clinic soap and road dust.
 
 Naruto met it on the tower steps with ink still under his nails. The toad blinked, spat the scroll into his palm, and demanded a rice cracker with the dignity of a small lord. Naruto paid. He broke the seal with his thumb.
 

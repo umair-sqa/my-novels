@@ -4,7 +4,7 @@
 
 ---
 
-The sledge runners hissed over old snow and harder ice.
+At first light on the twentieth, the sledge runners hissed over old snow and harder ice.
 
 Haruka rode under a borrowed coat that smelled of seal fat and someone else's smoke. The cold found the gaps at her wrists. Eleven years in the Well had taught her to count stairs by echo. Out here the world was flat and loud with wind, and every sound arrived without walls to shape it.
 

@@ -66,7 +66,7 @@ Suzu laughed under her breath and went back to the trough.
 
 ---
 
-The school stood halfway up the hill, where the ground lifted above the roofs and caught whatever breeze the valley allowed.
+Later that afternoon she climbed to the school, which stood halfway up the hill, where the ground lifted above the roofs and caught whatever breeze the valley allowed.
 
 The children had already gathered in the yard when she came up the path. They sat in two rows around a broad wooden basin of water. A few had brought cups. One boy had brought a cooking pot, which the schoolmaster had taken off him and set on the porch.
 

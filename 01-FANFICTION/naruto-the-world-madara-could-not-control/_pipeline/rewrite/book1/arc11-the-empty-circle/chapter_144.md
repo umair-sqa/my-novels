@@ -4,7 +4,7 @@
 
 ---
 
-Kirie sorted the Matron's papers on the bench-house table with one good hand.
+On the morning of the sixth, Kirie sorted the Matron's papers on the bench-house table with one good hand.
 
 The burned one stayed open on her coat. Fingers that would not close. Palm pale where black fire had eaten the hitch and left the flesh living. Toma held each sheet flat with both thumbs so the wind from the open shutter could not curl a corner before she read it.
 
