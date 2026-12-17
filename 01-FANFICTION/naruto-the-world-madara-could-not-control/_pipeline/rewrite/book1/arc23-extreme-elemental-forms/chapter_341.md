@@ -144,7 +144,7 @@ A rock the size of a man's head was sitting on the peak beside him, where nothin
 
 Then the air rippled round Toki.
 
-He was on the shelf. He was on his back on the black stone with the frame lying on its side next to him and Sasuke standing over him. One of Sasuke's eyes was ringed and red and it was looking at him very closely. Yuuto was sitting up a few paces off with Noriko holding him by both shoulders.
+He was on the shelf. He was on his back on the black stone with the frame lying on its side next to him and Sasuke standing over him. Sasuke's eyes were ringed and red, and they were on him very closely. Yuuto was sitting up a few paces off with Noriko holding him by both shoulders.
 
 "You flashed," said Sasuke.
 
