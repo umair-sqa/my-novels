@@ -24,7 +24,7 @@ That had always been the trick of it. In the years with the eye he had never nee
 
 Now he had two plain eyes and a head that had been working without help for most of a year. They had been a slow year, and a good one.
 
-So. Cold, and wind, and no sun. No shelter in sight. People in light summer clothes, some barefoot. A man could last an hour out here, maybe two. A child less. The woman with the green scarf, perhaps half that, from the look of her feet.
+So. Cold, and wind, with neither sun nor shelter in sight. People in light summer clothes, some barefoot. A man could last an hour out here, maybe two. A child less. The woman with the green scarf, perhaps half that, from the look of her feet.
 
 He could not carry forty people anywhere. He did not know where anywhere was.
 
@@ -188,7 +188,7 @@ Then the world snapped shut and he was on his knees on warm wood.
 
 The bench-house. He knew the smell of it. Dust and ink and old rice straw, and morning light coming gold through the door.
 
-The room was full of people. The woman in the green scarf was wrapped in three blankets on the floor with Masu rubbing her feet between his big hands. The boy had Kakashi's jacket still and was drinking something hot. Goro sat against the wall with his eyes shut and his chest going up and down.
+The room was full of people. The woman in the green scarf was wrapped in three blankets on the floor with Masu rubbing her feet between her big hands. The boy had Kakashi's jacket still and was drinking something hot. Goro sat against the wall with his eyes shut and his chest going up and down.
 
 Kushina had gone straight to the hearth and was holding both hands over it, close enough to scorch, while Minato stood behind her with his palms on her shoulders and said nothing at all.
 

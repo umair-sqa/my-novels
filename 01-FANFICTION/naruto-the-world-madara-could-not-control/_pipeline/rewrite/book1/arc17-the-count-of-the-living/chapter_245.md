@@ -1,8 +1,8 @@
 # Chapter 245: Sage
 
-*4 July, year twelve. First light, cool and gray, the dew still heavy on the barley; the dead trunk at the south edge of the land.*
+*4 July, year twelve. First light, cool and gray, the dew still heavy on the barley; the split trunk at the south edge of the land.*
 
-The trunk split at dawn with a sound like a green branch breaking.
+The trunk split open at dawn, loud in the cool still air, with a sound like a green branch breaking.
 
 Naruto was on his feet before the sound finished. He had been sitting against the nearest Purple post with his eyes shut, not sleeping, holding nine clones out in the barley with water buckets and the tenth by Okabe's elbow. The tenth popped. So did the other nine. All their memories came back into him at once, all saying the same thing.
 
@@ -44,7 +44,7 @@ She stood in the opening of the seam. For the first time she was all the way out
 
 The third eye at her brow was open and red, and the two pale ones were open too, and for the first time since waking there was something in her face Naruto could read.
 
-She was angry. She did not say so. Her mouth had gone thin, and the skin around her eyes had drawn tight.
+Her mouth had gone thin, and the skin around her eyes had drawn tight.
 
 Behind her, the bark was split in long gray cracks where the threads had gone. Hundreds of them. The trunk had taken a night of hammering, and it showed.
 
@@ -150,9 +150,9 @@ Naruto heard it from fifteen paces. It was barely more than a breath, and it car
 
 "What?"
 
-"She mends from the root up. I watched her do it all night, in that gray place." Madara coughed. Sakura pressed down on his chest and told him to shut up. He did not shut up. "The roots under the ground are where she drinks. Mark the bark near the ground, and she has to reach down for it. She hates to reach down."
+"She mends from the root up. I watched her do it all night, in that gray place." Madara coughed. Sakura pressed down on his chest and told him to shut up. He did not shut up. "The roots under the ground are where she drinks. Mark the bark near the ground, and she has to reach down for it. She won't bend down if she can help it."
 
-"How do you know she hates it?"
+"How do you know?"
 
 "Because I do," said Madara, "and I learned it from her."
 
@@ -230,7 +230,7 @@ Kaguya was reading him, line by line, a clerk with a page.
 
 Her eyes went over the orange rings round his. Then down to his right palm, where a faint old mark still showed in the skin, the half-sun that Hagoromo had pressed there twelve years ago, long faded now to a pale scar. Then up to the red and gold coat of fox chakra over his skin.
 
-Something moved in her face. It was small and very old.
+A crease deepened between her pale brows, brief and dry.
 
 "You carry my son's mark in your hand," Kaguya said, "and my chakra in your belly."
 

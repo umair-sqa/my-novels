@@ -16,7 +16,7 @@ He turned his left eye toward her. It was like looking through a window someone 
 
 "A bear," he said.
 
-"Wrong," she said, very pleased, and climbed down.
+"Wrong," she said, grinning round her small teeth, and climbed down.
 
 ---
 
@@ -50,7 +50,7 @@ She came in and knelt and turned his face up with two fingers and peered into th
 
 "A what?"
 
-"A school. Children are bored. Someone's teaching letters on the blocks with chalk." She stood up. "Madara's been asking for you. Tomorrow. Tonight you eat something and you sleep again."
+"A school. Children climb the blocks all day. Someone's teaching letters on them with chalk." She stood up. "Madara's been asking for you. Tomorrow. Tonight you eat something and you sleep again."
 
 ---
 
@@ -80,7 +80,7 @@ Naruto shoved the sacks through, one and then the other, and pulled his hands ba
 
 "How are they?" Sasuke said, through his teeth.
 
-"Bored. Cold. Alive. Somebody's grandmother is running the kitchen now and nobody dares cross her." A pause. "Go away, Sasuke. You're bleeding on the drill yard."
+"Fidgeting. Cold. Alive. Somebody's grandmother is running the kitchen now and nobody dares cross her." A pause. "Go away, Sasuke. You're bleeding on the drill yard."
 
 The crack closed. Sasuke sat down on the dirt and let Sakura hold his head.
 

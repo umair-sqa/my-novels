@@ -1,6 +1,6 @@
 # Chapter 251: What Is Left
 
-*6 July, year twelve. Night, warm and clear, the stars thick over the south fields and a thin moon rising late; the roots of the dead trunk.*
+*6 July, year twelve. Night, warm and clear, the stars thick over the south fields and a thin moon rising late; the roots of the split trunk.*
 
 Madara found the boy sitting on a root.
 
@@ -10,7 +10,7 @@ The seam was shut. She had gone back inside at sunset and closed it, and since t
 
 Madara lowered himself onto the root beside him, one hand on the bark for balance. It took a long time. Sakura's stitches pulled in his side. His heart missed, and caught, and went on.
 
-Sasuke did not offer to help. Madara was grateful for it.
+Sasuke did not offer to help. Madara let out a slow breath and kept his eyes on the bark.
 
 ---
 
@@ -32,7 +32,7 @@ At the far edge of the field, beyond the last lamp, five figures stood in a row.
 
 "What was it?"
 
-"Fear, mostly. It looks the same from outside."
+"Habit, mostly, and a whip they remembered. From outside you can't tell them apart."
 
 Sasuke said nothing to that. After a while Madara found he was still watching the five of them, and made himself stop.
 
@@ -126,7 +126,7 @@ She came from the Purple post where she had been sitting with Neji. She came qui
 
 Hinata's veins rose round her eyes.
 
-She was quiet for a long moment. Her face changed while she looked. It went very still, and then something in it softened, almost into pity.
+She was quiet for a long moment. Her face changed while she looked. It went very still. Her brow knit, and the corners of her mouth dropped.
 
 "Yes," she said. "A thin gray line. It goes from under his ribs straight down through the root he's sitting on, and on down into the earth, and from there into the trunk." She swallowed. "It's very thin. It's beating. Like a pulse."
 
@@ -198,7 +198,7 @@ He turned his ringed eyes on the field. On the empty stubble and the lamps and t
 
 Naruto's face worked.
 
-He was not a boy who hid much. Madara watched it all cross his face: the anger, the grief, the stubbornness, all piled up on each other and none of them winning. His hands had come out of their fold and closed into fists at his sides.
+He was not a boy who hid much. Madara watched it all cross his face: the brow pulling down, the lower lip shaking, the jaw locking hard, each fighting the others. His hands had come out of their fold and closed into fists at his sides.
 
 "There's a woman in the gravity world," Sasuke said, behind him.
 

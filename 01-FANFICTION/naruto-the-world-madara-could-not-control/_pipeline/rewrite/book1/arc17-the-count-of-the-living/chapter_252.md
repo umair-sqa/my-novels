@@ -1,6 +1,6 @@
 # Chapter 252: The Seal
 
-*7 July, year twelve. Dawn, cool and pink, a mist lying low over the empty stubble; the dead trunk and the crater at its foot.*
+*7 July, year twelve. Dawn, cool and pink, a mist lying low over the empty stubble; the gray trunk and the crater at its foot.*
 
 Naruto did not sleep.
 
@@ -26,7 +26,7 @@ They came down to the crater at first light.
 
 Sasuke first, the cloth off his left eye now. The eye was open. It was dull and clouded, the ripple in it barely turning, but it was open.
 
-Then Madara, walking, with Sakura on one side of him and nobody on the other because he had refused anyone else. Then the rest of them in a loose half ring up on the lip: Akane with the cane, Kakashi out of the room at last with gray stone dust on his shoulders, Minato with nothing at his belt, Kushina, Hinata, Neji with his arm bound.
+Then Madara, walking, with Sakura on one side of him and nobody on the other because he had refused anyone else. Then the rest of them in a loose half ring up on the lip: Akane with the cane, Kakashi, let out of the room for one hour, with gray stone dust on his shoulders, Minato with nothing at his belt, Kushina, Hinata, Neji with his arm bound.
 
 Okabe kept to the far end, the register closed in his arms.
 
@@ -126,9 +126,9 @@ Kaguya looked up.
 
 All three eyes open now. She saw the light. She understood it at once, Naruto could see that, saw the understanding go across her face and then the thing under it.
 
-She was afraid.
+The whites showed round all three of her eyes, and her breath caught in a thin hiss.
 
-It was the first time. In five days of ash and bone and frozen worlds she had never once been afraid, and now she was, and it was terrible to look at. Her hands came off the bark. She started to rise.
+It was the first time. In five days of ash and bone and frozen worlds her face had never once broken, and now it had, and it was terrible to look at. Her hands came off the bark. She started to rise.
 
 "No," said Madara.
 

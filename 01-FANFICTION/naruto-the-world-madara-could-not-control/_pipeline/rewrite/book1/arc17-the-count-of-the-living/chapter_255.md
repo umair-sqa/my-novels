@@ -64,7 +64,7 @@ The Raikage had not come yet.
 
 He came at first light.
 
-Kenzō heard him before he saw him. A sound up the east road like weather, growing, and then a crack and a long rolling flash, and a figure came over the rise in a skin of white lightning so bright it left a mark on the eye.
+Kenzō heard him before he saw him. A rumble up the east road, growing, and then a crack and a long rolling flash, and a figure came over the rise in a skin of white lightning so bright it left a mark on the eye.
 
 It stopped at the edge of the camp. The light went out of it.
 
@@ -86,7 +86,7 @@ Everyone in the ring stopped moving.
 
 Kenzō knew the story. Everybody in the land knew it. Thirteen years ago a boy had come up through the floor of the hall at Iron, and the Raikage had broken half the hall trying to kill him, and had lost his arm to black fire before the day was out.
 
-The Raikage stood at the table. Sasuke stood in the door. Neither of them moved. His left eye was clear for the first time in weeks, the ringed one, faintly purple in the early light.
+The Raikage stood at the table. Sasuke stood in the door. Neither of them moved. His left eye was clear and steady, the ringed one, faintly purple in the early light.
 
 Then the Raikage walked to the bench-house. He walked straight, and his boots were loud on the packed earth, and Kenzō saw Kurogane's hand shift on his spear.
 
@@ -186,7 +186,7 @@ Ishiki pulled out the tenth chair and sat down in it.
 
 After that it went quickly.
 
-Kenzō had been afraid it would take days. It took most of a morning. They agreed that the council would meet at the stone, on this land, because nobody's village owned it. They agreed that every seat would be equal and that the land would hold the record. Okabe and Kirie would keep it, in two hands, so that each could check the other.
+Kenzō had braced himself for days of shouting. It took most of a morning. They agreed that the council would meet at the stone, on this land, because nobody's village owned it. They agreed that every seat would be equal and that the land would hold the record. Okabe and Kirie would keep it, in two hands, so that each could check the other.
 
 They agreed that Saeko would have a seat for every coast that wanted one, and Rain for the small countries round her. Mifune asked for nothing for Iron, and was given a seat anyway.
 
@@ -194,7 +194,7 @@ They agreed that Saeko would have a seat for every coast that wanted one, and Ra
 
 Nobody answered at first. The sun was well up now, over the hills, and it came through the dead white branches of the tree above the stone and lay across the table in long bars of light and shadow.
 
-Kirie was writing. Kenzō leaned over to see. At the top of the clean page, in her small square hand, she had already written the date and the place, and under it a single word.
+Kirie was writing. Kenzō leaned over to see. At the top of the clean page, in her neat upright hand, she had already written the date and the place, and under it a single word.
 
 *Dawn.*
 
@@ -214,6 +214,6 @@ Kenzō signed for the land. His hand was steady. He had practiced.
 
 Ishiki came last. He had no seal. He stood over the page for a while with his beads still in his fingers, and then he wet his thumb in the ink and pressed it on the paper beside the name Kirie had written for him, and left a small dark print there with whorls in it like any man's.
 
-He straightened. He looked up at the dead tree a long moment. Then he turned, not to the Kage, not to Kenzō, but to the two young men standing on either side of the stone.
+He straightened. He lifted his eyes to the dead tree and held them there. Then he turned his back on the Kage and on Kenzō, and faced the two young men standing on either side of the stone.
 
 "I'd like to speak to the two boys," Ishiki said. "Alone. Tonight, by the tree."

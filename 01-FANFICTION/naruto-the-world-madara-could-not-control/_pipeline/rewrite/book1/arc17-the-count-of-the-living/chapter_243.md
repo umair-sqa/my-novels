@@ -50,7 +50,7 @@ So she had brought them with her too.
 
 She turned round.
 
-Her face in the gray light was smooth and white and calm. Her three eyes rested on him without much interest. A bird had come down on her windowsill, and she was deciding whether to shoo it.
+Her face in the gray light was smooth and white and calm. Her three eyes stayed flat on him, her shoulders slack, a woman deciding whether to shoo a bird off her windowsill.
 
 "My son had those eyes," she said. "Hagoromo. He used them to take everything from me. And now you have them, and you come here to take a few more things." Her head tilted. "You are very like him. He also thought he could cut what I tied."
 
@@ -88,7 +88,7 @@ She was waiting for him to tire.
 
 Once he tried the other trick, the one that had saved him in the room under the well. He marked a stone in his mind, a small gray lump half buried in the dust beside her foot, and reached for it with the left eye, and swapped. For a heartbeat he was there, at her side, the sword already swinging.
 
-The stone was gone. The dust beside her foot was smooth. He was on his back again, far off, with the taste of blood in his mouth and her voice coming to him across the plain, mild and patient.
+The stone was gone. The dust beside her foot was smooth. He was on his back again, far off, with the taste of blood in his mouth and her voice coming to him across the plain, flat and unhurried.
 
 "That one was my son's," she said. "Did you think I had forgotten it?"
 
@@ -96,11 +96,11 @@ And he was tiring. His left eye was a hot nail now. Every time he used it the na
 
 He got up off the dust again and stood with the sword low and his chest heaving.
 
-"You have courage," Kaguya said. "That is also like him."
+"You keep getting up," Kaguya said. "That is also like him."
 
 She came a few steps closer across the dust, unhurried. Her hair dragged behind her and left a long smooth track.
 
-"Do you know what I was," she said, "before I came to this world? I was a gardener. That is all any of us are. We go to a world, and we plant, and we wait, and when the fruit is ripe we take it and go on to the next." Her head tilted. "I stayed. I liked it here. I made the mistake of having children."
+"Do you know what I was," she said, "before I came to this world? I was a gardener. That is all any of us are. We go to a world, and we plant, and we wait, and when the fruit is ripe we take it and go on to the next." Her chin lifted. "I stayed. I liked it here. I made the mistake of having children."
 
 Sasuke dragged his sleeve across his chin. It came away red.
 
@@ -128,7 +128,7 @@ One name at a time was slow. It was too slow, now that she knew. She would stop 
 
 Unless she was busy.
 
-His daughter came into his head, then, out of nowhere. Of the small hot weight of her on his arm in the mornings, and her fist closed round his finger, and the way she shouted when Sakura took her into the bath. Somewhere on the land, past the tree and the threads and the walkers, she was asking for him. Sakura would be telling her he was working.
+His daughter came into his head, then, out of nowhere: the small hot weight of her on his arm in the mornings, and her fist closed round his finger, and the way she shouted when Sakura took her into the bath. Somewhere on the land, past the tree and the threads and the walkers, she was asking for him. Sakura would be telling her he was working.
 
 He was working.
 
@@ -192,7 +192,7 @@ She was watching him. All three of her eyes, steady, fixed on him and him alone,
 
 Madara saw it too. Sasuke watched him see it.
 
-The old man smiled. Very slightly, with one corner of his mouth. It was a terrible tired smile, and there was something almost happy in it.
+The old man smiled. Very slightly, with one corner of his mouth. It was a terrible tired smile, and the tight lines beside his ringed eyes eased.
 
 His eyes stayed on her. But he spoke to Sasuke, low and quick, out of the side of his mouth, a soldier's voice on a wall at night.
 

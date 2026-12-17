@@ -186,7 +186,7 @@ He added the first column twice, and the second column three times, and then he 
 
 *Lost: three hundred and twelve.*
 
-Then, under that, on the guard's own page, two more lines. *Sugi, of the eight. Moro, of the Reds. Held the line, 5 July.*
+Then, under that, on the guard's own page, two more lines. *Sugi, of the eight. Moro, of the Reds. Held the line, the night of 5 July.*
 
 He blotted it all. He sat looking at the page a long time.
 

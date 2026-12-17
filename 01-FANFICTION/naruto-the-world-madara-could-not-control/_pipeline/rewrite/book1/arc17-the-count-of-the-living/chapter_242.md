@@ -122,7 +122,7 @@ The chains shook. All of them at once. Karin felt it go through her own, a hard 
 
 Karin held. She did not know how, and found she did not need to.
 
-She set her feet in the barley and leaned back against the pull, as if it were a rope in a tug of war, and felt Kushina lean beside her, shoulder almost to shoulder. Neither of them spoke. The chain hummed. Her back burned where it came out of her, a hot clean line between the shoulder blades, and she let it burn.
+She set her feet in the barley and leaned back against the pull, heels digging ruts in the dirt, and felt Kushina lean beside her, shoulder almost to shoulder. Neither of them spoke. The chain hummed. Her back burned where it came out of her, a hot clean line between the shoulder blades, and she let it burn.
 
 Across the field, over the noise of the tree, she heard Okabe's voice. High and thin and steady, an old man's reading voice, the voice that had read out Haruka's register entries at the grave.
 
@@ -140,7 +140,7 @@ And pull.
 
 Out in the barley, a woman sat up.
 
-She sat up all at once, with a gasp, a swimmer coming up out of deep water. Her eyes were open. They were her own eyes, frightened and wet and blinking. She pressed a palm into the dirt beside her and stared round at the field, the tree, the fires, the people.
+She sat up all at once, with a gasp, a swimmer coming up out of deep water. Her eyes were open. They were her own eyes, wide and wet and blinking hard. She pressed a palm into the dirt beside her and stared round at the field, the tree, the fires, the people.
 
 "Where," she said. "Where am I?"
 
@@ -174,13 +174,13 @@ The chains held for eleven breaths.
 
 Karin counted them afterward, because counting was what this land did now. Eleven slow breaths with her whole weight in the chain, and Kushina's ten chains beside hers, and the tree groaning and straining in them, and the roots heaving.
 
-Okabe kept reading. Karin heard two more names. "Sato Jun, the coast road, forty." "Hana, the mill at Ōmura, seven." Two more people sat up in the barley, a man and a little girl, and the little girl began to wail at once in a high furious voice that was the best sound Karin had heard all week.
+Okabe kept reading. Karin heard two more names. "Sato Jun, the coast road, forty." "Hana, the mill at Ōmura, seven." Two more people sat up in the barley, a man and a little girl, and the little girl began to wail at once in a high cracking voice that was the best sound Karin had heard all week.
 
 Karin's arms had begun to shake. Her back was a sheet of heat. Beside her Kushina's breath had gone short and hard through the nose, and one of her ten chains had thinned to a gold thread and then gone out, and Kushina had said a word Karin had only ever heard from Suigetsu, and pulled harder with the nine.
 
 On the twelfth breath, Kaguya smiled.
 
-It was a small smile. Patient. The smile of somebody who has been very polite for a long time and has decided to stop.
+It was a small tight smile, her lips barely parted, her fingers resting flat against the wood.
 
 She put her hand flat against the wood of the seam beside her.
 
@@ -198,7 +198,7 @@ The seam in the trunk was empty.
 
 The woman was gone. The wood where she had stood was smooth and pale and hollow, a long tall space the shape of a person, with nothing in it but the afternoon light.
 
-Karin's sensing went out across the field, out and out, frantic. The walkers on the ground, still tied. The Purples. The rope line. Okabe, his chakra jumping like a hare. Kirie.
+Karin's sensing darted back and forth across the field and would not settle. The walkers on the ground, still tied. The Purples. The rope line. Okabe, his chakra jumping like a hare. Kirie.
 
 And by the border stone, where Sasuke had been kneeling, nothing at all.
 

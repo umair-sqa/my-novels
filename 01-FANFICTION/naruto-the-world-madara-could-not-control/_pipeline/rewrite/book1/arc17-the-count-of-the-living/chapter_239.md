@@ -6,7 +6,7 @@ Hinata had her Byakugan open before Kaguya's eyes finished opening.
 
 She did it without deciding to. Her hands came up and her fingers pressed at her temples, and the veins rose around her eyes, and the field went thin and gray and shot through with light. The barley became a pale wash. The people on it became shapes of moving blue. The tree became something she had no word for.
 
-It was all chakra. The whole trunk, root to crown, was one solid column of it, packed so tight it hurt to see. And at its heart, standing in the split wood, was a figure made of the same light, only brighter, folded in on itself, tight as a closed fist.
+It was all chakra. The whole trunk, root to crown, was one solid column of it, packed so tight it hurt to see. And at its heart, standing in the split wood, was a figure made of the same light, only brighter, folded in on itself, curled tight on itself.
 
 Beside her Neji said, under his breath, "Hinata."
 
@@ -70,7 +70,7 @@ He had his left hand at his side, half closed. Even from where she stood Hinata 
 
 Kaguya considered him.
 
-"You put my sleeping world to sleep in the dark, and then woke it up again," she said. "And then you let it walk to me, and lie down at my feet. I am grateful."
+"You put my sleeping world to sleep in the dark, and then woke it up again," she said. "And then you let it walk to me, and lie down at my feet. I thank you."
 
 "They walked to the land," said Sasuke. "We held them."
 
@@ -112,7 +112,7 @@ He spun.
 
 She had watched him do it a thousand times. On the Hyūga training floor, in the war. She had never seen it like this. His heels drove into the soil and his arms went wide and the chakra came off every point of his body at once, a blue sphere blooming out around the two of them, humming, so bright in her eyes she had to narrow them.
 
-The bone hit the sphere and broke. It came apart in white splinters and the splinters scattered and fell into the barley beyond, and the barley there went gray in a dozen small places, like rain on dry dirt.
+The bone hit the sphere and broke. It came apart in white splinters and the splinters scattered and fell into the barley beyond, and the barley there went gray in a dozen small places, and the dust puffed up into the still air.
 
 Two more hit. Three. They broke against the turning light and fell.
 
@@ -132,7 +132,7 @@ Hinata laughed. It came out short and cracked, and she pressed her sleeve to her
 
 Across the field the land was standing up.
 
-The Purples had raised their Enjin walls the instant the bones flew. Four posts of four, kneeling, palms down, violet light standing up in sheets between them. The bones had struck it and lodged there and crumbled. Behind the walls the Purples knelt white-faced, with gray dust on their sleeves.
+The Purples had raised their Enjin walls the instant the bones flew. Four posts of two, kneeling, palms down, violet light standing up in sheets between them. The bones had struck it and lodged there and crumbled. Behind the walls the Purples knelt white-faced, with gray dust on their sleeves.
 
 Akane's guard had scattered and come back together just as she drilled them, low and fast, Reds out front with spears flat, the rope line behind. Two of the Reds were down. One was sitting up holding his calf, where a splinter had grazed it, and Sakura was already running toward him with her bag.
 
@@ -146,7 +146,7 @@ He stood out on the open barley with a dozen bones lying broken in a ring around
 
 Kaguya watched all of it from the tree.
 
-She did not seem angry. She looked, if anything, interested. Her head turned from the Purples to the clones to the guard, slowly, and Hinata had the feeling of being counted, of a careful hand going down a page of names.
+Her mouth stayed smooth. Her pale eyes moved from the Purples to the clones to the guard, slowly, and Hinata had the feeling of being counted, of a careful hand going down a page of names.
 
 "You've grown," Kaguya said to the field at large. "All of you. When I last walked this world, you would have died where you stood."
 

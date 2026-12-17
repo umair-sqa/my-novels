@@ -86,13 +86,13 @@ He did not sit at first. He stood at the lip and looked down into the dark hole 
 
 ---
 
-He was quiet a long time.
+He sat in silence for a while.
 
 Naruto waited. Beside him Sasuke waited too, perfectly still, his eyes on the monk's hands.
 
-"There were a hundred of us," Ishiki said at last. "When I was young. Perhaps there still are. We came from the same place, a long way from here. It doesn't matter where. It is gone now. We ate it."
+"Your books call us the Ōtsutsuki," Ishiki said at last. "There were a hundred of us when I was young. Perhaps there still are. We came from the same place, a long way from here. It doesn't matter where. It is gone now. We ate it."
 
-Kurama shifted, a slow uneasy weight low in Naruto's belly.
+Kurama shifted, a slow cold coil low in Naruto's belly.
 
 "We live a very long time," Ishiki said. "Much longer than this body. Longer than she has lived on your moon. We live that long because we eat. A tree is planted on a world with people on it. The tree drinks the world. Everything alive gives it something, a little, without knowing.
 
@@ -132,7 +132,7 @@ He paused. "This world was written down a very long time ago, with a tree on it 
 
 "How long?" Sasuke said.
 
-"I can't tell you. Longer than this year. Perhaps longer than your lives." Ishiki's beads stopped. "Perhaps shorter. It depends on who is counting, and how bored they are."
+"I can't tell you. Longer than this year. Perhaps longer than your lives." Ishiki's beads stopped. "Perhaps shorter. It depends on who is counting, and who is checking the list."
 
 ---
 

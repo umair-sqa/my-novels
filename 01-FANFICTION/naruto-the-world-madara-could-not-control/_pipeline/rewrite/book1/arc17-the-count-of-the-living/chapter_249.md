@@ -118,7 +118,7 @@ He was the oldest of the eight, gray at the temples, the one who had taught ever
 
 It came through the wall.
 
-Only one. It went into his chest under the collarbone and he looked down at it, surprised, as a man looks down at a spot of rain on his sleeve. Then the gray went out from it across his chest in a fast branching line.
+Only one. It went into his chest under the collarbone and he looked down at it and blinked once, as a man looks down at a spot of rain on his sleeve. Then the gray went out from it across his chest in a fast branching line.
 
 His partner screamed his name. Sakura was there in two steps, and her blade came up blue.
 

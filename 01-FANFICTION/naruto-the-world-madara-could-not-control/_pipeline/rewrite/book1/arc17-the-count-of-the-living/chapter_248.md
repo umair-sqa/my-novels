@@ -184,7 +184,7 @@ Kakashi was ten paces off, crouched by a boy with a cut on his knee. He looked u
 
 "I wanted to see."
 
-"Now you've seen." Kakashi tied off the bandage and stood. "They're fine. They're cold and frightened and they don't know where they are, and they're fine. Go back out, Sasuke. You're the only door."
+"Now you've seen." Kakashi tied off the bandage and stood. "They're fine. They're cold and jumping at every sound and they don't know where they are, and they're fine. Go back out, Sasuke. You're the only door."
 
 Sasuke went back out.
 
@@ -192,7 +192,7 @@ Sasuke went back out.
 
 Sasuke stopped feeling his face at around two in the afternoon.
 
-He did not tell anyone. He kept turning the eye. It had become a kind of rhythm, almost easy, name and pull and turn, name and pull and turn, and the pain had gone so deep it was like weather, something he lived inside without noticing.
+He did not tell anyone. He kept turning the eye. It had become a kind of rhythm, almost easy, name and pull and turn, name and pull and turn, and the pain sat so deep behind his brow that he lived inside it without noticing.
 
 Inside the room, the cold stone floor was filling up. He could feel them all. Fifteen hundred people sitting on the gray blocks with blankets round their shoulders. Kakashi moving among them with a lamp. Someone singing. A child asking for water.
 

@@ -1,6 +1,6 @@
 # Chapter 244: The Register
 
-*3 to 4 July, year twelve. Dusk into a warm, windless night; the old stone at the ditch on the south road, the dead trunk, and forty thousand sleepers in the barley.*
+*3 to 4 July, year twelve. Dusk into a warm, windless night; the old stone at the ditch on the south road, the split trunk, and forty thousand sleepers in the barley.*
 
 The seam in the trunk had stayed shut for five hours.
 
@@ -12,7 +12,7 @@ He sat on the stone, the register open across his knees, and kept his thumb in t
 
 "I'm going in," Naruto said.
 
-He said it for the fourth time. He stood under the trunk, both fists closed, and his shoulders up near his ears. Three of his clones stood behind him in the same stance, so it looked like four angry young men waiting to start a fight with a tree.
+He said it for the fourth time. He stood under the trunk, both fists closed, and his shoulders up near his ears. Three of his clones stood behind him in the same stance, so it looked like four scowling young men squaring off against a tree.
 
 "Into what?" said Kushina.
 

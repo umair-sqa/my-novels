@@ -10,9 +10,11 @@ And her.
 
 Her chakra was the strangest thing he had ever seen. It had no shape of its own. Every line in her ran outward, through her skin and into the bark at her back, and down into the roots, and out along the cords to forty thousand people. She was a net with a woman at the knot.
 
-He had watched that net all night from the long-house yard. Every time a name was read at the trunk, one cord far out in the barley went loose and fell away, and every time it fell, the whole net shivered. Akane had asked him what he saw. He had said a fisherman losing fish, one at a time, and not yet angry about it. That had been at midnight.
+He had watched that net all night from the long-house yard. Every time a name was read at the trunk, one cord far out in the barley went loose and fell away, and every time it fell, the whole net shivered.
 
-She was angry about it now.
+Akane had asked him what he saw. He had said a fisherman losing fish, one at a time, and not yet pulling the line taut. That had been at midnight.
+
+She pulled it taut now.
 
 When she smiled at Naruto, the whole net drew in.
 
@@ -136,7 +138,7 @@ Naruto laughed, and coughed, and smeared the blood off his chin with a knuckle. 
 
 Hinata was calling the points again.
 
-He could hear her over the noise of the clones going back in. Her voice was steady and low and clear, as it had been all morning. Second root, left side. The knot near the line. Low, Naruto, mark it low. Madara's advice, passed on, passed on.
+He could hear her over the noise of the clones going back in. Her voice stayed even and unhurried, as it had all morning. Second root, left side. The knot near the line. Low, Naruto, mark it low. Madara's advice, passed on, passed on.
 
 She stood on the open ground in plain view of the trunk with her hand still up, pointing.
 
@@ -168,7 +170,7 @@ Neji did not think. There was nothing in his forehead to think with, no weight, 
 
 He went across that distance in one step.
 
-He met the bone with his open palm as he had met a thousand blows. Chakra out through the point at the heel of his hand, enough to turn it aside. It turned. It went off over Hinata's shoulder and into the barley behind her, and the barley there went gray.
+He met the bone with his open right palm as he had met a thousand blows. Chakra out through the point at the heel of his hand, enough to turn it aside. It turned. It went off over Hinata's shoulder and into the barley behind her, and the barley there went gray.
 
 It had touched him going past.
 

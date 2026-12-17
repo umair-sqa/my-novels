@@ -92,7 +92,9 @@ The girl was behind her in the doorway, with Ren. She had been there since the b
 
 "Can you see the threads?" Kirie asked.
 
-Hotaru had seen them since the spring, since the first night by the long-house well, when her mother's had come up out of the water warm and low. Nobody else on the land could, except Sasuke, and Sasuke only with the eye that cost him. Hotaru saw them the way other children saw the weather. She had stopped telling people about it, because it frightened them.
+Hotaru had seen them since the spring, since the first night by the long-house well, when her mother's had come up out of the water warm and low. Nobody else on the land could see them bare-eyed. Hinata and Neji needed the Byakugan, and Sasuke needed the eye that cost him.
+
+Hotaru saw them the way other children saw the weather. She had stopped telling people about it, because they went quiet and stepped back from her whenever she did.
 
 "Yes."
 

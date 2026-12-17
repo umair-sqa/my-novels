@@ -16,7 +16,7 @@ He went down.
 
 ---
 
-She knelt in the mud and took his arm across her knees.
+She knelt in the mud and took his right arm across her knees.
 
 Up close it was worse. The gray was not on the skin. It was the skin. Where it had passed, the flesh had gone dry and fine-grained, like the inside of a loaf left out a week, and when she touched the edge of it with one fingertip a little of it came away and drifted down into the mud.
 
@@ -56,7 +56,7 @@ He was quiet a moment. Out in the barley the clones were still going in at the t
 
 "The hand?" Neji said.
 
-"The little finger. The edge of the hand down to the wrist. Some of the forearm, the outside. I can keep the rest if I start now."
+"The little finger. The outer edge of the hand down to the wrist. Some of the forearm, along the outside. I can keep the rest if I start now."
 
 "Then start."
 
@@ -128,7 +128,7 @@ Her legs were stiff and her skirt was mud to the hip. She looked across the trod
 
 It was worse than when she had left it. Naruto was down to a dozen clones and all of them were slow. Kakashi was at the shadow line with a kunai in each hand, dragging people back from it by their collars.
 
-The scabbed patches on the bark were there, dozens of them, low down near the roots where Madara had said. But between them the bark was still mending. She could see it. Gray cracks closing up like mouths.
+The scabbed patches on the bark were there, dozens of them, low down near the roots where Madara had said. But between them the bark was still mending. She could see it. Gray cracks knitting shut.
 
 Every time one closed, somebody out in the barley fell over.
 
@@ -158,7 +158,7 @@ For the first time, she had to bend to reach them.
 
 She bent slowly. Her long hair swung forward over her shoulder and trailed in the dirt. Her face did not change, but the skin around the third eye drew in tight, and her hand, when it reached the nearest broken root, hung over it a moment before it touched.
 
-"There," said Kakashi, from the shadow line. He sounded almost cheerful. "That's what Madara meant."
+"There," said Kakashi, from the shadow line. His voice came out light and quick. "That's what Madara meant."
 
 ---
 
