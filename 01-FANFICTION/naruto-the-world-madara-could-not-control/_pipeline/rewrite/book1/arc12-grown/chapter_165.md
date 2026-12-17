@@ -158,9 +158,9 @@ Hotaru climbed the rest.
 
 Roof heat met her palms. She sat where morning had found her, lids shut, face into the May wind, and let the land arrive by sound and smell while Haruka's ask sat behind her teeth, a weight she had agreed to turn over later.
 
-From the roof she let their footsteps settle into one familiar hum. Akane struck heel first, never wasting a stride. Ren stopped between turns to read what sat in front of him. Natsu scuffed her left sandal in time with a private tally. Shun's light strides broke short when the wind turned. Kaito walked heavy along the cold-store path, pausing at every doorway.
+From the roof she let their footsteps settle into one familiar hum. Akane struck heel first, never wasting a stride. Ren stopped between turns to read what sat in front of him. Natsu scuffed his left sandal in time with a private tally. Shun's light strides broke short when the wind turned. Kaito walked heavy along the cold-store path, pausing at every doorway.
 
-She knew their faces too. Her fingers had learned them when they were small, in the dark rooms where nobody was allowed a lamp. Akane's hard chin. Ren's narrow nose, always a little cold. The dimple Natsu pretended she didn't have, which showed up every time she tried not to laugh.
+She knew their faces too. Her fingers had learned them when they were small, in the dark rooms where nobody was allowed a lamp. Akane's hard chin. Ren's narrow nose, always a little cold. The dimple Natsu pretended he didn't have, which showed up every time he tried not to laugh.
 
 Hotaru lifted a hand and laid it flat against her own cheek, then her brow, then the closed lids.
 

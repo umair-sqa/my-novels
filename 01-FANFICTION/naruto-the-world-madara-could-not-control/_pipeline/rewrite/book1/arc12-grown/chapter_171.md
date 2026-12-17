@@ -48,7 +48,7 @@ Akane came first from the drill yard, fork on her hip, sweat dark at the collar.
 
 "Sister." Akane's mouth twitched. "You look like trouble that learned to aim."
 
-Ren arrived neat as his brush case, narrow nose, ink on one finger. He read her face with a clerk's slow care. Then he looked away toward the awning, giving her a gap courtesy required. Natsu hung back with a slate hugged to her chest. She bit her lip to hide a dimple; the dimple won.
+Ren arrived neat as his brush case, narrow nose, ink on one finger. He read her face with a clerk's slow care. Then he looked away toward the awning, giving her a gap courtesy required. Natsu hung back with a slate hugged to her chest. He bit his lip to hide a dimple; the dimple won.
 
 Kaito stood with sleeves tugged down and gave her one short nod. His eyes stayed careful. Looking too long might write something that needed crossing out.
 

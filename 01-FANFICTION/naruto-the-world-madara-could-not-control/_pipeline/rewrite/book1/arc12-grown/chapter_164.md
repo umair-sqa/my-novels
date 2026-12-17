@@ -86,7 +86,7 @@ Okabe's brush scratched one more line behind him. Ren's quiet breath followed. S
 
 By midmorning the cold store smelled of milk ice and clean wood.
 
-Hisame worked a trough lid with scarred hands. Suzu set a frost sheet and pulled it back when Hisame's knuckles tapped the rim. Kaito stacked ice blocks with his sleeves tugged down. Natsu counted crates aloud and corrected herself twice.
+Hisame worked a trough lid with scarred hands. Suzu set a frost sheet and pulled it back when Hisame's knuckles tapped the rim. Kaito stacked ice blocks with his sleeves tugged down. Natsu counted crates aloud and corrected himself twice.
 
 His daughter rode Sasuke's shoulders with both fists in his hair.
 

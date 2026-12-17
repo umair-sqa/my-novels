@@ -12,7 +12,7 @@ The room smelled of old paper, lamp oil and the damp wool coats on the pegs by t
 
 Natsu was already there.
 
-She sat across the table with her slate, three pencils sharpened to the same length, and a fresh sheet ruled into columns. She had counted the register before he arrived and written the total twice, once in each corner.
+He sat across the table with his slate, three pencils sharpened to the same length, and a fresh sheet ruled into columns. He had counted the register before Okabe arrived and written the total twice, once in each corner.
 
 "How many?" Okabe asked.
 
@@ -24,7 +24,7 @@ She sat across the table with her slate, three pencils sharpened to the same len
 
 "Separately?"
 
-She turned the slate so he could see the two columns, one in her hand and one in her hand an hour later.
+He turned the slate so Okabe could see the two columns, one in his hand and one in his hand an hour later.
 
 Okabe set down his gloves. "Good."
 
@@ -46,7 +46,7 @@ He took a slow breath through his nose and opened the sleeve.
 
 ---
 
-Natsu cut the red cord where he pointed. She laid the pieces on the left side of the table, side by side, as if someone might want to tie them back exactly the way they had been.
+Natsu cut the red cord where he pointed. He laid the pieces on the left side of the table, side by side, as if someone might want to tie them back exactly the way they had been.
 
 The packet inside was arranged by custody number. The first pages were copies from the Shiohama counting house: salt weights, storage charges, boatmen's names, receipts for barrels carried inland. Later pages held the hearing notes, two witness statements, and the court's own list of what it had taken in.
 
@@ -86,7 +86,7 @@ Then he drew the gray sheet out of its sleeve.
 
 It had been folded twice, and the lower crease had worn soft. A small tear marked the upper corner. Down the page ran months, year after year, each with a short entry beside it. Some held a single mark. Others held a place, a few words, a number. They ran on long after the night the Leaf had stamped Shinjirō dead.
 
-Natsu leaned over it. Her pencil stopped moving.
+Natsu leaned over it. His pencil stopped moving.
 
 "This is the one Sasuke found under the hill."
 
@@ -100,7 +100,7 @@ Okabe slid a clean white sheet beneath it so the faint marks would show. He open
 
 "Read from the top," he said. "Slowly."
 
-She read. He followed each line with the blunt end of his pencil, the index on one side and the original on the other. Lamp oil. A number. A hill. A number. Months that held only a tick. He had read all of it before, in the first winter, and copied it, and put it away.
+Natsu read. Okabe followed each line with the blunt end of his pencil, the index on one side and the original on the other. Lamp oil. A number. A hill. A number. Months that held only a tick. He had read all of it before, in the first winter, and copied it, and put it away.
 
 Halfway down the sheet, Natsu stopped.
 
@@ -112,23 +112,23 @@ The entry sat in a heavier hand than the lines above it, as if the writer had pr
 
 Natsu's eyes went to the strip of paper between the cases, then to the brown page from the packet, then back to the chart.
 
-"W. stock," she said. "Water stock."
+"W. stock," Natsu said. "Water stock."
 
 "Read the month."
 
-She read it. Late summer, twenty years ago.
+Natsu read it. Late summer, twenty years ago.
 
 "Count from there to the birth entry."
 
-Her lips moved. Her pencil tapped the slate three times, then a fourth.
+His lips moved. His pencil tapped the slate three times, then a fourth.
 
-"One season," she said. "Just under."
+"One season," he said. "Just under."
 
 Okabe copied the chart entry onto a fresh sheet, exactly, with its commas and its capital, and the month beside it. Then he set the copy down square to the table edge and laid his pencil across it.
 
 "First check," he said. "Dates. Write it."
 
-Natsu wrote it. Her letters were smaller than usual.
+Natsu wrote it. His letters were smaller than usual.
 
 ---
 
@@ -142,7 +142,7 @@ He compared the counting-house hand with the chart. They were different. The cha
 
 "The chart shows a place. It doesn't show where the writer got it."
 
-She rubbed out what she had started to write.
+Natsu rubbed out what he had started to write.
 
 Okabe checked the packet numbers against the court's index a second time. Page after page sat where the custody book said it should. The Yuki entry belonged to this packet by the court's own numbering. The transfer to Rice in the margin followed the chart's Shiohama month by the right number of seasons.
 
@@ -176,7 +176,7 @@ Okabe laid the chart beside the Yuki page and lined up their lower edges. He mov
 
 Neither page gave a name. One gave a letter at the top of a chart. The other gave a letter in the middle of a line. Between them sat a cellar on the Water coast and one season of a year.
 
-Natsu put her pencil down flat. Her hand stayed on it.
+Natsu put his pencil down flat. His hand stayed on it.
 
 "Does the chart say who S. is?"
 
@@ -198,11 +198,11 @@ They put the papers away in the order they had come out.
 
 Natsu counted the loose pieces back into the envelope, four, and said the number aloud. Okabe slid the gray chart back into its own sleeve and the sleeve into its own case. The packet went into the pine box. Natsu tied fresh cord, and Okabe pressed the bench seal into new wax and wrote the handling date in the custody book.
 
-Natsu opened her slate to the living count.
+Natsu opened his slate to the living count.
 
-It was her book more than his now. Eight years of it: names, dates, the line that said who belonged to whom, the line that said where they had come from. She kept it in a hand so small that Okabe needed a lamp to read it.
+It was Natsu's book more than Okabe's now. Eight years of it: names, dates, the line that said who belonged to whom, the line that said where they had come from. He kept it in a hand so small that Okabe needed a lamp to read it.
 
-"Do we enter it?" she asked.
+"Do we enter it?" Natsu asked.
 
 Okabe's hand stayed on the lid of the box.
 
@@ -214,7 +214,7 @@ Okabe's hand stayed on the lid of the box.
 
 He did not answer at once. Outside, the mist had burned off the lane. Someone was calling for Ren by the awning. A cart creaked to a stop by the storehouse, and a sack thumped onto the boards.
 
-Okabe took the living-count book from her hands and opened it on the table himself. He found Suzu's page. He found the line. He read the word *unknown* in Natsu's tiny hand.
+Okabe took the living-count book from Natsu's hands and opened it on the table himself. He found Suzu's page. He found the line. He read the word *unknown* in Natsu's tiny hand.
 
 He set his brush beside the page. He checked the ink in the dish. He checked the page number against the index.
 
@@ -228,7 +228,7 @@ He turned the brush once between his fingers and laid it down again, beside the 
 
 "Until the man in question has been heard."
 
-Natsu's mouth opened, then closed. She looked at the sealed box, and then at the window, toward the row houses past the cold store.
+Natsu's mouth opened, then closed. He looked at the sealed box, and then at the window, toward the row houses past the cold store.
 
 "Does he know?"
 
@@ -238,7 +238,7 @@ Natsu's mouth opened, then closed. She looked at the sealed box, and then at the
 
 "A summons puts it on the record before he's said a word. He's had enough written about him without being asked."
 
-Natsu nodded once and closed her slate.
+Natsu nodded once and closed his slate.
 
 Okabe closed the living-count book and set it square at the center of the bench, where anyone coming in would see it had been left shut. He picked up the evidence sheet and folded it once along the line of his signature.
 

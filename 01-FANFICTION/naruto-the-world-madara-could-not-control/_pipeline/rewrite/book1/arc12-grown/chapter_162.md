@@ -142,7 +142,7 @@ Akane ate standing with the fork across her knees. Haruka took a bowl on the ben
 
 Akane's jaw eased a fraction. Hotaru caught what older guards missed, and she kept her voice low when she said it. She drank her rice water and put the cup down.
 
-Natsu passed toward the awning with the living-count slate tucked under one arm and ink already dark on her thumb. Behind her, a clerk hauled Okabe's brush box and two clean water bowls. Akane watched them cross the lane without slowing her chew.
+Natsu passed toward the awning with the living-count slate tucked under one arm and ink already dark on his thumb. Behind him, a clerk hauled Okabe's brush box and two clean water bowls. Akane watched them cross the lane without slowing her chew.
 
 "Roof again after the next set," Akane told Hotaru. "If the north goes quiet wrong, you come find me."
 

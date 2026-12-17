@@ -164,7 +164,7 @@ Haruka sat on the east bench, gray hair unbound, face tipped toward the night wa
 
 Akane's throat worked once. "She spots. I net. That is the order."
 
-Kaito passed with a crate from the cold store and nodded at the lock room without asking. Natsu appeared with ink already on her thumb and took Ren's slate description for the living count without looking up. Kakashi's plain eyes caught Akane from the chalk and tipped once. She tipped back.
+Kaito passed with a crate from the cold store and nodded at the lock room without asking. Natsu appeared with ink already on his thumb and took Ren's slate description for the living count without looking up. Kakashi's plain eyes caught Akane from the chalk and tipped once. She tipped back.
 
 She left Haruka the bench and took the clinic porch steps two at a time. Inside, the lamp threw a hard circle on the stool where the branded man had sat. Sasuke stood in that circle with both eyes ordinary again and a scrap of paper in his fist, brand script copied in a hand that hated paper and used it anyway.
 

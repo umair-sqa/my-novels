@@ -54,7 +54,7 @@ Toki walked toward the front step, eyes narrowed against the sunlit lane outside
 
 Out at the border stone by midmorning, July heat shimmered in white waves above the north ditch. Two Reds held their spears upright along the chalk groove while cicadas scratched in the alders.
 
-Akane walked out beside Natsu, who gripped Okabe's brass-rimmed half-hour sandglass against her sleeve. Ren followed two steps back with the crossing sheet folded thin inside his cuff.
+Akane walked out beside Natsu, who gripped Okabe's brass-rimmed half-hour sandglass against his sleeve. Ren followed two steps back with the crossing sheet folded thin inside his cuff.
 
 Kakashi pushed off the fence rail with his Leaf plate tied crooked over his brow. Both plain eyes sat dry and level beneath it. He cinched his right sandal lace tighter.
 

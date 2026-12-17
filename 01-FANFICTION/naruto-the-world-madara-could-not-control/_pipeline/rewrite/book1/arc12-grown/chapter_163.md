@@ -8,7 +8,7 @@ On a bright April morning under the awning of Kōgetsu's bench yard, Ren sat whe
 
 Under the awning the five judges had their brushes ready. Mori at center. Okabe to the right with ink already staining the first knuckle. Ukai with his fisherman's hands flat on the table. The Mist chair, a woman named Sora who wrote small and never blinked first. The Sand chair, quarry-scarred, waiting without hurry.
 
-Natsu sat at Okabe's elbow with the count of the living open on a slanted board. Bottle caps long gone from her pouch. Ink and names now. She made a small mark whenever a citizen spoke, and another when a stranger did. Ren watched her hand as much as he watched the traders. Counting and reading were sibling work.
+Natsu sat at Okabe's elbow with the count of the living open on a slanted board. Bottle caps long gone from his pouch. Ink and names now. He made a small mark whenever a citizen spoke, and another when a stranger did. Ren watched his hand as much as he watched the traders. Counting and reading were sibling work.
 
 The Grass family stood to the left of the table. Mother, father, a boy of twelve with millet dust in his hair. Their complaint was simple on paper: a Leaf grain trader had taken spring seed on credit against autumn return, then claimed the weight short at the border scale and kept a third of what he owed.
 
@@ -34,7 +34,7 @@ Ukai's mouth flattened. "Reds speak to spears. Scales speak to chalk. Where is y
 
 The trader produced a strip. Numbers in a Leaf clerk hand. Ren watched the man's thumb as he held it. The thumb pressed the edge too hard. The nail bed went white, then pink, then white again. A man sure of his numbers kept a loose thumb.
 
-Natsu wrote *Leaf trader, chalk strip, thumb press* in the margin of the count without being asked. Okabe let her write. Okabe had learned that Natsu's margins saved hearings.
+Natsu wrote *Leaf trader, chalk strip, thumb press* in the margin of the count without being asked. Okabe let him write. Okabe had learned that Natsu's margins saved hearings.
 
 Ren let his eyes travel the trader's cuffs. Clean. Too clean for April mud on the old road. The Grass boy's sleeves carried real dirt. The trader's carried soap and a careful roll.
 
@@ -54,7 +54,7 @@ They broke for tea while Okabe copied the Red note into the sitting record.
 
 Ren stood and walked the edge of the awning where spring light cut the canvas shadow. A White walked the lane. A Red leaned on the stone post in the distance. Akane's drill prints from the last week still showed at the dawn yard edge where the rain had been light. Life went on around a grain quarrel because that was what peace looked like when it worked.
 
-Natsu came to his shoulder with the count board tight under her arm.
+Natsu came to his shoulder with the count board tight under his arm.
 
 "Twelve new names this year so far," she said, quiet. "I have not finished the east row. This trader is missing from the citizen book. He is on the guest strip. Guest strip says he entered through Cloud's south post in late winter."
 
@@ -104,7 +104,7 @@ A pale ring scar marked the open palm, raised where skin had healed over a cut t
 
 The trader closed his fist as soon as the brush touched paper. Too late. Ren had already stacked that palm against every branded hand he had read since he was small enough to sit on Akane's cot and recite numbers.
 
-Natsu's eyes flicked to Ren. Ren skipped the nod. She already knew. She had seen the fist close.
+Natsu's eyes flicked to Ren. Ren skipped the nod. He already knew. He had seen the fist close.
 
 The trader finished the signature. Ink shone wet. He pulled his sleeve down hard. He bowed to the chairs with the smile put back on, thinner now, and turned toward the inn road with his clean cuffs and his careful hands and the pale ring hidden against his thigh.
 
@@ -112,7 +112,7 @@ The Grass family bowed properly. The mother touched Ren's sleeve once in thanks 
 
 After the Grass family left, a White asked Ren whether the guest strip mark meant spears at the trader's heels. Ren said it meant ink first and spears if the ink failed. The White nodded and went back to the lane. Ren preferred that order. Ink that worked kept blood off the packed dirt.
 
-Natsu sanded her own copy of the watched guest line and blew the grit away. "I will match him against the east row when I finish the count," she said. "If twelve newcomers share a cut, I want the posts."
+Natsu sanded his own copy of the watched guest line and blew the grit away. "I will match him against the east row when I finish the count," he said. "If twelve newcomers share a cut, I want the posts."
 
 "Start with Cloud south," Ren said. "His stamp is already loud."
 

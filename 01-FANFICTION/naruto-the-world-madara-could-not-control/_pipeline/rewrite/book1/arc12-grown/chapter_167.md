@@ -26,15 +26,15 @@ Suzu's frost still lived in the air near the troughs, a thin leftover bite even 
 
 Outside the door the lane ran loud with noon. Goats. A cart. Someone yelling about onions. Inside, the cold pressed the noise flat. Kaito liked that. Noise belonged to other people. Weight belonged to him.
 
-Natsu came down the steps with a slate under her arm and Okabe's brush case at her hip. She wore the clerk's plain wrap and ink on two fingers. She nodded at Kaito once and took the bench end farthest from the drip.
+Natsu came down the steps, slate tucked against his ribs, Okabe's brush case at his hip. He wore the clerk's plain wrap and ink on two fingers. He nodded at Kaito once and took the bench end farthest from the drip.
 
-"Count," she said, to the room more than to him.
+"Count," he said, to the room more than to him.
 
 "Living ones are upstairs," Kaito said.
 
 "Cold store holds stores. Stores feed living ones. Okabe wants the jars numbered before the summer heat argues."
 
-Kaito tipped his chin at the back wall. Clay jars in the dark. He had already wiped the near row. She would find the numbers clean.
+Kaito tipped his chin at the back wall. Clay jars in the dark. He had already wiped the near row. Natsu would find the numbers clean.
 
 Hana slid off the bench and wandered toward the ice wall with her hands behind her back. Children did that when they meant to touch something and pretend later they had never planned it. Kaito tracked her feet. Melt made a slick sheet near the base. He had meant to strew grit there after the next block.
 
@@ -60,7 +60,7 @@ They left. The door thumped. Quiet came back.
 
 Kaito rebuilt the top course. The wall now stood higher than his head. He worked from a short stool, palms flat on each block, breath steady. Cold bit his knuckles white. Under the skin of his left forearm the bone lay ready, present and unused, his alone.
 
-Hana had returned with a friend, a smaller boy with a scraped chin and a stick he used as a sword. They sat on the bench and made the stick fight the air. Natsu counted jars by touch and chalk. Her lips moved on the numbers. She skipped asking Kaito for talk. He liked that too.
+Hana had returned with a friend, a smaller boy with a scraped chin and a stick he used as a sword. They sat on the bench and made the stick fight the air. Natsu counted jars by touch and chalk. His lips moved on the numbers. He skipped asking Kaito for talk, and Kaito liked that too.
 
 A drip from the ceiling hit the top block in a slow tick. Tick. Tick. Kaito frowned at the seam. He shoved the next block in harder than he meant to. The wall shivered.
 
@@ -80,7 +80,7 @@ The stack stopped. One block split and shed a wet corner onto the packed earth. 
 
 "Move," he told the boy.
 
-The boy moved. Hana hauled him by the sleeve toward the door steps. Natsu was on her feet with the slate hugged to her chest and her eyes on Kaito's arm.
+The boy moved. Hana hauled him by the sleeve toward the door steps. Natsu was on his feet with the slate hugged to his chest and his eyes on Kaito's arm.
 
 Kaito held the wall until the lean died. Then he let the plate thin and draw back under the skin. Blood followed in a thin line, then stopped as the flesh closed over what it had always known how to hide. He tugged his left sleeve down hard. Cloth stuck to wet. He kept it there.
 
@@ -88,7 +88,7 @@ Kaito held the wall until the lean died. Then he let the plate thin and draw bac
 
 His voice came out flat. Good. Flat was safe.
 
-Hana's mouth was open. The boy stared at Kaito's sleeve as if the cloth might confess. Natsu said nothing. She set the slate down, picked up the chalk, and wrote a short line Kaito could not read from the wall.
+Hana's mouth was open. The boy stared at Kaito's sleeve as if the cloth might confess. Natsu said nothing. He set the slate down, picked up the chalk, and wrote a short line Kaito could not read from the wall.
 
 He finished resetting the top course with his right hand leading and his left held close to his ribs. The sleeve stayed down. The ache under it burned and then cooled. A clean throb again, right down to his wrist.
 
@@ -100,7 +100,7 @@ Kaito strewed grit along the base until the slick went dull. He sent the childre
 
 Natsu stayed.
 
-She stood at the bench with Okabe's count open on the slate, the page headed in that careful Iron-taught hand she had learned for the living. Names. Ages. Places. Marks for births and for people who came in from other roads. She wet the brush from the little cup at her hip.
+He stood at the bench with Okabe's count open on the slate, the page headed in that careful Iron-taught hand he had learned for the living. Names. Ages. Places. Marks for births and for people who came in from other roads. He wet the brush from the little cup at his hip.
 
 Kaito wiped his palms on a cloth. The left sleeve clung. He left it alone. He checked the wall one more time with his right palm and found it true.
 
@@ -110,19 +110,19 @@ Kaito wiped his palms on a cloth. The left sleeve clung. He left it alone. He ch
 
 "Then count the boy. He lives. The wall lives. I stacked it wrong."
 
-"You stacked it. The drip shifted it." Her eyes stayed on the slate. "The plate stopped it."
+"You stacked it. The drip shifted it." His eyes stayed on the slate. "The plate stopped it."
 
 Kaito's jaw set. "Forget the plate."
 
 "I keep work," Natsu said. "I write work."
 
-He came down off the grit and halted across the bench from her. Water ran from his hair into his collar. He kept his left arm turned a little behind his hip, sleeve tugged to the wrist bone.
+He came down off the grit and halted across the bench from him. Water ran from his hair into his collar. He kept his left arm turned a little behind his hip, sleeve tugged to the wrist bone.
 
 "People write bones down," he said. "Then other people come with ledgers. You know that."
 
-Natsu's brush hovered. Ink gathered at the tip and threatened a blot. She dabbed it on the cup rim. Her mouth was a thin straight line, the same line she wore when Okabe asked for a number twice.
+Natsu's brush hovered. Ink gathered at the tip and threatened a blot. He dabbed it on the cup rim. His mouth was a thin straight line, the same line he wore when Okabe asked for a number twice.
 
-"I know," she said.
+"I know," Natsu said.
 
 Above them, lane noise returned in pieces. A cart. Akane's whistle for the afternoon drill, faint through dirt and timber. Someone laughed. The hill held the cold store firm and ordinary, a cup around something that could spill.
 
@@ -146,6 +146,6 @@ He rolled his left shoulder once, testing the joint under cloth. The plate had g
 
 Natsu bent over the count of the living.
 
-She wrote a line. Kaito caught the shape of his own name in the wet black at the rim of his vision, and beside it a short note he could guess without reading: bone, plate, cold store, child. Her brush lifted. She turned her head and held his gaze for a long breath, slate angled between them, ink still shining.
+He wrote a line. Kaito caught the shape of his own name in the wet black at the rim of his vision, and beside it a short note he could guess without reading: bone, plate, cold store, child. His brush lifted. He turned his head and held his gaze for a long breath, slate angled between them, ink still shining.
 
-Then she drew a hard stroke through the line until the words drowned under the cross, and she pressed the blot flat with a scrap of cloth so it would not bleed into the names that were allowed to stay.
+Then he drew a hard stroke through the line until the words drowned under the cross, and he pressed the blot flat with a scrap of cloth so it would not bleed into the names that were allowed to stay.
