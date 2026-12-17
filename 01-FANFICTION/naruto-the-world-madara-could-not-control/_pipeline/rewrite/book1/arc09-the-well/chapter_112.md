@@ -48,7 +48,7 @@ The print showed no blood and no drag mark. A walk with balance left in it.
 
 "Why. The ice already knows we're loud."
 
-"The ice isn't what worries me."
+"The ice isn't the part that walks."
 
 Naruto stood. He put himself at Toma's shoulder and reached for the trace again. Toma shifted away and kept the rope.
 
@@ -222,7 +222,7 @@ Small. Real. Gone in a blink.
 
 Toma saw it and let out a breath that fogged into a cloud big enough to hide behind. Sasuke glanced back, eyes sharp, then faced north again without comment.
 
-Naruto felt his own grin stretch until it hurt in the cold. He had not aimed that line at a laugh. He had aimed it at work. The accident sat in his chest warmer than the gold.
+Naruto's grin stretched until his cheeks hurt in the cold. He turned his face into the wind before Kirie could see how long it stayed.
 
 "There," he said, quiet, mostly to himself. "One. I'll take one."
 
@@ -268,4 +268,6 @@ A tune. Low. One note held and then another, the same river of sound he had hear
 
 He set his palm flat to the ice.
 
-At night the ice under the tent hummed, the same tune the sleepwalkers hummed on the quay.
+The plate answered through skin and bone, the same tune the sleepwalkers had hummed on the quay.
+
+He lifted his hand. The humming went on without him.

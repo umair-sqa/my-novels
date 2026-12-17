@@ -115,7 +115,7 @@ Naruto, on the other rope, barked a laugh. "Listen to him. He's almost soft. Don
 
 Kirie spoke without slowing. "The Voice used blood as a column. Empty circles. Names. I burned my column off. It still wants the land's count."
 
-"We know," Toma said. His voice had gone rough from cold and worry. "We have the page."
+"We know," Toma said. His voice had gone rough from cold and from too little sleep. "We have the page."
 
 Haruka touched the inner pocket where Toma had pinned the calendar sheet inside her coat. She could not read it. She could feel the stiff fold against her ribs with every jolt of the sledge.
 
@@ -125,7 +125,7 @@ Sasuke's rope tightened. "We move."
 
 "Moving is not arriving," Haruka said. "Root taught me the difference."
 
-They hauled through a field of broken plates where the sledge had to be lifted twice. Naruto's gold flashed under the runners. Sasuke's chakra smoked the ice for grip. Haruka held the coat closed and counted their grunts. Four people. One burned hand. One half blind passenger. One man in red armor who refused the rope and still matched their pace.
+They hauled through a field of broken plates where the sledge had to be lifted twice. Naruto's gold flashed under the runners. Sasuke's chakra smoked the ice for grip. Haruka held the coat closed and sorted them by sound. Three on the rope. Kirie's lighter steps beside the runners, one arm held close. And off to the east a fifth gait that never touched the rope and never fell behind.
 
 ---
 
@@ -161,7 +161,7 @@ Haruka's mouth found a shape that was almost a smile and left it there unfinishe
 
 After the midday bowl they took a harder line south, aiming for tracks Saeko's boat folk had cut earlier in the season. The crust broke under Toma once. Naruto yanked him up by the collar before the black water could take a foot. Toma spat ice and nodded thanks with his whole face.
 
-Haruka listened for panic in their breath and found only work. Good. Panic was a clerk's tool.
+Haruka listened for ragged breath and found only work. Good. Clerks used rush as a tool. Ice had no patience for it.
 
 "Ren," she said later, when Sasuke took the rope nearest her. "What does he sound like."
 
@@ -204,6 +204,4 @@ Sasuke answered without turning his head. "We know."
 
 The runners hissed. Her hands stayed still on her knees. Her face stayed turned south.
 
-"Twelve August is the night it counts," Haruka said. "It started the day they cut the first palm. When the count comes, the work is finished, and we are already late."
-
-Sasuke's grip tightened on the tow rope until the fibers creaked.
+"Twelve August," Haruka said. "Then we're already late."

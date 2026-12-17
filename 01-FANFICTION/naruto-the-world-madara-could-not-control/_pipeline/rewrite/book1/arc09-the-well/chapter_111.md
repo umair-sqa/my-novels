@@ -26,7 +26,7 @@ Kirie did not sit. "The road is already under the water. Sitting will not make i
 
 Naruto barked a short laugh that fogged and vanished. "He's offering free. Take the deal."
 
-Kirie's lips twitched once toward humor. Then the calm took her face again, borrowed and steady, and she kept her palm open to the white.
+Kirie's lips twitched once. Then her mouth went level, borrowed and steady, and she kept her palm open to the white.
 
 ---
 
@@ -80,7 +80,7 @@ Kirie named nothing. She faced north with her palm open and let the cold take th
 
 "She shouldn't be here," Sasuke said, low, across the oars.
 
-Naruto's head snapped up. "We already settled that."
+Naruto's chin came up. "We already settled that."
 
 "We settled a quay. This is the Count's road. The Voice already holds a hitch in her. We walk her into the knot that made it."
 
@@ -186,7 +186,7 @@ Near midnight Kirie spoke without opening her eyes. "The one who sleeps turns wh
 
 "Weather is allowed. Prophecy is not."
 
-Her lashes lifted. For a breath the calm cracked and something younger showed underneath, sharp and human. Then it sealed. "As you like, founder."
+Her lashes lifted. For a breath her jaw loosened and something younger showed underneath, sharp and human. Then her face went smooth again. "As you like, founder."
 
 He almost snapped at the title. He saved it. The floe did not need his voice carrying.
 
@@ -234,4 +234,4 @@ Kirie stepped past them onto the new snow at the shelf's lip. Her boots left cle
 
 Sasuke moved up on her other side.
 
-On the new snow at the floe edge lay a single line of tracks, large, sandaled, older than this morning, walking north alone.
+Ahead of her toe the new snow was already broken. One walker. Sandal soles cut deep, each print large enough to swallow his boot, crust hard from a colder hour than theirs. The line ran north alone until the white ate it.

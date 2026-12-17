@@ -12,7 +12,7 @@ Sasuke moved first.
 
 He met the man in the low ceiling with a shoulder and a cut, blade low, no room for a high guard. The point took the guard under the ribs. The body kept coming. Eyes empty. Mouth open on a breath that did not care about pain.
 
-Thread-pulled. The brand on the palm glowed faint. The man had no flinch left in him.
+Thread-pulled. The brand on the palm showed faint under the lamp. The man had no flinch left in him.
 
 Sasuke ripped the blade free and kicked the corpse back into the next two. The kick landed. His heel screamed. The passage was too narrow for the fall to clear. The bodies jammed, and a third climbed over them without looking down.
 
@@ -32,7 +32,7 @@ A full Susanoo needed height. Wings. Room to stand. He had a crawlspace cut for 
 
 He pulled the armor tight anyway.
 
-Ribs first: a violet cage clamped to his chest, close as a coat. One arm followed, plated to the elbow, and the Susanoo's blade filled his own fist with a second edge that hummed against Kusanagi.
+Ribs first: a violet cage clamped to his chest, close as a coat. One arm followed, plated to the elbow, and the Susanoo's blade filled his own fist with a second edge that vibrated against Kusanagi.
 
 First breath. The armor held. A spear tip skated off the rib plate and scored the rock beside Haruka's ear. She did not duck. She counted.
 
@@ -54,7 +54,7 @@ Haruka's nail flashed once and took another branded wrist that had reached for h
 
 Sixth breath.
 
-He held it. The coat screamed along every plate line. His teeth cut his own lip. He kept the blade up through the last branded chest in reach and felt the armor give from the inside out.
+He held it. The last guard came up the stair with a spear leveled at Haruka. Sasuke took the point on the violet ribs, drove the coated arm through the man's chest, and held the shoulder plate together one heartbeat longer so Naruto could drag her clear.
 
 The coat broke.
 
@@ -114,7 +114,7 @@ Naruto glanced back once at the choked stair.
 
 Naruto's jaw set. He climbed harder.
 
-Another landing. Two lamp children stood frozen with poles held crosswise, blocking the stair without meaning to. Their brands glowed. Their eyes were wide and wet.
+Another landing. Two lamp children stood frozen with poles held crosswise, blocking the stair without meaning to. Empty circles sat pale on their wrists. Their eyes were wide and wet.
 
 Sasuke stopped short of them.
 
@@ -140,7 +140,7 @@ Paper everywhere. Ink pots tipped. Clerks gone or pressed flat against shelves w
 
 "There," she said. "Two turns past this room. Wet hinge."
 
-Sasuke's head snapped that way. He wanted the door. He wanted the book. His legs wanted the rim and air.
+Sasuke's eyes cut that way. He wanted the door. He wanted the book. His legs wanted the rim and air.
 
 A branded spearman came through the far shelves at a run, eyes empty, point low. Sasuke met him first. He cut the shaft, then the man.
 
@@ -164,7 +164,7 @@ Haruka's fingers dug into his sleeve. Then they loosened.
 
 "From above," she said. "I will hold you to that, Fugaku's boy."
 
-They climbed the last flights with the shaft wind in their faces. Cold. Clean. The cell bell far below had gone quiet. The fight still rang in Sasuke's ears: six breaths, a coat that nearly cracked him open, branded men who would not stop.
+They climbed the last flights with the shaft wind in their faces. Cold. Clean. The cell bell far below had gone quiet.
 
 His pathways throbbed. The numb arm began to prickle. He made the fingers close on the hilt and kept them there.
 
@@ -196,14 +196,14 @@ Naruto wiped dust off his mouth on his sleeve.
 
 "Both," Naruto said.
 
-Haruka's right eye narrowed at the open sky. Half of her world was smear. The half that worked took in the rim, the lamps, the waiting quiet of a place that had just learned it could be hurt.
+Haruka's right eye narrowed at the open sky. Half of her world was smear. The half that worked took in the rim, the lamps, and a shape that did not move with the wind.
 
 She drew a breath through her nose.
 
 "Someone is already here."
 
-Sasuke's head came up. The Rinne Sharingan found a shape on the high lip before his mind caught up: red plates, long hair, stillness that did not belong to any Count elder.
+Sasuke's chin came up. The Rinne Sharingan found red plates on the high lip before his feet finished the step: long hair, hands on knees, a seat held as if the cold had already settled into the metal.
 
 Naruto's grin fell off his face. His hand found Sasuke's sleeve and stayed there.
 
-Up where the shaft opened to the sky, a man in red armor sat on the ring's edge, watching them, as if he had been there an hour.
+On the Well's rim a man in red armor watched the three of them climb into the open, seated and still.

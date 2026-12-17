@@ -10,7 +10,7 @@ Stone sweated in the dark. Iron smelled of old blood and salt. The cold had a ta
 
 The left eye gave her only a smear of gray. The right took edges when the light was kind, which it rarely was. She sat with her spine to the wall and her palms flat on her knees, and she listened.
 
-Three sets of boots on the mid stair. Soft soles. Leaf weight. One heavy, one light, one that tried not to exist and failed.
+Two sets of boots on the mid stair. Soft soles. Leaf weight. One heavy and careless, one that tried not to exist and failed.
 
 She had heard that last gait before, years ago, in a compound yard under summer cicadas. The clan head's younger son. Grown into the walk, still putting the same hard strike into the heel.
 
@@ -204,7 +204,7 @@ Haruka listened past them.
 
 Mid stair: empty. Upper ring: a child's lamp pole tapping once, then still. Counting rooms above the cells: brushes in ink pots, three clerks, soft. Matron's floor: one pair of soft shoes turning, pausing, turning again.
 
-Under all of it, in the black water at the shaft's true bottom, a hum she had never liked. The Voice slept light when the moon got near its mark.
+Under all of it, in the black water at the shaft's true bottom, a drone that put a tick in her jaw. The Voice slept light when the moon got near its mark.
 
 "Your eyes," she said to Sasuke. "Both ringed now. I can smell it. Fugaku never lived to see that."
 
@@ -278,10 +278,10 @@ Naruto scrubbed dust from his eyebrow with a knuckle.
 
 Haruka's dry mouth almost found that almost-smile again.
 
-"One piece is optimistic. Walking is enough. Bring the door's location with you when you carry me, or leave me on the stair."
+"One piece is a guest's word. Walking is enough. Bring the door's location with you when you carry me, or leave me on the stair."
 
 Somewhere above, a brush dropped in a counting room. A clerk swore softly. Boots gathered on the mid landing, eight pairs, then nine, then the scrape of spear butts on stone.
 
-Haruka's head snapped up.
+Haruka's chin lifted toward the stone.
 
 Above them the cell bell started to ring, one stroke at a time, counting.
