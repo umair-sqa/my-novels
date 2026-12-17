@@ -196,7 +196,7 @@ Madara walked out of the bench-house at the last moment, with his stick and the 
 
 He waited before it a moment, very still.
 
-Then he opened his eyes all the way. Both of them, the rings in both, ripple on ripple, gray and violet, and Sasuke felt the answering pull rise in both his eyes at once.
+Then he opened his eyes all the way. Both of them, the rings in both, ripple on ripple, gray and violet, and Sasuke felt his own left eye answer, the eye that kept the roads.
 
 There was a road there. Sasuke had seen it once before, in the summer, already open, waiting, and hadn't known whose it was. He knew now. It had been Madara's all along.
 
