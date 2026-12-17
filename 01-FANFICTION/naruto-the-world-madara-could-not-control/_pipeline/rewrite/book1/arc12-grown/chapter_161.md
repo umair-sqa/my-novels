@@ -4,7 +4,7 @@
 
 ---
 
-Toki rode in counting, which was how Cloud had taught him to enter any place that mattered.
+On a cool March morning, Toki rode down the old road into Kōgetsu counting, which was how Cloud had taught him to enter any place that mattered.
 
 Nine riders behind him on the old road. Dust on the horses' legs. Spring light thin and clean over fields that had been scrub when he first walked this ground with a notebook and no plate on his forehead. Now he wore the envoy's gray with Cloud's mark, and the land had grown a country around the wells.
 
@@ -12,19 +12,19 @@ A school bell rang once from a low timber hall past the dawn yard. Children spil
 
 He wrote *school, one bell, thirty-odd heads* on the first page of the oilskin book and shut it against his thigh.
 
-The border stone stood where it always had. Two knights in Red coats held the near side with spears upright and faces blank. Toki counted the Red coats twice. Forty was the number Darui had given him for the first Red company. He saw six here and filed the rest for later.
+The border stone stood where it always had. Two knights in Red coats held the near side with spears upright and faces blank, and four more stood spaced along the ditch and far shoulder. Toki counted the Red coats twice. Forty was the number Darui had given him for the first Red company. He saw six on this post and filed the rest for later.
 
 "Cloud," he called, bright. "Envoy Toki. Papers for the bench."
 
 The nearer Red tipped his spear a fraction. "Road open. Inn first. Captain finds you."
 
-Toki tipped two fingers off his brow and rode on. Behind him the ninth horse snorted. The tenth rider, who had joined them at the Cloud post at dawn without a word from Toki to the clerk, kept his hood low and his hands quiet on the reins.
+Toki flicked two fingers off his brow and rode on. Behind him the ninth horse snorted. The tenth rider, who had joined them at the Cloud post at dawn without a word from Toki to the clerk, kept his hood low and his hands quiet on the reins.
 
 Toki let the tenth stay quiet. Darui had said an envoy declared his company. Toki had declared nine. The post clerk had added a tenth with a nod and a tube under a coat. Toki would count that problem when he had tea and a wall at his back.
 
 ---
 
-The cold store sat behind the clinic, half dug into the slope.
+Midmorning sun warmed the mud yard, though spring chill lingered in the shade. The cold store sat behind the clinic, half dug into the slope.
 
 Toki left the horses at the hitch and walked the lane with his book open. He smelled ice and wet grain and the mineral bite of sealed wells that no longer opened. A Black knight crossed the yard with a sack on one shoulder. Whites drilled near the dawn rows under a woman's voice that carried without shouting.
 
@@ -42,11 +42,11 @@ A girl with closed lids sat on the clinic roof above the judges, face tipped tow
 
 He stayed under the awning edge long enough to hear the next docket called: a fence line, two neighbors, one shared well path. Mori settled it in eight sentences. Okabe sanded. The Mist woman asked one question about winter ice. The Sand chair nodded once.
 
-Toki grinned at the wood of the table. Courts that finished before lunch were either honest or very practiced. He wrote both options and left the choice for Darui.
+His mouth curved toward the table wood. Courts that finished before lunch were either honest or very practiced. He wrote both options and left the choice for Darui.
 
 ---
 
-He walked the school next.
+Late morning wind swept dust along the low lane as he walked to the school next.
 
 The hall smelled of chalk and boiled barley. A Leaf teacher wrote characters on a board while eight children copied. One boy mouthed the strokes. One girl corrected him without raising her hand. The teacher glanced at Toki's Cloud plate, nodded once, and kept teaching.
 
@@ -58,7 +58,7 @@ At the toll board the old sheet had become a thick book under a stone. Citizen n
 
 "Look at you," he told the book. "You grew a country."
 
-A White on lane watch gave him a flat look. Toki tipped his book shut and walked on before anyone asked what Cloud wanted with their citizen roll.
+A White on lane watch gave him a flat look. Toki snapped his book shut and walked on before anyone asked what Cloud wanted with their citizen roll.
 
 He bought tea at a stall that had not existed when the fields were all stubbled millet. The woman poured without asking his village. He paid Leaf copper and Cloud brass mixed, and she made change from a clay box with five compartments. He counted the compartments. He always did.
 
@@ -68,7 +68,7 @@ He walked past the dawn yard while the drill rest held. Blacks drank water. Whit
 
 Lightning rode under his skin from habit. He kept it banked. Darui's last order had been plain: see, write, keep the flash for roads that needed it. Toki could move later if the land gave him a reason.
 
-Near the wells he found Kakashi with both plain eyes on the border road and a Leaf plate that had gone ordinary with years. Toki tipped his book.
+Near the wells he found Kakashi with both plain eyes on the border road and a Leaf plate that had gone ordinary with years. Toki tapped his book.
 
 "Envoy season," Kakashi said.
 
@@ -80,9 +80,9 @@ Toki grinned and walked on.
 
 ---
 
-By midafternoon he had walked the wells, the dawn yard, the inn yard, and the short path to the stone and back.
+By midafternoon, thin March sun warmed the packed lanes as Toki finished walking the wells, the dawn yard, the inn yard, and the short path to the stone and back.
 
-He walked the dawn rows once more when the drill was up. Blacks and Whites moved in pairs under a captain's voice. Toki counted pairs, counted spears, counted the gray woman on the bench who corrected by sound alone. He wrote *drill holds, sound teacher present* and grinned because a land that drilled in peacetime was a land that expected the peace to break.
+He stopped at the dawn rows once more while the drill was up. Blacks and Whites moved in pairs under a captain's voice. Toki counted pairs, spears, and extra staffs by the post. Two Blacks swapped a cracked wrap without losing a beat. He added *drill holds, pairs clean* and smiled, because a country drilling in peacetime expected peace to break.
 
 At the west well a woman drew water with a rope worn smooth. Two children waited with buckets. A Black stood off to the side doing nothing useful except being seen. Toki liked that kind of nothing. It meant someone had decided peace still needed a spear in the picture.
 
@@ -108,7 +108,7 @@ Behind him one of his nine riders whistled low. Toki lifted two fingers without 
 
 ---
 
-The inn smelled of onion broth and wet boots.
+Dusk settled cool outside the inn as spring mist crept off the fields. Inside, the common room smelled of onion broth and wet boots.
 
 Toki's nine riders had already claimed the long table. Cups. Maps folded wrong. One man cleaning a plate with his sleeve. The tenth sat apart by the window with a courier tube under his coat and his hood still up.
 
@@ -132,7 +132,7 @@ She took in the long table, the nine, the window seat, and Toki's book in one sw
 
 "Envoy," she said.
 
-"Captain." Toki stood. The grin came easy. "Land looks well. You built an awning for five judges. That is either confidence or theater. I have not decided which."
+"Captain." Toki stood. The easy smile came at once. "Land looks well. You built an awning for five judges. That is either confidence or theater. I have not decided which."
 
 "Decide later." Akane's mouth stayed cool. "Your papers listed nine riders."
 

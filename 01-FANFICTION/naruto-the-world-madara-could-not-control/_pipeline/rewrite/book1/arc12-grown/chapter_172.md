@@ -16,7 +16,7 @@ Hotaru sat on the clinic roof with her lids open and her new red eyes half banke
 
 "Far enough that ordinary eyes miss him. Close enough that my rings catch the brand heat on his palm when the sun hits it."
 
-Akane's mouth flattened. Brand heat on a ridge two valleys out meant a net before it meant any speech. She had already put Whites on the east ditch and Blacks on the west scrub. Hayato held the center lane with a stick and a face built from orders only.
+Akane's jaw tightened. Brand heat on a ridge two valleys out meant a net before it meant any speech. She had already put Whites on the east ditch and Blacks on the west scrub. Hayato held the center lane with a stick and a face built from orders only.
 
 "You call when he moves," Akane said. "You do not chase. You do not shout. Tip your chin once toward the ditch if he comes down the east fold."
 
@@ -28,7 +28,7 @@ Hotaru nodded once. Her eyes stayed on the haze. "I can hold the rings without l
 
 "Naruto stays in the cold store with Kaito," Akane said. "Loud people get quiet jobs today."
 
-She left the board with Hayato and walked the chalk once. Late August had baked the last of the spring mud into hard plate. A goat complained near the bean row and went silent when a Red posted on lane watch clicked his tongue. Peace still made soft borders if captains allowed it. Akane answered those borders with work.
+She left the board with Hayato and walked the chalk once. Late August had baked the last of the spring mud into hard plate. A mule stamped near the bean row and settled when a Red posted on lane watch clicked his tongue. Peace still made soft borders if captains allowed it. Akane answered those borders with work.
 
 Ren crossed the fence with a slate under his arm and paused long enough to read Akane's face. "Natsu wants the living count updated if you bring anyone in."
 
@@ -46,13 +46,13 @@ Hotaru's shape on the clinic roof stayed small against the copper sky. One tip o
 
 Akane lifted two fingers. The Blacks shifted without a word. Spears stayed low. Fork stayed at her hip until the last twenty paces, because a fork raised early told a watcher he had been seen.
 
-The man came down through scrub that should have cracked under boots and did not. Soft soles. Trader cloth gone ragged at the cuffs. Right hand closed hard against his thigh as if he held a coin he could not spend.
+The man came down through scrub that should have cracked under boots and did not. Soft soles. Trader cloth gone ragged at the cuffs. Right hand closed hard against his thigh knuckles white around empty air.
 
 "Hold," Akane said, voice flat across the scrub.
 
-He stopped. His head tipped toward the land like a dog hearing a whistle it had been trained to answer. Then he ran for the Cloud road after all, straight into the three-tip call Hotaru had already given with a sharp tip of her chin that Akane caught from the corner of her eye.
+He stopped. His head swung toward the land, turning toward a call nobody else heard. Then he ran for the Cloud road after all, straight into the three-tip call Hotaru had already given with a sharp tip of her chin that Akane caught from the corner of her eye.
 
-Whites rose from the east ditch. Blacks closed from the west. Hayato's stick caught the man's ankle and the man went down hard enough to raise a sheet of copper dust. He rolled once, palm open, and the pale ring on it caught the late light like a wet nail.
+Whites rose from the east ditch. Blacks closed from the west. Hayato's stick caught the man's ankle and the man went down hard enough to raise a sheet of copper dust. He rolled once, palm open, and the pale ring on it glinted in the copper light.
 
 Akane put the fork tip to the dirt beside his ear, close enough that he felt the metal without tasting blood.
 
@@ -86,7 +86,7 @@ Shun met them at the chalk with sensing pulled narrow. "Nobody else on the ridge
 
 Dusk had cooled the clinic porch by the time they got the branded man onto a stool, and the first moths found the lamp.
 
-Sasuke arrived with blood already wiped from his left lid and a temper that rode high in his shoulders. Sakura stood in the doorway with green faint on her fingertips and an expression that allowed a reading while refusing a show. Naruto filled the porch rail with both elbows and then shut his mouth when Akane glanced at him once.
+Sasuke arrived with blood already wiped from his left lid and shoulders pulled rigid under his dark coat. Sakura stood in the doorway with green faint on her fingertips and an expression that allowed a reading while refusing a show. Naruto filled the porch rail with both elbows and then shut his mouth when Akane glanced at him once.
 
 "Palm," Sasuke said.
 
@@ -94,7 +94,7 @@ The White loosened the cloth enough for breath and kept the man's wrists tied to
 
 Akane watched his face and left the brand for his eyes. Reading cost less than cutting. Cutting cost sight. She had seen him spend sight on forty palms and refuse to spend it on soft talk. Tonight she needed script, date, and whether the ridge watcher belonged to the same hand that had chalked an empty circle on a dead clerk's ledger in July.
 
-Sasuke's mouth peeled. "New strokes over old scar. Someone cut a prior mark off with a kitchen knife and wrote again inside the month. The ink still smells wet if you know how to smell with eyes."
+Sasuke's upper lip drew back. "New strokes over old scar. Someone cut a prior mark off with a kitchen knife and wrote again inside the month. The ink still smells wet if you know how to smell with eyes."
 
 "Whose hand?" Akane asked.
 
@@ -156,7 +156,7 @@ Akane stopped at the dawn yard fence and looked north into dark that ordinary ey
 
 She checked the stone from the fence line. Empty groove. Sasuke's blood still a fact on a clinic cuff. Late August in Kōgetsu ran on catches and counts and the refusal to let a soft peace invent soft locks.
 
-Haruka sat on the east bench, gray hair unbound, face tipped toward the night walkers' feet. "Your Whites hurry the north path," she said. "Hurrying makes noise."
+Haruka sat on the east bench, gray hair unbound, face tipped toward the night walkers' feet. "Your Whites rush the turns on the north path," she said. "Rushing brings loose stones."
 
 "I know," Akane said. "I slowed them."
 
@@ -168,4 +168,4 @@ Kaito passed with a crate from the cold store and nodded at the lock room withou
 
 She left Haruka the bench and took the clinic porch steps two at a time. Inside, the lamp threw a hard circle on the stool where the branded man had sat. Sasuke stood in that circle with both eyes ordinary again and a scrap of paper in his fist, brand script copied in a hand that hated paper and used it anyway.
 
-"Within the month," he said, and held the scrap so Akane could see the new strokes laid over knife-scar pale. "New script. Written while we counted living names and thought the wells had finished teaching us."
+"Within the month," he said, and held the scrap so Akane could see the new strokes laid over knife-scar pale. "New script. Cut and inked after the dead clerk."

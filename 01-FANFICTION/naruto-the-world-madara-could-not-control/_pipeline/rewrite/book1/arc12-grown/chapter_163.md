@@ -4,7 +4,7 @@
 
 ---
 
-Ren sat where the bench could see him and where the parties could not quite forget him.
+On a bright April morning under the awning of Kōgetsu's bench yard, Ren sat where the judges could see him and where the parties could not quite forget him.
 
 Under the awning the five judges had their brushes ready. Mori at center. Okabe to the right with ink already staining the first knuckle. Ukai with his fisherman's hands flat on the table. The Mist chair, a woman named Sora who wrote small and never blinked first. The Sand chair, quarry-scarred, waiting without hurry.
 
@@ -68,7 +68,7 @@ She tapped the watched guests column with one ink-stained finger. "I started thi
 
 "Keep the line," Ren said.
 
-She went back to Okabe. Ren went back to his place. The Grass boy watched him with open curiosity. Ren gave the boy a small tip of the chin. The boy straightened until his shoulders found a soldier's line.
+She went back to Okabe. Ren went back to his place. The Grass boy watched him with wide, unblinking eyes, leaning forward on his heels. Ren gave the boy a small tip of the chin. The boy straightened until his shoulders found a soldier's line.
 
 During the tea break Ren stepped to the stone path and watched a Red take a scale chalk from a White and wipe it clean for the next cart. Ordinary border work. The trader had tried to borrow that ordinary for a lie. Ren filed the attempt beside the guest strip stamp and walked back under the canvas.
 
@@ -120,7 +120,7 @@ Ren stayed in his chair until the awning emptied to Natsu's ink and Okabe's sand
 
 Akane had already gone back toward the yard. Ren would find her after. She would want the scar in plain words, and she would want the Cloud south post named in the same breath. He kept both ready.
 
-While he waited for the awning to finish its ordinary talk, he replayed the trader's tells in order: thumb on chalk, swallow on the Red note, soap on cuffs, smile aimed at chairs, fist closed over a pale ring. One adult skill, used small. Enough to move grain back to a Grass slate. Enough to put a knife-cut brand into Natsu's count.
+He sat still while the ink dried, hands flat on his knees, stacking the details in order: white thumbnail on chalk, a dry swallow at the Red note, soap on his cuffs, a smile aimed only at the chairs, a fist shut over a pale ring. Grain went back to a Grass slate. A cut brand went into Natsu's count.
 
 Okabe set the sanded ruling on the stack for the day's copies. Sora asked for a second copy for Mist's coastal book. Mori allowed it with one finger. Ren waited through the paper work because rushing a scar into speech made people miss the next one.
 
@@ -128,6 +128,6 @@ Then Ren stood, walked to the place where the trader had signed, and set two fin
 
 Natsu wrote it in the count of the living under the watched guest line, neat and final, with the Cloud south post noted in the same stroke. Okabe sanded the ruling with his ears open.
 
-Ren lifted his hand from the wood. In the grain of the table the pale ring was already gone, but he still saw it when the trader signed: a circle where a brand had been cut away with a knife.
+Ren lifted his hand from the bare oak, his eyes on the place where the man's palm had pressed.
 
 "Knife cut," he said, soft enough for Natsu and Okabe. "Ring scar. Brand taken off."

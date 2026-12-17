@@ -4,7 +4,7 @@
 
 ---
 
-Early July morning laid thick heat across the inn common room in Kōgetsu before the shutters cooled. Flies buzzed over bowls of pickled plum, smelling of sour barley water and cedar sweat.
+Even before the shutters opened on the July morning, stale heat hung inside the inn common room in Kōgetsu. Flies buzzed over bowls of pickled plum, smelling of sour barley water and cedar sweat.
 
 Toki sat hunched at the long timber table stitching a split corner in his oilskin book. His nine declared riders spooned morning porridge and argued over horseshoes. At the window seat, the hooded tenth kept his courier tube pressed beneath his coat.
 
@@ -12,7 +12,7 @@ Boots struck the wooden porch outside, heel first and even. The inn door swung w
 
 Ren slipped past her carrying a flat folded cloth under his left arm. The two Whites stationed beside the street step straightened their spears. July glare pooled bright across the scrubbed floorboards behind them.
 
-Toki leaned back and rolled his usual grin into place. "Morning, Captain. Still counting riders? Nine at the table, one by the window. Same tally since March."
+Toki leaned back and flashed his usual wide smile. "Morning, Captain. Still counting riders? Nine at the table, one by the window. Same tally since March."
 
 Akane walked straight to his bowl and laid two flat fingers beside the rim. Her jaw sat square and shut.
 
@@ -52,7 +52,7 @@ Toki walked toward the front step, eyes narrowed against the sunlit lane outside
 
 ---
 
-Midmorning July glare pounded Kōgetsu's border stone until dry heat shimmered above the north ditch. Two Reds held their spears upright along the chalk groove while cicadas scratched in the alders.
+Out at the border stone by midmorning, July heat shimmered in white waves above the north ditch. Two Reds held their spears upright along the chalk groove while cicadas scratched in the alders.
 
 Akane walked out beside Natsu, who gripped Okabe's brass-rimmed half-hour sandglass against her sleeve. Ren followed two steps back with the crossing sheet folded thin inside his cuff.
 
@@ -98,7 +98,7 @@ One white spark popped against dry rock. The cart driver swore at empty air whil
 
 ---
 
-Late morning July sun struck hard against Cloud's south post hut and burned away every scrap of porch shade. Dry thistle scraped the bottom fence rail while a gray mule swatted flies alone.
+By late morning, harsh July sunlight had eaten away the porch shade of Cloud's south post hut. Dry thistle scraped the bottom fence rail while a gray mule swatted flies alone.
 
 Toki let the charge bleed away into packed gravel outside the gate ditch. His sandals skidded once and stopped. Faint smoke curled off his dusty ankle wraps while his chest heaved.
 
@@ -134,7 +134,7 @@ He touched nothing on the desk. He turned back toward the blazing Cloud road.
 
 ---
 
-Noon July glare hammered Kōgetsu's border stone as Toki pounded up the final ridge rise of the Cloud road. Cicadas scratched thin and hot along the cedar trunks.
+Just shy of noon, Toki crested the final ridge rise of the Cloud road into the bright wash over Kōgetsu's border stone. Cicadas scratched thin and hot along the cedar trunks.
 
 Dust boiled around his ankles as he crossed the Red ditch and skidded flat across the chalk groove. Akane, Ren and Natsu waited beside the boundary post.
 
@@ -144,7 +144,7 @@ Natsu raised Okabe's half-hour sandglass against the bright sky. The glass stood
 
 Akane slapped her flat palm over the brass rim. Toki dropped one hand onto his bent knee, mouth open, dragging in scalding gulps of dry July air.
 
-Grit streaked his gray coat from hem to both shoulders. Sweat dripped off his chin onto the trampled grass. His grin stayed off his face.
+Grit streaked his gray coat from hem to both shoulders. Sweat dripped off his chin onto the trampled grass. His mouth stayed tight.
 
 Ren stepped clear of the awning shade and dropped his eyes to Toki's bare hands. Clean fingernails. Pale gray sweat. His cuffs held no white dust at all.
 

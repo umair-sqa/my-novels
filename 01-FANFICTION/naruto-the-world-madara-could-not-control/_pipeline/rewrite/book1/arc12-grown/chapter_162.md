@@ -4,7 +4,7 @@
 
 ---
 
-Akane took the dawn yard before the school bell and before the tea stalls opened.
+In the sharp chill of a March dawn, Akane took the yard before the school bell and before the tea stalls opened.
 
 Mist hung over the beaten earth. Forty Blacks in the front ranks. Twenty Whites behind them learning the same footwork with spears still too new for swagger. She walked the line once and corrected three grips with two fingers and a look. Nobody argued. Nobody needed a speech.
 
@@ -18,7 +18,7 @@ Cloud's envoy slept at the inn with nine declared riders and one extra under a h
 
 Haruka sat on the low bench by the east post with her gray hair loose and her face tipped toward the sound of feet.
 
-Nearly blind now. Still exact. Light was useless to her now. She needed the scrape of sole on packed dirt and the hitch in a knee that meant someone was cheating the weight onto the wrong hip.
+Nearly blind now. Still exact. Shapes blurred to a gray wash in front of her. She worked off the scrape of sole on packed dirt and the hitch in a knee that meant someone was cheating the weight onto the wrong hip.
 
 "Third pair, left side," Haruka said, mild. "Your rear foot is late. You will tip when the break comes."
 
@@ -32,7 +32,7 @@ They went again. Spears crossed. A White girl took a hit on the shoulder and sta
 
 On the clinic roof, Hotaru sat with her lids shut and her back to the chimney.
 
-Akane saw her from the corner of the yard: a still shape against March sky, listening harder than most people looked. Hotaru's hands rested on her knees. When the pairs broke into the fast set, Hotaru's chin tipped a fraction toward the late foot Haruka had named.
+Akane saw her from the corner of the yard: a still shape against March sky, listening harder than most people looked. Hotaru's hands rested on her knees. When the pairs broke into the fast set, Hotaru's chin lifted a fraction toward the late foot Haruka had named.
 
 Sakura's clinic door opened below. A Leaf apprentice carried bandages out and stopped when he saw the roof. Akane lifted two fingers. He went back inside. Hotaru kept her morning work free of crowds.
 
@@ -54,7 +54,7 @@ Akane's mouth thinned. "I know."
 
 ---
 
-She left the yard on the third rest and walked to the inn with mud already drying on her cuffs.
+At midmorning, with thin March sun drying the mud on her cuffs, she left the yard on the third rest and walked to the inn.
 
 The lane held ordinary March: a rice cart, a child with a slate, a Purple coat arguing politely with a Yellow about a practice hour. Akane cut through without slowing. Envoy business belonged in the morning, before the bench filled and before Toki's grin found every soft board in the land.
 
@@ -64,7 +64,7 @@ Toki sat in the common room with tea and his oilskin book. The grin was on. Nine
 
 "Your tenth," Akane said.
 
-Toki's grin held. His fingers tapped the book once. "Joined at our border post. Papers clean enough for the clerk. I never asked for him."
+Toki's smile held. His fingers tapped the book once. "Joined at our border post. Papers clean enough for the clerk. I never asked for him."
 
 "Then he is a courier," Akane said. "Or he wants us to think he is. He stays. He stays watched. He does not walk the wells alone. He does not stand near the cold store. He does not speak to children."
 
@@ -72,13 +72,13 @@ The tenth rider's jaw worked. "I carry tubes. I open nothing."
 
 "Good," Akane said. "Keep that habit on this land."
 
-She turned her head enough to catch both Whites at the door and the Black at the back wall. They were already watching. Repeating the order would have wasted breath. Toki saw the glance and tipped his cup in something close to a salute.
+She turned her head enough to catch both Whites at the door and the Black at the back wall. They were already watching. Repeating the order would have wasted breath. Toki saw the glance and raised his cup in something close to a salute.
 
 "Fair," he said. For a breath the grin slipped and something quicker sat under it, the man who had gone overboard after porters years ago and come back wet with a report still in his head. "I will keep him in my sight. You keep him in yours. We compare notes at dusk."
 
 "We compare notes when I say," Akane said.
 
-She left them to their tea. Outside, the school bell rang once. Children ran. A Red walked the lane with a spear and a face that had learned boredom as a skill. Peace made soft edges if you let it. Akane refused those edges.
+She left them to their tea. Outside, the school bell rang once. Children ran. A Red walked the lane with a spear and a face practiced at staring at nothing. Peace made soft edges if you let it. Akane refused those edges.
 
 On the walk back she stopped at the cold store long enough to see Kaito's stack ranks and the slate weights. Ordinary. She wanted ordinary. She also wanted the tenth rider's tube opened under her eye and his post clerk named on paper before night.
 
@@ -102,9 +102,9 @@ At the second rest she walked the line with water and short corrections. A Black
 
 "The bench is there," Akane said. "Your partner is here. Choose."
 
-The girl chose. Haruka's mouth tipped once toward a smile, then went still again.
+The girl chose. Haruka's mouth pulled once toward a smile, then went still again.
 
-Kakashi arrived at the fence with both plain eyes and a Leaf plate that had stopped pretending to be temporary years ago. He watched one full set without speaking. When it ended he tipped two fingers at Akane.
+Kakashi arrived at the fence with both plain eyes and a Leaf plate that had stopped pretending to be temporary years ago. He watched one full set without speaking. When it ended he flicked two fingers at Akane.
 
 "Cloud's extra is eating your porridge," he said.
 
@@ -140,9 +140,9 @@ Akane ate standing with the fork across her knees. Haruka took a bowl on the ben
 
 "I heard three," Hotaru said. Quiet. Exact. "Haruka named one. You corrected one with your hand. The third fixed itself when Kakashi arrived."
 
-Akane's jaw eased a fraction. Adult skill, small, already working. She left it unnamed. She drank her rice water and put the cup down.
+Akane's jaw eased a fraction. Hotaru caught what older guards missed, and she kept her voice low when she said it. She drank her rice water and put the cup down.
 
-Ren passed with a slate for the awning and paused long enough to say the Leaf grain trader had arrived early and was smiling too much. Akane told him to sit where Mori could see him. Ren went. Natsu followed with the living-count slate under one arm and ink already on her thumb.
+Natsu passed toward the awning with the living-count slate tucked under one arm and ink already dark on her thumb. Behind her, a clerk hauled Okabe's brush box and two clean water bowls. Akane watched them cross the lane without slowing her chew.
 
 "Roof again after the next set," Akane told Hotaru. "If the north goes quiet wrong, you come find me."
 

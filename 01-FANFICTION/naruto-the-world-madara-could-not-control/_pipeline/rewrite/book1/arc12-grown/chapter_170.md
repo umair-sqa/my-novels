@@ -20,7 +20,7 @@ Hotaru stood in the doorway with her lids shut and both palms flat against the f
 
 Sakura's breath left her in one clean push. She set the towel down. She uncovered the chart and pinned each corner with a clinic stone she had used since winter.
 
-"Hinata is on the land. Karin is fed and sour. I hold the tissue. You keep still."
+"Hinata is on the land. Karin is fed and already muttering. I hold the tissue. You keep still."
 
 "I can keep still."
 
@@ -40,7 +40,7 @@ Karin appeared with a tray and a face already set for a long watch. "About time.
 
 Karin's mouth twitched. "Fair."
 
-Sakura laid out the night tray herself: clean wraps, rinse bowls, a spare lamp wick, the chart copy with Root's cuts marked in red ink she had mixed that morning. She checked each tool twice. Clinic habit. Habit kept hands from inventing panic.
+Sakura laid out the night tray herself: clean wraps, rinse bowls, a spare lamp wick, the chart copy with Root's cuts marked in red ink she had mixed that morning. She checked each tool twice. Clinic habit. Habit kept her hands steady and quick.
 
 She sent a runner for Hinata with three words only: annex, dusk, eyes. She told Karin to eat before the feed work began. She stepped into the lane long enough to catch Akane's eye and tip her chin at the clinic door. Akane understood a closed yard when she saw one. The poles stayed stacked. The strip kept its noise at a useful distance.
 
@@ -80,7 +80,7 @@ She asked for angles and nothing else. Hinata gave them in short measures: a hai
 
 Karin counted breaths under her tongue. She topped the feed whenever Hotaru's pulse thinned. The moths beat the lamp glass in a stupid rhythm. Outside, August night settled over bean rows and the sealed wells. Somewhere Sasuke would be standing near the stone whether anyone had told him or not.
 
-The first join closed clean. Sakura tasted copper and ignored it. She moved to the second knot and found it uglier. Root's old spite still lived in the tissue and signed its own name there.
+The first join closed clean. Sakura tasted copper and ignored it. She moved to the second knot and found it uglier. Root's deliberate cuts still lived in the tissue and signed its own name there.
 
 "Here," Hinata said. "This one tried to wire into the tear ducts. Peel. Do not yank."
 
@@ -102,7 +102,7 @@ Sasuke's shadow crossed the cracked shutter and stopped. Sakura did not look up.
 
 "Then stay in the lane and keep the strip from inventing errands. If you open that door I will throw a tray."
 
-A short silence. Sandals retreated. The moths kept their stupid work.
+A short silence. Sandals retreated. The moths kept hammering the glass.
 
 Sakura rolled her neck once and went back to the left socket's last shallow scar. Green stitched. Tissue took. She checked the seal with a second light so thin it barely showed on her palm.
 
@@ -110,7 +110,7 @@ Hinata's voice stayed level. "Right eye now. Four knots. The deepest sits behind
 
 "Call it."
 
-They worked the right side through the thickest hour of the night. Crickets took the yard. A Red changed post; his spear butt tapped packed dirt twice. Somewhere a goat complained and was ignored. Sakura's world narrowed to green light, white veins, Karin's pulse counts, and the chart's lines becoming true under living tissue.
+They worked the right side through the thickest hour of the night. Crickets took the yard. A Red changed post; his spear butt tapped packed dirt twice. Somewhere a hound barked once and went back to sleep. Sakura's world narrowed to green light, white veins, Karin's pulse counts, and the chart's lines becoming true under living tissue.
 
 "Stop," Hinata said once, sharp. "A false road. Root left a decoy toward the brow. Leave it dead."
 
@@ -136,7 +136,7 @@ Sakura went soft. The knot gave. The pathway opened. Green flooded and then sett
 
 Sakura held. She counted. At twenty she eased the light down and left the tissue sealed under a thin wash of chakra that would keep until morning checked it.
 
-Karin's feed tapered. Hotaru's pulse stayed even. Hinata let the white sight drop. Dark eyes looked back at Sakura, tired in the ordinary way.
+Karin's feed tapered. Hotaru's pulse stayed even. Hinata let the white sight drop. Dark eyes looked back at Sakura, heavy-lidded in the ordinary way.
 
 Sakura wiped both lids with a clean cloth and checked the strap marks on Hotaru's wrists. Skin held. No tear. She loosened the wraps one finger's width so blood could move without inviting a twitch.
 
@@ -144,9 +144,9 @@ Sakura wiped both lids with a clean cloth and checked the strap marks on Hotaru'
 
 False dawn put a gray seam under the west shutter and cooled the annex by a single degree.
 
-Sakura sat at last on the low bench with her elbows on her knees and green still faint on her fingertips. Karin snored once in the corner chair and jerked awake, insulted by her own sleep. Hinata pressed a damp cloth to her temples and watched Hotaru's strapped hands for any tremor.
+Sakura sat at last on the low bench with her elbows on her knees and green still faint on her fingertips. Karin snored once in the corner chair and jerked awake, blinking hard and glaring at the lamp. Hinata pressed a damp cloth to her temples and watched Hotaru's strapped hands for any tremor.
 
-Outside, August morning found Kōgetsu early: a broom, a kettle, the school bell trying a short ring and quitting. The heat would return. For now the air smelled of wet ash from overnight cookfires and the cold mineral of the sealed wells.
+Outside, August morning found Kōgetsu early: a broom, a kettle, the school bell giving a cracked note from the lane. The heat would return. For now the air smelled of wet ash from overnight cookfires and the cold mineral of the sealed wells.
 
 Sakura flexed her fingers until the green ghost faded. She checked the chart against what she had done and found the red ink marks matched living tissue for the first time since she had drawn them. She sanded nothing. She wrote a short clinic note on a scrap: joins held, feed stable, lids still shut on patient choice until count.
 
@@ -174,7 +174,7 @@ Hotaru lifted her lids.
 
 Light hit her face and she flinched hard enough that the straps creaked. Her pupils hunted. They found Sakura's face in the lamp glow and locked there. The first shape in the world had to be a person who had stayed through the night.
 
-Sakura held still. She let herself be seen. Pink hair fallen from its tie. Green still ghosting her hands. The fracture-set focus she wore when work had a door and a price.
+Sakura held still. She let herself be seen. Pink hair fallen from its tie. Green still ghosting her hands. The locked, steady gaze she wore when a body had to be pieced back together by morning.
 
 Hotaru's mouth opened on a small sound that was not a word.
 

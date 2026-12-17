@@ -4,7 +4,7 @@
 
 ---
 
-Morning light poured through the annex window in a hard white bar and made every dust mote a floating coin.
+August morning light poured through the annex window in a hard white bar and lit every mote of dust.
 
 Hotaru kept her lids half down against it and still saw too much. Color arrived as noise first: the green of Sakura's spent chakra on scrubbed hands, the dull brown of the stool rail, the bright wrong pink of Sakura's hair falling loose. Distance lied. The lamp across the room sat as close as her own knee and then jumped away when she tipped her head.
 
@@ -18,7 +18,7 @@ Karin pressed a cup into her palm. Steam. Barley smell she already knew. The cup
 
 Hinata stood by the shutter with ordinary dark eyes again. "The joins are quiet. If the red wakes hard, close and call."
 
-"I hear you." Hotaru said it to Hinata's face, which was pale and tired and kind in the set of the mouth. Having a face to aim words at nearly tipped her off the stool.
+"I hear you." Hotaru said it to Hinata's face, which was pale, with dark hollows under her eyes and the corners of her mouth softened. Having a face to aim words at nearly tipped her off the stool.
 
 Outside, August heat was already climbing. Cicadas started in the alder. A broom scratched the clinic porch. The land made its morning sounds, and for the first time the sounds came with shapes attached.
 
@@ -58,15 +58,15 @@ Shun bounced once on his toes and pointed at her eyes. "Red. Fancy. Do they see 
 
 Mina lifted a hand in a small wave. The gray patch pulled at her left step even in stillness. Daichi and Yuzu stood too close together, heels almost touching, and grinned the same crooked grin at the same time.
 
-Suzu brought frost smell and a pale face that went pink when Hotaru stared too long at the ice scrap on her cuff. Hisame's scarred hands stayed folded. Her eyes were steady and dry.
+Behind the eight stood Suzu, carrying frost smell and a pale face that went pink when Hotaru stared too long at the ice scrap on her cuff, and Hisame beside her with scarred hands folded and dry eyes steady.
 
-Eight faces she had once traced blind with a fingertip on her own palm. The fingertip had been almost right. The light made them stranger and truer at once.
+Eight faces from the dark rooms, faces Hotaru had once traced blind with a fingertip on her own palm. The fingertip had been almost right. The light made them stranger and truer at once.
 
 "Stop lining up for inspection," Akane said. "She has work. So do you."
 
 They broke. Hotaru watched them go and kept losing their backs in the glare. She found them again by the walks she still trusted more than sight.
 
-Sakura's daughter ran past with pink hair and sticky wrists. She waved at Hotaru as if roofs and lids had always been a game. Hotaru waved back too late. The girl was already chasing a bird that nested in Jūgo's hair across the lane.
+Sakura's daughter ran past with pink hair and sticky wrists. She waved at Hotaru with sticky fingers. Hotaru waved back too late. The girl was already chasing a bird that nested in Jūgo's hair across the lane.
 
 ---
 
@@ -90,7 +90,7 @@ Sasuke crossed the lane at a hard pace, glanced once at the step, and kept going
 
 A kettle hissed somewhere behind the long house. Someone swore at steam. Scorched rice hung in the air and then left. Hotaru marked both as ordinary August and kept watching the lines of Haruka's face.
 
-Naruto's laugh arrived before he did, loud enough to bounce off the clinic wall. Hinata walked beside him with their son asleep against her shoulder. Naruto saw Hotaru's open lids and threw both arms up. The sun itself might as well have punched him in a friendly way.
+Naruto's laugh arrived before he did, loud enough to bounce off the clinic wall. Hinata walked beside him with their son asleep against her shoulder. Naruto saw Hotaru's open lids and threw both arms up. His grin nearly split his face under the white morning glare.
 
 "There she is. Look at that. Official eyes. Can you see how handsome I am from there."
 
@@ -118,7 +118,7 @@ Too far. Her stomach tipped. The roof boards under her felt thin.
 
 He hauled himself up and sat hard enough to make the thatch complain. Hotaru could not look away from the stretched valleys. Tomoe spun. A farm cart on a far track showed her the driver's chipped tooth.
 
-"Close them," Naruto said, still loud, still earnest. "Like lamps. Off."
+"Close them," Naruto said, still loud, leaning close. "Like lamps. Off."
 
 "They will not."
 
@@ -126,9 +126,9 @@ He hauled himself up and sat hard enough to make the thatch complain. Hotaru cou
 
 Hotaru's mouth twitched.
 
-"Hinata says I snore like a broken water wheel. Shikamaru says my handwriting is a war crime. Homura says I talk too much, which is rich coming from a man who asks every question twice." Naruto poked her shoulder. "Your brother Ren counts ink stains for fun. Your sister Akane could glare a spear straight. Kaito hides in sleeves. You hide in distance. Family hobby."
+"Hinata says my snoring shakes the roof tiles. Shikamaru says my handwriting is a war crime. Homura says I talk too much, which is rich coming from a man who asks every question twice." Naruto poked her shoulder. "Your brother Ren counts ink stains for fun. Your sister Akane could glare a spear straight. Kaito hides in sleeves. You hide in distance. Family hobby."
 
-A laugh broke out of her, short and surprised. The red loosened. Lids dropped. Ordinary dark returned behind them for three breaths. Then she opened again on near things only: Naruto's whisker grooves, the soft look he wore when a joke worked, the first fat raindrop darkening the board between them.
+A laugh broke out of her, short and ragged. The red loosened. Lids dropped. Ordinary dark returned behind them for three breaths. Then she opened again on near things only: Naruto's whisker grooves, the soft look he wore when a joke worked, the first fat raindrop darkening the board between them.
 
 "There," he said. "On and off. Practice until it answers you before it answers the horizon."
 
@@ -152,6 +152,6 @@ The red woke a fraction more.
 
 Two valleys out, on the north ridge, a man stood in the last light.
 
-He was only a dark shape at first, then a coat, then the angle of a head turned toward the land. He did not wave. He did not hide. He looked back across the wet folds of ground, measuring a field he already owned on paper.
+He was only a dark shape at first, then a coat, then the angle of a head turned toward the land. He did not wave. He did not hide. He looked back across the wet folds of ground, his eyes fixed on the stone and the wells.
 
 Hotaru's hands flattened on the boards. She did not call out. She held the sight steady while dusk thickened, and the man on the ridge kept looking back at the land.

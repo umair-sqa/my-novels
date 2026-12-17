@@ -4,7 +4,7 @@
 
 ---
 
-Ink stuck to Naruto's thumb before the first seal dried.
+Early sun slanted over Konoha as ink stuck to Naruto's thumb before the first seal dried.
 
 The Hokage office smelled of warm paper, old cedar, and the tea Minato had left half finished on the corner of the desk. Spring light cut through the high window in a hard white bar. Outside, a training yard cracked with sticks. Inside, the desk held three stacks taller than a rice bowl.
 
@@ -34,7 +34,7 @@ Hinata's mouth softened. She took the brush from his hand, wiped the tip, and se
 
 "Sign it."
 
-He signed it. The charcoal tick vanished under wet black. He blew on the page, stacked it left, and stole an orange segment with his free hand. Juice ran down his wrist. He licked it off and caught Hinata watching him with the patient face she wore when a man was about to be told to wash.
+He signed it. The charcoal tick vanished under wet black. He blew on the page, stacked it left, and stole an orange segment with his free hand. Juice ran down his wrist. He licked it off and caught Hinata watching him with the flat, steady eyes she wore when a man was about to be told to wash.
 
 "I know," he said. "Hands. Desk. Civilization."
 
@@ -102,7 +102,7 @@ He stole one more orange segment for the road into the hall and wiped his hands 
 
 ---
 
-The council hall held its cool polish and its long table.
+By early afternoon, the council hall held its cool polish against the May glare and kept its long table in shadow.
 
 Minato took the chair at the far end. Beside him the hat waited on its wooden stand. Homura Mitokado filled the place on Minato's right hand, papers spread, glasses low on his nose. Hair thin and white at the temples. The seat that used to hold Koharu sat empty. Nobody put papers on it.
 

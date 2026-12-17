@@ -20,7 +20,7 @@ Late August's ridge watcher had given them new script on a scarred palm. Akane's
 
 Inside, the hall smelled of lamp oil, wet wool, and ink. Long table. Maps under clear wax. A window that faced west toward hills still holding fog.
 
-Cloud's place held Toki's grin and a second Cloud clerk with a tube. Leaf had sent a tower man Kenzō filed only as Homura's pen. Sand, Mist, Stone, and Rain filled the remaining seats with faces that had learned to look bored at brand talk.
+Cloud's place held Toki's grin and a second Cloud clerk with a tube. Leaf had sent a tower man Kenzō filed only as Homura's pen. Sand, Mist, Stone, and Rain filled the remaining seats with faces practiced at staring past brand talk.
 
 Kenzō set the spear case against his chair leg, sat, and kept his right hand under the table edge with the fingers closed.
 
@@ -62,7 +62,7 @@ Mifune's deputy sanded a line. "Noted as a land petition. Classed for now as a s
 
 He turned a page. "Noon approaches. Clause nine reading stands. The land's keeper is expected on his stone. This hall continues without him."
 
-Expected. The word sat wrong in Kenzō's teeth. Sasuke would stand the rock at noon. Sasuke would also be late to Iron if the stone kept him. Kenzō had planned for that lateness as he planned for goats in bean rows: as a fact, with no room left for surprise.
+Expected. The word sat wrong in Kenzō's teeth. Sasuke would stand the rock at noon. Sasuke would also be late to Iron if the stone kept him. Kenzō had planned for that lateness as a plain certainty: as a fact, with no room left for surprise.
 
 He sat. He left the scrap on the table where every envoy could pretend not to see it. His right hand went back under the wood and closed.
 
@@ -72,7 +72,7 @@ Noon light stood hard on the west window while the deputy read clause nine in a 
 
 Kenzō kept still through the reading. On the land, Sasuke would have his sandals in the groove and his face turned toward whatever Homura's rider still wrote about vacancies that failed to arrive. Here, Iron's hall treated the clause as calendar furniture. Kenzō treated it as a clock that still had teeth.
 
-When the reading ended, lunch trays arrived. Bread. Pickled fish. Tea that tasted of iron pots. Envoys ate with the scrap of brand script still lying between the water cups like a bone nobody claimed.
+When the reading ended, lunch trays arrived. Bread. Pickled fish. Tea that tasted of iron pots. Envoys ate with the scrap of brand script still lying untouched between the water cups.
 
 Toki leaned toward Kenzō's left shoulder. "Your captain's catch is real. My post's dead clerk is real. Calling both a stray is how rooms stay comfortable."
 
@@ -96,7 +96,7 @@ A Mist clerk asked whether the land still kept Reds on the border stone. Kenzō 
 
 Late afternoon put long shadows through the west window before the door finally banged and Sasuke walked in bleeding from the left eye.
 
-Road dust on his coat. Sandals still carrying land chalk. The thread at the lid had already tracked to his jaw. He did not wipe it for the room. He took the empty chair beside Kenzō as if chairs were rocks and rocks were optional.
+Road dust on his coat. Sandals still carrying land chalk. The thread at the lid had already tracked to his jaw. He did not wipe it for the room. He took the empty chair beside Kenzō settling hard into the timber seat.
 
 "You're late," the Leaf tower man said.
 
@@ -104,7 +104,7 @@ Road dust on his coat. Sandals still carrying land chalk. The thread at the lid 
 
 Kenzō kept his right hand under the table. "They classed the ridge brand a stray."
 
-Sasuke's lip peeled. He looked at the scrap still on the blotter, then at every envoy face in turn with red waking under both lids for a breath and banking again.
+Sasuke's upper lip curled. He looked at the scrap still on the blotter, then at every envoy face in turn with red waking under both lids for a breath and banking again.
 
 "A stray with new script written inside the month," he said. "A stray that hums. Call it what you need for your minutes. It is still work."
 
@@ -118,7 +118,7 @@ Evening seals meant moonrise talk dressed as procedure. Kenzō knew the calendar
 
 Sasuke sat hard enough to jump the water cups. Blood kept its thin road from eye to collar. Kenzō did not offer a cloth. Sasuke would refuse it. The shut fist under the table stayed shut, eight years of practice turning the climb into a private weather no deputy could docket.
 
-Toki watched the blood with a count behind his grin. Mist watched the scrap. Leaf watched Sasuke's refusal to look sorry. Kenzō watched the window.
+Toki watched the blood with a count behind his grin. Mist watched the scrap. Leaf watched Sasuke refuse to drop his eyes. Kenzō watched the window.
 
 A steward brought fresh wax pans. Brushes clicked. Somewhere outside a horse stamped and went quiet. Kenzō's closed fingers found the old ring's edge under skin and pressed until the note steadied.
 
@@ -152,4 +152,4 @@ Sasuke's head turned. Red took both eyes at once. He did not cut. He read the cl
 
 "Still points up," Sasuke said.
 
-Kenzō held the fist closed because opening it would not stop the light and closing it was the only duty he still owned in a room that had called a humming brand a stray. The thread lit through his fingers anyway, bright enough to put every envoy's face in brand-pale relief, and the moon took the climb as if it had been waiting eight years for the hall to notice.
+Kenzō kept his fist shut. The thread blazed through his fingers anyway, lit every upturned face in the hall stark white, and climbed toward the moon.

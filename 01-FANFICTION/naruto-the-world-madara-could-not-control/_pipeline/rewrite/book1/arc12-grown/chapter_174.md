@@ -6,7 +6,9 @@
 
 Night air off Iron's west hills smelled of cold stone and lamp smoke when Hotaru stepped into the hall doorway.
 
-She had ridden hard from Kōgetsu after Akane's runner named moonrise and a lit fist. September chill already lived in the high passes. Her new eyes took the room in one sweep: envoys on their feet, brushes dropped, Sasuke bleeding at the lid, Kenzō seated with his right hand shut on the table while pale light climbed between his fingers toward the moon in the high glass.
+She had ridden out behind Sasuke when he came down off the noon stone, on Akane's order, and reached Iron's steps as the thread broke between Kenzō's knuckles. September chill already lived in the high passes.
+
+Her new eyes took the room in one sweep: envoys on their feet, brushes dropped, Sasuke bleeding at the lid, Kenzō seated with his right hand shut on the table while pale light climbed between his fingers toward the moon in the high glass.
 
 Naruto filled the doorway behind her, loud breath held for once. "Hotaru. Easy. That's a lot of sky in one palm."
 
@@ -14,7 +16,7 @@ She gave no answer. Sound still taught her edges. Sight taught her distance. The
 
 Red woke under her lids without asking. Tomoe locked. The thread thickened from a coin of light in a shut hand into a cable she could follow as she had once followed a late foot across a drill yard with her eyes closed.
 
-Up first. The moon. White stone under a black lid. Script she refused to speak aloud: sleep, hold, empty circle, the same grammar Sasuke had locked away with two names and eight years of quiet.
+Up first. The moon. A cold white weight hanging beyond the high glass, pulling hard at the pale thread. She refused to guess what waited up there. Reading higher burned behind her eyes.
 
 Then the light bent.
 
@@ -92,7 +94,7 @@ The black fingers pressed a leaf smooth. A fine grit that was not grit lifted an
 
 On an earlier leaf, a single heading still waited above empty lines, inked dark and alone.
 
-She did not need to shape the letters to know them. Kaito's name had weight even in a room that had never heard his axe on pine.
+She did not need to shape the letters to know them. Kaito's name had weight even in a room that had never heard his ice blocks land.
 
 Sasuke's voice reached her from a long way off, double-spoke as promised. "Hotaru. Hotaru."
 
@@ -122,7 +124,7 @@ She drank water Naruto pressed on her. She answered Toki's next three distance q
 
 Naruto rubbed his face with both hands. "I liked it better when the worst thing on a roof was a goat. We ride at first light. Sakura gets her eyes. Akane gets the report. Homura can invent a soft word for this later."
 
-Sasuke did not laugh. Hotaru almost did, and the almost was enough to keep her rings banked. Wind off the west hills found the blood drying on her upper lip and made it sting. She took that sting as proof she was still on Iron steps and not only in the vault.
+Sasuke did not laugh. Hotaru almost did, and the almost was enough to keep her rings banked. Wind off the west hills bit the chapped skin of her upper lip and made it sting. She took that sting as proof she was still on Iron steps and not only in the vault.
 
 ---
 
@@ -150,7 +152,7 @@ The hand left the page.
 
 The soot-lamp leaned harder. Far below, water ticked in a shaft that ran deeper than Kōgetsu's sealed wells had ever reached. The pale eye brightened a fraction, collector's interest turning from paper to an unexpected visitor.
 
-Hotaru's breath caught. She named nothing that owned the hand. Sleep stayed unspoken. Hold stayed unspoken. Empty circle stayed a shape she refused to give a throat. She dragged her sight back along the wire hard enough that her nose bled onto the frost.
+Hotaru's breath caught. She named nothing that owned the hand. Cold sweat pricked at the back of her neck as the lamp flickered across black knuckles. The empty circle stayed a shape she refused to speak aloud. She dragged her sight back along the wire hard enough that her nose bled onto the frost.
 
 "Hotaru," Sasuke said. Once. Twice.
 

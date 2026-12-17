@@ -4,13 +4,13 @@
 
 ---
 
-Morning reached Hotaru as warmth on the clinic roof boards and the smell of wet thatch drying.
+May morning reached Hotaru as warmth on the clinic roof boards and the smell of wet thatch drying.
 
 She kept her lids shut, bare feet flat on sun-warmed wood. Wind moved the alder leaves in a soft rush. Somewhere below, a goat tore beans and complained. The school bell tried its short ring twice and settled.
 
 Hotaru tipped her face into the heat and listened.
 
-Akane's drill started in the yard: poles on wood, breath counted, the filed fork's small metal note when her thumb found the tine between forms. Ren's steps came neat and even along the porch, a clerk's pace even when he carried no ink. Natsu's sandals scuffed, stopped, scuffed again; he counted under his breath and corrected a number that only he needed.
+Akane's drill started in the yard: poles on wood, breath counted, the filed fork's small metal note when her thumb found the tine between forms. Ren's steps came neat and even along the porch, a clerk's pace even when he carried no ink. Natsu's sandals scuffed, stopped, scuffed again; she counted under her breath and corrected a number that only she needed.
 
 Kaito crossed the cold-store path with a heavier tread and a pause at every threshold, sleeves brushing his wrists. Shun moved light and stopped without warning when his sense caught something. Hotaru felt the halt as a held breath in the lane.
 
@@ -20,7 +20,7 @@ Hotaru knew them all before anyone spoke. Steps were names. Cloth sounds told he
 
 A Black changed post at the border with a spear butt that kissed dirt twice. A Red's harder boot turned at the chalk and went north along the ditch. Hayato's stick tapped a count she had learned years ago and still tracked out of habit.
 
-Below the roof, Sakura's winter absence left the annex quieter. Karin ran the trays. The covered chart still sat where Hotaru could smell its ink when the breeze shifted.
+Below the roof, Sakura's short trip back to Konoha left the annex quieter. Karin ran the trays. The covered chart still sat where Hotaru could smell its ink when the breeze shifted.
 
 She had said no in April with her hands locked on her thighs and her lids shut. Sakura had gone quiet with that medical hush that meant the work was ready and the patient was not. Hotaru had climbed to this same roof afterward and listened until the drill ended and the night insects took the yard.
 
@@ -42,7 +42,7 @@ Karin's glasses clicked once in the doorway. "You're early."
 
 Sakura's chart still lived under its weight on the side table. Hotaru smelled the ink and the paper's dry edge. She left the cloth down. Last month Sakura had named a rebuild and Hotaru had said no, and the no still sat in the room on its own unused stool.
 
-"She's in Konoha until next week," Karin said. "Winter hospital wrap-up. Skip pretending you missed the toad."
+"She's in Konoha until next week," Karin said. "Closing out her winter hospital ledgers. Skip pretending you missed the toad."
 
 "I heard it."
 
@@ -98,9 +98,9 @@ Hotaru's fingers tightened on her own knee. "Root cut pathways. Sakura draws lin
 
 "I was old enough to say no. I said it again in April."
 
-Haruka's hands stayed folded. Almost nothing. The quiet stretched until Hotaru's shoulders dropped a fraction.
+Haruka's hands stayed folded in her lap. The quiet stretched until Hotaru's shoulders dropped a fraction.
 
-A goat complained. The school bell tried again and quit. Somewhere Kaito set an ice block down with a dull thud and muttered at his sleeve.
+A goat complained. The school bell rang twice across the dust and went quiet. Somewhere Kaito set an ice block down with a dull thud and muttered at his sleeve.
 
 Naruto's loud laugh crossed the strip once from the road and faded toward the border stone. Hotaru tipped her head after it and let it go. Loud men were easy to track. Quiet mothers were harder, and Haruka had practiced quiet for eleven years in a well before this step.
 
@@ -130,7 +130,7 @@ She listened to the cold store: ice settling, Suzu's frost tick, Kaito stacking.
 
 "Why shut," Haruka said. The words stopped short of a full question.
 
-Hotaru turned her face toward the older woman's voice. "Because smoke taught me what open buys. Because steps tell me who is coming. Because the Sharingan wakes when lids lift, and waking it for rice steam and bean rows is a waste I will not spend."
+Hotaru turned her face toward the older woman's voice. "Because smoke taught me what open buys. Because steps tell me who is coming. Because whatever waits behind the scars can stay there, and waking old trouble for rice steam and bean rows is a waste I will not spend."
 
 "And because seeing my face would make you choose something."
 
@@ -158,7 +158,7 @@ Hotaru climbed the rest.
 
 Roof heat met her palms. She sat where morning had found her, lids shut, face into the May wind, and let the land arrive by sound and smell while Haruka's ask sat behind her teeth, a weight she had agreed to turn over later.
 
-From the roof she sorted them by their feet. Akane's boots struck heel first and never twice in one place. Ren walked soft and stopped often, the way a man stops to read a sign. Natsu's sandals scuffed on the left. Shun ran even when nothing was wrong. Kaito she could hardly hear at all, which was how she knew it was him.
+From the roof she let their footsteps settle into one familiar hum. Akane struck heel first, never wasting a stride. Ren stopped between turns to read what sat in front of him. Natsu scuffed her left sandal in time with a private tally. Shun's light strides broke short when the wind turned. Kaito walked heavy along the cold-store path, pausing at every doorway.
 
 She knew their faces too. Her fingers had learned them when they were small, in the dark rooms where nobody was allowed a lamp. Akane's hard chin. Ren's narrow nose, always a little cold. The dimple Natsu pretended she didn't have, which showed up every time she tried not to laugh.
 

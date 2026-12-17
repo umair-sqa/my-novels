@@ -4,7 +4,7 @@
 
 ---
 
-The cold store held its breath under the hill.
+Outside, June midday baked Kōgetsu, while inside, the cold store held its breath under the hill.
 
 Wet stone. Fish oil. Milk gone almost to cream in the near troughs. Kaito worked barefoot on the packed earth because boots slipped on the melt. Cold through his soles told him when a block had sat too long and gone soft at the edges.
 
@@ -76,7 +76,7 @@ He did not build a plan in words.
 
 Bone punched up through the skin of his left forearm in a flat pale plate, wide as a serving board, edges ridged where it left him. Pain came bright and local. He got the plate under the falling course with both the arm and the plate together. Ice hit ivory. The sound was a dull crack that filled the cold store end to end.
 
-The stack stopped. One block split and shed a wet corner onto the packed earth. The rest held against the plate. Kaito's shoulder shook. His teeth closed. He shoved the weight back into the wall with his whole body and kicked the stool aside so he could brace his boot on the lower course.
+The stack stopped. One block split and shed a wet corner onto the packed earth. The rest held against the plate. Kaito's shoulder shook. His teeth closed. He shoved the weight back into the wall with his whole body and kicked the stool aside so he could brace his bare heel on the lower course.
 
 "Move," he told the boy.
 
@@ -90,7 +90,7 @@ His voice came out flat. Good. Flat was safe.
 
 Hana's mouth was open. The boy stared at Kaito's sleeve as if the cloth might confess. Natsu said nothing. She set the slate down, picked up the chalk, and wrote a short line Kaito could not read from the wall.
 
-He finished resetting the top course with his right hand leading and his left held close to his ribs. The sleeve stayed down. The ache under it burned and then cooled. Work ache again, if he named it that to himself.
+He finished resetting the top course with his right hand leading and his left held close to his ribs. The sleeve stayed down. The ache under it burned and then cooled. A clean throb again, right down to his wrist.
 
 ---
 
@@ -132,7 +132,7 @@ He lifted. Settled. Checked. His left forearm throbbed under cloth and stayed hi
 
 He set two more blocks before he trusted the lean again. Cloth pads. Palm tests. A wedge under the far corner where melt had chewed the earth soft. His breath fogged and vanished. The fish row dripped into its bucket in a patient rhythm. Natsu's brush scratched, paused, scratched.
 
-A goat complained at the door crack. Kaito ignored it. The goat moved on.
+A cart axle squealed along the lane outside, then faded past the well.
 
 He fetched grit from the bin by the prop and spread another thin line where Hana's sandal had skidded. The cold bit his toes. He flexed them until the dull pins faded. Work waited in small jobs after a big one. Small jobs kept a room from telling stories.
 

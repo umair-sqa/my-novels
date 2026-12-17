@@ -4,7 +4,7 @@
 
 ---
 
-Early June morning laid warm haze over Kōgetsu before the school bell tried its first ring. Damp dust drifted off the awning yard, smelling of crushed barley and overnight well water.
+Before the school bell gave its first ring, early June haze lay warm over the awning yard in Kōgetsu. Damp dust drifted off the awning yard, smelling of crushed barley and overnight well water.
 
 Natsu set her census ledger flat across Okabe's ink table and pinned its curled corners with two river stones. Ink darkened the pad of her left thumb before sunrise.
 
@@ -42,7 +42,7 @@ Natsu dipped her chin, tucked the cold store slate beneath her arm, and headed e
 
 ---
 
-Midmorning June heat baked the ruts of Kōgetsu's east row, lifting sharp woodsmoke and damp lime from fresh mortar. Laundry snapped dry along back fences between clay huts and bean patches.
+By midmorning, dry June glare sat hard on the ruts of the east row, lifting woodsmoke and damp lime off fresh mortar. Laundry snapped dry along back fences between clay huts and bean patches.
 
 Natsu went door to door with her slate upright against her forearm. Counting took sharper ears than most clerks realized. People remembered sons working fields and forgot grandmothers napping behind mats, or counted borrowed cousins twice for grain rations.
 
@@ -90,7 +90,7 @@ Natsu buckled her wooden ledger boards, blotted sweat from her brow with her cuf
 
 ---
 
-High June sun pinned short shadows beneath Kōgetsu's bench awning as the midday timber sitting closed. Mori put down his brush, Ukai stretched his broad shoulders, and the two Sand carters trudged away.
+When the midday timber sitting closed beneath the bench awning, shadows had shrunk tight under the June sun. Mori put down his brush, Ukai stretched his broad shoulders, and the two Sand carters trudged away.
 
 Ren stayed on his low stool wiping black ink from his nails with damp linen. Natsu dropped her satchel on the oak corner and laid the census boards beside his wrist.
 
@@ -134,13 +134,13 @@ Last came a reed weaver named Fusa beside Kōgetsu's west gate. She parted dry r
 
 Two tannery hands and nine traders along the side lanes held clean skin, callused straight by honest work. Natsu marked the final slate line and counted her margin dots twice.
 
-"Twelve," Natsu said, mouth flattened. "Every one working a plain trade. Every brand cut away."
+"Twelve," Natsu said, lips pressed thin. "Every one working a plain trade. Every brand cut away."
 
 Ren glanced back toward the west gate where Fusa bent over her dry reeds. "Wait until the dismissal bell. Then check the crossing column."
 
 ---
 
-Late June dusk laid amber across Kōgetsu's bench awning as the school bell rang dismissal down the lane. Cookfire smoke drifted past the sealed wells, carrying garlic, cedar ash, and boiled rice.
+The school bell rang dismissal down the lane as amber dusk settled over the awning yard at the close of a hot June day. Cookfire smoke drifted past the sealed wells, carrying garlic, cedar ash, and boiled rice.
 
 Natsu struck a match for Okabe's small brass lamp and spread her finished crossing ledger flat. Three hundred and forty-two living souls stood logged, house by house and jar by jar, with one blotted line dry in its corner.
 

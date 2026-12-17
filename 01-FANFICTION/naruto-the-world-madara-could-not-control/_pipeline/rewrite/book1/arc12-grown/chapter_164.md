@@ -4,7 +4,7 @@
 
 ---
 
-Dawn put a thin shine on the border stone and left the mud under it still cold.
+An April dawn put a thin shine on Kōgetsu's border stone and left the mud under it still cold.
 
 Sasuke stood on the rock with his sandals in the groove Kenzō had worn deeper every year. Spring wind came down the strip smelling of wet grain and last night's rain. A Black on the ditch post tipped his spear once and went still again.
 
@@ -22,15 +22,15 @@ Sasuke's eyes went past him toward the clinic roof, where Hotaru's shape sat wit
 
 He set his palm on warm rock and counted breaths until the sun cleared the alder. Clause nine lived in September. April still belonged to ordinary work, and ordinary work still found him first.
 
-A goat complained in the bean row. Somewhere a school bell tried a short ring and quit. Sasuke stepped off the stone and left the groove empty for the next Black on watch.
+A goat complained in the bean row. Somewhere a school bell gave a short crack and fell still. Sasuke stepped off the stone and left the groove empty for the next Black on watch.
 
-Two Whites from the leaf liaison walk nodded as he passed. Kakashi was in Konoha this week. The land ran without him. Sasuke preferred the quiet hour before meetings started inventing problems.
+Two Whites from the Leaf liaison walk nodded as he passed. Kakashi was in Konoha this week. The land ran without him. Sasuke preferred the quiet hour before meetings started inventing problems.
 
 He checked the sealed well bar with one glance from the lane and found it true. He checked the Red on the north ditch and found the man's hands empty and ready. He checked the stone groove once more from the path and left it empty on purpose. Three checks were habit. Habit kept the strip from needing speeches.
 
 ---
 
-The meeting room under the awning held five chairs, a blotter, and too many polite faces.
+Midmorning sun warmed the canvas overhead, though a cool breeze still moved under the flaps. The meeting room under the awning held five chairs, a blotter, and too many polite faces.
 
 Okabe sanded a line and waited. Mori's face had stayed still for eight years. Ukai leaned on the wall with arms folded. Ren sat where a clerk sat when faces needed reading, brush wet, eyes flat.
 
@@ -86,7 +86,7 @@ Okabe's brush scratched one more line behind him. Ren's quiet breath followed. S
 
 By midmorning the cold store smelled of milk ice and clean wood.
 
-Hisame worked a trough lid with scarred hands. Suzu set a frost sheet and pulled it back when Hisame's knuckles tapped the rim. Kaito stacked ice blocks with his sleeves tugged down. Natsu counted crates aloud and corrected himself twice.
+Hisame worked a trough lid with scarred hands. Suzu set a frost sheet and pulled it back when Hisame's knuckles tapped the rim. Kaito stacked ice blocks with his sleeves tugged down. Natsu counted crates aloud and corrected herself twice.
 
 His daughter rode Sasuke's shoulders with both fists in his hair.
 
@@ -134,7 +134,7 @@ Her mouth stayed flat. She went on toward the yard. Sasuke took his daughter to 
 
 Karin leaned in the annex doorway with a tray and a face that had lost an argument with sleep.
 
-"You smell like ice and stubbornness," Karin said. "Wash before you track frost into my clean floor."
+"You smell like ice and bad manners," Karin said. "Wash before you track frost into my clean floor."
 
 "Your floor survives."
 
@@ -144,7 +144,7 @@ Jūgo crossed the lane with a bird nesting low in his hair and a sack of seed. H
 
 ---
 
-Afternoon brought papers he had refused and a full moon he had already felt under his skin since dawn.
+A clear April afternoon at the clinic porch brought papers he had refused and a full moon he had already felt under his skin since dawn. Warm light lay on the dust along the annex step while the air off the ridge still held a trace of spring chill.
 
 The left eye had begun its thin heat at first light, same monthly beat when the moon went round and bright. He told people it was the old cutting. Nobody pushed. Naruto knew better and kept quiet. Madara had walked north eight winters ago and had stayed gone.
 
@@ -160,7 +160,7 @@ She stopped in the light and studied his face hard, fracture-set focus, green st
 
 "Iron owns a calendar. You own a temper."
 
-His lip peeled. "I own a border."
+His upper lip curled. "I own a border."
 
 "And a daughter who asked why Papa left the loud room." Sakura's mouth pressed flat, then eased. "Eat. Then come inside. I need a keeper who can hear two sentences without kicking a chair."
 
@@ -200,6 +200,4 @@ Sakura lowered her hand.
 
 "She said no," she said again, quieter, and left the chart under its weight where he could see the covered edge and the word Root in her neat letters beside a pathway that ended nowhere.
 
-Sasuke's mouth flattened. He looked at the stool Hotaru had left empty, then at Sakura's steady green-scrubbed hands. The refusal sat between them, solid as the border rock, and he had no groove cut for it yet.
-
-He left the annex without another word. The strip took him back under hard April light. The border stone waited empty in its groove. His cuff stayed damp where the full-moon thread had been wiped away.
+Sasuke turned on his heel and walked out, his cuff still damp where the full-moon thread had been wiped away.
