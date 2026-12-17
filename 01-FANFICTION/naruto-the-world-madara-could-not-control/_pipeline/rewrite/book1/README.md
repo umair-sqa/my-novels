@@ -17,6 +17,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 7. Tōmi (Book 2) | `arc07-tomi/` | 81 to 94 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc07_review.md`, `reviews/arc07_chatgpt.md`), all pass the prose gate |
 | 8. Holding the Stone (Book 2) | `arc08-holding-the-stone/` | 95 to 110 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc08_review.md`, `reviews/arc08_chatgpt.md`) |
 | 9. The Well (Book 2) | `arc09-the-well/` | 111 to 126 | done (Cursor drafts, Cursor review `reviews/arc09_review.md`, ChatGPT review `reviews/arc09_chatgpt.md`, Claude final pass) |
+| 10. Clause Nine (Book 2) | `arc10-clause-nine/` | 127 to 142 | in progress: 127 to 134 drafted (Cursor first drafts, Claude final pass) |
 
 ## Chapters
 
@@ -148,6 +149,14 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 124 | What Is Left | Naruto | `arc09-the-well/chapter_124.md` |
 | 125 | Fugaku's Boy | Haruka | `arc09-the-well/chapter_125.md` |
 | 126 | On the Ice | Sasuke | `arc09-the-well/chapter_126.md` |
+| 127 | Saeko Waited | Naruto | `arc10-clause-nine/chapter_127.md` |
+| 128 | Forged | Sasuke | `arc10-clause-nine/chapter_128.md` |
+| 129 | Storm Coast | Toma | `arc10-clause-nine/chapter_129.md` |
+| 130 | The Long Way | Sasuke | `arc10-clause-nine/chapter_130.md` |
+| 131 | Two Days | Kakashi | `arc10-clause-nine/chapter_131.md` |
+| 132 | Haruka's Pace | Haruka | `arc10-clause-nine/chapter_132.md` |
+| 133 | Second Walk | Kenzō | `arc10-clause-nine/chapter_133.md` |
+| 134 | The Case | Shikamaru | `arc10-clause-nine/chapter_134.md` |
 
 ## Inside each arc folder
 
