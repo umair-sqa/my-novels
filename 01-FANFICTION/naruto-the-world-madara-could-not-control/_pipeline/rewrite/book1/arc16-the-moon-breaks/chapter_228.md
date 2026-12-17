@@ -16,7 +16,7 @@ Then Akane's voice came up from far below, small and hard.
 
 He moved.
 
-He had the cloth off both eyes. The right eye did what it always did: rings and tomoe, the world laid out in chakra, every climber on the ladder a small warm shape. The left eye gave him only gray on black. But in that gray, below him, there was a place where the black was darker.
+The cloth was gone from his left eye now. The right eye did what it always did: rings and tomoe, the world laid out in chakra, every climber on the ladder a small warm shape. The left eye gave him only gray on black. But in that gray, below him, there was a place where the black was darker.
 
 A hole in the dark. It waited down there, under all the rungs, and pulled at the left eye as a drain pulls water.
 
@@ -110,11 +110,11 @@ She was standing in the water with her palms flat on the surface, and wherever s
 
 He looked down at the water under the will's feet.
 
-With the right eye, looking down through the water and the stone, he saw it. A second shape, folded under the first. Paler. Rooted. A thick white thread of chakra going down from the will's feet into the rock and spreading there, like the roots of a tree, and from those roots, the hands.
+With the right eye, looking down through the water and the stone, he saw it. A second shape, folded under the first. Paler. Rooted. A thick white thread of chakra going down from the will's feet into the rock and spreading there in branching lines. From those lines came the hands.
 
 "Twenty."
 
-He could cut it. He could feel how. It was a thread, like the brand threads, and he had cut a hundred brand threads since spring, and every one had cost him a little more of the left eye.
+He could cut it. He could feel how. It was the same kind of thread as the brands, and he had cut a hundred of them since spring, and every one had cost him a little more of the left eye.
 
 This one would cost all of it.
 
@@ -196,7 +196,7 @@ A crack opened in the face of the stone.
 
 It ran straight up from the hand to the carved bone at the top, thin and black and perfect. Then a second crack, sideways. Then a third.
 
-From high above, from the top of the shaft, from somewhere much further away than the top of the shaft, came a sound Sasuke had heard once before, on the moon, eight years ago, standing alone in front of a door. A ringing, very faint, like a bell struck in another room.
+From high above, from the top of the shaft, from somewhere much further away than the top of the shaft, came a sound Sasuke had heard once before, on the moon, eight years ago, standing alone in front of a door. A faint ringing, distant and enclosed.
 
 The will had gone still. It stood in the water with its arms hanging and its yellow eye fixed on the cracks.
 

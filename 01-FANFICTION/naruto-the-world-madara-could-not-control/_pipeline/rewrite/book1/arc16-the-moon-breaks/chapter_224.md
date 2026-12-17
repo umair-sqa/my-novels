@@ -18,7 +18,7 @@ Sasuke came out ahead of Naruto, with one hand on the edge of the gate, and stoo
 
 "Good."
 
-Naruto could feel the chakra going out of him, a slow pull, like water out of a cracked jug. It came back. It always came back. He didn't say anything about it.
+Naruto could feel the chakra draining out of him in a steady pull. It came back. It always came back. He didn't say anything about it.
 
 The fourth shaft was a black square in the side of the hill, half hidden behind a slag heap, with a timber frame round its mouth so rotten you could put a thumb through it. Kurotsuchi walked up to it and put her palm flat on the rock beside the frame and closed her eyes.
 
@@ -202,6 +202,6 @@ The grass was flattened in a circle by the spring. A pack lay on its side in the
 
 He crouched.
 
-In the soft ground by the water there were footprints. One set. A young man's boots, the heels dug in hard, turned, scraped backward through the mud as if he had been pulled.
+In the soft ground by the water there were footprints. One set. A young man's boots, the heels dug in hard, turned and scraped backward through the mud, where he had been dragged.
 
 And all around them, coming up out of the ground and going back into it, there were prints of hands.

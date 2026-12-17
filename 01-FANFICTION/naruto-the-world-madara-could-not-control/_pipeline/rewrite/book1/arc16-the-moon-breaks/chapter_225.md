@@ -20,7 +20,7 @@ He kept running anyway. Past a shuttered toll hut, past a cart turned on its sid
 
 ---
 
-It had been the porch.
+The memory went back to the long-house porch in March, after the night of the hands.
 
 Everyone talked about the night of the hands, in March, with the whole yard staring at Kaito's arms in the lantern light and the spurs coming out pale and wet. Daichi didn't think about that night much.
 

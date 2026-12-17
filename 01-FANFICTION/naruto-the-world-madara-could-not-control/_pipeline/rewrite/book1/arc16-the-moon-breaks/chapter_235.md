@@ -4,7 +4,7 @@
 
 Naruto had a farmer by the collar and a root by the throat when the light went backward.
 
-He was on his knees in the churned barley sixty paces from the trunk, one clone hauling the farmer clear and Naruto himself with both hands round a root as thick as his wrist, pulling it up out of the dirt like a rope out of a well. It fought him. It was warm, and it pulsed, and inside it, running toward the tree, was a thread of gold.
+He was on his knees in the churned barley sixty paces from the trunk, one clone hauling the farmer clear and Naruto himself with both hands round a root as thick as his wrist, pulling it up out of the dirt hand over hand. It fought him. It was warm, and it pulsed, and inside it, running toward the tree, was a thread of gold.
 
 Then the gold stopped.
 
@@ -160,7 +160,7 @@ He had Sakura's dressings on both eyes now and his sword unslung and planted poi
 
 Madara breathed out through his nose, the corner of his mouth lifting once.
 
-Akane came at sunset. She stood at the edge of the circle, the iron fork at her hip and Haruka's cane in her fist, and watched Madara for a long while in silence. Her face was scraped and swollen and set like stone.
+Akane came at sunset. She stood at the edge of the circle, the iron fork at her hip and Haruka's cane in her fist, and watched Madara for a long while in silence. Her face was scraped and swollen. Her jaw stayed locked, and her eyes stayed on Madara.
 
 "Why are you doing this?" she said at last.
 
@@ -168,7 +168,7 @@ Madara turned his head, just enough to see her. His eyes went to the cane, and s
 
 "Your mother counted," he said. "Every night. I heard her." He turned back to the trunk. "Somebody ought to hold, while she rests."
 
-Akane stood there a moment longer. Then she nodded once, short, and went back toward the long-house in the dusk with the cane tapping beside her on the ground, twice, three times, as if it were still keeping count.
+Akane stood there a moment longer. Then she nodded once, short, and went back toward the long-house in the dusk with the cane tapping beside her on the ground, twice, three times, still keeping count.
 
 At dusk the bud at the top of the tree opened a crack. Naruto saw it against the last of the light: a seam of pale gold, the length of a man's hand, high up in the dark. It stayed open. It did not close again.
 

@@ -18,7 +18,7 @@ The second mark went beside every line.
 
 ---
 
-The bench had sat at first light, standing, in the lane, because there had been no time to go indoors. Kakashi had given the ruling and nobody had argued with it.
+At first light the bench had sat standing in the lane, because there had been no time to go indoors. Kakashi had given the ruling and nobody had argued with it.
 
 *Hold them. Hurt nobody.*
 

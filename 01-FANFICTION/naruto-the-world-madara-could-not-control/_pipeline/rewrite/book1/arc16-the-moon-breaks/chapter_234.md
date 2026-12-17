@@ -112,9 +112,9 @@ Then the field rose.
 
 It rose from the center of the empty circle in one long heave, shoving the barley and the soil aside in great curling waves, and it went on coming.
 
-A trunk. Pale gray, ridged like bark and smooth like skin, thick as a house at the base. It rose past the top of the stone, past the height of a man, past the height of the long-house roof. It went on. Kakashi tipped his head back and back and lost count of what it was taller than.
+A trunk. Pale gray, rough in ridges and smooth in long stretches, thick as a house at the base. It rose past the top of the stone, past the height of a man, past the height of the long-house roof. It went on. Kakashi tipped his head back and back and lost count of what it was taller than.
 
-Branches broke out of it near the top and spread, bare, pale, reaching. Something like a bud hung closed at the crown.
+Branches broke out of it near the top and spread, bare, pale, reaching. A closed bud hung at the crown.
 
 And under them, all around, the roots.
 
@@ -158,7 +158,7 @@ He saw Kaito, on his knees by the bridge, drive both arms into the ground up to 
 
 He saw the Purples link. All of them at once, every post, the violet light running together into a single ring around the whole field, and the roots that came up against it from below stop there, pushing, and the light burning.
 
-And he saw that it wasn't enough. There were too many of them. A root found a woman by the east fire and went into the ground under her feet and wrapped her ankle, and she didn't fall or cry out. She simply stood, gazing up at the tree. A faint light began to run out of her, up the root, toward the trunk, pale gold like evening.
+And he saw that it wasn't enough. There were too many of them. A root found a woman by the east fire and went into the ground under her feet and wrapped her ankle, and she didn't fall or cry out. She simply stood, gazing up at the tree. A faint light began to run out of her, up the root, toward the trunk, pale gold, the color of evening.
 
 Sasuke cut it. A clone caught her.
 

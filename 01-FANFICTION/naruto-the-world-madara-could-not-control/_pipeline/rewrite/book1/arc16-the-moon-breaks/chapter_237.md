@@ -70,7 +70,7 @@ Ren made a mark.
 
 Another came after it. Then another. They were spaced out, regular, all moving at the same slow pace down the line toward the tree. She counted them as they appeared. Five. Nine. Fifteen.
 
-They were nothing like her mother's beads either. Her mother's had come in runs, short and quick, stopping and starting, the shape of someone walking and pausing and turning. These came steady as a pulse. Like breathing. Like someone very large, a long way off, breathing in and out and in again in their sleep.
+They were nothing like her mother's beads either. Her mother's had come in runs, short and quick, stopping and starting, the shape of someone walking and pausing and turning. These came steady as a pulse, each one following the last without a pause.
 
 "Ren," she said. "Get Akane."
 
@@ -84,7 +84,7 @@ Akane came out with her boots on and her fork in her hand and her face still cre
 
 "Thirty-one," said Hotaru. "Thirty-two. They're getting bigger."
 
-They were. The ones near the top, just coming off the moon, were bigger than the first had been. Each one brighter. As if whatever was sending them had been sending small ones first, to see if the road was clear, and now it was sending the rest.
+They were. The ones near the top, just coming off the moon, were bigger than the first had been. Each one brighter. Whatever was sending them had sent the small ones first, to see if the road was clear. Now it was sending the rest.
 
 "Where's the first?" said Akane.
 
@@ -132,7 +132,7 @@ Someone came and stood on her other side. A patched gray robe, a string of beads
 
 Nobody had ever asked her that. Okabe and the bench and even Ren had only ever asked how many, and how fast. Hotaru thought about it.
 
-"A string of lamps," she said. "Coming down a rope. Slow. Like somebody breathing in their sleep."
+"A string of lamps," she said. "Coming down a rope. Slow. One after another."
 
 Ishiki was quiet for a while. His beads clicked once in his fingers and stopped.
 

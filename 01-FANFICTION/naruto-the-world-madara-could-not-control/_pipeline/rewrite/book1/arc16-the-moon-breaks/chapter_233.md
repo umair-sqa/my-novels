@@ -22,7 +22,7 @@ They came up the road from the south in a slow gray mass that filled it from dit
 
 Farmers and fishermen and townsfolk. Old men. Mothers with babies tied on their backs, still asleep, the babies, and the mothers walking with their eyes open and empty. A man in a merchant's silk coat with one shoe. Two little boys holding hands.
 
-They made no sound beyond their feet. That was the worst of it. Thousands of feet on packed dirt, a soft heavy shuffle, endless, like rain on a roof that never let up.
+They made no sound beyond their feet. That was the worst of it. Thousands of feet on packed dirt, a soft heavy shuffle that went on and on without a pause.
 
 They were all walking toward the border stone.
 
@@ -70,7 +70,7 @@ When a walker came through the Enjin, it came against a rope. And when it leaned
 
 The Enjin went up at nine.
 
-Nanami saw it from the bridge. Four Purples at each post, kneeling in a square, palms flat on the ground. A low violet light ran out from each post along the ditch, ankle-high at first and then rising, until it stood like a long sheet of colored glass, waist-high and humming, from one end of the land's south edge to the other.
+Nanami saw it from the bridge. Four Purples at each post, kneeling in a square, palms flat on the ground. A low violet light ran out from each post along the ditch, ankle-high at first and then rising, until it stood in a long sheet, waist-high and humming, from one end of the land's south edge to the other.
 
 The walkers came up against it and stopped.
 
@@ -116,7 +116,7 @@ Nanami watched it four times before she understood.
 
 "Whatever's pulling them." She didn't know what it was. She could see it in Sasuke's face, though: he was reaching for something fine and far off with every cut, and finding it, and severing it, and every cut cost.
 
-He went down the line all afternoon. Post by post. A dozen at each. Then twenty. The cut ones sat in the road among the walking ones like stones in a stream, and the people at the ropes reached across and pulled them over, sleeping, and carried them back to the fires.
+He went down the line all afternoon. Post by post. A dozen at each. Then twenty. The cut ones sat in the road among the walking ones, scattered along the line, and the people at the ropes reached across and pulled them over, sleeping, and carried them back to the fires.
 
 By four, Sasuke had done six hundred.
 
@@ -152,7 +152,7 @@ It got dark. The Enjin held, mostly. The Purples worked in shifts now, two posts
 
 Nanami walked the line with Daisuke at her heel. She had stopped feeling her feet at some point in the afternoon and saw no reason to start again now.
 
-At the bridge Kaito was sitting down at last, with his back against the rail and his fence still up, and Masu had her arm round his shoulders. His bone had grown thick and gray-white over the hours, like old ice. He watched the walkers on the far side of it with the same face he had worn since morning, gray-faced, breathing slow and steady.
+At the bridge Kaito was sitting down at last, with his back against the rail and his fence still up, and Masu had her arm round his shoulders. His bone had grown thick and gray-white over the hours, its surface rough and dull. He watched the walkers on the far side of it with the same face he had worn since morning, gray-faced, breathing slow and steady.
 
 "All right?" Nanami asked.
 
@@ -160,7 +160,7 @@ At the bridge Kaito was sitting down at last, with his back against the rail and
 
 She went on along the ditch. Past the third post. Past the fourth. At the fifth there was a gap in the walkers on the far side, a small open space, and in it stood a girl.
 
-She was ten, perhaps. Thin. Barefoot. In a nightdress that had been white once and was gray to the knees with road dust. She had come all the way to the light and stopped there, with her face lifted toward the stone like all the rest, and her feet still.
+She was ten, perhaps. Thin. Barefoot. In a nightdress that had been white once and was gray to the knees with road dust. She had come all the way to the light and stopped there, with her face lifted toward the stone with all the rest, and her feet still.
 
 Her feet had stopped. Nanami saw that first.
 

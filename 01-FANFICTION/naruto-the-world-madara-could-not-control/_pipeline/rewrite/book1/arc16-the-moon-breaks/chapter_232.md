@@ -28,7 +28,7 @@ Okabe looked down at the note in his hand. Then up.
 
 "Which one?" he said.
 
-It surprised a sound out of Madara. Short, low, almost a laugh. He had not made it in some time.
+A sound came out of Madara. Short, low, almost a laugh. He had not made it in some time.
 
 "The one with the bad eye," he said.
 
@@ -154,9 +154,9 @@ Sasuke's head came up.
 
 "Your note," he said.
 
-"My note. Two words." Madara almost smiled. "You were angry."
+"My note. Two words." Madara almost smiled. "You didn't like it."
 
-"Furious."
+"No."
 
 "And then you told them. Kage, councils, farmers. All of them. I watched it from a long way off. Word went out over the world like a fire through dry grass, and it took eight days."
 

@@ -80,7 +80,7 @@ Akane's hand went to the fork at her belt and closed on it.
 
 "And the third?"
 
-Shun shook his head slowly. "It's like two in one body. Like the monk. It feels like a hole."
+Shun shook his head slowly. "Two in one body. The same as the monk. It feels like a hole."
 
 ---
 
@@ -110,7 +110,9 @@ Then she started down, and the lamplight let go of her.
 
 *One.*
 
-She had been told about the dark. She had climbed the long-house well with her eyes shut a hundred times. It was nothing like this. The dark in the shaft had weight. It pressed on her eyes until she saw colors that were not there. It smelled of iron and wet stone, and the only sounds were her own breath and the small scrape of her boots on the rungs.
+She had been told about the dark. She had climbed the long-house well with her eyes shut a hundred times. The shaft was different. Its darkness had weight, and it leaned on her.
+
+It pressed on her eyes until she saw colors that were not there. It smelled of iron and wet stone, and the only sounds were her own breath and the small scrape of her boots on the rungs.
 
 *Two. Three. Rest.*
 

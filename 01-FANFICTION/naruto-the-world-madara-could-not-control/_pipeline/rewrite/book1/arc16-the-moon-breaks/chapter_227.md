@@ -14,7 +14,9 @@ She had learned that in the Count's deep shaft, twenty years ago, without knowin
 
 *Two hundred and ninety-one.*
 
-The water was the same cold it had always been. She had stopped feeling her feet in April. The ring Masu had made her sat in her stomach like a swallowed cherry stone, and her brand lay quiet on her left shoulder under her wet shirt, and every so often she put her hand there to feel that it was still quiet.
+The water was the same cold it had always been. She had stopped feeling her feet in April. The ring Masu had made her sat heavily in her stomach, small and hard and cold, and it had not warmed in eighty days.
+
+Her brand lay quiet on her left shoulder under her wet shirt, and every so often she put her hand there to feel that it was still quiet.
 
 *Two hundred and ninety-two.*
 
@@ -170,7 +172,7 @@ Three slow. Hold. *I am here. I am holding. Wait.*
 
 She waited. Above, the chain of voices had stopped. Every one of them had felt it through the iron. Good. That was the drill.
 
-The will had turned toward the ladder. She felt it, the cold of it moving off her like a shadow going off a wall.
+The will had turned toward the ladder. She felt its cold shift away from her and settle against the iron.
 
 "Who's on the ladder," it said.
 
