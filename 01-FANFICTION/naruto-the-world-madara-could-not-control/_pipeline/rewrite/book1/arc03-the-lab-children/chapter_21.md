@@ -10,6 +10,8 @@ Every Leaf shinobi who had stood up on that field by the river had a certificate
 
 He worked down the pile. Shikaku Nara, void. Inoichi Yamanaka, void. Neji Hyūga, void, and the boy's uncle had come in person to watch it done and had stood very straight in the doorway the whole time.
 
+At the end he asked one question, about the boy's forehead. Minato read him the line from Sakura's field report: skin bare, no seal. Hiashi Hyūga bowed lower than a clan head had any need to bow to a Hokage, and went home without another word.
+
 His own was near the bottom, the paper gone yellow. *Namikaze Minato. Fourth Hokage. Died in defense of the village.* He read it twice, then pressed the new stamp down across it, and set it on the done pile with the others.
 
 The one under it was Kushina's.

@@ -532,7 +532,7 @@ Who brings what to the war against the hundred, and where the story sets it up. 
 | Kakashi | Flying Thunder God from Minato; tactics | Live Wire | the Ten; rescue | Arcs 10, 23 |
 | Sakura | head of the medical corps | Hundred Coat | the land | Arcs 12, 20 |
 | Hinata | Byakugan, Hamura's line; opens the moon city | Lion Coat | the moon | Arcs 8, 24 |
-| Neji | Byakugan, Hamura's line | | the Ten | Arc 17 |
+| Neji | Byakugan, Hamura's line; no Caged Bird Seal since his revival (D-25a) | | the Ten | Arc 17 |
 | Shikamaru | alliance chief of staff | | command | Arcs 10, 16 |
 | Temari | the wind line | Gale Coat | desert | Arc 23 |
 | Gaara | the desert front | Dune | desert | Arc 11 |

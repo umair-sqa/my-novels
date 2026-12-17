@@ -6,13 +6,15 @@
 
 Ice clung to the rails of Saeko's boat when the hull kissed the dugout shelf.
 
-Naruto saw the ice first, pale beads along the wood, then Saeko's oilskin at the tiller, then the flat stubborn set of her mouth that meant she had kept a promise and would bill him for the keeping later. Salt spray hit his face. He grinned hard enough that his cheeks stung.
+Naruto had one foot on the boards and one still on the dugout lip. Madara's last words from the floe still sat in his ears: she wakes in me.
+
+The red armor stayed west of them under gray sky and offered nothing else. Naruto shouted once across the gap for spite and got silence back. He left the silence where Madara wanted it and turned to the living problem of loading a boat that smelled of fish and honest work.
+
+Saeko's oilskin sat at the tiller. Ice beaded the wood. The flat stubborn set of her mouth meant she had kept a promise and would bill him for the keeping later. Salt spray hit his face. He grinned hard enough that his cheeks stung.
 
 "You waited," he called.
 
 "I waited for a tide that would take a liar home," Saeko said. "You qualify."
-
-Madara stayed on the tongue of floe west of them, red armor dull under gray sky. He had said his last line the day before and given them nothing else. Naruto shouted once more across the gap and got silence back. He left the silence where Madara wanted it and turned to the living problem of loading a boat that smelled of fish and honest work.
 
 Haruka stood at the dugout rim, face tipped into the wind. Eleven years of Well air had taught her stone and ink. The open sea hit her full in the chest.
 
@@ -40,7 +42,7 @@ He pulled. Saeko's sail cracked once and filled. Ice cracked off the rails and f
 
 The first day south was all chop and gray light.
 
-Naruto watched faces because faces told him who was still on the boat with him. Kirie's mouth stayed calm. Toma's jaw worked whenever the Matron shifted. Sasuke rowed like he wanted the sea to apologize. Haruka sat amidships with her head turned toward every slap of water, mapping a coast she could not see.
+Naruto watched faces because faces told him who was still on the boat with him. Kirie's mouth stayed flat. Toma's jaw worked whenever the Matron shifted. Sasuke rowed like he wanted the sea to apologize. Haruka sat amidships with her head turned toward every slap of water, mapping a coast she could not see.
 
 "Talk," she said to Naruto when the wind dropped. "Your mouth is usually louder."
 

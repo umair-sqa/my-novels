@@ -98,6 +98,8 @@ The whole land went out to cut it. So did the three hundred and twenty, because 
 
 Naruto cut beside Neji. Neji cut neatly, in straight rows, and frowned at Naruto's rows, which wandered.
 
+He had tied his hair back with a strip of sacking and left his forehead bare to the sun. Every few rows he wiped the sweat off it with the back of his wrist, slow, and every time Naruto looked for the green mark, and every time there was only skin.
+
 "You're doing it wrong."
 
 "There's a right way?"

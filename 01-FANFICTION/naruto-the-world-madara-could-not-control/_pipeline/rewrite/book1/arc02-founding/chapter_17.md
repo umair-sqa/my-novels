@@ -140,6 +140,12 @@ Sakura went to Neji.
 
 He stood very still. The veins around his eyes smoothed out.
 
+His hand went to his brow. The forehead protector was gone, lost somewhere under the wood. His fingers kept going. They pressed the skin above his eyes, slid left, slid right, pressed again, hunting for a ridge that had been there since he was four.
+
+Sakura looked where his fingers were. Bare skin. No green lines, no mark of any kind. Whatever the Rinnegan had rebuilt him from, it had left the seal out.
+
+Neji lowered his hand and looked at his fingertips. His jaw worked once.
+
 "Then why am I here?" he said.
 
 Sakura didn't answer. She turned toward the middle of the field. Neji followed her gaze to the kneeling man, and the redhead behind him with both palms on his back, and the blood.

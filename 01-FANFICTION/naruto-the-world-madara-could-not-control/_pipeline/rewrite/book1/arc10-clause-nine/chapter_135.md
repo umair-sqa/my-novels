@@ -66,7 +66,7 @@ Naruto's shoulders lifted. The gold under his skin answered without asking. Sout
 
 Then his eyes went to Sasuke.
 
-Sasuke had not moved. His Sharingan turned once, slow, reading the old toad as he read ledger ink.
+Sasuke had not moved. His Rinne Sharingan turned once, slow, reading the old toad as he read ledger ink.
 
 Fukasaku's mouth flattened. "We take the blond on the contract. The Uchiha stays on his own feet. Toads cannot put him on our backs. Clause nine wants his body on a rock, and pond mist will not invent that body."
 
@@ -228,7 +228,7 @@ Sasuke's left eye turned. The tomoe spun. His hand rose toward the dark, pinchin
 
 Too late. Sasuke pulled.
 
-Naruto saw the cost before he heard it. Sasuke's shoulders locked. Blood welled at the corner of the left eye and ran in a thin line down his cheek. The Sharingan flared, then guttered, then went flat black.
+Naruto saw the cost before he heard it. Sasuke's shoulders locked. Blood welled at the corner of the left eye and ran in a thin line down his cheek. The Rinne Sharingan flared, then guttered, then went flat black.
 
 Sasuke hissed through his teeth and dropped to one knee. His palm hit the packed dirt. The right eye stayed open, ordinary dark, fixed on nothing it could use.
 
