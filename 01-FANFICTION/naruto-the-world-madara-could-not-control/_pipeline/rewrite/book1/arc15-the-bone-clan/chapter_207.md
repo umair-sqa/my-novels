@@ -20,7 +20,9 @@ The wind off the hills was pushing the birches around and flattening the new gra
 
 ---
 
-The border stone stood in the bright windy morning where the south road crossed the ditch into the land, a little way past the last of the plowed strips. It was not much to look at. A gray slab of granite as high as a man's chest, with the land's mark cut into the face, and below it the treaty clause in four lines of small square script that people stopped to read and then walked on.
+The border stone stood in the bright windy morning where the south road crossed the ditch into the land, a little way past the last of the plowed strips.
+
+It was not much to look at. A gray slab of granite as high as a man's chest, with the land's mark cut into the face, and below it the treaty clause in four lines of small square script that people stopped to read and then walked on.
 
 There was a hollow behind it where the Whites kept a brazier in winter. There was a stick in the mud beside it where, eight years ago, somebody had tied a strip of red cloth, and the cloth had long since rotted away, and nobody had pulled the stick up.
 
