@@ -26,7 +26,9 @@ Hibiki nodded once.
 
 She paused. "And if it goes right, I want it written by someone who'll get the dates correct."
 
-"Is the main one," said Hibiki.
+"Number four is the real one," said Naruto.
+
+"It's the main one," said Hibiki.
 
 ---
 
