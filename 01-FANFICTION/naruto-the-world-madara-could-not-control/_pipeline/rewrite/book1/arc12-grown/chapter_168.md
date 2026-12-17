@@ -4,7 +4,7 @@
 
 ---
 
-Before the school bell gave its first ring, early June haze lay warm over the awning yard in Kōgetsu. Damp dust drifted off the awning yard, smelling of crushed barley and overnight well water.
+Before the school bell rang, early June haze warmed the awning yard in Kōgetsu. Dust lifted under the canvas, carrying the smell of crushed barley and overnight well water.
 
 Natsu set his census ledger flat across Okabe's ink table and pinned its curled corners with two river stones. Ink darkened the pad of his left thumb before sunrise.
 

@@ -148,7 +148,7 @@ Sakura sat at last on the low bench with her elbows on her knees and green still
 
 Outside, August morning found Kōgetsu early: a broom, a kettle, the school bell giving a cracked note from the lane. The heat would return. For now the air smelled of wet ash from overnight cookfires and the cold mineral of the sealed wells.
 
-Sakura flexed her fingers until the green ghost faded. She checked the chart against what she had done and found the red ink marks matched living tissue for the first time since she had drawn them. She sanded nothing. She wrote a short clinic note on a scrap: joins held, feed stable, lids still shut on patient choice until count.
+Sakura flexed her fingers until the green ghost faded. She checked the chart against what she had done and found the red ink marks matched living tissue for the first time since she had drawn them. She sanded nothing. She wrote a short clinic note on a scrap: joins held, feed stable, lids stay shut until patient agrees to open on my count.
 
 Karin peered over. "Poetic."
 

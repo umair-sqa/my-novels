@@ -24,7 +24,7 @@ Cloud's place held Toki's grin and a second Cloud clerk with a tube. Leaf had se
 
 Kenzō set the spear case against his chair leg, sat, and kept his right hand under the table edge with the fingers closed.
 
-Mifune's deputy opened the session with a dry throat and a dry list. Border stones. Grain windows. The yearly note that clause nine would be read at noon on every village's calendar whether anyone liked the sound.
+Mifune's deputy opened the session with a dry throat and a dry list. Border stones. Grain windows. The yearly note that clause nine would be read at noon on 1 September, in every village, whether anyone liked the sound.
 
 Kenzō waited for brands.
 

@@ -6,7 +6,7 @@
 
 Night air off Iron's west hills smelled of cold stone and lamp smoke when Hotaru stepped into the hall doorway.
 
-She had ridden out behind Sasuke when he came down off the noon stone, on Akane's order, and reached Iron's steps as the thread broke between Kenzō's knuckles. September chill already lived in the high passes.
+She had ridden out behind Sasuke when he came down off the noon stone, on Akane's order, and reached Iron's steps as the thread flared between Kenzō's knuckles. September chill already lived in the high passes.
 
 Her new eyes took the room in one sweep: envoys on their feet, brushes dropped, Sasuke bleeding at the lid, Kenzō seated with his right hand shut on the table while pale light climbed between his fingers toward the moon in the high glass.
 

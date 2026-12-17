@@ -4,7 +4,7 @@
 
 ---
 
-Even before the shutters opened on the July morning, stale heat hung inside the inn common room in Kōgetsu. Flies buzzed over bowls of pickled plum, smelling of sour barley water and cedar sweat.
+Even before the shutters opened on the July morning, stale heat hung inside the inn common room in Kōgetsu. The room smelled of sour barley water and cedar sweat. Flies buzzed over bowls of pickled plum.
 
 Toki sat hunched at the long timber table stitching a split corner in his oilskin book. His nine declared riders spooned morning porridge and argued over horseshoes. At the window seat, the hooded tenth kept his courier tube pressed beneath his coat.
 
