@@ -136,7 +136,7 @@ Sakura set a basin under the stool for drips that were only sweat so far. "I kee
 
 ---
 
-Full dark held the strip by the time the lock room bolt slid home, and the heat finally broke into a dry wind off the north folds.
+Full dark held Kōgetsu by the time the lock room bolt slid home, and the heat finally broke into a dry wind off the north folds.
 
 Akane walked the chalk with Hayato once more. Blacks on the ditch. Whites on the scrub. A Red at the border stone, both hands free of the spear. Hotaru's roof sat empty at last. Sakura had taken her inside with a cup and a threat about sleep that even new red eyes had to obey.
 
@@ -154,7 +154,7 @@ Toki's grin held by force. He tipped the book shut and walked toward the clinic 
 
 Akane stopped at the dawn yard fence and looked north into dark that ordinary eyes could not buy. Two valleys out, the rock the watcher had used would be empty now. The brand sat in a lock room under cloth. The tune sat in a throat that still tried to sing through wood.
 
-She checked the stone from the fence line. Empty groove. Sasuke's blood still a fact on a clinic cuff. Late August on the land ran on catches and counts and the refusal to let a soft peace invent soft locks.
+She checked the stone from the fence line. Empty groove. Sasuke's blood still a fact on a clinic cuff. Late August in Kōgetsu ran on catches and counts and the refusal to let a soft peace invent soft locks.
 
 Haruka sat on the east bench, gray hair unbound, face tipped toward the night walkers' feet. "Your Whites hurry the north path," she said. "Hurrying makes noise."
 

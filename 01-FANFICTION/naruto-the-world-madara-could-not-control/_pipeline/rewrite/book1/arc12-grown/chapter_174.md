@@ -6,7 +6,7 @@
 
 Night air off Iron's west hills smelled of cold stone and lamp smoke when Hotaru stepped into the hall doorway.
 
-She had ridden hard from the land after Akane's runner named moonrise and a lit fist. September chill already lived in the high passes. Her new eyes took the room in one sweep: envoys on their feet, brushes dropped, Sasuke bleeding at the lid, Kenzō seated with his right hand shut on the table while pale light climbed between his fingers toward the moon in the high glass.
+She had ridden hard from Kōgetsu after Akane's runner named moonrise and a lit fist. September chill already lived in the high passes. Her new eyes took the room in one sweep: envoys on their feet, brushes dropped, Sasuke bleeding at the lid, Kenzō seated with his right hand shut on the table while pale light climbed between his fingers toward the moon in the high glass.
 
 Naruto filled the doorway behind her, loud breath held for once. "Hotaru. Easy. That's a lot of sky in one palm."
 
@@ -148,7 +148,7 @@ The gaze skipped the moon. It skipped Kenzō's distant fist. It found the girl o
 
 The hand left the page.
 
-The soot-lamp leaned harder. Far below, water ticked in a shaft that ran deeper than the strip's sealed wells had ever reached. The pale eye brightened a fraction, collector's interest turning from paper to an unexpected visitor.
+The soot-lamp leaned harder. Far below, water ticked in a shaft that ran deeper than Kōgetsu's sealed wells had ever reached. The pale eye brightened a fraction, collector's interest turning from paper to an unexpected visitor.
 
 Hotaru's breath caught. She named nothing that owned the hand. Sleep stayed unspoken. Hold stayed unspoken. Empty circle stayed a shape she refused to give a throat. She dragged her sight back along the wire hard enough that her nose bled onto the frost.
 

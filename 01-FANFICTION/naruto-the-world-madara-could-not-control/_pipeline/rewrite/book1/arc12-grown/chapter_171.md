@@ -106,7 +106,7 @@ Midafternoon storm light gathered over the north hills, and a warm wind pushed r
 
 Hotaru climbed the clinic ladder because the roof had always been hers, and sight did not revoke the claim. Boards hot under her palms. She sat where she had listened for years and opened her eyes fully.
 
-The land leaped at her.
+Kōgetsu leaped at her.
 
 Bean rows. School roof. Border chalk. Alder crowns. Farther: the next valley's green fold, a thin road, a scrap of Cloud post timber she should not have been able to name from here.
 
@@ -142,7 +142,7 @@ Sakura met them with a dry towel and a look that promised more lectures later. H
 
 Dusk laid a long purple shade across the clinic roof, and the rain thinned to a smell on hot boards.
 
-Hotaru climbed back alone after supper rice and a clean wrap Sakura had tied at her brow against the strain. The strip below held cookfire glow and the soft talk of a second guard change. Cicadas had given way to night insects. August held the warmth even as the light left.
+Hotaru climbed back alone after supper rice and a clean wrap Sakura had tied at her brow against the strain. The valley below held cookfire glow and the soft talk of a second guard change. Cicadas had given way to night insects. August held the warmth even as the light left.
 
 She sat. She opened her lids on purpose and kept the Sharingan banked low, answering Naruto's tease with practice. Near first: ladder lip, thatch edge, her own knees. Then farther, careful: border stone, north ditch, the ridge line she had known as a sound wall for years.
 

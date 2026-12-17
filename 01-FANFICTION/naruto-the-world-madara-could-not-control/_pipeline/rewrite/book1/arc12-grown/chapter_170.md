@@ -6,7 +6,7 @@
 
 Hard August light filled the clinic annex late in the day and turned the boiled-cloth smell sharp.
 
-Sakura wiped her hands on a clean towel and watched dust hang in the west window light. Cicadas owned the alder line. Somewhere in the yard Akane cut a drill short and the poles went quiet. August held the strip in a slow bake that made even Blacks walk the chalk with wet necks.
+Sakura wiped her hands on a clean towel and watched dust hang in the west window light. Cicadas owned the alder line. Somewhere in the yard Akane cut a drill short and the poles went quiet. August held Kōgetsu in a slow bake that made even Blacks walk the chalk with wet necks.
 
 Hotaru stood in the doorway with her lids shut and both palms flat against the frame.
 
@@ -26,7 +26,7 @@ Sakura's breath left her in one clean push. She set the towel down. She uncovere
 
 "You will keep still because I will strap your wrists if you twitch." Sakura tipped Hotaru's chin with two fingers, medical and brief. "Sit. Water. Then we scrub."
 
-Hotaru found the stool by knuckle and sat. Outside, a cart axle complained and a child argued over melon rind. The land went on being ordinary while the chart finally came into open air.
+Hotaru found the stool by knuckle and sat. Outside, a cart axle complained and a child argued over melon rind. Kōgetsu went on being ordinary while the chart finally came into open air.
 
 Sakura washed Hotaru's face with cool water and green soap. She mapped the scar lines under the lids with a light press. The pathways ended in knots Root had left on purpose. She had unpicked worse in hospital basements. She had never done this with the patient awake enough to hear every breath in the room.
 
@@ -146,7 +146,7 @@ False dawn put a gray seam under the west shutter and cooled the annex by a sing
 
 Sakura sat at last on the low bench with her elbows on her knees and green still faint on her fingertips. Karin snored once in the corner chair and jerked awake, insulted by her own sleep. Hinata pressed a damp cloth to her temples and watched Hotaru's strapped hands for any tremor.
 
-Outside, August morning found the strip early: a broom, a kettle, the school bell trying a short ring and quitting. The heat would return. For now the air smelled of wet ash from overnight cookfires and the cold mineral of the sealed wells.
+Outside, August morning found Kōgetsu early: a broom, a kettle, the school bell trying a short ring and quitting. The heat would return. For now the air smelled of wet ash from overnight cookfires and the cold mineral of the sealed wells.
 
 Sakura flexed her fingers until the green ghost faded. She checked the chart against what she had done and found the red ink marks matched living tissue for the first time since she had drawn them. She sanded nothing. She wrote a short clinic note on a scrap: joins held, feed stable, lids still shut on patient choice until count.
 

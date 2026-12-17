@@ -10,7 +10,7 @@ Kenzō climbed with the spear case on his back and the brand scrap sealed in a w
 
 His right fist stayed shut under the packet strap. Eight years of that shut fist. Eight years of a climb-note nobody in this hall had been invited to hear.
 
-A steward in Iron gray took his name and the land's seal. "Seat for the strip charter. Third bench from the window. Envoys already gathering."
+A steward in Iron gray took his name and the land's seal. "Seat for the Kōgetsu charter. Third bench from the window. Envoys already gathering."
 
 "I know the chair," Kenzō said.
 
@@ -80,7 +80,7 @@ Toki leaned toward Kenzō's left shoulder. "Your captain's catch is real. My pos
 
 "Then keep your fist shut and your paper out," Toki said. "I will carry Cloud numbers. You carry the ugly scrap. We compare at dusk if your keeper ever walks through that door."
 
-Kenzō's mouth thinned. Sasuke was late. The stone held noon. The road from the land to Iron ate the afternoon if a man refused to hurry for soft rooms.
+Kenzō's mouth thinned. Sasuke was late. The stone held noon. The road from the land to Iron ate the afternoon if a man refused to hurry for Iron's pleasure.
 
 He ate bread left-handed and kept his right fist shut under the table edge until the trays left and the afternoon docket opened on border fees.
 
@@ -90,7 +90,7 @@ He checked the west window once. Sun sliding. Hours stacking in Iron's preferred
 
 Okabe would have written that absence in a margin. Mori would have tapped a table. Akane would have sent a runner. Kenzō sat the seat and held the packet's empty wax folds flat with his left thumb, and waited.
 
-A Mist clerk asked whether the land still kept Reds on the border stone. Kenzō said yes. A Sand woman asked whether Sakura still taught winter clinics in Konoha. Kenzō said yes and left the rest of Sakura's schedule off the record. Soft rooms loved schedules. Soft rooms loved anything that was not a humming palm.
+A Mist clerk asked whether the land still kept Reds on the border stone. Kenzō said yes. A Sand woman asked whether Sakura still taught winter clinics in Konoha. Kenzō said yes and left the rest of Sakura's schedule off the record. Iron's clerks loved schedules. They loved anything that was not a humming palm.
 
 ---
 
@@ -122,13 +122,13 @@ Toki watched the blood with a count behind his grin. Mist watched the scrap. Lea
 
 A steward brought fresh wax pans. Brushes clicked. Somewhere outside a horse stamped and went quiet. Kenzō's closed fingers found the old ring's edge under skin and pressed until the note steadied.
 
-He thought of the strip at this hour: Blacks changing posts, Hotaru's empty roof, Natsu sanding a living-count line, Akane walking chalk until the dirt answered. Iron asked for seals. The land asked for catches. Both belonged to September, and only one of them had hummed through a cloth the day before.
+He thought of Kōgetsu at this hour: Blacks changing posts, Hotaru's empty roof, Natsu sanding a living-count line, Akane walking chalk until the dirt answered. Iron asked for seals. The land asked for catches. Both belonged to September, and only one of them had hummed through a cloth the day before.
 
 He checked the brand scrap still on the blotter. New strokes. Knife-scar pale around them. Sasuke's blood on the next chair. The hall wanted evening seals. Kenzō wanted a room that would admit the tune was not finished with them.
 
 A Rain clerk coughed into a sleeve. Mist sanded the same line twice. Toki wrote three numbers and underlined the Cloud post without looking at Kenzō. The shut fist under the table kept its eight-year habit while the west glass went from gold to the first thin white of moon.
 
-Kenzō counted breaths until the count matched the climb-note. Forty. Then forty again. Soft rooms hated counts that were not theirs. He kept counting anyway.
+Kenzō counted breaths until the count matched the climb-note. Forty. Then forty again. Iron never liked counts that were not its own. He kept counting anyway.
 
 ---
 
