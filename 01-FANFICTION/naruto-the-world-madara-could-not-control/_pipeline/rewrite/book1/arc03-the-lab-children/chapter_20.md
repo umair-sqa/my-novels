@@ -2,7 +2,7 @@
 
 *November. The Rivers hills.*
 
-Suigetsu counted the lids out loud, and nobody had asked him to.
+Around midday, under a low gray November sky in the Rivers hills, Suigetsu counted the lids out loud, and nobody had asked him to.
 
 "Four," he said, and slapped his palm flat on the stone. He shut his eyes. Karin felt the water in him go quiet, listening for water in the hill. "Damp at the bottom. Rain, mostly. One dead frog."
 
