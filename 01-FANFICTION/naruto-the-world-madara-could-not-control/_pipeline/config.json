@@ -193,7 +193,8 @@
       "id": "Sarada reserved for the sequel",
       "regex": "\\bSarada\\b",
       "level": "fail",
-      "case": true
+      "case": true,
+      "before_chapter": 161
     },
     {
       "id": "Rule 19: nobody reaches Black or Red in this book; chakra skin starts at Black",
