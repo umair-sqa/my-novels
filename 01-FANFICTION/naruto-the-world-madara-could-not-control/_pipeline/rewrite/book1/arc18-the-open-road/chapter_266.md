@@ -158,7 +158,9 @@ Then the bull showed him one more thing.
 
 It was the river, at evening. The same bend he'd heard about from Shun, with the reeds and the little sandy hollow. There was a fire burning there in a ring of river stones, small and tidy. And there was a man sitting by it.
 
-He was long-boned and spare and old, with long hair gone white to the ends, and he sat very straight on a rock with a stick across his knees. He was cooking fish on a green twig, turning it slowly over the flames. The bull's memory of him was very clear, because the bull had stood for a long time in the dark at the edge of the reeds, looking at him.
+He was long-boned and spare and old, with long hair gone white to the ends, and he sat very straight on a rock with a stick across his knees. He was cooking fish on a green twig, turning it slowly over the flames.
+
+The bull's memory of him was very clear, because the bull had stood for a long time in the dark at the edge of the reeds, looking at him.
 
 And the man had looked back.
 
