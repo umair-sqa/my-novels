@@ -150,7 +150,7 @@ It went slower. Then thinner. Then it drew back, the whole tide of it, off the w
 
 He came back with his gold gone out and his face gray as dust.
 
-"It'll give us the ridge," he said. He sat down heavily on the ground at the foot of her wall. "The west ridge. Down to the stream. That far." He drew a line in the dust with one finger. "Past it is theirs. The mountain's its. The plain between, it walks on when it wants. We don't."
+"It'll give us the ridge," he said. He sat down heavily on the ground at the foot of her wall. "The west ridge. Down to the stream. That far." He drew a line in the dust with one finger. "Past it is the swarm's ground. The mountain too. The plain between, it walks on when it wants. We don't."
 
 "And for that?"
 
