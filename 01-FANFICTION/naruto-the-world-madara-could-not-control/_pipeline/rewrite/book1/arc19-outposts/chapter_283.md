@@ -16,15 +16,15 @@ Hisame dropped her scarf and ran.
 
 ---
 
-The shipwrights were already at the waterline, twenty of them, shouting. One of them, a young man with a Kiri headband, was making signs with both hands, fast, and as Hisame reached them he finished, and a dragon of water reared from the shallows in front of him and went roaring out across the bay toward the wall.
+At the Saltglass waterline, twenty shipwrights were already shouting. One of them, a young man with a Kiri headband, was making signs with both hands, fast, and as Hisame reached them he finished, and a dragon of water reared from the shallows in front of him and went roaring out across the bay toward the wall.
 
 It hit, and the wall swallowed it.
 
-There was no splash. The water dragon went into the green and simply stopped being a dragon. For an instant Hisame could see its shape, a darker green inside the clear, and then it wasn't there. The wall had taken it in as a pond takes in a cup of water.
+There was no splash. The water dragon went into the green and simply stopped being a dragon. For an instant Hisame could see its shape, a darker green inside the clear, and then it wasn't there. The wall had taken it in cleanly, leaving no ripple.
 
 The wall leaned.
 
-It leaned toward the *Kasumi*. Slowly, the whole long ridge of it bending at the top like a stalk of grass, and the shadow it threw went dark across the flat sea and reached the little boat and passed over it.
+It leaned toward the *Kasumi*. Slowly, the whole long ridge of it bowing forward from its crest, and the shadow it threw went dark across the flat sea and reached the little boat and passed over it.
 
 On the *Kasumi*, Mei stood up at the tiller.
 
@@ -74,7 +74,7 @@ She landed on the ice running and kept running. Hisame saw her face as she came:
 
 They had not worked like this before. In the cold store at Kōgetsu they had taken one wall each and met in the middle. This was different.
 
-Suzu's cold came up out of her fast and hard, as a young woman's anger comes, and Hisame felt it beside her own, ragged and bright, and without thinking she reached out with her own slow cold and laid it alongside Suzu's, under it, steadying it, like a hand under a child's elbow.
+Suzu's cold came up out of her fast and hard. Hisame felt it beside her own, ragged and bright. She reached out with her own slow cold and laid it alongside Suzu's, under it, steadying it.
 
 The walls went up.
 
@@ -94,7 +94,7 @@ And it froze.
 
 The part that touched the wall went white in an instant, stiff and opaque, a great frozen curl of wave hanging over the channel with its edge in the air.
 
-The rest of it, behind, pulled back. Hisame felt it pull back. She felt it through the ice under her palms, through her own cold running into the wall, a hard shudder, as a horse shudders when it throws its head.
+The rest of it, behind, pulled back. Hisame felt it pull back. She felt it through the ice under her palms, through her own cold running into the wall, a hard, twisting shudder.
 
 The Tide drew away from the left wall and went round to the right.
 
@@ -102,7 +102,7 @@ It touched the right wall more carefully. This time it came reaching. A long smo
 
 The tip froze. White.
 
-The tongue pulled back, fast, and stayed back, curling slightly at the end, and Hisame had the strangest feeling, kneeling there on the ice with her hands burning with cold, that she was being looked at.
+The tongue pulled back, fast, and stayed back, curling slightly at the end, and Hisame's shoulders tightened. She kept her eyes on the water, her hands burning with cold, and held her position.
 
 "It's learning," Suzu said. Her voice was hoarse. "It's trying to find out what we are."
 
@@ -156,7 +156,7 @@ The Tide came down the channel between the two cliffs of ice. Slowly. It touched
 
 Then it opened.
 
-It opened like a hand. The green parted down the middle and drew back on either side, and the *Sagi* came down out of it, gently, in its silver bubble of air, and settled on the white ice of the road with a soft wooden knock, upright, dripping, every oar still in its lock.
+The green parted down the middle. The green parted down the middle and drew back on either side, and the *Sagi* came down out of it, gently, in its silver bubble of air, and settled on the white ice of the road with a soft wooden knock, upright, dripping, every oar still in its lock.
 
 Isaribi stood up in the stern, soaked to the skin, her gray hair plastered to her skull, and stared round at them all. Then she began, very loudly and at great length, to swear.
 

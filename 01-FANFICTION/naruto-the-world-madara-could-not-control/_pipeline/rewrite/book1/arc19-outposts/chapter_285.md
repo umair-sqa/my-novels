@@ -26,7 +26,7 @@ He took his hand off the ground and stood up.
 
 Kurotsuchi called her people together in the big tent at one o'clock.
 
-There were two hundred and eleven of them, counting the samurai and the Purples. They stood packed in the gray canvas with the wind snapping at the walls, and she stood on a supply crate at the back so they could see her.
+There were two hundred and forty-eight of them, counting the samurai and the Purples. They stood packed in the gray canvas with the wind snapping at the walls, and she stood on a supply crate at the back so they could see her.
 
 "Here's what I know," she said. "That mountain holds more of those things than there are grains of sand on this rise. They eat iron. They ate thirty of ours. They're coming tonight, all of them, and they'll come at us until we leave or until they stop."
 
@@ -52,9 +52,9 @@ Goro paced a new line, closer in, so the ring of the camp was smaller and the Pu
 
 Kurogane set his forty, and then he set the miners behind them with picks and shovels, two to each samurai, because a shovel could still knock a beetle off a man's leg.
 
-Kurotsuchi walked the line with her hands in her sleeves and her chakra in her chest, hot as a coal.
+Kurotsuchi walked the line with her hands in her sleeves and her chakra sitting hot in her chest, a live coal.
 
-Lava Release had come to her from her grandfather's side. She had never needed all of it. She could put up a wall of quicklime in a breath, gray and sticky, and it set hard as rock in the air. Tonight she meant to find out how much of it she had.
+Lava Release had come to her from her grandfather's side. She had never needed all of it. She could put up a wall of quicklime in a breath, gray and sticky, and it set rock-hard in the air. Tonight she meant to find out how much of it she had.
 
 Naruto walked beside her, saying nothing. Twice he stopped and crouched and put his hand on the ground and listened.
 
@@ -140,7 +140,7 @@ He kept walking. They covered him. They climbed his back and his shoulders and h
 
 Then he knelt, down there in the dark, and put both hands flat on the ground.
 
-He was there a long time.
+He stayed on his knees until the grinding began to slow.
 
 Kurotsuchi stood on the wall with her chest burning and her lips cracked and bleeding, and watched, and did nothing, because there was nothing she could do.
 
@@ -148,7 +148,7 @@ The grinding changed.
 
 It went slower. Then thinner. Then it drew back, the whole tide of it, off the walls and out of the ditch and back over the red ground to the mountain, and the beetles slid down off Naruto's shoulders and went with it.
 
-He came back with his gold gone out and his face gray as dust.
+He came back with his gold gone out and his face pale and dust-gray.
 
 "It'll give us the ridge," he said. He sat down heavily on the ground at the foot of her wall. "The west ridge. Down to the stream. That far." He drew a line in the dust with one finger. "Past it is the swarm's ground. The mountain too. The plain between, it walks on when it wants. We don't."
 

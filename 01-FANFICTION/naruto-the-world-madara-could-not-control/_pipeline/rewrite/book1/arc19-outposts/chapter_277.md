@@ -56,7 +56,7 @@ Inside, wrapped in sacking, was a board.
 
 It was old cedar, a pace long and a hand wide, gray and split at one end, worn smooth along one edge by twelve years of people sitting on it. It was the front board of Kaji's bench, from the toll post where the land had started, where Kenzō had stood one evening in the first autumn and painted *Kōgetsu* in red across the price board.
 
-He had asked Kaji's widow for it. She had prised it off herself, with a chisel, and given it to him wrapped in a cloth, and told him to bring it back if he did not want it.
+He had asked Kaji's widow for it. She had pried it off herself, with a chisel, and given it to him wrapped in a cloth, and told him to bring it back if he did not want it.
 
 He set it on two stones. It was not much of a bench yet. Ryō came and stood beside him and studied it, and then went off without a word and came back with his hoe, and began to dig the first post-hole.
 

@@ -14,7 +14,7 @@ Mifune stood in the doorway, his lamp raised toward the east wall.
 
 ---
 
-It had been mended for thirteen years, and you could still see the place.
+The east wall had been mended for thirteen years, and you could still see the place.
 
 It was low down on the left, a patch of newer stone the size of a cart, a little paler than the rest, where the masons had never quite matched the color.
 
@@ -30,7 +30,7 @@ They came up the mountain road in the snow, one party after another, and Kurogan
 
 Kurotsuchi first, stamping, with snow in her hair and two Stone clerks behind her carrying a chest of papers between them on poles. The Raikage, by lightning, who arrived in a burst of steam on the top step and shook himself like a dog.
 
-Gaara and his sister. Chōjūrō with his glasses frosted white. Saeko, in furs, who looked round the bare cold hall with open approval. The Rain envoy under a paper umbrella heavy with snow, which she closed on the step and shook out and propped against a pillar.
+Gaara and his sister. Chōjūrō with his glasses frosted white. Saeko, in furs, who looked slowly up at the bare high beams and gave a single nod, her chin lifting. The Rain envoy under a paper umbrella heavy with snow, which she closed on the step and shook out and propped against a pillar.
 
 Okabe and Kirie, with their books. The monk, who had walked the last mile barefoot in the snow and whose feet, Mifune saw with a jolt, were not red at all.
 
@@ -80,7 +80,7 @@ She sat down. The braziers hissed.
 
 ---
 
-There were several.
+At the summit hall table, the objections came quickly.
 
 Kurotsuchi wanted the fifth reduced to a tenth after five years; she had a sheet of sums from her clerks to show it. Okabe had a sheet of sums of his own.
 

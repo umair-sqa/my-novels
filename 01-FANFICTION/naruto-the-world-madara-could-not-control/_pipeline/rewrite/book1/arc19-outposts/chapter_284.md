@@ -2,7 +2,7 @@
 
 *12 and 13 April, year thirteen. Stone's world, which Stone called Ironfall: a red plain under a hard white sky, a cold dry wind that never stopped, and one gray mountain standing alone at the plain's center.*
 
-The picks were the first thing Kurogane saw, and he knew from the picks that the crew was dead.
+In the hard white light of morning, the picks were the first thing Kurogane saw, and he knew from the picks that the crew was dead.
 
 There were thirty of them, lying in the red dust at the foot of the mountain where the Stone miners had dropped them. Good picks. Iwa steel, long-handled, the heads as long as his forearm. Every one of them had been scraped clean, down to bright bare metal, the edges worn thin and wavy. Something had chewed on them, patiently, for a long time.
 
@@ -16,7 +16,7 @@ Behind him the wind came across the red plain, steady and cold, and moaned faint
 
 The mountain had a great many holes.
 
-From a distance, from the gate, it had looked like an ordinary peak, steep and gray and alone in the middle of the flat red country, with nothing else on the horizon for a day's walk in any direction. Up close it was something else. Its whole face was pitted, from the dust at its foot to the cloud at its top, with holes.
+From the gate, the mountain had appeared ordinary, steep and gray and alone in the middle of the flat red country, with nothing else on the horizon for a day's walk in any direction. Up close it was something else. Its whole face was pitted, from the dust at its foot to the cloud at its top, with holes.
 
 Small round holes, each the size of a fist, packed so close together that the rock between them was thin as a wall of comb. Millions of them. Tens of millions. The wind went in and out of them and made a long low sound, like breath through a reed.
 
@@ -24,7 +24,7 @@ And under the wind, if he stood still, there was another sound. A dry, faint, en
 
 Kurogane bent, because his knees were younger than Mifune's and could still do it, and picked something up off the ground between two of the empty boots.
 
-The thing was no longer than his thumb. Gray, heavy as a lead weight, built on a beetle's pattern, with six jointed legs folded under it and a head that was all jaw: two curved plates of stone, sharp as chisels, meeting in the middle.
+The thing was no longer than his thumb. Gray and dense, built on a beetle's pattern, with six jointed legs folded under it and a head that was all jaw: two curved plates of stone, sharp as chisels, meeting in the middle.
 
 It was dead. It had stopped, and gone cold, and turned to rock. In his palm it could have passed for a pebble somebody had carved.
 
@@ -42,11 +42,11 @@ He opened it on the map. The stone beetle lay on the paper, on the drawing of th
 
 Akatsuchi swallowed hard and turned away. Kurotsuchi's jaw tightened. She looked at the beetle for a long moment, and then she picked it up, weighed it, and put it down.
 
-"We were told," she said, "there was nothing on this world but rock and wind."
+"We had a warning," she said.
 
-"By whom?"
+"From whom?"
 
-"By the slate." She turned the map so he could see it. "Madara walked here for an hour. He wrote: *iron, no water, something big coming up the hill.* He didn't stay to see what." She put her finger on the mountain. "It was this."
+"From the slate." She turned the map so he could see it. "Madara walked here for an hour. He wrote: *iron, no water, something big coming up the hill.* He didn't stay to see what." She put her finger on the mountain. "It was this."
 
 ---
 
@@ -106,17 +106,17 @@ Kurogane heard the rustling stop.
 
 It came a little after midnight.
 
-He heard it first. A sound like gravel, a great deal of gravel, poured slowly down a long iron chute. It came from the mountain and it came across the plain, getting louder, filling the whole dark, until the samurai along the line were shifting their feet and the Purples at the posts had opened their eyes.
+He heard it first. A great quantity of gravel, poured slowly down a long iron chute. It came from the mountain and it came across the plain, getting louder, filling the whole dark, until the samurai along the line were shifting their feet and the Purples at the posts had opened their eyes.
 
 Then he saw it.
 
-The plain was moving. In the starlight it looked like water, a dark tide spilling out across the red dust from the foot of the mountain, wide as the mountain itself and widening, flowing toward the camp. It was not water. It glittered faintly, a billion tiny gray backs catching the starlight all at once, a billion legs ticking against the stone.
+The plain was moving. In the starlight it rippled, a dark tide spilling out across the red dust from the foot of the mountain, wide as the mountain itself and widening, flowing toward the camp. It was not water. It glittered faintly, a billion tiny gray backs catching the starlight all at once, a billion legs ticking against the stone.
 
 "Hold," said Kurogane, quietly. Along the line, every spear came up an inch. "Hold."
 
 The swarm hit the Enjin.
 
-The violet sheet flared where it struck, all along the eastern side, bright as a lamp turned up, and there was a sound like fat in a pan. The front of the swarm went into the light and stopped. The beetles went still and turned gray and fell in heaps against the foot of the wall, stone, dead, piling up and up in the violet glow.
+The violet sheet flared where it struck, all along the eastern side, flaring white, and a sharp sizzling sound filled the dark. The front of the swarm went into the light and stopped. The beetles went still and turned gray and fell in heaps against the foot of the wall, stone, dead, piling up and up in the violet glow.
 
 The ones behind them climbed over the dead.
 
@@ -126,7 +126,7 @@ Kurogane's spear was already moving.
 
 He had held a spear for thirty-eight years. He did not think about it. The chakra ran along the shaft into the blade and the blade lit, a thin edge of blue light, and he swept it along the top of the violet wall and the beetles that came over it fell back cut in half, gray and still.
 
-On either side of him, all along the line, the forty did the same. Blue edges in the dark, sweeping, steady, like scythes in a field. The air filled with a thin dry dust that got in Kurogane's eyes and teeth.
+On either side of him, all along the line, the forty did the same. Blue edges in the dark, sweeping in steady arcs. The air filled with a thin dry dust that got in Kurogane's eyes and teeth.
 
 At the eastern post, one of the four Purples swayed and went down on one hand. Goro was there before she fell. He put his own palm on the dust beside hers and the light at that post steadied.
 
@@ -162,7 +162,7 @@ The ground under his feet gave a long, slow shudder.
 
 Behind him, somebody cried out. Kurogane did not turn round. He could not take his eyes off it.
 
-Across three miles of red dust, with a sound like the grinding of the whole world's millstones, the mountain was moving: shifting, settling, its whole vast gray weight swinging slowly round on its own foot, until the side with the largest holes, the side that had been facing the sunrise, was facing the camp on the rise instead.
+Across three miles of red dust, with a grinding roar that crossed the plain, the mountain was moving: shifting, settling, its whole vast gray weight swinging slowly round on its own foot, until the side with the largest holes, the side that had been facing the sunrise, was facing the camp on the rise instead.
 
 Then it was still.
 

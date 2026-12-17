@@ -16,7 +16,7 @@ Okabe sat back and rubbed his eyes. Then he took a clean sheet of paper and bega
 
 ---
 
-He had the sum by eight. He did not like it.
+He had the sum by eight. He set his pencil down beside the last column and stared at the page without moving.
 
 Greenreach had been sown three times now. The calf had stripped the first sowing; the second had come up whole, and Kenzō's people had fenced it with hazel, and the bull had watched them do it and let it be.
 
@@ -36,7 +36,7 @@ Kurotsuchi came on time, which he noted. She had eleven letters' worth of Stone 
 
 Chōjūrō came with his glasses fogged from the cold and spent a long time wiping them. Gaara. Saeko in sealskin. Mifune on his sleeping horse. The Rain envoy under her umbrella, with snow collecting on the paper.
 
-Minato and Naruto. The monk, barefoot in the snow, his toes red. Sasuke came last, alone, and took the chair at the table's north end, and put his hands flat on the wood.
+Minato and Naruto. The monk, barefoot in the snow, his toes red. Sasuke came last, alone, and took the chair at the table's north end, and laid both palms flat on the wood.
 
 Kirie opened the record. Okabe wrote the date.
 
@@ -90,7 +90,7 @@ Naruto had gone still against the trunk. Minato had his eyes on his son. The mon
 
 Sasuke stood up.
 
-He did not do it quickly. He pushed the chair back with the backs of his knees and stood, and put his hands on the table again, and leaned on them. His left eye was open. Okabe saw the rings in it turn, once, and stop.
+He did not do it quickly. He pushed the chair back with the backs of his knees and stood, and braced both knuckles on the table, leaning his weight forward. His left eye was open. Okabe saw the rings in it turn, once, and stop.
 
 The pencil in Okabe's fingers snapped. He did not remember pressing on it.
 
@@ -110,7 +110,7 @@ He took one hand off the table and opened it, palm up, empty.
 
 Nobody said anything. Kurotsuchi had gone white round the mouth. Saeko's hands had come out of her sleeves.
 
-"So you can be afraid of it," Sasuke said, "or you can use it. I'm offering you the second one."
+"You can keep your hands clenched under the table," Sasuke said, "or you can use it. I'm offering you the second one."
 
 He straightened up.
 
@@ -168,7 +168,7 @@ It was Mifune who spoke next.
 
 All morning he had kept silent. He sat on the west side of the table in his plain armor with his hands on his knees, an old man with a white topknot and snow on his shoulders, and when he cleared his throat the whole table turned to him as if he had struck a bell.
 
-"A thing this size," he said, "should not be agreed in a hole in the snow, with everyone cold and half of us frightened." He inclined his head to Sasuke, very slightly. "Forgive me. I mean no offense."
+"A thing this size," he said, "should not be agreed in a hole in the snow, with everyone cold and half the table watching your eye." He inclined his head to Sasuke, very slightly. "Forgive me. I mean no offense."
 
 "None taken."
 

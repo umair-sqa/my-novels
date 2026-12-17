@@ -60,7 +60,7 @@ Masu picked up the finger of steel and closed her hand on it.
 
 ---
 
-After that she worked.
+Through the cool bright weeks of May, in the soot and orange heat of the forge, she worked.
 
 She worked from four in the morning until full dark, and then by lamplight, and Okabe sent a boy down with her supper because she would not come up for it. Stone's sledges came through the ring every Thursday now, six sacks, then ten, then twelve.
 
@@ -76,15 +76,15 @@ Okabe wrote that down too.
 
 She made the rings in pairs. One bar, heated and drawn and folded on itself seven times, beaten round into a hoop the height of a door, then laid on the anvil and cut through clean at its two sides with the cold chisel, so that one ring became two halves of one thing.
 
-Then Sasuke would come down from the house in the evening, with his left eye open and turning slowly, and draw the formula on each half while it was still warm, and the steel would hum under his hand.
+Then Sasuke would come down from the house in the evening, with his left eye open and turning slowly, and draw the formula on each half, waiting for the steel to cool before he set the tiny square in the gap. By the fourth ring his left eye watered red at the corner, and he rubbed a thumb beneath it while the steel hummed under his hand.
 
-She made a pair for Ironfall-to-Iwa. A pair for Mist's sea. A pair for the Rain cellar, which Amane had asked for very quietly, as though Rain might be refused. Masu made Rain's first, and best, and filed the inside of it twice.
+She made a pair for Ironfall-to-Iwa. A second pair for Mist's sea, so the land had its own door there. A second for Rain's world, which Amane had asked for very quietly, as though Rain might be refused. Masu made Rain's first, and best, and filed the inside of it twice.
 
 And she made a pair for the cold world.
 
 ---
 
-The cold world was the land's own.
+The cold world, under its small blue sun, was the land's own.
 
 Hisame had found it in March, scouting with Sasuke, a white country under a small blue sun, so cold that the air hurt your teeth and the snow squeaked like a dry hinge. There were no beasts in it that anyone had seen. There was nothing in it but ice, a sky the color of a knife, and silence.
 
@@ -142,7 +142,7 @@ He had been at his table for six hours. There was ink on his cuff and his eyes w
 
 Masu wiped her hands and came and looked.
 
-It was a column of figures, long, in Okabe's small upright hand. Stone's licence. Mist's licence. Sand's. Cloud's. Rain's, which was small. The Greenreach barley, sold to Wind and to Fire. The salt fish, bought in, stored cold, sold on in winter. The ore. At the bottom, under a double line, a number.
+It was a column of figures, long, in Okabe's small upright hand. Stone's license. Mist's license. Sand's. Cloud's. Rain's, which was small. The Greenreach barley, sold to Wind and to Fire. The salt fish, bought in, stored cold, sold on in winter. The ore. At the bottom, under a double line, a number.
 
 "That's this month," said Okabe.
 
@@ -150,7 +150,7 @@ Masu said nothing.
 
 "That's more than the land made in the whole of last year." He closed the ledger and sat holding it on his knee. "When we came here, I was counting our sacks of rice by hand to see if we'd last till spring."
 
-He looked out at the drill yard, where the evening light lay gold on the three gate cradles and their humming rings.
+He looked out at the drill yard, where the evening light lay gold on the gate cradles and their humming rings.
 
 "Every one of those," he said, "is yours."
 
@@ -158,7 +158,7 @@ Masu turned back to the anvil.
 
 ---
 
-She had one more thing to make that month, and it was small.
+At the forge behind the cold store, she had one more thing to make that month, and it was small.
 
 Naruto had come to the forge in April, before Ironfall, and stood in the door twisting his hands together, which was a thing she had never seen him do, and asked her for a box.
 

@@ -12,7 +12,7 @@ He had come the short way, then. Minato had walked the long way from the house, 
 
 "I did. At four."
 
-Minato nodded as though that answered something. He walked across the frosted grass to the memorial stone at the edge of the ground and stood before it a while with his hands in his coat.
+Minato nodded once. He walked across the frosted grass to the memorial stone at the edge of the ground and stood before it a while with his hands in his coat.
 
 The names went down the black face in rows. Near the middle, cut in the same narrow hand as the rest, was Rin's. Below it, a little deeper, the cut still pale at the edges, was the newest: Obito's, put there in the spring of the year the dead came back.
 
@@ -22,7 +22,7 @@ When he turned round, Sasuke had come down off the post and was waiting by the t
 
 ---
 
-The table belonged to the hut at the north end of the ground, a lean-to of grey planks where Minato's genin had once kept their rope and buckets and lost sandals. Someone had dragged it out onto the grass for him the evening before. It was scarred and stained with ink and old tea, and one leg was propped on a flat stone.
+The table belonged to the hut at the north end of the ground, a lean-to of gray planks where Minato's genin had once kept their rope and buckets and lost sandals. Someone had dragged it out onto the grass for him the evening before. It was scarred and stained with ink and old tea, and one leg was propped on a flat stone.
 
 Minato took a lacquered case from inside his coat and opened it.
 
@@ -32,7 +32,7 @@ The paper inside had gone the color of weak tea. The formula on it was his own, 
 
 He laid it on the table and weighted the corners with four stones.
 
-Sasuke bent over it. The left eye was open, ringed and grey-violet in the thin light, and Minato saw the rings in it settle and go still, as if the eye had found what it was for.
+Sasuke bent over it. The left eye was open, ringed and gray-violet in the thin light, and Minato saw the rings in it settle and go still.
 
 It lasted perhaps three seconds. Then Sasuke straightened, took the brush and the inkstone Minato had set out, pulled a clean sheet toward him, and drew.
 
@@ -60,11 +60,11 @@ He let go.
 
 The ground went out from under him and came back, and he was standing at the far post with his hand on the kunai, and frost was falling off his shoulders where the air had shaken it loose. Behind him a few red leaves turned over in the grass where he had been.
 
-He walked back. It took him most of a minute. Sasuke was standing very still beside the table, and both his eyes were open now, the red one and the grey.
+He walked back. It took him most of a minute. Sasuke was standing very still beside the table, and both his eyes were open now, the red one and the gray.
 
 "Again," Sasuke said.
 
-Minato did it again. Then a third time, and a fourth. On the fifth, Sasuke said "Slower," and Minato laughed, short and surprised, because it could not be done slower; there was no slower to it. He did it anyway, as near as he could, letting go of the place by the table a little at a time.
+Minato did it again. Then a third time, and a fourth. On the fifth, Sasuke said "Slower," and Minato let out a short bark of a laugh, his eyebrows jumping up, because it could not be done slower; there was no slower to it. He did it anyway, as near as he could, letting go of the place by the table a little at a time.
 
 When he came back the fifth time, Sasuke had sat down on the bench with his elbows on his knees. He was staring at the grass in front of him with a deep line between his brows.
 
@@ -90,17 +90,17 @@ Sasuke let the question sit. He took off his left glove, finger by finger, and l
 
 ---
 
-They ate at noon, sitting on the edge of the hut's floor with their feet on the grass, rice balls Kushina had wrapped in a cloth and sent with him that morning. She had put in umeboshi for Minato and plain salt for Sasuke, without being told. Sasuke studied the salt rice ball for a while before he ate it.
+They ate at noon, sitting on the edge of the hut's floor with their feet on the grass, rice balls Kushina had wrapped in a cloth and sent with him that morning. She had put in umeboshi for Minato and plain salt for Sasuke, without being told. Sasuke studied the salt rice ball for three slow breaths before he ate it.
 
 "She asked Sakura," Minato said.
 
 Sasuke ate it.
 
-Afterwards he explained, in short pieces, with long stops between them. Minato did not hurry him. He had learned that much about this boy, this man now, in twelve years: that he would get to the end if you sat still and let him come at it from the side.
+Afterward he explained, in short pieces, with long stops between them. Minato did not hurry him. He had learned that much about this boy, this man now, in twelve years: that he would get to the end if you sat still and let him come at it from the side.
 
 The eye had come from Obito. Minato knew that. Everybody knew that. Naruto had put his hand on Obito's ruined face at the end of the war and something had woken in the one eye Obito had left, and after the dead came back and Obito was gone, the eye had gone to Sasuke.
 
-With it, Sasuke had taken the thing Obito had spent half his life hiding inside: a place of his own, grey and square and empty, where he could put things and where nobody else could follow.
+With it, Sasuke had taken the thing Obito had spent half his life hiding inside: a place of his own, gray and square and empty, where he could put things and where nobody else could follow.
 
 "Kamui," Minato said.
 
@@ -118,7 +118,7 @@ Minato understood it a beat before Sasuke said it, and he felt the hair rise on 
 
 "I want to try."
 
-Minato looked across the frosted ground at the memorial stone, at the narrow black face with Obito's name low down on it, pale at the edges. He kept looking for a while. Then he turned back.
+Minato looked across the frosted ground at the memorial stone, at the narrow black face with Obito's name low down on it, pale at the edges. He kept looking until the wind stirred the grass. Then he turned back.
 
 "Draw it," he said.
 
@@ -134,13 +134,13 @@ When the brush came down again, it did something Minato had never seen anyone do
 
 They spoiled nineteen sheets. Some went wrong in the square; it was too big and swallowed the third ring, or too small and closed.
 
-One caught fire at the corner, a little blue flame, and Sasuke pinched it out with two fingers and did not shake his hand afterwards, though Minato saw him press it flat against his thigh. One simply did nothing at all. Minato held each one up to the sky and handed it back.
+One caught fire at the corner, a little blue flame, and Sasuke pinched it out with two fingers and did not shake his hand afterward, though Minato saw him press it flat against his thigh. One simply did nothing at all. Minato held each one up to the sky and handed it back.
 
 By four the light was going gold and long across the grass. The frost had melted everywhere except in the shadow of the posts. Minato's back ached from bending, and there was ink on his cuffs and on his chin.
 
 By half past five they had one that Minato could not fault.
 
-He took it. He walked it fifty paces down the ground, to the flat grey stone by the stream where his students had once cooled their feet, and laid it on the stone, and set the matching mark into the rock with his palm, the ordinary mark, his own, the one he had made ten thousand times. It came black and clean in the cold rock. He walked back.
+He took it. He walked it fifty paces down the ground, to the flat gray stone by the stream where his students had once cooled their feet, and laid it on the stone, and set the matching mark into the rock with his palm, the ordinary mark, his own, the one he had made ten thousand times. It came black and clean in the cold rock. He walked back.
 
 Sasuke had drawn the other half straight onto the tabletop. He had sanded a patch of the old scarred wood smooth with a stone, and the ring sat at its center, black and wet, with its tiny square in the gap.
 
@@ -156,17 +156,17 @@ Sasuke did not answer. He laid two fingers on the edge of the ring.
 
 For a moment nothing happened at all.
 
-Then the ink went from black to dark red, as a coal does when you blow on it. The smell of scorched cedar came up off the table. The ring brightened, the whole of it, center and strokes and three rings at once, until it was too bright to look at straight. Minato put up his arm. Sasuke kept his fingers where they were.
+Then the ink went from black to dark red, brightening from the center outward. The smell of scorched cedar came up off the table. The ring brightened, the whole of it, center and strokes and three rings at once, until it was too bright to look at straight. Minato put up his arm. Sasuke kept his fingers where they were.
 
 The wood under the ring went black and then went away.
 
-It went cleanly, a perfect round of it, the exact size of the ring. There was a sound like a sheet of paper being torn very slowly. The disc of wood fell through and the ring stayed where it was, burning in the air above the hole, and then it sank, still burning, down through the table and onto the grass beneath.
+It went cleanly, a perfect round of it, the exact size of the ring. A slow tearing sound came from the table. The disc of wood fell through and the ring stayed where it was, burning in the air above the hole, and then it sank, still burning, down through the table and onto the grass beneath.
 
-The grass went. The frozen earth went. The ring sank into the ground with a low hiss, glowing, and the lamp showed them a round shaft going straight down, its sides smooth as glass and smoking.
+The grass went. The frozen earth went. The ring sank into the ground with a low hiss, glowing, and the lamp showed them a round shaft going straight down, its sides glass-smooth and smoking.
 
 Minato went down on one knee beside the table and looked into it.
 
-The light was still going. Down and down, a red coin of light getting smaller, past the topsoil, past the stones, past where any root had ever reached. He could hear it, very faint now, a hiss like a kettle in another house.
+The light was still going. Down and down, a red coin of light getting smaller, past the topsoil, past the stones, past where any root had ever reached. He could hear it, very faint now, a distant hiss.
 
 Fifty paces off, on the flat stone by the stream, his own mark sat dark and quiet in the rock.
 

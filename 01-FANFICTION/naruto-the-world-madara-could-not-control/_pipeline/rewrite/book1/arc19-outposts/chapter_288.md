@@ -30,7 +30,7 @@ Hibiki closed the blue book and put it under her arm and ran.
 
 The bell was an old iron pot hung from the crosspiece of the well, and you hit it with a stone. She hit it ten times, hard, and the sound went out over the clearing, flat and ugly, and doors opened.
 
-They came out of the houses and out of the fields. Three hundred and twelve people, and the children born since, and the Sand weaver with his loom shuttle still in his hand, and Aoi with her sleeves wet from the washtub.
+They came out of the houses and out of the fields. Three hundred and twelve people, and the children born since, and the Sand weaver with her loom shuttle still in her hand, and Aoi with her sleeves wet from the washtub.
 
 They gathered in the clearing round the bench, as Hibiki had drilled them in the first week, and Hibiki stood on the bench and counted them, because that was her work, and they were all there.
 
@@ -62,7 +62,7 @@ They packed into the bench-house, all of them, three hundred and more, with the 
 
 The grazers came out of the dust at dusk.
 
-She had seen them on the far slopes every day since December: the big six-legged grazers with their humped gray backs and their long sad faces, wandering slow across the plain in herds of a hundred, cropping the grass. She had counted them for the blue book in March. Four thousand on the near plain, she had written. Perhaps more on the far one.
+She had seen them on the far slopes every day since December: the big six-legged grazers with their humped gray backs and their long blunt faces, wandering slow across the plain in herds of a hundred, cropping the grass. She had counted them for the blue book in March. Four thousand on the near plain, she had written. Perhaps more on the far one.
 
 They were all coming now.
 
@@ -112,7 +112,7 @@ He put his palm on the window frame and stood still.
 
 "I know."
 
-"No, listen." His face was gray. "They're running from something big. I can feel it. Out there. It's a long way off. It's far past the hills. It's further than I've ever felt anything." He closed his eyes. "And it's awake. It wasn't awake yesterday."
+"No, listen." His face was gray. "They're running from something big. I can feel it. Out there. It's a long way off. It's far past the hills. It's farther than I've ever felt anything." He closed his eyes. "And it's awake. It wasn't awake yesterday."
 
 Hibiki looked at Kenzō. Kenzō stood at the center of the packed room with a sleeping child against his shoulder, and he was looking at Ryō, and he had heard.
 

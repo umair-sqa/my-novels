@@ -136,7 +136,7 @@ They voted without the bidders, as the treaty said.
 
 Minato. Chōjūrō. Saeko. Naruto. Sasuke. Mifune witnessed. The monk, when Mifune turned to him, smiled and shook his head and folded his hands, as he had done at every vote since he came.
 
-Chōjūrō voted for Sand. He said it apologetically, to Kurotsuchi, as if he owed her the explanation; he had grown up on an island where the wells ran salt, and he could not get Gaara's children out of his head.
+Chōjūrō voted for Sand. He glanced sideways at Kurotsuchi, his shoulders lifting an inch, as if he owed her the explanation; he had grown up on an island where the wells ran salt, and he could not get Gaara's children out of his head.
 
 Saeko voted for Rain.
 
@@ -162,7 +162,7 @@ She did it quietly, so the others would not hear it close, and her hands stayed 
 
 Across the table, the Raikage swore under his breath and then laughed, a short bark, and shook his head. Gaara sat down very slowly and folded his hands in his lap and said nothing. His sister put a hand on his arm.
 
-Kurotsuchi made herself stand. She made herself walk down the long table, past the slate, past the monk with his folded hands, to the far end where Amane sat. Amane looked up at her. Up close the burn scar along her jaw was old, the skin shiny and pulled, and her eyes were gray as the sky over Amegakure.
+Kurotsuchi made herself stand. She made herself walk down the long table, past the slate, past the monk sitting motionless by the slate, to the far end where Amane sat. Amane looked up at her. Up close the burn scar along her jaw was old, the skin shiny and pulled, and her eyes were gray as the sky over Amegakure.
 
 Kurotsuchi held out her hand.
 
@@ -182,11 +182,11 @@ Okabe already had his pencil up.
 
 Naruto frowned. "We'd only be there a few weeks. Till you're set up."
 
-"I know. I'm grateful. I'd still rather not." Amane held his eyes. "You'll open it for us. You'll walk across with us the first day, and ask, as the treaty says. Then you'll go home, and we'll keep it." She paused. "You can come and visit. Anyone at this table can. You'll knock."
+"I know. Thank you for offering. I'd still rather not." Amane held his eyes. "You'll open it for us. You'll walk across with us the first day, and ask, as the treaty says. Then you'll go home, and we'll keep it." She paused. "You can come and visit. Anyone at this table can. You'll knock."
 
 Nobody spoke. Mifune glanced at Sasuke. Okabe's pencil hung over the page.
 
-Sasuke watched Amane for a long moment, with that same still, interested eye. Then he unfolded his arms and gave one short nod.
+Sasuke watched Amane for a long moment, with that same unblinking, steady eye. Then he unfolded his arms and gave one short nod.
 
 "Write it down," he said.
 

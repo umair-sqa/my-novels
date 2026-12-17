@@ -14,7 +14,7 @@ Sasuke watched him do it from the doorway.
 
 ---
 
-They came after dark, one at a time, and nobody came the open way.
+They came to the bench-house after dark, one at a time across the hardening frost, and nobody came the open way.
 
 Minato came first, by his mark in the yard, and walked across the frost to the door with his hands in his sleeves. Gaara came out of a soft hiss of sand in the lane.
 
@@ -48,7 +48,7 @@ Nobody spoke for a while. The lamp hissed.
 
 "He," said the Raikage.
 
-"Madara walked them." Sasuke straightened. "Since July. Alone. With a bad knee and two old eyes. He drew this on a piece of slate with a knife and he showed it to me on the eighth, on the red world, and I came home and drew it again."
+"Madara walked them." Sasuke straightened. "Since July. Alone. White-haired, with a bad knee and two old eyes. He drew this on a piece of slate with a knife and he showed it to me on the eighth, on the red world, and I came home and drew it again."
 
 Under the Raikage's beard, a muscle jumped in his jaw. Sasuke waited for the shout. It never came. The old man put his one hand down flat on the paper, carefully, beside the land, and kept it there.
 
@@ -72,7 +72,7 @@ Kurotsuchi had leaned in so far over the paper that her chin was almost on it.
 
 "There's no door to them," said Sasuke. "There's me. And there's Madara."
 
-"Then there's you." Her chin came up. "And you'll tell us what's there."
+"Then there's you." She lifted her face. "And you'll tell us what's there."
 
 "I'll tell you what's here."
 
@@ -94,13 +94,13 @@ Nobody looked at the monk.
 
 Then everybody did.
 
-Ishiki was sitting exactly as he had been, hands folded, bare feet flat on the boards. His face had not changed. But he was looking at the black stone, and he had been looking at it, Sasuke realized, since the moment it touched the paper.
+Ishiki was sitting exactly as he had been, hands resting loose between his knees, bare feet flat on the boards. His face had not changed. But he was looking at the black stone, and he had been looking at it, Sasuke realized, since the moment it touched the paper.
 
 "May I?" he said.
 
 Sasuke slid the paper toward him.
 
-The monk didn't touch the stone. He bent over it with his hands still folded, and studied the ring under it, and the line running back from it across the empty paper to the land. The lamp hissed through a long silence.
+The monk didn't touch the stone. He bent over it without uncurling his fingers, and studied the ring under it, and the line running back from it across the empty paper to the land. The lamp hissed through a long silence.
 
 "How large was the stump?" he said.
 
@@ -112,7 +112,7 @@ The monk didn't touch the stone. He bent over it with his hands still folded, an
 
 Ishiki straightened. When he spoke, his voice was the same soft, mild voice he had used at the founding of the Council in July, when he told Naruto and Sasuke what his people were.
 
-"Then that is one of ours," he said. "Or one of the ones who call themselves ours now. It is how it is done.
+"Then that is one of ours," he said. "Ōtsutsuki. Or one of the ones who call themselves Ōtsutsuki now. It is how it is done.
 
 You come to a world with people on it. You plant the seed on a high place, where it can drink. It roots into the whole world, every river and every field, and every person. It takes a long time to grow. Centuries, sometimes. While it grows, the people go on living under it and think it is a holy tree."
 
@@ -120,11 +120,11 @@ His hands, folded in his lap, had tightened on each other.
 
 "When the fruit is ripe, you come back. You eat it. The tree is cut, so nothing else can feed on what is left. And the world empties, because the people were part of what the tree drank."
 
-He looked round the table, at each of them. "The clan counts trees. I told you that. I didn't tell you how long the count is. It is very long. Nobody comes back to a world for nothing."
+His gaze passed over every face at the table. "The clan counts trees. I told you that. I didn't tell you how long the count is. It is very long. Nobody comes back to a world for nothing."
 
 "Ours," said Kurotsuchi, very low. "The god tree."
 
-"Your tree was planted by the one you sealed on the moon. She came alone. She never took the fruit home." Ishiki unfolded his hands at last. "Which means that somewhere, in a book like Okabe's, your world is still written down as a tree that was planted and never harvested."
+"Your tree was planted by Kaguya, the one you sealed on the moon. She came alone. She never took the fruit home." Ishiki opened his palms and set them on the table at last. "Which means that somewhere, in a book like Okabe's, your world is still written down as a tree that was planted and never harvested."
 
 ---
 
@@ -148,7 +148,7 @@ It went round the table. Each of them said it. Okabe wrote it down in the blue b
 
 The door opened a crack. Sakura came in with a tray, and the cold came in round her feet.
 
-She had made tea, a big pot of it, strong, and she set a cup in front of each of them without asking who wanted one. When she reached the monk, she paused, and then she set his cup down too, gently, by his folded hands.
+She had made tea, a big pot of it, strong, and she set a cup in front of each of them without asking who wanted one. When she reached the monk, she paused, and then she set his cup down too, gently, by his still fingers.
 
 Nobody had brought the monk tea before. Sasuke saw Ishiki notice it. He saw the old man's fingers come apart and close round the cup.
 
@@ -168,7 +168,7 @@ The Raikage picked up his cup and drained it at a swallow, though it was scaldin
 
 He stood up. He put both hands on the table, on either side of the land at the left edge of the paper, and leaned on them.
 
-"We've got one place that isn't here," he said. "Greenreach. The bull said yes to the fields. Kenzō put forty stones in. Hibiki's already drawn where the houses go." He looked round at them. "If somebody's coming, I don't want everything we've got sitting on one world. I want people over there. Farms. A bench. A register. Same as we did here, twelve years ago, with nothing."
+"We've got one place that isn't here," he said. "Greenreach. The bull said yes to the fields. Kenzō put forty stones in. Hibiki's already drawn where the houses go." He faced the table. "If somebody's coming, I don't want everything we've got sitting on one world. I want people over there. Farms. A bench. A register. Same as we did here, twelve years ago, with nothing."
 
 "Settlers," said Gaara.
 
@@ -178,7 +178,7 @@ Everyone looked at Sasuke.
 
 He was looking at Minato.
 
-The Fourth had not said a word since he sat down. He had sat with his chin on his hand and his eyes on the paper, and on the double line where Madara had pinned the seam, and on the little cross where the road was mended. Now he lifted his head.
+The Fourth had not said a word since he sat down. He had sat leaning his cheek against one fist, his eyes on the paper, and on the double line where Madara had pinned the seam, and on the little cross where the road was mended. Now he lifted his head.
 
 "Madara told you to pin them," he said. "Both ends. With marks."
 

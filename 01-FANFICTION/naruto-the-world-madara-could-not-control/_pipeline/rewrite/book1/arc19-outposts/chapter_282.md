@@ -1,12 +1,12 @@
 # Chapter 282: Saltglass
 
-*28 March, year thirteen. Mist's world, which the Mist sailors were already calling Saltglass: a white island of salt crystal drifting on a clear green sea, a hot sun, no wind until noon, and then no wind at all.*
+*28 March, year thirteen. Mist's world, which the Mist sailors were already calling Saltglass: a white island of salt crystal drifting on a clear green sea, a hot sun, a light breeze through the morning, and then no wind at all from noon onward.*
 
 The island crunched under Suzu's boots, and when she looked down she could see her own reflection in it.
 
 It was salt. All of it, from the waterline to the low white ridge in the middle, a single slab of salt crystal half a mile long, hard as stone and clear as the ice she made, so that walking on it was like walking on a frozen window.
 
-In places, near the edges, she could see down into it: a bluish dark, and bubbles caught in it like beads, and once a small fish, perfectly preserved, suspended in the white with its mouth open.
+In places, near the edges, she could see down into it: a bluish dark, with bubbles trapped in neat rows, and once a small fish, perfectly preserved, suspended in the white with its mouth open.
 
 The island was moving. You could not feel it. But the ring Mist had set up on the north strand had been facing the sun when she came through at dawn, and now, two hours later, the sun was over her left shoulder.
 
@@ -48,7 +48,7 @@ Then Hisame had said, *But I'll come and make you ice.*
 
 The cold house went into the ridge in the middle of the island.
 
-It took them the morning. Mist tunnelers had cut a chamber into the salt the week before, a long low room with a door facing away from the sun, and the walls glittered in the lantern light like the inside of a geode. It was cool in there, but not cold. Salt did not hold cold. Hisame laid her palm on the wall and shook her head.
+It took them the morning. Mist tunnelers had cut a chamber into the salt the week before, a long low room with a door facing away from the sun, and the walls glittered in the lantern light, faceted and sharp. It was cool in there, but not cold. Salt did not hold cold. Hisame laid her palm on the wall and shook her head.
 
 "It'll drink it," she said. "It'll drink everything we give it. We'll have to line it."
 
@@ -58,7 +58,7 @@ Suzu took the left wall and Hisame took the right. Suzu breathed out and let it 
 
 She moved down the room a step and did it again. Behind her, the ice fogged faintly in the warm air.
 
-On the other side, Hisame worked twice as fast and half as hard. She had the old way of doing it, from her mother and her mother's mother, a way of letting the cold out slowly, like water from a tilted jar, so that it never cracked.
+On the other side, Hisame worked twice as fast and half as hard. She had the old way of doing it, from her mother and her mother's mother, a way of letting the cold out slowly and evenly, so that it never cracked.
 
 Suzu watched her hands sometimes, with the Sharingan, and saw the chakra moving in them, smooth and even, and tried to copy it, and could not quite.
 
@@ -74,7 +74,7 @@ They came out into the light, and the wind had stopped.
 
 Suzu noticed it before she understood it. The air on the strand had been moving all morning, a light warm breeze off the water that kept the salt from getting too hot to stand on. Now there was nothing. The flag on the *Kasumi*'s mast hung straight down. The sea, which had been running in little ripples onto the white strand, had gone flat.
 
-Completely flat. From the shallows out to the horizon, it lay smooth and green and still, like a sheet of glass laid over the world. Suzu could see the sky in it, perfectly, every wisp of cloud.
+Completely flat. From the shallows out to the horizon, it lay smooth and green and still, a flat mirror laid across the world. Suzu could see the sky in it, perfectly, every wisp of cloud.
 
 Mei stood ankle-deep in the shallows, her mallet hanging from one hand.
 
@@ -100,9 +100,9 @@ The sailors rowed, since there was no wind. The *Kasumi* went out first, slow, a
 
 Mei came forward along the thwarts when they were a little way out, stepping over the oarsmen's legs, and crouched beside Suzu in the bow.
 
-"Chōjūrō says you've got the eyes," she said quietly. "Like the land's lord."
+"Chōjūrō says you've got the eyes of the land's lord," she said quietly.
 
-"One tomoe," said Suzu. "Each side. It isn't like his."
+"One tomoe," said Suzu. "Each side. It isn't like his." She blinked, and the red came up in both eyes, a single black comma turning slowly in each, and then went down again.
 
 "Can you see with them? Into the water?"
 
@@ -114,11 +114,11 @@ Mei studied her for a moment, frankly, as she had studied the planks of her ship
 
 She went aft again to the tiller. Suzu stayed where she was, with her knee still warm where Mei's hand had been, and leaned out over the bow, and looked down.
 
-It was like flying. The water was so clear and so still that she could see the bottom falling away under them: the white salt slope, and then blue, and then deeper blue, forty fathoms, fifty, with shoals of silver fish hanging motionless in it, all facing the same way. Thousands of them, and every one hanging still.
+The boat skimmed over the water. The water was so clear and so still that she could see the bottom falling away under them: the white salt slope, and then blue, and then deeper blue, forty fathoms, fifty, with shoals of silver fish hanging motionless in it, all facing the same way. Thousands of them, and every one hanging still.
 
 She let the Sharingan come up.
 
-The fish were there, small sparks of chakra, each one. And under them, and around them, and in the water itself, there was something else. It was very faint. It was everywhere. It ran through the whole sea in long slow lines, like the grain in a plank of wood, and the lines were all moving, very slightly, in the same direction.
+The fish were there, small sparks of chakra, each one. And under them, and around them, and in the water itself, there was something else. It was very faint. It was everywhere. It ran through the whole sea in long, slow parallel lines, and the lines were all moving, very slightly, in the same direction.
 
 Toward the *Sagi*.
 
@@ -140,13 +140,13 @@ Then the water closed over the *Sagi*.
 
 It did not crash or break. It flowed up over the boat's sides and over the oarsmen and over Isaribi standing at the stern with her mouth open, smoothly, from all directions at once, until there was no boat on top of the dome at all, only the dome. And then the dome sank back down into the sea, gently, and the sea was flat again.
 
-There was no wreckage. There were no bubbles. There was not so much as a plank or an oar floating on the green water where the *Sagi* had been.
+Wreckage never rose, and not a single bubble broke the surface. Only empty green water rolled flat on the green water where the *Sagi* had been.
 
 Nobody on the *Kasumi* made a sound.
 
 Mei stood at the tiller with her hand frozen on it. Her face had gone a color Suzu had never seen on it. The toothless bosun had sat down hard in the bottom of the boat.
 
-Suzu stood in the bow with the Sharingan burning in both eyes and stared at the place where the *Sagi* had been, and saw the lines of chakra in the water gathering, all of them, from every part of the sea, drawing in toward that one spot like threads pulled through a needle.
+Suzu stood in the bow with the Sharingan burning in both eyes and stared at the place where the *Sagi* had been, and saw the lines of chakra in the water gathering, all of them, from every part of the sea, converging on that one spot.
 
 "Row," said Mei, in a very quiet voice. "Back to the island. Now."
 
@@ -154,6 +154,6 @@ The oars hit the water.
 
 Across the bay, two hundred paces off, where the lines were gathering, the flat green surface began to bulge again. This time it made no dome. It was rising straight up, in a long narrow ridge, a wall of clear glass-green water lifting out of the sea and going up, and up, taller than the island's ridge, taller than the cold house, until it blotted out half the sky.
 
-And inside it, suspended in the water halfway up like the little fish in the salt, Suzu could see the *Sagi*.
+And inside it, suspended halfway up in the water, Suzu could see the *Sagi*.
 
 The sea stood up.

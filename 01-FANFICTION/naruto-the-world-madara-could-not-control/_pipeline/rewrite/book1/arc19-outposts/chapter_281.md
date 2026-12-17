@@ -14,7 +14,7 @@ Forty of them stood in the cellar with their packs on their backs. Thirty-one tu
 
 Each of them carried an umbrella, rolled and tied across the top of the pack. Nobody had told them to. It was simply what you did in Rain, when you went out.
 
-"It doesn't rain there," Naruto had said, the day before, puzzled.
+"It doesn't rain there," Naruto had said, the day before, his brow knotting.
 
 "I know," Amane had said.
 
@@ -40,9 +40,9 @@ Sasuke put two fingers on the ring.
 
 ---
 
-The light came through first.
+In the cellar under the old dye works, the light came through first.
 
-It came through the steel like water through a sluice, warm and gold-white, and lit the whole cellar from end to end, the stained vats and the dripping walls and every upturned face. Then the air came through.
+It came through the steel in a warm, gold-white stream, and lit the whole cellar from end to end, the stained vats and the dripping walls and every upturned face. Then the air came through.
 
 It smelled of cut grass and hot earth and something sweet, like honey left in the sun, and it was dry. It was completely dry. Amane felt it touch her face and pass over it and she put her hand up to her cheek without meaning to.
 
@@ -60,7 +60,7 @@ Amane looked up. The sky went on and on. There was not a single cloud in it anyw
 
 ---
 
-The ring stood on a low rise where the grass gave way to the first of the hills. Sasuke had chosen the place: a fold of the ground, a shoulder of bare yellow rock with a stream coming down beside it and a stand of trees with long gray trunks and leaves like feathers. Amane walked the ground with her tunnelers while Naruto went to ask.
+The ring stood on a low rise where the grass gave way to the first of the hills. Sasuke had chosen the place: a fold of the ground, a shoulder of bare yellow rock with a stream coming down beside it and a stand of trees with long gray trunks and feathered leaves. Amane walked the ground with her tunnelers while Naruto went to ask.
 
 He went out into the grass, alone, about a hundred paces, and sat down in it cross-legged, so that only his head showed. He put both his palms flat on the earth.
 
@@ -84,11 +84,11 @@ They dug in the afternoon.
 
 The tunnelers went into the rock shoulder at the place where the stream came down, and they did not use picks.
 
-They laid their palms on the stone and pushed, and the stone went back from their hands, softening and sliding like wet clay and then hardening again behind them into smooth curved walls. By the time the sky began to turn, a little after midday, there was a door in the hill.
+They laid their palms on the stone and pushed, and the stone softened beneath their hands and receded, then hardened behind them into smooth curved walls. By the time the sky began to turn, a little after midday, there was a door in the hill.
 
 The sky turned. Amane had been told it would, and she still stopped what she was doing and stood with a sack of rice in her arms and watched it happen.
 
-The blue went thin at the top of the sky, and then the green came into it from the edges, pale and luminous, like the light through a leaf, until the whole sky over the grass was the color of new shoots, and the sun hung in it white.
+The blue went thin at the top of the sky, and then the green came into it from the edges, pale and luminous, until the whole sky over the grass was the color of new shoots, and the sun hung in it white.
 
 Kaede dropped onto her bottom in the grass with both hands over her mouth.
 
@@ -138,7 +138,7 @@ Rain held it now. Rain held it alone.
 
 ---
 
-She could not sleep.
+That warm night on the green-sky world, Amane could not sleep.
 
 The others slept in the long room under the hill, forty of them in a row on their mats, with Kaede curled against her father's back. Amane lay for an hour listening to them breathe. Then she got up and went out through the door in the rock and lay down in the grass outside, on her back, with the stars over her.
 
@@ -156,7 +156,7 @@ The ground under her back held still.
 
 She let her breath out, slowly, through her teeth. Under her, deep, the earth sank with it. She breathed in. It rose.
 
-Her pulse was knocking in her throat. She made herself count. Ten breaths. Twenty. Every one, the earth answered: rose when she rose, sank when she sank, as patient as a sleeper in the next bed. When she tried breathing fast, short and shallow, it ignored her and went on slow. When she slowed again, it found her, and came back into step.
+Her pulse was knocking in her throat. She made herself count. Ten breaths. Twenty. Every one, the earth answered: rose when she rose, sank when she sank, steady and unhurried, keeping exact time. When she tried breathing fast, short and shallow, it ignored her and went on slow. When she slowed again, it found her, and came back into step.
 
 Amane lay frozen in the dark with her hands pressed flat to the grass on either side of her, and the stars over her, and listened to it.
 

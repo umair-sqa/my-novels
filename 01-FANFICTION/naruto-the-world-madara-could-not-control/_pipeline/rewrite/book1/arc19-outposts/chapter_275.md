@@ -4,17 +4,17 @@
 
 The disc of wood was lying on the stone blocks when Sasuke went in to look.
 
-He had gone in before dawn, from the hut at Training Ground Three, with Minato standing over the smoking hole and the lamp burned down to a blue bead. Kamui took him the usual way, a twist behind the left eye, and then the grey quiet closed round him and there was no frost and no wind and no sound.
+He had gone in before dawn, from the hut at Training Ground Three, with Minato standing over the smoking hole and the lamp burned down to a blue bead. Kamui took him the usual way, a twist behind the left eye, and then the gray quiet closed round him and there was no frost and no wind and no sound.
 
 The disc was a hand's width across. Its edges were black and still faintly warm. On top of it, upside down, lay the clump of frozen grass and earth that had gone down the shaft after it, and beside that, burned into the face of the nearest block, was the ring.
 
-It was dead now. A circle of grey ash in the stone, three rings and eleven strokes, and in the gap of the third ring a square smaller than a grain of rice.
+It was dead now. A circle of gray ash in the stone, three rings and eleven strokes, and in the gap of the third ring a square smaller than a grain of rice.
 
-Sasuke crouched and put his finger in the ash. It came away clean. The ring had cut itself into the block as deep as a fingernail.
+Sasuke crouched and put his finger in the ash. It came away clean. The ring had cut a groove into the block, deep enough to catch his nail.
 
 He picked up the disc and the clump of grass and went back out.
 
-Minato sat perched on the table's edge with his arms folded, watching the hole. When Sasuke stepped out of nothing at his elbow with a piece of his own tabletop under one arm and a sod of frozen grass under the other, he straightened up so fast that the table rocked on its stone.
+Minato sat perched on the table's edge with his forearms braced on his knees, watching the hole. When Sasuke stepped out of nothing at his elbow with a piece of his own tabletop under one arm and a sod of frozen grass under the other, he straightened up so fast that the table rocked on its stone.
 
 "It went into my room," Sasuke said.
 
@@ -46,7 +46,7 @@ It was the third of November, and cold enough in the land that the water butt ou
 
 "Two rings from one."
 
-"Two halves of one. They'll want each other." She unfolded her arms and went to the rack by the wall, where the seal-steel bars lay in a row on their pegs, dull and blue-grey.
+"Two halves of one. They'll want each other." She unfolded her arms and went to the rack by the wall, where the seal-steel bars lay in a row on their pegs, dull and blue-gray.
 
 "This takes a seal and keeps it. It's good for nothing else. You know that. You've got a cuff on half the Whites in the land." She lifted down a bar the length of her forearm and weighed it in her palm. "How big?"
 
@@ -58,7 +58,7 @@ She grunted and set the bar on the anvil.
 
 ---
 
-The first pair failed on the seventh.
+On the seventh of November, the first pair failed.
 
 Kakashi took one ring through to Greenreach on his back, wrapped in sacking, and set it against the flat stone at the fortieth stake where the silver trees began.
 
@@ -68,7 +68,7 @@ He put his fingers on the ring and let it go.
 
 It opened onto rock.
 
-The air inside the ring went dark grey and grainy, solid as a wall, and stayed that way. Sasuke reached in and his knuckles hit stone. It was cool, and damp, and smelled of the river.
+The air inside the ring went dark gray and grainy, solid as a wall, and stayed that way. Sasuke reached in and his knuckles hit stone. It was cool, and damp, and smelled of the river.
 
 "It's in the bank," Karin said, without opening her eyes. "It's not on the flat stone. The far one tipped. It's lying face-down in the mud."
 
@@ -84,7 +84,7 @@ This time the ring opened. Through it he saw Greenreach: the flat stone, the sil
 
 Then the drill post groaned.
 
-It leaned toward the ring. It leaned farther. The yard dirt round its foot cracked and heaved, and with a sound like a great tooth coming out, the whole trunk tore up out of the ground and went through the ring sideways, roots and all, and was gone.
+It leaned toward the ring. It leaned farther. The yard dirt round its foot cracked and heaved, and with a deep crack, the whole trunk tore up out of the ground and went through the ring sideways, roots and all, and was gone.
 
 The ring shut.
 
@@ -92,7 +92,7 @@ There was a hole in the drill yard ten feet deep, with roots hanging into it. A 
 
 Karin opened her eyes.
 
-"It pulls," she said. "It's not holding. It's sucking. Your room in the middle wants to be full, and it'll take whatever's nearest to fill it." She shook her hand out as if it had gone numb. "You're leaking, Sasuke."
+"It pulls," she said. "It's not holding. It's sucking. Your room in the middle wants to be full, and it'll take whatever's nearest to fill it." She flexed her fingers once. "You're leaking, Sasuke."
 
 At Greenreach, Kakashi reported later, the drill post had come out of the air three feet above the flat stone and landed roots-up in the river. The bull had walked down and stood beside it for a long while. Then it had gone back to the trees.
 
@@ -116,7 +116,7 @@ Sasuke turned that over.
 
 ---
 
-The third pair held for a minute.
+On the fourteenth, the third pair held for a minute.
 
 It was the fourteenth, a bright cold morning with frost on the yard fence. Masu had made them heavier, and filed the inside of the steel smooth, and Sasuke had drawn the ring along the whole bar a second time, more slowly, with the gap in the third ring and the square sitting in it.
 
@@ -138,13 +138,15 @@ Karin let out a long breath and leaned on the fence.
 
 ---
 
-The fourth pair held for an hour.
+On the nineteenth, the fourth pair held for an hour.
 
 That was the nineteenth. By then they had learned three more things. The rings had to stand on bare earth, never on stone, because stone drank the chakra out of them.
 
 They had to face each other, as near as anyone could judge between two worlds, and Hibiki had worked out a way to judge it with a string and the Greenreach sun. And the square in the gap had to be drawn last, after the rest of the ring was cold, by Sasuke, with the eye open.
 
 The ring in the drill yard opened at nine in the morning. Kakashi let go at Greenreach at the same moment. Then Sasuke stepped back and took his hands off it, and Kakashi took his hands off his, and the two of them stood on their two sides of it and watched.
+
+Sasuke touched the corner of his left eye, wiping away a sting of blood, and kept watching.
 
 It stayed open.
 

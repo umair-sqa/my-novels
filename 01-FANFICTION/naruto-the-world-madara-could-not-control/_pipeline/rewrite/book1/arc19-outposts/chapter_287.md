@@ -18,7 +18,7 @@ Behind him the hall was waking up.
 
 It had been a drill yard in the spring. Now it had a roof.
 
-Kenzō's builders had put it up in three weeks in May, when the third ring came and the carts started backing up into the lane: twelve great cedar posts round the edge of the old yard, a long low roof of gray tile over them, and the sides left open to the wind, so it looked from the hill more like a market than a hall.
+Kenzō's builders had put it up in the first two weeks of June, when the third ring came and the carts started backing up into the lane: twelve great cedar posts round the edge of the old yard, a long low roof of gray tile over them, and the sides left open to the wind, so it looked from the hill more like a market than a hall.
 
 The ground underneath was still the bare packed earth Sasuke and Naruto had sparred on for years. Masu had said the rings had to stand on earth. So the floor stayed dirt, swept every morning, with the marks of the old drill lines still faint in it.
 
@@ -76,7 +76,7 @@ And all that time, the old man had been standing on hills in the dark, checking 
 
 ---
 
-At two o'clock Amane came through the Rain ring with her umbrella furled and her list in her hand.
+At eleven o'clock Amane came through the Rain ring with her umbrella furled and her list in her hand.
 
 She gave her name to Mio without being asked. Then she crossed the floor to where Naruto was sitting, and stood in front of him, and did not sit.
 
@@ -84,7 +84,7 @@ She gave her name to Mio without being asked. Then she crossed the floor to wher
 
 Naruto put the letter away.
 
-"Three nights ago," said Amane. "Above our door. Kaede saw him first. She sleeps by the vent. An old man with long hair, standing in the grass, in the green light, looking down at our hole."
+"Three nights ago," said Amane. "Above our door. Kaede saw him first. She sleeps by the vent. An old man with long white hair, standing in the grass, in the green light, looking down at our hole."
 
 She touched the scar on her jaw with one finger. "In the morning there was a jar on the step. Honey. And a twist of paper with some dried leaves in it, for Hōsuke's cough."
 
@@ -138,9 +138,9 @@ Sasuke's eyes went to the black stone, and stayed there.
 
 The afternoon was hot and slow.
 
-Naruto spent it in Greenreach with the calf, which was half grown now and nearly as tall as he was at the shoulder and still sucked his fingers like a puppy. He fed it beans. It ate them.
+Naruto spent it in Greenreach with the calf, which was half grown now and nearly as tall as he was at the shoulder It still sucked his fingers whenever he settled beside it. He fed it beans. It ate them.
 
-He sat in the long grass with his back against the old bull's foreleg, which was like sitting against a warm tree, and felt the bull's slow vast breathing go up and down through his back.
+He sat in the long grass with his back against the old bull's foreleg, and felt its steady warmth and the slow vast breathing go up and down through his back.
 
 Away to the south, across the plain, the barley stood in its long gold rows and Aoi's ox Bō was pulling the reaper.
 
@@ -164,7 +164,7 @@ The land lay dark round the hall in every direction. The house on the hill. The 
 
 "He's still counting," said Naruto.
 
-"He's always counting." Sasuke drank his tea. "We made more last month than the whole land made in a year. He told me. He sounded frightened."
+"He's always counting." Sasuke drank his tea. "We made more last month than the whole land made in a year. He told me. His voice had gone thin."
 
 "Are you?"
 
@@ -178,7 +178,7 @@ He nodded down at the glow.
 
 "I know."
 
-"Somebody should be frightened of that." Sasuke's gaze stayed on the glowing rings. "So I am. A little. It keeps me honest."
+"Somebody should keep watch on that." Sasuke's gaze stayed on the glowing rings. "I do. It keeps me honest."
 
 Naruto drew the letter from his shirt.
 
@@ -186,11 +186,11 @@ He unfolded it on his knee. In the light from the rings the brown paper looked a
 
 Sasuke took it.
 
-He read it once. Then again. Naruto watched his face in the glow from below, and saw it go very still, the way it had gone still on the night of the black stone, and saw his left eye begin to turn.
+He read it once. Then again. Naruto watched his face in the glow from below, and watched the muscle along his jaw lock hard, the way it had on the night of the black stone, while the ringed pattern in his left eye shifted once.
 
 Naruto knew the words by heart. He said them, quietly, while Sasuke read.
 
-*"I went back to the eaten world. I found the road the eaters came by. It is still open, at the far end of the stump. I walked a little way along it. I did not like it.*
+*"I went back to the eaten world. I found the road the eaters came by. It is still open, at the far end of the stump. I walked a little way along it. The air changed there. I did not go farther.*
 
 *"There is something there I cannot read. The boy can. Bring him. Wait until the barley is in."*
 

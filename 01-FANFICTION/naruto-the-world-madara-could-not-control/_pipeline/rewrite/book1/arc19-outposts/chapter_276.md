@@ -64,7 +64,7 @@ The widow with the ox was called Aoi. She came from the Land of Wind, from a far
 
 "It's a member of the household," said Aoi.
 
-Okabe sat with that for a moment. Then he nodded at Hibiki, and Hibiki wrote *Bō, ox,* under the sons.
+Okabe chewed on that for a long breath. Then he nodded at Hibiki, and Hibiki wrote *Bō, ox,* under the sons.
 
 The two old women under the blanket were sisters, Fumiko and Natsu, from Mist, from a fishing village on an island that no longer had a fishing village. They wanted to live by a river. They wanted, Natsu said, to die by one, in about twenty years, and not before.
 
@@ -74,7 +74,7 @@ The young man with the hoe was named Ryō. He was from the land. He had been bor
 
 ---
 
-By nine o'clock the line went right across the square and down the hill road past the cold store.
+By nine o'clock, under a sharp north wind, the line went right across the square and down the hill road past the cold store.
 
 Hibiki stopped looking up to see how long it was. She looked at the person in front of her, and wrote, and said the next name. She had a trick she had kept since she was six: she said every name back to the person who gave it, once, out loud, so that it went in. It slowed her down. It meant she never had to ask twice.
 
@@ -144,7 +144,7 @@ Kenzō came. He walked across the square very straight, as he always did, and sa
 
 Hibiki looked down at the page. She realized she had been holding the pencil so hard it had left a dent in her finger.
 
-Okabe reached under the table and brought out a second blue book, new, the cover still stiff. He put it in front of her and laid his hand on it for a moment.
+Okabe reached under the table and brought out a second blue book, new, the cover still stiff. He put it in front of her and laid his palm across the stiff cover.
 
 "Start how you mean to go on," he said again.
 
