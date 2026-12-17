@@ -150,7 +150,7 @@ Everything on the plain was calm. The deer in the river reeds. The big six-legge
 
 He listened longer.
 
-At the very edge of what he could feel, far off, to the north, past the forest, past the hills, there was something else.
+At the very edge of what he could feel, far off, to the north, past the hills, past the last ridge, there was something else.
 
 He couldn't tell what it was. It was too far. It felt like a sound you hear in sleep and lose on waking. He stayed there with his palm on the earth until the shadows were long, and it never came any closer, and it never quite went away.
 
