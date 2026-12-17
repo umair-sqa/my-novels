@@ -4,9 +4,9 @@
 
 ---
 
-The thread climbed from Kenzō's open palm into the full moon, thin as wire, bright enough that ordinary dark looked soft around it.
+Pain spiked behind Sasuke's brow before he knew where he was looking. Red woke under both lids at once, tomoe and rings locking on, and sight that had been blurry faces an hour ago went sharp on one line and nowhere else.
 
-Sasuke's eyes caught and held. Red woke under both lids at once, tomoe and rings locking onto the climb. Sight that had been blurry faces an hour ago went sharp on that one line and nowhere else.
+The thread climbed from Kenzō's open palm into the full moon, thin as wire, bright enough that ordinary dark looked soft around it.
 
 "Sasuke." Naruto caught his sleeve. "Don't. Sakura said weeks. Hinata said angle. I said food. Nobody said sky."
 
@@ -134,7 +134,7 @@ He turned from the rock before anyone else could ask, and the strip noise closed
 
 In the annex Karin swore at the blood on her clean cloth and made him tip his head back until the seep slowed.
 
-Hinata's fingers hovered at the brow bone, Byakugan dark, reading pathways by habit she refused to force open. "Left took the cost. Right is angry. Both will work again if you sleep."
+Hinata's fingers hovered at the brow bone, Byakugan dark, reading pathways by habit she refused to force open. "Left took the cost. Right burns hot and pulses fast. Both will work again if you sleep."
 
 "I will sleep when the line stops mattering," Sasuke said.
 

@@ -4,7 +4,7 @@
 
 ---
 
-Okabe set the custody book on the table under the sail and squared its corners to the wood.
+Early on a dry September morning by the border stone, Okabe set the custody book on the table under the sail and squared its corners to the wood.
 
 Dawn had already dried the mud cakes around the border stone. Nineteen benches faced the table in a half ring. Leaf, Mist, and Sand flags hung from three poles Hayato's Whites had sunk before first light. The stone itself stood in the open with Kenzō's spear in the groove and the sealed well bar still true behind him.
 
@@ -12,7 +12,7 @@ Okabe dipped his brush. He wrote the date. He wrote the three village names. He 
 
 "I note the court is assembled," he said.
 
-Mori sat to his right with the charter. Ukai sat to his left with his bad knee stretched and his eyes on the flags. The visiting judges took the chairs set one step forward of the land's three: a Leaf councillor with clean cuffs, a Mist judge with a gray sleeve pinned flat, a Sand jurist whose desert dust still clung to the hem of her coat.
+Mori sat to his right with the charter. Ukai sat to his left with his bad knee stretched and his eyes on the flags. The visiting judges took the chairs set one step forward of the land's three: a Leaf councilor with clean cuffs, a Mist judge with a gray sleeve pinned flat, a Sand jurist whose desert dust still clung to the hem of her coat.
 
 Naruto stood near the annex rail with a rice ball idle in his fist. Sasuke sat in shade with linen over both eyes and Hinata steadying his elbow.
 
@@ -22,11 +22,11 @@ The Matron stood unbound at the witness mark. Ankles free for the sitting. Wrist
 
 Okabe tipped his face toward Mori. Mori nodded.
 
-"This court sits," Mori said. "Open by the stone. The charge is the Matron of the Stairs: branding, sale, and the keeping of houses that answered an empty circle. Councillor Okabe, read it."
+"This court sits," Mori said. "Open by the stone. The charge is the Matron of the Stairs: branding, sale, and the keeping of houses that answered an empty circle. Councilor Okabe, read it."
 
 ---
 
-Okabe stood and read in the tone he kept for well schedules.
+Full sun cleared the alder and laid heat over the benches around the stone. Okabe stood and read in the tone he kept for well schedules.
 
 Raised children into clerks. Wrote rings into palms. Sold names into decades. Kept a Well that counted sleep.
 
@@ -80,6 +80,8 @@ When Kirie finished the last red-cord double she stepped back. Toma gathered the
 
 ---
 
+By midmorning, dust hung dry over the benches and the three flags barely stirred.
+
 "Mistress Kanoe," Mori said. "You asked to speak. The land's bench grants it. The visiting chairs may question after."
 
 Kanoe walked to the mark with Whites at either shoulder and stopped a pace from the Matron without turning her head. Salt-white hair pinned high. Coat buttoned to the throat. Eyes on the three foreign chairs and then on Okabe's open sheet.
@@ -118,7 +120,7 @@ She paused for the benches to catch up.
 
 Okabe wrote Earth. Quarry. New well. New circle.
 
-He waited. The Leaf councillor waited with him. Kanoe's mouth stayed thin.
+He waited. The Leaf councilor waited with him. Kanoe's mouth stayed thin.
 
 "Fire," Mori said.
 
@@ -126,7 +128,7 @@ Kanoe's eyes went to the Leaf chair and away again.
 
 "There is a fifth house on Fire ground. I will not put its door on this table today. Your own people already walk past it. Find it with your own tools, or it will teach you why I kept salt quieter than names."
 
-The Leaf councillor's clean cuffs flexed once. Okabe wrote: *Fire house named as present; door withheld*. He sanded that line harder than the others.
+The Leaf councilor's clean cuffs flexed once. Okabe wrote: *Fire house named as present; door withheld*. He sanded that line harder than the others.
 
 "Five," Kanoe said, before anyone else could shape a question. "Count them."
 
@@ -148,13 +150,13 @@ Sakura stood behind Sasuke's shaded seat with green faint under her nails. Kakas
 
 ---
 
-Mori called a pause for water. Whites brought cups. The visiting judges drank without toasting. Kirie flexed her good fingers and refused a cup until Toma put it in her hand and waited.
+Near noon, the sail's shadow had shrunk to a dark square under the table. Mori called a pause for water. Whites brought cups. The visiting judges drank without toasting. Kirie flexed her good fingers and refused a cup until Toma put it in her hand and waited.
 
 Okabe used the pause to copy Kanoe's five houses onto a clean sheet for the villages to carry home. He wrote small. He wrote twice. The Matron's habit sat in his wrist whether he wanted the teacher or not.
 
 He checked the Wind line against Kanoe's spoken salt miles. He checked Water against the tide marks. Lightning and Earth matched the mine trail and the quarry dust without argument.
 
-Fire remained a square with no address inside it. The Leaf councillor's clean cuffs flexed again when Okabe sanded past that blank. Okabe did not apologize for blanks. Blanks were what honest sheets kept until a door earned ink.
+Fire remained a square with no address inside it. The Leaf councilor's clean cuffs flexed again when Okabe sanded past that blank. Okabe did not apologize for blanks. Blanks were what honest sheets kept until a door earned ink.
 
 Ukai stretched his bad knee and watched the Sand flag lift. "They will ride before the ink dries."
 
@@ -162,7 +164,7 @@ Ukai stretched his bad knee and watched the Sand flag lift. "They will ride befo
 
 Naruto drifted close enough to steal a glance at the clean sheet and then thought better of touching it. "Four houses with roads. One house with a shrug. That tracks."
 
-"The shrug is Fire's problem," Okabe said. "I note it for their councillor."
+"The shrug is Fire's problem," Okabe said. "I note it for their councilor."
 
 Kirie drank at last, good hand steady on the cup, burned fingers open against her coat where the hitch used to answer lessons. Toma watched the cup more than the judges. Okabe noted both attentions and left them off the charge sheet.
 
@@ -178,7 +180,7 @@ He added one more line at the foot of the clean sheet for the villages: brand re
 
 Mori read the line over his shoulder and let it stand. Okabe sanded it once more for luck he did not believe in and for dryness he did. The clean sheet went under a weight with the date up and the Fire square left empty on purpose for the Leaf chair to fill later.
 
-When the court sat again the Leaf councillor asked whether the land meant to send readers with each village. Mori turned toward Okabe. Okabe kept his eyes on the custody book.
+When the court sat again the Leaf councilor asked whether the land meant to send readers with each village. Mori turned toward Okabe. Okabe kept his eyes on the custody book.
 
 "I note the land can spare brand readers," Okabe said. "I note the cutter is still under cloth. Threads wait on his sight. Houses can be taken while palms wait for cutting."
 
@@ -188,12 +190,14 @@ Okabe wrote provisional. Ukai raised a finger from the wood in assent. The visit
 
 Kanoe remained on the mark. The Matron remained unbound at hers. Between them the open air held dust and sail shadow and the smell of grilled fish from a long-house pot that had ignored the sitting on purpose.
 
-Okabe dipped his brush for the closing lines of the morning session. Verdict language could wait for the chairs to argue through noon. The houses could not wait. He drew a box around the five names and left the Fire door blank inside its square.
+Okabe dipped his brush for the closing lines of the sitting. He drew a box around the five names and left the Fire door blank inside its square.
 
-A White coughed at the edge of the ring. A goat complained beyond the alder. Ferry talk leaked past the sail and then thinned when a farmer shushed it for the benches.
+Mori stood and leaned both palms on the wood. The three visiting judges conferred in low voices, then rose with him, chairs scraping dry dirt.
 
-Okabe noted the hush as weather and returned his brush to the box around Fire's blank door.
+"The bench has heard the proof," Mori said, loud enough for the back benches. "On branding, on sale, and on keeping an empty circle house, the Matron of the Stairs stands guilty. She keeps iron under the holding shed roof for life, barred from brush and ledger."
 
-Kanoe's voice cut the quiet before Mori could dismiss her.
+The Matron folded her cold hands once and inclined her head, the way she might accept a seating chart. Okabe wrote guilty beside her name, sanded the line twice, and stamped the margin with the land's plain seal. Whites stepped forward and refastened the cord at her wrists.
+
+Kanoe's voice cut the quiet before Mori could dismiss the benches.
 
 "Five houses," she said. "You took one. The other four have wells too."

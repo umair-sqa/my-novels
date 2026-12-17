@@ -90,7 +90,7 @@ A dry well. Cut straight down into black rock that had never belonged to the sal
 
 Hinata knelt at the rim with the Byakugan thrown wide.
 
-"The shaft holds empty of bodies in my range," she said. "Living chakra stops above the first bend."
+"Nothing breathes down there in my range," she said. "Living chakra stops above the first bend."
 
 She paused, listening inward.
 
@@ -112,7 +112,7 @@ Hinata held quiet for three breaths. Her fingers hovered over a smear where a pa
 
 "Recent," she said. "Skin oil still in the pitch."
 
-Gaara nodded. The platform dropped them to a ledge that opened into a low chamber cut from the same black stone. Empty pallets. Empty hooks. A chalk circle half wiped from the floor, edges still sharp where a sleeve had failed to finish the job.
+Gaara nodded. The platform dropped them to a ledge that opened into a low chamber cut from the same black stone. Stripped pallets. Bare iron hooks. A chalk circle half wiped from the floor, edges still sharp where a sleeve had failed to finish the job.
 
 The chamber held no sleepers. The pallets held no children. The hooks held no clerk with a brush.
 
@@ -170,7 +170,7 @@ Down. Down. Down.
 
 The wall showed descent only. Every scuff pointed down. Nothing marked a climber coming back into air.
 
-Gaara stopped at the open mouth and set one palm on the black rock. Cold answered. Empty answered. The tar under his fingers was still soft at the edges.
+Gaara stopped at the open mouth and set one palm on the black rock. Cold rock answered. Hollow air answered. The tar under his fingers was still soft at the edges.
 
 Hinata joined him at the rim. Her shadow fell across the first handhold and the print there, cut clean in the pitch.
 
@@ -178,4 +178,4 @@ Hinata joined him at the rim. Her shadow fell across the first handhold and the 
 
 Gaara watched the dark a moment longer. Sand drifted down the wall in a thin test and came back with pitch and nothing else.
 
-The well was empty, but fresh tar prints went down its wall and none came up.
+The shaft held only dark and rock, yet fresh tar prints went down its wall and none came up.

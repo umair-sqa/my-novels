@@ -172,7 +172,7 @@ He held it. She named the hand in two breaths: a Mist coast tally clerk who cros
 
 On the twelfth the Matron called her to the window alone.
 
-Toma had gone for water. Okabe was in the bench-house sanding a margin. Whites stood at the shed corners with spears and ordinary boredom.
+Toma had gone for water. Okabe was in the bench-house sanding a margin. Whites stood at the shed corners with spears, shifting their weight from foot to foot.
 
 Kirie came with a single page in her good hand. Leaving the piles unsupervised still sat wrong in her shoulders.
 

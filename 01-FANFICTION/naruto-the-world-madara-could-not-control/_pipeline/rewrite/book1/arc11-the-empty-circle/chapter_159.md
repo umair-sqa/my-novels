@@ -28,6 +28,8 @@ Okabe hovered with a brush already wet and thought better of asking for a destin
 
 Kenzō watched from the rock, spear true, right fist shut. He did not offer leave. Heirs who waved runners north wrote Homura free gifts. Naruto lifted two fingers at the spear and got a nod so small it might have been wind.
 
+He checked the tie at his calf, stuffed two cold rice balls into his hip pouch, and glanced once toward the annex shutter where Sasuke stayed out of the draft. Frost ticked against the eaves. Behind him, someone dropped a tin cup on porch wood.
+
 Then he ran.
 
 Snow crust broke under the first ten strides and then accepted him. He kept the annex chimney over his left shoulder until the alder hid it. A White called something from the chalk; Naruto lifted a hand without turning. Alone meant alone. Company would turn a debt into a committee.
@@ -36,11 +38,13 @@ Snow crust broke under the first ten strides and then accepted him. He kept the 
 
 The tracks held clean for the first ridge.
 
+Half a mile out, the trail dipped through a frozen gully ringed by dead bracken. Ice cracked under his heel and dropped him into dry creek stones. He caught himself on one knuckle, shook sleet from his sleeve, and looked up the far bank. Madara had stepped across that gap without shortening a stride, toe marks neat on the snow.
+
 Crust broke under his sandals in a rhythm he could count. Pine stood black against white. The strip's smoke thinned behind him until it was only a rumor of kitchen. Cold bit his ears. Gold stirred once under the skin and settled when he told it this was talk. Fights could wait.
 
 Madara's stride never shortened. He gave the road no pause for water and no circle for a second look at the land. Straight north, the snow already shaped into a path he accepted without comment.
 
-Naruto pushed until his breath smoked in hard bursts. He did not call yet. Calling early made proud men walk faster. He had learned that on ice and on worse roads.
+Naruto pushed until his breath smoked in hard bursts. He did not call yet. Calling early made some men walk faster. He had learned that on ice and on worse roads.
 
 At a second ridge the tracks climbed a spine of rock half-buried in white. Naruto took it on all fours for ten paces, cursed the ice, and came up into wind that had teeth.
 
@@ -57,6 +61,10 @@ Madara's mouth tipped. "Walking is older than your list."
 "Stay on it anyway." Naruto's voice came raw from cold and from the thing he had carried since the stone talk. "When that hold on the moon cracks, you come to us first. You do not get to know what sleeps up there and then vanish so Sasuke and I hold it alone while villages invent knives."
 
 Wind moved snow across the ridge in a thin sheet. Madara watched it pass his boots and said nothing long enough that Naruto's fists curled.
+
+Below them the pines bent once under a fresh gust and snapped upright, spilling white powder into the draw. Madara's breath left his mouth in steady pale plumes. His hands hung loose at his sides, clear of every strap and pouch, yet the gravel around his heels sat packed harder than frost explained.
+
+Naruto stamped both sandals on the rock to keep feeling in his toes. Under his sternum the fox's heat paced back and forth behind a latched gate. He set his back straight against the wind and kept his eyes on the ringed gaze.
 
 A hawk hung far to the east and drifted. Naruto tracked it a breath and brought his eyes back. The armor in front of him held old scars under December light. The husk's quiet sat in the air between them, a weather that belonged to neither strip nor village.
 
@@ -102,6 +110,10 @@ Madara started down the north face of the ridge without answering. His tracks cu
 
 The ridge dropped into a wide field under new snow, unbroken except for the single line of prints. Fence and road stone were both missing. Only white and the dark edge of a farther pine line.
 
+The slope went steep before it flattened. Pine roots hid under thin powder, slick as oiled wood, and loose scree rattled under Naruto's heels until he caught a trunk with one palm and hissed at the bark bite. Below him, snow lifted in swirling ribbons around Madara's red armor.
+
+Naruto kicked off the trunk and slid six paces, knees low, until the flat swallowed his ankles. Wind cut across the open stretch with no trees to break it. Madara's sandals punched clean troughs ahead, heel crisp, toe crisp, every step spaced like measured lumber.
+
 Naruto kept the gap. "Hey. You still owe me the part where you say you will come back."
 
 Madara did not slow. "I owed you a hearing. You have it. Return to your soup."
@@ -116,15 +128,15 @@ Madara stopped.
 
 Naruto nearly ran into his back and caught himself a pace short. Madara looked over one plated shoulder.
 
-"Cowardice would be staying to be useful for your nerves," Madara said. Soft. Exact. "I am almost fond of your nerves. They keep my former student from climbing alone. Do not waste them chasing me into doors you cannot name."
+"Cowardice would be staying to be useful for your nerves," Madara said. Soft. Exact. "Your loud teeth keep my former student from climbing alone. They serve a purpose. Do not waste them chasing me into doors you cannot name."
 
 Naruto opened his mouth. Closed it. Opened it again.
 
-"Fond," he said. "Write that down. I want Okabe to file it."
+"Purpose," he said. "Write that down. I want Okabe to file it."
 
 Madara's mouth tipped once more. Then he walked.
 
-Naruto stayed planted for three breaths because pride wanted a better last line and the cold stole the good ones. He settled for following. Following still counted as work.
+Naruto stayed planted for three breaths with his jaw set on a sharper parting shot, until the cold took the breath for it. He settled for following. Following still counted as work.
 
 ---
 
@@ -140,36 +152,12 @@ Naruto stopped so hard he slid a half step and windmilled once for balance. He c
 
 "Oh, come on," he said to the blank snow.
 
-He walked a slow circle around the last print. He cast sage sense out until the field's quiet mice and the distant strip smoke and Madara's absent weight all answered in their ways. He found neither a body nor a chakra trail lifting into trees. The man had been here. The man was not here. The road had opened under one foot and shut behind it.
+He walked a slow circle around the last print. He cast sage sense wide once. Field mice. Far chimney smoke from the land. Beyond the final heel mark, nothing breathed and nothing lifted into the trees.
+
+He cupped his hands around his mouth anyway. "Come back when it pulls," he shouted. "That's the deal. You heard it."
+
+The field gave him wind and nothing else. Snow sifted into the older prints behind him and left the last one sharp a little longer.
 
 Naruto stood in the middle of the white with his fists loose and his mouth flat.
 
 "Door," he told the empty field. "You stepped through a door."
-
-Wind filled the edges of the older prints behind him and left the last one sharp a little longer, a single fact the snow had not yet decided to erase.
-
-Naruto turned once toward the strip's faint smoke, then once toward the pine line, then back to the blank ahead of the final heel mark.
-
-He cupped his hands around his mouth anyway, because some sentences needed air even when the listener had already left the world.
-
-"Come back when it pulls," he shouted. "That is the deal. I said it. You heard it. Do not make me invent a worse one."
-
-The field gave him wind and nothing else.
-
-He waited until his ears hurt and the fox under his skin settled from hunt into watch. Then he started the long walk south, alone, leaving his own tracks beside Madara's until Madara's stopped and his kept going, a loud trail for a quiet country.
-
-Halfway to the ridge he stopped and mapped the blank again with sage sense, slower, meaner, hoping for a trick. The field gave him mice, wind, and the thin memory of a deep well that had already gone elsewhere. He kicked snow into the last print and watched the heel fill. Fact stayed fact under the fill.
-
-At the ridge crest he looked back once.
-
-The field stayed empty. The last print was already softening. Somewhere under that white, or past it, a door had closed on an elder who had almost been kind about a promise and then refused to be found.
-
-Naruto spat snowmelt, wiped his mouth, and kept walking toward soup, toward Sasuke's pad, toward a yard that still had to pretend the sky was only weather.
-
-On the south face he met his own outbound tracks and stepped in them for a while because the crust was kinder there. Pine scent rode the cold. His wrap had ice in the wool. He laughed once at himself, short, and the sound went nowhere useful.
-
-When the strip's smoke returned as a gray thread, he slowed. He would tell Sasuke the debt was noted. He would tell Kakashi the door existed. He would tell Kenzō nothing that made the heir open a fist. The rest of the yard would get a shrug and a request for soup.
-
-He paused at the last alder before the chalk and looked north one final time.
-
-Behind him the tracks ended in the middle of a field, as if he stepped through a door.

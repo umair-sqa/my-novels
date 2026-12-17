@@ -12,7 +12,7 @@ Ink. Dust. Polish. The room still held the ghost of those soft yeses and lean no
 
 He stayed loose in the seat and kept his facts harder than the ice outside.
 
-"Five houses taken," he said when Minato nodded. "Two hundred and six branded freed and waiting on the land's cutter. Five wells empty. Every host Kage sealed their shaft on sight. Land readers confirmed brand script in every palm counted."
+"Five houses taken," he said when Minato nodded. "Two hundred and six branded freed and waiting on the land's cutter. Five shafts standing bare. Every host Kage sealed theirs on sight. Land readers confirmed brand script in every palm counted."
 
 A tower clerk wrote as he spoke. Homura already had a twin sheet open, pen poised for the part he would hate.
 
@@ -40,7 +40,11 @@ Shun's notes sat in the margin, clerk-clean. Thirty-eight branded on Water groun
 
 Lightning came next, Darui's lazy ink hiding a hard sweep. Mine trail house. Quiet until it was not. Karin had ridden that column and written brand pathways with her usual lack of patience for poetry. Forty-four branded. Well empty. Tar again. A joke in the margin about coffee that Shikamaru left alone because morale was not his department and still kept people moving.
 
-Earth's packet arrived loud even on paper. Kurotsuchi's tallies shouted. Quarry house broken. Guards folded. Thirty-nine branded pulled from pens cut into rock. Well empty, of course. Yamato's wood had pinned a crawl that led nowhere useful after the fact. Sai's bird sketches of the Fire house sat clipped behind Earth by accident of courier timing, Root cedar and a stamped order already known on the strip.
+Earth's packet arrived loud even on paper. Kurotsuchi's tallies shouted. Quarry house broken. Guards folded. Thirty-nine branded pulled from pens cut into rock. Under the quarry's new circle Kurotsuchi had copied fresh scratches in the stone: *Mother counts.*
+
+Homura leaned forward at the two words. "A second house mother."
+
+"Or the first one's open tally," Shikamaru said. He tucked Kurotsuchi's rubbing into the active folder to carry into next year's inquiry. Sai's bird sketches of the Fire house sat clipped behind Earth by accident of courier timing, Root cedar and a stamped order already known on the strip.
 
 Shikamaru set Fire last because Fire still made Homura sit forward.
 
@@ -50,7 +54,7 @@ Homura's pen scratched. "Root's corpse still writes us problems."
 
 "Root's corpse left a well that matches the other four," Shikamaru said. "That is the problem on this table. History can wait its turn in the archive."
 
-He let the five empty wells sit in the room's air until even the gift-men stopped shuffling.
+He let the five bare shafts sit in the room's air until even the gift-men stopped shuffling.
 
 Minato's gaze moved from Wind to Fire and back once. He did not smile. He rarely did when holes matched across borders.
 
@@ -66,7 +70,7 @@ He wrote the number large on a clean slate and propped it where the curve of adv
 
 Koharu's finger tapped once. "And the wells."
 
-"Sealed. Watched. Empty of bodies and full of the same absence," Shikamaru said. "Five countries, five holes, one habit of leaving through the floor."
+"Sealed. Watched. Cleared of bodies and marked by the same exit," Shikamaru said. "Five countries, five holes, one habit of leaving through the floor."
 
 An advisor from the grain desks cleared his throat. "If the absence is Zetsu, say so."
 
@@ -78,7 +82,7 @@ Homura turned a page. "Then what remains besides waiting on an Uchiha's blood bu
 
 "Paper," Shikamaru said.
 
-He opened the second sleeve of each packet and laid the house rolls out in a fan. Wind roll. Water roll. Lightning. Earth. Fire. Buyer columns. Child tallies. Ferry windows. Duty marks. Okabe would have loved the handwriting and hated the gaps.
+He opened the second sleeve of each packet and laid the house rolls out in a fan. Wind roll. Water roll. Lightning. Earth. Fire. Buyer columns. Child tallies. Ferry windows. Duty marks. Okabe would have praised the handwriting and circled every gap.
 
 Every roll missed a page in the same place.
 
@@ -122,7 +126,7 @@ Silence took the polished wood and sat down.
 
 Homura's pen stopped. "Then it is new."
 
-"Or old enough that every honest registry forgot it on purpose," Shikamaru said. "Either way, five empty wells and one shared ghost stamp. The sweeps closed the houses. They did not close the story."
+"Or old enough that every honest registry forgot it on purpose," Shikamaru said. "Either way, five stripped shafts and one shared ghost stamp. The sweeps closed the houses. They did not close the story."
 
 Minato looked at the mark a long breath. "Distribute the tracing to the land as well. Kirie reads buyer hands. Okabe files what survives contact with her."
 
@@ -148,7 +152,7 @@ Minato's mouth moved a hair. Homura's stayed flat.
 
 Shikamaru left the slate number up when he stood. Two hundred and six. Waiting. He did not add a seventh word about moons or heirs or anything the strip had not put in ink.
 
-"Session's totals stand," he said. "Houses down. Wells empty. Mark unknown. Cutter follows when the land calls."
+"Session's totals stand," he said. "Houses down. Shafts cleared. Mark unknown. Cutter follows when the land calls."
 
 Minato nodded. Chairs scraped. The tower returned to wool and ink and winter drip from the eaves.
 

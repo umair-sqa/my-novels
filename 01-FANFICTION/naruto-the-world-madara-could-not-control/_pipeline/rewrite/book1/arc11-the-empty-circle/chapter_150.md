@@ -92,7 +92,7 @@ Above the collar, on the underside of the slab's rim where only a person at the 
 
 Kirie knelt at the rim with her good hand braced and her scarred palm open toward the dark.
 
-"Empty of living in my range," she said. "Wrist threads still run north through the terraces. They skip this shaft."
+"Nothing living waits inside my range," she said. "Wrist threads still run north through the terraces. They skip this shaft."
 
 Kurotsuchi spat chalk again. "House that points away from its own throat. Cute."
 
@@ -116,7 +116,7 @@ Kurotsuchi stood under it with her jaw set and her hands loose.
 
 Kirie's good fingers traced the air under the carved ring without touching. "Same hitch grammar as the brands. Emptier. Louder somehow."
 
-Dust filmed the boards. Empty hooks lined the wall. A grate farther in opened on a crawl. Kurotsuchi's earth pushed in, tasted grit, and met a plugged fall older than the pitch.
+Dust filmed the stripped boards. Nothing hung from the wall hooks. A grate farther in opened on a crawl. Kurotsuchi's earth pushed in, tasted grit, and met a plugged fall older than the pitch.
 
 "They went down and kept going," Kirie said. "Or the shaft took them."
 
@@ -158,7 +158,7 @@ Kirie rinsed dust from her temples with a wet rag and let the sensing fade. Ordi
 
 She walked the yard rim once more. Chalk. Tar. Lime. The slab on its side, pulled too late. Earth whispered along the rim and tasted descent only.
 
-Kurotsuchi halted at the open mouth and pressed her palm to the black rock beside the carved circle. Cold. Empty. Pitch soft under her fingers.
+Kurotsuchi halted at the open mouth and pressed her palm to the black rock beside the carved circle. Cold stone. Hollow air. Pitch soft under her fingers.
 
 Kirie stood with her at the rim. Dust from the noon cut drifted across the new carving and stuck in the grooves.
 

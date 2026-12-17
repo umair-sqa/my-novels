@@ -50,7 +50,7 @@ Mei let the mist thicken until the adults' eyes watered. She kept the children c
 
 "Knees," she told the adults, still smiling. "Now."
 
-One reached for a kunai. Mei answered with a ribbon of lava that sealed the blade to the rock in a hiss of steam and left the man's fingers blistered only where pride had been slow. The kunai stayed. The man went to his knees. The other two followed.
+One reached for a kunai. Mei answered with a ribbon of lava that sealed the blade to the rock in a hiss of steam and left the man's fingers blistered where his knuckles stayed locked around the hilt. The kunai stayed. The man went to his knees. The other two followed.
 
 Kanoe watched without blinking. "The tall one sold for Mist silver last spring. The woman hummed the quay quiet on my packets. The short one kept the lamp."
 
@@ -155,5 +155,9 @@ Shun's charcoal fingers smeared the thwart. "From the strip."
 "From the land," Mei said, still pleasant. "Missing from every roll that should have closed."
 
 Kanoe's chains shifted. "I carried salt. I left that name off my table. She kept some pages away on purpose."
+
+Shun pulled his clean pad from his belt and copied the line, the date and the ferry window onto the top sheet. He pressed his charcoal thumb beside it.
+
+"That one's mine," Shun said, voice flat. "I carry the copy to Okabe and Kirie, and I walk every quay roll until that name has a face."
 
 Mei pinned the page flat to the thwart with two fingers so spray could not take the Matron's mild hand, listing a child from the land who was never found.

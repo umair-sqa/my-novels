@@ -28,7 +28,7 @@ Naruto knocked on the rail with two knuckles.
 
 No answer.
 
-From the clinic lane, Karin yelled that if he burned the miso she would sense it and hate him personally. Naruto gave the lane a thumbs up she could not see and kept his body angled toward the quiet.
+From the clinic lane, Karin yelled that if he burned the miso she would sense it and throw the ladle straight at his skull. Naruto gave the lane a thumbs up she could not see and kept his body angled toward the quiet.
 
 Haruka came out with one hand on the doorframe and the empty cup hooked on her fingers. She tipped her face toward the tray steam and toward the empty rail.
 
@@ -156,7 +156,7 @@ Shun drifted past with his sensing pulled soft and gave the tray a clerk's clean
 
 Naruto sat in the dirt with his back against the alder and kept the noise lower: soft talk about fish bones, about the sealed well holding, about how Kakashi still tracked exits first and people second. Hotaru listened. Haruka listened. Once Hotaru's shoulder tipped toward Haruka's warmth and tipped away again.
 
-He told one more story, quieter, about a festival stall in Konoha that sold burnt sugar and how he had once traded a whole mission payment for three sticks and regretted none of it. Hotaru cracked a seed in the middle of the regret and ate it. Haruka's mouth tipped at the sound.
+He told one more story, quieter, about a festival stall in Konoha that sold burnt sugar and how he had once traded a whole mission payment for three sticks and still grinned about it. Hotaru cracked a seed right as he mimed sticky fingers, and ate it. Haruka's mouth tipped at the sound.
 
 Akane watched from the porch without coming down. Correctness as a guard post. Ren counted heads from the doorway and kept the number to himself.
 

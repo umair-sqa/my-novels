@@ -142,7 +142,7 @@ Between sets Akane brought Haruka water and left their matched fingers on the la
 
 "Reporting," Ren said. "You like reports."
 
-Haruka's chin turned toward the annex a fraction. "Let him hate the pieces. Pieces still add."
+Haruka's chin turned toward the annex a fraction. "Let him grind his teeth at the pieces. Pieces still add."
 
 Akane filed that without answering. Filing stayed safer than agreeing where anyone could hear.
 
@@ -180,6 +180,14 @@ Akane cleaned the tine with a rag anyway, though it was already clean. Work for 
 
 She thought of the road in September, of the cup Kushina had pressed into Haruka's fingers, of "Strangers. Same hands." spoken soft enough for dirt and dust. The yard today had put those hands on the same chalk. Matching still was not the same as knowing. Knowing could wait for more mornings like this one.
 
+Akane stopped the rag on the tine. "You said spring."
+
+Haruka turned her face toward the lamp heat. "I still say spring. Frost has barely touched the porch."
+
+"You remember what I asked."
+
+"I remember every line I push past winter," Haruka said. "Keep your heel planted. Spring will bring the rest."
+
 "Tomorrow," Akane said. "You sit the stool again. You speak when feet lie. You stay quiet when you only want to prove you can."
 
 "Bargain," Haruka said. "Accepted."
@@ -210,6 +218,6 @@ Another seed shell ticked, softer, and the porch went still again.
 
 Akane set the fork down parallel to the table edge. She poured a little water into the porch cup from the kettle, steam ghosting under the shutter, and left the rest of the night to the girl who would leave before dawn and the mother who would hear every board.
 
-"Sleep," Akane told the dark square, quiet enough that it could be an order or a hope. "The latch stays."
+"Sleep," Akane told the dark square, quiet enough that her voice barely cleared the shutter. "The latch stays."
 
 Haruka's breath evened. On the porch, after a long minute, cloth settled against wood.

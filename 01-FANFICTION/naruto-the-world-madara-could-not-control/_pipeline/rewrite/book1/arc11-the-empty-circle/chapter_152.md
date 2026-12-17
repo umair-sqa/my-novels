@@ -194,7 +194,7 @@ They walked the yard as the light went copper.
 
 Haruka kept Akane's sleeve between her fingers for the first stretch, then let go when the packed dirt became a map of trough, alder root, and the long-house corner post. Ren trailed them and named hazards once each, then shut up when Akane told him the land had no use for a tour guide.
 
-"Clinic annex to your right," Ren said anyway. "Founder still wraps his eyes some mornings. Sight comes back in pieces. He hates pieces."
+"Clinic annex to your right," Ren said anyway. "Founder still wraps his eyes some mornings. Sight comes back in pieces. He swears at the pieces."
 
 "Ren," Akane said.
 

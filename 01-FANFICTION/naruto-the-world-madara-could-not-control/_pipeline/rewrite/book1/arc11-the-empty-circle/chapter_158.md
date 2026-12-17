@@ -112,11 +112,23 @@ Kakashi drifted past the chalk with both plain eyes on the exits, then on Madara
 
 He moved on. Kenzō kept the rock. Black itched along the forearms in the old way and subsided when he refused it thickness. The upward ring stayed a thin held wire under the shut fingers. Snow gathered on the spear butt and he knocked it clear with his left knuckles.
 
-Near last light Naruto returned from the clinic lane with a bowl he claimed was soup and a trail of wet footprints that wrote his whole route across the yard. Sasuke walked beside him, quieter, eyes on faces, left pad warm in the fist again after a short reading of a waiting palm that still had to wait longer.
+Near last light Kenzō saw Naruto, Hinata and Okabe gather on the clinic step with a ferryman from the annex room. Sasuke sat on a low stool with both eyes bare to the snow light.
 
-"Tomorrow," Sasuke said to nobody, meaning the cutter list and the eyes' budget both.
+Hinata lifted the man's branded wrist and stepped back. Her eyes could trace the north tether. Only Sasuke's could cut it.
 
-"Tomorrow," Naruto echoed, louder, meaning food and rest and the same list.
+Sasuke fixed both eyes on the shallow ring. Red flared under the lids and the rings locked. One sharp blink, a sound like snapping twine, and the dull hum died. The white mark slackened into a flat, pale scar.
+
+Blood broke from Sasuke's left lid in the same breath. His right eye squeezed shut, and the stool scraped backward as Naruto caught his elbow.
+
+"Gone to smear," Sasuke said through his teeth, palm clamped across his face. "Both sides."
+
+Hinata already had clean linen. She wrapped his eyes while the ferryman stared at his quiet wrist and bowed twice. "A night under cloth before the right clears," she said. "Days before the left stops blurring. Every cut costs that."
+
+Okabe dipped his brush. "One cut. Two hundred and five left. Give me a schedule for the book."
+
+"Two or three a month while the sight holds," Sasuke said from behind the cloth. "More only when Sakura clears it."
+
+"Years, then," Naruto said, quieter than usual, and steered him toward soup. "We pace it."
 
 Kenzō left them the lane. Heirs who borrowed cutter talk lost the rock's shape. He watched the guest shutter once more as dusk blue settled into the snow. Pressure still lived behind that wood: deep well, husk quiet, the elder who had come south when the husk dreamed loud and who slept on strip linen without asking leave of calendars.
 

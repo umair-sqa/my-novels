@@ -1,4 +1,4 @@
-# Chapter 160: Kaito
+# Chapter 160: The Collection
 
 *Kōgetsu, then far underground. Midwinter, year three.*
 
@@ -108,7 +108,7 @@ Kaito took first watch on the annex latch after bowls because Akane asked with a
 
 He slept that night on his right side, left hand tucked under the blanket edge, spur hidden, breath even. The land held. The waiting brands hummed north in their rooms. The guest room stayed empty. Midwinter kept its own counsel.
 
-Once in the dark he woke when the spur caught the blanket thread. He freed it with care, pressed the point flat under skin again, and listened to Natsu's caps click once in sleep. Outside, snow settled on the eaves with a sound too soft for almost anyone. Kaito catalogued it and closed his eyes.
+Once in the dark he woke when the spur caught the blanket thread. He freed it with care, pressed the point flat under skin again, and listened to Natsu's caps click once in sleep. Outside, snow settled on the eaves with a sound too soft for almost anyone. Kaito cataloged it and closed his eyes.
 
 Before dawn he would split again. Before noon he would haul again. Before dusk he would hide the grind again. Midwinter on the land asked for that rhythm and paid in rice, rag, and a sleeve long enough to keep secrets.
 

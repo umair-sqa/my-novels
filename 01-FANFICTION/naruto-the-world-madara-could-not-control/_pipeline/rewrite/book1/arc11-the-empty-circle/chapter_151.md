@@ -6,7 +6,7 @@
 
 Sai found the door by the ink, and Yamato found the lie under it by the wood.
 
-They had left Konoha at gray dawn with Shikamaru's blank square folded in Sai's vest and a short list of places Kanoe had refused to name. Kakashi had given them the old Root maps with half the labels burned out. Sai had smiled at the burns. Root loved fire when paper became inconvenient.
+They had left Konoha at gray dawn with Shikamaru's blank square folded in Sai's vest and a short list of places Kanoe had refused to name. Kakashi had given them the old Root maps with half the labels burned out. Sai had smiled at the burns. Root reached for fire whenever paper became inconvenient.
 
 The post sat inside Fire's own borders, past a cedar belt the village maps still called training scrub. Brush had grown over the path. Birds had nested in the eaves. The air smelled of wet leaves, old oil, and the faint mineral cold Sai associated with sealed basements.
 
@@ -14,7 +14,7 @@ Yamato set his palm on the outer frame and listened through the grain. "False wa
 
 Sai's brush was already wet. An ink bird lifted from the page and slipped through a crack above the lintel. Another followed. A third perched on Yamato's shoulder and waited with paper patience.
 
-"Two living above," Sai said after the first bird returned. "Four below. Brands on five. One clean. North braid. Files in a cabinet that smells of wax and starch ink."
+"Three living above," Sai said after the first bird returned. "Four below. Brands on six. One clean. North braid. Files in a cabinet that smells of wax and starch ink."
 
 Yamato's mouth tipped. "Starch ink is not a scent."
 
@@ -120,7 +120,7 @@ One of the bound clerks made a sound behind the ink. Sai tipped his head toward 
 
 "You will answer tower questions," Sai said. "You will keep breathing. You will not invent a fire in this room. Ink remembers better than smoke."
 
-He sent a second bird up the shaft with a tube that named the post, the well, the marked count, and one line Shikamaru would hate and need: *Haruka sale order found, Root stamped.*
+He sent a second bird up the shaft with a tube that named the post, the well, the marked count, and one line sure to lock Shikamaru's jaw before he filed it: *Haruka sale order found, Root stamped.*
 
 Before they climbed, Sai had Yamato mark the floor square with Leaf chalk and land charcoal both. Later teams would find Leaf chalk already claiming the floor square. Charcoal stuck to Yamato's palm. He wiped it on his trousers and left a dark streak without cleaning it.
 

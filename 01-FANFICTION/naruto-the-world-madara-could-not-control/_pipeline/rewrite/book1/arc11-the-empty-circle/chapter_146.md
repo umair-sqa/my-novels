@@ -4,7 +4,7 @@
 
 ---
 
-Shikamaru set Kanoe's clean sheet on the council table before the chairs filled and weighted the corners with four tea cups gone cold.
+Early on a clear September morning in Konoha's council room, Shikamaru set Kanoe's clean sheet on the table before the chairs filled and weighted the corners with four tea cups gone cold.
 
 Ink. Dust. Polish. The five house names sat in Okabe's small hand. Fire still a blank square. Wind and Water and Lightning and Earth written hard enough to score the fiber.
 
@@ -22,7 +22,7 @@ Shikamaru brushed grit from a corner he had already cleaned and let the room sme
 
 ---
 
-Homura stood first, as expected.
+Midmorning light came through the slats and lay in bars across the table. Homura stood first, as expected.
 
 "Four named doors on foreign ground," Homura said. "One unnamed door on Fire ground that a salt woman refused to put in ink. I move Leaf keep its own tools at home and leave Wind's caravanserai to Wind. We are not the world's clerks."
 
@@ -72,7 +72,7 @@ He turned a second sheet. Assignments in dry ink. Hinata for Wind with Gaara's c
 
 ---
 
-Debate ate the seventeenth and spilled into the eighteenth.
+Debate ate the seventeenth under low gray clouds and spilled into the eighteenth.
 
 Homura filed three objections before noon of the seventeenth and two more after tea. He called foreign readers a leak. He called waiting for Sasuke's sight a delay dressed as mercy. He called five simultaneous sweeps a circus that would wake every Count clerk still breathing.
 
@@ -116,7 +116,7 @@ Evening of the eighteenth he copied Okabe's house sheet once more for the tower 
 
 ---
 
-The nineteenth went to riders and ink.
+The nineteenth dawned cool and dry and went to riders and ink.
 
 Shikamaru wrote five packets in the same dry hand Okabe favored. Wind: caravanserai on the salt road, wrist brands, dry well under courtyard stone. Water: sea caves, tide marks, children waiting for sail. Lightning: mine, sleepwalkers' hum, deepest shaft. Earth: quarry, new well, new circle. Fire: blank square, hunt deferred to Leaf tools after the first four moved.
 
@@ -134,7 +134,7 @@ Hinata came up from the land on the twentieth with a travel pack and the Byakuga
 
 Karin argued for two doors at once and lost. Shikamaru put her on Lightning's road with a date still blank and told her to pack for dust and shaft air. She cursed once, short, and went to steal bandages from the tower medic store.
 
-Naruto's toad scrap landed at noon on the twentieth. Sasuke still under linen. Sakura still saying weeks. Kenzō's fist still shut. Matron still pleading nothing. Shikamaru filed the scrap under *strip holds* and skipped the part about noodles.
+Naruto's toad scrap landed at noon on the twentieth. Sasuke still under linen. Sakura still saying weeks. Kenzō's fist still shut. Matron found guilty and held in iron. Shikamaru filed the scrap under *strip holds* and skipped the part about noodles.
 
 On the twenty-first he walked the packets to the hawk sill himself. Wind went first. Water second. Lightning and Earth after. Fire stayed on his desk under a weight, blank and honest.
 
