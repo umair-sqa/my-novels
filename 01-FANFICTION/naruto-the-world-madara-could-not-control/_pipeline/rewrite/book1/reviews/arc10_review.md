@@ -42,7 +42,7 @@ Fix: wild thrusts; knuckles cut to two (strike + lingering light); ending "It sh
 ### 134 The Case (Shikamaru)
 Works: clause stacked against Homura; Kushina cracks a soft yes in the corridor; rider ordered north with a pen.
 Fails: "packet Homura would hate"; travel mood after the send.
-Fix: would tear; end on Homura's order and the horse turning for the north gate. PASS, 2089 words.
+Fix: would tear; end on Homura's order and the rider's nod. PASS, 2089 words.
 
 ### 135 The Toads' Offer (Naruto)
 Works: Fukasaku's offer; toads cannot take Sasuke; Naruto stays; left eye dark after a distant thread.
