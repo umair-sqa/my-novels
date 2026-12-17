@@ -20,7 +20,7 @@ The Council sat on the fourteenth to talk about the sky.
 
 Every chair was taken.
 
-Snow had been falling since dawn and the light through the high windows was white and flat, and the rings stood in their bays down the length of the hall below with snow blown in across the floor in front of the eleventh. The eleventh frame was still bent. Masu had come to look at it twice and gone away shaking his head.
+Snow had been falling since dawn and the light through the high windows was white and flat, and the rings stood in their bays down the length of the hall below with snow blown in across the floor in front of the eleventh. The eleventh frame was still bent. Masu had come to look at it twice and gone away shaking her head.
 
 Shikamaru sat in his usual place at the head. He began with Okabe.
 

@@ -4,7 +4,7 @@
 
 The new frame in the tenth bay was still warm from Masu's forge when Shun came down the stairs, and he could feel it before he saw it, a faint even hum in the seal steel.
 
-Masu was polishing the last join with a rag. He nodded to Shun and went on polishing.
+Masu was polishing the last join with a rag. She nodded to Shun and went on polishing.
 
 The rest of them were already there. Akane waited below the ring, arms crossed, reading the slate in Sasuke's hand upside down. Ren and Hotaru sat on a crate, shoulder to shoulder, as they had sat on crates since they were eight. Mina and Daichi were checking straps.
 

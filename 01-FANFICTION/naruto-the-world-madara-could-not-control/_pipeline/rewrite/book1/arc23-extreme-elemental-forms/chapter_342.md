@@ -34,13 +34,13 @@ Kakashi lay there and counted his own heart until the window went from gray to w
 
 ---
 
-The ninth bay smelled of wet stone and the cold metal of the frame. Masu was there before any of them, crouched at the foot of the ring with a lamp, running his thumb along the seams of the seal steel as a groom runs a hand down a horse's leg.
+The ninth bay smelled of wet stone and the cold metal of the frame. Masu was there before any of them, crouched at the foot of the ring with a lamp, running her thumb along the seams of the seal steel as a groom runs a hand down a horse's leg.
 
-"Held all night," he said, without looking up. "Took two strikes from the far side about an hour after you came back. I felt them through the floor."
+"Held all night," she said, without looking up. "Took two strikes from the far side about an hour after you came back. I felt them through the floor."
 
 "The Eel?"
 
-"Something big." Masu sat back on his heels. "The frame's good for a lot more than that. The posts on the shelf, I can't speak for."
+"Something big." Masu sat back on her heels. "The frame's good for a lot more than that. The posts on the shelf, I can't speak for."
 
 Sasuke came down the stairs with Hikaru behind him. He wore the plain gray he always wore through a ring, with nothing in his hands. Hikaru carried rope coiled on her shoulder, and her jaw set, and her eyes went once to Kakashi's chest and away.
 
