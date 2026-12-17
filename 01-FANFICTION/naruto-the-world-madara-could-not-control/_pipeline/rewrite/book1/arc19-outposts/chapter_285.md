@@ -16,7 +16,7 @@ From up here you could see all of it. The two gray banks of the dead, waist-high
 
 He was quiet. Then he crouched, and put his palm flat on the red dust between his boots, and shut his eyes.
 
-She watched his face. She had seen it do a great many things in four years: grin, scowl, go red, go blank with sleep at the Council table. She had never watched it go gray from the mouth outward.
+She watched his face. She had seen it do a great many things in the years she had known him: grin, scowl, go red, go blank with sleep at the Council table. She had never watched it go gray from the mouth outward.
 
 He took his hand off the ground and stood up.
 

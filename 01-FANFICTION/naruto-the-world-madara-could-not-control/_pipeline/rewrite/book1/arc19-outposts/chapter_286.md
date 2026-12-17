@@ -148,7 +148,7 @@ It was a column of figures, long, in Okabe's small upright hand. Stone's licence
 
 Masu said nothing.
 
-"That's more than the land made in the whole of last year." He closed the ledger and sat holding it on his knee. "Four years ago I was counting our sacks of rice by hand to see if we'd last till spring."
+"That's more than the land made in the whole of last year." He closed the ledger and sat holding it on his knee. "When we came here, I was counting our sacks of rice by hand to see if we'd last till spring."
 
 He looked out at the drill yard, where the evening light lay gold on the three gate cradles and their humming rings.
 
