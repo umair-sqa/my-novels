@@ -76,7 +76,7 @@ Karin looked at her for a long time over the bowl, behind her glasses. Then she 
 
 ---
 
-Hinata came on the seventeenth, with two of her cousins, a quiet young man called Tokuma and a woman of about forty whose name was Sachi and who had worked in the Leaf hospital since she was fifteen.
+Hinata came on the seventeenth, with two of her cousins, a quiet young man called Tokuma and a woman of about forty whose name was Ayame and who had worked in the Leaf hospital since she was fifteen.
 
 They sat in the third ring through a whole night with their eyes open and the veins standing out at their temples, watching Karin light twenty farmers from Fire Country one at a time.
 
@@ -84,23 +84,23 @@ Tane sat with them, with the green book. Toward two in the morning the cold got 
 
 Nobody spoke much. When Karin finished with each farmer she would lean back on her heels and breathe, and wipe her palms on her coat, and say "Next," and the next one would come and lie down on the stone.
 
-At four in the morning Sachi said, very quietly, "I can see where she opens it."
+At four in the morning Ayame said, very quietly, "I can see where she opens it."
 
 "Can you do it?" said Tane.
 
-"No." Sachi blinked hard; staring had made her eyes run. "I can only see where."
+"No." Ayame blinked hard; staring had made her eyes run. "I can only see where."
 
-Tane wrote it down. *17 Feb, third ring. Hyūga Sachi can see the place.* She underlined *see.* She thought about it all the next day, while she checked hands and wrote names and turned away a man who'd come drunk and a girl who was plainly fourteen and said she was nineteen.
+Tane wrote it down. *17 Feb, third ring. Hyūga Ayame can see the place.* She underlined *see.* She thought about it all the next day, while she checked hands and wrote names and turned away a man who'd come drunk and a girl who was plainly fourteen and said she was nineteen.
 
-On the twenty-first, Sachi lit one.
+On the twenty-first, Ayame lit one.
 
 It was a Leaf baker, a cheerful round woman who had volunteered because she said somebody had to be first at things.
 
-Karin had her hand over Sachi's hand the whole way through, and Naruto stood behind both of them with gold low around his fingers in case it went wrong, and Tane knelt in the snow on the other side with the pulse at the baker's wrist under two fingers.
+Karin had her hand over Ayame's hand the whole way through, and Naruto stood behind both of them with gold low around his fingers in case it went wrong, and Tane knelt in the snow on the other side with the pulse at the baker's wrist under two fingers.
 
 It didn't go wrong. It took nearly an hour, five times as long as Karin.
 
-At the end of it Sachi sat down hard on the rim of the ring and pressed both palms over her eyes. The baker sat with her palms turned up in her lap and stared at them.
+At the end of it Ayame sat down hard on the rim of the ring and pressed both palms over her eyes. The baker sat with her palms turned up in her lap and stared at them.
 
 "Oh," said the baker. "Oh, it's warm."
 
@@ -116,7 +116,7 @@ He sat the whole of the nineteenth in the second ring with Naruto's hand on his 
 
 "Tomorrow, sure," said Naruto, and then caught Tane's eye and corrected himself. "In a month. If Tane says."
 
-Tane wrote it down. *Gorō, Cloud, 38. Did not take. Network sound. Reason unknown.* She had written *reason unknown* eleven times since November. She wrote it the same size every time.
+Tane wrote it down. *Tetsuo, Cloud, 38. Did not take. Network sound. Reason unknown.* She had written *reason unknown* eleven times since November. She wrote it the same size every time.
 
 That afternoon Naruto came back from the dead world gray to the shins, a sheaf in his fist. He laid it down on her table on top of the green book without a word.
 
