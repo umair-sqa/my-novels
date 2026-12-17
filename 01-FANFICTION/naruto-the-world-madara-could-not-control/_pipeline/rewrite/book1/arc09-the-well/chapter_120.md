@@ -120,7 +120,7 @@ Sasuke's eyes cut sideways. "Fox talking?"
 
 "Fox complaining. Same difference."
 
-Below them Toma had gotten Kirie behind a low wall. Kirie's branded hand was open against her ribs, fingers twitching toward the shaft. Toma held her wrist with both of his and spoke into her hair, too low to hear. Kirie's face stayed calm. Her feet kept trying to point at the black shape anyway.
+Below them Toma had gotten Kirie behind a low wall. Kirie's branded hand was open against her ribs, fingers twitching toward the shaft. Toma held her wrist with both of his and spoke into her hair, too low to hear. Kirie's shoulders stayed level, mouth soft, eyes empty of the fight her feet were still making. Her sandals kept turning toward the black shape anyway.
 
 Naruto's chest went tight. "Kirie. Eyes on Toma. Stay put."
 

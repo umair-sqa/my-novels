@@ -14,9 +14,9 @@ Naruto landed beside him in a flare of gold. "I heard you the first three times 
 
 "Then keep up."
 
-An elder in a dark coat raised both ink-stained hands and the walked guards tightened into a crescent. Thread pulled their limbs. Their eyes held winter and nothing else. Behind them ordinary branded folk pressed flat to walls, palms hidden, mouths shut. Lamp children on the next shelf locked poles to stone and watched with faces too calm for the noise.
+An elder in a dark coat raised both ink-stained hands and the walked guards tightened into a crescent. Thread pulled their limbs. Their eyes held winter and nothing else. Behind them ordinary branded folk pressed flat to walls, palms hidden, mouths shut. Lamp children on the next shelf locked poles to stone and watched with still faces and unmoving mouths.
 
-The calm sat wrong on his skin. He put his blade through a second guard's knee.
+That stillness sat wrong on his skin. He put his blade through a second guard's knee.
 
 The Matron's voice carried from a doorway. "Hold the rim. Hold the guests. The Voice is still speaking."
 
@@ -182,6 +182,4 @@ Black body poured into the stone floor of the rim terrace, rock opening a throat
 
 Sasuke dropped toward the seal already forming. Madara landed beside him without sound, palm flat on the rock. Lamp children held their poles. Haruka's head snapped toward the fading scrape of covers on stone.
 
-The rock closed like a healed cut. Madara lifted his palm and looked at the smooth place where the floor had been open.
-
-"Gone down," he said. "With every name in it."
+The rock closed like a healed cut over tar and ledger both, smooth again under Madara's palm, under Sasuke's useless blade tip, under the thin frost already trying to hide the scorched circle.
