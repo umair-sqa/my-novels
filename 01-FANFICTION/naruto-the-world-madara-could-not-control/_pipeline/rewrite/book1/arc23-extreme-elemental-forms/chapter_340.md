@@ -54,7 +54,7 @@ Hikaru, from the Cloud intake, a tall girl who had come through her Kindling in 
 
 Toki came last.
 
-He came in at a run, as he came everywhere, and stopped at the bay with his breath smoking. He was sixteen now, and as tall as Sasuke had been at sixteen, all knees and elbows, with Cloud's fair hair cut short.
+He came in at a run, as he came everywhere, and stopped at the bay with his breath smoking. He had been Cloud's inspector on the land since its first year and its envoy for three, a lean man with gray coming in at the edges of Cloud's fair hair, and he still moved like someone half his age.
 
 He had his pack on one shoulder. He had his right hand in his coat pocket.
 
@@ -64,9 +64,9 @@ He had his pack on one shoulder. He had his right hand in his coat pocket.
 
 "I write slow." Toki grinned. It went a little crooked.
 
-Kakashi's gaze went to the boy's pocket and then to Sasuke, a short flat glance, and he said nothing. Sasuke had seen it too. Toki had kept that hand in his pocket at supper the night before, and at the Council's reading of the slate, and on the stairs. He wrote his reports left-handed now, Okabe said, slowly, and they came out short.
+Kakashi's gaze went to Toki's pocket and then to Sasuke, a short flat glance, and he said nothing. Sasuke had seen it too. Toki had kept that hand in his pocket at supper the night before, and at the Council's reading of the slate, and on the stairs. He wrote his reports left-handed now, Okabe said, slowly, and they came out short.
 
-A boy of sixteen was allowed a secret. Sasuke had kept bigger ones at that age, and worse ones. He would ask when they were home.
+A man who had inspected the land for thirteen years was allowed one secret. Sasuke had kept bigger ones, and worse ones. He would ask when they were home.
 
 He turned to the ring and opened his left eye.
 
@@ -144,7 +144,7 @@ Then he saw what they were packed around.
 
 "Toki," he said. "Come here."
 
-The boy came. He moved quickly and lightly across the shelf, and when he stopped beside Sasuke he was breathing fast, and his right hand was still in his pocket.
+Toki came. He moved quickly and lightly across the shelf, and when he stopped beside Sasuke he was breathing fast, and his right hand was still in his pocket.
 
 "What can you feel?"
 

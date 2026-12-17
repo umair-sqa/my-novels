@@ -134,7 +134,7 @@ Toki shut his hand.
 
 ---
 
-The Eel didn't follow. Toki watched it, lying flat on the peak with Yuuto's coat bunched in his left fist so the older boy couldn't roll off the edge. It hung above the valley, coiled, its head turned toward him. The eyes held on him for a long time. Ten seconds. Twenty. Toki held his closed hand under his body, against the stone.
+The Eel didn't follow. Toki watched it, lying flat on the peak with Yuuto's coat bunched in his left fist so the young Purple couldn't roll off the edge. It hung above the valley, coiled, its head turned toward him. The eyes held on him for a long time. Ten seconds. Twenty. Toki held his closed hand under his body, against the stone.
 
 Then the head swung slowly back toward the shelf, and the tower of cloud began to sink, and the great body went down coil after coil into the deep banks, until there was nothing but storm again, and the lightning running through it.
 
