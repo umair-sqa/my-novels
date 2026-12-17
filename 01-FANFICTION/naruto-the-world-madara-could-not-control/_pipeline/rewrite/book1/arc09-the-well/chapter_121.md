@@ -182,4 +182,4 @@ Black body poured into the stone floor of the rim terrace, rock opening a throat
 
 Sasuke dropped toward the seal already forming. Madara landed beside him without sound, palm flat on the rock. Lamp children held their poles. Haruka's head snapped toward the fading scrape of covers on stone.
 
-Zetsu sank into the stone floor with the great ledger in its arms, and the floor closed.
+The black shape took the great ledger under its arms and poured into the floor, and the rock sealed shut over both.

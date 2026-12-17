@@ -6,7 +6,7 @@
 
 Madara kept his seat on the Well's rim in red armor and watched the shaft breathe cold.
 
-Black rock under his sandals. White sky over the ring. Wind came off the ice and found every seam in the plates. Below him the terraces climbed down in shelves of houses and lamp poles, and at the center the shaft went straight into dark water that smelled of wet stone and old ink.
+Black rock under his sandals. White sky over the ring. Wind came off the ice and found every seam in the plates. Below him the terraces climbed down in shelves of houses and lamp poles, and at the center the shaft went straight into dark water that reeked of damp rock and ledger glue.
 
 He had been there long enough for the cold to settle into the metal at his wrists.
 

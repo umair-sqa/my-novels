@@ -172,4 +172,4 @@ The sealed place waited, black and smooth, scorched circle almost gone under fro
 
 Toma's breath tore. His boat hook was still in the snow by the Matron. He had empty hands and the wrong distance and a girl walking herself into a closed door.
 
-Kirie walked past him toward the hole where Zetsu went down, her branded hand pulling her, her feet sliding on the stone.
+Kirie went past him toward the sealed hole, branded palm dragging her forward, heels skating wet lines on the rock.
