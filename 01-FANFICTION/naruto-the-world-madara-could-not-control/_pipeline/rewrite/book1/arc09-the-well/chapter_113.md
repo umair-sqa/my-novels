@@ -8,7 +8,7 @@ The brand in Kirie's palm woke before the sun did.
 
 It warmed under the wrap of sailcloth Toma still insisted on, a small circle counting north and up, matching the old Stair House bells that had once counted morning. She lay on her side in the tent smell of seal fat and damp wool and opened her eyes on white canvas gone blue with dawn.
 
-Outside, the ice hummed a soft held note. She knew that note. It was weather. It was the one who sleeps breathing through the plates.
+Outside, the ice held a soft note under the canvas. She knew that note. It was weather. It was the one who sleeps breathing through the plates.
 
 Toma's hook lay across the mouth of the tent. His hand was on it even in sleep, knuckles pale. When she sat up he woke at once, eyes finding her face first and her wrapped palm second.
 
@@ -70,7 +70,7 @@ That suited the Voice. She kept the suit off her face. Suit was a kind of holdin
 
 At noon they ate seal fat on hard bread in the lee of a ridge. Kirie chewed because Toma watched her chew. The fat tasted of smoke and old boats. She swallowed and set her palm flat on the ice.
 
-Under the wrap the circle hummed. Under the hum, farther, a thinner music: many small brands walking a ring.
+Under the wrap the circle hummed. Farther out, a thinner music rode the same wire: many small brands walking a ring.
 
 "Children," she said.
 
@@ -152,7 +152,7 @@ She was twelve at most, hair braided in the three twists Stair House required, l
 
 "Kirie," the girl said.
 
-Toma's boot slipped. He caught himself on the hook. Naruto's head snapped between them. Sasuke cracked his left eye wider, then shut it hard.
+Toma's boot slipped. He caught himself on the hook. Naruto's eyes jumped from girl to Kirie and back. Sasuke cracked his left eye wider, then shut it hard.
 
 Kirie halted. The hitch in her hand pulsed once, pleased. "You have my name."
 
@@ -174,7 +174,7 @@ Toma stepped in close enough that his shoulder touched Kirie's. His hand shook o
 
 "Hey," Naruto said.
 
-The girl studied Toma's face with Matron desk calm. "Southern words. Leave belongs to soft harbors."
+The girl studied Toma's face the way the Matron studied a slate. "Southern words. Leave belongs to soft harbors."
 
 She turned back to Kirie. "You came with meat and a fox and a keeper of fire. The Voice already counted them. You know that."
 
@@ -200,7 +200,7 @@ Naruto set the sledge and started the tent with his hands shaking from cold and 
 
 He packed seal fat into a tin and held it out anyway. The girl did not take it. He set it on the ice at her feet for an offering and pretended that counted.
 
-Kirie helped peg a corner. The brand hummed through the work. Around them the oval of lamps kept walking, soft boots, soft flame, small circles glowing on small hands. She knew those circles from chalk dust and whalebone pointers and mornings that began before gulls.
+Kirie helped peg a corner. The brand warmed through the work, a small heat under the wrap. Around them the oval of lamps kept walking, soft boots, soft flame, small circles on small hands. She knew those circles from chalk dust and whalebone pointers and mornings that began before gulls.
 
 Another child passed close enough that the horn pane warmed Kirie's cheek for a blink. The child's brand glowed faint.
 
@@ -218,6 +218,6 @@ His mouth twitched. "Stay there."
 
 "I am trying."
 
-The girl with the lamp had not moved. She watched them with house calm, flame painting a gold coin on her cheek. When Kirie stood and faced her again the girl tipped the pole a little, polite as a desk.
+The girl with the lamp had not moved. She watched them with a still Matron face, flame painting a gold coin on her cheek. When Kirie stood and faced her again the girl tipped the pole a little, polite as a desk.
 
 "Matron said you'd come back," the girl said. "She kept your bed."
