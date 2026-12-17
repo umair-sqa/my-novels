@@ -8,7 +8,7 @@ Masu was polishing the last join with a rag. He nodded to Shun and went on polis
 
 The rest of them were already there. Akane waited below the ring, arms crossed, reading the slate in Sasuke's hand upside down. Ren and Hotaru sat on a crate, shoulder to shoulder, as they had sat on crates since they were eight. Mina and Daichi were checking straps.
 
-Kaito stood a little apart, as he always did, with his sleeves down to his knuckles. Two Purples, Tsutomu and a broad woman named Sayo, had packs on their backs and their swords at their hips. Ryota, Sakura's medic, was counting the rolls in his bag for the third time.
+Kaito stood a little apart, as he always did, with his sleeves down to his knuckles. Two Purples, Tsutomu and a broad woman named Kiyomi, had packs on their backs and their swords at their hips. Ryota, Sakura's medic, was counting the rolls in his bag for the third time.
 
 Natsu had stayed upstairs with Okabe and the books. Somebody had to.
 
@@ -140,7 +140,7 @@ The steel went soft. Shun saw it. It drooped in the wolf's mouth like a candle i
 
 Tsutomu was left holding a hilt with a stub of glowing metal on the end of it. He threw the hilt and stepped back. His armor plates had gone dull where the wolf's breath had touched them, and as Shun watched, the edge of the plate on his shoulder sagged.
 
-Sayo pulled him back by his belt. A second wolf came in at her and Kaito was there.
+Kiyomi pulled him back by his belt. A second wolf came in at her and Kaito was there.
 
 Shun had seen Kaito's bones once before, years ago, in front of half the land, the day somebody had tried to kill him. He saw them now. They came out of Kaito's forearm through the skin with a crack, white and long and sharp, and the wolf bit down on them. They smoked. They went black at the edges. They held.
 
