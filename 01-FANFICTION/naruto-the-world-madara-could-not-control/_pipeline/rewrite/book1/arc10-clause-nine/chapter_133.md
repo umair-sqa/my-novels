@@ -14,7 +14,7 @@ His right palm stayed closed over the ring that ran up. The forty north threads 
 
 "Hold," Kenzō said. The word sat where an heir put it. Black rose a thin plate and stopped.
 
-Kakashi waited at the alder with his leaf plate crooked and three sealed kunai already gone from his pouch into places Kenzō had watched him choose: ditch post, ferry bank, granary rail. Minato's teaching still showed in how Kakashi stood, weight forward, hands loose, both ordinary eyes on feet.
+Kakashi waited at the alder with his leaf plate crooked and three sealed kunai already gone from his pouch into places Kenzō had watched him choose: ditch post, granary rail, the hollow behind the border stone. Minato's teaching still showed in how Kakashi stood, weight forward, hands loose, both ordinary eyes on feet.
 
 "You jump when a throat needs you," Kenzō said.
 

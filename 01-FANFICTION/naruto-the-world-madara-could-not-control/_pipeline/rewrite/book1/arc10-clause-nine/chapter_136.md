@@ -1,6 +1,6 @@
 # Chapter 136: Eve
 
-*The land. 31 August, year three.*
+*The land. 30 to 31 August, year three.*
 
 ---
 
@@ -34,9 +34,9 @@ Kakashi crossed the yard with dust to his knees and a crackle still ghosting acr
 
 "Hatake," Kushina said. "Still glowing."
 
-"Still declining orders," Kakashi said. Dry. Tired. "The jumps are better. One in six on a good hour. Minato's three marked blades are where he put the idea of them."
+"Still declining orders," Kakashi said. Dry. Tired. "The jumps are better. One in six on a good hour. Minato's three marked blades are in the ground where I'll need them. His fourth rides in my vest."
 
-He tapped his vest. Three seals. Three places he might need to be.
+He tapped the vest. One seal. One place nobody had chosen yet.
 
 Kushina's eyes went to his hand again. "Keep it. Keep the seed in the steel too. Tomorrow wants both."
 
@@ -88,7 +88,7 @@ Shikamaru's clause copy stayed folded against her ribs. Stand at the stone. Body
 
 Afternoon put heat on the granary roof and a thin wind through the alder.
 
-Kushina found Kakashi by the border stone's back face, drilling the fold toward a kunai buried under a flat rock. He landed clean once, then wrong twice, then clean again with his palm sparking against his thigh.
+Kushina found Kakashi by the border stone's back face, drilling the fold toward the blade buried behind the rock. He landed clean once, then wrong twice, then clean again with his palm sparking against his thigh.
 
 She waited until he stood still.
 
@@ -98,13 +98,13 @@ From her sleeve she drew a small travel toad, damp and unimpressed, with a cord 
 
 Kakashi's gaze narrowed. "A marked kunai."
 
-"One of Minato's three. Throw the seal north. Let the toad carry what your feet cannot reach tonight. If the boys are on the Fire roads, the toad finds the loud one. Loud ones answer steel that smells like home."
+"Minato's fourth. Throw the seal north. Let the toad carry what your feet cannot reach tonight. If the boys are on the Fire roads, the toad finds the loud one. Loud ones answer steel that smells like home."
 
 Kakashi drew a kunai from his vest. The seal marks sat small on the metal, easy to overlook if you chose to overlook them. He weighed it on his palm. The lightning under his skin brightened once, then settled.
 
-"If I send one, I have two left," he said.
+"If I send this, I carry nothing," he said.
 
-"Then do not miss with the two," Kushina said. "And do not miss with this."
+"Then the three in the ground had better hold," Kushina said. "And do not miss with this."
 
 He knelt. He tied the kunai along the toad's back with Leaf cord, firm, neat, a soldier's knot. The toad grumbled wet gravel and accepted the weight.
 

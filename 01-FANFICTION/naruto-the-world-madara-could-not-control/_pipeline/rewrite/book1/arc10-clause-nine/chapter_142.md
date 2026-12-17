@@ -112,6 +112,10 @@ The ring sat pale in the palm. The upward note filled the air between them, thin
 
 "I held forty nights," Kenzō said. "I can hold a minute."
 
+Sasuke set two fingers beside Kenzō's ring and pushed a black spark along the wire.
+
+The spark ran up the thread and found no cut point. The wire drank the fire and kept climbing. Pain punched behind Sasuke's ruined eyes hard enough that his knees dipped, and Naruto caught his shoulder while Kenzō's open palm never moved.
+
 Hinata's Byakugan lit. Her breath caught once, small.
 
 "It is not the same," she said. "The forty left the palm along the skin and ran north. This one roots deeper. It climbs from the mark and does not bend toward any wall."
@@ -120,15 +124,11 @@ Karin arrived with her frames low and her sensing thrown narrow as a needle.
 
 "He's right on the count," she said. "Forty clear. This one never joined them. Different pitch, and a different hand on the writing."
 
-Sasuke's mouth flattened. He set two fingers beside Kenzō's ring and tried to read.
+Sasuke's mouth flattened. He kept his fingers on the ring and read what the spark had lit.
 
 Script came. It was wrong.
 
 The north brands had worn a clerk's hitch, empty-circle grammar, the Count's soft ledger language burned shallow. This mark carried a heavier stroke, older, laid by a hand that had not cared about wage books or ferry windows. The wire did not aim at any braid under the hill. It aimed at sky.
-
-Sasuke pushed a black spark along it.
-
-The spark ran up the thread and found no cut point. The wire drank the fire and kept climbing. Pain punched behind Sasuke's ruined eyes hard enough that his knees dipped, and Naruto caught his shoulder while Kenzō's open palm never moved.
 
 "Again," Sasuke said.
 

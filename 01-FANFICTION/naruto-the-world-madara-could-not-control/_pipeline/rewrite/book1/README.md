@@ -17,7 +17,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 7. Tōmi (Book 2) | `arc07-tomi/` | 81 to 94 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc07_review.md`, `reviews/arc07_chatgpt.md`), all pass the prose gate |
 | 8. Holding the Stone (Book 2) | `arc08-holding-the-stone/` | 95 to 110 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc08_review.md`, `reviews/arc08_chatgpt.md`) |
 | 9. The Well (Book 2) | `arc09-the-well/` | 111 to 126 | done (Cursor drafts, Cursor review `reviews/arc09_review.md`, ChatGPT review `reviews/arc09_chatgpt.md`, Claude final pass) |
-| 10. Clause Nine (Book 2) | `arc10-clause-nine/` | 127 to 142 | drafted (Cursor first drafts, Claude final pass); reviews pending |
+| 10. Clause Nine (Book 2) | `arc10-clause-nine/` | 127 to 142 | done (Cursor first drafts, Claude final pass; reviewed by Cursor and ChatGPT, see reviews/arc10_review.md and reviews/arc10_chatgpt.md) |
 
 ## Chapters
 

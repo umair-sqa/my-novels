@@ -18,7 +18,7 @@ Homura's rider sat his horse twenty paces off the chalk, writing case open on th
 
 Hayato's stick tapped a White's ankle back into the ring. "Nobody crowds the rock. Nobody answers the pen."
 
-Kakashi waited under the alder shade, leaf plate crooked, both ordinary eyes on the north road's dust. His pouch looked light. One sealed kunai was missing from the set Kenzō had watched him plant weeks ago. That steel had gone north on Kushina's toad, thrown toward boys who still owed this rock a body.
+Kakashi waited under the alder shade, leaf plate crooked, both ordinary eyes on the north road's dust. His pouch looked light. The three sealed kunai Kenzō had watched him plant days ago still sat in post, rail and stone. The fourth, Minato's spare, had gone north on Kushina's toad, thrown toward boys who still owed this rock a body.
 
 Kushina stood near the clinic rail with her arms folded and her hair tied hard. She left the rider alone. Her face stayed on the road, hard enough to drag dust into shape.
 
@@ -118,7 +118,9 @@ Kushina spoke without taking her eyes off the road. "When he lands, you give him
 
 Kakashi stepped off the alder root into the open lane.
 
-He formed the seals Minato had burned into his hands in a ditch weeks ago. Slow, then clean. Chakra gathered along a line that still wanted to slip. He caught it. He matched the distant mark he had thrown into the north, steel a toad had carried toward two boys who refused ports.
+He formed the seals Minato had burned into his hands in a ditch two weeks back. Slow, then clean. Chakra gathered along a line that still wanted to slip. He caught it. He matched the distant mark he had thrown into the north, steel a toad had carried toward two boys who refused ports.
+
+Out to the fourth blade. Back to the third, in the hollow behind the rock. Two folds on one tank.
 
 He drew one breath.
 
@@ -156,7 +158,7 @@ Asa's mother whispered the child's name once. The child stayed silent. The shut 
 
 ---
 
-The fold dumped Kakashi back onto the chalk in a hard slap of air and a second weight under his arm.
+The second fold dumped Kakashi behind the stone, on his own buried mark, in a hard slap of air and a second weight under his arm.
 
 Sasuke hit the stone on one knee, coat torn, dust in his hair, left eye open and bleeding a thin dark line down to his jaw. His right hand was empty. His left stayed shut until the knuckles whitened and then opened on nothing. Naruto was off the rock. Gold and sweat and road still clung to Sasuke's sleeve.
 
@@ -170,6 +172,10 @@ Kenzō held the rock. Black stayed plated. The spear stayed upright in the groov
 
 A White gasped. Hayato rapped the wrapping. Karin swore once at the dark line on Sasuke's face and already measured distance to the clinic step. Kushina's hands opened and closed once at her sides. She kept her sandals in the dust.
 
-The Leaf scribe found his brush again, slower now, and wrote a different sentence into the case.
+The Leaf scribe found his brush again, slower now, and wrote a different sentence into the case. He tore the strip free and looked for a hawk.
+
+Kushina whistled through her teeth. A second travel toad, the one Fukasaku's people had left her for answers, climbed out of the clinic rain barrel. The scribe stared at it, then stuck his strip to its wet shoulder. Keeper on the stone. Body present at noon.
+
+The toad was gone into the grass before the ink dried.
 
 Then Kenzō held out the spear.

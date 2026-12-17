@@ -148,7 +148,7 @@ Naruto pointed with his chin. "Empty."
 
 Sasuke's jaw flexed. "Show me the warrants later."
 
-"Later is already late," Haruka said. "Twelve August."
+"Later is already late," Haruka said. "Twelve August is still coming."
 
 "I know the date," Naruto said. He kept his voice bright on purpose. "We've got legs. We've got a boat. We've got Sasuke's terrible face to scare clerks. We're fine."
 

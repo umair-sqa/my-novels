@@ -212,6 +212,6 @@ Kakashi ran the set.
 
 One clean land in ten. His chakra felt scraped thin. His sandals had given up dignity. He stood in the willow shade with both ordinary eyes on Minato's hands.
 
-Minato cleaned three kunai and set fresh seals into the steel, each mark small enough to miss if you wanted to miss it. He pressed them into Kakashi's palm hard enough to leave a print in the skin under the metal.
+Minato cleaned three kunai and set fresh seals into the steel, each mark small enough to miss if you wanted to miss it. He pressed them into Kakashi's palm on top of the fourth, hard enough to leave a print in the skin under the metal.
 
-"Throw them where you'll need to be," Minato said.
+"Throw the three where you'll need to be," Minato said. "Keep the fourth on you. It goes wherever you can't."

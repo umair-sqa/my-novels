@@ -236,6 +236,6 @@ Naruto dropped with him. Hands on Sasuke's shoulders. He tore a clean strip from
 
 "Left," Sasuke said. Voice thin. "Dark."
 
-Blood soaked the cloth. The lid twitched and gave back no tomoe, no light, no thread. Naruto held pressure while the first quarter hour passed, then the second, then the turn when night insects took the cicadas' place.
+Blood soaked the cloth. The lid twitched and gave back no tomoe, no light, no thread. Naruto held pressure until night insects took the cicadas' place.
 
-When the hour finally broke, the eye was still dark.
+The eye stayed dark.

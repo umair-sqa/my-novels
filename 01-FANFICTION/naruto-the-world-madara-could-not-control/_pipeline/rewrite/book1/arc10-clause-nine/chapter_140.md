@@ -170,4 +170,4 @@ One soft yes asked, thin, whether provisional ward language could still be debat
 
 Homura gathered his sheaf under one arm. He paused at the edge of the light from the shutters, brush case neat at his belt, and gave the room a thin smile that never reached his eyes.
 
-"Clause nine comes round every year."
+"Clause nine comes round every year, Nara. Next year I won't need a rider."

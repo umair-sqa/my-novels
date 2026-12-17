@@ -124,7 +124,7 @@ Naruto hummed a bad tune for three steps and then failed at silence.
 
 "She burns rice sometimes and pretends she meant to. Sasuke pretends he doesn't notice. I notice. I notice everything about food."
 
-"She feeds the yard first and herself last. That's a mother shape even when nobody says mother."
+"She feeds the yard first and herself last."
 
 Haruka's breath hitched against his jacket. She turned her face fully into the collar and left it there.
 

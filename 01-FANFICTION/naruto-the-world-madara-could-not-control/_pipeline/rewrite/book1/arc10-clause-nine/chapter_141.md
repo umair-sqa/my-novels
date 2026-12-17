@@ -176,7 +176,7 @@ Sasuke's world had gone to gray pressure and thread-light. He found her palm by 
 
 "There," Hinata said. "North wire. Same braid as the first. Cut."
 
-He cut.
+He sent the spark down her line, and the line let go.
 
 The aunt's hum broke mid-note. The north braid in his failing eye went quiet in a long rush, forty hitch points gone dark along the land road, the net finally slack.
 
