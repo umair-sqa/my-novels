@@ -1,5 +1,7 @@
 # Chapter 358: Falling Stars
 
+*1 to 9 July, year fifteen. The hill above the Gate Hall by night, and Masu's yard behind the forge at Greenreach by day.*
+
 The stone was three days out and still coming.
 
 Madara sat on the hill above the Gate Hall, the stick laid over his knees, his back to the cedar post somebody had driven into the turf for him in spring. It was past midnight in early July. The grass was warm under him.
