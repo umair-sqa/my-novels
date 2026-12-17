@@ -8,7 +8,7 @@ Years later, somebody asked Madara where he went in the hour after he won.
 
 ---
 
-The quiet began a hundred paces from the boys.
+Across the scorched plain, the quiet began a hundred paces from the boys.
 
 Madara had expected the silence of a battlefield after the battle. He knew that silence well. It had crows in it, and wind, and somewhere always a man still calling for help in a voice that grew thinner by the hour.
 

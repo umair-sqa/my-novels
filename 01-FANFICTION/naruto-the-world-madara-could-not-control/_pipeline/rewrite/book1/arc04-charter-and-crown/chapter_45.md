@@ -108,7 +108,7 @@ Minato worked at it from the edges in, as he did with seals.
 
 ---
 
-The box was Akane's idea.
+The box was Akane's idea, thought up on a wet April night in the clinic loft.
 
 She'd been sleeping on top of the real one for four months, the clinic chest with its fevers and burn salves and one page about Shun's nightmares, and she knew exactly what kind of person wanted to open it. They wanted eyes. The note in the founder's coat had asked for eyes. So she gave them some.
 
