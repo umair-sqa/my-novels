@@ -2,7 +2,7 @@
 
 *January. The desert east of Suna.*
 
-In the twentieth hour, the dome began to sing.
+The desert east of Suna had gone black by then, and the cold of a winter night in the sand was coming through the shell. In the twentieth hour, the dome began to sing.
 
 It was a thin sound, high and steady, the noise of a million grains of sand rubbing against a million others as the wind leaned on the outside of the shell.
 
@@ -36,7 +36,7 @@ Gaara had gone over the wall. He had told the watch to leave the gate exactly as
 
 ---
 
-Some time in the twenty-second hour, a small light came wobbling across the dark toward him.
+Outside it was still deep night, though nobody under the dome could see a sky. Some time in the twenty-second hour, a small light came wobbling across the dark toward him.
 
 It was a lamp, a cheap clay one with a smoking wick, held in two hands by a girl of about eight. She stepped over sleeping feet with great care and stopped in front of him. Sand had caked in her eyelashes. She had a cloth bag hung around her neck on a string, and she kept one hand pressed over it.
 
@@ -68,7 +68,7 @@ Gaara didn't answer him.
 
 ---
 
-The storm blew out in the thirty-first hour.
+The storm blew out in the thirty-first hour,.
 
 He felt it before anyone heard it. The weight on the eastern face slackened, then wandered, then fell away, and the singing in the shell dropped to a whisper. Gaara lowered his hands. The dome opened from the top, slow as a flower, and the sand slid down its own sides in long pale rivers. Morning light poured in on four hundred upturned faces.
 
@@ -116,7 +116,7 @@ Gaara drew a thick fold of paper out of his sleeve and set it down between the w
 
 ---
 
-Four pages, from Naruto.
+The council broke for an hour at midafternoon, and Gaara stayed alone in his chair, the sun hot on the window glass. Four pages, from Naruto.
 
 Gaara had been through them nine times since the runner brought them. Every earlier letter from Naruto had fit on a scrap, and most of the scraps had been about noodles. These pages were crowded edge to edge in a cramped, laboring hand that had plainly practiced on scraps first. Two words had been crossed out so hard the brush had torn through.
 

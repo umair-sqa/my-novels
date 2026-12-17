@@ -2,7 +2,7 @@
 
 *Late January. The Rivers hills, then Kirigakure.*
 
-The ravine had filled with snow to the height of a man's knee, and the Hyūga had upgraded.
+In the Rivers hills late January came in gray and windless, and by noon the ravine had filled with snow to the height of a man's knee. The Hyūga had upgraded.
 
 They still sat on the same boulder below the dead waterfall. The flask was gone. In its place stood an iron brazier on three short legs, glowing orange, with a kettle balanced on top. One of them had a book open on his knee. When Sasuke climbed the iced-over stream to the boulder, that one wrote a line in it without lifting his head.
 
@@ -15,6 +15,8 @@ He took it. The tea was strong enough to stain teeth. He drank it standing, hand
 Then Sasuke went in under the frozen beard of the falls.
 
 ---
+
+The room under the hill was warm and lamp-yellow, and it smelled of old paper and something like crushed fern. There was no telling the hour down there.
 
 "You *came*." Orochimaru set down a book. "On your own feet, with nobody to rescue. Simply to call. Do you know how long it's been since anyone paid me a call?"
 
@@ -72,7 +74,7 @@ Sasuke laid the snake on the table. It poured off the table and slid into the da
 
 ---
 
-They sat. The tea cooled. Orochimaru filled both cups again anyway.
+They sat. The lamp burned down a finger's width. The tea cooled. Orochimaru filled both cups again anyway.
 
 "You could take it out of me," he observed, "before this goes cold. One look would do it. I've kept no locks on my mind against you."
 
@@ -106,7 +108,7 @@ Sasuke folded the paper into his sleeve and stood.
 
 ---
 
-On the second morning after, at the inn table, the bench made Suigetsu its envoy to the Mist. Okabe wrote out his credentials in that flat Iron script of his and pressed the seal down hard.
+On the second morning after, at the inn table in Kōgetsu, with snow sliding off the eaves in wet clumps, the bench made Suigetsu its envoy to the Mist. Okabe wrote out his credentials in that flat Iron script of his and pressed the seal down hard.
 
 "Me," Suigetsu said. He had been saying it all morning. "Why me."
 
@@ -174,7 +176,7 @@ She wrote. She sealed it. She laid the folded paper across his open hands where 
 
 ---
 
-The harbor stairs ran down slick and green into the fog, and three white masks stood at the foot of them.
+It was past noon when Suigetsu came out of the tower, and the fog had thickened into a fine cold rain. The harbor stairs ran down slick and green into the fog, and three white masks stood at the foot of them.
 
 They had placed themselves across the last step, between Suigetsu and his boat. The one in the middle was the captain from Mei's study.
 
@@ -204,7 +206,7 @@ Suigetsu sat down hard on a coil of wet rope and counted his fingers. Ten. He co
 
 ---
 
-An hour later Mei stood at her window, her back to the room, when the hawk came in.
+An hour later Mei stood at her window, her back to the room, watching the afternoon go dim over the harbor, when the hawk came in.
 
 It had come up out of the south with a message capsule the size of a fingertip strapped above one talon. Her aide unrolled the strip on the desk and read it out in a careful, level voice.
 

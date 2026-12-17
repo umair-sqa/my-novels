@@ -2,7 +2,7 @@
 
 *Late January. The far spit, Mist coast.*
 
-The water came through the slit at the top of the wall twice a day, and Shinjirō counted it.
+Under the salt house on the far spit, a cell had been cut into the rock below the tide line. The water came through the slit at the top of the wall twice a day, and Shinjirō counted it.
 
 It never came in as a wave.
 
@@ -28,7 +28,7 @@ Shinjirō put his palm on the stone and spelled it slowly.
 
 ---
 
-Sakura smelled the sea long before she saw it.
+They came down to the Mist coast in the last hour of daylight, with a cold wind off the water and the gorse black on the hills. Sakura smelled the sea long before she saw it.
 
 The cliff path ran down through gorse and black rock toward a long gray tongue of shingle, and at its tip, low against the water, sat the salt house. One lamp at the door. Two chimneys smoking. Behind it the cliff rose so high and dark that the house looked like something the cliff had dropped.
 
@@ -170,7 +170,7 @@ Behind him, the gray man was holding the doorframe with both hands.
 
 ---
 
-Afterward they stood out on the shingle in the wind with the house dark behind them.
+Afterward, near midnight, they stood out on the shingle in the wind with the house dark behind them and the tide coming in loud over the stones.
 
 Six hired men lay tied in a row on the stones. The two who could make seals sat apart, wrapped to the shoulders in Yamato's wood. Chōjūrō had a cut across one cheekbone and looked pleased about it.
 
@@ -194,7 +194,7 @@ Out past the last lamp, the hooded man waited with his bundle. He watched Sasuke
 
 ---
 
-The fisher's hut at the landward end of the spit had one room, one fire, and every blanket the team owned.
+It was the small hours by the time they carried the children up the spit. The fisher's hut at the landward end of the spit had one room, one fire, and every blanket the team owned.
 
 Sakura knelt with her hands over the little girl's chest and let the green light sink in. The boy had folded himself into the corner, knees to his chin, his bone pulled back under his skin. His eyes never left her hands. The gray man knelt by the fire in a borrowed coat, still shaking.
 

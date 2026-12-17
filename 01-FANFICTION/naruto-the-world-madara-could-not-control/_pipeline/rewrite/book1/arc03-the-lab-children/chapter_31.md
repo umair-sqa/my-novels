@@ -2,6 +2,8 @@
 
 *The first days of January. Kōgetsu.*
 
+The first days of January came in hard and bright over Kōgetsu. At dawn the yard was still white with frost, and every breath at the bench-house steps went up in a cloud.
+
 "Ours," Kurogane said, before Sasuke could answer. "Grass hands cut it. Grass coin paid for it, coin we went without boots to save. Grass brushes put the paint on."
 
 He lifted his chin toward the toll board by the bench-house, where the nine notes hung in Okabe's flat hand. "I've read every line on that board, Teacher. I can't find the one that forbids a man to hang cloth on his own pole."
@@ -72,7 +74,7 @@ Nobody laughed. Hibiki, with her armful of kindling, made a very small sound int
 
 ---
 
-The midwife was the one who ended it. She was Grass, from Kurogane's own camp, and she sat on the council.
+By midmorning the sun had reached the stable door and the frost there had gone to wet black mud. The midwife was the one who ended it. She was Grass, from Kurogane's own camp, and she sat on the council.
 
 She came out from between the Grass tents with her sleeves pushed up her thick forearms and her big hands still damp from somebody's birth. She had watched every moment of it from beside her own camp's cook fire. Now she stepped out into the open, into the space between the spears and the stable door, and raised her voice. Nobody on the land had heard her do that before.
 
@@ -90,7 +92,7 @@ Mori Tetsu, in the inn doorway with his robe belted wrong, inked every word of i
 
 ---
 
-Kurogane argued well. Mori had known he would.
+The cold held all that week, and the woodpiles by the tents went down a row a day. Kurogane argued well. Mori had known he would.
 
 For three days he went from fire to fire. Grass fires and Rain fires, the ronin's corner, the families who had come up the Rivers road in November. He never raised his voice and he never made a threat. Mori followed him at a distance some evenings, notebook in his sleeve, and listened from the dark.
 
@@ -172,7 +174,7 @@ Over her shoulder his eyes went to Sasuke and stayed there. They were bright and
 
 ---
 
-That night Okabe copied the Ordinance clean, in his flattest and most lasting hand. At first light the fisherman nailed it up on the toll board, next to the bench's nine notes.
+That night Okabe copied the Ordinance clean at the inn table, with the lamp turned high and frost growing on the inside of the shutters, in his flattest and most lasting hand. At first light the fisherman nailed it up on the toll board, next to the bench's nine notes.
 
 Mori stood in front of the board for a while after. The nine notes were rulings. Somebody had asked, and the bench had answered. This was different. This one, nobody had handed down. The land had made it for itself.
 
