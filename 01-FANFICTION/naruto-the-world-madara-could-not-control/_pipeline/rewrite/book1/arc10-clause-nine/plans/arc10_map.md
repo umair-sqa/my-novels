@@ -1,0 +1,38 @@
+# Arc 10 map: Clause Nine (ch 127 to 142)
+
+Built on ARC-PLAN-2.md, Arc 10. Book 2 continues. Year three, 23 July to 2 September. Two strands that meet at the stone: the road south from the ice (Sasuke, Naruto, Haruka, Kirie, Toma, the Matron as prisoner) and the land and Konoha (Kenzō, Kakashi, Minato and Kushina, Shikamaru, Homura).
+
+## Where things stand
+- From Arc 9 (ch 126, 22 July): the Well is broken, Zetsu escaped into the earth with the great ledger, Haruka is free and half blind, Kirie burned her brand out with Sasuke's black flame and the hand won't close, the Matron is a prisoner. Madara stayed on the ice. The Matron's papers set the count of the land for 12 August.
+- From Arc 8 (ch 110, 20 August): forty-one marked on the land; the forty-first is Kenzō, whose thread runs up. The night of 12 to 13 August was held with nobody dead. The Konoha hearing on clause nine is set for 1 September at noon, the same hour Sasuke must stand at the stone.
+- Kakashi has two ordinary eyes and no Sharingan. He has never learned the Flying Thunder God.
+
+## Rules for this arc
+- Never write "Kaguya", "Ōtsutsuki" or "last Uchiha".
+- Kamui is new to Sasuke: its stone room opens back only where he went in, so it is no shortcut home. Write it once so readers don't ask.
+- The toads can carry Naruto (he holds their contract) but nobody can summon Sasuke to the stone. Clause nine needs the keeper standing there in person.
+- Kakashi's lightning seed is a seed only: no named form.
+- Only Sasuke can cut a brand thread, and it costs his eyes.
+
+## Chapters
+| Ch | Title | POV | Date | Beat | Hook |
+| --- | --- | --- | --- | --- | --- |
+| 127 | Saeko Waited | Naruto | 23 to 26 July | The floe edge. Saeko's boat is there, as she promised, with ice on the rails. Haruka meets the sea she hasn't smelled in eleven years. Back into Tōmi: the town is free of the counting house but the Frost lord's soldiers now hold the harbor. | Soldiers on the quay with a warrant for the Leaf envoy and "the Uchiha with the burning eye". |
+| 128 | Forged | Sasuke | 27 July | Sasuke wants to go through the soldiers. Naruto blocks him. Haruka, blind, has the warrant read to her and catches it: the seal is the counting house's, not the lord's. Sasuke reads Saeko's husband's debt in his ledger copy and finds it forged too. The quay turns. Saeko burns her debt page. | The captain lets them sail but says every port south is shut by order. Saeko: "Then we don't use ports." |
+| 129 | Storm Coast | Toma | 28 July to 8 August | Storm season on the open coast. Toma learns to tie knots for Kirie, who is learning to do everything one-handed and won't be helped twice. The Matron, tied by the mast, instructs them like pupils. Haruka shuts her up with two quiet sentences. | The Matron: "You broke the bell. The rope is still in their hands." |
+| 130 | The Long Way | Sasuke | 9 to 12 August | No port will take them. Saeko runs them onto a beach at night in Hot Water country. She asks no fare; the burned page was the fare. Night of 12 August, a hundred miles of land away: Sasuke's eye catches every thread on the land lighting at once. | Sasuke on the beach, watching forty-one points of light he can't reach, his fists full of wet sand. |
+| 131 | Two Days | Kakashi | 14 to 16 August | The land after the night of threads. Minato and Kushina come quietly, for two days, to see the forty-one. Kushina sits with the nine and Akane. Minato teaches Kakashi the Flying Thunder God in a hurry, because the walks will come again and nobody may be hurt. Kakashi lands one jump in ten. | Minato presses three marked kunai into Kakashi's hand: "Throw them where you'll need to be." |
+| 132 | Haruka's Pace | Haruka | 13 to 20 August | Overland through Hot Water and into Fire Country. Haruka can't keep the pace. Naruto carries her on his back and talks the whole way; she learns more about Akane from him than she can stand, and hides her face in his collar. Kirie and Toma keep up. | Haruka: "Leave me at the next village. She needs you at that stone more than she needs me late." |
+| 133 | Second Walk | Kenzō | 21 August | The Count walks the marked again at night, toward the border. Kakashi's first real jumps: a child out of a ditch, a fisherman off a bank. Kenzō in Black at the stone. They hold. Kakashi's strike on a thread-pulled guard leaves lightning in his skin after it should have gone. | Kakashi's hand still crackling a full minute after the strike, and he can't make it stop. |
+| 134 | The Case | Shikamaru | 22 to 26 August | Konoha. Shikamaru builds the land's case clause by clause; Homura's allies count votes; Minato can't vote. Kushina speaks in the corridor in a way that ends one advisor's support. The wording of clause nine: "stand at the stone", in person, no proxy. | Homura sends a rider north with orders to be at the stone at noon on 1 September and to write down what he sees. |
+| 135 | The Toads' Offer | Naruto | 27 to 28 August | Fukasaku comes: the toads can take Naruto to the land tonight. They can't take Sasuke. Sasuke tells him to go. Naruto stays. They leave Haruka with Kirie and Toma at a farm village and run, the two of them. | Sasuke reads a stray thread a hundred miles off to check the land, and his left eye bleeds and goes dark for an hour. |
+| 136 | Eve | Kushina | 31 August | Kushina back on the land for the last days. Akane waits on the north road every evening and pretends she isn't. Kushina gives Kakashi a toad, and Kakashi sends one marked kunai north with it to find Naruto. | Dust on the north road at dusk: Homura's rider, not them. |
+| 137 | The Bridge at Tanzaku | Sasuke | 31 August to 1 September | The last night's run. A river in flood and the bridge down. Kamui won't carry them across: its room opens back only where he went in. Naruto finds the toad with Kakashi's kunai. | Dawn of 1 September, still half a day out, with a marked kunai in Naruto's fist. |
+| 138 | Hearing | Shikamaru | 1 September, morning | The hearing opens. Homura's motion. Shikamaru's case. Minato silent at the head of the table, hands flat. The clock. | Homura: "It is a quarter to noon. Where is he?" |
+| 139 | Last Hour | Kenzō | 1 September | At the stone: the whole land, Homura's rider with his pen, Kenzō holding the spear upright. Twenty minutes left. Kakashi takes a breath and is gone. | Kakashi lands back at the stone with Sasuke, bleeding from one eye, and Kenzō holds out the spear. |
+| 140 | Noon | Shikamaru | 1 September | Sasuke stood at the stone with minutes to spare, and the toad reaches Konoha with the rider's note. The motion fails. Homura folds his sheaf, not beaten. Minato finally speaks. | Homura: "Clause nine comes round every year." |
+| 141 | Forty Threads | Sasuke | 1 to 2 September | Sasuke reads the brands palm by palm and cuts the threads, one by one, the fisherman first, Asa second. Each one costs his sight. Hinata guides his hands when he can't see. Forty. | His eyes too far gone to see Kenzō's face, he reaches for the last palm by touch. |
+| 142 | Points Up | Kenzō | 2 September | Haruka arrives with Kirie and Toma on a farm cart. Akane and her mother meet in the road, strangers with the same hands. Then the last brand: Kenzō's does not come off. It was laid differently, by a different hand, and it points up. | The thread on Kenzō's palm runs straight up into a clear sky, and Sasuke can't cut it. |
+
+## War plants in this arc
+Kakashi's Flying Thunder God and the lightning in his skin (seed of his form); Minato and Kushina on the land's side; Shikamaru's case work; Homura's yearly threat; the thread that points up; Haruka home.
