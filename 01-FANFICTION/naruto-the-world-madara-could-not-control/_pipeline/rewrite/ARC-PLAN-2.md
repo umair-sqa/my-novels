@@ -1,4 +1,4 @@
-# Uchiha Sovereign: final plan to the ending (ch 81 to 548)
+# Uchiha Sovereign: final plan to the ending (ch 81 to 598)
 
 Final plan, December 16, finalized at Umair's ask on the call ("send the arc plan as a finalization"). Built from the open threads at the end of ch 80, from DECISIONS D-60 to D-63, and from Umair's direction on the call the same night: the final war is against the Ōtsutsuki clan (the original hundred, their descendants and their converts), and our side hurts them with Extreme Elemental Forms and Sage Art. Writing follows this plan. Lines marked **Default, his to change** are choices that set direction; they stand until he changes one, and he can change any of them at any time.
 
@@ -18,9 +18,9 @@ About 2,000 words a chapter, a hook at every end, numbered straight through (D-6
 | Book 3: The Long Peace | 161 to 256 | 12 to 17 | eight years on; Kaguya wakes and is sealed; the Dawn Council |
 | Book 4: The Wild Worlds | 257 to 352 | 18 to 23 | roads to empty planets; outposts; the Kindling; a dead world and the truth; the scouts; the forms |
 | Book 5: The Ring | 353 to 448 | 24 to 29 | stations and the moon base; converts; a hundred battalions; a lost outpost; the first of the Ten |
-| Book 6: The Hundred | 449 to 548 | 30 to 35 | the final war, on the outposts, in space and on the moon |
+| Book 6: The Hundred | 449 to 598 | 30 to 38 | the final war, on the outposts, in space, on Earth and on the moon (full map: `WAR-BATTLE-MAP.md`) |
 
-548 chapters in all, about 1.1 million words. The final war alone is 100 chapters.
+598 chapters in all, about 1.2 million words. The final war alone is 150 chapters, the biggest arc by far (Umair, Dec 17: "War will be the biggest ARC"; D-83).
 
 ## The rule for everything from here on
 
@@ -64,7 +64,7 @@ Madara is alive to the final war and keeps the Rinnegan in both eyes (ch 6: the 
 - **Book 3 (Arcs 16 and 17):** carries the husk until it tears out of him; gives it up for Kaguya's seal and lives, mortal, without the Ten-Tails. His eyes stay.
 - **Book 4, the wild worlds:** while the Council argues, Madara is already walking the far roads with his own Rinnegan. The road Sasuke sees "already open" at the close of Arc 18 is Madara's. He scouts worlds nobody has reached and comes back with what he saw, never with a claim (he wants no world). He finds the Dead World first and takes Sasuke there (Arc 21). He teaches the worn Susanoo (Arc 20). At the Long Night he watches Naruto and Sasuke fight the Hollow and steps in only once, with Limbo, when it nearly kills them both. In Arc 22 he is the first to meet a scout and walk away alive, and that is how the land learns how strong the scouts are.
 - **Book 5:** at Sky Works (Arc 24) his falling stars, rock pulled down from orbit by the Rinnegan, become the shield stations' first heavy weapon and the way their hulls are built from asteroid stone. He trains the stations' crews against the Outer Path's pull. At the Lost Outpost (Arc 27) he and Sasuke hold two roads open at once to bring the survivors home.
-- **Book 6:** commands his own front on the moon with the Uchiha who chose to follow him. Duels with one of the Ten (Rinnegan against the Ōtsutsuki's own eyes). Pyre in Arc 33.
+- **Book 6:** commands his own front on the moon with the Uchiha who chose to follow him. Duels with one of the Ten (Rinnegan against the Ōtsutsuki's own eyes). Pyre in Arc 36.
 - **Kept consistent with the written chapters:** he is offstage from ch 7 to the end of Arc 8 and appears first in Arc 9.
 
 ## The power system: Extreme Elemental Forms
@@ -155,6 +155,46 @@ The land becoming the fourth sage place is why the world's war ends up there.
 - Converts can't learn forms: fruit chakra isn't of the world.
 
 ---
+
+## The Uchiha return and the Hatake Method (Umair, Dec 17; D-84)
+
+His words: "Try increasing Uchiha population as well by births and maybe a technique that allows someone to help attain sharigan that will strengthen the alliance but limit to 3 tome maybe Kakshi experience can help him develop that but limit is going to there unless they are true descendends and true descendants can you use the technique to reach 3 tome and slowly evolve it into Mangygko but it will first pattern susanoo and abilities require some other conditions."
+
+### The clan grows
+
+- **Where it starts (end of Book 1):** about a dozen with Uchiha blood alive: Sasuke, Madara, Haruka, Akane, Shinjirō, Suzu, Hotaru, and a few others Root and the Count sold.
+- **Births.** Kōgetsu is where Uchiha children are born again: Sasuke and Sakura's daughter and a son after her (**Default**), Shinjirō's children (he guards them in the war), Suzu's, Akane's, and the families that follow Madara home. Okabe's register is where the reader sees it: a new line for every Uchiha child, read aloud on Founding Day each year.
+- **The returned.** The Count and Root bought and sold Uchiha children and eyes for forty years. Kirie's reading of their ledgers (Books 2 and 3) finds the sold: people in farm towns, ports and other villages who never knew what they were. Some come to the land, some stay where they are and are counted anyway. One short scene per arc, the rest told on the register.
+- **By the war:** about 400 people of Uchiha blood on the register (**Default**), from a dozen. A clan again, small but real, with a clan house on the land that Sasuke refuses to sit at the head of.
+
+### The Hatake Method
+
+- **What it is.** A way to wake a Sharingan in someone's own eyes, from their own chakra. Working name; his to change.
+- **Where it comes from (grounded in what's written):** Root's eye lab tried for years to make Sharingan in non-Uchiha by grafting, and ruined eyes doing it (Hotaru's were among them). Kirie and Kakashi read the lab notes (Arc 12 or 17). Kakashi carried Obito's eye for eighteen years. He knows from inside how a Sharingan runs on chakra that isn't Uchiha, why it drained him, and the one thing he never learned: how to close it. His insight: Root failed because it put eyes in. The method grows the eye's own channels open instead.
+- **How it's done.** Three parts, mirroring the Kindling (Naruto lights chakra; Sasuke lights eyes). First, a year of Kakashi's eye training: holding chakra behind the eyes, reading movement, closing the eye at will. Second, Sasuke's Rinne Sharingan lights the path once, by touch, laying the pattern of the channels it sees in an Uchiha eye. Third, the student's own chakra keeps it open.
+- **Costs and limits (so it never breaks the balance):**
+  - Only Engetsu Yellow and above can try (the body has to hold chakra).
+  - About one in three takes. A failure is blind for a season; one in a hundred loses sight for good. The first failure is on the page.
+  - Sasuke has to light each one himself, a few a day, and twenty in a day leaves his own sight blurred till morning. That is the bottleneck, and it's why the Eye corps numbers in tens of thousands, never millions.
+  - **Non-Uchiha stop at three tomoe, always.** The Mangekyō needs Indra's chakra in the blood, and no method gives that. Ishiki confirms it when asked (Book 4).
+  - A lit eye drains chakra while open, as Kakashi's did. The closing is what Kakashi teaches first, so nobody has to carry an eye they can't shut.
+  - It copies what it sees but can't copy a bloodline, a form or Sage Art. Its use is sight: reading movement, breaking genjutsu, seeing chakra.
+- **Politics (a power-speaks beat, Book 5):** the villages want it, the Hyūga elders call it Root's work, and the Dawn Council wants to license who may be lit. Sasuke lights anyone the method accepts, Council or not; Kakashi stands with him, and it costs him with Konoha.
+
+### True descendants
+
+- For Uchiha blood the method wakes the eye early and gently, without the grief canon needed, and trains it to three tomoe.
+- Past three tomoe the road is slow: years of the method's deep stage take the eye to a **plain Mangekyō**, three tomoe joined in a ring with no pattern. It sees and casts genjutsu more strongly, and has no ability of its own.
+- **Pattern:** the ring takes its own shape only at a moment the person chooses something for someone else, at a cost to themselves (canon logic: the eye is shaped by what the heart does). Shown on the page through the act, never named. Without that moment it stays plain for life.
+- **Abilities:** one per eye, each born from what the person wanted in that moment (as Itachi's and Shisui's were). Every use costs sight. Naruto's Yang healing and Sakura slow the blindness but never stop it, and taking another's eyes is outlawed on the land (the Count bought eyes; Kōgetsu forbids it). So the Eternal Mangekyō stays out of reach on purpose.
+- **Susanoo:** needs both eyes patterned with their abilities, and Engetsu Black (chakra skin) to bear it. It comes as ribs first, then a body over years. **Default:** by the war only Akane has one, ribs and arms.
+
+### On the page (Default, his to change)
+
+- **Book 3 (Arcs 16 and 17):** the returned begin; Root's eye lab notes found; Kakashi reads them at night and says nothing yet.
+- **Book 4, Arc 20 (beside the Kindling):** Kakashi asks Sasuke to try it. The first volunteer, Goro of the Whites, goes blind for a season. The first non-Uchiha to wake one is **Shun**, the Red who froze on the ladder in Arc 15; one tomoe after a year. The first true descendant through the method is Sasuke's daughter, young, with one tomoe.
+- **Book 5:** the Eye corps formed (spotters and genjutsu breakers); the Council fight over licensing it; Akane's plain Mangekyō, and her pattern when she chooses to stay in a burning well for someone (Arc 26 or 27); Suzu and Hotaru reach plain rings.
+- **The war:** see the Eye corps in `WAR-BATTLE-MAP.md`.
 
 ## Armies
 
@@ -478,31 +518,21 @@ Umair: the wild worlds have no people, but they have creatures, and the creature
 
 ---
 
-## Book 6: The Hundred, ch 449 to 548: the final war
+## Book 6: The Hundred, ch 449 to 598: the final war
 
-### Arc 30: The Sky Opens (ch 449 to 464)
+The full battle map, with every battle's place, chapters, fighters, stakes and outcome, Edo Tensei, and every character's job in the war, is in `WAR-BATTLE-MAP.md` (D-83). The outline:
 
-The hundred arrive with their descendants, their converts and Zetsu battalions in the hundreds of millions. They hit the outposts and the station ring at once. The Dawn Council goes to war.
-
-### Arc 31: The Ring (ch 465 to 484)
-
-The war above the world and in the outposts: stations hold or fall one by one. Enjin teams in the cold, Flying Thunder God relays, Kamui evacuations. Some battalions break through to the ground, and the ground fronts open: Gaara's desert, Mei and Suzu's coast, Darui's mountains, Kurotsuchi's quarries, Mifune and Kurogane at the river towns, Saeko's fleet at sea, Kenzō and Akane at the land.
-
-### Arc 32: The Moon (ch 485 to 504)
-
-The main armies collide on the moon. A hundred battalions against theirs, form-users and sage teams cutting through while Enjin lines hold. The Ten take the field. Duels: Naruto, Sasuke, Kakashi, Minato, Sakura, Hinata, the nine, Ishiki. Losses.
-
-### Arc 33: Madara's Last Walk (ch 505 to 518)
-
-Madara's Pyre on the moon. **Default, his to change:** he dies taking one of the Ten with him.
-
-### Arc 34: Truce or Ruin (ch 519 to 534)
-
-Umair's two endings, combined. **Default, his to change:** the alliance proves it can kill the hundred, and the hundred split. Ishiki and the Dawn Council strike a truce with the ones willing to leave Earth and its outposts alone forever; the hard core of the Ten refuse and are destroyed.
-
-### Arc 35: Dawn (ch 535 to 548)
-
-Aftermath. The dead counted. The Dawn Council's charter for a world with outposts under other suns and a ring of stations overhead. The land's place in it. Kenzō. The last chapter at the border stone at dawn, Okabe reading the count of the living aloud. The sky left open.
+| Arc | Title | Chapters | The war |
+| --- | --- | --- | --- |
+| 30 | The Sky Opens | 449 to 464 | the hundred hit the outposts and the ring at once; the Gate-Eater cuts the gates |
+| 31 | The Far Worlds | 465 to 480 | the outposts alone: Saltglass, Ironfall, the long walk out; Toki's mark wakes |
+| 32 | The Ring | 481 to 498 | space over Earth: Toki, Station Nine, the Gate-Eater, the Weight, Yamato's wall, the Kindling surge |
+| 33 | The Summoned | 499 to 514 | Edo Tensei; the ground fronts open |
+| 34 | The Ground | 515 to 532 | the desert tree, Mifune's bridge, the dive for Jiraiya, the Choir on the land |
+| 35 | The Moon | 533 to 550 | the crossing, the siege of Hamura's city, the turning, the Lantern, the Mirror |
+| 36 | The Ten | 551 to 566 | the Smith, the Harvester's first pass, Madara's last walk |
+| 37 | Truce or Ruin | 567 to 584 | the hundred split; Ishiki's last breath; the last battle |
+| 38 | Dawn | 585 to 598 | the summoned go back; the count of the living |
 
 ---
 
@@ -583,12 +613,13 @@ The enemy side: Black Zetsu (Books 2 and 3); Kaguya (Book 3); Momoshiki and Kins
 4. Canon marriages: Naruto and Hinata, Sasuke and Sakura (Arc 12).
 5. Suzu's "Sired U." is Shinjirō (Arc 13).
 6. Ishiki was one of the Ten (Arc 15).
-7. Madara gives the husk for Kaguya's seal and lives; he dies in the final war (Arcs 17 and 33).
+7. Madara gives the husk for Kaguya's seal and lives; he dies in the final war (Arcs 17 and 36).
 8. The Zetsu kinds and their extra powers (Armies).
 9. The name *the Kindling* and how it works (Armies).
 10. The sky works: Chibaku Tensei stations, an Enjin shield ring, Hamura's moon city as the base (Arc 24).
-11. The ending: a truce with some of the hundred, the rest destroyed (Arc 34).
-12. The size: 548 chapters; Book 6 is the war.
+11. The ending: a truce with some of the hundred, the rest destroyed (Arc 37).
+12. The size: 598 chapters; Book 6 is the war, 150 chapters in nine arcs, with Edo Tensei (`WAR-BATTLE-MAP.md`, D-83).
+18. The Uchiha return and the Hatake Method: births and returned children make a clan of about 400 by the war; Kakashi's method wakes a capped Sharingan in non-Uchiha (The Uchiha return, D-84).
 13. Exploring wild worlds as the spine of the middle books, with outposts that feed the army (Arcs 18 to 21).
 14. About thirty worlds: six major outposts (the land and each great nation), about twenty minor (How many worlds).
 15. The gates and the Gate Treaty: seal-ring pairs from Minato's formula and Sasuke's eye, licensed to the nations so they stop fighting over resources (Arc 19).
