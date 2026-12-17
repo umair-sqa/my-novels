@@ -4,11 +4,11 @@
 
 ---
 
-Night put a lid on the open ring, and Kirie kept the Matron talking by the high desk.
+Seal fat still clung to Naruto's tongue from the supper where the Matron cleared plates and set them on the woman under the ring. A thin day of terrace walks had followed. Night put a lid on the open ring, and Kirie kept the Matron talking by the high desk.
 
-Naruto waited in the terrace shadow with Sasuke until the lamp children's footsteps faded down the outer walk. Seal fat still clung to the air from supper. Cold bit through his jacket at the wrists. Below them the shaft mouth breathed a slower cold, wet stone and old ink.
+Naruto waited in the terrace shadow with Sasuke until the lamp children's footsteps faded down the outer walk. Cold bit through his jacket at the wrists. Below them the shaft mouth breathed a slower cold, wet stone and old ink.
 
-Kirie's voice carried from the lesson room, calm and exact. Columns. Dates. The soft names she refused to spend. The Matron answered in that kind tone that never warmed the hands that poured the tea.
+Kirie's voice carried from the lesson room, even and clipped, each sum set down like a tool on a bench. Columns. Dates. The soft names she refused to spend. The Matron answered in that kind tone that never warmed the hands that poured the tea.
 
 Toma's silhouette blocked the lesson doorway, boat hook idle, stubborn as a closed hatch. He would keep the talk going if Kirie's voice thinned. Naruto caught his eye once and got a short nod back.
 
@@ -84,7 +84,7 @@ The stair tightened. Ceiling dropped. Black rock closed in until Naruto's hair s
 
 Naruto's sage sense stretched ahead, past the next turn, past a barred niche where something had died weeks ago and gone quiet. Then farther. Deeper.
 
-Lives thinned as they dropped. Sleepers. Brands humming faint. Thread-pulled bodies that breathed without choosing it. Then, under all of that, one signature that did not hum along.
+Lives thinned as they dropped. Sleepers. Brands pulsing faint under skin. Thread-pulled bodies that breathed without choosing it. Then, under all of that, one signature that still shoved back.
 
 One life remained at the bottom that still pushed back.
 
@@ -104,7 +104,7 @@ A branded guard sat at the corridor mouth with his back to the wall, eyes open a
 
 They dragged him half a pace into a niche so a night clerk would not trip and ring something. Naruto wiped his hands on his pants and went on.
 
-Cell by cell. Empty. Empty. A sleeper humming three notes behind bars until Sasuke's eye found the brand and Naruto put him under with a palm to the forehead and a thread of gold soft enough not to wake the shaft.
+Cell by cell. Empty. Empty. A sleeper mouthing three notes behind bars until Sasuke's eye found the brand and Naruto put him under with a palm to the forehead and a thread of gold soft enough not to wake the shaft.
 
 In one niche a tray sat untouched, broth skinned over. In another, chalk marks climbed a wall in groups of seven, then scratched out, then started again. Naruto's chest went tight. Someone had counted weeks until the rock taught them to stop.
 
@@ -116,7 +116,7 @@ A third cell held only a coat on a peg and a bowl turned face down. Naruto lifte
 
 Sasuke's left eye leaked steadily now. Threads ran along the corridor floor in pale lines, all of them climbing toward the ring and the Matron's kind voice far above. Naruto kept his sage sense on the hot wire ahead and let the other lives blur.
 
-They passed a double cell where two sleepers sat forehead to forehead, brands glowing faint, mouths moving on the same hum. Naruto's fingers twitched toward gold. Sasuke shook his head once.
+They passed a double cell where two sleepers sat forehead to forehead, brands lit faint under the skin, mouths moving on the same three notes. Naruto's fingers twitched toward gold. Sasuke shook his head once.
 
 Farther on, water sheeted a stretch of floor. Naruto went through it on his toes and still soaked his socks. Sasuke cursed once under his breath and kept crawling.
 
@@ -158,7 +158,7 @@ Naruto stopped two paces in. Cold from the floor climbed his shins. Straw pricke
 
 Sasuke hissed through his teeth. "Idiot."
 
-The woman did not answer at once. She listened. Drip in the corridor. Distant hum from a sleeper Naruto had already quieted. Their breath. The scrape of cloth as Naruto shifted his weight. The quieter scrape as Sasuke settled under the low roof.
+The woman did not answer at once. She listened. Drip in the corridor. A faint drone from a sleeper Naruto had already quieted. Their breath. The scrape of cloth as Naruto shifted his weight. The quieter scrape as Sasuke settled under the low roof.
 
 Naruto's sage sense held on her. The pushing life. The hot wire. Alive and sharp and aimed at the doorway, a thrown knife that had never left the hand.
 
