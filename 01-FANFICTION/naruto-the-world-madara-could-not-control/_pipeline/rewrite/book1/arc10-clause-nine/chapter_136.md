@@ -154,7 +154,7 @@ She washed the ladle, set it to dry, and caught Akane reaching for the cord coil
 
 They stopped at the same place. Scrub on the left. Packed dirt ahead. The sky going copper over Fire country haze.
 
-A hawk turned high and drifted west. Ordinary sky traffic. Akane tracked it once and then put her eyes back on the road, where the real answers came on foot or hoof or not at all. Kushina let the hawk go without comment and kept her own watch on the pale strip.
+A hawk turned high and drifted west. Ordinary sky traffic. Akane tracked it once and then put her eyes back on the road, where the real answers came on foot or hoof or not at all. Kushina let the hawk go without comment and kept her own quiet watch on the pale strip.
 
 Akane's weight went forward. Kushina planted her feet and let the wind push her hair against her cheek.
 
