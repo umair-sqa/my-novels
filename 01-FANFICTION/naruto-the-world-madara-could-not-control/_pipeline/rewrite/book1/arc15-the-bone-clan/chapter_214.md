@@ -14,7 +14,7 @@ Minato studied the monk for a long moment. Then he nodded.
 
 The two jōnin hesitated. One of them glanced at Homura along the wall, and Homura's mouth went tight, and the jōnin picked up the monk's chair anyway and carried it round to the gap between Mifune and the empty seats.
 
-The monk walked behind it. He was tall and thin and moved slowly, the brown robe swinging round his bare ankles, and when he sat he laid his hands together on the wood and turned the string of beads once with his thumb.
+The monk walked behind it. He was tall and thin and moved slowly, the gray robe swinging round his bare ankles, and when he sat he laid his hands together on the wood and turned the string of beads once with his thumb.
 
 He waited until the room had settled.
 

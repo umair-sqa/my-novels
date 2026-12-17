@@ -218,7 +218,7 @@ Homura opened his mouth along the wall. Minato lifted one finger without turning
 
 Then something moved at the end of the table.
 
-The monk had sat through all of it without a sound. He sat in his chair by the door with his hands folded in his lap, the tall, thin body still wearing its brown robe, his head bowed so that his face was half in shadow. The two jōnin who had brought him in stood behind his chair with their hands near their pouches.
+The monk had sat through all of it without a sound. He sat in his chair by the door with his hands folded in his lap, the tall, thin body still in its patched gray robe, his head bowed so that his face was half in shadow. The two jōnin who had brought him in stood behind his chair with their hands near their pouches.
 
 Now he lifted his head.
 
