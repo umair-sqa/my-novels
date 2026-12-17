@@ -36,7 +36,7 @@ Sasuke saw the thread.
 
 "That doesn't make it easier to read."
 
-The corner of her mouth moved. "Then read it."
+Haruka gave a short, dry huff. "Then read it."
 
 He brought the lamp closer and let his eyes open all the way. The rings settled, and the room went thin around him: wood, cloth and skin became glass over the lines running through them.
 
@@ -162,7 +162,7 @@ His fingers stopped a hair from her skin.
 
 Sasuke turned away and went to the window. Sleet came against the glass in hard handfuls, and the frame ticked in the wind. His reflection was a pale smear over the dark.
 
-Six weeks ago he had cut the Yorikawa boy loose on the cot behind him, and for two days afterward the left half of the world had been gray fog. He had walked into the clinic doorframe twice. Sakura had laughed at him the first time and not the second.
+Six weeks ago he had cut the Yorikawa boy loose on the cot behind him, and for two days afterward the left half of the world had been gray fog. He had barked a knee on the cot and needed Naruto's arm to stay up.
 
 Every full moon the same eye bled one red line down his cheek, and he wiped it off and said nothing, and Naruto watched him wipe it and said nothing either.
 

@@ -52,7 +52,7 @@ He hauled timber in the mornings and worked the cold store until the light went,
 
 Akane had offered him a room in the long-house. He had said no. She had offered it again three days later, standing in the shed door with the fork hooked on her belt, and he had said no again.
 
-He knew why she wanted him closer. He had seen the paper Okabe sent her. The families had gone one after another, in the order the Count had written them, and the order had come down the page to his name.
+He knew why she wanted him closer. He knew what Okabe's paper said. The families had gone one after another, in the order the Count had written them, and the order had come down the page to his name.
 
 The name was his. He had lived with worse things written next to it.
 
@@ -114,7 +114,7 @@ He let go. The spear went down into the well without a sound.
 
 Figures were coming out from between the pines. They walked through the snow in a straight line, coats stiff with frost, heads tipped a little forward. Grown men and women, four of them. Their eyes were open and fixed on the lanterns.
 
-The first man passed under the porch light, and Kaito saw the mark on his neck: a narrow circle and three hooked lines, the same mark the Yorikawa boy had carried into the clinic.
+The first man passed under the porch light, and Kaito saw the mark on his neck: a narrow circle and three hooked lines, the brand the watch had been told to look for.
 
 "Sleepwalkers," Daisuke said.
 
@@ -268,7 +268,7 @@ Kaito stood where he was with his arms at his sides. The bones stayed out.
 
 ---
 
-The lanterns had burned low.
+Snow still bit the yard air, and the lanterns had burned low.
 
 Akane walked the yard and counted her people. Nanami had a cut across one cheek. Daisuke's left sleeve hung in a flap. A White sat against the fence with Hayato kneeling at his shoulder, testing the arm with his thumbs.
 

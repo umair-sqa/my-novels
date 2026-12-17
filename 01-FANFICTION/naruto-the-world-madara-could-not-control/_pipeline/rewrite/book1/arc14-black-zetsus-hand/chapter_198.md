@@ -44,7 +44,7 @@ Inside the bench-house the air carried ink, wet wool and stove iron. Natsu was a
 
 The pen went down. "Me?"
 
-"You read clearly. Okabe reads as if each word costs him money." She found the bench by the door with her cane and sat. "The register. The page with the Count's watchers on it. The people who stood the posts at the Well."
+"You read clearly. Okabe bites off each word." She found the bench by the door with her cane and sat. "The register. The page with the Count's watchers on it. The people who stood the posts at the Well."
 
 Natsu said nothing for the space of three breaths. Then a chair moved, and a drawer, and a heavy book was opened on the desk with the soft thump of a lot of paper falling flat.
 
@@ -148,7 +148,7 @@ The plank shifted. Akane got up, called the next round, and did not come back to
 
 In the early afternoon the long-house was empty except for the stove and one other person, who came in without knocking and sat down on the floor by the hearth with her back against the wall.
 
-Light feet. A knee that clicked when it bent. A girl who held her breath for a moment before she spoke, as if checking the room first.
+Light feet. A knee that clicked when it bent. A girl who held her breath for a moment before she spoke, listening to the room first.
 
 "Hotaru," Haruka said.
 
@@ -180,7 +180,7 @@ The girl got up, her knee clicking again, and stood for a moment over the chair.
 
 ---
 
-Haruka walked back toward the long-house the slow way, along the cold-store wall, with her free hand trailing its rough boards. Wet charcoal smoke hung against the wall, and from the forge came Masu's hammer in its threes and Suzu's ice cracking in the trough.
+Late in the thawing afternoon, after a slow turn across the yard, Haruka walked back toward the long-house along the cold-store wall, her free hand trailing its rough boards. Wet charcoal smoke hung against the wall, and from the forge came Masu's hammer in its threes and Suzu's ice cracking in the trough.
 
 She stopped by the corner where the wind did not reach and stood there with the ring in her fist.
 

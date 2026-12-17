@@ -10,7 +10,7 @@ Naruto stood by the window with his arms folded. He had not sat down. Nobody had
 
 "The Count's own records name him," Homura said. He laid one dry hand on a stack of copies with the Leaf seal on the top sheet. "*The body.* The attacks follow him. The land is wide, its guards are few, and its wells are open to whatever comes up out of them. Konoha can hold him behind proper seals, under proper medical care, until the threat is understood."
 
-Two councillors on his left nodded at the right places. A third, an old man from the Nara side of the table, was drawing small squares in the margin of his paper and had been for some time.
+Two councilors on his left nodded at the right places. A third, an old man from the Nara side of the table, was drawing small squares in the margin of his paper and had been for some time.
 
 "For safekeeping," Naruto said.
 
@@ -32,7 +32,7 @@ Naruto unfolded his arms.
 
 "No," he said.
 
-His voice stayed level, and he added nothing to it. The Nara councillor's pen stopped in the middle of a square.
+His voice stayed level, and he added nothing to it. The Nara councilor's pen stopped in the middle of a square.
 
 Homura waited, as old men in that room had always waited, for the second sentence that would turn a word into a position they could argue with.
 
@@ -58,7 +58,7 @@ Minato's eyes went to his son at the window.
 
 Naruto held his look and kept quiet. He had said it already.
 
-Minato turned back to the table. It was a small movement. Afterward Naruto could not have said what exactly had been in his father's face, only that every councillor at the table read it at once, and two of them began, quietly, to gather their papers.
+Minato turned back to the table. It was a small movement. Afterward Naruto could not have said what exactly had been in his father's face, only that every councilor at the table read it at once, and two of them began, quietly, to gather their papers.
 
 "Send them what they ask for," Minato said. "Medical staff, supplies, two sealing teams on loan if Sasuke wants them. The man stays where he lives."
 
@@ -84,7 +84,7 @@ Sasuke was waiting at the long-house wall with a map held flat against the board
 
 "Homura?"
 
-"Sulking."
+"Grinding his teeth."
 
 "Good." Sasuke turned the map so Naruto could see it. He had marked the posts in ink, and new ones in red chalk: two at Kaito's door, two at the woodshed side, three along the east approach. "Whites on the outer ring. Reds inside. Kaito never out of sight of two."
 
@@ -118,7 +118,7 @@ Kaito nodded slowly and picked up one of the sleeve guards. He turned it in his 
 
 "Tell Masu."
 
-"I told Masu." His mouth twitched. "She said if it pinched, the bone was coming up crooked, and I should fix my bone."
+"I told Masu." He gave a short snort. "She said if it pinched, the bone was coming up crooked, and I should fix my bone."
 
 Naruto laughed, loud enough that a crow went up off the cold store roof.
 
@@ -150,7 +150,7 @@ Sasuke went down on one knee by the bench, which put him level with Haruka's fac
 
 "Your thread is open," he said. "It's moved twice since the new moon. Hotaru is watching it. If it moves again, someone has to be close enough to put a hand on you."
 
-"Hotaru may watch whatever she likes." Haruka's fingers moved along the cane. "I have been guarded, nephew. Twenty years. I know the sound of a man outside a door who has been told to stay there. I would like to finish my life without that sound."
+"Hotaru may watch whatever she likes." Haruka's fingers moved along the cane. "I have been guarded, Uchiha. Twenty years. I know the sound of a man outside a door who has been told to stay there. I would like to finish my life without that sound."
 
 Nobody said anything. The basin dripped.
 
@@ -206,7 +206,7 @@ Okabe had laid the chalk copy of Kirie's slate at the center of the table, pinne
 
 "Two guards on Kaito," Naruto said, around rice. "Two on Haruka. Outer ring the same."
 
-"She accepted it," said Okabe, surprised.
+"She accepted it," said Okabe, his eyebrows climbing.
 
 "She walked off with it," said Sasuke. "That isn't the same thing."
 

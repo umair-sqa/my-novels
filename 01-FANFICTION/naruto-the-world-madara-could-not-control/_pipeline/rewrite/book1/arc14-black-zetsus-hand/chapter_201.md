@@ -48,7 +48,7 @@ Emi came up with her slate held in both hands. Kirie took the chalk from her, se
 
 Emi did it alone, frowning, her tongue out at the corner, and got it right, and went back to her bench without a word, and sat very straight.
 
-Natsu caught Kirie's eye over the children's heads and lifted his chin a little. She let her mouth move at one corner and went back to the board.
+Natsu caught Kirie's eye over the children's heads and lifted his chin a little. She gave him one quick nod and went back to the board.
 
 ---
 
@@ -82,7 +82,7 @@ The back row went, five of them, grumbling about logs. Kirie set the slate face 
 
 "Middle row," she said. "Go down to the long-house and ask Cook for the tally of turnips. Ask her twice, so she knows you mean it."
 
-The middle row went, delighted to be sent to Cook.
+The middle row hurried out, elbowing each other for the door on their way to Cook.
 
 That left the front bench: Taro, Emi, and a quiet boy named Shō who had not said a word all morning.
 
@@ -138,7 +138,7 @@ When he was finished, he held both slates side by side. The chalk copy was gray 
 
 "That one goes to Okabe," Kirie said. "Sanded, in the book. Whatever happens to this one."
 
-Natsu wrapped the chalk copy in his scarf, as carefully as if it were bread.
+Natsu wrapped the chalk copy in his scarf, cupping the wooden frame with both palms.
 
 ---
 
@@ -160,7 +160,7 @@ Naruto crouched in front of the bench so his eyes were level with the slate. Bot
 
 She touched the frame. "Anyone else on the land who knows this script learned it from me, and I never taught them this form."
 
-Sasuke's left eye had changed. The rings stood in it, steady. He looked at the slate for a long time without moving.
+Sasuke's eyes had changed. The rings stood in both, steady. He looked at the slate for a long time without moving.
 
 "There's chakra in it," he said. "Very little. A thread's worth. It ends in the stone."
 

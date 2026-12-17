@@ -50,7 +50,7 @@ Okabe added the third address.
 
 "Check the courier receipts."
 
-Natsu pulled the narrow ledger closer. Pages turned under his fingers. The bottle cap moved from corner to corner as he used it to hold each sheet flat.
+Natsu pulled the narrow ledger closer. Pages turned under his fingers. He shifted the bent red cap from corner to corner to hold each sheet flat.
 
 "Nothing," Natsu said.
 
@@ -324,7 +324,7 @@ Okabe took a fresh sheet. "Bring me the next house roll."
 
 ---
 
-Okabe checked the sequence three times.
+Later that sixth evening, with snow pressed against the shutters, Okabe checked the sequence three times.
 
 The first time, he used the old house-roll numbers. He placed every missing household beneath its page reference and followed the old entries from the first mark to the last.
 
@@ -370,7 +370,7 @@ Natsu glanced down at the roll. "The one with every family he ever branded or bo
 
 Okabe nodded. "Its pages run in the same order as these rolls."
 
-Kirie's burned hand tightened on the edge of her sleeve.
+Kirie's scarred fingers hooked tight inside the edge of her sleeve.
 
 "Then he's reading from it."
 

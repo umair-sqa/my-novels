@@ -42,7 +42,7 @@ Inside the shed, a lamp was lit. Kaito had not gone to bed. Through the open han
 
 She listened. Rain on the roof, rain on the mud, the drip from the eaves into the barrel. A White coughing at the gate.
 
-Under it, very low, something like a held note.
+Under it, very low, a low, held note.
 
 It came from the well.
 
@@ -60,7 +60,7 @@ They came up out of the well as they had at the new moon, long and black and shi
 
 "Low," she said. "Cut low. Go for the wrists. Leave the heads."
 
-The front Reds cut low. The hands broke like wet clay where the spears hit and came back together a breath later. One got round a spear and closed on a girl's ankle, and the girl went down in the mud with a yell.
+The front Reds cut low. The hands parted in wet clumps where the spears hit and came back together a breath later. One got round a spear and closed on a girl's ankle, and the girl went down in the mud with a yell.
 
 Kenzō was there before Akane could move, his spear through the black wrist and into the ground, pinning it. He leaned on the shaft. The hand writhed and could not come up.
 
@@ -70,7 +70,7 @@ Where it touched the cuff on his wrist, it smoked.
 
 "Then use it. Daichi!"
 
-Daichi was in the second rank. Since February he had stood in the drill line with a spear like anyone else, and he wore one of Masu's test cuffs on his left wrist because he had asked to. He stepped forward and struck the next hand with the cuff itself, an open-handed blow, and the black fingers recoiled as if from a stove.
+Daichi was in the second rank. Since February he had stood in the drill line with a spear like anyone else, and he wore one of Masu's test cuffs on his left wrist because he had asked to. He stepped forward and struck the next hand with the cuff itself, an open-handed blow, and the black fingers snapped back off the metal.
 
 "Like that," Akane said. "Everybody with steel on, use it."
 
@@ -114,7 +114,7 @@ A hand came out of the well for him, faster than the others, reaching. He met it
 
 Kaito stood over the empty mud and breathed.
 
-"Such a small house," said the voice from the doorway, mild and amused, "for what you carry."
+"Such a small house," said the voice from the doorway, mild, with a quiet laugh tucked behind the words, "for what you carry."
 
 "It's my house," said Kaito.
 
@@ -173,7 +173,7 @@ Above the porch, a shutter banged open. Hotaru leaned out into the rain in her n
 
 She was not looking at the well. She was looking at the long-house door.
 
-She turned.
+Akane turned.
 
 The long-house door stood open. Light fell out of it onto the porch and the steps.
 
@@ -207,12 +207,12 @@ Around the well, the black hands had stopped moving. They stood up out of the wa
 
 Haruka stopped.
 
-Akane was close enough now to see her face in the light from the door. Rain ran down it. Her mouth was set. Her eyes were closed, as they always were, and her chin was up.
+Akane was close enough now to see her face in the light from the door. Rain ran down it. Her mouth was set. Her eyes were closed against the rain, and her chin was up.
 
 She turned her face toward her daughter's voice.
 
 For a moment she said nothing, and Akane, running, saw her mother's lips finish the number she had been on.
 
-Then Haruka spoke, quite calmly, as if this were the drill line on any ordinary morning, and Akane one of her pupils.
+Then Haruka spoke, quite calmly, in the same flat tone she used on the drill line on any ordinary morning, and Akane one of her pupils.
 
 "Count the steps."

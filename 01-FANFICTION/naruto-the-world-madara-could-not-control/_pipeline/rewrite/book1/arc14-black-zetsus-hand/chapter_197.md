@@ -188,7 +188,7 @@ His hand jerked once. She held the wrist still.
 
 He opened them.
 
-The mark on his palm went gray at the center. The gray spread outward along the fine lines, and the lines thinned and went out, one after another, until there was only a pale circle on the skin and then nothing.
+The mark on his palm went gray at the center. The gray spread outward along the fine lines, and the lines thinned and went out, one after another, until there was only a faint dark circle left on the skin.
 
 Kenzō stared at his hand.
 

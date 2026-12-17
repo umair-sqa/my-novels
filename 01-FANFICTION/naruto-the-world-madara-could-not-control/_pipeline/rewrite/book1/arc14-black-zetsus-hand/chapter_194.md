@@ -28,7 +28,7 @@ Karin was sorting bottles on the shelves. "On the roof."
 
 Sakura picked up a folded blanket. "Someone needs to sit on that one."
 
-Karin's mouth twitched, and she went back to the bottles.
+Karin let out a quick breath through her teeth and went back to the bottles.
 
 The clinic door opened. A White stepped in with sleet melting on his shoulders.
 

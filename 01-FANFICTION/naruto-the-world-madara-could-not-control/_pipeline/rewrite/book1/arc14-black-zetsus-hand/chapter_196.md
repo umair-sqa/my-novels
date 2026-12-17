@@ -34,7 +34,7 @@ Nanami came across from the long-house. A clean bandage covered the cut on her c
 
 "And the three by the fence?"
 
-Nanami's mouth tightened. "Daisuke's been digging there since first light. Rope, a boot, one mitten. That's all."
+Nanami's chin went up a fraction. "Daisuke's been digging there since first light. Rope, a boot, one mitten. That's all."
 
 Akane stood up. "Change the watch on the annex every two hours. Two inside, two at the door."
 
@@ -236,7 +236,7 @@ Haruka's fingers moved around the cup. "Sayo."
 
 "Why say her name at Kaito?"
 
-"Her arms made that sound when she was frightened. Bone on bone." Haruka set the cup down. "I heard it last night and I was back in that corridor."
+"Her arms made that sound when her breath went short. Bone on bone." Haruka set the cup down. "I heard it last night and I was back in that corridor."
 
 Akane's thumb moved along the fork's shaft.
 
@@ -252,7 +252,7 @@ Haruka's head turned a little toward the yard, toward the two sets of feet cross
 
 Akane waited. Haruka picked up her cup again and held it without drinking.
 
-Akane's mouth went flat. Twenty years in the Count's rooms, and every answer the woman gave her was the size of a coin.
+Akane pressed her thumb hard against the fork shaft. Twenty years in the Count's rooms, and every answer the woman gave her was the size of a coin.
 
 She stood. "Stay inside today. The yard's full of strangers."
 

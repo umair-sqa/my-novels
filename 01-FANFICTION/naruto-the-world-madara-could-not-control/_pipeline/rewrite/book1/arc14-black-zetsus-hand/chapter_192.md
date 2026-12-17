@@ -50,7 +50,7 @@ She took a folded letter from inside her coat. The paper had been wrapped in oil
 
 "I'm Kirie."
 
-Masu held it out without surprise.
+Masu held it out, her face unchanged.
 
 The letter was short. Saeko wrote that Masu was her cousin, a smith from the northern settlements, carrying the first load of a steel her family had kept from the Count's ships. The Count's men had used her family's forges for generations, for chain, anchors and fittings on the hulls that carried branded people across the sea.
 
@@ -126,7 +126,7 @@ Akane watched her go in and out twice.
 
 "Saeko mentions very little."
 
-The corner of Akane's mouth moved.
+Akane folded her arms and looked past the bars.
 
 "Keep everyone off those bars," Kirie said. "I want to test them first."
 
@@ -398,7 +398,7 @@ She turned her book to the calendar page she had copied at the bench-house and h
 
 ---
 
-Yori and Goro came back with the guard before the evening bell.
+Wind lifted loose snow off the sealed well barriers as Yori and Goro came back with the guard before the evening bell.
 
 Kirie kept them outside the rope.
 

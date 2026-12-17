@@ -146,7 +146,7 @@ Haruka picked up the thread again.
 
 "So he could find anything again."
 
-She wound the thread around her finger.
+She pinched the loose end of thread between thumb and forefinger.
 
 "He did not trust memory. He trusted marks on paper. A man could lie about a name. A clerk could change a face in a report. The number stayed where it was written."
 
@@ -414,7 +414,7 @@ Haruka reached for her cup, found it empty, and set it down.
 
 "I haven't seen either of them today."
 
-Haruka's mouth tightened.
+Haruka set her cup down hard enough to click.
 
 "Then send a bird."
 

@@ -34,7 +34,7 @@ Natsu thought about that, and wrote *ten* on the slate.
 
 Kirie came in with her scarf wound to the chin and her book under her arm, her burned hand inside her sleeve as always. She set a bundle of copied sheets on the table.
 
-"Every collar I could copy without touching the stone," she said. "East wells, north well, the one behind the bench house. The new cuts are the same hand as before. The east well was hard. Water has started to fill the lower strokes."
+"Every collar I could copy without touching the stone," she said. "East wells, north well, the one behind the bench-house. The new cuts are the same hand as before. The east well was hard. Water has started to fill the lower strokes."
 
 "Has it climbed?"
 
@@ -60,7 +60,7 @@ She laid down the last copy. Below Kaito's name on the collar of the east well, 
 
 "Read it plainly."
 
-Kirie's mouth tightened. "The plain word is *key*."
+Kirie pressed her good palm flat on the book. "The plain word is *key*."
 
 Okabe took his coat off the hook before it had stopped steaming.
 
@@ -171,13 +171,15 @@ Okabe laid the copies one more time end to end. Families. Then the body. Then th
 
 "Or he waits, and asks for one with the other."
 
-Okabe studied the slate. He disliked the shape of it, and he disliked how neat it was. He liked neat things. He trusted them less every year.
+Okabe studied the slate. He tapped the edge of the slate with one fingernail. A tidy column was supposed to close a matter. Lately every tidy column he built opened another door.
 
 "Kirie, take this to Sasuke and Naruto. Today. Both of them, together." He wrote the summary out on a fresh sheet in six lines, reached for the sand, and stopped.
 
 The watchers page lay open under his elbow.
 
-The page was old paper, the Count's paper, gone the color of weak tea. Okabe had sanded every sheet he had ever copied, and Kirie sanded hers, and the sand left a fine grit in the fibers that caught the light. Down the margin of this page, beside the line about the shaft, the grit had been brushed flat by a finger. Someone had followed that line slowly, and recently.
+The page was old paper, the Count's paper, gone the color of weak tea. Okabe had sanded every sheet he had ever copied, and Kirie sanded hers, and the sand left a fine grit in the fibers that caught the light.
+
+Down the margin of this page, beside the line about the shaft, the grit had been brushed flat by a finger. Someone had followed that line slowly, and recently.
 
 "Natsu," Okabe said.
 

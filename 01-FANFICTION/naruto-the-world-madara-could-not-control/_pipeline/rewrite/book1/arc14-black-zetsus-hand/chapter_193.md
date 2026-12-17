@@ -118,7 +118,7 @@ The Mist envoy rapped the table with two fingers.
 
 "How many people have to vanish before your channels are any use?"
 
-A samurai at the door shifted his weight. The rider's mouth tightened.
+A samurai at the door shifted his weight. The rider flattened his palm over the document case.
 
 Kenzō set his wrapped hand on the table.
 
@@ -210,7 +210,7 @@ The Sand envoy nodded slowly. "That's a fair question."
 
 Kenzō watched the room split along its old lines.
 
-Under the table his wrapped hand pressed against his knee. The skin beneath the cloth had healed, and the mark had stayed. He could feel its outline whenever he closed his fingers.
+Under the table the bandaged palm pressed against his knee. The skin beneath the cloth had healed, and the mark had stayed. He could feel its outline whenever he closed his fingers.
 
 Every season he came to Iron, sat under the same rafters and heard five villages explain why their needs came first. He carried the land's register, its border agreements and the names of people who had lived through the Count. He had learned to make this room useful. It had never cost him this much to do it.
 

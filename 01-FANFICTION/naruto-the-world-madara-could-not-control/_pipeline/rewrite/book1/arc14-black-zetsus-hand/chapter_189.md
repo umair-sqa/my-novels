@@ -108,7 +108,7 @@ Natsu glanced at the solid trough.
 
 ---
 
-The eastern lane filled with ordinary morning sounds.
+Frost still glazed the wheel ruts as the eastern lane filled with ordinary morning sounds.
 
 A cart creaked past the granary. Someone called for a missing goat. Two women carried baskets toward the kitchen sheds, and the cook at the long-house sent a boy back for another bundle of firewood.
 
@@ -512,7 +512,7 @@ Okabe turned the register toward Natsu and laid one finger beside the three line
 
 "Open the register of the living to the Rice country page."
 
-Natsu reached for the bottle cap.
+Natsu's hand stopped beside the inkstone.
 
 Okabe kept his finger where it was.
 
