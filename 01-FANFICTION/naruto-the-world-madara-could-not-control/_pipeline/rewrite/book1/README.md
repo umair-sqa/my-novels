@@ -18,6 +18,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 8. Holding the Stone (Book 2) | `arc08-holding-the-stone/` | 95 to 110 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc08_review.md`, `reviews/arc08_chatgpt.md`) |
 | 9. The Well (Book 2) | `arc09-the-well/` | 111 to 126 | done (Cursor drafts, Cursor review `reviews/arc09_review.md`, ChatGPT review `reviews/arc09_chatgpt.md`, Claude final pass) |
 | 10. Clause Nine (Book 2) | `arc10-clause-nine/` | 127 to 142 | done (Cursor first drafts, Claude final pass; reviewed by Cursor and ChatGPT, see reviews/arc10_review.md and reviews/arc10_chatgpt.md) |
+| 11. The Empty Circle (Book 2 ends) | `arc11-the-empty-circle/` | 143 to 160 | 143 to 151 drafted (Cursor first drafts, Claude final pass); 152 to 160 in drafting |
 
 ## Chapters
 
@@ -165,6 +166,15 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 140 | Noon | Shikamaru | `arc10-clause-nine/chapter_140.md` |
 | 141 | Forty Threads | Sasuke | `arc10-clause-nine/chapter_141.md` |
 | 142 | Points Up | Kenzō | `arc10-clause-nine/chapter_142.md` |
+| 143 | Bandages | Naruto | `arc11-the-empty-circle/chapter_143.md` |
+| 144 | House Hands | Kirie | `arc11-the-empty-circle/chapter_144.md` |
+| 145 | The Trial | Okabe | `arc11-the-empty-circle/chapter_145.md` |
+| 146 | The Names | Shikamaru | `arc11-the-empty-circle/chapter_146.md` |
+| 147 | Caravan Salt | Gaara | `arc11-the-empty-circle/chapter_147.md` |
+| 148 | Sea Caves | Mei | `arc11-the-empty-circle/chapter_148.md` |
+| 149 | The Mine | Darui | `arc11-the-empty-circle/chapter_149.md` |
+| 150 | Quarry Dust | Kurotsuchi | `arc11-the-empty-circle/chapter_150.md` |
+| 151 | Ink and Wood | Sai | `arc11-the-empty-circle/chapter_151.md` |
 
 ## Inside each arc folder
 
