@@ -1,0 +1,26 @@
+# Arc 19: Outposts (chapters 273 to 288)
+
+Carried in: Sasuke came home from Madara's red-rock world on 8 October, year twelve, with a charcoal copy of Madara's slate (eleven worlds: seven alive, four dead) and the black stone marking the eleventh, a peopled world whose great tree was cut and its towns emptied a few years ago (272). Madara's advice: pin a road at both ends with marks so no eye has to hold it. Kakashi has Flying Thunder God; Minato's stakes mark the Greenreach line; Kenzō set forty moon stones (269); Jūgo keeps the far side; Hibiki has drawn the plain and marked where houses should go. Ishiki: "the clan counts trees."
+
+Shape: from a secret to a system. The arc turns the one door into gates, the gates into a treaty, the treaty into worlds that have to be won. Vary the kinds of chapter: craft and failure (274, 275), founding (276, 277), politics (278 to 280), two fights on new worlds (282 to 285), a working montage (286), a quiet hub chapter (287), dread (288).
+
+| Ch | Title | POV | Date | What happens | Last line (hook) |
+|---|---|---|---|---|---|
+| 273 | The Slate | Sasuke | 14 Oct, yr 12 | The Council sees the slate in a closed room. Ishiki reads the cut tree: his clan harvests a world's fruit and leaves. Council agrees the slate stays secret and Greenreach gets settled. Minato offers his formula. | "Then teach me the part you don't write down." |
+| 274 | The Formula | Minato | late Oct | Minato teaches Sasuke the Flying Thunder God formula in the Konoha training ground; Sasuke reads it with the Rinnegan and sees the gap Minato never meant to leave; Kamui's room could sit inside it. | The test ring burns through the table and keeps going. |
+| 275 | Two Rings | Sasuke | Nov | Masu forges two seal-steel rings. Failures: a ring that opens on rock, one that pulls the drill post through. Kakashi and Karin help. The first pair holds for a minute, then an hour. | Naruto walks to Greenreach and back while Sasuke sleeps at the kitchen table. |
+| 276 | Settlers | Hibiki | Nov | The call for settlers; Okabe's register; who signs and why; Kenzō named head of the outpost, Hibiki its clerk; Sakura's medical terms; families from three nations. | Three hundred and twelve names on the first day. |
+| 277 | The Bench | Kenzō | Dec | The founding at Greenreach: a bench, a register, a stone by the river ford. The bull watches from the trees. First barley sown in warm rain. | The calf eats the first row of barley to the ground. |
+| 278 | Charters | Okabe | Jan, yr 13 | The nations learn of the gate and want their own. Charters, shares, Kurotsuchi and the Raikage push; Sasuke's power beat: the gates exist because he allows them, on his terms. | Mifune offers Iron's hall for a treaty. |
+| 279 | The Gate Treaty | Mifune | Feb | Signing in Iron's hall in snow. Terms: gates licensed by the land; each great nation gets a major world; no war over resources; one seat held back for small nations. | "The first bid is tomorrow." |
+| 280 | The First Bid | Kurotsuchi | Feb | A green world from the slate is put to bid; Stone, Cloud and Sand all want it. The Rain envoy takes the held-back seat and wins it, on the condition that Rain holds it alone. | "Rain will hold it alone." |
+| 281 | Amane | Rain envoy (named Amane) | Mar | Rain's small company crosses to the green world; tunnelers, umbrellas, no army; what Rain is after the war. | Something under the grass is breathing in time with them. |
+| 282 | Saltglass | Suzu | Mar | Mist's water world: Mei's first ships, Hisame's ice stores; the Glass Tide, a sea that hunts as one animal, swallows a ship whole. | The sea stands up. |
+| 283 | The Glass Tide | Hisame | Mar | The fight on the water; cutting it turns it to water; Suzu and Hisame freeze a channel; the Tide stops, studies the ice, and lets the ships back out. | The Tide leaves one fish on the ice, alive. |
+| 284 | Ironfall | Kurogane | Apr | Stone's quarry world. The Hive Mountain, stone insects by the billion with one mind, ate the first mining crew. Kurogane's spears and the Purples' Enjin lines. | The whole mountain turns to face them. |
+| 285 | Forty Graves | Kurotsuchi | Apr | The fight at Ironfall; Enjin lines against the swarm; a deal of ground rather than a victory; Stone keeps a quarry and buries forty. | "Write it down. Forty." |
+| 286 | Seal-Steel | Masu | May | The working spring: Masu's forge on seal-steel ore from Ironfall, the cold world for Hisame's stores, farms at Greenreach feeding the land, money coming in. | A letter from Madara left on the bed, the first in a year. |
+| 287 | The Gate Hall | Naruto | June | The land as the hub of gates; Naruto and Sasuke on the roof; the black stone on Sasuke's desk; Madara's letter: he has found the Dead World's road. | "He wants to show you something." |
+| 288 | Running | Hibiki | late June | Night at the Greenreach outpost: every animal on the plain runs one way all night, away from something on the horizon; the bull stands at the line. | The bull turns its back to the forest and faces the dark. |
+
+Defaults (his to change): the Rain envoy gets a name, Amane; first gate pair at the drill yard and Greenreach; 312 first settlers; Kenzō heads the outpost and Hibiki is its clerk; the treaty is signed in Iron in February, year thirteen; the green world goes to Rain; Stone buries forty at Ironfall.
