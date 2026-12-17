@@ -36,6 +36,8 @@ Then two chairs with nobody in them yet.
 
 Behind Minato, along the wall, stood the Leaf's council. Homura in his gray robes, with his long face set. Koharu beside him. The Nara elder, who looked as if he would rather be asleep. Two jōnin at the door.
 
+On a stool in the corner behind Kenzō's chair sat Kirie, Kōgetsu's clerk, with a writing board on her knees and the survey copies in a satchel at her feet; the summit had asked for a second record, and Okabe had sent her.
+
 The cicadas were very loud through the open windows. A runner came in with a tray of water cups, set one at each place, and went out again without lifting his eyes. Nobody drank.
 
 Kenzō slid his cup an inch across the wood and left a wet ring, and then he put his cuffed hand in his lap under the table, where the brand could not be seen, and kept it there.
