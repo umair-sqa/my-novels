@@ -114,7 +114,7 @@ At noon they stopped for water. Sakura and Kirie carried it round in clay cups, 
 
 Okabe, going to refill his ink, passed Kurotsuchi and Sasuke at the water jar. They stood side by side, both facing the tree.
 
-"My grandfather," Kurotsuchi was saying, low, "lay in a bed for the last three years of his life because his back was broken in four places and no medic in Iwa could close it."
+"My grandfather," Kurotsuchi was saying, low, "has lain in a bed for three years because his back is broken in four places and no medic in Iwa can close it. He still writes my letters for me, lying down."
 
 "You know what Stone is, Uchiha. We dig. We get crushed. Every family in my village has a man who can't walk." She drank, and wiped her mouth. "So yes, I sent a thief. And I'd send him again."
 
