@@ -1,6 +1,6 @@
 # Chapter 322: Ripe
 
-*21 March to 2 April, year fourteen. Shikamaru's office on the tower's second floor in Konoha, then the monk's room on the land, then the Gate Hall in the last cold week before spring.*
+*20 March to 2 April, year fourteen. Shikamaru's office on the tower's second floor in Konoha, then the monk's room on the land, then the Gate Hall in the last cold week before spring.*
 
 Sasuke came in without knocking, at half past seven in the morning, and put a stack of paper down on top of the report Shikamaru was reading.
 
@@ -122,7 +122,7 @@ They talked to Minato at noon, upstairs, with the door shut. Minato read the thr
 
 What Shikamaru needed took eleven days.
 
-He needed to know where they would come. He couldn't know that, so he needed to know quickly when they had, anywhere. The land had four gates of its own now and eleven licensed ones: Greenreach, Saltglass, Ironfall, Amane's green world, the cold world with Hisame's ice stores, six smaller holdings in four nations, and the ring in the eighth bay that went to the dead world.
+He needed to know where they would come. He couldn't know that, so he needed to know quickly when they had, anywhere. The land had four gates of its own now and eleven licensed ones: Greenreach, Saltglass, Ironfall, Amane's green world, the cold world with Hisame's ice stores, five smaller holdings in four nations, and the ring in the eighth bay that went to the dead world.
 
 He spent two days with Shun at the drill yard. Shun was a big quiet man from the land's first year who felt chakra as plainly as other people heard a noise in the next room, and he had trained eight more to do it, three of them Whites from Greenreach.
 
@@ -170,7 +170,7 @@ Shikamaru wrote down the time and didn't say anything. He put a mark beside it.
 
 The Council came on the twenty-eighth, in the Gate Hall, on folding chairs, because there wasn't time to cross to Iron.
 
-It went about as Shikamaru had expected. The Raikage wanted to go up the eaters' road with an army and find whoever had looked through the husk. Mei wanted to know how far up the road an army could walk on the dead world with nothing to eat and no chakra in the ground. Gaara asked how many of them there were.
+It went about as Shikamaru had expected. The Raikage wanted to go up the eaters' road with an army and find whoever had looked through the husk. Chōjūrō wanted to know how far up the road an army could walk on the dead world with nothing to eat and no chakra in the ground. Gaara asked how many of them there were.
 
 When Ishiki said he didn't know, Gaara wrote that down as if it were an answer.
 

@@ -46,9 +46,9 @@ It put its head down and faced north.
 
 They came up through the grass until Hibiki could see their faces.
 
-The small one was a young man, or looked like one. He was slight and pale, as pale as the husks in Kirie's book, with white hair cut short and a white robe with a high collar that fell to his ankles.
+The small one was a young man, or looked like one. He was slight and pale, as pale as old chalk, with white hair cut short and a white robe with a high collar that fell to his ankles.
 
-A small horn stood out from the middle of his forehead, smooth and white, no longer than a thumb. His eyes were pale too. He kept both hands tucked inside his sleeves as he walked.
+A small horn stood out above his right eye, smooth and white, no longer than a thumb. His eyes were pale too. He kept both hands tucked inside his sleeves as he walked.
 
 The big one was the biggest person she had ever seen.
 
@@ -58,7 +58,7 @@ He carried nothing. His arms hung loose at his sides, and each of his hands was 
 
 They stopped thirty paces from the moon stones. The bull stood between them and the barley with its head down and its breath smoking.
 
-The young man considered the bull for a moment with mild interest. Then his eyes went past it, at the barley, and the clearing, and the bench-house, and the twenty Whites standing in a line in front of it with their staves. His eyes moved over all of it slowly, from left to right, as if he were reading.
+The young man tipped his head and considered the bull. After a while his eyes went past it, at the barley, and the clearing, and the bench-house, and the twenty Whites standing in a line in front of it with their staves. His eyes moved over all of it slowly, from left to right, as if he were reading.
 
 "Kinshiki," he said. His voice was light and clear, and it carried. "Move the animal."
 
@@ -88,7 +88,7 @@ He went alone. He had his hands empty at his sides, and he stopped on the near s
 
 The young man tilted his head.
 
-"You keep a register," he said. He seemed pleased by it. "Of course you do. Every field likes to write itself down." He drew one hand out of his sleeve and turned it palm up, and Hibiki saw something on the palm, a mark like a ring drawn in ink, dark and round, with smaller rings inside it. "I want to know who cut my thread."
+"You keep a register," he said. The corners of his mouth lifted a little. "Of course you do. Every field likes to write itself down." He drew one hand out of his sleeve and turned it palm up, and Hibiki saw something on the palm, a mark like a ring drawn in ink, dark and round, with smaller rings inside it. "I want to know who cut my thread."
 
 "Nobody here."
 

@@ -106,7 +106,7 @@ It hit the violet plate on his chest and broke over it. It ran off his shoulders
 
 Momoshiki stared at his own palm.
 
-"That's not fair," he said, almost plaintively.
+"That's not fair," he said, his voice going thin and high.
 
 Twenty-five.
 

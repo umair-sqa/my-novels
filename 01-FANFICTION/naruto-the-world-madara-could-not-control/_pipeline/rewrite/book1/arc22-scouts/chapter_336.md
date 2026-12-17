@@ -6,7 +6,7 @@ Toki counted the steps on his first night down, and the bars, and the bricks in 
 
 Then he sat down on the stool outside the bars and opened his notebook on his knee, and counted the prisoner's breaths.
 
-It was the twelfth night of the watch and his third turn at it. Shikamaru had set the rota himself, in pencil, on the back of a supply sheet pinned to the yard door. Two to a shift, four hours each, round the clock.
+It was the twelfth night of the watch and his third turn at it. Shikamaru had set the schedule himself, in pencil, on the back of a supply sheet pinned to the yard door. Two to a shift, four hours each, round the clock.
 
 Toki's name was on it three times, between Minato's and Gai's. He had asked for it. Shikamaru had studied him for a moment over the sheet with his tired eyes, and then written him in.
 
@@ -68,7 +68,7 @@ He gave the same answer every time, and every time it was the true one.
 
 "Just go," said Momoshiki.
 
-"The lightning went into me when I was thirteen. It didn't go back out. It's in my legs and my lungs and my heart. The healers said it should have killed me. It didn't. It stayed." He touched the burn on his neck, without thinking. "So I go."
+"The lightning went into me when I was fourteen. It didn't go back out. It's in my legs and my lungs and my heart. The healers said it should have killed me. It didn't. It stayed." He touched the burn on his neck, without thinking. "So I go."
 
 For a while the young one on the cot was silent. His eyes had gone up to the ceiling, to the thirty-one bricks of the arch, and his ribs rose in small quick pulls, and Toki counted them. Eleven. Twelve. Thirteen.
 
@@ -94,7 +94,7 @@ Toki weighed it, and kept weighing it, while the lamp ticked on its hook.
 
 Then he stood up, and took the key off its nail by the lamp, and unlocked the barred door, and stepped through it into the cellar. The script round the frame hummed against his skin as he passed. He crouched down by the cot.
 
-Close up, the young face was terrible. It had fallen in at the temples and under the cheekbones. The horns that had grown on the meadow had cracked further, both of them, and one had broken off at the tip and lay on the pillow beside his head, a small curved piece of white bone. The long hair was dull and lank. He smelled of fever and clay.
+Close up, the young face had almost lost its shape. It had fallen in at the temples and under the cheekbones. The horns that had grown on the meadow had cracked further, both of them, and one had broken off at the tip and lay on the pillow beside his head, a curved piece of bone. The long hair was dull and lank. He smelled of fever and clay.
 
 "There," said Momoshiki. "That's better."
 

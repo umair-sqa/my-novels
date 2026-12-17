@@ -46,7 +46,7 @@ They went out past the river houses, the three of them, with one lamp.
 
 The barley Naruto had planted in the sage soil stood knee high now along the library wall, and its heads had gone pale and heavy. Nothing else had color. Past the last of the houses the rows began, and the lamp carried a small yellow room of light that moved along with them through the gray.
 
-Sasuke let the Rinnegan open.
+Sasuke let his left eye open.
 
 The dead world looked the same through it as it always did. Cold stone, empty roots, the long dark ridges of the cradles running off on either side, and nowhere any light. There was no chakra in this ground. It drank whatever you brought and gave nothing back.
 
@@ -86,7 +86,7 @@ The face had nothing in it. Ishiki had told them that on the first night, by the
 
 A curve where a brow should go. A ridge for a nose. Two shallow hollows, smooth as the inside of a spoon, where the eyes would have been if anybody had made eyes.
 
-With the Rinnegan, Sasuke could see that both hollows held a ring.
+With the Rinne Sharingan, Sasuke could see that both hollows held a ring.
 
 Two thin rings of the same coal-gray light, one in each hollow, set where pupils would be. They were very still. They were pointed upward, at the sky, at nothing. At the line.
 

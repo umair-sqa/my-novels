@@ -6,7 +6,7 @@ The cell had been a root store until the tenth of April.
 
 Tane had kept potatoes in it herself the winter before, and carrots in sand.
 
-There had been the big crocks of pickled cabbage that Okabe's housekeeper made every autumn and nobody but Okabe could eat, too. On the afternoon of the ninth, with the meadow still smoking, Minato's people had carried all of that up the stairs and out into the yard, 
+There had been the big crocks of pickled cabbage that Okabe's housekeeper made every autumn and nobody but Okabe could eat, too. On the afternoon of the ninth, with the meadow still smoking, Minato's people had carried all of that up the stairs and out into the yard.
 
 Karin had spent four hours on her knees on the clay floor with her chains and her brushes, and by evening there was a door on it with iron bars and a ring of black script round the frame that hummed if you put your hand near it.
 
@@ -30,7 +30,7 @@ He stayed.
 
 There had been a meeting about it the night before, in the Gate Hall, with half the Council still bandaged.
 
-Tane had gone because Sakura asked her to. She had sat at the back by the wall with the green book on her knees and listened to the Tsuchikage say *kill it* in four different ways. Kurotsuchi had a good voice for it. She said it plainly and coldly and without any temper, as a fact about weather. Thirty-eight dead on the plain. Sixty-one at Saltglass.
+Tane had gone because Sakura asked her to. She had sat at the back by the wall with the green book on her knees and listened to the Tsuchikage say *kill it* in four different ways. Kurotsuchi had a good voice for it. She said it plainly, her hands flat on the table, as a fact about weather. Thirty-eight dead on the plain. Sixty-one at Saltglass.
 
 The thing in the cellar had killed every one of them, and if it got its hands free for one minute it would open the sky and go home and come back with more.
 
@@ -52,7 +52,7 @@ Tane had stood up. She hadn't planned to. Her knees did it.
 
 "I wrote the oath," she said. "It's the first page of my book. Sakura signed it, and Karin, and Tsunade's people in Konoha. It's in the Kindling law. Whoever's in your hands is your patient." She held the green book up so they could see the cover. "It doesn't say whoever you like."
 
-Nobody had said anything for a while after that. Then the Raikage had grunted, and Mei had tapped the table once, and Kurotsuchi had rolled her eyes up to the rafters and said *fine, then, keep it, but I want it chained to the wall,* and that was the meeting.
+Nobody had said anything for a while after that. Then the Raikage had grunted, and Chōjūrō had tapped the table once, and Kurotsuchi had rolled her eyes up to the rafters and said *fine, then, keep it, but I want it chained to the wall,* and that was the meeting.
 
 ---
 

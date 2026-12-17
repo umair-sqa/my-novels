@@ -102,7 +102,7 @@ Toki, at the end of the Cloud row, sat up with a jerk.
 
 Toki began to answer and stopped. His eyes went down to his own knees.
 
-"Maybe," he said at last. I never thought about it."
+"Maybe," he said at last. "I never thought about it."
 
 "Think about it," said Kakashi, and sat down.
 

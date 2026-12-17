@@ -130,9 +130,11 @@ He let go. His palm was white with frost burn.
 
 He laughed.
 
-It was a light, surprised, delighted laugh, and it was the worst sound she had ever heard.
+It was a light, bright laugh, high and quick, and it was the worst sound she had ever heard.
 
 "Kinshiki," he called. "Come and look at this one."
+
+Out on the north strand the ring flared white. Something went along the quay and back, too quick to be anything but light, and the young man's head turned to follow it. His open palm closed on nothing.
 
 ---
 
@@ -152,13 +154,13 @@ When she came up coughing, the fires along the quay were out.
 
 Both of them stood in the drenched smoking wreck of the town. The big one had his axe on his shoulder. The young man was wringing the water out of his sleeve.
 
-"This world has teeth," he said. He sounded pleased about it. His eyes found Suzu, sitting in the wet with her white arms. "So do you. I'll see you again."
+"This world has teeth," he said, and the corners of his mouth curved. His eyes found Suzu, sitting in the wet with her white arms. "So do you. I'll see you again."
 
 The seam opened beside him. They went into it. It closed.
 
 ---
 
-The ring opened on the north strand a moment later, and someone came through it so fast that Suzu thought at first it was a light moving.
+The light on the strand was still moving.
 
 It was Toki. He was across the salt to the quay before she had got her knees under her. He went past her and came back with a child under each arm, and went past again, and came back with Hisame over his shoulder. His face was white and set. She didn't see his feet touch the ground.
 

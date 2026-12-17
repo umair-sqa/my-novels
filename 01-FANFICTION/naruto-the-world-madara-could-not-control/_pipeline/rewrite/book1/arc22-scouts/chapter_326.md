@@ -90,7 +90,7 @@ Natsu nodded and went.
 
 Mei came through at six.
 
-She came alone through the Saltglass bay, without the Mizukage's coat, in a plain gray traveling cloak with the hood back and her long hair tied up any way. She had been on the island since noon. Her boots were white to the ankle with salt and her hands were black with soot.
+She came alone through the Saltglass bay, without her Mist coat, in a plain gray traveling cloak with the hood back and her long hair tied up any way. She had been on the island since noon. Her boots were white to the ankle with salt and her hands were black with soot.
 
 She walked the long ward from one end to the other.
 

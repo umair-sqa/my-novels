@@ -168,7 +168,7 @@ Kinshiki moved. The axe came off his shoulder.
 
 Feet on the slope. A great many feet, coming down from the hill.
 
-Ishiki turned his head the other way, slowly, with Tane's hands still on his chest. Shikamaru was coming down the hill with his flags rolled under his arm, not running, walking fast. Behind him, a few paces back, came Naruto with his hands out of his pockets and his face gone very still, and Sasuke beside him with his eyes open and the rings in them turning.
+Ishiki turned his head the other way, slowly, with Tane's hands still on his chest. Shikamaru was coming down the hill with his flags rolled under his arm, walking fast without breaking into a run. Behind him, a few paces back, came Naruto with his hands out of his pockets and his face gone very still, and Sasuke beside him with his eyes open and the rings in them turning.
 
 Madara was still on the steps. Ishiki could just see him at the top of the hill, sitting with his stick across his knees.
 

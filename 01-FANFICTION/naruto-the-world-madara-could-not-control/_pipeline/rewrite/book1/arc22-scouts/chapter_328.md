@@ -66,7 +66,7 @@ The panther went into the right palm like smoke going up a chimney. The wind ben
 
 The gold sand dropped in a dead heap on the grass. Gaara's people stood with their hands still up.
 
-Momoshiki lowered his palms. He looked thoughtful.
+Momoshiki lowered his palms. His brows drew together for a moment.
 
 "That's a great deal," he said. "Thank you."
 

@@ -18,7 +18,7 @@ Kenzō was on the bench with his hands in the water. He lifted his head when Tok
 
 Kenzō lifted his hands out of the basin.
 
-Toki had seen lightning burns. He had one up the side of his own neck from when he was sixteen and showing off. These were worse. Two stripes across each palm, black at the middle and red at the edges, where something had lain across them hard and hot.
+Toki had seen lightning burns. He had one up the side of his own neck, from a storm line when he was fourteen. These were worse. Two stripes across each palm, black at the middle and red at the edges, where something had lain across them hard and hot.
 
 "His axe," said Kenzō. "The big one. I held it."
 
@@ -146,7 +146,7 @@ The night clerk was asleep again with his chin in his hand. Shikamaru was not as
 
 "Ten." Shikamaru made a mark. "Saltglass?"
 
-"Mist locks their ring at dusk. Mei's rule, since the Tide." Toki lowered himself onto the foot of the cot. His legs were shaking a little now, at last, in the big muscles above the knees. "The harbor master opens it at first light. Never a minute before. For nobody."
+"Mist locks their ring at dusk. Chōjūrō's rule, since the Tide." Toki lowered himself onto the foot of the cot. His legs were shaking a little now, at last, in the big muscles above the knees. "The harbor master opens it at first light. Never a minute before. For nobody."
 
 "Sleep," said Shikamaru. "Two hours. I'll wake you."
 

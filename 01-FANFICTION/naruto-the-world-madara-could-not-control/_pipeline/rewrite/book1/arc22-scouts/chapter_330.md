@@ -92,7 +92,7 @@ Momoshiki frowned.
 
 "What is that?" he said.
 
-He sounded honestly curious. He tipped his head to one side and studied the plates on Naruto's chest, the tight gold sleeves, the folded tails, as a man studies a lock he hasn't met before.
+His pale brows lifted a fraction. He tipped his head to one side and studied the plates on Naruto's chest, the tight gold sleeves, the folded tails, as a man studies a lock he hasn't met before.
 
 "It's a coat," said Naruto.
 
@@ -180,7 +180,7 @@ Momoshiki came round the big man's body and stood looking down at him. The young
 
 "I'm sorry," he said, quite gently. "You've been good to me. You were good to my father."
 
-Kinshiki's eyes were open. He looked up at his master. There was no surprise in the old face at all. He had known this was in the bags he carried, Naruto thought. He had known it since before he left home.
+Kinshiki's eyes were open. He looked up at his master. The old face stayed flat and quiet. He had known this was in the bags he carried, Naruto thought. He had known it since before he left home.
 
 "Young master," said Kinshiki.
 

@@ -22,7 +22,7 @@ Toki came in last of all, shook the water off his collar, and counted the room u
 
 ---
 
-"Four days," said Shikamaru, "the monk's been talking to the prisoner."
+"Since yesterday," said Shikamaru, "the monk's been talking to the prisoner."
 
 He opened the notebook.
 
@@ -92,7 +92,7 @@ He came back to the table and turned to a fresh page in the notebook and drew an
 
 He drew a ring round the circle, a good way out from it, a thin line. "So we go there. We put something there. A post. A station. A house in the dark with sensors in it, looking out."
 
-"Looking out at what?" said Mei.
+"Looking out at what?" said Chōjūrō.
 
 "At the sea. At the road. If they open a sky over us, they have to cross the dark above it first. A sensor up there feels them before they reach the air. We get minutes. Maybe an hour." He drew a small square on the ring. Then another, on the far side. Then a third. "One isn't enough. The world turns. We need them all the way round."
 
@@ -134,7 +134,7 @@ Nobody said anything for a while.
 
 "And who pays for it?" said Kurotsuchi. She had sat down again, and her voice had gone dry and practical. "Twelve houses on twelve rocks in the dark. Sensors to sit in them in shifts. Food carried up. Water. Air, if there isn't any. Stone hasn't got that kind of money and neither has anybody else at this table."
 
-"Mist has shipwrights," said Mei. "Who've built for the sea since before any of us were born. A house with no air in it is only a ship that stays still."
+"Mist has shipwrights," said Chōjūrō. "Who've built for the sea since before any of us were born. A house with no air in it is only a ship that stays still."
 
 "I can grow the frames," said Naruto, from beside Sasuke. He held up his good right hand. "Wood Style. Up there, down here, doesn't matter. Trees don't care."
 

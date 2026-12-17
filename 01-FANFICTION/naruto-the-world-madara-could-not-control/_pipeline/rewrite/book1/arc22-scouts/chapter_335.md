@@ -12,7 +12,7 @@ It was short.
 
 *Hibiki. Everyone here who can be saved is being saved. Kenzō's palms are coming along and he will be back to you on the twentieth, though Karin says he is to hold nothing heavier than a cup until midsummer and you are to see that he does not. I have one question and you are the only person who will know.*
 
-* What is the barley called? The barley at the ford, that came up green in March. Somebody here has asked me and I promised I would find out. Tane.*
+*What is the barley called? The barley at the ford, that came up green in March. Somebody here has asked me and I promised I would find out. Tane.*
 
 Hibiki read it twice. Then she turned it over to check the back, in case there was more. There wasn't.
 
@@ -66,7 +66,7 @@ The bull had lain where it fell for eighteen days.
 
 Nobody had been able to move it. It was the size of a hay wagon.
 
-In the first days nobody had wanted to go near the moon stones at all, and then there had been the run, and Toki at the bench writing, and the children going off to Konoha in the wagons, and the news from the meadow coming in by flare and then by runner, thirty-eight, forty-one.
+In the first days the moon stones stood empty. Then there had been the run, and Toki at the bench writing, and the children going off to Konoha in the wagons, and the news from the meadow coming in through the ring and then by runner, thirty-eight, forty-one.
 
 And in all of it the bull had lain on its side at the line where the plain began, and the calf had lain with it.
 

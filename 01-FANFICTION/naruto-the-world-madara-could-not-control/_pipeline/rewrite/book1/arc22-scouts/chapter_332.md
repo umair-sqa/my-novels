@@ -96,7 +96,7 @@ They turned toward Naruto. Toward the river. Toward the tent full of forty-one p
 
 They were feeding.
 
-It was slow. The young one was badly hurt, and the eyes in his palms were cracked, and what they drew was thin. But they were drawing.
+It was slow. The young one was badly hurt, and the eye in his right palm was cracked, and what they drew was thin. But they were drawing.
 
 Madara could feel the pull of them from where he stood, a faint steady suck at the edges of the morning, and in a quarter of an hour, or an hour, it would be enough for one long white hand to lift and draw a seam on the air again.
 
