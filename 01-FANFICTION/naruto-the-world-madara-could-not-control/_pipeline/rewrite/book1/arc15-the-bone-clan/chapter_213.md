@@ -214,7 +214,7 @@ She did it slowly, one hand on the arm of her chair, an old woman's care in a bo
 
 "Put it on the record."
 
-Homura opened his mouth along the wall. Minato lifted one finger without turning round, and Homura closed it again.
+Homura leaned forward along the wall, ready to speak. Minato lifted one finger without turning round, and the elder settled back into his chair.
 
 Then something moved at the end of the table.
 

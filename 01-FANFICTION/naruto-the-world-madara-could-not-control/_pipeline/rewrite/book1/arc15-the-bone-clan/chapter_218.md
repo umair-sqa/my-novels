@@ -42,7 +42,7 @@ Okabe looked up.
 
 Cloud's letter was short. Darui's always were.
 
-*A hundred, if you want them. Mostly lightning. Some of them can't sit still, so you'll want them for the parts with running.* And underneath: *Cloud wants a seat when the plan's made. A real one. I'm saying it now so nobody's surprised.*
+*A hundred, if you want them. Mostly lightning. Some of them can't sit still, so you'll want them for the parts with running.* And underneath: *Cloud wants a seat when the plan's made. A real one. I'm saying it now so nobody can claim we were left out.*
 
 Kenzō read it twice and passed it down the table.
 

@@ -38,7 +38,7 @@ He drew it in the dust with one finger, while the light came up.
 
 A circle at the top. "The room on the moon, where she sleeps." A line going straight down from it, long, crossing most of the little patch of bare earth. A second circle at the bottom. "The place under the last well."
 
-"Hamura made it," said Ishiki. "He was the gentler of her two sons and the more careful. His brother made the moon and went home to raise children. Hamura stayed. He knew his mother. He knew that a door with one lock can be broken from the inside, if the one inside is patient enough."
+"Hamura made it," said Ishiki. "He was the gentler of her two sons and the more careful. His brother made the moon and went home to raise children. Hamura stayed. He knew his mother. He knew that a door with one lock can be broken from the inside, if the one inside can wait long enough."
 
 He tapped the top circle. "So he made the lock in two halves. One half there, round the room. One half here, in the ground of the world she wanted to eat. The halves hold each other. Each one is the other's key."
 
@@ -90,7 +90,7 @@ Sasuke's jaw tightened. "So the will can't guess it."
 
 "It could try. Every month. Lay the hand on, and lay it on, and lay it on, and hope." Ishiki shook his head. "Hamura thought of that too. A wrong hand at the wrong moment wakes the stone, and the stone remembers, and the next breath comes later and is shorter. Try often enough, and the lock closes for a hundred years."
 
-He smiled thinly. "The will knows this. It is patient. It would rather wait for the one person who can tell it the moment."
+He smiled thinly. "The will knows this. It can wait. It would rather watch for the one person who can tell it the moment."
 
 "And she won't."
 
@@ -188,7 +188,9 @@ Akane's hands tightened on the rope.
 
 Ishiki climbed out after Goro, slowly, and sat down on the edge of the collar to get his breath back. His bare feet were blue with cold.
 
-"It has the key," Ishiki said, to no one in particular. "It has the place. It has the patience. She has not given it the moment, and as long as she holds out, it cannot use the moment even if she gives it." He looked up at the circle of faces. "Because the stone wants a hand of her blood. And the hand it wants is still up here."
+"It has the key," Ishiki said, to no one in particular. "It has the place. It can wait as long as it needs. She has not given it the moment, and as long as she holds out, it cannot use the moment even if she gives it."
+
+He looked up at the circle of faces. "Because the stone wants a hand of her blood. And the hand it wants is still up here."
 
 Every head in the yard turned toward the boy by the woodshed.
 

@@ -151,7 +151,7 @@ Karin had moved upwind of the monk without seeming to think about it, and stood 
 
 "Yes I do." She pushed her hair off her face. "If it moves inside him, I want to know before you do."
 
-The monk sat by the stone with his eyes open now, gazing up the south road with an expression Hayato could not read. It might have been patience. It might have been something much older than patience, that only wore patience as a coat.
+The monk sat by the stone with his eyes open now, gazing up the south road. His fingers rested on the beads in his lap, moving once every few breaths. His back stayed straight under the patched gray robe, and his gaze never once left the road.
 
 "How long," Hayato said, "have you been looking for him?"
 

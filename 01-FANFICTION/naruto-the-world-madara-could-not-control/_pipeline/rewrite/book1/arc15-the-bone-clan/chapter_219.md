@@ -144,7 +144,7 @@ There was a silence on the ladder.
 
 "What do you mean you can't see?"
 
-"The left one." Sasuke's voice sounded calm to him, and very far away. "It's gone dark."
+"The left one." Sasuke's voice came from somewhere far away, flat and thin. "It's gone dark."
 
 Naruto came down the last six rungs into the water so fast it splashed up the walls. He crouched in front of Sasuke, cupped his jaw between two palms and turned it toward the glow of his own skin. Sasuke could see him with the right eye: the orange irises, the whiskered cheeks, the mouth pulled tight.
 

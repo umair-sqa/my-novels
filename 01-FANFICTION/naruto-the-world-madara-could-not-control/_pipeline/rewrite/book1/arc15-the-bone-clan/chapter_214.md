@@ -22,7 +22,7 @@ He waited until the room had settled.
 
 Kirie wrote the name down. It looked strange on the page. She had copied out the account of the road and the lean-to and the voice in the monk's chest from Sasuke's own mouth two weeks ago, and she had written that name then too, and it had looked strange then.
 
-"The man you see is called Jigen," said Ishiki. "He is a monk from the southern coast. He has carried me for two winters, and he has been patient about it. When I leave him, he will go home." He turned the beads again. "I am telling you so that none of you blames him for what I am about to say."
+"The man you see is called Jigen," said Ishiki. "He is a monk from the southern coast. He has carried me for two winters, and he has never once complained. When I leave him, he will go home." He turned the beads again. "I am telling you so that none of you blames him for what I am about to say."
 
 "Noted," said Darui, without moving.
 
@@ -136,7 +136,7 @@ He moved one finger in a slow circle on the table. "It reaches down, you underst
 
 "The Count was told to dig for it," Ishiki said. "By her will. The thing she left behind when they sealed her. You have seen it. You called it Black Zetsu, at the end of your war, when it wore Madara's shadow."
 
-His fingers stopped. "It has been working for her since before your first village was built. It was patient with Madara. It was patient with the Count. It is patient now."
+His fingers stopped. "It has been working for her since before your first village was built. It outlasted Madara. It outlasted the Count. It is still waiting now."
 
 "Your clerk." Darui jerked his chin at Kirie's corner. "Has she got the Count's page?"
 

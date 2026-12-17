@@ -82,7 +82,7 @@ And from smaller places. A ferryman on the river Naka who had heard it from a pa
 
 A shrine in the hills of Grass where the priests had taken down their old painting of the moon and turned it face to the wall. A wedding in Waterfall that had gone ahead regardless, the couple saying that if the world was going to end they would like to be married first.
 
-Natsu read that one over his shoulder and laughed out loud, and then stopped laughing, and went back to his own desk and sat there for a while turning his bent red bottle cap over in his fingers.
+Natsu read that one over his shoulder and laughed out loud, and then stopped laughing, and went back to his own desk, turning his bent red bottle cap over between his fingers.
 
 ---
 
@@ -110,7 +110,7 @@ When Okabe was done, Sasuke stayed where he was.
 
 "So did I," Okabe admitted.
 
-Sasuke was quiet for a while. The lamp hissed.
+Sasuke gave no answer. The lamp hissed.
 
 "Eight years," he said, half to himself. "I thought they'd break."
 

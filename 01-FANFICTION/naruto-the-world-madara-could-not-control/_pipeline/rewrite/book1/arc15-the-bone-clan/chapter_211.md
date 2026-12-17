@@ -136,7 +136,7 @@ He did it carefully, laying it across the inkstone so it would not roll. Then he
 
 Minato nodded slowly. His eyes stayed on his hands.
 
-Naruto had braced himself, on the road, for anger. His father angry was a quiet and terrible thing; he had seen it twice, both times aimed at other people, and both times he had been glad it was not aimed at him. He had braced himself for the voice dropping, for the eyes going cold and steady, for *you should have told me*.
+Naruto had braced himself, on the road, for the voice dropping and the eyes going cold and steady. His father had a way of going quiet before he spoke, and Naruto had seen it twice, both times aimed at other people. He had expected to hear *you should have told me* before they reached the tower.
 
 What he got was worse. His father just sat there, with his hands flat on the desk, looking older than Naruto had ever seen him look.
 
@@ -148,7 +148,7 @@ Naruto sat.
 
 "You won't hear me say you should have told me," Minato said. "You know that. Sasuke knows that. You've both been knowing it every night for eight years, I expect, up on that roof." He was quiet a moment.
 
-"I'm going to tell you that you've told me now. And that I'm going to stand up in front of the other four and say I called them here, and I'm going to tell them exactly what you just told me, and they are going to be very angry. With you. With Sasuke. With me, for not knowing."
+"I'm going to tell you that you've told me now. And that I'm going to stand up in front of the other four and say I called them here, and I'm going to tell them exactly what you just told me. They'll have questions. They'll want answers from you, from Sasuke, and from me for not knowing. All of it, tonight and tomorrow and for a long while after."
 
 "Yeah."
 

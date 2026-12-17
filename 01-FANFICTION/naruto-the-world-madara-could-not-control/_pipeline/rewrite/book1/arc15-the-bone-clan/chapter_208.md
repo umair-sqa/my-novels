@@ -28,7 +28,7 @@ They did not run. Sasuke would not let himself run. They walked down the lane to
 
 "I know."
 
-"Nobody knows. Nobody. You, me, him." *Him* was Madara. They had not said his name aloud about this in a long time. "How does some monk off the south road..."
+"Nobody knows. Nobody. You, me, him." *Him* was Madara. They had not said his name aloud about this in years. "How does some monk off the south road..."
 
 "I don't know."
 
@@ -206,12 +206,12 @@ Ishiki looked at him.
 
 The monk's face changed.
 
-It was a small thing. A tightening under the eyes. A line deepening at the corner of the mouth. Jigen's gentle face, wearing for one moment something that was not Jigen's, something cold and old and so angry it had worn smooth, like a stone in a river.
+It was a small thing. The skin tightened beneath the eyes. A line deepened at the corner of the mouth. Jigen's gentle face held something cold and old for one moment, and the beads stopped turning between his fingers.
 
 "We came here together, Kaguya and I," Ishiki said. "Two of the Ōtsutsuki, sent by the rest. To this world, to plant a tree and wait for the fruit. That was our task. That was the whole of what we were for." The beads went still in his fingers.
 
 "When the fruit came, she did not share it. She cut me down and left me to die in the dirt and took it all for herself. Everything you are, every chakra in every one of you, came out of that theft."
 
-He leaned back against the bank. The anger went out of the monk's face, slowly, and left only a tired old man.
+He leaned back against the bank. His fingers loosened around the beads. The lines around his eyes deepened, and his shoulders sank against the earth. Jigen's face settled into the worn features of a tired old man.
 
 "She ate what was mine," he said.
