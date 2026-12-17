@@ -20,6 +20,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 10. Clause Nine (Book 2) | `arc10-clause-nine/` | 127 to 142 | done (Cursor first drafts, Claude final pass; reviewed by Cursor and ChatGPT, see reviews/arc10_review.md and reviews/arc10_chatgpt.md) |
 | 11. The Empty Circle (Book 2 ends) | `arc11-the-empty-circle/` | 143 to 160 | all 18 drafted (Cursor first drafts, Claude final pass, gate PASS); ChatGPT and Gemini reviews done, fixes in, gate PASS |
 | 12. Grown (Book 3 begins) | `arc12-grown/` | 161 to 174 | all 14 drafted, gate PASS (161 to 167 and 170 to 174 Cursor first drafts, 168 and 169 Gemini first drafts, Claude final pass on 161 to 169); Claude final pass on 170 to 174 done; reviews next |
+| 13. Sired U. | `arc13-sired-u/` | 175 to 188 | map done (plans/arc13_map.md); drafting |
 
 ## Chapters
 
