@@ -186,7 +186,7 @@ Then he closed the door, and sat down by the window again, and watched the long-
 
 ---
 
-In the morning, a little after first light, Daichi's younger sister came running down the north lane in her nightdress with her feet bare and her hair loose, crying his name.
+In the morning, a little after first light, Yuzu, Daichi's sister, came running down the north lane in her nightdress with her feet bare and her hair loose, crying his name.
 
 Kakashi was at the door before she reached it. Behind him, down the lane, the long-house doors opened and Masu came out with her hammer in her hand, and Kaito behind her, half dressed, his guards already on.
 
