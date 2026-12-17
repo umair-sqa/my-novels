@@ -40,7 +40,7 @@ The goat wandered back over the stone onto the land and began, peacefully, to ea
 
 ---
 
-Kurogane was explaining to Karin why he was well enough to walk.
+In the clinic the shutters were still closed against the dawn cold, and the brazier had only just caught. Kurogane was explaining to Karin why he was well enough to walk.
 
 "I've had worse from a bad oyster," he said, which would have been more convincing if his lips weren't the color of ash.
 
@@ -148,7 +148,7 @@ Behind him, on the slope, Hōjō said something to his men, and the six went bac
 
 ---
 
-Kenzō met him halfway up the old road.
+The sun was full up by then, and the frost on the old road had turned to mud. Kenzō met him halfway up the old road.
 
 He had run too, which he should not have done, and he was gray to the lips, as gray as Kurogane, holding his side. He planted himself in the road and stayed there.
 

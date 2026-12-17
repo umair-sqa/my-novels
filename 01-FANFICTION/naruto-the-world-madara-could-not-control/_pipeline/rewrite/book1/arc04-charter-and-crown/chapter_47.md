@@ -44,7 +44,7 @@ One of the Grass men straightened, saw the cloud on Hōjō's forehead plate, and
 
 ---
 
-He saw the dawn yard next, because Kenzō was in it.
+The sun was barely clear of the eastern hills, and the frost still crunched under his sandals. He saw the dawn yard next, because Kenzō was in it.
 
 Forty people sat on mats in rows on the frozen ground, their hands open on their knees. Most of them wore white cords at the wrist. A few wore yellow. They were farmers and Rain refugees and Grass men, mostly, with a sprinkling of old women and a boy of about twelve who kept sneaking looks at the visitors when he should have been watching his hands.
 
@@ -92,7 +92,7 @@ The boy of twelve watched them go with his mouth open, then caught Darui's eye a
 
 ---
 
-The clinic was warm and smelled of burnt herbs. Karin met him at the door with her arms crossed and her glasses pushed up into her hair, and she let him in the way a cook lets a stray dog into a kitchen.
+By midday the frost had gone and the yard was soft and steaming. The clinic was warm and smelled of burnt herbs. Karin met him at the door with her arms crossed and her glasses pushed up into her hair, and she let him in the way a cook lets a stray dog into a kitchen.
 
 He sat by the four cots for a while, because Sasuke had promised that, and he wanted to see if it was true. Three of them were empty now. Kurogane's was stripped. On the fourth an old Rain woman slept with a poultice on her knee, snoring softly.
 
@@ -156,7 +156,7 @@ He walked off down the old road in the dark, whistling something tuneless, and s
 
 ---
 
-Kurogane walked to the south camp after midnight with a lantern he didn't light.
+Kurogane walked to the south camp after midnight with a lantern he didn't light. There was no moon, and the spring frogs along the riverbed had gone quiet with the cold.
 
 He was steady on his feet again, mostly. His legs still shook going uphill. He went the long way round, behind the barley rows, where nobody from the inn would see him, and he came out at the far edge of the camp where a covered cart had stood since the evening after Founding Day.
 

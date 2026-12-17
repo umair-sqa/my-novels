@@ -2,7 +2,7 @@
 
 *Founding Day. The riverside meadow, the ridge, the clinic, Mifune's room.*
 
-Akane saw it from under the plank table, where she'd dragged Hotaru by the wrist.
+The arrows came out of a clear April sky in the middle of the Founding Day afternoon, while the soup fires still smoked across the riverside meadow. Akane saw it from under the plank table, where she'd dragged Hotaru by the wrist.
 
 Kenzō stood at the south end of the meadow, by the ford path. Hayato, Kenzō's first Yellow, stood up from a fire on the east side. Asa rose out of the soup steam in the middle with her ladle still in her fist. And at the north edge, by the Grass tents, Kurogane came up off a bench so fast he kicked it over.
 
@@ -24,7 +24,7 @@ Akane searched the riverbank for Sasuke. Natsu stood there alone with both fists
 
 ---
 
-He went up the ridge's face in four strides and came over the lip low.
+The ridge above the meadow was all loose shale and new bracken, bright green in the sun. He went up the ridge's face in four strides and came over the lip low.
 
 They were twenty or so, spread along the crest behind a screen of brush, the next arrows already on the string. Gray jackets with nothing sewn on them. Good bows. Somebody had paid for good bows.
 
@@ -74,7 +74,7 @@ Naruto's clones were already tying hands behind backs. One of them came up besid
 
 ---
 
-The dome came down all at once, like a breath let out.
+The dome came down all at once over the trampled meadow, like a breath let out, and the late sun came back in.
 
 Kenzō sat on the grass where he stood and put both hands on his knees. Hayato went down onto all fours. Asa's ladle fell first. Then she slumped against the neighbor who'd been laughing with her a minute before.
 
@@ -164,7 +164,7 @@ He crossed the yard to the guest house. Mifune's window still showed a lamp. He 
 
 ---
 
-Mifune opened the door himself, still in his day clothes. He'd been expecting someone.
+It was near midnight, and Mifune's room smelled of lamp oil and the cold coming off the river. Mifune opened the door himself, still in his day clothes. He'd been expecting someone.
 
 The two watchers came when he sent for them, in sleeping robes with coats thrown over, the Cloud man carrying his own copy of the note. They stopped inside the door. Sasuke stayed on his feet in the middle of the mat, and the room felt small with four people and one lamp in it.
 

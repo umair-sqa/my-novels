@@ -32,7 +32,7 @@ He ran out of room at nineteen.
 
 ---
 
-The council met at noon, in the long room with the bad acoustics, where every cough went up into the rafters and came back louder.
+The rain was still coming down at noon, streaming off the eaves of the Hokage's tower. The council met in the long room with the bad acoustics, where every cough went up into the rafters and came back louder.
 
 Naruto had been in this room before, twice, and both times he'd been in trouble. He stood at the foot of the table now with a stack of paper under his hand and his five-sealed letter on top of it, and found that he was still braced for trouble. His shoulders wouldn't come down.
 
