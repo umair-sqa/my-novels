@@ -18,7 +18,7 @@ Okabe was already on his stool by the post with the blue book on his knee and a 
 
 ---
 
-The Council had agreed to it on the twenty-sixth of September, seven hands to one, with the Rain envoy watching under his umbrella and saying nothing, as usual. The bargain line in Greenreach would be marked in stone, from the door to the far end, where Naruto said the silver trees stood. Kōgetsu would cut the stones, because Kōgetsu had the door.
+The Council had agreed to it on the twenty-sixth of September, seven hands to one, with the Rain envoy watching under her umbrella and saying nothing, as usual. The bargain line in Greenreach would be marked in stone, from the door to the far end, where Naruto said the silver trees stood. Kōgetsu would cut the stones, because Kōgetsu had the door.
 
 Each stone would carry the land's mark, because, as Gaara had put it, quietly, somebody's mark had to be on it, and it might as well be the mark of whoever had promised.
 

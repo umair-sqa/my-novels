@@ -22,7 +22,7 @@ Gaara came on foot out of a small whirl of sand, and nodded to the Raikage, and 
 
 Chōjūrō came with two Mist clerks behind him carrying boxes. Mifune came alone, an old man in plain armor, who bowed to the table before sitting. Saeko of Frost came wrapped in white linen against the sun, with her hands folded inside her sleeves. 
 
-The Rain envoy came last of the visitors, under his paper umbrella, which he kept open even in the shade, and he sat with it propped on his shoulder and said nothing to anybody.
+The Rain envoy came last of the visitors, under her paper umbrella, which he kept open even in the shade, and she sat with it propped on her shoulder and said nothing to anybody.
 
 Minato came with Naruto. Naruto stayed on his feet. He leaned against the white trunk behind his father's chair with his arms folded, and Okabe saw that he kept his hands tucked under his elbows, out of sight.
 
@@ -164,7 +164,7 @@ The table sat with that.
 
 ---
 
-They voted at two. It was the first vote at the new table. Eight hands for. The Tsuchikage abstained, with her arms folded. The Rain envoy, under his umbrella, didn't raise his hand at all, and when Kirie asked him for his vote he said, in a soft dry voice, that Rain would watch, and wrote nothing down, and said nothing else.
+They voted at two. It was the first vote at the new table. Eight hands for. The Tsuchikage abstained, with her arms folded. The Rain envoy, under her umbrella, didn't raise her hand at all, and when Kirie asked her for her vote she said, in a soft dry voice, that Rain would watch, and wrote nothing down, and said nothing else.
 
 Okabe opened the blue book to its first clean page. In his best hand, which was not very good, he wrote the date. Below it he wrote:
 

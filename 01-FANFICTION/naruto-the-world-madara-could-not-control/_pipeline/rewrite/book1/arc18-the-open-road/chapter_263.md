@@ -136,7 +136,7 @@ Gaara's was short and polite and asked when he could see it. Chōjūrō's asked 
 
 Kurotsuchi's came on the evening of the fourteenth. It was three pages long. It used the word *survey* eleven times, and the word *share* nine, and the word *Stone* twenty-two. Sakura counted.
 
-The Rain envoy sent nothing at all. Sakura thought about his silence longer than she had about Kurotsuchi's three pages, and wrote his name at the top of a fresh list.
+The Rain envoy sent nothing at all. Sakura thought about her silence longer than she had about Kurotsuchi's three pages, and wrote her name at the top of a fresh list.
 
 ---
 
