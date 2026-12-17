@@ -162,7 +162,7 @@ Toki stood in the yard.
 
 He would write it up for Shikamaru before dawn. He would write it out a second time, as he wrote everything out a second time, in a clean copy for the Raikage. He knew already what would be in both copies. The time. The words. The broken horn on the pillow.
 
-In all his years as Cloud's envoy he had never kept a thing back from either copy, in all that time, a single line. That was the bargain he had made with the Raikage and with Shikamaru both, out loud, the first week, and it was why either of them trusted a single line he wrote.
+In all his years as Cloud's envoy he had never held back a single line from either copy, about anything, for anyone. That was the bargain he had made with the Raikage and with Shikamaru both, out loud, the first week, and it was why either of them trusted a single line he wrote.
 
 He looked down at his right hand.
 
