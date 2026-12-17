@@ -71,7 +71,7 @@ Every arc mixes kinds: a duel, a siege or defense, a rescue, a sabotage or betra
 | The Seven Swordsmen (Zabuza leads) | the old blades of Mist | the coast | Chōjūrō, the new generation's swordsman, fights beside the old one; the blades all drawn at once |
 | Rasa | Gaara's father; gold dust | the desert | father and son, sand and gold, against the Gardener |
 | The Second Mizukage | steam clones, showman | the coast | comic relief in the worst hour; insists on a proper introduction mid-battle |
-| Ōnoki | Dust Release | the quarries, with Kurotsuchi | **only if the written chapters keep him dead** (to check); his granddaughter is Tsuchikage now |
+| Ōnoki | Dust Release | the quarries, with Kurotsuchi | **Default:** dies of age in Book 4 or 5, told in passing; his granddaughter is Tsuchikage now |
 | Obito (optional) | Kakashi | the rescue in the dimensions | **his call:** Kakashi and Obito, one more time |
 
 **Twist:** in Arc 35 the Choir seizes the binding and turns four of the summoned against us (Nagato among them). Itachi breaks the Choir's hold from inside it with his Tsukuyomi; Konan talks Nagato back. Orochimaru nearly loses control for good, and Karin burns out her chains holding the rest.
@@ -302,4 +302,5 @@ Madara (Arc 36), Mifune (the bridge), Yamato (Station Seven), Shinjirō (Madara'
 ## Open checks
 
 - Ōnoki: the written chapters say how he died. If Obito's revivals covered him, drop him from the summoned.
-- The plan says Kaguya sleeps inside the husk Madara carries, with the lock on the moon; Arc 15 as written (ch 208, 214, 216) shows her asleep in a room on the moon, with the second half of Hamura's lock under the last well. Arc 16's plan needs a line to join the two.
+- Settled Dec 17: Kaguya sleeps in the moon room as Arc 15 shows; the husk Madara carries is the body she wakes into (ARC-PLAN-2, The prison).
+- Ōnoki is alive in Book 1 (ch 9, 10, 16, 40, 48 to 55) and Kurotsuchi is Tsuchikage by year twelve. **Default:** he retired and dies of age in Book 4 or 5, told in passing, so he can be summoned; if Umair would rather he live, he fights alive in the quarries.
