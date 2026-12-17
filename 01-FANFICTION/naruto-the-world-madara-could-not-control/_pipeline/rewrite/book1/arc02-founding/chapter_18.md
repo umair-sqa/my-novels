@@ -160,7 +160,7 @@ Obito breathed out. He didn't breathe in.
 
 ---
 
-Nobody moved for a long time. The falls roared. On the dike, the Grass woman had stopped praying.
+Nobody moved for a long time. The sun slid lower over the river field, and the falls roared. On the dike, the Grass woman had stopped praying.
 
 Sasuke got up. He walked three steps away across the grass, and stopped, and stood there facing the river, his right hand opening and closing at his side. The three hundred were watching him. He could feel every pair of eyes. He drove his heel into the turf, once, hard enough to split it.
 
@@ -186,7 +186,7 @@ The green reached the soles of Sasuke's feet. The cold reached the back of his s
 
 ---
 
-He lay on his back in the wet grass with his eyes shut, and listened.
+He lay on his back in the wet grass with his eyes shut while the evening cold came up off the river, and listened.
 
 Kushina was crying, quietly, steadily. Minato's voice, low, close to her. Sakura saying his name. Karin saying it louder. Somebody running.
 

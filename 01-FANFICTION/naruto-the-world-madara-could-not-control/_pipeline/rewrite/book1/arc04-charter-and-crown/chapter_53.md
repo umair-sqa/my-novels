@@ -124,7 +124,7 @@ Akane studied him. Her face stayed very still. Then she lifted her chin a fracti
 
 ---
 
-The first frost ended Iron's year.
+The first frost came to Kōgetsu in the night and ended Iron's year.
 
 Okabe packed in an afternoon. He had come with a brush case, four changes of clothes, and one book, and he left with the same, plus a wool scarf the Grass grandmothers had knitted him without asking, in a color he clearly thought was too bright.
 
@@ -158,7 +158,7 @@ When he finally turned to go back up, there was someone else on the road, coming
 
 He came slowly, out of the south, in the last of the light. A thin young man, much thinner than Mori remembered, with road dust gray to the knees and a sketchbook strapped flat against his back. His face was as calm as ever. His hands were not quite still.
 
-Sai had been gone eleven weeks.
+Sai had been gone almost five months.
 
 He stopped in front of Mori and bowed, very correctly.
 

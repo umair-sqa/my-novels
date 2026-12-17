@@ -28,7 +28,7 @@ The fox didn't answer. Naruto could feel him, though, curled up tight inside, ev
 
 ---
 
-There was a fire by the water with nobody else near it.
+After dark there was a fire by the water with nobody else near it.
 
 A man sat beside it in a long white coat, with yellow hair that stuck out in every direction. A woman sat next to him, wrapped in somebody's spare jacket, her bare feet tucked under her. Her hair was red. It hung all the way down her back and pooled on the grass behind her.
 
@@ -66,7 +66,7 @@ His father laughed out loud, startled, and his mother laughed too, wet and hiccu
 
 ---
 
-They buried Obito at first light, under the young trees by the stone hut.
+They buried Obito at first light, under the young trees by the stone hut, with frost still white on the turned earth.
 
 Naruto had heard the story in the night, all of it, sitting between his parents by the fire with a blanket around the three of them.
 
@@ -90,7 +90,7 @@ Across the grave, Sasuke opened his eyes. Naruto saw them for the first time in 
 
 ---
 
-The millet came in that week.
+The millet came in that week, gold and dry, cut in the cool of the mornings.
 
 Nobody had planted it properly. The Grass families had flung seed over the damp ground below the second well in the summer, mostly to keep their hands busy. Now the strip stood brown and dry as old twine, and the heads hung heavy.
 
@@ -158,7 +158,7 @@ His mother's hand found his, down in the grass between them, and squeezed once.
 
 ---
 
-That night Naruto climbed up onto the stable roof.
+That night, under hard bright autumn stars, Naruto climbed up onto the stable roof.
 
 Sasuke was there, as always, up on the ridge with an elbow propped on one knee. When Naruto sat down beside him, he turned his head. Both eyes were ringed now, pale purple and still in the dark, the tomoe sitting quiet in the rings. Naruto had been trying not to stare at them for three days.
 

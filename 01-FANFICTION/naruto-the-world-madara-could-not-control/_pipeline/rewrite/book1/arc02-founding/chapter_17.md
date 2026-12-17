@@ -22,7 +22,7 @@ He nodded once, satisfied with that, and looked out through the open door.
 
 ---
 
-Outside, Lady Tsunade's party was getting ready to leave for the Leaf.
+Outside, in the gray cold before sunrise, Lady Tsunade's party was getting ready to leave for the Leaf.
 
 Shizune was strapping the last crate onto a mule. Two Leaf guards stood by the road with their packs on, yawning. Between them stood Naruto, in his orange jacket, with a long wooden tube slung across his back on a cord, scowling at Kakashi.
 
@@ -50,7 +50,7 @@ That was all. She stood in the doorway with her hand on the cold frame, and unde
 
 ---
 
-By mid-morning they were on the river field below the falls.
+By mid-morning they were on the river field below the falls, where spray hung bright in the October sun and the grass was soaked to the ankle.
 
 It was a long strip of flat ground on the Fire side of the water, where the grass grew thick from all the flooding. The statues stood high up the valley, far off and gray. Their shadows had not yet reached the grass.
 

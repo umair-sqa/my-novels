@@ -2,11 +2,11 @@
 
 *October. Kōgetsu.*
 
-Gaara walked the last stretch, because he wanted to see the place before anyone told him what to think of it.
+Gaara came down off the hills in the late afternoon, with the October sun already low behind him. He walked the last stretch himself, because he wanted to see the place before anyone told him what to think of it.
 
 His sand carried his gourd and his pack and left his feet free. The road came down off the hills between scrub and dry riverbed, past a line of surveyors' stakes with faded ribbons, and then the land opened out in front of him. Tents. A stable with a new roof. Two wells. A strip of green along a wall, where somebody had been watering seedlings by hand.
 
-And a white board by the road, nailed thick with paper.
+And a white board by the road, nailed thick with paper, with one red word painted across its top: Kōgetsu.
 
 He stopped and read it all. Two contracts with Mist and Leaf seals. A ruling about water, in a careful Iron hand, which settled whose turn it was by days of the week. A single line in a younger, harder hand, by which the keeper had shut himself out of anything to do with his own kinsman.
 
@@ -26,7 +26,7 @@ A girl of eleven or so was standing at his elbow with a pencil behind her ear. S
 
 ---
 
-That night Gaara climbed onto the stable roof.
+That night, under a clear cold sky, Gaara climbed onto the stable roof.
 
 Sasuke was already up there, sitting on the ridge with his arms around one knee, watching the stone hut by the second well. A lamp burned inside it. Naruto was asleep on its step, flat on his back, one arm flung out across the dirt.
 
@@ -48,7 +48,7 @@ Sasuke's jaw tightened. His eyes stayed on the lamp in the hut.
 
 ---
 
-The meeting was held under a patched sail with a fish sewn on it, on chairs borrowed from the tents.
+The meeting was held at midmorning under a patched sail with a fish sewn on it, on chairs borrowed from the tents.
 
 Ōnoki had a crate and was complaining about his back. Mei had the cane chair, and somehow made it look like a throne. Tsunade arrived last, at noon, with Shizune half a pace behind her and a face like weather coming in. She took the milking stool without comment and folded her arms.
 
@@ -172,7 +172,7 @@ She nodded once, hard, and slipped back out into the sun.
 
 ---
 
-Afterward, when the Kage had gone off in ones and twos to argue about who would lead it, Gaara stayed behind.
+Afterward, with the October afternoon already cooling, when the Kage had gone off in ones and twos to argue about who would lead it, Gaara stayed behind.
 
 Obito was still sitting on the ground. Yamato stood behind him, patient. The sun had moved, and half of Obito was in the light now, and the eye in the light was very hard to look at for long.
 
