@@ -78,7 +78,7 @@ For a while Sasuke said nothing. Down below, the yard went on: a cart coming in 
 
 "Eight years ago," Sasuke said, "I went up to the moon and found a woman asleep in a room, and I came back down, and I told no one. The Hokage never heard it. The Kage never heard it. This land never heard it. I told Naruto, and Madara already knew."
 
-He kept his eyes on the yard. "I decided that. Me. I thought, if they know, they'll be frightened, and frightened people do stupid things. So I kept it. And I watched the sky. And I thought that was enough."
+He kept his eyes on the yard. "I decided that. Me. I thought, if they know, they'll lose their heads, and people who lose their heads do stupid things. So I kept it. And I watched the sky. And I thought that was enough."
 
 Kaito waited.
 

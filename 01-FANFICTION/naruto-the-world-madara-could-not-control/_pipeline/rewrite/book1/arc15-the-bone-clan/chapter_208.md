@@ -66,7 +66,7 @@ The monk opened his eyes.
 
 ---
 
-The voice was the same voice. Low, slow, with the coast burr in it. But something had come into it that had not been there before, a weight under the words, as if two people were speaking at once and only one of them was making a sound.
+The voice was the same voice. Low, slow, with the coast burr in it. But a second weight sat beneath the words now, two voices pressed into a single throat.
 
 "Who are you," Sasuke said.
 
@@ -152,9 +152,9 @@ He heard Naruto let out a breath.
 
 ---
 
-He told it plainly, as a man reads out an account.
+Sitting in the shade of the hollow, he told it plainly, item by item.
 
-"She left something behind when she was sealed. Her body stayed behind the seal. Her will got out, a piece of her, with her purpose in it and nothing else, no mercy, no doubt. It has worn many shapes. In your war it wore the shape of a man's shadow and called itself his will, and never once said hers.
+"She left something behind when she was sealed. Her body stayed behind the seal. Her will got out, a piece of her carrying one purpose alone. It never hesitates. It never yields. It has worn many shapes. In your war it wore the shape of a man's shadow and called itself his will, and never once said hers.
 
 "It is clever. It lies. It is patient beyond anything you can picture. And it has only ever wanted one thing."
 
@@ -170,7 +170,7 @@ Naruto said, very quietly, "Kaito."
 
 "The boy with the bones in his arms," said Ishiki. "Yes. Your Kaguya clan is named for her because it came from her. The bones are hers. And others like him are scattered. The old Count kept a list. But your boy is the strongest blood I have felt in a hundred years, and it is awake now, which means the will can find it."
 
-Sasuke thought about Kaito on the well curb with his sleeves pulled down. *Such a small house.*
+Sasuke thought about Kaito on the well curb with his sleeves pulled down. *A small house.*
 
 "The second thing," he said.
 

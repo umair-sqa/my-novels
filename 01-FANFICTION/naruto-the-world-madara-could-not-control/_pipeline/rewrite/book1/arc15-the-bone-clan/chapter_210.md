@@ -122,7 +122,7 @@ On the second day she found the road.
 
 It ran north from the fourth shaft at Kōzan, deep, under the mountains, in long straight stretches of thirty-one-pace sections with drain stones, and every so often a halt and a turn.
 
-In the survey logs it was called by a number, not a name: *road nine*. Okabe had read about road nine a dozen times. He had assumed it was a goat path on the upper slopes that nobody had bothered to name.
+In the survey logs it was called only by a number: *road nine*. Okabe had read about road nine a dozen times. He had assumed it was a goat path on the upper slopes that nobody had bothered to name.
 
 It was not on the upper slopes. It was under them.
 

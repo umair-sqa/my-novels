@@ -6,7 +6,7 @@
 
 Their mother had tapped twice with her cane when she wanted you to go on.
 
-Hotaru remembered it from the drill yard, from when she was small enough to sit on the bench beside her mother's knee while the others walked the counts. Someone would stop in the middle of a run, unsure, and look back.
+Hotaru remembered it from the drill yard, from when she was small enough to sit on the bench beside her mother's knee while the others walked the counts. Someone would stop short in the middle of a run, feet shuffling, and look back.
 
 And her mother would lift the cane an inch off the ground and bring it down twice on the packed earth. *Tock, tock.* It meant *I'm here. I'm listening. Keep going.*
 
@@ -60,11 +60,11 @@ She went to it as she always did, letting her attention lean toward it until the
 
 The yard slid away.
 
-She was on the thread, or in it, or alongside it, small as a bead. She went down with it over the edge of the well collar. The black water was cold. She felt the cold without any skin to feel it on. Then stone, smooth and gray, the stone Sasuke had knelt on that morning. The thread went through it without a pause. So did she.
+She was on the thread, or in it, or alongside it, small as a bead. She went down with it over the edge of the well collar. The black water was cold. She felt the cold without any skin to feel it on. Then stone, smooth and gray, the stone Sasuke had knelt on two mornings back. The thread went through it without a pause. So did she.
 
 Under the stone it was very dark.
 
-She had expected that. What she hadn't expected was the sound. Under the stone everything hummed, deep and slow and enormous, a note so low it pressed more than it sounded, as if the whole weight of the earth were leaning on her.
+She had expected that. What she hadn't expected was the sound. Under the stone everything hummed, deep and slow and enormous, a note so low it pressed more than it sounded, the whole weight of the earth leaning on her.
 
 The thread ran through the hum, a fine red line, and she followed it.
 
@@ -122,7 +122,7 @@ And beside her, so close that its edge touched her shoulder, there was the other
 
 It had no shape to speak of. It was a darkness in the dark, a place where the black water was blacker. It sat beside her mother, if it sat. It waited, if it waited. It didn't move, and it didn't make a sound, and Hotaru, who could feel heat and hum and the beat of a heart through stone, could feel nothing from it at all.
 
-It was very patient.
+It waited.
 
 Hotaru's mother kept counting.
 

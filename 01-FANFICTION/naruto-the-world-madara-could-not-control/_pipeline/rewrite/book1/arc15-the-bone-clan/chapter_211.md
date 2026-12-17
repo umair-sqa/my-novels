@@ -62,7 +62,7 @@ They worked it out on the roof, the rest of that night, as they had worked out t
 
 Iron was out. Iron was the summit's house, and Iron took a month to call and three weeks for the Kage to travel, and a month was more than they had. Konoha.
 
-Konoha was two days' run from Kōgetsu and a day from Suna by the new road, and the Raikage would come if Naruto asked him, and the Mizukage would come if the Raikage did. Kurotsuchi would come to see what the others were doing.
+Konoha was two days' run from Kōgetsu and a day from Suna by the new road, and Darui would come for Cloud if Naruto asked him, and the Mizukage would come if Darui did. Kurotsuchi would come to see what the others were doing.
 
 "The old man won't like it," Naruto said.
 
@@ -88,7 +88,7 @@ He left at dawn, on foot.
 
 He could have gone faster. He kept to a lope.
 
-He ran the forest road south and east at a steady lope, as he had run it a hundred times since the land began: past the border stone with its new stick and its old knot mark, past the place where the monk now sat under guard in a lean-to the Whites had built him, through the birch wood, along the river.
+He ran the forest road south and east at a steady lope, as he had run it a hundred times since the land began: past the border stone with its old stick and its faded knot mark, past the place where the monk now sat under guard in a lean-to the Whites had built him, through the birch wood, along the river.
 
 The frogs were loud all the way. The new leaves were out on the oaks, small and bright and curled.
 

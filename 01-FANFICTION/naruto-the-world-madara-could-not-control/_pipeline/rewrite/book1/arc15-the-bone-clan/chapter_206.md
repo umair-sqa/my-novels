@@ -38,7 +38,7 @@ Ren sat on the top step with the slate. Okabe came twice a day with tea and a fr
 
 ---
 
-It was Ren who heard it first, in the end.
+On the clear, cold afternoon of the second day, on the long-house porch, Ren heard it first.
 
 Hotaru had always thought of her brother as the one who listened. He was the one who could tell which of the Reds was coming up the lane by their boots, and which hawk was landing on the roost by the beat of its wings.
 
@@ -80,7 +80,7 @@ Kirie's good hand came up to her mouth.
 
 ---
 
-Naruto came up the lane in the middle of the second day with a covered basket on one arm and flour on his sleeve.
+Late on the second afternoon, while the low cold sun caught the porch eaves, Naruto came up the lane with a covered basket on one arm and flour on his sleeve.
 
 He set the basket down beside Hotaru and lifted the cloth. Rice balls, still warm, wrapped in leaves. Pickled plum. A jar of the barley tea Cook made for the clinic. He put one rice ball into her hand and closed her fingers round it and held them there until she took a bite.
 
@@ -98,7 +98,7 @@ His eyes opened. The orange went out of them slowly.
 
 "Yeah." He turned his face to the air above the well, where he could see nothing at all. "Then she's past where I can reach."
 
-He ate two rice balls without tasting them, from his face, and left the rest of the basket by her knee.
+He chewed two rice balls staring straight at the well, jaw working, and left the rest of the basket by her knee.
 
 "If you need sleep," he said, "you tell me. I'll sit here and say *now* for you. I'm good at saying things."
 
@@ -111,7 +111,7 @@ He ate two rice balls without tasting them, from his face, and left the rest of 
 Sasuke came that evening.
 
 
-He sat on the step below Hotaru forearms on his knees, and looked where she looked. In the lamplight his eyes were dark, the rings in them faint.
+He sat on the step below Hotaru, forearms on his knees, and looked where she looked. In the lamplight his eyes were dark, the rings in them faint.
 
 "You read it," he said.
 
@@ -161,7 +161,7 @@ Kirie was running her finger down the columns. Her lips moved. "These are short,
 
 Okabe made a small mark in the margin and said nothing, which Hotaru had learned was how he agreed.
 
-Hotaru kept her eyes on the thread. She did not want to look at the sheets. On the sheets the numbers were neat and black and orderly. On the thread they were her mother's feet, one at a time, going down.
+Hotaru kept her eyes on the red cord above the well. She wouldn't glance down at the sheets. On the sheets the numbers were neat and black and orderly. On the thread they were her mother's feet, one at a time, going down.
 
 ---
 

@@ -20,7 +20,7 @@ The wind off the hills was pushing the birches around and flattening the new gra
 
 ---
 
-The border stone stood where the south road crossed the ditch into the land. It was not much to look at. A gray slab of granite as high as a man's chest, with the land's mark cut into the face, and below it the treaty clause in four lines of small square script that people stopped to read and then walked on.
+The border stone stood in the bright windy morning where the south road crossed the ditch into the land, a little way past the last of the plowed strips. It was not much to look at. A gray slab of granite as high as a man's chest, with the land's mark cut into the face, and below it the treaty clause in four lines of small square script that people stopped to read and then walked on.
 
 There was a hollow behind it where the Whites kept a brazier in winter. There was a stick in the mud beside it where, eight years ago, somebody had tied a strip of red cloth, and the cloth had long since rotted away, and nobody had pulled the stick up.
 
@@ -32,7 +32,7 @@ The monk stopped at the stone.
 
 He was tall, taller than Hayato, and thin as old trees are thin. His robe was plain gray, patched at the knees, and he carried a string of dark wooden beads looped twice around his left hand. His feet were bare and brown and cracked across the heels.
 
-Under the hat his head was shaved, and his face was long and calm and lined, with deep grooves from the nose to the corners of the mouth.
+Under the hat his head was shaved, and his face was long and lined, jaw loose, mouth unhurried, with deep grooves from the nose to the corners of the mouth.
 
 He read the treaty clause on the face of the stone. His lips moved while he did it.
 
@@ -56,7 +56,7 @@ Hayato did not move. Beside him, Goro's spear shaft creaked.
 
 "Yes." The monk smiled a little. It did not change his face much. "I am looking for the one whose eye has rings in it. The one who looked at the moon."
 
-The wind went through the birches behind him with a sound like surf.
+The wind roared through the birches behind him, thick and steady.
 
 Hayato knew a great many things about the man the monk was asking for, and most of them were things he had never said out loud to anyone. He knew that eight years ago Sasuke had gone somewhere for a while and come back quieter.
 
@@ -110,14 +110,14 @@ Hayato's grip tightened on the spear. "How do you know that?"
 
 "It was Naruto's," Hayato said, before he could stop himself.
 
-"Ah," said the monk, and opened his eyes, and turned his head toward the road where it ran up into the land, and Hayato had the cold feeling that he had just been told something he had not meant to give away.
+"Ah," said the monk, opening his eyes and turning toward the road where it ran up into the land. Hayato's palms went slick on the spear shaft. He had just handed over a thing he had meant to keep.
 
 
 Karin came down the south road from the clinic at a jog, with an apron still on over her clothes and her glasses crooked. Yori ran beside her. She was breathing hard by the time she reached the stone, and she stopped ten paces back from the monk and put her hand flat on her chest.
 
 Hayato watched her face change.
 
-He had seen Karin read chakra before. She did it with her eyes half closed, her head tipped as if listening for a voice in the next room. Usually it took her a moment. This time it took no time at all. Her eyes came wide open. Her hand on her chest pressed hard.
+He had seen Karin read chakra before. She did it with her eyes half closed, her head tipped toward the source, breath held. Usually it took her a moment. This time it took no time at all. Her eyes came wide open. Her hand on her chest pressed hard.
 
 She took one step back.
 
@@ -131,7 +131,7 @@ She took one step back.
 
 She stopped. She swallowed.
 
-"There's something wrapped round him," she said. "Inside. Like a seed in a fruit. And it's old, Hayato. It's so old. It isn't like anything I've ever felt. It's cold and it's huge and it's been folded up very small, like somebody packed a mountain in a box."
+"There's something wrapped round him," she said. "Inside. Coiled up small. And it's old, Hayato. It's so old. It isn't like anything I've ever felt. It's cold and it's huge and it's been folded up tight, a whole mountain crushed down inside his ribs."
 
 The monk opened his eyes.
 
@@ -155,7 +155,7 @@ The monk sat by the stone with his eyes open now, gazing up the south road. His 
 
 "How long," Hayato said, "have you been looking for him?"
 
-"For the man with the eye?" Jigen considered. "Eight years. Since the night he went up. I felt it, far away, as you feel a door open in a house you thought was empty. I have been walking toward it ever since." He turned the beads once. "I am slower than I used to be."
+"For the man with the eye?" Jigen considered. "Eight years. Since the night he went up. I felt it, far away, a door swinging open in an empty house. I have been walking toward it ever since." He turned the beads once. "I am slower than I used to be."
 
 
 Karin's hand went to the cuff on her own wrist. It was a gesture Hayato had seen on every face in the land since the rain. The steel was cold. Seal-steel did not care what you were. It only burned what it was made to burn.

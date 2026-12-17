@@ -6,7 +6,7 @@
 
 The thread woke on the twenty-fourth, an hour before light.
 
-Akane heard it through two walls of the long house. Hotaru made no outcry. She said one word, *Akane*, in the flat voice she used for counts, and Akane was out of her blanket and through the door with her boots in her hand before the second syllable was finished.
+Akane heard it through two walls of the long-house. Hotaru made no outcry. She said one word, *Akane*, in the flat voice she used for counts, and Akane was out of her blanket and through the door with her boots in her hand before the second syllable was finished.
 
 Hotaru sat up on her pallet by the porch window with her eyes shut and her lips moving.
 
@@ -52,7 +52,7 @@ Kirie wrote it down. Akane leaned in.
 
 At dusk the threes ended.
 
-Hotaru breathed out a long breath and opened her eyes, and they were red-rimmed and wet and very tired. She looked past Akane at the lamp, and then at Kirie's stack of paper, and then at her own hands.
+Hotaru breathed out a long breath and opened her eyes, red-rimmed and wet, the lids drooping. She looked past Akane at the lamp, and then at Kirie's stack of paper, and then at her own hands.
 
 "She's on the floor," she said. "She's sitting. She's breathing. It's very quiet where she is."
 
@@ -90,7 +90,7 @@ Nanami studied the column of threes. Her eyebrows drew together.
 
 "No," said Akane. "We'll walk it in the well."
 
-The long-house well was older than the land. It was one of the Count's, with the dark collar stone that rang when you struck it, and a shaft that went down sixty rungs to the black water and then stopped at stone, the stone Sasuke had found when he went down after her.
+The long-house well was older than the land. It was one of the Count's, with the dark collar stone that rang when you struck it, and a shaft that went down sixty rungs to the black water and then stopped at stone, the stone Naruto had found when he went down after her.
 
 Akane had climbed it every day since the thirtieth, up and down, for no reason she could have given anyone.
 
@@ -164,7 +164,7 @@ He went down to the sound of her voice, three and stop, three and stop, and she 
 
 He opened them. The rings in both eyes turned once.
 
-"Again tomorrow," he said, and walked off toward the long house without looking back.
+"Again tomorrow," he said, and walked off toward the long-house without looking back.
 
 Nanami leaned in beside Akane. "Was that...?"
 

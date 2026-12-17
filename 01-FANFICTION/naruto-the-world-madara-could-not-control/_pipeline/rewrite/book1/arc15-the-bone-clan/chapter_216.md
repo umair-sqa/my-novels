@@ -64,7 +64,7 @@ He rubbed the dust off his finger onto his robe. "Hamura made it hard to open. H
 
 Sasuke sat back on his heels.
 
-He thought about the wall of numbers in the bench house. Four hundred and twelve rungs down. One long pulse. The rings in his own eyes, and the room on the moon that he had looked into eight years ago from the edge of a crater, with Naruto breathing hard beside him and the whole sky black and close and full of hard white stars.
+He thought about the wall of numbers in the bench house. Four hundred and twelve rungs down. One long pulse. The rings in his own eyes, and the room on the moon that he had looked into eight years ago from the edge of a crater, alone under a sky black and close and full of hard white stars.
 
 He had seen a woman asleep, eight years ago. White hair. Horns. Eyes shut. He had watched her through his eye, and she had not moved, and he had felt the room look back.
 
@@ -124,7 +124,7 @@ Akane held the rope. Sasuke had told her she didn't have to, and she had given h
 
 Sasuke went first, three rungs and stop, three rungs and stop, because his feet knew the count now and it was quicker than thinking. At the bottom the black water was ankle deep and so cold it ached.
 
-Below it, under his boots, was the stone he had found on the thirtieth of March, when he had come down after Haruka and found nothing but this: a floor of smooth gray rock where the shaft should have gone on.
+Below it, under his boots, was the stone Naruto had found on the night Haruka was taken: a floor of smooth gray rock where the shaft should have gone on.
 
 He stood aside. Ishiki came down slowly, one rung at a time, his bare feet white against the iron. Goro came after him with a lamp.
 
@@ -140,7 +140,7 @@ Nothing.
 
 Sasuke let the rings come up in both eyes.
 
-The well changed. The walls went thin and gray and see-through, threaded with the faint green of the land's chakra running in the soil. Goro was a warm bright shape holding a lamp. Ishiki was two shapes, one inside the other, a quiet old monk and, folded inside him, something small and cold and dense, like a coal gone black.
+The well changed. The walls went thin and gray and see-through, threaded with the faint green of the land's chakra running in the soil. Goro was a warm bright shape holding a lamp. Ishiki was two shapes, one inside the other, a quiet old monk and, folded inside him, something small, cold, dense and bone-white.
 
 And under Sasuke's hand, very far down, very far north, there was a line.
 
@@ -156,7 +156,7 @@ Sasuke stopped breathing.
 
 It was a person. He knew it before he could have said how. He had felt that warmth across the long-house table for eleven years. He had felt it in the drill yard and on the porch and on the steps in the rain on the thirtieth of March, the night she went down.
 
-It sat at the end of the line, very still, very straight, and beside it, so close they were almost one shape, was a second thing, cold and black and quiet as a closed door.
+It sat at the end of the line, very still, very straight, and beside it, so close they were almost one shape, was a second thing, cold and black and sealed.
 
 "I can feel her," he said. His voice came out strange in the well.
 

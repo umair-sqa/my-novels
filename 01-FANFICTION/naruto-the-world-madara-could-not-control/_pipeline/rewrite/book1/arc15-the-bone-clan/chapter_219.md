@@ -36,7 +36,7 @@ Sasuke thought about the room at the bottom of the shaft that Hotaru had describ
 
 Ishiki had explained it that afternoon, sitting on the well collar with his bare feet dangling over the dark.
 
-"The thread is hers," he said. "Your old woman's. She made it, without knowing, on the night she walked into the water. A cord of her own chakra, spun out behind her as she went, a spider's line paid out on the drop."
+"The thread is hers," he said. "Your old woman's. She made it, without knowing, on the night she walked into the water. A cord of her own chakra, spun out from her brand behind her as she went, a spider's line paid out on the drop."
 
 He turned the beads. "It runs one way, mostly. From her to you. Your Hotaru reads what comes up it. She cannot send anything down. She has nothing to push with."
 
@@ -110,7 +110,7 @@ He held still. He waited a breath, as Akane had shown him. Then he pushed again.
 
 The burning spread. It went from the eye into the bone behind it and down into his jaw. Something wet ran down his cheek from under the lid. He didn't wipe it.
 
-"Sasuke," said Naruto, above him. His voice had gone careful. "You're bleeding."
+"Sasuke," said Naruto, above him. His voice had gone tight. "You're bleeding."
 
 "I know."
 
@@ -180,13 +180,13 @@ His palm stayed on the stone. Somewhere far above, a frog was calling in the sou
 
 Up on the porch, faint and thin through the open mouth of the well, Hotaru cried out.
 
-It was a short sound, sharp, the sound of someone who has been holding very still and is startled. Then her voice came, high and clear and shaking, carrying down the shaft past Akane's rope.
+It was a short sound, sharp, the sound of someone catching her breath after holding still too long. Then her voice came, high and clear and shaking, carrying down the shaft past Akane's rope.
 
 "It's moving!"
 
 Sasuke's hand pressed flat on the stone.
 
-"It's moving!" Hotaru called again. "Down the thread. Coming up. It's coming up..."
+"It's moving!" Hotaru called again. "Along the thread. Coming up. It's coming up..."
 
 Under his palm, very faint, so faint that he would have missed it if he had not been waiting for it with his whole body, he felt the stone answer.
 
@@ -224,7 +224,7 @@ He put his hand over it.
 
 Karin was beside him a moment later, kneeling in the mud, her glasses fogged from running. She pried his fingers off the eye and held the lamp close and stared into it for a long time without speaking. Her mouth went thin.
 
-"The chakra's there," she said at last. "I can feel it. It's just not going anywhere. It's sitting in the eye like a dammed stream." She lowered the lamp. "I can't tell you if it comes back."
+"The chakra's there," she said at last. "I can feel it. It's just not going anywhere. It's backed up in the eye behind a dam." She lowered the lamp. "I can't tell you if it comes back."
 
 "Hamura's line takes payment," said Ishiki quietly from his bucket. "I did warn him."
 

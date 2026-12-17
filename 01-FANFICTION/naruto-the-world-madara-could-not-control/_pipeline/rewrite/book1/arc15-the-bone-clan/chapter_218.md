@@ -1,6 +1,6 @@
 # Chapter 218: Rain Country
 
-*31 May to 3 June, year twelve. The first long rains of summer; the bench-house in Kōgetsu, the border road, and the old Count's gatehouse at the north edge of the land.*
+*31 May to 3 June, year twelve. The first long rains of summer; the bench-house in Kōgetsu, the border road, and the south gate road.*
 
 ---
 
@@ -112,7 +112,7 @@ She bowed when Kenzō came through the gate. He bowed back, and the rain ran dow
 
 "I am."
 
-"Rain has no seat at Iron. We're not one of the five." She said it without bitterness, a plain fact. "We heard anyway. Rain hears most things. It's the only way we've lasted."
+"Rain has no seat at Iron. We're not one of the five." Her mouth stayed loose and her tone level, stating a plain fact. "We heard anyway. Rain hears most things. It's the only way we've lasted."
 
 "You're welcome here," said Kenzō. "Come in out of the wet."
 

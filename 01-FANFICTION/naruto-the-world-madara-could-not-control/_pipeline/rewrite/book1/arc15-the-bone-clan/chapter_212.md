@@ -130,7 +130,7 @@ Kenzō realized his own hands were clenched on his knees. He made them open. The
 
 Minato kept quiet. He had asked them to hear all of it first, and now they had, so he laced his fingers by the hat and waited.
 
-Chōjūrō was the first to move. He took his glasses off, and wiped them on his sleeve, and put them back on, and wiped them again. His hands were shaking a little.
+Chōjūrō was the first to move. He settled his glasses straight once, then folded his trembling hands flat on the wood.
 
 Gaara opened his eyes. He sat very still. When he spoke, his voice was quiet and level.
 
@@ -174,7 +174,7 @@ She put both palms on the table and stood up.
 
 She was not tall. She was shorter than Sasuke by a head. She stood across the round table from him in the hot bright room with the cicadas screaming outside and every Kage in the world sitting between them, and her voice when it came was so quiet that Kenzō had to lean in to hear it.
 
-"For eight years," she said, "a thing has been lying on the moon that could end every one of us. For eight years every village at this table has been paying for walls and armies against each other, and fighting over borders, and burying our people, and not one of us knew there was anything bigger to be afraid of."
+"For eight years," she said, "a thing has been lying on the moon that could end every one of us. For eight years every village at this table has been paying for walls and armies against each other, and fighting over borders, and burying our people, and not one of us knew there was anything bigger waiting for us."
 
 Her voice dropped further. "And who decided we didn't need to know?"
 

@@ -68,7 +68,7 @@ They came by bird and by runner and by ordinary travelers who stopped at the ben
 
 *Konoha. Read at noon at the foot of the Hokage's tower by the Fourth himself. Crowd to the tower gates. No disturbance. The Academy closed for the afternoon; children sent home.*
 
-*Suna. Read in the great market by the Kazekage. Some panic in the lower quarter, settled by evening. Sand reports a line of volunteers at the tower door by sunset, two hundred long.*
+*Suna. Read in the great market by the Kazekage. Some shouting and bolted shutters in the lower quarter, quiet by evening. Sand reports a line of volunteers at the tower door by sunset, two hundred long.*
 
 *Kiri. Read on the harbor steps. A fishing crew sat down where they stood and would not put out that night. Elsewhere quiet.*
 
@@ -132,7 +132,7 @@ Name. Age, if known. Where they came from, if known. Where they lived now. A lin
 
 He turned to the page he had left open on the thirty-first of March.
 
-*Haruka. Born, place unknown. Twenty years in the deep shaft of the Count's Well. Freed year one. Long house, Kōgetsu. Teacher of the drill line. Mother of Akane, Ren, Hotaru.*
+*Haruka. Born, place unknown. Twenty years in the deep shaft of the Count's Well. Freed year one. Long-house, Kōgetsu. Teacher of the drill line. Mother of Akane, Ren, Hotaru.*
 
 And under it, the line for this year. Blank.
 

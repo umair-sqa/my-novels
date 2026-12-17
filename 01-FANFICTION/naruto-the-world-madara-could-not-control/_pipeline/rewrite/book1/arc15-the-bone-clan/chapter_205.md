@@ -28,7 +28,7 @@ Hayato had the Whites in a ring around the yard with their backs to the well, wh
 
 Kenzō had the end of the porch bench, his cuffed hand in his lap and a wet cloth on his face. A black hand had caught him across the cheek before the cuff touched it, and the skin there had gone the color of an old plum. He had not gone to the clinic. He was waiting for something. Everyone in the yard was waiting for something.
 
-Okabe came through the gate at the gray hour with the register under his arm and his coat buttoned wrong. He walked the row of sleepwalkers first, writing each name he knew, and then he came and stood at the well and opened the book to the page for the long-house.
+Okabe came through the gate while the sky stayed flat gray, the register under his arm and his coat buttoned wrong. He walked the row of sleepwalkers first, writing each name he knew, and then he came and stood at the well and opened the book to the page for the long-house.
 
 Akane watched his brush hover over her mother's line.
 
@@ -150,7 +150,7 @@ Kaito's jaw worked. He looked down at his arms.
 
 "Yes."
 
-He nodded slowly. After a while he sat down on the curb where she had been sitting, and pulled his torn sleeves down over the bone as far as they would go, and stayed.
+He nodded slowly. A minute later he lowered himself onto the wet stone curb where she had been sitting, pulled his torn sleeves down over the bone as far as they would go, and stayed.
 
 ---
 
@@ -178,7 +178,7 @@ Akane handed him the bowl and walked to the porch.
 
 Her boots knew the way. She counted without meaning to. One at the well curb. Seven. Thirteen. Twenty at the bottom step, where the mud was churned flat and there was still a dent where a cane had stood.
 
-She went up the steps and sat down beside her sister.
+She climbed the steps and settled beside her sister on the damp top board.
 
 Hotaru did not look at her. Her lips were moving. She was counting something under her breath, small numbers, a few at a time, and then stopping, and then starting again.
 

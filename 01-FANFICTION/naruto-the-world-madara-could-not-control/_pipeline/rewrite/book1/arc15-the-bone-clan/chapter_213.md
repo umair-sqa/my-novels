@@ -38,11 +38,11 @@ Minato turned his head a quarter of the way round. "Sit down, Homura."
 
 Koharu put a hand on Homura's arm. He shook it off, but he stepped back into line.
 
-Across the table Darui had both elbows on the wood now, fingers laced in front of his mouth. He spoke through them, slowly, in his tired voice.
+Across the table Darui had both elbows on the wood now, fingers laced in front of his mouth. He spoke through them, slowly, in his dry, unhurried voice.
 
 "The eye is nothing to me," he said. "Eyes are eyes. Cloud's had people with worse ones. What I want to know is simpler." He lowered his hands. "A man who can decide what the whole world gets told. What stops him deciding again? Next year. Next time. What stops him?"
 
-Chōjūrō cleared his throat. His glasses were back on his nose, and he pushed them up with one finger although they hadn't slipped.
+Chōjūrō cleared his throat and pressed his palms flat against the rim of the table.
 
 "Mist wants an answer to that too," he said. "Respectfully."
 
@@ -72,7 +72,7 @@ Kurotsuchi's eyes moved to him. "The Hokage's son."
 
 Behind him, Minato let out a breath through his nose that might have been a laugh, or might have been the start of one he swallowed.
 
-"Naruto," said Darui, almost kindly. "You knew too."
+"Naruto," said Darui, his voice dropping low. "You knew too."
 
 "Yeah. I knew."
 
@@ -148,7 +148,7 @@ Chōjūrō looked down. He had taken off his glasses again and was holding them 
 
 Darui stared straight back at Sasuke. His sleepy eyes weren't sleepy at all.
 
-Mifune looked away, out of the window, at the faces on the cliff, and his mouth moved very slightly, as if he was saying a word to himself. Naruto thought it might have been *door*.
+Mifune looked away, out of the window, at the faces on the cliff, and his mouth moved very slightly, as if he were saying a word to himself. Naruto thought it might have been *door*.
 
 Kurotsuchi stood where she was. A muscle jumped in her cheek. Her hands were still curled, and Naruto saw her decide, very slowly, to uncurl them.
 

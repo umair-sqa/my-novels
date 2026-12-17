@@ -36,7 +36,7 @@ He told it in order.
 
 A long time ago, before any of their villages, before chakra, before there were names for the nations, two people came down out of the sky.
 
-They were of a house that travelled. That was the whole of what the house did, Ishiki said. It went from world to world, and on each world it planted a tree, and the tree put its roots down through the ground and drank.
+They were of a house that traveled. That was the whole of what the house did, Ishiki said. It went from world to world, and on each world it planted a tree, and the tree put its roots down through the ground and drank.
 
 It drank the rivers, and the soil, and whatever lived on the soil, all of it, until the world was dry and the tree was enormous. Then it flowered. Then it bore one fruit.
 
@@ -92,7 +92,7 @@ Naruto said it before Sasuke could. "The Count."
 
 Kirie's brush had stopped again.
 
-She was thinking of the Count's ledgers in the vault under the bench house. She had read every page of them. She had read the columns of names with the little hooked mark beside some of them and had thought the mark meant *sold*. She had thought it for two years. She had written a report saying so.
+She was thinking of the Count's great ledgers, read page by page before they went to Iron. She had read every page of them. She had read the columns of names with the little hooked mark beside some of them and had thought the mark meant *sold*. She had thought it for two years. She had written a report saying so.
 
 "The mark," she said.
 
@@ -146,7 +146,7 @@ Kirie bent and opened the satchel at her feet.
 
 The copy was in Okabe's hand, the letters slanted and small, made from the page that had bled through in the survey log. She held it up near the window to catch the light. Her voice, when it came, was thinner than she wanted.
 
-"*Road nine, north end.*" She found her place again. "Then a chamber at forty paces, Hokage, and the collar set in house form, and a shaft. Depth unknown. The last words are *lowest ring heard*." She lowered the page. "And then a mark, Hokage. A crescent, half filled. Okabe reads it as the moon's turning."
+"*Road nine, north end.*" She found her place again. "Then a chamber at forty paces, Hokage, and the collar set in house form, and a shaft. Depth unknown. The last words are *lowest ring heard*." She lowered the page. "And then a mark, Hokage. A crescent cut across a ring. Okabe reads it as the moon's turning."
 
 Ishiki closed his eyes.
 
@@ -160,7 +160,7 @@ Ishiki closed his eyes.
 
 Nobody said anything for a while.
 
-Kirie listened to her own breathing. Outside, the cicadas had gone almost silent in the worst of the heat, and somewhere far below in the street a vendor was calling out cold barley tea in a hoarse, bored voice, over and over.
+Kirie listened to her own breathing. Outside, the cicadas had gone almost silent in the worst of the heat, and somewhere far below in the street a vendor was calling out cold barley tea in a hoarse, droning voice, over and over.
 
 It was Kurotsuchi who spoke. Her voice had gone low again.
 
