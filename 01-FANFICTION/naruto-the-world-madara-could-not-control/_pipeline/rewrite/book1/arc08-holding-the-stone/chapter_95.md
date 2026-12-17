@@ -16,7 +16,7 @@ Kenzō breathed out through his nose and turned for home.
 
 ---
 
-The practice yard woke before the wells.
+The practice yard woke early, before the wells.
 
 Hayato already had the Whites in a line, wooden spears on their shoulders, faces still soft with sleep. Genta hopped on one sandal while he wrestled the other on. The yard master clipped him once behind the ear without lifting his eyes from the chalk board.
 
@@ -50,7 +50,7 @@ Kenzō closed his eyes for half a breath. Then he took his spear from the fence 
 
 ---
 
-The bench-house smelled of ink and old tea.
+By midmorning the bench-house smelled of ink and old tea.
 
 Mori sat behind the table with his face that barely moved. Okabe had a sheet open and a brush wet. Ukai leaned on the wall with his arms folded, eyes on the door.
 
@@ -110,7 +110,7 @@ He finished his bowl and went to the stone for the afternoon watch. The heir's m
 
 ---
 
-The old road shimmered.
+By afternoon the old road shimmered in the July heat.
 
 He sat against the stone with the spear across his knees and counted carts. Two south. One north, empty, the driver half asleep under a hat. A boy from the east row ran past with a message for the common store and waved without stopping.
 

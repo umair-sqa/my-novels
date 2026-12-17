@@ -54,7 +54,7 @@ Sasuke's hand had closed round the disc so hard the edge bit. He made it open ag
 
 ---
 
-The stranger woman was sitting on the clinic step when he came across the yard.
+In the thin morning sun, the stranger woman was sitting on the clinic step when he came across the yard.
 
 She'd crossed the stone four nights ago to cover Karin in the field, and since then she'd stayed on the land's side. Somebody had brought her a cushion for the step. She hadn't used it. The man sat below her in the mud with his back against her good knee and Kenzō's coat round his shoulders, eating a rice ball and watching Sasuke come with a farmer's eye for weather.
 

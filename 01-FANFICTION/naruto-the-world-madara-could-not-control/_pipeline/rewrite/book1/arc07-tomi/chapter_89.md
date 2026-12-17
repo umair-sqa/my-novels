@@ -4,7 +4,7 @@
 
 ---
 
-The chalk dust smelled the same as it had when she was nine.
+Near midnight, high in the Stair House, the chalk dust smelled the same as it had when she was nine.
 
 Kirie kept her palms on the high sill and watched a skiff hide in the ice notch beyond the breakwater. Three shapes. One oilskin. One wound that favored the left. One left eye that leaked even shut.
 

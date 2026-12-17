@@ -4,7 +4,7 @@
 
 ---
 
-The Tallyman poured tea with hands that wanted to shake and refused to.
+In the gray morning light of the counting house, the Tallyman poured tea with hands that wanted to shake and refused to.
 
 Sasuke sat across the low table and watched the ink on the man's cuffs. Pale stains. Old and new. The counting house smelled of paper, wet wool, and a sweetness that did not belong near ledgers. Naruto kept to Sasuke's right and did not pretend to be calm. Gold kept threatening the edges of his skin.
 

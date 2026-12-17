@@ -4,7 +4,7 @@
 
 ---
 
-Fog took the quay as the sleeper wedge reached the piles, and Sasuke had only sounds: hum, boots, oars, Naruto shouting pull, skip the strike.
+A little past noon, fog took the quay as the sleeper wedge reached the piles, and Sasuke had only sounds: hum, boots, oars, Naruto shouting pull, skip the strike.
 
 He kept his fire locked so hard his palms ached. Tar seams waited under every board. One slip and Saeko's pier would go up with the people they were trying to save. His left eye stayed open a slit anyway, because blindness in this white was a second death.
 

@@ -4,7 +4,7 @@
 
 ---
 
-The lane to the Stair House lit up with lamps and clubs before they reached the first black step.
+After dark the lane to the Stair House lit up with lamps and clubs before they reached the first black step.
 
 Naruto shoved Toma behind a salt crate and counted bodies. Six men from the counting house. Three sleepers humming in front of them, clubs limp, eyes empty.
 

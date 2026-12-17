@@ -4,7 +4,7 @@
 
 ---
 
-The letter sat in Sasuke's fist, folded small, the broken seal dangling.
+Early on the third, the letter sat in Sasuke's fist, folded small, the broken seal dangling.
 
 Mud sucked at Naruto's sandals on the first ridge past the border stone. Pine needles stuck to his wet heels. Behind them the land dropped into mist; ahead the track climbed into a cold that smelled of wet bark and old snow.
 
@@ -138,7 +138,7 @@ Sasuke lay down. His eyes stayed open a long while. Naruto listened to his breat
 
 ---
 
-Rain found them on the fifth.
+Rain found them on the afternoon of the fifth.
 
 It came sideways off the ridges, thin and needling, and turned the track to soup. Naruto pulled his hood up and kept talking anyway, because silence made the lines around Sasuke's mouth louder.
 

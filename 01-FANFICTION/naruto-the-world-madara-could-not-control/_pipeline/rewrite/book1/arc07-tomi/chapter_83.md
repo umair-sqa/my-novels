@@ -126,7 +126,7 @@ Naruto opened his mouth. Sasuke's fingers closed on his sleeve and pulled him in
 
 ---
 
-They asked along the water.
+Late in the afternoon they asked along the water.
 
 At a salt house a woman with a branded thumb shook her head and shut the shutter. At a noodle stall the cook pointed at the Stair House and would not say Kirie's name aloud. At the net racks a boy mending mesh kept his eyes on his work until Naruto crouched down and waited.
 

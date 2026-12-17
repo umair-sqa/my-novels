@@ -4,7 +4,7 @@
 
 ---
 
-The border post was a shed with a flag and a man who loved stamps.
+On that gray late morning, the Frost Country border post was a shed with a flag and a man who loved stamps.
 
 Sasuke stood in the mud with his hood up and counted the ways he could end this. The shed smelled of wet wool and boiled cabbage. A stove ticked in the corner. Outside, the Frost Country road ran north between low stone walls, gray under a sky the color of old tin.
 

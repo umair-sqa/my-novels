@@ -4,7 +4,7 @@
 
 ---
 
-The sleepers filled the lane in a slow cold tide, and Naruto went down into it anyway.
+After the midnight bell the sleepers filled the lane in a slow cold tide, and Naruto went down into it anyway.
 
 Sasuke hissed his name from the roof. Naruto ignored him. The shingles had gone from watch-post to cage the moment the small boy in front hummed past the others, bare heels pink with cold, eyes open on nothing.
 
