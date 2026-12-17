@@ -2,7 +2,7 @@
 
 *March. The Rain border, Kōgetsu, Konoha.*
 
-The border post was one stone hut built onto the middle of a footbridge, with a gorge underneath that went down into cloud. Sasuke heard the river at the bottom long before he saw the hut.
+The Rain border post, when Sasuke reached it on a cold March morning, was one stone hut built onto the middle of a footbridge, with a gorge underneath that went down into cloud. Sasuke heard the river at the bottom long before he saw the hut.
 
 He'd spent February in the Cold House with the woman, copying every page about Rain's ground into a fresh book, while the man lay on a pallet and complained about his ribs. Now the six keepers walked ahead of him on one rope, hands tied. The big smith carried the coiled chain over his shoulder without being asked.
 
@@ -30,7 +30,7 @@ The door shut.
 
 ---
 
-The road split below the gorge. One fork climbed east, toward Fire. The other dropped south toward the coast.
+Past the bridge, a little after noon, the road split below the gorge. One fork climbed east, toward Fire. The other dropped south toward the coast.
 
 The woman stopped at the split and looked down the southern road a while. Her knee had stiffened in the cold, and she stood with her weight off it.
 
@@ -106,7 +106,7 @@ She signed it. Then, under her name, in smaller letters: *That's more than five 
 
 ---
 
-Naruto's copy reached him in his father's office. He read it on his feet, then sat down and read it twice more.
+Naruto's copy reached Konoha the same day and found him in his father's office as the lamps were being lit. He read it on his feet, then sat down and read it twice more.
 
 "*Every great village,*" he said. "She's selling it back to them. All five of us, outbidding each other for the right to bury what all five did."
 

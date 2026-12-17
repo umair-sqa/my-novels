@@ -18,7 +18,7 @@ Tane was in the stable with the well rota and a bowl of barley tea gone cold. He
 
 ---
 
-Toki asked about everything.
+Toki asked about everything, from the toll board at the bridge to the rice pot in the dawn yard.
 
 He counted the roll on the toll board twice against his own copy. On the second morning he waited behind the dawn yard's back row while Kenzō walked it with the rice pot. He counted the rows too, wrote a number, and frowned at it.
 
@@ -64,7 +64,7 @@ She went.
 
 ---
 
-The stable lamps were already lit. Mori Tetsu sat at the bench with his collar crooked, pen in hand, one sleeve inside out. Okabe was unrolling the charter. Ukai came in through the back still knotting his belt, smelling of fish and wet rope.
+It was still black night when the court met, and the stable lamps were already lit. Mori Tetsu sat at the bench with his collar crooked, pen in hand, one sleeve inside out. Okabe was unrolling the charter. Ukai came in through the back still knotting his belt, smelling of fish and wet rope.
 
 Tane came last, breathing hard. Behind him, dripping, came the three Cloud inspectors. Nobody ever told Akane who had knocked on their door. Toki stopped just inside the stable and opened his notebook, and water dripped from his hood and blotted the page.
 
@@ -90,7 +90,7 @@ Okabe wrote it. Ukai signed. Okabe signed. Mori signed last and pressed the seal
 
 ---
 
-The four were already on the bank.
+Out in the dark by the roaring river, the four were already on the bank.
 
 Kenzō must have woken at the first grinding. He was standing on the gravel with his arms loose, waiting for an order he already knew was coming. Hayato stood beside him, half-dressed, his scarred forearms bare.
 
@@ -154,7 +154,7 @@ Nobody drowned. The worst hurt on the land that night was Hibiki's forearm.
 
 ---
 
-Karin kept all four on cots for five days. Asa couldn't lift a cup for three of them. Tane did her work at the common store and complained about it to anyone in range.
+Karin kept all four on cots for five days, while the river dropped back and left gray silt across the strip. Asa couldn't lift a cup for three of them. Tane did her work at the common store and complained about it to anyone in range.
 
 The Sand families had lost their tents and their entire first planting. Tane put them up in the inn and over the stable, and the common store handed out seed. After that the store's bins showed bare boards at the bottom.
 
@@ -172,7 +172,7 @@ Akane carried the slate to the bench herself. Mori read it, opened the custody b
 
 ---
 
-Toki came to the stable on the morning he left. He stayed on his feet. Tane looked up from the rota and Akane, sharpening nothing in the corner, went still.
+Toki came to the stable on the morning he left, with the sun just clear of the eastern ridge. He stayed on his feet. Tane looked up from the rota and Akane, sharpening nothing in the corner, went still.
 
 "Our report goes to the joint envoy first," Toki said. "Uzumaki will have it in ten days." He opened the notebook and read his own last line out, in his flat northern voice. *"Called in writing by the court, with us watching. Lowered when the court said."*
 

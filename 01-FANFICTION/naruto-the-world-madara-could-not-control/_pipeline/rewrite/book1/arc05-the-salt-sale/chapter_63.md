@@ -2,7 +2,7 @@
 
 *Late March. The Water coast.*
 
-The town was a scatter of gray roofs on a spit of shingle under the cliffs, with drying racks for fish on every flat surface and the smell of brine thick enough to taste. Everyone who'd arrived that week claimed to be there for the fish.
+From the cliff road, late on a raw March afternoon, the town was a scatter of gray roofs on a spit of shingle under the cliffs, with drying racks for fish on every flat surface and the smell of brine thick enough to taste. Everyone who'd arrived that week claimed to be there for the fish.
 
 Sasuke came down the cliff path at dusk. Chōjūrō was waiting at the bottom, alone, sword on his back, holding a folded paper out in front of him with both hands.
 
@@ -20,7 +20,7 @@ He hesitated, then added, lower, "The man behind Funayama's chair. The one with 
 
 ---
 
-The town had one decent inn, and every party had rooms in it, and no one was admitting to anything.
+The town had one decent inn, and by evening every party had rooms in it, and no one was admitting to anything.
 
 Cloud had the top floor. At supper four gray coats took the corner table and ate fish as if it were paperwork. The tall one at the head of the table sat very loose and very still, heavy-lidded, a man who could move fast if he thought it worth the bother. Darui. Sasuke remembered him from Iron, from the day the ceiling came down, and he remembered black lightning.
 

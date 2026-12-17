@@ -2,7 +2,7 @@
 
 *January. Inside the hill above the dam.*
 
-Sasuke kicked the door the rest of the way open.
+In the last gray light of that January evening, high above the dam, Sasuke kicked the iron door the rest of the way open.
 
 It was a stupid thing to do. His palm was still bleeding, his left eye was a smear, and he'd lost more blood to the iron than he wanted to think about. The woman said his name, sharp, a name she'd never used before. He went through anyway.
 
@@ -66,7 +66,7 @@ The lamps swung on their hooks. Then the room was very quiet except for water dr
 
 ---
 
-They were all alive. He checked each of them himself, crouching in the wet with two fingers on each throat, while the woman sat the stranger man against the wall and eased his shirt off over a side already going purple.
+By the light of the one lamp left burning in the front room, they were all alive. He checked each of them himself, crouching in the wet with two fingers on each throat, while the woman sat the stranger man against the wall and eased his shirt off over a side already going purple.
 
 "Three ribs," she said. "Maybe four. You idiot."
 
@@ -96,7 +96,7 @@ The ice-maker came round last. She didn't speak. She sat on the step with her ti
 
 ---
 
-The back of the Cold House went into the hill for a long way.
+Later that night, the back of the Cold House went into the hill for a long way, and the air grew colder with every room.
 
 Sasuke went alone, with a lamp, as he'd promised. The woman let him. The man would have followed, ribs or no ribs, if she hadn't put her hand on his chest.
 
@@ -134,7 +134,7 @@ The court would read them first. He'd said so.
 
 ---
 
-The letter was on the shelf by the door, where the bearded man had said.
+It was near midnight when he came back to the front, and the letter was on the shelf by the door, where the bearded man had said.
 
 It was a single sheet of good white paper, folded once, and his name was on the outside, spelled correctly. He recognised the hand from a hundred jar labels.
 
