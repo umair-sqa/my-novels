@@ -28,7 +28,7 @@ The land's brand net hummed south and west. He refused to open it again until he
 
 They cut off the track into wet pine when lanterns showed on a side road. Two travelers. Ordinary packs. Ordinary talk about grain prices.
 
-Sasuke held still until the light moved past a bend. Mud cooled through his remaining sandal and into the cut on his heel from the cedar crawl. Naruto mouthed a complaint and got a flat stare for it.
+Sasuke held still until the light moved past a bend. Mud cooled through his remaining sandal and into the cut on his heel from the cedar crawl. Cold seeped up his calf. Naruto mouthed a complaint and got a flat stare for it.
 
 Sasuke held Naruto's sleeve until the voices faded, then dragged them back onto the mud.
 
@@ -50,7 +50,9 @@ Naruto stopped hard enough to skid. "Oh, come on."
 
 Sasuke's teeth locked. He scanned the near shore for a ford, a ferry post, a fallen trunk long enough to lie.
 
-Water. Spray. A child's sandal snagged on a root. Empty posts. Frayed line too thin to trust.
+Water. Spray. A child's sandal snagged on a root.
+
+Empty posts. Frayed line too thin to trust.
 
 "Swim," Naruto said.
 
@@ -108,7 +110,7 @@ Roots tried their ankles. Spray soaked them to the skin. Sasuke's left eye staye
 
 He found a thin debt mark on a stump and a night thread of a miller asleep two bends away. Crossing: still missing.
 
-Naruto talked between breaths because silence made the roar louder.
+Naruto filled the gaps between breaths so the river roar would not own the quiet.
 
 "Haruka's going to kill us if we're late and she's early."
 
@@ -120,7 +122,7 @@ Sasuke kept his mouth shut. His sandals tore a strip of moss and nearly dumped h
 
 An hour of bank put them at a narrower throat where water climbed white over submerged rock. Still no span. A broken cart wheel spun in an eddy and vanished.
 
-Sasuke checked the far bank for a path cut, a ferry hut, any post that still held cable. Spray answered. Nothing else.
+Sasuke checked the far bank for a path cut, a ferry hut, any post that still held cable. Spray answered him with wet noise and nothing else useful.
 
 Naruto kicked a stone into the flood. "I could make a bridge."
 
@@ -234,7 +236,7 @@ Sasuke's jaw worked. "We still have to stand on the rock. A kunai is not my body
 
 Sasuke stood. The calendar still burned. Flood hours already spent. Dawn not yet.
 
-Half a day of road still between them and the strip if the maps told a fraction of truth.
+Half a day of road still between them and the strip if the maps told a fraction of truth. He refused to open the distant net again to check.
 
 "Keep it," he said. "Don't lose it in a puddle. We run until light, then we decide where that seal does work."
 
@@ -258,8 +260,6 @@ Naruto checked the paling sky and then the blade in his hand. "First of Septembe
 
 "Then stop talking and spend it."
 
-Naruto's mouth crooked. He lifted the marked kunai once, seal outward, as if the steel itself might shout south and wake Hatake early.
-
 Sasuke faced the track. Dawn of the first of September. Half a day still between them and the stone.
 
-Naruto closed his fist on Kakashi's marked kunai and ran.
+Naruto closed his fist on Kakashi's marked kunai.
