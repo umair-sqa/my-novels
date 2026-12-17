@@ -68,7 +68,7 @@ Naruto came down after him and stopped six rungs above the water with one hand o
 
 "Ready," he said.
 
-Sasuke knelt. The water soaked through to his knees. He laid his right palm flat on the stone and opened his left eye.
+Sasuke knelt. The water soaked through to his knees. He laid his right palm flat on the stone and woke the rings in both eyes.
 
 ---
 
@@ -208,7 +208,7 @@ Slow. Even. Exactly spaced, a cane coming down on packed earth in a dark room un
 
 Akane's face was white when they came up over the collar.
 
-She had the rope wound round both forearms so tight her fingers had gone purple. She let it go. Her eyes went over him: the blood, at the left eye with its still dark rings, and her mouth opened and shut without a sound.
+She had the rope wound round both forearms so tight her fingers had gone purple. She let it go. Her eyes went over him: the blood, the left eye with its still dark rings, and her mouth opened and shut without a sound.
 
 "Three," Hotaru was saying on the porch. Kirie had an arm round her. "Three slow. She sent three slow. She heard him. She sent it back."
 

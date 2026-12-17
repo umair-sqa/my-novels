@@ -64,7 +64,7 @@ He rubbed the dust off his finger onto his robe. "Hamura made it hard to open. H
 
 Sasuke sat back on his heels.
 
-He thought about the wall of numbers in the bench house. Four hundred and twelve rungs down. One long pulse. The rings in his own left eye, and the room on the moon that he had looked into eight years ago from the edge of a crater, with Naruto breathing hard beside him and the whole sky black and close and full of hard white stars.
+He thought about the wall of numbers in the bench house. Four hundred and twelve rungs down. One long pulse. The rings in his own eyes, and the room on the moon that he had looked into eight years ago from the edge of a crater, with Naruto breathing hard beside him and the whole sky black and close and full of hard white stars.
 
 He had seen a woman asleep, eight years ago. White hair. Horns. Eyes shut. He had watched her through his eye, and she had not moved, and he had felt the room look back.
 
@@ -138,7 +138,7 @@ Nothing.
 
 "Now the eye," said Ishiki.
 
-Sasuke opened the left eye.
+Sasuke let the rings come up in both eyes.
 
 The well changed. The walls went thin and gray and see-through, threaded with the faint green of the land's chakra running in the soil. Goro was a warm bright shape holding a lamp. Ishiki was two shapes, one inside the other, a quiet old monk and, folded inside him, something small and cold and dense, like a coal gone black.
 

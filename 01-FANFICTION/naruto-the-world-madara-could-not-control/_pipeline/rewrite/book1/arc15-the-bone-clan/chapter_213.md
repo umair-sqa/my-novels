@@ -12,7 +12,7 @@ Kurotsuchi stayed on her feet.
 
 "You," she said.
 
-Sasuke stood behind his empty chair with both hands on its back. His left eye showed under his hair, the purple rings and the tomoe laid over them, and every face in the room was on it.
+Sasuke stood behind his empty chair with both hands on its back. His eyes were open, both of them, the purple rings with the tomoe laid over them, and every face in the room was on them.
 
 "Eight years," said Kurotsuchi. "You sat on it for eight years, and you'd have sat on it for eight more if that thing in the lean-to hadn't come walking up to your border stone. Tell me I'm wrong."
 
@@ -20,7 +20,7 @@ Sasuke stood behind his empty chair with both hands on its back. His left eye sh
 
 Her jaw worked. Naruto had seen her grandfather do that once, on the last night of the war, before the old man put his hands together and flew at Madara with his back half broken.
 
-"Then here's what Stone wants on the record," she said. She turned to Mifune. "The Uchiha's left eye sealed. Today. By seal masters from every village at this table, and one from Iron to watch them. If he won't take the seal, he stays in this tower under guard until the five of us decide what he's allowed to know and who he's allowed to tell."
+"Then here's what Stone wants on the record," she said. She turned to Mifune. "The Uchiha's eyes sealed. Today. By seal masters from every village at this table, and one from Iron to watch them. If he won't take the seal, he stays in this tower under guard until the five of us decide what he's allowed to know and who he's allowed to tell."
 
 Mifune said nothing at all.
 
@@ -98,7 +98,7 @@ His voice was thin and dry and very clear, and every head turned to it at once, 
 
 "The summit has a rule," said Mifune. "It is older than any of the villages that keep it. A Kage who comes to the table comes without force. The force waits outside the door."
 
-He lifted his chin toward Sasuke. "That eye did not wait outside the door. I wish to know why the summit should trust a guest who brings his force into the room and keeps it on his face."
+He lifted his chin toward Sasuke. "Those eyes did not wait outside the door. I wish to know why the summit should trust a guest who brings his force into the room and keeps it on his face."
 
 "Because I can't take it out," said Sasuke.
 
@@ -134,7 +134,7 @@ Kurotsuchi's hands had come off the table. Her fingers were curled.
 
 "It's the truth. You asked for it." Sasuke's voice stayed flat.
 
-"You can seal my eye. You'd need me to sit still while you did it, and I'd sit still, because I'm asking you for something today."
+"You can seal my eyes. You'd need me to sit still while you did it, and I'd sit still, because I'm asking you for something today."
 
 He paused. "But she wouldn't care. She'd still be on the moon, and Haruka would still be down a hole in the north with a ring in her stomach, and you'd have one less person at this table who's ever been close enough to the moon to see her."
 

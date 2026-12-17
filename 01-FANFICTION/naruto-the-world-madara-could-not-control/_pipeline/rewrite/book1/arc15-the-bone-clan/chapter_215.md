@@ -162,7 +162,7 @@ She called it.
 
 He went down to the sound of her voice, three and stop, three and stop, and she didn't see him shut his eyes, but when he came back up the last few rungs and swung out over the collar, his eyes were closed, both of them, and he kept them closed until he was standing on the ground.
 
-He opened them. The rings in his left eye turned once.
+He opened them. The rings in both eyes turned once.
 
 "Again tomorrow," he said, and walked off toward the long house without looking back.
 

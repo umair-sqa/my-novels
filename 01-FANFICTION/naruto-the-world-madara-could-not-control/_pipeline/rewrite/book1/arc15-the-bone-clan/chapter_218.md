@@ -56,7 +56,7 @@ Stone's letter came last of the great villages, on the second morning, and it ca
 
 Kenzō broke the seal.
 
-*Stone keeps its request on the record,* Kurotsuchi had written. *The Uchiha's eye. I'm writing it here so it's in your register as well as Iron's.*
+*Stone keeps its request on the record,* Kurotsuchi had written. *The Uchiha's eyes. I'm writing it here so it's in your register as well as Iron's.*
 
 *Stone also sends eighty of our best earth users. Tunnelers. People who can open a mountain from the inside without bringing it down on themselves. If she's under the north mountains, you'll need them, and nobody else has them.*
 
@@ -66,7 +66,7 @@ Kenzō broke the seal.
 
 Kenzō sat with the letter in his hand for a long moment. The rain hammered on the shingles. The jōnin in the doorway stared at the wall.
 
-"Okabe," he said. "Write it all. The request about the eye too."
+"Okabe," he said. "Write it all. The request about the eyes too."
 
 "All of it?"
 
