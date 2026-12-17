@@ -154,7 +154,7 @@ Okabe wrote all of it down.
 
 ---
 
-Afterwards, when the Kage had gone back through the ring and the rope had come down and the land had gone home to its suppers, Kakashi found Sasuke sitting on the big root in the last light with his sleeves pushed up, looking at his arms.
+Afterward, when the Kage had gone back through the ring and the rope had come down and the land had gone home to its suppers, Kakashi found Sasuke sitting on the big root in the last light with his sleeves pushed up, looking at his arms.
 
 Kakashi sat down beside him. They watched the frost come back over the crater.
 
@@ -170,7 +170,7 @@ Kakashi let a while go by. Then he dug into his vest and took out a book, a smal
 
 "Kirie found these in the Count's papers in the spring," he said. "There were six. I've been reading them at night." He didn't open it. "Root had an eye lab. You know that. Hotaru knows it better than either of us. They spent twenty years trying to put Sharingan into people who weren't born with them, and they ruined every eye they touched."
 
-Sasuke said nothing. His left eye had turned toward the book.
+Sasuke said nothing. Both his eyes had turned toward the book.
 
 "They were doing it wrong," Kakashi said. "They were cutting. Grafting. Taking." He tapped the cover. "I've spent thirty years in front of Sharingan. Obito's. Itachi's. Yours. I know where one drains a body and how fast. Every eye in these books burned out the same way, because nobody in that lab ever taught anyone the first thing."
 

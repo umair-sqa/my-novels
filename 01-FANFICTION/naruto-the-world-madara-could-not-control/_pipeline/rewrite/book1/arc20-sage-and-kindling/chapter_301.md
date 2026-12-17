@@ -94,7 +94,7 @@ Sasuke came in last and crouched in front of him.
 
 "Look at me," said Sasuke. "Don't blink."
 
-Kōji looked at him. Sasuke's left eye turned slowly in the lamplight, the rings in it moving, and he lifted his hand and laid two fingertips very lightly on Kōji's brow, between the eyes.
+Kōji looked at him. Sasuke's eyes turned slowly in the lamplight, the rings in both moving, and he lifted his hand and laid two fingertips very lightly on Kōji's brow, between the eyes.
 
 Kōji went rigid.
 

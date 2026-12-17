@@ -22,7 +22,7 @@ She did it as she always did, slowly, properly, as if there were all the time in
 
 Cold, of course. He'd been gone three hours at least.
 
-But under the cold, in the network, she could still read it. She'd learned to read it this autumn, sitting up night after night with Sakura and the hundred. The channels from the knot outward were burned through. They hadn't torn. They had burned, evenly, like a wick that has been left to gutter all night. Out to the ends. To the fingers. To the feet.
+But under the cold, in the network, she could still read it. She'd learned to read it this autumn, sitting up night after night with Sakura and the hundred. The channels from the knot outward were burned through. They hadn't torn. They had burned evenly, all the way from the knot to the fingertips and the soles of his feet. Out to the ends. To the fingers. To the feet.
 
 She opened her eyes and took his hand and turned it over.
 
@@ -82,7 +82,7 @@ Daigo nodded slowly, as though he'd half known.
 
 Tane closed her eyes for a moment.
 
-The week of stance was an hour a day for seven days, with someone from the medics counting your pulse. That was all it was. It was boring. Every volunteer said so. People asked why they had to do it at all, when they'd already passed their drill. Tane had always said: because I want to feel your heart while you're working.
+The week of stance was an hour a day for seven days, with someone from the medics counting your pulse. That was all it was. Nothing happened in it, and every volunteer said so. People asked why they had to do it at all, when they'd already passed their drill. Tane had always said: because I want to feel your heart while you're working.
 
 She opened her eyes.
 

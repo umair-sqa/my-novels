@@ -36,7 +36,7 @@ They'd talked it round for nine days. All of them, every night, in this kitchen.
 
 Naruto had told them about the war first. He'd told it badly, he knew, because he had never found the words for it. That last day, with everything breaking, and Kurama's chakra pouring out of him into the whole alliance at once, every shinobi on the field, tens of thousands, a golden cloak on every one.
 
-He remembered the feel of it. Every one of them a small flame lit off his big one. And under each cloak, in each body, he'd felt something he'd never had a name for: their own networks, startled awake, opening up under his, like doors in a long dark corridor opening one after another as a lamp went past.
+He remembered the feel of it. Every one of them a small flame lit off his big one. And under each cloak, in each body, he'd felt something he'd never had a name for: their own networks, startled awake, opening one after another as his chakra passed through them.
 
 Even the ones who'd never made a hand seal. The porters. The cooks from the supply lines. A farm boy from the Land of Fields with a borrowed spear, who'd stood there in his golden cloak and stared at his own hands.
 
@@ -68,7 +68,7 @@ The white tree stood up out of the dark, pale and enormous, with the stars caugh
 
 Tane had laid a blanket between two roots, a pace from Jūgo's knee. A water skin. A second blanket folded at its foot. Her green book open on a flat stone beside it, with the brush laid across.
 
-Hibiki sat down on the blanket cross-legged. She'd changed into her plain drill clothes and tied her hair back hard, and her face in the lantern light was very calm.
+Hibiki sat down on the blanket cross-legged. She'd changed into her plain drill clothes and tied her hair back hard, and in the lantern light her brow was smooth, her hands resting easy on her knees.
 
 "Where?" she said.
 
@@ -86,7 +86,7 @@ He shut his own.
 
 At first there was nothing but her. Her heartbeat under his fingers. Her breath, slow and deliberate, the breath of somebody who'd been told to breathe slowly and was doing it properly.
 
-And under that, if he went very still, the faint pale shape of her network: thousands of fine threads running through her like the veins in a leaf, and every one of them cold. Shut. A house with every lamp out.
+And under that, if he went very still, the faint pale shape of her network: thousands of fine threads branching through her limbs and chest, and every one of them cold. Shut. A house with every lamp out.
 
 There. Under his fingers. The knot.
 
@@ -102,7 +102,7 @@ Hibiki made a small sound.
 
 It gave.
 
-He felt it open. A tiny thing. One channel, one thread among her thousands, coming open under his touch like a seed splitting, and his own chakra going into it and lighting it, warm and gold, and then, a breath later, her own coming up behind it.
+He felt it open. A tiny thing. One channel, one thread among her thousands, coming open under his touch, and his own chakra going into it and lighting it, warm and gold, and then, a breath later, her own coming up behind it.
 
 Faint. Pale. Hers. Her own chakra, out of her own body, moving down a channel that had never carried it.
 

@@ -90,7 +90,7 @@ He stood in front of the table with his hands shoved in his pockets, which was w
 
 "It isn't hard to push chakra into someone," he said. "That's the part that keeps me up. Lots of people could do it. A medic could, a strong one. Most jōnin could, if they tried."
 
-His eyes dropped to the floorboards. "It's hard to do it right. You have to feel the knot. You have to knock. If you shove, it breaks. Karin can feel it. Karin took three weeks of watching me before she tried, and she's the best sensor I know."
+His eyes dropped to the floorboards. "It's hard to do it right. You have to feel the knot. You have to knock. If you shove, it breaks. Karin can feel it. Karin watched me three nights before she tried, and she's the best sensor I know."
 
 "So the law says Karin," said Ukai.
 
@@ -136,7 +136,7 @@ The last to speak was Daigo, and he only said one thing, and he said it from the
 
 It took Okabe five more nights.
 
-He wrote it short, in the end. Shorter than any law the land had made. It fit on two sheets, in his plainest hand, and Natsu copied it eight times, once for each of the great villages and one for Iron and one for the land's own shelf.
+He wrote it short, in the end. Shorter than any law the land had made. It fit on two sheets, in his plainest hand, and Natsu copied it seven times, once for each of the great villages and one for Iron and one for the land's own shelf.
 
 He read it through one last time by lamplight on the morning of the tenth, with the ink thawing on the hearth.
 
@@ -144,7 +144,7 @@ He read it through one last time by lamplight on the morning of the tenth, with 
 
 *1. A Kindler is anyone who can feel the knot of a closed network and wake it without force. A Kindler must have been watched a hundred times by another Kindler, and named before the bench. A Kindler lights twenty in a night at most, and stops when tired.*
 
-*2. Any adult may ask. A child of twelve may ask with a parent. Below twelve, the bench will hear nobody.*
+*2. Any adult may ask. A child of twelve may ask with a parent; until sixteen, the parent says yes as well as the child. Below twelve, the bench will hear nobody.*
 
 *3. The person asks aloud, before two witnesses, after the clerk has read them the paragraph. The yes is their own. Until the spark, they may stop, and nobody will ask why.*
 

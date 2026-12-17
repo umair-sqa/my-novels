@@ -82,7 +82,7 @@ He knew Naruto was still behind him, because the hand never left his collar, and
 
 And he knew, after a long while, that the wall wasn't getting thicker.
 
-It was thinning. Overhead it was still a solid green dark. In front, though, it was coming apart. Out over the plain he could feel it pulling apart, splitting around the place where the bull stood like a river splitting around a rock.
+It was thinning. Overhead it was still a solid green dark. In front, though, it was coming apart. Out over the plain he could feel it pulling apart, splitting around the place where the bull stood carving two wide channels to either side.
 
 Going left. Going right. The two halves of it sliding past the ends of the line of stones, past the empty houses, past the store with Kenzō's two hundred sacks, and on into the forest.
 
@@ -134,13 +134,13 @@ But the south side of the clearing wasn't.
 
 On the south side, where the tide had split and gone round into the trees, the grass was green. Greener than he'd ever seen it. The kitchen gardens behind the houses had shot up in the night, beans over the tops of their poles, squash vines over the fences and halfway up the walls. A row of onions Hibiki had planted on Tuesday stood knee high.
 
-Out beyond the barley the ring flared blue, and Sasuke came through it with his left eye open and his sword half drawn, and stopped dead.
+Out beyond the barley the ring flared blue, and Sasuke came through it with both ringed eyes open and his sword half drawn, and stopped dead.
 
 His eyes went to the gray, and then the green, and then the bull, standing at the stones in the dawn with its calf, and at Naruto, and last of all at Jūgo's arms.
 
 "Sit him down," he said. "Sakura's coming."
 
-Behind him the ring flared again and again, and people came through it. Kenzō first, with his lantern still lit in the daylight, who walked three steps into the clearing and stopped with his mouth open. Then Tane with her bag. Then Kōta, who had slipped past Mio's crate, and who ran straight across the stone stubble to the barn, and stopped in the doorway.
+Behind him the ring flared again and again, and people came through it. Kenzō first, with his lantern still lit in the daylight, who walked three steps into the clearing and stopped, jaw slack, lantern dipping. Then Tane with her bag. Then Kōta, who had slipped past Mio's crate, and who ran straight across the stone stubble to the barn, and stopped in the doorway.
 
 "It's all here," he shouted back. "Bō's stall and the hay and everything! It's green!"
 

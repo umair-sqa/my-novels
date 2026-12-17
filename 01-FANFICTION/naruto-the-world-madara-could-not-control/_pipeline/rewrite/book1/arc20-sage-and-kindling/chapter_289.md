@@ -4,7 +4,7 @@
 
 The ring spat Naruto out into warm air that smelled of crushed grass and wet fur, and the first thing he heard was nothing at all.
 
-Greenreach was never quiet. He had slept here a dozen nights since the winter, in Kenzō's loft and once out in the barley, and every one of those nights the plain had talked: frogs in the reeds, the long mournful calls of the waders, things rustling in the stubble, the bull grumbling somewhere back in the trees. Tonight the clearing held its breath.
+Greenreach was never quiet. He had slept here a dozen nights since the winter, in Kenzō's loft and once out in the barley, and every one of those nights the plain had talked: frogs in the reeds, the long, drawn-out calls of the waders, things rustling in the stubble, the bull grumbling somewhere back in the trees. Tonight the clearing held its breath.
 
 Kōta came through behind him and fell over. The boy had run the whole way from the bench-house to the ring, then across the drill yard on the land to Naruto's door, then back again, and his legs had quit. Naruto caught him by the collar and stood him up.
 
@@ -70,7 +70,7 @@ It stopped. It turned its head and looked back.
 
 The glimmer at the wall's foot came on across the grass and reached its legs, and went up them.
 
-Naruto watched it happen. The grazer's legs went green from the hooves up, a soft green, moss green, and its tail stopped swishing, and its long neck came slowly round to face south again with its mouth open. It took one more step.
+Naruto watched it happen. The grazer's legs went green from the hooves up, a soft green, moss green, and its tail stopped swishing, and its long neck came slowly round to face south again, jaws parted. It took one more step.
 
 Then it didn't take another. The green climbed its flanks and its neck and closed over its head, and it stood there on the plain with its mouth open and its eyes open, perfectly still, a grazer made of moss and stone.
 
@@ -82,7 +82,7 @@ Behind him the calf made a thin high noise and the bull lowered its head another
 
 ---
 
-Kenzō met him at the bench-house door with the lantern and his mouth already open.
+Kenzō met him at the bench-house door with the lantern raised and his breath already drawn to speak.
 
 "The barley in the store. Two hundred sacks. The goats. The seed for autumn. Bō, he's lame, he can't walk a ring. If we go we lose..."
 
@@ -108,7 +108,7 @@ Then they were going.
 
 ---
 
-It was slower than it should have been and faster than he'd feared. The ring was only wide enough for three, and people stopped at the lip and looked back, and had to be told, and went. Hibiki stood beside it in the lamplight with the book on her arm and called houses by name, and her voice never once went up.
+It was slower than it should have been and faster than he'd guessed. The ring was only wide enough for three, and people stopped at the lip and looked back, and had to be told, and went. Hibiki stood beside it in the lamplight with the book on her arm and called houses by name, and her voice never once went up.
 
 "Aoi's house. Five. Go."
 
@@ -160,7 +160,7 @@ The wall was half a mile off. Closer. The air had changed; it was thick and swee
 
 "Naruto." Jūgo's eyes were half closed. His face had the look it got when he was listening to his birds, inward and far away. "I can feel what it's doing. The bull. It isn't fighting. It's drinking. It takes it in at the mouth and the feet and it lets it go down into the ground, all the way down, and the ground takes it."
 
-He moved his palm a little on the hide. "My clan takes it in. That's all we ever did. We took it in, and kept it, because we didn't know where to put it. And then it made us into what everyone was frightened of."
+He moved his palm a little on the hide. "My clan takes it in. That's all we ever did. We took it in, and kept it, because we didn't know where to put it. And then it made us into what made people step away from him."
 
 "So come away from it!"
 

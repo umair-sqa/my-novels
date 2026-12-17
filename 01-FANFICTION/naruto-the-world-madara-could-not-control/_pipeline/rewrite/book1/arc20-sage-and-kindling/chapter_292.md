@@ -64,7 +64,7 @@ Sakura stopped.
 
 "Long ago. Before my grandfather. He came up the mountain to learn, like the boy. He sat on the rock, like the boy. And it came into him, more than he could hold, and he kept on past the point, and nobody struck him to break it."
 
-Fukasaku laid one webbed hand flat on the stone toad's flank. "So it took him. They're all men. Or were. A few toads among them. Ones that got proud."
+Fukasaku laid one webbed hand flat on the stone toad's flank. "So it took him. They're all men. Or were. A few toads among them. Ones who'd lifted their chins and stopped listening."
 
 Naruto put his hands in his pockets so nobody would see the tips.
 

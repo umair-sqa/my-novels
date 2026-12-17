@@ -16,7 +16,7 @@ Two.
 
 "It's alive."
 
-"It's alive," Tane agreed. She didn't sound surprised. She'd been a midwife in Grass before the war, and had pulled babies into the world in barns and ditches and once in a snowdrift, and very little surprised her. "So's the one by the pool. One beat in two minutes. The little brown one by the stones, I couldn't find anything."
+"It's alive," Tane agreed. Her voice stayed flat and steady. She'd been a midwife in Grass before the war, and had pulled babies into the world in barns and ditches and once in a snowdrift, and very little made her look up twice. "So's the one by the pool. One beat in two minutes. The little brown one by the stones, I couldn't find anything."
 
 Sakura straightened up on her knees and turned to the plain.
 
@@ -74,7 +74,7 @@ People started to move again after that.
 
 That night Sakura went home.
 
-It still astonished her that she could. Twelve steps from the clinic hut to the ring, a breath of blue and cold, and she was standing in the Gate Hall on the land with the night lamps lit and Mio asleep on her crate with her cheek on the ring book. Out across the drill yard, up the hill, her own kitchen window was dark.
+Each crossing, her breath caught at how short it was. Twelve steps from the clinic hut to the ring, a breath of blue and cold, and she was standing in the Gate Hall on the land with the night lamps lit and Mio asleep on her crate with her cheek on the ring book. Out across the drill yard, up the hill, her own kitchen window was dark.
 
 Their daughter was asleep in the cot under the eaves with both fists up by her ears. Sasuke was asleep in the chair beside her, still in his boots, with a scroll of Masu's ring sums open on his knee and his head tipped back against the wall.
 
@@ -140,7 +140,7 @@ Nobody said anything for a moment.
 
 On the fourth they replanted.
 
-Kenzō had wanted to plough the stone field, and they'd tried it, with Bō back from the land and grumbling in the harness. The share went in a hand's breadth and broke off.
+Kenzō had wanted to plow the stone field, and they'd tried it, with Bō back from the land and grumbling in the harness. The share went in a hand's breadth and broke off.
 
 So they sowed the south paddock instead, the green side, where the ground was black and soft and the weeds were already waist high, and Hibiki's people cleared them by hand, and the seed went in on the afternoon of the fourth, in rows, with Kōta and Mina walking behind dropping the barley and treading it in.
 

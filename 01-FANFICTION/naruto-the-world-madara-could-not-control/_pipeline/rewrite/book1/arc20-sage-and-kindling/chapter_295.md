@@ -6,7 +6,7 @@ Tane kept the count in a long thin book with a green cover, and the first rule s
 
 *Nobody sits without a medic watching. Nobody. That means Naruto too.*
 
-Sakura read it over her shoulder on the morning of the eighteenth and laughed, a short surprised laugh, and then stopped laughing and took the brush and underlined *Naruto* twice.
+Sakura read it over her shoulder on the morning of the eighteenth and laughed once, her shoulders lifting, and then stopped laughing and took the brush and underlined *Naruto* twice.
 
 ---
 
@@ -18,7 +18,7 @@ The students sat round him.
 
 Six, the first morning. Sakura had picked them with Sasuke the night before, at the kitchen table, with the rank rolls open between them. Two Purples, both steady, both over thirty. One Yellow, a woman from the north lane, Fumi, who'd been a Mist medic before the war.
 
-One White, a big cheerful farm boy from the south fields called Gonta, because Sasuke said they needed to know what it did to somebody at the bottom of the ranks. And two of the nine: Hotaru and Ren, who'd come out of the lab under the aqueduct as children with chakra in them nobody had put there on purpose, and who had both asked.
+One White, a big round-faced farm boy from the south fields called Gonta who grinned at everyone, because Sasuke said they needed to know what it did to somebody at the bottom of the ranks. And two of the nine: Hotaru and Ren, who'd come out of the lab under the aqueduct as children with chakra in them nobody had put there on purpose, and who had both asked.
 
 They sat cross-legged in a half circle among the roots, a few paces from Jūgo, close enough to be inside what Karin called the thick part. Tane sat at the table under the awning with the green book. Sakura walked behind the half circle with her sleeves rolled.
 
@@ -72,7 +72,7 @@ She wrote three pages about it. Hotaru read them over her shoulder, and said not
 
 On the twenty-third Naruto sat for the first time.
 
-He sat at the edge of the ring with his gray fingertips on his knees, like a boy at school, and Tane sat at the table watching his hands, and after ten minutes he opened his eyes and said, "It's easy," in a surprised voice.
+He sat at the edge of the ring with his gray fingertips resting on his knees. Tane watched his hands from the table. Ten minutes later he opened his eyes, eyebrows lifting, and said, "It's easy." He glanced from his fingertips to the roots beneath him.
 
 "Easy?"
 

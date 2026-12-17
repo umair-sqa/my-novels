@@ -22,7 +22,7 @@ She wrote that too. She looked at him over the top of the ledger, at the size of
 
 Jūgo stopped at the mouth.
 
-Sasuke heard him stop and kept his eyes on the tunnel. In the left eye he could see Jūgo's chakra from where he stood, big and slow and steady, the way it had been every day since the tide. Steady and very quiet.
+Sasuke heard him stop and kept his eyes on the tunnel. With both ringed eyes he could see Jūgo's chakra from where he stood, big and slow and steady, the way it had been every day since the tide. Steady and very quiet.
 
 And then, as the cold air came up out of the tunnel against them smelling of wet stone and old lamp oil and something chemical under it, Sasuke saw it pull in tight round the middle, a fist closing.
 
@@ -50,11 +50,11 @@ He didn't look up at once. He finished his line. Then he put the brush in its re
 
 Jūgo stood just inside the door. He didn't come any further into the room.
 
-"You've stopped holding on to it." Orochimaru leaned forward with his chin on his hand, and his yellow eyes narrowed with pure, delighted interest. "I can see it from here. It's going through you. In and out. Where did you learn that? Who taught you? Nobody could have taught you. There was nobody left who knew."
+"You've stopped holding on to it." Orochimaru leaned forward with his chin on his hand, and his yellow eyes narrowed, bright and hungry under the lamplight. "I can see it from here. It's going through you. In and out. Where did you learn that? Who taught you? Nobody could have taught you. There was nobody left who knew."
 
 "A bull," said Jūgo.
 
-Orochimaru blinked. Then he laughed, a real laugh, high and pleased, and clapped his long hands together once.
+Orochimaru blinked. Then he laughed, a real laugh, high and bright, and clapped his long hands together once.
 
 "Oh, I am going to want to hear about that."
 
@@ -64,7 +64,7 @@ Orochimaru blinked. Then he laughed, a real laugh, high and pleased, and clapped
 
 ---
 
-Sasuke sat down. It cost him nothing. Orochimaru noticed that it cost him nothing, and a little of the pleasure went out of his face.
+Sasuke sat down. It cost him nothing. Orochimaru noticed that it cost him nothing, and the curve of his mouth flattened out.
 
 "The price," Sasuke said.
 
@@ -88,9 +88,9 @@ Orochimaru's long fingers tapped once on the table.
 
 "And if I'd rather not give you the notes for a jar?"
 
-Sasuke turned his head and looked along the nearest shelf, slowly, from one end to the other. In the left eye the spines of the books stood out clean and sharp in the lamplight.
+Sasuke turned his head and looked along the nearest shelf, slowly, from one end to the other. In both ringed eyes the spines of the books stood out clean and sharp in the lamplight.
 
-He could read every title. He could read, if he chose, a good way into the pages behind the spines; ink held chakra, a little, and this eye could see nearly anything that held chakra at all.
+He could read every title. He could read, if he chose, a good way into the pages behind the spines; ink held chakra, a little, and those eyes could see nearly anything that held chakra at all.
 
 "Then I'll stand here and read them off your shelf," he said. "It'll take me an afternoon. And you'll have given them to me anyway, for nothing, and you won't get the jar."
 
@@ -110,11 +110,11 @@ Jūgo had come away from the door. Sasuke heard him come, three steps, four, and
 
 "My mother had that," he said. "On a shelf. She said it was old songs."
 
-"Some of it is." Orochimaru sat down again. "Read him the first page, Sasuke-kun. Go on. You can, with that eye."
+"Some of it is." Orochimaru sat down again. "Read him the first page, Sasuke-kun. Go on. You can, with those eyes."
 
 Sasuke untied the leather book's thong and opened it.
 
-The script was old, the brush hand of two hundred years ago, faded brown, crowded. The eye cleared it for him, as it cleared everything now. He read it aloud.
+The script was old, the brush hand of two hundred years ago, faded brown, crowded. Both eyes cleared it for him, as they cleared everything now. He read it aloud.
 
 *We came out of the valley of the cedars in the year of the long war, the forty families, when the burning came up from the south. We went up the coast to the white cliffs where no army would follow. It was bare rock and wind. We built on the rock.*
 
@@ -148,7 +148,7 @@ Then Jūgo reached out and picked up the brown book from in front of Sasuke. He 
 
 Orochimaru's eyebrows rose a fraction.
 
-"For telling me." Jūgo's voice was low and very steady. His chakra, in Sasuke's eye, was quiet; quieter than when they'd come in. "I'd have wondered. All my life. Now I don't have to." He turned to Sasuke. "Can we go?"
+"For telling me." Jūgo's voice was low and very steady. His chakra, to Sasuke's eyes, was quiet; quieter than when they'd come in. "I'd have wondered. All my life. Now I don't have to." He turned to Sasuke. "Can we go?"
 
 Sasuke picked up the sheaf of papers and untied the string, once, to see what he was carrying.
 

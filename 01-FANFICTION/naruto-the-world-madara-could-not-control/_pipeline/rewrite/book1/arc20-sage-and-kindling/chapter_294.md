@@ -10,7 +10,7 @@ Down through the orchards Haruka's people had planted the first year, and along 
 
 He walked slowly. Every few hundred paces he stopped, and stood still, and let a little in.
 
-On the land it came very thin. Nothing like Greenreach. Nothing like the night of the tide, when it had poured into him from every side like water through a broken dam.
+On the land it came very thin. Nothing like Greenreach. Nothing like the night of the tide, when it had poured into him from every side, filling his body faster than he could measure.
 
 Here it was a faint sweetness in the air, a slight warmth rising into his bare soles, and he had to stand and breathe for a while before he felt it at all. Then he'd hold it for a moment, a mouthful, and let it go, and feel where it went.
 
@@ -56,7 +56,7 @@ It had been the last of the great tree that grew out of the husk, the thing Mada
 
 Its roots were still there, though. Of course they were. A tree that size.
 
-He went and stood under it, among the long pale strips of bark the wind had pulled down, and put his bare feet flat on the ground between two of the great roots where they came up out of the earth like the backs of whales, and let a little in.
+He went and stood under it, among the long pale strips of bark the wind had pulled down, and put his bare feet flat on the ground between two of the great roots where they humped up out of the earth, and let a little in.
 
 It went down so fast it took his breath.
 
@@ -76,7 +76,7 @@ Karin came the next morning, because Sasuke asked her to, with a flask of tea un
 
 "All right."
 
-She sat down cross-legged on a root a few paces off. She pushed her glasses back down onto her nose, and shut her eyes, and opened her senses out; he felt it happen, like a window opening in a hot room. Karin could feel chakra the way other people felt heat. She could tell you from across a valley which of two people was lying.
+She sat down cross-legged on a root a few paces off. She pushed her glasses back down onto her nose, and shut her eyes, and opened her senses wider; he felt the air change around them. Karin could feel chakra the way other people felt heat. She could tell you from across a valley which of two people was lying.
 
 Jūgo shut his own eyes, and breathed in, and called it.
 

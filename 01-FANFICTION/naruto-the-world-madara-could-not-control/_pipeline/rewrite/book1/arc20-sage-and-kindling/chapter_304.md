@@ -22,7 +22,7 @@ Sasuke stood barefoot on the frozen root ground with his sleeves rolled to the e
 
 He'd stopped counting nights somewhere in November. He knew it had been fifty-one, because Sakura had counted, and because she'd sewn him twice and healed him on forty-four of them.
 
-He knew his arms better than he had ever wanted to. Six straight pink lines on each forearm from the yard, long since healed. A seventh on the left from the night at eighteen. A short one over the collarbone that still pulled when he raised his arm too fast.
+He knew his arms better than he had ever wanted to. Three straight pink lines on each forearm from the yard, long since healed. A seventh on the left from the night at eighteen. A short one over the collarbone that still pulled when he raised his arm too fast.
 
 He knew the pull of the root ground, now. It rose from the dark under the tree, slow and heavy, and went down again past him, the same every night, and every night some old hunger in him reached out to seize it.
 
@@ -50,7 +50,7 @@ There it was. The pull under his feet, the whole weight of the ground waiting, a
 
 He let the hand go out.
 
-And then, very slowly, as if he were setting down a full bowl, he opened it.
+And then, very slowly, he opened it, one finger at a time.
 
 He kept his grip open. He leaned. He let the ground carry the coat's weight, all of it, and let himself be the thing in the middle, the narrow thing, that didn't have to hold anything up.
 
@@ -158,7 +158,7 @@ She looked at them for a long time. Then she reached across and ran her thumb do
 
 She let her breath out, a long one, and put her forehead down on the table on top of his hands, and stayed there.
 
-He stayed still. In the next room their daughter turned over in her sleep and said something, a single cross word, and was quiet again.
+He stayed still. In the next room their daughter turned over in her sleep and said something, one sharp, muttered word, and was quiet again.
 
 "When?" said Sakura, into the table.
 
@@ -196,7 +196,7 @@ Madara walked out of the bench-house at the last moment, with his stick and the 
 
 He waited before it a moment, very still.
 
-Then he opened his eyes all the way. Both of them, the rings in both, ripple on ripple, gray and violet, and Sasuke felt his own left eye answer, a second bell in the same tower.
+Then he opened his eyes all the way. Both of them, the rings in both, ripple on ripple, gray and violet, and Sasuke felt the answering pull rise in both his eyes at once.
 
 There was a road there. Sasuke had seen it once before, in the summer, already open, waiting, and hadn't known whose it was. He knew now. It had been Madara's all along.
 

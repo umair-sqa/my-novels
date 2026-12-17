@@ -82,7 +82,7 @@ Every face turned to Kenzō.
 
 "I am," Kenzō said. His voice came out mostly steady. "Kenzō. I'm head of the outpost."
 
-Madara studied him for a moment. Then they went past him to the field, the gold wall of the uncut half, the stooks standing in their rows on the cut half. Then north, over the stone, to the plain going green.
+Madara studied him for a moment. Then his eyes went past him to the field, the gold wall of the uncut half, the stooks standing in their rows on the cut half. Then north, over the stone, to the plain going green.
 
 "The tide," he said. "When?"
 
