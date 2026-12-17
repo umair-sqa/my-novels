@@ -2,7 +2,7 @@
 
 *February. Kōgetsu.*
 
-The schoolroom was a lean-to off the back of the inn, and its lamp was still lit.
+Late one February night the yard fires in Kōgetsu were banked, and the snow had gone crusted and gray. The schoolroom was a lean-to off the back of the inn, and its lamp was still lit.
 
 Sasuke didn't knock. One shove, and the door banged inward against a stack of slates, and the reading teacher looked up from his desk with a brush in his hand.
 
@@ -94,7 +94,7 @@ When he'd finished, Ukai the fisherman rubbed his chin with a hand like a cork f
 
 ---
 
-Kurogane waited for the dawn yard to finish.
+The next morning broke raw, with a mist lying low over the riverbed and the rows standing in it to the knee. Kurogane waited for the dawn yard to finish.
 
 He bounced his grains with the rest of them, light wrapped close round both hands, and kept at it until the slowest row had dropped its rice and the glow had died off every palm in the yard. Only then did he step out from beside Kenzō and face them all.
 
@@ -176,7 +176,7 @@ Tane snorted and went in. Mori wrote that down too.
 
 ---
 
-Naruto was leaving at first light. Minato's leave said one day past the ruling, and he'd stretched it to three.
+Naruto was leaving at first light. The sky over the eastern hills had only just gone from black to slate, and the well rope was stiff with frost. Minato's leave said one day past the ruling, and he'd stretched it to three.
 
 He'd perched on the second well's edge, chin on his fists, pack at his hip. Sasuke sat on the cracked side.
 

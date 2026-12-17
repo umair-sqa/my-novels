@@ -90,7 +90,7 @@ She stuffed the stone back in her bag and marched off with the bag held tight, a
 
 ---
 
-At noon they carried the two clay jars into the yard and set them on a plank under the board.
+At noon, under a soft April sky with the first green showing along the fence lines, they carried the two clay jars into the yard and set them on a plank under the board.
 
 Only citizens of a full season could vote, and they came in a line that wound twice round the well. Farmers with mud to the knee. Rain grandmothers on canes. Grass men in their good coats. Each one closed a fist over a pebble, put the fist into a jar, and came out empty.
 
@@ -124,7 +124,7 @@ Sasuke caught that from the side of his eye. He liked it less than any note they
 
 ---
 
-The council picked the heir in the stable an hour after, both doors propped wide so the yard could hear.
+The council picked the heir in the stable an hour after, both doors propped wide so the yard could hear. Spring light came in slanting through the dust, and swallows were already working the rafters.
 
 The paper gave the council one job here: pick a grown builder of this place to stand next, for as long as the crown had no child. Nothing more. For a month Kurogane's men had argued at every fire for someone strong. The Rain families wanted someone fair. The Suna newcomers had no vote yet and spent the month with their ears open.
 

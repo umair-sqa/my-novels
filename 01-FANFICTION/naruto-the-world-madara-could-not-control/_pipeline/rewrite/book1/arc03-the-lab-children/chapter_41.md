@@ -2,7 +2,7 @@
 
 *March. The western riverbed, the inn, the dawn yard.*
 
-Gaara had meant to turn back at the Grass border. He was still walking.
+The thaw came early that March, and the roads east of Kōgetsu ran with brown water from morning to night. Gaara had meant to turn back at the Grass border. He was still walking.
 
 Sand was useless in mud. It clotted on his sandals and wouldn't answer. The column crawled at the speed of its worst axle and its slowest grandmother, through villages that had seen too many armies pass, and every one of them watched the carts go by with the same arithmetic in its eyes. How many mouths. How many blades.
 
@@ -28,7 +28,7 @@ Then he spread his fingers, and the sand rose.
 
 ---
 
-It poured from the gourd, lifted off the bank, shook loose from the hems and hoods of four hundred travellers, and ran out across the flood in a flat gray band that stiffened as it went. A cart's width. Two hundred paces long. Brown water slapped at its edges and found no gap.
+The light was going gray over the western riverbed, and rain spat on the flood. The sand poured from the gourd, lifted off the bank, shook loose from the hems and hoods of four hundred travellers, and ran out across the flood in a flat gray band that stiffened as it went. A cart's width. Two hundred paces long. Brown water slapped at its edges and found no gap.
 
 "Walk," Gaara said. "Keep moving. Eyes on the far side."
 
@@ -68,7 +68,7 @@ Sasuke wiped his cheek with his thumb. "No." He tipped his head toward Tane, who
 
 ---
 
-The circle met at the inn that night, since Suna's children had the stable.
+The circle met at the inn that night, since Suna's children had the stable. Rain drummed on the inn roof, and every coat on the pegs dripped.
 
 Seven sat round a table with one short leg. Tane. Kenzō. The Rain speaker, whose name was Asa. Kaji the carpenter. Old Hamada for the Rivers families. Karin, who still hadn't forgiven anybody for anything. Kurogane, his beard still wet from the river.
 
@@ -122,7 +122,7 @@ The door shut behind him. Through it, before he reached the stairs, the Grass ca
 
 ---
 
-March went by in pieces, a few lines of law at a time.
+March went by in pieces, a few lines of law at a time. The snow drew back to the shade under the eaves, the riverbed ran with meltwater, and the evenings got long enough to work by.
 
 In the second week the first article was nailed to the board. Ask, and you were counted that same day, if you lived here. Newcomers got a vote on the land's laws once a whole season had passed under them.
 

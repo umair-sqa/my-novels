@@ -44,7 +44,9 @@ Sasuke tossed the stove iron out past the shallows. It sank without a sound, and
 
 ---
 
-They started back at noon. The boy rode the first hour on Sai's back, then made them put him down and walked, dragging the leg, refusing a shoulder twice before he took one. He spoke once in the whole first day, as they crossed a dry gully, his voice rough from the cold.
+They started back at noon, with the sun weak behind cloud and the spray from the fall freezing on the rocks along the Taki road.
+
+The boy rode the first hour on Sai's back, then made them put him down and walked, dragging the leg, refusing a shoulder twice before he took one. He spoke once in the whole first day, as they crossed a dry gully, his voice rough from the cold.
 
 "On the bank. One look and I'd have been out."
 
@@ -68,7 +70,7 @@ He took a nail from his pocket and pinned a scrap under it. *Lockhouse? Ask the 
 
 ---
 
-A green flak vest lay across Minato's desk, still creased from the quartermaster's shelf. Naruto spotted it from the door and his feet stopped working.
+The Hokage's office in Konoha was full of thin morning sun, and the first thaw was dripping from the roof outside. A green flak vest lay across Minato's desk, still creased from the quartermaster's shelf. Naruto spotted it from the door and his feet stopped working.
 
 "Come in," his father said. "Hear me out on that before you say no to it."
 
@@ -122,7 +124,7 @@ Koharu hadn't said a word. She was studying Naruto, and she kept on studying him
 
 ---
 
-In Suna, Gaara put his seal down at the foot of his tower's stairs, halfway through Naruto's first sentence.
+In Suna the wind had dropped for once, and the late afternoon light lay orange on the tower walls. Gaara put his seal down at the foot of his tower's stairs, halfway through Naruto's first sentence.
 
 "Your four pages reached me in the winter," Gaara said. "I can see where this goes."
 
@@ -174,7 +176,7 @@ The old man gave a dry huff. It could have been a laugh. "Kurotsuchi. Take him d
 
 ---
 
-The morning after they brought the boy home, a pair of envelopes sat on the bench table under Okabe's ink stone.
+The morning after they brought the boy home, a pair of envelopes sat on the bench table under Okabe's ink stone. Outside, the March sun had begun to open black patches in the snow along the road.
 
 Cloud's lightning on one, Stone's mountain on the other. The wording differed and the answer matched. Each village took the founder's fifth term and would post watchers on the land to see what the farmers learned. Okabe set them flat, edge to edge, and rested both palms on top as if they might blow off.
 
