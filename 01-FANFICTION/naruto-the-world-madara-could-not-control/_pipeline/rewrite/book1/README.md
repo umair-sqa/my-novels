@@ -17,7 +17,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 7. Tōmi (Book 2) | `arc07-tomi/` | 81 to 94 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc07_review.md`, `reviews/arc07_chatgpt.md`), all pass the prose gate |
 | 8. Holding the Stone (Book 2) | `arc08-holding-the-stone/` | 95 to 110 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc08_review.md`, `reviews/arc08_chatgpt.md`) |
 | 9. The Well (Book 2) | `arc09-the-well/` | 111 to 126 | done (Cursor drafts, Cursor review `reviews/arc09_review.md`, ChatGPT review `reviews/arc09_chatgpt.md`, Claude final pass) |
-| 10. Clause Nine (Book 2) | `arc10-clause-nine/` | 127 to 142 | in progress: 127 to 134 drafted (Cursor first drafts, Claude final pass) |
+| 10. Clause Nine (Book 2) | `arc10-clause-nine/` | 127 to 142 | drafted (Cursor first drafts, Claude final pass); reviews pending |
 
 ## Chapters
 
@@ -157,6 +157,14 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 132 | Haruka's Pace | Haruka | `arc10-clause-nine/chapter_132.md` |
 | 133 | Second Walk | Kenzō | `arc10-clause-nine/chapter_133.md` |
 | 134 | The Case | Shikamaru | `arc10-clause-nine/chapter_134.md` |
+| 135 | The Toads' Offer | Naruto | `arc10-clause-nine/chapter_135.md` |
+| 136 | Eve | Kushina | `arc10-clause-nine/chapter_136.md` |
+| 137 | The Bridge at Tanzaku | Sasuke | `arc10-clause-nine/chapter_137.md` |
+| 138 | Hearing | Shikamaru | `arc10-clause-nine/chapter_138.md` |
+| 139 | Last Hour | Kenzō | `arc10-clause-nine/chapter_139.md` |
+| 140 | Noon | Shikamaru | `arc10-clause-nine/chapter_140.md` |
+| 141 | Forty Threads | Sasuke | `arc10-clause-nine/chapter_141.md` |
+| 142 | Points Up | Kenzō | `arc10-clause-nine/chapter_142.md` |
 
 ## Inside each arc folder
 
