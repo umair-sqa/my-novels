@@ -18,7 +18,7 @@ An aide hovered with a fresh brush. Shikamaru waved him down without lifting his
 
 "Yes, Nara."
 
-Homura stood with his sheaf already sanded, already ordered, a man who treated noon as a tool. His allies watched the clock with clerk faces, ledger-close tension in every jaw. Shikamaru counted without moving his head: soft yeses still soft, lean nos still lean, gift-men still waiting for a warehouse that had yet to arrive.
+Homura stood with his papers already sanded, already ordered, a man who treated noon as a tool. His allies watched the clock with clerk faces, ledger-close tension in every jaw. Shikamaru counted without moving his head: soft yeses still soft, lean nos still lean, gift-men still waiting for a warehouse that had yet to arrive.
 
 Troublesome. All of it. He kept his breath slow and his attention on the second hand.
 
@@ -30,7 +30,7 @@ Shikamaru sanded a corner of sheet two and pretended the chalk tally in the corr
 
 ---
 
-Homura tapped the sheaf once on the table edge.
+Homura tapped the packet once on the table edge.
 
 "The hour approaches," Homura said. "Clause nine requires the keeper's body on the border stone at noon on September's first day. The land has sent an heir's spear and Leaf bruises. It has failed to send the boy. Vacancy is calendar, cleanly read."
 
@@ -60,7 +60,7 @@ Shikamaru sanded a margin he had already sanded and spoke to the room without ri
 
 "Then we wait for the bell. If the stone is empty when it rings, Homura can read vacancy until his throat dries. If a body is there, the motion dies on the words he wrote himself. Angles matter. So does the hour he picked."
 
-Homura's eyes narrowed a fraction. He sat. The sheaf stayed in his hands, edges aligned, ready.
+Homura's eyes narrowed a fraction. He sat. The packet stayed in his hands, edges aligned, ready.
 
 The clock's minute hand crawled. Stick cracks faded in the yard. A chair creaked on the soft-yes side and went still.
 
@@ -76,7 +76,7 @@ Homura's ally with the grain contracts smiled without warmth. "Bruises are not s
 
 A gift-man leaned toward his neighbor and whispered warehouse. Shikamaru let the whisper live. He had already denied that man space in August. Hunger made poor voters and honest tells.
 
-Minato's thumb moved a hair on the tabletop, then stopped. Recusal held. The hall watched that stillness harder than it watched Homura's sheaf.
+Minato's thumb moved a hair on the tabletop, then stopped. Recusal held. The hall watched that stillness harder than it watched Homura's papers.
 
 Shikamaru flipped sheet three face down. Security talk made men brave after they accepted a calendar. He wanted bravery late, if at all. He wanted the bell first. He wanted a strip from a toad, or a hawk, or a sweating chunin, anything with ink that belonged to Homura's own eyes on the rock.
 
@@ -84,7 +84,7 @@ The aide mouthed a question about water. Shikamaru shook his head. Water meant l
 
 Across from him, Homura aligned a brush in its case and clicked the lid shut. Ready. Patient. The kind of patient that owned warehouses and dated boys' feet against stone.
 
-Shikamaru ran the angles one more time in his head. Sheet one on top when the bell hit. Rider strip, if it arrived, pinned to the verb. Sheet two for the holding nights. Sheet three kept face down until somebody tried to turn brands into calendar. Minato silent. Kushina absent on the strip where faces mattered more than polish. Homura armed with a sheaf and a rider.
+Shikamaru ran the angles one more time in his head. Sheet one on top when the bell hit. Rider strip, if it arrived, pinned to the verb. Sheet two for the holding nights. Sheet three kept face down until somebody tried to turn brands into calendar. Minato silent. Kushina absent on the strip where faces mattered more than polish. Homura armed with a packet and a rider.
 
 Troublesome chess. He preferred naps. He got neither.
 
@@ -114,11 +114,11 @@ Shikamaru opened his mouth to buy one more angle with a point of order about wit
 
 The hall door banged.
 
-A chunin stumbled in with a toad the size of a melon clamped under one arm and a strip of travel paper stuck to the toad's shoulder with spit and panic. The toad blinked once, slow, offended by polish. The chunin's hitai-ate sat crooked.
+A chunin stumbled in with a toad the size of a melon clamped under one arm and a strip of travel paper stuck to the toad's shoulder with spit and a shaking hand. The toad blinked once, slow, offended by polish. The chunin's hitai-ate sat crooked.
 
 "From the north road," the chunin said. "Homura's own rider. The toad refused to wait for a hawk tube."
 
-Homura's sheaf twitched. Shikamaru's shoulders stayed down. He held out a hand. The chunin put the strip in it because Nara fingers were closer than Homura's and because toads chose whoever smelled less of traps.
+Homura's packet twitched. Shikamaru's shoulders stayed down. He held out a hand. The chunin put the strip in it because Nara fingers were closer than Homura's and because toads chose whoever smelled less of traps.
 
 Shikamaru unfolded the strip. The rider's hand was neat, exact, the same hand that had taken Homura's bridle orders in the tower yard in August.
 
@@ -164,13 +164,9 @@ An aide whispered whether they should copy the rider's strip for the archive. Sh
 
 "Copy it large," he said. "Pin it where Homura's friends eat lunch. I want the verbs where hungry men can choke on them."
 
-One soft yes asked, thin, whether provisional ward language could still be debated as courtesy. Shikamaru tipped his head toward Homura's folded sheaf.
+One soft yes asked, thin, whether provisional ward language could still be debated as courtesy. Shikamaru tipped his head toward Homura's folded stack.
 
 "Courtesy died at noon," Shikamaru said. "Bring a new motion on a new day if you like paperwork more than sleep."
-
-The aide began gathering cups. A warehouse voice asked for adjournment and received only the clerk's brush. Somebody opened a shutter wider and noon light cut the table into brighter bars. The toad on the chunin's arm blinked again and made a sound that belonged nowhere in polished rooms. Shikamaru almost smiled at that. Almost.
-
-He stacked his own copies for the Hokage's unread corner and for the archive shelf that remembered better than hallway air. The rider's strip went on top, sanded once so the ink would stay clean under curious thumbs.
 
 Homura gathered his sheaf under one arm. He paused at the edge of the light from the shutters, brush case neat at his belt, and gave the room a thin smile that never reached his eyes.
 

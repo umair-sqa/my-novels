@@ -30,7 +30,7 @@ Natsu sorted bottle caps along the porch board in red and blue and yellow. Ren r
 
 Kushina watched that turn and filed it without comment.
 
-Kakashi crossed the yard with dust to his knees and a crackle still ghosting across the knuckles of his right hand. The lightning seed Minato had left in his skin refused to finish dying. He flexed once. Sparks jumped and came back.
+Kakashi crossed the yard with dust to his knees and a crackle still ghosting across the knuckles of his right hand. The light under the skin refused to finish dying. He flexed once. Sparks jumped and came back.
 
 "Hatake," Kushina said. "Still glowing."
 
@@ -78,7 +78,7 @@ Akane's jaw flexed. Her fingers brushed the fork and left it. "I keep doors. Doo
 
 Akane stayed one more breath with her eyes on the empty pale strip. Then she turned. Her mouth stayed flat. She walked back with Kushina and did not pretend the fence had needed her.
 
-In the long house Kushina set bowls for the nine first and for Akane second and for herself last, because that order kept rooms calm. Akane noticed and said nothing. Saying nothing was how Akane said she had been seen.
+In the long house Kushina set bowls for the nine first and for Akane second and for herself last, because that order kept rooms quiet. Akane noticed and said nothing. Saying nothing was how Akane said she had been seen.
 
 After the bowls Kushina walked the clinic porch once more. Marked palms lay quiet in daylight. Threads still hummed if you stood close. She did not touch them. Touch belonged to healers and to the boy whose eyes paid for cuts. She left a cup of water on the rail and a look that meant she would be back.
 
@@ -168,10 +168,10 @@ A pale lift first, low, the kind cart wheels made when they were still far. It t
 
 Akane's hand locked on the fork hilt. Kushina's hands shut on empty air and stayed shut.
 
-The horse came out of the dust with a rider in Leaf travel gray and a scribe's case lashed at the cantle. Homura's man. The same neat packs Shikamaru had described from a tower yard. The same job in the set of his shoulders: see the rock, write the hour, carry absence home if absence showed.
+The horse came out of the dust with a rider in Leaf travel gray and a scribe's case lashed at the cantle. Homura's man. Packs light. Shoulders set for the rock and the hour.
 
 Akane's breath went thin. Her fork hand eased and then hung empty at her side. Kushina's mouth went flat enough to cut string.
 
-The rider slowed at the scrub line, eyes already past them toward the border stone and the spear and the lane he had orders to ink.
+The rider slowed at the scrub line, eyes already past them toward the border stone and the spear.
 
 "It's only the rider," Akane said, to nobody, and stayed planted in the road.

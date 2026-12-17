@@ -50,7 +50,7 @@ Sasuke did not slow. His pace had a clock in it. Haruka heard the grit under his
 
 He had seen the threads light. He carried that net in his head while his feet tried to catch it.
 
-Toma kept the Matron on a short cord. The Matron walked with the calm of a teacher who had already graded the trail.
+Toma kept the Matron on a short cord. The Matron walked with a teacher's even tread, as if she had already graded the trail.
 
 "Your pace will kill the weak one first," the Matron said, mild. "Efficient, if that is the goal."
 

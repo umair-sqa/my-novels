@@ -4,13 +4,11 @@
 
 ---
 
-Noon had already bought the rock. The spear stood in Kenzō's hands where Homura's rider could see it. Clause ink could wait. The palms could not.
+Kenzō's spear was still warm in Sasuke's grip when he left the stone.
 
-The strip still held the noon heat even as the hearing's clock faded behind them. Sasuke had stood on the stone with minutes to spare and taken the spear. He had given Homura's vacancy nowhere to sit. Now the land wanted the other half of the bill paid in sight.
+The Leaf scribe wrote the handoff with a wet brush. Blood dried under Sasuke's left eye from the jump. Noon heat sat on the mud. Clause ink could wait. The palms could not.
 
-Sasuke left the stone with blood still drying under his left eye from the jump and walked the lane toward the clinic while the strip tracked him as weather tracks a field.
-
-Heat sat on the mud. Boiled cloth rode the air from Karin's open door. Cicadas held the alder. Forty north threads hummed under the boards, thin and patient, waiting for a knife that had finally come home.
+Sasuke pushed the spear back into Kenzō's hands and walked the lane toward the clinic while the strip tracked him as weather tracks a field. Boiled cloth rode the air from Karin's open door. Cicadas held the alder. Forty north threads hummed under the boards, thin and patient, waiting for a knife that had finally come home.
 
 Karin blocked the clinic step with her body and a list. "Fisherman first. He asked. Don't argue with a man who has hummed for weeks."
 
@@ -100,7 +98,7 @@ Sasuke cut her thread harder than the others. The hitch fought a half breath lon
 
 "Fourteen," Karin said from somewhere to the left of the hole.
 
-Hinata took his elbow and walked him back toward the clinic lane without asking permission. He let her. Pride could argue later. Threads could not.
+Hinata took his elbow and walked him back toward the clinic lane without asking permission. He let her. His mouth could argue later. Threads could not.
 
 A grandmother who had taken a mark for a ferry wage came next on a mat in the mud court. Then a yard hand. Then a boy who sold melons and had woken humming on the twelfth.
 
@@ -132,7 +130,7 @@ Blood ran from both eyes now. Karin packed the corners with clean cloth between 
 
 Naruto stopped joking after twenty-eight. He held wrists and talked to the marked in a low steady stream about rice and goats and how a cleared palm meant sleep without a song.
 
-Sasuke heard the voice more than the words. The voice kept the line from breaking into panic while his own world narrowed to wire and spark and Hinata's calm count.
+Sasuke heard the voice more than the words. The voice kept the line from breaking into shouts while his own world narrowed to wire and spark and Hinata's even count.
 
 Hayato paced the Whites around the mats and rapped ankles that drifted toward the stone out of old habit. Suzu stood ready with frost in her knuckles and never used it. Hisame watched the frost and the cutter both, scarred hands quiet.
 

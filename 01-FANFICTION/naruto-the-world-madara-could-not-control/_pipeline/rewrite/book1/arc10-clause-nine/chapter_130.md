@@ -146,4 +146,4 @@ Haruka's head snapped toward him. "The count."
 
 Toma swore once under his breath. Kirie's good fingers clutched at nothing. The Matron's chalk voice did not rise; she only watched Sasuke's face and measured it.
 
-He shoved up to run and his knees dumped him back into the wash. Both fists drove into the wet sand to the wrists. Salt water filled the holes. Inland the forty-one lights held, bright and useless to a body stuck on a beach, and when he dragged his hands free they came up packed with sand that ran through his fingers and left him nothing to throw.
+He shoved up to run and his knees dumped him back into the wash. Both fists drove into the wet sand to the wrists. Salt water filled the holes. Inland the forty-one lights held. When he dragged his hands free they came up packed with sand that ran through his fingers and left him nothing to throw.

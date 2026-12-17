@@ -42,7 +42,7 @@ Kenzō's jaw locked. Black climbed to a full coat without asking. The sheen took
 
 "Press what you can," Karin called to Hinata. "Don't cut. We still can't cut."
 
-Hinata's veins rose pale at her temples. She went into the lane with two fingers ready for knots. Suzu came down from the ice house track with frost already ghosting her knuckles and Hisame's hand on her shoulder.
+Hinata's veins rose pale at her temples. She went into the lane with two fingers ready for knots. Suzu came down from the ice house track with frost already ghosting her fists and Hisame's hand on her shoulder.
 
 "Feet only," Hisame said. "Same rule."
 
@@ -86,7 +86,7 @@ Sweat ran under the sheen. His closed fist ached around the upward ring. He kept
 
 Hinata pressed a knot near the wool-carder's wrist and bought three slower steps. Suzu locked fresh cuffs around a ferry boy's ankles. Hisame hissed when the frost tried to climb past a knee, and Suzu dragged it back down to the mud where it belonged.
 
-Kenzō counted duties between breaths: hold stone, spare skin, watch Kakashi's landings, keep Whites from panic thrusts. The spear shaft shivered once in his grip when a walker leaned harder. He reset his feet into Hayato's wide base for heirs who spoke under pressure, then forced the thought away from forms and back to the rock.
+Kenzō counted duties between breaths: hold stone, spare skin, watch Kakashi's landings, keep Whites from wild thrusts. The spear shaft shivered once in his grip when a walker leaned harder. He reset his feet into Hayato's wide base for heirs who spoke under pressure, then forced the thought away from forms and back to the rock.
 
 ---
 
@@ -110,7 +110,7 @@ Kakashi arrived first.
 
 The fold dumped him between the guard and the rock, one sandal skidding. He caught the wrist, turned the point, and drove a strike of lightning into the man's forearm hard enough to open the hand. The kunai hit mud. The guard jerked. The empty eyes fluttered.
 
-Lightning crawled Kakashi's own hand after the hit, bright lines under skin, snapping from knuckle to knuckle.
+Lightning crawled Kakashi's own hand after the hit, bright lines under skin, snapping along the finger joints.
 
 The guard went to one knee. Hinata found the knot above the wrist and pressed until the hum broke. The man blinked, present for a breath, then the north pull took his face again and Whites walked him back into a frost cuff Suzu slapped around his ankles.
 
@@ -126,7 +126,7 @@ Kenzō kept Black up and the rock behind him. Duties first. Questions for dawn.
 
 A marked carter lost his footing on the wet chalk and went to both knees. Jūgo lifted him without a strike and set him back into Suzu's cuff line. Shinjirō held a humming aunt by the elbows until ice locked her sandals. She hummed on at the same low pitch. Her toes kept finding the stone.
 
-Kakashi flickered past with a cleared doorway behind him and sparks still crawling his knuckles. He did not mention the light. Kenzō did not ask. The boundary held, and asking could wait for a quieter minute.
+Kakashi flickered past with a cleared doorway behind him and sparks still crawling his fingers. He did not mention the light. Kenzō did not ask. The boundary held, and asking could wait for a quieter minute.
 
 Near the well the two Whites on the bar never left their post. Kenzō marked that as a duty kept. Whatever watched from the water stayed barred and unvisited.
 
@@ -138,7 +138,7 @@ Walkers slowed. Humming frayed. Ice melted into ditch water.
 
 Black went dull and then down when Kenzō forced it under, breath counted, spear still upright in the groove. Karin called the count from the clinic step: forty north still loud, one up still separate, nobody cut, nobody drowned, nobody dead.
 
-Hayato sat on a crate and let his stick hang. Suzu's frost-bitten knuckles had gone raw again. Hisame wrapped them without comment. Akane opened the long-house latch a finger and shut it when she saw the lane clear enough.
+Hayato sat on a crate and let his stick hang. Suzu's frost-bitten hands had gone raw again. Hisame wrapped them without comment. Akane opened the long-house latch a finger and shut it when she saw the lane clear enough.
 
 Genta led a goat past the mud court with a face set for apology. The goat chewed a Whites' spear wrapping and got away with it because nobody had spare heat for goats.
 
@@ -176,4 +176,4 @@ A full minute had passed since the guard's kunai hit mud. The crackle still ran.
 
 Kenzō watched that light as he watched a coat he could not yet command on another man's body. His own upward ring throbbed once in answer, or in echo, and he closed the fist tighter.
 
-"Minato's seed," Kakashi said, almost to the mud. He could not make the light stop.
+"It should have spent," Kakashi said, almost to the mud. He could not make the light stop.

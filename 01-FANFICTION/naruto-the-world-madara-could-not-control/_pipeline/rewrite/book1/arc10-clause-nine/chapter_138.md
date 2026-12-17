@@ -46,7 +46,7 @@ A soft murmur moved the gift-men. Shikamaru sanded nothing. He waited.
 
 "The land is not abandoned. The keeper is. I move that this council recognize provisional ward at noon if the stone stays empty of the body the clause names, and that we act on the rider's report I ordered north for that hour."
 
-He set the sheaf down. The slate chalk looked meaner in daylight.
+He set the motion down. The slate chalk looked meaner in daylight.
 
 Koharu turned her head a fraction. "Nara."
 
@@ -138,7 +138,7 @@ Minato's mouth flattened. "Kushina would talk."
 
 "Kushina already talked. One advisor still hears her in his sleep. I'm spending that."
 
-Minato's hands went flat again when they reseated. The clock climbed. Midmorning light moved across the table and found Homura's sheaf, then Shikamaru's stack, then the empty air above the dais where a Hokage's vote would have lived.
+Minato's hands went flat again when they reseated. The clock climbed. Midmorning light moved across the table and found Homura's papers, then Shikamaru's stack, then the empty air above the dais where a Hokage's vote would have lived.
 
 Homura rose to restate the motion in shorter words. Vacancy. Ward. Rider. Noon.
 
@@ -186,7 +186,7 @@ Shikamaru sanded a smear on sheet one with his thumb and left the smear half gon
 
 "Mercy is a kitchen word," Shikamaru said. "The accord used stand. He stands or he fails the hour. We record which. We skip prewriting the failure so Homura can frame it."
 
-Homura's sheaf whispered in his hands. "You build theater for an absent keeper."
+Homura's papers whispered in his hands. "You build theater for an absent keeper."
 
 "I keep the chair the accord already cut," Shikamaru said. "You signed the cut. Minato sponsored it. Recusal keeps his brush off the vote. Your dictionary stays your own."
 

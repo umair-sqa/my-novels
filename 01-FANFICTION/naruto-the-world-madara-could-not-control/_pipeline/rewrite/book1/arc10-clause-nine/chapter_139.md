@@ -52,7 +52,7 @@ Mori kept his face blank and measured the ring, the clinic door, the sealed well
 
 Hinata stood at the clinic step with veins quiet at her temples. Hisame kept Suzu by the ice house track with frost held under skin. Jūgo waited in shade with open hands. Shinjirō held a waterskin and kept it for a mouth that earned water.
 
-A marked fisherman flexed his branded palm and stared at clinic plaster. Genta quieted a goat with a palm on its nose. Hayato walked the Whites once more and rapped a spear wrapping when knuckles went white too early.
+A marked fisherman flexed his branded palm and stared at clinic plaster. Genta quieted a goat with a palm on its nose. Hayato walked the Whites once more and rapped a spear wrapping when grips went tight too early.
 
 Kenzō shifted his weight under the thin Black plate. The coat wanted more. The rock wanted a keeper. He gave both the same answer: wait.
 
@@ -60,7 +60,7 @@ Shun called a soft count from the annex slit. Karin answered without turning her
 
 At the sealed well, a pair of Whites kept the bar without blinking. Kenzō counted them present and left them alone. The water stayed shut. He tipped the spear a fraction their way and gave them the praise of silence.
 
-Jūgo shifted in the shade when a marked carter's stool scraped. Hisame's hand found Suzu's wrist before frost could climb. Suzu nodded once, raw knuckles hidden in her sleeves. The strip knew its habits now. Habits beat speeches.
+Jūgo shifted in the shade when a marked carter's stool scraped. Hisame's hand found Suzu's wrist before frost could climb. Suzu nodded once, raw hands hidden in her sleeves. The strip knew its habits now. Habits beat speeches.
 
 Kenzō checked the chalk line again. Homura's horse had drifted a half step closer. Hayato saw it too and planted a White between saddle and rock without a word. The rider wrote that as well.
 
@@ -92,7 +92,7 @@ Kenzō cut his eyes once toward the rider. The brush kept moving. The horse stam
 
 "He will write what he sees," Kakashi said. "I prefer a return on the page."
 
-The strip held itself in small ways. A White's grip whitened on a wrapping. A grandmother on a stool mouthed a prayer without sound. Akane's fork hand rested on her belt. Kushina's knuckles stayed pale on her own folded arms.
+The strip held itself in small ways. A White's grip locked on a wrapping. A grandmother on a stool mouthed a prayer without sound. Akane's fork hand rested on her belt. Kushina's fingers stayed pale on her own folded arms.
 
 Kenzō sorted tasks between cicada screams. Keep the rock. Protect marked skin. Track Kakashi's feet. Stop Whites from rushing the chalk when the Leaf man wrote a sentence that smelled like vacancy.
 
@@ -166,10 +166,10 @@ The rider's brush froze.
 
 Sasuke's bleeding eye tracked the spear, the chalk, the Leaf man on the horse, the ring of Whites, and landed on Kenzō's shut fist as if the upward thread had called him across a hundred miles. His lip peeled back from his teeth. He stood.
 
-Kenzō held the rock. Black stayed plated. The spear stayed upright in the groove for one more heartbeat: heir's tool, boundary marker, the thing clause nine refused to accept as a body.
+Kenzō held the rock. Black stayed plated. The spear stayed upright in the groove for one more heartbeat.
 
-A White gasped. Hayato rapped the wrapping. Karin swore once at the dark line on Sasuke's face and already measured distance to the clinic step. Kushina's hands opened and closed once at her sides. She stayed off the rock.
+A White gasped. Hayato rapped the wrapping. Karin swore once at the dark line on Sasuke's face and already measured distance to the clinic step. Kushina's hands opened and closed once at her sides. She kept her sandals in the dust.
 
-Homura's rider found his brush again, slower now, and wrote a different sentence into the case.
+The Leaf scribe found his brush again, slower now, and wrote a different sentence into the case.
 
 Then Kenzō held out the spear.

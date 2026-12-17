@@ -150,7 +150,7 @@ Minato sent a note asking if the packet was ready to circulate. Shikamaru sent b
 
 ---
 
-On the twenty-sixth he finished the packet the land would need if noon went wrong and the packet Homura would hate if noon went right.
+On the twenty-sixth he finished the packet the land would need if noon went wrong and the packet Homura would tear if noon went right.
 
 Copies for the hall. Copies for Minato's silent place at the table. A narrow brief for Kakashi's next hawk: keep the stone clear for a body; keep jumps ready; keep the marked breathing.
 
@@ -180,4 +180,4 @@ Shikamaru slowed in the shadow of the wall and let his ears do the clerk work hi
 
 "Stone at noon on the first of September," Homura said. "You stand where you can see the rock and the lane. You write what you see. Who arrives. Who fails. Who holds a spear. Every detail that lets a hall call a holding empty without guessing."
 
-The rider nodded. Homura stepped back. The horse turned toward the gate, hooves neat on the packed dirt, writing case bumping once as the north road took him.
+The rider nodded. Homura stepped back.

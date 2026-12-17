@@ -36,7 +36,7 @@ Naruto broke from the clinic path at a run that forgot dignity. "You're late and
 
 Kirie snorted. "We stole the cart. Pay the farmer later."
 
-Toma lifted the Matron down. The Matron's chalk calm had dust on it. She measured the strip with a teacher's eye and found the counting house missing, which made her mouth thin.
+Toma lifted the Matron down. The Matron's chalk face had dust on it. She measured the strip with a teacher's eye and found the counting house missing, which made her mouth thin.
 
 Haruka stood on the packed dirt and listened.
 

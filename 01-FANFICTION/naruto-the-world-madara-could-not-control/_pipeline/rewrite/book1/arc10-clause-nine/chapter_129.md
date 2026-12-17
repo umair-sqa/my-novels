@@ -42,7 +42,7 @@ Toma moved. Duty was a language he trusted. He reefed with Naruto's help and che
 
 "You are tying. I am correcting. The names are decoration."
 
-Naruto spat salt and grinned without humor. "Decoration, she says. From the woman who wrote kids into columns."
+Naruto spat salt and grinned thin. "Decoration, she says. From the woman who wrote kids into columns."
 
 "Columns keep winters warm," the Matron said. "You will remember that when your soft south runs out of rice."
 
