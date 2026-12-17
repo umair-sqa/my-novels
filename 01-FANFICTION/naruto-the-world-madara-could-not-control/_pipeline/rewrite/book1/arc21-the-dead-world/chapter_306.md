@@ -172,7 +172,7 @@ It was the size of a large man, or had been. It was white and hollow, and split 
 
 Its face was only a face in outline. Two shallow dents for eyes. No nose. A long slit for a mouth that had never opened.
 
-Kirie had seen Zetsu. She had seen the white ones that came out of the ground at the Well, in the war that took her hand. They had looked very like this.
+Kirie had seen the white ones only in drawings. Okabe kept a folder of them from the great war, sketched by Leaf scouts who had fought them by the thousand. They had looked very like this.
 
 "It fell off something," said Sasuke. "It's been here a long time. Look at the dust in it."
 
@@ -182,7 +182,9 @@ He didn't answer. He stood up and looked down the road ahead, into the gray.
 
 Madara came up slowly and stood over the husk with his hands on his stick.
 
-"She grew hers from people too," he said. "The one on the moon. Under her tree, in our war, she grew them out of everyone in the dream." He stirred the empty shell with the tip of his stick. It rocked, light as a seed case. "I always thought it was her own idea."
+"The white ones," he said. "In the great war. I kept a hundred thousand of them under the statue and grew more from what I had, and never once asked who made the first."
+
+He stirred the empty shell with the tip of his stick. It rocked, light as a seed case. "The monk told me in the summer. She made them. The one on the moon. I always thought it was her own idea."
 
 ---
 
