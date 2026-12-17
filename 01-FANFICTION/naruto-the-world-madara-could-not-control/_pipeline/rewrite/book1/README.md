@@ -18,7 +18,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 8. Holding the Stone (Book 2) | `arc08-holding-the-stone/` | 95 to 110 | drafted (Cursor first drafts, Claude final pass), reviewed and fixed by Cursor and ChatGPT (`reviews/arc08_review.md`, `reviews/arc08_chatgpt.md`) |
 | 9. The Well (Book 2) | `arc09-the-well/` | 111 to 126 | done (Cursor drafts, Cursor review `reviews/arc09_review.md`, ChatGPT review `reviews/arc09_chatgpt.md`, Claude final pass) |
 | 10. Clause Nine (Book 2) | `arc10-clause-nine/` | 127 to 142 | done (Cursor first drafts, Claude final pass; reviewed by Cursor and ChatGPT, see reviews/arc10_review.md and reviews/arc10_chatgpt.md) |
-| 11. The Empty Circle (Book 2 ends) | `arc11-the-empty-circle/` | 143 to 160 | 143 to 151 drafted (Cursor first drafts, Claude final pass); 152 to 160 in drafting |
+| 11. The Empty Circle (Book 2 ends) | `arc11-the-empty-circle/` | 143 to 160 | all 18 drafted (Cursor first drafts, Claude final pass, gate PASS); reviews next |
 | 12. Grown (Book 3 begins) | `arc12-grown/` | 161 to 174 | 161 to 167 drafted (Cursor first drafts, Claude final pass); 168 to 174 next |
 
 ## Chapters
@@ -176,6 +176,15 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 149 | The Mine | Darui | `arc11-the-empty-circle/chapter_149.md` |
 | 150 | Quarry Dust | Kurotsuchi | `arc11-the-empty-circle/chapter_150.md` |
 | 151 | Ink and Wood | Sai | `arc11-the-empty-circle/chapter_151.md` |
+| 152 | Strangers | Haruka | `arc11-the-empty-circle/chapter_152.md` |
+| 153 | Same Hands | Akane | `arc11-the-empty-circle/chapter_153.md` |
+| 154 | Hotaru | Naruto | `arc11-the-empty-circle/chapter_154.md` |
+| 155 | Up | Sasuke | `arc11-the-empty-circle/chapter_155.md` |
+| 156 | Three People | Sasuke | `arc11-the-empty-circle/chapter_156.md` |
+| 157 | Five Wells | Shikamaru | `arc11-the-empty-circle/chapter_157.md` |
+| 158 | First Snow | Kenzō | `arc11-the-empty-circle/chapter_158.md` |
+| 159 | Tracks | Naruto | `arc11-the-empty-circle/chapter_159.md` |
+| 160 | Kaito | Kaito | `arc11-the-empty-circle/chapter_160.md` |
 | 161 | Envoy | Toki | `arc12-grown/chapter_161.md` |
 | 162 | Drill | Akane | `arc12-grown/chapter_162.md` |
 | 163 | Five Judges | Ren | `arc12-grown/chapter_163.md` |
