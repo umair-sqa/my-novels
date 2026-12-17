@@ -4,7 +4,7 @@
 
 ---
 
-Sasuke stepped off the ramp onto the wet shingle, the land's packet buttoned inside his coat and Sakura's bandage over his left eye.
+Dusk had come down on Mist's shingle when Sasuke stepped off the ramp onto the wet stones, the land's packet buttoned inside his coat and Sakura's bandage over his left eye.
 
 The captain's lantern found him and stayed on him. Along the two lines, twenty pairs of boots shifted on the shingle without an order.
 
@@ -48,7 +48,7 @@ She handed the paper back and sat down on the ramp, in the cold, with her hands 
 
 ---
 
-Darui invoked the inspection at breakfast.
+Darui invoked the inspection at breakfast the next morning, while fog still sat on the shingle.
 
 He did it in the inn's front room over a bowl of rice, without raising his voice, the clause number and all. Inspection by a signatory, of the land's founder, without notice, concerning the use of Susanoo.
 

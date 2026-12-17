@@ -2,7 +2,7 @@
 
 *The new moon, late March. Aboard Shiohama, in nobody's water.*
 
-The chest was smaller than Naruto had expected.
+On the deckhouse table of the Shiohama, under one hanging lamp in the dark of the new moon, the chest was smaller than Naruto had expected.
 
 It sat at the head of the long table under a hanging lamp, iron-banded, black with age, about the length of a little kid's sleeping mat. White wax had been pressed into every seam until the lid and the body were one lump. Forty years of names, Kanoe had written in her invitation. Every person who had ever paid one of her houses for another person.
 

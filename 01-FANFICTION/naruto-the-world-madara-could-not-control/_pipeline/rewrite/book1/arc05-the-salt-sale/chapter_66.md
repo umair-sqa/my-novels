@@ -1,6 +1,6 @@
 # Chapter 66: Six Packets
 
-*Nobody's water, then Kōgetsu's shingle. Late March.*
+*Nobody's water, then Mist's shingle. Late March.*
 
 ---
 
@@ -58,7 +58,7 @@ The oarsman leaned on his blades. Naruto put two clones on the spare oars, and t
 
 ---
 
-They were still a long pull out when a second white boat came at them from the north.
+It was the last dark hour before dawn, and they were still a long pull out when a second white boat came at them from the north.
 
 It was moving too fast for oars. Naruto stood up in the bow to see, and laughed out loud.
 
@@ -168,7 +168,7 @@ Sasuke closed his fingers round it and held it on his knee.
 
 ---
 
-They questioned the man in wool after that, at the same table, with the porters tied in a row along the wall.
+Later that morning they questioned the man in wool at the same table, with the porters tied in a row along the wall.
 
 He answered everything pleasantly. He had never met his principals. The letters came under a plain seal with nothing pressed into it. The gold came in blank bars through a counting house in a port he named without being asked. Whoever had sent him, he said, would know by now that the sale had failed.
 
