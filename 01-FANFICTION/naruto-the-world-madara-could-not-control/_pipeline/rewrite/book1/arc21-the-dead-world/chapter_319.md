@@ -52,7 +52,7 @@ She wrote the names into the blue books in the land's script. Asel's lists, and 
 
 By the tenth of March she had filled four blue books and started a fifth.
 
-The Purples brought her more paper through the bay. Natsu sent the paper, and a note with it in her small square hand: *Okabe says copy everything twice. One for the land's shelf.* So Kirie copied everything twice.
+The Purples brought her more paper through the bay. Natsu sent the paper, and a note with it in his small square hand: *Okabe says copy everything twice. One for the land's shelf.* So Kirie copied everything twice.
 
 Ishiki came most days. He would sit in the doorway of the watch room with his feet out on the stone and read the hard places for her, the cramped corners where the scratches ran together.
 

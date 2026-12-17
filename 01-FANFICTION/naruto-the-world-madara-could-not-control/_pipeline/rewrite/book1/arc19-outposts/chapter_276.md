@@ -66,7 +66,7 @@ The widow with the ox was called Aoi. She came from the Land of Wind, from a far
 
 Okabe chewed on that for a long breath. Then he nodded at Hibiki, and Hibiki wrote *Bō, ox,* under the sons.
 
-The two old women under the blanket were sisters, Fumiko and Natsu, from Mist, from a fishing village on an island that no longer had a fishing village. They wanted to live by a river. They wanted, Natsu said, to die by one, in about twenty years, and not before.
+The two old women under the blanket were sisters, Fumiko and Setsu, from Mist, from a fishing village on an island that no longer had a fishing village. They wanted to live by a river. They wanted, Setsu said, to die by one, in about twenty years, and not before.
 
 The young man with the hoe was named Ryō. He was from the land. He had been born here, in the first winter, in the long-house, and he had never been anywhere else.
 
@@ -166,7 +166,7 @@ Hibiki sat back. Her hand had cramped into a claw. She worked the fingers open o
 
 "Count them anyway."
 
-She closed the ledger and put her hand flat on the cover, and shut her eyes. Then she began. Daisuke. Rin. Tōru. Aoi, Kōta, Jin. Fumiko. Natsu. Ryō. The weaver and her husband and the three girls. The blacksmith from Stone.
+She closed the ledger and put her hand flat on the cover, and shut her eyes. Then she began. Daisuke. Rin. Tōru. Aoi, Kōta, Jin. Fumiko. Setsu. Ryō. The weaver and her husband and the three girls. The blacksmith from Stone.
 
 The boy from the mill. She said them all, every one, in the order they had come, in the dark under the white tree, without stopping. Somewhere in the middle Kenzō leaned back in his chair and folded his arms to listen.
 

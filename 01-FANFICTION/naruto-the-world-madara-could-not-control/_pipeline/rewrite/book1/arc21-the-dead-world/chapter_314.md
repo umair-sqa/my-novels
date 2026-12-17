@@ -92,7 +92,7 @@ Chōjūrō stood up. His knees had gone stiff from the cold ground, and his head
 
 The library floor was bare stone. Okabe had sent ten chairs through the day before and set them out himself, in his scarf, in a ring round the charcoal pan, and that was where they sat.
 
-Kenzō sat for the land. Okabe had the end chair, the blue book open across his lap and a second book beside it, new, with plain gray boards. Natsu sat beside him with her brush.
+Kenzō sat for the land. Okabe had the end chair, the blue book open across his lap and a second book beside it, new, with plain gray boards. Natsu sat beside him with his brush.
 
 Sasuke stood against a shelf of tablets with his arms folded. Naruto sat cross-legged on the floor next to the pan, warming his hands, which Chōjūrō suspected he did partly because the floor was the only seat left and partly because sitting in a chair at a Council made him fidget.
 

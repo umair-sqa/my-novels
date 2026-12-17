@@ -22,23 +22,23 @@ That was as far as he had got in four nights.
 
 ---
 
-Natsu came in at five with the tea, as she always did now, and her own brush case under her arm. She had been his clerk for two years. She had been one of the nine children in the lab before that, and she still came into rooms quietly, as if checking first who was in them.
+Natsu came in at five with the tea, as he always did now, and his own brush case under his arm. He had been Okabe's clerk for two years. He had been one of the nine children in the lab before that, and he still came into rooms quietly, as if checking first who was in them.
 
-She set the pot down by his elbow, and her eyes went to the basket.
+He set the pot down by Okabe's elbow, and his eyes went to the basket.
 
-"Seventeen," she said.
+"Seventeen," Natsu said.
 
-"Eighteen, by breakfast." Okabe turned the sheet so she could read it. "I can't make the first clause short enough."
+"Eighteen, by breakfast." Okabe turned the sheet so Natsu could read it. "I can't make the first clause short enough."
 
 "Who may kindle." Natsu read it twice. "Naruto. Karin."
 
 "And after Naruto and Karin? In ten years? In fifty, when they're dead?" He tapped the line. "A law that only names two people is a letter. The Raikage asked who answers for it when it fails in some farmhouse at midnight, miles from a healer. I want the answer written so that a man who has never met Naruto could read it and know."
 
-Natsu sat down across from him and poured. She thought for a while.
+Natsu sat down across from him and poured. He thought for a while.
 
-"Then don't write who," she said. "Write what they have to be able to do. And who checks."
+"Then don't write who," Natsu said. "Write what they have to be able to do. And who checks."
 
-Okabe regarded her over the rims of his spectacles for some time.
+Okabe regarded him over the rims of his spectacles for some time.
 
 Then he took the sheet back, and crossed out the heading, and began again.
 
@@ -50,7 +50,7 @@ They had never held a hearing in the long room with the shutters open. They did 
 
 Five chairs at the table. Okabe in the middle. Mori on his left, gray and narrow, with his hands folded over his cane. Ukai on his right, who had been a fishmonger and still smelled faintly of it. Kenzō at the far end. The fifth chair stayed empty, because its judge was sick with the winter fever and had sent word that the others should not wait.
 
-Natsu sat at the corner with the record. Ren sat behind her, quietly, watching faces. That was his work for the bench now.
+Natsu sat at the corner with the record. Ren sat behind him, quietly, watching faces. That was his work for the bench now.
 
 Okabe laid the draft on the table and read it out, clause by clause. Then he put it down, and folded his hands, and said, "Who wants to be heard?"
 
@@ -158,7 +158,7 @@ He read it through one last time by lamplight on the morning of the tenth, with 
 
 He set the brush down.
 
-Mori had signed the evening before, with his cane against the table. Ukai had signed, his tongue poking from one corner of his mouth. The sick judge had signed in bed, by Natsu's lamp, and sent the sheet back down with her. Kenzō had signed last night, very slowly, every stroke.
+Mori had signed the evening before, with his cane against the table. Ukai had signed, his tongue poking from one corner of his mouth. The sick judge had signed in bed, by Natsu's lamp, and sent the sheet back down with him. Kenzō had signed last night, very slowly, every stroke.
 
 There was one line left.
 
@@ -166,13 +166,13 @@ Okabe dipped the brush. His hand was perfectly steady. It had been steady for fo
 
 Then he sat back.
 
-Natsu was standing at the window. She'd unlatched the shutter a little while he wrote, and the cold was coming in, and with it a sound Okabe had heard every morning in October and hadn't heard since November.
+Natsu was standing at the window. He'd unlatched the shutter a little while Okabe wrote, and the cold was coming in, and with it a sound Okabe had heard every morning in October and hadn't heard since November.
 
 Voices. Boots on frost. Somebody laughing, low, and somebody telling them to hush.
 
 "Okabe-san," said Natsu.
 
-He got up and went to stand beside her.
+He got up and went to stand beside Natsu.
 
 It was not yet light. The yard was blue with frost. And along the path from the gate to the bench-house steps, already, with lanterns, in coats and shawls and blankets, people were standing one behind another, quietly, in a line.
 

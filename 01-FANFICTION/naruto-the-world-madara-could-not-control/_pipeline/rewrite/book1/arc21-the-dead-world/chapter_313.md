@@ -6,7 +6,7 @@ Okabe had written the names of four hundred people who had gone through Sasuke's
 
 He stood in the Gate Hall at a quarter past six with his coat buttoned to the throat and the red scarf his daughter had knitted wound twice round his neck.
 
-Natsu stood beside him with two brush cases, a bundle of slates on a strap, and a coil of knotted cord over her shoulder. Behind them twelve Whites from the surveyors' yard waited with stakes, chalk, mallets and a second coil of cord. The youngest of them kept yawning and then shutting his mouth hard, his ears going red.
+Natsu stood beside him with two brush cases, a bundle of slates on a strap, and a coil of knotted cord over his shoulder. Behind them twelve Whites from the surveyors' yard waited with stakes, chalk, mallets and a second coil of cord. The youngest of them kept yawning and then shutting his mouth hard, his ears going red.
 
 Sasuke came down the hall from the stair with his cloak open and no breakfast in him, by the look of it.
 
@@ -56,9 +56,9 @@ The Whites nodded. The yawning boy had stopped yawning.
 
 Okabe turned to Natsu. "How would you do it?"
 
-She had been thinking about it since the night before. He could tell, because she answered at once.
+Natsu had been thinking about it since the night before. Okabe could tell, because the answer came at once.
 
-"We can't count every one. It would take us a year." She unslung the cord. "So we count one square properly. A hundred cradles along, a hundred rows across. Every cradle, full or empty, on the slate. Then we measure how long a row is, and how many rows there are, and we work it out from the square."
+"We can't count every one. It would take us a year." He unslung the cord. "So we count one square properly. A hundred cradles along, a hundred rows across. Every cradle, full or empty, on the slate. Then we measure how long a row is, and how many rows there are, and we work it out from the square."
 
 "And if the square's different from the rest?"
 
@@ -70,7 +70,7 @@ Okabe nodded slowly. "Do that."
 
 It took the whole morning to do the first square.
 
-The Whites worked in pairs, one with the cord and one with the chalk, and called the cradles out as they went. *Full. Empty. Empty. Empty. Torn.* Natsu sat on an upturned crate at the corner with a slate on her knee and made a mark for each call, in five columns. Okabe walked the lines behind them and checked a row in every ten himself.
+The Whites worked in pairs, one with the cord and one with the chalk, and called the cradles out as they went. *Full. Empty. Empty. Empty. Torn.* Natsu sat on an upturned crate at the corner with a slate on his knee and made a mark for each call, in five columns. Okabe walked the lines behind them and checked a row in every ten himself.
 
 The ground pulled at him. Kirie's notes had warned him of it, and it was another thing that made no difference. It was a slow cold drawing, from the soles of the feet upward, and after an hour his knees had gone stiff and his fingers clumsy on the brush.
 
@@ -82,7 +82,7 @@ The Whites felt it worse. They had more to lose. By ten the youngest had gone gr
 
 "It's a little better," said the monk, who had been perched on a root beside the square all morning, watching. "The town drank less. They paved it."
 
-So they worked in shifts, and the square went slowly. At midday Natsu ran her finger down the columns and added them twice.
+So they worked in shifts, and the square went slowly. At midday Natsu ran his finger down the columns and added them twice.
 
 Ten thousand cradles. Five hundred and fifty-one full. Nine thousand and twelve empty. Four hundred and thirty-seven torn open, the root split and dry, with old prints in the dust beside them leading away.
 
@@ -112,7 +112,7 @@ Sasuke said nothing. He walked to the nearest of the great roots where it rose f
 
 They camped that night in the library, on the stone, with a charcoal fire in an iron pan because nothing on the dead world would burn. The Whites slept in a row along the shelves like a ward of patients. Natsu sat up with the slates and a lamp.
 
-Okabe lay awake and listened to her brush.
+Okabe lay awake and listened to Natsu's brush.
 
 On the second day they counted two more squares, one halfway out and one at the far edge of the ring, beyond the ditch, where the rows grew ragged and the ground was cracked in long lines. Sasuke took them there and back through a small fold of his own, because the walk would have taken a day and the Whites wouldn't have lasted it.
 
@@ -122,25 +122,25 @@ The middle square came out at one in nineteen. The far square at one in seventee
 
 "Near enough," said Okabe. "Write down that they're near enough, and write down how near."
 
-She wrote it.
+Natsu wrote it.
 
 The Whites paced out the width of the ring at three places, and Sasuke went up the roots twice more to see where it curved.
 
 By the end of the afternoon the youngest White couldn't stand, and two of his friends carried him back to the library between them with his arms over their shoulders, and Okabe called the counting finished. He sent the twelve of them home through the eighth bay ahead of him, with a note for the medics.
 
-Then he sat down on the library steps with Natsu, and she worked it out.
+Then he sat down on the library steps with Natsu, and Natsu worked it out.
 
-It took her an hour and a half. She did it once in her head, once on the slate, and once on paper in ink so that it would keep. She was particular about the third time. Her lips moved as she went, and twice she stopped and went back to the top and started again.
+It took him an hour and a half. He did it once in his head, once on the slate, and once on paper in ink so that it would keep. He was particular about the third time. His lips moved as he went, and twice he stopped and went back to the top and started again.
 
-Okabe did it himself beside her, slowly, on his own page. He came out higher than she did by two thousand cradles, found his mistake in the eighth line, and came out at her number.
+Okabe did it himself beside the younger man, slowly, on his own page. He came out higher by two thousand cradles, found his mistake in the eighth line, and came out at Natsu's number.
 
 He looked at it for a long time.
 
 "Say it," he said.
 
-Natsu set her brush down on the step.
+Natsu set his brush down on the step.
 
-"About forty-three and a half million cradles in the ring," she said. "About two million and four hundred thousand full. About forty-one million empty."
+"About forty-three and a half million cradles in the ring," Natsu said. "About two million and four hundred thousand full. About forty-one million empty."
 
 Neither of them spoke for a while. Somewhere back in the stacks a tablet slid on its shelf and settled, and the sound went a long way in the stone.
 
@@ -154,7 +154,7 @@ He hadn't understood the size of it. He understood it now.
 
 "The register," Natsu said after a while. "Do they go in?"
 
-Okabe took his spectacles off and rubbed the marks they left on his nose. She had a right to ask. It was her work to ask it, and his to answer it, and he took a little time over the answer.
+Okabe took his spectacles off and rubbed the marks they left on his nose. Natsu had a right to ask. It was a clerk's work to ask it, and his to answer it, and he took a little time over the answer.
 
 "The register is for the living," he said. "These were never born. Nobody named them, and nobody will miss them." He put his spectacles back on. "But somebody made them for a reason, and the reason is us. So we keep them. A book of their own. Same hand, same care. Who counted, and when, and how."
 

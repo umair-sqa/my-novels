@@ -70,7 +70,7 @@ Suzu went. At the door she stopped and looked back at Hisame on the table, alrea
 
 The list came at four in the afternoon.
 
-Natsu brought it from Okabe's office, the clerk with the square hand. She came into the yard holding it against her chest, and she gave it to Sakura without a word and then stood there, because Okabe had told her to wait for anything the hospital wanted to add.
+Natsu brought it from Okabe's office, the clerk with the square hand. He came into the yard holding it against his chest, and he gave it to Sakura without a word and then stood there, because Okabe had told him to wait for anything the hospital wanted to add.
 
 Sakura dried her hands and read it standing up.
 

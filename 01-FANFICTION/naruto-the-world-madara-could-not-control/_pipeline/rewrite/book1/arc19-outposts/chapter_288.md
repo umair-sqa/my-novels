@@ -76,7 +76,7 @@ And then they were past, and pouring into the forest, and the forest took them, 
 
 Hibiki let out a breath.
 
-Behind her somebody's baby had started to cry, and somebody was hushing it, and the Mist sisters, Fumiko and Natsu, were holding each other's hands so tight their knuckles were white.
+Behind her somebody's baby had started to cry, and somebody was hushing it, and the Mist sisters, Fumiko and Setsu, were holding each other's hands so tight their knuckles were white.
 
 She wrote by the light of the window crack: *Grazers. All of them. South into the forest. Did not stop.*
 
