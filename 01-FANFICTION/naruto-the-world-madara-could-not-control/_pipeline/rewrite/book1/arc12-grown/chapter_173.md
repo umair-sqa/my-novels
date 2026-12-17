@@ -90,7 +90,7 @@ He checked the west window once. Sun sliding. Hours stacking in Iron's preferred
 
 Okabe would have written that absence in a margin. Mori would have tapped a table. Akane would have sent a runner. Kenzō sat the seat and held the packet's empty wax folds flat with his left thumb, and waited.
 
-A Mist clerk asked whether the land still kept Reds on the border stone. Kenzō said yes. A Sand woman asked whether Sakura still taught winter clinics in Konoha. Kenzō said yes and left the rest of Sakura's schedule off the record. Soft rooms loved schedules. Soft rooms loved anything that was not a humming palm.
+A Mist clerk asked whether the land still kept Reds on the border stone. Kenzō said yes. A Sand woman asked whether Sakura still taught winter clinics in Konoha. Kenzō said yes and left the rest of Sakura's schedule off the record. Soft rooms collected schedules. Soft rooms collected anything that kept a humming palm off the table.
 
 ---
 
@@ -128,7 +128,7 @@ He checked the brand scrap still on the blotter. New strokes. Knife-scar pale ar
 
 A Rain clerk coughed into a sleeve. Mist sanded the same line twice. Toki wrote three numbers and underlined the Cloud post without looking at Kenzō. The shut fist under the table kept its eight-year habit while the west glass went from gold to the first thin white of moon.
 
-Kenzō counted breaths until the count matched the climb-note. Forty. Then forty again. Soft rooms hated counts that were not theirs. He kept counting anyway.
+Kenzō counted breaths until the count matched the climb-note. Forty. Then forty again. Soft rooms discarded counts that were not theirs. He kept counting anyway.
 
 ---
 
