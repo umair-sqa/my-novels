@@ -10,7 +10,7 @@
 
 "That's why I listened."
 
-The eleventh bay was the newest. Masu had finished the frame on the sixth and slept in the bay for two nights to feel it settle. He was still there now, red-eyed on a crate, a mug of tea going cold in his fist, watching the seal steel. The frame stood taller than the others, because Hisame wanted to bring ice blocks through it on sledges.
+The eleventh bay was the newest. Masu had finished the frame on the sixth and slept in the bay for two nights to feel it settle. She was still there now, red-eyed on a crate, a mug of tea going cold in her fist, watching the seal steel. The frame stood taller than the others, because Hisame wanted to bring ice blocks through it on sledges.
 
 Hisame was at the foot of it with her crew. Six of them, Yuki and Mist ice cutters, in furs to the eyes, with saws and picks and coils of rope. Hisame's hands were in thick mittens. Naruto knew what was under the mittens. Seven fingers worked. Three were still white at the tips and felt nothing.
 
