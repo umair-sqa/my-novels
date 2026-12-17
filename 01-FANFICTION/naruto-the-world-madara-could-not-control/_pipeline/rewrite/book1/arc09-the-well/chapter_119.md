@@ -1,6 +1,6 @@
 # Chapter 119: The Man on the Rim
 
-*The Well, beyond the ice. 17 July, year three.*
+*Well rim under open sky. 17 July, year three.*
 
 ---
 
@@ -74,7 +74,7 @@ Madara set his hands on his knees again.
 
 Sasuke's grip creaked on the hilt. He held the fourth step back. His chest heaved. Frost smoked off the Chidori as it died in his palm.
 
-Naruto put himself half between them with both hands open, gold flickering at his knuckles and then banked again. His grin tried to arrive and failed halfway. "Hey. Old man. We just dragged a woman out of a hole. Maybe we skip the rematch for ten seconds."
+Naruto put himself half between them with both hands open, gold flickering at his fingers and then banked again. His grin tried to arrive and failed halfway. "Hey. Old man. We just dragged a woman out of a hole. Maybe we skip the rematch for ten seconds."
 
 Madara's gaze slid to him. "You talk too much."
 
@@ -98,7 +98,7 @@ Naruto wiped blood off his mouth with his knuckles. "You walked the ice for a lo
 
 Madara almost smiled. The almost stayed in the muscle beside his mouth and went no further.
 
-On the terraces below, children with lamps on poles had stopped walking. They held the poles in both hands and stared up at the rim with faces too calm for the cold. Branded circles showed pale on small palms. Elders in dark coats gathered at the next shelf down, ink on their thumbs, mouths moving in a count.
+On the terraces below, children with lamps on poles had stopped walking. They held the poles in both hands and stared up at the rim with still faces and unmoving mouths. Branded circles showed pale on small palms. Elders in dark coats gathered at the next shelf down, ink on their thumbs, mouths moving in a count.
 
 Haruka tipped her head toward the shaft. "The water changed," she said. Soft. Exact. "I hear it."
 

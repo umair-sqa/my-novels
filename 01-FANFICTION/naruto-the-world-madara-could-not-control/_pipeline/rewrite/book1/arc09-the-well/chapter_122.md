@@ -10,7 +10,7 @@ A grind. A seal. A silence where the pale eye had been. Then the terraces woke i
 
 He still had both hands on Kirie's wrist.
 
-Her branded palm glowed faint under his grip. Her feet scraped stone toward the sealed place on the rim even while he sat his weight on her forearm. She looked calm. The calm was the problem. Her eyes tracked the shaft as a compass tracks north, polite and absolute.
+Her branded palm glowed faint under his grip. Her feet scraped stone toward the sealed place on the rim even while he sat his weight on her forearm. Her mouth stayed soft. Her eyes tracked the shaft as a compass tracks north, polite and absolute, and that politeness sat wrong on a girl who should have been fighting him.
 
 "Stay," Toma said. "Kirie. Stay with me."
 
@@ -64,13 +64,13 @@ Naruto dropped onto their shelf in a flare of gold, Kirie under one arm, still t
 
 "Hook," Toma said, breathless. "I own a hook."
 
-"You own a victory," Naruto said. He set Kirie against the step beside Haruka and planted a clone to hold her shoulders. "Sasuke is trying to cut the floor open. Madara says cutting will not help. I am choosing to believe both of them and also panic a little with my face only."
+"You own a victory," Naruto said. He set Kirie against the step beside Haruka and planted a clone to hold her shoulders. "Sasuke is trying to cut the floor open. Madara says cutting will not help. I am choosing to believe both of them and also let my mouth do the shaking so my hands can stay useful."
 
 Sasuke landed a breath later, blade scored, eyes burning. He took in Toma on the Matron, the corded box under Toma's knee, Haruka on the step, Kirie straining against the clone.
 
 "The great ledger went with Zetsu," Sasuke said. "Floor sealed. Kamui empty."
 
-"Then this box matters," Haruka said. "Open it when you have light and a reader. The Matron writes everything twice. Pride makes copies."
+"Then this box matters," Haruka said. "Open it when you have light and a reader. The Matron writes everything twice. A clerk who cannot stand to lose a column makes copies."
 
 The Matron thrashed. Toma rode it out. His lip bled onto her coat. He kept his seat and counted that as enough.
 
@@ -158,18 +158,18 @@ The clone's hands slipped on her coat. Naruto turned too late. Sasuke was three 
 
 Toma saw her move and lunged off the box.
 
-His fingers caught the edge of her sleeve and lost it. The brand pulled harder than his grip. She went past him toward the sealed place on the rim, eyes calm, mouth soft, branded hand lifting on a string only she could see.
+His fingers caught the edge of her sleeve and lost it. The brand pulled harder than his grip. She went past him toward the sealed place on the rim, mouth soft, eyes empty of argument, branded hand lifting on a string only she could see.
 
 "Kirie!"
 
-She kept her face forward. Her feet slid on the stone, fighting her a little, losing, still going.
+She kept her face forward. Her feet slid on the stone, fighting her a little, losing, still going. Snow melted under one heel and left a thin wet line. The next step erased it.
 
 Haruka's blind face snapped toward the sound of sliding sandals. "Stop her."
 
 Toma scrambled, slipped in snow, got up, ran. The corded box sat abandoned behind him with the Matron bound beside it. Naruto's gold flared. Sasuke dropped the chain. Madara's head turned a fraction.
 
-The sealed place waited, black and smooth, scorched circle almost gone under frost. Her branded hand reached for it. Her heels left thin wet lines on the rock.
+The sealed place waited, black and smooth, scorched circle almost gone under frost. The rock had already healed itself shut over tar and ledger, a closed lid where a throat had been. Her branded hand reached for it. Her heels left thin wet lines on the rock.
 
-Toma's breath tore. His boat hook was still in the snow by the Matron. He had empty hands and the wrong distance and a girl walking herself into a closed door.
+Toma's breath tore. His boat hook was still in the snow by the Matron. He had empty hands and the wrong distance and a girl walking herself onto a closed door.
 
-Kirie's branded fingers touched the black stone, and the sealed floor opened under her hand like a mouth.
+He shouted again. The word broke on the cold and came back smaller. Kirie did not turn. The hitch in her palm brightened until the tendons stood out. Her branded fingers found the sealed stone and pressed flat against it, feet still sliding, body still leaning into a door that had not yet answered.
