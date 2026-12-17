@@ -8,7 +8,7 @@ Sasuke could hear it through the dead wood. Hibiki's voice, level and clear, the
 
 The boy's name first, and his father's, and the paddocks he came from. Then the pause she always left, a single breath long. Then the rest: the week, and the heart, and the asking. She never hurried it.
 
-Sasuke had heard her read it to a Cloud merchant who was clearly bored, and she had read it to him exactly as slowly as she read it to the farm girls, and the merchant had stopped fidgeting halfway through.
+Sasuke had heard her read it to a Cloud merchant who kept squinting at the sky, and she had read it to him exactly as slowly as she read it to the farm girls, and the merchant had stopped fidgeting halfway through.
 
 Nobody said anything. After a moment he heard Naruto's voice, low, saying somebody's name, and then a gasp.
 
