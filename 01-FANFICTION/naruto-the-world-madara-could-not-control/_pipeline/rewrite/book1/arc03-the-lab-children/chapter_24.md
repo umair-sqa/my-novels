@@ -2,7 +2,7 @@
 
 *November. The Land of Rice.*
 
-The chamberlain signed the consent in eleven minutes, and he spent every one of them trying to keep his eyes off Sasuke.
+In the Land of Rice the lord's house stood among drained paddies gone brown and stiff with the first frost. On a gray November morning, in its reception room, the chamberlain signed the consent in eleven minutes, and he spent every one of them trying to keep his eyes off Sasuke.
 
 Sakura counted. There was nothing else to do in that chilly reception room except stand by Yamato with her pack on, watching a frightened man in good silk work his stamp. His gaze went to the papers, the window, Yamato's headband, the lacquer on his own desk. Every few seconds it slid to the end of the line, touched the two ringed eyes, and jumped away.
 
@@ -22,7 +22,7 @@ Out in the yard Sai noted the time in the margin of his sketchbook. Yamato said 
 
 ---
 
-The house turned out to be a granary on a hilltop above the paddies, plain timber and gray tile, the kind of shed a traveler forgets while still passing it.
+They reached the valley a little after noon, under a low sky with a cold wind combing the empty paddies. The house turned out to be a granary on a hilltop above the paddies, plain timber and gray tile, the kind of shed a traveler forgets while still passing it.
 
 The rice inside had rotted where it lay since summer. It sat in gray drifts along the walls, and the stink met them at the door. Karin went in first. She dropped to her knees in the husks, laid both palms on the boards, and shut her eyes.
 
@@ -49,6 +49,8 @@ Yamato crouched over the hatch and studied the black stair. When he spoke, he sp
 "I know," said Sasuke.
 
 ---
+
+The daylight from the granary door reached only the top three steps. Below that the stair went down into the dark and a smell of wet stone, and Sai lit a lantern.
 
 Yamato took the stair first. He coated every tread in a thin shell of fresh wood before anybody trusted a foot to it. The third tread gave a click under his shell and nothing came of it. The seventh clicked too, and steel jumped from the wall at shin height and bit deep into a plank that had sprouted there an instant sooner.
 
@@ -82,6 +84,8 @@ Then he attacked, because it was the last order he had.
 
 ---
 
+The landing at the bottom was cold enough to show their breath, and Sai's lantern threw their shadows huge across the walls.
+
 His first throw was at Sakura, the closest. Two kunai flew together, one at her knees and one at her face. Yamato's wood swallowed the knee one. Sasuke had been a pace behind her. He came round her shoulder and knocked the face one aside with his bracer, and it went skittering across the stone.
 
 The boy had already backed to the door with the short sword drawn. He ran his left palm down the flat of the blade, and the steel began to sing.
@@ -112,7 +116,7 @@ Sai turned to a clean page. He held it open a long moment, brush raised. Then he
 
 ---
 
-Karin got to the door first, because she wanted through it worst.
+Up in the granary the afternoon light would be going by now. Down here there was only the lantern, the dripping walls, and the iron door at the end of the passage. Karin got to the door first, because she wanted through it worst.
 
 She pressed her right palm to the iron to feel out what was behind it, and the iron bit her. She snatched the hand back with a hiss. It had gone white up to the wrist, and blood crept in thin lines from under three of her nails.
 

@@ -2,7 +2,7 @@
 
 *December. Kirigakure, then the Land of Grass.*
 
-Shiohama House sold salt, fish and storage, by its sign. Chōjūrō reached its front step just as its back door banged open.
+Kirigakure's harbor lay under fog in the early morning, the masts going gray and then white a few boats out. On the waterfront, Shiohama House sold salt, fish and storage, by its sign. Chōjūrō reached its front step just as its back door banged open.
 
 Inside, the warmth was still in the brazier. On a clerk's table lay an open ledger and a cup of tea, steam still curling off it. Somewhere at the rear, a door swung and slammed, swung and slammed, in the wind off the harbor.
 
@@ -68,7 +68,7 @@ The captain did not rise. "My lady, the council..."
 
 ---
 
-They met under the high ceiling where the fog liked to gather, nine councillors along a curved table.
+The council sat the next morning on the top floor of the Mizukage's tower. They met under the high ceiling where the fog liked to gather, nine councillors along a curved table, with the harbor damp beading on the window glass.
 
 Funayama opened. He was a big gray man of sixty with a soft voice, who had outlasted two Mizukage and voted against every reform Mei brought, always with the same mild regret. She believed every word he said, and so did everyone else, which was the trouble.
 
@@ -140,7 +140,7 @@ The envoy left two days later, and Mei watched from the window. A slender jōnin
 
 ---
 
-Sagi came home to the Land of Grass on foot, through snow, nineteen days after leaving the treaty land.
+Sagi came home to the Land of Grass on foot, through snow, nineteen days after leaving the treaty land. He walked into his village at dusk, with the reed beds frozen white along the road and cook smoke lying flat over the roofs.
 
 He had passed White in the autumn, in the last row of the dawn yard, on his ninth try. Every morning of the walk he stopped before sunrise and cupped his hands over the iced ruts until the glow rose. It came pale and steady, like a candle through rice paper. Nobody stood over him to test it. He kept it lit till the sun came anyway.
 

@@ -10,7 +10,7 @@ The Leaf's treaty grain was due on the third. On the third, the road north staye
 
 ---
 
-"Seventy at harvest," Karin said. "Fifty-six this morning."
+Midmorning light came gray through the stable door, and the hay smelled of frost. "Seventy at harvest," Karin said. "Fifty-six this morning."
 
 She stood in the stable with her arms folded inside her coat. She hadn't brought the notebook. She didn't need it.
 
@@ -58,7 +58,7 @@ At the stable door Akane had her eyes on him, and stayed that way through the wh
 
 ---
 
-Mori Tetsu had expected the strips to come before the bench. He had not expected the fisherman.
+The bench house sat that week with its shutters closed against the wind, a brazier at each end and damp wool steaming on every peg. Mori Tetsu had expected the strips to come before the bench. He had not expected the fisherman.
 
 The Rain speaker went first. The strips were unclaimed ground, he said. Nobody had worked them, only cut what grew there wild. Rain families would plant them in spring. The Grass speaker answered that cutting was working, and Grass had done the cutting, so the strips were Grass.
 
@@ -146,6 +146,8 @@ He went down the step. Akane stayed under the lamp by the board, reading the nin
 
 ---
 
+Out in the dawn yard the frost had cracked the whitewash on the board where the tests were chalked, and the lines had to be redrawn twice a week.
+
 The test for Yellow had been on the board since the first snow. Light round the whole body while you walked for as long as a short stick of incense took to burn. A blunt arrow turned aside at ten paces. Then all of it pulled into one fingertip and held for a count of thirty.
 
 By midmonth five people had done it.
@@ -220,7 +222,7 @@ Kurogane sat by the Grass fire that night with his men around him, hearing it fo
 
 ---
 
-Two days later Naruto came down the north road at a jog with Sakura beside him, a scroll case bouncing on his back.
+Two days later, in the bright cold of early afternoon, Naruto came down the north road at a jog with Sakura beside him, a scroll case bouncing on his back. The snow along the road had drifted knee-deep against the stakes.
 
 He was talking before he reached the stakes. The driver's story had reached the Leaf ahead of the wagons, and he wanted to hear it again, and Sasuke was to tell it properly this time, with the avalanche part slower.
 
@@ -232,7 +234,7 @@ Sakura had asked to come back as the Leaf's medic for the team's next door. "Som
 
 ---
 
-On the twentieth, a courier rode in from the south and would hand what he carried to the keeper and no one else.
+On the twentieth, at dusk, a courier rode into Kōgetsu from the south with frost in his horse's mane, and he would hand what he carried to the keeper and no one else.
 
 It was one small letter, folded tight. Where a seal should be, someone had drawn a snake in very fine ink.
 

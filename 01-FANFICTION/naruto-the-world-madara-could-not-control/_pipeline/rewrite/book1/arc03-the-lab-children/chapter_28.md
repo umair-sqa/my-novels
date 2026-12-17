@@ -24,7 +24,7 @@ They left at first light: Sasuke, Yamato, Sakura and Sai. Karin stayed with the 
 
 ---
 
-Waterfalls was a country that seemed to be sliding off a table.
+They crossed into the Land of Waterfalls on a raw morning, with a fine cold spray hanging over every road. Waterfalls was a country that seemed to be sliding off a table.
 
 Sai had read about it. The books promised water, rock and old cedar, and they were accurate, but they had left out the noise. It came from everywhere, a roar so even that by the second day he only noticed it when a bend in the trail cut it off.
 
@@ -84,7 +84,7 @@ Shiraito weighed him a while.
 
 ---
 
-They had it out on the rocks beside the fall, where the spray ate every word before it could travel.
+In the late afternoon, with the light going copper on the wet cliffs, they had it out on the rocks beside the fall, where the spray ate every word before it could travel.
 
 "She has a point," Sasuke said. "Four children. In a cave. For years."
 
@@ -115,6 +115,8 @@ Sai watched Sasuke's eyes go somewhere far off. A cellar with growth marks cut i
 "Most likely," Sai said. "Will you give it?"
 
 ---
+
+Dusk had come down by then. The alcove lamps were lit along the cliff, and the shelter's stone walls ran with damp.
 
 "Alliance custody," Sasuke said, back in the shelter. "Under the mandate. We did the same with the Sound guard from Rice. They answer to the land's bench, and Taki seats its own judge next to the Iron magistrates for the hearing. Whatever's in that cave that concerns Taki, your people see it first."
 
@@ -182,7 +184,7 @@ Sai opened his book under an alcove lamp and drew the top fall, with half a stai
 
 ---
 
-Below the top fall, where the stair bent up into blackness toward the cave, a woodcutter's family had a hut. For years they had sold rice and lamp oil up that last stretch of path. Nobody had ever asked if they wanted to.
+Below the top fall, where the stair bent up into blackness toward the cave, a woodcutter's family had a hut. Snow lay on its roof under a skin of frozen spray, and its one window showed a low red fire. For years they had sold rice and lamp oil up that last stretch of path. Nobody had ever asked if they wanted to.
 
 The team settled into the log shed out back. Sai unrolled a scroll by touch and sent three ink rats up the cliff. An hour later they came scurrying home, flattened back into lines on the paper, and gave up what they'd seen.
 
@@ -224,7 +226,7 @@ Seri hauled herself out of the cedar, bleeding through a cut in her sleeve, and 
 
 ---
 
-Sai crouched in the snow before the runner and raised his chin with two fingers.
+Past midnight, behind the log shed, the snow had a crust that broke under every knee. Sai crouched in the snow before the runner and raised his chin with two fingers.
 
 "Show me your tongue," he said.
 

@@ -2,7 +2,7 @@
 
 *Late November. Kōgetsu.*
 
-Akane touched the fork under the blanket every time the cart wheel hit a rut, and on that road there were a great many ruts.
+The cart road north to Kōgetsu froze hard every night and thawed to mud by noon, and on the fourth morning out the ruts were still iron-stiff with frost. Akane touched the fork under the blanket every time the cart wheel hit a rut, and on that road there were a great many ruts.
 
 She kept her eyes on the sky while she did it. Grown people watched hands. They rarely watched a face that was pointed at clouds.
 
@@ -29,6 +29,8 @@ Kaito's arms tightened over his chest. Two little points of bone slid out throug
 Akane stayed down in the straw with her fist on the fork and memorized the four gaps.
 
 ---
+
+They rolled into Kōgetsu in the late afternoon, with the low sun throwing long shadows across the frost-white yard and smoke going straight up from a dozen chimneys.
 
 The stable stood at the top of the yard, with a new roof of pale planks and a patched sail strung out from its eaves. A very large man stood under the sail with a crate at his feet and a sparrow on his shoulder.
 
@@ -90,7 +92,7 @@ So. Clever, then. Or else he simply did not care who saw his letters. She could 
 
 ---
 
-Over the next two days Akane worked out who on the land wanted what.
+The winter days on the land were short. Dark came down soon after the evening meal, and every dawn the water trough wore a skin of ice. Over the next two days Akane worked out who on the land wanted what.
 
 The woman from Mist wanted Suzu. She did not hide it.
 
@@ -134,7 +136,7 @@ Later, after full dark, wood began clacking on wood beyond the Grass tents. Stic
 
 ---
 
-The loud girl was called Hibiki. She took charge of Kaito and Suzu on the third morning because nobody had told her not to.
+On the third morning the frost on the yard was thick enough to take a footprint, and the Grass and Rain queues at the first well stood stamping and blowing on their hands. The loud girl was called Hibiki. She took charge of Kaito and Suzu on the third morning because nobody had told her not to.
 
 "Well," she said, pointing. "Grass draws one day, Rain the next. If it's the wrong day you carry a bucket first, then you can drink."
 

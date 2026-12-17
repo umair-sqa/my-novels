@@ -2,7 +2,7 @@
 
 *The last nights of December. Kōgetsu.*
 
-Ren sat cross-legged at the end of Akane's cot and told her her own number.
+It was late at night in the stable at Kōgetsu, with the stove ticking and frost feathering the inside of the shutters. Ren sat cross-legged at the end of Akane's cot and told her her own number.
 
 "Two," he said. "You cut it into the frame by the door, under the Sixth Well. Nine numbers. One name beside them, and the name was yours." His voice had no rise or fall in it at all. "You did it with a spoon handle. It took you thirty-three nights. I counted."
 
@@ -18,7 +18,7 @@ Akane sat without moving.
 
 ---
 
-Two papers lay across her knees.
+Later, with the stove burned low and the wind worrying at the patched sail outside, the stable was quiet. Two papers lay across her knees.
 
 The first was a gray folder, sealed with the Hokage's stamp. Sakura had carried it up the road on the day she came back, and put it into Akane's hands with both of her own, and said only, "He sent it to you. Nobody else has read it."
 
@@ -76,7 +76,7 @@ Hotaru stretched an arm behind her without opening her eyes, felt along the blan
 
 Sasuke went out and drew the door shut behind him.
 
-Naruto was sitting on the water trough in the cold with his coat open, as if the frost were somebody else's problem. He had been there an hour. Sasuke had felt him the whole time.
+Out in the yard the stars were hard and close, and the trough had a lid of ice. Naruto was sitting on the water trough in the cold with his coat open, as if the frost were somebody else's problem. He had been there an hour. Sasuke had felt him the whole time.
 
 "Well?" Naruto said.
 

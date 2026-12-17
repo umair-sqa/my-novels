@@ -12,7 +12,7 @@ He went back to the desk. Two reports lay there, side by side, both in oilskin g
 
 ---
 
-The elder magistrate's ran to three pages. Okabe Gensai had sat Iron's benches for twenty-six years and his sentences sat on the page like his rulings sat on a case, one plain stone laid on the next.
+Mifune read the elder magistrate's report by lamplight at the anteroom desk, while the snow went on falling past the window. It ran to three pages. Okabe Gensai had sat Iron's benches for twenty-six years and his sentences sat on the page like his rulings sat on a case, one plain stone laid on the next.
 
 *Matters heard: three. A dispute over the first well, settled by turns, the two camps drawing on alternate days, tallied with notches. A sack of millet taken by a girl of eight; the sack returned, the girl given to her grandmother, who was harder on her than we would have been.*
 
@@ -36,7 +36,7 @@ Mifune put both reports into his sleeve, told a servant to get the courier fed, 
 
 ---
 
-His road took him across the inner court. By the well house three young samurai had their heads together over a sheet of paper, breath clouding, voices low and hot. The tallest saw Mifune and pushed the sheet into his sleeve a moment late.
+At midmorning the next day he went down to the council. His road took him across the inner court, where the new snow lay trodden gray between the well house and the gate. By the well house three young samurai had their heads together over a sheet of paper, breath clouding, voices low and hot. The tallest saw Mifune and pushed the sheet into his sleeve a moment late.
 
 Mifune had read the first line upside down. It was Okabe's report. A clerk in the copy room had been making spares, and someone else was paying for them.
 
@@ -44,7 +44,7 @@ He walked on. Behind him, before he reached the far door, the argument started u
 
 ---
 
-Iron's council sat in a long stone room on the ground floor, because the elders held that cold knees kept a meeting honest.
+Iron's council sat in a long stone room on the ground floor, because the elders held that cold knees kept a meeting honest. That morning the snow light came white through the high slit windows, and the floor stones held the night's chill.
 
 Nine elders, two lines of them, each with a sheathed sword lying on the floor at his right knee. All nine had read both reports. Most had decided on the stairs.
 
@@ -102,7 +102,7 @@ Eighteen years ago a guardsman had told his captain no, over an order he thought
 
 ---
 
-Mifune let the quiet stretch. When he spoke, the hall went quieter, because he so seldom did.
+Near noon the brazier at the door had burned down to gray ash, and nobody sent for more. Mifune let the quiet stretch. When he spoke, the hall went quieter, because he so seldom did.
 
 "Kagemaru has the passage right," he said. "I stood at the end of it. Nobody here saw that boy as close as I did." He laid his palm on the sheath at his side, well clear of the hilt. "I also remember my own seat that morning."
 
@@ -136,7 +136,7 @@ Mifune's voice stayed level. "Call our men home now, out of fear of what he coul
 
 ---
 
-The vote went the old way, each elder speaking in turn, front line first, then the rear.
+The snow had started again outside the slit windows by the time they voted. The vote went the old way, each elder speaking in turn, front line first, then the rear.
 
 Saiga said, "Renew."
 

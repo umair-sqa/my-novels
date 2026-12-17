@@ -2,7 +2,7 @@
 
 *Late December. Behind the third fall, the Land of Waterfalls.*
 
-Shun felt the strangers on the stair before any of the grown-ups did.
+It was the last hour before dawn in the cave behind the third fall, when the cold off the water was at its worst. Shun felt the strangers on the stair before any of the grown-ups did.
 
 He kept his eyes closed on his sleeping mat in the rear room. The senior guard hated it when the children woke before the lamps were trimmed. On the next mat Ren slept flat, mouth open. Hotaru was a knot of blanket facing the wall. Natsu used his cloth pouch of bottle caps as a pillow.
 
@@ -42,7 +42,7 @@ Sasuke kept his gaze on the water. "You said that already."
 
 ---
 
-Sasuke used the front entrance, by himself, meaning to talk before anyone drew.
+The sky over the plunge pool had gone from black to deep blue. Sasuke used the front entrance, by himself, meaning to talk before anyone drew.
 
 Yamato had called it a mistake, in his careful voice. Sasuke had heard him out and gone anyway. The people in there had sat in the dark for close to a year, waiting for someone to tell them what had happened. He thought they deserved to hear it once before it turned to steel.
 
@@ -166,7 +166,7 @@ Sasuke took it.
 
 ---
 
-Down in the hall, nothing was finished yet.
+Gray daylight was coming through the curtain of water now, turning the smoke white. Down in the hall, nothing was finished yet.
 
 The youngest guard was the boy Sasuke had flung over the oil. A slab had broken free between two trunks while he struggled up, and it had landed across his leg. He might have been fifteen, and bare-faced now. He was fighting to stay silent, because that was what he'd been trained to do.
 
@@ -228,7 +228,7 @@ He stared at it in silence. At last his eyes came round to Sasuke.
 
 ---
 
-The Lantern kept its papers in a dry niche off the shaft, and the collapse had spared it.
+By midmorning the sun was on the top fall and the spray outside glittered. The Lantern kept its papers in a dry niche off the shaft, and the collapse had spared it.
 
 Seri went through them first, as agreed, and took every sheet that bore a Taki name. Then Sai sat cross-legged at the foot of the shaft with a lamp and read the rest by himself. Everyone else tallied the rescued and wrapped burns. Sakura stayed beside the boy with the broken leg.
 
