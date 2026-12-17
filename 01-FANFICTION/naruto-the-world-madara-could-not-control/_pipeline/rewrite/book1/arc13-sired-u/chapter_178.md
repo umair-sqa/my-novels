@@ -44,7 +44,7 @@ She sat on the bench by the near trough. Hisame took the stool across from her. 
 
 Hisame told it as she told everything, in short pieces with no softening in them.
 
-Okabe had opened the Shiohama packet for the Mist trip. He had laid it beside a chart Sasuke brought back from under the hill when the land was new, a chart with one letter at the top. One month on that chart named the Shiohama cellar. It was the season before Suzu was born.
+Okabe had opened the Shiohama packet for the Mist trip. He had laid it beside a chart Sasuke brought back from under the hill when the land was new, a chart with one letter at the top. One month on that chart named the Shiohama cellar. It was nine months before Suzu was born.
 
 "I know what the record says," Suzu said. "I've heard it."
 
@@ -256,6 +256,6 @@ Then the door at the front of the store opened, and morning air came in, and a s
 
 Akane stood in the doorway in her guard coat with frost already creeping onto the frame by her shoulder. She took in the white walls, the solid troughs, Hisame on the bench with her arms around Suzu's hands, Shinjirō crouched in the middle of the ice with his eyes red.
 
-Then her gaze came to rest on Suzu's eyes, and held there a long moment, and something in her own face went still and settled.
+Then her gaze came to rest on Suzu's eyes and held there. Her hand closed on the frosted doorframe.
 
 "That makes five," Akane said.

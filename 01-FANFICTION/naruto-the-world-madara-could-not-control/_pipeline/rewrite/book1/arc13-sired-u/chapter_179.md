@@ -110,13 +110,13 @@ Kenzō glanced down at the scuffed chalk outside the line. "I'm still counting t
 
 He turned and came up the gravel again and slammed the pack against the porch rail hard enough to rattle the shutter hook.
 
-"Two weeks," he said to Akane. A thin rim of red came up around the black of one eye before he blinked it down. "If Mist lays one hand on her, or on him, clause nine can burn."
+"Two weeks," he said to Akane. A thin red rim with pale rings came up in both his eyes before he blinked it down. "If Mist lays one hand on her, or on him, clause nine can burn."
 
 "We bring them home," Akane said.
 
 "Bring her name home whole."
 
-He swung away heel first and went north toward the drill posts, shoulders rigid under the cloak.
+He turned hard on his boots and went north toward the drill posts, shoulders rigid under the cloak.
 
 Kenzō handed the ledger to Akane. "He'll stay behind the chalk."
 
@@ -130,7 +130,7 @@ Noon brought thin gray cloud over Kōgetsu and dulled the clinic roof. Strips of
 
 Akane climbed the pine ladder with a tin cup hooked on two fingers.
 
-Hotaru sat against the brick chimney under a wool quilt. A folded wet cloth lay by her knee, and a rust-colored crust still traced her upper lip from the bleed in September.
+Hotaru sat against the brick chimney under a wool quilt. A folded wet cloth lay by her knee, and the skin under her left nostril was still raw from wiping away the September bleed.
 
 "You're carrying two extra packs in your head," Hotaru said before Akane's face cleared the eaves.
 

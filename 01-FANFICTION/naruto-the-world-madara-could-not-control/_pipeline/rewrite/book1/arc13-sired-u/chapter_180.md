@@ -64,7 +64,7 @@ Councilor Noda shifted on his cushion, his hair clipped to white stubble above b
 
 Chōjūrō slid one hand down to ease the strap cutting into his shoulder. He swallowed before he spoke, chin polite and low.
 
-"The Yuki packet belongs to the treaty bench," he said. "It came here only for today's entry. Every sheet goes back east under seal once Suzu signs."
+"The Yuki packet belongs to the treaty bench," he said. "It came here only for today's entry. Every sheet goes back west under seal once Suzu signs."
 
 Hata inclined his head. "Your predecessor liked older elbows near her on wet stone steps, my lord. A young chair draws sharp rain."
 
@@ -104,7 +104,7 @@ Chōjūrō knew him at once. Ten years back, this man had stood chest-deep in bl
 
 Chōjūrō dipped his head one clean inch toward Shinjirō. Shinjirō answered with a single slow nod and stopped two paces behind Suzu's right shoulder.
 
-"Thank you for coming quietly by the coast road," Chōjūrō said. He bowed to Hisame first, then Suzu, then Shinjirō, and pushed his slipping glasses back up his nose. "Rain's been harsh this week."
+"Thank you for coming quietly by the coast road," Chōjūrō said. He bowed to Hisame first, then Suzu, then Shinjirō, and kept his damp sleeves tucked close against his wrists. "Rain's been harsh this week."
 
 "The salt wind was worse," Hisame said, and laid Okabe's tube squarely on the pine.
 

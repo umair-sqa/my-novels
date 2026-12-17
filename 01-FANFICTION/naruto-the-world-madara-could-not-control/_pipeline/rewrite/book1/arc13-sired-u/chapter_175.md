@@ -38,7 +38,7 @@ Outside, a cart rolled past the open doors. Someone called a price for melons. A
 
 The summer catch had run late and heavy, and every kitchen in Kōgetsu had sent a runner since sunrise. The troughs needed scrubbing before evening, and the ice had to last until the north sled came down again.
 
-Suzu liked the work. The fish gave her something to count. The water gave her something to watch. The cold stayed with her whether anyone talked to her or left her alone.
+Suzu stayed at the trough and kept her eyes off the door. The fish gave her something to count. The water gave her something to watch. The cold stayed with her whether anyone talked to her or left her alone.
 
 "Your lesson starts in an hour," Hisame said.
 
@@ -138,7 +138,7 @@ He folded his arms and glared at the cup. Suzu laid two fingers on the frozen se
 
 By the time the basin stood empty, the sun had moved past the school roof. Every child went home with a sliver of ice wrapped in a rag.
 
-Suzu's fingers had gone white at the tips. She rubbed them and tucked them into her armpits. The schoolmaster saw that her mouth had lost its color and and held out a heel of bread.
+Suzu's fingers had gone white at the tips. She rubbed them and tucked them into her armpits. The schoolmaster saw that her mouth had lost its color and held out a heel of bread.
 
 "Eat that before your next job."
 
@@ -150,7 +150,7 @@ She ate it walking down the hill, the empty basin on her hip and the ache in her
 
 ---
 
-Hisame was scrubbing boards when she came back.
+By late afternoon, back in the cold store, Hisame was scrubbing boards when Suzu came in.
 
 The troughs had been drained. The fish lay covered and stacked for the evening runners. A fresh block stood by the back wall, its face sweating under the cloth.
 

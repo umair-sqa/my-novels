@@ -10,7 +10,7 @@ She stood square at Suzu's left elbow, both scarred palms pressed flat against h
 
 At the lower end of the counter, the clerk in dark blue brought his loaded brush down to the ledger. His wide sleeve stayed buttoned against the table edge. His forehead stayed low over the blotter.
 
-Hisame leaned half a pace forward with her jaw locked and followed every wet stroke. She checked the open column beside the struck purge entries. She scanned the margin for stray dots, for any clerk's mark that might tie the girl to a tax roll or a wardship.
+Hisame leaned half a pace forward with her teeth set and followed every wet stroke. She checked the open column beside the struck purge entries. She scanned the margin for stray dots, for any clerk's mark that might tie the girl to a tax roll or a wardship.
 
 The hair tip drew clean lines down the sheet. Two characters for the family, two for the girl. Beneath them went the mother's full name.
 
@@ -30,7 +30,7 @@ Suzu bent her neck and wrote her name in stiff square strokes. Ink pooled thick 
 
 He took the heavy square Mizukage seal from a cedar case, pressed it into vermilion paste, and planted it beside Suzu's mark. When he lifted it straight up, the crest sat sharp along every edge.
 
-The clerk bowed low, wiped his brushes on linen, and carried the tray behind the cedar screen. Hisame watched the red seal until the wet gloss went matte.
+The clerk bowed low, wiped his brushes on linen, and carried the tray behind the cedar screen. Chōjūrō's eyes stayed half a breath on the buttoned left cuff before they went back to the sheet. Hisame watched the red seal until the wet gloss went matte.
 
 On the rear bench, three pairs of old sandals scraped the stones.
 
@@ -72,7 +72,7 @@ Chōjūrō rolled a stamped strip bearing Suzu's fresh entry and laid it beside 
 
 Suzu tucked her cold wrists deeper into her cuffs and gave Chōjūrō a quick bow. "Thank you."
 
-Chōjūrō nudged the ink dish straight and bowed low in return. "I hope the wind drops along the bay."
+Chōjūrō nudged the ink dish straight and bowed low in return. "May the wind drop along the bay."
 
 Out under the eaves, Tadao and Kiku stepped from the rain in dark crimson coats, spears tucked under wax wraps. Water roared along the stone drains as the six of them went down toward the harbor.
 
@@ -86,7 +86,7 @@ Twenty years back, Hisame had run south along these dark cliffs with raw heels a
 
 Tadao walked thirty paces ahead, his crimson cloak blackened by spray, watching the cliff bends and the flooded ditches. Kiku kept twenty paces behind the file, spear slanted low against her pack.
 
-Shinjirō and Akane walked behind Hisame and Suzu, close enough for the crunch of gravel to carry between waves. Shinjirō carried the peat bundle and the wrapped salt pork across one shoulder. Akane set each heel down first and swept her eyes over every cedar curing hut along the slope.
+Shinjirō and Akane walked behind Hisame and Suzu, close enough for the crunch of gravel to carry between waves. Shinjirō carried the peat bundle and the wrapped salt pork across one shoulder. Akane moved light on her soles and swept her eyes over every cedar curing hut along the slope.
 
 For two gray days they walked the cold flank of the Water shore under flat cloud. The rain quit on the first afternoon. A hard sea gale replaced it, burning skin raw and pushing the gulls down behind the cliffs.
 
@@ -156,7 +156,7 @@ Heavy surf hauled pebbles down the slope of the cove and covered the sound of th
 
 Four plain notes. A low start, one step rising, then two flat drops falling below where it began.
 
-Hisame's right heel stopped hard on the wet shale. Her jaw locked until her back teeth pressed tight. Both scarred fists shut white inside her wool pockets. Beside her, Suzu froze mid-step, white breath pouring sharp out of her nose into the sea fog.
+Hisame's right heel stopped hard on the wet shale. Her cheek twitched, and her back teeth pressed tight. Both scarred fists shut white inside her wool pockets. Beside her, Suzu froze mid-step, white breath pouring sharp out of her nose into the sea fog.
 
 Hisame crossed the clicking stones straight to him and planted her boots two paces from his outstretched knee.
 

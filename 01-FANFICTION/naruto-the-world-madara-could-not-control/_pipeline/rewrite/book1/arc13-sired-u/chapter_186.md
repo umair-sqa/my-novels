@@ -6,7 +6,7 @@
 
 The tide had drawn back from the far spit before sunrise. Rainwater shone in the cracks between the black stones, and the wind carried salt spray across the narrow beach.
 
-Akane stepped off the boat heel first.
+Akane dropped off the bow onto the slick stones.
 
 Her boot found the shingle. She shifted her weight, tested the ground, and took stock. Herself. Chōjūrō. Suzu. The boatman behind them, and the second boatman at the stern. The two men would stay with the boat.
 

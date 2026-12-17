@@ -38,7 +38,7 @@ He paced east toward the second well, where a damp sheen ringed the mortar black
 
 "Wait for morning, at least," Karin said.
 
-"I keep this land," Sasuke snapped. "I check what sits under it before dawn."
+"I keep this land," Sasuke said, his voice clipped. "I check what sits under it before dawn."
 
 ---
 
@@ -156,7 +156,7 @@ Naruto tore across the gravel in two pounding strides and planted himself square
 
 "Move, idiot!" Sasuke shouted. Both his eyes flared red, and blue sparks cracked across his knuckles.
 
-"No chance!" Naruto yelled back, seizing both of Sasuke's lapels and refusing to give an inch. "Count the slips, idiot! Five nations! Burn half your chakra jumping two ridges, and then who holds Kōgetsu when these lids break?"
+"No chance!" Naruto yelled back, seizing both of Sasuke's lapels and refusing to give an inch. "Count the slips! Five nations! Burn half your chakra jumping two ridges, and then who holds Kōgetsu when these lids break?"
 
 Sasuke drove one heel down hard enough to scatter frozen grit over the chalk. His teeth were bared. His shoulder slammed into Naruto's grip and shoved them both two heavy inches back across the frosted earth.
 

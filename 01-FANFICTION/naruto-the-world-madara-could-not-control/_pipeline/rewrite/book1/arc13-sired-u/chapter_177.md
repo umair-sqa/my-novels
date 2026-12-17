@@ -54,7 +54,7 @@ Yuzu snorted into her sleeve. Daichi pushed the chipped bowl at her and took the
 
 ---
 
-The other two were out on duty that night, one on the east watch, one on the evening patrol with the Reds. Their bowls sat stacked against the wall with their spoons laid across the top.
+At lamp-lighting in Shinjirō's row house, the other two were out on duty, one on the east watch, one on the evening patrol with the Reds. Their bowls sat stacked against the wall with their spoons laid across the top.
 
 Some nights Suzu came to eat with Hisame, when the cold store closed late and Hisame said the girl needed feeding by somebody besides herself. Then there were five at the table and two more on the bench, and the twins fought over who sat next to Suzu because her side of the table stayed cool in summer.
 
@@ -138,7 +138,7 @@ The spoon turned once between Shinjirō's fingers.
 
 "Water stock," he said.
 
-"That is how the salt house wrote the Yuki line in its own books." Okabe took the second sheet. "The Yuki page records a girl born one season after that month. The mother is Yuki Tsurara. Where the father belongs, the page has two words: *Sired U.*"
+"That is how the salt house wrote the Yuki line in its own books." Okabe took the second sheet. "The Yuki page records a girl born three seasons after that month. The mother is Yuki Tsurara. Where the father belongs, the page has two words: *Sired U.*"
 
 The fire clicked under the iron stand.
 
@@ -284,7 +284,7 @@ He tied off the cord, folded the sack, and put on his coat. He owed Hisame a ful
 
 ---
 
-Full dusk had come down over the roofs of Kōgetsu. A last thin band of light lay over the east ridge, and the cold store's high windows showed a faint lamp glow.
+Full dusk had come down over the roofs of Kōgetsu. A last thin band of light lay over the west ridge, and the cold store's high windows showed a faint lamp glow.
 
 Shinjirō walked the length of its back wall with the sack under his arm and one hand trailing the boards out of old habit.
 

@@ -14,7 +14,7 @@ Now his feet were on the floor. His gray beard needed trimming, and the skin aro
 
 The door opened.
 
-Akane came in heel first, her fork at her belt and a small paper parcel in one hand. She took in the room before she crossed it. One bed, one chair, one window, one patient.
+Akane stepped across the threshold quietly, her fork at her belt and a small paper parcel in one hand. She took in the room before she crossed it. One bed, one chair, one window, one patient.
 
 "You're sitting up."
 
@@ -92,7 +92,7 @@ She set the bowl on the table and pulled the chair closer to the bed.
 
 Suzu stayed by the door.
 
-Her hair was tied at the back of her neck. A dark bruise marked her jaw, and a strip of clean cloth covered the heel of her right hand. Her cheeks had some color again, though the skin under her eyes was still gray.
+Her hair was tied at the back of her neck. Shadows sat under her eyes, and a strip of clean cloth covered the heel of her right hand. Her cheeks had some color again, though the skin under her eyes was still gray.
 
 Shinjirō lifted his feet off the floor and settled back against the pillows. "Come here."
 
@@ -318,7 +318,7 @@ Suzu's fingers went still. "Under the hill?"
 
 "Did you teach the children?"
 
-Something in his face shifted. His lower lip pressed against his teeth, and his hand settled flat on the blanket.
+His lower lip pressed against his teeth. His hand settled flat on the blanket, and his fingers curled into the wool.
 
 "Some."
 

@@ -24,7 +24,7 @@ He sat across the table with his slate, three pencils sharpened to the same leng
 
 "Separately?"
 
-He turned the slate so Okabe could see the two columns, one in his hand and one in his hand an hour later.
+He turned the slate so Okabe could see both columns, one counted first and the other counted again an hour later.
 
 Okabe set down his gloves. "Good."
 
@@ -64,7 +64,7 @@ Okabe turned the sheet over. On the back, in the court clerk's square figures, s
 
 He set a slip of paper beside it as a marker and kept going.
 
-Most of what followed would have bored anyone outside the salt trade. Here and there, though, a line carried the red stamp in its margin and a short note beside a name. Okabe's eyes went over those lines slower. He did not read the names aloud. Natsu did not ask him to.
+Most of what followed was barrel weights, wharf charges and salt-bin tallies. Here and there, though, a line carried the red stamp in its margin and a short note beside a name. Okabe's eyes went over those lines slower. He did not read the names aloud. Natsu did not ask him to.
 
 At a folded sheet near the bottom he stopped.
 
@@ -122,7 +122,7 @@ Natsu read it. Late summer, twenty years ago.
 
 His lips moved. His pencil tapped the slate three times, then a fourth.
 
-"One season," he said. "Just under."
+"Three seasons," he said. "Nine months, just under."
 
 Okabe copied the chart entry onto a fresh sheet, exactly, with its commas and its capital, and the month beside it. Then he set the copy down square to the table edge and laid his pencil across it.
 
@@ -154,7 +154,7 @@ Natsu wrote only that.
 
 For the third check he turned the gray sheet toward the window and counted months himself, out loud, from the entry above the Shiohama line to the entry below it.
 
-The months ran in order. One place to each. The Shiohama line held its month and no other. No second cellar, no second coast. The line after it named the far spit and a number, and Okabe kept his finger on that line longer than he needed to.
+The months ran in order. One place to each. The Shiohama line held its month and no other. The page knew one cellar and one coast. The line after it named the far spit and a number, and Okabe kept his finger on that line longer than he needed to.
 
 He checked his own working copy, made eleven years ago, against the original. Every word matched.
 
@@ -174,7 +174,7 @@ Okabe laid the chart beside the Yuki page and lined up their lower edges. He mov
 
 *Sired U.*
 
-Neither page gave a name. One gave a letter at the top of a chart. The other gave a letter in the middle of a line. Between them sat a cellar on the Water coast and one season of a year.
+Neither page gave a name. One gave a letter at the top of a chart. The other gave a letter in the middle of a line. Between them sat a cellar on the Water coast and three seasons of a year.
 
 Natsu put his pencil down flat. His hand stayed on it.
 

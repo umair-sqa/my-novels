@@ -28,7 +28,7 @@ Hisame halted on the top tread. Both scarred palms clamped against the wet jamb 
 
 "I stay up here," Hisame said.
 
-Suzu watched her aunt's knuckles go chalky along the damp timber. "You waited outside in Kiri too."
+Suzu watched her aunt's knuckles go chalky along the damp timber. "Your hands did that at the register in Kiri too."
 
 "Take the lamp," Hisame said. "Don't stay past a quarter candle."
 

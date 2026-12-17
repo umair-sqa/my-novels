@@ -50,7 +50,7 @@ He glanced at the narrow opening above the passage. A strip of gray daylight sho
 
 "People usually do."
 
-He rested one hand against the stone beside the bars. His glasses had begun to fog at the edges. He took them off and wiped them on his sleeve.
+He rested one hand against the stone beside the bars. His glasses began to fog at the edges, and he squinted over the lower rims.
 
 "About Shiohama."
 
@@ -154,7 +154,7 @@ Chōjūrō bowed. "I will."
 
 He waited.
 
-"Her mother had a singing voice. I heard it through the floorboards when the house was quiet." Kanoe turned the cup a quarter turn. "Four notes. Always the same four. The men upstairs hated it."
+"Her mother had a singing voice. I heard it through the floorboards when the house was quiet." Kanoe turned the cup a quarter turn. "Four notes. Always the same four. The men upstairs stamped on the boards whenever she started."
 
 His fingers went still on the strap. He bowed once more and walked back toward the door.
 
@@ -190,9 +190,9 @@ Behind his chair stood the registry clerk, the same young man from the hall. His
 
 "My lord."
 
-Chōjūrō returned the greeting. He took off his glasses, wiped the damp from the lenses, and sat. Hiramekarei stayed strapped across his back.
+Chōjūrō returned the greeting. He wiped a sleeve across his forehead, bowed once, and sat. Hiramekarei stayed strapped across his back.
 
-"We are grateful you found time for us," Gōda said.
+"Thank you for finding time for us," Gōda said.
 
 "Of course."
 
@@ -328,7 +328,7 @@ She set the bundle down. "The entry from this month?"
 
 "Yes. Everything on the page. The witness marks too."
 
-She frowned at the window, where the rain had begun to run sideways. "The vermilion on your seal is still soft, my lord. In this damp it will smear under the press. Give it one more night and I'll copy it clean at first light."
+She frowned at the window, where the rain had begun to run sideways. "The damp keeps the new sheet curled in the cabinet, my lord. Let it lie flat under weights tonight and I'll copy it clean at first light."
 
 Chōjūrō looked at the wet glass for a long moment. "First light, then."
 
@@ -356,7 +356,7 @@ Then his lantern light caught the first orange tongue of flame.
 
 Oil had been poured along the lower timber frame. Fire climbed the eastern wall and reached the paper screens before the watchman was halfway across the yard. He shouted for the water crew.
 
-Inside, the registry books stood in their locked cabinets. The newest page lay open on the clerk's desk, the ink still young, the Yuki name written clean across its line.
+Inside, the registry books stood in their locked cabinets. The newest page lay flat under weights on the clerk's desk, the Yuki name written clean across its line.
 
 The fire reached the roof.
 

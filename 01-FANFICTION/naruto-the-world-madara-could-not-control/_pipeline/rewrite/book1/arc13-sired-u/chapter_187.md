@@ -92,7 +92,7 @@ He halted at the corner post with his cap tucked under one elbow and dipped his 
 
 Up along the bluff stood Akane, rain dark on her coat collar, her filed fork hanging plain at her belt. Down at the seaward bend, two crimson coats kept low in the shadow of the boulders, where Kiku and Tadao watched the road.
 
-The villagers laid their spades flat along the fence rail and waited in the gray drizzle while the wind knocked dry dune grass against their calves.
+The villagers leaned their spades along the fence rail and waited in the gray drizzle while the wind knocked dry dune grass against their calves.
 
 ---
 
@@ -178,13 +178,13 @@ Late afternoon drew gray dusk across the fishing house yard, and the frosted cai
 
 The villagers tucked their spades under their elbows and filed down the gravel lane in pairs. Each of the women left a cedar packet of rice on the porch rail before she bowed out through the gate.
 
-Isamu stayed last, the wooden pail pressed against his knees. "My grandmother knew that song," he said to Hisame. "She carried water at the salt house before my mother was born."
+Isamu stayed last, the wooden pail pressed against his knees. "My grandmother sang that one at the nets," he said to Hisame. "Every winter, the same four notes."
 
 "Keep it," Hisame said.
 
 He dipped his head once and slipped down the track into the mist.
 
-Chōjūrō strapped the crimson register back inside its oiled hide. He bowed from the waist to Hisame, Suzu and Shinjirō, pushing his wet lenses straight up his nose.
+Chōjūrō strapped the crimson register back inside its oiled hide. He bowed from the waist to Hisame, Suzu and Shinjirō, straightening the cuffs of his soaked sleeves.
 
 "The council hears of this sheet tonight," he said. "From me."
 
