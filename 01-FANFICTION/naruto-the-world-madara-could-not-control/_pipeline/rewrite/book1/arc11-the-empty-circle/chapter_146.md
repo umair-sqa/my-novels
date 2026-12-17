@@ -16,7 +16,7 @@ A tower clerk drifted close with wet ink. Shikamaru flicked two fingers flat and
 
 "Yes, Nara."
 
-Minato held the head seat with both palms quiet on the wood. Homura already held a sheaf. Koharu tapped once and stopped. Advisors filled the curve in warehouse order. Soft yeses. Lean nos. Gift-men waiting for a lunch that had never been promised.
+Minato held the head seat with both palms quiet on the wood. Homura already held a stack of objections. Koharu tapped once and stopped. Advisors filled the curve in warehouse order. Soft yeses. Lean nos. Gift-men waiting for a lunch that had never been promised.
 
 Shikamaru brushed grit from a corner he had already cleaned and let the room smell Okabe's ink on the sheet.
 
@@ -48,7 +48,7 @@ Koharu's finger resumed its tap. "And the Fire blank."
 
 "Fire finds its own door with its own tools," Shikamaru said. "Kanoe kept that name quiet on purpose. Pushing her in this hall will teach the Count how loud we are. Sai and Yamato can hunt ink and wood after the other four move."
 
-Homura's sheaf crackled. "You would send Hyūga and sensors into foreign compounds under foreign Kage. That is a hostage gift wrapped as courtesy."
+Homura's papers crackled. "You would send Hyūga and sensors into foreign compounds under foreign Kage. That is a hostage gift wrapped as courtesy."
 
 "That is the only plan five villages will sign without trusting each other," Shikamaru said. "Each owns the strike on its ground. Each hosts one land reader who can call a brand a brand."
 
@@ -74,15 +74,13 @@ He turned a second sheet. Assignments in dry ink. Hinata for Wind with Gaara's c
 
 Debate ate the seventeenth and spilled into the eighteenth.
 
-Homura filed three objections before noon of the seventeenth and two more after tea. He called foreign readers a leak. He called waiting for Sasuke's sight a delay dressed as mercy. He called five simultaneous sweeps a circus that would wake every Count clerk still breathing.
+Homura filed three objections before noon of the seventeenth and two more after tea. He called foreign readers a leak. He called waiting for Sasuke's sight a delay dressed as soft talk. He called five simultaneous sweeps a circus that would wake every Count clerk still breathing.
 
-Shikamaru answered each with the same four nails.
-
-Own ground. Own strike. Land reader. Cutter later.
+Shikamaru answered each with the same four nails he had already driven into the packet: each village on its dirt, its own strike, a land reader for the brands, the cutter later.
 
 He kept his voice lazy and his facts sharp. He let Homura climb and then cut the ladder with Okabe's lines. Soft yeses shifted. Lean nos found spine. Gift-men discovered that warehouses preferred quiet doors closed by their own Kage over Leaf theater on foreign sand.
 
-Between filings he paced the tower hall once and tallied return slots on the hawk board. Empty still. The plan lived only in Konoha ink. That suited him. Ink could move before bodies did, and bodies could move before Homura invented a fifth objection.
+Between filings he paced the tower hall once and tallied return slots on the hawk board. Still bare. The plan lived only in Konoha ink. That suited him. Ink could move before bodies did, and bodies could move before Homura invented a fifth objection.
 
 On the morning of the eighteenth Koharu asked whether Mist would accept Kanoe in chains as a guide. Shikamaru nodded once.
 
@@ -100,7 +98,7 @@ Shikamaru stood with his notes and saved the long breath until the last line lan
 
 He tapped the four live names.
 
-"Vote the sweeps. Own ground. Land readers. Threads wait for the cutter. Wells sealed on sight for the land's reading."
+"Vote the sweeps. Own ground. Own strike. Land readers. Threads wait for the cutter. Wells sealed on sight for the land's reading."
 
 Hands rose.
 
@@ -138,31 +136,31 @@ Naruto's toad scrap landed at noon on the twentieth. Sasuke still under linen. S
 
 On the twenty-first he walked the packets to the hawk sill himself. Wind went first. Water second. Lightning and Earth after. Fire stayed on his desk under a weight, blank and honest.
 
-Homura passed him in the corridor with a new sheaf and a mouth that stopped short of warmth.
+Homura passed him in the corridor with a fresh stack and a mouth that stopped short of any soft edge.
 
 "When Sand stalls, come back to my objection," Homura said.
 
 "When Sand stalls, Sand stalls," Shikamaru said. "I am not collecting your calendar for you twice."
 
-He went back to the clerk seat and pretended to nap with his eyes open while the aide stacked return tubes in empty rows.
+He went back to the clerk seat and pretended to nap with his eyes open while the aide stacked return tubes in bare rows.
 
-Outside the shutters a genin class snapped practice rods until a chunin yelled them quieter. Ordinary Leaf noise under a plan that had already left the village. Shikamaru counted the empty return slots again and found the same zero. Waiting was part of the angle. His jaw ached from holding the wait, and he held it anyway.
+Outside the shutters a genin class snapped practice rods until a chunin yelled them quieter. Ordinary Leaf noise under a plan that had already left the village. Shikamaru counted the return slots again and found the same zero. Waiting was part of the angle. His jaw ached from holding the wait, and he held it anyway.
 
 ---
 
 The twenty-second opened gray and ordinary.
 
-Tower smoke rose clean. The yard rods started early. Shikamaru kept Okabe's sheet under his palm and watched the hawk sill the way he had watched Homura's clock on the first of September. Angles. Waiting. Troublesome patience.
+Tower smoke rose clean. The yard rods started early. Shikamaru kept Okabe's sheet under his palm and watched the hawk sill the way he had watched Homura's clock on the first of September. Angles. Waiting. His jaw locked on the wait and stayed locked.
 
-A Mist runner came at midmorning with a sealed nod and no body yet. Mei would sail when the tide and the chains agreed. Lightning's tube stayed empty. Earth's stayed empty. Fire's blank stayed blank.
+A Mist runner came at midmorning with a sealed nod and no body yet. Mei would sail when the tide and the chains agreed. Lightning's tube stayed quiet. Earth's stayed quiet. Fire's blank stayed blank.
 
-Shikamaru poured cold tea, found only dust in it, and set the cup aside full. He checked the sleeve cards by touch. Own ground. Land reader. Cutter later. Four nails still true.
+Shikamaru poured cold tea, found only dust in it, and set the cup aside full. He checked the sleeve cards by touch. Four nails still true under his fingers.
 
 An advisor asked whether Homura meant to reopen the objection before lunch. Shikamaru shook his head once.
 
 "He already lost the count," he said. "Let him lose quietly. Loud losers invent new clauses."
 
-Minato stopped at the desk long enough to read the empty return row and the single Mist nod.
+Minato stopped at the desk long enough to read the bare return row and the single Mist nod.
 
 "First blood will be Sand or Mist," Minato said.
 
@@ -174,7 +172,7 @@ Shikamaru sanded a corner of the Wind packet copy and listened to the yard stick
 
 The aide returned with water. Shikamaru waved it away. Leaving the sill meant missing a tube. He held the seat and ignored the dry scratch in his throat.
 
-Homura's soft yes drifted past the door, glanced at the empty row, and kept walking. Shikamaru filed that glance under *waiting to be right* and left it alone.
+Homura's soft yes drifted past the door, glanced at the open row, and kept walking. Shikamaru filed that glance under *waiting to be right* and left it alone.
 
 Before noon he walked the hawk board once more and found the same empty slots. A chunin asked whether to open Homura's objection folder for afternoon reading. Shikamaru told him to leave the folder shut and dusted. Paper that had already lost a vote deserved a quiet shelf.
 

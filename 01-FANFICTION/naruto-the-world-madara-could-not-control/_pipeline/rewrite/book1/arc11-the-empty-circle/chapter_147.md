@@ -38,7 +38,7 @@ Sand took his ankles, then his knees, then his spear hand. It packed his mouth w
 
 The clean gate man dropped his weapon when a jonin's hand found his collar. Gaara watched the lean-to.
 
-Three drivers woke as the sand climbed the doorframe. One reached for a knife. Sand took the knife and the wrist together and pinned both to the cot board without breaking skin. The other two froze with their palms open. Sleeve cloth had ridden up in sleep. Small rings sat on each left wrist, pale against desert brown.
+Three drivers woke as the sand climbed the doorframe. One reached for a knife. Grit caught the knife and the wrist together and pinned both to the cot board without breaking skin. The other two froze with their palms open. Sleeve cloth had ridden up in sleep. Small rings sat on each left wrist, pale against desert brown.
 
 Hinata moved between the cots with two fingers above each mark. Her breath stayed even.
 
@@ -66,7 +66,7 @@ The kitchen pair came last, flour on their sleeves and rings under the flour. On
 
 Eleven marked. One clean gate. The clay stayed free of blood.
 
-Gaara had the jonin bind the clean gate man with ordinary rope and set him on water duty. Kindness was a tool here, same as grit. A man who still had a clean wrist could carry cups without teaching the house a new song. Hinata checked the bound man's pathways once and nodded. Clean stayed clean.
+Gaara had the jonin bind the clean gate man with ordinary rope and set him on water duty. A clean wrist carried cups without teaching the house a new song. Hinata checked the bound man's pathways once and nodded. Clean stayed clean.
 
 Camel bells knocked once in the outer pens and went still. The caravanserai's upper shutters stayed shut. Whoever had owned the morning count had already spent it on flight.
 
@@ -90,7 +90,7 @@ A dry well. Cut straight down into black rock that had never belonged to the sal
 
 Hinata knelt at the rim with the Byakugan thrown wide.
 
-"The shaft holds empty of bodies in my range," she said. "Living chakra stops above the first bend."
+"The shaft holds no bodies in my range," she said. "Living chakra stops above the first bend."
 
 She paused, listening inward.
 
@@ -112,7 +112,7 @@ Hinata held quiet for three breaths. Her fingers hovered over a smear where a pa
 
 "Recent," she said. "Skin oil still in the pitch."
 
-Gaara nodded. The platform dropped them to a ledge that opened into a low chamber cut from the same black stone. Empty pallets. Empty hooks. A chalk circle half wiped from the floor, edges still sharp where a sleeve had failed to finish the job.
+Gaara nodded. The platform dropped them to a ledge that opened into a low chamber cut from the same black stone. Bare pallets. Bare hooks. A chalk circle half wiped from the floor, edges still sharp where a sleeve had failed to finish the job.
 
 The chamber held no sleepers. The pallets held no children. The hooks held no clerk with a brush.
 
@@ -120,7 +120,7 @@ An iron grate in the far wall led to a crawl that smelled of deeper cold. Gaara'
 
 "They went into the well and kept going," Hinata said. "Or the well took them somewhere my eyes cannot name."
 
-Gaara stood in the chalk smear and let the sand taste every corner twice. Empty. Fresh work. A house that had cleared its throat before Sand arrived.
+Gaara stood in the chalk smear and let the sand taste every corner twice. Cleared. Fresh work. A house that had cleared its throat before Sand arrived.
 
 He kept his face still. The desert had taught him that early.
 
@@ -138,7 +138,7 @@ Hinata stepped closer to the clerk with the swallowed paper's twin still in his 
 
 "His pulse climbed when you asked," she said. "Left path. He knows."
 
-Gaara turned that clerk's sand cuff a fraction tighter. Short of blood. Long enough for honesty.
+Gaara turned that clerk's sand cuff a fraction tighter. Short of blood. Long enough for the throat to work.
 
 "Three," the clerk said. Voice thin. "Night before last. A woman in a gray coat and two men with tar on their hands. They took the ledger's last pages. They said the well still answered. They stayed below past the morning count."
 
@@ -148,7 +148,7 @@ Gaara turned that clerk's sand cuff a fraction tighter. Short of blood. Long eno
 
 Hinata's hands closed once at her sides. "Sleepwalker song."
 
-Gaara filed that beside the empty chalk. He had heard that hum on roads that should have stayed quiet. He left the tune alone in this yard.
+Gaara filed that beside the wiped chalk. He had heard that hum on roads that should have stayed quiet. He left the tune alone in this yard.
 
 "Your brands wait for a cutter," he told the marked line. "You will eat. You will drink. You will keep your hands off the stone. Sand holds this house until the land's eye can cut what sits in your wrists."
 
@@ -170,12 +170,10 @@ Down. Down. Down.
 
 The wall showed descent only. Every scuff pointed down. Nothing marked a climber coming back into air.
 
-Gaara stopped at the open mouth and set one palm on the black rock. Cold answered. Empty answered. The tar under his fingers was still soft at the edges.
+Gaara stopped at the open mouth and set one palm on the black rock. Cold answered. The shaft answered with nothing living. The tar under his fingers was still soft at the edges.
 
 Hinata joined him at the rim. Her shadow fell across the first handhold and the print there, cut clean in the pitch.
 
-"Empty," she said.
-
 Gaara watched the dark a moment longer. Sand drifted down the wall in a thin test and came back with pitch and nothing else.
 
-The well was empty, but fresh tar prints went down its wall and none came up.
+He kept his eyes on the open mouth. The shaft held neither bodies nor water. Fresh tar prints led down the wall, and nothing marked a climb back into air.

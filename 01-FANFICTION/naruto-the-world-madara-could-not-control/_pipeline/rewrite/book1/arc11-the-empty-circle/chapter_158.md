@@ -6,7 +6,7 @@
 
 First snow came thin and honest, a dry sift that whitened the chalk without hiding the ruts.
 
-Kenzō took the border rock at dawn with the spear seated in the old groove and his right fist shut. Black stayed plated thin under both sleeves. The upward ring in the closed palm hummed its private note against the cold, a nail he had learned to carry without opening for weather.
+Kenzō took the border rock at dawn with the spear seated in the old groove and his right hand shut. Black stayed plated thin under both sleeves. The upward ring in the closed palm hummed its private note against the cold, a nail he had learned to carry without opening for weather.
 
 Whites stamped boots along the fence. Hayato's stick found an ankle that drifted and put it back. Goats complained softer in winter. The sealed well bar held its frost in a clean white line.
 
@@ -22,7 +22,7 @@ Smoke rose from the long house and the clinic in twin gray ropes. Somewhere unde
 
 By midmorning the sift had thickened enough to mute the strip's ordinary noise.
 
-Kenzō left Hayato on the rock for a short turn and walked the chalk once, spear tip low, closed fist tucked against his coat. Children cut first tracks between the granary and the porch. A White swept the clinic step and created a pale ridge that melted under the next boot.
+Kenzō left Hayato on the rock for a short turn and walked the chalk once, spear tip low, gloved fingers tucked against his coat. Children cut first tracks between the granary and the porch. A White swept the clinic step and created a pale ridge that melted under the next boot.
 
 On the porch Kirie had set three low stools and a slate board weighted with a river stone. Her good hand held a stick of charcoal. The burned one rested open on her coat: stiff fingers, a hitch scar gone pale, flesh living and useless for grip.
 
@@ -38,13 +38,21 @@ She drew the empty circle lean on the slate, thin left edge, south break. Natsu 
 
 "Again," Kirie said. "The break sits south. If a buyer puts it east, the mark is a cousin and you walk away."
 
-Kenzō's closed fist itched once under the glove of cold. He did not open it. Upward thread belonged to cutters and moons. Porch work belonged to clerks who still had one good hand and children who would meet stamps for the rest of their lives.
+She made Natsu redraw the hook until his charcoal squeaked. Daichi's copy sat clean enough to stamp. Mina's second try still wandered east; Kirie tapped the south corner with one knuckle and waited until Mina corrected it without looking at the others.
+
+"A market clerk will smile while the cousin mark empties your purse," Kirie said. "You smile back and keep your coin. That is the lesson. The slate is only practice for the smile."
+
+Natsu's bottle cap spun off his knee into the snow. He dug for it with both hands and came up white to the wrists. Kirie's mouth stayed flat. She set a fresh stick in his fingers and pointed at the hook again.
+
+Kenzō's gloved fingers itched once under the cold. The palm stayed shut. Upward thread belonged to cutters and moons. Porch work belonged to clerks who still had one good hand and children who would meet stamps for the rest of their lives.
 
 Toma held a board to the light, squinted, and planed another whisper of wood. "Height checks for your elbow," he told Kirie without looking up. "You said the burned side needs a shelf. Pity boxes are for other rooms."
 
 "A shelf," Kirie said. "Pity wastes ink."
 
-Natsu's charcoal snapped. He swore a soft word Akane had banned from the long house and took a fresh stick from Kirie's good fingers. She did not smile. She set his hand and made him redraw the hook inside the circle until the hook knew its own corner.
+He set the desk on its side and ran a thumb along the lip until the edge stopped catching cloth. Shavings piled at his knees in pale curls the snow tried to claim. He brushed them into a tin and kept the rail true with another pass of the plane.
+
+Natsu's charcoal snapped. He swore a soft word Akane had banned from the long house and took a fresh stick from Kirie's good fingers. Her face stayed clerk-blank. She set his hand and made him redraw the hook inside the circle until the hook knew its own corner.
 
 Kenzō left them the porch and returned to the rock. Snow filled his earlier tracks before he reached the chalk.
 
@@ -72,7 +80,9 @@ Naruto bowed to the fallen tower with full Kage ceremony. "International timber 
 
 Haruka's shoulders jumped. Her mouth opened on a short sound that had not lived in her throat for months, a single bark of laugh that surprised even the cup in her hands. Hotaru did not open her eyes; her chin angled toward the sound and held there.
 
-Naruto froze mid-bow, then straightened with care, sudden quiet treated as a wire underfoot. He did not ask what the sound meant. He rebuilt the pine stack smaller and left it true.
+The laugh left a thin silence after it. Naruto froze mid-bow, then straightened with care, sudden quiet treated as a wire underfoot. He did not ask what the sound meant. He rebuilt the pine stack smaller and left it true, two logs crossed so the next kick would cost him effort.
+
+Haruka turned the cup once more. Her fingers found the rim by habit. Snow melted in her hair and ran cold along one temple; her hand stayed on the cup. Hotaru's chin stayed aimed at the rebuilt stack, listening for the next crash that never arrived.
 
 Kenzō watched from the rock and filed the laugh under strip weather: rare, useful, and never his to label. Heir work left mothers their own ledgers.
 
@@ -98,19 +108,19 @@ Okabe left the tracing under Kirie's river stone. She pinned it with her good th
 
 Toma set the finished desk against the porch rail and wiped the plane. "Try it."
 
-Kirie rose, settled her burned hand on the side shelf, locked her good wrist against the rail, and drew one clean empty circle without the slate sliding. She nodded once.
+Kirie rose, settled her burned hand on the side shelf, locked her good wrist against the rail, and drew one clean empty circle without the slate sliding. She nodded once. The shelf took the useless weight without tipping. The rail held her writing wrist steady enough that the south break landed true on the first try.
 
 "It works," she said.
 
-"It had to," Toma said, and started gathering shavings before the snow buried them.
+"It had to," Toma said, and started gathering shavings before the snow buried them. He stacked the plane, the tin, and the spare lip board under the eaves where melt would not warp the grain.
 
-Kakashi drifted past the chalk with both plain eyes on the exits, then on Madara's shutter, then on Kenzō's closed fist. "Guest still in?"
+Kakashi drifted past the chalk with both plain eyes on the exits, then on Madara's shutter, then on Kenzō's shut hand. "Guest still in?"
 
 "Shutter latched at dusk," Kenzō said. "I do not inventory beds."
 
 "Wise," Kakashi said. "Beds lie less than riders."
 
-He moved on. Kenzō kept the rock. Black itched along the forearms in the old way and subsided when he refused it thickness. The upward ring stayed a thin held wire under the shut fingers. Snow gathered on the spear butt and he knocked it clear with his left knuckles.
+He moved on. Kenzō kept the rock. Black itched along the forearms in the familiar pattern and subsided when he refused it thickness. The upward ring stayed a thin held wire under the shut fingers. Snow gathered on the spear butt and he knocked it clear with his left knuckles.
 
 Near last light Naruto returned from the clinic lane with a bowl he claimed was soup and a trail of wet footprints that wrote his whole route across the yard. Sasuke walked beside him, quieter, eyes on faces, left pad warm in the fist again after a short reading of a waiting palm that still had to wait longer.
 
@@ -126,38 +136,16 @@ Whites called the evening post. Hayato took the second turn. Kenzō stayed until
 
 Dawn arrived colder.
 
-Kenzō woke before the well bell and took the rock again while the strip still held blue shadow. First snow had crusted overnight into a thin shell that cracked under sandals. His breath stood in front of his mouth. The closed fist ached with cold and with the ring's quiet climb.
+Kenzō woke before the well bell and took the rock again while the strip still held blue shadow. First snow had crusted overnight into a thin shell that cracked under sandals. His breath stood in front of his mouth. The shut hand ached with cold and with the ring's quiet climb.
 
 He checked the chalk. He checked the sealed well bar. He checked the north braid and found it empty of riders and full of unbroken white.
 
 Then he turned toward the annex eaves.
 
-Madara's guest shutter stood open a hand's width. Smoke was absent. The air held none of the deep well pressure that had sat on the strip since the dusk road. That weight was gone, clean as a pulled stake.
+Madara's guest shutter stood open a hand's width. Smoke was absent. The deep-well weight was gone from the air that had sat on the strip since the dusk road. That absence came clean as a pulled stake.
 
 Kenzō left Hayato a nod and crossed to the guest room door. He knocked once out of strip habit and opened on silence.
 
 The bed was made.
 
-Blanket squared. Pillow set true. Floor swept of red armor grit. He left neither note nor print of haste. A guest who understood beds as well as roads had left the room ready for the next body the strip might house.
-
-Kenzō filled the threshold, right fist shut, spear still in his left, and listened to a winter yard that had lost one kind of weather overnight.
-
-Snow had already begun to soften the edges of older prints around the annex step. His own sandals added a fresh set. He checked the latch once, found it honest, and shut the door on a room that no longer held a deep well.
-
-Outside, new tracks led from the annex step into the north white and kept going.
-
-Kenzō followed them with his eyes only as far as the chalk. Beyond the fence the prints ran straight and calm, each stride set before the sandals were laced. Heir duty stopped at the border rock. Chase belonged to louder people.
-
-He returned to the groove, seated the spear, and kept the closed fist against the cold. Black stayed thin. The upward ring hummed. First snow held the strip in a pale quiet that still fed goats, still trained Whites, still taught children to read a trap on a slate.
-
-Hayato came up with two bowls and a question already dying on his mouth when he saw Kenzō's face.
-
-"Guest room," Kenzō said.
-
-Hayato looked north, then at the made bed's empty window, then at the spear. "Do we send a runner."
-
-"We hold the chalk," Kenzō said. "Runners invent wars for empty beds."
-
-A White coughed into his wrap and stamped back to post. Somewhere on the porch Kirie's charcoal scratched another circle for three stubborn hands. Toma's new desk waited under a thin white lid. Haruka's empty cup would turn again when the yard grew loud.
-
-Kenzō watched the north tracks until wind began to fill them, and he did not open his palm.
+Outside, new tracks led north into the white.

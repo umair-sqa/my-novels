@@ -4,11 +4,11 @@
 
 ---
 
-The annex smelled of boiled cloth and rice that had gone soft in the pot.
+The annex smelled of boiled cloth and rice that had gone soft in the pot. Stone grit still clung in the seams of Naruto's cuffs from hauling Sasuke off the border rock two mornings back.
 
 Naruto sat on a stool with his sleeves rolled and gold low in his palms. Sasuke lay on the cot with both eyes wrapped in clean linen. Blood had already marked two thin lines through the new wrap. The cloth drank it and stayed warm under Naruto's fingers.
 
-"Hold still," Naruto said. "You already spent your stubbornness on forty palms. Save some for walking later."
+"Hold still," Naruto said. "You already spent yourself on forty palms. Save some for walking later."
 
 Sasuke's mouth flattened. "I am holding still. You are the one talking."
 
@@ -48,7 +48,7 @@ Naruto shoved a cup into Sasuke's hand and guided the rim. Sasuke drank because 
 
 Outside the annex window the strip kept ordinary noise. A goat complained. Children argued over a melon rind. Hayato's stick clicked once on packed mud and went quiet.
 
-Kenzō's presence sat somewhere near the stone as heat and Black itch and a closed fist Naruto could feel even without sage sense thrown wide.
+Kenzō's presence sat somewhere near the stone as heat and Black itch and a palm held tight Naruto could feel even without sage sense thrown wide.
 
 Hinata came in with clean water and rinsed the crust from under Sasuke's lashes where the wrap met skin. Her Byakugan stayed dark. She had already said what pathways she could name. Saying it again would not grow new ones.
 
@@ -58,7 +58,7 @@ Hinata came in with clean water and rinsed the crust from under Sasuke's lashes 
 
 Naruto snorted. "He means never. Translate for the room."
 
-He stole a second cup of water for himself and drank standing, eyes on Hinata's careful hands and on the stubborn set of Sasuke's shoulders against the pillow. The annex lamp burned low. Shadow pooled under the cot. Naruto talked to the shadow because silence made Sasuke's breathing sound too loud.
+He stole a second cup of water for himself and drank standing, eyes on Hinata's careful hands and on the locked set of Sasuke's shoulders against the pillow. The annex lamp burned low. Shadow pooled under the cot. Naruto talked to the shadow because silence made Sasuke's breathing sound too loud.
 
 "Sakura is coming," he said. "I wrote the toad with all the words."
 
@@ -178,13 +178,13 @@ Sasuke walked once more anyway. At the corner post his boot caught a root and Na
 
 They stood in the alder shade with the strip noise going on beyond the fence: ferry talk, a White's cough, Ukai shouting a tally that somehow involved onions. Ordinary land. Expensive ordinary.
 
-Naruto wiped sweat from Sasuke's temple with his own sleeve and got a shove for the kindness. He took the shove as payment and stayed in reach anyway.
+Naruto wiped sweat from Sasuke's temple with his own sleeve and got a shove for the wipe. He took the shove as payment and stayed in reach anyway.
 
 Hinata brought water. Sasuke drank.
 
 Sakura watched from the annex step with her arms folded and green still faintly under her nails from the morning's work. Karin had threatened to nail the cot to the floor. Nobody believed she would. Everybody believed she would try.
 
-Naruto kept his eyes on people. Sasuke's stubborn line of mouth. Kenzō's shut fist. Sakura's thin patience.
+Naruto kept his eyes on people. Sasuke's hard line of mouth. Kenzō's fingers white on the spear. Sakura's arms folded tight enough the green under her nails showed.
 
 A goat that had stolen a drying cloth was winning an argument with a yard hand.
 
@@ -204,7 +204,7 @@ Toma crossed the lane with a bucket and nodded once at the wrapped eyes without 
 
 Near noon Okabe stopped at the annex door with a sheet in his hand and dust on his cuffs.
 
-Naruto had just steered Sasuke back onto the cot and was arguing with a crust of bread about whether stubborn patients deserved the soft middle. Okabe waited until the argument lost, then cleared his throat once.
+Naruto had just steered Sasuke back onto the cot and was arguing with a crust of bread about whether patients who bit the healer deserved the soft middle. Okabe waited until the argument lost, then cleared his throat once.
 
 "Founder. Jinchūriki."
 

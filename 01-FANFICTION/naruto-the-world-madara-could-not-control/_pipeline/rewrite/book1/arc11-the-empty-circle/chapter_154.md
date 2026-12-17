@@ -4,11 +4,11 @@
 
 ---
 
-Early November smelled of woodsmoke and the first cold that made people talk louder for no useful reason.
+On the long-house porch, early November cold rode the first woodsmoke and made people talk louder for no useful reason.
 
 Naruto took that as permission.
 
-He hit the long-house porch with a tray that clattered on purpose: grilled fish, rice balls still hot enough to sting, a pot of miso that slopped when he walked too fast, and a paper twist of salted melon seeds because Shun had sworn Hotaru would forgive a lot for those.
+He hit the boards with a tray that clattered on purpose: grilled fish, rice balls still hot enough to sting, a pot of miso that slopped when he walked too fast, and a paper twist of salted melon seeds because Shun had sworn Hotaru would forgive a lot for those.
 
 "Breakfast that is also lunch that is also a bribe," Naruto announced. "Official land policy. I made it up three minutes ago."
 
@@ -20,7 +20,7 @@ Ren's voice floated from inside, flat. "Sleeve grease is not leadership."
 
 "It is a kind of leadership," Naruto said. "The kind where people eat."
 
-He set the tray on the porch boards near the rail where Hotaru liked to sit, eyes closed, facing the yard. The rail was empty. Seed shells from last night still made a faint pale scatter under the window Haruka used.
+He set the tray on the porch boards near the rail where Hotaru liked to sit, eyes closed, facing the yard. The rail held no one. Seed shells from last night still made a faint pale scatter under the window Haruka used.
 
 Naruto knocked on the rail with two knuckles.
 
@@ -28,9 +28,9 @@ Naruto knocked on the rail with two knuckles.
 
 No answer.
 
-From the clinic lane, Karin yelled that if he burned the miso she would sense it and hate him personally. Naruto gave the lane a thumbs up she could not see and kept his body angled toward the quiet.
+From the clinic lane, Karin yelled that if he burned the miso she would sense it and throw the pot at him personally. Naruto gave the lane a thumbs up she could not see and kept his body angled toward the quiet.
 
-Haruka came out with one hand on the doorframe and the empty cup hooked on her fingers. She tipped her face toward the tray steam and toward the empty rail.
+Haruka came out with one hand on the doorframe and the cup hooked on her fingers. She tipped her face toward the tray steam and toward the bare rail.
 
 "She is under the alder," Haruka said. "Breath short. Seeds in the pocket."
 
@@ -70,7 +70,7 @@ Sasuke came along the yard wall with Hinata two steps off his elbow and the line
 
 Sasuke's gaze dragged across the yard, snagged, adjusted. "I see a stain on your sleeve and a tray you will drop."
 
-"Faces," Hinata said, soft. "He named three this morning without the wrap. Keep the light at an angle."
+"Faces," Hinata said, soft. "He named three this morning without the cloth. Keep the light at an angle."
 
 Sasuke's eyes were still wrong around the edges, red trying to wake under ordinary dark, but they found Naruto's face and held a second longer than yesterday. Progress. Ugly progress. Naruto took it and kept any crowing locked behind his teeth.
 
@@ -116,7 +116,7 @@ Sasuke watched faces. Naruto felt him doing it: Akane's mouth, Haruka's hands, H
 
 Haruka's mouth tipped. "Goat stays. Parade goes."
 
-Hotaru ate half the rice ball in tiny bites and wrapped the rest in the paper twist for later proof. She kept silent. She shifted one hand on the dirt toward Haruka's bench and stopped short of contact, palm open on cold ground.
+Hotaru ate half the rice ball in tiny bites and folded the rest in the paper twist for later proof. She kept silent. She shifted one hand on the dirt toward Haruka's bench and stopped short of contact, palm open on cold ground.
 
 Haruka left the hand alone. She turned her face that way and kept her own hands on the cup.
 
@@ -126,7 +126,7 @@ A White crossed the chalk with a water yoke and nodded at Naruto without slowing
 
 ---
 
-Afternoon pulled them into ordinary strip work.
+Afternoon pulled them into ordinary strip work near the wells and the chalk.
 
 Naruto helped Karin haul rinse water and got yelled at for splashing. He carried a message from Okabe to Mori and forgot half of it and got the important half right: judges' copies filed, buyer names still traveling village to village. He checked on Sasuke again and found him walking the chalk line alone, counting fence posts by eye, daring the world to stay sharp.
 
@@ -156,7 +156,7 @@ Shun drifted past with his sensing pulled soft and gave the tray a clerk's clean
 
 Naruto sat in the dirt with his back against the alder and kept the noise lower: soft talk about fish bones, about the sealed well holding, about how Kakashi still tracked exits first and people second. Hotaru listened. Haruka listened. Once Hotaru's shoulder tipped toward Haruka's warmth and tipped away again.
 
-He told one more story, quieter, about a festival stall in Konoha that sold burnt sugar and how he had once traded a whole mission payment for three sticks and regretted none of it. Hotaru cracked a seed in the middle of the regret and ate it. Haruka's mouth tipped at the sound.
+He told one more story, quieter, about a festival stall in Konoha that sold burnt sugar and how he had once traded a whole mission payment for three sticks and regretted the trade not once. Hotaru cracked a seed in the middle of the regret and ate it. Haruka's mouth tipped at the sound.
 
 Akane watched from the porch without coming down. Correctness as a guard post. Ren counted heads from the doorway and kept the number to himself.
 
@@ -164,7 +164,7 @@ Natsu appeared long enough to set a red bottle cap on the tray edge as tribute a
 
 When the first evening star showed, Naruto went fully quiet. He could do that when the job needed it. He watched Hotaru's hands go still on the seed pile and Haruka's cup turn once in her fingers.
 
-Sasuke came back to the wall with the wrap in his fist and his eyes open to the dying light. He looked at Naruto. At Haruka. At Hotaru. At the rock.
+Sasuke came back to the wall with the cloth in his fist and his eyes open to the dying light. He looked at Naruto. At Haruka. At Hotaru. At the rock.
 
 "Faces," he said, quiet, testing the word on his tongue. "I have them."
 

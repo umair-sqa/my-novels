@@ -8,7 +8,7 @@ Midwinter put a hard skin on every puddle and made the woodpile the loudest cloc
 
 Kaito woke before the well bell, sleeves already tugged to the knuckles, and took the axe from its nail in the lean-to. The nine still slept in the long-house annex in the shapes they had chosen years ago: Ren neat, Natsu curled around a pouch of caps, Hotaru on her side with lids shut even in dreams. Akane's cot was empty. She would already be on the chalk counting Whites.
 
-He split pine until his shoulders burned and the stack made a clean wall against the north wind. Snow squeaked under the maul. Each crack of wood sent a thin echo off the granary. Nobody watched him for long. Quiet work earned that mercy.
+He split pine until his shoulders burned and the stack made a clean wall against the north wind. Snow squeaked under the maul. Each crack of wood sent a thin echo off the granary. Nobody watched him for long. Quiet work kept eyes elsewhere.
 
 Ukai passed with a tally slate and a nod. Mori swept the bench steps and left Kaito the woodpile's kingdom. A goat tested the fence and thought better of it when the axe rose again. Midwinter on the land ran on small permissions.
 
@@ -46,7 +46,7 @@ Naruto crossed the lane with wet hair and a wrap that still smelled of north sno
 
 Kenzō held the rock, spear upright, right fist shut. Snow crusted the groove. The upward ring stayed a private weather under shut fingers. Kaito glanced once, filed that closed-fist shape, and carried water past without inventing a question about moons.
 
-On the porch Kirie's one-handed desk held the buyer tracing under a river stone. Three children still practiced empty circles on a slate gone gray with charcoal. Toma rewired a shutter cord with his boat-hook patience. Haruka sat with Hotaru and turned an empty cup. Ordinary strip engine under a pale sky.
+On the porch Kirie's one-handed desk held the buyer tracing under a river stone. Three children still practiced empty circles on a slate gone gray with charcoal. Toma rewired a shutter cord with the same care he gave boat hooks. Haruka sat with Hotaru and turned an empty cup. Ordinary strip engine under a pale sky.
 
 Kaito paused at the porch rail long enough to see Natsu's circle improve by a hook's width. Kirie's good hand tapped the south break twice. Mina scrubbed and redrew. Daichi already had the lean right. Kaito left them the lesson and kept his own sleeves down.
 
@@ -124,7 +124,7 @@ A great ledger lay open on a slab table cut from the same rise that had once hel
 
 A black hand rested on the current page.
 
-Tar fingers. Bone stayed hidden. A pale eye somewhere above the wrist's dark watched ink with a banker's patience for interest. The hand turned one leaf, then another, patient, almost gentle, hunting a column that had been promised by five stolen house pages and a buyer's mark no village would claim.
+Tar fingers. Bone stayed hidden. A pale eye somewhere above the wrist's dark watched ink like a banker watching interest. The hand turned one leaf, then another, unhurried, hunting a column that had been promised by five stolen house pages and a buyer's mark no village would claim.
 
 Names ran in brand script and in cleaner hands. Child tallies. Ferry windows. Duty marks. Gaps where sweeps had torn houses open and left wells empty. The hand did not hurry. Hurry belonged to people who aged.
 

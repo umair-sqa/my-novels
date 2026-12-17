@@ -8,7 +8,7 @@ Frost left the ruts by noon and came back early in the shade of the granary wall
 
 Sasuke walked Naruto past the last White post into the south road's quiet, linen wrap hanging from his fist, left eye still raw under a clean pad Karin had tied too tight on purpose. The right eye held faces again: Naruto's mouth already open, Kakashi a speck at the chalk far behind, Kenzō a fixed shape on the rock.
 
-"Talk," Naruto said. "You promised road. This is road. My patience died at breakfast."
+"Talk," Naruto said. "You promised road. This is road. Breakfast already used up my waiting."
 
 Sasuke stopped where the alder noise thinned and the wind carried strip talk away. He kept his voice flat.
 
@@ -38,7 +38,7 @@ Naruto dragged both palms down his face and left them there a breath. When they 
 
 "No."
 
-Naruto paced a short line in the ruts, turned, paced back. Dust rose and settled on his sandals. "If Homura hears 'alive under the moon' he writes a clause. If the villages hear it they reach for knives and treaties in the same hour. If the Count's leftover clerks hear it they sell the panic twice."
+Naruto paced a short line in the ruts, turned, paced back. Dust rose and settled on his sandals. "If Homura hears 'alive under the moon' he writes a clause. If the villages hear it they reach for knives and treaties in the same hour. If the Count's leftover clerks hear it they sell the rumor twice."
 
 "I know," Sasuke said.
 
@@ -54,7 +54,7 @@ They stood in the road's cold quiet until Naruto's shoulders eased. Then they wa
 
 ---
 
-Afternoon made the strip ordinary on purpose.
+Afternoon made the strip look like any other work day on purpose.
 
 Sasuke let Hinata change the pad. He named three faces at twenty paces and pretended the left smear was a weather problem. He watched Akane drill Whites along the fence and watched Haruka correct a stance by the sound of a heel. He kept his eyes off the moon's pale daytime ghost.
 
@@ -66,7 +66,7 @@ Okabe's pen paused. "I note the wall's opinion."
 
 Naruto laughed once, short. "Note mine too. Schedule is 'when the eyes stop leaking.'"
 
-A pair of Leaf messengers watered horses at the trough and spoke too loud about clause nine coming round again. One of them glanced at Kenzō's closed fist and looked away fast. Sasuke tracked the glance. Panic lived in small places: a messenger's eye, a clerk's margin, a rider who wrote vacancies that had failed to arrive.
+A pair of Leaf messengers watered horses at the trough and spoke too loud about clause nine coming round again. One of them glanced at Kenzō's closed fist and looked away fast. Sasuke tracked the glance. The flinch lived in small places: a messenger's eye, a clerk's margin, a rider who wrote vacancies that had failed to arrive.
 
 Near the wells a woman in a Sand cloak bought rice and paid with a coin that carried a buyer mark Kakashi had copied from a desert sheet. She smiled at the seller. The smile stopped short of the corners. Shun drifted past with his sensing soft and tipped Sasuke a look that meant wrong thread, quiet.
 
@@ -88,7 +88,7 @@ Naruto followed his gaze toward the trough, the messengers, the Sand cloak alrea
 
 "Then you see why the line stays here," Sasuke said, and tapped once under his own sternum.
 
-Ren crossed the chalk with a slate and reported headcount to Akane without looking at Sasuke. Hotaru cracked a seed on the porch rail and left the shell in a neat line. Haruka's empty cup turned once in her fingers. Ordinary strip engine. Expensive ordinary.
+Ren crossed the chalk with a slate and reported headcount to Akane without looking at Sasuke. Hotaru cracked a seed on the porch rail and left the shell in a neat line. Haruka's empty cup turned once in her fingers. Ordinary strip engine. Expensive engine.
 
 Sasuke named two more faces for Hinata when she passed with rinse water: Toma by the holding shed, Kirie on the porch with paper under her good hand. Sight held. The left pad stayed warm with old blood.
 
@@ -178,7 +178,7 @@ Naruto jerked a thumb at the long house, the clinic, the lane. "Small because th
 
 He cut himself off when Sasuke's look hit him. The yard had already made the point.
 
-Madara left the trough unexamined. "Villages panic. Advisors invent law. Count clerks sell fear. I have watched that pattern longer than either of you have owned names."
+Madara left the trough unexamined. "Villages shout for knives. Advisors invent law. Count clerks sell vacancies. I have watched that pattern longer than either of you have owned names."
 
 "Then you agree," Sasuke said.
 
@@ -188,11 +188,11 @@ Naruto's fists clenched. "She. You talk like you already own her face."
 
 "I know the weight," Madara said. "Face is a later problem."
 
-Wind moved dust across the stone's base. Kenzō's spear tip held true. Kakashi stayed at the chalk with his body between the lane and the talk, a dry wall with two ordinary eyes.
+Wind moved dust across the stone's base. Kenzō's spear tip held true. Kakashi stayed at the chalk with his body between the lane and the talk, a dry wall with two plain eyes.
 
 A goat complained near the granary and went quiet. Somewhere Okabe's pen scratched behind a shutter. The strip kept making small noises while three people held a country-sized secret in the open air.
 
-Sasuke kept his own eyes on Madara's open pair. Rinnegan calm. Husk quiet again under armor. A man who had walked off ice because a dream pulled and who still refused to hurry for anyone's nerves.
+Sasuke kept his own eyes on Madara's open pair. Rinnegan open and still. Husk quiet again under armor. A man who had walked off ice because a dream pulled and who still refused to hurry for anyone's shout.
 
 "You came for the husk," Sasuke said. "We were scenery."
 
@@ -202,7 +202,7 @@ Naruto made a rude noise. "Welcome speech needs work."
 
 Madara ignored him and looked at the darkening sky where the moon would rise again, thinner tonight, still overhead, still lying.
 
-Frost brightened in the ruts behind Madara's heels. Night settled on the chalk. Kenzō's closed fist stayed closed.
+Frost brightened in the ruts behind Madara's heels. Night settled on the chalk. Kenzō's fist stayed shut.
 
 Madara's voice stayed level, unhurried, final.
 

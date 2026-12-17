@@ -4,9 +4,9 @@
 
 ---
 
-Kirie sorted the Matron's papers on the bench-house table with one good hand.
+Kirie sorted the Matron's papers on the bench-house table with one working hand.
 
-The burned one stayed open on her coat. Fingers that would not close. Palm pale where black fire had eaten the hitch and left the flesh living. Toma held each sheet flat with both thumbs so the wind from the open shutter could not curl a corner before she read it.
+The other stayed open on her coat. Fingers that would not close. Palm pale where black fire had eaten the hitch and left the flesh living. Toma held each sheet flat with both thumbs so the wind from the open shutter could not curl a corner before she read it.
 
 Ink. Dust. Salt that never left paper once the Well had touched it.
 
@@ -14,7 +14,7 @@ Okabe had given them the box on the sixth and said the fifteenth wanted columns 
 
 "Again," she said.
 
-Toma slid the next page under her good fingers.
+Toma slid the next page under her working fingers.
 
 The hand on it was narrow, upright, every vertical cut too deep. Night rice tallies. Winter salt. A child's name struck through and rewritten as a number.
 
@@ -24,7 +24,7 @@ Toma's mouth flattened. He stacked the sheet in the pile she had marked for the 
 
 Outside, the strip went on with goats and ferry talk. Inside, history arrived as ink.
 
-She paused once to flex the burned fingers over the blotter. They moved a hair and stopped.
+She paused once to flex the open fingers over the blotter. They moved a hair and stopped.
 
 The missing hitch left a silence in the tendons that still surprised her when rain tapped the shutter. Toma watched the flex and said nothing. She put the hand back on her coat and reached for the next page.
 
@@ -40,7 +40,7 @@ Haruka's page from August sat alone under a clean weight so nobody's sleeve coul
 
 "Mika of the quay books," Kirie said without touching it yet. "She dotted her empties with a circle so small you needed lamp light. She taught me to hide a mistake inside a flourish."
 
-She took the page and set it under buyer packets. Her good thumb left no smear. The burned fingers twitched once and went still.
+She took the page and set it under buyer packets. Her thumb left no smear. The open fingers twitched once and went still.
 
 Mori passed the doorway, face that barely moved, and took in the piles without a speech. Ukai limped as far as the rail, counted stacks with his eyes, and left. Okabe returned at noon with fresh brushes and a cup of tea Kirie did not drink.
 
@@ -58,7 +58,7 @@ Naruto's grin went quieter. "You know all of them."
 
 "I grew up under their sleeves," Kirie said. "The ice taught the rest."
 
-He left the second rice ball on the blotter and went back toward the annex where linen still owned Sasuke's eyes. Kirie wiped crumbs with the side of her good hand and kept sorting.
+He left the second rice ball on the blotter and went back toward the annex where linen still owned Sasuke's eyes. Kirie wiped crumbs with the side of her palm and kept sorting.
 
 Akane stopped at the rail once with a list for the nine and glanced at the red cord. "Those go to the stone?"
 
@@ -80,7 +80,7 @@ She set the first sheet against the sill so the Matron could see the columns. To
 
 "Buyer decade, forty-first book. I filed it under Mist coast sales. Correct me if the shelf is wrong."
 
-The Matron's eyes moved without hurry. Cold hands folded in her lap. Kind voice, classroom pitch.
+The Matron's eyes moved without hurry. Cold hands folded in her lap. Mild voice, classroom pitch.
 
 "Coast sales sit behind winter ice. Never beside it. You were taught that at eleven. The shelf order keeps tide away from freeze so a clerk's eye does not confuse a drowned wage with a sealed jar."
 
@@ -102,7 +102,7 @@ Kirie moved it.
 
 Toma's thumbs stayed white on the next sheet's corners. A muscle jumped under his eye and settled. He had sat on this woman in snow once. He still held paper for her corrections because Kirie asked.
 
-Through the window the Matron watched the burned hand with clerk interest, measuring a broken seal.
+Through the window the Matron watched the open palm with clerk interest, measuring a broken seal.
 
 "Does it hear?" she asked.
 
@@ -128,13 +128,13 @@ Toma's breath went short. "Do we read those to the judges?"
 
 "We read what Okabe sets on the table," Kirie said. "I put them where a bench can find them without a speech."
 
-She stacked Emi's pages under the red cord with the Matron's doubles and kept her good fingers steady. Ice history sat in the grain of every sheet: frost that had crept into ink pots, salt that roughened a signature, a smear from a thumb that had counted lamp children before dawn.
+She stacked Emi's pages under the red cord with the Matron's doubles and kept her working fingers steady. Ice history sat in the grain of every sheet: frost that had crept into ink pots, salt that roughened a signature, a smear from a thumb that had counted lamp children before dawn.
 
 Kirie had walked those rooms. She could still smell chalk when the paper warmed under the lamp.
 
 Sakura passed once on her way to the annex and glanced at the piles. "If your hand swells, stop."
 
-"It is already stopped," Kirie said, lifting the burned fingers a fraction. "This one works."
+"It is already stopped," Kirie said, lifting the burned hand a fraction. "This one works."
 
 Sakura's mouth thinned. She left a clean cloth on the table and went on.
 
@@ -158,7 +158,7 @@ Toma's free hand hovered near her sleeve and stopped short of taking it. "Keep i
 
 Hinata came later with a list of marked folk who still woke humming in their sleep. Kirie set the list aside for Karin and did not mix clinic paper with house paper. Different shelves. Different blood.
 
-On the evening of the eleventh she made Toma read three buyer headers aloud while she checked the matching seals by touch. One seal cracked under her good thumb. She set that packet aside for Okabe with a note that the wax had been reheated once, maybe twice. Reheated wax meant a courier who had opened a page on the road and hoped nobody would know.
+On the evening of the eleventh she made Toma read three buyer headers aloud while she checked the matching seals by touch. One seal cracked under her thumb. She set that packet aside for Okabe with a note that the wax had been reheated once, maybe twice. Reheated wax meant a courier who had opened a page on the road and hoped nobody would know.
 
 "Judges notice wax," she said.
 
@@ -174,7 +174,7 @@ On the twelfth the Matron called her to the window alone.
 
 Toma had gone for water. Okabe was in the bench-house sanding a margin. Whites stood at the shed corners with spears and ordinary boredom.
 
-Kirie came with a single page in her good hand. Leaving the piles unsupervised still sat wrong in her shoulders.
+Kirie came with a single page in her working hand. Leaving the piles unsupervised still sat wrong in her shoulders.
 
 The Matron sat straight on the stool. Ankles still bound. Thumb clean. Eyes mild.
 
@@ -184,7 +184,7 @@ She let the word sit.
 
 "Leave the boat boy outside. Leave the Leaf noise in the lane. A teacher finishes a pupil where the class cannot hear."
 
-Kirie's good fingers tightened on the page until the paper edged into her skin. The burned hand stayed useless against her coat. Rain dripped from the shed eaves into a pale puddle that held the sky without comment.
+Kirie's fingers tightened on the page until the paper edged into her skin. The burned hand stayed useless against her coat. Rain dripped from the shed eaves into a pale puddle that held the sky without comment.
 
 "Why," Kirie said.
 
@@ -200,18 +200,20 @@ She thought of Sori's deep nibs and Mika's tiny empty circles and Emi's smiling 
 
 She thought of her own fourteen-year copy shaking under lamp oil. Ice. Stairs. Paper that outlived the rooms that made it.
 
-A private sum was another kind of column. She would walk into it with her eyes open and her good hand empty. The piles on the bench-house table would wait under their weights, dates up, names down, ready for the open stone.
+A private sum was another kind of column. She would walk into it with her eyes open and both palms empty of paper. The piles on the bench-house table would wait under their weights, dates up, names down, ready for the open stone.
 
 "I will come," Kirie said.
 
 The Matron's mouth tipped the smallest fraction, classroom exact.
 
-"Then go finish the piles," she said. "Weight on the date. Never on the name."
+"Weight on the date," she said. "Never on the name. And leave the boat boy outside."
 
-Kirie turned from the window. Toma was coming up the lane with the bucket, face tipped toward her as soon as he saw her alone at the bars. She lifted her good hand once to stop the question he had not asked yet.
+Kirie turned from the window. Toma was coming up the lane with the bucket, face tipped toward her as soon as he saw her alone at the bars. She lifted her palm once to stop the question he had not asked yet.
 
 Behind her the Matron's voice followed, soft chalk on slate.
 
 "Alone, house child. Before they sit."
 
-Kirie went to her.
+Whites worked the shed latch. The bar came free with a dry click.
+
+Toma's bucket stopped in the mud. Kirie did not look back at him. She stepped through the open door and let the latch seat behind her.
