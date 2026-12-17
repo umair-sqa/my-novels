@@ -4,7 +4,7 @@
 
 ---
 
-Slush took the skiff by the hull and held it, and Sasuke shoved the oar until the wood groaned and the boat tore free into the next pocket of black water.
+By midmorning on the ninth, slush took the skiff by the hull and held it, and Sasuke shoved the oar until the wood groaned and the boat tore free into the next pocket of black water.
 
 Ice beaded on the thwarts and stuck. The channel behind them still smelled of pitch and fish guts from Tōmi's quay. Ahead the ice plates rose in dirty shelves, and between them the sea went from water to something that only pretended to move.
 

@@ -176,7 +176,7 @@ They finished the last three fish in silence. Suzu's frost came harder than it n
 
 ---
 
-The lane up from the well held more of the same.
+Outside in the dark, the lane up from the well held more of the same.
 
 Hisame saw them as soon as her eyes adjusted: three cuts on the post by the clinic fence, three on the corner of the grain shed, three low on a door that belonged to a Rain family with a baby. The empty circle showed on two of them, chalk or grease, already half wiped by people who had flinched from touching it and touched it anyway.
 

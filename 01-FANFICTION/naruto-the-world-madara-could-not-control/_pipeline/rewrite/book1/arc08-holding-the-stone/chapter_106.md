@@ -32,7 +32,7 @@ A chunin at the tower took one look at the Hokage seal and waved him on without 
 
 ---
 
-The council hall held its usual cool and its usual polish.
+The council hall held its usual morning cool and its usual polish.
 
 Minato sat at the head. The hat rested on the stand beside him. Homura Mitokado sat at his right with a sheaf already open. Koharu on the left. Advisors in a curve. Shikamaru Nara filled a clerk's seat, brush ready, shoulders slack, mind already three steps into the paper.
 
