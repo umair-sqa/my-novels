@@ -1,5 +1,7 @@
 # Chapter 233: Hold Them
 
+*29 June, year twelve. Clear and hot from first light, the ditch dry along the land's south edge; the south road.*
+
 Akane gave Nanami the guard at first light on the twenty-ninth, in four words, standing in the long-house door with a wet cloth in her hand.
 
 "Take the ditch. Hold."
@@ -36,7 +38,7 @@ Under him the field had cracked.
 
 It was a thin crack, a hand wide, running out from the base of the stone in three directions. Nanami had walked along it the night before with a lantern. It was deep. When she held the lantern over it she could not see the bottom, and the air coming up out of it was warm and smelled of green sap.
 
-Nobody went near him. The Kage had come and stood at a distance and gone away again. Kakashi had sat down a little way off with a book he did not read. Naruto came and went, and every time he went close, Madara opened his eyes and said one word, *later*, and Naruto went away again.
+Nobody went near him. Kurotsuchi and Chōjūrō had come, stood at a distance, and gone away again. Kakashi had sat down a little way off with a book he did not read. Naruto came and went, and every time he went close, Madara opened his eyes and said one word, *later*, and Naruto went away again.
 
 The walkers wanted him. You could see it. Every face on that road was lifted and turned toward the stone, and every body leaned.
 
@@ -78,7 +80,7 @@ Then, around ten, the first post failed.
 
 It wasn't sudden. One of the four at the third post, a woman Nanami knew from the drill yard, simply folded forward onto her hands and stayed there, and the light from that post thinned and frayed, and then there was a gap in it ten paces wide.
 
-The walkers went through like water.
+The walkers poured straight through the gap.
 
 "Reds!" Nanami shouted, and ran.
 
@@ -88,7 +90,7 @@ They held it.
 
 That was what she remembered afterward. The shouting and the confusion went out of her head, and Daisuke's voice cracking high as he called the count. What stayed was that they held it.
 
-The Reds went into the gap shoulder to shoulder, spears turned flat across their chests, and leaned. Behind them the rope line leaned. The walkers leaned in, with all the weight of their bodies and none of their minds, and for a long terrible moment the whole line bowed in toward the field.
+The Reds went into the gap shoulder to shoulder, spears turned flat across their chests, and leaned. Behind them the rope line leaned. The walkers leaned in, with all the weight of their bodies and none of their minds, and for a long heavy moment the whole line bowed in toward the field, boots sliding in the dirt.
 
 Then a second post of Purples came running down the ditch from the reserve, and knelt, and put their hands down. The light came back. The gap closed.
 
@@ -150,7 +152,7 @@ It got dark. The Enjin held, mostly. The Purples worked in shifts now, two posts
 
 Nanami walked the line with Daisuke at her heel. She had stopped feeling her feet at some point in the afternoon and saw no reason to start again now.
 
-At the bridge Kaito was sitting down at last, with his back against the rail and his fence still up, and Masu had her arm round his shoulders. His bone had grown thick and gray-white over the hours, like old ice. He watched the walkers on the far side of it with the same face he had worn since morning, very tired and very calm.
+At the bridge Kaito was sitting down at last, with his back against the rail and his fence still up, and Masu had her arm round his shoulders. His bone had grown thick and gray-white over the hours, like old ice. He watched the walkers on the far side of it with the same face he had worn since morning, gray-faced, breathing slow and steady.
 
 "All right?" Nanami asked.
 

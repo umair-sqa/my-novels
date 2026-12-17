@@ -20,7 +20,7 @@ Akane counted the plates. Eleven.
 
 "This is it," she said.
 
-Behind her she heard the column come in: boots, lamps, the clink of the Stone picks, Kurogane's low voice placing his samurai at the door. Chōjūrō's seal masters had caught them up at the second fall, two days back, and they came in now with their boxes on poles and set them down along the curve of the wall and began, without a word, to unpack brushes.
+Behind her she heard the column come in: boots, lamps, the clink of the Stone picks, Kurogane's low voice placing his samurai at the door. Chōjūrō and his seal masters had caught them up at the second fall, two days back, and they came in now with their boxes on poles and set them down along the curve of the wall and began, without a word, to unpack brushes.
 
 Sasuke came and stood beside her. He had the cloth off his left eye. In the lamplight both his eyes were the same dark gray.
 
@@ -60,7 +60,7 @@ Akane had drilled it every night for a month on the long-house well. It was only
 
 Two lines of rope down the shaft, one on each side of the ladder, anchored at the top to Kurotsuchi's iron bars driven into the stone. A short line from each climber's belt to the rope, with a hook. Hook, climb eleven rungs, unhook, rehook below the next bolt. Climb eleven. Rest. Three groups of three, and then two.
 
-They did it now in the lamplight, quietly, checking each other's knots without being told. Nanami's hands shook a little on her hook and she held them under her arms for a count of ten until they stopped. Goro, the big White who had come along to carry rope, stood over the hole and stared down it, and his lips moved.
+They did it now in the lamplight, quietly, checking each other's knots without being told. Nanami's hands shook a little on her hook and she held them under her arms for a count of ten until they stopped. Goro, the big Red who had come along to carry rope, stood over the hole and stared down it, and his lips moved.
 
 Shun stood alone by the curve of the wall, away from the others, with his eyes shut.
 
@@ -68,7 +68,7 @@ Akane went to him.
 
 "How many?" she said.
 
-He opened his eyes. He was a thin boy, younger than her, with a sensor's way of holding his head a little on one side as if he were listening to music in another room.
+He opened his eyes. He was a thin boy, younger than her, with a sensor's way of tilting his head to one side, ear turned toward the dark.
 
 "Two," he said. "At the bottom. A long way down." He swallowed. "Three."
 
@@ -170,7 +170,7 @@ The chain started again. Akane closed her eyes, which made no difference at all,
 
 At two hundred and fifty the air changed.
 
-It got wetter. Warmer. She could hear water now, below her, far off: not running, but moving, a slow lapping, like a lake at night against a jetty. And under it, almost too low to hear, a sound she felt more in the rails than with her ears. A long, slow pull. A pause. Then a slow push.
+It got wetter. Warmer. She could hear water now, below her, far off: not running, but moving, a slow lapping against stone walls in the dark. And under it, almost too low to hear, a sound she felt more in the rails than with her ears. A long, slow pull. A pause. Then a slow push.
 
 *Like breathing,* Sasuke had said.
 
@@ -194,7 +194,7 @@ And the rail under her right hand tapped.
 
 She froze.
 
-It came again. A tap. Small and hard, as if someone far below had struck the iron with something narrow. A stick, or the end of a cane.
+It came again. A tap. Small and hard, the clear ring of metal on iron from far below. A stick, or the end of a cane.
 
 Tap.
 

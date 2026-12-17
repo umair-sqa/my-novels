@@ -32,13 +32,13 @@ It went straight. That was the first thing. It went straight into the mountain f
 
 The ceiling was low enough that Kurogane's samurai had to duck, and the walls were smooth and close and wet, and the air smelled of iron and old water. Every few hundred paces there was a halt, a small square room with a bench cut into the wall, and then the road turned, sharp as a folded page, and went on straight again.
 
-Naruto walked near the front with a lamp. Behind him the column stretched back into the dark: lamps, and the scrape of boots, and the clink of the Reds' hooks on their belts, and Stone voices arguing cheerfully about a seam of copper.
+Naruto walked near the front with a lamp. Behind him the column stretched back into the dark: lamps, and the scrape of boots, and the clink of the Reds' hooks on their belts, and Stone voices trading loud bets about a seam of copper.
 
 *It's a cage,* said Kurama, somewhere behind his ribs. *A long thin cage.*
 
 *It's a road.*
 
-*Roads have sky.* The fox shifted, irritable. *I don't like it. I didn't like the moon either. You keep taking me places with no sky.*
+*Roads have sky.* The fox shifted, ears flattening back. *I don't like it. I didn't like the moon either. You keep taking me places with no sky.*
 
 *You can sleep if you want.*
 
@@ -68,7 +68,7 @@ Kurotsuchi went up the slope on her hands and knees and put her ear to the stone
 
 "Make forty."
 
-He made forty. They filled the road behind him, elbow to elbow, every one of them already grinning and rolling up a sleeve, and Kurotsuchi walked down the line of them with her hands on her hips like a sergeant, and then she put them to work.
+He made forty. They filled the road behind him, elbow to elbow, every one of them rolling up a sleeve, bright-eyed, and Kurotsuchi walked down the line of them with her hands on her hips, squinting along their shoulders, and then she put them to work.
 
 ---
 
@@ -126,7 +126,7 @@ Sasuke put the cloth back on. "I'm not."
 
 The second fall was smaller and took less than half a day. By evening on the twenty-third they were past it, and the road went on, straight and wet and patient, north.
 
-They slept in shifts at the halts. Kurogane posted his samurai at both ends of every halt as if they were in open country. The Rain envoy's three walked ahead of the column in turns, tapping the walls with short rods and listening. Akane walked the Reds through the count every few hours, up and down the walls of the halts with their eyes shut.
+They slept in shifts at the halts. Kurogane posted his samurai at both ends of every halt, spears grounded, faces turned outward. The Rain envoy's three walked ahead of the column in turns, tapping the walls with short rods and listening. Akane walked the Reds through the count every few hours, up and down the walls of the halts with their eyes shut.
 
 *Three. Rest. Three.*
 
@@ -140,7 +140,7 @@ Naruto lay on his back on the bench of the twelfth halt with his arms behind his
 
 "In the long-house well there's a cracked one." She ran her thumb along the cane. "He fell off it, in March."
 
-Naruto turned his head on the bench to watch her. She had Haruka's long jaw and Haruka's way of sitting very still. She held the fork in her right hand, loosely, as she always did, as if she had forgotten she was holding it.
+Naruto turned his head on the bench to watch her. She had Haruka's long jaw and Haruka's way of sitting very still. She held the fork in her right hand, loosely, thumb resting easy on the worn shaft.
 
 "She's all right," Naruto said.
 
@@ -190,7 +190,7 @@ The halt was very quiet.
 
 He went back alone. It was faster alone. Sage Mode settled over him at the mouth of the shaft as the daylight hit his face, and the whole mountain opened up around him: the pines, the birds, the slag, the long thread of the north road winding down the valley toward the land.
 
-Somewhere far off a mule. A hawk. Kurotsuchi's two at the shaft, bored and stamping. A fox in a hole under a root, which Kurama sniffed at and ignored. Nobody on the road at all, as far down as he could feel.
+Somewhere far off a mule. A hawk. Kurotsuchi's two at the shaft, shifting from foot to foot and tossing pebbles down the slag. A fox in a hole under a root, which Kurama sniffed at and ignored. Nobody on the road at all, as far down as he could feel.
 
 He ran down the road a mile, two, three, feeling ahead.
 

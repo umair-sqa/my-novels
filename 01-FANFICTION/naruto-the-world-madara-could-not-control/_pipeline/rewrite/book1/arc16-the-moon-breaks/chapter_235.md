@@ -1,5 +1,7 @@
 # Chapter 235: Madara Holds
 
+*30 June to 1 July, year twelve. A hot day and a short warm night; the god tree on the south field.*
+
 Naruto had a farmer by the collar and a root by the throat when the light went backward.
 
 He was on his knees in the churned barley sixty paces from the trunk, one clone hauling the farmer clear and Naruto himself with both hands round a root as thick as his wrist, pulling it up out of the dirt like a rope out of a well. It fought him. It was warm, and it pulsed, and inside it, running toward the tree, was a thread of gold.
@@ -76,7 +78,7 @@ Madara kept his head down when Naruto stopped beside him.
 
 He felt Kurama go still.
 
-It was a strange stillness, heavy and very old. Naruto had felt it once or twice before, in the war, and once on the night Obito died, and he had never liked it. Under his palm Madara's back was wet with sweat and hot as a stove and trembling, all of it, every muscle.
+It was a strange stillness, heavy and very old. Naruto had felt it once or twice before, in the war, and once on the night Obito died, and he had never liked it. Under his palm Madara's back was wet with sweat burning hot under the damp cloth, every muscle jumping beneath the skin.
 
 *I know whose back that is,* said Kurama.
 
@@ -106,7 +108,7 @@ And the chakra came.
 
 ---
 
-It came up out of Naruto's belly hot and gold and red, as it had come in the war, a river of it. It ran down his arm and out of his palm and into Madara's back, and Madara gasped as if cold water had been poured over his head. His knees straightened. The shaking in his arms eased. The rings in his eyes turned faster.
+It came up out of Naruto's belly hot and gold and red, as it had come in the war, a river of it. It ran down his arm and out of his palm and into Madara's back, and Madara sucked in a sharp breath, spine snapping straight. His knees straightened. The shaking in his arms eased. The rings in his eyes turned faster.
 
 The gold on the trunk went down, to the very bottom. Out into the roots, and out of the roots into the walkers, and for a moment Naruto could feel all of them, every one, thousands of small far lights out on the field and on the roads beyond it, each one being given back a little of what had been taken.
 
@@ -124,7 +126,7 @@ Kurama said nothing to that at all, which was, Naruto thought, about as close as
 
 Okabe came out at noon with the register.
 
-He walked across the churned field between the roots with great care, stepping over each one, and stopped at the edge of the light with the book open and a brush ready, as if a tree from the moon were simply one more thing that needed to be written down. Naruto supposed, to Okabe, it was.
+He walked across the churned field between the roots with great care, stepping over each one, and stopped at the edge of the light with the book open and a brush ready, at the same steady pace he brought to the barley tally. Naruto supposed, to Okabe, it was.
 
 "I need the count from the inside," Okabe said. "Who has been touched. Who has been given back."
 
@@ -138,7 +140,7 @@ Okabe's brush stopped. He looked at Naruto over his spectacles, and then, for a 
 
 Then he wrote, in his neat square hand, a line Naruto could read upside down: *The Nine-Tails, by his own request, gave his chakra to Madara Uchiha at the tree, 30 June.*
 
-*Good,* said Kurama, and sounded, for the first time all day, almost pleased.
+*Good,* said Kurama, and let out a low, dry huff deep behind Naruto's ribs.
 
 ---
 
@@ -156,7 +158,7 @@ He had Sakura's dressings on both eyes now and his sword unslung and planted poi
 
 "They're mine to ruin."
 
-Madara breathed out through his nose, something close to amusement in it.
+Madara breathed out through his nose, the corner of his mouth lifting once.
 
 Akane came at sunset. She stood at the edge of the circle, the iron fork at her hip and Haruka's cane in her fist, and watched Madara for a long while in silence. Her face was scraped and swollen and set like stone.
 
@@ -204,7 +206,7 @@ Madara breathed in, and out. Over their heads the seam in the bud had widened in
 
 "Why?"
 
-"Because I can hold it from drinking. I cannot hold it from growing." He lifted his head, at last, and looked up past his own hands at the opening bud. Naruto saw his face in its light, gray and gaunt and very calm. "Whatever is coming down to it, it is nearly here. And I want her under the earth, where she can rest, before it gets here."
+"Because I can hold it from drinking. I cannot hold it from growing." He lifted his head, at last, and looked up past his own hands at the opening bud. Naruto saw his face in its light, gray and gaunt, jaw loose, eyes steady. "Whatever is coming down to it, it is nearly here. And I want her under the earth, where she can rest, before it gets here."
 
 He closed his eyes.
 

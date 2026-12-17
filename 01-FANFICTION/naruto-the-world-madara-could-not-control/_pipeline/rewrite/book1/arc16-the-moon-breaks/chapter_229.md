@@ -24,9 +24,9 @@ The room went still.
 
 ---
 
-Another rung came down. Then a bolt, spinning. A crack ran across the wall above the ladder's foot, very fast, with a sound like ice.
+Another rung came down. Then a bolt, spinning. A crack split fast across the wall above the ladder's foot with a sharp, dry snap.
 
-"There's a way," said Haruka. She said it calmly, as she had said the count. "The seal is a pattern in the iron. The rails are part of it, top to bottom. The breath ran up them just now and set it off. The next breath can run up them and set it the other way. Slow it. Hold the top while you climb."
+"There's a way," said Haruka. Her voice stayed flat and even, the tone she used for the count. "The seal is a pattern in the iron. The rails are part of it, top to bottom. The breath ran up them just now and set it off. The next breath can run up them and set it the other way. Slow it. Hold the top while you climb."
 
 "The next breath's a month off," said Sasuke.
 

@@ -1,5 +1,7 @@
 # Chapter 234: The Tree
 
+*30 June, year twelve. From midnight to the next noon, warm and windless; the field at the border stone.*
+
 At midnight every walker on the south road said it at once.
 
 Kakashi was at the bench-house when the runner came. He had been reading again, by a lamp turned low, the narrow ledger with the Root issue numbers in it, and he had read the same line in the margin four times without taking it in. When the door banged he shut the book on his thumb.
@@ -34,7 +36,7 @@ He opened his eyes when Kakashi stopped in front of him. Both of them ringed, bo
 
 "I heard."
 
-Madara breathed out through his nose, slowly. Something under his ribs moved with it. Kakashi saw the cloth of his shirt shift over his stomach as though a hand had pressed it from inside.
+Madara breathed out through his nose, slowly. Something under his ribs moved with it. Kakashi saw the cloth of his shirt shift over his stomach pushed outward from beneath his ribs.
 
 "Clear the field," Madara said. "Two hundred paces from me, all round. Every rope, every fire. Everyone." He paused. "When it comes it will come fast, and it will come for them first."
 
@@ -116,7 +118,7 @@ Branches broke out of it near the top and spread, bare, pale, reaching. Somethin
 
 And under them, all around, the roots.
 
-He felt them before he saw them. The ground under his sandals shivered and lifted, and a ridge ran away from him through the soil, fast, toward the rope line. Then another. Dozens. Hundreds. They came out from the base of the trunk in every direction like cracks running through ice, and the field heaved over them, and they were going for the walkers.
+He felt them before he saw them. The ground under his sandals shivered and lifted, and a ridge ran away from him through the soil, fast, toward the rope line. Then another. Dozens. Hundreds. They came out from the base of the trunk in every direction, splitting the barley wide, and the field heaved over them, and they were going for the walkers.
 
 "Back!" Kakashi shouted, and the whole line shouted it with him, and nobody could go back, because the walkers would not.
 
@@ -134,7 +136,7 @@ And behind the blood, the rings came back.
 
 They came slowly. One, faint, pale purple through the red, and then the next, and then the tomoe, dark and sharp, turning.
 
-Sasuke straightened up. He was breathing like a man who had just run a long way uphill. He lifted his head and looked out across the heaving field with both eyes open and blood running from both, and Kakashi saw his pupils move, fast, side to side, following things under the earth that nobody else could see.
+Sasuke straightened up. He was shoulders pumping, drawing air deep through his teeth. He lifted his head and looked out across the heaving field with both eyes open and blood running from both, and Kakashi saw his pupils move, fast, side to side, following things under the earth that nobody else could see.
 
 He knew, then, what Sasuke saw. Every root. Every thread.
 
@@ -150,7 +152,7 @@ What happened next Kakashi saw in pieces.
 
 He saw Naruto break into a hundred of himself, and then a thousand, gold-edged, and go out across the field in a wave.
 
-He saw Sasuke's hand move and a root under the north rope part like a cut cord, and the man it had reached for yanked back into the arms of a clone. He saw Sasuke point, and point, and point, and each time somewhere out in the field a root was cut and a clone had someone by the collar and was dragging them back.
+He saw Sasuke's hand move and a root under the north rope snap apart and curl back, and the man it had reached for yanked back into the arms of a clone. He saw Sasuke point, and point, and point, and each time somewhere out in the field a root was cut and a clone had someone by the collar and was dragging them back.
 
 He saw Kaito, on his knees by the bridge, drive both arms into the ground up to the shoulder and grow bone downward, a white wall under the earth, and the roots that hit it turn aside.
 
@@ -172,7 +174,7 @@ Then he thought nothing, because the tree began to glow.
 
 ---
 
-It started at the roots and ran up. A soft gold light under the gray skin of the trunk, rising, pulsing slow, like breathing. Everywhere a root had touched someone, Kakashi could see the light gathered there, small and bright, and drawn back along the root toward the trunk.
+It started at the roots and ran up. A soft gold light under the gray skin of the trunk, rising in slow, even pulses. Everywhere a root had touched someone, Kakashi could see the light gathered there, small and bright, and drawn back along the root toward the trunk.
 
 The bud at the top stirred.
 

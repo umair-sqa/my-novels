@@ -1,6 +1,6 @@
 # Chapter 223: Root's Paper
 
-*22 June, year twelve. A hot white afternoon and a short night, the column a day gone up road nine; the bench-house in Kōgetsu.*
+*22 June, year twelve. A hot white afternoon and a short night, the column gone north since morning; the bench-house in Kōgetsu.*
 
 ---
 
@@ -68,7 +68,7 @@ He turned the page, and the next, and the next. It went on for a long way. The n
 
 "Yes."
 
-"Some of them were ours." Her voice had gone very quiet. "Hotaru. Her eyes. Okabe has her down in the register as Root issue. I always thought that meant something else."
+"Some of them were ours." Her voice dropped to a whisper. "Hotaru. Her eyes. Okabe has her down in the register as Root issue. I always thought that meant something else."
 
 Kakashi said nothing. No word of his would change the page. He took the book from her, gently, and she let him.
 
@@ -78,7 +78,7 @@ He read it that night by lamp.
 
 The bench-house had a back room with a cot in it for whoever kept the night watch on the register, and Kakashi took the night watch, because Kaito slept two doors down in the long-house with Masu across his threshold, and from the bench-house window Kakashi could see both doors.
 
-Outside, the land was very quiet. The column's fires were a day's march north by now, somewhere up road nine in the dark, and the moon over the cold store was thin and late, four nights short of its turn. He had stopped looking at it much since June. So had everyone on the land.
+Outside, the land was very quiet. The column's lamps were half a day north by now, deep under road nine in the dark, and the moon over the cold store was thin and late, four nights short of its turn. He had stopped looking at it much since June. So had everyone on the land.
 
 He sat on the cot with the lamp on the floor and the book on his knee, and read every line.
 
@@ -110,7 +110,7 @@ He found he had his hand over his left eye. Naruto's eye, now. Plain and dark, a
 
 He took the hand away and turned the page.
 
-The second hand went on. It grew more and more impatient. Beside the crosses it wrote short, rude things. *Wrong.* *Again wrong.* *You are putting a house on a man who has no floor.* And then, near the end of the book, beside a run of five crosses in a row, a longer note, written small to fit:
+The second hand went on. Its strokes grew sharper, slanting hard into the margin, blotting on the downstrokes. Beside the crosses it wrote short, rude things. *Wrong.* *Again wrong.* *You are putting a house on a man who has no floor.* And then, near the end of the book, beside a run of five crosses in a row, a longer note, written small to fit:
 
 *The graft is the error. An eye cannot be given. It has to be grown from the inside, from the person's own channels, opened slowly. Then it would be theirs, and they could shut it. Nobody here will try it. They want eyes by spring.*
 
@@ -140,7 +140,7 @@ It was not a thing to say yet. It was barely a thing to think. He would turn it 
 
 Daichi came to the bench-house a little after midnight.
 
-Kakashi heard him on the step before he knocked. He knocked anyway, softly, two knuckles, as if he were afraid of waking the register.
+Kakashi heard him on the step before he knocked. He knocked anyway, softly, two knuckles, light enough that the frame barely ticked.
 
 Kakashi opened the door. Daichi stood on the step in his work clothes with both of Masu's guards buckled on and a pack on his back. The test cuff on his left wrist caught the lamplight. His face was set.
 

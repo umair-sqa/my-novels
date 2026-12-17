@@ -1,5 +1,7 @@
 # Chapter 236: The Register
 
+*1 July, year twelve. Gray light before sunrise, then clear; the grassy rise above the long-house.*
+
 They dug the grave on the slope above the long-house, where the grass was long and the ground sloped down toward the well yard, and from the top of it you could see the whole land.
 
 Okabe had chosen the place himself, at Akane's asking, because he knew the ground. He knew where the old irrigation channel ran under the north lane and where the clay was too heavy for a spade and where, two summers ago, Masu's boys had hit rock putting in the cold-store footings. The rise was good soil, dark and loose. It had been barley once. Nobody had planted it this year.
@@ -88,7 +90,7 @@ Then he drew a single line under her entry, from margin to margin, straight. Tha
 
 He closed the book.
 
-Akane let out a breath. Her shoulders came down, slowly, an inch, and then another. She knelt at the grave's edge and laid the cane down on the grass beside it, not in it, and with both hands lifted the edge of the gray cloth and drew it up gently over her mother's face.
+Akane let out a breath. Her shoulders came down, slowly, an inch, and then another. She knelt at the grave's edge and laid the cane down on the long grass at the rim of the earth, and with both hands lifted the edge of the gray cloth and drew it up gently over her mother's face.
 
 ---
 
@@ -96,7 +98,7 @@ They lowered her on ropes. Kenzō and Goro and Daisuke and Ren, and the ropes ra
 
 Daichi stepped forward then. Nobody had told him to. He went to the edge of the grave with his left arm held against his chest and stood looking down, and Okabe saw his lips move.
 
-"Sayo's boy," Daichi said, very quietly. "She called me that. In the dark." He swallowed. "Thank you."
+"Sayo's boy," Daichi said, barely loud enough to reach Okabe. "She called me that. In the dark." He swallowed. "Thank you."
 
 He bent, awkward with the one hand, and picked up a fistful of the dark earth and let it fall.
 
@@ -146,7 +148,7 @@ They were running up the trunk. Thin and gold and very fine, shaping themselves 
 
 Kirie's lips moved. Her burned hand had come up to her chest and was pressed flat there.
 
-"It's her script," she said, under her breath. "The old one. The one on the brands." She read, and her face went very still. "It's one word. Over and over. All the way up."
+"It's her script," she said, under her breath. "The old one. The one on the brands." She read, and the muscles in her jaw locked. "It's one word. Over and over. All the way up."
 
 "What word?" said Okabe.
 

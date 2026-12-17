@@ -1,5 +1,7 @@
 # Chapter 231: The Walking
 
+*26 to 28 June, year twelve. Hot, still days and short nights; the bench-house floor, the roads, and the border stone where the south road crosses the ditch.*
+
 By noon on the twenty-sixth Okabe had given up on the desk and moved the register to the floor.
 
 There was more room on the floor.
@@ -40,7 +42,7 @@ The runners kept coming.
 
 They came from the border posts and from Darui's relay at the crossroads, and by afternoon from farther off: from the coast road, from the passes, from the river towns in the south. Some came with paper. Some came with nothing and said it aloud, gasping, and Natsu wrote it on the slate and Okabe copied it into the register in ink.
 
-"Kumo," Natsu read, as the light went yellow. "From the Raikage's office. Brief." He turned the paper over. "That's all of it. Brief."
+"Kumo," Natsu read, as the light went yellow. "From Darui. Brief." He turned the paper over. "That's all of it. Brief."
 
 "Read it."
 
@@ -52,7 +54,7 @@ Okabe wrote *Kumo, 400, cliff stair, academy* and paused with the brush lifted.
 
 "I know who it is," said Okabe. He wrote *D.* in the margin anyway.
 
-Iwa's came at dusk, in a hand Okabe had seen before on treaty paper, cramped and angry and pressing so hard the brush had torn the sheet in two places.
+Iwa's came at dusk, in a hand Okabe had seen before on treaty paper, cramped and jagged, pressing so hard the brush had torn the sheet in two places.
 
 *To the bench at the border stone. I am too old for this.*
 
@@ -72,7 +74,7 @@ The total went down the right-hand column in pencil, because it changed too fast
 
 The near ones, the ones from the farm towns inside a day's walk, had begun to come in over the south ditch and across the plowed strips toward the border stone, where they piled up against nothing at all and stood.
 
-That was what frightened the Whites most, Okabe thought. The ones held at the bone fence were held by something.
+That was what kept the Whites gripping their spear shafts until their knuckles bleached, Okabe thought. The ones held at the bone fence were held by something.
 
 The ones at the stone stopped on their own, in a long ragged crescent around it, as if the stone were the edge of a cliff only they could see. Then they stood there with their feet still going, wearing a slow groove into the barley.
 
@@ -96,7 +98,7 @@ The sound reached Okabe first. A crack in the air over the drill yard, like a sh
 
 He put the brush down across the inkstone and went out onto the bench-house steps with the register under his arm, out of habit, because he did not know how to go anywhere without it.
 
-Sasuke's gate stood open in the center of the drill yard, a ragged dark oval with the pines of Kōzan behind it and snow on the ground there. People were coming through it in a slow line.
+Sasuke's gate stood open in the center of the drill yard, a ragged dark oval with the pines of Kōzan behind it and pale slag gravel on the ground there. People were coming through it in a slow line.
 
 Kurogane's samurai first, filthy, some of them carrying others. Then Kurotsuchi with her sleeves burned away to the elbow. Then the seal masters from Mist in their gray, walking with great care. They had gone two days without sleep, and it showed in every step.
 
@@ -170,7 +172,7 @@ Every few paces a walker stood with someone at their elbow. A woman with a pot o
 
 Okabe walked the crescent slowly, counting. When he got to the end he stopped beside the border stone itself and stood there, catching his breath, with his spectacles fogged and his hands cold.
 
-The stone was gray and old and cut square at the top, and the frost on it was just beginning to go pink in the east.
+The stone was gray and old and cut square at the top, and the dew on it was just beginning to go pink in the east.
 
 A crow landed on it.
 

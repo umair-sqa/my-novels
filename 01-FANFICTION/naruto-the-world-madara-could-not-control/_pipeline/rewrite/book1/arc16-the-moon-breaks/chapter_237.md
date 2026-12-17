@@ -1,5 +1,7 @@
 # Chapter 237: Down the Thread
 
+*2 July, year twelve. A warm night with no moon to speak of; the long-house well, then the south field.*
+
 Hotaru went back to the stool on the second night because she did not know where else to sit.
 
 Nobody stopped her. Ren saw her go out after supper and started to say something. Then he went back to drying the bowls. Akane was asleep for the first time in a week, face down across her bed in her boots with the cane on the floor beside her, and Hotaru stepped over the cane on her way out and left her sleeping.
@@ -20,11 +22,11 @@ The long-house yard was quiet. Most of the land was asleep, or trying to be. The
 
 Hotaru could see it from here, over the long-house roof. Everybody could. It was the tallest thing anybody had ever seen. In the dark it glowed a steady soft gold from root to crown, and the light lay over the whole land, faint, so that the yard had shadows in it at midnight.
 
-High at the top, the bud had opened almost wide. It looked like a great pale flower with its petals curled back. In the middle of it there was something round and bright, that she could not quite see.
+High at the top, the bud had opened almost wide. Its great pale petals stood curled back against the stars. In the middle of it there was something round and bright, that she could not quite see.
 
 Kirie said the bark was writing *home*.
 
-Hotaru turned the word over, unsure what to make of it. She thought about it for a while, sitting on the stool. Her mother had used to say the word in a particular voice, very plain, when they came in from the yard at night, *home*, as someone else might say *there*, to mark that a count was finished. Hotaru had not thought about that in years.
+Hotaru turned the word over, brows knit together. She thought about it for a while, sitting on the stool. Her mother had used to say the word in a particular voice, very plain, when they came in from the yard at night, *home*, as someone else might say *there*, to mark that a count was finished. Hotaru had not thought about that in years.
 
 She put her chin on her knees.
 
@@ -108,7 +110,7 @@ But Ren took her arm and pulled her up and said, "Come on, you'll see it better 
 
 The tree went up in front of them into the dark, gold and enormous. Up close she could hear it. A low hum, under the ground, in her feet.
 
-At its base Madara still stood with his hands on the trunk. He looked like a statue someone had carved there. Naruto stood behind him with one hand flat between his shoulders, and both of them were lit gold from the front, and neither of them moved.
+At its base Madara still stood with his hands on the trunk. He stood fixed to the roots, motionless, chin tipped up. Naruto stood behind him with one hand flat between his shoulders, and both of them were lit gold from the front, and neither of them moved.
 
 Sasuke stood beside them with the dressings off his eyes, his head tipped back. Both eyes open. Both bleeding. He was looking at the thread.
 
@@ -164,7 +166,7 @@ At the base of the trunk Madara made a sound, low. His hands had slipped an inch
 
 The beads kept coming. Sixty. Seventy. Bigger now, the last of them as large as a fist, bright as a lamp, and the silver thread had begun to thicken behind them, to hum, to give off a light of its own.
 
-"Ninety," said Hotaru. Her voice had gone very small. "Ninety-one. That's the last one."
+"Ninety," said Hotaru. Her voice dropped to a thin whisper. "Ninety-one. That's the last one."
 
 It was. She could see the end of it, far up near the moon, where the thread went thin again and empty behind it. One last bead. The biggest. Coming down.
 

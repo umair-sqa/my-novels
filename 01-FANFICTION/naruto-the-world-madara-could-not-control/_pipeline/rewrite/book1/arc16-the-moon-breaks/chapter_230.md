@@ -14,7 +14,7 @@ It had been dark since March. Masu's cuff had held it dark every day since March
 
 It was pulling.
 
-That was the worst of it. Worse than the heat. It was the pull, a long slow drag in the bones of his hand and up his arm, as if someone had tied a cord to the brand and was walking away with the other end. It pulled south. He knew it was south without thinking about it, as surely as he knew which way was down.
+That was the worst of it. Worse than the heat. It was the pull, a long slow drag in the bones of his hand and up his arm, as if someone had tied a cord to the brand and was walking away with the other end. It pulled south. He knew it was south without thinking about it, in the same instant he felt the heat.
 
 He counted. He did it as Haruka had taught the drill line, three and rest, and on the third three he got his breath back.
 
@@ -42,7 +42,7 @@ Kenzō stood on his step with the brand burning under his cuff and watched them 
 
 He ran.
 
-The drill yard was half full when he got there. Whites, mostly, with their spears, and some of the older Reds who had stayed behind, and Karin in her apron with her glasses crooked, and Kakashi at the center of it all, hands loose at his sides, perfectly calm, giving orders in a quiet voice that carried.
+The drill yard was half full when he got there. Whites, mostly, with their spears, and some of the older Reds who had stayed behind, and Karin in her apron with her glasses crooked, and Kakashi at the center of it all, hands loose at his sides, shoulders level, giving orders in a low voice that carried.
 
 "Don't hurt them," Kakashi was saying. "Don't cut anything. Rope, hands, bodies. Stand in front of them, take their arms, walk them back. If they won't walk back, sit them down. If they won't sit, sit on them." He saw Kenzō. His eye went to Kenzō's cuff. "Holding?"
 
@@ -114,7 +114,7 @@ The burn scar on her hand was glowing. Faint, red, along the old lines, as if th
 
 "Kirie."
 
-"I know." Her voice shook. "It's the hand. It's where they branded me before the fire. I thought there wasn't enough left of it to pull." She laughed, a small terrible sound. "There is."
+"I know." Her voice shook. "It's the hand. It's where they branded me before the fire. I thought there wasn't enough left of it to pull." She laughed, a small, cracked gasp in her throat. "There is."
 
 "Do you want to sit down?"
 
@@ -182,6 +182,6 @@ Kenzō stood very still.
 
 "How many?" he said.
 
-Okabe looked down at his papers, as if they might have changed.
+Okabe looked down at his papers, rubbing his thumb across the corner.
 
 "Eleven thousand on our own roads," he said. "That we know of. Since the bells." He folded the paper, very carefully, along its old creases. "And they're still coming."

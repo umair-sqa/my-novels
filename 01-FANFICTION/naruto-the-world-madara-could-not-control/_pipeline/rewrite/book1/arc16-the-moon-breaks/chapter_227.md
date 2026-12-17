@@ -22,9 +22,9 @@ Beside her, in the dark, the will sat.
 
 ---
 
-She had never seen it. She could see very little of anything now. Light, a little, at the edges. Shapes, if they were close and bright. In this room there was no light at all, and so she knew the will as she knew the stone, by sound and by cold.
+She had never seen it. Her eyes had given her nothing for years, neither light nor shapes, and she had long since stopped expecting them to try. She knew the will as she knew the stone, by sound and by cold.
 
-It made no sound when it was still. It was a hole in the room. It sat on the stone ledge to her right, a pace away, and cold came off it like the breath of a cellar door, and sometimes, when it was thinking, the water round its feet went perfectly flat.
+It made no sound when it was still. It was a hole in the room. It sat on the stone ledge to her right, a pace away, and cold came off it, heavy and damp from the wet stone, and sometimes, when it was thinking, the water round its feet went perfectly flat.
 
 It had gone away for a while tonight. She had felt it go, down into the water and out of the room. It had not done that in eighty-one days.
 
@@ -204,7 +204,7 @@ Above, after a moment, the chain started again. She heard the count resume, stea
 
 "Perhaps."
 
-"And then I'll have the boy's hand on the stone at the breath, and the lock will open, and every Uchiha on that ladder will be standing in the room when she comes home."
+"And then I'll have the boy's hand on the stone at the breath, and the lock will open, and the Uchiha on that ladder will be standing in the room when she comes home."
 
 "Then you'd better know when the breath comes," said Haruka. "Hadn't you."
 

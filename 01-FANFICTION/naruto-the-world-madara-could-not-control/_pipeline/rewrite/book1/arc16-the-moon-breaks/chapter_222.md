@@ -78,7 +78,7 @@ He looked at her with the left eye. A small warm blur, darker at the top where h
 
 "Yes," he said.
 
-She took her hand away, satisfied, and asked for rice.
+She took her hand away, nodded once, and asked for rice.
 
 ---
 
@@ -98,7 +98,7 @@ He turned his head toward the yard. The girl swung her stick and missed a swift 
 
 "Yes," he said.
 
-Sakura nodded slowly, as if he had answered something else. Then she rose, crossed to the chest by the wall and took out the dark cloth he had worn over the eye since June, and a clean one, and laid the clean one on the table beside his bowl.
+Sakura nodded slowly, her thumb tracing the rim of the cup. Then she rose, crossed to the chest by the wall and took out the dark cloth he had worn over the eye since June, and a clean one, and laid the clean one on the table beside his bowl.
 
 "Wear it in the light," she said. "Take it off in the dark. Down there, shapes are more than anyone else will have."
 
@@ -146,7 +146,7 @@ After a while Sasuke leaned his back against the post beside Naruto's knee, and 
 
 Kaito came to the gate before noon, with Kakashi a step behind him and Masu a step behind Kakashi.
 
-He was narrow and solemn, with his sleeves cut short over Masu's guards, and he walked straight up to Sasuke with the stiff, careful step of someone who had practiced it.
+He was narrow, his mouth pressed flat, with his sleeves cut short over Masu's guards, and he walked straight up to Sasuke with the stiff, careful step of someone who had practiced it.
 
 "I can still come," he said. "If you need her blood on the stone, it's mine. You don't have to use somebody else's."
 
@@ -196,7 +196,7 @@ Ren stopped at the gate and bent double, hands on his knees.
 
 Sasuke was already moving. Naruto dropped off the post and was beside him in a step.
 
-The long-house well stood in its yard at the end of the lane. Hotaru was on the low stool, as she had been for eighty-three days, by the well's lip, with the slate on her knees and the chalk in her fingers, and her eyes on the empty air above the dark water, where only she could see the thread.
+The long-house well stood in its yard at the end of the lane. Hotaru was on the low stool, as she had been for seventy-seven days, by the well's lip, with the slate on her knees and the chalk in her fingers, and her eyes on the empty air above the dark water, where only she could see the thread.
 
 She did not look up when they came in. She held up one hand, palm out, the way her mother did during a count.
 

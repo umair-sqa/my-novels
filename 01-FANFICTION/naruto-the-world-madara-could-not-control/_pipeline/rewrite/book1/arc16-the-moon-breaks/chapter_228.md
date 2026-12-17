@@ -74,7 +74,7 @@ Naruto came off the ladder blazing. Kurama's chakra poured out of him gold and r
 
 Sasuke's left eye flared with it. Shapes. Real shapes. A wall, a hand, a face, smeared and doubled but there.
 
-"Forty-two," said Haruka, through all of it, as calm as if she were counting eggs.
+"Forty-two," said Haruka, through all of it, level and unhurried, the same tone she used on the porch.
 
 ---
 
@@ -82,7 +82,7 @@ He went for the hands holding Daichi.
 
 The will stepped down off its ledge into the water and got in his way.
 
-It didn't fight him. He understood that at once, as he cut at it and it slid aside from the blade like smoke. It didn't need to fight him. It only needed to stand where he wanted to go, and turn when he turned, and wait for a number.
+It didn't fight him. He understood that at once, as he cut at it and it parted round the blade and closed again. It didn't need to fight him. It only needed to stand where he wanted to go, and turn when he turned, and wait for a number.
 
 "Thirty-five."
 
@@ -142,7 +142,7 @@ Akane was there. Sasuke saw her come across the water from the left, low, fast, 
 
 Sasuke drove the sword down into the water at the will's feet, into the pale root under it, and opened the right eye all the way, and cut.
 
-The root parted like a rope.
+The root snapped cleanly in two.
 
 Every hand in the room went slack at once. They fell back into the water, soft, boneless, gray, and sank. The clones stood suddenly with nothing to fight. The Reds lowered their hooks.
 
@@ -150,7 +150,7 @@ On the far wall Goro was holding Nanami up out of the water by her collar, and s
 
 "Eight."
 
-The will screamed. It had no mouth, and it screamed anyway, a sound like wind through a cracked door, and it did not stop. It reached past Akane with its own long black arms and took Daichi's wrist in both of its hands.
+The will screamed. It had no mouth, and it screamed anyway, a thin, tearing shriek straight through the dark, and it did not stop. It reached past Akane with its own long black arms and took Daichi's wrist in both of its hands.
 
 "Seven."
 

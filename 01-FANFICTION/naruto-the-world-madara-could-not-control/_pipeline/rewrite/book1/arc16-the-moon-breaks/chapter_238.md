@@ -1,12 +1,14 @@
 # Chapter 238: She Opens Her Eyes
 
+*3 July, year twelve. The hour before dawn, then sunrise over the birch wood; the god tree.*
+
 The dark came down on the field all at once, and for a heartbeat Sasuke could see nothing at all.
 
 The tree had lit the whole land for three days. Every shadow had run out from it. Every face on the field had been gold on one side. Now it was gone, and the dark that came in behind it was thick and blue and total, the last hour before sunrise, with the fires along the rope line burned down to nothing and the moon gone behind the hills.
 
 Then his eyes found it. Both of them.
 
-That was still strange. Three days with the left one back, and he kept forgetting, kept turning his head to bring the right one round, and then remembering. The left eye hurt. It hurt all the time, a deep dull ache behind it, like a bruise on the bone. But it saw.
+That was still strange. Three days with the left one back, and he kept forgetting, kept turning his head to bring the right one round, and then remembering. The left eye hurt. It hurt all the time, a deep dull ache pressed into the bone behind the socket. But it saw.
 
 It saw the tree.
 
@@ -44,7 +46,7 @@ He heard it start at the near rope and run outward. A long soft rushing sound, l
 
 The people holding them went down with them, catching them, easing them. A woman at the north rope sat down hard with a stranger's head in her lap. Old Hiroshi on his bucket leaned forward, rope still wrapped round his fist, and caught a falling boy against his chest.
 
-The feet had stopped. That was what Sasuke noticed. For six days there had been the sound of feet, always, everywhere, the soft endless shuffle of thousands of people walking toward something they couldn't see. He had stopped hearing it after the second day.
+The feet had stopped. That was what Sasuke noticed. For seven days there had been the sound of feet, always, everywhere, the soft endless shuffle of thousands of people walking toward something they couldn't see. He had stopped hearing it after the second day.
 
 Now it had stopped, and the silence it left was the loudest thing he had ever heard.
 
@@ -122,7 +124,7 @@ Somewhere back in the land, in their house by the drill yard, his daughter would
 
 He thought, too, of the walkers.
 
-Of Moriyama, Kenzō's old neighbor, who had tried for six days to walk out of the north lane in his nightclothes. Of the girl at the ditch with the dry old voice in her mouth.
+Of Moriyama, Kenzō's old neighbor, who had tried for seven days to walk out of the north lane in his nightclothes. Of the girl at the ditch with the dry old voice in her mouth.
 
 Of Hiroshi's rope and the farmer's daughter with the spoon and the thousands on the roads who had come all this way and were lying now in the barley with threads running out of them into the dark.
 
@@ -150,7 +152,7 @@ Inside, the shape was not curled anymore.
 
 It was a woman.
 
-She stood upright in the heart of the tree, held upright by the split wood around her. Tall. Very pale, pale as the inside of the bark. Her hair was white, and long, so long it ran down past her feet and into the wood below her and became part of it. There were two small horns at her brow, curving back.
+She stood upright in the heart of the tree, held upright by the split wood around her. Tall. Pale as the inner wood of the bark. Her hair was white, and long, so long it ran down past her feet and into the wood below her and became part of it. There were two small horns at her brow, curving back.
 
 Her hands lay folded at her waist. She wore something that might have been a robe, gray and white, or might have been the tree itself, grown around her into the shape of one.
 
@@ -158,7 +160,7 @@ Her eyes were closed. All three.
 
 Sasuke had seen that face once before. Eight years ago, in a room on the moon, behind glass, asleep. He had stayed there until his legs ached, and then turned and walked away and told nobody. He had seen it every night since, some nights, when he closed his eyes.
 
-It was the same face. Calm. Untroubled. Very beautiful, in a way that had nothing human in it at all.
+It was the same face. Smooth, unlined, the mouth at rest. Beautiful, in a way that had nothing human in it at all.
 
 Beside him Akane drew a slow breath. Her hand tightened on the cane.
 

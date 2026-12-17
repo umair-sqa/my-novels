@@ -12,7 +12,7 @@ The steps had been relaid since. The boy was coming up them now.
 
 ---
 
-Sand came first, because Sand always came first. Gaara walked up out of the cloud with his gourd on his back and four of his people behind him, and their sandals were wet to the ankle. He bowed. Mifune bowed. Neither of them spoke, and it was a comfortable thing.
+Sand came first, because Sand always came first. Gaara walked up out of the cloud with his gourd on his back and four of his people behind him, and their sandals were wet to the ankle. He bowed. Mifune bowed. Neither of them spoke, and neither hurried to break the quiet.
 
 Mist came an hour later. Chōjūrō had a waxed cape over his shoulders and his sword wrapped in oilcloth on his back, and twelve seal masters behind him carrying boxes on poles. He stopped on the step below Mifune and pushed his glasses up and asked, in his soft voice, whether the hall had a dry room for paper. It did.
 
@@ -34,11 +34,13 @@ She grinned, quick and sharp, and went in.
 
 Between them came the others.
 
-A woman from Frost, square and weathered, in a sealskin coat, who gave her name as Saeko and said her ships were at anchor below the north cliffs if anybody needed to cross water in a hurry. The Rain envoy, small and pale under a paper umbrella, with three of her tunnelers in gray. A man from Waterfall who seemed surprised to have been let up the mountain at all.
+A woman from Frost, square and weathered, in a sealskin coat, who gave her name as Saeko and said her ships were at anchor below the north cliffs if anybody needed to cross water in a hurry.
+
+The Rain envoy, small and pale under a paper umbrella, with three of her tunnelers in gray. A man from Waterfall who kept glancing back over his shoulder at the gate and touching the folded summons in his coat.
 
 And at the very end, as the rain thickened toward noon, the land.
 
-Kenzō came first. He carried himself very straight, and his right hand was tucked into his sleeve where the seal-steel cuff sat. Behind him walked Kirie with a satchel of papers held against her chest under her coat, and behind her came Naruto, bareheaded and soaked and cheerful, and Minato with him, in a traveling cloak with the Leaf's mark at the shoulder.
+Kenzō came first. He carried himself very straight, and his right hand was tucked into his sleeve where the seal-steel cuff sat. Behind him walked Kirie with a satchel of papers held against her chest under her coat, and behind her came Naruto, bareheaded and soaked, grinning at the guards at the door, and Minato with him, in a traveling cloak with the Leaf's mark at the shoulder.
 
 Sasuke walked last.
 
@@ -176,7 +178,7 @@ Now his fingers had stopped on the beads.
 
 "You have a question," Mifune said, quietly, so that only the monk could hear.
 
-"I have several," said Ishiki, in Jigen's slow coastal voice. "This is a good plan. You are good at plans, here. You plan for what the will wants, and you put what it wants far away, behind a man with one eye and a woman with seal-steel, and you go down to take back what it has."
+"I have several," said Ishiki, in Jigen's slow coastal voice. "This is a good plan. You are good at plans, here. You plan for what the will wants, and you put what it wants far away, behind a gray-haired man with two plain eyes and a woman with seal-steel, and you go down to take back what it has."
 
 "Is that wrong?"
 

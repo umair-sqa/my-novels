@@ -1,5 +1,7 @@
 # Chapter 232: Madara
 
+*28 June, year twelve. Dawn, dew on the barley, mist lying in the birch wood; the border stone.*
+
 The thing in his belly had been turning over for three days.
 
 Madara stood at the edge of the birch wood with the mist round his ankles and let it turn. It was a slow, heavy movement, deep under his ribs, like a sleeper rolling onto its side in a bed too small for it. It had done that every night for twelve years, a little. Since the twenty-sixth it had not stopped.
@@ -60,9 +62,9 @@ So he had come where they were going.
 
 Sasuke came alone, down the south road from the land, at a walk.
 
-He had a cloth tied over his left eye. He wore a dark traveling coat, still dirty at the hem from somewhere with snow, and a wrapped sword on his back, and he walked across the plowed strips and along the crescent of fires without hurrying and without looking at the walkers. He came to the stone and stopped, with the stone between them, on his own ground.
+He had a cloth tied over his left eye. He wore a dark traveling coat, still dirty at the hem from high valleys and long roads, and a wrapped sword on his back, and he walked across the plowed strips and along the crescent of fires without hurrying and without looking at the walkers. He came to the stone and stopped, with the stone between them, on his own ground.
 
-They were six paces apart. The stone stood between them, waist-high and square, with the frost going off its top in the sun.
+They were six paces apart. The stone stood between them, waist-high and square, with the dew drying off its top in the sun.
 
 "You're early," Sasuke said.
 
@@ -88,7 +90,7 @@ The boy had always measured people with that quick look, head to foot. Twelve ye
 
 "From where?"
 
-"North." Madara tipped his head, slightly, toward the walkers. "They have been walking too. Toward your stone, your clerk thinks. Toward this edge of your land, as if there were something here they wanted."
+"North." Madara tipped his head, slightly, toward the walkers. "They have been walking too. Toward your stone, your clerk thinks. Toward this edge of your land, pulled toward whatever stood waiting past the ditch."
 
 "Isn't there?"
 
@@ -108,7 +110,7 @@ Sasuke's face changed. Very slightly, around the mouth.
 
 "You heard her," he said.
 
-"Every night." Madara looked off over the field, toward the land, toward the long-house. "Through this. For eighty-some nights, at the bottom of whatever she was at the bottom of, counting the breath of the lock aloud. I did not know her name. I knew her voice. Rough. Patient. She would lose count and start again at the top and never once sound angry about it."
+"Every night." Madara looked off over the field, toward the land, toward the long-house. "Through this. For eighty-some nights, at the bottom of whatever she was at the bottom of, counting the breath of the lock aloud. I did not know her name. I knew her voice. Rough. Patient. She would lose count and start again at the top and never once sharpen her voice at it."
 
 He had sat up through a great many of those nights, on his mountain, with the turning in his belly and the counting coming up through it, small and steady. He had not expected it to matter to him. It had mattered.
 
