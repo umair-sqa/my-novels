@@ -26,7 +26,7 @@ That had been Sakura's. She had come down from the clinic at sunrise and gone al
 
 They would be dead of thirst in three days if nobody did anything, she said. They would walk until they dropped, and nothing in them would think to drink.
 
-So the long-house kitchen made broth, and the women of the north lane carried it down in buckets, and the Whites held people by the shoulders while someone else tipped a cup against their lips. They swallowed. That much the brand left them. Their eyes stayed open and fixed on the northwest and their feet kept going, but they swallowed.
+So the long-house kitchen made broth, and the women of the north lane carried it down in buckets, and the Whites held people by the shoulders while someone else tipped a cup against their lips. They swallowed. That much the brand left them. Their eyes stayed open and fixed on the south and their feet kept going, but they swallowed.
 
 Okabe had gone down at ten to see it for himself.
 
@@ -190,6 +190,6 @@ The birch wood stood beyond the stone, white trunks in the half-light, with the 
 
 The walkers in the crescent had stopped moving their feet.
 
-All of them, at once, from one end of the crescent to the other. Every head had turned from the northwest. Every open, empty eye was fixed on the man coming out of the birch wood.
+All of them, at once, from one end of the crescent to the other. Every head had turned from the south road. Every open, empty eye was fixed on the man coming out of the birch wood.
 
 Madara Uchiha stopped at the edge of the trees and looked at them.

@@ -14,7 +14,7 @@ It had been dark since March. Masu's cuff had held it dark every day since March
 
 It was pulling.
 
-That was the worst of it. Worse than the heat. It was the pull, a long slow drag in the bones of his hand and up his arm, as if someone had tied a cord to the brand and was walking away with the other end. It pulled northwest. He knew it was northwest without thinking about it, as surely as he knew which way was down.
+That was the worst of it. Worse than the heat. It was the pull, a long slow drag in the bones of his hand and up his arm, as if someone had tied a cord to the brand and was walking away with the other end. It pulled south. He knew it was south without thinking about it, as surely as he knew which way was down.
 
 He counted. He did it as Haruka had taught the drill line, three and rest, and on the third three he got his breath back.
 
@@ -30,11 +30,11 @@ The north gate bell first, two quick strokes, then two, then two: the alarm, the
 
 He went out into the lane with his spear.
 
-The heir's house stood at the top of the east lane, where the bench had built it for him the year he was named, and from its step you could see down across the drill yard to the long-house and the bench-house and, beyond them, the roofs of the north lane going away toward the border stone. Lamps were coming on everywhere. Doors were opening.
+The heir's house stood at the top of the east lane, where the bench had built it for him the year he was named, and from its step you could see down across the drill yard to the long-house and the bench-house and, beyond them, the roofs of the lanes going away south toward the border stone. Lamps were coming on everywhere. Doors were opening.
 
 And people were coming out of them.
 
-They came out of the north lane houses one by one and in twos and threes, in their nightclothes, barefoot, and none of them stopped in the lane to ask what the bells were. They turned. All of them, the same way. Northwest, toward the border stone. And walked.
+They came out of the north lane houses one by one and in twos and threes, in their nightclothes, barefoot, and none of them stopped in the lane to ask what the bells were. They turned. All of them, the same way. South, toward the border stone. And walked.
 
 Kenzō stood on his step with the brand burning under his cuff and watched them go.
 
