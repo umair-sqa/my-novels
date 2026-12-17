@@ -4,9 +4,13 @@
 
 ---
 
-The hole in the shaft floor breathed up cold, a smell of ink and standing water.
+Kirie's branded fingers found the sealed place on the rim.
 
-Kirie's branded palm pulled toward it hard enough to tip her weight. Her feet slid on the black rock. She caught herself once on a cracked rim, and the circle in her hand brightened until the skin around it went pale.
+Black stone. Smooth under frost. The scorched circle from earlier fights nearly gone. Her palm settled on it as a clerk's hand settles on a column that still needs ink. The hitch under the skin brightened until the flesh around the empty mark went pale.
+
+Stone split under the brand. A mouth of wet dark opened where the floor had been whole.
+
+Cold breathed up. Ink and standing water. The shaft showed a hole now, wide enough for a body. Thin frost on the rim stones hissed where her heat touched it. The pull in her tendons went from a tug to a rope.
 
 Come, said the Voice.
 
@@ -18,11 +22,13 @@ She wanted to.
 
 That was the honest part. The Stair House had taught her to want clean columns and quiet nights. The Voice offered both. Down there the ledger had gone into stone, and the thread from her palm ran after it, thin and bright, a single line into the dark.
 
-Toma shouted her name from the terrace snow. She heard the scrape of his boat hook. She kept her face on the hole. Turning would mean choosing him with her eyes, and her eyes had already been claimed.
+Her feet slid on the black rock. She caught herself once on the cracked rim. The hole yawned. Below, black water still slapped the walls where something had stood up and gone under with paper in its arms.
+
+Wind came up the shaft and put grit between her teeth. The brand pulsed in time with nothing she could name as a heartbeat. It was counting. It had always been counting. Now the count pointed down.
+
+Toma shouted her name from the terrace snow. She heard the scrape of his boat hook. She kept her face on the opening. Turning would mean choosing him with her eyes, and her eyes had already been claimed.
 
 Naruto's gold flared somewhere to her left, loud even without a shout. Sasuke was closer. The air went sharp when his chakra cut the cold.
-
-Her heel slipped again. The shaft yawned. Below, black water still slapped the walls where something had stood up and gone under with paper in its arms.
 
 Come, child of the stairs.
 
@@ -46,7 +52,9 @@ Toma reached them at a run and nearly went over the edge himself. Snow clung to 
 
 "I can still hear you," she told him. Her voice came out mild, Stair House mild, and the smoothness of it sat wrong in her throat. "I can also hear it. Both are true."
 
-Naruto skidded in behind Toma, gold low around his hands. "Hey. Hey. Back up. We just got you this far."
+Naruto skidded in behind Toma, gold low around his hands.
+
+"Hey. Hey. Back up. We just got you this far."
 
 Haruka stood on a step above them, half blind, head tilted toward the shaft. Sound was drawing her a map. The Matron lay in the snow where Toma had left her, ink-stained thumb twisted in a fist, papers spilled from a box. Children of the lamps held their poles on the terraces and kept their places. Branded elders sprawled or fled. The ring smelled of blood and burned cloth.
 
@@ -100,9 +108,17 @@ Toma's boat hook clattered on the rim. He caught her free wrist with both hands.
 
 Sasuke's eyes flicked to her palm, to the hole, to Madara on the far rim. The man in red armor watched without moving closer. His face gave nothing. He offered no third plan.
 
+The sealed stone around the new mouth still smoked where her brand had pressed. Frost melted in a wet ring. The thread from her palm hung brighter now, a chalk line anyone with eyes for hitch-work could see, running from her circle down into the dark water.
+
+On the terraces a lamp pole tipped. A child caught it with both hands and held still, watching Kirie as weather is watched after a storm breaks. The Matron's spilled box fluttered. One sheet stuck to wet rock and showed a column of oil measures nobody had time to care about. Another sheet blew toward the shaft and stuck to the rim, ink running into the frost.
+
 Sasuke peeled Naruto's fingers off his sleeve.
 
 "Hold her still," he said.
+
+"If this goes wrong," Naruto said, "I am blaming both of you forever."
+
+"If this goes wrong I will not be here to hear it," Kirie said. "Hold me."
 
 ---
 
@@ -148,15 +164,23 @@ In its place came a hollow quiet. A door had closed in a house she had lived in 
 
 She laughed once, short, and then could not stop shaking.
 
----
-
-Toma wrapped her hand in strips torn from his own shirt. Blood soaked through at once. He kept talking without listening to himself, names of crab boats and bad soup and the pier he fell off, anything from before ledgers.
-
-Naruto poured gold into the wound. The flesh stayed alive. The fingers stayed open. When he tried to close them for her, they would not take the shape.
+Toma's torn shirt hit her palm. Blood soaked through at once. Naruto's gold poured in after. The flesh stayed alive. The fingers stayed open.
 
 "I can keep it from rotting," Naruto said. His grin was gone. "I cannot make it a fist again before dawn."
 
-"Dawn is enough," Kirie said. Her voice sounded like her own again, rough, human, missing the mild weather. "Thank you."
+"Dawn is enough," Kirie said. Her voice sounded like her own again, rough, human, missing the mild weather.
+
+Madara had come closer without sound. He stood three paces off, red armor dull with frost, both eyes ringed, the third shut. He studied her ruined palm as a man studies a broken tool.
+
+"Amaterasu," he said. One word. Neither praise nor blame rode with it.
+
+Haruka came down the step by sound, hand on the wall. She stopped when the smell of burned meat reached her. "Is the hitch dead."
+
+"Dead," Kirie said. "The hand is mostly dead with it."
+
+"Good arithmetic," Haruka said. Her mouth did not smile. "Ugly. Correct."
+
+Kirie flexed the ruined hand. Nothing closed. Hurt still lived in the wrist, ordinary hurt, the kind that belonged to bodies and Voices left outside.
 
 Sasuke sat back on his heels. His hands shook once and then locked still. "You asked."
 
@@ -166,55 +190,11 @@ Sasuke sat back on his heels. His hands shook once and then locked still. "You a
 
 "Then I would be in the hole," she said.
 
-Madara had come closer without sound. He stood three paces off, red armor dull with frost, both eyes ringed, the third shut. He studied her ruined palm as a man studies a broken tool.
-
-"Amaterasu," he said. One word. Neither praise nor blame rode with it.
-
-Sasuke gave him no answer.
-
-Haruka came down the step by sound, hand on the wall. She stopped when the smell of burned meat reached her. "Is the hitch dead."
-
-"Dead," Kirie said. "The hand is mostly dead with it."
-
-"Good arithmetic," Haruka said. Her mouth did not smile. "Ugly. Correct."
-
-On the terrace the Matron had stopped fighting. Ink stained the snow around the spilled box. Children with lamp poles watched Kirie the way weather is watched after a storm breaks. One girl from the Stair House opened her mouth and closed it again.
-
-Kirie flexed the ruined hand. Nothing closed. Hurt still lived in the wrist, ordinary hurt, the kind that belonged to bodies and Voices left outside.
+Toma's fingers stayed under her elbow. Naruto's gold dimmed to a thin band around the bandage. On the lower terrace a branded man sat up, blinked, and asked for water in a voice that belonged to him again. Nobody answered him yet at all.
 
 She turned her face to the shaft.
 
-Wind came up cold from the water. The rim stones still held frost in their seams. Somewhere on the far terrace a lamp pole tipped and a child caught it with both hands. Naruto's gold dimmed to a thin band around Kirie's bandage. Sasuke wiped his palm on his coat and left a black smear that would not wash.
-
-Toma's fingers stayed under her elbow. "Can you stand."
-
-"I can stand," Kirie said. "I can walk away from the hole. That is new."
-
-She tested one step back from the rim. Her feet obeyed. The hitch that had owned them was ash.
-
-The Voice tried one more time, thin now, far: Child.
-
-She shut her mouth on the yes that still wanted to form. Blood from her lip ran down her chin. She let it.
-
-Naruto hovered, hands open. "We get you off this rock. Tea. Bandages that are not Toma's shirt. Maybe a joke that lands."
-
-"Later," Kirie said. "First I watch the dark."
-
-Haruka's chin tipped toward the spilled papers. "Keep the Matron. Keep the box. The hole can wait its own hunger."
-
-"Already sitting on her," Toma said, and his voice cracked once on the joke he tried to make of it.
-
-Sasuke's gaze stayed on Kirie's bandage. "If the hitch tries to grow back, you tell me before your feet start walking."
-
-"I will," Kirie said. "I know the difference now. Weather and my own blood."
-
-A branded man on the lower terrace sat up, blinked, and asked for water in a voice that belonged to him again. Naruto tossed a canteen without leaving Kirie's side. The canteen skidded. The man caught it and drank with both hands shaking.
-
-Madara turned away from them and walked the rim as if measuring the Well for a fight he had already chosen to leave unfinished. His sandals left clean prints in the frost. He spoke to nobody.
-
-Kirie breathed until the shake in her shoulders slowed. The ruined hand lay open on her knee, useless and hers.
-
-Because the thread that had run from her palm into the shaft had not vanished with the brand.
+Because the thread that had run from her palm into the opening had not vanished with the brand.
 
 It hung in the air for a breath, a burned filament of chakra and chalk, visible to anyone who had ever watched a hitch. Then the black fire's leftover hunger found it.
 
