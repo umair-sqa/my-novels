@@ -1,0 +1,3 @@
+What happens: Toma POV, 15 to 16 July at the Well. Matron hosts supper; kind voice, cold hands, ink-stained thumb. Offers Kirie her place back and Toma a clerk's desk; names Naruto and his price pleasantly. Toma refuses both lines; Kirie does not contradict him. Hook: clearing plates, she says the woman below asks for her daughter's name every winter and they never tell her.
+Added: noon terrace walk and children's lesson watch on the 16th (staging between suppers); Naruto's price spoken as two hundred bars of Leaf gold or the living beast (ties Tallyman's priced page).
+Check: verdict PASS, 2141 words, sha256 7fa26474df8b36bed31c52c39bfd406c665a7e616b7c67ebff20a64151a60134.
