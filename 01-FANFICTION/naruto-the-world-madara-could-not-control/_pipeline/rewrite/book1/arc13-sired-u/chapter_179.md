@@ -104,6 +104,10 @@ At the lime Sasuke stopped. His left boot went over it and ground white dust und
 
 Then he drew the boot back inside the line.
 
+"I stay because this land needs me here," he said without turning. "Konoha's clause holds because I let it hold. They should remember that."
+
+Kenzō glanced down at the scuffed chalk outside the line. "I'm still counting the bootprint."
+
 He turned and came up the gravel again and slammed the pack against the porch rail hard enough to rattle the shutter hook.
 
 "Two weeks," he said to Akane. A thin rim of red came up around the black of one eye before he blinked it down. "If Mist lays one hand on her, or on him, clause nine can burn."

@@ -146,6 +146,30 @@ Kenzō checked his own hand because that was a boundary he could still verify. P
 
 Homura's rider wrote without lifting his eyes, pen scratching the fact into a page that would ride south: heir marked; cutter blind; thread remains.
 
+The scratch of the nib carried across the packed dirt. Sasuke lifted his face toward the stool, jaw hard under the dried blood on his cheeks, and he pushed up off his knee before anyone could catch him.
+
+Hinata got a hand on his elbow. "Sasuke. Sit."
+
+Naruto stepped into his path with both palms up. "Hey. Stay down. You can barely find the ground."
+
+Sasuke pulled his arm free and walked around Naruto anyway, following the sound of the pen. He stopped over the stool with his chin tipped down toward the open writing case.
+
+The nib froze. The rider blinked twice and stared up at two dark tracks of dried blood and a dim red light fixed on his wrist.
+
+"Add one more line for Homura," Sasuke said. He kept his voice level and low. "Write that his council paper, his clauses and his hearings hold because Madara went quiet, and because Naruto and I allow it."
+
+His fists closed slowly at his sides.
+
+"We answer his ink because we choose to," he said. "Put that at the bottom of your sheet. The day we want something done, no clause in Konoha stops it."
+
+Naruto came up at his shoulder and folded his arms. A grin spread wide across his face while his eyes stayed level on the rider's page.
+
+"Write it neat," Naruto said. "Saves me walking south to say it myself."
+
+The rider looked from Sasuke's face to Naruto's grin and back down at the paper. His hand shook hard enough to splash a drop of ink beside the margin, and the words went crooked across the foot of the page.
+
+Sasuke listened until the scratching stopped. One corner of his mouth ticked upward, then smoothed flat. He turned back to Kenzō, fingers already lifting for the mark again.
+
 Kakashi stood near the alder with both ordinary eyes on feet and hands, leaf plate crooked, lightning quiet in his skin for once. The strip held. The sealed well stayed barred. Hayato's Whites kept their ring without a speech.
 
 Sasuke tried a third time with what spark he had left. The upward wire refused him. His hands shook once and stilled when Hinata covered them and pressed them back to his own knees.

@@ -3,7 +3,7 @@
 Score: 7.5 / 10.
 
 Main findings, all fixed in the same commit with Gemini's find-and-replace pairs (Claude curated):
-- Continuity: Hotaru knew Sasuke's moon words in 174 (cut); her ride to Iron could not reach moonrise (now she rides out behind Sasuke after the noon stone); Natsu's pronoun slipped to "he" in 164 and 165; Sakura's "winter" absence in May (165); Hotaru talked of her Sharingan before it woke (165); Kaito's boot in 167 and axe in 174; ten faces listed before "Eight faces" (171); Red knight count two then six (161).
+- Continuity: Hotaru knew Sasuke's moon words in 174 (cut); her ride to Iron could not reach moonrise (now she rides out behind Sasuke after the noon stone); Natsu's pronoun (later settled: Natsu is male, as in Book 1); Sakura's "winter" absence in May (165); Hotaru talked of her Sharingan before it woke (165); Kaito's boot in 167 and axe in 174; ten faces listed before "Eight faces" (171); Red knight count two then six (161).
 - Writer's notes leaked into the prose in 162 and 163 ("Adult skill, small"); cut.
 - Named feelings in 163, 170, 171, 172, 173; replaced with face and body.
 - Simile overruns in 171, 172, 173; trimmed.

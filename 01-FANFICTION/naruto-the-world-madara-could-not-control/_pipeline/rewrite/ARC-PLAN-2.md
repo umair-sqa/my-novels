@@ -33,6 +33,13 @@ Umair's rule: the novel ends in a very big war, so every character must be set u
 5. Nobody comes in only to die. Deaths in the war land on people the reader has known for a long time.
 6. The world is built up to the war's scale on the page, arc by arc: the kingdom, knowledge and the means to reach space, the army, and the forms (see The road to the war).
 
+## Power speaks (recurring beat, Umair, Dec 17)
+
+When the villages, the council or a clause use rules to hold Sasuke or Naruto past reason, one of them crosses the line and says plainly what the politics rests on: it works because Madara went quiet and because Naruto and Sasuke allow it, and the day they want something done, no clause stops it. Shown with faces and hands; Sasuke impulsive, Naruto backing him with a grin that means it. It is a threat of what they could do, said once and then held back; nobody is hurt, and the restraint is the point (D-81).
+
+- Written so far: ch 142 (Sasuke to Homura's rider at the border stone, after clause nine was met and the rider kept writing); ch 179 (echo to Kenzō at the lime line over the clause-nine day count).
+- Planned, one per arc or two where the politics bites: the Kage arguing over the Dawn Council's seats (Book 3); the nations trying to license Sasuke's gates on their terms (Book 4); a council vote that holds a world's claim hostage (Book 4); the station charter and the draft for the hundred battalions (Book 5); a council that wants to talk while the Ten land (Book 6). Each time the other side has a fair point, and the cost of the line shows after (a village's trust, a friend's face, Kakashi's look).
+
 ## The secret under the story (so the planting stays honest)
 
 - **The prison.** Kaguya was sealed by her sons in the Ten-Tails' husk. Madara took the husk from the moon in the war and still carries it, weakened (D-3). So she sleeps inside Madara. The moon holds the second half of the seal, a lock Hamura laid. Box and lock: both must break for her to wake.
