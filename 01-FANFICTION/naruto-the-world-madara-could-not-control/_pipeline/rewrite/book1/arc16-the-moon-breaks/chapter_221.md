@@ -38,7 +38,7 @@ A woman from Frost, square and weathered, in a sealskin coat, who gave her name 
 
 And at the very end, as the rain thickened toward noon, the land.
 
-Kenzō came first. He was nineteen and carried himself very straight, and his right hand was tucked into his sleeve where the seal-steel cuff sat. Behind him walked Kirie with a satchel of papers held against her chest under her coat, and behind her came Naruto, bareheaded and soaked and cheerful, and Minato with him, in a traveling cloak with the Leaf's mark at the shoulder.
+Kenzō came first. He carried himself very straight, and his right hand was tucked into his sleeve where the seal-steel cuff sat. Behind him walked Kirie with a satchel of papers held against her chest under her coat, and behind her came Naruto, bareheaded and soaked and cheerful, and Minato with him, in a traveling cloak with the Leaf's mark at the shoulder.
 
 Sasuke walked last.
 

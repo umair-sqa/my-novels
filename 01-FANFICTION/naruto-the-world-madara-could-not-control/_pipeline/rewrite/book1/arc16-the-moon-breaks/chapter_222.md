@@ -84,7 +84,7 @@ She took her hand away, satisfied, and asked for rice.
 
 He did not argue with Sakura. There was nothing to argue about. She knew he was going and he knew she knew, and she had said it in front of Karin so that it would be said, and that was all.
 
-She made rice. He fed the girl. Karin drank a cup of tea standing up and went back to her fever case.
+She made rice. He fed the girl, one spoonful at a time, because she would only eat it from his spoon this morning. Karin drank a cup of tea standing up and went back to her fever case.
 
 When the girl was out in the yard chasing swifts with a stick, Sakura sat down across the table from him.
 
@@ -146,7 +146,7 @@ After a while Sasuke leaned his back against the post beside Naruto's knee, and 
 
 Kaito came to the gate before noon, with Kakashi a step behind him and Masu a step behind Kakashi.
 
-He was a narrow, solemn boy of fifteen with the bone clan's pale eyes, and he walked straight up to Sasuke with the stiff, careful step of someone who had practiced it.
+He was narrow and solemn, with his sleeves cut short over Masu's guards, and he walked straight up to Sasuke with the stiff, careful step of someone who had practiced it.
 
 "I can still come," he said. "If you need her blood on the stone, it's mine. You don't have to use somebody else's."
 
@@ -158,7 +158,7 @@ He stopped there. His eyes went north, toward the lanes, and came back.
 
 "Kaito." Kakashi's voice was mild. His hand settled on the boy's shoulder. "We went over this."
 
-Kaito's jaw worked. His eyes went to Akane's lines, to the Reds with their ropes, to Naruto on the post. He was fifteen. Half the Reds were younger than he was.
+Kaito's jaw worked. His eyes went to Akane's lines, to the Reds with their ropes, to Naruto on the post. Some of the Reds were no older than he was.
 
 "Ishiki said something at Iron," he said. "Kenzō told me. About what if it doesn't want me."
 
@@ -168,7 +168,7 @@ Kaito's jaw worked. His eyes went to Akane's lines, to the Reds with their ropes
 
 Nobody answered that.
 
-Masu stepped up on Kaito's other side. She was a big, quiet woman from the bone clan's old village, and the seal-steel cuffs on her wrists clicked when she folded her arms. She said nothing. She had no need to. Kaito's shoulders came down a little between the two of them.
+Masu stepped up on Kaito's other side, her leather apron still on and forge soot to the elbow. She folded her arms. She said nothing. She had no need to. Kaito's shoulders came down a little between the two of them.
 
 Sasuke crouched, bringing his good eye down to Kaito's height.
 
