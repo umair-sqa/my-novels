@@ -114,7 +114,7 @@ He lowered his arm.
 
 "Well?" said Naruto.
 
-Sasuke tipped his head back and looked up at the sky with his left eye for a long time. It was a long time. Masu found she had folded her arms over her chest and was gripping her own elbows.
+Sasuke tipped his head back and looked up at the sky with his left eye and did not lower his chin. The quarry went on waiting. Masu found she had folded her arms over her chest and was gripping her own elbows.
 
 "It's going round," said Sasuke. "Above the air. It'll stay."
 

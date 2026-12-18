@@ -24,7 +24,7 @@ Sakura closed her eyes. Behind her, at the long table, Sasuke snorted once throu
 
 ---
 
-The moon was gray and black and cold, and the Earth hung over it like a lamp, and he liked it at once.
+The moon was gray and black and cold, and the Earth hung over it like a lamp, and he stopped short on the plain with his mouth open under his hood.
 
 He stood on the plain under the long pale scar with his hood up and his breath fogging inside Rokurō's three's dome, and looked up at the blue curve of the world, and felt himself grin so wide his face hurt in the cold.
 
@@ -44,7 +44,7 @@ They popped out of the dust round him in a ring, all grinning, all with their ho
 
 The Council had argued for two days about the city, and Hinata had won.
 
-Naruto had sat at the long table and listened to it, and kept quiet, which surprised everybody. Kurotsuchi wanted the houses cleared and used. They were good houses, she said. They had roofs. The Raikage agreed. Shikamaru wrote it all down and said nothing, and waited, as he always did.
+Naruto had sat at the long table and listened to it, and kept quiet, and Kurotsuchi looked across at him twice. Kurotsuchi wanted the houses cleared and used. They were good houses, she said. They had roofs. The Raikage agreed. Shikamaru wrote it all down and said nothing, and waited, as he always did.
 
 Then Hinata had got to her feet.
 
@@ -134,7 +134,7 @@ He did it at the end of each day, when the clones had gone and the gallery was q
 
 One at the door of each new barracks. One on each of Masu's ring frames as they went up, so that when Sasuke keyed them to the stations, a man could step out of a station's anchor room and into the moon in a single breath.
 
-Naruto walked with him on the third evening.
+Naruto walked with him on the fifth evening.
 
 "How many?" he said.
 

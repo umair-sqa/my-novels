@@ -156,7 +156,7 @@ He could take it to the Council. Shikamaru would want that. Shikamaru would be r
 
 He could go to Minato. Minato would go to Shikamaru.
 
-He could do nothing. Let the boy keep his pocket. Keep watching him. He had done that before, with another boy, a long time ago. He had told himself he was being kind. He had been wrong, and the cost had been a world.
+He could do nothing. Let Toki keep his pocket. Keep watching him. He had done that before, with a boy of his own, a long time ago. He had told himself he was being kind. He had been wrong, and the cost had been a world.
 
 His eyes went to the hand. The closed eye was still burning in it. In the light from it, he could see the lamps of the land through the ice, far below, and the dark line of the river.
 

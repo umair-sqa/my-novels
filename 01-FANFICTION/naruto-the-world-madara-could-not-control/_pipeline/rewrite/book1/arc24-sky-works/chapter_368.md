@@ -96,7 +96,7 @@ Inside Naruto's head something must have answered, because Naruto barked a laugh
 
 Sasuke closed his eyes. He felt for the mark in the anchor, his own, cold and blue. He felt the thirty-nine stones in the sky above him, in their ring, and the one gap in it. He found the gap.
 
-He pulled the white cloth off the right eye, pushed it into his pocket, and opened the eye.
+He opened the right eye, the dark one with the faint rings.
 
 The stone rose. It came loose from the quarry floor with the same long grinding crack as the first, and climbed, slowly, past his knees, past his head, past the rim. The dust came off it in sheets. The crowd on the rim made a noise like a wave coming in. Then the stone went through.
 
@@ -120,7 +120,7 @@ She did it without a word, with warm water and a cloth, as she had after every s
 
 He told her. Short, plain, all of it. The mark. The thread. The weight at the end of it.
 
-She heard him out without interrupting, her eyes moving once to the boy under the blanket and back. When he finished she sat down across from him.
+She heard him out without interrupting, her eyes moving once to the sleeper under the blanket and back. When he finished she sat down across from him.
 
 "You want to cut it now," she said.
 
@@ -130,7 +130,7 @@ She heard him out without interrupting, her eyes moving once to the boy under th
 
 Sasuke said nothing. His fingers had found the table's rim and gripped it. She reached over and put hers on top of it, and kept it there.
 
-"You said after the ring," she said. "Kakashi agreed. You were right at one in the morning. You're still right at noon." She squeezed once. "Eat something. Then go and lift your stone."
+"You said after the ring," she said. "Kakashi agreed. You were right at one in the morning. You're still right at noon." She squeezed once. "Eat something. Then go and sleep until they light it."
 
 He ate something. On the floor, Toki turned over in his sleep, and his right hand came out from under the blanket and lay open on the boards, and the two of them sat and watched the white light pulse in it, slow, steady, like breathing.
 
@@ -160,7 +160,7 @@ Minato put a hand on his son's shoulder and left it there.
 
 With the left eye, Sasuke could see the great red coil inside Naruto too, the fox that had slept most of the autumn. It had lifted its head. Its ears were up. It was watching the blue go round the world through Naruto's eyes, and its tails had stopped moving.
 
-Kakashi said nothing at all. He had pulled his mask down to his chin, which he never did, and his healed eye was wet.
+Kakashi said nothing at all. He had pulled his mask down to his chin, which he never did, and both his eyes were wet.
 
 Toki stepped up to the ice.
 

@@ -16,7 +16,7 @@ Behind her, Neji stopped. Behind him the three from the Enjin, with their dome, 
 
 She took the next step. The next lamp lit. It was a little farther down, on the other wall, and its light ran out to meet the first one's and lay on the steps between them in a soft gray pool.
 
-Neji came down beside her. A third lamp woke as he passed it. He looked at it, and then at her, and his face did the thing it always did when something had surprised him and he would rather it hadn't: it went perfectly smooth.
+Neji came down beside her. A third lamp woke as he passed it. He looked at it, and then at her, and his face did the thing it always did when the world went sideways on him without his leave: it went perfectly smooth.
 
 "It's the eyes," he said. "It knows the eyes."
 

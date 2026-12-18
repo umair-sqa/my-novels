@@ -104,7 +104,7 @@ She kicked off the wall and went up the ladder.
 
 The top room was coming apart without moving. The wall over the shaft, the wall Rokurō had been tapping, had split from floor to roof in a jagged black line, and the line was getting wider.
 
-The lamp had gone out. Grey light came in through the split. Frost was boiling off every surface in the room and streaming toward it in white threads.
+The lamp had gone out. Gray light came in through the split. Frost was boiling off every surface in the room and streaming toward it in white threads.
 
 Masu's door at the top of the shaft was open. Its frame had sheared clean off one side.
 

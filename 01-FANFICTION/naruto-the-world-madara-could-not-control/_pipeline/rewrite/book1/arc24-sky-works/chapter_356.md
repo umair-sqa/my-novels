@@ -120,7 +120,7 @@ Gaara inclined his head. That was all. It was enough. Sand had never once in fif
 
 Minato said, "The Leaf follows the Council," again, exactly as he had said it in the morning, and something in his voice made Shikamaru want to laugh.
 
-Hayashi sat with his little brush in the air and his lacquered box open in front of him. His eyes went round the table. His mild surprise had become something less mild. Then he set the brush down very carefully on its rest.
+Hayashi sat with his little brush in the air and his lacquered box open in front of him. His eyes went round the table. His raised brows had come down flat. Then he set the brush down very carefully on its rest.
 
 "I will put it to His Lordship," he said, "that the Council has decided. And that it has decided without a duty."
 
@@ -172,7 +172,7 @@ At ten past six Shikamaru read the whole thing aloud, all four pages. Nobody sto
 
 Then he picked up the pen to sign it, and found that his hand was shaking.
 
-It wasn't fear. He was too tired for fear. It was something else, something he didn't have a name for and didn't want one. He had sat at this table for fifteen years and watched it argue and fail and argue again and, sometimes, slowly, do something good.
+His hand was not quite steady on the brush. He had sat at this table for fifteen years and watched it argue and fail and argue again and, sometimes, slowly, do something good.
 
 He had just watched it agree to put forty stones in the sky in a single afternoon, because a man at the window end had stood up and told it the plain truth about itself.
 

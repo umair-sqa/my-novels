@@ -48,7 +48,7 @@ He had kept it as he kept everything, in his small square hand, five columns rul
 
 *Station One. Tōge. Uchiha Sasuke. Masu's first ring. Temari's crew of twelve. 21 March.*
 
-*Station Two. From Stone's north quarry, squared by Kurotsuchi's cutters. Uchiha Sasuke. Masu's second ring. Hikaru's crew. 1 June.*
+*Station Two. From Stone's north quarry, squared by Kurotsuchi's cutters. Uchiha Sasuke. Masu's second ring. Hikaru's crew. 18 June.*
 
 *Station Three. From Stone's north quarry. Uchiha Madara. Masu's third ring. Frost fleet crew under the gray-haired woman, who gives her name as Aunt and nothing else. 14 July.*
 

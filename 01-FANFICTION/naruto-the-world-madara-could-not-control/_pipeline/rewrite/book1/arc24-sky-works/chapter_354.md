@@ -10,7 +10,7 @@ She stood at the stove with her back to him and her hair tied up in a red knot, 
 
 "You're going somewhere with no food in it. More."
 
-He ate more. The rice was too hot and he burned his tongue, and she heard him do it and laughed, a short sharp laugh with no real amusement in it, and went on stirring a pot that didn't need stirring.
+He ate more. The rice was too hot and he burned his tongue, and she heard him do it and laughed, one short sharp breath through her nose with her mouth flat, and went on stirring a pot that didn't need stirring.
 
 He finished the bowl. He set it down.
 
@@ -94,9 +94,9 @@ It always felt different, depending on the distance. A mark across a room was a 
 
 He had felt it all through yesterday and all through the night, going round and round above the world, and once, at about three in the morning, lying awake beside Kushina, he had felt it pass directly overhead.
 
-He thought of Kushina's face at the door. He thought of the bag of rice balls, warm against his back through the pack. He thought, absurdly, that he had never in his life gone anywhere without knowing what the air would be like when he got there, and that a younger man would have found that exciting.
+He thought of Kushina's face at the door. He thought of the bag of rice balls, warm against his back through the pack. He thought, absurdly, that he had never in his life gone anywhere without knowing what the air would be like when he got there, and that a younger man's heart would have been going hard at that.
 
-He found it exciting.
+His own was going hard under his collar.
 
 He reached for it.
 
@@ -202,6 +202,6 @@ He thought back. The frost on everything. The frost on his own kunai. And under 
 
 Masu nodded, once, and went away without another word. He heard her boots go out of the hall at a run.
 
-Kushina was in the doorway. He saw her over Sakura's head. She had come after all. She had her arms folded and her wooden spoon still in her hand, and her face did something complicated.
+Kushina was in the doorway. He saw her over Sakura's head. She had come after all. She had her arms folded and her wooden spoon still in her hand, and her chin was set hard while her eyes shone wet.
 
 He came back with frost in his throat, grinning like a boy.

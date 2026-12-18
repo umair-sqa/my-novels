@@ -2,7 +2,7 @@
 
 *28 April to 1 May, year fifteen. The old cold store under the north lane at Greenreach, sealed, for three days and three nights.*
 
-Temari had flown over a dozen worlds by now and fought on four, and she had never in her life been so bored.
+Temari had flown over a dozen worlds by now and fought on four, and she had never in her life counted so many bricks in one ceiling.
 
 "Again," said Yamato.
 
@@ -64,7 +64,7 @@ On the first day it was easy.
 
 They talked. They ate cold rice and pickles from the crates.
 
-Shōta had brought a pack of cards and taught Noriko a game from Cloud that seemed to have no rules at all, only shouting. Hisame said almost nothing. Yamato knelt by the tree every hour and laid his hands on the soil, and listened to it with his eyes closed, and got up again looking satisfied, and would not say what it had told him.
+Shōta had brought a pack of cards and taught Noriko a game from Cloud that seemed to have no rules at all, only shouting. Hisame said almost nothing. Yamato knelt by the tree every hour and laid his hands on the soil, and listened to it with his eyes closed, and got up again with his shoulders loose, and would not say what it had told him.
 
 Temari moved the air. She moved it round the walls, past the tree, past the candle, round again, as she'd been taught.
 

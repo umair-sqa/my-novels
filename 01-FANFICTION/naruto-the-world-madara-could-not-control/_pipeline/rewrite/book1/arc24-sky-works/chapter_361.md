@@ -76,7 +76,7 @@ He could see Hisame.
 
 She was sitting on a stool somebody had carried up from the long-house, at the edge of the crowd, because Sakura had told her she could stand or come and she couldn't do both. Both her hands were bound up in white linen to the wrists, thick as mittens.
 
-Sakura stood behind her, close, as she had stood all week with one hand on her shoulder. Hisame's eyes were on the two graves, and her face was doing nothing at all.
+Sakura stood behind her, close, as she had stood for three days with one hand on her shoulder. Hisame's eyes were on the two graves, and her mouth was a straight line.
 
 Rokurō's three had taken their places at the last grave, side by side, with the four black marks showing on the backs of their hands.
 

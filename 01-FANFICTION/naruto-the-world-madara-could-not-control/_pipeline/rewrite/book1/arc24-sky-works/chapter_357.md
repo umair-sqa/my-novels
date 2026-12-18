@@ -32,9 +32,9 @@ By the time Hikaru arrived, the anchor room was full of wind: a slow, steady, de
 
 Hisame came third, with a block of ice in a net on her back. Then Hikaru and Bunta.
 
-Then Shōta and Noriko, who had done three days in the cellar and grinned at each other like fools when they arrived. Then Haru, last of the Purples, who threw up on arrival and was very embarrassed about it.
+Then Shōta and Noriko, who had done three days in the cellar and grinned at each other the whole way up the ladder. Then Haru, last of the Purples, who threw up on arrival and kept his face to the wall, ears red, while he wiped his mouth.
 
-Then the four from the Frost fleet's barrier corps: two men and two women in the dark blue of Saltglass, who had raised barriers on ships in storms for twenty years and didn't seem frightened of anything. They nodded to the room, unpacked their kit in silence, and tied themselves to the wall in a neat row with lengths of tarred line, as sailors lash themselves to a mast.
+Then the four from the Frost fleet's barrier corps: two men and two women in the dark blue of Saltglass, who had raised barriers on ships in storms for twenty years and kept their hands steady while the room turned round them. They nodded, unpacked their kit in silence, and tied themselves to the wall in a neat row with lengths of tarred line.
 
 Last of all, Minato came up alone, and set a second kunai into the wall of the anchor room, and took in all of them floating in the candlelight with their hair standing up off their heads.
 

@@ -40,7 +40,7 @@ This was slow work. Masu had told him so in May, in the quarry, sleeves rolled a
 
 "I'd still come up the hill."
 
-He had found that he liked her. He had told her he would bring her one a week, and so far he had brought her two.
+He had found himself looking for her whenever he came down the hill. He had told her he would bring her one a week, and so far he had brought her two.
 
 ---
 
@@ -62,7 +62,7 @@ He let that sit. "Then your wind. Then your fire. Then you." He lifted the stick
 
 He opened the left eye.
 
-There was a path in it that the old man on the moon had never used, because he had never needed to. It was the path that ate. Madara had not touched it in a long time. He let it open now only a crack, and the pull went out across the yard like a draught under a door.
+There was a path in it that the old man on the moon had never used, because he had never needed to. It was the path that ate. Madara had not touched it in a long time. He let it open now only a crack, and the pull went out across the yard like a draft under a door.
 
 The front row swayed.
 
@@ -162,7 +162,7 @@ He tapped the stick against the cedar post, once. "The other eye learned to do t
 
 "An eye is a door. You've shut that one with something still in the room. The door will hold. Doors do. But a dam holds too, and every day a little seeps. You'll feel it in the mornings first."
 
-Sasuke's fingers had shut on his knee. He opened it, deliberately, and laid it flat.
+Sasuke's fingers had shut on his knee. He opened them, deliberately, and laid his hand flat.
 
 "How long?"
 

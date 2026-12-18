@@ -12,7 +12,7 @@ Darui sat by the window with his ruined arm in a sling and a cup of barley tea i
 
 Toki grinned and perched on the corner of the desk, which Darui hated, and took the room's count in a whisper. Window, door, desk, two chairs, one sword on the wall, nine clay birds. Cloud's house on the east road was small. It had been a grain store once. It still smelled faintly of barley when the stove was hot.
 
-"Cloud has a seat up there," said Toki. "Leaf has one. Stone has one. We've had a man in ours every two weeks since September and every one of them came back bored out of his mind."
+"Cloud has a seat up there," said Toki. "Leaf has one. Stone has one. We've had a man in ours every two weeks since September and every one of them came back begging for kitchen duty."
 
 "So?"
 
@@ -86,7 +86,7 @@ Since Thunderhead. Since the Eel's light had gone into the mark, and the mark ha
 
 Sasuke hadn't said anything. Neither had Toki. But since then he had kept the hand in his pocket, or in a glove, or round a cup, or behind his back, and he had got very good at it.
 
-Kakashi had noticed. Toki was nearly sure of that. Twice now, in the Gate Hall, he had looked up and found that one gray eye resting on his pocket, mild and unhurried, and then moving away.
+Kakashi had noticed. Toki was nearly sure of that. Twice now, in the Gate Hall, he had looked up and found Kakashi's mild gaze resting on his pocket, unhurried, and then moving away.
 
 The mark was shaped like a closed eye. It sat in the middle of his right palm, pale against the skin, a little raised, as a scar is raised. 
 
