@@ -2,246 +2,270 @@
 
 *December. Kirigakure, then the Land of Grass.*
 
-Kirigakure's harbor lay under fog in the early morning, the masts going gray and then white a few boats out. On the waterfront, Shiohama House sold salt, fish and storage, by its sign. Chōjūrō reached its front step just as its back door banged open.
+Morning fog lay thick over Kirigakure's harbor and erased the masts three boats out. The cold air smelled of salt fish, wet rope, and tar.
 
-Inside, the warmth was still in the brazier. On a clerk's table lay an open ledger and a cup of tea, steam still curling off it. Somewhere at the rear, a door swung and slammed, swung and slammed, in the wind off the harbor.
+A board above the waterfront lane read *Shiohama House: Salt, Fish, Storage*. Chōjūrō reached the front step just as its back door slammed open somewhere down the hall.
 
-"Go," he said. Four hunter-nin in masks went by him into the gloom. He followed, Hiramekarei still bound in its wrappings across his shoulders.
+Inside, the brazier was still warm. An open ledger lay beside a steaming cup on the clerk's desk, and behind the partition the wind kept banging the rear door against its post.
 
-The storerooms were long and low, and the air was thick with brine. Casks of salted fish stood stacked to the beams with slim lanes between them. Out of those lanes stepped five hired fighters in sea-stained coats, all at once. A cudgel swung low. The lead hunter-nin crumpled, his legs knocked from under him, while every other blade in the room was still sheathed.
+"Go," Chōjūrō said.
 
-Chōjūrō pulled the sword free.
+Four masked hunter-nin went past him into the dark aisle. He followed with Hiramekarei wrapped in cloth on his shoulder.
 
-The wrappings slid off the twin hilts. He let one slow breath of chakra run into the steel, and Hiramekarei swallowed it and answered with a flat blade of blue light that stood out from the metal broad as a cart's tailboard. He laid it on its side and drove it down the lane.
+The long storerooms smelled sharp with brine, casks of salt fish stacked to the rafters with narrow gaps between them. Five men in sea-stained coats stepped out of those gaps together. One swung a cudgel low and took the lead hunter-nin off his feet before any steel was drawn.
 
-Casks went over in a rolling crash. Two of the hirelings disappeared under salt fish, alive and cursing. A third slipped under the glow with a spear held short. A hunter-nin grabbed the shaft and ran him face-first into the stones.
+Chōjūrō pulled the wrappings off the twin hilts.
 
-The fifth was sprinting for the back. Near the rear of the storeroom was a plaster wall with a gap behind it, a hollow where no hollow should be, and the man had a lamp in his fist. He hurled it.
+One steady pull of chakra woke the metal and threw out a flat blade of blue light as wide as a cart board. He turned it sideways and pushed it straight down the aisle.
 
-Oil climbed the plaster in a yellow sheet. Through a hole where a panel had been wrenched loose, Chōjūrō glimpsed crates with years painted on their sides, and ledgers packed in tight.
+Barrels rolled and split in a spray of brine. Two men went down under fish crates, yelling. A third ducked beneath the glow, jabbing a short spear; one of the masks grabbed the shaft and put him face-first into the stone wall.
 
-Beyond the fire, through the open rear door, lay the dock.
+The fifth ran for the back. A plaster panel there stood cracked open on a dark hollow behind the wall, and the man threw a burning oil lamp through the gap.
 
-A skiff was gliding out into the fog. Two men pulled the oars. A woman in a dark coat sat straight-backed in the stern, a single crate at her feet. Twenty paces. Hiramekarei could reach twenty paces. One stroke and the skiff would split, and the woman would go into the harbor.
+Flame ran up the lath. Through the torn panel, Chōjūrō saw dated crates and tightly stacked books.
 
-So would her crate. And at his back, the flames were climbing toward the ledgers.
+Past the fire stood the open door and the dock. A skiff slid out into the white mist under two oars. A woman in a dark coat sat straight in the stern with one crate braced between her boots. Twenty paces out. Hiramekarei could cross twenty paces and cut the hull in half.
 
-He turned away from the water.
+Her crate would sink with her. Behind him, the flames were reaching for the ledgers.
 
-The blue edge sank into the burning plaster and ripped the whole wall away from the stone in a single slab. He heaved it round, flame and lath together, out through the rear door, and dropped it off the dock.
+Chōjūrō let the skiff go.
 
-Steam boiled up off the water. Behind him the hunter-nin were already throwing their cloaks over the crates and stamping out sparks. One crate had a blackened corner. The others had come through clean.
+The blue slab drove into the burning lath and sheared the whole wall loose from the stone. Chōjūrō pivoted, carried the flaming mass out the rear door, and dropped it over the edge. Steam hissed up off the black water. Behind him, the hunter-nin threw wool coats over the crates and stamped out the ash. One corner was scorched. The rest was clean.
 
-By the time he raised his eyes, the skiff was a faint shape in the mist. The woman lifted a hand to him, slow and easy, a trader's gesture at the close of a deal.
+When he looked back over the water, the fog had blurred the skiff to a few gray lines. The woman lifted one hand, slow and flat, the way a merchant closes a sale.
 
-Then the fog swallowed her.
+Then the mist closed over her bow.
 
 ---
 
-The crates sat in a row on the floor of Mei's archive by evening, smelling of smoke and fish.
+By evening, the crates stood in a row on the floor of Mei's archive, reeking of woodsmoke and salt fish.
 
-"You chose the books," she said.
+"You chose the books," Mei said.
 
-"Yes, my lady." Chōjūrō stood by the door with his sword back in its wrappings. "She was right there. I could have cut her boat in half."
+"Yes, my lady." Chōjūrō waited by the door. "She was clear on the water. One swing would have cut the boat in half."
 
-"And sent the books down with it." Mei lifted a lid and looked in at the charred spines. "She'll surface again. People like her always do. Ash stays ash."
+"And drowned the books." Mei lifted a lid and looked at the charred spines. "She'll turn up again. Her kind never hides long."
 
-Above the archive, the Mizukage's tower held a corridor of painted men, every Mizukage before her. She walked past them each morning on purpose. One of them had lived for years with a stranger's will steering him. That stranger was buried now beside a stone hut on the treaty land, and Mei had read the account of his death twice.
+Next morning, the hunter-nin captain knelt before her desk holding one loose sheet up in both hands.
 
-Next morning the hunter-nin captain had found the page that mattered. He knelt with it held up in both hands.
-
-*Yuki woman. Hidden, lower cellar.* A date from the purge years, a price beside it. Lower, in fresher ink: *Yuki line, girl, sired U., one year. Viewing rights sold, house in Rice (O.).*
+*Yuki woman. Hidden, lower cellar.* A date from the purge years beside a price in silver. Below it, in fresher ink: *Yuki line, girl, sired U., one year. Viewing rights sold, house in Rice (O.).*
 
 Mei read it standing. Then she sat down.
 
-She already had two reports from the treaty bench. One from the Rivers hills, one from Rice, listing who had been carried out of the cellar: three children, sixteen, nine and ten.
+Two reports from the treaty bench were already under her palm, one from the Rivers hills and one from Rice, counting three children pulled out of stone, aged sixteen, nine, and ten. Yesterday a sealer Kiri paid on that land had sent a single line. *The younger girl is Yuki. When she hums, the windows frost.*
 
-And only yesterday, a note in a hand she knew, from the sealer Kiri paid to watch that land under a posted contract. *The younger girl is Yuki, I'd stake my life on it. When she hums, the windows frost.*
+Born in Kiri's purges. Sold inland as a baby. Ice from her mother, eyes from her father.
 
-A girl whose life began in Kiri's purges. Sold inland as an infant. Ice from her mother. From her father, the eyes.
+"Find the woman in the boat," Mei said. "Give every ledger to readers I trust."
 
-"Find the woman in the boat," Mei said. "And put every ledger in front of readers I trust."
+The captain stayed on his knees. "My lady, the council..."
 
-The captain did not rise. "My lady, the council..."
-
-"Already has a copy. One of your squad ran it upstairs before you came to me." She gave him a pleasant look. "I'm sure it was someone else. Learn who."
+"Already has a copy. One of your squad ran it up the stairs before you walked in." Her mouth curved thin. "Find out which one."
 
 ---
 
-The council sat the next morning on the top floor of the Mizukage's tower. They met under the high ceiling where the fog liked to gather, nine councillors along a curved table, with the harbor damp beading on the window glass.
+Fog beaded on the tall windows of the tower room. Nine councillors sat around the curved table.
 
-Funayama opened. He was a big gray man of sixty with a soft voice, who had outlasted two Mizukage and voted against every reform Mei brought, always with the same mild regret. She believed every word he said, and so did everyone else, which was the trouble.
+Funayama spoke first. He was sixty, soft-voiced and gray, a man who had outlasted two Mizukage by blocking every new law.
 
-"The girl's mother was born in this village," he said.
+"The girl's mother was born in Kirigakure," he said.
 
-"Whom the Mist hunted," said Mei. "She hid in a fish cellar and a merchant sold her. It's in the ledger."
+"And hunted by it," Mei said. "She hid in a fish cellar until a merchant sold her child. The ink is right there."
 
-"I know it is. We did wrong by the Yuki. I have said that in this room more than once since you came, and I will keep on saying it."
+"I know." Funayama laced his thick fingers on the wood. "We wronged the Yuki. Let us do right by the child. Ice and an Uchiha eye together means every village will want her. Bring her home."
 
-He laced his thick fingers together. "So let us do right by the daughter. She carries ice, and an Uchiha eye besides, and every great village will want her for itself. Leaving her with strangers would be the same wrong twice. Bring her home."
+Heads along the table nodded.
 
-Mei watched the other faces as he spoke. They were nodding.
+"Your sons," Mei said quietly.
 
-"Your sons," she said, and kept her voice low.
+Funayama took one even breath. "The bone clan came over the hills one spring, and nobody ever found out why. My wife and both my boys were on the east wall. And I'm told one of these three pushes bone out through his own skin." He laid his palms flat.
 
-He took a breath. "The bone clan came over the hills one spring, and nobody ever found out why. My wife and both my boys were on the east wall." His tone stayed the same throughout. "I hold no grudge against old blood, Mizukage. I fear it unanswered. And I'm told one of these three pushes bone out through his own skin."
+"And who holds them? A boy on a field of scrub whom no Kage can command. You stood across from him at the summit, Mizukage."
 
-He spread his hands on the wood.
+Mei remembered. Black lines spreading under his eyes, violet ribs rising out of the floor while her acid ate into them.
 
-"Look at who holds them. A young man on a scrub field by Konoha, whom no village can order to do anything. You faced him at the summit. Whoever keeps that child, keeps her because he allows it."
+"I remember what he was. Look at what he does now. He stepped off his own kinsman's case before anybody asked him to. Two Iron judges read his reports before we see a line." She looked down the row of gray collars. "He could rule alone. He sits beside a midwife. That should frighten this room more than spears."
 
-Mei had faced him. A boy weeping blood, with a cage of violet bones rising around him, standing up inside her acid while it ate the cage.
-
-"I remember what he was," she said. "Now read what he has done. He took his own name off his kinsman's case before a soul asked him to. His reports go to two Iron judges before they come to us."
-
-Her eyes moved down the table, councillor by councillor. "Be afraid of him. I am. But be honest about the reason. He could rule alone, and he sat down on a bench with a midwife instead, and that unsettles you more than any army."
-
-Funayama's voice stayed gentle. "A bench is no home for a little girl."
+"A bench is no home for a little girl."
 
 "Neither was a fish cellar."
 
+They overruled her seven to two.
+
+The council's charter dated from the Bloody Mist. Matters of blood went to a three-quarter vote, and three-quarters could overrule the Mizukage. Mei had meant to tear that clause out in spring.
+
+The clerk wrote the order. An envoy would travel to Kōgetsu and, under the claims article of the Recovery Mandate, ask the bench to return the Yuki girl to Kirigakure.
+
+"My seal is on that mandate," Mei said. "Recovered children stay neutral."
+
+"It also hears claims," Funayama said. "In ink. We learned that from you."
+
+Mei stood behind her chair. "Then send him. When that bench reads Kiri's claim, it reads the cellar ledger beside it, in front of five villages."
+
+Two councillors leaned back from the table.
+
+"Kiri asked for ink," Mei said. "Kiri gets ink."
+
 ---
 
-They outvoted her seven to two.
+Rain slicked the slates of the tower roof after dark. Chōjūrō stood beside her in the wind with Hiramekarei hitched high.
 
-The council's charter dated from the Bloody Mist. The men who wrote it wanted no Mizukage ever able to shelter a bloodline against the village's will. Matters of blood went to a three-quarter vote, and three-quarters could overrule her. Every Mizukage since had promised to tear out that clause. Mei had planned to tear it out next spring.
+"I kept this out of the council room," he said. "On the first of every month I count the Seven's blades below the old armory. One is gone. No broken lock. The case seal was opened clean and pressed back flat."
 
-The clerk read it into the record. An envoy would travel to the treaty land and, under the claims article of the Recovery Mandate, ask its bench to send the Yuki girl home to Kirigakure.
+Two days later, Mei watched the envoy leave by the gate. Mizuchi led, Funayama's lean jōnin. Behind him came a clerk with a leather case, four guards in plain gray, and one tall hooded man at the back with a long canvas bundle across his shoulders, the length of a blade.
 
-"The mandate holds recovered children in neutral care," said Mei. "My seal is on it."
-
-"So it does," said Funayama. "And it gives that bench the hearing of claims. We bring one. To the right bench. In ink." He dipped his head. "We learned that from you."
-
-Mei rose.
-
-"Send him, then." She smiled, and two councillors flinched. "And when that bench hears Kiri's claim, it hears the ledger too. The cellar, the sale, the price. Read out before five villages." She gathered her sleeves. "Kiri asked to be judged in writing. Kiri will be."
-
----
-
-Chōjūrō came to her late, in the rain on the tower roof.
-
-"One more thing," he said, and hitched the sword higher on his back. "I didn't want it said in that room. The blades of the Seven that we brought home after the war. I keep them sealed under the old armory, and I count them on the first of every month." He swallowed. "This month there's a gap."
-
-Mei turned.
-
-"Nobody broke anything. The case seal was opened properly and set back properly, so it would go unnoticed. I only caught it because I count."
-
-"Who can get in?"
-
-"You. Me. The armory master. Any councillor with a reason he'll accept."
-
-The envoy left two days later, and Mei watched from the window. A slender jōnin named Mizuchi at the head, Funayama's man, decent by every account. A clerk with a document case. Four guards in plain gray. And last, walking, a tall man with his hood up and a long canvas bundle tied across his back, exactly the length of a blade.
-
-"No one hauls one of the Seven onto that land to win," Mei said. "They carry it there to make him draw. If he kills the bearer, the world remembers only what he used to be. If he holds back, then Kiri steel came out on neutral soil in the hands of Kiri's own envoy, and my mandate is worth less than that ledger's ash."
+"A sword of the Seven doesn't go onto treaty ground to win a fight," Mei said. "They brought it to make him draw. If he kills the man carrying it, the world remembers the summit. If he holds back, Kiri steel stood on neutral ground under my seal."
 
 "Funayama?"
 
-"I don't know." She turned from the glass. "Go after them. Keep out of sight. If that bundle opens, be the first steel it meets."
+"Maybe. Follow them out of sight. If that cloth comes open, be the one standing in front of it."
 
 ---
 
-Sagi came home to the Land of Grass on foot, through snow, nineteen days after leaving the treaty land. He walked into his village at dusk, with the reed beds frozen white along the road and cook smoke lying flat over the roofs.
+Sagi walked into Ashigaya nineteen snowy days after leaving the treaty land. The reed beds had frozen flat along the dike, and woodsmoke hung low over the thatch.
 
-He had passed White in the autumn, in the last row of the dawn yard, on his ninth try. Every morning of the walk he stopped before sunrise and cupped his hands over the iced ruts until the glow rose. It came pale and steady, like a candle through rice paper. Nobody stood over him to test it. He kept it lit till the sun came anyway.
+He had cleared White in autumn on his ninth try. Every dawn on the road north, he had cupped his bare hands over the iced wheel ruts until the pale glow came up and held.
 
-His village, Ashigaya, had changed hands twice in the war, and he had helped take it both times, under two different flags. Half its houses were standing. The rest had been patched together from the wreckage of the others.
+Half the village still stood. The rest was planks patched together after two armies had passed through it. Eleven old militiamen crowded the back bench of the sake house. One drank through a hollow reed, because he had no hands.
 
-The old militia still drank in the back room of the sake house. Eleven tonight. Every one of them was short something: a leg, a farm, a son. One had no hands at all and sipped his sake through a hollow reed, and the room had long since stopped noticing.
+"Kurogane feeds half the strip," Sagi told them. "Grass and Rain both. Drills the young ones after dark."
 
-They asked about the captain before they asked about anything else.
+Tomo had carried a spear for Kurogane's father. "He brought two hundred of ours past Stone and Cloud and lost no children, and now he sits behind fences drawn by Iron clerks."
 
-"Feeding half the land," Sagi said. "Grass and Rain both. Drilling the young ones at night."
+"They farm," Sagi said. "They eat."
 
-"Of course he is." Old Tomo had carried a spear for Kurogane's father. "He brought two hundred of ours down the north road between Stone and Cloud and never lost a single child. Now they squat on an Uchiha's field with Iron and the Leaf deciding their quarrels."
+"By somebody else's leave."
 
-"They farm," said Sagi. "They're fed."
+They asked him for the captain's dream. Sagi had shared Kurogane's tent for two winters and heard it once, late, from a man drinking off a march.
 
-"Fed by somebody else's leave."
+"Ashigaya," Sagi said. "Nothing burning. A good harvest every fall, and it stays ours. He grew old there. No army came up the north road." His thumb went around the rim of his cup. "Then the moon man pulled it back, and Kurogane woke strapped to a root with dirt in his mouth. He said he'd have crawled back in if he knew how."
 
-The youngest at the table had missed the war by a year, and his jaw stayed tight about it. "Tell the one about the Uchiha."
-
-Tomo turned his cup a full circle before he began.
-
-"The last night, before the moon turned. We were on the ridge with the families. Out east, something stood up out of the plain, made of purple light, taller than our ridge, and it walked. Next to it walked a man on fire with gold. The earth shook under us each time they moved." He drank. "And that thing now lets some Iron clerk draw the line of its fences."
-
-"He asked them to draw it," Sagi said.
-
-"Then it's worse than I thought."
-
-Later the young one asked about the captain's dream. Everyone under that red moon had dreamed something. Most of it had gone thin by now, the way a smell fades from a coat, and people had mostly stopped bringing it up.
-
-Sagi had slept in the captain's tent through two winters. He had heard the dream exactly once, on a march, very late, from a man too drunk to know anyone was listening.
-
-"Grass," he said. "The same fields. Ashigaya. Only nothing was on fire. Every year a harvest, and every year it stayed theirs. He got old there. No army ever came up the north road." He rubbed his thumb along the rim of his cup.
-
-"Then the man who made it took it back, and the captain woke up hanging in a root, with dirt in his teeth. He said he'd have crawled back in on his hands if he'd known how."
-
-The man with no hands set down his reed. For a while the only sound was the fire.
+The handless man set down his reed. Only the pine knots popped in the stove.
 
 ---
 
-The raiders hit the grain store on the second night.
+On the second night, the bars splintered off the grain store. Sagi was at the door with his spear before he was fully awake.
 
-Sagi heard the bar splinter and was up with his spear before he was properly awake. Eight men in the snow outside. No colors on any of them, the sort Grass collects after every war like a riverbank collects driftwood. Two carried sacks out. Four held blades. One had a torch. The eighth stood off to the side, palms pressed together, and Sagi's stomach dropped.
+Eight men stood dark against the snow, wearing no village cloth. Two were hauling sacks, four had steel out, one held a torch, and the last was pressing his palms together for a seal.
 
-Behind him came Tomo with a mattock, then the young one with a carving knife, then the others barefoot with a hoe, a wood axe, a coil of chain. The handless man followed them out empty, because he would not be left indoors. Without a word they closed up in front of the store, shoulder against shoulder.
+Tomo ran out with a mattock. Behind him came the youth with a kitchen knife, old men barefoot with hoes and wood axes, and the handless man, empty-handed, because he would not stay inside. They packed themselves shoulder to shoulder across the planks.
 
-A raider ran at Sagi with a short blade. Sagi cracked the spear butt into his knee and set the point at his throat, and the man lay flat in the snow and did not get up. Tomo's mattock broke another man's wrist.
+A raider lunged. Sagi drove his spear butt into the man's knee and laid the point against his throat. Tomo's mattock cracked another man's wrist.
 
-The one with joined palms finished his seals. Fire roared over their heads into the thatch. The roof caught, the old men twisted round toward it, and the raiders surged into the gap.
+The sealer finished his signs. Fire tore overhead into the dry thatch, and every old head went up while the raiders pushed forward.
 
-Two shapes dropped off the sake house roof.
+Two gray shapes dropped off the sake house roof.
 
-Sagi never saw them touch the ground. He saw the fire-user's hands torn apart before he could finish a second set of signs, and the man doubled over someone's knee. The torch went hissing into the trough. A third raider rose off his feet and came down flat in the drift by someone who had not been standing there a moment before.
+Sagi never saw them land. The fire-user's hands were torn apart before his second sign, and a knee folded him over. His torch hissed out in the water trough. A third raider left his feet and hit a snowdrift hard.
 
-One breath, start to finish. Then the two shapes were back up the wall and gone over the ridge of the roof, gray against gray. Neither spoke a word, and neither wore a forehead protector.
+One breath. Both shapes went up the eaves and over the ridge, without a word, without a headband.
 
-The rest of the raiders fled. The old men threw snow and coats on the burning thatch and saved most of the grain, and then stood panting in their nightshirts, staring up at the empty roofline.
+The raiders ran. The old men heaped snow on the smoking straw until the grain was safe, then stood breathing hard in their wet shirts, squinting at the empty roof.
 
-"Whose were those?" Tomo asked the roof.
+"Whose?" Tomo asked the sky.
 
-Nobody had an answer for him.
+Nobody answered.
 
 ---
 
-On the third night a man in good plain wool took the last seat on the bench and paid for a round before he spoke.
+On the third night, a traveler in fine wool bought the whole bench a round before he sat.
 
-"I'm told you had visitors," he said. "Friends of mine happened by. Glad to help." His eyes went to Sagi. "You're Kurogane Hōsen's man, back from the treaty land."
+"Heard you had visitors," he said, looking at Sagi. "Friends happened to be passing. You serve Kurogane Hōsen."
 
-Sagi said nothing, and the stranger nodded as if he had.
+Sagi said nothing.
 
-"The people I speak for want the Grass roads open and Grass families fed," he said, and laid down a purse that thumped. "And they'd like Grass to stand on its own feet for once. Without Stone. Without the Leaf. Without an Uchiha who lets clerks fence him."
+"The people I speak for want Grass roads open and Grass bellies full." A heavy purse hit the wood. "They'd rather Stone and the Leaf kept out, and the Uchiha too, with his clerks."
 
-"Who are they?" said Tomo.
+"Names?" Tomo said.
 
-"People who pay, and ask for nothing. For now."
+"People paying for your winter bread. Asking nothing today."
 
-Sagi turned one coin over. Bright, heavy, newly struck, and blank on both faces. No village had stamped it.
+Sagi tipped out one coin. Bright, thick, freshly struck, and blank on both sides, with no village stamp at all.
 
-"That's no answer."
+"No answer," Sagi said.
 
-"It's winter bread for every family at this table." The stranger drew on his gloves. "You'll find me one valley over for a week, should the captain care to talk."
+"One valley east, seven days, if your captain wants to talk." The stranger pulled on his gloves and left. Nobody moved toward the door behind him.
 
-When he left, nobody got up to see which road he took. They had all watched what came over the roof with him.
+Two days later, a salt carter came through with news from the south. The Uchiha had gone down a snake's hole in Rice with Leaf shinobi and brought out three children with red eyes, children the Konoha records said had died before they were born. Nine numbers cut into wood somewhere, the carter swore.
 
-Two days later a salt carter came through and told everyone in the sake house his news. The Uchiha from the treaty land had gone down into a burrow of the old snake's in Rice with a Leaf team, and come out carrying children. Three, every one with the Sharingan. Uchiha that Konoha had written off as dead before they were born.
+Tomo stared at the purse. "Uchiha children. On Uchiha ground."
 
-And more out there still. Nine numbers scratched on a wall, the carter swore.
+"Raised by Iron clerks," the youth snapped.
 
-Tomo set his cup down. "Uchiha children. On Uchiha land."
+Sagi weighed it all in his hand with the purse. Kurogane's mouth full of dirt. The purple light that had shaken the ridge. Three small faces jolting south in a cart.
 
-"Brought up by Iron judges," said the young one, "and a fisherman."
+"I'll send word to the captain," he said.
 
-Sagi's eyes went to the purse, which had grown lighter since morning. He thought of the captain walking two hundred people out of a war, and waking in a root and wanting to crawl back. He thought of purple light taller than a ridge, letting a clerk pace out its fences. He thought of three red-eyed children in a cart, on a road he had walked himself.
+"Saying what?"
 
-"I'll send word to the captain."
-
-"What word?"
-
-He had none. Tomo studied him while the fire popped. Then he dipped into the purse, counted ten coins onto the table, and slid them over.
+Sagi had nothing. Tomo pushed ten blank coins across the wood.
 
 "Say we need cloth," Tomo said. "Children mean an heir. An heir means men will want something to march under."
 
-The next morning Sagi bought red cloth from the weaver by the well, thick and good, enough for twelve. She asked him what he wanted it for. He found he only had the short answer in him.
+The next morning, Sagi bought heavy red cloth from the weaver by the well, enough for twelve. She asked him what he meant to sew.
 
 "Banners," he said.
+
+---
+
+Gray dusk pressed against the shutters of the stable's back room on Kōgetsu. Wet charcoal smoke mixed with the smell of radish broth over the hearth.
+
+Sasuke sat cross-legged by the low bench, running a spare kunai across a whetstone. Kaito lay on his stomach with his chin on his forearms, flicking a wood chip across the mat. Akane sat nearer the door, mending a split coat sleeve with quick pulls of gray thread.
+
+Suzu sat curled under the window. Each time she hummed her four low notes, a thin feather of frost spread past the nailheads on the frame.
+
+Boots hit the porch planks hard, and the door banged open on a gust of wet wind.
+
+Suigetsu stood on the step shaking water out of his hair, with a folded letter pinched in his wet fingers. He looked past Sasuke to the hearth, gave a weak grin with no teeth in it, and slapped the paper onto the edge of the table.
+
+"Mist courier," he said. "Thought I'd read it before Akane threw something."
+
+Akane's needle stopped in the sleeve.
+
+Sasuke set the kunai down beside the stone. "Read it."
+
+Suigetsu broke the damp wax with his thumbnail and held the sheet to the firelight.
+
+"Kirigakure's tower seal. Passed seven to two in council, over Mei's vote. Under the claims article of the Recovery Mandate, requests that the Kōgetsu bench transfer the recovered child of the Yuki line, daughter of a Kirigakure woman, to Mist custody for clan protection." He lowered the page.
+
+"Envoy's a jōnin called Mizuchi. Clerk, four guards. He's on foot behind this, and with the passes full of snow it'll be weeks. Funayama's crowd."
+
+Under the window, Suzu's four notes stopped mid-breath.
+
+Frost cracked loudly across the lattice. White feathers ran down the slats toward her cup and crusted the rim of the water solid in two seconds. She dragged her knees up hard against her chest, breath fogging out between her lips.
+
+By the door, Akane got slowly to her feet with the scissors closed in her fist. Her red eyes went across the hearth to Sasuke.
+
+Sasuke stepped over the whetstone and took the letter out of Suigetsu's hand.
+
+He read two lines. His jaw locked until his back teeth ground. The paper crackled in his fist, and bits of wet wax dropped onto the mat.
+
+"Nobody takes her," he said.
+
+It came out loud enough to ring off the rafters. Kaito dropped his wood chip and pulled his shoulders up around his ears.
+
+"Mizuchi can't. Funayama can't. Seven old men in the fog can vote till their seats rot."
+
+He started to tear the letter, stopped himself, and slapped it flat on the table under his palm.
+
+Then he crossed two paces and knelt on the mat beside Suzu, close to the frosted window. The cold came up through the knees of his trousers. He brought his eyes level with hers.
+
+"Listen," he said. "Mist sent a paper that says you belong to them. I'm telling you because I won't hide it from you."
+
+Suzu blinked once. The frost crept half an inch closer to his foot.
+
+"You stay here. I said it in the cellar in Rice, and I'm saying it again. All nine stay under my roof. I don't bend that for a vote, and I don't trade a kid for ink."
+
+Suigetsu rubbed the back of his neck. "Mizuchi's decent enough. Funayama isn't. If Mist puts wax on a bloodline claim, they want the ice behind their own wall."
+
+"Then they can walk up my road and hear me say no to their faces." Sasuke pushed himself up.
+
+He went back to the hearth and stood looking down at the sheet under his kunai. Behind him, Akane laid the scissors in the mending basket and went to stand at Suzu's shoulder.
+
+"He brought guards," Suigetsu said, glancing out at the dark yard.
+
+"Good," Sasuke said.
+
+By the window, Suzu's breathing slowed to a thin vapor. Then her four flat notes started again, barely louder than the broth pot.
+
+Across the sash, the frost kept climbing past the nailheads until it had locked the latch shut.
