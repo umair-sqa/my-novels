@@ -4,9 +4,11 @@
 
 The thaw came early that March, and the roads east of Kōgetsu ran with brown water from morning to night. Gaara had meant to turn back at the Grass border. He was still walking.
 
-Sand was useless in mud. It clotted on his sandals and wouldn't answer. The column crawled at the speed of its worst axle and its slowest grandmother, through villages that had seen too many armies pass, and every one of them watched the carts go by with the same arithmetic in its eyes. How many mouths. How many blades.
+Sand was useless in mud. It clotted on his sandals and wouldn't answer. The column crawled at the speed of its worst axle and its slowest grandmother, through villages that had seen too many armies pass. Every one of them watched the carts go by with the same arithmetic in its eyes. How many mouths. How many blades.
 
-A girl of about seven had attached herself to his left side outside Suna and stayed there. Mio. She carried a cloth bag against her chest with both arms and never set it down. On the third day she'd asked him whether this was the place where you got counted if you asked. He'd said, "Not yet."
+A girl of about seven had attached herself to his left side outside Suna and stayed there. Mio. She carried a cloth bag against her chest with both arms and never set it down. On the third day she'd asked him whether this was the place where you got counted if you asked.
+
+He'd said, "Not yet."
 
 Two weeks out from Suna, she tried once more.
 
@@ -28,7 +30,7 @@ Then he spread his fingers, and the sand rose.
 
 ---
 
-The light was going gray over the western riverbed, and rain spat on the flood. The sand poured from the gourd, lifted off the bank, shook loose from the hems and hoods of four hundred travellers, and ran out across the flood in a flat gray band that stiffened as it went. A cart's width. Two hundred paces long. Brown water slapped at its edges and found no gap.
+The light was going gray over the western riverbed, and rain spat on the flood. The sand poured from the gourd, lifted off the bank, shook loose from the hems and hoods of four hundred travelers, and ran out across the flood in a flat gray band that stiffened as it went. A cart's width. Two hundred paces long. Brown water slapped at its edges and found no gap.
 
 "Walk," Gaara said. "Keep moving. Eyes on the far side."
 
@@ -60,11 +62,53 @@ The ice came through roaring, tore through the empty stretch where his road had 
 
 Under the awning, the Cloud watcher had stopped writing. The Stone watcher had never started. Both had their eyes on the river. Then they turned them on Sasuke, who stood with the heel of one hand pressed to the corner of his eye. When he took it away there was a thread of red on his cheek.
 
-Mio tugged Gaara's sleeve and pointed straight at Sasuke.
+Mio slipped free of her mother's hand and walked toward him. Her cloth bag bumped against her knees.
 
-"Is it him?" she asked. "The one who counts?"
+Sasuke lowered his hand.
 
-Sasuke wiped his cheek with his thumb. "No." He tipped his head toward Tane, who stood at the stable corner with her sleeves shoved past her elbows. "She does."
+She stopped a few steps away and tipped her head back to see him. Her eyes moved from his face to the place where the great arm had vanished.
+
+"Are you the one who counts?" she asked.
+
+"No."
+
+"Then what do you do?"
+
+He glanced toward Tane, who stood at the stable corner with her sleeves shoved past her elbows.
+
+"Ask her. She counts."
+
+Mio studied Tane, then turned back to Sasuke.
+
+"Will she count me today?"
+
+"If you ask."
+
+The girl tightened both arms around her bag and turned toward Tane. Sasuke watched until she reached the stable corner.
+
+Gaara came up beside him.
+
+"Naruto wrote to me in the winter," he said. "Four pages."
+
+Sasuke wiped the blood from his cheek with his thumb. "He writes to everyone."
+
+"Three of the pages were about you."
+
+Sasuke's thumb stopped on his cheek.
+
+"He wrote that you don't sleep. That you sit on a well at night and count roofs." Gaara kept his eyes on the river. "He asked me to come and see whether he was right."
+
+"And?"
+
+Gaara turned his head. His pale eyes went over the dried blood, the cracked lips, the coat buttoned wrong at the throat.
+
+"He's right," Gaara said. "I'll write and tell him so."
+
+Sasuke's jaw set. "Don't."
+
+"I already promised him." A corner of Gaara's mouth moved, the smallest thing. "He made me put it in writing."
+
+Sasuke held his eyes for three breaths. Then he walked off toward the stable, where Tane was already counting.
 
 ---
 
@@ -78,9 +122,11 @@ They'd roughed out the first article already, on who counted. The second had sta
 
 "Nobody's stepping round anything," Tane said.
 
-"Then I'll say it." Kurogane set both palms flat on the wood. "The founder has no children. If he falls, someone follows.
+"Then I'll say it." Kurogane set both palms flat on the wood. "The founder has no children. If he falls, someone follows."
 
-"So we name who comes next, today. We have three children here with the eyes from father and mother both." He didn't say the names. Everyone at the table knew them. "Write them down as heirs. Raise them for it. Then nobody can break the line, and the villages can see that for themselves."
+His eyes went round the table.
+
+"So we name who comes next, today. We have three children here with the eyes from father and mother both. Write them down as heirs. Raise them for it. Then nobody can break the line, and the villages can see that for themselves."
 
 Nobody spoke. The short leg of the table knocked once as Kaji shifted his weight.
 
@@ -100,7 +146,9 @@ Sasuke drew a folded sheet from inside his coat and dropped it in the middle of 
 
 "The paper makes this a crown," he said. "He's right about that. And every village will want to know where its walls are. So I drew them myself, first."
 
-He tapped the sheet. "The crown answers to the founding paper. The court can try the crown. The crown commands no armed men, under any name. It can't raise a levy or a tax the council hasn't voted. There's more. Read it."
+He tapped the sheet.
+
+"The crown answers to the founding paper. The court can try the crown. The crown commands no armed men, under any name. It can't raise a levy or a tax the council hasn't voted. There's more. Read it."
 
 Kurogane read it to the bottom. Nothing in his face moved.
 
@@ -122,23 +170,15 @@ The door shut behind him. Through it, before he reached the stairs, the Grass ca
 
 ---
 
-March went by in pieces, a few lines of law at a time. The snow drew back to the shade under the eaves, the riverbed ran with meltwater, and the evenings got long enough to work by.
+March went by a few lines of law at a time. Every resident could be counted on the day they asked, and newcomers earned a vote after a full season.
 
-In the second week the first article was nailed to the board. Ask, and you were counted that same day, if you lived here. Newcomers got a vote on the land's laws once a whole season had passed under them.
+The five lockhouse guards were tried and set to repay Taki for every lamp burned in the cave and to work the falls path until Taki's elders released them. The lockhouse boy's scrap became its own line: anyone the land held could ask, and count, from the day their holding ended.
 
-The newcomers read it, all four hundred. Plenty were livid. Kurogane gave up most of his evenings to sitting at their fires while they yelled at him, nodding, refilling their tea.
-
-That same week the stable became a courtroom for the five lockhouse guards. Seri of Taki sat at the far end with the three judges, the scar through her eyebrow pale in the lamplight, as her elders had been promised.
-
-The five admitted all of it. The bench wrote that their orders accounted for what they'd done and forgave none of it. Each owed Taki a jar of oil for every lamp the cave had burned, and their backs on the falls path where Taki carries its dead, until Taki's elders called them off.
-
-All through the trial, the lockhouse boy's scrap stayed nailed under the old sheet. The circle spent two whole nights on it. What they wrote went up as its own line under the first article. *Anyone held by the land may ask, and counts from the day the holding ends.*
-
-He read it on a crutch Kaji had cut him from ash. Then he hobbled over to the stable step, where Akane sat with a rag and a pot of oil and her fork across her knees, and planted himself in front of her, arms rigid at his sides.
+The lockhouse boy read it on a crutch Kaji had cut him from ash. Then he hobbled over to the stable step, where Akane sat with a rag and a pot of oil and her fork across her knees, and planted himself in front of her, arms rigid at his sides.
 
 "How'd you get a name?" he asked.
 
-Akane looked up the whole length of him. He was a head taller than her and held himself stiff, waiting for an order.
+Akane's eyes went up the whole length of him. He was a head taller than her and held himself stiff, waiting for an order.
 
 "Off a jar," she said. "Madder root. It's for the blood. I read the label and decided it was about me." One shoulder went up. "Then I said it out loud. Anybody who laughed, I made them quit."
 
@@ -180,4 +220,6 @@ From the stable door, Akane followed the Grass captain with her eyes all the way
 
 Akane chewed on it.
 
-"So you need one more," she said. "And he's already a third of what you've got." She went back inside.
+"So you need one more," she said. "And he's already a third of what you've got."
+
+She went back inside.
