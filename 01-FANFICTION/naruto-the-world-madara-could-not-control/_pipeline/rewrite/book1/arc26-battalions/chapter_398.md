@@ -1,6 +1,6 @@
 # Chapter 398: A Hundred Names
 
-*2 to 9 April, year eighteen. The Council room above the long hall, and the north paddocks of the land, in the first plowing week.*
+*2 to 9 April, year eighteen. The Council room above the Gate Hall, and the north paddocks of the land, in the first plowing week.*
 
 ---
 
@@ -58,7 +58,7 @@ It came down to one question in the end, and Kurotsuchi asked it, leaning on the
 
 A million people to a battalion. A hundred companies of ten thousand, each of those a hundred squads.
 
-A career shinobi at the top of every company, Kakashi's proposal said, and a samurai beside him as his second, and under them the kindled, and every squad of a hundred kindled with one trained shinobi at its heart. One hundred and ten thousand shinobi across the hundred battalions. Twelve thousand samurai. It had taken Shikamaru eight nights to make the arithmetic close, and it still only just did.
+A career shinobi at the top of every company, Kakashi's proposal said, and a samurai beside him as his second, and under them the kindled, and one trained shinobi at the heart of every ten squads. One hundred and ten thousand shinobi across the hundred battalions. Twelve thousand samurai. It had taken Shikamaru eight nights to make the arithmetic close, and it still only just did.
 
 "The shinobi," said Darui. "They can feel what's coming. A samurai can't sense chakra."
 

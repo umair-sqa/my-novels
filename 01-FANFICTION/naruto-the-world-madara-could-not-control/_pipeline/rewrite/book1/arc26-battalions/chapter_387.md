@@ -22,7 +22,7 @@ Hinata made the sign.
 
 The square opened up around her into pathways and channels and nothing.
 
-That was the first thing. It was nothing. There was no chakra in the paving, none in the houses, none in the old lamps, which burned on something that was not chakra and never had been. Hamura's people had built a city that her eyes could pass through like glass. She had found it beautiful in November. She found it frightening now.
+That was the first thing. It was nothing. There was no chakra in the paving, none in the houses, none in the old lamps, which burned on something that was not chakra and never had been. Hamura's people had built a city that her eyes could pass through like glass. In November she had stood in it a long time, looking. Now she kept her back near a wall.
 
 Round the kunai the stone was clean.
 
@@ -166,7 +166,7 @@ Kirie wrote it all down. She wrote the time, and the names, and the shape of the
 
 While they worked, Hinata sat on the third bench with Neji, out of the way, and let her eyes rest. They ached behind the brows, a dull pressure, as they did after a long day on the stations.
 
-"What did it want?" she said. "Sitting here. Five months."
+"What did it want?" she said. "Sitting here all that while."
 
 Neji was quiet a while.
 
@@ -180,7 +180,7 @@ Minato set a new kunai in the floor of the aisle, just in front of the barrier.
 
 "If anything sits down here again," he said, "I'll know."
 
-Tamaki chose the watch on the spot: two Purples from the stations, on six-hour turns, with a hand bell on a cord and orders to ring it at anything at all, a draught, a sound, a speck of dust that moved.
+Tamaki chose the watch on the spot: two Purples from the stations, on six-hour turns, with a hand bell on a cord and orders to ring it at anything at all, a draft, a sound, a speck of dust that moved.
 
 They gathered their things. Tamaki let her hands go last, carefully, and stood, and the barrier stayed.
 

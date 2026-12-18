@@ -16,17 +16,17 @@ Natsu read him the Cloud. Then the Sand, and the Mist, and the land's own, stand
 
 "I'll tell her."
 
-"Tell her kindly. She's frightened of you."
+"Tell her kindly. Her hand shakes when she writes to you."
 
 Natsu lowered the papers. Outside, on the Gate Hall roof, the pigeons were walking up and down the ridge tiles in the sun, and a cart was being unloaded in the yard below with a lot of shouting about a cracked wheel.
 
 Natsu blinked. "Of me?"
 
-"You've got Sasuke's eyes." Okabe smiled at the ceiling. "Everyone's a little frightened of you. You never noticed."
+"You've got Sasuke's eyes." Okabe smiled at the ceiling. "Everyone sits up straighter when you come in. You never noticed."
 
 ---
 
-Sakura came at noon and stayed an hour. She came out of the bedroom with her face very calm and her hands still faintly green, and stood in the outer room by the cold stove pulling her gloves on, one finger at a time.
+Sakura came at noon and stayed an hour. She came out of the bedroom with her face smoothed flat and her hands still faintly green, and stood in the outer room by the cold stove pulling her gloves on, one finger at a time.
 
 "His lungs," she said. "It's been his lungs since autumn. They're full." She did up the last button. "I can make it easier. That's all I can do now. He knows."
 
@@ -130,7 +130,7 @@ Natsu wiped his nose on his sleeve.
 
 "Who'll count now?" he said.
 
-Kenzō looked down at him. Something moved in his face, a kind of tired fondness, and he cuffed Natsu gently on the crown with his left hand.
+Kenzō looked down at him. The lines round his eyes eased, and he cuffed Natsu gently on the crown with his left hand.
 
 "You," he said. "Idiot. Who else?"
 

@@ -110,7 +110,7 @@ The pucker closed. The shield went smooth.
 
 And down the whole length of the ring, from station to station round the world, Sasuke heard the hum stop.
 
-He hadn't known how loud it was until it stopped. The quiet came in like cold water. He sat back on his heels on the deck with the blade still in his hand and the blood dripping off his jaw, and breathed.
+He hadn't known how loud it was until it stopped. The quiet came down over the deck all at once. He sat back on his heels on the deck with the blade still in his hand and the blood dripping off his jaw, and breathed.
 
 Toki was staring at his palm.
 

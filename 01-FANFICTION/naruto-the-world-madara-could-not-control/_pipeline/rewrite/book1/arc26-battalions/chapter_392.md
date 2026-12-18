@@ -42,7 +42,7 @@ Kakashi got up off the bench and went over and rested a hand on Shun's nape, and
 
 ---
 
-It got round the land by noon. By supper it had got round the Leaf.
+It went round the land by noon. By supper it had reached the Leaf.
 
 By the next morning there was a letter on the Council table from the Hyūga elders, sealed in white wax, four pages long, and Minato had it open in front of him when Kakashi came in.
 
@@ -60,9 +60,9 @@ Kurotsuchi had her boots on the chair rung again. Temari had her chin on her fis
 
 "Then the Council decides whose face."
 
-There it was. Kakashi had known it was coming since Kōji went dark three years ago; he had seen it in Shikamaru's slate before anybody said it aloud. He sat with his hands loose on the table and his plain eye on Kurotsuchi.
+There it was. Kakashi had known it was coming since Kōji went dark three years ago; he had seen it in Shikamaru's slate before anybody said it aloud. He sat with his hands loose on the table and his plain eyes on Kurotsuchi.
 
-"A licence," said Temari. She said it carefully. "A list. Each nation puts forward its names. The Council approves them. Sasuke lights who's on the list."
+"A license," said Temari. She said it carefully. "A list. Each nation puts forward its names. The Council approves them. Sasuke lights who's on the list."
 
 "Hyūga want their names on it," said Minato, still reading. "And they want the right to strike other names off."
 
@@ -154,7 +154,7 @@ Kakashi turned the note over in his fingers.
 
 "You," said Akane. "Under me. You haven't got anything else to do."
 
-He laughed. It came out of him before he could stop it, the first time in a week, short and surprised, and it echoed in the little dark room. Akane's mouth went up at one corner.
+He laughed. It came out of him before he could stop it, the first time in a week, short and sharp, and it echoed in the little dark room. Akane's mouth went up at one corner.
 
 "The Eye corps," she said. "Shun says it's a stupid name. I told him to think of a better one."
 
@@ -196,6 +196,6 @@ Sasuke reached out and laid two fingertips on her brow, very lightly, between th
 
 The kitchen was silent. The kettle ticked on the stove. Outside a dog barked somewhere and stopped.
 
-Sasuke took his hand away. He stayed crouched where he was, very still, with his one eye on her face.
+Sasuke took his hand away. He stayed crouched where he was, very still, with his left eye on her face.
 
 Sasuke's daughter opened her eyes, and one of them was red.

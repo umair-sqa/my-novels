@@ -24,7 +24,7 @@ And in the front three rows, on the floor, between two lines of Leaf guards wear
 
 ---
 
-There were a hundred and nine of them.
+There were a hundred and seven of them.
 
 Three of the old ones had died in the week after the crater, quietly, in their sleep, emptied too far to come back. Kirie had read their names into the record on the first day. Everyone else who had knelt at the roots was here, and the fourteen from the infirmary with them.
 
@@ -138,7 +138,7 @@ He stood up without being asked, and one of the Leaf guards stepped toward him a
 
 "Mother cut it," said Gonzō. His voice was very deep and very flat. "On our table. I said not to. Then I ate my piece."
 
-His thumbs worked against each other. "I'm not sorry I ate it. It's quiet in me now. For the first time since I was little. I'll be sorry for the other things. I'll be sorry for Ryōji every day. You can't do anything worse to me than that."
+His thumbs worked against each other. "I won't take back eating it. It's quiet in me now. For the first time since I was little. I'll answer for the other things. I'll answer for Ryōji every day. You can't do anything worse to me than that."
 
 He sat down again.
 

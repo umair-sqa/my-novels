@@ -76,7 +76,7 @@ She came straight across the frozen yard in her long coat with her red hair comi
 
 "Sakura told everybody, then."
 
-"Sakura told me." Karin stepped inside and pulled the door to. "Because Nobody else here can do a thing about it."
+"Sakura told me." Karin stepped inside and pulled the door to. "Because nobody else here can do a thing about it."
 
 Naruto pulled his shirt back on, slowly, one arm at a time. "Karin."
 
@@ -136,7 +136,7 @@ Karin let go of his hand. She held her own up in the lamplight and turned it ove
 
 The tips of three fingers had gone gray to the first knuckle.
 
-"Huh," she said. She sounded pleased.
+"Huh," she said, and her mouth went wide at one corner.
 
 Kushina came down off the fence. She walked across the ring in her straw sandals, past the Kindlers rubbing the backs of their hands, and crouched beside Karin and took the gray fingers in hers and turned them to the lamp.
 

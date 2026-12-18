@@ -16,7 +16,7 @@ Toma had the last place on the bench, the number one on his sleeve, and Kirie be
 
 Naruto came out of the house with Hinata. The gray arm was strapped to his chest under his shirt. He rolled his right shoulder, and grinned at the bench, and the bench didn't grin back.
 
-"Okay," he said. "Who's scared?"
+"Okay," he said. "Whose hands are shaking?"
 
 Every hand went up but Toma's.
 
@@ -52,7 +52,7 @@ Kirie said, "Well?"
 
 ---
 
-On the second night Toma lit the net-mender.
+On the third night Toma lit the net-mender.
 
 They did it on the root ground at the south end of the yard, where the old white runners came up through the dirt in long gray ridges and the lit people slept their nights on mats. There were lamps on poles. There were six medics. Kakashi stood just outside the ring of lamps, very still, and said nothing at all.
 
@@ -96,7 +96,7 @@ Each time she wrote it in her book.
 
 *Link five. Took. Very slow. Sweated for one night only.*
 
-By then the yard had stopped being quiet. Word had got round.
+By then the yard had stopped being quiet. Word had gotten around.
 
 People came to the fence at night to watch, from the lane and the town, and from farther than that: Cloud medics who'd come through the gates to learn, and a Stone captain Kurotsuchi had sent to stand at the corner with his arms folded and count.
 
@@ -156,7 +156,7 @@ Naruto said, from the sink, "Who's eight?"
 
 ---
 
-She said yes at midnight. She'd hated herself for saying it before the word was finished.
+She said yes at midnight. Her fingers had curled into her palm before the word was finished.
 
 The boy from link seven sat behind Isaku on the root ground with his cool hand lifted, and set it down, and they waited.
 

@@ -32,7 +32,7 @@ The gray band went up from the beach into the scrub. A hundred yards wide. Grass
 
 He followed it inland for ten miles at a jog before he understood.
 
-It curved. Gently, steadily, north and then west, through the hills behind the coast, as a river bends round high ground. He climbed a ridge and stood on top of it and turned slowly round, and far off to the north-west, so far it was only a smudge on the edge of the sky, he could see the long blue line of the Kōgetsu hills.
+It curved. Gently, steadily, north and then west, through the hills behind the coast, as a river bends round high ground. He climbed a ridge and stood on top of it and turned slowly round, and far off to the northwest, so far it was only a smudge on the edge of the sky, he could see the long blue line of the Kōgetsu hills.
 
 The gray was going home.
 
@@ -76,7 +76,7 @@ It was dusk when he came round the point. The sea had gone the color of slate an
 
 Someone was sitting on top of it, fishing.
 
-A broad straw hat. A gray coat. A long bamboo rod held loose in both hands, its line going out from the tip and up, up, at a steep slant into the evening air, where it went thin and gold and vanished against the sky. It ran away north-west. Toward the hills. Toward Kōgetsu.
+A broad straw hat. A gray coat. A long bamboo rod held loose in both hands, its line going out from the tip and up, up, at a steep slant into the evening air, where it went thin and gold and vanished against the sky. It ran away northwest. Toward the hills. Toward Kōgetsu.
 
 The man on the rock didn't turn his head.
 

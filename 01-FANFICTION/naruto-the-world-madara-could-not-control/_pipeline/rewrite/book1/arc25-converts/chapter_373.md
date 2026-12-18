@@ -58,7 +58,7 @@ On the sixth, in the late afternoon, Kirie stood in the river street outside num
 
 "We have food."
 
-The same words. Kirie heard them land on her like cold water. She had heard Okabe tell it: *We have food. From our own store.*
+The same words. Kirie's hand stopped on the doorframe. She had heard Okabe tell it: *We have food. From our own store.*
 
 "May I see your hands?"
 

@@ -32,7 +32,7 @@ Kurotsuchi had brought a map.
 
 She had it pinned across the Council table with four ink stones when they came in, a big sheet of the five nations with the gates marked in red. She had drawn circles on it in charcoal.
 
-A circle round every hidden village. A circle round every town in the Land of Earth with more than five thousand people in it. Little numbers beside each circle, in her quick angry hand.
+A circle round every hidden village. A circle round every town in the Land of Earth with more than five thousand people in it. Little numbers beside each circle, in her quick, stabbing hand.
 
 She didn't take her eyes off it while they set Okabe's chair down at the end of the table. When he was settled she glanced up once, and her jaw tightened, and she went back to the map.
 
@@ -52,7 +52,7 @@ Shikamaru, on the window bench with his coat collar up, said nothing. He had his
 
 ---
 
-Darui spoke first, which surprised Kenzō. The Raikage had been quiet all winter.
+Darui spoke first, and Kenzō looked up from Okabe's chair. The Raikage had been quiet all winter.
 
 "Cloud tried that once," he said. He was rubbing the wrist of his bad arm. "In the Third War. The old Raikage took every boy over fourteen. We won the battles we fought." He stopped rubbing. "We lost a generation. You can still see it. There's whole streets in the Cloud where there's nobody my father's age."
 
@@ -78,7 +78,7 @@ Kurotsuchi's face had gone red to the ears. She opened her mouth.
 
 Sasuke stood up.
 
-He had been on the window bench next to Shikamaru all morning with his arms folded and his eye shut, and Kenzō had thought he was asleep. He walked to the table now and stood over Kurotsuchi's map, hands in his pockets, studying her charcoal circles.
+He had been on the window bench next to Shikamaru all morning with his arms folded and his eyes shut, and Kenzō had thought he was asleep. He walked to the table now and stood over Kurotsuchi's map, hands in his pockets, studying her charcoal circles.
 
 "Who lights them?" he said.
 
@@ -98,7 +98,7 @@ Kurotsuchi had stood up too. They were the same height, nearly. "You'd stop ligh
 
 "You can't."
 
-"We can." Sasuke said it quietly, in the flat tone he used for prices. "Your Council works. I like your Council. It works because Madara went quiet in the hills and Naruto and I decided to let it work. If we want a thing done, you can't stop it. If we don't, you can't make us." He took his finger off the map. "So pick a different law."
+"We can." Sasuke said it quietly, in the flat tone he used for prices. "Your Council works. I've no quarrel with your Council. It works because Madara went quiet in the hills and Naruto and I decided to let it work. If we want a thing done, you can't stop it. If we don't, you can't make us." He took his finger off the map. "So pick a different law."
 
 Kurotsuchi's hands were flat on the table. Her knuckles had gone white.
 
@@ -156,7 +156,7 @@ The third was twelve. No child under twelve lit at all, in any ring or chain, fo
 
 The fourth was Kurotsuchi's. Every nation's kindled could be called to defend their own nation, by that nation's law. But none of them could be sent through a gate to fight abroad unless they agreed to go. She had wanted *must* and the Council had given her *may*, and she had taken it.
 
-The fifth was the one that made Sasuke open his eye. The battalions, when there were battalions, would answer to the Council, and to no single nation: the Stone had no claim, the Cloud had no claim, and the land had none either.
+The fifth was the one that made Sasuke open his left eye. The battalions, when there were battalions, would answer to the Council, and to no single nation: the Stone had no claim, the Cloud had no claim, and the land had none either.
 
 "The land too," Kurotsuchi said, watching him.
 

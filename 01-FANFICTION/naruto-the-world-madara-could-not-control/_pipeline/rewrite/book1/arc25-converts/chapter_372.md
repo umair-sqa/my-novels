@@ -74,7 +74,7 @@ At number six, an old man sat on his step in a padded coat with a bucket beside 
 
 "Near ten."
 
-Masao frowned at that, puzzled, and his eyes slid shut again.
+Masao's brows pulled together, and his eyes slid shut again.
 
 At number nine there was a little girl asleep on the stairs inside the open door, curled on her side with a rag doll under her cheek. Her mother came to the door when Natsu called, a thin woman with her hair half pinned, and stood holding the frame.
 
@@ -132,7 +132,7 @@ She waited. Her face did nothing at all. Her skin had a good color, he noticed. 
 
 "From our own store." The stick tapped once on the boards. "It's not against the law to eat your own rice, magistrate. Or is that new too?"
 
-Behind her the house was dim. It was warm. Okabe felt the warmth come out round her into the cold street and stood a moment with it on his face, puzzled, because there was no fire.
+Behind her the house was dim. It was warm. Okabe felt the warmth come out round her into the cold street and stood a moment with it on his face, his brows drawn in, because there was no fire.
 
 "May I come in?"
 
@@ -140,7 +140,7 @@ For a long moment the old woman weighed him. Then she stepped back and let the d
 
 ---
 
-The kitchen was clean. That surprised him most. The hearth had been swept down to the stone and the ash bucket stood empty beside it, and on the shelf over the hearth stood five bowls, dry and stacked, with dust in the topmost.
+The kitchen was clean. Okabe stopped on the threshold. The hearth had been swept down to the stone and the ash bucket stood empty beside it, and on the shelf over the hearth stood five bowls, dry and stacked, with dust in the topmost.
 
 Gonzō sat at the table. He was a very big man, broad as a door, who carried timber for the station builders in summer and broke ice in winter, and he took up one whole side of the bench.
 

@@ -86,7 +86,7 @@ Naruto knelt there with the gray arm stretched out in front of him toward the hi
 
 The fisherman pulled.
 
-For the first ten minutes it was like that. A long, steady haul, and the roots creaking, and then a slackening, and then another haul. The rhythm of a man with three years of river behind him. Naruto knelt in it and let it come and go through him.
+For the first ten minutes it was like that. A long, steady haul, and the roots creaking, and then a slackening, and then another haul. The rhythm of a man with two years of river behind him. Naruto knelt in it and let it come and go through him.
 
 Then the fisherman changed.
 
@@ -174,11 +174,11 @@ Kurama opened one eye. It was very large and very red and quite calm.
 
 "I'm not letting him take you," said Naruto. "I'll pull my own arm off first."
 
-*I know you will. That's what worries me.* The fox lifted his head off his paws, slowly. *Listen to me. Stop pulling against him.*
+*I know you will. That's the trouble.* The fox lifted his head off his paws, slowly. *Listen to me. Stop pulling against him.*
 
 "What?"
 
-*He's been fishing for three years, brat. He knows how to tire a fish. You fight him, you tire, you break, and he lands what's left.* The great head turned toward the line, toward the dark. The eye narrowed. *So we stop being a fish.*
+*He's been fishing for two years, brat. He knows how to tire a fish. You fight him, you tire, you break, and he lands what's left.* The great head turned toward the line, toward the dark. The eye narrowed. *So we stop being a fish.*
 
 Naruto stared at him.
 

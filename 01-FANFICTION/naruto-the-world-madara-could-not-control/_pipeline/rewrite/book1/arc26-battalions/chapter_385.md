@@ -40,7 +40,7 @@ And on the wall bench under the window, where nobody had told them to sit, sat N
 
 Shikamaru took his place and put both hands on the table.
 
-"One battalion takes twenty-seven years," he said. We need a hundred. Ishiki says some years. A few." He let it sit. "So. Who's got something?"
+"One battalion takes twenty-seven years," he said. "We need a hundred. Ishiki says some years. A few." He let it sit. "So. Who's got something?"
 
 ---
 
@@ -74,7 +74,7 @@ He took one out now and raised it, as a student does.
 
 "We know," said Kurotsuchi.
 
-"From very close. With a plain eye." Kakashi tapped under the healed one, the eye Naruto had given him back, dark and ordinary. "I can't see chakra anymore. So I've had to watch everything else. Their faces. Their hands. What they do in the first three days."
+"From very close. With plain eyes." Kakashi tapped under the healed one, the eye Naruto had given him back, dark and ordinary. "I can't see chakra anymore. So I've had to watch everything else. Their faces. Their hands. What they do in the first three days."
 
 He crossed to the slate and picked up the chalk.
 
@@ -102,7 +102,7 @@ Shikamaru heard Natsu's brush stop. Out in the corridor a guard coughed, and dow
 
 Nobody said anything. Then everybody said something at once, and Shikamaru let them, and watched Sakura.
 
-She'd been sitting by the door with her medic's case at her feet, because Okabe's cough had got worse and she'd come straight from his bedside. She hadn't moved. Her face had gone flat and careful, the face she wore over a bad wound before she'd decided what to do about it.
+She'd been sitting by the door with her medic's case at her feet, because Okabe's cough had gotten worse and she'd come straight from his bedside. She hadn't moved. Her face had gone flat and careful, the face she wore over a bad wound before she'd decided what to do about it.
 
 When the noise dropped, she said, "Two burned."
 
@@ -192,7 +192,7 @@ Naruto turned his head. "You volunteering?"
 
 The room went still at that.
 
-It was Ishiki who broke it. He'd sat through the whole thing with his long hands folded on his stick, eyelids lowered. Now he lifted his head now and looked at Kakashi, and said, mildly, "In the old fields, the clan had a word for this. For a fire handed on from hand to hand." He paused. "They used it when they burned a world."
+It was Ishiki who broke it. He'd sat through the whole thing with his long hands folded on his stick, eyelids lowered. Now he lifted his head and looked at Kakashi, and said, mildly, "In the old fields, the clan had a word for this. For a fire handed on from hand to hand." He paused. "They used it when they burned a world."
 
 Kakashi met his eyes. "Then I'll use another one."
 

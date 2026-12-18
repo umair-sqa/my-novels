@@ -8,7 +8,7 @@ The first ring went through the gate at sundown, forty people in gray shifts, ba
 
 Kenzō stood by the ring stone at Greenreach and counted them through. He kept the count on a tally board hung from his neck, his left thumb pushing beads along a wire, his right hand shut in its sleeve.
 
-Forty. Then the medics, four of them, with lamps and water skins and the folded stretchers. Then the Kindler for the night, a Leaf chūnin called Ebisu's nephew by everyone because nobody could remember the boy's own name, and he hated it.
+Forty. Then the medics, four of them, with lamps and water skins and the folded stretchers. Then the Kindler for the night, a Leaf chūnin called Ebisu's nephew by everyone because nobody could remember the boy's own name, and his jaw went tight every time he heard it.
 
 "Seventh ring?" the boy asked.
 
@@ -130,7 +130,7 @@ It still came to four rings a night, where they had run eight. Shikamaru wrote t
 
 Ironfall was worse.
 
-Kenzō went through on the fifteenth with Kurotsuchi's man, a quarry captain named Tetsuji who did not like him. The sage ground at Ironfall lay in the bowl below the Hive Mountain, black rock and red dust, where nothing grew at all. The Stone kindled its own people there, two rings a night, and it had begun to say it would take no one else's.
+Kenzō went through on the fifteenth with Kurotsuchi's man, a quarry captain named Tetsuji who answered him in single words. The sage ground at Ironfall lay in the bowl below the Hive Mountain, black rock and red dust, where nothing grew at all. The Stone kindled its own people there, two rings a night, and it had begun to say it would take no one else's.
 
 "There's nothing here to rest," Tetsuji said. He kicked at the dust. "Rock doesn't tire like your beans. But it's ours. We bled for it." He looked down at Kenzō's closed right hand, then away. "You've got your plain. Sort out your own ground."
 
@@ -172,7 +172,7 @@ Kenzō unfolded the map. It was rough, drawn in Sasuke's sharp hand with charcoa
 
 "The Council will want it," Kenzō said. "Mist will want it, it's past Saltglass. Cloud will want it because Mist wants it. Stone will say it's owed one."
 
-"Let them bid." Sasuke shut his eye. "We found it. We bid first."
+"Let them bid." Sasuke shut his eyes. "We found it. We bid first."
 
 ---
 
@@ -182,9 +182,9 @@ Shikamaru wrote it, sitting in his coat at the council table with his chin on hi
 
 The land asked for Stillwater as a sage ground held in common, for the kindling of any nation's volunteers under the Kindling Law, with the land to keep the gate and the rings and the medics, and every nation to send its people through on a list kept by Natsu at the bench.
 
-"Common ground," said Sasuke, from the window bench, without opening his eye. "Kurotsuchi'll hate that."
+"Common ground," said Sasuke, from the window bench, without opening his eyes. "Kurotsuchi'll fight that."
 
-"Kurotsuchi hates everything at first," said Shikamaru. "Then she counts it."
+"Kurotsuchi fights everything at first," said Shikamaru. "Then she counts it."
 
 Outside, the light came gray over the land's roofs, and the first of the night's rings came back through the main gate from Greenreach, forty people in gray shifts, yawning, carrying their sandals. Somebody among them was laughing quietly. Somebody else held a hand up to the dawn and turned it over and over, watching nothing Kenzō could see.
 

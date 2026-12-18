@@ -24,9 +24,9 @@ Into the water. Ankle deep, knee deep, waist deep, the children carried. They di
 
 "They're drinking the bay," said a voice behind him.
 
-Minato turned. Kakashi had come through on his mark too, a breath behind, and stood at his shoulder in a rain cape with the plain eye narrowed.
+Minato turned. Kakashi had come through on his mark too, a breath behind, and stood at his shoulder in a rain cape with both plain eyes narrowed.
 
-"The chakra in the water," said Minato. Every living thing in the bay has some. Fish. Weed." He swallowed. "They're taking all of it, and what's left can't move."
+"The chakra in the water," said Minato. "Every living thing in the bay has some. Fish. Weed." He swallowed. "They're taking all of it, and what's left can't move."
 
 On the nearest Mist boat, a swordsman stood up at the bow and swung. A crescent of pressure tore across the water toward the walkers, the kind of cut that would split a hull. A gray-haired man at the front of the road raised his open hand toward it.
 
@@ -104,7 +104,7 @@ Mitsu was behind him, with Gonzō a huge shape beside her. And on the far side, 
 
 "Ryōji," Minato called.
 
-The boy's head came round. He saw Minato on the buoy, and his face did something complicated. Then he turned it away and kept walking.
+The boy's head came round. He saw Minato on the buoy, and his lips parted and pressed shut. Then he turned his face away and kept walking.
 
 "Ryōji, stop. Come here to me. Just you." Minato crouched on the buoy and held out his hand, open, empty. "Your mother can come too. Nobody's going to hurt you."
 
@@ -140,7 +140,7 @@ It took him in the chest. Minato heard it over the rain. The boy went backward o
 
 Mitsu screamed.
 
-It was the first sound of anger the north lane had made all night, and it went through all of them. Minato felt it go. A hundred faces turned toward the east shore, toward Kurotsuchi's line, and every palm on the road came up.
+It was the first raised voice the north lane had heard all night, and it went through all of them. Minato felt it go. A hundred faces turned toward the east shore, toward Kurotsuchi's line, and every palm on the road came up.
 
 Gonzō went into the water after his son. He came up holding him, and Ryōji's head lay back over his father's arm with his mouth open, and the rain fell into it.
 

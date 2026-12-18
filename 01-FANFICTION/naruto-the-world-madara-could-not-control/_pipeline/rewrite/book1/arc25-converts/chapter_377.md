@@ -108,7 +108,7 @@ Sasuke came up the hill road on the evening of the second, with Toki limping bes
 
 He didn't come inside. He stood in the infirmary yard under the dripping eaves and waited for her, and when she came out, drying her hands, he told her in the fewest words he had.
 
-The reeds were empty. The fisherman's stall, the boat in the reeds, the bend below the ferry where he had sat for three years: empty. They had followed the line out of the fruit in the cellar jar, and it ran to the bay and out through the gap in the boom and on, over the sea, south and east, until even the left eye lost it in the dark.
+The reeds were empty. The fisherman's stall, the boat in the reeds, the bend below the ferry where he had sat for two years: empty. They had followed the line out of the fruit in the cellar jar, and it ran to the bay and out through the gap in the boom and on, over the sea, south and east, until even the left eye lost it in the dark.
 
 "He went with them," said Sasuke. "On the boats. He'll be holding them all on one line." His jaw shifted. "Fish on a stringer."
 

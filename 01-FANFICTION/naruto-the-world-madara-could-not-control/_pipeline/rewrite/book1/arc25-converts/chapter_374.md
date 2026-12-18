@@ -86,7 +86,7 @@ He saw her and stopped rowing. The skiff drifted in sideways and bumped her boat
 
 His eyes went to her hand. To what was in it.
 
-Kirie waited for him to grab it. To knock it into the river, or shout, or take her wrist. He was very strong, and he loved her, and she would have understood.
+Kirie waited for him to grab it. To knock it into the river, or shout, or take her wrist. He was very strong, and he had met her at the landing with a lantern every night for four years, and she would have understood.
 
 He did none of those things. He tied the skiff to her stern ring with a careful knot, and climbed over into her boat, which rocked and settled under him, and sat down on the bench beside her. Their shoulders touched. He put his lantern down on the boards beside hers.
 

@@ -30,9 +30,9 @@ Raise the wall. Hold the wall.
 
 Sasuke was on the rise to the north, alone.
 
-He had one hand in a pocket and his one eye open, and he was watching at the white sky. There was nothing up there. Toki looked anyway, out of habit, and saw nothing, and wrote nothing down.
+He had one hand in a pocket and his left eye open, and he was watching the white sky. There was nothing up there. Toki looked anyway, out of habit, and saw nothing, and wrote nothing down.
 
-"Ready?" Sasuke called. His voice stayed low. On the Anvil you didn't have to. Sound went across the rock flat and hard and arrived whole, and four hundred people heard the one word at once.
+"Ready?" Sasuke called. His voice stayed low. On the Anvil you didn't have to shout. Sound went across the rock flat and hard and arrived whole, and four hundred people heard the one word at once.
 
 Toki turned to his company. Four hundred faces, sweating, squinting. Some of them were very pale.
 
@@ -148,7 +148,7 @@ Something had gone in his chest when he raised it. A hot thread from his breastb
 
 Sasuke came down off the rise.
 
-He walked across the Anvil without hurrying and stood in front of them. His eye went over the broken tent, and the crushed leg, and the stretcher, and Toki. His face was very still. His one eye was very dark.
+He walked across the Anvil without hurrying and stood in front of them. His eye went over the broken tent, and the crushed leg, and the stretcher, and Toki. His face was very still. His left eye was very dark.
 
 "I cut it wrong," he said. "The eighth. It was cracked through the middle before I took it. I should have seen." He turned his head toward the white sky. "I'm stopping."
 

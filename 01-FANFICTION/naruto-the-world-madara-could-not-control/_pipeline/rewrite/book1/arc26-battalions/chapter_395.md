@@ -38,7 +38,7 @@ She had sat in a ring herself once. She had never needed lighting, with her bloo
 
 She touched her eyes without meaning to.
 
-In January, in the dark room, after four years of Kakashi's deep stage, the three tomoe in each eye had slid together one night and joined into a ring. A plain black ring. No shape in it. Kakashi had studied it a long time with his plain eye and said, *That's as far as the method goes. The rest isn't mine to give.*
+In January, in the dark room, after four years of Kakashi's deep stage, the three tomoe in each eye had slid together one night and joined into a ring. A plain black ring. No shape in it. Kakashi had studied it a long time with his plain eyes and said, *That's as far as the method goes. The rest isn't mine to give.*
 
 She had not told the nine. She had told Sasuke, who had been silent a while too, and then put his hand once on her head, the way he did with his daughter.
 
@@ -62,7 +62,7 @@ It went with a deep soft *whump* that Akane felt in her chest. Blue flame ran ac
 
 The rings broke. Four hundred people were on their feet and climbing, scrambling up the ledges toward the rim, and the Kindlers were shouting and the medics were shouting and the fire was coming up behind them like a tide.
 
-"Get them out," Akane said. Her voice was very calm. She heard it from a long way off. "Reds. Every ledge. Get them out."
+"Get them out," Akane said. Her voice came out flat and even. She heard it from a long way off. "Reds. Every ledge. Get them out."
 
 The nine went over the rim.
 
@@ -122,7 +122,7 @@ His chakra came up through her palm like a river in flood. It was everything the
 
 She didn't try to stop it. She knew she couldn't.
 
-She opened her eyes and the ring in them turned, and she reached into him with it, through the flood, to the boy at the bottom of it, a small dark terrified shape in the roaring, and she said to him in the only voice she had left, the one from the forge:
+She opened her eyes and the ring in them turned, and she reached into him with it, through the flood, to the boy at the bottom of it, a small dark shape curled tight in the roaring, and she said to him in the only voice she had left, the one from the forge:
 
 *Down. Down. Into the ground.*
 

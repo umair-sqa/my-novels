@@ -44,9 +44,9 @@ And someone had. Or nearly.
 
 Up past every road, out where the Ten kept their count, somebody had noticed the young master's mark, the one he had left on the fast boy as he died. Somebody had leaned on it. 
 
-All week the fisherman had lain in the boat at night and felt the line go tight, and the knock land on the shield, and he had thought, *Here they come. Here they come at last. Nobody will ask me why I sat in a boat for three years.*
+All week the fisherman had lain in the boat at night and felt the line go tight, and the knock land on the shield, and he had thought, *Here they come. Here they come at last. Nobody will ask me why I sat in a boat for two years.*
 
-And now a boy with one ringed eye had cut it.
+And now a man with ringed eyes had cut it.
 
 ---
 

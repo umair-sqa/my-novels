@@ -18,7 +18,7 @@ Nobody answered him. Kenzō, in the last chair, set his left palm on the wood.
 
 He folded his hands. "The Daimyō has no quarrel with the muster. He asks only that it wait until the keys are cut."
 
-"The Cloud's elders ask the same," said Darui. He didn't sound happy about it. He held up a letter of his own. "They don't say a month. They say until the harvest's in."
+"The Cloud's elders ask the same," said Darui. His mouth turned down at the corners. He held up a letter of his own. "They don't say a month. They say until the harvest's in."
 
 So there it was. The Fire and the Cloud, between them, had raised a fifth of the hundred.
 
@@ -78,7 +78,7 @@ He hadn't known what a million looked like.
 
 It was quiet. That was the first thing. A million people, and the loudest sound on the plain was the flags and the grass moving. The First had no colors yet. They'd chosen a strip of plain undyed cloth, tied at the top of a pole at the front of every company, and it cracked in the wind.
 
-Natsu stood at the corner of the block with the register in his arms. Beside her were Kirie with her own book and Toma, and behind them a clerk from every great nation with a slate. They had counted since dawn.
+Natsu stood at the corner of the block with the register in his arms. Beside him were Kirie with her own book and Toma, and behind them a clerk from every great nation with a slate. They had counted since dawn.
 
 "One million and eleven," said Natsu, when Sasuke reached him. His voice cracked on it. "Officers in. Cooks in. Medics in."
 

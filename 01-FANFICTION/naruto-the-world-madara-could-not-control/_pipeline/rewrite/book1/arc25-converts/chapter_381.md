@@ -40,7 +40,7 @@ It was a bowl a quarter mile across, red stone and dead grass, and at the bottom
 
 Except one.
 
-In the hollow at the base of the trunk, where a piece of the wood had been carved away in January, sat a knot of light as big as a melon. It beat slowly. Each beat pulled.
+In the hollow at the base of the trunk, where the fisherman's line had gone in through the bark in January, sat a knot of light as big as a melon. It beat slowly. Each beat pulled.
 
 Around the roots knelt the converts. She counted without meaning to. Ninety-eight. Their palms were flat on the bark, and from every palm a thread of chakra ran into the wood and down into the knot. She could see each of their networks, the bright pathways of their bodies, and she could see them going dim. The feet first. Then the legs.
 

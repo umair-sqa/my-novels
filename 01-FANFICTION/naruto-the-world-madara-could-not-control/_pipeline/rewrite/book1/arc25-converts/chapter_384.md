@@ -28,7 +28,7 @@ Natsu copied the bracket too.
 
 Then the deaths.
 
-He did those slowly. There were more than there should have been for a spring. The old ones first: a basket-maker in January, a widow in the fever week. Then the two Leaf sensors from the boom tower, who weren't the land's, but who'd died on the land's ground, so they went in, with their village beside their names.
+He did those slowly. There were more than there should have been for a spring. The old ones first: a basket-maker in January, a widow in the fever week. Then the two Leaf sensors carried out of the reed beds, who had never got up again, who weren't the land's, but who'd died on the land's ground, so they went in, with their village beside their names.
 
 Then *Ryōji, house fourteen, sixteen years. East bay. 1 March.*
 
@@ -78,7 +78,7 @@ Then he wrote the totals in the copy book in large clear figures and drew a doub
 
 Then he sat over the double line a long time without moving.
 
-Last month at the Council, Shikamaru had stood at the long table with a stick of chalk and drawn a square on the slate, and said *battalion*. Under it he'd written a number with six noughts. Then he'd drawn a hundred little squares beside it, ten rows of ten, very quickly, and turned round.
+Last month at the Council, Shikamaru had stood at the long table with a stick of chalk and drawn a square on the slate, and said *battalion*. Under it he'd written a number with six zeros. Then he'd drawn a hundred little squares beside it, ten rows of ten, very quickly, and turned round.
 
 Natsu took a fresh sheet of scrap and divided.
 
@@ -182,6 +182,6 @@ He stopped. His fingers moved on the wood.
 
 "What do I write, sir?" said Natsu.
 
-Minato looked at the brush, and at the boy holding it, and then up at the window, at the white moon sitting high and small over the roofs of Kōgetsu, just as it always did.
+Minato looked at the brush, and at Natsu holding it, and then up at the window, at the white moon sitting high and small over the roofs of Kōgetsu, just as it always did.
 
 In Hamura's long hall, somebody had sat on the front bench.

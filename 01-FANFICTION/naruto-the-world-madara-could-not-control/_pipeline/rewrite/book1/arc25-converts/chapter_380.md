@@ -28,7 +28,7 @@ Kakashi came up on Sasuke's left out of nowhere, running easy, in his vest and h
 
 "So?"
 
-"So the fox has hold of the other end now." Kakashi's eyes, the scarred one and the plain one, were fixed on the shape in the sky ahead. "And the fox is very strong. And very, very angry."
+"So the fox has hold of the other end now." Kakashi's eyes were fixed on the shape in the sky ahead. "And the fox is very strong. And he's been on that hook all night."
 
 Sasuke understood. He felt his lips pull back off his teeth.
 
@@ -60,7 +60,7 @@ Waiting to be fed.
 
 The eye showed him the tree.
 
-It had been dead for sixteen years. He had walked past it a hundred times and seen nothing in it but old wood, the husk of something that had once drunk a world. Now, along the vein of red light running down the crater wall from the fisherman's stone, something was flowing into the roots.
+It had been dead for four years. He had walked past it a hundred times and seen nothing in it but old wood, the husk of something that had once drunk a world. Now, along the vein of red light running down the crater wall from the fisherman's stone, something was flowing into the roots.
 
 The fox's chakra. Stolen all night. Going in.
 
@@ -150,7 +150,7 @@ He was down on all fours at the crater's lip with his hat gone and his palms ski
 
 For the first time, Sasuke saw his face clearly. Pale, narrow, ageless, with a strange soft smile that had slipped off it and wouldn't come back.
 
-"Four," said Kakashi quietly. "And no fifth, by the look of him."
+"Three," said Kakashi quietly, without looking away from him. "And no fourth, by the look of him."
 
 ---
 

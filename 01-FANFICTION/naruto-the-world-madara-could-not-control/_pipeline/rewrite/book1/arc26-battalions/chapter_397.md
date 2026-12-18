@@ -64,7 +64,7 @@ And below them, behind him, the shield.
 
 He couldn't see it from the window. He could feel it, through the stone, through the backs of his legs, a steady hum that ran round the world and came back. Forty stones and the line of light that tied them. He could have drawn it with his eyes shut.
 
-That was why he was here. He had told the Council so, on the floor of the long hall, with his grandmother eight months dead. Whatever came, he meant to be the first to see it. And Isshin had put him at the top of the longest shaft, at the window, nine hours a day.
+That was why he was here. He had told the Council so, on the floor of the Gate Hall, with his grandmother eight months dead. Whatever came, he meant to be the first to see it. And Isshin had put him at the top of the longest shaft, at the window, nine hours a day.
 
 For eighteen months he had seen nothing.
 
@@ -148,7 +148,7 @@ He lay tied in his bag by the tree in the station's night, with the caged lamp t
 
 He thought about Ryōji.
 
-Ryōji would have laughed at him. Ryōji had always laughed, even with his chest bad, even in the back room at night with the cough. *You and your eye,* he'd have said. *Seeing lights in the sky now. Next it'll be the dead walking.* And then he'd have asked to see, and been angry when he couldn't, and asked again.
+Ryōji would have laughed at him. Ryōji had always laughed, even with his chest bad, even in the back room at night with the cough. *You and your eye,* he'd have said. *Seeing lights in the sky now. Next it'll be the dead walking.* And then he'd have asked to see, and kicked the wall when he couldn't, and asked again.
 
 Ryōji was in the east bay. He had been there since the first of March of last year.
 
