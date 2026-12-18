@@ -160,7 +160,7 @@ His mother's hand found his, down in the grass between them, and squeezed once.
 
 That night, under hard bright autumn stars, Naruto climbed up onto the stable roof.
 
-Sasuke was there, as always, up on the ridge with an elbow propped on one knee. When Naruto sat down beside him, he turned his head. Both eyes were ringed now, pale purple and still in the dark, the tomoe sitting quiet in the rings. Naruto had been trying not to stare at them for three days.
+Sasuke was there, as always, up on the ridge with an elbow propped on one knee. When Naruto sat down beside him, he turned his head. He kept his eyes dark around people now, but up here he let the rings show, pale purple in both, the tomoe sitting quiet inside them. Naruto had been trying not to stare at them for three days.
 
 "Stop it," Sasuke said.
 
