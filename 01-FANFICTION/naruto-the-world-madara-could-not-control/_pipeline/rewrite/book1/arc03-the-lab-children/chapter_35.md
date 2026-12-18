@@ -84,7 +84,7 @@ He talked through that whole first night.
 
 He talked about carrying dispatches south along the river, and which inns on that road watered their wine.
 
-He talked about the Police barracks, and the old woman who sold sweet chestnuts outside the gate every autumn and slipped the burnt ones to children for nothing. Outside, on the step, Sasuke heard all of it through the thin plank wall. At the chestnuts, his head came up, and then went slowly down onto his folded arms, and stayed there a long time.
+He talked about the Police barracks, and the old woman who sold sweet chestnuts outside the gate every autumn and slipped the burnt ones to children for nothing. Outside, on the step, Sasuke heard all of it through the thin plank wall. At the chestnuts, his head came up. His jaw tightened once, then he lowered his head onto his folded arms and stayed there.
 
 ---
 
@@ -98,7 +98,7 @@ Sasuke filled the doorway.
 
 "I can't do both." Sakura's voice came through her teeth. Her hands had started shaking, and she shoved them harder into the girl's ribs to stop it. "Hold the bone back and open her throat at once? I'm nearly empty."
 
-Sasuke looked at the diamond on her forehead.
+Sasuke looked at the diamond on her forehead. His hand closed around the doorframe. The wood creaked beneath his fingers.
 
 "Use it."
 
@@ -110,6 +110,8 @@ She shut her eyes. The seal opened.
 
 Black lines crawled out from the diamond and down her cheeks to her jaw. Her green went white at the edges, then pure white, and the light in the hut doubled. The heat coming off her hands reached Sasuke where he knelt.
 
+He held Daichi's wrists down. The boy bucked against him, teeth bared, bone pushing at the skin beneath his sleeves. Sasuke's fingers tightened until Daichi's arms stopped thrashing. His eyes kept cutting back to the small body on the pallet.
+
 She pushed. The thickened ridges inside the ribcage gave under her palms, grudging, a little at a time, like ice letting go of a riverbank. With her free hand she found the narrow place in the small throat and opened it.
 
 The girl's whole body jerked.
@@ -120,7 +122,7 @@ The black lines crept back up Sakura's face and folded into the diamond. It had 
 
 Shinjirō sank down beside the pallet as if somebody had cut a rope inside him. He had never once held this child. He gathered her up now and pressed her to his chest while she screamed in his ear. Across the hut, Daichi's spurs had sunk back under his skin. Sasuke let go of his wrists, and the boy crawled over and wrapped his arms around the pair of them.
 
-Sasuke stayed where he was, on one knee, breathing hard.
+Sasuke stayed where he was, on one knee, breathing hard. His right hand was still curled from holding Daichi down. He opened it slowly, one finger at a time. A red groove crossed his palm where the boy's bone had pressed against it.
 
 Sakura spoke through her fingers. "You know how many months that was?"
 
@@ -146,7 +148,7 @@ By the time he got outside, Chōjūrō had a fish split open on the hull of his 
 
 Sasuke glanced up at the flat rock.
 
-It was empty. The tall man was already a long way up the cliff path, the bundle riding his back, heading north at an easy walk. He didn't turn round.
+It was empty. The tall man was already a long way up the cliff path, the bundle riding his back, heading north at an easy walk. He didn't turn around.
 
 Chōjūrō had seen it as well. His knife had gone still inside the fish.
 
@@ -162,7 +164,7 @@ Yuzu came home lying on a litter, in the middle of a bright February afternoon, 
 
 Akane saw them from the stable door. The whole land had come out into the snow, more than two hundred people lining the road without a word.
 
-The children stood in front, because she had put them there. Kaito kept tugging his sleeves down over his wrists. Suzu hummed her four notes. Natsu had his pouch in his fist. Ren stood a little apart, missing nothing.
+The children stood in front, because she had put them there. Kaito kept tugging his sleeves down over his wrists. Suzu hummed her four notes. Natsu had his pouch in his fist. Ren stood a little apart, missing nothing. Naruto stood behind them all with a hand on Kaito's shoulder, rocking on his heels, his breath smoking.
 
 Karin's chest was under Akane's arm. She had not set it down for eleven days.
 
@@ -186,11 +188,47 @@ Behind her, without a sound, Ren had come up to her shoulder. He stood there wit
 
 "This one's yours too," Akane said. She did not look round. "Ren. He doesn't talk to anybody until he's decided about them."
 
-Shinjirō looked at the boy for a long moment.
+Shinjirō studied the boy for a long moment.
 
 "Then I'll wait," he said.
 
 Ren's eyes came up to his face, once, and went back down to his hands.
+
+The litter reached the clinic door. Karin was already there, calling for clean blankets and making room on the nearest bed. Sasuke walked beside the bearers until they lowered Yuzu onto it. He checked the straps around her shoulders, then stepped back to let Sakura examine her.
+
+Natsu had followed close behind. He planted himself at the foot of the bed, both hands locked around his pouch. Yuzu's eyes moved from Sakura to the ceiling, then found him.
+
+"Fish," she rasped.
+
+Natsu blinked. "You want fish?"
+
+She gave him a small, impatient nod.
+
+"I saved some," he said. He pulled the pouch open and took out a wrapped piece of dried fish. "It's mine. You can have it."
+
+Yuzu reached for it. Her fingers barely closed around the strip.
+
+Natsu looked at her hand, then at her face. He climbed onto the edge of the bed and sat close enough for their sleeves to touch.
+
+"You're coming back out to the yard," he told her. "There's snow everywhere. You can see the whole land from the stable roof."
+
+Sakura looked over her shoulder. "She'll have to get stronger first."
+
+"Then I'll wait."
+
+Yuzu held the fish against her chest. Her mouth moved around a word, but only a breath came out.
+
+Natsu leaned closer.
+
+"That's okay," he said. "Tell me later."
+
+In the doorway, Naruto had his fist pressed against his mouth. He took it away and grinned at Sasuke over the children's heads, too wide, his eyes wet.
+
+Akane stood beside him with Shinjirō behind her. She watched Natsu keep his place beside the bed. Then she looked at the girl whose name she had counted among the missing every night.
+
+"She's home," Akane said.
+
+Sasuke's gaze moved from Yuzu to the children gathered at the door, and stopped on Naruto's face. His jaw shifted. He put one hand on the bedframe, held it there for a moment, then turned toward the clinic entrance.
 
 At the bench-house door, Okabe stood with three letters held against his coat. He waited until the litter was inside the clinic.
 
