@@ -2,185 +2,261 @@
 
 *November. The Rivers hills.*
 
-Around midday, under a low gray November sky in the Rivers hills, Suigetsu counted the lids out loud, and nobody had asked him to.
+Midday hung low and gray over the Rivers hills, smelling of chalk and rain an hour off. Down the ridge, loose gravel shifted under Suigetsu's boots along the arches of the old stone aqueduct.
 
-"Four," he said, and slapped his palm flat on the stone. He shut his eyes. Karin felt the water in him go quiet, listening for water in the hill. "Damp at the bottom. Rain, mostly. One dead frog."
+"Four," he said.
+
+He slapped one bare palm onto the moss-thick lid and shut his eyes. The water inside him slowed, listening down the shaft.
+
+Nobody had asked him to count.
+
+"Damp at the bottom," Suigetsu said. "Rain, mostly. One dead frog."
 
 "You can't tell it's a frog."
 
-"I can tell it's sad."
+"I can tell it died waiting for rain."
 
-The aqueduct ran along the crest above them, older than any village. It was a channel of gray stone carried on arches that had sunk into the scrub, and nobody had sent water along it in two hundred years. Every few hundred paces a round shaft dropped beside it into the hill, capped with a lid gone green.
+Karin wiped wet mist off her glasses with her cuff. The aqueduct was older than any village, gray stone sunk deep in scrub, its channel dry for two hundred years. Every few hundred paces a round shaft dropped beside it, capped with a greened stone disc.
 
-Sasuke walked ahead with Obito's page folded in his fist.
+Ahead, Sasuke walked fast with Obito's page folded in his fist. He had read it every night since the harvest. On the fourth night out, by a fire of wet pine, he stopped reading it as a list. He laid one finger on *Kōzu*, another below it, and spoke once.
 
-He had read it every night since the harvest. On the fourth night out, by a fire of wet pine, he had stopped reading it as a list. He had put one finger on *Kōzu* and a second finger on the line under it, and said, "He walked these in order."
+"He walked these in order."
 
-That was all. Suigetsu had sat up. Karin had pulled her blanket tighter. In the morning they turned for Kōzu.
+That was all. Suigetsu sat up from his blanket. Karin pulled her wool closer. By morning they turned for Kōzu.
 
-The fifth lid had cracked in half long ago and fallen into its own shaft. Suigetsu peered down the hole, sniffed, and moved on.
+Mud dragged at their boots past the fifth arch. That lid had cracked across long ago and tumbled down its own shaft. Suigetsu leaned out, sniffed twice, and waved them on.
 
-The sixth lid looked exactly like the others. Karin knew before she touched it.
+"Just mold," he said. "Smells of my brother's old bunk."
 
-She stopped in the path. A pace ahead, Sasuke stopped too and turned his head toward her, before she had said a word. He did that now. Since the field by the river he could hear her chakra shift, sharp as a door opening.
+Karin pushed her hood back off both ears and spread her sensing across the scrub ahead.
+
+The sixth lid lay thirty paces on, sunk low in the weeds. Nothing on its surface stood apart from the others. Moss covered the whole stone.
+
+Her boot stopped dead in the dirt.
+
+A pace ahead, Sasuke stopped too and turned his head back toward her before she spoke. He did that constantly since the field by the river. Her chakra shifted, and he caught it.
 
 "This one," she said.
 
+She knelt by the rim, fingers digging into wet earth. Suigetsu stopped kicking pebbles and stepped close behind her, thumbs hooked in his belt.
+
 ---
 
-She knelt and pushed the moss back with her thumb.
+Cold moss rolled off the gray limestone under Karin's thumb. Sticky paste clung along the bevel, smelling faint of pine resin and wet cellar dirt. Down in the valley, crows broke out of the thorn scrub beneath the low sky.
 
-The lichen came away in neat patches. Somebody had pressed it on by hand, years ago, piece by piece, to make the lid match its neighbors. Under it the stone was cut cleaner than anything else on the aqueduct, and a line of sealing script ran around the rim, so small and so faint that it read as cracks.
+Somebody had pressed the lichen on piece by piece, years back, matching the neighboring caps. Under it, the limestone sat cut cleaner than anything else along the aqueduct. Sealing script coiled faint around the rim, thin enough to pass for hairline cracks.
 
 "Root," Karin said.
 
-Suigetsu crouched beside her. "You can tell from that?"
+Suigetsu crouched beside her elbow. "You get that from three scratches?"
 
-"I can tell it doesn't want to be seen." She set two fingertips against the stone lip and shut her eyes.
+"I get that it doesn't want to be seen."
 
-Old chakra lay under the stone, gone flat and stale, like breath in a room shut for a season. There were a few large shapes in it, adults, faded almost to nothing. And there were small ones. Many small ones, close together, in rows.
+She set two fingertips against the lip and closed her eyes. Old chakra pooled stale below the stone, like breath in a room shut for a season. Large shapes lingered far down, adults faded nearly to chalk. Closer up, many small ones sat crowded in rows.
 
-Her fingers stayed on the stone longer than they needed to. When she took them away, she held that hand in her other one for a moment.
+Her fingertips stayed down longer than needed. When she pulled them back, she folded her left hand over her right knuckles.
 
 "Nobody's down there now," she said. "Nobody's been down there for weeks."
 
-Then she went still, and turned her head toward the path behind them.
+Her spine pulled upright. She swung her head toward the path behind them.
 
-"Two people," she said. "They stood here. Right where you are. Five days ago, maybe six. They came up from the ford side and stood a long time." She opened her eyes. "And then they left. The seal's whole. They never opened it."
+"Two people," she said. "They stood right where your boots are. Five days ago, maybe six. Came up from the ford side, stood a long time, then left."
 
-Suigetsu looked back down the empty path. "Friends of ours?"
+She opened her eyes. "The seal's whole. They never touched it."
 
-"I've never felt either of them." She frowned at the scrub where the trail went cold. "Careful people. Shinobi. One breathes very slowly. They weren't carrying anything heavy."
+Suigetsu twisted back down the empty track. Wet brambles, gray mud. "Friends of ours?"
 
-"They knew where it was," Sasuke said.
+"I've never felt either of them." Karin narrowed her eyes where the weeds turned blank. "Shinobi. Both watch their footing. One breathes very slowly. Neither carried anything heavy."
 
-"They knew where it was and climbed up here to stare at a lid." Karin got to her feet and dusted her knees. "Who does that?"
+Sasuke stepped nearer, dirt crumbling off his sole. "They knew where it was."
 
-He gave no answer. He crouched at the rim instead and opened his eyes.
+"They knew where it was and climbed a hill to stare at a lid." Karin stood and brushed mud off her knees. "Who does that?"
 
-Both of them were ringed now, gray rings on pale violet with the black tomoe sitting in them, the right one still strange to her after a month. She felt his chakra go out of him in a thread, thin and exact. The script on the rim lifted off the stone one line at a time and lay down undone. She counted ten breaths.
+He gave no answer. He dropped to one heel by the rim and opened his eyes.
+
+Both ran ringed now, gray bands over pale violet, black tomoe set between them. The right one still caught Karin's gaze after a month. His chakra slid out in a thin wire, lifting the script off the rim one line at a time until it lay undone. She counted ten breaths.
 
 "Show-off," Suigetsu said.
 
-Sasuke blinked and stood. Karin watched his hands. A year ago, after any seal worth the name, he would press the heel of one hand under his right eye and hold it there while he thought nobody was looking. His hands stayed at his sides.
+Sasuke blinked and stood. Karin checked his hands. A year ago, after any seal worth the name, he pressed the heel of one palm under his right eye whenever he thought she wasn't looking. Both hands hung loose at his sides.
 
-He lifted the lid alone.
+He hooked his fingers under the rim and lifted the whole lid alone. Stone scraped rock and dropped into the weeds.
 
 ---
 
-Rungs of iron dropped into the dark. At their foot a tunnel ran a short way, then bent, then ended at a plain wooden door. On its far side lay a long room, so low that Suigetsu ducked out of habit and found he had an inch to spare.
+Damp rust rubbed orange onto Karin's palms down the iron rungs. Cold air pushed upward from the shaft, thick with wet clay and dead lamp oil. Below, Suigetsu's boots slapped bare stone before the bend swallowed him.
 
-Suigetsu lit the lamp.
+The tunnel bent once and ended at a plain wooden door swollen in its frame. Sasuke shoved it wide. Suigetsu ducked beneath the lintel out of habit, an inch to spare above his hair.
 
-Karin knew where the drain in the floor would be before the light reached it. It was a pace in from the left wall and a third of the way down, a square iron grate with a gutter running to it. Every room she had ever lived in under Orochimaru had a drain in that place. She found she had stepped around it already.
+Suigetsu struck flint against the iron lamp. Yellow light spread across wet flagstone.
 
-The tanks stood along the left wall. They were glass and iron, drained, with their lids hinged up. Suigetsu walked to the first one and stood in front of it and looked through the empty glass at the wall behind.
+Karin knew where the floor drain waited before the flame reached it. One pace from the left wall, a third of the way down. Square iron grate, stone gutter cut toward it. Every room under Orochimaru kept one there.
 
-He made no joke. Karin waited for one, and it never came.
+Her boots already curved wide around the rim.
 
-At the far end, charts had been pinned to a board. Most had been torn down in a hurry, and a few hung by a corner. The desk's drawers had been pulled out and dumped. A small iron stove sat cold in the corner, its door open.
+Suigetsu caught the detour. His jaw stopped mid-breath. He looked down at the rusted grate, glanced at Karin's heels, and carried the lamp deeper in.
+
+Glass and iron tanks lined the left wall, drained dry, round lids hinged open. Suigetsu stopped at the first one and peered through empty glass at bare rock behind it.
+
+Karin waited for a joke. None came. He tapped one knuckle on the rusted latch, dropped his hand, and walked on.
+
+At the far end, torn charts clung to a board by single pins. Desk drawers lay dumped upside down across the stone. A cold iron stove squatted in the corner, door hanging wide.
 
 Along the right wall stood the cots.
 
-They were small. A few of them were tiny. On each one a thin gray blanket lay folded at the foot with the corners squared, and it was easy to see a voice somewhere telling the children to make their beds before they went. Karin went to the nearest one and stood beside it with her hands at her sides.
+Nine narrow iron frames, some short, two near the stove tiny. Thin gray blankets lay folded at each foot, corners squared neat. Somebody had ordered children to make their beds before they were carried out. Karin stepped beside the nearest frame, palms against her skirt.
 
 "Karin," Suigetsu said.
 
-He was at the doorframe by the stove. Up the wood ran a ladder of small scratches, one over another, each with a number cut beside it. Some sat close together. Some had long gaps between them. The highest came to Suigetsu's shoulder. The lowest came to his knee.
+He stood at the doorframe beside the stove. Up the wood climbed a ladder of small scratches, a numeral cut beside each line. Some sat crowded close. Wide gaps split others. The highest hit Suigetsu's shoulder; the lowest stopped at his knee.
 
-"They measured them," he said. His voice had gone flat.
+"They measured them," he said.
 
-"They measured us too." Karin's eyes stayed on the cot. "Every month. On the first."
+"They measured us too." Karin kept her gaze on the cot. "Every month. On the first."
 
-Suigetsu turned his head and looked at her. Then he looked back at the doorframe, and set his thumb on the lowest scratch, and left it there.
+Suigetsu turned to her, lips drawn over his teeth. Then he faced the wood again, laid his thumb on the lowest notch, and left it there.
 
----
+Behind the dumped desk, Sasuke dug into the narrow gap against the backboard, where loose sheets slid during a fast clear-out. Two thin files. He smoothed both across the wood.
 
-Sasuke found the papers where papers always ended up when a room was cleared too fast. They had slid into the gap behind the drawers, down against the back of the desk.
+Karin knew the first sheet the second Sasuke went rigid holding it.
 
-There were two files.
+Leaf records stock, stamped in one corner, clerk's scrawl beneath. *Uchiha Shinjirō, courier to the Uchiha Military Police. Died on duty.* Below sat the date from the night of the massacre.
 
-The first one Karin knew at a glance, because he went still holding it. It was a Konoha death certificate, the Leaf records office's stamp in one corner and a clerk's scrawl in the other. *Uchiha Shinjirō, courier to the Uchiha Military Police. Died on duty.* The date below was the night of the massacre.
+Sasuke's lips shaped the name once without a sound. Karin had watched him check coin totals that way under his breath. This time he checked a name off a list he had learned young.
 
-His lips moved once over the name. Karin had seen him check sums that way, under his breath. This time it was a list, one he had learned somewhere when he was very young, and the name was on it.
+Clipped behind sat a plain gray Root sheet. No name on top. One letter, *S.* Monthly entries ran years past the stamp date.
 
-Clipped behind the certificate was a chart on Root's plain gray paper. It had no name at the top. It had one letter, *S.*, and under that a long list of entries by month. They ran on for years past the night of the stamp.
-
-Karin read it over his arm. "He was alive."
+Karin leaned over his arm. "He was alive."
 
 "Yes."
 
 "They wrote him dead and kept him down here, and every month they..."
 
-"Yes," Sasuke said again. His voice never rose.
+"Yes," Sasuke said. His voice stayed low. The cream edge buckled between his thumb and forefinger until it split a white notch.
 
-The second file was thinner, in a woman's name. *Sayo.* Where a Leaf form would give a clan, someone had written *bone clan, Water coast*, which meant the family that grew its bones into blades, the one that had thrown itself at the Mist and died there. There was a date of arrival, and a line in a different hand, and nothing else.
-
-Somebody had stamped the cover in red: a square with three waves riding over it, and below that a single word.
+The second file ran thinner, a woman's name on top. *Sayo.* In the clan box, *bone clan, Water coast*. Arrival date, one line in another hand, nothing else. Red ink stamped the cover: a square, three waves, one word below.
 
 *Shiohama.*
 
-Sasuke unfolded Obito's page against the desk. He ran a finger down the column, past *Kōzu*, past *Sixth Well*, past the ford, past a pass Karin had never heard of. His finger stopped near the bottom.
+Sasuke unfolded Obito's page across the desk. His finger tracked past *Kōzu*, past *Sixth Well*, past the ford, past a pass Karin didn't know. It stopped near the bottom.
 
 *Shiohama.*
 
-Same word. Different ink. Same careful hand that had written everything else on the page.
+Same word. Different ink. Same careful slant.
 
----
-
-Karin made herself look at the cots properly, because she had been standing beside them the whole time and looking at everything else.
+Karin crossed to the last cot by the door and bent low. Two fingers hovered over the pine rail.
 
 "Here," she said.
 
-The last cot by the door had marks on its frame. Somebody had used something sharp, over a lot of nights, slowly. Nine numbers ran down the wood in a column, cut deep and straight.
-
-Beside one of them, deeper than the rest, was a name.
+Somebody had carved deep marks into the wood over many nights with something sharp. Nine numerals ran down in a column. Beside one, cut deeper, sat a name.
 
 *Akane.*
 
-A little medicine jar stood empty on the shelf over it, a cheap one, sold for a few coins in any market town. Its paper label had faded, but the one character on it was still clear. Madder root, for thin blood. Read aloud, it said *Akane*.
+Above the cot, on a plank shelf, stood an empty medicine jar, cheap market glass. Its faded label kept one dark character clear. Madder root, for thin blood. Read aloud, it said *Akane*.
 
 "She took her name off a jar," Karin said.
 
-Suigetsu came and stood at her shoulder. He read the nine numbers and kept his mouth shut.
+Suigetsu stepped behind her shoulder, traced down the nine numbers, and shut his mouth.
 
-Sasuke had gone to the chart board. One chart still hung there whole, held by two pins. It had nine rows, one for each number, and at the head of every row someone had drawn the same small eye in ink. Seven of the eyes were left empty. Two had the commas filled in.
+Sasuke looked up at the jar, then back at the single whole chart still pinned to the board.
 
-He took the pins out one at a time and lifted the chart down with both hands, and folded it along the creases it already had.
+"How long ago?" he said.
 
-"How long ago?"
+Karin knelt and laid her palm flat on the pine. Eyes shut, she pushed down through dead weeks one layer at a time.
 
-Karin laid her whole hand flat on the wood and shut her eyes. The trail was old. She went down into it anyway, slowly, one rung at a time.
+"Weeks," she said. "Four or five. Adults moved them fast at night. Carried the little ones." Her throat tightened. Small stale traces clung to the wood, bunched close against adult chests. "Nobody was bleeding."
 
-"Weeks," she said. "Four or five. Adults moved them at night, quickly. The little ones were carried." She breathed. "They were scared. Nobody was bleeding."
-
-She took her hand off the wood.
-
-"Sasuke. That was before the harvest. That's before anyone read his page."
+She lifted her palm off the wood. "Sasuke. That was before the harvest. Before anyone read his page."
 
 "Then the page didn't move them."
 
-"They were already gone." Karin looked up at the ladder and the gray light at the top of it. "And somebody else already knew where to stand."
+"They were already gone." Karin tipped her chin toward the rungs and the pale square leaking around the bend. "And somebody else already knew where to stand."
 
-Suigetsu let out a long breath through his teeth. "So we're late."
+Suigetsu blew air out through his teeth. "So we're late."
 
 "Second," Sasuke said.
 
 ---
 
-At the Hanare ford the old road went over the river on flat stones, and forty houses had grown up around the crossing. There was one inn. There was a courier post, one sleepy horse, and a rider who would take a letter to any country if you paid him enough.
+Damp seeped through Sasuke's sandals off the flagstones. Cold stove ash hung beneath the smell of lamp oil. Down from the outer bend, November daylight thinned to a gray sliver across the wooden door.
 
-Sasuke sat at a table by the inn's upstairs window and wrote for an hour.
+He folded Shinjirō's certificate once and slid it inside his coat beside Sayo's file and Obito's page. Konoha's stiff records stamp pressed against his thumb.
 
-Before he had left the land, the elder magistrate from Iron had asked him for one thing. Whatever he found, the bench would read it before anyone else did. Sasuke had said yes without arguing, which Suigetsu still brought up whenever he wanted to annoy him.
+*Died on duty.* Ink from a dry desk above ground, stamped while the man stayed alive under a dripping hill for years. Another lie folded over a dead Uchiha's name. Sasuke's jaw ground until his back molars ached.
 
-Karin sat across from him with a cup of barley tea going cold and watched him write it.
+Stepping past Karin, he walked down the aisle beside the cots.
 
-He put down the seal, the room, the tanks, the cots. The heights scratched up the doorframe. The dead man's certificate, and the chart that outlived it. The woman's file and the red stamp, and the same word on Obito's page. The nine numbers and the one name. The trail, five weeks cold. The two on the path, five days.
+He counted them under his breath. One. Two. Three. Four long enough for older kids. Five, six, seven, iron sagged in the center. Eight. Nine, right against the door, *Akane* dug deep along the rail.
 
-He kept his own guesses out of it. Every line was a thing he had seen or a thing Karin had felt, and he wrote which.
+He stepped back three paces and stopped by the smallest cot near the stove.
 
-His last line was a request: that the bench pass a copy on to the team from the five villages. The certificate was a Leaf document, and the Leaf would have to answer for it.
+Barely waist-high, narrow enough his forearm nearly spanned the slats. One gray blanket at its foot, edges squared.
+
+He laid his left palm on the cold pine footboard. Splinters snagged the skin above his knuckles. His thumb brushed over the wool fold, flattening a crooked corner some small hand had missed.
+
+Empty veranda boards flashed behind his eyes: gray tatami bare under his heels, sliding doors shut down a dark hall, nobody left to tell him the truth or fold another blanket. He dragged his gaze back up to the stone wall.
+
+He crossed to the chart board. One whole sheet hung by two iron pins.
+
+Nine rows. At the head of each, a neat clerk had inked one tiny eye. Seven stood empty. Two had commas filled in.
+
+Sasuke pulled the first pin and dropped it on the desk. Metal rang off the wood. He pulled the second pin, lifted the chart down with both hands, and folded it along the old creases until the edge bit his fist.
+
+Paper snapped loud in the stone room.
+
+"Nobody gets them," he said.
+
+His voice came out louder than he meant, bouncing off the drained tanks. Karin spun from the shelf. Suigetsu dropped his thumb off the doorframe notch.
+
+"Konoha doesn't," Sasuke said, stepping back toward them with the folded chart pressed against his ribs. "Mist doesn't, and nobody waving a red stamp does. All nine come to Kōgetsu with me, and they stay with me. Nobody feeds them one word of a lie."
+
+His free palm slapped down onto the desk corner. His feet already wanted the rungs, and the mud road to *Shiohama* before dark.
+
+Suigetsu glanced once at the drained tank behind his elbow, then at Sasuke's ringed eyes. No grin touched his mouth. He blew a short breath through his nose.
+
+"Konoha keeps bigger stamps than that one," Suigetsu said, jerking his chin toward Sasuke's coat pocket. "They'll send men in clean vests inside a week."
+
+"Let them come," Sasuke said. "I'll meet them at the fence."
+
+Karin stepped two paces closer, curving around the floor drain without looking down. Lamplight hit white across her glasses. She stared at the chart clamped in Sasuke's fist, then straight up into his ringed eyes.
+
+"I'll pack extra coats at the next market," she said. Her mouth set square. "Small sizes."
+
+Suigetsu glanced at her, eyebrows jumping once, then shrugged one shoulder. "Guess I'm carrying firewood too."
+
+Karin kept her eyes on Sasuke. Her fingers knotted into the cuff of her cloak.
+
+"And Naruto?" she said. "That's his father's village stamping those files now."
+
+Something pulled tight beneath Sasuke's collarbone, cutting his next breath short. Hiruzen had worn the hat the night Shinjirō vanished. Today Minato sat in that office, with Naruto down the hall yelling for Sasuke to come back inside the gates and build the village side by side.
+
+Sasuke looked down at the creased edge of the eye chart.
+
+"I'll tell him myself," he said.
+
+He turned and headed straight for the iron ladder before either of them answered.
+
+---
+
+Dusk pooled yellow through the paper screens above the Hanare ford inn. Wet pine cracked in the hall brazier, drifting thin smoke through the floor slats while river water ground over flat stones below. Across from Karin, barley tea sat tepid in a chipped cup.
+
+Forty houses crowded the stone crossing: one inn, one courier post, one sleepy horse beside a trough, and a rider ready to carry a letter anywhere for coin.
+
+Suigetsu perched on a low stool in the corner, tossing a walnut between his palms without looking up.
+
+"Could've let me swim it downriver," he said. "Saved an hour of wet sleeves."
+
+"Keep tossing that and I'll break your wrist," Karin said.
+
+His grin flashed crooked toward the writing table. "You promised the iron samurai he reads first. Didn't even haggle. Going soft on benches, Sasuke."
+
+Before leaving Kōgetsu, the elder magistrate from Iron had asked one thing: whatever they found, the bench read it first. Sasuke had said yes without arguing, which Suigetsu dragged out whenever he wanted a rise out of him.
+
+Sasuke wrote for an hour beside the tallow lamp. Brush scratching rough stock, sandal heel tapping twice under the desk.
+
+He kept every guess off the sheet. Seal, room, tanks, nine cots, doorframe marks, Shinjirō's certificate with the living chart, Sayo's red *Shiohama* stamp, nine numbers and *Akane*, the cold five-week trail, two strangers five days back.
+
+Each line noted either what he saw or what Karin sensed. His final line asked the bench to pass a copy to the team from the five villages, since the certificate carried a Leaf stamp and the Leaf had to answer for it.
 
 "To the bench first," Karin said.
 
@@ -188,18 +264,30 @@ His last line was a request: that the bench pass a copy on to the team from the 
 
 "Before the Hokage."
 
-Sasuke's brush stopped. Then it went on.
+Sasuke's brush stopped. A bead of ink swelled at the tip, then slid down into the last stroke.
 
-He was pressing the seal into the wax when Karin's cup stopped halfway to her mouth.
+He melted red wax over the lamp flame. While it spread thick across the seam, his left hand drew a spare strip of clean paper across the wood.
 
-Two chakras had come down to the far bank of the ford. Slow, careful, and familiar from an hour on her knees beside a lid. One of them breathed very slowly.
+Karin watched him dip the brush once and print two characters across the top margin.
 
-She set the cup down without a sound.
+*Naruto.*
 
-Sasuke had already turned his head to the window. He stood up with his ringed eyes on the far bank, and she knew he could see them as plainly as she could feel them, two shapes in the dusk across the water, standing still.
+Nothing else went beneath it. He stared at the wet ink until the sheen dulled gray. Then he folded the strip in half, quartered it tight, and tucked it inside his coat beside Konoha's stamped sheet.
 
-They were looking at the inn. At this window.
+Across the room, Suigetsu caught the walnut and set it down beside his boot.
 
-On the far bank, one of the two lifted a hand to him, palm out, and held it there.
+Sasuke pressed the seal into the wax.
 
-Then they both turned and walked into the dark, and neither of them hurried.
+Karin reached for her barley tea. Halfway to her lip, the cup stopped dead.
+
+Two chakras stepped onto the far bank of the ford. Slow, exact, familiar from an hour on her knees beside the lid. One breathed with wide gaps between every pull of air.
+
+She lowered the cup without a sound.
+
+Sasuke had already turned toward the window. He stood, ringed eyes locked across the river. Two shapes waited in the dusk on the flat stones, looking up at the inn. At this lit square.
+
+Across the water, one lifted a hand, palm turned outward, and held it there.
+
+Then both turned and walked into the dark. Neither of them hurried.
+
+Sasuke's palm came down flat on the sill, rattling the cold cup.

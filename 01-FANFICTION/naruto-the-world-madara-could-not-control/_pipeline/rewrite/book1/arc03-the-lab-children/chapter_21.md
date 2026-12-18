@@ -4,199 +4,309 @@
 
 On his fourth morning back in the office, Minato stamped his own death certificate void.
 
-The records clerk had brought them up in a stack as high as his elbow, tied with string.
+The records clerk had brought them up in a stack as high as his elbow, tied with string. Every Leaf shinobi who had stood on that field by the river had a certificate in the village archive. Every certificate needed the Hokage's hand before its owner could draw pay, sign a lease, or marry.
 
-Every Leaf shinobi who had stood up on that field by the river had a certificate in the village archive, and every certificate had to be cancelled in the Hokage's hand before the dead could draw pay, sign a lease, or marry. The clerk had been apologetic about it. Minato had told him it was the nicest paperwork he'd ever been given.
+The clerk had apologized for the inconvenience.
 
-He worked down the pile. Shikaku Nara, void. Inoichi Yamanaka, void. Neji Hyūga, void, and the boy's uncle had come in person to watch it done and had stood very straight in the doorway the whole time.
+Minato had told him it was the nicest paperwork he'd ever been given.
 
-At the end he asked one question, about the boy's forehead. Minato read him the line from Sakura's field report: skin bare, no seal. Hiashi Hyūga bowed lower than a clan head had any need to bow to a Hokage, and went home without another word.
+He worked down the pile.
 
-His own was near the bottom, the paper gone yellow. *Namikaze Minato. Fourth Hokage. Died in defense of the village.* He read it twice, then pressed the new stamp down across it, and set it on the done pile with the others.
+Shikaku Nara. Void.
 
-The one under it was Kushina's.
+Inoichi Yamanaka. Void.
 
-He held that one longer. Then he stamped it, too, and squared the corners of the pile with both hands.
+Neji Hyūga. Void.
 
-Shizune knocked at noon with a letter.
+At Neji's name, Minato looked up. Hiashi had come in person to watch the stamp come down. The Hyūga clan head stood beside the door, his hands folded into his sleeves.
+
+"His forehead," Hiashi said.
+
+Minato found Sakura's field report and read the line aloud.
+
+"Skin bare. No seal."
+
+Hiashi lowered his head and kept it there for several breaths. Then he straightened and left without a word, his sleeves still folded.
+
+His own certificate sat near the bottom, the paper gone yellow at the edges.
+
+*Namikaze Minato. Fourth Hokage. Died in defense of the village.*
+
+He read it twice. Then he pressed the stamp down and placed it on the finished pile.
+
+The next certificate belonged to Kushina.
+
+He held that one longer. Someone had written that she died protecting the village. The handwriting was neat. The ink had faded to brown.
+
+Minato turned the paper over. There was nothing on the back.
+
+He stamped it and squared the corners of the pile with both hands.
+
+---
+
+Shizune knocked at noon.
 
 "From the land," she said. "The bench copied it to the five-village team. This is ours."
 
-It was in Sasuke's hand, copied out fair by someone at the bench. It was short and very flat. A sealed shaft on the old aqueduct. A room under a hill. Drained tanks, small cots, heights on a doorframe. And a Leaf death certificate, stamped by the same office whose stamps he had been voiding all morning.
+The letter was in Sasuke's words, copied out neatly by a bench clerk. No greeting. A sealed shaft on the old aqueduct. A room under a hill. Drained tanks. Nine small cots. Heights cut into a doorframe.
+
+Minato read the last page twice.
 
 *Uchiha Shinjirō. Courier. Died on duty.*
 
-Minato knew the name. He saw a narrow, serious boy of fifteen or so, out of breath at the office window with a folded report, the summer before the Nine-Tails came. He had always stayed for a cup of water. He had always said thank you twice.
+He knew the name. A narrow boy of fifteen with black hair that never stayed combed. He used to appear at the office window with reports from the southern posts, out of breath, and he said thank you twice for every cup of water.
 
-He read the line about the chart, and the dates on it. Then he set the letter down on the void pile and asked Shizune, quite gently, to send for the elders.
+"Was he ever declared missing?" Minato said.
+
+Shizune checked the attached records. "No. His death went straight into the archive."
+
+"On whose authority?"
+
+Her eyes moved down the page and stopped.
+
+"Root."
+
+Minato folded the report along its crease.
+
+"Send for the elders."
 
 ---
 
-There were seven people in the office by three o'clock, and it felt full.
+By three o'clock the office held seven people and no spare air.
 
-Homura sat with his glasses folded in his lap. Koharu sat beside him with her hands one over the other. Tsunade had come because she was still in the village and still found it hard to stay out of that room, and she leaned against the bookshelf with her arms crossed. Kakashi took the windowsill. Kushina came in last with Naruto behind her, and shut the door with her foot.
+Homura sat opposite the desk with his glasses folded in his lap. Koharu sat beside him, one hand resting over the other. Tsunade leaned on the bookshelf. Kakashi had the windowsill, one ankle crossed over the other.
 
-Naruto read the letter standing up. Minato watched his son's hands. On the second page they began to tremble. Naruto made no move to hide it.
+Kushina came in last. Naruto came in behind her and stopped dead when he saw the letter on the desk.
 
-"That's our stamp," Naruto said. "That's *our* office."
+"That's it?"
 
-"Yes," Minato said.
+Minato nodded.
 
-Naruto turned to the two old people by the desk. "Did you know?"
+Naruto picked it up and read standing. At the second page his thumb dug into the paper.
 
-Homura took his time with the glasses, rubbing each lens on his sleeve. "Danzō kept his own archive," he said. "Its contents were never shared with this council. Root was his."
+"That's our stamp."
 
-"Root drew its rice from our stores," Kakashi said from the window. He said it pleasantly. "Every month. I signed some of the requests."
+"Yes."
 
-Koharu let a moment pass.
+"That's our office."
 
-"Blame can wait," she said. "If the boy's report holds, there are children. Their father was a citizen of this village by every paper we have. Their place is here. The Leaf should take them in as its wards, and keep them safe."
+"Yes."
 
-"Safe," Naruto repeated.
+Naruto swung around. "Did you know?"
 
-"Yes." Koharu's voice stayed level and kind. "You grew up a ward of this village, Naruto. It can be done well."
+Homura lifted his glasses and rubbed each lens on his sleeve. "Danzō kept a separate archive. Its contents were never shared with this council."
 
-Minato saw it reach his son. Naruto's jaw set hard, and his chin came down, and for an instant he looked twelve and very alone in a cold apartment. Kushina's hand closed on the back of Naruto's jacket and held on.
+"Root drew its rice from our stores," Kakashi said from the window, pleasant as a weather report. "Every month. I signed some of the requests."
 
-Minato caught his son's eye and shook his head, very slightly. "Save it for the council," he said. "You'll want a bigger room."
+Koharu folded her hands tighter. "Blame can wait. If this is accurate, there are children, and their fathers were citizens of this village by every record we hold. The Leaf should take them in as wards."
 
-Naruto breathed out through his nose. He nodded once.
+"Wards," Naruto said.
 
-Kushina let go of his jacket. She smoothed the wrinkle she had made with two quick strokes of her palm, which she had done to his shirts every day since the field, whether they needed it or not.
+"You grew up a ward of this village, Naruto. You know what it can provide. Food, shelter, schooling, a place among our people."
 
-When the elders rose to go, Minato asked them to stay a moment longer.
+Naruto lowered the letter. His jaw worked. His shoulders came up, and the paper crumpled in his fist.
 
-"My first order," he said. "Root's sealed rooms are to be opened. All of them. Whatever else Danzō's people put that seal on, I want it on my desk."
+Kushina caught a fistful of his jacket from behind.
 
-Homura and Koharu exchanged a look that was mostly patience.
+"Naruto," Minato said.
 
-"The archive belongs to the council, Lord Fourth," Homura said. "By the law your successor signed. And this week the Mist and the Cloud are sitting inside our walls."
+His son looked at him, eyes hot.
 
-"So, no?"
+"Save it for the council. You'll want a bigger room."
 
-"No."
+Naruto blew out hard through his nose, flattened the report on the desk with his palm, and stepped back against his mother.
 
-Minato smiled at him, pleasantly. "Then I'll ask again tomorrow."
+Minato turned to the elders. "My first order as Hokage: Root's sealed rooms are opened. All of them. Whatever Danzō's people put behind those seals goes on my desk."
 
-Kakashi caught up with him in the corridor afterward, hands in his pockets, walking half a step behind him, exactly as he had at thirteen.
+Homura settled his glasses on his nose. "The archive belongs to the council, Lord Fourth. The law your successor signed placed it with us. And the Mist and Cloud are inside our walls this week for the reconstruction talks."
 
-"That was going to be my condition," Kakashi said. "For taking the hat. The rooms opened. All of them."
+"Then I'll ask again tomorrow."
 
-"I know. Tsunade told me." Minato kept walking. "I'm sorry about the hat."
+The two elders traded a glance and gave no answer. They left with the same measured steps they had brought in.
 
-"I'm not." The mask over Kakashi's mouth shifted; he was smiling under it. "I had a speech ready for that too. Something about being bad at waiting. Now I get to keep it for something else."
+"Tomorrow?" Naruto said.
 
-They reached the stairs. Below, in the archive wing, a clerk was carrying another stack of yellow certificates up from the cellar, slowly, one flight at a time.
+"Every day."
+
+"Good." He snatched the report back up and went out with Kushina still holding his jacket.
+
+---
+
+Kakashi caught up in the corridor, half a step behind, hands in his pockets.
+
+"That was going to be my condition," he said. "For the hat. The rooms opened. All of them."
+
+"I know. Tsunade told me." Minato glanced sideways. "I'm sorry about the hat."
+
+"I'm not." The mask shifted over a smile. "I had a speech ready. Now I get to keep it for something else."
+
+Below them on the stairs, a clerk hauled another stack of yellow certificates up from the cellar and stopped on the landing to fix his grip.
 
 "Ask them tomorrow," Kakashi said. "Then the day after."
 
-"Every day," Minato said.
+"Every day."
 
-"They'll get tired before you do." Kakashi tipped his head at the clerk on the stairs. "Root always had more paper than patience."
+Kakashi tipped his head at the clerk. "Root always had more paper than patience."
 
 ---
 
-The alliance council met two days later in the big chamber, because the Kage and their envoys were in the Leaf anyway for the reconstruction talks.
+The alliance council met two days later in the big chamber.
 
-The Mizukage had brought her own tea and her own cups. Gaara sat upright with his gourd against his chair. Darui had come for Cloud and sat with his long legs stuck out in front of him, which was how Darui sat everywhere.
+The Mizukage had brought her own tea and cups. Gaara sat upright with his gourd beside his chair. Darui sprawled in the nearest seat, long legs out. Iwa had sent a delegate with a cough. Minato took the head of the table, a chair he had last sat in seventeen years ago.
 
-Iwa had sent a delegate with a bad cough. The Leaf's elders had the far end, and Minato sat at its head, in a chair he had last sat in seventeen years ago.
+Shikamaru stood with the papers. His father sat on a bench by the wall, watching him with a faint smile.
 
-Shikamaru stood with the papers. His father, alive and amused, watched him from a bench by the wall.
+"The Leaf council has submitted an amendment," Shikamaru said. "Any child born to a citizen of a hidden village returns to that village."
 
-"The team from the five villages was agreed in the land," Shikamaru said. "Its finds go to the land, which belongs to nobody. The Leaf council moves to amend that." He read it flat. "Any child born to a citizen of a hidden village returns to that village."
+"Cloud says no," Darui said.
 
-"Cloud says no," Darui said at once.
-
-Homura folded his hands. "The fathers were Leaf citizens."
+"The fathers were Leaf citizens," Homura said.
 
 "On records your own office forged," Mei said, and sipped her tea.
 
-"An error we mean to correct."
+Darui scratched his jaw. "Nine Sharingan inside the Leaf's walls, with a council that loses track of its own dead. Cloud says no."
 
-"Nine Sharingan," Darui said, "inside the Leaf's walls. With a council that loses track of its own dead." He scratched his jaw. "No. Cloud says no."
+"Then where?" Koharu said. "One child to each village, the way we once handed out the tailed beasts?"
 
-"Then where?" said Koharu. "Do we hand out one child per village, the way we once handed out the tailed beasts?"
+Nobody answered that.
 
-Nobody answered that. Everyone at the table knew how that had gone.
+Then Naruto stood up from his stool at the back beside Kushina. Nobody had put his name on the list. He was no Kage and no envoy. Half the room turned toward a war hero. The other half turned toward the Nine-Tails.
 
-Then Naruto got to his feet.
+He had written a speech at the kitchen table. Kushina had heard it four times over supper. He left the pages folded in his pocket.
 
-He was at the back of the chamber on a stool, beside his mother. Nobody had put him on the list. Minato felt the room turn, felt half of it see a war hero and half of it see a weapon nobody could order to a chair anymore.
+"Koharu's right," Naruto said. "I grew up a ward. Here's what that means. The village owns you. You get fed, you get a roof, and somebody decides where you sleep. Nobody asks."
 
-His son had a speech. He had worked on it for two days at the kitchen table, and Kushina had heard it four times over supper and said it was good.
+Koharu lifted her chin.
 
-Naruto left it in his pocket.
+"Those kids already had that." His voice carried to the back wall. "Somebody already had them. They got numbers scratched on a doorframe. Nobody wrote their names. Shikamaru, did you read the heights?"
 
-"Lady Koharu's right," he said. "I grew up a ward. Here's what that means. The village owns you. You get fed, you get a roof. And when the village needs you someplace else, it moves you, and nobody asks." He swallowed. "These kids already had that. Somebody already had them. They got numbers scratched on a doorframe. No names."
+"All nine."
 
-Koharu's hands went still in her lap.
+"Then you saw the smallest one."
 
-"So don't send them home," Naruto said. "Don't send them to Cloud or the Mist or anybody who wants their eyes. Leave them where we said. Somewhere nobody owns."
+Shikamaru didn't answer. His mouth went thin.
 
-The chamber stayed quiet.
+Naruto's hand closed at his side. "So don't send them home. Don't send them anywhere somebody wants their eyes. Leave them where we agreed. Somewhere nobody owns them."
 
-"We agreed it once already," Gaara said. "In the land. In front of the man who asked it of us." He lifted his hand. "The Sand keeps its word."
+Gaara lifted one hand. "The Sand keeps its word. We agreed to this on the land, in front of the man who asked it."
 
-Mei set her cup down. "So does the Mist."
+Mei set down her cup and raised hers. Darui grunted and raised his. The Iwa delegate coughed into his sleeve and nodded.
 
-Darui grunted and raised his hand. Minato watched his face and saw what moved him. It had nothing to do with doorframes. Every vote at this table that kept nine Uchiha children out of the Leaf was a vote Cloud liked.
+Four hands.
 
-Iwa's delegate coughed into his sleeve and nodded.
+Minato raised his own and made it five.
 
-Four hands. Minato raised his own and made it five, and both elders turned in their seats.
+Homura and Koharu turned their heads toward him slowly.
 
-"The amendment fails," Shikamaru said, and wrote it down.
+"The amendment fails," Shikamaru said, and marked the page.
 
----
+Naruto sat down hard. Kushina's fingers found his elbow. His hand opened on his knee, and for one second the grin broke through, wide and crooked, before he shoved it back down.
 
-Shikamaru read one more clause before anyone stood.
-
-"Where each child belongs, in the end, will be decided by the land's tribunal. We agree to that bench now, before any child is found. Whatever it rules, we've already said yes."
-
-Homura glanced at Koharu. Minato saw them settle it between them without a word. Any bench deciding on Uchiha children would have to read the Leaf's records to do it. They would win that on paper.
+The last clause gave the land's tribunal the final word on each child. Homura read it twice and caught Koharu's eye. A tribunal would have to read Leaf records, and someone would have to bring those records to it.
 
 "Acceptable," Homura said.
 
-Five seals went on the page, and under them the two elders signed as witnesses for the Leaf. Shikamaru blew on the ink. Of everyone at the table, he was the only one frowning.
-
-The Leaf's three for the team were named that evening, in the office. Yamato, who had cleared more of Orochimaru's bases than any jōnin in the village. Sai, who had grown up inside Root. Sakura, to keep the children alive.
-
-"And me," Naruto said.
-
-"No."
-
-Naruto stared at him. "Dad."
-
-"You carry the Nine-Tails, and every child in the world knows your face." Minato kept his voice even. "Walk into one of Danzō's labs, and every Kage who signed today will decide the Leaf sent its biggest weapon to fetch nine Sharingan. That clause you saved would be dead by morning."
-
-Kushina opened her mouth. Her eyes went to Minato, then to her son, and she shut it again.
-
-Naruto nodded slowly. The grin he put on was the one from the field. Minato had seen it there by the fire, and he knew now what it cost to hold.
+Five seals went on the page. Shikamaru blew on the ink. He was the only one at the table still frowning.
 
 ---
 
-He found Naruto on the roof that night, lying on the warm tiles with his hands behind his head.
+The Leaf named its three for the team that evening. Yamato, who had cleared more of Orochimaru's bases than any jōnin alive. Sai, who had grown up inside Root. Sakura, to keep the children breathing.
 
-Minato sat down beside him. Below them the village was still clearing the white dead roots that had come up through every street on the night of the red moon. Lamps burned in the hospital. One of them would be Sakura's.
+Naruto leaned on the desk. "And me."
 
-"When I was little," Naruto said, "I thought the hat fixed things. You get the hat, and nobody can do that to you anymore. Write you down wrong."
+"No."
 
-Minato waited.
+"Dad."
 
-"Then today our own office turns out to have stamped a guy dead who wasn't. And the council keeps the key." Naruto's eyes stayed on the stone faces across the valley. His father's face was up there, fourth from the left. "I can't tell anymore if I want it. That's all."
+"You carry the Nine-Tails, and every child in the world knows your face," Minato said. "Walk into one of Danzō's labs and every Kage who signed today will say the Leaf sent its biggest weapon to fetch nine Sharingan. That clause you saved would be dead by morning."
 
-Minato kept his own eyes on the mountain. He left the question where his son had put it.
+"Those kids are from here."
 
-"Get some sleep," he said, and squeezed Naruto's shoulder, and went down.
+"Some of their fathers were."
 
-At dawn Kushina shook him awake.
+"That's enough for you?"
 
-"He's gone," she said.
+"No. It's enough for the elders."
 
-Minato went to the little room. Naruto lay in the bed under the window, asleep, one arm flung over the blanket.
+Naruto pushed off the desk. His finger landed on the name Shinjirō and stayed there.
 
-Minato touched his shoulder. The boy in the bed opened one eye, said, "Sorry, Dad," and burst into smoke.
+"Sasuke isn't going to hand them over," he said.
+
+"No," Minato said. "I don't think he will."
+
+It came out before he'd weighed it. Naruto's head snapped around.
+
+"Then why are we making plans to take them?"
+
+"Because the elders already started. If the team is there, we have people who can stop a bad decision before it reaches a child."
+
+Kushina had been quiet by the door. Now she folded her arms. "You want to run out there and drag Sasuke home. You've been talking about it since you got back."
+
+Naruto's hand dropped from the paper.
+
+"He told the whole army he'd be Hokage," he said. "We said we'd fix this place together. Him and me."
+
+"And now?" Minato said.
+
+"Now he's out there with nine kids, and our elders want them." His voice cracked up into a yell and came back down. "He's gonna see that stamp. He's gonna think we're the ones who did it."
+
+Minato had no answer that would hold up. He gave him the one he had.
+
+"Then go as yourself when you can. Tell him what happened in this room. Don't promise for people you can't control."
+
+Naruto's mouth twisted. "That's gonna be a short conversation."
+
+"Then keep it short."
+
+Kushina stepped in and pulled his collar straight. "You can fight your father after you eat."
+
+"I'm not hungry."
+
+"That wasn't a question."
+
+Naruto looked at Minato. Minato pointed at the door. Naruto went, his mother's hand flat between his shoulder blades.
+
+---
+
+That night Minato found him on the roof.
+
+The tiles still held the day's warmth. Below, work crews hauled out the white roots that had pushed up through the streets the night the red moon rose. The hospital lamps burned. One of them would be Sakura's.
+
+Naruto lay flat with his fingers laced under his head. Minato sat beside him, and for a long while neither of them said anything.
+
+"When I was little," Naruto said, "I thought the hat fixed things. You get the hat, and nobody can do that to you anymore. Write you down wrong. Decide where you belong."
+
+A tile shifted under his shoulder.
+
+"Today our own office turned out to have stamped a guy dead who wasn't. The council keeps the key to where they did it. And they want the kids back." He turned his head. "How many people have to sign something before it's ours?"
+
+Minato looked across the valley. The stone faces watched over the village, his own fourth from the left, worn by seventeen years of rain.
+
+Naruto followed his gaze. "I used to think I'd sit up there and fix it."
+
+"You still can."
+
+"Can I?" Naruto pushed up on his elbows. His fingers scraped the tile. "I want Sasuke home. I want him next to me. I still mean it. But if I'm in that chair and the village says it's protecting somebody, and that somebody doesn't want to be here, what do I do?"
+
+Minato had a dozen answers about good men in chairs and councils that listened in time. He had spent the day asking two old people to open a door. They had told him no.
+
+"Get some sleep," he said.
+
+Naruto lay back on the tiles. Minato squeezed his shoulder once and went down.
+
+---
+
+At dawn, Kushina shook him awake.
+
+"He's gone."
+
+They crossed the hall together. The window was shut. The sandals sat beside the bed. Naruto lay under the blanket with one arm across it, breathing slow.
+
+"Naruto," Minato said.
+
+The boy opened one eye. "Sorry, Dad."
+
+His shoulder began to dissolve. Smoke swallowed the bed, and the blanket sank flat onto an empty mattress.
 
 On the pillow, in Naruto's careful capitals, lay a note.
 
