@@ -116,7 +116,7 @@ Ishiki studied him a long time: the gold-haired one with the gray arm, the one K
 
 "Three things," he said. "One. They knocked, and the wall answered. Two. They held a line into this field, and something cut it and pulled its far end out of their hand. Three. They sent a grandchild to watch, and the grandchild died here, and they watched him die, and saw who did it."
 
-He laid his palm on the cold top of the stone.
+He laid his palm on the warm top of the stone.
 
 "My people do not send grandchildren after a sum like that," he said.
 
