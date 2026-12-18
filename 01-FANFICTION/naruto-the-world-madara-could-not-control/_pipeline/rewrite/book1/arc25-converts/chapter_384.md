@@ -70,9 +70,9 @@ Natsu added them in his head, and then on scrap paper, and then again on scrap p
 
 Since the Kindling Law: thirty-one thousand and some. Since January: twelve thousand three hundred.
 
-His own name was in there, in February, on the Kōgetsu page: *Natsu, register clerk, kindled at the yard, 11 February.* He had sat on the bench by the fence with Naruto's warm right palm pressed between his shoulder blades, and felt something open low in his belly like a door in a cold house. Since then he could light a lamp wick by pinching it. Nothing else yet.
+His own name wasn't anywhere in the column. He had come off the Grass men's tables as a small boy with his network already open and Sasuke's eyes in his head, and Akane had walked him and the other eight up and down the river until they could stand on it. Nobody had ever needed to light him, or ever would.
 
-He copied his own line as he copied all the others, in the same hand, at the same size.
+He went down the column line by line, every yard and every month, and his hand stayed even.
 
 Then he wrote the totals in the copy book in large clear figures and drew a double line under them.
 
