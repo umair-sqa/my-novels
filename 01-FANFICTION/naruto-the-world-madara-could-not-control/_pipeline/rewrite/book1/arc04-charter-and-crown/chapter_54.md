@@ -2,35 +2,43 @@
 
 *October. The inn's back room, the stable, the yard.*
 
-Sai wouldn't sit until Sasuke did.
+Sai refused to pull up a stool until Sasuke sat down first.
 
-They had the inn's back room to themselves, past midnight, with one lamp and the trestle cleared of everything but what had come in that week. Sai had eaten two bowls of Karin's soup standing up, under her eye, and then refused the third. His hands had finally gone still on the second bowl.
+They had the inn's back room to themselves past midnight, one tallow lamp flickering between them and the trestle scraped clear of supper bowls. Cold October air slipped through the floorboards, smelling of damp wool, lamp smoke, and dried radish.
 
-There were three things on the trestle.
+Sai had eaten two bowls of Karin's broth standing beside the stove while she glared straight at his throat. When he set the second bowl down and reached for the door, she waved the wooden ladle at him once; he shook his head at a third and walked into the back room. At least his fingers had stopped shaking against the clay.
 
-The first had come by Cloud courier four days before, wrapped in oilcloth, with a note from Hōjō folded inside in Darui's handwriting. Red cloth. A black fan. Stitches so small and so even that Karin had put them under a lens and said a machine would be ashamed.
+Three things sat on the scrubbed pine planks between them.
 
-The note said where the scouts had found it, and then it said, in Hōjō's own words: *Whoever sewed this meant it to be found on a dead man. I thought the owner of the fan should know.*
+First lay a strip of crimson cloth unwrapped from oilcloth, smelling faintly of horse sweat and salt air. A Cloud courier had dropped it off four days before, with a note from Hōjō written inside Darui's tight hand.
 
-The second was three pages from Kakashi. When the Leaf's council had opened Danzō's archive at last, in the summer, its clerks had found the shelves half empty and the ledgers burned at the corners.
+Across the red weave stood the black Uchiha fan. The stitching along every curve ran so tiny and dead even that Karin had squinted at it through a glass lens before dropping it on the bench, mouth pressed tight, muttering that no village seamstress owned a hand that steady.
 
-Kakashi and Sai had spent a season matching what was left against what the ledgers said ought to be there. The pages were the list of what was missing. Most entries had names. A few had codes. One code, near the bottom, matched nothing in any book in the Leaf.
+Hōjō's message sat beneath the fan in plain ink: *Whoever sewed this meant it to be found on a dead man. I thought the owner of the fan should know.*
 
-The third was Sai's road.
+Sasuke dragged one thumb across the tight seam. The wool had never touched wash water once.
 
-He laid it out on the boards now, sheet after sheet: maps in ink, small and exact, with dates in the corners. Eleven weeks of following one man south from the Land of Iron. Inns. River crossings. A tea house where the man had sat three nights in a row waiting for somebody who never came.
+Second lay three dense sheets from Kakashi. When Konoha's council broke open Danzō's sealed archive in summer, clerks found half the racks bare and the ledger corners charred black.
 
-"He wrote letters," Sai said. "Every four or five days. He never sent them from where he stayed. He walked them a day out of his way and gave them to barge men." He put his finger on the last map. "Every barge was going the same direction."
+Kakashi and Sai spent an entire season checking the remaining scraps against what the ledgers claimed belonged there. Those three sheets held every missing entry. Most lines carried names; a handful carried plain codes. Near the bottom margin sat one short code that matched no line in any book Konoha owned.
 
-Sasuke followed the finger. South and east, along the river, to where the river widened and the barges loaded salt.
+Third lay Sai's own road.
 
-"Rain," he said.
+He spread the sheets edge to edge across the wood: small ink maps drawn neat and square, dates inked crisp into each corner. Eleven weeks spent tracking one man south from Iron. Roadside inns. Wooden ferries. One teahouse where the man sat three nights straight with his eyes on an empty seat.
 
-"Past Rain. Toward the coast." Sai turned the page over. "I lost him there. A man in a gray coat met him at the landing and they went aboard together, and the barge left before I could get onto it."
+"He wrote letters every four or five days," Sai said. "Never dropped them where he slept. Walked a full day out of his line to hand them off to barge men."
 
-Sasuke read the three things once each, from the first word to the last. Then he sat with his forearms on the trestle and stayed there, still as the lamp flame, for a long time.
+Sai tapped one fingertip onto the final square of ink. "Every barge cleared down the same channel."
 
-Sai waited with him. Somewhere outside, a goat complained about the cold.
+Sasuke leaned across the lamp and traced the dark line with his thumb. South and east along the wide river, straight down to where heavy barges loaded coastal salt.
+
+"Rain," Sasuke said.
+
+"Past Rain. Straight toward the coast." Sai turned the final map over, ink smudged across his wrist. "Lost him at the landing. A man wearing a gray coat stepped off the planks to meet him. Both boarded before I reached the pilings."
+
+Sasuke read all three stacks from top to bottom, one corner after another. Then he laid both forearms flat on the cold trestle and stared straight into the yellow lamp wick.
+
+Sai waited across from him without shifting his boots. Outside in the frosted yard, a goat bleated once against the gate planks.
 
 "Go to sleep," Sasuke said at last.
 
@@ -38,140 +46,258 @@ Sai waited with him. Somewhere outside, a goat complained about the cold.
 
 "No."
 
-Sai nodded, as if that answered something, and went.
+Sai gave one short nod, rose without dragging the stool, and stepped through the doorway into the dark hall. Sasuke kept both palms flat beside the red fan until tallow pooled down the brass dish.
 
 ---
 
-In the morning, before he spoke to anyone else, Sasuke walked to the stable and asked the court to hear him.
+Before talking to anyone else at sunrise, Sasuke crossed the frosted yard to the stable and called the court to listen.
 
-The judges sat behind the bench in their coats with their breath showing. Mori in the middle. Ukai on the left, rubbing his cracked knuckles. Okabe's seat on the right was empty for the first time in a year, and somebody had put a jar of dried grass on it, which nobody had moved.
+Gray light slanted under the patched roof, turning every breath white above the plank bench. Mori sat in the middle with his ink box open across his knees. Judge Ukai sat on the left, rubbing thick cracked knuckles together to keep the blood moving in his fingers.
 
-That left two. Two could hear him out. Anything binding would wait for a third.
+Okabe's stool on the right stood empty for the first time in a year. Someone had laid a small clay jar of dried grass on it, and nobody on Kōgetsu had touched it. Two judges could hear Sasuke out; anything binding waited for a third.
 
-Sasuke stood in the straw and told them what was on the trestle. He kept it short. He told them about the banner, and the list from the Leaf, and where the barges went.
+Sasuke stood on dry straw before the bench and laid out what sat on the trestle. He kept every sentence short and blunt: the banner with fine seams, Kakashi's burned ledger code, the eleven-week trail downriver past Rain to the salt landings.
 
-"The Recovery Mandate makes me the one who looks," he said. "It always has. Every one of these points away from the land." His eyes went to Mori, then to Ukai. "I'm going after them. You're hearing it first because you're the part of this place that stays put."
+"The Recovery Mandate puts me on the road when a trail opens," Sasuke said. "Always has. Every thread runs away from this yard."
 
-Ukai set his hands flat on the bench.
+His eyes went from Mori's dark brows to Ukai's bent hands. "I'm going after them. You hear it first because you're the part of Kōgetsu that stays put."
 
-Mori took his time answering. He folded his arms into his sleeves, and Sasuke saw his jaw work once. It always did that when he was choosing which law to quote.
+Ukai laid both rough palms flat across the bench wood.
 
-"The Charter has something to say about that," Mori said.
+Mori folded his hands deep inside his gray sleeves. Sasuke watched a small muscle work along Mori's jaw, the same twitch Mori showed right before he quoted law.
+
+"The Charter says something about leaving," Mori said.
 
 "I know what it says."
 
-"Say it anyway. For the record."
+"Say it anyway. For the sheet."
 
-"If the king leaves the land for longer than a season," Sasuke said, "the council seats a regency." He held Mori's gaze. "I'll ask them tonight."
+Sasuke's chin lifted an inch. "Leave the land longer than a season, and the council seats a regency."
+
+He held Mori's eyes across the frosted boards. "I'll ask them tonight."
+
+He turned on his heel and strode out through the open stable door before either man raised a brush.
 
 ---
 
-He asked them at dusk, in the bench house, with the seven council seats full and the door open so the yard could hear. Woodsmoke from the evening fires drifted in through it, along with the October cold.
+At dusk, seven council seats filled the bench house, with the wide plank door hooked back so the crowded yard outside could hear every line. Woodsmoke drifted past the lintel, mixing cold October dirt with dry pine ash.
 
-He wanted three things and said so. The regency should come out of the officers the council already had, so nobody had to run for anything in the snow. No judge on it, so the court could still say no to it.
+Sasuke stood in front of the table and laid down three terms straight off the tongue. No long speech, no bargaining.
 
-And no say at all over who came after him. Kenzō was the heir by a vote of the whole land, and the regency could keep the land, and leave that vote alone.
+First, pick the regency from the officers the council already held, so nobody dragged a campaign through winter snow. Second, bar judges from the regency chairs, so the court stayed free to tell them no. Third, leave Kenzō alone as heir; nobody on the regency touched the vote six hundred people cast on Founding Day.
 
-Tane put it to the room. It passed before the second lamp was lit.
+Tane shifted once on her bench and put it straight to a vote. Every hand lifted before the second lamp caught bright.
 
-They seated three. Tane herself, who had spoken for the council ever since the Charter was signed, sat down in the regency chair as if it were any other stool, and asked for the next item. Asa, the Rain speaker, her Purple cord tucked down her sleeve where it always was, who went pink to the ears and said yes in a voice you could barely hear.
+They brought three chairs up to the edge. Tane took the first one plain and brisk, tucked her wool shawl straight, and asked for the next item on the sheet.
 
-And Karin.
+Asa, the Rain speaker, stepped up second with her Purple cord tucked deep inside her cuff. Red climbed up her neck to the tops of her ears while she said yes barely loud enough for the front row.
 
-"Absolutely not," said Karin, standing up. "I have a clinic. I have eleven people with chest coughs and one with a foot I don't like the look of." She pushed her glasses up. "No."
+Karin stood up behind the third chair and shook her head hard.
 
-Tane turned in her chair and waited.
+"Absolutely not," Karin said. "I run a clinic. Eleven people sit indoors tonight coughing their lungs loose, plus one old farmer with a foot I don't enjoy looking at."
 
-Karin stood there a little longer with her arms folded. Then she sat back down in the third chair and kept her mouth shut for the rest of the night.
+She shoved her glasses high up her nose with one stiff finger. "No."
 
-Shinjirō had been asked to advise. He had no vote and wanted none. His chair was the last one down the table, and he kept his hands loose in his lap, and when Tane asked him whether he'd do it, he glanced over at the doorway.
+Tane turned halfway on her stool and waited without blinking.
 
-Akane was leaning in it. The fork was in her belt.
+Across the doorway, Sasuke watched Karin clamp both arms tight over her ribs, glare once at the dark ceiling beams, then blow a long gust through her nostrils. She dropped onto the third chair, slammed her knees together, and kept her mouth shut tight for the rest of the meeting.
+
+Down at the far end sat Shinjirō, asked to advise with no vote and no wish for one. His weathered hands rested loose across his thighs. When Tane asked down the planks if he took the stool, Shinjirō glanced sideways toward the wide doorway.
+
+Akane leaned shoulder-first against the pine jamb, her ground-down metal fork jammed neat inside her sash.
 
 "Only if she lets me," Shinjirō said.
 
-Akane lifted one shoulder and let it drop.
+Akane lifted one thin shoulder and dropped it straight back down.
 
-Sasuke had known her a year and a half. That shrug was as near to a yes as she ever came.
-
----
-
-Shinjirō found him later under the toll board, where the night wind came round the corner of the inn and nobody stood for long.
-
-"Some of the Grass men came to my fire," Shinjirō said, "the week before the vote. Before Founding Day."
-
-Sasuke waited.
-
-"They wanted me to stand for heir." His eyes were on the board, on the long white roll of names pinned under its stone. "I'm Uchiha. I wasn't grown in a jar. They thought it was a neat way round the court's ruling, and they weren't wrong."
-
-"This is the first I've heard of it."
-
-"You had Iron to think about." Shinjirō's voice stayed level. "Four of those nine children are mine. Put my name up, and all four spend their lives one fever away from a crown. Somebody would always be counting." He let out a breath that smoked in the cold. "I told the Grass men no. I'd sooner my children were free of it than safe inside it."
-
-Across the yard, a lamp still burned in the stable.
-
-"Kenzō was the right vote," Sasuke said.
-
-"He was." The corner of Shinjirō's mouth moved. "Mifune told me Kenzō once walked out of a lord's service because the order was wrong. I'd want that in whoever comes after you."
-
-Sasuke said nothing to that. He stood under the board a while longer with Shinjirō beside him, both of them watching the stable lamp, until the cold drove them in.
+Sasuke had known her a year and a half. That single shrug landed closer to a yes than anything else he had ever pulled out of her.
 
 ---
 
-Much later, with the moon down, Sai came and sat at the second well, where Sasuke had gone to be alone.
+Shinjirō caught Sasuke later beneath the toll board, where night wind tore round the inn wall and nobody lingered past supper. Overhead hung the long white citizen roll, pinned under a flat river stone.
 
-He settled on the opposite lip with his sketchbook across his knees and kept quiet until the cold had got into both of them. At last he found a page near the back, flipped the book round, and offered it across the black water.
+"Some Grass men dropped by my cookfire before Founding Day," Shinjirō said. "The week ahead of the vote."
 
-The page was blank.
+Sasuke stopped beside the post, both hands tucked deep inside his wool sleeves. "Go on."
 
-"Last winter," Sai said, "in a cellar under a granary, I saw you take one step. Forward, and a pivot on the leading heel. Nobody else saw it." He kept the book steady. "I've kept this sheet clean for it ever since. I open it every night."
+"They asked me to stand for heir," Shinjirō said. His eyes stayed on the ink names fluttering in the breeze. "Said I'm real Uchiha, grown outside glass jars. Figured that slipped right past the court's ruling, and they had that part right."
 
-Sasuke studied the empty paper.
+Sasuke's jaw tightened. "First I've heard of it."
 
-"It's empty."
+"You had Iron hanging over your head," Shinjirō said, flat. "Four of those nine children belong to me. Drop my name in that jar, and all four spend every winter one fever away from a crown. Strangers would count every breath they took."
 
-"You wanted it kept." Sai closed the book. "And I'd rather be someone who leaves a thing alone when it's asked to be left." He said it in the same careful way he said everything, but his fingers stayed pressed flat on the cover. "Root would have wanted it on paper. That was how I could tell."
+He let out a white plume into the dark air. "I told those men no. I'd sooner keep my kids clear of a crown than safe underneath one."
+
+Across the mud yard, one yellow lamp burned behind the cracked shutters of the stable.
+
+"Kenzō took the right vote," Sasuke said.
+
+"He did." One corner of Shinjirō's mouth shifted. "Mifune told me Kenzō once threw down a lord's pay and walked out because an order turned crooked. Good spine for whoever follows you."
+
+Sasuke gave no answer. Both men stood silent beneath the flapping roll, watching the warm square in the stable wall until frost bit through the tops of their boots.
 
 ---
 
-He told the dawn yard on the third morning.
+Much later, with the moon sunk past the western ridge, Sai stepped up to the second well where Sasuke had gone to clear his head. The cold water below smelled sharp of wet slate and iron rust.
 
-He'd meant to do it at the end, after the rows, with the rice pot handed on and everyone's breath back. Akane cut in long before that.
+Sai perched on the stone rim, sketchbook balanced flat over both knees, and kept quiet until frost dusted the edges of their cuffs. At last he turned to a sheet near the back cover, spun the book round, and held it out over the black drop.
 
-Since the night of the box she had taken the last place in the last row, every dawn. She'd never made a light. She walked up from there now, between the lines of people in the frost, past the Grass boys and the Sand girls and Hibiki with her mouth open, and stopped in front of him.
+The page lay blank.
 
-"Fight me," Akane said. "Properly. Once, before you leave us."
+"Last winter, in that cellar below the granary," Sai said, "I saw you take one step. Forward stride, pivot clean off the front heel. Nobody else saw it."
 
-Silence spread across the yard. Six hundred people, and two Cloud inspectors at the fence who had picked this morning to arrive without warning, and now looked as if they wished they hadn't.
+He held the book steady between them. "I've kept this sheet clean for it ever since. I open it most nights."
 
-"Plain eyes," Akane said. "Leave the step out. Nothing you'd hide from me." Her chin came up. "I want to see what's in me now."
+Sasuke studied the empty cream paper. His right thumb reached out, brushed the stiff corner once, and dropped back onto his knee.
 
-Sasuke studied her for a long moment. Then he bent and lowered the rice pot to the frozen ground.
+"It's empty," Sasuke said.
 
-"Plain eyes," he agreed. "And the step stays home."
+"You told me to leave it alone," Sai said. He closed the cover and kept both palms pressed square against the leather. "I want to be somebody who leaves things untouched when he's asked. Root would have put it in ink. That's how I knew to stop."
 
-She came in low and fast, the way she'd crossed the cellar under the granary the night they met, when the fork had ended up under his jaw and he'd never raised a hand. That much was the same.
+Sai rose, bowed slightly from the shoulders, and was gone toward the inn roof before Sasuke answered.
 
-The rest wasn't. Every evening since autumn she'd been behind the stable with Kenzō and a stick, where she thought nobody was watching. Sasuke reached for the fork hand and closed on air. She had switched hands somewhere in the last step.
+---
 
-He caught the second wrist. She let him, and turned her whole weight through his grip, which was Kenzō's trick, and slid under his arm.
+Sasuke crossed the frozen ruts toward the stable to check his pack before dawn. Dry frost crunched under his boots; the yard lay dark and empty save for dying orange embers under the Grass kettles.
 
-For one breath she was inside his guard.
+He knelt beside the wooden step, testing the brass buckle on his canvas roll.
 
-Then the fork was in his fingers, and she was flat on her back in the frost, and he was standing over her. It had taken less time than a dropped grain of rice takes to land.
+The stable door creaked open behind his elbow. Bare soles hit cold boards, followed quickly by wool shuffling over straw.
 
-He put his free hand to his side, under the ribs, and brought it up into the gray light.
+Natsu stepped out under the narrow overhang with a gray wool blanket dragged crooked over his shoulders and thick socks stained black with stove ash. Both fists stayed clamped tight around the drawstring of his cloth pouch.
 
-There was a cut in his coat. It went through the shirt underneath, a finger long and thin as a thread, and on the skin below it a single bead of red.
+"Go back inside," Sasuke said, chin low over the buckle. "You'll freeze in those socks."
 
-Nobody in the yard made a sound.
+Natsu stayed planted on the sill. Then he came two steps down onto the bottom step and dropped beside Sasuke, letting his knees bump against Sasuke's coat hem.
+
+Sasuke stared at the thin boy shivering under gray wool. With a short breath through his nose, he unhooked the corner of his own heavy cloak and pulled it over Natsu's shoulders until the shaking slowed.
+
+"What are you doing out here?" Sasuke said.
+
+"Heard Tane talking by the dish kettle," Natsu said. His voice stayed small and flat in the dark. "Said you're leaving past a season. Said somebody on the council mentioned Konoha's list."
+
+Natsu twisted the drawstring once round his thumb. "You going back to Konoha?"
+
+Sasuke's fingers stopped on the buckle. His jaw set tight for half a breath.
+
+"No," Sasuke said. "South and east along the river, past Rain. After the men who sewed a red banner."
+
+Natsu tipped his chin up until his eyes found Sasuke's face.
+
+"Naruto keeps talking about Konoha's stone walls," Natsu said. "Good roofs. Healers on every corner. Akane says Konoha's elders still hate our eyes. Are you leaving us here with them?"
+
+"No," Sasuke said, his voice climbing sharp and fast. "Koharu's council signed their claim away at Iron. Nobody from Konoha puts one finger on your beds."
+
+Natsu stayed silent a long breath, staring down at the pack bulging on the dirt.
+
+"Tane says you told the whole summit you're keeping all nine of us," Natsu said. "Here. Raising us here."
+
+The cold bit through the step into Sasuke's palm.
+
+"I meant it," Sasuke said. "Every word."
+
+"Then why pack a bag?" Natsu pressed closer against Sasuke's sleeve, brow pinched hard. "Stay on the step."
+
+Sasuke turned his head for one beat toward the dark treeline in the west, where the old road ran down toward the Rivers stone. Then he swung back square to Natsu's face.
+
+"Those men sewed my clan's crest onto red cloth so they could leave it on a corpse," Sasuke said, low and hot. "If I sit on this step waiting for them to swing first, they bring fire straight over that roof before the snow melts. Going keeps them off your door."
+
+Natsu squinted up through the dark, reading every line around Sasuke's mouth.
+
+"How long?" Natsu said.
+
+An easy answer sat right behind Sasuke's teeth: *Before the thaw. Two weeks, three. Go back to sleep.*
+
+His brother crossed his sight, standing against dark compound beams, feeding him lies meant to keep him safe and small until the blade dropped.
+
+Sasuke's hand lifted off the buckle. Two fingers rose halfway toward Natsu's brow and hung there, inches off the boy's forehead in the freezing air.
+
+He stopped.
+
+Slowly his fingers folded back into his palm, and he set his fist down flat on his own knee.
+
+"Honestly? I can't say," Sasuke said. "More than a season. Maybe longer. I can't put a day on it."
+
+Natsu blinked twice. A wet shine gathered along his lower lids, though his mouth clamped shut and not a sound got past his teeth.
+
+"Tane and Karin hold the yard while I'm gone," Sasuke said. "Asa too. Shinjirō sits behind the table, and Akane holds your door."
+
+He unbuttoned his chest pocket and slid out two dented bottle caps onto his flat palm. Red tin beside blue tin.
+
+Natsu stared down at them, his lower lip trembling once before it went hard. "Still kept both."
+
+"Both," Sasuke said.
+
+Natsu leaned forward and pressed two small warm knuckles against Sasuke's hand, closing Sasuke's fingers back over the metal, then tucked the fist neatly back toward the wool pocket.
+
+"Didn't lie to me," Natsu said.
+
+"Never," Sasuke said. "Never once, to you."
+
+Natsu pulled his knees up tight under the borrowed cloak. "If that gray-coat guy asks where we live, tell him nowhere."
+
+"I'll tell him you live here," Sasuke said. "And if he walks one step north, I'll stop him."
+
+Natsu gave one firm nod, let go of Sasuke's cloak, and climbed slowly up the frosted step toward the crack of yellow light. In the doorway he halted once without turning around.
+
+"Come straight back," Natsu said.
+
+"If I'm breathing, I come back to this step," Sasuke said.
+
+The door shut softly behind the ash-stained socks. Sasuke sat alone on the cold wood another breath, fingers pressed over both tin caps inside his coat, before hauling his pack up over his shoulder.
+
+---
+
+Gray frost coated the dawn yard on the third morning, turning six hundred quilted coats pale along the shoulders.
+
+Sasuke stood near the front cauldron, meaning to speak after the rows emptied and rice moved down the line. Along the eastern rail leaned two unannounced Cloud inspectors with ice clinging to their collars, both glancing down the crowd as though they wished they'd picked a different week to ride in.
+
+Back by the well rim leaned Naruto, his five-seal envoy letter tucked crisp beneath his jacket, arms folded across his ribs, watching the yard without stepping into the line.
+
+Before Sasuke lifted the big iron pot, Akane broke out of the back rank.
+
+She had taken the last spot of the final row every dawn since the night of the box. Now she walked briskly through Grass boots and Sand cloaks while Hibiki's jaw hung open beside her mother's shoulder. Akane halted an arm's length from Sasuke, fork pulled clear and gripped tight in her fist.
+
+"Fight me," Akane said. "Properly. Once, before you leave."
+
+Every throat across six hundred people clamped shut. At the fence, both Cloud inspectors straightened off the rail.
+
+"Plain eyes," Akane said, chin lifted hard against the biting wind. "Keep the step locked away. Hide nothing from me. I want to see what's in me now."
+
+Sasuke held her stare for two long breaths. Then he bent, lowered the heavy iron rice pot onto the frozen mud, and planted both heels wide.
+
+"Plain eyes," Sasuke said. "The step stays home."
+
+Akane drove forward low and fast, the same flat rush she'd made in the wet cellar beneath the granary in Rice, the night her fork ended up under his throat while both his hands hung idle.
+
+Everything past that first stride had changed. Every evening since autumn, behind the stable out of view, she had worked sticks against Kenzō until her elbows bled.
+
+Sasuke reached for her fork hand and closed on empty winter air. She had flipped the iron across to her left palm mid-step.
+
+He caught the second wrist fast. Akane went with the pull, swinging her whole weight into Kenzō's hip turn until she slipped beneath Sasuke's elbow.
+
+For one sharp heartbeat she stood dead inside his guard.
+
+Then the metal was pinched tight in Sasuke's fingers, Akane hit the frost flat on her shoulders, and he stood straight above her. It took less time than a spilled grain of rice needs to reach the mud.
+
+Over by the well rim, Naruto shifted one boot forward, eyes wide and mouth cracked open. Back near the stable line, Kenzō's jaw locked tight once.
+
+Sasuke slid his free hand beneath his left ribs and brought his fingers up into the cold gray light.
+
+A clean slit parted his dark coat and the shirt beneath it, finger-long and thin as thread. One red bead clung to the bare skin inside.
+
+Across six hundred coats, nobody drew a loud breath.
 
 "I wasn't slow," Sasuke said. "That was the art. Yours."
 
-On the ground, Akane lay with her chest heaving and stared up at him. Then something cracked across her face, and she laughed. It was short and startled, as if it had got out of her before she could catch it, and three of the nine turned round in the rows to see what the noise was.
+Down on the frost, chest heaving white clouds upward, Akane stared straight into his black eyes. Then a sharp crack tore loose from her throat, loud and bright, and she laughed straight at the morning sky. Three of the nine spun round in the ranks to catch the sound.
 
-He held out his hand. She took it, and he pulled her up, and she held on a moment longer than she had to.
+Sasuke held his open hand down. Akane clamped onto his wrist, let him haul her upright, and held on two breaths past steady.
 
-"Find them," she said, too low for anyone else. "Whoever's waiting down that river. Find them." Her fingers dug in.
+Her nails dug through his cuff wool.
+
+"Find them," Akane said, low enough that only Sasuke caught it. "Whoever waits down that river. Find them."
+
+Her grip pulled tighter, her eyes locked flat on his.
 
 "And come back."
