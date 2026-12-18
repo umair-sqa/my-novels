@@ -2,260 +2,296 @@
 
 *Late December. Kōgetsu, then the Land of Waterfalls.*
 
-The Taki courier wore a gray rain cape that hung to his ankles, and he dripped on the stable floor the whole time he waited. Sai drew him while he dripped. A narrow face, a cape the color of wet slate, a hand that kept hold of the message case until the keeper himself reached for it.
+Cold rain ticked off the stable roof and ran down the edge of a gray cape onto the floorboards. The Taki courier kept one raw hand clamped over his message case until Sasuke stepped close enough to take it from him.
 
-The message fit on a strip of paper no wider than two fingers.
+Sai sketched the man beside the horse stall while a puddle widened under his boots. Narrow jaw, wool the color of wet slate, eyes that checked every beam overhead.
+
+The note fit on a paper ribbon two fingers wide.
 
 *Taki's elder will hear the keeper herself, face to face, where our dead begin their climb. Nowhere else.*
 
-"So it's a maybe," Yamato said.
+"Sounds like a maybe," Yamato said.
 
-"Or a trap," said Sai, "written politely."
+"Or a snare," Sai said. "Tied with nice twine."
 
-Okabe held the strip close to the lamp, laid it on the trestle beside the letter with the snake on it, and folded his hands over both.
+Okabe lifted the strip to the lamp, set it down beside the folded letter with the snake drawn on it, and laid his old hands flat over both.
 
-"It's a bill," the old magistrate said. "She means to read it out to him in person."
+"It's a bill," the magistrate said. "She means to read him the total to his face."
 
-Naruto wanted to come. He said so loudly, then again, and then Sasuke said the Kiri envoy could turn up any week now and somebody had to be standing on the land who couldn't be pushed off it. Naruto opened his mouth and closed it. He went and sat on the woodpile with his arms crossed and his chin tucked down.
+Out on the porch, Naruto hit the railing with both palms.
 
-Sai's book on expressions called that *sulking*. On Naruto it meant yes.
+"I'm coming," he said. "Try leaving me behind this time."
 
-They left at first light: Sasuke, Yamato, Sakura and Sai. Karin stayed with the clinic, and with the girl who carried a fork.
+Sasuke tucked the ribbon inside his coat without turning. "No."
+
+"What do you mean, no? You're climbing into some hole behind a waterfall on a dead man's trail!" Naruto clomped off the step into the mud and planted himself in Sasuke's path. "That's my job too."
+
+"Mist sent word last month," Sasuke said, his eyes square on him. "Mizuchi and four guards are walking through the snow right now. They could top the ridge any week."
+
+He jerked a thumb back toward the shuttered window, where Suzu was humming behind the frost. "Somebody has to stand on this dirt who Mist can't shove past with a wax seal."
+
+Naruto's mouth fell open. He shut it hard enough that his jaw clicked, glared past Sasuke's ear at the wet fence line, and jammed both hands into his jacket pockets.
+
+"I hate sitting on a gate," he muttered through his teeth. He spat sideways into the gravel and stared at the horse trough. "Fine. Take Sakura. Watch his back."
+
+"Always," Sakura said, strapping her kit tight.
+
+Naruto went back to the stacked firewood and sat down hard on the damp logs, arms folded across his ribs, chin tucked into his collar. His bottom lip pushed out.
+
+Sai dipped his brush and put a quick square of charcoal in the corner of the page. His book of faces had a word for that mouth. He left the margin blank.
+
+"Don't let her trade those kids for peace," Naruto called as Sasuke reached for his pack. "Whatever that old woman asks."
+
+Sasuke stopped with one strap halfway up his shoulder. He met Naruto's stare through the drizzle.
+
+"Keep Mizuchi off that porch," Sasuke said.
+
+Naruto kicked a wet pebble across the yard. "Try and stop me."
+
+They rode out under gray light: Sasuke, Yamato, Sakura, and Sai. Karin stayed with the clinic and Akane.
 
 ---
 
-They crossed into the Land of Waterfalls on a raw morning, with a fine cold spray hanging over every road. Waterfalls was a country that seemed to be sliding off a table.
+A raw wind dragged mist down every road in the Land of Waterfalls. The books had promised cedar, cliff stone and cold springs, and they had told the truth. They had left out the noise. Water thundered from every bend in the rock until Sai stopped hearing it, except where a ridge cut it short.
 
-Sai had read about it. The books promised water, rock and old cedar, and they were accurate, but they had left out the noise. It came from everywhere, a roar so even that by the second day he only noticed it when a bend in the trail cut it off.
+The climb started at a stone shelter beside the lowest fall. Beyond its door rose a stair cut into the cliff, worn hollow down the middle by generations of boots. Little lamps burned in niches every hundred paces.
 
-The climb began at a stone shelter beside the lowest fall. From there a stair went up, worn smooth and hollow in the middle by more feet than anyone had counted. The cliff beside it had been cut with little alcoves, one every hundred paces or so, and a lamp burned in each of them.
+"Taki carries its dead up there to burn at the top," Yamato said quietly. "The families walk behind."
 
-Taki carried its dead up these steps to be burned at the summit, Yamato said. The mourners followed on foot.
+Elder Shiraito sat on a low stool under the stone roof with a quilt folded across her knees, dry of the spray. Two Taki guards stood at her shoulders. She stayed seated when Sasuke walked in.
 
-The elder sat inside the shelter, away from the spray.
+Sai saw it at once. So did Sasuke. A hard line set along his jaw.
 
-She was tiny and very old, perched on a camp stool with a quilt across her knees. Two Taki shinobi stood at her shoulders. She stayed seated when the keeper walked in. Sai noticed, and noticed Sasuke noticing. His jaw set and stayed set.
+"Keeper," she said. "I am Shiraito. Stand or sit. Your wagon man was talking in the market a full week ahead of your scroll."
 
-"Keeper," she said. "My name is Shiraito. Sit or stand, whichever you like. Your wagon man was telling our market about the mountain a week before your letter got here. I'm given to understand you can stand as long as you care to."
+Sasuke stayed on his feet.
 
-Sasuke stood.
+Her eyes climbed from his muddy boots to his ringed gaze. Behind her, both guards eased one heel back across the flagstones. Sai knew that half-step: hands wanting steel, heads refusing to reach for it.
 
-Her gaze traveled down him to his boots and climbed back up. Behind her the two shinobi moved their feet a fraction. Sai knew that shift. It was what a man's body did when his hands asked for a weapon and his head refused.
+"Big villages take what they want here," Shiraito said. "Danzō's men never bothered knocking. They camped on our stair for years, burned our lamp oil, and told us what would happen if we spoke. Now you bring five Kage seals and ask nicely."
 
-"We're a little village," Shiraito said. "We always were. The big ones come to us with one polite request, and then they help themselves. Danzō's men skipped the request. They've squatted on our stair for years, burned the oil we put in those alcoves, and kept us quiet by telling us what they'd do if we spoke. So we kept quiet."
+"State the price," Sasuke said.
 
-She smoothed the quilt with one hand.
-
-"Now here you are, with five Kage's seals on a sheet, asking nicely. I want to find out what a request is worth from someone who never has to make one."
-
-"Tell me the cost," Sasuke said.
-
-"It comes in three parts." One bony finger rose. "The purple giant stays inside you. Whatever happens up there, it doesn't stand on our soil. We carry our dead under those cliffs, and I won't have them come down on the people still breathing."
+She lifted one thin finger. "Three things. First, the purple giant stays inside you. No cliff falls on our dead."
 
 "Agreed."
 
-Her eyebrows went up a little. She had been ready to argue that one. A second finger joined the first.
+Her brows rose a fraction. A second finger went up.
 
-"Two of my people walk with you, and watch everything you do."
+"Second, two of my guards walk at your elbow and watch every breath you take."
 
 "Agreed."
 
-Then the third.
+The third finger. "Whoever Danzō left in that cave has trespassed on our ground for years. Pull them out and hand them over. Taki decides their end."
 
-"The ones Danzō left in that cave have lived on our ground uninvited for years. When you drag them out, they're ours. We'll decide what happens to them."
+Rain ticked off the stone eaves. The fall pounded outside the open door.
 
-The shelter went still. Outside, the fall went on roaring.
+Sai heard his own voice before Sasuke could answer. "What does Taki decide for people like them?"
 
-Sai heard his own voice ask it. "And what does Taki decide for people like them?"
+For the first time Shiraito looked straight at him. Thin skin, ink on his knuckles, a canvas book strapped against his ribs. Her eyes narrowed.
 
-For the first time her eyes settled on him. They took in the pallor, the ink on his fingers, the book under his arm. Her face narrowed, as a hawk's does.
-
-"You wore their mask once," she said.
+"You wore their mask," she said.
 
 "Yes."
 
-"So you understand what they are."
+"So you know what waits up there."
 
-"Better than anyone in this room," Sai said. "So tell me your plans for them."
+"Better than anyone here," Sai said. "Answer the question."
 
-Shiraito weighed him a while.
-
-"Anyone who defiles the stair," she said, "is taken to the lowest fall and left to its judgment." She tipped her head toward the doorway and the white thunder beyond. "In four hundred years it has acquitted no one."
+Shiraito held his stare for three wet breaths. "Anyone who fouls our stair goes into the lowest fall," she said, tipping her head toward the roaring door. "Four hundred years, and that water hasn't given one back."
 
 ---
 
-In the late afternoon, with the light going copper on the wet cliffs, they had it out on the rocks beside the fall, where the spray ate every word before it could travel.
+Late afternoon laid copper streaks across the wet gorge. Sasuke and Sai stood on bare rock at the foot of the fall, where the spray ate every word two paces from the mouth. Yamato and Sakura waited up by the shelter wall.
 
-"She has a point," Sasuke said. "Four children. In a cave. For years."
+"She has a point," Sasuke said, squinting into the wind. "Four kids locked in stone for years."
 
-"And I stood guard on rooms like that," said Sai. "Because I was told to stand there."
+"And I stood outside doors like that," Sai said. "Because I was told to stand there."
 
-He kept his voice flat. An even tone had always been the safest one. More recently he had learned, from a book and then from Sakura, that people heard what was under it anyway.
+He kept his voice level, though the rock shook under his heels. Months back, Sakura had told him people heard what sat under flat words anyway.
 
-"Nobody knows what age I was when they took me. Me included. They chose children too small to keep any memory of before. Each of us got a number, and a mark burned into the tongue, and we were told it meant we were part of something. After that they sanded away whatever we felt about our orders."
+"Nobody can say what age I was when Root picked me up off the road," Sai said. "Nobody kept that date. We got a number, a seal burned on the tongue, and lessons until we forgot how to want anything past the next job."
 
-"You walked out."
+"You got out," Sasuke said.
 
-"Naruto dragged me out. He yelled at me for months, until something in me cracked." Sai raised his face into the spray. Water gathered on his lashes, and he left it there. "Nobody yelled at those six. Nobody so much as climbed up and told them the old man was dead."
+"Naruto dragged me out. Shouted at me for months until something broke loose." Sai tipped his face into the spray and let the cold drops hang on his lashes. "Nobody climbed that rock to shout at those guards. Nobody told them the old man died."
 
-Sasuke stayed silent. His right hand had become a fist.
+Sasuke swung away from the white roar, boots scraping stone. "They served Danzō."
 
-"You killed Danzō," Sai said. "I understand why. I'd thank you for it, if thanks made sense. But the man who built us is gone, and now his creditors are lining up, and you're about to hand them his account." He turned his head. "Those children got numbers. The guards got numbers too. The guards just got theirs first."
+"So did I."
 
-The fall hung in front of them, a white curtain without a seam.
+"I don't owe Danzō's men a fight!" Sasuke wheeled back, hair plastered across his brow, his voice cracking sharp over the water. "I owe four kids behind a seal. You want me bleeding on Taki's doorstep for strangers who kept them in the dark?"
 
-Sai watched Sasuke's eyes go somewhere far off. A cellar with growth marks cut into a doorframe, probably. A death certificate for a man who'd gone on living. A corridor in Iron, maybe, and the faces he hadn't looked at while he went through them toward Danzō.
+Sai took one step closer through the blowing mist. His mouth pulled thin.
 
-"If I take them off her," Sasuke said, "she'll ask for something else."
+"That's what Root taught every guard who wore my mask," he said. "Feed them half a sheet. Lock them behind wet rock. Let them eat the blame when the master rots."
 
-"Most likely."
+Sasuke's hand dropped onto his sword hilt. His knuckles went white under the water beading on them. "Watch your mouth."
+
+"Why? Does it sound wrong?" Sai stopped within reach of him and held still under both ringed eyes. "You read Shinjirō's death certificate. You saw nine children counted on paper like tools."
+
+"Danzō stamped that lie!" Sasuke shouted across the spray. "Danzō stole those kids!"
+
+"And Danzō stamped those guards too!" Sai's voice went higher than he had heard it go since the war, high enough to cut through the roar. "Nobody asked them if they wanted numbers! The same old man lied to your brother, lied to your clan, and locked boys in black holes with sealed tongues. Now his bill comes due, and you want to hand his leftovers to a waterfall!"
+
+The cords in Sasuke's neck stood out under the wet collar. Breath shoved hard out of his nose. For one breath Sai measured the drop of Sasuke's weight, the twitch of his front foot, the hand on the blade.
+
+Then Sai pointed past Sasuke's shoulder toward the stone shelter.
+
+"Are you keeping stolen kids," he said, "or picking which ones are worth saving?"
+
+Sasuke went still on the rock.
+
+Water ran off his chin and down the front of his shirt. His eyes left Sai's face and went to the white wall of the fall, and stayed there while foam hissed across their boots.
+
+Sai knew the pictures behind those eyes. Small marks cut up a pine doorframe. Konoha's stamp laid over a living man. Bodies nobody paused over while Danzō climbed.
+
+Slowly, Sasuke's fingers loosened one notch on the grip.
+
+"If I pull those guards off her," he said, low, "she raises the price."
+
+"Probably."
 
 "Something worse."
 
-"Most likely," Sai said. "Will you give it?"
+"Probably," Sai said. "Will you pay it?"
 
 ---
 
-Dusk had come down by then. The alcove lamps were lit along the cliff, and the shelter's stone walls ran with damp.
+Dusk slid down the gorge and lit the cliff niches one yellow bead at a time. Damp ran slick down the shelter walls.
 
-"Alliance custody," Sasuke said, back in the shelter. "Under the mandate. We did the same with the Sound guard from Rice. They answer to the land's bench, and Taki seats its own judge next to the Iron magistrates for the hearing. Whatever's in that cave that concerns Taki, your people see it first."
+"Alliance custody," Sasuke said in the doorway. "Same mandate as the Sound guard we took from Rice. Taki seats a judge beside Iron at the hearing, and your people read every page that touches your border first."
 
-Shiraito said nothing for a long while.
+Shiraito sat without moving beside her cold stove.
 
-"So you'd lift our justice right out of our hands," she said at last, "and leave us a stool in your courtroom in exchange."
+"You lift our justice out of our hands," she said, "and toss us a stool in your courtroom."
 
 "Yes."
 
-"And what is Taki paid, for surrendering its own justice to a man who could have just helped himself?"
+"And what pays Taki for giving up its water to a man who could simply step past us?"
 
-He'd seen it coming. He waited.
+Outside, the lamps climbed the black rock toward a peak nobody could see.
 
-The old woman turned toward the doorway. Night was gathering on the stair, and the alcove lamps had begun to stand out, one above the next, all the way up the mountain.
+"We carry our dead up those steps on our shoulders," Shiraito said. "The living climb on foot, and at each fall they stop and bow to those who walked before. Lords from the big villages march past upright. Danzō's men ran up and down for years and never paused once."
 
-"The dead climb that stair on our shoulders," she said. "The living climb it on their own feet, and at each fall they stop and bend to the ones who climbed before them. Lords from the big villages have come up those steps and stayed upright. Danzō's men went up and down for years and never once paused."
+She looked across the cold flagstones at Sasuke.
 
-She turned back to Sasuke.
+"Climb tonight between two of mine. At each fall, bow where Taki can see you."
 
-"Tonight you climb it, with my two beside you. At every fall, you bend. Where Taki can see."
+Behind Sai, Sakura drew a breath through her teeth.
 
-Behind Sai, Sakura breathed in sharply through her nose.
+Everyone in that room knew Sasuke had not bent his head to anyone since he was a boy. Beside the quilt, Shiraito's guards wore the flat stare Sai had inked twice already this winter, once on the Rice chamberlain and once on a mountain carter. Men braced to learn what happens when you push too far.
 
-Every person in that shelter knew the keeper had bent his head to nobody since boyhood. Since the war nobody had dared ask him to.
+Sasuke was on his feet before Sakura's fingers reached his sleeve.
 
-Shiraito's two shinobi wore a look Sai had sketched twice already this winter, once on the Rice chamberlain and once on a wagon driver at a mountain pass. It was the face of a man waiting to learn what becomes of people who make such requests.
+"Bow," he said, and his voice went high on the stone. "To a waterfall."
 
-Sasuke was on his feet before Sakura's fingers found his sleeve.
+"To the people watching beside it," Shiraito said.
 
-"Bow." His voice cracked up high on it. "To a waterfall."
+He breathed hard through his nose. The older guard slid two fingers toward his hip pouch. Sakura's grip tightened on Sai's sleeve. Sasuke tracked the man's hand, came back to Shiraito's gray face, and sat down on the mat again. A muscle jumped beside his ear.
 
-"To the people standing beside it," Shiraito said.
-
-He stayed there, breathing hard through his nose, long enough for the older of her two to slide a hand toward his kunai pouch. Sakura's grip tightened. Sasuke glared at the man's hand, then at Shiraito, then dropped back onto the mat. A muscle in his cheek jumped once.
-
-"Agreed," he said.
+"Agreed," Sasuke said.
 
 ---
 
-They started up at full dark.
+Full dark held the gorge when they climbed. Lamps burned in every alcove and threw yellow pools down three roaring falls.
 
-Three falls lay between the shelter and the cave, and every alcove was lit. Taki had come out to watch, exactly as Shiraito had intended. People stood in their doorways along the stair and on the slick rocks over the water, gray capes and pale faces, and nobody said a word.
+Taki came out to watch. Gray capes crowded the doorways and wet ledges, pale faces silent behind the steam.
 
-At the lowest fall Sasuke halted, turned toward the water, and bent from the waist.
+At the lowest fall, Sasuke stopped on the slick rock, turned square to the sheet of water, and bent from the waist. The depth was exact and the hold was exact, learned years ago in a Leaf district with nobody left in it to teach.
 
-It was a proper bow, the depth right, the length right. Someone had taught it to him long ago, in a house in a quarter of the Leaf that now held no one to teach anybody. Sai could see that his body did it without consulting him.
+The rocks stayed silent.
 
-The watchers on the rocks gave nothing back.
+At the middle fall, a bent old man near the front lowered his shoulders and bowed back.
 
-At the middle fall, a bent old man near the front bowed in return.
+At the top fall, half the ledge bowed with him.
 
-At the top fall, half the stair did.
+Shiraito's two climbed at Sasuke's elbows all the way. The younger one, Seri, had a pale scar through one eyebrow. Past the middle fall her eyes kept going sideways to his profile until the words slipped out.
 
-Shiraito's pair climbed one at each of his elbows the whole way. The younger was a woman called Seri, with a pale scar slicing through one eyebrow. Between the middle fall and the top, her head kept turning toward him and away again. Finally she spoke, very quietly, as if she expected no reply.
-
-"Why do it?"
+"Why do it?" Seri said.
 
 "She asked," Sasuke said.
 
-"Danzō's lot never stopped for anyone."
+"Danzō's men never stopped for anyone."
 
-"I know," said Sasuke. "So I stopped."
+"I know," Sasuke said. "So I stopped."
 
-Sai opened his book under an alcove lamp and drew the top fall, with half a stair of people bent toward it. His brush hand wasn't steady. He drew it anyway and kept the wobble in.
-
----
-
-Below the top fall, where the stair bent up into blackness toward the cave, a woodcutter's family had a hut. Snow lay on its roof under a skin of frozen spray, and its one window showed a low red fire. For years they had sold rice and lamp oil up that last stretch of path. Nobody had ever asked if they wanted to.
-
-The team settled into the log shed out back. Sai unrolled a scroll by touch and sent three ink rats up the cliff. An hour later they came scurrying home, flattened back into lines on the paper, and gave up what they'd seen.
-
-"Six people," he said. "Four of them small. A lamp in every corner. The entrance is sealed."
-
-"The oil," Yamato said. "When do they send for it?"
-
-The woodcutter's wife answered from the doorway, her shawl gripped shut. "Dark of the moon. One of the young ones comes. In all these years he's never said a word."
-
-There was no moon tonight.
-
-He came a little past midnight, down the goat track beside the fall with an empty jar slung across his back. Sasuke caught it first. Sai saw his head turn a breath before his own ears found anything, and then he heard it too: a footfall so light that it showed only as a small hitch in the roar of the water.
-
-The runner looked about seventeen. Dark plain clothes, bare forehead, nothing on him to say where he belonged. Ten paces from the hut he froze.
-
-The Taki pair's boot prints were in the snow.
-
-He didn't shout. He didn't turn and bolt up the track to warn the others, which would have been the smart choice. He did what Root had trained into him. Strangers this close had to be dealt with before anybody learned they existed. A short blade slid into each hand and he came at the shed without a sound.
-
-Seri was closest. The first blade went for her neck. Her forearm came up just in time, steel rang on her guard, and she went over backward into a stack of split cedar.
-
-Sasuke had already closed the distance.
-
-There was no space behind a log shed for anything big, and anything big would echo up to the cave. He turned the second blade on the plate of his wrist guard and stepped in. The runner was quick and beautifully drilled and entirely silent. He flipped his grip and struck again, low and then high.
-
-Sai knew that combination. He had learned it in a room without windows.
-
-Sasuke slid inside it, trapped the high wrist, rolled it, and put the boy face first into the snow with a knee pinning his back. The blade went cartwheeling into the dark.
-
-The boy went limp and still. Root taught you how to lie after failing: no struggle, eyes open, waiting.
-
-Yamato's wood pushed up from the frozen ground and locked over the runner's wrists.
-
-Seri hauled herself out of the cedar, bleeding through a cut in her sleeve, and studied the pair of them.
-
-"You kept your word," she said, a little out of breath. "About the giant."
-
-"I said I would," said Sasuke.
+Sai crouched under a cliff lamp and inked the top ledge, the bent backs lined up on the wet stone beside the white spray. His brush hand shook in the damp. He drew the line through the tremor and left the shake on the sheet.
 
 ---
 
-Past midnight, behind the log shed, the snow had a crust that broke under every knee. Sai crouched in the snow before the runner and raised his chin with two fingers.
+Just below the crest, where the path bent dark toward the cave, a woodcutter's hut wore frozen mist on its thatch. Red hearth glow showed through one paper pane. The family had sold rice and oil up this stretch for years without anyone asking whether they wanted the trade.
 
-"Show me your tongue," he said.
+The team crowded into the log shed out back. Sai unrolled a blank scroll by touch and sent three ink rats up the cliff. An hour later they scurried back down and flattened into strokes.
 
-The boy's eyes held nothing. Sai had seen eyes like that before, in a basin of water, a long time ago. Then, because it was phrased as an order, the boy obeyed.
+"Six inside," Sai said. "Four small. Lamps lit in every corner. The mouth is sealed."
 
-Sai brought a lamp close and studied the tongue a long moment. Then he rocked back onto his heels.
+"When do they fetch oil?" Yamato said.
 
-"Clean," he said.
+From the cabin door, the woodcutter's wife held her shawl shut. "Dark of the moon. One boy comes down. Years of it, and he never says a word."
 
-"What's clean?" Sakura asked.
+Tonight there was no moon.
 
-"There should be a mark. Danzō put it on every one of us. It locked our mouths if we tried to talk about him." He kept his tone level. "Mine burned away all at once, before the war finished. That was how I learned he'd died, before anybody thought to tell me." He turned back to the boy. "When did yours go?"
+Past midnight the boy came down the goat track by the falling water, an empty oil jar slung across his ribs. Sasuke's head turned a full breath before Sai caught it: a small hitch inside the steady roar of water.
 
-For a while the runner said nothing. Then, as though he had judged this might also count as an order, he spoke.
+Seventeen, plain dark shirt, bare brow. Ten paces from the cabin, his boots stopped.
 
-"Before the fighting stopped. Every one of ours. The same day."
+Taki prints were stamped across the snow.
 
-"And what were you told?"
+He made no sound and never ran back up to warn the cave. Root trained its people to finish witnesses before a word could travel uphill. Two short blades came out of his sleeves in silence, and he went straight for the shed.
 
-"Nothing. No one came." The empty eyes never shifted. "Our senior says it's a trial. That the lord is watching to see if we hold the post without the mark." His fingers curled inside the wood that held them. "We've held it. When does the next order come?"
+Seri stood closest. Steel came at her throat; she got her iron guard up in time and crashed backward into the stacked cedar.
 
-No one answered.
+Sasuke was on the boy before he drew breath.
 
-Sai got slowly to his feet. He walked a few paces out to where the lamplight gave up and stood there facing away from everyone. Above him the top fall poured down into the dark, and above that was the black hole of the cave, where somebody had kept a lamp burning every night for years and never once let it go out.
+Between the shed wall and the snowbank there was no room for wide jutsu, and nothing loud could be allowed to reach the cave. Sasuke slapped the second blade aside with his bracer and stepped inside it. The runner was fast, clean and blank, flipping his grip to cut low, then high.
 
-His hands had gone looking for the sketchbook on their own. He made them stop.
+Sai knew that double stroke. He had drilled it in a room without windows.
 
-"They can tell the marks are gone," he said. "Nobody told them what it means. In Root, nobody tells you anything."
+Sasuke slipped under it, caught the high wrist, twisted, and drove the boy face-first into the packed snow under one knee. Both blades skittered off into the scrub.
 
-He kept his eyes on the cave.
+The boy went limp. Root taught defeat that way: no struggling, eyes open, waiting for the hand.
+
+Yamato grew wooden straps over his wrists out of the frozen earth. Seri pushed free of the logs, blood soaking through her torn cuff, her eyes wide on Sasuke.
+
+"You kept your word," she said between short breaths. "About the giant."
+
+"I said I would," Sasuke said.
+
+---
+
+The crust broke under Sai's knees behind the shed. He crouched beside the pinned runner and tilted the boy's chin up with two fingers.
+
+"Open your mouth," Sai said. "Show me your tongue."
+
+Blank eyes met his. Sai had seen eyes like them looking back out of a wash basin, years ago. Because the voice sounded like an order, the boy opened his mouth.
+
+Sai held the lamp close, checked, and sat back on his heels.
+
+"Clean," Sai said.
+
+"What's clean?" Sakura said.
+
+"Every Root guard carried a seal on the tongue," Sai said. "It locked your throat if you tried to say Danzō's name. Mine burned away before the war ended. That's how I learned he was dead. Nobody had to tell me."
+
+He brought the lamp back to the boy's chin. "When did yours go?"
+
+For several breaths the boy stared ahead. Then he took that as an order too.
+
+"Before the fighting ended," he said. "All of us. The same day."
+
+"What did they tell you?"
+
+"Nothing. Nobody came." The boy's eyes stayed on the black pines. "Senior said it was a test. Lord Danzō watching to see if we held the post without the mark. We held it. When does the next order come?"
+
+Nobody by the shed spoke.
+
+Sai pushed slowly to his feet and walked out past the rim of yellow light, his back to the others. High overhead, the top fall poured dark water down the cliff, and above it waited the cave where someone kept oil burning every night.
+
+His fingers twitched toward the strap of his sketchbook. He pressed them flat against his leg.
+
+"They know the seals are gone," Sai said. "Nobody sent word what it meant. In Root, nobody ever explains."
+
+He kept staring up at the cave.
 
 "So they've made the quiet into their orders."
