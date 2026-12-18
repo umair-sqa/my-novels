@@ -2,7 +2,7 @@
 
 *July. Kōgetsu.*
 
-Karin ran the last mile in the July noon heat, because she wanted to be angry in person and walking would have taken the edge off it.
+Karin ran the last mile in the July noon heat, because she wanted to say it to Sasuke's face, and walking would have given her too much time to choose her words.
 
 She came over the rise with her pack bouncing and her glasses fogged, and the first thing she saw was a white board by the road, blank as a new page. The second thing she saw was Sasuke standing in front of it with a sack of rice and two hundred people behind him.
 
@@ -16,7 +16,7 @@ Suigetsu was strolling up it with a water bottle in one hand and an enormous cle
 
 "You said two days out," Sasuke said. "Six weeks ago."
 
-"Nobody means two days when they say two days," Suigetsu called. "It's just a number people say." He stopped at the board and took in the camp: the riverbed, the stable, the crooked tents, the people standing in loose rows in the cold. "Wow. Six weeks, and look. A hole with water in it."
+"Nobody means two days when they say two days," Suigetsu called. "It's just a number people say." He stopped at the board and took in the camp: the riverbed, the stable, the crooked tents, the people standing in loose rows in the glare. "Wow. Six weeks, and look. A hole with water in it."
 
 "It's a well."
 
@@ -52,7 +52,7 @@ The ronin with the scarred lips was the first to speak.
 
 "Again," he said.
 
-A thin girl with a bandaged hand had been watching Karin from beside the well the whole time. When the crowd broke up for the dawn yard, she walked straight over, a stub of pencil behind her ear.
+A thin girl with a bandaged hand had been watching Karin from beside the well the whole time. When the crowd broke up for the afternoon work, she walked straight over, a stub of pencil behind her ear.
 
 "You're the one who finds people," the girl said. "He told me. By their chakra."
 
@@ -67,6 +67,18 @@ Karin reached, because the girl was looking at her like that, and because it cos
 "They're not here," she said. "I'm sorry. But I'll keep listening. Every new person who walks in, I'll know."
 
 The girl gave one short nod. "Hibiki," she said, and went back to the well.
+
+Karin watched her pick up a bucket with her good hand. The girl carried it with her arm held stiff against her side, spilling water over her shoes. Sasuke crossed the yard and took the bucket from her before it tipped.
+
+Hibiki glared at him.
+
+"I can carry it."
+
+"Then carry the next one."
+
+He set it down beside the well. She took the handle back and walked off without thanking him.
+
+Karin looked at the empty place beside the well. Sasuke had already gone back to the rice.
 
 ---
 
@@ -104,6 +116,26 @@ Everybody cared. They dug a second well. Suigetsu supervised from a rock with th
 
 Then he wandered off in the Mist woman's direction. She plainly couldn't stand him, and he plainly thought that was a promising start.
 
+Karin found Jūgo by the stable the next morning, setting the first row of seeds into the dark earth. The little ones had gathered around him. One held a cup of water. Another had a stick for making holes, though the holes were much too deep.
+
+"You're going to drown them," Karin said.
+
+Jūgo looked down at the row. "I thought they needed water."
+
+"They need some water. They aren't rice."
+
+He gave the children the cup and let them decide how much to pour. They argued over every seed.
+
+Sasuke passed behind them with a ledger under his arm. He stopped long enough to look at the row.
+
+"Keep them away from the stable wall," he said. "The roof drains there."
+
+Jūgo nodded. "I'll move the last two."
+
+Sasuke went on. One of the children followed him with the stick, dragging its end through the dirt. He let the child keep pace until the path turned toward the well.
+
+Karin watched the new roof throw a clean strip of shade over the stable door. She could hear the children arguing over the seeds long after Jūgo had moved them on.
+
 ---
 
 On a hot afternoon in her fourth week on the land, a Grass boy swung a scythe too wide and opened his own leg below the knee.
@@ -120,7 +152,7 @@ He stared at her.
 
 "Bite. Hard. Now."
 
-He bit. She felt it go out of her, as it always did, a warm, dragging pull from somewhere under her ribs, and she watched the cut in his shin knit itself shut from the bottom up. His mother stopped screaming. Then she started crying instead, and then she saw Karin's arm.
+He bit. She felt it go out of her, as it always did, a warm, dragging pull from somewhere under her ribs, and she watched the cut in his shin knit itself shut from the bottom up. His mother stopped screaming. Then she started crying, and then she saw Karin's arm.
 
 All of it. The new marks, and the old ones under them. Dozens. Years.
 
@@ -140,19 +172,107 @@ When he spoke, he kept his eyes on Jūgo's new roof. "The stable could be a clin
 
 "I *know*." Her glasses had slipped. She shoved them back with a finger that shook a little. "In Orochimaru's places, before you showed up, I was the thing people bit when they got hurt. He had a schedule. It was very well organized." She stared hard at the bare dirt where nothing had grown. "He told me that was being valued."
 
-Sasuke stayed quiet. Karin was grateful for that.
+Sasuke stayed quiet. Karin could hear a hammer tapping somewhere beyond the stable. Jūgo was fixing a loose board.
 
-"If I take it," she said, "then I run it. I make the rules. A hurry is no reason to put teeth in me. I decide who bites, and when. And I get to refuse." She lifted her chin. "To anyone. You included."
+"You put the list there before you asked me," she said.
 
-"Yes."
+"I put it there because someone has to do the work."
 
-"I haven't said yes." Her arms crossed tight. "That's the price. Now you've heard it, and nobody gets to act surprised later."
+"And you decided that someone was me."
+
+"You're good at it."
+
+"That's what Orochimaru said."
+
+Sasuke's eyes came off the roof. "I'm not him."
+
+"No. You just make the decision first and tell me afterward."
+
+His arms dropped. "I asked you."
+
+"After you arranged the room, found the list, and decided what it was going to be."
+
+"People are getting hurt."
+
+"People have been getting hurt for years. You think I haven't seen it?"
+
+"Then you know why we need a clinic."
+
+"I know why the land needs one. I also know what happens when someone decides my body belongs to the person who needs it most."
+
+Sasuke took a step toward her. His fingers opened, then closed at his sides.
+
+"I want a place where nobody gets handed off because the adults around them can't be bothered to keep them," he said. "A place where they know who they are. Where nobody gives them a story to make it easier to use them."
+
+Karin looked up at him. His jaw had set hard, and the knuckles of his right hand stood out white.
+
+"Then start with the people standing in front of you."
+
+He stared at her.
+
+"You want a place where nobody gets lied to?" she said. "Good. Don't lie to yourself about what you're doing. You want me to run the clinic because I can heal people. You want Jūgo to build because he can lift beams. You want Suigetsu to find water because he can sense it. You keep looking at us and seeing the jobs we can do."
+
+"I see what each of you can do."
+
+"That's the problem."
+
+His fist struck the corner post. The wood cracked beneath his knuckles. A sparrow shot off the roof.
+
+Karin stood. She was shorter than him, and she had to tilt her head back to keep her eyes on his.
+
+"You don't get to build a home by assigning people places in it."
+
+"Then tell me what you want."
+
+"I just did."
+
+"Tell me what you want from the clinic."
+
+"I want to decide whether I take it. I want rules on that door. I want every person who comes in to ask before they touch me. I want to choose when I use my chakra. I want to refuse, even when somebody is bleeding, even when you're the one asking."
+
+His hand came away from the post. A thin line of blood crossed his knuckles.
+
+"Fine."
+
+"Don't say it like you're granting me something."
+
+His mouth pulled tight. "What do you want me to say?"
+
+"That you heard me."
+
+Sasuke looked at the stable door for a long breath. Then he picked up a scrap of plank from the dirt and turned it over twice.
+
+"Ask first," he said.
+
+"Write it down."
+
+He took a brush and the pot of red marking paint from the ledge by the door.
+
+Karin watched him paint the words. The brush dragged where the wood had splintered. He pressed too hard and the last letter ran thick at the bottom.
+
+He held it out.
+
+"I haven't said yes," she told him.
+
+"I know."
+
+"That's the price. Now you've heard it, and nobody gets to act surprised later."
+
+He set the board beside the door and walked away without another word.
 
 In the morning, Sakura's list was gone from the trestle.
 
-There was a new board nailed to the stable door instead, a scrap of plank with two words on it in angry red paint. ASK FIRST.
+The plank was nailed to the stable door, two words on it in red paint that had run at the bottom. ASK FIRST.
 
 The Grass boy with the healed shin was the first one through it. He knocked.
+
+Karin opened the door. He held up his leg, then looked at the board.
+
+"Do I have to ask?"
+
+"Yes."
+
+He knocked again.
 
 ---
 
@@ -174,6 +294,8 @@ Naruto's letter came in her seventh week, on a gray morning that smelled of rain
 
 Sasuke read it twice, which he did with everything, and folded it into the ledger he'd started keeping, tucked behind the ruled page of tolls.
 
+He held the ledger open for a moment after the paper was inside. Karin saw his thumb resting on the fold. Then he shut the book and carried it to the table.
+
 That same week he decided the land needed a court.
 
 "Before it needs a second street?" said Suigetsu.
@@ -188,11 +310,15 @@ Mifune had offered two magistrates from Iron, on loan for a season, neutral, to 
 
 They left at dawn, with mist still lying in the riverbed. Sasuke and the three of them, walking the old road east with packs on, past the white board with its two contracts nailed to it.
 
-Karin was reaching as she walked. She always did on a road, out of habit, counting what came and went. The camp fell away behind them, two hundred small lights shrinking. The riverbed. The scrub. The edge of the land, where the surveyors' stakes stood in the dirt with ribbons tied to them.
+The children were gathered around the well. The Grass boy had a clean bandage below his knee and was showing it to his cousins.
+
+Karin looked back once. Sasuke was already facing the road.
+
+She was reaching as she walked. She always did on a road, out of habit, counting what came and went. The camp fell away behind them, two hundred small lights shrinking. The riverbed. The scrub. The edge of the land, where the surveyors' stakes stood in the dirt with ribbons tied to them.
 
 They crossed the stakes.
 
-And something at the back of her senses, something she'd been hearing for six weeks without hearing it, the way you stop hearing a river, turned.
+And something at the back of her senses, something she'd been hearing for seven weeks without hearing it, the way you stop hearing a river, turned.
 
 Karin stopped in the road.
 
