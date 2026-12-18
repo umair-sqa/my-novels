@@ -20,7 +20,7 @@ Thirty-nine names. Some were places. *Saltglass. Wheatsea. Greenreach. Ironfall.
 
 Some were people.
 
-*Okabe's* was the Twelfth. Natsu had asked for that one quietly, in the corridor, with the register under her arm, and Shikamaru hadn't put it to the Council at all. He'd written it up and waited to see if anybody would object. Nobody had.
+*Okabe's* was the Twelfth. Natsu had asked for that one quietly, in the corridor, holding the register against his chest, and Shikamaru hadn't put it to the Council at all. He'd written it up and waited to see if anybody would object. Nobody had.
 
 *Yuuto's* and *Rokurō's* were the Seventh and the Eighth, for the first two dead in the cold, side by side.
 
@@ -94,11 +94,11 @@ Everyone knew why. Nobody would say it. The First was the battalion that would g
 
 "Hiroki's," said Natsu.
 
-She was sitting against the wall behind Kenzō with the register on her knees, where clerks sat. She had never spoken in Council. Every head turned.
+He was sitting against the wall behind Kenzō with the register on his knees, where clerks sat. He had never spoken in Council. Every head turned.
 
-She went red to the ears. She didn't take it back.
+He went red to the ears. He didn't take it back.
 
-"He was the first to die of it," she said. "The Kindling. Before the laws, before anything. He's in clause seven, they read his name to every person who sits in a ring. Every one of the hundred million has heard it." She swallowed. "He wasn't anybody's. He was a farmer's son from the north paddocks. He sang on the cart."
+"He was the first to die of it," Natsu said. "The Kindling. Before the laws, before anything. He's in clause seven, they read his name to every person who sits in a ring. Every one of the hundred million has heard it." He swallowed. "He wasn't anybody's. He was a farmer's son from the north paddocks. He sang on the cart."
 
 The room was very quiet.
 

@@ -72,19 +72,19 @@ At the door, leaving, Darui stopped beside Sasuke.
 
 At noon Sasuke walked out onto the plain.
 
-The First stood there in a single block, three hundred paces deep, and as wide as the plain would hold. A million people. He had known the number for a year. He had watched Natsu's figures climb toward it on her sheets. He'd stood in the Anvil and dropped stones on Toki's company of four hundred and seen them hold.
+The First stood there in a single block, three hundred paces deep, and as wide as the plain would hold. A million people. He had known the number for a year. He had watched Natsu's figures climb toward it on his sheets. He'd stood in the Anvil and dropped stones on Toki's company of four hundred and seen them hold.
 
 He hadn't known what a million looked like.
 
 It was quiet. That was the first thing. A million people, and the loudest sound on the plain was the flags and the grass moving. The First had no colors yet. They'd chosen a strip of plain undyed cloth, tied at the top of a pole at the front of every company, and it cracked in the wind.
 
-Natsu stood at the corner of the block with the register in her arms. Beside her were Kirie with her own book and Toma, and behind them a clerk from every great nation with a slate. They had counted since dawn.
+Natsu stood at the corner of the block with the register in his arms. Beside her were Kirie with her own book and Toma, and behind them a clerk from every great nation with a slate. They had counted since dawn.
 
-"One million and eleven," said Natsu, when he reached her. Her voice cracked on it. "Officers in. Cooks in. Medics in."
+"One million and eleven," said Natsu, when Sasuke reached him. His voice cracked on it. "Officers in. Cooks in. Medics in."
 
 "The other ninety-nine?"
 
-"Ninety-eight are in, at home. Their clerks sent their slates through at the eleventh bell." She swallowed. "The hundredth's half full. Fifty-four thousand." She held out the sheet. "Ninety-nine million, fifty-four thousand, three hundred and twelve, all told."
+"Ninety-eight are in, at home. Their clerks sent their slates through at the eleventh bell." He swallowed. "The hundredth's half full. Fifty-four thousand." He held out the sheet. "Ninety-nine million, fifty-four thousand, three hundred and twelve, all told."
 
 He nodded. He walked on.
 
