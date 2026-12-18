@@ -2,238 +2,280 @@
 
 *November. The Land of Iron.*
 
-Snow reached the high country on a Tuesday, and by the afternoon the southern pass had perhaps six days left in it.
+Snow reached the high country on a Tuesday. By afternoon, the southern pass had perhaps six days left before it closed for winter.
 
-Mifune stood at the anteroom window and watched it fall into the outer yard. A courier waited down there by the brazier, stamping, a scarf wound up to his eyes. When the pass shut, nothing would go south until spring. That included any word from Iron about the two judges it had lent to a strip of scrub on the Rivers border.
+Mifune stood at the anteroom window and watched the flakes settle across the outer yard. A courier waited by the brazier, stamping his boots, his scarf pulled up over his nose. His horse stood under the stable roof with steam rising off its back.
 
-They had been lent for a season. The season was ending. If Iron said nothing at all, the snow would answer for it.
+When the pass shut, nothing would travel south until spring. That included Iron's answer about the two judges it had lent to a strip of scrub on the Rivers border. They had been lent for one season, and the season was ending.
 
-He went back to the desk. Two reports lay there, side by side, both in oilskin gone soft from the road.
+Mifune went back to his desk. Two reports lay beside his inkstone, their oilskin covers soft with rain and road dust.
 
 ---
 
-Mifune read the elder magistrate's report by lamplight at the anteroom desk, while the snow went on falling past the window. It ran to three pages. Okabe Gensai had sat Iron's benches for twenty-six years and his sentences sat on the page like his rulings sat on a case, one plain stone laid on the next.
+The elder magistrate's report ran to three pages. Okabe Gensai had sat on Iron's benches for twenty-six years, and he still wrote like a man who expected every word to be weighed.
 
-*Matters heard: three. A dispute over the first well, settled by turns, the two camps drawing on alternate days, tallied with notches. A sack of millet taken by a girl of eight; the sack returned, the girl given to her grandmother, who was harder on her than we would have been.*
+*Matters heard: three. A dispute over the first well, settled by turns. The two camps draw on alternate days, tallied with notches. A sack of millet taken by a girl of eight. The sack was returned, and the girl given to her grandmother, who was harder on her than we would have been.*
 
-*By what law: we have found none to apply, because they have yet to make one. Each ruling is written out with who decided, what, and why, and nailed to a board in the road for anyone to read and quarrel with. They do quarrel with it. I find this useful.*
+Mifune's mouth twitched. He turned the page.
 
-*The keeper sits with us and the three the settlers chose. When word came that his kinsman would be held on the land, he wrote himself off every decision touching that man, in his own hand, before anyone asked. The kinsman has since died. The line is still on the board.*
+*By what law: none, because they have yet to make one. Each ruling is written out with who decided, what, and why, then nailed to a board in the road. Anyone may read it and quarrel with it. They do quarrel. I find this useful.*
 
-Mifune read that line a second time before he moved on.
+*When word came that the keeper's kinsman would be held on the land, the keeper wrote himself off every decision touching that man, in his own hand, before anyone asked. The kinsman has since died. The line stays on the board.*
 
-*Each sunrise he teaches a chakra exercise to whoever turns up and lines up. Children, fishermen, a Grass midwife, two of our own masterless men. He takes no fee. Kurogane, who leads the Grass settlers, sets his young men to spear practice every evening with sticks of ash. No rule forbids it. I record it.*
+Mifune read that passage twice. It had taken Iron years to teach its own magistrates to do that much.
+
+*Each sunrise he teaches a chakra exercise to whoever turns up. Children, fishermen, a Grass midwife, two of our own masterless men. He takes no fee. Kurogane, who leads the Grass settlers, sets his young men to spear practice every evening with sticks of ash. No rule forbids it. I record it.*
 
 *Our loan runs out when the season does. What are your orders?*
 
-The younger man's report was a single sheet. Mori Tetsu was thirty-one, and Mifune had picked him because in six years of open court his face had given nothing to anyone. Mifune had expected pages. The young always sent pages.
-
-It held two lines.
+The younger magistrate's report was a single sheet. Mori Tetsu was thirty-one, picked for a face that stayed still while men shouted across his table. Mifune expected a careful account and found two lines.
 
 *My lord, I have been surprised by these people twice. I would like a third chance.*
 
-Mifune put both reports into his sleeve, told a servant to get the courier fed, and went down to the council.
+He slid both reports into his sleeve.
+
+"Have the courier fed," he told the servant. "Fresh water for the horse. I want him ready to leave when I have an answer."
+
+Snow had begun gathering along the sill. He had six days.
 
 ---
 
-At midmorning the next day he went down to the council. His road took him across the inner court, where the new snow lay trodden gray between the well house and the gate. By the well house three young samurai had their heads together over a sheet of paper, breath clouding, voices low and hot. The tallest saw Mifune and pushed the sheet into his sleeve a moment late.
+Iron's council met in a long stone room on the ground floor. The elders held that cold knees kept a meeting honest. Nine men and women knelt in two rows, each with a sheathed sword beside the right knee, and all nine had read the reports.
 
-Mifune had read the first line upside down. It was Okabe's report. A clerk in the copy room had been making spares, and someone else was paying for them.
+Lord Kagemaru spoke first.
 
-He walked on. Behind him, before he reached the far door, the argument started up again.
+"Let the season end. Send no answer. The snow will bring our men home."
 
----
+Two elders smiled. Mifune sat at the head of the room and kept his hands on his knees.
 
-Iron's council sat in a long stone room on the ground floor, because the elders held that cold knees kept a meeting honest. That morning the snow light came white through the high slit windows, and the floor stones held the night's chill.
+"You would give Iron's vote to the weather?"
 
-Nine elders, two lines of them, each with a sheathed sword lying on the floor at his right knee. All nine had read both reports. Most had decided on the stairs.
+"I would keep Iron out of a fight it never asked for." Kagemaru lifted the five-village mandate. "Whatever the team finds goes before that bench. Nine children, if the count of those cots means anything. The Leaf wants them. The Mist may claim some. Whatever our judges decide, somebody blames Iron."
 
-"Let the season end," said Lord Kagemaru.
+His gaze moved down the room and stopped on Mifune.
 
-Only Mifune had more winters than Kagemaru. He talked in short pieces and weighed each one before he let it go. "Send nothing. The snow will bring our men home by itself. Nobody need be rude."
+"And there is the keeper. You were in the east passage at the summit, my lord. So was I."
 
-Two of the elders smiled. Mifune kept his face still.
+He set the mandate on his knee.
 
-"You'd give Iron's vote to the weather."
+"Our best men stood in a wall with their blades lit, and that boy walked through them inside a ribcage of purple light. Now he has two of those eyes and the First Hokage's wood in his hands. If our judges send one of his clan's children to the Leaf, who stops him?"
 
-"I'd keep Iron out of a fight it never asked for." Kagemaru lifted a paper from the boards. A copy of the mandate, signed in the Leaf by all five villages and sent on to every capital with a court. "Whatever the team brings out goes to that land. Then that land's bench decides where it belongs. Two of the seats on that bench are ours."
+Nobody answered.
 
-He laid the paper down with care. "Nine children, if the numbers on that cot mean anything. Leaf wants them. Mist will say some are Mist. Whatever our men rule, somebody will hate Iron for it."
+"Two old men with ink," Kagemaru said. "I will not leave them within his reach."
 
-He paused, and his voice dropped.
+Mifune counted the nods. Five.
 
-"And there is the keeper."
+Saiga shifted forward in the rear row. She was the youngest of the nine and spoke seldom.
 
-The hall changed. Several men shifted on their knees.
+"My lord Kagemaru forgets the ronin."
 
-"You were in the east passage at the summit, my lord. So was I. Our best men stood in a wall, blades lit, and that boy walked through them in a ribcage of purple light and never once glanced down at who he broke."
+Kagemaru's mouth tightened.
 
-Kagemaru's hands sat flat on his thighs. "Now he has two of those eyes. They say he has the First Hokage in him. Say our judges send one of his clan's children to the Leaf. Who stops him?"
+"Some of our samurai came out of the war with no master left to serve," Saiga said. "They walked south because they heard that land kept no lords. Their families write home, and I asked to read the letters. Two of our men already hold the keeper's first step. One sits on their council, chosen by pebbles dropped into bowls."
 
-Nobody spoke.
+"A beggar's court," Kagemaru said.
 
-"Nobody," Kagemaru said. "Two old men with ink. I won't leave them within reach of him, deciding the one thing he wants most."
+Saiga turned to the head of the room. "He was yours once, my lord. The quiet one."
 
-Mifune counted heads as they nodded, without seeming to count. Five.
+"He was."
 
-"My lord Kagemaru forgets the ronin," said Saiga.
+Eighteen years earlier, a guardsman had refused an order from his captain. The order had been shameful, and Mifune had known it the moment the man said no. Iron dismissed him anyway, and Mifune's seal went on the paper.
 
-Saiga was the youngest of the nine, and she knelt last in the rear line. She spoke as she fenced, seldom, and straight in when she did.
+"Our boys buy copies of those reports from the clerks," Saiga said. "They read them in the barracks. They want to know whether the sword makes the samurai, or the lord who owns it."
 
-Kagemaru's mouth went thin.
+"All the more reason to bring ours home," Kagemaru said.
 
-"Some of our samurai came out of the war with no master left to serve," Saiga said. "They walked south, because word was that land keeps no lords at all. Their families write home. I asked to read the letters."
-
-She turned a page on her knee. "Every dawn the keeper stands at the head of the rows and teaches. Fishermen. Grandmothers from Rain. Our ronin. He charges nothing. Two of ours already hold the first step. One of them has been put on their council by pebbles dropped in bowls. He hears disputes."
-
-"A beggar's court," said Kagemaru.
-
-"He was yours once, my lord," Saiga said to Mifune. "The quiet one."
-
-"He was," Mifune said.
-
-Eighteen years ago a guardsman had told his captain no, over an order he thought shameful. The order had been shameful. Iron put him out all the same, since a samurai who refuses is no samurai by Iron's reckoning, and it was Mifune's seal that went on the paper.
-
-"In Iron, a man with no master is an embarrassment," Saiga said. "On that land, they hand him the brush and let him rule on wells. Our boys buy copies of these reports from the clerks. They read them aloud in the barracks. They want to know whether the sword makes the samurai, or the lord who owns it."
-
-"All the more reason to bring ours home," said Kagemaru.
-
-"Or to leave them," said Saiga, "if Iron wants a voice when that question gets answered."
+"Or to leave them," Saiga said, "if Iron wants a voice when that question gets answered."
 
 ---
 
-Near noon the brazier at the door had burned down to gray ash, and nobody sent for more. Mifune let the quiet stretch. When he spoke, the hall went quieter, because he so seldom did.
+By noon, the brazier by the council door had burned down to gray ash. Nobody called for charcoal.
 
-"Kagemaru has the passage right," he said. "I stood at the end of it. Nobody here saw that boy as close as I did." He laid his palm on the sheath at his side, well clear of the hilt. "I also remember my own seat that morning."
+Mifune rested his palm on the sheath at his side.
 
-He let them wait.
+"Kagemaru has the passage right. I stood at the end of it. I also remember my own seat that morning. I argued for Danzō of the Leaf at my own table. The voice was mine. The arguments were his. He wore an eye under that bandage, taken out of somebody else's head, and he spent the morning pointing it at me."
 
-"I sat at the head of my own table and argued for Danzō of the Leaf. The voice was mine. The arguments were his. He wore an eye under that bandage that he had cut out of somebody else, and he spent the morning pointing it at me. A sensor from the Mist caught it. I never did."
+His fingers pressed into the lacquer.
 
-The elders kept still.
+"A sensor from the Mist caught it. I never did. That boy came down the passage for Danzō, and for years I called it madness. It was the one clear sight anyone in that hall had all day."
 
-"That boy came down the passage for Danzō. For years I took it for madness. It was the only clear sight anyone in that hall had all day."
+He lifted the mandate.
 
-He went down the rows, one face after another.
+"Those nine children were raised for eyes like the one in Danzō's head. Every village on this paper would take them tomorrow. Iron wants none of them. When Iron takes a seat, it is the one chair in the room that wants nothing. That is the whole of our use."
 
-"Those nine children were grown for eyes like the one in Danzō's head. In his rooms, under his seal. Once already, a thief's eye did my choosing for me at my own table. Now somebody will choose for those children. The Leaf wants them. Every signature on that paper belongs to a village that would take them tomorrow."
+"And when our judges rule against him?" Kagemaru said. "When he refuses?"
 
-He waited a breath. "Iron wants none of them. That is the whole of our neutrality. When Iron takes a seat, it is the one chair in the room that wants nothing."
-
-He turned to Kagemaru.
-
-"Who stops him. You're right again. Nobody. Two men alive could break any court by getting to their feet. One of them has taken a milking stool on a bench of planks and let two of our judges outvote him. Then he nailed up a line that shut himself out of his own kinsman's case."
-
-Mifune's voice stayed level. "Call our men home now, out of fear of what he could do, and we teach him one lesson. That he was a fool to sit down."
-
-"And when our judges go against him? When he refuses the ruling?"
-
-"Then we all find out what he is. I'd rather Iron found out from inside the room."
+"Then we find out what he is. He took a milking stool to a bench of planks and let two of our men outvote him. Call them home now, out of fear, and we teach him one lesson. That he was a fool to sit down."
 
 "And if that land never writes a law? If it leans on our men forever?"
 
-"Then we stop lending." Mifune pulled a blank sheet closer. "Iron lends judges. It doesn't lend crutches. On that we agree. And this is no order of mine. Decide it among you."
+"Then we stop lending." Mifune pulled a blank sheet toward him. "Iron lends judges. It does not lend crutches. Vote."
 
 ---
 
-The snow had started again outside the slit windows by the time they voted. The vote went the old way, each elder speaking in turn, front line first, then the rear.
+Snow began falling again while the elders voted.
 
-Saiga said, "Renew."
+Saiga spoke first. "Renew."
 
-Two younger men followed her. Then a northern elder who had nodded beside Kagemaru all morning said "Renew" without turning his head.
+Two younger elders followed her. Then a northern elder who had nodded beside Kagemaru all morning said the same without turning his head. Four.
 
-Four.
+Kagemaru looked along his row. "Let it lapse."
 
-Kagemaru said "Let it lapse," and the three men kneeling closest to him repeated the words, flat and dry.
+Three men repeated him. Four to four.
 
-Four.
+One voice remained at the far end of the front row. The man had sent a son to the war, a young officer in Mifune's division, who fell in the last days before the moon turned red.
 
-One voice remained, at the far end of the front line. Mifune knew him slightly. He had sent a son to the war, a young officer in Mifune's own division, who fell at the front in the last days before the moon turned red.
+In August, the boy had walked home up the southern pass in a borrowed coat, with three hundred others who had stood up out of the river field. His father had met him at the gate and failed to speak for an hour.
 
-In August the boy had walked home. He had come up the southern pass in a borrowed coat with three hundred others who had stood up out of a river field, and his father had met him at the gate and failed to speak for an hour.
+The old man studied the mandate.
 
-The old man studied the mandate on the boards for a long time.
+"The one who brought my son back is buried on that land," he said. "By a stone hut, they tell me. I would like Iron's men to sit near him a while longer."
 
-"The one who brought my son back is buried on that land," he said at last. "By a stone hut, they tell me." He raised his eyes to Mifune. "I'd like Iron's men to sit near him a while longer. Renew."
+He lowered his head. "Renew."
 
-Five to four.
+Five to four. Kagemaru breathed out through his nose, then bowed toward the head of the room by about a finger's width.
 
-Kagemaru breathed out through his nose. Then he bowed toward Mifune, by about a finger's width.
-
-"Then don't let your rider dawdle, my lord," he said. "If Iron means to be in that room, it shouldn't walk in late."
+"Then don't let your rider dawdle, my lord. If Iron means to be in that room, it shouldn't walk in late."
 
 ---
 
-By evening Mifune had three letters finished at the anteroom desk, while the courier thawed his hands at the brazier and pretended to study the beams.
+By evening, Mifune had three letters ready. The first went to Okabe and Mori.
 
-The first went to Okabe and Mori.
+*You stay one more year, counted from the season's end. Whatever the mandate carries to that bench, the children included, you hear it the way Iron hears anything: wanting nothing from it. One condition comes with the renewal. Before the year is out, that land must begin a written law and seat a bench of its own people. If nothing is started by then, you come home.*
 
-*You will stay one more year, counted from the season's end. Whatever the mandate carries to that bench, the children among it, you will hear it the way Iron hears anything: wanting nothing from it.*
+The second went to the land's council, addressed to the quiet ronin under a name nobody there had heard him use.
 
-*Should any member of that bench have a stake in a matter, he puts it on paper before the hearing opens. Unprompted.*
+*Eighteen years ago, my seal went on the paper that put you out. You had refused an order, and the order deserved it. I knew so at the time and sealed it regardless, because that was how Iron kept itself. Now I hear they have made you a judge. There is no room for you here. It seems there is room for you there. Serve that country well.*
 
-*One condition rides with this. Before the year is out, the land must start a written law, and a bench of its own people. If nothing has been started by then, you come home. I have written to the keeper as well.*
+He signed it with his given name alone.
 
-The second went to the land's council, to the quiet ronin, under a name nobody there had ever heard him use.
+The third letter cost him two drafts, and both went into the brazier.
 
-*Eighteen years ago my seal went on the paper that put you out. You had said no to an order, and the order deserved it. I knew so at the time. I sealed it regardless, because that was how Iron kept itself. Now I hear they have made you a judge.*
+*Mifune, of Iron, to the keeper. When you last came through my country, you broke my guard, and I could not tell you why. Now I can. The man you were after carried a borrowed eye, and he had spent it on me.*
 
-*There is no room for you here, and it seems there is room for you there. Serve that country well.*
+*By the end of this year, I would like to see a first page of law that needs no one from Iron to hold it up. I have no power to make you write it. I am asking.*
 
-He signed it with his given name and nothing else. He had not written his name without his rank in more years than he could count.
+He sealed each one in oilskin and wax. Outside, the courier mounted, and the yard lamps went soft and yellow in the falling snow.
 
-The third letter cost him two drafts. He fed both to the brazier.
-
-*Mifune, of Iron, to the keeper.*
-
-*When you last came through my country, you broke my guard, and I could not tell you why. Now I can. The man you were after carried a borrowed eye, and he had spent it on me.*
-
-*Okabe and Mori remain with you a year. When the children come before your bench, those two will ask nothing for Iron. It is the only gift we have.*
-
-*By the end of that year, I would like to see a first page of law that needs no one from Iron to hold it up. I have no power to make you write it. I am asking.*
-
-Each went into oilskin under his seal. When the courier went out, the snow was coming so thick that the yard lamps had turned to soft yellow smudges, and the south gate had faded to a dim shape inside a darker gray.
-
-He was the last rider through. By the next morning, the pass had shut behind him.
+The rider was the last one through. By morning, the pass had shut.
 
 ---
 
-Nine days later, Mori Tetsu opened his letter at the bench house window. Outside, the dawn rows stood in the frost with their palms held flat over the dirt.
+Nine days later, Mori Tetsu opened his letter at the bench house window. Frost lay white on the ground outside, and the dawn rows stood in their places, palms flat over the dirt.
 
-He went through it twice. Then he picked up the second letter, the one bearing a name nobody on the land used, and walked it out across the hard ground to the head of the rows. The ronin stood there with the rice jar, as he did every morning the keeper was away.
+He read the renewal through twice before carrying the second letter out to the ronin, who stood at the head of the rows with the rice jar, running the morning exercise while the keeper was away.
 
-Mori held out the letter and said nothing.
+The ronin wiped his fingers on his trousers before he took it. Forty people stood behind him, all pretending to watch their own hands. He read without moving. When he finished, his jaw shifted. He folded the paper along Mifune's creases and put it inside his coat, flat against his chest.
 
-The ronin set the jar down on the frozen ground. He read standing, with forty people at his back pretending to watch their own hands. When he had finished, he folded the paper along Mifune's creases, very exactly, and slid it inside his coat against his chest.
+Then he picked up the jar. "Again."
 
-He picked up the jar.
+His hands shook, and the first grains went wide.
 
-"Again," he told the rows.
+At noon, they nailed a copy of the renewal to the board in the road, under the ruling on the well. Kurogane came while the two magistrates were still standing there. He ran a finger down the lines and tapped the edge of the board with his thumb. Beyond the tents, his young men were gathering with their bundles of ash sticks.
 
-His voice held. His hands shook so badly that the first grains went wide.
+He turned to Okabe and Mori with his warmest smile.
 
-Inside, Okabe had the third letter on his knee, sealed in Iron's wax, marked in Mifune's brush with a single word. *Keeper.*
+"A year," he said. "And if there's no law at the end of it, and you've both gone home."
 
-"A year," Okabe said. "On condition of a law."
+His head tilted toward the rows.
 
-"Yes."
+"Who keeps the peace?"
 
-"Nobody out here could draft one."
+---
+
+The evening light had turned the snow on Kōgetsu's eastern ridge copper when Sasuke came back over it.
+
+Road dust had dried grey on his sandals, and his cloak smelled of cold rain. He crossed the settlement without stopping at the council house. Children were leaving the well with buckets. Beyond the Grass tents, one ash spear cracked against another.
+
+He turned toward the sound.
+
+Kurogane's young men stood in two lines in padded jackets, thrusting and stepping back, their feet scraping the frozen ground. At the edge of the clearing, a small Grass boy watched with a bundle of firewood clamped to his chest. Toma, the midwife's son. Eight, with a crooked fringe, always the last to be sent home from a practice.
+
+"You're late," Toma said.
+
+"Road was long."
+
+"You said yesterday."
+
+"I know." Sasuke crouched and lifted the top log off the bundle. The boy's fingers had gone red where the bark pressed into them. "Show me your hands."
+
+Toma held them out. Sasuke turned them over, looked at the raw marks across the palms, and his mouth went flat.
+
+"Kurogane says we'll need spears when the judges leave," Toma said.
+
+"Who told you that?"
+
+"They talk when they think we're asleep." He was already looking past Sasuke at the lines. "Can I learn?"
 
 "No."
 
-Okabe stood the letter on the shelf above the door, where the keeper could not miss it on his return from the south, whenever that was. "I have known that man since I was a clerk," he said. "I have never seen him ask anybody for anything." His eyes narrowed at the younger magistrate. "Something is happening to your face, Mori."
+"Why?"
 
-"Nothing is."
+"Because you're eight."
 
-"That's three, then. The surprise you stayed for."
+"Nearly nine."
 
-Mori kept quiet. One corner of his mouth refused to go back down.
+"Go home. Tell your mother I'm carrying the wood."
 
-At noon they nailed a copy of the renewal to the board in the road, under the water ruling, so that anybody could read it.
+Toma scowled and went, looking back twice. Sasuke picked up the rest of the bundle and walked it to the midwife's tent.
 
-Kurogane ran a finger down it line by line, his thumb tapping the edge of the board. Then he turned to the two magistrates with his warmest smile.
+At the council house, a knot of people had gathered around a new sheet on the board. Suigetsu leaned against the post, arms crossed, and his grin spread when he saw who it was.
 
-"A year," he said. "And if they've no law at the end of it, and you've both gone home." He tilted his head toward the rows, the frost, the open road east. "Who keeps the peace?"
+"Look who remembered where he lives. Iron's keeping its judges another year. Five votes to four. Their lord writes very polite letters."
 
-He didn't wait for an answer. At dusk the wooden spears started up behind the Grass tents, and they went on long after dark.
+Sasuke read it. A written law. A bench of their own people. One year. His eyes went to the condition, back to the top, and to the condition again.
+
+"One year?"
+
+"That's the deal."
+
+"Then write one."
+
+Suigetsu raised both hands. "Sure. I'll get the ink, you do the rest."
+
+Sasuke didn't laugh. He was looking at the line about the bench.
+
+Far under a hill in the Rivers country, nine cots stood in a room with their blankets squared, and a medicine jar with a child's name on it sat empty on a shelf.
+
+He had stood in that doorway and told the dark that nobody would get them. A law would be paper that said who did. Somebody would come asking for a child one day, with a stamp and a reason, and the answer would be whatever this board said.
+
+His fingers pressed a crease into the corner of the sheet.
+
+"Who writes it?"
+
+"That's a council question."
+
+"Then I'm asking the council." He turned his head toward the clearing, where the spears cracked again. "And those?"
+
+"Wooden," Suigetsu said.
+
+"For now."
+
+Suigetsu's grin slipped.
+
+Sasuke walked out to the practice ground. Kurogane stood behind his lines, hands pushed up his sleeves, and his eyes moved from Sasuke to the paper in Suigetsu's hand.
+
+"The keeper's back," he called. "Then you can tell us what happens when Iron's judges leave."
+
+"They're staying."
+
+"For a year. And after?"
+
+Sasuke looked at the young men. One had a split lip. Another rubbed the shoulder where a thrust had landed.
+
+"After, we have a law," he said. "And nobody on this land needs a spear to keep it while I'm standing on it."
+
+Kurogane's smile held. "And when you're not standing on it?"
+
+"Then send them home when practice ends. They're boys."
+
+"They're boys whose families want them able to protect themselves."
+
+A young man in the front line let his spear drop a little. Kurogane glanced at him, and the point came up again.
+
+Sasuke's jaw set. He held Kurogane's eyes until the older man looked away first, toward the tents.
+
+Then Sasuke went back up the road to the council house, to ask who would write the law.
+
+At dusk, the wooden spears started up behind the Grass tents, and they went on long after dark.

@@ -2,242 +2,288 @@
 
 *November. The Land of Rice.*
 
-In the Land of Rice the lord's house stood among drained paddies gone brown and stiff with the first frost. On a gray November morning, in its reception room, the chamberlain signed the consent in eleven minutes, and he spent every one of them trying to keep his eyes off Sasuke.
+The cold came up through the floor mats of the lord's reception room and into Sakura's boots. Outside the open shutter, drained rice paddies lay brown and stiff under the first frost, and the brazier in the corner had gone to ash.
 
-Sakura counted. There was nothing else to do in that chilly reception room except stand by Yamato with her pack on, watching a frightened man in good silk work his stamp. His gaze went to the papers, the window, Yamato's headband, the lacquer on his own desk. Every few seconds it slid to the end of the line, touched the two ringed eyes, and jumped away.
+Sakura counted minutes because there was nothing else to do. Yamato stood beside her with his pack still on, watching a chamberlain in silk sleeves work his wooden stamp across three copies.
 
-"Clear the old snake's burrows out of my lord's valleys," he said, inking the third copy. "My lord would thank you. Half the farmers in this province have lost a goat near one."
+The man's eyes went everywhere but one place. Paper, shutter, Yamato's headband, the edge of the desk. Every few breaths they brushed the end of the row where Sasuke stood, touched the rings in his eyes, and jumped away.
 
-He held the paper out. Yamato stood nearer, and on paper Yamato led. The chamberlain held it toward Sasuke anyway.
+Eleven minutes. That was all the courage the room had.
 
-"Take whatever you find a long way off," he said. "And anything my lord should never have known about, I'd be grateful if it stayed out of writing."
+"Clear the old snake's holes out of my lord's valleys," the chamberlain said, pressing the third copy dry. "Farmers keep losing goats near those ridges."
+
+Yamato held the mandate. The chamberlain held the fresh consent out toward Sasuke anyway.
+
+Sasuke stepped forward and took it.
+
+"Whatever crawls out, take it a long way off," the chamberlain said. "And anything my lord ought not to know, leave it off the sheet."
 
 "It goes in the record," Sasuke said.
 
-The chamberlain's mouth opened and shut. His thumb left a damp print on the edge of the paper.
+The chamberlain's mouth opened and shut. Sweat from his thumb had blurred the ink border.
 
-"Everything goes in a record now," he said, very tired. "So the five villages keep telling us."
+"And if there are children down there?"
 
-Out in the yard Sai noted the time in the margin of his sketchbook. Yamato said eleven minutes set a record for any daimyo's clerks, living or dead. Sakura thought about the damp thumbprint and kept her mouth shut.
+"They come with us."
 
----
+Sasuke creased the paper down the middle and tucked it into his coat, against the thicker sheets already pressed to his ribs.
 
-They reached the valley a little after noon, under a low sky with a cold wind combing the empty paddies. The house turned out to be a granary on a hilltop above the paddies, plain timber and gray tile, the kind of shed a traveler forgets while still passing it.
+Out in the gravel yard, Sai wrote *eleven minutes* in his sketchbook margin.
 
-The rice inside had rotted where it lay since summer. It sat in gray drifts along the walls, and the stink met them at the door. Karin went in first. She dropped to her knees in the husks, laid both palms on the boards, and shut her eyes.
+"New record," Yamato said, tightening a strap. "For any daimyō's clerk, living or dead."
 
-Her face went still in a way Sakura had learned to read on the road.
-
-"Four underneath," Karin said. "Three small." Her left hand slid a few inches. "One grown. At the bottom of some stairs. He's been on that same spot for hours. Awake. Just standing."
-
-"Guard," said Yamato.
-
-"Some guard. His chakra's barely ticking." Karin found a seam in the boards under the husks and hooked a finger beside it. "Here."
-
-Sai already had a page open. Three flicks of the brush each, and three ink rats peeled off the paper and slid down through the crack into the dark. He shut his eyes and rode along with them.
-
-"Writing on the walls. Seals," he reported. "Something under the third stair, and under the seventh. An iron door at the bottom with the man in front of it." His eyes moved under the lids. "Sound headband. Young. Very thin."
-
-"How thin?" Sakura asked.
-
-Sai opened his eyes. "Thin enough that nobody has been bringing him supper."
-
-Yamato crouched over the hatch and studied the black stair. When he spoke, he spoke to Sasuke, and Sakura noticed that he made it a question.
-
-"That hill is hollow," Yamato said. "One big push and the lot comes down on whoever's at the bottom. Keep it small."
-
-"I know," said Sasuke.
+Sasuke walked ahead toward the gate with one thumb hooked in his coat over the folded consent. At the gatepost he looked back once, waited until Sakura's boots crunched past him, and pointed north up the frozen lane.
 
 ---
 
-The daylight from the granary door reached only the top three steps. Below that the stair went down into the dark and a smell of wet stone, and Sai lit a lantern.
+By midday the cloud had gone flat and gray, and a hard wind came across the empty paddies. The house turned out to be a plain timber granary on the slope, its tile roof sagging at one end.
 
-Yamato took the stair first. He coated every tread in a thin shell of fresh wood before anybody trusted a foot to it. The third tread gave a click under his shell and nothing came of it. The seventh clicked too, and steel jumped from the wall at shin height and bit deep into a plank that had sprouted there an instant sooner.
+Wet summer rice lay rotting in drifts along the walls. The sour smell hit Sakura at the doorway and closed her throat.
 
-"Thanks," said Suigetsu, stepping over it.
+Karin went in first. She dropped to her knees in the husks, pressed both palms flat to the boards, and shut her eyes.
 
-"Any time," said Yamato, in the voice of a man who meant to keep a tally.
+"Four underneath," she said. "Three small. One grown, at the bottom of some stairs. He's been standing in the same spot for hours."
 
-The stair ended on a stone landing four paces across. Yamato had to duck. An iron door filled the far wall, with a little grate at its base for water and a slot up high for air.
+"Guard," Yamato said.
 
-The guard stood squarely in front of the door, feet set, as if somebody had painted marks for them on the stone.
+"Barely." Karin brushed aside rotten straw and hooked a fingernail under a board seam. "His chakra's running thin. Here."
 
-He was perhaps twenty. His hair hung ragged past his collar, and grime had dulled the musical note on his headband. A kunai sat in his right fist. A short sword rode across his back.
+Sai flicked three strokes of ink onto a square page, and three gray rats lifted off the paper and dropped into the seam. He closed his eyes. Under the lids, his eyes moved left and right.
 
-"No one goes through," he said, and his voice cracked like a boy's. "My orders."
+"Seals on the stairs," he said. "One under step three, one under step seven. An iron door at the bottom, one man in front of it."
 
-"From whom?" Yamato asked.
+"Headband?" Sasuke said, kneeling beside the hatch.
 
-"Lord Orochimaru's people. No one through, either way. They'd come back for us, they said."
+"Sound. Young. Thin enough that nobody's brought him food in a while."
+
+Sasuke looked down into the black gap. Cold air came up off the stones below. Yamato crouched beside him and laid a palm on the rim.
+
+"Hollow hill," Yamato said. "One hard blast drops the whole bank on whatever's at the bottom. Keep it small."
+
+"I know."
+
+"You want me first?"
+
+"Go," Sasuke said. "I'm behind Sakura."
+
+---
+
+The daylight from the doorway died three steps down. Below it was dark earth, wet limestone, and rust. Sai lit a paper lantern and threw a tight ring of yellow light across the walls.
+
+Yamato took the lead, growing a thin crust of wood over each step before he put his weight on it. Step three clicked under the plank and stayed dead. Step seven clicked louder, and a steel dart shot out of the wall at shin height and buried itself in oak Yamato had raised a breath earlier.
+
+Suigetsu stepped over the point. "Thanks."
+
+"Any time," Yamato said, like a man adding a mark to a slate.
+
+The stairs ended on a stone landing four paces wide. An iron door filled the far wall, with a low water grate near the floor and a thin air slot above.
+
+A boy stood in front of it with his boots planted wide.
+
+Around twenty, Sakura guessed. Ragged dark hair, grime over the music note on his forehead band, a kunai in his right fist and a short blade slung behind his shoulder.
+
+"Nobody goes past," he said. His voice cracked high. "My orders."
+
+"From who?" Yamato said.
+
+"Lord Orochimaru's people. Stay put, keep it shut. They'd be back for us."
 
 "When?"
 
-His mouth opened. Nothing came.
+The boy's mouth stayed open with nothing left in it.
 
-Sakura spoke before she meant to. "The war ended. Five months ago."
+Sakura spoke before she could stop herself. "The war ended. Five months ago."
 
-His gaze went to her, to the leaf on her brow, then past her to Sasuke at the back. Sakura watched it reach him. Whatever had kept him on his feet for half a year slid out from under him.
+His eyes jumped to her headband, then past her shoulder to Sasuke. Sakura saw his knees give a little.
 
-"They promised," he whispered. "They promised they'd come."
+"They promised," he said, barely more than breath. "Said they'd be back for us."
 
-Then he attacked, because it was the last order he had.
-
----
-
-The landing at the bottom was cold enough to show their breath, and Sai's lantern threw their shadows huge across the walls.
-
-His first throw was at Sakura, the closest. Two kunai flew together, one at her knees and one at her face. Yamato's wood swallowed the knee one. Sasuke had been a pace behind her. He came round her shoulder and knocked the face one aside with his bracer, and it went skittering across the stone.
-
-The boy had already backed to the door with the short sword drawn. He ran his left palm down the flat of the blade, and the steel began to sing.
-
-Sakura knew the trick from the Sound files. Chakra pumped into a blade until it rang. In an open field it would only have been loud. Down here the note went into the rock. Fine gray grit trickled down from overhead. A crack crawled out of the corner above the door, slowly, then less slowly.
-
-"The ceiling," Karin said behind her, high and quick. "Sasuke, the kids are right under it, if that comes down it comes down on them."
-
-Sakura saw him weigh it in the half second he had. Nothing he'd used in the war would fit on four paces of stone. A purple giant would split the hill. Lightning would shake it worse than the sword.
-
-So he used his hands.
-
-He slid in close and pivoted on his lead foot. His right hand rose beneath the boy's sword arm and pried the singing steel away from the palm feeding it. The note died mid-breath. The sword cartwheeled across the landing and clanged off the wall, and before it settled the boy lay flat on the stone with Sasuke's knee on his chest.
-
-The crack held.
-
-"Don't," the boy said, eyes squeezed shut. "Make it quick."
-
-"No," said Sasuke.
-
-He got off him. Yamato knelt, and green wood crept up out of the floor and closed over his wrists and ankles, loose and careful.
-
-"The alliance has you now," Yamato said. "There's a mandate. You'll get fed. Later people will want to know things, and you'll tell them, and we'll go from there." His tone shifted a little. "You stayed at your post. Whoever gave you the order can't say as much."
-
-The boy cried with no sound at all. Sakura dropped down by him, her hands lit green over his ribs, counting them.
-
-Sai turned to a clean page. He held it open a long moment, brush raised. Then he closed the book without a mark, slipped it under one elbow, and watched the door.
+Then he lunged anyway, because nobody had given him a newer order.
 
 ---
 
-Up in the granary the afternoon light would be going by now. Down here there was only the lantern, the dripping walls, and the iron door at the end of the passage. Karin got to the door first, because she wanted through it worst.
+He threw at Sakura first, the closest one in the narrow space. Two kunai came out of the dark side by side, one low for her knees, one at her face.
 
-She pressed her right palm to the iron to feel out what was behind it, and the iron bit her. She snatched the hand back with a hiss. It had gone white up to the wrist, and blood crept in thin lines from under three of her nails.
+Fresh oak burst up from the flagstones and swallowed the low blade. Sasuke was already past Sakura's left shoulder. His forearm came up, and his bracer clipped the high kunai into the wall in a spray of sparks.
 
-"It eats chakra," she said through her teeth. "Idiot. I'm an idiot. I've seen that kind."
+The boy dropped back against the door and drew his short sword. He ran his left palm down the flat of the blade, and the steel began to ring.
 
-"Sit," said Sakura.
+Sakura knew the trick from Konoha's reports on Sound. Chakra fed down steel until the pitch climbed. In open grass it meant sore ears. Under clay, the hum crawled straight into the roof. Fine dirt poured down onto Sakura's hair, and a black crack jumped out of the stone corner above the door.
+
+"Ceiling!" Karin yelled from the bottom step. "Sasuke, the kids are right under that crack!"
+
+Sakura watched him take it in, all in half a breath. His eyes went from the crack to the boy's glowing hand to the narrow walls. Susanoo would blow the ridge open. Lightning would shake it twice as hard as the singing blade.
+
+His hand came off his sword.
+
+He drove forward on the flat rock, pivoted on his front heel, and came up under the boy's elbow. His right hand caught the wrist. His shoulder went into the boy's ribs, and he twisted the ringing blade out of the hand that fed it.
+
+The ring cut off mid-note.
+
+The sword clattered end over end across the stone. Before it stopped, Sasuke had the boy on his back with a knee planted on his chest.
+
+Overhead, the falling dirt thinned to single grains. The crack stopped moving.
+
+The boy squeezed his eyes shut. His chin shook. "Don't. Just make it quick."
+
+Sasuke looked down at the grime on the boy's collar and the ribs showing through the torn cloth. His jaw went tight.
+
+"No," he said.
+
+He got off him and stepped back beside Sakura, wiping the stone dust off his palm onto his trousers. He checked the crack overhead once more.
+
+Yamato knelt. Green wood slid up out of the slab and looped loosely over his wrists and his ankles.
+
+"The Alliance holds you now," Yamato said. "The mandate covers prisoners. You'll eat tonight and answer questions tomorrow." He shifted his knee on the floor. "You held your post. Whoever gave you that order ran."
+
+Tears ran out of the corners of the boy's shut eyes and into his ears. Sakura knelt beside him with green light over both hands and counted the ridges of his ribs.
+
+Behind them, Sai opened his sketchbook to a clean page and lifted his brush over the shaking wrists. He held it there, lowered the tip without making a mark, closed the book, and turned to the door.
+
+---
+
+Karin pushed past Sasuke to reach the door first and pressed her palm flat to the iron to read what moved inside.
+
+The plate bit back.
+
+She tore her hand away with a hiss. Her skin had bleached white up to the wrist bone, and three thin lines of blood ran out from under her nails.
+
+"Chakra sink," she said through her teeth. "Idiot. I know this seal."
+
+"Sit," Sakura said.
 
 "I'm fine."
 
-"Your nails are bleeding. *Sit*." Sakura took the wrist in both hands and let the green go in. Karin glared at the ceiling, deeply insulted to be the one getting healed for once.
+"You're bleeding. Sit." Sakura took the cold wrist in both hands and poured green light over the knuckles. Karin glared up at the ceiling with her lower lip pushed out.
 
-Sasuke moved toward the door.
+Sasuke stepped up to the door. His left hand rose toward the plate. Dust still streaked his cheek.
 
-"Don't," Karin said before his hand had even lifted. She dropped her voice. "Sure, you could crack it. That's the trouble. It swallows whatever you feed it and keeps it. Feed it enough to break, and it throws everything it swallowed back out." She tipped her head at the iron. "Into the room."
+"Stop," Karin said before his fingers reached it. "You can break it, sure, and that's what worries me. The plate swallows chakra and stores it. Push enough through to crack the hinge, and it throws the whole load back inside." She tipped her chin at the plate. "Right onto them."
 
-Sasuke let his hand fall.
+Sasuke held his palm two inches off the iron. One second. Two. His fingers curled and dropped.
 
-"Then we find another way in," said Yamato.
+"Another way in?" Yamato said.
 
-"There isn't one. Solid rock, three sides."
+"Solid granite on three sides," Karin said.
 
-Suigetsu had gone quiet, eyeing the floor. Down where the door met the stone sat the little water grate, barely two hands wide. Every cellar has one. Nobody ever gives it a thought.
+Suigetsu crouched where the door met the floor. At its base sat the square drain grate, barely two hands wide, rusted brown at the rim.
 
-"Huh," said Suigetsu.
+"Huh," he said.
 
-He squatted, pulled off his sandals for reasons he never explained, and lined them up neatly. Then he set one hand flat on the grate. The hand ran to water, then the arm, then all of him, and he drained through the bars and was gone.
+He pulled off both sandals, for reasons nobody asked about, and set them side by side. He laid his hand flat across the bars. His fingers softened into clear water, then his wrist, shoulder, coat, and hair. In three breaths he was a puddle on the flagstone, and then he was gone under the door.
 
-Nobody on the landing spoke.
+The landing went quiet except for Karin's breathing.
 
-"I hate him," Karin said, with feeling.
+"I'm throwing him in a pot," she said.
 
-Through the iron came a child's shriek, then Suigetsu talking at speed, then a thin high sound Sakura needed a moment to place.
+From behind the iron came a child's shriek. Then Suigetsu, loud and fast, the words blurred by the metal. Then a high, thin sound that Sakura had to hear twice before she could name it.
 
-Someone in there was laughing.
+Someone inside was laughing.
 
 ---
 
-The door swung inward. Suigetsu had found the catch, and he stood in the gap soaked to the shoulders, wearing honest panic.
+The door creaked inward, and cold air spilled out that smelled of wet wool, lime, and old straw.
 
-"So," he said. "They think I'm great. Help."
+Suigetsu stood in the doorway soaked to the collar, arms held away from his sides, eyes wide.
 
-The room was small and freezing. Three cots, a bucket, a bare shelf. The air slot showed high on this side too, its grate scratched pale where someone had worked it loose and put it back over and over.
+"So," he said. "They like me. Help."
 
-There were three children.
+The cell was narrow and freezing. Three iron cots, a wooden bucket, a bare plank shelf. The bars of the air slot overhead were scraped pale where somebody had worked them loose and wedged them back, night after night.
 
-A boy of about nine had his back pressed to the far wall, arms clamped across his chest. Little white points of bone poked through the backs of his sleeves, a row down each forearm. He'd been the one laughing, and his scowl swore he'd never forgive anyone for it.
+Three children filled the far corner.
 
-A girl a year or so older huddled on the middle cot, knees to her chin. Frost had crept across the wall behind her head in white feathers. Her breath smoked. She was humming four low notes, the same four, again and again.
+A boy of about nine stood with his back against the rock and his arms folded hard. Small white points of bone pushed out through both sleeves along his forearms. He had been the one laughing, and his scowl dared anyone to mention it.
 
-In front of them both, facing the door, stood a sixteen-year-old girl, thin and pale as paper. She held a fork with its prongs ground down to one point. She kept it low and close against her side, gripped like something she'd drilled with for months, alone, at nothing. Her eyes were red. One comma turned in each.
+A girl a year older sat curled on the middle cot with her knees under her chin. Frost fanned across the gray wall behind her head, and her breath smoked each time she hummed the same four flat notes.
 
-She gave Suigetsu nothing. Her eyes went straight past him to Sasuke in the doorway. To his eyes.
+In front of both stood a girl of about sixteen, thin and pale. She held a metal fork ground down to a single bright point, low along her side the way someone holds a thing she has practiced with against bare walls for months. Her eyes were red, one black comma turning in each.
+
+She gave Suigetsu nothing. Her eyes went past his wet shoulder and fixed on Sasuke in the doorframe. On both his ringed eyes.
 
 Then she moved.
 
-Sakura would turn it over in her head for days. He let her. The girl covered the room in two strides, quicker than her starved frame had any right to be, and the point of the fork sat under his jaw against the big vein, and his hands never rose.
+Two strides crossed the room faster than starved legs should go. The point of the fork landed under Sasuke's jaw, right over the pulse.
 
-Sakura's breath locked in her chest. Beside her, Yamato's wood creaked in the doorframe.
+His hands stayed at his sides.
 
-"Leave it," Sasuke said, without turning his head.
+Sakura's breath stopped halfway in. Beside her, Yamato's wood creaked under his sleeve.
 
-"I saw you on the stairs," the girl said. "Through the slot." Her voice was perfectly flat. "That boy was down before his blade was. You could have moved just now."
+"Leave it," Sasuke said, without looking back.
+
+"I watched you on the stairs," the girl said, flat as a plank. "Through the slot. You dropped that boy before his sword stopped moving. You could have moved just now."
 
 "I could have."
 
-"So why not?"
+"Why didn't you?"
 
-His eyes held hers. Over her shoulder, the boy and the girl on the cot were watching him with everything in them.
+Sasuke kept his eyes on hers. Behind her, the two smaller children watched his face without blinking.
 
 "They're watching," he said.
 
-The girl's expression flickered. She knew exactly what he meant, and she plainly hated knowing.
+Her lips parted, then pressed flat again.
 
-"You've got them too," she said.
+"You have the eyes too."
 
 "Yes."
 
-"Every adult who came through that door wanted ours." The point stayed put. "Wrote about them. Held rulers up to them. Dripped stuff in them that burned." Still the same flat voice. "So what do you want with them?"
+"Every grown-up who opened that lock wanted ours." The point stayed steady on his skin. "Measured them with rulers. Wrote columns. Dripped bitter stuff in them till they burned. So what do you want with them?"
 
 "Nothing."
 
 "Liar."
 
-"I came for the three of you. The eyes are just attached."
+"I came for you three," Sasuke said. "The eyes came with you."
 
 "Why?"
 
-He opened his mouth, and Sakura saw him reach for a short answer, find none, and know she'd never sit still for a long one.
+He opened his mouth, stopped, and shut it. Sakura watched his jaw work as he looked for one short line he could hand across a blade, one that wasn't a lie or a speech, and came up empty.
 
-So Sakura took one slow step in, hands open and empty.
+Sakura stepped into the doorframe with both palms turned out.
 
-"Because his arms hurt," she said, with a nod at the boy. "The bone comes through when he's scared. It's through now, and it's leaning on the nerve inside his left elbow."
+"His left arm," she said, with a nod at the boy by the wall. "The bone comes out when somebody corners him, and right now a tip is pressing the nerve near his elbow." She took one more step onto the cold stone. "The little one's lips are going blue. One more night on stone and she gets a fever. And you've gone hungry for weeks giving them your share."
 
-Another step. "She's too cold. Look at her lips. One more night like that and she'll have a fever." Another. "And you've been going short for weeks. You've been feeding them your half."
+The red eyes flicked to Sakura, then returned to him.
 
-The red eyes darted to Sakura, then returned to Sasuke.
+"Medic," Sakura said, and tapped her chest once. "Those are my reasons. His is a name dug into a cot rail under a well in the Rivers hills."
 
-"Medic," Sakura said, touching her own chest. "Those are my reasons. His reason is a name scratched on a bed, which he has been carrying around for weeks."
+Nobody in the cell spoke.
 
-The fork didn't move for a long, long moment.
+On the cot, the four notes stopped. By the wall, the boy's arms loosened an inch, and the white tips of bone slid back under his sleeves.
 
-On the cot, the humming had stopped. By the wall, the boy's arms had come down a little, and the white points were sliding back under his skin.
+The girl's voice dropped nearly to the floor. "Who told you my name?"
 
-The girl's voice dropped. "Who told you what I'm called?"
+"You cut it into the rail by the door," Sasuke said. "Nine numbers on the frame. A madder-root jar on the shelf over your bed."
 
-"You cut it into a cot beside nine numbers," Sasuke said. "Under a well in the Rivers hills. A madder root jar on the shelf above it."
+For one breath her chin jerked, and she could not stop it.
 
-For the first time her face did something she hadn't told it to.
+She took the fork off his throat and held it point-down in her fist.
 
-She brought the fork down from his throat. She kept it in her fist, point down, ready.
-
-"We'll go with you," Akane said. Her eyes went over all of them, the Leaf headbands, the medic, the dripping idiot who'd made the boy laugh. "Until I work out what you want. Kaito. Suzu. Shoes on."
+"We'll walk with you," Akane said. Her eyes went once around the doorway: the Leaf headbands, Sakura's medical pack, Suigetsu dripping on the stone. "Till I work out what you want. Kaito. Suzu. Shoes."
 
 "Fair," Sasuke said.
 
-"Did I ask you if it was fair?"
+"Did I ask if it was fair?"
 
 "No. I said it anyway."
 
-She held his gaze one breath longer. Then she turned her back on him, went to the cot, knelt, and folded both hands around Suzu's frozen fingers.
+She held his eyes one beat longer, then turned her back on him, went to the middle cot, and folded her thin hands over Suzu's fingers.
 
-"Nine," she said to the frosted wall. "There were nine. Six got moved. The smallest one can barely walk." Her grip tightened. "Bring me those six. Then maybe I'll believe you."
+"Nine," Akane said to the frosted wall. "There were nine. Six got moved. The smallest one can barely walk." Her grip tightened on Suzu's wrists. "Bring me those six. Then maybe I'll believe you."
 
-She started the four notes again, very low. For three days she spoke no other word to him.
+Behind Sasuke, the Leaf mark shone pale on Yamato's forehead and on Sai's collar.
+
+Sasuke stepped half a pace into the cell and left both Leaf men outside the frame. His thumb touched the folded consent under his coat and let it go.
+
+"I'll get the six," he said.
+
+Akane didn't turn her head.
+
+"All nine come to Kōgetsu. Under my roof. Konoha keeps its hands off you. Mist keeps its hands off you. Nobody puts a ruler near your eyes, and nobody tells you one lie about where you came from."
+
+Sakura looked back at the threshold. Yamato had stopped moving, one palm flat on the damp stone. Sai's brush hung still over its strap.
+
+Then she looked at Sasuke's hands. Both had closed into fists along his seams, the knuckles gone white. A hard ridge stood out under his ear, and his throat moved once. Two Leaf men stood at his heels, and he had just drawn his own line in the ground between those children and Konoha's gate, with the Hokage's son waiting for an answer back home.
+
+Akane kept facing the frost on the wall.
+
+Suzu started the four notes again, very low. For three days Akane spoke no other word to him.
