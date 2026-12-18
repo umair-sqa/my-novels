@@ -44,9 +44,9 @@ The second well at the second bend sat closer to the Rain tents than to the Gras
 
 The tallies disagreed on almost every line. They were also written in identical watery ink, which both camps had bought from one peddler on one wet afternoon, and the ink had run on both.
 
-It went on until the shade had crept a full pace east.
+Grass wanted first draw at the rope, because Grass had dug. The Rain speaker asked what good a hole was with the dirt still sitting in it. A ronin called as a witness said he had carried for both sides and been offered a drink by neither.
 
-Grass wanted first draw at the rope, because Grass had dug. The Rain speaker asked what good a hole was with the dirt still sitting in it. A ronin called as a witness said he had carried for both sides and been offered a drink by neither, and the whole crowd laughed, and Kaji's bench creaked under the magistrates.
+The crowd laughed. Kaji's bench creaked under the magistrates.
 
 Sasuke had the answer inside ten minutes.
 
@@ -58,7 +58,7 @@ The two speakers swung round to stare at him. They wore the same expression, the
 
 "Per person," the Grass speaker repeated. "Then the Rain people drink as much as we do. Without a shovel in their hands once."
 
-"So the Grass tents, who carried nothing," the Rain speaker said over him, "drink the same as us." Then each speaker scowled sideways at the other, furious to have agreed on anything.
+"So the Grass tents, who carried nothing, drink the same as us," the Rain speaker said over him. Then each speaker turned back toward the other, their mouths tight.
 
 "It's fair," Sasuke said.
 
@@ -66,7 +66,7 @@ The two speakers swung round to stare at him. They wore the same expression, the
 
 Heat climbed Sasuke's neck. His hand came down flat on his knee, hard enough that the milking stool rocked.
 
-"I was fetching your *court*," he said. "Which you asked for."
+"I was fetching your court," he said. "Which you asked for."
 
 The shade went very quiet. The younger magistrate's brush paused above the page.
 
@@ -74,7 +74,7 @@ The midwife let the quiet sit for a moment. Then she folded her big hands on her
 
 "It's tidy, Sasuke-san. Tidy and fair aren't the same animal." She tipped her head at the two speakers. "Nobody here has gone thirsty. What they want settled is whose name goes on that well when the children tell it later."
 
-The fisherman nodded slowly. "And there's a Grass boy who called a Rain girl something at the rope," he said. "She hit him with the bucket."
+The fisherman nodded slowly. "And there's a Grass boy who called a Rain girl something at the rope. She hit him with the bucket."
 
 "Is the bucket before this court?" the elder magistrate asked.
 
@@ -86,23 +86,23 @@ The fisherman nodded slowly. "And there's a Grass boy who called a Rain girl som
 
 Sasuke opened his mouth. He shut it again, and glared at the post.
 
-At last the midwife offered the fix any crowded household already used. Turn and turn about, one day Grass, one day Rain, notched on a stick that hung by the well. Anyone who had worked on the well, digging or hauling, from any tent, drew on any morning they liked.
+The midwife reached for a thin stick lying beside her foot. She held it up between them.
+
+"One day Grass. One day Rain. Mark the turns here. Anyone who worked on the well, digging or hauling, from any tent, draws on any morning they like."
 
 The fisherman agreed. The quiet ronin agreed, in one word. Sasuke agreed last. His arithmetic lay between them on the trestle, and he let it lie there, and he let his hand unclench on his knee.
 
----
+The elder magistrate wrote the ruling in a slow, square hand. Tane added that the names of everyone who had worked on the well should be kept with the record, and the younger magistrate wrote that down too.
 
-The elder magistrate wrote the ruling out in a slow, square hand. Then he stopped, brush lifted.
+"Under which law?" the elder asked.
 
-"Under which law?"
+The shade went quiet again. Both speakers turned to each other, and Tane turned to Sasuke.
 
-Nobody answered. The Rain speaker looked to the Grass speaker. The midwife looked to Sasuke.
-
-"There isn't one," Sasuke said.
+"We don't have one," Sasuke said.
 
 Across the bench, the younger of the two Iron men let his face do something, small and quick, that might have been delight.
 
-"Then you have a ruling," said the elder, "with nothing to hang it on." He blew across the wet ink. "It will do. It beats a fight. Let us write it up as a record."
+"Then you have a ruling with nothing to hang it on," said the elder. He blew across the wet ink. "It will do. It beats a fight. Let us write it up as a record."
 
 "A record."
 
@@ -138,15 +138,51 @@ The midwife had been reading along beside him. She was quiet for a moment, her e
 
 "Then you've no say over him. Here or anywhere."
 
-"I know." Sasuke took the brush from the younger magistrate's case without asking. "I'm writing it now."
+"I know."
 
-It was one line, in his own hand. *Because Obito Uchiha is his kin, the keeper stands aside from every decision touching him.* The older Iron man looked it over, gave one nod, and nailed it up beside the water record.
+Sasuke took the brush from the younger magistrate's case without asking. The magistrate's hand moved toward it, then stopped.
+
+"I'm writing it now."
+
+It was one line, in his own hand.
+
+*Because Obito Uchiha is his kin, the keeper stands aside from every decision touching him.*
+
+The older Iron man looked it over, gave one nod, and nailed it up beside the water record.
+
+"That means you won't decide where he sleeps," Tane said.
+
+"No."
+
+"Or who speaks to him?"
+
+"No."
+
+"Who guards him?"
+
+"That belongs to the court."
+
+The midwife watched him put the brush down. "And if the court asks you to guard him?"
+
+"Then I'll say my piece to their faces."
+
+"Even if they don't ask?"
+
+Sasuke's fingers closed around the edge of the trestle. "Especially then."
+
+The elder magistrate looked from him to the new line on the board. "Your recusal is clear. The council will have to decide the arrangements."
+
+"Then let them decide."
 
 Later, crossing the yard with a bucket, Sasuke saw Kurogane standing at the board. He read the new line from top to bottom, slowly, as a trader checks a price. Then he smiled to himself and walked on, and his chakra, Karin would have said, never moved at all.
 
-Four days on, a second letter from Shikamaru arrived. *Good. For once nobody will make me explain a decision afterward. Keep it to words.*
+Four days on, a second letter from Shikamaru arrived.
 
-Suigetsu read it upside down over Sasuke's arm. "So you made a court," he said, "and the first thing it did was lock you out."
+*Good. For once nobody will make me explain a decision afterward. Keep it to words.*
+
+Suigetsu read it upside down over Sasuke's arm.
+
+"So you made a court," he said, "and the first thing it did was lock you out."
 
 "Yes."
 
@@ -170,7 +206,25 @@ He looked thinner. He had ink on his fingers and a crease down one cheek, as tho
 
 "She said one week. I said I'd stay till he was settled." Naruto jerked a thumb at the cart behind him. "She threw a cup at me. It missed. I'm counting that as a yes."
 
-Sasuke felt one corner of his mouth move before he could stop it. He turned the movement into a frown at the guards.
+Sasuke's mouth shifted at one corner. He turned the movement into a frown at the guards.
+
+Yamato stopped a few paces away. His eyes moved over Sasuke, then the board, then the people gathering at the road.
+
+"Keeper," he said.
+
+"Yamato."
+
+"We were instructed to deliver him to the court."
+
+"Then take him there."
+
+Yamato glanced toward the cart. "The Kage's instructions also specify that the guards remain until the court has established custody."
+
+"That's their decision to make."
+
+"Understood."
+
+Sasuke stepped aside. The guards moved the cart forward, wheels grinding over the packed dirt. People had gathered near the stable and along the well. A few stood with their arms folded. Others watched from behind doorways. Nobody called out.
 
 Obito sat in the back of the cart with his knees drawn up. He wore plain gray clothes, and his wrists were in dark iron cuffs written over with seals. His face was turned down. He kept his eyes on the cart's floorboards and let the road, the people and the white board slide past unseen.
 
@@ -190,9 +244,13 @@ Karin had come out of the clinic and stopped at his side. Sasuke felt her go sti
 
 "Weak, and loud." She opened her eyes. "Like a house where everyone's gone to bed and left every lamp burning. Hardly anything left inside him. Every scrap of it wide awake."
 
-The cart stopped by the well. Naruto climbed up into the back and crouched in front of Obito and said something too low to carry. For a long moment Obito sat without moving.
+The cart stopped by the well. Naruto climbed up into the back and crouched in front of Obito. He said something too low to carry.
 
-Then he lifted his head.
+For a long moment Obito sat without moving.
+
+Naruto kept one hand on the rail. His other hand rested on his knee. He leaned closer and spoke again.
+
+Then Obito lifted his head.
 
 His right eye had been red on the battlefield, with one faint ring forming around the pupil. The ring was still there. Since the war, it had spread. Three of them now, pale and even, the red gone to a cold gray violet, rippling out across the iris like rings in a still pond.
 
