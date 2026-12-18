@@ -184,7 +184,7 @@ The land asked for Stillwater as a sage ground held in common, for the kindling 
 
 "Common ground," said Sasuke, from the window bench, without opening his eye. "Kurotsuchi'll hate that."
 
-"Kurotsuchi hates everything at first," said Shikamaru. "Then he counts it."
+"Kurotsuchi hates everything at first," said Shikamaru. "Then she counts it."
 
 Outside, the light came gray over the land's roofs, and the first of the night's rings came back through the main gate from Greenreach, forty people in gray shifts, yawning, carrying their sandals. Somebody among them was laughing quietly. Somebody else held a hand up to the dawn and turned it over and over, watching nothing Kenzō could see.
 
