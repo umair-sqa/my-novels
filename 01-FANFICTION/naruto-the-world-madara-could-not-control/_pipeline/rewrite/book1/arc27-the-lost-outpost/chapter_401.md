@@ -126,7 +126,7 @@ Kazue had come back to stand at Shikamaru's elbow. Her eyes never left the rope.
 
 "We won it by lot," she said, low. "Cedarfall. Did you know that? The first world a small nation ever held. Four great nations bid on it and the bench kept a seat back for us, as you wrote it, and we drew the short straw and it was the right one."
 
-Her throat moved. "We sent the best we had. Mill people. Foresters. Tamio, who could count anything. My sister cried for a week when her boy put his name down. Then she was proud. She's still proud."
+Her throat moved. "We sent the best we had. Mill people. Foresters. Tamio, who could count anything. My sister cried for a week when her boy put his name down. Then she sewed the Grass leaf on his collar herself. She still tells everybody on the road about him."
 
 "His name?"
 

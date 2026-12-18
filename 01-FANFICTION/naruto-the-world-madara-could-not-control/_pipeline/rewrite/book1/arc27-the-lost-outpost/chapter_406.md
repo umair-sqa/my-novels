@@ -1,6 +1,6 @@
 # Chapter 406: Drinkers
 
-*Night of 18 August, year eighteen. Cedarfall: the path from the ring down through the cedars to the river, and the forest edge below the mill clearing, in the dark hours before the Grass world's dawn.*
+*Night of 18 August, year eighteen. Cedarfall: the path from the ring down through the cedars to the river, and the forest edge below the mill clearing, in the dark hours before dawn came up on the Grass world.*
 
 ---
 
@@ -20,7 +20,7 @@ She had heard it through the ring. Here it was everywhere. It rose from the eart
 
 Chise came up at her shoulder. The Purple had a strip of linen tied over the scar through her eyebrow and a coil of rope on each hip, and she moved quietly, keeping her weight on the edges of her feet.
 
-"River's that way," she said. "Path bends left at eleven paces. The clearing's four hundred up the slope. The tree's above that." She swallowed. "You'll hear it before you see it. It gets louder."
+"River's that way," she said. "Path bends left at eleven paces. The clearing's four hundred up the slope. The tree's above that." She pressed her lips together. "You'll hear it before you see it. It gets louder."
 
 "How long ago were you here?"
 
@@ -58,7 +58,7 @@ There were about sixty of them. They were white, a flat chalky white, man-shaped
 
 They had no clothes. They walked upright and evenly, all at one pace, soldiers drilled by somebody who never once let them break step.
 
-Behind her the column made a noise she had never heard from three hundred and seventy-seven throats at once. A kind of indrawn breath.
+Behind her the column made a noise she had never heard from three hundred throats at once. A kind of indrawn breath.
 
 "Zetsu," said somebody.
 
@@ -136,19 +136,19 @@ She stood up.
 
 "Count," she said.
 
-They counted. Three hundred and sixty-six walking. Five dead. Six on stretchers. The earth users at the front were gray to the lips from the draining. The fire users had their hands under their arms, shaking.
+They counted. Two hundred and ninety-four walking. Five dead. Six on stretchers. The earth users at the front were gray to the lips from the draining. The fire users had their hands under their arms, shaking.
 
 "That's what they are," she said, pitching it to carry down the whole line. "That's what they're for. Whatever you throw, they eat. So you don't throw. You hold it in. You wear it."
 
 She looked along the line. "Anybody here without a form, you've got a knife and you've got two hands. And you've got somebody next to you with a form. Get them between you and the white ones. There's your whole lesson."
 
-Nobody said anything. But down the line she saw them shifting, the kindled ones without forms moving in closer behind the ones who had them, without being told twice.
+Nobody said anything. But down the line she saw them shifting, the Kindled ones without forms moving in closer behind the ones who had them, without being told twice.
 
 ---
 
 The clearing was a hundred paces up.
 
-They reached the edge of it in the gray before the Grass world's dawn. The houses were there, doors open, as Chise had said. The mill was a black shape against the river below.
+They reached the edge of it in the gray light before the sun rose on the Grass world. The houses were there, doors open, as Chise had said. The mill was a black shape against the river below.
 
 The settlers were there.
 

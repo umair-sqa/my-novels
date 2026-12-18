@@ -80,13 +80,13 @@ The slate held a column of hours with the width of the ring beside each one, in 
 
 "Then I go," said Sasuke. "Alone. I burn the tree, the door opens."
 
-"It drinks chakra. You're the biggest drink on two worlds." Shikamaru did not raise his voice. "You walk in, it gets fat on you, the door closes behind you. Then there's nobody on this side who can hold the other twenty-five rings, and nobody who can cut you a road home."
+"It drinks chakra. You're the deepest well on two worlds." Shikamaru did not raise his voice. "You walk in, it gets fat on you, the door closes behind you. Then there's nobody on this side who can hold the other twenty-five rings, and nobody who can cut you a road home."
 
 "There's one."
 
 "There's one," said Shikamaru. "And he's on a hill, and he's never once come when we called."
 
-Kakashi had his hands in his pockets. His healed eye, the plain dark one, moved from the ring to Sasuke's face.
+Kakashi had his hands in his pockets. His plain dark eyes moved from the ring to Sasuke's face.
 
 "You don't need him to come when we call," he said. "You need two doors. One that holds and one that moves. You hold this one, from here, as wide as you can make it. Somebody else opens a second road, somewhere else on that world. Away from the roots."
 
@@ -134,7 +134,7 @@ He did not turn his head when Sasuke came up the slope.
 
 Sasuke stopped three paces from him. The barley stubble crunched under his sandals. Down in the field the scythes went on, a soft regular hiss.
 
-"Cedarfall," he said. "The Grass timber world. Nineteenth ring. Three days ago it went quiet."
+"Cedarfall," he said. "The Grass timber world. Nineteenth ring. Two days ago it went quiet."
 
 "I heard the bell stop." Madara set the cup on the rock beside him. "Go on."
 

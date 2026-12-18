@@ -18,15 +18,15 @@ She stood just past the ring with the rope round her waist and breathed it, and 
 
 "Chise." Iori was beside her, his own end knotted at his belt. He kept his voice low. "Wind."
 
-There wasn't any. That was the second thing. Cedarfall's mountain wind came every morning at this hour, Grass's foresters set their watches by it, and the trunks round them stood straight and still as fence posts, and the needles hung without a tremor. Above them the strip of sky was the color of skimmed milk, flat and pale, with no sun in it that she could find.
+There wasn't any. That was the second thing. Cedarfall's mountain wind came every morning at this hour, Grass's foresters set their watches by it, and the trunks round them stood straight and still, and the needles hung without a tremor. Above them the strip of sky was the color of skimmed milk, flat and pale, with no sun in it that she could find.
 
 "Two tugs, I'm fine," she said. "Three, come and get me."
 
 "I know the signals."
 
-"I know you know." She turned to him. He had his feet set wide and the rope wound twice round his forearm, as he held a rope on every job, steady as a post himself. "Iori. If it goes slack."
+"I know you know." She turned to him. He had his feet set wide and the rope wound twice round his forearm, as he held a rope on every job, his weight back on his heels. "Iori. If it goes slack."
 
-"I count a hundred and go home." His face stayed grave. "Go on."
+"I count a hundred and go home." His mouth stayed a flat line. "Go on."
 
 She went.
 
@@ -58,7 +58,7 @@ The woman's feet were gone. From the ankles down there was no boot and no foot, 
 
 Chise made herself breathe.
 
-She went closer, step by step, and the woman stayed as she was. Chise could see her face now. It was calm. It had the look of someone listening to music in another room.
+She went closer, step by step, and the woman stayed as she was. Chise could see her face now. Nothing pulled at the mouth or the brows. It had the look of someone listening to music in another room.
 
 Beyond her, between the next trunks, was another. A man, older, bald. And past him a third, and a fourth, and then Chise lifted her eyes from the near ones and saw them.
 

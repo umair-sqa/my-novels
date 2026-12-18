@@ -148,7 +148,7 @@ The skin around his right eye was red and blistered. The eye stayed shut.
 
 "Shun."
 
-"I'm here." His voice was hoarse. He did not open the eye. "I lost her. For a moment. I've got her again." He swallowed. "Fifty paces from the trunk."
+"I'm here." His voice was hoarse. He did not open the eye. "I lost her. For a moment. I've got her again." He wet his cracked lips. "Fifty paces from the trunk."
 
 ---
 

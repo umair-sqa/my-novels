@@ -78,7 +78,7 @@ The river was moving.
 
 Something was coming up out of the race. Several things. They came up out of the water onto the stone foot of the mill in a row, slowly, with the river streaming off them, and the water made no sound running off them either.
 
-They were the white figures Toki had heard Naruto shout about. Faceless, smooth-headed, man-high. But these were not white. They were gray, and they were covered all over in plates, thick and cracked and rough as quarry stone, overlapping at the shoulders and the joints. Water ran down the cracks. When the first one put its weight on the walkway the planks groaned under it.
+They had the shape of the Zetsu drawn on every training yard wall since the Kindling. Faceless, smooth-headed, man-high. But these were not white. They were gray, and they were covered all over in plates, thick and cracked and rough as quarry stone, overlapping at the shoulders and the joints. Water ran down the cracks. When the first one put its weight on the walkway the planks groaned under it.
 
 Eight of them.
 
@@ -88,7 +88,7 @@ The quarry boy said, very quietly, "Toki."
 
 ---
 
-"Steel!" Hiyori was already shouting, back along the path. "No throwing! You heard the commander! Steel and forms!"
+"Steel!" Hiyori was already shouting, back along the path. "No throwing! Steel and forms, like the drills!"
 
 Hiroki's came up the walkway in a rush with their long knives out. The first man reached the first gray figure and swung at its neck with everything he had.
 
@@ -98,7 +98,7 @@ The blade hit the plate and rang. It skidded off and the shock of it went up the
 
 The second gray figure was coming for the medics at the boy.
 
-Toki put his hand out without thinking, as he had at the live-fire world, and the stone of the mill foot came up out of the riverbank in a slab and stood between them, a plate as wide as a door.
+Toki put his hand out without thinking, as he had at the live-fire world, and the stone of the mill foot came up out of the riverbank in a slab and stood between them, a plate as wide as a door. He felt the ground take its share as the slab rose, a cold mouthful gone out of him.
 
 He felt the old tear in his chest open.
 
@@ -132,7 +132,7 @@ Five gray figures down. Six. The quarry boy had one by the leg with both arms lo
 
 Seven.
 
-The eighth was big. It was bigger than the others, a head taller, broad as a door, the plates on its back and shoulders thick as paving. It had climbed from the race last and slowest, and it walked through the fight as if the fight was weather.
+The eighth was big. It was bigger than the others, a head taller, wide through the shoulders, the plates on its back and shoulders thick as paving. It had climbed from the race last and slowest, and it walked through the fight as if the fight was weather.
 
 It walked toward Toki.
 
@@ -150,7 +150,9 @@ The sound was a sound he would hear for the rest of his life. She went off her f
 
 Somehow Toki got up.
 
-He got up with his chest tearing and pressed both palms to the stone foot of the mill and raised everything he had left. It came up out of the riverbank in one piece, the whole foot of the mill, a wall of it the height of the wheel, and fell forward across the walkway onto the big gray figure and pinned it to the planks.
+He got up with his chest tearing and pressed both palms to the stone foot of the mill and raised everything he had left. The ground drank half of it on the way.
+
+What was left came up out of the riverbank in one piece, the whole foot of the mill, a wall of it the height of the wheel, and fell forward across the walkway onto the big gray figure and pinned it to the planks.
 
 He held it there. Somebody ran in with a pick and found the seam at its neck.
 

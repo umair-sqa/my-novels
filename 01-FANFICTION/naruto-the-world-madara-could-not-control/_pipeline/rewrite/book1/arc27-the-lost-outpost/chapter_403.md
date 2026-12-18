@@ -70,7 +70,7 @@ Then the bark drank the blade.
 
 She had felt it go. The edge of her own chakra soaked into the wood, through a thousand tiny mouths she could not see, water into a dry sponge.
 
-The bark under her hand grew warm. When she lifted her palm away, the seam had closed, and the bark had climbed a finger's width up his shin, and Ritsu, with his eyes on the ceiling, had said in a soft surprised voice, "Oh. That was nice."
+The bark under her hand grew warm. When she lifted her palm away, the seam had closed, and the bark had climbed a finger's width up his shin, and Ritsu, with his eyes on the ceiling, had said in a soft voice, his brows going up, "Oh. That was nice."
 
 She had not tried again.
 

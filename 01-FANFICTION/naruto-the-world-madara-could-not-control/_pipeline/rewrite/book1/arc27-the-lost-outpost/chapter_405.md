@@ -62,7 +62,7 @@ The old man had his own lap desk and his white beard tucked into his collar to k
 
 Hiroki's came up out of their tent rows by the thousand.
 
-Kurotsuchi saw faces she knew. The boy Toki, from the live-fire world, with his hair grown out and the healed burn on his chest showing at the neck of his shirt. Behind him the woman Hiyori, with her burned ear. They gave their names one after the other and Toki looked back once to see that she had.
+Kurotsuchi saw faces she knew. Toki, from the live-fire world, with his hair grown out and the healed burn on his chest showing at the neck of his shirt. Behind him the woman Hiyori, with her burned ear. They gave their names one after the other and Toki looked back once to see that she had.
 
 Akane came up from the Eye corps lines with eleven of hers behind her and gave her name first, standing very straight, and then stood beside the wheel while each of the eleven gave theirs. The last of them was a broad young man with a slow, careful face. *Shun*, he said, and Gosuke wrote it.
 
@@ -144,7 +144,7 @@ She had a sentence ready for them. She had had it ready for a year. It sat behin
 
 Three hundred and seventy-seven. Plus one.
 
-Fuki reached the end of the paper and read the last name, which was the first one, and looked up.
+Fuki reached the end of the paper and read the last name, the one Shikamaru had added under the four hundred in his own hand, and looked up.
 
 "Kurotsuchi of the Stone. Will you go?"
 
