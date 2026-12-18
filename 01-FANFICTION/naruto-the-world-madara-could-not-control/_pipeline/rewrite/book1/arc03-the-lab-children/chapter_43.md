@@ -2,13 +2,15 @@
 
 *Founding Day. The riverside meadow, the ridge, the clinic, Mifune's room.*
 
-The arrows came out of a clear April sky in the middle of the Founding Day afternoon, while the soup fires still smoked across the riverside meadow. Akane saw it from under the plank table, where she'd dragged Hotaru by the wrist.
+The arrows came out of a clear April sky in the middle of the Founding Day afternoon, while the soup fires still smoked across the riverside meadow.
 
-Kenzō stood at the south end of the meadow, by the ford path. Hayato, Kenzō's first Yellow, stood up from a fire on the east side. Asa rose out of the soup steam in the middle with her ladle still in her fist. And at the north edge, by the Grass tents, Kurogane came up off a bench so fast he kicked it over.
+Akane let go of Natsu and ran. Hotaru was still curled beneath Jūgo's plank table with her bowl, and Akane hit the grass beside her and dragged her deeper under the boards. The bowl tipped and broke. Hotaru opened her mouth, but Akane put a hand over it and pressed her flat against the table leg.
+
+Kenzō stood at the south end of the meadow, by the ford path. Hayato, Kenzō's first Yellow, rose from a fire on the east side. Asa came up out of the soup steam in the middle with her ladle still in her fist. And at the north edge, by the Grass tents, Kurogane came up off a bench so fast he kicked it over.
 
 Four points. Nobody gave a signal. They had drilled it every dawn since the first snow, and none of them had ever done it for real.
 
-Light ran out of each of them along the ground, pale and quick, and met, and climbed.
+Light ran out of each of them along the ground, pale and quick. This time north came in on the same breath. The four lines met, and climbed.
 
 It closed over the meadow like a lid on a pot.
 
@@ -18,13 +20,23 @@ The fire spread and spread, and nothing came through it.
 
 Under the fire, six hundred people stood with their mouths open. A Rain grandmother sat down hard in the grass. Somebody's baby started howling, and the howl was the only sound for a moment.
 
-Then a second row of smoke threads went up from the ridge.
+Shun had come skidding in from the clinic awning and crouched at the edge of the table. His eyes were fixed on the ridge.
 
-Akane searched the riverbank for Sasuke. Natsu stood there alone with both fists in his own shirt.
+"More," he said.
+
+Akane twisted round.
+
+A second row of smoke threads went up from the ridge.
+
+She searched the riverbank for Sasuke. Natsu stood where Sasuke had let go of him, alone, with both fists knotted in his own shirt.
+
+"Stay here," she told Hotaru.
+
+Hotaru caught her sleeve. Akane pulled free, shoved the girl toward the clinic tent, and ran.
 
 ---
 
-The ridge above the meadow was all loose shale and new bracken, bright green in the sun. He went up the ridge's face in four strides and came over the lip low.
+The ridge above the meadow was all loose shale and new bracken, bright green in the sun. Sasuke went up its face in four strides and came over the lip low.
 
 They were twenty or so, spread along the crest behind a screen of brush, the next arrows already on the string. Gray jackets with nothing sewn on them. Good bows. Somebody had paid for good bows.
 
@@ -46,7 +58,13 @@ There were fifty of him, coming out of the gully at a sprint, yelling a dozen di
 
 "Just saying!"
 
-The leader was last, at the highest point, with a short sword drawn and a burn-scarred left hand. His eyes went over the roots holding his men like rabbits in a snare, then over the fifty orange jackets coming up the rise, and settled on Sasuke's dark eyes. He frowned at them a long moment. Then he set the sword down on the rock.
+One of the men twisted against the roots and reached for a knife at his belt. Sasuke moved before the blade cleared its sheath. He crossed the distance and drove his heel into the man's wrist. The knife dropped into the shale.
+
+"Hands where I can see them."
+
+The man bared his teeth. Sasuke planted a foot on the knife and moved past him. The rest were caught. One had a split lip. Another was trying to wrench his bow arm free and had stopped when the roots tightened.
+
+The leader was last, at the highest point, with a short sword drawn and a burn-scarred left hand. His eyes went over the roots holding his men, then over the fifty orange jackets coming up the rise, and settled on Sasuke's dark eyes. He frowned at them a long moment. Then he set the sword down on the rock.
 
 "Alive," Sasuke said. "Talk."
 
@@ -66,11 +84,29 @@ Down by Jūgo's plank table, the Cloud and Stone watchers had come to their feet
 
 "Gray coat. Coins with no stamp." The man shrugged against a root. "Never gave a name, and I never asked one."
 
+Sasuke picked up the short sword. He turned it over once in his hand, then drove it point first into the rock between the man's knees, down to the guard.
+
+The leader's eyes went to the blade, then back up. His throat bobbed.
+
+"If you see your gray coat again," Sasuke said, "tell him he got his look. Next time he wants one, he climbs the hill himself. I'll be at the top."
+
 Naruto's clones were already tying hands behind backs. One of them came up beside Sasuke and followed his gaze down the slope.
 
 "That's bad," the clone said, its grin gone. "Right? That they saw it."
 
 "Yes."
+
+"Want me to knock the notebooks into the river?"
+
+"No."
+
+"Had to ask."
+
+Sasuke turned back to the meadow. The barrier still held. The four at its points had not moved, and the people beneath it were still standing.
+
+"Get them down," he said. "All of them. Nobody cuts those roots until their hands are tied."
+
+The clone gave him a quick salute and turned away.
 
 ---
 
@@ -82,13 +118,47 @@ Kurogane stayed up longest. His men had gathered round him, close enough to catc
 
 Karin was already moving, glasses crooked, skirts in her fist.
 
+People crowded toward the four points. Tane pushed them back, shouting for space. Akane reached the meadow's edge with Shun close at her side. She saw Sasuke coming down from the ridge with Naruto's clones and the tied men behind him.
+
+"Where's Natsu?" Sasuke called.
+
+"By the river. He's safe."
+
+Sasuke's eyes found the boy. Natsu still had both fists knotted in his shirt. Sasuke pointed toward the stable.
+
+"Go with Tane."
+
+Natsu didn't move.
+
+"Now."
+
+The boy turned and ran.
+
+Sasuke turned to Akane. She had a scrape along one wrist and a tear in her sleeve. He caught her arm before she could step past him.
+
+"You're bleeding."
+
+"It's a scrape."
+
+He turned her wrist once, checked the skin, and let go.
+
+"Get Hotaru to Karin."
+
 An hour later all four lay on cots in the clinic with the flaps tied back and half the land standing silent outside in the trampled grass.
 
 "A week," Karin told Sasuke. "At the least. Their reserves are scraped to the floor. I want nobody lighting so much as a fingertip till I say." She shoved her glasses back into place, and her hand shook doing it. "Do you know how long they held that? About as long as it takes to say the oath twice."
 
 Sasuke stood at the foot of Asa's cot. Her eyes were shut. Her cheek still had a smear of soup on it.
 
-He thought about the fire across the sky. About forty tags going off, three houses above the children. About two notebooks lying open in the grass.
+His gaze went from her to Kenzō, then to Hayato and Kurogane. Their hands lay open on the blankets. Kenzō's fingers twitched once, then went still.
+
+"They knew the drill," Karin said. "They knew where to stand. They knew what the others would do. That doesn't mean their bodies can keep paying for it."
+
+"How long until they wake?"
+
+"I don't know. Stop asking me questions I can't answer."
+
+Sasuke's jaw jumped. He stared down at Asa's hand, at the ladle-shaped mark pressed into her palm.
 
 "Tell them when they wake," he said.
 
@@ -100,17 +170,15 @@ Karin studied him over her glasses. Then she nodded once and turned back to her 
 
 ---
 
-Okabe held court at dusk on the stable step, because the paper said anyone the land held had to be heard by sundown, and the paper was barely a day old.
+Okabe held court at dusk on the stable step. The new paper said anyone the land held had to be heard by sundown, and the paper was barely a day old.
 
-Twenty-two men in gray jackets sat in the mud of the yard with their hands tied in front. Naruto's clones had gone. Only Naruto himself remained, sitting on a rain barrel, eating a rice ball and watching the prisoners with his chin on his fist.
+Twenty-two men in gray jackets sat in the mud of the yard with their hands tied in front. Naruto sat on a rain barrel, eating a rice ball and watching the prisoners. Okabe read the charge: fire on a crowd with intent to harm. The leader with the burned hand answered for all of them.
 
-Okabe read each man the charge in the same dry voice he'd used for the crown article that morning. Fire on a crowd with intent to harm. Each man answered, or shrugged. The leader with the burned hand answered for all of them in one breath.
+"We were paid. We lost. That was the job."
 
-"We'll say it to anyone. We were paid. We lost. That was the job."
+"It goes in the record," Okabe said, and wrote it down.
 
-"It goes in the record," Okabe said, "word for word." And he wrote it.
-
-Sasuke kept to one side of the step, arms folded. Behind him the yard had filled again, quieter now, people holding their children closer than they had at noon.
+Sasuke stood beside the step, arms folded. Behind him, the yard had filled again, quieter now, people holding their children closer than they had at noon.
 
 Shun found him there. The boy came up the side of the crowd with his shoulders round his ears and stopped a pace off, staring at the mud.
 
@@ -122,13 +190,25 @@ Sasuke turned his head.
 
 Sasuke crouched until he could see the boy's face.
 
-"Next time you hear it," he said, "you come and find me. Me, or Akane, or Kenzō. You say it out loud. Even if it's hunters. Even if it's a door creaking."
+"Next time you hear it, you come and find me. Me, or Akane, or Kenzō. You say it out loud. Even if it's hunters. Even if it's a door creaking."
 
 "Even if I'm wrong?"
 
 "Especially then. Being wrong costs us a walk up a hill."
 
-Shun searched his face, checking for a trap. Finding none, he nodded once, hard, and went back to the clinic tent, where Ren sat on an upturned bucket writing the day's head count on his slate for the third time.
+Shun searched his face. His eyes moved over Sasuke's mouth, then down to the hands resting on his knees.
+
+"Will you be angry?"
+
+Sasuke's eyebrows drew together.
+
+"At you?"
+
+Shun nodded.
+
+"No." Sasuke stood, his palm resting a moment on Shun's thin shoulder. "If you hear something, you tell us. That's your job. Let us decide what it means."
+
+Shun's chin lifted. He nodded once, hard, and went back to the clinic tent, where Ren sat on an upturned bucket writing the day's head count on his slate for the third time.
 
 Naruto had wandered over with the last of his rice ball.
 
@@ -137,6 +217,36 @@ Naruto had wandered over with the last of his rice ball.
 "Good."
 
 Naruto grinned at him sideways and didn't argue.
+
+Akane came from the clinic tent with Hotaru. She stopped beside Sasuke, her eyes on the prisoners.
+
+"Shun heard them before I did."
+
+"I know."
+
+"He was right."
+
+"Yes."
+
+She glanced toward the ridge. "They came here to make us watch."
+
+Sasuke's eyes followed hers. The broken branches still showed against the new green.
+
+"They wanted the watchers to see the barrier."
+
+"And everyone else?"
+
+"They wanted everyone to know they could reach us."
+
+Akane touched the fork through her sash, two fingers on the tines.
+
+"Can they?"
+
+Sasuke held her eyes. Then his gaze went across the yard, where children were being led back toward the stable and the four people who had raised the ring lay under Karin's hands.
+
+"They got as far as the ridge."
+
+He turned toward the prisoners.
 
 ---
 
@@ -159,6 +269,12 @@ Sasuke read it in the stable doorway by the light of Akane's lamp. She'd come to
 "It was for us."
 
 "Today." He folded the note along its creases. "Today it was for us."
+
+Akane watched him tuck the paper into his coat.
+
+"Are you going to let them decide what it means?"
+
+"No."
 
 He crossed the yard to the guest house. Mifune's window still showed a lamp. He knocked.
 
@@ -188,6 +304,14 @@ Mifune set his tea down on the table with a small click.
 
 "Iron will host," he said. "Before the moon turns."
 
-The watchers traded a glance. The Stone watcher dipped her head first. The Cloud man held out longer, jaw locked, the folded paper pinched between two fingers, studying the young man six hundred people had knelt to at noon.
+The watchers traded a glance. The Stone watcher dipped her head first. The Cloud man held out longer, jaw locked, the folded paper pinched between two fingers, studying the young man the Grass men had knelt to at noon.
 
 "Cloud will come," he said at last.
+
+Sasuke turned to the two watchers.
+
+"Then tell them to bring their questions."
+
+Mifune's hand settled on the tea cup.
+
+"And their answers," he said.
