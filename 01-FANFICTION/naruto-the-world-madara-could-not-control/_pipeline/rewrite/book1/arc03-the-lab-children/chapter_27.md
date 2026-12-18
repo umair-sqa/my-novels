@@ -4,274 +4,332 @@
 
 The cold came down off the northern hills in a single night and stayed.
 
-By morning the riverbed had gone hard and pale, and the scrub snapped underfoot. Water left in a bucket grew a lid. The Rain families, who had lived all autumn in tents, started stacking field stones into walls and packing the gaps with mud before it set. Jūgo raised four roofs in twelve days. Suigetsu oversaw every one of them from a blanket by the warmest fire.
+By morning the riverbed had gone hard and pale, and the scrub snapped underfoot. Water left in a bucket grew a lid. The Rain families who had lived all autumn in tents began stacking field stones into walls and packing the gaps with mud before it set. Jūgo raised four roofs in twelve days. Suigetsu supervised every one of them from a blanket beside the warmest fire.
 
 The Leaf's treaty grain was due on the third. On the third, the road north stayed empty.
 
 ---
 
-Midmorning light came gray through the stable door, and the hay smelled of frost. "Seventy at harvest," Karin said. "Fifty-six this morning."
+Gray light fell through the stable door. Karin stood by the grain stacks with her breath showing.
 
-She stood in the stable with her arms folded inside her coat. She hadn't brought the notebook. She didn't need it.
+"Seventy sacks at harvest. Fifty-six this morning. Two hundred and thirty-one mouths." She pushed her glasses up with one knuckle. "If the wagons come inside ten days, we're fine. Twenty days, people go hungry. If the passes close, we eat the seed, and then there's nothing to put in the ground in spring."
 
-"Two hundred and thirty-one mouths. If the wagons come inside ten days, we're fine. Twenty days, people go hungry. If the passes shut..." She shoved her glasses back with one knuckle. "Then it's the seed. Then there's nothing to put in the ground in spring."
+Sasuke followed her eyes to the other stack. Ten sacks sat a little apart. In October the Grass families had cut wild millet off the unclaimed strips beyond the eastern stakes, and Kurogane Hōsen had carried the sacks into the common store himself, with half the land watching.
 
-Sasuke stood beside her and took in the stack under the eaves. The low side of it. The bare boards where sacks should have been.
+Karin had complained at the time. The strips belonged to nobody, she'd said, and cutting them gave Grass no claim.
 
-Then his eyes went to the other stack.
+Take those ten sacks away and Kōgetsu would be eating its seed already.
 
-Ten sacks, set a little apart. In October the Grass families had gone out past the eastern stakes and cut wild millet off strips nobody had claimed, and Kurogane Hōsen had carried the sacks into the common store himself, at the head of his men, smiling, with half the land watching.
+"Kurogane was right," Sasuke said.
 
-Karin had grumbled then. Grass had cut more than its share, she'd said, off ground that belonged to no one.
-
-Without those ten sacks the land would be into its seed already.
-
-"He was right," Sasuke said.
-
-Karin's mouth went flat. "Yes. Don't make me say it twice."
+Karin's mouth tightened. "Yes. Don't make me say it twice."
 
 ---
 
-He said it himself at dawn the following day, in the yard, because he had lain awake deciding to, and because he knew that a second night would talk him out of it.
+At dawn the next day, frost silvered the yard and smoke went straight up from the cookfires. Kurogane stood near the front of the rows beside the quiet ronin, his men behind him. Akane leaned in the stable doorway with her arms crossed.
 
-The rows waited in the frost, palms held out, breath going up white. Kurogane had his usual place near the front, at the quiet ronin's shoulder, with his men in a line behind. Over by the stable door, Akane leaned on the frame with her arms crossed, as she did each morning.
+Sasuke set the rice pot on the step.
 
-Sasuke set the rice pot down on the step.
+"The Leaf wagons are late. You've heard. Karin counted the stores. If the Grass families hadn't cut those strips in autumn, we'd be into the spring seed this week." He found Kurogane in the rows. "You brought it in early, and every sack went into the common store. We're fed because of you. You were right."
 
-"The Leaf wagons are late," he said. "You've heard. Karin's counted the stores. If the Grass families hadn't cut those strips in autumn, we'd be into the spring seed this week."
+The yard went still.
 
-He found Kurogane's face in the rows.
+Kurogane's eyebrows lifted. Then he dipped his head, and his smile came easily. "Habit. In Grass you get the grain in before somebody's army comes through and takes it. Glad it served."
 
-"You brought it in early. Every sack went into the common store, where anyone could eat from it." It was harder to say than a jutsu. He said it anyway. "We're fed because you did. You were right."
+A Rain grandmother turned and studied the Grass men for a long moment. Then she stepped forward for her bowl, and the line moved again.
 
-Nobody in the yard moved.
+Sasuke picked up the pot. He had just made Kurogane bigger in front of everyone. The man had earned it, and Sasuke would say it again.
 
-Something crossed Kurogane's face too fast to read. Then it settled into a polite, pleased surprise, and he dipped his head a fraction.
-
-"Habit," he said. "In Grass you get the grain in before somebody's army comes through and takes it." His smile came easy. "Glad it served."
-
-Behind him his men stood taller. A Rain grandmother turned and gave them a long, considering look, which she had never done before. Sasuke watched it pass down the rows. He had just made Kurogane larger in front of everyone. It was true. That was the whole reason, and he would do it again.
-
-He picked the pot back up.
-
-At the stable door Akane had her eyes on him, and stayed that way through the whole meal.
+From the doorway, Akane watched him through the whole meal.
 
 ---
 
-The bench house sat that week with its shutters closed against the wind, a brazier at each end and damp wool steaming on every peg. Mori Tetsu had expected the strips to come before the bench. He had not expected the fisherman.
+The bench house sat with its shutters closed against the wind. Damp wool hung from the pegs, and two braziers burned at either end of the room.
 
-The Rain speaker went first. The strips were unclaimed ground, he said. Nobody had worked them, only cut what grew there wild. Rain families would plant them in spring. The Grass speaker answered that cutting was working, and Grass had done the cutting, so the strips were Grass.
+The Rain speaker wanted the strips for spring planting. Grass answered that its families had cut the millet, carried it in, and fed everyone with it. Then the fisherman leaned forward.
 
-It was the water case again, Mori thought, with dirt in place of water. He had his brush wet.
+"Whose ground was it before any of that?"
 
-Then the fisherman leaned forward on the bench, frowning at his own hands.
+Heads swung toward the keeper's stool. Sasuke sat forward on the stool, elbows on knees. One word from him would settle it, and nobody in the room could make him take it back.
 
-"Whose ground is it before any of that?" he said. "Who's it belong to to start with?"
+Mori set his brush down. "The treaty cedes the strip. It names no owner."
 
-The bench house went silent.
+"To him," the Grass speaker said, with a jerk of his chin at Sasuke.
 
-Mori had sat through a great many silences in Iron. He knew the kind where nobody has an answer. This one was the other kind. Every head in the room had turned the same direction, to the camp stool where the keeper sat at the bench's far end with his elbows on his knees.
+"He signed as petitioner. That's the word above his name." Mori turned to the stool. "Are you a party here?"
 
-One person in this room could settle the question in a single word. If he said *mine*, nothing in this room, or in Iron, or in any of the five villages, could make him take it back.
+Sasuke had seen it coming. "Yes. It's asking whether I own the land. I stand aside."
 
-Mori set his brush down. He kept his hand still on the table by deciding to.
+He rose and took a place among the people along the back wall. The bench went on without him.
 
-"The treaty cedes the strip of land," he said. "It names no owner."
+By lamplight they had it. Grass had been right to harvest for the common store, and neither camp could claim the ground for itself. Okabe read the note aloud before it went on the board.
 
-"To him," the Grass speaker said, and tipped his chin at the stool.
+"The petitioner holds the treaty strip in trust for all who live there, until the land writes its own law. Ground no household has worked belongs to all in common."
 
-"He signed as petitioner." Mori kept his voice level. "That is the word on the line above his name. Petitioner. Nothing more." He turned in his seat to face the keeper squarely. "Keeper. Are you a party here?"
+Both speakers looked sour. Kurogane listened, his hands folded and still.
 
-Sasuke had seen it coming. Mori could tell from his face that he'd seen it coming since the fisherman opened his mouth.
+Outside, Okabe walked beside Mori through the frozen street.
 
-"Yes," Sasuke said. "It's asking if I own the land. I stand aside."
-
-He got up off the stool, and went to stand in the gallery, packed along the back wall. He stayed there. Okabe wrote it down in his slow, careful strokes. Mori watched the room watch him go. Some of them hadn't understood what they'd just seen. A few had understood it exactly.
-
-The case ran until the lamps were lit.
-
-The midwife wanted to know what a petitioner was, if he didn't own what he'd asked for. The ronin asked how Iron dealt with a lord who gave land away. Okabe took that one himself.
-
-"In Iron," he said, "such ground is held by the one who asked for it. He holds it for all who will live there, until a proper law says otherwise."
-
-"Held," the fisherman repeated.
-
-"In trust. A guardian keeps a child's inheritance. He has the keys. It isn't his. And when the child grows up, the guardian answers for every coin."
-
-The fisherman chewed on that a long while.
-
-"So the strips belong to nobody," the midwife said. "Or to everybody."
-
-"Common ground." Okabe wet his brush. "Held by the keeper in trust, for whoever lives on the land. Grass did right to cut them for the common store. Grass may not claim them, and Rain may not either. In spring they're planted by turns, like the water."
-
-Both speakers looked sour. In the gallery Kurogane looked thoughtful, and then, slowly, content. Mori saw why. The bench had just written that the Grass harvest was lawful and generous, and that the keeper owned the land under his feet about as much as a guardian owns a ward's rice fields.
-
-The note went up on the board that night, the ninth.
-
-*Note of the bench. The petitioner holds the treaty strip in trust for all who live there, until the land writes its own law. Ground no household has worked belongs to all in common. The petitioner stood aside, as a party.*
-
-Later, at the inn, Okabe sat a long time across the table from him without uncapping his ink.
-
-"You asked the strongest man alive," Okabe said at last, "if he owns the dirt he's standing on."
-
-"I did."
-
-"With two hundred people watching."
+"You asked the strongest man alive whether he owns the dirt he's standing on. With two hundred people watching."
 
 "Yes."
 
-Okabe nodded twice and picked up his brush. "Good."
+Okabe nodded. "Good."
 
 ---
 
-The next evening Mori was locking the bench house when he heard the girl's voice behind them.
+At dusk the next day, Akane stood under the board while the bench's note moved in the wind. The lamp over her head turned the paper yellow.
 
-Akane had come to the case and stood through every hour of it without a word. Now she stood in front of Okabe on the frozen step, one hand lifted toward his sleeve and stopping short of it.
+"For all who live there," she said. "That's what you wrote."
 
-"For everyone who lives on it," she said. "That's what you wrote."
+Okabe stopped beside her. "It is."
 
-"It is."
+"Does that mean us? The mandate calls us neutral care. We aren't anyone's."
 
-"Does that mean us?"
+"You live here," Okabe said. "That paper never asks who you belong to. It asks where you sleep." He tucked his brush case under his arm. "Read it carefully. Somebody will try to use it. Be the first one who knows what it says."
 
-Okabe took his time looking at her. The thin face. The single comma of red in each eye. The filed fork through her belt, which nobody had asked for.
-
-"You live here," he said.
-
-"The mandate calls us *neutral care*. We aren't anyone's."
-
-"You live here." Okabe's voice was kind and did not change. "That paper never asks who you belong to. It asks where you sleep." He settled the brush case under one arm. "I am old and I've judged too long. But I'd read that note very carefully, in your place. Someone will try to use it. Be the first one who knows what it says."
-
-He went down the step. Akane stayed under the lamp by the board, reading the ninth paper with her lips moving, long after Mori had turned the key.
+He went down the steps. Akane stayed under the lamp, moving her lips over the words, until Mori turned the key in the bench house door.
 
 ---
 
-Out in the dawn yard the frost had cracked the whitewash on the board where the tests were chalked, and the lines had to be redrawn twice a week.
+By midmonth the frost had cracked the whitewash on the training board, and Sasuke was redrawing the marks twice a week.
 
-The test for Yellow had been on the board since the first snow. Light round the whole body while you walked for as long as a short stick of incense took to burn. A blunt arrow turned aside at ten paces. Then all of it pulled into one fingertip and held for a count of thirty.
+Five people had reached Yellow, the second rung. Keep a skin of chakra over the whole body while walking, turn a blunt arrow from ten paces, then pull the whole skin into one fingertip and hold it there for thirty counts.
 
-By midmonth five people had done it.
-
-The two ronin who'd been first at White were first again. Another ronin followed them, and then a fourth, who finished, smiled, and sat down abruptly in a drift. Kaji the carpenter managed it on a morning when his hands were steady and walked around for the rest of the day with his hand in front of his face, staring at his own finger.
+Two ronin passed, then two more. Kaji the carpenter managed it on a morning when his hands were steady and spent the rest of the day staring at his own finger.
 
 Kurogane made six.
 
-He did it on the coldest morning yet, with his men silent at his back. The arrow skipped off the glow at his chest and went spinning into the snow. He drew the light down his arm into the end of one finger, and it sat there steady as a lamp flame while the quiet ronin counted thirty out loud. His hand never moved.
+He did it on the coldest morning yet, with his men watching from behind the line. The arrow skipped off the skin at his chest and spun into the snow. He drew the chakra down his arm and held it at his fingertip while the quiet ronin counted thirty. His hand never moved.
 
-Afterward he bowed, first to the ronin, then to Sasuke.
+He bowed to the ronin, then to Sasuke. "My thanks, teacher."
 
-"My thanks," he said. "Teacher."
+Sasuke put the name down in the ledger. Rank, date, test. Nothing more.
 
-Sasuke wrote him into the ledger under the other Yellows. The name, the morning, what he'd done. Nothing more.
+Hibiki, who had been first to White, waited by the yard fence with her hands buried in her sleeves and watched the name go onto the page. Then she turned away.
 
-Hibiki, still at White, spoke to nobody for two full days.
+Sasuke caught up with her by the stable. "You'll get there."
 
----
+She kicked a clump of snow off the step. "I know."
 
-On the fifteenth a boy came down the north road alone, waist-deep in snow, his lips gone the color of ash.
+"Then stop glaring at the ledger."
 
-He was the head driver's son. Karin got him into blankets by the stable stove, and between his teeth knocking he told them.
+"I didn't."
 
-Five wagons stuck below the high pass. Snow to the hubs. Over the road, a slope so loaded with new snow it cracked and moaned in the dark. His father refused to drive beneath it. Two of the others had already gone back south. The rest meant to sit and wait for spring.
+"Your face did."
 
-Sasuke left within the hour, alone. Nobody else here could get to that pass before the drivers quit it.
-
-He ran north on the frozen riverbed through the afternoon and on into the night, then up into the hills, and he came on the wagons not long before midnight. They stood nose to tail on the narrow road with lamps burning. The horses steamed. Three men crouched at a fire and came to their feet in a hurry when he stepped out of the dark.
-
-The head driver took in the plain cloak first, then the eyes. Then he knew who it was.
-
-"That slope," the driver said. "We go under, it falls on us. We stay, we starve. My boy..."
-
-"Is warm, and eating," Sasuke said. "Hitch the horses."
-
-The slope hung over the road in a long pale sheet that climbed into the black. Below it, two hundred paces of road lay buried waist-deep.
-
-Sasuke stood at its foot and called up the Susanoo.
-
-It came slower than it had in summer. Ribs first, then one arm, then the other, violet light climbing around him until the wagon lamps threw his shadow huge across the snowfield. It stopped there. No armor came, no face. He let it be enough.
-
-The horses shrieked and fought the traces. One of the drivers sat straight down in the snow.
-
-Sasuke swept the great arm along the road once, as a cook clears a board, and the buried stretch came up in a single white wave and went over the lip of the ravine.
-
-Above, the slope shifted. It groaned. It let go.
-
-He'd known it would. He had picked the moment. As the whole field broke loose and came down with a roar that filled the valley, the Susanoo bent across the road, both arms braced and its ribs set to the mountain. The slide struck it and split, pouring past on either side into the dark.
-
-"Go," Sasuke said, and the driver heard it.
-
-The wagons came through underneath, one, two, five of them, drivers lashing, horses with white showing round their eyes, under a roof of violet light while the mountain fell over the top. Snow hissed and boiled on the ribs.
-
-The last wagon cleared. He let the light go out.
-
-The slope finished falling. Then the valley was quiet, and it was snowing soft and slow on the road, all innocence.
-
-He opened his left hand and studied the palm by the lamplight. The crescent there had been sharp as a brand in summer. Now it was the color of an old scar, and the edges had begun to blur.
-
-He closed the hand.
-
-The driver was staring down at him from the last box. "No one's going to believe this."
-
-"Then keep it to yourself," Sasuke said.
-
-The driver told everyone. On the eighteenth, when the wagons rolled down the north road with every sack counted, he was telling it in the stable yard before the horses were unhitched. Then at the well, at the inn, at the Rain fires and the Grass fires, to anyone who would stand still.
-
-The land kept its seed.
-
-Kurogane sat by the Grass fire that night with his men around him, hearing it for the fourth time. The fire lit his face. It hardly moved, but his eyes shone.
+She lifted her chin at him. "My face says you talk too much."
 
 ---
 
-Two days later, in the bright cold of early afternoon, Naruto came down the north road at a jog with Sakura beside him, a scroll case bouncing on his back. The snow along the road had drifted knee-deep against the stakes.
+On the fifteenth, a boy came down the north road alone, waist-deep in snow, his lips gone gray.
 
-He was talking before he reached the stakes. The driver's story had reached the Leaf ahead of the wagons, and he wanted to hear it again, and Sasuke was to tell it properly this time, with the avalanche part slower.
+Karin got him under blankets by the stable stove. He was the head driver's son. Between chattering teeth, he told them five wagons sat stuck under the high pass, snow to the hubs. Above the road hung a slope so loaded with new snow that it cracked and groaned in the dark. His father refused to drive under it. Two wagons had already turned back south.
 
-The scroll case held one sheet, under the Hokage's seal. Minato had named his son the Leaf's envoy to the treaty land, with standing leave to come and go.
+Sasuke pulled on his cloak.
 
-"He said he got tired of finding clones in my bed," Naruto said. "So now it's my job. I'm *supposed* to be here."
+Karin caught his sleeve. "That slope is moving."
 
-Sakura had asked to come back as the Leaf's medic for the team's next door. "Somebody has to," she said, and went to find Karin.
+"I heard him."
+
+"You can't carry five wagons down a mountain."
+
+"I don't need to carry them."
+
+He pulled free and went out the gate. He had seen the boy's eyes keep going back to the road while Karin wrapped him up.
+
+He ran north along the frozen riverbed through the afternoon and into the night and found the wagons near midnight, nose to tail on the narrow track, lamps burning in the falling snow. Three men at a fire scrambled up as he stepped into the light.
+
+The head driver took in the plain cloak, then the eyes. "That slope. We go under, it falls on us. We stay, we starve. My boy..."
+
+"He's warm and eating."
+
+The driver's shoulders dropped, and he rubbed both hands over his face.
+
+Sasuke looked up. The slope hung over the road in a long pale sheet, with two hundred paces of track buried under it.
+
+"Hitch the horses."
+
+At the foot of the slope, he called up the Susanoo.
+
+It came slower than it had in summer. Ribs first, then one arm, then the other, violet light climbing around him until the wagon lamps threw his shadow across the snowfield. He left off the armor and the face and let the bones be enough.
+
+The horses screamed and fought their traces. One driver sat down hard in the snow.
+
+Sasuke swept the great arm along the road. The buried stretch rose in a white wave and went over the lip of the ravine.
+
+Above him, the slope shifted.
+
+He set the Susanoo across the road with both arms braced against the mountain and its ribs locked. The avalanche broke loose and hit the violet frame, and the snow split around it and poured down both sides into the dark.
+
+"Go!"
+
+The wagons lurched forward one after another, the drivers lashing their teams under a roof of violet light, the horses' eyes showing white. Snow hissed across the ribs and boiled off into the valley.
+
+The last wagon cleared. Sasuke let the light go.
+
+The slope finished falling, and the valley went quiet. He opened his left hand under a wagon lamp. In summer the crescent in his palm had been sharp as a brand. Now it was the color of an old scar, its edges starting to blur.
+
+He closed his hand.
+
+The head driver stared down at him from the last box. "No one's going to believe this."
+
+"Then keep it to yourself."
+
+The driver told everyone. On the eighteenth, the wagons rolled down the north road with every sack counted, and by noon he had told it at the well, the inn, and both camps. The land kept its seed.
+
+That evening, Kurogane sat by the Grass fire and listened to the story for the fourth time. The fire lit his face, and his eyes shone over the rim of his cup.
 
 ---
 
-On the twentieth, at dusk, a courier rode into Kōgetsu from the south with frost in his horse's mane, and he would hand what he carried to the keeper and no one else.
+Two days later, early afternoon sun flashed off the snow on the north road. Sasuke was in the yard checking the store ledger when a voice came over the fence.
+
+"Oi! Where is he?"
+
+Naruto came through the gate at a jog with his coat open and a scroll case bouncing on his back. Sakura came behind him, brushing snow off her sleeve.
+
+Sasuke looked up. For a moment his hand stayed flat on the ledger. Then one corner of his mouth lifted.
+
+"You're late."
+
+Naruto skidded to a halt, spraying snow. "I ran the last mile!"
+
+"Still late."
+
+"Your roads are terrible."
+
+"You walked here."
+
+"That's how I know!"
+
+Naruto's grin split his face. He hit Sasuke's shoulder with the back of his hand, and Sasuke let it land. His fingers closed on the edge of the ledger until the paper bent. Naruto saw that, and his grin went softer for a moment before he looked around the yard.
+
+"So this is the place."
+
+The scroll case held one sheet under the Hokage's seal. Minato had named his son the Leaf's envoy to the treaty land, with standing leave to come and go. Naruto held it up like a trophy.
+
+"Official business. He said he got tired of finding clones in my bed. So now it's my job. I'm *supposed* to be here."
+
+"Who approved it?"
+
+"Your favorite Hokage."
+
+"I don't have one."
+
+"Sure you do. He's my dad."
+
+Sakura took the scroll off him and tucked it away. "I'm the Leaf medic this time. Karin said she could use another pair of hands."
+
+"She's inside," Sasuke said. "She'll put you to work."
+
+Naruto leaned in. "Now tell me about the mountain."
+
+"No."
+
+"I heard the driver's version. He made the Susanoo taller every time."
+
+"It was the same size."
+
+A small voice came from the stable doorway. "You're loud."
+
+Naruto turned.
+
+Akane stood in front of Kaito and Suzu. Kaito had one hand hooked around the doorframe. Suzu held the edge of Akane's coat and peered around her hip. The afternoon light caught Naruto's headband, and Akane's gaze locked on the leaf on the metal. She moved Kaito behind her.
+
+Sasuke saw her shoulders rise and started forward. Naruto was already untying the headband.
+
+He crouched and set it on the snow between them, and rested his forearms on his knees.
+
+"That's the Leaf," he said. "You know that. My dad's the Hokage there. Some people in the village want to decide where you live. I think they're wrong."
+
+Kaito leaned out a little farther. "Then why wear it?"
+
+Naruto looked down at the plate. "Because there's people there who need somebody to tell them they're wrong."
+
+"Are you going to take us?" Akane said.
+
+"No."
+
+Her eyes narrowed. "You're an envoy. From the Leaf. Then why are you here?"
+
+Naruto glanced at Sasuke. Sasuke gave him nothing. Naruto turned back to the children.
+
+"Because Sasuke's here. Because this land has people in it. And because I wanted to meet you."
+
+Suzu came out from behind Akane. Her eyes went from Naruto's face to the headband in the snow. "What's your name?"
+
+"Naruto."
+
+She turned to Kaito. "That's a loud name."
+
+Kaito's mouth twitched. "Hey!" Naruto said.
+
+He picked up the headband and held it out to Akane with the metal turned inward. "You can keep this for now, if you want. So you can look at it whenever you like. You don't have to trust me because I walked through a gate."
+
+His arm stayed out. His fingers began to redden in the cold. Sasuke watched Akane study him for a long moment.
+
+At last she shook her head. "Keep it."
+
+Naruto tied it back on. "All right."
+
+Kaito stepped out of the doorway. "Did you really come because he held up a mountain?"
+
+Naruto jabbed a thumb at Sasuke. "That's what I heard. He never tells me anything."
+
+"I told you no."
+
+"See?"
+
+Suzu laughed, small and quick, and clapped both hands over her mouth. Naruto's whole face opened up. He sat down in the snow so he was looking up at Kaito.
+
+"So. Show me where you practice."
+
+Kaito glanced at Akane. She gave him the smallest nod, and he took Naruto by the sleeve and towed him toward the training yard. Suzu followed with one hand on Akane's coat until the last moment. Akane came at her own pace.
+
+Sakura stopped beside Sasuke. "He'll be here a while."
+
+"I know."
+
+"Your face changed when you saw him."
+
+Sasuke turned his head. "Go help Karin."
+
+Sakura smiled and went. Across the yard, Naruto's voice rose. "That's not how you hold it!" Kaito shouted something back, and Suzu laughed again.
+
+Sasuke picked up the ledger and went after them.
+
+---
+
+At dusk on the twentieth, a courier rode into Kōgetsu from the south with frost in his horse's mane, and he would hand what he carried to the keeper and no one else.
 
 It was one small letter, folded tight. Where a seal should be, someone had drawn a snake in very fine ink.
 
-Three weeks earlier Sasuke had sent his promise down that same road, because that was the price of the second address. Six words. *I'll come and see you. Sometime.*
+Three weeks earlier, Sasuke had sent his promise down that same road, because that was the price of the second address. Six words. *I'll come and see you. Sometime.*
 
 The answer ran longer.
 
 *Sasuke-kun. Promises are promises. In the Land of Waterfalls, the Taki people bring their dead down out of the mountain villages by a single road. Above the third fall on that road there is a cave. Danzō named it the Lantern, because his men kept lamps lit there and never let a single one go dark.*
 
-*Bring your medic. Bring the Root boy along. I think he should see his old masters' handiwork.*
+*Bring your medic. Bring the Root boy along. I think he should see his old masters' handiwork. I shall look forward to your visit.*
 
-*I shall look forward to your visit.*
-
-Sasuke flattened the letter on the trestle in the stable. Next to it he laid Obito's page, and beside that Yamato's copy of the code sheet from the eye room, with *Lantern* halfway down it.
-
-He ran his finger down Obito's list. A ford. A pass. Then, a third of the way down: *Taki road. Third fall.*
+Sasuke flattened the letter on the trestle in the stable. Beside it he laid Obito's page, and beside that Yamato's copy of the code sheet from the eye room, with *Lantern* halfway down it. His finger traced Obito's list. A ford. A pass. A third of the way down: *Taki road. Third fall.*
 
 Two hands, belonging to two men who had each done unforgivable things to children, pointed at one cave.
 
-Okabe drew a clean sheet toward himself. Mori had leaned in to read beside him.
+The light from the door dimmed. Akane stood in it with the snow-light at her back and the fork at her belt, her eyes on the papers.
 
-The light from the door dimmed. Akane stood in the doorway with the snow-light at her back and the fork at her belt, her eyes on the papers.
-
-"Is that them?" she said.
+"Is that them?"
 
 "Some of them," Sasuke said. "Four, if the snake isn't lying."
 
-She was quiet. Then she lifted her chin.
+She was quiet. Then she lifted her chin. "I said six. Four is a start."
 
-"I said six," Akane said. "Four is a start."
-
-Sasuke faced the magistrates. "Send to Takigakure tonight. Under the mandate. Nobody puts a foot on that road until they agree."
+Sasuke turned to the magistrates. "Send to Takigakure tonight, under the mandate. We stay off their road until they agree."
 
 Okabe's brush was already moving. "They'll say yes," he said, eyes on the page. "This month especially. Nobody refuses the man who held up a mountain for a cart of millet."
 
 "And then?"
 
-Okabe completed the last line and pressed his seal into the wax.
+Okabe finished the last line and pressed his seal into the wax.
 
 "They'll name a price."
