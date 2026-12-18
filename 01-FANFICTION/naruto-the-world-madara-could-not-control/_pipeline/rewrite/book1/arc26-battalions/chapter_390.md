@@ -78,7 +78,7 @@ Kurotsuchi's face had gone red to the ears. She opened her mouth.
 
 Sasuke stood up.
 
-He had been on the window bench next to Shikamaru all morning with his arms folded and his eyes shut, and Kenzō had thought he was asleep. He walked to the table now and stood over Kurotsuchi's map, hands in his pockets, studying her charcoal circles.
+He had been on the window bench next to Shikamaru all morning with his arms crossed and both eyes shut, and Kenzō had thought he was asleep. He walked to the table now and stood over Kurotsuchi's map, hands in his pockets, studying her charcoal circles.
 
 "Who lights them?" he said.
 

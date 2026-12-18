@@ -192,7 +192,7 @@ Naruto turned his head. "You volunteering?"
 
 The room went still at that.
 
-It was Ishiki who broke it. He'd sat through the whole thing with his long hands folded on his stick, eyelids lowered. Now he lifted his head and looked at Kakashi, and said, mildly, "In the old fields, the clan had a word for this. For a fire handed on from hand to hand." He paused. "They used it when they burned a world."
+It was Ishiki who broke it. He'd sat through the whole thing with his long hands folded on his stick, eyelids lowered. Now he raised his head toward Kakashi, and said, mildly, "In the old fields, the clan had a word for this. For a fire handed on from hand to hand." He paused. "They used it when they burned a world."
 
 Kakashi met his eyes. "Then I'll use another one."
 

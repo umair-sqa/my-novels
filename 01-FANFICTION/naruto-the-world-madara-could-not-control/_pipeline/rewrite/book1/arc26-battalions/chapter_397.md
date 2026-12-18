@@ -64,7 +64,7 @@ And below them, behind him, the shield.
 
 He couldn't see it from the window. He could feel it, through the stone, through the backs of his legs, a steady hum that ran round the world and came back. Forty stones and the line of light that tied them. He could have drawn it with his eyes shut.
 
-That was why he was here. He had told the Council so, on the floor of the Gate Hall, with his grandmother eight months dead. Whatever came, he meant to be the first to see it. And Isshin had put him at the top of the longest shaft, at the window, nine hours a day.
+That was why he was here. He had told the Council so, on the Gate Hall floor, with his grandmother eight months dead. Whatever came, he meant to be the first to see it. And Isshin had put him at the top of the longest shaft, at the window, nine hours a day.
 
 For eighteen months he had seen nothing.
 
