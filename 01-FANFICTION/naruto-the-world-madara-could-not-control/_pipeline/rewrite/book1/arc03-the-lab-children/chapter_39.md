@@ -4,7 +4,7 @@
 
 Late one February night the yard fires in Kōgetsu were banked, and the snow had gone crusted and gray. The schoolroom was a lean-to off the back of the inn, and its lamp was still lit.
 
-Sasuke didn't knock. One shove, and the door banged inward against a stack of slates, and the reading teacher looked up from his desk with a brush in his hand.
+Sasuke didn't knock. One shove, and the door banged inward against a stack of slates, and the reading teacher glanced up from his desk with a brush in his hand.
 
 Thin. Ink on his fingers. A primer open in front of him at the same page it had been open at in November.
 
@@ -92,11 +92,13 @@ When he'd finished, Ukai the fisherman rubbed his chin with a hand like a cork f
 
 "Four," Ukai said. "A man could write the other five and forget them by summer. Four, he'll trip over every time somebody tells him a lie to his face."
 
+Hibiki turned back to the fourth line. The founder stood a little apart from the crowd, arms folded, his eyes moving over the people reading his words. Nobody had asked him to explain them.
+
 ---
 
 The next morning broke raw, with a mist lying low over the riverbed and the rows standing in it to the knee. Kurogane waited for the dawn yard to finish.
 
-He bounced his grains with the rest of them, light wrapped close round both hands, and kept at it until the slowest row had dropped its rice and the glow had died off every palm in the yard. Only then did he step out from beside Kenzō and face them all.
+He bounced his grains with the rest of them, light wrapped close round both hands, and kept at it until the slowest row had dropped its rice and the glow had died off every palm in the yard. Only then did he step out beside Kenzō and face them all.
 
 "Founder," he said. "Good terms. Brave ones." He let that sit. "I've a question. Daylight suits it, so nobody can say I whispered. You've bound yourself six ways. Bandits come up the south road next month. Who stops them?"
 
@@ -128,7 +130,7 @@ He read it with her. *I will not turn my eyes on anyone this land holds.*
 
 "Which people?"
 
-"Plenty. A few earned it. Mostly they were in my road on the way to somebody who had." His jaw shifted. "Last night I nearly did it to the teacher. I had him up the wall. I felt them start to turn."
+"Plenty. A few earned it. Mostly they were in my road on the way to somebody who had." His jaw shifted. "The other night I nearly did it to the teacher. I had him up the wall. I felt them start to turn."
 
 "So why didn't you?"
 
@@ -154,11 +156,11 @@ Akane's gaze went to the planks again and stayed there. At last she reached up a
 
 ---
 
-Tane put the drafting circle to the jars next day at noon, and by dusk the pebbles had done it. The land was getting fast at pebbles.
+Tane put the drafting circle to the jars next day at noon. By dusk, the pebbles had done it. The land was getting fast at pebbles.
 
 Mori kept the tally. Seven seats.
 
-Tane stood for one, and so did Kenzō, and both came down off the bench to do it. Mori had told them they must. A judge who helped write a law would one day judge by it, and couldn't do both honestly. Ukai stayed a judge. He looked relieved.
+Tane and Kenzō both stood for one. Mori told them they had to come down from the bench to write the law they would later judge. Ukai stayed a judge. He seemed relieved.
 
 The Rain speaker stood. So did Kaji the carpenter, with sawdust in his hair, and an old Rivers grandfather whose grandsons shoved him forward by both elbows.
 
@@ -188,7 +190,31 @@ He'd perched on the second well's edge, chin on his fists, pack at his hip. Sasu
 
 "I won't have to pretend."
 
-Naruto kicked his heel against the stone and waited.
+Naruto kicked his heel against the stone. "You know, I came here to get you home."
+
+"You've said."
+
+"I've said it a lot."
+
+"Then it should be easy to remember."
+
+Naruto pulled a face at him. "I could've stayed another week. Dad would've complained, but he'd have let me."
+
+"Your father needs you in Konoha."
+
+"My father needs a lot of things. He has a whole village full of people to help him."
+
+"He asked you to sit the jōnin exam."
+
+Naruto's heel stopped against the stone. "You heard that?"
+
+"You said it yesterday."
+
+"I said Dad wants me to. I didn't say I agreed."
+
+"Are you going to?"
+
+Naruto rubbed his thumb over a chip in the well's rim. "Maybe. If I stay here, I'm the Leaf's envoy. If I go home, I'm his son. Both jobs keep tripping over each other."
 
 Sasuke watched the land below them. Fires banked. The stable lamp turned down. The lockhouse, a black square beyond the stable.
 
@@ -196,19 +222,97 @@ Sasuke watched the land below them. Fires banked. The stable lamp turned down. T
 
 Naruto thought about that. "That third one, though."
 
-"I know." Sasuke turned the cracked stone under his thumb. "They're all scared of what I can do. They're right to be. So I bind myself before anybody asks, in front of everyone. Then I go knock on their doors already bound, and see what they'll give for it."
+"I know." Sasuke rubbed the crack in the stone with his thumb. "They're all scared of what I can do. They're right to be. So I bind myself before anybody asks, in front of everyone. Then I go knock on their doors already bound, and see what they'll give for it."
 
 "You're going to them."
 
 "Cloud first. Then Stone."
 
-Naruto went quiet. His forehead bunched. His heel stopped kicking the stone.
+Naruto's forehead bunched. "If I walk into the Raikage's room behind you with the Leaf's seal on my coat, they hear the Leaf."
 
-"If I walk into the Raikage's room behind you with the Leaf's seal on my coat," he said, "they hear the Leaf." He scratched the back of his neck. "Dad wants me to sit the jōnin exam this spring."
+"That's the point."
 
-"Will you?"
+"Yeah. And then what? They ask what the Leaf wants, and I have to give them an answer."
 
-"Ask me in a month," Naruto said.
+"Give them one."
+
+Naruto stared at him. "You make it sound easy."
+
+"It isn't."
+
+The well rope shifted in the wind, and neither of them spoke. Naruto dropped his eyes to his pack, then lifted them to the roofs below.
+
+"Come home with me," he said. "To stay, I mean. Come back to Konoha. We can still build something there. You and me. Side by side."
+
+Sasuke's fingers stopped moving over the stone.
+
+"You have a place here," Naruto said. "You have people who listen when you speak. You don't have to keep standing in front of every village that wants a piece of those kids."
+
+"They'll keep coming."
+
+"Then let me help."
+
+"You already are."
+
+Naruto pressed his lips flat. "You could say yes once. Just to see what happens."
+
+"You're leaving in an hour."
+
+"That's not an answer."
+
+"Best you'll get."
+
+Naruto dropped his chin onto his fists again. "You're a pain in the ass."
+
+"So I've heard."
+
+"From me. Mostly."
+
+"Often."
+
+Naruto laughed, a short burst that fogged in the cold. Then he tapped the Leaf credentials through the front of his coat.
+
+"I'll tell Dad what happened here," he said. "I'll tell him about the terms, the court, the children. I'll tell him what you said about the claims."
+
+"Tell him the truth."
+
+"I always do."
+
+"Leave out the part where you made twenty clones and turned the stable orange."
+
+Naruto grinned. "That was the best part."
+
+"It was loud."
+
+"That's how you know it worked."
+
+Sasuke pushed himself up from the well. Naruto stood with him, lifting his pack onto one shoulder. For a moment they faced each other on opposite sides of the rope, the frost bright between their boots.
+
+"Don't let them make you choose between being his son and being the Leaf's envoy," Sasuke said.
+
+Naruto's eyebrows rose. "That's a terrible way to put it."
+
+"Then find a better one."
+
+"Maybe I will." He adjusted the pack strap. "And you. Don't make this place so safe nobody gets to tell you when you're being an idiot."
+
+"That would leave you out of a job."
+
+Naruto's grin came back. "I'll find one."
+
+He stepped forward and caught Sasuke's shoulder in a hard grip. Sasuke's hand closed over his wrist. They held there for a moment, then let go.
+
+Naruto turned toward the eastern road.
+
+"Next time," he called, "I'm bringing my own breakfast. Your cooks are terrible."
+
+"Then don't eat it."
+
+"I'll eat all of it."
+
+He lifted one hand without turning around. Sasuke stayed beside the well until the road dipped and Naruto disappeared beyond the ridge.
+
+The rope creaked in the cold.
 
 ---
 
