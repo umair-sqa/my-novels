@@ -33,4 +33,4 @@ Years sixteen to eighteen.
 | 397 | Station Nine | Kanta | December, y17 | Kanta on a station crew; the ringed eye sees a faint light moving on the road outside the shield, very far, very slow. | It had moved since yesterday. |
 | 398 | A Hundred Names | Shikamaru | April, y18 | Naming the battalions; officers (career shinobi, Iron samurai); the First named Hiroki's. | The hundredth name was left blank. |
 | 399 | Muster | Sasuke | July, y18 | The hundred million counted; a muster on the land's plain by gates; Madara watches from the hill; power speaks to the Council. | Madara said, "Now you're an army." |
-| 400 | The Count of the Living | Natsu | August, y18 | Natsu's register of the living closes the arc; outposts reporting; one outpost world misses its morning call. | Outpost Nineteen didn't answer. |
+| 400 | Morning Slates (map title clashed with ch 254) | Natsu | August, y18 | Natsu's register of the living closes the arc; outposts reporting; one outpost world misses its morning call. | Outpost Nineteen didn't answer. |
