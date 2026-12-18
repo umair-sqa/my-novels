@@ -22,6 +22,32 @@ Only the Konoha elders, seated near the front, had watched him the old way.
 
 Sasuke had walked through all of it without turning his head. But Naruto had seen his shoulders. They'd gone stiff at the Mist jōnin, and stayed stiff the whole way.
 
+Outside the tent, a supply runner had been trying to make a list of the people who needed blankets. A boy stood beside him with a torn sleeve and ash stuck to his cheek. The runner had asked which village the boy belonged to. The boy hadn't answered.
+
+Sasuke had stopped.
+
+"What's your name?"
+
+The boy looked up at him.
+
+"Sota."
+
+"Write that."
+
+The runner glanced at Sasuke. "I need a village for the record."
+
+"Then leave the village blank."
+
+"The distribution goes by camp."
+
+"Give him a blanket."
+
+The runner hesitated. Sasuke took one from the top of the cart and put it into the boy's arms himself.
+
+"Keep it," he said. "Nobody's coming to collect you."
+
+The boy held the blanket by its corners. His eyes stayed on Sasuke until Naruto called him into the tent.
+
 At a folding table up front, a clerk from Cloud unrolled his agenda. He was a narrow, careful man with a beautiful reading voice, and he guarded that agenda like Naruto's old landlord used to guard the rent book.
 
 "Day four," the clerk read. "Item one. The tailed beasts."
@@ -52,7 +78,7 @@ Over by the Sand delegation, Gaara closed his eyes for a moment. Darui let out a
 
 "Generous," muttered someone from Mist.
 
-"Third. The land is the river country south of the Valley of the End, from the falls to the old road. Fire and Rivers will give it up."
+"Third. The land is the river country south of the old battlefield, from the falls to the old road. Fire and Rivers will give it up."
 
 Naruto's stomach dropped.
 
@@ -90,7 +116,7 @@ The elder stopped.
 
 "He's not dead," Darui said again, louder. "That's the problem with all of this. If he were dead, we could ignore him." He jerked his thumb at the empty chair. "The boss would tell you the same, if the medics in Kumo would let him off his cot. He's torn his stitches twice trying."
 
-He scowled at the chair. "Then he'd break the table. An Uchiha with his own ground and his own law. Cloud remembers how the last one went."
+He scowled at the chair. "An Uchiha with his own ground and his own law. Cloud remembers how the last one went."
 
 "The last one," Ōnoki said dryly, "is the one writing the terms."
 
@@ -125,6 +151,82 @@ The tent flap opened at the back, letting in a slice of bright noon. Kakashi duc
 "What did you tell him?" Tsunade asked.
 
 "That I'd find out," Kakashi said, "and then decide how much of it he's strong enough to hear."
+
+Naruto shifted on the bucket. Sasuke had not moved. His eyes were fixed on the paper, but his fingers had started working against his sleeve, pressing the cloth flat and releasing it.
+
+"You're going to let them decide this for you?" Naruto whispered.
+
+Sasuke looked down at him. "I haven't agreed to anything."
+
+"You're standing there like you've already got one foot out the door."
+
+"I've been standing here the whole time."
+
+"That's not what I mean."
+
+Sasuke's mouth tightened. "Then say what you mean."
+
+Naruto leaned forward, forearms on his knees. "Come home."
+
+Sasuke looked toward the Leaf seats.
+
+"There's nothing there for me."
+
+"There's a village. There's people. There's work that needs doing. There's me."
+
+"You're asking me to go back and help rebuild the same place that put a guard on my door."
+
+"Then help me change it."
+
+Sasuke's eyes cut back to him.
+
+Naruto kept going before he could shut the conversation down. "You think I don't know what they did? You think I'm going to stand beside those two old men and pretend that offer was fine? I'll fight them. I'll fight the council. I'll build it with you."
+
+"You want me beside you because you don't want to do it alone."
+
+"Yeah!" Naruto's hand struck his own knee. "I do. We said we'd do it together."
+
+Sasuke's fingers curled. "You said that."
+
+"We both did."
+
+"I didn't promise to spend my life repairing their village."
+
+Naruto stood up so quickly the bucket tipped behind him. "Then what are you promising? A patch of dirt and a title somebody else wrote down?"
+
+Sasuke took one step toward him. "Watch your mouth."
+
+"Make me."
+
+Their faces were close now. Naruto's fists had closed at his sides. Sasuke's right hand had gone to the strap across his chest, gripping it hard enough to pull the fabric tight.
+
+For a second, neither moved.
+
+Then Sasuke looked past him, toward the doorway. The boy outside had wrapped the blanket around his shoulders. The supply runner had moved on to the next name.
+
+"I know what happens when nobody claims you," Sasuke said.
+
+Naruto's fists loosened.
+
+Sasuke looked back at him. "After the massacre, they handed me from one adult to another. A room. A stipend. A name on a list. They called that a home."
+
+Naruto's throat worked. He glanced toward the boy again.
+
+"I won't build another place where a child gets passed around because nobody wants the trouble," Sasuke said. "If someone comes there, they get a place to stay. They get told the truth about who they are. Nobody decides their life for them and calls it protection."
+
+"Then come back and help me make Konoha that place."
+
+Sasuke's eyes narrowed. "You think one promise fixes it?"
+
+"No. I think we start."
+
+"You still believe you can fix everyone."
+
+"No," Naruto said. His voice dropped. "I believe I can stand beside you while we try."
+
+Sasuke's hand fell from the strap. For a while he only held Naruto's stare. Then he turned toward the front of the tent.
+
+Naruto set the bucket upright and sat back down on it. The argument wasn't finished. He knew it. Sasuke knew it too.
 
 ---
 
@@ -186,7 +288,7 @@ Naruto heard it twice, once with his ears and once somewhere lower down, the sec
 
 Over by the Leaf seats, the dry elder leaned in to whisper to the other one. Both of them kept glancing toward the back of the tent with their faces carefully arranged.
 
-They'd heard it too. Naruto could see it on them. An Uchiha who could never sit in the Hokage's chair. Some of them were relieved.
+They'd heard it too. Naruto could see it on them. An Uchiha who could never sit in the Hokage's chair. The dry one's shoulders came down an inch, and he sat back in his seat for the first time all morning.
 
 Naruto's fingers dug into his knees. He stayed on the bucket, because if he stood up now he would say something to those two old men that Granny Tsunade would spend a month apologizing for.
 
