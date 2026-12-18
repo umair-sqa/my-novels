@@ -12,11 +12,11 @@ He had gone still.
 
 It was the oldest thing he knew how to do. Before the brat, before the brat's mother and the woman before her, before the seal and the village and the masked man and the night of the burning, there had been the Ten-Tails, and before that there had been nothing at all.
 
-He had come out of the old man's hands as one ninth of a broken thing, small and new and angry. The first thing he had learned in the world was to lie still in long grass when something bigger went by.
+He had come out of the old man's hands as one ninth of a broken thing, small and new and biting. The first thing he had learned in the world was to lie still in long grass when something bigger went by.
 
 He had lain still all morning.
 
-The brat had noticed. Kurama had felt him notice, around the time he started on his second rice ball, and had felt him call, *Hey, furball*, with the small worry under it that the brat thought he hid. Kurama had kept still. He had wanted to know, first, how big.
+The brat had noticed. Kurama had felt him notice, around the time he started on his second rice ball, and had felt him call, *Hey, furball*, with the small catch under it that the brat thought he hid. Kurama had kept still. He had wanted to know, first, how big.
 
 Now he knew.
 
@@ -36,7 +36,7 @@ It was empty.
 
 That was the thing about it that made the fur along Kurama's back stand up. A tailed beast was chakra.
 
-Kurama was chakra, a vast hot weight of it that the brat could feel and the Uchiha could see and the whole world had once been afraid of.
+Kurama was chakra, a vast hot weight of it that the brat could feel and the Uchiha could see and the whole world had once run from.
 
 This thing was the shape of chakra with the chakra gone out of it. A great hollow, a mile of hunger in the dark, that had eaten everything there was to eat on this world a long time ago and then gone to sleep, because there was nothing left.
 
@@ -88,7 +88,7 @@ The man was jumping from the trench to the kunai at the frame, and from the kuna
 
 Every jump took him through the open ring, and every jump the ring took a little more of him and gave him back.
 
-Seven people. Fourteen jumps. Kurama had once watched the man move one tailed beast's bomb across a valley and had hated him for it for a lifetime. He did not hate him now. He counted.
+Seven people. Fourteen jumps. Kurama had once watched the man move one tailed beast's bomb across a valley and had bared his teeth at the memory for a lifetime. He kept his teeth covered now. He counted.
 
 On the last one he came back alone, and stood at the frame beside the Uchiha, breathing hard, with frost in his hair. His eyes went to his son.
 
@@ -168,7 +168,7 @@ He wanted more than the chakra. He wanted Kurama. The brat put out his hand in t
 
 Kurama stared at it a long time.
 
-The brat's whole life. Before that, a hundred years of hating everything that walked. Before that, the old man's hands, and the long grass, and something bigger going by.
+The brat's whole life. Before that, a hundred years of snapping at everything that walked. Before that, the old man's hands, and the long grass, and something bigger going by.
 
 He put his paw in the brat's hand.
 

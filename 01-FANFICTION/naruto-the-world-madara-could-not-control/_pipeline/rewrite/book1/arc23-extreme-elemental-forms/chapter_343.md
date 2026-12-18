@@ -38,7 +38,7 @@ Darui waited.
 
 "Maybe it does now."
 
-"Then Toki would write that. Toki writes everything." He sat back, and the chair creaked under him. "He's written me how many times a Purple sneezed at a Council meeting. He's written me the colour of Shikamaru's socks. Here's a boy going off a mountain, and Toki gives me half a line."
+"Then Toki would write that. Toki writes everything." He sat back, and the chair creaked under him. "He's written me how many times a Purple sneezed at a Council meeting. He's written me the color of Shikamaru's socks. Here's a boy going off a mountain, and Toki gives me half a line."
 
 Darui said nothing for a while.
 
@@ -154,7 +154,7 @@ The Cloud road ran east from the land over low country. It ran down past a line 
 
 "Yes, Lord Raikage."
 
-"I sent you because you were the most stubborn chūnin I had. You'd stand at a gate till you fell over before you'd let anybody past without a paper. I thought, they'll hate him, and he won't care, and he'll write me everything." He watched the road ahead. "They didn't hate you."
+"I sent you because you were the most stubborn chūnin I had. You'd stand at a gate till you fell over before you'd let anybody past without a paper. I thought, they'll freeze him out, and he won't care, and he'll write me everything." He watched the road ahead. "They didn't freeze you out."
 
 "Some of them did."
 

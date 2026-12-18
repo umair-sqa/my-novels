@@ -16,7 +16,7 @@ Under that, in smaller writing: *What else stays on?*
 
 "Seven things," said Akane.
 
-"Two of them are people nobody else can copy." He tapped the last two lines. "Naruto has a fox. Sasuke has those eyes. That leaves fists and blades, which everyone has and which he walked through on the plain, and one girl from Mist, and one boy from Cloud who can't tell me how he does it."
+"Two of them are people nobody else can copy." He tapped the last two lines. "Naruto has a fox. Sasuke has those eyes. That leaves fists and blades, which everyone has and which he walked through on the plain, and one girl from Mist, and one man from Cloud who can't tell me how he does it."
 
 Akane read it again. Below them a White lost the line, a big farm girl from Greenreach, and her corporal said her name in a flat voice and she went back to the start of the chalk without a word.
 
@@ -52,7 +52,7 @@ Akane took the wrist in her fingers and turned it. The frost was cold enough to 
 
 "Does it grow?"
 
-"When I'm angry." Suzu took her arm back. "Then it goes up to the shoulder."
+"When I want to hit something." Suzu took her arm back. "Then it goes up to the shoulder."
 
 Sasuke had come down too, with Kakashi behind him. He read Mei's letter standing in the yard, with Suzu waiting in front of him, then tucked it under his coat.
 
@@ -134,7 +134,7 @@ Suzu looked up. Her eyes were clear and her lips had gone blue.
 
 "You spent it," said Kakashi. He had come over the fence. He crouched beside Akane and took Suzu's wrist and felt the pulse with two fingers, frowning. "All of it. Everything you've been carrying for a month, in about ten breaths." He let go. "What did it feel like?"
 
-"Like the quay," said Suzu. "Like when I hit him." She dragged a wrist across her mouth. "But I wasn't angry. I was doing the stupid tide shape."
+"Like the quay," said Suzu. "Like when I hit him." She dragged a wrist across her mouth. "But I didn't want to hit anybody. I was doing the stupid tide shape."
 
 Sasuke had stayed where he stood. His eyes had turned, both of them, the rings out and slow, and he was looking at the slush in the dust round her knees.
 

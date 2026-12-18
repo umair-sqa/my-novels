@@ -70,7 +70,7 @@ Hisame was quiet.
 
 On the land in May, she had watched Suzu come back from Greenreach with ice on her arms that didn't melt.
 
-Rime. She had watched Naruto teach her the breathing on the root ground, and Suzu teach it to her afterwards, on the cold world, in the ice sheds, every evening for four months. Breathe down. Breathe the place in.
+Rime. She had watched Naruto teach her the breathing on the root ground, and Suzu teach it to her afterward, on the cold world, in the ice sheds, every evening for four months. Breathe down. Breathe the place in.
 
 She had felt it come into her each time, the cold of the cold world, and run up her arms in a skin of ice. And each time she had felt something else under it, much bigger, waiting.
 

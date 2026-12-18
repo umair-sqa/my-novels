@@ -150,7 +150,7 @@ Toki came. He moved quickly and lightly across the shelf, and when he stopped be
 
 Toki stared down into the valley. His face went still.
 
-"It's like the Raikage," he said slowly. "When he's angry and he hasn't said anything yet. Like that, but everywhere." He swallowed. "Something's very big."
+"It's like the Raikage," he said slowly. "When his jaw's gone tight and he hasn't said anything yet. Like that, but everywhere." He swallowed. "Something's very big."
 
 "Where?"
 

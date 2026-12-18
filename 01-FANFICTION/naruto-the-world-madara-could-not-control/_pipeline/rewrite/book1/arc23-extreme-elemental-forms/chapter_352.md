@@ -4,7 +4,7 @@
 
 Toki wrote with his left hand now, and his left hand was slow.
 
-He had trained it all autumn. He had sat up at night in his room above the Cloud house at Greenreach copying out old reports from his own files, line after line, until the letters stopped wandering off the rule and started standing up straight.
+He had trained it all autumn. He had sat up at night in his room above the Cloud house in Kōgetsu copying out old reports from his own files, line after line, until the letters stopped wandering off the rule and started standing up straight.
 
 They still leaned. Okabe had noticed. Okabe noticed everything that was written down. He had said nothing about it, only, once, in October, set a better pen on the corner of Toki's desk and gone away again.
 
@@ -28,7 +28,7 @@ Okabe stood up with the gray register in both hands. He didn't open it. He had e
 
 "Forms schools," he said. "As of yesterday evening. Greenreach, the white roots, Ironfall, the Saltglass quay, the yard in Cloud. Five schools. All five full." He turned a page anyway, out of habit.
 
-"Four hundred and twelve students on the rolls. Ninety-one at White rank. Six at Gray. One at Red." He glanced down the table to where Hisame sat with her hands, healed now, folded in her lap. "One Glacier. One Ember Coat. One Storm Crown, which has a long waiting list nobody is on."
+"Four hundred and twelve students on the rolls. Ninety-one at White rank. Six at Black. One at Red." He glanced down the table to where Hisame sat with her hands, healed now, folded in her lap. "One Glacier. One Ember Coat. One Storm Crown, which has a long waiting list nobody is on."
 
 Somebody laughed. It was Kurotsuchi.
 
@@ -122,7 +122,7 @@ His left hand was slow. The letters leaned.
 
 Across the table, Kakashi was watching him.
 
-Toki knew that look. Kakashi had given it to him on the ice shelf at the Long Night road, in September, a short flat glance at his pocket and then away. He had given it again in the corridor outside the infirmary in November. It was a look that came and went before you could answer it and left nothing behind but the fact that it had been there.
+Toki knew that look. Kakashi had given it to him in the ninth bay before the Thunderhead road, in June, a short flat glance at his pocket and then away. He had given it again in the corridor outside the infirmary in November. It was a look that came and went before you could answer it and left nothing behind but the fact that it had been there.
 
 Toki set down his pen. He took his left hand off the table and laid it in his lap, over the pocket.
 
@@ -160,7 +160,7 @@ So he had got up, and dressed, and climbed through the falling snow to the great
 
 The roof was very quiet. The snow lay smooth on the slates, unbroken, a soft gray in the dark.
 
-Below him, Greenreach lay asleep under it, the fields white to the line of the woods, a light here and there in a farmhouse window. Far off to the west he could see the dark bulk of the white roots against the sky, and a single lamp moving on them, a watcher going round.
+Below him, Kōgetsu lay asleep under it, the fields white to the line of the woods, a light here and there in a farmhouse window. Far off to the west he could see the dark bulk of the white roots against the sky, and a single lamp moving on them, a watcher going round.
 
 He sat down on the ridge, hugging his knees, with the chimney at his back.
 

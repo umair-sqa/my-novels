@@ -172,7 +172,7 @@ Hikaru came and sat down beside him while the others righted the frame. She sat 
 
 She gave a short laugh with no breath behind it, and wiped her face with her wet sleeve, and got up and went to help Shōta.
 
-Toki sat and counted what he would have to write tonight. The shelf. The Eel. The crown, twelve spikes and then fourteen. Kakashi's five strikes and his minute. The tail. Yuuto over the edge. A Purple from Cloud flashed across the valley as lightning and was fetched back by Sasuke's eye. Seven lines for the Raikage, in his slow left hand.
+Toki sat and counted what he would have to write tonight. The shelf. The Eel. The crown, twelve spikes and then fourteen. Kakashi's five strikes and his minute. The tail. Yuuto over the edge. Cloud's envoy flashed across the valley as lightning and was fetched back by Sasuke's eye. Seven lines for the Raikage, in his slow left hand.
 
 He knew already which line he would leave out.
 

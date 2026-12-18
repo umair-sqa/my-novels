@@ -40,7 +40,7 @@ Then she had come to the tail taking Yuuto off the edge, and she had stopped.
 
 Her eyes had gone to the window for a while. "I didn't see," she had said. "I was down."
 
-Okabe had written that. He had written it exactly. He had read Toki's report afterwards, copied to the bench as Toki's reports always were, and it said the same, more or less, in a hand that had gone crooked.
+Okabe had written that. He had written it exactly. He had read Toki's report afterward, copied to the bench as Toki's reports always were, and it said the same, more or less, in a hand that had gone crooked.
 
 Two witnesses. The same hole in the same place.
 
@@ -168,7 +168,7 @@ He blotted it, and sat with the brush in his fingers until the lamp began to smo
 
 Then he turned back to the front of the book and sat a while over the empty line under Thunderhead. He left it.
 
-On the twenty-eighth the Council sat again, and read Madara's slate, and chose a third world for the cold. Hisame wanted a second ice store farther out, somewhere the summer would never touch, and the Council wanted a cold station for whatever came after that. Madara's slate had a world on it that was dark for half its year. Under it, in Madara's square hand, two words: *Cold. Quiet.*
+On the twenty-eighth the Council sat again, and read Madara's slate, and chose a third world for the cold. Hisame wanted a second ice store farther out, somewhere the summer would never touch, and the Council wanted a cold station for whatever came after that. Madara's slate had a world on it that was dark for half its year. Under it, in Madara's cramped builder's hand, two words: *Cold. Quiet.*
 
 "Long Night," Shikamaru said, and the room agreed, and Okabe wrote it down.
 

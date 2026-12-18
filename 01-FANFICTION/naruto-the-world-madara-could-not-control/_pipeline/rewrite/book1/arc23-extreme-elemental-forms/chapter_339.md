@@ -48,13 +48,13 @@ Minato stopped walking.
 
 "Sakura knows." He let the hand drop. "There didn't seem to be anything to do with it."
 
-Minato studied the hand a while. Then he studied Kakashi, the plain gray eye and the dark one, the old scar gone faint under the healed lid.
+Minato studied the hand a while. Then he studied Kakashi, the two plain eyes, the old scar gone faint under the healed lid.
 
 "Go and see Naruto," he said.
 
 ---
 
-Naruto put him on the root ground.
+The next morning, early, Naruto put him on the root ground.
 
 East of the yard, the white tree's roots broke the turf in long pale ridges, and Naruto had cleared a square between two of them and laid a reed mat on it. He sat Kakashi down cross-legged with his back straight, pressed two fingers to the nape of his neck until his chin came down.
 
@@ -94,7 +94,7 @@ Naruto laughed out loud, and then clapped a hand over his mouth, because Jūgo w
 
 On the twenty-third Kakashi did the strike shape.
 
-It was the shortest of the five Founding Day shapes, and the one the children liked best, because it ended with a shout. Two steps in, the left hand driving out low, the right hand coming over the top and down. Kakashi had done it in front of the drums every spring for since the first Founding Day with a skin of chakra on and nothing else.
+It was the shortest of the five Founding Day shapes, and the one the children liked best, because it ended with a shout. Two steps in, the left hand driving out low, the right hand coming over the top and down. Kakashi had done it in front of the drums every spring since the first Founding Day with a skin of chakra on and nothing else.
 
 He had never done it with the ground under him.
 

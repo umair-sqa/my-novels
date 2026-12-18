@@ -64,7 +64,7 @@ The Ashen Plain was black.
 
 The grass was black. It stood knee high and stiff, every blade of it charred through, and it crunched under their boots.
 
-It went out to the edge of sight in every direction under a sky the colour of a dying lamp. The sun hung low in the west, red and swollen, and it didn't move all the time they were there. Columns of smoke stood up from the plain at a great distance, very still, very straight.
+It went out to the edge of sight in every direction under a sky the color of a dying lamp. The sun hung low in the west, red and swollen, and it didn't move all the time they were there. Columns of smoke stood up from the plain at a great distance, very still, very straight.
 
 The heat rose through the soles of Shun's boots. It came up off the ground in slow sheets that bent the air, so that the far columns of smoke wavered and the line of the horizon shook.
 

@@ -58,7 +58,7 @@ Sasuke came down the stairs with Hikaru behind him. He wore the plain gray he al
 
 "You're the rope." Sasuke looked up at the ring. "If I go down, Kakashi says when. You and he bring me back. Only when he says."
 
-Madara was sitting on the bench by the wall where he had sat two days before, the stick laid over his knees, the slate beside him on the bench. Nobody had seen him come in. He was watching Sasuke with no expression at all.
+Madara was sitting on the bench by the wall where he had sat the day before, the stick laid over his knees, the slate beside him on the bench. Nobody had seen him come in. He was watching Sasuke with no expression at all.
 
 "You read what I wrote," he said.
 
@@ -84,7 +84,7 @@ Past the shelf, a narrow spine of rock ran out over the valley to a peak no bigg
 
 "Breathing," said Kakashi.
 
-He could see it from the post. Naruto had been at Sasuke for two weeks on the root ground, the two of them sitting cross-legged in the mud at dawn, Naruto saying *slower, slower, you breathe like you're angry at the air*, and Sasuke's jaw working. Sasuke had never once said he was learning it.
+He could see it from the post. Naruto had been at Sasuke for two weeks on the root ground, the two of them sitting cross-legged in the mud at dawn, Naruto saying *slower, slower, you breathe like you want to punch the air*, and Sasuke's jaw working. Sasuke had never once said he was learning it.
 
 He was doing it now. His shoulders had gone still. His chest moved slow and deep and even, and on every breath out, the rain near him bent.
 

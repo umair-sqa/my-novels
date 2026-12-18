@@ -10,7 +10,7 @@ With the road shut, the plain had stopped being a place he could leave. The cold
 
 The Susanoo was the second thing.
 
-He held it close. Ribs first, purple and tight along his own ribs, then the plates over his shoulders, then the helm, which he hated, because it narrowed what the right eye could see. Madara had taught him to wear it this way through the summer, in a dry gully on the dead world, with a stick across the knuckles every time it swelled.
+He held it close. Ribs first, purple and tight along his own ribs, then the plates over his shoulders, then the helm, which he wore as seldom as he could, because it narrowed what the right eye could see. Madara had taught him to wear it this way through the summer, in a dry gully on the dead world, with a stick across the knuckles every time it swelled.
 
 *A giant is a door,* the old man had said. *Everything you are goes out through it and the world walks in. Wear it smaller. Keep the door shut.*
 
@@ -20,7 +20,7 @@ Beside him, Naruto was changing.
 
 ---
 
-He had seen the fox coat a hundred times. He had seen the giant fox, the one that sat on mountains and grinned. This was neither.
+On the broken ice under the stars, Sasuke had seen the fox coat a hundred times. He had seen the giant fox, the one that sat on mountains and grinned. This was neither.
 
 Kurama's chakra came up over Naruto's skin in a skin of its own, orange and gold and very thin.
 
@@ -190,7 +190,7 @@ It went. The knot came loose from the throat and fell into the stone room behind
 
 He lay on his back.
 
-Somewhere off to his right the black water was churning. He heard the long body under it turn, and turn, and then go down. He felt it go. The cold absence sank through the water and through the mile of black under it, slower and slower, until his left eye couldn't follow it any more.
+Somewhere off to his right the black water was churning. He heard the long body under it turn, and turn, and then go down. He felt it go. The cold absence sank through the water and through the mile of black under it, slower and slower, until his left eye couldn't follow it anymore.
 
 The plain went quiet.
 

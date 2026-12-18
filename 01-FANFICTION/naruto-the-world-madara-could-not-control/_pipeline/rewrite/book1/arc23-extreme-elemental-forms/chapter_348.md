@@ -42,7 +42,7 @@ Sasuke lifted his palm to the seal steel. The ring opened on the dark.
 
 The cold arrived before anything else.
 
-It rolled through the ring in a slow white breath that rolled across the floor of the bay and climbed Naruto's legs. His eyes watered. The water froze on his lashes. Behind him Masu said something short and rude and pulled her feet up onto the crate.
+It came through the ring in a slow white breath that rolled across the floor of the bay and climbed Naruto's legs. His eyes watered. The water froze on his lashes. Behind him Masu said something short and rude and pulled her feet up onto the crate.
 
 They went through.
 
@@ -70,7 +70,7 @@ Hisame's crew came through with the first sledge, and the sound of the runners o
 
 ---
 
-They worked.
+Under the hard stars of Long Night, they worked.
 
 That was most of it, for hours. Naruto made forty clones and the forty clones hauled sledges and stacked crates and held the ends of Hisame's ropes, and the crew cut.
 

@@ -4,7 +4,7 @@
 
 ---
 
-The first day, Naruto made her sit.
+At first light on the root ground, the first day, Naruto made her sit.
 
 He chose the place himself. He walked her out past the barley and the fence and the line of moon stones to a patch of low turf by the ford where the ground rose a little, and he kicked off his sandals and stood on it barefoot with his eyes half shut, and moved two steps left, and stood again.
 
@@ -40,7 +40,7 @@ She lay awake that night in the loft over the bench-house with her eyes open and
 
 ---
 
-The second day was the same, until the middle of the afternoon.
+The second day was the same, out on the root ground under a mild green sky, until the middle of the afternoon.
 
 She was sitting with her eyes shut, as he had told her to, letting the breath come and go on its own, and she had stopped counting it a while ago. The turf was warm now from the sun. A beetle was walking over her left foot. She let it walk.
 
@@ -150,7 +150,7 @@ Suzu was still looking at her feet. The color had come back into them. They were
 
 ---
 
-She was in bed for three days.
+She was in bed for three days, in the bench-house loft at Greenreach, with the window open on the wet fields.
 
 It wasn't the toes. Tane came up to the loft every morning and checked them and said they were fine. It was everything else. She couldn't get warm. She lay under two blankets and Hibiki's spare coat and shook, and when she slept she dreamed of the cell, and woke with frost up to her shoulders and the blankets stiff with it.
 

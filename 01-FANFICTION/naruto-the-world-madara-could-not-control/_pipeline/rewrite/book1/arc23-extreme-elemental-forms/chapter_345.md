@@ -44,7 +44,7 @@ It went past her wrists.
 
 On Founding Day every year, the drill yard danced.
 
-It was a thing Kakashi had made up the first spring, to get the children to practice chakra movement without knowing they were practicing. Five dances, one for each nature. Water was the tide, side to side, slow. Lightning was the strike, sharp and broken, with a shout at the end that the little ones liked best. Wind was the turn. Earth was the stamp.
+It was a thing Sasuke had made up the first spring, to get the children to practice chakra movement without knowing they were practicing. Five dances, one for each nature. Water was the tide, side to side, slow. Lightning was the strike, sharp and broken, with a shout at the end that the little ones liked best. Wind was the turn. Earth was the stamp.
 
 Fire was the hardest. It went up. Every movement in it rose from the feet and went up through the body and out through the hands, again and again, a flame climbing a wick.
 

@@ -104,7 +104,7 @@ Naruto's eyes went vague for a moment. He was listening to the inside of himself
 
 On the third day Sasuke tried to open his left eye.
 
-She wasn't there. She had gone up the hill to see Hisame's hands, which were coming back, the blue going out of them into a hot angry red. Ryota came running up the path after her with both hands raised, red to the wrists.
+She wasn't there. She had gone up the hill to see Hisame's hands, which were coming back, the blue going out of them into a hot raw red. Ryota came running up the path after her with both hands raised, red to the wrists.
 
 When she got back into the long room Sasuke was sitting on the edge of his cot with the bandage pulled down round his neck and both palms pressed hard over his eyes. Blood was coming out between his fingers.
 
@@ -186,7 +186,7 @@ Madara came down the hill on the tenth day.
 
 It was a cold bright morning, the frost white in the shade of the infirmary eaves. Sakura saw him from the window. He came down the path from the Gate Hall.
 
-He walked at his own pace, which was slow, with the long stick in his right hand and the slate hanging at his hip on its cord. He stopped twice to rest. Each time he stood a while over the white fields of Greenreach with his face turned to them.
+He walked at his own pace, which was slow, with the long stick in his right hand and the slate hanging at his hip on its cord. He stopped twice to rest. Each time he stood a while over the white fields below the hill with his face turned to them.
 
 At the door he stopped on the sill and came no further.
 
@@ -206,7 +206,7 @@ Madara's eyes moved to her and stayed for a moment. His face did nothing.
 
 "Where?"
 
-"On the old man who gave the boy his gift. At the very end." The ringed eyes were quite calm.
+"On the old man who gave the boy his gift. At the very end." He held her gaze and did not blink.
 
 Sakura stood aside.
 
