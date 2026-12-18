@@ -4,212 +4,260 @@
 
 Sasuke woke in a box.
 
-It was dark and it swayed. Something padded pressed against his cheek. The air smelled of lacquer and old incense, and somewhere outside, close, men were breathing hard and walking in step.
+It was dark and it swayed. Something padded pressed against his cheek. The air smelled of lacquer and stale incense, and outside, close by, men breathed hard and walked in step.
 
-He was on his feet before he was awake. His head cracked into a low ceiling. His hand found a wall, smooth and curved, and then a seam, and he hit the seam with the heel of his palm.
+He got to his feet before his eyes cleared. His head cracked against a low ceiling. His hand found a smooth curved wall, traced along a seam, and drove the heel of his palm into it.
 
 The door burst outward.
 
-Light. Gray sky. Ash under it, miles of it, and four startled chūnin under the poles of a black palanquin, which lurched, tipped, and dropped one corner into the dirt.
+Light flooded in. Gray sky stretched over miles of ash. Four chūnin jerked under the poles of a black palanquin, which tipped hard and dropped one lacquered corner into the dirt.
 
-Sasuke went out through the door and landed in a crouch with his hand on a sword that wasn't there.
+Sasuke came through the doorway into a crouch, right hand grabbing for a sword that wasn't at his hip.
 
-"Whoa! Whoa, hey, it's okay!" Naruto came jogging around from the far side, both hands up. He had a rice ball in one of them. "It's just a ride! You're fine. You're okay. Nobody's taking you anywhere."
+"Whoa! Hey, easy!" Naruto jogged around from the far side with both hands raised, one gripping a rice ball. "It's just a ride! You're fine. Nobody's hauling you anywhere."
 
-Sasuke stared at the box. Black lacquer. Gold trim. The Leaf crest painted on the door he had just broken.
+Sasuke stared at the broken box. Black lacquer. Gold trim. The Leaf crest split clean across the door lying in the ash.
 
-"Somebody," he said, "put me in that."
+"Somebody," Sasuke said, "put me in that."
 
-"Yeah, okay, but in fairness you were asleep."
+"Yeah, well, in fairness you were asleep."
 
-"For how long?"
+"How long?"
 
-Naruto made a face. "Two days. Ish. You fell over right after he left. Sakura said your body just quit and it was going to stay quit until it felt like coming back." He held out the rice ball. "You hungry?"
+Naruto pulled a face. "Two days. Ish. You dropped right after he walked off. Sakura said your body quit and wasn't starting back up until it felt like it." He held out the rice ball. "Hungry?"
 
-Sasuke looked at the rice ball. Then at the four chūnin, who were all very carefully looking somewhere else. Then at the thin man in a gray coat climbing out of a second, smaller palanquin behind the first.
+Sasuke eyed the rice ball. Then the four chūnin, who studied the horizon with rigid jaws. Then a thin man in a gray coat climbing out of a smaller palanquin behind the first.
 
 He took the rice ball.
 
-It was cold and squashed flat on one side. He ate it in four bites, standing in the ash, and nothing in his life had ever tasted better. His face stayed exactly as it was.
+It was cold and flattened on one side. He ate it in four bites, standing in the ash, and swallowed dry. His face stayed flat the whole time.
 
-Naruto watched him eat with enormous satisfaction, the way you'd watch a stray cat finally come to the bowl.
+Naruto watched him eat, rocking back on his heels with a grin that stretched ear to ear.
 
-"Where's everyone?" Sasuke asked.
+"Where's everyone?" Sasuke said.
 
-"Everywhere." Naruto waved his arm at the field. "Kage are in the big tent yelling. Sakura's doing medical stuff. Granny Tsunade's doing louder medical stuff. Half the Sand's gone home already." His arm came down. "Nobody's seen him since he walked off."
+"All over." Naruto waved across the plain. "Kage are in the big tent yelling. Sakura's running the medical line. Granny Tsunade's yelling louder over there. Half of Sand marched out before dawn." His arm dropped. "Nobody's seen him since he left."
 
-Sasuke had no need to ask who.
+Sasuke needed no name.
 
-He turned and looked toward the grove. It stood where they had left it, green and impossible in the middle of all that gray, the young trees taller than yesterday. Nobody was walking near it. A wide ring of bare ash had opened around its edge, the same way the crowd had opened around Madara.
+He turned toward the grove. It stood where they had left it, green in the middle of the gray plain, saplings taller than the morning before. Nobody stepped near the trunks. A wide ring of bare ash curved around its edge, the same gap crowds had left around Madara.
 
-"People leave food there," Naruto said. "At the edge. Nobody's sure why. It's just a thing they started doing."
-
----
-
-The thin man was not an elder. He was plainly the kind of man the elders used whenever they needed to be somewhere without the bother of leaving their chairs. He carried a scroll case under one arm and bowed exactly as deeply as he had been told to.
-
-"Uchiha Sasuke," he said. "The council of Konoha sends its greetings, its relief at your recovery, and an offer. I was to read it on our arrival. Since we have, in a sense, arrived..."
-
-He read it standing in the ash.
-
-Konoha would rebuild the Uchiha district inside its walls and pay for all of it. Every house, the shrine, the old police building. Sasuke would be paid a stipend fit for the head of a founding clan. He would have an honor guard of four jōnin, day and night, for his safety.
-
-Naruto's face lit up at the houses. Around the four jōnin, the light went out of it.
-
-"Last," the secretary read, "the council will keep a confidential record of the condition of Uchiha Sasuke's eyes, held by the Hyūga, for his protection and that of any children he may have."
-
-He rolled the scroll shut.
-
-"No," Sasuke said.
-
-The secretary did not blink. He had clearly been warned. "The council expected some hesitation. It asks what you would prefer."
-
-"I'd prefer to know what Madara said to the Kage."
-
-That landed. The man's eyes went to the four chūnin, who were suddenly fascinated by a cloud. "That," he said, "is a matter for the full alliance. It will be read tomorrow."
-
-"Read."
-
-"His terms. They were written down." The secretary tucked the case under his arm. "I'm not permitted to say more."
-
-"Then you can go."
-
-The man bowed again, a little less deeply, and went.
-
-Naruto waited until the palanquins were moving off over the ash, swaying and empty. Then he said, quietly, "They've been asking me too. What he said. I keep telling them I was healing a guy."
-
-"Is he alive?"
-
-Naruto knew who he meant. "Yeah. Kakashi-sensei's sitting with him. There's guards on the tent now. Lots." He scuffed the ash. "His eye's still doing the thing. The ring. It's going really slow."
+"People leave food along the dirt," Naruto said. "By the outside line. Nobody knows why. Just started doing it."
 
 ---
 
-The medical line ran along the flattest ground near the grove, which was still not very flat.
+The thin man in gray was no elder. He was the sort of messenger elders sent whenever they had no wish to leave their chairs. A black scroll case sat under one arm, and he bowed to the exact inch someone had trained him to.
 
-Sakura walked it all day, up one side and down the other. She had a way of moving people that left no room for argument, one hand on a shoulder, one short word, and they went.
+"Uchiha Sasuke," the man said. "Konoha's council sends greetings and its good wishes on your recovery. It asked me to read its offer on arrival. Since the door is already open..."
 
-She saw Sasuke coming and her whole face changed. Then she went back to the stretcher in front of her.
+He untied the cord standing in the ash.
 
-"You're up," she said, without looking round. "Good. Hold her hand."
+"Konoha will rebuild the Uchiha district inside its walls, every roof, the shrine, and the old police hall," he said. "A founding-clan stipend. Four jōnin at your gate, day and night, for your safety."
 
-Before he could ask whose, a small, hot, bandaged hand was pushed into his.
+Naruto's face opened wide at the mention of the houses. When the man named four jōnin, the grin slipped right off his mouth.
 
-It belonged to a girl of ten or eleven, from Grass by her clothes, with a burned left hand and a stare like a closed door. Sakura nodded once at the two of them and moved on.
+"Last," the secretary said. "The council will keep a confidential record of the condition of Uchiha Sasuke's eyes, held by the Hyūga, for his protection and that of any children he may have."
 
-The girl studied him from his boots to his hair.
+Sasuke crossed three paces of ash before the cord settled.
 
-"You're the one who fought him," she said. "The man with the white hair."
+The man flinched back half a step, boots skidding in loose grit. Sasuke's hand slammed shut over the wooden rod at the top of the open scroll and jerked the clerk forward an inch, while hot pressure flared behind Sasuke's lids. Pale rings flickered once across both dark eyes before he blinked them black again.
+
+The four chūnin froze under the empty poles. Nobody moved a finger toward a pouch.
+
+"No," Sasuke said. His voice stayed tight against the man's collar.
+
+The clerk swallowed hard, eyes darting toward the broken lacquer door behind Sasuke's knee. "The council expected hesitation," he said. "It asks what you prefer."
+
+"I prefer knowing what Madara said to the Kage."
+
+The clerk's gaze flicked sideways to the four chūnin, who found sudden interest in a high bank of clouds. "Alliance business," he said. "Read tomorrow."
+
+"Read what?"
+
+"His terms. Put down in writing." He tugged gently at the wooden rod, and Sasuke let go, shoving the rod back against the clerk's chest. "I'm not permitted to say more."
+
+"Then turn your box around and go," Sasuke said.
+
+The secretary slid the scroll back into its tube, bowed half an inch shallower, and handed a sealed copy case straight to Naruto. "The council ordered a copy left regardless," he said, then climbed back inside the smaller palanquin.
+
+The four chūnin hoisted the empty black box with its broken panel and plodded off across the ash.
+
+Naruto waited until the lacquered roofs shrank small between the cook fires. He slapped the leather cap of the copy case against his thigh.
+
+"They've been asking me too," Naruto said. "What Madara told them. I keep saying I was busy keeping a guy alive."
+
+"Is he breathing?"
+
+Naruto knew who he meant. "Yeah. Kakashi-sensei's sitting beside his cot. Lots of guards outside the tent now." He scuffed a boot heel through the gray dirt. "His eye's still doing the thing. The ring. Moving real slow."
+
+Sasuke turned straight toward the medical line. His ribs still tugged under the cloth whenever he stepped wide.
+
+"Hey," Naruto said, cutting across his path with the case held out. "Wait a second."
+
+"Move."
+
+"Forget the Hyūga line," Naruto said. "Forget the four guards too. Granny's right over there in the tent, dattebayo. We walk in, throw this scroll across her table, and make her cross both lines out right now."
+
+Sasuke angled left around him. Naruto stepped sideways into his lane again, waving his free palm.
+
+"Come home with me," Naruto said, loud enough that a passing wagon driver glanced back. "Our street's still standing. You walk through the main gate on your own feet, straight past anybody who tries pulling rank. We rebuild the whole village side by side."
+
+Sasuke stopped dead. His eyes fixed on Naruto's dusty boots, then climbed to the open hand reaching for his sleeve.
+
+"You think a village changes because you shout at the front desk?" Sasuke said.
+
+"I shout until they move!" Naruto tapped his own chest twice with his thumb, then jabbed a finger toward the broken crest still lying behind them. "If you sit out here in the ash, those old men keep writing papers about your eyes with the shutters shut. Come inside the gate and help me pull the rotten boards out."
+
+Sasuke knocked Naruto's reaching wrist aside. His jaw tightened until a hard ridge showed below his ear.
+
+"They loaded me into a black box while I was knocked out," Sasuke said. "Wrote a night watch onto my porch before I could stand up. After the massacre they handed me an empty hall and fed me whatever kept me quiet."
+
+He leaned in an inch, voice flat and hot. "I'm done getting handed from one room to another. Tell your council I keep my own eyes."
+
+Naruto's hand dropped to his side. His mouth stayed open a breath, then clamped shut. His gaze slid to the gold crest cracked down the center in the ash.
+
+He said nothing else. When Sasuke started walking again, Naruto jogged two steps to fall in beside him anyway, tucking the scroll case tight beneath his arm.
+
+---
+
+The medical line stretched along the flattest strip near the grove, though roots and stones still broke every lane.
+
+Sakura had worked straight down the row since dawn, dust streaking her forehead and dried blood stiff on her cuffs. She had a brisk way of shifting men across stretchers, one palm pressed to a shoulder, one short order, and they obeyed.
+
+Her head lifted as Sasuke walked up. For half a heartbeat her whole face brightened, her lips parting. Then her chin dipped back to the stretcher beside her knees.
+
+"You're up," she said, keeping her eyes on the gauze. "Good. Hold her hand."
+
+Before Sasuke could ask whose, a small, hot, bandaged fist landed squarely inside his left palm.
+
+It belonged to a girl of ten or eleven in torn Grass cloth, her left hand wrapped thick over a fresh burn. Her dark stare was shut flat against him, hard as a barred door. Sakura nodded once at the pair and moved three cots on.
+
+Sasuke dropped to a knee in the ash so his eyes sat level with hers. He kept his gaze dark and steady and made sure his fingers sat loose around her unburned knuckles.
+
+"You're the one who fought him," the girl said. "The man with white hair."
 
 "Yes."
 
 "Did you win?"
 
-Sasuke thought about it. Naruto, a few steps behind him, became very interested in a tent pole.
+Three steps behind Sasuke's shoulder, Naruto suddenly stood very close to a guy line, examining its knot.
+
+The kind answer was ready on his tongue. Tell her it was a draw. Tell her the war was over and everything would hold from here on. Itachi had stood over him once, feeding him clean stories until the floor rotted underneath them.
 
 "No," Sasuke said.
 
-The girl seemed to respect that. Then she started on her list. A mother. A grandfather. Two older brothers. An aunt with bees. Her village in Grass had been taken twice since spring, once by each side, and now belonged to nobody.
+The girl's bandaged hand stayed put inside his palm. Her chin lifted a notch as she studied his mouth, then his boots, then his black hair.
 
-"Have you seen any of them?"
+Then she started through her list. A mother. A grandfather. Two older brothers. An aunt who kept bees. Her Grass village had changed hands twice since spring and now belonged to nobody.
+
+"Have you seen any of them?" she said.
 
 "No."
 
-"The Leaf ladies keep saying Grass people go to a camp in Fire." She frowned at her bandage. "I'm not from Fire, though."
+"The Leaf women keep saying Grass folks go to a camp in Fire." She frowned down at the stained linen over her palm. "I'm not from Fire, though."
 
-He asked her name.
+Sasuke's thumb brushed the dry edge of tape around her wrist. He stopped there, nowhere near her forehead.
 
-"Hibiki," she told him, chin up.
+"What's your name?" he said.
 
-"Hibiki." He said it back so she'd know he had it.
+"Hibiki."
 
-Sakura came back for her a little later. Hibiki went without a backward glance, still reciting names to the next adult she passed. Sakura glanced at Sasuke's empty hand, and at the scroll case Naruto had stuffed under his own arm for him.
+"Hibiki." He said it back so she'd know he had it. "If anybody tries putting you on a cart for a Fire camp, tell them you don't belong there. Nobody ships you off where you never asked to go."
 
-"What did Konoha want?"
+Her brow flattened half an inch. Slowly she nodded once, eyes dropping back to her tape.
 
-"To give me a house," Sasuke said. "With a guard on it. And a ledger for my eyes."
+Sakura came back a few minutes later. Hibiki slid her fingers out of Sasuke's grip and walked off beside the medic, already reciting her list to the next adult she passed.
 
-Her mouth flattened into a hard line. She'd grown up in that village. She knew what a guard on a door was for.
+Sakura glanced down at Sasuke's empty hand, then at the scroll case jutting from under Naruto's elbow. "What did Konoha offer?"
 
-"And who sends a box for her?" she said, and went back to work.
+"A house," Sasuke said, pushing upright. "Four guards on the door. A ledger for my eyes."
 
-Sasuke stood there a moment longer in the noise of the line. A Mist ninja was swearing at a splint. Two Cloud medics were arguing over the last roll of clean bandage. Somewhere a Leaf genin was handing out water, one cup at a time, with both hands, like each cup was precious.
+Her mouth flattened into one pale line. She had grown up behind those walls, and she knew what a guard on a porch meant.
 
-Hibiki's voice had already faded into the rest of it.
+"And who sends a box for her?" Sakura said, turning back to the next stretcher.
 
----
+Sasuke lingered on the strip a moment longer. A Mist fighter swore loudly at a crooked splint. Two Cloud medics argued over the last roll of gauze. Down the lane, a Leaf genin walked stretcher to stretcher handing out water cups with both palms, careful not to spill a drop.
 
-That afternoon, an Iwa team found an Akatsuki cellar two hours north of the field. Kakashi asked for Sasuke by name.
-
-The door was a boulder. Behind it, stairs went down into cold. At the bottom was a long room lined with shelves, and on the shelves stood rows of glass jars.
-
-Naruto stopped in the doorway. Somebody had warned him. It didn't help.
-
-Every jar was sealed. Every jar had a paper label in a small, neat hand. Inside every one was a pair of eyes, floating. Nearly all of them were red.
-
-Sasuke walked the rows without touching anything.
-
-He read every label. Some had names. Most had only numbers. He read the numbers too, at exactly the same pace as the names, and he didn't stop until he reached the far wall.
-
-Naruto watched his face the whole way. It gave him nothing. Only the hand at Sasuke's side had closed, slowly, into a fist, and stayed closed.
-
-At the back stood a desk that someone had cleared in a hurry. Sasuke went through the dumped drawers with one finger. Supply lists. Dates. Then a single sheet, two columns of code words in that same small hand, each one dated. Sasuke's eyes went down them once.
-
-The Orchard. Lantern. Shiohama. Sixth Well. Others below, and more dates.
-
-Beside a few of them, in the same neat hand as the labels, someone had made a small tick mark.
-
-He folded the page in half, and in half again, and slid it inside his shirt.
-
-From three rows away, without turning round, Kakashi said, "Sakura. Copy down every label, please. Every number."
-
-"Already doing it."
-
-"Thank you." Kakashi tipped his head at a shelf, studying it as though nothing else in the room existed. "I'm going to be very busy with this shelf for a while. I won't notice a thing."
-
-Naruto's gaze went to the jars, then down to the scroll case under his arm. The Hyūga record. The guard on the door.
-
-Sasuke watched him work it out alone. It took a while. When Naruto finally got there, his whole face went still, and he set the scroll case down on the desk as if it had gone hot.
+Hibiki's voice had already vanished into the noise.
 
 ---
 
-That night Sasuke sat at the edge of the grove, where the green grass stopped and the ash began.
+In midafternoon, an Iwa scout team uncovered an Akatsuki cellar two hours north of the plain. Kakashi sent a runner asking for Sasuke by name.
 
-Behind him the young trees whispered. Out in the ash, the camp glowed with a hundred cook fires, and the noise of it carried: arguments, laughter, somebody crying, somebody else singing badly. Beyond it all, at the far end of the field, the dead Tree stood up against the stars, black and enormous and already beginning to crack.
+A broad boulder closed the entrance. Past it, damp stone stairs dropped down into winter cold. At the foot stretched a long room lined wall to wall with timber racks, every shelf packed tight with glass jars.
 
-The moon came up white.
+Naruto stopped hard on the bottom step. Someone upstairs had warned him; it did no good. His breath caught sharp behind his teeth, and both heels froze on the stone.
 
-Naruto came and dropped down beside him with a grunt. He held up his right hand to the moonlight. The sun mark in his palm looked a little paler than it had on the field.
+Every jar stood sealed. Every jar wore a neat paper strip inked in a small, tight hand. Inside each floated a pair of eyes. Nearly every pair was red.
 
-"It's fading," he said.
+Sasuke walked down the rows without touching glass.
 
-Sasuke opened his left hand. The crescent was still there. Fainter at the edges.
+He read every strip along the left rack. Some carried clan names; more carried plain numbers. He read each number at the same pace he read each name, stopping only when the brick wall met his toes.
 
-"Karin says months," Naruto went on. "Maybe a year if we're careful. Less if we're not." He grinned. "So we're probably going to have less."
+Behind him, Naruto watched his profile across the aisle. Sasuke's face gave nothing at all. Only his left hand closed slowly along his trouser seam until every knuckle turned white.
 
-Sasuke closed his hand again.
+Against the back wall stood a wide writing desk, swept half empty in a rush. Sasuke poked through the dumped drawers with one forefinger. Supply sheets. Columns of dates.
 
-Footsteps came over the grass. Light ones, even. Sand hissed softly along the ground beside them.
+Near the bottom lay one folded sheet carrying two neat lists of names and dates, in that same crisp hand. Sasuke ran his eyes down the columns once.
 
-Gaara stopped a few paces away. He looked very young in the moonlight, and very tired, and the gourd on his back had a long crack down one side that someone had bound with cloth.
+*The Orchard. Lantern. Shiohama. Sixth Well.* More names below, more dates inked beside them. Next to several lines stood small tick marks in black ink.
 
-"Kazekage," Naruto said, scrambling up. "Hey! Gaara!"
+He folded the page in half, folded it again, and tucked it flat inside his shirt against his ribs.
 
-"Naruto." Gaara's eyes moved to Sasuke and stayed there. "I came to tell you before the others do."
+Three rows away, Kakashi stood with both plain dark eyes on the upper jars, hands loose in his vest pockets. "Sakura," he said without turning his head. "Copy every label, please. Every number."
 
-Sasuke didn't get up.
+"Already on it," Sakura said, charcoal scratching fast against her slate.
 
-"Tomorrow," Gaara said, "the alliance reads Madara's terms. They're short. Most of them are about the beasts and the moon. One of them is about land."
+"Thank you." Kakashi tilted his chin slightly higher, examining a dust mark on the rack. "I'm going to stay very busy studying this top shelf for a while. I won't notice a thing."
 
-"Whose land?"
+Naruto's gaze traveled down the glinting rows of red, stopped on a jar marked with three numerals, then dropped to the scroll case clamped under his own arm. The Hyūga record. The four guards on the door.
 
-"Nobody's, now. Fire and Rivers will cede it. He asked for it by name." Gaara paused, and the sand at his feet went very still. "And he named the person who will hold it."
+Sasuke stood by the desk and waited while Naruto put it together. It took several breaths. When Naruto finally did, the color drained out around his mouth. He set the scroll case down flat on the edge of the desk, pulled his fingers off the leather fast, and wiped his palm hard across his thigh.
 
-Naruto turned and stared down at Sasuke.
+Neither of them spoke on the climb back up into the daylight.
 
-Sasuke was already on his feet. He didn't remember standing up. His ribs gave one sharp pull, and he ignored it.
+---
 
-"Where," he said.
+Night dropped cold across the plain. Sasuke sat where the grove's green blades met the dead gray ash.
 
-Gaara looked past them both, south, toward the dark line of hills.
+Behind his shoulder, young branches shifted in the wind. Out across the flats burned a hundred cook fires, noise carrying sharp over the dirt: arguments, loud laughs, someone weeping low, somebody else singing three notes off key. Far off at the northern edge rose the dead Tree, black against thick stars, deep cracks splitting up its bark.
+
+The moon climbed pale and white.
+
+Naruto walked over and dropped onto the grass beside him, blowing a breath straight up into the dark. He lifted his right palm toward the moonlight. The pale sun mark looked softer around the edges than it had at dawn.
+
+"It's fading," Naruto said.
+
+Sasuke opened his left hand. The crescent still sat there, dimmed along both horns.
+
+"Karin says months," Naruto said. "Maybe a year if we stay out of trouble. Less if we don't." A crooked grin tugged at one side of his mouth, quieter than at noon. "So we'll get less."
+
+He scratched one ankle through his sock, eyes dropping to Sasuke's clenched hand. "Those jars back there," Naruto said. "Shouldn't have pushed the main gate on you before we saw inside."
+
+Sasuke closed his fingers over the fading mark. "Konoha's not the only place with cellars," he said. "And I'm still not letting anyone hang my name on their fence."
+
+Light, even steps crossed the grass behind them. Sand hissed dry across the stones.
+
+Gaara halted three paces out, his shadow falling neat along the edge of the trees. Moon glare dug dark hollows under his eyes, and a long crack bound in gray cloth ran straight down one side of his gourd.
+
+"Kazekage," Naruto said, scrambling upright. "Hey! Gaara!"
+
+"Naruto." Gaara's eyes moved to Sasuke and stayed there. "I came to tell you ahead of the others."
+
+Sasuke stayed seated in the grass.
+
+"Tomorrow," Gaara said, "the alliance reads Madara's terms. Short page. Most lines settle the beasts and the moon. One line settles land."
+
+"Whose land?" Sasuke said.
+
+"Nobody's, now. Fire and Rivers will cede it. He asked for it by name." Around Gaara's sandals, every drifting grain stopped dead. "And he named the man who holds it."
+
+Naruto swung round and stared down at Sasuke.
+
+Sasuke was on his feet before he knew he'd moved. His fresh-knit ribs pulled sharp across his left side; he ignored the sting and set his jaw square.
+
+"Where," Sasuke said.
+
+Gaara turned his gaze past both of them, south toward the dark ridge along the horizon.
 
 "The Valley of the End."
