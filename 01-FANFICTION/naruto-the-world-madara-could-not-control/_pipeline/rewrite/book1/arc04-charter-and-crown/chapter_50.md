@@ -2,196 +2,218 @@
 
 *Late April. The Iron pass, then the field below Kōgetsu.*
 
-Naruto ran for two days without stopping to sleep.
+Naruto ran for two full days without shutting his eyes to sleep.
 
-He came down off the Iron pass in sage mode, with the toad's orange smudged round his eyes and the whole mountain humming under his feet, and he held it until the snow turned to slush and the slush turned to mud. Then he ate four rice balls standing up in a waystation yard, drank a bucket of water, and took it up again.
+Down the north switchbacks of the Iron pass, sleet stung his cheeks while sage mode burned open behind his lids. Orange pigment ringed both eyes. The whole stone ridge hummed steady up through his soles, and he dragged mountain air straight into his ribs until snow turned to gray slush and slush broke into spring mud.
 
-He could feel them long before he could see them. A hundred people bunched tight on one side, hot and ragged, breath held too long. Sixty on the other, cooler, packed close as fists. And between them, nothing. A wide cold gap in the world, like a held breath.
+At a wooden waystation below the timberline, he shoved four salted rice balls into his mouth standing beside the horse trough. Cold water ran down his chin from the bucket. He dragged his wet sleeve across his face and pulled sage mode back on before his knees quit shaking.
 
-He topped the last ridge on the second evening, just as the light was going.
+Past noon on day two, his body started charging him for the pace.
 
-The field lay below him, white and flat, a mile past the border stone on the Rivers side. Kurogane's company stood across the eastern half in two long ranks. Red banners with the Uchiha fan hung limp from poles at either end, and the new steel caught the last of the sun all down the line, so bright that it hurt.
+His lower lip split down the middle, tasting bright of salt and copper. Gray hollows pooled under the orange bands round his eyes. Every pull of cold air scraped dry down his throat, and windburn peeled small white flakes off both cheeks above his whisker marks.
 
-Hōjō's sixty stood in the west in a tight gray block. They hadn't drawn yet. Every hand was resting on a hilt.
+He felt the two sides two ridges before a single pole showed above the pines.
 
-A late snow had come down over these hills two nights before. Between the two companies, about three hundred yards of it lay untouched. Nobody had put a foot in it.
+A hundred hot, jagged shapes stood packed along the east rim, pulses hammering high behind held breath. Sixty cooler shapes squared off to the west, tightly bunched against the slope. Between them lay only cold wind and open ground waiting for someone to blink.
 
-Naruto went down the slope at a walk. He crossed the line of the Grass flank without looking at anybody, walked out into the empty snow, and stopped in the middle of it.
+Low yellow sun stretched across the valleys when Naruto cleared the final ridge.
 
-Both sides saw him at once. He felt it in sage mode as a shift, two hundred and sixty people turning their heads together. On the Cloud side a hand came off a hilt, then settled on it again. Along the Grass ranks his name went down the line in a mutter, passed from mouth to mouth.
+The field lay flat below him, snow-crusted and mud-rimmed, a mile past the border stone on the Rivers side. Kurogane's company spanned the eastern half in two long ranks. Red cloth carrying the black Uchiha fan hung limp on poles at both ends, while fresh steel threw hard glints back off the dying light.
 
-"Hey," Naruto called.
+Westward, Hōjō's sixty formed one tight gray block. No blade had cleared leather yet. Every thumb rested flat on a guard.
 
-He kept his voice low. The field was so quiet that it carried anyway.
+Late snow had fallen two nights back, leaving roughly three hundred yards of pale crust spread blank between the lines. The middle held no boot prints at all.
 
-"I just came from Iron. They're still talking up there. Sasuke's at the table, and so is your Darui." He turned in place, so both lines could see him. "Everybody stays where they are till the talking's done. I'm only asking for that."
+Naruto wiped his wrist across his split lip, leaving a red smear across the cuff. Inside his coat, stiff paper dug against his ribs: the five-seal envoy letter, Minato's red stamp sitting first at the top. Even his father's seal had failed to keep Tsuneo's desk clean or hold Koharu off Kōgetsu's road.
 
-A big man came forward from the Grass front rank, walked ten paces, and stopped.
+On the frozen roof at Iron, Sasuke had told him ink only held when muscle refused to blink behind it. Naruto flexed his stiff fingers once. Two days of slush sat heavy in his calves, his chest scraped raw, and tonight he was all the muscle this field had.
 
-Kurogane looked older than he had on Founding Day. The gray hadn't left his face since the barrier. But his shoulders were square, and he held his sword sheathed at his hip with his hand nowhere near it.
+He went down the slope at a walk, shoulders level so neither side caught the tremor running through his knees. He crossed past the Grass flank without stopping at any face, stepped out onto the blank crust, and halted near the center.
 
-"Envoy," he said. "We haven't come to fight. We've come to hold the road."
+Both sides turned together. Through sage mode, Naruto felt a hundred and sixty heads pivot in one sweep across the snow. On the Cloud side, a front-row hand lifted clear of a hilt and dropped straight back. Along the Grass ranks, his name passed mouth to mouth, low and uneven.
 
-"I know what you came for."
+"Hey," Naruto said.
 
-"So you know Cloud won't be holding it for us." Kurogane jerked his chin across the field. "Sixty of them, a stone's throw from our wells. And the founder sits in the snow at Iron writing away the one wall that kept six hundred of our people alive." His voice stayed level. "Someone has to stand between."
+He kept his voice down. Across silent crust, the word carried clean to the rear poles.
 
-"Yeah," Naruto said. "Me. I'm standing between. You can go home."
+"I just walked off the Iron pass," he said. "They're still talking inside Mifune's hall. Sasuke's at the table, and so is Darui."
 
-Kurogane's jaw worked.
+He turned slowly on his heel, showing both lines the blood on his lip and the sweat drying cold at his collar. "Nobody steps onto this snow till the talking stops. That's the whole ask."
 
-"You're one man."
+A broad man stepped out from the front Grass rank, walked ten paces over the crust, and stopped.
 
-"I'm a lot of men, actually," said Naruto. "That's sort of my whole thing."
+Kurogane looked older than he had on Founding Day. Gray hollows still sat beneath his cheekbones from the meadow barrier. Still, his back held straight, sword sheathed at his hip, both hands well clear of the wrap.
 
-Somebody in the Grass line laughed, too high, and was hushed.
+Kurogane squinted across the gap at Naruto's face. His brow shifted when he caught the cracked lip, the dark skin under the orange eye bands, and the small red bead clinging below Naruto's left nostril.
 
-Across the field, Captain Hōjō hadn't moved. He stood at the front of his block with his feet planted and his eyes on Kurogane, and Naruto could feel his chakra in sage mode, tight and cold, wound like a spring.
+"You ran straight from Iron," Kurogane said. "You're bleeding, envoy. We didn't march here to fight. We came to hold the road."
+
+"I know what you came for," Naruto said.
+
+"Then you know Cloud won't keep it open for us." Kurogane tipped his chin west toward the gray block. "Sixty soldiers sitting a stone's throw from our wells. Meanwhile the founder sits up in the snow trading away the one wall that kept six hundred people breathing."
+
+"He isn't trading you away," Naruto said. Wind hit his dry throat and caught half a cough. "Turn them round."
+
+"Someone has to stand between them and our tents," Kurogane said.
+
+"Yeah," Naruto said, planting both mud-soaked boots wide. "Me. I'm standing between, dattebayo. Go home."
+
+Kurogane's jaw shifted sideways. "You're one man."
+
+"I'm a lot of men, actually," Naruto said. "Kind of my whole thing."
+
+Far back along the second Grass rank, someone let out one high laugh before a neighbor jabbed an elbow into his ribs and shut him up.
+
+Across the crust, Captain Hōjō stayed motionless at the corner of the gray block, heels set, eyes fixed straight on Kurogane's palms. In sage mode, Naruto felt Hōjō's chakra pulled tight across his chest, ready to snap the instant steel showed.
 
 Kurogane opened his mouth to answer.
 
-The scrub on the Grass flank exploded with movement.
+Behind a tangle of black thorn scrub on the Grass flank, white cloth burst upward from the snow.
 
 ---
 
-The field below Kōgetsu was half snow and half black mud that afternoon, and the light had already started to go yellow.
+Two men surged up to their knees in the dip Naruto had missed, hiding beneath white canvas since before dawn. They threw together in one smooth swing, low and flat across the crust. Twelve paper tags streamed gray smoke straight toward Hōjō's front rank.
 
-The throwers had hidden in a dip Naruto had missed, behind a stand of thorn, where two men must have lain since before dawn under a white sheet. They came up to their knees and threw in one smooth motion, hard and low and flat. Twelve tags streamed smoke over the snow, all of them flying at Hōjō's block.
+They flew straight off the Grass flank, from the exact line where Kurogane's hundred stood.
 
-From the Grass flank. From exactly where the hundred stood.
+Naruto saw what Cloud saw: Grass had fired first.
 
-Naruto saw it as the Cloud line would see it. The Grass had fired first.
+Hōjō yelled one clipped word. Sixty blades ripped free of leather in one long metallic scrape.
 
-Hōjō shouted. Sixty blades left their sheaths with one long ringing scrape.
+Naruto was already off the snow.
 
-Naruto was already in the air.
+The gold slammed up through his chest in a roar, flooding bright across his jacket until evening turned sharper than noon. Long golden arms burst out past his ribs and whipped across the open crust, grabbing smoke trails straight out of the air.
 
-The fox's chakra came up through him in a roar, gold and furious, and closed round him in a mantle of light that turned the evening field brighter than noon. Arms came out of the cloak, long, golden, more of them than he could count. They reached out across the snow and plucked the tags out of the sky.
+He clamped a fist around each tag before the fuse bit down. Muffled blasts rattled inside palms of light, turning open explosions into dull thumps and black steam. Four. Seven. Ten.
 
-He closed a hand round each one before it could go off. The field filled with muffled thunder, small fires smothered inside fists of light. Four. Seven. Ten.
+The last tag sailed straight at a Cloud jōnin's brow. The man jerked one forearm up across his eyes; a golden fist slammed shut inches off his wrist, heat scorching his sleeve brown before the blast died flat inside Naruto's palm.
 
-The last one was almost on top of the gray block, and a Cloud jounin in the front row had his arm up over his face, and the gold hand closed round it so close to him that the heat singed his sleeve.
+Silence dropped hard over the crust as smoke curled sideways across the snow.
 
-The thunder stopped. Smoke drifted over the snow.
+Nothing had hit Cloud's line.
 
-Nothing had reached the Cloud line.
+Naruto hit the snow crouched, the gold blazing bright across his shoulders. One thin line of blood spilled fresh out of his left nostril across his split lip. Both knees buckled two inches under the kick of the blasts before he forced his thighs straight and locked them.
 
-Naruto landed in a crouch in the middle of the field with the cloak still blazing. A heartbeat later the spot was empty.
+One heartbeat later, the spot stood empty.
 
-Both throwers were already up and running. They ran low for the treeline, fast and quiet, and they were good. They'd planned this well. They hadn't planned on the snow on both sides of them sitting up and turning into Naruto.
+Both throwers bolted low for the dark trees, fast and drilled. They had chosen their dip carefully and planned the getaway cleanly. They had missed the drifts right beside them shifting shape and standing up.
 
-Forty clones came up out of the drifts at once.
+Forty clones erupted from the white crust at once.
 
-The first man went down under three of them before he'd made ten steps. The second got further. He reached the trees and spun with a short blade in his fist, and found himself face to face with a gold figure close enough to touch, which was the real one.
+Three dragged the first runner face-first into slush inside ten strides. The second cleared further, reached the pines, and spun with a short blade raised, stopping dead a single stride from the real glowing figure waiting at his shoulder.
 
-The man dropped the blade in the snow.
+The blade dropped straight out of his fist into the mud.
 
-Naruto walked back out into the field carrying a thrower under each arm, and lowered them onto the snow between the two companies, gently, one and then the other.
+Naruto walked back across the crust carrying one thrower locked beneath each arm, breath sawing hot inside his throat. He lowered both men carefully onto the torn snow between the two companies.
 
-They lay there blinking up at both lines. Neither of them wore Grass colors or Cloud gray. They wore plain brown wool and nothing else, and one of them was bleeding a little from the nose.
+Both wore plain brown wool with nothing stitched at the collar. Blood ran freely down the older man's nose onto his chin; the younger blinked hard up at the towering light above him.
 
-"These two," Naruto said. "Look at them. Both of you. Have a really good look."
+"These two," Naruto said. "Look at them. Both sides, take a real good look."
 
-He turned on his heel, letting every face on both sides find his.
+He pivoted slow, letting every eye along both flanks catch his smeared mouth and the bright blaze roaring off his coat.
 
-"Neither of you knows them. Somebody paid them to start this. Somebody wanted all of you dead in this field tonight, and he wanted the rest of the world to watch you do it." He let the cloak burn a little brighter. "He doesn't get that. I won't let him."
+"Nobody here knows them. Somebody paid them to throw first, put you all in the mud tonight, and make five villages watch the show." The gold flared brighter over his raw cheeks. "He doesn't get that. I won't let him."
 
-On the Cloud side, Hōjō stared down at the pair for a long time.
+Westward, Hōjō stared down at the pair for three long breaths.
 
-Slowly, he lowered his blade.
+Slowly, his blade tipped downward toward the snow. One by one down the gray block, sixty steel edges followed it down.
 
-Behind him, one at a time, the others lowered theirs.
+Along the Grass ranks, nobody had lifted a sword at all. A hundred men clutched fresh steel and stared open-mouthed at the burning figure standing in the crushed snow.
 
-Across the field, the Grass ranks had never lifted a blade. A hundred men held new steel and stared with their mouths open at the burning figure out on the snow, as if it might go out.
+In the second Grass rank, a spear clattered sideways. The boy holding it, barely sixteen, dropped onto both knees and threw up sour bile across the white crust while the man beside him braced his shoulders and kept staring at the light.
 
-Somewhere in the Grass second rank a spear toppled over. The boy who'd been holding it, sixteen at most, went down on his knees and was sick in the snow. The man beside him crouched and held his shoulders and kept his eyes on the light.
-
-Naruto kept it burning.
+Naruto held the gold steady until every blade point rested low. Sweat ran cold past his stinging cheeks, cutting bright tracks through dried blood and pine dust.
 
 ---
 
-The hawk came down out of the dusk ten minutes later and landed on Hōjō's forearm guard.
+A hawk dropped out of the deepening dusk ten minutes later and caught Hōjō's forearm guard with splayed talons.
 
-The captain unrolled the slip and read it. His face stayed blank. Then he read it again, and something at the corner of his mouth moved in a way Naruto almost missed.
+The captain unrolled the paper slip and scanned it once. His face gave away nothing. A second read, and one corner of his mouth shifted sideways.
 
-He left his block and crossed a hundred yards of empty snow, alone, until he stood ten feet from Naruto and the two men lying in the snow.
+Alone, Hōjō walked a hundred yards across empty snow and halted ten feet clear of Naruto and the two captives.
 
-"From Darui," he said. He held up the slip. "Hold unless fired on."
+"From Darui," Hōjō said, lifting the slip between two fingers. "Hold unless fired on."
 
 "Okay."
 
-"Envoy." Hōjō's voice was very dry. "Was I fired on?"
+"Envoy." Hōjō's eyes slid from the black scorch circles across the snow up to Naruto's face. "Was I fired on?"
 
-Naruto looked down at the captives. He looked at the black scorch marks spread across the field where the tags had died. Then he looked at Hōjō.
+Naruto glanced down at the two brown coats huddled in the slush. Then at the blackened marks where twelve blasts had died. Then straight back into Hōjō's scarred face.
 
-"No," he said.
+"No," Naruto said.
 
-Hōjō considered that for a long moment.
+Hōjō stared at Naruto's split lip, the fresh red crusted beneath his nose, and the fine shake running through both wrists as the light around them dimmed.
 
-"Then I wasn't," he said.
+"Then I wasn't," Hōjō said.
 
-He rolled the slip up and tucked it into his glove. Then he turned and walked back to his own line, and Naruto heard him give an order, short and low, and heard sixty blades go home.
+He rolled the slip tight, tucked it into his glove, and walked cleanly back to his block. One short order carried across the dusk, and sixty blades slid home into leather.
 
-Naruto let the cloak sink until it was only a glow round his shoulders. Then he sat down in the snow where he was, cross-legged, between the two men he'd caught.
+Naruto let the gold sink down until only a pale ring clung across his shoulders. His legs finally gave out; he dropped cross-legged straight into wet slush between both captives and wiped his raw nostril hard against his forearm.
 
-"Who paid you?" he asked them.
+"Who paid you?" Naruto said.
 
-The one with the bloody nose spat red into the snow and said nothing. The other one was younger, barely older than Naruto, and his hands were shaking.
+The older thrower spat crimson into the slush and clamped his teeth shut. The younger sat huddled on his knees, hands shaking hard against his thighs, barely older than Naruto himself.
 
-"A man in a gray coat," the young one said. "On the Iron road, a month back. He gave us half the money and the tags. Said to lie up in the thorn and wait for a bird." He swallowed. "Said when the bird came, we throw at the Cloud camp that same dusk, and run, and the field does the rest."
+"A man in a gray coat," the young one said, swallowing twice. "On the Iron road, a month back. Paid half the silver and handed us the tags. Said hide in the thorn till a bird dropped."
 
-"When did it come?"
+"When?" Naruto said.
 
-"This morning, before light. Black wings, white band on the leg."
+"Before light this morning. Black wings, white band round the leg. Said throw straight at Cloud at dusk and run."
 
-Naruto thought of the loft on that narrow Iron street, and an empty perch, and Sai standing on a stair with a candle that wouldn't keep still.
+Naruto's gut twisted cold. An empty perch in a lower-town loft at Iron flashed behind his eyes, beside Sai holding a trembling candle on the dark attic stair.
 
-"Where's the gray coat now?"
+"Where's the gray coat now?" Naruto said.
 
 The young man shook his head. "He said he'd watch."
 
-Kurogane hadn't moved from his ten paces. His hand was still well clear of his sword, and his face had gone gray to the lips, and he was staring at the two men lying between the lines.
+Kurogane had never moved past his ten-pace mark. His hands stayed well away from his hip wrap, skin gray down to his lips, eyes locked onto the two men shivering in the mud.
 
-"I had no idea," he said. "Envoy. I swear I had no idea they were there."
+"I had no idea," Kurogane said. "Envoy. I swear I never knew they lay behind that scrub."
 
-"I know you didn't."
+"I know you didn't," Naruto said.
 
-Naruto looked past him at the red banners hanging limp on their poles.
+He tilted his chin up toward the red cloth hanging dead against the poles behind Kurogane's back. Black fan stitched wide and clean against crimson wool.
 
-"Who made those?"
+"Who made those?" Naruto said.
 
-"The women in the long tent. The week after Founding Day." Kurogane's eyes went to them too. "They wanted his fan on something."
+"Women in the long tent," Kurogane said. "Week after Founding Day. Wanted his fan up on something."
 
-"He's never asked for a banner in his life," Naruto said. "He'd hate it."
+"Sasuke's never asked for a banner once," Naruto said. His fingers dug briefly into the slush beneath his knee. "He's got nine kids to raise and zero patience for cloth soldiers. Walk out there waving those poles and he'd rip every last one down before breakfast."
 
-Kurogane flinched.
+Something pulled at Naruto's chest, the old Konoha road with Sasuke walking it beside him, through the gate and home. Tonight he sat freezing between two armies while someone draped Sasuke's dead clan crest over fresh blades.
 
-For a moment he stood looking at the nearest pole, at the black fan stitched onto red by hands he knew, his throat working. Then he looked away, and kept his eyes on the snow.
+Kurogane flinched back an inch.
 
-"He told me Cloud would fire first." Kurogane's voice had gone strange. "The man with the steel. He told me to be ready when they did."
+For three breaths he stared up at the nearest crimson strip, his throat working hard under his collar. Then his gaze dropped sharply back to his boots in the slush.
 
-Naruto let that go. He was busy.
+"He told me Cloud would fire first," Kurogane said, his voice gone flat and rough. "The man with the steel. Said stay ready when they did."
+
+Naruto wiped another thin streak off his lower lip and let the sentence sit. Right now his head pounded too hard to chase steel rumors across the dark.
 
 ---
 
-Full dark had come down over the field, and the camp fires along the Grass line burned low and red. Sage mode was still running under the cloak, quiet as a second heartbeat, and something in it had snagged.
+Full night closed hard across the valley, turning the Grass campfires along the ridge into low red coals.
 
-There was a third man.
+Naruto tried letting sage mode go and caught a snag before it dropped. The orange marks clung flaking around his dry eyes; his breath rattled raw down his windpipe, and a fresh thread of red ticked slowly out of his nose down over his split lip. One knee locked stiff in wet mud.
 
-He was out past the scrub, past the treeline, a long way off, moving south along the riverbank in no particular hurry. His chakra was thin and dry and oddly smooth. It felt nothing like Grass, or Cloud, or the Leaf, or anywhere Naruto had ever been.
+Something sharp hooked straight through his sage sense anyway.
 
-The man in the gray coat. It had to be.
+A third man moved far out past the thorn scrub, beyond the treeline, walking south along the riverbank without hurrying. His chakra felt thin, dry, and oddly smooth. Nothing matched Grass, Cloud, Konoha, or any land Naruto had stepped across before.
 
-Naruto sent a clone after him, then three more. They hit the trees at a dead run.
+The gray coat. Had to be.
 
-The chakra kept moving along the river, unhurried, a little ahead of them. Then it paused, as if the man had stopped to look back over his shoulder at the field.
+Naruto forced his palms together, teeth gritting through a flash of bright pain behind his temples, and popped four clones out of the steam. He pushed himself upright one hand at a time while his four copies hit the dark trees at a flat sprint.
 
-Naruto held his breath.
+Through their eyes and his own sense, he traced the smooth shape pacing steadily south down the wet stones. It kept just far enough ahead through the brush, unhurried, never breaking into a run.
 
-And between one heartbeat and the next, the chakra wasn't there.
+Then the trail stopped dead. It turned, facing back over its shoulder straight across the dark toward the lit field.
 
-It went out whole. It hadn't faded, or slipped under the water, or gone round a bend. One moment a man stood on the riverbank in the dusk. The next, the place where he'd been was empty.
+Naruto clamped his breath shut in his chest, fingers curling hard down into the frozen mud beneath his heels.
 
-Naruto had felt a space technique once, in the war: a twist in the air like water going down a drain. There was no twist here. Sage sense found no seam and no pull, only a riverbank with nobody on it.
+Between one heartbeat and the next, the man vanished.
 
-Out on the bank, Naruto's four clones skidded to a stop in the mud and stood staring at nothing.
+He didn't sink underwater or slip behind stone or run faster past the edge of reach. The chakra snapped out whole. During the war, Naruto had felt space twist air into a spinning knot before swallowing a body. This night held no twist, no tug, no seam across the dark. Only empty stones and river water rolling past.
+
+Down along the dark bank, Naruto's four clones skidded hard through wet mud and halted, blinking across blank darkness at nothing at all.
+
+Back in the center slush, Naruto let his head drop an inch, wiping cold blood off his chin with a shaking hand while staring straight south at the empty trees.
