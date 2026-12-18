@@ -64,7 +64,7 @@ Chōjūrō pushed his glasses up his nose. "If he'd stood, and that man had ende
 
 Okabe let the room breathe. Then he wet his brush. "We sit."
 
-They sat until the windows went dark, and every claimant picked up that needle and used it.
+They sat on into the afternoon, and every claimant picked up that needle and used it.
 
 Koharu went first, her voice dry as paper. A blade had flown at a judge in front of the very children this court meant to shelter. The land had two wells, a stable, a board full of nails and a great deal of goodwill.
 
@@ -90,7 +90,7 @@ Okabe sat quiet for a long breath. His eyes went to the end of the bench, where 
 
 ---
 
-It was past noon now. Gray light came through the open stable door, and the crowd's breath hung under the rafters. Akane counted before she moved.
+The afternoon had worn thin by then. Gray light came through the open stable door, and the crowd's breath hung under the rafters. Akane counted before she moved.
 
 She did it with her eyes alone, the count she'd kept every night under the granary. Ren at her left hip, reading the room. Hotaru with her lids squeezed shut. Shun under his blanket even here. Suzu, silent today. Kaito with his sleeves tugged down to the knuckles. Natsu, chalk in his fist. Daichi, elbows tucked in tight. Yuzu, on their father's shoulder.
 
@@ -132,15 +132,57 @@ Naruto had twenty pairs of eyes on the room, and all twenty were on the end of t
 
 Nobody answered her. Akane stood out on the open boards with her fists at her sides. From three clones at once, Naruto could see the pulse jumping in her neck.
 
+He knew the shape of Sasuke's silence. He'd seen it across a dozen battlefields and in a room full of Kage. Sasuke's hands were still on his knees. The boards beneath his boots had begun to split again.
+
+Naruto's grin had gone. He had one hand on Natsu's shoulder and the other braced against the floor. He could call the clones in. He could get the children out through the side door before the room turned. He could put himself between Sasuke and every judge in the stable.
+
+He didn't move.
+
+Akane had asked Sasuke. Naruto would let him answer.
+
 Then Sasuke stood up.
 
 He did it slowly, pushing off his knees with both hands. The masks along the stalls went still. The Kiri guards stopped breathing. Koharu's chin came up a fraction.
 
-"I'm a party to this," Sasuke said. His voice scraped. "It's on the board. Mori wrote it." He faced Okabe. "I'm off the bench."
+Sasuke said, "You're right."
+
+The words carried to the back wall. Akane's grip tightened on the fork again.
+
+"If I decided to take them, none of you could stop me. I could break this bench, pull the roof down, and walk out with all nine before your guards got their hands on a weapon. You know it. I know it."
+
+A murmur moved through the room. Sasuke's eyes stayed on Akane.
+
+"I could call that protection. I could tell them every wall outside this land is a threat and every person who questions me is an enemy. I could keep them behind my own walls until they forgot there was a world beyond them."
+
+His jaw worked. He took in the children, then turned back to the judges.
+
+"That's how you make a cage and call it a home."
+
+He stepped down from the plank. His heel landed beside the green shoot he'd crushed. The boards creaked under his weight.
+
+"I want them here. All nine. I want to raise them on this land, and I want them to know where they came from. I won't hide their names, or what was done to their parents, or who signed the papers. I won't tell them a village is safe because I say so."
+
+His voice sharpened.
+
+"So here's your answer, Akane. She can." He pointed at the five judges without turning his head. "They can. You can. Anybody in this room can tell me I'm wrong, out loud, and I'll stand still and hear it."
+
+He looked at Okabe.
+
+"So I'm stepping off. You judge my claim like anybody else's. I'll hear the ruling." His eyes went hard. "And if it puts one of those kids in a cellar again, every village here will hear from me before the ink dries. I'm not pretending otherwise."
+
+Akane stared at him. Her hand lowered until the fork pointed at the floor.
+
+"That's you," she said.
+
+Sasuke held her gaze. He didn't look away.
+
+Naruto's fingers loosened on Natsu's shoulder. One of his clones shifted at the edge of the ring, ready to step in, then stayed where it was.
+
+Sasuke faced Okabe. "I'm a party to this. It's on the board. Mori wrote it. I'm off the bench."
 
 Okabe held his eyes. Then he bent his head, very slightly, and his brush moved. "Recorded."
 
-Sasuke stepped down off the trestle. He walked the length of the stable with his arms loose, past Koharu's masks and Mizuchi's clerk, past the splintered hole where Nuibari had stood, past Kurogane, who turned on his heel to watch him go.
+Sasuke walked the length of the stable with his arms loose, past Koharu's masks and Mizuchi's clerk, past the splintered hole where Nuibari had stood, past Kurogane, who turned on his heel to watch him go.
 
 At the back, by the hay bales where the Rain families sat with the ronin, he stopped. A Rain grandmother shoved her bale over with one foot to make room. He stood beside it with nothing in his hands and his jaw working, and he stayed there.
 
@@ -166,4 +208,6 @@ Akane stared at the slate. Her mouth worked twice before anything came out.
 
 Naruto glanced up at the door. Through the gap he could see the Grass fire, and three young men standing at it with their scarves pulled up. The one in front was the boy from Ashigaya. He was watching the children's row.
 
-When he saw Naruto see him, he turned and walked off into the dark.
+Naruto's smile faded. He shifted closer to the children, putting one knee between them and the open doorway.
+
+When the boy saw Naruto watching, he turned and walked off into the dusk.
