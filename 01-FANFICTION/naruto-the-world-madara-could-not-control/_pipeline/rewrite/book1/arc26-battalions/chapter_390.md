@@ -26,7 +26,7 @@ Okabe's breath came short. He sat with his eyes shut until it eased. His face ha
 
 Naruto's seat stood empty, its cushion still flat from December, the orange scarf somebody had left on it folded over the back. Karin had sent a note up at the first bell, three lines in her slanting hand: he was resting, he'd vote with the land, and nobody was to come and ask him why.
 
-Kenzō had read it twice. In six years Naruto had missed two Councils, and the second had been the week after the war.
+Kenzō had read it twice. Naruto had missed two Councils since the first one, and the second had been the night the moon cracked.
 
 Kurotsuchi had brought a map.
 

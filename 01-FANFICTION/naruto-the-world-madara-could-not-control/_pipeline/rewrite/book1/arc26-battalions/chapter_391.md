@@ -18,7 +18,7 @@ He touched it with his right hand. Cool. Smooth. He could feel his fingers on it
 
 "How far?"
 
-Hinata was sitting up behind him with the quilt round her shoulders. She hadn't activated anything. She just knew how to read his back, after six winters of waking up beside it.
+Hinata was sitting up behind him with the quilt round her shoulders. She hadn't activated anything. She just knew how to read his back, after all the winters of waking up beside it.
 
 "Collarbone," Naruto said. He turned round and grinned at her. "It's fine. Doesn't even hurt."
 
@@ -94,11 +94,11 @@ Her eyes behind her glasses were very bright. "We spread it out. Thirteen people
 
 Hinata had come in behind her. She stood by the door with her hands folded in front of her.
 
-"Karin," Naruto said. "You've done enough. You did enough at the war. You've done enough for me since I was thirteen."
+"Karin," Naruto said. "You've done enough. You did enough at the war. You've done enough for me since the war."
 
 Karin's face changed. It went red and then white, and her mouth twisted.
 
-"Don't," she said. "Don't you dare decide what's enough for me." She was breathing fast. "You've been doing it for six years. Everybody's. You decided for all of us, every night, every ring, and nobody got asked." She jabbed a finger at his chest, right at the gray band. "So I'm asking. I'm asking you. Let me take half."
+"Don't," she said. "Don't you dare decide what's enough for me." She was breathing fast. "You've been doing it since the first ring. Everybody's. You decided for all of us, every night, every ring, and nobody got asked." She jabbed a finger at his chest, right at the gray band. "So I'm asking. I'm asking you. Let me take half."
 
 The shed was very quiet. The brazier ticked.
 
@@ -144,7 +144,7 @@ Kushina came down off the fence. She walked across the ring in her straw sandals
 
 "Did it go away?" said Naruto.
 
-Kushina didn't answer that. She looked up at him across Karin's shoulder, and her eyes were wet, and she was smiling, the wide crooked smile he had only had back for six years and still couldn't get used to.
+Kushina didn't answer that. She looked up at him across Karin's shoulder, and her eyes were wet, and she was smiling, the wide crooked smile he had only had back since the war and still couldn't get used to.
 
 "You've got a lot of family now, Naruto," she said. "Let them carry something."
 

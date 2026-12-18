@@ -34,7 +34,7 @@ Between the fifth ring and the sixth, Kenzō stopped and crouched and put his le
 
 It felt wrong.
 
-He had sat on this ground himself, years ago, the summer after the war, when Naruto first brought them through and said *feel that*. Back then the earth here had hummed under his hand like a hive. It had been warm at midnight. You could lie on it and feel your own chakra stand up to meet it.
+He had sat on this ground himself, years ago, in the first summer the gate stood, when Naruto first brought them through and said *feel that*. Back then the earth here had hummed under his hand like a hive. It had been warm at midnight. You could lie on it and feel your own chakra stand up to meet it.
 
 Now it was cool. There was a hum, but faint, and slow, like a heart after a long run.
 
