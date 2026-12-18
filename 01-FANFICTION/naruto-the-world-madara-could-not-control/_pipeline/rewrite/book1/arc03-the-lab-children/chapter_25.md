@@ -62,7 +62,7 @@ He neither turned nor slowed. At the door, he held it open with one hand, walked
 
 Akane stayed on the step.
 
-Inside, an old man in gray with a face full of folds took a sealed letter off a shelf and handed it over. The keeper broke the wax standing up and read it twice.
+Inside, an old man in gray with a face full of folds took a sealed letter off a shelf and handed it over. Mifune's seal again, the second letter since Iron. The keeper broke the wax standing up and read it twice.
 
 "The lord of Iron asks favors of no one," the old man said. "I've known him since I carried his ink."
 
@@ -72,7 +72,7 @@ Inside, an old man in gray with a face full of folds took a sealed letter off a 
 
 "I can't write one."
 
-"Nobody on this land can. So he gave a year."
+"Nobody on this land can yet. So the year is yours to use."
 
 The keeper sat down, took the old man's brush, and wrote four lines. He folded the sheet, sealed it, and set it on the shelf in the space the Iron letter had left.
 

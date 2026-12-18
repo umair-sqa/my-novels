@@ -288,7 +288,7 @@ She kept walking, and she didn't look back, and she felt him watching her until 
 
 ---
 
-Naruto's letter came in her seventh week, on a gray morning that smelled of rain, written in pencil across a Leaf requisition sheet, upside down to the printing.
+Naruto's letter came in her fifth week, on a gray morning that smelled of rain, written in pencil across a Leaf requisition sheet, upside down to the printing.
 
 *Couldn't come last week, sorry!! Granny caught me at the gate and now there's a desk with my name on it. She says it's a temporary desk. She said it scary. I'll be there next week, promise. Save me rice. The eating kind. Keep the throwing kind.*
 
@@ -318,7 +318,7 @@ She was reaching as she walked. She always did on a road, out of habit, counting
 
 They crossed the stakes.
 
-And something at the back of her senses, something she'd been hearing for seven weeks without hearing it, the way you stop hearing a river, turned.
+And something at the back of her senses, something she'd been hearing for five weeks without hearing it, the way you stop hearing a river, turned.
 
 Karin stopped in the road.
 

@@ -26,7 +26,7 @@ Sasuke tucked the ribbon inside his coat without turning. "No."
 
 "What do you mean, no? You're climbing into some hole behind a waterfall on a dead man's trail!" Naruto clomped off the step into the mud and planted himself in Sasuke's path. "That's my job too."
 
-"Mist sent word last month," Sasuke said, his eyes square on him. "Mizuchi and four guards are walking through the snow right now. They could top the ridge any week."
+"Mist sent word three weeks ago," Sasuke said, his eyes square on him. "Mizuchi and four guards are walking through the snow right now. They could top the ridge any week."
 
 He jerked a thumb back toward the shuttered window, where Suzu was humming behind the frost. "Somebody has to stand on this dirt who Mist can't shove past with a wax seal."
 
