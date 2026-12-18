@@ -224,7 +224,7 @@ Just below the crest, where the path bent dark toward the cave, a woodcutter's h
 
 The team crowded into the log shed out back. Sai unrolled a blank scroll by touch and sent three ink rats up the cliff. An hour later they scurried back down and flattened into strokes.
 
-"Six inside," Sai said. "Four small. Lamps lit in every corner. The mouth is sealed."
+"Five grown," Sai said. "Four small. Lamps lit in every corner. The mouth is sealed."
 
 "When do they fetch oil?" Yamato said.
 
