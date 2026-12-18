@@ -70,7 +70,7 @@ Akane rolled onto her side and looked down the ridge.
 
 Under the eye they were white points again, the cold chalk white. But they were wrong. Each one flickered, as if it could not decide how big it was. There were thirty, perhaps, climbing the bare stone toward them in no line at all, scrambling on hands and feet.
 
-"Drinkers?" said one of the corps, a Mist girl called Rin.
+"Drinkers?" said one of the corps, a Mist girl called Nagi.
 
 "No glow." Akane narrowed her eyes. The Drinkers had held a little warmth inside, a coal waiting to be fed. These had none. They were thin all through, like smoke shaped into men. "Something else. Don't throw anything big until I know."
 
@@ -104,11 +104,11 @@ The fire went down the slope in a long low wall, orange in the dark, crackling o
 
 But there were more coming. The whole east side of the ridge was moving now, white points flickering up out of the cedars below by the hundred.
 
-"There's too many," said Rin. "There's a whole company coming up."
+"There's too many," said Nagi. "There's a whole company coming up."
 
 "Then we hold the line," said Akane. "Keep it low. Keep it steady. Don't let it gap."
 
-She held the center of the line and breathed fire, and with her eyes she watched every point on the slope, and every time one flickered in a gap she called it. *Left, Rin. Left of you. Low.*
+She held the center of the line and breathed fire, and with her eyes she watched every point on the slope, and every time one flickered in a gap she called it. *Left, Nagi. Left of you. Low.*
 
 The Sharingan held all of them at once, a hundred falling leaves in a wind, each one separate and slow. It was the thing the eyes were for. She had made the corps for this.
 
@@ -126,7 +126,7 @@ Shun was not on the line. He had no fire. He knelt behind it with his hands on t
 
 She did not see the one that came up behind them. Nobody did. It had gone round the end of the ridge in the dark and come up the west side, the side that faced the valley, alone, and it stood up out of the rocks behind Shun's back while he knelt with his eyes shut.
 
-Rin saw it and shouted.
+Nagi saw it and shouted.
 
 Shun turned his head. He turned it right into it. And because Kakashi had trained him never to cut a thing he didn't understand, he didn't. He brought his hands up to shove it away, and it burst against his palms.
 
@@ -164,7 +164,7 @@ It looked almost peaceful from up here. Somebody's washing was still on a line b
 
 She turned the eye back on.
 
-Akane looked at her people. Six of Hiroki's spearmen, one with his neck raw and a blanket round him. Her twelve. Rin had burns up both wrists. One of the Mist boys had a cut on his scalp that wouldn't stop bleeding. Misao had both hands on the rope, still pulling the signal. Two, then three, then two.
+Akane looked at her people. Six of Hiroki's spearmen, one with his neck raw and a blanket round him. Her twelve. Nagi had burns up both wrists. One of the Mist boys had a cut on his scalp that wouldn't stop bleeding. Misao had both hands on the rope, still pulling the signal. Two, then three, then two.
 
 "No answer?" said Akane.
 
