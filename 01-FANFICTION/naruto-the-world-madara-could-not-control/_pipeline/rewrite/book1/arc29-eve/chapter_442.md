@@ -172,7 +172,7 @@ Kaito walked for a few steps before he answered.
 
 "I wanted to say no and have it count."
 
-Kakashi's eye crinkled above his mask. Both his eyes were plain gray, the old scar still through the left one, and he rubbed at it with a knuckle.
+Kakashi's eyes crinkled above his mask. He rubbed the old scar over his left brow with a knuckle.
 
 "He'll take some heat for it. Homura keeps a list."
 

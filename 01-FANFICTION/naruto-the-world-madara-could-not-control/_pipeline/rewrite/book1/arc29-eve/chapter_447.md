@@ -114,7 +114,7 @@ He set the brush down. Then he studied it on the page, the two lines one above t
 
 "It's your line," said Natsu.
 
-Kakashi's one visible eye crinkled. He said nothing more. He put his hand on the top of Lee's head and pushed it down, gently, once, and Lee made a sound halfway between a laugh and something else and grabbed Kakashi's sleeve and held it.
+Above the mask, Kakashi's gaze softened at the corners. He said nothing more. He put his hand on the top of Lee's head and pushed it down, gently, once, and Lee made a sound halfway between a laugh and something else and grabbed Kakashi's sleeve and held it.
 
 They went out together. Natsu heard Lee's voice in the corridor, too loud, saying something about youth, and Kakashi's, quiet, answering.
 
