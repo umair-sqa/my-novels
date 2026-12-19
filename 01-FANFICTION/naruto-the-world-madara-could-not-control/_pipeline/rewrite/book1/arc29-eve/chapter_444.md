@@ -1,8 +1,8 @@
 # Chapter 444: Where He Sank
 
-*29 November. Morning, the stone granaries at Greenreach, Kōgetsu.*
+*29 November. Morning, the stone granaries by the river ford, Kōgetsu.*
 
-The last barley cart of the year came up the Greenreach road at a walk, and Kenzō stood in the granary door with his arms folded and counted the sacks as the drovers swung them down.
+The last barley cart of the year came up the ford road at a walk, and Kenzō stood in the granary door with his arms folded and counted the sacks as the drovers swung them down.
 
 Forty-one. Forty-two. The drovers' breath smoked. Frost still lay in the furrows on both sides of the road, white lines running away toward the hills.
 
@@ -194,4 +194,4 @@ Naruto's mouth twisted. It was almost a smile.
 
 "Probably," he said.
 
-Below them, the seventh bell began to ring for supper. Neither of them moved. Naruto stood with his finger on the sea south of Rain, and outside the window the lamps came on one by one along the Greenreach road, all the way out to the granaries.
+Below them, the seventh bell began to ring for supper. Neither of them moved. Naruto stood with his finger on the sea south of Rain, and outside the window the lamps came on one by one along the ford road, out to the granaries.

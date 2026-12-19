@@ -2,7 +2,7 @@
 
 *7 December. Morning, the register room in the long-house, Kōgetsu.*
 
-The new book had come from the bindery in Greenreach the night before, wrapped in oilcloth against the snow, and Natsu unwrapped it at the long table before anyone else was awake.
+The new book had come from the bindery at the river ford the night before, wrapped in oilcloth against the snow, and Natsu unwrapped it at the long table before anyone else was awake.
 
 It was bigger than the old one. Heavier. The boards were oak, faced with gray cloth, and the spine had been sewn with doubled thread so it would lie flat however full it got. Inside, the pages were blank and cream-colored and smelled of size and glue. He counted them out of habit. Four hundred leaves. Eight hundred sides.
 
