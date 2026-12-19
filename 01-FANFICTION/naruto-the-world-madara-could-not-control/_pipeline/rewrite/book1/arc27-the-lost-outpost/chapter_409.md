@@ -26,7 +26,9 @@ She held it.
 
 That was harder than it sounded. A form was meant to be worn for a fight. A minute, five minutes.
 
-Once, in the quarry, she had held it from one bell to the next to see if she could, and had slept for a day after. She had no idea how long she had been down here. Her chakra had dropped going through the ring and dropped again on the slope, and now she was holding the form against the whole valley pushing on her, and she could feel it leaking away into the effort, steadily, a little at every breath.
+Once, in the quarry, she had held it from one bell to the next to see if she could, and had slept for a day after. She had no idea how long she had been down here. Her chakra had dropped going through the ring and dropped again on the slope.
+
+Now she was holding the form against the whole valley pushing on her, and she could feel it leaking away into the effort, steadily, a little at every breath.
 
 When it ran out, the mouths would get in.
 
@@ -84,6 +86,14 @@ She made herself think about the Third. About the red pit and the cool nights un
 
 She thought of what she would say to him when she got out. She thought it in words, one by one, so that it would be words and not humming.
 
+You sang in my trench. You had no right to. Do it again on the road home and I'll carry your pack.
+
+She said it over three times. Then she went on to the next one. The girl from the Third who cut her own hair with a kunai every new moon and swore at it. The two brothers from the Rock quarries who argued about salt. The old sensor who couldn't climb but could hear a man breathing through two walls.
+
+She gave each of them a sentence. She held each sentence like a stone in her fist until she was sure of its weight. Then she set it down and picked up the next.
+
+The mouths kept testing her heels.
+
 ---
 
 *Two hundred and ninety-six.*
@@ -126,7 +136,9 @@ He went silent. She began to think she had lost him.
 
 "And?"
 
-*A man came down out of the sky on the hill. Out of nothing. As if there was a door up there nobody had cut.* The voice was level, a clerk reading back a line. *Tall. Pale, very pale, in a white coat. There was something on his head. Like horns, short ones. He stood on the top of the hill with his eyes on us. Then he knelt and laid his palm on the ground, a farrier feeling a horse's flank. And he stood up and went back into the sky by the road he'd come.*
+*A man came down out of the sky on the hill. Out of nothing. As if there was a door up there nobody had cut.* The voice was level, a clerk reading back a line.
+
+*Tall. Pale, very pale, in a white coat. There was something on his head. Like horns, short ones. He stood on the top of the hill with his eyes on us. Then he knelt and laid his palm on the ground, a farrier feeling a horse's flank. And he stood up and went back into the sky by the road he'd come.*
 
 Kurotsuchi lay very still.
 
@@ -154,7 +166,9 @@ She tried to keep talking. She asked him about the outpost, about the timber, ab
 
 He stopped answering somewhere in the middle of that.
 
-She went on anyway. She told the wall about her grandfather's back, and the way he used to float off the ground an inch when it hurt too much to stand, and pretend he was only stretching. She told it the name of every quarry the Third had camped in. She told it what she had eaten at the Hiroki's cookfire. Her voice went on in the dark, muffled and wet and stubborn, and nobody answered.
+She went on anyway. She told the wall about her grandfather's back, and the way he used to float off the ground an inch when it hurt too much to stand, and pretend he was only stretching. She told it the name of every quarry the Third had camped in.
+
+She told it what she had eaten at the cookfire of the First. Her voice went on in the dark, muffled and wet and stubborn, and nobody answered.
 
 *Two hundred and ninety-four,* he said, after a while, very far off. And then nothing. And then, so faint she could have dreamed it: *Two hundred and ninety-three.*
 
