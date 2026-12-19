@@ -10,7 +10,7 @@ Kurotsuchi stood on the inspection ledge with her arms crossed and watched the d
 
 The operator, a boy with a scorched sleeve, glanced up at her. Then he dragged the lever back and fired.
 
-The second bolt landed a palm's breadth from the first. The third went low. On the fourth, a thread of grey smoke slid out from under the cradle.
+The second bolt landed a palm's breadth from the first. The third went low. On the fourth, a thread of gray smoke slid out from under the cradle.
 
 "Stop."
 
@@ -32,7 +32,7 @@ Heads ducked over work along the line. The mason was already swinging his maul a
 
 ---
 
-The quarries had fed Stone for three hundred years. Walls, bridges, armour, the Tsuchikage's tower itself had come out of this mountain in blocks. Now the terraces held furnaces and bolt-forges, and the mine shafts at the bottom had been reinforced into shelters for the families who lived along the river road.
+The quarries had fed Stone for three hundred years. Walls, bridges, armor, the Tsuchikage's tower itself had come out of this mountain in blocks. Now the terraces held furnaces and bolt-forges, and the mine shafts at the bottom had been reinforced into shelters for the families who lived along the river road.
 
 Kurotsuchi walked the line with Akatsuchi a pace behind her, his round face shining with sweat in the cold.
 
@@ -76,7 +76,7 @@ The first two sheets were supply counts and a schedule. The third was a letter f
 
 *The Lost Outpost register is attached. The Council sits in the Gate Hall tonight at the seventh bell. Mifune wants the go-back sworn on the record before the snow. Bring what you want added.*
 
-Under the letter, bound in grey board, lay the register.
+Under the letter, bound in gray board, lay the register.
 
 She turned the cover. The first entry was Cedarfall.
 
@@ -152,17 +152,17 @@ He picked up the harness. His hands shook once, and then they were steady on the
 
 ---
 
-The Gate Hall stood at the centre of the land, a ring of twenty-six stone arches under one roof, each arch with a bay floor and a seal-plate set into it. Twenty-five of the plates glowed faintly blue, the colour of a road that was open. The ninth was dark. Three seals in Sasuke's hand crossed its plate, and a black chain ran across the mouth of the arch.
+The Gate Hall stood at the centre of the land, a ring of twenty-six stone arches under one roof, each arch with a bay floor and a seal-plate set into it. Twenty-five of the plates glowed faintly blue, the color of a road that was open. The ninth was dark. Three seals in Sasuke's hand crossed its plate, and a black chain ran across the mouth of the arch.
 
 By the seventh bell the hall was full. A long table stood before the ninth bay. Mifune sat at its head with a closed folder under his hands. Shikamaru stood behind him with a brush and a fresh page.
 
-The commanders sat along both sides in their travel coats: Gaara with sand on his boots, Mei with her hair up, Darui slouched with his chin on his fist, Kenzō straight-backed in his knight's grey.
+The commanders sat along both sides in their travel coats: Gaara with sand on his boots, Mei with her hair up, Darui slouched with his chin on his fist, Kenzō straight-backed in his knight's gray.
 
 Shikamaru had left one chair empty at the far end for Madara.
 
-Naruto sat near the end in his black glove. The grey of the husk-arm showed between glove and cuff, with a fine crack across the back of the hand. Sasuke stood behind him with his shoulder against a pillar and his eyes on the dark plate of the ninth bay.
+Naruto sat near the end in his black glove. The gray of the husk-arm showed between glove and cuff, with a fine crack across the back of the hand. Sasuke stood behind him with his shoulder against a pillar and his eyes on the dark plate of the ninth bay.
 
-Kurotsuchi came through the second arch with the quarry's dust still on her coat. She dropped into the empty seat across from Mei, set the grey board on the table and pushed it toward Mifune.
+Kurotsuchi came through the second arch with the quarry's dust still on her coat. She dropped into the empty seat across from Mei, set the gray board on the table and pushed it toward Mifune.
 
 "One name added," she said.
 
@@ -204,7 +204,7 @@ Two seats down, Homura's lips thinned. Koharu put a hand on his sleeve.
 
 Naruto stood up. His chair scraped.
 
-He put the black glove flat on the table beside the register. The grey fingers spread under the leather.
+He put the black glove flat on the table beside the register. The gray fingers spread under the leather.
 
 "We're going back for them," he said. "I'll say it to everybody. When this is over, before anyone builds anything or splits anything up or counts anything, we go through the ninth bay and we bring our people home." He looked down the table, face by face. "That's first. Write it."
 
@@ -226,7 +226,7 @@ Mifune turned to Kurotsuchi last.
 
 Shikamaru wrote that too, then turned the page around and held out the brush.
 
-She signed at the bottom of the commanders' line. Then, before he could take the page back, she pulled the grey register toward her and opened it to Cedarfall.
+She signed at the bottom of the commanders' line. Then, before he could take the page back, she pulled the gray register toward her and opened it to Cedarfall.
 
 The new name sat in her own ink near the end, a little darker than Shikamaru's lines.
 
