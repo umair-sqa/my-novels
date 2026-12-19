@@ -268,7 +268,7 @@ He glanced sideways at her. "You're terrible at this."
 
 "Then stop asking me questions while I'm eating."
 
-A laugh got out of him, short and surprised. His shoulders dropped a little. He finished his rice.
+A short laugh escaped him. His shoulders loosened, and he bent over the bowl again and finished the rice.
 
 ---
 

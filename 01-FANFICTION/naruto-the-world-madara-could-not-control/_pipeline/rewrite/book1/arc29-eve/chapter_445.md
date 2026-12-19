@@ -18,7 +18,7 @@ The quarry bay. Stone's eastern quarry, the cold smell of cut rock, a launcher c
 
 The river bay. Iron. The Salt Steps. The ice lake, where the far end was so cold it bit his palm through the stone. Rain's wet meadow, with real rain falling on the other side and a shepherd's dog barking somewhere beyond the ring stone. The moon's bay, which opened onto the base under the dust and the long dark beyond the ice windows. He checked that one twice.
 
-Each road was a thread running out from his left eye. He had made them over eighteen years, one at a time, by walking to the far end and coming back. He knew the feel of every one by heart, each with its own small weight and pull.
+Each road was a thread running out from his left eye. He had made them over eighteen years, one at a time, by walking to the far end and coming back. Greenreach pulled lightly. The quarry road carried the dull weight of stone. The river road always seemed to slide away under his attention. He could tell each one apart without looking at its plate.
 
 "Fourteen," said his daughter. "Fifteen."
 

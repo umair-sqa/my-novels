@@ -196,7 +196,7 @@ Then his eyes found the white silk and the pale disc, and he went still. Blinkin
 
 "Hamura's key," Hinata said. "Father sent it. I'll explain in the morning."
 
-He looked at the stone for a long moment, then at her face, then back at the stone. Something moved behind his eyes. He reached out with his good hand and laid his fingers on the carved circles, very gently.
+He looked at the stone for a long moment, then at her face, then back at the stone. His fingers opened against the table. He reached out with his good hand and traced the carved circles, one by one.
 
 "Warm," he murmured.
 

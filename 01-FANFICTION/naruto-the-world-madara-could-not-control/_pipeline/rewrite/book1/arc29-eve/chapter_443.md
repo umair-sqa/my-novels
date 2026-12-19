@@ -12,7 +12,7 @@ Kirie unrolled it along the long table and set a river stone on each corner. It 
 
 "Behind it. Low down. He said you'd want to know that."
 
-Kirie did want to know. The empty throne stood at the top of a long hall on the Dead World, a chair cut from one block of white stone, too large for any body she could picture.
+Kirie leaned closer to the rubbing. The empty throne stood at the top of a long hall on the Dead World, a chair cut from one block of white stone, too large for any body she could picture.
 
 The servants' writing covered the walls of that hall from floor to ceiling. Nobody had thought to look behind the chair until Sasuke went back alone in November and put his hand on the stone and felt the cuts.
 

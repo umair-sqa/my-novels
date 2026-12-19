@@ -176,7 +176,7 @@ The map room was quiet.
 
 Naruto stood at the table without moving. After a while he reached out with his right hand and laid one finger on the painted sea, on the spot where hers had been. He left it there.
 
-The door opened behind Kenzō. Hinata came in quietly, without knocking. She saw Naruto at the map and stopped. Her pale eyes went from his face to the finger on the painted sea, and something in her own face softened and went careful.
+The door opened behind Kenzō. Hinata came in quietly, without knocking. She saw Naruto at the map and stopped. Her pale eyes went from his face to the finger on the painted sea. Her lips pressed together.
 
 She crossed the room and stood beside him without a word. After a moment she rested her palm between his shoulder blades and left it there.
 

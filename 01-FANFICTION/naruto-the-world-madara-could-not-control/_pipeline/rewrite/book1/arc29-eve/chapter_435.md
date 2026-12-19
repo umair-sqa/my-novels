@@ -322,9 +322,7 @@ Lee stopped there. He reached out and touched the edge of the folded green cloth
 
 "Six," he said quietly. "And no further. I promised."
 
-Kakashi picked up the empty bowl. He found he could not say anything for a moment, so he did not try.
-
-When his voice came back, it came back dry and ordinary.
+Kakashi picked up the empty bowl. His fingers stayed around its rim. For a moment he watched Lee touch the green cloth.
 
 "Come on," he said. "Second breakfast. Gai would have insisted on a second breakfast."
 

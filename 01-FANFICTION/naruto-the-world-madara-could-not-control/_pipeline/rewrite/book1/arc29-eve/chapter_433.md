@@ -134,7 +134,7 @@ Ishiki let them have that. Two young men across a table, one with a gray arm in 
 
 "If they're scared enough to come together, they're scared."
 
-Ishiki had no answer for that. He found, a little to his own surprise, that he did not want one.
+Ishiki lowered his eyes to the drawing. His thumb moved once along the edge of the paper. He let the silence stand.
 
 ---
 

@@ -112,7 +112,7 @@ The Kindling was three things, and Naruto had said them so many times in the las
 
 The first was the body. Months on the White and Yellow ranks of the forms schools, learning to hold chakra inside the skin where before it had leaked out. Everybody on this yard had done it. You could see it in how they stood.
 
-The second was the spark. A hand on the chest, over the heart. A little of his own chakra, or a trained Kindler's, sent in to light a network that had never been lit, the way he had once lit an army in the war without knowing what he was doing.
+The second was the spark. Two fingers below the breastbone. A little of his own chakra, or a trained Kindler's, sent in to light a network that had never been lit, the way he had once lit an army in the war without knowing what he was doing.
 
 The third was the ground. A night sitting out on sage soil, so the fresh network could settle with the world's own energy and not burn itself out by morning.
 

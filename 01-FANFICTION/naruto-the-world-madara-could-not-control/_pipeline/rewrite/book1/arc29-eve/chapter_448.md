@@ -200,4 +200,4 @@ Tokuma came up through the hatch behind him and stopped, wordless. He reached ov
 
 The mark stayed lit.
 
-They hung there together in front of the glass, the old Hyūga and the boy, and watched the lights come.
+They hung together in front of the glass, the old Hyūga holding the boy's marked hand, and watched the lights come.
