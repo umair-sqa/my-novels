@@ -22,7 +22,7 @@ He stood looking at the name for some time. Then he rolled his sleeves down, one
 
 They were waiting under the north arch. Minato with a marked kunai in his fist. Shikamaru with his hair tied back and a slate under his arm. Naruto bent over the station reports with his black glove on the table, freshly stitched across the knuckles. Kakashi on the bottom stair, forearms across his knees, both plain eyes on the message.
 
-Sasuke stood a little apart. The linen was off his left eye. The lid had healed pink and raw-looking, angry at the outer corner.
+Sasuke stood a little apart. The linen was off his left eye. The lid had healed pink and raw-looking, a raised seam pulling tight at the outer corner.
 
 "You know the name," said Naruto, before Ishiki reached them.
 
@@ -154,7 +154,7 @@ The white eyes moved. Found him.
 
 The rod tipped by the width of a hair.
 
-Ishiki's throat closed. He had hoped, a little, that he was forgotten.
+Ishiki swallowed. His fingers tightened on the rope. He had hoped, a little, that he was forgotten.
 
 ---
 

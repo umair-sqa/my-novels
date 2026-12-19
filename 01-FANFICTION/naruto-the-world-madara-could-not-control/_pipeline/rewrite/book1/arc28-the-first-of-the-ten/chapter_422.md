@@ -268,7 +268,7 @@ Kakashi came back and sat down on the ridge.
 
 "From where I'll be standing, there isn't."
 
-"When I was young, I thought strength meant beating you. I trained every day to prove that a boy with no gifts at all could stand next to the genius of his generation and not be ashamed."
+"When I was young, I thought strength meant beating you. I trained every day to prove that a boy with no gifts at all could stand next to the genius of his generation without lowering his eyes."
 
 "You did prove it."
 

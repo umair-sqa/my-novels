@@ -140,9 +140,9 @@ Sasuke put one finger beside the stone. "First blow lands on the rod. Gai. It's 
 
 Madara nodded once. "Good."
 
-Sasuke's eye narrowed. "You sound pleased."
+Sasuke's eyes narrowed. "You almost smiled."
 
-"I am pleased that someone in your country has finally understood what a weapon is." Madara tapped the drawing. "Coat the sword in Susanoo and fling it forward, and you hand him something to catch. Keep the armor tight to your skin and the blade in your fist, and every bit of it stays yours."
+Madara tapped the drawing. "Someone in your country has finally understood what a weapon is." "Coat the sword in Susanoo and fling it forward, and you hand him something to catch. Keep the armor tight to your skin and the blade in your fist, and every bit of it stays yours."
 
 "Worn Susanoo."
 
