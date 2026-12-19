@@ -1,6 +1,6 @@
 # Chapter 401: The Ninth Bay
 
-*15 August, year eighteen. The nineteenth bay of the land's Gate Hall, from the first bell, when Cedarfall's slate didn't come, until the fourth.*
+*15 August, year eighteen. The ninth bay of the land's Gate Hall, from the first bell, when Cedarfall's slate didn't come, until the fourth.*
 
 ---
 

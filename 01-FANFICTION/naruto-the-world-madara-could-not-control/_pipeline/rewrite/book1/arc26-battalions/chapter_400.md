@@ -122,7 +122,7 @@ He turned to the back of the gray book and read Kanta's lines again, all of them
 
 He read that too.
 
-Then, because he couldn't sleep, he went down the hall to the nineteenth bay and took the day's slate out of the basket where the bay clerks stacked them. Cedarfall. Tamio's square, careful hand. *306 living. 2 sick, one a cut foot at the mill. None born. None dead.*
+Then, because he couldn't sleep, he went down the hall to the ninth bay and took the day's slate out of the basket where the bay clerks stacked them. Cedarfall. Tamio's square, careful hand. *306 living. 2 sick, one a cut foot at the mill. None born. None dead.*
 
 Along the bottom edge, smaller, where clerks wrote what didn't fit the columns, Tamio had added a line.
 
@@ -146,7 +146,7 @@ Two. Three. The bells came down the hall in their order, a sound he had heard ev
 
 Natsu wrote it, and reached for the next.
 
-The bell in the nineteenth bay didn't ring.
+The bell in the ninth bay didn't ring.
 
 He waited. Nineteen was Cedarfall, the Grass timber world, three hundred and six living at yesterday's count, a sawmill and a river and a clerk called Tamio who chalked his sevens closed at the top and had never once been late.
 
@@ -154,7 +154,7 @@ Twenty rang. Natsu didn't write it.
 
 He got up from the table and walked down the hall. The drovers in the bays fell quiet as he went by, one after another, and turned their heads to watch him. Gosuke was coming the other way, slowly, his slate held against his chest.
 
-Natsu reached the nineteenth bay. The ring stood there in its frame, lit, the blue film steady across it. Through it he could see the dark trunks of the forest and a strip of gray sky, and nothing moving. The catch-tray inside the ring was empty.
+Natsu reached the ninth bay. The ring stood there in its frame, lit, the blue film steady across it. Through it he could see the dark trunks of the forest and a strip of gray sky, and nothing moving. The catch-tray inside the ring was empty.
 
 He reached out and pulled the cord himself, and the little bell on the far side rang once, out there among the trees.
 
