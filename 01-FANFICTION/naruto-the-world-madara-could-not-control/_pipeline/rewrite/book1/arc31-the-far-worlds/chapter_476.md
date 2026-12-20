@@ -142,7 +142,7 @@ Grass's bamboo world, where the stalks grew taller than the Hall and the settler
 
 Waterfall's fern world. Ninety-eight. Home.
 
-That made nine worlds home. Six held. Natsu went down the list in the small book in the evening, after the Hall had emptied, and checked each line twice against the register. Nine. Six. And five, still, with *No answer* after them in his steady hand.
+That made eight worlds home. Two held. Natsu went down the list in the small book in the evening, after the Hall had emptied, and checked each line twice against the register. Eight. Two. Five lines still blank, the furthest of the small worlds, Rain's among them, where Sasuke's thread would not yet reach. And five, still, with *No answer* after them in his steady hand.
 
 He counted the five on his fingers in the empty Hall. The second grain world. Grass's eastern timber world. Sand's salt-flat world. Waterfall's spring world. The meadow.
 
