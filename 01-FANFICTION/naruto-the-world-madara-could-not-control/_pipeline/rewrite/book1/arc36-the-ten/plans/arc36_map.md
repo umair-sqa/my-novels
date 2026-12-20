@@ -21,7 +21,7 @@ Defaults used here (Umair's to change):
 | 560 | Old Men | Madara | 22 Apr | Madara and Hashirama against the Weight. | Madara asks Hashirama to walk him home. |
 | 561 | The Valley Again | Hashirama | 23 Apr | Side by side as at the valley; Hashirama's wood holds the post. | Madara sends the clan away. |
 | 562 | Falling Stars | Suzu | 23 Apr | Suzu leads the four thousand and Shinjirō's children back to the city. | The last star falls upward. |
-| 563 | Pyre | Madara | 24 Apr | Madara's Pyre. | He takes the Weight down with him. |
+| 563 | Pyre | Madara | 24 Apr | Madara lifts the Weight into the void in his last star and feeds it his whole life; it falls into itself; the gate goes dark. | He falls. |
 | 564 | Walking Home | Hashirama | 24 Apr | Hashirama walks him back. | "We're home." |
 | 565 | Sandals | Sasuke | 25 Apr | Sasuke at the rim. | He finds Madara's sandals on the stone. |
-| 566 | Six of Ten | Ishiki | 26 Apr | The count of the Ten: six dead; the Tide and the Lantern send word. | The Tide asks for a truce. |
+| 566 | Three Left | Ishiki | 26 Apr | Madara's pyre by the stream; the slate: seven of the Ten dead; 63 of the hundred left; forty will follow the Tide. | The Tide asks for a truce. |
