@@ -6,7 +6,7 @@ Itachi had heard the song since it began.
 
 He heard it with the part of him that was not quite his own.
 
-The body Orochimaru had given him was made of ash and seal-ink and the grown flesh of a vessel, and it was held together by a binding that ran from the cellar under the Gate Hall up through the master stone and out to each of the twelve summoned like a set of reins.
+The body Orochimaru had given him was made of ash and seal-ink and the grown flesh of a vessel, and it was held together by a binding that ran from the cellar under the Gate Hall up through the master stone and out to each of the eleven summoned like a set of reins.
 
 Kushina held the reins. Seven chains of gold from her back, wrapped around the binding, kept anyone else's hand off them. Itachi could feel her chains in him at all times, a warm heavy weight at the base of his spine.
 

@@ -128,7 +128,7 @@ She rose from the well into the starlight, wrapped in gold and red, and the inst
 
 It was not the lullaby. It was a single high clear note like a struck bell, and it went out over the land in every direction, and Sasuke felt it go past the sleepwalkers and the brands and the leash. It went for the summoned.
 
-Far off across the valley, from the hall and the sickrooms and the bench-house, he felt them stand up. All of them at once. Twelve summoned, their bodies answering. Hashirama. Tobirama. Nagato. And in the field of flowers, inside the red cage, the figure in the dark coat swayed.
+Far off across the valley, from the hall and the sickrooms and the bench-house, he felt them stand up. All of them at once. Eleven summoned, their bodies answering. Hashirama. Tobirama. Nagato. And in the field of flowers, inside the red cage, the figure in the dark coat swayed.
 
 Behind Sasuke, on the road, a woman cried out.
 

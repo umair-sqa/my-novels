@@ -72,7 +72,7 @@ He drank all of it. He held out the cup for more. The younger sister filled it, 
 
 Sasuke came and sat down on the stone beside him. On the other side of the sandals.
 
-"He knew," he said. "He knew in March. He told me in this room. He said the Weight could only be put out by something bigger, and he was the only thing bigger, and that he'd been looking for a way to end for thirty years and here it was."
+"He knew," he said. "Long before. The last night I sat in this room with him, he said some things only end when something bigger walks into them. I thought he meant the war. He meant the Weight, and himself. He'd been looking for a way to end for thirty years."
 
 He stopped. "He said it the same way he said everything. As if he were telling me the time."
 

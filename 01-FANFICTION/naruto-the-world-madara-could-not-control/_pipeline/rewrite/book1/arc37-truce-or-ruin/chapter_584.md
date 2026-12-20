@@ -160,7 +160,7 @@ Hashirama breathed slowly against the rock, if a summoned body breathed. Out bey
 
 Sasuke closed his eyes.
 
-Sakura watched his throat move once. She knew that message. Itachi had said it in the crater a day ago, with his chest opened and his hand on his brother's head, and here it was again, carried up the spiral by Kakashi, who had brought word from the dead before.
+Sakura watched his throat move once. She knew that message. Itachi had said it before the fight, in the bowl, and again from the crater floor with two fingers raised, and here it was again, carried up the spiral by Kakashi, who had brought word from the dead before.
 
 Wait for what, she wanted to ask. For the release. For the moment the jutsu let each of them go. Orochimaru held the thread, and Orochimaru was asleep somewhere in the bowl with his head on a rolled cloak.
 

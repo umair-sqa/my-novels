@@ -48,7 +48,7 @@ Sasuke hit it.
 
 ---
 
-He hit it from below and to the right with the purple blade, aimed at the join of the neck and shoulder, everything he had behind it. The blade that had cut a Shell battalion's whole front line in two on the Ashen Plain. The blade that had taken the Gardener's arm off at the shoulder in the desert.
+He hit it from below and to the right with the purple blade, aimed at the join of the neck and shoulder, everything he had behind it. The blade that had cut a Shell battalion's whole front line in two on the Ashen Plain. The blade that had held a god tree's roots off Suna's walls in the desert.
 
 It went into the old man's gray robe and stopped.
 

@@ -138,7 +138,7 @@ Each of them went back through the arch, or back down the spirals, to their batt
 
 It went on all night.
 
-Shikamaru stopped counting at three hundred. The battalion heads, and then the station chiefs, and the Kage, and the clan heads. The summoned came last, in a group, near dawn. Minato and Kushina. Jiraiya with his hands in his sleeves. Tobirama, frowning. Hiruzen, with Enma's staff. Itachi.
+Shikamaru stopped counting at three hundred. The battalion heads, and then the station chiefs, and the Kage, and the clan heads. Minato and Kushina came with the Kage, his gray arm slung, her chains coiled at her wrists. The summoned came last, in a group, near dawn. Jiraiya with his hands in his sleeves. Tobirama, frowning. Hiruzen, with Enma's staff. Itachi.
 
 The summoned had little chakra of their own to give. They were dust and borrowed souls. But they could carry it. They could pass it on. They stood in front of Naruto in the gray hour before the lamps, one after another, the dead legends of the Leaf, and let him tie them in.
 

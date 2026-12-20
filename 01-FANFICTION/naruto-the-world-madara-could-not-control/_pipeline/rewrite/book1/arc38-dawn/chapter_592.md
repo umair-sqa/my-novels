@@ -1,6 +1,6 @@
 # Chapter 592: Signed
 
-*5 June, year nineteen. Noon, under Hamura's city, in the Gate Hall.*
+*5 June, year nineteen. Noon, Kōgetsu, in the Gate Hall.*
 
 They set the table a long arm's length from the ring, and no closer.
 
@@ -12,15 +12,15 @@ He had pegged the cord to the base of the arch and run it out across the floor a
 
 "Because the clause says through a gate," said Shikamaru. "And I don't want anybody arguing for the next hundred years about where a gate starts."
 
-So the table stood a long arm and a hand from the ring. It was the old war table, the long one from the council room upstairs, carried down by twelve Hyūga porters with the painted world wiped off its top. Seven chairs stood along the near side. On the far side, facing the ring, there were none.
+So the table stood a long arm and a hand from the ring. It was the old war table, the long one from the council room upstairs, carried down by twelve porters with the painted world wiped off its top. Eight chairs stood along the near side. On the far side, facing the ring, there were none.
 
 ---
 
 The Gate Hall was full by noon.
 
-It was a great round hall cut into the rock under Hamura's city, with twenty-six arches set into its wall in a ring, each one a tall circle of gray seal-stone, each one a road to somewhere. Most of them were lit now, a low steady glow.
+It was the great round hall at the heart of Kōgetsu, with twenty-six arches set into its wall in a ring, each one a tall circle of gray seal-stone, each one a road to somewhere. Most of them were lit now, a low steady glow.
 
-Since the sixteenth, since Sasuke gave the roads away, nobody could open a new one. But the old ones held. The land's twelve arches. The outposts. The stations' arch, patched. The far worlds.
+Since the sixteenth, since Sasuke gave the roads away, nobody could open a new one. But the old ones held. The arches to the nations. The outposts. The stations' arch, patched. The far worlds.
 
 The dead world's arch was the last in the ring. It had been dark since the fifteenth of May.
 
@@ -34,11 +34,11 @@ She stood beside the dead world's arch, fingers laced in front of her, gaze fixe
 
 The signers came in together at the noon bell.
 
-Gaara, in the Kazekage's white. Mei, with her hat. Darui for Cloud, tall and slouching, with his sword. Kurotsuchi for Stone in a plain dust-colored coat, her hair cropped short since the Cedarfall roots, a pencil stub behind her ear just like the boy's.
+Gaara, in the Kazekage's white. Chōjūrō for Mist, in the Mizukage's hat, with Mei a step behind him. Darui for Cloud, tall and slouching, with his sword. Kurotsuchi for Stone in a plain dust-colored coat, her hair cropped short since the Cedarfall roots, a pencil stub behind her ear just like the boy's.
 
 Tsuyu for Rain, very straight. Homura for the Leaf's council, old and stooped and grim, with his cane, and a step behind him, Naruto, sling across his chest, and Sasuke with his hands in his pockets.
 
-They did not sit at once. They stood behind the seven chairs in a line and faced the dark ring.
+They did not sit at once. They stood behind the eight chairs in a line and faced the dark ring.
 
 "Key it," said Shikamaru.
 
@@ -94,11 +94,11 @@ The forty never fight again, for anyone.
 
 The dead world is theirs, under watch, for as long as they live, to grow back if it can be grown.
 
-The ships of the western line, all forty, brought ashore below the Water coast arch for the families. *Sixteen to date,* Shikamaru read, *one each night, by the Mizukage's count.*
+The ships of the western line, all forty, brought ashore below the Water coast arch for the families. *Fifteen to date,* Shikamaru read, *one each night, by the Mizukage's count.*
 
 The archive and the names in it to be carried home by Kirie's watch, every page.
 
-Once a year, on a day of her choosing, Hotaru of the Hyūga branch to come through this arch and sit with the Lantern for one day, and come back.
+Once a year, on a day of her choosing, Hotaru to come through this arch and sit with the Lantern for one day, and come back.
 
 And the last clause. Sasuke's. In Shikamaru's flat voice, put into a clerk's words, though everyone in the hall knew the words Sasuke had used on the gate ring in May.
 
@@ -120,9 +120,9 @@ Homura bent over it with his lens for a long time. Then he straightened, and hit
 
 ---
 
-The seven signed after.
+The eight signed after.
 
-Gaara first, quick and neat. Then Mei, with a flourish that went off the edge of the sheet. Darui, slow, his tongue between his teeth. Kurotsuchi, in pencil, because she had forgotten her brush and refused to borrow one. Tsuyu. Homura, very small, at the bottom of his column, with a look on his face like a man drinking medicine.
+Gaara first, quick and neat. Then Chōjūrō, very carefully, as if the brush might bite. Darui, slow, his tongue between his teeth. Kurotsuchi, in pencil, because she had forgotten her brush and refused to borrow one. Tsuyu. Homura, very small, at the bottom of his column, with a look on his face like a man drinking medicine.
 
 Then Naruto. Left-handed. It took him a long time. His name came out large and crooked and leaning, and when he was done he studied it and grinned.
 

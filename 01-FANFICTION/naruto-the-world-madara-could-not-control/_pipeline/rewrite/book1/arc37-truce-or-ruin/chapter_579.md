@@ -112,7 +112,7 @@ On the far side. In the black.
 
 Naruto pulled Worn Kurama down over himself before the cold could reach him. Orange over his jacket, the fox's air close round his face. Beside him the purple came down over Sasuke, skin-close, plates locking flat.
 
-They stood on the trunk where it rose from the crater, a quarter mile from the dark gate ring. The crater spread away round them, gray and broken under the black sky. The forty were gone from round the ring. The Tide and the Lantern were gone. Ishiki had sent them all to the dead world through Sasuke's eye the day before.
+They stood on the trunk where it rose from the crater, a quarter mile from the dark gate ring. The crater spread away round them, gray and broken under the black sky. The forty were gone from round the ring. The Tide and the Lantern were gone. Sasuke had sent them all to the dead world through his eye the day before, while he still could.
 
 Naruto tipped his head back.
 

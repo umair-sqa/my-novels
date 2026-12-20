@@ -130,7 +130,7 @@ Inside, the twenty-six arches stood dark in their long row, and the master stone
 
 Ren did not look at the floor. He walked over it quickly.
 
-The Council was sitting late upstairs in the bench-house. He gave his report standing, short and plain: thirty-seven converts found in Konoha and Kiri, all marked, all awake on the night of the eleventh, all now in cells. The fruit, eaten years ago. The bell.
+The Council was sitting late upstairs in the bench-house. He gave his report standing, short and plain: twenty-six converts found in Konoha and Kiri, all marked, all awake on the night of the eleventh, all now in cells. The fruit, eaten years ago. The bell.
 
 Then he sat down on the bench along the wall, at the back, where he always sat, and put his head against the wall and closed his eyes.
 

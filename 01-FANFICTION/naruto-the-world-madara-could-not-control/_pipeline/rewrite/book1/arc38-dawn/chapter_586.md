@@ -32,9 +32,7 @@ She had not believed it would. She had stood in the gate hall on the moon and wa
 
 Whatever it promised Naruto about the ships, it's gone now. It's on the other side of the dark and it never comes back.
 
-She had thought about the clause in the night, lying awake in the village with the sea loud under the window. *Before the dead world, the coast. Every ship.*She had thought about the clause in the night, lying awake in the village with the sea loud under the window. *Before the dead world, the coast.
-
-Every ship.* And it had not. It had gone straight to the dead world the day before the fight on the trunk, because Ishiki sent it there, because the hour left room for nothing more.
+She had thought about the clause in the night, lying awake in the village with the sea loud under the window. *Before the dead world, the coast. Every ship.* And it had not. It had gone straight to the dead world the day before the fight on the trunk, because Sasuke's eye sent it there, because the hour left room for nothing more.
 
 So she had decided not to expect it. That was easier.
 
@@ -74,7 +72,7 @@ It rode in on the flat water to the beach as gently as a hand setting down a cup
 
 "Who was carrying it?" Mei said.
 
-"Nobody, Lady Mizukage. That's the thing." The old man looked down into his tea. "The water was carrying it. Just the water. All by itself."
+"Nobody, Lady Mei. That's the thing." The old man looked down into his tea. "The water was carrying it. Just the water. All by itself."
 
 ---
 
@@ -136,7 +134,7 @@ Zabuza kept his eyes forward when she reached him. He was studying the *Hokuyō*
 
 "Three so far. One a night."
 
-Zabuza grunted. He stood a while longer. Then he looked at her for the first time, down from his height, and his eyes went to the hat, and the robe, and back to her face.
+Zabuza grunted. He stood a while longer. Then he looked at her for the first time, down from his height, and his eyes went over the blue robe, and back to her face.
 
 "You're the Fifth," he said.
 
@@ -168,7 +166,7 @@ Haku let her. His face did not change. But he left his hand there until she let 
 
 At sunset Zabuza came back up the beach and stood by the table where Mei sat.
 
-The light was going red on the water. Down the sand, the families had lit their fires, and somebody had begun to sing an old Mist fishing song, thin and slow, and others had taken it up. The two ships lay dark against the red sea.
+The light was going red on the water. Down the sand, the families had lit their fires, and somebody had begun to sing an old Mist fishing song, thin and slow, and others had taken it up. The three ships lay dark against the red sea.
 
 "It's a good thing," Zabuza said abruptly. "This. Bringing them in."
 

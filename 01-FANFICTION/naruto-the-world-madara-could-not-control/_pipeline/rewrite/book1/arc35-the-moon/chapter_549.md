@@ -30,7 +30,7 @@ They had not been needed together since the Ashen Plain, four years ago.
 
 At five, before the Mirror came, they had eaten together in the street, as they did every morning, sitting on the curb in a row in front of an empty house. Nine of them. Shun at one end with his one-tomoe eye half shut against the lamplight. Ren beside him, sleeves pulled over his hands, counting heads out of habit.
 
-Hotaru, back from the crater floor, with her ruined eyes closed and her face turned up toward the bowl's silver lamps. And the other six, who had come out of the same lab under the same aqueduct, numbered, small, half dead, eighteen years ago, and had been a family ever since, because nobody else had wanted to be theirs.
+Hotaru, back from the crater floor, with her ruined eyes closed and her face turned up toward the bowl's silver lamps. And the other five, who had come out of the same lab under the same aqueduct, numbered, small, half dead, eighteen years ago, and had been a family ever since, because nobody else had wanted to be theirs.
 
 Akane was the second. She had always been the second. The first had died in the lab before any of them could remember her face.
 

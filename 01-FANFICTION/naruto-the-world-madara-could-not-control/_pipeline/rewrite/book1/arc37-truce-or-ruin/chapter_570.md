@@ -82,7 +82,7 @@ They had stopped coming one or two at a time. They came down the trunk in the ni
 
 Natsu sat in the register room all night with the bells ringing over his head and the runners coming and going, and wrote it as it came.
 
-In the south galleries, Kiba and Akamaru. Akamaru was nineteen years old and his muzzle was white and he had been told three times to stay in the barracks, and he had come anyway.
+In the south galleries, Kiba and Akamaru. Akamaru was twenty-six years old and his muzzle was white and he had been told three times to stay in the barracks, and he had come anyway.
 
 The runner said the old dog had gone for the throat of the thing in the gallery and held on while Kiba's whole team came in round it. He had held on until it was dead. Then he had lain down.
 

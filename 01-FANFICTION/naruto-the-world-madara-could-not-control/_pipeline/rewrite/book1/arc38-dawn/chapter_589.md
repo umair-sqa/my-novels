@@ -70,7 +70,7 @@ Karin came forward. Her eyes skipped the doors. They went to Rasa, and then, car
 
 Karin nodded and went to sit in the shade of the cliff by the Third's door, with the water skin across her knees, and closed her eyes. She was tired. Gaara could see it.
 
-Three releases in four days, and another three days on the Raikage's mountain before that, waiting while the old man walked the Cloud pass from end to end and argued with Darui about the roads and finally said, at the top, in the snow, on the twenty-sixth, *Now, girl. Now, while I'm in a good mood.*
+Three releases in four days: the bridge in Wave, then straight through the arches to Cloud, where the old man had walked the Cloud pass from end to end, arguing with Darui about the roads, and finally said, at the top, in the snow, on the twenty-sixth, *Now, girl. Now, while I'm in a good mood.*
 
 Darui had written it to Gaara in a letter. A short letter. Darui never wrote long letters. *He told me I'd grown. He said it twice. Then he said now. The snow had stopped. Strange, what you remember. But it had.*
 

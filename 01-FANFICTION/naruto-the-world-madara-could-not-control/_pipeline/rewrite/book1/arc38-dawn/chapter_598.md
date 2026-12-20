@@ -20,7 +20,7 @@ Nobody had sent word. Natsu had told three people. He halted where the lanterns'
 
 ---
 
-It was Sae. She sat at the white table in her good coat, with Okabe's reading glasses pushed up in her gray hair, and her two girls beside her, wrapped in a blanket against the dawn cold. The older one had a book of her own on her knee. A child's ledger, ruled in pencil.
+It was Sae. She sat at the white table in her good coat, with ink on her fingers, and their two girls beside her, wrapped in a blanket against the dawn cold. The older one had a book of her own on her knee. A child's ledger, ruled in pencil.
 
 "He never got to do it alone either," said Sae. "In nineteen years, never once. Every time he went to read a count, half the land turned up. It used to drive him wild." She smiled. "Sit down. You've got an hour."
 
@@ -30,7 +30,7 @@ Natsu sat down beside her. His hands were shaking a little on the book. He put t
 
 They kept coming, through the dark.
 
-Most of them were known to him, and that surprised him most. He had written their names. In the muster lists, thank every god, and and the station rosters and the ration books and the battalion rolls, nineteen years of lists, and as they came into the lantern light one by one he found he could put a line to every face.
+Most of them were known to him, and that surprised him most. He had written their names. In the muster lists, thank every god, and the station rosters and the ration books and the battalion rolls, nineteen years of lists, and as they came into the lantern light one by one he found he could put a line to every face.
 
 Hōjō, who led the Leaf's First, bandaged round the head, and two of his captains. Konohamaru, cradling his grandfather's hat, and Mirai, and Kurenai.
 
@@ -134,7 +134,7 @@ He went on. Water. Lightning. Earth. Rain. Grass, which had lost so much. Waterf
 
 Down in the crowd, Tamio held up his tally-stick, and Kenji beside him jumped up and down.
 
-"Of the dead world," Natsu read, and paused, and read on, "under treaty, forty. And one shoot of barley. As counted by Hotaru of the Hyūga, on the fifth of June."
+"Of the dead world," Natsu read, and paused, and read on, "under treaty, forty. And one shoot of barley. As counted by Hotaru, on the fifth of June."
 
 Hotaru, by the stone, covered her mouth.
 

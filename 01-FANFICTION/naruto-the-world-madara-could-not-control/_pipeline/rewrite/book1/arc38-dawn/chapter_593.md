@@ -64,7 +64,7 @@ Perhaps he had not. Or had, and could not remember. It came to the same thing.
 
 He paused, and balanced the rice ball on one knee.
 
-"And then I remember waking up on a stone floor on the moon with a red-haired woman holding my hand and crying." He shook his head. "In between there was something. A long time of something. But it's gone."
+"And then I remember waking up on a stone floor on the moon with a dark-haired woman with pale eyes holding my hand and crying." He shook his head. "In between there was something. A long time of something. But it's gone."
 
 "Ishiki," said the boy.
 

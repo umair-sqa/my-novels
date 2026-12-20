@@ -148,7 +148,7 @@ Haru's eyes, above the bark, stayed shut. But the hand that held the child's mov
 
 Kurotsuchi had to look away.
 
-She thought of her grandfather. Ōnoki, who had died in the spring of last year in his bed in Iwa, very small and very old and very cross about it, with Kurotsuchi holding his hand.
+She thought of her grandfather. Ōnoki, who had died in the spring of last year in his chair by the window in Iwa, asleep, very small and very old, and had not woken to be cross about it.
 
 He had said, near the end, when she asked him if he was afraid, *Afraid? I've been a Kage for fifty years, girl. I've been afraid of everything. You just keep standing on it.* After that he told her to stop crying on his blanket.
 

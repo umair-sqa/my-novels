@@ -14,11 +14,13 @@ He read every one.
 
 The register room had been a Hyūga counting house before the war.
 
-It was a long low room cut into the rock of the third gallery, with a window at one end that looked out over the bowl and shelves on every wall, and a desk the length of the room that a Leaf carpenter had made for Okabe in the first month of the moon siege, out of planks from a broken cart.
+It was a long low room cut into the rock of the third gallery, with a window at one end that looked out over the bowl and shelves on every wall, and a desk the length of the room.
 
-Okabe had sat at the window end. Natsu sat there now.
+A Leaf carpenter had made it for Okabe in the bench-house years ago, out of planks from a broken cart, and in March it had come up through the arch in four pieces.
 
-He had not meant to. In October, after the cough took Okabe, Natsu had come into the room on the first morning and sat at the other end, the door end, where he had always sat. He had sat there for a week.
+In the bench-house Okabe had sat at the window end. Up here, Natsu had put the window end where the window was, and sat there.
+
+He had not meant to. In October, after the cough took Okabe, Natsu had come into the bench-house room on the first morning and sat at the other end, the door end, where he had always sat. He had sat there for a week.
 
 And then one morning he had come in and the window end was empty and the light was on the desk there, and the register lay open where Okabe had left it, and Natsu had found himself walking down the room and sitting down in the old man's chair before he had decided anything.
 
@@ -110,7 +112,7 @@ Natsu sat back in the old chair, and it creaked.
 
 He had Isamu already. Two lines, in the second book, in the Saltglass list: *Isamu. Deckhand. Mist. Saltglass, at sea.* Nothing else. Nobody had known anything else.
 
-He found the line. He dipped his brush. And in the narrow space beside it he wrote, very small, *Pulled the Mizukage from the water.*
+He found the line. He dipped his brush. And in the narrow space beside it he wrote, very small, *Pulled Lady Mei from the water.*
 
 ---
 
@@ -130,7 +132,7 @@ He wrote the number at the bottom of the fourth book's last page, in the ruled b
 
 He did not give it to the Council first.
 
-He took the arch down to the land at noon, through the Gate Hall, with the scrap of paper folded in his breast pocket, and walked the three miles from the Kōgetsu gate to the house at the end of the river lane where the plum tree was.
+He took the arch down to the land at noon, through the Gate Hall, with the scrap of paper folded in his breast pocket, and walked home. His own house, down the slope from the bench-house, where the plum tree stood.
 
 Sae was in the garden. She was hanging washing on a line between the house and the tree, with a basket at her feet, and the two girls were sitting on the step shelling peas into a bowl. The younger one saw him first and stood up and the bowl went over.
 
@@ -142,7 +144,7 @@ She looked at his face. Then at the paper in his hand. She folded the sheet slow
 
 "It's done."
 
-"He always said he'd finish it." She came down the garden to him. She was small and round and gray-haired, with Okabe's old reading glasses pushed up on her head, which she had worn since October and never needed.
+"He always said he'd finish it." She came down the garden to him. She was small and quick, with ink on her fingers from the girls' lessons. She had cooked for the bench-house in the first winter, and Okabe had eaten at her table every week for eighteen years.
 
 "He used to say, Sae, when it's done I'll come and sit under the tree and you can bring me tea and I'll never count anything again."
 
@@ -160,15 +162,15 @@ They sat under the plum tree, the four of them, on a blanket. The plums were sma
 
 Sae poured the tea. She did not ask about the number. She asked about the moon, and the air, and whether it was true about Naruto's arm, and whether the Uchiha boy had really lost his eye, and Natsu told her what he could.
 
-When he left, at the gate, she put her hand on his sleeve.
+When he left again for the arch, at the gate, she put her hand on his sleeve.
 
-The older girl had walked him down the lane that far. She was twelve or so, with her father's long jaw, and she had barely spoken since lunch. Now she stood beside her mother with her arms folded.
+The older girl had walked him down the lane that far. She was twelve or so, with Natsu's own long jaw, and she had barely spoken since lunch. Now she stood beside her mother with her arms folded.
 
 "Can I see it?" she said. "The book. Sometime."
 
 Natsu considered her. "It's long," he said. "And it's mostly names."
 
-"I know. He showed me how he ruled the columns." She lifted her chin. "I want to see if you do it right."
+"I know. Old Okabe showed me how he ruled the columns." She lifted her chin. "I want to see if you do it right."
 
 Sae laughed, sudden and helpless, with her hand over her apron pocket.
 
@@ -176,7 +178,7 @@ Sae laughed, sudden and helpless, with her hand over her apron pocket.
 
 "There's nothing to count now. It's over."
 
-"That's the half he never got to." She smiled up at him, Okabe's glasses on her head. "He always said the count of the dead was the easy half. You could do it sitting down."
+"That's the half he never got to." She smiled up at him. "He always said the count of the dead was the easy half. You could do it sitting down."
 
 ---
 

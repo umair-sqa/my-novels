@@ -68,7 +68,7 @@ The Mirror came after her. Its Susanoo filled the tunnel from wall to wall, ribs
 
 Akane came out of the gallery mouth into the street on her hands and knees.
 
-The nine were waiting. In a ring, in the middle of the street, in front of the empty houses. Ren, Shun, Hotaru, the six others. And in the gap in the ring, waiting for her, a Waterfall Enjin with his hands held out to both sides.
+The nine were waiting. In a ring, in the middle of the street, in front of the empty houses. Ren, Shun, Hotaru, the five others. And in the gap in the ring, waiting for her, a Waterfall Enjin with his hands held out to both sides.
 
 Ryō. Sixteen, afraid only of his grandmother, with dried blood still under his nose from the crater floor.
 

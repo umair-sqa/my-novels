@@ -46,7 +46,7 @@ Chōjūrō's eyes went there every morning, out of habit. He had stood on the de
 
 The Second followed his gaze.
 
-"She'll build it back," he said. "Your Mizukage. The fleet."
+"She'll build it back," he said. "The Fifth. With you to sign for the timber."
 
 "She means to."
 
@@ -84,17 +84,17 @@ Mei came down from the tower at the second bell.
 
 She had come back from the Water coast the night before, through the arch and up the coast road by fast boat, for this. Eleven ships lay on the beach under the headland now. Chōjūrō had heard her say so in the tower, flat and tired, to the clerk who brought her tea.
 
-She walked down the quay toward them in her blue robe, with her hat under her arm, and Karin beside her in a borrowed Mist coat.
+She walked down the quay toward them in her blue robe, with Karin beside her in a borrowed Mist coat.
 
 The Second saw her coming. He turned and bowed to her the same deep courtly bow he had given the child.
 
-"Lady Mizukage," he said. "Good morning. I don't believe we've met."
+"My lady," he said. "Good morning. I don't believe we've met."
 
 Mei stopped in front of him.
 
 "We have," she said. "Several times. You introduced yourself to me in February at the bench-house, and again in March on the moon, and again on the twelfth of April on the north wall at Hamura's city in the middle of a Swarmer assault."
 
-"I remember the assault. It was very loud." He considered her. "But I'm afraid I don't remember you, Lady Mizukage. Which is unforgivable. I'll have to introduce myself properly, so that I do."
+"I remember the assault. It was very loud." He considered her. "But I'm afraid I don't remember you, my lady. Which is unforgivable. I'll have to introduce myself properly, so that I do."
 
 Mei's mouth twitched.
 

@@ -114,7 +114,7 @@ The east stair. A man in a wheelchair on the landing, and a man of thirty-seven 
 
 The long hall, empty except for one. Shikamaru, alone at the war table in the middle of his chalk map, with his hand flat on the floor of the hall where every chalk line met. Where the circle was that said Naruto.
 
-And the summoned. Hinata saw them. On the crater floor, far off, outside the moon, at the foot of the tree where Itachi and Jiraiya had fought the last two of the hundred. Two figures standing.
+And the summoned. Hinata saw them. Down in the bowl, under the lamps, at the foot of the gray trunk where it came up through the city floor, where Itachi and Jiraiya had fought the last two of the hundred. Two figures standing.
 
 One in a dark cloak, cracked, and one with white hair and two old toads on his shoulders. And with them, round them, come down out of the galleries, Tobirama, Hiruzen with his staff. Hashirama, gray, enormous, with his cracked hand on the bark of the trunk itself.
 

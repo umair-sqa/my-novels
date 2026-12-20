@@ -38,7 +38,7 @@ Sasuke looked at the hole for a moment longer.
 
 Kakashi nodded. He reached into the pouch at his hip and took out a kunai, an ordinary one, three-pronged, with a seal wound round the grip in thin black lines. He stepped to the gallery wall beside the hole and drove the kunai into a crack in the stone, hard, until it stood there humming.
 
-Minato's mark. He had learned it four years ago, in a hurry, on the land, with the Choir's sleepwalkers coming down the river roads and no time to learn it well.
+Minato's mark. He had learned it four years ago, in a hurry, on the land, with the Count's sleepwalkers coming down the river roads and no time to learn it well.
 
 Minato had stood over him in a muddy field, the gray left arm strapped across his chest, his good right hand gripping Kakashi's shoulder, and said, *Again. Faster. You're thinking about it. Stop thinking.*
 
