@@ -93,3 +93,4 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 74 | The Count | Edda | `arc05-beyond-the-mothers-range/chapter_74.md` |
 | 75 | The Last Den | Kesh | `arc05-beyond-the-mothers-range/chapter_75.md` |
 | 76 | The Warden | Edda | `arc05-beyond-the-mothers-range/chapter_76.md` |
+| 77 | Thaw | Kesh | `arc05-beyond-the-mothers-range/chapter_77.md` |
