@@ -48,7 +48,7 @@ She sprang again and caught it by the throat.
 
 They went down together. Its legs beat the grass. She held until they slowed and stopped.
 
-Up the meadow, the rest of the herd stood with their heads high and their bodies turned to her. None of them came down.
+Up the meadow, the rest of the herd stood with their heads high and their bodies turned to her. They stayed where they were.
 
 She dragged the young one under a low shelf of rock and ate it alone.
 
@@ -122,7 +122,7 @@ Kesh put her muzzle to it.
 
 The smell rose out of the grooves and the black stone, thick and deep, stronger than any mark Mother had left along the cave paths.
 
-Another dragon. Not Mother.
+Another dragon. A stranger.
 
 She drew in another breath, slowly. There was a weight in it, a sharpness under the musk, a heat that clung to the rock, and she knew without knowing how that it was a male, and large. Larger than Mother.
 
