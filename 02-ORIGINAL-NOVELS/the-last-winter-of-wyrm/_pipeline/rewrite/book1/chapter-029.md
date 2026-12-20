@@ -118,7 +118,7 @@ She could smell the blood on the small one's face now. Up close, it was the same
 
 And Kesh was full.
 
-Her belly was still tight from the hound. Her body did not want meat. It wanted the other thing, the sweet smell, which was not on the small one at all but on a pouch at her side, a canvas thing tied to her belt. Kesh's head turned toward it before she meant it to.
+Her belly was still tight from the barking animal. Her body did not want meat. It wanted the other thing, the sweet smell, which was not on the small one at all but on a pouch at her side, a canvas thing tied to her belt. Kesh's head turned toward it before she meant it to.
 
 The small one saw her head turn.
 

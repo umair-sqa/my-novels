@@ -64,7 +64,7 @@ The sheep's smell was strong, and the smoke was stronger, and under both of them
 
 Iron.
 
-Kesh knew that smell. It was the smell of the humans' things. It had been on the cage and on the hounds' collars and on the stick that had gone into Mother's shoulder. It was the smell of the long healed gash on Mother's flank when Mother came in from the snow that first winter, before the wolves, before any of it.
+Kesh knew that smell. It was the smell of the humans' things. It had been on the cage and on the barking animals' collars and on the stick that had gone into Mother's shoulder. It was the smell of the long healed gash on Mother's flank when Mother came in from the snow that first winter, before the wolves, before any of it.
 
 It was under the grass. All around the sheep. In a ring.
 

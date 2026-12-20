@@ -10,9 +10,9 @@ It moved. That was the worst of it. At first it had been above them, over the fo
 
 Mother lay in the bowl with her head toward the right-hand mouth and listened to it.
 
-She had not gone out since the hounds. The flap of her jaw had begun to knit, gray and puckered along the edges, and the punctures on her forelegs had closed. But the torn wing still hung loose from her side, and when she stood she stood slowly, like the old elk in the snow.
+She had not gone out since the barking animals. The flap of her jaw had begun to knit, gray and puckered along the edges, and the punctures on her forelegs had closed. But the torn wing still hung loose from her side, and when she stood she stood slowly, like the old elk in the snow.
 
-She hunted nothing. She ate what was left of the hound. Then she ate nothing.
+She hunted nothing. She ate what was left of the barking animal. Then she ate nothing.
 
 Kesh and Rook and Wisp went down the left-hand mouth to the room of hanging teeth and caught the small quick things that lived there, and the pale blind crawlers along the dark water beyond it.
 
@@ -122,7 +122,7 @@ Mother stopped.
 
 They looked at each other down the length of the passage. Neither of them moved. The swimmer's jaws opened, slowly, wide, wider than Kesh's whole body, and a long low hiss came out of it, and its plated back rose and swelled.
 
-Mother's crest came up. Her throat swelled. Kesh smelled the hot smell rising in her, the smell from the pool, from the passage full of burning hounds.
+Mother's crest came up. Her throat swelled. Kesh smelled the hot smell rising in her, the smell from the pool, from the passage full of burning barking animals.
 
 The fire did not come.
 
@@ -142,7 +142,7 @@ She had let it roll her all the way around, and she came over on top of it as it
 
 She did not try to pull the leg free. She put her head down and bit into the side of its neck, behind the jaw, where the plates ended.
 
-The swimmer thrashed. It thrashed so hard that Mother was thrown against the wall and back, and back again, and its tail lashed the passage floor and cracked the stone. She held on. She held on with her eyes shut, the way Rook had held the hound. Her jaws worked deeper.
+The swimmer thrashed. It thrashed so hard that Mother was thrown against the wall and back, and back again, and its tail lashed the passage floor and cracked the stone. She held on. She held on with her eyes shut, the way Rook had held the barking animal. Her jaws worked deeper.
 
 The swimmer's jaws opened. Mother's foreleg came free.
 

@@ -68,7 +68,7 @@ The mules shifted on their rope. One of them lifted its head and blew through it
 
 They had smelled Mother.
 
-High above, at the camp on the mountain's shoulder, a hound began to bark. It was a single hound, and the bark was thin and far away, and it went on and on, and then a human voice up there shouted once and the barking stopped.
+High above, at the camp on the mountain's shoulder, a barking animal began to bark. It was a single barking animal, and the bark was thin and far away, and it went on and on, and then a human voice up there shouted once and the barking stopped.
 
 Nobody in the near camp woke. The human by the fire lifted its head and looked up the slope toward the sound for a while. Then it put another stick on the fire and sat back down.
 

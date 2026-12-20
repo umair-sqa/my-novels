@@ -62,7 +62,7 @@ The first two went for her face. They came in from either side, low, and leaped 
 
 The second one got her by the side of the jaw. It hung there, its teeth sunk in, its long body swinging, its legs scrabbling against her neck.
 
-Mother slammed her head against the wall of the passage. The hound let go. It fell. It did not get up.
+Mother slammed her head against the wall of the passage. The barking animal let go. It fell. It did not get up.
 
 The rest held off at first.
 
@@ -72,7 +72,7 @@ And while her head was on them, the others came in low along the walls.
 
 They hit her all at once, everywhere. On her forelegs. On her shoulders. On her neck, two of them, hanging. On her wing where it lay along her side, and Kesh heard the membrane tear. They were biting and letting go and biting again, the way the gray animals had bitten Kesh, but faster, harder, and there were so many that Mother could not turn to all of them.
 
-There was no room to turn in the passage. She lay where she was with her body across the gap and fought with her head and her forefeet. Her jaws came down and came up with a hound in them, and threw it. Her forefoot came down on another. Her head swung into the wall again and crushed one against the rock.
+There was no room to turn in the passage. She lay where she was with her body across the gap and fought with her head and her forefeet. Her jaws came down and came up with a barking animal in them, and threw it. Her forefoot came down on another. Her head swung into the wall again and crushed one against the rock.
 
 They kept coming.
 
@@ -84,7 +84,7 @@ It came low along the wall, under Mother's forelimb, through the narrow space be
 
 It was bigger than Kesh. Taller in the shoulder and longer in the leg. It came into the domed room with its head down and its teeth out, and it went straight for Wisp, because Wisp was the smallest.
 
-Wisp went up. She went up the side of the domed room like a lizard up a tree, finding holds in the old dark seams that nobody else could see, and the hound leaped after her and its jaws closed on her hindleg and pulled her down.
+Wisp went up. She went up the side of the domed room like a lizard up a tree, finding holds in the old dark seams that nobody else could see, and the barking animal leaped after her and its jaws closed on her hindleg and pulled her down.
 
 Kesh hit it in the side.
 
@@ -94,11 +94,11 @@ Rook hit it from the other side.
 
 He came across the domed room in his straight blind charge with his short leg skipping and his jaws wide, and he took it by the throat.
 
-He got it high, under the jaw, in the thick rough fur, and it shook him hard from side to side. But he held. He held with his eyes shut and his whole body flapping off the hound's neck like a rag.
+He got it high, under the jaw, in the thick rough fur, and it shook him hard from side to side. But he held. He held with his eyes shut and his whole body flapping off the barking animal's neck like a rag.
 
 Kesh got its foreleg.
 
-She bit down above the foot, the way she had bitten the wolf, and felt the bones move, and held. The hound went down on that side. It went down with Rook on its throat and Kesh on its leg, and it fought, and they held it, and Wisp came down off the wall with her narrow jaws open and bit it on the nose, and it screamed.
+She bit down above the foot, the way she had bitten the wolf, and felt the bones move, and held. The barking animal went down on that side. It went down with Rook on its throat and Kesh on its leg, and it fought, and they held it, and Wisp came down off the wall with her narrow jaws open and bit it on the nose, and it screamed.
 
 It was a long time before it stopped.
 
@@ -110,7 +110,7 @@ It was orange. It was coming from the gap, from the place where Mother lay, and 
 
 Then a stink, of burned hair and burned flesh, rolling in through the gap in a black cloud.
 
-Then the screaming of the hounds, and their claws, many of them, going away down the passage, fast. Yelping. Fading.
+Then the screaming of the barking animals, and their claws, many of them, going away down the passage, fast. Yelping. Fading.
 
 Then nothing.
 
@@ -122,17 +122,17 @@ She came in slowly. She had to turn her shoulders to fit through the gap, and wh
 
 There were punctures along both forelegs, rows of them, small and deep. The wing that had lain along her side was torn from the trailing edge almost to the second finger, and she held it half open, away from her body, so it would not drag.
 
-She did not lie down at once. She stood over the three of them and smelled each one. Rook first, along his neck where the hound had shaken him. Then Wisp, longer, at the hindleg.
+She did not lie down at once. She stood over the three of them and smelled each one. Rook first, along his neck where the barking animal had shaken him. Then Wisp, longer, at the hindleg.
 
-The hound's teeth had gone in above the hock and come out again, and the leg bled, but it held Wisp's weight. Mother licked it. She licked it slowly, the way she had licked the crack in the eggshell, until the bleeding slowed.
+The barking animal's teeth had gone in above the hock and come out again, and the leg bled, but it held Wisp's weight. Mother licked it. She licked it slowly, the way she had licked the crack in the eggshell, until the bleeding slowed.
 
 Then Kesh. Mother's nostrils went over her face, her crest, the old notch, her chest. She found nothing there that was not Kesh's own, and her breath went out of her in a long low rumble, and she lay down.
 
-She lay down on her good side with the torn wing folded loose over the three of them, and the dead hound beside them, and she did not get up.
+She lay down on her good side with the torn wing folded loose over the three of them, and the dead barking animal beside them, and she did not get up.
 
 ---
 
-They ate the hound before the bright time.
+They ate the barking animal before the bright time.
 
 Mother opened it. She held it down with a forefoot and tore the belly with her teeth, one pull, and pushed it toward them with her snout, and they went in under her chin and fed.
 

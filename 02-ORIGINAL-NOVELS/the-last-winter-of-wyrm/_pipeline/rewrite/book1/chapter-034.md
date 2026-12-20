@@ -72,7 +72,7 @@ She swallowed and it did not help. She lay with her chin on the stone and breath
 
 Mother lifted her head and looked at her across the dark.
 
-She came over. She put her nose to Kesh's throat, just where the ache was, and breathed in, long and slow. Then she breathed out, and the air of it was hot, and smelled of the passage full of burning hounds.
+She came over. She put her nose to Kesh's throat, just where the ache was, and breathed in, long and slow. Then she breathed out, and the air of it was hot, and smelled of the passage full of burning barking animals.
 
 She lay down again with her chin across Kesh's back, and stayed there until Kesh slept.
 
