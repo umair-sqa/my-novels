@@ -44,7 +44,7 @@ They stopped just inside the hole.
 
 Their heads turned. Their voices went quick and high. One pointed at the ridged black floor. Another lifted his lamp toward the orange seams running through the walls, some thin as a claw, some as wide as a hand. The man with the pole raised it higher, and the light reached the roof, and the seams glowed all over the dark.
 
-Kesh watched their faces from the shadow. They had never seen it before. None of them had.
+Kesh watched their faces from the shadow. They had never seen it before, any of them.
 
 They came out onto the floor. Their boots scraped on the ridges.
 
