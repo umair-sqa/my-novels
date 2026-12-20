@@ -9,7 +9,7 @@ Defaults used here (Umair's to change):
 - The Tide keeps the ships clause from the far side: it set the sea to lift them before it left; one ship comes ashore below the Water coast arch each night until all forty lie on the beach.
 - The truce is signed through the open dead world ring in the Gate Hall; the Tide never steps through.
 - Hashirama goes at Madara's post beside the sandals; Tobirama goes with Hiruzen at the border stone.
-- The count of the dead (alliance, all fronts): 2,311,406 by Natsu's register on 30 May.
+- The count of the dead (alliance, all fronts): 2,368,914 by Natsu's register on 30 May.
 
 | Ch | Title | POV | Date | Beats | Ends |
 | --- | --- | --- | --- | --- | --- |
