@@ -38,7 +38,7 @@ At the top of the first rise he stopped and pointed east with his staff.
 
 She looked. Far down, under the north crags, the widow's holding lay small and gray among its stone walls. The pen was gone. The Company's timber was gone. A thin smoke went up from the hut.
 
-"Her nephew took her the March's paper," said Col. "Company men pulled the pens down a week after. She's got her sheep back on it. Twelve of the Company's forty, too. Nobody came for them."
+"Her nephew took her the March's paper," said Col. "Company men pulled the pens down a week after. She's got her sheep back on it. Twelve of the Company's forty, too. Nobody came for them, and the March let her keep them against the rent."
 
 "Twelve were never found."
 
@@ -146,7 +146,7 @@ Beside them the grass was flattened in a long oval, pressed down into the thin s
 
 On the rock beside the flattened grass, at the height of a lying animal's head, there was a dark smear. Dried. Rubbed across the stone, as if something had pressed its head there and dragged it, once. In the smear, caught in a crack, there was a single scale, small and dark.
 
-Edda knelt and looked at it a long time.
+Edda knelt and looked at it.
 
 She did not take it.
 
@@ -186,7 +186,7 @@ The slab on the western ridge, and its three sets of marks, measured. The escarp
 
 She read it through twice against her field notes. She found one distance wrong and corrected it, and initialed the correction.
 
-When the ink was dry she closed the book and tied it and set Fenn's seal back over the band, and put it in the case.
+When the ink was dry she closed the book and tied it and put it in the March's case and locked it with the key Fenn had left her.
 
 ---
 
@@ -234,6 +234,8 @@ She wrote nothing about what it meant. She had never written that.
 
 She sat with the pen over the page a long time, while the lamp hissed and the wind moved the canvas and, outside, the guard set down his lantern and sat.
 
-Then she wrote the last line, and blotted it, and left the book open on the table to dry.
+She turned back, before the last line, to the page from the spring before. *Hollin leased by the Company.* Under it, small, in the space she had left there a year ago, she wrote: *Rafe not told. My doing.*
+
+Then she turned forward again, and wrote the last line, and blotted it, and left the book open on the table to dry.
 
 *The young one went west.*

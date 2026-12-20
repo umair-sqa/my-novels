@@ -22,7 +22,7 @@ Varro came out of the command tent before they reached the pen.
 
 "Well?"
 
-"Found the mouth." Corrick stopped and breathed. "Under a shelf below the north crags. Narrow. You'd have to crawl to get a man in. Goes back deep."
+"Found the mouth." Corrick stopped and breathed. "Under a shelf below the north crags. Narrow. No wider than a cart. Goes back deep."
 
 "You saw them?"
 
@@ -46,7 +46,7 @@ He straightened.
 
 "Holloway?"
 
-"Six on the west path. Four under the shelf. The rest stay with me below until they break." Holloway did not look up from the dogs. "These have worked the Stonewake cuts. They'll hold a line."
+"Six on the west path. Four under the shelf. That's all ten. I'll be with the west six." Holloway did not look up from the dogs. "These have worked the Stonewake cuts. They'll hold a line."
 
 Corrick said nothing. He looked at the dogs for a while, and then at the crags.
 

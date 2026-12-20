@@ -12,7 +12,7 @@ Black rock showed along the ridges. Water ran under the drifts, loud, and in the
 
 She went off the crag into the wind.
 
-It carried her farther than it had all winter. Her wings were longer than they had been when the snow came. Her tail was longer. When she came down on a ridge her claws went deep into the soft earth, and when she looked at her shadow on the ground it was nearly as long as Mother's.
+It carried her farther than it had through all the deep cold. Her wings were longer than they had been when the snow came. Her tail was longer. When she came down on a ridge her claws went deep into the soft earth, and when she looked at her shadow on the ground it was nearly as long as Mother's.
 
 She hunted the western slopes until the light went red. Then she flew home.
 
@@ -24,7 +24,7 @@ Kesh brought a tall grazer's haunch down the chimney and across the gallery and 
 
 Mother lifted her head. She stood now, most wakings, though the left wing still lay open along her side and would not fold. She looked at the meat. Then she leaned down and took it, and began to eat.
 
-Kesh waited beside her, close, the way she had all winter.
+Kesh waited beside her, close, the way she had through all the deep cold.
 
 Mother tore off another piece.
 
@@ -100,7 +100,7 @@ Kesh walked toward the gap by her shoulder.
 
 Mother hit her.
 
-She turned her whole body into it, the shoulder that had carried the iron all winter, and it took Kesh across the chest and lifted her off her feet and threw her against the wall. Stone scraped down her side. She came down on her flank on the wet floor with no breath in her.
+She turned her whole body into it, the shoulder that had carried the iron through a whole deep cold, and it took Kesh across the chest and lifted her off her feet and threw her against the wall. Stone scraped down her side. She came down on her flank on the wet floor with no breath in her.
 
 Mother stood over her.
 
@@ -140,6 +140,8 @@ Once Kesh waited a long time, until she could hear Mother's breathing go slow an
 
 Wisp watched every time. She lay against Mother's neck and watched Kesh with her head flat on the floor.
 
+Wisp was still small. Her head came no higher than Mother's shoulder. She still slept between Mother's forelegs, and she still took meat out of Mother's mouth, and Mother still let her. When Wisp went out along the black water to hunt, she came back before every sleep. She had never gone up the chimney alone.
+
 She did not come up the passage after her.
 
 ---
@@ -168,7 +170,7 @@ Then she lifted her head.
 
 Kesh stepped toward her.
 
-Mother's whole body went still and hard, the way it went still over a carcass when something moved in the trees.
+Mother's whole body went still and hard, the way it had gone still in the old gallery when the humans came.
 
 Kesh did not go back this time.
 
@@ -188,7 +190,7 @@ Mother stood in the narrow place. Behind her, Wisp had come up off the floor. Sh
 
 She did not come.
 
-Kesh looked at them both for a long time.
+Kesh looked at them both.
 
 Then she turned and went up the passage, and up the chimney, with the meltwater running down over her and her own blood running down with it, onto the stone, under her feet, all the way up.
 

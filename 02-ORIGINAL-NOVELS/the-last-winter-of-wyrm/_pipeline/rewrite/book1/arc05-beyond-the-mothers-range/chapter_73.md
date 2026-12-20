@@ -56,7 +56,7 @@ The fire-cages swung to the left. The humans shouted to each other and their voi
 
 On the shelf on the right wall, a human had climbed up with a fire-cage held out at arm's length over the floor. Its light went out across the gallery to where the barking animals had died. It did not reach behind the shelf.
 
-Mother was behind the shelf.
+Mother was in the dark under the shelf, flat against the wall, where its light could not fall.
 
 Her tail came round out of the dark and swept along the top of it.
 
@@ -64,7 +64,7 @@ The fire-cage went off the shelf. It turned over once in the air and burst on th
 
 Half the gallery went dark.
 
-Mother was at the narrow rocks again. Another barking animal had gone in after the smell of its dead. It did not come out.
+Mother was at the narrow rocks again. Another barking animal had gone in after the smell of its dead, and another after that. They did not come out.
 
 Kesh lay flat behind her slab with her heart hitting her ribs, and watched the fire-cages swing round and round and find nothing but stone.
 
@@ -74,9 +74,9 @@ At the mouth of the gallery, behind the line of iron-tipped poles, the humans we
 
 Kesh heard it before she saw it. Iron on iron, a pin being driven, a rope drawn tight with a creak. Then the hum, faint, out of the long bolt as they lifted it into place.
 
-They set it behind the line of poles, with fire-cages on the floor round it, low. Its two arms stood out to either side, drawn back. Its long trough pointed into the gallery.
+They set it at the gallery mouth on the right side, behind the line of poles, with the crack in the floor between it and the far wall where Mother was, and fire-cages on the floor round it, low. Its two arms stood out to either side, drawn back. Its long trough pointed into the gallery.
 
-The human with the barking animals' smell all over it stood beside it with its last three animals on short lines. They would not go forward now. They pressed back against its legs.
+The human with the barking animals' smell all over it stood beside it with its last four animals on short lines. They would not go forward now. They pressed back against its legs.
 
 A human with a fire-cage went out from the line toward the crack in the floor.
 
@@ -106,13 +106,13 @@ Mother heard it too. She turned toward it.
 
 The crack of it went round the gallery like the roof breaking.
 
-The bolt came across the floor too fast to see, singing high, and went through the torn skin of Mother's left wing where it lay half open, and struck the wall behind her. It drove into the rock there and stayed.
+The bolt came across the floor too fast to see, singing high, and went through Mother's left wing where it lay half open, through the skin and through the long bone near the shoulder, and struck the wall behind her. It drove into the rock there and stayed.
 
 Mother was jerked sideways against the wall by her wing.
 
 She roared. It went up into the roof and came back down on all of them, and the barking animals at the gallery mouth threw themselves flat.
 
-She pulled. The bolt held. Her wing stretched between her shoulder and the rock, the old torn skin pulled tight as a hide pegged out to dry, with the iron through it, humming.
+She pulled. The bolt held. Her wing stretched between her shoulder and the rock, the old torn skin pulled tight as the skin of a carcass dried across the rocks, with the iron through the bone, humming.
 
 Kesh came up off the floor.
 
@@ -136,7 +136,7 @@ The second burst went into the base of the frame and the humans crouched there. 
 
 She went up into the roof and turned and came down a third time, and the third burst went the whole length of the thing.
 
-It caught everywhere at once. Fire climbed the arms. The ropes went. The iron on it glowed dull red, and the long bolts in their rack began to hum, all together, a high sound that went up and up in the heat.
+It caught everywhere at once. Fire climbed the arms. The ropes went. The iron on it glowed dull red, and the long irons laid ready beside it began to hum, all together, a high sound that went up and up in the heat.
 
 Kesh climbed away into the dark of the roof.
 
@@ -182,7 +182,7 @@ It had a crook. It held it out in front of it in both hands across its body, and
 
 Kesh came down out of the roof at it.
 
-She had no fire left. Something came anyway, a short ragged gout out of her torn throat, and it caught the human across one arm.
+She had no fire left. Something came anyway, a short ragged spit of flame, half of it smoke, and blood came up with it into her mouth. It caught the human across one arm and went out.
 
 The skin it wore over its arm burned. It beat at it with its other hand. The crook fell and rolled under a rock.
 

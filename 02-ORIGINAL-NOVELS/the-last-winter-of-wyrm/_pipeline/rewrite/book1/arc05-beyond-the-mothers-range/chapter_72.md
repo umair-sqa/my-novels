@@ -2,7 +2,7 @@
 
 *The Cinderfall rift camp, then the deep. Longcold, CR 619.*
 
-Corrick found the tracks under the crag in the first light, while the camp fires below were still smoking.
+Corrick found the tracks under the crag in the first light after the first snow, while the camp fires below were still smoking.
 
 Snow had come down in the night and lay over the broken stone in a thin white skin, enough to hold a mark. Corrick crouched beside the black mouth of the chimney with his stick across his knees. Edda stood behind him with the Company book under her arm and her weight on her left leg, because the right still did not like a slope in the cold.
 
@@ -24,7 +24,7 @@ At the edge of one of the big prints, the snow was pink.
 
 Varro had the deep plans out on the table in the main tent, held flat with four iron weights.
 
-She had taken her gloves off. They lay side by side next to the inkstand. Beside them lay the Company's charter in its brass-cornered case, open at the page with the March's seal.
+She had taken her gloves off. They lay next to the inkstand. Beside them lay the Company's charter in its brass-cornered case, open at the page with the March's seal.
 
 Brisk stood across the table with his own leather case under his arm. He had not sat down.
 
@@ -42,7 +42,7 @@ She put one finger on the deep plan, on the oldest galleries past the black wate
 
 "Because the animals are."
 
-Brisk looked down at the plan for a long time.
+Brisk looked down at the plan.
 
 "The March must hear this," he said. "It is a new reading of the charter. The Warden should make it, not you and not I."
 
@@ -50,7 +50,7 @@ Brisk looked down at the plan for a long time.
 
 "Then send a rider today."
 
-"And the dragons are here now." Varro picked up one of her gloves. "In six days the dam will have fed, and rested, and her shoulder will be closed. Ask Corrick what she is then."
+"And the dragons are here now." Varro picked up one of her gloves. "We have argued four days already, Lieutenant. In six more the dam will have fed, and rested, and her shoulder will be closed. Ask Corrick what she is then."
 
 Nobody asked Corrick. He stood by the flap and turned his stick slowly in his hand.
 
@@ -74,7 +74,7 @@ Holloway had eight dogs left, on short leads in pairs, and he walked down the li
 
 "Keep them close until the galleries," he said to his handlers. "Stone carries sound. When they find it, don't let them spread out. They'll go into a crack after her and you'll never get them back."
 
-Rafe stood with his six hill men a little apart. They carried boar spears and short blades and bundles of pitch-soaked rag for torches, and each had a fire-cage hung at his belt. Rafe had his crook in one hand and a spear in the other. The white scar along his jaw showed above his collar.
+Rafe stood with his six hill men a little apart, two of them new up from Ashbarrow. They carried boar spears and short blades and bundles of pitch-soaked rag for torches, and each had a fire-cage hung at his belt. Rafe had his crook in one hand and a spear in the other. The white scar along his jaw showed above his collar.
 
 He looked at the adit. He looked at the dogs. He did not look at Edda.
 

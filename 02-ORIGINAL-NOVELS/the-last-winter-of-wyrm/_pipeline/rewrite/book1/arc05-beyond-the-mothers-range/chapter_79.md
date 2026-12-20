@@ -4,6 +4,8 @@
 
 Kesh slept at the edge.
 
+The bitten notch on her crest itched. She rubbed it against the rock at the lip until it opened and bled again, and then she put her head down on the stone and left it.
+
 The rock under her belly held the last warmth of the bright time for a while and then let it go. Beyond her forefeet the escarpment dropped away into the dark. The wind came up it all night out of the lowland, warm and wet, and went under her folded wings and over her back, and smelled of water and trees and things she did not know.
 
 The ridge behind her was empty. Mother's smell lay along it, going east, fainter each time the wind turned.
@@ -89,6 +91,10 @@ The rising air went on carrying her, but it twisted as it went. She climbed, the
 Light flashed somewhere below her. The whole gray went white for an instant. Then the sound came, after, a long deep crack that went through her body and shook her wings.
 
 She climbed.
+
+Hail came out of the gray at her, small and hard, rattling on her scales like thrown gravel. It struck her eyelids and the soft skin of her wings. She pulled her head down against her chest and held her wings rigid while it beat on them, and the rising air shook under her and dropped her a length, and caught her, and dropped her again, and she held on.
+
+Then the hail was gone, and she was still climbing.
 
 It got colder.
 

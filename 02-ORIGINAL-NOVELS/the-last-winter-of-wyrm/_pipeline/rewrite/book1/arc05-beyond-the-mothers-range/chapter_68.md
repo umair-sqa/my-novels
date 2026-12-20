@@ -6,7 +6,7 @@ The farthest pillar stood a little apart from the others, tall and narrow, its f
 
 Kesh came round it low, with the birds wheeling and crying over her.
 
-Wisp was high on its face. Kesh saw the pale shape of her pressed into a crack two thirds of the way up, where a slab of rock leaned out from the pillar and made a narrow dark space behind it. Only her tail showed, and the tip of her muzzle.
+Wisp was high on its face. Kesh saw the pale shape of her pressed into a crack a few body lengths up, above the place where the foot of the pillar broke into rough steps, where a slab of rock leaned out from the pillar and made a narrow dark space behind it. Only her tail showed, and the tip of her muzzle.
 
 At the foot of the pillar were two barking animals and one human.
 
@@ -160,7 +160,7 @@ She pulled two of the splinters out of the scales with her teeth. Wisp brought w
 
 The sun crossed over the hollow and started down toward the north crags.
 
-Mother slept for a while. Kesh lay across the mouth of the hollow with her head on her forefeet and listened. The barking did not come. Once, very faint, the hum of the iron that throws came over the mountain from the far side, and a crack after it, and then nothing.
+Mother slept for a while. Kesh lay across the mouth of the hollow with her head on her forefeet and listened. The barking did not come. Once, very faint, barking came over the mountain from the far side, and then nothing.
 
 When the light went yellow, Wisp got up.
 
@@ -172,7 +172,7 @@ Kesh had never heard Wisp call that to Mother.
 
 Mother raised her head.
 
-She looked at Wisp a long time. Then she got her right foreleg under her and pushed, and got her hind legs under her, and stood. Her left shoulder shook as it took her weight.
+She looked at Wisp. Then she got her right foreleg under her and pushed, and got her hind legs under her, and stood. Her left shoulder shook as it took her weight.
 
 She went after Wisp.
 
@@ -192,7 +192,7 @@ Mother stopped.
 
 Across a deep valley the old mountain stood up black against the stars. Kesh knew its shape. She had lived her whole life inside it. There was the rift, a dark slash low down. There was the great crag high above the rift.
 
-Under the crag, small and dark, was the hole they had climbed out of. Below it, on the slope, the fallen iron bars still lay on the slope where they had dropped.
+Under the crag, small and dark, was the hole they had climbed out of. Below it, the fallen iron bars still lay on the slope where they had dropped.
 
 The wind came across the valley from it.
 

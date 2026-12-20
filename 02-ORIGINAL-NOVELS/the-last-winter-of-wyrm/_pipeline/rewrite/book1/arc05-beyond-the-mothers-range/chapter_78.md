@@ -40,7 +40,7 @@ Wisp came up behind her and stopped in the mouth of the hole, with only her head
 
 Mother did not look at Kesh.
 
-She stood on the shelf and smelled the west wind for a long time. Then she turned into it and started along the ridge.
+She stood on the shelf and smelled the west wind. Then she turned into it and started along the ridge.
 
 ---
 
@@ -68,7 +68,7 @@ They crossed the shoulder above the long valley, where the river shone far down.
 
 At the ridge with the split peaks, the wind came through the cleft between the two summits hard enough to push Mother sideways. She leaned into it and went through.
 
-On the far side she lay down on her belly in the grass, in the sun, and rested a long time.
+On the far side she lay down on her belly in the grass, in the sun, and rested until the shadow of the peaks reached her.
 
 Kesh caught a whistling animal on the slope below and brought it up and put it down by Mother's head.
 
@@ -80,7 +80,7 @@ Kesh ate it herself.
 
 The sun was past the top of the sky when they came to the slab.
 
-It stood on the bare high ridge where it always stood, a tall dark stone tilted toward the west, with the deep old grooves across its face and the black scorched patch on its side. Kesh had been here many times through the winter from the air. She had never brought anyone.
+It stood on the bare high ridge where it always stood, a tall dark stone tilted toward the west, with the deep old grooves across its face and the black scorched patch on its side. Kesh had been here many times through the deep cold, from the air. She had never brought anyone.
 
 Mother went up to it and put her nose to the old grooves.
 
@@ -98,7 +98,7 @@ Mother put her muzzle against them and closed her eyes.
 
 The wind came across the high ridge and over the slab and away down the western side. Kesh stood a little behind her. The light moved on the stone.
 
-Mother did not move for a long time.
+Mother did not move while the shadow of the slab crept a hand's width over the grass.
 
 Then she opened her eyes and lifted her head and went on west.
 
@@ -122,7 +122,7 @@ She opened her wings without meaning to, and it lifted her.
 
 She went up off the edge without a single beat, straight up, the way a dead leaf goes up off a fire, and hung there in the rising air over the drop, with the lowland spread out under her and the range behind.
 
-She hung there a long time.
+She hung there, turning slowly.
 
 Then she let the air go, and came down beside Mother.
 

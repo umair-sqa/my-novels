@@ -2,6 +2,10 @@
 
 *The old gallery and the high country. Longcold, CR 619 to CR 620.*
 
+Once, while Mother lay by the black water after the fight, fire-cages came back into the gallery mouth. Kesh got up. But the humans did not come in.
+
+They went quietly to the places where their dead lay and took them up and carried them away, and one of them stayed a long time at the wall where the iron had stuck, striking at the rock with something that rang, until the iron came away in its hands. Then they went. After that, nobody came.
+
 After the first long sleep, Mother left the black water and dragged herself back to the warm seam.
 
 It took her most of a waking. She went a few lengths at a time, on three legs, with her left wing dragging behind her over the stone.
@@ -118,7 +122,7 @@ It was smaller.
 
 Many of its shelters were gone. Black squares lay in the snow where they had stood. Smoke came up from only a few fires. Two humans walked between the shelters that were left with their fire-cages, slowly, and went inside, and nothing else moved.
 
-Kesh watched a long time.
+Kesh watched until the light went.
 
 Nothing came up the slope toward the mountain.
 

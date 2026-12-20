@@ -18,7 +18,7 @@ Orrin Teal lay at the end, face down on a board because of his back. He had been
 
 Davy Pask had no body.
 
-His cap lay on a folded blanket beside the others, crushed at the brim, with a white tide mark of dried water along one side. Corrick had found it on a ledge in the crack, a long way down, where it had caught. Nobody could reach the water under the gallery floor. Nobody had tried.
+His cap lay on a folded blanket beside the others, crushed at the brim, with a white tide mark of dried water along one side. A hill man had hooked it off a ledge in the crack with a long pole, a long way down, where it had caught. Nobody could reach the water under the gallery floor. Nobody had tried.
 
 Edda opened the Company book and wrote the date and the hour.
 
@@ -108,13 +108,15 @@ At the same clearance, the Company's dogs and men had gone above the pen and bey
 
 He turned the sheet.
 
-At Cinderfall, in Longcold, the Factor had sent an armed party into the deep galleries, under a reading of the Company's charter that the Warden had never made, without the March's leave. The party had attacked the dam and her young in the oldest galleries, away from any working. Four men were dead. One man was burned. Five hounds were dead and three lost. The springald was destroyed.
+At Cinderfall, in Longcold, the Factor had sent an armed party into the deep galleries, under a reading of the Company's charter that the Warden had never made, without the March's leave. The party had attacked the dam and her young in the oldest galleries, away from any working.
+
+Four men were dead. One man was burned. Five hounds were dead and three lost. The springald was destroyed. Before that, at the Greywater shallows, hill parties and hounds had lain in wait for the dam by night on open March ground, outside any holding, and had fired on her.
 
 The March's officer had gone as witness. He had said so before, in the book, in writing, and he said so again.
 
 He put the sheet down.
 
-Varro looked at it for a long time.
+Varro looked at it.
 
 Then she took off her gloves, one finger at a time, and laid them side by side on the table.
 
@@ -172,7 +174,7 @@ Rafe's men stood at the Ashbarrow graves with their hats in their hands. Rafe st
 
 Edda finished the count at the mess table with the lamp lit.
 
-The dead. The missing. The wounded, nine of them, with their hurts. The hounds. The springald, *destroyed below, not recoverable.* Equipment lost on the bridge. She checked every line against her morning notes and found nothing wrong.
+The dead. The missing. The wounded, nine of them, with their hurts. The hounds. The springald, *frame destroyed below; iron fittings recovered.* Equipment lost on the bridge. She checked every line against her morning notes and found nothing wrong.
 
 At the foot of the page she wrote the date. Then she closed the Company book and laid it on the table and put her hand flat on the cover.
 
@@ -192,6 +194,6 @@ Then the names, one under another, slowly, in her own hand, as large as she want
 
 Under them, after a space, she wrote: *The dam tore her own wing off the bolt to get free. The two young stayed with her.*
 
-She looked at it a long time. Then she wrote one more line under it, smaller.
+She read it over. Then she wrote one more line under it, smaller.
 
 *Corrick put down his stick.*

@@ -14,7 +14,7 @@ Wisp pressed closer against Mother's belly.
 
 Outside, a stone moved. Then another, softer, and a scrape, and something set down hard on rock.
 
-Kesh smelled them then. Many humans, close. Greased leather and sweat and the cold iron they carried. The human with the stick. The rope human, with its hurt side and the bandage smell. Under them, barking animals, many, panting with their mouths shut.
+Kesh smelled them then. Many humans, close. Greased leather and sweat and the cold iron they carried. The human with the stick. The rope human, with its hurt side and the smell of wrapped cloth. Under them, barking animals, many, panting with their mouths shut.
 
 A hiss came in at the mouth.
 
@@ -74,7 +74,7 @@ Kesh stood at the lip of the ledge with the smoke pouring past her.
 
 On the left path, along the open face, barking animals came up out of the gray in a line. Six of them, dark, on lines held by humans running behind. On the right, in the tumbled rock under the overhang, more barking echoed between the boulders.
 
-Below, at the bend in the track, the wooden thing on its runners stood across the path. The iron that throws. Two long arms stood out from it, drawn back. A human bent over it, and when it moved its hands she heard the hum come up the slope, thin and high, the sound that had lived in Mother's shoulder through a whole winter.
+Below, at the bend in the track, the wooden thing on its runners stood across the path. The iron that throws. Two long arms stood out from it, drawn back. A human bent over it, and when it moved its hands she heard the hum come up the slope, thin and high, the sound that had lived in Mother's shoulder through a whole deep cold.
 
 Mother heard it too.
 

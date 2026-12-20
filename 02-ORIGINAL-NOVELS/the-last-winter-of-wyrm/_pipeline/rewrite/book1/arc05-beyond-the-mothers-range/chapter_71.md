@@ -26,7 +26,7 @@ Kesh remembered it low and dark, with a narrow turn where the roof pressed down 
 
 The wall had been cut back in long straight grooves, and the floor was covered with chips that rolled under her feet. Openings no taller than a human had been cut into the sides of it, and they went back into the rock and stopped.
 
-Hammer marks covered the floor where it had been leveled. Some were old and dark with damp. Some were sharp and pale. The newest still had dust lying in them.
+Small sharp dents covered the floor where it had been leveled, thousands of them, the marks of iron striking stone. Some were old and dark with damp. Some were sharp and pale. The newest still had dust lying in them.
 
 On a flat shelf of rock by the wall, the stone was black and greasy, and the burned smell lay thickest there. Fire-cages had stood on it, many times, for a long time.
 

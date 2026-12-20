@@ -170,7 +170,7 @@ Varro had the field plan out. Corrick's pencil had drawn a new line on it, round
 
 "Mine know it in the dark."
 
-Varro took her gloves off. She laid them on the table, side by side.
+Varro took her gloves off and set them down.
 
 "Master Marr. The Company will pay Ashbarrow's losses from this clearance at market price, and the March's fine of forty silver against your name will be paid by the Company as a charge against those losses.
 

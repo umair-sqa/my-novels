@@ -54,11 +54,13 @@ Varro sat straight. "The charter gives the Company the deep to work. It binds th
 
 Varro did not answer at once.
 
-"The old gallery was their den before the Company cut a gallery in that mountain," said Fenn. "I have Pell's first plan. It is marked there, in his hand. *Den, occupied.*"
+"The old gallery was their den before the Company cut a gallery in that mountain," said Fenn. "I have Pell's first plan. The one he filed with the March when the charter was sealed, before the Company's copies were drawn. It is marked there, in his hand. *Den, occupied.* The Company's copies do not carry the note."
 
 "Yes," said Varro.
 
 The clerk wrote.
+
+Varro looked at the table. She did not ask who had drawn the Company's copies.
 
 ---
 
@@ -71,6 +73,10 @@ All work in the deep at Cinderfall was suspended until the March's inquiry was d
 The Hollin lease was to be surrendered within thirty days, the sheep and pens and every piece of Company property taken off the ground, and the holding returned to the widow with a year's rent paid as damage.
 
 The Company's charter gave it the right to work its surveyed ground. It gave it no right to hunt in its workings, and no right to call a den in the deep its own because a gallery had been cut beside it. A man might defend himself when he was attacked. He might not go looking for the attack.
+
+The Company's surface works in the rift, its roads and its other charters in the March were not touched by this order. The deep was.
+
+One half of the Company's bond lodged at Hearthmere was forfeit to the March, to be paid out to the households of the four dead and to Ashbarrow for its sheep. Lieutenant Brisk would ride back to Hearthmere with the Warden and give his evidence to the inquiry in person.
 
 "The March will write to the Company's board," said Fenn, "about four men dead and the ruling at Hearthmere set aside." He looked at Varro. "I understand the Company has already written to you."
 
@@ -214,10 +220,10 @@ Edda looked at the new book.
 
 She took the bolt out from under her arm, where she had carried it all afternoon, and laid it on the table beside the book. The rag of skin moved a little in the lantern's warmth.
 
-Fenn looked at it a long time.
+Fenn looked at it without speaking.
 
-"Enter that first," he said.
+"Enter that first," he said. "My clerk will keep the second copy beside you, in his own hand, and both of you will sign every page. Your brother captained the hill parties, Miss Marr. I know it. Two hands are better than one."
 
-He took up the seal, warmed the wax at the lantern, and pressed it onto the band of the new book.
+He took up the seal, warmed the wax at the lantern, and pressed it onto the first page of the new book.
 
 "Under my seal," he said.

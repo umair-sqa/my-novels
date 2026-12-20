@@ -138,7 +138,7 @@ A barking animal came at her along the bank. It came alone, running hard, its li
 
 Kesh came down between them.
 
-She landed with her wings still open and struck it across the head with her forefoot, and it went over sideways into the water and was carried away kicking.
+She landed with her wings still open and struck it across the head with her forefoot, and it went over sideways into the water and was carried away kicking, and came up far downstream on a gravel bar, and shook itself, and did not come back.
 
 Then the human with the crook came along the bank.
 
