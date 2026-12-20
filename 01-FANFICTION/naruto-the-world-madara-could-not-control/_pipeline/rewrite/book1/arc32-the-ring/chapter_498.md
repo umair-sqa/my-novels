@@ -126,7 +126,7 @@ There was a pause.
 
 ---
 
-They brought him down to the land the next afternoon through the Station Nine arch, and he waited at the rear of the Council hall in a borrowed coat with the cloth tied tight over his eye, and listened to them vote.
+Sasuke came up for him the next afternoon, a cloth still tied over his left eye, and brought him down to the land through the dark behind his right one. Kanta waited at the rear of the Council hall in a borrowed coat with his own cloth tied tight over his ringed eye, and listened to them vote.
 
 He had never been in the Council hall. It was round, built on the station plan, with tiered benches all the way up the walls and a long table at the bottom where the chairs sat. He knew some of the faces from the plates.
 
