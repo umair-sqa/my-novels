@@ -10,7 +10,7 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 1. The Broken Shell | `arc01-the-broken-shell/` | 2 to 18 | written, reviewed by ChatGPT and Gemini, fixes in |
 | 2. Lamps in the Deep | `arc02-lamps-in-the-deep/` | 19 to 34 | written, reviewed by ChatGPT and Gemini, fixes in (`../reviews/arc02-review.md`) |
 | 3. The Narrowing Dungeon | `arc03-the-narrowing-dungeon/` | 35 to 49 | written (ChatGPT first drafts from 36, Claude final pass), reviewed by ChatGPT 8.2 and Gemini 6.5, fixes in (`../reviews/arc03-review.md`) |
-| 4. The Season of Thin Prey | `arc04-the-season-of-thin-prey/` | 50 to 65 | drafting (ChatGPT first drafts, Claude final pass) |
+| 4. The Season of Thin Prey | `arc04-the-season-of-thin-prey/` | 50 to 65 | written (ChatGPT first drafts, Claude final pass); review by ChatGPT and Gemini next |
 | 5. Beyond the Mother's Range | `arc05-beyond-the-mothers-range/` | 66 to 80 | not started |
 
 ## Chapters
@@ -81,3 +81,4 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 62 | The Hollin Lease | Edda | `arc04-the-season-of-thin-prey/chapter_62.md` |
 | 63 | The Far Ridge | Kesh | `arc04-the-season-of-thin-prey/chapter_63.md` |
 | 64 | The Net Under the Crags | Kesh | `arc04-the-season-of-thin-prey/chapter_64.md` |
+| 65 | Rook Goes | Kesh | `arc04-the-season-of-thin-prey/chapter_65.md` |
