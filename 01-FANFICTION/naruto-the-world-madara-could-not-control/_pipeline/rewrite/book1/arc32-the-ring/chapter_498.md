@@ -1,5 +1,7 @@
 # Chapter 498: Surge
 
+*3 February, year nineteen, morning, to the afternoon of the fourth. Station Nine's plate room, then the Council hall in the land.*
+
 Kanta had his face pressed to the ice window of Station Nine's plate room with the cloth pushed up off his left eye, and he was watching the long-armed one tear at the ring.
 
 It stood on the hull of Station Two, far round the curve of the world, so far that to anyone else it would have been invisible. Kanta's eye didn't care how far things were.

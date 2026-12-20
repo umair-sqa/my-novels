@@ -1,5 +1,7 @@
 # Chapter 492: Falling Stars
 
+*29 January, year nineteen. Late morning, the far-side post on the moon, then the outer hull of Station Four.*
+
 Suzu woke him by knocking the stick against the leg of his cot, three times. He had told her once that three knocks meant the world was ending.
 
 Madara opened his eyes in the dark of the far-side post. The lamp was low. Shinjirō stood in the doorway of the sleeping room with a plate stone in his hand, and the stone was ringing, a thin high chime on and on, the long call.

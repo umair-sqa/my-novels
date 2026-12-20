@@ -1,5 +1,7 @@
 # Chapter 507: Seven Swords
 
+*13 February, year nineteen. Before dawn on the harbor wall of the Hidden Mist, in fog.*
+
 The fog came in off the sea before dawn on the thirteenth of February, thick and white and cold, and by the time the sun should have been up, Chōjūrō could not see the end of the harbor wall from the middle of it.
 
 He stood on the wall with his glasses beaded with damp and Hiramekarei in its wrappings across his back, and listened to the water.

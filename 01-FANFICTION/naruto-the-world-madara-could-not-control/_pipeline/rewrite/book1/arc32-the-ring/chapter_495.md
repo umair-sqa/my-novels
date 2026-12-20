@@ -1,5 +1,7 @@
 # Chapter 495: Yamato's Wall
 
+*1 February, year nineteen. Before dawn on Station Six, along the gold line, and down into Seven's anchor deck.*
+
 Masu had been on Station Six since before dawn, re-welding a seam in its anchor cradle, when Kanta's voice came out of the plate and said the word Seven.
 
 She was off her knees before he finished. Her crew knew her well enough to drop their tools without being told.

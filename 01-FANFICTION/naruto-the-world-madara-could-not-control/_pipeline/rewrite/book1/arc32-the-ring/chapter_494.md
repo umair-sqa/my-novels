@@ -1,5 +1,7 @@
 # Chapter 494: Grove
 
+*1 February, year nineteen. Morning on Station Seven: the cedar room, the galley, the anchor deck.*
+
 The tree on Station Seven was a cedar, and on the first morning of February it was dying.
 
 Yamato knelt among the cedar's roots with both palms pressed flat to its roots where they ran out across the wood and into the walls. He could feel it under his hands, very faint.

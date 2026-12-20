@@ -24,7 +24,7 @@ And Kakashi could not move.
 
 He had come out of the last fold with a minute of breath and a plan he hated.
 
-He had hated it in Station Eleven's anchor room when Minato said it, and he had hated it all along the ring, fold after fold, Eleven to Ten to Nine. He had argued once more, on Nine, in the half-breath before they went out.
+Minato had laid it out in Station Eleven's anchor room, and Kakashi had said nothing all along the ring, fold after fold, Eleven to Ten to Nine. He had argued once more, on Nine, in the half-breath before they went out.
 
 Minato had put his good hand on Kakashi's shoulder and said, very gently, *You'll have one chance. When it's eating, it can't turn. Don't waste it on worrying about me.*
 

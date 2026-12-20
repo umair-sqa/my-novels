@@ -1,5 +1,7 @@
 # Chapter 513: Almighty Push
 
+*19 to 21 February, year nineteen. Stations Four and Two, and the gap where Three was.*
+
 On Station Two there was a boy who kept staring at Nagato's eyes, and on the second day Nagato asked him why.
 
 They were sitting on the outer hull, in the cold dark above the world, with their backs against the curve of the stone and their boots hooked under a rope. The boy had come out to check a seal on the hatch rim and stayed.

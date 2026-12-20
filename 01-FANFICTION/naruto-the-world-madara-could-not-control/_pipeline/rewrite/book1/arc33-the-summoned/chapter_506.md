@@ -1,5 +1,7 @@
 # Chapter 506: Barley
 
+*11 February, year nineteen. Sunrise at the medic tent, the ford below Hollow Oak, and the Council at night.*
+
 Yori had blown the horn so many times the day before that his lips had split, and in the morning they were stuck together with dried blood, and he had to wet them with tea before he could talk.
 
 He sat on an upturned bucket outside the medic tent at the edge of the barley with the tea cooling in both hands and watched the sun come up over the hills. The field in front of him was not a field anymore.

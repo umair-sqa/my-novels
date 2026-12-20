@@ -1,5 +1,7 @@
 # Chapter 508: Mist and Ice
 
+*13 February, year nineteen. Morning on Kiri's harbor wall and the bare harbor floor.*
+
 Seven swords came out at once along the harbor wall, and Momochi Zabuza heard the sound they made, and for one moment he was eighteen years old again.
 
 It was a sound you didn't forget.

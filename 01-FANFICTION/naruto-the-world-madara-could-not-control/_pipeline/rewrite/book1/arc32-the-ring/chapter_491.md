@@ -1,5 +1,7 @@
 # Chapter 491: Weight
 
+*29 January, year nineteen. First light in the medics' room off the Gate Hall, then the hulls of Stations Eight and Four.*
+
 Sakura took the bandage off his eye early on the twenty-ninth of January, just after the hall lamps were turned down, in the small room behind the hall where the medics kept their kettles and their clean linen.
 
 She did it slowly. The last turn stuck to the lid with dried blood, and she wet it with warm water from the kettle and waited until it came away on its own. Sasuke sat on the stool with his fists closed on his thighs.
@@ -8,7 +10,7 @@ She did it slowly. The last turn stuck to the lid with dried blood, and she wet 
 
 He opened it. The room swam, then settled. The window, the kettle, Sakura's face close to his with a crease between her brows. Behind all of it, faint and steady, the roads: twenty-three warm threads running out through the hall into the dark, and the forty gold points of the ring above the world.
 
-Two of the gold points were dim. Eight and Ten. The stretch of line between them, the part the Eater had swallowed, was a gap of nothing.
+Two of the gold points were dim. Eight and Ten. Nine sat between them, cut off on both sides: the whole line from Eight to Nine and half the line from Nine to Ten, the part the Eater had swallowed, was a gap of nothing.
 
 "How many fingers," Sakura said.
 
@@ -22,7 +24,7 @@ She lowered it. Her mouth stayed flat, but some of the stiffness went out of her
 
 "One hour," she said. "You get one hour with it open, and then it goes back under the cloth for three days."
 
-"The line between Eight and Ten is gone. Nine and Ten have been holding by hand for six days."
+"Eight to Nine is gone and half of Nine to Ten. Nine and Ten have been holding by hand for six days."
 
 "I know where the line is gone. I was in the hall too." She took her fingers away. "One hour."
 

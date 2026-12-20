@@ -1,5 +1,7 @@
 # Chapter 516: Gale Coat
 
+*22 and 23 February, year nineteen. The war room under Suna's cliffs at midnight, then the sky over the gray desert.*
+
 Temari had learned the coat from the wind itself, in the end, on a cliff above Suna when she was twenty-three, after six months of trying to learn it from Shikamaru's notes.
 
 The notes had been very good. Shikamaru's notes always were. They explained, in his small neat hand, how a fighter could hold an element close to the skin and keep it there, as Kakashi held lightning and Kurotsuchi held lime.

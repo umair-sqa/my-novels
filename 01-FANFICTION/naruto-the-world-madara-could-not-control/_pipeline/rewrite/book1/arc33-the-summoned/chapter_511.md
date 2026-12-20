@@ -1,5 +1,7 @@
 # Chapter 511: The Raikage's No
 
+*8 to 17 February, year nineteen. The road to Cloud, a foothill waystation, and the Thunder Pass at noon.*
+
 The Third Raikage had agreed to one thing, and only one: that if he was going back into the dark, he would go back from his own mountains.
 
 "I won't go from a field in a foreign country," he had said, on the evening of the eighth, at the border stone, with the frost going blue in the dusk and the other summoned already gone down the hill to their new lives.

@@ -1,5 +1,7 @@
 # Chapter 505: The Professor
 
+*10 February, year nineteen. Morning to noon in the same barley field, then down to the river.*
+
 The hat was too big for him. Sarutobi Hiruzen pushed it back off his forehead with one finger, and considered the stone army coming through the broken wall, and thought: well. That is a great many of them.
 
 He had been dead for a long time. He was not sure how long. It had been dark, and quiet, and somewhere in it he had stopped counting.

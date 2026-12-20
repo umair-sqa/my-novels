@@ -1,5 +1,7 @@
 # Chapter 502: Asked
 
+*8 February, year nineteen. Sunrise at the border stone, then the well behind the bench-house.*
+
 The coffin second from the end had opened with the rest, and the man in it had not said a word.
 
 Sasuke had seen him at once. He had been seeing nothing else since the lids fell. Through the crowd, past Naruto's back and Nagato's spiked red hair, past the Mizukage's pose and the Raikage's great folded arms: a slim figure in a dark coat with a high collar, standing very still in the plain wooden box with his hands at his sides.

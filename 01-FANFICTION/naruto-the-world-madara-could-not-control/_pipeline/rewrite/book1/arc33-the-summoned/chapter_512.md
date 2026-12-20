@@ -1,5 +1,7 @@
 # Chapter 512: Paper
 
+*19 February, year nineteen. A rainy morning at the border stone and its guardhouse, and that night.*
+
 It was raining at the border stone when Tsuyu arrived, which she took as a courtesy.
 
 She came up the last hill of the Leaf road on foot, on the morning of the nineteenth of February, under her oiled-paper umbrella, as she had come to the land the first time six years ago. She was older now. Her short hair had gone gray at the temples.

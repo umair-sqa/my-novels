@@ -1,5 +1,7 @@
 # Chapter 497: Kindling
 
+*3 February, year nineteen. A quarter past six by the clock, the forward trench of the center front on the moon.*
+
 On the moon, morning was only a matter of the clock. The sun had been up over the center front for nine days, flat and white and pitiless, and would stay up for five more. Naruto had stopped noticing it.
 
 He sat on the lip of the forward trench at a quarter past six on the third of February with a cold rice ball in one hand and a plate stone in the other, and listened to the ring.

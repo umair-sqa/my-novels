@@ -1,5 +1,7 @@
 # Chapter 504: First Landing
 
+*10 February, year nineteen. Dawn in the winter barley east of the land, below the three hill villages.*
+
 The barley east of the land was ankle-high and winter-green, and on the morning of the tenth of February it was white with frost from the river to the foot of the hills.
 
 Hayato stood in it with his spear grounded and his breath smoking, and watched the tree line.

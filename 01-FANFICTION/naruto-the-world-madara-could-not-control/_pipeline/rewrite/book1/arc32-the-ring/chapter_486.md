@@ -40,11 +40,11 @@ Lee opening the gates one after another to save the ash-haired Enjin girl, and s
 
 *Six. And no further.*
 
-She had been more frightened in that minute than at any other time in her life. More than in the old war. More than at Gai's funeral, when the ash went out of Kakashi's hands into the wind and Lee stood beside her not making a sound.
+Her hands had shaken for an hour after that minute, worse than in the old war, worse than at Gai's funeral, when the ash went out of Kakashi's hands into the wind and Lee stood beside her not making a sound.
 
-She had been frightened because she had seen the seventh gate in Lee's face, the wish for it, and she had known that if he opened it she would lose him as they had lost Gai.
+She had seen the seventh gate in Lee's face, the wish for it, and she had put her palm flat on his chest and kept it there.
 
-He hadn't. He had stopped.
+He hadn't. He had stopped at six, with her hand still on him, and stood there breathing hard through his teeth.
 
 She glanced sideways at him now. He was counting, his lips moving, his fists loose at his sides. His knuckles were still scarred from Seventeen.
 

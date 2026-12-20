@@ -1,8 +1,12 @@
-# Chapter 501: Thirteen Coffins
+# Chapter 501: Eleven Coffins
+
+*8 February, year nineteen. Dawn at the boundary stone where the Leaf road crosses into the land.*
 
 The border stone stood alone in the frost on the last low hill before the Leaf road became the land's road. It was an ordinary boundary stone, waist-high and gray, carved with the crimson moon on one face and the Leaf's spiral on the other. Karin had walked past it a thousand times.
 
 At dawn on the eighth of February, there were eleven husks laid out in a row in front of it on the frozen grass, each one wrapped in white linen, each with a small square of white cloth on its chest.
+
+Thirteen places had been marked out on the grass with pegs and string. Two stayed empty: one for a man whose body was still somewhere in the sea off Rain, and one that nobody had named.
 
 She knelt behind Kushina at the head of the row with her hands on her knees, breathing. Her chains were coiled inside her, under her ribs, waiting. She could feel Kushina's beside them, heavier, hotter, a second heartbeat.
 
@@ -70,7 +74,7 @@ Orochimaru bowed. It was, Karin thought, the most respectful thing she had ever 
 
 "You did this. With my jutsu. With my notes." Tobirama's voice was very quiet and very cold. "I wrote a ban."
 
-"You did," Orochimaru said. "The Council lifted it four days ago, by vote. The vessels are grown, not living, and have never held a soul. You will be asked, plainly, whether you consent, and if you say no you will go back. These two women hold the binding with me, so that I alone hold nothing."
+"You did," Orochimaru said. "The Council lifted it four days ago, by vote. The vessels are living tissue, grown and never born, and have never held a soul. You will be asked, plainly, whether you consent, and if you say no you will go back. These two women hold the binding with me, so that I alone hold nothing."
 
 He straightened. "I read your notes four times, Lord Second. I followed every one of them."
 

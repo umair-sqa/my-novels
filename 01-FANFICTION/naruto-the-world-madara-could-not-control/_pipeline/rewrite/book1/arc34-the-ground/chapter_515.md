@@ -1,5 +1,7 @@
 # Chapter 515: The Tree in the Sand
 
+*22 February, year nineteen. Dawn at Suna's south gate, then the oasis town of Ishinaka in the deep desert.*
+
 The oasis town of Ishinaka lay forty miles south of Suna, at the place where the old salt road crossed the last line of wells before the deep desert. It had six hundred people, nine wells, a date grove, and a market that sold the best dried figs in the Sand country.
 
 Gaara had been there three times in his life. The last time, as a boy, he had sat on the edge of the biggest well with his feet hanging over the water and eaten figs until he was sick, and Temari had laughed at him.

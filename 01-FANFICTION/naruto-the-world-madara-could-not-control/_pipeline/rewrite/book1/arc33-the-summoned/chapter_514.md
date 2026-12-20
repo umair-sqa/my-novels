@@ -1,5 +1,7 @@
 # Chapter 514: The Paper Sea
 
+*21 February, year nineteen. Noon over the gap, between Stations One and Two.*
+
 Konan felt Nagato's body begin to break from three hundred paces away, through the old link, and she did not let herself make a sound.
 
 She stood on her paper web in the gap where Station Three had been, with the white sheets spread out around her in long trembling wings, and watched him. A small dark figure on the hull of a falling stone, arms out, one knee down.

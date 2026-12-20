@@ -1,5 +1,7 @@
 # Chapter 509: A Proper Introduction
 
+*14 February, year nineteen. Dawn to noon on Kiri's harbor wall.*
+
 The thing that had held back the sea came into the harbor at noon on the fourteenth, and Mei saw its face.
 
 She had been on the wall since the evening before, since the Shells drowned. She had not slept. Nobody in Mist had slept.

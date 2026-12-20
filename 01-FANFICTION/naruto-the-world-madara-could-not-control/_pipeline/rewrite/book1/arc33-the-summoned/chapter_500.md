@@ -1,5 +1,7 @@
 # Chapter 500: Thirteen Names
 
+*6 and 7 February, year nineteen. The house above the river, the long room upstairs in the bench-house, the yard.*
+
 Minato's left sleeve was pinned up to the shoulder, and Kushina had re-pinned it four times that morning.
 
 "It's fine," he said, the fourth time.

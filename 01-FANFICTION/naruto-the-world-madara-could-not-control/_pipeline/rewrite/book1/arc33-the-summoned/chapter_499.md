@@ -1,5 +1,7 @@
 # Chapter 499: The Vessels
 
+*5 February, year nineteen. Nine in the morning, the turnip cellar under the bench-house.*
+
 The cellar under the bench-house had been dug for turnips, the first winter, and it still smelled faintly of them under the cold.
 
 Toma carried Kirie down the steps on his back at nine in the morning on the fifth of February, the day after the Council lifted the ban. The stair was narrow and steep.

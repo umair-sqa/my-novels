@@ -1,5 +1,7 @@
 # Chapter 496: The Broken Link
 
+*2 February, year nineteen. Four in the morning, the war office above the Hall at Kōgetsu.*
+
 The link chair stood in the middle of the war office above the Hall, an ordinary oak chair with a cushion on it, and at four in the morning on the second of February, Yamanaka Ino had been sitting in it for nineteen hours.
 
 Her father had built the link in the autumn. Ino kept it now. That had been his idea too.

@@ -1,5 +1,7 @@
 # Chapter 503: Old Friends
 
+*9 February, year nineteen. Morning by the land's clock in the gallery of the far-side post.*
+
 Madara knew he was coming before Shinjirō said a word.
 
 He had felt the binding wake the morning before, from the far side of the moon, three hundred thousand miles away. It had come to him through the floor of the post and the soles of his feet and up his spine, a faint cold pull, eleven threads lighting at once on the world below.
@@ -188,7 +190,7 @@ His gaze went out to the small blue world. "Yes. I'm almost done. It knows that.
 
 Hashirama was silent, watching his face.
 
-Then he got up off the stool. His armor creaked. Madara thought he was leaving, back to the corridor and the kitchen and the boy with the dark eye. He felt something in his chest go tight and cold at the thought, and was ashamed of it.
+Then he got up off the stool. His armor creaked. Madara thought he was leaving, back to the corridor and the kitchen and the boy with the dark eye. Something in his chest went tight and cold at the thought, and his hand closed hard on the stick.
 
 But Hashirama only dragged the stool closer, right up against the side of the chair, and sat down again, and laid one cold cracked hand on Madara's shoulder and did not take it away.
 

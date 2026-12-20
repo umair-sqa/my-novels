@@ -1,5 +1,7 @@
 # Chapter 510: Rasa's Gold
 
+*9 to 15 February, year nineteen. The road from the land to Suna, the war room, the outer wall.*
+
 His father did not speak for most of the road home.
 
 They had left the land on the ninth of February, the morning after the coffins rose. Gaara and Kankurō and Temari, and the tall red-haired dead man walking among them in a borrowed Sand cloak with the hood up against the sun. Three days of hard running across the plains, then the long red canyons, then the desert.
@@ -16,7 +18,7 @@ Rasa turned his head and considered him for a while.
 
 Kankurō opened his mouth, and Temari gripped his wrist, and he shut it again.
 
-Gaara said nothing. He sat with his back against his gourd and watched the dead man's face in the firelight, and remembered the last time he had seen it. In the war, years ago.
+Gaara turned the cork of his gourd a quarter turn, and back. He sat leaning on it and watched the dead man's face in the firelight, and remembered the last time he had seen it. In the war, years ago.
 
 Another summoning, another man's binding. His father had stood on a ruined plain and told him that he had been loved, by his mother, always, and that the sand had been her love all along.
 
@@ -66,7 +68,7 @@ Gaara stood in the war room on the second day and bent over the map with his eld
 
 "Sand doesn't hurt them," said Kankurō from the wall. "We saw the reports from the land. Spears under the arm, mauls on the head. They're stone. Sand just runs off them."
 
-Gaara said nothing. That was the problem. He had spent his whole life making sand do what he wanted. He could crush a man in it, bury a city in it, fly on it. But sand was light. It flowed. Against stone, it ran off.
+Gaara rubbed sand between his finger and thumb and watched it run off. That was the problem. He had spent his whole life making sand do what he wanted. He could crush a man in it, bury a city in it, fly on it. But sand was light. It flowed. Against stone, it ran off.
 
 At the back of the room, his father cleared his throat.
 
@@ -186,7 +188,7 @@ His father turned his head and listened to it for a moment. Something moved in h
 
 "I watched you," Rasa said finally. "For three days. On the road, and in the war room, and on this wall. How they look at you. How they come to you before they come to anyone. How you listen to the old ones even when they're wrong." He paused. "I never listened to the old ones."
 
-Gaara said nothing.
+Gaara's fingers tightened on the hot stone of the parapet.
 
 "When you were small," his father said, "I was afraid of you. I sent men to kill you. I let you grow up in that tower alone with the thing in you and nobody to hold you, and I told myself it was for the village."
 

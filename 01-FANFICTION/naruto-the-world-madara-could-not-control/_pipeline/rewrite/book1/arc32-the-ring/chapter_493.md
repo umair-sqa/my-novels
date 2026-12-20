@@ -1,5 +1,7 @@
 # Chapter 493: The Fleet
 
+*29 January, year nineteen, noon, to first light on the thirtieth. Tōmi harbor on the Frost coast, and the northern sea.*
+
 The harbor plate in Tōmi rang a little after noon on the twenty-ninth, while Saeko was on her back under the keel of the *Grey Widow* with a caulking iron in her fist and tar in her hair.
 
 She heard the boy shout from the harbor house. She heard her name. She finished driving the strand she had started, because a seam half caulked is worse than one left open, and then she rolled out from under the hull onto the frozen shingle and stood up.
