@@ -50,3 +50,28 @@ one-to-four-word italic meanings, with posture and scent on the page.
   Arc 4.
 - Rook: a short hind leg from the pale thing (ch 8), crossbow graze on the shoulder (ch 17).
 - Wisp: split claws on a forefoot from the quake (ch 13).
+
+## Story decisions made while writing Arc 3 (chapters 35 to 49, Dec 20)
+- Timeline: Arc 3 runs Fall CR 614 to Longcold CR 617. Kesh is about 5 at the end of Arc 3 (the plan said 7), so the
+  ages in Arcs 4 and 5 shift down by two years. Edda is 18 in ch 39 and 20 in ch 46.
+- Joss Garrow, a Reedwater man, is shot dead at the drain mouth by the guard Wyck (ch 36). Varro learns from it that
+  the deep has another air outlet.
+- The wind chimney: a cold-air crack in the deep gallery leads to a hole under a crag high above the rift (ch 37, 38).
+  Wisp's right forefoot is crooked from being pinned there. Edda records the hole as "spring vent and fox" (ch 39).
+- Corrick, a hill trapper the Company hires, nets Rook at the hole and is bitten by Kesh, her first human (ch 41). He
+  marks Kesh by her crest notch: "That one was thinking." He wants her alive. Rook's foreleg is wire-cut and stays stiff.
+- Edda's lie is exposed (ch 42). Varro keeps her as recorder because a recorder who has lied once is one she owns.
+- The Company grates the wind chimney with iron and ward stones, and seals the deep with a ward line at the black water.
+- Two winters sealed in (ch 44, Longcold CR 615 to Thaw CR 617). Mother raids the underground mule stalls. The breach
+  opens; Mother kills two delvers (Teague Mallon, Osk Bray) and eats one of the dead (ch 45). Her muzzle is ward-burned.
+- Inquiry (ch 46): Warden Fenn grants a one-year licence to kill the dam only, with a March officer (Lieutenant Brisk)
+  present. Edda confesses the hidden hole to Fenn. Pell leaves the Company for his sister's forge in Reedwater and gives
+  Edda his survey compass.
+- The ox (ch 48): Edda opens her lamp shutter on purpose so the dam turns; the bolt strikes high in the left shoulder.
+  Corrick covers for her. Ashe's sung iron stays in the wound and keeps it from closing. The humans relay the ward line
+  at the black water after the hunt (ch 49).
+- Kesh's first real flame comes at the very end of Arc 3 (ch 49), against the grate. Arc 4 opens with her flame
+  breaking the grate and the family getting out; the iron must come out of Mother early in Arc 4 so she lives into
+  Arc 5.
+- Production: from ch 36, ChatGPT drafts each chapter from a beat prompt and Claude checks, rewrites and pushes it,
+  per Umair's Dec 18 rule on pacing usage.
