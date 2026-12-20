@@ -24,7 +24,7 @@ The runner looked up at him. His face crumpled.
 
 Gaara flew south on his sand with Temari and Kankurō beside him and Rasa behind, and saw it long before they reached it.
 
-At first it looked like a pale finger sticking up out of the horizon. Then a column. Then something else. The deep desert south of the salt road was a sea of red dunes, endless, rolling, empty. Rising out of the middle of it, forty miles from Suna and still miles beyond Ishinaka, was a tree.
+At first it looked like a pale finger sticking up out of the horizon. Then a column. Then something else. The deep desert south of the salt road was a sea of red dunes, endless, rolling, empty. Rising out of the middle of it, fifty miles from Suna and ten beyond Ishinaka, was a tree.
 
 It was white. Pale as bone, pale as the husks in the cellar of the land's bench-house, the color of something that had never seen the sun.
 
@@ -144,7 +144,7 @@ Another long silence.
 
 "Saishiki," said Ishiki. "The Gardener. One of the Ten." A pause. "She plants worlds. She has planted more of them than any of us. I have seen her walk away from a world she had planted with no more on her face than you would see on a farmer leaving a field of turnips."
 
-The figure in the branches stopped. It straightened, slowly, and turned its head, and looked down across forty miles of gray desert and dead town and dry wells, straight at the little group standing in the square of Ishinaka.
+The figure in the branches stopped. It straightened, slowly, and turned its head, and looked down across ten miles of gray desert and dead town and dry wells, straight at the little group standing in the square of Ishinaka.
 
 It smiled.
 

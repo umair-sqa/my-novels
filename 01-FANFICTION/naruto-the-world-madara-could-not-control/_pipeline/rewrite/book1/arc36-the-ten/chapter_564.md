@@ -142,9 +142,9 @@ His own body was cracking with every step. He felt the ash run out of his knees 
 
 He kept climbing.
 
-Halfway up, Madara breathed.
+Halfway up, Madara's chest moved.
 
-Hashirama felt it against his neck. A small dry rasp of a breath, from no air at all. He stopped on the stair. He stood very still, and Madara breathed again, and his eyes stayed shut.
+Hashirama felt it against his neck. A small dry hitch, the shape of a breath with no air in it. He stopped on the stair. He stood very still, and Madara's chest hitched again, and his eyes stayed shut.
 
 "Hold on," said Hashirama, into the vacuum, though no sound came out. "Hold on. We're nearly there. Hold on."
 

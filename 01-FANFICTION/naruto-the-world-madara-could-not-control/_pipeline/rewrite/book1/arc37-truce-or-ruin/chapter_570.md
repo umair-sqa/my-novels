@@ -132,7 +132,7 @@ Natsu wrote it carefully.
 
 Four on the sixth. Two on the seventh.
 
-The summoned killed three of them. Natsu heard it from Tobirama himself, who came down to the register room in the afternoon of the sixth with his arms folded and stood in the doorway and gave the count as if he were reading it off a wall.
+Besides those fifteen, the summoned killed three. Natsu heard it from Tobirama himself, who came down to the register room in the afternoon of the sixth with his arms folded and stood in the doorway and gave the count as if he were reading it off a wall.
 
 Minato's marks. Tobirama's own. The two of them flashing through the galleries in the dark from mark to mark, one of the hundred caught between them, a blade from each side.
 

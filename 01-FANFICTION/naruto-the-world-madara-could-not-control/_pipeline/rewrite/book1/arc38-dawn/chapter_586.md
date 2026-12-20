@@ -134,7 +134,7 @@ Zabuza kept his eyes forward when she reached him. He was studying the *Hokuyō*
 
 "I heard on the moon. Didn't think I'd see it." The bandages round his lower face moved when he spoke. "Forty?"
 
-"Two so far. One a night."
+"Three so far. One a night."
 
 Zabuza grunted. He stood a while longer. Then he looked at her for the first time, down from his height, and his eyes went to the hat, and the robe, and back to her face.
 

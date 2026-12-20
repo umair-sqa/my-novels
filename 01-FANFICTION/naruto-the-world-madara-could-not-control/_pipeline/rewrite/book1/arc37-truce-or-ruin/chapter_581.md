@@ -116,7 +116,7 @@ The long hall, empty except for one. Shikamaru, alone at the war table in the mi
 
 And the summoned. Hinata saw them. On the crater floor, far off, outside the moon, at the foot of the tree where Itachi and Jiraiya had fought the last two of the hundred. Two figures standing.
 
-One in a dark cloak, cracked, and one with white hair and two old toads on his shoulders. And with them, round them, come down out of the galleries, Minato and Kushina, Tobirama, Hiruzen with his staff. Hashirama, gray, enormous, with his cracked hand on the bark of the trunk itself.
+One in a dark cloak, cracked, and one with white hair and two old toads on his shoulders. And with them, round them, come down out of the galleries, Tobirama, Hiruzen with his staff. Hashirama, gray, enormous, with his cracked hand on the bark of the trunk itself.
 
 They had no chakra of their own. They were dust and borrowed souls. They stood at the foot of the tree, a chain of the dead, each hand on the next one's shoulder, and passed it on. Everything that came to them. Up into the bark.
 

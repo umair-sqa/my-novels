@@ -146,7 +146,7 @@ Natsu came to the bottom of the page. There was a ruled box there, as Okabe alwa
 
 He read it.
 
-"In all," he said, "living, at this dawn, of those who stood against the hundred: ninety-seven million, six hundred and thirty-one thousand, and eighty-six."
+"In all," he said, "living, at this dawn, of those who stood against the hundred: ninety-seven million, six hundred and thirty-one thousand, and eighty-six. The forty are not in it. They have their own page."
 
 He stopped.
 
@@ -184,7 +184,7 @@ Then he drew his hands from his pockets, and turned round, and faced east with t
 
 The girl closed her hand. The little fire went out. The sky was light enough now.
 
-Under the tree, on the road, across the field to the river, ninety-seven million six hundred and thirty-one thousand and eighty-six people turned toward the east.
+Under the tree, on the road, across the field to the river, and in every land and on every station beyond it, ninety-seven million six hundred and thirty-one thousand and eighty-six people turned toward the east.
 
 And with them all the ones who had come before them and not come home, and the forty on the dead world, and one shoot of barley, and a flowering vine at a door on the moon, and a bell on a headland, and a hat on a stone, and a book with twenty empty pages.
 
