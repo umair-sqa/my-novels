@@ -194,7 +194,7 @@ Old. Very old. So faint she breathed in three times before she was sure.
 
 It was in a set of grooves cut deep across the flat face. Rain and wind had worn them smooth at the edges. But the smell of scales was in them still, down deep, where the weather did not reach.
 
-The old male of the slab smelled of iron and scorched stone. This one smelled of something else. Older. Thinner in the rock. Someone who had stood up against this stone and dragged their claws down it long before the old male, long before Mother, and gone on.
+The old male of the slab smelled of scorched stone and old blood. This one smelled of something else. Older. Thinner in the rock. Someone who had stood up against this stone and dragged their claws down it long before the old male, long before Mother, and gone on.
 
 She walked round the rock, smelling the grooves all the way.
 

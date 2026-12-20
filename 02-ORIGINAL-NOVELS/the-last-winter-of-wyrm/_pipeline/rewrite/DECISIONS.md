@@ -95,3 +95,14 @@ one-to-four-word italic meanings, with posture and scent on the page.
 - Edda burned the letter that named Hollin and sent Rafe one that said nothing (62). Rafe learns this in Arc 5.
 - Ashbarrow lost eleven sheep over three nights and one dog, Rafe's (58, 59).
 - Arc 4 ends with lights climbing from the Company fires toward the crags (65); Arc 5 opens there.
+
+### Arc 5 decisions (Dec 20)
+- Brisk wrote before the clearance that the Hollin cave sits on the lease line and no stock was under attack (66).
+- The springald missed Mother on the open slope (67); Wisp found a goat path down the back of the bird cliffs and led the family (68).
+- Rafe learned from Corrick that Edda read the lease in spring; Varro made him captain of the hill parties and the Company paid his losses and the forty silver (69).
+- The family went back into the deep by the wind chimney in the first snow (70).
+- Varro sent a party into the deep under her own reading of the charter; Brisk went as witness only (72).
+- The fight in the old gallery: Holloway, Will Harrow, Orrin Teal and Davy Pask dead; Rafe burned on the left arm; five hounds dead and three lost; the springald burned; Mother's left wing torn almost to the shoulder; Corrick laid his stick down (73, 74).
+- Fenn suspended deep work, ordered Hollin surrendered, ruled the charter gives no right to hunt in the workings (Pell's first plan marked the old gallery "Den, occupied"), and Varro was recalled to Stonewake. Corrick went home on foot and gave Edda the bolt with the rag of wing. Fenn made Edda keeper of a March record of the mountain under his seal (76).
+- Thaw CR 620: Mother drove Kesh off (77), walked her to the western escarpment and turned her back (78). Kesh crossed above a storm and found an older dragon's mark far to the west (79).
+- Book 1 ends with the dam alive at the crag with Wisp, Edda going home to Ashbarrow for the lambing, and her entry: "The young one went west." (80)
