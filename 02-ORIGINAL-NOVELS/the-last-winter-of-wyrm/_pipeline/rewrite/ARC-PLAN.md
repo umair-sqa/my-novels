@@ -34,16 +34,16 @@ You plan Google Flow videos for YouTube, so every fight is written to be filmed.
 
 ## Book 1: The Warmth Beneath the Mountain (chapters 1 to 80)
 
-Age 0 to 11, CR 612 to 623. Kesh grows up with her mother and two siblings while humans arrive in their dungeon and slowly take it.
+Age 0 to 9, CR 612 to 621. Kesh grows up with her mother and two siblings while humans arrive in their dungeon and slowly take it.
 
 | Arc | Chapters | Age | What happens | Ends on |
 | --- | --- | --- | --- | --- |
 | Prologue: The Last Winter | 1 | 3,100 | Snow on the Crownspine. Ilse Marr climbs to the den with the Ledger. Inside, an old dragon smells her and opens one eye. | The eye opens. Cut to the egg. |
 | 1. The Broken Shell | 2 to 18 | 0 to 1 | Kesh hatches beside her brother Rook and sister Wisp. First meal, first kill, the pale long-snout, a scout’s camp (human chapter), the plated swimmer, the quake, first sky. Flagship: Mother kills a plated cave intruder in the pool. | A CSDC survey party comes down the rift. Kesh meets Edda Marr’s eyes and does not attack; Rook bites a man; at dawn Mother comes out of the mountain after them. |
-| 2. Lamps in the Deep | 19 to 34 | 1 to 3 | Mother hunts the fleeing survey party down the slope. A year later the CSDC returns in force to map Cinderfall. Kesh finds a trapped girl, Edda Marr, and does not kill her. Edda escapes and starts the Ledger. | Hammers in the stone. The lower pool starts to drain. |
-| 3. The Narrowing Dungeon | 35 to 49 | 3 to 7 | The CSDC charter turns the outer galleries into a mine. Wards, traps, delvers, mules. Wisp gets stuck in a chimney. Rook raids a supply mule. | A ward-bolt in Mother’s shoulder. |
-| 4. The Season of Thin Prey | 50 to 65 | 7 to 10 | Famine and mining drive prey out. First shared hunt. Kesh learns to glide from the wind chimney. Flagship: the family’s first hunt on the surface. | Rook fights Mother over food and leaves. |
-| 5. Beyond the Mother’s Range | 66 to 80 | 10 to 11 | The CSDC hires a clearance party to kill “the Cinderfall dam”. The family fights in the dark. Mother walks Kesh to the escarpment. | Kesh alone above a storm. Below, Edda writes: “The young one went west.” |
+| 2. Lamps in the Deep | 19 to 34 | 1 to 2 | Mother hunts the fleeing survey party down the slope. A year later the CSDC returns in force to map Cinderfall. Kesh finds a trapped girl, Edda Marr, and does not kill her. Edda escapes and starts the Ledger. | Hammers in the stone. The lower pool starts to drain. |
+| 3. The Narrowing Dungeon | 35 to 49 | 2 to 5 | The charter turns the outer galleries into a mine. The Company smokes the drain, and a guard kills a Reedwater man. The family finds the wind chimney; Wisp is pinned in it. The trapper Corrick nets Rook and Kesh bites him. The Company grates the chimney and walls the deep in, and the family lives two winters sealed. Mother breaks out, kills two delvers and eats one. The inquiry licenses killing the dam only. Corrick baits her with an ox; Edda opens her lamp so the dam turns. | A ward-bolt sings in Mother’s shoulder. Kesh, under the grate, breathes her first flame. |
+| 4. The Season of Thin Prey | 50 to 65 | 5 to 8 | Kesh’s flame breaks the grate and the family climbs out through the wind chimney. The iron comes out of Mother’s shoulder. Famine and mining drive prey out. First shared hunt. Kesh learns to glide from the crag. Flagship: the family’s first hunt on the surface. | Rook fights Mother over food and leaves. |
+| 5. Beyond the Mother’s Range | 66 to 80 | 8 to 9 | The CSDC hires a clearance party to kill “the Cinderfall dam”. The family fights in the dark. Mother walks Kesh to the escarpment. | Kesh alone above a storm. Below, Edda writes: “The young one went west.” |
 
 ## Book 2: The First Range (chapters 81 to 160)
 
@@ -155,7 +155,13 @@ Every major character has a life of their own beyond Kesh, so any of them can ca
 | Vey | Kesh’s granddaughter. | Beats Kesh in a fair fight and takes the north valley. | The heir who took a legend’s range. |
 | Thaw | Kesh’s last young. | Taught everything in a hurry by a dying mother. | The last child of the Wyrm, after her death. |
 | Edda Marr | CSDC survey apprentice, 16 when she meets Kesh. | Survives, rises to records clerk, starts the Marr Ledger and House Marr. | The girl the dragon spared. |
-| Doran Pell | CSDC survey captain who leads the first party into Cinderfall. | Wants the charter that will make his name. | The Cinderfall survey: the expedition that opened the mine. |
+| Doran Pell | CSDC survey captain who leads the first party into Cinderfall. | Wins the charter, then leaves the Company for his sister’s forge in Reedwater and gives Edda his compass. | The Cinderfall survey: the expedition that opened the mine. |
+| Ines Varro | CSDC Factor who runs the Cinderfall works. | Keeps the mine paying under a charter that ties her hands; owns people through what she knows about them. | The Factor: how a company takes a mountain. |
+| Corrick | Hill trapper the Company hires, bitten by Kesh. | Wants the notched young alive, and covers for Edda once. | The trapper who wanted a dragon. |
+| Corvin Ashe | CSDC wardsmith who scratches and sings the ward stones and bolts. | His sung iron is the first human tool that truly hurts a dragon. | The wardsmith’s craft and its cost. |
+| Aldous Fenn | Warden of the Rhyven March at Hearthmere. | Holds the charter’s line between the Company and the law. | The warden’s ledger: law on the March. |
+| Dace Holloway | CSDC hound master. | Loses most of his pack in the deep. | The hounds of Stonewake. |
+| Rafe | Delver foreman. | Leads the men who work the deep and bury their dead. | The delvers of Cinderfall. |
 | Halvard Marr | Edda’s grandson, guild leader of the First Wyrmhunt. | Builds the first army-scale dragon hunt from the Ledger. | The first Wyrmhunt from the hunters’ side. |
 | Aldric III | King of Ordel who rides Crown into battle. | Makes a captive dragon the symbol of his crown. | The king and his dragon. |
 | Iselor | Elf archivist of the Greenward Concord. | Watches Kesh for 140 years and keeps the Ledger’s copy. | The watcher: a life spent beside a dragon who never speaks. |
