@@ -2,7 +2,7 @@
 
 *Cinderfall Wild Dungeon, the grazing gallery. Deep Longcold, CR 612.*
 
-The dust was so thick that Kesh breathed it instead of air, and it tasted of broken stone.
+The dust was so thick that Kesh breathed more of it than air, and it tasted of broken stone.
 
 She ran into it with her eyes squeezed shut and her mouth clamped, and the floor bucked under her, and she fell, and got up, and ran. Rock fell somewhere to her left with a crash that she felt in her chest.
 
