@@ -52,7 +52,7 @@ Itachi watched a boy of perhaps nineteen with two tomoe lock eyes with an old wo
 
 "And you have a plan."
 
-Kirie looked up at him. She was holding her own left wrist against her chest with her right hand. Her face was white.
+Kirie looked up at him. She was holding her bad hand against her chest with her good one. Her face was white.
 
 "Natsu reads," she said. "All of them. Every name in the register, aloud, at once, with every voice we can find. Every name on the land, branded or not, so the threads have something louder to listen to than her. And while the names are being read, Sasuke pulls the leash. All of it. From our end."
 

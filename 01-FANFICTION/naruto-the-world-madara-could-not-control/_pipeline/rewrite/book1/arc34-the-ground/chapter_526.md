@@ -4,7 +4,7 @@
 
 Kirie's brand woke her an hour after the Choir began to sing.
 
-She came up out of sleep with her left hand on fire and the tune in her teeth, and for a long terrible moment she was already standing, already at the door of her room in the scribes' house, already reaching for the latch with her bleeding wrist. Her feet were bare. The floor was cold. She did not remember getting up.
+She came up out of sleep with her left hand on fire and the tune in her teeth, and for a long terrible moment she was already standing, already at her door in the scribes' house, reaching for the latch with her bad hand, the scar in its palm split open and bleeding. Her feet were bare. The floor was cold. She did not remember getting up.
 
 She took hold of the doorframe with her right hand and held on.
 
@@ -12,9 +12,9 @@ The tune went through her, soft and sweet. *Come home. Come home.* Her left arm 
 
 She set her teeth and pulled it back down against her side and pinned it there with her right elbow, and stood in the dark breathing hard, with the blood running down her fingers and dripping on the floor.
 
-Nineteen years ago, a voice had sung through this brand and she had fought it then too. She had been fourteen. She had read the Count's ledgers until her eyes bled, and she had learned that a leash has two ends.
+They had burned the brand into that palm when she was six, and years later she had let Sasuke's black fire burn it out again, and it had cost her the use of the hand. A voice had sung through that scar before, and she had fought it then too. She had read the Count's ledgers until her eyes bled, and she had learned that a leash has two ends.
 
-She was thirty-three now. She found her boots without letting go of her own arm, and went out.
+She found her boots without letting go of her own arm, and went out. Toma was already in the passage, awake, a lamp in his fist. He looked at her hand and said nothing, and when they reached the bench-house he took her up the stair on his back. Nine years, and he had never once asked whether she could manage a stair alone.
 
 ---
 
@@ -28,7 +28,7 @@ He looked up when Kirie came in, and saw her pinned arm, and his face went still
 
 "Sit down," he said, and pulled out the chair.
 
-She sat. She laid her bleeding wrist on the wood and pressed it down with her right forearm, and the tune went on in her bones, and she breathed.
+She sat. She laid her bleeding hand palm up on the wood and pinned it with her right forearm, and the tune went on in her bones, and she breathed.
 
 "How many on the land carry it?" she said.
 
@@ -84,7 +84,7 @@ Sasuke let out a breath through his teeth. His hands on the table had made fists
 
 ---
 
-She told him as she had told Okabe, nineteen years ago, in this house, with the Count's ledgers spread on this same table.
+She told him as she had told Okabe, years ago, in this house, with the Count's ledgers spread on this same table.
 
 "Her end pulls," she said. "That's all we ever see. A voice, a tune, a person walking in their sleep. But the thread doesn't start with her. It starts with them." She lifted her bleeding hand a little off the table.
 
@@ -110,7 +110,7 @@ Natsu read.
 
 Kirie closed her eyes.
 
-She went down into her own brand as she had learned to at fourteen, down through the burning in her wrist into the dark place where the leash was, and the tune was very loud there, sweet and enormous, a sky full of it. She did not listen to the tune. She listened for the name.
+She went down into her own brand as she had learned to long ago, down through the burning in her palm into the dark place where the leash was, and the tune was very loud there, sweet and enormous, a sky full of it. She did not listen to the tune. She listened for the name.
 
 *Fumi.*
 
@@ -144,7 +144,7 @@ Each one took Kirie longer to find, because the tune grew louder each time, as i
 
 After the ninth, he laid his forehead on his crossed forearms on the register and did not move for a long time.
 
-Natsu turned the pages in silence, counting. Kirie watched his finger go down the columns. Her own wrist had stopped bleeding and started again twice. She no longer felt the pull of the tune as a pull. She felt it as a weight, very large, pressing on her from every side.
+Natsu turned the pages in silence, counting. Kirie watched his finger go down the columns. Her own palm had stopped bleeding and started again twice. She no longer felt the pull of the tune as a pull. She felt it as a weight, very large, pressing on her from every side.
 
 Natsu's finger stopped at the bottom of the last page. He sat back.
 
@@ -160,7 +160,7 @@ Sasuke lifted his head. His left eye was swollen almost shut, the pewter rings b
 
 "Then I go and kill her," he said, "and she walks four thousand people into the wells, and I live with it." His voice was very flat. "Or I sit here and cut nine an hour and Akane breaks and they walk into the wells anyway. Tell me which."
 
-Kirie looked down at her own wrist on the table. Red and raw, the closed eye of the brand gaping open in the middle of it.
+Kirie looked down at her own ruined hand on the table. Red and raw, the closed eye of the brand gaping open in the middle of it.
 
 Under the floor, under the hill, the tune kept on, sweet and slow and enormous. One voice. A voice that filled every thread of four thousand two hundred and twelve, and every thread in her own arm, and sang into each of them the same word. *Home.*
 

@@ -116,7 +116,7 @@ There was blood running down from her hairline into her milky eye. She did not w
 
 Natsu went back to the table.
 
-Sasuke was standing by it with his hands on the wood, breathing slowly. Kirie came in through the door behind Natsu, white-faced, out of breath, holding her bleeding wrist, squeezing past the Reds on the stair.
+Sasuke was standing by it with his hands on the wood, breathing slowly. Toma came up the stair behind Natsu with Kirie on his back, squeezing past the Reds, and set her down in the doorway. She was white-faced, out of breath, her bad hand bleeding into her sleeve.
 
 "Itachi's gone in," she said. "Into the song. Your daughter has his sleeve." Her glance went from Sasuke to Natsu, and to the book. "It's time."
 

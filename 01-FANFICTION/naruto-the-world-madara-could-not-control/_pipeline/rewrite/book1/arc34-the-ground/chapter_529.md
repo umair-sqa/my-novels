@@ -78,9 +78,9 @@ The cable came up a foot.
 
 Down in the well, the song broke for half a beat. Then it came back, sweeter, louder, and leaned on him harder, and the cable slid back down six inches, and he felt the skin on his palm tear.
 
-"Sasuke!" Kirie had reached the rim beside him. She took in his face, the well, his bleeding hand on the gold, and he saw her understand. She put her own left hand, the branded one, on the cable beside his.
+"Sasuke!" Kirie had reached the rim beside him. She took in his face, the well, his bleeding hand on the gold, and he saw her understand. She put her bad hand, the branded one, on the cable beside his.
 
-She screamed, once. It was the sound of a person touching something they have run from for nineteen years. Then her jaw set and she held on, and the brand in her wrist blazed gold, and she said, through her teeth, "From our end. From our end. *Pull.*"
+She screamed, once. It was the sound of a person touching something they have run from since they were six years old. Then her jaw set and she held on, and the scar in her palm blazed gold, and she said, through her teeth, "From our end. From our end. *Pull.*"
 
 They pulled.
 
