@@ -92,6 +92,20 @@ By any means. A net's a means. A cage is a means. One of them comes down among t
 
 "The ruling doesn't say how a holding has to keep its sheep."
 
+Edda looked past him at the coils of rope beside the wagon. They were black and shining, and the smell came across the mud to her.
+
+"That's tarred."
+
+"It rots in a wet summer otherwise."
+
+"She burned through an iron grate."
+
+"She did." Corrick did not look at the rope. "And she's off on the high ridges most days, hunting on her own. The one that comes down to sheep is the big one, and he's never once shown fire. I can't make a net that won't burn, Marr. I can pick the day."
+
+"And the cage? No wagon goes up under those crags."
+
+"The wagon goes as far as the Hollin track. We sled it up from there."
+
 The cage door swung in the wind, and its hinges scraped.
 
 "What do you want from me?" said Edda.
@@ -185,3 +199,13 @@ The morning courier went down past Ashbarrow. Rafe would have it in two days. He
 Her pen stayed over the paper. A dark bead of ink gathered on the nib and hung there.
 
 It fell, and struck the last word, and began to spread.
+
+She watched the black run out through the letters until *Hollin* was gone and only *The Company has leased* was left.
+
+Then she lifted the sheet by one corner and held it to the lamp. The flame took the bottom edge and climbed. She turned it so the fire went up through the ink, and dropped the last of it in the tin dish and pressed the ash flat with the end of her pen.
+
+She took a second sheet. His name. The date. The thaw, and the state of the road, and a line asking after the lambing.
+
+She folded it and sealed it and wrote *Ashbarrow* on the outside, and in the gray before dawn she gave it to the courier at the mule lines with her own hand.
+
+It said nothing at all.

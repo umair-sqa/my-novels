@@ -87,3 +87,11 @@ one-to-four-word italic meanings, with posture and scent on the page.
 - The far ridge (ch 63): an old scent mark of a big male dragon (claw grooves and a burned patch) far to the west; Kesh and later Rook mark the slab under it. This is the first sign of other dragons; who he is stays open (possibly Greyhorn).
 - Rook challenges Mother over a carcass and is pinned (ch 61); he is netted at Hollin and Kesh burns the net (ch 64); he leaves west for good in Fall CR 619 (ch 65), past the scent-marked slab.
 - Ages: Kesh is about 7 at the end of Arc 4 (Fall CR 619). Edda is 21.
+
+### Arc 4 review fixes (Dec 20)
+- The March's licence named Cinderfall only and ran out at midsummer CR 619. Brisk says so at the grate (51).
+- Fenn's ruling names no means of defense, on purpose (59). The Company's Hollin net is legal on its face.
+- Corrick tarred the net knowing Kesh has fire, betting she'd be off on the high ridges (62).
+- Edda burned the letter that named Hollin and sent Rafe one that said nothing (62). Rafe learns this in Arc 5.
+- Ashbarrow lost eleven sheep over three nights and one dog, Rafe's (58, 59).
+- Arc 4 ends with lights climbing from the Company fires toward the crags (65); Arc 5 opens there.

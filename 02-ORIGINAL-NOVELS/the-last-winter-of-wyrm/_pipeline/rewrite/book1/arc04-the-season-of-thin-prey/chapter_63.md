@@ -28,6 +28,10 @@ She climbed back to the edge, opened her wings, and jumped.
 
 ---
 
+She had dropped on whistling animals from the air three times since the snow went, and caught none.
+
+The first had gone down its hole before her shadow reached it. The second she had come at with the sun behind her, and she had struck the ground a body's length short and skinned her chin on the rock. The third she had pinned under one forefoot, and it had twisted out from under her claws while she was still folding her wings.
+
 The high meadow lay beyond a broken line of stone, and a herd of grazers fed across its lower end.
 
 One young one stood a little apart, its legs still thin under its body.

@@ -78,7 +78,9 @@ He looked back up at the black hole under the crag.
 
 Hask turned his head toward the chimney. "How do you know which one?"
 
-"Longest of the three. Broadest through the shoulder. Her prints go up and down that chimney a dozen times." Corrick rubbed his thumb along the side of his forefinger. "She worked at it for days. Then she came down for the dam."
+"Not the biggest. The heavy one drags a hind foot, and his prints never go past the first ledge. The pale one toes in on the front.
+
+This one is light and long in the leg, and her prints go up and down that chimney a dozen times." Corrick rubbed his thumb along the side of his forefinger. "She worked at it for days. Then she came down for the dam."
 
 Edda thought of the drawing in her brown book. The notch in the crest. The eyes across the black water.
 
@@ -104,7 +106,7 @@ Brisk showed her. The grate, the stones, the scorched rock, the four tracks.
 
 One of the handlers stepped forward. Brisk lifted his hand.
 
-"Factor. The licence covers the dam alone, with an officer of the March present at the kill. The young may not be harmed."
+"Factor. The licence covers the dam alone, at Cinderfall, with an officer of the March present at the kill. The young may not be harmed."
 
 "I know the licence. I am standing beside the officer."
 
@@ -132,7 +134,7 @@ Varro looked at the yellow stain in the snow for a long moment.
 
 "Then we find where she lies up," said Varro, "and finish it within the licence." She drew her gloves on, one finger at a time. "Lieutenant."
 
-Brisk shut his case. "Within it."
+Brisk shut his case. "Within it. The pines are still Cinderfall ground, Factor. The far side of that ridge is not."
 
 ---
 

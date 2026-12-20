@@ -196,4 +196,4 @@ Edda lowered the glass.
 
 Corrick was standing beside her with his eyes on the place where it had gone.
 
-"That's her," he said, and took the glass back out of her hands. "She's flying."
+"That's the dark one," he said, and took the glass back out of her hands. "She's flying."

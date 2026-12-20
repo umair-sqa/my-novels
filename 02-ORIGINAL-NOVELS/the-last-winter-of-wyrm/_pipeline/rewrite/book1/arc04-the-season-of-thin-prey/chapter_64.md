@@ -24,13 +24,15 @@ Something was stretched over it.
 
 Poles stood at its corners and along its walls, and between them hung a dark sheet of woven rope, thick and heavy. It sagged a little over the sheep, and its edges were weighted with stones. Tar coated every strand. She could smell it from the air.
 
+The sheet did not rest on the poles. It hung from short pegs at their tops, and from each peg a thin line ran down the slope, and all the lines met in one place among the rocks below.
+
 She circled once.
 
 The humans lay hidden downwind, many of them, among the rocks. Greased leather. Forge smoke. The human with the stick was there. The one that smelled of rope was there. And five more who carried the smell of hot iron and burning coal.
 
-Below the pen, on the beaten track, a broad wooden sled stood with the iron cage on it and the cage door open toward the slope. Its bars shone in the sun.
+Below the pen, on the beaten track, a broad wooden sled stood with the iron cage lashed on top of it and the cage door open toward the slope. Its bars shone in the sun.
 
-Rook crouched behind a boulder beyond the pen wall, his muzzle on the sheep and his sides heaving.
+Rook crouched behind a boulder beyond the pen wall, his muzzle on the sheep and his sides heaving. His ribs showed under the scales of his flanks. The high slopes had given them nothing but whistling animals for many sleeps, and the sheep smell was thick enough to taste.
 
 He smelled the humans. Kesh saw his head turn once toward the rocks where they lay. Then it turned back to the sheep.
 
@@ -39,6 +41,8 @@ He went in.
 ---
 
 Rook crossed the open ground low and fast and set his forefeet on the wall and hauled himself over. The sheep burst away from him.
+
+Down among the rocks, a human rose to its knees and pulled hard on the gathered lines. The pegs jumped off the pole tops all at once.
 
 The net dropped.
 
@@ -63,6 +67,8 @@ The rope human reached over the wall and threw.
 The loop caught across Rook's muzzle and slid back behind his jaw. The human hauled, and the loop closed round his neck.
 
 Rook threw his head up. The rope snapped taut and dragged the human against the wall with its boots skidding, and two more seized the line behind it, and they hauled together and held his head turned away from the gap.
+
+Below the pen, the hot-iron humans ran to the sled and put their shoulders to it, and it scraped up the track toward the gate with the cage door gaping.
 
 The net held him down. His claws tore at the floor. His stiff foreleg twisted under his chest. His wings beat against the weighted ropes, and the tarred strands pulled tighter across his back.
 
@@ -116,7 +122,7 @@ It looked straight at her.
 
 Kesh lowered her head. Her jaws opened enough to show the heat behind her teeth. The smoke moved its coat. Its eyes stayed on hers.
 
-For one breath neither of them moved.
+Neither of them moved.
 
 Then Rook struck the broken wall behind her, and sparks fell off his back, and he roared, and the sound filled the pen.
 

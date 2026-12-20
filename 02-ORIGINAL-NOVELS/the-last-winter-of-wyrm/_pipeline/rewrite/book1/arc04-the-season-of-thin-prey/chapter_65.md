@@ -132,6 +132,14 @@ His marks sat well above Kesh's three. They sat far below the old ones.
 
 He stepped back and smelled the fresh cuts.
 
+Kesh came close and pushed her head in under his jaw.
+
+In the den, when they were small, the warm stone by Mother's belly had never been wide enough for three. Rook had always taken the middle, and when Kesh pushed in under his jaw he had always shoved her out with his shoulder.
+
+He did not shove her now. He stood still, and his breath went down over her crest, warm and slow, three times.
+
+Then he stepped away from her.
+
 Then he turned to the west, where the ridge dropped into a narrow valley and the slope beyond it rose toward a line of bare peaks. No smell came from there that any of them knew. The wind came up through the valley and lifted the dust round his feet.
 
 Rook went down.
@@ -205,3 +213,9 @@ She stood at the edge of the crag and watched the north slope, with Kesh beside 
 The fires down there did not go out.
 
 They were not leaving.
+
+Late in the dark, one small light came away from the others and started up the slope toward the crags, slow and low, the way a human walks with a fire-cage held near the ground.
+
+Another came after it.
+
+Then another.

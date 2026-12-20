@@ -90,7 +90,7 @@ She pulled.
 
 Mother screamed.
 
-Her head came up and swept round with her jaws wide, and the swing threw Kesh sideways. Kesh's teeth skidded along the iron with a scraping sound, and the hum went sharp and high until her whole head shook with it.
+Her head came up, slow and heavy with the fever, and swept round with her jaws wide, and the swing threw Kesh sideways. Kesh's teeth skidded along the iron with a scraping sound, and the hum went sharp and high until her whole head shook with it.
 
 Rook threw himself across Mother's neck.
 
@@ -182,7 +182,11 @@ Mother reached for it. She took it in her teeth and pulled it away from him, and
 
 She ate.
 
-The first bite was small. She chewed and swallowed and took another, and her jaw worked harder, and the old strength showed in the muscles of her neck. She cracked the bones between her teeth and swallowed them with the hide, and when it was gone she licked the stone where the blood had been.
+The first bite was small. She chewed a long time and swallowed and rested her chin on the stone before she took another. Her neck shook between bites.
+
+She ate the meat off the leg and cracked one bone and left the rest. The head and the broken neck lay by the wall where Rook had dropped them, and she did not look at them. She put her chin down again.
+
+Rook waited until her eyes had closed. Then he took the leavings to the far wall and ate them there, quietly, all but the head.
 
 The wound was still open. Her shoulder hung lower than the other, and her bad wing lay along the floor.
 

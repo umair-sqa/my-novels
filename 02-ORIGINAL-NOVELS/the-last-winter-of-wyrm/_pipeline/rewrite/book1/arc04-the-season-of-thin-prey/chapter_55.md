@@ -18,7 +18,7 @@ She did it again.
 
 The air came in pulses. Some lifted her. Some struck her from the side and made her claws bite into the rock. Over the bright time she found the place where it ran strongest, a clean stream that rose straight up the face from the valley and struck just below the shelf.
 
-She opened her wings into it, and her body went light. For a breath her forefeet hardly touched the stone. Then the gust thinned, and she settled.
+She opened her wings into it, and her body went light. Her forefeet hardly touched the stone. Then the gust thinned, and she settled.
 
 ---
 

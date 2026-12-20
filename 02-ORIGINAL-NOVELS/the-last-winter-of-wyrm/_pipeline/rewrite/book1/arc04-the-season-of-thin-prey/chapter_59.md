@@ -40,7 +40,7 @@ Edda looked at his hands. They were broad and rough, with small cuts across the 
 
 She moved the Company book against her ribs. His eyes went to it.
 
-"Eleven sheep in a week," he said. "Two dogs. One of them was mine. They found him under the high wall. Neck broken. Half his chest gone."
+"Eleven sheep in a week," he said. "Three nights out of seven they came. And a dog. Mine. We found him under the high wall with his neck broken."
 
 The hand with the cloth on it closed.
 
@@ -94,7 +94,7 @@ Varro turned her head. "You want leave to kill animals your men have hardly seen
 
 "Losing sheep doesn't make every holding in the March a battlefield."
 
-"Eleven sheep and two dogs. How many do you need?"
+"Eleven sheep and a dog. How many do you need?"
 
 Fenn lifted his inked hand. "Let him finish."
 
@@ -142,7 +142,7 @@ Edda stood and turned to the last pages.
 
 "Since Thaw the Company has recorded four feeding sites in the upper Greywater valley. Two red deer. One mountain goat. One animal too scattered to name. The tracks at each show four dragons, one grown and three young."
 
-She turned a page. "Marmot burrows dug out on the upper slopes, numbers uncertain. Reported by Ashbarrow: eleven sheep and two dogs on the high grazing, within one week. The Company did not witness either killing."
+She turned a page. "Marmot burrows dug out on the upper slopes, numbers uncertain. Reported by Ashbarrow: eleven sheep and one dog on the high grazing, within one week. The Company did not witness either killing."
 
 "Attacks on people?"
 
@@ -189,6 +189,12 @@ Fenn laid both hands flat on the table.
 "This is my ruling. Any holding may defend its own stock on its own ground, in the act, by any means it has. Each killing is to be reported to the March. This grants no right to hunt dragons past the bounds of the holding, onto Company ground, or onto another man's land. The March will look into every killing reported."
 
 The clerks wrote.
+
+"And the means, Warden?" said Varro. "The ruling names none."
+
+"It names none. A man defends what is his with what he has to hand. I will not sit in Hearthmere and tell a shepherd which stick to use."
+
+Varro inclined her head.
 
 "Understood," said Rafe.
 

@@ -42,7 +42,7 @@ Kesh waited.
 
 The sun reached the upper rocks, and warmth spread across the stone behind her shoulders. Small winged things crawled in the cracks. One settled on her foreclaw and opened and closed its wings and lifted away. The stream talked under the fallen slab.
 
-The herd's smell gathered in the gully. Warm breath, grass, dung, the sharp smell of old hide.
+The herd's smell gathered in the gully. Warm breath, grass, dung, the sharp smell of old hide. Their own smell went the other way, down the gully floor and out behind them, where nothing grazed.
 
 Rook shifted. His claws scraped the stone.
 
@@ -100,7 +100,7 @@ She lurched forward and dragged Kesh through the stream, and water broke over Ke
 
 The female kicked.
 
-A hoof caught Kesh under the ribs and lifted her off the ground. Her jaws came open for a breath, and the leg slid out through her teeth, and she hit the stream bed on her side.
+A hoof caught Kesh under the ribs and lifted her off the ground. Her jaws came open, and the leg slid out through her teeth, and she hit the stream bed on her side.
 
 She came up and lunged again.
 
