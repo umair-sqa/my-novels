@@ -52,7 +52,7 @@ Shikamaru sat on the edge of the long desk and drank his own cup and waited.
 
 He looked old. They all looked old now, the ones who had commanded. Shikamaru was not yet forty, by the command list in the register, and he looked fifty.
 
-There was gray at his temples. He had lit a cigarette on the trunk on the sixteenth, his first in eleven years, and had kept the habit since. There was one behind his ear now, unlit.
+There was gray at his temples. He had lit a cigarette in the long hall on the fifteenth, his first in eleven years, and had kept the habit since. There was one behind his ear now, unlit.
 
 "The Council wants a number before June," he said. "For the signing."
 

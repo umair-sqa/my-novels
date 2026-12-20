@@ -154,7 +154,7 @@ Sasuke studied her for a moment longer. Then he unfolded his arms.
 
 They crossed to the land's Gate Hall at Kōgetsu through the moon's arch in the third hour of the night, the four of them: Sasuke, Kurotsuchi, Shikamaru with his folder, and Hiruzen, who had heard from somewhere and simply turned up at the arch with his staff and his pipe and refused to be sent back.
 
-The Gate Hall on the land was cold and empty at that hour. Lamps burned low along the walls. The great arches stood in their bays round the hall, twenty of them, each a gray seal-stone ring on its plinth, most of them dark. The roads to the outposts. The roads to the stations. The road to the moon.
+The Gate Hall on the land was cold and empty at that hour. Lamps burned low along the walls. The great arches stood in their bays round the hall, twenty-six of them, each a gray seal-stone ring on its plinth, most of them dark. The roads to the outposts. The roads to the stations. The road to the moon.
 
 The ninth bay was at the far end, by itself.
 

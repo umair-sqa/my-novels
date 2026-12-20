@@ -82,7 +82,7 @@ The Second straightened up from the gate. He raised one hand to the children, a 
 
 Mei came down from the tower at the second bell.
 
-She had come back from the Water coast the night before, through the arch and up the coast road by fast boat, for this. Eleven ships lay on the beach under the headland now. Chōjūrō had heard her say so in the tower, flat and tired, to the clerk who brought her tea.
+She had come back from the Water coast the night before, through the arch and up the coast road by fast boat, for this. Ten ships lay on the beach under the headland now. Chōjūrō had heard her say so in the tower, flat and tired, to the clerk who brought her tea.
 
 She walked down the quay toward them in her blue robe, with Karin beside her in a borrowed Mist coat.
 
