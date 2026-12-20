@@ -68,7 +68,7 @@ The second time, Kesh woke in the dark with a pain in her throat.
 
 This pain came from inside her. A dull, heavy ache, low in her neck, just above her chest, as if something there had swollen and would not go down.
 
-She swallowed and it did not help. She lay with her chin on the stone and breathed, and the ache went on, and with each breath there was a faint warmth in the back of her mouth that had not been there before.
+She swallowed and it did not help. She lay with her chin on the stone and breathed, and the ache went on, and with each breath there was a warmth in the back of her mouth, the same warmth that had flared under her jaw in the snow, but steady now, and it did not fade.
 
 Mother lifted her head and looked at her across the dark.
 
@@ -100,7 +100,7 @@ Kesh stood at the edge of the hollow and looked back the way they had come.
 
 There was nothing to hear. The roar of the black water was far behind. The hum of the humming stones was far behind.
 
-She stood and listened to the silence for a long time. It was the first she had heard since the cage first came down the stair.
+She stood and listened to the silence. It was the first she had heard since the cage first came down the stair.
 
 Then she went into the hollow and lay down against Mother's side, where the heat came up through the stone, and closed her eyes.
 
@@ -112,16 +112,24 @@ It was many sleeps later, when the ache in her throat had settled into something
 
 The nest was dark. The seams were the same, but the air was cold and still, and it smelled of humans.
 
-There were marks on the walls. Bright ones, in some color that did not belong in the mountain, painted in a line across the mouth of the domed room. A circle with a line through it. Kesh stood in front of it a long time and smelled it, and it smelled of oil and of something sour, and under that, faint, of the small one.
+There were marks on the walls. Bright ones, in some color that did not belong in the mountain, painted in a line across the mouth of the domed room. A circle with a line through it. Kesh stood in front of it and smelled it, and it smelled of oil and of something sour, and under that, faint, of the small one.
 
 The small one had been here, and the smell was fresh.
 
 In the bowl, on the rim, where Mother used to lay her chin, there was a round brown thing.
 
-Kesh took it in her teeth and stood there with it, the sweet smell filling her mouth, and listened.
+Kesh took it in her teeth. Then she put it down again on the rim, and climbed down into the bowl, and lay where she had lain the night she hatched, with the bread beside her.
+
+The stone was cold. It had always been warm. She pressed her belly to it anyway, and her chin to the place on the rim worn smooth by Mother's chin, and breathed in the old smells that were still in the rock under the new ones. Mother. Rook. Wisp. Eggshell. Herself.
 
 From far off, in the pool bed, in the gallery, in the rock all around her, the hammers were ringing. A ring and a pause and a ring.
 
-They did not stop. Kesh stood in the empty nest with the bread in her jaws until the seams dimmed, and they still did not stop.
+She lay there until the seams began to dim. Then she got up, and took the bread in her jaws, and climbed out of the bowl for the last time.
 
-They never stopped again.
+At the top of the right-hand passage she stopped.
+
+A draft was coming up it from the empty pool, from the hole in the far wall, from the slope outside. It had been coming up for days, smelling of mud and mules and humans. It smelled of something else now.
+
+Smoke. Lamp smoke had a thin oily stink, and this was thick and sweet and dry, the smell of grass and scrub and dead heather, a great deal of it, burning somewhere on the mountain.
+
+And under the smoke, faint and far off, carried up the passage on the draft, the bleating of sheep.

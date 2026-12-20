@@ -86,7 +86,9 @@ Humans came out of the tents. They were shouting. Some of them had lights. Some 
 
 Mother did not drop the mule. She turned with it hanging from her jaws, kicking, and started back up the slope.
 
-The human from the fire stood up and put its stick to its shoulder.
+The human from the fire stood up and put its stick to its shoulder. It pointed the stick at Mother's back, at the place between her wings, the way the thin one on the slope at dawn had pointed his at her head.
+
+Below Kesh in the rocks, Rook's head came up. He had been at the rift top beside her that dawn. He had watched that stick snap.
 
 ---
 
@@ -100,7 +102,7 @@ Rook was on top of the human. He had its arm in his jaws. It was screaming and h
 
 Another human came running with a light. It saw Rook and stopped. It had a stick too.
 
-Kesh was moving before she knew it. She came down the slope out of the dark and into the edge of the firelight with her crest up and her wings half open, and she made the loudest sound she had. It was a hiss, a long tearing hiss, the sound the gray animals had made in the snow, and the human with the light swung toward her.
+Kesh was moving before she knew it. She came down the slope out of the dark and into the edge of the firelight with her crest up and her wings half open, and she made the loudest sound she had. It was a hiss, a long tearing hiss, the sound the plated swimmer had made at Mother in the passage, and the human with the light swung toward her.
 
 It saw her. It stopped.
 

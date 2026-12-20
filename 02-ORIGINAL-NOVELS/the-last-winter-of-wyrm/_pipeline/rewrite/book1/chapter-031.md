@@ -1,6 +1,6 @@
 # Chapter 31: Hammers
 
-*Cinderfall Wild Dungeon, the nest, the right-hand passage and the pool. Mid Thaw, CR 614, ten days after the hounds.*
+*Cinderfall Wild Dungeon, the nest, the right-hand passage and the pool. Mid Thaw, CR 614, the two weeks after the hounds.*
 
 The hammering never stopped for long.
 
@@ -138,7 +138,9 @@ It rolled the way it had rolled at the pool, the first time, when Mother had hel
 
 Then she was on top.
 
-She had let it roll her all the way around, and she came over on top of it, onto its back, and its jaws were still on her foreleg but its belly was up, pale and soft between the plates. She did not try to pull the leg free. She put her head down and bit into the side of its neck, behind the jaw, where the plates ended.
+She had let it roll her all the way around, and she came over on top of it as it went over, so that it lay on its back under her, and its jaws were still on her foreleg but its belly was up, pale and soft between the plates.
+
+She did not try to pull the leg free. She put her head down and bit into the side of its neck, behind the jaw, where the plates ended.
 
 The swimmer thrashed. It thrashed so hard that Mother was thrown against the wall and back, and back again, and its tail lashed the passage floor and cracked the stone. She held on. She held on with her eyes shut, the way Rook had held the hound. Her jaws worked deeper.
 

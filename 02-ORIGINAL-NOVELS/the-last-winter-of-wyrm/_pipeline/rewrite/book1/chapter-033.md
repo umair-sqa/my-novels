@@ -24,9 +24,11 @@ Two clerks sat beside him. One of them had Edda's map spread out on the table, t
 
 Varro stood in front of the table. She wore dark gray, plain, well cut. She had no notes. She did not need them.
 
-"The Company has done everything the law asks," she said. "We have mapped the site. We have identified its hazards. We have shown that it holds a resource worth extracting. Ember salt in the lower seams. Lampmoss in quantity. Heat stone. Rope-grade fiber in the dry galleries. The assays are with your clerk."
+"The Company has done everything the law asks," she said. "We have mapped the site. We have drained its lower pool by an old dry watercourse we found under it, which took ten days and not ten months.
 
-She turned a little, so the hall could see her face. "And we have done it at a cost. Two men dead before this year. Four in this one. Eight hounds. A great deal of Company coin. We ask for a twelve-year operating charter on the usual terms."
+We have identified its hazards. We have shown that it holds a resource worth extracting. Ember salt in the lower seams. Lampmoss in quantity. Heat stone. Rope-grade fiber in the dry galleries. The assays are with your clerk."
+
+She turned a little, so the hall could see her face. "And we have done it at a cost. Two men dead before this year. Four in this one. Nine hounds. A great deal of Company coin. We ask for a twelve-year operating charter on the usual terms."
 
 "And the animal," said Fenn.
 
@@ -96,11 +98,11 @@ Three young. Hatched in Highsun of CR 612, as near as I can tell. Two years old 
 
 She turned the page.
 
-"The dam keeps them in a chamber off the nest. A bowl in the floor, warm from below, until the drain. She does not leave them for long. When she hunts, she takes one with her and leaves the others hidden. She teaches them. I saw her teach them. She brings live things and lets them catch them."
+"The dam keeps them in a chamber off the nest. A bowl in the floor, warm from below, until the drain. She does not leave them for long. When she hunts, I think she takes one with her and leaves the others hidden. I think she teaches them. She brings live things into the nest and lets them catch them."
 
 "You saw that."
 
-"I saw the tracks, Warden. And bones in the bowl. And on the slope last Thaw, I saw her with all three in the open."
+"No, Warden. I saw the tracks, and small bones in the bowl with the marks of small teeth on them. The rest is my guess. On the slope last Thaw, I saw her with all three in the open. That I saw."
 
 Fenn wrote.
 
@@ -126,7 +128,7 @@ She closed the book.
 
 ---
 
-Fenn sat for a long time with his chin on his ink-stained hand.
+Fenn sat with his chin on his ink-stained hand.
 
 Then he took a clean sheet and began to write. He wrote steadily, without stopping, while the hall shifted and whispered and the rain drummed on the roof. When he was done, he sanded the sheet and shook it and held it up.
 
@@ -137,6 +139,10 @@ The merchants began to stir. Fenn raised a hand.
 "With these conditions. The Company does not own the basin, the water, the grazing, or the living things within the bounds. It will monitor the water of the lower stream and answer for proven damage to the mill and the wells of Reedwater within the year.
 
 It will not extract from any chamber marked by its own surveyor as a breeding chamber, during any breeding period its own surveyor records." He looked over the sheet at Varro. "And it will not destroy the dam or her young except in the immediate defense of life."
+
+Varro did not move. "Warden. With respect. A breeding clause is written for fisheries and rookeries. This animal has killed six of our men."
+
+"Then the Company may decline the charter." Fenn set the sheet down. "In which case the March closes the Cinderfall under the emergency provision, for collapse with loss of life, which you have now had twice. I post a garrison at the rift, and no one goes down that stair until Stonewake sends me a Factor who will sign." He looked at her over his ink-stained fingers. "Your choice, Factor."
 
 The left side of the hall erupted.
 
@@ -163,6 +169,10 @@ She settled the second glove. "You'll come back to Brackenford with me. You'll h
 "And if I write the nest down?"
 
 "Then you'll write it down. In ink. In the Company's book." Varro looked at her. "I'd think very hard about what you write in that book, Marr. A lot of people are going to want to read it."
+
+She turned to go, and turned back.
+
+"And you heard the warden. The Company may not destroy them." She smiled, very slightly. "He said nothing at all about taking them."
 
 She walked away across the wet square toward the Company coach.
 

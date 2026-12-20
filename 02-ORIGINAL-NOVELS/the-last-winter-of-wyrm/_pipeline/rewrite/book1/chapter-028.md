@@ -14,6 +14,10 @@ He came out without it. He sat down on a box at the tent door with his hands han
 
 "Eight," said Hask, at the cookfire. He said it quietly, to his bowl. "She killed eight of them."
 
+"She was meant to be asleep," said one of the delvers.
+
+Edda had heard it too, the night before, through the canvas of her tent. Varro's voice, low and even, by the winch. *Dogs down at midnight, while the dam sleeps. Flush one of the young out past the line and we have it in a net by dawn.* And Holloway's, cracked and stubborn. *They lay down flat, Factor. They're not ready.* And then the winch turning anyway.
+
 "She killed some of them," said Pell. "Some of them will be lying down there for another reason. She burned the passage. That's what the stink was, on the wind at midnight." He turned to the delvers. "You heard Master Holloway's horn. You heard what came back. Think on that before anyone tells you this is a cave like the Stonewake deeps."
 
 Varro came out of her tent with the vellum map rolled under her arm.
@@ -36,6 +40,10 @@ The three ward lines were still in place. Edda saw the little stones as she step
 
 "She never came to them." Ashe stood up and wiped his palm on his coat. "She held the passage beyond. She let the hounds come to her."
 
+"The hounds went straight through your line," said Pell. "I heard one yelp, and that was all."
+
+"A line bites by weight. A hound feels a wasp. A cave bear feels a kicked horse." Ashe closed his box. "She would feel a branding iron. It was never set for dogs, Captain. Dace drove them through it, and they went."
+
 "Then we'll go to her. Open it."
 
 Ashe lifted three stones out of the middle line with a pair of iron tongs, one after another, and laid them in a lined box. The hum in Edda's teeth, which she had not noticed until then, dropped away. There was a gap in the line now, an arm's length wide.
@@ -44,7 +52,7 @@ They went through it in single file. Pell first, with a lamp and a boar spear. T
 
 ---
 
-The passage beyond the middle opening ran down and to the left. Edda had mapped the first two hundred paces of it last Thaw, from the top of the slope, by sound and guesswork. She had it wrong.
+The passage beyond the middle opening ran down and to the left. Edda had mapped the first two hundred paces of it last Thaw, from the gallery mouth, by lamplight and guesswork. She had it wrong.
 
 It was wider than she had drawn. The roof was higher. The floor was rough, broken in places by old cracks running across it, and the walls were scored with marks that went higher than her head.
 
@@ -52,7 +60,7 @@ There was a dead hound sixty paces in. It lay on its side against the wall with 
 
 Then the black.
 
-The walls were black. The roof was black. The floor was black, a slick greasy black that came up on Edda's boots. And in the middle of it, piled where they had fallen, were four more of Holloway's hounds, and they had become shapes. They had burned to the bone on the side that had faced the fire.
+The walls were black. The roof was black. The floor was black, a slick greasy black that came up on Edda's boots. And in the middle of it, piled where they had fallen, were three more of Holloway's hounds, and they had become shapes. They had burned to the bone on the side that had faced the fire.
 
 One of the delvers turned around and was sick against the wall.
 
@@ -74,7 +82,7 @@ Ashe set the new line across the fork.
 
 The passage split there into two ways, a wide one going on down to the right and a low one breaking off to the left. The blood trail went to the left, toward a gap in the wall so low that a man would have to crawl.
 
-Ashe knelt at it a long time with his palm flat on the rock. Then he took eleven stones out of his boxes, one by one, and set them in a curve across the mouth of the left way, a pace back from the gap. He worked slowly.
+Ashe knelt at it with his palm flat on the rock. Then he took eleven stones out of his boxes, one by one, and set them in a curve across the mouth of the left way, a pace back from the gap. He worked slowly.
 
 He scratched each circle fresh with an iron awl and breathed on it before he set it down. When the last stone touched the rock, the hum came up through the floor into Edda's boots, low and steady, and every lamp flame in the passage leaned away from the gap.
 
@@ -88,9 +96,15 @@ Edda wasn't listening. She had gone along the left wall a little way, past the e
 
 Three toes in front and one behind, each with a hooked claw. A drag mark between them, where a tail had lain. And beside them another set, narrower, with longer toes.
 
-Two young. And one of them, the narrow one, had been bleeding from a hind foot.
+Two young. Fresh, laid down since the soot settled. They had come this way in the night, running, toward the low gap.
 
 She crouched down with her lamp beside her and opened her book on her knee. She drew the tracks. She drew them the way her father had shown her to draw sheep tracks for the reeve, with a line for scale and the depth marked. She counted the toe pads. She measured the stride with her thumb.
+
+A grain of grit ticked onto the page. Then another. She brushed them off and looked up. There was a crack in the roof above the shelf, thin and pale, and a fine dust was sifting out of it and drifting down through her lamplight.
+
+There was a crack in the shelf too, under her knee, running back toward the wall. The soot along its edges was clean. It was new.
+
+She noted it in the margin, the way she noted everything, and went back to the tracks.
 
 She was drawing the third track when the floor moved.
 

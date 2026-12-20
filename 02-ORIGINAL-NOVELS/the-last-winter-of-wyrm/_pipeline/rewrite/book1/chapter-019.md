@@ -58,7 +58,7 @@ Then the big one came out of the trees and took the small one by the arm and pul
 
 Mother did not follow.
 
-She stood on the open slope with her forefoot on the dead one and looked at the trees for a long time. She breathed in. The wind was coming up the slope from below, and it carried the smell of the green and the wet earth and the humans' sweat and smoke, and Mother breathed it all in, and held it.
+She stood on the open slope with her forefoot on the dead one and looked at the trees until the birds came back. She breathed in. The wind was coming up the slope from below, and it carried the smell of the green and the wet earth and the humans' sweat and smoke, and Mother breathed it all in, and held it.
 
 Then she took her foot off the body.
 
@@ -120,7 +120,7 @@ Wisp backed away from it, one slow step at a time, until her hindquarters touche
 
 Mother lay down. She lay down around the nest in the usual way, curled, with her chin on her forelimbs, and closed her eyes. Rook pushed in against her chest. After a while, Kesh did too.
 
-Wisp stayed where she was for a long time. Then she came, slowly, and lay down at the far edge of the pile, against Kesh's back, with her narrow head turned away from Mother's foot.
+Wisp stayed where she was until the sun was well up. Then she came, slowly, and lay down at the far edge of the pile, against Kesh's back, with her narrow head turned away from Mother's foot.
 
 Kesh did not sleep.
 

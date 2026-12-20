@@ -40,13 +40,13 @@ Longer in the leg. Their heads were long and narrow and their chests were deep. 
 
 They walked on their chains beside a bent small human with a creaking voice, and every one of them had its nose to the ground.
 
-Kesh watched one of them stop at the bottom of the stair, at the place where Mother had wet the iron pin a year ago. It put its nose down. It stood there for a long time. Its tail, which had been held high and still, slowly lowered.
+Kesh watched one of them stop at the bottom of the stair, at the place where Mother had wet the iron pin a year ago. It put its nose down. It stood there while the line hummed. Its tail, which had been held high and still, slowly lowered.
 
 Then it lifted its head and looked across the gallery, straight up at the crack where Kesh lay.
 
 She did not breathe.
 
-The tall gray animal looked for a long time. Then the bent human jerked its chain and said something in his creaking voice, and it looked away.
+The tall gray animal looked and looked. Then the bent human jerked its chain and said something in his creaking voice, and it looked away.
 
 ---
 
@@ -112,7 +112,7 @@ Near the bottom of the stair, where the humans had sat to eat, Kesh found a piec
 
 She knew it before she reached it. The smell came across the gallery to her through all the other smells, warm and burned and sweet, the smell from a year ago that she had wanted and not known how to want. It was lying against the foot of the wall, half trodden into the moss, the size of her claw.
 
-She stood over it for a long time.
+She stood over it.
 
 Wisp came and stood beside her and smelled it too. Her narrow head went down close to it, and back, and down again.
 

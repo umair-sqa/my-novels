@@ -119,7 +119,7 @@ They were waiting.
 
 ---
 
-Mother looked at the pale one for a long time.
+Mother looked at the pale one, and kept looking.
 
 Then she bent her head to the elk, and took the whole of one hindquarter in her jaws, and pulled. Kesh heard the joint go. Mother tore the leg free of the body, the hip and the thigh and the long thin shank with its sharp hoof, and lifted it, and turned her back on the rest.
 

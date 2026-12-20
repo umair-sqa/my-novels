@@ -128,7 +128,7 @@ She held it out.
 
 It hung from her fingers. It swung a little. The sweet smell came off it in a warm cloud.
 
-Kesh looked at it for a long time.
+Kesh looked at it, and at the hand, and at it again.
 
 Then she stepped in, close, closer than she had ever been to a human, so close she could feel the warmth of the small one's breath on her crest. She took the pouch in her teeth.
 
@@ -144,7 +144,7 @@ She came up out of the slot into the domed room with the pouch in her mouth and 
 
 Wisp was waiting at the top. Rook came over at once with his nose out, smelling, his tail going.
 
-Kesh dropped the pouch on the floor and tore it open with her foreclaws. There were two round brown things inside, big as her head, wrapped in cloth, and a pale hard lump that smelled of milk.
+Kesh dropped the pouch on the floor and tore it open with her foreclaws. There were two round brown things inside, each as big as her forefoot, wrapped in cloth, and a pale hard lump that smelled of milk.
 
 She took one of the brown rounds in her jaws and tore it in half and pushed one half at Rook and one half at Wisp, and they fell on it, and she put her face into the torn cloth and ate the crumbs.
 

@@ -82,7 +82,7 @@ The body was gone.
 
 In its place there was a pile of stones. They were stacked, one on another, into a low rounded heap that was nothing like the way stones lay anywhere else on the slope. A stick stood up out of the top of the heap, and from the stick a strip of something pale hung down and moved a little in the wind.
 
-Kesh looked at it for a long time. She could not smell it from here, and she could not have said what it was. Only that the humans had come back up the slope, after, to the place where Mother had left the thin one. They had come back, and done this, and gone away again.
+Kesh looked at it. She could not smell it from here, and she could not have said what it was. Only that the humans had come back up the slope, after, to the place where Mother had left the thin one. They had come back, and done this, and gone away again.
 
 She thought of Mother wetting the iron pin at the bottom of the stair.
 
@@ -95,7 +95,7 @@ Among them walked a human.
 
 It was small with distance, smaller than Kesh's claw. It walked slowly behind the pale animals with a long stick in its hand, and beside it ran something low and quick and dark that circled the pale animals and pushed them along, the way Rook pushed the herd.
 
-Wisp watched them for a long time.
+Wisp watched them until they were out of sight.
 
 Kesh watched them too. Her belly had gone tight. She had eaten well, and still it went tight, watching the pale animals move slowly over the slope with their heads down. They had no horns that she could see.
 

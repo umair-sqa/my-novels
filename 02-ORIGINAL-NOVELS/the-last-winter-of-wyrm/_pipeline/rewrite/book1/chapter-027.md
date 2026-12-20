@@ -64,7 +64,11 @@ The second one got her by the side of the jaw. It hung there, its teeth sunk in,
 
 Mother slammed her head against the wall of the passage. The hound let go. It fell. It did not get up.
 
-The rest came in together.
+The rest held off at first.
+
+Four of them stopped just out of reach of her jaws and stood there in a row across the passage, barking, a deep hammering bark that filled the stone and never stopped. Every time Mother's head swung toward them they jumped back. Every time it swung away they came in again, barking, a little closer.
+
+And while her head was on them, the others came in low along the walls.
 
 They hit her all at once, everywhere. On her forelegs. On her shoulders. On her neck, two of them, hanging. On her wing where it lay along her side, and Kesh heard the membrane tear. They were biting and letting go and biting again, the way the gray animals had bitten Kesh, but faster, harder, and there were so many that Mother could not turn to all of them.
 
@@ -118,7 +122,7 @@ She came in slowly. She had to turn her shoulders to fit through the gap, and wh
 
 There were punctures along both forelegs, rows of them, small and deep. The wing that had lain along her side was torn from the trailing edge almost to the second finger, and she held it half open, away from her body, so it would not drag.
 
-She did not lie down at once. She stood over the three of them and smelled each one. Rook first, along his neck where the hound had shaken him. Then Wisp, a long time, at the hindleg.
+She did not lie down at once. She stood over the three of them and smelled each one. Rook first, along his neck where the hound had shaken him. Then Wisp, longer, at the hindleg.
 
 The hound's teeth had gone in above the hock and come out again, and the leg bled, but it held Wisp's weight. Mother licked it. She licked it slowly, the way she had licked the crack in the eggshell, until the bleeding slowed.
 

@@ -18,11 +18,11 @@ It took her most of what she guessed was the morning. She could not stand. She w
 
 The book was lying open on the stones where the slope met the crack floor. The spine had cracked. Half the pages were bent. One had come loose and lay a little way off, face down. She crawled to it and turned it over.
 
-It was her drawing of the notched one. The one she had done in the Company office in Brackenford, from memory, a year ago. The long body. The crest. The notch.
+It was her drawing of the notched one. The one she had done in her room above the tavern in Brackenford, from memory, a year ago. The long body. The crest. The notch.
 
 There was a smear of soot across it, and a damp patch the shape of a snout.
 
-Edda sat with the page in her hand for a long time. Then she tucked it back into the book and buttoned the book inside her coat.
+Edda sat with the page in her hand while the hammers rang far above. Then she tucked it back into the book and buttoned the book inside her coat.
 
 ---
 
@@ -92,7 +92,7 @@ It was Hask. It came from the left, from along the crack, from somewhere high up
 
 It came down on a cord, bumping against the rock. A canvas bag. Edda reached up for it when it was low enough and the cord jerked twice and went slack. In the bag were two rounds of honey bread, a lamp with a full reservoir, a flint, a blanket, and a flask of something that turned out to be brandy.
 
-She lit the lamp. The crack jumped up around her, close and real and shining wet. She looked at it for a long time.
+She lit the lamp. The crack jumped up around her, close and real and shining wet. She looked at the walls and the wet rock and her own hands in the light.
 
 Then she ate half a round of the bread, very slowly, and drank one swallow of the brandy, and put her head back against the wall.
 
@@ -126,7 +126,7 @@ The young dragon came and stood over the bread. It was close enough to touch. Sh
 
 Then it lay down.
 
-It lay down on the moss just outside the lamplight with its chin on its forefeet and its eyes half closed, the way a dog lies down by a fire, and Edda sat with her pencil over the open book and did not move for a long time.
+It lay down on the moss just outside the lamplight, just out of reach of her arm, with its chin on its forefeet and its eyes half closed and its nostrils still moving, and Edda sat with her pencil over the open book and did not move.
 
 Then she started to draw.
 
@@ -156,7 +156,7 @@ They brought her up on a rope in a sling made of a blanket. It took a long time.
 
 Pell looked at her for a long moment.
 
-"Yes," he said. "Varro's starting a drain gallery under the pool tomorrow. She means to dry the place out and dig them up." He took her hand. "We're taking you up. You're done here."
+"Yes," he said. "Varro's starting a drain gallery under the pool tomorrow. She means to dry the place out and dig them up. The young ones alive, if she can." He took her hand. "We're taking you up. You're done here."
 
 ---
 

@@ -50,7 +50,7 @@ Pell told her. He told it the way he wrote reports, flat and short, and Varro li
 
 Edda opened the notebook to the back. Between the last two pages, flattened, was the sprig she had pulled from the gallery floor. It had dried to a pale brown fern. When she put her hand over it to shade it, it still glowed, faintly, a cold green.
 
-Varro bent over it. She did not touch it. She looked at it for a long time.
+Varro bent over it. She did not touch it. She looked at it without a word, the way a buyer looks at a horse.
 
 "Nine days," she said, "and it still has light in it. What does it eat, I wonder."
 
@@ -120,7 +120,7 @@ Hounds." She did not turn around. "We'll map every passage we can reach and samp
 
 "And when she chooses wrong," said Pell, "you'll have thirty men in the dark with a dragon."
 
-"I'll have thirty men, a wardsmith and twenty hounds in the dark with a dragon," Varro said. "Which is not the same as five men and a crossbow."
+"I'll have thirty men, a wardsmith and a dozen hounds in the dark with a dragon," Varro said. "Which is not the same as five men and a crossbow."
 
 She looked at Edda.
 
@@ -140,7 +140,9 @@ Edda thought about the turnips. She thought about her father's farm on the lower
 
 That afternoon, between the rain showers, she went down to the market by the bridge with four coppers of her own in her pocket.
 
-The stationer had a stall under the arch of the bridge, out of the wet, and Edda stood in front of it for a long time. The Company books were there, the tall gray ones with the Company's crossed picks stamped on the cover, the kind Varro had held. Next to them was a heap of small cheap ones, bound in plain brown calf, the size of her hand.
+The stationer had a stall under the arch of the bridge, out of the wet, and Edda stood in front of it until the rain had soaked through her shoulders.
+
+The Company books were there, the tall gray ones with the Company's crossed picks stamped on the cover, the kind Varro had held. Next to them was a heap of small cheap ones, bound in plain brown calf, the size of her hand.
 
 She bought one of the small ones. It cost three coppers. The stationer threw in a stick of charcoal for the fourth.
 
@@ -161,7 +163,7 @@ Then she wrapped the little book in a piece of oilcloth from her pack and put it
 
 ---
 
-Later, when the others had gone down to the tavern and the rain had stopped, Varro sat back down behind Pell's desk and poured herself the last of the tar-black tea, and Edda, who was still on the window ledge, saw her smile at nothing.
+That evening a Company runner knocked at her door with a note. The Factor wanted her at the office. When Edda got there, the others had gone down to the tavern and the rain had stopped. Varro sat behind Pell's desk with the last of the tar-black tea, and Edda took the window ledge again, and saw her smile at nothing.
 
 "Factor?"
 

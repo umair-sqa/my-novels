@@ -30,7 +30,7 @@ Closer to Kesh.
 
 They had been hunting together since the beginning of Highsun, though neither of them had decided it.
 
-It had started with the herd. After the slope, after the humans, Mother had stopped going to the gallery in the bright times. She went in the dim times only, quickly, and when she came back she went to the mouth of the far passage first and smelled it for a long time before she lay down.
+It had started with the herd. After the slope, after the humans, Mother had stopped going to the gallery in the bright times. She went in the dim times only, quickly, and when she came back she went to the mouth of the far passage first and smelled it, breath after breath, before she lay down.
 
 The young went with her. They saw her stand over the place where she had left the iron pin, and wet it again, and scrape the stone, and they saw her look up the stair into the dark for a long time.
 

@@ -26,7 +26,7 @@ He had built it himself last Thaw, the morning after the funeral, with Hask and 
 
 ---
 
-They were thirty-one.
+They were thirty, not counting the Factor or the dogs.
 
 Edda had counted them on the road from Brackenford, because counting things was what she did now. Twenty Company delvers in leather and canvas, with picks and lamps and pikes. Four rope men, Hask and Tobin among them, Tobin's arm long healed but stiff.
 
