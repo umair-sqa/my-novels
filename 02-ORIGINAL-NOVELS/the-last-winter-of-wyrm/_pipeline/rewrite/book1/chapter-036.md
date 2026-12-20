@@ -122,7 +122,9 @@ Rafe turned. "Company ground."
 
 "Take your men home."
 
-"Home?" Rafe pointed his blade pole at the burning hillside. "While that thing comes down out of the mountain and takes another winter of stock?"
+"Home?" Rafe pointed his blade pole at the burning hillside. "While that thing comes down out of the mountain and takes another winter of stock?" He swung the pole toward the staked ewes and the cut turf around them.
+
+"Smoke goes in. The beast comes out for the sheep, and the blades take its legs. Then we finish it. That's the whole plan, Captain, and it's more than your paper ever did for Ashbarrow."
 
 "You've no right to attack a Company station."
 

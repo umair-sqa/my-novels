@@ -4,7 +4,7 @@
 
 The two graves stood on the slope below the rift, beside the old stone cairn.
 
-Edda knelt in the dry grass with the Company book open across her knees. The stones had been gathered from the slope and stacked over the bodies. One grave was narrow and even, its top packed with care. The other had taken more work. The men had built it higher, with bigger stones jammed into the gaps, as if they wanted weight on it.
+Edda knelt in the dry grass with the Company book open across her knees. The stones had been gathered from the slope and stacked over one body and one empty grave. One grave was narrow and even, its top packed with care. The other had taken more work. The men had built it higher, with bigger stones jammed into the gaps, as if they wanted weight on it.
 
 A small board stood at the head of each. TEAGUE MALLON. OSK BRAY.
 
@@ -14,9 +14,11 @@ She checked the spelling against the boards and added the date and the place.
 
 Pell stood beside her with his hat in both hands. Behind him the men stood in a loose line, and nobody spoke.
 
-One of the two had come back whole. Edda had watched them carry him down out of the gallery, wrapped in canvas on a hurdle, and the men carrying him had been able to look at what they carried.
+Teague Mallon had come back. His mates had dragged him out through the breach with his neck already broken against the gallery wall, and Edda had watched them carry him down the stair, wrapped in canvas on a hurdle.
 
-The other had come back in a closed box, and nobody had opened it at the graveside. The four men who had carried that box stood a little apart from the rest now. One stared at his boots. One kept his face turned toward the camp the whole time.
+Osk Bray had not come back. The dam had killed him before the timbers went in, and the men behind the wood had heard what she did with him after. Under the second cairn lay his spare coat and his cap and a board with his name burned into it.
+
+The four men who had worked his shift stood a little apart from the rest now. One stared at his boots. One kept his face turned toward the camp the whole time.
 
 Not one of them looked up at the mountain.
 
@@ -72,7 +74,7 @@ The boy looked at Varro, and back at the table. "She waited till we were all the
 
 "And you saw her eat."
 
-"After. Through the gap, before they finished blocking it. I saw her drag him off into the dark, and then I heard it."
+"After. Through a gap between the timbers. I saw her drag him off into the dark, and then I heard it."
 
 Fenn let him go.
 
@@ -153,6 +155,10 @@ Fenn took the afternoon with the charter and the statements. When the light bega
 He turned a page.
 
 "I grant a licence to destroy the dam. It runs for one year from today. It is to be carried out by a named party under the Company's responsibility, with an officer of the March present. It does not extend to the young. They are not to be destroyed. Any attempt to take them is to be made under the charter and under the March's eye."
+
+He looked at Varro over his ink-stained fingers. "The charter is silent on taking. I won't pretend it forbids what it doesn't mention, Factor. But a taking done out of my officer's sight is a breach of this licence, and I will treat it as one."
+
+"Understood," said Varro.
 
 "Understood," said Varro.
 

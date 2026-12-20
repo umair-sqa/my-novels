@@ -142,6 +142,8 @@ The goat stayed inside, shaking against the far bars.
 
 Mother stood over Rook with her blood dripping onto his back. Then she turned and pushed him toward the passage, and they went, and left the goat in its cage with the door shut and two bars bent outward.
 
+When Kesh went back at the next dim time, the cage was gone. Drag marks ran across the floor of the room of hanging teeth toward the humans' side, and the goat smell went with them and stopped at a line of scratched stones she would not cross.
+
 ---
 
 The second Longcold came into the mountain.
@@ -163,6 +165,12 @@ Rook backed away.
 He put Wisp between them and watched Kesh's mouth. When she moved toward him, he lowered his head and gave a rough warning sound, and she stopped.
 
 The heat stayed in her throat. She swallowed and tasted bitterness.
+
+They hunted differently that winter. In the warm runnels, Rook learned to wade in at the shallow end and stamp, and the blind fish fled downstream into the narrow place where Kesh lay waiting with her jaws in the water.
+
+Wisp no longer hunted bats alone. She climbed above a roost and dropped stones into it, and when the bats poured out along the ceiling, Kesh and Rook stood under the only crack they could escape through and snapped them out of the air.
+
+When the catch was small, Rook still ate first. When it was large, Kesh ate beside him, and he let her.
 
 Mother's jaw had healed into a second rough ridge along the lower edge of her mouth, under the old gray one. Her ribs showed all the time now.
 

@@ -92,7 +92,7 @@ They were all running now. One reached the hole and squeezed through. Another fo
 
 They rolled everywhere. Each one hummed as it went, the sound breaking into separate notes and joining again wherever two of them touched. One rolled under Mother's foreleg. One spun across a ridge toward Kesh and stopped, humming, a body length from her nose.
 
-A man grabbed the boy by the back of his coat and dragged him toward the hole.
+Two men had the one from the wall by his arms. His head hung, and his boots trailed over the ridges, and they hauled him into the hole ahead of them. A third man grabbed the boy by the back of his coat and dragged him after.
 
 Mother turned her head.
 
