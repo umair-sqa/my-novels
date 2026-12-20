@@ -20,7 +20,29 @@ Edda went into the tent.
 
 ---
 
-Varro had ordered the chimney filled. A work party had hauled broken stone up the slope for three days and tipped it into the outlet until the hole was buried to the lip. The grate lay beside the stores, bent, its ward stones black and split. Edda had recorded both.
+Varro had ordered the chimney filled. A work party had hauled broken stone up the slope for three days and tipped it into the outlet until the hole was buried to the lip. Edda had recorded it.
+
+---
+
+The grate lay beside the stores on two trestles, and in the afternoon Corvin Ashe was bent over it.
+
+He had brought a lamp out into the daylight and set it on the end of the trestle, and he went along the bars one stone at a time with his awl in his fist. He did not look up when Edda came. The rings on his fingers clicked against the iron.
+
+"Eleven," he said.
+
+"I counted eleven."
+
+"I set eleven." He lifted one split half from its socket and held it close to the lamp. Its scratched face was black, and the black went right through it. "I've had stones crack in frost. I've had a mule kick one in half. I've never had one cooked."
+
+"Can you set them again?"
+
+"On this?" He put the half stone down on the trestle and wiped his fingers on his apron. "I can set new ones. She's learned what heat does to them now. A thing that's learned that."
+
+He looked up the mountain toward the crag, where the rubble showed gray against the black rock. "You can fill a hole, Miss Marr. You can't make a thing forget it found the way out of one."
+
+He bent over the bars again and went on counting, though there was nothing left to count.
+
+The grate's entry was already in the book. Edda added Ashe's words under it, as he had said them.
 
 Every evening Lieutenant Brisk came to the record tent and countersigned her entries.
 
@@ -84,7 +106,7 @@ Edda looked at the other marks on the iron. Some were shallow and irregular. Som
 
 She looked up.
 
-"Somebody pulled it. Not the dam. You can't reach your own shoulder." He tapped the table beside the iron. "One of the young pulled Ashe's iron out of its mother with its teeth."
+"Somebody pulled it. The dam couldn't have. You can't reach your own shoulder." He tapped the table beside the iron. "One of the young pulled Ashe's iron out of its mother with its teeth."
 
 Neither of them said anything for a moment. Outside, water ran in the channels under the tents.
 
