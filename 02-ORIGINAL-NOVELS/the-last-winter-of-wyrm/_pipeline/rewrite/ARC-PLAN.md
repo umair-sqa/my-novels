@@ -138,6 +138,32 @@ Age about 3,100. One winter, told slowly.
 | Memorable leads | Kesh, Mother, Rook, Wisp, Scar-Jaw, Greyhorn, Crown, Edda and Ilse Marr. |
 | Romance expectation | Weak spot. The guide’s romance points are for female-lead romance books. This book sells on survival and the dragon-and-hunter line instead. |
 
+## Cast
+
+Every major character has a life of their own beyond Kesh, so any of them can carry a spin-off book in the same world. Roles fill in as the chapters reach them.
+
+| Name | Who they are | Their own story | Spin-off hook |
+| --- | --- | --- | --- |
+| Kesh | The lead. Female thermal and lithic dragon, dark crest with a notch, born CR 612. Humans call her the Wyrm. | Egg to death at about 3,100, told in this book. | Her lost years: the centuries the Ledger never recorded. |
+| Mother | Kesh’s mother, owner of the Cinderfall Wild Dungeon. Humans later call her Old Cinder. | Centuries in Cinderfall before the clutch, and her slow loss of it to the mine. | The Dam of Cinderfall: how she won the dungeon long before humans came. |
+| Rook | Kesh’s broad-snouted brother. Bold, quick to fight, always hungry. | Leaves first, takes a range on the Rhyven March, raids armies, is crippled by hunters. | The war dragon of the March, told by the armies he hunted. |
+| Wisp | Kesh’s narrow-headed sister. Small, curious, the best climber. | Flies west and founds the Sea-Cliff Clan above the fish runs. | The dragons of the western sea and their cliff wars. |
+| Scar-Jaw | Old female who owns the river valley, jaw healed crooked from a fight. | Has lost clutch after clutch to floods; she knows the valley better than anyone. | The last season of a valley queen. |
+| Greyhorn | A wandering male with a pale horn, Kesh’s first mate. | Flies between continents and never keeps a range. | The wanderer: Vaelora seen by a dragon who never stays. |
+| Crown | Kesh’s son, stolen as an egg, raised in the Ordel royal menagerie. | Grows up chained, ridden by a king, freed too late to live wild. | The menagerie years, told by Crown and his keeper. |
+| Tarn | Kesh’s son from her first clutch who lives. | Flies away young and builds his own line in the Greenfold hills. | The son who never looked back. |
+| Vey | Kesh’s granddaughter. | Beats Kesh in a fair fight and takes the north valley. | The heir who took a legend’s range. |
+| Thaw | Kesh’s last young. | Taught everything in a hurry by a dying mother. | The last child of the Wyrm, after her death. |
+| Edda Marr | CSDC survey apprentice, 16 when she meets Kesh. | Survives, rises to records clerk, starts the Marr Ledger and House Marr. | The girl the dragon spared. |
+| Doran Pell | CSDC survey captain who leads the first party into Cinderfall. | Wants the charter that will make his name. | The Cinderfall survey: the expedition that opened the mine. |
+| Halvard Marr | Edda’s grandson, guild leader of the First Wyrmhunt. | Builds the first army-scale dragon hunt from the Ledger. | The first Wyrmhunt from the hunters’ side. |
+| Aldric III | King of Ordel who rides Crown into battle. | Makes a captive dragon the symbol of his crown. | The king and his dragon. |
+| Iselor | Elf archivist of the Greenward Concord. | Watches Kesh for 140 years and keeps the Ledger’s copy. | The watcher: a life spent beside a dragon who never speaks. |
+| Madame Vesk | Vampire trader who runs the blood market in the Sere Marches. | Builds a fortune on dragon blood. | The blood market and the people who feed it. |
+| Ilse Marr | Last Marr hunter, raised on the Ledger. | Studies Kesh for years, kills her in her last winter, becomes the legendary dragon slayer. | What the slayer did after. |
+| Bram Holt | Veteran guild tracker, Ilse’s guide in the last hunt. | Forty years of tracking dragons and coming home alive. | The tracker’s road. |
+| Sefa | Elf warder on the last hunt. | Reads old wards that no one else can. | The warder who outlived the slayer. |
+
 ## Story choices I made
 
 You left canon to me, so these are set. Tell me if any should change.
