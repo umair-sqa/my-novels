@@ -74,3 +74,4 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 55 | First Glide | Kesh | `arc04-the-season-of-thin-prey/chapter_55.md` |
 | 56 | The Herd | Kesh | `arc04-the-season-of-thin-prey/chapter_56.md` |
 | 57 | Corrick's Camp | Edda | `arc04-the-season-of-thin-prey/chapter_57.md` |
+| 58 | Ashbarrow | Kesh | `arc04-the-season-of-thin-prey/chapter_58.md` |
