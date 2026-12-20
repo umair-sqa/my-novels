@@ -58,7 +58,7 @@ It waited.
 
 He called the storm.
 
-He had learned the first lightning from Kakashi at twelve, on a cliff in the wind, the summer before the exams. A sound like a thousand birds. His hand burning. Kakashi's one visible eye on him over the mask, in those days, saying *Again* in the same tone Madara would use, years later, over the ice.
+He had learned the first lightning from Kakashi at twelve, on a cliff in the wind, the summer before the exams. A sound like a thousand birds. His hand burning. Kakashi watching him over the mask, saying *Again* in the same tone Madara would use, years later, over the ice.
 
 He had learned the second at sixteen, on a roof in the rain, with his brother watching. He had pulled the lightning down out of a thunderhead that day for the first time and dropped it on Itachi, and it had been the biggest thing he had ever done, and it had not been enough.
 
