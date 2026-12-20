@@ -13,6 +13,19 @@ open world-building points are in `DECISIONS.md`.
 - **Time jumps** open a chapter or a section, land on something the reader can see changed (a scar, a town, a size),
   and never hide a big event.
 
+## Time and place (HARD RULE, Umair Dec 20: the lesson from the Naruto book)
+The Naruto book "just kept on talking": no sense of time and place, scenes ran into each other with no gaps, and the
+flow was lost. In Wyrm:
+- Every chapter opens with a one-line italic dateline under the title: place, season, year. Example:
+  `*Cinderfall Wild Dungeon, the nesting chamber. Late Thaw, CR 612.*`
+- Every new scene opens by grounding when and where in its first line or two: time of day (or, in the dark of the
+  dungeon, the glow of the seams, hunger, sleep), the season through the senses, the place, and how much time has
+  passed since the last scene.
+- Scenes are separated by `---`. A scene that moves in place or time gets a new grounding line, or a new italic
+  dateline when the jump is big (a season or more, or a new region).
+- Let time breathe: between big events show the ordinary hours (sleep, feeding, play, weather), briefly. Never cut
+  mid-flow to another place or time without a marker.
+
 ## Dialogue
 - **Dragons talk in calls, scent and posture.** Render a call as a short italic line, one to four words, in the
   family's own sense: *Here.* *Mine.* *Back. Down.* *Danger, above.* *Come, eat.* Posture and scent carry the rest
@@ -52,3 +65,20 @@ open world-building points are in `DECISIONS.md`.
 - Humans: Edda Marr (CSDC survey apprentice, 16 at her first meeting with Kesh), later Ilse Marr.
 - Places as in the world files: Cinderfall Wild Dungeon, Cinderfall Basin, Ashen Reach, Crownspine, Hearthmere,
   Brackenford, Ashbarrow, Reedwater. Calendar CR (Crownfold Reckoning); Kesh hatches CR 612, late Thaw.
+
+## What successful serials do with time, place and flow (research, Dec 20, 2026)
+Studied technique only, no text taken: The Wandering Inn (Volume 1 rewrite, 1.00 to 1.04, a top web serial) and Jack
+London's White Fang (Part II, the cub's life told from inside, the closest classic to Wyrm).
+- **Re-ground after every break.** The first line after a break says where and when, then gives one sensory anchor.
+  A blunt line is fine ("It was night." / "The seams had dimmed twice.").
+- **Mark time with short transitions.** "After a while", "By the time her mother began leaving the nest", "Three
+  days later", "The thaw broke". In an animal's life, time is measured by events: a feeding, a famine, a moult, a
+  first flight, a death.
+- **Routine is the default, events are close-ups.** Ordinary days pass in a few sentences; a hunt, a fight or a
+  danger slows down into short actions in sequence. Aftermaths are summarized quickly, then back to routine.
+- **Danger pattern:** stillness, then a sensation she can't place, then sudden action.
+- **Triumph, then reversal.** A first kill is followed by a counterattack or a thief. Wins cost something.
+- **The animal mind** learns by touch, smell, taste and repetition and sorts the world into kinds: hurts / doesn't,
+  alive / not, mine / not mine. The narrator can name what she has learned in one plain sentence.
+- **Endings:** a punchline, a question, a threat mid-step, or a warm closed scene before the next storm.
+- Keep our paragraphs short (White Fang runs long; our phone readers don't).

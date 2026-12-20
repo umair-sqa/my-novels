@@ -1,5 +1,7 @@
 # Chapter 1: The Last Winter
 
+*The Crownspine, above the Cinderfall Basin. Longcold, CR 3712.*
+
 The snow on the Crownspine came sideways that year, and it came for forty days.
 
 Ilse Marr climbed through it with a spear across her back and a book inside her coat. The book was wrapped in oilcloth and tied with two cords, and it sat against her ribs where she could feel its corners with every step.
@@ -48,7 +50,7 @@ Corran wrote it down. He did not say what the Ledger said about it. He did not n
 
 ---
 
-They camped in the lee of a boulder, a stone's throw back from the rim, and did not light a fire.
+That evening they camped in the lee of a boulder, a stone's throw back from the rim, and did not light a fire.
 
 Ilse sat with her back against the rock and unwrapped the book on her knees. The Haskels were checking the winch by feel. Sefa was hanging her lamps on the frame one by one, a dull blue glow in each, and the snow hissed where it touched them. Bram was asleep sitting up, his chin on his chest, his hands inside his coat.
 
@@ -159,6 +161,8 @@ Near the front of it, there was a notch.
 One eye opened.
 
 ---
+
+*Cinderfall Wild Dungeon. Late Thaw, CR 612.*
 
 The heat was the first thing she knew, before light or sound or the shape of her own body. Heat on every side of her, holding her. A beat inside it, slow and deep.
 
