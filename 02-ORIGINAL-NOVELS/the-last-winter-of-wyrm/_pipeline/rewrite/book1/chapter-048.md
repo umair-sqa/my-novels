@@ -48,7 +48,7 @@ Corrick watched the passage. "As long as it takes."
 
 Brisk looked at Varro. She gave him nothing. He opened his leather case and looked at the licence and shut it again, and the clasp clicked loud in the quiet.
 
-Corrick had said it to the springald men twice, while the light lasted. *Wait for the kill. Not the approach.* And when one of them asked how long they would have, he had tapped the screen with his stick. *When her head's down in the ox. Not before.*
+Corrick had said it to the springald men twice, while the light lasted. *Wait for the kill. Let her come all the way.* And when one of them asked how long they would have, he had tapped the screen with his stick. *When her head's down in the ox. That's your moment.*
 
 The stream went on. The guards shifted their feet. Ashe rubbed his hands and bent back to the springald. Varro did not move at all.
 
@@ -70,7 +70,7 @@ She was bigger than Edda remembered from the slope at dawn, and much thinner. He
 
 Her muzzle was worse than any of it: raw, cracked, healed in patches and not healed in others, where the wards had burned her. A dark wet line ran from one corner of her mouth.
 
-Behind her, low in the passage mouth, three pairs of eyes caught the light. Each pair at a different height. Nothing else of them.
+Behind her, low in the passage mouth, three pairs of eyes caught the light. Each pair at a different height, and the dark hid the rest.
 
 The dam stepped down onto the bank.
 
