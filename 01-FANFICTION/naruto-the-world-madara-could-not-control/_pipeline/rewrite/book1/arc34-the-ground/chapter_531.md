@@ -56,7 +56,7 @@ Hibiki looked down at the samurai on the table, at the two women with their hand
 
 "Break them," said Sakura. Her hands did not leave the man's back. "And send someone to wake my husband."
 
-"I sent Daichi already. He's not answering. Daichi says he's still asleep on the kitchen floor and he won't wake, and your daughter's sitting on his chest slapping his face."
+"I sent Yoshirō already. He's not answering. Yoshirō says he's still asleep on the kitchen floor and he won't wake, and your daughter's sitting on his chest slapping his face."
 
 Sakura closed her eyes for one breath.
 

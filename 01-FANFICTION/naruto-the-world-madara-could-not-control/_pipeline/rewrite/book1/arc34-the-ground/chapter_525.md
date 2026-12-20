@@ -82,11 +82,11 @@ North. Up the valley. Toward the Gate Hall.
 
 The Whites were coming out of the barracks, some of them, pulling on coats, shouting. Some of them were not shouting. Some of them came out of the barracks in their sleeping clothes with their eyes open and their wrists bleeding, and turned north, and walked.
 
-Kenzō grabbed a young White he knew by the collar, a skinny boy from the Leaf named Daichi who was standing frozen in the barracks door with his mouth open.
+Kenzō grabbed a young White he knew by the collar, a skinny boy from the Leaf named Yoshirō who was standing frozen in the barracks door with his mouth open.
 
 "Wake the horns," Kenzō said. "The long call. Then find Akane. Tell her the brands are walking toward the Gate Hall, every one, and tell her nobody touches them. Nobody hurts them. Go."
 
-Daichi went.
+Yoshirō went.
 
 Kenzō turned and ran north alongside the walking crowd, up the valley road toward the Gate Hall, and as he ran he looked at their faces. He knew most of them. That was the worst part. The cooper. The two sisters who ran the dye works.
 
