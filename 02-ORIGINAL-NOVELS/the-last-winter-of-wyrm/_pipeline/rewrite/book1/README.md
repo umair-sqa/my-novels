@@ -11,7 +11,7 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 2. Lamps in the Deep | `arc02-lamps-in-the-deep/` | 19 to 34 | written, reviewed by ChatGPT and Gemini, fixes in (`../reviews/arc02-review.md`) |
 | 3. The Narrowing Dungeon | `arc03-the-narrowing-dungeon/` | 35 to 49 | written (ChatGPT first drafts from 36, Claude final pass), reviewed by ChatGPT 8.2 and Gemini 6.5, fixes in (`../reviews/arc03-review.md`) |
 | 4. The Season of Thin Prey | `arc04-the-season-of-thin-prey/` | 50 to 65 | written (ChatGPT first drafts, Claude final pass), reviewed by ChatGPT 8.2 and Gemini 7.0, fixes in (`../reviews/arc04-review.md`) |
-| 5. Beyond the Mother's Range | `arc05-beyond-the-mothers-range/` | 66 to 80 | not started |
+| 5. Beyond the Mother’s Range | `arc05-beyond-the-mothers-range/` | 66 to 80 | being written (ChatGPT first drafts, Claude final pass) |
 
 ## Chapters
 
@@ -82,3 +82,4 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 63 | The Far Ridge | Kesh | `arc04-the-season-of-thin-prey/chapter_63.md` |
 | 64 | The Net Under the Crags | Kesh | `arc04-the-season-of-thin-prey/chapter_64.md` |
 | 65 | Rook Goes | Kesh | `arc04-the-season-of-thin-prey/chapter_65.md` |
+| 66 | The Clearance | Edda | `arc05-beyond-the-mothers-range/chapter_66.md` |
