@@ -77,3 +77,4 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 58 | Ashbarrow | Kesh | `arc04-the-season-of-thin-prey/chapter_58.md` |
 | 59 | The Renewal | Edda | `arc04-the-season-of-thin-prey/chapter_59.md` |
 | 60 | The Sitting Up | Kesh | `arc04-the-season-of-thin-prey/chapter_60.md` |
+| 61 | Rook | Kesh | `arc04-the-season-of-thin-prey/chapter_61.md` |
