@@ -14,10 +14,10 @@ Defaults (his to change): Minato loses his left arm (the gray one) killing the G
 | 484 | Dark Corridors | Daisuke | 22 Jan | Void-walkers board Station Nine in force; the lamps die; Nanami and Daisuke with Lee, Tenten, Chōji; Haruka's blind count. | The anchor room door buckles. |
 | 485 | The Blind Count | Haruka | 22 Jan | Haruka (half-blind Uchiha, Root-trained) leads the Reds counting steps in the dark; Kanta calls; fight in the corridors. | Chōji goes large in the anchor room. |
 | 486 | Held | Tenten | 22-23 Jan | Chōji holds the door; Lee and Tenten; Nine holds; losses. | Kanta: "It's on the ring. The Eater." |
-| 487 | Hand Over Hand | Kakashi | 25 Jan | Monshiki comes to the ring to eat the stations' marks; Minato and Kakashi go after him station to station by FTG. | He sees them. |
-| 488 | Forty Marks | Minato | 25 Jan | relay chase around the ring; Minato's gray arm. | Minato's arm is caught in the mouth. |
-| 489 | Live Wire | Kakashi | 25 Jan | Kakashi in Live Wire; Minato cuts his own arm free to keep the Eater pinned. | Kakashi's blade goes into the mouth. |
-| 490 | Roads Come Home | Sasuke | 25-26 Jan | Monshiki dies; the roads spill out; Sasuke catches them; every arch lights; plates speak; Hibiki's voice. | "Every name answered." |
+| 487 | Hand Over Hand | Kakashi | 23 Jan | Monshiki comes to the ring to eat the stations' marks; Minato and Kakashi go after him station to station by FTG. | He sees them. |
+| 488 | Forty Marks | Minato | 23 Jan | relay chase around the ring; Minato's gray arm. | Minato's arm is caught in the mouth. |
+| 489 | Live Wire | Kakashi | 23 Jan | Kakashi in Live Wire; Minato cuts his own arm free to keep the Eater pinned. | Kakashi's blade goes into the mouth. |
+| 490 | Roads Come Home | Sasuke | 23-24 Jan | Monshiki dies; the roads spill out; Sasuke catches them; every arch lights; plates speak; Hibiki's voice. | "Every name answered." |
 | 491 | Weight | Sasuke | 29 Jan | the Weight pulls three stations (Three, Four, Five) toward the world. | Station Three tears loose. |
 | 492 | Falling Stars | Madara | 29 Jan | Madara on the ring with his stick pulls rock from orbit against the Weight's pull. | He holds Four and Five. |
 | 493 | The Fleet | Saeko | 29-30 Jan | Station Three falls into the northern sea; Saeko's Frost fleet pulls out its crew. | 61 of 64. |
