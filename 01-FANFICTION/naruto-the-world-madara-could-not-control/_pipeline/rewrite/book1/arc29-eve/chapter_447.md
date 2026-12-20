@@ -146,9 +146,9 @@ Natsu took the sheet and laid it inside the book's front board, flat, and wrote 
 
 She wrote her own line after that, *Suzu*, *the far side*, and in the third column, *Shinjirō*, and went back out into the snow toward the bay.
 
-Akane came at eight, still in her mud-spattered red coat from the drill field. She wrote her name and *the land* in quick hard strokes. Then, in the third column, she wrote *Haruka* and stopped, the brush lifted.
+Akane came at eight, still in her mud-spattered red coat from the drill field. She wrote her name and *the land* in quick hard strokes. Then, in the third column, she wrote *Tsugumi* and stopped, the brush lifted.
 
-"She can't read it," Akane said. "She's blind."
+"She won't read it," Akane said. "She'll say she didn't see it."
 
 "I'll read it to her."
 

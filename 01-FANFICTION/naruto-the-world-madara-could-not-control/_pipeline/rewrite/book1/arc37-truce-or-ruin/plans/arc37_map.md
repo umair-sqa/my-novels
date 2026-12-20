@@ -15,7 +15,7 @@ Defaults used here (Umair's to change):
 | 569 | Forty | Hotaru | 2 May | Forty of the hundred come to the ring and kneel; the Lantern opens one eye for Hotaru. | The twenty-three go to the tree. |
 | 570 | Twenty-Three | Natsu | 3-8 May | The register: the hard core falls one by one across the moon and the land. | Five are left at the foot of the trunk. |
 | 571 | Root Ache | Kurotsuchi | 8 May | Stone diggers find the moon tree drinking through the sealed ring from Cedarfall; Kurotsuchi's hands remember. | Sasuke opens the ninth bay. |
-| 572 | Ember | Akane | 9 May | Akane's fire comes back; with Haruka against one of the five in the galleries. | Four are left. |
+| 572 | Ember | Akane | 9 May | Akane's fire comes back; with Tsugumi against one of the five in the galleries. | Four are left. |
 | 573 | Gates | Lee | 10 May | Lee, Gai and Kakashi against two more of the five on the east stair. | Two stand at the trunk. |
 | 574 | Cedarfall Again | Naruto | 11 May | Through the ninth bay; the tree on the hill; Tamio still counting. | Naruto puts his hand on the bark. |
 | 575 | Inside the Bark | Kurotsuchi | 11 May | Kurotsuchi leads into the roots; the settlers' voices. | She finds Tamio. |

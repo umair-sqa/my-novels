@@ -106,7 +106,7 @@ She saw others.
 
 Through the Byakugan, across the city, faint and far. The medics' terraces, where Sakura stood among the beds of the wounded with her hand on the shoulder of a man with no legs, and the wounded lay in their beds with their hands on each other where they could reach.
 
-Haruka on her stool with her ribs bound, and Akane's hand on her shoulder, and the nine behind Akane in a chain, as they had stood in the street on the night of Second Sun.
+Tsugumi on her stool with her ribs bound, and Akane's hand on her shoulder, and the nine behind Akane in a chain, as they had stood in the street on the night of Second Sun.
 
 Natsu's room under the hall, where a clerk with a round hand had put down his pen, risen, and laid his palm on a girl runner's shoulder, a runner who had stopped in the door to catch her breath.
 

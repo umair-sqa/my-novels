@@ -32,7 +32,7 @@ Across the Hall, at the twentieth arch, a gold light flickered once and Minato w
 
 They came out on Station Nine in the round room, in front of the ice window.
 
-Kanta was there. So were Isshin and Haruka and Tenten and a dozen others, crowded along the window in the gold light, silent. Chōji hung by the log table with his arm in a sling. Lee was at the front, his forehead almost touching the ice.
+Kanta was there. So were Isshin and Tsugumi and Tenten and a dozen others, crowded along the window in the gold light, silent. Chōji hung by the log table with his arm in a sling. Lee was at the front, his forehead almost touching the ice.
 
 Nobody turned around when they arrived. Kakashi didn't blame them.
 

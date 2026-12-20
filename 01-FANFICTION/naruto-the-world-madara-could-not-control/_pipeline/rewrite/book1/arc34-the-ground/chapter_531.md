@@ -146,7 +146,7 @@ The Hundred Healings were spending. Nine years of stored chakra, going out of he
 
 She kept going. She had learned that from Naruto too.
 
-At a quarter past nine, she heard horns from the north. The long call. Three and three. And over the ridge came red: the land's Reds, running, two thousand of them, with Haruka at their head, both short blades drawn, her milky eye catching the light.
+At a quarter past nine, she heard horns from the north. The long call. Three and three. And over the ridge came red: the land's Reds, running, two thousand of them, with Tsugumi at their head, both short blades drawn, her milky eye catching the light.
 
 The Shells turned to meet them. The pressure on the stream eased, and then it was gone.
 

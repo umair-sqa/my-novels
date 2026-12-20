@@ -4,7 +4,7 @@
 
 ---
 
-Haruka had been in the dark for eleven years, and she knew it better than other people knew their own kitchens.
+Tsugumi had been in the dark for eleven years, and she knew it better than other people knew their own kitchens.
 
 The cell at the bottom of the Well had been six paces by four. She had counted it the first night, on her hands and knees, by touch. The second night she had counted the stones in each wall.
 
@@ -52,7 +52,7 @@ She turned her head toward the ladder shaft. She could hear its mouth: a change 
 
 "The ones in the corridor?" Nanami asked.
 
-Haruka listened.
+Tsugumi listened.
 
 The bare feet along the rim had thinned. There were still some. She could hear them out there in the black, scattered, five or six, moving slowly. Waiting. The rest were down, or gone back out through the hatches into the dark between stations.
 
@@ -82,7 +82,7 @@ They had trained with her for a year in the long dark hall behind the barracks. 
 
 At the second deck, the shaft opened into a short corridor that ran to the anchor room door.
 
-Haruka stopped at the bottom rung and held up a hand. She heard the Reds stop above her, one after another, a ripple of held breath going up the shaft.
+Tsugumi stopped at the bottom rung and held up a hand. She heard the Reds stop above her, one after another, a ripple of held breath going up the shaft.
 
 She listened.
 
@@ -102,7 +102,7 @@ They were packed tight. Shoulder to shoulder. The front four were at the door wi
 
 *Boom.*
 
-"A hundred and twenty," Haruka said, very softly. "Listen to me. All of you."
+"A hundred and twenty," Tsugumi said, very softly. "Listen to me. All of you."
 
 ---
 
@@ -116,7 +116,7 @@ It took four breaths. She said it the way she said everything, as plainly as a l
 
 "And you?" That was Kenji, low.
 
-"I take the front ones," Haruka said. "At the door."
+"I take the front ones," Tsugumi said. "At the door."
 
 ---
 
@@ -144,7 +144,7 @@ She went along the wall toward the door.
 
 Halfway, the plate on the right flared red as she passed it, and Kanta's voice spoke from it, thin and close.
 
-"Haruka. Seventeen still standing. Nine at the back, fighting your six. Four at the door, drinking. Four between." A gasp. "Takeshi's down. He's breathing. Rin's got him."
+"Tsugumi. Seventeen still standing. Nine at the back, fighting your six. Four at the door, drinking. Four between." A gasp. "Takeshi's down. He's breathing. Rin's got him."
 
 She had already known. Takeshi's knee had stopped clicking.
 
@@ -166,7 +166,7 @@ She felt it turn. She felt its hand come up out of the dark toward her face, slo
 
 She had no blade free. Both were in bodies.
 
-"Haruka!"
+"Tsugumi!"
 
 It was Tenten's voice, through the cracked door, very close. And then the anchor room door, which had been bent inward under the pressure of twenty bodies for half an hour, was struck from the other side.
 

@@ -24,7 +24,7 @@ Sasuke lifted his head.
 
 Sasuke stood at the window beside him for perhaps three breaths, watching the column come up the hill. His face did not change. Then he yanked the door wide and shouted down the stairwell, once, a single name, in a voice that carried through the whole house.
 
-"*Haruka!*"
+"*Tsugumi!*"
 
 She came up from the ground floor two steps at a time. A lean woman in the land's red, hair cut close to the skull, two short blades out, her left eye milky white. Her right eye moved quickly over the room, the window, Sasuke, Natsu, the book.
 
@@ -32,7 +32,7 @@ She came up from the ground floor two steps at a time. A lean woman in the land'
 
 "Four hundred. Maybe more." Sasuke jerked his head at the window. "Nobody gets up these stairs. Nobody gets hurt. Both."
 
-Haruka's mouth went flat. "Both."
+Tsugumi's mouth went flat. "Both."
 
 "Both."
 
@@ -88,11 +88,11 @@ He had not thought, writing it, that he would ever have to shout it.
 
 The sleepwalkers reached the bench-house a little before half past four.
 
-Natsu heard them come into the yard below the window. He heard the gate creak, and the soft slap of bare feet on the flagstones, hundreds of them, and the scrape of the front door being pushed in against the Reds behind it. Then Haruka's voice, quite calm: "Push. Don't strike. Push."
+Natsu heard them come into the yard below the window. He heard the gate creak, and the soft slap of bare feet on the flagstones, hundreds of them, and the scrape of the front door being pushed in against the Reds behind it. Then Tsugumi's voice, quite calm: "Push. Don't strike. Push."
 
 The stairwell was narrow, built for two people to pass. Natsu went to the door and looked down it.
 
-The Reds held the bottom of the stair in a block. Six of them across the landing in front, with their shields locked and their weapons slung on their backs, and more behind them, pressing. Haruka was in the front rank with her short blades sheathed and both hands flat on the back of the shield in front of her, leaning.
+The Reds held the bottom of the stair in a block. Six of them across the landing in front, with their shields locked and their weapons slung on their backs, and more behind them, pressing. Tsugumi was in the front rank with her short blades sheathed and both hands flat on the back of the shield in front of her, leaning.
 
 Against the shields, packed into the hall of the bench-house from wall to wall, were the sleepwalkers.
 
@@ -104,13 +104,13 @@ The shields gave a step. The Reds set their heels. The shields came back.
 
 At the corner of the landing, the tannery boy was pressed sideways against the rim of a shield by the weight behind him, his arm bent back across the iron edge at a bad angle, further, further. His face stayed calm. He would let it break.
 
-Haruka saw the shape of it with her good eye. She let go of the shield in front of her, reached through the gap, and took the boy's wrist and turned it, gently, so the arm came straight.
+Tsugumi saw the shape of it with her good eye. She let go of the shield in front of her, reached through the gap, and took the boy's wrist and turned it, gently, so the arm came straight.
 
 Something hard struck her across the side of the head as she did it, an elbow or a shoulder from the press. She did not let go of the wrist until the arm was safe. Then she put her hands back on the shield.
 
 There was blood running down from her hairline into her milky eye. She did not wipe it.
 
-"She's pushing them harder," Haruka said, over her shoulder, between her teeth. "They'll break their own arms on us soon. I can't hold this gently for long, Natsu. Whatever you're going to do, do it."
+"She's pushing them harder," Tsugumi said, over her shoulder, between her teeth. "They'll break their own arms on us soon. I can't hold this gently for long, Natsu. Whatever you're going to do, do it."
 
 ---
 
@@ -168,7 +168,7 @@ He read through the first hundred, and the second hundred, and his voice went ra
 
 Somewhere in the third hundred, Natsu noticed the hall below had gone quiet.
 
-The scraping on the stair had stopped. The pushing had stopped. Haruka's voice had stopped.
+The scraping on the stair had stopped. The pushing had stopped. Tsugumi's voice had stopped.
 
 He read the next name, a farmer's name from the east slope, a man with six children, and then he leaned out over the sill and looked down.
 
@@ -178,7 +178,7 @@ They stood still. Their eyes were still open and calm, and their wrists still bl
 
 On the stair, the Reds stood with their shields still locked, panting, and the sleepwalkers who had been pushing on them stood motionless with their palms flat on the wood, their heads tilted, as if they were trying to hear a voice calling them from another room.
 
-Haruka looked up the stairwell at him with her one good eye, and Natsu saw her face, and he would not forget it.
+Tsugumi looked up the stairwell at him with her one good eye, and Natsu saw her face, and he would not forget it.
 
 He leaned back to the book. He took a breath that went down to his belt. His voice was nearly gone. He used what was left.
 

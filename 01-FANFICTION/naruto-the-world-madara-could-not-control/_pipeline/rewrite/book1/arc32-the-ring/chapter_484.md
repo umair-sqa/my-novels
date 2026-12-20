@@ -16,13 +16,13 @@ Nanami said he would get used to it. She said it while hanging upside down from 
 
 They had come up with forty others on the seventeenth, after the trouble on Station Two. Shikamaru had decided that every station on the ring would carry fighters from now on, as well as its crew and its two Purples.
 
-Nine got the most, because Nine was the eye. Twelve Purples. Six of Akane's Reds. Lee and Tenten, who had never really left since Seventeen. Chōji, who had come up grumbling about the food and then cooked for everyone the first night. And Haruka.
+Nine got the most, because Nine was the eye. Twelve Purples. Six of Akane's Reds. Lee and Tenten, who had never really left since Seventeen. Chōji, who had come up grumbling about the food and then cooked for everyone the first night. And Tsugumi.
 
 ---
 
-Daisuke had heard of Haruka long before he met her.
+Daisuke had heard of Tsugumi long before he met her.
 
-Everyone had. She was the woman Naruto and Sasuke had brought up out of the lowest cells of the Well, beyond the ice, in the summer of year three. Eleven years in the dark.
+Everyone had. She was one of the handful Naruto and Sasuke had brought up out of the lowest cells of the Well, beyond the ice, in the summer of year three, with Akane's mother. Eleven years in the dark, in the cell beside Haruka's, learning the count through the wall.
 
 Root-trained before that, as a girl. An Uchiha, one of the last of the old blood, with a Sharingan that had burned itself half out in the cells. She saw shapes and light with her right eye. The left was milky and saw nothing at all.
 
@@ -32,9 +32,9 @@ Daisuke had watched her do it, on the land, in the long hall behind the Reds' ba
 
 Out loud. Steps. Breaths. The number of heartbeats between a sound and its echo. And the Reds counted with her, and moved on the count, and in the pitch black they never once struck each other.
 
-*The blind count,* Akane called it. Akane had learned it first, and then every Red in the land.
+*The blind count,* Akane called it. Her mother had made it, in the Well. Akane had learned it first, and then every Red in the land, and when Haruka died it was Tsugumi who kept teaching it.
 
-Haruka was small and gray and very thin, with a scarred face and a soft dry voice, and she floated in the corner of Nine's bunk room most of the time with her eyes half shut, listening. The younger Purples were frightened of her. Daisuke had decided he wasn't. He wasn't sure yet if that was a good decision.
+Tsugumi was small and gray and very thin, with a scarred face and a soft dry voice, and she floated in the corner of Nine's bunk room most of the time with her eyes half shut, listening. The younger Purples were frightened of her. Daisuke had decided he wasn't. He wasn't sure yet if that was a good decision.
 
 On the third night he had asked her about it.
 
@@ -60,13 +60,13 @@ They went all at once. Every jar lamp in the bunk room, the galley, the corridor
 
 Somebody yelped.
 
-"Quiet," said Haruka.
+"Quiet," said Tsugumi.
 
 She said it softly. It carried. The bunk room went silent.
 
 In the dark, Daisuke could hear his own heart. He could hear Nanami breathing beside him, slow and even. He could hear, far off, through the hull, a faint dry scraping. Like fingernails on stone.
 
-"Drinkers," said Haruka's soft voice. "Out on the hull. The lamp line is drunk dry." A pause. "And they are not alone."
+"Drinkers," said Tsugumi's soft voice. "Out on the hull. The lamp line is drunk dry." A pause. "And they are not alone."
 
 ---
 
@@ -78,7 +78,7 @@ It was the only light in the room. Kanta's voice sounded from it, thin and fast.
 
 "How many?" That was Isshin's voice, in the background.
 
-"Too many to count. They keep stepping." Kanta's voice cracked. "Sixty. More. Haruka, they're coming in the corridors."
+"Too many to count. They keep stepping." Kanta's voice cracked. "Sixty. More. Tsugumi, they're coming in the corridors."
 
 The plate went dark.
 
@@ -90,7 +90,7 @@ In the black, Daisuke felt Nanami move beside him. Her spear came out from under
 
 ---
 
-Haruka spoke.
+Tsugumi spoke.
 
 She did not raise her voice. She just said the words, one after another, in the dark, as calmly as a woman reading off a shopping list.
 
@@ -104,7 +104,7 @@ She did not raise her voice. She just said the words, one after another, in the 
 
 Daisuke found his spear by feel and counted.
 
-They moved on six. Haruka said *six* and he felt the air shift as forty people let go of their loops and moved, all together, in the dark, toward the hatches. He went too. Nanami was a warmth at his left shoulder. Somewhere ahead, a Red was counting softly, *seven, eight*, and he followed the voice.
+They moved on six. Tsugumi said *six* and he felt the air shift as forty people let go of their loops and moved, all together, in the dark, toward the hatches. He went too. Nanami was a warmth at his left shoulder. Somewhere ahead, a Red was counting softly, *seven, eight*, and he followed the voice.
 
 ---
 
@@ -118,7 +118,7 @@ And in the corridor, in the dark, something was moving.
 
 His eyes were useless. He heard it. A soft sound, very soft, the sound of bare feet on iron. Many of them. Coming along the corridor toward him from both sides.
 
-"Twelve," said Haruka, close by in the dark. "Thirteen. Daisuke. Spear low. Fourteen. On sixteen, thrust. Left. Waist height. Fifteen."
+"Twelve," said Tsugumi, close by in the dark. "Thirteen. Daisuke. Spear low. Fourteen. On sixteen, thrust. Left. Waist height. Fifteen."
 
 He didn't know how she knew. He didn't ask. There wasn't time to ask anything.
 
@@ -128,13 +128,13 @@ He thrust left at waist height into the black.
 
 The spear went into something. Something soft that went hard as it bit, and white fluid ran down the shaft over his hands, cold. Something made a sound, a thin dry hiss, and fell.
 
-"Good," said Haruka. "Seventeen. Nanami. High. Right."
+"Good," said Tsugumi. "Seventeen. Nanami. High. Right."
 
 ---
 
 It went on.
 
-He lost the sense of time. There was only the count, Haruka's soft voice going on and on, and the bare feet in the dark, and the cold air pulling toward the open hatches, and his spear going in on the number she gave him.
+He lost the sense of time. There was only the count, Tsugumi's soft voice going on and on, and the bare feet in the dark, and the cold air pulling toward the open hatches, and his spear going in on the number she gave him.
 
 Left. Low. Right. High. Each time it went into something. Each time white fluid ran down over his hands.
 
@@ -144,17 +144,17 @@ The first time it was his sleeve, a brush of fingers along his forearm, and the 
 
 The second time it was his face. A hand passed across his cheek in the dark, gently, almost tenderly, and his whole left cheek went numb and stiff, and a choked noise came out of him.
 
-"Twenty-nine," said Haruka. "Daisuke, back two. Nanami, cover. Thirty."
+"Twenty-nine," said Tsugumi. "Daisuke, back two. Nanami, cover. Thirty."
 
 He went back two.
 
 There was a lull, somewhere after the fortieth count.
 
-The bare feet stopped. The corridor went quiet except for the thin pull of the air toward the hatches and the breathing of the people in it. Haruka's count went on, softer, slower, and the others went on with it, under their breath.
+The bare feet stopped. The corridor went quiet except for the thin pull of the air toward the hatches and the breathing of the people in it. Tsugumi's count went on, softer, slower, and the others went on with it, under their breath.
 
 A hand found Daisuke's face in the dark.
 
-He jerked. Then he knew it. Small, dry, scarred across the knuckles. Haruka's. Her fingers moved over his numb cheek, light and quick, from the jaw to the eye.
+He jerked. Then he knew it. Small, dry, scarred across the knuckles. Tsugumi's. Her fingers moved over his numb cheek, light and quick, from the jaw to the eye.
 
 "Touched," she said. "Shallow. The feeling will come back in a day. Maybe two." Her fingers went to his arm, the forearm, and pressed. "And here. Less." She took her hand away. "Can you hold the spear?"
 
@@ -168,7 +168,7 @@ He jerked. Then he knew it. Small, dry, scarred across the knuckles. Haruka's. H
 
 Somewhere along the corridor, a Purple screamed. Then stopped. Daisuke knew the voice. Kōhei, from the Whites' first year, who had beaten him at stones every night on the ride up and laughed about it each time. He waited for it to come again. It didn't.
 
-"Thirty-one," said Haruka, without a hitch in her voice. "Keep counting."
+"Thirty-one," said Tsugumi, without a hitch in her voice. "Keep counting."
 
 ---
 
@@ -186,6 +186,6 @@ Far below him, through the iron, through the decks, came a sound. A heavy, deep,
 
 He felt it through his boots. Through the floor he hated. Every blow came up through the iron into his knees, slow and patient, and between the blows he could hear, very faintly, Chōji's deep voice shouting something, and Tenten's answering, sharp and high, and the anchor ring humming under all of it like a held breath.
 
-"A hundred and four," said Haruka softly.
+"A hundred and four," said Tsugumi softly.
 
 Below them, in the dark, the anchor room door buckled.

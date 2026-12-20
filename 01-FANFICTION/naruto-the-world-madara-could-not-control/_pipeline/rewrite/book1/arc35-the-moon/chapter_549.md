@@ -14,17 +14,17 @@ At six in the morning on the twelfth, it came down the south gallery to the Reds
 
 The Reds held the south mouth because the south mouth was the deepest. The south gallery ran down to the city through a long sloping tunnel, a quarter of a mile of it, and Shikamaru had put three Enjin walls across it one behind another and two thousand Reds behind the third.
 
-Akane commanded them. Haruka, her mother, had the front rank.
+Akane commanded them. Tsugumi, who had raised her, had the front rank.
 
 She had found Akane at the gallery mouth at half past five, as the Reds were forming, and stopped before her a moment, short blades in their sheaths and her milky eye catching the lamplight.
 
-Haruka had been found in a well beyond the ice when Akane was a child, and had been learning to be Akane's mother ever since, slowly, the way someone learns a language late. She was better at it now than she had been.
+Tsugumi had been brought up from the Well beyond the ice with Akane's mother, when Akane was a child. After Haruka died she had been learning to stand where Haruka would have stood, slowly, the way someone learns a language late. She was better at it now than she had been.
 
-"Stay at the back," Haruka said. "With the nine. Whatever happens at the front, stay at the back until I call."
+"Stay at the back," Tsugumi said. "With the nine. Whatever happens at the front, stay at the back until I call."
 
-"I command the line, Mother."
+"I command the line, Aunt."
 
-"I know you do." Haruka touched her cheek, once, quickly, with two fingers, which she had never done before. "Stay at the back anyway." The nine stood with Akane at the rear, in the street at the gallery mouth, because that was where the nine always stood, together, in case they were needed together.
+"I know you do." Tsugumi touched her cheek, once, quickly, with two fingers, which she had never done before. "Stay at the back anyway." The nine stood with Akane at the rear, in the street at the gallery mouth, because that was where the nine always stood, together, in case they were needed together.
 
 They had not been needed together since the Ashen Plain, four years ago.
 
@@ -56,7 +56,7 @@ Then it walked through its own wall, and through the second, and came on toward 
 
 ---
 
-"Don't use anything," Akane said. She said it low, along the Reds' line, and her mother passed it forward. "Nothing it hasn't seen. Spears only. Blades only. Don't give it anything new."
+"Don't use anything," Akane said. She said it low, along the Reds' line, and Tsugumi passed it forward. "Nothing it hasn't seen. Spears only. Blades only. Don't give it anything new."
 
 The Reds went at it with spears and blades.
 
@@ -88,13 +88,13 @@ Ren stood beside him, very still, staring down the tunnel at the silver figure w
 
 A girl from Stone with Quicklime in her hands went at it, and touched it, and gray rose up the silver arm. Then the gray went back down into the hand, and the Mirror put its hand on the girl's chest, and gray rose up her.
 
-Haruka, at the front, went at it with her two short blades and her milky eye and the Reds' blind count, as she had fought in the dark on the stations, counting the enemy's steps by sound.
+Tsugumi, at the front, went at it with her two short blades and her milky eye and the Reds' blind count, as she had fought in the dark on the stations, counting the enemy's steps by sound.
 
 The Mirror listened. Akane saw it listen. And then it stepped in the count with her, exactly, step for step, so that she could not tell its feet from her own, and her blades went into air.
 
-It put Haruka into the tunnel wall.
+It put Tsugumi into the tunnel wall.
 
-Akane heard the sound it made from the street. Bone and stone. Her mother's body sliding down the rock and staying where it fell. Behind her one of the nine made a noise, and she did not know which of them, because she was already gone.
+Akane heard the sound it made from the street. Bone and stone. Tsugumi's body sliding down the rock and staying where it fell. Behind her one of the nine made a noise, and she did not know which of them, because she was already gone.
 
 Akane was running before she knew she was.
 
@@ -102,7 +102,7 @@ Akane was running before she knew she was.
 
 She came down the sloping tunnel through the broken Reds' line with her Ember Coat already on her, fire close against her skin like a second skin, hot enough to melt a blade.
 
-She went past her mother lying against the wall, alive, holding her ribs. She went past the Stone girl, frozen gray to the waist. She went straight at the silver figure in the middle of the tunnel.
+She went past her aunt lying against the wall, alive, holding her ribs. She went past the Stone girl, frozen gray to the waist. She went straight at the silver figure in the middle of the tunnel.
 
 "Akane!" That was Ren's voice, behind her. "Akane, don't, it'll see the coat..."
 

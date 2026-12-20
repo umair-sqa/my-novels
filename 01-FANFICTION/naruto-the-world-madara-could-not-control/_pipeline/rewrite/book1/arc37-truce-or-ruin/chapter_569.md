@@ -26,7 +26,7 @@ Toward the ring.
 
 ---
 
-Akane's mat by the door was empty. It had been empty most nights since Second Sun. Akane slept on a stool beside Haruka's bed on the medics' terraces, with her head on the edge of the mattress and her sword across her knees, and came back in the mornings gray-faced and said she had slept fine.
+Akane's mat by the door was empty. It had been empty most nights since Second Sun. Akane slept on a stool beside Tsugumi's bed on the medics' terraces, with her head on the edge of the mattress and her sword across her knees, and came back in the mornings gray-faced and said she had slept fine.
 
 Hotaru could see her from here if she turned her sight that way: a small warm glow beside a bigger, steadier one, the two lights almost touching. Akane's light was still dim, still cold at the center where the fire had been. But it was a little warmer than yesterday. Hotaru had been watching it come back, a little every day, like a coal somebody keeps blowing on.
 

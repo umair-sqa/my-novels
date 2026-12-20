@@ -2,9 +2,9 @@
 
 *9 May, year nineteen. Before the lamps, the medics' terraces and the Gate Hall of Hamura's city.*
 
-Akane woke with her face on the edge of her mother's mattress and her hand warm.
+Akane woke with her face on the edge of her aunt's mattress and her hand warm.
 
-That was the first thing. Her hand. It lay on the blanket by Haruka's elbow, where it had lain all night, and it was warm. A blanket gives a hand one kind of warmth.
+That was the first thing. Her hand. It lay on the blanket by Tsugumi's elbow, where it had lain all night, and it was warm. A blanket gives a hand one kind of warmth.
 
 This was the other kind. A warmth that came from inside, from the center of her palm, from somewhere behind her breastbone that had been cold and quiet for four weeks.
 
@@ -12,21 +12,21 @@ She didn't move.
 
 She lay there with her cheek on the mattress and her eyes open and her heart going very hard, and she felt it. Small. A coal at the bottom of a cold hearth. Somebody had been blowing on it, very gently, every night for a month, and it had caught.
 
-"Don't," said Haruka.
+"Don't," said Tsugumi.
 
-Akane lifted her head. Her mother was awake. Lying on her back on the narrow bed with her ribs bound tight under the blanket and her left side still yellow and purple from armpit to hip, and her good right eye open, watching her. The milky left one was half closed.
+Akane lifted her head. Tsugumi was awake. Lying on her back on the narrow bed with her ribs bound tight under the blanket and her left side still yellow and purple from armpit to hip, and her good right eye open, watching her. The milky left one was half closed.
 
 "Don't what?" said Akane.
 
-"Don't try it. I can see you thinking about it." Haruka's voice was rough from sleep. "Kakashi said a month. It's been four weeks. Let it come."
+"Don't try it. I can see you thinking about it." Tsugumi's voice was rough from sleep. "Kakashi said a month. It's been four weeks. Let it come."
 
 "I wasn't going to try it."
 
-"You were going to light a candle," said Haruka. "In the barracks. With the door shut. Like you did on the second day."
+"You were going to light a candle," said Tsugumi. "In the barracks. With the door shut. Like you did on the second day."
 
 Akane's mouth opened.
 
-"Hotaru told me," said Haruka. "Hotaru tells me everything. She's very worried about you." She shifted on the bed and winced. "Leave it alone. Eat something."
+"Hotaru told me," said Tsugumi. "Hotaru tells me everything. She's very worried about you." She shifted on the bed and winced. "Leave it alone. Eat something."
 
 ---
 
@@ -126,7 +126,7 @@ Akane lay with her cheek on the Gate Hall's cold stone, unable to breathe, and f
 
 Small. Warm. Waiting.
 
-*Let it come,* her mother had said.
+*Let it come,* Tsugumi had said.
 
 She thought of the burning well on the Ashen Plain, four years ago. She had been alone in it. The fire had risen from the earth round her, white and roaring, and she had been certain she would die there, and she had reached into the fire with her own and taken hold of it, and something in her eyes had opened like a flower.
 
@@ -172,19 +172,19 @@ Something came out of the door behind her before it reached her.
 
 Two blades. Short, curved, flashing past Akane on either side, one high, one low. They went into the thing's two knees, from the front, deep, and it stumbled.
 
-Haruka came through the door after them.
+Tsugumi came through the door after them.
 
 She was in her shift, barefoot, with the blanket still caught round one ankle and her ribs bound in white cloth that was going red at one side. Her face was gray. Her milky left eye was half shut and her good right one was blazing.
 
 She had come up eight spirals from the medics' terraces on her broken ribs, and she had come up them running, and she had thrown both her blades on the way through the door.
 
-"I said," said Haruka, through her teeth, "stay at the back."
+"I said," said Tsugumi, through her teeth, "stay at the back."
 
 "You weren't here," said Akane.
 
 "I'm here now."
 
-The thing was on one knee in front of them with Haruka's blades in its legs. It was trying to get up.
+The thing was on one knee in front of them with Tsugumi's blades in its legs. It was trying to get up.
 
 Akane put both her burning hands on its chest.
 
@@ -194,19 +194,19 @@ When she took her hands away, it was ash.
 
 ---
 
-Haruka sat down on the stones, quite suddenly, with her back against the plinth of the arch. Akane sat down beside her. Her Ember Coat had gone out. Her ribs were on fire in the ordinary way.
+Tsugumi sat down on the stones, quite suddenly, with her back against the plinth of the arch. Akane sat down beside her. Her Ember Coat had gone out. Her ribs were on fire in the ordinary way.
 
 Shun was counting the Reds. Seven standing, five down. Three of the five moving.
 
-"How many?" said Haruka, with her eyes shut.
+"How many?" said Tsugumi, with her eyes shut.
 
 "Three of ours," said Shun, from across the hall. "Moving."
 
-"I meant the other kind," said Haruka.
+"I meant the other kind," said Tsugumi.
 
 Shun was quiet for a moment.
 
-Haruka opened her good eye and looked sideways at her daughter's hands, which were shaking, and red, and still faintly warm.
+Tsugumi opened her good eye and looked sideways at Akane's hands, which were shaking, and red, and still faintly warm.
 
 "Told you," she said. "Let it come."
 

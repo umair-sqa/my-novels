@@ -24,7 +24,7 @@ The Council had come, all of it, in a tight dark knot on the Leaf side of the st
 
 Sasuke stood beside Sakura, a fresh bandage across his left eye, his right one fixed on the row of husks. Kakashi had come with his arm strapped, and Minato with his sleeve pinned. Konohamaru stood near the back with his hands jammed in his pockets.
 
-On the land's side, a smaller group. Suzu, down from the far side for the day, with her pale hair braided tight. Kirie on Toma's back. Haruka, her bad left eye milky, her good right one narrowed against the light.
+On the land's side, a smaller group. Suzu, down from the far side for the day, with her pale hair braided tight. Kirie on Toma's back. Tsugumi, her bad left eye milky, her good right one narrowed against the light.
 
 And Orochimaru, at the head of the row, with Tobirama's notes open on a flat stone at his feet.
 
@@ -90,7 +90,7 @@ Hashirama had been looking out over the crowd the whole time, his head turning s
 
 "Brother," he said. "Brother, look. Those are Uchiha."
 
-Tobirama's eyes moved. They found Sasuke, and Haruka with her milky eye, and Suzu, and stopped there, narrow.
+Tobirama's eyes moved. They found Sasuke, and Tsugumi with her milky eye, and Suzu, and stopped there, narrow.
 
 "I see them."
 

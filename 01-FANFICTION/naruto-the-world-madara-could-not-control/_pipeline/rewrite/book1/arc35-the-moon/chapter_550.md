@@ -130,21 +130,21 @@ Akane lay on her back in the street with Hotaru's hand still in hers and Ryō's 
 
 Beside her, Shun said, very faintly, "That's one."
 
-They carried Haruka up out of the tunnel on a stretcher while Akane was still lying in the street. Two Reds, one at each end.
+They carried Tsugumi up out of the tunnel on a stretcher while Akane was still lying in the street. Two Reds, one at each end.
 
-Akane heard them coming and turned her head on the stones and watched them go past: her mother on the canvas, gray-faced, eyes shut, her hands folded on her chest over the two short blades somebody had laid there.
+Akane heard them coming and turned her head on the stones and watched them go past: her aunt on the canvas, gray-faced, eyes shut, her hands folded on her chest over the two short blades somebody had laid there.
 
-"Mother," Akane said.
+"Aunt," Akane said.
 
-The Reds stopped. Haruka opened her good eye.
+The Reds stopped. Tsugumi opened her good eye.
 
-She turned her head on the stretcher and found Akane lying in the street in the ring of the nine, with blood dried under her eyes and her hands still held on either side. Haruka's eye rested on her for a long moment.
+She turned her head on the stretcher and found Akane lying in the street in the ring of the nine, with blood dried under her eyes and her hands still held on either side. Tsugumi's eye rested on her for a long moment.
 
 "I said stay at the back," she said.
 
 "I know."
 
-"Until I called." The ghost of a smile touched Haruka's lips. "I would have called. In a minute." Her eye closed again. "Go to sleep, Akane. You did well."
+"Until I called." The ghost of a smile touched Tsugumi's lips. "I would have called. In a minute." Her eye closed again. "Go to sleep, Akane. You did well."
 
 The Reds carried her on up the street toward the medics' terraces, and Akane lay on the stones and stared at the lamps, and found that her face was wet, and did not mind.
 

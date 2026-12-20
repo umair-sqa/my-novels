@@ -90,7 +90,7 @@ She heard the count from the corridor before she understood it.
 
 It came through the gap in the door, very faint. A woman's voice, soft and dry. *A hundred and twenty-two.* Then other voices with it, a whisper of them, six or seven, in step. *A hundred and twenty-three.*
 
-"Haruka," Lee said. His face lit up. "That's Haruka. The Reds are outside."
+"Tsugumi," Lee said. His face lit up. "That's Tsugumi. The Reds are outside."
 
 "Outside with twenty of those things," Tenten said.
 
@@ -106,7 +106,7 @@ And another.
 
 And then Tenten heard, through the gap, a small sharp breath. A woman's. The kind of breath you take when you see a hand coming for your face and have nothing left to stop it with.
 
-"Haruka!" Tenten shouted.
+"Tsugumi!" Tenten shouted.
 
 Chōji went large.
 
@@ -128,11 +128,11 @@ Tenten heard them go down. She heard them crushed against the far end of the cor
 
 Chōji held the hand there. It filled the doorway from wall to wall now, palm out, a living gate.
 
-"Haruka," he said. His voice came out deep and booming. "You all right?"
+"Tsugumi," he said. His voice came out deep and booming. "You all right?"
 
 A pause. Then, from somewhere beside his enormous wrist, a soft dry voice.
 
-"A hundred and thirty," said Haruka. "Yes. Thank you. Keep your hand there."
+"A hundred and thirty," said Tsugumi. "Yes. Thank you. Keep your hand there."
 
 ---
 
@@ -140,9 +140,9 @@ The rest of it was short and ugly and Tenten remembered very little of it afterw
 
 She remembered Chōji's hand, filling the doorway, so that nothing could get into the anchor room except through it, and nothing did.
 
-She remembered Lee going out past it, around the edge where there was a gap the width of a shoulder, and the sound of his feet in the corridor, very fast, and his count going on and on, *sixty-two, sixty-three*. She remembered the Reds' whisper, and Haruka's voice over it, and the dry hisses, one after another, getting fewer.
+She remembered Lee going out past it, around the edge where there was a gap the width of a shoulder, and the sound of his feet in the corridor, very fast, and his count going on and on, *sixty-two, sixty-three*. She remembered the Reds' whisper, and Tsugumi's voice over it, and the dry hisses, one after another, getting fewer.
 
-She remembered going out herself, with the spear, and putting it through something white at waist height on Haruka's count, and holding it there until it stopped moving.
+She remembered going out herself, with the spear, and putting it through something white at waist height on Tsugumi's count, and holding it there until it stopped moving.
 
 She remembered a Red sitting against the corridor wall with a dead white hand still gripping his knee, and another Red, a quiet girl, prying the fingers off one at a time.
 
@@ -178,7 +178,7 @@ Eleven touched, the gray in their limbs, who would heal or wouldn't. Chōji's ri
 
 "Eighty-four," Isshin said. "Kanta counted."
 
-Chōji was sitting by the ice window with his burned arm in a sling, eating his last rice ball left-handed. He kept his eyes on the dark outside. Haruka was asleep in her corner with her short blades still in her hands.
+Chōji was sitting by the ice window with his burned arm in a sling, eating his last rice ball left-handed. He kept his eyes on the dark outside. Tsugumi was asleep in her corner with her short blades still in her hands.
 
 Tenten dressed Chōji's arm herself, after the list.
 
@@ -190,7 +190,7 @@ The medic on Nine was busy with the gray-touched. So she sat beside him at the i
 
 He shrugged with his good shoulder.
 
-"Because then the door's open," he said. "And Haruka's out there with no blades. And the ring's behind me." He winced as she wrapped. "Ino would've yelled at me if I'd pulled it back. Shikamaru too. And my dad."
+"Because then the door's open," he said. "And Tsugumi's out there with no blades. And the ring's behind me." He winced as she wrapped. "Ino would've yelled at me if I'd pulled it back. Shikamaru too. And my dad."
 
 "Your dad's on the land."
 

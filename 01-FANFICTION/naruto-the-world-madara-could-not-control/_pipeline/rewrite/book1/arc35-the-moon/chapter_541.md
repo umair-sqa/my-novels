@@ -82,9 +82,9 @@ She was from the land. He knew her face from the barley fields on the east slope
 
 She had a child on her hip, a boy of two or so with his thumb in his mouth, and she stood in front of the register with her free hand pressed flat against her chest.
 
-"Kenji," she said. "Of the east slope. The Reds, Haruka's company. He came across on the twenty-sixth. Is he..." She stopped. "Is he in there?"
+"Kenji," she said. "Of the east slope. The Reds, Tsugumi's company. He came across on the twenty-sixth. Is he..." She stopped. "Is he in there?"
 
-Natsu turned back through the clerks' sheets. He did not hurry. He found the east slope, and the Reds, and Haruka's company, and ran his square finger down it twice.
+Natsu turned back through the clerks' sheets. He did not hurry. He found the east slope, and the Reds, and Tsugumi's company, and ran his square finger down it twice.
 
 "He's on the wounded list," he said. "Since yesterday. The east stair. A medic's note says his leg, and that he'll keep it. He's in the third tent row on the north terrace."
 

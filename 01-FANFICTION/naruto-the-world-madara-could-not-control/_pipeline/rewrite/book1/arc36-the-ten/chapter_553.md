@@ -60,15 +60,17 @@ Shun counted their steps aloud, under his breath. He had always counted. He had 
 
 ---
 
-Akane thought about her mother as they went down.
+Akane thought about Tsugumi as they went down.
 
-Haruka lay on the medics' terraces with three ribs broken and her left side purple from armpit to hip. Sakura's people had wrapped her tight and given her something that made her sleep, and she had slept through the night Akane came to see her, and Akane had sat beside the bed on a stool for an hour without waking her.
+Tsugumi lay on the medics' terraces with three ribs broken and her left side purple from armpit to hip. Sakura's people had wrapped her tight and given her something that made her sleep, and she had slept through the night Akane came to see her, and Akane had sat beside the bed on a stool for an hour without waking her.
 
-She had been there when they found Haruka, sixteen years ago, in the Well beyond the ice, on the seventeenth of July. A woman sitting alone in the dark with a milky left eye and two short blades across her knees, who had looked up when the lamp came into the cave and said, very quietly, *Akane?*
+She had been there when they found Tsugumi, sixteen years ago, in the Well beyond the ice, on the seventeenth of July. A woman sitting alone in the dark with a milky left eye and two short blades across her knees, who had looked up when the lamp came into the cave and said, very quietly, *Akane?*
+
+The woman in the next cell had said that name through the wall every night for eleven years, and Tsugumi had kept it for her.
 
 Sixteen years. Akane still caught herself sometimes, late on a long day, turning to say something to her before she remembered that she could.
 
-She had sat by the bed for an hour. Then Haruka's good eye had opened a slit, and she had found Akane without lifting her head, and said in a thick voice, *Go and eat something.*
+She had sat by the bed for an hour. Then Tsugumi's good eye had opened a slit, and she had found Akane without lifting her head, and said in a thick voice, *Go and eat something.*
 
 Akane had gone and eaten something.
 
