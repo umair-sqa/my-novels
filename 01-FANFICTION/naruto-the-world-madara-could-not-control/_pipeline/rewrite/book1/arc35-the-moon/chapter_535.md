@@ -136,7 +136,7 @@ They would come down the galleries from every direction to take the city back, b
 
 Shikamaru turned to the map, to the far side, to the crater marked *theirs.*
 
-"Madara's already there," he said. "He went across alone, the night the door opened, with Hashirama and the Uchiha who came home with him. He's sitting on the rim of their crater with about four thousand people and he says he isn't moving." Shikamaru breathed out. "I didn't ask him to. I don't think anyone could have stopped him."
+"Madara's already there," he said. "His old post is cut into the rim of their crater, and when the door opened he stayed in it, with Hashirama and the Uchiha who came home with him. He's sitting there with about four thousand people and he says he isn't moving." Shikamaru breathed out. "I didn't ask him to. I don't think anyone could have stopped him."
 
 There was a silence around the table.
 
