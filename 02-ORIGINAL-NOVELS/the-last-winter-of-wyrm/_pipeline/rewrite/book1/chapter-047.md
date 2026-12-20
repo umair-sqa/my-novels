@@ -148,7 +148,7 @@ At first the air from the chimney only smelled more of snow. Then it smelled of 
 
 The bats stayed deep in their cracks. The fish were gone. Rook turned over every loose stone on the floor. Wisp climbed and came back with nothing.
 
-Mother's ribs showed like the ridges of the gallery floor. She hardly crossed the gallery now. Her breath came slow and heavy through the cracked line of her muzzle. She lay by the breach through the bright time and the dim time, and sometimes she lifted her head to listen, and mostly she did not.
+Mother hardly crossed the gallery now. Her breath came slow and heavy through the cracked line of her muzzle. She lay by the breach through the bright time and the dim time, and sometimes she lifted her head to listen, and mostly she did not.
 
 They slept near the hot vents, all of them together, for the warmth. Rook with his stiff foreleg tucked in close. Wisp curled in a crack above. Kesh against Mother's side, with the steady heat in her own throat under her scales.
 

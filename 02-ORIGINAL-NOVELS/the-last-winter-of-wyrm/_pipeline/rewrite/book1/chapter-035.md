@@ -4,9 +4,9 @@
 
 Kesh went toward the smoke because it smelled of sheep.
 
-She knew she should go down. The bread was in her jaws, and Mother and Rook and Wisp were in the deep gallery, far below, a long way past the black water. But the draft came up the right-hand passage thick and sweet, and under the smoke the bleating went on, thin and frightened, and Kesh's belly had not been full since the swimmer.
+She knew she should go down. The human food was in her jaws, and Mother and Rook and Wisp were in the deep gallery, far below, a long way past the black water. But the draft came up the right-hand passage thick and sweet, and under the smoke the bleating went on, thin and high, and Kesh's belly had not been full since the swimmer.
 
-She put the bread down at the top of the passage, in a crack where the small quick things could not reach it. Then she went down toward the pool.
+She put the human food down at the top of the passage, in a crack where the small quick things could not reach it. Then she went down toward the pool.
 
 ---
 
@@ -80,7 +80,7 @@ It had gone three strides when the ground bit it.
 
 There was a crack, sharp, like a branch breaking under snow, and a long curved iron blade came up out of the turf on a spring of bent wood and swept across the sheep's forelegs at the knee. The sheep went down on its chest.
 
-It tried to get up. Its forelegs would not hold it. It lay on the cut turf and screamed, and its blood ran black in the firelight, and the iron blade stood over it, quivering, wet to the hilt.
+It tried to get up. Its forelegs would not hold it. It lay on the cut turf and screamed, and its blood ran black in the firelight, and the iron blade stood over it, quivering, wet all the way to the wood.
 
 Kesh lay flat with her chin on the stone and her eyes on the blade. The smell of the blood came to her, hot and rich, and she did not move.
 
@@ -90,7 +90,7 @@ The blade smelled of iron and old grease and blood. It smelled the way the gash 
 
 She was still lying there when the humans came out of the dark.
 
-They came down from above the drain mouth, from the rocks, with torches. These were other humans. Kesh knew Company humans by their smell, oil and canvas and iron. These smelled of sheep and smoke and wet wool, the way the shepherd had smelled on the cliff path.
+They came down from above the drain mouth, from the rocks, with torches. These were other humans. Kesh knew the digging humans by their smell, oil and canvas and iron. These smelled of sheep and smoke and wet wool, the way the human with the sheep had smelled on the cliff path.
 
 There were many of them. They carried long poles with curved blades on the ends, and the torches threw their shadows up the slope ahead of them, long and black.
 
@@ -132,7 +132,7 @@ She ran up the straight passage and across the pool bed and the smoke came with 
 
 She went up the wall over the humming line without feeling the sting at all.
 
-She went up the right-hand passage. The smoke came with her. It went up the passage ahead of her too, along the roof, faster than she could run, pulled by the draft toward the nest. She ran through the nest with her eyes streaming and her breath coming in short coughs, past the bowl, past the crack where the bread was, to the left-hand mouth.
+She went up the right-hand passage. The smoke came with her. It went up the passage ahead of her too, along the roof, faster than she could run, pulled by the draft toward the nest. She ran through the nest with her eyes streaming and her breath coming in short coughs, past the bowl, past the crack where the human food was, to the left-hand mouth.
 
 At the top of the left-hand slope she stopped and looked back.
 

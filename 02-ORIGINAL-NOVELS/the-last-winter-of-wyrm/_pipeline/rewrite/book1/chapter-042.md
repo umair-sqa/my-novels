@@ -12,7 +12,7 @@ Men came out of the shelters. Someone pulled a handcart off the track. The man o
 
 He was lean, with a narrow face and a dark beard threaded with gray, and he wore greased leather that Edda could smell from the barrels: bear fat and smoke. One sleeve had been torn open, and there was blood under it.
 
-His left leg was wrapped from above the boot to the knee, and the wrapping had soaked through. A strip of skin on one hand had blistered and peeled. He kept that hand against his chest.
+His left leg was wrapped from above the boot to the knee, and the wrapping had soaked through. A strip of skin on one hand had blistered and peeled, where he had beaten out the burning grass with it. He kept that hand against his chest.
 
 "Easy over that stone," he told the carriers.
 
@@ -50,7 +50,7 @@ Edda's pencil stopped.
 
 "Three?" said Pell.
 
-"Three. I saw all of them." The needle went into his leg. His fingers tightened on the table edge. His voice did not change. "The biggest is broad and heavy. Male, I'd say. Old weakness in one hind leg. He'd been in one of my ground loops a night or two before. Fresh wire cut on the foreleg."
+"Three. I saw all of them." The needle went into his leg. His fingers tightened on the table edge. His voice stayed level. "The biggest is broad and heavy. Male, I'd say. Old weakness in one hind leg. He'd been in one of my ground loops a night or two before. Fresh wire cut on the foreleg."
 
 Edda wrote.
 

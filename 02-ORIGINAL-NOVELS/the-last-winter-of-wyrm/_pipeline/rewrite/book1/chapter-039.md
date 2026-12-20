@@ -154,7 +154,7 @@ One set was narrow and light-stepped. In it, every right forefoot print had its 
 
 She did not touch them.
 
-The tracks ended at a gap between the stones. A hole, hardly wider than her own shoulders, with warm air breathing out of it and stirring the loose snow at its lip. When she leaned close she smelled hot stone, and something bitter under it.
+The tracks ended at a gap between the stones. A hole as wide as a cart and low as a hay rack, narrowing as it went in, with warm air breathing out of it and stirring the loose snow at its lip. When she leaned close she smelled hot stone, and something bitter under it.
 
 She looked up at the crag above the hole, the ledges, the ice. Then back at the tracks.
 
@@ -218,7 +218,7 @@ Edda reached for her brown book.
 
 Varro pulled on her gloves, one finger at a time.
 
-"A man is coming from Stonewake next month," she said. "A trapper. Corrick. He once brought a live cave bear cub up out of the Stonewake deeps for a duke's menagerie."
+"A man is coming from Stonewake when the passes open," she said. "A trapper. Corrick. He once brought a live cave bear cub up out of the Stonewake deeps for a duke's menagerie."
 
 Hask looked round. "Live?"
 

@@ -50,7 +50,7 @@ Varro put her finger on the red line.
 
 One of the clerks looked up. "Eat him."
 
-"Yes." Varro's voice did not change. "The men were working under Company orders. The breach was necessary to reach the source of the mountain's warm air. While she is in that gallery, it cannot be worked, and we have now buried two men to learn it."
+"Yes." Varro said it as she would read out a tally. "The men were working under Company orders. The breach was necessary to reach the source of the mountain's warm air. While she is in that gallery, it cannot be worked, and we have now buried two men to learn it."
 
 "You want to kill her," said Fenn.
 
@@ -78,11 +78,23 @@ The boy looked at Varro, and back at the table. "She waited till we were all the
 
 Fenn let him go.
 
+Ashe came next, in his leather apron with the awl still hanging from its loop. He sat down without waiting to be asked and rubbed the side of his thumb, where the steel had worn a shiny patch.
+
+"Will your lines hold her?" said Fenn.
+
+"They held the breach." Ashe turned his hand over. "They burned her muzzle to the meat, and she pulled the first timber anyway. A line stings by weight, Warden. A beast that size, hungry enough, walks through the sting. I can hold a door. I can't hold a starving dragon."
+
+"Then what can you do?"
+
+"Iron I've sung over goes in and keeps singing." He said it the way another man might talk about the weather. "Put it inside her, and it doesn't stop."
+
+Edda wrote it down. Varro did not look at her.
+
 Corrick came in on a stick, his bad leg stiff. The bandages were off his forearm, and a long pale ridge ran across it. He stood without being asked.
 
 "You've studied this animal's sign for two years," said Fenn.
 
-"For two seasons."
+"Two years, Warden. Two summers on the high slope and the winters between."
 
 "Tell me her condition."
 
@@ -144,11 +156,25 @@ Fenn looked at Varro. "Does the Company dispute any of that?"
 
 "No," said Varro.
 
+Fenn wrote something on his own sheet before he spoke again.
+
+"You hold the recorder's place by the Company's appointment, Miss Marr. This record goes to Hearthmere under the March's seal. From today, every entry you make below ground is countersigned by the March's officer before it leaves this mountain." He set his pen down. "If I find one more false line in it, you'll answer for it in Hearthmere, and not to the Factor."
+
+"Yes, Warden."
+
 Edda turned back to her book. Her face was hot. Her hand was perfectly steady.
 
 ---
 
-Fenn took the afternoon with the charter and the statements. When the light began to soften, he called them back into the tent and stood behind the table with the charter open in front of him.
+Fenn took the afternoon with the charter and the statements.
+
+He took Rafe too. The Ashbarrow man had come up the slope at midday with his hat in his fist and two of his neighbors behind him, and he stood in the door of the tent while Fenn read the charge for the drain fire. Fenn fined him forty silver and bound every man of Ashbarrow under bond to keep off Company ground.
+
+Rafe heard it out. "Kill that thing," he said, "and I'll pay it twice."
+
+"Pay it once," said Fenn, "and go home."
+
+Rafe looked at the map on the table, at the red line through to the deep. Then he went. When the light began to soften, he called them back into the tent and stood behind the table with the charter open in front of him.
 
 "The charter allows the Company to defend its workers against immediate danger to life. The deaths in the deep gallery show the dam is that danger to any party going into her chamber. The witnesses agree. The record supports three young."
 
@@ -157,8 +183,6 @@ He turned a page.
 "I grant a licence to destroy the dam. It runs for one year from today. It is to be carried out by a named party under the Company's responsibility, with an officer of the March present. It does not extend to the young. They are not to be destroyed. Any attempt to take them is to be made under the charter and under the March's eye."
 
 He looked at Varro over his ink-stained fingers. "The charter is silent on taking. I won't pretend it forbids what it doesn't mention, Factor. But a taking done out of my officer's sight is a breach of this licence, and I will treat it as one."
-
-"Understood," said Varro.
 
 "Understood," said Varro.
 

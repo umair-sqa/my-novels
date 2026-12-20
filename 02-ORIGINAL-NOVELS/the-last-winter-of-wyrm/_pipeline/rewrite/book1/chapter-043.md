@@ -30,7 +30,7 @@ It did not move. She tried another, and set her shoulder against it and pushed. 
 
 The wind still came through. The stars were clear. The open air smelled close enough to touch.
 
-The door was shut.
+The way out was shut.
 
 ---
 

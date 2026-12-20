@@ -118,13 +118,13 @@ The small one had been here, and the smell was fresh.
 
 In the bowl, on the rim, where Mother used to lay her chin, there was a round brown thing.
 
-Kesh took it in her teeth. Then she put it down again on the rim, and climbed down into the bowl, and lay where she had lain the night she hatched, with the bread beside her.
+Kesh took it in her teeth. Then she put it down again on the rim, and climbed down into the bowl, and lay where she had lain the night she hatched, with the human food beside her.
 
 The stone was cold. It had always been warm. She pressed her belly to it anyway, and her chin to the place on the rim worn smooth by Mother's chin, and breathed in the old smells that were still in the rock under the new ones. Mother. Rook. Wisp. Eggshell. Herself.
 
 From far off, in the pool bed, in the gallery, in the rock all around her, the hammers were ringing. A ring and a pause and a ring.
 
-She lay there until the seams began to dim. Then she got up, and took the bread in her jaws, and climbed out of the bowl for the last time.
+She lay there until the seams began to dim. Then she got up, and took the human food in her jaws, and climbed out of the bowl for the last time.
 
 At the top of the right-hand passage she stopped.
 

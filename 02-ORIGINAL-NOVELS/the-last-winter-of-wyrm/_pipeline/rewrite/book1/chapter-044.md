@@ -2,7 +2,7 @@
 
 *Cinderfall Wild Dungeon, from the deep gallery to the old pool bed. Longcold, CR 615, to Thaw, CR 617.*
 
-The bridge creaked under the humans' feet.
+The timbers across the black water creaked under the humans' feet.
 
 Kesh watched it from a crack above the black water in the first cold of Longcold. The humans had stretched thick ropes from bank to bank and laid new timber across them, and the wood smelled of sap and tar and iron, and every time a boot crossed it, it shifted and complained. Their lamps threw pale shaking shapes on the water below.
 
@@ -26,7 +26,7 @@ Mother had found the humans' big animals.
 
 They were in the old pool bed, behind wooden rails, where the swimmer used to lie. Kesh heard them before she saw them, shifting in the dark, hooves knocking on stone, breath coming in wet snorts.
 
-They smelled of hay and leather and dung, and they were the animals that had come up the road on the slope, the ones Mother had dragged down the straight passage the night of the camp.
+They smelled of hay and leather and dung, and they were the animals that had come up the beaten track on the slope, the ones Mother had dragged down the straight passage the night of the camp.
 
 A few lamps burned near the rails. One human sat on a stool beside a stack of feed with a horn at his belt. His head kept dipping toward his chest.
 
@@ -66,15 +66,15 @@ By Highsun there were more lamps in the old pool bed, and higher rails, and the 
 
 A second line of the humming stones had been laid across the pool bed, low along the ground. Mother tested it once with the edge of her jaw, and the sting threw her back, and the air filled with the smell of burned scale. She did not try it again.
 
-She went up less often after that, and brought back less. Her ribs showed more. She rested longer between hunts.
+She went up less often after that, and brought back less. She rested longer between hunts.
 
 So the young learned to hunt closer to the humans.
 
-Kesh found the food store by following a smell up a side passage off the long one. It was a small chamber behind a timber door, with sacks stacked against one wall and a barrel under a shelf. Nobody was there, though a lamp had burned not long before. She pushed the door with her shoulder, and it swung inward.
+Kesh found the humans' food by following a smell up a side passage off the long one. It was a small chamber shut behind a wall of planks, with cloth bundles stacked against one wall and a round wooden thing under a shelf. Nobody was there, though a lamp had burned not long before. She pushed the planks with her shoulder, and they swung inward.
 
-The sacks smelled of grain and old cloth. She bit one open, and pale hard pieces spilled across the floor. She swallowed some, and they stuck in her throat.
+The bundles smelled of dry seed and old cloth. She bit one open, and pale hard pieces spilled across the floor. She swallowed some, and they stuck in her throat.
 
-Then she smelled the barrel.
+Then she smelled the round wooden thing.
 
 The lid sat loose. She pushed it off. Inside was a bundle wrapped in cloth, and under the cloth, flat dark rounds that smelled sweet.
 
@@ -82,37 +82,37 @@ The taste came back before she had it in her mouth. The crumb at the foot of the
 
 Kesh tore the cloth apart and ate.
 
-She ate in great mouthfuls. It went soft against her teeth and filled her mouth with the old sweetness. She pulled out another round, and another. She licked the cloth and pushed her head into the barrel for the crumbs.
+She ate in great mouthfuls. It went soft against her teeth and filled her mouth with the old sweetness. She pulled out another round, and another. She licked the cloth and pushed her head into the wooden thing for the crumbs.
 
 Her belly went tight. She kept eating.
 
-When she stopped, she could hardly move. She lay beside the barrel with her head on the floor, breathing through her mouth, and the sweetness turned heavy inside her. She tried to stand, and her belly heaved, and it all came back up onto the stone in a thick mass.
+When she stopped, she could hardly move. She lay beside the wooden thing with her head on the floor, breathing through her mouth, and the sweetness turned heavy inside her. She tried to stand, and her belly heaved, and it all came back up onto the stone in a thick mass.
 
 Wisp found her there, and smelled the mess, and took one small piece from the floor.
 
 Kesh snapped at her. Wisp went up the wall.
 
-Kesh lay by the barrel until the cramps eased. All the way back down to the deep gallery the taste stayed under the sourness in her mouth.
+Kesh lay by the wooden thing until the cramps eased. All the way back down to the deep gallery the taste stayed under the sourness in her mouth.
 
 ---
 
 In Fall, the goat was in the room of hanging teeth, in a cage.
 
-Its smell came down the passage alive. Short frightened breaths. Hooves scraping. A thin bleat, over and over.
+Its smell came down the passage alive. Short quick breaths. Hooves scraping. A thin bleat, over and over.
 
-The cage was iron bars on every side and over the top, set on the floor among the stone teeth. Its door had been lifted and propped open with a stick of wood. The goat stood inside, tied by the neck to a ring in the floor, close enough to reach from the opening.
+The cage was iron bars on every side and over the top, set on the floor among the stone teeth. One side of it had been lifted and propped open with a stick of wood. The goat stood inside, tied by the neck to a ring in the floor, close enough to reach from the opening.
 
 Kesh smelled the human before she saw the iron.
 
 Grease. Smoke. Iron. The smell from the high slope, the net, the broken pole. It was all over the bars and the rope and the stones around them.
 
-Wisp went for the goat. Her head was low and her claws were quick on the stone, and she was over a fallen rock and at the open door before Kesh reached her.
+Wisp went for the goat. Her head was low and her claws were quick on the stone, and she was over a fallen rock and at the open side before Kesh reached her.
 
 Kesh hit her with her shoulder and knocked her into the wall.
 
 *Back.*
 
-Wisp twisted round with her jaws open. Kesh stood between her and the cage. She looked at the bars, and the stick holding up the door, and the goat just past it.
+Wisp twisted round with her jaws open. Kesh stood between her and the cage. She looked at the bars, and the stick holding up the open side, and the goat just past it.
 
 Rook came up behind them. He smelled the goat and went past Kesh with his stiff foreleg knocking the stone.
 
@@ -120,9 +120,9 @@ Rook came up behind them. He smelled the goat and went past Kesh with his stiff 
 
 His jaws parted. He stepped over the threshold.
 
-The door dropped.
+The open side dropped.
 
-Iron hit stone with a crash that rang off every hanging tooth in the room. The stick split under it. Rook threw himself sideways into the bars, and the goat screamed and slammed against the far side. He hit the bars again, and the whole cage slid across the floor, one corner grinding over the stone. He bit the iron. He drove his head into the door. It held.
+Iron hit stone with a crash that rang off every hanging tooth in the room. The stick split under it. Rook threw himself sideways into the bars, and the goat screamed and slammed against the far side. He hit the bars again, and the whole cage slid across the floor, one corner grinding over the stone. He bit the iron. He drove his head into the fallen side. It held.
 
 Kesh struck the bars with her foreclaws. They did not move.
 
@@ -140,7 +140,7 @@ Rook forced his head through. His shoulders caught. He twisted and scraped the s
 
 The goat stayed inside, shaking against the far bars.
 
-Mother stood over Rook with her blood dripping onto his back. Then she turned and pushed him toward the passage, and they went, and left the goat in its cage with the door shut and two bars bent outward.
+Mother stood over Rook with her blood dripping onto his back. Then she turned and pushed him toward the passage, and they went, and left the goat in its cage with the side shut and two bars bent outward.
 
 When Kesh went back at the next dim time, the cage was gone. Drag marks ran across the floor of the room of hanging teeth toward the humans' side, and the goat smell went with them and stopped at a line of scratched stones she would not cross.
 
@@ -172,7 +172,7 @@ Wisp no longer hunted bats alone. She climbed above a roost and dropped stones i
 
 When the catch was small, Rook still ate first. When it was large, Kesh ate beside him, and he let her.
 
-Mother's jaw had healed into a second rough ridge along the lower edge of her mouth, under the old gray one. Her ribs showed all the time now.
+Mother's jaw had healed into a second rough ridge along the lower edge of her mouth, under the old gray one. Her hips stood up sharp under her scales when she lay down.
 
 The second Longcold went by in hunger and in the sound of iron on stone. Then the air began to soften, and the cold coming down the chimney smelled of wet earth.
 

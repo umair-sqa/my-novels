@@ -28,7 +28,9 @@ The grazers had gone farther into the old galleries since the hammers came. Moth
 
 Hunger stayed in Kesh's belly through one sleep, and another.
 
-Rook spent those sleeps against a warm wall. The wire had cut his foreleg above the foot, and the swelling pushed the scales up and turned the skin under them dark. He licked it until his tongue shone. When he stood, the leg trembled and folded.
+Rook spent those sleeps against a warm wall. Mother had bitten through the wire where the stake hung from it, and he had chewed the loop off his leg himself, a strand at a time, until it lay in a bent coil by the wall.
+
+The wire had cut his foreleg above the foot, and the swelling pushed the scales up and turned the skin under them dark. He licked it until his tongue shone. When he stood, the leg trembled and folded.
 
 Kesh smelled it once. The blood smell was old now, gone sour, with iron still in it. She touched the swollen place with her nose, and Rook pulled away and growled and snapped at Wisp when she came close too.
 

@@ -92,7 +92,7 @@ They were all running now. One reached the hole and squeezed through. Another fo
 
 They rolled everywhere. Each one hummed as it went, the sound breaking into separate notes and joining again wherever two of them touched. One rolled under Mother's foreleg. One spun across a ridge toward Kesh and stopped, humming, a body length from her nose.
 
-Two men had the one from the wall by his arms. His head hung, and his boots trailed over the ridges, and they hauled him into the hole ahead of them. A third man grabbed the boy by the back of his coat and dragged him after.
+Two men had the one from the wall by his arms. His head hung, and his boots trailed over the ridges, and they hauled him into the hole ahead of them. A third man grabbed the boy by the back of his coat and dragged him after, and the boy's head struck the broken edge of the hole as he went through.
 
 Mother turned her head.
 
@@ -154,7 +154,7 @@ She took him by the shoulder and pulled, and he scraped over the ridges, and she
 
 She put her head down and ate.
 
-She had grown thin through the two winters. Her ribs stood out under her scales, and the muscles along her shoulders were hard ridges under the skin. The humans had taken the grazers, and moved the mules, and pushed their lamps deeper and deeper into the mountain, and she had brought back less from every hunt.
+She had grown thin through the two winters. The muscles along her shoulders were hard ridges under the skin. The humans had taken the grazers, and moved the mules, and pushed their lamps deeper and deeper into the mountain, and she had brought back less from every hunt.
 
 Now she ate.
 

@@ -20,7 +20,7 @@ Edda had watched it come down the stair in pieces and go together here. A great 
 
 Corrick stood at the screen with one hand on its top beam and his stick against his hip. Varro stood behind him in a dark cloak. Lieutenant Brisk, the March's officer, kept the warden's licence in a leather case at his belt. Ashe crouched by the springald with two fingers on the iron heads. Four guards waited along the wall.
 
-Edda stood among them with the Company book under her arm. Varro had ordered her there. The recorder records.
+Edda stood at the end of the screen beside Corrick, where he had put her, with the Company book under her arm. Varro had ordered her down. The recorder records.
 
 The lamps were hooded with tin shutters, each flame a small trapped glow. Hers stood at her feet. She had been told to keep the shutter shut until the first bolt was away. A light, Corrick said, and the animal looks at the light.
 
@@ -150,9 +150,15 @@ He looked at her a long moment. The stream roared between the banks. Behind him 
 
 Corrick said nothing at all.
 
-Varro came over with Brisk and Ashe. Her eyes went past Edda to the open passage. "What happened?"
+Varro came over with Brisk and Ashe. "Whose light was that?"
 
-Corrick turned to her. "She turned at the last."
+"Mine." Corrick tapped his bad leg with the stick. "This went, and I knocked a shutter."
+
+Brisk looked at the lamps standing along the screen, and at Corrick's leg, and wrote.
+
+Varro's eyes went past them both to the open passage. "And the dam?"
+
+"She turned at the last."
 
 "She had her head down."
 

@@ -100,7 +100,7 @@ They dragged what was left up to a shelf and ate on the crag after dark.
 
 The wind went over the ridge in long cool breaths. Kesh lay with her belly on the stone and her wings folded tight, and her shoulder throbbed whenever she shifted. Below them the basin was black, except where the human lights marked the mountain.
 
-The rift camp had grown. More fires burned around its shelters, and their light reached farther over the broken ground. The drain station was a cluster of steady lamps near the foot of the slope. And beyond it a new line of lights ran along the mountain's flank, bending around a ridge and gone. A road. The mules' smell came up off it when the wind turned.
+The human place at the rift had grown. More fires burned around its hides of cloth, and their light reached farther over the broken ground. Where the water ran out of the mountain, a cluster of steady lamps burned near the foot of the slope. And beyond it a new line of lights ran along the mountain's flank, bending around a ridge and gone, where the ground had been beaten flat. The mules' smell came up off it when the wind turned.
 
 There was another light, too.
 
@@ -192,4 +192,4 @@ Kesh looked down into the dark. The cold air touched her muzzle and brought up t
 
 The human's smell lay over the mouth of it, fresh and strong.
 
-He had found the door.
+He had found the way out.

@@ -2,45 +2,15 @@
 
 *Cinderfall Wild Dungeon, the long passage and the deep gallery. Longcold, CR 617.*
 
-The warm smell came down the long passage and filled the deep gallery.
+The thin sound came back along the long passage ahead of Kesh, steady and sharp, where Mother's shoulder was.
 
-Kesh followed Mother into it, her claws scraping the ridged stone. Rook came behind her, breathing hard through his nose. Wisp kept to the wall, where the air ran cooler. Nothing hummed in the passage. For the first time in two winters the way was open.
+Mother was dragging the big animal by its neck. Its hooves knocked the ridges, and its blood left a wide wet track that Kesh ran through. Behind them the roar of the black water fell away, and the human shouting with it, and the light on the far bank was gone.
 
-The smell grew with every step. A big animal. Warm blood under a thick hide. Its breath came across the dark in low, broken bursts, and its hooves scraped the rock.
+Kesh had seen it all from the passage mouth. The big animal tied to the rock. Mother's jaws across its neck. The glow on the far bank leaping open, and Mother's head coming up into it.
 
-Water roared ahead.
+Then the hard wooden sound, and the thing that struck her shoulder, and the scream. And at the edge of the light, the small human with the ink smell, the glow in her hands and her face turned toward Kesh.
 
-Mother reached the passage mouth and stopped. Beyond the black water, a faint glow trembled on the far bank, small and trapped, and it stung Kesh's eyes after the long dark. Human smell lay over everything there. Oil, leather, sweat, cold metal.
-
-Mother looked at the glow. Then she looked at the big animal.
-
-She went down onto the bank.
-
-The animal threw itself back against whatever held it. Mother crossed the rock in two strides, and her jaws closed across its neck. There was one sharp crack. The animal's legs folded, and its voice stopped.
-
-Kesh moved to the passage mouth behind her.
-
-Mother bent her head into the meat.
-
-The far bank burst into light.
-
-Mother's head came up and turned toward it. Something crossed the water with a hard wooden sound behind it and struck her high in the left shoulder.
-
-She screamed.
-
-The sound filled the crossing. Grit rattled down from the stone teeth overhead. Kesh flattened against the rock with her claws spread, and the scream went through her chest and into the floor.
-
-Under the scream there was a thin sharp sound. It came from Mother's shoulder. Kesh knew it in her teeth. It was the sting of the scratched stones, the one that had burned Mother's muzzle at the breach.
-
-It was inside her now.
-
-At the edge of the light, across the water, stood the small human with the ink smell. She held the glow in front of her. Her face was turned toward Kesh.
-
-Kesh looked at her for one breath.
-
-Then Mother took the big animal in her jaws and dragged it backward into the passage, and Kesh turned and ran after her.
-
-Rook and Wisp ran too. Something else crossed the water behind them and burst into the stream. The light fell away. The thin sound did not. It went along the passage with them, steady and sharp, ahead of Kesh in the dark where Mother's shoulder was.
+Rook ran at Kesh's flank. Wisp ran along the wall above them. Nobody stopped until the passage opened into the deep gallery.
 
 ---
 
@@ -199,3 +169,5 @@ The pressure climbed. Her throat closed around it. Heat gathered at the back of 
 Then light filled her mouth.
 
 It was orange, and it was hers, and it lay against the iron.
+
+The nearest scratched stone on the bars cracked across with a sound like ice breaking. Its hum stopped.
