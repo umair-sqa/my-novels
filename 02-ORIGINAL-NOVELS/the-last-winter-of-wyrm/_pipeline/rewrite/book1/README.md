@@ -88,3 +88,4 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 69 | The Captain | Edda | `arc05-beyond-the-mothers-range/chapter_69.md` |
 | 70 | Thin Snow | Kesh | `arc05-beyond-the-mothers-range/chapter_70.md` |
 | 71 | The Old Gallery | Kesh | `arc05-beyond-the-mothers-range/chapter_71.md` |
+| 72 | Lamps Again | Edda | `arc05-beyond-the-mothers-range/chapter_72.md` |
