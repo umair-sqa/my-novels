@@ -84,3 +84,4 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 65 | Rook Goes | Kesh | `arc04-the-season-of-thin-prey/chapter_65.md` |
 | 66 | The Clearance | Edda | `arc05-beyond-the-mothers-range/chapter_66.md` |
 | 67 | The Smoke | Kesh | `arc05-beyond-the-mothers-range/chapter_67.md` |
+| 68 | Wisp's Ledge | Kesh | `arc05-beyond-the-mothers-range/chapter_68.md` |
