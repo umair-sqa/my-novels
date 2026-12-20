@@ -62,7 +62,7 @@ Shinjirō stood in front of the door.
 
 He had three tomoe in each eye. He had woken them at nineteen, behind the barley barn, when the farmer's son held a knife to his throat over a stolen egg, and he had not known what they were until he was thirty.
 
-He had no Mangekyō. He had no Susanoo. He had a short sword he had bought in a market town, and some fire, and a farmhand's arms. He had a wife asleep behind that door, beside their children, who had told him last night over supper that he snored, and that she would miss it if he ever stopped.
+He had no Mangekyō. He had no Susanoo. He had a short sword he had bought in a market town, and some fire, and a farmhand's arms. He had a wife, Hanae, asleep behind that door, beside their children, who had told him last night over supper that he snored, and that she would miss it if he ever stopped.
 
 He had held a door once before. A barn door, in a storm, all night, with the cattle behind it, when he was fourteen. The wind had come off the hills like a fist and the bar had cracked at midnight.
 
@@ -154,7 +154,7 @@ He leaned his head back on the oak.
 
 "Good," he said. "That's good."
 
-Behind the door, Ume had stopped singing. He could hear the children talking, quiet, frightened, alive. He could hear one voice he knew, high and fierce, demanding to be let out to see, and a woman's voice telling it to hush. Hashi.
+Behind the door, Ume had stopped singing. He could hear the children talking, quiet, frightened, alive. He could hear one voice he knew, high and fierce, demanding to be let out to see, and Hanae's voice telling it to hush. Hashi.
 
 Suzu was holding his hand. His right hand, the one that still worked. She was holding it between her palms, which were very cold, and he thought, distantly, that it was strange that cold hands should feel so much like warm ones.
 

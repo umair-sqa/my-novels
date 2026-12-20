@@ -36,7 +36,7 @@ Hōjō, who led the Leaf's First, bandaged round the head, and two of his captai
 
 Lee, with his son asleep on his shoulders again, and Gai beside him. Tamio from Cedarfall, the old counter, with his tally-stick, and Kazue, and Kazue's sister Haru, and the boy Kenji, who was six and wide awake and wanted to know everything.
 
-Kurotsuchi with a line of Stone diggers, all of them carrying their picks for some reason, as if they expected to be asked to dig. Gaara and Temari and Kankurō, come in the night through the Sand arch.
+Suzu, with Hanae and Shinjirō's two children, the boy hugging a small black iron pot that nobody else was allowed to carry. Kurotsuchi with a line of Stone diggers, all of them carrying their picks for some reason, as if they expected to be asked to dig. Gaara and Temari and Kankurō, come in the night through the Sand arch.
 
 Mei, with Chōjūrō a step behind her and, across his back, two swords. His own. And the great cleaver, with the round hole near its tip.
 

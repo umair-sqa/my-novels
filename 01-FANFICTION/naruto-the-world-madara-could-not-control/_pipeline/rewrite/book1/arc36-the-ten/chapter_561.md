@@ -186,7 +186,7 @@ At the top, in the gallery mouth, the Uchiha of the post were waiting.
 
 All of them. Four thousand people filling the gallery from the mouth back to the shelter, standing in the lamplight. The sold and the returned. Root's lost children, grown, with children of their own.
 
-Spouses who had married into the clan and come to the moon with it. Old women. A boy of fourteen with a kitchen knife. Ume at the front, arms folded, face shut tight. Suzu, beside her, with Shinjirō's two children, one on each hand.
+Spouses who had married into the clan and come to the moon with it. Old women. A boy of fourteen with a kitchen knife. Ume at the front, arms folded, face shut tight. Suzu, beside her, with Shinjirō's two children, one on each hand, and Hanae, their mother, behind them with a jar of lamp oil on her hip.
 
 They had felt the rim lurch. They knew.
 

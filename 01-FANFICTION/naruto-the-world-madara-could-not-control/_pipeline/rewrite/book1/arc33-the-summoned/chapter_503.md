@@ -130,7 +130,7 @@ Outside the window the sun stood flat and white over the plain. Somewhere in the
 
 "And Shinjirō. He's Uchiha."
 
-"He's Uchiha. He has three small ones at the post with him. Two of them have the eye already." Madara's mouth moved. "He named the youngest after you, if you can believe that. I told him not to. He didn't listen. They never listen."
+"He's Uchiha. He has a wife from the barley country who argues with me, and two small ones at the post with him. The girl has the eye already." Madara's mouth moved. "He named the youngest after you, if you can believe that. I told him not to. He didn't listen. They never listen."
 
 Hashirama stared at him.
 

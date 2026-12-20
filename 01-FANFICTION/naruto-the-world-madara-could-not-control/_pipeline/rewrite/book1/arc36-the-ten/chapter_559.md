@@ -40,6 +40,8 @@ Ume had taught nobody anything in her life before the war, so far as Hashirama k
 
 Suzu sat at the back against the wall in her Mist coat with her knees drawn up. Shinjirō's daughter sat against her side, eight years old, with her long braid over one shoulder and her father's eyes. She was writing on a slate in her lap. Suzu was watching her write.
 
+Their mother sat at the end of Ume's front row with the smallest ones round her, mending a child's coat, her needle going in and out without a pause. Hanae had asked Ume for work on the second morning after the shelter door. Ume had given her the little ones. She had not stopped since, and nobody had seen her cry.
+
 Hashi was not at his lesson. Hashi was at the door, waiting for Hashirama, as he waited every afternoon. He was five. He had bitten Hashirama on the hand on the first day they met, hard enough to draw what passed for blood in a summoned body, and had seemed to feel that this made them friends.
 
 "You have the pot," said Hashi.

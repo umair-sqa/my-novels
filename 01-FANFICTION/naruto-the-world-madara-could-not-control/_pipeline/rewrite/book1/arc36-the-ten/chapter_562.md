@@ -42,6 +42,10 @@ Now Hashi sat against the wall, arms round his knees, and his sister stood over 
 
 His sister had no answer. She looked up at Suzu as Suzu came in, with her father's dark eyes, and her mouth trembled once and then went firm.
 
+Their mother was there too. Hanae knelt below the shelf's far end, one hand lifted and resting on the blanket over her husband's feet.
+
+She was a small square woman from the barley country with flour-pale forearms. For four days she had worked beside Ume from the first bell to the last, and come back here every night to sit. Her face, turned up toward the shelf, had gone very still.
+
 Suzu crouched down in front of the boy.
 
 She did not know what to say to children. She had never known. She had grown up in a Mist orphan house with forty others and a matron who believed in cold water and early bedtimes, and nobody had ever said anything to her that she could now repeat to a five-year-old with his father on a shelf behind him.
@@ -58,7 +62,11 @@ Hashi stared at her.
 
 Hashi studied her hand for a long time. Then he got up off the floor, and scrubbed his face with a sleeve, and climbed into her arms, and put his face into her neck.
 
-She filled the lamp with him on her hip. Right to the brim.
+Hanae got up then. Her knees cracked. She stood by the shelf with her palm flat on the gray blanket, and then bent and kissed the cloth over her husband's forehead, once, quickly.
+
+"He'd have made us go," she said, to nobody. "He'd have been rude about it."
+
+She took the oil jar from its niche and filled the little lamp herself while Suzu held the boy. Right to the brim. Then she took her daughter's hand.
 
 ---
 
@@ -72,13 +80,13 @@ A few of the old women stopped and bowed, and he nodded to them. The boy of four
 
 The boy went on, holding the knife the right way, with his ears red.
 
-Suzu came last, with the Mist's Fourth behind her and Hashi on her hip and Shinjirō's daughter holding her coat. Madara stopped her with the end of the stick.
+Suzu came last, with the Mist's Fourth behind her and Hashi on her hip, and Hanae beside her with the girl's hand in hers. Madara stopped her with the end of the stick.
 
 He held something out. The small black iron pot. Shinjirō's pot, for the tea.
 
 "His," said Madara. "Theirs now."
 
-Suzu took it. It was still warm.
+Suzu took it. It was still warm. Beside her, Hanae bowed to him, very low, and did not say anything.
 
 His eyes stayed on her a moment longer. On her face, in the lamplight. Something moved in his own face that she couldn't read, and then he looked away, out at the crater.
 
