@@ -92,7 +92,7 @@ It put out its arms.
 
 The gold thread on either side of Eighteen dimmed a little, a lamp somebody had breathed on.
 
-Then the next spark reached Station Twenty-Two, and the next reached Thirty, and the gold went dim there too, and then they were arriving everywhere, all along the ring, two and three to a stone, and the whole thin bright thread around the world went from gold to a dull, flickering yellow.
+Then the next spark reached Station Twenty-Three, and the next reached Thirty, and the gold went dim there too, and then they were arriving everywhere, all along the ring, two and three to a stone, and the whole thin bright thread around the world went from gold to a dull, flickering yellow.
 
 "They're drinking it," Hinata said. Her voice was very low. "All of them at once. They're drinking the shield."
 
@@ -100,9 +100,9 @@ Then the next spark reached Station Twenty-Two, and the next reached Thirty, and
 
 The plates began to ring. All of them.
 
-He stood on the trench lip and listened to them. Every station chief on every stone, calling the war office, one after another, faster than Shikamaru could answer. *Twenty-Two, our ring is cooling.
+He stood on the trench lip and listened to them. Every station chief on every stone, calling the war office, one after another, faster than Shikamaru could answer. *Twenty-Three, our ring is cooling.
 
-Thirty-One, the light's going. Eighteen, Eighteen, they're on the hull, we need a team.* Eleven form teams went up to meet them. He heard Kurotsuchi's voice on one plate, and Darui's on another, and Lee's, high and fierce.
+Thirty-Two, the light's going. Eighteen, Eighteen, they're on the hull, we need a team.* Eleven form teams went up to meet them. He heard Kurotsuchi's voice on one plate, and Darui's on another, and Lee's, high and fierce.
 
 It wasn't enough. He could see that from here. The gold was thinning everywhere at once, right around the world. The shimmer of the shield between the stones was fading in patches. Where it faded, small gray specks were already dropping through, falling toward the clouds below.
 
