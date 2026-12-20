@@ -154,7 +154,7 @@ Under those smells there was another one. Faint. Buried under the smoke and the 
 
 She knew it.
 
-Ink. Dry paper. A small human with a lamp, on the far bank of the black water, with the light in her hands and her face turned toward Kesh.
+Ink. Dry paper. A small human with a lamp, on the far bank of the black water, with the light in its hands and its face turned toward Kesh.
 
 Kesh breathed it in again, slow, with her mouth a little open.
 
