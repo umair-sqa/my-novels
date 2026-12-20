@@ -126,7 +126,7 @@ Sasuke turned his head.
 
 Along the wall beside Natsu's table hung the speaking plates, one for each outpost, flat squares of seal-steel the size of a hand. All through the war they had carried words back and forth: counts, names, the morning reports, a mother on Ironfall asking whether her son had come through. The Greenreach plate was speaking now. Hibiki's voice was coming out of it, thin and clear.
 
-"…three thousand and twelve at the morning count, and the Bull's lying across cellar eight again, so tell Akane she owes me…"
+"…every name answered at the morning count, and the Bull's lying across cellar eight again, so tell Akane she owes me…"
 
 The voice stopped. The plate went dark.
 
