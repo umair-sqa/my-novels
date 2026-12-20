@@ -182,7 +182,7 @@ A hand. A great hand of wood, the size of a house, lifting from the gray rock at
 
 Sasuke saw it come up at them out of the dust, and saw at its base, very small, a tall gray figure with its cracked hands pressed flat to the crater floor and its face turned up.
 
-Hashirama, who had caught a falling man once before.
+Hashirama, who had carried a fallen man home once before.
 
 The wooden hand caught them.
 
