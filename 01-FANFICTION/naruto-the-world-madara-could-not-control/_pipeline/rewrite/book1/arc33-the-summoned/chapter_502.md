@@ -170,11 +170,11 @@ At a pair of Reds going past with spears on their shoulders, who saluted him wit
 
 He stopped a few paces from the well.
 
-"You're the one who has his eyes," Hashirama said. "One of them. The purple one. I can feel it from here."
+"You have his eye," Hashirama said. "The purple one, with the rings. I can feel it from here."
 
 Sasuke straightened slowly. Water dripped off his chin onto the well's frozen lip, and the cloth in his hand had gone pink.
 
-"Madara gave it up," he said. "He gave a lot of things up. He's on the moon's far side, at the post there. He's old. He held two stations against the Weight a week ago and bled from both eyes doing it, and he hasn't been on his feet much since."
+"It isn't his. It was a boy named Obito's, and before that it was nobody's," he said. "Madara still has both of his own. He gave up a lot of other things. He's on the moon's far side, at the post there. He's old. He held two stations against the Weight a week ago and bled from both eyes doing it, and he hasn't been on his feet much since."
 
 Hashirama's broad cracked face went very still.
 
