@@ -76,7 +76,7 @@ They argued for three hours.
 
 Kurotsuchi said nothing. She listened.
 
-Mei spoke for the motion: Saltglass was on a tide world, and Mist had already lost a ferry crew in the dark between roads. Waterfall spoke for it, and Frost, and the small grey-bearded man from Grass. They were frightened and they said so, and Kurotsuchi did not think any less of them for it.
+Mei spoke for the motion: Saltglass was on a tide world, and Mist had already lost a ferry crew in the dark between roads. Waterfall spoke for it, and Frost, and the small gray-bearded man from Grass. They were frightened and they said so, and Kurotsuchi did not think any less of them for it.
 
 Gaara spoke against. He did it quietly, his fingers laced in front of him.
 
