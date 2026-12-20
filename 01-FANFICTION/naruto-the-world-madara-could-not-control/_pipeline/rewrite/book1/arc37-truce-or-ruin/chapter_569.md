@@ -150,7 +150,7 @@ And through the Lantern's one open eye, as she had on the ninth of April when Hi
 
 She was older than she remembered. That was the first thing. She had last seen it on the ninth, three weeks ago, and before that at seven, in a mirror, before the white room.
 
-There was gray at her temples now. Lines round her mouth. Her ruined eyes were milky and still. Her face was lifted up toward the Lantern with its mouth a little open.
+There was a white streak at one temple now. Fine lines at the corners of her mouth. Her ruined eyes were milky and still. Her face was lifted up toward the Lantern with its mouth a little open.
 
 She seemed, she thought, very like someone who was being seen.
 
