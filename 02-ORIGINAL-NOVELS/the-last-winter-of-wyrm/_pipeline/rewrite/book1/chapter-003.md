@@ -4,7 +4,7 @@
 
 Kesh slept, and woke, and the beat was still there.
 
-It came from the last egg, very faint, once and then a long wait and then once again. She lay with her nose against the shell and counted nothing, because she did not know how to count.
+It came from the last egg, very faint, once and then a long wait and then once again. She lay with her nose against the shell and waited.
 
 She only knew that every time she began to drift down into sleep, the beat came, and pulled her up again.
 
@@ -22,7 +22,7 @@ Mother's eye opened.
 
 For a long while, Mother only watched.
 
-The amber eye stayed on the egg. The great head did not move, and the breath did not change, and Kesh lay with her chin on the grit and did not move either. Something in the stillness told her to keep still. It was the same stillness she had felt when the pale thing stood at the edge of the light.
+The amber eye stayed on the egg. The great head stayed where it was, and the breath kept its slow pace, and Kesh lay with her chin on the grit and kept still too. Something in the stillness told her to keep still. It was the same stillness she had felt when the pale thing stood at the edge of the light.
 
 Then Mother lowered her head.
 
@@ -46,13 +46,15 @@ Mother lifted her head away. She did not lick it again.
 
 The narrow thing lay on its side in the grit and breathed. Its eyes were shut. After a long time, one of its forelimbs drew in under its chest, and then the other.
 
-Its name, in the story, is Wisp.
+This was Wisp.
 
 ---
 
 The next three days were warmth and sleep and hunger.
 
-Kesh learned them by the seams. When the seams glowed bright, the stone of the nest grew hot, and Mother lay loose and still with her breath coming slow. When the seams went dark red, the nest cooled at the edges, and Mother drew her body in closer around the bowl.
+Kesh learned them by the seams. A bright time and a dim time together made one turn of the mountain's breath, about as long as a day outside, though Kesh had never seen a day.
+
+When the seams glowed bright, the stone of the nest grew hot, and Mother lay loose and still with her breath coming slow. When the seams went dark red, the nest cooled at the edges, and Mother drew her body in closer around the bowl.
 
 Kesh did not know that the mountain breathed in long slow pulses of heat, deep under the stone. She only knew that the bright times were good for sleeping and the dark times were good for pressing close.
 
@@ -62,7 +64,7 @@ Rook's heart was fast and hard. When he slept against her, it knocked against he
 
 Once he bit Wisp, and Mother's *Stop* came down on him like a dropped stone, and he did not bite Wisp again while Mother watched.
 
-Wisp's heart was quick and thin and very far away, as if it were beating at the bottom of a deep well. She slept most of the time.
+Wisp's heart was quick and thin and far away, as if it were beating at the bottom of a deep well. She slept most of the time.
 
 When she woke, she lifted her narrow head and turned it slowly from side to side, and her nostrils worked, and she looked at things. She looked at the drops falling from the ceiling. She looked at the pale growths on the walls.
 
@@ -78,7 +80,9 @@ It was the rim of the bowl. She had crawled to it to get away from Rook, who had
 
 Past the rim, the floor of the chamber ran away flat and dark. The grit gave out to bare rock, cracked and cold. The orange light thinned with every length of her body.
 
-At the far side, where the light ran out, three black gaps opened in the wall like mouths. Cold air came out of them. It slid over the floor in a slow, steady flow and touched the rim of the nest, and it smelled of water, and of stone that had never been warm, and of other things she had no shape for.
+At the far side, where the light ran out, three black gaps opened in the wall like mouths: one on the left, one in the middle, one on the right. Cold air came out of them.
+
+It slid over the floor in a slow, steady flow and touched the rim of the nest, and it smelled of water, and of stone that had never been warm, and of other things she had no shape for.
 
 One of the smells was the pale thing. It was faint and old. It came from the left-hand mouth.
 
@@ -96,7 +100,7 @@ She pushed into it.
 
 Rook bit her on the tail. She bit him on the foot. They rolled together against Mother's chest in a hissing, scrabbling knot of wet wings and needle teeth, and the grit sprayed out of the bowl, and Mother slept on. Her breath did not change. Her eye did not open.
 
-Kesh understood, later, that Mother had heard every hiss of it. Mother left this to them.
+Mother had heard every hiss of it. She left this to them.
 
 When it ended, Rook had the warm place and Kesh had a fresh cut on her tail. She lay against his back instead. His fast heart knocked against her ribs. After a while his breathing slowed, and then hers did, and they slept that way, in a heap, while Wisp lay apart at the edge of the bowl and watched them with her narrow head on her forefeet.
 
@@ -138,7 +142,7 @@ Nothing answered.
 
 Kesh crept to the rim and looked at the three dark mouths. The cold came out of them the same as before. The faint old smell of the pale thing came out of the left one. Somewhere very far away, in the stone, water ran.
 
-She did not know how long Mother would be gone. She did not know that Mother could be gone at all. Until now, the warmth had been a thing that was simply there, like the stone and the dark.
+Until now, the warmth had been a thing that was simply there, like the stone and the dark.
 
 She went back to the middle of the bowl, where the grit was still warm, and lay down. Rook lay down beside her, pressed tight, his fast heart knocking. Neither of them bit the other.
 

@@ -2,23 +2,25 @@
 
 *Cinderfall Wild Dungeon, the nesting chamber. Highsun, CR 612.*
 
-Rook's snout was hot and slick under Kesh's teeth, and he was screaming into her mouth.
+The skin of Rook's neck was hot and thick under Kesh's teeth, and he was screaming into her ear.
 
 She pulled. She set her hind feet against the narrow end of the crack, against Wisp's body, and pulled with her neck and her shoulders and everything she had. Rook's head came in. His shoulders jammed. The rock held him at the widest part of his chest like a closed jaw.
 
 Outside, the tapping stopped.
 
-Kesh could not see past Rook's head. His body filled the mouth of the crack and blocked the orange light, and all she had was dark and the smell of him and the wild rolling of his eye a finger's width from her own. But she felt it when the pale thing reached him. His whole body jerked. His scream went up so high it cracked.
+Kesh could see only a little past Rook's head. His body filled the mouth of the crack, and the orange seam-light came in around his shoulders in two thin bright edges.
+
+She could see his eye, rolling, a finger's width from her own, and past his flank, out on the chamber floor, something long and pale. But she felt it when the pale thing reached him. His whole body jerked. His scream went up so high it cracked.
 
 Then he was moving backward. Out of the crack. Out of her jaws.
 
-Kesh bit down harder. Her teeth sank into the soft skin of his upper lip, and she tasted his blood, and she held, the way she had held the brown animal, and Rook stopped sliding.
+Kesh bit down harder. Her teeth sank deep into the scruff, and she tasted his blood, and she held, the way she had held the brown animal. Rook's forefeet found the edges of the crack on either side and hooked there, claws jammed into the rock, and he stopped sliding.
 
 For a long moment, nobody moved.
 
-Rook hung between them, Kesh's teeth in his snout and the pale thing's teeth in his hind leg, stretched across the mouth of the crack. His forefeet scrabbled at the rock. His wings, half folded, beat against the walls in short helpless flaps.
+Rook hung between them, Kesh's teeth in his neck and the pale thing's teeth in his left hind leg, stretched across the mouth of the crack. His forefeet were locked on the rock. His wings, half folded, beat against the walls in short helpless flaps.
 
-Behind her, Kesh felt Wisp move. Something closed on the end of her own tail and pulled, and she understood that Wisp had bitten her and was holding on too, braced against the far end of the crack.
+Behind her, Kesh felt Wisp move. A narrow body pressed hard against her haunches, braced between her and the end of the crack, and Kesh's sliding hind feet found something to push against at last.
 
 The three of them hung there in a chain. Outside, the pale thing pulled.
 
@@ -42,13 +44,13 @@ He did not bite it on the end, where it was hard. He twisted his head around und
 
 The pale thing went wild.
 
-It thrashed. It threw its head against the walls of the crack and the whole rock shook and grit poured down onto them. It pulled backward. Rook went with it, a little way, his claws screeching on the stone, and Kesh grabbed his tail in her jaws and Wisp grabbed her again, and the chain held.
+It thrashed. It threw its head against the walls of the crack and the whole rock shook and grit poured down onto them. It pulled backward. Rook went with it, a little way, his claws screeching on the stone, and Kesh grabbed his tail in her jaws and braced her hind feet against Wisp, and the chain held.
 
 The pale thing pulled. They held.
 
 It pushed forward and the snout came deeper into the crack, and Rook's head was forced back against his own shoulder, and still he held.
 
-Kesh's jaw hurt where the brown animal had bitten it. Her teeth were sliding on Rook's tail. Her legs shook against the rock. She could feel Wisp's teeth in her own tail, and Wisp's legs shaking too, and the pale thing's pulling came down the whole chain and through all three of them like a rope through hands.
+Kesh's jaw hurt where the brown animal had bitten it. Her teeth were sliding on Rook's tail. Her legs shook against the rock. She could feel Wisp jammed against her haunches, and Wisp's legs shaking too, and the pale thing's pulling came down the whole chain and through all three of them like a rope through hands.
 
 Then the floor of the chamber shook.
 
@@ -60,7 +62,7 @@ She had felt that beat through a shell.
 
 Mother came out of the middle mouth at a run.
 
-Kesh could not see her. She would see it later, a hundred times over, in her dreams and in her own body when she did the same thing. But she felt it then, every part of it, through the rock and through the chain of her siblings and through the pale thing's snout, which jerked once and let go of Rook all at once.
+Kesh could not see her. She felt it, every part of it, through the rock and through the chain of her siblings and through the pale thing's snout, which jerked once and let go of Rook all at once.
 
 The snout pulled out of the crack. Orange light poured in.
 

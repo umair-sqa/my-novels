@@ -40,7 +40,7 @@ She opened her jaws and set them around the neck, just under the place where her
 
 There was a sound like a branch breaking under a weight of snow. The animal's legs kicked out once, all four of them, even the broken ones. Then they went loose.
 
-Mother held her jaws closed for a long time after. Her eyes stayed on the young. She did not let go until the animal's eye had gone dull and its side had stopped moving and the grunting breath had stopped coming out of it. Only then did she open her jaws and lift her head away.
+Mother kept her jaws closed after. Her eyes stayed on the young. She did not let go until the animal's eye had gone dull and its side had stopped moving and the grunting breath had stopped coming out of it. Only then did she open her jaws and lift her head away.
 
 The throat, Kesh learned. Rook had bitten the snout and been thrown. The throat, and hold, and wait.
 
@@ -86,9 +86,11 @@ Rook had gone back into the belly. The sounds of his feeding went on, slower now
 
 Kesh stood up. Her belly swung under her. She walked around the head of the dead animal and stopped beside the place where Mother had opened it. A loose strip of meat hung there, torn half away from the edge. Kesh bit it and pulled. It came free.
 
-She did not know what she meant to do with it. She stood holding it in her jaws, and the smell of it filled her head, and her stomach, though it was full, told her to swallow it.
+She turned away from Rook with it, to eat it where he could not reach, and walked toward the wall. Rook's head came out of the belly. He saw the strip in her jaws and came after her in a lunge.
 
-She walked to the wall and dropped it on the grit in front of Wisp's nose.
+Kesh ran. Her full belly swung, and her feet slid on the bloody grit, and at the wall Rook's teeth closed on her tail and she squealed, and the strip fell out of her mouth onto the grit in front of Wisp's nose.
+
+Kesh spun and bit Rook on the face. He let go of her tail. They stood nose to nose with their crests up and their teeth bared, and neither of them moved toward the meat, and after a moment Rook snorted and went back to the belly.
 
 Wisp looked at it. Then she looked at Kesh.
 

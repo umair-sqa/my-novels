@@ -100,7 +100,7 @@ It slowed. It stumbled again.
 
 It stopped.
 
-Kesh did not let go. She held on, the way Mother had held on, until there was nothing left in the body under her but warmth.
+Kesh did not let go. She held on until there was nothing left in the body under her but warmth.
 
 When she finally opened her jaws, the animal lay limp on the stone. Her mouth was full of fur and blood. The blood was the animal's, and some of it was her own, from her jaw. Her belly stung. Her legs would not stop shaking.
 

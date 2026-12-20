@@ -1,151 +1,143 @@
-# Chapter 11: What Mother Teaches
+# Chapter 11: Teeth at the Threshold
 
-*Cinderfall Wild Dungeon, the grazing galleries. Fall, CR 612.*
+*Cinderfall Wild Dungeon, the thermal pool. Early Fall, CR 612.*
 
-The wound under Mother's wing closed into a ridge of pale scar, and on the first bright time after it stopped smelling, she took them hunting.
+The plated back broke the surface of the pool a length from Rook's tail, black and wet and steaming, and Rook slept on.
 
-She did not take them to the pool. She took them out through the middle mouth, down the worn trough to the fork where Kesh and Rook had argued, and this time she went right, toward the old faint smell that had been her own.
+Kesh saw it all at once, as a thing shows in a flash of light. The square plates, each one as wide as her head, in two rows down a back as long as Mother's. The water sliding off them in sheets.
 
-The passage beyond the fork was long and dry. It climbed and fell and climbed again. The seams in the walls grew thin, then thinner, until in places they gave out altogether and the dark was so deep that Kesh walked by smell and by the brush of Rook's tail ahead of her.
+The ridge of the spine between. Then, at the front of it, two bumps rose out of the water, and they were eyes, small and yellow and set high on a flat skull, and they were looking at Rook.
 
-Then the passage opened, and there was light again, and there was grass.
+The rest of the head stayed under.
 
-A pale, wet, feathery growth covered the floor of a long low gallery like fur, knee-deep to Mother and shoulder-deep to the young, and it glowed. It glowed a faint cold green, very different from the orange of the seams. Where Mother's feet pressed it down, the glow brightened, then slowly faded.
+A sound came up her throat. It came out of her in one short hard burst, the loudest sound she had ever made, and it bounced off the low roof and the steaming water and the walls and came back at her from every side.
 
-And in the gallery, among the growth, the grazers fed.
+Rook's eyes flew open.
 
-There were many of them. Kesh counted nothing, but her eyes went from one broad low back to the next and the next and the next, and did not reach the end.
+He did not understand. Kesh saw that he did not understand. He lifted his head off the shelf, blinking, with water running off his snout, and looked at her across the pool, and his crest twitched up halfway in confusion.
 
-They moved slowly through the glowing growth with their heads down, cropping it, and the sound of their grinding teeth filled the gallery like the sound of water. Their thick gray hides were dusted with the pale glow where they had pushed through it.
+The plated back sank.
 
-At the far end of the gallery, one of them lifted its head.
+It sank smoothly, straight down, the yellow eyes going under last, and the water closed over it without a ripple. The steam drifted across the place where it had been.
 
-Mother went down.
-
-She went down so slowly that Kesh did not see it happen. One moment she was standing at the mouth of the passage, and the next her belly was on the floor and her neck was stretched out flat along the ground, and the glowing growth closed over her back.
-
-She made a sound. It was so quiet that Kesh felt it through the floor more than she heard it. Two low notes, close together.
-
-*Down.*
-
-The young went down.
+Then the water under Rook's shelf bulged.
 
 ---
 
-They lay in the growth for a long time.
+Mother was already moving.
 
-Kesh lay with her chin on the floor and the wet feathery stalks against her eyes. She could smell the grazers, thick and musky and warm. She could hear their teeth. She could hear their breath, and the soft thud of their feet, and once a low grunting call that passed from one to another down the gallery like a ripple.
+Kesh never saw Mother get up. One breath Mother was lying at the edge of the pool with her chin on her forelimbs. The next, she was in the water, all of her, and the wave she made rolled across the pool and slammed against the far wall and came back.
 
-The one that had lifted its head put it down again and went on feeding.
+The plated thing came out of the water at Rook.
 
-Mother moved.
+Its head was as long as Rook's whole body. It was flat and wide and blunt, armored on top with the same square plates as its back, and when its jaws opened they opened from end to end, and they were full of teeth, short and thick and curved inward, rows of them. The jaws came up out of the water in a rush of steam.
 
-She did not get up. She slid forward on her belly through the growth, pushing with her hind feet, her forelimbs folded tight, her neck flat. The growth hardly stirred as she passed. She went forward a body length, and stopped, and lay still. Then she went forward again.
+Rook was already moving. He had not understood, but his body had. He threw himself sideways off the shelf as the jaws came, and they closed on the place where he had been, on rock, with a crack that rang off the roof.
 
-Kesh watched the way her head stayed low. The way she moved only when the nearest grazer had its head down. The way she stopped when the wind changed, a faint cold draft that came along the gallery from the far end, and waited until it changed back.
+Rook hit the water and went under.
 
-She went a long way like that. Far enough that Kesh lost her among the stalks and the glow and the broad gray backs.
+The plated thing turned after him. It turned the way a fish turns, its whole body bending, its tail sweeping the water in a great slow stroke that pushed it after Rook like a thrown log.
 
-Then a grazer screamed.
+Mother hit it from the side.
 
-The whole gallery went up at once. The broad gray backs heaved and turned and ran, all of them, the same way, toward the far end, and the sound of their feet was like rocks falling down a slope. The growth thrashed. Its glow flared green and bright everywhere they trampled it.
+She hit it with her whole weight, chest first, and the two of them went under together in a boil of water and steam and red light. The pool heaved. A wave came up over the ledge where Kesh stood and soaked her to the shoulder and dragged at her feet. Wisp was pressed flat against the wall, her eyes huge.
 
-In the middle of the running herd, a dark shape had come up out of the growth, and it had a grazer by the throat, and it was holding on.
+The water churned. Something huge rolled under it. A wing broke the surface, black and wet, and slapped down. A tail, plated, rose and lashed and sank.
 
-Mother did not chase. She did not need to. She held the one she had, the way she had held the pale thing, while the rest of the herd poured past her and away down the gallery and out of sight.
+Rook came up near the ledge.
 
-When they were gone, the gallery was very quiet, and the trampled growth glowed bright and then dimmed, and Mother stood alone in the middle of it with the grazer hanging dead from her jaws.
+He came up gasping and blind, his legs churning, water streaming out of his nose, and Kesh lunged out over the edge and got her teeth in the scruff of his neck and pulled.
 
-She had waited, Kesh understood. She had waited until she was close enough that one rush was all it took. The waiting was the hunt. The rush was only the end of it.
-
----
-
-They fed in the gallery and went home heavy, and after that, Mother took them with her almost every time.
-
-They learned the gallery. They learned that the grazers fed at the far end in the dim times and at the near end in the bright ones, following the draft. They learned that the old ones grazed at the edges of the herd and the young ones in the middle.
-
-They learned that a grazer's head coming up meant stop, and that a grunt passing down the herd meant wait, and that the cold draft from the far end carried their smell toward the herd and must not be walked into.
-
-The first time Mother let Kesh try, the herd was feeding at the near end, close to the mouth of the passage, and the draft was coming toward them.
-
-Mother lay down in the growth and stayed down. She did not go forward. She turned her head and looked at Kesh, and her eye stayed on Kesh for a long time. Then she put her chin on the floor.
-
-Kesh went.
-
-She went the way Mother went, on her belly, pushing with her hind feet. The growth was cold and wet against her chest.
-
-It smelled sharp and green when she crushed it, and the glow came up bright around her where she pressed it down, and she did not know that until she looked back and saw the trail of light she had left across the gallery floor, a long glowing line from the mouth of the passage straight to her own tail.
-
-The nearest grazer was a young one, smaller than the rest. It was cropping at the edge of the herd with its back to her. She went forward. It cropped. She went forward again. Her heart was so loud that she thought the grazer must hear it.
-
-It lifted its head.
-
-Kesh froze. The grazer stood with its head up and its ears turning, and it was looking along the glowing trail she had made, back toward the passage, and then along it the other way, toward her. Its nostrils flared.
-
-It grunted.
-
-The grunt went down the herd like a ripple. Every head came up. Then the whole herd was running, away from her, toward the far end of the gallery, and the floor shook with it, and the growth flared and thrashed and went dark again, and Kesh lay alone in a patch of trampled green with her crest flat.
-
-When she came back, Mother was lying exactly where she had been. Her chin was still on the floor. She looked at the glowing trail across the gallery, which was only now beginning to fade, and then at Kesh.
-
-Rook snorted.
-
-Kesh bit him. He bit her back. Mother let them.
-
-The next time, Kesh went along the edge of the gallery, where the growth was thin and the stone was bare, and left no trail at all. She still did not catch anything. But the grazer did not lift its head until she was close enough to smell its breath.
+He was heavy. Her feet slid on the wet rock. Then his forefeet found the ledge and he scrambled up beside her and lay there coughing and shaking, and the three of them pressed back against the wall together and watched the pool.
 
 ---
 
-They learned the sounds.
+Mother came up in the middle of it.
 
-Mother had more of them than Kesh had known. There was *Stop*, and *Come*, and *Stay*, and *Down*. There was the deep grinding *Mine* that had turned the pale thing back. There was a short, sharp, rising note, high in her throat, that Kesh heard for the first time when Rook started forward too early on a stalk and was nearly trampled.
+She came up with her jaws locked on the plated thing's foreleg, just behind the shoulder, and she was dragging. Her own head was barely out of the water. Her wings were half open and flat on the surface, spread to hold her up, and the water ran off them in sheets. The plated thing's head was under the water. Its body thrashed.
 
-*Back.*
+Then it rolled.
 
-There was another that Kesh heard only once, and never forgot. They were crossing a high narrow ledge above a drop on the way to the gallery, single file, and something moved in the dark of the roof above them. Mother stopped dead. From her chest came two short hard coughs, very fast, so low they were almost silent.
+It rolled the whole length of its body, fast, like a log spun in a river, and Mother went with it. Her head went under. Her wings went under. A great wave went out from the place where they had been and broke against the ledge.
 
-All three young dropped flat on the ledge before they knew why. Above, something long and leathery unfolded from the roof and dropped past them into the dark below, and was gone. Kesh never saw what it was. She only knew the sound, after that.
+Kesh could see nothing but water.
 
-*Danger, above.*
+It boiled. It went on boiling. A long time passed, longer than Kesh could hold her breath, much longer. Wisp made a small sound. Rook was on his feet, his crest up, his short leg trembling under him.
 
----
+Mother came up again.
 
-They learned the routes, too.
+She came up gasping, with her jaws empty. Her head broke the surface and drew in a great roaring breath, and blood ran from the side of her neck into the water and spread out red in the red light. The plated thing had her. Its jaws were closed on the base of her neck, from below, where her wing joined her shoulder, and it was pulling her down.
 
-Mother walked the same paths through the dungeon over and over, and the young walked them behind her until they knew them with their feet. Down the middle mouth to the fork. Right to the grazing gallery.
+She went under again.
 
-Left to the room of hanging teeth where the small quick things lived, and on down to the water that ran in the dark. Down the right-hand mouth to the pool, where they did not swim now, and where Mother always stopped at the edge and looked at the low tunnel for a long time before she would let them drink.
+Kesh was in the water.
 
-At every turn and every fork, Mother left her mark. She scraped the stone with her hind claws. She rubbed the side of her jaw along the rock. She wet the floor. The young learned to read the marks, to know how old they were by how strong they smelled, to know which ones were hers and which ones were something else's.
+She did not remember deciding. She was on the ledge, and then she was in the pool, swimming hard, churning, her head stretched up and the water slapping her chin, toward the place where Mother had gone down. The water was full of blood. It was in her mouth and her nose. Behind her, Rook was shrieking. She did not stop.
 
-And there was one passage Mother would not take.
+The water under her heaved. A great shape rose beneath her, and rolled, and her feet touched something hard and plated, and then it was gone.
 
-It went off from the grazing gallery at its far end, where the cold draft came from. It went up. Kesh could tell that by the way the air came out of it, falling, cold and heavy and smelling of things she did not know: wet green, and wide, and something that was almost like the smell of the pool's steam but thin and sharp and clean.
-
-Mother's marks stopped at its mouth. She would scrape there, and rub there, and wet the floor there, and then she would turn away.
-
-Kesh went to the mouth of it once, alone, while Mother was feeding.
-
-She stood in it and breathed in. The cold came down over her face. Under the wet green and the wide clean smell, faint, very faint, there was the other smell. The bitter smoke. The fat left too long near the heat. The cold iron taste.
-
-The smell that had been on Mother's claws.
-
-Mother's head came up from the carcass. She looked at Kesh across the gallery, and her crest rose, and she made the short sharp rising sound.
-
-*Back.*
-
-Kesh went back.
+Mother came up right in front of her.
 
 ---
 
-That dim time, in the nest, the stone moved.
+Mother's head and shoulders were clear of the water. Her half-spread wings lay flat on the surface on either side of her, holding her up, and her jaws were open. The plated thing still had her by the neck, its long head pressed up under her jaw and its teeth sunk into her shoulder, and it was trying to roll again.
 
-It was very small. Kesh woke and did not know why she had woken. The seams were dim, the drops were falling, and Mother was asleep around the bowl. Then the grit under her belly shivered, the way the water of the pool shivered when something moved under it, and was still.
+Kesh could feel it gathering through the water. And in Mother's open jaws, deep in her throat, the orange glow was building. It was brighter than Kesh had ever seen it. It was too bright to look at.
 
-Mother's eyes were open.
+Mother bent her head down, against the pull of the jaws in her neck, until her open mouth was pressed against the plated thing's skull, just behind its small yellow eye.
 
-She lay exactly as she had been lying, curled around the bowl. But her eyes were open, and her head was a little lifted off her forelimbs, and her nostrils were wide, and she was listening, with her whole body, to the stone.
+She breathed.
 
-The grit shivered again. Somewhere above them, very far away, something gave a long low groan, like a great weight shifting on a beam.
+It came out as a short hard cough, like the sound a rock makes when it splits in a fire. Light came out of her mouth with it. It was orange-white and it was there and gone in less than a heartbeat, a flash that lit the whole cave and threw every shadow on the walls.
 
-A drop fell from the ceiling and missed the place it always landed.
+The water around Mother's head hissed into a white cloud. The smell hit Kesh a breath later, a stink of burned meat and scorched horn so thick that she choked on it.
+
+The plated thing let go.
+
+It let go of Mother's neck and thrashed backward, away, its head jerking. One side of its skull was scorched black. The small yellow eye on that side had burst, and the plates around it were blistered and split along their edges. The flame had been too short to reach the bone.
+
+It sank. It turned, still thrashing, and swept its tail once, and the stroke drove it down and away across the bottom of the pool. It went into the low tunnel at the far end. Its tail went last. Then the dark water closed over the mouth of the tunnel, and the pool rocked, and slowed, and grew still.
+
+---
+
+Mother swam to the ledge with Kesh's scruff in her teeth.
+
+She did not let go of Kesh until they were both on the rock. Then she lay down on the ledge on her side, half in and half out of the water, with her chest heaving and her open mouth steaming. The blood ran out of her shoulder in a slow red sheet and down into the pool.
+
+The three young crowded around her. Rook pushed his face against her jaw. Wisp pressed against her chest. Kesh stood by the wound and looked at it.
+
+The plated thing's teeth had gone in below the wing, where the skin was thin. There were two long rows of holes, deep, curving, and the flesh between them was torn. When Mother breathed, the wound opened and closed.
+
+Kesh began to lick it.
+
+She did it the way Mother had done it to her, from the outer edge in, long and hard. The blood was hot and salt. After a while, Wisp came and licked the other side. Then Rook. Mother lay still and let them.
+
+When they had finished, she lifted her head and looked across the pool at the low tunnel where the plated thing had gone. Her nostrils worked. The water was still and dark and red, and the steam drifted over it, and nothing moved.
+
+Then she got up, slowly, favoring the torn shoulder, and walked to the mouth of the passage that led back up to the nest. She stopped there and looked back at them.
+
+*Come.*
+
+They went.
+
+The climb took longer than it ever had. Mother stopped twice on the way up, at the steep turns, and stood with her head low and her torn shoulder held off the wall, breathing.
+
+The young waited behind her in the hot narrow dark and did not push. When she went on, she went slowly, and the blood from the wound left dark spots on the worn floor of the passage every few steps.
+
+In the nest, she lay down on her good side and slept at once. She slept through a whole bright time and a whole dim time without waking, and the wound smelled of blood and then of something sharper, and Kesh lay against it and licked it whenever the smell grew strong.
+
+Rook slept against Mother's chest. Wisp slept against Rook.
+
+Kesh did not sleep much. She lay with her chin on Mother's shoulder and her eyes on the right-hand mouth, the one that led down to the pool. Every sound that came out of it made her crest lift.
+
+Somewhere in that long watch, she noticed the ache in her own throat. It was small and low, under her jaw, where her neck met her chest. It felt warm. When she breathed hard, it grew warmer, and when she swallowed, it pressed. She had felt it first in the water, she thought, when she swam toward the place where Mother had gone down.
+
+She swallowed again, and it stayed.
+
+---
+
+When they went down to the pool again, many sleeps later, Kesh went last. Mother would not let them into the water. She lay at the edge as before, but this time her eyes were open, and her crest was half up, and she watched the low tunnel at the far end. At the turn of the passage on the way back, Kesh stopped and looked back at the pool.
+
+Far out in the red light, under the water, near the mouth of the low tunnel, something long and dark lay on the bottom, quite still.
+
+Its one eye was open, and it was watching them go.

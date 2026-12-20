@@ -1,143 +1,147 @@
-# Chapter 16: Lamplight
+# Chapter 16: The New Air
 
-*Cinderfall Wild Dungeon, the grazing gallery. Thaw, CR 613, the same night.*
+*Cinderfall Wild Dungeon. Thaw, CR 613.*
 
-The yellow light came down the far passage slowly, the way water comes down a wall, and Kesh lay in the rubble and did not move.
+Kesh came back up the crack with the dead burrower in her jaws and the smoke smell in her nose, and Mother was standing in the passage where she had lain down, with her head up and her crest raised.
 
-She had backed into a gap between two fallen rocks without knowing she had moved. Now she lay in it with her belly pressed to the cold stone and her chin on the ground and only her eyes and her nostrils at the mouth of the gap.
+She had smelled it too.
 
-The rocks were cold on both sides of her. They smelled of nothing. She smelled of nothing too, she hoped, nothing but stone and dust and the old blood of the burrower.
+She did not look at the burrower. She did not look at the stripes of blood across Kesh's chest. She stood with her nostrils wide and her neck stretched toward the middle passage, toward the fork and the gallery and the far passage beyond, and she breathed in, long and slow, and held it.
 
-The light grew.
+Then she breathed out through her nose, hard, the way she did when something stank.
 
-There were three lights, then four, small and yellow and flickering, and each one moved on its own, swinging and stopping and swinging again. They threw shadows. The shadows were huge and long and they slid across the walls of the passage, and the shapes that made them were coming down the broken stair from the top, one after another, slowly, carefully, the way Mother had climbed.
+Kesh set the burrower down. Mother looked at it then. She lowered her head and smelled it, from the long front claws to the short stub of the tail, and she smelled the stripes on Kesh's chest, and she licked them, once each, hard enough to sting.
 
-The smell reached her before the shapes did.
+Then she picked up the burrower and carried it back to the nest herself.
 
-Smoke. Bitter smoke, and old fat, and iron. Sweat, sour and strong, more sweat than any animal she knew. Something sweet and burned. Wet hide that was not on any animal. And under all of it, warm and close and alive, the smell of the shapes themselves.
-
-It was nothing she had a name for. It went into her nose and down into the bottom of her chest and something there tightened like a jaw.
+Kesh walked behind her with her chest burning. Halfway there, she realized that she was holding her head higher than she had ever held it, and her crest was half up, and she let it stay that way.
 
 ---
 
-The first one came down off the last step of the stair into the gallery and stopped.
+Mother ate the burrower in two bites, though it was Kesh's kill. That was the way of things. Then she lay around the nest and slept, and the young slept against her, and when Kesh woke, the smoke smell had gone from the air.
 
-It stood upright. Kesh had seen the shapes by the fire from far up the slope, and she had seen them standing, but she had not understood it. Now she understood. It stood on its two hind legs only, straight up, with its forelimbs hanging loose at its sides. It was tall.
+It came back on the third sleep.
 
-Its head was higher than Mother's shoulder, almost. It was thin. Its body was wrapped all over in loose layers of something that hung and swayed when it moved, and that smelled of wet hide and smoke, and there was a hard round shell on top of its head that caught the light.
+It came on the cold draft from the far passage, through the gallery, down the middle passage, all the way to the nest. It was faint. It was sharp. It was the smoke that had been on Mother's claws, the bitter one, the one with the old fat under it, and this time there was something more.
 
-In one forelimb, it held the fire.
+A sound came on the draft with it, so faint that Kesh could not be sure she heard it. A knocking. Far away and high up. Knock. A pause. Knock. Knock.
 
-The fire was in a cage. It burned inside a little box of iron and something clear and hard, and the shape held it up by a ring on top, and swung it slowly from side to side, and the yellow light swept across the gallery floor and the rubble and the fallen rocks.
+Mother got up.
 
-It swept over the gap where Kesh lay.
+She went to the middle mouth and stood in it. She looked back at the young, at all three of them, one at a time.
 
-She did not breathe. The light went over her and on, across the rocks, and stopped on the herd.
+*Stay.*
 
-The grazers were awake. They had been awake since the light first came down the stair. They stood at the near end of the gallery in a tight knot, all nine of them, with their heads up and their eyes shining in the yellow light like wet stones. When the light found them, they bunched tighter. One grunted, low.
+She went.
 
-The shape made a sound.
+Kesh waited until the sound of her claws had gone down the passage and around the bend. Then she got up.
 
-It made many sounds, fast, one after another, rising and falling, soft and then sharp, and they came out of its small flat face in a stream. A second shape came down the stair behind it and answered with more sounds, the same kind, different. Then a third.
-
-They made sounds at each other the way the drops made sounds on the stone. Without stopping. On and on.
+Rook was already up.
 
 ---
 
-There were five of them when they had all come down.
+They followed her at a distance, the three of them, because Wisp would not be left either.
 
-Kesh learned them the way she had learned her siblings, by their smells and by the way they moved.
+It was easy. Mother's smell lay thick on the worn floor of the passage, and the new smell lay over it, the smoke and the fat and the iron. They went down to the fork and around the slab and into the gallery. The herd was at the near end. It shifted and grunted as they passed along the edge, but it did not run.
 
-The first one, the one that had come down first and swung its light over the herd, was the biggest. It moved slowly and stood still often, and when it made sounds, the others stopped making theirs and turned their small flat faces toward it. It smelled of old sweat and iron and something sharp and stinging, like the smell of the pale growths when they were crushed.
+Mother was at the far end. She was standing in the mouth of the far passage, in the long gray patch of light where nothing grew.
 
-Two were wide and heavy and smelled of hide and rope. They carried things on their backs, great bundles, and when they reached the floor of the gallery they set them down with grunts and began to pull things out of them.
+Kesh had never seen her stand there. She stood with her head low and her wings tight and her crest all the way up, and she stayed there, still as the rock. Then she went in.
 
-One was thin and quick and smelled of the sweet burned smell. It had a long stick in its forelimbs with a pointed iron end, and it kept the stick pointed at the herd.
+Kesh went to the mouth after her.
 
-The last one was small.
+The gray light was cold on her face. It came from above, a long way above, falling down the passage like water down a slope. The passage went up. It went up steeply, a broken stair of fallen rock and old smooth stone, and the walls were wet and dark and the seams in them had gone out entirely. There was only the gray.
 
-It was the smallest of them by far, smaller than Rook, though it stood upright like the others and was taller than he was. It moved differently. The others moved straight from place to place. The small one stopped, and turned, and stopped again, and held up its light, and looked.
+There was a smell on the stair that Kesh did not know. It was in the cracks of the rock and on the wet walls. It was green and sharp and alive. It was the smell that had been on the cliff goat. Wind.
 
-It looked at the walls. It looked at the trampled growth. It looked at the long gray patch on the floor where nothing grew, and bent down to it, and touched it with a bare forelimb.
+Mother was climbing. Kesh could see her, high up, a dark shape against the gray, pulling herself from rock to rock with her forelimbs and her hindfeet and her tail, slow and careful. She did not look back.
 
-It smelled young. It smelled of sweat and smoke like the others, and of something else underneath that Kesh could not place, something clean and dry, like dust on stone.
-
-It held a flat pale thing in one forelimb. As Kesh watched, it pressed a small stick against the pale thing and moved the stick, quickly, back and forth.
-
-While the small one looked, the heavy ones ate.
-
-They sat down on their bundles with their backs to the wall and pulled things out of a pouch and put them in their faces, and the sweet burned smell grew so strong that Kesh's mouth ran wet. One of them dropped a piece.
-
-It lay on the floor of the gallery in the yellow light, small and brown and lumpy. The thin one with the iron-tipped stick kicked it away into the dark without looking at it, and it rolled, and came to rest against a rock not far from Kesh's gap.
-
-It smelled of grain, and of fire, and of the shapes' hands. Kesh had never smelled grain. She did not know what it was. She wanted it.
-
-She did not move.
-
-The heavy ones finished eating and wiped their faces with the backs of their forelimbs and got up, grunting. Their forelimbs, Kesh saw, ended in five long thin claws without any points, and they used them to hold things, all the time, the way Mother used her jaws.
+Kesh climbed.
 
 ---
 
-The big one went to the wall of the gallery beside the stair and lifted something over its head.
+It was the longest climb of her life. It went on and on, up and up, and the light grew and the cold grew and the wind grew, and the stair of rock went up through it. Kesh's claws split on the rock.
 
-It was a short heavy stick with a lump of iron on the end. It brought it down on the wall. The sound rang through the gallery.
+Her chest stripes opened and bled. Behind her, Rook climbed in short heavy lunges, grunting, his short leg slipping. Behind him, Wisp climbed without a sound, lightly, from hold to hold, as if she had always been climbing.
+
+Near the top, the walls fell away.
+
+Kesh came up over the last broken edge of stone and there were no walls. There was no ceiling.
+
+There was the sky.
+
+She had no shape for it. It was over her, all over her, gray and enormous and very far away, and it went on in every direction past the edges of her eyes, and it moved. It was moving. Great soft shapes in it, darker gray, were sliding across it, slowly, all together, the way the steam slid over the pool.
+
+Wind hit her. It hit her full in the face and in the chest and under the half-folded edges of her wings, and it pushed, and she staggered, and her wings opened on their own and caught it and lifted her a hand's width off the rock and set her down again, hard.
+
+She pressed herself flat.
+
+The broken edge where she lay was the top of a slope of fallen rock. Below it, the slope ran down and down, a long way, into a wide bowl of land that was green and brown and patched with white.
+
+Beyond the bowl, far off, the land rose again in great gray ridges, and the ridges were white at the tops, and the white went up into the moving gray of the sky and was lost in it.
+
+The whole of the dungeon, the nest and the gallery and the pool and every passage Kesh had ever walked, could have fit in the smallest corner of what she was looking at.
+
+Beside her, Rook came up over the edge and stopped. He stood there with his mouth open. The wind took his crest and laid it flat.
+
+Wisp came up last. She did not stop. She walked to the very edge of the slope, where the wind was strongest, and stood there with her narrow head up and her nostrils wide and her wings half open, and the wind pulled at them, and she let it.
+
+Something in the sky moved against the wind.
+
+Kesh saw it because it moved wrong. The gray shapes all slid one way, slowly, together. This was small and dark and it went the other way, and it was turning in a long slow circle high over the slope.
+
+As she watched, the circle tightened. It came lower. She could see that it had wings, long and narrow and bent at the joint, and that the tips of them were spread like fingers.
+
+It folded them.
+
+It dropped out of the sky straight at Wisp, so fast that Kesh lost it, and found it again, and it was halfway down and getting bigger.
+
+From down the slope came two short hard coughs, very fast, almost silent.
+
+*Danger, above.*
+
+All three of them went flat. Wisp went flat on the very edge of the slope with her wings jammed tight against her body, and the dark thing came down over her with a sound like tearing hide and its legs out and its talons open, long and curved and yellow, and they closed on the air a hand's width above her back.
+
+It flared its wings and beat once, hard, and the wind of it threw grit in Kesh's eyes. Then it was rising again, screaming, a high harsh scream that went on and on as it climbed back into the gray.
+
+Mother was on the slope below them with her neck up and her jaws open and the orange glow in her throat. She watched the dark thing climb until it was a speck. Then she closed her jaws and looked at Wisp, and Wisp crept back from the edge on her belly, and did not go near it again.
+
+---
+
+Mother was a little way down the slope.
+
+She was not looking at the sky. She was standing with her head low and her crest up, and she was looking down into the bowl of land.
+
+Kesh followed her look.
+
+Far down, near the bottom of the slope, where the green began, there was a smudge on the air. It was gray. It rose in a thin line from the ground and leaned with the wind and thinned and was gone. Under it, very small, there was a point of light. It was yellow. It flickered.
+
+It was fire. Kesh had never seen fire outside a throat. This fire was on the ground, and it was small, and it did not go out.
+
+Around it, there were shapes. Small ones. They were too far away for Kesh to see clearly, but they moved. They stood up and moved around the fire on two legs, upright, the way nothing she had ever seen moved. One of them lifted something over its head and brought it down. A moment later, the sound came up the slope on the wind.
 
 Knock.
 
-Kesh's whole body jerked in the gap. She caught herself.
+Mother made a sound. It was very low, and it went on for a long time, and Kesh had never heard it before.
 
-The herd broke. They went all at once, the whole knot of them, away from the sound and the lights, toward the only way out of the gallery, the near opening that led to the fork.
-
-They went in a rush of gray backs and grunting, and the floor shook, and the growth flared green under their feet, and then they were gone into the dark and the sound of them faded.
-
-The shapes made a great many sounds at each other, fast and loud.
-
-The big one went on hitting the wall. Knock. Knock. Knock. It was driving a piece of iron into the rock, a long spike, and when it was done, the two heavy ones came and tied a rope to it, and pulled on the rope, and made sounds that were short and pleased.
-
-The small one did not watch them. The small one had turned away from the stair and was walking along the edge of the gallery with its light held up, looking at the rubble.
-
-It was coming toward the rocks where Kesh lay.
+She would hear it again. She would make it herself, many times, over three thousand years. It was the sound a dragon makes in its chest when it looks at something it does not understand and cannot yet kill.
 
 ---
 
-Kesh flattened.
+They went down in the dim time, and Mother did not shove them or bite them for following. She went first, and they went after her, down the long stair of rock into the dark, and the gray light went away behind them, and the seams came back, orange and warm.
 
-She pressed her belly to the stone so hard that it hurt the stripes on her chest. She drew her head back into the gap, a little, then a little more, until only her eyes were at the edge. The rocks pressed on her shoulders. Her heart was going so fast and so hard that she could feel it in her teeth.
+She lay down in the nest and did not sleep.
 
-The small one came along the rubble. It held the light high. The yellow glow slid over the rocks, one after another, and threw their shadows long behind them, and the shadows swung as the light swung.
+Kesh did not sleep either. She lay against Mother's chest and listened to the slow beat, and the slow beat was faster than it should have been.
 
-It stopped three lengths away.
+Late in the dim time, Kesh went back to the gallery.
 
-It was looking at something on the ground. Kesh could not see what. It bent down. It reached out a bare forelimb and touched the floor between two rocks, and lifted the forelimb to its small flat face, and held it there, close, the way Mother held her snout close to a mark.
+Something pulled her. She went along the edge of the dark gallery, past the sleeping herd, to the far end, and lay down in the rubble near the mouth of the far passage, where the gray light should be.
 
-It was smelling Kesh's blood. The blood from her chest stripes, that had dripped on the floor as she crawled into the gap.
+The gray light was gone. The sky was dark now, up there. The passage was black.
 
-It stood up.
+Then, high up the passage, on the wet wall, a light moved.
 
-It turned toward the gap.
+It was yellow. It was small. It flickered, the way the fire on the ground had flickered. It slid along the wall, and stopped, and slid again.
 
-It lifted the light.
-
-The yellow glow came into the gap all at once, onto Kesh's face, and she was blind. Her eyes, used to the dark, filled with yellow, and she could see nothing beyond it, nothing at all. But she could hear. And she heard the small one's breath go in, sharp, and stop.
-
-Then her eyes cleared enough, and she saw its face.
-
-It was a small face, flat and pale, with a little nose and a mouth that had come open. It had two eyes, set forward, side by side, like Mother's when Mother looked straight at something. They were dark. They were wide.
-
-They were looking straight into hers.
-
-Neither of them moved.
-
-Kesh could have reached it. It was three lengths away. She could have come out of the gap in one jump, the way she had come down on the burrower. She knew where its throat was. It had a long thin neck, bare and pale, and it was right there.
-
-She did not move. She did not know why she did not. She lay in the gap with the light in her eyes, and the small one stood with the light in its forelimb, and they looked at each other, and the gallery was very quiet.
-
-Behind the small one, far back by the stair, the big one made a sound. A question.
-
-The small one did not answer.
-
-From the dark behind Kesh, from the near end of the gallery where the herd had fled, came the sound of claws on stone. Fast. Heavy. Skipping a little on one side, the way a short leg skips.
-
-Rook had followed her.
-
-He came out of the dark at a run, low, with his crest up and his jaws open and the faint orange glow in his throat, and he went straight past Kesh's gap and straight at the small one with the light.
+It was coming down.

@@ -60,13 +60,13 @@ Ilse had read every one. She had copied the maps out of nineteen of them by hand
 
 This one was different. Its leather had gone soft and brown as a glove. Its pages were rag paper that had been wet and dried and wet again, and the ink on them had faded to the color of tea.
 
-She did not open it to the first page. She knew what the first page said. She opened it to the middle, where a girl of sixteen had drawn a young dragon in charcoal, from memory, three thousand and eighty-four years ago.
+She did not open it to the first page. She knew what the first page said. She opened it to the middle, where a girl of sixteen had drawn a young dragon in charcoal, from memory, three thousand and ninety-nine years ago.
 
 The drawing was bad. The girl had not known how to draw a wing, so she had drawn it folded, and she had not known how big to make the head, so she had made it too big.
 
 But she had drawn the crest with care. It ran from the brow back over the skull in a dark ridge, and near the front of it there was a notch, a small V cut out of the edge, as if something had bitten it when it was soft.
 
-Under the drawing, in the girl's square hand: *The one with the notch. She watched.*
+Under the drawing, in the girl's square hand: *The one with the notch did not move.*
 
 "You'll ruin your eyes," Corran said.
 

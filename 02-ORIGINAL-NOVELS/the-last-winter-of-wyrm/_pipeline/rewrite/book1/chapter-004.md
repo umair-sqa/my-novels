@@ -16,11 +16,11 @@ She had been at the edge since she hatched. She was too small to push in, and to
 
 Her narrow body shook in long hard shudders that started at the tip of her tail and ran all the way up her spine and set her teeth clicking. Her eyes were open. They were fixed on the middle of the bowl, on Rook and Kesh, and they did not blink.
 
-Kesh looked at her across the grit.
+Kesh looked at her across the grit. Then Rook stretched in his sleep and shoved, and his hind feet caught Kesh in the belly and pushed her off the warm stone, and she slid down the slope and lay where she landed, on the cooling grit, a body length from the shaking thing at the edge.
 
 The shudders went on. Between them, Wisp's breath came short and fast, whistling a little, the way it had when Mother first licked her. Her heart, when Kesh reached for it, was thinner than before. Farther down the well.
 
-Kesh got up.
+Kesh got up. If she pushed the shaking thing up the slope, there would be two of them against Rook.
 
 ---
 
@@ -42,7 +42,7 @@ He shoved Wisp away with his snout.
 
 She slid back down the slope a body length and lay there.
 
-Kesh went after her. She shoved her back up. Rook shoved her away again, harder, and this time he followed through with his jaws open, and Kesh got between them, and his teeth closed on the edge of Kesh's wing.
+Kesh went after her. She shoved her back up. Rook shoved her away again, harder, and this time he followed through with his jaws open, and Kesh got between them, and his teeth closed on the edge of Kesh's left wing.
 
 It hurt more than the crest had. The membrane was thin as the skin of water and full of small vessels, and his teeth went through it in two places. Kesh screamed. She did not let go of the position, though. She set her feet on the warm grit with Wisp's cold body pressed behind her legs and her torn wing half open, and she showed Rook her teeth.
 
@@ -64,7 +64,7 @@ For a moment Kesh thought the heart had gone. She pressed her jaw down and reach
 
 Wisp's head turned on the grit. Her eyes opened.
 
-She looked at Kesh for a long time from very close. Then she stretched out her neck, slowly, as if it hurt, and put the end of her fine narrow snout against Kesh's torn wing, where Rook's teeth had gone through.
+She looked at Kesh from very close. Then she stretched out her neck, slowly, as if it hurt, and put the end of her fine narrow snout against Kesh's torn wing, where Rook's teeth had gone through.
 
 She licked it.
 
@@ -82,7 +82,7 @@ The three of them stayed that way through the long dark.
 
 Wisp's shudders slowed. They did not stop. They came farther apart, a long hard shake and then a long still breath, and between them her body soaked up the warmth from the stone and from the two bodies on either side of her. Kesh lay with her chin across Wisp's narrow neck. Every time a shudder came, she felt it through her own jaw.
 
-Her torn wing throbbed. She licked it, the way Mother had licked her crest, and the throbbing eased a little, and the taste of her own blood was in her mouth.
+Her torn wing throbbed. She licked it, and the throbbing eased a little, and the taste of her own blood was in her mouth.
 
 The seams went darker than Kesh had ever seen them. The orange went to red and the red went to something close to black, and the chamber was only dim shapes and the sound of the drops.
 
@@ -114,7 +114,7 @@ Mother came back when the seams were brightening again.
 
 Kesh smelled her before she heard her. The smell came out of the middle mouth on the cold draft, and it was Mother's smell, and it was something else too: blood, fresh and strong, and a heavy musky stink of an animal Kesh had never smelled, and under that, very faint, the smell of the outside.
 
-Kesh did not know it was the outside. She only knew that it was a smell of wide places, of wind, of things that grew in light.
+It was a smell of wide places, of wind, of things that grew in light.
 
 Then Mother's claws sounded on the stone, slow and heavy, and her shape came out of the dark.
 

@@ -1,141 +1,119 @@
-# Chapter 9: The Pool Beneath the Nest
+# Chapter 9: Brannick's Camp
 
-*Cinderfall Wild Dungeon, the lower galleries. Midsummer of Highsun, CR 612.*
+*The south wet crawls of the Cinderfall Basin, above Reedwater. Highsun, CR 612, in the days Mother was gone.*
 
-Three moons after the pale thing died, Mother took them down the right-hand mouth for the first time, and the air turned to steam.
+Oskar Brannick had been a scout for the Crownspine Survey and Delvers' Company for nineteen years, and in all that time he had never once been bored, until the south crawls.
 
-It began a long way down. The passage from the nest dropped in a twisting slope, steeper than the middle one, and the floor was wet and the walls were wet and the orange seams ran thick along them, so thick that the passage glowed like the inside of a throat.
+He sat on an upturned bucket at the mouth of the third crawl with his boots off and his feet in the warm water, and he wrote in his book by the last of the light.
 
-With every step the air grew warmer and heavier. It pressed on Kesh's face. It beaded on her scales and ran down her neck in drops.
+*Day eleven. Crawl three. Water level same. Temperature of outflow same, hot as a bath. Breath of the mountain at intervals, warm, smells of iron. No passage above the waterline more than two spans. No way in for a man without drowning.*
 
-Mother went first. Her hurt forefoot had healed into a thick ridge of pale scar, and she walked on it without limping now, slow and sure, her head low and her nostrils working at every turn of the passage.
+He looked at the line for a while. Then he added: *Bored.*
 
-Rook went second. He limped.
+The mule, tethered to a stunted alder behind the tent, stamped and blew. She had been doing that all afternoon. Brannick turned his head and looked at her. She was a good mule, a gray molly called Tansy, eleven years old and as steady as a church, and she was standing with her ears flat back and her eyes rolling white at the rims.
 
-The pale thing's teeth had gone deep into his hind leg, and the leg had healed, but it had healed short. When he walked, the hip on that side dipped, and his tail swung wide to balance it. He did not seem to notice.
+"Flies," Brannick told her.
 
-He went down the slope with his head high and his crest half up, as if he were leading the way, and twice he tried to push past Mother in the narrow places, and twice she stopped dead and let him walk into her hip.
-
-Kesh went third. Wisp went last, close on Kesh's tail.
-
-They were all bigger now. Kesh could feel it in the way the passage fit her. In the crack, three moons ago, she had barely squeezed through a gap wider than her body. Now her shoulders brushed the walls on both sides where the passage narrowed, and the folded points of her wings scraped the rock above.
-
-She was heavier. Her claws had thickened. Her teeth had stopped aching, mostly, and come in long and sharp, and she had bitten Rook with them twice since the last full feed and drawn blood both times.
-
-The passage turned once more, and opened, and the steam rolled out at them like breath.
+Tansy stamped again.
 
 ---
 
-The pool lay in a cave shaped like a cupped hand.
+The crawls lay along the foot of the cliffs at the south edge of the basin, where the mountain came down to the Reedwater marshes. There were seven of them, low black mouths in the rock with warm water pouring out of each one, and the water ran down into the reeds in steaming channels and made the marsh around them green all year.
 
-It was wide, wider than the nest chamber, and the roof came down low over it in a smooth curve that dripped. The water filled most of the floor. It was dark, and it was still, and it steamed.
+The Reedwater folk fished there in winter, when the rest of the marsh was frozen, because the fish crowded into the warm water and you could take them with your hands.
 
-The steam rose off it in slow white curls and gathered under the roof and drifted, and through it the orange seams glowed from the walls and from under the water, too, so that the whole pool shone from beneath with a deep red light.
+They did not fish there in Highsun. Brannick had asked why.
 
-Around the edges, the rock had been worn into ledges and shallow shelves, slick with pale growths. Something moved on one of them. A small dark shape, many-legged, that scuttled sideways off the rock and into the water with a tiny splash.
+The old woman who sold him eggs had looked at him for a long time, the way old women in the hill villages always looked at Company men, as if they were measuring them for the hole.
 
-Mother walked to the edge of the pool and lay down.
+"The crawls are for winter," she said.
 
-She did not drink. She did not go in. She put her chin on her forelimbs at the very lip of the water and lay there, as she had lain watching the brown animal, with her eyes half shut.
+"What happens in summer?"
 
-The young looked at her. They looked at the water. The steam drifted between them.
+"Things come out."
 
-Rook went in first.
+He had laughed. She had not.
 
-He went in the way he went into everything, all at once. He walked straight off the edge with his chest out and fell into the pool with a crash that threw water across the cave. He came up spluttering, eyes squeezed shut, legs churning, and went under again. He came up again.
+He was not laughing now. His hands were steady enough. He had been nineteen years in the Company, and he had been bitten by a cave adder in the Stonewake deeps and lost two fingers to frost on the Crownspine and once spent three days in a collapsed gallery with a dead man and a jar of pickled onions.
 
-He found that if he kept his legs moving and held his wings tight he stayed on top, more or less, and he paddled in a wobbling circle with his head stretched up out of the water and his short leg kicking behind him a little weaker than the rest.
+He did not frighten easily. But eleven days at the crawls had left him with a feeling he did not like, a prickling between the shoulders, as if somebody were standing just behind him in the reeds.
 
-Kesh put one foot in.
+And the tracks.
 
-The water was warm. It was warmer than the grit of the nest at its brightest. It closed around her foot, heavy and soft, and the warmth soaked up through her leg and into her chest. She put in a second foot, then her hind feet, then she was in up to her shoulders on a shelf of rock just under the surface, and the warmth closed over her back.
+He had found the first of them on the fourth day. A print in the soft mud at the mouth of crawl five, half washed out by the outflow. It was the size of a cart wheel. It had four toes, long ones, and the marks of claws at the ends of them that had gone into the mud as deep as his forearm.
 
-She let out a long, slow breath. Her eyes half shut. Her body went loose all along its length.
+He had measured it. He had drawn it. He had sat back on his heels and looked at the drawing for a long time and then gone back to camp and loaded the crossbow, and he had kept it loaded since.
 
-Across the pool, Rook had found his own shelf and was lying on it with only his nostrils and his eyes above the water.
+He had not seen anything. Nothing had come out. But every few days there was a new print at one crawl mouth or another, always at the waterline, always pointing in.
 
-Wisp did not go in.
+Whatever it was, it went in and out through water a man could not breathe in.
 
----
+That morning, he had gone into crawl five as far as the water let him.
 
-Wisp stayed on the ledge where the small dark many-legged thing had been. She lay with her narrow head over the edge and her nose almost touching the water, and she looked.
+He went in on his belly with the lamp held up in one fist and the crossbow strapped to his back, through warm water to his chin, with the rock of the ceiling scraping his scalp.
 
-She looked for a long time. The steam curled around her. Her eyes followed something that Kesh could not see.
+Forty feet in, the roof came down to meet the water and there was nowhere left to go. He lay there with his chin up and his lamp hissing and looked at the rock where it went under.
 
-Then she put her snout into the water, very slowly, as far as her eyes, and held it there. Bubbles rose. Her head swung a little to the side.
+There were marks on it. Long pale scrapes, gouged across the stone at the waterline, three and three, as if something had dragged its claws along it, deliberately, back and forth. The water around them smelled. It was a hot, sharp, rank smell, strong as a tomcat's, and it stung his eyes.
 
-She pulled it out, and there was a small dark thing in her teeth, its many legs waving. She crunched it. It cracked like eggshell. She swallowed it, and put her snout back into the water, and pulled out another.
+He knew that smell. Every hunter in the Crownspine knew some version of it. It was a boundary. It was something saying *mine*.
 
-Kesh slid off her shelf and swam to the ledge. She did not swim well. She swam the way Rook did, churning, with her head stretched up and the water slapping her chin, and when she reached the ledge she held on to it with her forefeet and looked where Wisp was looking.
+On the way out, something floated past him in the dark water, bumping against his shoulder. He held the lamp to it. It was the back half of a cave boar, the hide torn open, the hind legs gone at the hip, the meat cleaned out of it down to the spine. The bite marks along the ribs were wider than his two hands laid side by side.
 
-Under the water, along the face of the ledge, the rock was covered with small dark shapes. They clung there in clusters. Their legs moved slowly in the warm water, and their shells caught the red light from below.
+He had come out of the crawl very fast, and sat in the sun for a long time, and then he had written in his book: *Something big uses the south crawls. It has been hunting the boar on the other side. It is not finding enough. Tomorrow I go to the Reedwater headman and tell him to keep his children out of the marsh.*
 
-Kesh put her face in.
-
-The warmth closed over her eyes. Everything went red and blurred. She could see the clusters as dark smears, and she snapped at one, and caught rock, and her teeth jarred all the way back to her skull.
-
-She pulled out, gasping. She put her face in again and this time she did it slowly, the way Wisp had, opening her jaws a little at a time and closing them on the smear she wanted.
-
-It came away in her mouth. It cracked between her teeth. It tasted of salt and stone and something sweet underneath, and she swallowed it and went back for another.
-
-They ate until the ledge was bare. Then they found another ledge.
+Then he had added, because he was honest: *And tomorrow I go home.*
 
 ---
 
-Kesh caught her first fish on the third visit.
+The light went. The marsh turned blue, then gray, then black, and the frogs started up in the reeds, thousands of them, a sound like a mill wheel turning. Brannick lit the lamp and built up the fire and put the ham on a stick over it, because he had been saving it, and because it was the eleventh night, and because he was bored.
 
-By then they had come down to the pool many times. Mother brought them every few sleeps, when the seams were dim and the nest was cool, and they spent the dim times lying in the warm shallows with their eyes half shut and their bellies full of crunching things.
+The fat dripped and spat in the coals. The smell of it went up into the warm wet air and out across the marsh.
 
-Even Wisp went in now. She never went deeper than her shoulders. She stayed on the shelves near the edge, close to the clusters, and she always came out first.
+Tansy screamed.
 
-The fish were deeper.
+Brannick was on his feet with the crossbow in his hands before he knew he had moved. The mule was rearing against the tether, screaming, a terrible high bray that went on and on. The alder bent. The rope sang.
 
-Kesh had seen them on the second visit, long pale shapes sliding through the red light far below the shelves, too deep to reach. They were blind, like the one Mother had once brought to the nest. They swam slowly, close to the bottom, and they turned in wide easy curves when they met the rock.
+The frogs had stopped.
 
-On the third visit, one of them came up.
+All of them, all at once, the whole marsh. Brannick stood in the firelight with the crossbow at his shoulder and listened to the silence, and the silence was enormous. He could hear the water running out of the crawl behind him. He could hear the fat dripping on the coals. He could hear his own heart.
 
-Kesh was lying on a shelf near the deep end with only her head above water. She saw it rise. It came up out of the red glow in a slow spiral, nosing along the face of the rock, and it came up the face of her shelf, and its blunt pale head nosed along the rock a length below her forefeet.
+He could hear something else.
 
-She did not move.
+It was in the water. It was in the outflow channel from crawl three, the one he had his feet in an hour ago, just beyond the edge of the firelight. It was a slow, heavy sound, a long sliding pour, like a great weight of water running off something.
 
-She held still the way she had held still against the wall after the brown animal, the way Mother held still at the edge of the pool. The fish nosed closer. It was as long as her tail. It was nosing at the clusters on the face of her shelf. She could see the gills working behind its head.
+Brannick turned toward it. He turned slowly. The lamp was on the bucket behind him and its light lay on the water of the channel in a yellow smear, and the smear was moving. Ripples were running through it. They were running toward him.
 
-She dropped.
+Out of the black water at the edge of the light, a head rose.
 
-She went down off the shelf head first with her jaws open, and the water closed over her and filled her nose and her ears, and everything went red and roaring. Her jaws hit something slick. She closed them.
+It was long, longer than a man, and it was dark, and the water ran off it in sheets and steamed. The firelight slid over the plates along its brow. Its nostrils opened, slowly, and Brannick felt the air move toward them across the fire and the ham and the bucket and his own face, and he understood that it was smelling him.
 
-The fish exploded in her mouth. It thrashed so hard that her whole head shook, and her body flipped over in the water, and she did not know which way was up. She held on. Water was going down her throat. She held on. Her legs churned at nothing. She held on.
+He understood that it had smelled the ham first.
 
-Something grabbed the back of her neck and lifted.
+Its eyes opened. They were amber. They caught the fire and held it like two coins. They looked at Tansy, screaming and rearing at the end of her rope. Then they looked at Brannick.
 
-She came up out of the water into air and steam, dangling. Mother had her by the scruff, the way she had carried the brown animal, and she set Kesh down on the ledge with a thump. Kesh coughed water. She coughed more. Then she opened her eyes.
+He would never know how long he stood there. It was long enough that the head rose higher out of the water, and a neck came after it, as thick as an oak, and then shoulders, and the shape of folded wings along a back, black against the blacker marsh.
 
-The fish was still in her jaws. Its tail beat once against the rock and stopped.
+It was long enough that he saw the ribs. Under the wet dark scales, the ribs stood out like the staves of a barrel. The thing was thin. It was starving.
 
-Mother looked down at her. The great amber eye was very close. Then Mother lay back down at the edge of the pool, and put her chin on her forelimbs, and half closed her eyes.
+It was long enough that he understood what he was looking at, and what the old woman had meant, and why the Reedwater folk did not fish the crawls in summer.
 
-Kesh ate the fish lying on her side on the ledge, coughing between bites.
+Brannick shot it.
 
----
+He did not decide to. His finger closed on the trigger, and the crossbow kicked against his shoulder, and the bolt went across the firelight in a dark streak. He heard it hit. It hit something hard and skipped, and the great head jerked to one side, and a line of something dark opened along the scales of the shoulder below it.
 
-It was Wisp who saw it first.
+The head came back around.
 
-They had been at the pool most of a dim time. Rook was asleep on his shelf with his nostrils just above the water. Kesh was on the ledge, drying, with her belly full of fish.
+It opened its jaws without a sound, and inside them, deep in the throat, a light was coming. It was orange. It brightened as he watched, like a coal when you blow on it, and the air in front of the jaws began to shiver with heat.
 
-Wisp was at the far end of the pool, near the dark place where the water ran out under the wall into a low tunnel, and she was looking down into the water the way she always looked.
+Brannick dropped the crossbow and ran.
 
-She stopped looking. She went still.
+He ran for the tent, which was stupid, and he knew it was stupid while he did it, and he did it anyway. Behind him, Tansy's scream went up and up and stopped.
 
-Then she backed away from the edge, one slow step at a time, until she was against the wall.
+There was a sound like a wet sack thrown on a floor. Then the heavy sliding pour of water again, and the ground shook once, and again, and again, coming up out of the channel behind him onto the bank.
 
-Kesh lifted her head.
+He reached the tent. He got one hand on the flap.
 
-The pool was still. The steam drifted. The red light glowed up through the water, steady and deep.
+The ham on its stick fell into the fire, and the fat flared up yellow and bright, and his shadow went up the side of the tent, huge.
 
-Then, at the far end, near the low tunnel, something under the water blocked the light.
-
-It was long. It was longer than the fish, much longer. It came out of the tunnel slowly, close to the bottom, and its shape was a dark line across the red glow, and along its back there were ridges, hard and square, like the plates along Mother's brow.
-
-It stopped in the middle of the pool. It hung there, under the water, below the shelf where Rook was sleeping.
-
-Its back rose a little toward the surface.
+Another shadow came up behind it.

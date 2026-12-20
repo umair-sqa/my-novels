@@ -56,17 +56,15 @@ There were two other eggs. Only one of them was whole.
 
 The thing from the broken egg was already on its feet.
 
-It was bigger than Kesh. She saw that at once, the way she would see it every day of the next eleven years. Its snout was broad and blunt, and it carried its head low, and it stood swaying on all four limbs with its wings half open for balance, glaring at her.
+It was bigger than Kesh. She saw that at once. Its snout was broad and blunt, and it carried its head low, and it stood swaying on all four limbs with its wings half open for balance, glaring at her.
 
-Its name, in the story, is Rook.
-
-Rook did not know Kesh. He knew only that something new and wet had come into the warm place, close to the warmest stone, and that it smelled like food. He lunged.
+This was Rook. He did not know Kesh. He knew only that something new and wet had come into the warm place, close to the warmest stone, and that it smelled like food. He lunged.
 
 His jaws closed on the front of her crest.
 
 It was soft still, soft as the inside of a lip, and his teeth went through it. Kesh shrieked. She threw her head sideways and felt the edge tear, and then Mother's breath came down on both of them like a falling wall of heat, and Mother made a sound.
 
-It was short. It was low. It rolled through the bowl and through the stone under it and through Kesh's ribs. Kesh would hear it ten thousand times in her life, and she would never once mistake it.
+It was short. It was low. It rolled through the bowl and through the stone under it and through Kesh's ribs.
 
 *Stop.*
 
@@ -96,7 +94,7 @@ Mother bent her head close to it and breathed. She did not break it open.
 
 The narrow snout struck again. A flake came away. Then a forefoot came through, small and thin as a twig, its claws scrabbling on the curve of the shell and finding nothing to hold.
 
-Kesh pushed herself up on shaking legs. She did not know why. She took two steps along the bowl toward the egg, and Rook looked up from his membrane and watched her go.
+Kesh pushed herself up on shaking legs. She took two steps along the bowl toward the egg, and Rook looked up from his membrane and watched her go.
 
 Mother's head swung toward her. The great eye fixed on her. Kesh stopped.
 

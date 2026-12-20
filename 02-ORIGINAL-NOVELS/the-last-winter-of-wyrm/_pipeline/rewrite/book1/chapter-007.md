@@ -4,7 +4,7 @@
 
 On the fourth bright time without Mother, Rook went out across the floor.
 
-Kesh watched him from the warm middle of the bowl. He walked to the rim and stood on it for a long time, his blunt head lifted toward the middle mouth where Mother's smell was strongest. His sides were thinner than they had been.
+Kesh watched him from the warm middle of the bowl. He walked to the rim and stood on it, his blunt head lifted toward the middle mouth where Mother's smell was strongest. His sides were thinner than they had been.
 
 All their sides were thinner. The last thing Mother had brought them was a blind cave fish, and that was four sleeps ago, and there was nothing left of it but a smear on the grit that they had licked until it shone.
 
@@ -77,7 +77,7 @@ Rook went toward the water.
 
 Kesh caught his tail in her teeth. He spun and snapped at her, and she let go, and they stood face to face in the dim orange light with their crests half up.
 
-She did not know why she had stopped him. She only knew that the water smell was strong and the Mother smell was weak, and that Mother had not come back.
+She only knew that the water smell was strong and the Mother smell was weak, and that Mother had not come back.
 
 Somewhere behind them, back up the passage the way they had come, a small sound carried down through the rock. It was thin and high and far away.
 
@@ -105,7 +105,7 @@ Wisp was not in the bowl.
 
 Kesh's eyes found her and lost her and found her again. She was against the wall to the left of the nest, pressed flat in the shadow where the orange light did not reach, and she was so still that she might have been a stone. Her narrow head was turned toward the pale thing. Her eyes were very wide.
 
-Beside her, in the wall, there was a crack.
+Beside her, in the wall two lengths to the left of the nest's rim, there was a crack.
 
 Kesh had never noticed it. It was a dark seam in the rock, low down, no higher than Mother's knee and barely as wide as Rook's body. Wisp lay right beside it. Her flank was half inside it. She had found it, the way she found things, by looking.
 
@@ -141,4 +141,4 @@ He was too big. He could not get in.
 
 Behind him, the pale thing's claws tapped closer.
 
-Kesh bit Rook on the snout and pulled.
+Kesh lunged past his face and caught the loose skin at the back of his neck in her teeth, the way Mother carried them, and pulled.
