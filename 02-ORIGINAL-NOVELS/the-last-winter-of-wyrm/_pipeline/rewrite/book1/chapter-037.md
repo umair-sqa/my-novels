@@ -184,7 +184,7 @@ Mother lifted her head.
 
 Wisp came down and lay beside Mother. Her eyes stayed on the opening.
 
-Kesh closed hers. The cold air moved over her face, smelling of rain and wind and grass, of the slope in the snow before the fire, when the stones were white and the wolves were singing on the ridge.
+Kesh closed hers. The cold air moved over her face, smelling of rain and wind and grass, of the slope in the snow before the fire, when the stones were white and the gray animals were howling on the ridge.
 
 She slept.
 
