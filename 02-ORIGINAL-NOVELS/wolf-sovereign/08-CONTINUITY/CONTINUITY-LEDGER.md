@@ -1,8 +1,13 @@
-# Continuity Ledger — Wolf Sovereign
+# Continuity Ledger: Wolf Sovereign
 
-Track facts established in drafted chapters here. Source open questions and rank tables were migrated as starting references.
+Track facts established in drafted chapters here.
 
-## Character-state continuity — active manuscript
+## World canon (2026-12-20)
+Governing world canon is Umair's completed worldbuilding of Dec 20, 2026, recorded in `02-STORY-BOOK.md` and `03-WORLD-AND-SETTING.md`. Rank is shown by eye glow: Civilian Red, Warrior Orange, Alpha Yellow, Lord Green, King Blue, Emperor Indigo, World Wolf Violet. There is currently no World Wolf. The power table in the story book is the rank reference.
+
+The manuscript facts below describe the six chapters currently in `07-CHAPTERS/`. Those chapter files were not changed. How that manuscript relates to the Dec 20 worldbuilding is open (see OPEN-THREADS G-7).
+
+## Character-state continuity: active manuscript
 
 ### Moss — CONFIRMED DEAD
 - **Chapter 5, final river sequence:** after Ash pulls Moss from the river and attempts to warm her, her shaking stops; Ash waits for her to breathe, detects the changed smell previously associated with the dead sick cub, then observes her dull, flat eyes and hard nose. The narration explicitly states that she is dead.
@@ -24,7 +29,7 @@ Track facts established in drafted chapters here. Source open questions and rank
 - Future scenes should preserve impaired function unless the manuscript depicts a recovery process.
 
 ## Rank / capability references
-See [03-WORLD-AND-SETTING.md](../03-WORLD-AND-SETTING.md) and archived `worldbuilding/wolfgod/rank_*.md`.
+See the power table in [02-STORY-BOOK.md](../02-STORY-BOOK.md) and [03-WORLD-AND-SETTING.md](../03-WORLD-AND-SETTING.md). Archived `worldbuilding/wolfgod/rank_*.md` files belong to the superseded restart.
 
 ## Open mysteries
 See [OPEN-THREADS.md](OPEN-THREADS.md).

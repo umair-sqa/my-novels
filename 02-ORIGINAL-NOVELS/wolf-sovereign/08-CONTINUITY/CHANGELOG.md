@@ -1,3 +1,14 @@
+## 2026-12-20: Completed worldbuilding recorded as CANON
+
+- Source: Umair's completed worldbuilding for *The Ascension of the Wolf Sovereign*, provided by the author on Dec 20, 2026. Treated as approved CANON.
+- Updated live project docs: `README.md`, `01-NOVEL-BRIEF.md`, `02-STORY-BOOK.md`, `03-WORLD-AND-SETTING.md`, `04-CHARACTERS.md`, `05-STORY-STRUCTURE.md`, `06-FULL-OUTLINE.md` (superseded banner only), `08-CONTINUITY/README.md`, `CHANGELOG.md`, `CONTINUITY-LEDGER.md`, `OPEN-THREADS.md`, `TIMELINE.md`, and `09-RESEARCH/README.md`.
+- Recorded the full power table exactly: Civilian Red ~2×; Warrior Orange ~5–7×; Alpha Yellow ~40–80× normal human (8–12× Warrior); Lord Green ~4–8× strong Alpha; King Blue significantly above Lords; Emperor Indigo near-mythical; World Wolf Violet singular apex, not yet existent, achieved by the MC at the story's end.
+- Recorded geography, politics, scale, settlements, society, training, conflicts, and culture notes from the same source, including 7 continents, 3 empires, 21 imperial kingdoms, and approximately 48,000 cities.
+- Superseded the Oct 2026 restart worldbuilding in the live docs: life levels 1–9, Sovereign ranks, seven aura types, quadruped wolf body plan, one home world with three regions, Warden-Sovereign, Moon-Walker, and Draft 0.3 outline as binding plan.
+- Retired the Oct 2026 open-questions register as governing questions. Logged remaining gaps G-1 through G-7, including unnamed places, unnamed MC, and manuscript continuity.
+- Did not edit `07-CHAPTERS/`, `10-ARCHIVE/`, or any other project folder.
+- No chapter prose changed. No new outline approved.
+
 ## 2026-12-09 — REV-35 current-main rewrite Chapter 6 production reconciliation
 
 - Added `10-ARCHIVE/pipeline/rewrite/reviews/REV-35_current-main-rewrite-ch06-production-reconciliation.md` (report commit `e5bafc8f13d5f1ab40f4842ec34e6d5aa6fd6a42`).

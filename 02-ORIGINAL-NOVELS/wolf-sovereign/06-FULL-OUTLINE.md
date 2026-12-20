@@ -1,4 +1,8 @@
-# Full Outline — Wolf Sovereign (Book 1)
+# Full Outline: Wolf Sovereign (Book 1)
+
+**SUPERSEDED · 2026-12-20.** Umair's completed worldbuilding of Dec 20, 2026 is governing CANON. Draft 0.3 below is historical planning for the Oct 2026 restart (life levels, Sovereign ranks, aura, quadruped wolves, home-world pack climb). It is not binding. A new outline has not been approved. Do not draft from this file.
+
+The historical draft follows unchanged.
 
 # The Ascension of the Wolf Sovereign (restart; formerly *The Wolf God*): Book 1 planning outline (DRAFT)
 Draft 0.3 · 2026-10-31 · v2 passed the World Builder check (sha256 d1b13f23…faa8c); this draft applies story book v0.7 terms (D-15–D-22 approvals, CHANGELOG v0.7, idea_log.md:65, :71–73) · **Not approved as a whole. Nothing here is binding unless tagged CANON.**

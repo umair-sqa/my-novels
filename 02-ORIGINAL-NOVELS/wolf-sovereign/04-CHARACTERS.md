@@ -1,68 +1,40 @@
-# Characters — Wolf Sovereign
-
-Primary character detail in the source pack is distributed across the story book (species template, factions) and chapter plans. Extracted anchors:
+# Characters: Wolf Sovereign
 
 ## POV
-Book 1 uses a single POV (drafting rule from restart/postmortem guidance). See story bible and rules sheet.
+A single-POV drafting rule was recorded for the Oct 2026 restart. The Dec 20, 2026 worldbuilding does not restate POV. Until Umair changes it, treat one POV as DIRECTION from that restart.
 
-## Species and cast
-See story bible §5 Species template and §8 Factions. Do not invent named cast beyond author-approved or already-drafted chapter text.
+## People of this world (CANON)
+Every human can transform into a wolf (human, hybrid, and full wolf forms). Eye glow color indicates rank and power level. Pack-based social units sit under Alphas. Hierarchy mixes personal power and political recognition.
+
+There is currently no World Wolf (Violet). The MC achieves this at the end of the story.
+
+The completed worldbuilding does not name the MC or any other cast member.
+
+## Rank roles (CANON)
+| Rank | Eye Glow | Typical Role |
+|------|----------|--------------|
+| Civilian | Red | Ordinary people |
+| Warrior | Orange | Soldiers, hunters, guards |
+| Alpha | Yellow | Pack leaders, elite fighters (specializations: strength, speed, senses, etc.) |
+| Lord | Green | City Lords, high commanders, regional governors |
+| King | Blue | Rulers of kingdoms |
+| Emperor | Indigo | Rulers of the three empires |
+| World Wolf | Violet | Achieved by MC at story's end |
+
+Full relative-power figures are in the story book power table.
+
+## Political offices (CANON)
+- Indigo Emperors rule the three empires.
+- Blue Kings rule kingdoms. Imperial kingdoms number 21. Rogue Kings (Blue) are numerous on the 4 non-imperial continents.
+- City Lords (mostly Green, some strong Yellow) are appointed by Kings or Emperors to govern cities.
+- Yellow Alphas may form Alpha Alliances. Blue Kings, especially Rogue Kings, may form King Alliances.
+
+## Cast records
+Do not invent named cast. Names, origins, and relationships stay open until Umair supplies them or a later approved manuscript establishes them.
+
+The Oct 2026 outline cast (Ash, Sedge, Burr, Old Brand, Thorn, Grandmother Lichen, Wren, Hale, the Warden-Sovereign, and the Order and Chaos envoys) belongs to the superseded restart. Those names are not canon under the Dec 20, 2026 worldbuilding.
 
 ## Full references
 - [02-STORY-BOOK.md](02-STORY-BOOK.md)
 - [03-WORLD-AND-SETTING.md](03-WORLD-AND-SETTING.md)
-- Chapter plans under `10-ARCHIVE/worldbuilding/`
-
-
----
-
-## 5. Species template
-Use one copy per species. Fields marked * are needed before Ch1.
-
-```
-Species name*:
-Home planet*:
-Origin (evolved / created by a Sovereign / migrated):
-Typical birth level* (CANON: must be 1–3 [IL:L13]):
-Typical ceiling / tendencies (soft, not a cap):
-Aura affinity at L4 (from the 7 canon types [IL:L38–44]):
-Body plan & senses*:
-Society / pack structure*:
-Relationship to local Sovereigns:
-Lifespan & how levelling changes it:
-Naming conventions*:
-Taboos, myths, how they explain levels:
-Book(s) featured / status:
-```
-
-### 5.1 Wolf (draft, all PROPOSAL except where noted)
-- Species name: wolves (working name; native name TBD)
-- Home planet: book 1 home world (§4.2)
-- Origin: TBD
-- Birth level: 1–3 (CANON constraint [IL:L13]); most wolves are born at L1 (PROPOSAL)
-- Tendencies: most wolves stall around L3–4; a Level 4 aura is a pack-status event
-- Aura affinity: Physical and Soul common; others rare
-- Body plan: owned by OQ-08 (PENDING UMAIR; placeholder: quadruped with a humanoid form gained at L4), and depends on D-1. The old book used a *humanoid* wolf [PM §1]. Since this is a restart, that isn't binding
-- Society: packs ruled by the highest-level wolf (draft)
-- Status: Book 1 lead species
-
----
-
-
----
-
-## 8. Factions (PROPOSAL)
-CANON anchors: each universe has representatives of Order & Chaos [IL:L24]; Order Sovereigns and Chaos Sovereigns channel those powers [IL:L25–26]; Representative Sovereigns represent something at some scale [IL:L27]; Unbound Sovereigns are free [IL:L28].
-
-| Faction | Status | Draft |
-|---|---|---|
-| The universe's Order and Chaos representatives | CANON existence [IL:L24]; personalities PROPOSAL | Off-page in book 1. Felt only as distant law. |
-| Order adherents (L7+ who chose Order, and their followers) | PROPOSAL | Recruit at L7. Offer stability, protection, a place in hierarchy. |
-| Chaos adherents | PROPOSAL | Recruit at L7. Offer freedom to change, break limits, and raw power. |
-| The local Representative Sovereign of the home world (e.g. "Sovereign of the hunt" or "of the moon") | PROPOSAL | Nearest Sovereign: the **Warden-Sovereign** (D-20 A); rank Planetary (D-19, approved v0.7), planet-bound [IL:L16]. Keeps the wolves in their place. |
-| The MC's birth pack | PROPOSAL | Pack ruled by its highest-level wolf (§5.1). |
-| Rival pack / rival wolf | PROPOSAL (OQ-09 c) | Near-term antagonist. |
-| Unbound Sovereigns | CANON existence [IL:L28]; presence in book 1 PROPOSAL | Rumour only; the MC's possible future. |
-| Non-wolf species on the home world | PROPOSAL, see D-8 | Prey, rivals or trading partners. |
-
-**Decision needed (D-6, the local Sovereign's stance):** A. hostile suppressor of climbers (clear villain; risks flat antagonist); B. indifferent ruler who reacts only once the MC nears L7 (slow-burn; less early conflict); C. patron who wants the MC as a servant (moral tension; the betrayal beat is familiar).
+- Historical character notes under `10-ARCHIVE/worldbuilding/`
