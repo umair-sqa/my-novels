@@ -22,9 +22,9 @@ Nine got the most, because Nine was the eye. Twelve Purples. Six of Akane's Reds
 
 Daisuke had heard of Haruka long before he met her.
 
-Everyone had. She was the woman they had found in the lowest cells under the Count's house, in the spring of year sixteen, when the north lane was cleaned out. Twenty years in the dark.
+Everyone had. She was the woman Naruto and Sasuke had brought up out of the lowest cells of the Well, beyond the ice, in the summer of year three. Eleven years in the dark.
 
-Root-trained before that, as a girl. An Uchiha, one of the last of the old blood, with a Sharingan that had burned itself half out in the cells. She saw shapes and light with her left eye. With her right, nothing at all.
+Root-trained before that, as a girl. An Uchiha, one of the last of the old blood, with a Sharingan that had burned itself half out in the cells. She saw shapes and light with her right eye. The left was milky and saw nothing at all.
 
 She had taught the Reds to fight blind.
 
@@ -42,9 +42,9 @@ The question surprised him as much as her. He had been on the late watch at the 
 
 "How do you know where they are? In the dark?"
 
-She had turned her scarred face toward him. Her left eye found him, more or less. The right stayed fixed on nothing.
+She had turned her scarred face toward him. Her right eye found him, more or less. The milky left stayed fixed on nothing.
 
-"I don't," she said. "I know where I am. I know how long a sound takes to come back off a wall. I know how many steps a body takes to cross a room, if it's a body that walks." She paused. "Twenty years in a cell, boy. Six paces by four. You learn to count, or you stop being anybody."
+"I don't," she said. "I know where I am. I know how long a sound takes to come back off a wall. I know how many steps a body takes to cross a room, if it's a body that walks." She paused. "Eleven years in a cell, boy. Six paces by four. You learn to count, or you stop being anybody."
 
 "And them? Things that don't walk?"
 
