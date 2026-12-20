@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "projectId": "new-wolf-world",
+  "title": "Untitled (working name: new-wolf-world)",
+  "type": "original",
+  "status": "worldbuilding",
+  "genre": "TBD",
+  "storage": {
+    "path": "02-ORIGINAL-NOVELS/new-wolf-world",
+    "chapterDirectory": "07-CHAPTERS"
+  },
+  "legacy": {
+    "folderSlug": "new-wolf-world",
+    "storagePath": "new-wolf-world",
+    "stateKey": "new-wolf-world",
+    "compatibility": "read-alias"
+  },
+  "universes": [],
+  "canonGovernance": {
+    "franchiseSource": "shared-universe-library",
+    "projectOverridesPath": null,
+    "projectOriginals": "project-owned",
+    "proposalsRequireAuthorPromotion": true,
+    "automaticUniverseUpgrade": false
+  }
+}
