@@ -19,7 +19,7 @@ Defaults used here (Umair's to change):
 | 573 | Gates | Lee | 10 May | Lee, Gai and Kakashi against two more of the five on the east stair. | Two stand at the trunk. |
 | 574 | Cedarfall Again | Naruto | 11 May | Through the ninth bay; the tree on the hill; Tamio still counting. | Naruto puts his hand on the bark. |
 | 575 | Inside the Bark | Kurotsuchi | 11 May | Kurotsuchi leads into the roots; the settlers' voices. | She finds Tamio. |
-| 576 | Kindling | Naruto | 12 May | Naruto wakes them all; Hiruzen holds the forest; the Cedarfall tree dies. | The settlers walk out. |
+| 576 | Kindling | Naruto | 11 May | Naruto wakes them all; Hiruzen holds the forest; the Cedarfall tree dies. | The settlers walk out. |
 | 577 | Ishiki | Ishiki | 14 May | He spends what is left of himself to slow the moon tree's roots, and leaves Jigen alive. | Jigen opens his eyes. |
 | 578 | The Fruit | Shikamaru | 15 May | The fruit sets; the plan; every soldier to the moon and the land's gate halls; Naruto ties the threads again. | The last thread is tied. |
 | 579 | Hurricane Eye | Naruto | 16 May | Up the trunk; the summoned take the last two guards; Hurricane Eye. | They stand before the Harvester. |
