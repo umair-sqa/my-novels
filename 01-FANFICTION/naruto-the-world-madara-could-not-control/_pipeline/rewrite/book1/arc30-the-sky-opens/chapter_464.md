@@ -192,7 +192,7 @@ Sasuke raised his head.
 
 "Inside him," he said.
 
-"Inside him." Ishiki's white eyes did not blink. "Kill him, and they come out."
+"Inside him." Ishiki's brown eyes held steady. "Kill him, and they come out."
 
 Across the Hall, Natsu was writing. He wrote slowly, one line at a time, in his steady hand, going down the column. *Greenreach. Cut off, 18 Dec. Ironfall. Cut off, 18 Dec. Saltglass. Cut off, 18 Dec.* Behind him, a mother with a list in her hand stood reading over his shoulder, and her face did not change, and she did not move away.
 

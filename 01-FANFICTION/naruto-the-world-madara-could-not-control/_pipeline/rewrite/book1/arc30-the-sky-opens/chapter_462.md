@@ -52,7 +52,7 @@ Sasuke came through it fast, pulling himself hand over hand along the rope, and 
 
 "I'm here to listen." Sasuke didn't look at him. He was looking at the figure. "That's what the vote said. Listen."
 
-Ishiki raised one white eyebrow. He said nothing.
+Ishiki raised one eyebrow. He said nothing.
 
 Behind Sasuke came Kaito. The bone clan's young chief was pale, his dark hair tied back, and he held onto the rope with his right hand only. His left forearm had gone ivory under the skin down to the wrist, the bone line showing faintly through like the grain of good wood.
 
@@ -66,7 +66,7 @@ Kanta put his palm against the ice.
 
 The red light in it flared. Out in the dark, the white figure's eyes opened.
 
-They were white too, like Ishiki's, with no center to them. They looked through the window and found Kanta's hand and stayed there. Then the figure spoke.
+They were pure white, with no center to them. They looked through the window and found Kanta's hand and stayed there. Then the figure spoke.
 
 Its lips stayed closed. The words came out of Kanta's mouth.
 
@@ -98,7 +98,7 @@ Shikamaru had his notebook open on the rail, held down under his thumb. "Go on."
 
 "Returned how?"
 
-Ishiki turned his white eyes on him.
+Ishiki turned his mild brown eyes on him.
 
 "The Drinkers," Ishiki said.
 
