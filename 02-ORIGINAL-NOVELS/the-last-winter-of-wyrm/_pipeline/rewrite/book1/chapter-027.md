@@ -90,7 +90,7 @@ Rook hit it from the other side.
 
 He came across the domed room in his straight blind charge with his short leg skipping and his jaws wide, and he took it by the throat.
 
-He got it high, under the jaw, in the thick rough fur, and it shook him the way he had once been shaken by the brown animal. But he held. He held with his eyes shut and his whole body flapping off the hound's neck like a rag.
+He got it high, under the jaw, in the thick rough fur, and it shook him hard from side to side. But he held. He held with his eyes shut and his whole body flapping off the hound's neck like a rag.
 
 Kesh got its foreleg.
 
