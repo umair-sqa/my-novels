@@ -1,0 +1,75 @@
+# The Last Winter of Wyrm, Book 1: The Warmth Beneath the Mountain (the rewrite)
+
+The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 chapters. These are drafts on branch `rewrite/wyrm-full-rewrite`: nothing here is promoted into the novel's chapters folder and nothing is published.
+
+## Arcs
+
+| Arc | Folder | Chapters | State |
+|---|---|---|---|
+| Prologue: The Last Winter | `arc00-the-last-winter/` | 1 | written, reviewed with Arc 1 |
+| 1. The Broken Shell | `arc01-the-broken-shell/` | 2 to 18 | written, reviewed by ChatGPT and Gemini, fixes in |
+| 2. Lamps in the Deep | `arc02-lamps-in-the-deep/` | 19 to 34 | written, reviewed by ChatGPT and Gemini, fixes in (`../reviews/arc02-review.md`) |
+| 3. The Narrowing Dungeon | `arc03-the-narrowing-dungeon/` | 35 to 49 | written (ChatGPT first drafts from 36, Claude final pass), reviewed by ChatGPT 8.2 and Gemini 6.5, fixes in (`../reviews/arc03-review.md`) |
+| 4. The Season of Thin Prey | `arc04-the-season-of-thin-prey/` | 50 to 65 | drafting (ChatGPT first drafts, Claude final pass) |
+| 5. Beyond the Mother's Range | `arc05-beyond-the-mothers-range/` | 66 to 80 | not started |
+
+## Chapters
+
+| No. | Title | POV | File |
+|---|---|---|---|
+| 1 | The Last Winter | Ilse | `arc00-the-last-winter/chapter_01.md` |
+| 2 | Under the Broken Shell | Kesh | `arc01-the-broken-shell/chapter_02.md` |
+| 3 | The Other Heartbeats | Kesh | `arc01-the-broken-shell/chapter_03.md` |
+| 4 | Warmth Is Shared | Kesh | `arc01-the-broken-shell/chapter_04.md` |
+| 5 | The First Meal | Kesh | `arc01-the-broken-shell/chapter_05.md` |
+| 6 | Live Prey | Kesh | `arc01-the-broken-shell/chapter_06.md` |
+| 7 | When the Mother Leaves | Kesh | `arc01-the-broken-shell/chapter_07.md` |
+| 8 | The Crack | Kesh | `arc01-the-broken-shell/chapter_08.md` |
+| 9 | Brannick's Camp | Brannick | `arc01-the-broken-shell/chapter_09.md` |
+| 10 | The Pool Beneath the Nest | Kesh | `arc01-the-broken-shell/chapter_10.md` |
+| 11 | Teeth at the Threshold | Kesh | `arc01-the-broken-shell/chapter_11.md` |
+| 12 | What Mother Teaches | Kesh | `arc01-the-broken-shell/chapter_12.md` |
+| 13 | The Warning Call | Kesh | `arc01-the-broken-shell/chapter_13.md` |
+| 14 | Under the Fall | Kesh | `arc01-the-broken-shell/chapter_14.md` |
+| 15 | Beyond the Warm Ring | Kesh | `arc01-the-broken-shell/chapter_15.md` |
+| 16 | The New Air | Kesh | `arc01-the-broken-shell/chapter_16.md` |
+| 17 | Lamplight | Kesh | `arc01-the-broken-shell/chapter_17.md` |
+| 18 | Three Young, One Dam | Edda | `arc01-the-broken-shell/chapter_18.md` |
+| 19 | The Slope at Dawn | Kesh | `arc02-lamps-in-the-deep/chapter_19.md` |
+| 20 | The Company Office | Edda | `arc02-lamps-in-the-deep/chapter_20.md` |
+| 21 | Two Against the Herd | Kesh | `arc02-lamps-in-the-deep/chapter_21.md` |
+| 22 | Wisp's Chimney | Kesh | `arc02-lamps-in-the-deep/chapter_22.md` |
+| 23 | Snow on the Slope | Kesh | `arc02-lamps-in-the-deep/chapter_23.md` |
+| 24 | The Wolf Ring | Kesh | `arc02-lamps-in-the-deep/chapter_24.md` |
+| 25 | Thirty Men and a Lift | Edda | `arc02-lamps-in-the-deep/chapter_25.md` |
+| 26 | The Humming Line | Kesh | `arc02-lamps-in-the-deep/chapter_26.md` |
+| 27 | The Hounds | Kesh | `arc02-lamps-in-the-deep/chapter_27.md` |
+| 28 | The Fork | Edda | `arc02-lamps-in-the-deep/chapter_28.md` |
+| 29 | The Small One | Kesh | `arc02-lamps-in-the-deep/chapter_29.md` |
+| 30 | The First Page | Edda | `arc02-lamps-in-the-deep/chapter_30.md` |
+| 31 | Hammers | Kesh | `arc02-lamps-in-the-deep/chapter_31.md` |
+| 32 | The Night Camp | Kesh | `arc02-lamps-in-the-deep/chapter_32.md` |
+| 33 | The Charter | Edda | `arc02-lamps-in-the-deep/chapter_33.md` |
+| 34 | The Draining | Kesh | `arc02-lamps-in-the-deep/chapter_34.md` |
+| 35 | Grass Fire | Kesh | `arc03-the-narrowing-dungeon/chapter_35.md` |
+| 36 | The Drain Mouth | Edda | `arc03-the-narrowing-dungeon/chapter_36.md` |
+| 37 | Under the Smoke | Kesh | `arc03-the-narrowing-dungeon/chapter_37.md` |
+| 38 | The Wind Chimney | Kesh | `arc03-the-narrowing-dungeon/chapter_38.md` |
+| 39 | The Recorder | Edda | `arc03-the-narrowing-dungeon/chapter_39.md` |
+| 40 | The High Country | Kesh | `arc03-the-narrowing-dungeon/chapter_40.md` |
+| 41 | The Net at the Door | Kesh | `arc03-the-narrowing-dungeon/chapter_41.md` |
+| 42 | Corrick | Edda | `arc03-the-narrowing-dungeon/chapter_42.md` |
+| 43 | The Grate | Kesh | `arc03-the-narrowing-dungeon/chapter_43.md` |
+| 44 | Two Winters | Kesh | `arc03-the-narrowing-dungeon/chapter_44.md` |
+| 45 | Breach | Kesh | `arc03-the-narrowing-dungeon/chapter_45.md` |
+| 46 | The Inquiry | Edda | `arc03-the-narrowing-dungeon/chapter_46.md` |
+| 47 | Sealed | Kesh | `arc03-the-narrowing-dungeon/chapter_47.md` |
+| 48 | The Ox | Edda | `arc03-the-narrowing-dungeon/chapter_48.md` |
+| 49 | The Wound That Hums | Kesh | `arc03-the-narrowing-dungeon/chapter_49.md` |
+| 50 | Fire in the Chimney | Kesh | `arc04-the-season-of-thin-prey/chapter_50.md` |
+| 51 | The Broken Grate | Edda | `arc04-the-season-of-thin-prey/chapter_51.md` |
+| 52 | The Iron | Kesh | `arc04-the-season-of-thin-prey/chapter_52.md` |
+| 53 | Thin Prey | Kesh | `arc04-the-season-of-thin-prey/chapter_53.md` |
+| 54 | The Bolt Head | Edda | `arc04-the-season-of-thin-prey/chapter_54.md` |
+| 55 | First Glide | Kesh | `arc04-the-season-of-thin-prey/chapter_55.md` |
+| 56 | The Herd | Kesh | `arc04-the-season-of-thin-prey/chapter_56.md` |
