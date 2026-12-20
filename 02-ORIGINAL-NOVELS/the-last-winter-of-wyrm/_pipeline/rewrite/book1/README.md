@@ -79,3 +79,4 @@ The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 ch
 | 60 | The Sitting Up | Kesh | `arc04-the-season-of-thin-prey/chapter_60.md` |
 | 61 | Rook | Kesh | `arc04-the-season-of-thin-prey/chapter_61.md` |
 | 62 | The Hollin Lease | Edda | `arc04-the-season-of-thin-prey/chapter_62.md` |
+| 63 | The Far Ridge | Kesh | `arc04-the-season-of-thin-prey/chapter_63.md` |
