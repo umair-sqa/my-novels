@@ -168,13 +168,17 @@ Edda turned back to her book. Her face was hot. Her hand was perfectly steady.
 
 Fenn took the afternoon with the charter and the statements.
 
-He took Rafe too. The Ashbarrow man had come up the slope at midday with his hat in his fist and two of his neighbors behind him, and he stood in the door of the tent while Fenn read the charge for the drain fire. Fenn fined him forty silver and bound every man of Ashbarrow under bond to keep off Company ground.
+He took Rafe too. Her brother had come up the slope at midday with his hat in his fist and two Ashbarrow neighbors behind him, and he stood in the door of the tent while Fenn read the charge for the drain fire.
+
+He did not look at the foot of the table. Fenn fined him forty silver and bound every man of Ashbarrow under bond to keep off Company ground.
+
+Edda wrote the sum into the book in her own hand.
 
 Rafe heard it out. "Kill that thing," he said, "and I'll pay it twice."
 
 "Pay it once," said Fenn, "and go home."
 
-Rafe looked at the map on the table, at the red line through to the deep. Then he went. When the light began to soften, he called them back into the tent and stood behind the table with the charter open in front of him.
+Rafe looked at the map on the table, at the red line through to the deep. His eyes passed over Edda's pen and went on. Then he went. When the light began to soften, he called them back into the tent and stood behind the table with the charter open in front of him.
 
 "The charter allows the Company to defend its workers against immediate danger to life. The deaths in the deep gallery show the dam is that danger to any party going into her chamber. The witnesses agree. The record supports three young."
 

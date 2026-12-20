@@ -161,7 +161,7 @@ Every major character has a life of their own beyond Kesh, so any of them can ca
 | Corvin Ashe | CSDC wardsmith who scratches and sings the ward stones and bolts. | His sung iron is the first human tool that truly hurts a dragon. | The wardsmith’s craft and its cost. |
 | Aldous Fenn | Warden of the Rhyven March at Hearthmere. | Holds the charter’s line between the Company and the law. | The warden’s ledger: law on the March. |
 | Dace Holloway | CSDC hound master. | Loses most of his pack in the deep. | The hounds of Stonewake. |
-| Rafe | Ashbarrow sheep man who leads the hill men against the dam. | Loses stock every winter to the mountain and will not wait for a charter to protect him. | The hill men of Ashbarrow. |
+| Rafe Marr | Edda’s older brother, an Ashbarrow sheep man who leads the hill men against the dam. | Loses stock every winter to the mountain and will not wait for a charter to protect him. | The hill men of Ashbarrow. |
 | Halvard Marr | Edda’s grandson, guild leader of the First Wyrmhunt. | Builds the first army-scale dragon hunt from the Ledger. | The first Wyrmhunt from the hunters’ side. |
 | Aldric III | King of Ordel who rides Crown into battle. | Makes a captive dragon the symbol of his crown. | The king and his dragon. |
 | Iselor | Elf archivist of the Greenward Concord. | Watches Kesh for 140 years and keeps the Ledger’s copy. | The watcher: a life spent beside a dragon who never speaks. |
