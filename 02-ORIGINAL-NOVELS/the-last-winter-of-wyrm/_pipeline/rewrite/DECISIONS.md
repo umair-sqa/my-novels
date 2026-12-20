@@ -36,3 +36,17 @@
 
 Book 1 (chapters 1 to 80) uses none of these. Calls in Book 1 stay inside current canon: short calls rendered as
 one-to-four-word italic meanings, with posture and scent on the page.
+
+## Story decisions made while writing (Dec 20)
+- Arc 1 ends with the first CSDC survey descent (ch 16 Kesh's view, ch 17 Edda's view). Kesh does not attack Edda;
+  Rook bites Jory; Pell's bolt grazes Rook's shoulder. Pell plans to return in a year with a charter and forty men.
+- The old timing in 46-CINDERFALL-SETTLEMENTS-AND-DUNGEON-CHARTER.md section 7 (survey at dragon age ~35) is a story
+  sequence from the retired 180-year model; the rewrite moves the survey to age 1 and the charter into Arc 3. The
+  charter's terms and the institutions stay as written.
+- Mother killed CSDC scout Brannick's camp at the south wet crawls in Highsun CR 612 (the human smell on her claws
+  in ch 8). Humans name the grazers "cave boar" and the glowing growth "lampmoss" (human words only; Kesh never uses
+  them). The plated pool beast lost an eye to Mother's fire (ch 10) and still lives in the pool tunnel.
+- Kesh's fire glands: a warm ache under the jaw from ch 10, growing with effort. No flame from her in Book 1 before
+  Arc 4.
+- Rook: a short hind leg from the pale thing (ch 8), crossbow graze on the shoulder (ch 17).
+- Wisp: split claws on a forefoot from the quake (ch 13).

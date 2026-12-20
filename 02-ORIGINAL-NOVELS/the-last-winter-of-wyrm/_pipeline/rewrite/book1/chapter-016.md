@@ -70,7 +70,7 @@ They sat down on their bundles with their backs to the wall and pulled things ou
 
 It lay on the floor of the gallery in the yellow light, small and brown and lumpy. The thin one with the iron-tipped stick kicked it away into the dark without looking at it, and it rolled, and came to rest against a rock not far from Kesh's gap.
 
-It smelled of grain, and of fire, and of the shapes' hands. Kesh had never smelled grain. She did not know what she wanted from it. She wanted it.
+It smelled of grain, and of fire, and of the shapes' hands. Kesh had never smelled grain. She did not know what it was. She wanted it.
 
 She did not move.
 
