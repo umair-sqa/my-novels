@@ -102,7 +102,7 @@ He turned.
 
 Two figures were coming across the bare harbor floor from the north, where the land-road met the shore. Running, light, on the black mud between the stranded boats. Both of them pale.
 
-Both of them with dark hair streaming. A slim boy in a green and white kimono. A young woman beside him in a coat with frost on its shoulders and white ice already crawling up her arms to the elbow.
+The boy's dark hair streamed behind him, and the woman's ice-pale braid. A slim boy in a green and white kimono. A young woman beside him in a coat with frost on its shoulders and white ice already crawling up her arms to the elbow.
 
 Behind them, a seam of black was just closing in the air above the shore.
 
