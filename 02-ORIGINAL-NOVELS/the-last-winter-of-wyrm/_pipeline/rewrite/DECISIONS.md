@@ -75,3 +75,15 @@ one-to-four-word italic meanings, with posture and scent on the page.
   Arc 5.
 - Production: from ch 36, ChatGPT drafts each chapter from a beat prompt and Claude checks, rewrites and pushes it,
   per Umair's Dec 18 rule on pacing usage.
+
+## Story decisions made while writing Arc 4 (chapters 50 to 65, Dec 20)
+- Kesh breaks out by fire-setting: her flame on cold wet rock spalls it; she cracks the ward stones one by one and burns out the grate's pins, then the slab in the squeeze (ch 50). Real mining technique, no magic.
+- Kesh pulls the sung iron out of Mother's shoulder with her teeth (ch 52). Mother lives; the torn wing never opens again, so Mother can no longer fly.
+- Kesh calls hounds "barking animals" in her own chapters (fixed back to ch 27).
+- Kesh's first glide (ch 55) and first real soaring on thermals (ch 63). Rook cannot fly (short hind leg, stiff foreleg, broad body).
+- The licence lapsed at midsummer CR 618. Fenn's Fall CR 618 ruling (ch 59): no licence against the dam outside the mine, no taking of the young, but any holding may defend its own stock on its own ground, in the act, by any means, reporting each killing.
+- The Hollin lease (ch 62): the Company leases a widow's upland farm under the north crags, puts forty Company sheep there, and uses the ruling to net a young dragon "in defense of stock". Edda refuses to be its recorder.
+- Corrick's belief (ch 54): a thinking animal should be kept and known; the duke's bear cub he sold, eleven years in a pit. He covers for Edda and wants Kesh alive.
+- The far ridge (ch 63): an old scent mark of a big male dragon (claw grooves and a burned patch) far to the west; Kesh and later Rook mark the slab under it. This is the first sign of other dragons; who he is stays open (possibly Greyhorn).
+- Rook challenges Mother over a carcass and is pinned (ch 61); he is netted at Hollin and Kesh burns the net (ch 64); he leaves west for good in Fall CR 619 (ch 65), past the scent-marked slab.
+- Ages: Kesh is about 7 at the end of Arc 4 (Fall CR 619). Edda is 21.
