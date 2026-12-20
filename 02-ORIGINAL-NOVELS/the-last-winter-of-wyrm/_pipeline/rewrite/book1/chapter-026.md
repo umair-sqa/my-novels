@@ -126,7 +126,7 @@ She swallowed it. She stood with her mouth working, chasing the last of the tast
 
 Then she put her nose down to the moss and went along the foot of the wall, smelling, and found another crumb, and another, and ate them both, and Wisp came behind her and found one Kesh had missed and ate that.
 
-There were not many. Not nearly enough. When they were gone, Kesh stood at the bottom of the stair with her nose up, breathing in the place where the humans had sat, and the sweet warm smell was still there, faint, soaked into the stone.
+There were only a few, nowhere near enough. When they were gone, Kesh stood at the bottom of the stair with her nose up, breathing in the place where the humans had sat, and the sweet warm smell was still there, faint, soaked into the stone.
 
 
 Kesh went to the near opening. To the line.
