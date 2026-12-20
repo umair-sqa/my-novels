@@ -72,6 +72,10 @@ Edda pressed the pencil hard enough to dent the page.
 
 "I felt the teeth first."
 
+"You went up there alone."
+
+"Two men make four times the noise, and they all smelled two men in that wind." Corrick looked at the stitches going into his leg. "I wanted one young one, Factor, under a net, before its dam knew. One man can do that. I'd done it with bears."
+
 The surgeon drew the thread through. Corrick breathed in through his nose, once.
 
 "I hit her across the head with the pole. She had blood on her face after. My lantern broke, and the oil took the grass. She came back at my arm." He looked at the arm as if it belonged to someone else.

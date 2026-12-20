@@ -128,7 +128,9 @@ Kesh struck the bars with her foreclaws. They did not move.
 
 Mother came up from the passage.
 
-She smelled the grease on the iron and put her head down and bit the nearest bar and pulled. It rang. Rook shoved from inside, and the cage rocked. Mother changed her grip and took two bars together in her jaws.
+Far off, toward the humans' side, a voice shouted. Another answered it. Lamplight began to swing along the walls of the passage beyond the room.
+
+Mother smelled the grease on the iron and put her head down and bit the nearest bar and pulled. It rang. Rook shoved from inside, and the cage rocked. Mother changed her grip and took two bars together in her jaws.
 
 The muscles rose along her neck and shoulders. The iron bent a little, and stopped. She pulled harder. The bars scraped against each other, and a thin line of blood ran from the corner of her mouth.
 
@@ -140,7 +142,7 @@ Rook forced his head through. His shoulders caught. He twisted and scraped the s
 
 The goat stayed inside, shaking against the far bars.
 
-Mother stood over Rook with her blood dripping onto his back. Then she turned and pushed him toward the passage, and they went, and left the goat in its cage with the side shut and two bars bent outward.
+Mother stood over Rook with her blood dripping onto his back. Then she turned and pushed him toward the dark passage, away from the swinging light, and they went, and left the goat in its cage with the side shut and two bars bent outward.
 
 When Kesh went back at the next dim time, the cage was gone. Drag marks ran across the floor of the room of hanging teeth toward the humans' side, and the goat smell went with them and stopped at a line of scratched stones she would not cross.
 
