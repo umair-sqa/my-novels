@@ -1,4 +1,4 @@
-# Chapter 6 — No One Speaks for Him
+# Chapter 6: No One Speaks for Him
 
 Madara had been gone for less than a minute when A turned on Sasuke.
 
