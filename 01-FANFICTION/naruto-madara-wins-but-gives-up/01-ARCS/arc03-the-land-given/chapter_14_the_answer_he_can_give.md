@@ -1,8 +1,6 @@
-# Chapter 14 — The Answer He Can Give
+# Chapter 14: The Answer He Can Give
 
-The revised documents reached the territory two days after the survey party returned.
-
-Naruto brought them himself.
+The revised documents reached the territory the following evening after Naruto carried copies south from Konoha.
 
 The Fire and Rivers courts had accepted the changes to the property records and the residents' right to leave. The transfer and recognition documents were ready for signature. Sasuke's acceptance remained blank.
 
