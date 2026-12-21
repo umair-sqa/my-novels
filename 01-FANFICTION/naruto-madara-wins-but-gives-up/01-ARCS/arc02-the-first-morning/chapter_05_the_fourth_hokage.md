@@ -332,7 +332,7 @@ Kakashi's visible eye closed.
 
 Sakura covered Obito's body.
 
-The camp woke around them. Neji was speaking with Hinata. Shikaku sat beside Shikamaru. Inoichi was being examined by the medics. The wounded still needed food, water, shelter, and care.
+The camp woke around them. Neji was speaking with Hinata. Shikamaru and Ino were still at the battlefield camp; their fathers had returned at the ruined headquarters, and the distance between them had not yet been crossed. The wounded still needed food, water, shelter, and care.
 
 The dead had not all returned.
 
