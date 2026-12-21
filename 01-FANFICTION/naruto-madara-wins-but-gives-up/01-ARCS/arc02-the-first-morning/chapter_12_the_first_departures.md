@@ -148,7 +148,7 @@ Naruto set the charcoal down.
 
 "I'm making sure I don't forget."
 
-The next two days passed in route inspections, small evacuations, and repairs to the supports. The camp did not empty. Most of the wounded remained. Most of the wounded remained. The people who left went in measured groups, with guides and named destinations. Those who stayed had a list of people to search for, shelters to reinforce, and supplies to ration.
+The sun lowered behind the western ridge. The camp did not empty. Most of the wounded remained. The people who left went in measured groups, with guides and named destinations. Those who stayed had a list of people to search for, shelters to reinforce, and supplies to ration.
 
 At dusk, a messenger from Konoha reached the eastern relay. His clothes were dusty from the road. He carried a sealed medical report addressed to Tsunade and the battlefield command.
 
