@@ -14,59 +14,27 @@ The war had ended.
 
 He stood above the battlefield with the Rinne Sharingan burning on his forehead. The Ten-Tails rested inside him. The moon answered his eye.
 
-A movement disturbed the roots.
+Something moved at the edge of his sight.
 
-Black Zetsu slipped from the ground and climbed his back.
+Black Zetsu had emerged from the roots. It stood beneath a low branch, its single eye fixed on the moon. It did not approach Madara or touch the chakra flowing through him.
 
-Madara did not turn.
+Madara watched it for a moment.
 
-"You're late."
+The creature had been made to serve his will. It had no place in the victory beyond the purpose he had given it. Yet it continued to watch the reflection.
 
-The black hand spread across his shoulder. Its fingers tightened around the chakra flowing through him.
+When Madara turned back toward the battlefield, Zetsu slipped between the roots and disappeared.
 
-"The dream is complete," Zetsu said. "There is no reason for the dreamer to remain."
+Madara did not follow.
 
-Madara's gaze narrowed.
+The moon held steady.
 
-The roots around the battlefield stopped moving.
-
-Zetsu pushed deeper. Its body stretched across Madara's chest, reaching for the power of the Ten-Tails. The moon's red light flickered. Far below, several cocoons shuddered.
-
-Madara caught the black arm.
-
-"You mistake the purpose of a tool."
-
-Zetsu pulled.
-
-For one instant, the world seemed to tilt. The reflection in the moon trembled. A thread of chakra tightened behind Madara's eye, and the red light broke into thin bands.
-
-Then Madara closed his fist.
-
-Black Zetsu collapsed against him.
-
-The thing he had made fought like a shadow trying to escape the body that cast it. Madara drove his chakra through it and forced the scattered mass into himself. Its resistance lasted only a moment longer.
-
-The black shape vanished beneath his skin.
-
-The moon steadied.
-
-Madara lowered his hand.
-
-Something remained.
-
-A memory surfaced without invitation. A stone memorial in Konoha. A silver-haired shinobi standing before it in the rain. The man had returned there again and again, long after the names carved into the stone had become familiar.
-
-The image vanished.
-
-Madara looked toward the battlefield.
+He looked toward the battlefield.
 
 A blue giant stood among the roots.
 
 Susanoo.
 
-The armored figure had formed around three people. A pink-haired kunoichi knelt inside its protection, one hand pressed against a wound. A silver-haired man stood behind her. At the center, a dark-haired boy held the shape together with one hand and a sword in the other.
-
-Naruto Uzumaki stood beside him.
+The armored figure had formed around four people: a pink-haired kunoichi, a silver-haired man with one empty eye socket, an Uchiha with a scarred face, and Naruto Uzumaki. Sasuke stood within the giant's chest, holding the shape around them with one hand and a sword in the other.
 
 The two boys had survived the light.
 
@@ -75,9 +43,7 @@ Before he reached them, the battlefield gave him one last view of the war.
 
 A shinobi from the Sand hung several feet above a shattered ridge. His arms were bound by the pale roots, his forehead protector tilted over one eye. A few steps away, a Stone kunoichi had been caught while reaching for him. Their hands almost touched.
 
-Madara remembered the moment before the light. The two had been fighting on opposite sides of the same ridge. Now the tree held them in the same branch.
-
-The arrangement had a symmetry he might once have admired.
+They had fought on the same side during the war. Now the tree held them in the same branch, their hands still reaching for one another.
 
 He looked away.
 
@@ -86,16 +52,6 @@ The red light reached beyond the battlefield. It passed over the distant mountai
 He had spent a lifetime imagining this silence.
 
 It was complete.
-
-A faint tremor passed through his left arm. The black mass had been forced into him, but its memories continued to surface. He saw a white-haired boy standing in a doorway, older than the boy who had once carried a small orange book. He saw a red-haired woman kneeling beside a grave. He saw a man with spiral marks on his face sitting alone in a ruined room.
-
-The memories came without order.
-
-Madara pressed two fingers against his temple.
-
-"Enough."
-
-The images faded. The sensation remained, like grit beneath a bandage.
 
 Inside the Susanoo, Sakura had begun checking Kakashi's injuries. Her fingers moved quickly over his shoulder and ribs. She had no medical kit. She tore a strip from her sleeve and tied it around the worst cut.
 
@@ -147,8 +103,6 @@ The Susanoo's head turned toward him.
 "You're still here," Naruto called.
 
 His voice carried across the ruined plain.
-
-Madara landed before the giant.
 
 "That is what you chose to preserve?"
 
