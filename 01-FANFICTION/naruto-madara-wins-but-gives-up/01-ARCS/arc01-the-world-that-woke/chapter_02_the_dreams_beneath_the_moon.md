@@ -24,54 +24,32 @@ His mother picked it up and returned it.
 
 Madara looked away.
 
-The next dream belonged to a shinobi.
+The next dream belonged to a shinobi from the Leaf.
 
-A man stood beside a grave. Rain fell through the trees. A girl with brown hair approached him and held out a hand.
+A training field stretched beneath a summer sky. A boy in green stood at its center, his legs wrapped in bandages. A taller man in a green jumpsuit watched from the edge of the field.
 
-The man did not move.
+The boy tried the same kick again.
 
-The girl smiled.
+He missed.
 
-He lowered his head until his forehead touched hers.
+He landed hard on his back, stared at the sky, then pushed himself upright.
 
-Madara recognized the memory beneath the dream. Rin Nohara. The girl who had died before Obito could reach her.
+The older man did not offer a hand. He waited.
 
-The dream gave him what Obito had wanted.
-Madara followed the dream to its edge.
+The boy stood and bowed. Then he began again.
 
-Beyond the field, a stone bridge crossed a narrow stream. Obito and Rin walked side by side. Their steps matched. Neither looked behind them.
+The dream moved forward. The boy grew older. His movements sharpened. The field changed, but the older man remained at its edge, watching every attempt.
 
-A third figure stood beneath the bridge.
+Madara recognized the boy as Rock Lee.
 
-Kakashi.
+The dream had not removed the limits of his body. It had given him more days to work against them.
 
-He was younger, with both eyes intact. His hands were buried in his pockets. He watched the pair approach, then turned and walked with them.
+Lee missed the kick again.
 
-The three reached the far bank.
+He rose again.
 
-The scene repeated from the beginning.
+Madara withdrew.
 
-Madara watched it a second time.
-
-The dream had given Obito the team he had lost. It had restored the days before the cave, before the crushed stone, before the moment that had turned a boy into a weapon. It had even restored the small arguments that had once filled their missions.
-
-The boy laughed at something Rin said.
-
-Madara could not hear the words.
-
-He could see the movement of the boy's shoulders.
-
-He withdrew.
-
-The memory of the real Kakashi remained. The man had stood at the memorial stone for years. He had carried the dead into every mission and every village he had tried to protect.
-
-The dream could give him a world where Obito had never fallen.
-
-It could not make the waking Kakashi's years disappear.
-
-Madara turned toward the moon.
-
-The reflection did not waver.
 Madara searched the edge of the technique.
 
 There were no voices calling to him. No hidden hand guided the roots. The pattern answered the eye that had made it. The dream was complete because he had made it complete.
@@ -98,109 +76,39 @@ A memorial stone. Kakashi Hatake. The same silver hair. The same rain.
 
 Madara's fingers tightened around his staff.
 
-The images had come from Zetsu. The creature had watched the world while Madara prepared for the dream. It had gathered fragments from the lives that continued without him.
+Madara searched the edge of the technique.
 
-He had absorbed those fragments.
+There were no voices calling to him. No hidden hand guided the roots. The pattern answered the eye that had made it. The dream was complete because he had made it complete.
 
-He had not asked for them.
+He could feel the world waiting inside it.
 
 The next dream opened around a familiar face.
 
-Naruto Uzumaki stood in a small house. A blond man leaned against the kitchen counter. A red-haired woman reached across the table to straighten the boy's collar.
+Gaara stood in a garden beneath a clear sky. A man with red hair waited beside a low stone wall. The Kazekage's robes were folded over one arm. He did not look at Gaara as a weapon or a village's burden. He looked at him as a son.
 
-Minato Namikaze.
+Gaara approached slowly.
 
-Kushina Uzumaki.
+The man placed a hand on his shoulder.
 
-The boy laughed with his mouth full.
+No order followed. No test. No demand that the boy prove he could endure pain.
 
-Madara watched the scene from the doorway.
+Gaara looked down at the hand, then up at his father's face.
 
-The dream had given Naruto his parents. It had given him a home without the village's hatred, without the lonely apartment, without the years in which no one had wanted to look at him.
+Madara knew the dream was giving the boy something the waking world had denied him.
 
-Naruto turned toward his father.
+He moved on.
 
-"You're late!"
+An old man stood on a mountain path.
 
-Minato smiled.
+Ōnoki.
 
-"Your mother made me finish the dishes."
+His back was straight. His hair was dark. A younger Kage walked beside him, complaining about the climb. Ōnoki laughed and kept walking.
 
-Kushina raised a wooden spoon.
+The scene changed. Years passed in a handful of steps. The old man's back bent. His hair whitened. His pace slowed, but the younger companion remained beside him, matching each step.
 
-"Don't blame me."
+Madara watched the old man stop at the ridge.
 
-Naruto laughed again.
-
-Madara had seen men beg for power. He had seen them beg for their lives. He had watched them kneel before the promise of a world where no one could hurt them.
-
-This boy had asked for a family.
-
-The dream gave it to him.
-
-Madara moved on.
-
-Sasuke's dream waited behind a dark gate.
-
-The Uchiha district stood beneath a red sunset. Lamps glowed behind the windows. People moved through the streets. The crest of the clan hung above the main entrance.
-
-A boy walked along the road.
-
-Sasuke.
-
-He wore the clothes of a younger child. His hair was shorter. His steps were quick.
-
-A figure waited beneath a tree.
-
-Itachi.
-
-The older brother held a paper bag. He placed it in Sasuke's hands.
-
-"You took long enough."
-
-Sasuke looked inside.
-
-Dango.
-
-He raised his eyes. "You said you weren't coming."
-
-"I changed my mind."
-
-The younger boy turned away, but the corner of his mouth moved.
-
-Madara watched the two brothers walk toward the district.
-
-The dream had restored the clan. It had restored the dead. It had returned every face that Sasuke had lost.
-
-Yet the boy in the dream never looked toward the gate.
-
-He never asked why Itachi had come back.
-
-He never asked what had happened.
-
-The dream had removed the wound and kept the shape of the scar.
-
-Madara looked toward the district's roofs.
-
-He knew those streets. He had walked them in another age, beneath another name. The Uchiha had once believed the village would protect them. The village had once believed the Uchiha would obey.
-
-Both had been wrong.
-
-A red light passed over the dream.
-
-For an instant, the buildings blurred.
-
-Madara saw another image beneath it.
-
-A child stood in the rain beside a grave. His hands were clenched. His shoulders shook. No one came to him.
-
-The image belonged to the waking world.
-
-Madara closed his hand.
-
-The dream returned.
-
-He moved away from the district.
+The dream did not restore his youth forever. It let him grow old with someone beside him.
 
 The next vision was his own.
 
@@ -235,9 +143,7 @@ He found another dream before he returned.
 
 A narrow street in Konoha stretched beneath the evening lamps. A shopkeeper pulled down his shutters. Two children argued over a paper windmill. An old woman sat outside a house, listening to the sound of someone cooking inside.
 
-Madara knew the district.
-
-He had seen it through Zetsu's observations. The village had grown around the places where the old clans once stood. New buildings had covered old ground. The faces changed. The routines continued.
+Madara knew the district only by its shape. It had grown around the places where the old clans once stood. New buildings covered old ground. The faces changed. The routines continued.
 
 A boy ran past the old woman.
 
