@@ -24,7 +24,7 @@ This is the primary reason his certainty breaks: he sees that his victory has ma
 
 ## 4. Black Zetsu and the old tablet
 
-Black Zetsu is Madara's creation, not Kaguya's agent. It does not stab Madara, get absorbed, or deliver a memory package. It watches the moon and slips away during the rematch. Its later motive remains unresolved.
+Black Zetsu is Madara's creation, not Kaguya's agent. It does not stab Madara, get absorbed, or deliver a memory package. It watches the moon and slips away during the rematch. After Madara's victory and release, it remains missing and ignored while it independently searches for traces that could help it release Kaguya. Kaguya remains sealed and has not directed Black Zetsu's actions. Foreshadow the search through brief, separate scenes; do not mention it at the Five Kage conference or reveal its full objective early.
 
 The Uchiha tablet was not secretly rewritten by Zetsu or Kaguya. Madara acts on his own interpretation of the history and technique recorded there. Kaguya exists and remains sealed, but she is not the hidden cause of this war.
 
@@ -44,7 +44,7 @@ This preserves Naruto's childhood and makes Minato's return costly. Obito's role
 
 Naruto is appointed as a joint envoy of the five villages. His role is to maintain communication, negotiate cooperation, and represent shared commitments. He is not a sixth Kage, a world ruler, or an unquestioned moral authority.
 
-The appointment's exact legal instrument, scope, term, accountability, funding, and power to bind signatories must be settled before a plot relies on those powers.
+The appointment's exact legal instrument, scope, term, accountability, funding, and power to bind signatories must be settled before a plot relies on those powers. The appointment is later than the Five Kage conference in Arc 3.
 
 ## 8. Sasuke's treaty territory and Clause Six
 
@@ -55,6 +55,8 @@ Clause Six reads: "Sasuke Uchiha shall not hold or accept the office of Kage, or
 The signatories record the land transfer, mark the borders, sign the recognition and non-interference commitments, and keep copies. There is no hidden enforcement seal. The agreement is upheld through recognition, political pressure, and the continuing danger of Madara's return.
 
 The territory is internally self-governing, permanently neutral, has mutual-defence arrangements to be developed, no subordination to Konoha, no Hidden Village, and may hire foreign shinobi on fixed contracts. It begins with a small guard and no army. Sasuke is keeper/trustee, not automatically king. Its permanent constitutional form must be chosen by its residents.
+
+Sasuke's second Rinnegan comes from absorbing Obito's Rinnegan after Obito's death. This is not a transplant. Sasuke already possesses both Rinnegan by the Five Kage conference; the acquisition is revealed later through a memory. Naruto is Ashura's inheritor, and Sasuke has Hashirama cells implanted by Kabuto, but neither has awakened Wood Style by the conference. Neither inheritance nor implanted cells automatically grants that technique.
 
 ## 9. The recovered children and the stolen-eye network
 
