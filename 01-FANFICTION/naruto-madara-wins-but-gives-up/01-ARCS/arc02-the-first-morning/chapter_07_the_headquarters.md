@@ -8,7 +8,7 @@ A runner reached the western camp with a broken forehead protector tied around h
 
 "Message from headquarters," he said. "The command building is gone."
 
-Shikamaru was beside Hiruzen when the runner arrived.
+Shikamaru was beside Kakashi when the runner arrived.
 
 "Who sent you?"
 
@@ -86,7 +86,7 @@ Shikamaru looked at the map again.
 
 The runner nodded.
 
-Hiruzen gave him a message strip.
+Kakashi gave him a message strip.
 
 "Take this. Do not leave it with anyone who cannot identify the Kage's seal. If the path shifts, turn back. The message can wait. You cannot help anyone if you become another casualty."
 
