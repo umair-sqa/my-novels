@@ -1,6 +1,6 @@
 # Arc 3 — The Land Given
 
-**Status:** Expanded working draft in progress  
+**Status:** Seventeen-chapter working draft; first expanded pass complete  
 **Placement:** Six months after the end of Arc 2 — *The First Morning*  
 **Scope:** Post-war Five Kage conference, Madara's uninvited appearance, the treaty territory and Clause Six, Sasuke's public questioning, the daimyō's transfer, and the first sustained signs of Black Zetsu's independent search.
 
@@ -16,26 +16,27 @@ The territory is not a kingdom or a Hidden Village. It is internally self-govern
 
 Black Zetsu's thread develops in separate scenes. It remains Madara's creation, is missing from the world's attention, and now independently searches for a way to release Kaguya. Kaguya remains sealed and does not direct it. The Kage do not know about this search. The reader should gradually understand that the creature is pursuing an objective of its own.
 
-## Expanded chapter structure
+## Chapter list
 
-The arc is not restricted to a fixed chapter count. These are current dramatic movements, not a quota. Split or add chapters wherever a scene, journey, argument, or consequence needs room.
+1. [The Work Left Behind](chapter_01_the_work_left_behind.md)
+2. [The Roads Between](chapter_02_the_roads_between.md)
+3. [The Seat Left Empty](chapter_03_the_seat_left_empty.md)
+4. [The Uninvited Guest](chapter_04_the_uninvited_guest.md)
+5. [The Land He Named](chapter_05_the_land_he_named.md)
+6. [No One Speaks for Him](chapter_06_no_one_speaks_for_him.md)
+7. [The Clause That Excludes](chapter_07_the_clause_that_excludes.md)
+8. [The Man at the Watchpost](chapter_08_the_man_at_the_watchpost.md)
+9. [A Border That Holds](chapter_09_a_border_that_holds.md)
+10. [The Daimyō's Terms](chapter_10_the_daimyos_terms.md)
+11. [The Guard They Can Afford](chapter_11_the_guard_they_can_afford.md)
+12. [The People on the Map](chapter_12_the_people_on_the_map.md)
+13. [The Paper and the Border](chapter_13_the_paper_and_the_border.md)
+14. [The Answer He Can Give](chapter_14_the_answer_he_can_give.md)
+15. [Beneath the Ridge](chapter_15_beneath_the_ridge.md)
+16. [What the Stone Remembers](chapter_16_what_the_stone_remembers.md)
+17. [A Place to Begin](chapter_17_a_place_to_begin.md)
 
-1. **The Work Left Behind** — The Kage begin with the practical rebuilding agenda. Naruto attends as joint envoy; national priorities clash.
-2. **The Roads Between** — The debate moves from supplies to sovereignty, displaced people, and the limits of cross-border assistance.
-3. **The Seat Left Empty** — Sasuke arrives as the intended keeper. The Kage's first questions expose how little they know about his intentions and how much they distrust him.
-4. **The Uninvited Guest** — Madara enters the conference without invitation.
-5. **The Land He Named** — Madara sets out the coercive settlement and the limits he intends to impose.
-6. **No One Speaks for Him** — The Kage question Sasuke directly. Naruto must decide when to speak as envoy and when to let Sasuke answer.
-7. **The Clause That Excludes** — Clause Six becomes personal. Sasuke challenges the Kage's willingness to accept a settlement they did not freely choose.
-8. **The Man at the Watchpost** — Sasuke confronts Madara away from the conference. Madara cannot define Sasuke's reasons or claim ownership over the territory.
-9. **A Border That Holds** — The proposed land is inspected. The map meets farms, water, roads, old claims, and people who will live with the decision.
-10. **The Daimyō's Terms** — Fire and Rivers must execute the transfer. The daimyō's interests and the coercive origin of the agreement are made explicit.
-11. **A Place Without an Army** — Neutrality, the small guard, foreign contracts, and the absence of a Hidden Village are challenged as practical security questions.
-12. **The Answer He Can Give** — Sasuke accepts the immediate keeper's duty while refusing to pretend the land is his possession or that the residents owe him loyalty.
-13. **Beneath the Ridge** — Black Zetsu searches an old site connected to the seal. Its identity and independent purpose become clearer to the reader, not to the Kage.
-14. **What the Stone Remembers** — The first meaningful discovery gives Black Zetsu a path forward. The political settlement is recognized, but the larger threat remains hidden.
-
-This structure may expand. Do not compress chapters merely to preserve these fourteen entries.
+The chapter count is a result of the dramatic work required, not a target. The current seventeen-chapter draft is a first expanded pass and remains open to further chapters and revisions wherever character, travel, political consequences, or the Black Zetsu thread need more room.
 
 ## Continuity and character rules
 
