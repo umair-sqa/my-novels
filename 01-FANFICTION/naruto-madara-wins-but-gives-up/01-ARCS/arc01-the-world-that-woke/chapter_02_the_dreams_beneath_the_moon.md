@@ -2,11 +2,11 @@
 
 Madara left the battlefield without moving.
 
-His body remained before the Susanoo. Four Limbo shadows kept striking, and the roots continued to press against the blue armor. Only his awareness passed through the network. The entire passage would take less than a heartbeat outside.
+His body remained before the Susanoo. Four Limbo shadows kept striking, and the roots continued to press against the blue armor. Only his awareness passed through the network. Outside, the passage would take less than a heartbeat.
 
-His awareness followed the roots and the threads connected to the moon. The God Tree carried the sleeping world beneath its branches. Each cocoon held a mind. Each mind held a world.
+The God Tree carried the sleeping world beneath its branches. Each cocoon held a mind. Each mind held a world.
 
-He had expected the same answer from all of them.
+Madara had expected the same answer from all of them.
 
 A life without loss. A life without war. A life in which every wound had been repaired before it could scar.
 
@@ -14,119 +14,123 @@ The first dream opened before him.
 
 A village street lay beneath a clear summer sky. Children ran past a row of shops. A woman called them back before they reached the road. An old man sat outside his house, mending a sandal.
 
-The scene was ordinary.
-
-Madara watched it.
-
-No one looked toward the sky. No one asked why the day had become perfect. The people moved through their lives with the ease of those who had never known the weight of a battlefield.
-
 A child dropped a wooden toy.
 
 His mother picked it up and returned it.
 
-Madara looked away.
+The child ran on.
+
+Madara watched the ordinary scene. No one looked toward the sky. No one questioned the day. The people moved with the ease of those who had never known the weight of a battlefield.
+
+He moved on.
 
 The next dream belonged to a shinobi from the Leaf.
 
-A training field stretched beneath a summer sky. A boy in green stood at its center, his legs wrapped in bandages. A taller man in a green jumpsuit watched from the edge of the field.
+A training field stretched beneath the summer sky. Rock Lee stood at its center, his legs wrapped in bandages. Might Guy watched from the edge of the field.
 
-The boy tried the same kick again.
+Lee tried the same kick again.
 
 He missed.
 
 He landed hard on his back, stared at the sky, then pushed himself upright.
 
-The older man did not offer a hand. He waited.
+Guy did not offer a hand.
 
-The boy stood and bowed. Then he began again.
+"Again," he said.
 
-The dream moved forward. The boy grew older. His movements sharpened. The field changed, but the older man remained at its edge, watching every attempt.
+Lee rose. "I know."
 
-Madara recognized the boy as Rock Lee.
+The boy bowed, then began once more.
 
-The dream had not removed the limits of his body. It had given him more days to work against them.
+The dream moved forward. Lee grew older. His movements sharpened. The field changed, but Guy remained at its edge, watching every attempt.
 
 Lee missed the kick again.
 
 He rose again.
 
+Madara watched the repetition.
+
+The dream had not removed the limits of Lee's body. It had given him more days to work against them. The boy could improve, fail, and improve again.
+
+But the field never changed.
+
+Guy never grew older.
+
+The same kick ended in the same miss.
+
 Madara withdrew.
-
-He searched the edge of the technique.
-
-There were no voices calling to him. No hidden hand guided the roots. The pattern answered the eye that had made it. The dream was complete because he had made it complete.
-
-He could feel the world waiting inside it.
-
-The thought should have satisfied him.
-
-Instead, he returned to the image of the child dropping a toy. The mother had picked it up. The day had continued. Nothing in the scene had required a perfect world.
-
-Madara opened his eyes.
 
 The next dream opened around a familiar face.
 
-Gaara stood in a garden beneath a clear sky. A man with red hair waited beside a low stone wall. The Kazekage's robes were folded over one arm. He did not look at Gaara as a weapon or a village's burden. He looked at him as a son.
+Gaara stood in a garden beneath a clear sky. His father waited beside a low stone wall. Rasa's robes were folded over one arm.
 
 Gaara approached slowly.
 
 The man placed a hand on his shoulder.
 
-No order followed. No test. No demand that the boy prove he could endure pain.
+"Have you been training?"
 
-Gaara looked down at the hand, then up at his father's face.
+"Yes."
 
-Madara knew the dream was giving the boy something the waking world had denied him.
+"Are the others treating you well?"
 
-He moved on.
+Gaara looked down at the hand. "They are."
+
+Rasa nodded. No order followed. No test. No demand that the boy prove he could endure pain.
+
+Gaara looked up again.
+
+"Will you come tomorrow?"
+
+"Of course."
+
+The answer came without hesitation.
+
+Madara knew what the dream had given the boy. A father who would return. A home where the child did not have to earn the right to stand in the room.
+
+The garden remained still around them.
+
+Madara moved on.
 
 An old man stood on a mountain path.
 
 Ōnoki.
 
-His back was straight. His hair was dark. A younger Kage walked beside him, complaining about the climb. Ōnoki laughed and kept walking.
+His back was straight. His hair was dark. A younger companion walked beside him, complaining about the climb.
 
-The scene changed. Years passed in a handful of steps. The old man's back bent. His hair whitened. His pace slowed, but the younger companion remained beside him, matching each step.
+"You're slowing down," the younger man said.
 
-Madara watched the old man stop at the ridge.
+"Then walk slower."
 
-The dream did not restore his youth forever. It let him grow old with someone beside him.
+"You're the one who wanted to see the ridge."
 
-The next vision was his own.
+"I wanted to see it before you started talking."
 
-A river ran between two green banks. Two boys stood on opposite sides, throwing stones across the water. One had long black hair. The other wore his hair in a short, untidy cut.
+The younger man laughed.
 
-Hashirama Senju laughed.
+The scene changed. Years passed in a handful of steps. Ōnoki's back bent. His hair whitened. His pace slowed, but the companion remained beside him, matching each step.
 
-Madara looked at the boy he had been.
+The dream let the old man grow older.
 
-The younger Madara threw another stone. It struck the water and skipped three times.
+Madara watched him stop at the ridge. The younger man stood at his side.
 
-Hashirama's stone skipped four.
+Then the scene returned to the beginning.
 
-"Again!" Hashirama shouted.
+The path was clear. Ōnoki's back was straight. His companion complained about the climb.
 
-The dream continued.
+The same words.
 
-No village stood behind them. No clan waited to claim their names. No brothers had died. No war had divided their families.
+The same laugh.
 
-The river carried the stones away.
+The same ridge waiting at the end.
 
-Madara watched until the image faded.
+Madara looked away.
 
-He had built a world where that day could last forever.
+He followed the network deeper.
 
-The boy beside him had never grown older.
+A narrow street in Konoha stretched beneath evening lamps. A shopkeeper pulled down his shutters. Two children argued over a paper windmill. An old woman sat outside a house, listening to the sound of someone cooking inside.
 
-The river had never changed.
-
-Before returning to the battlefield, Madara found another dream.
-
-A narrow street in Konoha stretched beneath the evening lamps. A shopkeeper pulled down his shutters. Two children argued over a paper windmill. An old woman sat outside a house, listening to the sound of someone cooking inside.
-
-Madara knew the district only by its shape. It had grown around the places where the old clans once stood. New buildings covered old ground. The faces changed. The routines continued.
-
-A boy ran past the old woman.
+A boy ran past her.
 
 She caught the back of his shirt before he reached the road.
 
@@ -140,68 +144,101 @@ The boy laughed and twisted free.
 
 The scene moved on.
 
-Madara followed the street to a small shop. A man stood behind the counter, counting coins. A woman complained about the price of rice. Their argument ended when the man placed an extra bundle in her bag.
+At a small shop, a man counted coins while a woman complained about the price of rice.
+
+"You charged me more yesterday," she said.
+
+"Yesterday the road was open."
+
+"And today?"
+
+"Today the road is gone."
+
+She looked at the empty street. Then she placed two coins on the counter.
+
+The man pushed one back.
+
+"Take the extra bundle."
+
+"I didn't ask for charity."
+
+"Good. I don't have any."
+
+She took the bundle.
 
 There was no grand peace in the scene. No ceremony. No agreement signed by the great nations.
 
 Only people making room for one another because the day had to continue.
 
-Madara stood there longer than he intended.
+Madara stayed a moment longer than he intended.
 
 Another dream opened beneath the same street.
 
-A woman stood in a narrow kitchen, turning a bowl between her hands. A small boy sat at the table, watching her. His forehead protector lay beside his plate. He asked whether his father would return before the first snow.
+A woman stood in a narrow kitchen, turning a bowl between her hands. A small boy sat at the table. His forehead protector lay beside his plate.
+
+"Will Father return before the first snow?" the boy asked.
 
 The woman paused.
 
 "That depends on the road."
 
-The boy frowned. "That's not an answer."
+"That's not an answer."
 
 "No," she said. "It isn't."
 
 She sat across from him. The boy pushed half his food toward her. She accepted it.
 
-The dream did not promise that the father would return. It gave them one more meal together while the answer remained unknown.
+The dream had not promised that the father would return. It gave them one more meal together while the answer remained unknown.
 
-The dream changed again.
+Madara studied the woman's face.
 
-He saw a battlefield covered in snow. A young shinobi lay beneath a tree, his hand resting on a cracked forehead protector. Another boy stood over him, unable to move.
+The scene began again.
 
-The scene was not a dream of victory. It was a memory the sleeper had carried into the illusion.
+The boy asked the same question.
 
-The Infinite Tsukuyomi had not erased the mind that entered it. It had taken the shape of what the mind wanted and built a world around it. Old grief could remain beneath the surface. A person could receive what they had lost and still carry the knowledge of losing it.
+The woman gave the same answer.
 
-Madara touched the nearest root.
+The bowl turned in her hands.
+
+The meal remained unfinished.
+
+The dream had made a moment last. It had not given either of them another day.
+
+He touched the nearest root.
 
 The tree answered.
 
-He felt the sleeping minds in their thousands. Their dreams overlapped, but they did not become one. Each person held a separate life. Each life required the others to remain outside it.
-
-He withdrew his hand.
+He felt the sleeping minds in their thousands. Their dreams overlapped, but they did not become one. Each person held a separate life. Each life remained inside a boundary he had made.
 
 The moon's reflection shone above the branches.
 
-For seventy years he had prepared for this moment. He had imagined the silence after war, the end of the cycle, the day no child would be sent to a battlefield because a village needed another weapon.
+For decades he had prepared for this moment. He had imagined the silence after war, the end of the cycle, the day no child would be sent to a battlefield because a village needed another weapon.
 
 He had never imagined the silence would contain so many separate voices.
 
+Madara opened his eyes.
 
-Naruto and Sasuke were still standing.
+The Susanoo still stood.
 
-The roots had tightened around the Susanoo's legs. Sakura had found a cut in Kakashi's arm and wrapped it with a strip of cloth. The two boys watched Madara descend.
+Naruto watched him descend. Sakura had wrapped Kakashi's shoulder. Obito sat against the inside of the armor, one hand pressed to his chest. His breathing came in shallow pulls.
 
-Naruto's gaze stayed on him.
+Naruto's gaze stayed on Madara.
 
-"Did you see it?"
+"Did you see them?"
 
 Madara said nothing.
 
-"Everyone's dream. You looked at them, didn't you?"
+"All those people. You looked inside their dreams."
 
-The boy's voice had lost some of its force. His eyes had not.
+"Your concern is misplaced."
+
+"Then tell me what I missed."
 
 Madara raised his staff.
+
+"Each person has been given what they desire."
+
+"That's not what I asked."
 
 "Your dream is a private room. You have mistaken it for a world."
 
@@ -209,14 +246,38 @@ Naruto stepped forward.
 
 "Then open the door."
 
-The words crossed the field.
+Sasuke glanced at him. "Stop trying to make him answer."
 
-Madara's staff lowered by a fraction.
+"Someone has to."
 
-The red moon burned above them.
+"He's not going to explain himself."
 
-He looked at Naruto, then at Sasuke.
+Madara's gaze settled on Sasuke.
 
-The battle had become something else.
+"You understand the value of a private room, Uchiha."
 
-He had yet to decide what.
+Sasuke's grip tightened around his sword.
+
+"Don't pretend you know what I want."
+
+A root struck the Susanoo. The armor shuddered.
+
+Obito pushed himself upright. Kakashi caught his shoulder.
+
+"Stay down," Kakashi said.
+
+Obito pulled away. "I can stand."
+
+"You're barely breathing."
+
+"Then don't make me waste it arguing."
+
+Madara watched them.
+
+The tree held the world in place. The five inside the Susanoo continued to struggle, each for a reason the dream could not supply.
+
+He returned his attention to the battlefield.
+
+The next exchange would decide whether they could keep standing.
+
+The moon burned red above them.
