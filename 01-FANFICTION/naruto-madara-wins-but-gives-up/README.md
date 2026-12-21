@@ -3,7 +3,7 @@
 - **Project ID:** `naruto-madara-wins-but-gives-up`
 - **Status:** ARCS 1–3 WORKING DRAFT — LATER ARCS IN PLANNING
 - **Format:** Long-form Naruto alternate-universe fanfiction
-- **Current manuscript:** Arc 1 (5 draft chapters), Arc 2 (24 draft chapters), Arc 3 (5 draft chapters)
+- **Current manuscript:** Arc 1 (5 draft chapters), Arc 2 (24 draft chapters), Arc 3 (17 draft chapters)
 - **Source of truth:** This project's AU Canon, with selected inherited decisions from the earlier project's maintained rewrite pipeline
 
 ## Core premise
