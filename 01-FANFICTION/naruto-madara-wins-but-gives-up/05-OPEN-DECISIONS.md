@@ -3,7 +3,7 @@
 This file contains only matters not settled by the current AU Canon or the inherited rewrite decisions. A question appearing here is not approved by implication.
 
 ## Madara and the release
-- Exact place Madara goes after leaving the battlefield, and how/when his later presence is shown.
+- Exact place within the treaty land where Madara resides, and how/when his later presence is shown. Established baseline: he lives offstage in the land named by his terms and is rarely seen.
 - Whether Madara's ability to recast the Infinite Tsukuyomi is tested or merely treated as a credible threat by the Five Kage. The current draft's line that one thought could restore the reflection should be preserved unless the author changes it.
 - Whether Madara makes a public statement or leaves only the five witnesses' account.
 - What, if any, surveillance or contingency the villages attempt. Do not invent a plan that can neutralize Madara.
