@@ -42,7 +42,7 @@ Before he reached them, he looked across the plain. A shinobi from the Sand hung
 
 They had fought on the same side during the war. Now the tree held them in the same branch.
 
-Among the suspended figures stood Minato Namikaze, the Fourth Hokage. The Edo Tensei body that had fought beside the alliance was held among the living. His face was turned toward the sky, frozen beneath the moon's reflection.
+Among the cocooned shinobi stood Minato Namikaze, the Fourth Hokage. His Edo Tensei body, which had fought beside the alliance, was held in the tree with the others. His face was turned toward the sky, frozen beneath the moon's reflection.
 
 Madara had spent a lifetime imagining this silence.
 
@@ -164,7 +164,7 @@ The roots recoiled.
 
 Madara watched the boy's hand.
 
-For an instant, the battlefield was replaced by a market street. A woman argued over vegetables. A child darted between two adults. Someone laughed from a doorway.
+For an instant, a fragment of a sleeper's dream surfaced at the edge of his awareness. A woman argued over vegetables. A child darted between two adults. Someone laughed from a doorway.
 
 The image vanished.
 
