@@ -26,6 +26,7 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - The protected, awake group is **Sasuke, Naruto, Sakura, Kakashi, and Obito**. Madara is also awake. Everyone else caught by the technique is asleep in a cocoon.
 - Do not place Naruto, Sasuke, Sakura, Kakashi, or Obito inside a personal Infinite Tsukuyomi dream while they remain protected and awake.
 - Madara may observe the dreams of actual cocooned sleepers. A dream attributed to a named character must belong to someone actually caught by the technique.
+- Madara's perception can pass through the network in a compressed instant. The dream sequence may feel extended to him, while only a heartbeat passes on the battlefield. His body and active techniques do not pause; Limbo and the roots continue to pressure the Susanoo while his awareness moves through the dream network.
 - Madara may remember events he personally witnessed or knew. Do not attribute memories, private knowledge, or observations to Black Zetsu's absorption; no absorption occurs in this continuity.
 
 ## 3. Dream-time, bodies, and the God Tree
