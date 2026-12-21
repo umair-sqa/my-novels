@@ -117,3 +117,9 @@ The one held beyond the stone was Kaguya Ōtsutsuki. Black Zetsu did not serve h
 Kaguya remained sealed.
 
 Black Zetsu intended to change that.
+
+It traced the next line with one black nail. The pattern continued beyond the chamber, beneath the ridge and farther into the country. One fragment could show it where the seal had been damaged. It could not show how to open it.
+
+The creature needed more traces.
+
+It would find them.
