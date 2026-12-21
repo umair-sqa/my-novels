@@ -50,7 +50,7 @@ A's jaw tightened.
 
 "We are."
 
-The answer did not satisfy him. It did not need to.
+A looked toward the growing stack of reports and said nothing.
 
 Gaara studied the map. "The northern report gives us a landmark. We can send a sensory pair to confirm the position. They should travel light and return by the same route."
 
