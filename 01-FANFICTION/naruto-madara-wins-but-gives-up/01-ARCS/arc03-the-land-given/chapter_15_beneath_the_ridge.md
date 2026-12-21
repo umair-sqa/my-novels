@@ -1,4 +1,4 @@
-# Chapter 15 — Beneath the Ridge
+# Chapter 15: Beneath the Ridge
 
 Black Zetsu had learned to recognize the difference between a sealed place and a dead one.
 
@@ -28,20 +28,30 @@ Madara had chosen to stop.
 
 Black Zetsu had not.
 
-The stone held something older than the villages. Something Madara had never understood. The creature had not followed his interpretation of the tablet. It had searched through the traces left by the old power beneath the world.
+It moved along the wall, following the shallow grooves. Some ended in fractures. Others disappeared beneath mineral deposits. The roots had disturbed the upper layers, but the old work remained deeper in the ridge.
 
-The seal was not a single mark.
+It pressed one hand against a narrow seam.
 
-The lines continued beyond the wall, branching through the ridge. Some had been broken by roots. Others remained buried.
+The pulse moved away from it.
 
-Black Zetsu pressed its cheek against the stone.
+Black Zetsu followed.
 
-A presence remained beyond it.
+The passage turned twice and descended into a chamber barely wide enough for its body. The ceiling had collapsed at one end. Beyond the rubble, a line of markings continued across the floor and climbed the far wall.
 
-Not awake.
+The creature scraped away the loose stone.
 
-Not free.
+A shape emerged. Not a face. Not a name. A pattern that repeated the same crossing line it had found above.
 
-The creature withdrew into the dark and began tracing the lines with its fingers.
+It had seen that pattern before.
 
-It had found the first part of the path.
+The memory did not come from Madara. He had never known this place. The tablet had given him a story about the world's past, but the stone beneath the ridge held something older than his interpretation.
+
+Black Zetsu leaned closer.
+
+A pulse answered from beyond the wall.
+
+It had no need to hurry. The seal had endured for ages. It would not break because the creature wanted it to.
+
+But it could be understood.
+
+Black Zetsu began clearing the next section.
