@@ -80,6 +80,34 @@ Naruto stood near the window. He wanted to object. He wanted to say he could spe
 
 The conversation moved on before he chose.
 
+Neji and Hinata reached Konoha two days after Naruto. Their stretcher party had followed the inspected eastern route, stopping at each relay while the supports were checked. Neji was taken to the hospital for further treatment. Hinata stayed beside him.
+
+Naruto visited that afternoon.
+
+Neji looked up from the pillow. "You made it."
+
+"Road was bad."
+
+"I heard."
+
+Naruto pulled a chair closer. "How are you?"
+
+"Still here."
+
+Hinata glanced between them. "The medic says he can start walking short distances once the swelling goes down."
+
+Neji's fingers brushed his forehead. The skin was bare. He lowered his hand.
+
+Naruto saw it. He did not ask.
+
+"Come find me when they let you out," Naruto said.
+
+Neji gave him a tired look. "You make it sound as if I have a choice."
+
+"You don't."
+
+For the first time, Neji's mouth moved toward a smile.
+
 On the third day, Minato was cleared to walk in the hospital courtyard with a medic nearby. Kushina followed in a wheelchair and complained about every uneven stone. Naruto walked on Minato's other side.
 
 At the far wall, Minato stopped.
@@ -169,6 +197,22 @@ She glanced toward the room.
 "Let them do that."
 
 Naruto watched her walk away.
+
+Several days later, a medical convoy arrived from the ruined headquarters. Shikaku and Inoichi had been cleared to travel after their condition improved. The approach from the headquarters to the eastern stretcher crossing had been reinforced and inspected from both ends. The convoy followed that route, then joined the inspected eastern road to Konoha. Shikaku and Inoichi travelled on supported stretchers with a medic assigned to each. Shikamaru and Ino walked beside them.
+
+The journey took five days. They stopped at the relay stations for medical checks and to let the carriers rest. No one tried to make the trip faster than the route allowed.
+
+At the hospital, Shikaku looked at his son.
+
+"You kept the map?"
+
+Shikamaru held up the folded sheet. "You told me to."
+
+Shikaku took it, checked the markings, and handed it back.
+
+"Good."
+
+Inoichi reached for Ino's hand. She held on while the medics moved him into the ward.
 
 The days gave them chances to become a family, one conversation at a time. Some conversations ended badly. Some ended with laughter. Kushina learned that Naruto pushed vegetables to the edge of his plate whenever she told him to eat them. Minato learned that Naruto could not sit still through a whole medical examination. Naruto learned that his mother hummed when she was thinking and that his father went quiet, turning his cup slowly between his hands, when he could not find the right words.
 
