@@ -123,7 +123,7 @@ The first audit pass has been applied to the working chapters. This is a targete
 
 ### Developmental issues still open
 
-- **Chapter length and scene depth:** The current 24 chapters total approximately 26,300 words, averaging about 1,100 words. Eleven chapters are under 1,000 words. Several major beats still read as compressed scene drafts rather than fully developed web-novel chapters.
+- **Chapter length and scene depth:** The current 24 chapters total approximately 26,800 words, averaging about 1,120 words. Ten chapters are under 1,000 words. Several major beats still read as compressed scene drafts rather than fully developed web-novel chapters.
 - **The recovery-to-travel stretch:** Chapters 9–13 need more lived detail around Konoha's discovery, the route inspections, the departure delays, and the actual journey. Do not add filler; deepen the people, obstacles, and consequences already present.
 - **Naruto's reunion and family development:** Chapters 14–15 establish the right emotional boundary, but the first reunion and the early days together still move quickly. Add specific interactions that build trust without resolving the missing childhood.
 - **A and Bee reunions:** Chapters 16–17 have the right separate placement and character contrast, but both are short. Give each reunion more personal history and a more consequential exchange.
