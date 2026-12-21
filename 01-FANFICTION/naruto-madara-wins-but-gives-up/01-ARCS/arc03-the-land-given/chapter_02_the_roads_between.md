@@ -26,6 +26,26 @@ Mei put a hand between them before the argument could grow teeth.
 
 "Then it is a route with a condition," Minato said. "Mark the condition. No one should read a line on this map and mistake it for a promise."
 
+Naruto had spent the first hour reading the reports from the smaller countries. He pushed one sheet toward the center.
+
+"This one says the bridge is open."
+
+"That is what the report says," Ōnoki replied.
+
+"The same report says a cart fell through it."
+
+"Then it is open to people who can walk."
+
+"Not to the grain wagon."
+
+"No."
+
+"Then it isn't open."
+
+Ōnoki stared at him. "You want every road described in a different color?"
+
+"I want the people sending supplies to know whether their wagons will reach the other side."
+
 Gaara moved one of the markers.
 
 "This settlement has asked for grain twice. The first shipment reached them. The second did not. Their messenger says the bridge is gone."
@@ -114,7 +134,33 @@ A stayed in his chair.
 
 "No," Gaara said. "It is the problem."
 
-Minato looked at the blank spaces between the marks.
+Naruto looked at the blank spaces between the marks.
+
+"Some will come to Konoha."
+
+"Some," Minato said.
+
+"Some will go to Suna. Some to the coast. Some won't go anywhere near a village."
+
+A crossed his arms. "And what do you want us to do? Make a place for every person who doesn't like their old home?"
+
+"No," Naruto said. "I want us to stop treating them like a shipment that went missing."
+
+Mei watched him. "You are asking the villages to accept people who may not want to owe them anything."
+
+"Yes."
+
+"And what do you offer in return?"
+
+Naruto did not answer at once.
+
+"Nothing they don't choose."
+
+A gave him a long look. "That answer will make you popular with the people who have to pay for it."
+
+"Maybe they should hear it from the people who need a place to go."
+
+Gaara's gaze rested on the map.
 
 "We will need to hear from the settlements that receive them. Not only the governments that lost them."
 
@@ -123,6 +169,28 @@ A stood again, this time without anger.
 "Send the first requests. We can argue over the rest when the answers come."
 
 The meeting ended with more work than certainty.
+
+Outside, Naruto found Minato speaking with a courier.
+
+"Tomorrow?" Naruto asked.
+
+"The survey teams leave tomorrow."
+
+"Who is going?"
+
+"Two civilian route assessors, one medic, and a shinobi escort from each country that approved the route."
+
+"That sounds like a lot of people for one bridge."
+
+"It is a lot of people for a bridge that might collapse."
+
+Naruto looked toward the road.
+
+"Are we going to keep doing this one bridge at a time?"
+
+Minato followed his gaze.
+
+"Until we know which bridges can hold."
 
 ***
 
