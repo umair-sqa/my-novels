@@ -1,6 +1,32 @@
 # Chapter 4 — The Last Test
 
 Madara stood beneath the God Tree.
+The air beneath the tree smelled of wet earth and crushed leaves. The battlefield beyond the roots had gone quiet. The moon's red light reached through the branches in long, narrow bars.
+
+Madara could hear the survivors moving.
+
+A wounded shinobi dragged himself across the ground. Someone called for a medic. A kunai struck stone and rolled to a stop.
+
+The sounds belonged to a world that had already lost.
+
+He had expected the end of war to sound different.
+
+A branch shifted overhead. A cocoon turned slowly in the wind. The sleeper inside wore the forehead protector of the Mist.
+
+Madara remembered the village's bloodline purges. The children hidden by families who feared their own neighbors. The clan that had chosen death rather than capture.
+
+The dream could give those children a safe house. It could give their parents another morning.
+
+It could also keep them there forever.
+
+He looked at the sleeper's face.
+
+The man had a scar across his cheek. His lips moved in sleep. Madara could not hear the words.
+
+He lowered his hand from the trunk.
+
+The memory of Hashirama came with the motion.
+
 
 The roots moved around him. Their pale surfaces carried the chakra of the sleeping world. Every cocoon hung from a branch. Every life remained held inside the dream.
 
