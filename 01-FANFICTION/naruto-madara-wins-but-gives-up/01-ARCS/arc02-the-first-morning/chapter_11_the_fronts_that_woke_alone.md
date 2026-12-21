@@ -14,7 +14,7 @@ Kakashi read the message twice.
 
 "Twenty-three confirmed. More may be under the western storehouse. We couldn't reach it."
 
-Hiruzen looked toward the route captain.
+Kakashi looked toward the route captain.
 
 "Can we send a stretcher team?"
 
@@ -22,13 +22,13 @@ Hiruzen looked toward the route captain.
 
 The runner swallowed. "They asked whether help was coming."
 
-Hiruzen folded the report.
+Kakashi folded the report.
 
 "Tell them the truth. A team will come when the route can carry it. Until then, they should keep their wounded sheltered and send no one into the storehouse."
 
 The runner looked as if he wanted a different answer.
 
-Hiruzen did not give him one.
+Kakashi did not give him one.
 
 By the end of the afternoon, three more messages had arrived. None described the same conditions.
 
@@ -42,7 +42,7 @@ A stood beside her.
 
 "Then we send supplies."
 
-"With what carriers?" Tobirama asked. "And by which road?"
+"With what carriers?" the route captain asked. "And by which road?"
 
 A's jaw tightened.
 
@@ -84,7 +84,7 @@ A stepped forward. "Where?"
 
 "At a field station south of the old northern road. He was with wounded samurai and two allied companies. The station had been cut off when the roots crossed the road. He is alive. His left shoulder is injured, but he is conscious and directing the work."
 
-"How did this reach us?" Hiruzen asked.
+"How did this reach us?" Kakashi asked.
 
 "The search party sent a runner to the eastern relay. The runner came by the inspected footpath. It took him most of the day."
 
@@ -108,7 +108,7 @@ The samurai officer bowed.
 
 "I'll carry the answer."
 
-"Wait," Hiruzen said. "Take a copy of the route marks. If the path has changed, don't follow the old line blindly."
+"Wait," Kakashi said. "Take a copy of the route marks. If the path has changed, don't follow the old line blindly."
 
 The officer accepted the map.
 
