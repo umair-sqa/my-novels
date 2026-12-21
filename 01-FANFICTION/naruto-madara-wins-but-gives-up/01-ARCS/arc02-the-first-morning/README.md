@@ -21,8 +21,8 @@ The following sequence is a working structure. Chapter boundaries and titles can
 5. **The Fourth Hokage** — Obito revives Minato and Kushina at their graves in Konoha and dies at the battlefield. Naruto remains at the battlefield; his parents remain in Konoha.
 6. **The Names on the Board** — The camp begins a verified accounting of the living, injured, missing, and confirmed dead.
 7. **The Headquarters** — Shikamaru and Ino travel to the ruined headquarters and reunite with their fathers. Mifune's location remains unconfirmed.
-8. **The Call to the Commanders** — The Five Kage establish provisional recovery and communication priorities from the reports actually received. They do not authorize a pursuit of Madara or pretend they can challenge him.
-9. **The Cemetery Gate** — A Konoha patrol discovers Minato and Kushina on the second morning and takes them to the hospital. The message waits for a safe route.
+8. **The Call to the Commanders** — On the third day, the Five Kage establish provisional recovery and communication priorities from the reports actually received. They do not authorize a pursuit of Madara or pretend they can challenge him.
+9. **The Cemetery Gate** — A Konoha patrol discovers Minato and Kushina on the third morning and takes them to the hospital. The message waits for a safe route.
 10. **The Eastern Crossing** — Tobirama's teams test foot and stretcher routes separately. No unverified road is treated as safe.
 11. **The Fronts That Woke Alone** — Reports arrive from distant fronts and smaller allied nations. The samurai locate Mifune at a field station; his condition and route are reported.
 12. **The First Departures** — People leave in stages. The Konoha report about Minato and Kushina reaches the battlefield, and Naruto prepares to travel.
