@@ -102,7 +102,7 @@ Sakura caught his wrist and turned his arm. The cut had reopened. She cleaned it
 
 "You're no use to anyone if you collapse."
 
-Naruto looked toward the camp. Minato was moving between the supply line and the injured, appearing with water, blankets, and medical kits. Each trip left him standing a little longer before he vanished again.
+Naruto looked toward the camp. Minato was moving between the supply line and the injured, appearing at the kunai markers with water, blankets, and medical kits. Each trip left him standing a little longer before he vanished again.
 
 "He's doing too much," Naruto said.
 
@@ -116,7 +116,7 @@ Sakura tied the bandage.
 
 Naruto found Minato near the eastern edge of the camp. The Fourth Hokage was speaking to a sensory ninja, one hand resting on the man's shoulder as he studied the marked route.
 
-"Father."
+"Dad."
 
 Minato turned.
 
@@ -156,7 +156,19 @@ Minato touched his shoulder once.
 
 Naruto almost argued. Then he turned.
 
-At the edge of the camp, Sasuke was helping Kakashi move a wounded shinobi onto a stretcher. His left arm trembled when he lifted.
+At the edge of the camp, Sasuke had taken charge of the outer search line. He had sent two teams to mark unstable root channels and kept a third away from the fallen trunk. When a scout returned with a report of movement beneath the eastern slope, Sasuke went himself.
+
+He came back with blood on his sleeve and a map scratched into a flat piece of bark.
+
+"That side is unsafe," he told Tobirama. "The ground is hollow. Send the search team around the ridge."
+
+Tobirama checked the marks. "You found the old drainage channel."
+
+"I found where it collapsed."
+
+"Useful distinction."
+
+Sasuke handed him the map, then helped Kakashi move a wounded shinobi onto a stretcher. His left arm trembled when he lifted.
 
 Naruto approached.
 
@@ -286,7 +298,7 @@ Tobirama pointed to the map.
 
 Minato nodded.
 
-Naruto watched his father disappear with Sakura's assistant.
+Naruto watched his father disappear with Sakura's assistant. The marked kunai stayed planted at the route's ends. Minato could reach those points; the teams still had to carry the wounded from the places between them.
 
 The camp had begun to take shape. A shelter stood where there had been open ground. Water moved through a cleared channel. Search teams had routes. The wounded had names written beside them.
 
