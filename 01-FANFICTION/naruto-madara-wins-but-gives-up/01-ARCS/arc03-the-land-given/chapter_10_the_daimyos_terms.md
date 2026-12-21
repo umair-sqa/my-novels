@@ -1,6 +1,6 @@
 # Chapter 10 — The Daimyō's Terms
 
-The Fire Daimyō received Minato in a room with no windows.
+While the survey party worked the northern boundary, the Fire Daimyō received Minato in a room with no windows.
 
 The River court had sent its representative to the same meeting. Neither ruler had agreed to sit beside the other. A narrow table divided the room, with the land records laid across it.
 
