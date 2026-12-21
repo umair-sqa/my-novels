@@ -63,6 +63,44 @@ For an instant, the ring opened.
 Naruto moved through the gap.
 
 Madara's staff met him.
+The blow caught Naruto across the shoulder. He hit the ground and rolled, leaving a line of blood across the stone.
+
+Sasuke drove the Susanoo forward.
+
+Madara turned the staff and caught the sword near its base. The blue blade shuddered. Cracks spread from the point of contact.
+
+Sasuke pushed.
+
+The ground broke beneath the giant's feet.
+
+Madara lifted one hand. A Truth-Seeking Orb moved behind his shoulder and shot toward the Susanoo's chest. Sasuke twisted the giant sideways. The orb cut through the outer armor and continued into the ridge beyond.
+
+Naruto rose behind Madara.
+
+Two clones came with him. One struck low. The other aimed for Madara's shoulder. Madara turned, caught the first by the throat, and sent the second flying with a sweep of his staff.
+
+The real Naruto drove a Rasengan into Madara's back.
+
+The attack landed.
+
+Madara slid several feet. The wound began closing before he stopped.
+
+Naruto stepped back, breathing hard.
+
+"That got through."
+
+"Once," Sasuke said.
+
+Madara looked at the place where the Rasengan had struck. The golden chakra had burned through the Ten-Tails' outer protection. The wound was already narrowing.
+
+He turned toward Naruto.
+
+The boy's stance had changed. His right shoulder hung lower. His left hand remained open, ready to form another Rasengan.
+
+Madara raised the staff.
+
+The next exchange would end the boy's strength.
+
 
 The blow stopped the Rasengan and sent a shock through the ground. Naruto's arm went numb. He twisted before the follow-up and rolled beneath the staff.
 
