@@ -25,6 +25,96 @@ Sasuke's sword came down.
 The Yin-dark edge cut through the shadow's shape. It vanished into the air.
 
 Madara watched from above.
+Sasuke counted the roots.
+
+The first ring had risen around them. The second crossed behind it. The third came from beneath the broken ground. Their movement was too coordinated to be natural. Madara was directing them through the tree.
+
+"He's closing the field," Sasuke said.
+
+Naruto wiped his mouth. "Then we break out."
+
+"That's what he wants."
+
+"Got a better idea?"
+
+Sasuke's eye shifted toward the far ridge. "Make him move."
+
+Naruto grinned.
+
+He formed a dozen clones. They scattered in different directions, each carrying a portion of his chakra. Two ran along the ground. Four leapt toward the branches. The rest charged straight at Madara.
+
+The first root struck.
+
+A clone burst into smoke.
+
+The second root swept low. Naruto's real body slid beneath it and drove a Rasengan into the trunk. The wood twisted. A crack ran through the branch network.
+
+Madara's gaze moved.
+
+Sasuke used the opening.
+
+The Susanoo's sword came down on the weakened root. The blade split it. The branch recoiled, dragging several others with it.
+
+For an instant, the ring opened.
+
+Naruto moved through the gap.
+
+Madara's staff met him.
+
+The blow stopped the Rasengan and sent a shock through the ground. Naruto's arm went numb. He twisted before the follow-up and rolled beneath the staff.
+
+Sasuke appeared on Madara's flank.
+
+The sword carried a thin, dusk-dark sheen. Madara turned. Kusanagi struck his side and left a shallow wound.
+
+The wound began to close.
+
+The Yin chakra clung to it.
+
+Madara's expression changed by almost nothing.
+
+Sasuke withdrew before the staff could catch him.
+
+Naruto saw the opening and drove forward again. Madara formed a Truth-Seeking Orb between them. The Rasengan struck it. Gold light burst across the field, and both techniques broke apart.
+
+The shockwave threw Naruto backward.
+
+Sasuke caught him with the Susanoo's arm.
+
+"You're getting predictable," Sasuke said.
+
+Naruto coughed. "You say that every time."
+
+"Because you keep doing it."
+
+"Then keep up."
+
+Madara raised his hand.
+
+The remaining roots converged.
+
+Sasuke understood the pattern too late. The branches were not aiming for the Susanoo. They were closing the ground beneath it, cutting off every place where the giant could plant its feet.
+
+He pulled the Susanoo upward.
+
+A root struck the heel.
+
+The giant tilted.
+
+Naruto jumped clear, but another branch caught his ankle. He cut through it with a burst of chakra and landed hard.
+
+Sakura ran toward him.
+
+"Stay back!" Kakashi shouted.
+
+The next root struck between them.
+
+Dust filled the clearing.
+
+When it settled, Naruto was on one knee. Sasuke's Susanoo had lost a section of its leg. Madara stood beyond the broken roots, untouched.
+
+He had not needed to hurry.
+
 
 The boys had learned to use the ground against his invisible bodies. They adapted quickly. Their movements carried the memory of every exchange.
 
