@@ -110,7 +110,7 @@ Minato eased himself back into the chair. Naruto stayed close, one hand gripping
 
 "How long have you been here?" Naruto asked.
 
-"Since the second day," Minato said. "We were found at the cemetery."
+"Since the third day," Minato said. "We were found at the cemetery."
 
 "Why didn't you come?"
 
