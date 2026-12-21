@@ -82,7 +82,7 @@ Sasuke glanced at him.
 
 "She'll know you're her son."
 
-"That's not what I asked."
+"I mean when she looks at me. Will I be a stranger to her?"
 
 Sasuke rested his head against the wall.
 
