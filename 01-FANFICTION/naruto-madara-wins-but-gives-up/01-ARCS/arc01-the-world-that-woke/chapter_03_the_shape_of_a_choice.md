@@ -113,6 +113,40 @@ The wound began to close.
 The Yin chakra clung to it.
 
 Madara's expression changed by almost nothing.
+The staff struck the ground.
+
+A circle of force spread outward. The broken ridge collapsed beneath Naruto's feet. He jumped, but the ground rose with him, carrying him toward the roots.
+
+Sasuke pulled the Susanoo's arm across the gap. Naruto landed against its palm. The giant caught him and swung him behind its shoulder.
+
+Madara followed.
+
+A Limbo shadow appeared beside the Susanoo. Sasuke saw it move and turned the giant's head. The shadow's strike passed through the armor and struck the ground beyond.
+
+Naruto sent a clone after it.
+
+The clone vanished.
+
+The second shadow attacked from the opposite side. Sasuke's Rinnegan tracked it, but the cooldown on his space-time shift had not passed. He used the Susanoo's sword instead, cutting through a pillar and bringing the stone down across the shadow's path.
+
+The ground buckled.
+
+Naruto drove a Rasengan into the opening.
+
+The shadow disappeared.
+
+Madara's staff came down.
+
+Sasuke raised the Susanoo's blade. The impact sent a crack from the hilt to the tip. Blue light scattered across the field.
+
+The giant held.
+
+For one breath, the two powers pressed against each other.
+
+Then Madara pushed.
+
+The Susanoo dropped to one knee.
+
 
 Sasuke withdrew before the staff could catch him.
 
