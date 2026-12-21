@@ -1,4 +1,4 @@
-# Chapter 4 — The Uninvited Guest
+# Chapter 4: The Uninvited Guest
 
 The third day's conference began with the territory map.
 
