@@ -27,6 +27,58 @@ The world resisted.
 The roots had carried the genjutsu through every branch and every cocoon. The moon held the final reflection. Madara drew his chakra back through the same path he had used to spread it.
 
 The process tore through the God Tree.
+The roots beneath the battlefield began to withdraw.
+
+They did not vanish at once. Some had grown through buildings. Others had wrapped around bridges, watchtowers, and the walls of villages. Their retreat shook the ground. Stone cracked. Roofs collapsed. Rivers changed course where the roots had blocked their channels.
+
+Madara felt each movement through the chakra network.
+
+He could have stopped the collapse and kept the people suspended. The technique remained within reach. One thought could restore the red reflection.
+
+His fingers twitched.
+
+The moon's eye had almost closed.
+
+He looked toward the cocooned people.
+
+A child fell from a low branch. Naruto caught him against his chest. The child woke with a sharp cry and struck Naruto's shoulder in panic.
+
+"Easy. You're safe."
+
+The boy struggled.
+
+Naruto held him until the blows weakened. Then he lowered him beside Sakura.
+
+"Check his breathing."
+
+Sakura put two fingers against the child's neck. "He's breathing. Give him room."
+
+The child stared at the sky. His eyes moved from Naruto to the broken tree and back again.
+
+"Where's my mother?"
+
+Sakura looked toward the branches.
+
+"We'll find her."
+
+She did not promise more.
+
+Kakashi carried another survivor past them. The man's legs hung limp. Kakashi's vest was torn, and blood had soaked through the bandage on his shoulder.
+
+"There's a group near the western ridge," he said. "Some are still caught in the roots."
+
+Sasuke turned.
+
+"I'll go."
+
+Naruto looked at Madara once, then followed him.
+
+The two moved toward the fallen branches.
+
+Madara watched them leave.
+
+The world had begun asking them for work. It would ask for more than they could give.
+
 
 Branches cracked.
 
