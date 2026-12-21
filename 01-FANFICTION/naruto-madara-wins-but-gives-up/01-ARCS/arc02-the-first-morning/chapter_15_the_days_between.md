@@ -220,6 +220,36 @@ He began to recognize them.
 
 That was different from knowing them.
 
+That evening, Naruto found Sasuke on the hospital roof. Sasuke sat on the low wall, one knee raised, watching the workers clear the street below.
+
+"You can go back to the treaty land," Naruto said.
+
+"I know."
+
+"Then why are you still here?"
+
+Sasuke glanced at him. "You asked me to come."
+
+"I didn't."
+
+"You didn't have to."
+
+Naruto sat beside him. The hospital windows glowed behind them.
+
+"I don't know how to be around them."
+
+"Then stop acting like there's a right way."
+
+Naruto looked down at the street. "You make it sound simple."
+
+"It isn't."
+
+Sasuke stood and brushed dust from his trousers.
+
+"Come on. You're going to miss dinner."
+
+Naruto followed him down.
+
 The village continued rebuilding around them. The hospital reopened two wards. The academy moved its classes into temporary rooms. The memorial stones were cleaned, but no one pretended that the names had become easier to read.
 
 The war had ended.
