@@ -68,29 +68,25 @@ Kakashi moved closer.
 
 "Both are true," Mei said.
 
-"Then we report both."
+"Then that's what we tell them," Kakashi replied.
 
 A looked toward the entrance.
 
-"Are we going after him?"
+"What do we tell the villages about him?"
 
-The question silenced the room.
+Kakashi answered.
 
-Tsunade did not answer immediately.
+"That he released the dream and left. We don't know where he went or what he intends to do next."
 
-"We are not sending an exhausted force into unknown ground while our wounded are still trapped beneath debris."
+Ōnoki's mouth tightened.
 
-"That is not the same as deciding to leave him alone."
+"That won't reassure anyone."
 
-"No," she said. "It isn't."
+"It shouldn't," Tsunade said. "We have no answer for what happens if he returns. Right now, we have people still trapped and villages that haven't heard the truth."
 
-Gaara looked at the map.
+Mei looked at the map.
 
-"We should record that no pursuit has been authorized. We should also record that his departure has not been accepted as peace."
-
-Ōnoki nodded once.
-
-"Put it in the report."
+"Then tell them what we know. Nothing more."
 
 A remained standing.
 
