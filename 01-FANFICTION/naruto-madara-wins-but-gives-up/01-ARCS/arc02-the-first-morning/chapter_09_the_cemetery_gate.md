@@ -130,7 +130,7 @@ Minato sat beside her. He did not reach for her until she held out her hand.
 
 The nurse left them alone.
 
-Outside, the village command received the report. Tsunade was not in Konoha. The senior staff sent a second message to the battlefield camp, requesting confirmation of the circumstances and instructions for the two patients' care. The message would have to travel by runner. No one could assume the Kage had already heard.
+Outside, the village command received the report. Tsunade was not in Konoha. The senior staff prepared a sealed report for the battlefield command. No one claimed that Tsunade had already heard the news. A runner would carry it only when the route to the battlefield had been confirmed safe; until then, Konoha's medical staff would care for the two patients and record every change in their condition.
 
 The patrolman returned to the cemetery before the end of his shift. He stood beside the two open graves and looked at the disturbed earth.
 
