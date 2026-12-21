@@ -42,8 +42,6 @@ Before he reached them, he looked across the plain. A shinobi from the Sand hung
 
 They had fought on the same side during the war. Now the tree held them in the same branch.
 
-Among the cocooned shinobi stood Minato Namikaze, the Fourth Hokage. His Edo Tensei body, which had fought beside the alliance, was held in the tree with the others. His face was turned toward the sky, frozen beneath the moon's reflection.
-
 Madara had spent a lifetime imagining this silence.
 
 It was complete.
@@ -96,7 +94,7 @@ Naruto stepped to the front of the giant's palm.
 
 Madara looked at him.
 
-"You trapped my father," Naruto said. "Minato. The Fourth Hokage. The other Kage. The whole alliance. You call that peace?"
+"You trapped the other Kage. The whole alliance," Naruto said. "My father stood with them. You call that peace?"
 
 Madara's gaze passed over him to the cocoons.
 
