@@ -50,7 +50,7 @@ He rose again.
 
 Madara withdrew.
 
-Madara searched the edge of the technique.
+He searched the edge of the technique.
 
 There were no voices calling to him. No hidden hand guided the roots. The pattern answered the eye that had made it. The dream was complete because he had made it complete.
 
@@ -64,23 +64,7 @@ Madara opened his eyes.
 
 
 
-The image shifted.
-
-Obito stood in a different place, older, with one hand pressed against the side of his face. He watched Rin walk ahead of him. She turned. He followed.
-
-Madara withdrew.
-
-Another memory rose inside him.
-
-A memorial stone. Kakashi Hatake. The same silver hair. The same rain.
-
-Madara's fingers tightened around his staff.
-
-Madara searched the edge of the technique.
-
-There were no voices calling to him. No hidden hand guided the roots. The pattern answered the eye that had made it. The dream was complete because he had made it complete.
-
-He could feel the world waiting inside it.
+The pattern answered the eye that had made it. The dream was complete because he had made it complete.
 
 The next dream opened around a familiar face.
 
@@ -138,8 +122,7 @@ The boy beside him had never grown older.
 
 The river had never changed.
 
-Madara returned to the battlefield.
-He found another dream before he returned.
+Before returning to the battlefield, Madara found another dream.
 
 A narrow street in Konoha stretched beneath the evening lamps. A shopkeeper pulled down his shutters. Two children argued over a paper windmill. An old woman sat outside a house, listening to the sound of someone cooking inside.
 
@@ -167,21 +150,21 @@ Only people making room for one another because the day had to continue.
 
 Madara stood there longer than he intended.
 
-A different image pushed through.
+Another dream opened beneath the same street.
 
-The same street, years earlier. A young Obito stumbled through the market with a bag of groceries held against his chest. He bumped into an older woman. The bag split. Vegetables rolled across the stones.
+A woman stood in a narrow kitchen, turning a bowl between her hands. A small boy sat at the table, watching her. His forehead protector lay beside his plate. He asked whether his father would return before the first snow.
 
-People stopped to help.
+The woman paused.
 
-Obito laughed while trying to gather them. He apologized too many times. A shopkeeper waved away his coins.
+"That depends on the road."
 
-The memory belonged to Zetsu.
+The boy frowned. "That's not an answer."
 
-Madara watched it disappear.
+"No," she said. "It isn't."
 
-He had created the thing that carried these fragments. He had sent it into the world to observe, to prepare, to ensure that his plan would survive every obstacle. It had returned with the lives of people he had considered pieces on a board.
+She sat across from him. The boy pushed half his food toward her. She accepted it.
 
-He had never asked what the pieces did when he was not looking.
+The dream did not promise that the father would return. It gave them one more meal together while the answer remained unknown.
 
 The dream changed again.
 
