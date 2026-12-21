@@ -28,7 +28,7 @@ Tobirama looked over. "I heard that."
 
 Sasuke did not change expression.
 
-The first group moved after midday. It included people who could walk without assistance, two medics, a guide from Konoha, and a pair of shinobi assigned to inspect the route behind them. Naruto and Sasuke were near the rear. They had been told to keep pace with the injured and not turn the journey into a race.
+Naruto's group moved after midday. It included people who could walk without assistance, two medics, a guide from Konoha, and a pair of shinobi assigned to inspect the route behind them. Naruto and Sasuke were near the rear. They had been told to keep pace with the injured and not turn the journey into a race.
 
 Naruto disliked the order.
 
