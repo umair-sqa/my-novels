@@ -1,6 +1,6 @@
 # Chapter 17: The Watchpost's Shadow
 
-The Five Kage returned to the conference room after the boundary was marked.
+Two days after the boundary was marked, the Five Kage met again in the conference room at Konoha.
 
 Naruto took his place at the end of the table. Sasuke had remained in the territory to meet with the surveyors and deliver the signed copies to the settlements.
 
