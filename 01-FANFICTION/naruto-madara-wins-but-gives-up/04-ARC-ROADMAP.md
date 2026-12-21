@@ -30,7 +30,7 @@ The exact legal source, term, accountability, funding, and authority of the envo
 ### Arc concept: The Clause That Excludes
 Sasuke holds a small treaty territory under Madara's terms. Clause Six bars him from holding a seat in any of the Five Great Villages. The condition is coercive: the signatories accept because refusal means Madara returns. Sasuke is keeper/trustee of the land, not automatically its king.
 
-Core engines: treaty interpretation, border definition, sovereignty, neutrality, mutual defence, and Sasuke's decision about what kind of home he is trying to build.
+Core engines: the plain-language treaty, border definition, sovereignty, neutrality, mutual defence, and Sasuke's decision about what kind of home he is trying to build. Clause Six bars Sasuke personally from holding office in any of the Five Great Villages; it does not bar him from serving as keeper locally or bind the children and future generations.
 
 ### Arc concept: A Home Without a Village
 Refugees, masterless shinobi, samurai, displaced families, and people rejected by the old clan and village systems begin settling the territory. The land has a small guard and no army under the inherited Clause Seven decision. Sasuke and his companions must turn an agreement made under threat into a place where people can live.
@@ -46,7 +46,7 @@ An investigation into stolen Sharingan and falsified records leads to an abandon
 The five villages negotiate a lawful, consent-based mandate for cross-border recovery work. The mandate must be grounded in a specific request/commitment made before Obito's death, if the inherited outline's proposal is retained. Entry into another country requires that country's consent; recovered people receive neutral care pending a lawful status determination.
 
 ### Arc concept: Nine Names
-Nine naturally born children with Sharingan are recovered across multiple locations. Some also carry other kekkei genkai, including Kaguya and Yuki lines. Their individual identities, medical needs, wishes, and family histories must remain distinct.
+Nine naturally born children with Sharingan are recovered across multiple locations. Some also carry other kekkei genkai, including Kaguya and Yuki lines. Their individual identities, medical needs, wishes, and family histories must remain distinct. All nine remain in the Uchiha territory, and by the end of the story they take the Uchiha name as a chosen family identity.
 
 ### Arc concept: The Custody Question
 Competing claims are brought before a forum whose authority must be agreed in advance. The case tests whether the new territory can protect children without treating them as property of a clan, state, or benefactor.
@@ -68,7 +68,7 @@ A dispute over land, water, security, or foreign interference tests the charter 
 ## Movement V — The Shadow of the Man Who Left
 
 ### Arc concept: Madara's Empty Throne
-Madara's absence becomes a political force. Different groups invoke his victory and his withdrawal to justify competing futures. The world cannot assume he has lost the ability to repeat the Infinite Tsukuyomi. Rumours, relics, surviving loyalists, and the consequences of the dream bring his legacy back into the present.
+Madara's absence becomes a political force. He lives alone at an isolated stone watchpost on the high northern ridge inside the treaty territory, rarely seen and holding no office or force. Different groups invoke his victory and withdrawal to justify competing futures. The Five Great Villages observe the territory from a distance and share reports through Naruto; they have no reliable way to neutralize him. If signs of another casting appear, they can warn, evacuate where possible, and coordinate. Rumours, relics, surviving loyalists, and the consequences of the dream bring his legacy back into the present.
 
 ### Arc concept: The Old War's Debts
 The new order confronts crimes and institutions that predate the Infinite Tsukuyomi: stolen eyes, Root operations, clan persecution, war profiteering, and the treatment of smaller nations. Reconciliation cannot be demanded before truth and restitution.
