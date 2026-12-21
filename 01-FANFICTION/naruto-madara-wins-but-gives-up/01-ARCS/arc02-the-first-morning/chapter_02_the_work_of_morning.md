@@ -2,7 +2,7 @@
 
 The first camp formed beyond the western ridge.
 
-Tsunade took over triage as soon as she reached the shelter, with Sakura directing the medical teams beneath her. A organized the shinobi who had woken nearby into search and carrying groups. Gaara used sand to brace unstable walls and hold open passages. Mei cleared the waterlogged root channels with the shinobi assigned to her, while Ōnoki lifted heavy stone from the roads and the collapsed supply line.
+Tsunade took over triage as soon as she reached the shelter, with Sakura directing the medical teams beneath her. The Fourth Raikage organized the shinobi who had woken nearby into search and carrying groups. Gaara used sand to brace unstable walls and hold open passages. Mei cleared the waterlogged root channels with the shinobi assigned to her, while Ōnoki lifted heavy stone from the roads and the collapsed supply line.
 
 The Kage and the shinobi around them could help here because they had been caught in the same battlefield and released nearby. No reinforcements had arrived from distant villages. The rest of the world would wake without this rescue force.
 
@@ -46,7 +46,7 @@ Kakashi glanced at the line of buckets. "Efficient."
 
 Tobirama marked another section of the ridge. His fingers were stained with soil. He had not stopped since being freed.
 
-The camp had grown around Hiruzen's orders and the surviving Kage's assignments. Hiruzen placed the injured by urgency, assigned runners, and sent teams to search the fallen branches. A divided the available shinobi into teams that could work without waiting for orders from one central point. Gaara's sand braces kept damaged structures from collapsing over the searchers. Mei's teams cleared access to the stream, while Ōnoki helped move debris that no ordinary team could shift. Every few minutes someone approached him with a new report.
+The camp had grown around Hiruzen's orders and the surviving Kage's assignments. Hiruzen placed the injured by urgency, assigned runners, and sent teams to search the fallen branches. The Fourth Raikage divided the available shinobi into teams that could work without waiting for orders from one central point. Gaara's sand braces kept damaged structures from collapsing over the searchers. Mei's teams cleared access to the stream, while Ōnoki helped move debris that no ordinary team could shift. Every few minutes someone approached him with a new report.
 
 He listened, asked two questions, and gave an order.
 
