@@ -240,7 +240,9 @@ He raised his staff.
 
 Beyond the Susanoo, the God Tree's branches continued to spread. They crossed the plain and climbed the distant slopes. The roots had reached the edge of the battlefield, where the last lines of the Allied Shinobi Forces had broken.
 
-He could sense the people caught in the technique. Their chakra had not vanished. It rested beneath the surface of the tree, held in a pattern that answered his eye.
+He could sense the people caught in the technique. Their chakra had not vanished. The God Tree was drawing it from them, little by little, feeding the roots that held their bodies.
+
+They were weakening even as they dreamed. If he maintained the technique long enough, their bodies would fail and the tree would remake them as White Zetsu.
 
 Each life remained distinct.
 
