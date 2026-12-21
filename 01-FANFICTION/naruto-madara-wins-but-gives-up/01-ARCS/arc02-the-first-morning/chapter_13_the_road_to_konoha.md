@@ -24,7 +24,7 @@ Sasuke stood beside him, arms folded.
 
 Naruto glared at him.
 
-Tobirama looked over. "I heard that."
+Kakashi looked over. "I heard that."
 
 Sasuke did not change expression.
 
