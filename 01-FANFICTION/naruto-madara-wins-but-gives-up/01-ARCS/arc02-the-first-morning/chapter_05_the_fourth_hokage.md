@@ -116,6 +116,8 @@ Then Sakura stepped away.
 
 The Rinnegan opened.
 
+This was different from the first, wide revival. Obito was reaching for one soul and could anchor that person's return at a chosen point. He fixed the point beside Naruto.
+
 Obito placed one hand against the ground. His chakra moved outward, searching beyond the camp, beyond the broken ridge, beyond the place where the four Hokage had vanished.
 
 He found Minato.
@@ -249,6 +251,8 @@ Sakura stepped forward. "Obito, the Six Paths power that helped you survive the 
 Obito looked at her. He knew what she was telling him.
 
 He turned his Rinnegan toward the ground.
+
+He fixed the return point beside Minato and Naruto, then reached for Kushina.
 
 The chakra gathered again.
 
