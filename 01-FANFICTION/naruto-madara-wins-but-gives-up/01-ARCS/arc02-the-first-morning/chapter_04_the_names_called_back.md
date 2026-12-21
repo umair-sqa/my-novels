@@ -8,7 +8,7 @@ Sakura made him stay against the shelter wall. Kakashi stood nearby with his arm
 
 "Long enough."
 
-"That's not an answer."
+"You don't know, do you?"
 
 "It's the only one I have."
 
