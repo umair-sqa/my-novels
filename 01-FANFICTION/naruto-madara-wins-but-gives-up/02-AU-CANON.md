@@ -81,7 +81,8 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - Obito uses that Rinnegan to revive a limited group of people killed after the Ten-Tails returned, including Neji, Shikaku, and Inoichi. People who died before that point remain dead. Do not quote the approximately 40,000 figure until it has been checked against a reliable canon source.
 - Obito then revives Minato as penance. At Minato's request/with his consent, Obito finally revives Kushina, the exceptional act that costs him his life. Obito's hair turns white and his body fails. **Obito dies.**
 - There is no Obito trial and no lifelong restorative sentence in this continuity. Remove the earlier project's sentence concept from this project's canon and roadmap.
-- Tsunade is the sitting Hokage during the immediate post-war period. Minato returns to life and resumes the office of Fourth Hokage after his revival; Tsunade yields the seat to him. There is no Sixth Hokage in this timeline; Kakashi does not take the seat. Minato's return does not erase Naruto's orphan childhood or the events that shaped him before the war.
+- At the moment of the Infinite Tsukuyomi, Minato is present as an Edo Tensei Hokage, as in the war's canon run-up. He is not a living Hokage who survived the Nine-Tails attack.
+- Tsunade is the sitting Hokage during the immediate post-war period. Minato returns to life only after Obito revives him. He then resumes the office of Fourth Hokage; Tsunade yields the seat to him. There is no Sixth Hokage in this timeline; Kakashi does not take the seat. Minato's return does not erase Naruto's orphan childhood or the events that shaped him before the war.
 - Minato returns without Kurama's Yin half; Naruto retains it. Madara's release returns Kurama's Yang half to Naruto.
 - Neji returns without the Caged Bird Seal. Do not restore the seal to him after revival.
 - Kakashi's Sharingan is taken by Madara before the casting and remains gone through Arc 1. Later, while Hagoromo's Yang gift is still strong, Naruto heals the empty socket; a plain gray eye regrows, with no Sharingan. Do not give Kakashi a restored Sharingan.
@@ -125,6 +126,7 @@ The following are reusable prior decisions, not automatic outcomes of Arc 1:
 - A Sharingan Act governing transplants, lawful transfers, and trafficking; no blanket registration. Any narrow registry needs a stated purpose, privacy safeguards, judicial oversight, and anti-discrimination protections.
 - Citizenship is separate from clan identity. Sharingan possession does not determine civil status.
 - Engetsu-ryū is broadly teachable, earned through training, and has explicit costs and ceilings. It does not awaken or grant Sharingan, and it does not make ordinary shinobi techniques obsolete.
+- **PROJECT RULE:** Do not use Naruto's or Sasuke's strength as a universal solution to legal, custody, sovereignty, resource, or legitimacy conflicts. Force can rescue people from immediate danger, but it cannot create consent, evidence, jurisdiction, or public trust. In many political conflicts, using overwhelming force makes the problem worse.
 - Do not import Obito's restorative sentence, trial, or political disqualification; those belonged to the superseded survival version.
 
 ## 13. Public knowledge and accountability
