@@ -6,9 +6,7 @@ The village was still damaged. Two streets remained closed. The academy had not 
 
 But the hospitals no longer overflowed. The supply routes worked. The villages had restored regular contact. The last large groups of displaced civilians had either returned home or chosen a place to settle. Search teams still went out, but they were no longer pulling people from beneath the God Tree's roots.
 
-The emergency had ended.
-
-The work had not.
+The emergency had ended. The work continued.
 
 Tsunade stood on the hospital roof and looked over the village. Below, workers were raising the beams of a new ward. The old one had been repaired enough to serve patients, but the village had chosen to build another rather than pretend the damage had never happened.
 
