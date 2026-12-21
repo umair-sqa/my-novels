@@ -244,7 +244,11 @@ Minato nodded.
 
 "Then bring her back."
 
-Obito turned his Rinnegan toward the ground.
+Sakura stepped forward. "Obito, the Six Paths power that helped you survive the first use is almost gone. Your second use took most of what remained. Your body cannot withstand a third."
+
+Obito looked at her. He knew what she was telling him.
+
+He turned his Rinnegan toward the ground.
 
 The chakra gathered again.
 
