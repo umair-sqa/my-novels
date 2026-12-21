@@ -42,7 +42,7 @@ For a heartbeat, the rhythm left his face.
 
 Minato looked at him. "Bee."
 
-Bee stepped forward. His grin returned, but it was not the same one he had brought through the gate.
+Bee stepped forward. His grin returned, thinner around the edges.
 
 "Thought you were gone for good."
 
