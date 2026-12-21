@@ -2,9 +2,9 @@
 
 The road was cleared for walking groups on the seventh day.
 
-It was not a road in the way Naruto remembered roads. The eastern stretch had split where the roots had forced their way beneath it. The old bridge was gone. The detour followed a ridge, crossed a shallow stream, and descended through a stand of trees where Hashirama's braces held the loose bank in place.
+It was not a road in the way Naruto remembered roads. The eastern stretch had split where the roots had forced their way beneath it. The old bridge was gone. The detour followed a ridge, crossed a shallow stream, and descended through a stand of trees where the wooden braces Hashirama had left before the Edo Tensei release still held the loose bank in place.
 
-Tobirama walked the route before the first group left.
+Kakashi walked the route before the first group left.
 
 He checked the supports, questioned the guards, and made the carriers demonstrate the crossing with an empty stretcher. He did not allow anyone to hurry him.
 
