@@ -2,7 +2,7 @@
 
 The meeting took place in the Hokage's office.
 
-Homura and Koharu sat on one side of the table. Shikaku's replacement as chief strategist had brought the current security assessment. Two clan representatives and three civilian leaders sat opposite them. Shizune stood near the window with the record folder closed.
+Homura and Koharu sat on one side of the table. The chief strategist had brought the current security assessment. Two clan representatives and three civilian leaders sat opposite them. Shizune stood near the window with the record folder closed.
 
 Tsunade remained behind the desk.
 
