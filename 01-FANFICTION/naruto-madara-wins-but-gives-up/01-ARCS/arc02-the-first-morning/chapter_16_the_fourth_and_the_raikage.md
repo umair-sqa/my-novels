@@ -66,7 +66,7 @@ A's expression changed at the name.
 
 "He's here."
 
-A glanced toward the door. Naruto stood in the corridor with a short message from a Cloud scout folded in his hand. It confirmed that Bee had been found beyond the northern ridge and was travelling toward Konoha once the route opened. Naruto had not intended to listen. He had stopped when he heard his father's voice.
+A glanced toward the door. Naruto stood in the corridor with a short message from a Cloud scout folded in his hand. The search party had reached the northern ridge, but the scout could not yet confirm whether Bee was with them. Naruto had not intended to listen. He had stopped when he heard his father's voice.
 
 A noticed him.
 
