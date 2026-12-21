@@ -1,223 +1,271 @@
-# Chapter 3 — The Uninvited Guest
+# Chapter 3 — The Seat Left Empty
 
-The third morning was clear.
+Sasuke arrived after the second day's session had ended.
 
-Minato had just asked Mei to explain why the Mist's timber shipments could not be redirected through the southern port when the guards outside the chamber went silent.
+The guards at the outer gate recognized him. They did not lower their weapons.
 
-It was a small change.
+He noticed.
 
-A stopped footstep. A breath held too long. The scrape of a hand leaving a weapon.
+"Am I expected to leave my sword outside?"
 
-A noticed first.
+The captain looked toward the building. "The Hokage asked that no one enter armed."
 
-His chair shifted.
+"Then the Hokage can ask me himself."
 
-The doors opened.
+Naruto came down the steps before the captain could answer.
 
-The man who entered wore no cloak and carried no visible weapon. His long hair fell over his shoulders. The lines of his face had not softened with the months. He looked thinner than the figure they remembered from the battlefield, but the difference did not make him smaller.
+"You're late."
 
-Madara Uchiha stepped into the room.
+Sasuke looked at him. "You sent the message yesterday."
 
-No one stood.
+"And you took your time."
 
-No one reached the door.
+"I had to cross half the country."
 
-The guards remained in the corridor. Minato could hear one of them breathing hard. The other had not moved at all.
+Naruto held out a hand. "You could have said that in the reply."
 
-A's hand closed around the edge of the table.
+"I did."
 
-"You have some nerve."
+"You wrote three words."
 
-Madara looked at him.
+"That was enough."
 
-"I have heard that before."
+Naruto's hand dropped. He looked at the sword at Sasuke's hip, then at the guards.
 
-Ōnoki's feet lowered to the floor. Mei's expression had gone still. Gaara watched Madara without blinking.
+"They're following the same rules for everyone."
 
-Minato rose.
+"Are they?"
 
-"This meeting was not open to you."
+"Yes."
 
-"I know."
+Sasuke watched the captain. The man kept his eyes on Sasuke's hands.
 
-"Then you know you were not invited."
+"Tell them to stop looking at me like that."
 
-"I know that too."
+Naruto's mouth tightened. "You can tell them yourself."
 
-A pushed his chair back. "You walk into a room with five Kage and expect us to sit here?"
+Sasuke turned toward the captain.
 
-Madara's gaze moved across the table.
+"Look at me when you speak."
 
-"You are sitting."
+The captain did.
 
-A's chakra pressed against the room. The windows trembled. The guards outside shifted, but no one entered.
+"Your weapon stays outside the chamber," he said. "The Hokage's order applies to every visitor."
 
-Minato lifted one hand. Not toward A. Toward the doors.
+Sasuke studied him for a moment. Then he unfastened the sword and handed it over.
 
-"Stay outside."
+"Keep it where I can see it."
 
-The command was quiet. It reached the corridor.
+The captain accepted it without comment.
 
-A's jaw flexed.
+Naruto waited until they were inside.
 
-Madara continued into the chamber. He did not take a chair. He stopped at the open end of the table, where the map showed the damaged roads and the settlements still waiting for help.
+"You could have made that easier."
 
-For several seconds, he studied it.
+"I could have walked in with it."
 
-"Six months," he said.
+"That would have made it harder."
 
-"Since you released the world," Minato replied.
+"For whom?"
 
-"Since you woke."
+Naruto stopped at the foot of the stairs.
 
-"You know what happened after."
+"For me, for the guards, for the meeting. Pick one."
 
-"I know what I chose to leave behind."
+Sasuke continued upward.
 
-Mei's fingers rested on the folder before her. "You left people in the roots. You left villages broken. You left countries to count their dead."
+The conference chamber was empty except for Minato. He stood beside the table, reading the day's notes. A second map had been laid open beside the first.
 
-"I left them alive."
+Minato looked up.
 
-A surged to his feet.
+"Sasuke."
 
-"Say that again."
+"Minato."
 
-Madara looked at him.
+Naruto glanced between them. "You two can do the polite thing later. We have a meeting tomorrow."
 
-A's anger filled the space between them. He had fought through the war, carried wounded men, and returned to a village that had spent months repairing what the roots had broken. He had watched families search for names that would never answer.
+Minato set the notes down.
 
-Madara had not carried any of them.
+"I asked you here because the other Kage want to hear from you directly."
 
-Minato spoke before A could move.
+"About the land."
 
-"You did not save the people you trapped. You stopped killing them."
+"About the land. About the terms. About what you intend to do with the responsibility."
 
-Madara's eyes returned to him.
+Sasuke looked at the map.
 
-"That distinction matters to you."
+"Madara chose it."
 
-"It matters to the people who woke up."
+"Yes."
 
-Gaara folded his hands on the table.
+"Then ask him."
 
-"Why are you here?"
+"We intend to."
 
-Madara glanced at the map once more.
+"Then why am I here?"
 
-"To tell you what comes next."
+Minato did not answer quickly.
 
-"Then speak," Ōnoki said. "You have already taken the liberty of entering."
+"Because your name is on the agreement. Because people will live there. Because the other villages have questions that concern you, and I will not answer them in your place."
 
-Madara looked at the old Tsuchikage.
+Sasuke's eyes moved to Naruto.
 
-"You still have the habit of speaking as though the room belongs to you."
+"You agree with this?"
 
-"It belongs to the people who sent us."
+"I agree they should ask you."
 
-"Then you should have brought them."
+"Do you agree with the questions?"
 
-Ōnoki's mouth tightened.
+"I haven't heard them yet."
 
-Mei leaned forward. "You did not come here to discuss our rebuilding."
+Sasuke gave a quiet, humorless breath.
 
-"No."
+"Convenient."
 
-"Then do not waste our time."
+Naruto stepped closer to the table.
 
-Madara's gaze settled on the space between the Fire and River country markings.
+"You want them to treat you like the keeper. They need to know what that means."
 
-"There is land there."
+"I haven't asked them to treat me like anything."
 
-Minato followed his eyes.
+"Your name is on the papers."
 
-"How much?"
+"Madara put it there."
 
-"Enough."
+Minato looked between them.
 
-"That is not a measure."
+"That is one of the questions."
 
-"It is the measure you will receive today."
+Sasuke's gaze returned to him.
 
-A gave a low, dangerous laugh.
+"Then write it down."
 
-"You arrive without invitation, refuse to answer questions, and expect us to listen to riddles?"
+Minato nodded. "I will."
 
-Madara looked at him.
+He turned the map so Sasuke could see the marked area. The territory lay between the Land of Fire and the Land of Rivers, bounded by a river in the south and a broken line of high ground to the north. Several farms and two small settlements sat within the proposed borders. An old road crossed the eastern edge.
 
-"I expect you to listen because you have no way to make me leave."
+"These are the current records," Minato said. "They are incomplete. The Fire and Rivers daimyō have been told that a transfer is expected. Neither has completed it."
 
-The words landed without force. He did not need to raise his voice.
+"Expected by whom?"
 
-Minato felt the old instinct to reach for a marked kunai. He let the impulse pass. The man standing before them had defeated the alliance. Their guards in the corridor could not change that. A fight in this room would only give Madara another battlefield and the rebuilding countries another disaster.
+"Madara."
 
-"Then tell us why that land matters," Minato said.
-
-Madara's expression did not change.
-
-"It will belong to Sasuke Uchiha."
-
-The room went quiet.
-
-A's hand struck the table.
-
-"Of course."
-
-Madara did not look at him.
-
-"That is why I came."
-
-Mei's eyes narrowed. "You have decided to give away land that belongs to two countries."
-
-"I have decided what will happen to it."
-
-"Those are different statements," Gaara said.
-
-Madara looked at him.
-
-"Not today."
+"Then they can refuse."
 
 Minato held his gaze.
 
-"Explain the arrangement."
+"They know what refusal may bring."
 
-Madara placed one hand on the table beside the map.
+Sasuke looked down at the map.
 
-"The land will be separated from the authority of the Five Great Villages. Its own administration will govern it. Sasuke will keep it."
+There were names written beside the settlements. People, not numbers. He read them without speaking.
 
-"Keep it for whom?" Gaara asked.
+"How many live there?"
 
-"For the people who live there."
+"The latest count is incomplete. A little over four hundred people in the marked settlements and farms. There may be more in the northern timber country."
 
-"There are no people there yet," Ōnoki said.
+"How many shinobi?"
 
-"Then there will be."
+"None stationed there permanently. Some retired. Some hired for road security."
 
-A's voice dropped.
+"How many guards?"
 
-"You are building him a village."
+"That is not decided."
+
+Sasuke looked up.
+
+"Then you have a map and a threat. You don't have a territory."
+
+Minato did not dispute it.
+
+"No. We have a proposal that has already been forced on two daimyō and placed in front of the Five Kage. We need to decide what can still be made lawful."
+
+"And you need me to make it look like a choice."
+
+"I need you to tell us what you will accept."
+
+Sasuke's jaw shifted.
+
+"Those are different things."
+
+"Yes," Minato said. "They are."
+
+Naruto watched Sasuke study the map. The old road crossed a narrow stretch of riverbank. One settlement sat close to the northern ridge. The marks were neat. The lives inside them would not be.
+
+"Tomorrow," Minato said, "you will have the floor."
+
+Sasuke pushed the map away.
+
+"They can ask me anything."
+
+Naruto nodded.
+
+"Good."
+
+Sasuke looked at him.
+
+"That includes you."
+
+"I know."
+
+"Don't stand beside me and pretend you don't have a position."
+
+Naruto met his eyes.
+
+"I won't."
+
+For a moment, neither moved.
+
+Then Sasuke turned toward the door.
+
+"Where am I sleeping?"
+
+"We arranged a room," Minato said.
+
+"Keep the guards away from the door."
+
+"I'll tell them."
+
+Sasuke left the chamber.
+
+Naruto stayed behind.
+
+Minato gathered the papers.
+
+"He has not accepted the role."
 
 "No."
 
-"An army?"
+"Do you think he will?"
 
-"No."
+Naruto looked at the map.
 
-"A throne?"
+"I think he hates being told what to do."
 
-Madara looked at him as if the question bored him.
+"That is not an answer."
 
-"Do you think I came here to make Sasuke a king?"
+"It's the one I have."
 
-Minato did not move.
+Minato folded the incomplete survey.
 
-"Then tell us what you are making."
+"Then tomorrow we hear the rest."
 
-Madara's eyes returned to the map.
+***
 
-"A place the villages do not own."
+Far beneath the northern ridge, Black Zetsu pressed its palm against the old stone.
 
-He had brought no document. No boundary markers. No list of residents. Only the certainty that the decision had already been made.
+The second trace had led nowhere. The markings ended at a collapsed chamber. It had cleared enough debris to reach the far wall, only to find the pattern broken where the earth had shifted.
 
-The conference had been about roads, food, water, and people who needed help.
+The seal was older than the villages.
 
-Now the man who had broken the world stood over their map and named a new piece of it.
+Its maker had hidden the entrance beneath layers of stone and a current of natural energy that confused ordinary sensing. The roots had disturbed that current when they spread across the ridge.
+
+Black Zetsu withdrew its hand.
+
+It had not been made to wait.
+
+It had been made to observe, to carry out Madara's will. That will had changed. Madara had won and then abandoned the dream. He had left the world alive, and left his creation behind.
+
+Black Zetsu had no intention of following him into silence.
+
+It moved deeper into the passage.
