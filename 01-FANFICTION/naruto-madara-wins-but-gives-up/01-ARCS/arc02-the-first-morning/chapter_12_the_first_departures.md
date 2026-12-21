@@ -4,7 +4,7 @@ The first attempt to move a stretcher team began before sunrise on the sixth day
 
 They were not the strongest. They were the people whose injuries could be managed on the road, whose homes lay along the inspected route, or whose presence was needed at the next medical station. Each had a name on the departure board and a person assigned to check on them at the next relay.
 
-Tobirama stood at the eastern crossing while the carriers tested the supports.
+Kakashi stood at the eastern crossing while the carriers tested the supports.
 
 "One stretcher at a time," he told the team. "The second group waits until the first reaches the far bank. If a beam shifts, everyone turns back."
 
@@ -26,7 +26,7 @@ Sakura came down the path with a medical list. "The critical patients stay here.
 
 Naruto stood beside the board, reading the names.
 
-He had expected to see his own near the top. Instead, Hiruzen had placed him among the later departures.
+He had expected to see his own near the top. Instead, Kakashi had placed him among the later departures.
 
 "Why am I still here?"
 
