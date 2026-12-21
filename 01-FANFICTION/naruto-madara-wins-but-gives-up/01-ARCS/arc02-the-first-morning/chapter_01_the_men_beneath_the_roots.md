@@ -74,7 +74,7 @@ For a moment, neither moved.
 
 The boy stopped breathing.
 
-"Father?"
+"Dad?"
 
 Minato's eyes moved over him. They took in the torn clothes, the blood, the dirt on his face. Then his gaze shifted to the golden chakra still flickering around Naruto's shoulders.
 
@@ -110,7 +110,7 @@ Sakura looked at the roots. "Then stay still."
 
 She examined the bindings around Hiruzen first. The tendrils had grown through the ground and around his body. They were not part of his reanimated flesh. They were holding him like a cage.
 
-"These roots are still drawing chakra," she said. "I can feel the flow."
+"There's chakra left in the roots," she said. "But it isn't moving. The flow has stopped. This is residue, not an active drain."
 
 "Then cut the feed before the binding," Tobirama said. "The smaller branches converge beneath the trunk."
 
@@ -180,6 +180,20 @@ Naruto looked down.
 
 Minato's hand remained there. He did not ask the next question.
 
+Naruto looked at him again. "Dad, I thought I'd never get to see you."
+
+Minato's fingers tightened against his hair. "I know."
+
+"You don't know what it was like."
+
+"No." Minato's voice stayed quiet. "I don't. I should have been there."
+
+Naruto swallowed. He wanted to ask a hundred things. The broken ridge shook beneath their feet, and another cry rose from the lower field.
+
+Minato lowered his hand. "We'll talk. I promise."
+
+Naruto nodded, though the promise could not give him back the years.
+
 A shout came from the lower field.
 
 "More people beneath the roots!"
@@ -210,17 +224,25 @@ Hiruzen's voice sharpened.
 
 They moved.
 
-Minato looked across the field. The distance between the wounded was too great for ordinary runners. His eyes found the marked stones near the medical line.
+Minato looked across the field. The distance between the wounded was too great for ordinary runners.
 
-"Give me the locations."
+A torn pouch lay near the trunk. Kakashi picked it up and found several three-pronged kunai inside, each marked with Minato's Flying Thunder God formula.
 
-Sakura handed him a strip of cloth marked with the first triage points.
+"These yours?"
 
-Minato touched two fingers to it.
+Minato took them. "They are."
 
-"Keep the marks visible. I'll bring the supplies to you."
+Kakashi drove one kunai into the ground beside the medical shelter. Minato placed another at the eastern search point and a third beside the water route.
 
-He vanished.
+"These are the points I can reach," Minato told Sakura. "Keep the kunai where they are. If you need me, send someone to one of them."
+
+Sakura handed him a bundle of blankets.
+
+Minato touched the marked kunai at his waist.
+
+"Start with the shelter."
+
+He vanished and reappeared beside the marked point, the blankets in his arms.
 
 Naruto watched the space where his father had stood.
 
