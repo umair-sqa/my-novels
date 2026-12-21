@@ -10,9 +10,9 @@ The third showed the Allied Shinobi Forces.
 
 It was the least complete.
 
-Tsunade stood over it with Gaara, A, Mei, and Ōnoki. Hiruzen had brought the reports from the camp. Kakashi stood near the entrance, one arm folded across his chest.
+Tsunade stood over it with Gaara, A, Mei, and Ōnoki. The reports from the camp had arrived by runner. Kakashi stood near the entrance, one arm folded across his chest.
 
-"Headquarters has Shikaku and Inoichi alive," Hiruzen said. "They are helping the survivors there. The main command building is destroyed. Their eastern approach is passable for foot messengers only."
+"Headquarters has Shikaku and Inoichi alive," Kakashi said. "They are helping the survivors there. The main command building is destroyed. Their eastern approach is passable for foot messengers only."
 
 A leaned over the map.
 
@@ -22,7 +22,7 @@ A leaned over the map.
 
 "Then send more messengers."
 
-"We have," Hiruzen said. "Some have not returned."
+"We have," Kakashi said. "Some have not returned."
 
 Mei studied the marks.
 
@@ -48,7 +48,7 @@ No one answered at once.
 
 The alliance had been built to fight a war. Its command structure had been damaged with the headquarters. Some commanders were dead. Others were missing. Some had returned through Obito's technique and were still being treated.
 
-Hiruzen looked at the map.
+Gaara looked at the map.
 
 "We need a temporary arrangement. Each village takes responsibility for its own units and civilians. Cross-village operations continue only where the commanders involved can communicate and agree on the task."
 
@@ -92,7 +92,7 @@ A remained standing.
 
 "And the samurai?"
 
-"We have no verified report from Mifune," Hiruzen said. "The headquarters survivors have sent messages to the samurai units. Until we know where he is and what forces remain under his command, we cannot assign him a role or claim to speak for him."
+"We have no verified report from Mifune," Kakashi said. "The headquarters survivors have sent messages to the samurai units. Until we know where he is and what forces remain under his command, we cannot assign him a role or claim to speak for him."
 
 A struck the table with two fingers.
 
@@ -106,7 +106,7 @@ Kakashi looked at the third map.
 
 "Relay points," Gaara said. "One at each route that has been inspected."
 
-"With a named officer responsible for each report," Hiruzen added. "Every message carries its source and the time it was sent."
+"With a named officer responsible for each report," Kakashi added. "Every message carries its source and the time it was sent."
 
 Mei nodded.
 
@@ -128,7 +128,7 @@ Tsunade read the report and passed it to Gaara.
 
 "Send a second team to inspect the higher crossing. No one uses it until they return."
 
-The meeting broke into smaller tasks. Each Kage assigned people to the routes and camps within reach. Hiruzen prepared a common report for the commanders who could be contacted. Kakashi took responsibility for the witness account of Madara's release, with the distinction between what he had seen and what he had only heard.
+The meeting broke into smaller tasks. Each Kage assigned people to the routes and camps within reach. A Konoha liaison began preparing a common report for the commanders who could be contacted. Kakashi took responsibility for the witness account of Madara's release, separating what he had seen from what he had only heard.
 
 At the entrance, Naruto waited with Sasuke.
 
