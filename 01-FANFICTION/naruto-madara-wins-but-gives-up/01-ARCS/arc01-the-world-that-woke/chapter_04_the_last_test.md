@@ -180,13 +180,9 @@ Naruto looked at Sasuke. The words had come without anger. That made them harder
 
 Madara watched the two boys.
 
-The dream had shown him a family restored, a clan returned, a village without its old wounds. He had seen the boy who once sat alone in an empty apartment and the boy who had walked through the ruins of his district.
+The dreams had shown him families restored, a clan returned, villages without their old wounds. Naruto and Sasuke had shown him something different in the waking world.
 
-He had seen what they wanted.
-
-He had also seen what they did when the world gave them no reward for it.
-
-The younger one kept reaching for people who pushed him away. The older one had placed his own defense between a friend and an attack that would have broken him.
+The younger one kept reaching for people who pushed him away. The older one had placed his last defense between a friend and the blow.
 
 That image did not outweigh Hashirama's sacrifice. Madara had seen that sacrifice and still chosen this path. What he had not seen then was the end of the road he had chosen: a world where no one could grow, change, or choose again.
 
@@ -247,7 +243,7 @@ The Uchiha district returned to his thoughts: the red crest above the gate, the 
 
 He could have built a perfect version of it and stayed there.
 
-He had walked through those streets. He had watched the family he never knew and the clan he had left behind. The illusion had offered him the same peace it offered everyone else.
+He had walked through those streets in his own dream. He had seen his brother alive, his parents waiting, and the clan he had left behind. The illusion had offered him the same peace it offered everyone else.
 
 He had walked out.
 He remembered the day he had left the village.
