@@ -1,4 +1,4 @@
-# Chapter 10 — The Daimyō's Terms
+# Chapter 10: The Daimyō's Terms
 
 While the survey party worked the northern boundary, the Fire Daimyō received Minato in a room with no windows.
 
