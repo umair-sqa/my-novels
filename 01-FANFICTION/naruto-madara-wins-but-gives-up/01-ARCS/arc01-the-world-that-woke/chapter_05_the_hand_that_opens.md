@@ -8,9 +8,7 @@ Naruto ran toward him.
 
 "Get him away from the roots!"
 
-Sakura was already moving.
-
-She reached the man and turned him onto his side. Kakashi knelt beside her. His hand found the man's pulse.
+Sakura was already moving. She turned the man onto his side and checked his breathing.
 
 "He's alive."
 
@@ -22,18 +20,15 @@ The roots shuddered.
 
 Madara stood beneath the tree with one hand raised toward the moon. The Rinne Sharingan turned slowly. Red light peeled away from the reflection in narrow bands.
 
-The world resisted.
-
 The roots had carried the genjutsu through every branch and every cocoon. The moon held the final reflection. Madara drew his chakra back through the same path he had used to spread it.
 
 The process tore through the God Tree.
-The roots beneath the battlefield began to withdraw.
 
-They did not vanish at once. Some had grown through buildings. Others had wrapped around bridges, watchtowers, and the walls of villages. Their retreat shook the ground. Stone cracked. Roofs collapsed. Rivers changed course where the roots had blocked their channels.
+Roots beneath the battlefield began to withdraw. They did not vanish at once. Some had grown through buildings. Others had wrapped around bridges, watchtowers, and the walls of villages. Their retreat shook the ground. Stone cracked. Roofs collapsed. Rivers changed course where the roots had blocked their channels.
 
 Madara felt each movement through the chakra network.
 
-He could have stopped the collapse and kept the people suspended. The technique remained within reach. One thought could restore the red reflection.
+He could have stopped the collapse and kept the people suspended.
 
 His fingers twitched.
 
@@ -59,7 +54,7 @@ The child stared at the sky. His eyes moved from Naruto to the broken tree and b
 
 Sakura looked toward the branches.
 
-"We'll find her."
+"We'll look for her."
 
 She did not promise more.
 
@@ -79,12 +74,11 @@ Madara watched them leave.
 
 The world had begun asking them for work. It would ask for more than they could give.
 
-
 Branches cracked.
 
 The white bark darkened.
 
-The cocoons opened one after another.
+Cocoons opened one after another.
 
 Sasuke watched the moon.
 
@@ -100,7 +94,19 @@ Kurama.
 
 The Yang half Madara had taken returned to its other half. Naruto staggered as the familiar chakra filled him again.
 
-Madara's body weakened. He remained standing.
+"Kurama!"
+
+The warmth answered from within him. Naruto's knees nearly buckled.
+
+Sasuke caught his sleeve.
+
+"Stand."
+
+Naruto dragged in a breath. "I'm standing."
+
+"Then move."
+
+Madara's body weakened. He remained upright.
 
 He withdrew the technique.
 
@@ -114,7 +120,7 @@ A voice called for help.
 
 Someone answered.
 
-The first man Sakura had reached tried to stand. His legs folded beneath him.
+The first man Sakura had treated tried to stand. His legs folded beneath him.
 
 "Stay down," she ordered.
 
@@ -122,43 +128,47 @@ He looked at her without recognition.
 
 "Where..."
 
-"You're safe. Don't move."
+"Don't move. You're hurt."
 
 The man began to cry.
 
-Naruto turned toward Madara.
+Sakura glanced at the next cocoon. "Kakashi, I need you here."
 
-The older man stood alone beneath the broken tree. The red eye on his forehead had closed. Blood ran from the corner of his mouth.
+He lowered the survivor he was carrying.
 
-The moon had returned to its pale light.
+"Tell me what to do."
 
-A thin mark crossed its surface where the reflection had broken.
+"Keep this branch from rolling. Don't let it crush anyone underneath."
 
-The mark was small from the battlefield. It would remain visible long after the survivors had left the plain.
+Kakashi braced his shoulder against the wood.
 
-Madara's knees threatened to give way. He steadied himself with the staff. The Ten-Tails pressed against the inside of his body, restless after the withdrawal. He forced its chakra down and kept his breathing even.
+Obito tried to rise.
 
-The world around him had become loud.
+His hand slipped against the broken ground. He fell back against a root.
 
-People called for water. A shinobi shouted the name of his squad leader. Someone began digging through the roots with bare hands. A woman held a child against her chest and repeated the same sentence until the child stopped shaking.
+Kakashi looked over.
 
-Sakura moved from one survivor to the next. She checked pupils, breathing, and broken limbs. She ordered Kakashi to keep the injured away from the falling branches.
+"Stay where you are."
 
-"That one needs a splint."
+"Get up there."
 
-Kakashi looked at the leg. "I have a broken branch."
+"You can barely breathe."
 
-"Then use it."
+"Then stop wasting time telling me."
 
-He tore a strip from his vest and knelt beside the survivor.
+Kakashi moved toward him, but Obito pushed his hand away.
 
-Naruto carried the child toward the medical line. The boy had stopped striking him. His fingers remained twisted in Naruto's jacket.
+"Go."
+
+Kakashi held his gaze for a moment. Then he turned back to the wounded.
+
+Naruto carried the child toward Sakura's makeshift line. The boy had stopped striking him. His fingers remained twisted in Naruto's jacket.
 
 "What's your name?" Naruto asked.
 
 The child did not answer.
 
-"That's okay. We'll find your family."
+"That's okay."
 
 The boy looked over Naruto's shoulder.
 
@@ -166,9 +176,13 @@ The boy looked over Naruto's shoulder.
 
 Naruto followed his gaze.
 
-"No."
+He looked at the pale circle above the broken branches.
 
-He said it before he knew whether he could promise it.
+"I don't know."
+
+The boy's fingers tightened.
+
+Naruto lowered his voice. "But I'm here. We'll find your mother."
 
 Sasuke passed them with another survivor over one shoulder. His face was pale. The Susanoo had taken too much from him, and the last exchange had left his arm trembling.
 
@@ -186,10 +200,9 @@ Naruto almost smiled. The expression disappeared when another cry rose from the 
 
 The two moved toward it.
 
-
 Madara lowered his hand.
 
-Naruto approached him.
+Naruto approached him only after Sakura had taken the child.
 
 "Why?"
 
@@ -201,7 +214,7 @@ Naruto's face was streaked with dirt. His sleeve had torn away from one shoulder
 
 Madara looked beyond him.
 
-A shinobi had found another survivor beneath a root. He pulled the man free and held him while the man tried to breathe. Two strangers carried a woman toward Sakura. A child clung to the sleeve of a stranger who had no idea where her family was.
+A shinobi had found another survivor beneath a root. He pulled the man free and held him while the man tried to breathe. Two strangers carried a woman toward Sakura. A child clung to the sleeve of someone who had no idea where her family was.
 
 The world had returned.
 
@@ -213,9 +226,7 @@ Naruto stared at him.
 
 "That's all?"
 
-Madara's gaze shifted to Sasuke.
-
-The dark-haired boy stood a short distance away. His sword remained in his hand.
+Madara's gaze shifted to Sasuke. The dark-haired boy stood a short distance away. His sword remained in his hand.
 
 "You wanted them awake," Madara said.
 
@@ -267,9 +278,9 @@ Naruto looked toward the roots. The wounded were still falling from the branches
 
 His hand remained clenched.
 
-"This isn't over," he said.
+"This isn't over."
 
-"No," Sasuke answered. "It isn't."
+"No," Sasuke said. "It isn't."
 
 Sasuke released his wrist and turned toward the wounded.
 
@@ -277,27 +288,9 @@ Sakura shouted for help from the far side of the tree. Kakashi was carrying a su
 
 Naruto looked once more toward the path Madara had taken.
 
-The older man had disappeared beyond the ridge.
+The older man disappeared beyond the ridge.
 
-Five people could tell the world what had happened: Naruto, Sasuke, Sakura, Kakashi, and Obito. The rest had slept through the victory and the release. Their account would be the first record of Madara's choice, but it would not make every survivor believe them.
-
-The world had no answer for what came next.
-
-The Five Kage were among those waking beyond the ridge, and the villages would soon need them. Their leaders were alive, but the chain of command had been broken, the armies scattered, and the roads damaged by the roots. Families would search for the missing. Nations would argue over food, land, and responsibility. The people who had spent subjective years inside a perfect dream would wake to a world whose physical time had barely moved, but whose ground and infrastructure had been torn apart.
-
-Madara had ended the genjutsu.
-
-He had left the consequences behind.
-
-Naruto turned toward the survivors.
-
-"Help me get them out!"
-
-Sasuke moved first.
-
-The two boys crossed the broken ground together.
-
-Above them, the moon held its pale light. Its surface carried a thin mark where the red reflection had been.
+Five people could tell the world what had happened: Naruto, Sasuke, Sakura, Kakashi, and Obito. The rest had slept through the victory and the release. Their account would be the first record of Madara's choice. It would not make every survivor believe them.
 
 The first man Sakura had treated managed to sit upright.
 
@@ -307,50 +300,14 @@ He looked toward the sky.
 
 No one answered.
 
+A woman nearby began calling a name.
+
+Once.
+
+Twice.
+
+Then louder.
+
+Naruto turned toward the sound.
+
 The work had begun.
-Beyond the battlefield, the roots were collapsing across the plain. The people who had been suspended in the tree were returning to the ground. Some woke at once. Others remained unconscious and had to be carried clear. The bodies had been held for hours while their dreams felt far longer; the first medics found depleted chakra, dehydration, and injuries from the falling roots, not years of physical aging.
-
-The first priority was shelter.
-
-The second was water.
-
-The third was finding out who was missing.
-
-No one had a complete count. The war had scattered the armies across the world, and the Infinite Tsukuyomi had gathered them without regard for village or rank. A medic from Konoha worked beside a shinobi from the Sand. A Mist swordsman helped lift a wounded Stone ninja. Neither asked the other's name before taking the weight.
-
-Kakashi stopped beside Sakura.
-
-"How many can you treat?"
-
-"Not enough."
-
-He looked toward the tree.
-
-"Then we start with the ones we can reach."
-
-Sakura pointed to a cluster of fallen branches. "There are people under those. I need help lifting them without crushing anyone."
-
-Kakashi called for Naruto.
-
-Sasuke was already there.
-
-The three of them moved the first branch. It took all their strength. Beneath it, a woman lay curled around a child. The child was awake. The woman was not.
-
-Sakura dropped beside them.
-
-"Give me space."
-
-Naruto backed away. Sasuke held the branch until Kakashi could wedge a broken beam beneath it.
-
-The child stared at the four of them.
-
-"Is she dead?"
-
-Sakura checked the woman's pulse.
-
-"No."
-
-The child began to cry.
-
-Sasuke looked away and lifted the branch higher.
-
