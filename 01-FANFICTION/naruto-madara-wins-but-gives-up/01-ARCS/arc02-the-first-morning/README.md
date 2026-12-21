@@ -2,7 +2,7 @@
 
 **Status:** First five-chapter draft  
 **Chapters:** 5  
-**Scope:** Immediate aftermath of Madara's release, the four Hokage's rescue work, the first recovery camp, the Edo Tensei release, Obito's Rinnegan awakening and revival acts, and Minato's return to life.
+**Scope:** Immediate aftermath of Madara's release, the local Kage and allied shinobi rescue effort, the four Hokage's recovery work, the first camp, the Edo Tensei release, Obito's Rinnegan awakening and revival acts, and Minato's return to life.
 
 ## Arc purpose
 
@@ -36,7 +36,7 @@ Obito's final acts are not a clean redemption. He revives a limited group of peo
 
 ## Character and scene priorities
 
-- Keep the rescue work concrete. The four Hokage contribute through different skills and decisions, not through a single display of overwhelming power.
+- Keep the rescue work concrete. The four Hokage and the other Kage contribute through different skills and decisions, while surviving allied shinobi carry out the searches, medical support, route clearance, and evacuation. Do not imply this local force can rescue the distant world.
 - Naruto's reunion with Minato is complicated by the childhood they did not share. Do not erase Naruto's orphanhood or make one conversation resolve it.
 - Kushina's return belongs to Naruto and Minato as well as to Obito's final choice. Let the reunion breathe without turning it into a public ceremony.
 - Neji, Shikaku, and Inoichi return disoriented and in need of care. Their return does not instantly restore the world to its pre-war condition.
