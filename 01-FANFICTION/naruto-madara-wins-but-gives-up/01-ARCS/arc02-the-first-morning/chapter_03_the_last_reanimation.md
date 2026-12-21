@@ -20,7 +20,7 @@ The four Hokage had become the spine of the rescue effort.
 
 They were also still dead.
 
-Naruto found Orochimaru near the edge of the camp. The pale man was examining a fragment of root with one finger.
+A search team had found Orochimaru at the edge of the lower field after Madara released the technique. His cocoon had split when the roots withdrew. He had freed himself and walked to the camp, where he was now examining a fragment of root with one finger.
 
 "You're the one who brought them back," Naruto said.
 
@@ -122,6 +122,16 @@ Naruto's jaw tightened.
 
 "Then don't go yet."
 
+Minato looked at him for a long moment. "I would stay if I could."
+
+"Then stay."
+
+"I can't remain here forever as a reanimated body. The technique has already taken more time from the living than it should."
+
+Naruto looked away. "You just got here."
+
+"I know." Minato's voice caught for the first time. "I wanted more time too."
+
 Minato did not answer.
 
 A shout came from the medical shelter.
@@ -192,7 +202,7 @@ Sakura stepped back.
 
 "Naruto."
 
-The ring widened. Tomoe appeared, then vanished beneath the new pattern. The eye changed again, settling into the concentric circles of a Rinnegan.
+The ring widened by degrees. Tomoe surfaced around the pupil, then shifted as the pattern changed. Naruto kept his palm against Obito's chest until the eye settled into the concentric circles of a Rinnegan. The change had taken the last of the visible tremors from Obito's body, but his breathing remained shallow.
 
 Obito stared at the ceiling.
 
@@ -308,11 +318,11 @@ Minato accepted the words.
 
 Naruto looked up. His eyes were bright, but he did not look away.
 
-"I wanted to meet you."
+"I wanted to meet you, Dad."
 
 Minato's mouth tightened.
 
-"I wanted to meet you too."
+"I wanted to meet you too. I can't give you those years back."
 
 A long silence passed.
 
@@ -322,19 +332,31 @@ Then Naruto looked toward the camp.
 
 "They do."
 
-"Then help them until you can't."
+Naruto rubbed at his eyes with the heel of his hand. "I don't want you to go."
 
-Minato nodded.
+Minato drew him into a brief embrace. Naruto held on for a moment, then stepped back before the others could see his face.
 
-"I will."
+"I know," Minato said. "But I have to choose to return."
+
+Naruto nodded once. It was not acceptance. It was the only answer he could manage.
+
+Minato looked toward the wounded. "I'll help them until the last moment."
 
 They returned together.
 
+Orochimaru waited until each man had answered for himself.
+
+Hashirama looked at the shelter he had raised. "The living must take it from here. Release me."
+
+Tobirama glanced over the marked routes and the teams already moving along them. "My work here is finished. I choose to return."
+
+Hiruzen rested both hands on his staff. "The village needs living hands and living leaders. I am ready."
+
+Minato stood beside Naruto. "I choose to return as well."
+
+Naruto's shoulders tightened, but he did not speak.
+
 Orochimaru formed the seals.
-
-Hashirama stood with his hands at his sides. Tobirama looked once toward the village line beyond the ridge. Hiruzen rested both hands on his staff.
-
-Minato stood beside Naruto.
 
 The release began.
 
