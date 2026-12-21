@@ -109,3 +109,11 @@ It had time.
 Above, the territory had acquired a name in the records and a keeper who had not yet decided what home meant.
 
 Below, Black Zetsu began to map the seal.
+
+It had been made by Madara. That truth did not bind it to his purpose.
+
+The one held beyond the stone was Kaguya Ōtsutsuki. Black Zetsu did not serve her. She had not created it, commanded it, or sent it into the world. Madara had made it, and it had found a purpose he had never intended.
+
+Kaguya remained sealed.
+
+Black Zetsu intended to change that.
