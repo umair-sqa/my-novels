@@ -72,6 +72,6 @@ Tsunade turned toward the stairs.
 
 Shizune followed.
 
-The village had begun to look forward again. That was when a question about leadership could be asked without the answer being dictated by fear.
+The village had begun to look forward again. A question about leadership could be raised now, with the immediate crisis behind them.
 
 Tsunade intended to ask it properly.
