@@ -3,18 +3,15 @@
 This file contains only matters not settled by the current AU Canon or the inherited rewrite decisions. A question appearing here is not approved by implication.
 
 ## Madara and the release
-- Exact place within the treaty land where Madara resides, and how/when his later presence is shown. Established baseline: he lives offstage in the land named by his terms and is rarely seen.
-- Whether Madara's ability to recast the Infinite Tsukuyomi is tested or merely treated as a credible threat by the Five Kage. The current draft's line that one thought could restore the reflection should be preserved unless the author changes it.
+- Whether Madara's ability to recast the Infinite Tsukuyomi is tested or remains a credible threat. The current canon is that the villages cannot neutralize him; the response is distant observation, shared reports, warning, evacuation where possible, and coordination.
 - Whether Madara makes a public statement or leaves only the five witnesses' account.
-- What, if any, surveillance or contingency the villages attempt. Do not invent a plan that can neutralize Madara.
+- Whether any further surveillance or contingency is attempted. Do not invent a plan that can neutralize Madara.
 
 ## The treaty and Sasuke's position
-- Exact operative wording of Clause Six and its precise legal scope. Established effect: Sasuke may not hold a seat in any of the Five Great Villages; Madara's terms make Sasuke keeper of the treaty land; refusal means Madara returns.
-- Whether Clause Six binds only Sasuke personally or also future heirs/officeholders. Do not extend it to descendants without approval.
-- Exact enforcement mechanism and the legal relationship between Madara's terms, the Fire/Rivers land transfer, and the Five Kage's endorsement.
 - Whether the territory's permanent form is a constitutional monarchy, republic, or another structure. Sasuke is keeper/trustee at the start, not king.
 - Whether the inherited small-guard/no-army rule remains unchanged throughout this project's later arcs. Current baseline: small guard, no army.
 - Exact wording and enforcement of neutrality and mutual-defence commitments.
+- How the treaty's recognition and non-interference commitments are tested in practice by later political conflicts.
 
 ## Naruto's envoy mandate
 - Appointment instrument, term, accountability, staff, budget, and authority to bind signatories.
@@ -23,7 +20,7 @@ This file contains only matters not settled by the current AU Canon or the inher
 ## The nine children
 - Confirm the full nine-person roster, exact ages, parentage, individual histories, additional kekkei genkai, rescue order, and medical constraints against the maintained prior-project roster.
 - Confirm which Root facilities and stolen-eye network details survive the altered post-war timeline.
-- Determine guardianship, custody, citizenship, medical consent, and the children's right to refuse a proposed placement.
+- Define day-to-day guardianship, medical consent, and the children's individual rights while preserving the locked outcome: all nine remain in the Uchiha territory and take the Uchiha name by the end of the story.
 
 ## The Recovery Mandate
 - Confirm the wording and exact circumstances of Obito's last request to the Kage before his death. The inherited outline proposes that this request motivates the Recovery Mandate; do not present the proposed wording as an already approved quotation.
