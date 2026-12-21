@@ -318,15 +318,7 @@ Kakashi's face was drawn. His empty socket caught the light from the shelter ent
 
 Obito looked away.
 
-Outside, Hinata helped Neji drink water. Shikamaru sat with his father. Ino returned with her mother and stopped at the shelter entrance.
-
-She looked at Obito.
-
-Her face held no gratitude yet. Only the shock of having her father in front of her.
-
-Obito accepted the look.
-
-He had not earned anything from it.
+Outside, Hinata helped Neji drink water. Shikamaru and Ino remained near the shelter, waiting for word from headquarters. Their fathers were alive, but the distance between the camp and the ruined command post remained. No one could close it in an instant.
 
 Naruto stepped beside Kakashi.
 
