@@ -1,0 +1,295 @@
+# Chapter 4 — The Names Called Back
+
+Obito sat upright for the first time after sunset.
+
+Sakura made him stay against the shelter wall. Kakashi stood nearby with his arms folded, watching the new Rinnegan.
+
+"How long can you use it?" Kakashi asked.
+
+"Long enough."
+
+"That's not an answer."
+
+"It's the only one I have."
+
+Kakashi looked toward Sakura.
+
+She checked Obito's pulse. "His body is holding together. That doesn't mean it can survive another injury."
+
+Obito looked down at his hands.
+
+"People are still dead."
+
+"People are still being treated," Sakura said. "You don't get to turn every wound into your responsibility."
+
+Obito's eye moved toward the open side of the shelter.
+
+Naruto stood outside with Hinata. Neither had spoken much since the four Hokage disappeared.
+
+"Bring them here," Obito said.
+
+Kakashi did not move.
+
+"Who?"
+
+"The people I can reach."
+
+Sakura stepped between him and the entrance.
+
+"Explain."
+
+Obito looked at the three of them.
+
+"Rinne Rebirth. I can use it to bring back people who died after the Ten-Tails returned."
+
+"How many?" Kakashi asked.
+
+"I don't know."
+
+"Then you don't use it."
+
+Obito's jaw tightened.
+
+"I know what it costs."
+
+"Do you?" Kakashi's voice remained quiet. "You nearly died before you could even sit up."
+
+Obito looked at Naruto.
+
+"I won't do it without their consent."
+
+Naruto entered the shelter.
+
+"Who are you bringing back?"
+
+"Neji. Shikaku. Inoichi. Others who died after the Ten-Tails returned."
+
+Hinata stood behind Naruto. Her hands were clasped together.
+
+"Neji?"
+
+Obito nodded.
+
+Hinata's breath caught. She looked toward the ground.
+
+"Can you really bring him back?"
+
+"I can try."
+
+"Then do it."
+
+Sakura looked at her.
+
+"Hinata, you need to understand what he's saying. This may kill him."
+
+Hinata looked at Obito.
+
+"Then he should know what he is choosing."
+
+Obito held her gaze.
+
+"I do."
+
+Shikamaru approached the shelter with Ino. Both had heard the names.
+
+"Father?" Shikamaru asked.
+
+Obito nodded.
+
+Ino's face had gone still.
+
+"My father too?"
+
+"Yes."
+
+She looked at Naruto.
+
+"Is this real?"
+
+Naruto did not pretend to know.
+
+"He's going to try."
+
+Shikamaru stood beside Hinata. His eyes stayed on the ground.
+
+"Do it."
+
+Obito waited until Sakura moved aside.
+
+Kakashi stepped close.
+
+"If you start, we stop you if your body fails."
+
+Obito gave a faint smile.
+
+"Always giving orders."
+
+"Someone has to."
+
+Obito closed his eye.
+
+The Rinnegan brightened.
+
+The air inside the shelter changed. The chakra gathered around him in a dark, heavy current. It spread beyond the walls, crossing the broken field and moving toward the places where the dead had fallen.
+
+Naruto felt it pass.
+
+He reached for Obito's shoulder.
+
+The first name returned with a breath.
+
+Neji Hyuga opened his eyes beneath a torn cloak. Hinata fell to her knees beside him.
+
+"Neji."
+
+He turned toward her voice.
+
+For a moment, he looked as if he expected to see the battlefield again. Then his gaze settled on her face.
+
+"Lady Hinata?"
+
+She caught his hand.
+
+"You're here."
+
+Neji tried to sit. Pain crossed his face. Hinata held him still.
+
+"Don't move."
+
+He looked at her.
+
+"What happened?"
+
+"Later."
+
+A few steps away, Shikaku Nara drew in a breath. Shikamaru reached him before he could rise.
+
+"Father."
+
+Shikaku looked at his son.
+
+"You're taller."
+
+Shikamaru's mouth twisted.
+
+"That's what you noticed?"
+
+"Among other things."
+
+Shikamaru lowered his head. His hand closed around his father's wrist.
+
+Inoichi returned next. Ino held him while he tried to understand the shelter, the wounded, and the faces gathered around him.
+
+"Where's your mother?" he asked.
+
+Ino shook her head.
+
+"She's alive. She's looking for you."
+
+He closed his eyes.
+
+"Then we should find her."
+
+Obito's body shook.
+
+Sakura grabbed his shoulder.
+
+"Enough."
+
+"One more."
+
+"No."
+
+Obito looked toward the field.
+
+"There are others."
+
+"There will always be others."
+
+Kakashi braced him from behind.
+
+"Obito. Stop."
+
+The Rinnegan dimmed.
+
+The returning chakra faded. Obito's head dropped forward. Blood ran from the corner of his mouth.
+
+Naruto caught him.
+
+"That's enough."
+
+Obito's fingers tightened around Naruto's sleeve.
+
+"How many?"
+
+"Enough."
+
+Obito looked at him.
+
+Naruto's voice was rough.
+
+"You're not going to save everyone by dying in this shelter."
+
+Obito closed his eye.
+
+The revived were carried to the medical line. Sakura sent medics to check Neji, Shikaku, and Inoichi before allowing anyone to crowd them. Hinata stayed beside Neji. Shikamaru helped his father sit. Ino ran to find her mother.
+
+The camp had changed.
+
+People who had been grieving were now afraid to hope. Others watched Obito with anger. Some looked at him as if he had become the only answer left.
+
+He had not.
+
+The dead who had fallen before the Ten-Tails returned remained dead. The technique had limits. The people who had come back were weak, disoriented, and in need of care.
+
+Obito lay back against the shelter wall.
+
+Kakashi sat beside him.
+
+"You brought them back."
+
+Obito looked toward Neji.
+
+"Not enough."
+
+"Don't."
+
+Obito's eye shifted.
+
+Kakashi's face was drawn. His empty socket caught the light from the shelter entrance.
+
+"You don't get to decide that their lives mean nothing because you couldn't bring back everyone."
+
+Obito looked away.
+
+Outside, Hinata helped Neji drink water. Shikamaru sat with his father. Ino returned with her mother and stopped at the shelter entrance.
+
+She looked at Obito.
+
+Her face held no gratitude yet. Only the shock of having her father in front of her.
+
+Obito accepted the look.
+
+He had not earned anything from it.
+
+Naruto stepped beside Kakashi.
+
+"He's not finished."
+
+Kakashi looked at him.
+
+"Neither are you."
+
+Naruto stared across the camp. Minato's place beside the shelter was empty. The four Hokage had returned to the Pure Land. Obito had brought back a few of the people who had fallen after the Ten-Tails returned.
+
+The world was still full of names no one had called back.
+
+He turned toward the wounded.
+
+"Then we keep working."
+
+Kakashi nodded.
+
+For the first time since the moon opened its eye, the camp had heard more than cries for help.
+
+It had heard people calling each other by name.
