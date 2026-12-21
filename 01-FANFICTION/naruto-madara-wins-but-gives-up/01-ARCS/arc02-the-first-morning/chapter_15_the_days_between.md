@@ -1,0 +1,183 @@
+# Chapter 15 — The Days Between
+
+Naruto stayed in Konoha.
+
+He had expected the village to feel smaller than the battlefield. Instead, every street seemed to hold something he had never been allowed to know. People recognized him. Some called his name. Others looked at him and then at the hospital where the Fourth Hokage had returned.
+
+He did not know what to do with their faces.
+
+On the first morning after his arrival, he went back to the hospital before breakfast. Minato was awake, sitting beside the window with a cup of tea. Kushina was arguing with a nurse about being allowed to walk without supervision.
+
+"You're both terrible patients," Naruto said.
+
+Kushina turned. "I learned from your father."
+
+Minato lifted his cup. "I was going to say the same about you."
+
+Naruto pulled a chair between them.
+
+The nurse gave him a look. "If you encourage either of them, I'll put all three of you on bed rest."
+
+"That's unfair," Naruto said.
+
+"Then stop encouraging them."
+
+She left before he could answer.
+
+For a while they spoke about ordinary things. The village had changed. The old ramen shop had been rebuilt twice. The academy had moved to a different building. Iruka was alive and working with the children who had lost family in the war. Naruto told them about the people at the battlefield, about Neji, about the children from the hamlets, and about the names on the board.
+
+Kushina listened with both hands wrapped around her cup.
+
+"Neji came back?"
+
+"Yeah. Hinata was with him when he woke up."
+
+"Good," she said. "She shouldn't have had to lose him."
+
+Naruto looked at her.
+
+"You know Hinata?"
+
+"I know of her. Your father told me what he could while we were in the cemetery."
+
+Minato's gaze shifted toward the window.
+
+"There was a lot I couldn't tell her."
+
+Kushina reached across the table and touched his hand.
+
+Naruto watched the gesture. It was familiar in a way he could not explain. He had seen couples do it. He had never seen his parents do it.
+
+He looked away first.
+
+Later that day, Iruka came to the hospital. He stopped at the doorway when he saw Minato.
+
+"Lord Fourth."
+
+Minato began to rise.
+
+"Please, don't."
+
+Iruka bowed anyway. Then he looked at Naruto.
+
+"You made it."
+
+Naruto grinned. "Told you I would."
+
+Iruka's expression softened. He turned back to Minato.
+
+"He's been through more than any child should have."
+
+Minato's eyes lowered.
+
+"I know."
+
+Iruka looked at him for a moment. "No. You know what you've heard. You'll have to let him tell you the rest when he's ready."
+
+Minato nodded.
+
+Naruto stood near the window. He wanted to object. He wanted to say he could speak for himself. He also wanted Iruka to stay.
+
+The conversation moved on before he chose.
+
+On the third day, Minato was cleared to walk in the hospital courtyard with a medic nearby. Kushina followed in a wheelchair and complained about every uneven stone. Naruto walked on Minato's other side.
+
+At the far wall, Minato stopped.
+
+"Your mother told me you used to come here when you wanted to be alone."
+
+Naruto looked at Kushina.
+
+"She guessed."
+
+Kushina folded her arms. "I know what a stubborn child looks like."
+
+"Then you should know I wasn't always alone."
+
+Minato waited.
+
+Naruto kicked a pebble away from his sandal.
+
+"Sometimes I came here because people were watching me. Sometimes because they weren't."
+
+Kushina's face changed. She did not reach for him.
+
+Minato looked toward the wall.
+
+"I'm sorry."
+
+Naruto stared at him.
+
+"You keep saying that."
+
+"I don't know what else to say."
+
+"Then ask me something."
+
+Minato turned back.
+
+"What do you want me to know?"
+
+Naruto had expected the question to be easy. It wasn't.
+
+He looked at the courtyard, at the old stone, at the nurse watching from the doorway.
+
+"I wanted you to come to the academy. I wanted you to see me graduate. I wanted someone to be there when I got hurt and tell me I wasn't a problem."
+
+Kushina's eyes filled. She pressed her fingers against her mouth.
+
+Minato did not look away.
+
+"You were never a problem."
+
+"I know that now."
+
+Naruto's voice was quiet.
+
+"I didn't know it then."
+
+Minato nodded. He did not defend himself. He did not promise to repair what could not be repaired.
+
+They returned to the room slowly.
+
+The next week brought more reports from the battlefield. The routes had improved. The first supply carts reached the western relay, though the eastern crossing remained limited. The nearby hamlets had received medical teams. Some of the rescued civilians had returned to their homes. Others had moved to temporary shelters.
+
+Tsunade remained at the battlefield command for several days before returning to Konoha with a small medical party. She did not arrive to find the village waiting for a new Hokage. She arrived to resume the work of the sitting one.
+
+Naruto saw her in the hospital corridor.
+
+"Granny Tsunade."
+
+She looked at him, then at the room behind him.
+
+"You're here."
+
+"Yeah."
+
+She rested a hand briefly on his shoulder.
+
+"Good. Stay with them. But don't make yourself their only reason to recover."
+
+Naruto frowned.
+
+"They're my parents."
+
+"They are. And they're adults who will have to find their own strength again."
+
+She glanced toward the room.
+
+"Let them do that."
+
+Naruto watched her walk away.
+
+The days did not turn them into a family. They gave them chances to become one. Some conversations ended badly. Some ended with laughter. Kushina learned that Naruto hated being told to eat vegetables. Minato learned that Naruto could not sit still through a whole medical examination. Naruto learned that his mother hummed when she was thinking and that his father went quiet when he was afraid of saying the wrong thing.
+
+He began to recognize them.
+
+That was different from knowing them.
+
+The village continued rebuilding around them. The hospital reopened two wards. The academy moved its classes into temporary rooms. The memorial stones were cleaned, but no one pretended that the names had become easier to read.
+
+The war had ended.
+
+The days after it were still asking something of everyone.
