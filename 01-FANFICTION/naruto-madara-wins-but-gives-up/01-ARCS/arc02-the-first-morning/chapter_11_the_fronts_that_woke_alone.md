@@ -70,7 +70,7 @@ Kakashi stood near the shelter entrance, listening.
 
 Ōnoki glanced at him. "No one suggested that."
 
-"People will," Kakashi said. "Fear fills gaps quickly."
+"People will," Kakashi said. "Rumors fill gaps quickly."
 
 He took the reports and separated what each messenger had witnessed from what someone else had told them. The distinction made the pages longer. It also kept rumor from becoming an order.
 
