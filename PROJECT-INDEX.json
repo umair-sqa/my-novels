@@ -21,6 +21,24 @@
       ]
     },
     {
+      "projectId": "naruto-madara-wins-but-gives-up",
+      "title": "Naruto: Madara Wins but Gives Up",
+      "type": "fanfiction",
+      "status": "CONCEPT / ARC PLANNING",
+      "genre": "Naruto AU / political fantasy / post-war reconstruction",
+      "path": "01-FANFICTION/naruto-madara-wins-but-gives-up",
+      "manifest": "01-FANFICTION/naruto-madara-wins-but-gives-up/project.json",
+      "legacyFolderSlug": "naruto-madara-wins-but-gives-up",
+      "stateKey": "naruto-madara-wins-but-gives-up",
+      "universes": [
+        {
+          "universeId": "naruto",
+          "version": "1.0.0",
+          "relationship": "adapted-franchise"
+        }
+      ]
+    },
+    {
       "projectId": "ember-of-the-fallen-leaf",
       "title": "Ember of the Fallen Leaf",
       "type": "fanfiction",
