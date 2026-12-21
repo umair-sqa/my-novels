@@ -60,6 +60,7 @@ These are planning beats, not a requirement that every item become exactly one c
 - God Tree roots physically bind all four during the battle. They remain conscious but cannot reach the battlefield or assist the five protected fighters.
 - When Madara withdraws the root network, the four are freed and help with recovery.
 - Hashirama supports damaged structures and contains remaining root damage; Tobirama maps routes, clears water access, and coordinates movement; Hiruzen organizes field teams and civilian evacuation; Minato transports wounded people and supplies.
+- Those four Hokage contributions occur before Orochimaru releases the Edo Tensei at the end of Chapter 3. After that release, none of the four appears in person again. Their wooden braces, shelters, and route maps may remain and be used by the living.
 - Orochimaru releases all four Edo Tensei reanimations after their immediate recovery work. All four souls return to the Pure Land. Minato is later revived as living by Obito through Rinne Rebirth.
 - Naruto's Yang chakra heals Obito and awakens a new Rinnegan in Obito's remaining eye.
 - Obito revives a limited group of people killed after the Ten-Tails returned, including Neji, Shikaku, and Inoichi. People who died before that point remain dead. The draft does not state a total casualty figure.
@@ -112,6 +113,7 @@ The first audit pass has been applied to the working chapters. This is a targete
 - Clarified that the Chapter 14 battlefield report was dispatched before Naruto's party left, avoiding the impression that a messenger overtook them without an established route.
 - Kept Bee's location unconfirmed in Chapter 16; Chapter 17 supplies confirmation and his arrival.
 - Corrected Kakashi's description in Chapter 4. He has both eyes; the scar over his left eye catches the light.
+- Corrected a major Edo Tensei continuity error: all four Hokage return to the Pure Land at the end of Chapter 3. Chapters 6–13 and 18 no longer show Hashirama, Tobirama, or Hiruzen acting in later scenes. Kakashi, Gaara, Tsunade, and the living route teams carry the work forward; Hashirama's supports and Tobirama's map remain only as objects left behind.
 - Removed a contradictory orphaned Minato response in Chapter 3.
 - Removed the implication that Shikaku had been replaced as chief strategist without explanation.
 - Aligned Chapter 23's wording with Minato's actual acceptance in Chapter 22.
