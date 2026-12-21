@@ -18,7 +18,7 @@ The world wakes into confusion, grief, and damaged infrastructure. As Madara wit
 
 The four Edo Tensei Hokage — Hashirama, Tobirama, Hiruzen, and Minato — were conscious during the battle but physically immobilized by the God Tree's roots. Once freed, they take distinct roles in the recovery: Hashirama supports damaged structures and contains root growth; Tobirama maps safe routes, clears water access, and coordinates transport; Hiruzen directs field teams and civilian evacuation; Minato moves survivors and supplies. The other Kage present — Tsunade, Gaara, the Fourth Raikage (A), Mei, and Ōnoki — and surviving allied shinobi also help with triage, rescue, debris removal, route clearance, and evacuation in the battlefield area. This help is local only; distant villages and countries must organize their own recovery. After their immediate work, Orochimaru releases all four Edo Tensei Hokage. Hashirama, Tobirama, Hiruzen, and Minato return to the Pure Land. Obito later revives Minato as living through Rinne Rebirth.
 
-**Drafted five-chapter sequence:** (1) the four Hokage are discovered bound in the fallen roots and freed; (2) they help establish the first rescue camp as families reunite; (3) Obito's condition worsens, Naruto's Yang chakra heals him and awakens a Rinnegan, and Orochimaru releases the four Hokage; (4) Obito revives a limited group of people killed after the Ten-Tails returned, including Neji, Shikaku, and Inoichi; (5) Obito revives Minato, then Kushina at Minato's request, and dies. Minato returns to life and resumes the office of Fourth Hokage; Tsunade yields the seat. People who died before the Ten-Tails returned remain dead. Obito does not stand trial or receive a restorative sentence.
+**Existing five-chapter draft sequence:** (1) the four Hokage are discovered bound in the fallen roots and freed; (2) they help establish the first rescue camp; (3) Obito's condition worsens, Naruto's Yang chakra heals him and awakens a Rinnegan, and Orochimaru releases the four Hokage; (4) Obito revives a limited group of people killed after the Ten-Tails returned, including Neji, Shikaku, and Inoichi; (5) Obito revives Minato, then Kushina at Naruto's request, and dies. These five chapters cover only the opening phase. The expanded Arc 2 plan continues through battlefield accounting, cross-front communication, a Five Kage and Mifune discussion, route assessment, staged evacuation, travel, Konoha's recovery, and Naruto's eventual reunion with his parents. Minato does not resume the office of Fourth Hokage during the emergency; Tsunade remains Hokage. People who died before the Ten-Tails returned remain dead. Obito does not stand trial or receive a restorative sentence.
 
 ## Movement II — The New Balance
 
@@ -88,6 +88,22 @@ A proposed world-level council of five elders or representatives may emerge as a
 
 ### Arc concept: The Choice to Return
 A future encounter with Madara is possible, but not required. If he returns, it must test the consequences of his decision to relinquish control rather than simply restart the old final battle. The story must preserve his agency and the survivors' right to judge him.
+
+### Arc 2 — additional recovery sequence (planning only)
+
+The five existing drafts are the opening phase, not the complete arc. Continue the story without rushing the first morning or assuming that the battlefield can immediately send everyone home.
+
+The planned continuation covers:
+- The camp's response to Obito's death and a careful accounting of the revived, wounded, missing, and dead.
+- Communication with the Allied Shinobi Forces headquarters and other fronts. Reports arrive through established messengers or surviving communication systems; distant conditions remain unknown until reported.
+- A strategic gathering of the Five Kage and Mifune, after their locations and travel to the meeting are established. Their agenda includes the Allied Shinobi Forces' status, casualties, revived personnel, Madara's survival and departure, civilian recovery, security, and the practical limits of cross-village coordination.
+- Reports from the other fronts and smaller allied nations, without implying a universal rescue force.
+- Route reconnaissance and evacuation planning. Every route must be described as passable for a specific type of movement and purpose. A route suitable for runners may not support stretchers, carts, or supply transport. Bridges, root damage, unstable ground, water crossings, detours, escorts, and travel times must be accounted for.
+- Staged departures, with some forces remaining to stabilize the battlefield and nearby settlements.
+- The journey to Konoha and the village's own recovery. Minato and Kushina remain in Konoha after their revival; Naruto remains at the battlefield until an established journey brings them together.
+- Naruto's reunion with his parents only after the chronology and physical travel support it. Tsunade remains Hokage throughout the emergency.
+
+This continuation is a working sequence, not a locked chapter count. Add chapters wherever a meeting, journey, or character consequence needs space. Do not compress events merely to keep Arc 2 at five chapters.
 
 ## Structural guardrails
 
