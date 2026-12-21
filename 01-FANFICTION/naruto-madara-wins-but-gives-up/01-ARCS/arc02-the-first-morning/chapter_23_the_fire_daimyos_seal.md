@@ -2,7 +2,7 @@
 
 Konoha sent its formal request to the Fire Daimyō after Minato accepted.
 
-The document carried Tsunade's statement that she intended to conclude her tenure, the village consultation summary, the security assessment, and Minato's written acceptance of consideration for the office. It did not describe his return as an automatic restoration. It did not claim that the village was in crisis.
+The document carried Tsunade's statement that she intended to conclude her tenure, the village consultation summary, the security assessment, and Minato's written acceptance of the responsibility. It did not describe his return as an automatic restoration. It did not claim that the village was in crisis.
 
 The messenger travelled with an escort and returned six days later.
 
