@@ -86,7 +86,7 @@ Obito nodded.
 
 "All right."
 
-Sakura checked Obito once more before allowing the attempt. His pulse was weak, and his skin had grown cold. She told Minato and Naruto what she had told Obito: the first revival had taken a great deal from him. This second use would consume what remained of his strength. She could not promise he would survive it.
+Sakura checked Obito once more before allowing the attempt. His pulse was weak, and his skin had grown cold. The Six Paths power left in him had helped him survive the first use, but it had been spent heavily. This second use would consume nearly everything still sustaining him. She could not promise he would survive it.
 
 Minato looked at Obito. "You understand?"
 
