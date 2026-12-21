@@ -71,6 +71,76 @@ Naruto Uzumaki stood beside him.
 The two boys had survived the light.
 
 Madara descended.
+Before he reached them, the battlefield gave him one last view of the war.
+
+A shinobi from the Sand hung several feet above a shattered ridge. His arms were bound by the pale roots, his forehead protector tilted over one eye. A few steps away, a Stone kunoichi had been caught while reaching for him. Their hands almost touched.
+
+Madara remembered the moment before the light. The two had been fighting on opposite sides of the same ridge. Now the tree held them in the same branch.
+
+The arrangement had a symmetry he might once have admired.
+
+He looked away.
+
+The red light reached beyond the battlefield. It passed over the distant mountains and the plains beyond them. The villages had fallen silent. No signal fires burned. No messenger hawks crossed the sky. The armies that had gathered to stop him were suspended above the ground, their weapons still in their hands.
+
+He had spent a lifetime imagining this silence.
+
+It was complete.
+
+A faint tremor passed through his left arm. The black mass had been forced into him, but its memories continued to surface. He saw a white-haired boy standing in a doorway, older than the boy who had once carried a small orange book. He saw a red-haired woman kneeling beside a grave. He saw a man with spiral marks on his face sitting alone in a ruined room.
+
+The memories came without order.
+
+Madara pressed two fingers against his temple.
+
+"Enough."
+
+The images faded. The sensation remained, like grit beneath a bandage.
+
+Inside the Susanoo, Sakura had begun checking Kakashi's injuries. Her fingers moved quickly over his shoulder and ribs. She had no medical kit. She tore a strip from her sleeve and tied it around the worst cut.
+
+Kakashi watched the battlefield through the blue armor.
+
+"How long can he keep this up?" he asked.
+
+Sasuke did not answer.
+
+Naruto's eyes stayed on Madara. "Long enough."
+
+"That's not what I asked."
+
+"I know."
+
+Sakura pulled the knot tight. Kakashi's visible eye narrowed, but he made no sound.
+
+"Your chakra?" she asked Sasuke.
+
+"Enough."
+
+"You've been holding this since the light reached us."
+
+"Then stop asking."
+
+Sakura looked at the broken armor around the Susanoo's shoulder. "If it fails, I can't protect all of you."
+
+Naruto turned toward her. "It won't."
+
+She gave him a hard look.
+
+He faced forward again.
+
+The Susanoo's ribs brightened. Sasuke's hand tightened around the hilt of his sword. He had already measured the distance to Madara, the fallen pillars, the roots, and the gaps between them.
+
+There were too many threats.
+
+He chose the nearest one.
+
+When Madara landed before the giant, the air shifted. Dust rolled outward from his feet. The Susanoo's armor creaked under the pressure of his chakra.
+
+Sasuke recognized the weight. He had felt it when Madara first appeared on the battlefield, before the Ten-Tails, before the moon opened.
+
+Now the pressure filled the space between every breath.
+
 
 The Susanoo's head turned toward him.
 
