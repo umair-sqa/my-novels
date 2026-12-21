@@ -212,7 +212,7 @@ In Konoha's cemetery, Minato lowered Kushina carefully onto the grass. He brushe
 
 "Where is Naruto?"
 
-"He's alive," Minato said. "He survived the war. He's with the others at the battlefield."
+"He's alive," Minato said. "He's still at the battlefield with the others."
 
 Kushina's breath caught. "Our boy."
 
