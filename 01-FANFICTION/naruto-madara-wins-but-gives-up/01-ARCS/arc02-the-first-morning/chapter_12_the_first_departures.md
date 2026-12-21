@@ -48,7 +48,7 @@ Naruto frowned. "That's not what I'm doing."
 
 Kakashi's mouth twitched. He kept writing.
 
-The first stretcher crossed without incident. The carriers moved slowly, following the wooden supports Hashirama had left in the bank. A medic walked beside them, one hand on the patient's shoulder. At the far end, the team stopped and checked the beams before allowing the next group to approach.
+The first stretcher crossed without incident. The carriers moved slowly, following the wooden supports Hashirama had left before the Edo Tensei release. A medic walked beside them, one hand on the patient's shoulder. At the far end, the team stopped and checked the beams before allowing the next group to approach.
 
 The second crossing held.
 
