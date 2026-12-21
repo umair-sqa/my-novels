@@ -74,7 +74,7 @@ Tsunade listened.
 
 She did not defend herself at every criticism. She did not use Minato's absence as an argument against him. She asked what each group needed from the next Hokage and what they feared losing.
 
-At the final consultation, the elders presented the collected views. The village was divided on the candidate, but not on the need for a deliberate transition. Most agreed that Tsunade had earned the right to decide when her tenure ended. Most also agreed that Minato should be considered only if he accepted the responsibility with full knowledge of what the office now required.
+At the final consultation, the elders presented the collected views. The consultation produced sharply different views of Minato, yet most agreed that Konoha needed a deliberate transition. Most agreed that Tsunade had earned the right to decide when her tenure ended. Most also agreed that Minato should be considered only if he accepted the responsibility with full knowledge of what the office now required.
 
 Tsunade read the summary.
 
