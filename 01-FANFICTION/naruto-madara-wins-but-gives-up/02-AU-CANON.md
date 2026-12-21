@@ -146,9 +146,16 @@ The following are reusable prior decisions, not automatic outcomes of Arc 1:
 - **PROJECT RULE:** Do not use Naruto's or Sasuke's strength as a universal solution to legal, custody, sovereignty, resource, or legitimacy conflicts. Force can rescue people from immediate danger, but it cannot create consent, evidence, jurisdiction, or public trust. In many political conflicts, using overwhelming force makes the problem worse.
 - Do not import Obito's restorative sentence, trial, or political disqualification; those belonged to the superseded survival version.
 
+## 13. Immediate release and local recovery
+
+- When Madara withdraws the Infinite Tsukuyomi, the God Tree roots lower cocooned sleepers gently to the ground and open/release them before withdrawing. They do not drop people from branches or crush them during release.
+- Sleepers may still be weak, disoriented, or injured from conditions that predate the release. Retreating roots can damage roads, buildings, bridges, and other infrastructure, creating hazards after people have been lowered safely.
+- The five Kage present in the battlefield area — Tsunade, Gaara, A, Mei, and Ōnoki — are released with the other sleepers and help with the immediate recovery. Surviving allied shinobi in the same area also organize search, rescue, medical-support, route-clearing, and evacuation work.
+- This assistance is local to the battlefield and nearby ridges. No coordinated rescue force appears across the rest of the world. Distant villages, smaller nations, and settlements must recover with the people who wake there.
+
 ## 13. Public knowledge and accountability
 
-- The people who directly witness the release and Madara's departure are Naruto, Sasuke, Sakura, Kakashi, and Obito. The other survivors are cocooned until the release.
+- The people who directly witness Madara's decision and departure are Naruto, Sasuke, Sakura, Kakashi, and Obito. The other survivors remain cocooned until the roots lower and release them after the technique ends.
 - These witnesses can report that Madara won, chose to release the world, and walked away. The public account is not automatically accepted by every village, faction, or victim.
 - Do not write that the world universally believes Naruto and Sasuke defeated Madara. Do not make the five witnesses conceal the truth without a deliberate plot decision.
 - There is no immediate pursuit during the first rescue effort because the witnesses are exhausted, injured, and surrounded by mass casualties; this is not consent to Madara's departure. The Five Kage and survivors still have to decide how to respond to a living, dangerous Madara.
