@@ -132,21 +132,17 @@ A turned toward him. Gaara did not look away.
 
 The evening brought another set of names. Some were confirmed alive. Some were confirmed dead. Others remained missing because no one had reached the places where they had last been seen.
 
-Shikamaru's report from headquarters was among them. Shikaku and Inoichi were alive. Both remained under medical supervision. The eastern service path could carry a messenger and a single stretcher team at a time, but the supports needed inspection after every crossing.
+At the ruined headquarters, Shikamaru had not left his father's side. Shikaku had been moved beneath a patched canvas roof, where a medic could watch his breathing. Inoichi rested nearby with one arm bandaged. Neither man was fit to travel.
 
-Ino read the message over Shikamaru's shoulder.
+A runner from the battlefield camp arrived with the latest route marks. Shikamaru studied the map beside his father. The old service path remained suitable for messengers only. The separate eastern crossing could carry one stretcher team at a time, provided its supports were checked after every third passage.
 
-"They're still there."
+"They've got a route for stretchers now," Ino said.
 
-"Yes."
+"One at a time," Shikamaru replied. "And not this way."
 
-"We should go back."
+Shikaku looked at the markings. "Then don't move anyone until the route team confirms it from both ends."
 
-Shikamaru folded the paper. "We will. But not until the route team says the crossing can take us."
-
-Ino's eyes moved toward the injured waiting beside the shelter.
-
-She hated the answer. She understood it.
+Shikamaru nodded. He sent the runner back with a request for another medical team and confirmation before any transfer. Ino stayed with her father while the headquarters survivors continued clearing the inner courtyard.
 
 At the far end of camp, Naruto helped a returned shinobi sit up. The man had woken without remembering where he was. He asked for his squad. Naruto found the name on the board and called for a medic.
 
