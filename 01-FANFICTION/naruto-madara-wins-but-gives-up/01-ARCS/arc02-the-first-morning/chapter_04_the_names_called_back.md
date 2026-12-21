@@ -14,7 +14,11 @@ Sakura made him stay against the shelter wall. Kakashi stood nearby with his arm
 
 Kakashi looked toward Sakura.
 
-She checked Obito's pulse. "His body is holding together. That doesn't mean it can survive another injury."
+She checked Obito's pulse. "Naruto's chakra repaired the damage enough to keep you alive. That doesn't make you whole. Your first use of Rinne Rebirth will draw on what remains."
+
+Obito looked at her. "And if I use it again?"
+
+"Each use takes more from you. I can't tell you how much you have left. I can tell you that the first one may leave you unable to survive a second."
 
 Obito looked down at his hands.
 
@@ -56,7 +60,7 @@ Obito's jaw tightened.
 
 Obito looked at Naruto.
 
-"I won't do it without their consent."
+"I won't pretend I know what the dead would choose. I'll explain the risk to the people waiting for them. They can tell me whether they want me to try. The choice to spend my life is mine."
 
 Naruto entered the shelter.
 
@@ -76,7 +80,7 @@ Hinata's breath caught. She looked toward the ground.
 
 "I can try."
 
-"Then do it."
+Hinata looked down at her hands. "I can't answer for Neji. I can only tell you that I want him back. If there's a chance, try."
 
 Sakura looked at her.
 
@@ -102,6 +106,8 @@ Ino's face had gone still.
 
 "Yes."
 
+Ino's fingers curled against her palm. "I want you to try. I know I can't choose for him."
+
 She looked at Naruto.
 
 "Is this real?"
@@ -112,7 +118,7 @@ Naruto did not pretend to know.
 
 Shikamaru stood beside Hinata. His eyes stayed on the ground.
 
-"Do it."
+"If my father could answer, he'd tell us to keep moving," he said. "I can't speak for him. I want you to try."
 
 Obito waited until Sakura moved aside.
 
@@ -164,17 +170,13 @@ He looked at her.
 
 A few steps away, Shikaku Nara drew in a breath. Shikamaru reached him before he could rise.
 
-"Father."
+"Dad."
 
-Shikaku looked at his son.
+Shikaku looked at his son. His eyes moved over the dirt on Shikamaru's face and the torn sleeve.
 
-"You're taller."
+"You look exhausted."
 
-Shikamaru's mouth twisted.
-
-"That's what you noticed?"
-
-"Among other things."
+Shikamaru gave a short, unsteady breath. "You were dead. I wasn't going to sleep."
 
 Shikamaru lowered his head. His hand closed around his father's wrist.
 
@@ -212,7 +214,7 @@ Kakashi braced him from behind.
 
 The Rinnegan dimmed.
 
-The returning chakra faded. Obito's head dropped forward. Blood ran from the corner of his mouth.
+The returning chakra faded. Obito's head dropped forward. Blood ran from the corner of his mouth. His fingers had gone numb; when Sakura lifted his hand, it fell against his chest without resistance.
 
 Naruto caught him.
 
@@ -243,6 +245,14 @@ He had not.
 The dead who had fallen before the Ten-Tails returned remained dead. The technique had limits. The people who had come back were weak, disoriented, and in need of care.
 
 Obito lay back against the shelter wall.
+
+Sakura checked his pulse again. "You survived the first use. Barely. Your body hasn't recovered, and it won't recover while the damage keeps accumulating."
+
+Obito stared at the shelter roof. "I know."
+
+"Then understand this. If you use it again, I may not be able to keep you alive."
+
+Obito turned his face away.
 
 Kakashi sat beside him.
 
