@@ -219,6 +219,58 @@ The memory came again.
 A market stall. A woman arguing over the price of vegetables. A child running between two adults. The scene lasted less than a heartbeat.
 
 Madara's staff stopped.
+A tremor ran through the Susanoo's ribs. The blue armor shifted as Sasuke adjusted his stance. He was conserving chakra now. Madara could see it in the smaller movements, in the way the giant's left shoulder stayed lower than its right.
+
+Naruto noticed too.
+
+"Switch sides," he said.
+
+Sasuke glanced at him.
+
+"Your arm."
+
+"It's fine."
+
+"You're holding it wrong."
+
+Naruto moved before Sasuke could answer. He took the left side of the Susanoo's palm and pushed chakra into the damaged armor. The blue surface brightened, filling a fracture that had begun to spread toward the elbow.
+
+Sasuke's jaw tightened.
+
+"Don't waste it."
+
+"Then stop getting hit."
+
+Sakura watched them for a moment. She had heard them argue like this before. The words were sharp, but their hands moved together without needing another instruction.
+
+Kakashi stepped beside her.
+
+"Can you still fight?"
+
+She flexed her injured fingers. "If I have to."
+
+"That wasn't the question."
+
+Sakura looked at the cocooned shinobi around them. "I can keep moving."
+
+Kakashi followed her gaze. The tree had taken people from every village. Some wore the red and white of Konoha. Others carried the symbols of nations that had been enemies only hours earlier.
+
+He looked back at Madara.
+
+"Then we make the next opening count."
+
+Madara heard him.
+
+The silver-haired man's voice held no challenge. He had already accepted that the next opening might be the last one they received.
+
+The memory of the memorial stone surfaced again. Kakashi standing alone in the rain. A hand resting against the carved name. A silence that had lasted longer than the war itself.
+
+Madara's fingers tightened around his staff.
+
+He had not known the man had returned so often.
+
+He had not cared to know.
+
 
 The Susanoo moved.
 
