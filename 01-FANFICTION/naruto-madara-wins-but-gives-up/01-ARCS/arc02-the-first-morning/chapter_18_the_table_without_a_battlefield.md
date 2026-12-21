@@ -78,7 +78,7 @@ Mifune insisted that the samurai reports remain separate from the shinobi casual
 
 "No," Tsunade replied. "They are not."
 
-The meeting ended with tasks rather than declarations. The alliance had not been restored to its wartime form. It had become something smaller and more practical: a way to share information, coordinate relief, and keep one damaged route from becoming five competing orders.
+The meeting ended with tasks rather than declarations. The alliance had shifted from a wartime command into a smaller network for sharing information, coordinating relief, and keeping damaged routes from becoming competing orders.
 
 As the others left, Mifune remained with Tsunade.
 
