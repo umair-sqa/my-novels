@@ -112,7 +112,7 @@ Naruto looked at him.
 
 "And we have done what we could."
 
-The old man's voice was gentle. Naruto hated how calmly he said it.
+The old man's voice was gentle. Naruto's mouth tightened. He looked away, then back at him.
 
 Minato placed a hand on his son's shoulder.
 
@@ -336,7 +336,7 @@ Minato drew him into a brief embrace. Naruto held on for a moment, then stepped 
 
 "I know," Minato said. "But I have to choose to return."
 
-Naruto nodded once. It was not acceptance. It was the only answer he could manage.
+Naruto nodded once. His throat would not let him say more.
 
 Minato looked toward the wounded. "I'll help them until the last moment."
 
