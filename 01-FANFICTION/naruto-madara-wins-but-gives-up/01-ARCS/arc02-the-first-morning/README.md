@@ -1,24 +1,50 @@
 # Arc 02 — The First Morning
 
-**Status:** First five-chapter draft  
-**Chapters:** 5  
-**Scope:** Immediate aftermath of Madara's release, the local Kage and allied shinobi rescue effort, the four Hokage's recovery work, the first camp, the Edo Tensei release, Obito's Rinnegan awakening and revival acts, and Minato's return to life.
+**Status:** Five existing chapters are first-draft material; the expanded arc structure below is a planning outline, not locked chapter prose.  
+**Planned scope:** Immediate battlefield recovery, cross-front communication, the Five Kage and Mifune's strategic discussion, evacuation planning, travel, and the eventual reunion in Konoha.  
+**Chapter count:** To be determined by scene needs. More chapters are expected; do not compress the recovery to preserve the original five-chapter count.
 
 ## Arc purpose
 
-The world wakes into the consequences of the Infinite Tsukuyomi. The roots lower sleepers from their cocoons and release them onto the ground before withdrawing, so the release itself does not cause mass falls or crush the people being freed. The immediate crisis is physical and personal: survivors search for family, damaged infrastructure creates hazards, and the wounded need treatment before any political settlement can begin.
+The end of the Infinite Tsukuyomi ends the fighting, not the emergency. The first morning begins with mass casualties, damaged roads and settlements, separated families, depleted medical supplies, and allied forces scattered across multiple fronts. The battlefield group cannot instantly coordinate the whole world. Information, people, and supplies must move by established routes and take realistic time.
 
-The four reanimated Hokage were conscious during the Infinite Tsukuyomi but physically immobilized by the God Tree's roots. They could not join the fight against Madara. Once freed, they contribute directly to rescue and recovery before returning to the Pure Land. The other Kage and surviving shinobi released in the same battlefield area also help with triage, debris removal, route clearance, search teams, and evacuation. This assistance is local: distant villages and countries receive no sudden outside rescue force and must recover with whoever wakes there.
+The arc must show the transition from battlefield survival to organized recovery. It must not jump from Obito's death to a convenient return to Konoha, nor treat the Five Great Villages as if they have already received reliable reports from every front.
 
-Obito's final acts are not a clean redemption. He revives a limited group of people killed after the Ten-Tails returned, then Minato, then Kushina at Naruto's request. Obito dies. Minato returns as a living person, but does not resume the office of Fourth Hokage during the immediate aftermath.
+## Expanded chapter structure — planning only
 
-## Chapter list
+The following sequence is a working structure. Chapter boundaries and titles can change after the chronology and travel distances are checked. Do not draft all of these as short summaries or force one phase into a single chapter.
 
-1. [The Men Beneath the Roots](chapter_01_the_men_beneath_the_roots.md)
-2. [The Work of Morning](chapter_02_the_work_of_morning.md)
-3. [The Last Reanimation](chapter_03_the_last_reanimation.md)
-4. [The Names Called Back](chapter_04_the_names_called_back.md)
-5. [The Fourth Hokage](chapter_05_the_fourth_hokage.md)
+1. **The Men Beneath the Roots** — Existing draft. Free the four Hokage, establish the local rescue effort, and show the first civilian survivors.
+2. **The Work of Morning** — Existing draft. Establish the first camp, triage, local search teams, and the practical limits of the people present.
+3. **The Last Reanimation** — Existing draft. Resolve the Edo Tensei Hokage's release and Obito's condition.
+4. **The Names Called Back** — Existing draft. Obito's limited cross-front revival; Neji returns at the battlefield, while Shikaku and Inoichi return at the ruined headquarters.
+5. **The Fourth Hokage** — Existing draft requiring revision. Obito revives Minato and Kushina at their graves in Konoha and dies at the battlefield. Remove the premature arrival of returning survivors in Konoha and the premature Tsunade meeting. End with Minato and Kushina still in the cemetery, Naruto still at the battlefield, and both sides facing the distance between them.
+6. **The Camp After Obito** — The battlefield responds to Obito's death. Medical staff confirm the revived group's condition; the camp accounts for the living, wounded, missing, and dead. Naruto, Kakashi, Sakura, Hinata, Neji, and Sasuke each have work and personal consequences. No instant absolution for Obito.
+7. **Messages Across the Fronts** — Establish who can communicate, what communication equipment or messenger routes survived, and which fronts remain unreachable. Reports arrive in stages. Distinguish confirmed information from rumours and missing reports. Shikamaru and Ino need a credible message and journey to reach Shikaku and Inoichi at headquarters.
+8. **The Five Kage and Mifune** — Convene the five Kage and Mifune only after their physical locations and means of reaching the meeting are established. Address the condition of the Allied Shinobi Forces, the scattered fronts, the revived, casualties, civilian recovery, Madara's survival and departure, security, and the limits of each leader's authority. Let disagreement and uncertainty remain.
+9. **The Fronts That Woke Alone** — Use reports or arriving representatives to show the different conditions of the other fronts and smaller allied nations. Do not make the battlefield Kage magically know distant conditions. Decide what immediate assistance can actually be dispatched and what must be handled locally.
+10. **Routes, Carriers, and the Wounded** — Map the actual return and evacuation routes. "Usable" means physically inspected and passable for a specified purpose: foot messengers, ordinary groups, stretchers, supply carts, or larger transports. Mark collapsed bridges, root-choked roads, unstable ground, blocked passes, water crossings, hostile or unverified areas, and detours. A route may be passable for runners but unsuitable for stretchers or carts. Establish travel time, escorts, medical capacity, supply needs, and who stays behind. Do not invent a route merely to move a character.
+11. **The First Departures** — Groups leave in stages according to medical priority, route capacity, and destination. Some remain to stabilize the battlefield and nearby settlements. Keep Naruto and the central cast's locations explicit.
+12. **The Road to Konoha** — Follow an actual journey rather than skipping it. Show the condition of the road, the people encountered, delays, medical decisions, messages, and what the travellers learn as they approach the village. Do not move Minato or Kushina until their physical condition and transport are established.
+13. **The Village Receives Its Dead and Its Living** — Konoha receives reports and returning groups in a credible order. Minato and Kushina's presence becomes known through an established encounter or message, not coincidence. Tsunade remains Hokage and directs the emergency response.
+14. **The Reunion** — Naruto's reunion with Minato and Kushina occurs only when their journeys and locations converge. Give the reunion room for Naruto's anger, curiosity, grief, and the years they did not share. It does not resolve their relationship in one scene.
+15. **What the Villages Do Next** — The Five Kage and Mifune's decisions begin to take effect. Establish the next phase of coordinated recovery, the status of the Allied Shinobi Forces, and what remains unresolved before the story moves into the next political movement.
+
+These are planning beats, not a requirement that every item become exactly one chapter. A chapter may cover more than one beat when the time, location, and dramatic action genuinely belong together. Conversely, a major meeting, journey, or reunion should receive multiple chapters if compressing it would erase necessary events.
+
+## Timeline and geography rules
+
+- Keep a running chronology with time of day and elapsed time between scenes. The current sequence begins in the first morning after the Infinite Tsukuyomi is released.
+- Every scene must establish its location. Track each important character's last confirmed location, destination, route, travel method, travel time, and arrival.
+- Do not confuse communication range with physical travel. A message can arrive before its sender; a revived person returns where the technique places them; neither fact relocates anyone else.
+- Do not assume the battlefield has an intact road network. Inspect and describe specific routes in-story before calling them passable.
+- A route is not simply "usable": state usable by whom and for what. A narrow footpath may carry a messenger but not a stretcher team or supply wagon. A damaged bridge may require repair or a detour. If the text has not established inspection, repair, or a viable alternative, the route remains unverified.
+- Do not give the five Kage, Mifune, or distant commanders information they have not received. Reports must identify their source and confidence.
+- The battlefield's local rescue effort remains local until people, messages, or resources physically reach another front.
+- Tsunade remains Hokage throughout the post-war emergency and recovery. Minato's revival does not trigger succession.
+- No instant reunion between Naruto and his parents. Minato and Kushina are in Konoha; Naruto is at the battlefield until a documented journey brings them together.
+
+## Continuity decisions applied
 
 ## Continuity decisions applied
 
