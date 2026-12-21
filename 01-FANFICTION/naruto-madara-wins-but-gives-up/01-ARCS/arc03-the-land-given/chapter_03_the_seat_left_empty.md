@@ -1,4 +1,4 @@
-# Chapter 3 — The Seat Left Empty
+# Chapter 3: The Seat Left Empty
 
 Sasuke arrived after the second day's session had ended.
 
