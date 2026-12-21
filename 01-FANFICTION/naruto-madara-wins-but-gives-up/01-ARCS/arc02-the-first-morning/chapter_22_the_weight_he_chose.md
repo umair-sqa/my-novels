@@ -94,7 +94,7 @@ Minato looked at the stone.
 
 She stood beside him.
 
-"Don't let guilt make the decision. Don't let the village's expectations make it either."
+"Don't let the day you died make the choice for you. Don't let the village's expectations make it either."
 
 Minato looked toward the street beyond the memorial.
 
