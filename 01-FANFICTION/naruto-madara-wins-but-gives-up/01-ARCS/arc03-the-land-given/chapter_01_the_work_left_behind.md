@@ -1,4 +1,4 @@
-# Chapter 1 — The Work Left Behind
+# Chapter 1: The Work Left Behind
 
 The conference room had been repaired twice.
 
