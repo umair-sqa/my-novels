@@ -1,0 +1,189 @@
+# Chapter 5 — The Hand That Opens
+
+The first cocoon fell.
+
+It struck the earth beneath the God Tree and split along its pale seam. A man rolled onto the grass. His hands moved against the soil. He dragged in a breath and began to cough.
+
+Naruto ran toward him.
+
+"Get him away from the roots!"
+
+Sakura was already moving.
+
+She reached the man and turned him onto his side. Kakashi knelt beside her. His hand found the man's pulse.
+
+"He's alive."
+
+Another cocoon dropped.
+
+Then another.
+
+The roots shuddered.
+
+Madara stood beneath the tree with one hand raised toward the moon. The Rinne Sharingan turned slowly. Red light peeled away from the reflection in narrow bands.
+
+The world resisted.
+
+The roots had carried the genjutsu through every branch and every cocoon. The moon held the final reflection. Madara drew his chakra back through the same path he had used to spread it.
+
+The process tore through the God Tree.
+
+Branches cracked.
+
+The white bark darkened.
+
+The cocoons opened one after another.
+
+Sasuke watched the moon.
+
+The red ring had slowed. The reflection was collapsing inward, drawn toward the eye that had created it.
+
+Madara's shoulders lowered.
+
+His chakra was returning to him in violent waves. The Ten-Tails stirred inside his body, but he kept its power contained. He did not reach for the beasts. He did not tear them free.
+
+He withdrew the technique.
+
+The roots fell.
+
+Naruto caught a woman as she dropped from a branch. Sakura reached for another. Kakashi pulled two survivors clear of the collapsing trunk.
+
+The battlefield filled with coughing, cries, and the sound of bodies hitting the ground.
+
+A voice called for help.
+
+Someone answered.
+
+The first man Sakura had reached tried to stand. His legs folded beneath him.
+
+"Stay down," she ordered.
+
+He looked at her without recognition.
+
+"Where..."
+
+"You're safe. Don't move."
+
+The man began to cry.
+
+Naruto turned toward Madara.
+
+The older man stood alone beneath the broken tree. The red eye on his forehead had closed. Blood ran from the corner of his mouth.
+
+The moon had returned to its pale light.
+
+A thin mark crossed its surface where the reflection had broken.
+
+Madara lowered his hand.
+
+Naruto approached him.
+
+"Why?"
+
+Madara looked at the boy.
+
+Naruto's face was streaked with dirt. His sleeve had torn away from one shoulder. Behind him, people were struggling to stand. Others were searching the fallen cocoons for family members.
+
+"Why did you do it?" Naruto asked again.
+
+Madara looked beyond him.
+
+A shinobi had found another survivor beneath a root. He pulled the man free and held him while the man tried to breathe. Two strangers carried a woman toward Sakura. A child clung to the sleeve of a stranger who had no idea where her family was.
+
+The world had returned.
+
+It was already moving beyond Madara's control.
+
+"Because I chose to."
+
+Naruto stared at him.
+
+"That's all?"
+
+Madara's gaze shifted to Sasuke.
+
+The dark-haired boy stood a short distance away. His sword remained in his hand.
+
+"You wanted them awake," Madara said.
+
+Sasuke did not lower the blade.
+
+"Yes."
+
+"Then see what follows."
+
+The words carried no apology.
+
+Madara stepped past him.
+
+Naruto turned.
+
+"You're leaving?"
+
+Madara continued walking.
+
+"You're going to walk away after all this?"
+
+He stopped beside the broken roots.
+
+For a moment, his profile stood against the moonlight. The man who had forced the world into a dream looked older than he had beneath the red light. His armor was cracked. His hair hung loose around his shoulders.
+
+He looked back once.
+
+The battlefield stretched behind him. The survivors were beginning to gather. The two boys stood between him and the people he had imprisoned.
+
+Madara's gaze rested on them.
+
+"Do not mistake my choice for forgiveness."
+
+Then he walked on.
+
+Naruto took a step.
+
+Sasuke caught his wrist.
+
+"Let him go."
+
+Naruto looked at him.
+
+"He can't just leave."
+
+"He's already leaving."
+
+The words stopped Naruto.
+
+Sasuke released his wrist and turned toward the wounded.
+
+Sakura shouted for help from the far side of the tree. Kakashi was carrying a survivor over one shoulder. More people were waking beneath the branches.
+
+Naruto looked once more toward the path Madara had taken.
+
+The older man had disappeared beyond the ridge.
+
+The world had no answer for what came next.
+
+The Five Kage were still trapped somewhere among the roots. The villages had lost their leaders, their armies, and their certainty. Families would search for the missing. Nations would argue over food, land, and responsibility. The people who had spent years inside a perfect dream would wake to a world that had continued without them.
+
+Madara had ended the genjutsu.
+
+He had left the consequences behind.
+
+Naruto turned toward the survivors.
+
+"Help me get them out!"
+
+Sasuke moved first.
+
+The two boys crossed the broken ground together.
+
+Above them, the moon held its pale light. Its surface carried a thin mark where the red reflection had been.
+
+The first man Sakura had treated managed to sit upright.
+
+He looked toward the sky.
+
+"How long?"
+
+No one answered.
+
+The work had begun.
