@@ -170,7 +170,7 @@ She glanced toward the room.
 
 Naruto watched her walk away.
 
-The days did not turn them into a family. They gave them chances to become one. Some conversations ended badly. Some ended with laughter. Kushina learned that Naruto pushed vegetables to the edge of his plate whenever she told him to eat them. Minato learned that Naruto could not sit still through a whole medical examination. Naruto learned that his mother hummed when she was thinking and that his father went quiet, turning his cup slowly between his hands, when he could not find the right words.
+The days gave them chances to become a family, one conversation at a time. Some conversations ended badly. Some ended with laughter. Kushina learned that Naruto pushed vegetables to the edge of his plate whenever she told him to eat them. Minato learned that Naruto could not sit still through a whole medical examination. Naruto learned that his mother hummed when she was thinking and that his father went quiet, turning his cup slowly between his hands, when he could not find the right words.
 
 He began to recognize them.
 
