@@ -1,15 +1,18 @@
 # Chapter 4 — The Last Test
 
 Madara stood beneath the God Tree.
-The air beneath the tree smelled of wet earth and crushed leaves. The battlefield beyond the roots had gone quiet. The moon's red light reached through the branches in long, narrow bars.
 
-There were no survivors moving. Every person beyond the Susanoo lay suspended in a cocoon. The only sounds came from the roots shifting beneath the ground and the branches tightening around the sleepers.
+The air smelled of wet earth and crushed leaves. The battlefield beyond the roots had gone quiet. The moon's red light reached through the branches in long, narrow bars.
 
-Madara had expected the end of war to sound different.
+The five survivors were behind him.
+
+He could hear them moving. Sakura was checking the others. Kakashi spoke once, then fell silent. Obito's breathing remained shallow. Naruto and Sasuke were getting to their feet.
+
+Madara faced the tree.
 
 A branch shifted overhead. A cocoon turned slowly in the wind. The sleeper inside wore the forehead protector of the Mist.
 
-Madara remembered the village's bloodline purges. The children hidden by families who feared their own neighbors. The clan that had chosen death rather than capture.
+Madara remembered the village's bloodline purges. The children hidden by families who feared their own neighbors. The clans that had chosen death rather than capture.
 
 The dream could give those children a safe house. It could give their parents another morning.
 
@@ -17,22 +20,73 @@ It could also keep them there forever.
 
 He looked at the sleeper's face.
 
-The man had a scar across his cheek. His lips moved in sleep. Madara could not hear the words.
+The man's lips moved. Madara followed the thread into the dream.
 
-He lowered his hand from the trunk.
+A house stood beside a narrow stream. A woman sat at a table. A child knelt on the floor, arranging wooden animals in a line.
 
-The memory of Hashirama came with the motion.
+"Father will be home soon," the child said.
 
+The woman smiled. "He promised."
 
-The roots moved around him. Their pale surfaces carried the chakra of the sleeping world. Every cocoon hung from a branch. Every life remained held inside the dream.
+The door opened.
 
-His Rinnegan followed the flow beneath the bark. The roots drew chakra from each sleeper and carried it toward the trunk. The flow did not return. Beyond the battlefield, the same network ran beneath fields and forests. The ground above it had begun to gray. The tree was consuming the world that it claimed to preserve.
+A man entered and lifted the child into his arms.
 
-The sleepers' bodies remained whole for now. The process had only begun. If he kept the technique in place, the tree would take more than their waking hours. It would take the people themselves.
+The child laughed.
+
+Madara watched the scene continue. The family ate. The child fell asleep against the man's shoulder. The woman cleared the table.
+
+Then the door opened again.
+
+The man entered.
+
+The child laughed.
+
+The meal began.
+
+Madara looked at the cocoon.
+
+The same day had started again.
+
+He followed the root toward the trunk.
+
+The pale surface carried chakra from every sleeper. His Rinnegan traced the flow beneath the bark. The roots drew chakra from each body and carried it toward the trunk. The flow did not return.
+
+Beyond the battlefield, the same network ran beneath fields and forests. The ground above it had begun to gray. Leaves curled on branches. A stream had narrowed where roots crossed its bed. The tree was consuming the land that it claimed to preserve.
+
+The sleepers' bodies remained whole for now.
+
+The process had only begun.
+
+If he kept the technique in place, the tree would take more than their waking hours. It would continue drawing out the chakra that sustained them. The final shape of the process was already familiar to him. The people would be changed into something that could serve the tree.
 
 He placed one hand against the trunk.
 
-The memory of the river returned.
+A child's cocoon hung low near the base. The small face inside was peaceful. The dream showed a field, a running dog, and a woman calling the child home.
+
+The child ran toward her.
+
+The same dog chased him.
+
+The same woman called.
+
+The child ran again.
+
+Madara withdrew his hand.
+
+He had spent decades trying to build a world where no child would need to stand beside a grave. He had believed the answer was to remove the possibility of loss.
+
+The tree held the result.
+
+Children who would never grow.
+
+Parents who would never see another morning.
+
+The dead returned as images that could speak, smile, and repeat the words their loved ones wanted to hear. They could not come back. The people who missed them could never ask them a new question and receive an answer that had not been written into the dream.
+
+The world had stopped.
+
+A memory of the river surfaced.
 
 Hashirama stood across from him, laughing with water dripping from his sleeves. The younger Madara held a stone between two fingers.
 
@@ -52,45 +106,21 @@ Hashirama laughed harder.
 
 The memory ended.
 
-Madara opened his eyes.
+Madara looked at the roots.
 
-He had spent decades trying to build a world where no child would need to stand beside a grave. He had believed the answer was to remove the possibility of loss.
+He had known sacrifice. He had watched Hashirama offer his life for a village that would outlive them both. He had rejected that answer because the world had continued to hurt people.
 
-The tree held the result.
+He had not been blind to love.
 
-Every life preserved in a moment that would never move.
+He had decided love was too weak to protect anyone.
 
-He walked between the roots.
+Now he had built a world where no one could choose to love, leave, forgive, refuse, or change.
 
-A cocoon hung low near the trunk. Inside it, a man slept with one hand curled around a small object. Madara could not see what it was.
+Footsteps sounded behind him.
 
-The dream inside the cocoon showed a house.
+Naruto approached first. Sasuke followed, his sword still in hand. Sakura and Kakashi remained farther back with Obito.
 
-A table stood near the window. Two people sat across from each other. A child ran between them, carrying a bowl.
-
-The man in the cocoon smiled.
-
-Madara watched.
-
-The smile did not change.
-
-The child ran past the table again. The woman called after him. The man laughed at the same moment.
-
-The scene repeated.
-
-Madara looked at the cocoon.
-
-He could leave it there forever.
-
-The thought settled without satisfaction.
-
-Behind him, the roots shifted.
-
-Naruto and Sasuke had reached the tree.
-
-The two boys stood at the edge of the clearing. Their clothes were torn. The Susanoo had vanished. Sakura and Kakashi remained farther back, tending to their injuries.
-
-Naruto looked at the cocoon.
+Naruto looked up at the cocoon.
 
 "How long are you going to keep them like that?"
 
@@ -102,13 +132,11 @@ Madara turned.
 
 "I do."
 
-Naruto stepped closer.
-
 "That's the problem."
 
 Madara's staff struck the ground.
 
-The roots rose between them.
+Roots rose between them.
 
 Sasuke moved first. His sword cut through the nearest branch. Naruto followed, forcing the others back with a surge of chakra.
 
@@ -116,19 +144,15 @@ Madara watched their approach.
 
 He could have stopped them with one movement.
 
-Instead, he let the roots fall.
+He let the roots fall.
 
 Naruto reached the clearing.
 
 "You saw what everyone wanted."
 
-Madara's gaze moved to the cocoon.
-
 "I saw what they lacked."
 
 "You saw what they lost."
-
-The words came harder.
 
 Naruto's hands tightened.
 
@@ -138,130 +162,127 @@ Madara looked at him.
 
 "Would you have left them with their pain?"
 
-Naruto's mouth opened.
+Naruto glanced at the cocoon. The child inside was still running through the field.
 
-He glanced toward the cocoon. The man inside still held the small object in his hand. The dream had given him a house, a family, and a moment that could repeat forever.
-
-Naruto looked down at his own palm.
-
-The faint mark beneath the skin had dimmed. He flexed his fingers.
-
-"I'd want to help them."
+"I'd help them."
 
 "That is not an answer."
 
 "I know."
 
-Naruto looked back at the sleeping man.
+Naruto looked at the child again.
 
-"I can't tell you what he wants. I can't tell you what anyone wants. You made that choice for all of them."
+"I can't tell you what that kid wants. I can't tell you what anyone wants. You made the choice for all of them."
 
 Madara's gaze remained steady.
 
 "And if they choose badly?"
 
-"Then they choose. We help them live with it."
+"Then we deal with what happens."
 
-A short silence followed.
+"People will suffer."
 
-Sasuke stood a few paces behind Naruto. His sword had lowered, though his grip had not loosened.
+"They already do."
 
-"People make mistakes," he said. "You know that."
+Madara's fingers tightened around his staff.
+
+Naruto continued. "You keep talking like pain is the only thing that makes people choose wrong. Sometimes they choose wrong because they're scared. Sometimes because they're selfish. Sometimes because they don't know better. You can't fix all of that by making the world stop."
+
+Sasuke stood a few paces behind him.
+
+"You're wasting your breath."
+
+Naruto looked back. "Then say something."
+
+Sasuke's eye stayed on Madara.
+
+"People make mistakes. You made yours. Now they have to live with it."
 
 Madara turned his head.
 
-Sasuke's eyes did not move.
+Sasuke did not move.
 
-"You made yours. Now they have to live with it."
-
-The roots shifted around the clearing.
-
-Naruto looked at Sasuke. The words had come without anger. That made them harder.
-
-Madara watched the two boys.
-
-The dreams had shown him families restored, a clan returned, villages without their old wounds. Naruto and Sasuke had shown him something different in the waking world.
-
-The younger one kept reaching for people who pushed him away. The older one had placed his last defense between a friend and the blow.
-
-That image did not outweigh Hashirama's sacrifice. Madara had seen that sacrifice and still chosen this path. What he had not seen then was the end of the road he had chosen: a world where no one could grow, change, or choose again.
-
-Madara had spent decades calling such bonds weakness.
-
-He looked at the cocoon again.
-
-The sleeper's hand remained curled around the small object. A ring, perhaps. A keepsake. Something that had survived the war.
-
-Madara could preserve the moment forever.
-
-He could also let the man wake and decide whether to keep holding it.
-
-
-A small movement caught Naruto's eye.
-
-A child's hand pressed against the inside of the white surface.
-
-The fingers did not move.
-
-Naruto lowered his arm.
-
-The words he had already spoken hung between them. No promise could make the next world kind. No answer could guarantee that the sleepers would forgive him.
-
-He had asked for one thing: that they be allowed to choose.
-
-Madara looked at Sasuke.
-
-"And you?"
-
-Sasuke's eye narrowed.
-
-"I want them awake."
-
-"Even if they hate the world they return to?"
+"Even if they hate the world they wake up to?" Madara asked.
 
 "Yes."
 
 "Even if they hate you?"
 
-Sasuke's sword lowered a fraction.
-
 "That's their choice."
 
-Madara looked at the boy for a long moment.
+A short silence followed.
 
-The Uchiha district returned to his thoughts: the red crest above the gate, the narrow streets, the houses that had once held a clan. Madara knew what had been lost there. He did not need to borrow Sasuke's dream to understand the shape of that absence.
+Behind them, Obito pushed himself against Kakashi's shoulder. His face was pale.
 
-He could have built a perfect version of it and stayed there.
+"You called it peace when you were the one deciding," he said.
 
-He had walked through those streets in his own dream. He had seen his brother alive, his parents waiting, and the clan he had left behind. The illusion had offered him the same peace it offered everyone else.
+Madara looked at him.
+
+Obito's remaining eye did not waver.
+
+"I did the same thing. I told myself the world had already made its choice. That everyone would thank me once they stopped hurting."
+
+Kakashi's hand tightened around his arm.
+
+Obito pulled free.
+
+"They won't thank you."
+
+Madara's gaze remained on him.
+
+Obito's breath caught. He pressed one hand to his chest and kept standing.
+
+"Good," he said. "They shouldn't."
+
+Madara looked back at the cocoon.
+
+The sleeper's hand remained curled around a small object. A ring, perhaps. A keepsake. Something that had survived the war.
+
+He could preserve the moment forever.
+
+He could also let the man wake and decide whether to keep holding it.
+
+He had walked through the old Uchiha district in the dream. He had seen his brother alive, his parents waiting, and the clan gathered in streets that no longer carried the marks of its destruction.
+
+The dream had offered him a life without the day he left.
 
 He had walked out.
-He remembered the day he had left the village.
 
-The gates had stood behind him. Hashirama had been there, calling his name. Madara had not turned. He had believed that the world would never change while he remained inside it. He had believed that leaving was the only way to force it to become something else.
+He remembered the village gates. Hashirama had stood behind him, calling his name. Madara had not turned. He had believed the world would never change while he remained inside it.
 
-The memory did not show the years that followed. It did not show the battles, the bodies, or the long work beneath the mountain. It ended with a boy walking away from a village he had helped build.
+He had carried that decision into every year that followed.
 
-Madara had carried that choice into every year after it.
-
-Now the dream offered him a different ending. Hashirama stood by the river. The village rose behind him. The clans lived without fear. The two boys could grow old without learning the names of the dead.
+Now the dream offered him another ending. Hashirama stood by the river. The village rose behind him. The clans lived without fear. The two boys could grow old without learning the names of the dead.
 
 Madara had looked at that dream.
 
 He had left it too.
 
-He returned to the clearing.
+He returned his attention to the clearing.
 
-Naruto was still watching him. Sasuke had not moved.
+Naruto was still watching him. Sasuke had not lowered his sword. Obito leaned against Kakashi, barely upright.
 
-The two boys had no answer for the world. They had no plan for the villages, no treaty, no law, no guarantee that the next generation would live better than the last.
+They had no answer for the world. No plan for the villages. No law that could keep the next war from coming. They had no guarantee that the people beneath the tree would forgive him.
 
 They wanted the people awake.
 
 Madara looked at the moon.
 
-The choice had narrowed to a single act.
+"What happens when they wake?" he asked.
 
+Naruto looked past him at the fallen branches.
+
+"We help them."
+
+"That is all you have?"
+
+"For now."
+
+Sasuke's voice cut in. "It's more than you gave them."
+
+Madara's gaze moved to him.
+
+The boy's sword remained raised. His arm trembled from the effort of holding it.
 
 Madara turned toward the tree.
 
@@ -294,8 +315,6 @@ For the first time since the war began, his staff rested against the ground.
 He had won.
 
 The world was his.
-
-He could keep it.
 
 His hand opened.
 
