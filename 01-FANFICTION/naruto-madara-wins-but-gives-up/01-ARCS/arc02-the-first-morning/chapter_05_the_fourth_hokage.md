@@ -88,14 +88,6 @@ Obito nodded.
 
 Sakura checked Obito once more before allowing the attempt. His pulse was weak, and his skin had grown cold. The Six Paths power left in him had helped him survive the first use, but it had been spent heavily. This second use would consume nearly everything still sustaining him. She could not promise he would survive it.
 
-Minato looked at Obito. "You understand?"
-
-"I do."
-
-"Then I won't pretend this is a small price."
-
-Obito nodded.
-
 Kakashi remained beside him. "You spent years making choices for everyone else. Don't make this one alone."
 
 Obito looked at him.
