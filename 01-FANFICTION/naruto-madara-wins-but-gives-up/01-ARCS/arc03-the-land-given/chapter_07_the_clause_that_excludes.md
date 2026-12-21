@@ -1,4 +1,4 @@
-# Chapter 7 — The Clause That Excludes
+# Chapter 7: The Clause That Excludes
 
 Naruto found Sasuke in the courtyard behind the conference building.
 
