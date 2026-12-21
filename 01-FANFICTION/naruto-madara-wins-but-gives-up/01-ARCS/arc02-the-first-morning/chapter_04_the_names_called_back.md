@@ -234,7 +234,7 @@ Back at the battlefield camp, the people who had fallen on this front were wakin
 
 A Sand shinobi drew a ragged breath beside a medic from the Cloud. Farther down the line, two Stone shinobi clutched each other's arms as one of them tried to sit up. A Mist kunoichi woke beneath a torn cloak, calling for the squad she had lost. Near the outer shelters, shinobi from the smaller allied nations were being helped onto their feet.
 
-They had not all returned. Most of the dead remained dead. But the people who had opened their eyes did not belong to one village. Obito's chakra had reached casualties from across the Allied Shinobi Forces, not only Konoha.
+Only a fraction had returned. The revived came from every village represented in the Allied Shinobi Forces, and most of the dead remained beyond Obito's reach.
 
 Obito's body shook.
 
@@ -280,11 +280,11 @@ Obito closed his eye.
 
 The revived who had returned at the battlefield were carried to the medical line. Sakura sent medics to check Neji and the other local survivors before allowing anyone to crowd them. Hinata stayed beside Neji.
 
-Shikamaru and Ino remained near the shelter. Their fathers had returned, but not to this camp. They would need a message from headquarters, and a safe route, before they could see them again.
+Shikamaru and Ino remained near the shelter. Their fathers had returned at headquarters, far beyond this camp. They would need a message and a safe route before they could see them again.
 
 The camp had changed.
 
-People who had been grieving were now afraid to hope. Others watched Obito with anger. Some looked at him as if he had become the only answer left.
+Some of the people who had been mourning stood frozen as the revived opened their eyes. Others kept their distance from Obito, fists clenched, faces hard. A few looked at him as if he had become the only answer left.
 
 He had not.
 
