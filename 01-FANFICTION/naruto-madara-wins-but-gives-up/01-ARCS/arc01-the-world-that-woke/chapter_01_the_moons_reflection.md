@@ -212,7 +212,6 @@ The roots recoiled.
 
 Madara watched the boy's hand.
 
-A faint mark rested in the center of his palm. It had no place in the pattern of the chakra he knew. The glow vanished before Madara could examine it.
 
 The memory came again.
 
@@ -295,6 +294,14 @@ It could not undo the world.
 He raised his staff.
 
 The moon shone behind him.
+The Susanoo's face turned toward the moon. Its blue features were sharp against the red light. The giant had been built to protect the people inside it, and every fracture now showed where that protection had been tested.
+
+Madara looked at the four figures again.
+
+They had survived the war's final moment. They had no army behind them and no allies left standing. Their refusal to kneel had become the last movement on a silent battlefield.
+
+He lifted his staff.
+
 Beyond the Susanoo, the God Tree's branches continued to spread. They crossed the plain and climbed the distant slopes. The roots had reached the edge of the battlefield, where the last lines of the Allied Shinobi Forces had broken.
 
 Madara could sense the people caught in the technique. Their chakra had not vanished. It rested beneath the surface of the tree, held in a pattern that answered his eye.
