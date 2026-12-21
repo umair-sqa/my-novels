@@ -3,11 +3,11 @@
   "projectId": "naruto-madara-wins-but-gives-up",
   "title": "Naruto: Madara Wins but Gives Up",
   "type": "fanfiction",
-  "status": "CONCEPT / ARC PLANNING",
+  "status": "ARC 1 DRAFT / LATER ARCS IN PLANNING",
   "genre": "Naruto AU / political fantasy / post-war reconstruction",
   "storage": {
     "path": "01-FANFICTION/naruto-madara-wins-but-gives-up",
-    "chapterDirectory": null
+    "chapterDirectory": "01-ARCS/arc01-the-world-that-woke"
   },
   "legacy": {
     "folderSlug": "naruto-madara-wins-but-gives-up",
@@ -30,8 +30,8 @@
     "automaticUniverseUpgrade": false
   },
   "contentState": {
-    "chaptersCreated": 0,
-    "chapterDraftingAuthorized": false,
-    "scope": "concepts-and-arcs-only"
+    "chaptersCreated": 5,
+    "chapterDraftingAuthorized": true,
+    "scope": "arc01-draft-complete; later arcs concepts-and-planning-only"
   }
 }
