@@ -158,7 +158,7 @@ His eyes moved across the page. Then he read it again.
 
 Tsunade approached. "What is it?"
 
-"Minato and Kushina are alive. They were found at the cemetery on the second morning and taken to the hospital."
+"Minato and Kushina are alive. They were found at the cemetery on the third morning and taken to the hospital."
 
 For a moment, the noise around them seemed to recede.
 
