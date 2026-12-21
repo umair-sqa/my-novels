@@ -26,7 +26,7 @@ The roots had carried the genjutsu through every branch and every cocoon. The mo
 
 The process tore through the God Tree.
 
-Roots beneath the battlefield began to withdraw. They did not vanish at once. Some had grown through buildings. Others had wrapped around bridges, watchtowers, and the walls of villages. Their retreat shook the ground. Stone cracked. Roofs collapsed. Rivers changed course where the roots had blocked their channels.
+Roots beneath the battlefield began to withdraw. They did not vanish at once. Some had grown through buildings. Others had wrapped around bridges, watchtowers, and the walls of villages. The battlefield stood among settled country: small farming villages and roadside hamlets lay beyond the western and eastern ridges, close enough for the God Tree's roots to reach their homes and streets. Those roots had torn through houses, lifted people from courtyards and roads, and carried them into the branches with the other sleepers. The people waking here were civilians from those settlements, not children brought to the battlefield as fighters. Their retreat shook the ground. Stone cracked. Roofs collapsed. Rivers changed course where the roots had blocked their channels.
 
 Madara felt each movement through the chakra network.
 
@@ -38,7 +38,7 @@ The moon's eye had almost closed.
 
 He looked toward the cocooned people.
 
-A root lowered a small cocoon beside Naruto. Its pale shell opened, and a child blinked up at him. Naruto crouched and helped him sit. The child woke with a sharp cry and struck Naruto's shoulder in panic.
+A root lowered a small cocoon beside Naruto. The boy inside wore a plain, dust-stained shirt and sandals; he had been taken from one of the nearby settlements when the roots reached its streets. Its pale shell opened, and the child blinked up at him. Naruto crouched and helped him sit. The child woke with a sharp cry and struck Naruto's shoulder in panic.
 
 "Easy. You're safe."
 
