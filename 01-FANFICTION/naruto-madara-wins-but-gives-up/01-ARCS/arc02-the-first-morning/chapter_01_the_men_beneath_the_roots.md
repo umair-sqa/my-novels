@@ -14,7 +14,7 @@ Naruto coughed and pulled his sleeve across his face.
 
 Sakura was already directing the wounded toward a stretch of open ground. Two shinobi carried a third between them. Another crawled with one arm dragging behind.
 
-Beyond them, the other Kage were getting to their feet. The roots had lowered them with the rest of the sleepers before withdrawing. Tsunade was already moving toward Sakura, sleeves rolled back as she checked the nearest patients. Gaara raised a wall of sand beneath a leaning slab, holding it clear of the people sheltering beside it. A barked orders to the shinobi gathering around him and sent them toward the trapped and injured. Mei directed a group away from a smoking root channel, while Ōnoki lifted a broken section of stone from the path so stretchers could pass.
+Beyond them, the other Kage were getting to their feet. The roots had lowered them with the rest of the sleepers before withdrawing. Tsunade was already moving toward Sakura, sleeves rolled back as she checked the nearest patients. Gaara raised a wall of sand beneath a leaning slab, holding it clear of the people sheltering beside it. The Fourth Raikage barked orders to the shinobi gathering around him and sent them toward the trapped and injured. Mei directed a group away from a smoking root channel, while Ōnoki lifted a broken section of stone from the path so stretchers could pass.
 
 They had woken weak and disoriented. They were already working.
 
