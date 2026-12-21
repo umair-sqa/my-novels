@@ -49,7 +49,7 @@ The release is not a defeat, a death, or a redemption. Madara frees the tailed b
 
 ## Recent continuity and dialogue clarifications
 
-- Edo Tensei reanimations are unaffected by the Infinite Tsukuyomi. Minato remains awake and reanimated during the casting and immediate release; do not describe him as cocooned or as having experienced a personal dream. His later transition from Edo Tensei to Obito's living revival remains a required continuity bridge before Arc 2.
+- Edo Tensei reanimations are unaffected by the Infinite Tsukuyomi. Hashirama, Tobirama, Hiruzen, and Minato remain conscious, but God Tree roots physically immobilize them during the battle, preventing them from helping. The roots release them when Madara withdraws the network. Minato remains reanimated through the immediate aftermath; his later transition to Obito's living revival remains a required continuity bridge.
 - Naruto's accusation to Madara is personal and names people from his own life, including Granny Tsunade, Hinata, and Iruka-sensei. Do not turn this beat into a speech about the Five Kage or the Allied Shinobi Forces.
 - Battlefield exchanges between Naruto and Sasuke should be brief and pressured. Their familiarity can appear through terse prompts and sharp banter, but not through a leisurely conversation while Madara is actively engaging them.
 - Madara's taunt addresses Naruto as "boy" in this exchange. Keep the form of address consistent if the exchange is reused.
