@@ -112,7 +112,7 @@ Sasuke turned toward the street.
 
 "Now we see what he does."
 
-Naruto looked back at the platform. The hat sat on Minato's head. Tsunade stood beside Shizune, no longer Hokage, but not removed from the village's work.
+Naruto looked back at the platform. The hat sat on Minato's head. Tsunade stood beside Shizune, her tenure ended, her place in the village's work unchanged.
 
 The village had witnessed the transfer.
 
