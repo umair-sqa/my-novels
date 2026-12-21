@@ -1,4 +1,4 @@
-# Chapter 5 — The Land He Named
+# Chapter 5: The Land He Named
 
 Madara stopped at the end of the table.
 
