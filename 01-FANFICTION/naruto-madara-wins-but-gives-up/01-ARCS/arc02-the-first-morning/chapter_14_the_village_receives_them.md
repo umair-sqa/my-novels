@@ -212,7 +212,7 @@ Minato looked at him.
 
 "Why?"
 
-"Because I have been gone a long time. And because Tsunade is the Hokage."
+"Because I have been gone a long time. And because Lady Tsunade is the Hokage."
 
 Naruto studied his face. He had expected his father to sound more certain.
 
