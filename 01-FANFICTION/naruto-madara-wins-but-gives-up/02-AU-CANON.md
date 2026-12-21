@@ -1,49 +1,140 @@
 # AU Canon and Continuity Rules
 
-This file records the current foundation for the new continuity. It distinguishes established author decisions from details that still need confirmation.
+This is the controlling continuity reference for **Naruto: Madara Wins but Gives Up**. It uses selected decisions recovered from the earlier project's maintained rewrite pipeline, while preserving this project's explicit differences. It does not import the earlier manuscript, chapter order, or any superseded decisions.
 
-## Established AU foundation
+Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RULE**, **UNRESOLVED**, and **PROPOSAL**. A proposal is not canon until Umair approves it.
 
-- Madara successfully casts the Infinite Tsukuyomi and wins the war.
-- The world is placed under the dream. Madara later walks through the dreaming world and chooses to release it.
-- Madara survives the release and walks away from ruling the waking world. His exact location, condition, and future involvement remain open.
-- The Infinite Tsukuyomi remains central to the premise; it is not removed from the AU.
-- Kaguya Ōtsutsuki exists in this continuity and remains sealed. She is not absent, erased, or secretly substituted for Madara as the war's central actor.
-- Black Zetsu was created by Madara in this continuity. Do not import a version in which Black Zetsu is Kaguya's agent.
-- Hagoromo's role and the relevant Six Paths legacy are retained, subject to continuity checks.
-- Madara's fate is the consequence of his decision to walk away, not a death inserted to close the war.
-- Minato is Hokage in this AU's post-war political setup.
-- Naruto is a joint envoy of the five villages.
-- Sasuke obtains a small treaty-backed territory of his own. Clause Six bars him from holding a seat in any village.
-- The Valley of the End can serve as a treaty-border reference or symbolic location, but do not relocate the Infinite Tsukuyomi battle there without an explicit decision.
+## 1. Point of divergence and canon baseline
 
-## Continuity guardrails
+- **ESTABLISHED AU CANON:** Manga continuity is followed through Madara's casting of the Infinite Tsukuyomi, except where this file explicitly records a divergence.
+- Madara seals the tailed beasts through the Outer Path Demonic Statue and becomes the Ten-Tails' jinchūriki. Naruto loses Kurama's Yang half and receives the Yin half through Obito. Sasuke survives being stabbed. Naruto and Sasuke receive Hagoromo's Six Paths power before the casting. Guy opens the Eighth Gate. Madara takes Kakashi's Sharingan, retrieves his second Rinnegan from Obito, and casts the Infinite Tsukuyomi.
+- **PROJECT RULE:** The Valley of the End is not the site of the Infinite Tsukuyomi battle. It may later be used as a treaty-border reference or symbol.
+- Kaguya Ōtsutsuki exists in ancient history and remains sealed and dormant. She does not emerge, intervene, direct events, or serve as a hidden explanation for the Fourth War in this continuity.
+- Hagoromo, Hamura, Indra, Ashura, the Sage's history, and the Sharingan's origin remain part of the world's history.
 
-1. Do not write that Madara is killed by Naruto and Sasuke to end the Infinite Tsukuyomi.
-2. Do not make the release an accidental side effect of Madara's death, extraction, or a final sealing attack.
-3. Do not make Madara's choice equivalent to instant redemption. Accountability and consequences remain.
-4. Do not make Kaguya nonexistent or imply she was never part of this world's history. She is sealed.
-5. Do not make Black Zetsu Kaguya's creation or agent. He was created by Madara.
-6. Do not move Minato out of the Hokage role unless the author changes this decision.
-7. Do not reduce Naruto to a Konoha-only representative. His remit is joint and involves all five villages.
-8. Do not give Sasuke a village seat. Clause Six explicitly bars it.
-9. Do not treat Sasuke's treaty land as an established kingdom or crown before its constitutional and political development earns that status.
-10. Do not silently import the previous project's chapter numbering, release status, or manuscript canon.
+## 2. The Infinite Tsukuyomi: who is awake
 
-## Reusable concepts from the earlier project
+- **ESTABLISHED AU CANON:** Sasuke's Susanoo protects Team 7 and Obito when the Infinite Tsukuyomi spreads.
+- The protected, awake group is **Sasuke, Naruto, Sakura, Kakashi, and Obito**. Madara is also awake. Everyone else caught by the technique is asleep in a cocoon.
+- Do not place Naruto, Sasuke, Sakura, Kakashi, or Obito inside a personal Infinite Tsukuyomi dream while they remain protected and awake.
+- Madara may observe the dreams of actual cocooned sleepers. A dream attributed to a named character must belong to someone actually caught by the technique.
+- Madara may remember events he personally witnessed or knew. Do not attribute memories, private knowledge, or observations to Black Zetsu's absorption; no absorption occurs in this continuity.
 
-These concepts may be developed in this continuity, but their old scene order and chapter placements are not binding:
+## 3. Dream-time, bodies, and the God Tree
 
-- Independent Uchiha homeland established through a treaty rather than a restored hidden village.
-- Permanent neutrality, internal sovereignty, independent courts, and negotiated mutual-defence arrangements.
-- A constitutional structure with representative institutions and legal limits on the founder.
-- A recovery and investigation thread involving stolen Sharingan, abandoned Root facilities, and children hidden through falsified records.
-- Nine recovered children with the Sharingan. Their detailed ages, parentage, secondary abilities, and individual histories must be reconciled against the current story bible before promotion to hard canon.
-- A conflict between bloodline-based claims to Uchiha inheritance and citizenship based on residence, choice, and equal legal standing.
-- Engetsu-ryū as a broadly teachable discipline whose progression is earned and whose costs matter.
-- Obito's supervised restorative sentence and the legal question of whether service can coexist with accountability.
-- Karin, Jūgo, Suigetsu, Sakura, Kakashi, and other supporting characters having concrete roles in the new society.
+- **PROJECT CONTINUITY RULE:** The waking-world interval between casting and release is measured in hours, not years. Subjective experience inside the dream may feel much longer and may differ between sleepers. Do not claim that the physical world continued normally while everyone was cocooned.
+- Cocooned bodies remain physically present and suspended in the God Tree's network. They do not physically age by the number of years subjectively experienced in a dream.
+- The God Tree's roots draw chakra from the sleepers and the land. This is a real, accumulating cost, not a harmless dream state.
+- If the technique were maintained long enough, the God Tree's process would continue toward the conversion of cocooned people into White Zetsu. Madara releases the technique before that process completes. Do not depict completed conversion among the rescued population unless a later scene establishes a specific exception.
+- The roots' growth damages roads, buildings, fields, waterways, and other infrastructure. The land is not unchanged when the people wake.
+- The dream can restore an image of someone who died, but it does not resurrect that person. A dream cannot return the dead to the waking world, and it cannot give a child a real future while the body remains suspended.
 
-## Labels
+## 4. Madara's change of mind
 
-Use **ESTABLISHED AU CANON**, **PROJECT DECISION**, **PROPOSAL**, **UNRESOLVED**, and **RESEARCH NEEDED** explicitly. A proposal must not become canon merely because it appears in an arc summary.
+- **ESTABLISHED AU CANON:** Madara wins the rematch. Naruto and Sasuke do not overpower him, kill him, seal him, or force the release through a final attack.
+- The primary cause of Madara's decision is what he discovers as the victor: the world he imposed is not a living world. Its people are held in fixed moments, the dreams repeat, children cannot grow, the dead are only imitations, and the God Tree consumes the chakra and life that should sustain the waking world.
+- The lack of consent is the moral truth Naruto and Sasuke put directly before him. It supports the central realization; it is not a substitute for showing the physical and existential cost of the dream.
+- Sasuke shielding Naruto is a pivotal image, not the sole cause of Madara's decision. It shows Madara a relationship sustained by freely chosen action and risk. It must not be treated as a sacrifice more profound than Hashirama's willingness to die. Madara already knew that kind of sacrifice and rejected it. What changes here is his direct experience of the dead world his victory has created.
+- The Hashirama echo, the repeated dream, and the question of consent must all serve this primary realization rather than compete as separate explanations.
+- Madara does not deliver a full explanation or seek forgiveness. His choice is shown through what he does. His refusal to explain is not permission for the narrative to leave the causal chain unclear.
+
+## 5. Black Zetsu and the Uchiha tablet
+
+- **ESTABLISHED AU CANON:** Black Zetsu was created by Madara. It is not Kaguya Ōtsutsuki's agent, creation, messenger, or hidden mastermind in this continuity.
+- **Inherited rewrite decision applied:** Black Zetsu does not stab Madara, attempt to take the Ten-Tails, or get absorbed. It watches the moon and slips away during the rematch. Do not write the old betrayal, absorption, memory transfer, or Ten-Tails control-seam beats.
+- Its later motive and whereabouts are **UNRESOLVED**. Do not fill that gap by importing Kaguya's canon-agent role.
+- The Uchiha Stone Tablet was not secretly rewritten by Black Zetsu or by Kaguya Ōtsutsuki. Madara's decision to pursue the Infinite Tsukuyomi comes from his own interpretation of the history and technique recorded there. The tablet is not proof that Hagoromo endorsed Madara's plan.
+- Do not use Black Zetsu as a convenient device to deliver memories that Madara could not otherwise know.
+
+## 6. The release and Madara's condition
+
+- **INHERITED AU DECISION:** Madara deliberately frees the tailed beasts' chakra. Kurama's Yang half, which Madara took before the casting, returns to Naruto.
+- Madara retains the Ten-Tails' husk/body within himself. The freed beasts are no longer held as the active, combined source of his Ten-Tails power. The husk remains a separate part of his condition.
+- The release weakens Madara, but it does not kill him, strip him of all power, or make him harmless. He survives and remains one of the world's most dangerous beings.
+- Madara voluntarily withdraws his control of the moon's reflection and the God Tree's network. The roots wither and the cocoons open as the technique collapses.
+- Naruto and Sasuke do not finish the release with the Rat seal, a Six Paths sealing attack, Indra's Arrow, or a strike against the moon. Those are superseded beats from an older version and do not belong in this project.
+- Madara's release is a choice, not an automatic side effect of extracting the beasts or dying.
+- **Important continuing threat:** Madara's decision to release the world does not constitute a public guarantee that he has permanently lost the ability to cast the technique again. The waking world cannot assume he has been neutralized. The fact that he remains powerful and chooses to walk away is an intentional source of political tension, not a continuity error to be quietly patched away.
+- Madara walks away from direct rule. His departure is not an amnesty, absolution, or settlement of the victims' claims. He remains alive and consequential.
+
+## 7. Hagoromo's gift and power continuity
+
+- **INHERITED AU DECISION:** Hagoromo's gift reaches Naruto and Sasuke before the Infinite Tsukuyomi, as in canon. It is not used to seal Kaguya in this war.
+- The gift fades over a period of up to one year. The more heavily it is used, the sooner it fades; forcing it hard can reduce the useful period to roughly six months. It is strong early, thins with use, and is gone by the later founding period.
+- Naruto and Sasuke must not be written as having unlimited, permanently replenished Six Paths power.
+- Naruto's Sage Art and Sasuke's Rinnegan remain important parts of their abilities. Their exact later ceilings must be checked against the shared Naruto reference and the approved character/power bible.
+- Sasuke has one Rinnegan at the end of Arc 1. Do not give him two Rinne Sharingan in Arc 1. The later Obito/Rinnegan development belongs after Obito's death and must not be pulled forward.
+
+## 8. Obito, Minato, and the revival cost
+
+- **INHERITED AU DECISION:** Obito is protected by Sasuke's Susanoo and survives the immediate end of the war. He is gravely weakened after losing the Ten-Tails and his Rinnegan.
+- Naruto's Yang chakra heals Obito. That healing gradually awakens a new Rinnegan in Obito's own remaining eye; Madara does not give him an eye.
+- Obito uses that Rinnegan to revive a limited group of people killed after the Ten-Tails returned, including Neji, Shikaku, and Inoichi. People who died before that point remain dead. Do not quote the approximately 40,000 figure until it has been checked against a reliable canon source.
+- Obito then revives Minato as penance. At Minato's request/with his consent, Obito finally revives Kushina, the exceptional act that costs him his life. Obito's hair turns white and his body fails. **Obito dies.**
+- There is no Obito trial and no lifelong restorative sentence in this continuity. Remove the earlier project's sentence concept from this project's canon and roadmap.
+- Minato returns to life and resumes the office of Fourth Hokage. There is no Sixth Hokage in this timeline; Kakashi does not take the seat. Minato's return does not erase Naruto's orphan childhood or the events that shaped him before the war.
+- Minato returns without Kurama's Yin half; Naruto retains it. Madara's release returns Kurama's Yang half to Naruto.
+- Neji returns without the Caged Bird Seal. Do not restore the seal to him after revival.
+
+## 9. Sasuke's treaty land and Clause Six
+
+- **INHERITED AU DECISION:** Sasuke receives a small treaty-backed territory near, but not comprising all of, the Valley of the End. The Fire and Rivers daimyō transfer the surveyed land; the Five Kage endorse the settlement.
+- The treaty establishes internal sovereignty, permanent neutrality, mutual-defence arrangements, an independent judiciary to be built, no subordination to Konoha, no Hidden Village, and the ability to hire foreign shinobi on fixed contracts.
+- The territory begins as a settlement and political experiment. It is not automatically a kingdom, constitutional monarchy, or empire. Its permanent form must be earned through the residents' choices and institutions.
+- Sasuke's initial role is **keeper/trustee of the land**, not king. Do not give him a crown before the constitutional process establishes one.
+- **Clause Six is Madara's condition, not a reward or a spontaneous Kage punishment:** Sasuke is barred from holding a seat in any of the Five Great Villages. Madara's terms make Sasuke the keeper of the treaty land. The signatories accept the condition because refusing Madara's terms means Madara will return. The treaty is therefore negotiated under an existential threat; do not portray the Kage as freely rewarding Sasuke for defeating Madara.
+- Clause Six bars a village seat. Do not silently expand it into a ban on Sasuke exercising lawful local authority over the treaty land. Its exact operative wording and any descendant/succession scope remain **UNRESOLVED** until the source instrument is located.
+- **INHERITED AU DECISION:** The land has a small guard and no standing army (the earlier rewrite's Clause Seven decision). Do not contradict this by casually giving the territory an army. Any later change requires an explicit author decision.
+- The treaty's coercive origin must remain visible in the political story. The Five Kage can resent it, interpret it narrowly, or seek safeguards, but cannot pretend the agreement was a freely offered reward.
+
+## 10. Naruto's joint envoy role
+
+- **ESTABLISHED PROJECT DECISION:** Naruto is a joint envoy of the Five Great Villages, not a sixth Kage, world ruler, or Konoha-only representative.
+- The position exists to maintain cross-village communication and cooperation. It does not give Naruto unilateral command over the villages or their forces.
+- The precise appointment instrument, term, accountability, staff, budget, and authority to bind signatories remain **UNRESOLVED** and must be settled before a plot depends on a binding order from Naruto.
+
+## 11. The nine recovered children
+
+- **INHERITED AU DECISION:** There are nine naturally born children with Sharingan, ages approximately five to sixteen at recovery. All nine have the Sharingan. They are not cell-grown clones.
+- Their origins involve Uchiha survivors and other kekkei-genkai bloodlines, including Kaguya and Yuki lines. Some children may carry an additional kekkei genkai; the Sharingan does not erase those inheritances.
+- The children were hidden through falsified records and secret identities, with links to Root, Orochimaru, and the stolen-eye network. The investigation begins with an abandoned Root facility and proceeds through multiple recoveries.
+- They are individual people, not a single custody token or a uniform group. Their names, exact ages, parentage, abilities, rescue order, medical needs, and wishes must be reconciled with the earlier project's maintained child roster before the new project locks those individual details.
+- Do not say that all nine are simply Uchiha by birth. Bloodline, parentage, legal identity, citizenship, and guardianship are distinct questions.
+- Sasuke's personal reason to protect them must be concrete and sustained. The earlier project's strongest formulation is that he wants to raise them safely and never lie to them about where they came from. Treat that as the preferred inherited character engine unless the author changes it.
+
+## 12. Political and institutional inheritance
+
+The following are reusable prior decisions, not automatic outcomes of Arc 1:
+
+- Permanent neutrality, internal sovereignty, mutual defence, no Hidden Village, and foreign shinobi hired on published fixed contracts.
+- A small guard, no army.
+- A temporary tribunal before the permanent Charter courts exist.
+- A Recovery Mandate signed by the Five Kage, with entry into a country only by that country's consent and recovered people placed in neutral care pending status determination.
+- A constitutional monarchy, representative council, independent judiciary, and enumerated limits on the crown only after the Charter is adopted.
+- A Sharingan Act governing transplants, lawful transfers, and trafficking; no blanket registration. Any narrow registry needs a stated purpose, privacy safeguards, judicial oversight, and anti-discrimination protections.
+- Citizenship is separate from clan identity. Sharingan possession does not determine civil status.
+- Engetsu-ryū is broadly teachable, earned through training, and has explicit costs and ceilings. It does not awaken or grant Sharingan, and it does not make ordinary shinobi techniques obsolete.
+- Do not import Obito's restorative sentence, trial, or political disqualification; those belonged to the superseded survival version.
+
+## 13. Public knowledge and accountability
+
+- The people who directly witness the release and Madara's departure are Naruto, Sasuke, Sakura, Kakashi, and Obito. The other survivors are cocooned until the release.
+- These witnesses can report that Madara won, chose to release the world, and walked away. The public account is not automatically accepted by every village, faction, or victim.
+- Do not write that the world universally believes Naruto and Sasuke defeated Madara. Do not make the five witnesses conceal the truth without a deliberate plot decision.
+- There is no immediate pursuit during the first rescue effort because the witnesses are exhausted, injured, and surrounded by mass casualties; this is not consent to Madara's departure. The Five Kage and survivors still have to decide how to respond to a living, dangerous Madara.
+- No amnesty is granted by the act of releasing the dream. Victims retain the right to condemn him, demand accountability, and reject his account of his own motives.
+
+## 14. Hard continuity prohibitions
+
+1. Madara is not killed by Naruto and Sasuke.
+2. Naruto and Sasuke do not finish the Infinite Tsukuyomi with a sealing attack or Rat seal.
+3. Madara frees the tailed beasts' chakra, keeps the Ten-Tails' husk, survives, and remains dangerous.
+4. Black Zetsu does not stab or get absorbed by Madara; it is not Kaguya's agent.
+5. Kaguya Ōtsutsuki exists and remains sealed; she does not intervene in the Fourth War.
+6. Naruto, Sasuke, Sakura, Kakashi, and Obito do not have personal dreams while protected and awake.
+7. Minato's return has a cost: Obito dies after reviving him and Kushina.
+8. Obito does not receive a trial or restorative sentence.
+9. Minato returns as Fourth Hokage; Kakashi does not become Sixth Hokage.
+10. Clause Six is Madara's coercive condition; Sasuke is keeper of the land, not automatically its king.
+11. The land has a small guard and no army unless the author changes that decision.
+12. Do not import superseded old-project chapter events or chapter numbering.
