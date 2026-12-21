@@ -34,7 +34,7 @@ A blue giant stood among the roots.
 
 Susanoo.
 
-The armored figure had formed around four people: a pink-haired kunoichi, a silver-haired man with one empty eye socket, an Uchiha with a scarred face, and Naruto Uzumaki. Sasuke stood within the giant's chest, holding the shape around them with one hand and a sword in the other.
+The armored figure had formed around four people: a pink-haired kunoichi, a silver-haired man with one empty eye socket, Obito Uchiha with his one remaining eye open, and Naruto Uzumaki. Sasuke stood within the giant's chest, holding the shape around them with one hand and a sword in the other.
 
 The two boys had survived the light.
 
