@@ -205,15 +205,9 @@ The fingers did not move.
 
 Naruto lowered his arm.
 
-"I don't know what every person would choose."
+The words he had already spoken hung between them. No promise could make the next world kind. No answer could guarantee that the sleepers would forgive him.
 
-Madara waited.
-
-"But they should get to choose."
-
-The answer had no grand shape. No promise that the world would become kind. No claim that the next war could be prevented.
-
-It was a small demand.
+He had asked for one thing: that they be allowed to choose.
 
 Madara looked at Sasuke.
 
