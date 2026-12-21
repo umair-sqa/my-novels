@@ -38,43 +38,37 @@ Tobirama's route map lay beside the reports. He checked the markings.
 
 A leaned forward. "Can the samurai secure the roads?"
 
-"Some of them. Not all of them. We can guard a route. We cannot repair every road or escort every group."
+Mifune rested his good hand on the folder. "Some. My people are still counting their missing. I won't promise a force I don't have."
 
-"Then we divide the work," Mei said. "The villages take responsibility for the routes within reach. The samurai coordinate between them where their numbers allow."
+"No one is asking you to guard every road," Mei said. "We need to choose the routes that keep medical stations and settlements connected."
 
-Mifune considered it.
+Mifune looked at her. "And when a samurai patrol reaches a shinobi post? Whose order does it follow?"
 
-"That is possible if the villages provide named contacts. We cannot take orders from five offices that do not share the same information."
+"Its own commander," A said.
 
-Hiruzen nodded. "The relay system is being established. Each report carries its source, location, and time. Unconfirmed information stays marked as such."
+"And if the two commanders disagree?"
 
-"Who has authority to redirect a joint team?" Mifune asked.
+Tsunade answered. "Then they settle the task before their people move. No village takes command of another village's unit by assumption. If they cannot agree, they do not call it a joint operation."
 
-The room went quiet.
+Ōnoki tapped the table. "And when the road breaks and no one can reach a commander?"
 
-Tsunade looked at the Kage.
+"The field leader gets people out alive," Tsunade said. "We can question the decision afterward. I'm not asking someone to leave the wounded waiting while a message searches for a route."
 
-"Not one person for every situation. A village controls its own units. A joint team follows the task agreed by the commanders who sent it. If the task changes, the commanders must be contacted unless there is an immediate threat to life."
+Mifune considered her answer, then nodded. "That I can stand behind."
 
-A frowned. "That will slow us down."
+Gaara studied the map. "We can begin with the routes that connect the settlements to medical stations. Each village can name the stretches it can support. The samurai can guard selected relay points where their units are already present."
 
-"It will stop one village from sending another village's people into a place they have not agreed to enter," Gaara said.
+"That is possible," Mifune said. "But the samurai casualty lists remain ours. They are not an extension of the shinobi divisions."
 
-Mifune nodded. "The samurai can work with that."
+"Of course," Tsunade replied.
 
-Ōnoki tapped the table. "And what happens when a route is cut and a team cannot reach its commander?"
+Hiruzen gathered the loose reports. "We'll give each route a contact who can be reached by the next relay. Reports will carry their source and the time they were sent. If we cannot confirm something, we'll say so."
 
-"Then the field leader makes the decision needed to keep the people alive," Tsunade said. "The decision is reported afterward. We are not going to make a rule that forces someone to wait while people die."
+A looked at the map. "And when the report is late?"
 
-Mifune looked at her.
+Mei answered. "Then we act on what we know. We stop pretending silence means the road is clear."
 
-"That is a command structure I can accept."
-
-A leaned back.
-
-"Then we have an agreement."
-
-"We have the beginning of one," Mei said. "We still need to know which divisions are missing."
+A leaned back. "It's a start."
 
 The discussion continued through the afternoon. They assigned the samurai to inspect and guard selected relay routes, not to take over the villages' recovery work. Each Kage named a liaison. The smaller allied nations would be offered access to the same message network, but no one claimed they had already accepted or that their roads were open.
 
