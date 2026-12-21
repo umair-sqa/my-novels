@@ -22,7 +22,7 @@ The four Edo Tensei Hokage — Hashirama, Tobirama, Hiruzen, and Minato — were
 
 ## Arc 3 — The Land Given
 
-The Five Kage meet six months after the war to discuss post-war rebuilding: food, roads, ports, water, medical shipments, displaced people, and the limits of cross-border assistance. Naruto and Sasuke are not present. Naruto's later joint-envoy role and Sasuke's later decisions about the territory are not conference agenda items.
+The Five Kage meet six months after the war to discuss post-war rebuilding: food, roads, ports, water, medical shipments, displaced people, and the limits of cross-border assistance. Naruto attends as the joint envoy of the five villages, with limited authority to communicate and negotiate but no power to command them. Sasuke attends as the intended keeper of the treaty territory and is questioned directly about his intentions and the limits of his authority.
 
 Madara enters the conference uninvited. He tells the Kage that he has chosen a tract between the Land of Fire and the Land of Rivers and intends it to be transferred into a self-governing territory for Sasuke. The Fire and Rivers daimyō must execute the land transfer; the Five Kage are expected to recognize the borders and respect the territory's self-government. Madara makes clear that this is his imposed decision, not a freely offered reward. Sasuke has not yet been asked to accept the responsibility. The Kage challenge the terms but do not attempt an arrest, attack, or military solution they cannot credibly carry out.
 
@@ -30,12 +30,12 @@ The territory's eventual terms remain those in the AU Canon: permanent neutralit
 
 Two brief, separate interludes show an unseen creature searching beneath old stone for traces of an ancient seal. Black Zetsu is not mentioned in the conference and is not known to the Kage. It remains Madara's creation but now pursues its own hidden effort to release Kaguya. The interludes foreshadow the search without naming Kaguya or explaining the objective.
 
-The arc does not appoint Naruto as envoy, place Sasuke at the conference, or resolve the territory's permanent institutions. Those developments belong later.
+The arc does not resolve the territory's permanent constitutional form or move Sasuke's later personal decision to choose the land ahead of its proper placement after settlers arrive. The conference tests his legitimacy and establishes the immediate keeper's duty; later residents and practical responsibilities give him a reason to choose the territory as his home.
 
 ## Movement II — The New Balance
 
 ### Arc concept: Five Villages, One Envoy
-Minato's deliberate succession to the Hokage office is completed at the end of Arc 2. Naruto's joint-envoy appointment is a later development, after the territory arrangement has been introduced and the need for a reliable cross-village channel becomes concrete. The appointment is tested by competing national interests, distrust, and the need to coordinate reconstruction without creating a central world government by stealth. It is not part of Arc 3 or the Five Kage conference in *The Land Given*.
+Minato's deliberate succession to the Hokage office is completed at the end of Arc 2. Naruto attends the Five Kage conference in Arc 3 as the appointed joint envoy. His authority is limited to communication, negotiation, and representing shared commitments; he is not a sixth Kage or a world ruler. The position is tested by competing national interests, distrust, and the need to coordinate reconstruction without creating a central world government by stealth.
 
 The exact legal source, term, accountability, funding, and authority of the envoy mandate must be defined before the story depends on binding orders.
 
