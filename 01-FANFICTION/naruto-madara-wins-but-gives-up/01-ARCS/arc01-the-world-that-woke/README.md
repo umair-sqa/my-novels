@@ -73,3 +73,10 @@ The release is not a defeat, a death, or a redemption. Madara frees the tailed b
 - Keep Madara's ability to reassert the moon reflection as a continuing threat; do not imply he has been permanently neutralized.
 - Check the exact timing of the later Obito revival sequence and Minato's return before drafting Arc 2.
 - This remains a revised draft, not a locked final manuscript. A later line edit should check combat geography, exact technique mechanics, and chapter pacing against the full Naruto reference.
+
+
+## Immediate aftermath clarification
+
+- The God Tree roots lower cocooned sleepers gently to the ground and open the cocoons before withdrawing. Do not depict survivors falling from branches as a result of the release.
+- The five Kage present in the battlefield area — Tsunade, Gaara, the Fourth Raikage (A), Mei, and Ōnoki — wake with the other sleepers and join the local recovery alongside surviving allied shinobi.
+- Their assistance reaches the battlefield and nearby ridges only. Distant villages and countries do not receive a coordinated rescue force; their survivors must organize their own recovery.
