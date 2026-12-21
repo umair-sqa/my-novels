@@ -16,6 +16,16 @@ Kakashi looked toward Sakura.
 
 She checked Obito's pulse. "Naruto's chakra repaired the damage enough to keep you alive. That doesn't make you whole. Your first use of Rinne Rebirth will draw on what remains."
 
+Kakashi's gaze stayed on the eye. "And the Rinnegan?"
+
+"It's his," Sakura said. "Naruto's chakra healed the damage in Obito's remaining eye and awakened the Rinnegan there. It wasn't transplanted from anyone."
+
+She looked back at Obito. "When you became the Ten-Tails' jinchūriki, you gained Six Paths power. Losing the Ten-Tails stripped away most of what it gave you, but it didn't leave your body ordinary. Some of that power remains. It's why you can endure a use of Rinne Rebirth that would overwhelm someone with less strength."
+
+"How many?" Kakashi asked.
+
+"That power gives him more endurance. It doesn't make the technique free. Each use will consume what remains, and I can't measure how much he has left."
+
 Obito looked at her. "And if I use it again?"
 
 "Each use takes more from you. I can't tell you how much you have left. I can tell you that the first one may leave you unable to survive a second."
