@@ -1,4 +1,4 @@
-# Chapter 16 — What the Stone Remembers
+# Chapter 16: What the Stone Remembers
 
 The surveyors placed the final boundary marker at the northern ridge.
 
