@@ -123,7 +123,7 @@ The first audit pass has been applied to the working chapters. This is a targete
 
 ### Developmental issues still open
 
-- **Chapter length and scene depth:** The current 24 chapters total approximately 26,800 words, averaging about 1,120 words. Ten chapters are under 1,000 words. Several major beats still read as compressed scene drafts rather than fully developed web-novel chapters.
+- **Chapter length and scene depth:** The current 24 chapters total approximately 26,900 words, averaging about 1,120 words. Ten chapters are under 1,000 words. Several major beats still read as compressed scene drafts rather than fully developed web-novel chapters.
 - **The recovery-to-travel stretch:** Chapters 9–13 need more lived detail around Konoha's discovery, the route inspections, the departure delays, and the actual journey. Do not add filler; deepen the people, obstacles, and consequences already present.
 - **Naruto's reunion and family development:** Chapters 14–15 establish the right emotional boundary, but the first reunion and the early days together still move quickly. Add specific interactions that build trust without resolving the missing childhood.
 - **A and Bee reunions:** Chapters 16–17 have the right separate placement and character contrast, but both are short. Give each reunion more personal history and a more consequential exchange.
@@ -142,6 +142,9 @@ The planned story beats are now drafted. The arc is complete as a working manusc
 - Confirm the exact scope of Obito's limited post-Ten-Tails revival group before adding further named characters or a total.
 - Check the medical timeline and physical condition of Obito across the three revival stages. His decline must be visible and cumulative.
 - Check Minato's and Kushina's living condition after Rinne Rebirth, including the implications of the tailed-beast chakra already being divided between Naruto and Minato.
+- Establish what happens to Obito's body after it is left beneath a sheet in Chapter 6. Its later disposition or burial is not shown; do not imply a trial, absolution, or restorative sentence.
+- Establish Orochimaru's whereabouts or departure after he releases the four Hokage in Chapter 3 if he is needed again. His later location is not shown.
+- If the visiting Kage or Mifune are needed in the next arc, establish when and how they leave Konoha after the Chapter 18 meeting. Bee's return to the Cloud delegation is stated, but his onward journey is not dramatized.
 - Keep Tsunade in office throughout the post-war emergency. Do not stage Minato's succession until the recovery period has ended and Konoha can make a considered leadership decision.
 - This is a working draft, not a locked final manuscript. A later pass should review emotional pacing, battle-to-recovery transitions, character voice, and exact jutsu mechanics.
 
