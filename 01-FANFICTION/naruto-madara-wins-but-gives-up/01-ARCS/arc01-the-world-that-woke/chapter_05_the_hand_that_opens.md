@@ -125,6 +125,62 @@ The older man stood alone beneath the broken tree. The red eye on his forehead h
 The moon had returned to its pale light.
 
 A thin mark crossed its surface where the reflection had broken.
+The moon had returned to its pale light.
+
+A thin mark crossed its surface where the reflection had broken.
+
+The mark was small from the battlefield. It would remain visible long after the survivors had left the plain.
+
+Madara's knees threatened to give way. He steadied himself with the staff. The Ten-Tails pressed against the inside of his body, restless after the withdrawal. He forced its chakra down and kept his breathing even.
+
+The world around him had become loud.
+
+People called for water. A shinobi shouted the name of his squad leader. Someone began digging through the roots with bare hands. A woman held a child against her chest and repeated the same sentence until the child stopped shaking.
+
+Sakura moved from one survivor to the next. She checked pupils, breathing, and broken limbs. She ordered Kakashi to keep the injured away from the falling branches.
+
+"That one needs a splint."
+
+Kakashi looked at the leg. "I have a broken branch."
+
+"Then use it."
+
+He tore a strip from his vest and knelt beside the survivor.
+
+Naruto carried the child toward the medical line. The boy had stopped striking him. His fingers remained twisted in Naruto's jacket.
+
+"What's your name?" Naruto asked.
+
+The child did not answer.
+
+"That's okay. We'll find your family."
+
+The boy looked over Naruto's shoulder.
+
+"Is the moon going to do that again?"
+
+Naruto followed his gaze.
+
+"No."
+
+He said it before he knew whether he could promise it.
+
+Sasuke passed them with another survivor over one shoulder. His face was pale. The Susanoo had taken too much from him, and the last exchange had left his arm trembling.
+
+Naruto shifted the child to his other side.
+
+"You're hurt."
+
+"Keep walking."
+
+"Your arm's shaking."
+
+"Then stop looking at it."
+
+Naruto almost smiled. The expression disappeared when another cry rose from the roots.
+
+The two moved toward it.
+
 
 Madara lowered his hand.
 
