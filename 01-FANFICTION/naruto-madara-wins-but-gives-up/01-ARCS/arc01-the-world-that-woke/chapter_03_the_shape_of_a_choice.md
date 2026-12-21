@@ -26,9 +26,6 @@ The Yin-dark edge cut through the shadow's shape. It vanished into the air.
 
 Madara watched from above.
 Sasuke counted the roots.
-Madara watched from above.
-
-Sasuke counted the roots.
 
 The first ring had risen around them. The second crossed behind it. The third came from beneath the broken ground. Their movement was too coordinated to be natural. Madara was directing them through the tree.
 
