@@ -1,10 +1,10 @@
 # Chapter 16: Beneath the Ridge
 
-Black Zetsu had learned to recognize the difference between a sealed place and a dead one.
+Black Zetsu had learned to recognize the difference between an old marker and ordinary stone.
 
 The first chamber had been dead. The stone had cracked. The pattern had faded. Nothing answered when it pressed its hand against the wall.
 
-The second place had been sealed.
+The second place carried traces of a seal.
 
 It lay beneath the northern ridge, farther from the old watchpost than the surface maps suggested. The roots had opened a narrow seam in the rock, and the creature had followed the disturbance downward.
 
@@ -48,11 +48,9 @@ The memory did not come from Madara. He had never known this place. The tablet h
 
 Black Zetsu leaned closer.
 
-A pulse answered from beyond the wall.
+The trace continued beyond the wall.
 
-It had no need to hurry. The seal had endured for ages. It would not break because the creature wanted it to.
-
-But it could be understood.
+It had no need to hurry. The old work had endured for ages. The creature could not force it open, but it could learn what the markings were meant to guide.
 
 Above, a footstep crossed the watchpost floor.
 
@@ -64,4 +62,4 @@ Black Zetsu waited until the presence had gone.
 
 It had been created to carry out Madara's will. That purpose had ended when Madara abandoned the dream. Its next purpose belonged to no one else.
 
-The creature began clearing the next section.
+The creature began clearing the next section, searching for the direction the markings followed.
