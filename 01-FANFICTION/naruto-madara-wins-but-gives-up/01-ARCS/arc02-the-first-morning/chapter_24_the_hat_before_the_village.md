@@ -78,7 +78,21 @@ Tsunade looked toward the hospital.
 
 "I already did."
 
-Across the courtyard, Minato was listening to a complaint from a shopkeeper whose street had not been repaired. He did not send the man to another office. He asked for the location and wrote it down.
+Across the courtyard, Minato was listening to a complaint from a shopkeeper whose street had not been repaired.
+
+"The western residential block," the man said. "The water line is still broken. The repair crews keep getting sent to the administrative quarter."
+
+Minato asked for the street and the nearest working well. He called over the officer responsible for reconstruction.
+
+"Have the water team inspect that line tomorrow. If it can be repaired safely, it takes priority over the administrative roof. Put the residents on the temporary supply route until then. I want the schedule posted where they can see it."
+
+The officer hesitated. "The office roof is still exposed."
+
+"Then we'll keep the records covered and the people supplied. The roof can wait."
+
+The shopkeeper stared at him, then bowed. Minato returned the bow.
+
+It was a small order beside the weight of the office. It was also the first decision he made as Hokage.
 
 Naruto stood beside Sasuke near the gate.
 
