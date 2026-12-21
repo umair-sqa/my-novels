@@ -1,16 +1,18 @@
 # Naruto: Madara Wins but Gives Up
 
 - **Project ID:** `naruto-madara-wins-but-gives-up`
-- **Status:** CONCEPT / ARC PLANNING
+- **Status:** ARC 1 DRAFT — LATER ARCS IN PLANNING
 - **Format:** Long-form Naruto alternate-universe fanfiction
-- **Scope at creation:** Concepts, continuity rules, and arc-level structure only
-- **Chapter count:** 0
+- **Current manuscript:** Arc 1, five draft chapters
+- **Source of truth:** This project's AU Canon, with selected inherited decisions from the earlier project's maintained rewrite pipeline
 
 ## Core premise
 
-Madara succeeds in casting the Infinite Tsukuyomi. He wins the war and gets the world he believed it needed. But victory does not give him the answer he expected. After walking through the dream he imposed on humanity, Madara chooses to release it. He does not get defeated and killed to end the genjutsu; the decisive change is his own choice to relinquish control.
+Madara successfully casts the Infinite Tsukuyomi and wins the war. Sasuke's Susanoo protects Sasuke, Naruto, Sakura, Kakashi, and Obito; the rest of the world is caught in the dream. Madara discovers that the world he imposed is fixed, non-growing, and being consumed by the God Tree. He chooses to release it.
 
-The world wakes to the consequences of a victory that has already happened. Naruto and Sasuke must decide what to build in the aftermath. Madara remains a living, consequential figure whose departure does not erase responsibility for what he did.
+Madara frees the tailed beasts' chakra but keeps the Ten-Tails' husk. He survives, weakened but still dangerous, and walks away from direct rule. His decision does not absolve him or guarantee that he cannot repeat the catastrophe.
+
+The world wakes to the consequences of a victory that has already happened. Naruto and Sasuke must decide what to build in the aftermath while the villages reckon with a living Madara who chose to leave.
 
 ## Project map
 
@@ -19,15 +21,16 @@ The world wakes to the consequences of a victory that has already happened. Naru
 - [03 — Core concepts and story engines](03-CORE-CONCEPTS.md)
 - [04 — Arc roadmap](04-ARC-ROADMAP.md)
 - [05 — Open decisions](05-OPEN-DECISIONS.md)
+- [Arc 1 — The World That Woke](01-ARCS/arc01-the-world-that-woke/README.md)
 
 ## Relationship to the earlier project
 
-This project consolidates the strongest reusable concepts from **Naruto: The World Madara Could Not Control** and its rewrite / arc-planning material. It is a new continuity and a new project, not a continuation of that project's existing 83-chapter manuscript.
+This is a new continuity, not a continuation of the earlier project's existing manuscript. Its maintained rewrite decision log is used to recover relevant answers about the post-war revival sequence, Madara's survival, the tailed beasts, Hagoromo's gift, the treaty, and the settlement. Superseded decisions and chapter events are not imported.
 
-The earlier project's chapter drafts, approvals, release records, and chapter numbering are not imported. Its material is treated as source material for concept recovery only. Where the earlier outline depended on Madara's death, Naruto and Sasuke defeating him, or the Infinite Tsukuyomi ending through their attack, those beats are superseded for this project.
+Where this project's explicit AU Canon differs from the earlier project's decisions, this project's AU Canon controls. In particular, Kaguya remains sealed and is not the agent behind Black Zetsu in this continuity.
 
-Reusable story engines include the independent Uchiha homeland, treaty diplomacy, Naruto's cross-village role, Sasuke's difficult relationship with authority, the post-war legal order, the recovered lab children, the Sharingan trafficking investigation, and the tension between clan identity and civic belonging.
+## Current status
 
-## Hard boundary
+Arc 1 has five draft chapters. Those chapters are not yet a clean continuity-approved manuscript; see the Arc 1 README for the correction register. Later movements remain concept-level planning.
 
-**Do not create chapter files, chapter placeholders, chapter numbers, or prose drafts until the author explicitly authorizes chapter planning or drafting.** This project currently contains arcs and concepts only.
+Do not create additional chapter files or prose drafts until the author explicitly authorizes the next drafting task.
