@@ -1,44 +1,42 @@
 # Open Decisions and Research Register
 
-Nothing in this file is approved by implication. Resolve each item before detailed outlining or drafting reaches it.
+This file contains only matters not settled by the current AU Canon or the inherited rewrite decisions. A question appearing here is not approved by implication.
 
-## Madara's release and departure
-- What exact sequence of experiences inside the Infinite Tsukuyomi leads Madara to release it?
-- Does Madara make a public statement, leave a record, or simply disappear?
-- Where does he go after walking away, and what limits does he place on his own future intervention?
-- What is the immediate physical and chakra cost of sustaining and releasing the technique?
-- How do the tailed beasts and the Ten-Tails factor into the release while preserving the AU premise?
+## Madara and the release
+- Exact place Madara goes after leaving the battlefield, and how/when his later presence is shown.
+- Whether Madara's ability to recast the Infinite Tsukuyomi is tested or merely treated as a credible threat by the Five Kage. The current draft's line that one thought could restore the reflection should be preserved unless the author changes it.
+- Whether Madara makes a public statement or leaves only the five witnesses' account.
+- What, if any, surveillance or contingency the villages attempt. Do not invent a plan that can neutralize Madara.
 
-## Waking-world continuity
-- How much subjective time passes for different people inside the dream?
-- What physical condition are the cocooned people in when released?
-- What happens to the God Tree and its roots?
-- What is the status of Obito, the tailed beasts, and the surviving Allied Shinobi Forces?
-- Which events from the previous project's opening and aftermath remain usable after removing Madara's death?
+## The treaty and Sasuke's position
+- Exact operative wording of Clause Six and its precise legal scope. Established effect: Sasuke may not hold a seat in any of the Five Great Villages; Madara's terms make Sasuke keeper of the treaty land; refusal means Madara returns.
+- Whether Clause Six binds only Sasuke personally or also future heirs/officeholders. Do not extend it to descendants without approval.
+- Exact enforcement mechanism and the legal relationship between Madara's terms, the Fire/Rivers land transfer, and the Five Kage's endorsement.
+- Whether the territory's permanent form is a constitutional monarchy, republic, or another structure. Sasuke is keeper/trustee at the start, not king.
+- Whether the inherited small-guard/no-army rule remains unchanged throughout this project's later arcs. Current baseline: small guard, no army.
+- Exact wording and enforcement of neutrality and mutual-defence commitments.
 
-## Political setup
-- Exact scope and legal source of Naruto's joint envoy mandate.
-- The five villages' terms for reconstruction, security, and mutual defence.
-- Minato's political priorities and relationship with the other Kage.
-- The treaty's land transfer language, signatories, borders, neutrality, and enforcement.
-- Exact wording and practical effects of Clause Six barring Sasuke from any village seat.
-- Whether the treaty territory ultimately becomes a constitutional monarchy, republic, or another form of government.
+## Naruto's envoy mandate
+- Appointment instrument, term, accountability, staff, budget, and authority to bind signatories.
+- Whether smaller nations have formal standing in the envoy's work and how disputes between a village and the envoy are resolved.
 
-## Recovered children
-- Confirm the nine children's ages, parentage, individual histories, and rescue order against the current project bible.
-- The all-nine-have-the-Sharingan decision is retained as an established AU decision from the prior planning material; confirm any revised secondary abilities and exact ages before locking the new bible.
-- Confirm which details of the Root and stolen-eye network remain compatible with the new timeline.
-- Determine how custody, citizenship, guardianship, and medical consent work before the rescue arc is outlined in detail.
+## The nine children
+- Confirm the full nine-person roster, exact ages, parentage, individual histories, additional kekkei genkai, rescue order, and medical constraints against the maintained prior-project roster.
+- Confirm which Root facilities and stolen-eye network details survive the altered post-war timeline.
+- Determine guardianship, custody, citizenship, medical consent, and the children's right to refuse a proposed placement.
 
-## Character and continuity checks
-- Reconcile Minato's Hokage role with the timing and political consequences of the Infinite Tsukuyomi.
-- Establish Naruto and Sasuke's ages, abilities, injuries, and status at the start of the waking-world story.
-- Preserve Kaguya as sealed and Black Zetsu as Madara-created.
-- Preserve Hagoromo's role without using him to override Madara's choice.
-- Establish which canonical deaths and survivals are retained in this AU.
+## The Recovery Mandate
+- Confirm the wording and exact circumstances of Obito's last request to the Kage before his death. The inherited outline proposes that this request motivates the Recovery Mandate; do not present the proposed wording as an already approved quotation.
+- Confirm the tribunal's temporary composition and jurisdiction before the permanent Charter courts exist.
+
+## Timeline and character checks
+- Confirm the exact calendar date/month of the Infinite Tsukuyomi and the subjective dream duration for each named sleeper before a chapter gives a precise figure.
+- Confirm the post-war revival roster. Do not quote the approximately 40,000 pre-Ten-Tails death figure until verified.
+- Establish Naruto and Sasuke's injuries and the remaining duration of Hagoromo's gift scene by scene.
+- Reconcile every later mention of Kakashi's missing Sharingan. It remains gone at Arc 1; any restoration or replacement ability must occur later and follow an approved mechanism.
 - Review the shared Naruto universe library before fixing any disputed franchise facts.
 
 ## Project governance
-- Keep all new material at concept / proposal status until author approval.
-- Do not import the previous project's chapter approvals, release register entries, chapter files, or publication schedule.
-- No chapter folder or chapter placeholders are to be created until explicitly requested.
+- Arc 1 has five draft chapters and requires continuity correction. Do not describe the project as having zero chapters.
+- Later arcs remain concepts only. Do not create additional chapter files, placeholders, chapter numbers, or prose drafts until explicitly authorized.
+- Do not import the earlier project's chapter approvals, release register entries, manuscript, or publication schedule.
