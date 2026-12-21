@@ -1,4 +1,4 @@
-# Chapter 8 — The Man at the Watchpost
+# Chapter 8: The Man at the Watchpost
 
 The northern road narrowed after the last farm.
 
@@ -168,7 +168,59 @@ Sasuke did not move.
 
 Madara's eyes narrowed.
 
-Sasuke walked to the door.
+"You think the villages will leave you alone if I am gone?"
+
+"I don't need them to leave me alone."
+
+"They will interfere. They will send people to watch. They will try to turn your guard into their guard. They will ask you to choose sides when their interests collide."
+
+"Then I'll tell them no."
+
+"And when they refuse to listen?"
+
+"Then I'll deal with it."
+
+Madara studied him.
+
+"You have learned to speak like a keeper."
+
+"I haven't accepted the job."
+
+"You will."
+
+Sasuke looked toward the window again. A thin column of smoke rose from the nearest settlement. Someone had lit a cooking fire. The people below would have no idea that their land was being discussed in a room above them.
+
+"What happens if you decide to cast the Infinite Tsukuyomi again?"
+
+Madara's gaze did not shift.
+
+"Then the paper will not stop me."
+
+"Then why insist on the paper?"
+
+"Because the world will know what it agreed to."
+
+"That doesn't protect anyone."
+
+"No."
+
+Sasuke turned.
+
+"You have an answer for everything."
+
+"I have lived long enough to know which answers matter."
+
+"Then answer this. Why don't you leave?"
+
+Madara's hand rested on the table.
+
+"Because I have nowhere else to go."
+
+For a moment, Sasuke saw the cost of the victory in the old man's face. The weakness was there. So was the power. Neither made him harmless.
+
+"That's your problem," Sasuke said.
+
+He walked to the door.
 
 "One thing."
 
