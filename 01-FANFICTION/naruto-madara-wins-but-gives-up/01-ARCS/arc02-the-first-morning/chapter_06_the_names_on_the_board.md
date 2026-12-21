@@ -34,7 +34,7 @@ Naruto looked once more at the sheet.
 
 Then he followed.
 
-The western slope had changed since dawn. The ground had settled in some places and opened in others. A section of root had withdrawn beneath the soil, leaving a trench deep enough to swallow a cart. The search team had braced a broken branch with timber and Hashirama's remaining wooden supports.
+The western slope had changed since dawn. The ground had settled in some places and opened in others. A section of root had withdrawn beneath the soil, leaving a trench deep enough to swallow a cart. The search team had braced a broken branch with timber and wooden supports Hashirama had left behind before the Edo Tensei release.
 
 Tsunade was already there.
 
@@ -50,7 +50,7 @@ The team leader pointed to a gap beneath the root.
 
 Tsunade crouched and put her palm against the earth. She felt for movement, then looked at the supports.
 
-"Hashirama's brace is holding. Add another support on the left. Do not touch the root."
+"The wooden brace is holding. Add another support on the left. Do not touch the root."
 
 Two shinobi moved at once.
 
