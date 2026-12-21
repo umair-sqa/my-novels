@@ -51,11 +51,9 @@ Obito's final acts are not a clean redemption. He revives a limited group of peo
 - Check the chronology of Tsunade's transfer of office and Minato's ability to resume duties.
 - This is a first draft, not a locked final manuscript. A later pass should review emotional pacing, battle-to-recovery transitions, character voice, and exact jutsu mechanics.
 
-
-
 ## Additional recovery continuity
 
 - The God Tree roots lower cocooned sleepers to the ground and open/release them gently before withdrawing. People may wake weak, disoriented, or already injured, and infrastructure may still collapse as roots retreat, but the release itself does not drop or crush sleepers.
-- The five Kage present in the battlefield area — Tsunade, Gaara, A, Mei, and Ōnoki — join the immediate recovery once released. Their work is shown through practical contributions rather than a roll call.
+- The five Kage present in the battlefield area — Tsunade, Gaara, the Fourth Raikage (A), Mei, and Ōnoki — join the immediate recovery once released. Their work is shown through practical contributions rather than a roll call.
 - Surviving shinobi from the allied forces also form local search, carrying, medical-support, and route-clearing teams.
 - This help does not extend magically across the world. The Kage and shinobi on the battlefield can only assist people within reach; distant villages, smaller nations, and settlements must wake and organize their own recovery.
