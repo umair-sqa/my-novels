@@ -44,7 +44,43 @@ Naruto stood outside with Hinata. Neither had spoken much since the four Hokage 
 
 Kakashi did not move.
 
-"Who?"
+The shelter entrance darkened. Tsunade stepped inside, followed by Gaara, the Fourth Raikage, Mei, and Ōnoki. They had been directing the recovery outside. The news that Obito was preparing another use of the Rinnegan had brought them here.
+
+Tsunade looked first at Obito's face, then at his hands.
+
+"Before you do anything, I need to know what that eye is going to cost you."
+
+The Raikage's expression hardened. "And I want to know why the man who helped cause this war is deciding which of our dead get to return."
+
+Gaara kept his voice level. "Can you reach only people who died here?"
+
+"No," Obito said. "I can reach casualties across the war zone. The headquarters. The other fronts. The villages represented in the Allied Shinobi Forces."
+
+Mei watched him closely. "Then the people you bring back won't all come from one village."
+
+"They won't."
+
+Ōnoki's gaze narrowed. "How many?"
+
+"I don't know the exact number. I can feel them, but I can't bring them all back. My remaining power will only sustain a small group."
+
+The Raikage took a step forward. "You expect us to accept that you choose?"
+
+"I'm not asking you to trust me," Obito said. "And no one here can give consent for the dead. I know that. Their families can tell me what they want, but the choice to use this power, and the responsibility for who returns, are mine."
+
+Tsunade moved closer. "If you begin, I need to monitor you. If your body starts failing, I'll tell you to stop."
+
+"You can tell me," Obito said. "I can't promise I'll obey."
+
+"Then I'll be ready anyway."
+
+Gaara looked toward the entrance, where shinobi from several villages were carrying the wounded.
+
+"Make sure the people who return understand what happened. They won't all wake among their own."
+
+Obito nodded.
+
+Kakashi looked at him. "Who?"
 
 "The people I can reach."
 
@@ -76,7 +112,7 @@ Naruto entered the shelter.
 
 "Who are you bringing back?"
 
-"Neji. Shikaku. Inoichi. Others who died after the Ten-Tails returned."
+"Neji. Shikaku. Inoichi. Others who died after the Ten-Tails returned. I can reach beyond this field, but I can't choose everyone. The power will fail before I can restore more than a handful."
 
 Hinata stood behind Naruto. Her hands were clasped together.
 
