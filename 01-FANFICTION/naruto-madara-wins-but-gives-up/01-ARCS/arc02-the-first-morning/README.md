@@ -99,6 +99,38 @@ The completed draft places the transition six months after the war, after the im
 
 Chapter 11 establishes the first confirmed report of Mifune's location: a samurai field station south of the old northern road. A samurai search party carries the report by an inspected foot route. A medical team and route party are sent to him. Chapter 18 establishes his staged journey to Konoha after his shoulder is treated and the southern road is inspected. He participates in the Five Kage meeting as a substantive representative of the samurai, not as a ceremonial guest.
 
+## Developmental and continuity audit — pass 1
+
+The first audit pass has been applied to the working chapters. This is a targeted correction pass, not a final line edit.
+
+### Corrections applied
+
+- Aligned the chronology: Chapter 8's Kage discussion and Chapter 9's Konoha cemetery discovery occur on the third day. Chapter 11 closes the third-day sequence; the fourth and fifth days are accounted for before the sixth-day departures.
+- Kept Shikamaru and Ino at the ruined headquarters after Chapter 7. Chapter 11 now shows them there with Shikaku and Inoichi; Chapter 12 no longer relocates them to the battlefield camp without a journey.
+- Separated the messenger-only service path from the stretcher-capable eastern crossing. The latter's capacity and inspection limits are kept consistent in Chapters 10–12.
+- Clarified the sixth-day stretcher movement as an attempted transfer and the seventh-day departure as Naruto's walking group.
+- Clarified that the Chapter 14 battlefield report was dispatched before Naruto's party left, avoiding the impression that a messenger overtook them without an established route.
+- Kept Bee's location unconfirmed in Chapter 16; Chapter 17 supplies confirmation and his arrival.
+- Corrected Kakashi's description in Chapter 4. He has both eyes; the scar over his left eye catches the light.
+- Removed a contradictory orphaned Minato response in Chapter 3.
+- Removed the implication that Shikaku had been replaced as chief strategist without explanation.
+- Aligned Chapter 23's wording with Minato's actual acceptance in Chapter 22.
+- Reworked the Five Kage–Mifune discussion to sound less like a meeting transcript and more like a disagreement between commanders.
+- Revised several emotional labels and repeated contrast pivots in the prose to show reactions through behavior.
+
+### Developmental issues still open
+
+- **Chapter length and scene depth:** The current 24 chapters total approximately 26,300 words, averaging about 1,100 words. Eleven chapters are under 1,000 words. Several major beats still read as compressed scene drafts rather than fully developed web-novel chapters.
+- **The recovery-to-travel stretch:** Chapters 9–13 need more lived detail around Konoha's discovery, the route inspections, the departure delays, and the actual journey. Do not add filler; deepen the people, obstacles, and consequences already present.
+- **Naruto's reunion and family development:** Chapters 14–15 establish the right emotional boundary, but the first reunion and the early days together still move quickly. Add specific interactions that build trust without resolving the missing childhood.
+- **A and Bee reunions:** Chapters 16–17 have the right separate placement and character contrast, but both are short. Give each reunion more personal history and a more consequential exchange.
+- **The Mifune meeting:** Chapter 18 now has less procedural dialogue, but the alliance's practical agreement is still summarized quickly. Give Mifune a sharper personal stake in how the samurai are treated and let the other Kage respond in character.
+- **The six-month transition:** Chapters 19–24 are especially compressed. The end of the emergency, Tsunade's personal reasons for concluding her tenure, the village consultation, Minato's deliberation, the Daimyō's recognition, and the public handover need more dramatized scenes. The consultation currently relies too heavily on summary.
+- **Tsunade's agency:** Her decision is clear, but the manuscript needs a concrete scene that shows why she chooses this point in her tenure to leave. Do not turn it into a crisis or make Minato's return the cause.
+- **Minato's acceptance:** His choice is clear, but the manuscript should give him a harder test of what the office now requires before he accepts. His return must not be treated as a restoration of his old life.
+- **Jutsu and medical mechanics:** The manuscript explains the three Rinne Rebirth uses and Obito's cumulative decline. A final canon-mechanics pass is still required for the exact limits of Edo Tensei release, Rinne Rebirth's reach and return-point behavior, and the medical consequences of Minato's and Kushina's living revival.
+- **Final prose pass:** Check repeated sentence patterns, repeated dialogue beats, POV consistency, and each chapter's ending. Do not solve short chapters by padding them.
+
 ## Remaining checks before this arc is locked
 
 The planned story beats are now drafted. The arc is complete as a working manuscript, not yet approved as final prose. The next pass should focus on continuity, pacing, character voice, and the mechanics listed below.
