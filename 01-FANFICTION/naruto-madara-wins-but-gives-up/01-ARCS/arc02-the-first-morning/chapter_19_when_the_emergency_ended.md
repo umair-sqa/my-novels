@@ -8,6 +8,8 @@ But the hospitals no longer overflowed. The supply routes worked. The villages h
 
 The emergency had ended. The work continued.
 
+Shikaku had resumed his work as Konoha's chief strategist. Inoichi had returned to intelligence operations gradually, taking on assignments as his strength allowed.
+
 Tsunade stood on the hospital roof and looked over the village. Below, workers were raising the beams of a new ward. The old one had been repaired enough to serve patients, but the village had chosen to build another rather than pretend the damage had never happened.
 
 Shizune joined her with a folder.
