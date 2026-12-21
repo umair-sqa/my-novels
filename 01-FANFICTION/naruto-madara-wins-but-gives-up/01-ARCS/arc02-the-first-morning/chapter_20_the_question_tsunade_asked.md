@@ -1,0 +1,103 @@
+# Chapter 20 — The Question Tsunade Asked
+
+The meeting took place in the Hokage's office.
+
+Homura and Koharu sat on one side of the table. Shikaku's replacement as chief strategist had brought the current security assessment. Two clan representatives and three civilian leaders sat opposite them. Shizune stood near the window with the record folder closed.
+
+Tsunade remained behind the desk.
+
+"I asked you here because I have made a decision about my tenure."
+
+Koharu's eyes narrowed.
+
+"Are you stepping down?"
+
+"Yes."
+
+The room shifted.
+
+Homura leaned forward. "Why now?"
+
+"Because I believe Konoha is ready to consider its next leadership without the pressure of the war. The immediate recovery is over. The village has working institutions again. The remaining reconstruction can continue under an ordinary administration."
+
+"That does not answer why you are leaving," Koharu said.
+
+"It answers why I am raising the question now."
+
+Tsunade rested both hands on the desk.
+
+"I accepted this office because Konoha needed a Hokage who would carry the village through a crisis. I have done that work. I have no intention of abandoning the people who still need us, but I do not intend to keep the office simply because I can."
+
+One of the civilian representatives looked toward the others.
+
+"Are you saying Minato will replace you?"
+
+"No."
+
+Tsunade's answer came quickly.
+
+"Minato has returned to life. That is a fact. It does not restore his old office, and it does not make him the automatic successor."
+
+Homura nodded once.
+
+"Then who do you propose?"
+
+"I want the village to consider him. I have not asked him to accept. I will not ask him to accept until the village has had a chance to speak."
+
+Koharu folded her hands.
+
+"He has been absent for years. Most of the village has never known him as a living Hokage."
+
+"That's true."
+
+"He died in office. His return is extraordinary, but extraordinary events do not establish a sound succession."
+
+"Agreed."
+
+The civilian representative who had spoken earlier leaned forward.
+
+"People remember him. They also remember what happened after his death. They remember the village's treatment of Naruto."
+
+Tsunade did not look away.
+
+"They should."
+
+"Would Minato understand what this village has become?"
+
+"That is one of the questions he would have to answer. It is also one of the questions you should ask him if the consultation proceeds."
+
+The strategist opened his folder.
+
+"We should review the village's security needs, the state of the shinobi forces, and the command structure before discussing a candidate."
+
+"Do it," Tsunade said. "But understand what this meeting is not. It is not an emergency appointment. No one is being asked to take the office tomorrow. I am giving the village time to decide whether it wants a transition and who should carry it."
+
+Koharu studied her.
+
+"You have already decided to leave."
+
+"I have decided to conclude my tenure. The village still has a say in the transition, and the formal recognition must be completed. I am not asking anyone to pretend those steps do not matter."
+
+Homura looked at the closed folder.
+
+"What if Minato declines?"
+
+"Then we consider another candidate. I will remain Hokage until the transition is complete. I will not pressure him, and I will not let the village turn his return into an obligation."
+
+The room fell quiet.
+
+Tsunade stood.
+
+"I will hear the village. I will hear the people who disagree. I will hear the people who think I should stay. But the decision to raise this question was mine."
+
+Shizune opened the door.
+
+The meeting ended without a successor being named.
+
+That evening, Tsunade walked through the rebuilt market. A shopkeeper called her Hokage. A child ran past with a wooden kunai. Two workers argued over the placement of a new sign.
+
+The village was not healed.
+
+It was living.
+
+That was enough to make the question possible.
