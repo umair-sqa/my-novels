@@ -242,11 +242,11 @@ He could preserve the moment forever.
 
 He could also let the man wake and decide whether to keep holding it.
 
-He had walked through the old Uchiha district in the dream. He had seen his brother alive, his parents waiting, and the clan gathered in streets that no longer carried the marks of its destruction.
+The old Uchiha district returned to him. The red crest above the gate. The narrow streets. The houses that had once held the clan.
 
-The dream had offered him a life without the day he left.
+He remembered his brother's voice, his parents waiting at the door, the clan gathered for an ordinary evening. The memories did not change. He could preserve them in the same way he had preserved every other dream: hold the moment and deny what followed.
 
-He had walked out.
+He had spent his life refusing to accept that a memory was all he had left.
 
 He remembered the village gates. Hashirama had stood behind him, calling his name. Madara had not turned. He had believed the world would never change while he remained inside it.
 
