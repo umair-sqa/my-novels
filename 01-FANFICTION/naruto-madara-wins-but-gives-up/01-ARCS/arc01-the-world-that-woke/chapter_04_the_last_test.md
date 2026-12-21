@@ -137,6 +137,70 @@ Naruto's hands tightened.
 Madara looked at him.
 
 "Would you have left them with their pain?"
+Madara looked at him.
+
+"Would you have left them with their pain?"
+
+Naruto's mouth opened.
+
+He glanced toward the cocoon. The man inside still held the small object in his hand. The dream had given him a house, a family, and a moment that could repeat forever.
+
+Naruto looked down at his own palm.
+
+The faint mark beneath the skin had dimmed. He flexed his fingers.
+
+"I'd want to help them."
+
+"That is not an answer."
+
+"I know."
+
+Naruto looked back at the sleeping man.
+
+"I can't tell you what he wants. I can't tell you what anyone wants. You made that choice for all of them."
+
+Madara's gaze remained steady.
+
+"And if they choose badly?"
+
+"Then they choose. We help them live with it."
+
+A short silence followed.
+
+Sasuke stood a few paces behind Naruto. His sword had lowered, though his grip had not loosened.
+
+"People make mistakes," he said. "You know that."
+
+Madara turned his head.
+
+Sasuke's eyes did not move.
+
+"You made yours. Now they have to live with it."
+
+The roots shifted around the clearing.
+
+Naruto looked at Sasuke. The words had come without anger. That made them harder.
+
+Madara watched the two boys.
+
+The dream had shown him a family restored, a clan returned, a village without its old wounds. He had seen the boy who once sat alone in an empty apartment and the boy who had walked through the ruins of his district.
+
+He had seen what they wanted.
+
+He had also seen what they did when the world gave them no reward for it.
+
+The younger one kept reaching for people who pushed him away. The older one had placed his own defense between a friend and an attack that would have broken him.
+
+Madara had spent decades calling that weakness.
+
+He looked at the cocoon again.
+
+The sleeper's hand remained curled around the small object. A ring, perhaps. A keepsake. Something that had survived the war.
+
+Madara could preserve the moment forever.
+
+He could also let the man wake and decide whether to keep holding it.
+
 
 Naruto's mouth opened.
 
