@@ -30,7 +30,7 @@ The territory's eventual terms remain those in the AU Canon: permanent neutralit
 
 Separate interludes follow Black Zetsu beneath the northern ridge as it searches for the seal holding Kaguya. The conference participants do not know of the search. Black Zetsu remains Madara's creation and pursues this objective independently; it is not Kaguya's agent. The reader learns the objective gradually while the seal itself remains intact.
 
-The current working manuscript has seventeen chapters, but chapter count remains flexible. The arc establishes the transfer, the immediate keeper's duty, and the political limits. It does not resolve the territory's permanent constitutional form or move Sasuke's later personal decision to choose the land ahead of its proper placement after settlers arrive. Later residents and practical responsibilities give him a reason to choose the territory as his home.
+The current working manuscript has twenty chapters, but chapter count remains flexible. The arc establishes the transfer, the immediate keeper's duty, and the political limits. It does not resolve the territory's permanent constitutional form or move Sasuke's later personal decision to choose the land ahead of its proper placement after settlers arrive. Later residents and practical responsibilities give him a reason to choose the territory as his home.
 
 ## Movement II — The New Balance
 
