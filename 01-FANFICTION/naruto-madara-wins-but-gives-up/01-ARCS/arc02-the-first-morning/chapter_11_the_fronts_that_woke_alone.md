@@ -24,7 +24,7 @@ The runner swallowed. "They asked whether help was coming."
 
 Kakashi folded the report.
 
-"Tell them the truth. A team will come when the route can carry it. Until then, they should keep their wounded sheltered and send no one into the storehouse."
+"Tell them we'll send a team when the route is clear. Until then, they should keep their wounded sheltered and send no one into the storehouse."
 
 The runner looked as if he wanted a different answer.
 
