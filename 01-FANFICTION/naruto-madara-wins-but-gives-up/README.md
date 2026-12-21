@@ -35,4 +35,4 @@ Where this project's explicit AU Canon differs from the earlier project's decisi
 
 ## Current status
 
-Arc 1 has five draft chapters, Arc 2 has twenty-four, and Arc 3 has five. All three are working manuscripts, not locked final prose; see their arc READMEs for continuity notes and revision checks. Later movements remain concept-level planning. Do not create additional chapter files or prose drafts for later arcs until the author explicitly authorizes the next drafting task.
+Arc 1 has five draft chapters, Arc 2 has twenty-four, and Arc 3 has twenty working chapters. None is a locked final manuscript; see the arc READMEs for continuity notes and revision checks. Later movements remain concept-level planning. Do not create additional chapter files or prose drafts for later arcs until the author explicitly authorizes the next drafting task.
