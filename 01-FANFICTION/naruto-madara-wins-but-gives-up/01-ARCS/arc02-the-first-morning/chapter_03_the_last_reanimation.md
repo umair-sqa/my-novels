@@ -132,8 +132,6 @@ Naruto looked away. "You just got here."
 
 "I know." Minato's voice caught for the first time. "I wanted more time too."
 
-Minato did not answer.
-
 A shout came from the medical shelter.
 
 Sakura was calling for help.
