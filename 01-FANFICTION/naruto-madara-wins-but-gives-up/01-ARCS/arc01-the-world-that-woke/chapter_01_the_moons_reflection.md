@@ -208,13 +208,11 @@ Kakashi watched the roots shifting beyond the armor.
 
 Madara heard them.
 
-The silver-haired man's voice held no bravado. He had already accepted that the next opening might be the last one they received. The memory of a memorial stone surfaced: Kakashi standing alone in the rain, one hand resting against a carved name.
+The silver-haired man's voice held no bravado. His visible eye kept moving across the roots, measuring the next threat. One hand remained braced against the damaged armor. Blood had reached the edge of his sleeve, but he kept himself between Sakura and the falling branches.
 
 Madara's fingers tightened around his staff.
 
-He had not known the man returned so often.
-
-He had not cared to know.
+The man had lost an eye and most of his strength. He still watched the others before he watched himself.
 
 The Susanoo moved.
 
