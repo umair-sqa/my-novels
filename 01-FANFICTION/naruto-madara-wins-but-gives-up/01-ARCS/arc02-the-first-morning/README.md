@@ -19,9 +19,9 @@ The following sequence is a working structure. Chapter boundaries and titles can
 3. **The Last Reanimation** — Existing draft. Resolve the Edo Tensei Hokage's release and Obito's condition.
 4. **The Names Called Back** — Existing draft. Obito's limited cross-front revival; Neji returns at the battlefield, while Shikaku and Inoichi return at the ruined headquarters.
 5. **The Fourth Hokage** — Existing draft requiring revision. Obito revives Minato and Kushina at their graves in Konoha and dies at the battlefield. Remove the premature arrival of returning survivors in Konoha and the premature Tsunade meeting. End with Minato and Kushina still in the cemetery, Naruto still at the battlefield, and both sides facing the distance between them.
-6. **The Camp After Obito** — The battlefield responds to Obito's death. Medical staff confirm the revived group's condition; the camp accounts for the living, wounded, missing, and dead. Naruto, Kakashi, Sakura, Hinata, Neji, and Sasuke each have work and personal consequences. No instant absolution for Obito.
-7. **Messages Across the Fronts** — Establish who can communicate, what communication equipment or messenger routes survived, and which fronts remain unreachable. Reports arrive in stages. Distinguish confirmed information from rumours and missing reports. Shikamaru and Ino need a credible message and journey to reach Shikaku and Inoichi at headquarters.
-8. **The Five Kage and Mifune** — Convene the five Kage and Mifune only after their physical locations and means of reaching the meeting are established. Address the condition of the Allied Shinobi Forces, the scattered fronts, the revived, casualties, civilian recovery, Madara's survival and departure, security, and the limits of each leader's authority. Let disagreement and uncertainty remain.
+6. **The Names on the Board** — Drafted. The camp responds to Obito's death and begins a verified accounting of the living, injured, missing, and confirmed dead. Route status is recorded by actual capacity, not vague labels.
+7. **The Headquarters** — Drafted. A messenger confirms Shikaku and Inoichi are alive at the ruined headquarters. Shikamaru and Ino travel there by an inspected foot-only service path with a medic and escort. Mifune's last confirmed location remains unknown; the samurai officers are searching for him.
+8. **The Call to the Commanders** — Drafted. The five Kage begin a limited strategic discussion based only on reports they have received. They establish provisional communication and recovery priorities, but defer decisions requiring Mifune until his location is confirmed and he can participate. Do not treat this as the completed Five Kage–Mifune council.
 9. **The Fronts That Woke Alone** — Use reports or arriving representatives to show the different conditions of the other fronts and smaller allied nations. Do not make the battlefield Kage magically know distant conditions. Decide what immediate assistance can actually be dispatched and what must be handled locally.
 10. **Routes, Carriers, and the Wounded** — Map the actual return and evacuation routes. "Usable" means physically inspected and passable for a specified purpose: foot messengers, ordinary groups, stretchers, supply carts, or larger transports. Mark collapsed bridges, root-choked roads, unstable ground, blocked passes, water crossings, hostile or unverified areas, and detours. A route may be passable for runners but unsuitable for stretchers or carts. Establish travel time, escorts, medical capacity, supply needs, and who stays behind. Do not invent a route merely to move a character.
 11. **The First Departures** — Groups leave in stages according to medical priority, route capacity, and destination. Some remain to stabilize the battlefield and nearby settlements. Keep Naruto and the central cast's locations explicit.
@@ -46,8 +46,6 @@ These are planning beats, not a requirement that every item become exactly one c
 
 ## Continuity decisions applied
 
-## Continuity decisions applied
-
 - Hashirama, Tobirama, Hiruzen, and Minato are Edo Tensei reanimations and are unaffected by Infinite Tsukuyomi.
 - God Tree roots physically bind all four during the battle. They remain conscious but cannot reach the battlefield or assist the five protected fighters.
 - When Madara withdraws the root network, the four are freed and help with recovery.
@@ -67,6 +65,28 @@ These are planning beats, not a requirement that every item become exactly one c
 - Kushina's return belongs to Naruto and Minato as well as to Obito's final choice. Let the reunion breathe without turning it into a public ceremony.
 - Neji, Shikaku, and Inoichi return disoriented and in need of care. Their return does not instantly restore the world to its pre-war condition.
 - Obito's actions are his responsibility. The people he revives are not required to thank or absolve him.
+
+
+## Hokage transition — planned for the end of Arc 2
+
+Minato's return to life does not itself return him to office. Tsunade remains Hokage while the emergency continues. The transfer is a later story event, after Konoha's immediate post-war recovery has reached a stable point and the village can consider leadership without abandoning urgent work.
+
+The handover must be shown as a real transition, not a private exchange in a cemetery or Tsunade simply announcing that she is yielding the seat.
+
+Working sequence:
+1. **Recovery threshold:** Establish in scenes that emergency triage, mass evacuation, urgent missing-person searches, and immediate infrastructure stabilization have ended. Long-term rebuilding and grief continue; the village does not need to be fully repaired.
+2. **Tsunade initiates the question:** She raises the future of the office with Minato only when she can explain why the emergency no longer requires her to remain in command. This is her considered decision, not pressure from Minato or the other Kage.
+3. **Village consultation:** Senior shinobi, the village elders, and relevant civilian leadership are heard. The story must show the village's concerns: Minato's long absence, his return as a living person, Tsunade's record during the emergency, and the need for continuity.
+4. **Minato's acceptance:** Minato is asked to accept the office and its present burdens. He does not assume the title because he once held it. He must decide whether he can serve the village as it exists now.
+5. **Formal confirmation:** The Fire Daimyō's confirmation/recognition is obtained as part of the transition, with the precise procedure dramatized clearly but without turning the chapter into a procedural lecture. Do not imply that the Five Kage can appoint Konoha's Hokage.
+6. **Public transfer:** Tsunade formally concludes her tenure and names/recognizes Minato as the next Hokage in front of the village's representatives and shinobi. The village sees the change. Minato takes responsibility after the confirmation, not before.
+7. **Aftermath:** Give Tsunade an active role after leaving office and show Minato's first consequential decision. The transfer does not erase the work Tsunade did or Minato's absence from Naruto's childhood.
+
+This is the intended Arc 2 ending direction, not permission to rush the transition into the first days after the war. The exact consultation scene and confirmation details remain subject to the manuscript's continuity review.
+
+## Open continuity item — Mifune
+
+The current Arc 2 manuscript does not establish Mifune's last confirmed location after the command network breaks. Chapter 8 therefore does not invent one or stage his arrival. The samurai officers have begun locating him. The Five Kage–Mifune meeting remains pending until his location, message route, travel method, and arrival time are established. His participation must be substantive, not a ceremonial appearance.
 
 ## Remaining checks before this arc is locked
 
