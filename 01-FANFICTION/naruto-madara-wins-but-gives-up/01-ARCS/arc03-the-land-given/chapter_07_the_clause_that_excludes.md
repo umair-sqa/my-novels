@@ -52,11 +52,21 @@ Naruto leaned against the basin. The stone was cold through his sleeve.
 
 Sasuke looked at him.
 
-"I can't."
+"Do you still want to become Hokage?"
 
-"Because of Clause Six."
+Sasuke's expression sharpened.
 
-"Because Madara wrote it."
+"I wanted to change Konoha. I thought the seat was the only way to do it."
+
+"That's not an answer."
+
+"I don't know if I still want it. I know I won't beg them for it."
+
+Naruto held his gaze.
+
+"And Clause Six?"
+
+"Madara wrote it. The villages signed it. I'll obey the restriction while it stands. That doesn't mean I accept the reason they wanted it."
 
 "Do you want the seat?"
 
@@ -194,7 +204,7 @@ Naruto straightened.
 
 Sasuke's face remained still.
 
-"I won't challenge Clause Six. I won't take a seat in Konoha. I won't build an army. I won't claim the land as my property."
+"I won't challenge Clause Six while it stands. I won't take a seat in Konoha. I won't build an army. I won't claim the land as my property."
 
 "And the residents?"
 
