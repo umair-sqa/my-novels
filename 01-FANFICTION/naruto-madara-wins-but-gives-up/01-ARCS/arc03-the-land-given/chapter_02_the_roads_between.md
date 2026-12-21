@@ -1,4 +1,4 @@
-# Chapter 2 — The Roads Between
+# Chapter 2: The Roads Between
 
 The second morning began with a map no one liked.
 
