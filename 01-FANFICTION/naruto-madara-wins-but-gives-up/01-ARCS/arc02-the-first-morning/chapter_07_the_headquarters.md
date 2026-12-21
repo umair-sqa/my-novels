@@ -234,7 +234,7 @@ The officer's expression tightened.
 
 Shikamaru glanced at Ino.
 
-The answer was not what either wanted.
+Shikamaru glanced at Ino. She pressed her lips together and looked away.
 
 Shikaku pushed himself upright. The medic immediately put a hand against his shoulder.
 
@@ -282,6 +282,6 @@ Outside, another section of the headquarters wall shifted. The search teams move
 
 The command post had survived in pieces.
 
-The command network had not.
+The command network was gone.
 
 They would have to rebuild both.
