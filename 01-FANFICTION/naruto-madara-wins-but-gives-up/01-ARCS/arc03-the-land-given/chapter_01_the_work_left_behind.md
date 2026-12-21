@@ -6,9 +6,25 @@ The first roof had split when the God Tree roots withdrew. The second had held t
 
 Konoha had enough places where damage was hidden beneath fresh plaster. This room did not need to pretend.
 
-Five chairs stood around the table.
+Five chairs stood around the table. A sixth seat had been placed a little apart, close enough to hear and far enough to make the distinction plain.
 
-Minato took the one marked for the Hokage. Gaara sat to his right, still enough that the guards outside might have mistaken him for a carved figure. Mei arrived with a folder under one arm and a travel cloak over her shoulders. Ōnoki complained about the stairs before anyone offered to help him. A came last, pushing the doors open with enough force to make the hinges complain.
+Naruto noticed it when he entered.
+
+"Subtle," he said.
+
+Minato glanced at the chair. "It was the only arrangement everyone agreed to."
+
+"Everyone?"
+
+"The five Kage."
+
+Naruto pulled the chair out and sat. "Then I suppose I should be grateful they agreed to let me in the room."
+
+"You are here because they agreed you should be."
+
+"That's a very different thing."
+
+Minato did not argue. He took the chair marked for the Hokage. Gaara sat to his right, still enough that the guards outside might have mistaken him for a carved figure. Mei arrived with a folder under one arm and a travel cloak over her shoulders. Ōnoki complained about the stairs before anyone offered to help him. A came last, pushing the doors open with enough force to make the hinges complain.
 
 "Your village still builds rooms with too many steps," he said.
 
@@ -18,7 +34,7 @@ A gave him a hard look. Then the corner of his mouth moved.
 
 "Good. You're awake."
 
-The doors closed. Their attendants remained outside. This was a meeting of the Five Kage. They had brought reports, but no one had brought a crowd to hide behind.
+The doors closed. Their attendants remained outside. This was a meeting of the Five Kage, with one envoy seated at the edge of their table. They had brought reports, but no one had brought a crowd to hide behind.
 
 Minato opened the first folder.
 
@@ -68,6 +84,46 @@ A frowned. "That won't give us a single total."
 
 "No. People do. And they need roads."
 
+Naruto leaned over the map. One of the black squares sat between two routes that had been marked open.
+
+"Who checked this settlement?"
+
+Gaara looked at the note beside it. "A Sand patrol passed within a day's walk. They did not enter. The road was unstable."
+
+"Then we don't know whether anyone there has food."
+
+"We know they sent a request."
+
+"How long ago?"
+
+"Three weeks."
+
+Naruto looked at Minato. "Can we send someone who isn't carrying a village banner?"
+
+A's brow lowered. "A messenger still belongs to a village."
+
+"Then send someone the settlement already knows. A trader. A medic. Someone who can get through without making the first thing they see a uniform."
+
+Mei considered it. "The Mist has coastal traders who know those routes."
+
+"Ask them," Naruto said. "Pay them. Don't order them."
+
+A gave a quiet snort. "You want to rebuild the world with merchants."
+
+"I want to find out whether people are alive before we decide what they need."
+
+Gaara moved the map closer.
+
+"That may work for some settlements. Others will refuse anyone connected to the villages."
+
+"Then ask who they will accept."
+
+Ōnoki shook his head. "You make it sound simple."
+
+"No. I make it sound like we haven't asked them yet."
+
+Minato let the silence settle. Naruto had not solved the problem. He had made the missing people harder to treat as marks on a map.
+
 Mei set her folder on the table. "The Mist can send timber and shipwrights to the coast. We need a guarantee that the materials won't be diverted to military construction."
 
 "Who gives that guarantee?" A asked.
@@ -109,6 +165,28 @@ Minato looked at the black squares.
 "Tomorrow," he said, "we start with the places no one has been able to reach."
 
 None of the others objected.
+
+Naruto remained seated after the Kage began gathering their papers.
+
+"That's one problem," he said.
+
+A glanced at him. "You sound disappointed."
+
+"We've been talking about it for half a day. We have one crew leaving tomorrow and a list of places no one can reach."
+
+"Would you prefer we promise ten crews?"
+
+"I'd prefer we know where the ten crews are supposed to go."
+
+Gaara rolled the map closed. "That is tomorrow's work."
+
+Naruto looked at the empty spaces on the table.
+
+"And the people who don't want us there?"
+
+"That," Gaara said, "will take longer."
+
+***
 
 Far from the repaired room, beneath a ridge where the roots had cracked the earth, something moved through the dark.
 
