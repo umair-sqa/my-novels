@@ -14,6 +14,10 @@ Naruto coughed and pulled his sleeve across his face.
 
 Sakura was already directing the wounded toward a stretch of open ground. Two shinobi carried a third between them. Another crawled with one arm dragging behind.
 
+Beyond them, the other Kage were getting to their feet. The roots had lowered them with the rest of the sleepers before withdrawing. Tsunade was already moving toward Sakura, sleeves rolled back as she checked the nearest patients. Gaara raised a wall of sand beneath a leaning slab, holding it clear of the people sheltering beside it. A barked orders to the shinobi gathering around him and sent them toward the trapped and injured. Mei directed a group away from a smoking root channel, while Ōnoki lifted a broken section of stone from the path so stretchers could pass.
+
+They had woken weak and disoriented. They were already working.
+
 Sasuke stood beside a fallen branch, his sword lowered but ready. His eyes moved across the wreckage.
 
 "That one's still moving."
@@ -264,10 +268,12 @@ Sasuke had been right.
 
 The war had ended. His father had not returned to life.
 
-Across the field, Hashirama raised another wooden brace. Tobirama marked a safe route through the broken ground. Hiruzen organized the wounded into groups.
+Across the field, Hashirama raised another wooden brace. Tobirama marked a safe route through the broken ground. Hiruzen organized the wounded into groups. Beyond them, Tsunade had taken charge of the medical line, while Gaara, A, Mei, and Ōnoki worked with the surviving shinobi to stabilize debris and open routes.
 
 Four Hokage had been unable to move while Madara fought.
 
-Now the world needed them to move faster than anyone else.
+They were not the only leaders on the field. The surviving Kage and shinobi were gathering around the rescue lines, each taking the work nearest to hand. Their reach ended at the battlefield and its surrounding ridges. Beyond that, distant villages and countries had no rescue force coming for them.
+
+Now the people who had woken here had to save whoever they could reach.
 
 And the morning had barely begun.
