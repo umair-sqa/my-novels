@@ -92,7 +92,15 @@ The red ring had slowed. The reflection was collapsing inward, drawn toward the 
 
 Madara's shoulders lowered.
 
-His chakra was returning to him in violent waves. The Ten-Tails stirred inside his body, but he kept its power contained. He did not reach for the beasts. He did not tear them free.
+His chakra returned in violent waves. The nine tailed beasts' chakra tore free of the Ten-Tails' seal and rose away from him. Their separate presences spread across the world, no longer bound into his body. The Ten-Tails' husk remained contained within him, hollowed of the beasts' gathered chakra.
+
+A golden presence rushed back into Naruto.
+
+Kurama.
+
+The Yang half Madara had taken returned to its other half. Naruto staggered as the familiar chakra filled him again.
+
+Madara's body weakened. He remained standing.
 
 He withdrew the technique.
 
@@ -122,9 +130,6 @@ Naruto turned toward Madara.
 
 The older man stood alone beneath the broken tree. The red eye on his forehead had closed. Blood ran from the corner of his mouth.
 
-The moon had returned to its pale light.
-
-A thin mark crossed its surface where the reflection had broken.
 The moon had returned to its pale light.
 
 A thin mark crossed its surface where the reflection had broken.
@@ -250,15 +255,21 @@ Naruto took a step.
 
 Sasuke caught his wrist.
 
-"Let him go."
+"Not now."
 
 Naruto looked at him.
 
 "He can't just leave."
 
-"He's already leaving."
+"Look behind you." Sasuke's voice was rough. "They'll die here if we chase him."
 
-The words stopped Naruto.
+Naruto looked toward the roots. The wounded were still falling from the branches. Sakura was calling for help.
+
+His hand remained clenched.
+
+"This isn't over," he said.
+
+"No," Sasuke answered. "It isn't."
 
 Sasuke released his wrist and turned toward the wounded.
 
@@ -268,9 +279,11 @@ Naruto looked once more toward the path Madara had taken.
 
 The older man had disappeared beyond the ridge.
 
+Five people could tell the world what had happened: Naruto, Sasuke, Sakura, Kakashi, and Obito. The rest had slept through the victory and the release. Their account would be the first record of Madara's choice, but it would not make every survivor believe them.
+
 The world had no answer for what came next.
 
-The Five Kage were among those waking beyond the ridge, and the villages would soon need them. The villages had lost their leaders, their armies, and their certainty. Families would search for the missing. Nations would argue over food, land, and responsibility. The people who had spent years inside a perfect dream would wake to a world that had continued without them.
+The Five Kage were among those waking beyond the ridge, and the villages would soon need them. Their leaders were alive, but the chain of command had been broken, the armies scattered, and the roads damaged by the roots. Families would search for the missing. Nations would argue over food, land, and responsibility. The people who had spent subjective years inside a perfect dream would wake to a world whose physical time had barely moved, but whose ground and infrastructure had been torn apart.
 
 Madara had ended the genjutsu.
 
@@ -295,7 +308,7 @@ He looked toward the sky.
 No one answered.
 
 The work had begun.
-Beyond the battlefield, the roots were collapsing across the plain. The people who had been suspended in the tree were returning to the ground. Some woke at once. Others remained unconscious and had to be carried clear.
+Beyond the battlefield, the roots were collapsing across the plain. The people who had been suspended in the tree were returning to the ground. Some woke at once. Others remained unconscious and had to be carried clear. The bodies had been held for hours while their dreams felt far longer; the first medics found depleted chakra, dehydration, and injuries from the falling roots, not years of physical aging.
 
 The first priority was shelter.
 
