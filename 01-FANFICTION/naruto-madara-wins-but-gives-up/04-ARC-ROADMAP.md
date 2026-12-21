@@ -1,36 +1,39 @@
-# Arc Roadmap — Concepts Only
+# Arc Roadmap
 
-**Status:** PROPOSAL. Arc names and sequence are planning scaffolding, not approved chapter assignments. No chapters exist in this project.
+**Status:** Arc 1 has a five-chapter first draft. Later movements remain concept-level planning; their chapter assignments are not approved.
 
 ## Movement I — The Dream Ends
 
-### Arc concept: The World That Woke
-Madara's victory is complete. The story establishes the scale of the Infinite Tsukuyomi and the private realities experienced by people trapped within it. Madara's passage through the dream gradually exposes the gap between a perfect illusion and a living world. He chooses to release it.
+### Arc 1: The World That Woke
+Madara's victory is complete. Sasuke's Susanoo protects Sasuke, Naruto, Sakura, Kakashi, and Obito. The rest of the world is caught in the Infinite Tsukuyomi. Madara wins the rematch, sees the dead and consuming world his technique has created, and voluntarily releases it.
 
-Core questions:
-- What does Madara encounter inside the dream that he cannot dismiss?
-- How does the release work without turning it into a combat defeat?
-- What does Madara say or do before he leaves, and what does he deliberately refuse to explain?
+Arc 1's five existing draft chapters establish the casting, the rematch, the cost of the dream, Madara's decision, and the first moments of the release. They require the continuity corrections listed in the AU Canon and Arc 1 README before they are treated as a clean draft.
 
-### Arc concept: The First Morning
-The world wakes into confusion, physical danger, grief, and broken infrastructure. Medical teams, families, villages, and smaller nations face the immediate work of recovery. Naruto and Sasuke respond differently to the same devastation.
+**Primary reason for the release:** Madara discovers that the dream is a fixed, non-growing world sustained by the God Tree's extraction of chakra. Consent is the moral argument; Sasuke's protection of Naruto is a character echo, not the sole cause.
 
-Core engines: triage, reunions, missing persons, accountability, the Nine Tails and other tailed beasts, and the first disputes over who has authority during the emergency.
+**Release rules:** Madara frees the tailed beasts' chakra, keeps the Ten-Tails' husk, survives weakened, and remains dangerous. Naruto and Sasuke do not finish the technique with a sealing attack. Black Zetsu does not stab or get absorbed.
+
+### Arc 2: The First Morning
+The world wakes into confusion, physical danger, grief, and broken infrastructure. Medical teams, families, villages, and smaller nations face the immediate work of recovery. The five witnesses know that Madara won and chose to release the world; public belief in their account is not guaranteed.
+
+Core engines: triage, reunions, missing persons, the state of the tailed beasts, the first response to Madara's departure, and the practical question of who has authority during the emergency.
+
+**Inherited sequence to preserve:** Obito survives the immediate battle, is healed by Naruto's Yang chakra, and later awakens a Rinnegan in his remaining eye. He uses it to revive a limited group of post-Ten-Tails casualties, then Minato, then Kushina at the cost of his own life. Minato returns as Fourth Hokage. Obito does not stand trial or receive a restorative sentence.
 
 ## Movement II — The New Balance
 
 ### Arc concept: Five Villages, One Envoy
-Minato leads Konoha as Hokage. Naruto takes up the joint envoy role for the five villages. The position is tested by competing national interests, distrust, and the need to coordinate reconstruction without creating a central world government by stealth.
+Minato resumes the Fourth Hokage's office after his revival. Naruto takes up the joint envoy role for the five villages. The position is tested by competing national interests, distrust, and the need to coordinate reconstruction without creating a central world government by stealth.
 
-Core engines: diplomatic missions, resource allocation, security guarantees, smaller nations demanding a voice, and Naruto learning that trust does not substitute for enforceable commitments.
+The exact legal source, term, accountability, funding, and authority of the envoy mandate must be defined before the story depends on binding orders.
 
 ### Arc concept: The Clause That Excludes
-Sasuke negotiates a small treaty territory. Clause Six bars him from any village seat. The clause is both protection against a return to old power structures and a source of resentment, humiliation, and strategic vulnerability.
+Sasuke holds a small treaty territory under Madara's terms. Clause Six bars him from holding a seat in any of the Five Great Villages. The condition is coercive: the signatories accept because refusal means Madara returns. Sasuke is keeper/trustee of the land, not automatically its king.
 
-Core engines: treaty interpretation, border definition, sovereignty, neutrality, mutual defence, and Sasuke's decision about what kind of home he is actually trying to build.
+Core engines: treaty interpretation, border definition, sovereignty, neutrality, mutual defence, and Sasuke's decision about what kind of home he is trying to build.
 
 ### Arc concept: A Home Without a Village
-Refugees, masterless shinobi, samurai, displaced families, and people rejected by the old clan and village systems begin settling the territory. Sasuke and his companions must turn an agreement on paper into a place where people can live.
+Refugees, masterless shinobi, samurai, displaced families, and people rejected by the old clan and village systems begin settling the territory. The land has a small guard and no army under the inherited Clause Seven decision. Sasuke and his companions must turn an agreement made under threat into a place where people can live.
 
 Core engines: water and food, housing, clinic, education, local security, contracts, representation, and the first public disputes.
 
@@ -40,10 +43,10 @@ Core engines: water and food, housing, clinic, education, local security, contra
 An investigation into stolen Sharingan and falsified records leads to an abandoned facility connected to Root's legacy. The discovery proves that the war's end did not end the systems that preyed on vulnerable people.
 
 ### Arc concept: The Recovery Mandate
-The five villages negotiate a lawful, consent-based mandate for cross-border recovery work. Naruto's envoy role, Sasuke's status, and the sovereignty of smaller nations collide over who may investigate, enter territory, and decide the status of recovered children.
+The five villages negotiate a lawful, consent-based mandate for cross-border recovery work. The mandate must be grounded in a specific request/commitment made before Obito's death, if the inherited outline's proposal is retained. Entry into another country requires that country's consent; recovered people receive neutral care pending a lawful status determination.
 
 ### Arc concept: Nine Names
-The nine children are recovered across multiple locations and must be treated as people with separate histories and needs. Their Sharingan make them targets for traffickers, political factions, and those who claim to speak for Uchiha inheritance.
+Nine naturally born children with Sharingan are recovered across multiple locations. Some also carry other kekkei genkai, including Kaguya and Yuki lines. Their individual identities, medical needs, wishes, and family histories must remain distinct.
 
 ### Arc concept: The Custody Question
 Competing claims are brought before a forum whose authority must be agreed in advance. The case tests whether the new territory can protect children without treating them as property of a clan, state, or benefactor.
@@ -51,7 +54,7 @@ Competing claims are brought before a forum whose authority must be agreed in ad
 ## Movement IV — A State Must Earn Its Name
 
 ### Arc concept: The Charter
-Residents debate the territory's permanent institutions. The possible constitutional monarchy, representative council, independent courts, and limits on the founder are proposals to be tested, not automatic outcomes.
+Residents debate the territory's permanent institutions. A constitutional monarchy, representative council, independent courts, and limits on the founder are inherited concepts to be tested and chosen, not automatic outcomes.
 
 ### Arc concept: Founding Day
 The settlement marks a civic beginning. Public celebration sits beside unresolved grievances, practical shortages, and the question of who is included in the word citizen.
@@ -65,7 +68,7 @@ A dispute over land, water, security, or foreign interference tests the charter 
 ## Movement V — The Shadow of the Man Who Left
 
 ### Arc concept: Madara's Empty Throne
-Madara's absence becomes a political force. Different groups invoke his victory and his withdrawal to justify competing futures. Rumours, relics, surviving loyalists, and the consequences of the dream bring his legacy back into the present.
+Madara's absence becomes a political force. Different groups invoke his victory and his withdrawal to justify competing futures. The world cannot assume he has lost the ability to repeat the Infinite Tsukuyomi. Rumours, relics, surviving loyalists, and the consequences of the dream bring his legacy back into the present.
 
 ### Arc concept: The Old War's Debts
 The new order confronts crimes and institutions that predate the Infinite Tsukuyomi: stolen eyes, Root operations, clan persecution, war profiteering, and the treatment of smaller nations. Reconciliation cannot be demanded before truth and restitution.
@@ -89,7 +92,7 @@ A future encounter with Madara is possible, but not required. If he returns, it 
 - The Infinite Tsukuyomi release is the premise's defining moral choice, not a fight-ending trick.
 - Do not let the political arcs become a sequence of meetings. Every arc needs personal stakes, opposition, irreversible decisions, and consequences.
 - Keep Naruto and Sasuke central through active choices and relationships.
-- Keep Minato's Hokage role meaningful; do not reduce him to a ceremonial name.
-- Madara may be absent for long stretches, but his actions and legacy must continue to affect the plot.
-- The children are not introduced before their rescue chronology and evidence support it.
-- Do not assign chapter numbers, chapter counts, or chapter titles at this stage.
+- Minato's return is a post-war revival with a cost, not an unexplained survival through the Nine-Tails attack.
+- Obito dies after the revival sequence; do not write a trial or restorative sentence.
+- Madara may be absent for long stretches, but his continuing power must remain a real political constraint.
+- Keep the nine children distinct; all nine have Sharingan, but their other bloodlines and histories differ.
