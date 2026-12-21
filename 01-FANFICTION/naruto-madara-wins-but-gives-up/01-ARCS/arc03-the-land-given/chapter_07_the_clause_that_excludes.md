@@ -78,7 +78,13 @@ Sasuke's expression sharpened.
 
 "Then they can think."
 
-Naruto shook his head.
+"They'll take your silence as an answer," Naruto said.
+
+"I just told you I don't know."
+
+"Then tell them that."
+
+Sasuke's eyes narrowed.
 
 "That's what you always say when you don't want to explain yourself."
 
@@ -116,7 +122,7 @@ Naruto did not interrupt.
 
 Sasuke looked down at the water.
 
-"I don't want a throne. I don't want people bowing because they think I can kill them. I don't want a village that exists to make my name larger."
+"I don't want a throne. I don't want people bowing because they think I can kill them. I wanted to change the village, and I thought I had to lead it to make that happen."
 
 "Then tell them that."
 
