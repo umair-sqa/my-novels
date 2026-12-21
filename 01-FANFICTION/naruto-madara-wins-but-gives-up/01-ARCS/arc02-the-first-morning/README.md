@@ -29,7 +29,8 @@ Obito's final acts are not a clean redemption. He revives a limited group of peo
 - Orochimaru releases all four Edo Tensei reanimations after their immediate recovery work. All four souls return to the Pure Land. Minato is later revived as living by Obito through Rinne Rebirth.
 - Naruto's Yang chakra heals Obito and awakens a new Rinnegan in Obito's remaining eye.
 - Obito revives a limited group of people killed after the Ten-Tails returned, including Neji, Shikaku, and Inoichi. People who died before that point remain dead. The draft does not state a total casualty figure.
-- Obito then revives Minato, followed by Kushina at Minato's request and with his consent. Obito dies after the final revival; his hair turns white and his body fails.
+- Obito then revives Minato, followed by Kushina at Minato's request and with his consent. Both targeted revivals occur at their graves in Konoha's cemetery. Minato rises from his grave, marks it with Flying Thunder God, and teleports to the battlefield using the kunai marker he planted during the recovery effort. When Kushina rises from her grave, Minato returns to Konoha, reaches her, and teleports her to the battlefield while holding her. Obito dies after the final revival; his hair turns white and his body fails.
+- After the first evacuation, Minato uses Flying Thunder God to bring Naruto and Kushina back to Konoha; other survivors travel with their returning teams.
 - Minato returns without Kurama's Yin half. Naruto retains the Yin half, and Madara's release has already returned the Yang half to Naruto.
 - Tsunade remains the sitting Hokage until Minato returns to life. She yields the office to him; Kakashi does not become Sixth Hokage.
 - Obito receives no trial or restorative sentence. His final acts do not erase the harm he caused or require survivors to forgive him.
