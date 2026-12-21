@@ -197,11 +197,7 @@ Madara could preserve the moment forever.
 He could also let the man wake and decide whether to keep holding it.
 
 
-Naruto's mouth opened.
-
-No answer came immediately.
-
-He looked at the cocoon again.
+A small movement caught Naruto's eye.
 
 A child's hand pressed against the inside of the white surface.
 
