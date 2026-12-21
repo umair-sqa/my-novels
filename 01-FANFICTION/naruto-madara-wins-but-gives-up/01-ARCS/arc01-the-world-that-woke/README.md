@@ -56,6 +56,8 @@ The release is not a defeat, a death, or a redemption. Madara frees the tailed b
 - Kept the immediate aftermath focused on rescue and uncertainty so Arc 2 retains the work of large-scale recovery.
 - Clarified that Madara's memories of his family and clan are memories, not a personal Infinite Tsukuyomi dream.
 
+- Edo Tensei reanimations are not caught by the Infinite Tsukuyomi. Minato remains awake; the later transition from his Edo Tensei state to Obito's revival must be explicitly reconciled before Arc 2 is drafted.
+
 ## Remaining Arc 1 checks
 
 - Verify exact physical duration and subjective duration before assigning a precise number of years to any sleeper.
