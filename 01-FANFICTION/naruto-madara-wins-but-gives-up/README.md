@@ -21,7 +21,9 @@ The world wakes to the consequences of a victory that has already happened. Naru
 - [03 — Core concepts and story engines](03-CORE-CONCEPTS.md)
 - [04 — Arc roadmap](04-ARC-ROADMAP.md)
 - [05 — Open decisions](05-OPEN-DECISIONS.md)
+- [06 — Dialogue and character-development review standard](06-DIALOGUE-AND-CHARACTER-REVIEW-STANDARD.md)
 - [Arc 1 — The World That Woke](01-ARCS/arc01-the-world-that-woke/README.md)
+- [Scene draft — Sasuke chooses the territory](SCENE-DRAFTS/sasuke-chooses-the-territory.md)
 
 ## Relationship to the earlier project
 
