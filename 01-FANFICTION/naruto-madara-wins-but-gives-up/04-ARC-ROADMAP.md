@@ -18,6 +18,8 @@ The world wakes into confusion, physical danger, grief, and broken infrastructur
 
 Core engines: triage, reunions, missing persons, the state of the tailed beasts, the first response to Madara's departure, and the practical question of who has authority during the emergency.
 
+The four Edo Tensei Hokage — Hashirama, Tobirama, Hiruzen, and Minato — were conscious during the battle but physically immobilized by the God Tree's roots, so they could not assist the five who fought Madara. Once the roots withdraw, they join the recovery effort. Give them distinct, practical roles: Hashirama helps contain the remaining root growth; Tobirama organizes rapid transport and coordination; Hiruzen helps direct evacuation and protect civilians; Minato helps move survivors and supplies. Treat these as planning directions, not locked chapter assignments. Their later Edo Tensei release must be reconciled, especially Minato's transition into Obito's living revival.
+
 **Inherited sequence to preserve:** Obito survives the immediate battle, is healed by Naruto's Yang chakra, and later awakens a Rinnegan in his remaining eye. He uses it to revive a limited group of post-Ten-Tails casualties, then Minato, then Kushina at the cost of his own life. Minato returns as Fourth Hokage. Obito does not stand trial or receive a restorative sentence.
 
 ## Movement II — The New Balance
