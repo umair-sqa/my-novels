@@ -28,7 +28,7 @@ Madara enters the conference uninvited. He tells the Kage that he has chosen a t
 
 The territory's eventual terms remain those in the AU Canon: permanent neutrality, internal self-government, no subordination to Konoha, no Hidden Village, a small guard and no army, and Sasuke as keeper rather than king. Clause Six bars Sasuke personally from holding a governing seat in any of the Five Great Villages. The residents' permanent constitutional form remains undecided.
 
-Separate interludes follow Black Zetsu beneath the northern ridge as it searches for the seal holding Kaguya. The conference participants do not know of the search. Black Zetsu remains Madara's creation and pursues this objective independently; it is not Kaguya's agent. The reader learns the objective gradually while the seal itself remains intact.
+Separate interludes follow Black Zetsu beneath the northern ridge as it searches for traces that may lead it to the seal holding Kaguya. The ridge is not the prison, and its location remains unknown. The conference participants do not know of the search. Black Zetsu remains Madara's creation and pursues this objective independently; it is not Kaguya's agent. The reader learns the objective gradually while Kaguya remains sealed.
 
 The current working manuscript has twenty chapters, but chapter count remains flexible. The arc establishes the transfer, the immediate keeper's duty, and the political limits. It does not resolve the territory's permanent constitutional form or move Sasuke's later personal decision to choose the land ahead of its proper placement after settlers arrive. Later residents and practical responsibilities give him a reason to choose the territory as his home.
 
