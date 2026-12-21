@@ -110,7 +110,7 @@ Obito looked at Naruto.
 
 Tsunade's eyes narrowed. "And where will they return?"
 
-"Where they died," Obito said. "I can reach them. I can't bring their bodies here."
+"In this first, wide use, they will return where they died," Obito said. "I can reach them across the war zone, but I can't gather them all here."
 
 The Raikage glanced toward the ruined command route. "Then the people at headquarters will wake there."
 
