@@ -183,6 +183,74 @@ The boy beside him had never grown older.
 The river had never changed.
 
 Madara returned to the battlefield.
+He found another dream before he returned.
+
+A narrow street in Konoha stretched beneath the evening lamps. A shopkeeper pulled down his shutters. Two children argued over a paper windmill. An old woman sat outside a house, listening to the sound of someone cooking inside.
+
+Madara knew the district.
+
+He had seen it through Zetsu's observations. The village had grown around the places where the old clans once stood. New buildings had covered old ground. The faces changed. The routines continued.
+
+A boy ran past the old woman.
+
+She caught the back of his shirt before he reached the road.
+
+"Where are you going?"
+
+"Home!"
+
+"Then why are you running away from it?"
+
+The boy laughed and twisted free.
+
+The scene moved on.
+
+Madara followed the street to a small shop. A man stood behind the counter, counting coins. A woman complained about the price of rice. Their argument ended when the man placed an extra bundle in her bag.
+
+There was no grand peace in the scene. No ceremony. No agreement signed by the great nations.
+
+Only people making room for one another because the day had to continue.
+
+Madara stood there longer than he intended.
+
+A different image pushed through.
+
+The same street, years earlier. A young Obito stumbled through the market with a bag of groceries held against his chest. He bumped into an older woman. The bag split. Vegetables rolled across the stones.
+
+People stopped to help.
+
+Obito laughed while trying to gather them. He apologized too many times. A shopkeeper waved away his coins.
+
+The memory belonged to Zetsu.
+
+Madara watched it disappear.
+
+He had created the thing that carried these fragments. He had sent it into the world to observe, to prepare, to ensure that his plan would survive every obstacle. It had returned with the lives of people he had considered pieces on a board.
+
+He had never asked what the pieces did when he was not looking.
+
+The dream changed again.
+
+He saw a battlefield covered in snow. A young shinobi lay beneath a tree, his hand resting on a cracked forehead protector. Another boy stood over him, unable to move.
+
+The scene was not a dream of victory. It was a memory the sleeper had carried into the illusion.
+
+The Infinite Tsukuyomi had not erased the mind that entered it. It had taken the shape of what the mind wanted and built a world around it. Old grief could remain beneath the surface. A person could receive what they had lost and still carry the knowledge of losing it.
+
+Madara touched the nearest root.
+
+The tree answered.
+
+He felt the sleeping minds in their thousands. Their dreams overlapped, but they did not become one. Each person held a separate life. Each life required the others to remain outside it.
+
+He withdrew his hand.
+
+The moon's reflection shone above the branches.
+
+For seventy years he had prepared for this moment. He had imagined the silence after war, the end of the cycle, the day no child would be sent to a battlefield because a village needed another weapon.
+
+He had never imagined the silence would contain so many separate voices.
+
 
 Naruto and Sasuke were still standing.
 
