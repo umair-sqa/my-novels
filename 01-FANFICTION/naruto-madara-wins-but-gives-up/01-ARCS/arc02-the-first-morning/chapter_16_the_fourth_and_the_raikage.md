@@ -1,6 +1,6 @@
 # Chapter 16 — The Fourth and the Raikage
 
-The Raikage arrived in Konoha with a small delegation after the eastern road had been cleared for regular travel.
+The Raikage arrived in Konoha with a small delegation after the eastern road had been cleared for regular travel. Gaara, Mei, and Ōnoki had reached the village by separate inspected routes over the preceding days.
 
 He did not come to inspect the village. He came because the Five Kage had agreed to meet with Tsunade and review the state of the alliance while the immediate rescue work moved into longer recovery.
 
@@ -66,7 +66,7 @@ A's expression changed at the name.
 
 "He's here."
 
-A glanced toward the door. Naruto stood in the corridor with Killer Bee's message folded in his hand. He had not intended to listen. He had stopped when he heard his father's voice.
+A glanced toward the door. Naruto stood in the corridor with a short message from a Cloud scout folded in his hand. It confirmed that Bee had been found beyond the northern ridge and was travelling toward Konoha once the route opened. Naruto had not intended to listen. He had stopped when he heard his father's voice.
 
 A noticed him.
 
