@@ -1,4 +1,4 @@
-# Chapter 17 — A Place to Begin
+# Chapter 17: A Place to Begin
 
 The conference room was almost empty when Naruto returned.
 
@@ -159,6 +159,20 @@ Sasuke watched them disappear into the house.
 He had no answer that could make a child safe.
 
 He continued toward the lights.
+
+At the edge of the settlement, the road widened beside an empty storehouse. Its doors had been removed. A broken bench leaned against the wall. Someone had swept the dirt from the threshold.
+
+Sasuke stopped there.
+
+A place to meet. A place to keep records. A place where someone could ask for help without climbing the ridge or walking to a village office.
+
+It was barely a room.
+
+It would have to do for now.
+
+He looked toward the houses. The people had not asked him to build a government. They had asked whether they could keep their farms, whether their children could learn, whether the road would hold, whether they could leave.
+
+He could begin with those questions.
 
 The territory had a border. It had a record. It had a keeper.
 
