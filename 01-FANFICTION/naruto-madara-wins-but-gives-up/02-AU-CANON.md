@@ -61,7 +61,7 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - **INHERITED AU DECISION:** Madara deliberately frees the tailed beasts' chakra. Kurama's Yang half, which Madara took before the casting, returns to Naruto.
 - Madara retains the Ten-Tails' husk/body within himself. The freed beasts are no longer held as the active, combined source of his Ten-Tails power. The husk remains a separate part of his condition.
 - The release weakens Madara, but it does not kill him, strip him of all power, or make him harmless. He survives and remains one of the world's most dangerous beings.
-- Madara voluntarily withdraws his control of the moon's reflection and the God Tree's network. The roots wither and the cocoons open as the technique collapses.
+- Madara voluntarily withdraws his control of the moon's reflection and the God Tree's network. The roots lower cocooned sleepers gently to the ground, open the cocoons, and release the sleepers before withdrawing as the technique collapses. The release itself does not drop or crush them; retreating roots can still damage infrastructure.
 - Naruto and Sasuke do not finish the release with the Rat seal, a Six Paths sealing attack, Indra's Arrow, or a strike against the moon. Those are superseded beats from an older version and do not belong in this project.
 - Madara's release is a choice, not an automatic side effect of extracting the beasts or dying.
 - **Continuing threat:** Madara retains enough power that the villages cannot rule out another Infinite Tsukuyomi. The threat is credible, but the story must not claim he can casually recast it without showing the limits and conditions. His current draft's line that one thought could restore the reflection is figurative menace, not a literal instant-trigger rule.
@@ -150,10 +150,10 @@ The following are reusable prior decisions, not automatic outcomes of Arc 1:
 
 - When Madara withdraws the Infinite Tsukuyomi, the God Tree roots lower cocooned sleepers gently to the ground and open/release them before withdrawing. They do not drop people from branches or crush them during release.
 - Sleepers may still be weak, disoriented, or injured from conditions that predate the release. Retreating roots can damage roads, buildings, bridges, and other infrastructure, creating hazards after people have been lowered safely.
-- The five Kage present in the battlefield area — Tsunade, Gaara, A, Mei, and Ōnoki — are released with the other sleepers and help with the immediate recovery. Surviving allied shinobi in the same area also organize search, rescue, medical-support, route-clearing, and evacuation work.
+- The five Kage present in the battlefield area — Tsunade, Gaara, the Fourth Raikage (A), Mei, and Ōnoki — are released with the other sleepers and help with the immediate recovery. Surviving allied shinobi in the same area also organize search, rescue, medical-support, route-clearing, and evacuation work.
 - This assistance is local to the battlefield and nearby ridges. No coordinated rescue force appears across the rest of the world. Distant villages, smaller nations, and settlements must recover with the people who wake there.
 
-## 13. Public knowledge and accountability
+## 14. Public knowledge and accountability
 
 - The people who directly witness Madara's decision and departure are Naruto, Sasuke, Sakura, Kakashi, and Obito. The other survivors remain cocooned until the roots lower and release them after the technique ends.
 - These witnesses can report that Madara won, chose to release the world, and walked away. The public account is not automatically accepted by every village, faction, or victim.
@@ -161,7 +161,7 @@ The following are reusable prior decisions, not automatic outcomes of Arc 1:
 - There is no immediate pursuit during the first rescue effort because the witnesses are exhausted, injured, and surrounded by mass casualties; this is not consent to Madara's departure. The Five Kage and survivors still have to decide how to respond to a living, dangerous Madara.
 - No amnesty is granted by the act of releasing the dream. Victims retain the right to condemn him, demand accountability, and reject his account of his own motives.
 
-## 14. Hard continuity prohibitions
+## 15. Hard continuity prohibitions
 
 1. Madara is not killed by Naruto and Sasuke.
 2. Naruto and Sasuke do not finish the Infinite Tsukuyomi with a sealing attack or Rat seal.
