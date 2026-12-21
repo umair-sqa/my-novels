@@ -116,33 +116,35 @@ Then Sakura stepped away.
 
 The Rinnegan opened.
 
-This was different from the first, wide revival. Obito was reaching for one soul and could anchor that person's return at a chosen point. He fixed the point beside Naruto.
+This was different from the first, wide revival. Obito was reaching for one soul and could anchor that person's return at a chosen point. He fixed the point at Minato's grave in Konoha.
 
-Obito placed one hand against the ground. His chakra moved outward, searching beyond the camp, beyond the broken ridge, beyond the place where the four Hokage had vanished.
+Obito placed one hand against the ground. His chakra moved outward, reaching beyond the camp and the broken ridge, all the way to the village.
 
-He found Minato.
+In Konoha's cemetery, the earth above Minato's grave shifted.
 
-The light gathered around the empty space beside Naruto.
+The stone cracked. Soil spilled over its edge. A hand broke through, followed by Minato's shoulder. He pushed himself out of the grave and dragged in his first living breath.
 
-A body formed beneath it.
+He was alive.
 
-Minato Namikaze drew a breath.
+Minato steadied himself against the headstone. Before leaving, he pressed two fingers to the stone and placed his Flying Thunder God formula on it. The mark would let him return here.
 
-Naruto caught him before he fell.
+Then he reached for the battlefield marker he had planted during the rescue. The kunai was still there, beside the medical shelter.
 
-For several seconds, Minato could not speak. His hand gripped Naruto's sleeve. His chest rose and fell. The reanimated body was gone. Warm skin rested beneath Naruto's fingers.
+Minato vanished from the cemetery.
 
-Sakura pressed two fingers to Minato's neck.
+He appeared beside the marked kunai at the battlefield camp.
+
+Naruto turned at the sound.
+
+For several seconds, neither spoke. Minato's chest rose and fell. His skin was warm. The reanimated body was gone.
+
+Sakura pressed two fingers to his neck.
 
 A pulse answered.
 
 "He's alive."
 
-Naruto looked at her.
-
-"Alive?"
-
-Sakura nodded.
+Naruto stared at him.
 
 Minato opened his eyes.
 
@@ -252,7 +254,7 @@ Obito looked at her. He knew what she was telling him.
 
 He turned his Rinnegan toward the ground.
 
-He fixed the return point beside Minato and Naruto, then reached for Kushina.
+Obito fixed the return point at Kushina's grave in Konoha.
 
 The chakra gathered again.
 
@@ -260,25 +262,65 @@ This time it came slowly. The air pressed against the shelter. The fires bent to
 
 "Wait."
 
-The light spread.
+Far away, in Konoha's cemetery, the earth above Kushina's grave split.
 
-A woman appeared beside Minato.
+The soil lifted. A red-haired hand reached through it. Kushina pushed herself out of the grave and dragged in a breath.
 
-Red hair fell across her shoulders. Her hands moved before her eyes fully opened. She drew in a breath and reached for the nearest person.
+At the battlefield, Obito's body began to fail.
+
+His hair lost its color, turning white from the roots outward. His skin cracked. The Rinnegan dimmed.
+
+Kakashi reached him.
+
+"Obito!"
+
+Obito's head turned toward the sky. His mouth moved, but no sound came.
+
+His body gave way.
+
+Kakashi caught him before he struck the ground.
+
+Sakura knelt beside them. She checked his pulse, then looked at Kakashi.
+
+There was nothing left to treat.
+
+Obito Uchiha died beneath the first pale light of morning.
+
+No one spoke for a long time.
+
+Minato looked toward the kunai marker beside the shelter. He touched two fingers to the formula on his wrist, then vanished.
+
+He reappeared in Konoha's cemetery, beside the grave he had marked moments after his own return. Kushina was on her knees beside her open grave, brushing soil from her clothes.
+
+She looked up.
 
 "Minato?"
 
-He caught her.
+He crossed the space between them.
 
 "Kushina."
 
-She stared at him. Her gaze moved over his face, his clothes, and the camp around them.
+She reached for him. He caught her hands, then drew her close.
 
-Then she saw Naruto.
+For a moment, neither spoke.
 
-The boy stood a few steps away.
+"Naruto," Minato said. "He's alive. He's waiting for us."
 
-Kushina's eyes widened.
+Kushina searched his face.
+
+"Our boy?"
+
+Minato nodded.
+
+He placed one hand against her shoulder and held her with the other. The battlefield marker was still active. With Kushina in his arms, he formed the sign.
+
+The cemetery disappeared.
+
+They appeared beside the marked kunai at the battlefield camp.
+
+Naruto turned at the sound.
+
+Kushina saw him.
 
 "Naruto?"
 
@@ -296,35 +338,7 @@ Naruto's arms rose slowly.
 
 He held on.
 
-Behind them, Obito's body began to fail.
-
-His hair lost its color, turning white from the roots outward. His skin cracked. The Rinnegan dimmed.
-
-Kakashi reached him.
-
-"Obito!"
-
-Obito looked toward the three figures holding each other.
-
-His mouth moved.
-
-"Good."
-
-His body gave way.
-
-Kakashi caught him before he struck the ground.
-
-Sakura knelt beside them. She checked his pulse, then looked at Kakashi.
-
-There was nothing left to treat.
-
-Obito Uchiha died beneath the first pale light of morning.
-
-No one spoke for a long time.
-
-Minato lowered Kushina's hand and approached. Naruto stayed beside her, one hand still gripping her sleeve.
-
-Minato knelt near Obito.
+Kakashi stood beside Obito's covered body. Minato looked toward him, then knelt near his former student.
 
 "You brought them home."
 
@@ -388,7 +402,7 @@ Tsunade studied him. "When the surviving command staff and village administratio
 
 ---
 
-The first evacuation was complete before the surviving senior shinobi and village administrators gathered. Tsunade stood before them with Minato at her side. She gave them the facts of his return, Obito's death, and the work still facing the village.
+After the first evacuation, the Konoha contingent returned to the village. Minato used the Flying Thunder God to bring Naruto and Kushina home; the other survivors travelled with the returning teams. The surviving senior shinobi and village administrators gathered in Konoha. Tsunade stood before them with Minato at her side. She gave them the facts of his return, Obito's death, and the work still facing the village.
 
 Then she spoke plainly.
 
