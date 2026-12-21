@@ -2,23 +2,21 @@
 
 *16 May, year nineteen. The last minutes, the flower and the fall.*
 
-Sasuke had given it everything but the small one.
+Sasuke had given it everything but the roads and the small one.
 
-He felt the rest go. All of it, down the thread, through Naruto, into the old thing that could not let go. Itachi's black fire. Madara's purple. The storm. And last, the roads.
+He felt the rest go. All of it, down the thread, through Naruto, into the old thing that could not let go. Itachi's black fire. Madara's purple. The storm.
 
-The gray cold gift in his left eye that had opened roads to thirty worlds and built every arch in every Gate Hall on the land. He poured that in too, and felt it go out of the eye like water out of a cracked basin, and the rings in the eye went still.
+The roads he had tried to give too. The gray cold gift in his left eye that had opened roads to thirty worlds and built every arch in every Gate Hall on the land. Naruto had shut his hand on the thread and sent it back, and it sat in the eye now, scorched and aching, the rings turning very slowly, like a wheel after the cart has stopped.
 
-Then dark.
+It would open nothing for days. But it was there.
 
-Then his left eye was only an eye. Gray. Plain. Dark. It saw the burnt white petal under his feet and the black sky and the blinding thing in the center of the flower, and nothing else: roads, folds and rings were gone.
-
-His right eye he kept.
+His right eye he kept, what was left of it.
 
 The black fire was gone. The pattern was gone too, Itachi's pattern, the Mangekyō that had come to him on the day his brother died. That had gone down the thread with the rest.
 
 But under it there was something older. Something small. Three tomoe, red, turning slowly. The eye a boy of twelve had woken on a bridge in the mist with a needle in his neck, defending a friend.
 
-He kept that one. It was all he had left. It was enough to see by.
+He kept that one. With the rings beside it, it was enough to see by.
 
 His daughter on the doorstep, asking for his eyes.
 
@@ -26,7 +24,7 @@ He was keeping it.
 
 ---
 
-The old man was burning, and the fuel was everything. It stood in the center of the flower with its knuckled hand locked on Naruto's wrist, and it was white from head to foot, so bright that even Sasuke's one red eye could barely look at it.
+The old man was burning, and the fuel was everything. It stood in the center of the flower with its knuckled hand locked on Naruto's wrist, and it was white from head to foot, so bright that even Sasuke's eyes could barely look at it.
 
 It shook. It had been shaking for a minute and the shaking had grown until the whole flower shook with it, the white petals rippling, the burnt edges crumbling away into the black.
 
@@ -164,7 +162,9 @@ He saw the sun go past. The Earth. The crater, far below, gray and broken, with 
 
 Then faster.
 
-The crater floor came up. Three miles of fall on the moon was a long time and it was not long enough. Naruto's fox air was going thin round them. Sasuke had no Susanoo, no Kamui, no lightning. He had one red eye and a man with a burned arm and nothing else at all.
+The crater floor came up. Three miles of fall on the moon was a long time and it was not long enough. Naruto's fox air was going thin round them. Sasuke had no Susanoo, no Kamui, no lightning.
+
+The rings in his left eye were burned empty and would open no road for days. He had a red eye, a burned-out eye full of roads, and a man with a burned arm, and nothing else at all.
 
 He thought of his daughter on the step.
 

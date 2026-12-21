@@ -160,7 +160,7 @@ She read it standing in the sun with the washing flapping behind her. She read i
 
 They sat under the plum tree, the four of them, on a blanket. The plums were small and hard and green, a month from ripe. The younger girl sat against Natsu's arm and asked him whether there were plum trees on the moon, and he said no, there were not, and she said that was stupid, and he agreed.
 
-Sae poured the tea. She did not ask about the number. She asked about the moon, and the air, and whether it was true about Naruto's arm, and whether the Uchiha boy had really lost his eye, and Natsu told her what he could.
+Sae poured the tea. She did not ask about the number. She asked about the moon, and the air, and whether it was true about Naruto's arm, and whether it was true the Uchiha boy's eyes had burned, and Natsu told her what he could.
 
 When he left again for the arch, at the gate, she put her hand on his sleeve.
 

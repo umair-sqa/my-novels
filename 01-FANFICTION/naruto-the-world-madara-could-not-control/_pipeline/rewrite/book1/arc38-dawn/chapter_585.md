@@ -204,7 +204,7 @@ Naruto laughed. It hurt his arm. He laughed anyway, and Sasuke beside him did no
 
 "The whole land? It's big now."
 
-"I know how big it is." Sasuke got up off the rail. He stood there a moment with the light on one side of his face, the dark eye on the other, and his hand open at his side. "I'll start tomorrow. At the border stone. That's where anyone who comes into it starts."
+"I know how big it is." Sasuke got up off the rail. He stood there a moment with the light on one side of his face, the scorched rings of his left eye on the other, and his hand open at his side. "I'll start tomorrow. At the border stone. That's where anyone who comes into it starts."
 
 He went down the spiral without saying goodbye.
 

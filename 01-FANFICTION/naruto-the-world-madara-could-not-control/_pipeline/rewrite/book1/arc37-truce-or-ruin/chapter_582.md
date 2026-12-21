@@ -115,9 +115,15 @@ And after the black fire, purple. The Susanoo. The armor itself. Naruto felt Sas
 
 And after the purple, lightning. What was left of the Storm Crown.
 
-And after the lightning, something cold and gray and enormous. The road. The pewter eye's road, the roads between worlds, the gates. Sasuke was pouring that in too.
+And after the lightning, something cold and gray and enormous began to come down the thread. The road. The pewter eye's road, the roads between worlds, the gates. Sasuke was tipping that in too.
 
-*He's giving it everything,* said Kurama quietly. *Everything he has. His eyes.*
+Naruto closed his hand on the thread.
+
+He did it without thinking, as you catch a cup before it falls. The gray cold thing stopped halfway, shivering, and went back.
+
+*Keep that one,* he thought at Sasuke, as hard as he could. *Somebody has to open the door home.*
+
+*He'd have given it,* said Kurama quietly. *Every last thing he has. His eyes too.*
 
 Naruto turned his head.
 

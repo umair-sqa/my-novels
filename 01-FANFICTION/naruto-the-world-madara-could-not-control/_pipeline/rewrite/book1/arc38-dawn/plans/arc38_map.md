@@ -2,7 +2,7 @@
 
 From WAR-BATTLE-MAP.md, Arc 38: the release, each summoned at a moment of their own; the dead counted; the truce signed; the last chapter at the border stone at dawn with the count of the living. Okabe died in October, so Natsu reads it.
 
-Carried in (Arc 37): the Harvester is gone (16 May); the moon's air is back (584). Sasuke kept only the three-tomoe right eye; the arches hold, no new gates. Naruto's right arm is burned black and will scar. The forty, the Tide and the Lantern went to the dead world on 15 May through the Gate Hall ring's road. Jigen lives and remembers nothing. Twelve summoned remain: Hashirama, Tobirama, Hiruzen, Itachi, Nagato, Konan, Zabuza, Haku, Rasa, the Second Mizukage, the Third Raikage, Jiraiya (legs gone).
+Carried in (Arc 37): the Harvester is gone (16 May); the moon's air is back (584). Sasuke gave up the Mangekyō, Susanoo and Storm Crown but kept the Rinnegan and roads (Umair, 21 Dec); his right eye is a basic three-tomoe; the rings are scorched and heal over weeks. Naruto's right arm is burned black and will scar. The forty, the Tide and the Lantern went to the dead world on 15 May through the Gate Hall ring's road. Jigen lives and remembers nothing. Twelve summoned remain: Hashirama, Tobirama, Hiruzen, Itachi, Nagato, Konan, Zabuza, Haku, Rasa, the Second Mizukage, the Third Raikage, Jiraiya (legs gone).
 
 Defaults used here (Umair's to change):
 - The Harvester drank from the binding too: the summoned have about a month before it lets go of them by itself. Each picks the moment.

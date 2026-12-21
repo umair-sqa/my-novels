@@ -20,7 +20,7 @@ The Gate Hall was full by noon.
 
 It was the great round hall at the heart of Kōgetsu, with twenty-six arches set into its wall in a ring, each one a tall circle of gray seal-stone, each one a road to somewhere. Most of them were lit now, a low steady glow.
 
-Since the sixteenth, since Sasuke gave the roads away, nobody could open a new one. But the old ones held. The arches to the nations. The outposts. The stations' arch, patched. The far worlds.
+Since the sixteenth the rings in Sasuke's left eye had been healing, slowly, and he had opened nothing new. The old arches held. The arches to the nations. The outposts. The stations' arch, patched. The far worlds.
 
 The dead world's arch was the last in the ring. It had been dark since the fifteenth of May.
 

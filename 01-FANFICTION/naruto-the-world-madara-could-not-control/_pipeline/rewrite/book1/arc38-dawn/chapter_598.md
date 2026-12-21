@@ -64,7 +64,7 @@ Naruto had his arm in its sling, and under his good arm, held against his side, 
 
 Sasuke walked a pace off from the rest, hands in his pockets. In the lantern light his face was two faces. On one side, the eye that was red, three tomoe turning slowly.
 
-On the other side, the eye that was dark and plain and human, which had been something else for most of his life and now was not.
+On the other side, the ringed eye, pewter and quiet, its rim still scorched from the trunk, that had opened every road in the Gate Hall and would open more.
 
 His daughter held his hand. She was looking round at the crowd and the lanterns and the tree with great interest, and talking to him the whole way in a low steady voice, and he was listening.
 
@@ -178,7 +178,7 @@ Naruto grinned.
 
 Sasuke's mouth eased, barely. On another man it might have been a smile.
 
-Then he drew his hands from his pockets, and turned round, and faced east with the rest of them, and stood there next to Naruto, shoulder to shoulder, the one-armed man and the one with a single red eye, the two who had stayed.
+Then he drew his hands from his pockets, and turned round, and faced east with the rest of them, and stood there next to Naruto, shoulder to shoulder, the man with one arm and the man with the scorched eye, the two who had stayed.
 
 ---
 

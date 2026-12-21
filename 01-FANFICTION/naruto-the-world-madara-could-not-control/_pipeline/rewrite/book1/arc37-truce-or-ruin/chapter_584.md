@@ -124,21 +124,21 @@ Then she turned to Sasuke.
 
 He had not said a word since she came. He sat against the rock, Naruto across his knees, and his own arms round him, holding him up, and he had watched her work for an hour without moving.
 
-His left eye was dark.
+His left eye was still ringed.
 
-Plain dark. A human eye. The pewter was gone, and the rings, and whatever had moved in it for nineteen years. It was the eye she had first seen in the Academy at six, before any of it. Before the clan. Before the roads.
+The pewter was there, and the rings, but scorched dull at the rim, a pot left too long on the fire. Whatever had moved in it for nineteen years had gone very quiet.
 
-His right eye was red. Three tomoe, turning slowly.
+His right eye was red. Three tomoe, turning slowly. Only three. Itachi's pattern was gone from it, and the black fire, and the room.
 
-Sakura's gaze stayed on the dark eye a long while.
+Sakura's gaze stayed on the red eye a long while.
 
 "You gave it," she said.
 
 "Yes."
 
-"The roads. The gates. All of it."
+"Itachi's fire. The armor. The storm."
 
-"The arches will hold," said Sasuke. "Those are built. Nobody's opening any new ones." His voice was very hoarse. He looked down at the sleeping face in his lap. "I kept one."
+"I tried to give the roads too." His voice was very hoarse. He looked down at the sleeping face in his lap. "He wouldn't let me. He grabbed the thread and sent them back. Said somebody had to open the door home."
 
 "I can see that."
 
@@ -146,7 +146,7 @@ Sakura's gaze stayed on the dark eye a long while.
 
 Sakura put her hand on his knee.
 
-"One's enough," she said. "She'll count it."
+"Two's better," she said. "She'll count them."
 
 Sasuke said nothing. But he put his free hand down over hers on his knee, and held it there.
 
@@ -186,7 +186,7 @@ Naruto woke at what would have been dawn.
 
 Sakura felt him move under her hand and was awake at once. He opened his eyes. Blue. Clear. He looked up at the ceiling of the gallery for a while, blinking. Then he turned his head on Sasuke's knee and found Sasuke above him.
 
-At the dark left eye.
+At the scorched rings in his left eye.
 
 His gaze rested there a long while.
 
@@ -218,7 +218,7 @@ Sakura had known him since she was six. She had heard him laugh perhaps three ti
 
 This was not that.
 
-He threw his head back against the rock of the gallery wall, with Naruto's head in his lap and his one red eye and his one dark one both shut, and he laughed out loud. It went on and on. It shook him.
+He threw his head back against the rock of the gallery wall, with Naruto's head in his lap and the red eye and the ringed one both shut, and he laughed out loud. It went on and on. It shook him.
 
 It rang off the stone of the empty post and out through the green skin, where no sound could go, and Kakashi woke with a start by the old chair, and Hashirama opened his cracked eyes and turned his head and smiled.
 

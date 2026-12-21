@@ -154,7 +154,7 @@ Hashirama sat back against the gallery wall in his bare gray feet, with his brok
 
 Sasuke looked up.
 
-"You did a good thing. With your eyes. With the roads. Giving them. He'd have been proud of you." Hashirama smiled. "He'd have hidden it. He'd have said you were a fool and you'd thrown away the best eyes in the clan's history on a tree. But he'd have been proud."
+"You did a good thing. With your brother's fire. Giving it. He'd have been proud of you." Hashirama smiled. "He'd have hidden it. He'd have said you were a fool to throw Itachi's eyes at a tree, and a worse fool to try the roads after them. But he'd have been proud."
 
 Sasuke's jaw worked. His right eye burned, the red one, the three tomoe turning in it without his asking.
 
