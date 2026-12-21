@@ -160,8 +160,6 @@ Tsunade read it and placed it beside the other reports.
 
 Outside, the camp continued to work.
 
-The alliance had survived the war.
-
-Its command had not survived intact.
+The alliance had survived the war with its command structure in pieces.
 
 They would have to decide what it meant to stand together when there was no battlefield left to hold them in one place.
