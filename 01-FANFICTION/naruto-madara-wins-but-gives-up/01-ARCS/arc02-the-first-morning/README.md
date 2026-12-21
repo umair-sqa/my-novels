@@ -69,37 +69,20 @@ These are planning beats, not a requirement that every item become exactly one c
 
 ## Hokage transition — planned for the end of Arc 2
 
-Minato's return to life does not itself return him to office. Tsunade remains Hokage while the emergency continues. The transfer is a later story event, after Konoha's immediate post-war recovery has reached a stable point and the village can consider leadership without abandoning urgent work.
+Minato's return to life does not itself return him to office. Tsunade remains Hokage throughout the post-war emergency and recovery. The eventual succession is not an emergency measure, crisis response, or temporary expedient. It is a separate, deliberate leadership decision made after the war's immediate aftermath has passed and Konoha is functioning well enough to consider its future without crisis pressure.
 
 The handover must be shown as a real transition, not a private exchange in a cemetery or Tsunade simply announcing that she is yielding the seat.
 
 Working sequence:
-1. **Recovery threshold:** Establish in scenes that emergency triage, mass evacuation, urgent missing-person searches, and immediate infrastructure stabilization have ended. Long-term rebuilding and grief continue; the village does not need to be fully repaired.
-2. **Tsunade initiates the question:** She raises the future of the office with Minato only when she can explain why the emergency no longer requires her to remain in command. This is her considered decision, not pressure from Minato or the other Kage.
+1. **Recovery threshold:** Establish that the immediate post-war emergency has ended and Konoha has moved into ordinary recovery and rebuilding. The village does not need to be fully repaired, and grief does not end, but the succession must not be driven by crisis, urgency, or a need to fill a temporary command gap.
+2. **Tsunade initiates the question:** At a time of her choosing, Tsunade decides whether she wishes to continue serving as Hokage. She raises the question because of her own considered judgment about Konoha's future and her own tenure, not because Minato has returned, because the village is in crisis, or because another leader pressures her.
 3. **Village consultation:** Senior shinobi, the village elders, and relevant civilian leadership are heard. The story must show the village's concerns: Minato's long absence, his return as a living person, Tsunade's record during the emergency, and the need for continuity.
-4. **Minato's acceptance:** Minato is asked to accept the office and its present burdens. He does not assume the title because he once held it. He must decide whether he can serve the village as it exists now.
+4. **Minato's acceptance:** Minato is considered as a successor and must freely decide whether to accept the responsibility. His previous tenure gives him history with the office, not an automatic claim to it. He must decide whether he can serve the village as it exists now.
 5. **Formal confirmation:** The Fire Daimyō's confirmation/recognition is obtained as part of the transition, with the precise procedure dramatized clearly but without turning the chapter into a procedural lecture. Do not imply that the Five Kage can appoint Konoha's Hokage.
-6. **Public transfer:** Tsunade formally concludes her tenure and names/recognizes Minato as the next Hokage in front of the village's representatives and shinobi. The village sees the change. Minato takes responsibility after the confirmation, not before.
+6. **Public transfer:** Once the village's decision and any required formal recognition are complete, Tsunade formally concludes her tenure and publicly recognizes Minato as the next Hokage before the village. The transition is planned, orderly, and witnessed. It is not an emergency appointment or an automatic restoration of his old title.
 7. **Aftermath:** Give Tsunade an active role after leaving office and show Minato's first consequential decision. The transfer does not erase the work Tsunade did or Minato's absence from Naruto's childhood.
 
-This is the intended Arc 2 ending direction, not permission to rush the transition into the first days after the war. The exact consultation scene and confirmation details remain subject to the manuscript's continuity review.
-
-## Hokage transition — planned for the end of Arc 2
-
-Minato's return to life does not itself return him to office. Tsunade remains Hokage while the emergency continues. The transfer is a later story event, after Konoha's immediate post-war recovery has reached a stable point and the village can consider leadership without abandoning urgent work.
-
-The handover must be shown as a real transition, not a private exchange in a cemetery or Tsunade simply announcing that she is yielding the seat.
-
-Working sequence:
-1. Establish that emergency triage, mass evacuation, urgent missing-person searches, and immediate infrastructure stabilization have ended. Long-term rebuilding and grief continue; the village need not be fully repaired.
-2. Tsunade raises the future of the office as her considered decision, not under pressure from Minato or the other Kage.
-3. Senior shinobi, village elders, and relevant civilian leadership are heard. Their concerns include Minato's long absence, his return as a living person, Tsunade's wartime and recovery leadership, and continuity of command.
-4. Minato is asked to accept the office and its present burdens. He does not assume the title merely because he once held it.
-5. Obtain the Fire Daimyō's confirmation/recognition as part of the transition. The Five Kage do not appoint Konoha's Hokage.
-6. Tsunade formally concludes her tenure and publicly recognizes Minato as the next Hokage before the village's representatives and shinobi. Minato takes responsibility after confirmation, not before.
-7. Show Tsunade's continuing role after leaving office and Minato's first consequential decision. The transfer does not erase Tsunade's work or Minato's absence from Naruto's childhood.
-
-This transition belongs near the end of Arc 2, after the recovery phase, not in the first days after the war. The precise consultation and confirmation scenes still need to be drafted.
+This is the intended late-Arc-2 direction, not permission to rush the transition into the first days after the war. The handover should feel like a considered change of leadership in a functioning village, not a response to an emergency. The exact consultation scene and confirmation details remain subject to the manuscript's continuity review.
 
 ## Open continuity item — Mifune
 
