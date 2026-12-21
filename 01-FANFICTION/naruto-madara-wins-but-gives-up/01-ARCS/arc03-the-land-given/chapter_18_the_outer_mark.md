@@ -14,7 +14,7 @@ The root twitched.
 
 It withdrew its hand.
 
-The God Tree's network had been released, but its remnants remained in the earth. They had cracked the ridge and disturbed the old seal. The creature could use the damage to find the buried lines, but it could not let the roots carry its presence back toward the surface.
+The God Tree's network had been released, but its remnants remained in the earth. They had cracked the ridge and disturbed the old markers. The creature could use the damage to find the buried lines, but it could not let the roots carry its presence back toward the surface.
 
 It moved deeper into the cleft.
 
@@ -24,7 +24,7 @@ Black Zetsu cleared each one and traced the direction.
 
 The pattern did not point toward the chamber where it had first felt the pulse. It continued beyond it, toward the eastern face of the ridge.
 
-The seal extended farther than the creature had expected.
+The pattern of markers extended farther than the creature had expected.
 
 It pressed its palm against the next exposed mark.
 
@@ -36,7 +36,7 @@ The mark dimmed.
 
 Black Zetsu waited.
 
-It had tried to force the first barrier. The answer had been resistance. The seal had not weakened. It had closed around the pressure and pushed it back.
+It had tried to force the first mark. The answer had been resistance. The old work had not weakened. The pressure had been turned aside.
 
 Force would make the work harder.
 
@@ -46,13 +46,13 @@ The creature moved to the eastern cleft and found a narrow opening behind a fall
 
 Black Zetsu stopped at the threshold.
 
-The presence beyond the seal remained distant. No voice reached it. No command came. The creature had no need of either.
+The actual seal remained beyond its reach. The creature did not yet know where the prison lay. No voice reached it. No command came. It had no need of either.
 
 It had been made by Madara. Its purpose had once been tied to his ambition. That purpose had ended when he abandoned the Infinite Tsukuyomi.
 
 The creature had chosen another.
 
-It slipped through the opening and continued downward.
+It slipped through the opening and continued downward, following a trace that led away from the ridge.
 
 ***
 
