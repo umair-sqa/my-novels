@@ -244,7 +244,7 @@ He could also let the man wake and decide whether to keep holding it.
 
 The old Uchiha district returned to him. The red crest above the gate. The narrow streets. The houses that had once held the clan.
 
-He remembered his brother's voice, his parents waiting at the door, the clan gathered for an ordinary evening. The memories did not change. He could preserve them in the same way he had preserved every other dream: hold the moment and deny what followed.
+He remembered his brother's voice, his parents waiting at the door, the clan gathered for an ordinary evening. The memories did not change. He could imagine the same stillness he had imposed on everyone else: hold the moment and deny what followed.
 
 He had spent his life refusing to accept that a memory was all he had left.
 
@@ -252,11 +252,11 @@ He remembered the village gates. Hashirama had stood behind him, calling his nam
 
 He had carried that decision into every year that followed.
 
-Now the dream offered him another ending. Hashirama stood by the river. The village rose behind him. The clans lived without fear. The two boys could grow old without learning the names of the dead.
+He could imagine another ending. Hashirama stood by the river. The village rose behind him. The clans lived without fear. The two boys could grow old without learning the names of the dead.
 
-Madara had looked at that dream.
+Madara had spent his life imagining such an ending.
 
-He had left it too.
+He had never found a way to make it real.
 
 He returned his attention to the clearing.
 
