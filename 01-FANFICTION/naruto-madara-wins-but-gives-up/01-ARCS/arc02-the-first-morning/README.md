@@ -1,14 +1,14 @@
 # Arc 02 — The First Morning
 
-**Status:** Five existing chapters are first-draft material; the expanded arc structure below is a planning outline, not locked chapter prose.  
+**Status:** Ten chapters exist as working drafts; none is locked final. The expanded arc structure below remains a planning outline, not locked chapter prose.  
 **Planned scope:** Immediate battlefield recovery, cross-front communication, the Five Kage and Mifune's strategic discussion, evacuation planning, travel, and the eventual reunion in Konoha.  
 **Chapter count:** To be determined by scene needs. More chapters are expected; do not compress the recovery to preserve the original five-chapter count.
 
 ## Arc purpose
 
-The end of the Infinite Tsukuyomi ends the fighting, not the emergency. The first morning begins with mass casualties, damaged roads and settlements, separated families, depleted medical supplies, and allied forces scattered across multiple fronts. The battlefield group cannot instantly coordinate the whole world. Information, people, and supplies must move by established routes and take realistic time.
+The end of the Infinite Tsukuyomi ends the fighting, not the emergency. The opening morning begins with mass casualties, damaged roads and settlements, separated families, depleted medical supplies, and allied forces scattered across multiple fronts. It is the starting point of the chronology, not a time limit for the arc. The battlefield group cannot instantly coordinate the whole world. Information, people, and supplies must move by established routes and take realistic time.
 
-The arc must show the transition from battlefield survival to organized recovery. It must not jump from Obito's death to a convenient return to Konoha, nor treat the Five Great Villages as if they have already received reliable reports from every front.
+The arc must show the transition from battlefield survival to organized recovery. Time should move naturally: scenes may take place later that afternoon, that evening, overnight, on following days, or after longer intervals when travel and recovery require them. Do not repeatedly reset the story to another morning just to move to the next chapter, and do not compress events merely to keep the timeline short. It must not jump from Obito's death to a convenient return to Konoha, nor treat the Five Great Villages as if they have already received reliable reports from every front.
 
 ## Expanded chapter structure — planning only
 
@@ -21,12 +21,12 @@ The following sequence is a working structure. Chapter boundaries and titles can
 5. **The Fourth Hokage** — Existing draft requiring revision. Obito revives Minato and Kushina at their graves in Konoha and dies at the battlefield. Remove the premature arrival of returning survivors in Konoha and the premature Tsunade meeting. End with Minato and Kushina still in the cemetery, Naruto still at the battlefield, and both sides facing the distance between them.
 6. **The Names on the Board** — Drafted. The camp responds to Obito's death and begins a verified accounting of the living, injured, missing, and confirmed dead. Route status is recorded by actual capacity, not vague labels.
 7. **The Headquarters** — Drafted. A messenger confirms Shikaku and Inoichi are alive at the ruined headquarters. Shikamaru and Ino travel there by an inspected foot-only service path with a medic and escort. Mifune's last confirmed location remains unknown; the samurai officers are searching for him.
-8. **The Call to the Commanders** — Drafted. The five Kage begin a limited strategic discussion based only on reports they have received. They establish provisional communication and recovery priorities, but defer decisions requiring Mifune until his location is confirmed and he can participate. Do not treat this as the completed Five Kage–Mifune council.
+8. **The Call to the Commanders** — Drafted. The five Kage begin a limited strategic discussion on the following day, based only on reports they have received. They establish provisional communication and recovery priorities, but defer decisions requiring Mifune until his location is confirmed and he can participate. Do not treat this as the completed Five Kage–Mifune council.
 9. **The Fronts That Woke Alone** — Use reports or arriving representatives to show the different conditions of the other fronts and smaller allied nations. Do not make the battlefield Kage magically know distant conditions. Decide what immediate assistance can actually be dispatched and what must be handled locally.
 10. **Routes, Carriers, and the Wounded** — Drafted in part in Chapter 10. The eastern approaches are tested separately for foot messengers and stretcher teams. The northern road is gone, the first service path is foot-only, and the second crossing can carry stretcher teams under restrictions. No cart route is confirmed. Continue route assessment for the longer journey toward Konoha.
 11. **The First Departures** — Groups leave in stages according to medical priority, route capacity, and destination. Some remain to stabilize the battlefield and nearby settlements. Keep Naruto and the central cast's locations explicit.
 12. **The Road to Konoha** — Follow an actual journey rather than skipping it. Show the condition of the road, the people encountered, delays, medical decisions, messages, and what the travellers learn as they approach the village. Do not move Minato or Kushina until their physical condition and transport are established.
-13. **The Village Receives Its Dead and Its Living** — Partly drafted in Chapter 9. A Konoha patrol, not a returning battlefield party, discovers Minato and Kushina at the cemetery. They are taken to the hospital and examined. A report is prepared for the battlefield command, but it is not assumed to arrive before a safe message route is established. Tsunade remains Hokage and directs the emergency response.
+13. **The Village Receives Its Dead and Its Living** — Partly drafted in Chapter 9. A Konoha patrol, not a returning battlefield party, discovers Minato and Kushina at the cemetery on the same second-day morning as the camp's next strategic discussion. They are taken to the hospital and examined. A report is prepared for the battlefield command, but it is not assumed to arrive before a safe message route is established. Tsunade remains Hokage and directs the emergency response.
 14. **The Reunion** — Naruto's reunion with Minato and Kushina occurs only when their journeys and locations converge. Give the reunion room for Naruto's anger, curiosity, grief, and the years they did not share. It does not resolve their relationship in one scene.
 15. **What the Villages Do Next** — The Five Kage and Mifune's decisions begin to take effect. Establish the next phase of coordinated recovery, the status of the Allied Shinobi Forces, and what remains unresolved before the story moves into the next political movement.
 
@@ -34,7 +34,8 @@ These are planning beats, not a requirement that every item become exactly one c
 
 ## Timeline and geography rules
 
-- Keep a running chronology with time of day and elapsed time between scenes. The current sequence begins in the first morning after the Infinite Tsukuyomi is released.
+- Keep a running chronology with time of day and meaningful elapsed time between scenes. The current sequence begins on the first morning after the Infinite Tsukuyomi is released, but later scenes should advance naturally through afternoons, evenings, nights, following days, and longer intervals as needed. The chronology is a continuity aid, not a restriction.
+- Avoid repetitive time resets. If one chapter ends in the afternoon, the next may continue that evening or move to the next day when the intervening time is clear. Do not label two successive stages as a fresh morning unless a night has actually passed. Parallel scenes on the same date should be identified as such rather than made to sound like another day has begun.
 - Every scene must establish its location. Track each important character's last confirmed location, destination, route, travel method, travel time, and arrival.
 - Do not confuse communication range with physical travel. A message can arrive before its sender; a revived person returns where the technique places them; neither fact relocates anyone else.
 - Do not assume the battlefield has an intact road network. Inspect and describe specific routes in-story before calling them passable.
@@ -63,6 +64,7 @@ These are planning beats, not a requirement that every item become exactly one c
 - Keep the rescue work concrete. The four Hokage and the other Kage contribute through different skills and decisions, while surviving allied shinobi carry out the searches, medical support, route clearance, and evacuation. Do not imply this local force can rescue the distant world.
 - Naruto's reunion with Minato is complicated by the childhood they did not share. Do not erase Naruto's orphanhood or make one conversation resolve it.
 - Kushina's return belongs to Naruto and Minato as well as to Obito's final choice. Let the reunion breathe without turning it into a public ceremony.
+- Give A and Minato's reunion a full scene with their old rivalry, blunt familiarity, and humour. Give Killer Bee and Minato a separate, character-specific reunion as well. Do not treat either as a quick cameo or place them together until their locations, messages, routes, and travel time have been established. Naruto may witness these encounters and learn more about his father's history, but the scene must earn that perspective.
 - Neji, Shikaku, and Inoichi return disoriented and in need of care. Their return does not instantly restore the world to its pre-war condition.
 - Obito's actions are his responsibility. The people he revives are not required to thank or absolve him.
 
@@ -95,7 +97,7 @@ The current Arc 2 manuscript does not establish Mifune's last confirmed location
 - Check the medical timeline and physical condition of Obito across the three revival stages. His decline must be visible and cumulative.
 - Check Minato's and Kushina's living condition after Rinne Rebirth, including the implications of the tailed-beast chakra already being divided between Naruto and Minato.
 - Keep Tsunade in office throughout the post-war emergency. Do not stage Minato's succession until the recovery period has ended and Konoha can make a considered leadership decision.
-- This is a first draft, not a locked final manuscript. A later pass should review emotional pacing, battle-to-recovery transitions, character voice, and exact jutsu mechanics.
+- This is a working draft, not a locked final manuscript. A later pass should review emotional pacing, battle-to-recovery transitions, character voice, and exact jutsu mechanics.
 
 ## Additional recovery continuity
 
