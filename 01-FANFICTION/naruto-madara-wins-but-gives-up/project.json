@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "projectId": "naruto-madara-wins-but-gives-up",
+  "title": "Naruto: Madara Wins but Gives Up",
+  "type": "fanfiction",
+  "status": "CONCEPT / ARC PLANNING",
+  "genre": "Naruto AU / political fantasy / post-war reconstruction",
+  "storage": {
+    "path": "01-FANFICTION/naruto-madara-wins-but-gives-up",
+    "chapterDirectory": null
+  },
+  "legacy": {
+    "folderSlug": "naruto-madara-wins-but-gives-up",
+    "storagePath": "naruto-madara-wins-but-gives-up",
+    "stateKey": "naruto-madara-wins-but-gives-up",
+    "compatibility": "new-project"
+  },
+  "universes": [
+    {
+      "universeId": "naruto",
+      "version": "1.0.0",
+      "relationship": "adapted-franchise"
+    }
+  ],
+  "canonGovernance": {
+    "franchiseSource": "shared-universe-library",
+    "projectOverridesPath": "12-UNIVERSE-ADAPTATIONS",
+    "projectOriginals": "project-owned",
+    "proposalsRequireAuthorPromotion": true,
+    "automaticUniverseUpgrade": false
+  },
+  "contentState": {
+    "chaptersCreated": 0,
+    "chapterDraftingAuthorized": false,
+    "scope": "concepts-and-arcs-only"
+  }
+}
