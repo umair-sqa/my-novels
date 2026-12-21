@@ -180,7 +180,7 @@ Shikamaru looked at the bandage.
 
 "Not fatal."
 
-"That's not what I asked."
+"Tell me what hurts."
 
 Shikaku studied him.
 
