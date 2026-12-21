@@ -18,7 +18,7 @@ The carrier nodded.
 
 Sakura came down the path with a medical list. "The critical patients stay here."
 
-"Agreed," Tobirama said.
+"Agreed," Kakashi said.
 
 "Two can travel with the next group. They need a medic each."
 
@@ -30,7 +30,7 @@ He had expected to see his own near the top. Instead, Kakashi had placed him amo
 
 "Why am I still here?"
 
-Hiruzen did not look up. "Because you are useful here, and because the route has not been cleared for a large group."
+Kakashi did not look up. "Because you are useful here, and because the route has not been cleared for a large group."
 
 "I can walk."
 
@@ -46,7 +46,7 @@ Naruto frowned. "That's not what I'm doing."
 
 "Then stop arguing with the board."
 
-Hiruzen's mouth twitched. He kept writing.
+Kakashi's mouth twitched. He kept writing.
 
 The first stretcher crossed without incident. The carriers moved slowly, following the wooden supports Hashirama had left in the bank. A medic walked beside them, one hand on the patient's shoulder. At the far end, the team stopped and checked the beams before allowing the next group to approach.
 
@@ -58,7 +58,7 @@ A support shifted beneath the rear carrier. The stretcher tilted. The medic caug
 
 "Hold!"
 
-Tobirama was already moving. He reached the bank, pressed one hand against the brace, and felt the soil give beneath it.
+Kakashi was already moving. He reached the bank, pressed one hand against the brace, and felt the soil give beneath it.
 
 "Back. Carefully."
 
@@ -98,7 +98,7 @@ A looked at him, then toward the camp. He did not answer.
 
 In the afternoon, the eastern route team returned with a revised map. The crossing could carry stretchers if the supports were inspected after every third passage. A second path had been cleared for walking groups. Neither could take a cart.
 
-Tobirama studied the markings.
+Kakashi studied the markings.
 
 "We can move the next group tomorrow. Not tonight."
 
@@ -140,7 +140,7 @@ He took the charcoal and moved the note to the following day's column.
 
 Sasuke watched him.
 
-"That was Hiruzen's decision."
+"That was Kakashi's decision."
 
 "I know. I'm not changing it."
 
@@ -152,7 +152,7 @@ The sun lowered behind the western ridge. The camp did not empty. Most of the wo
 
 At dusk, a messenger from Konoha reached the eastern relay. His clothes were dusty from the road. He carried a sealed medical report addressed to Tsunade and the battlefield command.
 
-Hiruzen broke the seal.
+Kakashi broke the seal.
 
 His eyes moved across the page. Then he read it again.
 
@@ -166,7 +166,7 @@ Naruto had been carrying a crate of bandages. It slipped from his hands and stru
 
 "Who?"
 
-Hiruzen looked at him.
+Kakashi looked at him.
 
 "Your parents."
 
@@ -180,7 +180,7 @@ Naruto read the lines himself.
 
 "Where are they?"
 
-"Konoha hospital," Hiruzen said.
+"Konoha hospital," Kakashi said.
 
 "How do I get there?"
 
@@ -188,7 +188,7 @@ Naruto read the lines himself.
 
 Naruto's face tightened.
 
-Tsunade held the report between them. "The route is not ready for you to travel with a large group. You can leave with the next walking party after Tobirama clears the full road. Until then, we keep them informed that you're alive and coming."
+Tsunade held the report between them. "The route is not ready for you to travel with a large group. You can leave with the next walking party after Kakashi clears the full road. Until then, we keep them informed that you're alive and coming."
 
 Naruto stared at the words.
 
