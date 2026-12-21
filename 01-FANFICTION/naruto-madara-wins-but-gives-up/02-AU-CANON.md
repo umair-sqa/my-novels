@@ -8,7 +8,7 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 
 1. This project's approved AU Canon controls this continuity.
 2. For inherited decisions, use the earlier project's maintained `_pipeline/rewrite/DECISIONS.md` and its current `ARC-PLAN.md`, not superseded Story Book text or legacy outlines.
-3. Where this project deliberately differs from the earlier rewrite, this project's decision wins. In particular, the earlier pipeline's D-12 Kaguya-agent role for Black Zetsu is **not imported**. This project keeps Kaguya sealed and uninvolved and Black Zetsu as Madara's creation.
+3. Where this project deliberately differs from the earlier rewrite, this project's decision wins. In particular, the earlier pipeline's D-12 Kaguya-agent role for Black Zetsu is **not imported**. Black Zetsu remains Madara's creation but independently seeks to release the still-sealed Kaguya after Madara's victory; Kaguya does not direct Black Zetsu or intervene in the war.
 4. The earlier pipeline's D-11 no-stabbing decision, D-13 Madara-survives/frees-beasts/keeps-the-husk decision, D-15 Hagoromo fade, D-20 to D-29 revival and character decisions, and D-64 small-guard decision are the inherited reference points used here.
 5. Never revive an older version merely because it remains in an archived Story Book or outline.
 
@@ -18,7 +18,7 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - Madara seals the tailed beasts through the Outer Path Demonic Statue and becomes the Ten-Tails' jinchūriki. Naruto loses Kurama's Yang half and receives the Yin half through Obito. Sasuke survives being stabbed. Naruto and Sasuke receive Hagoromo's Six Paths power before the casting. Guy opens the Eighth Gate. Madara takes Kakashi's Sharingan, retrieves his second Rinnegan from Obito, and casts the Infinite Tsukuyomi.
 - **PROJECT RULE:** The Valley of the End is not the site of the Infinite Tsukuyomi battle. It may later be used as a treaty-border reference or symbol.
 - Kaguya Ōtsutsuki exists in ancient history and remains sealed and dormant. She does not emerge, intervene, direct events, or serve as a hidden explanation for the Fourth War in this continuity.
-- At this stage, no one on Earth knows that Kaguya Ōtsutsuki or her seal exists. Do not have characters speculate about her or connect Black Zetsu to her before an explicitly planned reveal.
+- No one among the Five Great Villages, the daimyō, or ordinary survivors knows that Kaguya Ōtsutsuki or her seal exists. Black Zetsu knows enough to search for traces that could help release her. Do not have public characters speculate about her or connect Black Zetsu to her before an explicitly planned reveal.
 - Hagoromo, Hamura, Indra, Ashura, the Sage's history, and the Sharingan's origin remain part of the world's history.
 
 ## 2. The Infinite Tsukuyomi: who is awake
