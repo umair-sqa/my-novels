@@ -4,7 +4,7 @@ Mifune reached Konoha twelve days after the samurai search party found him.
 
 The route had been inspected in stages. A medical team had set his shoulder at the field station, and he had travelled first by stretcher, then by a supported cart once the southern road could bear the weight. He arrived with two samurai officers and a small escort. The bandage beneath his armor still held his shoulder rigid. He could sit through the meeting, though each shift brought a brief tightening around his eyes.
 
-The Five Kage gathered in the Hokage's office. Hiruzen attended for Konoha's command staff. Mifune took the chair placed opposite them.
+The Five Kage gathered in the Hokage's office. Kakashi attended for Konoha's command staff. Mifune took the chair placed opposite them.
 
 No one began with a speech.
 
@@ -32,7 +32,7 @@ Gaara opened the folder.
 
 "Passable for a small cart under escort. Not for a convoy. The bridge near the southern bend remains unstable."
 
-Tobirama's route map lay beside the reports. He checked the markings.
+The route map Tobirama had drawn before the Edo Tensei release lay beside the reports. Gaara checked the markings.
 
 "That matches the inspection."
 
@@ -62,7 +62,7 @@ Gaara studied the map. "We can begin with the routes that connect the settlement
 
 "Of course," Tsunade replied.
 
-Hiruzen gathered the loose reports. "We'll give each route a contact who can be reached by the next relay. Reports will carry their source and the time they were sent. If we cannot confirm something, we'll say so."
+Kakashi gathered the loose reports. "We'll give each route a contact who can be reached by the next relay. Reports will carry their source and the time they were sent. If we cannot confirm something, we'll say so."
 
 A looked at the map. "And when the report is late?"
 
