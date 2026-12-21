@@ -1,12 +1,16 @@
 # Chapter 14 — The Answer He Can Give
 
-Sasuke returned to the mill settlement before sunset.
+The revised documents reached the territory two days after the survey party returned.
 
-The woman from the northern farm was there with the corrected record. She held it in both hands.
+Naruto brought them himself.
 
-"They fixed it."
+The Fire and Rivers courts had accepted the changes to the property records and the residents' right to leave. The transfer and recognition documents were ready for signature. Sasuke's acceptance remained blank.
 
-Sasuke checked the name.
+He read the papers at the mill yard while the woman from the northern farm watched him.
+
+"They fixed it," she said.
+
+Sasuke checked the corrected name.
 
 "They did."
 
@@ -68,9 +72,7 @@ She looked at the other people in the yard.
 
 "We'll remember that."
 
-Sasuke turned toward the road.
-
-Naruto was waiting beside the survey team's cart.
+Naruto waited beside the survey team's cart.
 
 "You said you'd go back to the conference."
 
@@ -121,6 +123,10 @@ Naruto looked at him.
 "It isn't."
 
 Sasuke started walking again.
+
+They left the settlement the next morning. The surveyors had inspected the southern road and marked the section where the riverbank had sunk. It could carry two shinobi travelers on foot, though no cart would pass until the repair crew finished. Naruto and Sasuke followed the marked route, staying clear of the unstable bank.
+
+They reached Konoha on the second evening.
 
 At the conference building, the five Kage had returned to the chamber. The daimyō's representatives waited beside the documents. Minato stood at the head of the table.
 
