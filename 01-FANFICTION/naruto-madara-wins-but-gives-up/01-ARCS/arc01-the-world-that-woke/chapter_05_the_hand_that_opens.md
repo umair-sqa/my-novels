@@ -1,8 +1,10 @@
 # Chapter 5 — The Hand That Opens
 
-The first cocoon fell.
+The first cocoon descended.
 
-It struck the earth beneath the God Tree and split along its pale seam. A man rolled onto the grass. His hands moved against the soil. He dragged in a breath and began to cough.
+The root supporting it curved down from the branch, lowering the pale shell until it rested on the grass. The root loosened. The cocoon opened along its seam, and a man rolled onto his side. His hands moved against the soil. He dragged in a breath and began to cough.
+
+Across the field, the same thing happened beneath the branches. Roots eased cocoons down instead of dropping them. They opened one by one, leaving the sleepers on the ground before the network withdrew. People woke confused and weak, but the release itself did not throw them from the tree.
 
 Naruto ran toward him.
 
@@ -36,7 +38,7 @@ The moon's eye had almost closed.
 
 He looked toward the cocooned people.
 
-A child fell from a low branch. Naruto caught him against his chest. The child woke with a sharp cry and struck Naruto's shoulder in panic.
+A root lowered a small cocoon beside Naruto. Its pale shell opened, and a child blinked up at him. Naruto crouched and helped him sit. The child woke with a sharp cry and struck Naruto's shoulder in panic.
 
 "Easy. You're safe."
 
@@ -74,11 +76,11 @@ Madara watched them leave.
 
 The world had begun asking them for work. It would ask for more than they could give.
 
-Branches cracked.
+Branches cracked as the roots withdrew from the broken structures.
 
 The white bark darkened.
 
-Cocoons opened one after another.
+Cocoons continued opening across the battlefield. The roots lowered the last sleepers to the ground, then loosened their hold and retreated into the earth.
 
 Sasuke watched the moon.
 
@@ -110,11 +112,11 @@ Madara's body weakened. He remained upright.
 
 He withdrew the technique.
 
-The roots fell.
+The roots withdrew.
 
-Naruto caught a woman as she dropped from a branch. Sakura reached for another. Kakashi pulled two survivors clear of the collapsing trunk.
+A woman was lowered beside Naruto. He steadied her as she tried to sit. Sakura moved between newly opened cocoons, checking breathing and calling for space. Kakashi pulled two survivors away from a section of trunk that was beginning to collapse.
 
-The battlefield filled with coughing, cries, and the sound of bodies hitting the ground.
+The battlefield filled with coughing, cries, and the rustle of roots releasing their last cocoons. The people reached the ground alive; the danger now came from the damaged structures around them.
 
 A voice called for help.
 
@@ -274,7 +276,7 @@ Naruto looked at him.
 
 "Look behind you." Sasuke's voice was rough. "They'll die here if we chase him."
 
-Naruto looked toward the roots. The wounded were still falling from the branches. Sakura was calling for help.
+Naruto looked toward the roots. The newly awakened were scattered across the ground. Sakura was calling for help as the remaining roots withdrew from the ridge.
 
 His hand remained clenched.
 
