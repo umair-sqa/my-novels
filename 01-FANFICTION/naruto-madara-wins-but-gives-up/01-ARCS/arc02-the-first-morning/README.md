@@ -23,10 +23,10 @@ The following sequence is a working structure. Chapter boundaries and titles can
 7. **The Headquarters** — Drafted. A messenger confirms Shikaku and Inoichi are alive at the ruined headquarters. Shikamaru and Ino travel there by an inspected foot-only service path with a medic and escort. Mifune's last confirmed location remains unknown; the samurai officers are searching for him.
 8. **The Call to the Commanders** — Drafted. The five Kage begin a limited strategic discussion based only on reports they have received. They establish provisional communication and recovery priorities, but defer decisions requiring Mifune until his location is confirmed and he can participate. Do not treat this as the completed Five Kage–Mifune council.
 9. **The Fronts That Woke Alone** — Use reports or arriving representatives to show the different conditions of the other fronts and smaller allied nations. Do not make the battlefield Kage magically know distant conditions. Decide what immediate assistance can actually be dispatched and what must be handled locally.
-10. **Routes, Carriers, and the Wounded** — Map the actual return and evacuation routes. "Usable" means physically inspected and passable for a specified purpose: foot messengers, ordinary groups, stretchers, supply carts, or larger transports. Mark collapsed bridges, root-choked roads, unstable ground, blocked passes, water crossings, hostile or unverified areas, and detours. A route may be passable for runners but unsuitable for stretchers or carts. Establish travel time, escorts, medical capacity, supply needs, and who stays behind. Do not invent a route merely to move a character.
+10. **Routes, Carriers, and the Wounded** — Drafted in part in Chapter 10. The eastern approaches are tested separately for foot messengers and stretcher teams. The northern road is gone, the first service path is foot-only, and the second crossing can carry stretcher teams under restrictions. No cart route is confirmed. Continue route assessment for the longer journey toward Konoha.
 11. **The First Departures** — Groups leave in stages according to medical priority, route capacity, and destination. Some remain to stabilize the battlefield and nearby settlements. Keep Naruto and the central cast's locations explicit.
 12. **The Road to Konoha** — Follow an actual journey rather than skipping it. Show the condition of the road, the people encountered, delays, medical decisions, messages, and what the travellers learn as they approach the village. Do not move Minato or Kushina until their physical condition and transport are established.
-13. **The Village Receives Its Dead and Its Living** — Konoha receives reports and returning groups in a credible order. Minato and Kushina's presence becomes known through an established encounter or message, not coincidence. Tsunade remains Hokage and directs the emergency response.
+13. **The Village Receives Its Dead and Its Living** — Partly drafted in Chapter 9. A Konoha patrol, not a returning battlefield party, discovers Minato and Kushina at the cemetery. They are taken to the hospital and examined. A report is prepared for the battlefield command, but it is not assumed to arrive before a safe message route is established. Tsunade remains Hokage and directs the emergency response.
 14. **The Reunion** — Naruto's reunion with Minato and Kushina occurs only when their journeys and locations converge. Give the reunion room for Naruto's anger, curiosity, grief, and the years they did not share. It does not resolve their relationship in one scene.
 15. **What the Villages Do Next** — The Five Kage and Mifune's decisions begin to take effect. Establish the next phase of coordinated recovery, the status of the Allied Shinobi Forces, and what remains unresolved before the story moves into the next political movement.
 
@@ -83,6 +83,23 @@ Working sequence:
 7. **Aftermath:** Give Tsunade an active role after leaving office and show Minato's first consequential decision. The transfer does not erase the work Tsunade did or Minato's absence from Naruto's childhood.
 
 This is the intended Arc 2 ending direction, not permission to rush the transition into the first days after the war. The exact consultation scene and confirmation details remain subject to the manuscript's continuity review.
+
+## Hokage transition — planned for the end of Arc 2
+
+Minato's return to life does not itself return him to office. Tsunade remains Hokage while the emergency continues. The transfer is a later story event, after Konoha's immediate post-war recovery has reached a stable point and the village can consider leadership without abandoning urgent work.
+
+The handover must be shown as a real transition, not a private exchange in a cemetery or Tsunade simply announcing that she is yielding the seat.
+
+Working sequence:
+1. Establish that emergency triage, mass evacuation, urgent missing-person searches, and immediate infrastructure stabilization have ended. Long-term rebuilding and grief continue; the village need not be fully repaired.
+2. Tsunade raises the future of the office as her considered decision, not under pressure from Minato or the other Kage.
+3. Senior shinobi, village elders, and relevant civilian leadership are heard. Their concerns include Minato's long absence, his return as a living person, Tsunade's wartime and recovery leadership, and continuity of command.
+4. Minato is asked to accept the office and its present burdens. He does not assume the title merely because he once held it.
+5. Obtain the Fire Daimyō's confirmation/recognition as part of the transition. The Five Kage do not appoint Konoha's Hokage.
+6. Tsunade formally concludes her tenure and publicly recognizes Minato as the next Hokage before the village's representatives and shinobi. Minato takes responsibility after confirmation, not before.
+7. Show Tsunade's continuing role after leaving office and Minato's first consequential decision. The transfer does not erase Tsunade's work or Minato's absence from Naruto's childhood.
+
+This transition belongs near the end of Arc 2, after the recovery phase, not in the first days after the war. The precise consultation and confirmation scenes still need to be drafted.
 
 ## Open continuity item — Mifune
 
