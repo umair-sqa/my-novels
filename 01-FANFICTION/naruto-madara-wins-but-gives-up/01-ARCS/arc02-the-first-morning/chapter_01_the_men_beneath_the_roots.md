@@ -158,7 +158,7 @@ Sasuke cut them.
 
 Tobirama vanished in a burst of movement and appeared beside the trunk's lower joint. His palm struck the earth. Water surged from the broken ground, lifting the loose soil around the root system.
 
-"Now, Hashirama!"
+"Now, Brother!" Tobirama shouted.
 
 The wooden brace rose.
 
