@@ -102,23 +102,23 @@ The pulse answered more strongly.
 
 It withdrew and studied the pattern.
 
-The seal had been built to endure. The roots had damaged the outer structure, but the center remained. It would take more than force to open it. The creature needed to understand how the lines joined and where the pressure could be released.
+The markings belonged to an old sealing arrangement. The fragment was only one trace. It did not reveal the prison's location or the means of release. The creature needed to understand how the lines joined and where they led.
 
 It had time.
 
 Above, the territory had acquired a name in the records and a keeper who had not yet decided what home meant.
 
-Below, Black Zetsu began to map the seal.
+Below, Black Zetsu began to map the markings and follow their direction.
 
 It had been made by Madara. That truth did not bind it to his purpose.
 
-The one held beyond the stone was Kaguya Ōtsutsuki. Black Zetsu did not serve her. She had not created it, commanded it, or sent it into the world. Madara had made it, and it had found a purpose he had never intended.
+The name at the end of the trail was Kaguya Ōtsutsuki. She remained sealed, but the ridge was not her prison. These markings were a clue to an older sealing work, and the creature would have to follow them elsewhere.
 
-Kaguya remained sealed.
+Black Zetsu did not serve Kaguya. She had not created it, commanded it, or sent it into the world. Madara had made it, and it had found a purpose he had never intended.
 
-Black Zetsu intended to change that.
+It intended to release her.
 
-It traced the next line with one black nail. The pattern continued beyond the chamber, beneath the ridge and farther into the country. One fragment could show it where the seal had been damaged. It could not show how to open it.
+It traced the next line with one black nail. The pattern continued beyond the chamber, beneath the ridge and farther into the country. One fragment could show it where the old work had left a trace. It could not show where the prison lay or how to reach it.
 
 The creature needed more traces.
 
