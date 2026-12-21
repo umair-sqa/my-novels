@@ -1,6 +1,6 @@
 # Chapter 8 — The Call to the Commanders
 
-On the second day, after a night of incoming reports and route checks, the battlefield camp had three separate maps.
+On the third day, after a night of incoming reports and route checks, the battlefield camp had three separate maps.
 
 The first showed the ground around the God Tree: broken ridges, exposed roots, collapsed structures, and the places where civilians had been found.
 
