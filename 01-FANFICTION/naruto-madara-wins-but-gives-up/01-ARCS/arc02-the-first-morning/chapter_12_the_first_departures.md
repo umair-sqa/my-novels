@@ -1,6 +1,6 @@
 # Chapter 12 — The First Departures
 
-The first stretcher transfer left before sunrise on the sixth day.
+The first attempt to move a stretcher team began before sunrise on the sixth day.
 
 They were not the strongest. They were the people whose injuries could be managed on the road, whose homes lay along the inspected route, or whose presence was needed at the next medical station. Each had a name on the departure board and a person assigned to check on them at the next relay.
 
