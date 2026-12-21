@@ -270,7 +270,7 @@ The older man had disappeared beyond the ridge.
 
 The world had no answer for what came next.
 
-The Five Kage were still trapped somewhere among the roots. The villages had lost their leaders, their armies, and their certainty. Families would search for the missing. Nations would argue over food, land, and responsibility. The people who had spent years inside a perfect dream would wake to a world that had continued without them.
+The Five Kage were among those waking beyond the ridge, and the villages would soon need them. The villages had lost their leaders, their armies, and their certainty. Families would search for the missing. Nations would argue over food, land, and responsibility. The people who had spent years inside a perfect dream would wake to a world that had continued without them.
 
 Madara had ended the genjutsu.
 
@@ -295,3 +295,49 @@ He looked toward the sky.
 No one answered.
 
 The work had begun.
+Beyond the battlefield, the roots were collapsing across the plain. The people who had been suspended in the tree were returning to the ground. Some woke at once. Others remained unconscious and had to be carried clear.
+
+The first priority was shelter.
+
+The second was water.
+
+The third was finding out who was missing.
+
+No one had a complete count. The war had scattered the armies across the world, and the Infinite Tsukuyomi had gathered them without regard for village or rank. A medic from Konoha worked beside a shinobi from the Sand. A Mist swordsman helped lift a wounded Stone ninja. Neither asked the other's name before taking the weight.
+
+Kakashi stopped beside Sakura.
+
+"How many can you treat?"
+
+"Not enough."
+
+He looked toward the tree.
+
+"Then we start with the ones we can reach."
+
+Sakura pointed to a cluster of fallen branches. "There are people under those. I need help lifting them without crushing anyone."
+
+Kakashi called for Naruto.
+
+Sasuke was already there.
+
+The three of them moved the first branch. It took all their strength. Beneath it, a woman lay curled around a child. The child was awake. The woman was not.
+
+Sakura dropped beside them.
+
+"Give me space."
+
+Naruto backed away. Sasuke held the branch until Kakashi could wedge a broken beam beneath it.
+
+The child stared at the four of them.
+
+"Is she dead?"
+
+Sakura checked the woman's pulse.
+
+"No."
+
+The child began to cry.
+
+Sasuke looked away and lifted the branch higher.
+
