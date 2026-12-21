@@ -4,6 +4,14 @@ This is the controlling continuity reference for **Naruto: Madara Wins but Gives
 
 Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RULE**, **UNRESOLVED**, and **PROPOSAL**. A proposal is not canon until Umair approves it.
 
+### Source hierarchy
+
+1. This project's approved AU Canon controls this continuity.
+2. For inherited decisions, use the earlier project's maintained `_pipeline/rewrite/DECISIONS.md` and its current `ARC-PLAN.md`, not superseded Story Book text or legacy outlines.
+3. Where this project deliberately differs from the earlier rewrite, this project's decision wins. In particular, the earlier pipeline's D-12 Kaguya-agent role for Black Zetsu is **not imported**. This project keeps Kaguya sealed and uninvolved and Black Zetsu as Madara's creation.
+4. The earlier pipeline's D-11 no-stabbing decision, D-13 Madara-survives/frees-beasts/keeps-the-husk decision, D-15 Hagoromo fade, D-20 to D-29 revival and character decisions, and D-64 small-guard decision are the inherited reference points used here.
+5. Never revive an older version merely because it remains in an archived Story Book or outline.
+
 ## 1. Point of divergence and canon baseline
 
 - **ESTABLISHED AU CANON:** Manga continuity is followed through Madara's casting of the Infinite Tsukuyomi, except where this file explicitly records a divergence.
@@ -63,6 +71,7 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - The gift fades over a period of up to one year. The more heavily it is used, the sooner it fades; forcing it hard can reduce the useful period to roughly six months. It is strong early, thins with use, and is gone by the later founding period.
 - Naruto and Sasuke must not be written as having unlimited, permanently replenished Six Paths power.
 - Naruto's Sage Art and Sasuke's Rinnegan remain important parts of their abilities. Their exact later ceilings must be checked against the shared Naruto reference and the approved character/power bible.
+- The earlier rewrite later develops Naruto's Asura-linked Wood Style and Sasuke's Wood Style after he receives Hashirama's cells from Obito. These are later power developments, not Arc 1 defaults; confirm their placement in this project's later outline before drafting them.
 - Sasuke has one Rinnegan at the end of Arc 1. Do not give him two Rinne Sharingan in Arc 1. The later Obito/Rinnegan development belongs after Obito's death and must not be pulled forward.
 
 ## 8. Obito, Minato, and the revival cost
@@ -72,9 +81,11 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - Obito uses that Rinnegan to revive a limited group of people killed after the Ten-Tails returned, including Neji, Shikaku, and Inoichi. People who died before that point remain dead. Do not quote the approximately 40,000 figure until it has been checked against a reliable canon source.
 - Obito then revives Minato as penance. At Minato's request/with his consent, Obito finally revives Kushina, the exceptional act that costs him his life. Obito's hair turns white and his body fails. **Obito dies.**
 - There is no Obito trial and no lifelong restorative sentence in this continuity. Remove the earlier project's sentence concept from this project's canon and roadmap.
-- Minato returns to life and resumes the office of Fourth Hokage. There is no Sixth Hokage in this timeline; Kakashi does not take the seat. Minato's return does not erase Naruto's orphan childhood or the events that shaped him before the war.
+- Tsunade is the sitting Hokage during the immediate post-war period. Minato returns to life and resumes the office of Fourth Hokage after his revival; Tsunade yields the seat to him. There is no Sixth Hokage in this timeline; Kakashi does not take the seat. Minato's return does not erase Naruto's orphan childhood or the events that shaped him before the war.
 - Minato returns without Kurama's Yin half; Naruto retains it. Madara's release returns Kurama's Yang half to Naruto.
 - Neji returns without the Caged Bird Seal. Do not restore the seal to him after revival.
+- Kakashi's Sharingan is taken by Madara before the casting and remains gone through Arc 1. Later, while Hagoromo's Yang gift is still strong, Naruto heals the empty socket; a plain gray eye regrows, with no Sharingan. Do not give Kakashi a restored Sharingan.
+- After Obito's death, Sasuke absorbs Obito's newly awakened Rinnegan whole through his Yin power. This is a later development, not an Arc 1 ability. The earlier rewrite also assigns Sasuke Hashirama's cells from Obito; if used in this project, it begins after Obito's death and must not appear before then.
 
 ## 9. Sasuke's treaty land and Clause Six
 
