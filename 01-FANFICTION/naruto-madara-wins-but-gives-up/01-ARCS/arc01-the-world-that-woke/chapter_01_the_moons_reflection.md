@@ -118,13 +118,9 @@ Madara's expression barely changed.
 
 "Someone has to."
 
-Naruto glanced at Sasuke. "You want to try talking first?"
+Naruto glanced at Sasuke. "Together?"
 
-"He already talked."
-
-"Not to us."
-
-"Then you do it."
+"Keep up."
 
 Madara raised one hand.
 
