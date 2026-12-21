@@ -2,7 +2,7 @@
 
 Mifune reached Konoha twelve days after the samurai search party found him.
 
-The route had been inspected in stages. A medical team had set his shoulder at the field station, and he had travelled first by stretcher, then by a supported cart once the southern road could bear the weight. He arrived with two samurai officers and a small escort. His injury had not healed, but he could sit through a meeting.
+The route had been inspected in stages. A medical team had set his shoulder at the field station, and he had travelled first by stretcher, then by a supported cart once the southern road could bear the weight. He arrived with two samurai officers and a small escort. The bandage beneath his armor still held his shoulder rigid. He could sit through the meeting, though each shift brought a brief tightening around his eyes.
 
 The Five Kage gathered in the Hokage's office. Hiruzen attended for Konoha's command staff. Mifune took the chair placed opposite them.
 
