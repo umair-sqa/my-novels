@@ -295,6 +295,24 @@ It could not undo the world.
 He raised his staff.
 
 The moon shone behind him.
+Beyond the Susanoo, the God Tree's branches continued to spread. They crossed the plain and climbed the distant slopes. The roots had reached the edge of the battlefield, where the last lines of the Allied Shinobi Forces had broken.
+
+Madara could sense the people caught in the technique. Their chakra had not vanished. It rested beneath the surface of the tree, held in a pattern that answered his eye.
+
+He had expected the sensation to be overwhelming.
+
+Instead, it was precise. Each life remained distinct. The tree had taken their bodies, but the minds inside it still carried their own names.
+
+The Susanoo shifted.
+
+Sasuke had turned the giant so that Sakura and Kakashi stood behind its strongest remaining side. He had placed himself between Madara and the others. Naruto stood at his right shoulder, ready to move.
+
+Madara looked at the arrangement.
+
+Four people. One defense. A narrow field of choices.
+
+He had seen armies use more men to protect less.
+
 
 "Come," he said.
 
