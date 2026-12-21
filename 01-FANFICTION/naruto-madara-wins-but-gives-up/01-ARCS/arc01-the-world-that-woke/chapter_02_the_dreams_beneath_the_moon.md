@@ -62,10 +62,6 @@ Instead, he returned to the image of the child dropping a toy. The mother had pi
 
 Madara opened his eyes.
 
-
-
-The pattern answered the eye that had made it. The dream was complete because he had made it complete.
-
 The next dream opened around a familiar face.
 
 Gaara stood in a garden beneath a clear sky. A man with red hair waited beside a low stone wall. The Kazekage's robes were folded over one arm. He did not look at Gaara as a weapon or a village's burden. He looked at him as a son.
