@@ -26,9 +26,9 @@ The following sequence is a working structure. Chapter boundaries and titles can
 10. **The Eastern Crossing** — Tobirama's teams test foot and stretcher routes separately. No unverified road is treated as safe.
 11. **The Fronts That Woke Alone** — Reports arrive from distant fronts and smaller allied nations. The samurai locate Mifune at a field station; his condition and route are reported.
 12. **The First Departures** — People leave in stages. The Konoha report about Minato and Kushina reaches the battlefield, and Naruto prepares to travel.
-13. **The Road to Konoha** — Naruto and Sasuke travel with an escorted group over a route inspected for foot traffic. Delays and relay messages establish the journey.
+13. **The Road to Konoha** — Neji and Hinata leave in a medically cleared stretcher party; Naruto and Sasuke follow with an escorted walking group. Their routes, delays, and relay messages establish the separate journeys.
 14. **The Village Receives Them** — Naruto reaches Konoha and reunites with Minato and Kushina at the hospital. Their relationship remains complicated and unfinished.
-15. **The Days Between** — The family begins the slower work of knowing one another. Tsunade returns to Konoha and remains Hokage.
+15. **The Days Between** — The family begins the slower work of knowing one another. Neji and Hinata reach Konoha by stretcher convoy; Shikaku and Inoichi later travel from headquarters with Shikamaru and Ino. Tsunade and Kakashi return to Konoha by the inspected eastern road. Tsunade remains Hokage.
 16. **The Fourth and the Raikage** — A and Minato share a full reunion grounded in their old rivalry and present circumstances.
 17. **The Clouds Remember** — Killer Bee and Minato have a separate reunion after Bee's survival, location, and journey to Konoha are established.
 18. **The Table Without a Battlefield** — Mifune reaches Konoha by an inspected route and takes part in a substantive Five Kage–samurai discussion about the alliance and recovery.
