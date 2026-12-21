@@ -10,7 +10,7 @@ The world wakes into the consequences of the Infinite Tsukuyomi. The roots lower
 
 The four reanimated Hokage were conscious during the Infinite Tsukuyomi but physically immobilized by the God Tree's roots. They could not join the fight against Madara. Once freed, they contribute directly to rescue and recovery before returning to the Pure Land. The other Kage and surviving shinobi released in the same battlefield area also help with triage, debris removal, route clearance, search teams, and evacuation. This assistance is local: distant villages and countries receive no sudden outside rescue force and must recover with whoever wakes there.
 
-Obito's final acts are not a clean redemption. He revives a limited group of people killed after the Ten-Tails returned, then Minato, then Kushina at Minato's request. Obito dies. Minato returns as a living person and resumes the office of Fourth Hokage.
+Obito's final acts are not a clean redemption. He revives a limited group of people killed after the Ten-Tails returned, then Minato, then Kushina at Naruto's request. Obito dies. Minato returns as a living person and resumes the office of Fourth Hokage.
 
 ## Chapter list
 
