@@ -90,6 +90,18 @@
       "legacyFolderSlug": "science-based-fantasy-worldbuilding",
       "stateKey": "science-based-fantasy-worldbuilding",
       "universes": []
+    },
+    {
+      "projectId": "new-wolf-world",
+      "title": "Untitled (working name: new-wolf-world)",
+      "type": "original",
+      "status": "worldbuilding",
+      "genre": "TBD",
+      "path": "02-ORIGINAL-NOVELS/new-wolf-world",
+      "manifest": "02-ORIGINAL-NOVELS/new-wolf-world/project.json",
+      "legacyFolderSlug": "new-wolf-world",
+      "stateKey": "new-wolf-world",
+      "universes": []
     }
   ]
 }
