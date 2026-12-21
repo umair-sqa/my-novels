@@ -1,6 +1,6 @@
 # Chapter 2 — The Work of Morning
 
-The first camp formed beyond the western ridge.
+The first camp formed beyond the western ridge, on open ground between the battlefield and the nearby hamlets. The children being brought in had been caught in their homes and streets when the God Tree roots spread through the settlements. They were civilian survivors, separated from parents and siblings during the release; none had been fighting on the battlefield.
 
 Tsunade took over triage as soon as she reached the shelter, with Sakura directing the medical teams beneath her. The Fourth Raikage organized the shinobi who had woken nearby into search and carrying groups. Gaara used sand to brace unstable walls and hold open passages. Mei cleared the waterlogged root channels with the shinobi assigned to her, while Ōnoki lifted heavy stone from the roads and the collapsed supply line.
 
@@ -68,7 +68,7 @@ They dragged her clear.
 
 The woman screamed. Hashirama kept the branch steady until the medics had moved her.
 
-A child stood nearby, staring at his hands.
+A child from one of the nearby hamlets stood nearby, staring at his hands. His house had been caught beneath a root, and the rescue team had brought him here with his mother.
 
 "Are you the First Hokage?"
 
@@ -238,7 +238,7 @@ She released him first.
 
 Naruto followed her gaze.
 
-The child sat beneath a torn cloak. His eyes were fixed on the empty space beside him.
+The child sat beneath a torn cloak. He had been brought in from a nearby hamlet after the roots withdrew from its houses. His eyes were fixed on the empty space beside him.
 
 Naruto knelt.
 
