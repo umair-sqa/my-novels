@@ -47,6 +47,14 @@ The release is not a defeat, a death, or a redemption. Madara frees the tailed b
 12. The draft said the villages had lost their leaders while also saying the Five Kage were waking. It now distinguishes living leaders from a broken chain of command.
 13. The five witnesses are identified; the public account may be disputed rather than silently replaced by the claim that Naruto and Sasuke defeated Madara.
 
+## Recent continuity and dialogue clarifications
+
+- Edo Tensei reanimations are unaffected by the Infinite Tsukuyomi. Minato remains awake and reanimated during the casting and immediate release; do not describe him as cocooned or as having experienced a personal dream. His later transition from Edo Tensei to Obito's living revival remains a required continuity bridge before Arc 2.
+- Naruto's accusation to Madara is personal and names people from his own life, including Granny Tsunade, Hinata, and Iruka-sensei. Do not turn this beat into a speech about the Five Kage or the Allied Shinobi Forces.
+- Battlefield exchanges between Naruto and Sasuke should be brief and pressured. Their familiarity can appear through terse prompts and sharp banter, but not through a leisurely conversation while Madara is actively engaging them.
+- Madara's taunt addresses Naruto as "boy" in this exchange. Keep the form of address consistent if the exchange is reused.
+- The earlier proposed insertion explicitly describing the sleepers' bodies failing was reverted from Chapter 1. The controlling canon still establishes that the God Tree draws chakra from sleepers and the land and that prolonged exposure would lead toward White Zetsu conversion. Do not treat the reverted prose as an additional locked manuscript passage.
+
 ## Revision pass
 
 - Reworked all five chapters to give Naruto, Sasuke, Sakura, Kakashi, Obito, and Madara more distinct voices and purposeful exchanges.
