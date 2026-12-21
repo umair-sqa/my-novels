@@ -37,6 +37,42 @@ He lowered his head until his forehead touched hers.
 Madara recognized the memory beneath the dream. Rin Nohara. The girl who had died before Obito could reach her.
 
 The dream gave him what Obito had wanted.
+Madara followed the dream to its edge.
+
+Beyond the field, a stone bridge crossed a narrow stream. Obito and Rin walked side by side. Their steps matched. Neither looked behind them.
+
+A third figure stood beneath the bridge.
+
+Kakashi.
+
+He was younger, with both eyes intact. His hands were buried in his pockets. He watched the pair approach, then turned and walked with them.
+
+The three reached the far bank.
+
+The scene repeated from the beginning.
+
+Madara watched it a second time.
+
+The dream had given Obito the team he had lost. It had restored the days before the cave, before the crushed stone, before the moment that had turned a boy into a weapon. It had even restored the small arguments that had once filled their missions.
+
+The boy laughed at something Rin said.
+
+Madara could not hear the words.
+
+He could see the movement of the boy's shoulders.
+
+He withdrew.
+
+The memory of the real Kakashi remained. The man had stood at the memorial stone for years. He had carried the dead into every mission and every village he had tried to protect.
+
+The dream could give him a world where Obito had never fallen.
+
+It could not make the waking Kakashi's years disappear.
+
+Madara turned toward the moon.
+
+The reflection did not waver.
+
 
 The image shifted.
 
