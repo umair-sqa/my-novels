@@ -1,6 +1,6 @@
 # Arc 3 — The Land Given
 
-**Status:** Seventeen-chapter working draft; first expanded pass complete  
+**Status:** Twenty-chapter working draft; expanded first pass complete  
 **Placement:** Six months after the end of Arc 2 — *The First Morning*  
 **Scope:** Post-war Five Kage conference, Madara's uninvited appearance, the treaty territory and Clause Six, Sasuke's public questioning, the daimyō's transfer, and the first sustained signs of Black Zetsu's independent search.
 
@@ -30,13 +30,16 @@ Black Zetsu's thread develops in separate scenes. It remains Madara's creation, 
 10. [The Daimyō's Terms](chapter_10_the_daimyos_terms.md)
 11. [The Guard They Can Afford](chapter_11_the_guard_they_can_afford.md)
 12. [The People on the Map](chapter_12_the_people_on_the_map.md)
-13. [The Paper and the Border](chapter_13_the_paper_and_the_border.md)
-14. [The Answer He Can Give](chapter_14_the_answer_he_can_give.md)
-15. [Beneath the Ridge](chapter_15_beneath_the_ridge.md)
-16. [What the Stone Remembers](chapter_16_what_the_stone_remembers.md)
-17. [A Place to Begin](chapter_17_a_place_to_begin.md)
+13. [The Ones Who Leave](chapter_13_the_ones_who_leave.md)
+14. [The Paper and the Border](chapter_14_the_paper_and_the_border.md)
+15. [The Answer He Can Give](chapter_15_the_answer_he_can_give.md)
+16. [Beneath the Ridge](chapter_16_beneath_the_ridge.md)
+17. [What the Stone Remembers](chapter_17_what_the_stone_remembers.md)
+18. [The Outer Mark](chapter_18_the_outer_mark.md)
+19. [The Watchpost's Shadow](chapter_19_the_watchposts_shadow.md)
+20. [A Place to Begin](chapter_20_a_place_to_begin.md)
 
-The chapter count is a result of the dramatic work required, not a target. The current seventeen-chapter draft is a first expanded pass and remains open to further chapters and revisions wherever character, travel, political consequences, or the Black Zetsu thread need more room.
+The chapter count is a result of the dramatic work required, not a target. This twenty-chapter draft remains open to further chapters and revisions wherever character, travel, political consequences, or the Black Zetsu thread need more room.
 
 ## Continuity and character rules
 
