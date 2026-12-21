@@ -1,4 +1,4 @@
-# Chapter 9 — A Border That Holds
+# Chapter 9: A Border That Holds
 
 The survey party left before sunrise.
 
