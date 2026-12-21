@@ -94,7 +94,7 @@ Naruto stepped to the front of the giant's palm.
 
 Madara looked at him.
 
-"You trapped the other Kage. The whole alliance," Naruto said. "My father stood with them. You call that peace?"
+"You trapped the other Kage. The whole alliance," Naruto said. "My father was there, awake, when you trapped the rest of them. You call that peace?"
 
 Madara's gaze passed over him to the cocoons.
 
