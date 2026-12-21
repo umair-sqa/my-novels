@@ -72,6 +72,18 @@ It could not make the waking Kakashi's years disappear.
 Madara turned toward the moon.
 
 The reflection did not waver.
+Madara searched the edge of the technique.
+
+There were no voices calling to him. No hidden hand guided the roots. The pattern answered the eye that had made it. The dream was complete because he had made it complete.
+
+He could feel the world waiting inside it.
+
+The thought should have satisfied him.
+
+Instead, he returned to the image of the child dropping a toy. The mother had picked it up. The day had continued. Nothing in the scene had required a perfect world.
+
+Madara opened his eyes.
+
 
 
 The image shifted.
