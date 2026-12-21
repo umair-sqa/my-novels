@@ -1,6 +1,6 @@
 # Chapter 12 — The First Departures
 
-The first group left before sunrise on the sixth day.
+The first stretcher transfer left before sunrise on the sixth day.
 
 They were not the strongest. They were the people whose injuries could be managed on the road, whose homes lay along the inspected route, or whose presence was needed at the next medical station. Each had a name on the departure board and a person assigned to check on them at the next relay.
 
@@ -78,19 +78,9 @@ The departure board changed. Names moved down. Two people who had expected to le
 
 The departures continued in smaller groups.
 
-By midday, a message arrived from the ruined headquarters. The second crossing had held under the latest test. Shikaku and Inoichi were stable enough to be moved to a better shelter, but neither could travel far. Shikamaru and Ino were asked to remain at the battlefield camp until the medical team could confirm a safe return route.
+By midday, a message arrived from the ruined headquarters. The second crossing had held under the latest test. Shikaku and Inoichi had been moved beneath a safer shelter, but neither could travel far. Shikamaru and Ino remained with them, helping the headquarters survivors while the medics monitored their fathers. The message asked the battlefield camp to send another medical team when the route could support it.
 
-Ino read the message and folded it.
-
-"They're telling us to wait."
-
-"They're telling us not to make their injuries worse," Shikamaru said.
-
-"I know what they're telling us."
-
-He looked at her. "Then don't make me say it again."
-
-She stared at him, then turned away.
+The reply was sent before the afternoon group departed. No one at headquarters would be moved until the route team confirmed the crossing from both ends.
 
 The samurai medical team left for Mifune's field station with a route inspector and two escorts. They carried supplies for his shoulder and a message asking him to join the commanders when he could travel. No one expected him to cross the damaged ground that day.
 
@@ -158,7 +148,7 @@ Naruto set the charcoal down.
 
 "I'm making sure I don't forget."
 
-The sun lowered behind the western ridge. The camp did not empty. Most of the wounded remained. The people who left went in measured groups, with guides and named destinations. Those who stayed had a list of people to search for, shelters to reinforce, and supplies to ration.
+The next two days passed in route inspections, small evacuations, and repairs to the supports. The camp did not empty. Most of the wounded remained. Most of the wounded remained. The people who left went in measured groups, with guides and named destinations. Those who stayed had a list of people to search for, shelters to reinforce, and supplies to ration.
 
 At dusk, a messenger from Konoha reached the eastern relay. His clothes were dusty from the road. He carried a sealed medical report addressed to Tsunade and the battlefield command.
 
