@@ -1,8 +1,6 @@
 # Chapter 13 — The Paper and the Border
 
-The revised documents arrived two days later.
-
-They were carried in separate cases by the Fire and Rivers courts. The surveyors came with them, along with the land records and the corrected names from the mill settlement.
+The revised documents reached Konoha two days after the survey. They were carried in separate cases by the Fire and Rivers courts. Naruto took copies back to the territory so Sasuke and the residents could read the terms before anyone signed. The surveyors came with them, along with the land records and the corrected names from the mill settlement.
 
 Minato read the first page twice.
 
