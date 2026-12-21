@@ -108,6 +108,14 @@ Obito looked at Naruto.
 
 "I won't pretend I know what the dead would choose. I'll explain the risk to the people waiting for them. They can tell me whether they want me to try. The choice to spend my life is mine."
 
+Tsunade's eyes narrowed. "And where will they return?"
+
+"Where they died," Obito said. "I can reach them. I can't bring their bodies here."
+
+The Raikage glanced toward the ruined command route. "Then the people at headquarters will wake there."
+
+"Yes."
+
 Naruto entered the shelter.
 
 "Who are you bringing back?"
@@ -214,31 +222,15 @@ He looked at her.
 
 "Later."
 
-A few steps away, Shikaku Nara drew in a breath. Shikamaru reached him before he could rise.
+Far from the battlefield, at the ruined Allied Shinobi Forces headquarters, the same wave reached the place where Shikaku Nara had fallen.
 
-"Dad."
+His body returned among the broken command tables and shattered walls. He drew a breath and opened his eyes to the wreckage around him.
 
-Shikaku looked at his son. His eyes moved over the dirt on Shikamaru's face and the torn sleeve.
+A short distance away, Inoichi Yamanaka returned where he had died. He pushed himself onto one elbow, disoriented, and looked across the ruined headquarters.
 
-"You look exhausted."
+Neither Shikamaru nor Ino was there. They were still at the battlefield camp, many miles away. The two men had returned at the places where they had died; Rinne Rebirth had not carried them to their families.
 
-Shikamaru gave a short, unsteady breath. "You were dead. I wasn't going to sleep."
-
-Shikamaru lowered his head. His hand closed around his father's wrist.
-
-Inoichi returned next. Ino held him while he tried to understand the shelter, the wounded, and the faces gathered around him.
-
-"Where's your mother?" he asked.
-
-Ino shook her head.
-
-"She's alive. She's looking for you."
-
-He closed his eyes.
-
-"Then we should find her."
-
-Across the camp, other survivors were waking.
+Back at the battlefield camp, other survivors were waking.
 
 A Sand shinobi drew a ragged breath beside a medic from the Cloud. Farther down the line, two Stone shinobi clutched each other's arms as one of them tried to sit up. A Mist kunoichi woke beneath a torn cloak, calling for the squad she had lost. Near the outer shelters, shinobi from the smaller allied nations were being helped onto their feet.
 
@@ -286,7 +278,9 @@ Naruto's voice was rough.
 
 Obito closed his eye.
 
-The revived were carried to the medical line. Sakura sent medics to check Neji, Shikaku, and Inoichi before allowing anyone to crowd them. Hinata stayed beside Neji. Shikamaru helped his father sit. Ino ran to find her mother.
+The revived who had returned at the battlefield were carried to the medical line. Sakura sent medics to check Neji and the other local survivors before allowing anyone to crowd them. Hinata stayed beside Neji.
+
+Shikamaru and Ino remained near the shelter. Their fathers had returned, but not to this camp. They would need a message from headquarters, and a safe route, before they could see them again.
 
 The camp had changed.
 
