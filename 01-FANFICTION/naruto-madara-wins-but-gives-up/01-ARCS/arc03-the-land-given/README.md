@@ -14,7 +14,7 @@ Madara enters the conference uninvited. He confirms that the territory is his im
 
 The territory is not a kingdom or a Hidden Village. It is internally self-governing and permanently neutral, with a small guard and no army. Sasuke is keeper/trustee, not king. Clause Six bars Sasuke personally from holding a governing seat in any of the Five Great Villages; it does not bar him from serving locally. The residents' permanent constitutional form remains undecided. The arc can establish the transfer and Sasuke's immediate acceptance of the keeper's duty, but it must not rush the later scene in which he consciously chooses the territory as his home after displaced residents begin arriving.
 
-Black Zetsu's thread develops in separate scenes. It remains Madara's creation, is missing from the world's attention, and now independently searches for a way to release Kaguya. Kaguya remains sealed and does not direct it. The Kage do not know about this search. The reader should gradually understand that the creature is pursuing an objective of its own.
+Black Zetsu's thread develops in separate scenes. It remains Madara's creation, is missing from the world's attention, and now independently searches for traces that may lead it to the seal holding Kaguya. The northern ridge is not Kaguya's prison; the prison's location remains unknown. Kaguya remains sealed and does not direct Black Zetsu. The Kage do not know about this search. The reader should gradually understand that the creature is pursuing an objective of its own.
 
 ## Chapter list
 
@@ -58,6 +58,10 @@ The chapter count is a result of the dramatic work required, not a target. This 
 - Black Zetsu remains Madara's creation. It independently seeks to release Kaguya, who remains sealed. Do not make it Kaguya's agent or reveal its plan to the conference participants.
 - Keep political scenes character-led. Avoid meeting minutes, procedural transcripts, or long speeches without meaningful challenge.
 - Preserve the project's prose constraints: short paragraphs, no em dashes, avoid formulaic contrast pivots, and show feelings through behavior as well as dialogue.
+
+## Draft terms that still need author review
+
+The current manuscript proposes additional transition protections: existing property claims carry over; residents may leave or sell their holdings; prior tax arrears remain with the authorities that imposed them; residence or bloodline cannot be used as grounds for conscription; and temporary guard contracts and limits are recorded publicly. These are working-draft terms, not locked canon until reviewed. The permanent government, the process for removing or replacing a keeper, the guard's exact size and oversight, and mutual-defence arrangements remain open.
 
 ## Open work after this arc
 
