@@ -108,6 +108,7 @@ The first audit pass has been applied to the working chapters. This is a targete
 
 - Aligned the chronology: Chapter 8's Kage discussion and Chapter 9's Konoha cemetery discovery occur on the third day. Chapter 11 closes the third-day sequence; the fourth and fifth days are accounted for before the sixth-day departures.
 - Kept Shikamaru and Ino at the ruined headquarters after Chapter 7. Chapter 11 now shows them there with Shikaku and Inoichi; Chapter 12 no longer relocates them to the battlefield camp without a journey.
+- Established Neji and Hinata's stretcher journey from the battlefield to Konoha, and the later medical convoy carrying Shikaku and Inoichi from headquarters to Konoha with Shikamaru and Ino. Their locations no longer disappear between recovery scenes and the six-month transition.
 - Separated the messenger-only service path from the stretcher-capable eastern crossing. The latter's capacity and inspection limits are kept consistent in Chapters 10–12.
 - Clarified the sixth-day stretcher movement as an attempted transfer and the seventh-day departure as Naruto's walking group.
 - Clarified that the Chapter 14 battlefield report was dispatched before Naruto's party left, avoiding the impression that a messenger overtook them without an established route.
