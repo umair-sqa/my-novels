@@ -241,9 +241,9 @@ Sasuke appeared behind him.
 
 Amenotejikara.
 
-The positions changed.
+He traded places with a broken pillar at Madara's flank. The shift gave him a narrow angle past the staff. Kusanagi drove toward Madara's exposed side.
 
-Madara stood where Sasuke had been. Sasuke's blade passed through the space where Madara's body had stood and struck a root.
+Madara twisted. The blade cut through the edge of his robe and scored his ribs before the staff swept across Sasuke's guard.
 
 Madara's staff swept sideways.
 
@@ -379,11 +379,11 @@ Madara looked at Sasuke.
 
 The boy's eyes remained fixed on him.
 
-"You could have taken the hit yourself," Madara said.
+"You spent your last defense on him," Madara said.
 
 Sasuke's answer was flat.
 
-"He's in the way."
+"He was in the way."
 
 Naruto turned. "What?"
 
@@ -391,11 +391,9 @@ Naruto turned. "What?"
 
 Madara watched the two of them.
 
-The dream had given every person what they wanted. It had made the world smooth. It had removed the need to choose between pain and another person.
+The dream had given every sleeper a version of what they wanted. It had removed the need to choose, to risk, or to live with another person's answer.
 
-Here, beneath the red moon, the boy had chosen to lose part of his defense.
-
-The world had not asked him to.
+Here, beneath the red moon, Sasuke had chosen to spend his defense on Naruto. The choice had cost him something. It had not been made for him.
 
 Madara turned away.
 
