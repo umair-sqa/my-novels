@@ -24,7 +24,7 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 ## 2. The Infinite Tsukuyomi: who is awake
 
 - **ESTABLISHED AU CANON:** Sasuke's Susanoo protects Team 7 and Obito when the Infinite Tsukuyomi spreads.
-- The protected, awake group is **Sasuke, Naruto, Sakura, Kakashi, and Obito**. Madara is also awake. Everyone else caught by the technique is asleep in a cocoon.
+- The protected, awake group is **Sasuke, Naruto, Sakura, Kakashi, and Obito**. Madara is also awake. **Edo Tensei reanimations are not caught by the Infinite Tsukuyomi** and remain reanimated and conscious; Minato is therefore awake during and after the casting. All other susceptible people caught by the technique are asleep in a cocoon.
 - Do not place Naruto, Sasuke, Sakura, Kakashi, or Obito inside a personal Infinite Tsukuyomi dream while they remain protected and awake.
 - Madara may observe the dreams of actual cocooned sleepers. A dream attributed to a named character must belong to someone actually caught by the technique.
 - Madara's perception can pass through the network in a compressed instant. The dream sequence may feel extended to him, while only a heartbeat passes on the battlefield. His body and active techniques do not pause; Limbo and the roots continue to pressure the Susanoo while his awareness moves through the dream network.
@@ -86,7 +86,7 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - Obito uses that Rinnegan to revive a limited group of people killed after the Ten-Tails returned, including Neji, Shikaku, and Inoichi. People who died before that point remain dead. Do not quote the approximately 40,000 figure until it has been checked against a reliable canon source.
 - Obito then revives Minato as penance. At Minato's request/with his consent, Obito finally revives Kushina, the exceptional act that costs him his life. Obito's hair turns white and his body fails. **Obito dies.**
 - There is no Obito trial and no lifelong restorative sentence in this continuity. Remove the earlier project's sentence concept from this project's canon and roadmap.
-- At the moment of the Infinite Tsukuyomi, Minato is present as an Edo Tensei Hokage, as in the war's canon run-up. He is not a living Hokage who survived the Nine-Tails attack.
+- At the moment of the Infinite Tsukuyomi, Minato is present as an Edo Tensei Hokage, as in the war's canon run-up. Edo Tensei reanimations are unaffected by the Infinite Tsukuyomi, so Minato remains awake and reanimated through the casting and immediate release. He is not a living Hokage who survived the Nine-Tails attack. The timing and method for ending his Edo Tensei state before Obito's later revival of him must be established explicitly; do not skip or contradict that transition.
 - Tsunade is the sitting Hokage during the immediate post-war period. Minato returns to life only after Obito revives him. He then resumes the office of Fourth Hokage; Tsunade yields the seat to him. There is no Sixth Hokage in this timeline; Kakashi does not take the seat. Minato's return does not erase Naruto's orphan childhood or the events that shaped him before the war.
 - Minato returns without Kurama's Yin half; Naruto retains it. Madara's release returns Kurama's Yang half to Naruto.
 - Neji returns without the Caged Bird Seal. Do not restore the seal to him after revival.
