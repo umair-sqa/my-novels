@@ -23,7 +23,7 @@ The four Edo Tensei Hokage — Hashirama, Tobirama, Hiruzen, and Minato — were
 ## Movement II — The New Balance
 
 ### Arc concept: Five Villages, One Envoy
-Minato resumes the Fourth Hokage's office only after the post-war emergency has passed and Konoha has completed a considered leadership transition. Tsunade remains Hokage through the emergency and recovery phase; the handover is planned as a substantial Arc 2 sequence, with village consultation, Minato's acceptance, formal confirmation by the Fire Daimyō, and a public transfer. Naruto takes up the joint envoy role for the five villages. The position is tested by competing national interests, distrust, and the need to coordinate reconstruction without creating a central world government by stealth.
+Minato resumes the Fourth Hokage's office only after the post-war emergency has passed and Konoha has completed a considered leadership transition. Tsunade remains Hokage through the emergency and recovery phase. Near the end of Arc 2, the handover must be a substantial sequence: Tsunade initiates the transition, senior shinobi and village leadership are consulted, Minato accepts the responsibility, the Fire Daimyō confirms/recognizes the appointment, and Tsunade publicly concludes her tenure before Minato takes office. Naruto takes up the joint envoy role for the five villages. The position is tested by competing national interests, distrust, and the need to coordinate reconstruction without creating a central world government by stealth.
 
 The exact legal source, term, accountability, funding, and authority of the envoy mandate must be defined before the story depends on binding orders.
 
