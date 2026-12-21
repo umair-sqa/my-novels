@@ -1,4 +1,4 @@
-# Chapter 12 — The People on the Map
+# Chapter 12: The People on the Map
 
 The meeting took place in the mill yard.
 
