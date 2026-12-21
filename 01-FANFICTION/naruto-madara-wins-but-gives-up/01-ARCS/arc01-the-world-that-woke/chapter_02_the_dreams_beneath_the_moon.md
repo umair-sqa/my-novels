@@ -2,7 +2,9 @@
 
 Madara left the battlefield without moving.
 
-His awareness passed through the roots and followed the threads connected to the moon. The God Tree carried the sleeping world beneath its branches. Each cocoon held a mind. Each mind held a world.
+His body remained before the Susanoo. Four Limbo shadows kept striking, and the roots continued to press against the blue armor. Only his awareness passed through the network. The entire passage would take less than a heartbeat outside.
+
+His awareness followed the roots and the threads connected to the moon. The God Tree carried the sleeping world beneath its branches. Each cocoon held a mind. Each mind held a world.
 
 He had expected the same answer from all of them.
 
