@@ -25,6 +25,7 @@ Sasuke's sword came down.
 The Yin-dark edge cut through the shadow's shape. It vanished into the air.
 
 Madara watched from above.
+
 Sasuke counted the roots.
 
 The first ring had risen around them. The second crossed behind it. The third came from beneath the broken ground. Their movement was too coordinated to be natural. Madara was directing them through the tree.
@@ -39,7 +40,7 @@ Naruto wiped his mouth. "Then we break out."
 
 Sasuke's eye shifted toward the far ridge. "Make him move."
 
-Naruto grinned.
+Naruto grinned. "Finally."
 
 He formed a dozen clones. They scattered in different directions, each carrying a portion of his chakra. Two ran along the ground. Four leapt toward the branches. The rest charged straight at Madara.
 
@@ -47,7 +48,7 @@ The first root struck.
 
 A clone burst into smoke.
 
-The second root swept low. Naruto's real body slid beneath it and drove a Rasengan into the trunk. The wood twisted. A crack ran through the branch network.
+The second swept low. Naruto's real body slid beneath it and drove a Rasengan into the trunk. The wood twisted. A crack ran through the branch network.
 
 Madara's gaze moved.
 
@@ -60,6 +61,7 @@ For an instant, the ring opened.
 Naruto moved through the gap.
 
 Madara's staff met him.
+
 The blow caught Naruto across the shoulder. He hit the ground and rolled, leaving a line of blood across the stone.
 
 Sasuke drove the Susanoo forward.
@@ -98,18 +100,6 @@ Madara raised the staff.
 
 The next exchange would end the boy's strength.
 
-
-The blow stopped the Rasengan and sent a shock through the ground. Naruto's arm went numb. He twisted before the follow-up and rolled beneath the staff.
-
-Sasuke appeared on Madara's flank.
-
-The sword carried a thin, dusk-dark sheen. Madara turned. Kusanagi struck his side and left a shallow wound.
-
-The wound began to close.
-
-The Yin chakra clung to it.
-
-Madara's expression changed by almost nothing.
 The staff struck the ground.
 
 A circle of force spread outward. The broken ridge collapsed beneath Naruto's feet. He jumped, but the ground rose with him, carrying him toward the roots.
@@ -118,13 +108,13 @@ Sasuke pulled the Susanoo's arm across the gap. Naruto landed against its palm. 
 
 Madara followed.
 
-A Limbo shadow appeared beside the Susanoo. Sasuke saw it move and turned the giant's head. The shadow's strike passed through the armor and struck the ground beyond.
+A Limbo shadow appeared beside the Susanoo. Sasuke saw it move and turned the giant's head. The shadow's strike passed through the armor and hit the ground beyond.
 
 Naruto sent a clone after it.
 
 The clone vanished.
 
-The second shadow attacked from the opposite side. Sasuke's Rinnegan tracked it, but the cooldown on his space-time shift had not passed. He used the Susanoo's sword instead, cutting through a pillar and bringing the stone down across the shadow's path.
+The second shadow attacked from the opposite side. Sasuke's Rinnegan tracked it, but the space-time shift was not available. He used the Susanoo's sword instead, cutting through a pillar and bringing the stone down across the shadow's path.
 
 The ground buckled.
 
@@ -143,7 +133,6 @@ For one breath, the two powers pressed against each other.
 Then Madara pushed.
 
 The Susanoo dropped to one knee.
-
 
 Sasuke withdrew before the staff could catch him.
 
@@ -187,14 +176,7 @@ When it settled, Naruto was on one knee. Sasuke's Susanoo had lost a section of 
 
 He had not needed to hurry.
 
-
-The boys had learned to use the ground against his invisible bodies. They adapted quickly. Their movements carried the memory of every exchange.
-
-He raised one hand.
-
-The roots answered.
-
-They rose in a ring around the battlefield, higher than the Susanoo. Their branches crossed overhead, cutting the sky into narrow strips.
+The roots rose in a ring around the battlefield, higher than the Susanoo. Their branches crossed overhead, cutting the sky into narrow strips.
 
 Naruto sent clones in every direction.
 
@@ -218,7 +200,7 @@ The roots split the ground between them.
 
 Naruto fell through the opening.
 
-"NARUTO!"
+"Naruto!"
 
 Sasuke thrust the Susanoo's arm downward. A root wrapped around the giant's wrist and pulled.
 
@@ -242,9 +224,7 @@ He traded places with a broken pillar at Madara's flank. The shift gave him a na
 
 Madara twisted. The blade cut through the edge of his robe and scored his ribs before the staff swept across Sasuke's guard.
 
-Madara's staff swept sideways.
-
-Sasuke blocked with Kusanagi. The force drove him through a broken ridge.
+The force drove Sasuke through a broken ridge.
 
 Naruto pushed himself up.
 
@@ -280,19 +260,31 @@ Sakura cut through one branch with a kunai and pulled Kakashi behind the Susanoo
 
 "Get them clear!" she shouted.
 
-Kakashi reached for her shoulder.
-
-"You're bleeding."
+Kakashi caught her sleeve. "You're bleeding."
 
 "Later."
+
+Obito pushed away from the armor. His legs nearly folded. Kakashi reached for him.
+
+"Don't."
+
+"You can't even stand."
+
+Obito looked toward Madara. "I can still see him."
+
+"That won't help us if you collapse."
+
+"Then keep me upright."
+
+Kakashi held his arm. Neither looked at the other.
 
 Madara looked down at the battlefield.
 
 He could end it.
 
-The boys had spent their strength. The kunoichi had no path through the roots. The silver-haired man had lost his eye and his power. The moon held the world.
+The boys had spent their strength. Sakura had no path through the roots. The silver-haired man had lost his eye and his power. Obito could barely stand. The moon held the world.
 
-He could kill the four of them and leave the dream untouched.
+He could kill the five of them and leave the dream untouched.
 
 Instead, he waited.
 
@@ -344,21 +336,13 @@ Naruto caught his shoulder.
 
 Madara stared at them.
 
-The answer had come without hesitation. Sasuke had moved before he could measure the cost. He had protected Naruto with the part of his defense that he could least afford to lose.
+The answer had come without hesitation. Sasuke had moved before he could measure the cost. He had spent part of his defense on Naruto.
 
-The battlefield blurred.
+A river surfaced in Madara's memory.
 
-A river.
+Two boys stood on opposite banks, throwing stones across the water. One stone skipped four times. The other managed three.
 
-Two boys.
-
-A hand reaching across the water.
-
-Hashirama's voice, carried by the wind.
-
-Madara blinked.
-
-The memory disappeared.
+The memory passed.
 
 Sasuke's Susanoo steadied itself. The broken forearm hung at its side. Naruto stepped in front of him, one hand raised.
 
@@ -374,19 +358,15 @@ The boys did not lower their guard.
 
 Madara looked at Sasuke.
 
-The boy's eyes remained fixed on him.
+"You spent your defense on him."
 
-"You spent your last defense on him," Madara said.
-
-Sasuke's answer was flat.
-
-"He was in the way."
+Sasuke's answer was flat. "He was in the way."
 
 Naruto turned. "What?"
 
 "Tch."
 
-Madara watched the two of them.
+Madara watched them.
 
 The dream had given every sleeper a version of what they wanted. It had removed the need to choose, to risk, or to live with another person's answer.
 
@@ -396,9 +376,7 @@ Madara turned away.
 
 "Enough."
 
-Naruto stepped forward.
-
-"Don't walk away!"
+Naruto stepped forward. "Don't walk away!"
 
 Madara stopped.
 
@@ -406,16 +384,36 @@ For a moment, the moon's reflection trembled in his eye.
 
 Then he vanished among the roots.
 
-The two boys remained on the broken ground.
+The Susanoo faded.
 
-Naruto looked at the place where Madara had stood.
+Sasuke landed hard. Naruto caught his arm before he hit the ground.
 
-Sasuke's Susanoo faded.
+"Don't."
 
-"He's leaving?"
+"Wasn't going to."
 
-"No."
+"Your knees disagree."
 
-Sasuke looked toward the God Tree.
+Sasuke pulled free. "Worry about yourself."
 
-"He's thinking."
+Naruto looked toward the roots where Madara had disappeared.
+
+"He's still out there."
+
+Sasuke followed his gaze.
+
+"Yes."
+
+"Then we go after him."
+
+"Not until we know where."
+
+Naruto looked back at him. "You think he's running?"
+
+"No." Sasuke wiped blood from his mouth. "I think he's deciding."
+
+Beyond them, Sakura was helping Kakashi lower Obito to the ground. The moon's red light remained unchanged.
+
+The battle had stopped.
+
+The world had not.
