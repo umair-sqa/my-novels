@@ -186,7 +186,7 @@ Naruto gave him a look.
 
 Minato almost smiled.
 
-A knock came at the door. Hiruzen's messenger stood outside with a second report. He had travelled from the battlefield by a separate relay and had been told to deliver it only to Tsunade or the village command.
+A knock came at the door. A messenger who had left the battlefield before Naruto's group departed stood outside with a second report. He had travelled by a separate relay and had been told to deliver it only to Tsunade or the village command.
 
 Naruto stepped aside.
 
