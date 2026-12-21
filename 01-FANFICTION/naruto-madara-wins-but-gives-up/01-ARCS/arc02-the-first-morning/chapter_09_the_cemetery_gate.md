@@ -1,6 +1,6 @@
 # Chapter 9 — The Cemetery Gate
 
-By the second morning, a patrolman had been assigned to check the cemetery wall. Minato and Kushina had remained near the graves through the previous day and night, too weak and uncertain to leave the place where they had returned.
+That same morning in Konoha, a patrolman had been assigned to check the cemetery wall. Minato and Kushina had remained near the graves through the previous day and night, too weak and uncertain to leave the place where they had returned.
 
 A section of the outer path had cracked during the night. The village was still waking in pieces. Some streets were crowded with people looking for relatives. Others stood empty, their doors open and their windows broken. The patrol had been sent to check the eastern boundary and the cemetery grounds before the next group of civilians was moved through the district.
 
