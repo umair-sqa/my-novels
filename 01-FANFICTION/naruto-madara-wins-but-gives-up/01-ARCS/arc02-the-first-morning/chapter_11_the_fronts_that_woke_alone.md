@@ -180,6 +180,8 @@ It was the first answer that day that did not sound like surrender.
 
 Night settled over the camp. The reports were divided by source, location, and certainty. Teams were assigned to the routes that could be checked. The samurai had found Mifune, but he remained where he was until the road and his injury allowed him to move.
 
+The fourth and fifth days brought more route inspections, small evacuations, and repairs to the supports. Reports arrived in uneven intervals. Some search teams returned with names; others returned with only a new stretch of ground that needed checking.
+
 For the first time, the alliance had a clearer picture of how far the damage reached.
 
 It was still only a picture.
