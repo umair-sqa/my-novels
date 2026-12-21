@@ -82,7 +82,7 @@ No one found the third.
 
 By the time they returned, the camp had begun to fill with people who had nowhere else to go. Some had been brought from the nearby hamlets. Others had woken beneath the roots and walked until their strength failed. The children stayed close to the adults who had found them. Medics marked the names of the injured on strips of cloth and tied them to the bed frames.
 
-Hiruzen had turned a flat section of broken wall into a working board. He divided it into four columns.
+Kakashi and a Konoha communications officer had turned a flat section of broken wall into a working board. Kakashi divided it into four columns.
 
 FOUND ALIVE.
 
@@ -208,11 +208,11 @@ The commander crossed out the mark.
 
 It was a small correction. It mattered.
 
-Tsunade returned to the shelter as the sun climbed above the ridge. She checked the triage board, listened to Sakura's report, and examined the revived shinobi. Then she stood beside Hiruzen's list.
+Tsunade returned to the shelter as the sun climbed above the ridge. She checked the triage board, listened to Sakura's report, and examined the revived shinobi. Then she stood beside Kakashi's list.
 
 "How many confirmed?"
 
-"Not enough to tell us what happened across the whole front," Hiruzen said. "Only the people who have reached this camp."
+"Not enough to tell us what happened across the whole front," Kakashi said. "Only the people who have reached this camp."
 
 "Then that is what we report. No totals beyond what we can verify."
 
@@ -234,7 +234,7 @@ Tsunade passed the message to Gaara.
 
 Gaara nodded and left.
 
-The board behind Hiruzen continued to fill.
+The board behind Kakashi continued to fill.
 
 Naruto stood beside Sakura as she wrote another name under INJURED.
 
