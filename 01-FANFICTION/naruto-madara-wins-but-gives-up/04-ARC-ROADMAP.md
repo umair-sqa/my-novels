@@ -1,6 +1,6 @@
 # Arc Roadmap
 
-**Status:** Arc 1 has a five-chapter first draft. Later movements remain concept-level planning; their chapter assignments are not approved.
+**Status:** Arcs 1–3 have working draft manuscripts. Arc 3 is the first post-war political arc; later movements remain concept-level planning and are not authorized for prose drafting.
 
 ## Movement I — The Dream Ends
 
@@ -20,10 +20,22 @@ The four Edo Tensei Hokage — Hashirama, Tobirama, Hiruzen, and Minato — were
 
 **Existing five-chapter draft sequence:** (1) the four Hokage are discovered bound in the fallen roots and freed; (2) they help establish the first rescue camp; (3) Obito's condition worsens, Naruto's Yang chakra heals him and awakens a Rinnegan, and Orochimaru releases the four Hokage; (4) Obito revives a limited group of people killed after the Ten-Tails returned, including Neji, Shikaku, and Inoichi; (5) Obito revives Minato, then Kushina at Naruto's request, and dies. These five chapters cover only the opening phase. Chapters 6–8 now extend the manuscript through battlefield accounting, the headquarters journey, and provisional Kage coordination. The remaining Arc 2 plan continues through Mifune's located arrival and substantive discussion, reports from other fronts, route assessment, staged evacuation, travel, Konoha's recovery, Naruto's eventual reunion with his parents, and the delayed Hokage transition. Mifune's last confirmed location is not yet established, so his meeting is not drafted until that is resolved. Minato does not resume the office of Fourth Hokage during the emergency or immediate recovery. Tsunade remains Hokage. Any later succession is a deliberate, non-emergency leadership decision. People who died before the Ten-Tails returned remain dead. Obito does not stand trial or receive a restorative sentence.
 
+## Arc 3 — The Land Given
+
+The Five Kage meet six months after the war to discuss post-war rebuilding: food, roads, ports, water, medical shipments, displaced people, and the limits of cross-border assistance. Naruto and Sasuke are not present. Naruto's later joint-envoy role and Sasuke's later decisions about the territory are not conference agenda items.
+
+Madara enters the conference uninvited. He tells the Kage that he has chosen a tract between the Land of Fire and the Land of Rivers and intends it to be transferred into a self-governing territory for Sasuke. The Fire and Rivers daimyō must execute the land transfer; the Five Kage are expected to recognize the borders and respect the territory's self-government. Madara makes clear that this is his imposed decision, not a freely offered reward. Sasuke has not yet been asked to accept the responsibility. The Kage challenge the terms but do not attempt an arrest, attack, or military solution they cannot credibly carry out.
+
+The territory's eventual terms remain those in the AU Canon: permanent neutrality, internal self-government, no subordination to Konoha, no Hidden Village, a small guard and no army, and Sasuke as keeper rather than king. Clause Six bars Sasuke personally from holding a governing seat in any of the Five Great Villages. The residents' permanent constitutional form remains undecided.
+
+Two brief, separate interludes show an unseen creature searching beneath old stone for traces of an ancient seal. Black Zetsu is not mentioned in the conference and is not known to the Kage. It remains Madara's creation but now pursues its own hidden effort to release Kaguya. The interludes foreshadow the search without naming Kaguya or explaining the objective.
+
+The arc does not appoint Naruto as envoy, place Sasuke at the conference, or resolve the territory's permanent institutions. Those developments belong later.
+
 ## Movement II — The New Balance
 
 ### Arc concept: Five Villages, One Envoy
-Minato may become Fourth Hokage only through a deliberate succession after the post-war emergency and immediate recovery phase have passed. Tsunade remains Hokage throughout that period. The succession is not an emergency measure or an automatic restoration of Minato's former title. Near the end of Arc 2, show Tsunade's independent decision about her tenure, meaningful consultation with the village, Minato's free acceptance of the responsibility, completion of the appropriate formal recognition, and a public, orderly transfer witnessed by Konoha. Naruto takes up the joint envoy role for the five villages. The position is tested by competing national interests, distrust, and the need to coordinate reconstruction without creating a central world government by stealth.
+Minato's deliberate succession to the Hokage office is completed at the end of Arc 2. Naruto's joint-envoy appointment is a later development, after the territory arrangement has been introduced and the need for a reliable cross-village channel becomes concrete. The appointment is tested by competing national interests, distrust, and the need to coordinate reconstruction without creating a central world government by stealth. It is not part of Arc 3 or the Five Kage conference in *The Land Given*.
 
 The exact legal source, term, accountability, funding, and authority of the envoy mandate must be defined before the story depends on binding orders.
 
