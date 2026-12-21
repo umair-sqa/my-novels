@@ -1,0 +1,373 @@
+# Chapter 3 — The Last Reanimation
+
+The tremor came from the broken trunk.
+
+A section of the God Tree had collapsed into the lower valley. Its branches crushed the remains of a watchtower and sent a wave of dust across the ridge.
+
+Hashirama raised a wooden wall between the camp and the falling debris.
+
+"Everyone down!"
+
+The wall caught the first branches. The rest broke against it and scattered across the slope.
+
+Tobirama was already moving.
+
+"Clear the eastern path. No one approaches the trunk until the ground settles."
+
+Hiruzen sent two teams toward the injured. Minato appeared beside Sakura with a stretcher, then vanished again before she could ask where he had found it.
+
+The four Hokage had become the spine of the rescue effort.
+
+They were also still dead.
+
+Naruto found Orochimaru near the edge of the camp. The pale man was examining a fragment of root with one finger.
+
+"You're the one who brought them back," Naruto said.
+
+Orochimaru looked up.
+
+"That is one way to describe it."
+
+"You can send them back?"
+
+Sasuke stood a few paces behind Naruto. His sword remained at his side.
+
+Orochimaru's gaze moved between them.
+
+"The Edo Tensei can be released. Their souls can return to the Pure Land."
+
+Naruto looked toward the four Hokage.
+
+"Then why haven't you done it?"
+
+"Because they were still needed."
+
+"Are they done being needed?"
+
+Orochimaru did not answer at once.
+
+Across the camp, Hiruzen was helping a medic lift a wounded shinobi. Hashirama held a branch above a group of survivors. Tobirama was directing a search team. Minato had just returned with another stretcher.
+
+"They have made themselves useful," Orochimaru said.
+
+Naruto stepped closer.
+
+"That's not what I asked."
+
+Sasuke caught Naruto's shoulder.
+
+"Let him finish."
+
+Orochimaru wiped the dirt from his fingers.
+
+"The technique can be undone. But the decision should be theirs. They know what it means to return."
+
+Naruto turned toward the four men.
+
+Hiruzen saw him first. He handed the stretcher to a medic and approached.
+
+"Is something wrong?"
+
+Naruto glanced at Orochimaru.
+
+"Can you go back?"
+
+Hiruzen's expression changed.
+
+"Yes."
+
+"All of you?"
+
+"Yes."
+
+Naruto looked toward Minato.
+
+His father had stopped beside the shelter. He was speaking with Kakashi, who had one hand pressed against Obito's chest to keep him from moving.
+
+Minato came over.
+
+"What is it?"
+
+"Orochimaru can release the Edo Tensei."
+
+Minato looked at the pale man. Then he looked at Hashirama, Tobirama, and Hiruzen.
+
+"Is that what you want?"
+
+Tobirama joined them.
+
+"The question is whether we are finished here."
+
+Hashirama glanced toward the wounded. "They have people who can continue the work."
+
+"Not enough people," Naruto said.
+
+Hiruzen rested one hand on his staff.
+
+"There will never be enough."
+
+Naruto looked at him.
+
+"You just got here."
+
+"And we have done what we could."
+
+The old man's voice was gentle. Naruto hated how calmly he said it.
+
+Minato placed a hand on his son's shoulder.
+
+"I need to speak with you before I go."
+
+Naruto's jaw tightened.
+
+"Then don't go yet."
+
+Minato did not answer.
+
+A shout came from the medical shelter.
+
+Sakura was calling for help.
+
+Obito had begun to convulse. His body jerked against the blankets. Kakashi held his shoulders while Sakura checked his pulse.
+
+Minato moved first.
+
+"Stay here," he told Naruto.
+
+He reached the shelter in a flash.
+
+Sakura looked up. "His chakra is collapsing."
+
+Obito's eye opened.
+
+"Don't waste time."
+
+Kakashi leaned closer. "You need to stay still."
+
+Obito tried to push him away. His arm fell.
+
+"How many?"
+
+"Three critical patients and a dozen who need treatment," Sakura said. "You aren't one of them right now."
+
+Obito's gaze moved toward Naruto.
+
+"Come here."
+
+Naruto entered the shelter.
+
+Obito's face was gray. The wound where the Ten-Tails had been torn from him had closed, but the damage beneath it remained. His remaining eye looked dull.
+
+"You said you would help," Obito whispered.
+
+Naruto looked at Sakura.
+
+"Can he survive?"
+
+"Not like this."
+
+Obito gave a short breath that might have been a laugh.
+
+"Then stop asking."
+
+Naruto knelt beside him.
+
+Golden chakra gathered around his palm. He pressed it against Obito's chest.
+
+The first wave passed through without response.
+
+Sakura watched the flow.
+
+"Slow down. You're flooding damaged tissue."
+
+Naruto drew back, then tried again. This time the chakra moved in a narrow stream. It followed the damage through Obito's body, closing ruptured pathways and restoring what had been torn away.
+
+Obito's fingers curled.
+
+The dull eye shifted.
+
+A dark ring formed around the pupil.
+
+Sakura stepped back.
+
+"Naruto."
+
+The ring widened. Tomoe appeared, then vanished beneath the new pattern. The eye changed again, settling into the concentric circles of a Rinnegan.
+
+Obito stared at the ceiling.
+
+Kakashi released his shoulders.
+
+"Is that..."
+
+Obito turned his head. The new eye followed the movement.
+
+"Yes."
+
+Naruto's hand remained against his chest.
+
+"What can you do with it?"
+
+Obito looked toward the rows of wounded beyond the shelter.
+
+"What I should have done before."
+
+Minato stood at the entrance.
+
+"Obito."
+
+Obito turned.
+
+"I know what you're thinking," Minato said. "You don't owe the world your life as payment."
+
+Obito looked at him.
+
+"I owe more than I can pay."
+
+"That doesn't give you the right to spend everyone else's lives deciding what happens next."
+
+Obito's eye narrowed.
+
+Minato stepped closer.
+
+"If you use that power, you do it with the people who will bear the cost standing here. No more deciding alone."
+
+Obito looked toward Naruto.
+
+Then toward Kakashi.
+
+"I'll tell you before I do anything."
+
+Sakura checked his pulse again.
+
+"You're not doing anything until I say you can sit up."
+
+Obito closed his eye.
+
+For once, he did not argue.
+
+Outside, the four Hokage waited.
+
+Orochimaru stood with his hands folded inside his sleeves. The choice had not been made for them.
+
+Hiruzen looked toward the shelter.
+
+"That boy still has a long road."
+
+Minato watched Naruto through the open entrance.
+
+"Yes."
+
+Hashirama placed a hand on Tobirama's shoulder.
+
+"Then we should leave him a world worth walking through."
+
+Tobirama looked at the broken ridge.
+
+"That will take more than a morning."
+
+"It will."
+
+Hiruzen turned toward Orochimaru.
+
+"We are ready."
+
+Naruto heard him.
+
+He stepped out of the shelter.
+
+"Wait."
+
+Minato met his eyes.
+
+The boy's hands were still stained with Obito's blood.
+
+"Can I talk to you first?"
+
+Minato nodded.
+
+"Of course."
+
+They walked a short distance from the camp. Neither spoke until the sounds of the wounded faded behind them.
+
+Naruto looked at the ground.
+
+"I don't know what I'm supposed to say."
+
+"You don't have to say anything."
+
+"You missed everything."
+
+Minato accepted the words.
+
+"I did."
+
+"You weren't there when I was a kid. You weren't there when I needed you."
+
+"I know."
+
+Naruto looked up. His eyes were bright, but he did not look away.
+
+"I wanted to meet you."
+
+Minato's mouth tightened.
+
+"I wanted to meet you too."
+
+A long silence passed.
+
+Then Naruto looked toward the camp.
+
+"They still need help."
+
+"They do."
+
+"Then help them until you can't."
+
+Minato nodded.
+
+"I will."
+
+They returned together.
+
+Orochimaru formed the seals.
+
+Hashirama stood with his hands at his sides. Tobirama looked once toward the village line beyond the ridge. Hiruzen rested both hands on his staff.
+
+Minato stood beside Naruto.
+
+The release began.
+
+Cracks of light spread across the four reanimated bodies. Their skin loosened into ash and paper. The Edo Tensei bindings peeled away.
+
+Hashirama looked toward the people working beneath his wooden shelter.
+
+"Keep building."
+
+Tobirama's eyes rested on Sasuke.
+
+"Do not mistake a quiet border for a safe one."
+
+Hiruzen looked at Naruto.
+
+"Keep asking questions. Especially when the answer is uncomfortable."
+
+Naruto swallowed.
+
+Minato's hand touched his shoulder.
+
+"Live, Naruto."
+
+The light rose around them.
+
+One by one, the four Hokage disappeared.
+
+Their souls returned to the Pure Land.
+
+The camp fell quiet for a moment.
+
+Then a medic called for help.
+
+Naruto turned toward the sound.
+
+He had no time to answer the silence.
