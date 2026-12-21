@@ -11,6 +11,7 @@ my-novels/
 │   └── dota-dragons-blood/
 ├── 01-FANFICTION/
 │   ├── naruto-the-world-madara-could-not-control/
+│   ├── naruto-madara-wins-but-gives-up/
 │   └── ember-of-the-fallen-leaf/
 ├── 02-ORIGINAL-NOVELS/
 │   ├── the-last-winter-of-wyrm/
