@@ -37,6 +37,8 @@ Refugees, masterless shinobi, samurai, displaced families, and people rejected b
 
 Core engines: water and food, housing, clinic, education, local security, contracts, representation, and the first public disputes.
 
+**Character-turning scene — Sasuke chooses the territory:** Place the private Naruto–Sasuke conversation after the first displaced residents have begun choosing to settle there and Sasuke has taken on visible, practical responsibility for their safety and daily needs. It should occur early-to-middle in this arc, after the treaty and Clause Six have been established, but before the territory's permanent institutions are settled in *The Charter*. The immediate experience of people trying to build a life there gives Sasuke a concrete reason to choose this responsibility. The conversation is the point where he consciously lets go of his old ambition to become Hokage and chooses to remain as keeper. Naruto challenges the implications, including the possibility of conflict with Konoha. This is not an Arc 2 scene and should not be forced into a numbered chapter until the surrounding arc outline is developed.
+
 ## Movement III — The People Who Were Hidden
 
 ### Arc concept: The Jar Room
