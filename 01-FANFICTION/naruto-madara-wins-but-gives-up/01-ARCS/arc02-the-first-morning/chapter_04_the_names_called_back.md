@@ -202,6 +202,12 @@ He closed his eyes.
 
 "Then we should find her."
 
+Across the camp, other survivors were waking.
+
+A Sand shinobi drew a ragged breath beside a medic from the Cloud. Farther down the line, two Stone shinobi clutched each other's arms as one of them tried to sit up. A Mist kunoichi woke beneath a torn cloak, calling for the squad she had lost. Near the outer shelters, shinobi from the smaller allied nations were being helped onto their feet.
+
+They had not all returned. Most of the dead remained dead. But the people who had opened their eyes did not belong to one village. Obito's chakra had reached casualties from across the Allied Shinobi Forces, not only Konoha.
+
 Obito's body shook.
 
 Sakura grabbed his shoulder.
