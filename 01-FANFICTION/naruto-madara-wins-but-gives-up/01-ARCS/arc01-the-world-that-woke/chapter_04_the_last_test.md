@@ -243,11 +243,9 @@ Sasuke's sword lowered a fraction.
 
 Madara looked at the boy for a long moment.
 
-The Uchiha district appeared behind his eyes. A red sunset. A brother carrying dango. A father waiting at the gate. A mother standing in the kitchen.
+The Uchiha district returned to his thoughts: the red crest above the gate, the narrow streets, the houses that had once held a clan. Madara knew what had been lost there. He did not need to borrow Sasuke's dream to understand the shape of that absence.
 
-He could have stayed there.
-
-He could have let the dream hold him too.
+He could have built a perfect version of it and stayed there.
 
 He had walked through those streets. He had watched the family he never knew and the clan he had left behind. The illusion had offered him the same peace it offered everyone else.
 
