@@ -3,13 +3,9 @@
 Madara stood beneath the God Tree.
 The air beneath the tree smelled of wet earth and crushed leaves. The battlefield beyond the roots had gone quiet. The moon's red light reached through the branches in long, narrow bars.
 
-Madara could hear the survivors moving.
+There were no survivors moving. Every person beyond the Susanoo lay suspended in a cocoon. The only sounds came from the roots shifting beneath the ground and the branches tightening around the sleepers.
 
-A wounded shinobi dragged himself across the ground. Someone called for a medic. A kunai struck stone and rolled to a stop.
-
-The sounds belonged to a world that had already lost.
-
-He had expected the end of war to sound different.
+Madara had expected the end of war to sound different.
 
 A branch shifted overhead. A cocoon turned slowly in the wind. The sleeper inside wore the forehead protector of the Mist.
 
@@ -29,6 +25,10 @@ The memory of Hashirama came with the motion.
 
 
 The roots moved around him. Their pale surfaces carried the chakra of the sleeping world. Every cocoon hung from a branch. Every life remained held inside the dream.
+
+His Rinnegan followed the flow beneath the bark. The roots drew chakra from each sleeper and carried it toward the trunk. The flow did not return. Beyond the battlefield, the same network ran beneath fields and forests. The ground above it had begun to gray. The tree was consuming the world that it claimed to preserve.
+
+The sleepers' bodies remained whole for now. The process had only begun. If he kept the technique in place, the tree would take more than their waking hours. It would take the people themselves.
 
 He placed one hand against the trunk.
 
@@ -137,9 +137,6 @@ Naruto's hands tightened.
 Madara looked at him.
 
 "Would you have left them with their pain?"
-Madara looked at him.
-
-"Would you have left them with their pain?"
 
 Naruto's mouth opened.
 
@@ -191,7 +188,9 @@ He had also seen what they did when the world gave them no reward for it.
 
 The younger one kept reaching for people who pushed him away. The older one had placed his own defense between a friend and an attack that would have broken him.
 
-Madara had spent decades calling that weakness.
+That image did not outweigh Hashirama's sacrifice. Madara had seen that sacrifice and still chosen this path. What he had not seen then was the end of the road he had chosen: a world where no one could grow, change, or choose again.
+
+Madara had spent decades calling such bonds weakness.
 
 He looked at the cocoon again.
 
