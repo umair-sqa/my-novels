@@ -26,7 +26,7 @@ Homura leaned forward. "Why now?"
 
 Tsunade rested both hands on the desk.
 
-"I accepted this office because Konoha needed a Hokage who would carry the village through a crisis. I have done that work. I have no intention of abandoning the people who still need us, but I do not intend to keep the office simply because I can."
+"I accepted this office because Konoha needed a Hokage who would carry the village through a crisis. I have done that work. The people who still need us will continue to have my support. I also know that holding the office indefinitely would serve neither them nor Konoha."
 
 One of the civilian representatives looked toward the others.
 
@@ -50,7 +50,7 @@ Koharu folded her hands.
 
 "That's true."
 
-"He died in office. His return is extraordinary, but extraordinary events do not establish a sound succession."
+"He died in office. His return changes nothing about the need for a sound succession. We still have to decide whether he is the right person to lead Konoha now."
 
 "Agreed."
 
@@ -70,7 +70,7 @@ The strategist opened his folder.
 
 "We should review the village's security needs, the state of the shinobi forces, and the command structure before discussing a candidate."
 
-"Do it," Tsunade said. "But understand what this meeting is not. It is not an emergency appointment. No one is being asked to take the office tomorrow. I am giving the village time to decide whether it wants a transition and who should carry it."
+"Do it," Tsunade said. "And understand this before we continue. No one is being asked to take the office tomorrow. This is a considered transition, not an emergency appointment. I am giving the village time to decide whether it wants a change and who should carry the responsibility."
 
 Koharu studied her.
 
