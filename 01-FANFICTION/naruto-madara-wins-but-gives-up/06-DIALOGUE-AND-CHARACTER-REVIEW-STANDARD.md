@@ -44,6 +44,13 @@ Flag these as concrete editorial problems when the manuscript supports the findi
 - Keep feelings legible through faces and bodies as well as dialogue. Avoid characters naming every emotion.
 - Retain the project's prose constraints: short paragraphs, no em dashes, and avoid formulaic "X, not Y" pivot sentences.
 
+## Battlefield dialogue
+
+- In active combat, dialogue should sound immediate and purposeful. Avoid casual, leisurely exchanges that make characters seem to have time for a discussion while an opponent is attacking.
+- Prefer short tactical prompts, warnings, challenges, and familiar character-specific banter. A line should reflect the pressure of the moment and lead naturally into an action or response.
+- Naruto's objections to Madara should remain grounded in people and lives he knows. Avoid making him sound primarily concerned with the status of the Five Kage, the alliance, or political institutions when the emotional point is the people caught in the technique.
+- Preserve the distinction between a character trying to persuade Madara and trying to make him answer. Sasuke's bluntness should not turn into an unnatural exchange merely to explain the scene.
+
 ## Important safeguard
 
 Do not manufacture speeches to satisfy this standard. Silence, action, letters, conflict, or a brief exchange may communicate more truthfully than a long conversation. Flag missing dialogue only when a meaningful belief, relationship change, or decision is otherwise unsupported or emotionally underdeveloped.
