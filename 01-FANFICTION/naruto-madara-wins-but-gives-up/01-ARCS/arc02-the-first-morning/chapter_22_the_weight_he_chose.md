@@ -1,0 +1,163 @@
+# Chapter 22 — The Weight He Chose
+
+Minato did not answer Tsunade that night.
+
+He went home to the small house the village had prepared for him and Kushina. Naruto was there, sitting at the table with a bowl of ramen gone cold. Kushina was repairing a tear in one of Naruto's jackets.
+
+Minato closed the door.
+
+"She asked you," Kushina said.
+
+He looked at her.
+
+"How did you know?"
+
+"Your face."
+
+Naruto set down his chopsticks.
+
+"Asked you what?"
+
+"To become Hokage."
+
+Naruto looked from his father to his mother.
+
+"And?"
+
+"I haven't answered."
+
+Kushina put the jacket aside.
+
+"Do you want it?"
+
+Minato sat opposite Naruto.
+
+"I don't know yet."
+
+"Then why are you thinking about it?"
+
+"Because the village asked me to consider it. Because Tsunade has decided to end her tenure. Because the work matters."
+
+Naruto leaned back.
+
+"That's a lot of reasons. None of them says you want it."
+
+Minato looked at him.
+
+"You're right."
+
+Kushina sat beside Naruto.
+
+"What would make you want it?"
+
+Minato was quiet for a long time.
+
+"I used to think the office was a promise. If I became Hokage, I could protect the village and give people a place where their children could grow up safely."
+
+He looked at Naruto.
+
+"I couldn't protect you from growing up alone."
+
+Naruto's jaw tightened.
+
+"No. You couldn't."
+
+Minato accepted the answer.
+
+"I won't use the office to make that right. And I won't take it because I think I can repay the village for my death. I need to know whether I can serve the village that exists now."
+
+Kushina reached for his hand.
+
+"Then go and see it."
+
+The next morning, Minato visited the rebuilt academy. He walked through the classrooms and spoke with the teachers. He went to the hospital and listened to the staff describe the changes made during the war. He met with the commanders who had rebuilt the village's security structure. He asked questions about the smaller allied nations and the new relay network.
+
+He did not ask for the old office back.
+
+He asked what the village needed.
+
+In the afternoon, he visited the memorial. The names of the dead had been cleaned and recut where the stone had cracked. He found the place where his own name had been carved.
+
+He stood there for a long time.
+
+Kushina joined him.
+
+"Do you want to?"
+
+Minato looked at the stone.
+
+"I want to serve. I don't know whether I deserve to."
+
+"Those aren't the same question."
+
+"No."
+
+She stood beside him.
+
+"Don't let guilt make the decision. Don't let the village's expectations make it either."
+
+Minato looked toward the street beyond the memorial.
+
+"I want to help build something that doesn't depend on one person being fast enough to reach every crisis."
+
+Kushina nodded.
+
+"Then say that."
+
+He turned toward her.
+
+"I'll accept."
+
+She held his gaze.
+
+"Because you want the work?"
+
+"Because I want to serve this village as it is now. Because I understand I can't return to the life I had before. Because I want to help make sure the next child doesn't grow up carrying the cost of decisions made by people who never saw him."
+
+Kushina touched his cheek.
+
+"Then accept."
+
+Minato returned to the Hokage's office that evening.
+
+Tsunade was reviewing the final consultation report. She looked up when he entered.
+
+"Have you decided?"
+
+"Yes."
+
+She set down the paper.
+
+"I will accept the responsibility, if the village confirms the transition and the Fire Daimyō gives formal recognition."
+
+Tsunade studied him.
+
+"You're not accepting because I asked?"
+
+"No. You asked me to consider it. I did."
+
+"And you understand that this is not the office you left?"
+
+"I do."
+
+"The village won't be the one you remember."
+
+"I know."
+
+"Naruto isn't going to become a child again."
+
+Minato's expression tightened.
+
+"I know that too."
+
+Tsunade stood.
+
+"Then we proceed."
+
+She offered her hand.
+
+Minato took it.
+
+There was no ceremony. No announcement. The decision still had to pass through the formal recognition and public transition. But for the first time, Minato had chosen the responsibility himself.
+
+It was enough to begin.
