@@ -94,7 +94,7 @@ Naruto stepped to the front of the giant's palm.
 
 Madara looked at him.
 
-"You trapped everyone I care about," Naruto said. "Granny Tsunade. Hinata. Iruka-sensei. You call that peace?"
+"You trapped everyone," Naruto said. "Granny Tsunade. Hinata. Iruka-sensei. You call that peace?"
 
 Madara's gaze passed over him to the cocoons.
 
