@@ -246,7 +246,7 @@ Naruto stepped forward.
 
 "Then open the door."
 
-Sasuke glanced at him. "Stop trying to make him answer."
+Sasuke glanced at him. "Stop trying to convince him."
 
 "Someone has to."
 
