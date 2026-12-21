@@ -54,4 +54,14 @@ It had no need to hurry. The seal had endured for ages. It would not break becau
 
 But it could be understood.
 
-Black Zetsu began clearing the next section.
+Above, a footstep crossed the watchpost floor.
+
+Black Zetsu flattened against the chamber wall.
+
+Madara's chakra was faint through the stone. It moved across the ridge, paused, then receded. The old man had not sensed the creature. He had no reason to search beneath the floor of his own shelter.
+
+Black Zetsu waited until the presence had gone.
+
+It had been created to carry out Madara's will. That purpose had ended when Madara abandoned the dream. Its next purpose belonged to no one else.
+
+The creature began clearing the next section.
