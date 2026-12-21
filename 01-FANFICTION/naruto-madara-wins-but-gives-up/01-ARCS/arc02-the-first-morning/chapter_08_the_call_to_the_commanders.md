@@ -122,7 +122,7 @@ The Raikage did not look satisfied. He did not object again.
 
 A messenger entered with a report from the eastern path. The team had reached the old service road and found the bridge beyond it broken. The bank could hold a line of people on foot, but not a loaded cart. The team had marked a higher crossing as unverified and would not send anyone across until it had been inspected.
 
-Tobirama's map had been updated.
+The route map Tobirama had drawn before his release had been updated.
 
 Tsunade read the report and passed it to Gaara.
 
