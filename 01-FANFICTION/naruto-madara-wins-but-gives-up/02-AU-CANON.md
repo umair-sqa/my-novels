@@ -52,7 +52,8 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 
 - **ESTABLISHED AU CANON:** Black Zetsu was created by Madara. It is not Kaguya Ōtsutsuki's agent, creation, messenger, or hidden mastermind in this continuity.
 - **Inherited rewrite decision applied:** Black Zetsu does not stab Madara, attempt to take the Ten-Tails, or get absorbed. It watches the moon and slips away during the rematch. Do not write the old betrayal, absorption, memory transfer, or Ten-Tails control-seam beats.
-- Its later motive and whereabouts are **UNRESOLVED**. Do not fill that gap by importing Kaguya's canon-agent role.
+- **ESTABLISHED PROJECT DIRECTION:** After Madara releases the Infinite Tsukuyomi and walks away, Black Zetsu remains missing from the world's attention and independently begins searching for traces that could help it release Kaguya. This is its own hidden objective. It remains Madara's creation; it is not retroactively made Kaguya's agent, creation, or messenger. Kaguya remains sealed and does not direct its actions.
+- Foreshadow this through brief, isolated scenes of Black Zetsu searching old places and remnants of the seal. Do not mention Black Zetsu in the Five Kage conference or give the Kage knowledge of its search. Do not reveal the full objective too early.
 - The Uchiha Stone Tablet was not secretly rewritten by Black Zetsu or by Kaguya Ōtsutsuki. Madara's decision to pursue the Infinite Tsukuyomi comes from his own interpretation of the history and technique recorded there. The tablet is not proof that Hagoromo endorsed Madara's plan.
 - Do not use Black Zetsu as a convenient device to deliver memories that Madara could not otherwise know.
 
@@ -76,8 +77,9 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - The gift fades over a period of up to one year. The more heavily it is used, the sooner it fades; forcing it hard can reduce the useful period to roughly six months. It is strong early, thins with use, and is gone by the later founding period.
 - Naruto and Sasuke must not be written as having unlimited, permanently replenished Six Paths power.
 - Naruto's Sage Art and Sasuke's Rinnegan remain important parts of their abilities. Their exact later ceilings must be checked against the shared Naruto reference and the approved character/power bible.
-- The earlier rewrite later develops Naruto's Asura-linked Wood Style and Sasuke's Wood Style after he receives Hashirama's cells from Obito. These are later power developments, not Arc 1 defaults; confirm their placement in this project's later outline before drafting them.
-- Sasuke has one Rinnegan at the end of Arc 1. Do not give him two Rinne Sharingan in Arc 1. The later Obito/Rinnegan development belongs after Obito's death and must not be pulled forward.
+- Naruto is Ashura's inheritor. This inheritance does not automatically grant him Wood Style.
+- Sasuke has Hashirama cells implanted by Kabuto. Their presence does not mean Sasuke has awakened Wood Style. As of the Five Kage conference, neither Naruto nor Sasuke has Wood Style; do not introduce it without a separately established future development.
+- Sasuke has one Rinnegan at the end of Arc 1. After Obito's death, Sasuke absorbs Obito's newly awakened Rinnegan. This is absorption, not surgical transplantation or replacement of an eye. Sasuke possesses both Rinnegan by the time of the Five Kage conference. The acquisition is revealed later through a memory; do not stage it as a present-day conference event or imply that Sasuke only obtains the eye after the conference.
 
 ## Four reanimated Hokage during the Infinite Tsukuyomi
 
