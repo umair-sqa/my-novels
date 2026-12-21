@@ -2,7 +2,7 @@
 
 Obito did not sleep.
 
-Sakura had ordered him to rest. He had closed his eye and waited until she left. Then he sat upright and looked toward the dark ridge.
+Sakura had ordered him to rest. He had closed his eye and waited until she left. Then he sat upright and looked toward the dark ridge. His hands were still numb from the first use of Rinne Rebirth. The fingers of his left hand trembled when he tried to close them.
 
 Naruto found him there.
 
@@ -24,7 +24,7 @@ Obito looked at him.
 
 "Minato."
 
-"Your father."
+"Your dad."
 
 Naruto looked toward the fires.
 
@@ -86,9 +86,33 @@ Obito nodded.
 
 "All right."
 
-Sakura checked Obito once more before allowing the attempt. She warned him that the strain could kill him. He listened without interruption.
+Sakura checked Obito once more before allowing the attempt. His pulse was weak, and his skin had grown cold. She told Minato and Naruto what she had told Obito: the first revival had taken a great deal from him. This second use would consume what remained of his strength. She could not promise he would survive it.
 
-Then she stepped away.
+Minato looked at Obito. "You understand?"
+
+"I do."
+
+"Then I won't pretend this is a small price."
+
+Obito nodded.
+
+Kakashi remained beside him. "You spent years making choices for everyone else. Don't make this one alone."
+
+Obito looked at him.
+
+"I spent years looking for a way to bring you back," Kakashi said. "I won't tell you that this makes anything right."
+
+"I'm not asking you to."
+
+"Good."
+
+Obito lowered his gaze. "I know what I did to you."
+
+Kakashi's jaw tightened. "Then stay here long enough to hear what the people you bring back have to say."
+
+Obito gave no promise.
+
+Then Sakura stepped away.
 
 The Rinnegan opened.
 
@@ -126,6 +150,8 @@ The first face he saw was his son's.
 
 Naruto's mouth opened. No words came.
 
+Then, barely above a whisper, he said, "Dad."
+
 Minato raised one hand and touched his cheek.
 
 "You're here."
@@ -136,7 +162,9 @@ Minato held him.
 
 Kakashi looked away.
 
-Obito lay on his side. Blood darkened his sleeve. The Rinnegan remained open, but its pattern had begun to blur.
+Obito lay on his side. Blood darkened his sleeve. The Rinnegan remained open, but its pattern had begun to blur. His breathing came in short, shallow pulls.
+
+Sakura pressed two fingers to his neck. "The second use has taken the rest of what his body was holding together. Another use will kill him."
 
 Minato lifted his head.
 
@@ -192,13 +220,15 @@ For a moment, the camp seemed to fall away. There was only the boy Obito had bee
 
 Minato's voice lowered.
 
-"If you do this, you do it because she deserves to live. Not because you think dying will settle what you did."
+"If you bring her back, let it be because she deserves the life ahead of her. Your death won't settle what you did."
 
 Obito closed his eye.
 
-Then he opened it again.
+When he opened it again, he looked directly at Minato.
 
-"Understood."
+"I want her to have the years you took from her. I won't call my death payment."
+
+Minato held his gaze for a moment, then nodded.
 
 Minato looked at Naruto.
 
@@ -218,7 +248,7 @@ Obito turned his Rinnegan toward the ground.
 
 The chakra gathered again.
 
-This time it came slowly. The air pressed against the shelter. The fires bent toward the center of the camp. Obito's body arched. Kakashi reached for him, but Sakura held out an arm.
+This time it came slowly. The air pressed against the shelter. The fires bent toward the center of the camp. Obito's body arched. His fingers curled once, then stopped responding. Kakashi reached for him, but Sakura held out an arm.
 
 "Wait."
 
@@ -338,35 +368,31 @@ She did not make a speech. There was too much work waiting.
 
 Minato stepped closer.
 
-"The office is yours until the village is ready."
+"I remain Hokage while the village is still in emergency."
 
-Tsunade gave him a tired look.
+Minato nodded. "You should."
 
-"The office was never mine to keep."
+Tsunade studied him. "When the surviving command staff and village administration can meet, I'll put your return before them. Until then, I hold the office."
 
-"You held it when there was no one else."
+"I won't ask you to surrender it because Obito brought me back."
 
-"And I'll hold it until you're ready to take it."
+"Good. The village needs more than a miracle. It needs a decision it can stand behind."
 
-Minato glanced toward the camp.
+---
 
-"I need to help here first."
+The first evacuation was complete before the surviving senior shinobi and village administrators gathered. Tsunade stood before them with Minato at her side. She gave them the facts of his return, Obito's death, and the work still facing the village.
 
-"Then help here. The village can wait until the wounded are moved and the roads are safe."
+Then she spoke plainly.
 
-He nodded.
+"I took the office when Konoha needed a Hokage. I have held it through this war and its aftermath. Minato has returned alive. I believe he should resume the office he once held, and I am prepared to yield it."
 
-When the surviving Leaf shinobi gathered later, Tsunade stood beside him.
+The room did not answer at once. Questions followed. Minato answered them without claiming that his former title gave him an automatic right to command.
 
-She did not present his return as a miracle that erased what had happened. She told them the Fourth Hokage had been restored to life through Obito's final act. She told them Obito was dead. She told them the work ahead would not be easy.
+When the surviving leadership accepted the transfer, Tsunade turned to him.
 
-Then she turned to Minato.
+"The office was mine to hold, and I held it. Now the village needs you."
 
-"The seat is yours."
-
-Minato looked at the people gathered before him. Some were crying. Others watched in silence. A few still looked at him as if they expected the dead to disappear again.
-
-He bowed his head.
+Minato bowed his head.
 
 "I will serve."
 
