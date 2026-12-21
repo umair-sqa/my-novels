@@ -1,8 +1,6 @@
 # Chapter 6 — The Names on the Board
 
-The first report after Obito's death was not a casualty count.
-
-It was a request for more stretchers.
+The first report after Obito's death asked for more stretchers.
 
 Sakura heard it while she was washing blood from her hands. The medic who delivered it had mud up to his knees and a strip of cloth tied around his forehead.
 
@@ -254,7 +252,7 @@ Naruto looked across the camp. There were people who had been brought back from 
 
 The war had ended.
 
-The work had not.
+The work continued.
 
 By late morning, the camp had one reliable list, two inspected foot approaches, no confirmed wagon road, and more wounded than the medical teams could treat at once.
 
