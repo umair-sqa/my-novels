@@ -1,6 +1,6 @@
 # Arc 01 — The World That Woke
 
-**Status:** First-draft manuscript; continuity correction pass applied  
+**Status:** Revised five-chapter draft; continuity and dialogue pass applied  
 **Chapters:** 5  
 **Scope:** Madara's victory, his passage through the Infinite Tsukuyomi, the rematch with Naruto and Sasuke, the cost of the dream, and his voluntary release.
 
@@ -47,10 +47,19 @@ The release is not a defeat, a death, or a redemption. Madara frees the tailed b
 12. The draft said the villages had lost their leaders while also saying the Five Kage were waking. It now distinguishes living leaders from a broken chain of command.
 13. The five witnesses are identified; the public account may be disputed rather than silently replaced by the claim that Naruto and Sasuke defeated Madara.
 
+## Revision pass
+
+- Reworked all five chapters to give Naruto, Sasuke, Sakura, Kakashi, Obito, and Madara more distinct voices and purposeful exchanges.
+- Added disagreement and character-specific reactions where the action changes the group's decisions, without turning every scene into a philosophical debate.
+- Strengthened the dream sequence through ordinary moments, repeated scenes, and the limits of what the illusion can restore.
+- Made the God Tree's chakra extraction and the non-growing nature of the dream the primary cause of Madara's release decision. Sasuke's protection of Naruto and the witnesses' objections remain supporting pressures.
+- Kept the immediate aftermath focused on rescue and uncertainty so Arc 2 retains the work of large-scale recovery.
+- Clarified that Madara's memories of his family and clan are memories, not a personal Infinite Tsukuyomi dream.
+
 ## Remaining Arc 1 checks
 
 - Verify exact physical duration and subjective duration before assigning a precise number of years to any sleeper.
 - Check every named dreamer against the protected/waking roster.
 - Keep Madara's ability to reassert the moon reflection as a continuing threat; do not imply he has been permanently neutralized.
 - Check the exact timing of the later Obito revival sequence and Minato's return before drafting Arc 2.
-- The five chapters remain drafts. A prose/style polish is still separate from this continuity correction pass.
+- This remains a revised draft, not a locked final manuscript. A later line edit should check combat geography, exact technique mechanics, and chapter pacing against the full Naruto reference.
