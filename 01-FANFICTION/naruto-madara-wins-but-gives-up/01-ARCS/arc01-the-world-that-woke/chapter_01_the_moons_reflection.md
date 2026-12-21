@@ -47,6 +47,8 @@ They had fought on the same side during the war. Now the tree held them in the s
 
 He looked away.
 
+Among the suspended figures stood Minato Namikaze, the Fourth Hokage. Pale branches had closed around his reanimated body, holding the Edo Tensei shinobi alongside the living. His face was turned toward the sky, frozen beneath the moon's reflection.
+
 The red light reached beyond the battlefield. It passed over the distant mountains and the plains beyond them. The villages had fallen silent. No signal fires burned. No messenger hawks crossed the sky. The armies that had gathered to stop him were suspended above the ground, their weapons still in their hands.
 
 He had spent a lifetime imagining this silence.
@@ -112,7 +114,7 @@ Sasuke's eye followed him through the Susanoo's open face.
 
 "Tch."
 
-Naruto stepped forward. "You trapped everyone. My dad, the other Kage, the whole alliance. You call that peace?"
+Naruto stepped forward. "You trapped my father. Minato. The Fourth Hokage. The other Kage, the whole alliance. You call that peace?"
 
 Madara looked past him.
 
