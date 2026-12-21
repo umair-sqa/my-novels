@@ -6,9 +6,9 @@
 
 ## Arc purpose
 
-The world wakes into the consequences of the Infinite Tsukuyomi. The immediate crisis is physical and personal: people fall from cocoons, roots collapse through settlements, survivors search for family, and the wounded need treatment before any political settlement can begin.
+The world wakes into the consequences of the Infinite Tsukuyomi. The roots lower sleepers from their cocoons and release them onto the ground before withdrawing, so the release itself does not cause mass falls or crush the people being freed. The immediate crisis is physical and personal: survivors search for family, damaged infrastructure creates hazards, and the wounded need treatment before any political settlement can begin.
 
-The four reanimated Hokage were conscious during the Infinite Tsukuyomi but physically immobilized by the God Tree's roots. They could not join the fight against Madara. Once freed, they contribute directly to rescue and recovery before returning to the Pure Land.
+The four reanimated Hokage were conscious during the Infinite Tsukuyomi but physically immobilized by the God Tree's roots. They could not join the fight against Madara. Once freed, they contribute directly to rescue and recovery before returning to the Pure Land. The other Kage and surviving shinobi released in the same battlefield area also help with triage, debris removal, route clearance, search teams, and evacuation. This assistance is local: distant villages and countries receive no sudden outside rescue force and must recover with whoever wakes there.
 
 Obito's final acts are not a clean redemption. He revives a limited group of people killed after the Ten-Tails returned, then Minato, then Kushina at Minato's request. Obito dies. Minato returns as a living person and resumes the office of Fourth Hokage.
 
@@ -51,3 +51,11 @@ Obito's final acts are not a clean redemption. He revives a limited group of peo
 - Check the chronology of Tsunade's transfer of office and Minato's ability to resume duties.
 - This is a first draft, not a locked final manuscript. A later pass should review emotional pacing, battle-to-recovery transitions, character voice, and exact jutsu mechanics.
 
+
+
+## Additional recovery continuity
+
+- The God Tree roots lower cocooned sleepers to the ground and open/release them gently before withdrawing. People may wake weak, disoriented, or already injured, and infrastructure may still collapse as roots retreat, but the release itself does not drop or crush sleepers.
+- The five Kage present in the battlefield area — Tsunade, Gaara, A, Mei, and Ōnoki — join the immediate recovery once released. Their work is shown through practical contributions rather than a roll call.
+- Surviving shinobi from the allied forces also form local search, carrying, medical-support, and route-clearing teams.
+- This help does not extend magically across the world. The Kage and shinobi on the battlefield can only assist people within reach; distant villages, smaller nations, and settlements must wake and organize their own recovery.
