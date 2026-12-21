@@ -1,4 +1,4 @@
-# Chapter 11 — The Guard They Can Afford
+# Chapter 11: The Guard They Can Afford
 
 A arrived at the territory before the survey party returned.
 
@@ -186,14 +186,74 @@ A glanced at him.
 
 "I don't agree with you. I agree the guard shouldn't become an army."
 
-The distinction seemed to irritate A more than an argument would have.
+They walked toward the mill settlement. Two men were repairing the road where the bank had sunk. One held a shovel while the other set stones into the gap.
 
-Gaara started walking again.
+A watched them.
 
-"Then we have one thing settled."
+"Who pays them?"
 
-"No," A said. "We have one thing written down."
+"The settlement," Gaara said. "For now."
 
-They continued toward the settlement.
+"From what?"
 
-The distinction followed them.
+"Whatever they have."
+
+"That's not enough."
+
+"No," Gaara said. "It isn't."
+
+Sasuke stopped beside the workers.
+
+"How long?"
+
+The older man wiped his forehead.
+
+"Another day if the weather holds."
+
+"Can a cart pass?"
+
+"Not yet."
+
+"Then mark the road. No one sends a cart through until you say it's ready."
+
+The younger worker looked at Sasuke.
+
+"Who are you?"
+
+"Sasuke."
+
+"Are you the keeper?"
+
+"Maybe."
+
+The man looked toward the others.
+
+"Then tell them we need tools. The old shovels keep breaking."
+
+Sasuke looked at the broken handle beside the road.
+
+"Make a list."
+
+A watched him.
+
+"That is what you think a keeper does?"
+
+"Today."
+
+A said nothing.
+
+The men returned to work. Sasuke continued toward the settlement.
+
+A fell into step beside Gaara.
+
+"He doesn't know what he's doing."
+
+Gaara looked at the road.
+
+"Neither do we."
+
+"That's supposed to reassure me?"
+
+"No."
+
+They followed Sasuke toward the mill.
