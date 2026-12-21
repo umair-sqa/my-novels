@@ -120,7 +120,7 @@ Naruto entered the shelter.
 
 "Who are you bringing back?"
 
-"Neji. Shikaku. Inoichi. Others who died after the Ten-Tails returned. I can reach beyond this field, but I can't choose everyone. The power will fail before I can restore more than a handful."
+"Neji. Shikaku. Inoichi. Others who died after the Ten-Tails returned. I can reach beyond this field, but I can't choose everyone. The power will fail long before I can restore them all."
 
 Hinata stood behind Naruto. Her hands were clasped together.
 
@@ -230,7 +230,7 @@ A short distance away, Inoichi Yamanaka returned where he had died. He pushed hi
 
 Neither Shikamaru nor Ino was there. They were still at the battlefield camp, many miles away. The two men had returned at the places where they had died; Rinne Rebirth had not carried them to their families.
 
-Back at the battlefield camp, other survivors were waking.
+Back at the battlefield camp, the people who had fallen on this front were waking.
 
 A Sand shinobi drew a ragged breath beside a medic from the Cloud. Farther down the line, two Stone shinobi clutched each other's arms as one of them tried to sit up. A Mist kunoichi woke beneath a torn cloak, calling for the squad she had lost. Near the outer shelters, shinobi from the smaller allied nations were being helped onto their feet.
 
