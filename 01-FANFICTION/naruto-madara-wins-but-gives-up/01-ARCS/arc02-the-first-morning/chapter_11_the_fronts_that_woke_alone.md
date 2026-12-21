@@ -4,7 +4,7 @@ The first report from beyond the eastern ridge arrived late on the third day.
 
 It came with a runner who had lost one sandal and a medic who had tied his own sleeve around a wound in his side. They had walked most of the distance. The last stretch had taken them along a dry streambed because the old road had split beneath the roots.
 
-Hiruzen read the message twice.
+Kakashi read the message twice.
 
 "Where is the rest of the team?"
 
@@ -14,7 +14,7 @@ Hiruzen read the message twice.
 
 "Twenty-three confirmed. More may be under the western storehouse. We couldn't reach it."
 
-Hiruzen looked toward Tobirama.
+Hiruzen looked toward the route captain.
 
 "Can we send a stretcher team?"
 
