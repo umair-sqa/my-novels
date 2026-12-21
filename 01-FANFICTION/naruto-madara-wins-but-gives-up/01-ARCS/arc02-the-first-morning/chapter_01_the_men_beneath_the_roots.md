@@ -198,9 +198,9 @@ Minato lowered his hand. "We'll talk. I promise."
 
 Naruto nodded, though the promise could not give him back the years.
 
-A shout came from the lower field.
+A shout came from the lower field, beyond the battlefield's western edge. The roots had crossed the nearby hamlets and farming plots before retreating; people from those homes were still trapped beneath the coils.
 
-"More people beneath the roots!"
+"More civilians beneath the roots!"
 
 Tobirama was already moving.
 
@@ -208,7 +208,7 @@ Tobirama was already moving.
 
 Hiruzen picked up his staff.
 
-"Medical teams to the western ridge. Civilians and wounded away from the trunk. No one goes under a suspended branch without a brace."
+"Medical teams to the western ridge. Bring the civilians in from the hamlets into the open field. Keep children with their families when you find them. Move the wounded away from the trunk. No one goes under a suspended branch without a brace."
 
 He turned toward Sakura.
 
