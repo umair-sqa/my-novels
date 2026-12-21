@@ -78,7 +78,7 @@ The departure board changed. Names moved down. Two people who had expected to le
 
 The departures continued in smaller groups.
 
-By midday, a message arrived from the ruined headquarters. The second crossing had held under the latest test. Shikaku and Inoichi had been moved beneath a safer shelter, but neither could travel far. Shikamaru and Ino remained with them, helping the headquarters survivors while the medics monitored their fathers. The message asked the battlefield camp to send another medical team when the route could support it.
+By midday, a message arrived from the ruined headquarters. The stretcher-capable eastern crossing had held under its latest test. Shikaku and Inoichi had been moved beneath a safer shelter, but neither could travel far. Shikamaru and Ino remained with them, helping the headquarters survivors while the medics monitored their fathers. The message asked the battlefield camp to send another medical team when the route could support it.
 
 The reply was sent before the afternoon group departed. No one at headquarters would be moved until the route team confirmed the crossing from both ends.
 
