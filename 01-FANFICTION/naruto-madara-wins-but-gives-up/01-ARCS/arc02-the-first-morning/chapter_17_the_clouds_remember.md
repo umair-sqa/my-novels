@@ -6,7 +6,7 @@ He came with a Cloud medical escort and a sealed report from the division that h
 
 He entered the hospital courtyard with a walking stick in one hand and a grin on his face.
 
-"Yo! Where's the man who vanished from the world and came back with a new plan?"
+"Yo! Where's the man who slipped out of sight, then came back from the dead and walked into daylight?"
 
 Naruto turned from the bench.
 
@@ -16,7 +16,7 @@ Bee lifted his free hand. "The one and only."
 
 Naruto crossed the courtyard and clasped his forearm. Bee pulled him into a quick shoulder bump.
 
-"You're looking alive, kid."
+"Still on your feet? That's a welcome sight."
 
 "Same to you."
 
@@ -30,7 +30,7 @@ Naruto nodded.
 
 Bee's eyes moved to the second-floor window.
 
-"Then I should say hello."
+"Then I'll go say hello, if he's feeling right."
 
 Minato came out with Kushina a few minutes later. He walked without the stick now, though the medic still watched him from the doorway. Kushina had one hand around his arm.
 
@@ -44,37 +44,37 @@ Minato looked at him. "Bee."
 
 Bee stepped forward. His grin returned, thinner around the edges.
 
-"Thought you were gone for good."
+"Thought you were gone for good, lost beyond the night."
 
 "I was."
 
-"That's a rough way to take a vacation."
+"That's one long vacation, no end in sight."
 
 Kushina laughed before Minato could answer.
 
-Bee bowed to her. "Kushina. It's good to see you."
+Bee bowed to her. "Kushina, good to see you. You're looking bright."
 
 "And you."
 
 Bee looked back at Minato.
 
-"I kept telling the old man you were the kind of shinobi who'd show up when things got impossible."
+"Kept telling the old man you'd show when the odds got steep; you're the kind who turns up when the world cuts deep."
 
 Minato's expression softened. "I'm sorry I wasn't there."
 
 Bee shook his head.
 
-"You don't owe me that. You owe Naruto the years. You owe Kushina the years. The rest of us can be glad you're standing here."
+"Save your sorry for the years they lost. Naruto and Kushina paid that cost. We're glad you're here. That's true enough. Don't make this harder than it already was."
 
 Minato looked toward Naruto.
 
 Bee followed his gaze.
 
-"Your boy's been carrying a lot."
+"Your boy's been carrying more than his share, still standing straight, still getting there."
 
 "I know."
 
-"No," Bee said gently. "You're learning."
+"Nah," Bee said gently. "You're learning. Give it time; a father's work won't fit one line."
 
 Minato accepted the correction.
 
@@ -82,7 +82,7 @@ They sat in the courtyard. Bee told them about the northern outpost: the roof th
 
 Naruto listened as Bee described the Raikage's first message.
 
-"He sent three orders," Bee said. "One to find me, one to secure the road, and one telling everyone not to do anything stupid."
+"Three orders, sharp and tight: find Bee, secure the road, keep fools out of sight."
 
 Kushina glanced at Minato. "That sounds familiar."
 
@@ -92,11 +92,11 @@ Bee looked at him. "You remember the old days?"
 
 "I remember you making up verses about my hair."
 
-"Great hair deserves great verses."
+"Great hair, great flair, deserves a rhyme; I've been polishing that one for some time."
 
 "Your rhymes were terrible."
 
-Bee leaned back, offended. "History will judge me kindly."
+Bee leaned back, offended. "History will rhyme with me in time."
 
 Naruto laughed.
 
@@ -108,33 +108,33 @@ Later, when Kushina went inside for her examination, Bee stayed with Minato and 
 
 "There's something I wanted to ask," Minato said. "How did you keep the Cloud unit together?"
 
-Bee shrugged. "We found people. We moved them. We kept moving until the next person could take over."
+Bee shrugged. "We found the hurt and moved them through; passed on the work as the next team came through."
 
 "That's all?"
 
-"That's a lot."
+"That's plenty. Every life takes time."
 
 Minato nodded.
 
 Bee looked at him for a moment.
 
-"You don't have to become the Fourth Hokage again just because you came back."
+"Don't mistake your second chance for a call to wear the hat; you get to choose what comes after that."
 
 Minato's eyes shifted toward the village.
 
 "I know."
 
-"Do you?"
+"You sure? Have you thought that through?"
 
 Naruto looked between them.
 
 Bee rested his elbows on his knees.
 
-"People will want the old story. The Yellow Flash returns. The Fourth takes the hat again. Everybody gets to pretend the missing years were a bad dream."
+"They'll want the old tale, neat and bright: Yellow Flash returns, the hat fits right. They'll skip the years, the hurt, the cost, and call it found what never was lost."
 
 Minato did not answer.
 
-"Don't let them write it for you," Bee said. "And don't let them write it for Naruto."
+"Don't let them write your part for you, or tell your son what he must do."
 
 Naruto looked down at his hands.
 
@@ -144,23 +144,23 @@ Minato turned toward him.
 
 Bee stood and stretched his shoulders.
 
-"Good. Then come visit the Cloud when the medics stop treating you like a glass vase."
+"Good. Come visit Cloud when the medics say you're sound; I'll show you every decent place in town."
 
 "That may take a while."
 
-"I'll bring a bigger vase."
+"I'll bring a bigger vase, built strong to last."
 
 Kushina returned to the courtyard and caught the last line.
 
 "Don't encourage him."
 
-Bee grinned. "I would never."
+Bee grinned. "Wouldn't dream of it, no way; I'm a model guest today."
 
 They laughed again.
 
 The meeting was brief. Bee had to return to the Cloud delegation, and Minato was not cleared for a long visit. Before leaving, Bee clasped Minato's forearm.
 
-"Good to have you back."
+"Good to have you back, that's plain; thought I'd never see you again."
 
 Minato returned the grip.
 
@@ -168,7 +168,7 @@ Minato returned the grip.
 
 Bee turned to Naruto.
 
-"Keep him honest."
+"Keep him sharp, keep him true; he's got years of catching up to do."
 
 Naruto looked at his father.
 
@@ -176,7 +176,7 @@ Naruto looked at his father.
 
 Kushina smiled.
 
-Bee walked out through the hospital gate, his voice carrying one last improvised verse into the street. The words were terrible. The rhythm was better.
+Bee walked out through the hospital gate, already fitting the day into a verse. His voice carried back across the courtyard, steady and unmistakably his.
 
 Minato watched him go.
 
