@@ -18,6 +18,7 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - Madara seals the tailed beasts through the Outer Path Demonic Statue and becomes the Ten-Tails' jinchūriki. Naruto loses Kurama's Yang half and receives the Yin half through Obito. Sasuke survives being stabbed. Naruto and Sasuke receive Hagoromo's Six Paths power before the casting. Guy opens the Eighth Gate. Madara takes Kakashi's Sharingan, retrieves his second Rinnegan from Obito, and casts the Infinite Tsukuyomi.
 - **PROJECT RULE:** The Valley of the End is not the site of the Infinite Tsukuyomi battle. It may later be used as a treaty-border reference or symbol.
 - Kaguya Ōtsutsuki exists in ancient history and remains sealed and dormant. She does not emerge, intervene, direct events, or serve as a hidden explanation for the Fourth War in this continuity.
+- At this stage, no one on Earth knows that Kaguya Ōtsutsuki or her seal exists. Do not have characters speculate about her or connect Black Zetsu to her before an explicitly planned reveal.
 - Hagoromo, Hamura, Indra, Ashura, the Sage's history, and the Sharingan's origin remain part of the world's history.
 
 ## 2. The Infinite Tsukuyomi: who is awake
@@ -64,7 +65,7 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - Naruto and Sasuke do not finish the release with the Rat seal, a Six Paths sealing attack, Indra's Arrow, or a strike against the moon. Those are superseded beats from an older version and do not belong in this project.
 - Madara's release is a choice, not an automatic side effect of extracting the beasts or dying.
 - **Important continuing threat:** Madara's decision to release the world does not constitute a public guarantee that he has permanently lost the ability to cast the technique again. The waking world cannot assume he has been neutralized. The fact that he remains powerful and chooses to walk away is an intentional source of political tension, not a continuity error to be quietly patched away.
-- Madara walks away from direct rule. His departure is not an amnesty, absolution, or settlement of the victims' claims. He remains alive and consequential.
+- Madara walks away from direct rule. He lives offstage in the land named by his terms and is rarely seen; Sasuke is its keeper. Madara does not take day-to-day government. His departure is not an amnesty, absolution, or settlement of the victims' claims. He remains alive and consequential.
 
 ## 7. Hagoromo's gift and power continuity
 
