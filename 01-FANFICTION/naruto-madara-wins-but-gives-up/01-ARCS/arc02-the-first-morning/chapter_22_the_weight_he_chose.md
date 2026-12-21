@@ -72,9 +72,7 @@ Kushina reached for his hand.
 
 The next morning, Minato visited the rebuilt academy. He walked through the classrooms and spoke with the teachers. He went to the hospital and listened to the staff describe the changes made during the war. He met with the commanders who had rebuilt the village's security structure. He asked questions about the smaller allied nations and the new relay network.
 
-He did not ask for the old office back.
-
-He asked what the village needed.
+His questions were about what the village needed, never about his old title.
 
 In the afternoon, he visited the memorial. The names of the dead had been cleaned and recut where the stone had cracked. He found the place where his own name had been carved.
 
