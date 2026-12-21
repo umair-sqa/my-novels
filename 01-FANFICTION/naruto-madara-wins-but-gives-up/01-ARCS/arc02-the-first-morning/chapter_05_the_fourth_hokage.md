@@ -259,32 +259,26 @@ Tsunade looked at Kushina, then back at him.
 
 "Good."
 
-There was too much work waiting for a longer reunion.
+For a moment, none of them spoke. Then Tsunade looked toward the village.
 
-"I remain Hokage while the village is in emergency," Tsunade said. "When the surviving command staff and village administration can meet, I'll put your return before them. Until then, I hold the office."
+"Konoha is still in emergency. We have people missing, homes damaged, wounded arriving, and families waiting for news. The war may be over, but its aftermath is not."
 
-"I won't ask you to surrender it because Obito brought me back."
+Minato nodded. "Tell me what needs doing."
 
-"Good. The village needs more than a miracle. It needs a decision it can stand behind."
+"Right now, the village needs you alive and recovering. It needs Kushina safe. It needs every hand available for the work ahead." Tsunade held his gaze. "The question of the Hokage's office can wait until the post-war emergency has passed and the village is ready to consider its future."
 
----
+"I understand."
 
-After the first evacuation, the surviving senior shinobi and village administrators gathered in Konoha. Tsunade stood before them with Minato at her side. She gave them the facts of his return, Kushina's return, Obito's death, and the work still facing the village.
+"I'm still Hokage," she said. "I will continue to carry that responsibility while Konoha gets through this."
 
-Then she spoke plainly.
+Minato bowed his head. "You have my support."
 
-"I took the office when Konoha needed a Hokage. I have held it through this war and its aftermath. Minato has returned alive. I believe he should resume the office he once held, and I am prepared to yield it."
+"Then help me when you're able. For now, rest. Both of you."
 
-The room did not answer at once. Questions followed. Minato answered them without claiming that his former title gave him an automatic right to command.
+Tsunade turned back toward the village. The evacuation was still underway, and there were people who needed her.
 
-When the surviving leadership accepted the transfer, Tsunade turned to him.
+Minato watched her go. He had returned to a village that was still trying to stand. Whatever came after the emergency, it would not be decided in a cemetery or in the first hours after the war.
 
-"The office was mine to hold, and I held it. Now the village needs you."
+The Fourth Hokage had returned to life.
 
-Minato bowed his head.
-
-"I will serve."
-
-The Fourth Hokage had returned.
-
-Naruto was still at the battlefield camp. The reunion would have to wait until he could make the journey home.
+The office remained Tsunade's.
