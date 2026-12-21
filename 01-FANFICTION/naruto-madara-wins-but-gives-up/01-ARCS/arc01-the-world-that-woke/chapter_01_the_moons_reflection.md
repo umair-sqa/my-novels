@@ -114,7 +114,7 @@ Sasuke shifted the Susanoo's sword.
 
 Madara's expression barely changed.
 
-"Still giving orders, Uchiha?"
+"Still giving orders, boy?"
 
 "Someone has to."
 
