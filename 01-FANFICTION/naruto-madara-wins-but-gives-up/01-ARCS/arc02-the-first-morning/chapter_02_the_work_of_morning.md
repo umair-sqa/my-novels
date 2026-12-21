@@ -1,0 +1,315 @@
+# Chapter 2 — The Work of Morning
+
+The first camp formed beyond the western ridge.
+
+There were no tents. The roots had torn through the road and left the supply wagons buried beneath stone. Medics worked under sheets held between broken spears. The wounded lay in rows on coats, cloaks, and whatever cloth people had managed to pull from the wreckage.
+
+Sakura moved between them.
+
+"Keep pressure there. Don't lift the bandage."
+
+A young medic looked at the blood running between his fingers.
+
+"He's losing too much."
+
+"Then keep pressing."
+
+She checked the man's pulse, then looked toward the next patient.
+
+"Where's the water?"
+
+"Coming."
+
+"From where?"
+
+The medic pointed.
+
+A line of shinobi was carrying buckets from a stream beyond the ridge. Tobirama had found a route that avoided the broken root channels. He had also stationed two sensory ninja at either end to warn them if the ground shifted.
+
+"That stream was blocked ten minutes ago," Kakashi said.
+
+Tobirama did not look up from the map scratched into the dirt.
+
+"It isn't blocked now."
+
+"You moved the water?"
+
+"I moved the obstruction."
+
+Kakashi glanced at the line of buckets. "Efficient."
+
+"Try it sometime."
+
+Tobirama marked another section of the ridge. His fingers were stained with soil. He had not stopped since being freed.
+
+The camp had grown around Hiruzen's orders. He had placed the injured by urgency, assigned runners, and sent teams to search the fallen branches. Every few minutes someone approached him with a new report.
+
+He listened, asked two questions, and gave an order.
+
+When a shinobi tried to move a woman with a crushed leg, Hiruzen stopped him.
+
+"Wait for the medic."
+
+"She's trapped beneath the branch."
+
+"Then hold the branch. Do not pull her free until the weight is supported."
+
+Hashirama arrived before the shinobi could answer.
+
+Wood rose beneath the broken limb. It lifted just enough for two people to reach the woman.
+
+"Now," Hashirama said.
+
+They dragged her clear.
+
+The woman screamed. Hashirama kept the branch steady until the medics had moved her.
+
+A child stood nearby, staring at his hands.
+
+"Are you the First Hokage?"
+
+Hashirama lowered the branch.
+
+"I was."
+
+"Can you make the trees grow?"
+
+"Some trees."
+
+"Can you make my mother wake up?"
+
+Hashirama looked toward the woman.
+
+He crouched beside the child.
+
+"I can help keep this branch from hurting her. The medics will do the rest."
+
+The child nodded, though his eyes stayed on the woman's still face.
+
+Hashirama returned to the work.
+
+Naruto carried water until Sakura ordered him to stop.
+
+"You're bleeding through your sleeve."
+
+"It's not bad."
+
+"That isn't your decision."
+
+"I'm fine."
+
+Sakura caught his wrist and turned his arm. The cut had reopened. She cleaned it and wrapped it tightly.
+
+"You're no use to anyone if you collapse."
+
+Naruto looked toward the camp. Minato was moving between the supply line and the injured, appearing with water, blankets, and medical kits. Each trip left him standing a little longer before he vanished again.
+
+"He's doing too much," Naruto said.
+
+"He's an Edo Tensei. He can keep going."
+
+"That doesn't mean he should."
+
+Sakura tied the bandage.
+
+"Then tell him."
+
+Naruto found Minato near the eastern edge of the camp. The Fourth Hokage was speaking to a sensory ninja, one hand resting on the man's shoulder as he studied the marked route.
+
+"Father."
+
+Minato turned.
+
+"Your arm?"
+
+"Bandaged."
+
+"Good."
+
+"You're doing too much."
+
+Minato looked at the wounded behind him. "There are people who need help."
+
+"There's always someone who needs help."
+
+The words came out sharper than Naruto intended.
+
+Minato waited.
+
+Naruto rubbed the back of his neck.
+
+"I just found you. I don't want to watch you disappear again."
+
+Minato's gaze softened. He glanced toward the battlefield, where the other Hokage were working.
+
+"I know."
+
+A runner approached with a report. Minato listened, then looked back at Naruto.
+
+"I'll stay close to the camp. Tobirama has the routes. I can help without crossing the whole field."
+
+Naruto nodded.
+
+Minato touched his shoulder once.
+
+"Go back to Sakura."
+
+Naruto almost argued. Then he turned.
+
+At the edge of the camp, Sasuke was helping Kakashi move a wounded shinobi onto a stretcher. His left arm trembled when he lifted.
+
+Naruto approached.
+
+"Give me that side."
+
+"I have it."
+
+"Your arm says otherwise."
+
+Sasuke's eyes narrowed.
+
+Naruto took the stretcher anyway. Together they carried the man to Sakura.
+
+When they returned, Sasuke looked at the rows of wounded.
+
+"How many?"
+
+"Alive?" Naruto asked.
+
+"How many still missing?"
+
+Naruto did not answer.
+
+They had found people beneath the branches. Some had woken. Some had not. Others were gone beneath collapsed stone or buried roots. The search teams were marking every place where a cocoon had fallen.
+
+A voice called from the far side of the camp.
+
+"Naruto!"
+
+He turned.
+
+Hinata stood beside a group of rescued shinobi. Her clothes were torn, and dirt streaked one cheek. She was holding the arm of an older woman who could barely stand.
+
+Naruto crossed the distance.
+
+"Hinata."
+
+She looked at his face, then at the bandage on his arm.
+
+"You're hurt."
+
+"So is everyone."
+
+Her mouth tightened.
+
+"I thought—"
+
+She stopped. Her hand closed around the older woman's sleeve.
+
+Naruto looked at her fingers. They were shaking.
+
+He reached for her hand.
+
+"I'm here."
+
+Hinata lowered her head. For a moment, she held on.
+
+Then a medic called for help.
+
+She released him first.
+
+"There's a child over there," she said. "He keeps asking for his sister."
+
+Naruto followed her gaze.
+
+The child sat beneath a torn cloak. His eyes were fixed on the empty space beside him.
+
+Naruto knelt.
+
+"What's your sister's name?"
+
+The boy whispered it.
+
+Naruto repeated the name and called for the search teams.
+
+Hinata sat beside the child. She did not promise that his sister would be found. She only stayed.
+
+Across the camp, Hiruzen approached Sakura.
+
+"How many can you treat here?"
+
+"Not enough. We need a proper medical station."
+
+"Then we build one."
+
+"With what?"
+
+Hiruzen looked toward Hashirama.
+
+"Wood."
+
+Hashirama heard him.
+
+"That is a very broad request."
+
+"Can you make a roof?"
+
+Hashirama smiled faintly. "That I can do."
+
+He planted his hands. Thick wooden beams rose from the earth, shaped into a long shelter with open sides. Other shinobi carried branches and cloth to cover the roof. The medics moved their most critical patients beneath it.
+
+Sakura inspected the structure.
+
+"Keep the center clear. I need room to move between beds."
+
+Hashirama adjusted the beams without complaint.
+
+Tobirama arrived with a report.
+
+"The northern road is gone. The eastern route is passable for foot traffic. I found three more groups beneath the lower branches."
+
+"Any alive?" Hiruzen asked.
+
+"Two. One needs immediate treatment."
+
+Sakura was already moving.
+
+Tobirama looked toward the far ridge. "We need a second team. The first is too slow."
+
+Minato appeared beside him.
+
+"Give me the location."
+
+Tobirama pointed to the map.
+
+"Take a medic with you. Don't bring anyone back until they're secured."
+
+Minato nodded.
+
+Naruto watched his father disappear with Sakura's assistant.
+
+The camp had begun to take shape. A shelter stood where there had been open ground. Water moved through a cleared channel. Search teams had routes. The wounded had names written beside them.
+
+It was still a fraction of what the world needed.
+
+A tremor rolled through the ridge.
+
+The shelter shook. Dust fell from the beams.
+
+Hashirama turned toward the tree.
+
+"Something is still moving beneath us."
+
+Tobirama crouched and pressed his palm to the ground.
+
+"Not the roots."
+
+The tremor came again.
+
+Far beyond the camp, a section of the God Tree's trunk split. A dark shape fell from the branches and struck the earth.
+
+Sasuke drew his sword.
+
+Naruto stood.
+
+The morning had not finished with them.
