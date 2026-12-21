@@ -12,7 +12,7 @@ Naruto turned from the bench.
 
 "Bee!"
 
-Bee lifted his free hand. "The one and only."
+Bee lifted his free hand. "The one and only, still upright."
 
 Naruto crossed the courtyard and clasped his forearm. Bee pulled him into a quick shoulder bump.
 
@@ -22,7 +22,7 @@ Naruto crossed the courtyard and clasped his forearm. Bee pulled him into a quic
 
 Bee's grin softened when he looked toward the hospital doors.
 
-"He's here?"
+"He's here? Then the road got one thing right."
 
 Naruto nodded.
 
