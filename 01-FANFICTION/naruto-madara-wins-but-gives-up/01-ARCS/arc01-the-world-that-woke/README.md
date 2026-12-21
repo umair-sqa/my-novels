@@ -1,12 +1,14 @@
 # Arc 01 — The World That Woke
 
-**Status:** First complete manuscript draft  
+**Status:** First-draft manuscript; continuity correction pass applied  
 **Chapters:** 5  
-**Scope:** Madara's victory, his passage through the Infinite Tsukuyomi, the confrontation with Naruto and Sasuke, and his voluntary release of the dream.
+**Scope:** Madara's victory, his passage through the Infinite Tsukuyomi, the rematch with Naruto and Sasuke, the cost of the dream, and his voluntary release.
 
 ## Arc purpose
 
-This arc establishes that Madara truly won. The world is caught in the Infinite Tsukuyomi, and the remaining resistance cannot overpower him. His decision to release the world grows from what he sees and what the two surviving opponents force him to confront. The release is his choice. It is not a defeat, a death, or a redemption.
+Madara truly wins. Sasuke's Susanoo protects Sasuke, Naruto, Sakura, Kakashi, and Obito. Everyone else is caught in the Infinite Tsukuyomi. Madara defeats the remaining resistance, then discovers that the dream is a fixed world sustained by the God Tree's consumption of chakra and life. He releases it by choice.
+
+The release is not a defeat, a death, or a redemption. Madara frees the tailed beasts' chakra, keeps the Ten-Tails' husk, survives weakened, and remains dangerous. The Five Great Villages cannot assume he has been disarmed.
 
 ## Chapter list
 
@@ -18,13 +20,37 @@ This arc establishes that Madara truly won. The world is caught in the Infinite 
 
 ## Continuity decisions used in this draft
 
-- Madara has successfully cast the Infinite Tsukuyomi.
-- Sasuke's Susanoo protects Naruto, Sakura, and Kakashi from the genjutsu.
-- Black Zetsu is Madara's creation. Its attempt to preserve the dream without its creator is an extension of Madara's original will, not Kaguya's influence.
-- Madara absorbs Zetsu. The fragments of observation expose him to glimpses of the waking world that continued without him.
-- Madara's confrontation with Naruto and Sasuke is a test he controls. They do not defeat him.
-- Sasuke shielding Naruto becomes the pivotal image that breaks through Madara's certainty.
-- Madara cancels the Infinite Tsukuyomi by withdrawing his own control of the reflection and the God Tree's chakra network. He does not extract the tailed beasts. He survives.
-- Kaguya Ōtsutsuki remains sealed and has no role in these events.
+- Canon is followed through the casting of the Infinite Tsukuyomi, except for the project's explicit AU changes.
+- Sasuke's Susanoo protects Sasuke, Naruto, Sakura, Kakashi, and Obito. These five do not experience personal dreams while protected and awake.
+- Madara observes dreams belonging to actual cocooned sleepers. His knowledge of Naruto and Sasuke comes from the battle and what he already knows, not from their impossible dream sequences.
+- The waking interval is hours. Subjective dream-time may feel much longer. The God Tree drains chakra; if left long enough, its process would convert the sleepers into White Zetsu. Madara releases the technique before that process completes.
+- Black Zetsu is Madara's creation. It does not stab him, get absorbed, or deliver memories. It watches the moon and slips away. Kaguya Ōtsutsuki remains sealed and uninvolved.
+- Madara wins the rematch. Sasuke shielding Naruto is a pivotal image, not the sole cause of Madara's decision. The decisive realization is that his victory has created a dead, non-growing world.
+- Madara voluntarily withdraws his control of the moon's reflection and the God Tree network. He frees the tailed beasts' chakra, keeps the Ten-Tails' husk, and survives weakened.
+- The release is not completed by Naruto and Sasuke's final sealing attack. No Rat seal, moon strike, or Kaguya sealing occurs.
+- The five witnesses to Madara's choice and departure are Naruto, Sasuke, Sakura, Kakashi, and Obito.
+- Madara's departure is not forgiveness or amnesty. Immediate triage prevents pursuit; the world must still reckon with his continuing power.
 
-These are draft-level story decisions. Review and approve them before treating every mechanical detail as permanent project canon.
+## Correction register
+
+1. Naruto, Sasuke, and Obito were incorrectly shown experiencing personal dreams while protected by Susanoo. Those dream sequences were replaced with dreams belonging to actual sleepers.
+2. Black Zetsu's stabbing, absorption, memory transfer, and control-seam material contradicted the controlling rewrite decision. Those beats were removed.
+3. The dream's cost was too abstract. The revised Chapter 4 shows the God Tree drawing chakra from sleepers and the land, and establishes the danger of eventual conversion.
+4. The release incorrectly left all tailed beasts' chakra inside Madara. Chapter 5 now frees their chakra, returns Kurama's Yang half to Naruto, and leaves the Ten-Tails' husk in Madara.
+5. The draft implied the physical world continued normally while people were asleep. The revised continuity distinguishes hours outside from longer subjective dream-time.
+6. The pre-release battlefield incorrectly contained moving wounded survivors. They are now all cocooned outside the protected group.
+7. The Sand and Stone shinobi were incorrectly described as fighting on opposite sides during the Allied Shinobi Forces' war. The scene now identifies them as allies.
+8. The Amenotejikara exchange in Chapter 3 put Sasuke's own blade through the space he had just vacated. The action has been reblocked.
+9. Madara's line about Sasuke taking the hit himself contradicted the action. The dialogue now identifies Sasuke's deliberate expenditure of his last defense.
+10. The decision to release was too dependent on the Susanoo sacrifice. The revised Chapter 4 makes the dead, non-growing, chakra-consuming dream the primary cause; consent and the boys' choices support it.
+11. Chapter 5's "let him go" could read as permission or absolution. It now makes clear that immediate triage prevents pursuit and that the matter is not over.
+12. The draft said the villages had lost their leaders while also saying the Five Kage were waking. It now distinguishes living leaders from a broken chain of command.
+13. The five witnesses are identified; the public account may be disputed rather than silently replaced by the claim that Naruto and Sasuke defeated Madara.
+
+## Remaining Arc 1 checks
+
+- Verify exact physical duration and subjective duration before assigning a precise number of years to any sleeper.
+- Check every named dreamer against the protected/waking roster.
+- Keep Madara's ability to reassert the moon reflection as a continuing threat; do not imply he has been permanently neutralized.
+- Check the exact timing of the later Obito revival sequence and Minato's return before drafting Arc 2.
+- The five chapters remain drafts. A prose/style polish is still separate from this continuity correction pass.
