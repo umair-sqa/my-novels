@@ -34,7 +34,7 @@ The carrier frowned.
 
 A route scout arrived from the lower slope, dust covering his sleeves.
 
-"There's a second approach through the trees. Hashirama's earlier braces are still holding the bank, but the soil is fractured beneath the surface."
+"There's a second approach through the trees. The braces Hashirama left before the Edo Tensei release are still holding the bank, but the soil is fractured beneath the surface."
 
 Kakashi looked toward the slope. "Will they hold after we leave?"
 
@@ -44,7 +44,7 @@ Kakashi nodded.
 
 The team moved to the second approach. It was longer, but the ground was firmer. A shallow stream crossed the path. The water was low, though the bank had been cut by retreating roots.
 
-Gaara raised a narrow shelf of sand along the lower side. The team reused two wooden beams Hashirama had left during the first rescue effort. The carriers tested the crossing with the empty stretcher.
+Gaara raised a narrow shelf of sand along the lower side. The team reused two wooden beams Hashirama had left before his release. The carriers tested the crossing with the empty stretcher.
 
 The first pass held.
 
