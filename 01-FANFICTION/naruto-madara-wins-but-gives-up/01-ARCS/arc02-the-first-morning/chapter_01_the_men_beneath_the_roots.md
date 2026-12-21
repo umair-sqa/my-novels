@@ -266,7 +266,7 @@ Naruto looked at him again.
 
 Sasuke had been right.
 
-The war had ended. His father had not returned to life.
+The war had ended. His father was still only an Edo Tensei.
 
 Across the field, Hashirama raised another wooden brace. Tobirama marked a safe route through the broken ground. Hiruzen organized the wounded into groups. Beyond them, Tsunade had taken charge of the medical line, while Gaara, A, Mei, and Ōnoki worked with the surviving shinobi to stabilize debris and open routes.
 
