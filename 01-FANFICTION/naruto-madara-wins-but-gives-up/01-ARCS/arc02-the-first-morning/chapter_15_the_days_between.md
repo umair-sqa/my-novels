@@ -142,7 +142,7 @@ They returned to the room slowly.
 
 The next week brought more reports from the battlefield. The routes had improved. The first supply carts reached the western relay, though the eastern crossing remained limited. The nearby hamlets had received medical teams. Some of the rescued civilians had returned to their homes. Others had moved to temporary shelters.
 
-Tsunade remained at the battlefield command for several days before returning to Konoha with a small medical party. She did not arrive to find the village waiting for a new Hokage. She arrived to resume the work of the sitting one.
+Tsunade stayed at the battlefield command until the eastern road could carry a small medical convoy. She and Kakashi returned to Konoha along that inspected route with a small medical party, stopping at relay stations to check supplies and hand local coordination to the remaining field teams. She did not arrive to find the village waiting for a new Hokage. She returned to resume the work of the sitting one.
 
 Naruto saw her in the hospital corridor.
 
