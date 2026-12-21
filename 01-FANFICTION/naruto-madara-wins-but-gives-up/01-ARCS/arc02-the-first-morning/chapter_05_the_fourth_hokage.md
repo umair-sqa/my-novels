@@ -224,11 +224,11 @@ He tried once more to gather chakra. His fingers trembled. The Flying Thunder Go
 
 Kushina held his hand.
 
-"Then we'll find another way."
+"Then we'll meet soon."
 
-They stayed beside the graves until the first people returning to Konoha found them. The news of Obito's death reached the village later, carried by the survivors from the battlefield. Minato and Kushina were alive, but Naruto was still far away.
+They remained beside the graves as the morning light spread through the cemetery. Neither knew how long the journey to the battlefield would take, or when they would be strong enough to make it.
 
-The camp woke around Obito's covered body. Neji was speaking with Hinata. Shikamaru and Ino were still at the battlefield camp; their fathers had returned at the ruined headquarters, and the distance between them had not yet been crossed. The wounded still needed food, water, shelter, and care.
+At the battlefield, the camp woke around Obito's covered body. Neji was speaking with Hinata. Shikamaru and Ino were still at the battlefield camp; their fathers had returned at the ruined headquarters, and the distance between them had not yet been crossed. The wounded still needed food, water, shelter, and care.
 
 The dead had not all returned.
 
@@ -238,47 +238,3 @@ Minato and Kushina had returned to life. Their son was still waiting beyond the 
 
 
 ---
-
-The first reports of Obito's death and the two revivals reached Konoha with the returning survivors. Tsunade came back with the evacuation teams. She found Minato and Kushina at the cemetery, where the two had remained until the village search party reached them.
-
-She stopped a few paces away.
-
-"Minato."
-
-He turned.
-
-"Lady Tsunade."
-
-She studied him. His face was alive. His chest rose with each breath. There was no ash, no paper, no reanimation holding him together.
-
-"You're really back."
-
-Minato nodded.
-
-Tsunade looked at Kushina, then back at him.
-
-"Good."
-
-For a moment, none of them spoke. Then Tsunade looked toward the village.
-
-"Konoha is still in emergency. We have people missing, homes damaged, wounded arriving, and families waiting for news. The war may be over, but its aftermath is not."
-
-Minato nodded. "Tell me what needs doing."
-
-"Right now, the village needs you alive and recovering. It needs Kushina safe. It needs every hand available for the work ahead." Tsunade held his gaze. "The question of the Hokage's office can wait until the post-war emergency has passed and the village is ready to consider its future."
-
-"I understand."
-
-"I'm still Hokage," she said. "I will continue to carry that responsibility while Konoha gets through this."
-
-Minato bowed his head. "You have my support."
-
-"Then help me when you're able. For now, rest. Both of you."
-
-Tsunade turned back toward the village. The evacuation was still underway, and there were people who needed her.
-
-Minato watched her go. He had returned to a village that was still trying to stand. Whatever came after the emergency, it would not be decided in a cemetery or in the first hours after the war.
-
-The Fourth Hokage had returned to life.
-
-The office remained Tsunade's.
