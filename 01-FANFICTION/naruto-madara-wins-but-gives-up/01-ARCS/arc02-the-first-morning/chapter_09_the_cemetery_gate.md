@@ -1,0 +1,139 @@
+# Chapter 9 — The Cemetery Gate
+
+The first person to see them was a patrolman who had been told to check the cemetery wall.
+
+A section of the outer path had cracked during the night. The village was still waking in pieces. Some streets were crowded with people looking for relatives. Others stood empty, their doors open and their windows broken. The patrol had been sent to check the eastern boundary and the cemetery grounds before the next group of civilians was moved through the district.
+
+The patrolman heard a voice before he saw anyone.
+
+"Can you stand?"
+
+He stopped.
+
+Two figures were near the graves at the back of the cemetery. One was kneeling beside a woman with red hair. Both were covered in dirt. The man looked up when the patrolman approached.
+
+The patrolman's hand went to his weapon.
+
+Then he recognized the face.
+
+"Lord Fourth?"
+
+Minato turned.
+
+The patrolman stared at him. He had seen the monument. He had seen the portraits. He had grown up with the story of the Fourth Hokage's death.
+
+He had not expected to see him breathing.
+
+"Get a medic," Minato said. "She's just returned. She needs to be examined."
+
+The patrolman looked at Kushina, then back at Minato.
+
+"Yes, sir."
+
+He ran.
+
+Kushina sat with one hand against the grass. Her face had gone pale. Minato tried to help her stand, but his own legs shook.
+
+"Don't," she said.
+
+"I'm fine."
+
+"You just climbed out of your grave."
+
+He stopped.
+
+The patrolman returned with two medical shinobi and a stretcher. They approached carefully, unsure whether they were looking at a genjutsu, a forbidden technique, or two people who had somehow come back from the dead.
+
+One of the medics knelt beside Kushina.
+
+"Can you tell me your name?"
+
+"Kushina Uzumaki."
+
+The medic looked at the patrolman.
+
+He nodded.
+
+The second medic turned to Minato.
+
+"Fourth Hokage?"
+
+"Minato Namikaze."
+
+"Are you injured?"
+
+"I don't think so."
+
+"Then let me check."
+
+Minato let him take his pulse. The medic's expression changed when he felt it.
+
+"You're alive."
+
+"Yes."
+
+The word sounded strange in the cemetery.
+
+The patrolman sent another shinobi to alert the village command. He did not say that the Fourth Hokage had returned to office. He reported that Minato Namikaze and Kushina Uzumaki had been found alive at their graves and needed medical attention.
+
+That distinction mattered.
+
+They were taken to the hospital. The stretcher team moved slowly through the damaged streets. Minato walked beside Kushina until the medic ordered him to sit on the second stretcher.
+
+"I can walk."
+
+"You can also faint in the street," the medic replied. "Choose."
+
+Kushina reached out and caught Minato's hand.
+
+"Sit down."
+
+He did.
+
+At the hospital, the staff cleared two examination rooms. They checked both for injuries, dehydration, and signs of chakra exhaustion. Minato's body was living, but his chakra network answered weakly. He could not perform the Flying Thunder God technique. Kushina's condition was also uncertain; the medics could not explain the mechanics of her return, and they refused to assume that a living pulse meant she was ready to leave the hospital.
+
+A senior medic sent a sealed report to the village command.
+
+The report did not name Obito. No one in Konoha had yet confirmed how the two had returned.
+
+It said only that Minato Namikaze and Kushina Uzumaki were alive.
+
+The news moved through the hospital before it reached the streets. Some staff wept. Others refused to believe it until they saw them. A nurse who had been a child when Minato died stood outside his room with a tray in her hands and could not bring herself to enter.
+
+Minato noticed her.
+
+"Is there something wrong?"
+
+She shook her head.
+
+"No, Lord Fourth."
+
+"Minato is fine."
+
+She looked at him, then down at the tray.
+
+"People have been waiting a long time."
+
+He had no answer.
+
+Kushina sat on the edge of her bed. Her hair had been cleaned, but the dirt remained beneath her nails.
+
+"How long has it been?" she asked.
+
+The nurse hesitated.
+
+"Years."
+
+Kushina closed her eyes.
+
+Minato sat beside her. He did not reach for her until she held out her hand.
+
+The nurse left them alone.
+
+Outside, the village command received the report. Tsunade was not in Konoha. The senior staff sent a second message to the battlefield camp, requesting confirmation of the circumstances and instructions for the two patients' care. The message would have to travel by runner. No one could assume the Kage had already heard.
+
+The patrolman returned to the cemetery before the end of his shift. He stood beside the two open graves and looked at the disturbed earth.
+
+The war had reached into the cemetery too.
+
+He marked the location for the repair team and went back to his post.
