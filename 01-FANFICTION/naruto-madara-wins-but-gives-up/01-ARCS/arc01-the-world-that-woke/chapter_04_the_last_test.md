@@ -58,7 +58,7 @@ He had spent decades trying to build a world where no child would need to stand 
 
 The tree held the result.
 
-A million lives preserved in a moment that would never move.
+Every life preserved in a moment that would never move.
 
 He walked between the roots.
 
@@ -253,6 +253,32 @@ He could have let the dream hold him too.
 He had walked through those streets. He had watched the family he never knew and the clan he had left behind. The illusion had offered him the same peace it offered everyone else.
 
 He had walked out.
+He remembered the day he had left the village.
+
+The gates had stood behind him. Hashirama had been there, calling his name. Madara had not turned. He had believed that the world would never change while he remained inside it. He had believed that leaving was the only way to force it to become something else.
+
+The memory did not show the years that followed. It did not show the battles, the bodies, or the long work beneath the mountain. It ended with a boy walking away from a village he had helped build.
+
+Madara had carried that choice into every year after it.
+
+Now the dream offered him a different ending. Hashirama stood by the river. The village rose behind him. The clans lived without fear. The two boys could grow old without learning the names of the dead.
+
+Madara had looked at that dream.
+
+He had left it too.
+
+He returned to the clearing.
+
+Naruto was still watching him. Sasuke had not moved.
+
+The two boys had no answer for the world. They had no plan for the villages, no treaty, no law, no guarantee that the next generation would live better than the last.
+
+They wanted the people awake.
+
+Madara looked at the moon.
+
+The choice had narrowed to a single act.
+
 
 Madara turned toward the tree.
 
