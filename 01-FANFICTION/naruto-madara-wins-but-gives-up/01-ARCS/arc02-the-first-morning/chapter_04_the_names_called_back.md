@@ -312,7 +312,7 @@ Obito looked toward Neji.
 
 Obito's eye shifted.
 
-Kakashi's face was drawn. His empty socket caught the light from the shelter entrance.
+Kakashi's face was drawn. The scar over his left eye caught the light from the shelter entrance.
 
 "You don't get to decide that their lives mean nothing because you couldn't bring back everyone."
 
