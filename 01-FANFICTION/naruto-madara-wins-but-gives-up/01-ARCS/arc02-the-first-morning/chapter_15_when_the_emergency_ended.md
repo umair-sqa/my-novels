@@ -46,7 +46,7 @@ Tsunade looked back toward the village.
 
 Minato had returned to ordinary duties only in a limited sense. He helped at the hospital, visited the academy, and answered questions from people who had lived through the war. He had not taken a command post. He had not asked for one. When the village wanted his account of the Fourth Shinobi World War, he gave it. When someone called him Hokage, he corrected them.
 
-Naruto spent time with him and Kushina, though not every day. Some days he trained with Sasuke. Some days he visited the memorial. Some days he left the village for the treaty land and returned before dark.
+Naruto spent time with him and Kushina, though not every day. Some days he trained with Sasuke. Some days he visited the memorial. Some days he walked to the hamlets beyond the walls, where repair crews were raising the first roofs. Other days he trained with Sasuke on a cleared field outside the village.
 
 Their family had not become simple.
 
