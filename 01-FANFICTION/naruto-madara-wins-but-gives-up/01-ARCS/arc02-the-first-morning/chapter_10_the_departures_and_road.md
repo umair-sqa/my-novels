@@ -1,4 +1,4 @@
-# Chapter 10 — The First Departures and the Road to Konoha The First Departures and the Road to Konoha
+# Chapter 10 — The First Departures and the Road to Konoha
 
 The first attempt to move a stretcher team began before sunrise on the sixth day.
 
