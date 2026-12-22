@@ -72,6 +72,36 @@ Kushina reached for his hand.
 
 The next morning, Minato visited the rebuilt academy. He walked through the classrooms and spoke with the teachers. He went to the hospital and listened to the staff describe the changes made during the war. He met with the commanders who had rebuilt the village's security structure. He asked questions about the smaller allied nations and the new relay network.
 
+One of the reconstruction officers brought him two requests. A hamlet beyond the eastern ridge needed medicine for a fever outbreak. The administrative quarter wanted the same cart to carry records and tools to a damaged office before the next rain.
+
+"Which one would you send?" the officer asked.
+
+Minato studied the route marks. "How many people are ill?"
+
+"Eleven confirmed. Three children."
+
+"How long before the rain reaches the office?"
+
+"Two days, if the forecast holds."
+
+"Can the records be moved by hand to the dry storehouse?"
+
+"Yes. It will take longer."
+
+Minato looked again at the route. "Send the medicine. Have the local team move the records by hand and keep the office closed until the roof is safe."
+
+The officer nodded, then paused. "You aren't Hokage."
+
+"No," Minato said. "I'm telling you how I would weigh the requests. The medical chief and the reconstruction commander still have to confirm the plan."
+
+The officer took the papers back. "The old you would have carried the medicine yourself."
+
+Minato looked at his hands. "The old me would have tried."
+
+"And now?"
+
+"Now I have to make sure the work continues when I can't be there."
+
 His questions were about what the village needed, never about his old title.
 
 In the afternoon, he visited the memorial. The names of the dead had been cleaned and recut where the stone had cracked. He found the place where his own name had been carved.
