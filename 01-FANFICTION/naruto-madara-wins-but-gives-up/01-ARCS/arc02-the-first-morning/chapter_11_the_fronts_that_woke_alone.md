@@ -130,6 +130,16 @@ He gave a short, humorless breath. "No one knows anything."
 
 A turned toward him. Gaara did not look away.
 
+A final message arrived before the relay closed for the night. It came from a civilian group sheltering north of the old road. One of them reported seeing a tall man with long dark hair walking alone beyond the last root scar. The description matched Madara, but the witness had seen him at a distance and could not confirm his face.
+
+Tsunade read the note and passed it to Kakashi.
+
+"Unverified," he said.
+
+"Record it as a sighting, not a fact," she replied.
+
+The report was added to the board with its source and the witness's uncertainty. No one sent a pursuit team. The routes were still unsafe, and the people who had seen the man were not certain who he was.
+
 The evening brought another set of names. Some were confirmed alive. Some were confirmed dead. Others remained missing because no one had reached the places where they had last been seen.
 
 At the ruined headquarters, Shikamaru had not left his father's side. Shikaku had been moved beneath a patched canvas roof, where a medic could watch his breathing. Inoichi rested nearby with one arm bandaged. Neither man was fit to travel.
