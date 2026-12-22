@@ -204,29 +204,13 @@ Kakashi studied him. "That will mean another day here."
 
 "Your parents will wait."
 
-Naruto folded the report carefully. "They've waited this long. I won't make someone else wait because I can't stand it."
-
-Naruto stared at the words.
-
-"They've been there for days."
-
-"Yes."
-
-"And I didn't know."
-
-"No," Tsunade said. "You didn't."
-
-He looked down at the paper. His thumb pressed against the seal until it bent.
+Naruto folded the report carefully. "They've waited long enough. I won't make someone else wait because I can't stand it."
 
 Sasuke came beside him.
 
-"Tomorrow," he said.
+"We stay with the group until Kakashi clears the route," he said.
 
-Naruto looked at him.
-
-"When the route is cleared. We go tomorrow."
-
-Naruto nodded once.
+Naruto nodded. "Then we leave when he says we can."
 
 He did not ask anyone to promise that the road would be safe. He had learned what those promises were worth.
 
