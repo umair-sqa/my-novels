@@ -42,9 +42,7 @@ Naruto looked once more toward the eastern ridge, then followed her.
 
 "I know. I need someone who can carry and follow instructions. If you start fighting the dead, I will send you back."
 
-Naruto looked once more at the sheet.
 
-Then he followed.
 
 The western slope had changed since dawn. The ground had settled in some places and opened in others. A section of root had withdrawn beneath the soil, leaving a trench deep enough to swallow a cart. The search team had braced a broken branch with timber and wooden supports Hashirama had left behind before the Edo Tensei release.
 
@@ -102,7 +100,7 @@ She reached for him. The medics stopped him before he could climb onto her injur
 
 The woman closed both arms around him.
 
-Naruto stood at the edge of the shelter. He remembered the boy asking where his mother was when the first cocoons opened. The answer had taken two days and a search through broken ground.
+Naruto stood at the edge of the shelter. He remembered the boy asking where his mother was when the first cocoons opened. The search had taken most of the morning and crossed a stretch of broken ground.
 
 He turned back toward the board.
 
@@ -406,19 +404,7 @@ Ino looked toward the eastern ridge. Her hands were clenched.
 
 They left when the medic arrived with two carriers and a sensory shinobi. Tsunade assigned a second medic to follow later with supplies if the route remained passable. The group carried water, bandages, splints, and a small amount of food. They took no stretcher. The service path could not support one.
 
-The descent began beyond the eastern search line. The first section was loose soil and broken stone. The second narrowed into the old drainage channel. A root had split the bank and left a gap that forced each person to climb down and back up.
-
-The sensory shinobi went first.
-
-"Ground is stable here," he called. "Stay against the left wall."
-
-Ino followed. She slipped once, caught herself, and kept moving.
-
-Shikamaru waited until the medic had crossed before following.
-
-The path took longer than the runner's report had suggested. Twice they stopped to let the carriers rest. Once they had to turn back a few paces when the bank shed a sheet of soil into the channel.
-
-No one spoke about the time.
+Beyond the eastern search line, the group descended into the old drainage channel. Loose soil and a split bank forced them to climb down and back up in single file. The sensory shinobi tested each section before the carriers crossed. The journey took longer than the runner's estimate; they stopped twice to rest and once when the bank shed soil into the channel.
 
 The headquarters came into view near the end of the afternoon.
 
