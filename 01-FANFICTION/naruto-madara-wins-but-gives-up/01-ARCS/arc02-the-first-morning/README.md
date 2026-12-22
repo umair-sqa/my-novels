@@ -1,8 +1,8 @@
 # Arc 02 — The First Morning
 
-**Status:** Revised working manuscript — 19 numbered chapters and 2 Sasuke POV interludes. The chapter structure has been consolidated in response to the developmental review. This is not yet a locked final manuscript.  
+**Status:** Revised working manuscript — 21 numbered chapters, including 2 full Sasuke POV chapters. The chapter structure has been consolidated in response to the developmental review. This is not yet a locked final manuscript.  
 **Scope:** Battlefield recovery, the limited Rinne Rebirth, the Five Kage's recovery priorities, the journey to Konoha, Naruto's reunions with Minato and Kushina, the bereavement scenes, the return of the tailed beasts to freedom, the alliance's post-war coordination, and a deliberate Hokage transition six months later.  
-**Structure:** 21 manuscript files: 19 numbered chapters and 2 POV interludes. Former Chapters 6–13 have been consolidated into four longer chapters. The standalone Fire Daimyō chapter has been folded into the acceptance and public handover chapters.
+**Structure:** 21 numbered chapters. Two are dedicated Sasuke POV chapters. Former Chapters 6–13 have been consolidated into four longer chapters. The standalone Fire Daimyō chapter has been folded into the acceptance and public handover chapters.
 
 ## Arc purpose
 
@@ -17,22 +17,22 @@ The arc must show the transition from battlefield survival to organized recovery
 3. [**The Last Reanimation**](chapter_03_the_last_reanimation.md) — The four Hokage complete their immediate recovery work and return to the Pure Land. Minato forbids Obito from using Rinne Rebirth on him.
 4. [**The Names Called Back**](chapter_04_the_names_called_back.md) — Obito's limited cross-front revival. Neji returns at the battlefield; Shikaku and Inoichi return at the ruined headquarters.
 5. [**The Fourth Hokage**](chapter_05_the_fourth_hokage.md) — Obito defies Minato's request and revives him and Kushina at their graves. Minato carries Kushina to the cemetery gate and collapses. Obito dies at the battlefield.
-   - **POV interlude — The Last Uchiha:** [Sasuke witnesses Obito's death](chapter_05b_sasuke_the_last_uchiha.md).
-6. [**The Names and the Headquarters**](chapter_06_the_names_and_headquarters.md) — The verified casualty board and the parallel reunions of Shikamaru and Ino with their fathers at the ruined headquarters.
-7. [**The Cemetery Gate and the Commanders**](chapter_07_the_cemetery_and_commanders.md) — Konoha finds Minato and Kushina within the first hour; the Five Kage meet on the third day to establish recovery and communication priorities.
-8. [**The Eastern Crossing and the Fronts**](chapter_08_the_crossing_and_fronts.md) — Route inspections, reports from distant fronts, the unverified Madara sighting, and Yui's name moving from missing to found alive.
-9. [**The First Departures and the Road to Konoha**](chapter_09_the_departures_and_road.md) — One stretcher route failure delays the transfer. Naruto chooses to escort the next group rather than leave the wounded behind. The journey to Konoha follows.
-10. [**The Village Receives Them**](chapter_10_the_village_receives_them.md) — Naruto reunites with Minato and Kushina. Kushina does not remember their meeting inside the seal; Naruto tells her what she said.
-11. [**The Days Between**](chapter_11_the_days_between.md) — Family relationships develop through scenes. Kakashi buries Obito beside Rin and tells Minato how Obito died. Tsunade and Kushina speak about Mito. Sakura finds her parents. Lee reunites with Gai. Hiashi faces Neji without the Caged Bird Seal.
-   - **POV interlude — The Empty District:** [Sasuke walks the Uchiha district alone](chapter_11b_sasuke_the_empty_district.md).
-12. [**The Fourth and the Raikage**](chapter_12_the_fourth_and_the_raikage.md) — A greets Naruto, worries about Bee, reunites with Minato, and leaves north to search for Bee. Minato offers to help but is too weak to travel.
-13. [**The Clouds Remember**](chapter_13_the_clouds_remember.md) — Bee returns after searching for Gyūki. Gyūki chooses to return to him. Bee and Minato have their own reunion.
-14. [**The Table Without a Battlefield**](chapter_14_the_table_without_a_battlefield.md) — Mifune reaches Konoha and takes part in a substantive Five Kage–samurai discussion about the alliance and recovery.
-15. [**When the Emergency Ended**](chapter_15_when_the_emergency_ended.md) — Six months pass. Konoha has moved from emergency response into ordinary rebuilding.
-16. [**The Question Tsunade Asked**](chapter_16_the_question_tsunade_asked.md) — Tsunade decides to conclude her tenure for personal reasons: Hashirama's farewell makes her confront what she wants to do with the years she has left. She wants to heal people, not keep running the village.
-17. [**A Village Must Answer**](chapter_17_a_village_must_answer.md) — Konoha consults senior shinobi, clan representatives, and civilian leadership. A civilian who mistreated Naruto has to face Minato.
-18. [**The Weight He Chose**](chapter_18_the_weight_he_chose.md) — Minato considers the village as it exists now and freely accepts the responsibility. The formal request to the Fire Daimyō is sent.
-19. [**The Hat Before the Village**](chapter_19_the_hat_before_the_village.md) — The Daimyō's seal arrives; Tsunade concludes her tenure and Minato is publicly recognized. Tsunade retains an active role in the village's work.
+6. [**The Last Uchiha**](chapter_06_the_last_uchiha.md) — Sasuke's POV at Obito's death. He confronts what remains of the Uchiha and refuses to confuse Obito's final act with absolution.
+7. [**The Names and the Headquarters**](chapter_07_the_names_and_headquarters.md) — The verified casualty board and the parallel reunions of Shikamaru and Ino with their fathers at the ruined headquarters.
+8. [**The Cemetery Gate and the Commanders**](chapter_08_the_cemetery_and_commanders.md) — Konoha finds Minato and Kushina within the first hour; the Five Kage meet on the third day to establish recovery and communication priorities.
+9. [**The Eastern Crossing and the Fronts**](chapter_09_the_crossing_and_fronts.md) — Route inspections, reports from distant fronts, the unverified Madara sighting, and Yui's name moving from missing to found alive.
+10. [**The First Departures and the Road to Konoha**](chapter_10_the_departures_and_road.md) — One stretcher route failure delays the transfer. Naruto chooses to escort the next group rather than leave the wounded behind. The journey to Konoha follows.
+11. [**The Village Receives Them**](chapter_11_the_village_receives_them.md) — Naruto reunites with Minato and Kushina. Kushina does not remember their meeting inside the seal; Naruto tells her what she said.
+12. [**The Days Between**](chapter_12_the_days_between.md) — Family relationships develop through scenes. Kakashi buries Obito beside Rin and tells Minato how Obito died. Tsunade and Kushina speak about Mito. Sakura finds her parents. Lee reunites with Gai. Hiashi faces Neji without the Caged Bird Seal.
+13. [**The Empty District**](chapter_13_the_empty_district.md) — Sasuke's POV as he walks the Uchiha district alone and thinks about Madara's choice.
+14. [**The Fourth and the Raikage**](chapter_14_the_fourth_and_the_raikage.md) — A greets Naruto, worries about Bee, reunites with Minato, and leaves north to search for Bee. Minato offers to help but is too weak to travel.
+15. [**The Clouds Remember**](chapter_15_the_clouds_remember.md) — Bee returns after searching for Gyūki. Gyūki chooses to return to him. Bee and Minato have their own reunion.
+16. [**The Table Without a Battlefield**](chapter_16_the_table_without_a_battlefield.md) — Mifune reaches Konoha and takes part in a substantive Five Kage–samurai discussion about the alliance and recovery.
+17. [**When the Emergency Ended**](chapter_17_when_the_emergency_ended.md) — Six months pass. Konoha has moved from emergency response into ordinary rebuilding.
+18. [**The Question Tsunade Asked**](chapter_18_the_question_tsunade_asked.md) — Tsunade decides to conclude her tenure for personal reasons: Hashirama's farewell makes her confront what she wants to do with the years she has left. She wants to heal people, not keep running the village.
+19. [**A Village Must Answer**](chapter_19_a_village_must_answer.md) — Konoha consults senior shinobi, clan representatives, and civilian leadership. A civilian who mistreated Naruto has to face Minato.
+20. [**The Weight He Chose**](chapter_20_the_weight_he_chose.md) — Minato considers the village as it exists now and freely accepts the responsibility. The formal request to the Fire Daimyō is sent.
+21. [**The Hat Before the Village**](chapter_21_the_hat_before_the_village.md) — The Daimyō's seal arrives; Tsunade concludes her tenure and Minato is publicly recognized. Tsunade retains an active role in the village's work.
 
 The chapter boundaries remain flexible, but the recovery and travel stretch is now consolidated. Major character moments remain on the page rather than being replaced by procedural summaries.
 
@@ -128,7 +128,7 @@ The first audit pass has been applied to the working chapters. This is a targete
 
 ### Developmental issues still open
 
-- **Chapter length and scene depth:** The revised structure contains 19 numbered chapters and two Sasuke POV interludes. The consolidated chapters have not yet had a fresh word-count pass. Several scenes still need expansion where emotional or causal beats remain compressed.
+- **Chapter length and scene depth:** The revised structure contains 21 numbered chapters, including two dedicated Sasuke POV chapters. The consolidated chapters have not yet had a fresh word-count pass. Several scenes still need expansion where emotional or causal beats remain compressed.
 - **The recovery-to-travel stretch:** Chapters 7–9 are now consolidated and longer. Check the route details once more against the chronology, especially the single stretcher failure and the delayed walking group.
 - **Naruto's reunion and family development:** Chapters 10–11 establish the right emotional boundary, but the first reunion and the early days together still move quickly. Add specific interactions that build trust without resolving the missing childhood.
 - **A and Bee reunions:** Chapters 12–13 now establish A's search for Bee and Gyūki's choice to return. Both still need a line-level pass for voice, rhythm, and the emotional weight of their separate reunions.
