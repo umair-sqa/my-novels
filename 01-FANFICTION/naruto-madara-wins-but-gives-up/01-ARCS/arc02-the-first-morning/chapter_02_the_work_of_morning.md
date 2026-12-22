@@ -46,9 +46,7 @@ Kakashi glanced at the line of buckets. "Efficient."
 
 Tobirama marked another section of the ridge. His fingers were stained with soil. He had not stopped since being freed.
 
-The camp had grown around Hiruzen's orders and the surviving Kage's assignments. Hiruzen placed the injured by urgency, assigned runners, and sent teams to search the fallen branches. The Fourth Raikage divided the available shinobi into teams that could work without waiting for orders from one central point. Gaara's sand braces kept damaged structures from collapsing over the searchers. Mei's teams cleared access to the stream, while Ōnoki helped move debris that no ordinary team could shift. Every few minutes someone approached him with a new report.
-
-He listened, asked two questions, and gave an order.
+Hiruzen kept the search teams moving and the triage lines supplied. The other Kage stayed with the work already assigned to them, returning to the command shelter when a decision affected more than one team.
 
 When a shinobi tried to move a woman with a crushed leg, Hiruzen stopped him.
 
