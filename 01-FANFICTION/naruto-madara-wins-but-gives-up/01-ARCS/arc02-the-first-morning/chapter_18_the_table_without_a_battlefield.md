@@ -110,6 +110,4 @@ He bowed once and left.
 
 Across the village, Minato was walking with Kushina and Naruto along the hospital garden path. He did not know the meeting had discussed his name. No one had asked him to return to office. No one had promised the village that he would.
 
-For the first time since his revival, the question could remain unanswered.
-
-That was how it should be.
+Minato watched the office door close behind Mifune, then turned toward the hospital garden where Kushina and Naruto were waiting.
