@@ -14,7 +14,7 @@ Sakura was already moving. She turned the man onto his side and checked his brea
 
 "He's alive."
 
-Another cocoon dropped.
+Another cocoon was lowered.
 
 Then another.
 
@@ -26,7 +26,7 @@ The roots had carried the genjutsu through every branch and every cocoon. The mo
 
 The process tore through the God Tree.
 
-Roots beneath the battlefield began to withdraw. They did not vanish at once. Some had grown through buildings. Others had wrapped around bridges, watchtowers, and the walls of villages. The battlefield stood among settled country: small farming villages and roadside hamlets lay beyond the western and eastern ridges, close enough for the God Tree's roots to reach their homes and streets. Those roots had torn through houses, lifted people from courtyards and roads, and carried them into the branches with the other sleepers. The people waking here were civilians from those settlements, not children brought to the battlefield as fighters. Their retreat shook the ground. Stone cracked. Roofs collapsed. Rivers changed course where the roots had blocked their channels.
+Roots beneath the battlefield began to withdraw. They did not vanish at once. Some had grown through buildings. Others had wrapped around bridges, watchtowers, and the walls of villages. Their retreat shook the ground. Stone cracked. Roofs collapsed. Rivers changed course where the roots had blocked their channels.
 
 Madara felt each movement through the chakra network.
 
