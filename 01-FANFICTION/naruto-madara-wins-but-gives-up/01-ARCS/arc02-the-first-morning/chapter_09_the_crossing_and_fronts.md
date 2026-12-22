@@ -1,4 +1,4 @@
-# Chapter 9 — The Eastern Crossing and the Fronts The Eastern Crossing and the Fronts
+# Chapter 9 — The Eastern Crossing and the Fronts
 
 Kakashi refused to call a road open because someone had walked across it.
 
