@@ -74,7 +74,7 @@ The discussion continued through the afternoon. They assigned the samurai to ins
 
 Mifune insisted that the samurai reports remain separate from the shinobi casualty lists.
 
-"Our dead are not an extension of your divisions," he said.
+"Our dead have their own names, their own families, and their own commanders," he said.
 
 "No," Tsunade replied. "They are not."
 
