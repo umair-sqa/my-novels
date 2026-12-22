@@ -66,7 +66,7 @@ Tsunade did not look away.
 
 "That is one of the questions he would have to answer. It is also one of the questions you should ask him if the consultation proceeds."
 
-The strategist opened his folder.
+Shikaku opened his folder.
 
 "We should review the village's security needs, the state of the shinobi forces, and the command structure before discussing a candidate."
 
