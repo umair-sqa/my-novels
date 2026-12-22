@@ -12,11 +12,7 @@ The police compound stood at the far end.
 
 Sasuke stopped before the crest above the entrance. The fan had faded, but its shape remained.
 
-He had expected anger.
-
-It came anyway.
-
-His hand struck the gate. The wood cracked under his palm. He stared at the split, then at his fingers. He had wanted the whole district to answer him. There was no one here to hear.
+His hand struck the gate. The wood cracked beneath his palm. He stared at the split, then at his fingers. The sound travelled down the empty street and returned without an answer.
 
 He walked on.
 
@@ -30,17 +26,23 @@ He remembered his mother bending to straighten his collar. His father standing n
 
 Itachi had stood behind them.
 
-The memory did not last. It never did.
+The memory came with details he had not asked for. The scrape of a chair. His mother's sleeve brushing his hair. His father's voice calling him back to the table. Itachi's shadow crossing the doorway before the light changed.
 
-Sasuke moved through the rooms. He opened a cupboard and found a cracked cup. He put it back. In the kitchen, a knife lay where someone had left it. He set it on the counter and closed the drawer.
+Sasuke moved through the rooms.
 
-He had thought the district would feel like a wound.
+He opened a cupboard and found a cracked cup. He put it back. In the kitchen, a knife lay where someone had left it. He set it on the counter and closed the drawer. The bedroom door stuck halfway. He pushed harder until the wood scraped across the floor.
 
-It felt like a house that had been waiting for its family to return.
+The room was empty.
+
+He stood beside the bed and looked at the space where his parents had slept. The walls held no voices. The blankets were gone. A line of sunlight had faded across the floorboards.
+
+He had spent years trying to reach this house in his memories. Now he could walk through it, and there was no one to meet him.
 
 He stepped outside again.
 
 At the end of the street, the training ground had been swallowed by grass. The posts were still standing, some split, some leaning. Sasuke remembered coming here with Itachi. He remembered losing, then demanding another match. He remembered the day Itachi stopped showing up.
+
+He walked to the nearest post. A shallow cut marked the wood, low enough that a child could have made it. Sasuke pressed his thumb into the groove.
 
 Madara had watched the world through the dream. He had seen the lives people wanted. He had seen the bonds they could not reach.
 
@@ -52,11 +54,11 @@ Sasuke had understood the pause before he understood the choice. Madara could ha
 
 Sasuke did not know what to make of that.
 
-A choice did not erase what came before it. It only gave the next action a shape.
+A choice did not erase what came before it. It gave the next action a shape.
 
 He looked down the empty street.
 
-He could leave the district as it was. He could let the village keep it as a memorial, a place people passed when they wanted to remember the dead. He could return to the hospital and let Naruto's family fill the room with voices he had never known.
+He could leave the district as it was. The village could keep it as a memorial, a place people passed when they wanted to remember the dead. The houses would stay closed. The training ground would keep sinking beneath the grass. The clan crest would fade until the fan became another shape on a wall.
 
 Or he could open the houses.
 
@@ -72,7 +74,7 @@ A loose shutter knocked against a house across the street. Sasuke crossed over a
 
 The sound carried down the empty street.
 
-He returned to the gate and looked back once.
+He returned to the gate and looked back once. The district was still empty. The houses still needed work. The first task was small enough to begin without asking anyone's permission.
 
 Tomorrow, he would come back with tools.
 
