@@ -72,9 +72,9 @@ In one hamlet, he found the woman from the western slope and her son. They had b
 
 He saw Naruto and dropped the wood.
 
-"You came back."
+"You helped find my mother."
 
-Naruto crouched to his height. "I said I would."
+Naruto crouched to his height. "The search team found her. I helped hold the brace while they got her out."
 
 The boy pointed toward the roof. "We're fixing it."
 
