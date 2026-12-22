@@ -206,6 +206,4 @@ No one had been restored to the life they had lost.
 
 But the village had chosen what came next.
 
-Naruto followed Sasuke into the street. Behind them, the new Hokage turned toward the people waiting to speak with him.
-
-Minato turned toward the next person waiting at the gate. Naruto followed Sasuke into the street, the sound of the village rising behind them.
+Naruto followed Sasuke into the street. Behind them, Minato turned toward the next person waiting at the gate, the new hat shadowing his eyes. The sound of the village rose around them.
