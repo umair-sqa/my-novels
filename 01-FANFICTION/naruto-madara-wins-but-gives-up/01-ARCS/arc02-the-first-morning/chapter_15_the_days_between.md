@@ -376,4 +376,4 @@ The village continued rebuilding around them. The hospital reopened two wards. T
 
 The war had ended.
 
-The days after it were still asking something of everyone.
+From the hospital roof, Naruto watched the village lamps come on one street at a time.
