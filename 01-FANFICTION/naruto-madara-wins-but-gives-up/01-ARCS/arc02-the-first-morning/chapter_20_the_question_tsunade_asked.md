@@ -100,4 +100,4 @@ The village was not healed.
 
 It was living.
 
-That was enough to make the question possible.
+Tsunade crossed the rebuilt market while the shopkeepers lifted their shutters for the next day.
