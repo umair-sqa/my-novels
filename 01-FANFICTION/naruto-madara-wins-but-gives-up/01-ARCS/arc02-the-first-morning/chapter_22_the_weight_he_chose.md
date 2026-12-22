@@ -158,4 +158,6 @@ Minato took it.
 
 There was no ceremony. No announcement. The decision still had to pass through the formal recognition and public transition. But for the first time, Minato had chosen the responsibility himself.
 
-It was enough to begin.
+Tsunade prepared the formal request to the Fire Daimyō. It included her statement that she intended to conclude her tenure, the village consultation summary, the current security assessment, and Minato's written acceptance. It did not describe his return as an automatic restoration or claim that Konoha was still in crisis.
+
+The messenger left with an escort the following morning. Minato watched them pass through the repaired gate, carrying the decision beyond the village.
