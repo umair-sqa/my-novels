@@ -1,4 +1,4 @@
-# Chapter 20 — The Weight He Chose The Weight He Chose
+# Chapter 20 — The Weight He Chose
 
 Minato did not answer Tsunade that night.
 
