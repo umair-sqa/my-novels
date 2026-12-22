@@ -186,7 +186,25 @@ Naruto read the lines himself.
 
 Naruto's face tightened.
 
-Tsunade held the report between them. "The route is not ready for you to travel with a large group. You can leave with the next walking party after Kakashi clears the full road. Until then, we keep them informed that you're alive and coming."
+"I can go alone."
+
+Kakashi pointed to the route map. "The service path is still a messenger track. It narrows to one person at a time and has no safe retreat if the bank shifts. The stretcher crossing is closed again after the support moved. You could try to force your way through, but the people waiting to leave with the next group would lose their escort."
+
+Naruto looked toward the shelter. A medic was checking the woman from the western slope. Her son sat beside her, one hand wrapped around her fingers.
+
+Tsunade held the report between them. "The next walking group leaves when the route is cleared. We also need someone strong enough to help the carriers move the injured through the first crossing."
+
+Naruto looked at the map again.
+
+"Put me with them."
+
+Kakashi studied him. "That will mean another day here."
+
+"I know."
+
+"Your parents will wait."
+
+Naruto folded the report carefully. "They've waited this long. I won't make someone else wait because I can't stand it."
 
 Naruto stared at the words.
 
