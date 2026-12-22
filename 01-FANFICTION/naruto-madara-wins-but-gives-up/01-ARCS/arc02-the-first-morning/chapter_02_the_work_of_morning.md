@@ -160,6 +160,24 @@ Minato touched his shoulder once.
 
 Naruto almost argued. Then he turned.
 
+Kurama's voice stirred behind his thoughts.
+
+*They're reforming.*
+
+Naruto slowed. *Who?*
+
+*My siblings. I can feel them. Their chakra is scattered, but they're free. Some are far away. Some are closer.*
+
+*Can you reach them?*
+
+*No. They're no longer pieces of the Ten-Tails held under someone else's will. They'll choose where they go.*
+
+Naruto looked toward the horizon. The feeling was faint, spread across distances he could not measure.
+
+*They're alive?*
+
+*As much as any of us ever were.*
+
 At the edge of the camp, Sasuke had taken charge of the outer search line. He had sent two teams to mark unstable root channels and kept a third away from the fallen trunk. When a scout returned with a report of movement beneath the eastern slope, Sasuke went himself.
 
 He came back with blood on his sleeve and a map scratched into a flat piece of bark.
