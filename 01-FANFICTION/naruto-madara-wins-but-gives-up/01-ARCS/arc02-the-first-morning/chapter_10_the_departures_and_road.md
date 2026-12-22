@@ -412,4 +412,4 @@ He handed it to the nearest escort.
 
 Sasuke took his own pack and followed.
 
-The road had brought him to the village. It had not prepared him for what waited inside.
+Konoha's gates closed behind them. At the end of the street, the hospital windows glowed against the dark.
