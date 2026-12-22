@@ -70,7 +70,7 @@ Mifune considered her answer, then nodded. "That I can stand behind."
 
 Gaara studied the map. "We can begin with the routes that connect the settlements to medical stations. Each village can name the stretches it can support. The samurai can guard selected relay points where their units are already present."
 
-"That is possible," Mifune said. "But the samurai casualty lists remain ours. They are not an extension of the shinobi divisions."
+"That is possible," Mifune said. "But the samurai will retain authority over their own patrol assignments."
 
 "Of course," Tsunade replied.
 
