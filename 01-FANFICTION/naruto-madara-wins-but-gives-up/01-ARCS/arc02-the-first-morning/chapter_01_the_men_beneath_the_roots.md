@@ -268,7 +268,7 @@ Sasuke had been right.
 
 The war had ended. His father was still only an Edo Tensei.
 
-Across the field, Hashirama raised another wooden brace. Tobirama marked a safe route through the broken ground. Hiruzen organized the wounded into groups. Beyond them, Tsunade had taken charge of the medical line, while Gaara, A, Mei, and Ōnoki worked with the surviving shinobi to stabilize debris and open routes.
+Across the field, the rescue lines spread beyond the first shelter. The surviving Kage and shinobi could reach the battlefield and its surrounding ridges; distant villages and countries had no rescue force coming for them.
 
 Four Hokage had been unable to move while Madara fought.
 
