@@ -46,6 +46,14 @@ The thought angered Sasuke. The name had been used to excuse too much. Madara ha
 
 Sasuke had spent years trying to decide what the name meant.
 
+He had wanted the name to mean revenge. For a long time, it had. After Itachi died, Sasuke had carried the clan's history like a blade pointed at the village. He had nearly let that anger become the only thing anyone could say about the Uchiha.
+
+Obito had taken the same name and built a world around his own grief. Madara had done it before him. The reasons differed. The damage remained.
+
+Sasuke looked at the body again. The clan had been used to justify too many choices made by men who believed their pain gave them the right to decide for everyone else.
+
+He would have to decide what the name meant while people were still alive to hear it.
+
 He still had no answer.
 
 Kakashi lowered Obito's head to the folded blanket. His hand remained there for a moment. Naruto watched him without moving.
