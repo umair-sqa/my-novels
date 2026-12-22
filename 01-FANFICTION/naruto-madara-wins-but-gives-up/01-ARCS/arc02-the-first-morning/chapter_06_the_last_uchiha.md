@@ -30,11 +30,9 @@ Sasuke looked at the eye. The Rinnegan had opened after Naruto's chakra reached 
 
 Sasuke could not see that grave from here. He could see what the technique had taken.
 
-"How many?" Obito had asked before the light went out.
+Sasuke had not been inside the shelter when Obito made his final choice. He had arrived after the others had gone quiet. The details belonged to Naruto, Sakura, and Kakashi.
 
-Naruto had told him to stop. Sakura had tried to hold him down. Kakashi had braced his shoulders. Obito had kept going.
-
-Sasuke remembered the fingers closing around Naruto's sleeve. The body had been failing before the last breath. Obito had still chosen to spend what remained.
+What Sasuke could see was the cost: the blood at Obito's mouth, Naruto's hands still pressed to the earth, and Kakashi kneeling beside the body as if moving would make the death final.
 
 Sasuke refused to call it redemption.
 
