@@ -42,7 +42,7 @@ The dead could not answer for the people they had killed. A final act could not 
 
 But Obito had died as an Uchiha.
 
-The thought angered Sasuke. The name had been used to excuse too much. Madara had used it. Obito had used it. Itachi had carried it until there was almost nothing left of him.
+Sasuke's jaw tightened. The name had been used to excuse too much. Madara had used it. Obito had used it. Itachi had carried it until there was almost nothing left of him.
 
 Sasuke had spent years trying to decide what the name meant.
 
