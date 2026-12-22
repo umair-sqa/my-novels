@@ -124,7 +124,9 @@ Naruto's jaw tightened.
 
 Minato looked at him for a long moment. "I would stay if I could."
 
-"Then stay."
+Naruto's mouth tightened. "You always leave right after."
+
+Minato did not look away. "I know. I'm sorry."
 
 "I can't remain here forever as a reanimated body. The technique has already taken more time from the living than it should."
 
