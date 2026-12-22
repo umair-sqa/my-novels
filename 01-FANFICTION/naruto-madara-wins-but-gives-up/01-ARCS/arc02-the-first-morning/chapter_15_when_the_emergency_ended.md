@@ -8,6 +8,26 @@ But the hospitals no longer overflowed. The supply routes worked. The villages h
 
 The emergency had ended. The work continued.
 
+That morning, Tsunade had spent an hour in the new ward. A construction worker had been brought in with a crushed hand after a support beam shifted. The medic on duty had stopped the bleeding, but the fingers were losing color. Tsunade set the bones, repaired the damaged vessels with chakra, and directed the nurse through the final bandage.
+
+The worker woke while she was washing her hands.
+
+"Can I still work?"
+
+"Not with that hand for a while."
+
+He looked at the wrapped fingers. "The new ward needs finishing."
+
+"It will still be there when you recover."
+
+He looked as if he wanted to argue. Tsunade pointed at the bed.
+
+"Rest. That's an order from the woman who just put your fingers back where they belong."
+
+The medic smiled after the patient settled. "You should do this more often."
+
+Tsunade looked at the basin. Her hands were steady. The work had been difficult, but it had made sense in a way the reports on her desk did not.
+
 Shikaku had resumed his work as Konoha's chief strategist. Inoichi had returned to intelligence operations gradually, taking on assignments as his strength allowed.
 
 Tsunade stood on the hospital roof and looked over the village. Below, workers were raising the beams of a new ward. The old one had been repaired enough to serve patients, but the village had chosen to build another rather than pretend the damage had never happened.
@@ -46,7 +66,7 @@ Tsunade looked back toward the village.
 
 Minato had returned to ordinary duties only in a limited sense. He helped at the hospital, visited the academy, and answered questions from people who had lived through the war. He had not taken a command post. He had not asked for one. When the village wanted his account of the Fourth Shinobi World War, he gave it. When someone called him Hokage, he corrected them.
 
-Naruto spent time with him and Kushina, though not every day. Some days he trained with Sasuke. Some days he visited the memorial. Some days he walked to the hamlets beyond the walls, where repair crews were raising the first roofs. Other days he trained with Sasuke on a cleared field outside the village.
+Naruto spent time with him and Kushina, though not every day. Some days he visited the memorial. Some days he walked to the hamlets beyond the walls, where repair crews were raising the first roofs. On others he trained with Sasuke on a cleared field outside the village.
 
 Their family had not become simple.
 
