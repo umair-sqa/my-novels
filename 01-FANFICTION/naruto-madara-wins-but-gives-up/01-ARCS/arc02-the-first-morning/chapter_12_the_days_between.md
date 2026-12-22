@@ -1,4 +1,4 @@
-# Chapter 12 — The Days Between The Days Between
+# Chapter 12 — The Days Between
 
 Naruto stayed in Konoha.
 
