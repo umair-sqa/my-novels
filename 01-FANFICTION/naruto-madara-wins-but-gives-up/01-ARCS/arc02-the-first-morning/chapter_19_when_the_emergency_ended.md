@@ -74,4 +74,4 @@ Shizune followed.
 
 The village had begun to look forward again. A question about leadership could be raised now, with the immediate crisis behind them.
 
-Tsunade intended to ask it properly.
+Tsunade set the folder on her desk and left the chair opposite her empty until morning.
