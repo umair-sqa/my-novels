@@ -40,6 +40,12 @@ He had spent years trying to reach this house in his memories. Now he could walk
 
 He stepped outside again.
 
+The police compound stood across the street. Sasuke entered through the side door. The desks were still arranged in rows, and a cracked board hung behind the reception counter. A few old forms lay scattered on the floor. He picked one up, read the faded heading, and set it back on the desk.
+
+He remembered his father coming home late from patrol. He remembered the clan members arguing over assignments, the older officers correcting the younger ones, the quiet pride with which they wore the crest. The compound had been a workplace, a gathering place, and a part of the village. The empty rooms carried all three absences.
+
+Sasuke walked out and closed the door behind him.
+
 At the end of the street, the training ground had been swallowed by grass. The posts were still standing, some split, some leaning. Sasuke remembered coming here with Itachi. He remembered losing, then demanding another match. He remembered the day Itachi stopped showing up.
 
 He walked to the nearest post. A shallow cut marked the wood, low enough that a child could have made it. Sasuke pressed his thumb into the groove.
@@ -54,7 +60,7 @@ Sasuke had understood the pause before he understood the choice. Madara could ha
 
 Sasuke did not know what to make of that.
 
-A choice did not erase what came before it. It gave the next action a shape.
+Every choice left the past intact and shaped the next action.
 
 He looked down the empty street.
 
