@@ -26,7 +26,7 @@ Homura leaned forward. "Why now?"
 
 Tsunade rested both hands on the desk.
 
-"I accepted this office because Konoha needed a Hokage who would carry the village through a crisis. I have done that work. The people who still need us will continue to have my support. I also know that holding the office indefinitely would serve neither them nor Konoha."
+"I accepted this office because Konoha needed a Hokage who would carry the village through a crisis. I have done that work. My grandfather returned long enough to say goodbye, and I was reminded how much of my life I have spent carrying other people's burdens from behind this desk. I want to heal people again. I want to spend my strength in the hospital, not keep running the village because I have forgotten how to stop."
 
 One of the civilian representatives looked toward the others.
 
