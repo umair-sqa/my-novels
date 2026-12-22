@@ -262,7 +262,7 @@ Naruto knelt.
 
 "What's your sister's name?"
 
-The boy whispered it.
+"Yui," the boy whispered.
 
 Naruto repeated the name and called for the search teams.
 
