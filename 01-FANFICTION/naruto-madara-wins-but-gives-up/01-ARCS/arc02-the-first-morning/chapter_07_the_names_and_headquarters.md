@@ -1,4 +1,4 @@
-# Chapter 7 — The Names and the Headquarters The Names and the Headquarters
+# Chapter 7 — The Names and the Headquarters
 
 The first report after Obito's death asked for more stretchers.
 
