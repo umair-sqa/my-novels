@@ -372,6 +372,14 @@ Tsunade looked away. "You weren't there to stop it."
 
 "No," he said. "I wasn't."
 
+Hashirama rested a hand briefly on her shoulder. "I'm proud of you, Tsunade."
+
+She held her posture until he stepped away. Only then did her fingers begin to shake.
+
+"I wish I could stay," he said.
+
+Tsunade swallowed. "I know."
+
 A little farther off, Hiruzen stood beside Orochimaru.
 
 "You never learned when to stop," Hiruzen said.
