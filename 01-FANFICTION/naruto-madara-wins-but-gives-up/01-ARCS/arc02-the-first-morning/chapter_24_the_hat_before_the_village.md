@@ -1,5 +1,89 @@
 # Chapter 24 — The Hat Before the Village
 
+The messenger returned six days after leaving Konoha. The Fire Daimyō's seal was attached to the response.
+
+Tsunade read it before the elders, clan representatives, and senior civilian leaders. The Daimyō recognized the village's decision to conclude Tsunade's tenure and confirmed Minato Namikaze as the next Hokage, effective upon the public transfer.
+
+Homura looked at the seal. "Then the date is settled."
+
+"Three days from now," Tsunade said.
+
+Koharu turned to Minato. "You understand what this confirmation means?"
+
+"That the village has entrusted me with the office and the Fire Daimyō has recognized the decision," Minato said. "It does not give me the right to ignore the people who made it."
+
+"Good," Homura said.
+
+Koharu studied him. "You were Hokage once. Some will expect you to resume where you left off."
+
+"I won't."
+
+"Some will expect you to lead as if the last years did not happen."
+
+"I can't."
+
+"Some will believe Tsunade should have remained."
+
+"They are entitled to say so."
+
+Tsunade looked at him. "Don't spend the first day agreeing with everyone."
+
+Minato smiled slightly. "I'll try not to."
+
+The next three days were spent preparing the public transfer. The village chose the rebuilt academy courtyard because the Hokage monument plaza remained under repair. No banners were hung over the damaged streets. The memorial names remained visible from the courtyard entrance.
+
+Tsunade reviewed the order of the ceremony herself.
+
+"I don't want a speech about the village rising from ashes," she told Shizune. "People are still living in temporary houses. Don't tell them the rebuilding is finished."
+
+Shizune crossed out a line.
+
+"What should we say?"
+
+"That the work continues. That leadership changes. That responsibility doesn't disappear with the hat."
+
+Minato met with the commanders one last time before the transfer. He asked for the current security reports and the names of the officers responsible for each relay. He did not issue orders. He listened.
+
+Naruto watched from the back of the room.
+
+Afterward, he caught up with his father.
+
+"Are you nervous?"
+
+"Yes."
+
+"Good."
+
+Minato glanced at him.
+
+"Good?"
+
+"If you weren't, I'd think you were taking it too lightly."
+
+Minato laughed.
+
+Naruto looked toward the courtyard, where workers were setting the final boards.
+
+"Are you going to wear the hat?"
+
+"That's usually part of it."
+
+"Just checking."
+
+Minato rested a hand on his shoulder.
+
+"Tomorrow, I will be Hokage. Tonight, I'm still your father."
+
+Naruto looked at him.
+
+"Don't forget that tomorrow."
+
+"I won't."
+
+Across the village, Tsunade walked past the hospital and the new academy wing. People greeted her as Hokage. Some would continue to do so after the transfer. She did not correct them.
+
+The office had been hers. The work had been real. The decision to leave it was hers too.
+
 The courtyard filled before the appointed hour.
 
 Shinobi stood beside civilians. Academy students sat near the front with their teachers. The clan heads gathered beneath the repaired roof. Homura and Koharu stood with the village representatives. The Fire Daimyō's confirmation had been read aloud the previous evening and posted at the village offices.
