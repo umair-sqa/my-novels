@@ -226,7 +226,11 @@ Minato stood at the entrance.
 
 Obito turned.
 
-"I know what you're thinking," Minato said. "You don't owe the world your life as payment."
+Minato looked at the Rinnegan, then at the man beneath it. "If that eye can bring the dead back, don't use it on me."
+
+Obito said nothing.
+
+"Don't spend your life on me," Minato said. "You have people here who are still alive. Stay with them."
 
 Obito looked at him.
 
