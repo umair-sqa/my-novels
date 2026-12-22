@@ -72,27 +72,23 @@ Kushina reached for his hand.
 
 The next morning, Minato visited the rebuilt academy. He walked through the classrooms and spoke with the teachers. He went to the hospital and listened to the staff describe the changes made during the war. He met with the commanders who had rebuilt the village's security structure. He asked questions about the smaller allied nations and the new relay network.
 
-One of the reconstruction officers brought him two requests. A hamlet beyond the eastern ridge needed medicine for a fever outbreak. The administrative quarter wanted the same cart to carry records and tools to a damaged office before the next rain.
+One of the reconstruction officers brought him a dispute from the relay network. Two stations had sent conflicting reports about a damaged crossing. One marked it passable for foot traffic; the other reported that the bank had shifted after the inspection.
 
-"Which one would you send?" the officer asked.
+"Which report do you trust?" the officer asked.
 
-Minato studied the route marks. "How many people are ill?"
+Minato read both messages. "Neither on its own. Who inspected the crossing, and when?"
 
-"Eleven confirmed. Three children."
+"The first report came from the morning team. The second came from a messenger who crossed after midday."
 
-"How long before the rain reaches the office?"
+"Then the ground changed. Keep the crossing closed until a second team inspects it from both ends. Put one named officer in charge of updating the relay. Every report needs its source and the time it was sent."
 
-"Two days, if the forecast holds."
+The officer hesitated. "That will delay the supply schedule."
 
-"Can the records be moved by hand to the dry storehouse?"
-
-"Yes. It will take longer."
-
-Minato looked again at the route. "Send the medicine. Have the local team move the records by hand and keep the office closed until the roof is safe."
+"A false clearance could cost lives. Send the team, and tell the settlements why the route is closed."
 
 The officer nodded, then paused. "You aren't Hokage."
 
-"No," Minato said. "I'm telling you how I would weigh the requests. The medical chief and the reconstruction commander still have to confirm the plan."
+"No," Minato said. "I'm giving you my assessment. The route commander still has to confirm the plan."
 
 The officer took the papers back. "The old you would have carried the medicine yourself."
 
