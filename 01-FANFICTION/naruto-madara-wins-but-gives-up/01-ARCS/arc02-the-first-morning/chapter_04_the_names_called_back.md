@@ -80,37 +80,7 @@ Gaara looked toward the entrance, where shinobi from several villages were carry
 
 Obito nodded.
 
-Kakashi looked at him. "Who?"
-
-"The people I can reach."
-
-Sakura stepped between him and the entrance.
-
-"Explain."
-
-Obito looked at the three of them.
-
-"Rinne Rebirth. I can use it to bring back people who died after the Ten-Tails returned."
-
-"How many?" Kakashi asked.
-
-"I don't know."
-
-"Then you don't use it."
-
-Obito's jaw tightened.
-
-"I know what it costs."
-
-"Do you?" Kakashi's voice remained quiet. "You nearly died before you could even sit up."
-
-Obito looked at Naruto.
-
-"I won't pretend I know what the dead would choose. I'll explain the risk to the people waiting for them. They can tell me whether they want me to try. The choice to spend my life is mine."
-
-Tsunade's eyes narrowed. "And where will they return?"
-
-"In this first, wide use, they will return where they died," Obito said. "I can reach them across the war zone, but I can't gather them all here."
+"In this first, wide use, they will return where they died," he said. "I can reach them across the war zone, but I can't gather them all here."
 
 The Raikage glanced toward the ruined command route. "Then the people at headquarters will wake there."
 
