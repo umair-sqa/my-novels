@@ -22,7 +22,9 @@ The chakra flowed toward Bee. He did not move to contain it. Gyūki entered him 
 
 A and the Cloud search party reached them before nightfall. They escorted Bee back toward Konoha, stopping at the outpost where he had spent the previous days helping wounded shinobi and civilians. The report that accompanied them confirmed his survival and Gyūki's return to him by choice.
 
-He entered the hospital courtyard with a walking stick in one hand and a grin on his face.
+A accompanied Bee to the hospital gate, then left for the Cloud delegation's quarters to report. He would remain in Konoha for the commanders' meeting.
+
+Bee entered the hospital courtyard with a walking stick in one hand and a grin on his face.
 
 "Yo! Where's the man who slipped out of sight, then came back from the dead and walked into daylight?"
 
