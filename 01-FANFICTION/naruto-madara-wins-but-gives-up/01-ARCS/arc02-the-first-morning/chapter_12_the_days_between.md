@@ -246,7 +246,7 @@ Minato looked at the fresh earth beside Rin's grave. "I don't know what to do wi
 
 They remained there without trying to make the grave mean forgiveness.
 
-Naruto saw her in the hospital corridor.
+Later, Naruto found Tsunade in the hospital corridor.
 
 "Granny Tsunade."
 
@@ -316,9 +316,7 @@ Gai placed a hand on his head. "I am here."
 
 Lee bowed until his forehead touched Gai's knee. Gai kept his hand there while the room went quiet.
 
-Naruto watched from the corridor. He had seen Lee fight through the war. He had seen Madara look into the boy's dream and find Gai at its center. Seeing them together now made the dream seem crueler and kinder at once.
-
-Naruto watched her walk away.
+Naruto watched from the corridor. He had seen Lee fight through the war, even when each movement cost him. Seeing him kneel beside Gai now, with the older man's hand resting on his head, made the long fight feel briefly worth the cost.
 
 Several days later, a medical convoy arrived from the ruined headquarters. Shikaku and Inoichi had been cleared to travel after their condition improved. The approach from the headquarters to the eastern stretcher crossing had been reinforced and inspected from both ends. The convoy followed that route, then joined the inspected eastern road to Konoha. Shikaku and Inoichi travelled on supported stretchers with a medic assigned to each. Shikamaru and Ino walked beside them.
 
