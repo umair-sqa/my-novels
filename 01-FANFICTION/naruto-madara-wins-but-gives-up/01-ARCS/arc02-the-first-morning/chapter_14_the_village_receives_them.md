@@ -272,4 +272,4 @@ Naruto sat between their beds. He did not know how long he would stay. No one as
 
 Outside, Konoha was still clearing its streets. The village had received two people it had buried years ago. It had not yet decided what their return meant.
 
-For that day, the hospital room was enough.
+Naruto sat between their beds until the nurse turned down the corridor lights.
