@@ -208,4 +208,4 @@ Minato looked at his son.
 
 Naruto did not take the words back.
 
-For now, that was enough.
+The courtyard gate swung shut behind Bee. Minato stayed beside Naruto until the last verse faded beyond the hospital wall.
