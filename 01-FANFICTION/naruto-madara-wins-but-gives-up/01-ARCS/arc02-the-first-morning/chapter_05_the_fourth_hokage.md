@@ -253,6 +253,3 @@ At the battlefield, the camp woke around Obito's covered body. Neji was speaking
 Most of the dead remained beyond Obito's reach. Those who had returned still needed medical care, and the living still had a long road ahead.
 
 Minato and Kushina had returned to life. Their son was still waiting beyond the road home.
-
-
----
