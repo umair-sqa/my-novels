@@ -3,7 +3,7 @@
 - **Project ID:** `naruto-madara-wins-but-gives-up`
 - **Status:** ARCS 1–3 WORKING DRAFT — LATER ARCS IN PLANNING
 - **Format:** Long-form Naruto alternate-universe fanfiction
-- **Current manuscript:** Arc 1 (5 draft chapters), Arc 2 (19 numbered chapters plus 2 Sasuke POV interludes), Arc 3 (20 working chapters)
+- **Current manuscript:** Arc 1 (5 draft chapters), Arc 2 (21 draft chapters, including 2 Sasuke POV chapters), Arc 3 (20 working chapters)
 - **Source of truth:** This project's AU Canon, with selected inherited decisions from the earlier project's maintained rewrite pipeline
 
 ## Core premise
@@ -35,4 +35,4 @@ Where this project's explicit AU Canon differs from the earlier project's decisi
 
 ## Current status
 
-Arc 1 has five draft chapters. Arc 2 has nineteen numbered chapters and two Sasuke POV interludes after its structural revision. Arc 3 has twenty working chapters. None is a locked final manuscript; see the arc READMEs for continuity notes and revision checks. Later movements remain concept-level planning. Do not create additional chapter files or prose drafts for later arcs until the author explicitly authorizes the next drafting task. None is a locked final manuscript; see the arc READMEs for continuity notes and revision checks. Later movements remain concept-level planning. Do not create additional chapter files or prose drafts for later arcs until the author explicitly authorizes the next drafting task.
+Arc 1 has five draft chapters. Arc 2 has twenty-one numbered chapters after its structural revision, including two dedicated Sasuke POV chapters. Arc 3 has twenty working chapters. None is a locked final manuscript; see the arc READMEs for continuity notes and revision checks. Later movements remain concept-level planning. Do not create additional chapter files or prose drafts for later arcs until the author explicitly authorizes the next drafting task. None is a locked final manuscript; see the arc READMEs for continuity notes and revision checks. Later movements remain concept-level planning. Do not create additional chapter files or prose drafts for later arcs until the author explicitly authorizes the next drafting task.
