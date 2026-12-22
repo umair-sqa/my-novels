@@ -142,7 +142,7 @@ Ino moved past him.
 
 "Father!"
 
-A man turned near the inner courtyard. His clothes were torn, and one sleeve was dark with blood. He looked older than he had that morning, though he had only been dead before it.
+A man turned near the inner courtyard. His clothes were torn, and one sleeve was dark with blood. He looked older than Shikamaru remembered, his face drawn beneath the dust.
 
 "Ino."
 
@@ -231,8 +231,6 @@ Shikamaru looked at the officer.
 The officer's expression tightened.
 
 "We have not confirmed his location since the command network broke. Messages are being sent to the samurai units."
-
-Shikamaru glanced at Ino.
 
 Shikamaru glanced at Ino. She pressed her lips together and looked away.
 
