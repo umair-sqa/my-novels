@@ -84,11 +84,9 @@ A leaned back. "It's a start."
 
 The discussion continued through the afternoon. They assigned the samurai to inspect and guard selected relay routes, not to take over the villages' recovery work. Each Kage named a liaison. The smaller allied nations would be offered access to the same message network, but no one claimed they had already accepted or that their roads were open.
 
-Mifune insisted that the samurai reports remain separate from the shinobi casualty lists.
+Mifune slid the casualty roll back into his folder. "The relief register will need the names of families who require transport as well. Several units have no surviving commander to file the request."
 
-"Our dead have their own names, their own families, and their own commanders," he said.
-
-"No," Tsunade replied. "They are not."
+Tsunade nodded. "Add the family counts to the shared relief report. Keep the names in your own register."
 
 The meeting ended with tasks rather than declarations. The alliance had shifted from a wartime command into a smaller network for sharing information, coordinating relief, and keeping damaged routes from becoming competing orders.
 
