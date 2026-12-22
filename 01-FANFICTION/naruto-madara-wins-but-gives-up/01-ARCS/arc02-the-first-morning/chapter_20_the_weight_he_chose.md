@@ -90,7 +90,7 @@ The officer nodded, then paused. "You aren't Hokage."
 
 "No," Minato said. "I'm giving you my assessment. The route commander still has to confirm the plan."
 
-The officer took the papers back. "The old you would have carried the medicine yourself."
+The officer took the papers back. "The old you would have run to the crossing yourself."
 
 Minato looked at his hands. "The old me would have tried."
 
