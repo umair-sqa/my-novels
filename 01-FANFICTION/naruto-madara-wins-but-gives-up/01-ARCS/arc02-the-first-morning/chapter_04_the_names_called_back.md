@@ -154,7 +154,7 @@ Obito gave a faint smile.
 
 "Always giving orders."
 
-"Someone has to."
+"Old habits."
 
 Obito closed his eye.
 
