@@ -346,6 +346,38 @@ Minato looked toward the wounded. "I'll help them until the last moment."
 
 They returned together.
 
+Hashirama had been speaking quietly with Tsunade near the shelter. When Naruto approached, the First Hokage turned to him.
+
+"What did Madara do?"
+
+Naruto looked toward the broken tree. "He let the dream go. He could have kept everyone trapped. He chose to release it, then walked away."
+
+Hashirama's gaze stayed on the ruined field. "He chose? Himself?"
+
+No one answered for him. Hashirama looked toward the horizon where Madara had disappeared, and the old certainty in his face had gone.
+
+Tsunade approached. Hashirama's eyes moved to her.
+
+"How is Nawaki?"
+
+Tsunade's shoulders squared. "He died in the war. He never got to become a shinobi captain, never got to see the village he wanted to protect."
+
+She spoke as Hokage, giving the facts in the same clipped voice she used for casualty reports. Then her fingers closed around the edge of her sleeve.
+
+Hashirama lowered his head. "I'm sorry."
+
+Tsunade looked away. "You weren't there to stop it."
+
+"No," he said. "I wasn't."
+
+A little farther off, Hiruzen stood beside Orochimaru.
+
+"You never learned when to stop," Hiruzen said.
+
+Orochimaru's mouth curved faintly. "Neither did you, sensei."
+
+Hiruzen rested both hands on his staff. "No. I suppose I didn't."
+
 Orochimaru waited until each man had answered for himself.
 
 Hashirama looked at the shelter he had raised. "The living must take it from here. Release me."
