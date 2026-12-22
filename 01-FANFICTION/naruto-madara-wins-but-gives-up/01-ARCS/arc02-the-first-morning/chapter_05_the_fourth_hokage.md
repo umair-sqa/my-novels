@@ -92,7 +92,7 @@ Kakashi remained beside him. "You spent years making choices for everyone else. 
 
 Obito looked at him.
 
-"I spent years looking for a way to bring you back," Kakashi said. "I won't tell you that this makes anything right."
+"I spent years talking to your name on a stone," Kakashi said. "I won't tell you that this makes anything right."
 
 "I'm not asking you to."
 
@@ -158,6 +158,12 @@ Naruto's hands tightened.
 
 "Then do it."
 
+Obito's eye stayed on the ground. "Minato told me not to use this on him. He said, 'Don't spend your life on me.'"
+
+Naruto's jaw tightened. "Then why are you doing it?"
+
+"Because he made his choice when he returned to the Pure Land. This one is mine. He can refuse the debt. He can't make the choice for me."
+
 Sakura stepped forward. "The Six Paths power that helped you survive the first use is almost gone. Your second use took most of what remained. Your body cannot withstand a third."
 
 Obito looked at her. He knew what she was telling him.
@@ -208,25 +214,39 @@ Obito Uchiha died beneath the first pale light of morning.
 
 No one spoke for a long time.
 
-In Konoha's cemetery, Minato lowered Kushina carefully onto the grass. He brushed soil from her hair and shoulders. She caught his wrist.
+In Konoha's cemetery, Minato bent and slid one arm behind Kushina's back and the other beneath her knees.
 
-"Where is Naruto?"
+"Don't try to walk," he said.
 
-"He's alive," Minato said. "He's still at the battlefield with the others."
+"I can walk."
+
+"I can't let you fall."
+
+He lifted her. The cemetery path ran unevenly between the graves, and each step dragged at the little strength left in his legs. Kushina held his shoulder and watched his face.
+
+"Minato. Put me down."
+
+"The gate."
+
+His voice had thinned. He kept moving.
+
+The cemetery gate came into view beyond the last row of stones. Minato reached it and lowered Kushina carefully onto the low stone edging. The moment her weight left his arms, his knees folded. He caught the gatepost, missed, and collapsed beside her.
+
+Kushina seized his sleeve.
+
+"Minato!"
+
+He tried to answer. His breath would not come properly.
+
+"Where is Naruto?" she asked, holding his face between her hands.
+
+"Alive," he managed. "Still at the battlefield."
 
 Kushina's breath caught. "Our boy."
 
-Minato nodded.
+Minato nodded. His eyes closed for a moment.
 
-He tried once more to gather chakra. His fingers trembled. The Flying Thunder God would not answer.
-
-"I can't get to him yet," he said. "I don't understand. I should be able to move."
-
-Kushina held his hand.
-
-"Then we'll meet soon."
-
-They remained beside the graves as the morning light spread through the cemetery. Neither knew how long the journey to the battlefield would take, or when they would be strong enough to make it.
+He had carried her as far as he could. The gate was the first place beyond the graves where someone might find them.
 
 At the battlefield, the camp woke around Obito's covered body. Neji was speaking with Hinata. Shikamaru and Ino were still at the battlefield camp; their fathers had returned at the ruined headquarters, and the distance between them had not yet been crossed. The wounded still needed food, water, shelter, and care.
 
