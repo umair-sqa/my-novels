@@ -282,4 +282,4 @@ The command post had survived in pieces.
 
 The command network was gone.
 
-They would have to rebuild both.
+Shikaku tapped the map, and Shikamaru held its corner down as the damaged roof groaned above them.
