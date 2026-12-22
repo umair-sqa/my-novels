@@ -1,4 +1,4 @@
-# Chapter 16 — The Table Without a Battlefield The Table Without a Battlefield
+# Chapter 16 — The Table Without a Battlefield
 
 Mifune reached Konoha twelve days after the samurai search party found him.
 
