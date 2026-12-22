@@ -244,7 +244,7 @@ Kakashi walked the route before the first group left.
 
 He checked the supports, questioned the guards, and made the carriers demonstrate the crossing with an empty stretcher. He did not allow anyone to hurry him.
 
-By late morning, the first stretcher party was cleared to cross. Neji was among the patients Sakura approved for transfer. He still could not walk the distance. Hinata travelled beside his stretcher, keeping pace with the medic at his shoulder. The team would cross one stretcher at a time and stop at each relay for the supports to be checked.
+By late morning, the first stretcher party was cleared to cross. Neji was among the patients Sakura approved for transfer. He still could not walk the distance. Hinata travelled beside his stretcher, keeping pace with the medic at his shoulder. The team would cross in sequence and stop at each relay for the supports to be checked.
 
 Naruto watched them leave.
 
