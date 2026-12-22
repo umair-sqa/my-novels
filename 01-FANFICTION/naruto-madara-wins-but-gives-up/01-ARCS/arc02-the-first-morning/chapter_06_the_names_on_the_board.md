@@ -78,6 +78,22 @@ Naruto repeated it to the search leader. The man sent a runner toward the camp.
 
 They worked for several minutes before Sakura could free the woman's leg. She was carried to the medical shelter. The second survivor was found farther down the trench, alive but unconscious.
 
+At the shelter, a boy in a dust-stained shirt was sitting beside the water line. He had been brought in from the hamlets after the roots withdrew. He had spent the morning asking every passing medic whether anyone had found his mother.
+
+The woman heard his voice before she saw him.
+
+"Ma?"
+
+The boy stood. His eyes fixed on the stretcher.
+
+She reached for him. The medics stopped him before he could climb onto her injured leg, then guided him to her unhurt side. He pressed his face into her shoulder and held on.
+
+The woman closed both arms around him.
+
+Naruto stood at the edge of the shelter. He remembered the boy asking where his mother was when the first cocoons opened. The answer had taken two days and a search through broken ground.
+
+He turned back toward the board.
+
 No one found the third.
 
 By the time they returned, the camp had begun to fill with people who had nowhere else to go. Some had been brought from the nearby hamlets. Others had woken beneath the roots and walked until their strength failed. The children stayed close to the adults who had found them. Medics marked the names of the injured on strips of cloth and tied them to the bed frames.
