@@ -103,7 +103,7 @@ The completed draft places the transition six months after the war, after the im
 
 ## Mifune continuity — established in the revised draft
 
-Chapter 8 carries the first confirmed report of Mifune's location: a samurai field station south of the old northern road. A samurai search party carries the report by an inspected foot route. A medical team and route party are sent to him. Chapter 14 establishes his staged journey to Konoha after his shoulder is treated and the southern road is inspected. He participates in the Five Kage meeting as a substantive representative of the samurai, not as a ceremonial guest. His casualty lists remain separate from the shinobi divisions' records.
+Chapter 9 carries the first confirmed report of Mifune's location: a samurai field station south of the old northern road. A samurai search party carries the report by an inspected foot route. A medical team and route party are sent to him. Chapter 16 establishes his staged journey to Konoha after his shoulder is treated and the southern road is inspected. He participates in the Five Kage meeting as a substantive representative of the samurai, not as a ceremonial guest. His casualty lists remain separate from the shinobi divisions' records.
 
 ## Developmental and continuity audit — pass 1
 
@@ -112,30 +112,30 @@ The first audit pass has been applied to the working chapters. This is a targete
 ### Corrections applied
 
 - Aligned the chronology: the cemetery discovery occurs within the first hour after Kushina's return; the Five Kage's recovery discussion occurs on the third day. The fourth and fifth days are accounted for before the sixth-day departures.
-- Kept Shikamaru and Ino at the ruined headquarters after the revival. The combined Chapter 6 shows their journey and reunion with Shikaku and Inoichi; they are not relocated to the battlefield camp without a journey.
+- Kept Shikamaru and Ino at the ruined headquarters after the revival. The combined Chapter 7 shows their journey and reunion with Shikaku and Inoichi; they are not relocated to the battlefield camp without a journey.
 - Established Neji and Hinata's stretcher journey from the battlefield to Konoha, and the later medical convoy carrying Shikaku and Inoichi from headquarters to Konoha with Shikamaru and Ino. Their locations no longer disappear between recovery scenes and the six-month transition.
-- Separated the messenger-only service path from the stretcher-capable eastern crossing. The latter's capacity and inspection limits are kept consistent in Chapters 8–9.
-- Clarified the sixth-day stretcher movement as an attempted transfer and the seventh-day departure as Naruto's walking group in Chapter 9.
+- Separated the messenger-only service path from the stretcher-capable eastern crossing. The latter's capacity and inspection limits are kept consistent in Chapters 9–10.
+- Clarified the sixth-day stretcher movement as an attempted transfer and the seventh-day departure as Naruto's walking group in Chapter 10.
 - Clarified that the Konoha medical report was dispatched before Naruto's party left, avoiding the impression that a messenger overtook them without an established route.
-- Kept Bee's location unconfirmed until Chapter 13 supplies the northern search, Gyūki's choice, and Bee's return.
+- Kept Bee's location unconfirmed until Chapter 15 supplies the northern search, Gyūki's choice, and Bee's return.
 - Corrected Kakashi's description in Chapter 4. He has both eyes; the scar over his left eye catches the light.
-- Corrected a major Edo Tensei continuity error: all four Hokage return to the Pure Land at the end of Chapter 3. Chapters 6–14 no longer show Hashirama, Tobirama, or Hiruzen acting in later scenes. Kakashi, Gaara, Tsunade, and the living route teams carry the work forward; Hashirama's supports and Tobirama's map remain only as objects left behind.
+- Corrected a major Edo Tensei continuity error: all four Hokage return to the Pure Land at the end of Chapter 3. Chapters 7–16 no longer show Hashirama, Tobirama, or Hiruzen acting in later scenes. Kakashi, Gaara, Tsunade, and the living route teams carry the work forward; Hashirama's supports and Tobirama's map remain only as objects left behind.
 - Removed a contradictory orphaned Minato response in Chapter 3.
 - Removed the implication that Shikaku had been replaced as chief strategist without explanation.
-- Folded the Fire Daimyō's confirmation into Chapter 19 and the formal request into Chapter 18; there is no standalone seal chapter.
-- Reworked the Five Kage–Mifune discussion in Chapter 14 to sound less like a meeting transcript and more like a disagreement between commanders.
+- Folded the Fire Daimyō's confirmation into Chapter 21 and the formal request into Chapter 20; there is no standalone seal chapter.
+- Reworked the Five Kage–Mifune discussion in Chapter 16 to sound less like a meeting transcript and more like a disagreement between commanders.
 - Revised several emotional labels and repeated contrast pivots in the prose to show reactions through behavior.
 
 ### Developmental issues still open
 
 - **Chapter length and scene depth:** The revised structure contains 21 numbered chapters, including two dedicated Sasuke POV chapters. The consolidated chapters have not yet had a fresh word-count pass. Several scenes still need expansion where emotional or causal beats remain compressed.
-- **The recovery-to-travel stretch:** Chapters 7–9 are now consolidated and longer. Check the route details once more against the chronology, especially the single stretcher failure and the delayed walking group.
-- **Naruto's reunion and family development:** Chapters 10–11 establish the right emotional boundary, but the first reunion and the early days together still move quickly. Add specific interactions that build trust without resolving the missing childhood.
-- **A and Bee reunions:** Chapters 12–13 now establish A's search for Bee and Gyūki's choice to return. Both still need a line-level pass for voice, rhythm, and the emotional weight of their separate reunions.
-- **The Mifune meeting:** Chapter 14 now gives Mifune a personal stake through the separate samurai casualty roll. The practical agreement still needs a final pass to ensure each Kage's response changes the terms rather than repeating the same point.
-- **The six-month transition:** Chapters 15–19 are especially compressed. The end of the emergency, Tsunade's personal reasons for concluding her tenure, the village consultation, Minato's deliberation, the Daimyō's recognition, and the public handover need more dramatized scenes. The consultation currently relies too heavily on summary.
-- **Tsunade's agency:** Chapters 15–16 now show her returning to clinical work and state her personal reason for leaving administration. The final pass should preserve that motivation without making Minato's return the cause.
-- **Minato's acceptance:** Chapter 18 now tests his judgment through a resource-allocation dilemma and makes him distinguish recommendation from command authority. Check that this does not duplicate his first formal decision in Chapter 19.
+- **The recovery-to-travel stretch:** Chapters 7–10 are now consolidated and longer. Check the route details once more against the chronology, especially the single stretcher failure and the delayed walking group.
+- **Naruto's reunion and family development:** Chapters 11–12 establish the right emotional boundary, but the first reunion and the early days together still move quickly. Add specific interactions that build trust without resolving the missing childhood.
+- **A and Bee reunions:** Chapters 14–15 now establish A's search for Bee and Gyūki's choice to return. Both still need a line-level pass for voice, rhythm, and the emotional weight of their separate reunions.
+- **The Mifune meeting:** Chapter 16 now gives Mifune a personal stake through the separate samurai casualty roll. The practical agreement still needs a final pass to ensure each Kage's response changes the terms rather than repeating the same point.
+- **The six-month transition:** Chapters 17–21 are especially compressed. The end of the emergency, Tsunade's personal reasons for concluding her tenure, the village consultation, Minato's deliberation, the Daimyō's recognition, and the public handover need more dramatized scenes. The consultation currently relies too heavily on summary.
+- **Tsunade's agency:** Chapters 17–18 now show her returning to clinical work and state her personal reason for leaving administration. The final pass should preserve that motivation without making Minato's return the cause.
+- **Minato's acceptance:** Chapter 20 now tests his judgment through a resource-allocation dilemma and makes him distinguish recommendation from command authority. Check that this does not duplicate his first formal decision in Chapter 21.
 - **Jutsu and medical mechanics:** The manuscript explains the three Rinne Rebirth uses and Obito's cumulative decline. A final canon-mechanics pass is still required for the exact limits of Edo Tensei release, Rinne Rebirth's reach and return-point behavior, and the medical consequences of Minato's and Kushina's living revival.
 - **Final prose pass:** Check repeated sentence patterns, repeated dialogue beats, POV consistency, and each chapter's ending. Do not solve short chapters by padding them.
 
@@ -149,7 +149,7 @@ The planned story beats are now drafted. The arc is complete as a working manusc
 - Check Minato's and Kushina's living condition after Rinne Rebirth, including the implications of the tailed-beast chakra already being divided between Naruto and Minato.
 - Obito's body is now carried to Konoha and buried beside Rin by Kakashi. Do not imply a trial, absolution, or restorative sentence.
 - Establish Orochimaru's whereabouts or departure after he releases the four Hokage in Chapter 3 if he is needed again. His later location is not shown.
-- If the visiting Kage or Mifune are needed in the next arc, establish when and how they leave Konoha after the Chapter 14 meeting. Bee's return to the Cloud delegation is stated, but his onward journey is not dramatized.
+- If the visiting Kage or Mifune are needed in the next arc, establish when and how they leave Konoha after the Chapter 16 meeting. Bee's return to the Cloud delegation is stated, but his onward journey is not dramatized.
 - Keep Tsunade in office throughout the post-war emergency. Do not stage Minato's succession until the recovery period has ended and Konoha can make a considered leadership decision.
 - This is a working draft, not a locked final manuscript. A later pass should review emotional pacing, battle-to-recovery transitions, character voice, and exact jutsu mechanics.
 
