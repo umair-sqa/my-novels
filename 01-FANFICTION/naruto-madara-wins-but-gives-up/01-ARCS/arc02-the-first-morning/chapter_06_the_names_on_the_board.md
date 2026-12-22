@@ -288,4 +288,4 @@ The work continued.
 
 By late morning, the camp had one reliable list, two inspected foot approaches, no confirmed wagon road, and more wounded than the medical teams could treat at once.
 
-The information was incomplete. It was what they knew.
+Kakashi pinned the latest report beneath the first one. The board's corners lifted in the wind, and he pressed them flat with both hands.
