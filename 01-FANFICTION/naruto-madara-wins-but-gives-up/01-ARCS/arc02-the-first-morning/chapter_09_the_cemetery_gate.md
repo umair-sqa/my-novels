@@ -1,16 +1,18 @@
 # Chapter 9 — The Cemetery Gate
 
-That same morning in Konoha, a patrolman had been assigned to check the cemetery wall. Minato and Kushina had remained near the graves through the previous day and night, too weak and uncertain to leave the place where they had returned.
+Within the first hour of Kushina's return, a patrolman assigned to the cemetery wall heard someone call for help. The village was still waking in pieces. Some streets were crowded with people looking for relatives. Others stood empty, their doors open and their windows broken. The patrol had been sent to check the eastern boundary and the cemetery grounds before the next group of civilians was moved through the district.
 
 A section of the outer path had cracked during the night. The village was still waking in pieces. Some streets were crowded with people looking for relatives. Others stood empty, their doors open and their windows broken. The patrol had been sent to check the eastern boundary and the cemetery grounds before the next group of civilians was moved through the district.
 
-The patrolman heard a voice before he saw anyone.
+The patrolman followed the voice to the gate.
 
-"Can you stand?"
+A red-haired woman sat against the stone post. Beside her, Minato Namikaze lay on his side, one hand still curled around the gatepost. His face was pale. The woman had one hand beneath his shoulder.
 
-He stopped.
+"Help him," she said.
 
-Two figures were near the graves at the back of the cemetery. One was kneeling beside a woman with red hair. Both were covered in dirt. The man looked up when the patrolman approached.
+The patrolman stopped.
+
+The man looked up when the patrolman approached.
 
 The patrolman's hand went to his weapon.
 
@@ -32,15 +34,15 @@ The patrolman looked at Kushina, then back at Minato.
 
 He ran.
 
-Kushina sat with one hand against the grass. Her face had gone pale. Minato tried to help her stand, but his own legs shook.
+Kushina kept one hand on Minato's shoulder while the patrolman ran for help. Her face had gone pale. Minato tried to push himself upright.
 
 "Don't," she said.
 
 "I'm fine."
 
-"You just climbed out of your grave."
+"You collapsed at the gate."
 
-He stopped.
+He stopped trying to rise.
 
 The patrolman returned with two medical shinobi and a stretcher. They approached carefully, unsure whether they were looking at a genjutsu, a forbidden technique, or two people who had somehow come back from the dead.
 
@@ -78,15 +80,15 @@ The patrolman sent another shinobi to alert the village command. He did not say 
 
 That distinction mattered.
 
-They were taken to the hospital. The stretcher team moved slowly through the damaged streets. Minato walked beside Kushina until the medic ordered him to sit on the second stretcher.
+They were taken to the hospital. The stretcher team moved slowly through the damaged streets. Kushina was carried first. Minato tried to rise when the medics lifted her, but the patrolman and a medic held him down long enough to move him onto the second stretcher.
 
 "I can walk."
 
-"You can also faint in the street," the medic replied. "Choose."
+"You collapsed at the cemetery gate," the medic replied. "You can argue when you can stand."
 
-Kushina reached out and caught Minato's hand.
+Kushina reached across the narrow space between the stretchers and caught Minato's hand.
 
-"Sit down."
+"Stay down."
 
 He did.
 
