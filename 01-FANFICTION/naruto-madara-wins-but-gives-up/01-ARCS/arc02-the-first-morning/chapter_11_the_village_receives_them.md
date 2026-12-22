@@ -1,4 +1,4 @@
-# Chapter 11 — The Village Receives Them The Village Receives Them
+# Chapter 11 — The Village Receives Them
 
 The hospital corridor smelled of antiseptic, wet plaster, and smoke carried in from the streets.
 
