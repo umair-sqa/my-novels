@@ -218,6 +218,34 @@ The next week brought more reports from the battlefield. The routes had improved
 
 Tsunade stayed at the battlefield command until the eastern road could carry a small medical convoy. She and Kakashi returned to Konoha along that inspected route with a small medical party, stopping at relay stations to check supplies and hand local coordination to the remaining field teams. She did not arrive to find the village waiting for a new Hokage. She returned to resume the work of the sitting one.
 
+The convoy also carried a sealed bier under Kakashi's guard. Obito's body had been kept apart from the wounded. Kakashi did not ask for a public ceremony or a pardon. He chose a place beside Rin's grave and stood through the burial without speaking. When the others left, he stayed beside the two stones until the cemetery lamps were lit.
+
+Minato found him there later.
+
+"How did he die?"
+
+Kakashi looked at Rin's name. "He used Rinne Rebirth. He brought you and Kushina back."
+
+Minato's hand tightened around his walking stick.
+
+"I told him not to."
+
+"He heard you."
+
+"Then why?"
+
+"Because he had decided it was his last choice."
+
+Minato lowered his head. "I lost him at Kannabi. I lost him again when he became the man behind the mask. And now he spent the last of his life bringing me back."
+
+Kakashi did not answer.
+
+Minato looked at the fresh earth beside Rin's grave. "I don't know what to do with that."
+
+"Neither do I," Kakashi said.
+
+They remained there without trying to make the grave mean forgiveness.
+
 Naruto saw her in the hospital corridor.
 
 "Granny Tsunade."
@@ -241,6 +269,54 @@ Naruto frowned.
 She glanced toward the room.
 
 "Let them do that."
+
+Tsunade entered the room after Naruto stepped out. Kushina was sitting upright, a blanket over her knees.
+
+"Kushina."
+
+Kushina turned. For a moment, the years between them sat in the space between the beds.
+
+"Tsunade?"
+
+Tsunade came closer. "I remember you as a girl. Mito used to bring you to the compound, and you never stayed where she told you to sit."
+
+Kushina gave a tired laugh. "She said I had too much fire in me."
+
+"She said the same about me."
+
+Kushina looked at her hands. "She taught me how to carry the seal. I thought I understood what she was giving me."
+
+Tsunade sat beside her. "She taught us to carry what the village needed. She didn't teach us how to put it down."
+
+Kushina looked at her. Neither tried to turn Mito's memory into a lesson. They sat together until the nurse came to check Kushina's pulse.
+
+A few days later, Sakura found her parents in the civilian ward. Mebuki was sitting beside Kizashi's bed, arguing with a nurse about the food. Sakura stopped in the doorway.
+
+Her mother looked up.
+
+"Sakura?"
+
+Sakura crossed the room. Mebuki caught her first, both arms tight around her shoulders. Kizashi reached for them from the bed, and Sakura bent to take his hand.
+
+For a while, she was not a medic, a student, or the person expected to know what came next. She was their daughter.
+
+Later that afternoon, Rock Lee reached the hospital courtyard. He had been told Gai survived, but he stopped at the doorway when he saw his teacher in the wheelchair.
+
+"Gai-sensei."
+
+Gai raised one hand. His smile came quickly, then faltered when he saw Lee's face.
+
+"Lee."
+
+Lee crossed the room and knelt beside him. His hands shook against the armrests.
+
+"I saw you," Lee said. "I thought—"
+
+Gai placed a hand on his head. "I am here."
+
+Lee bowed until his forehead touched Gai's knee. Gai kept his hand there while the room went quiet.
+
+Naruto watched from the corridor. He had seen Lee fight through the war. He had seen Madara look into the boy's dream and find Gai at its center. Seeing them together now made the dream seem crueler and kinder at once.
 
 Naruto watched her walk away.
 
