@@ -106,11 +106,9 @@ Hiruzen rested one hand on his staff.
 
 "There will never be enough."
 
-Naruto looked at him.
+Naruto looked at him. "You did what you could."
 
-"You just got here."
-
-"And we have done what we could."
+Hiruzen inclined his head. "That is all any of us can do."
 
 The old man's voice was gentle. Naruto's mouth tightened. He looked away, then back at him.
 
@@ -130,9 +128,9 @@ Minato did not look away. "I know. I'm sorry."
 
 "I can't remain here forever as a reanimated body. The technique has already taken more time from the living than it should."
 
-Naruto looked away. "You just got here."
+Naruto looked away. "Then let me have the time we have."
 
-"I know." Minato's voice caught for the first time. "I wanted more time too."
+Minato's voice caught. "I want that too."
 
 A shout came from the medical shelter.
 
@@ -306,45 +304,25 @@ They walked a short distance from the camp. Neither spoke until the sounds of th
 
 Naruto looked at the ground.
 
-"I don't know what I'm supposed to say."
+"We keep getting interrupted."
 
-"You don't have to say anything."
+Minato glanced toward the camp. "We do."
 
-"You missed everything."
+"I still have questions. About you. About before."
 
-Minato accepted the words.
+"Ask me when we have more time."
 
-"I did."
+Naruto looked up. "You keep saying that."
 
-"You weren't there when I was a kid. You weren't there when I needed you."
+Minato did not defend himself. "Then ask me one now."
 
-"I know."
-
-Naruto looked up. His eyes were bright, but he did not look away.
-
-"I wanted to meet you, Dad."
-
-Minato's mouth tightened.
-
-"I wanted to meet you too. I can't give you those years back."
-
-A long silence passed.
-
-Then Naruto looked toward the camp.
-
-"They still need help."
-
-"They do."
-
-Naruto rubbed at his eyes with the heel of his hand. "I don't want you to go."
+Naruto rubbed his thumb against the dried blood on his palm. "I don't want to say goodbye again."
 
 Minato drew him into a brief embrace. Naruto held on for a moment, then stepped back before the others could see his face.
 
 "I know," Minato said. "But I have to choose to return."
 
 Naruto nodded once. His throat would not let him say more.
-
-Minato looked toward the wounded. "I'll help them until the last moment."
 
 They returned together.
 
@@ -362,7 +340,7 @@ Tsunade approached. Hashirama's eyes moved to her.
 
 "How is Nawaki?"
 
-Tsunade's shoulders squared. "He died in the war. He never got to become a shinobi captain, never got to see the village he wanted to protect."
+Tsunade's shoulders squared. "He died in the war. He wanted to become Hokage. He never got to see the village he dreamed of leading."
 
 She spoke as Hokage, giving the facts in the same clipped voice she used for casualty reports. Then her fingers closed around the edge of her sleeve.
 
@@ -432,6 +410,4 @@ Their souls returned to the Pure Land.
 
 The camp fell quiet for a moment.
 
-Then a medic called for help.
-
-A medic shouted again. Naruto ran toward the shelter.
+A medic called for help from the shelter. Naruto ran toward the voice.
