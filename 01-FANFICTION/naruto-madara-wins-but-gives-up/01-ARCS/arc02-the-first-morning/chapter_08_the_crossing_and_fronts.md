@@ -310,7 +310,7 @@ Kakashi found the boy's name on the board. He crossed Yui out under MISSING and 
 
 At the ruined headquarters, Shikamaru had not left his father's side. Shikaku had been moved beneath a patched canvas roof, where a medic could watch his breathing. Inoichi rested nearby with one arm bandaged. Neither man was fit to travel.
 
-A runner from the battlefield camp arrived with the latest route marks. Shikamaru studied the map beside his father. The old service path remained suitable for messengers only. The separate eastern crossing could carry one stretcher team at a time, provided its supports were checked after every third passage.
+A runner from the battlefield camp arrived with the latest route marks. Shikamaru studied the map beside his father. The old service path remained suitable for messengers only. The separate eastern crossing had passed its latest inspection, though the supports still required checks after heavy use.
 
 "They've got a route for stretchers now," Ino said.
 
