@@ -32,15 +32,11 @@ Kakashi glanced at the map. "Not until the route is safe."
 
 Naruto's jaw tightened. "I need to know."
 
-Sakura stepped between them, her gloves still stained. "Then help me get the living out from under that slope. A woman is trapped, and she keeps asking for her son."
+Sakura stepped between them, her gloves still stained.
 
-Naruto looked once more toward the eastern ridge.
+"A woman is trapped under the western slope. She keeps asking for her son. Come with me."
 
-Then he followed her.
-
-"Come with me," Sakura said.
-
-He looked at her.
+Naruto looked once more toward the eastern ridge, then followed her.
 
 "I can help."
 
