@@ -282,7 +282,7 @@ Madara looked down at the battlefield.
 
 He could end it.
 
-The boys had spent their strength. Sakura had no path through the roots. The silver-haired man had lost his eye and his power. Obito could barely stand. The moon held the world.
+The boys had spent their strength. Sakura had no path through the roots. Kakashi's left eye was scarred, and the chakra he had left was nearly spent. Obito could barely stand. The moon held the world.
 
 He could kill the five of them and leave the dream untouched.
 
