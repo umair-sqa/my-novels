@@ -164,13 +164,11 @@ For a moment, the noise around them seemed to recede.
 
 Naruto had been carrying a crate of bandages. It slipped from his hands and struck the ground.
 
-"Who?"
+Naruto set the crate down on the nearest supply box. He lowered himself onto it, still holding the report.
 
-Kakashi looked at him.
+"Your parents," Kakashi said.
 
-"Your parents."
-
-Naruto did not move.
+Naruto stared at the words. His knees would not straighten when he tried to rise.
 
 Sasuke stood a few steps away. His expression changed, but he said nothing.
 
