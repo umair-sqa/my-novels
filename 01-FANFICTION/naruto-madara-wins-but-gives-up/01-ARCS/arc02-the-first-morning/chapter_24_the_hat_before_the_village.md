@@ -106,7 +106,7 @@ Naruto looked at him.
 
 "You remember him?"
 
-"I remember what he was."
+"I don't remember him. I remember what Itachi said about him."
 
 Sasuke turned toward the street.
 
