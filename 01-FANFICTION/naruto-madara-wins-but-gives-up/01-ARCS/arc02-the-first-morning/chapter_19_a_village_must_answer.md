@@ -142,4 +142,22 @@ Tsunade closed the folder.
 
 "I won't ask you twice."
 
-Minato left the office without giving her an answer. The corridor lay empty ahead of him, the late light reaching across the floorboards.
+Minato left the office without giving her an answer.
+
+Naruto waited near the window at the end of the corridor. He had heard the civilian representative speak.
+
+Minato stopped when he saw him. "You heard."
+
+"Yeah."
+
+"I can't undo what he said to you."
+
+Naruto looked toward the office door. "You don't have to fight every person who hurt me."
+
+"I should have been there."
+
+"You weren't." Naruto looked back at him. "You're here now. Don't make promises you can't keep."
+
+Minato held his gaze, then nodded.
+
+The late light reached across the floorboards between them.
