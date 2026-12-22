@@ -2,7 +2,7 @@
 
 Within the first hour of Kushina's return, a patrolman assigned to the cemetery wall heard someone call for help. The village was still waking in pieces. Some streets were crowded with people looking for relatives. Others stood empty, their doors open and their windows broken. The patrol had been sent to check the eastern boundary and the cemetery grounds before the next group of civilians was moved through the district.
 
-A section of the outer path had cracked during the night. The village was still waking in pieces. Some streets were crowded with people looking for relatives. Others stood empty, their doors open and their windows broken. The patrol had been sent to check the eastern boundary and the cemetery grounds before the next group of civilians was moved through the district.
+The outer path had cracked where the retreating roots had disturbed the ground. The patrolman kept to the stone edge as he followed the voice.
 
 The patrolman followed the voice to the gate.
 
