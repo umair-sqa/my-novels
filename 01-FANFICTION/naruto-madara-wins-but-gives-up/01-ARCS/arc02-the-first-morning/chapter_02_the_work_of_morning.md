@@ -354,6 +354,4 @@ Naruto looked toward the place Sasuke indicated. The roots lay still.
 
 "I don't see anything."
 
-Sasuke kept his sword raised. The others had turned toward the broken trunk. No one had seen what he had seen.
-
-The morning had not finished with them.
+Sasuke kept his sword raised over the place where the roots had closed. No one else looked back.
