@@ -2,83 +2,109 @@
 
 Sasuke returned from the outer search line when Sakura called for help.
 
-He heard her before he reached the shelter. Her voice cut through the noise of the medical teams, sharp enough to make the shinobi carrying water stop and look.
-
-"Move. Give me room."
+Her voice cut through the medical shelter. The shinobi carrying water stopped. A pair of medics turned toward the entrance. Sasuke quickened his pace, one hand already on the hilt at his hip.
 
 Kakashi was on the ground beside Obito.
 
+Naruto knelt opposite them, both palms pressed against the earth. Sakura had one hand at Obito's throat and the other against his chest. The white hair lay across his face. Blood had dried at the corner of his mouth.
+
 Sasuke stopped at the entrance.
 
-Obito's hair had turned white. The skin around his eye was cracked, and the Rinnegan had gone dull. Kakashi held the back of his neck with one hand. Naruto knelt opposite them, both palms pressed against the ground as if he could keep the body from slipping away.
-
-Sakura checked the pulse again.
-
-Then she looked at Kakashi.
-
-Sasuke knew the answer before anyone spoke.
+He knew the answer before Sakura looked up.
 
 Obito Uchiha was dead.
 
-The name moved through him with the weight of a stone dropped into deep water. There had been a time when the Uchiha district held hundreds of voices. His father's orders. His mother's laugh. Itachi's footsteps in the corridor. Children running through the streets after training.
+The name moved through him with the weight of a stone dropped into deep water. There had been a time when the Uchiha district held hundreds of voices. His father's orders carried from the training ground. His mother's laugh came through the kitchen window. Itachi's footsteps crossed the corridor before dawn.
 
-Now there was Sasuke.
+Now the streets were empty.
+
+There was Sasuke.
 
 There was Madara, somewhere beyond the battlefield, alive and beyond anyone's reach.
 
 And there had been Obito.
 
-The last other Uchiha standing close enough to touch.
+The last other Uchiha close enough to touch.
 
-Sasuke looked at the eye. It had been Obito's Rinnegan, awakened after Naruto's chakra reached him. The power had carried across the war zone. It had returned people to the places where they died. It had reached a grave in Konoha.
+Sasuke looked at the eye. The Rinnegan had opened after Naruto's chakra reached Obito. It had carried across the war zone and returned people to the places where they died. It had reached a grave in Konoha.
 
-Sasuke could not see that grave from here. He could only see what the technique had taken.
+Sasuke could not see that grave from here. He could see what the technique had taken.
 
 "How many?" Obito had asked before the light went out.
 
-Naruto had told him enough to stop.
+Naruto had told him to stop. Sakura had tried to hold him down. Kakashi had braced his shoulders. Obito had kept going.
 
 Sasuke remembered the fingers closing around Naruto's sleeve. The body had been failing before the last breath. Obito had still chosen to spend what remained.
 
-Sasuke did not call it redemption.
+Sasuke refused to call it redemption.
 
-A dead man could not answer for the people he had killed. A final act could not return the years he had stolen from Kakashi, from Naruto, from the village, or from the Uchiha whose eyes had been taken and traded.
+The dead could not answer for the people they had killed. A final act could not return the years Obito had stolen from Kakashi, from Naruto, from the village, or from the Uchiha whose eyes had been taken and traded.
 
 But Obito had died as an Uchiha.
 
-The thought angered him. It should not have mattered. The name had been used to excuse too much. Madara had used it. Obito had used it. Itachi had carried it until there was almost nothing left of him.
+The thought angered Sasuke. The name had been used to excuse too much. Madara had used it. Obito had used it. Itachi had carried it until there was almost nothing left of him.
 
 Sasuke had spent years trying to decide what the name meant.
 
 He still had no answer.
 
-Kakashi lowered Obito's head to the folded blanket. His hand remained there for a moment.
+Kakashi lowered Obito's head to the folded blanket. His hand remained there for a moment. Naruto watched him without moving.
 
-Naruto looked at Sasuke.
+Sasuke stepped inside.
 
-Neither spoke.
+The shelter smelled of blood, wet cloth, and the bitter medicine Sakura had been using. A medic stood near the doorway with a clean sheet. Another had turned away, wiping both hands against an apron.
 
-Sasuke stepped inside. He crouched beside the body and looked at the face that had been hidden behind the mask. There was no sign of the boy who had once been on the same team as Kakashi. The man had carried too many years between them.
+Sasuke crouched beside the body and looked at the face that had been hidden behind the mask. The scars crossed the skin. The mouth had settled into a line Sasuke remembered from the war.
 
 "Was it worth it?" Sasuke asked.
 
 Kakashi looked up.
 
-Sasuke did not expect an answer.
+Sasuke expected no answer.
 
 The old copy ninja shook his head once. "I don't know."
 
 That was honest.
 
-Sasuke rose. He looked at the people moving beyond the shelter. Neji was alive. Hinata had not left his side. The wounded were being carried toward the medical line. A medic was calling for clean water.
+Sasuke looked at Naruto. There was dirt on his cheek and dried blood on his sleeve. He had been trying to keep Obito alive with his hands, even after Sakura had told him the body was failing.
 
-Obito's body lay beneath the sheet.
+"Did he say anything?" Sasuke asked.
 
-There would be a burial. There would be a place chosen for him. None of it would settle what he had done.
+Naruto shook his head.
 
-Sasuke turned away and returned to the outer line.
+Kakashi answered. "He knew what he was doing."
 
-The search map had shifted in the wind. One corner had come loose from the board. He pressed it flat with his palm and marked the next section that needed checking.
+"That isn't what I asked."
+
+Kakashi looked back at Obito. "He heard Minato tell him not to use the technique on him. He chose to do it anyway."
+
+Sasuke's gaze returned to the Rinnegan.
+
+The eye had belonged to Obito. Its power had returned Minato and Kushina. The technique had carried across the world, yet it had not reached everyone. People remained dead. Families still waited for names to move on the board.
+
+Sasuke understood the cost. He had watched Obito spend it.
+
+He also understood what the act could not settle.
+
+Obito had helped destroy the clan from within. He had taken the name and bent it around his own grief. He had used the Sharingan as a tool, and the bodies of the dead as a way to keep his plan alive.
+
+His last choice did not change those facts.
+
+Sasuke rose. He looked at Kakashi.
+
+"Where will you take him?"
+
+Kakashi's hand stayed on the blanket. "Konoha."
+
+Sasuke waited.
+
+"I'll decide where he is buried," Kakashi said.
+
+Sasuke looked toward the shelter entrance. Beyond it, Neji was being carried to the medical line. Hinata walked beside him, one hand gripping the stretcher rail. A medic called for clean water. Someone else asked for a list of names.
+
+The camp kept moving.
+
+Sasuke left the shelter and returned to the outer line. The search map had shifted in the wind. One corner had come loose from the board. He pressed it flat with his palm and marked the next section that needed checking.
 
 The name Uchiha remained on the dead man's sheet behind him.
 
