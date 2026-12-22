@@ -426,6 +426,4 @@ The camp fell quiet for a moment.
 
 Then a medic called for help.
 
-Naruto turned toward the sound.
-
-He had no time to answer the silence.
+A medic shouted again. Naruto ran toward the shelter.
