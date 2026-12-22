@@ -68,7 +68,7 @@ Kushina pushed the blanket aside. Her feet touched the floor.
 
 He looked at her.
 
-She was older than the face in the stories he had carried. Her eyes were the same. He had imagined them a thousand times and had never been able to imagine this.
+She was older than the face in the stories he had carried. He knew her eyes from the meeting inside the seal. He had remembered them for years; now they were in front of him.
 
 He crossed the room.
 
@@ -98,13 +98,15 @@ Minato's hand lifted, then stopped halfway. Naruto closed the distance himself. 
 
 For a while, none of them spoke.
 
-Sasuke remained near the door. He looked at the floor when Kushina lifted her head and saw him.
+Sasuke remained near the door. He looked at the floor when Kushina lifted her head and noticed him.
 
-"Sasuke Uchiha."
+"Naruto, who's your friend?"
+
+"Sasuke Uchiha. He came with me."
 
 Sasuke straightened. "Uzumaki-san."
 
-Kushina looked at Naruto, then at Sasuke. She did not ask why he was there. She only nodded.
+Kushina nodded to him. "Thank you for bringing him home."
 
 Minato eased himself back into the chair. Naruto stayed close, one hand gripping the edge of the blanket.
 
@@ -132,7 +134,7 @@ Minato closed his eyes. When he opened them, his gaze was wet.
 
 "How long have you been here?" Naruto asked.
 
-"Since the third day," Minato said. "We were found at the cemetery."
+"Since the second day. The patrol found us within the first hour after we returned, then brought us here."
 
 "Why didn't you come?"
 
