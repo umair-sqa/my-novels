@@ -118,7 +118,7 @@ Bee leaned back, offended. "History will rhyme with me in time."
 
 Naruto laughed.
 
-The sound surprised him. It came easily, without the sharp edge that had followed him since the cemetery.
+The sound surprised him. It came easily, without the sharp edge that had followed him since the battlefield.
 
 Bee noticed. He did not point it out.
 
