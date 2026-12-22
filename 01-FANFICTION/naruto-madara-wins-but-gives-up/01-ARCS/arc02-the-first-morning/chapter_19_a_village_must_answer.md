@@ -1,4 +1,4 @@
-# Chapter 19 — A Village Must Answer A Village Must Answer
+# Chapter 19 — A Village Must Answer
 
 The consultation lasted three weeks.
 
