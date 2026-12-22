@@ -1,4 +1,4 @@
-# Chapter 14 — The Fourth and the Raikage The Fourth and the Raikage
+# Chapter 14 — The Fourth and the Raikage
 
 The Raikage arrived in Konoha with a small delegation after the eastern road had been cleared for regular travel. Gaara, Mei, and Ōnoki had reached the village by separate inspected routes over the preceding days.
 
