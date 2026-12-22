@@ -232,6 +232,4 @@ Minato's smile returned, small but real.
 
 Naruto walked beside him back to the office.
 
-The Raikage was already arguing with Tsunade about the next supply schedule.
-
-From the courtyard, A's voice rose again over the supply schedule. Minato laughed before he could stop himself.
+Inside the office, Shizune had returned to the supply schedule. Tsunade was waiting for Minato to come back from the courtyard.
