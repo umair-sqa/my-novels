@@ -84,6 +84,48 @@ Kakashi answered.
 
 "It shouldn't," Tsunade said. "We have no answer for what happens if he returns. Right now, we have people still trapped and villages that haven't heard the truth."
 
+A's gaze moved to the empty spaces on the map where the tailed beasts had last been reported.
+
+"Then we have another problem. The beasts are loose. We need to find them before someone else does."
+
+Ōnoki nodded. "And seal them. If they remain free, every nation will race to claim one. Better we secure them under an agreement before that happens."
+
+Gaara's eyes narrowed. "You speak as if they are weapons waiting to be collected."
+
+"They are power," Ōnoki replied. "Power that has already decided wars."
+
+"They were hunted, imprisoned, and used to fight those wars," Gaara said. "Finding them to put them in another seal would repeat the same crime."
+
+A looked toward Naruto, who had been standing near the entrance with Sasuke.
+
+"You're the one who carried Kurama. What do you say?"
+
+Naruto stepped into the room.
+
+"No."
+
+A's expression hardened. "You'd leave them unaccounted for?"
+
+"I'd leave them free. They're people. They get to decide where they go."
+
+Ōnoki tapped the table. "And if one of them attacks a village?"
+
+"Then we deal with what happens. We don't hunt all of them because we're afraid of what one might do."
+
+Gaara looked at Naruto. He did not smile, but the tension in his shoulders eased.
+
+Tsunade held A's gaze. "No search-and-seal order leaves this meeting. We can ask for news of their whereabouts. We cannot turn recovery into another campaign to capture them."
+
+A's jaw worked. "You're asking every village to trust that the beasts will stay peaceful."
+
+"I'm asking the villages to stop treating them as property," Naruto said.
+
+The room fell quiet.
+
+Mei looked from Naruto to the Kage. "Then the report should say they are free and their locations are unknown. No village claims custody."
+
+Ōnoki did not agree. He also did not press the matter further.
+
 Mei looked at the map.
 
 "Then tell them what we know. Nothing more."
