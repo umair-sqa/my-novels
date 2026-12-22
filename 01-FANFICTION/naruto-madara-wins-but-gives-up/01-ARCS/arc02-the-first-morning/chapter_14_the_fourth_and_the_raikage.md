@@ -216,7 +216,7 @@ Minato looked toward the northern window. He did not argue again.
 
 A left with his escort before the office could call another meeting.
 
-Minato stayed where he was for another moment. Naruto approached only after A had gone inside.
+Minato stayed where he was for another moment. Naruto approached only after A and his escort had left the courtyard.
 
 "What did he say?"
 
