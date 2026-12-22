@@ -1,4 +1,4 @@
-# Chapter 15 — The Clouds Remember The Clouds Remember
+# Chapter 15 — The Clouds Remember
 
 Killer Bee returned to Konoha two days after the Raikage left to find him.
 
