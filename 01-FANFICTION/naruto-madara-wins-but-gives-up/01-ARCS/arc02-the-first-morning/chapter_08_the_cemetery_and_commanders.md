@@ -1,4 +1,4 @@
-# Chapter 8 — The Cemetery Gate and the Commanders The Cemetery Gate and the Commanders
+# Chapter 8 — The Cemetery Gate and the Commanders
 
 Within the first hour of Kushina's return, a patrolman assigned to the cemetery wall heard someone call for help. The village was still waking in pieces. Some streets were crowded with people looking for relatives. Others stood empty, their doors open and their windows broken. The patrol had been sent to check the eastern boundary and the cemetery grounds before the next group of civilians was moved through the district.
 
