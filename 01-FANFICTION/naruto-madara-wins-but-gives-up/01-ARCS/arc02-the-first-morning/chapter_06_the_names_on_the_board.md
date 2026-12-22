@@ -22,6 +22,22 @@ Behind the shelter, Obito's body lay beneath a clean sheet. Kakashi had remained
 
 Naruto stood a few paces away. His eyes kept returning to the covered shape.
 
+He looked toward the eastern route. "When can I leave for Konoha?"
+
+Kakashi glanced at the map. "Not until the route is safe."
+
+"I saw Obito use the technique. I saw him reach them."
+
+"You saw him try," Kakashi said. "The report hasn't come back. We don't know what happened at the graves."
+
+Naruto's jaw tightened. "I need to know."
+
+Sakura stepped between them, her gloves still stained. "Then help me get the living out from under that slope. A woman is trapped, and she keeps asking for her son."
+
+Naruto looked once more toward the eastern ridge.
+
+Then he followed her.
+
 "Come with me," Sakura said.
 
 He looked at her.
