@@ -26,6 +26,18 @@ Mifune placed a folder on the table.
 
 "The samurai have restored contact with the units that were under my direct command. We have not found every patrol. Several are still unaccounted for. The northern field station has enough supplies for its own wounded, but it cannot support the surrounding settlements."
 
+Mifune opened the folder to a separate casualty roll. The names were written by hand. Several had a mark beside them; others remained blank.
+
+"These are the samurai who held the southern road," he said. "Their families are waiting for word. I will not have them reduced to an auxiliary count in a shinobi report."
+
+A looked at the page. "They fought beside us."
+
+"Beside you," Mifune said. "Not under your command."
+
+Gaara turned the page toward himself. "Then the relief network can share totals without taking ownership of the rolls. The samurai keep their records, and the alliance uses the numbers to plan supplies."
+
+Mifune considered him, then nodded.
+
 Gaara opened the folder.
 
 "Your route to Konoha?"
