@@ -101,9 +101,9 @@ Working sequence:
 
 The completed draft places the transition six months after the war, after the immediate emergency has ended and ordinary recovery is underway. Tsunade initiates the decision, the village is consulted, Minato freely accepts, the Fire Daimyō recognizes the transition, and the public transfer is witnessed. This is a considered change of leadership, not an emergency appointment or automatic restoration.
 
-## Mifune continuity — established in the completed draft
+## Mifune continuity — established in the revised draft
 
-Chapter 11 establishes the first confirmed report of Mifune's location: a samurai field station south of the old northern road. A samurai search party carries the report by an inspected foot route. A medical team and route party are sent to him. Chapter 18 establishes his staged journey to Konoha after his shoulder is treated and the southern road is inspected. He participates in the Five Kage meeting as a substantive representative of the samurai, not as a ceremonial guest.
+Chapter 8 carries the first confirmed report of Mifune's location: a samurai field station south of the old northern road. A samurai search party carries the report by an inspected foot route. A medical team and route party are sent to him. Chapter 14 establishes his staged journey to Konoha after his shoulder is treated and the southern road is inspected. He participates in the Five Kage meeting as a substantive representative of the samurai, not as a ceremonial guest. His casualty lists remain separate from the shinobi divisions' records.
 
 ## Developmental and continuity audit — pass 1
 
@@ -111,19 +111,19 @@ The first audit pass has been applied to the working chapters. This is a targete
 
 ### Corrections applied
 
-- Aligned the chronology: The cemetery discovery occurs within the first hour after Kushina's return. The Five Kage's recovery discussion occurs on the third day. Chapter 11 closes the third-day sequence; the fourth and fifth days are accounted for before the sixth-day departures.
-- Kept Shikamaru and Ino at the ruined headquarters after Chapter 7. Chapter 11 now shows them there with Shikaku and Inoichi; Chapter 12 no longer relocates them to the battlefield camp without a journey.
+- Aligned the chronology: the cemetery discovery occurs within the first hour after Kushina's return; the Five Kage's recovery discussion occurs on the third day. The fourth and fifth days are accounted for before the sixth-day departures.
+- Kept Shikamaru and Ino at the ruined headquarters after the revival. The combined Chapter 6 shows their journey and reunion with Shikaku and Inoichi; they are not relocated to the battlefield camp without a journey.
 - Established Neji and Hinata's stretcher journey from the battlefield to Konoha, and the later medical convoy carrying Shikaku and Inoichi from headquarters to Konoha with Shikamaru and Ino. Their locations no longer disappear between recovery scenes and the six-month transition.
-- Separated the messenger-only service path from the stretcher-capable eastern crossing. The latter's capacity and inspection limits are kept consistent in Chapters 10–12.
-- Clarified the sixth-day stretcher movement as an attempted transfer and the seventh-day departure as Naruto's walking group.
-- Clarified that the Chapter 14 battlefield report was dispatched before Naruto's party left, avoiding the impression that a messenger overtook them without an established route.
-- Kept Bee's location unconfirmed in Chapter 16; Chapter 17 supplies confirmation and his arrival.
+- Separated the messenger-only service path from the stretcher-capable eastern crossing. The latter's capacity and inspection limits are kept consistent in Chapters 8–9.
+- Clarified the sixth-day stretcher movement as an attempted transfer and the seventh-day departure as Naruto's walking group in Chapter 9.
+- Clarified that the Konoha medical report was dispatched before Naruto's party left, avoiding the impression that a messenger overtook them without an established route.
+- Kept Bee's location unconfirmed until Chapter 13 supplies the northern search, Gyūki's choice, and Bee's return.
 - Corrected Kakashi's description in Chapter 4. He has both eyes; the scar over his left eye catches the light.
-- Corrected a major Edo Tensei continuity error: all four Hokage return to the Pure Land at the end of Chapter 3. Chapters 6–13 and 18 no longer show Hashirama, Tobirama, or Hiruzen acting in later scenes. Kakashi, Gaara, Tsunade, and the living route teams carry the work forward; Hashirama's supports and Tobirama's map remain only as objects left behind.
+- Corrected a major Edo Tensei continuity error: all four Hokage return to the Pure Land at the end of Chapter 3. Chapters 6–14 no longer show Hashirama, Tobirama, or Hiruzen acting in later scenes. Kakashi, Gaara, Tsunade, and the living route teams carry the work forward; Hashirama's supports and Tobirama's map remain only as objects left behind.
 - Removed a contradictory orphaned Minato response in Chapter 3.
 - Removed the implication that Shikaku had been replaced as chief strategist without explanation.
-- Aligned Chapter 23's wording with Minato's actual acceptance in Chapter 22.
-- Reworked the Five Kage–Mifune discussion to sound less like a meeting transcript and more like a disagreement between commanders.
+- Folded the Fire Daimyō's confirmation into Chapter 19 and the formal request into Chapter 18; there is no standalone seal chapter.
+- Reworked the Five Kage–Mifune discussion in Chapter 14 to sound less like a meeting transcript and more like a disagreement between commanders.
 - Revised several emotional labels and repeated contrast pivots in the prose to show reactions through behavior.
 
 ### Developmental issues still open
@@ -149,7 +149,7 @@ The planned story beats are now drafted. The arc is complete as a working manusc
 - Check Minato's and Kushina's living condition after Rinne Rebirth, including the implications of the tailed-beast chakra already being divided between Naruto and Minato.
 - Obito's body is now carried to Konoha and buried beside Rin by Kakashi. Do not imply a trial, absolution, or restorative sentence.
 - Establish Orochimaru's whereabouts or departure after he releases the four Hokage in Chapter 3 if he is needed again. His later location is not shown.
-- If the visiting Kage or Mifune are needed in the next arc, establish when and how they leave Konoha after the Chapter 18 meeting. Bee's return to the Cloud delegation is stated, but his onward journey is not dramatized.
+- If the visiting Kage or Mifune are needed in the next arc, establish when and how they leave Konoha after the Chapter 14 meeting. Bee's return to the Cloud delegation is stated, but his onward journey is not dramatized.
 - Keep Tsunade in office throughout the post-war emergency. Do not stage Minato's succession until the recovery period has ended and Konoha can make a considered leadership decision.
 - This is a working draft, not a locked final manuscript. A later pass should review emotional pacing, battle-to-recovery transitions, character voice, and exact jutsu mechanics.
 
