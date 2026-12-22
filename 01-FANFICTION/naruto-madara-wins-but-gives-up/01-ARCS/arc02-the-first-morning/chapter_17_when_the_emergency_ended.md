@@ -1,4 +1,4 @@
-# Chapter 17 — When the Emergency Ended When the Emergency Ended
+# Chapter 17 — When the Emergency Ended
 
 Six months passed before Konoha stopped calling every day a recovery operation.
 
