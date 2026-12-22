@@ -184,12 +184,6 @@ Naruto stood beside Sasuke near the gate.
 
 Sasuke watched Minato.
 
-"He always did."
-
-Naruto looked at him.
-
-"You remember him?"
-
 "I don't remember him. I remember what Itachi said about him."
 
 Sasuke turned toward the street.
