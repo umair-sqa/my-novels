@@ -1,8 +1,26 @@
 # Chapter 17 — The Clouds Remember
 
-Killer Bee arrived two days after the Raikage.
+Killer Bee returned to Konoha two days after the Raikage left to find him.
 
-He came with a Cloud medical escort and a sealed report from the division that had been searching for him. The message confirmed what the first field reports had not: Bee had survived the release of the Infinite Tsukuyomi and had been found with a small group of Cloud shinobi beyond the northern ridge. He had spent several days helping them move wounded people to a sheltered outpost before the route to Konoha opened.
+Bee had gone north after he felt Gyūki's chakra gathering beyond the old ridge. He found the beast beside a dry riverbed, its shape still forming from scattered chakra. Bee did not call it back or try to bind it.
+
+"You came all this way," Gyūki said.
+
+Bee sat on a broken stone. "Wasn't going to drag you anywhere, partner. If you want to roam, then roam. If you want to stay, I'll leave you room."
+
+Gyūki watched him. "You won't ask me to return?"
+
+"I'd like you to. That's not the same as asking you to."
+
+The beast lowered one tentacle to the ground. "I was free before the war. You never held me like a weapon."
+
+Bee looked up at him. "You were my friend."
+
+Gyūki's chakra gathered closer. "Then I'll choose where I stand."
+
+The chakra flowed toward Bee. He did not move to contain it. Gyūki entered him by choice, and Bee closed his eyes as the familiar presence settled beside his own.
+
+A and the Cloud search party reached them before nightfall. They escorted Bee back toward Konoha, stopping at the outpost where he had spent the previous days helping wounded shinobi and civilians. The report that accompanied them confirmed his survival and Gyūki's return to him by choice.
 
 He entered the hospital courtyard with a walking stick in one hand and a grin on his face.
 
