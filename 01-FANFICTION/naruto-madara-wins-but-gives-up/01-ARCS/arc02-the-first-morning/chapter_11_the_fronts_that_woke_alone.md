@@ -142,6 +142,10 @@ The report was added to the board with its source and the witness's uncertainty.
 
 The evening brought another set of names. Some were confirmed alive. Some were confirmed dead. Others remained missing because no one had reached the places where they had last been seen.
 
+A runner arrived from the eastern hamlet with a short confirmation. A girl named Yui had been found alive in a shelter beyond the broken well. She had been separated from her brother when the roots took their home.
+
+Kakashi found the boy's name on the board. He crossed Yui out under MISSING and wrote her beneath FOUND ALIVE. A medic carried the message to the western camp before the relay closed.
+
 At the ruined headquarters, Shikamaru had not left his father's side. Shikaku had been moved beneath a patched canvas roof, where a medic could watch his breathing. Inoichi rested nearby with one arm bandaged. Neither man was fit to travel.
 
 A runner from the battlefield camp arrived with the latest route marks. Shikamaru studied the map beside his father. The old service path remained suitable for messengers only. The separate eastern crossing could carry one stretcher team at a time, provided its supports were checked after every third passage.
