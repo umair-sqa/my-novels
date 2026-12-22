@@ -32,11 +32,13 @@ A blue giant stood among the roots.
 
 Susanoo.
 
-The armored figure had formed around four people: Sakura Haruno, a silver-haired man with one empty eye socket, Obito Uchiha, and Naruto Uzumaki. Sasuke stood within the giant's chest, holding its shape with one hand and a sword in the other.
+The armored figure had formed around four people: Sakura Haruno, a silver-haired man with a scarred left eye, Obito Uchiha, and Naruto Uzumaki. Sasuke stood within the giant's chest, holding its shape with one hand and a sword in the other.
 
 Five had survived the light.
 
 Madara descended.
+
+The battlefield stood among settled country. Small farming villages and roadside hamlets lay beyond the western and eastern ridges, close enough for the God Tree's roots to reach their homes and streets. The roots had torn through houses, lifted people from courtyards and roads, and carried them into the branches with the other sleepers. The civilians caught here had been taken from those settlements, not brought to the battlefield as fighters.
 
 Before he reached them, he looked across the plain. A shinobi from the Sand hung several feet above a shattered ridge. Pale roots bound his arms. A Stone kunoichi had been caught while reaching for him. Their hands almost touched.
 
@@ -56,7 +58,7 @@ Inside the Susanoo, Sakura pressed two fingers to Kakashi's wrist. Her other han
 
 "Then yes. They hurt."
 
-She tightened the bandage. Kakashi's visible eye narrowed, but he made no sound.
+She tightened the bandage. Kakashi's left eye narrowed, but he made no sound.
 
 "Can you keep fighting?" she asked.
 
@@ -202,11 +204,11 @@ Kakashi watched the roots shifting beyond the armor.
 
 Madara heard them.
 
-The silver-haired man's voice held no bravado. His visible eye kept moving across the roots, measuring the next threat. One hand remained braced against the damaged armor. Blood had reached the edge of his sleeve, but he kept himself between Sakura and the falling branches.
+The silver-haired man's voice held no bravado. Both of Kakashi's eyes kept moving across the roots, measuring the next threat. One hand remained braced against the damaged armor. Blood had reached the edge of his sleeve, but he kept himself between Sakura and the falling branches.
 
 Madara's fingers tightened around his staff.
 
-The man had lost an eye and most of his strength. He still watched the others before he watched himself.
+The man had lost most of his strength. He still watched the others before he watched himself.
 
 The Susanoo moved.
 
