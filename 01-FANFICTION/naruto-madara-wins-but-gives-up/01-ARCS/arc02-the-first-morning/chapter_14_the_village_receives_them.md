@@ -108,6 +108,28 @@ Kushina looked at Naruto, then at Sasuke. She did not ask why he was there. She 
 
 Minato eased himself back into the chair. Naruto stayed close, one hand gripping the edge of the blanket.
 
+After a while, Minato asked, "Where's Jiraiya-sensei?"
+
+Naruto's expression changed. He looked toward the window, then back at his father.
+
+"He died."
+
+Minato's hand went still on the blanket.
+
+"Pain killed him," Naruto said. "He went into the Rain Village to find out what Pain was planning. He sent the information back before he died."
+
+"Jiraiya-sensei did that?"
+
+"Yeah. He taught me the Rasengan. He took me away to train. He told me stories about you."
+
+Minato stared at the floor. "I should have been there."
+
+Naruto shook his head. "You couldn't have been. I know that. But he was there for me."
+
+Minato closed his eyes. When he opened them, his gaze was wet.
+
+"Thank you for telling me."
+
 "How long have you been here?" Naruto asked.
 
 "Since the third day," Minato said. "We were found at the cemetery."
@@ -149,6 +171,30 @@ Kushina's thumb moved over his sleeve.
 "What did you think we'd say?"
 
 "That we'd be a family."
+
+Naruto looked at her for a moment. "There was another time. Inside the seal. You were there."
+
+Kushina's brow drew together. "I was?"
+
+"You told me you loved me. You said you were sorry you couldn't be there."
+
+She searched his face. "I don't remember."
+
+Naruto nodded. He had known she might not. "I do. I remember what you said."
+
+Kushina's fingers tightened around his wrist. "Tell me."
+
+He told her. He repeated the words as closely as he could, including the part where she had asked him to keep living and to know that she had loved him before he ever heard her voice.
+
+When he finished, Kushina's eyes were wet. She touched his cheek.
+
+"I wish I could remember saying it."
+
+"You don't have to. I remember."
+
+Minato lowered his gaze. He had been there for neither the words nor the years that followed them.
+
+A quiet settled over the room.
 
 Minato closed his eyes briefly.
 
