@@ -204,4 +204,4 @@ Outside, the camp continued to work.
 
 The alliance had survived the war with its command structure in pieces.
 
-They would have to decide what it meant to stand together when there was no battlefield left to hold them in one place.
+Tsunade watched the messengers leave through opposite sides of the camp, each carrying a different map.
