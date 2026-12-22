@@ -276,4 +276,4 @@ They were not the only leaders on the field. The surviving Kage and shinobi were
 
 Now the people who had woken here had to save whoever they could reach.
 
-And the morning had barely begun.
+A medic lifted the first child clear of the roots. Another pair of hands reached out to take him.
