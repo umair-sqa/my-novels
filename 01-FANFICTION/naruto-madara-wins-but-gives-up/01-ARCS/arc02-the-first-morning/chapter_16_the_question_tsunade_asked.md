@@ -94,6 +94,26 @@ Shizune opened the door.
 
 The meeting ended without a successor being named.
 
+After the others left, Shizune remained to collect the papers. Tsunade stood behind the desk, looking at the chair she had occupied through the war and the months after it.
+
+"Do you regret it?" Shizune asked.
+
+"Taking the office?"
+
+"Leaving it."
+
+Tsunade shook her head. "I haven't left yet."
+
+"You've decided."
+
+"I have."
+
+Shizune gathered the folders. "You could keep doing both."
+
+"I could. That's the problem." Tsunade looked toward the hospital beyond the window. "Every hour I spend deciding which report reaches the desk first is an hour I don't spend with the people who need a medic. The village has people who can run the reports. It still needs people who can heal."
+
+She touched the edge of the desk once, then moved away from it.
+
 That evening, Tsunade walked through the rebuilt market. A shopkeeper called her Hokage. A child ran past with a wooden kunai. Two workers argued over the placement of a new sign.
 
 The village was not healed.
