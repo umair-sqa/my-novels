@@ -70,9 +70,15 @@ A glanced toward the door. Naruto stood in the corridor with a short message fro
 
 A noticed him.
 
-"You're Naruto."
+"Uzumaki. Last time we spoke, you were on your knees in the snow."
 
-Naruto straightened. "Yeah."
+Naruto straightened. "I'm standing now."
+
+A's eyes moved over him, checking the bandage and the tiredness around his face. "Good. You heard anything from Bee?"
+
+"No. The last report said the northern ridge. Nothing after that."
+
+A's jaw tightened. "He doesn't disappear without a reason."
 
 A studied him. "You look like him."
 
@@ -191,6 +197,24 @@ Minato nodded.
 "Don't thank me. Get stronger."
 
 A turned toward the office.
+
+The Cloud scout's report was still on the table. A picked it up and read the northern coordinates again.
+
+"I'm going north," he said. "I'll find Bee myself."
+
+Minato pushed himself upright. "I'll come with you."
+
+He took one step. His knee buckled, and his hand caught the walking stick before he fell.
+
+A turned back. "You can't."
+
+"I can still help."
+
+"Not on that road. Not yet." A folded the report. "Stay here. Get your strength back. I'll bring him home."
+
+Minato looked toward the northern window. He did not argue again.
+
+A left with his escort before the office could call another meeting.
 
 Minato stayed where he was for another moment. Naruto approached only after A had gone inside.
 
