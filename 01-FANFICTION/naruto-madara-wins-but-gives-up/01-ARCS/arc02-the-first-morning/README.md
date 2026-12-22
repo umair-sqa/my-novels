@@ -12,27 +12,27 @@ The arc must show the transition from battlefield survival to organized recovery
 
 ## Current chapter structure
 
-1. **The Men Beneath the Roots** — The four Edo Tensei Hokage are freed; local rescue begins.
-2. **The Work of Morning** — The first camp, triage, civilian survivors, and the first sign that something else is moving beneath the roots. Kurama senses his siblings reforming, scattered and free.
-3. **The Last Reanimation** — The four Hokage complete their immediate recovery work and return to the Pure Land. Minato forbids Obito from using Rinne Rebirth on him.
-4. **The Names Called Back** — Obito's limited cross-front revival. Neji returns at the battlefield; Shikaku and Inoichi return at the ruined headquarters.
-5. **The Fourth Hokage** — Obito defies Minato's request and revives him and Kushina at their graves. Minato carries Kushina to the cemetery gate and collapses. Obito dies at the battlefield.
-   - **POV interlude — The Last Uchiha:** Sasuke witnesses Obito's death and considers what remains of the Uchiha.
-6. **The Names and the Headquarters** — The verified casualty board and the parallel reunions of Shikamaru and Ino with their fathers at the ruined headquarters.
-7. **The Cemetery Gate and the Commanders** — Konoha finds Minato and Kushina within the first hour; the Five Kage meet on the third day to establish recovery and communication priorities.
-8. **The Eastern Crossing and the Fronts** — Route inspections, reports from distant fronts, the unverified Madara sighting, and Yui's name moving from missing to found alive.
-9. **The First Departures and the Road to Konoha** — One stretcher route failure delays the transfer. Naruto chooses to escort the next group rather than leave the wounded behind. The journey to Konoha follows.
-10. **The Village Receives Them** — Naruto reunites with Minato and Kushina. Kushina does not remember their meeting inside the seal; Naruto tells her what she said.
-11. **The Days Between** — Family relationships develop through scenes. Kakashi buries Obito beside Rin and tells Minato how Obito died. Tsunade and Kushina speak about Mito. Sakura finds her parents. Lee reunites with Gai. Hiashi faces Neji without the Caged Bird Seal.
-   - **POV interlude — The Empty District:** Sasuke walks the Uchiha district alone and thinks about Madara's choice.
-12. **The Fourth and the Raikage** — A greets Naruto, worries about Bee, reunites with Minato, and leaves north to search for Bee. Minato offers to help but is too weak to travel.
-13. **The Clouds Remember** — Bee returns after searching for Gyūki. Gyūki chooses to return to him. Bee and Minato have their own reunion.
-14. **The Table Without a Battlefield** — Mifune reaches Konoha and takes part in a substantive Five Kage–samurai discussion about the alliance and recovery.
-15. **When the Emergency Ended** — Six months pass. Konoha has moved from emergency response into ordinary rebuilding.
-16. **The Question Tsunade Asked** — Tsunade decides to conclude her tenure for personal reasons: Hashirama's farewell makes her confront what she wants to do with the years she has left. She wants to heal people, not keep running the village.
-17. **A Village Must Answer** — Konoha consults senior shinobi, clan representatives, and civilian leadership. A civilian who mistreated Naruto has to face Minato.
-18. **The Weight He Chose** — Minato considers the village as it exists now and freely accepts the responsibility. The formal request to the Fire Daimyō is sent.
-19. **The Hat Before the Village** — The Daimyō's seal arrives; Tsunade concludes her tenure and Minato is publicly recognized. Tsunade retains an active role in the village's work.
+1. [**The Men Beneath the Roots**](chapter_01_the_men_beneath_the_roots.md) — The four Edo Tensei Hokage are freed; local rescue begins.
+2. [**The Work of Morning**](chapter_02_the_work_of_morning.md) — The first camp, triage, civilian survivors, and the first sign that something else is moving beneath the roots. Kurama senses his siblings reforming, scattered and free.
+3. [**The Last Reanimation**](chapter_03_the_last_reanimation.md) — The four Hokage complete their immediate recovery work and return to the Pure Land. Minato forbids Obito from using Rinne Rebirth on him.
+4. [**The Names Called Back**](chapter_04_the_names_called_back.md) — Obito's limited cross-front revival. Neji returns at the battlefield; Shikaku and Inoichi return at the ruined headquarters.
+5. [**The Fourth Hokage**](chapter_05_the_fourth_hokage.md) — Obito defies Minato's request and revives him and Kushina at their graves. Minato carries Kushina to the cemetery gate and collapses. Obito dies at the battlefield.
+   - **POV interlude — The Last Uchiha:** [Sasuke witnesses Obito's death](chapter_05b_sasuke_the_last_uchiha.md).
+6. [**The Names and the Headquarters**](chapter_06_the_names_and_headquarters.md) — The verified casualty board and the parallel reunions of Shikamaru and Ino with their fathers at the ruined headquarters.
+7. [**The Cemetery Gate and the Commanders**](chapter_07_the_cemetery_and_commanders.md) — Konoha finds Minato and Kushina within the first hour; the Five Kage meet on the third day to establish recovery and communication priorities.
+8. [**The Eastern Crossing and the Fronts**](chapter_08_the_crossing_and_fronts.md) — Route inspections, reports from distant fronts, the unverified Madara sighting, and Yui's name moving from missing to found alive.
+9. [**The First Departures and the Road to Konoha**](chapter_09_the_departures_and_road.md) — One stretcher route failure delays the transfer. Naruto chooses to escort the next group rather than leave the wounded behind. The journey to Konoha follows.
+10. [**The Village Receives Them**](chapter_10_the_village_receives_them.md) — Naruto reunites with Minato and Kushina. Kushina does not remember their meeting inside the seal; Naruto tells her what she said.
+11. [**The Days Between**](chapter_11_the_days_between.md) — Family relationships develop through scenes. Kakashi buries Obito beside Rin and tells Minato how Obito died. Tsunade and Kushina speak about Mito. Sakura finds her parents. Lee reunites with Gai. Hiashi faces Neji without the Caged Bird Seal.
+   - **POV interlude — The Empty District:** [Sasuke walks the Uchiha district alone](chapter_11b_sasuke_the_empty_district.md).
+12. [**The Fourth and the Raikage**](chapter_12_the_fourth_and_the_raikage.md) — A greets Naruto, worries about Bee, reunites with Minato, and leaves north to search for Bee. Minato offers to help but is too weak to travel.
+13. [**The Clouds Remember**](chapter_13_the_clouds_remember.md) — Bee returns after searching for Gyūki. Gyūki chooses to return to him. Bee and Minato have their own reunion.
+14. [**The Table Without a Battlefield**](chapter_14_the_table_without_a_battlefield.md) — Mifune reaches Konoha and takes part in a substantive Five Kage–samurai discussion about the alliance and recovery.
+15. [**When the Emergency Ended**](chapter_15_when_the_emergency_ended.md) — Six months pass. Konoha has moved from emergency response into ordinary rebuilding.
+16. [**The Question Tsunade Asked**](chapter_16_the_question_tsunade_asked.md) — Tsunade decides to conclude her tenure for personal reasons: Hashirama's farewell makes her confront what she wants to do with the years she has left. She wants to heal people, not keep running the village.
+17. [**A Village Must Answer**](chapter_17_a_village_must_answer.md) — Konoha consults senior shinobi, clan representatives, and civilian leadership. A civilian who mistreated Naruto has to face Minato.
+18. [**The Weight He Chose**](chapter_18_the_weight_he_chose.md) — Minato considers the village as it exists now and freely accepts the responsibility. The formal request to the Fire Daimyō is sent.
+19. [**The Hat Before the Village**](chapter_19_the_hat_before_the_village.md) — The Daimyō's seal arrives; Tsunade concludes her tenure and Minato is publicly recognized. Tsunade retains an active role in the village's work.
 
 The chapter boundaries remain flexible, but the recovery and travel stretch is now consolidated. Major character moments remain on the page rather than being replaced by procedural summaries.
 
