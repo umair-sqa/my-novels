@@ -234,4 +234,4 @@ Naruto walked beside him back to the office.
 
 The Raikage was already arguing with Tsunade about the next supply schedule.
 
-Some things, it seemed, had survived the war unchanged.
+From the courtyard, A's voice rose again over the supply schedule. Minato laughed before he could stop himself.
