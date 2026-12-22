@@ -1,4 +1,4 @@
-# Chapter 18 — The Question Tsunade Asked The Question Tsunade Asked
+# Chapter 18 — The Question Tsunade Asked
 
 The meeting took place in the Hokage's office.
 
