@@ -1,6 +1,6 @@
 # Arc 02 — The First Morning
 
-**Status:** Revised working manuscript — 21 numbered chapters, including 2 full Sasuke POV chapters. The chapter structure has been consolidated in response to the developmental review. This is not yet a locked final manuscript.  
+**Status:** Revised working manuscript — 21 numbered chapters, including 2 full Sasuke POV chapters. Structural revision and a second targeted continuity/repetition pass have been applied. This is not yet a locked final manuscript.  
 **Scope:** Battlefield recovery, the limited Rinne Rebirth, the Five Kage's recovery priorities, the journey to Konoha, Naruto's reunions with Minato and Kushina, the bereavement scenes, the return of the tailed beasts to freedom, the alliance's post-war coordination, and a deliberate Hokage transition six months later.  
 **Structure:** 21 numbered chapters. Two are dedicated Sasuke POV chapters. Former Chapters 6–13 have been consolidated into four longer chapters. The standalone Fire Daimyō chapter has been folded into the acceptance and public handover chapters.
 
@@ -159,3 +159,25 @@ The planned story beats are now drafted. The arc is complete as a working manusc
 - The five Kage present in the battlefield area — Tsunade, Gaara, the Fourth Raikage (A), Mei, and Ōnoki — join the immediate recovery once released. Their work is shown through practical contributions rather than a roll call.
 - Surviving shinobi from the allied forces also form local search, carrying, medical-support, and route-clearing teams.
 - This help does not extend magically across the world. The Kage and shinobi on the battlefield can only assist people within reach; distant villages, smaller nations, and settlements must wake and organize their own recovery.
+
+
+## Developmental and continuity audit — pass 2
+
+The second pass addresses the specific continuity and duplication defects found after the first revision.
+
+- Chapter 3 now treats Naruto and Minato's conversation as a continuation of their earlier meetings. The first-meeting exchange has been removed; the repeated "You just got here" beat, the incorrect shinobi-captain description of Nawaki, and the doubled final medic shout have also been corrected.
+- Chapter 6 no longer gives Sasuke memories of Obito's final exchange inside the shelter. Sasuke's observations are limited to what he can see after arriving.
+- Chapters 7–10 have been substantively shortened rather than merely combined. A whole-word scan of the current 21-chapter manuscript finds 57 uses of "route/routes" and 25 uses of "stretcher/stretchers"; the earlier review reported 116 and 53 respectively. The reduced counts do not replace a prose-quality review.
+- Chapter 7 removes Naruto's duplicate follow action and corrects the mother-and-son search duration to the same morning.
+- Chapter 8 removes the duplicated opening paragraph and locates the path damage in the retreating roots, consistent with the cemetery discovery within the first hour.
+- Chapter 10 removes the obsolete reaction claiming Naruto did not know his parents had been at the hospital for days. Naruto now agrees to remain with the walking group until Kakashi clears the passage; the departure follows the next day's inspection.
+- Chapter 11 places Minato and Kushina in Konoha from the second day, after their discovery within the first hour. Naruto recognizes Kushina's eyes from their meeting inside the seal; Kushina learns Sasuke's identity from Naruto rather than recognizing a man she last saw as a baby.
+- Chapter 12 removes Naruto's knowledge of Madara's private view of Lee's dream, deletes the stray walk-away line, and identifies Tsunade by name when Naruto finds her in the hospital corridor.
+- Chapter 14 ends A's scene when he leaves for the north. The later supply-schedule argument has been removed from the courtyard scene.
+- Chapter 15 accounts for A accompanying Bee back to Konoha and then returning to the Cloud delegation, where he remains for the commanders' meeting.
+- Chapter 16 removes Mifune's repeated statement about samurai casualty records and replaces the second instance with a distinct point about samurai patrol authority.
+- Chapter 17 removes the unestablished promise to the boy and grounds their exchange in Naruto's actual role in the rescue.
+- Chapter 20's relay-network assessment is distinct from Chapter 21's first Hokage decision about the residential water line.
+- Chapter 21 removes the line that implied Sasuke remembered Minato personally, preserving his statement that his knowledge came from Itachi.
+
+This pass resolves the listed defects. It does not lock the manuscript: a final read for voice, chapter length, emotional pacing, and Naruto-specific mechanics remains necessary.
