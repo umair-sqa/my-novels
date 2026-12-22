@@ -342,8 +342,18 @@ The tremor came again.
 
 Far beyond the camp, a section of the God Tree's trunk split. A dark shape fell from the branches and struck the earth.
 
-Sasuke drew his sword.
+For an instant it had the outline of a person. Sasuke saw it fold flat, slip between two roots, and vanish beneath the soil.
 
-Naruto stood.
+"Something moved."
+
+Naruto looked toward the place Sasuke indicated. The roots lay still.
+
+"Where?"
+
+"Under them."
+
+"I don't see anything."
+
+Sasuke kept his sword raised. The others had turned toward the broken trunk. No one had seen what he had seen.
 
 The morning had not finished with them.
