@@ -76,9 +76,9 @@ For a moment, neither moved.
 
 "Naruto."
 
-The boy stopped breathing.
+Naruto knew that voice. The shock was seeing his father bound beneath the roots again, alive only because the Edo Tensei still held him together.
 
-"Dad?"
+"Dad."
 
 Minato's eyes moved over him. They took in the torn clothes, the blood, the dirt on his face. Then his gaze shifted to the golden chakra still flickering around Naruto's shoulders.
 
@@ -184,7 +184,7 @@ Naruto looked down.
 
 Minato's hand remained there. He did not ask the next question.
 
-Naruto looked at him again. "Dad, I thought I'd never get to see you."
+Naruto looked at him again. "Every time I see you, there's a fight. This time it's over, and you're still stuck in a tree."
 
 Minato's fingers tightened against his hair. "I know."
 
