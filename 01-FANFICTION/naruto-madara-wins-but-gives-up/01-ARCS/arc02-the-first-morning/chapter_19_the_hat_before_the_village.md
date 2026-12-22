@@ -208,4 +208,4 @@ But the village had chosen what came next.
 
 Naruto followed Sasuke into the street. Behind them, the new Hokage turned toward the people waiting to speak with him.
 
-The first morning had become a different day.
+Minato turned toward the next person waiting at the gate. Naruto followed Sasuke into the street, the sound of the village rising behind them.
