@@ -108,6 +108,8 @@ Mifune looked toward the door.
 
 He bowed once and left.
 
+The meeting room emptied slowly. Tsunade remained at the table, one hand resting on the route map.
+
 Across the village, Minato was walking with Kushina and Naruto along the hospital garden path. He did not know the meeting had discussed his name. No one had asked him to return to office. No one had promised the village that he would.
 
-Minato watched the office door close behind Mifune, then turned toward the hospital garden where Kushina and Naruto were waiting.
+Kushina reached for his hand, and he turned back toward the hospital doors.
