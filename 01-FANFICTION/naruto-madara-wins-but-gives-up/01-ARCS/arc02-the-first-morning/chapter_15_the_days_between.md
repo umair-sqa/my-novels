@@ -108,6 +108,52 @@ Neji gave him a tired look. "You make it sound as if I have a choice."
 
 For the first time, Neji's mouth moved toward a smile.
 
+The door opened again. Hiashi stood in the entrance, his hands held stiffly at his sides.
+
+Neji looked at him.
+
+Hiashi's gaze went to his nephew's forehead. The Caged Bird Seal was gone. The skin there was unmarked.
+
+"Your seal," Hiashi said.
+
+"It's gone."
+
+Hiashi stepped into the room. He had no command to give, no ritual to perform, no mark to use as proof of his authority.
+
+"I cannot put it back," he said.
+
+Neji's expression did not change. "You should never have been able to."
+
+Hiashi lowered his eyes. He did not ask Neji to forgive him. He stood beside the bed until the medic told him the visit was over.
+
+Hinata followed Naruto into the corridor after Hiashi left.
+
+"There's something I should say," Naruto began.
+
+Hinata looked at him.
+
+"At the Pain fight. You told me how you felt. I heard you."
+
+Her hands came together in front of her.
+
+"I know."
+
+"I never answered."
+
+"You didn't have to answer then."
+
+"I know that too." Naruto looked down the corridor, then back at her. "I haven't forgotten. I want to answer you properly. I just don't know how to do that yet."
+
+Hinata held his gaze. She did not step closer or look away.
+
+"Then don't force an answer because you think you owe me one."
+
+Naruto nodded. "I won't."
+
+"Thank you for telling me."
+
+She returned to Neji's room. Naruto stayed in the corridor a little longer before following.
+
 On the third day, Minato was cleared to walk in the hospital courtyard with a medic nearby. Kushina followed in a wheelchair and complained about every uneven stone. Naruto walked on Minato's other side.
 
 At the far wall, Minato stopped.
@@ -222,7 +268,7 @@ That was different from knowing them.
 
 That evening, Naruto found Sasuke on the hospital roof. Sasuke sat on the low wall, one knee raised, watching the workers clear the street below.
 
-"You can go back to the treaty land," Naruto said.
+"You can go back to your district," Naruto said.
 
 "I know."
 
