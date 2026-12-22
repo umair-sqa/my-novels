@@ -158,13 +158,13 @@ His eyes moved across the page. Then he read it again.
 
 Tsunade approached. "What is it?"
 
-"Minato and Kushina are alive. They were found at the cemetery on the third morning and taken to the hospital."
+"Minato and Kushina are alive. A patrol found them at the cemetery gate within the first hour of their return and took them to the hospital."
 
 For a moment, the noise around them seemed to recede.
 
 Naruto had been carrying a crate of bandages. It slipped from his hands and struck the ground.
 
-Naruto set the crate down on the nearest supply box. He lowered himself onto it, still holding the report.
+He sat on the crate where it had fallen, still holding the report.
 
 "Your parents," Kakashi said.
 
