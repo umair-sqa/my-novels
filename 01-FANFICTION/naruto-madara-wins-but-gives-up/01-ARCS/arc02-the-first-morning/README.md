@@ -70,7 +70,7 @@ The chapter boundaries remain flexible, but the recovery and travel stretch is n
 - Kakashi has both eyes. His left eye is scarred but present; neither eye is a Sharingan.
 - Naruto and Sasuke do not have Wood Style. Naruto's Ashura inheritance and Sasuke's Hashirama cells, implanted by Kabuto, do not automatically grant Wood Release.
 - The treaty territory is not introduced in Arc 2. Sasuke returns to the empty Uchiha district; the land arrangement belongs to Arc 3.
-- Sasuke's two POV interludes are part of Arc 2. His acquisition of Obito's Rinnegan is by absorption after Obito's death, revealed later through a memory; it is not transplantation.
+- Sasuke's two dedicated POV chapters are part of Arc 2. His acquisition of Obito's Rinnegan is by absorption after Obito's death, revealed later through a memory; it is not transplantation.
 - A leaves Konoha to search for Bee. Bee has gone north after sensing Gyūki reforming; Gyūki chooses to return to Bee.
 - The Fire Daimyō's confirmation is folded into the final succession sequence. There is no separate chapter devoted only to the seal.
 
