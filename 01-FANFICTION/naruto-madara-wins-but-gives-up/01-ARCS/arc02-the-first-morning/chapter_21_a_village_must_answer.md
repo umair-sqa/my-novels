@@ -68,6 +68,28 @@ Naruto gave him a doubtful look.
 
 Minato smiled faintly. "I'll have to learn how to do both."
 
+At the final open session, one of the civilian representatives stood. He was an older shopkeeper who had once turned Naruto away from his stall and called the boy a demon.
+
+He looked at Minato.
+
+"We were afraid of him," he said. "You were gone. We had to live with the Nine-Tails in our streets."
+
+Minato did not move.
+
+"You lived with a child," he said. "You chose to make him carry your fear."
+
+The man flushed. "We didn't know what he might do."
+
+"Neither did he. He was a child, and he was alone."
+
+The shopkeeper looked down.
+
+Minato continued, his voice controlled. "I was not there to protect my son. I cannot undo that. But you were there. You had a choice every time you spoke to him."
+
+No one interrupted.
+
+The man sat down. Minato did not ask him to apologize.
+
 The consultation brought no single answer. Some people wanted Minato because they remembered his leadership. Others wanted Tsunade to remain because she had carried Konoha through the war. Several argued that the village should choose someone who had lived through the years after Minato's death. Others asked whether a leader who had returned from the dead could understand the people who had buried him.
 
 Tsunade listened.
@@ -119,3 +141,5 @@ He looked toward the window.
 Tsunade closed the folder.
 
 "I won't ask you twice."
+
+Minato left the office without giving her an answer. The corridor lay empty ahead of him, the late light reaching across the floorboards.
