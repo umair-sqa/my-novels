@@ -57,6 +57,8 @@ Chapter 6 now separates Sasuke's rejection of the Hokage path from his later cho
 
 ## Days in this arc
 
+Read [The Sixth Chair](../arc02a-the-sixth-chair/README.md) first. Its day 17 is day 1 below.
+
 Day 1 letter read. Day 2 hearing, Madara, Sasuke leaves. Day 4 watchpost. Day 6 survey. Day 9 road repair. Day 10 mill meeting. Day 12 Sasuke refuses in Konoha. Day 14 the "no" list and the three. Day 16 noon, back in Konoha; treasury in the afternoon, stores in the evening. Day 17 morning, first payment, discharge, clan withdrawal, Sakura, forty-second door, then treaty signing. Day 20 marker. Day 23 Kage meet again. Around day 30, the storehouse.
 
 ## Issue #56

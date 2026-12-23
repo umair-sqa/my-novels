@@ -181,3 +181,5 @@ The second pass addresses the specific continuity and duplication defects found 
 - Chapter 21 removes the line that implied Sasuke remembered Minato personally, preserving his statement that his knowledge came from Itachi.
 
 This pass resolves the listed defects. It does not lock the manuscript: a final read for voice, chapter length, emotional pacing, and Naruto-specific mechanics remains necessary.
+
+[Continue to The Sixth Chair](../arc02a-the-sixth-chair/README.md) before Arc 3 v2.

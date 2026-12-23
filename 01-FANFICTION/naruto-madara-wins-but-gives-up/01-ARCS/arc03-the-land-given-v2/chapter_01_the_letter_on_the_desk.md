@@ -8,7 +8,7 @@ Now it lay face down in the middle of the conference table, and five people were
 
 The roof above them had been repaired twice. A pale seam ran across one corner where new timber met old, and when the wind pushed, the seam creaked. Five chairs stood around the table. A sixth had been set a little apart.
 
-"Subtle," Naruto had said when he saw it. He had been joint envoy for the five villages for eleven days, and he was sitting in it sideways with one arm hooked over the back.
+Naruto had put it there himself. Eleven days into his job as joint envoy for the five villages, he was sitting in it sideways with one arm hooked over the back. He hadn't looked at his father since he came in.
 
 "Food," Gaara said.
 

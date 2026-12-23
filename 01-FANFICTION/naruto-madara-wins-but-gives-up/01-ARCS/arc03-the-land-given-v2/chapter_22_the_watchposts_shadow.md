@@ -136,4 +136,4 @@ The Raikage was the last out of the door. He halted there, with his big shoulder
 
 The wood was stained there. It was a water mark, the height of a tall man's grip. They'd scrubbed it. It hadn't shifted.
 
-"Seven months back, he owned the world," he said. "Now he's washing plates." He took his hand away. "I liked it better when I knew where to hit."
+"Eight months back, he owned the world," he said. "Now he's washing plates." He took his hand away. "I liked it better when I knew where to hit."

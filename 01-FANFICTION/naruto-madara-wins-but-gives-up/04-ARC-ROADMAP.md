@@ -36,6 +36,12 @@ Continuity constraints: Kakashi has both eyes, with a scarred left eye; neither 
 
 Tsunade remains Hokage throughout the emergency and recovery. Six months after the war, she decides to conclude her tenure because she wants to return to healing people rather than continue running the village. Minato freely considers and accepts the role after a village consultation; the Fire Daimyō formally recognizes the transition, and the public handover is shown. His return from the dead does not automatically restore his old office.
 
+## Interlude — The Sixth Chair
+
+Five chapters carry the public handover into the reconstruction conference. Minato’s water order exposes a failed delivery across a border. Naruto helps repair his own mistake and accepts a joint appointment from the five village liaisons. Minato has already invited the Kage when Madara’s letter arrives. Naruto learns the sender’s identity and carries a request to the delegations. He learns the terms in the conference room.
+
+Sasuke feels relief at the handover and keeps it to himself. Naruto spends Sunday with Hinata. Neither thread replaces the conversations planned for later.
+
 ## Arc 3 — The Land Given
 
 The Five Kage meet about seven months after the war to discuss post-war rebuilding: food, roads, ports, water, medical shipments, displaced people, and the limits of cross-border assistance. Naruto attends as the joint envoy of the five villages, with limited authority to communicate and negotiate but no power to command them. Sasuke attends as the intended keeper of the treaty territory and is questioned directly about his intentions and the limits of his authority.
