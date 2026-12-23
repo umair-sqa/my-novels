@@ -1,0 +1,145 @@
+# Chapter 5: No One Speaks for Him
+
+"You think that was brave?" said the Raikage.
+
+He was picking splinters out of his knuckles with his teeth. The street outside had started to make noise again, too much of it, everybody talking at once.
+
+"I think somebody had to say something," said Sasuke. "You were busy with your chair."
+
+"Why, you mouthy little..."
+
+Naruto got a hand on the Raikage's chest. It was like leaning on a bull. "Hey! Hey. He's gone. We don't have to do his work for him."
+
+"Move, Uzumaki."
+
+"Nope."
+
+"He's your friend. This isn't your fight."
+
+"So quit trying to make it one!"
+
+The big man breathed down at him. By degrees the lightning crackled away to nothing, and he kicked what was left of the chair into the corner and took Naruto's instead.
+
+"That's mine," Naruto said.
+
+"Stand."
+
+Mei had gone to the window. Her back was to them. She was working one of her rings around and around on her finger. "He looked ill," she said.
+
+"He looked wet," said Ōnoki.
+
+"He held on to the door."
+
+"Mizukage. A sick tiger is still in your house."
+
+"I know that. I only want us all to have seen the same thing." She turned round. "And I want to hear the rest of this. You said you would stop people being driven off that land. Then you told him he could have it back. I can't do anything with both."
+
+"They're both true," said Sasuke.
+
+"Explain it to me."
+
+He had dropped into his seat again and pulled the map toward him. The wet had soaked through and the paper had started to cockle.
+
+"I don't need his permission to stop somebody getting kicked out of their house. Or yours. I'd do that if there wasn't any treaty."
+
+"And if there is one? It says neutral." Mei came and put her hands on the back of a chair. "Do you know what that is? I was a girl in a village that killed its own students to see who was left. I have spent my whole time in that hat trying to get us to a place where I could say no to a war. It means your friend comes to you with people dying behind him, and he begs you, and you give him bandages and send him back. Could you do that to Naruto?"
+
+His eyes flicked to Naruto before he could stop them.
+
+"See?" she said gently. "That is what it costs."
+
+"I didn't say it was easy."
+
+"No. You said you knew what it meant."
+
+A flush had come up along his cheekbones. He bent over the map and didn't answer.
+
+"There is someone in this room you have tried to kill," Gaara said.
+
+The Raikage snorted. "Only one?"
+
+"I mean myself. Twice, I think." He might have been discussing the weather. "If I came to your border with nothing, and I needed a roof. Would you live next to me?"
+
+"You wouldn't."
+
+"I might have. If a few things had gone differently, I would have had nowhere else."
+
+Sasuke scowled at him. It was the look of someone hunting for the trick. Gaara simply waited, with his arms folded and his pale eyes unblinking.
+
+"You'd have to stay off my roof," Sasuke said finally.
+
+"I would try."
+
+Naruto made a noise into his fist.
+
+"I'm glad someone's enjoying himself," the Raikage growled. "I've got one. These farmers. Say you let them pick a headman."
+
+"Fine."
+
+"Say they pick some loud bastard who can't stand you."
+
+"Then at least I'd know where he was."
+
+"And say one morning the loud bastard bangs on your door and tells you to pack." The Raikage leaned in. The new chair creaked under him. "You going?"
+
+It should have been quick. All of them were waiting for the snap of it.
+
+It didn't come. Sasuke's thumb had found a wrinkle in the paper and was trying to press it flat. It sprang back up each time.
+
+"I don't know," he said.
+
+"Ha!"
+
+"I don't know because I've never been asked! What do you want? You want me to tell you I'd walk away smiling? I'd want to know why. I'd want to know what he was going to do about the thing on that ridge once I was gone." He'd torn the map. He took his hand off it. "I've had two homes. I got thrown out of one of them by my own brother with a sword. Don't sit there and ask me if I'd *go*."
+
+The last word cracked. He heard it himself, and his whole face shut.
+
+The Raikage's grin was gone. He scratched his jaw. After a time he reached over and shoved the water jug down the table, and it slid to a stop by Sasuke's elbow.
+
+"That's honest, anyhow," he muttered.
+
+Sasuke didn't touch the jug.
+
+"Envoy," said Minato. "You've been quiet."
+
+"You took my chair," said Naruto. But he'd come away from the wall. He got as far as the corner of the table and stood there kneading the back of his own neck. "I'm supposed to ask him stuff. I said I would. So. Sasuke."
+
+"What?"
+
+"If you do this. And you're good at it. And in five years there's four thousand people out there, and they think you hung the moon. And one of these guys does something really rotten." He jerked his head at the Kage. "You going to come after them?"
+
+"With what army? I'm not allowed one."
+
+"You never needed one."
+
+Outside, the dog had finally stopped.
+
+"I came after this village once," said Sasuke. "You know how that went. You were there."
+
+"I know how it went. I'm asking for them."
+
+"I'd tell them to stop. If they didn't stop, I'd stand in front of whoever they were hurting."
+
+"That isn't a no," said Ōnoki.
+
+"It isn't supposed to be."
+
+Naruto nodded a few times. He turned around to face the rest of them, and he had to clear his throat.
+
+"That's him," he said. "That's just what he's like. I can't promise you he'll do what you want, and if I did, you should fire me. But you heard that guy read out what Sasuke's never allowed to be, and we all just stood here. So if this goes wrong, and somebody says, well, what did you expect from an Uchiha..." His ears had gone red. "I'm going to remember who was in the room."
+
+"Don't make me sound like some stray you found," Sasuke said.
+
+"Then quit looking at the door!"
+
+Sasuke got up. The chair legs shrieked on the boards. He went past Naruto, and past the bucket, which was nearly full, and he stopped with his hand on the wet place Madara had left on the frame.
+
+He took his hand away and wiped it down his shirt.
+
+"You keep asking if I'm good enough," he said, with his back to them. "What are you going to do if I say no?"
+
+Then he was gone, and they could hear him taking the stairs two at a time.
+
+The Raikage looked around at the others. He looked into the bucket. "Well?" he said. "What *are* we going to do?"
+
+Naruto was already halfway through the door.
