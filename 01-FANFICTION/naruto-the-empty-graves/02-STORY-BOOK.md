@@ -31,7 +31,7 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 25. Sasuke leads. Fugaku becomes an elder.
 26. The island's isolation is deliberate: the Uchiha are too powerful to live among the other villages.
 27. The revival stays secret from the outside world until the council's demand for Danzo reaches Konoha.
-28. Orochimaru's goal was always the Sharingan, so Sasuke gives him a modified White Zetsu body that has it.
+28. Orochimaru's goal was always the Sharingan, so Sasuke gives him a modified White Zetsu body that has it. It carries no special limits, and he does not become a villain because of it.
 
 ## PROPOSED additions (awaiting approval)
 
@@ -47,4 +47,3 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 - Shisui, once revived, tells the clan about his stolen eye. He later hunts Danzo down and takes it back, and the eye is the proof used in Itachi's judgement.
 - The body is a trade made in Arc 10: Orochimaru gets the Sharingan and keeps the revival secret.
 - He is also the first full test of a modified body, before Sasuke risks it on his family.
-- His Sharingan stops at three tomoe, and Sasuke builds in a seal that can shut the eyes down.

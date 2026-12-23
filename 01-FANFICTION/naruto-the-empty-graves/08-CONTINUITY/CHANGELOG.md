@@ -6,3 +6,4 @@
 - AUTHOR: the Uchiha nation is on an island away from the central continent. Replaces the proposed site in the dead forest from Arc 4.
 - AUTHOR: the island's isolation is deliberate, and the revival stays secret until the council's demand.
 - AUTHOR: Orochimaru receives a modified White Zetsu body with the Sharingan. Test Zetsu drop from 56 to 55.
+- AUTHOR: no limits or control seal on Orochimaru's Sharingan. He is not a future villain.
