@@ -65,6 +65,8 @@ Refugees, masterless shinobi, samurai, displaced families, and people rejected b
 
 Core engines: water and food, housing, clinic, education, local security, contracts, representation, and the first public disputes.
 
+**Naruto answers Hinata.** Author decision, Dec 24, 2026: this happens in this arc. It pays off Arc 2, Chapter 12.
+
 **Sasuke chooses the territory as home.** Early to midway through this arc, after the first displaced residents settle and before *The Charter*, show what makes Sasuke want to stay. Let his work alongside the residents give him a personal stake in their future. Arc 3 v2 Chapter 6 already settles the Hokage question. The choice here is whether the place he agreed to protect has become his home.
 
 ## Movement III — The People Who Were Hidden

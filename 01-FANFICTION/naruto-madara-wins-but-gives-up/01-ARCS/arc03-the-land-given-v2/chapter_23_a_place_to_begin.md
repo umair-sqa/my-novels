@@ -1,5 +1,47 @@
 # Chapter 23: A Place to Begin
 
+"No wood," said Madara.
+
+"They want you to come down and ask for it." Sasuke had stopped just inside the door. His arms felt too long with nothing in them. "There's three of them. They voted. It was a woman's trees."
+
+"I see."
+
+He was sitting on the floor by a dead fire with the blanket round him. There was a needle in his hand. He had Sasuke's coat across his knees, and he was putting a button back on it, with small, even stitches.
+
+"There's deadfall on the west side," said Sasuke. "That's nobody's. I'll show you." The old man's knuckles were blue. He could see the breath coming out of him. "Or you could just come down. It's a yard full of farmers. You ask, and they grumble, and they give you a cartload. You're sick. You can't sit up here all..."
+
+"You are sorry for me," Madara said.
+
+He bit off the thread.
+
+Afterward Sasuke tried to work out what had come first. He thought that it was the birds. There had been a jay going on and on in the pines. It wasn't there. Then the wind wasn't.
+
+Then he noticed that he'd stopped breathing. It wasn't that he couldn't get air. His chest had simply not gone on to the next one.
+
+Madara hadn't moved. He was smoothing the coat flat with the side of his hand.
+
+Through the slot of the window you could see the whole valley, very clear and small. The smoke from Minase was standing on the chimneys in straight grey sticks. There was a dog in the lane with one foot lifted. Down at the mill the water had risen up off the paddles and stayed there, a long bright sheet of it, with the sun coming through. The wheel had stopped.
+
+A child was on the bridge. She'd been running. She hung over the planks with both feet off the ground.
+
+Sasuke threw everything he had at his own right arm. He got one finger to bend. Sweat ran into his eyes, and he couldn't blink it out.
+
+"I counted them once," said Madara. "Every sleeper in the world. I could feel each one. It was like holding a bowl of water, filled to the brim." He folded the coat in half, and then in half again. "This is four hundred. It is very little trouble."
+
+He laid the coat on the floor between them.
+
+It all came back at once. The wheel groaned. Sasuke went down on one knee with the air tearing into him, and far away and tiny he heard the child's sandals hit the bridge, and keep running. She hadn't noticed a thing.
+
+A drop of blood had run down from Madara's nose to his lip. He touched it, and considered the finger, and wiped it on the blanket. His hand had started to shake. It was some time before he got it to lie still.
+
+"I do not do it," he said. "Every morning, I do not do it. I should like you to remember that, when you are being kind to me."
+
+He held out the needle.
+
+"You may show me your deadfall," he said.
+
+***
+
 Sasuke came down off the northern road after dark, with an ax blister and a smell of smoke on him, and he found that somebody had left a lamp out.
 
 It was hanging on a nail at the first corner of Minase. There was another at the second. He was some way past it before he worked out that they were for him.
@@ -18,7 +60,7 @@ Tota was sitting on his gran's step in a blanket. He had been crying at some poi
 
 "What are you doing out here?"
 
-"Gran found out," said Tota. "About the plate."
+"The wheel stopped," said Tota. "Today. Did you see? Otsune says it was a branch." He sniffed. "Gran dropped the beans. And then I told her about the plate."
 
 Sasuke stood there for a second. Then he came over and let himself down onto the other end of the step. The stone was freezing.
 
@@ -34,7 +76,7 @@ He thought about it. He had a wobbly tooth, and he was pushing at it with his to
 
 "He said I walk loud," he said, very low. "He was *nice*."
 
-Sasuke's elbows were on his knees. He'd folded his hands together, and there was sap on them. He had spent the day splitting pine for Yae. Then he had gone up the hill with nothing, and told the old man why, and shown him where the deadfall was. When he was leaving he'd been handed his own coat, and one of the buttons had been sewn back on.
+Sasuke's elbows were on his knees. He'd folded his hands together, and there was sap on them. He had his own coat on, with all of its buttons. He had walked the whole way down with one hand closed over the new one. Two or three times he'd stopped in the road to make sure that he could.
 
 "I know," he said.
 
@@ -152,7 +194,17 @@ Down at the mill the wheel was turning. Somebody was calling the hens.
 
 It was Sasuke who gave ground first. He turned away and put his hand flat against the bare frame.
 
-"What he says in there is mine," he said. "They don't get that. You don't either."
+"The wheel stopped," said Naruto quietly. "At the mill. Otsune told me. She said it was a branch, and then she said there wasn't any branch."
+
+"That was him."
+
+Naruto's face went slack.
+
+"He was making a point. It was ten breaths. Nobody got hurt. It cost him something, his nose bled, and I don't think he can hold it long." Sasuke said it fast, to the wood. "I couldn't move. I got one finger. You can take them that. I was going to tell you."
+
+"Were you?"
+
+"I'm telling you! He *did* it, so you get it. That's how it works." He dug his nail into the grain. "But what he says in there is mine. They don't get that. You don't either."
 
 "Even if he says he's going to do it tonight?"
 
@@ -188,7 +240,13 @@ The ox stopped to crop the grass. The man gave the rope a tired little tug.
 
 "I remember what I signed."
 
-"I'll take it back to them," Naruto said.
+"And if the wheel stops again," said Naruto, "and nobody rings anything?"
+
+Sasuke rubbed the finger that had moved.
+
+"Then nobody can," he said. "That's your bell."
+
+It took Naruto a moment to swallow. "I'll take it back to them," he said.
 
 The cart rattled past. Sasuke waited for him to go.
 
@@ -256,7 +314,21 @@ He let the pack slide off his shoulder at last. He rummaged. He had to take out 
 
 "I did the oil," he said. "All of them. It took me two days. I hit my thumb."
 
-He held it out across the sill, handle first.
+He stuck it up to show him. It had been bandaged by somebody who knew how, with a very small, neat knot.
+
+"You didn't tie that," said Sasuke.
+
+"Hinata did." Naruto's ears had gone hot again. "She was going past. With Neji."
+
+"Have you answered her yet?"
+
+"I'm *going* to! I want to do it right. I've been working on it."
+
+"For seven months."
+
+"It's got to be good!" said Naruto, and he dived back into the pack.
+
+He came up with the thing in the rag and unwrapped it, and held it out across the sill, handle first.
 
 There were new dents in the head of it. Sasuke turned it over. He'd have known the weight of it anywhere.
 

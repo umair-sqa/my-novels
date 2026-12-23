@@ -26,7 +26,7 @@ Nobody spoke for a little. A finch hopped from perch to perch.
 
 "Can all of you together?"
 
-"We might. I don't think there would be a Land of Fire at the end of it."
+"Nobody can tell me. I don't think there would be a Land of Fire at the end of it."
 
 "Well, that's plain." The Daimyō folded himself down onto the boards with a rustle of silk. "Then what am I being asked for? He'll do as he likes."
 

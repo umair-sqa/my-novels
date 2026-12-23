@@ -77,6 +77,12 @@ The withdrawal happens in Arc 3 before the treaty. It stands even if the treaty 
 - Whether they become a couple is left open. Nothing in the scene settles it.
 - She treated the two men hurt by the badly copied wire technique from Chapter 15.
 
+## Author decisions, Dec 24, 2026, second round (added by Claude)
+
+- **Why they can't beat Madara:** Naruto and Sasuke's Six Paths power is fading. Naruto expects it to be gone by autumn. Even at full strength they only scratched him. Chapter 5.
+- **One frightening moment:** Madara holds the whole valley still for about ten breaths. Nobody is hurt. It makes his nose bleed and his hands shake, so it has a cost. Opening of Chapter 23.
+- **Hinata:** Naruto still owes her an answer (Arc 2, Chapter 12). Chapter 23 only shows he remembers. The answer itself belongs in the next arc.
+
 ## Names added
 
 Sumi (treasury), Kinu (farm widow; husband Tokuzo), Gonta (hauler), Otsune (miller), Jinpachi (the old man who leaves; wife Haru), Hisao (one-armed veteran, keeps the book), Natsuki (girl who wants a school), Tota (boy), Yae (woodlot, says no to the treaty), Fumio (Rivers surveyor), Minase (mill settlement), Kaneda (town in Fire).

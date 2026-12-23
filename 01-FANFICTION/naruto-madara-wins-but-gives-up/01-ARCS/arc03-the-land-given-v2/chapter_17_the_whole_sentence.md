@@ -50,6 +50,12 @@ She got up. She wasn't tall, and she was on the bottom step, and it made their e
 
 "This!" He flung out the hand with the orange in it. "What do you want me to say? The last time I left, you were standing in the road. I had to knock you out."
 
+"Had to," said Sakura.
+
+The shutter went on ticking. He shut his mouth. He opened it.
+
+"I knocked you out," he said.
+
 "You put me on a bench."
 
 "I know I did."
@@ -68,11 +74,11 @@ Sasuke looked down at what was left of the orange. He put it on the gatepost. He
 
 She frowned. "What?"
 
-"You said let me hold it, and I told you no. You said I didn't get to decide that by myself." He was speaking to the gatepost. "I lost the arm off it not long after. If I'd let you, I'd have had something left at the end. I've thought about that."
+"You said let me hold it, and I told you no. You said I didn't get to decide that by myself." He was speaking to the gatepost. "It broke right there, not long after. Maybe you'd have held it and maybe you wouldn't. I never even looked at what you were showing me. I've thought about that."
 
 Sakura didn't move.
 
-"You were right," he said. "You're usually right. It's annoying. You cut Kakashi out of those roots with a kitchen knife."
+"You were right," he said. "You're usually right. It's annoying. You went at those roots with a kitchen knife."
 
 "It was a kunai."
 
@@ -106,7 +112,7 @@ He gave them. She turned them over, as if they were something that had come in o
 
 "Somebody had to."
 
-"I've been sewing up your family's technique for two years, and I didn't know whose it was. I'm going to go and look at those two hands again. I think that I could get some of it back."
+"I sewed up your family's technique, and I didn't know whose it was. I'm going to go and look at those two hands again. I think that I could get some of it back."
 
 She did the other palm. There was a scar across the heel of her thumb that he hadn't seen before. She'd had a whole lot of days that he knew nothing about.
 

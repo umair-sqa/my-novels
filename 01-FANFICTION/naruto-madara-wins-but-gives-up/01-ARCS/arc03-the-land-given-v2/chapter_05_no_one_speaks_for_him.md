@@ -32,7 +32,31 @@ Mei had gone to the window. Her back was to them. She was working one of her rin
 
 "Mizukage. A sick tiger is still in your house."
 
-"I know that. I only want us all to have seen the same thing." She turned round. "And I want to hear the rest of this. You said you would stop people being driven off that land. Then you told him he could have it back. I can't do anything with both."
+"I know that. I only want us all to have seen the same thing."
+
+"I saw it!" said the Raikage. "He could hardly stand up! He's let the beasts go. There's hardly anything left in him! So what are we sitting here for?" He swung round, and the finger went from Naruto to Sasuke and back. "You two have fought him. All five of us, and you two, tonight, before he's even dried off. Could you take him?"
+
+It was quiet enough to hear the bucket.
+
+Naruto had gone and found something to pick at on the edge of the windowsill.
+
+"We had everything," he said. "Back then. Me and Sasuke. The old Sage came and gave us each a hand, and I could've lifted that mountain with your face on it. I've never felt anything like it." He held out his right palm and frowned into it. "We hit him with all of that. He got a scratch. He let us get up again because he wanted to see what we'd do."
+
+"That was then."
+
+"Yeah. That's what I'm telling you." He shut the hand. "It's going. It's been going since the winter. I wake up and there's a bit less. I give it till autumn."
+
+The Raikage looked to Sasuke.
+
+"Same," said Sasuke. He sounded as if he'd had to bite it off something.
+
+"And him?" said Gaara. "Is he fading too?"
+
+"I don't know," said Naruto. "He might be. You want to be the one who goes up and checks?"
+
+Nobody did. After a moment the Raikage lowered his finger.
+
+Mei turned round from the window. "Then I want to hear the rest of this. You said you would stop people being driven off that land. Then you told him he could have it back. I can't do anything with both."
 
 "They're both true," said Sasuke.
 

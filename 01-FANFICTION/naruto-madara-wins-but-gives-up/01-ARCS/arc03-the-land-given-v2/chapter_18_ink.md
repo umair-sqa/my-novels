@@ -16,7 +16,7 @@ Naruto had the blanket slung over one shoulder, the four parcels still tied up i
 
 "I'm coming."
 
-But he went up the street first. He put his palm flat on each door as he passed. At the house behind the low wall he let himself in. He found the little mark on the wall where he'd measured his height and laid two fingers against it, as he had the night he came back from the war. This time he stood with his heels against the wall to see how far he'd grown.
+But he went up the street first. He put his palm flat on each door as he passed. At the house behind the low wall he let himself in. He found the little mark on the wall where he'd measured his height and laid two fingers against it, as he had the first night he came back to the house. This time he stood with his heels against the wall to see how far he'd grown.
 
 When he came back he held out the hammer.
 
