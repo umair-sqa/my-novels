@@ -62,7 +62,7 @@ AUTHOR: the demand and the reveal (1), Danzo being in hiding and declared rogue 
 
 ## After Arc 13: a new world
 
-**AUTHOR:** Kaguya proved that other worlds exist. Sasuke searches for one with no other intelligent life and moves the Uchiha there, so they are free from a thousand years of war, hatred and history.
+**AUTHOR:** Kaguya proved that other worlds exist. Sasuke searches for one with no other intelligent life and moves the Uchiha there, so they are free from a thousand years of war, hatred and history. The world is wild and young, and intelligent life has not developed there yet. Every Uchiha goes, and Sasuke's Rinnegan is the way back.
 
 **PROPOSED links to the first 13 arcs:**
 
@@ -75,22 +75,20 @@ AUTHOR: the demand and the reveal (1), Danzo being in hiding and declared rogue 
 
 | Arc | What happens |
 |---|---|
-| 14. Not Far Enough | The world knows about the clan. Sasuke tells the council what he wants, and the clan argues over leaving |
+| 14. Not Far Enough | The world knows about the clan. Sasuke tells the council what he wants, and the clan argues before agreeing to go together |
 | 15. The Search | He crosses to other worlds. Most cannot hold life |
-| 16. The Quiet World | He finds one that can. It has forests, rivers, animals and no people |
-| 17. The Crossing | Goodbyes, including Naruto. Those who choose to go cross over |
-| 18. A New Start | The clan builds a life with no enemy, and finds out how much of the old hatred it carried along |
-
-**PROPOSED question behind the new world:** why is a world this good empty? The preferred answer is below. The alternative is that the Otsutsuki have been there before.
+| 16. The Quiet World | He finds one that can. It is young and wild, with forests, rivers and animals, and no people have ever lived there |
+| 17. The Crossing | Goodbyes, including Naruto. All 972 Uchiha cross over |
+| 18. A New Start | The Uchiha are the first people this world has known. They build a life with no enemy, and find out how much of the old hatred they carried along |
 
 ## The Dragon Ball connection
 
-**AUTHOR:** the new world leads into the Dragon Ball world.
+**AUTHOR:** the new world leads into the Dragon Ball world. The story then merges into another of the author's fanfics.
 
 **PROPOSED:**
 
-- The new world is a planet in the Dragon Ball universe. It is empty because Frieza's army cleared it to sell. The Uchiha have settled on property that somebody owns.
-- The clues come slowly: ruins under the forest, a crater that is too round, then a ship in the sky.
+- The new world is a young planet in the Dragon Ball universe. Sasuke does not know whose universe he has entered.
+- The Uchiha give themselves away. On a planet with no people, hundreds of strong life forces appear at once, and somebody's scouter picks them up.
 - The Saiyans mirror the Uchiha. Both were warrior clans destroyed by a power that feared them, with a handful left.
 - The Dragon Balls can grant in one wish what cost Sasuke years, a forest and 2,000 Zetsu.
 - Power resets. Fighters here can destroy planets, so the clan is no longer too powerful for its world.

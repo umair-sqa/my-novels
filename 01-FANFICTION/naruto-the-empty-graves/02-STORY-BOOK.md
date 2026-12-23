@@ -37,7 +37,9 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 31. While Danzo lives, the Root seal stops his people from speaking about him. Someone breaks it.
 32. The revived Shisui already has newly grown eyes, so he does not need the stolen one back.
 33. After the revival, Sasuke knows Kaguya came from another world. He wants to find a world with no other intelligent life and move the Uchiha there, free from a thousand years of war, hatred and history. It is a new start.
-34. From the new world, the story connects to the Dragon Ball world.
+34. The new world is wild and young. Intelligent life has not developed there yet, so nobody was removed and nobody owns it.
+35. Every Uchiha goes. The way back is Sasuke's Rinnegan.
+36. From the new world the story connects to the Dragon Ball world, and afterwards merges into another of the author's fanfics.
 
 ## PROPOSED additions (awaiting approval)
 

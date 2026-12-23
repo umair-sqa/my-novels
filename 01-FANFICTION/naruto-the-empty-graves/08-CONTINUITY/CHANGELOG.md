@@ -34,3 +34,4 @@ These replace earlier entries where they differ.
 - AUTHOR: the story continues beyond the revival. Arc 13 is no longer treated as the ending.
 - AUTHOR: after the revival Sasuke seeks an empty world for the Uchiha. Arcs 14 to 18 are proposed around it.
 - AUTHOR: the new world connects to the Dragon Ball world. How it connects is proposed only.
+- AUTHOR: the new world is young and has never had intelligent life. Every Uchiha goes. Sasuke's Rinnegan is the way back. The story later merges into another fanfic. This replaces the proposal that Frieza's army had emptied the planet.
