@@ -36,6 +36,42 @@ Sasuke picked up the bundle and started walking. "If I'm not busy," he said.
 
 ***
 
+"There's a notice up at your mission desk," said the Raikage. He hadn't sat down yet. "It's got red ink on it."
+
+"Yes," said Minato.
+
+"Is that what it looks like?"
+
+"The Uchiha left the village this morning. All of them."
+
+It took the room a moment. Ōnoki had been lowering himself into his chair, and he stopped halfway, with a hand on each arm.
+
+"My teacher used to tell me about the day those two clans shook hands," he said. "He said that nobody slept for a week, in Stone. They were that frightened." He let himself down the rest of the way. "And it's come off a list. Like a dog license."
+
+"So who does he answer to?" said Mei.
+
+"Not to me," said Minato.
+
+"Good," said Gaara. "Then the paper is true."
+
+But Mei was still frowning. She was turning one of her rings. "Then there is the other matter," she said. "If the Leaf has let him go, somebody ought to say what is to be done about the..."
+
+She stopped.
+
+Ōnoki had put down his cup. It made a very small click.
+
+"What other matter?" he asked.
+
+They'd all had a go at it, that first morning. The summit, and the bridge, and the Raikage's brother. They had asked him about it for an hour. Then somebody had come up the stairs in the rain, and nobody had mentioned it since.
+
+The Raikage's hand had gone to his pinned sleeve. He caught Sasuke watching. He took the hand away and sat down.
+
+Sasuke let it go on. He would have answered, if one of them had asked. He'd have said yes to all of it. Mei was examining her rings, and the lord of Rivers had discovered his handkerchief, and behind them the south window stood open to let in the air.
+
+"No?" he said.
+
+"Shall we begin?" said Minato. The back of his neck was red.
+
 The Fire Daimyō signed in purple. It took him some time, because there was a great deal of his name. When he had finished he sat there with his brush in the air. "Well," he told the bird. "There it goes."
 
 The lord of Rivers signed as if he were squashing something.
@@ -135,6 +171,20 @@ For a time they listened to the building creak.
 "You've got to stop hanging out with him."
 
 It surprised a breath of laughter out of his father. It didn't last. Minato was turning the hat a little, back and forth, by its brim.
+
+"I struck out a clan today," he said. "There are two names on the first page of that book, side by side. The First wrote them himself. It has to be red, she told me. There's a rule about it. In eighty years nobody had ever needed to look it up."
+
+"He'd let me in," said Naruto. "He said so."
+
+"I know. I'm glad. I was thinking about who comes to read that page after me, and what they'll suppose we did." His thumb had stopped on the brim. "They won't have to suppose. I put the money in too, and the scrolls. I wrote it underneath."
+
+Naruto thought about that. He rubbed at a spot on the hammer.
+
+"That's good, Dad," he said.
+
+"It's late."
+
+He was silent for a bit.
 
 "You haven't asked me," he said. "You asked the others. That morning. You looked at each of us, and you never came back and asked me why I didn't speak."
 

@@ -56,11 +56,18 @@ Chapter 6 now separates Sasuke's rejection of the Hokage path from his later cho
 
 ## Days in this arc
 
-Day 1 letter read. Day 2 hearing, Madara, Sasuke leaves. Day 4 watchpost. Day 6 survey. Day 9 road repair. Day 10 mill meeting. Day 12 Sasuke refuses in Konoha. Day 14 the "no" list and the three. Day 16 evening, treasury and stores. Day 17 morning, first payment, discharge, clan withdrawal, forty-second door, then treaty signing. Day 20 marker. Day 23 Kage meet again. Around day 30, the storehouse.
+Day 1 letter read. Day 2 hearing, Madara, Sasuke leaves. Day 4 watchpost. Day 6 survey. Day 9 road repair. Day 10 mill meeting. Day 12 Sasuke refuses in Konoha. Day 14 the "no" list and the three. Day 16 noon, back in Konoha; treasury in the afternoon, stores in the evening. Day 17 morning, first payment, discharge, clan withdrawal, forty-second door, then treaty signing. Day 20 marker. Day 23 Kage meet again. Around day 30, the storehouse.
 
 ## Issue #56
 
 The withdrawal happens in Arc 3 before the treaty. It stands even if the treaty fails. The personal choice to make the territory home remains for the settlement arc. The new chapters use a one-house vote, a patrol loan and a short-throw exercise as draft details. The sixth scroll’s contents, destination and connection to any other investigation remain unknown. Former Chapters 14–19 are now 17–22.
+
+## Claude pass, Dec 24, 2026
+
+- **Author decision:** nobody in Konoha or among the Kage raises Sasuke's past crimes (Danzo, the summit, Killer Bee) once Madara has appeared. He is strong and they fear Madara, so they choose not to mention it. He is not pardoned and not charged. Chapters 16 and 17 show the silence. Do not add a pardon or a formal charge.
+- **Author decision:** later chapters must react to the clan leaving. See Chapter 17 (the Kage and the notice; Minato and Naruto), Chapter 18 (Gonta asks about the money) and Chapter 21 (the Leaf can no longer order him).
+- The clan's money is not for the territory. Sasuke keeps it for "whoever turns up". He knows nothing about the nine children.
+- Sasuke draws on the clan fund before the vote in Chapter 16. The author is fine with that order.
 
 ## Names added
 

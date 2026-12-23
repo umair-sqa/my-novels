@@ -96,6 +96,34 @@ He'd come up beside the stone with his hands in his pockets, and his coat was ba
 
 Then someone did unwrap the food, and that was that. A cloth was spread on the grass, up against the marker, because it kept the wind off. There were rice balls and pickles, and there was the last of Jinpachi's plum wine. He was going around with the jug himself. He was quite particular about it. He gave everyone the same amount.
 
+Gonta came and stood next to Sasuke. He had a rice ball in each fist. He chewed for a time, facing the view.
+
+"They're saying at the mill you're rich," he said.
+
+"Who is?"
+
+"That lad with the noodles told Otsune. Chests of it, he said. Up in Konoha."
+
+Sasuke gave Naruto a look across the grass that ought to have set fire to him. "It's the clan's," he said.
+
+"There's only you in it."
+
+"Then there's only me to ask. I said no."
+
+"You could've paid Yae for her two trees out of what's in your pocket. I'd have taken that. You never said."
+
+"You didn't say pay. You said split."
+
+Gonta stopped chewing. He turned his thick neck and had a proper look at him, for the first time that day.
+
+"What's it for, then?" he said. "All that money?"
+
+There was a gang of children rolling down the slope below the stone. They got to the bottom, and lay there shrieking, and climbed up to do it again.
+
+"Whoever turns up," said Sasuke.
+
+Gonta grunted. After a while he held out the other rice ball.
+
 Gaara had been handed somebody's baby. He was holding it at arm's length, and he and the baby were regarding each other with deep suspicion.
 
 "He hasn't come down," he said to Sasuke, without looking away from it.

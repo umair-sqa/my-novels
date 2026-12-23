@@ -14,7 +14,7 @@ The woman from the treasury made a tick with a red pencil.
 
 "I thought you might have." She ticked those too.
 
-Naruto was asleep with his face on the table. They'd left Minase the morning after the vote. Two days on the road, and they'd made the south gate half an hour before the lamps were lit. He'd eaten three of the little cakes meant for the visitors and gone out halfway through the fourth.
+Naruto was asleep with his face on the table. They'd left Minase the morning after the vote. A day and a half at a run, and they'd come in through the south gate as the noon bell was going. He'd eaten three of the little cakes meant for the visitors and gone out halfway through the fourth.
 
 Sasuke could have done with an hour himself. The columns kept sliding together. He went down the next one with a fingernail.
 
@@ -34,7 +34,7 @@ She took the pencil out of her mouth.
 
 "Every time they came to see me."
 
-Across the room Minato got up from the window. He'd been reading the two sheets Sasuke had brought from the mill, and he'd taken them over there to catch the last of the light.
+Across the room Minato got up from the window. He'd been reading the two sheets Sasuke had brought from the mill, and he'd taken them over there where the light was better.
 
 "Did anyone write those visits down, Sumi?"
 
@@ -102,7 +102,7 @@ Naruto felt underneath the roll for another page.
 
 "But there's no money going out."
 
-"No. If you were to ask me for a statement this evening I'd give you one showing the full balance."
+"No. If you were to ask me for a statement this afternoon I'd give you one showing the full balance."
 
 "Then give it to him."
 
@@ -170,7 +170,7 @@ It got them a surprisingly long way. Then Minato put a line through a set of gat
 
 Minato went to the door.
 
-"You could get more out of him tonight," Sumi said quietly.
+"You could get more out of him today," Sumi said quietly.
 
 "I know."
 
@@ -200,7 +200,7 @@ Sumi did the sums twice. She copied the due dates from the wall calendar onto bo
 
 "He's the only Uchiha head of house we could find on the village roll. He can put money into the common fund," Minato said. "The registrar checked. Make it payable to the clan. He can sign for the deposit."
 
-Minato sent a runner to wake the paymaster.
+Minato sent a runner to catch the paymaster before he went home.
 
 "One more thing," said Sasuke. "Tomorrow somebody's going to say I got a country out of this."
 

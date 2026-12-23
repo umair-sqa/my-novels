@@ -64,6 +64,12 @@ But he'd hitched himself up. He was rubbing a bit of mud between his finger and 
 
 "You want him to spy on his..." He didn't seem to know how it ended. "On him."
 
+"Ask, though," said the Raikage. "That's what gets me. A fortnight ago the Leaf could've *ordered* him up there."
+
+"A fortnight ago he was mine to order," said Minato. "I signed that away. You all saw the notice."
+
+"You didn't have to make such a thorough job of it."
+
 "He's the keeper," said Mei. "It is his ridge."
 
 "I know it is! I'm not saying no." Naruto scratched his head hard with both hands. "He goes up already. He takes him an ax and brings it back again. He says it's because the deadfall's cut wrong and the smoke gets in people's washing. He'd bite my head off if I said anything."

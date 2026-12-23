@@ -1,10 +1,10 @@
 # Chapter 16: The Last Name on the Roll
 
-Naruto got home in time to meet his mother going out for bread.
+Naruto slept for nine hours, and he was still up in time to meet his mother going out for bread.
 
 She took one look at him and bought twice as much.
 
-He fell asleep on the kitchen floor waiting for the kettle. When he woke up there was a cushion under his ear and somebody was pounding on the front door.
+He'd got as far as the second slice when somebody started pounding on the front door.
 
 "Your father's sent for you," Kushina called. "And if you're going to tell me you're too old to have your face washed, you'd better get in here and do it yourself."
 
@@ -16,9 +16,13 @@ There was a line outside the pay window already. At the head of it, with four pa
 
 "Hey," Naruto said. "Did you get any sleep?"
 
-"Did you?"
+"Some."
 
-"A little. Here."
+"In the house?"
+
+"It's got a bed in it," said Sasuke. "Did you bring anything to eat?"
+
+"Here."
 
 He tore the loaf in half. Sasuke took the bigger piece. They ate it standing up, shifting the parcels along with their feet when the woman inside lifted the shutter and asked them to come round to the side.
 
@@ -74,7 +78,7 @@ Naruto laughed. He was the only one who did.
 
 Minato came in from the records room with the village registrar, a long, stooped woman who carried her brushes in her hair. Sumi came up behind her with the treasury copy of last night's agreement. She took Sasuke's receipt to Minato for his initials and handed it back.
 
-"We've got until midmorning," Minato said. "The daimyō know we're settling a Leaf matter. They haven't been told the particulars."
+"We've got until noon," Minato said. "The daimyō know we're settling a Leaf matter. They haven't been told the particulars."
 
 "Good."
 
@@ -116,7 +120,19 @@ The registrar wrote it in. Naruto looked to see if Sasuke had heard. He was watc
 
 Kakashi put his book away.
 
-"The last entry on your team record is your desertion," he said. "There's a good deal after that in other files. Nobody ever put you back on a team."
+"The last entry on your team record is your desertion," he said. "There's a good deal after that in other files."
+
+"Which files?" said Naruto.
+
+"The thick ones."
+
+Kakashi didn't say where they were. The registrar had found something wrong with the tip of a brush. Minato was squaring a stack of paper that was already square.
+
+The window behind the desk faced south. On a day as clear as this one you could see a long way.
+
+Sasuke gave them plenty of time. He went from one face to the next, and he waited at each of them. It was so quiet that Naruto could hear Sumi breathing.
+
+"Nobody's asked me for them," Kakashi said at last. He turned over a page. "And nobody ever put you back on a team."
 
 "Can you call me up?"
 
@@ -126,7 +142,7 @@ Kakashi put his book away.
 
 Kakashi took the photograph off. Beneath it was a little square for the date of discharge. He filled it in, turned the folder round and gave Sasuke his pen.
 
-Naruto had gone into the hospital once with a hole in his hand from a fight to get that idiot back. He'd spent years thinking about what it would be like to sit in the Hokage's office and watch somebody put Sasuke back on the rolls.
+Naruto had gone into the hospital once with a hole in his chest from a fight to get that idiot back. He'd spent years thinking about what it would be like to sit in the Hokage's office and watch somebody put Sasuke back on the rolls.
 
 He hadn't known there was a square for this.
 

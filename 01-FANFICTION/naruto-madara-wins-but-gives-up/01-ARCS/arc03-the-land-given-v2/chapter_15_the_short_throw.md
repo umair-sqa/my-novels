@@ -10,7 +10,7 @@ Naruto froze with his finger hooked through the ring.
 
 He got a stool and climbed up it backwards, favoring a knee. The key Sumi had given them turned in a lock high up under the ceiling. He brought down a long wooden case and sneezed so hard he had to sit on the top step for a minute.
 
-It was getting on for midnight. They'd had to fetch him out of the bath. His hair was still wet behind the ears.
+The lamps had only just been lit. They'd caught him coming back from the bathhouse, and his hair was still wet behind the ears.
 
 "Mind the lamp, will you, Fourth?"
 
