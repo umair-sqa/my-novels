@@ -32,6 +32,7 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 26. The island's isolation is deliberate: the Uchiha are too powerful to live among the other villages.
 27. The revival stays secret from the outside world until the council's demand for Danzo reaches Konoha.
 28. Orochimaru's goal was always the Sharingan, so Sasuke gives him a modified White Zetsu body that has it. It carries no special limits, and he does not become a villain because of it.
+29. The Five Kage Summit happens in the background. Sasuke is not there and it gets no full scene.
 
 ## PROPOSED additions (awaiting approval)
 
@@ -47,3 +48,6 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 - Shisui, once revived, tells the clan about his stolen eye. He later hunts Danzo down and takes it back, and the eye is the proof used in Itachi's judgement.
 - The body is a trade made in Arc 10: Orochimaru gets the Sharingan and keeps the revival secret.
 - He is also the first full test of a modified body, before Sasuke risks it on his family.
+- The summit reaches Sasuke as a short report in Arc 7: the masked man has declared war, and Danzo was caught using Shisui's eye on the meeting, as in canon.
+- Danzo loses his chance at Hokage and returns to the shadows when Tsunade wakes. Konoha's leaders know he has the eye and stay quiet about it.
+- Nobody knows he also used it on Itachi. That is the new truth in Arc 12.

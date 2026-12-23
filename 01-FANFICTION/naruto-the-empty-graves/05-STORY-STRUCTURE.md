@@ -10,7 +10,7 @@ Arc titles are working titles.
 | 4. One Night | He absorbs Orochimaru and takes the labs. He revives Mikoto until dawn, and she tells him about the massacre. His Mangekyo awakens |
 | 5. Ancestor Regression | The three grafts give him the Eternal Mangekyo |
 | 6. Brothers | He defeats Itachi and seals him alive |
-| 7. Too Late | He goes for the Rinnegan. Konan is dead and Obito is gone with the eyes |
+| 7. Too Late | The Five Kage Summit happens in the background. He goes for the Rinnegan. Konan is dead and Obito is gone with the eyes |
 | 8. The War | See below |
 | 9. Withdrawal | He settles accounts with Tsunade and leaves Konoha |
 | 10. The Small Nation | He settles an island away from the central continent, builds, heals Itachi as his prisoner and modifies the Zetsu. Orochimaru receives a modified body with the Sharingan |

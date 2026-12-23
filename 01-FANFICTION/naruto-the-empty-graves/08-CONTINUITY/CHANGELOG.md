@@ -7,3 +7,4 @@
 - AUTHOR: the island's isolation is deliberate, and the revival stays secret until the council's demand.
 - AUTHOR: Orochimaru receives a modified White Zetsu body with the Sharingan. Test Zetsu drop from 56 to 55.
 - AUTHOR: no limits or control seal on Orochimaru's Sharingan. He is not a future villain.
+- AUTHOR: the Five Kage Summit is background only.
