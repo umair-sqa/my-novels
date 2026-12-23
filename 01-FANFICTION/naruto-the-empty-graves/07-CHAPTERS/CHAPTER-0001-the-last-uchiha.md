@@ -104,13 +104,13 @@ It would not come. The sand had closed on it, and it was squeezing. He set his f
 
 Something came out after him.
 
-It was an arm, though no boy had ever owned it. It was as thick as a tree trunk and the color of dry earth, crossed with dark veins, and it ended in claws. It raked the ground where he had been standing. Then it trembled, slowed, and slid back through the hole.
+It was an arm, though no boy had ever owned it. It was as thick as a tree trunk and the color of dry earth, crossed with dark veins, and it ended in claws. It raked the ground where he had been standing. Then it trembled, slowed, and slid back into the shell, and the sand drew in behind it.
 
 Sasuke landed in a crouch. His left arm hung at his side, twitching. He did not look at it.
 
 He was looking at the hole.
 
-It was as wide as his fist and black inside. In the middle of the black was an eye. It was yellow, and it had a star where a pupil should be, and it was looking at him the way a man looks at his dinner.
+It had closed until it was only as wide as his fist, and it was black inside. In the middle of the black was an eye. It was yellow, and it had a star where a pupil should be, and it was looking at him the way a man looks at his dinner.
 
 The hair rose along his arms. The mark on his neck gave one hot throb.
 
@@ -126,7 +126,7 @@ A feather came down between them.
 
 ---
 
-It was white and very small. It rocked from side to side as it fell, taking its time, and settled on the bloody sand.
+It was white and small. It rocked from side to side as it fell, taking its time, and settled on the bloody sand.
 
 Another one landed on Sasuke's sleeve.
 
@@ -164,7 +164,7 @@ Three people dropped out of the air and landed around the bleeding boy. Two of t
 
 The man's one uncovered eye came around to him.
 
-Before he could answer, a pair of sandals touched down in the dirt at Sasuke's side. It was the proctor. He still had the long needle between his teeth. He had been bored all day, and he was not bored now.
+Before he could answer, a pair of sandals touched down in the dirt at Sasuke's side. It was the proctor. He still had the long needle between his teeth. He had looked bored through the whole match. He did not look bored now.
 
 "Match is over," said Genma. He moved half a step, so that he stood in front of Sasuke. "So is the exam, by the look of it. Suna's man, are you? You people picked a bad day to be rude."
 
@@ -176,7 +176,7 @@ From beyond the walls, from the direction of the village, came a long, low crash
 
 Sasuke's hands had closed. The left one hurt badly, and he let it.
 
-He had been in this village on another night when people died in it. He had come home late that time. The streets had been very quiet.
+He had been in this village on another night when people died in it. He had come home late that time. The streets had been quiet.
 
 "Proctor," he said. His voice came out rough. "Where's the Hokage?"
 
@@ -184,14 +184,14 @@ Genma did not turn his head, but his eyes went up, and the needle in his teeth s
 
 Sasuke followed them.
 
-The wind was pulling the smoke off the Kage box in long rags. Above it was a broad tiled roof, bright in the sun. Two figures stood on it, very close together. One wore the white robes of the Kazekage. The other wore the red and white hat that every child in Konoha could draw from memory, and there was a kunai against his throat.
+The wind was pulling the smoke off the Kage box in long rags. Above it was a broad tiled roof, bright in the sun. Two figures stood on it, close together. One wore the white robes of the Kazekage. The other wore the red and white hat that every child in Konoha could draw from memory, and there was a kunai against his throat.
 
 Four more shapes landed, one at each corner of the roof. They went down on their knees together. They put their hands together, too, in one movement.
 
 The light changed.
 
-It rose from the four corners at once, a sheet of violet flame that ran along the edges of the roof and shot upward. The four sheets met at the top and closed. An Anbu in a white mask was already in the air, leaping for the old man with his arm stretched out. He struck the wall of light. He was burning before he fell.
+It rose from the four corners at once, a sheet of violet flame that ran along the edges of the roof and shot upward. The four sheets met at the top and closed, and the box stood humming over the roof. Behind it, small and far away, the Third Hokage was alone with his enemy.
+
+An Anbu in a white mask was already in the air, leaping for the old man with his arm stretched out. He struck the wall of light. He was burning before he fell.
 
 Nobody else jumped.
-
-The barrier stood over the roof like a great box of colored glass, humming. Behind it, small and far away, the Third Hokage was alone with his enemy.

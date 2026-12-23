@@ -1,26 +1,26 @@
 # Full Outline
 
-Only Arc 1 is broken into chapters. Arcs 2 to 17 are broken into steps in `05-STORY-STRUCTURE.md`. Chapter titles in bold are working titles.
+Only Arc 1 is broken into chapters. Arcs 2 to 17 are broken into steps in `05-STORY-STRUCTURE.md`. Arc 1 is fully drafted.
 
 ## Arc 1: Two Coffins
 
 | Ch | What happens | Ends on |
 |---|---|---|
-| 1 | Sasuke's Chidori wounds Gaara, then the invasion begins | The purple barrier rises |
+| 1. **The Last Uchiha** | Sasuke's Chidori wounds Gaara, then the invasion begins | The purple barrier rises |
 | 2. **The Wall** | Genma sends him after Gaara. Sound ninja cut him off on top of the stadium wall, in full view of the roof. Between blows his Sharingan catches coffins standing behind the barrier, one of them being forced back down by the Third | A lid falls open on a face from the Hokage Monument |
 | 3. **The Dead Speak** | The First and Second talk to the Third like old friends. Orochimaru pushes a tag into each head and their faces go empty. A blow tears one open, and ash closes the wound. Sasuke tells himself it is genjutsu | He has to turn away and chase Gaara |
-| 4 | He chases Gaara while the image keeps returning | Gaara begins to transform |
-| 5 | Gaara crushes him, and Naruto wins the fight | Sasuke, unable to move, watches Naruto win |
-| 6 | The Third's funeral. Everyone blames Orochimaru, but nobody mentions the other two Hokage. One detail will not fit his genjutsu explanation: the ash that closed the wound | He looks up at the stone faces |
-| 7 | He learns Itachi is back and hunting Naruto | He runs |
-| 8 | Itachi breaks his wrist and traps him in Tsukuyomi | His parents die again |
-| 9 | Tsunade wakes him. Alone in bed, he puts the memory together | "The dead walked." |
-| 10 | Sakura's apples, then the rooftop fight with Naruto | The hole in the back of the water tank |
-| 11 | Kakashi says everyone he loved is dead. Sasuke almost tells him what he saw | He stays silent |
-| 12 | The Sound Four make their offer, and he says goodbye to Sakura | He walks out of the gate |
-| 13 | Valley of the End, first half | Naruto: "Why him?" |
-| 14 | Valley of the End, second half. He wins and spares Naruto | He leaves his headband behind |
-| 15 | He reaches Orochimaru and sees his ruined arms | The only man who knows the jutsu can no longer cast it |
+| 4. **The Thing in the Trees** | He chases Gaara while the image keeps returning | Gaara begins to transform |
+| 5. **What Naruto Had** | Gaara crushes him, and Naruto wins the fight | Sasuke, unable to move, watches Naruto win |
+| 6. **The Third Face** | The Third's funeral. Everyone blames Orochimaru, but nobody mentions the other two Hokage. One detail will not fit his genjutsu explanation: the ash that closed the wound | He looks up at the stone faces |
+| 7. **The Bed by the Window** | He learns Itachi is back and hunting Naruto | He runs |
+| 8. **Four Cups** | Itachi breaks his wrist and traps him in Tsukuyomi | His parents die again |
+| 9. **What a Lie Feels Like** | Tsunade wakes him. Alone in bed, he puts the memory together | "The dead walked." |
+| 10. **The Water Tank** | Sakura's apples, then the rooftop fight with Naruto | The hole in the back of the water tank |
+| 11. **A Hypothetical Question** | Kakashi says everyone he loved is dead. Sasuke almost tells him what he saw | He stays silent |
+| 12. **The Gate at Night** | The Sound Four make their offer, and he says goodbye to Sakura | He walks out of the gate |
+| 13. **The Valley** | Valley of the End, first half | Naruto: "Why him?" |
+| 14. **Enough Names** | Valley of the End, second half. He wins and spares Naruto | He leaves his headband behind |
+| 15. **Empty Hands** | He reaches Orochimaru and sees his ruined arms | The only man who knows the jutsu can no longer cast it |
 
 ### Rules for the roof (Chapters 2 and 3)
 
@@ -39,6 +39,23 @@ Only Arc 1 is broken into chapters. Arcs 2 to 17 are broken into steps in `05-ST
 ### Arc 1 rule
 
 Keep his real goal half-hidden. Naruto thinks this is about revenge, and Sasuke lets him. (AUTHOR approved)
+
+### Seeds planted in the Arc 1 draft (PROPOSED)
+
+These came up in the drafting. Later arcs should pay them off, or they should be cut.
+
+| Seed | Chapter | Suggested payoff |
+|---|---|---|
+| A Sound ninja asks where Kin and Zaku are | 3 | Arc 2: they were the sacrifices |
+| The mark's chakra is the same as the chakra on the roof | 5 | Arc 2 |
+| Kakashi's eye tightens when Sasuke asks who was on the roof | 6 | Arc 17: Sasuke tells him what he saw |
+| Four cups laid out. Mikoto and Fugaku kneel and do not run | 8, 12 | Arc 4: she tells him they knew |
+| Mikoto silently repeats one short word | 8 | Arc 4: she tells him what it was |
+| Sasuke guesses who was in the third coffin | 11 | Arc 8: he meets Minato |
+| He reads every name on the Uchiha stones | 12 | Arc 10: the wall of 970 names |
+| "Which one would you have asked for?" | 11 | Arc 17: his goodbye to Kakashi |
+| He tells the truth to Naruto, who is unconscious | 14 | Arc 17: he tells him awake |
+| Orochimaru says he will have to borrow someone's hands | 15 | Arc 2 |
 
 ## Planned scene: the four Hokage (Arc 8)
 

@@ -1,235 +1,159 @@
 # Chapter 3: The Dead Speak
 
-The First Hokage had dirt in his mouth.
+The second lid fell.
 
-He put a finger inside his cheek, worked it around, and spat over the side of the coffin. Then he saw the old man across the roof and forgot to take his finger out.
+The man behind it had white hair and a hard, narrow face, with red marks painted on his cheeks and chin. Sasuke did not need to look at the mountain this time. He looked anyway. The second face from the left stared back at him across the smoke.
 
-Sasuke leaned forward.
+He had learned to count on those faces. Every child in Konoha had. *First, Second, Third, Fourth.* A teacher pointed with a stick, and the class shouted the names out together. The First had grown a forest with his bare hands.
 
-A hand caught the back of his shirt.
+The Second had built the Academy they were sitting in. They were on the money. They were on the wall of the noodle shop by the bridge, in a frame, with grease on the glass.
 
-He ducked out of the collar and drove his elbow behind him. The woman from Sound turned her hip into the blow. Her fingers slipped out of his shirt and caught in the wire still hanging from his neck.
+They had both died before his father was born.
 
-The cut opened again.
+The First Hokage stepped out of his coffin onto the tiles.
 
-He went with the pull this time, back against her chest, and got his heel down hard on the arch of her foot. Her grip loosened. He shoved her away and pulled the length of wire free. A little curl of skin came with it.
+He moved stiffly to begin with, the way people do when they have slept in a chair. He turned one hand over and studied the palm. He closed it, opened it, and touched the cracks on his own cheek. Then he raised his head, and he saw the old man in black armor on the other side of the roof.
 
-She limped back a step. Her mouth moved.
+His face changed.
 
-Her lips had already stopped moving by the time he thought to read them. The bell still rang in his ears.
+Sasuke was half a village away with a ringing in his skull and blood drying on his neck. He should have been gone already. But his Sharingan was open, and it held on to that face the way a burr holds on to a sleeve. It gave him everything. The eyebrows went up. The mouth opened, stopped, and began to smile.
 
-"Try it again," he told her.
+He could read the lips.
 
-She pointed past his feet.
+*Is that you, Monkey?*
 
-His heels were hanging over the inside edge of the wall. A long way below him, an iron rail divided the upper seats from the lower ones. He could have dropped a stone behind his heel and hit it.
+The old man did not answer. His chin had begun to tremble. He pressed his mouth shut to stop it.
 
-He drew his foot back.
+*Look at you,* said the First. He was smiling properly now, and the cracks in his skin bent with it. *You got old.*
 
-The woman held up both hands where he could see them. Then she went down on one knee beside the man whose elbow he had broken.
+The Second had come out of his box and was looking around at the violet walls, the smoke, the broken gate. He took it all in quickly. There was no smile on him. He said something short over his shoulder, and Sasuke caught the end of it. *...that jutsu. Some fool has used that jutsu.*
 
-Sasuke watched her take the man's belt off and lay it out beside his arm. The club lay beside her knee. He nudged it out of reach with his heel.
+And the Third Hokage, who was called the Professor, whom Sasuke had seen lecture and scold and once fall asleep during a speech, bowed his head to the two of them. His lips moved slowly.
 
-By the time he turned back, the second lid was down.
+*I am sorry,* he said, *that we have to meet like this.*
 
-White hair stood out around a metal plate that covered the sides of the man's face and came to a point on his chin. He stepped over the lid in blue armor, took a good look at the Third and said something very short.
+Sasuke's fingers were numb. He noticed he had closed them on the edge of the wall.
 
-The long-haired man laughed.
+*It's a trick.*
 
-Sasuke knew the second face too. In winter, when snow lay along the top of the mountain, the Second was the first one to get his hair back. Somebody in his class had said that once on the way to school. For years afterward Sasuke had looked up every time it snowed.
+Of course it was. The whole stadium was lying under a trick at this moment. Feathers that weren't there had put ten thousand people to sleep, and he had broken that one with his own hands. This was another, and a better one. Orochimaru wanted to hurt an old man before he killed him, so he had dressed two puppets in the faces that would hurt him most.
 
-The man on the roof lifted two fingers to his cheek. There were red marks there that the stone didn't have.
+He brought his hands together. The left one shook. He held it still with the right, pulled what chakra he had into a knot behind his eyes, and pushed.
 
-*Genjutsu.*
+*Release.*
 
-The feathers had been good enough to put a whole stadium to sleep. Half the people below him were still lying in the sun with their mouths open. He'd broken that one easily enough.
+He felt it go through him cleanly. For a moment even the ringing thinned.
 
-He brought his hands together. The fingers of his left hand slipped against the right, wet with blood from his neck. He wiped them down his shorts and tried again.
-
-"Release."
-
-For an instant he felt the beat of his heart in the burn on his arm.
-
-A strip of red cloth went sailing across the arena below him. One of the banners had come loose. He watched it catch on the upturned end of a roof tile and hang there, flapping against the violet light.
-
-Beyond it he could see the First Hokage talking.
-
-*It's on the old man.*
-
-That made sense. If Orochimaru wanted to put a knife in the Third, those were two faces that might get him to stand still for it.
-
-And it was working. Orochimaru had walked right up behind the Second while the Third stood there with a fistful of throwing stars hanging at his side.
-
-*Move.*
-
-The First turned his head a little, and Sasuke got a clear view of his mouth.
-
-*Saru?*
-
-He knew that word. He'd been called a monkey often enough as a little boy, mostly by people who wanted him down out of a tree.
-
-The Third looked over his shoulder.
-
-For a moment Sasuke thought there must be somebody else up there. He followed the old man's glance all the way to the corner where one of the four Sound ninja knelt inside a little wall of his own.
-
-When he looked back the Third was rubbing the top of his head.
-
-The First held a hand out flat at the height of his waist. He looked from the hand to the old man. The hand went up a few inches.
-
-The Third shook his head and put his own hand a good deal higher.
-
-Sasuke's lips parted.
-
-He had seen the Third Hokage come to the Academy twice. Once, a boy in the front row had been sick on his shoes halfway through the welcome speech. The old man had gone on talking while Iruka scrubbed at them with a wet rag, and the boy had spent the rest of the morning with his forehead on his desk.
-
-It had never occurred to Sasuke that anybody alive could remember how tall the Third had been at six.
-
-The Second said something over his shoulder. Orochimaru spread his hands.
-
-Then the Second turned back to the old man.
-
-*You've grown old,* Sasuke read. He missed the next few words when the cloth blew across the barrier again. *... sorry, Saru.*
-
-The Third closed his fist around the stars. A bright line appeared below his little finger.
+The First Hokage was still standing on the roof. He had put his hands on his hips.
 
 ---
 
-A loose piece of stone struck Sasuke's sandal.
+Somebody touched his arm.
 
-The big man was up on his knees. The woman had belted his forearm against his belly and was trying to get him onto his feet. He kept shaking his head and pulling her toward the outer edge.
+Sasuke spun, kunai up. It was the woman with the gray hair. She had both of her hands open where he could see them, and she was not looking at him. She was looking at the roof with her lips a little apart.
 
-Down on the balcony, the thin man's legs were kicking.
+She said something. He shook his head and pointed at his ear, and she blinked, as if it surprised her that he couldn't hear, as if she hadn't been the one to do it. She said it again, more slowly.
 
-Smoke came up through the slats of the wooden floor. His sleeves had gone out, but the rolled bamboo shade at the end of the balcony had caught. A strand of wire ran from his wrist through the blackening slats.
+*Who are they?*
 
-The woman looked at Sasuke. Her eyes went to the pouch on his leg.
+He didn't answer.
 
-He had one kunai left.
+*He told us he would kill the Hokage,* she said. *He didn't tell us about any boxes.* Her eyes went back and forth across the tiles, searching for something. A line had come between her brows. *Kin was up there. She was so proud. She said Lord Orochimaru had asked for her himself, her and Zaku, for the roof. Where are they?*
 
-She held out her hand.
+Sasuke knew the name Zaku. He had taken hold of that boy's arms, in the forest, with the mark burning on his neck, and pulled until they came out of their sockets. He remembered enjoying it.
 
-He could see the forest over her shoulder. The three from Suna had disappeared. At the edge of the trees a flock of small gray birds rose in a bunch and wheeled back toward the village.
+He looked where she was looking. There was the barrier, with its four guards. There was Orochimaru. There was the old man, and the two dead ones. There was nobody else up there at all.
 
-He needed to get above the roofs before he lost the line they were taking.
+*I don't know,* he said. He couldn't tell how loudly.
 
-The woman reached for his pouch.
+She stood a moment longer. Then she went to the big man, got her shoulder under his good arm, and began to haul him up. She didn't ask Sasuke's permission, and he didn't stop her.
 
-He caught her wrist and shook his head. Her teeth showed. He pointed at the coil of wire on the big man's belt, then down at the balcony.
+He should go too.
 
-"Get a line to him."
+Gaara was in the forest. Every breath Sasuke spent here was a breath the thing inside that boy could use to get its strength back. Genma had trusted him with it. Kakashi had seen him leave. He turned his shoulder to the roof and got as far as putting one foot on the outer edge.
 
-She tore the coil free, ran the wire around the base of a flagpole and dropped flat on the stone. Sasuke went over the side.
+*You got old.*
 
-His sandals caught the face of the wall a few feet above the balcony. Heat washed up under his chin. The thin man saw the kunai coming and flung his free arm across his face.
+That was what had stuck in him. He could not get it out.
 
-Sasuke cut the wire at his wrist.
+If you wanted to break a man's heart with a puppet, you would make it weep. You would make it curse him, or beg him for help. You wouldn't think of making it tease him. That was a thing you only said to someone you had known when he was small, and it had come out of that cracked gray mouth warmly, without a pause, as easily as breathing.
 
-The woman had already fed the end down. It brushed Sasuke's ear on the way past. He caught it, shoved it into the man's good hand and felt it go tight at once.
+He looked back once more.
 
-The balcony gave under the man's heels. A row of slats fell away into the alley, trailing sparks, and the woman above took his weight.
+---
 
-Sasuke ran along the outside of the wall.
+Orochimaru had moved up behind them.
 
-Six steps along, he caught sight of the girl's fan again through a gap between two roofs. He ran another few yards to get clear of a chimney and lost her behind the smoke.
+He was in no hurry. He had a kunai in each hand, and a strip of paper hung from the ring at the end of each one, covered in tiny writing. The First Hokage was still talking. He scratched the side of his neck. He had tilted his head and was saying something to his old student with a rueful look, half a shrug, both palms turned up. It might have been an apology.
 
-He needed the height.
+Orochimaru lifted the hair at the back of the First's neck, almost tenderly. He put the point of the kunai against the skull and pushed it in.
 
-He came up low behind the stump of a broken flagpole.
+It went in to the ring. It took a while. Then he did the same to the other.
 
-On the roof the Third had thrown his stars. Dozens of them stood quivering in the wood of the two empty coffins. One had gone through the First's cheek and stuck there with two points showing beside his nose.
+There was no blood.
 
-He was trying to say something around it.
+The First stopped in the middle of a word.
 
-Orochimaru stood behind him with a kunai in each hand. A long paper tag hung from each handle. The writing on them was too small for Sasuke to make out, but he saw the paper curl as Orochimaru raised his hands.
+Sasuke saw it happen. He would have given a good deal, later, for his eyes to have been a little weaker. The smile went first. It didn't fade. The muscles let go of it one at a time, and it slid off. The warmth went out of the eyes next.
 
-The Second reached back over his shoulder.
+The color came up in his skin and the cracks sealed over, so that he looked healthier than before, he looked nearly alive, and there was nobody in there. It was a lamp with the flame pinched out.
 
-For a moment his fingers closed on Orochimaru's wrist. The cords stood out along his bare forearm. Orochimaru waited, his head on one side, until the fingers opened again, one by one.
+He had been a person. For as long as it takes to boil water, that had been a person, standing on a roof, pleased to see somebody.
 
-Then he slid the first tag into the back of the Second's head.
+Across the tiles, the Third Hokage closed his eyes. When he opened them he had finished with being sorry. He bit his thumb.
 
-The paper went in edge first. The handle followed it down to the ring.
+The dead men ran at him.
 
-Sasuke put his hand to the back of his own neck.
+Sasuke had believed he knew what speed was. He had spent a month tearing his legs apart to get some. He watched the Second Hokage cross the roof, and his Sharingan could follow it, and that was all it could do. His body would have been cut in half before it got the message.
 
-The Second's arm dropped. His chin came up and he turned squarely toward the Third.
+Water came out of nowhere. There was no river up there and no tank. The Second raised his hands, and a wave as high as the barrier stood up out of dry tiles and fell on the old man. A wall of mud rose to meet it.
 
-Beside him the First was still struggling with the piece of metal in his cheek. He'd got hold of it now. He pulled it out, looked at the little star lying in his palm and lifted his eyes to the old man.
+Trees burst up through the mud, whole trees, with bark and leaves, their roots groping along the roof and their branches closing in from every side, and the First Hokage walked between them with his blank face, holding a single seal.
 
-His mouth began to form the same two syllables.
+*Wood.*
 
-Orochimaru pushed the other tag in.
+Nobody could do that. It was the first thing they taught you about him. He was the only one who ever could, and it had died with him, and it was in the forest around the village, and in the beams of the oldest houses, and nobody had ever been able to do it again.
 
-The First's lips stayed rounded around the end of the word. The star slipped between his fingers.
+You could make a puppet with a dead man's face. Could you give it the thing that only he had?
 
-There was a moment when the Third could have hit him. He let it go by. He was looking up into the face of a man who had just been laughing with him, and there was no trace of it left, even around the eyes.
+A great ape had appeared beside the Hokage, white-haired, in a tiger skin. It became a staff in his hands, black and thick as a wrist, and he swung it around in a half circle with all of his old man's weight. The First was in the way.
 
-Then both men went for the Third.
+The staff took him in the side of the head.
 
-The Second got there low, one hand skimming the tiles. The Third jumped his sweeping leg and turned in the air to meet the First. Their forearms crossed. The old man caught a fist on the plate over his brow and came down on one knee hard enough to sink through the roof.
+It would have killed anyone. It took away the cheek, the ear, one eye, and most of the jaw. They burst like a clay pot. Pieces scattered over the tiles, and the First Hokage staggered two steps to the left with half a face and nothing inside the other half but gray.
 
-The First planted a foot on his shoulder.
+Sasuke's stomach rose. He waited for the blood.
 
-Sasuke's fingers tightened on the splintered wood of the pole. From here he could see the underside of the old man's chin, the way his head was forced back. The Second had a blade out.
+A breath of wind crossed the roof. The gray pieces lifted. They crumbled as they came, and it was ash, plain soft ash, like the ash you sweep out from under a stove. It flowed back over the tiles in little streams. It climbed the First Hokage's shoulder and his neck and poured itself into the hole.
 
-Behind the Second, the old man rose out of the tiles, whole and unhurt.
+There was a cheek. There was an ear. There was a dark, calm eye, and it blinked.
 
-*Clone.*
+He put his hands together and went back to killing his student.
 
-The blade went through the kneeling man's throat. He came apart in a splash of brown mud that caught the First across the eyes.
+---
 
-The real one drove a ball of fire into them from three paces away.
+*Genjutsu,* Sasuke told himself.
 
-For a few seconds the inside of the barrier was solid orange. Sasuke felt heat on the back of his neck from the burning balcony. Across the stadium the fire climbed the violet walls in perfect silence.
+He was running. He didn't remember starting. He had gone off the edge of the wall, down the outside, over a street and up the other side of it, and the roofs were going by beneath him with their tiles rattling loose under his heels.
 
-Something struck the inside of the barrier and slid down it.
+*It's genjutsu. It's meant for the Hokage, and I caught the edge of it. I'm tired. I've been hit in the head. I couldn't break it because I was too far away.*
 
-The First landed on his feet. His left shoulder was gone.
+It was a good explanation. He went over it twice and it held together.
 
-Sasuke could see daylight between the side of his neck and the red plate that hung loose down his back. The arm lay several yards away with the fingers bent under it. A gray powder spilled out of the torn sleeve.
+A bakery was burning on his left. Two chunin were passing children out through a window. One of them shouted at him, and he saw her mouth and heard, for the first time in what felt like an hour, a thin little scrap of sound, as if it came from the bottom of a well.
 
-He waited for the blood.
+"...way! The shelter's the other way!"
 
-The powder crept uphill.
+He didn't slow down. The ringing had begun to break up. Through the gaps in it came the roar of the fire, a dog barking, the deep boom of the snake at the gate. It was all much louder than he remembered the world being.
 
-A little of it lodged in the seams between the tiles. More came loose from the arm, and the fingers, and the red plates strapped around the wrist. It ran up over the man's sandal in a thin, quick stream. At his hip it lifted into the air.
+He jumped the last wall. The forest came up and closed over him, green and dim and cool, and he landed on a branch as broad as a road and pushed off again.
 
-*Ash?*
+There were scratches in the bark ahead. There was a smear of blood on a leaf. Gaara had come this way.
 
-A gust had caught the red banner again. It tore free of the tile and flew out over the seats toward Sasuke.
+*Think about Gaara.*
 
-He ducked to see under it.
+He thought about Gaara. He thought about the yellow eye and the claws, how much chakra he had left, how much he would need. He made a plan and it was a decent one. His breathing settled. He was good at this. If you kept your eyes on the next thing, and then the next, you could go for years without looking at anything else.
 
-The shoulder was filling in. He saw the curve of it take shape under a skin of moving gray flakes, then the elbow, then a long pale hand hanging open at the man's side.
+The branches went by. The light came down through the leaves in long, slanting bars, and there was dust drifting in it, gray and fine, turning over and over.
 
-The last two fingers were still coming together when the First began to make seals.
-
-Sasuke knew the first one. He tried to follow the next with his own hands and got as far as lifting his left thumb.
-
-A shadow passed over his hands.
-
-The woman from Sound had got both her men up on the wall. The thin one leaned on her, his burned sleeves still smoking. She glanced at the roof, then caught Sasuke's eye and jerked her chin toward the forest.
-
-He turned.
-
-Far out among the trees a long swath of green had turned silver. Branch after branch bent under a wind that showed the pale undersides of the leaves. At the head of it, high above the treetops, an iron fan snapped shut.
-
-The girl dropped out of sight.
-
-He had her.
-
-Sasuke sprang down to the nearest roof, cleared the chimney and hit the next slope running. His throat hurt with every breath. He kept his eyes on the strip of silver as it narrowed, following it past the last houses to a stand of tall pines.
-
-*Genjutsu. Ask Kakashi when you get back.*
-
-The first branch dipped under his weight. He took the next one higher, where he could see over the pines.
-
-There they were. Three dark shapes against a patch of sun, moving east.
-
-He reached for a branch with his right hand. His left was busy doing something down by his side.
-
-He looked down.
-
-He was trying to finish the First Hokage's seal.
-
-He put his hand flat against his thigh and went after Gaara.
+Sasuke went through it with his jaw clenched and one arm across his face, as if it might get in.

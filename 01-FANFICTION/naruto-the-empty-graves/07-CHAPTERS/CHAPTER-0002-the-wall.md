@@ -40,11 +40,11 @@ A sword came down at him and he had to turn away.
 
 Sasuke jumped the last row of seats and landed on top of the stadium wall.
 
-The wind hit him. The wall was old and very thick, a road of worn gray stone as wide as a cart, running all the way around the arena. On his left was the long drop to the seats. On his right was the village.
+The wind hit him. The wall was old and thick, a road of worn gray stone as wide as a cart, running all the way around the arena. On his left was the long drop to the seats. On his right was the village.
 
 He had meant to go straight over. His feet stopped by themselves.
 
-There was smoke in five places. By the east gate a piece of the great outer wall had simply gone, and something was coming in through the hole. It was a snake. It had three heads, and one of them was resting on a tea house. He could see people running in the streets below it, very small, and from up here they made no sound at all.
+There was smoke in five places. By the east gate a piece of the great outer wall had simply gone, and something was coming in through the hole. It was a snake. It had three heads, and one of them was resting on a tea house. He could see people running in the streets below it, small, and from up here they made no sound at all.
 
 One street, near the river, had no smoke and no people. It was a wide street with a high wall around it, and every window in it had been dark for years.
 
@@ -132,11 +132,13 @@ There was a balcony one floor down. He hit it. He stayed there.
 
 *One.*
 
-The club was coming again. Sasuke did not have time to stand, so he went under it on his back, along the stone, and got both feet up into the big man's stomach. It was like kicking a tree. The man grunted, or his face did. He reached down and took hold of Sasuke by the front of his collar, and he lifted him up until they were eye to eye.
+The club was coming again. Sasuke did not have time to stand, so he went under it on his back, along the stone, and got both feet up into the big man's stomach. It was like kicking a tree.
+
+The man grunted, or his face did. He reached down and took hold of Sasuke by the front of his collar, and he lifted him up until they were eye to eye.
 
 His lips moved. Sasuke read them. *Got you.*
 
-Behind the big man's ear, very small, the Third Hokage was running. He had thrown off his robes and hat, and there was black armor under them. He was an old man, and he crossed that roof faster than Sasuke's eyes wanted to believe.
+Behind the big man's ear, small, the Third Hokage was running. He had thrown off his robes and hat, and there was black armor under them. He was an old man, and he crossed that roof faster than Sasuke's eyes wanted to believe.
 
 A third box had started to come up.
 
@@ -164,7 +166,7 @@ Sasuke threw the kunai before it was all the way up. It went through the loop of
 
 She looked at her empty hand. She looked at his eyes.
 
-Then she took one step to the side, very politely, and left the way to the forest open.
+Then she took one step to the side, politely, and left the way to the forest open.
 
 Sasuke stood swaying in the wind with blood on his neck. The ringing in his ears went on and on. He should go. He had lost a minute, perhaps more, and the three shapes were nearly gone among the trees. He had one job, and it was in front of him.
 
