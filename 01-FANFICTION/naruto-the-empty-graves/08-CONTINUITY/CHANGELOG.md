@@ -10,3 +10,5 @@
 - AUTHOR: the Five Kage Summit is background only.
 - AUTHOR: Danzo is exposed at the summit, goes into hiding, has no role in the war and is declared rogue only later. This replaces his escape in Arc 12. Someone breaks the Root seal.
 - AUTHOR: the revived Shisui already has newly grown eyes. He takes the stolen one as proof, not to use it.
+- AUTHOR: title, close third person past tense mostly from Sasuke's side, and about 2,000 words a chapter approved.
+- Chapter 1 drafted, unreviewed.

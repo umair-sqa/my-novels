@@ -1,11 +1,11 @@
-# Naruto: The Empty Graves (working title)
+# Naruto: The Empty Graves
 
 - **Folder:** `naruto-the-empty-graves/`
-- **Status:** PLANNING
+- **Status:** PLANNING / ARC 1 DRAFTING
 - **Primary genre:** Naruto AU / dark research progression / clan restoration
-- **POV / tense:** To be confirmed
-- **Target length:** TBD (13 arcs planned; Arc 1 is 16 chapters)
-- **Draft progress:** 0 chapters
+- **POV / tense:** Close third person, past tense, mostly Sasuke. A few scenes switch, such as the Hokage scene from Orochimaru's side
+- **Target length:** 13 arcs, about 2,000 words a chapter; Arc 1 is 16 chapters
+- **Draft progress:** Chapter 1 drafted, unreviewed
 
 ## Premise
 
