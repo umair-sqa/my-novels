@@ -38,7 +38,13 @@ The Raikage sat hard enough to make the chair complain. For the next hour he nev
 
 "Yes."
 
-Ink dripped from Minato's brush. He laid it across its stone. "And after that you came for this village."
+"If the Hokage ordered you across that river tomorrow," the Raikage asked, "would you go?"
+
+"Did he send me to the sheds?"
+
+"No," Minato said. "I found out you'd gone when I went looking for you."
+
+Ink dripped from Minato's brush. He laid it across its stone. "And after that business with Danzō you came for this village."
 
 "I came for everyone in it."
 

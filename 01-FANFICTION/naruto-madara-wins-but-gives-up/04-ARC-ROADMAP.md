@@ -38,13 +38,13 @@ Tsunade remains Hokage throughout the emergency and recovery. Six months after t
 
 ## Interlude — The Sixth Chair
 
-Five chapters carry the public handover into the reconstruction conference. Minato’s water order exposes a failed delivery across a border. Naruto helps repair his own mistake and accepts a joint appointment from the five village liaisons. Minato has already invited the Kage when Madara’s letter arrives. Naruto learns the sender’s identity and carries a request to the delegations. He learns the terms in the conference room.
+Seven chapters carry the public handover into the reconstruction conference. Madara won and vanished. Depleted villages want protection and fear the Leaf can deploy both Naruto and Sasuke. A false alarm and a disputed river crossing expose the danger. The five liaisons unanimously choose Naruto so each village can question him directly. Minato has already invited the Kage when Madara’s letter arrives. Naruto learns the sender’s identity and carries a request to the delegations. He learns the terms in the conference room.
 
-Sasuke feels relief at the handover and keeps it to himself. Naruto spends Sunday with Hinata. Neither thread replaces the conversations planned for later.
+Sasuke first tells Naruto what the handover meant to him in Arc 3 Chapter 6. Naruto spends Sunday with Hinata. Neither thread replaces the conversations planned for later.
 
 ## Arc 3 — The Land Given
 
-The Five Kage meet about seven months after the war to discuss post-war rebuilding: food, roads, ports, water, medical shipments, displaced people, and the limits of cross-border assistance. Naruto attends as the joint envoy of the five villages, with limited authority to communicate and negotiate but no power to command them. Sasuke attends as the intended keeper of the treaty territory and is questioned directly about his intentions and the limits of his authority.
+The Five Kage meet about eight months after the war to discuss post-war rebuilding: food, roads, ports, water, medical shipments, displaced people, and the limits of cross-border assistance. Naruto attends as the joint envoy of the five villages, with limited authority to communicate and negotiate but no power to command them. Sasuke attends as the intended keeper of the treaty territory and is questioned directly about his intentions and the limits of his authority.
 
 Madara enters the conference uninvited. He tells the Kage that he has chosen a tract between the Land of Fire and the Land of Rivers and intends it to be transferred into a self-governing territory for Sasuke. The Fire and Rivers daimyō must execute the land transfer; the Five Kage are expected to recognize the borders and respect the territory's self-government. Madara makes clear that this is his imposed decision, not a freely offered reward. Sasuke is questioned directly and accepts the immediate keeper's duty only after the terms and residents' concerns are addressed. His later personal decision to choose the territory as his home remains for the settlement arc. The Kage challenge Madara's terms but do not attempt an arrest, attack, or military solution they cannot credibly carry out.
 

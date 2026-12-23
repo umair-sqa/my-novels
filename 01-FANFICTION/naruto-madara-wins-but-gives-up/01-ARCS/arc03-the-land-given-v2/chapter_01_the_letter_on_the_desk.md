@@ -1,10 +1,8 @@
 # Chapter 1: The Letter on the Desk
 
-The letter had been on Minato's desk when he unlocked the office. Six days later he still had not worked out how it got there.
+Six days after the letter turned up on his desk, Minato still believed both guards. Neither had left his post. He wished he'd kept the signature covered when he asked them what they'd seen.
 
-He had locked the room himself at midnight, and the desk had been bare. Two shinobi had stood outside the door from then until he came back at six, and neither of them had left it. The seals on the window were whole. He believed the guards, because both of them had gone the color of paper when he showed them the signature.
-
-Now it lay face down in the middle of the conference table, and five people were pretending to talk about grain.
+Now the letter lay face down in the middle of the conference table, and five people were pretending to talk about grain.
 
 The roof above them had been repaired twice. A pale seam ran across one corner where new timber met old, and when the wind pushed, the seam creaked. Five chairs stood around the table. A sixth had been set a little apart.
 
@@ -18,7 +16,7 @@ Naruto had put it there himself. Eleven days into his job as joint envoy for the
 
 "People!" The Raikage's fist came down and the cups jumped. His left sleeve was pinned flat at the shoulder, and he leaned across the table on the one arm he had. "Who do you think drove the carts? Half of them are dead! The other half went home and found a hole in the ground, and you want to know why your rice is sitting there!"
 
-Nobody argued with that. Seven months had passed since the God Tree let go of the world, and there was not a person at the table who hadn't written those letters.
+Nobody argued with that. Nearly eight months had passed since the God Tree let go of the world, and there was not a person at the table who hadn't written those letters.
 
 Gaara unrolled a map. Red for the roads that were still broken. Blue for open water. Small black squares for settlements that had stopped answering.
 
@@ -34,7 +32,7 @@ Naruto got up to see it better. He put his finger on one of the squares.
 
 "Three weeks?" Naruto's head came up. "Then why are we sitting here? Send somebody!"
 
-"Whom?" said Ōnoki. "I put a Stone crew across that border and by nightfall someone is shouting that I've invaded."
+"Whom?" said Ōnoki. "I put a Stone crew across that border and by nightfall someone is shouting that I've invaded. Ask the boys at the fork how much difference it makes if the boat's full of water pipe."
 
 "Then don't send shinobi. Send, I don't know, a trader. Somebody who's sold them pots before. If a guy in a flak jacket walked up to my door right now I'd bar it too."
 

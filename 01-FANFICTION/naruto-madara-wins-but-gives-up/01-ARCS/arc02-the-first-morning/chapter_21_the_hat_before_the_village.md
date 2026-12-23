@@ -178,7 +178,7 @@ The shopkeeper stared at him, then bowed. Minato returned the bow.
 
 It was a small order beside the weight of the office. It was also the first decision he made as Hokage.
 
-Naruto stood beside Sasuke near the gate.
+Naruto stood beside Sasuke near the gate. On the far side of the courtyard, Kushina was trying to get a photographer to wait.
 
 "He's already working."
 
@@ -190,7 +190,7 @@ Sasuke turned toward the street.
 
 "Now we see what he does."
 
-Naruto looked back at the platform. The hat sat on Minato's head. Tsunade stood beside Shizune, her tenure ended, her place in the village's work unchanged.
+Naruto looked back across the courtyard. He could still pick out Minato's hat above the crowd near the gate. Tsunade stood beside Shizune, her tenure ended, her place in the village's work unchanged.
 
 The village had witnessed the transfer.
 

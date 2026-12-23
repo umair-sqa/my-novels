@@ -60,7 +60,7 @@ A bird scattered husks on the floor. The Fire Daimyō brushed them off the Land 
 
 It would have been easy to say yes. Minato's palms were resting on his knees. He watched the finch.
 
-"I've known him for seven months. He's rude. He doesn't like me, and he has reasons. When I showed him the map he read the names of the families. All of them, right down the page, before he looked at how big it was." He took a breath. "I've sat with a lot of men who wanted land, and I never saw one do that. I'm not telling you it's enough. It's what I have."
+"I've known him for nearly eight months. He's rude. He doesn't like me, and he has reasons. When I showed him the map he read the names of the families. All of them, right down the page, before he looked at how big it was." He took a breath. "I've sat with a lot of men who wanted land, and I never saw one do that. I'm not telling you it's enough. It's what I have."
 
 The two old men exchanged a glance. It was the first time they'd done it, and they both seemed annoyed to have been caught.
 

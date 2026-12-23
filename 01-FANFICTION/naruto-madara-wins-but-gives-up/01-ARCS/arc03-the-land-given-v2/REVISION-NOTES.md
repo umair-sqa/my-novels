@@ -42,7 +42,7 @@
 7. Madara once fought the Senju on this ridge as a boy.
 8. The ridge seal is one of several pegs set in a huge ring. The prison's place is still unknown.
 9. Black Zetsu learned a name from the top line of the Uchiha tablet. Kaguya is never named in this arc.
-10. The conference is in spring, about seven months after the war. The territory has no name yet.
+10. The conference is in spring, about eight months after the war. The territory has no name yet.
 
 11. **Author decision, Dec 23, 2026:** the residents cannot refuse the treaty or Sasuke, because of Madara's threat. Sasuke tells them so in Chapter 13. Twenty-six of them have their "no" recorded, and the list is bound into the treaty.
 12. Sasuke signs the residents' agreement before the treaty, and it is bound in too.
@@ -91,5 +91,5 @@ Sumi (treasury), Kinu (farm widow; husband Tokuzo), Gonta (hauler), Otsune (mill
 
 ## Update if this version is adopted
 
-- Arc 3 README and NOVEL-INDEX: 23 chapters, new order, "seven months after the war".
+- Arc 3 README and NOVEL-INDEX: 23 chapters, new order, "eight months after the war".
 - AU Canon: any item above that is approved.

@@ -1,6 +1,244 @@
 # Chapter 5: A Seat by the Wall
 
-On Sunday morning Naruto took the long way round to Hinata's house. It added twenty minutes to the walk and kept him well clear of the academy, where five very angry people were going through a month's worth of bills.
+"No," said the Cloud officer.
+
+"You might wait till I've said it," said Sand.
+
+"Go on."
+
+"Naruto Uzumaki."
+
+"No."
+
+Naruto felt quite badly about the second one. He'd been on his way out to lunch.
+
+"What good would it do you," the Sand man asked, "if I gave you my word the Leaf hadn't sent those two downriver together?"
+
+"Very little."
+
+"Mine neither," said Shikaku. "Apparently."
+
+"Now ask him."
+
+"I've heard what he says. What about the other one?"
+
+"Sasuke went to keep the kids from walking up the track," Naruto said. "I'll give you my word he wouldn't go across there unless somebody asked him."
+
+"Will you?" said Sasuke.
+
+He was looking at Naruto over the top of the flour sack.
+
+"I mean, you wouldn't."
+
+"Come outside."
+
+"Hang on."
+
+"Now."
+
+***
+
+In the passage a little boy was waiting to go in for his first flute lesson. They went down a flight.
+
+"Since when do you get to do that?" Sasuke asked.
+
+"Do what?"
+
+"Give people your word about me."
+
+"I was sticking up for you!"
+
+"What if the kid's mother had been over there?"
+
+"What?"
+
+"The boy I went down with. What if his mother had been on the other bank and he'd asked me to go and get her?"
+
+"Then somebody asked you, didn't they?"
+
+"Would that have done for the men in the loft?"
+
+Naruto opened his mouth.
+
+"And tomorrow I go out the gate and some idiot comes running after me because I made a liar out of you."
+
+"Nobody's going to chase you down because of something I said."
+
+"Go upstairs and tell them they've all got the job wrong, then."
+
+The little boy at the top of the stairs played a thin, uncertain note.
+
+"You could've said something in there," Naruto said.
+
+"I thought you might like to do it yourself."
+
+He went down the rest of the stairs. Naruto heard the outer door stick and then give with a bang.
+
+Upstairs the little boy had discovered a second note.
+
+***
+
+"I can't give you my word about Sasuke," Naruto told them. "You'll have to ask him."
+
+"He's learning," said the man from Sand.
+
+"He's my friend. Would you quit it?"
+
+The man looked embarrassed. "Sorry."
+
+"How come you want me anyway? That girl you were talking about. Would she even come near me?"
+
+"I don't know. I know somebody in that loft did you the courtesy of putting an arrow in the water first. I'd like him to be able to find you afterward and ask you what the hell you meant by it."
+
+"And if the next order comes from Konoha," the man added, "I want to hear it from the mouth of the man who got it. I'd sooner hear him say he means to come anyway than learn it from a lookout when he's already here."
+
+The Cloud officer pushed a little chair out beside Shikaku's with his foot.
+
+"There's the Leaf. There's the Hokage's son. Which of the rest of us gets a second seat?"
+
+"Put him by the wall," said Stone.
+
+"Put him on the roof for all I care. Who does he have breakfast with?"
+
+"Suppose the next time I turn down a request from the Leaf you come round and ask me again. How do I know who's asking? Suppose I tell you something about the state of our roads that I'd rather your father didn't hear over supper?"
+
+Naruto looked at Shikaku. Shikaku was waiting for the answer too.
+
+"Then don't tell me," he said.
+
+The officer sat back.
+
+"Look, if you say the road's shut, I'll tell them it's shut. If you say why and it's got something to do with where your men are, keep that part. I don't want to know where your guys are."
+
+"And if your father asks you?"
+
+"I'll tell him to ask you."
+
+There was a little stirring among the paper birds. Somebody had opened a window.
+
+"All right," the officer said. "Who told you the boats were ours?"
+
+"Dad."
+
+"When I told him I'd close the landing, did you think I was being a bastard?"
+
+"Yeah."
+
+"Would you have said so if I'd been sitting here with your father?"
+
+Naruto thought of the hat and the flat little shadow it made over the bottom half of Minato's face.
+
+"I'd probably have waited till you went out."
+
+The officer looked at Shikaku.
+
+"That's my objection," he said.
+
+***
+
+He'd been expecting his father to be pleased.
+
+Instead Minato said, "I think you'd be very unhappy."
+
+They were trying to get the photograph straight. Kushina was standing on the table with a hammer and Minato was holding her by the ankles. In the picture Naruto was looking out of the frame toward the drain. Sasuke was looking at Kushina. Kushina had her mouth open.
+
+"Why?"
+
+"Because you'll have to come home sometimes and tell people nobody's coming."
+
+"I've had to do that."
+
+"I know."
+
+"Then why'd you say it like that?"
+
+"Left," Kushina said.
+
+They both moved.
+
+"The *picture*."
+
+She came down off the table. Minato took the hammer from her and put it away in the kitchen drawer. He'd been home for a little under an hour and he still had his outdoor sandals on.
+
+"Half the people coming here in a fortnight will want you to get the other half to do something they've already refused to do," he said. "They'll keep you at it for days."
+
+"Good," said Naruto. "Get them all in a room and make them figure it out."
+
+"That's what I'm afraid you'll say when it's you in the room."
+
+Naruto put his bowl down.
+
+"Do you think I'm stupid?"
+
+"No."
+
+"Then what's the matter with you?"
+
+Minato looked toward Kushina. She was very busy picking plaster out of the butter.
+
+"I used to get a day off every ten days," he said at last. "I spent most of them asleep. You'd be out on the road for weeks at a time. And when you came home you'd still have four other people who could send for you."
+
+"So?"
+
+"So I just got you back."
+
+The people in the flat above had started moving their furniture about again. Every evening about this time they seemed to decide they liked it better the other way.
+
+Naruto reached for his bowl. The soup had gone quite cold.
+
+"How come you get to go to work?" he asked.
+
+His father sat down.
+
+Kushina gave up on the butter.
+
+"I'd like the two of you to remember," she said, "that I was going to spend tomorrow at the barrier office teaching a lot of boys with very good marks how to find a hole in a fence. If either of you is planning to object, this would be a good time."
+
+Neither of them was.
+
+"Lovely. Who's cooking tomorrow?"
+
+"I am," said Minato.
+
+"Then you might want to take your shoes off."
+
+***
+
+On Saturday Naruto went looking for Sasuke with two hot meat buns and found six newly hung doors along the canal. The carpenter told him Sasuke had gone out early. He didn't say where.
+
+Naruto ate both buns on the way to the music room.
+
+There was a class in it, doing something dreadful with the flutes.
+
+He found the five of them in the yard. The man from Cloud was eating a pear.
+
+"I've got an answer for you," Naruto said.
+
+"Which question?"
+
+"The one about how you know who's asking."
+
+The man from Cloud took another bite.
+
+"If it's Dad's idea, I tell you it's his before you even hear it. If it's mine, I tell you that. If I say it's all five and one of you didn't agree, you get rid of me."
+
+"Easy enough here. Who's going to catch you out on the road?"
+
+"Give the other guy a way to tell you what I said. Okiku had to come all the way up here with a baby because the directions she sewed onto her own curtain wound up in the pay office."
+
+The Cloud officer finished his pear all the way down to the stalk.
+
+"She's coming up on Sunday night to settle the tow bill. Would you be willing to come in on Monday and hear what she has to say about you?"
+
+"Can I bring somebody?"
+
+"Who?"
+
+Naruto thought about it. "Never mind."
+
+***
+
+On Sunday morning Naruto took the long way round to Hinata's house. It added twenty minutes to the walk and kept him well clear of the academy, where there was always a chance somebody would see him and think of something for him to do.
 
 He was early anyway.
 
@@ -36,9 +274,7 @@ They watched a small dog trying to get through the curtain into the baths. Every
 
 "Do you want them to?"
 
-He'd been going to tell her about the bills. The Mist woman had sent letters to the towns along the river asking what they thought of the six people the villages had put forward. Nobody had answered. It turned out three of them had, and one had sent a pie. The pay office had eaten it.
-
-Instead he said, "I'm scared I'll like it."
+"I'm scared I'll like it."
 
 "Why?"
 
@@ -58,252 +294,64 @@ Hinata licked the sugar off her thumb.
 
 The little dog had gone round the back of the baths. From the sound of it he'd found a way in.
 
-"You know what I liked about the other night?" she said.
+"Where were you that day?" Hinata asked.
 
-"What?"
+"What day?"
 
-"When I said I'd go and ask Cloud, you came with me."
+"When we took the screens down."
 
-"Well, yeah. It was raining."
+He had to think. "I was at home."
 
-"You used to tell me to wait somewhere safe."
+"Was somebody ill?"
 
-He turned toward her. She was shaking the last of the sugar out of the paper into her palm.
+"No. Mum was sorting through a box of my old things. She wanted to know how old I was in the pictures and there were hardly any. We went to Iruka-sensei's to see if he had any from school."
 
-"Did I do that a lot?"
+"Did he?"
 
-"Quite a lot."
+"A whole book. There's one of me hanging by the seat of my pants off that big fence at the back. I had no idea anybody even saw me do that."
 
-"Sorry."
+"I took that one."
 
-"You can buy me another one."
+"You did?"
+
+"He gave us the camera for the afternoon. We were supposed to take pictures of birds."
+
+He put his head back against the wall. "I would've liked to have been there with you too."
+
+"I know. That's what he said."
+
+"He told you?"
+
+"He was very pleased about the book. We talked about it for an hour." She turned the paper bag over on her knee. "I went home thinking I'd spent an hour with you. You went home and had the whole afternoon with your mother and then, all at once, you remembered me."
+
+He could remember the precise instant. He'd been washing rice. The sting in his backside had made him drop the bowl.
+
+"I thought you'd get both," he said.
+
+"I only ever get one."
+
+The woman at the window reached out with a wet rag and wiped yesterday's prices off the board.
+
+"Next time I'll come and tell you I can't come."
+
+"You can send a clone to tell me that."
+
+He looked at her. She'd managed to keep a perfectly straight face.
+
+"You're getting as bad as Neji."
+
+"He's coming to help me set the new depth posts on Tuesday. I can tell him you said so."
+
+"Where?"
+
+"South channel. We've got the whole summer to chart it. I'm going to find out where all that cedar went."
+
+He'd been about to offer to come along. "You want a hand?"
+
+"No, thank you. I want another one of these."
 
 He got the fish right this time.
 
-***
+They went round the back of the baths to see how the dog had got in. There was a loose board, and beyond it a little strip of garden full of old men in towels playing shogi. The dog belonged to one of them. By the time they left, Hinata had taken three games off his owner and Naruto had been persuaded to mend the fence.
 
-On Monday Okiku came into the music room to speak against him.
-
-She'd stayed upriver to settle the bill for the boats. The baby had got hold of one of the paper birds and was slowly eating its tail.
-
-"He'll wave at you," she said. "Very friendly boy. He'll wave and wave and go right on past."
-
-Naruto kept his hands in his lap.
-
-"Who would you send?" Shikaku asked.
-
-"That girl with the wet hair. She asked how we got across."
-
-"She's good," Naruto said. "You should ask her."
-
-"We did," said the Cloud officer. "She's got a place on a survey team. She wants to keep it."
-
-Okiku looked disappointed.
-
-"Well," she said. "I'd take him over that fellow from Mist."
-
-"Everybody would," said the woman from Mist.
-
-The baby got the tail off. A little scramble followed. When Okiku had fished the paper out of his mouth she picked up her things to go.
-
-"Wait," Naruto said.
-
-She waited.
-
-"I saw you. That first time. I thought you were having a party."
-
-"I know. You told me."
-
-"I should've come across and asked. I'm sorry."
-
-She adjusted the baby's weight on her hip.
-
-"I'd have liked to hear that on the landing."
-
-"Yeah," he said. "I know."
-
-He opened the door for her. She went through it. He stood there a little longer, listening to her making small clucking sounds to the baby as she went down the stairs.
-
-"Well?" he said when he turned round.
-
-The Cloud officer was looking out the window.
-
-"She'd have let you off a lot easier if you'd told her how you got the ferryman's girls out," he said.
-
-"She was there."
-
-"Yes. I suppose she was."
-
-He came away from the window. "I want the first complaint about him brought straight to us. Any one of us. Whoever's nearest. The stations can carry it with the medical mail."
-
-"Agreed," said Shikaku.
-
-"And he comes back here to answer it."
-
-Naruto looked at him. "Is that a yes?"
-
-"That's a yes."
-
-Sand had wanted him from the beginning. Stone wanted somebody who'd come back with the bad news. Mist wanted the man who'd noticed whose name she'd put against the delay. Shikaku made him wait while he peeled a damp paper wing off his notes.
-
-"Your father asked me to give you a day to think it over," he said.
-
-"I've had one."
-
-"That's what I told him."
-
-He stood up. Even standing, he had to lean over to get his knees out from under the little desk.
-
-"Naruto Uzumaki. Will you serve as joint envoy for the five villages?"
-
-Naruto had meant to ask them how much it paid. He'd promised his mother he would. There'd been a whole conversation about boots.
-
-"What happens when somebody says no?" he asked instead.
-
-"Then it's no," said the Mist woman. "You can ask what it would take to change their mind. You can bring us terms. If you promise them so much as a wheelbarrow on my behalf without asking me first, I'll have you pushing it all the way to the coast."
-
-"And I can go and ask the people on the other bank?"
-
-"If they'll have you," said the Cloud officer.
-
-"Then yes," Naruto said. "I'll do it."
-
-His voice came out quite ordinarily. He'd thought it might sound different.
-
-His first trip as envoy took him downstairs to the academy gate. Okiku was still there, changing the baby on the low wall.
-
-"How do you want us to get word to you?" he asked her.
-
-She looked up. "About what?"
-
-"The next load. You're one short. Stone's paying for a new one."
-
-"Send it to the inn. I'll be home by Thursday."
-
-He started to go.
-
-"The message, boy! Send the message to the inn. Put the pipe on the Fire side and tell that man I'll pay him to watch it."
-
-Naruto fished out his pencil.
-
-"Better yet," she said, "you watch it. I'll feed you."
-
-On Thursday he went downriver with the replacement. That night he ate two bowls of stew on the steps with the man in the quilted coat. Across the water, the ferryman's daughters had rigged a line between two posts and were beating the dust out of a curtain. Every time the stick struck, a great red bird flew up into the air.
-
-He came back up the charcoal track on Friday with a blister on each heel. His mother was still waiting for an answer about the boots.
-
-***
-
-Minato sent for him just after six on Saturday morning, five days after he'd taken the job.
-
-Naruto had been out since dawn helping the carpenter load the last of the little desks. He came in with a pencil behind his ear and a smear of varnish on his cheek. There were two guards in the corridor. One was being sick into a bucket.
-
-"Dad?"
-
-"Shut the door."
-
-His father was standing behind his desk. The window was closed. A single sheet of paper lay on the blotter with the writing face down.
-
-"Where are the others?" Minato asked.
-
-"Gaara's at the west station. The Raikage sent word last night he was over the pass. Mei's coming up from the coast with the Mist party. Last I heard from Stone they were waiting for the wind to drop at the gorge. Why?"
-
-"I want a message to each of them before they get here. Have the liaisons send someone they know personally to meet them. Come straight to me on arrival. No reception."
-
-"What's happened?"
-
-Minato looked at the paper.
-
-"Someone came into this room last night."
-
-Naruto looked at the window, then at the door.
-
-"Those two were out there?"
-
-"Yes."
-
-"Did they see him?"
-
-"No."
-
-His father was holding a little brass key. He fitted it into the lock of the top drawer and missed.
-
-Naruto had seen him like this once in the hospital, trying to get the button through the cuff of his shirt. He'd waited then until his father had got it himself.
-
-This time he went round the desk.
-
-"Who was it?"
-
-Minato let him take the key.
-
-"Madara."
-
-***
-
-For the next six days Naruto would remember that he'd been close enough to turn the page over.
-
-He'd even had his hand on the desk.
-
-"Is he coming here?"
-
-"I don't know."
-
-"Is it about the meeting?"
-
-"It will be now."
-
-"Then let me see."
-
-Minato put his hand on the page.
-
-"I'm sending copies under seal. The four Kage and the two courts get them first."
-
-"And me?"
-
-"You'll hear it when we sit down."
-
-"What am I supposed to tell people till then?"
-
-"Nothing about the letter. If word gets out that he can walk in here, by tonight every road out of the village will be packed. I want the other villages warned before that happens."
-
-"Is that what the other four said?"
-
-"No. It's what I'm saying."
-
-Naruto took the pencil out from behind his ear. He could feel the point of it digging into the ball of his thumb.
-
-"Fine. I'll tell them you asked them to come straight here. I'm telling them you wouldn't let me read it, too."
-
-Minato looked up at him.
-
-"Good," he said.
-
-"Don't do that."
-
-"Do what?"
-
-"Sound proud of me when I'm mad at you. It makes it really hard to keep going."
-
-For a moment he thought his father was going to smile. He didn't.
-
-"I wish you'd had a little longer at it," Minato said.
-
-Naruto left the key beside the inkstone. He went out to find the five liaisons, taking the sick guard by the arm on his way past.
-
-***
-
-The evening before the conference, he went upstairs to see where they were putting him.
-
-The room smelled of fresh timber. A pale seam ran across the ceiling. There was a bucket in the corner and a stack of maps on the sill, weighted down with a brick. Five chairs stood round the table.
-
-A man came in backward through the door with a sixth.
-
-"Where do you want it?"
-
-Naruto took it from him.
-
-For a minute he stood at the head of the table, looking down the length of it. He tried the chair beside his father's. From there he could see the door and most of the street below. It was a good seat.
-
-He could hear the Cloud officer asking him whose idea it was.
-
-He picked up the chair and carried it over to the wall.
+On the walk home she took his hand. He had a splinter in it. He let it stay there all the way to her gate.

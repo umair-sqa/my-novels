@@ -196,7 +196,7 @@ Naruto's thumb went along the handle of the hammer.
 
 A cart rattled by in the street. Minato let it pass.
 
-"Your mother was in the kitchen," he said. "That's all I had in my head. I saw that line at the bottom of the page, and I thought, she's in the kitchen, and she's singing. I had been alive for seven months. I didn't have one thought about what was fair." He was speaking to the hat. "I used to believe I was braver than that."
+"Your mother was in the kitchen," he said. "That's all I had in my head. I saw that line at the bottom of the page, and I thought, she's in the kitchen, and she's singing. I had been alive for nearly eight months. I didn't have one thought about what was fair." He was speaking to the hat. "I used to believe I was braver than that."
 
 He seemed to have finished. His shoulders had come down, and he sat there like a man who'd put a load on the ground and was not certain he would be allowed to leave it.
 

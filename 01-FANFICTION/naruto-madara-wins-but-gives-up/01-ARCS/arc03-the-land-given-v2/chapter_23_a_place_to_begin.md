@@ -224,6 +224,12 @@ Sasuke's hand slid down the frame.
 
 "Which way?"
 
+"Away from a fight. Off the slope if it's coming down. Across the river if they can."
+
+"And if he puts it on the moon again?"
+
+"Then we warn everybody," Naruto said. "Same sky on both banks."
+
 Naruto looked past him, through the little window. A cart was coming up the road with a load of straw. The man leading the ox had stepped into the ditch to let a woman with a basket squeeze by.
 
 "All right," he said. "You don't want anybody coming up that road."
@@ -255,6 +261,8 @@ The cart rattled past. Sasuke waited for him to go.
 Sasuke looked at him then. "I was wondering when you'd get to that."
 
 "You think I'm gonna stand on the bank and let him kill you?"
+
+"I could send a clone," he added, and remembered the sound of the arrows hitting the boat. "Hell. They'd see me coming either way."
 
 "I think I just told you where the children will be."
 
@@ -324,7 +332,7 @@ He stuck it up to show him. It had been bandaged by somebody who knew how, with 
 
 "I'm *going* to! I want to do it right. I've been working on it."
 
-"For seven months."
+"Since the hospital."
 
 "It's got to be good!" said Naruto, and he dived back into the pack.
 

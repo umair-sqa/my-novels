@@ -44,7 +44,7 @@ This preserves Naruto's childhood and makes Minato's return costly. Obito's role
 
 Naruto is appointed as a joint envoy of the five villages. His role is to maintain communication, negotiate cooperation, and represent shared commitments. He is not a sixth Kage, a world ruler, or an unquestioned moral authority.
 
-The appointment's exact legal instrument, scope, term, accountability, funding, and power to bind signatories must be settled before a plot relies on those powers. In The Sixth Chair the five liaisons choose Naruto under authority delegated by the Kage. He accepts eleven days before the Arc 3 conference.
+In The Sixth Chair the five liaisons unanimously choose Naruto under authority delegated by the Kage. He accepts eleven days before the Arc 3 conference. All five can reach him directly. He identifies the source of requests, reports refusals and answers complaints brought to any liaison. He cannot bind a village, order troops, cross a closed border, promise Sasuke's help or trade a beast's whereabouts. Term, funding and formal removal procedures remain open.
 
 ## 8. Sasuke's treaty territory and Clause Six
 

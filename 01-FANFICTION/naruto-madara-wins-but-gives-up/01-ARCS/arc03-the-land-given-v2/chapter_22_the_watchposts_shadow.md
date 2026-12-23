@@ -44,6 +44,10 @@ It was a little while before Minato spoke. He did it quietly, as you'd put a foo
 
 "We watch," he said. "From outside the line. Two or three at a time, in plain clothes, on the far side of the river and on the Fire road. They don't cross. If he comes off the ridge, they don't try to stop him. They ring a bell and they get people out of the way."
 
+"Even a clone of mine coming over that line?" Naruto asked.
+
+"Ask the ferryman," said the Raikage. "How many arrows did they put in his boat?"
+
 "You could get them out," said the Raikage. "You! I've chased you. I never got a hand on you. You could have that whole valley empty before he'd finished standing up."
 
 "If they asked me in, I could bring out two at a time." Minato had plainly done this sum before. "I might manage it ten times. Then I'd fall over."

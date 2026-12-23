@@ -1,60 +1,90 @@
 # Chapter 3: The Empty Trip
 
-The Cloud officer had been asleep. His wife had made him put his uniform on over his nightshirt to answer the door, and when he found out what they wanted he made them wait outside while he went back and had words with her about it.
+By the time they came back with the soundings, the officer's wife had taken over the argument. She had a boot on the map to keep it from blowing away.
 
-"She's from the fork," he said when he came back. "You can come in."
+"How much do you draw with the pipe aboard?"
 
-There was a map pinned to the wall over the stove. His wife had already put the kettle on.
+The yard keeper showed her on his pole.
 
-"Here," said the officer. "Old lime sheds. Sixty-three people and whatever they've got left in the world. We promised them those boats for the morning."
+"Take the long channel," Hinata said.
 
-Hinata put her finger on the bend above the sheds.
+"That's another two miles."
 
-"That's an hour below the ferry."
+"The short one's gone."
 
-"About that."
+The woman took the soundings. "I took a load of cedar through there myself in March."
 
-"So you're going right past her."
+"Yes. We found quite a lot of it."
 
-"At speed, I hope."
-
-"Empty?"
-
-He gave her a fairly long look.
-
-"Is there some reason," he said, "why everybody in the Leaf has taken to asking me for the same two boats in the middle of the night?"
-
-"It's barely supper," Naruto said.
-
-"I've got to be on the water at two."
-
-His wife came up beside him and slipped a pair of spectacles onto his nose.
-
-"Look at the girl, dear. She's dripping on the floor. Give her a stool."
-
-He gave Hinata the stool. Naruto got the map.
+The woman laughed. "Well, I know where to send my husband for firewood."
 
 The officer had come down the river in the autumn, when the families in the sheds had been living under sailcloth and the children were all sick. He'd given up his winter leave to get them under a roof. On the first fine day in spring the lime burners had come back.
 
 "They're lighting the kilns tomorrow. They gave us a week. I've spent six days of it getting permission to put my people on Fire boats. Now the Fourth wants them for a run to Rivers."
 
-"The Fourth wants the pipe off them," said Naruto. "So do we. What if you get there at two and we hand you two empty boats at the fork?"
+Hinata counted on her fingers.
 
-"At two?"
+"If we leave by supper we can be at the fork by midnight. The ferry can have them empty by two. Can you still get the families out?"
 
-"Yeah."
+"At two I can. At three I'll be loading them in the smoke."
 
-"In the morning."
+"Then we'll do it by two," said Naruto.
 
-"I know when two is!"
+"Who's taking them down in the dark?"
 
-"Then who's taking them down in the dark?"
+His wife took her foot off the map.
 
-There was a small sound from the stove. His wife was pouring the tea.
-
-"I'm afraid," she said, "that'll be me."
+"You'll have to get your own supper, dear."
 
 ***
+
+A Stone runner caught them on the way to the timber yard. The watch wanted men at both ends of the island and all traffic stopped until daylight.
+
+"What for?" Naruto asked.
+
+"There's a hollow under the bank. If it went in there we've got it."
+
+"Got what?"
+
+"Well, that's what we'd like to find out. They said you might know."
+
+Naruto waited. Inside him there was an elaborate settling of paws, followed by a snore.
+
+"Suppose it comes out," Hinata said. "Which way do you want it to go?"
+
+The runner looked downriver at the lights coming on in the houses.
+
+"I'll have to ask."
+
+"If it's one of the beasts, leave it a way out," Naruto said. "Granny and the others settled that back at camp."
+
+"The Eight-Tails is back in Cloud."
+
+"Yeah. Ask Bee how he got him to come back."
+
+"How?"
+
+"He didn't. Gyūki wanted to."
+
+He got the man to take word to the inn about the bell. When the runner had gone, Sasuke came out from under the eaves with the boy from the sheds. The boy had been crying. He had a piece of bread in each hand.
+
+"His mother's taking the little ones up the track," Sasuke said. "How long till your boats get there?"
+
+"Three in the morning. You coming?"
+
+"I'm going down with him."
+
+"Want me to send a couple of me ahead?"
+
+"No. They asked for us because they're afraid of what they'll see coming out of the woods."
+
+Naruto looked at the boy again. He was carefully picking gravel out of the butter.
+
+"Right. I'll see you at the sheds."
+
+"You're supposed to be getting off at the fork," said Hinata.
+
+"Oh. Right."
 
 By the time Naruto got back to the landing his father had found a timber raft, three punts and a racing shell.
 
@@ -64,7 +94,7 @@ By the time Naruto got back to the landing his father had found a timber raft, t
 
 "Can't you just jump it down there? You know." Naruto snapped his fingers. "Zip."
 
-"I've never been to the fork. There's nothing down there for me to aim at."
+"I can jump to my desk again. I've never been to the fork. There's nothing down there for me to aim at."
 
 "So give me one of your knives! I'll run down and stick it in the steps."
 
@@ -78,7 +108,7 @@ Naruto listened.
 
 "He says you're welcome," he said. "He didn't say it like that."
 
-The officer's wife had beaten them down to the boats. She'd spent fourteen years steering timber through the fork before she'd married, and her husband, it turned out, had never been much good on water. She was walking the length of the first flatboat, trying the lashings with her bare foot. Her husband was at the pay shed with the ferryman. Hinata had gone to get dry clothes and tell the night watch where they were going.
+The officer's wife was waiting for them. She'd spent fourteen years steering timber through the fork before she'd married, and her husband, it turned out, had never been much good on water. She was walking the length of the first flatboat, trying the lashings with her bare foot. Her husband was at the pay shed with the ferryman. Hinata had gone to tell the night watch where they were going.
 
 Minato heard the plan through. Then he took Naruto by the elbow and moved him out of earshot.
 
@@ -104,13 +134,15 @@ Minato looked down the line of boats. In the last of the light the rain had turn
 
 They took it in tow.
 
-The Cloud officer came along to take delivery at the fork. His crews would meet him there by the charcoal track.
+The Cloud officer came along to take delivery at the fork. His two guards and the relief boatmen would meet him there by the charcoal track.
 
 There was a long, ugly quarter of an hour at the first bend when the raft tried to overtake them. The woman at the stern called Naruto several things he was going to have to ask Bee about. After that he kept a clone on each corner of the raft with a pole and his own two feet exactly where she told him to put them.
 
 They passed the first pier. There was a fresh white scrape along the side of it.
 
-Hinata, dry at last in her spare jacket, had a fit of coughing.
+Hinata had a fit of coughing.
+
+***
 
 At the fork the red bird on the inn was lit up by a row of oil lamps. There were people on the steps on the Fire side too. The man who'd turned them away was there in a quilted coat with a lantern and a very long stick.
 
@@ -118,27 +150,77 @@ At the fork the red bird on the inn was lit up by a row of oil lamps. There were
 
 "I know!" Naruto called back. "We're keeping it!"
 
-The ferry came alongside. Six lengths went across. Six more came out of the straw. The ferryman's girls had done this before. They got the first load ashore and were halfway back before Naruto had worked out how to get the knots undone on the next.
+They tied up beside the little ferry. The ferryman's daughters had it ready for him, the cradle wedged across the middle. He stepped down into it and took the tiller. Okiku stood in the bow with the baby asleep against her shoulder. On the roof of the inn a man came out onto the tiles and bent over the bell.
+
+Nothing happened.
+
+"He's looking up the road," Hinata said.
+
+"I'll go ask what's wrong."
+
+Naruto sent a clone skimming out across the black water. He was still watching the man on the roof when an arrow struck the river at the clone's feet.
+
+Three more stuck in the side of the ferry.
+
+He called the clone back so fast he got a mouthful of the river taste.
+
+"Are you out of your mind?" Okiku had him by the collar. "What did we agree?"
+
+"That I'd ask! I was going to ask!"
+
+"Well, they answered."
+
+All along the bank the lamps went out.
+
+The ferryman spat over the side. He took his daughters and Okiku and the sleeping baby across alone. He wouldn't take so much as a stick of pipe till he'd spoken to the bowmen.
+
+They waited twenty-eight minutes. Naruto knew because the man from Cloud had lent him his watch.
+
+When the lamps came back on Naruto could see the man up on the roof with a smaller figure beside him, hanging hard on the bell rope with both hands.
+
+It rang twice.
+
+"Well?" he called to the ferryman as he came in. "Can I come over and help?"
+
+"They'll take the girl. You stay where they can count you."
+
+Naruto let the four clones on the raft go. Across the water a lamp went up in the loft.
+
+The ferryman's girls took up the slack on the ferry rope. Hinata went aboard. Six lengths went across. Six more came out of the straw. The ferryman's girls had done this before. They got the first load ashore and were halfway back before Naruto had worked out how to get the knots undone on the next.
 
 The rain had stopped. Somebody at the inn had got the wash boiler out again. This time they were cooking in it.
 
-At half past one the ferry rope broke.
+At half past one, as the girls pushed off from the Fire steps with another load, the ferry rope broke.
 
 It went with a sound like a whip. The loose end struck a girl across the back of the knees and took her feet out from under her. Hinata caught her by the belt. The ferry swung out broadside to the current and the far end went under.
+
+One of the girls was still in Hinata's arms. The other had gone over the low side, right where the pipe would fall.
+
+The ferryman had an axe in his hand. He brought it down on the line that held the cradle.
+
+"Let her spill!"
+
+"But the girl underneath!" Naruto shouted.
+
+"She's clear of it," said Hinata. The veins stood out at her temples. "Lift this end. Leave the other down!"
 
 Naruto hit the water running. He got a shoulder under the gunwale with half a dozen of himself and they lifted together. One of the lengths of pipe rolled out of the cradle. It struck a clone on the way down and went straight through the place where he'd been.
 
 For one awful second, with the memory of the blow fresh in his own ribs, Naruto couldn't find the other girl.
 
-Then a small wet head came up between the slats of the raft.
+He vaulted onto the raft to look between the hulls.
+
+A small wet head came up in a gap between the logs of the raft.
 
 "Get your foot off my hair!"
 
 He did.
 
-By the time they got her out, both boats were hard against the steps. There were still eleven lengths aboard.
+By the time they got her out, both boats were hard against the steps. The ferryman made the younger one count his fingers, then swear at him, then count them again. Only then would he let her sit up.
 
-"Time," said the Cloud officer.
+They got the remaining five out of the cradle and back on the flatboats. With the last bundle that made eleven lengths still to go. It was a quarter to two.
+
+"Time to start shifting those," said the Cloud officer.
 
 Naruto looked across the river. Okiku stood at the inn with the child in her arms. There were men running down from the houses with coils of rope.
 
@@ -152,9 +234,11 @@ He caught sight of Hinata. She was kneeling on the boards beside the girl who'd 
 
 Naruto swallowed the rest of it.
 
-"Put what's left on the raft. Cut it loose from the boats. I'll stay with it."
+"Put what's left on the raft. Tie it to the steps. I'll stay with it."
 
-The officer was already untying the first line.
+Hinata called for the spare bedding from the dry locker. They rolled it out along the raft to keep the pipe from sliding, and when the last length came down the girl beside her let go long enough to point out where they'd missed a wedge.
+
+The officer was already untying the first line. His guards had come down the track with news that Sasuke had met the families on the road and got them back under cover. The boatmen pushed off with two minutes to spare.
 
 "And tell those people I'm sorry," Naruto said.
 
@@ -168,7 +252,9 @@ He threw Naruto the line.
 
 ***
 
-At dawn the man in the quilted coat brought down two bowls of soup and a long-handled rake. He and Naruto spent most of the morning fishing for the lost pipe. It was the man who found it, a little way down in the reeds. He put a thumb through the crack in its side.
+A runner left for Konoha with a piece of the broken rope so the yard keeper could match the weight.
+
+At dawn the man in the quilted coat brought down two bowls of soup and a long-handled rake. He and Naruto spent most of the morning fishing for the lost pipe. It was the man in the coat who found it, a little way down in the reeds. He put a thumb through the crack in its side.
 
 "Stone'll want paying for that."
 
@@ -190,11 +276,27 @@ After a while he put his head in his hands.
 
 ***
 
-Minato arrived in the afternoon, muddy to the knees, with the replacement rope over his shoulder. By then the last eleven lengths were across. Okiku had hired two fishing boats and had the raft towed over between them. The first thing he did was find the two girls. The second was to go down to the bank, where the families from the sheds were coming ashore on their way to the new houses upriver.
+Minato arrived on foot in the afternoon, muddy to the knees, with the replacement rope over his shoulder. By then the last eleven lengths were across. Okiku had hired two fishing boats and had the raft towed over between them. She came back with the bill.
+
+"Who do I see about this?"
+
+"I'll pay," said Naruto.
+
+"I want the man who said the river was open. My sister saw you come out over the water and went to fetch her boys. They were up in the loft with their bows. Look what the little fools did to the boat."
+
+She ran her finger round one of the holes.
+
+"She thought the other one was coming right behind you."
+
+"He was down at the sheds."
+
+"Yes," she said. "We heard that this morning."
+
+A cheer went up from the steps. The flatboats were coming in on their way to the new houses upriver. A small boy stood in the bow with his arm round Sasuke's leg, eating a piece of bread.
 
 There were sixty-three of them. Naruto counted.
 
-At the very end a little old man in a straw rain cape came off backward, hauling a sewing machine. The Cloud officer had the other end. He was still wearing his nightshirt under his coat.
+At the very end a little old man in a straw rain cape came off backward, hauling a sewing machine. The Cloud officer had the other end. He'd lost a shoe.
 
 "How'd it go?" Naruto asked.
 
@@ -214,4 +316,8 @@ He turned round. "I hate you!"
 
 "Why?"
 
-"Because I'm going to have to explain to four other people how close we came to leaving sixty-three of ours standing outside a lime kiln. And if I tell them the Fourth Hokage's son nearly talked me into it, I want you there to hear me."
+"Because I'm going to have to explain to four other people why the message that went out from the fork last night says the Leaf almost put both of you across that river."
+
+"But we didn't!"
+
+"I know," said the officer. "I was on the boat. Look round. How many of the people who saw you coming can say that?"

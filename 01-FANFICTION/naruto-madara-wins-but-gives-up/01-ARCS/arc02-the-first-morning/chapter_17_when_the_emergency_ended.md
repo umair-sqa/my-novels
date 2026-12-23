@@ -1,6 +1,8 @@
 # Chapter 17 — When the Emergency Ended
 
-Six months passed before Konoha stopped calling every day a recovery operation.
+Six months after the war ended, Konoha stopped calling every day a recovery operation.
+
+The night watches stayed. Nobody knew where Madara had gone, and on mornings when the north road needed an escort, the men who took the carts out had often been awake since dusk.
 
 The village was still damaged. Two streets remained closed. The academy had not returned to its old building. Some families lived in temporary housing, and the memorial lists still carried names that had not been matched to bodies.
 
