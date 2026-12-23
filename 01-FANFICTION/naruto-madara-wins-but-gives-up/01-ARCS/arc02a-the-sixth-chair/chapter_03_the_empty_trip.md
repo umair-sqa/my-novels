@@ -62,6 +62,22 @@ By the time Naruto got back to the landing his father had found a timber raft, t
 
 "I was getting desperate."
 
+"Can't you just jump it down there? You know." Naruto snapped his fingers. "Zip."
+
+"I've never been to the fork. There's nothing down there for me to aim at."
+
+"So give me one of your knives! I'll run down and stick it in the steps."
+
+"Then I could bring you one length at a time." Minato considered the boats. "I think I'd manage four. After that you'd have a Hokage asleep on the quay, and the rest of the pipe would still be up here."
+
+"You moved the whole army! I was there!"
+
+"I had half of Kurama then. He did the lifting." His father's eyes went to the front of Naruto's jacket and stayed there a moment. "Would you thank him for me? I don't think I ever did."
+
+Naruto listened.
+
+"He says you're welcome," he said. "He didn't say it like that."
+
 The officer's wife had beaten them down to the boats. She'd spent fourteen years steering timber through the fork before she'd married, and her husband, it turned out, had never been much good on water. She was walking the length of the first flatboat, trying the lashings with her bare foot. Her husband was at the pay shed with the ferryman. Hinata had gone to get dry clothes and tell the night watch where they were going.
 
 Minato heard the plan through. Then he took Naruto by the elbow and moved him out of earshot.
@@ -174,7 +190,7 @@ After a while he put his head in his hands.
 
 ***
 
-Minato arrived in the afternoon with the replacement rope. By then the last eleven lengths were across. Okiku had hired two fishing boats and had the raft towed over between them. The first thing he did was find the two girls. The second was to go down to the bank, where the families from the sheds were coming ashore on their way to the new houses upriver.
+Minato arrived in the afternoon, muddy to the knees, with the replacement rope over his shoulder. By then the last eleven lengths were across. Okiku had hired two fishing boats and had the raft towed over between them. The first thing he did was find the two girls. The second was to go down to the bank, where the families from the sheds were coming ashore on their way to the new houses upriver.
 
 There were sixty-three of them. Naruto counted.
 

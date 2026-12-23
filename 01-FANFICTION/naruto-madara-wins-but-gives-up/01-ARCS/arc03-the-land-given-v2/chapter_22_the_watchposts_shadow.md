@@ -44,6 +44,24 @@ It was a little while before Minato spoke. He did it quietly, as you'd put a foo
 
 "We watch," he said. "From outside the line. Two or three at a time, in plain clothes, on the far side of the river and on the Fire road. They don't cross. If he comes off the ridge, they don't try to stop him. They ring a bell and they get people out of the way."
 
+"You could get them out," said the Raikage. "You! I've chased you. I never got a hand on you. You could have that whole valley empty before he'd finished standing up."
+
+"If they asked me in, I could bring out two at a time." Minato had plainly done this sum before. "I might manage it ten times. Then I'd fall over."
+
+"You shifted an army in the war!"
+
+"I had half of the Nine-Tails to do it with. Naruto has him now."
+
+"So take some!" Naruto had sat up. "I'll give you as much as you want!"
+
+"I was dead at the time," said Minato. "It didn't matter what it did to me. I don't think that I could hold a tenth of it now."
+
+Naruto shut his mouth.
+
+"Twenty, then," the Raikage said. "Twenty's better than none."
+
+"Yes. I'd go." Minato moved his cup a little to the left. "There are over four hundred. I've tried to write down which twenty. I got as far as the first name."
+
 "And everybody sees the same reports," said Gaara. "If one of us sees something and sits on it, the rest of us have grounds to be angry."
 
 "Who carries 'em?" asked the Raikage.

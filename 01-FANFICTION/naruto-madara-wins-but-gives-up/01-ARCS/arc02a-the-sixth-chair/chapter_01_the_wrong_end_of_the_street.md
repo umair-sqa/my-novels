@@ -30,7 +30,7 @@ It was a good picture of three people looking in different directions. The fourt
 
 The next morning Sasuke went to see about the drain.
 
-He told himself he needed a plane. The carpenter in the western block had promised him the loan of one as soon as the school desks were done. There were six unfinished desks on the pavement outside the shop and he went straight past them.
+He told himself he was going to borrow a hand plane. Half the doors in the Uchiha district were sticking, and the carpenter in the western block had promised him the loan of one as soon as the school desks were done. There were six unfinished desks on the pavement outside the shop and he went straight past them.
 
 A crowd had gathered at the far end of the street. Two men were waist deep in a hole, passing up lengths of pipe. The shopkeeper from yesterday was standing over them in a fury.
 

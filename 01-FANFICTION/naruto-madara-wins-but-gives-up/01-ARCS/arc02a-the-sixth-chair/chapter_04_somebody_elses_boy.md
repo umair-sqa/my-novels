@@ -1,6 +1,6 @@
 # Chapter 4: Somebody Else's Boy
 
-They'd made the trip home on foot, cutting across the long loop of the river by the charcoal burners' track. Naruto had slept through supper and most of breakfast. He was still picking pine needles out of his hair when the questions began.
+They'd made the trip home on foot, cutting across the long loop of the river by the charcoal burners' track. Minato could have been back at his desk before they'd finished saying goodbye. He'd walked the whole way with them and got a stone in his sandal. Naruto had slept through supper and most of breakfast. He was still picking pine needles out of his hair when the questions began.
 
 The man from Stone wanted to know who'd broken his pipe.
 
