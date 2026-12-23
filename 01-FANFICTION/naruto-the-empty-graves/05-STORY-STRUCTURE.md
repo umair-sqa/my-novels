@@ -13,7 +13,7 @@ Arc titles are working titles.
 | 7. Too Late | He goes for the Rinnegan. Konan is dead and Obito is gone with the eyes |
 | 8. The War | See below |
 | 9. Withdrawal | He settles accounts with Tsunade and leaves Konoha |
-| 10. The Small Nation | He settles an island away from the central continent, builds, heals Itachi as his prisoner and modifies the Zetsu |
+| 10. The Small Nation | He settles an island away from the central continent, builds, heals Itachi as his prisoner and modifies the Zetsu. Orochimaru receives a modified body with the Sharingan |
 | 11. The Return | 970 Uchiha live again, on the island |
 | 12. The Council's Demand | The clan goes around Sasuke to demand Danzo, who escapes Konoha |
 | 13. The Ember | Itachi is judged: forgiven, under permanent house arrest |

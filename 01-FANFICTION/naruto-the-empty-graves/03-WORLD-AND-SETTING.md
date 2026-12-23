@@ -29,7 +29,8 @@ A six-tomoe Rinnegan in **both** eyes, called the Rinne Sharingan in this novel.
 | Captured (AUTHOR) | 2,000 |
 | Two for each of 970 Uchiha | 1,940 |
 | Given to Orochimaru for the four Hokage | 4 |
-| Left for tests | 56 |
+| Orochimaru's new body | 1 |
+| Left for tests | 55 |
 
 ## The clan (AUTHOR)
 

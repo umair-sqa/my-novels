@@ -4,7 +4,7 @@
 |---|---|
 | **Sasuke** | Researcher and later ruler. Hides his real goal behind the mask of revenge. PROPOSED false belief: "If I can bring them back, I never really lost them." |
 | **Itachi** | Defeated, sealed, healed as a prisoner, then judged. Nudged by Danzo, but sparing Sasuke was his own act |
-| **Orochimaru** | Teacher, then absorbed, then brought back in the war. Asks the question that leads to the Hokage |
+| **Orochimaru** | Teacher, then absorbed, then brought back in the war. Asks the question that leads to the Hokage. Later receives a modified body with the Sharingan |
 | **Kabuto** | Summons Shisui in the war and loses control of him |
 | **Shisui** | Frees himself through his own eye and ends Edo Tensei. Revived later |
 | **Mikoto** | Revived for one night (PROPOSED), then returned with the clan |
