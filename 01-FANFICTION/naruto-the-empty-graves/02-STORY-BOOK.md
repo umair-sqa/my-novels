@@ -36,6 +36,7 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 30. The summit reaches Sasuke as a short report in Arc 7. Danzo was caught there using Shisui's eye, as in canon. He goes into hiding straight after, has no role in the war, and is not declared rogue until later.
 31. While Danzo lives, the Root seal stops his people from speaking about him. Someone breaks it.
 32. The revived Shisui already has newly grown eyes, so he does not need the stolen one back.
+33. After the revival, Sasuke knows Kaguya came from another world. He wants to find a world with no other intelligent life and move the Uchiha there, free from a thousand years of war, hatred and history. It is a new start.
 
 ## PROPOSED additions (awaiting approval)
 

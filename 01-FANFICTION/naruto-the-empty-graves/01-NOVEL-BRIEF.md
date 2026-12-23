@@ -21,5 +21,5 @@ The question itself is AUTHOR. Using it as the spine of the whole book is PROPOS
 ## End of the revival story
 
 - The clan returns, Itachi is sentenced to permanent house arrest, Shisui then proves Danzo's part in the massacre, and the sentence still stands. (AUTHOR)
-- The story continues after this. Umair has plans beyond the revival, not yet recorded here. (AUTHOR)
+- The story continues after this: Sasuke looks for another world for the Uchiha. See `05-STORY-STRUCTURE.md`. (AUTHOR)
 - An Otsutsuki enemy is one possibility he has mentioned. (AUTHOR, open)

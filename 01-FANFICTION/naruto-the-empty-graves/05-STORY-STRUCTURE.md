@@ -59,3 +59,26 @@ AUTHOR: the order, the overruling, the sentence, and Shisui's evidence and inter
 7. Closing scene of the arc: Shisui destroys the eye in front of Itachi, who is still under house arrest.
 
 AUTHOR: the demand and the reveal (1), Danzo being in hiding and declared rogue only later (2, 5), and the seal being broken (4). The other details, including who breaks the seal, are PROPOSED.
+
+## After Arc 13: a new world
+
+**AUTHOR:** Kaguya proved that other worlds exist. Sasuke searches for one with no other intelligent life and moves the Uchiha there, so they are free from a thousand years of war, hatred and history.
+
+**PROPOSED links to the first 13 arcs:**
+
+- Arc 8: fighting Kaguya takes Sasuke through worlds that are not his own. He looks back at one of them. Nobody asks why.
+- Arc 10: he picks the island quickly and builds little in stone. He does not explain.
+- Arc 13: the demand ends the secrecy and nearly causes a war. The island was not far enough.
+- His Rinnegan was not needed for the revival. It is needed to open the way.
+
+**PROPOSED arcs:**
+
+| Arc | What happens |
+|---|---|
+| 14. Not Far Enough | The world knows about the clan. Sasuke tells the council what he wants, and the clan argues over leaving |
+| 15. The Search | He crosses to other worlds. Most cannot hold life |
+| 16. The Quiet World | He finds one that can. It has forests, rivers, animals and no people |
+| 17. The Crossing | Goodbyes, including Naruto. Those who choose to go cross over |
+| 18. A New Start | The clan builds a life with no enemy, and finds out how much of the old hatred it carried along |
+
+**PROPOSED question behind the new world:** why is a world this good empty? One answer is that the Otsutsuki have been there before.
