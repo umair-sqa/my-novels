@@ -30,8 +30,8 @@
     "automaticUniverseUpgrade": false
   },
   "contentState": {
-    "chaptersCreated": 3,
+    "chaptersCreated": 15,
     "chapterDraftingAuthorized": true,
-    "scope": "arc01-drafting; later arcs planning-only"
+    "scope": "arc01-draft-complete; later arcs planning-only"
   }
 }

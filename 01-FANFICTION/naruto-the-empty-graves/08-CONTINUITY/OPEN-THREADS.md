@@ -17,3 +17,5 @@ Nothing here is approved by implication.
 13. **The Reaper.** The First and Second were sealed by the Third in Part 1, and Minato and Hiruzen by their own seals. Approve that Orochimaru frees them, as in canon, before the Hokage scene.
 14. **PARKED.** **Dragon Ball crossover.** Choose the era, and confirm which fanfic this story merges into. The author's other Naruto serial already has a planned crossover (decision D-62 in `01-FANFICTION/Rewrite-Naruto-sovereign/rewrite/DECISIONS.md`). If it is that one, two different Sasukes would exist and that needs a rule. The repository has no Dragon Ball reference library yet.
 15. **The island after the clan leaves.** PROPOSED: Sasuke leaves it to Karin, Suigetsu and Jugo. Konoha's remaining payments are undecided.
+16. **Mikoto's silent word** (Chapter 8). Decide what she was saying before Arc 4 is written.
+17. **Which Chapter 3?** Claude's is active. ChatGPT's is in `11-REVISION/`.

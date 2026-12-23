@@ -40,3 +40,5 @@ These replace earlier entries where they differ.
 - The author raised no changes to the arc steps. They stay PROPOSED until he approves them by name.
 - Chapter 2 drafted. No independent review.
 - Chapter 3, The Dead Speak, drafted. Sasuke leaves the wall in pursuit of Gaara. The roof remains unexplained. Awaiting independent review.
+- Arc 1 drafted in full, Chapters 1 to 15. Chapter 1 has ChatGPT's suggested small fixes. No independent review yet.
+- ChatGPT's Chapter 3 was overwritten by mistake and restored to `11-REVISION/` as an alternate draft.
