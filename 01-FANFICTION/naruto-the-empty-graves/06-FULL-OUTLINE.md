@@ -1,6 +1,6 @@
 # Full Outline
 
-Only Arc 1 is broken into chapters. Chapter titles in bold are working titles.
+Only Arc 1 is broken into chapters. Arcs 2 to 17 are broken into steps in `05-STORY-STRUCTURE.md`. Chapter titles in bold are working titles.
 
 ## Arc 1: Two Coffins
 
@@ -94,6 +94,6 @@ The author's direction: an argument, not silence, and Sasuke's answer is foresha
 ### Smaller hints elsewhere (PROPOSED)
 
 - Arc 1, Chapter 14: he leaves his headband at the Valley of the End.
-- Arc 4: Mikoto asks, "Are we home?" He looks away.
+- Arc 4: Mikoto asks, "Are we home?" He looks away. In Arc 11 she asks again, and he says yes.
 - Arc 8, after the scene: an Allied shinobi offers him a headband. He hands it back.
 - Arc 8, after Kaguya: Naruto says, "Let's go home." Sasuke says, "You go ahead."

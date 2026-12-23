@@ -40,6 +40,7 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 34. The new world is wild and young. Intelligent life has not developed there yet, so nobody was removed and nobody owns it.
 35. Every Uchiha goes. The way back is Sasuke's Rinnegan.
 36. From the new world the story connects to the Dragon Ball world, and afterwards merges into another of the author's fanfics.
+37. The plan is completed up to the migration first. Later parts wait.
 
 ## PROPOSED additions (awaiting approval)
 

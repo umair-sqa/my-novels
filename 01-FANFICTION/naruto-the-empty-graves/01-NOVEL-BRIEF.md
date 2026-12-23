@@ -18,6 +18,10 @@ The Senju and the Uchiha stood for a thousand years. Then they built a village, 
 
 The question itself is AUTHOR. Using it as the spine of the whole book is PROPOSED.
 
+## Scope
+
+The current plan ends when the Uchiha have moved to the new world (Arc 17). Dragon Ball and anything later is parked. (AUTHOR)
+
 ## End of the revival story
 
 - The clan returns, Itachi is sentenced to permanent house arrest, Shisui then proves Danzo's part in the massacre, and the sentence still stands. (AUTHOR)

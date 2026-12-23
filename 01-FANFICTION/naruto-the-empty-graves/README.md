@@ -4,7 +4,7 @@
 - **Status:** PLANNING / ARC 1 DRAFTING
 - **Primary genre:** Naruto AU / dark research progression / clan restoration
 - **POV / tense:** Close third person, past tense, mostly Sasuke. A few scenes switch, such as the Hokage scene from Orochimaru's side
-- **Target length:** 13 arcs, about 2,000 words a chapter; Arc 1 is 15 chapters
+- **Target length:** 17 arcs to the migration, about 202 chapters of about 2,000 words; Arc 1 is 15 chapters
 - **Draft progress:** Chapter 1 drafted, unreviewed
 
 ## Premise
@@ -17,7 +17,7 @@ During the Konoha invasion, Sasuke glimpses two dead Hokage walking. He joins Or
 - [Story book: decisions and AU rules](02-STORY-BOOK.md)
 - [World and setting: revival method, eyes, clan numbers](03-WORLD-AND-SETTING.md)
 - [Characters](04-CHARACTERS.md)
-- [Story structure: the 13 arcs](05-STORY-STRUCTURE.md)
+- [Story structure: 17 arcs, step by step](05-STORY-STRUCTURE.md)
 - [Full outline: Arc 1 chapters and planned scenes](06-FULL-OUTLINE.md)
 - [Chapters](07-CHAPTERS/)
 - [Open threads](08-CONTINUITY/OPEN-THREADS.md)
