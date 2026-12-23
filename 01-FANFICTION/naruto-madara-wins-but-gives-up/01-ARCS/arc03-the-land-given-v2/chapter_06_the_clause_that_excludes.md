@@ -12,7 +12,7 @@ Naruto hopped up on the rim and sat there swinging his heels against the stone.
 
 "I know you do."
 
-Sasuke shoved the wet hair out of his face with both hands. He didn't bother to pull it down again over the left side. There was nobody here he needed to hide it from.
+Sasuke shoved the wet hair out of his face with both hands. He didn't bother to pull it down again over the right side. There was nobody here he needed to hide it from.
 
 "You didn't have to ask me that," he said.
 

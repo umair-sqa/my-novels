@@ -6,9 +6,9 @@ It had felt the thing go in. A thud, a shiver of dust, and then a great many fee
 
 "Border," it said now, to the wall. It rolled the word about. "*Border.* Little scratches on the top. They think that's old. They think that's *deep*."
 
-It had been down here for forty days, and it had cleared the length of a man for each of them.
+It had been under this hill since the winter, and it had cleared the length of a man for every day of it.
 
-The groove that it had found at the beginning had been joined by a second. The two ran side by side, a finger apart, and never touched. They went down through a crack that it had to flatten itself to pass, and along a dead stream, and under a slab.
+The groove that it had found three weeks ago had been joined by a second. The two ran side by side, a finger apart, and never touched. They went down through a crack that it had to flatten itself to pass, and along a dead stream, and under a slab.
 
 Wherever the roots of the Tree had been they'd torn the rock open like bread. It was almost funny. All those years. All that whispering in his ear, all those eyes, and the moon, and the war. And the only use that had come of any of it was this: a crack in a hill.
 

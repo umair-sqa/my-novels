@@ -34,7 +34,7 @@ He thought about it. He had a wobbly tooth, and he was pushing at it with his to
 
 "He said I walk loud," he said, very low. "He was *nice*."
 
-Sasuke's elbows were on his knees. He'd folded his hands together, and there was sap on them. He had spent the afternoon up there splitting pine. Hardly a word had been said. When he was leaving he'd been handed his own coat, and one of the buttons had been sewn back on.
+Sasuke's elbows were on his knees. He'd folded his hands together, and there was sap on them. He had spent the day splitting pine for Yae. Then he had gone up the hill with nothing, and told the old man why, and shown him where the deadfall was. When he was leaving he'd been handed his own coat, and one of the buttons had been sewn back on.
 
 "I know," he said.
 
@@ -66,52 +66,138 @@ The candle flame leaned over and straightened.
 
 "Would you?" said Tota.
 
-"Come in, now," said his gran. "Leave the man alone."
+"Up," said his gran. "Now."
 
-The door closed. The bar went on. There were small feet going up a ladder.
+There were small feet on a ladder. She stayed where she was, with one hand around the flame.
+
+"My daughter was in the next room," she said. "In that dream. I could hear her singing, and I never went in, because I thought, well, there's all day. Now I hang out my washing in the morning and I know he can see it." She didn't raise her voice. "You told my grandson to use the bottom step."
+
+"Yes."
+
+"You don't tell that child one thing about that hill again unless you've told me first."
+
+"No," said Sasuke.
+
+She shut the door. The bar went on.
 
 Sasuke sat on the step until the cold had come up through him as far as the teeth.
 
 ***
 
-There was a storehouse on the edge of the village, where the lane met the old road. It had been empty since the war. The roof was sound. He'd walked by it every day for two weeks, and he had never gone in.
+The thing that had left the ridge took eleven nights to reach the sea.
 
-It had lost its door.
+The lines went under the water and came up again on a rock, a mile out, where nothing lived but birds. There was a ring there, the twin of the other. The center was blank. It didn't touch it. It had learned about that.
 
-He stood in the gap. His breath went in ahead of him. It was one room with a dirt floor. There was a bench with three legs. There were some shelves, and a stove with no pipe, and a window that gave on to the road. From there you would be able to see anybody coming. And they'd see you.
+It sat down in the wind and drew with one black finger in the salt. Here was the ridge. Here was this. It drew the lines that ran out from each, and rubbed them away, and tried again.
 
-It was about halfway between the mill and the bottom of the ridge.
+They bent. It hadn't understood that. They leaned in toward each other, ever so slightly, like the two ends of a bow.
 
-He'd been listening to them for weeks now, all those people. None of them had asked for a country. They'd asked if the road would hold. They'd asked who to see about a fence, and if there would be a school before the snow. They wanted to know if they could go, and if they could stay. A boy had asked him one more thing, tonight, and he had sat there like a stone.
-
-You would need a table. There ought to be somewhere to keep the book, so that Hisao could stop carrying it about in his shirt. There'd have to be a lamp.
-
-He went down on one knee and felt along the frame. The old hinges were there, under the rust. He worked at one of them with his thumbnail. The screws were gone, but the wood behind was good.
-
-It wasn't home. He had shut the door on that, and it had closed with hardly a click, and he could still feel it in his hand.
-
-"Forty-three," said Sasuke.
-
-He took off his coat and hung it on the nail, and went to see if anybody would lend him a hammer.
-
-***
-
-It took eleven nights to reach the sea.
-
-The lines went under the water and came up again on a rock, a mile out, where nothing lived but birds. The thing that had been a will hauled itself up out of a crack in the stone. There was a ring there, cut into the rock, the twin of the other. The center was blank.
-
-It didn't touch it. It had learned about that.
-
-It sat down on the wet rock with the wind howling through it, and it began to draw with one black finger in the salt. Here was the ridge. Here was this. It drew the lines that ran out from each. It wasn't good at this. It rubbed them out and tried it again.
-
-They bent. That was what it hadn't understood. It had thought that they were straight. They were only *long*. If you had two of them then you could see it, just the start of it, the way they leaned in toward each other. It was a curve, and the curve was part of a circle, and that circle was so big that there were whole countries sitting inside it like crumbs on a plate.
-
-So there would be a middle.
-
-It held its finger over the place. It was trembling.
+Its finger moved out over the bare rock and hung there. It was trembling.
 
 "There," it said.
 
-The ring in the rock knocked, once.
+The ring knocked, once.
 
 And a long way off, from a place that wasn't on anybody's map, something knocked back.
+
+***
+
+There was a storehouse on the edge of Minase, where the lane met the old road. It had been empty since the war. The roof was sound. Sasuke had walked past it every day that he'd been here, and it was nearly the end of the month before he went in.
+
+It had lost its door.
+
+It was one room with a dirt floor. There was a bench with three legs, and a stove with no pipe, and a window that gave on to the road. From there you would be able to see anybody coming. And they'd see you. It was about halfway between the mill and the bottom of the ridge.
+
+He was down on one knee, feeling along the frame for the old hinges, when a shadow fell across his hands.
+
+"You're in my light," he said.
+
+"Hey," said Naruto.
+
+He had a pack on his shoulder and he didn't put it down. He stood out in the lane, scuffing at a stone.
+
+"What?" said Sasuke.
+
+"I've got to ask you something. For the five of them." Naruto's ears were pink already. "They're putting people on the river and on the Fire road. Outside. They won't cross. But they want somebody to go up and look at him. See if he's getting ready to... you know. And tell them."
+
+"And you said I'd do it."
+
+"I said I'd *ask*."
+
+Sasuke had found a hinge. He dug at the rust with his thumbnail. It came off in flakes.
+
+"There's more," said Naruto. "They asked me what I'd do if you were hiding something. Something that'd get people hurt. I said I'd tell." He swallowed. "On you. I said it in front of everybody. I wanted you to hear it from me."
+
+The thumbnail stopped.
+
+"You'd inform on me," said Sasuke.
+
+"If it was going to hurt people. Yeah."
+
+"To *them*."
+
+"To whoever could stop it!"
+
+Sasuke was on his feet. He'd come right up to the place where the door should have been, and they stood with the sill between them.
+
+"I go up there and he hands me a cup," he said. "He doesn't say anything for an hour. Then he tells me what my great-grandmother was called. You want me to write that down? You want me to sit in that room and count his firewood for the Raikage?"
+
+"No! I don't know! What if he starts? What if you see it, and you think, I can talk him out of it, I'll just give it one more day..."
+
+"I wouldn't."
+
+"You *might*. I might! I'd do it for you in a second, and that's what scares..." Naruto bit it off. He wiped his mouth with the back of his hand. "I did it for you for three years. People got hurt. I know what I'm like."
+
+Down at the mill the wheel was turning. Somebody was calling the hens.
+
+It was Sasuke who gave ground first. He turned away and put his hand flat against the bare frame.
+
+"What he says in there is mine," he said. "They don't get that. You don't either."
+
+"Okay."
+
+"What he *does*, you can have. If he so much as looks at the moon wrong. But I ring the mill bell first. These people get out before anybody writes a letter. Then I'll send to you. You take it to the Kage. That's the order."
+
+"That's half a day they won't know about."
+
+"Then they can be angry for half a day."
+
+"They won't like it. I don't like it."
+
+"I don't like *you* much at the moment," said Sasuke.
+
+It hung there. Naruto nodded a few times, rapidly, with his lips pushed together.
+
+"Ōnoki guessed," he said. "About the eye. I didn't say anything."
+
+"You didn't say anything."
+
+"I just kind of stood there."
+
+"Then you told him." Sasuke shut both of those eyes, briefly. "You're the worst liar in the world."
+
+"I know!"
+
+Neither of them had anything to add to that. The sun had come round far enough to reach the floor. It showed up all of the dust, and the stove, and the shelf where somebody might keep a book, so that Hisao could stop carrying it about in his shirt.
+
+"A kid asked me if I'd stop him," said Sasuke. "If he did it again. Even if somebody wanted it." He was picking at the frame. "I didn't have an answer. I still don't. You can put that in your report."
+
+"I'm not putting that in."
+
+"Why not?"
+
+"Because it's not something he's *doing*," said Naruto.
+
+He let the pack slide off his shoulder at last. He rummaged. He had to take out a shirt, and three packets of noodles, and there was something long at the bottom, rolled in a rag.
+
+"I did the oil," he said. "All of them. It took me two days. I hit my thumb."
+
+He held it out across the sill, handle first.
+
+There were new dents in the head of it. Sasuke turned it over. He'd have known the weight of it anywhere.
+
+They weren't done with the other thing. He could feel it sitting there between them, and it was going to go on sitting there. But the old screws were gone, and the wood behind was good, and he had a door to find.
+
+He felt along the frame again until he had the place.
+
+"Forty-three," said Sasuke.

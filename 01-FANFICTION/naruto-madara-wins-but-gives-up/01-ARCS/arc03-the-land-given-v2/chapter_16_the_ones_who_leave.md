@@ -8,7 +8,7 @@ Jinpachi had sold his house for less than it was worth, and he'd got up before d
 
 There wasn't much on the cart. A chest. Two boxes, roped. A blanket, folded on the seat. The near wheel had been mended with a strip of iron, and it had a limp.
 
-Sasuke was looking at that wheel. He'd been on his way to the mill with a plank on his shoulder.
+Sasuke was looking at that wheel. He'd been on his way to Yae's woodpile with a plank on his shoulder.
 
 "That won't get you to Kaneda," he said.
 
@@ -46,7 +46,7 @@ Sasuke's hand had tightened on the plank. There was a muscle jumping beside his 
 
 He nodded, as if he were putting it somewhere.
 
-"It's foot traffic and light carts, past the bank," he said. "Keep left where the new stones are. They've only had four days to settle. Hisao can go with you as far as the marker."
+"It's foot traffic and light carts, past the bank," he said. "Keep left where the new stones are. The top ones only went in this week. Hisao can go with you as far as the marker."
 
 "Will there be a charge?"
 

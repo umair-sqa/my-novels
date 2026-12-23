@@ -14,7 +14,17 @@ Naruto thought it looked like something you'd leave on a grave.
 
 He read the rest. Sasuke listened from the foot of the table with his arms crossed. He'd got in from the south an hour ago. He'd washed, but there was a black line under every fingernail, and his palms were a mess.
 
-Naruto tried to follow it. People kept what they owned. People could go, and take their cart; somebody had put that before everything else. Nobody got dragged into a guard. The old tax stayed with whoever had been owed it, and the lord of Rivers blew his nose loudly at that part. There'd be a small guard and no army. No village would send troops across the line unless it was asked. There was a gap where the country's name should go, and nobody had filled it.
+Naruto tried to follow it. People kept what they owned. People could go, and take their cart; somebody had put that before everything else. Nobody got dragged into a guard. The old tax stayed with whoever had been owed it, and the lord of Rivers blew his nose loudly at that part. There'd be a small guard and no army. No village would send troops across the line unless it was asked.
+
+"Asked by who?" said the Raikage.
+
+Minato checked the page. "By the territory."
+
+"That's him. What if he's flat on his back? What if it's him that's gone wrong?"
+
+Minato read the line again, to himself this time. He made a small mark beside it. Nobody had thought to put that in.
+
+There was a gap where the country's name should go, and nobody had filled it.
 
 Then it was Six. Minato read that one exactly as he'd read the others. He didn't hurry, and he didn't stop.
 

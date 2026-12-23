@@ -1,6 +1,6 @@
 # Arc 3 v2: revision notes
 
-**Status:** Revised draft, not approved. Written Dec 23, 2026 as a copy. The 20 original chapters are unchanged.
+**Status:** Revised draft, not approved. Written Dec 23, 2026 as a copy, then revised the same day after the review on PR #55. The 20 original chapters are unchanged.
 **Length:** 19 chapters.
 
 ## Order
@@ -33,16 +33,31 @@
 2. Madara's letter has seven numbered clauses. Six is the canon text. Seven is the small guard and no army.
 3. A line under Clause Six says it binds only Sasuke, not his children, residents or later keepers.
 4. Three residents (Otsune, Kinu, Gonta) hear disputes "until we find something better". How a keeper is removed stays open.
-5. Onoki works out that the second Rinnegan was Obito's. Sasuke and Naruto do not confirm it.
+5. Onoki guesses that the second Rinnegan was Obito's. Naruto's silence gives it away. How Sasuke got it is still not told.
 6. Tota, a village boy, takes Madara food. Sasuke visits Madara and does chores for him.
 7. Madara once fought the Senju on this ridge as a boy.
 8. The ridge seal is one of several pegs set in a huge ring. The prison's place is still unknown.
 9. Black Zetsu learned a name from the top line of the Uchiha tablet. Kaguya is never named in this arc.
 10. The conference is in spring, about seven months after the war. The territory has no name yet.
 
+11. **Author decision, Dec 23, 2026:** the residents cannot refuse the treaty or Sasuke, because of Madara's threat. Sasuke tells them so in Chapter 13. Twenty-six of them have their "no" recorded, and the list is bound into the treaty.
+12. Sasuke signs the residents' agreement before the treaty, and it is bound in too.
+13. Any two of the three residents may call for outside help over Sasuke's head.
+14. The border takes effect when the treaty is signed. The marker only shows where it is.
+15. Sasuke will report what Madara does, not what he says. He warns the residents first, then Naruto, who tells the Kage.
+16. The second Rinnegan is the right eye. Sasuke's left one was already known.
+
+## Review comments on PR #55
+
+All followed except one. Chapter 6 keeps Sasuke unsure about becoming Hokage, because the roadmap saves that decision for the settlement arc.
+
+## Days in this arc
+
+Day 1 letter read. Day 2 hearing, Madara, Sasuke leaves. Day 4 watchpost. Day 6 survey. Day 9 road repair. Day 10 mill meeting. Day 12 Sasuke refuses in Konoha. Day 14 the "no" list and the three. Day 17 signing. Day 20 marker. Day 23 Kage meet again. Around day 30, the storehouse.
+
 ## Names added
 
-Kinu (farm widow; husband Tokuzo), Gonta (hauler), Otsune (miller), Jinpachi (the old man who leaves; wife Haru), Hisao (one-armed veteran, keeps the book), Natsuki (girl who wants a school), Tota (boy), Yae (woodlot), Fumio (Rivers surveyor), Minase (mill settlement), Kaneda (town in Fire).
+Kinu (farm widow; husband Tokuzo), Gonta (hauler), Otsune (miller), Jinpachi (the old man who leaves; wife Haru), Hisao (one-armed veteran, keeps the book), Natsuki (girl who wants a school), Tota (boy), Yae (woodlot, says no to the treaty), Fumio (Rivers surveyor), Minase (mill settlement), Kaneda (town in Fire).
 
 ## Update if this version is adopted
 

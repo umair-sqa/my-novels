@@ -12,9 +12,63 @@ When he got to the end he rolled it up.
 
 "What do you mean, if?" said Otsune.
 
-"There's something wrong with it." He pointed at the cart shed. "You. You asked me about the fence."
+"And where do we sign?" said a voice.
 
-Gonta had been leaning in the shadows with his arms folded. He might have been there since the last meeting. "What about it?"
+It was a woman in a blue scarf, over by the wall. She'd brought her own pen.
+
+Sasuke turned the paper over, as though there might be something on the back.
+
+"You don't," he said.
+
+"What?"
+
+"There isn't a place for it. The daimyō sign, and the Kage, and me."
+
+"Well, I'm Yae, and I've the woodlot, and I say no." She had come forward into the light. "I was born in Fire. I want to stop in Fire. So you can put me down for a no."
+
+There was a mutter along the wall, and it wasn't against her.
+
+"You can go," said Sasuke. "It says so, right at the front. You can sell up and..."
+
+"I don't want to *go*. I want to stay where I am and have it be where it was!"
+
+The paper crackled in his fist. Next to him Naruto had drawn a breath to say something. Sasuke moved his arm, only an inch or two, and Naruto let it out again.
+
+"You can't," said Sasuke.
+
+It was very quiet in the yard.
+
+"You can't say no. None of you can. I could stand up here and count hands, and if every one of you said no it would still get signed. If it doesn't, he comes down that hill." He was talking to Yae, but his voice carried to the back. "I should've told you that last time. You asked me about tolls, and I let you."
+
+"Then have somebody else for keeper," said a man on the wall. "No offense."
+
+"You can't do that either. He wrote my name in it."
+
+"So what did you come and read it to us for?"
+
+He didn't seem to have an answer ready. A drip was coming off the edge of the mill roof. It fell four or five times.
+
+"Because somebody read one out about me," he said. "There were five of them, and they all knew it was rotten. And they looked at the window."
+
+Nobody was looking at the window here. They were all staring straight at him, a hundred of them, and he stood on the cart and let them do it.
+
+"Give me your pen," he said to Yae.
+
+He passed it down to Hisao.
+
+"Put 'No' at the top. Put her name under it. Anybody else who wants to, go and tell him. I'm taking it back with me, and it goes in with the treaty, and they can sign next to it."
+
+"What good will that do?" Yae said. Her chin was shaking.
+
+"None," said Sasuke. "But nobody gets to say you were asked and you didn't mind."
+
+She stood there. Then she went and got down beside the lantern, and she watched Hisao write every stroke of it. Others got up off the wall. It took some time. There were twenty-six of them, by the end, and the last was a boy who wanted to know if he was old enough.
+
+Gonta hadn't gone. He'd been leaning in the shadow of the cart shed all through it, with his arms folded.
+
+"There's something else wrong with it." Sasuke pointed at him. "You. You asked me about the fence."
+
+"What about it?"
 
 "It doesn't say who you go to. I told them. They want to send somebody. Or else it's me."
 
@@ -102,7 +156,7 @@ He thought of the Raikage grinning at him down that long table. *You going?* He 
 
 "I'll put it back."
 
-"And if we tell you to clear out? Altogether?"
+"And if we tell you to clear out? Altogether? I don't mean now. I mean when he's dead up there, and there's nobody left to be frightened of."
 
 His heart was going. It was ridiculous. He had walked at the God Tree with nothing in his hands, and his heart hadn't gone like this.
 
@@ -116,7 +170,15 @@ He put up a hand like a shovel. Sasuke eyed it for a moment before he saw what i
 
 "Write it down," said Kinu.
 
-There wasn't a table free. Hisao got down on his knees by the lantern and wrote it out on the back of a flour bill, in handwriting that was, in fact, very good. *These three to hear it when we quarrel. Until we find something better.* The three of them signed. Gonta drew a cart.
+There wasn't a table free. Hisao got down on his knees again by the lantern and wrote it out on the back of a flour bill, in handwriting that was, in fact, very good. *These three to hear it when we quarrel. Until we find something better.*
+
+"That's no good," said Gonta. He had bent down to see. "It says 'we.' He's not 'we.' Put him in."
+
+Hisao glanced up at the cart. Then he dipped the pen. *The keeper too, same as anyone.*
+
+"Now he signs it," said Gonta. "First. Before he signs theirs."
+
+The pen was still wet when it got to Sasuke. He wrote his name on a flour bill, on his knee, with a hundred people watching to see that he did it. The three of them signed below. Gonta drew a cart.
 
 Kinu blew on the ink. She brought it across and put it into Sasuke's hand, and she kept hold of the other end.
 

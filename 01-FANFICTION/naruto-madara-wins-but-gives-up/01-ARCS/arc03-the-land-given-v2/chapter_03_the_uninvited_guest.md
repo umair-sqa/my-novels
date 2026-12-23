@@ -50,7 +50,7 @@ He didn't answer. By the wall, Naruto had started picking at a thread on his sle
 
 "What?"
 
-"I'm old, boy. I count things. It's how I got old." One bent finger lifted off the cup. "When that war ended you had one of the Sage's eyes. Everyone who saw you carried out of there said the same. One. You've worn your hair in your face ever since, and I'd like to see why."
+"I'm old, boy. I count things. It's how I got old." One bent finger lifted off the cup. "When that war ended you had one of the Sage's eyes. The left. I can see it from here. The other one was as black as my boot. You've worn your hair over that side ever since, and I'd like to see why."
 
 The rest of them were sitting very still.
 
@@ -98,9 +98,7 @@ It landed. For a while there was only the bucket.
 
 "That's the first good question I've heard today," Sasuke said slowly. "I don't know."
 
-The Raikage grunted. He had plainly been braced for something else.
-
-"I'll tell you what I do know. Nobody asked those people." Sasuke's finger had come to rest beside the river, where someone had drawn a tiny square with a wheel on it. "There's a mill there. Four hundred people, and you've all known for a week that they were being handed over, and not one of you sent a boy on a horse to say so. You want to know if I'm fit to look after them? I'm the only one in this room who read their names."
+"I'll tell you what I do know. Nobody asked those people." Sasuke's finger had come to rest beside the river, where someone had drawn a tiny square with a wheel on it. "There's a mill there. Four hundred people, and you've all known for a week that they were being handed over, and not one of you sent a boy on a horse to say so."
 
 Nobody in the room seemed to have anything to do with their hands.
 

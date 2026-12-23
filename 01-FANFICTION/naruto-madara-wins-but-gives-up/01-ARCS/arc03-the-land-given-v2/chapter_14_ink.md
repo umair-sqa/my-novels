@@ -46,7 +46,7 @@ The Raikage took it last. He had to shove a cup onto the corner to hold the shee
 
 "This doesn't stop him," said Minato.
 
-"So we're six fools and a budgerigar."
+"So we're seven fools and a budgerigar."
 
 "It's a finch," said the Fire Daimyō.
 
@@ -54,11 +54,49 @@ The big man blew out through his nose. The pen hovered. Then he glanced up, unde
 
 "What'd the farmers say?" he asked.
 
-Sasuke pulled the flour bill out of his shirt. It was creased, and it had soup on it. He laid it down next to the treaty with its red cord.
+Sasuke pulled two sheets out of his shirt. They were creased, and one of them had soup on it. He laid them down next to the treaty with its red cord.
 
-The Raikage read it. His lips moved. When he came to the drawing of the cart he made a rumbling sound down in his chest.
+"They go in," he said.
 
-"That one's going to give you hell," he said, and he signed.
+A clerk leaned over to see. "I can have those filed," he said kindly. "Separately."
+
+"No. In. Under the string."
+
+"Sir, this one is a flour bill."
+
+"It says who judges me. It goes in, or I don't sign."
+
+"And this is..." The clerk had picked up the other. He held it farther away. "This is a list of people who don't agree to the treaty. One can't attach that to the *treaty*."
+
+"Twenty-six," said Sasuke. "They wanted to say no, and I told them they couldn't."
+
+The bird had stopped singing. The Fire Daimyō put out a white hand, and after a moment the clerk gave him the page. He read down it with his lips pursed.
+
+"There's a child on here," he said.
+
+"He asked if he was old enough."
+
+"These are my people. They wanted to stay mine." He had taken out a handkerchief, and he touched it to the corner of one eye, with care, because of the powder. "Do you know, I signed that so quickly. Untie the string."
+
+"My lord, it's been sealed..."
+
+"Then you'll have to do it again, won't you?"
+
+They all had to wait while it was done. The knot was a difficult one. The Raikage had pulled the flour bill over to himself in the meantime, and his lips were moving. When he came to the drawing of the cart he made a rumbling sound down in his chest.
+
+"That one's going to give you hell," he said. He stabbed the paper with one thick finger. "These three. If you're flat on your back, or you've gone bad, they can shout for help. Any two of 'em. Over any border they like. And we come. Write that."
+
+"Over my head," said Sasuke.
+
+"Right over the top of it."
+
+A muscle worked in his cheek. They could all see that he hated it.
+
+"Write it," he said.
+
+"It'll still be two days before anybody gets there," the Raikage said. "I haven't changed my mind about that. You've got a road you can't hold and I'm putting my name to it." He signed so hard that the pen split.
+
+The page had to go round again after that. The rest of them put their seals beside the new line, one at a time, and nobody asked for it to be read out twice.
 
 That left one sheet.
 
@@ -66,7 +104,7 @@ Someone had already put his name at the top of it. *Uchiha Sasuke, Keeper.* It w
 
 "Have you anything you wish to say?" the clerk asked him. "For the record?"
 
-They were all watching. He knew what he ought to feel. It was a whole country, and it had been taken from some and forced on others, and they had wrapped it around his neck and tied it with a cord. He'd been grinding his teeth on it for so many days that it had worn a sort of groove. He felt about in it now, and it was still there. It would always be there. But there was that ridiculous drawing of a cart.
+They were all watching. He knew what he ought to feel. It was a whole country, and it had been taken from some and forced on others, and they had wrapped it around his neck and tied it with a cord. He'd been grinding his teeth on it for so many days that it had worn a sort of groove. He felt about in it now, and it was still there. It would always be there. But there was that ridiculous drawing of a cart, and it was under the string.
 
 "It says he's giving me the land," said Sasuke. "Put down that he isn't. He never had it."
 

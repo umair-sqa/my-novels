@@ -16,7 +16,7 @@ Sasuke put his hand on it. The top of the stone was rough. The wind was strong u
 
 Tota hopped over it. He hopped back. He did it eleven more times, reporting each time which country he was in.
 
-A fair number had walked up to watch. They stood about in the grass with their collars turned up. Some had brought food, in case it was that kind of occasion, and then hadn't liked to be the first to unwrap it. No one was quite sure what one did. It had been going to be a village in Fire country this morning, and now it wasn't, and the hens had still needed feeding.
+A fair number had walked up to watch. They stood about in the grass with their collars turned up. Some had brought food, in case it was that kind of occasion, and then hadn't liked to be the first to unwrap it. No one was quite sure what one did. It had stopped being Fire country three days ago, when some ink dried in a room that none of them had ever seen. The hens had still needed feeding.
 
 "Somebody ought to say something," said Otsune.
 
@@ -28,7 +28,7 @@ They all turned to Sasuke.
 
 "It's a rock."
 
-"I've a question about it," said a woman in a blue scarf. She'd pushed through with a paper in her hand. "I'm Yae. I've the woodlot. This goes right through my chestnuts. I've got nine in here and four in Fire."
+"I've a question about it," said Yae. She'd pushed through in her blue scarf with a paper in her hand. "I said no to this, and I'd like that remembered. It goes right through my chestnuts. I've got nine in here and four in Fire."
 
 Fumio took the paper, turned it around and got a hunted look. "Ah," he said.
 
@@ -42,9 +42,47 @@ They had been standing a little behind him, the three of them, in a row, not ver
 
 "Oh, *hell*," said Gonta.
 
-"Well, come on, then," Otsune told the woman, and she took her by the elbow. "Show us the trees. Which one's leaning?"
+"We can't say a word about those four," Kinu said slowly. She was working it out as she went. "They're in somebody else's country. We'd be as bad as the rest of them. Fumio! Who does she write to?"
 
-They went off down the slope, all four of them talking at once. It could be heard for quite a way. Gonta said a chestnut didn't know what country it was in. Yae said it wasn't the chestnut she was worried about, it was her brother-in-law.
+"The forester at Kaneda, I should think," said Fumio, brightening.
+
+"Then Hisao can write it for her. There. What about the nine?"
+
+"The nine are all right," said Yae. "It's my pines. There were two good ones by the top wall, and somebody's had them." She folded up the paper. "I followed the drag marks. They go *up*."
+
+Every head turned toward the ridge. Then, one at a time, the heads turned back.
+
+Sasuke had gone red to the ears.
+
+"His fire was going out," he said.
+
+"Whose trees were they?" said Otsune.
+
+"I didn't know they were anybody's."
+
+"Did you ask?"
+
+He said nothing. Gonta had started to smile. It was the first time any of them had seen it, and it was wonderful to watch, like a sunrise over a quarry.
+
+The three put their heads together. It took about as long as it takes to lace a boot.
+
+"You'll split her four loads," said Otsune. "Stacked. By the end of the month."
+
+"Fine."
+
+"And nothing else off our side goes up that hill," said Gonta. "Not a stick. Not unless he comes down here and asks for it, like anybody would."
+
+"There's no smoke up there!" Sasuke had swung round and flung out an arm at it. "Look at it! He's sick. He's sitting there in the cold because he's too damned proud to..."
+
+"I laid two places for my mother for a week," said Yae. "After I woke up. He can be cold."
+
+It stopped him as if she'd put a hand on his chest.
+
+His fists were tight. He could have walked through all three of them, and there was nobody on that hill who didn't know it, and Gonta's smile had begun to look rather stiff. The wind blew. Behind Sasuke's shoulder the watchpost stood up black against the sky.
+
+"Four loads," he said, very low. "Stacked."
+
+He got out the words as if each of them had a hook in it. But he got them out.
 
 "That was the first one," said Naruto.
 
@@ -52,9 +90,9 @@ He'd come up beside the stone with his hands in his pockets, and his coat was ba
 
 "First what?"
 
-"Your first thing as keeper. You kept your mouth shut."
+"First ruling. You lost."
 
-"It was harder than it looked," said Sasuke.
+"Shut up," said Sasuke. He was still watching the ridge.
 
 Then someone did unwrap the food, and that was that. A cloth was spread on the grass, up against the marker, because it kept the wind off. There were rice balls and pickles, and there was the last of Jinpachi's plum wine. He was going around with the jug himself. He was quite particular about it. He gave everyone the same amount.
 
@@ -72,7 +110,7 @@ There wasn't any need to ask who. The ridge went on rising to the west of them, 
 
 "Does it trouble you?"
 
-There was no smoke. Sasuke had noticed that when they first came up over the shoulder of the hill, and he'd been noticing it ever since. It was cold up here, for there to be no smoke.
+There was still no smoke.
 
 "I fixed his door," he said. It wasn't an answer, and he knew that it wasn't.
 

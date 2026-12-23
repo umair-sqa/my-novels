@@ -66,7 +66,7 @@ But he'd hitched himself up. He was rubbing a bit of mud between his finger and 
 
 "He's the keeper," said Mei. "It is his ridge."
 
-"I know it is! I'm not saying no." Naruto scratched his head hard with both hands. "He goes up already. He took him an ax. He thinks I didn't see. He says it's because the wood's cut wrong and the smoke gets in people's washing. He'd bite my head off if I said anything."
+"I know it is! I'm not saying no." Naruto scratched his head hard with both hands. "He goes up already. He takes him an ax and brings it back again. He says it's because the deadfall's cut wrong and the smoke gets in people's washing. He'd bite my head off if I said anything."
 
 "Do you think he's hiding something from us?" Ōnoki asked.
 
@@ -74,21 +74,21 @@ He asked it in a mild way, and he was warming his hands. But his small black eye
 
 "I don't know what you mean," said Naruto.
 
-"Three eyes."
+"The boy had one of those eyes when the war ended. I stood in that shelter while Obito Uchiha brought our dead back, and I saw another. It was in his head." The old man rubbed his knuckles. "Now Obito is dead, and the boy has two. I don't know how it was done. I'm only an old man who can count. You could tell me I've counted wrong."
 
-"Huh?"
+Naruto didn't tell him anything.
 
-"I told you, I count. One Rinnegan when the war ended. Madara has a pair. The boy has two now. There was one other that anybody ever saw, and it was in a dead man's head, and I was in the room." The old man rubbed his knuckles. "You brought that body home. Your teacher sat with it. I don't say it was wrong. I say that you know, and he knows, and you both stared at the floor. If I'm to trust those reports, Envoy, I would like to be sure that they'll have everything in them."
+"Ah," said Ōnoki. "Well. I wasn't sure, until then."
 
 The clerk's brush had stopped again. No one told her to go on.
 
-Naruto's face had been open, a minute before. You could see the exact moment when it wasn't. It didn't suit him. He was very bad at it.
+Naruto's face had been open, a minute before. You could see the exact moment when it wasn't. He was very bad at it.
 
 He didn't look over at his father. Everyone noticed that.
 
 "That's his," he said. "It's his to tell. It's got nothing to do with the ridge."
 
-"You are certain?"
+"If I am to trust your reports, Envoy, I'd like to know they have everything in them."
 
 "If it ever does, I'll say it. I'll stand right here and say it in front of him, and he can hate me." His voice had roughened. "He told me not to go easy. He's my best friend. That doesn't mean I look the other way. I think... I think it kind of means I can't."
 
@@ -104,7 +104,7 @@ He didn't look over at his father. Everyone noticed that.
 
 Naruto stared at him. His mouth had gone crooked. In the end he dropped his gaze to his hands, which were filthy, and closed them.
 
-"I'd tell," he said. "And then I'd go and stand next to him."
+"I'd tell," he said. "And then I'd go and stand next to him." He got up. "And I'm telling him *that*, too. I'm not going to have him hear it from one of you."
 
 For a moment there was just the sound of the coals.
 

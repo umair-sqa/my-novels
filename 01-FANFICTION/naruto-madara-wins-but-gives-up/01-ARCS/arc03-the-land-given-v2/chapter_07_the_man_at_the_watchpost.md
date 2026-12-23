@@ -40,7 +40,7 @@ Smoke drifted across the slot of light.
 
 It got him across the room. He had a fistful of wet robe before he knew it. The table had gone over. He could feel ribs under his knuckles, and there wasn't as much between them and his hand as there ought to have been, and the eyes staring back at him from a foot away were precisely like the ones he saw in the shaving mirror.
 
-They had moved, though. They had gone to the left side of his face, where the hair had blown back, and they rested there on the second ringed eye.
+They had moved, though. They had gone to the right side of his face, where the hair had blown back, and they rested there on the second ringed eye.
 
 Madara did not say anything about it. He said, "Go on."
 
@@ -50,9 +50,11 @@ He picked the table up, since it was in the way. The cup had rolled against the 
 
 "There are two of us," said Madara. He was straightening his collar. It took him two tries to get the fold to lie flat. "In all the world. I thought about that on the road. Your village has a street with our name on it. How many live there?"
 
-"None."
+Sasuke's mouth had already started to make another word.
 
-"But you are mending it. I passed the end of it. I counted the new wood."
+"None," he said.
+
+"But you are mending it. I passed the end of it. I counted the new wood. There was a lamp in one window."
 
 Sasuke stood with his back against the stone. His arms were folded tight.
 

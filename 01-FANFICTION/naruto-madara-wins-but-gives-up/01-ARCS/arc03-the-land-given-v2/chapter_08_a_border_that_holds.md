@@ -4,7 +4,7 @@
 
 "Then the court can come and carry the string," said Sasuke.
 
-It was barely light. The survey party had met at the southern road, stamping their feet: two land assessors from the Fire court with a box of old records, a surveyor from Rivers with a different box, and a couple of guards from each side who were trying not to stand near each other. Mei had a scarf over her hair. Gaara seemed not to have noticed the cold. Naruto had come down overnight with the rest of them, and he was eating somebody else's rice ball.
+Sasuke had slept two nights in a barn by the time the survey party caught up with him. They met at the southern road when it was barely light, stamping their feet: two land assessors from the Fire court with a box of old records, a surveyor from Rivers with a different box, and a couple of guards from each side who were trying not to stand near each other. Mei had a scarf over her hair. Gaara seemed not to have noticed the cold. Naruto had walked down with them, two days at the speed of a cart, and he was eating somebody else's rice ball.
 
 "Give me my coat back," he said.
 

@@ -2,7 +2,7 @@
 
 The letter had been on Minato's desk when he unlocked the office. Six days later he still had not worked out how it got there.
 
-Nobody had seen a stranger on the stairs. The seals on the window were whole. The two shinobi outside the door had been awake all night, and he believed them, because both of them had gone the color of paper when he showed them the signature.
+He had locked the room himself at midnight, and the desk had been bare. Two shinobi had stood outside the door from then until he came back at six, and neither of them had left it. The seals on the window were whole. He believed the guards, because both of them had gone the color of paper when he showed them the signature.
 
 Now it lay face down in the middle of the conference table, and five people were pretending to talk about grain.
 

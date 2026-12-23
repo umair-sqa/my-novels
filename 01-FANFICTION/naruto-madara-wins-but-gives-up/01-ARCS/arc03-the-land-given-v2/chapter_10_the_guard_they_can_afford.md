@@ -16,7 +16,11 @@ He had come down from the north with two of his Cloud and no banner, and he'd re
 
 "Then the guard gets everyone into the timber and sends a runner."
 
-"And they stand there, your guard, twenty farmers with sticks, and they get *walked on*!" The Raikage had swung around to block the path. "You've got to have an army. I don't care what that lunatic wrote. You hide it, if you have to. Call it a road crew. I would!"
+"Where to?"
+
+Sasuke didn't answer.
+
+"It's four days to my border. It's two to Konoha, if he's quick and nobody shoots him. You'd be burying people before I had my boots on! And they stand there, your guard, twenty farmers with sticks, and they get *walked on*!" The Raikage had swung around to block the path. "You've got to have an army. I don't care what that lunatic wrote. You hide it, if you have to. Call it a road crew. I would!"
 
 "I don't want one."
 
@@ -32,7 +36,7 @@ The wind flattened the grass and let it up again.
 
 The Raikage's mouth was partly open. He rubbed it with the back of his wrist. He turned and stared off at the hills for a while, at nothing in particular.
 
-"Twenty men won't hold that road," he said gruffly.
+"Twenty men won't hold that road," he said gruffly. "I'll say it again when they're dead."
 
 "I know."
 
@@ -72,7 +76,7 @@ They went on. After a minute the Raikage started up again, but the edge had come
 
 "Ha!" The Raikage's hand smacked him between the shoulder blades. It would have felled a pony. "That's better."
 
-Sasuke went forward two steps and caught himself. He whipped round with murder in his face, and met a big square grin. He plainly had no idea what to do about that.
+Sasuke went forward two steps and caught himself. He whipped round with murder in his face, and met a big square grin.
 
 "My brother likes you," said the Raikage. "Makes me sick. He says you fight dirty. He wants a rematch."
 

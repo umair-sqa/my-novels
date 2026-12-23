@@ -70,7 +70,7 @@ He stood there and considered the crack.
 
 "I'm not going to!" Naruto's voice bounced off the shutters across the way. "I'm the envoy. I've got to be able to stand up in front of all five of them, and they've got to believe I'm not just your friend in a nice coat. So I'm gonna ask you stuff too. In front of everybody. You're gonna hate it."
 
-Sasuke turned his head. His hair had fallen across the left side of his face, the way he wore it these days, and he left it there.
+Sasuke turned his head. His hair had fallen across the right side of his face, the way he wore it these days, and he left it there.
 
 "Good," he said. "Don't go easy."
 
