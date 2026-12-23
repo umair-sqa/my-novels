@@ -22,7 +22,7 @@ High in the stands, somebody laughed nervously. Somebody else shushed them.
 
 They had filled every row for this. He had seen them on his way in: lords in heavy silk with servants holding parasols, merchants who had shut their shops for the day, shinobi from villages he had never visited. They had waited through his lateness and grumbled about it, and still nobody had gone home.
 
-He knew what they had come to see. He had heard it all morning, passed from seat to seat like a plate of food.
+He knew what they had come to see. He had heard it from the moment he arrived, passed from seat to seat like a plate of food.
 
 *That's him. That's the last one.*
 

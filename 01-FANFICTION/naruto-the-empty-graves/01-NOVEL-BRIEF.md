@@ -7,7 +7,7 @@ After glimpsing two dead Hokage walking, Sasuke Uchiha joins Orochimaru to learn
 ## What makes it different (AUTHOR)
 
 - Sasuke's focus moves from revenge to reviving the clan.
-- He uses animal life energy, never human sacrifice.
+- He refuses Edo Tensei's living human sacrifice. He experiments with animal life, and later uses White Zetsu.
 - His power comes from his own research, not from Itachi's eyes.
 - Itachi is defeated and sealed alive, not killed.
 - Sasuke does not fight Naruto after the war. He withdraws the Uchiha from Konoha and builds a small nation.
@@ -20,6 +20,6 @@ The question itself is AUTHOR. Using it as the spine of the whole book is PROPOS
 
 ## Ending
 
-- The clan returns, Danzo is exposed, and Itachi is forgiven under permanent house arrest. (AUTHOR)
+- The clan returns, Itachi is sentenced to permanent house arrest, Shisui then proves Danzo's part in the massacre, and the sentence still stands. (AUTHOR)
 - The novel ends there, or continues with an Otsutsuki enemy. (AUTHOR, choice left open)
 - An Otsutsuki arrival can be the last-page hook for a Book 2. (PROPOSED)

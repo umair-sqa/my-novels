@@ -9,14 +9,14 @@ Arc titles are working titles.
 | 3. Chiyo's Gift | Kabuto reports how Gaara came back. When Team 7 finds Sasuke, he asks Sakura only how Chiyo did it. Animal experiments begin |
 | 4. One Night | He absorbs Orochimaru and takes the labs. He revives Mikoto until dawn, and she tells him about the massacre. His Mangekyo awakens |
 | 5. Ancestor Regression | The three grafts give him the Eternal Mangekyo |
-| 6. Brothers | He defeats Itachi and seals him alive |
-| 7. Too Late | The Five Kage Summit happens in the background. He goes for the Rinnegan. Konan is dead and Obito is gone with the eyes |
+| 6. Brothers | He defeats Itachi and seals him alive. Itachi has already hidden the crow with Shisui's eye in Naruto |
+| 7. Too Late | The Five Kage Summit happens in the background. He goes for the Rinnegan as one possible way to revive the clan. Konan is dead and Obito is gone with the eyes |
 | 8. The War | See below |
 | 9. Withdrawal | He settles accounts with Tsunade and leaves Konoha |
 | 10. The Small Nation | He settles an island away from the central continent, builds, heals Itachi as his prisoner and modifies the Zetsu. Orochimaru receives a modified body with the Sharingan |
 | 11. The Return | 970 Uchiha live again, on the island |
-| 12. The Council's Demand | The clan goes around Sasuke to demand Danzo, who has been in hiding since the summit |
-| 13. The Ember | Itachi is judged: forgiven, under permanent house arrest |
+| 12. The Ember | Sasuke overrules objections and sentences Itachi to permanent house arrest. Only then does Shisui bring his evidence |
+| 13. The Council's Demand | The clan goes around Sasuke to demand Danzo, who has been in hiding since the summit |
 
 ## Arc 8 in order
 
@@ -24,7 +24,7 @@ Arc titles are working titles.
 2. Kabuto summons Shisui and sends him against Naruto. Shisui senses his own eye, takes the crow out of Naruto, frees himself, defeats Kabuto and ends Edo Tensei.
 3. Sasuke arrives after the fight and searches the hideout. The research confirms Zetsu can serve as bodies. He now has 2,000.
 4. He takes Kabuto's cells and separates Orochimaru from himself.
-5. Orochimaru sees the scrolls and asks what he will bring the clan back to. They argue. Orochimaru revives the four Hokage with four Zetsu so they can answer.
+5. Orochimaru sees the scrolls and asks what he will bring the clan back to. They argue. He frees the four Hokage's souls from the Reaper, which also restores his arms, and revives them with four Zetsu so they can answer.
 6. Sasuke goes to the battlefield for the Rinnegan, looking for an opening.
 7. There he learns of the Infinite Tsukuyomi. It would take any place he could bring his clan back to, so he starts fighting.
 8. Madara becomes the Ten-Tails jinchuriki. Hagoromo empowers Sasuke and Naruto.
@@ -38,15 +38,24 @@ Arc titles are working titles.
 - Market value for the clan's land (AUTHOR)
 - The remains of every buried Uchiha (PROPOSED). He does not explain why; Tsunade assumes a proper burial
 
-## Arc 12 in order
+## Arc 12 in order: The Ember
 
-1. Sasuke finds traces of control in Itachi's mind and keeps quiet.
-2. Shisui recognises the mark of his own eye, and the clan learns the truth.
-3. The council votes without Sasuke and sends Konoha a formal demand. This is how the world learns the Uchiha are alive.
-4. Konoha has to admit that Danzo has been missing since the summit and that it told nobody.
-5. The council believes Konoha is hiding him, and both sides come close to war.
-6. Orochimaru breaks the Root seal. Sai and older Root members can finally speak. Their testimony proves what Danzo did and gives up his hiding places.
-7. Konoha declares Danzo a rogue ninja.
-8. Shisui hunts him down and takes the stolen eye. He already has regrown eyes and does not need it. He takes it as proof for Itachi's judgement and so nobody can use it again.
+1. While healing Itachi, Sasuke comes to suspect that something was done to his mind. He has no proof.
+2. The revived clan learns that Itachi is alive and held on the island. They object to him being spared.
+3. Sasuke uses his authority as ruler, overrules them, and sentences Itachi to permanent house arrest.
+4. **Only afterwards**, Shisui examines Itachi, recognises the mark of his own eye, and brings the evidence. Danzo used the stolen eye.
+5. Shisui undoes the lingering effect. The sentence does not change.
 
-AUTHOR: the demand and the reveal (3), Danzo being in hiding and declared rogue only later (4, 7), and the seal being broken (6). The other details, including who breaks the seal, are PROPOSED.
+AUTHOR: the order, the overruling, the sentence, and Shisui's evidence and intervention coming after it (3 to 5). The details in 1 and 2 are PROPOSED.
+
+## Arc 13 in order: The Council's Demand
+
+1. The council votes without Sasuke and sends Konoha a formal demand for Danzo. This is how the world learns the Uchiha are alive.
+2. Konoha has to admit that Danzo has been missing since the summit and that it told nobody.
+3. The council believes Konoha is hiding him, and both sides come close to war.
+4. Orochimaru breaks the Root seal. Sai and older Root members can finally speak. Their testimony supports Shisui's evidence and gives up Danzo's hiding places.
+5. Konoha declares Danzo a rogue ninja.
+6. Shisui hunts him down and takes the stolen eye so nobody can use it again. He already has regrown eyes and does not need it.
+7. Final scene: Shisui destroys the eye in front of Itachi, who is still under house arrest.
+
+AUTHOR: the demand and the reveal (1), Danzo being in hiding and declared rogue only later (2, 5), and the seal being broken (4). The other details, including who breaks the seal, are PROPOSED.

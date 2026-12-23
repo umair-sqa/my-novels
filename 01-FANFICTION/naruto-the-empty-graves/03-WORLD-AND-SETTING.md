@@ -40,7 +40,7 @@ A six-tomoe Rinnegan in **both** eyes, called the Rinne Sharingan in this novel.
 |---|---|---|
 | Shinobi | About 200 | About 200 |
 | Others | Civilians, retired shinobi, disabled members | All healed |
-| Three-tomoe Sharingan | 15 shinobi | 953 |
+| Three-tomoe Sharingan | 15 shinobi | 953, with children's dormant until they grow |
 | Mangekyo | Fugaku and Shisui | 17: those two and the 15 |
 | Full-body Susanoo | | Fugaku and Shisui. The 15 can train to reach it |
 

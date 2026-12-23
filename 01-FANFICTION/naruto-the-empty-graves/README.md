@@ -4,12 +4,12 @@
 - **Status:** PLANNING / ARC 1 DRAFTING
 - **Primary genre:** Naruto AU / dark research progression / clan restoration
 - **POV / tense:** Close third person, past tense, mostly Sasuke. A few scenes switch, such as the Hokage scene from Orochimaru's side
-- **Target length:** 13 arcs, about 2,000 words a chapter; Arc 1 is 16 chapters
+- **Target length:** 13 arcs, about 2,000 words a chapter; Arc 1 is 15 chapters
 - **Draft progress:** Chapter 1 drafted, unreviewed
 
 ## Premise
 
-During the Konoha invasion, Sasuke glimpses two dead Hokage walking. He joins Orochimaru to learn how it was done and to bring back his clan. He is a researcher, not a sacrificer: he rejects Edo Tensei as a false revival and spends years building a real one.
+During the Konoha invasion, Sasuke glimpses two dead Hokage walking. He joins Orochimaru to learn how it was done and to bring back his clan. He is a researcher. He rejects Edo Tensei as a false revival and spends years building a real one.
 
 ## Project map
 

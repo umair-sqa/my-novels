@@ -12,3 +12,19 @@
 - AUTHOR: the revived Shisui already has newly grown eyes. He takes the stolen one as proof, not to use it.
 - AUTHOR: title, close third person past tense mostly from Sasuke's side, and about 2,000 words a chapter approved.
 - Chapter 1 drafted, unreviewed.
+
+### Author decisions relayed in PR #57
+
+These replace earlier entries where they differ.
+
+- AUTHOR: the Rinnegan is one possible means of revival. The final method works without it.
+- AUTHOR: using White Zetsu is Sasuke's choice alone, with no moral struggle or guilt arc.
+- AUTHOR: Minato speaks only of the masked attacker and the night he died. Hiruzen covers the aftermath, the suspicion and the relocation, and answers the land question.
+- AUTHOR: Sasuke sentences Itachi first. Shisui's evidence comes afterwards and does not lift the sentence. Arcs 12 and 13 swap places as a result, and the stolen eye is no longer the proof used in the judgement.
+- AUTHOR: the roof sequence moves faster. It is now two chapters, so Arc 1 has 15.
+
+### Found in Claude's review
+
+- Added the Reaper step before the four Hokage return, and Itachi hiding the crow in Naruto.
+- Noted that children are included in the 953 with a dormant Sharingan.
+- Chapter 1: Sasuke arrived late, so he can no longer have heard the crowd "all morning".
