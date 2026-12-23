@@ -1,6 +1,6 @@
 # The Last Winter of Wyrm, Book 1: The Warmth Beneath the Mountain (the rewrite)
 
-The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 chapters. These are drafts on branch `rewrite/wyrm-full-rewrite`: nothing here is promoted into the novel's chapters folder and nothing is published.
+The rewritten Book 1, one folder per arc, from `../ARC-PLAN.md`. Book 1 is 80 chapters. These are drafts (merged to `main` on Dec 23, 2026): nothing here is promoted into the novel's chapters folder and nothing is published.
 
 ## Arcs
 
