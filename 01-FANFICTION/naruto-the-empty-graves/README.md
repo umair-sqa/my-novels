@@ -5,7 +5,7 @@
 - **Primary genre:** Naruto AU / dark research progression / clan restoration
 - **POV / tense:** Close third person, past tense, mostly Sasuke. A few scenes switch, such as the Hokage scene from Orochimaru's side
 - **Target length:** 17 arcs to the migration, about 202 chapters of about 2,000 words; Arc 1 is 15 chapters
-- **Draft progress:** Chapter 1 drafted, unreviewed
+- **Draft progress:** Chapters 1 and 2 drafted, no independent review
 
 ## Premise
 

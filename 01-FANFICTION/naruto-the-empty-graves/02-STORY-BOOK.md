@@ -41,6 +41,7 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 35. Every Uchiha goes. The way back is Sasuke's Rinnegan.
 36. From the new world the story connects to the Dragon Ball world, and afterwards merges into another of the author's fanfics.
 37. The plan is completed up to the migration first. Later parts wait.
+38. Only the Uchiha cross. Karin, Suigetsu and Jugo stay behind.
 
 ## PROPOSED additions (awaiting approval)
 

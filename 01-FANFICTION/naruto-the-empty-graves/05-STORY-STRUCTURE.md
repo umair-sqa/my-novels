@@ -22,7 +22,7 @@ Unless marked AUTHOR here or listed as AUTHOR in `02-STORY-BOOK.md`, the individ
 | 14. Not Far Enough | The world knows about them, and the clan decides to go | 8 |
 | 15. The Search | He crosses to other worlds looking for a home | 10 |
 | 16. The Quiet World | He finds a young, wild world with no people | 6 |
-| 17. The Crossing | All 972 Uchiha move to the new world | 10 |
+| 17. The Crossing | All 972 Uchiha move to the new world, and nobody else | 10 |
 | **Total** | | **202** |
 
 ## The line that runs through it
@@ -225,8 +225,9 @@ AUTHOR: the demand and the reveal (1), Danzo being in hiding and declared rogue 
 2. Sasuke tells Naruto the truth he has hidden since the Valley: it was never about revenge. Naruto sits down.
 3. Goodbyes to Sakura, Kakashi and Tsunade. Kakashi finally hears what Sasuke nearly told him in Arc 1.
 4. Naruto gives him the scratched headband he picked up at the Valley of the End. Sasuke does not put it on. He does not give it back.
-5. The way is opened. They cross by family over a night and a day. Sasuke's eyes bleed before it is half done, and Karin holds him up.
+5. The way is opened. They cross by family over a night and a day. Sasuke's eyes bleed before it is half done, and Karin holds him up until the last family is through.
 6. Itachi crosses under guard. His sentence goes with him.
+   Karin, Suigetsu and Jugo do not cross (AUTHOR). Sasuke leaves them the island. Karin lets go of his arm first.
 7. Sasuke is last. He looks at the sea, and at Naruto on the beach. The way closes. It can be opened again, but only by him (AUTHOR: his Rinnegan is the way back).
 8. **Last scene of the current plan:** morning in the new world. 972 people stand in wet grass with nobody else's history under it. Someone's child runs ahead.
 

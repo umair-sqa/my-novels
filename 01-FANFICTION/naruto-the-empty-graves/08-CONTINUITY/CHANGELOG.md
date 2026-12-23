@@ -36,3 +36,6 @@ These replace earlier entries where they differ.
 - AUTHOR: the new world connects to the Dragon Ball world. How it connects is proposed only.
 - AUTHOR: the new world is young and has never had intelligent life. Every Uchiha goes. Sasuke's Rinnegan is the way back. The story later merges into another fanfic. This replaces the proposal that Frieza's army had emptied the planet.
 - AUTHOR: complete the plan to the migration first and leave later parts. Arcs 2 to 7, 9 to 11 and 14 to 17 are now broken into proposed steps. Estimated 202 chapters.
+- AUTHOR: Karin, Suigetsu and Jugo do not cross to the new world.
+- The author raised no changes to the arc steps. They stay PROPOSED until he approves them by name.
+- Chapter 2 drafted. No independent review.
