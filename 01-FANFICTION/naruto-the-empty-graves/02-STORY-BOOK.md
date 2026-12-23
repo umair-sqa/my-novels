@@ -29,6 +29,8 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 23. When the revived Uchiha learn the truth, they use the clan council to bypass Sasuke and demand Danzo from Konoha. Danzo escapes Konoha.
 24. Itachi is forgiven and placed under permanent house arrest.
 25. Sasuke leads. Fugaku becomes an elder.
+26. The island's isolation is deliberate: the Uchiha are too powerful to live among the other villages.
+27. The revival stays secret from the outside world until the council's demand for Danzo reaches Konoha.
 
 ## PROPOSED additions (awaiting approval)
 

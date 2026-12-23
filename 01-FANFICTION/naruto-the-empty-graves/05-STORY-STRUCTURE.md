@@ -42,9 +42,9 @@ Arc titles are working titles.
 
 1. Sasuke finds traces of control in Itachi's mind and keeps quiet.
 2. Shisui tells the clan that Danzo stole his eye.
-3. The council votes without Sasuke and sends Konoha a formal demand.
+3. The council votes without Sasuke and sends Konoha a formal demand. This is how the world learns the Uchiha are alive.
 4. Konoha agrees to a trial, but Danzo escapes first.
 5. The council believes Konoha let him go, and both sides come close to war.
 6. Shisui hunts Danzo down and takes back his eye.
 
-The demand (step 3) and the escape (step 4) are AUTHOR. The other steps are PROPOSED.
+The demand and the reveal (step 3) and the escape (step 4) are AUTHOR. The other steps are PROPOSED.

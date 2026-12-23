@@ -13,3 +13,4 @@ Nothing here is approved by implication.
 9. **The island.** Its name, exact position, size and laws. Check it against the Land of Water, whose islands also lie off the continent.
 10. **POV and tense, chapter length and total chapter count.**
 11. **Ending:** stop at Arc 13 or continue with an Otsutsuki enemy.
+12. **Orochimaru knows.** He saw the Zetsu scrolls in Arc 8 and can guess the revival. Decide why he keeps the secret.

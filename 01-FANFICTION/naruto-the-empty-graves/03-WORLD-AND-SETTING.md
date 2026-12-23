@@ -51,13 +51,13 @@ A six-tomoe Rinnegan in **both** eyes, called the Rinne Sharingan in this novel.
 
 ## The small nation
 
-**AUTHOR:** an island away from the central continent, settled after the war and the withdrawal. Sasuke rules it. The clan council can act without him.
+**AUTHOR:** an island away from the central continent, settled after the war and the withdrawal. Sasuke rules it. The clan council can act without him. The isolation is deliberate, because the clan is too powerful to live among the villages. The revival stays secret until the council's demand arrives.
 
 **PROPOSED:**
 
 - The island is uninhabited and claimed by no village, so nobody is displaced and no Kage has a legal objection.
 - Konoha's payments buy ships, seed, tools and building materials.
-- The distance hides the revival. The continent believes two Uchiha live there until the council's demand arrives.
-- Messages and people take days to cross, so the council can act before Sasuke hears of it, and rumours grow before anyone can check them.
+- Until then the continent believes only Sasuke and Itachi live there.
+- Messages and people take days to cross, so the council's demand can reach Konoha before Sasuke hears of it.
 
 Name, exact position, size and laws are open.
