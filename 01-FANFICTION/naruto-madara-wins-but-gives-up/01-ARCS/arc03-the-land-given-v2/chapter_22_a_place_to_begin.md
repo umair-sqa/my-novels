@@ -1,4 +1,4 @@
-# Chapter 19: A Place to Begin
+# Chapter 22: A Place to Begin
 
 Sasuke came down off the northern road after dark, with an ax blister and a smell of smoke on him, and he found that somebody had left a lamp out.
 

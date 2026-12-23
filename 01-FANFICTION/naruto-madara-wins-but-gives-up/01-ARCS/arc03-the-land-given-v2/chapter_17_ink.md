@@ -1,14 +1,16 @@
-# Chapter 14: Ink
+# Chapter 17: Ink
 
 There was one door left.
 
-He did it early, before anybody was about. He'd cut a new board to replace the one he'd split. The hinges took the screws as if they'd been waiting for them, and when he swung it, it closed with hardly a click.
+He found a dry length of pine under the eaves and cut a new board to replace the one he'd split. The hinges took the screws as if they'd been waiting for them, and when he swung it, it closed with hardly a click.
 
 Forty-two.
 
-Sasuke stood in the road with the hammer. The sun had just reached the roof of the police compound. Someone had been watering the plant.
+Sasuke stood in the road with the hammer. The sun was high enough now to shine off the windows of the police compound. Someone had been watering the plant.
 
 He heard the footsteps a long way off, because they weren't trying to be quiet.
+
+Naruto had the blanket slung over one shoulder, the four parcels still tied up in it.
 
 "They're all there," Naruto said. "The bird's there. Mei's chewing her nails."
 
@@ -22,7 +24,7 @@ When he came back he held out the hammer.
 
 "They'll want oil. Before the summer rains. If you leave them they'll swell."
 
-Naruto took it. He held it in both hands.
+Naruto set the bundle between his feet and took the hammer in both hands.
 
 "I'm terrible at this stuff," he said. His voice had gone peculiar. "I'll hit my thumb."
 
@@ -30,7 +32,7 @@ Naruto took it. He held it in both hands.
 
 "You could come back and do it. It's two days. It's nothing! You could do it at the festival."
 
-Sasuke had started walking. "If I'm not busy," he said.
+Sasuke picked up the bundle and started walking. "If I'm not busy," he said.
 
 ***
 

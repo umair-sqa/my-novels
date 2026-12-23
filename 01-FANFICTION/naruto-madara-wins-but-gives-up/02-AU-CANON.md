@@ -116,6 +116,13 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - Sasuke's initial role is **keeper/trustee of the land**, not king. Do not give him a crown before the constitutional process establishes one.
 - **INHERITED AU DECISION:** The land has a small guard and no standing army (the earlier rewrite's Clause Seven decision). Do not contradict this by casually giving the territory an army. Any later change requires an explicit author decision.
 
+### Uchiha withdrawal and restitution (Issue #56, Arc 3 v2)
+
+- Before signing the treaty, Sasuke obtains his personal discharge and, as chief, withdraws the Uchiha clan from Konoha. The Leaf formally acknowledges both actions. Its service and clan registers are separate from the international treaty. No known Uchiha remains resident in Konoha after his departure. Madara lives outside the village and holds no office in this process.
+- Konoha cannot claim service, representation or automatic enrollment by Uchiha descent. Sasuke cannot bind future individuals to his territory. Clause Six remains personal. The clan's withdrawal transfers no authority over residents. The district, graves, memorial and personal ties survive the break.
+- Konoha owes restitution independently of the treaty. Track the clan's common fund separately from household estates and village equipment. Distinguish permitted teaching from unauthorized copying. The later investigation must earn any link to the missing material.
+- **Draft details in Chapters 14–16.** The surviving registered house elects Sasuke subject to a fresh assembly if another house emerges. Kakashi and Naruto witness the record. One quarter of the principal returns on signing morning. Equal installments fall due 30, 60 and 90 days later. Interest remains disputed. Four authorized training rolls and one private original return. The private short throw requires a copy count, a teaching ban without written permission and compensation. The sixth roll remains missing.
+
 ## 10. Naruto's joint envoy role
 
 - **ESTABLISHED PROJECT DECISION:** Naruto is a joint envoy of the Five Great Villages, not a sixth Kage, world ruler, or Konoha-only representative.
@@ -123,6 +130,8 @@ Status labels: **ESTABLISHED AU CANON**, **INHERITED AU DECISION**, **PROJECT RU
 - The precise appointment instrument, term, accountability, staff, budget, and authority to bind signatories remain **UNRESOLVED** and must be settled before a plot depends on a binding order from Naruto.
 
 ## 11. The nine recovered children
+
+- The withdrawal record defeats automatic Leaf affiliation through clan descent. Neither that record nor a Sharingan settles custody. Hear kinship evidence, safety, medical needs and each child’s wishes individually.
 
 - **INHERITED AU DECISION:** There are nine naturally born children with Sharingan, ages approximately five to sixteen at recovery. All nine have the Sharingan. They are not cell-grown clones.
 - Their origins involve Uchiha survivors and other kekkei-genkai bloodlines, including Kaguya and Yuki lines. Some children may carry an additional kekkei genkai; the Sharingan does not erase those inheritances.

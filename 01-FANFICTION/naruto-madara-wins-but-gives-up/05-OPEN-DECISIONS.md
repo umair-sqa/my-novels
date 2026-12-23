@@ -13,6 +13,8 @@ This file contains only matters not settled by the current AU Canon or the inher
 - Exact wording and enforcement of neutrality and mutual-defence commitments.
 - How the treaty's recognition and non-interference commitments are tested in practice by later political conflicts.
 
+- Follow up the 30/60/90-day repayments, disputed interest, police cells, copied sheets and compensation. Determine what happened to the sixth scroll through evidence. No connection to Root has been proved.
+
 ## Naruto's envoy mandate
 - Appointment instrument, term, accountability, staff, budget, and authority to bind signatories.
 - Whether smaller nations have formal standing in the envoy's work and how disputes between a village and the envoy are resolved.

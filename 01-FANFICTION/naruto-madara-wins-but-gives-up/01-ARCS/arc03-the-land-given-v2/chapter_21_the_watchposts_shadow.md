@@ -1,4 +1,4 @@
-# Chapter 18: The Watchpost's Shadow
+# Chapter 21: The Watchpost's Shadow
 
 "He *waved*?" said the Raikage.
 

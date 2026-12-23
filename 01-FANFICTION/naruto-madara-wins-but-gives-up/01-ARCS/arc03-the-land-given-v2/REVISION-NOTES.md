@@ -1,7 +1,7 @@
 # Arc 3 v2: revision notes
 
 **Status:** Revised draft, not approved. Written Dec 23, 2026 as a copy, then revised the same day after the review on PR #55. The 20 original chapters are unchanged.
-**Length:** 19 chapters.
+**Length:** 22 chapters.
 
 ## Order
 
@@ -20,12 +20,15 @@
 | 11 | The People on the Map | Old 12 |
 | 12 | The Paper and the Border | Old 14 |
 | 13 | The Answer He Can Give | Old 15, first half |
-| 14 | Ink | Old 15, second half, and first scene of old 20 |
-| 15 | The Marker | Old 17, boundary scene |
-| 16 | The Ones Who Leave | Old 13 |
-| 17 | What the Stone Remembers | Old 16, 17 and 18, Zetsu scenes |
-| 18 | The Watchpost's Shadow | Old 19 |
-| 19 | A Place to Begin | Old 20, new last scene |
+| 14 | Board and Lodging | #56, treasury and restitution |
+| 15 | The Short Throw | #56, the storehouse |
+| 16 | The Last Name on the Roll | #56, discharge and clan withdrawal |
+| 17 | Ink | Old 15, second half, and first scene of old 20 |
+| 18 | The Marker | Old 17, boundary scene |
+| 19 | The Ones Who Leave | Old 13 |
+| 20 | What the Stone Remembers | Old 16, 17 and 18, Zetsu scenes |
+| 21 | The Watchpost's Shadow | Old 19 |
+| 22 | A Place to Begin | Old 20, new last scene |
 
 ## New facts that need the author's yes or no
 
@@ -53,13 +56,17 @@ Chapter 6 now separates Sasuke's rejection of the Hokage path from his later cho
 
 ## Days in this arc
 
-Day 1 letter read. Day 2 hearing, Madara, Sasuke leaves. Day 4 watchpost. Day 6 survey. Day 9 road repair. Day 10 mill meeting. Day 12 Sasuke refuses in Konoha. Day 14 the "no" list and the three. Day 17 signing. Day 20 marker. Day 23 Kage meet again. Around day 30, the storehouse.
+Day 1 letter read. Day 2 hearing, Madara, Sasuke leaves. Day 4 watchpost. Day 6 survey. Day 9 road repair. Day 10 mill meeting. Day 12 Sasuke refuses in Konoha. Day 14 the "no" list and the three. Day 16 evening, treasury and stores. Day 17 morning, first payment, discharge, clan withdrawal, forty-second door, then treaty signing. Day 20 marker. Day 23 Kage meet again. Around day 30, the storehouse.
+
+## Issue #56
+
+The withdrawal happens in Arc 3 before the treaty. It stands even if the treaty fails. The personal choice to make the territory home remains for the settlement arc. The new chapters use a one-house vote, a patrol loan and a short-throw exercise as draft details. The sixth scroll’s contents, destination and connection to any other investigation remain unknown. Former Chapters 14–19 are now 17–22.
 
 ## Names added
 
-Kinu (farm widow; husband Tokuzo), Gonta (hauler), Otsune (miller), Jinpachi (the old man who leaves; wife Haru), Hisao (one-armed veteran, keeps the book), Natsuki (girl who wants a school), Tota (boy), Yae (woodlot, says no to the treaty), Fumio (Rivers surveyor), Minase (mill settlement), Kaneda (town in Fire).
+Sumi (treasury), Kinu (farm widow; husband Tokuzo), Gonta (hauler), Otsune (miller), Jinpachi (the old man who leaves; wife Haru), Hisao (one-armed veteran, keeps the book), Natsuki (girl who wants a school), Tota (boy), Yae (woodlot, says no to the treaty), Fumio (Rivers surveyor), Minase (mill settlement), Kaneda (town in Fire).
 
 ## Update if this version is adopted
 
-- Arc 3 README, arc roadmap and NOVEL-INDEX: 19 chapters, new order, "seven months after the war".
+- Arc 3 README and NOVEL-INDEX: 22 chapters, new order, "seven months after the war".
 - AU Canon: any item above that is approved.

@@ -1,4 +1,4 @@
-# Chapter 17: What the Stone Remembers
+# Chapter 20: What the Stone Remembers
 
 They had put a rock on its head.
 

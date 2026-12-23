@@ -38,7 +38,7 @@ Tsunade remains Hokage throughout the emergency and recovery. Six months after t
 
 ## Arc 3 — The Land Given
 
-The Five Kage meet six months after the war to discuss post-war rebuilding: food, roads, ports, water, medical shipments, displaced people, and the limits of cross-border assistance. Naruto attends as the joint envoy of the five villages, with limited authority to communicate and negotiate but no power to command them. Sasuke attends as the intended keeper of the treaty territory and is questioned directly about his intentions and the limits of his authority.
+The Five Kage meet about seven months after the war to discuss post-war rebuilding: food, roads, ports, water, medical shipments, displaced people, and the limits of cross-border assistance. Naruto attends as the joint envoy of the five villages, with limited authority to communicate and negotiate but no power to command them. Sasuke attends as the intended keeper of the treaty territory and is questioned directly about his intentions and the limits of his authority.
 
 Madara enters the conference uninvited. He tells the Kage that he has chosen a tract between the Land of Fire and the Land of Rivers and intends it to be transferred into a self-governing territory for Sasuke. The Fire and Rivers daimyō must execute the land transfer; the Five Kage are expected to recognize the borders and respect the territory's self-government. Madara makes clear that this is his imposed decision, not a freely offered reward. Sasuke is questioned directly and accepts the immediate keeper's duty only after the terms and residents' concerns are addressed. His later personal decision to choose the territory as his home remains for the settlement arc. The Kage challenge Madara's terms but do not attempt an arrest, attack, or military solution they cannot credibly carry out.
 
@@ -46,7 +46,7 @@ The territory's eventual terms remain those in the AU Canon: permanent neutralit
 
 Separate interludes follow Black Zetsu beneath the northern ridge as it searches for traces that may lead it to the seal holding Kaguya. The ridge is not the prison, and its location remains unknown. The conference participants do not know of the search. Black Zetsu remains Madara's creation and pursues this objective independently; it is not Kaguya's agent. The reader learns the objective gradually while Kaguya remains sealed.
 
-In Arc 3 v2, Chapter 6 gives Naruto and Sasuke their private conversation about the Hokage path. Sasuke wants peace for himself and a safe haven he would defend even against Konoha. He has yet to see the land or agree to take the job. The arc establishes the transfer, the immediate keeper's duty, and the political limits. It does not resolve the territory's permanent constitutional form or move Sasuke's later personal decision to choose the land ahead of its proper placement after settlers arrive. Later residents and practical responsibilities give him a reason to choose the territory as his home.
+In the 22-chapter Arc 3 v2 draft, Chapter 6 gives Naruto and Sasuke their private conversation about the Hokage path. Sasuke wants peace for himself and a safe haven he would defend even against Konoha. He has yet to see the land or agree to take the job. Chapter 12 requests the records. Chapters 14–16 expose the clan debt and copied technique, secure the first payment and end both Sasuke's service and the clan's Leaf affiliation. Chapter 17 follows with the treaty. The arc establishes the transfer, the immediate keeper's duty, and the political limits. It does not resolve the territory's permanent constitutional form or move Sasuke's later personal decision to choose the land ahead of its proper placement after settlers arrive. Later residents and practical responsibilities give him a reason to choose the territory as his home.
 
 ## Movement II — The New Balance
 
@@ -79,6 +79,8 @@ The five villages negotiate a lawful, consent-based mandate for cross-border rec
 Nine naturally born children with Sharingan are recovered across multiple locations. Some also carry other kekkei genkai, including Kaguya and Yuki lines. Their individual identities, medical needs, wishes, and family histories must remain distinct. All nine remain in the Uchiha territory, and by the end of the story they take the Uchiha name as a chosen family identity.
 
 ### Arc concept: The Custody Question
+Have the Leaf representative read the withdrawal witnessed by Naruto and Kakashi in Arc 3. Concede that Uchiha descent creates no automatic Leaf membership. Sasuke must accept the same limit on his own authority. Give each child a hearing on family ties, care, safety and wishes before resolving placement.
+
 Competing claims are brought before a forum whose authority must be agreed in advance. The case tests whether the new territory can protect children without treating them as property of a clan, state, or benefactor.
 
 ## Movement IV — A State Must Earn Its Name

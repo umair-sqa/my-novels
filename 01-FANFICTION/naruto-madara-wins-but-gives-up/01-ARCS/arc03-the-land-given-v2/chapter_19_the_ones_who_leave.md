@@ -1,4 +1,4 @@
-# Chapter 16: The Ones Who Leave
+# Chapter 19: The Ones Who Leave
 
 Jinpachi had sold his house for less than it was worth, and he'd got up before dawn to sweep it.
 

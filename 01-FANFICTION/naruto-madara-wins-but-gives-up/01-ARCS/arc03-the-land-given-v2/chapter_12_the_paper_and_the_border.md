@@ -92,6 +92,24 @@ He heard himself. For a second something passed over his face that was almost a 
 
 "The transfer can be signed today," said Minato. "So can the recognition. Sasuke's page is a separate sheet. It could wait."
 
+"Who has my service record?" Sasuke asked.
+
+Minato looked up. "The Leaf. Why?"
+
+"If you send me an order the day after I sign that sheet, who do I answer to?"
+
+"The keeper can't be under orders from any village," said Gaara.
+
+"Tell that to the man who has my number in his book." Sasuke turned back to Minato. "I want to see it. And the clan roll. Who looks after the accounts?"
+
+"Our treasury holds them. At least, that's where I'd start."
+
+"Start there. Find out what came out of the meeting hall the night my family died. I want to see what you've still got when I get back."
+
+Minato wrote something on the cover of his folder. He tore it off and handed it to the clerk nearest the door. "Take that to the registrar. Tell her to start today. I'll see the treasurer myself."
+
+"And in the meantime," said the lord of Rivers, "we sign our part and go home?"
+
 "No!" That was Mei. She'd half risen. "If those are signed and his isn't, then the land belongs to nobody at all. There's a man on that ridge who wrote *if you refuse*. I won't have my name on it with a hole in the middle."
 
 "Then you'd rather he sign something he doesn't believe in?"
