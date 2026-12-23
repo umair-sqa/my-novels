@@ -35,6 +35,7 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 29. The Five Kage Summit happens in the background. Sasuke is not there and it gets no full scene.
 30. The summit reaches Sasuke as a short report in Arc 7. Danzo was caught there using Shisui's eye, as in canon. He goes into hiding straight after, has no role in the war, and is not declared rogue until later.
 31. While Danzo lives, the Root seal stops his people from speaking about him. Someone breaks it.
+32. The revived Shisui already has newly grown eyes, so he does not need the stolen one back.
 
 ## PROPOSED additions (awaiting approval)
 
@@ -47,7 +48,7 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 - The settlement with Konoha includes the remains of every buried Uchiha, which supplies the DNA for the revival.
 - The elders call the land worthless after Pain's attack. Sasuke wants the price from before it, paid in instalments.
 - Danzo's influence on Itachi was a push, not total control. Otherwise the house arrest makes no sense.
-- Shisui, once revived, tells the clan about his stolen eye. He later hunts Danzo down and takes it back, and the eye is the proof used in Itachi's judgement.
+- Shisui, once revived, tells the clan about his stolen eye. He later hunts Danzo down and takes the old eye as proof for Itachi's judgement, then destroys it.
 - The body is a trade made in Arc 10: Orochimaru gets the Sharingan and keeps the revival secret.
 - He is also the first full test of a modified body, before Sasuke risks it on his family.
 - Orochimaru is the one who breaks the Root seal (31). He knows cursed seals, once worked with Danzo, and is in Sasuke's debt for his new body.

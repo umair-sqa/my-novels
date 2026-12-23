@@ -47,6 +47,6 @@ Arc titles are working titles.
 5. The council believes Konoha is hiding him, and both sides come close to war.
 6. Orochimaru breaks the Root seal. Sai and older Root members can finally speak. Their testimony proves what Danzo did and gives up his hiding places.
 7. Konoha declares Danzo a rogue ninja.
-8. Shisui hunts him down and takes back his eye.
+8. Shisui hunts him down and takes the stolen eye. He already has regrown eyes and does not need it. He takes it as proof for Itachi's judgement and so nobody can use it again.
 
 AUTHOR: the demand and the reveal (3), Danzo being in hiding and declared rogue only later (4, 7), and the seal being broken (6). The other details, including who breaks the seal, are PROPOSED.
