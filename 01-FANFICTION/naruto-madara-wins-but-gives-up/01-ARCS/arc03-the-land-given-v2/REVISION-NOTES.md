@@ -49,7 +49,7 @@
 
 ## Review comments on PR #55
 
-All followed except one. Chapter 6 keeps Sasuke unsure about becoming Hokage, because the roadmap saves that decision for the settlement arc.
+Chapter 6 now separates Sasuke's rejection of the Hokage path from his later choice of a permanent home. He tells Naruto what peace would mean to him and whose orders he would challenge to protect it. In Chapter 8 he still needs to learn what the people living there want.
 
 ## Days in this arc
 

@@ -62,9 +62,27 @@ Naruto let out a laugh, a real one, that made one of the workmen turn round. It 
 
 "So do you still want it?"
 
-"I don't know." It came out rough. "I spent this winter putting hinges on doors. I hadn't thought about it in weeks. Then you walk in with that piece of paper, and it says I can't, and I wanted to break your nose."
+"No."
 
-"My nose?"
+Naruto's heel stopped against the stone.
+
+"Since when?"
+
+"Your father's ceremony. I was standing there watching him take the hat, and all I could think was how glad I was it wasn't me."
+
+"You could've told me."
+
+"I just did."
+
+"Then yesterday, when I brought you the letter..."
+
+"I wanted to break your nose."
+
+"But you just said..."
+
+"I'd already made up my mind, Naruto. I wanted to be the one who got to tell you."
+
+Naruto looked down at him. "Hang on. Why *my* nose?"
 
 "It was closest."
 
@@ -120,6 +138,70 @@ Sasuke straightened up from the basin. He shook the water off his hands.
 
 "Tell yourself you'd have lost."
 
+"I'm serious, Sasuke." Naruto slid off the rim. "You know what I want. I've been yelling it in your ear since we were kids. What do you want?"
+
+Sasuke looked up at the roof. One of the workmen had gone down for a longer rope.
+
+"A little peace."
+
+"Yeah. We all..."
+
+"For me," Sasuke said.
+
+Naruto shut his mouth.
+
+"Yesterday, before you came, I was trying to remember if there was any rice left in the house." He picked a sliver of wood out of his palm. "I used to lie awake half the night trying to work out how I was going to kill my brother. Yesterday I was worried about what I was going to have for supper."
+
+He flicked the sliver into the water.
+
+"I want a few more days like that."
+
+Naruto leaned back against the basin beside him. For once he let Sasuke take his time.
+
+"That man Gaara asked me about. The one who ran away from his village. Say he comes to the mill and they give him work. He gets a room somewhere. How long do you think it'll be before he stops checking the road every time a dog barks?"
+
+"Did you ever stop?"
+
+Sasuke glanced at him.
+
+"Sometimes."
+
+Up on the roof the loose end of the rope came sailing over the tiles.
+
+"If I take that land, I want it to be a safe haven. Whoever comes looking for him can tell me what he's done. They don't get to drag him out of bed because somebody back home gave an order."
+
+"And if they come anyway?"
+
+"Then they face me."
+
+"Even if it is Konoha?"
+
+"Yes."
+
+Naruto dug his heels into the gravel. "What if I'm Hokage by then and it's my order?"
+
+"Then you'd better have a damn good reason."
+
+"I might."
+
+"I know." Sasuke turned to face him. "Would you come and tell me yourself?"
+
+"Of course I would!"
+
+"Then I'd hear you out."
+
+"And if you still said no?"
+
+"Would you call them back?"
+
+Naruto started to answer. Across the yard the two men hauled the tarpaulin tight, and a sheet of water came off the roof.
+
+"I'd want to hear his side of it," Naruto said at last.
+
+"Then come down and ask him. Leave the hunters at home."
+
+Sasuke pushed away from the basin.
+
 He had gone about four steps when Naruto called after him.
 
 "Where are you going?"
@@ -134,7 +216,7 @@ He had gone about four steps when Naruto called after him.
 
 "What?"
 
-Naruto had slid down off the basin. He was standing in a puddle with his fists at his sides, and whatever he had been about to say, he visibly swallowed it.
+Naruto was standing in a puddle with his fists at his sides, and whatever he had been about to say, he visibly swallowed it.
 
 "Take my coat," he said.
 

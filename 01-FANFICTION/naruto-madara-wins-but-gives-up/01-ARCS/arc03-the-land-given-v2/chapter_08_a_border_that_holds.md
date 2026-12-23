@@ -82,7 +82,7 @@ They had all stopped to hear. Naruto had, and Gaara, and even Fumio, flat on the
 
 Sasuke wound a loop of the line around his fist.
 
-"I used to be good at that question," he said.
+"A place where I can sleep," he said.
 
 She waited for more. When it didn't come, she made a small sound in her nose and went back to her row.
 
