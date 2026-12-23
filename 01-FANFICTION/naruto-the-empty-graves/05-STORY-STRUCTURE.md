@@ -1,6 +1,6 @@
 # Story Structure
 
-Arc titles are working titles.
+Arc titles are working titles. These 13 arcs cover the revival story. More is planned after Arc 13.
 
 | Arc | What happens |
 |---|---|
@@ -56,6 +56,6 @@ AUTHOR: the order, the overruling, the sentence, and Shisui's evidence and inter
 4. Orochimaru breaks the Root seal. Sai and older Root members can finally speak. Their testimony supports Shisui's evidence and gives up Danzo's hiding places.
 5. Konoha declares Danzo a rogue ninja.
 6. Shisui hunts him down and takes the stolen eye so nobody can use it again. He already has regrown eyes and does not need it.
-7. Final scene: Shisui destroys the eye in front of Itachi, who is still under house arrest.
+7. Closing scene of the arc: Shisui destroys the eye in front of Itachi, who is still under house arrest.
 
 AUTHOR: the demand and the reveal (1), Danzo being in hiding and declared rogue only later (2, 5), and the seal being broken (4). The other details, including who breaks the seal, are PROPOSED.

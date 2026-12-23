@@ -28,3 +28,7 @@ These replace earlier entries where they differ.
 - Added the Reaper step before the four Hokage return, and Itachi hiding the crow in Naruto.
 - Noted that children are included in the 953 with a dormant Sharingan.
 - Chapter 1: Sasuke arrived late, so he can no longer have heard the crowd "all morning".
+
+### After the PR notes
+
+- AUTHOR: the story continues beyond the revival. Arc 13 is no longer treated as the ending.

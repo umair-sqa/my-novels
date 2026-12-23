@@ -18,8 +18,8 @@ The Senju and the Uchiha stood for a thousand years. Then they built a village, 
 
 The question itself is AUTHOR. Using it as the spine of the whole book is PROPOSED.
 
-## Ending
+## End of the revival story
 
 - The clan returns, Itachi is sentenced to permanent house arrest, Shisui then proves Danzo's part in the massacre, and the sentence still stands. (AUTHOR)
-- The novel ends there, or continues with an Otsutsuki enemy. (AUTHOR, choice left open)
-- An Otsutsuki arrival can be the last-page hook for a Book 2. (PROPOSED)
+- The story continues after this. Umair has plans beyond the revival, not yet recorded here. (AUTHOR)
+- An Otsutsuki enemy is one possibility he has mentioned. (AUTHOR, open)

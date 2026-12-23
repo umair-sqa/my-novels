@@ -12,6 +12,6 @@ Nothing here is approved by implication.
 8. **How Danzo's story ends** after Shisui takes the stolen eye.
 9. **The island.** Its name, exact position, size and laws. Check it against the Land of Water, whose islands also lie off the continent.
 10. **Total chapter count.** POV, tense and chapter length are settled (see README).
-11. **Ending:** stop at Arc 13 or continue with an Otsutsuki enemy.
+11. **After Arc 13.** The story continues. Record the author's plans, then check what the first 13 arcs must set up for them.
 12. **Orochimaru and the clan.** He now has Uchiha eyes. Decide where he lives and how the council reacts when it finds out.
 13. **The Reaper.** The First and Second were sealed by the Third in Part 1, and Minato and Hiruzen by their own seals. Approve that Orochimaru frees them, as in canon, before the Hokage scene.
