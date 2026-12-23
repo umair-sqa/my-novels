@@ -1,6 +1,12 @@
 # Phase 2 — Chronology and Life-History Anchors
 
-**Status:** SELECTED WORKING TIMELINE  
+> **Status: SUPERSEDED LEGACY CHRONOLOGY — NOT CURRENT CANON.** This document's 58-chapter structure, 180-year lifespan, age-30 adulthood, age-45 prime, age-126 senescence, age-180 ending, and old opening premise are retired. Retain this file for historical audit only. Do not use its age or chapter assignments in current drafting.
+>
+> Current chronology begins with hatching in CR 612 and the authorized Chapter 20 departure at approximately age eleven in CR 623. The natural lifespan is at least 3,000 years. Later developmental ages and the final date remain OPEN. Use [Full-Series Arc Plan](11-REVISION/FULL-SERIES-ARC-PLAN.md), [Story Book](02-STORY-BOOK.md), [Dragon Biology](04-DRAGON-BIOLOGY.md), and [Juvenile Growth and Flight Reconciliation](11-REVISION/JUVENILE-GROWTH-AND-FLIGHT-RECONCILIATION.md) for current planning.
+>
+> Any historical facts in this file may be reconsidered individually only after explicit reconciliation with current canon.
+
+**Historical status:** Retained for audit history only  
 **Purpose:** Align the 58-chapter structure with the dragon's biology and the changing Cinderfall ecosystem.
 
 ## 1. Age and chapter anchors
