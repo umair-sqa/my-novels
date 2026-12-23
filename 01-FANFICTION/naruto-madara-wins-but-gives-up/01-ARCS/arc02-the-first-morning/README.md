@@ -28,6 +28,9 @@ The arc must show the transition from battlefield survival to organized recovery
 14. [**The Fourth and the Raikage**](chapter_14_the_fourth_and_the_raikage.md) — A greets Naruto, worries about Bee, reunites with Minato, and leaves north to search for Bee. Minato offers to help but is too weak to travel.
 15. [**The Clouds Remember**](chapter_15_the_clouds_remember.md) — Bee returns after searching for Gyūki. Gyūki chooses to return to him. Bee and Minato have their own reunion.
 16. [**The Table Without a Battlefield**](chapter_16_the_table_without_a_battlefield.md) — Mifune reaches Konoha and takes part in a substantive Five Kage–samurai discussion about the alliance and recovery.
+16A. [**The Ones Who Came to Collect**](chapter_16a_the_ones_who_came_to_collect.md) — New draft. Konoha's war funeral, seen by a revived signals clerk with no family. Neji and Hinata collect his marker.
+16B. [**The Ones at Home**](chapter_16b_the_ones_at_home.md) — New draft. Three bereaved households: a widower and two daughters, an old couple, and a father at Obito's grave.
+16C. [**Four Fields**](chapter_16c_four_fields.md) — New draft. Funerals in the Sand, Cloud, Stone and Mist.
 17. [**When the Emergency Ended**](chapter_17_when_the_emergency_ended.md) — Six months pass. Konoha has moved from emergency response into ordinary rebuilding.
 18. [**The Question Tsunade Asked**](chapter_18_the_question_tsunade_asked.md) — Tsunade decides to conclude her tenure for personal reasons: Hashirama's farewell makes her confront what she wants to do with the years she has left. She wants to heal people, not keep running the village.
 19. [**A Village Must Answer**](chapter_19_a_village_must_answer.md) — Konoha consults senior shinobi, clan representatives, and civilian leadership. A civilian who mistreated Naruto has to face Minato.
