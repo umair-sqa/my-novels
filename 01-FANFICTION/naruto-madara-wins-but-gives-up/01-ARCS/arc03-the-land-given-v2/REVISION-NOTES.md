@@ -1,7 +1,7 @@
 # Arc 3 v2: revision notes
 
 **Status:** Revised draft, not approved. Written Dec 23, 2026 as a copy, then revised the same day after the review on PR #55. The 20 original chapters are unchanged.
-**Length:** 22 chapters.
+**Length:** 23 chapters.
 
 ## Order
 
@@ -23,12 +23,13 @@
 | 14 | Board and Lodging | #56, treasury and restitution |
 | 15 | The Short Throw | #56, the storehouse |
 | 16 | The Last Name on the Roll | #56, discharge and clan withdrawal |
-| 17 | Ink | Old 15, second half, and first scene of old 20 |
-| 18 | The Marker | Old 17, boundary scene |
-| 19 | The Ones Who Leave | Old 13 |
-| 20 | What the Stone Remembers | Old 16, 17 and 18, Zetsu scenes |
-| 21 | The Watchpost's Shadow | Old 19 |
-| 22 | A Place to Begin | Old 20, new last scene |
+| 17 | The Whole Sentence | New, Sakura and Sasuke |
+| 18 | Ink | Old 15, second half, and first scene of old 20 |
+| 19 | The Marker | Old 17, boundary scene |
+| 20 | The Ones Who Leave | Old 13 |
+| 21 | What the Stone Remembers | Old 16, 17 and 18, Zetsu scenes |
+| 22 | The Watchpost's Shadow | Old 19 |
+| 23 | A Place to Begin | Old 20, new last scene |
 
 ## New facts that need the author's yes or no
 
@@ -56,18 +57,25 @@ Chapter 6 now separates Sasuke's rejection of the Hokage path from his later cho
 
 ## Days in this arc
 
-Day 1 letter read. Day 2 hearing, Madara, Sasuke leaves. Day 4 watchpost. Day 6 survey. Day 9 road repair. Day 10 mill meeting. Day 12 Sasuke refuses in Konoha. Day 14 the "no" list and the three. Day 16 noon, back in Konoha; treasury in the afternoon, stores in the evening. Day 17 morning, first payment, discharge, clan withdrawal, forty-second door, then treaty signing. Day 20 marker. Day 23 Kage meet again. Around day 30, the storehouse.
+Day 1 letter read. Day 2 hearing, Madara, Sasuke leaves. Day 4 watchpost. Day 6 survey. Day 9 road repair. Day 10 mill meeting. Day 12 Sasuke refuses in Konoha. Day 14 the "no" list and the three. Day 16 noon, back in Konoha; treasury in the afternoon, stores in the evening. Day 17 morning, first payment, discharge, clan withdrawal, Sakura, forty-second door, then treaty signing. Day 20 marker. Day 23 Kage meet again. Around day 30, the storehouse.
 
 ## Issue #56
 
-The withdrawal happens in Arc 3 before the treaty. It stands even if the treaty fails. The personal choice to make the territory home remains for the settlement arc. The new chapters use a one-house vote, a patrol loan and a short-throw exercise as draft details. The sixth scroll’s contents, destination and connection to any other investigation remain unknown. Former Chapters 14–19 are now 17–22.
+The withdrawal happens in Arc 3 before the treaty. It stands even if the treaty fails. The personal choice to make the territory home remains for the settlement arc. The new chapters use a one-house vote, a patrol loan and a short-throw exercise as draft details. The sixth scroll’s contents, destination and connection to any other investigation remain unknown. Former Chapters 14–19 are now 18–23.
 
 ## Claude pass, Dec 24, 2026
 
-- **Author decision:** nobody in Konoha or among the Kage raises Sasuke's past crimes (Danzo, the summit, Killer Bee) once Madara has appeared. He is strong and they fear Madara, so they choose not to mention it. He is not pardoned and not charged. Chapters 16 and 17 show the silence. Do not add a pardon or a formal charge.
-- **Author decision:** later chapters must react to the clan leaving. See Chapter 17 (the Kage and the notice; Minato and Naruto), Chapter 18 (Gonta asks about the money) and Chapter 21 (the Leaf can no longer order him).
+- **Author decision:** nobody in Konoha or among the Kage raises Sasuke's past crimes (Danzo, the summit, Killer Bee) once Madara has appeared. He is strong and they fear Madara, so they choose not to mention it. He is not pardoned and not charged. Chapters 16 and 18 show the silence. Do not add a pardon or a formal charge.
+- **Author decision:** later chapters must react to the clan leaving. See Chapter 18 (the Kage and the notice; Minato and Naruto), Chapter 19 (Gonta asks about the money) and Chapter 22 (the Leaf can no longer order him).
 - The clan's money is not for the territory. Sasuke keeps it for "whoever turns up". He knows nothing about the nine children.
 - Sasuke draws on the clan fund before the vote in Chapter 16. The author is fine with that order.
+
+## Sakura, Dec 24, 2026
+
+- **Author decision:** Sakura gets a goodbye scene just before the signing. It is Chapter 17, added by Claude.
+- She stays in Konoha by choice, to run her ward. She plans ten days in Minase in the summer, and asks the three residents, not Sasuke.
+- Whether they become a couple is left open. Nothing in the scene settles it.
+- She treated the two men hurt by the badly copied wire technique from Chapter 15.
 
 ## Names added
 
@@ -75,5 +83,5 @@ Sumi (treasury), Kinu (farm widow; husband Tokuzo), Gonta (hauler), Otsune (mill
 
 ## Update if this version is adopted
 
-- Arc 3 README and NOVEL-INDEX: 22 chapters, new order, "seven months after the war".
+- Arc 3 README and NOVEL-INDEX: 23 chapters, new order, "seven months after the war".
 - AU Canon: any item above that is approved.

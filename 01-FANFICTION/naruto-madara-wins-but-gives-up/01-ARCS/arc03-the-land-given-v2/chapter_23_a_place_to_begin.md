@@ -1,4 +1,4 @@
-# Chapter 22: A Place to Begin
+# Chapter 23: A Place to Begin
 
 Sasuke came down off the northern road after dark, with an ax blister and a smell of smoke on him, and he found that somebody had left a lamp out.
 
@@ -216,7 +216,7 @@ It hung there. Naruto nodded a few times, rapidly, with his lips pushed together
 
 "I know!"
 
-Neither of them had anything to add to that. The sun had come round far enough to reach the floor. It showed up all of the dust, and the stove, and the shelf where somebody might keep a book, so that Hisao could stop carrying it about in his shirt.
+Neither of them had anything to add to that. The sun had come round far enough to reach the floor. It showed up all of the dust, and the stove, and the shelf where somebody might keep a book, so that Hisao could stop carrying it about in his shirt. There was a good dry corner for a hospital bag.
 
 "A kid asked me if I'd stop him," Sasuke said. "Even if somebody wanted the dream back."
 

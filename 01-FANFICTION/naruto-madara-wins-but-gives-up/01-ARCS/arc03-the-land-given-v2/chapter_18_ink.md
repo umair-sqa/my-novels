@@ -1,4 +1,4 @@
-# Chapter 17: Ink
+# Chapter 18: Ink
 
 There was one door left.
 
@@ -6,7 +6,7 @@ He found a dry length of pine under the eaves and cut a new board to replace the
 
 Forty-two.
 
-Sasuke stood in the road with the hammer. The sun was high enough now to shine off the windows of the police compound. Someone had been watering the plant.
+Sasuke stood in the road with the hammer. The sun was high enough now to shine off the windows of the police compound. The plant on his mother's step had dried off already. There was a ring under it where the can had stood.
 
 He heard the footsteps a long way off, because they weren't trying to be quiet.
 
@@ -32,7 +32,9 @@ Naruto set the bundle between his feet and took the hammer in both hands.
 
 "You could come back and do it. It's two days. It's nothing! You could do it at the festival."
 
-Sasuke picked up the bundle and started walking. "If I'm not busy," he said.
+Sasuke picked up the bundle. He already had a canvas bag on his other shoulder, with a hospital stamp on it. Naruto saw the stamp. He opened his mouth, and for once in his life he thought better of it.
+
+"If I'm not busy," said Sasuke, and he started walking.
 
 ***
 
