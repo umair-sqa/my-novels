@@ -139,6 +139,20 @@ This file records **reusable lessons**, not canon. Novel-specific facts belong i
 - Run relevant validation after the final edit.
 - Report what was actually verified and identify anything that remains unchecked.
 
+### 14. Let the biggest event drive every arc after it
+
+**Failure pattern:** A story-changing event happens, then later arcs move on as if it were over. Each arc reads well alone, but together they feel like separate novels. The gap then gets patched with bridging chapters that connect dates and job titles instead of causes.
+
+**Example:** In *Madara Wins but Gives Up*, Madara wins the war and frees everyone. Arc 2 stops naming him after Chapter 13. The first five-chapter version of *The Sixth Chair* names him once, near its end. The freed tailed beasts are argued over in Arc 2 and never mentioned in the Arc 3 v2 draft. Naruto's envoy job was explained by a delivery problem instead of by the fear and weakness that defeat left behind. Claude and ChatGPT both passed these drafts because the scenes and dates worked.
+
+**Prevention:**
+- Before outlining the next arc, write down what the big event changed: who gained or lost power, who is afraid of whom, what is still missing or loose, and what people avoid saying aloud.
+- Give each consequence a place in the plan: shown, resolved, or deliberately held back with a planned payoff. Do not let one vanish by accident.
+- Link arcs with "because of that" or "but then". If only "and then" fits, the cause is missing.
+- Make new jobs, alliances and laws grow out of those consequences.
+- When a transition feels thin, find the missing cause before adding chapters. Then agree on an outline and a chapter limit with the author.
+- When reviewing, search every arc for the main threat and each loose thread. A long silence needs a reason. Good scenes and correct dates do not prove that the arcs form one story.
+
 ## Novel-Specific Lessons
 
 Add a subsection only when a lesson is genuinely specific to one project. Keep project canon in the project's own canon files.
@@ -173,6 +187,7 @@ Before closing a substantial writing task, ask:
 - [ ] Did we read the active project instructions and relevant canon?
 - [ ] Did we verify character knowledge, location, timeline, and physical plausibility?
 - [ ] Did we remove superseded or contradictory versions of revised material?
+- [ ] Do the consequences of the story's biggest event still drive this arc, with no major thread dropped by accident?
 - [ ] Does each scene change something meaningful?
 - [ ] Are character voices and motivations consistent with established development?
 - [ ] Did we run the project's applicable style and validation checks?
