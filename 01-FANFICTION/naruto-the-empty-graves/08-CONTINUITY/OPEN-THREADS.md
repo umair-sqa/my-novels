@@ -10,6 +10,6 @@ Nothing here is approved by implication.
 6. **What does Hiruzen say about Danzo?** Sasuke hears that Danzo acted alone. Show why he still does not go after him.
 7. **Where Karin, Suigetsu and Jugo stand** after Arc 5.
 8. **How Danzo's story ends** after Shisui takes back the eye.
-9. **The nation's name, location and laws.**
+9. **The island.** Its name, exact position, size and laws. Check it against the Land of Water, whose islands also lie off the continent.
 10. **POV and tense, chapter length and total chapter count.**
 11. **Ending:** stop at Arc 13 or continue with an Otsutsuki enemy.

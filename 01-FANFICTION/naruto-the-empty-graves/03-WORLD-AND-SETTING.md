@@ -51,4 +51,13 @@ A six-tomoe Rinnegan in **both** eyes, called the Rinne Sharingan in this novel.
 
 ## The small nation
 
-Ruled by Sasuke, with a clan council that can act without him. Name, location and laws are open. PROPOSED location: the forest he killed reviving Mikoto.
+**AUTHOR:** an island away from the central continent, settled after the war and the withdrawal. Sasuke rules it. The clan council can act without him.
+
+**PROPOSED:**
+
+- The island is uninhabited and claimed by no village, so nobody is displaced and no Kage has a legal objection.
+- Konoha's payments buy ships, seed, tools and building materials.
+- The distance hides the revival. The continent believes two Uchiha live there until the council's demand arrives.
+- Messages and people take days to cross, so the council can act before Sasuke hears of it, and rumours grow before anyone can check them.
+
+Name, exact position, size and laws are open.

@@ -21,7 +21,7 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 15. When Madara becomes the Ten-Tails jinchuriki, Hagoromo appears to Sasuke and empowers him. Naruto receives his share as in canon and has Six Paths Sage Mode.
 16. Sasuke helps seal Kaguya, and he and Naruto free the world together. He does not fight Naruto.
 17. He tells Tsunade he is the Uchiha clan chief and withdraws the clan from Konoha. He asks for the clan's techniques back and for money for its land at market value.
-18. He builds a small nation and rules it. The funds and techniques help.
+18. After the war and the withdrawal he builds a small nation on an **island away from the central continent** and rules it. The funds and techniques help.
 19. He helps Itachi recover while keeping him prisoner.
 20. White Zetsu were once human. Sasuke learns this and uses them anyway. Neither Naruto nor Itachi is part of that decision.
 21. Danzo used Shisui's eye to guide Itachi's thoughts towards the massacre. Itachi still left one ember for the clan.
