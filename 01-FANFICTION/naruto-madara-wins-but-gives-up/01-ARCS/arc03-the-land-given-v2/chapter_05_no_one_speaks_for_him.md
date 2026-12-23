@@ -50,9 +50,9 @@ The Raikage looked to Sasuke.
 
 "Same," said Sasuke. He sounded as if he'd had to bite it off something.
 
-The Raikage looked over at the chair by the wall. "I told my man to make sure we could get hold of you. I thought we were getting the boy I saw on that field."
+The Raikage looked down at the chair he'd taken from Naruto. "I told my man to make sure we could get hold of you. I thought we were getting the boy I saw on that field."
 
-"And him?" said Gaara. "Is he fading too?"
+"And Madara?" said Gaara. "Is he fading too?"
 
 "I don't know," said Naruto. "He might be. You want to be the one who goes up and checks?"
 

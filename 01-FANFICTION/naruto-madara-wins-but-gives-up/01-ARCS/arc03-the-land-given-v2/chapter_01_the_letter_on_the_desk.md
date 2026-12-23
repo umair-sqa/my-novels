@@ -42,7 +42,7 @@ Mei tapped her folder with one nail. "There are coastal traders who know those v
 
 "He wants to rebuild the world with pot sellers," the Raikage said, but he had pulled the map closer to see which valley it was.
 
-They got three things settled before noon. Road reports would be shared, and a bridge that could hold a man but would drop a wagon was going to be marked that way, because Naruto had found a report calling one open and another report about the cart that fell through it. Medicine could cross any border that said yes. Work crews would answer to whoever had asked for them.
+They got four things settled before noon. Road reports would be shared, and a bridge that could hold a man but would drop a wagon was going to be marked that way, because Naruto had found a report calling one open and another report about the cart that fell through it. Medicine could cross any border that said yes. Work crews would answer to whoever had asked for them. And the Stone watch at the fork, which hadn't seen anything with tails since that one night, would go on looking, and would leave it a way out if it came back. Ōnoki agreed to that last part as if he were having a tooth pulled.
 
 It was a good morning's work. Minato watched four of the most powerful people alive drag it out, going back over the bridge, going back over the price of a pot seller’s time, so that nobody would have to be the one to turn the letter over.
 

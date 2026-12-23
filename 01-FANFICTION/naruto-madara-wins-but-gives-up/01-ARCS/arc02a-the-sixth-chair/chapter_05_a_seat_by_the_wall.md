@@ -98,9 +98,7 @@ The Cloud officer pushed a little chair out beside Shikaku's with his foot.
 
 "Put him by the wall," said Stone.
 
-"Put him on the roof for all I care. Who does he have breakfast with?"
-
-"Suppose the next time I turn down a request from the Leaf you come round and ask me again. How do I know who's asking? Suppose I tell you something about the state of our roads that I'd rather your father didn't hear over supper?"
+"Put him on the roof for all I care. Who does he have breakfast with?" The officer turned to Naruto. "Suppose the next time I turn down a request from the Leaf you come round and ask me again. How do I know who's asking? Suppose I tell you something about the state of our roads that I'd rather your father didn't hear over supper?"
 
 Naruto looked at Shikaku. Shikaku was waiting for the answer too.
 

@@ -26,7 +26,7 @@ The baby got the tail off. A little scramble followed. When Okiku had fished the
 
 "I'd sooner hear it," she said. "He'll have the rest of the bird if I let go."
 
-Shikaku read it. The first part was all about how Naruto had got the girls out. The next bit was about the boats getting away on time. At the end it said that on a signal from the inn Naruto had sent a shadow clone out to offer assistance and a misunderstanding had arisen.
+Shikaku read it. Somebody in the commanders' office had written it, and his voice got flatter as he went. The first part was all about how Naruto had got the girls out. The next bit was about the boats getting away on time. At the end it said that on a signal from the inn Naruto had sent a shadow clone out to offer assistance and a misunderstanding had arisen.
 
 "Lovely," Okiku said. "Who's going to tell my nephews?"
 
@@ -56,7 +56,7 @@ There was a laugh from the benches at the back. Naruto had been trying very hard
 
 "Yes, Lord Fourth," said Shikaku.
 
-"Have you sent it?"
+"Has it gone?"
 
 "Yesterday."
 
