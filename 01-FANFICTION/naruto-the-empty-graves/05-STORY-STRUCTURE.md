@@ -1,0 +1,50 @@
+# Story Structure
+
+Arc titles are working titles.
+
+| Arc | What happens |
+|---|---|
+| 1. Two Coffins | Sasuke sees the dead Hokage, Itachi breaks him, and he leaves for Sound |
+| 2. The Flawed Jutsu | He learns Edo Tensei and rejects it as a false revival |
+| 3. Chiyo's Gift | Kabuto reports how Gaara came back. When Team 7 finds Sasuke, he asks Sakura only how Chiyo did it. Animal experiments begin |
+| 4. One Night | He absorbs Orochimaru and takes the labs. He revives Mikoto until dawn, and she tells him about the massacre. His Mangekyo awakens |
+| 5. Ancestor Regression | The three grafts give him the Eternal Mangekyo |
+| 6. Brothers | He defeats Itachi and seals him alive |
+| 7. Too Late | He goes for the Rinnegan. Konan is dead and Obito is gone with the eyes |
+| 8. The War | See below |
+| 9. Withdrawal | He settles accounts with Tsunade and leaves Konoha |
+| 10. The Small Nation | He builds, heals Itachi as his prisoner and modifies the Zetsu |
+| 11. The Return | 970 Uchiha live again |
+| 12. The Council's Demand | The clan goes around Sasuke to demand Danzo, who escapes Konoha |
+| 13. The Ember | Itachi is judged: forgiven, under permanent house arrest |
+
+## Arc 8 in order
+
+1. Sasuke meets White Zetsu early in the war, sees that their bodies can take any form, and starts sealing them in scrolls.
+2. Kabuto summons Shisui and sends him against Naruto. Shisui senses his own eye, takes the crow out of Naruto, frees himself, defeats Kabuto and ends Edo Tensei.
+3. Sasuke arrives after the fight and searches the hideout. The research confirms Zetsu can serve as bodies. He now has 2,000.
+4. He takes Kabuto's cells and separates Orochimaru from himself.
+5. Orochimaru sees the scrolls and asks what he will bring the clan back to. They argue. Orochimaru revives the four Hokage with four Zetsu so they can answer.
+6. Sasuke goes to the battlefield for the Rinnegan, looking for an opening.
+7. There he learns of the Infinite Tsukuyomi. It would take any place he could bring his clan back to, so he starts fighting.
+8. Madara becomes the Ten-Tails jinchuriki. Hagoromo empowers Sasuke and Naruto.
+9. They seal Kaguya and free the world.
+
+## Arc 9: the settlement
+
+"I am the chief of the Uchiha clan. We withdraw from Konoha."
+
+- Every Uchiha technique Konoha holds (AUTHOR)
+- Market value for the clan's land (AUTHOR)
+- The remains of every buried Uchiha (PROPOSED). He does not explain why; Tsunade assumes a proper burial
+
+## Arc 12 in order
+
+1. Sasuke finds traces of control in Itachi's mind and keeps quiet.
+2. Shisui tells the clan that Danzo stole his eye.
+3. The council votes without Sasuke and sends Konoha a formal demand.
+4. Konoha agrees to a trial, but Danzo escapes first.
+5. The council believes Konoha let him go, and both sides come close to war.
+6. Shisui hunts Danzo down and takes back his eye.
+
+The demand (step 3) and the escape (step 4) are AUTHOR. The other steps are PROPOSED.

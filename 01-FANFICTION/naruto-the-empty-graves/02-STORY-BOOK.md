@@ -1,0 +1,44 @@
+# Story Book: Decisions and AU Rules
+
+Franchise baseline: the original Naruto manga, except where this file differs.
+
+## AUTHOR decisions
+
+1. Sasuke briefly sees the Edo Tensei on the roof during the invasion. No Anbu or jonin gossip explains it to him.
+2. The Itachi confrontation stays. Sasuke works out what he saw while in hospital, and joins Orochimaru to investigate.
+3. He learns Edo Tensei and knows it is not a full revival.
+4. After hearing of Chiyo's technique he uses life energy from animals, not humans.
+5. He tries to get Nagato's eyes and fails. He arrives at the aftermath: Obito already has them.
+6. He strengthens his bones with Kimimaro's cells, his flesh with Hashirama's and his vitality with Karin's. The result is **ancestor regression**: without knowing it, he recreates Hagoromo's power and gains the Eternal Mangekyo without Itachi's eyes.
+7. He learns the truth of the massacre, then fights Itachi and seals him instead of killing him.
+8. In the war Kabuto summons **Shisui**, not Itachi. Shisui senses the crow and brings it out of Naruto himself; it does not respond to Itachi's arrangement. Sasuke is not involved in stopping Edo Tensei.
+9. Every Uchiha, Shisui included, was buried. This differs from canon and is needed for the revival.
+10. Sasuke revives Orochimaru by separating him from himself, much as was done with Anko in canon, using cells taken from Kabuto. He researches the hideout.
+11. Orochimaru's question to Sasuke is the reason the four Hokage are revived. Sasuke argues back and wants to know why the village was built.
+12. Sasuke already has his answer in the Hokage scene but does not voice it. The scene must foreshadow it.
+13. Tobirama does not discuss restoring life.
+14. Sasuke has gathered his White Zetsu before he goes to the battlefield. He goes there for the Rinnegan, looking for an opportunity. He does not know Madara's plan beforehand.
+15. When Madara becomes the Ten-Tails jinchuriki, Hagoromo appears to Sasuke and empowers him. Naruto receives his share as in canon and has Six Paths Sage Mode.
+16. Sasuke helps seal Kaguya, and he and Naruto free the world together. He does not fight Naruto.
+17. He tells Tsunade he is the Uchiha clan chief and withdraws the clan from Konoha. He asks for the clan's techniques back and for money for its land at market value.
+18. He builds a small nation and rules it. The funds and techniques help.
+19. He helps Itachi recover while keeping him prisoner.
+20. White Zetsu were once human. Sasuke learns this and uses them anyway. Neither Naruto nor Itachi is part of that decision.
+21. Danzo used Shisui's eye to guide Itachi's thoughts towards the massacre. Itachi still left one ember for the clan.
+22. Sasuke has no reason to hunt Danzo and does not.
+23. When the revived Uchiha learn the truth, they use the clan council to bypass Sasuke and demand Danzo from Konoha. Danzo escapes Konoha.
+24. Itachi is forgiven and placed under permanent house arrest.
+25. Sasuke leads. Fugaku becomes an elder.
+
+## PROPOSED additions (awaiting approval)
+
+- Orochimaru's arms were sealed by the Third, so he needs Sasuke's hands to work the jutsu.
+- Mikoto lives for one night. Her second death awakens Sasuke's Mangekyo.
+- Sasuke absorbs Orochimaru before that experiment and takes over the labs.
+- Sealing Itachi also freezes his illness.
+- Pulling the crow out of Naruto passes as part of Kabuto's order to subdue him. Shisui then uses the eye on himself with the command "Protect Konoha".
+- Sasuke gives Orochimaru four of his own White Zetsu for the Hokage.
+- The settlement with Konoha includes the remains of every buried Uchiha, which supplies the DNA for the revival.
+- The elders call the land worthless after Pain's attack. Sasuke wants the price from before it, paid in instalments.
+- Danzo's influence on Itachi was a push, not total control. Otherwise the house arrest makes no sense.
+- Shisui, once revived, tells the clan about his stolen eye. He later hunts Danzo down and takes it back, and the eye is the proof used in Itachi's judgement.

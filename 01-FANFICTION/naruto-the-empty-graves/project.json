@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "projectId": "naruto-the-empty-graves",
+  "title": "Naruto: The Empty Graves (working title)",
+  "type": "fanfiction",
+  "status": "PLANNING",
+  "genre": "Naruto AU / dark research progression / clan restoration",
+  "storage": {
+    "path": "01-FANFICTION/naruto-the-empty-graves",
+    "chapterDirectory": "07-CHAPTERS"
+  },
+  "legacy": {
+    "folderSlug": "naruto-the-empty-graves",
+    "storagePath": "naruto-the-empty-graves",
+    "stateKey": "naruto-the-empty-graves",
+    "compatibility": "new-project"
+  },
+  "universes": [
+    {
+      "universeId": "naruto",
+      "version": "1.5.0",
+      "relationship": "adapted-franchise"
+    }
+  ],
+  "canonGovernance": {
+    "franchiseSource": "shared-universe-library",
+    "projectOverridesPath": "02-STORY-BOOK.md",
+    "projectOriginals": "project-owned",
+    "proposalsRequireAuthorPromotion": true,
+    "automaticUniverseUpgrade": false
+  },
+  "contentState": {
+    "chaptersCreated": 0,
+    "chapterDraftingAuthorized": false,
+    "scope": "planning-only"
+  }
+}
