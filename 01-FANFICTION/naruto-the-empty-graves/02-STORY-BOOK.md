@@ -26,13 +26,15 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 20. White Zetsu were once human. Sasuke learns this and uses them anyway. Neither Naruto nor Itachi is part of that decision.
 21. Danzo used Shisui's eye to guide Itachi's thoughts towards the massacre. Itachi still left one ember for the clan.
 22. Sasuke has no reason to hunt Danzo and does not.
-23. When the revived Uchiha learn the truth, they use the clan council to bypass Sasuke and demand Danzo from Konoha. Danzo escapes Konoha.
+23. When the revived Uchiha learn the truth, they use the clan council to bypass Sasuke and demand Danzo from Konoha. He is already in hiding, so Konoha cannot hand him over (see 30).
 24. Itachi is forgiven and placed under permanent house arrest.
 25. Sasuke leads. Fugaku becomes an elder.
 26. The island's isolation is deliberate: the Uchiha are too powerful to live among the other villages.
 27. The revival stays secret from the outside world until the council's demand for Danzo reaches Konoha.
 28. Orochimaru's goal was always the Sharingan, so Sasuke gives him a modified White Zetsu body that has it. It carries no special limits, and he does not become a villain because of it.
 29. The Five Kage Summit happens in the background. Sasuke is not there and it gets no full scene.
+30. The summit reaches Sasuke as a short report in Arc 7. Danzo was caught there using Shisui's eye, as in canon. He goes into hiding straight after, has no role in the war, and is not declared rogue until later.
+31. While Danzo lives, the Root seal stops his people from speaking about him. Someone breaks it.
 
 ## PROPOSED additions (awaiting approval)
 
@@ -48,6 +50,6 @@ Franchise baseline: the original Naruto manga, except where this file differs.
 - Shisui, once revived, tells the clan about his stolen eye. He later hunts Danzo down and takes it back, and the eye is the proof used in Itachi's judgement.
 - The body is a trade made in Arc 10: Orochimaru gets the Sharingan and keeps the revival secret.
 - He is also the first full test of a modified body, before Sasuke risks it on his family.
-- The summit reaches Sasuke as a short report in Arc 7: the masked man has declared war, and Danzo was caught using Shisui's eye on the meeting, as in canon.
-- Danzo loses his chance at Hokage and returns to the shadows when Tsunade wakes. Konoha's leaders know he has the eye and stay quiet about it.
-- Nobody knows he also used it on Itachi. That is the new truth in Arc 12.
+- Orochimaru is the one who breaks the Root seal (31). He knows cursed seals, once worked with Danzo, and is in Sasuke's debt for his new body.
+- Konoha keeps Danzo's disappearance quiet out of embarrassment. The demand forces it to admit he has been gone since the summit.
+- Nobody outside Root knows he used the eye on Itachi. That is the new truth in Arc 12.

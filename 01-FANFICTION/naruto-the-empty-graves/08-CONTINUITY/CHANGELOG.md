@@ -8,3 +8,4 @@
 - AUTHOR: Orochimaru receives a modified White Zetsu body with the Sharingan. Test Zetsu drop from 56 to 55.
 - AUTHOR: no limits or control seal on Orochimaru's Sharingan. He is not a future villain.
 - AUTHOR: the Five Kage Summit is background only.
+- AUTHOR: Danzo is exposed at the summit, goes into hiding, has no role in the war and is declared rogue only later. This replaces his escape in Arc 12. Someone breaks the Root seal.

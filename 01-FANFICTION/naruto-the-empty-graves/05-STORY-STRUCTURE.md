@@ -15,7 +15,7 @@ Arc titles are working titles.
 | 9. Withdrawal | He settles accounts with Tsunade and leaves Konoha |
 | 10. The Small Nation | He settles an island away from the central continent, builds, heals Itachi as his prisoner and modifies the Zetsu. Orochimaru receives a modified body with the Sharingan |
 | 11. The Return | 970 Uchiha live again, on the island |
-| 12. The Council's Demand | The clan goes around Sasuke to demand Danzo, who escapes Konoha |
+| 12. The Council's Demand | The clan goes around Sasuke to demand Danzo, who has been in hiding since the summit |
 | 13. The Ember | Itachi is judged: forgiven, under permanent house arrest |
 
 ## Arc 8 in order
@@ -41,10 +41,12 @@ Arc titles are working titles.
 ## Arc 12 in order
 
 1. Sasuke finds traces of control in Itachi's mind and keeps quiet.
-2. Shisui tells the clan that Danzo stole his eye.
+2. Shisui recognises the mark of his own eye, and the clan learns the truth.
 3. The council votes without Sasuke and sends Konoha a formal demand. This is how the world learns the Uchiha are alive.
-4. Konoha agrees to a trial, but Danzo escapes first.
-5. The council believes Konoha let him go, and both sides come close to war.
-6. Shisui hunts Danzo down and takes back his eye.
+4. Konoha has to admit that Danzo has been missing since the summit and that it told nobody.
+5. The council believes Konoha is hiding him, and both sides come close to war.
+6. Orochimaru breaks the Root seal. Sai and older Root members can finally speak. Their testimony proves what Danzo did and gives up his hiding places.
+7. Konoha declares Danzo a rogue ninja.
+8. Shisui hunts him down and takes back his eye.
 
-The demand and the reveal (step 3) and the escape (step 4) are AUTHOR. The other steps are PROPOSED.
+AUTHOR: the demand and the reveal (3), Danzo being in hiding and declared rogue only later (4, 7), and the seal being broken (6). The other details, including who breaks the seal, are PROPOSED.
