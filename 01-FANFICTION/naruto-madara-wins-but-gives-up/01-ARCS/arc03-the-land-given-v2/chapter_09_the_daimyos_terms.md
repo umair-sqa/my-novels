@@ -2,7 +2,7 @@
 
 The Fire Daimyō was feeding his birds, and he did not turn round.
 
-"I confirmed you, you know," he said. "Five weeks ago. My seal was hardly dry. I thought, what a nice, steady young man, and he has already died once, so he will not be wanting much."
+"I've only just confirmed you," he said. "My seal's hardly dry. I thought, what a nice, steady young man, and he has already died once, so he will not be wanting much."
 
 "Your Lordship was generous," said Minato.
 
@@ -54,7 +54,7 @@ A bird scattered husks on the floor. The Fire Daimyō brushed them off the Land 
 
 "I never cared for Danzō. He used to look at my birds." The fan tapped. "But he is a killer, this boy. I have a file. It's as thick as my arm. Attacked the summit. Took up with that Akatsuki. Sworn to murder every last soul in your village, my boy, and that includes your son."
 
-"It did," Minato said. "My son went and got him back."
+"It did," Minato said. "When my son came through the hospital door, Sasuke was right behind him. My wife thanked him for bringing Naruto home."
 
 "And you'd trust him with the widow?"
 

@@ -16,7 +16,7 @@ Naruto had the blanket slung over one shoulder, the four parcels still tied up i
 
 "I'm coming."
 
-But he went up the street first. He walked the whole length of it, and he put his palm flat on each of the doors as he passed. He didn't stop at any of them until he got to the one with the low wall. There was a mark on the post inside, where somebody had once been measured. He stayed there for about as long as it takes to tie a sandal.
+But he went up the street first. He put his palm flat on each door as he passed. At the house behind the low wall he let himself in. He found the little mark on the wall where he'd measured his height and laid two fingers against it, as he had the night he came back from the war. This time he stood with his heels against the wall to see how far he'd grown.
 
 When he came back he held out the hammer.
 
@@ -62,7 +62,7 @@ She stopped.
 
 "What other matter?" he asked.
 
-They'd all had a go at it, that first morning. The summit, and the bridge, and the Raikage's brother. They had asked him about it for an hour. Then somebody had come up the stairs in the rain, and nobody had mentioned it since.
+The first morning they had Sasuke in this room, he'd barely got into his chair before the Raikage was on him about his brother. Then Mei, about the summit and the bridge. Since those wet footsteps on the stairs, none of the five had put the question to him again.
 
 The Raikage's hand had gone to his pinned sleeve. He caught Sasuke watching. He took the hand away and sat down.
 
@@ -132,7 +132,7 @@ A muscle worked in his cheek. They could all see that he hated it.
 
 "Write it," he said.
 
-"It'll still be two days before anybody gets there," the Raikage said. "I haven't changed my mind about that. You've got a road you can't hold and I'm putting my name to it." He signed so hard that the pen split.
+"And if you send a runner to the Leaf," the Raikage said, "two days from now he'll just be getting to the gate. Who holds your road till they get back?" He looked down at the space they'd left for his name. "I'm signing it anyway." He pressed so hard the pen split.
 
 The page had to go round again after that. The rest of them put their seals beside the new line, one at a time, and nobody asked for it to be read out twice.
 
@@ -172,7 +172,7 @@ For a time they listened to the building creak.
 
 It surprised a breath of laughter out of his father. It didn't last. Minato was turning the hat a little, back and forth, by its brim.
 
-"I struck out a clan today," he said. "There are two names on the first page of that book, side by side. The First wrote them himself. It has to be red, she told me. There's a rule about it. In eighty years nobody had ever needed to look it up."
+"I watched her strike out a clan today," he said. "There are two names on the first page of that book, side by side. The First wrote them himself. It has to be red, she told me. There's a rule about it. In eighty years nobody had ever needed to look it up."
 
 "He'd let me in," said Naruto. "He said so."
 

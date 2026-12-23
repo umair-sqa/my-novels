@@ -106,11 +106,15 @@ Gonta came and stood next to Sasuke. He had a rice ball in each fist. He chewed 
 
 Sasuke gave Naruto a look across the grass that ought to have set fire to him. "It's the clan's," he said.
 
-"There's only you in it."
+"There's only you in it. Couldn't you buy the road crew a couple of shovels?"
 
-"Then there's only me to ask. I said no."
+"I brought six."
 
-"You could've paid Yae for her two trees out of what's in your pocket. I'd have taken that. You never said."
+"You've seen how many hands there are down at that bank. We've got men waiting their turn."
+
+"Then I'll take a turn with them. The clan money stays where it is."
+
+Gonta took a bite. "Could've saved yourself a bit of work with your own money, then. Paid Yae for her two trees. I'd have taken that."
 
 "You didn't say pay. You said split."
 

@@ -100,13 +100,9 @@ Minato looked up. "The Leaf. Why?"
 
 "The keeper can't be under orders from any village," said Gaara.
 
-"Tell that to the man who has my number in his book." Sasuke turned back to Minato. "I want to see it. And the clan roll. Who looks after the accounts?"
+"Tell that to the man who's got my number in his book." Sasuke turned to Minato. "I want my record, the clan roll and the accounts. Find out what came out of the meeting hall the night my family died. I'll be back for it."
 
-"Our treasury holds them. At least, that's where I'd start."
-
-"Start there. Find out what came out of the meeting hall the night my family died. I want to see what you've still got when I get back."
-
-Minato wrote something on the cover of his folder. He tore it off and handed it to the clerk nearest the door. "Take that to the registrar. Tell her to start today. I'll see the treasurer myself."
+Minato tore the cover off his folder, wrote a few lines and handed it to a clerk. "Take that to the registrar. I'll see the treasurer myself."
 
 "And in the meantime," said the lord of Rivers, "we sign our part and go home?"
 

@@ -76,7 +76,7 @@ There were small feet on a ladder. She stayed where she was, with one hand aroun
 
 "You don't tell that child one thing about that hill again unless you've told me first."
 
-"No," said Sasuke.
+"You'll hear it from me first," Sasuke said.
 
 She shut the door. The bar went on.
 
@@ -154,15 +154,53 @@ It was Sasuke who gave ground first. He turned away and put his hand flat agains
 
 "What he says in there is mine," he said. "They don't get that. You don't either."
 
-"Okay."
+"Even if he says he's going to do it tonight?"
 
-"What he *does*, you can have. If he so much as looks at the moon wrong. But I ring the mill bell first. These people get out before anybody writes a letter. Then I'll send to you. You take it to the Kage. That's the order."
+Sasuke's hand slid down the frame.
 
-"That's half a day they won't know about."
+"If he says that, you'll hear the bell."
 
-"Then they can be angry for half a day."
+"Which bell?"
 
-"They won't like it. I don't like it."
+"The mill. I get these people moving first. Then I send word to you."
+
+"Why wait? You've got men across the river. They can hear that wheel from the bank. They'll hear a bell."
+
+"And what happens when five villages hear Madara's coming down the hill?"
+
+"They get people out!"
+
+"Which way?"
+
+Naruto looked past him, through the little window. A cart was coming up the road with a load of straw. The man leading the ox had stepped into the ditch to let a woman with a basket squeeze by.
+
+"All right," he said. "You don't want anybody coming up that road."
+
+"I want it empty. Right up to the last kid across the bridge."
+
+"There's kids on the other side too, Sasuke."
+
+The ox stopped to crop the grass. The man gave the rope a tired little tug.
+
+"Have your men pass the warning on as soon as they hear us," Sasuke said. "Tell them to keep the road clear. Nobody comes in on a bell."
+
+"Unless two of the three ask. You signed that."
+
+"I remember what I signed."
+
+"I'll take it back to them," Naruto said.
+
+The cart rattled past. Sasuke waited for him to go.
+
+"And if I hear it," Naruto said, "and I know you're up there alone?"
+
+Sasuke looked at him then. "I was wondering when you'd get to that."
+
+"You think I'm gonna stand on the bank and let him kill you?"
+
+"I think I just told you where the children will be."
+
+Naruto's fingers had gone white around the strap of his pack. "I hate it when you do that."
 
 "I don't like *you* much at the moment," said Sasuke.
 
@@ -180,13 +218,39 @@ It hung there. Naruto nodded a few times, rapidly, with his lips pushed together
 
 Neither of them had anything to add to that. The sun had come round far enough to reach the floor. It showed up all of the dust, and the stove, and the shelf where somebody might keep a book, so that Hisao could stop carrying it about in his shirt.
 
-"A kid asked me if I'd stop him," said Sasuke. "If he did it again. Even if somebody wanted it." He was picking at the frame. "I didn't have an answer. I still don't. You can put that in your report."
+"A kid asked me if I'd stop him," Sasuke said. "Even if somebody wanted the dream back."
+
+"What'd you tell him?"
+
+"Nothing."
+
+Naruto straightened. "Sasuke. You'd stop him."
+
+"Of course I'd try to stop him." He picked a long splinter out of the frame. "He had his mother back in there."
+
+Naruto waited.
+
+"He thought there was something wrong with him for wanting to go back. I told him there wasn't. Then he asked me that."
+
+The splinter broke between his fingers.
+
+"How do I tell him I'd take her away from him?"
+
+Sasuke sat down on the sill. After a while he moved over a little and Naruto sat beside him.
+
+"I asked Obito for mine," Naruto said.
+
+Sasuke looked round at him.
+
+For a while the only sound was the wheel.
+
+"You can put that in your report," said Sasuke.
 
 "I'm not putting that in."
 
 "Why not?"
 
-"Because it's not something he's *doing*," said Naruto.
+"Because you told me," said Naruto. "You didn't tell the five of them."
 
 He let the pack slide off his shoulder at last. He rummaged. He had to take out a shirt, and three packets of noodles, and there was something long at the bottom, rolled in a rag.
 

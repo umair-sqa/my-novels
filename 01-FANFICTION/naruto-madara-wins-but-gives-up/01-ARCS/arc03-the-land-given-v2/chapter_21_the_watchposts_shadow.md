@@ -6,7 +6,7 @@
 
 Nobody seemed to know what to do with this. A clerk had stopped writing, and Mei motioned to her to carry on.
 
-The five of them were back in the room with the seam. It was three days since the stone went in. It had turned cold again, the way it will in spring once everybody has put their coats away. Somebody had lit the brazier, and Ōnoki was sitting almost inside it.
+The five Kage were back in the room with the seam. It was three days since the stone went in. It had turned cold again, the way it will in spring once everybody has put their coats away. Ōnoki had pulled his chair almost into the brazier.
 
 "It's a trick," said the Raikage.
 
@@ -66,7 +66,7 @@ But he'd hitched himself up. He was rubbing a bit of mud between his finger and 
 
 "Ask, though," said the Raikage. "That's what gets me. A fortnight ago the Leaf could've *ordered* him up there."
 
-"A fortnight ago he was mine to order," said Minato. "I signed that away. You all saw the notice."
+"In an emergency I could've tried to call him back into service," Minato said. "I'd have had an interesting time explaining the emergency to Tsunade. Now even that much is gone."
 
 "You didn't have to make such a thorough job of it."
 
@@ -120,7 +120,19 @@ For a moment there was just the sound of the coals.
 
 "Tuesday."
 
-One by one they put their seals on it. The Raikage was the last out of the door. He halted there, with his big shoulders filling up the frame. He'd just seen where he had put his hand.
+One by one they put their seals on it. While Naruto waited for the ink to dry, Mei unfolded Gaara's map and put her nail on a little black square.
+
+"Your pot seller got through," she said. "He came back with a list of what they need."
+
+"What's at the top?"
+
+"Rice."
+
+Naruto looked up at the Raikage. "You know anybody who can drive a cart?"
+
+"You just sent one up there and back," he said. "Ask him what he'd charge."
+
+The Raikage was the last out of the door. He halted there, with his big shoulders filling up the frame. He'd just seen where he had put his hand.
 
 The wood was stained there. It was a water mark, the height of a tall man's grip. They'd scrubbed it. It hadn't shifted.
 

@@ -48,9 +48,13 @@ It was very quiet in the yard.
 
 He didn't seem to have an answer ready. A drip was coming off the edge of the mill roof. It fell four or five times.
 
-"Because somebody read one out about me," he said. "There were five of them, and they all knew it was rotten. And they looked at the window."
+"They read my name out in a room in Konoha. My friend asked them to strike it." He could see Naruto on the step with sawdust on his sandals. "Only one of them would even look him in the eye."
 
-Nobody was looking at the window here. They were all staring straight at him, a hundred of them, and he stood on the cart and let them do it.
+"And that one?" Yae asked.
+
+"He let it stand."
+
+A hundred people were looking straight at Sasuke now. He stood on the cart and let them.
 
 "Give me your pen," he said to Yae.
 
@@ -104,7 +108,7 @@ Sasuke sat on the tail of the cart. He had been told that he had no say in it. O
 
 A bowl appeared at his elbow.
 
-"You could've just signed," said Naruto. He'd come down with him, both days at a dead run, and there were leaves in his hair. "You could've fixed it later."
+"You could've just signed," said Naruto. He'd come south with him, running till dark the first day and losing most of the next morning to a washed-out stretch of road. There were still leaves in his hair. "You could've fixed it later."
 
 "No, I couldn't."
 

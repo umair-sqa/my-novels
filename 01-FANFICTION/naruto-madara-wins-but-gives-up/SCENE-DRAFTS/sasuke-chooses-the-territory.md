@@ -1,9 +1,9 @@
 # Scene Draft — Sasuke Chooses the Territory
 
-**Status:** Dialogue draft; recommended placement identified, exact chapter unassigned  
+**Status** — Superseded draft. Arc 3 v2 Chapter 6 already settles the Hokage question. The text below survives as reference only.
 **Recommended arc:** Movement II — *A Home Without a Village*.  
 **Recommended timing:** Early-to-middle of the arc, after the first displaced residents have begun settling the territory and Sasuke has experienced the practical responsibility of keeping them safe. Place it after the treaty and Clause Six are established, but before the permanent institutions are settled in *The Charter*. This gives Sasuke lived evidence of the home he is choosing rather than making his decision an abstract response to the treaty.  
-**Dramatic function:** This is Sasuke's conscious decision to stop pursuing the Hokage ambition and remain as keeper. Naruto challenges his reasoning and tests whether Sasuke's defensive stance could provoke a conflict with Konoha.  
+**Remaining decision** — Would Sasuke choose to make the territory his permanent home if he were free to leave? Keep the pressure Naruto puts on him about Konoha. Do not repeat the renunciation.
 **Continuity note:** This is not an Arc 2 scene and is not assigned to a numbered chapter yet. Preserve the distinction between preparing to defend the territory and initiating a war. Sasuke's authority as keeper remains bounded by the residents' right to shape their own home.
 
 ---

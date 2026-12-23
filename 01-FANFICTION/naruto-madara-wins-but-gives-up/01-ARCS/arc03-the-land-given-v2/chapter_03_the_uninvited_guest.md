@@ -24,7 +24,7 @@ Sasuke's hands had closed under the table.
 
 "What I dragged off. Your brother cut off a tentacle and let me think it was him. I was the one who got made a fool of." His chin came up. "But I went there to take him. If it had been him, I'd have handed him over. I'm not going to sit here and tell you I wouldn't."
 
-A vein stood out in the Raikage's neck. He stayed on his feet a moment longer. Then he sat, hard enough to make the chair complain, and he stopped shouting, and his eyes did not leave Sasuke's face again for an hour.
+The Raikage sat hard enough to make the chair complain. For the next hour he never took his eyes off Sasuke.
 
 "You attacked a summit," said Mei. "I was at it. You killed the man who was standing in as Hokage."
 

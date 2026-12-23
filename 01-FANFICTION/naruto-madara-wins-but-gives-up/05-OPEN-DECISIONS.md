@@ -25,7 +25,7 @@ This file contains only matters not settled by the current AU Canon or the inher
 - Define day-to-day guardianship, medical consent, and the children's individual rights while preserving the locked outcome: all nine remain in the Uchiha territory and take the Uchiha name by the end of the story.
 
 ## The Recovery Mandate
-- Confirm the wording and exact circumstances of Obito's last request to the Kage before his death. The inherited outline proposes that this request motivates the Recovery Mandate; do not present the proposed wording as an already approved quotation.
+- Decide what prompts the Recovery Mandate. The inherited outline proposes a request from Obito to the Kage, but Arc 2 Chapters 4–6 contain no such request. Leave its existence and wording open until the story establishes a cause.
 - Confirm the tribunal's temporary composition and jurisdiction before the permanent Charter courts exist.
 
 ## Timeline and character checks

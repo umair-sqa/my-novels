@@ -73,7 +73,7 @@ Core engines: water and food, housing, clinic, education, local security, contra
 An investigation into stolen Sharingan and falsified records leads to an abandoned facility connected to Root's legacy. The discovery proves that the war's end did not end the systems that preyed on vulnerable people.
 
 ### Arc concept: The Recovery Mandate
-The five villages negotiate a lawful, consent-based mandate for cross-border recovery work. The mandate must be grounded in a specific request/commitment made before Obito's death, if the inherited outline's proposal is retained. Entry into another country requires that country's consent; recovered people receive neutral care pending a lawful status determination.
+The five villages negotiate a lawful, consent-based mandate for cross-border recovery work. Arc 2 Chapters 4–6 establish no request from Obito to the Kage for this work. Either establish the request on the page before his death or give the villages a later reason to act. Entry into another country requires that country's consent; recovered people receive neutral care pending a lawful status determination.
 
 ### Arc concept: Nine Names
 Nine naturally born children with Sharingan are recovered across multiple locations. Some also carry other kekkei genkai, including Kaguya and Yuki lines. Their individual identities, medical needs, wishes, and family histories must remain distinct. All nine remain in the Uchiha territory, and by the end of the story they take the Uchiha name as a chosen family identity.

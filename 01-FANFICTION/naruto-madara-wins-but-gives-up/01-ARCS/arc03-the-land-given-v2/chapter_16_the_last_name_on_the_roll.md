@@ -12,57 +12,35 @@ The sky over the roofs was turning grey. He put his head under the tap.
 
 ***
 
-There was a line outside the pay window already. At the head of it, with four parcels tied up in a blanket at his feet, stood Sasuke.
+Sasuke was first at the pay window, four parcels in a blanket at his feet. Naruto passed him half the loaf.
 
-"Hey," Naruto said. "Did you get any sleep?"
+"Did you sleep?"
 
 "Some."
 
 "In the house?"
 
-"It's got a bed in it," said Sasuke. "Did you bring anything to eat?"
+"It's got a bed in it."
 
-"Here."
+Sumi counted out the bundles of notes. Sasuke made her count them again, then pushed the lot back through the grille.
 
-He tore the loaf in half. Sasuke took the bigger piece. They ate it standing up, shifting the parcels along with their feet when the woman inside lifted the shutter and asked them to come round to the side.
-
-Sumi was waiting there. She counted the first payment out in banknotes, in bundles so old the bands had gone soft. Sasuke made her count it again. Then he put it straight back through the window.
-
-"I want to open an account."
-
-The woman behind the grille stared at him.
+"Open an account for the clan."
 
 "Well, you could have said."
 
 "I wanted to see it."
 
-He had her make it out to the Uchiha clan. Sumi brought the registrar's written authority for him to draw on the fund and stayed to watch him spend it. The first order he gave her was to pay for the care of the cemetery through the end of the year. The second was for a glazier to come and see about the windows along the canal.
+With the registrar's written permission he paid for the care of the cemetery through the end of the year and sent a glazier to the canal.
 
-"You're still getting those fixed?" Naruto asked.
+"You're still getting those windows fixed?" Naruto asked.
 
 "Somebody put a stone through one while we were away."
 
-He signed for the money. The woman blotted his name, gave him a receipt and called for the next in line.
-
-They crossed the street to the Hokage's building. Upstairs the door to his office stood open. Through it Naruto could see the back of a familiar silver head.
+Sasuke slung the bundle over his shoulder. They crossed the street and climbed the stairs together. Through the open door of the Hokage's office Naruto recognized the back of a silver head.
 
 "Oh," he said.
 
-Kakashi turned a page in his book.
-
-"You knew?" Naruto said.
-
-"Since yesterday."
-
-"And you didn't come get me?"
-
-"You were somewhere between here and Minase, Naruto."
-
-"Oh. Right."
-
-Kakashi closed the book. "I did think about sending Pakkun."
-
-There was a green folder across his knees with a photograph clipped to the front. A boy with a high collar glared out at them. Naruto could remember the day the picture was taken. He'd spent most of it trying to get the paint out of his ears.
+Kakashi turned a page in his book. Across his knees lay a green folder with a photograph clipped to the front. A boy with a high collar glared out at them. Naruto remembered the day they'd had those pictures taken. He'd spent most of it getting paint out of his ears.
 
 Sasuke set the blanket down.
 
@@ -76,25 +54,15 @@ Sasuke set the blanket down.
 
 Naruto laughed. He was the only one who did.
 
-Minato came in from the records room with the village registrar, a long, stooped woman who carried her brushes in her hair. Sumi came up behind her with the treasury copy of last night's agreement. She took Sasuke's receipt to Minato for his initials and handed it back.
+Minato came in with Sumi and the village registrar, a stooped woman who carried her brushes in her hair.
 
-"We've got until noon," Minato said. "The daimyō know we're settling a Leaf matter. They haven't been told the particulars."
+"We've got until noon," he said. "The daimyō know we're settling a Leaf matter. The tally and the records are under guard. You'll get word about the sixth scroll with every payment, even if we find nothing."
 
-"Good."
+"The houses?" Sasuke asked.
 
-"The money's started coming through. The orders on the scrolls went out under my seal. You have my signed undertaking to return the sixth if we find it, and you'll get a report on the search with every payment whether we find it or not. I've had copies of the vault records and the original tally put under guard with the teaching book. Have I missed anything?"
-
-"Who keeps the houses?"
-
-"The deeds stay with the families. Common ground and the hall stay with the clan. The village owns the police equipment it paid for. There's an argument about the building."
-
-"Which part?"
-
-"The cells."
+"The deeds stay with the families. The clan keeps the hall and common ground. We keep the police equipment we paid for. There's an argument about the cells."
 
 "Keep them."
-
-Kakashi looked down at the green folder.
 
 "The graves?" Naruto asked.
 
@@ -142,7 +110,7 @@ Sasuke gave them plenty of time. He went from one face to the next, and he waite
 
 Kakashi took the photograph off. Beneath it was a little square for the date of discharge. He filled it in, turned the folder round and gave Sasuke his pen.
 
-Naruto had gone into the hospital once with a hole in his chest from a fight to get that idiot back. He'd spent years thinking about what it would be like to sit in the Hokage's office and watch somebody put Sasuke back on the rolls.
+Naruto remembered the Chidori going through his chest at the Valley of the End. Even after that he'd spent years imagining this room, this desk, somebody finally putting Sasuke back on the rolls.
 
 He hadn't known there was a square for this.
 
@@ -278,7 +246,7 @@ The awning caught with a clank.
 
 "Write it both ways," Sasuke said. "Being born an Uchiha doesn't make you one of theirs. It doesn't put you under me, either."
 
-The registrar read the whole thing back. The Uchiha gave up their place among the clans of the Leaf and the right to speak in its councils. Konoha released them from service and gave up the right to enroll anyone by descent. Any future ties would have to be made by the people concerned.
+The registrar read it back. The clan surrendered its council seat. The Leaf gave up all claim to service or enrollment by descent.
 
 "And the roll?" Sasuke asked.
 
@@ -300,13 +268,11 @@ The Fourth Hokage put the village seal beside the fan. Kakashi signed as witness
 
 "I'd like that," said Sasuke.
 
-The registrar struck the clan off the active roll in red. They sealed two copies and checked them against the entry in the village book. The registrar took one down to be posted at the mission desk. Sasuke rolled the other round the handle of his father's seal.
-
-The registrar was almost out of the door when he called her back.
+The registrar struck the clan off the roll in red. Sasuke wound his sealed copy round the handle of his father's seal. She was taking the other down to the mission desk when he called her back.
 
 "That other thing. The one my mother signed."
 
-She glanced at Minato. This time she didn't bother looking at the clock.
+This time she didn't look at the clock.
 
 When she came back, Sasuke turned the birth register round so Naruto could see it too.
 

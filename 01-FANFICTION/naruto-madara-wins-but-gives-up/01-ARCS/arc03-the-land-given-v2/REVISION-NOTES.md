@@ -47,7 +47,7 @@
 12. Sasuke signs the residents' agreement before the treaty, and it is bound in too.
 13. Any two of the three residents may call for outside help over Sasuke's head.
 14. The border takes effect when the treaty is signed. The marker only shows where it is.
-15. Sasuke will report what Madara does, not what he says. He warns the residents first, then Naruto, who tells the Kage.
+15. Sasuke keeps family conversations private. A threat to cast the dream again warrants an immediate warning. Naruto will take the mill bell proposal to the Kage. The outside watchers would relay the alarm at once and keep the road clear. The bell alone gives no right of entry.
 16. The second Rinnegan is the right eye. Sasuke's left one was already known.
 
 ## Review comments on PR #55

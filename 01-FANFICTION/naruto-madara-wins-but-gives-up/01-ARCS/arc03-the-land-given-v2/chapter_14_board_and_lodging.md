@@ -72,29 +72,23 @@ She didn't have to lean over to see which one he meant.
 
 She cleared the cakes away. Out of a long tin she shook a roll of paper so wide that Naruto had to get up and go round to the other side to hold it flat.
 
-There were two handprints in black at the bottom. Above them two men had sworn to the count of the money in the strongroom under the meeting hall. Someone had written the hour beside the second print. A quarter to midnight.
+Two black handprints at the foot of the page vouched for the count. The hour beside them was a quarter to midnight.
 
 Sasuke knew the date.
 
 "Who went in?"
 
-"A team from village stores and two treasury men. That's my predecessor's hand on the left. They brought out three chests. The seals were whole when they got here."
+"Village stores and two of ours. That's my predecessor's hand on the left. Three chests, all sealed."
 
 "What else did they take?"
 
 "From the hall? There's another list. Let me get through this one."
 
-The first chest held the police payroll. The second held money left with the clan by individual households. The third was the clan's own. Dues, rents from the shops along the canal, the proceeds of a timber sale. Enough, when Sumi told him what a carpenter earned in a day, to have put a sound roof on every house in the district several times over.
+The police payroll had gone back to the village after the last wages were paid. The second chest held family deposits, still waiting for somebody to claim them.
 
-"All three came in for safekeeping," she said. "The police money went back to the village after the last wages were paid. The deposits are still here. A family can claim its share if it can show title."
+"Leave those alone," Sasuke said.
 
-"Who gets it if nobody comes?"
-
-"At present? Nobody."
-
-"Leave it that way."
-
-She nodded. "Now the third."
+The third belonged to the clan. Dues, shop rents, a timber sale. Enough to have roofed the whole district several times over.
 
 Naruto felt underneath the roll for another page.
 
@@ -138,7 +132,7 @@ She laid them out. There was the sum, down to the last ryō.
 
 Naruto was still holding the corners. "So pay it back. You know how much."
 
-"If I pay it all tomorrow," Minato said, "the men laying the water main in the east ward go home on Friday."
+"If I pay it all tomorrow," Minato said, "the men laying the water main in the western residential block go home on Friday."
 
 "You said that was the first thing you were going to fix," said Naruto.
 
@@ -160,15 +154,9 @@ Sumi drew breath. Minato held out his hand for the pencil.
 
 ***
 
-They lost the new roof on the administration building first.
+They lost the new roof on the administration building first. Minato tried to give up two gates as well, but Sumi had already paid for the wood.
 
-It got them a surprisingly long way. Then Minato put a line through a set of gates for the west road and Sumi put them back because the village had already paid for the wood. Naruto went down the hall in search of food and came back with a pot of tea and the news that the men outside wanted to go home.
-
-"Tell them to go," Minato said.
-
-"I did. They want to hear it from you."
-
-Minato went to the door.
+When he stepped out to tell the guards they could go home, Sumi leaned across the table.
 
 "You could get more out of him today," Sumi said quietly.
 
@@ -186,31 +174,19 @@ When Minato came back Sasuke pushed the pencil across to him.
 
 "The office owes it," Minato said. "Whoever's wearing the hat."
 
-"And all those years you had the use of it?"
+"And the interest?"
 
-"I'll have to argue that one in front of the council."
+"That I'll have to fight for in council."
 
-"Then argue it. Put down that taking the first payment doesn't settle the rest."
+"Then leave it open."
 
-Sumi did the sums twice. She copied the due dates from the wall calendar onto both sheets and added a line reserving the clan's claim for interest. This time, when she gave him the balance, she signed her name underneath it. Minato signed beside her.
+Sumi entered the dates and the balance, leaving the interest open. The registrar had cleared Sasuke, the sole head of house she could find, to receive the money for the clan. Minato signed and sent for the paymaster.
 
-"Who can give me a receipt for the clan?" Sumi asked.
+"And tomorrow when somebody says I've been paid in land?"
 
-"I can," said Sasuke.
+Minato took the pencil back. "I'd like to see us try to pay a debt with somebody else's country."
 
-"He's the only Uchiha head of house we could find on the village roll. He can put money into the common fund," Minato said. "The registrar checked. Make it payable to the clan. He can sign for the deposit."
-
-Minato sent a runner to catch the paymaster before he went home.
-
-"One more thing," said Sasuke. "Tomorrow somebody's going to say I got a country out of this."
-
-"Fire and Rivers are giving up the land," said Minato. "Konoha hasn't paid you a copper for it."
-
-"Put that in too."
-
-Sumi wrote across the foot of both copies that no part of the debt could be paid in land. Minato initialed the addition.
-
-Naruto poured the last of the tea. It was cold. Sasuke drank it anyway.
+He wrote that the village still owed every ryō. Sumi signed beside him.
 
 "Where's the other list?"
 
