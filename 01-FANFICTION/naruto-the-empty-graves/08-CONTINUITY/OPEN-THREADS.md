@@ -12,6 +12,7 @@ Nothing here is approved by implication.
 8. **How Danzo's story ends** after Shisui takes the stolen eye.
 9. **The island.** Its name, exact position, size and laws. Check it against the Land of Water, whose islands also lie off the continent.
 10. **Total chapter count.** POV, tense and chapter length are settled (see README).
-11. **The new world.** Decide whether every Uchiha goes, whether the way back stays open, why the world is empty, and whether this is the same book or a second one.
+11. **The new world.** Decide whether every Uchiha goes, whether the way back stays open, why the world is empty (see the Frieza proposal), and whether this is the same book or a second one.
 12. **Orochimaru and the clan.** He now has Uchiha eyes. Decide where he lives and how the council reacts when it finds out.
 13. **The Reaper.** The First and Second were sealed by the Third in Part 1, and Minato and Hiruzen by their own seals. Approve that Orochimaru frees them, as in canon, before the Hokage scene.
+14. **Dragon Ball crossover.** Choose the era. Decide whether this is the novel that joins the author's other Naruto serial there (decision D-62 in `01-FANFICTION/Rewrite-Naruto-sovereign/rewrite/DECISIONS.md`). If so, two different Sasukes would exist and that needs a rule. The repository has no Dragon Ball reference library yet.

@@ -33,3 +33,4 @@ These replace earlier entries where they differ.
 
 - AUTHOR: the story continues beyond the revival. Arc 13 is no longer treated as the ending.
 - AUTHOR: after the revival Sasuke seeks an empty world for the Uchiha. Arcs 14 to 18 are proposed around it.
+- AUTHOR: the new world connects to the Dragon Ball world. How it connects is proposed only.

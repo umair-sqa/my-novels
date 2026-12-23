@@ -81,4 +81,17 @@ AUTHOR: the demand and the reveal (1), Danzo being in hiding and declared rogue 
 | 17. The Crossing | Goodbyes, including Naruto. Those who choose to go cross over |
 | 18. A New Start | The clan builds a life with no enemy, and finds out how much of the old hatred it carried along |
 
-**PROPOSED question behind the new world:** why is a world this good empty? One answer is that the Otsutsuki have been there before.
+**PROPOSED question behind the new world:** why is a world this good empty? The preferred answer is below. The alternative is that the Otsutsuki have been there before.
+
+## The Dragon Ball connection
+
+**AUTHOR:** the new world leads into the Dragon Ball world.
+
+**PROPOSED:**
+
+- The new world is a planet in the Dragon Ball universe. It is empty because Frieza's army cleared it to sell. The Uchiha have settled on property that somebody owns.
+- The clues come slowly: ruins under the forest, a crater that is too round, then a ship in the sky.
+- The Saiyans mirror the Uchiha. Both were warrior clans destroyed by a power that feared them, with a handful left.
+- The Dragon Balls can grant in one wish what cost Sasuke years, a forest and 2,000 Zetsu.
+- Power resets. Fighters here can destroy planets, so the clan is no longer too powerful for its world.
+- Ki and chakra stay separate systems. What the Sharingan can and cannot read in ki needs a fixed rule before drafting.
