@@ -39,3 +39,4 @@ These replace earlier entries where they differ.
 - AUTHOR: Karin, Suigetsu and Jugo do not cross to the new world.
 - The author raised no changes to the arc steps. They stay PROPOSED until he approves them by name.
 - Chapter 2 drafted. No independent review.
+- Chapter 3, The Dead Speak, drafted. Sasuke leaves the wall in pursuit of Gaara. The roof remains unexplained. Awaiting independent review.
