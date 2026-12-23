@@ -58,7 +58,7 @@ He showed her the bird.
 
 ***
 
-Her name was Chiyo. She kept the inn on the far bank at the fork. She had come upriver on the second return trip because by then she had begun to suspect that the people at the other end couldn't read.
+Her name was Okiku. She kept the inn on the far bank at the fork. She had come upriver on the second return trip because by then she had begun to suspect that the people at the other end couldn't read.
 
 "It's over there we need the pipe. Rivers side. See that?"
 
@@ -94,7 +94,7 @@ Naruto wished his father would take the hat off. It was very difficult to tell w
 
 "I was going down with some mail. They needed a hand so I went on the boat. The guy said they hadn't asked for any pipe and if we left it there he'd have to pay men to watch it. I said fair enough."
 
-"And off you went," said Chiyo.
+"And off you went," said Okiku.
 
 "Yeah."
 

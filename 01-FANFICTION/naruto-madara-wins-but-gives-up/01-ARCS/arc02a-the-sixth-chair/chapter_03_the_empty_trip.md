@@ -6,7 +6,7 @@ The Cloud officer had been asleep. His wife had made him put his uniform on over
 
 There was a map pinned to the wall over the stove. His wife had already put the kettle on.
 
-"Here," said the officer. "Old lime sheds. Sixty-three people and whatever they've got left in the world. We promised them those boats at first light."
+"Here," said the officer. "Old lime sheds. Sixty-three people and whatever they've got left in the world. We promised them those boats for the morning."
 
 Hinata put her finger on the bend above the sheds.
 
@@ -124,7 +124,7 @@ By the time they got her out, both boats were hard against the steps. There were
 
 "Time," said the Cloud officer.
 
-Naruto looked across the river. Chiyo stood at the inn with the child in her arms. There were men running down from the houses with coils of rope.
+Naruto looked across the river. Okiku stood at the inn with the child in her arms. There were men running down from the houses with coils of rope.
 
 "Give me ten minutes."
 
@@ -174,7 +174,7 @@ After a while he put his head in his hands.
 
 ***
 
-Minato arrived in the afternoon with the replacement rope. By then the last eleven lengths were across. Chiyo had hired two fishing boats and had the raft towed over between them. The first thing he did was find the two girls. The second was to go down to the bank, where the families from the sheds were coming ashore on their way to the new houses upriver.
+Minato arrived in the afternoon with the replacement rope. By then the last eleven lengths were across. Okiku had hired two fishing boats and had the raft towed over between them. The first thing he did was find the two girls. The second was to go down to the bank, where the families from the sheds were coming ashore on their way to the new houses upriver.
 
 There were sixty-three of them. Naruto counted.
 

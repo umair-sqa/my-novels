@@ -152,9 +152,9 @@ Sasuke had been thinking about that office too.
 
 For years, whenever he got as far as imagining himself behind the desk, there'd been a man on the other side of it asking him to do something about the Uchiha. He'd had a good many answers for that man. Some of them had kept him going on very long nights.
 
-Yesterday, when the hat changed hands, he'd felt such an enormous relief that he'd had to sit down on the low wall by the gate.
+Yesterday, when the hat changed hands, he'd had to go and sit down on the low wall by the gate.
 
-He'd nearly told Naruto then. Naruto had been standing on tiptoe to see over a woman with a baby, smiling so hard the corners of his eyes had disappeared.
+He'd nearly told Naruto why. Naruto had been standing on tiptoe to see over a woman with a baby, smiling so hard the corners of his eyes had disappeared.
 
 "What?" Naruto said.
 

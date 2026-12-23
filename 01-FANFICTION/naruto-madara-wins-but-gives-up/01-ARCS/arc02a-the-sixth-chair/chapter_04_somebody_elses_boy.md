@@ -236,7 +236,7 @@ The man took another bite.
 
 "Easy enough here. Who's going to catch you out on the road?"
 
-"Give the other guy a way to tell you what I said. Chiyo had to come all the way up here with a baby because you guys kept sending her letters to the pay office."
+"Give the other guy a way to tell you what I said. Okiku had to come all the way up here with a baby because you guys kept sending her letters to the pay office."
 
 The pear stopped halfway to the man's mouth.
 

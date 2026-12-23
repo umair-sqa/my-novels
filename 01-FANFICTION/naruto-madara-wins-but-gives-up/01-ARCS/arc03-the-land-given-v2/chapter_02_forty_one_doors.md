@@ -32,7 +32,13 @@ A cart went by at the end of the street, on the far side of the wall, where peop
 
 "It showed up on Dad's desk six days ago. The Kage read it out this morning. The whole thing."
 
-"All of it."
+"Six days," said Sasuke.
+
+"I knew there was a letter. I knew who it was from. Dad wouldn't let me read it, and he told me to keep my mouth shut." Naruto swallowed. "So I did. We had noodles on Tuesday, and I sat there, and I didn't say anything."
+
+Sasuke looked at the page again. He seemed to be having trouble finding his place.
+
+"They read out all of it?"
 
 "Yeah."
 

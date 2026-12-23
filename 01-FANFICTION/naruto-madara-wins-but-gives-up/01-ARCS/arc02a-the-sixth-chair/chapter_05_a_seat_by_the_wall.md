@@ -82,7 +82,7 @@ He got the fish right this time.
 
 ***
 
-On Monday Chiyo came into the music room to speak against him.
+On Monday Okiku came into the music room to speak against him.
 
 She'd stayed upriver to settle the bill for the boats. The baby had got hold of one of the paper birds and was slowly eating its tail.
 
@@ -98,13 +98,13 @@ Naruto kept his hands in his lap.
 
 "We did," said the Cloud officer. "She's got a place on a survey team. She wants to keep it."
 
-Chiyo looked disappointed.
+Okiku looked disappointed.
 
 "Well," she said. "I'd take him over that fellow from Mist."
 
 "Everybody would," said the woman from Mist.
 
-The baby got the tail off. A little scramble followed. When Chiyo had fished the paper out of his mouth she picked up her things to go.
+The baby got the tail off. A little scramble followed. When Okiku had fished the paper out of his mouth she picked up her things to go.
 
 "Wait," Naruto said.
 
@@ -170,7 +170,7 @@ Naruto had meant to ask them how much it paid. He'd promised his mother he would
 
 His voice came out quite ordinarily. He'd thought it might sound different.
 
-His first trip as envoy took him downstairs to the academy gate. Chiyo was still there, changing the baby on the low wall.
+His first trip as envoy took him downstairs to the academy gate. Okiku was still there, changing the baby on the low wall.
 
 "How do you want us to get word to you?" he asked her.
 
