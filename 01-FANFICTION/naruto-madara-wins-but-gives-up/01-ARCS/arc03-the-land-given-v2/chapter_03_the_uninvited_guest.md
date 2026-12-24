@@ -12,7 +12,7 @@ They had put him at the foot of the table, where all five of them could see him.
 
 "Then ask me something that isn't stupid."
 
-The Raikage came up out of his seat. "You want a question? You walked into my country and dragged my brother out of it. You and your three strays. You tied him up like a pig for market and carried him off to that masked snake, and I sat in my office raging and mourning because I thought he was *dead*!" He slapped the pinned sleeve at his shoulder. It made a flat, empty sound. "And when I came to collect, you set me on fire with something that wouldn't go out. I took this off myself. So you tell me. You tell me why I should let you hold a patch of dirt with *people* on it!"
+The Raikage came up out of his seat. "You want a question? You walked into my country and dragged my brother out of it. You and your three strays. You tied him up like a pig for market and carried him off to that masked snake, and I sat in my office raging and mourning because I thought he was *dead*!" He slapped the pinned sleeve at his shoulder. It made a flat, empty sound. "Then I finally got my hands on you, and those black flames of yours got my arm! I had to cut it off myself! And now you want me to trust you with four hundred *people*?"
 
 The rain ticked in the bucket.
 
