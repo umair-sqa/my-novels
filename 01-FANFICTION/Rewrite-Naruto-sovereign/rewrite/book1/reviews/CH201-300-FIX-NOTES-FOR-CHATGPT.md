@@ -1,5 +1,7 @@
 # Uchiha Sovereign, chapters 201 to 300: fix notes for ChatGPT
 
+> **DONE, December 24, 2026. Do not apply these again.** Claude has put all of Part 1, and writing jobs W-01 to W-06 into the chapters. W-07 (Homura meets Hotaru) waits for Umair. The new rules are D-98 to D-102 in `DECISIONS.md`. The list below is kept as a record; some lines were reworded after pasting.
+
 *Written by Claude, December 24, 2026. The reasons are in `CH201-300-REVIEW-REPORT-v0.1.md`. You can do Part 1 without reading it. Read it before Part 2.*
 
 ## Start here
