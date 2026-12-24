@@ -1,8 +1,8 @@
-# Chapter 21: What the Stone Remembers
+# Chapter 24: What the Stone Remembers
 
 They had put a rock on its head.
 
-It had felt the thing go in. A thud, a shiver of dust, and then a great many feet, and laughing. It had crouched in the dark with its hands over the place where its ears would have been until they were gone.
+It had felt the thing go in, down in its tunnel under the ridge. A thud, a shiver of dust, and then a great many feet, and laughing. It had crouched in the dark with its hands over the place where its ears would have been until they were gone.
 
 "Border," it said now, to the wall. It rolled the word about. "*Border.* Little scratches on the top. They think that's old. They think that's *deep*."
 

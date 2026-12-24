@@ -1,4 +1,4 @@
-# Chapter 22: The Watchpost's Shadow
+# Chapter 25: The Watchpost's Shadow
 
 "He *waved*?" said the Raikage.
 
@@ -6,7 +6,9 @@
 
 Nobody seemed to know what to do with this. A clerk had stopped writing, and Mei motioned to her to carry on.
 
-The five Kage were in Konoha, in the room with the seam, for the last time. They had said they would stay until the stone was in, and see whether the man on the ridge minded. That was three days ago. Now there was a row of packs along the wall. It had turned cold again, the way it will in spring once everybody has put their coats away. Ōnoki had pulled his chair almost into the brazier.
+The five Kage were in Konoha, in the room with the seam, for the last time. They had said they would stay until the stone was in, and see whether the man on the ridge minded. That was three days ago.
+
+Now there was a row of packs along the wall. It had turned cold again, the way it will in spring once everybody has put their coats away. Ōnoki had pulled his chair almost into the brazier.
 
 "It's a trick," said the Raikage.
 
@@ -48,7 +50,9 @@ It was a little while before Minato spoke. He did it quietly, as you'd put a foo
 
 "Ask the ferryman," said the Raikage. "How many arrows did they put in his boat?"
 
-"You could get them out," said the Raikage. "You! I've chased you. I never got a hand on you. You could have that whole valley empty before he'd finished standing up."
+The Raikage had swung round in his chair to look at Minato.
+
+"You could get them out," he said. "You! I've chased you. I never got a hand on you. You could have that whole valley empty before he'd finished standing up."
 
 "If they asked me in, I could bring out two at a time." Minato had plainly done this sum before. "I might manage it ten times. Then I'd fall over."
 

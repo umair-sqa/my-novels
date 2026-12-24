@@ -4,7 +4,9 @@
 
 It was the first question of the morning. Sasuke had not finished sitting down.
 
-They had put him at the foot of the table, where all five of them could see him. Rain ticked in a bucket under the seam in the roof. Naruto was in his chair by the wall with his elbows on his knees, and for once he was sitting on it the right way around.
+It was the morning after the letter had been read out. The five Kage had sent for him to come up to the chamber in the Hokage's tower and answer for himself, and they had put him at the foot of the table, where all five of them could see him.
+
+Rain ticked in a bucket under the seam in the roof. Naruto was in his chair by the wall with his elbows on his knees, and for once he was sitting on it the right way around.
 
 "I didn't ask you for one," Sasuke said.
 

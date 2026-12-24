@@ -1,12 +1,14 @@
-# Chapter 23: A Place to Begin
+# Chapter 26: A Place to Begin
 
 "No wood," said Madara.
 
-"They want you to come down and ask for it." Sasuke had stopped just inside the door of the watchpost. His arms felt too long with nothing in them. "There's three of them. They voted. It was a woman's trees."
+It was four days since the stone went in, and Sasuke had come up the ridge with nothing in his hands.
+
+"They want you to come down and ask for it." Sasuke had stopped just inside the door of the watchpost. "There's three of them. They voted. It was a woman's trees."
 
 "I see."
 
-He was sitting on the floor by a dead fire with the blanket round him. There was a needle in his hand. He had Sasuke's coat across his knees, and he was putting a button back on it, with small, even stitches.
+He was sitting on the floor by a dead fire with the blanket round him. There was a needle in his hand. He had Sasuke's coat across his knees. Sasuke had left it there last time, because the fire was out. Madara was putting a button back on it, with small, even stitches.
 
 "There's deadfall on the west side," said Sasuke. "That's nobody's. I'll show you." The old man's knuckles were blue. He could see the breath coming out of him. "Or you could just come down. It's a yard full of farmers. You ask, and they grumble, and they give you a cartload. You're sick. You can't sit up here all..."
 
@@ -65,6 +67,8 @@ Tota was sitting on his gran's step in a blanket. He had been crying at some poi
 Sasuke stood there for a second. Then he came over and let himself down onto the other end of the step. The stone was freezing.
 
 "She wasn't mad," the boy said. "She just sat down. And she told me who he is." He'd got hold of a corner of the blanket and he was folding it, smaller and smaller. "She said he's the one who did the moon. She said when I had my mum back, that was him. Is it true?"
+
+Sasuke had meant to do that himself. He'd been trying to work out how to say it for nearly three weeks.
 
 There was that lamp at the corner, swinging a little. Moths had found it, even in this cold.
 
@@ -214,7 +218,7 @@ Sasuke's hand slid down the frame.
 
 "Which bell?"
 
-"The mill. I get these people moving first. Then I send word to you."
+"The mill. I've told Otsune and the other two. I get these people moving first. Then I send word to you."
 
 "Why wait? You've got men across the river. They can hear that wheel from the bank. They'll hear a bell."
 

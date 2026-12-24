@@ -4,6 +4,8 @@ The Fire Daimyō had brought his own tea, his own cup and a small bird in a wick
 
 It made eleven people, with the clerks, in the upstairs chamber of the Hokage's tower, which had been a squeeze for six. The seam in the roof had been fixed again. There were two new chairs. Two copies of the treaty lay side by side on the table, and each had a red cord through it.
 
+They had all come to sign it. As far as anyone knew, that was going to take about an hour.
+
 Naruto thought it looked like something you'd leave on a grave.
 
 "Page one," said Minato. "'This agreement was made because of a threat.'"
@@ -12,7 +14,7 @@ Naruto thought it looked like something you'd leave on a grave.
 
 "It's supposed to."
 
-He read the rest. Sasuke listened from the foot of the table with his arms crossed. He'd got in from the south an hour ago. He'd washed, but there was a black line under every fingernail, and his palms were a mess.
+He read the rest. Sasuke listened from the foot of the table with his arms crossed. The two of them had got in from Minase an hour ago. Sasuke had washed, but there was a black line under every fingernail, and his palms were a mess.
 
 Naruto tried to follow it. People kept what they owned. People could go, and take their cart; somebody had put that before everything else. Nobody got dragged into a guard. The old tax stayed with whoever had been owed it, and the lord of Rivers blew his nose loudly at that part. There'd be a small guard and no army. No village would send troops across the line unless it was asked.
 

@@ -195,7 +195,7 @@ This file records **reusable lessons**, not canon. Novel-specific facts belong i
 
 **Failure pattern:** The draft rushes. A scene starts without saying why we are there. A big decision happens off the page and is mentioned later. People state facts they could not know. Dialogue sounds like a narrator. Big news lands and nobody reacts. The author then has to point these out line by line.
 
-**Example:** In *Madara Wins but Gives Up*, Arc 3 v2 goes from the mill (Chapter 13) to a treasury office (Chapter 14) with no reason given. Sasuke's choice to take the Uchiha out of Konoha is never shown. In a draft for *Ember of the Fallen Leaf*, a man in a far port had a nephew who fought in the war, though only the five nations and the samurai did.
+**Example:** In *Madara Wins but Gives Up*, Arc 3 v2 goes from the mill (Chapter 13) to a treasury office (Chapter 14) with no reason given. Sasuke's choice to take the Uchiha out of Konoha is never shown. (Both are fixed now, in Chapters 14 to 18.) In a draft for *Ember of the Fallen Leaf*, a man in a far port had a nephew who fought in the war, though only the five nations and the samurai did.
 
 **Prevention:**
 - **Walk the path before drafting.** Pick the person the reader is following. List everything that happens to them from the end of the last scene to the end of this one: where they go, what they learn, what they feel, what they decide, who they talk to. Skip nothing in the list.

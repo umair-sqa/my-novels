@@ -1,12 +1,18 @@
-# Chapter 14: Board and Lodging
+# Chapter 15: Board and Lodging
 
-The first thing Konoha had bought with Sasuke's money was a pair of sandals for Sasuke.
+They came in through the south gate as the noon bell was going, and Sasuke went straight to the treasury.
+
+It was at the back of the administration building. There was a long table, a window, and a whole wall of tin boxes. When his family died, the village had taken charge of their money, and it had used some of it to bring him up. Four days ago he had asked to see the accounts.
+
+He was leaving, and he was taking everyone with him. Before he said so, he wanted to know what they were owed.
+
+A woman called Sumi had the book open for him. The first thing that Konoha had bought with Sasuke's money was a pair of sandals for Sasuke.
 
 He remembered them. There had been a little iron buckle on the outside of each ankle and for the first week he had put them on the wrong feet so he could reach.
 
 "Those are all right," he said.
 
-The woman from the treasury made a tick with a red pencil.
+Sumi made a tick with a red pencil.
 
 "And the next pair?"
 
@@ -14,7 +20,7 @@ The woman from the treasury made a tick with a red pencil.
 
 "I thought you might have." She ticked those too.
 
-Naruto was asleep with his face on the table. They'd left Minase the morning after the vote. A day and a half at a run, and they'd come in through the south gate as the noon bell was going. He'd eaten three of the little cakes meant for the visitors and gone out halfway through the fourth.
+Naruto was asleep with his face on the table. They had been running for a day and a half. He'd eaten three of the little cakes meant for the visitors and gone out halfway through the fourth.
 
 Sasuke could have done with an hour himself. The columns kept sliding together. He went down the next one with a fingernail.
 
@@ -22,7 +28,7 @@ Rent. Rice. School things. A great many bandages.
 
 "Rent?"
 
-"Your flat," said the woman.
+"Your flat," said Sumi.
 
 "I had a house."
 

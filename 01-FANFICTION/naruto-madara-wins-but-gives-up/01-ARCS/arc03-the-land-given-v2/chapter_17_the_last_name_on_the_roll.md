@@ -1,6 +1,6 @@
-# Chapter 16: The Last Name on the Roll
+# Chapter 17: The Last Name on the Roll
 
-Naruto slept for nine hours, and he was still up in time to meet his mother going out for bread.
+It was the morning of the signing. Naruto had slept for nine hours in his own bed, and he was still up in time to meet his mother going out for bread.
 
 She took one look at him and bought twice as much.
 
@@ -12,7 +12,7 @@ The sky over the roofs was turning grey. He put his head under the tap.
 
 ***
 
-Sasuke was first at the pay window, four parcels in a blanket at his feet. Naruto passed him half the loaf.
+Sasuke was first at the treasury's pay window, with four parcels in a blanket at his feet. Naruto passed him half the loaf.
 
 "Did you sleep?"
 
@@ -85,6 +85,48 @@ The registrar wrote it in. Naruto looked to see if Sasuke had heard. He was watc
 "Before I take this any further," Minato said, "I need to know which question you're asking me. Do you want your own release from Leaf service, or are you withdrawing the Uchiha clan from Konoha?"
 
 "Both. Mine first."
+
+Naruto thought that he'd heard it wrong.
+
+"Both what?" he said.
+
+Nobody answered him. The registrar was standing there with her brush in the air. Sasuke was looking at the desk.
+
+"Hang on. The *clan*? You're taking the whole clan out?" He turned to his father. "Can he do that?"
+
+"He can ask," said Minato. He sounded as if he'd been up all night with it.
+
+"You *knew*?"
+
+"I guessed. He asked for the roll."
+
+"And you didn't say anything?"
+
+"It wasn't mine to say."
+
+Something had gone cold in Naruto's stomach. It was stupid. There was only one Uchiha in Konoha, and he was already going. He'd have a whole country to look after. What did it matter what they wrote down in some book?
+
+But he had thought that there'd be a street. He had lain there by the fire, the night before last, going on and on about who could live in it and how they'd light it up for the festival. And Sasuke had let him.
+
+*What if I'd had a good reason?*
+
+"Oh," said Naruto.
+
+So that was what the books were for.
+
+"But your mum and dad," he said. His voice wasn't working properly. "They were Leaf. And your brother. He did all that so that you'd..."
+
+"I know what he did," said Sasuke.
+
+He said it quite quietly. He had turned his head at last. There were brown marks under his eyes, and he looked as if he had slept on a floor. He was holding himself very straight. He looked like somebody waiting to be hit.
+
+Naruto had about fifty things to say. He could feel all of them, stuck in his throat, one behind the other.
+
+He shut his mouth. It was one of the hardest things he had ever done.
+
+"Okay," he said after a moment. It came out hoarse. "Go on, then."
+
+Sasuke's shoulders came down a little.
 
 Kakashi put his book away.
 
@@ -197,131 +239,3 @@ He knew. His father used to let him stamp the scrap paper after a meeting.
 "No."
 
 He needed one. They gave it to him anyway.
-
-***
-
-"I withdraw the Uchiha clan from Konohagakure."
-
-The registrar's brush moved. A little way down the street a shopkeeper was winding up his awning. It squealed on every turn.
-
-"As chief," Sasuke added. "Put that down."
-
-"I have."
-
-"No more orders through the clan. Nobody sits in a meeting here and speaks for us. And you can take that part out about births."
-
-She looked at Minato.
-
-"Read it," he said.
-
-"'The head of each house shall bring the name of every child born to the house to the village office within thirty days, for entry on the rolls of the Leaf.'"
-
-"My father did that?"
-
-"Your mother did," she said. "I can show you."
-
-"Later."
-
-Naruto still had the photograph in his hand. He turned it over. The number was on the back too.
-
-"What if one of yours wants to come here?" he asked.
-
-"Then they can come."
-
-"And be a Leaf shinobi?"
-
-"If they want to."
-
-"Even if you think it's a lousy idea?"
-
-"Did you listen to anybody who told you it was a lousy idea?"
-
-"Nobody ever told me that!"
-
-Kakashi put up a hand.
-
-"Besides you!"
-
-The awning caught with a clank.
-
-"Write it both ways," Sasuke said. "Being born an Uchiha doesn't make you one of theirs. It doesn't put you under me, either."
-
-The registrar read it back. The clan surrendered its council seat. The Leaf gave up all claim to service or enrollment by descent.
-
-"And the roll?" Sasuke asked.
-
-"After you leave today, we know of no Uchiha still living in Konoha," the registrar said. "That's as far as I'll swear."
-
-"That's as far as I asked."
-
-"There's one thing I'd like you to understand," Minato said. "If you sign that now and the men upstairs walk out over the treaty, you're still out. You could be back here tonight with nowhere to go but a house in a village you no longer belong to."
-
-"I've done that walk before."
-
-Minato's hand came off the page.
-
-Sasuke set the nick toward himself and pressed down.
-
-The Fourth Hokage put the village seal beside the fan. Kakashi signed as witness for the Leaf. Naruto started to write *Envoy* and caught himself.
-
-"Can I just put my name?"
-
-"I'd like that," said Sasuke.
-
-The registrar struck the clan off the roll in red. Sasuke wound his sealed copy round the handle of his father's seal. She was taking the other down to the mission desk when he called her back.
-
-"That other thing. The one my mother signed."
-
-This time she didn't look at the clock.
-
-When she came back, Sasuke turned the birth register round so Naruto could see it too.
-
-"Here," he said, and pointed to the bottom of the page.
-
-Beside his mother's signature, out in the margin, were three little loops.
-
-"She always did that," Sasuke said.
-
-***
-
-Outside, Naruto waited for him at the foot of the stairs.
-
-"You could've told me you were taking the whole clan out," he said.
-
-"I asked for the book right in front of you."
-
-"You asked for a lot of books."
-
-Sasuke shifted the bundle on his shoulder. "Would you have tried to stop me?"
-
-"Yeah."
-
-"That's why."
-
-They went a little way down the street together. The shopkeeper had got the awning up and was setting out trays of oranges.
-
-"How long have you been thinking about it?"
-
-"Since Mei asked if I could turn you away."
-
-"And?"
-
-"I'd let you in. I wanted to be sure you couldn't order me to."
-
-Naruto bought two oranges. He threw one rather hard at the back of Sasuke's head. Sasuke caught it.
-
-"You still coming to dinner when you're here?"
-
-"Does your mother still put tomatoes in the eggs?"
-
-"She only does that when you're coming."
-
-"Oh," said Sasuke.
-
-He walked the rest of the way to the district peeling the orange in one long strip. At the district gate he handed Naruto the bundle.
-
-"Take that up to the conference for me. Keep it with you."
-
-"Where are you going?"
-
-"I've got an hour," Sasuke said. "I can get it done."
