@@ -153,6 +153,20 @@ This file records **reusable lessons**, not canon. Novel-specific facts belong i
 - When a transition feels thin, find the missing cause before adding chapters. Then agree on an outline and a chapter limit with the author.
 - When reviewing, search every arc for the main threat and each loose thread. A long silence needs a reason. Good scenes and correct dates do not prove that the arcs form one story.
 
+### 15. Say where every scene takes place
+
+**Failure pattern:** A scene opens on dialogue or a small detail and never names the place. The writer knows where it is, and the outline says so, but the reader has to guess.
+
+**Example:** In *Madara Wins but Gives Up*, the Arc 3 v2 conference opened with a table, a repaired roof and five chairs. It never said the room was in the Hokage's tower in Konoha, and Umair had to ask where the meeting was. A later chapter called the same place "the conference building". About a dozen other scene openings had the same gap.
+
+**Prevention:**
+- Name the place in the first few lines of every scene. One short phrase is enough: "in the mill yard at Minase".
+- Do it again after every scene break that moves location, even if an earlier chapter already named the place.
+- Opening on dialogue is fine. Put the place in the next line or two.
+- Use one name for one place.
+- If a familiar place should have been destroyed or changed by earlier events, say why it is still there. Example: how the Uchiha district survived Pain.
+- When reviewing, read only the first four paragraphs of each scene and ask: where are we, and who is here?
+
 ## Novel-Specific Lessons
 
 Add a subsection only when a lesson is genuinely specific to one project. Keep project canon in the project's own canon files.
@@ -188,6 +202,7 @@ Before closing a substantial writing task, ask:
 - [ ] Did we verify character knowledge, location, timeline, and physical plausibility?
 - [ ] Did we remove superseded or contradictory versions of revised material?
 - [ ] Do the consequences of the story's biggest event still drive this arc, with no major thread dropped by accident?
+- [ ] Do the first few lines of every scene say where it takes place?
 - [ ] Does each scene change something meaningful?
 - [ ] Are character voices and motivations consistent with established development?
 - [ ] Did we run the project's applicable style and validation checks?
