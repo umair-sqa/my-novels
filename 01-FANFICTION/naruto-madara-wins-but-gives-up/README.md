@@ -1,5 +1,7 @@
 # Naruto: Madara Wins but Gives Up
 
+[Shared Naruto v1.6.0 and this novel’s AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
+
 - **Project ID:** `naruto-madara-wins-but-gives-up`
 - **Status:** ARCS 1–3 WORKING DRAFT — LATER ARCS IN PLANNING
 - **Format:** Long-form Naruto alternate-universe fanfiction

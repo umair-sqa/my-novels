@@ -1,8 +1,8 @@
 # Naruto Shared Universe Reference Library
 
-**Library version:** 1.5.0  
+**Library version:** 1.6.0  
 **Status:** Expanded working reference; research-led, with continuity labels and explicit verification gaps.  
-**Last reviewed:** 2026-12-15
+**Last reviewed:** 2026-12-24
 
 This folder is the shared reference layer for Naruto-related projects in my-novels. It organizes franchise background independently from any one fanfiction's alternate-universe decisions.
 
@@ -29,6 +29,7 @@ This folder is the shared reference layer for Naruto-related projects in my-nove
 | [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md) | Tab routing, editorial decisions and claims withheld pending verification |
 | [17 — Voice, knowledge, infrastructure and mechanics intake](17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md) | Author-supplied character voice, knowledge-state, village, clan, era infrastructure and technique reference; unverified research intake |
 | [18 — Relationships, dialogue, abilities, timeline and evidence supplement](18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md) | Author-supplied relationship evolution, dialogue samples, ability progression, age chronology and evidence register; unverified research intake |
+| [19 — Power system and ability map](19-POWER-SYSTEM-AND-ABILITY-MAP.md) | 24 categories, elemental matchups, technique limits, sequel distinctions and scene checks |
 
 ## Canon governance
 
@@ -42,7 +43,9 @@ This folder is the shared reference layer for Naruto-related projects in my-nove
 
 ## Coverage and limitations
 
-Version 1.5.0 adds two author-supplied writing-reference supplements as separately preserved research intakes: [17 — Voice, knowledge, infrastructure and mechanics](17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md) and [18 — Relationships, dialogue, abilities, timeline and evidence](18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md). Their claims are not yet source-audited and must not be treated as verified library canon. The character directory supplied on 2026-12-15 substantially overlaps the already imported character index; it has not been duplicated or silently treated as a new verified roster.
+Version 1.6.0 adds the power system map as an editorial reference. Its categories and matchup symbols are writing aids. Project pins remain unchanged.
+
+Version 1.5.0 added two author-supplied writing-reference supplements as separately preserved research intakes: [17 — Voice, knowledge, infrastructure and mechanics](17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md) and [18 — Relationships, dialogue, abilities, timeline and evidence](18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md). Their claims are not yet source-audited and must not be treated as verified library canon. The character directory supplied on 2026-12-15 substantially overlaps the already imported character index; it has not been duplicated or silently treated as a new verified roster.
 
 This is an organized working reference, not exhaustive franchise knowledge. The character directory and imported intake claims remain research aids. Chapter/episode ranges, minor character affiliations, bloodline classifications, film placements and Boruto-era developments require source-level verification. See [15 — Coverage gaps and verification plan](15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md) and [16 — Compendium intake and claim audit](16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md).
 
