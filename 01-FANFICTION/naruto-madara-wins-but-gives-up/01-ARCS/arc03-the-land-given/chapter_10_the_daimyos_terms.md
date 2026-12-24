@@ -56,7 +56,7 @@ Minato opened the folder.
 
 "The proposed transfer cannot erase existing property claims. Farms, mills, homes, water rights, and debts must be recorded. Residents need notice. They need to know which court hears a dispute during the transition."
 
-"Which court?" the Fire Daimyō asked. "There is no court."
+"Which court?" the Fire Daimyō asked. "There is no court of law in that territory."
 
 "Then the agreement must say what happens until one exists."
 
