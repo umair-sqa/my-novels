@@ -16,9 +16,9 @@ One of the Fire assessors looked up from his papers.
 
 "By whom?"
 
-"The court."
+"The daimyō's court."
 
-"Then the court can come and walk the land itself."
+"Then the daimyō can come and walk the land himself."
 
 Naruto touched his elbow.
 
