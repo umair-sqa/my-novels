@@ -191,6 +191,21 @@ This file records **reusable lessons**, not canon. Novel-specific facts belong i
 - Keep only the talk that changes something they still control, such as protecting people, preparing, or watching for danger.
 - Put the tension in what comes next: what they watch for, what they hide, and what would make them act.
 
+### 17. Ground every scene, and catch it before the author does
+
+**Failure pattern:** The draft rushes. A scene starts without saying why we are there. A big decision happens off the page and is mentioned later. People state facts they could not know. Dialogue sounds like a narrator. Big news lands and nobody reacts. The author then has to point these out line by line.
+
+**Example:** In *Madara Wins but Gives Up*, Arc 3 v2 goes from the mill (Chapter 13) to a treasury office (Chapter 14) with no reason given. Sasuke's choice to take the Uchiha out of Konoha is never shown. In a draft for *Ember of the Fallen Leaf*, a man in a far port had a nephew who fought in the war, though only the five nations and the samurai did.
+
+**Prevention:**
+- Open each scene so a new reader knows where we are, when it is and why it follows the last one.
+- Show the moment someone decides before you show what they do. If it must be a surprise, plant a clue.
+- For every fact a character states, name how it reached them. Rumours should sound like rumours.
+- Read each line of dialogue aloud. If nobody would say it, or a reader would ask what it means, say the plain thing.
+- After big news, stop for the reaction: body, thought, or something nearly said.
+- Do not rush. Small connecting scenes are welcome, and so is a higher chapter count.
+- Fix these before the author reads the draft. Do not hand him a list of tweaks.
+
 ## Novel-Specific Lessons
 
 Add a subsection only when a lesson is genuinely specific to one project. Keep project canon in the project's own canon files.
@@ -229,6 +244,9 @@ Before closing a substantial writing task, ask:
 - [ ] Do the consequences of the story's biggest event still drive this arc, with no major thread dropped by accident?
 - [ ] Do the first few lines of every scene say where it takes place?
 - [ ] If the characters have no real choice, do they accept it and wait and see instead of debating it at length?
+- [ ] Is every big decision shown on the page, or hinted at before it is revealed?
+- [ ] Could each character really know what they say, and would a person say it that way?
+- [ ] Does big news get a real reaction before the plot moves on?
 - [ ] Does each scene change something meaningful?
 - [ ] Are character voices and motivations consistent with established development?
 - [ ] Did we run the project's applicable style and validation checks?
