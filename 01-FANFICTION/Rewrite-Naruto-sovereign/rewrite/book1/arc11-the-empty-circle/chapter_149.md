@@ -4,179 +4,202 @@
 
 ---
 
-Darui reached the mine mouth at first light with fog still stuck in the pines and a yawn he did not bother to hide.
+The song came up through Darui's sandals before it reached his ears.
 
-The trail had climbed until the air went thin and the pines went sparse. Cloud's seal sat in his vest, dry and honest. The Kage hat stayed in Kumogakure. Hats slowed a man who already moved slow on purpose.
+He stopped on the cart rails with the mine mouth forty paces ahead and dawn fog lying flat over the ore heaps. The rails were trembling. Somewhere under the hill a crowd of people was humming one low note, and every pick in the dark was landing on it.
 
-Karin walked a half step behind with her sensors open and her mouth already sharp. Two Cloud jonin held the rear with paper tags and coil rope. Cee had stayed in the village with the elders and a note against inventing speeches while Darui was busy being lazy.
+"Same tune as the quay," Karin said. She had both arms wrapped round her ribs. "Same braid under it. There's a crowd down there, and they're all asleep."
 
-Ore carts stood empty under the gantry. Rust flaked off the rails when the wind pushed. The air smelled of wet stone, lamp oil, and the copper bite of old lightning strikes on the frame posts.
+"How many?"
 
-Somewhere deep under the mountain a pick struck rock in a steady beat. Then another. Then a dozen. Under the iron came a low hum that belonged in no honest mine.
+"Forty. Fifty. They keep blurring." She squinted at the timbered hole. "Two people in there are awake. They're running."
 
-Darui stopped at the timber brace and tipped his head, listening. The hum sat under the picks like a second shift that never clocked out.
+"Toward us?"
 
-"Same song as the quay reports," Karin said. Her fingers flexed once at her sides. "North braid under it. Loud. Many."
+"Away."
 
-"Mm," Darui said. "Boring tune. Loud house."
+Darui sighed. He had walked all night. His coat smelled of pine sap, and the coffee in his flask had gone cold an hour below the pass.
 
-He rolled one shoulder and let black sparks crawl once across his knuckles for habit, then bank them. Showing off before breakfast wasted a good nap later.
-
----
-
-They went in under the timber without a speech.
-
-Darui kept his hands in his pockets until the first cross tunnel. Laziness worked here as well as grit. Men who hummed while they worked sometimes forgot to watch the quiet visitor who walked like he had all day.
-
-Karin's sensing swept the walls in short pulses. "Fourteen living in the first gallery. Brands on twelve. Two clean. Threads north and a little up. Shallow on the wrists. Deeper on three palms."
-
-"Hold the clean ones," Darui told the jonin without turning. "Alive. Water later."
-
-The first gallery opened on a half circle of miners at the face. Picks rose and fell. Mouths stayed half open around the hum. Eyes stayed on the rock. Sleeve cloth rode up with each swing. Pale rings sat on wrists where sweat had washed the dirt thin.
-
-One foreman in a gray coat glanced toward the tunnel mouth and then back to the face, as if visitors were weather.
-
-Darui took his hands from his pockets.
-
-Black lightning jumped from the gallery posts to the pick heads in a short, ugly chain. Sparks kissed iron and stole the swing. Picks dropped. Men staggered. The hum broke into coughs and one short shout that died when Darui raised two fingers and let another soft crack of black light sit in the air over their heads.
-
-"Cloud," he said, voice flat. "House call. Wrists up."
-
-Karin moved along the line before the foreman found a second thought. Two fingers above each mark. Her jaw set hard enough to show.
-
-"Empty-circle hitch," she said. "North. Same grammar as Sand's sheet and Mist's. These three palms go deeper. Somebody wanted them quiet longer."
-
-Darui wrapped Cloud coil around each marked wrist and left fingers free to work a cup later. Blood taught houses nothing useful before lunch. The two clean miners got ordinary rope and a job carrying water from the barrel by the gantry. Clean hands still had work. Clean hands also watched harder when the marked ones started inventing stories.
-
-The foreman tried a smile that belonged on a quay with better tea. Darui let black light kiss the man's boot lace and burn it through without touching skin.
-
-"Save the smile," Darui said. "Point me at the deep shaft."
-
-The foreman's smile went away. He pointed down the left tunnel where the air went colder and the lamp soot went thicker.
+"Dull," he said, and went in.
 
 ---
 
-They cleared the side rooms on the walk.
+The first gallery was lit with fish-oil lamps, and it was full.
 
-Two clerks in a counting alcove with buyer marks on salt paper and child counts in the margin. Brands under both cuffs. Karin named north and shallow and took the sheets before either clerk could swallow ink. One tried. Darui's black spark popped the pen from his teeth and left a burned taste he would remember.
+Miners stood shoulder to shoulder at the face, men and women and a few boys, swinging together. Their sleeves had ridden up. Every wrist wore a pale ring. Their eyes were open, and rock dust had settled on the wet of them, and not one of them blinked.
 
-A cook in the mess lean-to wore flour on her sleeves. A ring sat under the flour. She wept without sound. Darui ignored the tears and sealed the wrist.
+One boy's hands were bleeding down the haft. He swung again.
 
-Karin checked pathways once and nodded. Unmarked stayed unmarked in the next room: a boy of twelve stacking ore bags with clean hands and eyes too wide. Darui set him on water duty with the other clean pair and told him to keep counting bowls out loud so nobody invented a second count.
+Karin made a noise in her throat and started for him.
 
-"How many more," Darui asked.
+"Wait," Darui said. "What happens if I stop them hard?"
 
-Karin turned a slow circle. Sensors lit and dimmed behind her eyes.
+"I don't know. On the land they fell down." She shoved her glasses up her nose. "Nobody there was holding a pick over somebody's foot."
 
-"Six in the lower galleries. One on the ladder to the deep shaft. The rock under the shaft collar is wrong. Hollow. Cold. Something sticky on the inner rungs."
+So he did it the slow way. He laid a palm on the gantry post and let black lightning run down the iron rail beside the face, thin as thread. It touched the first pick on the upswing and pulled. The pick stuck to the rail and stayed there.
 
-"Mm," Darui said. "Well with manners."
+The woman who had held it brought her empty hands down on nothing. She lifted them, and brought them down again.
 
-He sent one jonin back up the gantry with a short tube for the village: house open, marked heads climbing, collar next. He tucked the buyer sheets into his vest for the land clerks' kind of ink. He kept his walk slow. Rushing a humming house made the hum invent new verses.
+He took the next pick, and the next. It was fiddly work, and he had to walk the whole length of the gallery to do it. By the time the last one clanged onto the rail his shoulder ached, and forty-four people were chopping at the rock with their bare hands.
 
-On the walk to the collar he made the marked line keep their mouths shut. The hum tried to crawl back in under their breath. Darui let a soft crack of black light sit in the air whenever a throat started the tune again. The gallery learned quiet in pieces.
+"That's worse," said the jonin behind him, faintly.
 
-Karin watched those soft cracks with her sensors still lit and said nothing. Her shoulders stayed high. The song sat wrong in her blood and she did not bother to hide it. Darui filed that under useful and left it alone.
+"Yep," Darui said. "Rope. Tie their hands in front, soft. Sit them down in pairs, so each one's got a back to lean on."
 
-One of the Cloud jonin asked whether to gag the deeper palms. Darui shook his head once.
+They sat when they were pushed. They went on humming.
 
-"Gags teach them to hum in their chests," he said. "Sparks teach them to stop. Prefer sparks."
+Karin had the bleeding boy on an ore sack and was picking splinters out of his palm. He was about twelve. His lips moved with the note, and he stared at the lamp.
 
-The jonin shut his mouth. Karin almost smiled and then did not. Mountain work rewarded flat faces.
+"What's your name?" she asked him. She waited as if he might tell her. Then she asked him again.
 
-Darui counted the sealed wrists again against Karin's first sweep and found every count matched. Matched counts made him sleepy in a good way. Invented counts made him work. He preferred sleep. The mountain did not care what he preferred.
+Darui went down the row while his jonin tied knots. He studied their boots. Boots were usually honest. These had been good ones once, resoled twice, and the last soles were worn through to the sock on the left foot only, every pair the same. They had been standing in one place, swinging from one side, for a long time.
 
-Outside, wind pushed fog through the gantry cables and made them sing a thin note that had nothing to do with sleepwalkers. Darui filed the honest noise and kept walking. Honest noise meant the mountain still belonged to weather. The hum meant it belonged to somebody else.
+He crouched by an old man and turned the brown wrist over. Under the ring there was a second mark, a little ink bird, the kind Cloud porters got on their first trip over the pass. His uncle had one.
 
-Karin paused once to press two fingers to a timber brace and listen through wood. "The braid thickens toward the collar," she said. "Whoever cut these rings wanted the deep dark more than the ore."
+"These are ours," he said.
 
-"Then we give them less dark," Darui said. "And more Cloud."
+"Did you think they weren't?" said Karin.
 
----
-
-The deep shaft wore a collar of black rock that refused to match Lightning's ordinary ore seams.
-
-Grips scored the wall. Rope dropped from a ring into dark. Someone had sealed the mouth with pitch and then walked over the seal until hurry looked like weather. Darui brushed grit aside and found the pitch still soft enough to take a print.
-
-Karin knelt at the rim. Sensors wide. "No living pulse past the first bend. The wrist threads keep north through the galleries and skip this hole entirely."
-
-Darui grunted. A house that sang upstairs and hid its mouth elsewhere. Threads that pointed away from the throat that fed them.
-
-He flicked black spark along the hanging line. Pitch clung to every rung. Newer pitch marked stone where hands had pressed hard yesterday. The spark found dry rock and nothing soft waiting.
-
-"Down," he said.
-
-"With you," Karin said. "Sensors first."
-
-He did not argue. Black lightning built a step under their boots and eased them into the dark while her eyes worked. Gallery light died above. Pale sparks crawled the wall so they could see without wasting lamp oil.
-
-Pitch tracked the grips: heavy boot, lighter boot, heavy again. All of it sank. The rock kept no climb story.
-
-Karin paused at a smear of slipped skin oil still wet in the pitch. "Mist's gray coat and her two tar hands. Song optional."
-
-The step set them on a shelf of rock and into a low room sawed from the same black stone. Sleeping boards stripped bare. Hooks empty. Chalk ring on the floor, half wiped, edges still bright from a lazy sleeve.
-
-Dust lay on the boards. The hooks held nothing. Chalk kept a ring somebody had failed to erase.
-
-Farther in, a grate opened on a crawl that smelled older and colder. Darui's spark went through, tasted grit, and met a rockfall older than the pitch. The people on the wall had ignored the grate.
-
-"They kept going into the dark," Karin said. "Or the dark took them past what I can name."
-
-Darui let black light sweep the room twice. Empty. Fresh work. Cloud had arrived after the house finished clearing its throat.
-
-His face stayed still. Laziness sold better with a quiet face.
+He hadn't thought at all. That was the trouble with a long night's walk and a dull errand. He pulled the old man's sleeve down over both marks and buttoned it.
 
 ---
 
-They climbed back to the gallery. The collar stayed open. Marked miners watched the hole as if it might speak.
+The two who were awake had got as far as the collar.
 
-Darui lined the branded workers toward the shaft. Clean hands stood aside with cups and a rag. He sorted faces the way storms sorted: pressure, direction, where rock would split.
+It lay at the end of the lowest tunnel, where Cloud's brown rock stopped and a black rock began. Somebody had sunk a square shaft there and lined its mouth with pitch. The tunnel air slid past Darui's ankles and went down into it, steadily, as if the hole were breathing in.
 
-"Who went into that hole," he asked.
+A foreman in a good leather apron had one leg over the edge. The clerk with him was trying to stuff a thick ledger down his own shirt, and it kept coming out at the bottom.
 
-A pick handle rolled and stopped. One clerk's throat jumped.
+"Morning," Darui said.
 
-Karin closed on him. Sensors still lit. "Pulse climbed on the question. Left path. He knows."
+The foreman looked at the lightning crawling over Darui's knuckles. Then he looked at the shaft. His weight went forward an inch, and back.
 
-Darui tightened that man's coil a hair. Enough for honesty. Short of blood.
+"Don't," Darui said. "I'm tired. I'd have to climb down after you."
 
-"Three people," the clerk said, thin. "Night before last. Gray-coated woman. Pair of tar-handed men. They tore the last ledger pages. Said the deep collar still answered. Stayed under past morning count."
+"She told us to follow when the picks stopped."
 
-"Names," Darui said.
+"Who told you?"
 
-"Buyer marks only," the clerk said. "Nothing for Cloud. She hummed going over the rim."
+"The woman from the coast. She went down two nights ago with a pair of men." The foreman's leg was shaking hard enough to knock pebbles loose. "She cut the last pages out and took them along. She said the house was closed."
 
-Karin's fists closed. "Sleepwalker song."
+"And the ones up there, swinging? Who closes them?"
 
-Darui set that next to the chalk. He had met that hum on roads meant for silence. He left the tune alone down here.
+The foreman wet his lips.
 
-"Marks wait for the cutter," he told the line. "Eat. Drink. Hands off the stone. Cloud keeps this house until sight returns on the strip and the cutter can work."
+"They stop when the hill comes in," he said. "It's what the digging's for. The face is the prop wall."
 
-One miner nodded too fast. Another stared at coil as if rope could explain a ring. The cook's tears had dried into watchfulness.
+It took Darui one breath to see it. Fifty people, humming, each chopping at the stone that held up the roof over their own heads. They must have been at it since the woman left.
 
-Cups went out one at a time under a jonin's tag. Thirst made bad liars. One man tried to hide his mark in a sleeve after drinking. Black spark peeled the cloth back without theater.
+Behind him Karin had stopped moving.
 
-Darui sent the second jonin for bread from the mess. Buyer sheets stayed in his vest. He rolled his shoulders and let a real yawn land, because the hard work had already finished pretending to be soft.
+"Darui," she said.
 
-Before leaving the collar he had Karin put Cloud chalk on the timber and land charcoal beside it. Anyone who came later would fail to call the shaft news. Charcoal stuck under her nails. She left it.
+A crack ran along the tunnel ceiling with the noise of old canvas tearing.
 
-She rinsed her temples, let the sensors fade, and kept the hard edge anyway.
+---
 
-"North braid still loud," she said. "Gallery finished. The braid still points somewhere Cloud has not walked."
+He ran.
 
-"I know," Darui said.
+He was not a man who ran, as a rule. He went back up the tunnel with his shoulder brushing the wall and grit falling into his collar, and he came out in the gallery as the first prop folded.
 
-He circled the gallery once more. Ore dust. Pitch. Lamp soot. Open collar. Sparks tasted the rim again and found only descent.
+The roof sagged a hand's width. Dust came down in curtains. The tied miners sat under it, back to back, humming.
 
-Scuffs ran down the wall and nowhere else. No boot had climbed back into air.
+"Out!" he shouted. "Carry them!"
 
-He set his palm on the black rock at the mouth. Cold. Empty. Pitch soft at the edges under his skin.
+His jonin each grabbed a pair. Karin had the boy over her shoulder and another child by the collar. Darui planted himself under the middle of the sag, slapped both palms on the iron rail, and let go of everything he had been saving.
 
-Karin stood with him. Shadow across the first grip and the print cut clean in pitch.
+Black lightning went up the props. It wrapped them, post and beam and spike, and it bit into the ore seams in the ceiling where the iron ran thick, and it held. The whole gallery lit up violet at the edges. His teeth buzzed. He could feel the hill's weight leaning on him through every nail, patient, in no hurry at all.
 
-Above, in the first gallery where picks still lay, the marked line started humming again under their breath. Soft. The noise a house makes when it decides the Kage has gone deep enough to stop listening.
+"How long can you do that?" Karin yelled.
 
-Darui tipped his head. Black lightning woke along the posts without needing a word.
+"Go away and find out!"
 
-Every miner stopped humming at once, and every face turned up toward the shaft collar where Cloud's quiet man stood watching.
+She went. She came back. They dragged people past him two at a time, by the armpits, by the coat, heels bumping over the rails. He counted because it gave him something to do. Twenty. Twenty-six. A big man got stuck in the timbering, and it took three of them to turn him.
 
+His knees went at thirty. At thirty-eight his nose started to bleed.
+
+"Clerk and the foreman too," he said through his teeth.
+
+"They're *walking*," said the jonin. "They're carrying people."
+
+And they were. The foreman went by with an old woman in his arms and his good apron torn off at the neck. He didn't look at anybody.
+
+"Forty-four," Karin said at last. She was gray with dust from hair to boots, and she had come back in for him when nobody had asked her to. "That's all of them. Can you let go?"
+
+"No."
+
+"What d'you mean, no?"
+
+"If I let go, it falls. If I walk, I let go."
+
+She said a word he hadn't heard since he was a genin. Then she threw his arm across her shoulders, got a fist in the back of his belt, and put his other hand on the rail.
+
+"Hold on to that with your fingers," she said, "and drag your feet."
+
+They went down the rail together, his palm sliding along the iron, the lightning following them prop by prop. Behind them each post he left gave a crack and went down. They came out of the hole into fog and thin sun with the hill roaring at their backs, and it blew them flat on the ore heap, and stones rattled down around them for a long time.
+
+When the last stone had settled, the mine mouth was a slope of rubble.
+
+Darui lay on his back. There was blood in his mustache.
+
+"Rude mountain," he said.
+
+"Shut up," said Karin. She was laughing, or coughing. She had lost a lens.
+
+---
+
+The humming had stopped.
+
+He noticed it when he sat up. The miners lay in rows on the wet grass, with Cloud coats thrown over them. A few had their eyes shut. The boy with the torn hands was looking at them and frowning, as though somebody else had borrowed them and brought them back dirty.
+
+"It stopped when the roof fell," Karin said. "All at once. I felt the braid go slack." She was turning her head slowly from side to side with one eye closed behind the empty rim. "The threads are still on them. They still run north. But nobody's pulling."
+
+"Because the job's done."
+
+"Because whoever's holding the other end thinks they're dead."
+
+Darui thought about that. He didn't care for it. He took out the coffee flask, found it dented but whole, and drank what was in it, cold grounds and all.
+
+Karin had gone back to the boy. She was wrapping his hands in strips off her own shirt tail, and scolding him while she did it, and he was watching her mouth as if scolding were the most interesting thing in the world.
+
+"Haru," he said suddenly.
+
+She stopped with the knot half made. "What?"
+
+"You asked. In there." His voice was a croak. "I could hear you. I couldn't find the way out to say it."
+
+Karin finished the knot. She needed two tries at it. "Well," she said. "Hello, Haru."
+
+The clerk was sitting on an upturned cart with his ledger on his knees. No one had tied him up yet. He held it out when Darui's shadow reached him.
+
+"The last pages are gone," he said. "But I wrote them. I remember some."
+
+"Good. You'll sit down with somebody from the land and remember them slowly." Darui sat beside him, since the cart was there. "What did she want with the shaft?"
+
+"I don't know. We dug it to the black stone and we stopped where she told us. Then we listened." The man's hands had begun to tremble. "That was the job. One of us at the collar every night, to listen, and write down whether it changed."
+
+"Whether what changed?"
+
+"The counting."
+
+Karin had come up on his other side. She stood very still.
+
+"There's nobody down there," she said. "I looked, before the roof went. I went as far as I can go. There's nothing alive in that hole at all."
+
+"No," the clerk agreed. "There never was."
+
+Below the rubble, a second mouth opened on the slope, a slot barely wide enough for a thin man, where the old miners had cut a vent into the shaft. Darui got up and walked down to it. It took him a while. His legs kept arguing.
+
+He knelt and put his face to the slot. Pitch, cold stone, a smell like the inside of an old kettle. There were tar prints on the lip of black rock below, going down. He could see none coming up.
+
+He held up one hand, and the whole hillside went quiet behind him.
+
+For some time he heard only his own blood. Then the dark spoke, so low that it was mostly in his jaw. There was no throat in it, and no breath between the words.
+
+*One,* it said. *Two. Three.*
+
+He waited, with grit running down his neck, and it did not go on to four.
+
+It began again.
+
+*One.*

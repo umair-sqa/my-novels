@@ -1,10 +1,10 @@
 # Chapter 89: The Matron's Lesson
 
-*Stair House, Tōmi. 15 to 16 June, year three.*
+*Stair House, Tōmi. 15 June, year three.*
 
 ---
 
-Near midnight, high in the Stair House, the chalk dust smelled the same as it had when she was nine.
+In the last black hours before dawn, high in the Stair House, the chalk dust smelled the same as it had when she was nine.
 
 Kirie kept her palms on the high sill and watched a skiff hide in the ice notch beyond the breakwater. Three shapes. One oilskin. One wound that favored the left. One left eye that leaked even shut.
 
@@ -136,7 +136,7 @@ On her way to the stair she passed the room of small slates. Yesterday's childre
 
 She paused at a narrow slit window that faced the counting house. The brass bell hung still. Ink-stained men moved in the lane with chalk and clubs. Somewhere east, clone smoke would already be rising if the loud boy had started early. Kirie's mouth almost shaped a warning for them. She kept it for the columns.
 
-The brand pulsed once toward the ice, north and up, a reminder that finishes could be collected from far away. She pressed her palm to her ribs until the pulse dulled.
+The brand pulsed once toward the ice, a reminder that finishes could be collected from far away. She pressed her palm to her ribs until the pulse dulled.
 
 Kirie went to the back stair.
 
@@ -178,7 +178,7 @@ She thought of a winter's rice and a twelve-year-old peddler on the Frost road. 
 
 She put both hands on the bar. Iron bit her palms. Behind the door three scrapes waited, then two, then the wet hitch of a man who would not leave the seam.
 
-She listened once more for the Matron's pointer on the upper boards. Silence. The lamp in the lesson room burned steady. The brand in her palm hummed north and up, a hitch trying to finish her before morning.
+She listened once more for the Matron's pointer on the upper boards. Silence. The lamp in the lesson room burned steady. The brand in her palm hummed, a hitch trying to finish her before morning.
 
 Kirie breathed through her nose. Raised. Fled. Returned. The soft name stayed behind her teeth, unspent, hers.
 

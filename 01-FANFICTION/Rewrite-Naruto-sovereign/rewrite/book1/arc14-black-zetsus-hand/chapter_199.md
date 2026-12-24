@@ -120,7 +120,7 @@ He stopped.
 
 Sasuke's fingers curled at his sides.
 
-He knew the shape of what she was doing. Zetsu had the ledger and the water and a road through every well the Count had ever dug. He had cut *the body* into a sleeping man's neck. And this woman had sat at the bottom of the Count's shaft for twenty years and learned the water's note with her teeth.
+He knew the shape of what she was doing. Zetsu had the ledger and the water and a road through every well the Count had ever dug. He had cut *the body* into a sleeping man's neck. And this woman had sat at the bottom of the Count's shaft for eleven years and learned the water's note with her teeth.
 
 "You're making yourself bait," he said.
 
@@ -154,11 +154,11 @@ His fingers stopped a hair from her skin.
 
 "You have an answer for everything."
 
-"I've had twenty years to think of them."
+"I've had eleven years to think of them."
 
-"Twenty years in his room."
+"Eleven years in his room."
 
-"Twenty years learning his room," she said. "I know where its doors are."
+"Eleven years learning his room," she said. "I know where its doors are."
 
 Sasuke turned away and went to the window. Sleet came against the glass in hard handfuls, and the frame ticked in the wind. His reflection was a pale smear over the dark.
 
@@ -179,6 +179,8 @@ He would spend that eye again tonight without thinking about it. He would spend 
 "Naruto and I can go down that shaft ourselves."
 
 "You can reach it," Haruka said. "You can't hear what it says."
+
+He knew what it said. He had read it off the face of the moon when he was nineteen, *asleep, held, alive*, and he was standing in front of a woman who had listened to that sleeper breathe for eleven years, and he had never told her what it was. His mouth opened. Two Whites were coughing outside the door.
 
 He swung round. "Then what do you want from me?"
 
@@ -284,4 +286,6 @@ He had seen threads pull. He had seen them twist and burn and break under his ha
 
 He had never heard one sing.
 
-For the first time in twenty years, the thread hummed.
+It was four notes short of a song. It was one note, held, very low, and he felt it in his teeth.
+
+The thread was humming.

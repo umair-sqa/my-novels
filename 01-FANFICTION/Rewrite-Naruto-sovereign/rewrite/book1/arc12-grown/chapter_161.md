@@ -12,7 +12,7 @@ A school bell rang once from a low timber hall past the dawn yard. Children spil
 
 He wrote *school, one bell, thirty-odd heads* on the first page of the oilskin book and shut it against his thigh.
 
-The border stone stood where it always had. Two knights in Red coats held the near side with spears upright and faces blank, and four more stood spaced along the ditch and far shoulder. Toki counted the Red coats twice. Forty was the number Darui had given him for the first Red company. He saw six on this post and filed the rest for later.
+The border stone stood where it always had. Two knights in Red coats held the near side with spears upright and faces blank, and four more stood spaced along the ditch and far shoulder. Toki counted the Red coats twice. Forty was the number Darui had given him for the first Red company. He saw six on this post. The rest could wait.
 
 "Cloud," he called, bright. "Envoy Toki. Papers for the bench."
 
@@ -40,7 +40,7 @@ Toki counted chairs. Five. He counted brushes. Five. He counted the goat's remai
 
 A girl with closed lids sat on the clinic roof above the judges, face tipped toward the drill yard. She kept still when his boot scraped gravel. Toki noted her anyway. People who listened with their whole body were worth a line.
 
-He stayed under the awning edge long enough to hear the next docket called: a fence line, two neighbors, one shared well path. Mori settled it in eight sentences. Okabe sanded. The Mist woman asked one question about winter ice. The Sand chair nodded once.
+He stayed under the awning edge long enough to hear the next docket called: a fence line, two neighbors, one shared well path. Mori settled it in eight sentences. Okabe blew on the page. The Mist woman asked one question about winter ice. The Sand chair nodded once.
 
 His mouth curved toward the table wood. Courts that finished before lunch were either honest or very practiced. He wrote both options and left the choice for Darui.
 
@@ -68,7 +68,7 @@ He walked past the dawn yard while the drill rest held. Blacks drank water. Whit
 
 Lightning rode under his skin from habit. He kept it banked. Darui's last order had been plain: see, write, keep the flash for roads that needed it. Toki could move later if the land gave him a reason.
 
-Near the wells he found Kakashi with both plain eyes on the border road and a Leaf plate that had gone ordinary with years. Toki tapped his book.
+Near the wells he found Kakashi watching the border road, with a Leaf plate that the years had worn dull. Toki tapped his book.
 
 "Envoy season," Kakashi said.
 
@@ -116,7 +116,7 @@ Toki's jaw eased a fraction. He had never ordered the tenth. The post clerk had 
 
 Toki set his book on the table and opened to a clean page.
 
-"School. Cold store. Five judges. Six Reds on the stone. Blacks in the yard. Bell once at noon. Citizen book past three hundred by my rough count. Write your own eyes and bring them to me before dark."
+"School. Cold store. Five judges. Six Reds on the stone. Blacks in the yard. Bell once at noon. Citizen book past a thousand by my rough count. Write your own eyes and bring them to me before dark."
 
 The nine bent to work. The tenth stayed still.
 

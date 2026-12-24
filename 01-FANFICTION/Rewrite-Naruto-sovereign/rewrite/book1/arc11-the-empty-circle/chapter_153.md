@@ -14,7 +14,7 @@ Ren counted the miss steps under his breath. Natsu dropped a bottle cap, picked 
 
 Haruka sat on a stool by the yard fence where the sun hit first. Empty cup at her knee. Face tipped toward the scrape of sandals. Hands folded in the same latch-wait angle Akane used on doors.
 
-Akane's mouth thinned at the match. She kept her eyes on the line.
+Akane saw that they matched. She kept her eyes on the line.
 
 "Begin," she called.
 
@@ -30,7 +30,7 @@ The third White flushed under his wrap. Akane pressed his shoulder with two knuc
 
 Hayato's stick tapped once, approval or warning, hard to tell.
 
-Akane's mouth flattened. "Eyes on your own line," she told the White. To Haruka: "This is my drill."
+Akane rapped the rail. "Eyes on your own line," she told the White. To Haruka: "This is my drill."
 
 "Your drill has a loud foot," Haruka said. "I have ears."
 
@@ -64,7 +64,7 @@ Akane's thumb found the fork tine. Metal clicked.
 
 "Root trained me to survive clerks," Haruka said. "Feet taught me the rest. Your left foot lands heavier when your jaw locks. Your jaw has been locked since the third correction."
 
-Ren, returning with an empty ladle, glanced between them and said nothing, which meant he had already finished the reading and filed it.
+Ren, returning with an empty ladle, glanced between them and said nothing, which meant that he had seen all he needed.
 
 "Pairs," Akane called to the yard, louder than needed. "Whites with strip hands. Blunted tips. If you draw blood I will file your pay into the goat fund."
 
@@ -120,7 +120,7 @@ She ran it left. She ran it right. She made the Whites copy until their heels to
 
 Between rounds she sent Ren for water and Natsu for spare wraps and told Hotaru, without looking at the rail, that the seed count could wait until the line stopped falling. Hotaru's chin dipped once. A yes, or the wind. Akane took it as enough.
 
-Kushina passed the fence once with a basket of rice balls and left them on the trough lip without entering the chalk. "Feed the ones who fall," she said. Akane nodded. Correctness included calories.
+Kushina passed the fence once with a basket of rice balls and left them on the trough lip without entering the chalk. "Feed the ones who fall," she said. Akane nodded, and took one herself.
 
 ---
 
@@ -144,7 +144,7 @@ Between sets Akane brought Haruka water and left their matched fingers on the la
 
 Haruka's chin turned toward the annex a fraction. "Let him grind his teeth at the pieces. Pieces still add."
 
-Akane filed that without answering. Filing stayed safer than agreeing where anyone could hear.
+Akane didn't answer. Filing stayed safer than agreeing where anyone could hear.
 
 When the light went long and copper, she dismissed the yard. Spears stacked. Dust slapped from clothes. Hayato took his Whites toward the sealed well for the evening check.
 
@@ -160,7 +160,7 @@ Inside, the kettle found its center. Akane washed grit from her hands and listen
 
 She set out a second cup beside Kushina's porcelain without announcing the gesture. Water first. Talk later. That order had kept the nine alive through worse Octobers than this one.
 
-Outside, Hayato's stick tapped the chalk for evening posts. A White coughed. Somewhere near the granary Natsu argued with Ren about whether bottle caps counted as inventory. Ren said yes. Natsu said art. Akane filed both answers under noise she would settle after dark.
+Outside, Hayato's stick tapped the chalk for evening posts. A White coughed. Somewhere near the granary Natsu argued with Ren about whether bottle caps counted as inventory. Ren said yes. Natsu said art. She would settle that after dark.
 
 "You were right about the third White," Akane said to the basin. "And the left turn."
 
@@ -194,7 +194,7 @@ Haruka turned her face toward the lamp heat. "I still say spring. Frost has bare
 
 Akane almost left it there. Almost put the day away under drills and water and ugly turns that kept people standing.
 
-She checked the long-house latch twice from habit, then left it as she had promised herself earlier: workable from inside, unread from the porch. Correctness had room for a cracked door when the girl on the rail needed air more than walls.
+She checked the long-house latch twice from habit, then left it as she had promised herself earlier: workable from inside, unread from the porch. The girl on the rail needed air more than walls.
 
 Outside the shutter, full dark settled. Soft feet found the porch under Haruka's window. A sleeve brushed siding. Breath shortened into the listening quiet Hotaru used when rooms were traps and rails were safer.
 

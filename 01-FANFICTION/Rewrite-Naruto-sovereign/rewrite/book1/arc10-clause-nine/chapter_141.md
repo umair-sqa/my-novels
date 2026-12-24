@@ -8,7 +8,7 @@ Kenzō's spear was still warm in Sasuke's grip when he left the stone.
 
 The Leaf scribe wrote the handoff with a wet brush. Blood dried under Sasuke's left eye from the jump. Noon heat sat on the mud. Clause ink could wait. The palms could not.
 
-Sasuke pushed the spear back into Kenzō's hands and walked the lane toward the clinic while the strip tracked him as weather tracks a field. Boiled cloth rode the air from Karin's open door. Cicadas held the alder. Forty north threads hummed under the boards, thin and patient, waiting for a knife that had finally come home.
+Sasuke pushed the spear back into Kenzō's hands and walked the lane toward the clinic while people stopped work to watch him go by. Boiled cloth rode the air from Karin's open door. Cicadas held the alder. Forty north threads hummed under the boards, thin and patient, waiting for a knife that had finally come home.
 
 Karin blocked the clinic step with her body and a list. "Fisherman first. He asked. Don't argue with a man who has hummed for weeks."
 
@@ -28,6 +28,12 @@ Hinata stood at Sasuke's left shoulder with the Byakugan lit, veins pale at her 
 
 He put two fingers beside the ring, never on it, and let the eye drink the script. Thin foreign wire. North braid. A clerk's hitch left in living skin.
 
+"In the middle," Karin said. She had hold of his sleeve. "Halfway along. Don't take it off at the skin. You know what's tied to the end of it."
+
+"You told me."
+
+"I'm telling you again."
+
 Black spark gathered under his nail. He cut.
 
 The thread snapped with a sound only the eye heard. The fisherman jerked. Air slammed into his chest. The pale coin in the palm went dull as ash.
@@ -36,7 +42,9 @@ Sasuke's left eye flooded hot. Blood ran a fresh line to his cheek. The clinic w
 
 "One," Karin said, already on the pulse. "Alive. Breathing. Next."
 
-The fisherman stared at his empty palm and laughed once, rough, then covered his mouth with both hands as if the sound might bring the hum back.
+"Who's at home?" Karin asked him, fast.
+
+"My wife," said the fisherman. "Oyuki. She'll be spitting." He stared at his empty palm and laughed once, rough, then covered his mouth with both hands as if the sound might bring the hum back.
 
 ---
 
@@ -64,7 +72,7 @@ Naruto's hand landed on Sasuke's shoulder and left again before Sasuke could sho
 
 They worked the strip palm by palm while the light slid from afternoon into copper evening.
 
-Ferry boy first after Asa, brand three nights old when Hinata had first counted four. Older woman from the east row with the cooking burn treated beside her mark. Wool-carder whose hum had nearly put him through Black on the second walk.
+Ferry boy first after Asa, brand three nights old when Hinata had first counted four. Older woman from the east row with the cooking burn treated beside her mark. Wool-carder who had hung on Kenzō's hand half the night of the second walk.
 
 Onion seller from the wells. West-ditch carter. A White Hayato had pulled off the sealed cover the morning the ring woke in his sleep.
 
@@ -94,13 +102,13 @@ The soft woman from the Count sat the ferry lodging stool when they reached her,
 
 "Lift it," she said. "Your land asked for clear. I keep my offers."
 
-Sasuke cut her thread harder than the others. The hitch fought a half breath longer, then died. Her shoulders loosened a fraction. His vision grayed at the edges and the lodging doorway became a bright hole with no frame.
+Sasuke cut her thread harder than the others. The hitch fought a half breath longer, then died. Her shoulders loosened a fraction. Then the soft look went off her face altogether, and she put her fingers to her mouth. "Oh," she said. "Oh, he had a *lisp*." His vision grayed at the edges and the lodging doorway became a bright hole with no frame.
 
 "Fourteen," Karin said from somewhere to the left of the hole.
 
 Hinata took his elbow and walked him back toward the clinic lane without asking permission. He let her. His mouth could argue later. Threads could not.
 
-A grandmother who had taken a mark for a ferry wage came next on a mat in the mud court. Then a yard hand. Then a boy who sold melons and had woken humming on the twelfth.
+A grandmother who had taken a mark for a ferry wage came next on a mat in the mud court. Then Sōta the yard hand, with his brother Eiji holding on to the back of his shirt. Sōta said "Eiji" out loud before the smoke had cleared. Then a boy who sold melons and had woken humming on the twelfth.
 
 Lanterns came out before the light fully failed. Mats filled the court. Marked folk reformed a line as word spread that the burning eye had come off the rock and started paying the debt the Count had written into skin.
 
@@ -110,7 +118,7 @@ Shun sat on the clinic step and counted aloud when Karin asked for numbers, voic
 
 Kenzō held the stone through the dark with the spear planted in the groove and Black close under both forearms. His marked hand stayed clamped around the climb-ring. He did not join the line. Duties first, heir last.
 
-Sasuke tracked that closed fist as a bright wrong note at the edge of failing sight and filed it for morning.
+The closed fist was one bright wrong note at the edge of Sasuke's failing sight. Morning, he thought.
 
 ---
 

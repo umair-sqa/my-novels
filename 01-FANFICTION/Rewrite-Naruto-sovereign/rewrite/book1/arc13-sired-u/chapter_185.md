@@ -148,43 +148,33 @@ She held it out. He looked it over without touching the wound. The skin around h
 
 "Good."
 
-Suzu pulled her hand back. "You knew. Before the register."
+Suzu pulled her hand back. "On the stairs at Shiohama you stopped. Seven down. You put your palm on the wall."
 
-Shinjirō lowered his own hand to the blanket. "I knew there had been a woman under the stairs."
+Shinjirō lowered his own hand to the blanket. "There was a nail there. For the lamp. I used to count to it."
 
-"Since when?"
+"How many times?"
 
-"Since Okabe came to my door."
+"I don't know. They kept the light behind me."
 
-Her jaw shifted. She pressed her thumb into the arm of the chair until the nail went white. "And before that?"
+Her jaw shifted. She pressed her thumb into the arm of the chair until the nail went white.
 
-He had answers ready. He could have talked about the old paper, the months of silence, the years that had passed between one cellar and another.
+He had things ready to say. He had lain awake putting them in order, the paper, the months, the years between one cellar and another.
 
 He used none of them.
 
-"Before that I had a song I couldn't place."
+"I should have asked somebody her name," he said. "I had a mouth. I never asked."
 
-"You remembered her?"
+"They'd have hit you."
 
-"Some."
+"Yes. I'd have had it, though."
 
-"What?"
+Suzu turned her bandaged hand over in her lap and studied the palm. "Tsurara," she said.
 
-He turned his face toward the shutters. "Stairs. Lamps. Salt."
+"Tsurara," said Shinjirō. He said it carefully, like a man setting down a full cup.
 
-Suzu waited.
+The rain filled in behind it.
 
-"A woman's voice," he said. "Four notes."
-
-Her fingers moved on the chair. "Those were hers?"
-
-"I think so."
-
-"Did she sing them to me?"
-
-"I don't know."
-
-"Did she know about me?"
+"Did she know about me?" Suzu said. "When they took you away again?"
 
 His mouth tightened. His gaze dropped to the bandage across his ribs, then came back up to the girl beside him. "I don't know."
 
@@ -384,7 +374,9 @@ The prisoner was in the next room. A guard stood outside his door, and the wall 
 
 Shinjirō waited.
 
-The prisoner knocked again, letter by letter. He knew the square. He knew the rests. He knew how to set one word apart from the next.
+The prisoner knocked again, letter by letter. He knew the square. He knew the rests. He ended each word with a small extra scrape of the nail.
+
+Nobody in the Police had ever done that. There had been a boy in the cells under the hill, two doors down, who had learned the square in a week and always finished with a scrape, because he liked the noise. Shinjirō had taught him. One spring the boy had stopped answering.
 
 Shinjirō's feet found the floor.
 

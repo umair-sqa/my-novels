@@ -56,7 +56,7 @@ A clerk brought more. Shikamaru drifted in behind the clerk with a brush case an
 
 "You are early," Naruto said.
 
-"You are loud," Shikamaru said. "Same as always. Minato asked me to sit the land packet with you before council. Homura filed a note on the strip's winter clinic hours."
+"You are loud," Shikamaru said. "Same as always. Minato asked me to sit the land packet with you before council. Homura sent a note on the strip's winter clinic hours."
 
 "Sakura sets those hours."
 

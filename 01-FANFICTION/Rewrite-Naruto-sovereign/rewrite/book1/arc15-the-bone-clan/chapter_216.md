@@ -46,7 +46,7 @@ Sasuke studied the line between the circles.
 
 "And the line?"
 
-"Is what you would call the thread," said Ishiki, "if you could see it. It is very old and very thin and it rings. It rings once each turning of the moon. Your old woman heard it ringing for twenty years down in the Count's shaft, because the Count's shafts were dug to find it, and the deepest one came close."
+"Is what you would call the thread," said Ishiki, "if you could see it. It is very old and very thin and it rings. It rings once each turning of the moon. Your old woman heard it ringing for eleven years down in the Count's shaft, because the Count's shafts were dug to find it, and the deepest one came close."
 
 "And the half in the ground?"
 
@@ -84,7 +84,7 @@ His voice went flat. "Then the upper half lets go."
 
 "One breath."
 
-"One breath, once a month. And the breath falls at a different moment each month, according to a count Hamura set that no one else alive has ever learned." Ishiki lifted his eyes to Sasuke's face. "Except her. Twenty years, listening. She did not know what she was learning. She learned it anyway."
+"One breath, once a month. And the breath falls at a different moment each month, according to a count Hamura set that no one else alive has ever learned." Ishiki lifted his eyes to Sasuke's face. "Except her. Eleven years, listening. She did not know what she was learning. She learned it anyway."
 
 Sasuke's jaw tightened. "So the will can't guess it."
 

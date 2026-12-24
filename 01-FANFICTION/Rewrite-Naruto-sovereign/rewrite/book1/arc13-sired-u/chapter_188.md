@@ -24,7 +24,7 @@ Sasuke's head snapped around. "How wrong?"
 
 Down by the south ditch, Natsu jogged past the stacked cordwood with his slate held tight to his ribs. His sandal slipped once on the rime and caught.
 
-"Checked all three," Natsu called, holding his lantern up so the neat figures on his board gleamed. "The second lid's wet clear to the chalk mark. The third started ten minutes back."
+"Checked all three in the yard," Natsu called, holding his lantern up so the neat figures on his board gleamed. "The second lid's wet clear to the chalk mark. The third started ten minutes back, and I haven't been down the lane yet."
 
 "Did anyone break a seam?" Sasuke asked, getting up with dirt across one knee.
 
@@ -102,7 +102,7 @@ Naruto came charging up the porch steps behind Sasuke. "Kenzō, get Karin down h
 
 Ren stepped out through the sliding office screen with an ink case rolled tight under one arm. Natsu came two paces behind him, hugging the brass-bound ledger with both elbows.
 
-"Two days left on your season count, Keeper," Ren said. His eyes dropped for a moment to Kenzō's steaming sleeve before they settled on Sasuke's boots. "The charter keeps your heels inside the white lime."
+"Thirteen days a season, Keeper," Ren said. "You've had one week of this one. Spend them all tonight and you've none till March." His eyes dropped for a moment to Kenzō's steaming sleeve before they settled on Sasuke's boots. "The charter keeps your heels inside the white lime."
 
 "Rip that line up," Sasuke snapped, his teeth bright in the moonlight. Red flared in both his eyes, the pale rings locking around the tomoe. "The ground's splitting under five countries and you read me parchment."
 
@@ -150,17 +150,17 @@ Silence held across the frosted bench under the white moon. Five damp slips lay 
 
 Sasuke slammed his fist into the timber hard enough to tip the inkstone over. Black drops sprayed across the frost.
 
-"Five holes," Sasuke said, and spun down the gravel toward the southern chalk mark. "Give me three minutes at each one. One jump to Mist, then Stone, then Leaf. I drop straight down those rims and burn whatever sits under them."
+"Five holes," Sasuke said, and spun down the gravel toward the southern chalk mark. "Leaf's is nearest. I can be there by tomorrow night if I don't stop. I drop straight down that rim and burn whatever sits under it, and then I run for the next."
 
 Naruto tore across the gravel in two pounding strides and planted himself square in front of Sasuke's boots, arms spread wide across the lane.
 
 "Move, idiot!" Sasuke shouted. Both his eyes flared red, and blue sparks cracked across his knuckles.
 
-"No chance!" Naruto yelled back, seizing both of Sasuke's lapels and refusing to give an inch. "Count the slips! Five nations! Burn half your chakra jumping two ridges, and then who holds Kōgetsu when these lids break?"
+"No chance!" Naruto yelled back, seizing both of Sasuke's lapels and refusing to give an inch. "Count the slips! Five nations! It's nine days to Mist! You'll be face down in some ditch with your lungs on fire, and then who holds Kōgetsu when these lids break?"
 
 Sasuke drove one heel down hard enough to scatter frozen grit over the chalk. His teeth were bared. His shoulder slammed into Naruto's grip and shoved them both two heavy inches back across the frosted earth.
 
-Both ringed eyes throbbed hot, measuring wind lines, sea gaps and desert ridges, and the sum came out the same every time. One man could not stand over five rims at once.
+Both ringed eyes throbbed hot, measuring roads, sea gaps and desert ridges, and the sum came out the same every time. One man could not stand over five rims at once.
 
 He glared at Naruto's square jaw, his chest pumping between clenched teeth, then tore Naruto's fingers off his coat. "Then tell me what happens when they spill."
 
@@ -199,6 +199,12 @@ Sasuke leaned out over the brim. Behind his shoulders blazed the enormous full m
 He waited for the pale disk to glare back up at him out of the well.
 
 Flat black met his eyes.
+
+*Asleep. Held. Alive.*
+
+Eight years he had kept that behind his teeth. He had stood on that white dust at the lip of the hollow, and then he had come home and said *the old cutting* to his wife, once a month, a hundred times. The whole yard was at his back now, holding lanterns. Any one of them would have believed him.
+
+Naruto's shoulder was against his. Naruto had already lifted his face to the sky.
 
 "Sasuke," Naruto said quietly. "Where's the moon?"
 

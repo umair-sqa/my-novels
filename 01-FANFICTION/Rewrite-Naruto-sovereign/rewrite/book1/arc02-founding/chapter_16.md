@@ -64,7 +64,7 @@ Gaara found him later, by looking for the place farthest from the sail where a p
 
 "You could come down," Gaara said from the eaves.
 
-"I wrote myself out of it." Sasuke's hand was clamped on the ridge tiles. "I come down there, I'll put somebody through a wall. Then it's the Uchiha who wrecked his kinsman's hearing." A tile cracked under his fingers. He didn't look at it. "Go sit in your chair."
+"I wrote myself out of it." Sasuke's hand was clamped on the ridge tiles. "I come down there, I'll put somebody through a wall. Then it's the Uchiha who wrecked his kinsman's hearing." "Go sit in your chair."
 
 They brought Obito out at the first hour of the afternoon.
 

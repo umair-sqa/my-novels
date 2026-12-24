@@ -180,7 +180,7 @@ Ishiki's voice slowed. "The lock does not stay the same. It breathes. It has a r
 
 "Haruka," said Naruto.
 
-"The old woman who sat at the bottom of the shaft for twenty years with the note in her ears," said Ishiki. "Yes. She is the only living person I know of who has heard it long enough to learn its count. That is why it took her. It has the key now. It needs the body. And then it needs the right night."
+"The old woman who sat at the bottom of the shaft for eleven years with the note in her ears," said Ishiki. "Yes. She is the only living person I know of who has heard it long enough to learn its count. That is why it took her. It has the key now. It needs the body. And then it needs the right night."
 
 ---
 

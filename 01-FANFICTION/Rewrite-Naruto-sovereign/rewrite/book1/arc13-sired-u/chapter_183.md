@@ -84,13 +84,13 @@ Chōjūrō nodded.
 
 "Why?"
 
-"Because her daughter has come home to claim her name."
+"Because her daughter has come home to claim her name. And because someone cut a ring in that cellar floor last week. She walked back here to tell me the salt in it was still wet."
 
 "Ah." The old woman rubbed the rim of her cup with one thumb. "Then the girl has reached the age when people start asking for things that belonged to their mothers."
 
 "Where is Tsurara?"
 
-"Her body went out by sea."
+Kanoe's thumb went still. "Then they're ahead of you," she said. "Somebody wants to know what the ice in that room was worth." She drank. "The body went out by sea."
 
 The water in the channel ticked against the iron drain.
 
@@ -100,11 +100,11 @@ The water in the channel ticked against the iron drain.
 
 "Where did they take her?"
 
-"To the far spit."
+"To a shaft. A place for keeping what people paid to have kept."
 
-Chōjūrō's fingers tightened against the stone. "The sea cave?"
+Chōjūrō's fingers tightened against the stone. "Which shaft? Where?"
 
-Kanoe gave him a small nod. "Under the old house on the spit there was a shaft below the cave. A place for keeping what people paid to have kept."
+Kanoe lifted one bent shoulder. "The Count had nine on this coast. I kept the salt books. I was never told which."
 
 "What did they do with her?"
 
@@ -132,7 +132,7 @@ He looked down at the floor. Rainwater came in through a crack near his sandal, 
 
 Chōjūrō put his glasses back on. "Did you see the shaft?"
 
-"I saw the entrance. The lower door was sealed. They kept the key somewhere above the tide line."
+"I heard two men complain about it. A sealed door, and stairs, and a key somebody kept above the tide line."
 
 "Who has it now?"
 
@@ -146,7 +146,7 @@ He turned.
 
 Kanoe had picked up her cup again. She held it in both hands, warming her fingers against the wood.
 
-"If you take the girl there, take people who can lift stone. The old shaft has a narrow mouth."
+"If you take the girl there, take people who can lift stone. Every one of those shafts has a narrow mouth."
 
 Chōjūrō bowed. "I will."
 

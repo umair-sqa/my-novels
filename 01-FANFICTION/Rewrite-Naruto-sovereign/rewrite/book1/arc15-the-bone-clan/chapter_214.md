@@ -152,7 +152,7 @@ Ishiki closed his eyes.
 
 "*Lowest ring heard*," he said. "Yes. He got there. Whoever stood at the bottom of that shaft heard her."
 
-"Haruka heard it," said Sasuke. "For twenty years."
+"Haruka heard it," said Sasuke. "For eleven years."
 
 "And now she is there again." Ishiki opened his eyes. "Because the will took her there. Because she is the key."
 

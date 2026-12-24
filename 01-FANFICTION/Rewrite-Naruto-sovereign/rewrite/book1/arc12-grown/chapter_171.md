@@ -48,7 +48,7 @@ Akane came first from the drill yard, fork on her hip, sweat dark at the collar.
 
 "Sister." Akane's mouth twitched. "You look like trouble that learned to aim."
 
-Ren arrived neat as his brush case, narrow nose, ink on one finger. He read her face with a clerk's slow care. Then he looked away toward the awning, giving her a gap courtesy required. Natsu hung back with a slate hugged to her chest. He bit his lip to hide a dimple; the dimple won.
+Ren arrived neat as his brush case, narrow nose, ink on one finger. He read her face with a clerk's slow care. Then he looked away toward the awning, giving her a gap courtesy required. Natsu hung back with a slate hugged to his chest. He bit his lip to hide a dimple; the dimple won.
 
 Kaito stood with sleeves tugged down and gave her one short nod. His eyes stayed careful. Looking too long might write something that needed crossing out.
 
@@ -83,6 +83,28 @@ Haruka's hand found Hotaru's smallest finger, warm, no grip, same May step made 
 "Root took the roads. Sakura built them back. You asked for one opening." Hotaru swallowed. "I am spending more than one."
 
 "Spend them on living things." Haruka's mouth tipped. Almost nothing, still. "The dead clerk already spent enough ink."
+
+"Akane says she asked you something once. In the winter, the first year." Hotaru kept her eyes on the clouded one and the clear one. "She says she asked again every spring, and you told her to send me."
+
+"I did."
+
+"I'm here."
+
+Haruka's thumb moved over the back of her finger, slowly, as if she were reading it.
+
+"Kagami," she said. "Uchiha Kagami. I never saw his face." Her thumb went on moving. "He had the room past Shinjirō's. He was past sixty. He and Danzō had been boys on the same squad. Danzō kept him for his eyes. The village was told he'd died on a road."
+
+The cicadas went on and on.
+
+"He told stories through the wall. He had a voice like a cart on gravel. He'd had a grandson he couldn't stop talking about, who could stand on a roof and count the birds on the next hill."
+
+She stopped for a moment.
+
+"He died the winter you were born. He asked me what color your hair was. I said I'd never been let see it. He said, *Tell her to look far.*"
+
+Hotaru turned her face away, toward the yard. The hill beyond the bean rows went soft and doubled, and then ran.
+
+It was some time before she could see the birds on it.
 
 They sat. Wind moved the eaves. A fly wrote lazy circles in the shade. Hotaru looked until her eyes watered and then looked again. Shutting them now felt like wasting a tool she had just been handed.
 

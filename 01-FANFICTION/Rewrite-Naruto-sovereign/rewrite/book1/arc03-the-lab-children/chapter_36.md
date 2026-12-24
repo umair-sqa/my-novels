@@ -14,7 +14,7 @@ Walking beside it, snow to his shins and a pack over one shoulder, came Naruto.
 
 He had gone to the Leaf eleven days ago, the morning word came that the council meant to file. Now he trudged alongside the lacquer box with his pack bumping his back, and when the bearers set it down by the inn door he stepped forward and pulled the curtain aside.
 
-The woman inside was small and old and very straight. Lady Koharu took the hand he offered, stepped down onto the snow, and turned her head slowly across the stable, the wells, the toll board, and the frozen ground.
+The woman inside was small and old and very straight. Lady Koharu took the hand he offered, stepped down onto the snow, and turned her head slowly across the stable, the wells, the toll board, and the frozen ground. Last of all she looked north, past the roofs, toward the falls. It was a very quick look. She didn't turn her face that way again.
 
 "Envoy," she said to Naruto. "Thank you."
 

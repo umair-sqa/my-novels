@@ -100,7 +100,7 @@ A sound came from above. Soft. A foot on wood.
 
 Sasuke froze. Naruto's gold flared once and died.
 
-Another foot. Then a second pair. Lamps. Light spilled down the cellar stair in a yellow wedge, catching dust and the wet on their boots.
+Another foot on the boards. Then a second pair, heavier. Lamps. Light spilled down the cellar stair in a yellow wedge, catching dust and the wet on their boots.
 
 Someone had counted them coming in.
 
@@ -172,7 +172,7 @@ Naruto cracked his neck. "Stairs."
 
 Saeko shoved a short knife into Naruto's belt without asking. "For rope. For hands. Bring my boat hook's friend back in one piece."
 
-Toma was already limping toward the rise. Sasuke caught up and matched him, papers against his chest, fire banked, eye aching north and up toward a name half-carved in stone and a woman who had walked into a lesson she had never finished.
+Toma was already limping toward the rise. Sasuke caught up and matched him, papers against his chest, fire banked, eye aching toward a name half-carved in stone and a woman who had walked into a lesson she had never finished.
 
 Naruto fell in on Toma's other side. Three shadows on the wet lane. Behind them Saeko's lantern held the honest dock. Ahead, the black stair waited, scrubbed pale by children's feet, and somewhere above the Matron was finishing sums that had already been paid for in blood and rice and a winter's worth of names.
 

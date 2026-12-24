@@ -62,7 +62,7 @@ He taught Kirie to coil line one handed by pinning the coil with her elbow. She 
 
 He did. Haruka drank. Rain ran off the canvas edge onto her wrist and she did not flinch.
 
-Naruto tried to make a joke about soup and failed because there was no soup. He offered dried fish instead and got a thin laugh from Kirie that Toma filed under victories. Sasuke ate without comment and kept one eye cracked toward the south, reading empty water for threads that ports might throw if ports had been willing to show themselves.
+Naruto tried to make a joke about soup and failed because there was no soup. He offered dried fish instead and got a thin laugh from Kirie, and Toma went about looking pleased with himself for an hour. Sasuke ate without comment and kept one eye cracked toward the south, reading empty water for threads that ports might throw if ports had been willing to show themselves.
 
 On the second storm night a boarding wave filled the bilge to Toma's ankles. Saeko ordered buckets. Toma bailed until his shoulders burned, then passed the bucket to Naruto and checked the Matron's mast ring because the lurch had slid her sideways. He hauled her upright, reset the knots, and caught Kirie already lashing a loose crate with her good hand and her elbow for a second grip.
 
@@ -140,7 +140,7 @@ The Matron did not answer for a long stretch of gray afternoon. When she spoke a
 
 "You wrote it over names," Haruka said. "That is all."
 
-Toma tied off the repaired sheet and tested the pull. The repair held. He filed that under work that stayed done, unlike arguments.
+Toma tied off the repaired sheet and tested the pull. The repair held. It was work that stayed done, unlike arguments.
 
 ---
 

@@ -104,7 +104,7 @@ Tōmi.
 
 Naruto's shoulders loosened and tightened in the same breath. He knew this harbor's smell: pitch, fish guts, money that had gone mean. He also knew what they had left behind when they walked onto ice with a sledge and a date under Haruka's coat.
 
-Saeko's mouth flattened. "Home. Or what's left of the word."
+Saeko spat over the side. "Home. Or what's left of the word."
 
 "Counting house still ringing?" Naruto asked.
 

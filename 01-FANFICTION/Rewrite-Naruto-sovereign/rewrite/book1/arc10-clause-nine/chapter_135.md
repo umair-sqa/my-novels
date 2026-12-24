@@ -68,7 +68,7 @@ Then his eyes went to Sasuke.
 
 Sasuke had not moved. His Rinne Sharingan turned once, slow, reading the old toad as he read ledger ink.
 
-Fukasaku's mouth flattened. "We take the blond on the contract. The Uchiha stays on his own feet. Toads cannot put him on our backs. Clause nine wants his body on a rock, and pond mist will not invent that body."
+Fukasaku puffed out his cheeks. "We take the blond on the contract. The Uchiha stays on his own feet. Toads cannot put him on our backs. Clause nine wants his body on a rock, and pond mist will not invent that body."
 
 The rule sat in the dust once, clean.
 
@@ -222,7 +222,7 @@ Sasuke's left eye turned. The tomoe spun. His hand rose toward the dark, pinchin
 
 "How far."
 
-"A hundred miles. Land side." His mouth flattened. "I check it."
+"A hundred miles. Land side." He scratched his chin with one webbed finger. "I check it."
 
 "Sasuke."
 

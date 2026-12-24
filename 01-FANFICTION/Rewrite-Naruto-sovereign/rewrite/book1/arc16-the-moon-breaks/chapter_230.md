@@ -78,7 +78,7 @@ They walked past him on both sides.
 
 He knew their faces. Tanaka from the cold store. The two Ueda sisters, who argued on their porch every evening about everything.
 
-Old Moriyama, who had been in the Well with Haruka and had told Kenzō once, years ago, when he was small, that the worst thing about the Count was that he never raised his voice. Moriyama walked past him now with his white hair standing up on one side and his eyes fixed on something far away.
+Old Moriyama, who had been in the Well with Haruka and had told Kenzō once, years ago, that the worst thing about the Count was that he never raised his voice. Moriyama walked past him now with his white hair standing up on one side and his eyes fixed on something far away.
 
 "Moriyama," Kenzō said.
 
@@ -88,7 +88,7 @@ The old man kept on.
 
 Nothing.
 
-Kenzō put the boy down, and handed him to the nearest White, and went after the old man. He took his arm. Moriyama kept walking. He was frail, and old, and Kenzō was young and a drill-line spear, and still the old man pulled him along three steps before Kenzō got in front of him and set his feet.
+Kenzō put the boy down, and handed him to the nearest White, and went after the old man. He took his arm. Moriyama kept walking. He was frail, and far older than Kenzō, who had carried a spear every day of his life, and still the old man pulled him along three steps before Kenzō got in front of him and set his feet.
 
 Moriyama walked into his chest and stopped. It was no choice of his. Kenzō was simply too heavy to walk round. His feet kept moving, slowly, walking in place against Kenzō's body, and his face stayed quiet and empty, and his eyes looked past Kenzō's shoulder at the dark.
 

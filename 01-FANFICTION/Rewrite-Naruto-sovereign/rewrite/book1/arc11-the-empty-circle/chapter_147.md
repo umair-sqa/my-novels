@@ -60,7 +60,7 @@ They cleared the guest rooms next. Four clerks in clean travel coats. Four wrist
 
 "Buyer marks," she said after a glance. "Salt miles. Night rates. Child counts in the margin."
 
-Gaara tasted the buyer sheet for ink age and found it recent. He filed it into his vest. He left the clerks unspoken to. Sand walked them into the yard in a neat line and sat them in the salt where the jonin could count heads.
+Gaara tasted the buyer sheet for ink age and found it recent. He put it in his vest. He left the clerks unspoken to. Sand walked them into the yard in a neat line and sat them in the salt where the jonin could count heads.
 
 The kitchen pair came last, flour on their sleeves and rings under the flour. One wept without sound. Gaara left the tears alone and sealed the wrists.
 
@@ -102,7 +102,7 @@ He sent a thin ribbon of sand down the ladder first. It tasted tar on the rungs.
 
 "I go," Gaara said.
 
-Hinata's mouth flattened. "I go with you. Pathways first."
+Hinata shook her head. "I go with you. Pathways first."
 
 He left the argument alone. Sand made a platform under both of them and lowered them past the first bend at a pace that let her eyes work. The black rock drank the courtyard light. Gaara fed a pale sheet of sand along the wall for a glow that owed nothing to fire.
 
@@ -148,7 +148,7 @@ Gaara turned that clerk's sand cuff a fraction tighter. Short of blood. Long eno
 
 Hinata's hands closed once at her sides. "Sleepwalker song."
 
-Gaara filed that beside the empty chalk. He had heard that hum on roads that should have stayed quiet. He left the tune alone in this yard.
+Gaara thought of the empty chalk. He had heard that hum on roads that should have stayed quiet. He left the tune alone in this yard.
 
 "Your brands wait for a cutter," he told the marked line. "You will eat. You will drink. You will keep your hands off the stone. Sand holds this house until the land's eye can cut what sits in your wrists."
 

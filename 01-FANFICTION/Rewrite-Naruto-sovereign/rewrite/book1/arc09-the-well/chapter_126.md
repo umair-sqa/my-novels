@@ -42,6 +42,12 @@ Naruto's grin flashed and died. "I heard her. Already late. I'm on it."
 
 Toma dug a shallow pit for the smoke twist and packed scrap cloth tight. Kirie held the fat pot open with her good hand while he worked. Spray found the dugout lip and froze in a white lace along the wood.
 
+Naruto crouched in the lee of the dugout with the toad in his cupped hands. It was a small one. Its back had already gone stiff and pale from the cold, and it glared at him.
+
+"I know," he said to it. "I know. It's three weeks and it's a stupid distance. Go under the ice where you can. Don't stop to be polite to anybody."
+
+It blinked at him, once, and went over the edge of the floe with the scroll case under its belly.
+
 "If Saeko is late," Toma said, "we build a raft out of spite."
 
 "If Saeko is late we swim," Naruto said. "Spite floats worse than wood."
@@ -116,7 +122,19 @@ Madara's eyes narrowed by a hair. "You are asking."
 
 Spray hit them both. Madara wiped nothing away. "No."
 
-The refusal sat clean between them. Sasuke's fists locked. He wanted the fight again. He wanted a reason louder than no.
+The refusal sat clean between them.
+
+"What is the date?" Madara said.
+
+"The twenty-second of July." Sasuke's teeth were set. "I know what you're asking. First of September. I'll be on that stone."
+
+"It is a long way for a man on foot."
+
+"You're standing right here. You could say the word and call it kept."
+
+"I could." Madara considered him, unhurried. "I am still counting," he said.
+
+Sasuke's fists locked. He wanted the fight again. He wanted a reason louder than no.
 
 Madara gave him little. "If I go south, I become a story your village must feed. I refuse that feeding."
 

@@ -10,7 +10,7 @@ She kept her lids shut, bare feet flat on sun-warmed wood. Wind moved the alder 
 
 Hotaru tipped her face into the heat and listened.
 
-Akane's drill started in the yard: poles on wood, breath counted, the filed fork's small metal note when her thumb found the tine between forms. Ren's steps came neat and even along the porch, a clerk's pace even when he carried no ink. Natsu's sandals scuffed, stopped, scuffed again; she counted under her breath and corrected a number that only she needed.
+Akane's drill started in the yard: poles on wood, breath counted, the fork's small metal note when her thumb found the tine between forms. Ren's steps came neat and even along the porch, a clerk's pace even when he carried no ink. Natsu's sandals scuffed, stopped, scuffed again; he counted under his breath and corrected a number that only he needed.
 
 Kaito crossed the cold-store path with a heavier tread and a pause at every threshold, sleeves brushing his wrists. Shun moved light and stopped without warning when his sense caught something. Hotaru felt the halt as a held breath in the lane.
 
@@ -106,7 +106,7 @@ Naruto's loud laugh crossed the strip once from the road and faded toward the bo
 
 Hotaru rubbed the wood grain under her thigh and mapped the long house by touch: step edge, rail nick, a nail head that always caught her sleeve. She knew this building better than any face. That had been enough for eight years. Haruka's ask pressed on the enough and asked it to stretch.
 
-Somewhere a kettle hissed and someone swore at steam. The smell of scorched rice drifted and faded. Hotaru filed both under ordinary May and kept her face turned toward Haruka's stillness, which was ordinary in a different register.
+Somewhere a kettle hissed and someone swore at steam. The smell of scorched rice drifted and faded. It was an ordinary May morning. Hotaru kept her face turned toward Haruka's stillness, which was ordinary in a different register.
 
 ---
 

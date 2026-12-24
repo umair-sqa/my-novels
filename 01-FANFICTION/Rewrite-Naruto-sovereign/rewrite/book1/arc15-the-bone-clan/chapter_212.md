@@ -108,7 +108,7 @@ He told them the rest.
 
 The will she had left behind. Black Zetsu, who had passed for Madara's will through the last war, then slid away into the ground when the war ended, and had not been seen since. The Count, who had been buying children with old blood in their veins, children from the old bone clan, Kaguya's own line. The wells.
 
-The new moon in February. The boy in the woodshed with bone in his arms. Haruka, who had sat for twenty years down the Count's deepest shaft and learned to hear something nobody else could hear, and who had walked into the black water on the thirtieth of March with a ring of seal-steel in her stomach.
+The new moon in February. The boy in the woodshed with bone in his arms. Haruka, who had sat for eleven years down the Count's deepest shaft and learned to hear something nobody else could hear, and who had walked into the black water on the thirtieth of March with a ring of seal-steel in her stomach.
 
 The lock. The body. The key.
 

@@ -252,7 +252,7 @@ Haruka's head turned a little toward the yard, toward the two sets of feet cross
 
 Akane waited. Haruka picked up her cup again and held it without drinking.
 
-Akane pressed her thumb hard against the fork shaft. Twenty years in the Count's rooms, and every answer the woman gave her was the size of a coin.
+Akane pressed her thumb hard against the fork shaft. Eleven years in the Count's rooms, and every answer the woman gave her was the size of a coin.
 
 She stood. "Stay inside today. The yard's full of strangers."
 

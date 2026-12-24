@@ -260,7 +260,7 @@ Akane folded her arms. "You stand at the river and everyone knows you're there. 
 
 "I'm not asking to be bait." She pointed at the table. "I'm asking you to let me watch the road."
 
-The tabletop creaked under Sasuke's palm.
+Sasuke breathed out through his nose.
 
 "You'll have Karin with you. Suigetsu under the riverbed. Shun stays at the clinic."
 

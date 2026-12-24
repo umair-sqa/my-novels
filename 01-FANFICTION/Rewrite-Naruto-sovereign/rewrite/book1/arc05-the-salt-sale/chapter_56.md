@@ -32,7 +32,7 @@ He wrote to Naruto that night under a rock lip, with rain dripping off the edge 
 
 He wrote it twice. The first try came out as a list. He crossed it through, turned the sheet over, and started again.
 
-*Fourth night. Rain country, or near it. They walk like people who have walked together for twenty years. He guards her left side. Her right knee is an old injury.*
+*Fourth night. Rain country, or near it. They walk like people who have walked together for years. He guards her left side. Her right knee is an old injury.*
 
 *They hide from something, though from me they don't bother, and they've been hiding a long time. Nobody in these villages knows their names. They ask every village who has come along the road behind them, and who has come along it ahead.*
 
@@ -46,7 +46,7 @@ He read it over. He counted. It came to well over five words. He thought about t
 
 He sent it into the dark. Across the valley, on the next hill, the strangers' fire burned no bigger than a lamp.
 
-He sat a long time after the hawk had gone, chewing the dried fish he hadn't wanted, watching that small point of light. They had walked twenty years to get somewhere. He'd walked four days. He wondered which of them would get tired of the other first.
+He sat a long time after the hawk had gone, chewing the dried fish he hadn't wanted, watching that small point of light. They had walked years to get somewhere. He'd walked four days. He wondered which of them would get tired of the other first.
 
 ---
 
@@ -146,7 +146,7 @@ He watched from the window. The man spotted it first and put his arm out across 
 
 They stood there so long the light changed.
 
-Then the woman laughed. It carried thin across the wet yard, and there was nothing happy in it. Twenty years of care, he thought, and she'd just found out what it had bought her.
+Then the woman laughed. It carried thin across the wet yard, and there was nothing happy in it. Years of care, he thought, and she'd just found out what it had bought her.
 
 They crossed the yard side by side and climbed the tower stairs with their palms showing. In the doorway they halted, water dripping from their hoods onto the boards he'd swept.
 

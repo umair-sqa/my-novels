@@ -4,170 +4,200 @@
 
 ---
 
-Kurotsuchi hit the quarry town at noon with quicklime already whitening her boots and a temper she saw no reason to pack away.
+By noon the gate of the quarry town still hadn't opened, and Kurotsuchi had run out of polite.
 
-The road had climbed through cut terraces and broken sled tracks. Stone's seal sat in her sash, still warm from the ride. Gramps had stayed on the mountain with a letter that boiled down to break it clean and come home loud. She could manage both.
+She had started with a knock. Then she'd tried her name, her grandfather's name, and the name of the tax office. The gate was two slabs of gray granite on iron wheels, and whoever stood behind it had answered each time in the same hoarse voice.
 
-Kirie walked at her left with the scarred palm resting against her coat and the good hand free for paper. Two Stone jonin trailed with lime sacks and coil. Akatsuchi had wanted to come. Kurotsuchi had told him to sit on the wall and practice breathing until she sent for louder rocks.
+"Go home, my lady. It's not safe."
 
-The town smelled of chalk, sweat, and wet lime that burned the nose if you breathed too deep. Sled runners scraped somewhere below the main cut. A whistle blew once and died. Dust hung in the noon light and refused to leave.
+"I'm Stone," she shouted up at the wall. "This is Stone! Since when do I need leave to walk into my own quarry?"
 
-Under the cut, men worked the face with hammers and wedges. Their mouths stayed shut. Their wrists did not. Sleeve cloth rode high on the swing. Pale rings flashed when the dust thinned.
+"Since the slab went down."
 
-Kurotsuchi stopped at the terrace lip and spat chalk from her tongue.
+Beside her, Kirie was sitting on a milestone with her burned hand in her lap, watching the top of the wall. White dust lay on everything here, on the road and the thorn hedge and the backs of the two jonin. It squeaked between the teeth.
 
-"Ugly house," she said. "Ugly work. Kirie?"
+"He's branded," Kirie said.
 
-Kirie's good fingers hovered above her own palm, listening through the burned hitch as a clerk listens through ink. "Brands. North braid. Loud under the cut. Clean hands mixed in. The stone under the center yard is wrong. New. Cold."
+"The voice?"
 
-"Good," Kurotsuchi said. "I like wrong stone. It breaks."
+"All of them on that wall. I can feel eight." She tipped her head. "They're facing the wrong way, though. Look at their backs."
 
----
+Kurotsuchi shaded her eyes. There were men along the parapet, sure enough, quarry hands with hammers and wedges. She had taken them for guards. But every one of them stood with his back to the road, and his face to the town.
 
-They dropped into the yard without asking the foreman's name.
+They weren't keeping her out. They were keeping something in.
 
-Kurotsuchi cracked a lime sack with one heel and kicked a white sheet across the packed dust. Men nearest the spill stumbled back, coughing, eyes streaming. Lime was honest. Lime did not care who counted children in a margin.
-
-"Stone," she called, loud enough for the terraces. "House call. Wrists where I can see them. Anybody who runs eats lime."
-
-A hammer man swung at the nearer jonin. Kurotsuchi's earth took his ankles mid-step and sat him hard enough to rattle teeth. She left the hammer in the dust and the brand on his wrist turned up for reading.
-
-Kirie moved through the coughing line with the good hand above each mark and the scarred one flat against her coat. Dust stuck to the scar and she ignored it.
-
-"Empty-circle hitch," she said. "North. Shallow on most. Two palms cut deeper. Same grammar the other villages already named."
-
-Kurotsuchi wrapped Stone coil on the marked wrists and left fingers free. "Marks wait for the cutter. Food comes after. Invent a story and I invent a worse lunch."
-
-One clerk in a clean coat tried to walk toward the shed with a ledger under his arm. Kurotsuchi's earth rose in a low curb and tripped him into his own dust. She took the ledger, blew chalk off the cover, and handed it to Kirie without reading yet.
-
-"Buyer marks," Kirie said after a glance. "Quarry loads. Night fees. Child tallies in the margin. Last page torn."
-
-"Cowards love a torn page," Kurotsuchi said. She stuffed the ledger into her vest. "How many more?"
-
-Kirie turned a slow circle. Brand heat and pathway noise lit behind her eyes until the noon dust looked thin.
-
-"Five in the shed. Three on the upper terrace. Two in the lime shed by the sleds. The yard center is hollow under new-cut stone. Circle carved above it. Fresh."
-
-Kurotsuchi's mouth pulled sideways. "New well. New circle. Kanoe's mouth was useful for once."
-
-She sent one jonin up the terraces with a short tube for Iwagakure: house open, marked heads climbing, well next. She kept the second jonin on the sealed line with water and a cloth. Clean hands got ordinary rope and sled duty. Clean hands also watched the marked ones for sudden courage.
+"Right," she said, and put her foot through the wall.
 
 ---
 
-The shed held five clerks and a stack of small coats that did not belong on adult backs.
+The hoarse voice belonged to a sled driver named Dōzan, who was built like a door and hadn't slept in three days.
 
-Kurotsuchi's earth pinned the clerks to the wall boards without cracking ribs. Kirie named five north brands and took three more sheets before anyone swallowed paper. One tried. Kurotsuchi pinched his jaw with a finger of rock and pulled the sheet free. Ink ran. The name in the margin stayed readable.
+"You've let the dust in," he told her, staring at the hole.
 
-The upper terrace held three watchers with bows and the same rings under glove leather. Lime dust and earth took the bowstrings together. Kurotsuchi set them on their backs with brands turned up and told them to practice stillness until she got bored of looking at them.
+"I'll pay for it. What's in the yard?"
 
-The lime shed by the sleds held two cooks with flour and white dust mixed on their sleeves and rings under both. One cursed. Kurotsuchi liked that better than weeping. She sealed the wrists and left the curse on the air where it belonged.
+"My brother," he said.
 
-"Eleven marked," Kirie said when the count closed. "Four clean. The yard stone still wrong."
+He took them down through the terraces. The town was empty at the edges and crowded at the middle. Families had dragged their beds up against the inner wall.
 
-Before they opened the slab Kurotsuchi made the marked line sit in chalk and drink. Cups first. Stories later. A hammer man tried to spit lime water back at her boots. Earth tipped his cup into his own lap. The yard laughed once, short, and then remembered who held the lime.
+There were children asleep in the noon heat with ropes round their waists, the other ends tied to their mothers, to window bars, to a parked sled. Everyone awake had a ring on the wrist, and a cup of something black out of the same bucket.
 
-Kurotsuchi walked the sealed wrists herself and counted aloud so Kirie could correct her. Matching counts made her loud in a good way. Mismatched counts made her invent new uses for chalk.
+"Boiled bark," said Dōzan. "It keeps you up. If you sleep, you hear it. If you hear it, you go to the slab."
 
-"You tore a page," she told the ledger clerk. "You will remember what was on it before sunset, or you will eat lime until you do."
+"Hear what?" Kurotsuchi said.
 
-His mouth worked. He did not answer yet. She left him for the well.
+He glanced at Kirie's hand, at the mass of scar where a brand had been, and he seemed to decide that she was the one worth telling.
 
-A sled dog barked once from the lower cut and then went quiet, as if it had remembered the white dust. Kurotsuchi filed the bark under ordinary town and kept her eyes on the slab.
+"Mother," he said.
 
-She rolled her shoulders once and cracked another lime sack for the walk to the well. White dust rose and hung. The marked line watched it fall and did not invent courage.
+Kirie's face didn't change. But she had put her good hand flat against her own stomach, as if something in there had moved.
 
----
+The Count's clerks had run the place for six years, he told them. Night loads, good pay, a small burn on the wrist to say you could keep your mouth shut. 
 
-Kurotsuchi walked to the center slab and set her palm on it. Cold rose through the chalk. The cuts were newer than the terraces around them. Tool marks still sharp. Pitch seams black between the edges. Someone had set this lid fast and then walked chalk over it until noon made hurry look like weather.
+Then two weeks back a woman in a long gray coat had come up the coast road with two men. She'd had the clerks finish a shaft in the center yard, straight down. They'd hit black rock at sixty feet. She'd looked into it a while and laughed, and she and her men had climbed down, and they'd not come out.
 
-She brushed dust from the slab's edge and found pitch underneath, still soft enough to take a fingerprint.
+"The clerks followed her the next night," he said. "All eleven. In their sleep, in a line, like ducks. Then it started on us."
 
-"Open it," she said.
+"How many?"
 
-Earth caught the seams and heaved. The slab came up on a stone collar and slid aside onto packed dust with a heavy scrape. Air climbed out, dry and mineral, thick with old rock, lamp soot, and the sour edge of fresh lime dumped to hide a smell.
-
-A dry throat fell into black rock that the quarry face above had never owned. Grips scored the near wall. Rope hung from a ring and vanished.
-
-Above the collar, on the underside of the slab's rim where only a person at the mouth would see it, a circle had been carved into the stone. New. Edges still bright. Empty in the middle. The tool that cut it had left chalk in the grooves.
-
-Kirie knelt at the rim with her good hand braced and her scarred palm open toward the dark.
-
-"Nothing living waits inside my range," she said. "Wrist threads still run north through the terraces. They skip this shaft."
-
-Kurotsuchi spat chalk again. "House that points away from its own throat. Cute."
-
-She sent a ribbon of earth down the rope ladder. Pitch stuck to the rungs. Newer pitch marked stone. Dry rock. Nothing soft.
-
-"I go," Kurotsuchi said.
-
-Kirie's mouth went thin. "Coming with you. Brands first if anything moves."
-
-Kurotsuchi left the argument. Earth built a shelf under their boots and lowered them into the dark while Kirie's senses worked. Noon light died above. Kurotsuchi fed pale chalk-dust along the wall so they could see while saving lamp oil for the climb back.
-
-Pitch painted the grips. Fresh. No return marks.
-
-"Same guest," Kirie said. Voice flat. "Gray coat weight. Two men. Skin oil in the pitch."
-
-The shelf set them on rock and into a low room cut from black stone. Bare boards. Bare hooks. Chalk on the floor half erased. Above the wiped mark, on the chamber ceiling, another empty ring had been cut within days, tool bright, dust still on the cuts.
-
-Kurotsuchi stood under it with her jaw set and her hands loose.
-
-"New," she said. "Somebody wanted the ceiling to remember what the floor forgot."
-
-Kirie's good fingers traced the air under the carved ring without touching. "Same hitch grammar as the brands. Emptier. Louder somehow."
-
-Dust filmed the stripped boards. Nothing hung from the wall hooks. A grate farther in opened on a crawl. Kurotsuchi's earth pushed in, tasted grit, and met a plugged fall older than the pitch.
-
-"They went down and kept going," Kirie said. "Or the shaft took them."
-
-Kurotsuchi tasted every corner twice with earth and lime dust. Empty. Fresh work. Stone had arrived after the house finished packing its secrets.
-
-She kept her face loud anyway. Loud was her tool. Quiet belonged to people who liked secrets more than she did.
+"Two." His jaw worked. "We stopped it at two. We dropped the slab. We've been sitting on it for three days."
 
 ---
 
-They rose to the yard with the slab still off. The marked line watched the hole.
+They really were sitting on it.
 
-Kurotsuchi set the branded workers facing the well. Clean hands stood apart with water. She cracked a second lime sack for emphasis and left the white pile where everyone could see it.
+The yard was a white bowl the size of a parade ground, blazing under the noon sun, and in the middle lay a block of granite as long as a barge. Six men sat along the top with their hammers across their knees. 
 
-"Who went down," she asked the yard.
+A seventh stood a little way off with his arms tied behind him to a cart wheel. He was leaning toward the slab with his whole weight. The rope had cut him, and he kept leaning. His eyes were open.
 
-Silence held. A sled runner scraped once and went still. One clerk's throat worked.
+"That's Matsu," said Dōzan. "My brother."
 
-Kirie stepped closer to that clerk. "Pulse climbed. He knows."
+Kirie went to him. She walked round so that her face was in front of his, and she held up the burned hand where he could see it.
 
-Kurotsuchi turned his coil a fraction tighter. "Talk."
+"I had one too," she said to him. "In the palm. I know what she sounds like. She's very kind, isn't she?"
 
-"Three," the clerk said. Voice thin. "Two nights back. Woman in a gray coat. Two pitch-handed men. They stole the finish from the ledger. Told the yard the throat below still listened. Hummed at the rim when they dropped."
+Pell's lips moved. It was barely a breath.
 
-"Sleepwalker song," Kirie said. Her scarred hand closed once against her coat.
+"She knows how many of us there are," he said.
 
-Kurotsuchi filed that beside the empty chalk. "Your marks wait for the cutter. You eat. You drink. You keep chalk off that mouth. Stone holds this house until sight returns and the land can cut."
+"Yes," said Kirie. "That's all she knows. She doesn't know your name. Your brother does."
 
-A hammer man nodded too quickly. Another stared at his sealed cuff. The cursing cook had gone quiet and watchful, which Kurotsuchi trusted less than the curse.
+The big man had turned his back, and his shoulders were jerking.
 
-She had the marked line drink again, one cup each. A worker tried to hide his brand in his sleeve after the cup. Earth drew the sleeve back without drama. She sent a jonin for dry bread from the shed stores and another short tube up the road: well open, nobody living below, circle new.
+Kurotsuchi climbed up on the slab. The granite was good, honest Stone granite, warm as a loaf. She put her palm on it and pushed her chakra down through the block, looking for the hole beneath.
 
-Before they left the rim she had Kirie put Stone chalk on the collar and land charcoal beside it. Later teams would find Stone chalk already claiming the collar. Charcoal stuck under Kirie's good nails. She left it.
+The rock went on for eight feet, as it should. Then it stopped, and there was cold.
 
-Kirie rinsed dust from her temples with a wet rag and let the sensing fade. Ordinary dark came back to her eyes. The scarred hand stayed open.
+Something touched her palm from the other side.
 
-"North braid still loud," she said. "Yard finished. The braid still points somewhere Stone has not broken."
+It wasn't a blow. It was more like a hand laid politely against a hand, on two sides of a window. She snatched hers away. The skin was numb to the wrist.
 
-"I know," Kurotsuchi said. "I am not deaf. I am only rude."
+"Off," she said. "Everybody off the slab. *Now.*"
 
-She walked the yard rim once more. Chalk. Tar. Lime. The slab on its side, pulled too late. Earth whispered along the rim and tasted descent only.
+They were tired men. They were slow. The last of them, a gray-haired hammerman with a pipe stem in his teeth, had just got one leg over the side when the granite split from end to end.
 
-Kurotsuchi halted at the open mouth and pressed her palm to the black rock beside the carved circle. Cold stone. Hollow air. Pitch soft under her fingers.
+---
 
-Kirie stood with her at the rim. Dust from the noon cut drifted across the new carving and stuck in the grooves.
+It split down the middle, neat as bread. The two halves tilted in.
 
-Kurotsuchi brushed the chalk out of the circle with two fingers so the empty middle showed clean. Under the ring, where the tool had slipped or someone had meant a second line, fresh scratches cut into the stone in a small hard hand.
+Kurotsuchi had earth up before she'd thought about it, a shelf of yard rock that shot out sideways and caught the near half on its lip. It weighed more than a house. Her heels plowed two furrows in the dust. The far half slid, groaned, and went over into the dark, and she waited to hear it land, and it didn't.
 
-Outside the yard a sled runner knocked twice against a post and went still. Ordinary quarry noise. Kurotsuchi filed it under weather.
+The gray-haired man was on the piece that hadn't fallen. He was lying on his belly with his fingers hooked over the edge. The pipe had gone.
 
-She wanted one clean copy of the scratches for Gramps and one for the land. Loud work still needed paper. Kirie waited without speaking while dust stuck to the fresh cuts.
+Then the ropes began to pull.
 
-She leaned closer. Kirie braced her good palm on the collar stone and held still.
+All round the yard, against the wall and the window bars and the parked sled, the sleeping children sat up. Their eyes were open. They stood, and they walked, and when they came to the ends of their ropes they went on walking, leaning into the knots like Matsu.
 
-Scratched under the circle, still bright with stone dust: *Mother counts.*
+The mothers who had been awake on bark for three days threw their arms round them and held on, and some of the mothers were humming too.
+
+"Kirie!" Kurotsuchi yelled. "How do I stop it?"
+
+"Shut its mouth!"
+
+"With *what?*"
+
+It had eaten her lid. She had one jonin on the wall and one trying to hold four children by their shirts. She had two sacks of quicklime on her own back, because she had thought this was going to be a raid.
+
+She looked at the lime. She looked at the hole. Ground water was seeping down the black stone from the cut quarry face, a bright thread of it, all the way round.
+
+"Dōzan!" she shouted. "Where d'you keep the burnt lime? All of it! The stuff for the kilns!"
+
+He understood before she finished. He had lived by the stuff all his life. He put his shoulder to the sled that the children were tied to, cut the ropes with one swipe, shoved two of the little ones into the arms of a jonin, and ran the whole load, forty sacks of it, straight down the slope of the yard.
+
+He let go at the last second. She caught the runners in a fist of earth and tipped.
+
+White went down the shaft like a snow slide, and the water met it.
+
+Quicklime and water don't burn, quite. They boil. The shaft coughed. A pillar of steam came up as high as the terraces, stinking of kettles and wet plaster, and the heat of it knocked her on her back.
+
+She rolled over, spat, slammed both hands on the ground, and brought the quarry down on top: the second half of the slab, the shelf, the rubble, the upper lip of the yard, in, in, until the bowl was a bowl no longer and she couldn't feel her arms.
+
+When she could hear again, she heard children crying.
+
+It was the best noise she'd ever heard. They were awake.
+
+---
+
+"Two," Dōzan said.
+
+The dust was settling. He sat on the empty sled with Matsu's head on his knee. Matsu was asleep, only asleep, with his mouth open, snoring.
+
+"Two before you came. And the clerks, if you want to count them." He wiped his face and left a clean stripe. "Old Genpei makes three."
+
+The gray-haired man. Kurotsuchi had reached for him with the shelf when the near half went, and she'd had him, by the coat, for as long as it took her to think so.
+
+She had not been fast enough. Nobody said so. She kept looking at her hand.
+
+"What was his work?" she asked.
+
+"Wedges. Forty years."
+
+"His people?"
+
+"A daughter, down in the lime sheds."
+
+"I'll go," said Kurotsuchi. She didn't get up yet.
+
+Her grandfather had a way of doing this. He would put on the hat and the good coat, and he would walk to the house on his own feet, however far it was. He'd stand at the door like any old man, and say the name first. He'd told her once that people never remembered a word after the name, so you had better get it right.
+
+"Genpei," she said, trying it. "Wedges. Forty years."
+
+"He had a bad knee," said Dōzan. "He used to say it could tell the weather. It couldn't."
+
+She laughed, and it turned into something else halfway up, and she coughed lime until it went away.
+
+One of the children had come over, a girl of five or so with a rope still trailing from her waist. She held out the black bucket in both hands. There was an inch of bark water in the bottom.
+
+"It keeps you up," the girl explained.
+
+Kurotsuchi took it and drank the lot. It was the worst thing she had ever tasted.
+
+"Thanks," she said. "I needed that." And she got to her feet, went down to the lime sheds, and said the name first.
+
+---
+
+When she came back Kirie was going from family to family with a slate. She read each wrist and wrote it down, and she asked every person's name, and she said it back to them before she moved on. It took a long time.
+
+When she had finished she came back to the filled shaft, through the blue shadow that had started to creep over the yard. Her lips were cracked with lime.
+
+"Thirty-nine," she said. "They all still pull north. It's only quiet because you've stopped its mouth."
+
+"How long will it stay stopped?"
+
+"Ask me when I've slept. It was never only one mouth."
+
+Kurotsuchi kicked at the fill. It held. A long splinter of the granite lid was sticking out of the rubble near the edge, its underside turned up to the light, and there was writing on it.
+
+She climbed over and rubbed the dust away with her sleeve.
+
+At first she took it for chisel marks. There were short strokes in rows, tidy as a tally on a storehouse wall, and they'd been cut from below. Six men had sat on this for three days and never heard it done.
+
+"Those are us," said Dōzan. He stood at her elbow, moving one thick finger along the rows, and his lips moved with it. "Forty-two. That's every marked hand in the town. That's all of us."
+
+Three of the strokes had been crossed through.
+
+Kirie crouched. Under the last row there were two words, in a small hard hand, the edges still bright. She read them, and her scarred fist closed on her knee.
+
+Kurotsuchi leaned over her shoulder to see.
+
+*Mother counts.*

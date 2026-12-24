@@ -1,179 +1,171 @@
 # Chapter 133: Second Walk
 
-*Border stone on the strip. 21 August, year three.*
+*Border stone and yard, Kōgetsu. 21 August, year three.*
 
 ---
 
-Kenzō took the stone at dusk with the spear grounded beside him and Black already itching under his forearms.
+This time they held hands.
 
-Heat still clung to the scarred rock. Frogs started in the ditch. The lane smelled of dust, wet wood, and the clinic's boiled cloth carried on a low wind. Behind him the strip settled into the watch: Whites at the well, Hayato's stick on the chalk, Karin on the clinic step with her sensing thrown wide.
+Kenzō saw it from the border stone, a little after full dark, by the light of forty lit palms. On the twelfth they had come out of their houses like spilled beans, every one on his own road, and the land had caught them one by one. 
 
-His right palm stayed closed over the ring that ran up. The forty north threads hummed under the land like wires in a wall. He kept his eyes on the road and his duties in order: stone, lane, marked bodies, no broken skin.
+Tonight they came out quietly. Each one stopped in the lane, and waited, and put out a hand to the side, and somebody took it.
 
-"Night list," Hayato said from the ring. "Same as the twelfth. Nobody hurts them. Nobody lets them past."
+They made a line. It ran from the clinic step to the wells. It was humming.
 
-"Hold," Kenzō said. The word sat where an heir put it. Black rose a thin plate and stopped.
+"Oh, that's clever," said Karin's voice, very thin, from the dark. "That's horrible. It's learned."
 
-Kakashi waited at the alder with his leaf plate crooked and three sealed kunai already gone from his pouch into places Kenzō had watched him choose: ditch post, granary rail, the hollow behind the border stone. Minato's teaching still showed in how Kakashi stood, weight forward, hands loose, both ordinary eyes on feet.
+Hayato's Whites had their orders. The first pair ran in, got the ferry boy by the belt and hoisted him clear of the ground, gently, just as they'd drilled. The whole line went with him. The wool-carder on his left was jerked down on her knees, and the man beyond her fell across her back. Somebody's arm cracked.
 
-"You jump when a throat needs you," Kenzō said.
+Asa was the seventh along, and she was so small that she swung.
 
-"I jump when a ditch needs a child out of it," Kakashi said. "Throats come free with the package."
+"*Put him down!*" Kenzō roared.
 
-Kenzō almost snorted. He kept it behind his teeth and set the spear butt deeper into the keeper's worn groove.
-
-Okabe passed with a lantern and a blank sheet. "I note the watch."
-
-"Note the living," Kenzō said. "Ink can wait for dawn."
-
-Mori came as far as the alder and stopped. His face did not move. He measured the ring of Whites, the clinic door, the sealed well, and the heir on the rock, then went back to the bench without adding a speech. Ukai stayed in the lane, hands locked behind his back, watching the east row roofs.
-
-Kenzō rolled his shoulders once under the thin Black plate. The upward ring in his closed fist hummed a note the forty north threads never made. He kept that note off his tongue. Duties first. Mysteries for men who could cut.
+They put him down. The line straightened itself. All forty faces turned north, and it began to walk, and at the end of the north lane, past the last hut, was the river.
 
 ---
 
-The first palm lit as the well bell marked full dark.
+"I can take out one," Kakashi said. He had appeared at Kenzō's elbow, a little out of breath. He had mud to the thigh and a look of having landed in the wrong place first. "I take out one, I break two wrists. Then the ends join up again. I've just watched them do it."
 
-Pale coin under skin. Then another. Then a fan of them along the east row and the west path, rings waking in the same breath as if a single hand had turned a page.
+"Hinata?"
 
-Feet followed. Eyes open. Mouths soft. Humming low.
+"She's pressing knots. She gets one to let go, and the next one along holds tighter."
 
-Kenzō's jaw locked. Black climbed to a full coat without asking. The sheen took sweat and held.
+"Ice?"
 
-"Press what you can," Karin called to Hinata. "Don't cut. We still can't cut."
+"On their feet? They'd go on walking. They'd leave their feet behind."
 
-Hinata's veins rose pale at her temples. She went into the lane with two fingers ready for knots. Suzu came down from the ice house track with frost already ghosting her fists and Hisame's hand on her shoulder.
+Kenzō had the spear in his left hand. His right was shut, as it had been shut for nine days, on the thing that hummed a different tune. He was a slow thinker. He knew it, and he'd been told so by experts.
 
-"Feet only," Hisame said. "Same rule."
+He watched that long line sway up the lane, hand in hand, like children being taken somewhere by a schoolmaster, and he tried to think who the schoolmaster was.
 
-Suzu nodded. Ice sheeted into the mud in a winter road that led nowhere.
+There wasn't one. The front of the line was the big yard hand, Sōta. He held his brother's empty sleeve in one fist; the boy had tried to hang on to him, and had been left standing in his shirt. And Sōta's other hand, the leading one, was stretched out in front of him, open, with nobody in it.
 
-The walkers came on.
+It was groping about a little, as he came.
 
-Kenzō met the first cluster at the stone with the spear shaft across chests and Black taking shoulders without a bruise he could see. A wool-carder hummed into his coat. A yard White who had drawn the mark on the twelfth leaned hard toward the rock. Kenzō walked them back three steps, then five, and held.
+"Hold this," Kenzō said.
 
-"Boundary," he told himself. "Stone is the line. They do not cross it."
+"What are you doing?"
 
-Hayato's Whites filled gaps. Akane's fork flashed once in the long-house doorway as she checked the latch on the nine. Mori sat a stool in the lane mud without a word. Okabe wrote what faces he could read by lantern when the hum allowed it.
-
-A grandmother tried to pull a marked aunt into a doorway. Kakashi's voice came mild from the dark.
-
-"Bar harm. Clear the path. Leave the marked to us."
-
-The grandmother's hands opened. She sat on the step instead and watched her aunt hum past.
+He put the spear into Kakashi's arms and got down off the stone.
 
 ---
 
-A child went into the east ditch with empty eyes and a bright palm, humming toward the north braid as if water were road.
+He had never left it in the dark before. Forty-odd nights he had stood on that rock. It was the only order he'd ever been given that he had liked. *Somebody holds the stone, and that's me.* His back felt bare.
 
-Kakashi's hand moved. Seals. The fold took him.
+He walked down the lane toward them, faster and faster, with his sandals slapping, and at the last hut he turned round and put himself in front of Sōta, with his back to him.
 
-He was gone from the alder and then he was in the ditch mud with both arms under the child's ribs, lifting, turning, setting the small body on the bank where a grandmother waited with her mouth open and no scream left. The child's feet still pointed at the stone. The grandmother held the shoulders. Kakashi tipped his head once, checked the grandmother's grip, and vanished again.
+He opened his right hand, and he reached behind him, and took hold.
 
-Kenzō tracked the empty air and then the filled bank. One clean jump. Ugly and enough.
+It was like putting his arm into a millrace. It had him to the shoulder. Forty people's worth of north went roaring up his bones and tried to pull his feet out from under him, and every hair on his body stood up. The light in his palm went from pale to white.
 
-On the ferry path the fisherman walked straight along the rope piles, branded palm out, humming toward the border as if the river were a clerk's line. His weight sat wrong on the bank edge. One more step and the current would take a marked man who could not swim for himself.
+And then it stopped, at about the collarbone. It seemed puzzled.
 
-Kakashi landed on the wet boards with a sound like a dropped sack. He hooked the fisherman under the arms and hauled him back onto packed mud. The fisherman hummed on. Kakashi turned the man through a tight loop that went nowhere useful and handed the elbows to a White who had run down from the lane.
+Because he wasn't tied to the north. Whatever had hold of him was a long way off in quite another direction, and it wasn't pulling at all. It merely had him. The two of them met in the middle of his chest, like two carts in a narrow street, and there was no getting by.
 
-"Bank's clear," Kakashi called, already forming seals for the next need. "Stone's your problem, heir."
+"Right," said Kenzō, out loud, with the sweat jumping off his chin. "You want leading. All right, then. Left turn."
 
-"I know my problem," Kenzō said through his teeth.
+He took a step to the left.
 
-Black flared as three walkers hit his coat together. He shoved up. Planted. Put the shaft out again.
+Behind him the big hand tugged once toward the river. He tugged back. And Sōta, humming, with his eyes wide open and nobody in them, put his own left foot out and came along.
 
-Sweat ran under the sheen. His closed fist ached around the upward ring. He kept the line.
-
-Hinata pressed a knot near the wool-carder's wrist and bought three slower steps. Suzu locked fresh cuffs around a ferry boy's ankles. Hisame hissed when the frost tried to climb past a knee, and Suzu dragged it back down to the mud where it belonged.
-
-Kenzō counted duties between breaths: hold stone, spare skin, watch Kakashi's landings, keep Whites from wild thrusts. The spear shaft shivered once in his grip when a walker leaned harder. He reset his feet into Hayato's wide base for heirs who spoke under pressure, then forced the thought away from forms and back to the rock.
+So did the next.
 
 ---
 
-Midnight passed. The braid tightened.
+He took them round the stone.
 
-Hinata pressed knots until her fingers went numb. Suzu's ice climbed shins and stopped at knees on Hisame's order. The hum never rose. The pull north never quit.
+He couldn't think of anywhere else. He led them back up the lane in a long shining string, and round by the ditch, and past the alder, and when he came to the rock again he kept it on his left hand and went on. 
 
-Shun called from the annex slit, voice thin. "Forty bright. Moving. All toward the rock."
+By the third time round, the head of the line had caught up with the tail. The wool-carder's old fingers opened and shut on the air, and found his spare hand, and took it.
 
-"We know," Karin said. "Keep counting. Don't join them."
+Then they were a ring. There wasn't any north in it. There was only the next person's back.
 
-Then a guard from Homura's old courtesy watch, the Leaf man who had stayed on the strip to count doors for the council, stepped out of the west shade with his hitai-ate straight and his eyes empty.
+"Will you look at that," said Hayato. He had sat down on an upturned bucket. His stick was across his knees.
 
-His palm held no brand Kenzō could see. The thread still had him. It rode him from somewhere under the skin at the wrist, a borrowed wire, and it aimed him at the stone with a kunai already in his fist.
+They went on walking.
 
-"Leaf," Hayato barked. "Thread-pulled. Live steel."
+An hour is a long time to walk in a circle. Nobody had told him that. After an hour, his calves began to shake. After two he'd lost the feeling in his right arm, and he was glad of it.
 
-Kenzō moved to take the blade on Black. The coat would hold. The spear could sweep.
+The families had come out. They'd been ordered to stay in, and they had come out anyway, and stood along the lane with lanterns, and as the ring came round each would wait for the one that was theirs, and say something. *There you are, Father. Still going. Mind that stone, now.* The next time round, they'd say it again.
 
-Kakashi arrived first.
+Eiji walked beside his brother the whole night, inside the ring, half naked, holding the empty sleeve. He was singing to him. It was a very bad song.
 
-The fold dumped him between the guard and the rock, one sandal skidding. He caught the wrist, turned the point, and drove a strike of lightning into the man's forearm hard enough to open the hand. The kunai hit mud. The guard jerked. The empty eyes fluttered.
+"One more," Kenzō said, whenever they passed the alder. "Good. One more."
 
-Lightning crawled Kakashi's own hand after the hit, bright lines under skin, snapping along the finger joints.
+He was still saying it at midnight. He'd gone hoarse. It seemed to matter that somebody should tell them how they were doing.
 
-The guard went to one knee. Hinata found the knot above the wrist and pressed until the hum broke. The man blinked, present for a breath, then the north pull took his face again and Whites walked him back into a frost cuff Suzu slapped around his ankles.
+Asa had fallen asleep. He hadn't known that was possible. She was asleep already, in a manner of speaking, but this was the ordinary kind, with her head lolling and her mouth open, and her feet going on by themselves underneath.
 
-Kenzō held the stone. The coat took two more humming chests. He did not look away from the boundary long. He looked long enough.
+Her mother had come in under the joined hands and was walking backward in front of her, all the way round, stooping, with her palms a few inches from the child's face in case it dropped.
 
-Kakashi's hand still threw sparks.
+"You'll do your back in," the fisherman's wife told her, from the lane.
 
-A White whispered a question about Leaf steel on their dirt. Hayato rapped the man's spear butt with his stick.
+"It's my back," said Asa's mother.
 
-"Hold the ring. Talk later."
-
-Kenzō kept Black up and the rock behind him. Duties first. Questions for dawn.
-
-A marked carter lost his footing on the wet chalk and went to both knees. Jūgo lifted him without a strike and set him back into Suzu's cuff line. Shinjirō held a humming aunt by the elbows until ice locked her sandals. She hummed on at the same low pitch. Her toes kept finding the stone.
-
-Kakashi flickered past with a cleared doorway behind him and sparks still crawling his fingers. He did not mention the light. Kenzō did not ask. The boundary held, and asking could wait for a quieter minute.
-
-Near the well the two Whites on the bar never left their post. Kenzō marked that as a duty kept. Whatever watched from the water stayed barred and unvisited.
+On the next round somebody had laid straw where the ditch path was wet. On the round after that there were planks.
 
 ---
 
-They held until the pale edge of dawn thinned the coins in the marked palms.
+He never saw the knife.
 
-Walkers slowed. Humming frayed. Ice melted into ditch water.
+He couldn't have done much about it. He had a hand in each hand. He saw a White at the ditch open her mouth, and he saw a man come out from behind the granary, a tidy man, with a Leaf plate worn dead straight across his brow.
 
-Black went dull and then down when Kenzō forced it under, breath counted, spear still upright in the groove. Karin called the count from the clinic step: forty north still loud, one up still separate, nobody cut, nobody drowned, nobody dead.
+It was the clerk who'd been sent to count their doors for the council. He'd slept in the guest room since July, and been polite about the food.
 
-Hayato sat on a crate and let his stick hang. Suzu's frost-bitten hands had gone raw again. Hisame wrapped them without comment. Akane opened the long-house latch a finger and shut it when she saw the lane clear enough.
+There was no mark on him that anybody had ever found. But his eyes were open, and there was nobody in them, and he was coming at a run, straight across the ring, with the blade held low.
 
-Genta led a goat past the mud court with a face set for apology. The goat chewed a Whites' spear wrapping and got away with it because nobody had spare heat for goats.
+It wasn't Kenzō he was looking at. It was their joined hands. He was going to cut the ring.
 
-Karin scrubbed lightning-scorch from the Leaf guard's wrap and swore at the smell. Hinata sat on the clinic step with blood wiped from one pale eye and refused to close the Byakugan until the last coin in the lane went dull. Hisame checked Suzu's pulse and nodded once, short, permission to drop the frost.
+If Kenzō let go, he could stop him. It would be easy. If he let go, the ring would straighten out with a snap, all forty of them, and be in the river before he'd got his breath.
 
-Okabe finally capped his brush. Mori read the night list twice and left it on the plank. Hayato sent half the Whites to sleep and kept half on their feet because habits beat speeches.
+He brought the Black up over his wrist, as much as he had left, and he held on.
 
-Akane brought a waterskin to the stone and shoved it at Kenzō without ceremony. He drank. Black stayed down. The upward ring in his fist kept its separate note, thinner in daylight, still there. He handed the skin back and tipped the spear in thanks she would refuse to name.
+There was a bang.
 
-"You held," she said.
+It was a flat, hard noise, like a plank dropped on a stone floor, and Kakashi was there. He was standing in the ring where there'd been only trampled mud. He was side on, with one sandal missing.
 
-"We held," Kenzō said. "Check the nine. Then sleep."
+He had the clerk's knife hand by the wrist, at the end of a very long night, with the point an inch from Sōta's fingers, and he hit the man once, in the forearm, with his open palm.
 
-She was already walking. Behind her the lane smelled of meltwater and scorched wrap. Ordinary morning tried to start on the strip, and the strip let it.
+It lit up the yard. For an instant every face in the ring had a shadow, all pointing outward. The knife spun away and stuck in the alder. The clerk folded up at the knees, and Kakashi let him down quite tenderly, and stepped over him, because the ring was coming round.
 
-Kenzō walked the ring once.
+"That was the right place," he said, sounding rather surprised. "That's the first time I've come out in the right place."
 
-Duties. Boundaries. Marked bodies on mats.
+"Mind your foot," said Kenzō.
 
-The Leaf guard sat on a stool with his forearm wrapped and his eyes his own again, mouth thin, saying nothing about whose wire had ridden him. Kenzō stopped long enough to confirm the man still breathed and still belonged to himself, then moved on.
+"Sorry."
 
-Kakashi stood near the alder with his right hand held away from his vest.
+He hopped clear. They went on.
 
-The lightning had not gone out.
+---
 
-It cracked faintly across his knuckles, a seed of light that should have spent itself in the strike and lived on anyway, stubborn as a coal under ash. He flexed. The lines brightened. He shook the hand once, hard. Sparks jumped and came back.
+It let them go a little before dawn.
 
-Kenzō came to a halt facing him, spear grounded between them.
+He felt it. It drew off, slowly, like a big animal getting up from where it has been lying. The hum went ragged. Up and down the ring people started to stumble, and yawn, and blink at their own hands.
 
-"Drop it," Kenzō said.
+"What's all this?" said the old wool-carder crossly, a pace behind him. "Whose is this? Let go, young man. I'm seventy-one."
 
-"I did," Kakashi said. Dry. Tired. Eyes on his own fingers. "It declined the order."
+Kenzō tried. He couldn't make his fingers open. In the end Hinata did it for him, one at a time, kneeling in the mud, with blood dried in two lines under her eyes. When the last came loose he sat down on the ground where he was.
 
-A full minute had passed since the guard's kunai hit mud. The crackle still ran. Kakashi's jaw set under the mask. He turned the hand palm up, then down, and the lightning stayed in the skin where a finished jutsu had no right to linger.
+He was beside the stone. He hadn't been on it since the lamps were lit. He put his cheek to the side of it. It was cold and wet with dew, and it didn't seem to have minded.
 
-Kenzō watched that light as he watched a coat he could not yet command on another man's body. His own upward ring throbbed once in answer, or in echo, and he closed the fist tighter.
+"One broken wrist," said Karin. She had come out with a blanket and stood over him, reading off her slate as if she'd like to hit somebody with it. "Four sprains. Everybody has blisters. And there's not a soul drowned, you great ox! How did you know it would work?"
 
-"It should have spent," Kakashi said, almost to the mud. He could not make the light stop.
+"I didn't," said Kenzō. "He had his hand out."
+
+She put the blanket round him. She did it roughly, and she took rather a long time to get the corners straight.
+
+There was a trodden path round the border stone. It was as wide as two people, and it had gone down a hand's breadth into the turf. You could have run water in it.
+
+Three small boys were walking round it already, in the gray light, with their chests stuck out, to see what it was like.
+
+The clerk was sitting on the clinic step with his arm wrapped. He had asked twice what he'd done. The second time, somebody had told him. He was crying, and wiping his face with the straight clean end of his headband.
+
+"Kakashi," said Kenzō. "What's the matter with your hand?"
+
+Kakashi was over by the alder. He had been trying to get the knife out of it. Now he'd stopped, and was holding the hand up to the light, and turning it.
+
+"It's nothing," he said. "It'll wear off." He shook it, as you would shake off water.
+
+It didn't wear off. The sun was nearly up; it was a good four hours since he'd struck the blow. A little thread of blue light was still running round and round his knuckles, under the skin. It lit up the small bones one after another, unhurried, like somebody going through a house with a lamp.
+
+"It should have spent," said Kakashi. He'd put out his other hand to touch it. He seemed to think better of that. "I'm not doing it, you know. I'm not doing it at all."

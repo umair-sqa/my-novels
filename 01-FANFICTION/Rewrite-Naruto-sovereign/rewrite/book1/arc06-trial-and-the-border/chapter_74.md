@@ -50,7 +50,7 @@ Kenzō wanted to stand at the clinic too. Akane sent him back to the stone with 
 
 "If they come," she told him, "they come past the stone. I want to know before they're at the door."
 
-Kenzō went without a word of argument. Karin watched him walk off down the old road with his spear on his shoulder and thought that a year ago he would have argued for an hour.
+Kenzō went without a word of argument. Karin watched him walk off down the old road with his spear on his shoulder and thought that he must have walked off to a good many posts that way, in Iron, before they put him out.
 
 Suzu spent the day in the inner room with her stones, furious and scared and trying to hide both. She'd stopped humming. She'd stopped doing most things. When Karin brought her rice, she ate it with her eyes on the north wall as though she could see through it.
 

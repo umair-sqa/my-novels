@@ -14,11 +14,11 @@ His right hand stayed clenched on the upward ring. Work in order. Stone. Lane. M
 
 Homura's rider sat his horse twenty paces off the chalk, writing case open on the saddle bow, brush already wet. He wrote when a White shifted. He wrote when a goat complained. He wrote the empty middle of the stone, emptiness treated as cargo he had been paid to carry home.
 
-"Boundary," Kenzō said under his breath. "He watches. We hold."
+"Edge of the land," Kenzō said under his breath. "He watches. We hold."
 
 Hayato's stick tapped a White's ankle back into the ring. "Nobody crowds the rock. Nobody answers the pen."
 
-Kakashi waited under the alder shade, leaf plate crooked, both ordinary eyes on the north road's dust. His pouch looked light. The three sealed kunai Kenzō had watched him plant days ago still sat in post, rail and stone. The fourth, Minato's spare, had gone north on Kushina's toad, thrown toward boys who still owed this rock a body.
+Kakashi waited under the alder shade, watching the dust on the north road. His pouch looked light. The three sealed kunai Kenzō had watched him plant days ago still sat in post, rail and stone. The fourth, Minato's spare, had gone north on Kushina's toad, thrown toward boys who still owed this rock a body.
 
 Kushina stood near the clinic rail with her arms folded and her hair tied hard. She left the rider alone. Her face stayed on the road, hard enough to drag dust into shape.
 
@@ -106,7 +106,7 @@ Karin scrubbed a spot on the clinic rail that needed no scrubbing. "If Hatake mi
 
 Ukai chalked a mark on his slate. Mori shifted once on the bench. Okabe wrote two careful lines about who stood where, then stopped, brush hovering over the space reserved for a name that had yet to appear.
 
-Kenzō reset his grip on the spear. Grain bit sweat-slick palm. He kept the shaft vertical. Boundaries held when hands remembered them.
+Kenzō reset his grip on the spear. Grain bit sweat-slick palm. He kept the shaft vertical. His arms had begun to shake an hour ago.
 
 Kushina spoke without taking her eyes off the road. "When he lands, you give him the spear. Skip the speech."
 
@@ -142,7 +142,7 @@ Okabe wrote two more lines and stopped. Mori watched the empty alder shade. Ukai
 
 Five minutes, if Hayato's sun-cut held true.
 
-Kenzō reset his feet in the groove. Duties. Boundaries. The spear shaft shivered once when his own pulse hit it. He locked the shake out of his wrists.
+Kenzō reset his feet in the groove. The spear shaft shivered once when his own pulse hit it. He locked the shake out of his wrists.
 
 The rider leaned forward in the saddle, brush hovering, hungry for a noon with a hole in it.
 
@@ -154,7 +154,7 @@ Black climbed another hair. He pushed it down. Heir's coat on an empty rock woul
 
 Kushina took one step toward the chalk and stopped herself. Her sandals dug a shallow crescent in dust. She stayed off the rock. She knew whose feet belonged there.
 
-Asa's mother whispered the child's name once. The child stayed silent. The shut palm stayed shut. Kenzō filed that under living and kept his eyes on empty air.
+Asa's mother whispered the child's name once. The child stayed silent. The shut palm stayed shut. Kenzō kept his eyes on empty air.
 
 ---
 

@@ -4,174 +4,196 @@
 
 ---
 
-A little past noon, fog took the quay as the sleeper wedge reached the piles, and Sasuke had only sounds: hum, boots, oars, Naruto shouting pull, skip the strike.
+A little past noon the fog came in off the ice and ate the quay, and Sasuke lost sight of his own hands.
 
-He kept his fire locked so hard his palms ached. Tar seams waited under every board. One slip and Saeko's pier would go up with the people they were trying to save. His left eye stayed open a slit anyway, because blindness in this white was a second death.
+He'd had a plan until then. It had been a decent plan, with flanks.
 
-Threads glowed through the fog. Dozens. All north. All up. The sleeper shields were bright knots. The awake men behind them were duller, still choosing, shoulders tight. Somewhere a gull cried once and cut off, as if the hum had swallowed it.
+Now there was only white, and wet planks, and the hum. It came from everywhere at once, one low note out of forty throats. Somewhere inside it bare feet were walking toward deep water, and behind the feet came men with clubs who were wide awake.
 
-"Left," Sasuke said.
+"Naruto!"
 
-Naruto's clone on that flank answered with a grunt and a splash. A sleeper went sideways onto Saeko's boards and the pull snagged, humming louder, stuck. Good. The real Naruto was somewhere ahead, gold muted, voice raw. Another clone took a club on the shoulder and popped into smoke that the fog ate in a breath.
+"Here!" That was left. Or it was a wall giving the voice back. "I can't see a thing! Can you?"
 
-Sasuke moved into the gap the clone left. Wet wood underfoot. Pitch smell. A woman's empty face turned past him without seeing. He used her shadow for cover and kept going.
+Sasuke opened the left eye a crack. The threads burned through the fog like wire through cloth, dozens of them, all running north. He could see where every sleeper was. He couldn't see the edge of the pier.
 
-Sasuke stepped past a woman's empty face and broke the wrist of the club-man using her as cover. Cold hands. Palm empty of flame. The man screamed. The woman kept walking until Saeko's boat hook caught her belt and hauled her to the pier edge.
-
-Water slapped. Someone wept without waking. A chalk slate cracked under a boot Sasuke never saw.
-
-"I can't see the Stair House," Naruto called.
-
-"You don't need it," Sasuke said. "Hold the piles."
-
-Toma's breath rasped near his shoulder. Kirie was supposed to be behind the crate. The space was empty. Sasuke's gut dropped once, sharp, then he found her two paces off Toma's hip, moving with them into the white, branded hand locked shut against her ribs.
-
-"Back," Sasuke snapped.
-
-"She stays," Toma said. "I tried the crate. She walked out of it."
-
-Kirie's eyes were open and too calm. "The hum knows me."
-
-"Then stay behind wood."
-
-"Wood is on fire in your hands even when you hold it," she said, almost gentle. "I can feel that too."
-
-Sasuke bared his teeth and went forward anyway, putting his body between her and the next club. Mist wet his lashes and ran pink with the eye's blood. He tasted salt and iron and held the spit until he had room.
+He took a step to grab the nearest, and his foot came down on nothing.
 
 ---
 
-The fog thickened until the counting-house bell was only a bronze smear of sound.
+Somebody got him by the belt.
 
-Sasuke's eye streamed. He wiped blood with his sleeve and kept reading the line. Sleepers in front. Awake debt-men behind. Tallyman on the steps somewhere, polite voice carrying without effort.
+"That's the end of my dock," said Saeko, hauling. "I'd have thought a man with two eyes like that would notice."
 
-A net tangled his ankle. He kicked free and nearly put fire into the rope before he caught himself. Heat died in his fist. Naruto's head snapped toward the glow and then away when he saw it vanish.
+He hung over the gap a moment longer than he liked, with black water sucking at the piles below his sandals. Then he was on boards again, and she was shoving something wet and hairy into his chest. It was a rope as thick as his wrist.
 
-"Still cold," Sasuke said.
+"What's this for?"
 
-"Keep it that way," Naruto said.
+"Fog," said Saeko. "What do you think we did before you came? Every child in this town can work a line in the white. One end on my crane. You walk the other end across the quay and make it fast to the salt-house ring, at the height of your hip. Anything that walks north walks into it and stops."
 
-They split for ten breaths. Sasuke took the upper boards where the brand-lines thickened on the rise. Naruto held the waterline with clones and Saeko's hooks. Somewhere a child hummed the midnight note and then broke into coughing when a fishwife pressed a warm cloth to his face.
+"And then?"
 
-An awake man with a boat chain swung out of the white. Sasuke took the chain on his forearm, hissed, and put the man down with an elbow. Still no fire. The restraint cost more than the hit. The chain left a wet stripe across his sleeve that smelled of rust and harbor mud.
+"And then it's a queue," she said. "I know what to do with a queue."
 
-Two sleepers drifted toward a gap between piles where black water waited. Sasuke caught one by the coat and hauled. Naruto's clone caught the other. They landed both on Saeko's boards in a heap of empty eyes and humming throats. Saeko cursed and shoved them farther from the edge with her boot.
+He stood there with the rope dripping down his front. He had split a mountain once. He had been about to open the eye all the way and pour something terrible down forty wires, and he'd have been on his back for a week, and here was a woman with a bit of tarred hemp.
 
-"You're late," she told Sasuke.
+"Which way's the salt house?" he said.
 
-"Fog," Sasuke said.
-
-"Excuses are free. Oars aren't. Move."
-
-He moved. A chalk runner came at him with a fresh stick, aiming for his papers. Sasuke broke the stick and the fingers holding it, then shoved the man into a crate stack without lighting the tar.
-
-Naruto's voice carried from the lower piles. "Sasuke. Blind ready when I say. Hold until I call."
-
-"I heard you."
-
-"Say you heard me without sounding like you want to burn the harbor."
-
-"I heard you," Sasuke said again, flatter, and Naruto laughed once through the fog, collecting the small win.
-
-"Last offer," the Tallyman called. "Buy the fox's line. Buy the girl's finish. Walk south before the ice teaches you ownership."
-
-"Buy a closed mouth," Sasuke said, and put another man into the crates.
-
-Naruto laughed once, wild. "He's negotiating. Love that for us."
-
-"Shut up and raise something."
-
-"On it."
-
-Wood groaned. Naruto's hands hit the pier. Fresh timber surged from the wet piles, a low wall of living pier that shoved sleepers aside without cracking skulls. Saeko's boats slid into the new channel he made, oars biting, boat hooks out, hauling branded bodies onto thwarts where the fog could not walk them into black water.
-
-Sasuke felt the cost in Naruto's breath. Gold flickered and held. Kurama's presence pressed the air even from outside Sasuke's skin.
-
-A sleeper child bumped Sasuke's knee. He steered the small shoulders toward a fishwife's reaching arms and took a knife across his ribs for the courtesy. Shallow. Hot. He ignored it.
-
-Three awake men tried to shove a knot of sleepers off the pier end into the gaps. Sasuke hit the first in the knee and the second in the throat, measured, ugly, useful. Naruto took the third with a clone tackle that popped into smoke and left the man gasping on wet wood.
-
-The sleepers swayed at the edge. Saeko's boat appeared under them with a thud of wood on wood and hands hauled them down into thwarts.
-
-"Sasuke," Naruto yelled. "Blind them. One breath. I'll pull."
-
-Sasuke's jaw locked on the ask and he did it. The left eye opened fully. Ripples turned hard. For one breath he poured genjutsu down the nearest threads, flooding them white inside the white. Sleepers staggered. Awake men clutched their skulls. The line broke its step.
-
-Naruto and three clones surged through the gap, hauling, shoving, emptying the front. Saeko's oars flashed. Toma's boat hook took an awake ankle and yanked.
-
-Sasuke's vision went red and then black at the edges. He shut the eye. Blood ran into his mouth. He spat and stayed upright because falling in this fog meant being counted.
+"Follow the stink."
 
 ---
 
-They fought by inches after that.
+He went on his knees, mostly.
 
-Sasuke lost the hour. Fog. Hum. Strike. Pull. Naruto's wood wall grew another step and died back when a club smashed the new grain. Saeko cursed the tide. A chalk runner came at the fresh pier with a stick of white; Sasuke broke that stick too and kicked the pieces into the channel.
+It was forty paces. He counted them with his palm flat on the planks, feeling for the tar seams, which ran straight across from one side to the other. If he kept a seam under each hand he was going straight. The rope dragged behind him and soaked up half the harbor.
 
-A sleeper woman walked straight into his chest. He caught her shoulders and turned her toward Saeko's reaching hook. An awake man behind her swung for Sasuke's head. Sasuke ducked, came up inside the swing, and put a short strike into the man's ribs. Cold. Fast. The man folded. The woman kept humming until the boat hook hauled her clear.
+A foot came out of the white, bare and blue with cold. He flattened himself and it stepped over him. A second foot, and a third. A child's heel came down on his fingers. The child was humming.
 
-Between clashes he pressed his sleeve to the eye and counted breaths. The September deadline waited at home like a second brand. He shoved it aside. This quay was the land's fight written in someone else's ink.
+He let her go by. She couldn't have been six. He could have reached up and had her by the skirt, and then he'd have had one child, and thirty-nine others would have gone on past him while he sat there holding her.
 
-A fishwife dragged a humming boy past them toward Saeko's boards. The boy's brand glowed. Sasuke's eye read the hitch without leave: held, ours, standing end north. He shut the eye before the next bleed.
+He crawled faster. He took the skin off both knees.
 
-"Boats," Saeko shouted. "I've got twelve sleepers seated and humming softer. More and I sink."
+At nineteen paces he met a pair of boots.
 
-"Then take what you have," Naruto shouted back. "Come around for another pass."
+They stopped. A club wrapped in wet rag came down out of the fog, exactly where his head had been, and broke a plank. Sasuke got the man behind the knee with his shoulder and they went over together. It was a stupid, close, blind sort of fight. There were elbows in it. He got a thumb in the mouth and it was bitten.
 
-Sasuke caught a glimpse of Saeko's face in a fog tear: jaw set, oilskin dark with other people's spray, eyes bright with work. Her husband's name was still in a book somewhere. She was writing over it with oars.
+Heat rushed into his palm. He knew that heat better than his own name. The tar under his back was soft, and the fumes were in his nose.
 
-An awake man with a net weight came at Naruto's back. Sasuke met him mid-lunge and drove him into a pile. Cold. Controlled. His fire wanted out and got none. The net weight cracked a plank. Tar smell rose. Sasuke stepped off the seam before heat could answer it.
+He shut the hand, and hit the man with it shut.
 
-Kirie stayed too close. Every time a sleeper passed, her branded hand twitched. Toma kept closing it for her. Once she opened it herself a finger-width and three sleepers turned their empty faces toward her as sunflowers turn.
+The boots stopped kicking. Somebody not far off was calling a cat, or a husband, over and over, in a small cross voice that shook at the edges. He lay on his back until he had breath enough to roll, and he found the rope's end again by lying on it.
 
-"Don't," Sasuke said.
-
-"I know." Her voice stayed soft. "Knowing and holding are different columns."
-
-He had no time for columns. Two more debt-men came out of the white with clubs wrapped in wet cloth to keep sparks down. Smart. Ugly. Sasuke took one at the wrist. Naruto took the other with a short punch that dropped him onto his own chalk slate.
-
-The Tallyman's voice drifted from the steps, thinner now. "You cannot win a harbor by kindness, Keeper. Kindness is a southern interest rate."
-
-Sasuke turned toward the sound and found only fog. The threads told him the man was still on the rise, still measuring, still waiting for the shields to do his work.
-
-"He's still selling," Sasuke said.
-
-"Let him sell," Naruto said. "We're buying the quay back."
-
-"After Kirie first," Toma said, and Sasuke heard the break in it.
-
-He turned.
+"Twenty," he said out loud. His ribs hurt. There was a warm wet line across them; the fellow must have had a knife in the other fist. "Twenty-one."
 
 ---
 
-Toma had brought Kirie out into the open quay.
+The salt house stank of old brine and cats. He found the wall with his forehead and the iron ring with his teeth, near enough, and he took two turns round it, and leaned back until the line came up out of the wet and hummed.
 
-They stood in a clearing the fog had not yet swallowed, planks wet, lamp light from the counting house making a pale cone. Kirie's hair was plastered to her cheeks. Her oilskin was someone else's. Toma's hand hovered at her elbow without quite touching, as if touch might finish what the brand had started.
+"Fast!" he shouted.
 
-Sasuke and Naruto reached them as the sleeper line reformed in the white.
+"*Fast!*" Saeko's voice came back, small, and then all along the quay other voices took it up, women mostly, passing it from mouth to mouth so it wouldn't get lost. "Line's up! Line's up! Mind your necks!"
 
-"Get her back," Sasuke said.
+He licked salt off his teeth. He could feel his pulse in the bitten thumb.
 
-"Watch," Toma said.
+The first sleeper walked into the rope.
 
-Kirie stepped forward alone. Her face was calm enough to make Sasuke's teeth itch. She raised her branded hand, palm out, circle showing, the same empty mark that owned half this coast.
+He felt it in his hands, a soft heavy bump. It didn't stop walking. It leaned there with its feet going. Then came another, and another, until the hemp groaned and he had to brace a sandal against the wall. All down the quay they were coming up against it, side by side, forty people treading in place at the edge of the sea.
 
-The hum stuttered.
+And out of the fog, behind the line, came fishwives.
 
-Sleepwalkers in the front rank stopped mid-stride. Bare feet froze on wet wood. Empty eyes turned to her palm, seeking north in the circle. Behind them the awake men shoved and swore and found the shields had become a wall that would not move.
+He heard them before he saw them. They had blankets, and hooks, and they were talking. They didn't say anything much. *Come on, Ena, you'll catch your death. That's it. Turn round. There's soup.* They took people by the shoulders and turned them. One old woman was slapping a big stevedore on the arm with every word. *Your. Mother. Is. Worried. Sick.*
 
-Naruto's mouth opened. "Kirie."
+"I want to live here," Naruto's voice said, somewhere to his right.
 
-"Quiet," she said, gentle. "They listen better if the column is clean."
+"Where the hell are you?"
 
-Sasuke's left eye, half dead from the blind, still saw the threads. Hers had brightened. For a breath she was a hitch on the standing end, a second hand on the leash, and every sleeper in range waited on her raised palm.
+"Under the pier. The boards have a hole you could drive a cart through, and they've been going down it. I'm growing a floor." He grunted. Wood creaked, green and wet, and the whole dock shivered. "Kurama says it's the ugliest floor he's ever seen. Boats are coming in under me. How are you doing?"
 
-Toma's knuckles whitened on the boat hook. He kept the hook ready and his body between her and the counting-house steps anyway.
+"I'm holding a rope."
 
-Saeko's boat slid out of the fog with branded bodies seated in a row, humming softer now, stalled by Kirie's hand as much as by the pier. Saeko stared. Her jaw set. She said nothing. In Tōmi silence from Saeko counted as respect.
+There was a silence from below.
 
-The awake debt-men broke first. Without moving shields they were only men with knives. Naruto's clones hit them. Sasuke hit them. Cold hands. Short work. The fog swallowed the sounds of it.
+"Is it *hard?*" said Naruto.
 
-A man tried to grab Kirie's raised wrist from behind. Toma's hook took his shoulder and flung him into a pile. Kirie never turned. Her eyes stayed on the sleepers. Her arm stayed up.
+"Shut up and grow your floor."
 
-Sasuke put himself at her other flank. Blood from his ribs stuck his shirt to his side. He ignored it. The threads around her palm were too bright. Borrowed power always charged interest. He had learned that on worse nights than this.
+---
 
-Kirie stood on the quay, calm, branded hand raised, and the sleepwalkers stopped.
+It nearly worked.
+
+"This is a great pity," said the Tallyman.
+
+He had one of those voices that carry without being raised. It seemed to come from the counting-house steps, up the rise, as if he were standing at the back of a schoolroom.
+
+"You are good people, and you are standing on top of a sum. I did ask you to sit down. Cut the line, please."
+
+Boots came running. Sasuke could hear six, seven of them, and he had both hands full.
+
+He could let go. If he let go, forty people would walk into the harbor, and the fishwives with them. He got the rope round his forearm and took a turn, and another, so that it would have to take the arm off to get loose. That left him one hand, and it was the right. He drew his sword with it.
+
+They came at the sound. The first one shouted before he swung, which was considerate. Sasuke cut the club in half and kicked. The second had more sense and went low for the rope with a gutting knife.
+
+There was one way to stop seven men he couldn't see. He'd known it from the start. He'd been putting it off for an hour.
+
+"Naruto," he said. "Eyes shut. Everybody. Tell them."
+
+"*Eyes shut!*" Naruto bawled, straight up through the floor, and the women passed it along.
+
+Sasuke opened the left eye as far as it went.
+
+It was one breath long. In that breath, every waking man on the quay who had his eyes open saw the fog go white, whiter, white as the middle of a lamp, and it went in. He heard them scream. He heard knives hit the boards. The sleepers never noticed. They had nobody home to blind.
+
+Then somebody drove a hot nail through the side of his head, and he was sitting against the salt-house wall, and he couldn't see fog. He couldn't see anything.
+
+The rope still pulled at his arm. Good. He leaned on it.
+
+---
+
+"Sasuke. Hey. *Hey.*"
+
+There were hands on his face. They smelled of sap and harbor mud.
+
+"It'll come back," he said. His tongue was thick. "It always comes back. Did they cut it?"
+
+"They're crawling round looking for their own feet, and one's crying for his mother, and the women have got round him with a blanket. I don't think they can help it. Saeko's sitting on two." Naruto's thumb wiped something off his cheek and then wiped it again. "You tied yourself on, you maniac."
+
+"Are they stopped?"
+
+Naruto didn't answer.
+
+He heard it himself, then. The hum had changed. For an hour it had been one flat note, dull as a kettle. Now it was climbing. The rope began to jerk against his arm in long hard pulls, all together, like a team of oxen when somebody has at last picked up the whip. A strand went, with a small sharp crack. A woman cried out.
+
+"He's stopped asking," said Sasuke. "That's the other one. That's the hand above his."
+
+"Can you cut it? Any of it?"
+
+"No."
+
+Another strand went.
+
+"Then I'll hold it with you," said Naruto. He got his shoulder down beside Sasuke's and both fists on the hemp, and set his feet against the wall. His breath was loud. "We've held worse."
+
+"When?"
+
+"I'm *thinking.*"
+
+The third strand parted under Sasuke's fingers. He could feel the lay of the rope opening, turn by turn. There were a hundred people on that quay who'd come because he and this idiot had asked them to.
+
+"Tell me something," he said. "Anything. You never stop, any other time."
+
+"There's a crab on my foot," said Naruto promptly.
+
+"What's it doing?"
+
+"Thinking it over." His shoulder shook against Sasuke's; he was laughing, or it was the strain.
+
+"You know what I thought, when we came in here the first night? I thought, nobody's going to help us. I thought they'd all pull their shutters down. And there's a granny over there with a rolling pin. She's been standing on the same man for ten minutes. I don't think he's even one of theirs."
+
+"Is he fighting?"
+
+"He's apologizing."
+
+"Where's Kirie?" somebody shouted. It was Toma, hoarse, a long way down the line. "Has anybody got her? She was *right here!* She was behind the crate, I had hold of her sleeve!"
+
+"What's he saying?" said Sasuke. "Naruto. What can you see?"
+
+"It's thinning," Naruto said slowly. "There's a sort of hole in it. In the middle." His fists had gone still on the rope. "She's walked out in front of them."
+
+"In front of the line?"
+
+"She's by herself. She's got her hand up."
+
+Sasuke turned his useless face toward the sea. He heard forty pairs of bare feet, treading and treading on the wet boards. He heard the hemp creak.
+
+"Kirie," Naruto called, very carefully, as one speaks to somebody on a roof. "Come back here a second."
+
+"Hush," said Kirie's voice. It was gentle. It was the gentlest thing he'd ever heard out of her, and the skin crept on the back of his neck. "They listen better when it's quiet."
+
+And the rope went slack.
+
+It dropped across his knees, all at once, with no weight on it at all. There wasn't a footstep anywhere. The hum had been cut off short, as if by a knife.
+
+He could hear the water going in and out among the piles.
+
+"Tell me," said Sasuke.
+
+"They've all stopped," Naruto whispered. "They've turned round. Every one of them." He swallowed. "They're looking at her hand."

@@ -24,6 +24,8 @@ He set his palm on warm rock and counted breaths until the sun cleared the alder
 
 A goat complained in the bean row. Somewhere a school bell gave a short crack and fell still. Sasuke stepped off the stone and left the groove empty for the next Black on watch.
 
+He had found nothing on the north ridge in March but bent grass. He still walked up there most evenings.
+
 Two Whites from the Leaf liaison walk nodded as he passed. Kakashi was in Konoha this week. The land ran without him. Sasuke preferred the quiet hour before meetings started inventing problems.
 
 He checked the sealed well bar with one glance from the lane and found it true. He checked the Red on the north ditch and found the man's hands empty and ready. He checked the stone groove once more from the path and left it empty on purpose. Three checks were habit. Habit kept the strip from needing speeches.
@@ -40,7 +42,7 @@ Kenzō stood with the spear grounded beside his chair. Black cloth at his collar
 
 "Talk first."
 
-Kenzō's mouth thinned. "Iron wants the land's seat filled by a man who stays for the whole session. Last autumn you left before the Frost vote. The spring calendar has three days of border talk. They asked if the keeper means to attend or send a proxy."
+Kenzō shifted his feet. "Iron wants the land's seat filled by a man who stays for the whole session. Last autumn you left before the Frost vote. The spring calendar has three days of border talk. They asked if the keeper means to attend or send a proxy."
 
 "Send you."
 

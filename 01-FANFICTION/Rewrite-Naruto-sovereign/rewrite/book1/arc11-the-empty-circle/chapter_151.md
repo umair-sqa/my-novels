@@ -74,7 +74,7 @@ The clerks reached for seals and knives. Sai's birds became binding nets in the 
 
 Sai moved from wrist to wrist with two fingers above each mark. "North. Shallow. Same hitch. One palm deeper. Somebody wanted that one quieter."
 
-He sealed the marked wrists with coil from Yamato's pack and left the fingers free. Blood taught Root houses nothing Sai needed before lunch. He left the deeper palm for Karin or Hinata later and filed the fact in his head where Root had taught him to file facts: cold, labeled, ready.
+He sealed the marked wrists with coil from Yamato's pack and left the fingers free. Blood taught Root houses nothing Sai needed before lunch. He left the deeper palm for Karin or Hinata later, and put the fact away in his head where Root had taught him to put facts: cold, labeled, ready.
 
 "Your brands wait for a cutter," Sai told them. "You will keep your hands where the wood can see them. Leaf holds this house. The Count does not."
 
@@ -120,7 +120,7 @@ One of the bound clerks made a sound behind the ink. Sai tipped his head toward 
 
 "You will answer tower questions," Sai said. "You will keep breathing. You will not invent a fire in this room. Ink remembers better than smoke."
 
-He sent a second bird up the shaft with a tube that named the post, the well, the marked count, and one line sure to lock Shikamaru's jaw before he filed it: *Haruka sale order found, Root stamped.*
+He sent a second bird up the shaft with a tube that named the post, the well, the marked count, and one line sure to lock Shikamaru's jaw before he passed it on: *Haruka sale order found, Root stamped.*
 
 Before they climbed, Sai had Yamato mark the floor square with Leaf chalk and land charcoal both. Later teams would find Leaf chalk already claiming the floor square. Charcoal stuck to Yamato's palm. He wiped it on his trousers and left a dark streak without cleaning it.
 
@@ -130,7 +130,7 @@ Above them, through the open floor square, ordinary Fire Country noon moved in t
 
 Sai closed the folder on the order long enough to feel the wax ridge under his thumb, then opened it again so Yamato could see the red stamp and the signed line without asking twice.
 
-The courier upstairs shifted his weight. Wood creaked. Sai filed the creak under later and kept the folder flat.
+The courier upstairs shifted his weight. Wood creaked. Sai would come back to the creak. He kept the folder flat.
 
 Yamato stacked the other abroad folders for the tower without opening them yet. "Shikamaru will want the whole section. Homura will want to argue about the stamp."
 

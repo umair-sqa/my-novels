@@ -30,7 +30,7 @@ The Grass father held out a slate. "Forty measures owed. Scale at the stone show
 
 The trader spread his fingers. "Damp seed. Spoilage. The border Red can speak to the wet in the sacks."
 
-Ukai's mouth flattened. "Reds speak to spears. Scales speak to chalk. Where is your chalk."
+Ukai clicked his tongue. "Reds speak to spears. Scales speak to chalk. Where is your chalk."
 
 The trader produced a strip. Numbers in a Leaf clerk hand. Ren watched the man's thumb as he held it. The thumb pressed the edge too hard. The nail bed went white, then pink, then white again. A man sure of his numbers kept a loose thumb.
 
@@ -56,7 +56,7 @@ Ren stood and walked the edge of the awning where spring light cut the canvas sh
 
 Natsu came to his shoulder with the count board tight under his arm.
 
-"Twelve new names this year so far," she said, quiet. "I have not finished the east row. This trader is missing from the citizen book. He is on the guest strip. Guest strip says he entered through Cloud's south post in late winter."
+"Twelve new names this year so far," he said, quiet. "I have not finished the east row. This trader is missing from the citizen book. He is on the guest strip. Guest strip says he entered through Cloud's south post in late winter."
 
 Ren nodded once. "Hands first. Papers after."
 
@@ -70,7 +70,7 @@ She tapped the watched guests column with one ink-stained finger. "I started thi
 
 She went back to Okabe. Ren went back to his place. The Grass boy watched him with wide, unblinking eyes, leaning forward on his heels. Ren gave the boy a small tip of the chin. The boy straightened until his shoulders found a soldier's line.
 
-During the tea break Ren stepped to the stone path and watched a Red take a scale chalk from a White and wipe it clean for the next cart. Ordinary border work. The trader had tried to borrow that ordinary for a lie. Ren filed the attempt beside the guest strip stamp and walked back under the canvas.
+During the tea break Ren stepped to the stone path and watched a Red take a scale chalk from a White and wipe it clean for the next cart. Ordinary border work. The trader had tried to borrow that ordinary for a lie. Ren walked back under the canvas.
 
 Sora asked him, mild, whether he trusted Karin's tenth over the trader's third. Ren said Karin measured seed with a surgeon's eye for waste. Sora wrote that without smiling. Mori heard it and kept silent. Ukai muttered that surgeons and fishers both knew spoil when they smelled it.
 
@@ -112,7 +112,7 @@ The Grass family bowed properly. The mother touched Ren's sleeve once in thanks 
 
 After the Grass family left, a White asked Ren whether the guest strip mark meant spears at the trader's heels. Ren said it meant ink first and spears if the ink failed. The White nodded and went back to the lane. Ren preferred that order. Ink that worked kept blood off the packed dirt.
 
-Natsu sanded his own copy of the watched guest line and blew the grit away. "I will match him against the east row when I finish the count," he said. "If twelve newcomers share a cut, I want the posts."
+Natsu blew on his own copy of the watched guest line. "I will match him against the east row when I finish the count," he said. "If twelve newcomers share a cut, I want the posts."
 
 "Start with Cloud south," Ren said. "His stamp is already loud."
 
@@ -122,7 +122,7 @@ Akane had already gone back toward the yard. Ren would find her after. She would
 
 He sat still while the ink dried, hands flat on his knees, stacking the details in order: white thumbnail on chalk, a dry swallow at the Red note, soap on his cuffs, a smile aimed only at the chairs, a fist shut over a pale ring. Grain went back to a Grass slate. A cut brand went into Natsu's count.
 
-Okabe set the sanded ruling on the stack for the day's copies. Sora asked for a second copy for Mist's coastal book. Mori allowed it with one finger. Ren waited through the paper work because rushing a scar into speech made people miss the next one.
+Okabe set the ruling on the stack for the day's copies, and put his cold tea on top of it to hold it down. Sora asked for a second copy for Mist's coastal book. Mori allowed it with one finger. Ren waited through the paper work because rushing a scar into speech made people miss the next one.
 
 Then Ren stood, walked to the place where the trader had signed, and set two fingers on the wood where the palm had lain.
 

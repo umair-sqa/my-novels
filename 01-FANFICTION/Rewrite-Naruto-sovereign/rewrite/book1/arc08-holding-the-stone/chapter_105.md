@@ -14,7 +14,7 @@ Hotaru kept her lids closed. Daichi and Yuzu shared a melon heel. Suzu sat with 
 
 She did not wait for argument. She walked.
 
-The lane held August heat and the smell of wet grain. Hayato's Whites were already forming a loose line near the bench-house door. Kakashi stood in the shade with his leaf plate slanted and both ordinary eyes on the visitor's feet. Kenzō held the stone end of the yard with the spear upright, Black still new under his skin from yesterday's test.
+The lane held August heat and the smell of wet grain. Hayato's Whites were already forming a loose line near the bench-house door. Kakashi stood in the shade watching the visitor's feet. Kenzō held the stone end of the yard with the spear upright, Black still new under his skin from yesterday's test.
 
 The woman from the stone stood in front of the bench table.
 

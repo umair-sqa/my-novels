@@ -122,7 +122,7 @@ He lowered the packet.
 
 Sasuke did not thank him. Thanks were for people who had offered something freely.
 
-A fishwife raised a fist. Another copied her. The gesture was ugly and useful. Sasuke filed it under reasons the town might hold until the next stamp arrived.
+A fishwife raised a fist. Another copied her. The gesture was ugly and useful. The town might hold, then, until the next stamp arrived.
 
 ---
 

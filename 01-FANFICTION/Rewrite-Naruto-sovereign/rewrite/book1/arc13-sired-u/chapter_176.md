@@ -200,7 +200,11 @@ Natsu counted the loose pieces back into the envelope, four, and said the number
 
 Natsu opened his slate to the living count.
 
-It was Natsu's book more than Okabe's now. Eight years of it: names, dates, the line that said who belonged to whom, the line that said where they had come from. He kept it in a hand so small that Okabe needed a lamp to read it.
+It was Natsu's book more than Okabe's now. Eight years of it: names, dates, the line that said who belonged to whom, the line that said where they had come from.
+
+Since August it had a new column at the back, headed *Shoes, songs, etc.* It had made one match so far. A girl of eleven at the school, who had come in on a cart from Rice, barefoot, with a blue cord tied round her wrist, had been walked down to the west gate on a Tuesday. Fusa had heard her before she turned the corner.
+
+ He kept it in a hand so small that Okabe needed a lamp to read it.
 
 "Do we enter it?" Natsu asked.
 

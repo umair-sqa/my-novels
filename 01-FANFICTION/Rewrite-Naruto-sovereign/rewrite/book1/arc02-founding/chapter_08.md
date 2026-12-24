@@ -204,7 +204,7 @@ Near the bottom lay one folded sheet carrying two neat lists of names and dates,
 
 He folded the page in half, folded it again, and tucked it flat inside his shirt against his ribs.
 
-Three rows away, Kakashi stood with both plain dark eyes on the upper jars, hands loose in his vest pockets. "Sakura," he said without turning his head. "Copy every label, please. Every number."
+Three rows away, Kakashi stood with his one dark eye on the upper jars, hands loose in his vest pockets. "Sakura," he said without turning his head. "Copy every label, please. Every number."
 
 "Already on it," Sakura said, charcoal scratching fast against her slate.
 

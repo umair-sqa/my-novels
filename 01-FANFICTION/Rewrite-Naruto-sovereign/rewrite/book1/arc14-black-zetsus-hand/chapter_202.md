@@ -150,7 +150,7 @@ Sasuke went down on one knee by the bench, which put him level with Haruka's fac
 
 "Your thread is open," he said. "It's moved twice since the new moon. Hotaru is watching it. If it moves again, someone has to be close enough to put a hand on you."
 
-"Hotaru may watch whatever she likes." Haruka's fingers moved along the cane. "I have been guarded, Uchiha. Twenty years. I know the sound of a man outside a door who has been told to stay there. I would like to finish my life without that sound."
+"Hotaru may watch whatever she likes." Haruka's fingers moved along the cane. "I have been guarded, Uchiha. Eleven years. I know the sound of a man outside a door who has been told to stay there. I would like to finish my life without that sound."
 
 Nobody said anything. The basin dripped.
 
@@ -218,7 +218,7 @@ Naruto set his bowl down.
 
 "And you're fine with it."
 
-"No." Naruto pushed both hands back through his hair. "I'm not fine with it. But you saw her in the clinic. She's had twenty years of people deciding where she sleeps. We get to make sure she's still here. We don't get to decide for her."
+"No." Naruto pushed both hands back through his hair. "I'm not fine with it. But you saw her in the clinic. She's had eleven years of people deciding where she sleeps. We get to make sure she's still here. We don't get to decide for her."
 
 Sasuke's left fist tightened beside his bowl, then opened.
 

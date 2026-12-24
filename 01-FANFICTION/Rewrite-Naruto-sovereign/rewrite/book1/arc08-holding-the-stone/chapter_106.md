@@ -16,7 +16,7 @@ Kakashi ran.
 
 He kept to the old trade track through Rain's edge and into Fire country scrub. He ate dry rice from a twist of cloth. He drank from a roadside spring that tasted of iron and leaf mold, then rinsed his hitai-ate and set it crooked again out of habit.
 
-He slept in short drops under roadside pines with one eye open out of habit, then both ordinary eyes open because habit had had to change. His head tilted when a cart passed, reading feet and hands before faces.
+He slept in short drops under roadside pines with one eye open, out of habit, and his sandals still tied, and the packet under his ribs where it dug in. His head tilted when a cart passed, reading feet and hands before faces.
 
 On the fifth a Rain patrol asked his business and took the Hokage seal as answer enough. He left them the dust of his sandals and nothing else. A farmer with a melon cart offered him a heel of bread at a fork; Kakashi took it, tipped the plate, and kept the packet dry under his vest while he chewed on the move.
 
@@ -138,7 +138,7 @@ Minato opened the packet and read in silence. His thumb stopped on the line abou
 
 Minato's mouth twitched. He wrote. The brush moved in clean Leaf strokes, date first, hour second, then the line that the keeper must stand or the vacancy talk could open. He sanded once, blew the grit aside, and reached for the red wax.
 
-Kakashi drank the cold tea anyway. His legs hummed from the run. His head wanted to tilt at the map pins over the land's strip. He let it. Both ordinary eyes tracked the road he had just finished and the road he would take again. The pins over Rain's edge and the land's ditch looked closer on paper than four days of dust had made them.
+Kakashi drank the cold tea anyway. His legs hummed from the run. His head wanted to tilt at the map pins over the land's strip. He let it. He traced the road he had just finished and the road he would take again. The pins over Rain's edge and the land's ditch looked closer on paper than four days of dust had made them.
 
 "The Count named a day on the second," he said. "The heir will answer at the stone. I left before the answer. Whatever it is, September first is louder now."
 

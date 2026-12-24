@@ -70,7 +70,7 @@ Kushina's eyes found the closed fist at Kenzō's side and then moved on, sharp a
 
 Kakashi led. Minato fell in a half step behind, reading posts and angles the way a field commander read a map: who stood where when tired, which door opened outward, which fence rail would take a body in a hurry.
 
-Kenzō's free hand tightened on the spear shaft until the grain bit. He kept the rock. Kakashi filed the grip and said nothing about it.
+Kenzō's free hand tightened on the spear shaft until the grain bit. He kept the rock. Kakashi noticed the grip and said nothing about it.
 
 ---
 
@@ -82,7 +82,7 @@ Akane stood opposite with the nine behind her in a ragged line. Suzu's knuckles 
 
 "I came to look. I came to listen. I did not come to take anyone."
 
-Akane's mouth thinned. "Talk to them. Don't talk over them."
+Akane folded her arms. "Talk to them. Don't talk over them."
 
 Kushina nodded once.
 
@@ -112,7 +112,9 @@ Minato drew three seals on three kunai with a brush so fine the marks looked lik
 
 Kakashi tipped his head. "I left ego in a drawer in Konoha. It was crowded."
 
-"Good." Minato put a fourth kunai in Kakashi's palm.
+"Good." Minato turned a fourth kunai over in his fingers. "I'd fetch him myself. I've thought about it every night this week. But the Hokage carrying the keeper home over his shoulder is Homura's whole case, tied with a bow. It has to be you, and it has to be your own mark."
+
+He put the kunai in Kakashi's palm.
 
 "Feel the seal. Match it. Step into the place the match opens. Miss and you land short, or wet, or in a tree."
 
@@ -156,7 +158,7 @@ Kakashi drilled between clinic runs and stone checks. Minato moved the marked ku
 
 Between jumps Kakashi watched the strip.
 
-Karin sanded names. Shun sat the clinic table with palms under his hands. Kenzō drilled Black on and off until sweat made the sheen dull. Kushina carried water with Genta and argued with a nanny over a bean row as if she had always lived here.
+Karin wrote names. Shun sat the clinic table with palms under his hands. Kenzō drilled Black on and off until sweat made the sheen dull. Kushina carried water with Genta and argued with a nanny over a bean row as if she had always lived here.
 
 Ukai stopped Kakashi once by the common store with a tally sheet and a thumb stained black.
 
@@ -202,7 +204,7 @@ Kushina spent the morning with Akane and the nine under the alder. Kakashi passe
 
 Near the wells, Minato had Kakashi jump from shade to shade while marked folk walked past on ordinary errands, rings quiet in daylight. Kakashi landed short of a grandmother's basket and apologized to the onions. Minato only said again.
 
-Between drills Kakashi checked the sealed well with both ordinary eyes and found the bar still true. He checked the long-house latch and found Akane's knot still tied. He checked Kenzō's closed fist from a distance and left it closed.
+Between drills Kakashi checked the sealed well and found the bar still true. He checked the long-house latch and found Akane's knot still tied. He checked Kenzō's closed fist from a distance and left it closed.
 
 Kushina packed a small bag at the long-house rail while Natsu lined bottle caps for a goodbye that was not a goodbye. Akane stood with her arms folded and did not bless the leaving. Kushina bowed anyway.
 
@@ -210,7 +212,7 @@ Kushina packed a small bag at the long-house rail while Natsu lined bottle caps 
 
 Kakashi ran the set.
 
-One clean land in ten. His chakra felt scraped thin. His sandals had given up dignity. He stood in the willow shade with both ordinary eyes on Minato's hands.
+One clean land in ten. His chakra felt scraped thin. His sandals had given up dignity. He stood in the willow shade and kept watching Minato's hands.
 
 Minato cleaned three kunai and set fresh seals into the steel, each mark small enough to miss if you wanted to miss it. He pressed them into Kakashi's palm on top of the fourth, hard enough to leave a print in the skin under the metal.
 

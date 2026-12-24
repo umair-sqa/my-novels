@@ -1,6 +1,6 @@
 # Chapter 327: What Can't Be Eaten
 
-*6 to 8 April, year fourteen. The Gate Hall on the land, swept and full of chairs, with the board of flares on the north wall; then the drill yard below it in the evening, where a wall of wet clay still stood that a boy called Kenzō had once cracked with fire.*
+*6 to 8 April, year fourteen. The Gate Hall on the land, swept and full of chairs, with the board of flares on the north wall; then the drill yard below it in the evening, where a wall of wet clay still stood that Kenzō had once cracked with fire.*
 
 Suzu told it standing up, in front of every Kage alive, and her voice didn't change once.
 
@@ -172,7 +172,7 @@ The wagons for Konoha had started down the north road by then, one behind anothe
 
 He found the monk in the drill yard at dusk.
 
-Ishiki was standing in front of the old clay wall where Kenzō had learned fire as a boy. The crack ran down it still, from the top nearly to the ground, and the monk had his palm flat on the clay beside it.
+Ishiki was standing in front of the old clay wall where Kenzō had learned fire. The crack ran down it still, from the top nearly to the ground, and the monk had his palm flat on the clay beside it.
 
 "You said you knew his grandmother," said Kakashi.
 

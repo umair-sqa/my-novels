@@ -140,7 +140,7 @@ The cold air stopped moving.
 
 She got up.
 
-She had no cane, and the floor was uneven. Something took her elbow, not a hand exactly, cold and narrow, and drew her forward. She let it. She walked as she had walked for twenty years on the stairs of the Well: small steps, weight on the back foot until the front foot had found the ground, chin up so the sound came to her ears level.
+She had no cane, and the floor was uneven. Something took her elbow, not a hand exactly, cold and narrow, and drew her forward. She let it. She walked as she had walked for eleven years on the stairs of the Well: small steps, weight on the back foot until the front foot had found the ground, chin up so the sound came to her ears level.
 
 The tunnel ran down. She counted the steps. At thirty-one it turned right, she felt the cold air shift from her left cheek to her face, and the echo of her feet changed from close to wide. A chamber. The fast drip fell behind and was lost. The slow drip grew.
 

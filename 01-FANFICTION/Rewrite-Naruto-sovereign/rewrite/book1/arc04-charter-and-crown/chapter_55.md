@@ -100,7 +100,7 @@ Sasuke didn't turn.
 
 The regency met for the first time at noon, around the wobbling table in the inn.
 
-Tane sat at the head, because somebody had to. Asa sat beside her with a sheaf of the store's tallies in her lap and her cord tucked away. Karin had carried the nine's records over in their wooden box and pushed it under her chair, and perched on the very edge of the seat so her heels could feel it there.
+Tane sat at the head, because somebody had to. Namie sat beside her with a sheaf of the store's tallies in her lap and her cord tucked away. Karin had carried the nine's records over in their wooden box and pushed it under her chair, and perched on the very edge of the seat so her heels could feel it there.
 
 Shinjirō had the last seat. He had no vote, and he was there because Akane had shrugged.
 
@@ -128,7 +128,7 @@ Naruto rubbed his thumb over the edge of his sleeve. "He's got things to do."
 
 "Yeah."
 
-He stayed where he was until the meeting broke up. Tane put the Cloud letter beneath the book of minutes. Asa checked the tallies. Karin lifted the wooden box out from under her chair and carried it back to the clinic herself.
+He stayed where he was until the meeting broke up. Tane put the Cloud letter beneath the book of minutes. Namie checked the tallies. Karin lifted the wooden box out from under her chair and carried it back to the clinic herself.
 
 Naruto watched her go.
 
@@ -402,7 +402,7 @@ Across it, on the Rivers side of the line, two people stood waiting in the open.
 
 ---
 
-A man and a woman, both dressed for walking, with no village mark on them anywhere. Neither was young. They kept their hands open and well away from their bodies, as people do who know exactly who they're facing and want nothing misread.
+A man and a woman, both dressed for walking, with no village mark on them anywhere. The road had been hard on both of them, and it made them look older than they were. They kept their hands open and well away from their bodies, as people do who know exactly who they're facing and want nothing misread.
 
 Naruto stopped. He kept the gold down, but he could feel it waiting close under his skin.
 

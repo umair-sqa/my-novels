@@ -94,7 +94,7 @@ The black fingers pressed a leaf smooth. A fine grit that was not grit lifted an
 
 On an earlier leaf, a single heading still waited above empty lines, inked dark and alone.
 
-She did not need to shape the letters to know them. Kaito's name had weight even in a room that had never heard his ice blocks land.
+She pushed for it, and the strokes swam and doubled, and copper filled her mouth. It was a short name. That was all she could swear to.
 
 Sasuke's voice reached her from a long way off, double-spoke as promised. "Hotaru. Hotaru."
 
@@ -110,9 +110,9 @@ Toki had come out behind Kenzō with his book open and his grin absent. "Distanc
 
 Kenzō's shut fingers flexed once. "And the work?"
 
-"Collection," Hotaru said. "Names. Dates. A page that still waits."
+"Collection," Hotaru said. "Names. Dates. A page with one short name at the top of it, and the rest left blank. I couldn't read whose."
 
-Mist's envoy hovered in the doorway behind Toki and then thought better of questions. Leaf's tower man wrote something and sanded it hard. Sand stayed inside with the scrap of ridge brand still on the blotter, suddenly less eager to say stray.
+Mist's envoy hovered in the doorway behind Toki and then thought better of questions. Leaf's tower man wrote something and underlined it. Sand stayed inside with the scrap of ridge brand still on the blotter, suddenly less eager to say stray.
 
 Hotaru wiped her nose with the back of her hand and found no blood yet. Sasuke watched that check and nodded once, small.
 

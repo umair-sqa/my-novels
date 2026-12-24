@@ -1,171 +1,163 @@
-# Chapter 172: Spotter
+# Chapter 172: The Quiet Job
 
 *Kōgetsu. Late August, year eleven.*
 
 ---
 
-Late afternoon heat sat on the dawn yard and made the packed dirt smell of iron and sweat.
+"You're to be quiet," said Akane, "and stay out of the way. I've got a net going out at dusk, and I don't want every bird in the valley to know about it."
 
-Akane stood in the shade of the east post with her fork on her belt and the catch map chalked on a scrap of board across her knees. August light came hard and yellow over the alder. Cicadas owned the hour. The north ridge held a thin line of haze where the valleys folded twice between the land and the watcher's last reported stand.
+"I can be quiet," said Naruto.
 
-Hotaru sat on the clinic roof with her lids open and her new red eyes half banked. Sight still sat new on her face. She held a cup of cooled tea she had forgotten to drink and tracked the ridge as she had once tracked feet by sound alone.
+She just looked at him.
 
-"Two valleys," Hotaru said. "Same coat as dusk yesterday. Same lean on the rock. He watches the stone more than the wells."
+It was the hottest part of the afternoon. The clinic roof ticked. Up on the ridge of it Hotaru was sitting with her knees drawn up and her new eyes on the north, as still as a weathercock. She'd seen a man up there at sunset, two valleys off. He'd been watching the land.
 
-"Distance?" Akane asked.
+Akane had spears lying down in the ditch and spears lying down in the scrub, and she'd drawn it all on a board, and there wasn't a Naruto on it.
 
-"Far enough that ordinary eyes miss him. Close enough that my rings catch the brand heat on his palm when the sun hits it."
+"There's a job," she said. "It's a sitting-down job. Ren's twelve."
 
-Akane's jaw tightened. Brand heat on a ridge two valleys out meant a net before it meant any speech. She had already put Whites on the east ditch and Blacks on the west scrub. Hayato held the center lane with a stick and a face built from orders only.
+"The people with the scars?"
 
-"You call when he moves," Akane said. "You do not chase. You do not shout. Tip your chin once toward the ditch if he comes down the east fold."
+"They each cut a brand off. They all came through the same post, and the clerk who let them in is dead. Ren's been round them for a month."
 
-"Twice for west," Hotaru said.
+"What does he say?"
 
-"Three times if he runs for the Cloud road."
+"He reads people. He says they're not lying, and they're not telling, and it's making him ill." She hung the fork on her belt. "He says they go *polite*. I thought, who do I know who can't be got rid of by being polite to?"
 
-Hotaru nodded once. Her eyes stayed on the haze. "I can hold the rings without laughing if Naruto stays off the roof."
+"That's the nicest thing you've ever said to me."
 
-"Naruto stays in the cold store with Kaito," Akane said. "Loud people get quiet jobs today."
-
-She left the board with Hayato and walked the chalk once. Late August had baked the last of the spring mud into hard plate. A mule stamped near the bean row and settled when a Red posted on lane watch clicked his tongue. Peace still made soft borders if captains allowed it. Akane answered those borders with work.
-
-Ren crossed the fence with a slate under his arm and paused long enough to read Akane's face. "Natsu wants the living count updated if you bring anyone in."
-
-"You'll get a palm description," Akane said. "Ink after the catch."
-
-Ren went. She checked the inn road once for Toki's gray and found only ordinary carts. Good. Cloud could count later.
+"Take something to eat," said Akane.
 
 ---
 
-By the time the sun dropped a hand toward the alder, the net was set and the heat had gone from yellow to copper.
+He took dumplings.
 
-Akane took the west scrub with four Blacks and left the east ditch to Hayato's Whites. Cicadas still sawed. Dust rose under every careful step. She tasted dry grass and the mineral bite of the sealed wells on the wind when it turned.
+Fusa the reed weaver had a shed by the west gate, open on the shady side. She was fifty or so, brown and knotty. She had a half-made basket gripped between her feet, and the stalks went whispering round and round it. When his shadow fell on her work she pulled her left sleeve down over her palm, without hurrying, as another woman might straighten her collar.
 
-Hotaru's shape on the clinic roof stayed small against the copper sky. One tip of the chin. East fold.
+"Good afternoon, my lord," she said.
 
-Akane lifted two fingers. The Blacks shifted without a word. Spears stayed low. Fork stayed at her hip until the last twenty paces, because a fork raised early told a watcher he had been seen.
+"Nobody calls me that. Can I sit here? It's boiling." He sat. "I've got to be quiet till dark. It's killing me."
 
-The man came down through scrub that should have cracked under boots and did not. Soft soles. Trader cloth gone ragged at the cuffs. Right hand closed hard against his thigh knuckles white around empty air.
+She smiled. It was a very polite smile. He saw what Ren meant. It was like leaning on a door and feeling that there was a chest of drawers behind it.
 
-"Hold," Akane said, voice flat across the scrub.
+He ate a dumpling. He held out the box, and she thanked him and said she'd had her dinner.
 
-He stopped. His head swung toward the land, turning toward a call nobody else heard. Then he ran for the Cloud road after all, straight into the three-tip call Hotaru had already given with a sharp tip of her chin that Akane caught from the corner of her eye.
+Then he had a go at being quiet.
 
-Whites rose from the east ditch. Blacks closed from the west. Hayato's stick caught the man's ankle and the man went down hard enough to raise a sheet of copper dust. He rolled once, palm open, and the pale ring on it glinted in the copper light.
+It was a thing he had worked at. He'd sat for a whole week once on a spike of rock, with toads. You had to stop pushing. You let yourself get as big as the afternoon, and let it all go by in the middle of you, the flies and the hammering at the cooper's, and the boy who was swinging on the gate. 
 
-Akane put the fork tip to the dirt beside his ear, close enough that he felt the metal without tasting blood.
+After a while you got the people, too. He didn't get what they thought. It was more like walking past a house and smelling what was for supper.
 
-"Name," she said.
+What came off Fusa was looking.
 
-He hummed.
+He'd never felt anything like it. She sat there with her eyes on her basket, and all of her was *looking*, every bit, every minute, and so hard that it hurt his teeth. Each time somebody came through the gate it jumped. A carter came in. It jumped, and it sank down again. Then it was two girls with a pail. Then an old man.
 
-Low. One note held, then a second, matching the quay sleepwalkers' old river-song and the miners' pick-hum from the mountain house. Empty eyes. Full throat. Brand work answering a pull that did not live on any map the land owned.
+She never raised her head. She was listening to their feet.
 
-"Quiet that," Akane said.
-
-He hummed on. A White clamped a cloth over his mouth. The note died into wet fabric. His free hand clawed once at the pale ring and failed to dig it out. Knife scars ringed the mark where someone had tried and quit. Fresh ink sat under the scar tissue, darker than the old cuts, still settling into the skin.
-
-Akane's jaw locked. "Bind the wrists. Cloth stays."
-
-Hayato already had rope out. "Feet or carry?"
-
-"He walks to the clinic on his own feet. Prefer that."
-
-They chose feet. The humming tried to climb back under the cloth and failed. Hotaru came down the clinic ladder with her eyes banked to ordinary dark and her face tipped toward the bound man's breath as if sound still taught her more than red ever would.
-
-"Same pitch as the old quay," Hotaru said. "Same empty middle. Newer writing on top."
-
-"Sasuke," Akane said toward the stone path without raising her voice. "Reading. No cut unless I say."
-
-Shun met them at the chalk with sensing pulled narrow. "Nobody else on the ridge now. One breath of residue. Then clean."
-
-"Keep the north walkers doubled anyway," Akane said.
+"Who is it?" said Naruto.
 
 ---
 
-Dusk had cooled the clinic porch by the time they got the branded man onto a stool, and the first moths found the lamp.
+The reeds stopped.
 
-Sasuke arrived with blood already wiped from his left lid and shoulders pulled rigid under his dark coat. Sakura stood in the doorway with green faint on her fingertips and an expression that allowed a reading while refusing a show. Naruto filled the porch rail with both elbows and then shut his mouth when Akane glanced at him once.
+"I beg your pardon?"
 
-"Palm," Sasuke said.
+"You're waiting for somebody. You're waiting so hard I can hear it. Who is it?" He'd forgotten to be quiet. "Maybe I know them. I know nearly everyone. What's their name?"
 
-The White loosened the cloth enough for breath and kept the man's wrists tied to the stool legs. The humming leaked out thin. Sasuke's eyes went red on both sides, rings locking on the pale circle as they locked on any road that asked for a knife.
+He had thought she might be angry. She turned and stared at him with her mouth a little open. All the politeness had gone out of her, and what was left was much older and more tired.
 
-Akane watched his face and left the brand for his eyes. Reading cost less than cutting. Cutting cost sight. She had seen him spend sight on forty palms and refuse to spend it on soft talk. Tonight she needed script, date, and whether the ridge watcher belonged to the same hand that had chalked an empty circle on a dead clerk's ledger in July.
+"I don't know," said Fusa.
 
-Sasuke's upper lip drew back. "New strokes over old scar. Someone cut a prior mark off with a kitchen knife and wrote again inside the month. The ink still smells wet if you know how to smell with eyes."
+She put down the basket. She turned up her sleeve, and laid her left hand on her knee, palm up, for him to see. It was a bad scar. It had been a blunt knife.
 
-"Whose hand?" Akane asked.
+"They tell you it's only the hand," she said. "So I thought, well, it's my hand. I had a bread knife. I was in the wash-house, at the place where they kept us. I put a clothes-peg in my teeth."
 
-"Same empty-circle lean as the Count's cousins. Tighter. Faster." He wiped at nothing. "Written by someone who has been busy since the wells went sealed."
+She ran her thumb round the ring of it. "It came off in one piece. It hardly bled. I was so pleased. I ran out of there and over the wall, and I was down the hill before I thought, *Wait. I've got to go back for...*"
 
-He did not open a black spark. He did not cut. Blood beaded again at the left lid and he ignored it.
+A fly was walking on the dumplings. Neither of them moved it.
 
-"Within the month," he said. "After the clerk died. After your twelve scarred guests walked in through Cloud's post."
+"For who?" said Naruto.
 
-Hotaru stood at the porch edge with her rings banked and her ordinary eyes on the man's throat. "He hummed before you touched him. The tune sat ready."
+"That's as far as it goes."
 
-"Then the tune still works," Sasuke said. "And somebody is writing new pages for it."
+He couldn't say anything. There was something in his throat. He was thinking of a story Karin had told him, a long time ago, about two brothers and a hot day. He'd been on the ice when it happened. *It's always one thing*, the woman had said. *It's whatever the thread was tied to.*
 
-The man jerked against the rope. The cloth slipped. The old tune spilled into the moth-thick air, clear for three notes, and every White on the porch went still as people once went still when a well answered underfoot.
-
-Akane put the cloth back herself. Hard. Exact.
-
-"Hayato. Double the north walkers until dawn. Hotaru keeps the roof until the moon is up, then she sleeps."
-
-"Ren?" Hayato asked.
-
-"Ren gets the palm description for Natsu's count. Toki gets a copy with the Cloud post named in the margin whether he likes it or not."
-
-Hayato's stick tapped once. "And the man?"
-
-"Clinic lock room. Water. Keep visitors out, and keep the humming behind the door if you can help it."
-
-Naruto's hands had gone fists on the rail. "We should cut it. End the song."
-
-"Reading first," Akane said. "Cutting when the keeper can spare the eye and when I know whether this mark points at a house or at a calendar."
-
-Sasuke wiped the fresh thread with his cuff and left a dark smear. "It points at work. Recent work. Someone wrote this after your dead clerk and sent the body to a ridge to stare at my stone."
-
-Akane filed that. Orders first. The rest could wait for ink and a night without cicadas screaming over every clean thought.
-
-Sakura set a basin under the stool for drips that were only sweat so far. "I keep him breathing. You keep the land from inventing a second catch before dawn."
-
-"Deal," Akane said.
+"I know that it's one person," Fusa said. "I know, because I'd packed for two. I'd a second pair of shoes in my bundle, when I came to look. They're small. They're about so big." She showed him with her hands. "I've still got them. I look at people's feet."
 
 ---
 
-Full dark held Kōgetsu by the time the lock room bolt slid home, and the heat finally broke into a dry wind off the north folds.
+"Can I see them?" said Naruto.
 
-Akane walked the chalk with Hayato once more. Blacks on the ditch. Whites on the scrub. A Red at the border stone, both hands free of the spear. Hotaru's roof sat empty at last. Sakura had taken her inside with a cup and a threat about sleep that even new red eyes had to obey.
+She had them behind the door, on a nail, where the damp couldn't get at them. They were straw, with a red cord. One of the cords had been broken and mended with a blue one, by somebody who'd been in a hurry on a cold morning. He held them on his palm. They hardly weighed anything.
 
-Toki found Akane at the inn fence with his oilskin book open and his grin thinner than March.
+"She'll have grown," Fusa said. She heard it herself then. Her hand flew up to her mouth. "I said *she.*"
 
-"Your margin names my post again," he said.
+---
 
-"Your post keeps feeding us branded men," Akane said. "Read the copy. Count what you need for Darui. Keep the tenth rider watched if he is still on this land."
+It took him the rest of the afternoon to go round.
 
-"He left in July," Toki said. "I counted him out. I will count this palm in. I did not order a ridge watcher."
+He wasn't quiet. He ran. He forgot the heat, and he forgot the hat that was waiting for him in Konoha, and that people who were going to wear it were not supposed to jump ditches. He went to the cooper, and the mill, and the ditch, and he sat down on whatever there was, and said, "Who did you lose?" And they told him.
 
-"I believe you until the numbers disagree," Akane said. "Then I stop believing anyone who grins."
+It was as if he had pulled out a cork. One of the ditch laborers had a tune, and the other had a smell, which was wood smoke and oranges. Nobu the cooper had a joke. He could remember the whole of the joke, and laughing at it, and somebody else laughing first.
 
-Toki's grin held by force. He tipped the book shut and walked toward the clinic light where Ren already waited with a slate.
+The stonemason knew that he'd been married. He had the mark of the ring on his finger. Tōji at the mill had somebody that he used to sing to, for he could sing it all through, right to the place where the name came.
 
-Akane stopped at the dawn yard fence and looked north into dark that ordinary eyes could not buy. Two valleys out, the rock the watcher had used would be empty now. The brand sat in a lock room under cloth. The tune sat in a throat that still tried to sing through wood.
+Then there was the grain trader, the one with the clean cuffs whom nobody could stand. He had been cheating people for four years to pay for a man to go round asking in the ports. He had nothing to tell the man but *about my height, I think.*
 
-She checked the stone from the fence line. Empty groove. Sasuke's blood still a fact on a clinic cuff. Late August in Kōgetsu ran on catches and counts and the refusal to let a soft peace invent soft locks.
+"But why *here?*" Naruto said.
 
-Haruka sat on the east bench, gray hair unbound, face tipped toward the night walkers' feet. "Your Whites rush the turns on the north path," she said. "Rushing brings loose stones."
+It was the salt porter who answered. He was a huge, slow fellow with his palm wrapped in a rag, and he appeared to think that it was obvious.
 
-"I know," Akane said. "I slowed them."
+"You've got the book," he said.
 
-"Good." Haruka's chin dipped. "The girl saw him first. Keep using her. Sight that far is a tool. Tools rust if you leave them on a roof for show."
+"What book?"
 
-Akane's throat worked once. "She spots. I net. That is the order."
+"The clerk's. It's got everybody in it who ever came out of those places, and who they belong to. Suda told us. He had one off himself, on his own hand; he'd done it years back. He'd lost his mother, he thought."
 
-Kaito passed with a crate from the cold store and nodded at the lock room without asking. Natsu appeared with ink already on his thumb and took Ren's slate description for the living count without looking up. Kakashi's plain eyes caught Akane from the chalk and tipped once. She tipped back.
+He unwound a turn of the rag, and wound it on again.
 
-She left Haruka the bench and took the clinic porch steps two at a time. Inside, the lamp threw a hard circle on the stool where the branded man had sat. Sasuke stood in that circle with both eyes ordinary again and a scrap of paper in his fist, brand script copied in a hand that hated paper and used it anyway.
+"He was a careful man. He wouldn't let you through till he had written down your shoes, and any songs, and that. He said, *Go in quietly. Take a job. Get yourselves counted. One of these days that lad will come round with his slate, and he'll put two lines side by side.*"
 
-"Within the month," he said, and held the scrap so Akane could see the new strokes laid over knife-scar pale. "New script. Cut and inked after the dead clerk."
+The porter shifted his feet. "Only then he was killed for it. So we thought we'd best say nothing."
+
+"You could've *asked!*" said Naruto. His eyes were running, and he let them. "You could have walked in and asked, any of you, the first day!"
+
+"Asked for who?" said the porter.
+
+---
+
+It was almost dark when he came pelting up the lane to the bench-house, with a list on the lid of a dumpling box. He had forgotten all about the net.
+
+He remembered it when he met it. There was a shout from the scrub, and then a lot of feet. Hayato's stick cracked on something. By the time Naruto had got there it was finished. Six Blacks stood round in a ring with their spears down, and Akane was in the middle with one boot on a man's sleeve.
+
+"I said *quiet*," she said, without turning round.
+
+The man lay on his back in the dust and hummed. He was thin and ragged, with a trader's coat. He wasn't much more than twenty. His eyes were wide open.
+
+It was one low note, and then another, and Naruto felt the skin crawl on his neck; for he had last heard that tune on a quay in the fog, when he was nineteen years old, coming out of forty mouths.
+
+"Three tips of the chin," said Hotaru. She'd come down off the roof. Her face was gray, and very proud. "He ran for the Cloud road. I told them before he knew it himself."
+
+"You did," said Akane. "Get some water. Sasuke, can you read him? No cutting."
+
+Sasuke had already knelt. He turned the man's hand toward the sunset, and Naruto saw it over his shoulder. There was a scar there, an old one, a ring cut out with a knife.
+
+And inside it, black and wet and new, there was another ring.
+
+"He got away," Naruto said. "He got it off, just like the others did. And somebody's put it back."
+
+"They've written it straight over the top." Sasuke's lip had lifted from his teeth. Blood was starting at the corner of his eye. "It's a different hand from the old Count's. It's quicker. It doesn't press as hard. This was done inside a month."
+
+"After Suda died."
+
+"After Suda died. He'd have had their names in that ledger. All twelve of them, and what he knew of who they were looking for. He left the page open on his desk, with every line filled in." He let go of the wrist, quite gently, and rubbed the blood off his chin. "Whoever killed him has read it."
+
+Hotaru had come back with the water. She knelt down and held it to the man's mouth, and it ran out at the corners. She wiped his chin with her thumb. The man on the ground went on with his two notes. All round them on the hill, in the sheds and the row houses, the lamps were being lit.
+
+"So it isn't us he was watching," said Akane slowly.
+
+Naruto had turned round. From here, over the roofs, you could just see the west gate. There was a light in the reed shed, low down. She'd be sitting there with her work between her feet. She'd be listening to who came in.
+
+"What's he looking at them *for?*" he said. "They haven't got anything left. He took it already, whoever he is. He took it when they cut the thing off."
+
+"I don't know," said Sasuke. "Put him in the clinic, in the room with the bolt. Give him water, and somebody to sit with him." He held up his thumb. The new ink had come off on it. "But he's come back to see if there's more."

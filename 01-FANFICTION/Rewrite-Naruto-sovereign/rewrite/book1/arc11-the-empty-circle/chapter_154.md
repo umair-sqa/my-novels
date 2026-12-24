@@ -138,11 +138,17 @@ He swung past the stone and offered Kenzō a rice ball from a pocket that had al
 
 "Same job description," Naruto said, and left him the quiet.
 
-Kakashi passed once with both plain gray eyes on the sealed well bar and the exits beyond it. He tipped two fingers at Naruto and kept moving. Naruto tipped a fish-smelling salute back and earned a long-suffering blink.
+Kakashi passed once, checking the bar on the sealed well. He tipped two fingers at Naruto and kept moving. Naruto tipped a fish-smelling salute back and earned a long-suffering blink.
 
 Before dusk he stole three more minutes at the clinic annex door. Sasuke sat on the cot edge with the wrap in his fist and named Karin by the sound of her boots before she spoke.
 
-Hinata's mouth tipped. Karin told them both to drink water or she would pour it on their heads. Naruto laughed loud enough to bounce off the rinse buckets and earned a wet rag thrown at his shoulder for the trouble.
+Hinata's mouth tipped. She had flour on her sleeve and a cloth bundle under her arm, and she held it out to Naruto without quite looking at him.
+
+"You gave yours away again," she said. "At the alder. So I made two."
+
+Naruto took it. It was still warm. He opened his mouth to say something loud, and nothing came, and his ears went the color of the bottle cap in Natsu's fist.
+
+Karin told them both to drink water or she would pour it on their heads. Naruto laughed loud enough to bounce off the rinse buckets and earned a wet rag thrown at his shoulder for the trouble.
 
 He wrung the rag out on the step, apologized to nobody in particular, and checked the chalk line once more for Sasuke's stubborn footprints. The footprints were there. Sight was coming back in scraps, and scraps were enough to argue with.
 
@@ -158,7 +164,7 @@ Naruto sat in the dirt with his back against the alder and kept the noise lower:
 
 He told one more story, quieter, about a festival stall in Konoha that sold burnt sugar and how he had once traded a whole mission payment for three sticks and still grinned about it. Hotaru cracked a seed right as he mimed sticky fingers, and ate it. Haruka's mouth tipped at the sound.
 
-Akane watched from the porch without coming down. Correctness as a guard post. Ren counted heads from the doorway and kept the number to himself.
+Akane watched from the porch without coming down. Ren counted heads from the doorway and kept the number to himself.
 
 Natsu appeared long enough to set a red bottle cap on the tray edge as tribute and fled when Akane's stare found him. Naruto saluted the cap. International relations.
 
