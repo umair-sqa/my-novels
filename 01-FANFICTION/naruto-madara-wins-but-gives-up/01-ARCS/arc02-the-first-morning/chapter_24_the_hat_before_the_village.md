@@ -1,4 +1,4 @@
-# Chapter 21 — The Hat Before the Village
+# Chapter 24 — The Hat Before the Village
 
 The messenger returned six days after leaving Konoha. The Fire Daimyō's seal was attached to the response.
 

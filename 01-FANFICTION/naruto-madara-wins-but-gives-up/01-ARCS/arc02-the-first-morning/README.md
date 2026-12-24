@@ -28,14 +28,14 @@ The arc must show the transition from battlefield survival to organized recovery
 14. [**The Fourth and the Raikage**](chapter_14_the_fourth_and_the_raikage.md) — A greets Naruto, worries about Bee, reunites with Minato, and leaves north to search for Bee. Minato offers to help but is too weak to travel.
 15. [**The Clouds Remember**](chapter_15_the_clouds_remember.md) — Bee returns after searching for Gyūki. Gyūki chooses to return to him. Bee and Minato have their own reunion.
 16. [**The Table Without a Battlefield**](chapter_16_the_table_without_a_battlefield.md) — Mifune reaches Konoha and takes part in a substantive Five Kage–samurai discussion about the alliance and recovery.
-16A. [**The Ones Who Came to Collect**](chapter_16a_the_ones_who_came_to_collect.md) — New draft. Konoha's war funeral, seen by a revived signals clerk with no family. Neji and Hinata collect his marker.
-16B. [**The Ones at Home**](chapter_16b_the_ones_at_home.md) — New draft. Three bereaved households: a widower and two daughters, an old couple, and a father at Obito's grave.
-16C. [**Four Fields**](chapter_16c_four_fields.md) — New draft. Funerals in the Sand, Cloud, Stone and Mist.
-17. [**When the Emergency Ended**](chapter_17_when_the_emergency_ended.md) — Six months pass. Konoha has moved from emergency response into ordinary rebuilding.
-18. [**The Question Tsunade Asked**](chapter_18_the_question_tsunade_asked.md) — Tsunade decides to conclude her tenure for personal reasons: Hashirama's farewell makes her confront what she wants to do with the years she has left. She wants to heal people, not keep running the village.
-19. [**A Village Must Answer**](chapter_19_a_village_must_answer.md) — Konoha consults senior shinobi, clan representatives, and civilian leadership. A civilian who mistreated Naruto has to face Minato.
-20. [**The Weight He Chose**](chapter_20_the_weight_he_chose.md) — Minato considers the village as it exists now and freely accepts the responsibility. The formal request to the Fire Daimyō is sent.
-21. [**The Hat Before the Village**](chapter_21_the_hat_before_the_village.md) — The Daimyō's seal arrives; Tsunade concludes her tenure and Minato is publicly recognized. Tsunade retains an active role in the village's work.
+17. [**The Ones Who Came to Collect**](chapter_17_the_ones_who_came_to_collect.md) — Konoha's war funeral, seen by a revived signals clerk with no family. Neji and Hinata collect his marker.
+18. [**The Ones at Home**](chapter_18_the_ones_at_home.md) — Three bereaved households: a widower and two daughters, an old couple, and a father at Obito's grave.
+19. [**Four Fields**](chapter_19_four_fields.md) — Funerals in the Sand, Cloud, Stone and Mist.
+20. [**When the Emergency Ended**](chapter_20_when_the_emergency_ended.md) — Six months pass. Konoha has moved from emergency response into ordinary rebuilding.
+21. [**The Question Tsunade Asked**](chapter_21_the_question_tsunade_asked.md) — Tsunade decides to conclude her tenure for personal reasons: Hashirama's farewell makes her confront what she wants to do with the years she has left. She wants to heal people, not keep running the village.
+22. [**A Village Must Answer**](chapter_22_a_village_must_answer.md) — Konoha consults senior shinobi, clan representatives, and civilian leadership. A civilian who mistreated Naruto has to face Minato.
+23. [**The Weight He Chose**](chapter_23_the_weight_he_chose.md) — Minato considers the village as it exists now and freely accepts the responsibility. The formal request to the Fire Daimyō is sent.
+24. [**The Hat Before the Village**](chapter_24_the_hat_before_the_village.md) — The Daimyō's seal arrives; Tsunade concludes her tenure and Minato is publicly recognized. Tsunade retains an active role in the village's work.
 
 The chapter boundaries remain flexible, but the recovery and travel stretch is now consolidated. Major character moments remain on the page rather than being replaced by procedural summaries.
 
@@ -125,7 +125,7 @@ The first audit pass has been applied to the working chapters. This is a targete
 - Corrected a major Edo Tensei continuity error: all four Hokage return to the Pure Land at the end of Chapter 3. Chapters 7–16 no longer show Hashirama, Tobirama, or Hiruzen acting in later scenes. Kakashi, Gaara, Tsunade, and the living route teams carry the work forward; Hashirama's supports and Tobirama's map remain only as objects left behind.
 - Removed a contradictory orphaned Minato response in Chapter 3.
 - Removed the implication that Shikaku had been replaced as chief strategist without explanation.
-- Folded the Fire Daimyō's confirmation into Chapter 21 and the formal request into Chapter 20; there is no standalone seal chapter.
+- Folded the Fire Daimyō's confirmation into Chapter 24 and the formal request into Chapter 23; there is no standalone seal chapter.
 - Reworked the Five Kage–Mifune discussion in Chapter 16 to sound less like a meeting transcript and more like a disagreement between commanders.
 - Revised several emotional labels and repeated contrast pivots in the prose to show reactions through behavior.
 
@@ -136,9 +136,9 @@ The first audit pass has been applied to the working chapters. This is a targete
 - **Naruto's reunion and family development:** Chapters 11–12 establish the right emotional boundary, but the first reunion and the early days together still move quickly. Add specific interactions that build trust without resolving the missing childhood.
 - **A and Bee reunions:** Chapters 14–15 now establish A's search for Bee and Gyūki's choice to return. Both still need a line-level pass for voice, rhythm, and the emotional weight of their separate reunions.
 - **The Mifune meeting:** Chapter 16 now gives Mifune a personal stake through the separate samurai casualty roll. The practical agreement still needs a final pass to ensure each Kage's response changes the terms rather than repeating the same point.
-- **The six-month transition:** Chapters 17–21 are especially compressed. The end of the emergency, Tsunade's personal reasons for concluding her tenure, the village consultation, Minato's deliberation, the Daimyō's recognition, and the public handover need more dramatized scenes. The consultation currently relies too heavily on summary.
-- **Tsunade's agency:** Chapters 17–18 now show her returning to clinical work and state her personal reason for leaving administration. The final pass should preserve that motivation without making Minato's return the cause.
-- **Minato's acceptance:** Chapter 20 now tests his judgment through a resource-allocation dilemma and makes him distinguish recommendation from command authority. Check that this does not duplicate his first formal decision in Chapter 21.
+- **The six-month transition:** Chapters 20–24 are especially compressed. The end of the emergency, Tsunade's personal reasons for concluding her tenure, the village consultation, Minato's deliberation, the Daimyō's recognition, and the public handover need more dramatized scenes. The consultation currently relies too heavily on summary.
+- **Tsunade's agency:** Chapters 20–21 now show her returning to clinical work and state her personal reason for leaving administration. The final pass should preserve that motivation without making Minato's return the cause.
+- **Minato's acceptance:** Chapter 23 now tests his judgment through a resource-allocation dilemma and makes him distinguish recommendation from command authority. Check that this does not duplicate his first formal decision in Chapter 24.
 - **Jutsu and medical mechanics:** The manuscript explains the three Rinne Rebirth uses and Obito's cumulative decline. A final canon-mechanics pass is still required for the exact limits of Edo Tensei release, Rinne Rebirth's reach and return-point behavior, and the medical consequences of Minato's and Kushina's living revival.
 - **Final prose pass:** Check repeated sentence patterns, repeated dialogue beats, POV consistency, and each chapter's ending. Do not solve short chapters by padding them.
 
@@ -179,9 +179,9 @@ The second pass addresses the specific continuity and duplication defects found 
 - Chapter 14 ends A's scene when he leaves for the north. The later supply-schedule argument has been removed from the courtyard scene.
 - Chapter 15 accounts for A accompanying Bee back to Konoha and then returning to the Cloud delegation, where he remains for the commanders' meeting.
 - Chapter 16 removes Mifune's repeated statement about samurai casualty records and replaces the second instance with a distinct point about samurai patrol authority.
-- Chapter 17 removes the unestablished promise to the boy and grounds their exchange in Naruto's actual role in the rescue.
-- Chapter 20's relay-network assessment is distinct from Chapter 21's first Hokage decision about the residential water line.
-- Chapter 21 removes the line that implied Sasuke remembered Minato personally, preserving his statement that his knowledge came from Itachi.
+- Chapter 20 removes the unestablished promise to the boy and grounds their exchange in Naruto's actual role in the rescue.
+- Chapter 23's relay-network assessment is distinct from Chapter 24's first Hokage decision about the residential water line.
+- Chapter 24 removes the line that implied Sasuke remembered Minato personally, preserving his statement that his knowledge came from Itachi.
 
 This pass resolves the listed defects. It does not lock the manuscript: a final read for voice, chapter length, emotional pacing, and Naruto-specific mechanics remains necessary.
 

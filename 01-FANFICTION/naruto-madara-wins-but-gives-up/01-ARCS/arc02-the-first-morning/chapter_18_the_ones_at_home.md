@@ -1,4 +1,4 @@
-# Chapter 16B: The Ones at Home
+# Chapter 18 — The Ones at Home
 
 The girls wanted to know which one was real.
 
@@ -110,7 +110,7 @@ Nobody moved. The snow was blowing in over the sill, and she ought to have told 
 
 The gravedigger drank, and that was how Tōru found out where they had put him.
 
-He went at night. He took the big spade. He hadn't decided what he was going to do with it.
+He went at night, a week after the funeral. He took the big spade. He hadn't decided what he was going to do with it.
 
 They had hidden him well enough. It was a corner behind the yews, away from the soldiers. There were two stones side by side, and one of them was a girl's.
 
@@ -142,7 +142,7 @@ Tōru had been ready for anything else. The spade was very heavy. He could feel 
 
 "He brought yours back! All of yours! He looked at the lot of them, and he picked out..."
 
-"He didn't pick," said Kakashi. "He couldn't reach any farther back than that afternoon. He tried." He seemed to hear how that sounded. His eyes closed for a second. "I'm not telling you that so you'll put it down."
+"He chose some of them," said Kakashi. "By the time the Ten-Tails came back, Ren was already dead. He couldn't reach that far." He seemed to hear how that sounded. His eyes closed for a second. "I'm not telling you that so you'll put it down."
 
 "Then what are you telling me for?"
 

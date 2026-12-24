@@ -1,4 +1,4 @@
-# Chapter 17 — When the Emergency Ended
+# Chapter 20 — When the Emergency Ended
 
 Six months after the war ended, Konoha stopped calling every day a recovery operation.
 
@@ -68,7 +68,7 @@ Tsunade looked back toward the village.
 
 Minato had returned to ordinary duties only in a limited sense. He helped at the hospital, visited the academy, and answered questions from people who had lived through the war. He had not taken a command post. He had not asked for one. When the village wanted his account of the Fourth Shinobi World War, he gave it. When someone called him Hokage, he corrected them.
 
-Naruto spent time with him and Kushina, though not every day. Some days he visited the memorial. On others he walked to the hamlets beyond the walls, where repair crews were raising the first roofs.
+Naruto spent time with him and Kushina, though not every day. Some days he visited the memorial. There was often a man there with two little girls, and their braids were always perfectly straight. On others he walked to the hamlets beyond the walls, where repair crews were raising the first roofs.
 
 In one hamlet, he found the woman from the western slope and her son. They had been given a small house near the water line. The roof still needed work, and the boy was carrying short pieces of timber from a stack beside the road.
 

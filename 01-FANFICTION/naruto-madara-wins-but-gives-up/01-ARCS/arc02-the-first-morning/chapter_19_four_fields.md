@@ -1,4 +1,4 @@
-# Chapter 16C: Four Fields
+# Chapter 19 — Four Fields
 
 **Sand**
 
@@ -52,17 +52,17 @@ They had laid the dead of the Cloud on the high terrace, where the lightning cou
 
 His secretary bent toward him and began to say something. The Raikage put up his hand.
 
-"After the big one came," he said. "The Ten-Tails. Anybody who fell after it stood up."
+"After the big one came," he said. "The Ten-Tails. And even then it was only a few."
 
 "What *time*?"
 
 He wanted to tell her he didn't know. He'd been asked to sign the report, though, so he had read it.
 
-"A little past two," he said. "In the afternoon."
+"A little past two," he said. "In the afternoon. That's when our relay clocks stopped."
 
 She nodded slowly. She shifted the basket to her other arm. There was a cloth over it, and under the cloth he could see the corner of a clean shirt.
 
-"His friend was with him," she said. "He came to see me. He was very good about it. He said that it was just after they'd had their lunch."
+"His friend was with him," she said. "He came to see me. He was very good about it. He said they'd had their lunch. He couldn't tell me how long it had been."
 
 The sleet hissed in the braziers. There was a big fair lad waiting behind her in the line. He'd been in Darui's company, and he had a hole in his flak jacket that you could have put a fist through, and nothing under it but skin. He had heard. He'd gone the color of tallow. He was looking from side to side for some way to get out of her sight.
 

@@ -71,7 +71,7 @@ When a review identifies a dialogue or character-development problem:
 
 Read the closing scene of the preceding arc directly into the next opening. Cite both scenes and identify any change in role, allegiance or relationship that the reader must understand for the new conflict to work. Follow an apparent gap forward to see whether a later conversation earns it.
 
-For example, Arc 2 Chapter 21 ends with Minato taking office. Arc 3 v2 Chapter 1 gives Naruto eleven days as joint envoy. Check where the five villages came to trust him, why he accepted and what he can promise on their behalf. Flag any conflict between the manuscript, Core Concepts and the roadmap. The appointment matters because Naruto must question his closest friend in public.
+For example, Arc 2 Chapter 24 ends with Minato taking office. Arc 3 v2 Chapter 1 gives Naruto eleven days as joint envoy. Check where the five villages came to trust him, why he accepted and what he can promise on their behalf. Flag any conflict between the manuscript, Core Concepts and the roadmap. The appointment matters because Naruto must question his closest friend in public.
 
 By contrast, Sasuke can explain his private reaction to the handover later. Judge whether the disclosure to Naruto in Chapter 6 changes their relationship before recommending an earlier scene. Track promises such as Naruto’s answer to Hinata without forcing a resolution at every arc boundary.
 

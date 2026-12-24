@@ -1,6 +1,6 @@
 # The Sixth Chair
 
-A seven-chapter interlude between [Arc 2, Chapter 21](../arc02-the-first-morning/chapter_21_the_hat_before_the_village.md) and [Arc 3 v2, Chapter 1](../arc03-the-land-given-v2/chapter_01_the_letter_on_the_desk.md).
+A seven-chapter interlude between [Arc 2, Chapter 24](../arc02-the-first-morning/chapter_24_the_hat_before_the_village.md) and [Arc 3 v2, Chapter 1](../arc03-the-land-given-v2/chapter_01_the_letter_on_the_desk.md).
 
 - [Chapter 1: The Wrong End of the Street](chapter_01_the_wrong_end_of_the_street.md)
 - [Chapter 2: The Red Bird](chapter_02_the_red_bird.md)

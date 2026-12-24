@@ -1,10 +1,10 @@
-# Chapter 16A: The Ones Who Came to Collect
+# Chapter 17 — The Ones Who Came to Collect
 
 The mason had cut eleven too many.
 
 They were leaning along the wall at the back of his yard with a sheet over them. He pulled it off by one corner, and then he went to stand by his bench and look at something else.
 
-"The first list came in from the field that same morning," he said. "I had the wood. I thought I'd get a start on it. Nobody told me some of you were going to get up."
+"The first list was only who'd been seen to fall," he said. "It got here a day ahead of the one that said who was alive. I had the wood. I thought I'd get a start on it. Nobody told me some of you were going to get up."
 
 Hachirō said it was quite all right.
 
@@ -18,7 +18,7 @@ He'd never seen his name so large.
 
 "You'll need to sign," said the mason. "So I know they've gone."
 
-There was a slip of paper tacked to the back of each one. It gave the name, and the division, and then there was a line that said *To be collected by*. A clerk had filled them in from the personnel files. The slip on the marker beside his said *Shikamaru Nara, son*. The next said *Ino Yamanaka, daughter*. Somebody had already been for those two and signed.
+There was a slip of paper tacked to the back of each one. It gave the name, and the division, and then there was a line that said *To be collected by*. A clerk had filled them in from the personnel files. The slip on the marker beside his said *Shikamaru Nara, son*. The next said *Ino Yamanaka, daughter*. Those two had been signed for already, and were waiting for a cart.
 
 Hachirō turned his over.
 
@@ -32,13 +32,13 @@ He signed. His hand was perfectly steady. He got the thing up under his arm and 
 
 ***
 
-"That isn't your father's hand," said Hinata.
+"That's your writing," said Hinata.
 
-"No," said Neji. "It's mine."
+"Yes," said Neji. "I was thirteen."
 
 He had walked from the hospital with a stick. It had taken most of the morning. Now that he was here he found he would have liked to sit down, and there was nothing to sit on except other people.
 
-He had filled in the form when he was thirteen, the week he became a genin. They made everybody do it. *Next of kin*, it said, and he'd been so angry that the pen had gone through the paper. No one had ever asked him to change it. The clerk had copied it out onto the slip exactly as it stood.
+He had filled in the form the week he became a genin. They made everybody do it. *Next of kin*, it said, and he'd been so angry that the pen had gone through the paper. No one had ever asked him to change it. The clerk had cut the line out of the old form and pasted it to the slip, hole and all.
 
 *To be collected by: Hizashi Hyūga, father.*
 
@@ -76,7 +76,7 @@ He read it twice.
 
 They had to do it before the ground froze.
 
-The Kage had been gone nine days. The whole village walked out to the new field behind the cemetery with lanterns, although it was only three in the afternoon. It was bitterly cold. The markers had been set in rows the week before, and there were a great many rows.
+It was two months since the war. The whole village walked out to the new field behind the cemetery with lanterns, although it was only three in the afternoon. It was bitterly cold. The markers had been set in rows the week before, and there were a great many rows.
 
 Hachirō stood at the back by the wall. He had on his good coat. He'd noticed several of the others from the mason's yard. None of them were standing together.
 
