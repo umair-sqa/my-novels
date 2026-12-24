@@ -178,6 +178,19 @@ This file records **reusable lessons**, not canon. Novel-specific facts belong i
 - If a familiar place should have been destroyed or changed by earlier events, say why it is still there. Example: how the Uchiha district survived Pain.
 - When reviewing, read only the first four paragraphs of each scene and ask: where are we, and who is here?
 
+### 16. When characters have no choice, let them accept it and wait and see
+
+**Failure pattern:** Someone far stronger makes a demand nobody can refuse. The characters still debate it at length, as if they could say no. They question every term and explain what each word means. It feels unnatural, and it makes the threat look weaker.
+
+**Example:** In *Madara Wins but Gives Up*, the Kage cannot refuse Madara's treaty. In Arc 3 v2 Chapter 5, Mei still gave Sasuke a long explanation of what "neutral" means. Umair cut it because it wasn't needed.
+
+**Prevention:**
+- Before writing the scene, ask: can these people actually refuse? If they can't, don't write the scene as a real choice.
+- Let them accept it, unwillingly, and decide to wait and see what happens.
+- Show how they feel in a short line, a look or a silence. One sharp question is stronger than a speech.
+- Keep only the talk that changes something they still control, such as protecting people, preparing, or watching for danger.
+- Put the tension in what comes next: what they watch for, what they hide, and what would make them act.
+
 ## Novel-Specific Lessons
 
 Add a subsection only when a lesson is genuinely specific to one project. Keep project canon in the project's own canon files.
@@ -215,6 +228,7 @@ Before closing a substantial writing task, ask:
 - [ ] Did we read adjacent arc endings and openings together and account for consequential changes before judging readiness?
 - [ ] Do the consequences of the story's biggest event still drive this arc, with no major thread dropped by accident?
 - [ ] Do the first few lines of every scene say where it takes place?
+- [ ] If the characters have no real choice, do they accept it and wait and see instead of debating it at length?
 - [ ] Does each scene change something meaningful?
 - [ ] Are character voices and motivations consistent with established development?
 - [ ] Did we run the project's applicable style and validation checks?
