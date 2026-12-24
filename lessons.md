@@ -198,6 +198,10 @@ This file records **reusable lessons**, not canon. Novel-specific facts belong i
 **Example:** In *Madara Wins but Gives Up*, Arc 3 v2 goes from the mill (Chapter 13) to a treasury office (Chapter 14) with no reason given. Sasuke's choice to take the Uchiha out of Konoha is never shown. In a draft for *Ember of the Fallen Leaf*, a man in a far port had a nephew who fought in the war, though only the five nations and the samurai did.
 
 **Prevention:**
+- **Walk the path before drafting.** Pick the person the reader is following. List everything that happens to them from the end of the last scene to the end of this one: where they go, what they learn, what they feel, what they decide, who they talk to. Skip nothing in the list.
+- Then mark each step: **scene**, **one line**, or **cut**. A decision, big news, or a talk the reader is waiting for is always a scene. A step can only be cut if the reader would not miss it.
+- Do this for the whole arc before drafting it, and again when reviewing. Compare the list with the pages. A step that is in neither a scene nor a line is a hole.
+- Stay with one person for as long as you can. When the story must jump to someone else, say where they are and why we have left.
 - Open each scene so a new reader knows where we are, when it is and why it follows the last one.
 - Show the moment someone decides before you show what they do. If it must be a surprise, plant a clue.
 - For every fact a character states, name how it reached them. Rumours should sound like rumours.
