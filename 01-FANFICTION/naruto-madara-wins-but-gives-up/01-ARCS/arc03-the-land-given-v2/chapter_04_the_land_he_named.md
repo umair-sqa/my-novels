@@ -80,7 +80,7 @@ Madara's gaze moved to him, and rested on him. Minato's knuckles had gone white 
 
 "It is the only reason to write anything down. Today they are ashamed. In ten years they will have forgotten to be. Someone clever will offer you a hat, and a collar inside it."
 
-"So you got in first." Sasuke had finally pushed back his chair. He came up the side of the table with his fists loose, and he didn't stop where a sensible man would have. "You took the whole world's choices away and then you got bored and gave them back. All but mine!"
+"So you put yours on me first." Sasuke had finally pushed back his chair. He came up the side of the table with his fists loose, and he didn't stop where a sensible man would have. "You won! You brought the whole world to its knees, and then you let everybody go. Everybody but me!"
 
 "Sasuke," said Naruto.
 
