@@ -62,11 +62,15 @@ He'd even had his hand on the desk.
 
 Minato put his hand on the page.
 
-"I'm sending copies under seal. The four Kage and the two courts get them first."
+"I'm sending copies under seal. The other four Kage get them first, and the Fire Daimyō. There's one more, and I can't tell you who."
 
-"And me?"
+"Why not?"
 
-"You'll hear it when we sit down."
+"Because you'd start guessing."
+
+"So when do I get to hear it?"
+
+"When we sit down."
 
 "What am I supposed to tell people till then?"
 
