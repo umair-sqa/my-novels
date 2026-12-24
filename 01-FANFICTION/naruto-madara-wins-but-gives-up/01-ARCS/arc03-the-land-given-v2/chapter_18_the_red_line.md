@@ -180,11 +180,11 @@ They went a little way down the street together. The shopkeeper had got the awni
 
 "How long have you been thinking about it?"
 
-"Since Mei asked if I could turn you away."
+"Getting my own name off? Since Mei asked if I could say no to you."
 
-"And?"
+"Could you?"
 
-"I'd let you in. I wanted to be sure you couldn't order me to."
+"I'd let you in. I wanted to be sure you couldn't order me to." Sasuke watched the man put an orange back that had rolled off. "The rest of them, since the mill."
 
 Naruto bought two oranges. He threw one rather hard at the back of Sasuke's head. Sasuke caught it.
 

@@ -52,7 +52,7 @@ Hisao stopped to think. He seemed to find it an odd sort of question.
 
 Sasuke sat down on a sack.
 
-He'd thought he had it worked out. He'd told Minato he wanted his service record, because he was going to have his own name crossed off before he signed anything. Then nobody could send him an order. It was simple. It was one man and one number.
+He'd thought he had it worked out. He'd told Minato he wanted his service record, because he was going to have his own name crossed off before he signed anything. Then nobody could send him an order. It was simple. It was one man and one number. He'd only asked for the clan roll so that they would let him see the accounts.
 
 He hadn't thought about the rest of them.
 
