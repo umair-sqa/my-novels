@@ -8,6 +8,10 @@ The Uchiha district lay quiet beneath the evening sky.
 
 The main street was still there. So were the walls, the gates, the training grounds, and the houses with their dark windows. Dust covered the roof tiles. Several doors hung crooked on their hinges. Weeds had pushed through the stones where no one had walked for years.
 
+Pain had flattened the middle of the village. The blast had run out of strength before it got this far. It had cracked the tiles and knocked the doors crooked, and that was all.
+
+The Leaf had once moved his clan as far from its heart as the wall would allow. That was the only reason any of it was still standing.
+
 The police compound stood at the far end.
 
 Sasuke stopped before the crest above the entrance. The fan had faded, but its shape remained.

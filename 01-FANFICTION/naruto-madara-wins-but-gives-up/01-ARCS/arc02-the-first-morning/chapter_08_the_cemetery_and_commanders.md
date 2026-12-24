@@ -268,6 +268,8 @@ The room fell quiet.
 
 Mei looked from Naruto to the Kage. "Then the report should say they are free and their locations are unknown. No village claims custody."
 
+"If a patrol sees one near a village, warn the people in its path," Tsunade said. "Make sure the patrol knows that doesn't give them leave to go after it."
+
 Ōnoki did not agree. He also did not press the matter further.
 
 Mei looked at the map.

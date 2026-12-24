@@ -82,7 +82,7 @@ Mei answered. "Then we act on what we know. We stop pretending silence means the
 
 A leaned back. "It's a start."
 
-The discussion continued through the afternoon. They assigned the samurai to inspect and guard selected relay routes, not to take over the villages' recovery work. Each Kage named a liaison. The smaller allied nations would be offered access to the same message network, but no one claimed they had already accepted or that their roads were open.
+The discussion continued through the afternoon. They assigned the samurai to inspect and guard selected relay routes, not to take over the villages' recovery work. Each Kage named a liaison. At Tsunade's suggestion the five could choose one messenger to carry requests between civilians and the villages, provided all five agreed. The Kage could spare a runner far more easily than they could spare five armed escorts for every disputed delivery. The smaller allied nations would be offered access to the same message network, but no one claimed they had already accepted or that their roads were open.
 
 Mifune slid the casualty roll back into his folder. "The relief register will need the names of families who require transport as well. Several units have no surviving commander to file the request."
 

@@ -139,6 +139,17 @@ This file records **reusable lessons**, not canon. Novel-specific facts belong i
 - Run relevant validation after the final edit.
 - Report what was actually verified and identify anything that remains unchecked.
 
+### 13. Review the transition between arcs before recommending a first read
+
+**Failure pattern:** An arc works on its own, but the opening assumes a major decision the reader never saw. Knowing the roadmap can hide the gap from the reviewer.
+
+**Prevention:**
+- Read the previous ending and the new opening back-to-back. Repeat at the next boundary when a draft exists. First describe what a reader can infer from the prose alone.
+- Compare elapsed time, travel, who knows what, changes in authority, personal goals, relationships and outstanding promises. For each consequential change, locate the choice or event that explains it.
+- Check the roadmap and canon afterward. Flag conflicting versions. A planning note cannot supply missing evidence to a reader.
+- Distinguish a deliberate delayed reveal from a missing cause. Recommend the smallest repair that earns the change. A time jump alone does not require a new chapter.
+- Report standalone quality and continuity across arcs separately. If a missing decision undermines the opening, withhold a continuous-read recommendation and cite both chapters.
+
 ### 14. Let the biggest event drive every arc after it
 
 **Failure pattern:** A story-changing event happens, then later arcs move on as if it were over. Each arc reads well alone, but together they feel like separate novels. The gap then gets patched with bridging chapters that connect dates and job titles instead of causes.
@@ -214,6 +225,7 @@ Before closing a substantial writing task, ask:
 - [ ] Did we read the active project instructions and relevant canon?
 - [ ] Did we verify character knowledge, location, timeline, and physical plausibility?
 - [ ] Did we remove superseded or contradictory versions of revised material?
+- [ ] Did we read adjacent arc endings and openings together and account for consequential changes before judging readiness?
 - [ ] Do the consequences of the story's biggest event still drive this arc, with no major thread dropped by accident?
 - [ ] Do the first few lines of every scene say where it takes place?
 - [ ] If the characters have no real choice, do they accept it and wait and see instead of debating it at length?
@@ -227,4 +239,4 @@ Before closing a substantial writing task, ask:
 
 ---
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-24*

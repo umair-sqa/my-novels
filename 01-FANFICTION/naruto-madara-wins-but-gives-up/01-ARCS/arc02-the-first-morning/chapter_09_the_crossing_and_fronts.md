@@ -64,7 +64,7 @@ A looked at the growing stack of reports. "How long?"
 
 The last message before dusk came from a civilian group sheltering north of the old road. One witness had seen a tall man with long dark hair walking alone beyond the last root scar. The description resembled Madara, but the witness had been too far away to identify his face.
 
-Kakashi marked the report unverified. No pursuit team was sent. The people who had seen the man could not confirm who he was, and the paths were still unsafe.
+Kakashi marked the report unverified. On the tab at the edge he wrote the date of the sighting and added that the witness had never seen the man's face. No pursuit team was sent. The people who had seen the man could not confirm who he was, and the paths were still unsafe.
 
 A separate message arrived from the eastern hamlet. A girl named Yui had been found alive in a shelter beyond the broken well. She had been separated from her brother when the roots took their home.
 
