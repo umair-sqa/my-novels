@@ -1,6 +1,6 @@
 # Chapter 2: Forty-One Doors
 
-Sasuke had fixed forty-one doors.
+Sasuke had fixed forty-one doors. Nobody lived behind any of them.
 
 He hadn't meant to count. It was just that every one of them had hung wrong in its own way, and after a while he could have walked the main street of the Uchiha district blindfolded and said which hinge he was passing by the sound it no longer made.
 

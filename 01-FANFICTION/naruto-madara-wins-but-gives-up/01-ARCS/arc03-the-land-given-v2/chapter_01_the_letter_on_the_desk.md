@@ -4,7 +4,7 @@ Six days after the letter turned up on his desk, Minato still believed both guar
 
 Now the letter lay face down in the middle of the conference table, and five people were pretending to talk about grain.
 
-The roof above them had been repaired twice. A pale seam ran across one corner where new timber met old, and when the wind pushed, the seam creaked. Five chairs stood around the table. A sixth had been set a little apart.
+The roof of the Hokage's tower had been repaired twice. A pale seam ran across one corner where new timber met old, and when the wind pushed, the seam creaked. Five chairs stood around the table. A sixth had been set a little apart.
 
 Naruto had put it there himself. Eleven days into his job as joint envoy for the five villages, he was sitting in it sideways with one arm hooked over the back. He hadn't looked at his father since he came in.
 
