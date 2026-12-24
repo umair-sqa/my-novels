@@ -138,6 +138,8 @@ No one was laughing. But after a moment the Fire Daimyō picked up his cup, snif
 
 "I've brought plenty of tea," he said.
 
+"I brought three shirts," said the Raikage bitterly.
+
 Sasuke had come around the table. He picked up one of the two copies by its red cord.
 
 "That is an instrument of state!" a clerk squeaked.

@@ -189,3 +189,37 @@ Then he was gone, and they could hear him taking the stairs two at a time.
 The Raikage looked around at the others. He looked into the bucket. "Well?" he said. "What *are* we going to do?"
 
 Naruto was already halfway through the door.
+
+***
+
+Up in the chamber, they listened to him go all the way down.
+
+"We could go home," said Ōnoki.
+
+It had a lovely sound. For a moment the whole room seemed to lean toward it.
+
+"The daimyō have to answer him too," Minato said. "I'll ride to them tomorrow. If they'll come here and sign, that's ten days. It may be more."
+
+"Ten days!" The Raikage worked it out on his fingers, against the table. "I'd get as far as my own gate, shout at somebody, and have to turn round."
+
+"I have a sea to cross," said Mei.
+
+She was still beside the window, but she had moved to where nobody could see her from the street.
+
+"He walked in here for his answer," said Gaara. "If he wants it sooner, this is where he will come. I would rather that he didn't have to look for me at home."
+
+No one had a joke for that. The Raikage lowered his hand. Each of them had gone quiet in the same way, and you could tell that they were all thinking of some particular street.
+
+"Well," said Ōnoki at last. "My granddaughter has my chair. She's wanted it since she was six."
+
+"Kankurō has my desk," said Gaara. "He has written twice to ask which drawer the seal is in."
+
+"Did you tell him?"
+
+"No."
+
+Minato pulled a sheet of paper toward him and wrote *hawks* at the top of it, and then, after a glance at the corner, *chairs*.
+
+"I'm not sitting in here for ten days with that bucket," the Raikage said. "If my name's going on this place, I want to walk on it."
+
+"Yes," said Mei slowly. She was looking south. "So do I."
