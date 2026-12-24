@@ -1,6 +1,10 @@
 # Chapter 4: Somebody Else's Boy
 
-They'd made the trip home on foot, cutting across the long loop of the river by the charcoal burners' track. Minato could have been back at his desk before they'd finished saying goodbye. He'd walked the whole way with them and got a stone in his sandal. Naruto had slept through supper and most of breakfast. He was still picking pine needles out of his hair when the questions began.
+At eight on Friday morning the Cloud officer took Naruto to the old music room at the academy. Somebody had given the five village liaisons a row of desks meant for six-year-olds. The man from Stone had to sit sideways.
+
+The afternoon before, Naruto and Hinata had walked home from the fork with Sasuke by the charcoal burners' track, cutting across the long loop of the river. Minato could have been back at his desk before they'd finished saying goodbye. He'd walked the whole way with them and got a stone in his sandal.
+
+Naruto had slept through supper and most of breakfast. He was still picking pine needles out of his hair when the questions began.
 
 The man from Stone wanted to know who'd broken his pipe.
 
@@ -26,17 +30,17 @@ He made a little mark on his pad. "Next."
 
 "Next."
 
-They'd given the five village liaisons an old music room in the academy. There were still little paper birds strung up across the ceiling, and a row of flutes in a cupboard that wouldn't quite shut. The Cloud officer had brought Naruto along at eight. It was nearly ten before they got to the lime sheds.
+It was nearly ten before anybody asked about the lime sheds. Naruto had learned to duck the lowest of the paper birds strung across the ceiling. Sasuke had twice got up to shut a cupboard full of flutes that kept coming open.
 
-The Cloud officer told them about the warning sent out from the fork. Then he put two drawings on the floor. The first had come up the track from the sheds with his men. A boy had drawn it in charcoal on the inside of a flour sack. There was a big black smudge down one side where he'd tried to get Sasuke's hair right.
+The Cloud officer put the warning from the fork on the floor and laid a drawing on either side of it. The first had come from the sheds with the boat crews. A boy had drawn it in charcoal on the inside of a flour sack. There was a big black smudge down one side where he'd tried to get Sasuke's hair right.
 
 "That's my good side," Sasuke said.
 
 The other was a pretty fair likeness of Naruto, whiskers and all, coming straight at you with his hands out.
 
-"That one's going up in the watch house across the water," the officer said. "So the next boy up there with a bow knows who he's shooting at."
+"The watch house wants a copy of that one," the officer said. "So the next boy with a bow knows who he's shooting at."
 
-Naruto bent down for a closer look. He could see the soles of his own sandals.
+Naruto bent down for a closer look. He could see right down into the ferry, even the boards under Okiku's feet. Along the bottom of the page ran a row of little flames. It took him a moment to place them. The lamps on the inn sign.
 
 "They drew me from upstairs."
 
@@ -46,6 +50,18 @@ Naruto bent down for a closer look. He could see the soles of his own sandals.
 
 "No."
 
+The officer turned the warning round for him to read. *Both coming. Clear the landing.*
+
+"How long did they think I was coming too?" Sasuke asked.
+
+"Till morning. I got a man across to tell them where you were."
+
+Shikaku looked at the two boys. "Who gave you leave to go out on the water, Naruto?"
+
+"Okiku said I could ask. I went to ask."
+
+The officer reached into his pocket.
+
 The door swung open. Kakashi backed in with a wooden box against his stomach. Sakura had the other end. They set it down on the piano and somewhere inside the instrument a string broke.
 
 "Found him," Kakashi said.
@@ -54,13 +70,13 @@ Everybody stood up.
 
 "The man who copied the message," he added, and sat down rather quickly himself.
 
-***
-
-It had taken a night and a good part of the morning to find the right box. A family was looking for a missing son. They'd paid to have every account of a man traveling alone along the northern road sent to them, going right back to the war.
+It had taken a night and a good part of the morning to find the right box. A family looking for a missing son had paid for every account of a man traveling alone along the northern road, going right back to the war.
 
 "Their boy wore his hair long," said Kakashi.
 
-He passed the original around. On a little tab sticking out beyond the edge of the sheet, in his own hand, were the date and a note saying that the witness hadn't seen a face.
+He passed the original around the little desks. On a tab sticking out beyond the edge of the sheet were a date in Kakashi's own hand and a note saying the witness hadn't seen a face.
+
+"Six weeks ago," Naruto said.
 
 The man from Stone laid the new copy on top. It came exactly to the fold.
 
@@ -78,13 +94,9 @@ The man from Stone laid the new copy on top. It came exactly to the fold.
 
 "She got four hours yesterday. I sent the cook out to sit with her. He knows how to wake her if a light goes out."
 
-The woman from Mist reached for the box. "These going back to the family?"
+The woman from Mist reached for the box. "Give me the boy's name. I've got men working out at sea who haven't been ashore since autumn."
 
-"After lunch."
-
-"Leave me the names. We've got men working out at sea who haven't been ashore since autumn."
-
-She copied the names out on her cuff. When Stone asked for the same favor with the reports of strange chakra along the coast, she put her pen away.
+She wrote it on her cuff. When Stone asked for the reports of strange chakra along the coast, she put her pen away.
 
 "I'll tell you if something comes inland toward your people. I'm not giving you a map you can go fishing with."
 
@@ -109,8 +121,6 @@ She turned to Naruto. "Do you know how many we had on Wednesday?"
 He shook his head.
 
 "Neither do I. We ran out of beds and started sending them home with the nurses."
-
-***
 
 Shikaku Nara, who had the Leaf's place at the smallest desk in the room, got up to let Minato in. Minato stood by the door. He had a streak of ink down the side of his nose.
 
@@ -158,9 +168,7 @@ Naruto nodded. The man waited for him to say it.
 
 "She keeps volunteering to go and finish him off."
 
-***
-
-The invitation Minato read them was for two weeks from that day. They got through grain and medicine and the winter quarters without much trouble. At the bottom he'd written three words about safe passage.
+Minato spread the invitation on the lid of the piano. The conference would open two weeks from that day. They got through grain and medicine and the winter quarters without much trouble. At the bottom he'd written three words about safe passage.
 
 "What does that cover?" the Cloud officer asked.
 
@@ -191,6 +199,12 @@ The young man from Sand leaned forward. Naruto knew him from the hospital tents.
 Minato sat down at the piano bench. He turned the invitation over and began again on the back.
 
 By noon there were two more things the Kage would have to settle. Who could call off an armed escort at a crossing, and how a town could reach the other four villages if the fifth was already at its gate.
+
+"Until we hear back?" Cloud asked.
+
+"I'll give the watch at the fork leave to turn back any Leaf escort the people on the other bank refuse," Minato said. "Even if I sent it."
+
+"Put that on the copy for the watch."
 
 Naruto watched the runners go out of the yard in pairs. He wondered how long it would take the news to get to the fork.
 
@@ -250,7 +264,21 @@ Minato looked up.
 
 "Well," said Naruto, "you would."
 
-Minato gathered up his things. At the door he turned back to ask Shikaku for a full account, including the boy in the loft.
+Minato gathered up his things. At the door he turned back to ask Shikaku for a full account, including the boy in the loft. The door swung shut behind him.
+
+The Cloud officer fished in his pocket again. "You'd better have this, then." He slid a matchbox across the piano lid. "Six past, he sent the copy. Thirty-four past, the bell. They took the girl. They wouldn't have him."
+
+Shikaku wrote the times at the top of a sheet headed *River Watch*. "You said you had permission."
+
+"To ask," said Naruto.
+
+"From the steps," said the officer.
+
+Naruto looked at the drawing again. He'd been quite proud of how well the boy had got his face.
+
+"Yeah," he said. "From the steps."
+
+"Who else was there?" Shikaku turned to a clean page. "Start with the man on the roof."
 
 The man from Sand got down on his heels beside the drawing.
 

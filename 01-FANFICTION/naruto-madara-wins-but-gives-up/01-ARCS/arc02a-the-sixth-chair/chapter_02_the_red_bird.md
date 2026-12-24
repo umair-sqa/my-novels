@@ -56,9 +56,9 @@ Naruto unfolded the cloth his father had given him. There was a great red bird p
 
 "That's my bed curtain," she said.
 
-***
+They spread the curtain on the landing between them. The yard keeper came down to see what they'd found.
 
-Her name was Okiku. She kept the inn on the far bank at the fork. She had come upriver on the second return trip because by then she had begun to suspect that the people at the other end couldn't read.
+Her name was Okiku. She kept the inn on the far bank at the fork. She'd come upriver on the second return trip because by then she'd begun to suspect the people at this end couldn't read.
 
 "It's over there we need the pipe. Rivers side. See that?"
 
@@ -72,9 +72,11 @@ The yard keeper found them in the pay office, attached to a bill for towing. Nar
 
 "We don't. We pay to bring water across. When the ferry runs."
 
-"Where can they unload on your bank?" Minato asked. He'd been out along the landing looking at the poles.
+"Where can they unload on your bank?"
 
-"They can't. We lost the quay."
+Naruto turned. His father had come up behind them with a long pole balanced on his shoulder. The yard keeper took it off him.
+
+"The flatboats? Nowhere. We lost the quay. All we've got left is the slip where we haul the ferry up."
 
 "And the Fire side?"
 
@@ -136,7 +138,7 @@ Naruto was on his feet.
 
 The boy stopped.
 
-"Cloud has the use of those boats from tomorrow morning. They're moving people out of the old winter quarters. I just spoke to their liaison."
+"I just spoke to the Cloud liaison up at the shed. He's got both boats from tomorrow morning. They're moving people out of the old winter quarters."
 
 "Why do they need both?"
 
@@ -154,7 +156,7 @@ Naruto saw his father read it. He saw him take his hat off and set it very caref
 
 ***
 
-There were two messages. By the time Sasuke arrived with the second, half the people on the landing knew that Madara Uchiha had been seen going north and that he was hunting the tailed beasts again.
+By the time Sasuke reached the landing with the second message, half the people there knew that Madara Uchiha had been seen going north and that he was hunting the tailed beasts again.
 
 The first message, from a Stone listening post at the fork, said that something with a great deal of chakra had crossed the water there before dawn. The woman on watch thought she'd seen two tails. She'd put a question mark by the number.
 
@@ -172,11 +174,13 @@ Nobody answered. The youngest of the boatmen had begun to untie his boat.
 
 "Home."
 
-"Your home's down there."
+"You're going all that way in that little thing?"
 
-"My boys are down there too."
+"My boys are down there."
 
-She took the rope out of his hands and helped him push off.
+She took the rope out of his hands and helped him push off. When he was clear of the other boats she turned to the yard keeper.
+
+"Make that three."
 
 Naruto went to the end of the jetty. His reflection came apart in the wash of the little boat.
 
@@ -254,7 +258,7 @@ Naruto thought he'd misheard.
 
 "From which side of the water?"
 
-Okiku took her curtain out of Naruto's hand. For a moment he thought she was going to hit the man with it.
+Okiku snatched her curtain off the boards. For a moment Naruto thought she was going to hit the man with it.
 
 "There's a bell on my roof," she said. "Give my husband time to get up there. If he rings twice we'll take you. If he doesn't you stay on the steps. Can you manage that?"
 

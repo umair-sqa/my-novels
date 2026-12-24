@@ -46,7 +46,7 @@ Minato let him take the key.
 
 ***
 
-For the next six days Naruto would remember that he'd been close enough to turn the page over.
+For the next six days Naruto would remember that he'd been close enough to turn the letter over, right there in his father's office.
 
 He'd even had his hand on the desk.
 
@@ -98,11 +98,11 @@ For a moment he thought his father was going to smile. He didn't.
 
 "I wish you'd had a little longer at it," Minato said.
 
-Naruto left the key beside the inkstone. He went out to find the five liaisons, taking the sick guard by the arm on his way past.
+Naruto left the key beside the inkstone and the pencil in the groove along the edge of the desk. He went out to find the five liaisons, taking the sick guard by the arm on his way past.
 
 ***
 
-The guard had a son at the academy. Naruto knew this because the boy had been helping with the desks and had written his name underneath every one of them.
+Halfway down the tower stairs Naruto remembered whose father he was. The man's son had been helping with the desks at the academy and had written his name underneath every one of them.
 
 "Did you look?" the man asked on the stairs.
 
@@ -120,7 +120,7 @@ Naruto got him down another step.
 
 "No."
 
-"Then you did better than me. I went across a river last week after a lady specifically told me to stay put."
+"Then you did better than me. Last week a lady asked me to stay on the steps and I sent a copy of myself out over the river to ask her if she meant it."
 
 The man stopped on the landing and put his forehead against the cool plaster.
 
@@ -130,7 +130,7 @@ Naruto stood beside him with the bucket. He wanted very badly to say she didn't 
 
 ***
 
-The first person he found was Shikaku, buying a melon. They went round together for the others. By the time they got to the music room there was a little dent in the side of the melon where Shikaku's thumb had gone in.
+Naruto found Shikaku buying a melon outside the academy. They went round together for the others. By the time they got to the music room there was a little dent in the side of the melon where Shikaku's thumb had gone in.
 
 "The Fourth wants your Kage to come straight to his office when they arrive. He's sending something on ahead under seal. He wants a runner each of you knows by sight."
 
@@ -140,7 +140,7 @@ The first person he found was Shikaku, buying a melon. They went round together 
 
 "Is that all?"
 
-Naruto could feel the point of his pencil in his thumb again, though he'd left it on the desk upstairs.
+Naruto could feel the point of his pencil in his thumb again, though he'd left it back at the tower.
 
 "No. He got a letter. He told me whose name was on it. He wouldn't let me read it. He asked me to keep quiet about it."
 
@@ -150,9 +150,15 @@ Naruto could feel the point of his pencil in his thumb again, though he'd left i
 
 The man sat back in his chair. "Well. That lasted till Saturday."
 
-"Your boss gets a copy. So do the other three. You can send word with it that I knew who signed it and I wouldn't tell you."
+"I told you who wants your Kage to come straight to the tower."
 
-"I'd rather know whether I ought to turn him back at the pass."
+"And the man who wants you to keep quiet?"
+
+"Dad. You can ask him why. I'll come with you."
+
+Naruto leaned across the desk. "Your boss gets a copy. So do the other three. Tell him I knew whose name was on it and I wouldn't tell you."
+
+"I'd rather know whether I ought to turn him round and send him back over the pass."
 
 "So would I."
 
@@ -172,7 +178,7 @@ The Cloud officer picked up a slice. There was juice running out of the corners 
 
 "Fine."
 
-"He's taking it to the rear guard. It'll cost you half a day."
+"He'll give the sealed one to the Raikage on the road down from the pass first. Then he's doubling back to the rear guard by the long road. It'll cost you half a day getting the answer."
 
 "It's your runner."
 
@@ -190,7 +196,7 @@ Shikaku gave him the bruised piece.
 
 ***
 
-At home that night his father wanted to know why the Cloud runner had taken the long road.
+At home that night his father wanted to know why the Cloud runner was taking the long road back.
 
 "Ask him," said Naruto.
 
@@ -278,7 +284,7 @@ Naruto had to get his breath back before he could say yes.
 
 ***
 
-The evening before the conference, he went upstairs to see where they were putting him.
+On Thursday evening, the night before the conference, Naruto climbed to the meeting room at the top of the Hokage's tower to see where they were putting him.
 
 The room smelled of fresh timber. A pale seam ran across the ceiling. There was a bucket in the corner and a stack of maps on the sill, weighted down with a brick. Five chairs stood round the table.
 
