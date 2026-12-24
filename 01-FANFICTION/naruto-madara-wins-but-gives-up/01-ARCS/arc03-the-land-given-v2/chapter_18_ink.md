@@ -38,7 +38,7 @@ Sasuke picked up the bundle. He already had a canvas bag on his other shoulder, 
 
 ***
 
-"There's a notice up at your mission desk," said the Raikage. He hadn't sat down yet. "It's got red ink on it."
+"There's a notice up at your mission desk," said the Raikage. They were all in the tower, and he hadn't sat down yet. "It's got red ink on it."
 
 "Yes," said Minato.
 

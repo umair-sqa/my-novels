@@ -2,7 +2,7 @@
 
 "This is it?" said the Raikage. "I've got a bigger training yard!"
 
-He had come down from the north with two of his Cloud and no banner, and he'd reached the southern road that morning, three days after the survey was done. He walked like a man going to break up a fight. Sasuke and Gaara were on either side of him, and Gaara had to take a little skip every so often to keep up.
+He had come down from the north with two of his Cloud and no banner, and he'd come into the territory by the southern road that morning, three days after the survey was done. He walked like a man going to break up a fight. Sasuke and Gaara were on either side of him, and Gaara had to take a little skip every so often to keep up.
 
 "Four hundred people. Two villages. One road, and there's a hole in it. What do you do if I send a hundred men over that hill?"
 

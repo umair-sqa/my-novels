@@ -2,7 +2,7 @@
 
 The Fire Daimyō had brought his own tea, his own cup and a small bird in a wicker cage. The lord of the Land of Rivers had brought a cold.
 
-It made eleven people, with the clerks, in a chamber that had been a squeeze for six. The seam in the roof had been fixed again. There were two new chairs. Two copies of the treaty lay side by side on the table, and each had a red cord through it.
+It made eleven people, with the clerks, in the upstairs chamber of the Hokage's tower, which had been a squeeze for six. The seam in the roof had been fixed again. There were two new chairs. Two copies of the treaty lay side by side on the table, and each had a red cord through it.
 
 Naruto thought it looked like something you'd leave on a grave.
 

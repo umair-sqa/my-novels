@@ -1,6 +1,6 @@
 # Chapter 2: The Red Bird
 
-Hinata was coming up the bank with her shoes in her hand when Naruto reached the landing.
+Hinata was coming up the bank with her shoes in her hand when Naruto reached the river landing outside Konoha.
 
 "How deep?" he asked.
 

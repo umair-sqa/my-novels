@@ -96,7 +96,7 @@ Neither of them said anything about tomorrow.
 
 ***
 
-The guards at the conference building knew him. They did not lower their spears.
+The guards at the Hokage's tower knew him. They did not lower their spears.
 
 "Nobody enters armed," the captain said. "Lord Hokage's order. It's the same for every visitor."
 

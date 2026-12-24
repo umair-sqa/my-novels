@@ -10,7 +10,7 @@
 
 "No."
 
-Naruto felt quite badly about the second one. He'd been on his way out to lunch.
+Naruto felt quite badly about the second one. He'd been on his way out of the music room to lunch.
 
 "What good would it do you," the Sand man asked, "if I gave you my word the Leaf hadn't sent those two downriver together?"
 
@@ -138,7 +138,7 @@ He'd been expecting his father to be pleased.
 
 Instead Minato said, "I think you'd be very unhappy."
 
-They were trying to get the photograph straight. Kushina was standing on the table with a hammer and Minato was holding her by the ankles. In the picture Naruto was looking out of the frame toward the drain. Sasuke was looking at Kushina. Kushina had her mouth open.
+It was evening, at home, and they were trying to get the photograph straight. Kushina was standing on the table with a hammer and Minato was holding her by the ankles. In the picture Naruto was looking out of the frame toward the drain. Sasuke was looking at Kushina. Kushina had her mouth open.
 
 "Why?"
 

@@ -6,7 +6,7 @@
 
 Nobody seemed to know what to do with this. A clerk had stopped writing, and Mei motioned to her to carry on.
 
-The five Kage were back in the room with the seam. It was three days since the stone went in. It had turned cold again, the way it will in spring once everybody has put their coats away. Ōnoki had pulled his chair almost into the brazier.
+The five Kage were back in Konoha, in the room with the seam. It was three days since the stone went in. It had turned cold again, the way it will in spring once everybody has put their coats away. Ōnoki had pulled his chair almost into the brazier.
 
 "It's a trick," said the Raikage.
 

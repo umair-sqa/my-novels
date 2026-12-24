@@ -1,6 +1,6 @@
 # Chapter 19: The Marker
 
-Fumio had put on a clean shirt to set the last stone, and he was already lying in the dirt in it.
+Fumio had put on a clean shirt to set the last border stone, and he was already lying in the dirt in it.
 
 "Up," he said. "Up. A hair. Now to me. *Stop!*"
 

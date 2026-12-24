@@ -2,7 +2,7 @@
 
 "No wood," said Madara.
 
-"They want you to come down and ask for it." Sasuke had stopped just inside the door. His arms felt too long with nothing in them. "There's three of them. They voted. It was a woman's trees."
+"They want you to come down and ask for it." Sasuke had stopped just inside the door of the watchpost. His arms felt too long with nothing in them. "There's three of them. They voted. It was a woman's trees."
 
 "I see."
 

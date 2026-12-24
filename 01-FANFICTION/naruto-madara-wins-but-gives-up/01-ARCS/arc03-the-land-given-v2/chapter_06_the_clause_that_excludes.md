@@ -1,6 +1,6 @@
 # Chapter 6: The Clause That Excludes
 
-There was a stone basin in the yard behind the building, and Sasuke had his whole head in it.
+There was a stone basin in the yard behind the Hokage's tower, and Sasuke had his whole head in it.
 
 He came up streaming. The rain had thinned to a drizzle that hardly showed. Someone had mended a crack in the basin with fresh mortar and left their thumbprint in it.
 

@@ -1,6 +1,6 @@
 # Chapter 7: The Man at the Watchpost
 
-There was smoke coming from the hole in the watchpost roof, a thin, bad, wet-wood smoke, and as Sasuke came up the last of the path he could hear somebody coughing.
+The watchpost stood on the north ridge, above the land Madara had asked for. There was smoke coming from the hole in its roof, a thin, bad, wet-wood smoke, and as Sasuke came up the last of the path he could hear somebody coughing.
 
 It stopped when his foot touched the step.
 

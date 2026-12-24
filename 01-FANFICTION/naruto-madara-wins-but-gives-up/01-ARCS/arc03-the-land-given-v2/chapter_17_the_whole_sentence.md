@@ -8,7 +8,7 @@ She had her elbows on her knees and a watering can between her feet. She was sti
 
 "She does Tuesdays," said Sakura.
 
-He had half an orange left. He stood in the gateway with it. The street was very clean and very bright, and there was nothing in it to look at but doors.
+He had half an orange left. He stood in the gateway of the old house with it. The street was very clean and very bright, and there was nothing in it to look at but doors.
 
 "I went down to the mission desk," she said. "I needed somebody to fetch bandages from the west gate. There was a girl on a ladder, putting up the notices. There was a lost cat. There was a man who wants a fence painted." She turned the watering can a little by its handle. "Then there was you."
 

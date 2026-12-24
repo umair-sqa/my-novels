@@ -8,7 +8,7 @@ Naruto had been out since dawn helping the carpenter load the last of the little
 
 "Shut the door."
 
-His father was standing behind his desk. The window was closed. A single sheet of paper lay on the blotter with the writing face down.
+His father was standing behind his desk in the Hokage's office. The window was closed. A single sheet of paper lay on the blotter with the writing face down.
 
 "Where are the others?" Minato asked.
 

@@ -8,13 +8,13 @@ The Fire Daimyō was feeding his birds, and he did not turn round.
 
 "I was. And now you come to take away a piece of my country."
 
-It was a long, bright room that smelled of seed and droppings. The lord of the Land of Rivers sat at the far end of it on a stool. He'd ridden three days to be here, and he was thin, sour and yellow with the journey. No one had offered him a cushion. The two rulers had each explained to Minato, privately, that they wouldn't share a table with the other.
+It was a long, bright room in the Daimyō's palace, and it smelled of seed and droppings. The lord of the Land of Rivers sat at the far end of it on a stool. He'd ridden three days to be here, and he was thin, sour and yellow with the journey. No one had offered him a cushion. The two rulers had each explained to Minato, privately, that they wouldn't share a table with the other.
 
 So he had put the records on the floor. He knelt beside them, and after a while they had both had to come over.
 
 "I haven't come to take it," Minato said. "I've come to ask what you'd want in the paper, if there has to be one."
 
-"If!" said the lord of Rivers. "He left the thing on my *pillow*. I woke up and it was next to my face."
+"If!" said the lord of Rivers. "I'd had mine before your rider ever got to me. He left the thing on my *pillow*. I woke up and it was next to my face."
 
 "Mine was in the seed box," the Fire Daimyō said. He dusted off his fingers. His face was powdered, as it always was, but there was a crease in the powder where he hadn't slept. "Do you know, I had the most lovely dream. I was a boy, and I had a kite. I've been to look for that kite. It turns out I never owned one."
 
