@@ -78,7 +78,7 @@ His right eye was still dark. Sakura had told the Council a month; the blood had
 
 "I pull them up," he said.
 
-Kurotsuchi took her boots off the chair rung.
+Kurotsuchi sat up.
 
 "Chibaku Tensei," said Sasuke. "The great star. The old jutsu. Nagato used it once to cage a boy who's sitting at this table."
 
@@ -112,7 +112,7 @@ The Raikage stared at him across the snow light. At last he sat back, and his ch
 
 Toki's hand was hot.
 
-It was hotter than it had been in the cold room in Cloud, the night the young man with the broken horn had laughed on the pillow and touched his palm. It was hotter than the frosted window. It lay in his pocket against the lining of his coat like a coal. Its heat climbed his wrist into the bone.
+It was hotter than it had been in the prisoner's cellar, the night the young man with the broken horn had laughed on the pillow and touched his palm. It was hotter than the frosted window. It lay in his pocket against the lining of his coat like a coal. Its heat climbed his wrist into the bone.
 
 It had started the moment Shikamaru said *up there* and had not stopped since.
 
@@ -123,8 +123,6 @@ His left hand was slow. The letters leaned.
 Across the table, Kakashi was watching him.
 
 Toki knew that look. Kakashi had given it to him in the ninth bay before the Thunderhead road, in June, a short flat glance at his pocket and then away. He had given it again in the corridor outside the infirmary in November. It was a look that came and went before you could answer it and left nothing behind but the fact that it had been there.
-
-Toki set down his pen. He took his left hand off the table and laid it in his lap, over the pocket.
 
 Kakashi looked away.
 
@@ -149,6 +147,28 @@ At the end of it Shikamaru put his two piles of paper together and said, "The fi
 Toki wrote it down.
 
 Outside, the snow had thickened again. The Council went out into it one by one, collars up, the Kage first with their clerks, then the rest. Naruto went last but one, with Sasuke at his shoulder, and at the door Naruto said something too low to hear and Sasuke shoved him into a drift. Toki watched them go down the hill throwing snow at each other like boys.
+
+"What's wrong with your hand?"
+
+It was Okabe. He had taken the bench inside the door and was winding a scarf round his neck, and he hadn't looked up.
+
+"Burned it," said Toki. "On a pot."
+
+"When?"
+
+"Last week."
+
+"You've written left-handed since June. I read your copies. The sevens fall over."
+
+"It was a bad pot." Toki grinned at him. It was a good grin, and it had never failed him yet. "I'll have Sakura look at it."
+
+Okabe tucked in the end of the scarf. Then he raised his eyes, and they were mild and gray and not at all sleepy, and he waited. Toki had seen him do it to thieves. He counted the breaths. Nine. Ten. It would have been so easy.
+
+"I write down what people tell me," said Okabe. "So. A pot."
+
+"A pot," said Toki.
+
+The old man got up, and patted his arm, the right one, just above the pocket, and went out into the snow.
 
 ---
 

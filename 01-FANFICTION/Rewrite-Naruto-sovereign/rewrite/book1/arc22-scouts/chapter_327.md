@@ -56,7 +56,11 @@ Ishiki held his own brown hands up, open. "Anything you make out of chakra and s
 
 Naruto uncrossed his arms. "He'll what?"
 
-"Our kind can turn one of our own into a fruit. A small one. A last meal." Ishiki's voice was as mild as ever. "Kinshiki brought himself along for that. Every servant who travels with one of the young ones knows it. If the fight goes badly, the servant becomes the fruit, and the master eats, and gets stronger."
+"Our kind can turn one of our own into a fruit. A small one. A last meal." Ishiki's voice was as mild as ever. "Kinshiki brought himself along for that. Every servant who travels with one of the young ones knows it." He looked at Suzu. "You saw two? Sometimes there is a cousin along, to carry things and be laughed at."
+
+"Two," said Suzu.
+
+"Then two." But he was a moment going on. "If the fight goes badly, the servant becomes the fruit, and the master eats, and gets stronger."
 
 Somebody in the third row made a sound.
 
@@ -138,11 +142,13 @@ He held a sheet of paper and never once glanced down at it.
 
 "When?" said Gaara.
 
-"Soon. Days. He went from Greenreach to Saltglass in one." Shikamaru turned. "Children off the land to Konoha, tonight. Sick and old the same. The hospital stays. Okabe's clerks stay. Everyone else who isn't fighting goes."
+"Soon. Days. He went from Greenreach to Saltglass in one. Naruto and Sasuke sat up all night at the wrong one. I'm done guessing." Shikamaru turned. "Children off the land to Konoha, tonight. Sick and old the same. The hospital stays. Okabe's clerks stay. Everyone else who isn't fighting goes."
 
 Nobody argued.
 
-"First line," said Shikamaru. "Darui, Temari, Chōjūrō, Gaara's sand, Minato. Gai and Lee. Every jutsu we've got goes at him once. Once. We want to see what he takes and what he doesn't, and how fast, and from how far, and what comes back out. Minato's kunai. Gai's feet. Suzu, if Mei allows it." He turned to the back wall. "Naruto and Sasuke wait."
+"First line," said Shikamaru. "Darui, Temari, Chōjūrō, Gaara's sand, Minato. Gai and Lee. Every jutsu we've got goes at him once. Once, and all in the same breath. We know he drinks. I want to know if he fills. A harbor full of water dragons didn't do it. Two hundred and forty at once might, and if it doesn't, I want to see how long he's busy swallowing."
+
+Somebody at the back began to ask what came after. "After that, nobody stands in front of his hands," said Shikamaru. "Minato's kunai. Gai's feet. Suzu, if Mei allows it." He turned to the back wall. "Naruto and Sasuke wait."
 
 "No," said Sasuke.
 

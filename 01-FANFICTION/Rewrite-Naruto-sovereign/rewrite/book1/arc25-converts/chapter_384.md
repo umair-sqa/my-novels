@@ -34,7 +34,9 @@ Then *Ryōji, house fourteen, sixteen years. East bay. 1 March.*
 
 On the first of March it had been Natsu who wrote that line, with Okabe standing behind him. His hand had shaken and he'd had to blot it. He copied it now without shaking at all, and that was worse, somehow, and he sat back and stared at the dark window a while before he went on.
 
-*Hatsu, house fourteen, age not known. The white tree. 16 March.*
+*Hatsu, house fourteen, age not known. The white tree. 16 March.* Beside it, very small, in Kirie's hand, was one more word. *Kotone.*
+
+It had no column. Natsu had asked her what it was. "Something she kept for me," Kirie had said, and gone out to her boat.
 
 Under it, three more names from the crater week, three of the oldest converts, with the same place and different dates.
 
@@ -46,13 +48,13 @@ There was no line for the fisherman. Natsu had asked, on the seventeenth, where 
 
 The new column came after the deaths.
 
-It had a ruled line down the page that hadn't been there in January, and at the top of it, in Kirie's hand, two words. *Moon post.* Under them were a hundred and six names, house by house, and beside each name the date they'd gone up through the gate. The last party had gone on the twenty-second.
+It had a ruled line down the page that hadn't been there in January, and at the top of it, in Kirie's hand, two words. *Moon post.* Under them were ninety-seven names, house by house, and beside each name the date they'd gone up through the gate. The last party had gone on the twenty-second.
 
 Natsu copied every one.
 
-Ichirō the cooper. The wash-house sisters from thirty. A boy of fifteen who had been in Natsu's letters class at the kitchen bench, two winters back, and who had written his own name better than anyone. Gonzō. Mitsu. And under Mitsu, in the same house, *Ume, nine years*, and next to it, very small, in Okabe's hand: *with Mitsu, by her asking.*
+Ichirō the cooper. The wash-house sisters from thirty. A boy of fifteen who had been in Natsu's letters class at the kitchen bench, two winters back, and who had written his own name better than anyone. Gonzō. Mitsu. And under Mitsu, in the same house, *Ume, nine years*, and next to it, very small, in Okabe's hand: *with Mitsu, by her asking. Mother too, by her own.*
 
-Below the hundred and six there was one more name that had a line to itself.
+Below the ninety-seven there was one more name that had a line to itself.
 
 *Kanta, house fourteen, eighteen years. Asked for station crew, 9 April. To be answered at the May bench.*
 

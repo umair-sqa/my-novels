@@ -16,7 +16,7 @@ Under that, in smaller writing: *What else stays on?*
 
 "Seven things," said Akane.
 
-"Two of them are people nobody else can copy." He tapped the last two lines. "Naruto has a fox. Sasuke has those eyes. That leaves fists and blades, which everyone has and which he walked through on the plain, and one girl from Mist, and one man from Cloud who can't tell me how he does it."
+"Two of them are people nobody else can copy." He tapped the last two lines. "Naruto has a fox. Sasuke has those eyes. That leaves fists and blades, which everyone has and which he walked through on the plain, and Suzu, and one man from Cloud who can't tell me how he does it."
 
 Akane read it again. Below them a White lost the line, a big farm girl from Greenreach, and her corporal said her name in a flat voice and she went back to the start of the chalk without a word.
 
@@ -40,7 +40,7 @@ The answer came off the Mist ring at half past eleven, with a satchel over her s
 
 Suzu walked across the yard between the lines of Whites, and the Whites turned their heads to watch her go by, because word had come through the gates of what she had done on the quay. Her face was thinner than it had been at Council. Her forearms were bare and white, and the white was frost.
 
-It sat on her skin in a fine crust from the wrist to the elbow, glittering where the sun hit it. It hadn't melted in the walk from the ring. It hadn't melted in the month since Saltglass.
+It sat on her skin in a fine crust from the wrist to the elbow, glittering where the sun hit it. It hadn't melted in the walk from the ring. It had come up in her sleep the week after the Council, she said later, and it hadn't melted since.
 
 Akane came down off the fence to meet her.
 
@@ -64,7 +64,9 @@ Sasuke had come down too, with Kakashi behind him. He read Mei's letter standing
 
 Akane took her to the corner of the yard by the water trough, where the ground was flat and nobody was walking chalk.
 
-"What rank are you?" she asked.
+She had taught this girl to stand, in this same corner, the year they were eleven and nobody owned a coat that fit. Mist had had her since. It showed in her shoulders.
+
+"What rank did they give you?" she asked.
 
 "Purple. Mist made me sit the Black test last winter." Suzu made a face. "I failed it. I couldn't hold the skin past my wrists."
 
@@ -96,7 +98,7 @@ Kakashi made a small noise from the fence.
 
 "The shapes," said Akane. "The element shapes. Every White on this land learns them for Founding Day. Fire, wind, lightning, earth, water. Five shapes, slow, in the skin, with the breathing. We do them on the meadow in front of the whole town with drums."
 
-"We do them in Mist too," said Suzu. "For children."
+"I remember what they are," said Suzu. "They're for children."
 
 "Do water."
 
@@ -118,7 +120,7 @@ Then it went.
 
 It went all at once. The ice slid off her in a white slush and fell into the dust round her feet. The skin of chakra went after it. Suzu dropped to one knee and stayed there, breathing hard, her hands flat on the ground and steam rising off her back.
 
-The frost on her forearms was gone too. For the first time since Saltglass, her arms were bare.
+The frost on her forearms was gone too. It was three weeks since anyone had seen her arms bare.
 
 ---
 
@@ -162,7 +164,7 @@ Naruto had been on the fence post at the north corner since the Whites came out,
 
 He hopped down and walked over with the paper twist still in his hand and stood looking down at Suzu with his head on one side.
 
-His right hand was in his pocket. It had been in his pocket a lot since the plain. Akane had seen the fingers once, at the ward: gray to the second knuckle, smooth as river stone.
+His left hand was in his pocket. It had been in his pocket a lot since the plain. Akane had seen the fingers once, at the ward: gray to the second knuckle, smooth as river stone.
 
 "Hey," he said. "That was good."
 
@@ -192,7 +194,7 @@ Suzu stared at him.
 
 "The festival dances," said Akane slowly.
 
-"They're not for the festival." Naruto stood up and brushed the dust off the seat of his trousers with his left hand. He offered the plums round. Kakashi took one. "Sasuke built them. I always thought they were too pretty for him."
+"They're not for the festival." Naruto stood up and brushed the dust off the seat of his trousers with his right hand. He offered the plums round. Kakashi took one. "Sasuke built them. I always thought they were too pretty for him."
 
 Sasuke kept quiet. His eyes were on the yard, at forty Whites walking the chalk in their slow lines, and his face had gone still, as it went when he was counting something very large.
 

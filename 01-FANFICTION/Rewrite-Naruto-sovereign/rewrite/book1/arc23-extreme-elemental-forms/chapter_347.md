@@ -16,7 +16,7 @@ He blotted it, and read it over, and went on.
 
 *Hatake Kakashi, of the Leaf and the land. Lightning. Live Wire: lightning held in the skin, joined with the Flying Thunder God. The drill yard, 28 May. Heart misses beats, one in nine. After Thunderhead, one in six. Kept from forms one month.*
 
-*Uchiha Sasuke, of the land. Lightning, from the sky. Storm Crown: a whole storm gathered and commanded, its own lightning called down at his word. Thunderhead, 15 June. Unable to stand for three days. Blood from the nose.*
+*Uchiha Sasuke, of the land. Lightning, from the sky. Storm Crown: a whole storm gathered and commanded, its own lightning called down at his word. Thunderhead, 15 June. Unable to stand for two weeks. Blood from the nose.*
 
 *Akane, of the land's guard. Fire. Ember Coat: fire worn as close as cloth. The Ashen Plain, 6 August. Mouth and throat burned inside. Could not speak for eight days.*
 
@@ -79,6 +79,18 @@ Shikamaru looked down the table. Naruto shrugged with one shoulder. Chōjūrō n
 "They'll find one."
 
 Okabe wrote it down, and Natsu, beside him, underlined it twice because Kurotsuchi was watching. *Ironfall: to be walked for a sage ground. Stone's school if found.* He wrote it in the minutes, in the ordinary book, and not in the gray one.
+
+---
+
+The slate from Greenreach came on the twentieth, and Okabe read it twice.
+
+It was Hibiki's monthly copy, in her small neat hand. Births, none. Sacks, four hundred and ten. At the bottom, where a clerk puts what won't go in a column, she had filled the whole edge.
+
+*The calf has stopped standing at the moon stones. I went to find out why. It is lying on the mound at the ford. The mound is taller than we made it. There are eleven shoots on it now, and the stone Kenzō set has been lifted up from under. I put my ear to the ground. Something is asleep down there, and it snores.*
+
+Under that, smaller: *Which column?*
+
+Okabe thought about it through a whole cup of tea. Then he wrote back, *Births. Pending.*
 
 ---
 

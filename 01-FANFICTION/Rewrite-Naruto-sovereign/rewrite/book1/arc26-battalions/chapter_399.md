@@ -54,7 +54,7 @@ For a moment the only sound in the room was Chōjūrō's clerk, whose brush had 
 
 It was Naruto who moved.
 
-He had been sitting at the far end with his gloved hand on the table, very still, the gray of his arm hidden under the sleeve. Since the spring the gray had stopped at the shoulder. Karin's seal held it there. He got up slowly, as he did everything now, and came round the table, and stood at Sasuke's side at the window.
+He had been sitting at the far end with his gloved hand on the table, very still, the gray of his arm hidden under the sleeve. Since the winter before last the gray had stopped at the collarbone. Karin's seal held it there. He got up slowly, as he did everything now, and came round the table, and stood at Sasuke's side at the window.
 
 "He means it," Naruto said. He said it kindly. That was the worst of it, for Hayashi. "I'd vote, though. It's nicer when you vote."
 

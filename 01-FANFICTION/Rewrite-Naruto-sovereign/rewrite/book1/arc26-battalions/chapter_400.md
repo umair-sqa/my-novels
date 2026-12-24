@@ -12,7 +12,9 @@ Then the ring's light flickered, and a flat board of slate the size of a book sl
 
 Living. Sick. Born. Dead.
 
-Twenty-six outposts. Twenty-six bells, every morning, from the first bay at the north end of the hall to the twenty-sixth at the south, where the Frost's ice world kept its ring in a pit of straw.
+Twenty-six outposts. Twenty-six bells, every morning, from the first bay at the north end of the hall to the last at the south, where the Frost's ice world kept its ring in a pit of straw.
+
+The outposts were numbered in the order they were won, and the bays by what would fit through them. So Nineteen rang in the ninth bay, the wide one, for the timber wagons, and new clerks cried over it.
 
 Natsu sat at Okabe's trestle by the first bay and wrote them down.
 
@@ -118,7 +120,9 @@ Natsu sat alone at the trestle in the empty hall, the two books side by side und
 
 The rings stood quiet in their bays, twenty-six of them, each with its faint blue film, each a door onto a morning somewhere else. Through the first ring he could see a corner of Saltglass, a strip of white shore with the tide out. Through the ninth, dark forest. He'd stopped finding it strange a long time ago. He found it strange tonight.
 
-He turned to the back of the gray book and read Kanta's lines again, all of them, from December. Then he turned to the front of the register, to the very first page, and found the line Okabe had written there in a tent, eighteen years ago. A birth. No name given. Okabe had told him once that it was the first birth he'd ever put in a book.
+He turned to the back of the gray book and read Kanta's lines again, all of them, from December. Then he turned to the front of the register, to the very first page, and found the line Okabe had written there in a tent, eighteen years ago.
+
+A birth, and a name added a year later in a different ink. Okabe had told him once that it was the first birth he'd ever put in a book.
 
 He read that too.
 

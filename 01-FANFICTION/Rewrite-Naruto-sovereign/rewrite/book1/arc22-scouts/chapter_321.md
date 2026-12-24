@@ -44,7 +44,7 @@ Sasuke set the jar back on the shelf. "Show me."
 
 They went out past the river houses, the three of them, with one lamp.
 
-The barley Naruto had planted in the sage soil stood knee high now along the library wall, and its heads had gone pale and heavy. Nothing else had color. Past the last of the houses the rows began, and the lamp carried a small yellow room of light that moved along with them through the gray.
+The barley Naruto had planted in the sage soil stood knee high now in the square, and its heads had gone pale and heavy. Nothing else had color. Past the last of the houses the rows began, and the lamp carried a small yellow room of light that moved along with them through the gray.
 
 Sasuke let his left eye open.
 

@@ -10,7 +10,7 @@ With the road shut, the plain had stopped being a place he could leave. The cold
 
 The Susanoo was the second thing.
 
-He held it close. Ribs first, purple and tight along his own ribs, then the plates over his shoulders, then the helm, which he wore as seldom as he could, because it narrowed what the right eye could see. Madara had taught him to wear it this way through the summer, in a dry gully on the dead world, with a stick across the knuckles every time it swelled.
+He held it close. Ribs first, purple and tight along his own ribs, then the plates over his shoulders, then the helm, which he wore as seldom as he could, because it narrowed what the right eye could see. Madara had taught him to wear it this way in Okabe's yard, in the snow, with a stick across the knuckles every time it swelled.
 
 *A giant is a door,* the old man had said. *Everything you are goes out through it and the world walks in. Wear it smaller. Keep the door shut.*
 
@@ -30,11 +30,11 @@ A mask came down over the top half of his face, a fox's brow, two narrow eyes in
 
 The gray hand stayed gray. The armor went up to the wrist and stopped there. The hand stayed outside it, bare and dull.
 
-"Huh," said Naruto. His voice came out doubled, his and a deeper one under it. "This is new."
+"Huh," said Naruto. His voice came out doubled, his and a deeper one under it. "The marks are new."
 
-"You've never done this?"
+"You wore it in the meadow."
 
-"We talked about it." He flexed the gold fingers on his good hand. "He says I'm doing it wrong."
+"Without the sage. We talked about it." He flexed the gold fingers on his good hand. "He says I'm doing it wrong."
 
 "Are you?"
 
@@ -104,7 +104,7 @@ The Susanoo was starting to hurt.
 
 It always hurt. Madara had told him it would, and it did: a pressure behind the eyes first, then in the temples, then a long ache down the back of the neck into the shoulders, where the plates pressed on bone that was his.
 
-In the gully on the dead world he had held it for a minute and a little more, and then lain in the dust for an hour.
+In Okabe's yard he had held it for a minute and a little more, and then lain by the woodpile for an hour.
 
 The Hollow's mouth came round at him.
 
@@ -168,7 +168,7 @@ Sasuke went in.
 
 The right eye opened its stone room.
 
-He had used Kamui to pass through blows, to step aside from a falling wall, once to carry eleven people out of a burning ship. He had never gone into a mouth with it.
+He had used Kamui to pass through blows, to step aside from a falling wall, and once, for ten days, to carry forty-one thousand sleepers home. He had never gone into a mouth with it.
 
 The pull caught him the moment he crossed the lip and he let it, let it take him down and in, and at the last instant, as the black closed round him, he turned the right eye and was half in the stone room and half out, there and not there, a ghost passing through a throat.
 
@@ -209,5 +209,3 @@ Sasuke considered the stars. His left eye went to the far edge of the plain, out
 "Yes," he said.
 
 Naruto laughed. It started small and got bigger, a cracked, breathless, ridiculous laugh that went up into the empty sky and didn't come back. He lifted his arm off the ice and held his hand up over his face, the gray one, black against the stars.
-
-Naruto laughed at the sky with his gray hand held up.

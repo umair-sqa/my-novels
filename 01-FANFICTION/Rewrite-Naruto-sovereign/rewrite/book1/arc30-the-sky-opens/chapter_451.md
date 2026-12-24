@@ -180,7 +180,7 @@ Two Purples were already there, both of them heaving on the door. It was the old
 
 Hibiki knew why the earth was there.
 
-For six years, every night, the Old Bull had come down out of the forest and lain across this door. Nobody knew why. It just did. Its great weight had pressed the ground flat and hard in front of cellar eight, and the door had always swung clean.
+For six years, all but the season he spent in the ground, the Old Bull had come down out of the forest every night and lain across this door. Nobody knew why. It just did. Its great weight had pressed the ground flat and hard in front of cellar eight, and the door had always swung clean.
 
 Last night the Old Bull had not come.
 

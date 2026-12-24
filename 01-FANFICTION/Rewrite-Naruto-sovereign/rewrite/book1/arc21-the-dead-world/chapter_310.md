@@ -6,7 +6,7 @@ The monk came to the Gate Hall barefoot over the frost. He wore his beads on his
 
 Kakashi watched him come from the doorway. Small and stooped, in his patched gray robe, the bare feet red with cold and the toes curled against the ground. He walked carefully round the frozen puddles in the yard, as an old priest walks.
 
-He had walked so at every Council sitting for six months. Kakashi had watched him for all six, and had still not seen him once do anything a gentle old priest wouldn't do.
+He had walked so at every Council sitting for seventeen months. Kakashi had watched him for all of them, and had still not seen him once do anything a gentle old priest wouldn't do.
 
 That was the part that kept Kakashi watching.
 
@@ -180,7 +180,7 @@ Naruto took a step forward. Kakashi put a hand on his arm without looking at him
 
 The monk took his hand off the bark. He turned round to face them, and Kakashi saw his face clearly in the flat gray light.
 
-It was the face Kakashi had watched for six months. The gentle old priest's face, the brown eyes, the lines of a long kind life lived somewhere far from all of this. And behind it, for the first time, something else. Something that sat behind the eyes very still and very old and looked out through them at the five of them standing in the dust.
+It was the face Kakashi had watched since the first Council. The gentle old priest's face, the brown eyes, the lines of a long kind life lived somewhere far from all of this. And behind it, for the first time, something else. Something that sat behind the eyes very still and very old and looked out through them at the five of them standing in the dust.
 
 "Before you had villages," said Ishiki. "Before you had names. Before the woman on your moon had ever seen your world." He folded his hands again. "We came here together. Ten of us. When the tree was ripe."
 

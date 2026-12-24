@@ -30,7 +30,7 @@ He'd felt it three weeks ago. He'd thought he'd got used to the idea. He hadn't.
 
 *Hold it harder.*
 
-He walked out with Tane through the empty town to the square at its middle, where the long table stood under its slate roof with the bowls still on it. The paving here was smooth and close-fitted, laid by people who had known what they were doing. The monk had said the town drank less because it was paved. Naruto had decided that meant something.
+He walked out with Tane through the empty town to the square at its middle, where the long stone table stood under its slate roof with the bowls cut into it. The paving here was smooth and close-fitted, laid by people who had known what they were doing. The monk had said the town drank less because it was paved. Naruto had decided that meant something.
 
 Kirie came out of the library to watch, with ink on her fingers and her book under her arm. Two of the Purples from the watch drifted over from the door. The monk was already there, sitting on the edge of the table with his bare feet dangling, as though he had known where they would come.
 
@@ -86,7 +86,7 @@ He turned and looked at the paved square behind him, the smooth close-fitted sto
 
 So he did it the other way.
 
-He picked the flattest part of the paving, near the middle of the square, and swept it clean of dust with his sleeve. Then he opened the first sack and tipped it out, and spread the dark sage soil over the stone with his hands, a little over a hand deep, in a square two paces across.
+He picked the flattest part of the paving, near the middle of the square, and swept it with his sleeve, though there was nothing on it. Then he opened the first sack and tipped it out, and spread the dark sage soil over the stone with his hands, a little over a hand deep, in a square two paces across.
 
 Then the second sack. Then the third. He built it up and out, four paces, five, until the six sacks were empty and there was a low dark bed of living earth on the gray stone of a dead town, steaming faintly in the cold air.
 

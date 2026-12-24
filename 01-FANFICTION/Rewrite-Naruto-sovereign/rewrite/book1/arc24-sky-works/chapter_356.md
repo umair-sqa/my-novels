@@ -16,7 +16,7 @@ Hayashi brought it up at a quarter past nine.
 
 Hayashi was the Fire Daimyō's man. He was small and round and very well dressed, in a gray silk coat with the Daimyō's crest picked out in thread on the breast, and he had come up from the capital three days ago with two clerks and a lacquered box of papers and an expression of permanent mild surprise. He had sat through Okabe's report and Masu's report.
 
-He had sat through the report on the cellar at Greenreach, too, where Temari described three days in the dark with a tree in a voice so flat that half the table missed the part where she nearly died. Shikamaru had not missed it. He had kept his eyes on his papers through the whole of it and his pen had gone through the paper twice.
+He had sat through the report on the cellar at Tōgeshita, too, where Temari described three days in the dark with a tree in a voice so flat that half the table missed the part where she nearly died. Shikamaru had not missed it. He had kept his eyes on his papers through the whole of it and his pen had gone through the paper twice.
 
 Then he had folded his small soft hands on the table and said:
 
@@ -130,7 +130,7 @@ Hayashi sat with his little brush in the air and his lacquered box open in front
 
 At four the table broke for a quarter of an hour so the clerks could copy what had been agreed. Shikamaru went out onto the covered steps at the back of the hall to breathe air that nobody had argued in.
 
-Sasuke was already there. He stood with his shoulder against a pillar, watching the rain come down on the Greenreach road below, with his arms folded.
+Sasuke was already there. He stood with his shoulder against a pillar, watching the rain come down on the Tōgeshita road below, with his arms folded.
 
 Shikamaru took the next pillar. For a while the rain did all the talking.
 

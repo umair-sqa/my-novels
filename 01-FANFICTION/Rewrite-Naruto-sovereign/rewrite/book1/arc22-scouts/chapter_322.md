@@ -124,7 +124,7 @@ What Shikamaru needed took eleven days.
 
 He needed to know where they would come. He couldn't know that, so he needed to know quickly when they had, anywhere. The land had four gates of its own now and eleven licensed ones: Greenreach, Saltglass, Ironfall, Amane's green world, the cold world with Hisame's ice stores, five smaller holdings in four nations, and the ring in the eighth bay that went to the dead world.
 
-He spent two days with Shun at the drill yard. Shun was a big quiet man from the land's first year who felt chakra as plainly as other people heard a noise in the next room, and he had trained eight more to do it, three of them Whites from Greenreach.
+He spent two days with Shun at the drill yard. Shun was a thin quiet young man, one of the nine from the lab, who felt chakra as plainly as other people heard a noise in the next room, and he had trained eight more to do it, three of them Whites from Greenreach.
 
 "One at every outpost," Shikamaru said. "Two at Greenreach. They don't fight. They sit on the highest thing there is and they feel outward, all day, in shifts."
 
@@ -156,7 +156,7 @@ He was Cloud's envoy on the land and had been for years, a lean grinning man wit
 
 He timed him on the twenty-sixth, from the eighth bay to the drill yard and back, the length of the Gate Hall floor and down the hill and up again. Shun stood at the bottom of the hill with his eyes shut.
 
-When Toki came back through the door, barely breathing hard, Shun walked up the hill after him slowly with a frown on his wide face.
+When Toki came back through the door, barely breathing hard, Shun walked up the hill after him slowly with a frown on his thin face.
 
 "That wasn't a jutsu," Shun said. "There wasn't anything going out of him. It was all inside."
 
@@ -188,7 +188,7 @@ Kurotsuchi turned. "That isn't yours to say alone."
 
 "It's only mine." He said it quietly. "Every gate on that board is open because I keyed it, and it closes when I close it, and I'm not closing them.
 
-"Closing them tells whoever is up that road that one look through a window is enough to send us all down into the cellar. And it leaves three hundred families at Greenreach on the far side of a door with no way home." He turned his head. "They don't need our gates, Kurotsuchi. Nobody came down that road through a gate."
+"Closing them tells whoever is up that road that one look through a window is enough to send us all down into the cellar. And it leaves three hundred and forty people at Greenreach on the far side of a door with no way home." He turned his head. "They don't need our gates, Kurotsuchi. Nobody came down that road through a gate."
 
 Kurotsuchi held his eyes for a long breath. Then she sat down.
 

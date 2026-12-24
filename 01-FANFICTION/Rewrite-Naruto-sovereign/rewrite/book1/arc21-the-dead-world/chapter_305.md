@@ -24,7 +24,7 @@ Kirie had a hand on Sasuke's sleeve. Her good hand. The other was inside her coa
 
 ---
 
-Sasuke had made a hundred rings since the spring. He had opened the land onto Greenreach and the bull's plain, onto Saltglass and the cold sea and the mountain the miners called Ironfall. Every one of them was a door. You stepped through, and the far side was there, a single step away.
+Sasuke had made more than a dozen rings since the summer before. He had opened the land onto Greenreach and the bull's plain, onto Saltglass and the cold sea and the mountain the miners called Ironfall. Every one of them was a door. You stepped through, and the far side was there, a single step away.
 
 This was something else. This was a corridor, and it had length.
 

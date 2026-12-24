@@ -80,7 +80,7 @@ The first page was in Okabe's own brushwork. The first entry, from the first win
 
 Okabe put one finger on the name.
 
-"I was a magistrate forty years," he said. "In Iron. I wrote men down when they broke the law, and when they paid their fines, and when they went to the levy, and when they hanged." He coughed weakly. "Forty years of writing down the worst day of a man's life. That was the job."
+"I've sat on a bench forty years," he said. "Twenty-six of them in Iron. I wrote men down when they broke the law, and when they paid their fines, and when they went to the levy, and when they hanged." He coughed weakly. "Twenty-six years of writing down the worst day of a man's life. That was the job."
 
 His finger moved down the page. Births. A death. A marriage, signed with two thumbprints, because neither of them could write yet.
 
@@ -172,6 +172,4 @@ The register room was quiet. The great book lay closed down the table, where he 
 
 He sat a long time without moving. Down in the square a cart went by, and somebody called a name, and the gate bell rang the hour. Six. The register would want its evening count. The Sand bundle hadn't been opened. The Mist clerk's letter was still on the windowsill, waiting for the courier.
 
-Natsu untied the black cord.
-
-Natsu opened the gray book.
+Natsu untied the black cord and opened it.

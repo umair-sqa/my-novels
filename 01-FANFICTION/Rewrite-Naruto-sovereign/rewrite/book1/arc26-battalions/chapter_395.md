@@ -80,7 +80,7 @@ The grandson was already on the rim. Shun had him by the collar and was holding 
 
 Somewhere above, Temari was shouting names off a list, and people were shouting back, and every time someone answered she struck a line through with her thumb and shouted the next.
 
-"Three hundred and ninety-six!" she called down. "Ninety-seven!"
+"Three hundred and ninety-seven!" she called down. "Ninety-eight!"
 
 Akane handed the old man up to Kaito and turned round, wiping the sweat out of her eyes with the back of her wrist, and counted heads on the ledges below her by habit.
 

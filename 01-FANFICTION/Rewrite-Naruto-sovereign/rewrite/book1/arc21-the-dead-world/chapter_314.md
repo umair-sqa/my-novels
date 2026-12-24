@@ -28,7 +28,7 @@ Chōjūrō had imagined the cold. He'd imagined the gray, from Kirie's pages. He
 
 Mist was never quiet. There was always water somewhere, the harbor or the rain or the drip off the eaves, and gulls, and the shipyards hammering. Here his own boots on the paving sounded loud enough to wake somebody, and there was nobody to wake.
 
-They walked out through the empty town in a loose column. Past houses with their doors open. Past a well with a stone lid on it. Past a long table under a roof of slates, with bowls still set out along it and a fine gray dust lying in each bowl.
+They walked out through the empty town in a loose column. Past houses with their doors open. Past a well with a stone lid on it. Past a long stone table under a roof of slates, with a row of bowls cut into the top of it, one at each place, worn smooth inside.
 
 Kurotsuchi stopped by that table. She kept her hands off it. She stood with her hands in her coat pockets and her eyes going down the row of bowls, one at a time, and then she walked on without saying anything, a little faster than before.
 
@@ -84,7 +84,7 @@ The monk had come up quietly behind the Raikage. He stood barefoot in the dust w
 
 "Then why do they look like children?"
 
-"Because that's the shape that grows fastest." The monk tipped his head. "We tried others. Long ago. That one grows fastest."
+"The first rows, by the stump, are as big as you. These are the last ones we sowed. We were in a hurry." The monk tipped his head. "We tried others. Long ago. That one grows fastest."
 
 Chōjūrō stood up. His knees had gone stiff from the cold ground, and his head was ringing a little from the drain. He didn't answer the monk. He walked back toward the town by himself, and Mifune, after a moment, came after him.
 

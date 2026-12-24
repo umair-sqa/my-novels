@@ -1,6 +1,6 @@
 # Chapter 355: Breathing Room
 
-*28 April to 1 May, year fifteen. The old cold store under the north lane at Greenreach, sealed, for three days and three nights.*
+*28 April to 1 May, year fifteen. The old cold store under the north lane at Tōgeshita, sealed, for three days and three nights.*
 
 Temari had flown over a dozen worlds by now and fought on four, and she had never in her life counted so many bricks in one ceiling.
 
@@ -22,7 +22,7 @@ Yamato raised a hand, fingers spread, and pushed it slowly through the air in fr
 
 ---
 
-The cold store was forty feet long and twelve wide, dug into the clay under the north lane and lined with fieldstone, with a barrel roof of brick. Masu's boys had built it nine years ago for the Greenreach apples.
+The cold store was forty feet long and twelve wide, dug into the clay under the north lane and lined with fieldstone, with a barrel roof of brick. Masu's boys had built it nine years ago for the village's apples.
 
 It still smelled of them, faintly, under everything else.
 
@@ -30,7 +30,7 @@ Yesterday morning the five of them had climbed down the ladder into it, and Masu
 
 Then a soft thud, and another, as two of Masu's boys laid a door of seal steel over the hatch and Masu poured her own iron round its edge.
 
-"Three days," Shikamaru had said in the Council room, two weeks ago, with his feet on the table. "Five people, one room, no air from outside. If you can do three days in a cellar at Greenreach, we'll talk about a week in the sky."
+"Three days," Shikamaru had said in the Council room, two weeks ago, with his feet on the table. "Five people, one room, no air from outside. If you can do three days in a cellar at Tōgeshita, we'll talk about a week in the sky."
 
 "And if we can't?" Temari had said.
 

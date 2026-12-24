@@ -34,7 +34,7 @@ Sasuke stopped counting and went.
 
 ---
 
-He had learned it in the yard behind Okabe's house, all last winter, in the snow.
+He had found it on the root ground the autumn before, and lost it again the first time he tried it on ordinary dirt. So he had learned it over, in the yard behind Okabe's house, all last winter, in the snow.
 
 Madara had sat on the woodpile, the stick laid over his lap, his two ringed eyes half closed, and said *again*.
 
@@ -168,7 +168,7 @@ Momoshiki got one foot up off the ground and dragged himself toward the hole.
 
 And Sasuke turned his eyes on the seam.
 
-He read it with both eyes, rings and tomoe, and he saw how it was made. He saw where the edges were tied and how the knots lay and which way they were pulled to hold the door open. He had seen that tying before. He had seen it every day for thirteen years.
+He read it with both eyes, rings and tomoe, and he saw how it was made. He saw where the edges were tied and how the knots lay and which way they were pulled to hold the door open. He had seen that tying before. He had seen it every day since the first ring stood up.
 
 He did it himself.
 

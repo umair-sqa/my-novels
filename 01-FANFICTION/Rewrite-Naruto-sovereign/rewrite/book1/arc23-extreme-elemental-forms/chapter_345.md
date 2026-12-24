@@ -16,7 +16,7 @@ The wolves sat in their ring and watched.
 
 "Take him." She said it to Kaito, who had his bones out still, black at the edges and smoking. Kaito took Shun by the arm without a word and pulled. Shun went, looking back.
 
-Ren had Mina. Hotaru had Tsutomu by the belt. Daichi stood a moment longer with his wet useless hands open in front of him, and then Kiyomi said his name in her Purple's voice, and he ran.
+Ren had Mina. Hotaru had Tsutomu by the belt. Daichi stood a moment longer with his one wet hand held out and nothing in it, and then Kiyomi said his name in her Purple's voice, and he ran.
 
 Akane didn't run.
 

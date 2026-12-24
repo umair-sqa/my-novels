@@ -6,7 +6,7 @@ The scar from Hisame's shoulder to her hip had healed pink and tight, and on col
 
 It pulled now. She waited where the new south quay ran out over the water, in the gray before sunrise, coat buttoned high and hands in her sleeves, and felt it drag at her every time she breathed in. The healers in Mist had said it would ease in a year. Sakura had said two.
 
-The planks under her boots were pale and new and still smelled of the saw. Five months ago this quay had burned to the waterline. The plank town behind her had burned with it, half of it, and two of her ice sheds, and Captain Nagisa's *Kawasemi* where she lay at her mooring.
+The planks under her boots were pale and new and still smelled of the saw. Five months ago this quay had burned to the waterline. The plank town behind her had burned with it, half of it, and two of her ice sheds, and the *Kawasemi* where she lay at her mooring, with Captain Shiori on her deck.
 
 Mist had sent carpenters through the ring all summer. Now the town stood again along the south shore in rows of raw yellow wood, with smoke going up from a few early chimneys.
 
@@ -18,7 +18,7 @@ Under the quay, in the shade of the new planks, the water moved wrong.
 
 She had seen it every morning since July. A patch of it as big as a cart, greener than the rest. It didn't move with the swell. It held still when the swell went past, and then slid sideways along the pilings by itself, slowly, and then held still again.
 
-The Glass Tide had come up out of this sea in April as a wall taller than the masts that had burned that night. Kakashi had cut it. Everyone had seen it fall back into the bay as plain water, and the ships had come home, and Mist had called it gone.
+The Glass Tide had come up out of this sea in April as a wall taller than the masts that had burned that night. The big man's axe had cut it. Everyone had seen it fall back into the bay as plain water, and new ships had come, and Mist had called it gone.
 
 It wasn't gone. It had broken into pieces. The pieces had stayed.
 
@@ -62,7 +62,7 @@ Mei drank her tea and said nothing for a while.
 
 "Chōjūrō would hold the fleet," she said at last. "Another month. Two. He'd send ninja with sealing tags."
 
-"Kakashi cut it with lightning and it went to water. Your ninja cut it with swords and it went to water. You can't cut water." Hisame set the cup down. "And you can't hold the fleet forever. The salt's for winter."
+"That axe cut it and it went to water. Your ninja cut it with swords and it went to water. You can't cut water." Hisame set the cup down. "And you can't hold the fleet forever. The salt's for winter."
 
 "Then what would you do?"
 
@@ -84,7 +84,7 @@ They went out before sunrise, the two of them, in Nagisa's smallest boat, with N
 
 The outer bay was a mile across from the south quay to the shoal line, where the white salt bottom fell away all at once into deep blue. The ships lay at their moorings behind them, six of them, with their sails still furled and their crews asleep. Ahead of them, out past the shoal line, the sea was open to the edge of the world.
 
-Nagisa shipped her oars a little short of the line and let the boat drift. She was a square brown woman with a voice that carried across a harbor, and she had kept silent since they left the quay.
+Nagisa shipped her oars a little short of the line and let the boat drift. She was a square brown woman with a voice that carried across a harbor. She had taken over Shiori's ships in May, and she had kept silent since they left the quay.
 
 Hisame stood up in the boat.
 

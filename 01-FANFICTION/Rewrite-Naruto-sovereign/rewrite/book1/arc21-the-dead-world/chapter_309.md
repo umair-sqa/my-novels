@@ -58,7 +58,7 @@ Mio stood ten paces from it with her clerk's lamp held high and her other hand f
 
 Sasuke came out of the gray.
 
-He came slowly. He was bent forward under a weight, and the weight was Madara: across his shoulders, the long white hair hanging down Sasuke's back, the old man's arms loose, his stick gone.
+He came slowly. He was bent forward under a weight, and the weight was Madara: across his shoulders, the long white hair hanging down Sasuke's back, the old man's arms loose, his stick pushed through the back of Sasuke's belt.
 
 Kirie came behind them, one hand on Sasuke's coat, her face the color of chalk. As they stepped onto the stone floor of the hall, the fold closed behind them with a sound like a sheet being shaken out.
 

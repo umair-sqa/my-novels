@@ -26,7 +26,7 @@ Kirie gave the report standing. Chalk in the good hand, the bad one tucked in he
 
 "How many ate?" said Temari.
 
-"Eleven. Three brought theirs to the bench house. Five threw them in the river." Kirie's mouth tightened slightly. "I brought mine to Sasuke."
+"Eleven. The other ninety-two didn't need asking. They went up the lane at night and ate at fourteen's table, or he brought it to theirs. The leaf is for people he thinks will say no." She turned a page she wasn't reading. "Three brought theirs to the bench house. Four threw them in the river." Kirie's mouth tightened slightly. "I brought mine to Sasuke."
 
 Nobody at the table said anything to that. Kurotsuchi studied the grain of the wood in front of her.
 

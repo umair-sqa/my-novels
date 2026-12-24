@@ -20,7 +20,7 @@ She did the next one, and the next. By the sixth, her hands were trembling. By t
 
 Mitsu came up the hill at eight, walking.
 
-She walked between two Stone jōnin with her hands bound behind her in plain rope, because chakra seals did nothing to them anymore except feed them. Behind her came a cart with a sheet over it. Gonzō wasn't there. Kanta wasn't there. Of all the north lane, she was one of fourteen who hadn't gone out past the broken boom when the fog came down.
+She walked between two Stone jōnin with her hands bound behind her in plain rope, because chakra seals did nothing to them anymore except feed them. Behind her came a cart with a sheet over it. Gonzō wasn't there. Kanta wasn't there. Of all the north lane, only she and fourteen others hadn't gone out past the broken boom when the fog came down.
 
 Sakura heard it from Kakashi, by the door, in a low voice while the cart was unloaded.
 

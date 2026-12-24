@@ -66,11 +66,11 @@ The big one stepped forward.
 
 The bull charged.
 
-It went out from the line of stones with its head down and its horns level, and the ground shook under it, and Hibiki felt it in her feet through the bench-house floor. It was the biggest living thing on Greenreach. Nothing on the plain had ever stood in front of it.
+It went out from the line of stones with its head down and its horns level, and the ground shook under it, and Hibiki felt it in her feet through the bench-house floor. It was the biggest living thing on Greenreach. Naruto had fought it once with everything he had and called it a draw. She thought, for the length of that charge, that it would be enough.
 
 The big man raised his right hand. Something came into it out of the air, red and bright, a long-handled axe that hadn't been there a breath before. He brought it down once.
 
-The bull's legs went from under it. It slid forward through the wet grass on its chest and its chin and stopped against the moon stones with its great horns tangled in the dew, and it didn't move again.
+The bull's legs went from under it. It slid forward through the wet grass on its chest and its chin and stopped against the moon stones with its great horns tangled in the dew, and it didn't move again. She waited for the roots to come. They had always come. The wound stayed open and the grass stayed still.
 
 The calf screamed.
 

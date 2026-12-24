@@ -12,7 +12,7 @@ One hole was empty. Tomorrow, if Masu's crew and the wind teams and the weather 
 
 Kakashi stood in front of it with a cup of tea and two sheets of paper and read them both again.
 
-The first was Toki's. A clean copy for the Raikage, in Toki's fast, tidy hand, of his fifteen days on the far side. The post. The stove. Gantetsu's tins of fish. The stars, the long pale smear across them, the round window that made the sky the same whichever way you lay. Four pages, every day accounted for. It was a good report. Toki's reports were always good.
+The first was Toki's. A clean copy for the Raikage, in Toki's tidy hand, of his fifteen days on the far side. The post. The stove. Gantetsu's tins of fish. The stars, the long pale smear across them, the round window that made the sky the same whichever way you lay. Four pages, every day accounted for. It was a good report. Toki's reports were always good.
 
 The second was half a page in pencil, from the Leaf sensor on the same watch. Fuyuko had sent it to Kakashi because he had asked her to, in October, in a short note that gave no reason.
 

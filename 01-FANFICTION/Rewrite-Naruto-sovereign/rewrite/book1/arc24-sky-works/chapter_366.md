@@ -80,7 +80,7 @@ Then his palm began to warm.
 
 ---
 
-He had been hiding it since June.
+He had been hiding it since April.
 
 Since Thunderhead. Since the Eel's light had gone into the mark, and the mark had answered it, and Sasuke had stared at his closed fist on the wet stone.
 

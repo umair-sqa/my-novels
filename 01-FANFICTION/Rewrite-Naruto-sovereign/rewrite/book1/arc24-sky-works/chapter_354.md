@@ -14,7 +14,7 @@ He ate more. The rice was too hot and he burned his tongue, and she heard him do
 
 He finished the bowl. He set it down.
 
-The kitchen was very quiet. Out through the window the sun was coming up over the Greenreach hills, red and slow. Somewhere above them, too high and too bright to see, the stone was going round.
+The kitchen was very quiet. Out through the window the sun was coming up over the Tōge hills, red and slow. Somewhere above them, too high and too bright to see, the stone was going round.
 
 "Kushina."
 
@@ -38,7 +38,7 @@ He got up. He crossed the kitchen and took the spoon out of her hand, gently, an
 
 The Gate Hall was full when he got there.
 
-Sasuke had wanted it empty. Shikamaru had wanted it empty. Minato himself had wanted it empty, but the land had decided otherwise. The floor of the hall below the long Council table was packed from wall to wall with Purples and Enjin teams and clerks and children who should have been in school and old men from Greenreach who had walked two miles in the dark to see.
+Sasuke had wanted it empty. Shikamaru had wanted it empty. Minato himself had wanted it empty, but the land had decided otherwise. The floor of the hall below the long Council table was packed from wall to wall with Purples and Enjin teams and clerks and children who should have been in school and old men from Tōgeshita who had walked two miles in the dark to see.
 
 They had left a ring of bare floor in the middle, about twenty paces across.
 

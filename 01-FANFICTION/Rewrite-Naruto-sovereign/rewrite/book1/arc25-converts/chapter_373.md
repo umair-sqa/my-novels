@@ -46,7 +46,11 @@ That was true. It was also, she thought, walking home, the least important true 
 
 By the fifth there were eleven.
 
-Okabe gave her the register's back pages, the Count's old section, with its forty households marked *kept by choice*. Shun went down the list with chalk, and Kirie went door to door. Every sign was on a house from that list. Every one was painted fresh in the night. Nobody saw the painter.
+Okabe gave her the register's back pages, the Count's old section, with its forty households marked *kept by choice*. Shun went down the list with chalk, and Kirie went door to door.
+
+Fourteen had been the first to refuse, out loud, in the street. The other thirty-nine had come to Okabe one at a time in the weeks after, by the back stair, and asked him to write it small.
+
+Every sign was on a house from that list. Every one was painted fresh in the night. Nobody saw the painter.
 
 The houses with signs went quiet.
 

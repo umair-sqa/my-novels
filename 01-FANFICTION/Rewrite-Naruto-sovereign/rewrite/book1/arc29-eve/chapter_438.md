@@ -18,7 +18,7 @@ The steel shifted a hair in its housing. The note came again, lower.
 
 Masu let go of the loop and drifted down until her face hung close over the ring and pressed her palm flat on it.
 
-Eleven days at the forge at Greenreach, this ring had taken her. Eleven days of curving and re-curving, of tempering and testing, of cutting the channels where the Enjin marks would run. The old one had been made for a shield nobody yet understood. This one was made by somebody who had watched the Judge pull the shield apart with a stick.
+Eleven days at the forge at Tōgeshita, this ring had taken her. Eleven days of curving and re-curving, of tempering and testing, of cutting the channels where the Enjin marks would run. The old one had been made for a shield nobody yet understood. This one was made by somebody who had watched the Judge pull the shield apart with a stick.
 
 "How much play?" she said.
 

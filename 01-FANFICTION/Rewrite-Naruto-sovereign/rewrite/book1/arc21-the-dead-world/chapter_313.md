@@ -48,7 +48,7 @@ He had imagined them, from Kirie's notes. He had imagined something like a viney
 
 They ran away from him in a straight line until his eyes couldn't separate them any longer, and on each side of that line was another, and another, out across the plain until the plain went pale and stopped.
 
-Most of the hands were empty. In some of them a white shape lay curled on its side.
+Most of the hands were empty. In some of them a white shape lay curled on its side. They were smaller than the ones by the stump that Kirie had drawn. The field had been sown more than once, Ishiki said, and the last sowing had been in a hurry.
 
 "Nobody touches the husks," said Sasuke behind him. "Stakes go in the ground between cradles. Chalk goes on the root. Nothing goes on them."
 

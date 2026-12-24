@@ -16,7 +16,7 @@ They stood together on the mark at the center of the Gate Hall floor, a ring of 
 
 Sakura was there with her bag, because a medic went with every first trip. Two of Masu's boys were there with a crate of bolts. Nobody else had come to see a clerk go up.
 
-Okabe was fifty-one. He had never been higher than the roof of the bench house, and that once, to fix a slate.
+Okabe was sixty-seven. He had never been higher than the roof of the bench house, and that once, to fix a slate.
 
 "Breathe out first," said Sakura. "All the way out. Then in, when your feet are on the floor up there. Your ears will hurt. Swallow."
 
@@ -118,7 +118,7 @@ Under Okabe's boots, the rock groaned.
 
 He felt it through the rung and through his legs. A deep slow sound, like a ship's timbers in a swell, coming up from the anchor room below.
 
-Both stones were pulling on the tube now, and the tube was pulling on both stones, and the only thing holding Station Two together round that pull was a ring of black steel Masu had poured in a sand pit in Greenreach in the spring.
+Both stones were pulling on the tube now, and the tube was pulling on both stones, and the only thing holding Station Two together round that pull was a ring of black steel Masu had poured in a sand pit at Tōgeshita in the spring.
 
 The groan went on.
 
@@ -197,5 +197,3 @@ Gorō blinked. He hadn't expected the question. He stood and thought about it wi
 Okabe wrote that too, small, in the margin.
 
 He dipped his brush. Out past the high window, over the quarry hill, the stars were coming out. Twelve of them, tonight, moved where no stars had been in the spring, going slowly round the world in a long bright line. He knew each of them by name. He had written every one.
-
-Okabe wrote the twelfth name and blotted it.

@@ -44,7 +44,7 @@ That night Natsu did the figures again.
 
 He did them on the slate first, as Shikamaru had done them in May in front of the Council, doubling down the side. Then he did them again on paper, in ink, so he could look at them properly.
 
-Thirty-one thousand on the last night of April. Sixty-two by the middle of June. A hundred and twenty-five by the end of July. Two hundred and fifty by September. Half a million by the end of October, near enough.
+Thirty-one thousand on the last night of April, and hardly more in June, while Sakura tested. Then two lights each, and seven links to a chain. Sixty-two by the end of July. A hundred and twenty-five by the end of August. Two hundred and fifty in September. Half a million by the end of October, near enough.
 
 That was the number on the far side of the forty thousand he hadn't written yet. That was the number already walking around in five nations with its palms warm.
 
@@ -106,7 +106,7 @@ Natsu went with Kirie and a Leaf captain and one of Sakura's medics.
 
 It was a small village on a steep hillside above a river, with terraced tea and a shrine at the top of the steps. The headman met them at the shrine gate with both hands hidden in his sleeves and his eyes on the captain's flak jacket.
 
-There had been a man, the headman said. A traveler. He'd been lit in the Leaf's rings in the summer, a proper chain, link three; he had the paper to show it.
+There had been a man, the headman said. A traveler. He'd trained for a Kindler at the Leaf's rings in the summer, forty watched lights out of the hundred, and been sent home for taking money; he had the paper to show the forty.
 
 He came through in September and said he could light anybody who paid him a string of coppers, and he'd lit thirty that week, and the thirty had lit others, because why not, and those had lit others, and by the end of the month half the valley was warm in the hands.
 
@@ -120,7 +120,7 @@ In the shrine yard there was a girl of about twelve sitting on the steps with he
 
 The girl watched the medic's face the whole time and said nothing. When the medic touched the worst of the fingers, the girl's mouth went tight, and her eyes filled, and she still made no sound.
 
-When they had gone back down the steps, Kirie stood at the bottom with her burned hand tucked against her chest. Her own palm had the Count's brand on it, the old raised script that had never faded.
+When they had gone back down the steps, Kirie stood at the bottom with her burned hand tucked against her chest. Her own palm had been burned for her when she was six, and she knew what fingers do when nobody makes them straighten.
 
 "Where's the traveler?" she said.
 

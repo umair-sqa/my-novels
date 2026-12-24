@@ -48,7 +48,7 @@ The posts went on too.
 
 Every few hundred paces another rose beside the paving, black and squared, cut with the clan's tally. *Counted. Held. Ours.* And a number. And the signs Kirie had taught him to read in the library: planted, growing, ripe, eaten. Most of them had the cut straight across. Eaten.
 
-The numbers went down. Thirty-four. Thirty-three. A side road went off to the left at thirty-one, into a darker dark, and the post beside it had the closed hand on it, the sign Kirie had read in the hall. Kept.
+The numbers went down. Nineteen. Eighteen. A side road went off to the left at sixteen, into a darker dark, and the post beside it had the closed hand on it, the sign Kirie had read in the hall. Kept.
 
 "What's that one?" he said.
 
@@ -64,11 +64,11 @@ They slept that night against a post, with a charcoal pan between them. Madara s
 
 On the second day Madara let Sasuke take his arm.
 
-He made no remark. He just reached out, on a long flat stretch between twenty-seven and twenty-six, and closed his old hand round Sasuke's forearm above the wrist, and kept it there. His grip was still hard. His fingers were cold right through.
+He made no remark. He just reached out, on a long flat stretch between thirteen and twelve, and closed his old hand round Sasuke's forearm above the wrist, and kept it there. His grip was still hard. His fingers were cold right through.
 
 They walked like that for an hour.
 
-That night, at the post marked twenty-four, Madara didn't sleep at once. He sat with his back against the black stone and his blanket round his shoulders and watched the charcoal, and after a while he said, without turning his head, "You want to ask me something. You've wanted to since the bench-house."
+That night, at the post marked nine, Madara didn't sleep at once. He sat with his back against the black stone and his blanket round his shoulders and watched the charcoal, and after a while he said, without turning his head, "You want to ask me something. You've wanted to since the bench-house."
 
 Sasuke fed a piece of charcoal to the pan.
 
@@ -94,7 +94,7 @@ In the morning the old man stood up on his own, which took him three tries, and 
 
 They went four posts. Then the hand came out and closed round Sasuke's forearm again, and stayed there, and neither of them mentioned it.
 
-Somewhere past twenty, Madara started to talk about the war. Small things. The snow that came early the winter Izuna was hurt.
+Somewhere past seven, Madara started to talk about the war. Small things. The snow that came early the winter Izuna was hurt.
 
 A Senju archer who had sung under the walls at night so that both camps could hear, and who nobody on either side would shoot. A peach tree in the Valley of the End that Hashirama had planted as a joke, and that was still there, as far as Madara knew, though he had never gone back to look.
 

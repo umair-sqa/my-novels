@@ -40,11 +40,11 @@ She didn't take her eyes off it while they set Okabe's chair down at the end of 
 
 "A million and forty-one thousand," said Natsu, from his corner.
 
-"A million and forty-one thousand." Kurotsuchi rapped the map with her knuckles. "And how many of those will put on a vest and walk through a gate onto the moon and stand in front of a Zetsu battalion? Shikamaru's own people asked. In the Earth they asked a thousand kindled at random. Forty-three said yes."
+"A million and forty-one thousand." Kurotsuchi rapped the map with her knuckles. "And how many of those will put on a vest and walk through a gate onto the moon and stand in front of a Zetsu battalion? Shikamaru's own people asked. In the Earth they asked a thousand kindled at random. Four hundred and thirty said yes."
 
 Nobody spoke.
 
-"One in twenty-three," said Kurotsuchi. "We need a hundred million in the field. That means lighting two billion people. That's every grown man and woman in the world, near enough."
+"Two in five," said Kurotsuchi. "We need a hundred million in the field. That means lighting a quarter of a billion people. That's every second grown man and woman in the five nations, near enough."
 
 Shikamaru, on the window bench with his coat collar up, said nothing. He had his slate on his knee. He didn't need to look at it.
 
@@ -58,7 +58,7 @@ Darui spoke first, and Kenzō looked up from Okabe's chair. The Raikage had been
 
 "So we don't take children."
 
-"You asked about eighteen to fifty," said Temari. She was sitting very straight. "The Sand has two hundred thousand people. A quota on two hundred thousand is every herder and every potter and every well-digger in the desert. Who digs the wells?"
+"You asked about eighteen to fifty," said Temari. She was sitting very straight. "The Sand has nine million people. A quota on nine million is every herder and every potter and every well-digger in the desert. Who digs the wells?"
 
 "The ones too old to fight."
 
@@ -72,19 +72,19 @@ Kurotsuchi turned to him.
 
 The room was very quiet. Out on the stair somebody coughed, and a door shut.
 
-Kurotsuchi's face had gone red to the ears. She opened her mouth.
+Kurotsuchi stared at him. She opened her mouth.
 
 ---
 
 Sasuke stood up.
 
-He had been on the window bench next to Shikamaru all morning with his arms crossed and both eyes shut, and Kenzō had thought he was asleep. He walked to the table now and stood over Kurotsuchi's map, hands in his pockets, studying her charcoal circles.
+He had been on the window bench next to Shikamaru all morning with his arms crossed and both eyes shut, and Kenzō had thought he was asleep. He walked to the table now and stood over Kurotsuchi's map, studying her charcoal circles.
 
 "Who lights them?" he said.
 
 Kurotsuchi stared at him.
 
-"Your conscripts," Sasuke said. "Two billion of them, or a hundred million, or whatever you get. Who lights them?"
+"Your conscripts," Sasuke said. "A quarter of a billion, or a hundred million, or whatever you get. Who lights them?"
 
 He freed a hand and touched a circle on the map, the Stone village, with one fingertip. "Your Kindlers? You've got two. They were lit by Naruto. Everybody in every chain on this map was lit by somebody who was lit by somebody who goes back to him." He tapped the circle. "Every one. Back to his hand."
 
@@ -98,11 +98,11 @@ Kurotsuchi had stood up too. They were the same height, nearly. "You'd stop ligh
 
 "You can't."
 
-"We can." Sasuke said it quietly, in the flat tone he used for prices. "Your Council works. I've no quarrel with your Council. It works because Madara went quiet in the hills and Naruto and I decided to let it work. If we want a thing done, you can't stop it. If we don't, you can't make us." He took his finger off the map. "So pick a different law."
+"We can." Sasuke said it quietly, in the flat tone he used for prices. "Your Council works. I've no quarrel with your Council. You can outvote me on roads and stones and grain. But it's our hands, and I won't put mine on somebody who's crying." He took his finger off the map. "So pick a different law."
 
 Kurotsuchi's hands were flat on the table. Her knuckles had gone white.
 
-Kenzō, behind Okabe's chair, felt his right hand close tight inside the sleeve. The old mark in his palm itched. He had seen Sasuke do this four times now in this room, and each time it was the same: the silence afterward, and every face round the table quietly working out what was left.
+Kenzō, behind Okabe's chair, felt his right hand close tight inside the sleeve. The old mark in his palm itched. He had seen Sasuke win an argument this way before. It was always the same: the silence afterward, and every face round the table quietly working out what was left. He was right this time. That didn't make the silence any better.
 
 ---
 
@@ -114,7 +114,7 @@ Kurotsuchi turned her head toward him slowly.
 
 "I was a magistrate forty years," Okabe said. "I sentenced men to the levy. Iron had a levy. I watched them go."
 
-He was breathing hard. "A man you drag to a war fights to get home. A man who asked to go fights to win." He let go of the chair arm with one hand and pointed a crooked finger at the map. "One in twenty-three who asked is worth five who didn't. Count that."
+He was breathing hard. "A man you drag to a war fights to get home. A man who asked to go fights to win." He let go of the chair arm with one hand and pointed a crooked finger at the map. "One who asked is worth five who didn't. Count that."
 
 Shikamaru, on the window bench, had turned his head.
 

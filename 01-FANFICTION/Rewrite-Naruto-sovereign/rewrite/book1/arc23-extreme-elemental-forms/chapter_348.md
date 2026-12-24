@@ -183,5 +183,3 @@ The note under the ice stopped.
 It broke off with the breath half drawn. The silence after it was the loudest thing Naruto had ever heard.
 
 Then, a mile down, in the dark, so big that Naruto felt it in his whole body at once like a door the size of a mountain swinging open, something moved.
-
-Under the ice, something opened an eye.

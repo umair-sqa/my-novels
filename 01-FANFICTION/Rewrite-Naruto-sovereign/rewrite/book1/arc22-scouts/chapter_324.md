@@ -183,5 +183,3 @@ The smell came through first. Salt, and wet, and under them something thick and 
 Then the light from the other side, which should have been gray dawn over a gray sea, and was orange.
 
 Toki stepped through onto the boat landing at Saltglass with the last sheet still in his coat, an hour too late to hand it to anyone.
-
-Saltglass was burning.
