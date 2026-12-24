@@ -68,7 +68,7 @@ He had dropped into his seat again and pulled the map toward him. The wet had so
 
 "I don't need his permission to stop somebody getting kicked out of their house. Or yours. I'd do that if there wasn't any treaty."
 
-"And if there is one? It says neutral." Mei came and put her hands on the back of a chair. "Do you know what that is? I grew up in a village that made its students kill each other, and only the ones who survived became ninja. I have spent my whole time as Mizukage trying to get us to a place where I could say no to a war. It means your friend comes to you with people dying behind him, and he begs you, and you give him bandages and send him back. Could you do that to Naruto?"
+"And if there is one? It says neutral." Mei came and put her hands on the back of a chair. "Do you know what that is? I grew up in a village that made its students kill each other, and only the ones who survived became ninja. I have spent my whole time as Mizukage trying to get us to a place where I could say no to a war, and trying to be better than my predecessors. Neutral means your friend comes to you with people dying behind him, and he begs you, and you give him bandages and send him back. Could you do that to Naruto?"
 
 His eyes flicked to Naruto before he could stop them.
 
