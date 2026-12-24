@@ -1,6 +1,6 @@
 # Chapter 3: The Uninvited Guest
 
-"Why should we give you so much as a chicken coop?" said the Raikage.
+"Why should we give you any land at all?" said the Raikage. "I wouldn't trust you with a shed!"
 
 It was the first question of the morning. Sasuke had not finished sitting down.
 
