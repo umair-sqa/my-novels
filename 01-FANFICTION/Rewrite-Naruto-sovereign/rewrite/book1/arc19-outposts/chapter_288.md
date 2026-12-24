@@ -4,7 +4,7 @@
 
 The birds went first, and Hibiki wrote them down.
 
-She was sitting at the bench at the end of the day with the blue book open on the old cedar board and the lamp not yet lit, doing the evening register. Thirty-one sacks of barley threshed. Four goats milked. One child, Kōta's friend Mina, bitten on the thumb by Aoi's rooster, seen by Tane, no harm done. The ox Bō, lame in the near hind foot, a stone, removed.
+She was sitting at the bench at the end of the day with the blue book open on the old cedar board and the lamp not yet lit, doing the evening register. Thirty-one sacks of barley threshed. Four goats milked. One child, Kōta's friend Chie, bitten on the thumb by Aoi's rooster, seen by Tane, no harm done. The ox Bō, lame in the near hind foot, a stone, removed.
 
 She dipped the brush and looked up for the next line, and the sky was full of birds.
 

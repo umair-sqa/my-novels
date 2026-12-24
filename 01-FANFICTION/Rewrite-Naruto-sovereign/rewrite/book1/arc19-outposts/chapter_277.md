@@ -68,7 +68,7 @@ Hibiki sat down at the other end and unwrapped the blue book and laid it on the 
 
 Across the clearing, the first tent was going up. It was white canvas with a red cross daubed on the flap, and the woman driving its pegs was Sakura's choice: Tane, the Grass midwife, gray now at the temples, with her sleeves rolled over forearms as thick as a smith's.
 
-She had brought two chests of bandages and a sack of the silver sap in stoppered jars. When the tent was up she walked once round the whole clearing, slowly, peering into every face she passed, and then went back inside and did not come out again until dark.
+She had brought two chests of bandages and a sack of the gold sap in stoppered jars. When the tent was up she walked once round the whole clearing, slowly, peering into every face she passed, and then went back inside and did not come out again until dark.
 
 ---
 

@@ -22,7 +22,7 @@ He waited until the room had settled.
 
 Kirie wrote the name down. It looked strange on the page. She had copied out the account of the road and the lean-to and the voice in the monk's chest from Sasuke's own mouth two weeks ago, and she had written that name then too, and it had looked strange then.
 
-"The man you see is called Jigen," said Ishiki. "He is a monk from the southern coast. He has carried me for two winters, and he has never once complained. When I leave him, he will go home." He turned the beads again. "I am telling you so that none of you blames him for what I am about to say."
+"The man you see is called Jigen," said Ishiki. "He is a monk from the southern coast. He has carried me for two winters, and he has never once complained. When I leave him, he will go home." "I am telling you so that none of you blames him for what I am about to say."
 
 "Noted," said Darui, without moving.
 

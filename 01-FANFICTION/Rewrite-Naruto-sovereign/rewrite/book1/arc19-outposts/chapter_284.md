@@ -60,7 +60,9 @@ On the sixth, Kurotsuchi had gone to the Council and asked for Iron.
 
 It had taken Mifune and Okabe a day to find the words. Clause two said that no other nation's soldiers should set foot on a nation's world under arms.
 
-Mifune had written a rider underneath it in his own careful hand: *except at that nation's own asking, and with the Council's leave.* Kurotsuchi had asked. The Council had given its leave. Sasuke had sent eight of the land's Purples under a broad, slow-spoken man named Goro, and Iron had sent Kurogane with forty spears.
+Mifune had written a rider underneath it in his own careful hand: *except at that nation's own asking, and with the Council's leave.* Kurotsuchi had asked. The Council had given its leave.
+
+It had struck out the clause about eight Purples in the same week, and the land had been training more ever since. Sasuke had sent eight of the land's Purples under a broad, slow-spoken man named Banri, and Iron had sent Kurogane with forty spears.
 
 Naruto had come for clause five.
 
@@ -78,11 +80,11 @@ That had been three days ago.
 
 She pulled the map toward her and put her finger on another place, far out on the plain, at its western edge, where a long low ridge of the same dark rock ran out of the dust.
 
-"Here," she said. "My surveyors say it's nearly as rich. It's twelve miles from that thing. There's no holes in it." She looked up at Kurogane, and then at Goro, who had come in quietly and was standing by the tent flap with his big arms folded.
+"Here," she said. "My surveyors say it's nearly as rich. It's twelve miles from that thing. There's no holes in it." She looked up at Kurogane, and then at Banri, who had come in quietly and was standing by the tent flap with his big arms folded.
 
 "We take the ridge. We leave the mountain alone. We ask Naruto to tell it so, when he's back. If it'll let us have the ridge, we stop at the ridge."
 
-"And tonight?" said Goro.
+"And tonight?" said Banri.
 
 "Tonight we're three miles from it, with two hundred people in tents." Kurotsuchi's mouth was tight. "Tonight you put up your lines."
 
@@ -92,7 +94,7 @@ The Purples knelt at sunset, four to a post, two posts, one on either side of th
 
 Kurogane had seen Enjin twice before. It still raised the hair on his arms. The four of them knelt in a square with their palms flat on the dust, and closed their eyes, and for a while nothing happened.
 
-Then a faint violet light came up out of the ground between their hands and spread from each post along the line Goro had paced, ankle-high, crackling softly, and rose, slowly, until it stood in a long humming sheet waist-high, right round the camp, a ring of violet light in the dusk.
+Then a faint violet light came up out of the ground between their hands and spread from each post along the line Banri had paced, ankle-high, crackling softly, and rose, slowly, until it stood in a long humming sheet waist-high, right round the camp, a ring of violet light in the dusk.
 
 Kurogane put his forty along the inside of it, every ten paces, spears grounded.
 
@@ -128,7 +130,7 @@ He had held a spear for thirty-eight years. He did not think about it. The chakr
 
 On either side of him, all along the line, the forty did the same. Blue edges in the dark, sweeping in steady arcs. The air filled with a thin dry dust that got in Kurogane's eyes and teeth.
 
-At the eastern post, one of the four Purples swayed and went down on one hand. Goro was there before she fell. He put his own palm on the dust beside hers and the light at that post steadied.
+At the eastern post, one of the four Purples swayed and went down on one hand. Banri was there before she fell. He put his own palm on the dust beside hers and the light at that post steadied.
 
 It went on for two hours.
 
@@ -138,7 +140,7 @@ It went back across the plain toward the mountain, a dark tide draining, until t
 
 Kurogane stood at the wall with his spear lowered and the dust of a million dead insects round his feet, and found that his hands were shaking. He waited until they stopped.
 
-"It was testing us," said Goro beside him. He was gray-faced. Sweat ran down his temples. "That wasn't the whole of it. Nowhere near."
+"It was testing us," said Banri beside him. He was gray-faced. Sweat ran down his temples. "That wasn't the whole of it. Nowhere near."
 
 "I know."
 

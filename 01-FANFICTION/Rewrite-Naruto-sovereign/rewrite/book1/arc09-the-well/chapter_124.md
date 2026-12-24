@@ -104,6 +104,10 @@ Toma's eyes stayed on her hand too long. Kirie bumped his shoulder with her good
 
 "Your face is loud," she said, and for a breath she sounded like the girl from the crab boats again.
 
+Then she frowned at the snow. "Somebody taught me to gut crab. Before you. I can see the knife." She turned the ruined hand over. "I can see two hands. I've lost who was on the end of them."
+
+Toma started to answer. He thought better of it, and pulled the blanket up round her.
+
 ---
 
 He took a second pass along the lower terraces with a ladle and a cracked bowl of melted snow.

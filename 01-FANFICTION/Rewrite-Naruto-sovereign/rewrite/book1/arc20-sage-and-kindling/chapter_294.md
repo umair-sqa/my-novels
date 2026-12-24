@@ -6,7 +6,7 @@ Jūgo walked the land barefoot for six days looking for the place where it went 
 
 He started at the hill farm, where he lived, at sunrise on the second of August, and walked the edges of the land in a long slow loop. Along the north lane between the barley and the woods. Up past the clinic and the drill yard and the Gate Hall, where Mio waved to him from her crate.
 
-Down through the orchards Haruka's people had planted the first year, and along the ditch, and round the old Grass camp, and back up through the hill fields. His crows came with him the first day and gave up by noon and went home.
+Down through the orchards the first camp had planted the second spring, and along the ditch, and round the old Grass camp, and back up through the hill fields. His crows came with him the first day and gave up by noon and went home.
 
 He walked slowly. Every few hundred paces he stopped, and stood still, and let a little in.
 
@@ -46,7 +46,7 @@ He'd followed one from the north lane, the biggest one, all morning. Down past t
 
 It got stronger as he went. By the time he came over the rise he didn't need to stop and breathe to feel it. He could feel it through his soles with every step, a pull, downward, steady, a river current round the ankles.
 
-At the bottom of the slope stood the border stone. And over the border stone, as it had stood for twelve years, stood the white tree.
+At the bottom of the slope stood the border stone. And over the border stone, as it had stood for a year, stood the white tree.
 
 He'd seen it a hundred times. Everybody had. He had sat under it himself on Council days, at the back, with the farm people, listening to the Kage argue about water.
 
@@ -114,7 +114,7 @@ She pulled her glasses off, rubbed hard at one eye with a knuckle, and pushed th
 
 "There's something down there already."
 
-"Yes." She was quiet a moment. "Sasuke said the husk drank this whole country for twelve years. Every bit of nature it could reach. Maybe this is where it put it."
+"Yes." She was quiet a moment. "Sasuke said the husk drank from forty thousand people and every field they walked through. Every bit of nature it could reach. Maybe this is where it put it."
 
 They sat with that.
 

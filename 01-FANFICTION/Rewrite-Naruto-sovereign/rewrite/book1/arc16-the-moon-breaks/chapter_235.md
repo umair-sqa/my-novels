@@ -48,7 +48,7 @@ He was holding a god tree with two hands and a hole through him.
 
 Sasuke was still pointing.
 
-He stood on the edge of the circle with blood running from both eyes and his right arm out, cutting roots, and the clones were still pulling people, but the roots were slower now, and fewer. The tree had stopped reaching. It was busy. Every drop it took, Madara took back.
+He stood on the edge of the circle with both eyes wide open and his right arm out, cutting roots, and the clones were still pulling people, but the roots were slower now, and fewer. The tree had stopped reaching. It was busy. Every drop it took, Madara took back.
 
 "Sasuke," Naruto called.
 

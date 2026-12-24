@@ -64,7 +64,7 @@ The door opened, and Sasuke came in, and behind him two of the Leaf's jōnin bro
 
 Kenzō had seen Jigen every day for five weeks, sitting cross-legged in his lean-to at the border stone with a Red on each side of him and his beads in his lap. He had not got used to him.
 
-Nobody had. Even now, in the bright room, with the sun on his patched gray robe and his bare cracked feet, there was something about the monk that made Kenzō's skin draw tight on the back of his neck.
+Nobody had. Even now, in the bright room, with the sun on his bare cracked feet, there was something about the monk that made Kenzō's skin draw tight on the back of his neck.
 
 Around the table, everyone with chakra sense went still at once.
 
@@ -138,7 +138,7 @@ Gaara opened his eyes. He sat very still. When he spoke, his voice was quiet and
 
 "Yes," said Sasuke.
 
-Gaara watched him for a long time. Kenzō could not read them. They were pale and clear and set in dark rings, and they had been that way since before Kenzō was born, and they gave nothing back.
+Gaara watched him for a long time. Kenzō could not read them. They were pale and clear and set in dark rings, and they gave nothing back.
 
 Darui had unhooked his elbow from the back of his chair. He sat forward now with both forearms on the table and his chin on his fists. "You went to the moon," he said slowly, "and found the woman who started all of it, still alive, and you came home and planted turnips."
 

@@ -72,7 +72,7 @@ It was very small, for what it was. It was only as tall as a house. Its hide was
 
 It came splashing out of the pool to the old bull and pushed its head against the great gray leg, and the old bull bent and breathed on it.
 
-Jūgo sat down on a stone at the top of the hollow and watched them for a long time.
+Jūgo sat down on a stone at the top of the hollow and watched them.
 
 When he came down at last, the calf stopped and stared at him, its small new eyes very wide. Then it came over and smelled his hands, and his sack, and his hair, while the old bull stood by and chewed, and paid no attention.
 
@@ -80,7 +80,7 @@ When he came down at last, the calf stopped and stared at him, its small new eye
 
 The calf sneezed on him.
 
-Kakashi found them an hour later, coming along the line with his sack of stakes. He stopped at the red cord above the hollow and stayed on his side of it, and looked down at the calf for a long while.
+Kakashi found them an hour later, coming along the line with his sack of stakes. He stopped at the red cord above the hollow and stayed on his side of it, and looked down at the calf.
 
 "Well," he said. "That changes things."
 
@@ -134,7 +134,7 @@ Jūgo waited for the clatter of wings.
 
 It never came.
 
-The green bird closed its bill. It studied his black arm for a long time, its head on one side. Then it hopped off his knee and onto his wrist, onto the dark rough skin among the spurs, and settled there, and began to preen.
+The green bird closed its bill. It studied his black arm, its head on one side. Then it hopped off his knee and onto his wrist, onto the dark rough skin among the spurs, and settled there, and began to preen.
 
 One by one the others put their heads back under their wings.
 
@@ -166,7 +166,7 @@ Sasuke said nothing. Behind him the others went through one by one, Kakashi last
 
 "I know her terms. I'll keep them."
 
-Sasuke was quiet a long while. The seam hummed in the air beside him, a thin dark line of home. In the trees behind Jūgo, the night noises were starting: the deep booming from the river, the slow crickets.
+Sasuke rubbed his eyes with the back of a dusty wrist and leaned on the nearest tree. The seam hummed in the air beside him, a thin dark line of home. In the trees behind Jūgo, the night noises were starting: the deep booming from the river, the slow crickets.
 
 "Why?" Sasuke said.
 

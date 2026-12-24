@@ -114,7 +114,7 @@ Ishiki straightened. When he spoke, his voice was the same soft, mild voice he h
 
 "Then that is one of ours," he said. "Ōtsutsuki. Or one of the ones who call themselves Ōtsutsuki now. It is how it is done.
 
-You come to a world with people on it. You plant the seed on a high place, where it can drink. It roots into the whole world, every river and every field, and every person. It takes a long time to grow. Centuries, sometimes. While it grows, the people go on living under it and think it is a holy tree."
+"You come to a world with people on it. You plant the seed on a high place, where it can drink. It roots into the whole world, every river and every field, and every person. It takes a long time to grow. Centuries, sometimes. While it grows, the people go on living under it and think it is a holy tree."
 
 His hands, folded in his lap, had tightened on each other.
 

@@ -124,7 +124,7 @@ Once it tried to go round the whole channel and come at the island from behind, 
 
 Each time it touched the ice, it learned something. Hisame could feel it learning. Each time it came a little more slowly. A little more carefully. Like a hand feeling along a wall in the dark.
 
-Hisame's hands had gone past cold. She could not feel them at all now. When she glanced down, the skin on her fingers had gone a dull waxy gray, and there were blisters coming up along the knuckles, white and hard, the same blisters she remembered from the winter the Count had branded her and she had held a burning iron to her own shoulder to take the mark off.
+Hisame's hands had gone past cold. She could not feel them at all now. When she glanced down, the skin on her fingers had gone a dull waxy gray, and there were blisters coming up along the knuckles, white and hard, the same blisters she remembered from the winter the Count had branded her and she had laid her own palm on a stove iron to take the mark off.
 
 She kept her hands on the ice.
 
@@ -156,7 +156,7 @@ The Tide came down the channel between the two cliffs of ice. Slowly. It touched
 
 Then it opened.
 
-The green parted down the middle. The green parted down the middle and drew back on either side, and the *Sagi* came down out of it, gently, in its silver bubble of air, and settled on the white ice of the road with a soft wooden knock, upright, dripping, every oar still in its lock.
+The green parted down the middle and drew back on either side, and the *Sagi* came down out of it, gently, in its silver bubble of air, and settled on the white ice of the road with a soft wooden knock, upright, dripping, every oar still in its lock.
 
 Isaribi stood up in the stern, soaked to the skin, her gray hair plastered to her skull, and stared round at them all. Then she began, very loudly and at great length, to swear.
 

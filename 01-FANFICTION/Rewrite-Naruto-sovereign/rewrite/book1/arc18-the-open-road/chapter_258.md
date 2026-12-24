@@ -50,7 +50,7 @@ When it was done and she'd been posted back out to the yard with a hen to chase,
 
 Naruto read it twice. "Shun? The Red who freezes on the ladder?"
 
-"He froze once on the ladder. In the hole under Iron he climbed it with his eyes shut and kept us alive." Sasuke tapped the name. "He feels holes. He felt the second one in the walker before anyone else. If something on the other side is hiding, he'll find it before you smell it."
+"He froze once on the ladder. In the hole under Kōzan he climbed it with his eyes shut and kept us alive." Sasuke tapped the name. "He feels holes. He felt the second one in the walker before anyone else. If something on the other side is hiding, he'll find it before you smell it."
 
 *Rude,* said Kurama.
 
@@ -96,7 +96,7 @@ The fourth finger. She picked the bandage roll up and set it down again. "Kakash
 
 "Then I pull." She folded her hands. "Somebody has to be here to count you back."
 
-Sasuke was quiet for a while. Rain began to drum on the roof, soft at first, then harder, and somewhere upstairs a shutter knocked until someone fixed it.
+Sasuke said nothing. Rain began to drum on the roof, soft at first, then harder, and somewhere upstairs a shutter knocked until someone fixed it.
 
 "Yes," he said. "All four."
 
@@ -132,9 +132,9 @@ He put one finger on the slate. "Five go. Five come back. Then I tell them what'
 
 "Together is ten chairs. This is a door in my yard."
 
-Minato didn't answer for a long time. Naruto stood by the stove with the kettle in his hand and felt the fox go very still.
+Minato was silent. Naruto stood by the stove with the kettle in his hand and felt the fox go very still.
 
-"There are villages," Sasuke said, more quietly, "because Naruto and I let them be villages. I said it at that table, in front of all of them, and none of them argued. You don't have to like it. I'm telling you what happens first."
+"I kept the moon from them for eight years," Sasuke said, more quietly. "This is one day. You don't have to like it. I'm telling you what happens first, and I'm telling you before it happens. That's new, for me."
 
 Minato turned to Naruto.
 

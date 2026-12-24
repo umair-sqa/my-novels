@@ -22,7 +22,7 @@ He made himself think.
 
 That had always been the trick of it. In the years with the eye he had never needed to; the eye thought for him, faster than he could, and showed him the answer while his body was still catching up. He had let it. He had leaned on it, and grown used to leaning.
 
-Now he had two plain eyes and a head that had been working without help for most of a year. They had been a slow year, and a good one.
+Now he had two plain eyes and a head that had been working without help for twelve years. The first had been the slow one, and he had been grateful for it since.
 
 So. Cold, and wind, with neither sun nor shelter in sight. People in light summer clothes, some barefoot. A man could last an hour out here, maybe two. A child less. The woman with the green scarf, perhaps half that, from the look of her feet.
 

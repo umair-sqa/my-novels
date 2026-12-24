@@ -48,13 +48,23 @@ There was no arguing with her. Akane had known that since the first week on the 
 
 "You can't count it and hold it," Akane said anyway. "You're tired. You've been down here eighty days."
 
-"Eighty-one." Haruka's hand stayed on the rail. "I have counted this stone for twenty years. I can count it for an hour more."
+"Eighty-seven." Haruka's hand stayed on the rail. "I counted for the Count for eleven years. I can count it for an hour more."
 
 "And then what?"
 
 Haruka let that go by.
 
 Akane said nothing more. She knelt in the water beside her mother and put her own hand over her mother's on the rail, and held it there, and her mother let her, for the length of three breaths of the stone.
+
+"I gave it the wrong number," Haruka said, too low for anyone else. "Three too many. It would have put him on a dead stone and lost its month."
+
+Akane thought about it. She thought about who had shouted for Naruto.
+
+"We pulled it off him," she said. "It went early."
+
+"Yes. And he has the rest of his arm." Her mother's thumb moved once across her knuckles. "I'd not trade back."
+
+The stone breathed under them.
 
 "Your hands are cold," Haruka said.
 

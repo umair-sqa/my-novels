@@ -16,7 +16,7 @@ Behind them, at the fires, the people holding them had stopped too. Farmers. A w
 
 And beside the stone, the clerk.
 
-He was a narrow man in a black coat with fogged spectacles and an open book under his arm, and he was holding Madara's own note in his fingers, and he had not run. Madara noted that. Most men ran.
+He was a square man in a black coat with fogged spectacles and an open book under his arm, and he was holding Madara's own note in his fingers, and he had not run. Madara noted that. Most men ran.
 
 "Clerk," he said.
 
@@ -114,7 +114,7 @@ Sasuke's face changed. Very slightly, around the mouth.
 
 He had sat up through a great many of those nights, on his mountain, with the turning in his belly and the counting coming up through it, small and steady. He had not expected it to matter to him. It had mattered.
 
-"On the twenty-sixth she said eighty," Madara went on, "and then the lock broke, and then I heard her counting rungs. Four hundred and some." He stopped. "Then nothing."
+"On the twenty-sixth she said eighty," Madara went on, "and the lock had seventy-seven left in it. I heard both. She had never been wrong before. Then the lock broke, and then I heard her counting rungs. Four hundred and some." He stopped. "Then nothing."
 
 Sasuke's hand had closed on the strap of his sword.
 

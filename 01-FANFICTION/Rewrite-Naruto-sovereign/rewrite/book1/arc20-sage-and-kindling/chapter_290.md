@@ -1,6 +1,6 @@
 # Chapter 290: Root
 
-*29 June, year thirteen, from the small hours until sunrise. Greenreach: the line of moon stones at the edge of the plain, the bull standing on it, and the empty clearing behind.*
+*28 June, year thirteen, from the small hours until sunrise. Greenreach: the line of moon stones at the edge of the plain, the bull standing on it, and the empty clearing behind.*
 
 It came through the bull's hide into Jūgo's palm, cold, sudden, from everywhere at once: water coming up through sand when you push your hand down on a wet beach.
 

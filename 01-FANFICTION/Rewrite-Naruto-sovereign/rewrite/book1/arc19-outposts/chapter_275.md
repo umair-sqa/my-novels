@@ -118,7 +118,7 @@ Sasuke turned that over.
 
 On the fourteenth, the third pair held for a minute.
 
-It was the fourteenth, a bright cold morning with frost on the yard fence. Masu had made them heavier, and filed the inside of the steel smooth, and Sasuke had drawn the ring along the whole bar a second time, more slowly, with the gap in the third ring and the square sitting in it.
+It was a bright cold morning with frost on the yard fence. Masu had made them heavier, and filed the inside of the steel smooth, and Sasuke had drawn the ring along the whole bar a second time, more slowly, with the gap in the third ring and the square sitting in it.
 
 Kakashi went through the seam with his ring on his back and a kunai in his hand. Karin counted down from the fence.
 
@@ -140,7 +140,7 @@ Karin let out a long breath and leaned on the fence.
 
 On the nineteenth, the fourth pair held for an hour.
 
-That was the nineteenth. By then they had learned three more things. The rings had to stand on bare earth, never on stone, because stone drank the chakra out of them.
+By then they had learned three more things. The rings had to stand on bare earth, never on stone, because stone drank the chakra out of them.
 
 They had to face each other, as near as anyone could judge between two worlds, and Hibiki had worked out a way to judge it with a string and the Greenreach sun. And the square in the gap had to be drawn last, after the rest of the ring was cold, by Sasuke, with the eye open.
 

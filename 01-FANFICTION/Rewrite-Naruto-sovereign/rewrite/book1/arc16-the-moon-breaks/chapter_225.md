@@ -40,11 +40,11 @@ Kaito was Sayo's line. Haruka had said so in front of everyone.
 
 So was he.
 
-Nobody had said that. Haruka hadn't, or Okabe. Masu, fitting the test cuff on him in January, had held his wrist in her rough fingers for a long time without speaking, and then said nothing either.
+Haruka had never said that part. She had gone down the well with it. Masu, fitting the test cuff on him in January, had held his wrist in her rough fingers for a long time without speaking, and then said nothing either.
 
 After March, everyone watched Kaito, and put guards on Kaito's door. Daichi stood his watch at the north gate every night, spear on his shoulder, and waited for someone to turn round and say *and you*.
 
-Nobody turned round.
+Akane had said it, in the end, at the gate, with her back to them.
 
 Then Kaito had come back from the gate two days ago and sat down on the woodshed step beside him with his knife and his whetstone, and told him what the monk had said at Iron.
 
@@ -52,7 +52,7 @@ Then Kaito had come back from the gate two days ago and sat down on the woodshed
 
 Daichi had sat very still on the step.
 
-If it was true, then he was the one nobody was watching. The gap in the fence. The door with no lock. And the safest place for a door with no lock was right next to Sasuke and Naruto, at the bottom of the hole, where the thing that wanted him would have to come through them first.
+If it was true, then he was a door, and the door was one thin wall away from his sister. Two forge boys on the step would not hold it. The safest place for a door like that was right next to Sasuke and Naruto, at the bottom of the hole, where the thing that wanted him would have to come through them first.
 
 That was what he had told himself, packing in the dark.
 
@@ -90,13 +90,15 @@ Then a hand came up out of the pool.
 
 ---
 
-He knew what they were. Everybody on the land knew what they were. He had stood the long-house yard on the thirtieth of March with Yuzu behind him, and seen them come up out of the well water and the rain barrels and the drains, white and wet and grasping, and he had held one off his sister with his spear until a Red came and cut it.
+He knew what they were. Everybody on the land knew what they were. He had stood the long-house yard on the thirtieth of March with Yuzu behind him, and seen them come up out of the well water and the rain barrels and the drains, black and wet and grasping, and he had held one off his sister with his spear until a Red came and cut it.
 
 His legs had him standing before he decided to stand. His pack was in the grass. His spear was on the land, leaning by the door at home, because the spear belonged to the gate and he had not wanted to take what wasn't his.
 
 He had his arms.
 
-The first hand came out of the pool to the wrist, and then to the elbow, white and smooth and boneless-looking, and grabbed for his ankle. He kicked it. It let go and grabbed again. Two more came up out of the grass on his left, out of the earth itself, pushing up through the roots, and closed on the hem of his trousers.
+The first hand came out of the pool to the wrist, and then to the elbow, smooth and boneless-looking. The ones in March had been black. This one was white, and faster.
+
+It grabbed for his ankle. He kicked it. It let go and grabbed again. Two more came up out of the grass on his left, out of the earth itself, pushing up through the roots, and closed on the hem of his trousers.
 
 Kaito had told him how, in the forge yard. *Don't push. Let it want to hit something.*
 

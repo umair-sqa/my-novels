@@ -114,7 +114,7 @@ It was slower than it should have been and faster than he'd guessed. The ring wa
 
 "Yamada house. Seven. The grandmother's carried. Go."
 
-"Mina, your mother's already through. Go, love."
+"Chie, your mother's already through. Go, love."
 
 Naruto's clones ran the lane between the bench-house and the ring with children on their backs and grandmothers in their arms. Two of them carried Tane's sick man through still lying in his cot, with Tane walking alongside holding his wrist. One of them carried the rooster.
 

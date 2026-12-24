@@ -24,7 +24,7 @@ They watched her pin the notice. When she stepped back, they all leaned forward 
 
 "It rained the whole time I was there," said Hibiki. "Three days. It's warm. You can stand in it."
 
-The woman turned to her husband. They did not say anything to each other. He shifted the boy higher on his back.
+The woman turned to her husband. They said nothing to each other. He shifted the boy higher on his back.
 
 At half past six Okabe backed out through the bench-house door with the long table on his shoulder, and Hibiki ran to take the other end.
 
@@ -68,7 +68,7 @@ Okabe chewed on that for a long breath. Then he nodded at Hibiki, and Hibiki wro
 
 The two old women under the blanket were sisters, Fumiko and Setsu, from Mist, from a fishing village on an island that no longer had a fishing village. They wanted to live by a river. They wanted, Setsu said, to die by one, in about twenty years, and not before.
 
-The young man with the hoe was named Ryō. He was from the land. He had been born here, in the first winter, in the long-house, and he had never been anywhere else.
+The young man with the hoe was named Ryō. He was from the land. He had been carried in on somebody's back in the first winter, three years old, and he remembered nowhere else.
 
 "Somebody has to be first," he said, when she asked him why.
 
@@ -103,6 +103,38 @@ The man stood there a moment longer with his hands on the ledger. Then he took t
 Okabe put his spectacles back on.
 
 "Next," he said.
+
+---
+
+At half past ten the table began to walk.
+
+It had stood in the wind since six, and now one leg had worked loose in the frozen ground. Every time Hibiki wrote a long name, the ink jumped.
+
+"Don't lean on it," somebody said, and a young man got down on his knees under the boards with a mallet.
+
+It was Daichi, from the long-house. She hadn't seen him up close since June. His left sleeve ended in a steel cup that Masu had made him, plain and gray, with a slot cut across the end. His sister Yuzu stood over him with a pocketful of wedges.
+
+"What's the slot for?" said Hibiki, before she could stop herself.
+
+"Nobody knows," said Daichi, from under the table. "Masu said I'd find out. I've tried a fork in it. I've tried a rake."
+
+"He tried a spoon," said Yuzu. "At dinner. In front of people."
+
+He held out his right hand for a wedge, and then looked at it, and at the mallet, which he would have to put down to take it. Hibiki saw him see it. His jaw went tight. Yuzu had already started to kneel.
+
+"No," said Daichi. "Give it here. Put it in the slot."
+
+She slid the wedge into the steel. It fitted like a key. He set the point of it against the foot of the leg, with his wrist, and it stayed there by itself, waiting to be hit.
+
+He hit it. Four blows. The table stood still.
+
+For a breath or two nothing moved under there.
+
+"Huh," said Daichi.
+
+He crawled out backward with frost on his knees. He turned the cup over in the light, once, and then he went off along the table to see about the other three legs, and Yuzu went after him with her pocket rattling.
+
+Hibiki wrote the next name. The ink stayed where she put it.
 
 ---
 
@@ -172,6 +204,6 @@ The boy from the mill. She said them all, every one, in the order they had come,
 
 When she was done, she opened her eyes.
 
-Okabe had kept count on his fingers, and then on a scrap of paper, in tally marks.
+Okabe had kept count on his fingers, and then on a scrap of paper, in tally marks. He studied the marks for a while. He had written that number once before, in July, at the foot of the other column.
 
 "Three hundred and twelve," he said.

@@ -110,7 +110,7 @@ He put his hand flat on his side, over the stitches.
 
 "And the thread goes where?"
 
-"Where she came from. Behind the seal your people set." He nodded at the sky, at the thin moon coming up over the east lane. "If you two push her down it, she'll go. She won't be able to help it. And the husk, if I give it up, goes with her and closes the door behind."
+"Where she came from. Behind the door Hamura shut." He nodded at the sky, at the thin moon coming up over the east lane. "If you two push her down it, she'll go. She won't be able to help it. And the husk, if I give it up, goes with her and closes the door behind."
 
 ---
 

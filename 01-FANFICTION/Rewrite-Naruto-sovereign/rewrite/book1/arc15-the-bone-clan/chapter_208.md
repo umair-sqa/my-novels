@@ -70,7 +70,7 @@ The voice was the same voice. Low, slow, with the coast burr in it. But a second
 
 "Who are you," Sasuke said.
 
-"This man is Jigen. He is a monk of the southern coast, and a kind one. He has carried me through two winters." The monk turned the beads once. "I have had a great many names. The one I prefer is Ishiki."
+"This man is Jigen. He is a monk of the southern coast, and a kind one. He has carried me through two winters." The monk smiled at that. "I have had a great many names. The one I prefer is Ishiki."
 
 "What are you?"
 
@@ -144,7 +144,7 @@ The name sat in the hollow between them. He had never said it aloud on the land.
 
 He heard Naruto let out a breath.
 
-"I felt it," Ishiki said. "When you opened that door. I was very far away, in the south, in a body I had borrowed from a fisherman who was dying anyway. I felt the sky open and close. I knew someone had gone up. I knew someone had seen." He turned the beads. "It took me a long time to find which someone. I am slower than I was."
+"I felt it," Ishiki said. "When you opened that door. I was very far away, in the south, in a body I had borrowed from a fisherman who was dying anyway. I felt the sky open and close. I knew someone had gone up. I knew someone had seen." He sighed. "It took me a long time to find which someone. I am slower than I was."
 
 "Why come now?"
 
@@ -196,7 +196,7 @@ Naruto's fists were closed on his knees. The sage chakra had gone out of him; he
 
 "From where?" Ishiki spread his hands, the beads swinging. "You have tried the well. You found stone. It has a road under your land that you cannot see and cannot feel, a road the old Count built for it, and it moves along that road at its pleasure. I cannot see it either. I am only telling you what it wants."
 
-Sasuke let the rings fade. The world came back to its colors: green bank, gray stone, the monk's brown face and patched gray robe.
+Sasuke let the rings fade. The world came back to its colors: green bank, gray stone, the monk's brown face.
 
 "Why," he said.
 
@@ -212,6 +212,6 @@ It was a small thing. The skin tightened beneath the eyes. A line deepened at th
 
 "When the fruit came, she did not share it. She cut me down and left me to die in the dirt and took it all for herself. Everything you are, every chakra in every one of you, came out of that theft."
 
-He leaned back against the bank. His fingers loosened around the beads. The lines around his eyes deepened, and his shoulders sank against the earth. Jigen's face settled into the worn features of a tired old man.
+He leaned back against the bank. The lines around his eyes deepened, and his shoulders sank against the earth. Jigen's face settled into the worn features of a tired old man.
 
 "She ate what was mine," he said.

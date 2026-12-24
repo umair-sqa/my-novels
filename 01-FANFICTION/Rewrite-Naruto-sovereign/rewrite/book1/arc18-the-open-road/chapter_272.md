@@ -4,7 +4,7 @@
 
 "Sit down," said Madara. "You're dripping dark on my rock."
 
-Sasuke looked down. There was nothing on him. But the cold of the between was still coming off his cloak in a faint gray haze, and where it touched the warm red stone the stone went pale for a moment and then flushed red again.
+Sasuke looked down. There was nothing on him. But the cold of the between was still coming off his cloak in a faint gray haze, and where it touched the warm red stone the stone went pale and then flushed red again.
 
 He sat down on the ledge, close enough to reach the old man, with the fire between them.
 
@@ -18,7 +18,7 @@ Madara pushed the flat stone with the second fish across the rock toward him wit
 
 "Sakura," said Madara, "is not here." But he pulled the stone back, and took the fish off it with his fingers, and ate it himself, slowly, picking out the fine bones and dropping them into the fire.
 
-Sasuke unwrapped a rice ball from his bag. He held it for a moment. Then he broke it in half and held out one half across the fire.
+Sasuke unwrapped a rice ball from his bag. He weighed it in his palm. Then he broke it in half and held out one half across the fire.
 
 Madara stopped chewing and studied it.
 
@@ -36,7 +36,7 @@ He took it. He ate it in three bites, with his eyes half shut.
 
 For a while neither of them talked.
 
-The small white sun had gone down behind the western mesas while Sasuke sat there, faster than any sun had a right to go. The canyon had filled up with shadow from the bottom, and the river had gone dark, and the red cliffs on the far side glowed for a while, deep and dull, and then went out. The stars came. Every one of them was a stranger.
+The small white sun had gone down behind the western mesas while Sasuke sat there, faster than any sun had a right to go. The canyon had filled up with shadow from the bottom, and the river had gone dark, and the red cliffs on the far side glowed, deep and dull, and then went out. The stars came. Every one of them was a stranger.
 
 He felt Madara watching him in the firelight.
 
@@ -96,7 +96,7 @@ The fire had burned down. Madara fed it two more lengths of the twisted gray woo
 
 "Why?"
 
-Madara was quiet for a while.
+Madara poked the fire.
 
 "Because I am eighty-three," he said, "and my knee hurts, and my eyes hurt, and some night I am going to lie down on a ledge in a world nobody has named and not get up. And when that happens, everything on this slate goes with me. Every road I walked. Every mend." He looked at Sasuke across the fire. "Unless somebody else has walked them first."
 

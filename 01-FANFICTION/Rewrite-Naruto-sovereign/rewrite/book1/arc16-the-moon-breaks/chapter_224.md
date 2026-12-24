@@ -1,24 +1,26 @@
 # Chapter 224: The Road North
 
-*22 to 24 June, year twelve. Cold under the mountains whatever the season, water ticking in the drain stones; road nine, north of the fourth shaft at Kōzan.*
+*21 to 25 June, year twelve. Cold under the mountains whatever the season, water ticking in the drain stones; road nine, north of the fourth shaft at Kōzan.*
 
 ---
 
-The gate opened on the morning of the twenty-second in a stand of pines above the Kōzan workings, and the whole column walked out of the land and into mountain air in fifteen steps.
+It was a day and a half to Kōzan, and they walked it.
 
-Naruto went through last, after the mules. He liked going last through Sasuke's gates. You got to see everybody's face on the other side.
+Naruto went last, after the mules. He liked going last. You got to see everybody's backs, and a back told you early who was going to need carrying.
 
-Kurotsuchi's tunnelers came out grinning and stamping, the way Stone people always did when they smelled rock.
+Kurotsuchi's tunnelers went grinning and stamping, louder with every mile, the way Stone people always did when they smelled rock.
 
-The Rain's three came out quiet and blinked at the sky. Kurogane's twenty came out in step. The Reds came out in their two lines, and the youngest of them, a skinny girl called Nanami, turned round on the far side to stare at the hole in the air closing behind her with her mouth open, until Akane said her name.
+The Rain's three walked quiet and watched the sky. Kurogane's twenty walked in step. The Reds kept their two lines, and at the last bend in the valley the youngest of them turned round to stare at the smoke of the land, very small and flat behind them, until Akane said her name.
 
-Sasuke came out ahead of Naruto, with one hand on the edge of the gate, and stood very still for a breath when it closed.
+Kurama complained about the dust for eleven miles and then slept for nine, which was the best part of the walk.
+
+They slept in a stand of pines above the workings on the night of the twenty-second. At first light Sasuke was already up, one hand on a mule's strap. He had walked the whole road holding it.
 
 "Good?" Naruto said.
 
 "Good."
 
-Naruto could feel the chakra draining out of him in a steady pull. It came back. It always came back. He didn't say anything about it.
+Naruto didn't say anything about the strap.
 
 The fourth shaft was a black square in the side of the hill, half hidden behind a slag heap, with a timber frame round its mouth so rotten you could put a thumb through it. Kurotsuchi walked up to it and put her palm flat on the rock beside the frame and closed her eyes.
 
@@ -124,7 +126,7 @@ Sasuke put the cloth back on. "I'm not."
 
 ---
 
-The second fall was smaller and took less than half a day. By evening on the twenty-third they were past it, and the road went on, straight and wet and patient, north.
+The second fall was smaller and took less than half a day. By evening on the twenty-fourth they were past it, and the road went on, straight and wet and patient, north.
 
 They slept in shifts at the halts. Kurogane posted his samurai at both ends of every halt, spears grounded, faces turned outward. The Rain envoy's three walked ahead of the column in turns, tapping the walls with short rods and listening. Akane walked the Reds through the count every few hours, up and down the walls of the halts with their eyes shut.
 
@@ -154,13 +156,13 @@ Akane held his gaze a long while.
 
 ---
 
-Early on the twenty-fourth, a runner caught them.
+Early on the twenty-fifth, a runner caught them.
 
 They heard him before they saw him: feet, fast, a lot faster than anybody should run in a tunnel with a lamp, coming up the road behind them. Kurogane's rear guard turned with spears down. Then the lamp came round the last turn, and it was one of Darui's young lightning ninja, a boy with burned-short hair and a Cloud headband, gasping, soaked to the waist from the drain water.
 
 He saw Naruto and ran straight to him.
 
-"From the land," he got out. "From Kakashi. Message." He was holding a strip of paper in his fist, wet and folded small. He pushed it at Naruto. "Sent me yesterday at dawn... ran the north road... didn't stop..."
+"From the land," he got out. "From Kakashi. Message." He was holding a strip of paper in his fist, wet and folded small. He pushed it at Naruto. "Sent me two days back, at dawn... ran the north road... didn't stop..."
 
 Naruto unfolded it.
 
@@ -170,7 +172,7 @@ Kakashi's handwriting, fast and slanted.
 
 Naruto went through it twice and passed it to Sasuke, who read it with his right eye, very close to the lamp, and went still.
 
-"Daichi," said Akane. She had come up behind them. "From the first drill line?"
+"Daichi," said Akane. She had come up behind them. "The other one."
 
 "He wanted to come," said Naruto. "Kakashi said no."
 
@@ -178,7 +180,7 @@ Akane's face did something, fast, and was smooth again. "He knows the count. Mot
 
 She stopped.
 
-Sasuke folded the paper in half. "The north road reaches Kōzan in a day and a half on foot. If he left on the night of the twenty-second, he'd have reached the shaft last night."
+Sasuke folded the paper in half. "The north road reaches Kōzan in a day and a half on foot. If he left on the night of the twenty-second, he'd have reached the shaft the night before last."
 
 "He didn't come down it," said Kurotsuchi. "My last two are at the mouth. They'd have stopped him."
 

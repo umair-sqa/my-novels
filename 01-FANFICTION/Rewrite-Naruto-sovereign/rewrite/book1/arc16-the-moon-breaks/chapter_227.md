@@ -10,7 +10,7 @@ Haruka sat with her back against it and her legs in the water and counted.
 
 It was a small sound. A man with good ears, sitting where she sat, would have taken it for water dripping somewhere off in the dark. It came up through the stone into her spine, a tiny dry click, and then nothing, and then after a while another. Each click came a little sooner than the last.
 
-She had learned that in the Count's deep shaft, twenty years ago, without knowing she was learning anything. She had learned it again down here, properly, in the eighty-one days since she came down road nine with the will's hand on her shoulder.
+She had learned that in the Count's deep shaft, across eleven years, without knowing she was learning anything. She had learned it again down here, properly, in the month since the will had brought her off the ladder.
 
 *Two hundred and ninety-one.*
 
@@ -28,7 +28,7 @@ She had never seen it. Her eyes had given her nothing for years, neither light n
 
 It made no sound when it was still. It was a hole in the room. It sat on the stone ledge to her right, a pace away, and cold came off it, heavy and damp from the wet stone, and sometimes, when it was thinking, the water round its feet went perfectly flat.
 
-It had gone away for a while tonight. She had felt it go, down into the water and out of the room. It had not done that in eighty-one days.
+It had gone away for a while tonight. She had felt it go, down into the water and out of the room. It had not done that in eighty-seven days.
 
 Now it was back.
 
@@ -70,7 +70,7 @@ Haruka said nothing.
 
 "You knew her."
 
-"I knew her for three weeks," said Haruka. "In the Count's Well. Twelve years ago, a little before the land took it. They put her in the cell beside mine on the long gallery, and she talked through the wall every night about the sea."
+"I knew her for three weeks," said Haruka. "In the Count's Well. Twelve years ago, the last winter before the land. They put her in the cell beside mine on the long gallery, and she talked through the wall every night about the sea."
 
 She turned her head toward the young man in the water. "She had a voice like yours. She talked about you. And about your sister. She said you held on to things."
 
@@ -84,19 +84,19 @@ She had never told anyone on the land. There had been no one it belonged to, unt
 
 A sound came out of Daichi that was not a word.
 
-"Sayo's line," said the will, "is the oldest line of the bone clan that the Count ever bought. Older than the other boy's. The other boy is a branch of it. This one is the root." It shifted on the ledge. The water round it went flat. "They put all their guards round the branch. They forgot the root was walking about on its own."
+"Sayo's line," said the will, "is the oldest line of the bone clan that the Count ever bought. Older than the other boy's. The other boy is a branch of it. This one is the root." It shifted on the ledge. The water round it went flat. "They had guards for the branch. The root climbed out of a window."
 
-"They forgot nothing," said Haruka. "Nobody told them."
+"To keep you off his sister," said Haruka.
 
-"You could have."
+"You knew what he was. In March. You let them watch the wrong boy."
 
 "Yes."
 
 The will was quiet for a moment. She felt it turn its attention on her, the cold of it sharpening.
 
-"Why didn't you?"
+"Why?"
 
-"Because the boy has a sister," said Haruka, "and I wanted him to have one more year of being nobody in particular." She put her hand on her shoulder. "I know what it is to be somebody's particular thing. I was one for twenty years."
+"Because the boy has a sister," said Haruka, "and I wanted him to have one more year of being nobody in particular." She put her hand on her shoulder. "I know what it is to be somebody's particular thing. I was one for eleven years."
 
 ---
 
@@ -114,9 +114,9 @@ The will felt it too.
 
 Haruka said nothing.
 
-"You will tell me," the will said, "or I will put the boy's hand on the stone at every click from now until the breath, one after another. And each wrong time, the stone will remember, and the lock will close a little tighter. You've counted it for twenty years. You know what happens if it closes."
+"You will tell me," the will said, "or I will put the boy's hand on the stone at every click from now until the breath, one after another. And each wrong time, the stone will remember, and the lock will close a little tighter. You've counted it for eleven years. You know what happens if it closes."
 
-She knew. A hundred years. The monk had said it, on the land, in May, and Hotaru had sent it down the thread to her, bead by bead. A hundred years shut, and Kaguya awake in her room on the moon behind it, waiting, with nothing to do but think.
+She knew. A hundred years. The stone had told her that itself. Every time the will had laid some poor drowned hand on it to try, the clicks had drawn a little further apart. A hundred years shut, and Kaguya awake in her room on the moon behind it, waiting, with nothing to do but think.
 
 "If you do that," said Haruka, "you lose her for a hundred years."
 
@@ -190,7 +190,7 @@ She thought about the boy in the water beside her, Sayo's boy, with his bone out
 
 She thought about the old seal the Count's masons had put across its mouth at the top, under the eleven plates, which was a trap more than a lock: opened wrong, it brought the shaft down.
 
-She had found the pattern of it in the iron on her first night, with her fingers, and spent eighty-one days working out what it was. She thought about what one breath of the lock could do to a seal like that, if someone who knew both counts was sitting in the right place when it came.
+She had found the pattern of it in the iron on her first night in this room, with her fingers, and spent a month working out what it was. She thought about what one breath of the lock could do to a seal like that, if someone who knew both counts was sitting in the right place when it came.
 
 She thought about her daughter, on rung three hundred and seventy, hanging in the dark.
 
@@ -210,14 +210,16 @@ Above, after a moment, the chain started again. She heard the count resume, stea
 
 "Then you'd better know when the breath comes," said Haruka. "Hadn't you."
 
-The will said nothing. She felt it hold very still on its ledge, all its attention on her. Waiting for her to give it the number. As it had waited, every night, for eighty-one nights. As the Count had waited, before it, for twenty years.
+The will said nothing. She felt it hold very still on its ledge, all its attention on her. Waiting for her to give it the number. As it had waited, every night, for eighty-seven nights. As the Count had waited, before it, for eleven years.
 
 Daichi was breathing fast beside her in the water. She put out her hand, in the dark, and found his shoulder, and left her hand there.
 
 "Count with me," she said to him, very low.
 
+Seventy-seven clicks left. She had it as plainly as her own pulse. A hand laid down three counts late would find a dead stone, and the thing beside her would have nothing for a month but a lock that liked it less.
+
 Then she lifted her face, up toward the mouth of the shaft and the long chain of small voices coming down it, toward the one at the bottom that she would have known anywhere.
 
-And she said the number aloud, clearly, upward into the dark, where her daughter was.
+And she said a number aloud, clearly, upward into the dark, where her daughter was, and where the will could hear it.
 
 "Eighty."

@@ -10,7 +10,7 @@ She had the cane in her left hand and the fork in her right. She did not remembe
 
 "Ring," she said.
 
-It came out of her flat and loud, as her mother had said it on the drill yard for twenty years, and the guard moved.
+It came out of her flat and loud, as her mother had said it on the drill yard for nine years, and the guard moved.
 
 ---
 
@@ -18,7 +18,7 @@ They had drilled the ring a hundred times. Never for this. For bandits on the so
 
 Today the thing in the middle was Sasuke.
 
-He was still on his knees by the stone with Kirie beside him holding the register, his left eye shut and running blood. He had not stood up. He had not stopped. Kirie had not stopped reading. Akane heard her voice behind her, steady and hoarse, reading the names off the west farms while the white came across the field toward them.
+He was still on his knees by the stone with Kirie beside him holding the register, his left eye shut. He had not stood up. He had not stopped. Kirie had not stopped reading. Akane heard her voice behind her, steady and hoarse, reading the names off the west farms while the white came across the field toward them.
 
 The eight Purples took the four corners, two to a post. They dropped to their knees and put their palms on the ground.
 
@@ -76,6 +76,18 @@ The two Purples at the south post sagged forward onto their hands.
 
 They rested. They went back.
 
+Suzu had the west post.
+
+The ground there had thawed under the Purples' knees and gone soft, and twice the post had sunk. So she lay on her stomach behind them with both arms stretched out and kept it hard. It was all she could do. Kaguya's cold was bigger than hers by the size of the sky. But this one yard was Suzu's, and she let nothing creep in.
+
+By dark her fingers were white and she couldn't close them. Akane set the cane against her shoulder, gently, so she would know who it was.
+
+"Rest," said Akane.
+
+"If I stop, it's hers," said Suzu.
+
+Akane left her there.
+
 ---
 
 By full dark the ring was the only warm place on the land.
@@ -130,7 +142,7 @@ He kept his palms on the ground. He held the east face of the wall until the gra
 
 Akane stood over them until it was done. Then she went on down the line.
 
-The cane tapped on the frozen ground in front of her. It had been her mother's for thirty years. Haruka had walked the drill yard with it every morning, blind, tapping out the lines of the Reds and the Purples and knowing by the sound of their feet who was tired and who was lying about it.
+The cane tapped on the frozen ground in front of her. It had been her mother's for nine years. Haruka had walked the drill yard with it every morning, blind, tapping out the lines of the Reds and the Purples and knowing by the sound of their feet who was tired and who was lying about it.
 
 Akane had never wanted to carry it. She carried it now because her hand had found it in the mud the night of the stone and would not let go.
 

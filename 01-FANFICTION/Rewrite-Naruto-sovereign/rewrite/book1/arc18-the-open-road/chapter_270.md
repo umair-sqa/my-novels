@@ -120,7 +120,7 @@ Madara.
 
 ---
 
-He hung there for a while at the branching, with the road under his attention like a hand on a warm wall, and he thought about what he was doing.
+He hung there at the branching, with the road under his attention like a hand on a warm wall, and he thought about what he was doing.
 
 He could go back. He was an hour in, maybe less; time was hard to hold here.
 
@@ -146,7 +146,7 @@ It was the only word he had for it.
 
 For a stretch of perhaps fifty paces the red was brighter, sharper, and when he looked closely with the eye he saw the reason. The old road had been dead here, gray and broken, and somebody had mended it. Somebody had taken the two broken ends and put them back together, with a seam of their own chakra down the join, thick and dark and ringed, holding it.
 
-He stopped and looked at the mend for a long time.
+He stopped and looked at the mend.
 
 He had not known that could be done. He had not thought of it. He had been finding roads all summer and walking them or not walking them. It had not once crossed his mind that a dead one could be made to carry weight again.
 

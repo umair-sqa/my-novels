@@ -56,11 +56,13 @@ Kakashi's face did something small. "Everyone with a brand, I think."
 
 Kenzō turned and looked down the north lane, and understood what that meant.
 
-There were three hundred and twelve people on Okabe's register with the Count's mark somewhere on their bodies. Kenzō knew the number because he had stood beside Okabe in April and watched him count it twice.
+There were two hundred and seventy people on Okabe's register with the Count's mark somewhere on their bodies. Kenzō knew the number because he had stood beside Okabe in April and watched him count it twice.
 
-Most of them lived in the north lane. They had come out of the Well and the shafts and the Count's work camps in year one, and the land had given them houses and a lane, and Masu had made cuffs for every one of them she could.
+Most of them lived in the north lane. They had come out of the Well and the shafts and the Count's work camps in year three, and the land had given them houses and a lane. Sasuke had offered every one of them the cut. They had seen what forty in one morning did to his eyes, and they had said next year, and gone on saying it.
 
-She could not make three hundred and twelve cuffs in three months. She had made sixty.
+So Masu had made them cuffs, as many as she could.
+
+She could not make two hundred and seventy cuffs in three months. She had made sixty.
 
 ---
 

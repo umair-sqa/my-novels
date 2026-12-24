@@ -138,7 +138,7 @@ Ishiki was quiet for a while. His beads clicked once in his fingers and stopped.
 
 "She cannot come down herself," he said at last.
 
-"Her body is still in the room on the moon, behind the seal your Uchiha set eight years ago, and the seal holds. But a tree grown from her own husk is a kind of body too." He let out a long breath. "So she is sending down what she can. A little at a time. Down the last thread Hamura's lock left open."
+"Her body is still in the room on the moon, behind the door your Uchiha stood in front of eight years ago, and the door holds. But a tree grown from her own husk is a kind of body too." He let out a long breath. "So she is sending down what she can. A little at a time. Down the last thread Hamura's lock left open."
 
 "What is it?" said Ren. "What's she sending?"
 

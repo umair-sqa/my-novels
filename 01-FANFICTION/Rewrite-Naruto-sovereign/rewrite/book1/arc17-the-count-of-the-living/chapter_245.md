@@ -14,7 +14,7 @@ It opened wide, top to bottom, and gray dust came pouring out of it in a long gr
 
 Then Sasuke came out.
 
-He came out walking. He had Madara's arm across his shoulders and Madara's weight on his hip, and he was half carrying, half dragging the old man, and his left eye was a wet red hole in his face. He took three steps onto the trodden ground and stopped.
+He came out walking. He had Madara's arm across his shoulders and Madara's weight on his hip, and he was half carrying, half dragging the old man, and his left eye was swollen shut under a crust of dust. He took three steps onto the trodden ground and stopped.
 
 "She's coming," he said.
 
@@ -46,7 +46,7 @@ The third eye at her brow was open and red, and the two pale ones were open too,
 
 Her mouth had gone thin, and the skin around her eyes had drawn tight.
 
-Behind her, the bark was split in long gray cracks where the threads had gone. Hundreds of them. The trunk had taken a night of hammering, and it showed.
+Behind her, the bark was split in long gray cracks, hundreds of them, one for every cord he had cut in the night. It showed.
 
 She laid one palm on the nearest crack.
 
@@ -198,7 +198,7 @@ Neji stood half a step in front of her with his palms open, and every bone that 
 
 Naruto, between clones, caught sight of his face once. It was calm. It was almost happy. Naruto had known him since they were both small and angry, and had never once seen that face on him in a fight before.
 
-Out in the barley, Okabe was reading names again. Naruto could hear him between blows. Flat, clear, a clerk's voice. And Sasuke behind the border stone, kneeling over the book with his hand on the page, his bloody eye shut and his good eye open.
+Out in the barley, Okabe was reading names again. Naruto could hear him between blows. Flat, clear, a clerk's voice. And Sasuke behind the border stone, kneeling over the book with his hand on the page, his bad eye shut and his good eye open.
 
 ---
 

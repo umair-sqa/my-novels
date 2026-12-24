@@ -168,13 +168,15 @@ Naruto came across the room in a blaze of gold. Kurama's hand, huge and burning,
 
 "Three."
 
+The will gave up waiting. It was coming off the boy a finger at a time, and it would not have him in three counts, and it knew it. It slammed his hand down.
+
 Daichi's palm touched the stone.
 
 ---
 
 Sasuke saw it with the right eye: the instant the skin met the stone, the red glow of the stone went white, and the white went into the hand. Into the wrist. Up the arm. Into the bone. Daichi's face emptied of everything. His mouth opened and no sound came out. The stone was drinking him.
 
-"Two."
+Haruka did not say two.
 
 Sasuke cut.
 
@@ -184,9 +186,7 @@ Daichi fell back into the water. Naruto's real hand caught him, the clones disso
 
 The hand stayed on the stone.
 
-"One."
-
-For a moment, nothing. The room was very quiet. The stone glowed white with the hand on it. Haruka had stopped counting.
+For a moment, nothing. The room was very quiet. The stone glowed white with the hand on it. Haruka's mouth was open, and no number came out of it. She had the face of a clerk who has added a column right and found the money gone.
 
 Then the stone breathed.
 

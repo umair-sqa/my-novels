@@ -120,7 +120,7 @@ Kirie wrote it all down. She sat on a stool behind Kenzō with the satchel on he
 
 And the climb.
 
-"Akane's guard," said Kenzō. He said it clearly, though his voice cracked a little on the first word, and he did not clear his throat. "The Reds. Haruka trained them to count the rungs blind. They've done the ladder in the long-house well every night for a month. They know the four hundred and twelve."
+"Akane's guard," said Kenzō. He said it clearly, in the voice he had once used to call the watch at this same gate. "The Reds. Haruka trained them to count the rungs blind. They've done the ladder in the long-house well every night for a month. They know the four hundred and twelve."
 
 "How many?" said Kurotsuchi.
 
