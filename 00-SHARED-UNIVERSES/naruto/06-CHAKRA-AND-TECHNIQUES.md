@@ -1,5 +1,7 @@
 # Naruto Universe — Chakra and Techniques
 
+See [19 — Power system and ability map](19-POWER-SYSTEM-AND-ABILITY-MAP.md) for the 24-category comparison, elemental interactions and scene checklist.
+
 ## 1. Chakra fundamentals
 
 Chakra is the energy used to perform shinobi techniques. In the basic model, it is produced by combining physical energy and spiritual energy, then shaped and controlled through training. Control, reserves, stamina, hand seals and technique knowledge all affect performance.
