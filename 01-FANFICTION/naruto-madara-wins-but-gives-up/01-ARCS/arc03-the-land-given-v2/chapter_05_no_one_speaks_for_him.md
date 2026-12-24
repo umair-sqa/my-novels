@@ -60,7 +60,11 @@ Nobody did. After a moment the Raikage lowered his finger.
 
 Mei turned round from the window. "Then we sign," she said.
 
-Nobody argued with her. The Raikage looked at his knuckles.
+Nobody argued with her.
+
+"I'm not doing it because I'm scared of him," said the Raikage.
+
+"Of course not," said Mei.
 
 "Just like that," said Sasuke.
 
@@ -74,19 +78,19 @@ Sasuke had dropped into his seat again. The wet had soaked through the map and t
 
 "I told him to keep it," he said.
 
-"You can afford to," said the Raikage. He sounded as though it hurt him. "He wants you for something. He'd have swatted the rest of us through that wall, and we all knew it. Why do you think I hit the *chair*?"
+"You can afford to," said Ōnoki. "He wants you for something. He has no use for the rest of us."
+
+"Speak for yourself!" said the Raikage. "One more word out of him and I'd have taken his head off!"
+
+"You took the chair's."
+
+The back of the Raikage's neck went slowly red. He picked another splinter out of his hand and flicked it at the bucket.
 
 Outside, a cart had started to move, very slowly.
 
 "So why are you still asking me things?" said Sasuke. "You're going to sign it anyway."
 
-"Because I've got to live next to you! Don't flatter yourself. I don't care if you're a good man. I'm not one. I've given orders I don't talk about, and so has she, and so has he."
-
-"There was a valley in the Grass," Ōnoki remarked, to his cup. "It's a lake now."
-
-Nobody asked him how many people had lived there.
-
-"I want to know which way you're pointing," said the Raikage. "That's all. Two of those eyes, four days from my border. Say I go to war with the Leaf. Whose side are you on?"
+"Because I've got to live next to you! Don't flatter yourself. I've got a village to look after, and I want to know which way you're pointing. Two of those eyes, four days from my border. Say I go to war with the Leaf. Whose side are you on?"
 
 "Nobody's. It says neutral."
 

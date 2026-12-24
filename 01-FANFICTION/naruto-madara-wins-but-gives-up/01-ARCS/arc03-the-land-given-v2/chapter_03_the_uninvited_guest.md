@@ -26,7 +26,7 @@ Sasuke's hands had closed under the table.
 
 The Raikage sat hard enough to make the chair complain. For the next hour he never took his eyes off Sasuke.
 
-"It isn't ours to hand over," Ōnoki told him. "It isn't our idea, and we can't stop it. We're here to see what we're getting. Get on with it."
+"The land was never ours to hand over," Ōnoki reminded him. "We came to see who we'd be living beside. Get on with it."
 
 "You attacked a summit," said Mei. "I was at it. You killed the man who was standing in as Hokage."
 
@@ -108,9 +108,11 @@ It landed. For a while there was only the bucket.
 
 "I'll tell you what I do know. Nobody asked those people." Sasuke's finger had come to rest beside the river, where someone had drawn a tiny square with a wheel on it. "There's a mill there. Four hundred people, and you've all known for a week that they were being handed over, and not one of you sent a boy on a horse to say so."
 
-"Four hundred," said Ōnoki. He turned his cup a little on the wood. "I've signed away more than that before breakfast. So has everyone at this table who's old enough. You'll get no tears out of me, boy."
+"The families will be informed at the proper time," said Ōnoki smoothly. One of the clerks was writing it down. "It would have been irresponsible to alarm them."
 
-"I know what you people sign," said Sasuke. "My whole clan was on one of those papers."
+"That's what you people say when it's already decided," said Sasuke. "Somebody said it about my clan."
+
+The clerk's brush stopped.
 
 Nobody in the room seemed to have anything to do with their hands.
 
