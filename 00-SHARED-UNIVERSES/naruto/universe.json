@@ -3,10 +3,10 @@
   "universeId": "naruto",
   "name": "Naruto",
   "type": "franchise",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "versionMeaning": "Local workspace reference-library snapshot; not an official franchise version.",
   "status": "expanded-working-reference-with-unverified-intakes",
-  "lastReviewed": "2026-12-15",
+  "lastReviewed": "2026-12-24",
   "canonAuthority": "Shared franchise reference layer only. Project-specific AU adaptations, approved project canon, chronology and author decisions remain project-owned.",
   "coverage": {
     "core": [
@@ -35,7 +35,8 @@
     "15-COVERAGE-GAPS-AND-VERIFICATION-PLAN.md",
     "16-COMPENDIUM-INTAKE-AND-CLAIM-AUDIT.md",
     "17-VOICE-KNOWLEDGE-INFRASTRUCTURE-AND-MECHANICS-INTAKE.md",
-    "18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md"
+    "18-RELATIONSHIPS-DIALOGUE-ABILITY-TIMELINE-EVIDENCE-SUPPLEMENT.md",
+    "19-POWER-SYSTEM-AND-ABILITY-MAP.md"
   ],
   "characterSource": {
     "authority": "shared-library-only",

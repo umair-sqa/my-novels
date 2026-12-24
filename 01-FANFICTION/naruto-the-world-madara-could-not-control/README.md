@@ -1,5 +1,7 @@
 # Naruto: The World Madara Could Not Control
 
+[Shared Naruto v1.6.0 and this novel’s AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
+
 - **Folder:** `naruto-the-world-madara-could-not-control`
 - **Status:** DRAFTING
 - **Primary genre:** Naruto AU / political fantasy / post-war founding saga

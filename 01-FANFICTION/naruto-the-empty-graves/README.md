@@ -1,5 +1,7 @@
 # Naruto: The Empty Graves
 
+[Shared Naruto v1.6.0 and this novel’s AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
+
 - **Folder:** `naruto-the-empty-graves/`
 - **Status:** PLANNING / ARC 1 DRAFTING
 - **Primary genre:** Naruto AU / dark research progression / clan restoration

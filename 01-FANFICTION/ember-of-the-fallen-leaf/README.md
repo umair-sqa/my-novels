@@ -1,5 +1,7 @@
 # Ember of the Fallen Leaf
 
+[Shared Naruto v1.6.0 and this novel’s AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
+
 - **Folder:** `ember-of-the-fallen-leaf`
 - **Status:** PAUSED / REBUILD PLANNED
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
