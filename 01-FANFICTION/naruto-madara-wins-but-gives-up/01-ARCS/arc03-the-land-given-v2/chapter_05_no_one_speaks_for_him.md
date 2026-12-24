@@ -58,25 +58,45 @@ The Raikage looked down at the chair he'd taken from Naruto. "I told my man to m
 
 Nobody did. After a moment the Raikage lowered his finger.
 
-Mei turned round from the window. "Then I want to hear the rest of this. You said you would stop people being driven off that land. Then you told him he could have it back. I can't do anything with both."
+Mei turned round from the window. "Then we sign," she said.
 
-"They're both true," said Sasuke.
+Nobody argued with her. The Raikage looked at his knuckles.
 
-"Explain it to me."
+"Just like that," said Sasuke.
 
-He had dropped into his seat again and pulled the map toward him. The wet had soaked through and the paper had started to cockle.
+"What did you expect?" She came and put her hands on the back of a chair. "I grew up in a village that made its students kill each other, and only the ones who survived became ninja. I have spent my whole time as Mizukage trying to get us to a place where I could say no to a war, and trying to be better than my predecessors. I can't say no to that man. So I'll sign, and I'll wait."
 
-"I don't need his permission to stop somebody getting kicked out of their house. Or yours. I'd do that if there wasn't any treaty."
+"For what?"
 
-"And if there is one? It says neutral." Mei came and put her hands on the back of a chair. "Do you know what that is? I grew up in a village that made its students kill each other, and only the ones who survived became ninja. I have spent my whole time as Mizukage trying to get us to a place where I could say no to a war, and trying to be better than my predecessors. Could you say no to Naruto?"
+"For him to die," said Ōnoki. "He's older than I am. I've outlived a lot of better men by sitting still."
+
+Sasuke had dropped into his seat again. The wet had soaked through the map and the paper had started to cockle.
+
+"I told him to keep it," he said.
+
+"You can afford to," said the Raikage. He sounded as though it hurt him. "He wants you for something. He'd have swatted the rest of us through that wall, and we all knew it. Why do you think I hit the *chair*?"
+
+Outside, a cart had started to move, very slowly.
+
+"So why are you still asking me things?" said Sasuke. "You're going to sign it anyway."
+
+"Because I've got to live next to you! Don't flatter yourself. I don't care if you're a good man. I'm not one. I've given orders I don't talk about, and so has she, and so has he."
+
+"There was a valley in the Grass," Ōnoki remarked, to his cup. "It's a lake now."
+
+Nobody asked him how many people had lived there.
+
+"I want to know which way you're pointing," said the Raikage. "That's all. Two of those eyes, four days from my border. Say I go to war with the Leaf. Whose side are you on?"
+
+"Nobody's. It says neutral."
+
+"I can read what it says."
+
+"Could you say no to Naruto?" asked Mei.
 
 His eyes flicked to Naruto before he could stop them.
 
-"See?" she said gently. "That is what it costs."
-
-"I didn't say it was easy."
-
-"No. You said you knew what it meant."
+"There," she said. "That is what I'll be watching."
 
 A flush had come up along his cheekbones. He bent over the map and didn't answer.
 
@@ -98,15 +118,11 @@ Sasuke scowled at him. It was the look of someone hunting for the trick. Gaara s
 
 Naruto made a noise into his fist.
 
-"I'm glad someone's enjoying himself," the Raikage growled. "I've got one. These farmers. Say you let them pick a headman."
+"I'm glad someone's enjoying himself," the Raikage growled. "Here's mine. Say those farmers get sick of you."
 
 "Fine."
 
-"Say they pick some loud bastard who can't stand you."
-
-"Then at least I'd know where he was."
-
-"And say one morning the loud bastard bangs on your door and tells you to pack." The Raikage leaned in. The new chair creaked under him. "You going?"
+"Say they bang on your door one morning and tell you to pack." He leaned in. The new chair creaked under him. "Do you go? And where? Because if you're coming out of there with those eyes and nowhere to live, I'd like some warning."
 
 It should have been quick. All of them were waiting for the snap of it.
 
@@ -116,7 +132,7 @@ It didn't come. Sasuke's thumb had found a wrinkle in the paper and was trying t
 
 "Ha!"
 
-"I don't know because I've never been asked! What do you want? You want me to tell you I'd walk away smiling? I'd want to know why. I'd want to know what he was going to do about the thing on that ridge once I was gone." He'd torn the map. He took his hand off it. "I've had two homes. I got thrown out of one of them by my own brother with a sword. Don't sit there and ask me if I'd *go*."
+"I don't know because I've never been asked! What do you want? You want me to tell you I'd walk away smiling? I'd want to know why. I'd want to know what they were going to do about the thing on that ridge once I was gone." He'd torn the map. He took his hand off it. "I've had two homes. I got thrown out of one of them by my own brother with a sword. Don't sit there and ask me if I'd *go*."
 
 The last word cracked. He heard it himself, and his whole face shut.
 
@@ -162,7 +178,7 @@ Sasuke got up. The chair legs shrieked on the boards. He went past Naruto, and p
 
 He took his hand away and wiped it down his shirt.
 
-"You keep asking if I'm good enough," he said, with his back to them. "What are you going to do if I say no?"
+"You've all made up your minds to sign," he said, with his back to them. "What are you going to do if I don't?"
 
 Then he was gone, and they could hear him taking the stairs two at a time.
 

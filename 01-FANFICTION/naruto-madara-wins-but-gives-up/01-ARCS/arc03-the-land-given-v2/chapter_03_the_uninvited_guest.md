@@ -12,7 +12,7 @@ They had put him at the foot of the table, where all five of them could see him.
 
 "Then ask me something that isn't stupid."
 
-The Raikage came up out of his seat. "You want a question? You walked into my country and dragged my brother out of it. You and your three strays. You tied him up like a pig for market and carried him off to that masked snake, and I sat in my office raging and mourning because I thought he was *dead*!" He slapped the pinned sleeve at his shoulder. It made a flat, empty sound. "Then I finally got my hands on you, and those black flames of yours got my arm! I had to cut it off myself! And now you want me to trust you with four hundred *people*?"
+The Raikage came up out of his seat. "You want a question? You walked into my country and dragged my brother out of it. You and your three strays. You tied him up like a pig for market and carried him off to that masked snake, and I sat in my office raging and mourning because I thought he was *dead*!" He slapped the pinned sleeve at his shoulder. It made a flat, empty sound. "Then I finally got my hands on you, and those black flames of yours got my arm! I had to cut it off myself! And now I'm supposed to sit here and hand you a country of your own?"
 
 The rain ticked in the bucket.
 
@@ -26,6 +26,8 @@ Sasuke's hands had closed under the table.
 
 The Raikage sat hard enough to make the chair complain. For the next hour he never took his eyes off Sasuke.
 
+"It isn't ours to hand over," Ōnoki told him. "It isn't our idea, and we can't stop it. We're here to see what we're getting. Get on with it."
+
 "You attacked a summit," said Mei. "I was at it. You killed the man who was standing in as Hokage."
 
 "Danzō."
@@ -37,6 +39,8 @@ The Raikage sat hard enough to make the chair complain. For the next hour he nev
 "Would you?"
 
 "Yes."
+
+Nobody at the table looked especially sorry for Danzō.
 
 "If the Hokage ordered you across that river tomorrow," the Raikage asked, "would you go?"
 
@@ -80,17 +84,15 @@ Mei drew in a breath through her nose. Two rippled eyes looked down the length o
 
 "I will be asking again," the old man said, and he went back to his tea.
 
-It was Gaara who picked it up. He had not moved in so long that his voice made the Raikage twitch.
+"I've got one," said the Raikage. "One of my ninja runs. He's got my codes in his head and he knows where every one of my outposts is. He crosses your line. Do I get him back?"
 
-"Suppose the land is yours. A man crosses the border. He was a missing-nin."
+"Depends why he ran."
 
-"Depends what he did."
+"Because he's a damned traitor!"
 
-"He's hungry and he wants to work."
+"What if he's hungry and he wants to work?"
 
-"Then he works."
-
-"And if his old village sends hunters for him?"
+"Then I'll send hunters."
 
 "They can stand at the line and tell me what he did. If it's bad enough, I'll throw him out to them myself." Sasuke's palm came down on the map. "If they come over the line and grab him, I'll break their arms."
 
@@ -105,6 +107,10 @@ It landed. For a while there was only the bucket.
 "That's the first good question I've heard today," Sasuke said slowly. "I don't know."
 
 "I'll tell you what I do know. Nobody asked those people." Sasuke's finger had come to rest beside the river, where someone had drawn a tiny square with a wheel on it. "There's a mill there. Four hundred people, and you've all known for a week that they were being handed over, and not one of you sent a boy on a horse to say so."
+
+"Four hundred," said Ōnoki. He turned his cup a little on the wood. "I've signed away more than that before breakfast. So has everyone at this table who's old enough. You'll get no tears out of me, boy."
+
+"I know what you people sign," said Sasuke. "My whole clan was on one of those papers."
 
 Nobody in the room seemed to have anything to do with their hands.
 
