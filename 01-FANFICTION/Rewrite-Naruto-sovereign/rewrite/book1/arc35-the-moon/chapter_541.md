@@ -18,7 +18,7 @@ Some of them came to hear one name. Some of them came to hear all of them. Some 
 
 He kept his voice low. The hall did the rest. The great hall carried every word.
 
-"Kaname," he read. "Of the Mist coast. Enjin, the north-west mouth. Fell the twenty-ninth of March, holding the wall."
+"Kōichi," he read. "Of the Mist coast. Enjin, the north-west mouth. Fell the twenty-ninth of March, holding the wall."
 
 Somewhere in the hall, a woman made a small sound.
 

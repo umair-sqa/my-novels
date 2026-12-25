@@ -18,7 +18,7 @@ One short page of facts that later chapters keep forgetting. Check it before fix
 
 - **Hiyori** died at the Cedarfall mill, 19 August, year 18, hit by a Shell while standing in front of Toki. **Iori** (the Purple) died there. Tamio heard him stop.
 - **Gai** died 12 October, year 18. Dead for good (D-103).
-- **Ōnoki** died in bed in the spring of year 18.
+- **Ōnoki** died asleep in his chair by the window in Iwa, in the spring of year 18.
 - **Yamato** died on Station Seven, 1 February, year 19. He is in the wall.
 - **Kōhei** (Purple) died on Station Nine, 22 January, year 19.
 - **Minato** lost his left arm at the elbow, 23 January, year 19.
@@ -30,6 +30,25 @@ One short page of facts that later chapters keep forgetting. Check it before fix
 - **Sasuke's** left eye gets one hour open, then three days under a cloth (from 29 January).
 - **Kanta** is twenty. His mark closed on 12 October and lit again on 8 December.
 - **Dead of the Ten:** Shiren (the Judge), Monshiki (the Gate-Eater). Eight are left, and about 76 of the rest.
+
+### Changes in chapters 501 to 598
+
+- **Gai** stays dead. **Lee** is 36, with a bad heart since 29 March, year 19. His son is nine. **Kakashi** and **Tenten** are with him. Tenten's leg is in splints from mid April.
+- **Hotaru** has been blind since 9 December, year 18 (D-111). She sees far without eyes. Her hair is dark with a white streak at the end.
+- **Minato** has an empty left sleeve. **Kushina's** hair is white. **Konan** has one arm. **Jiraiya** has no legs. The summoned are gray clay and cracked.
+- **Shinjirō** died at the shelter door in 546. His wife is Hanae. Their boy is Hashi, 4. The girl is 8.
+- **Madara** died in 564. His pyre is in 566. His sandals are at the lip of his post.
+- **Ishiki** died on 16 May, year 19. **Jigen** lived and went home to his shrine.
+- **Isshin** of Station Nine was a convert.
+- **Naruto's** right arm is burned black from 16 May. His left was gray before. Kurama says he may grow it back.
+- **Sasuke's** right eye is red. His left is the ringed one, scorched at the rim.
+- **Natsu** is 25, one of the nine, married to Sae (D-112).
+- **The nine:** Akane, Ren, Shun, Hotaru, Natsu, Suzu, Kaito, Daichi, Yuzu.
+- **Daichi** has a steel sleeve Masu built in the winter of year 18 into 19. Before that, a steel cup.
+- **Chōjūrō** is Mizukage and is 35. **Mei** is not. **A** is Raikage. **Darui** is a captain.
+- **The twelve summoned:** Hashirama, Tobirama, Hiruzen, Jiraiya, Nagato, Konan, Itachi, Zabuza, Haku, the Third Raikage, Rasa, the Second Mizukage. All are gone by 16 June, year 19.
+- **Cedarfall:** 217 came home on 11 May, year 19. Seven died in the roots.
+- **The count, 17 June, year 19:** 97,631,086 living and 2,368,914 dead of the hundred million. The forty under treaty are not in it.
 
 ## Numbers
 
