@@ -5,7 +5,7 @@
 - **Folder:** `ember-of-the-fallen-leaf`
 - **Status:** PAUSED / REBUILD PLANNED
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** The active `07-CHAPTERS/` directory contains the expanded 29-chapter sequence merged by [PR #15](https://github.com/umair-sqa/my-novels/pull/15) on Dec 9, 2026. Chapter 1 remains approved and unchanged; Chapters 3–4 are author-approved. The previously approved Chapter 2 v0.3 text was not recovered. The author has authorized a fresh rebuild using the current Chapter 2 v0.4 reconstruction as the working source. This rebuild is paused for now; the current v0.4 remains an unapproved reconstruction candidate and must not be relabelled as v0.3. Chapters 5–29 remain author-review drafts and are not approved. The earlier v0.4 Chapters 5–20 are preserved in the archive.
+- **Current manuscript:** The active `07-CHAPTERS/` directory contains the expanded 29-chapter sequence merged by [PR #15](https://github.com/umair-sqa/my-novels/pull/15) on Dec 9, 2026. **All Chapters 1–29 are currently unapproved.** The author revoked all previous chapter approvals on 2026-12-25, including the prior approvals for Chapters 1–4 and Chapter 2 v0.3. The historical approval record is retained; no chapter text was changed as part of this reset. The previously approved Chapter 2 v0.3 text was not recovered. The author has authorized a fresh rebuild using the current Chapter 2 v0.4 reconstruction as the working source. This rebuild is paused for now; the current v0.4 remains an unapproved reconstruction candidate and must not be relabelled as v0.3. All 29 active chapters are now unapproved and require fresh chapter-level review and explicit author approval. The earlier v0.4 Chapters 5–20 are preserved in the archive.
 - **Draft quality status:** The expanded sequence has mechanical checks recorded for numbering, titles, em dashes, and pause punctuation. Those checks and the structural integration review do not constitute a full developmental, continuity, voice, prose, or serial-readiness approval. Chapters 5–29 remain unapproved. Chapter 17 has a v0.6 revision; other expanded chapters are v0.5. The full manuscript still needs a continuous developmental, character/relationship, prose, and serial-readiness review.
 - **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
 
@@ -13,12 +13,16 @@
 
 **PAUSED — Chapter 2 rebuild planned.** When work resumes, use the current v0.4 reconstruction as source material, then produce a fresh canon-checked Chapter 2. Validate it against the Story Book, full outline, Ren's character arc, Sasuke's autonomy, Sakura's medical authority, chronology, power-system limits, and the adjacent approved Chapters 1, 3 and 4. Do not treat the working v0.4 as approved or as a recovered copy of v0.3. Do not alter approval status until the rebuilt chapter passes review and the author approves that exact version.
 
+## Current approval state (2026-12-25)
+
+**UNAPPROVED — Chapters 1–29.** All prior chapter approvals have been revoked at the author's direction. Historical approval records are retained for audit history only; they do not confer current approval. Re-approval must apply to the exact reviewed manuscript version, chapter by chapter.
+
 ## Project files
 
-- [Approved Chapter 1](07-CHAPTERS/CHAPTER-0001-the-stray-spark.md)
+- [Chapter 1 (unapproved; previous approval revoked)](07-CHAPTERS/CHAPTER-0001-the-stray-spark.md)
 - [Chapter 2 reconstruction candidate v0.4](07-CHAPTERS/CHAPTER-0002-subterranean-descent.md)
-- [Approved Chapter 3](07-CHAPTERS/CHAPTER-0003-fire-and-lightning.md)
-- [Approved Chapter 4](07-CHAPTERS/CHAPTER-0004-the-truth-of-the-night.md)
+- [Chapter 3 (unapproved; previous approval revoked)](07-CHAPTERS/CHAPTER-0003-fire-and-lightning.md)
+- [Chapter 4 (unapproved; previous approval revoked)](07-CHAPTERS/CHAPTER-0004-the-truth-of-the-night.md)
 - [Expanded 29-Chapter Architecture v0.1](11-REVISION/CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.1.md)
 - [Expanded 29-Chapter Draft Register v0.1](11-REVISION/CH01-29-EXPANDED-DRAFT-REGISTER-v0.1.md)
 - [Chronology and Ensemble Ledger v0.1](08-CONTINUITY/CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.1.md)
