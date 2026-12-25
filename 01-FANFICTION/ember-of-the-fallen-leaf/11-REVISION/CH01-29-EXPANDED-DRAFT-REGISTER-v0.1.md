@@ -76,7 +76,7 @@ The expanded 29-chapter sequence is organized into five production arc folders u
 - Preserved the previous Chapters 1–6 byte-for-byte in the pre-rebuild archive.
 - Created fresh Arc I Chapters 1–6 as v0.1 drafts.
 - Checked Arc I titles, numbering, word counts, punctuation, forbidden early reveals, and the no-em-dash style rule.
-- Arc I chapter word counts: 1 (1,131), 2 (2,439), 3 (2,326), 4 (2,487), 5 (1,889), 6 (1,961).
+- Arc I chapter word counts: 1 (1,138), 2 (2,439), 3 (2,326), 4 (2,487), 5 (1,889), 6 (1,961).
 - No em dashes, en dashes, standalone three-dot ellipses, Root references, Mangekyō awakening, infertility disclosure, or explicit Eldwurm/Pillar explanations were found in the new Arc I prose.
 - This is a focused Arc I self-review and continuity pass, not a full independent beta read or a fresh review of Chapters 7–29. All 29 chapters remain unapproved.
 

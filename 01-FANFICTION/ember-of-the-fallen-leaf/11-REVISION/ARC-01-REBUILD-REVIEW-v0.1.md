@@ -128,6 +128,14 @@ The older source Full Outline labels Chapters 1–5 as Arc 1 and begins the Hika
 - **Assessment:** The chapter does not introduce a new attack or cliffhanger. Its value is to show Konoha's public routines, repair burden, varied reactions, and Naruto's independent responsibilities.
 - **Disposition:** Retain. The chapter provides a deliberate release after the arrival and negotiation sequence and prepares the documentary / public-memory work in Arc II.
 
+### R-09. Ren's own existence versus the “last heir” wording
+
+- **Severity:** Medium
+- **Classification:** Character / internal-knowledge continuity
+- **Evidence:** Confirmed during final pass; corrected before commit.
+- **Issue:** Chapter 1 initially described Sasuke as the last heir without accounting for Ren's own survival.
+- **Disposition:** Corrected to “the only other Uchiha heir he knew of” and “the only other person he knew still carried his name.” This preserves Ren's limited knowledge without contradicting his existence.
+
 ## 5. Arc-level verdict
 
 **Structurally coherent as the first movement of the expanded opening.** The arc pays off its immediate rescue question by revealing that Sasuke does not want to be extracted. It gives Ren a new objective, establishes a provisional relationship with the village, and introduces a mystery without explaining it prematurely.
@@ -139,7 +147,7 @@ The ending is intentionally quiet. It does not complete restitution, resolve the
 | Check | Result |
 |---|---|
 | Chapter sequence | 1–6, correct order |
-| Word counts | Ch.1 1,131; Ch.2 2,439; Ch.3 2,326; Ch.4 2,487; Ch.5 1,889; Ch.6 1,961 |
+| Word counts | Ch.1 1,138; Ch.2 2,439; Ch.3 2,326; Ch.4 2,487; Ch.5 1,889; Ch.6 1,961 |
 | Em dashes / en dashes | None |
 | Standalone three-dot ellipses | None |
 | Five-period pause convention | Used only in Chapter 2 where required |

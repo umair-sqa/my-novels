@@ -40,13 +40,13 @@ The name had been the same each time.
 
 Sasuke Uchiha.
 
-The last heir of the clan was being held beneath the Hokage Monument. Some said the Allied Shinobi Forces wanted him dead. Others claimed the village was waiting for the right moment to make the execution look like a legal decision.
+The only other Uchiha heir he knew of was being held beneath the Hokage Monument. Some said the Allied Shinobi Forces wanted him dead. Others claimed the village was waiting for the right moment to make the execution look like a legal decision.
 
 The details changed. The name did not.
 
 The descending figure narrowed his eyes. Three tomoe turned in each iris. As he pushed more energy into the Flame Cloak, a molten-gold light spread around the pupils.
 
-He had crossed the sea because he could not accept that the last person carrying his name might die alone in a cell.
+He had crossed the sea because he could not accept that the only other person he knew still carried his name might die alone in a cell.
 
 The fortified terrace came into view.
 
@@ -164,7 +164,7 @@ The stranger raised the spear.
 
 For one suspended instant, the two men held their ground beneath the Hokage Monument. Behind the sealed door, the chains moved once more.
 
-"If you stand between me and the last heir of my clan," the stranger said, "then you are my enemy."
+"If you stand between me and the only other heir of my clan," the stranger said, "then you are my enemy."
 
 Naruto's expression settled.
 
