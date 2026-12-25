@@ -306,17 +306,17 @@ Added by Claude from the reviews of chapters 1 to 598. The hourly review adds to
 
 #### 2026-12-25: A place name means one place
 
-**Observed problem:** Greenreach was another world, and then for nine chapters it was a village two miles down the road.
+**Observed problem:** Greenreach was another world, and then for nine chapters it was a village two miles down the road. A great hall had a wall covered in writing, and 150 chapters later the same wall was blank.
 **Why it matters:** The reader loses the map.
-**Rule going forward:** Keep a place list with how to get there. Check it when a name is used in a new arc.
-**Verification:** For each place name, every chapter gives the same way to reach it.
+**Rule going forward:** Keep a place list with how to get there and two or three fixed details of what it looks like. Before a big scene returns to a place, reread the chapter that first described it.
+**Verification:** For each place name, every chapter gives the same way to reach it and the same fixed details.
 
 #### 2026-12-25: Test replacement lines before pasting them
 
-**Observed problem:** 15 chapters failed the style check on the first try of new lines: long paragraphs, repeated seven-word runs, or too few words after a cut. One edit also left a line of speech without its opening quote mark, and the style check did not catch it.
+**Observed problem:** 15 chapters failed the style check on the first try of new lines: long paragraphs, repeated seven-word runs, or too few words after a cut. One edit also left a line of speech without its opening quote mark, and the style check did not catch it. Swapping out similes left stiff lines of the "a man does it so" kind, and splitting long italic paragraphs left one star on each half.
 **Why it matters:** A fix that breaks something else has to be found twice.
-**Rule going forward:** Paste into the chapter, run the check, then read the whole scene and count the quote marks.
-**Verification:** The check passes and every changed paragraph has matched quotes.
+**Rule going forward:** Paste into the chapter, run the check, then read the whole scene aloud and count the quote marks. When a simile goes, write a new plain sentence. When an italic paragraph is split, close the italics on the first half and open them again on the second.
+**Verification:** The check passes and every changed paragraph has matched quotes and an even number of stars.
 
 #### 2026-12-25: Count heads and check the clock at every chapter break
 
@@ -338,6 +338,13 @@ Added by Claude from the reviews of chapters 1 to 598. The hourly review adds to
 **Why it matters:** The secret loses its weight, and the reader thinks they missed a scene.
 **Rule going forward:** When only one person knows something, note who learns it next, when and how. Two lines of speech are enough.
 **Verification:** For each secret, name the scene where each later speaker learned it.
+
+#### 2026-12-25: Give each big rescue to one person
+
+**Observed problem:** A side character was given a flashback of her rescue. It had the same cell, the same rescuers and the same joke as a lead character's rescue 370 chapters earlier, where nobody else was found.
+**Why it matters:** The first rescue stops being special, and the two scenes prove each other wrong.
+**Rule going forward:** Before writing a past for a side character, search for the place and the event it uses. If a scene already exists there, write what this person saw from where they were.
+**Verification:** Put the two scenes side by side. Who was there, who did what, and the best line are different, and both can be true.
 
 #### 2026-12-25: Give every child and partner a line in every arc
 
