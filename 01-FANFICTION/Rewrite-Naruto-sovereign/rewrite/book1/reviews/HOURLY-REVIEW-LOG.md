@@ -12,7 +12,7 @@ This file says where the work is. Read it first, and add to it last. The task ch
 | 2 | First review and fix | 501 to 598 | done | 2026-12-25 11:38 | finished |
 | 3 | Second pass | 110 to 231 | done | 2026-12-25 12:20 | finished |
 | 4 | Second pass | 232 to 353 | done | 2026-12-25 13:22 | finished |
-| 5 | Second pass | 354 to 475 | not started | | 354 |
+| 5 | Second pass | 354 to 475 | working | 2026-12-25 14:02 | 354 |
 | 6 | Second pass | 476 to 598 | not started | | 476 |
 
 ## Rules for a run
