@@ -164,7 +164,7 @@ The answer came through the communicator.
 
 "I'll do it."
 
-A few minutes later, Sasuke appeared at the edge of the training ground. The blindfold had been removed. The talismans that sealed his left eye were held in a small evidence tray by the restraint specialist. The chakra dampeners had been disconnected and placed beside them. A medic remained within reach, and two guards walked at Sasuke's sides.
+A few minutes later, Sasuke appeared at the edge of the training ground. The blindfold had been removed. The talismans that sealed his left eye were held in a small evidence tray by the restraint specialist. The chakra dampeners had been disconnected and placed beside them. The locks at Sasuke's wrists and ankles had also been opened for the intervention. A medic remained within reach, and two guards walked at Sasuke's sides.
 
 His empty sleeve moved in the night air.
 
@@ -202,7 +202,7 @@ Ren glanced at the guards, then at Naruto.
 
 "One conversation," Sasuke agreed. "After that, you decide what you want to do."
 
-The Susanoo lowered Sasuke to the ground. The glow faded. The medic checked his pulse before the guards guided him back toward the facility.
+The Susanoo lowered Sasuke to the ground. The glow faded. The medic checked his pulse. The restraint specialist returned the talismans to Sasuke's left eye, reconnected the chakra dampeners, and secured his wrists and ankles. The blindfold went back on only after the medic confirmed he was stable. The guards then guided him toward the facility.
 
 Ren remained above the field for a moment longer.
 

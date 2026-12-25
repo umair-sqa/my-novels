@@ -135,8 +135,8 @@
 | Check | Result |
 |---|---|
 | Chapter sequence | 1–8, continuous |
-| Word counts | Ch.1 1,213; Ch.2 1,537; Ch.3 1,386; Ch.4 1,164; Ch.5 1,386; Ch.6 940; Ch.7 1,597; Ch.8 1,335 |
-| Total | 10,558 words |
+| Word counts | Ch.1 1,213; Ch.2 1,537; Ch.3 1,432; Ch.4 1,164; Ch.5 1,386; Ch.6 940; Ch.7 1,597; Ch.8 1,335 |
+| Total | 10,604 words |
 | Em dashes / en dashes | None |
 | Three-period ellipses | None |
 | Five-period interruption convention | One intentional interruption in Chapter 3 |
