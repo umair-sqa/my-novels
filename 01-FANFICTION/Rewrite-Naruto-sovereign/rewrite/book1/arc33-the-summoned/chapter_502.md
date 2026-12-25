@@ -56,7 +56,7 @@ Itachi was quiet for a moment.
 
 "What did you use it for," he said.
 
-Sasuke started to answer and stopped. There was too much. The roads. Twenty-six worlds. The ring. Monshiki's mouth. Three stations falling. Madara on his knees on the hull of Four with blood running out of both his eyes.
+Sasuke started to answer and stopped. There was too much. The roads. Twenty-six worlds. The ring. Monshiki's mouth. Station Three falling. Madara on his knees on the hull of Four with blood running out of both his eyes.
 
 "A lot of things," he said finally.
 

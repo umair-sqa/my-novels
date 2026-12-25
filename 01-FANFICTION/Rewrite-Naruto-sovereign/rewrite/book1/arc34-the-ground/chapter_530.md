@@ -126,7 +126,7 @@ They came back through the arch onto the land at dusk.
 
 The Gate Hall was quiet again. Akane's ribs were gone from the steps, and the scorch marks where her fire had run along the flagstones had been swept. The doors were open.
 
-Inside, the twenty-six arches stood dark in their long row, and the master stone at the far end glowed faintly, as it always did, with no sign of what lay under it.
+Inside, the twenty-six arches stood in their long row, turned down low for the night, and the master stone at the far end glowed faintly, as it always did, with no sign of what lay under it.
 
 Ren did not look at the floor. He walked over it quickly.
 

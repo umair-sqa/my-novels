@@ -2,7 +2,7 @@
 
 *7 April, year nineteen. Midnight to morning, the shelter door at the back of Madara's post.*
 
-The shelter door was oak, four inches thick, with iron bands. Shinjirō had hung it himself, two winters ago, when the post was small and there were only forty of them and the shelter was a store room for salted fish.
+The shelter door was oak, four inches thick, with iron bands. Shinjirō had hung it himself, in December, when the post was new and there were only forty of them and the shelter was a store room for salted fish.
 
 Tonight he stood before it, back to the wood, and his short sword in his hand and listened to the rock.
 

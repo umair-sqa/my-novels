@@ -136,3 +136,18 @@ One short page of facts that later chapters keep forgetting. Check it before fix
 - **Gate Hall arches dark:** the ninth from 21 August, the seventh and fourteenth from 11 December, all of them from 18 December, year eighteen.
 - **Greenreach, 9 and 10 December:** 50 dead, then 11 of the wounded. **Oasis:** 612. **Saltglass:** 18. **Ironfall:** 19 at the gate, then 41 in the siege. **Reed marsh:** 8.
 - **Names changed:** the Grass boy in 359 is Sōji. The deep gang's leader in 469 to 472 is Gonpachi. The Stone men in 412 and 416 are Kazuma and Isao. The night sensor in 463 is Tarō.
+
+### Facts from chapters 476 to 598 (second pass)
+
+- **Tsugumi** came out of the Well in August, year three, a month after Haruka. Saeko's crew found her (D-136). Her left eye is milky. So was Haruka's.
+- **The long hall:** script and a hundred signs on the east wall, behind an Enjin barrier since June, year sixteen (D-137).
+- **Madara's far-side post** was cut in the autumn of year eighteen (D-138). The four thousand Uchiha followed him there.
+- **Hotaru** was about nineteen when her eyes were healed, in year eleven.
+- **Shun's** lit eye is the right one, two tomoe. The left is dark.
+- **Stations:** 37 on 15 January, year nineteen. 36 after Three fell on the 29th. 35 after Two fell on 21 February.
+- **The threads:** about a hundred million (D-139).
+- **The hundred:** 89 came through. 11 died in the surge, 8 more by 6 April, and seven of the Ten. 63 were left on 26 April: 40 made peace, 23 stayed.
+- **The third letter** from Lee's son says his heart stopped. Seven letters reached the moon by 10 May. There are 35 in all by June.
+- **Silent worlds:** 159 dead, found in May. Oasis 612. Thunderhead held (D-140).
+- **Names changed:** the Mist woman on Station Two is Shizue. The young Waterfall Enjin in 547 to 550 is Haruo. In the bone clan's ward, Kunio and Chizuru. The Red twins in 485 are Mai and Yae.
+- **Order of the goodbyes:** Zabuza and Haku 25 May, the Third Raikage 26 May, Rasa 28 May, the Second Mizukage 31 May, Nagato and Konan 2 June, Hiruzen and Tobirama 10 June, Hashirama 12 June, Jiraiya 14 June, Itachi 16 June.

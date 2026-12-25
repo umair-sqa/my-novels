@@ -28,7 +28,7 @@ He had always thought it a crude technique. A child's shove.
 
 He pushed.
 
-He did it gently at first. A man leans so on a door to learn whether it is locked. Outward from himself, in every direction, against the pull of the thing below. He felt the weight meet the push. Felt them press on each other, his against its, two hands palm to palm.
+He did it gently at first, as a man leans on a door to learn whether it is locked. Outward from himself, in every direction, against the pull of the thing below. He felt the weight meet the push. Felt them press on each other, his against its, two hands palm to palm.
 
 Then he leaned.
 

@@ -158,7 +158,7 @@ Hard, quick hands, with lightning still ticking in the fingers. Lee lay across s
 
 Then the hands moved. One on his chest. One on his belly. Two fingers here. A thumb there. Pressing. Hard. Points in his body he had never known were points, one after another, in an order, quickly, like a man locking doors in a house he knows by heart.
 
-"Close," said Kakashi's voice, very close to his ear. "Close. Close. Close. His father taught him this, and he taught me, on a roof, every night of the week before the Judge. He never told you. He was afraid you'd count on it. Close, close." The thumb pressed into the center of Lee's chest, hard, and held there. "And *close.*"
+"Close," said Kakashi's voice, very close to his ear. "Close. Close. Close. Gai's father taught him this, and he taught me, on a roof, every night of the week before the Judge. He never told you. He was afraid you'd count on it. Close, close." The thumb pressed into the center of Lee's chest, hard, and held there. "And *close.*"
 
 The burning stopped.
 

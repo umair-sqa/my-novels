@@ -26,7 +26,9 @@ He turned his eyes to his army.
 
 The plan was Shikamaru's, and it was simple to say and very hard to do.
 
-The arches went to the stations. Each station was a stone in the ring around the world, above the air, held by Enjin barriers and Masu's seal-steel and Yamato's trees. A battalion walked through an arch on the land and came out an instant later in a station's anchor room, two hundred miles up.
+The arches went to the stations now. The gate corps had spent all of March keying them over, and the outposts had been told to sit tight until it was done.
+
+Each station was a stone in the ring around the world, above the air, held by Enjin barriers and Masu's seal-steel and Yamato's trees. A battalion walked through an arch on the land and came out an instant later in a station's anchor room, two hundred miles up.
 
 From the stations, there were no arches to the moon. The Gate-Eater had seen to that in the ring, before Minato and Kakashi killed it. It had eaten every road the land had laid toward the moon in a single night.
 

@@ -44,7 +44,7 @@ It was the night after the burning well.
 
 Akane was lying on the sand in wet cloths with her new eyes shut. The nine were round her. And the gas under the black water had caught again, with nobody near it, and climbed the shaft in a column a hundred feet high and leaned toward the tents.
 
-The nine had been too tired to run. So they had stood up in a ring on the sand, with Akane held upright in the middle of her place.
+The nine had been too tired to run. So they had stood up in a ring on the sand, with Akane held upright in her place.
 
 An Enjin boy from the Waterfall, who had come out with Sand's water carts, had put his hands out to both sides, without thinking, and taken the hands of the two nearest. The ring had closed hand to hand right round, nine of them and the Enjin boy, as they held hands for one breath every morning on the curb.
 
@@ -72,11 +72,11 @@ Akane came out of the gallery mouth into the street on her hands and knees.
 
 The nine were waiting. In a ring, in the middle of the street, in front of the empty houses. Ren, Shun, Hotaru, Natsu, Suzu, and the three from the bone clan. And in the gap in the ring, waiting for her, a Waterfall Enjin with his hands held out to both sides.
 
-Ryō. Sixteen, afraid only of his grandmother, with dried blood still under his nose from the crater floor.
+Haruo. Sixteen, afraid only of his grandmother, with dried blood still under his nose from the crater floor.
 
-"Shikamaru sent me," Ryō said. "He said you'd need a link. And that it's ending."
+"Shikamaru sent me," Haruo said. "He said you'd need a link. And that it's ending."
 
-Akane got up off her knees and took her place in the ring. She took Hotaru's hand on her left and Ryō's on her right.
+Akane got up off her knees and took her place in the ring. She took Hotaru's hand on her left and Haruo's on her right.
 
 The ring closed.
 
@@ -86,7 +86,7 @@ It was like the curb in the mornings, and then it was not.
 
 Nine fires went up out of nine people. Akane's own fire, the Ember fire, hot enough to melt a blade. Shun's small fierce one. Ren's, which was steady. Hotaru's, which was strange and pale. Suzu's, with frost at the edge of it. Kaito's, deep down in the bone.
 
-The three others, each different, each known. Nine fires, going up into Ryō's link, through his clasped hands, and the boy gasped and went white and held on.
+The three others, each different, each known. Nine fires, going up into Haruo's link, through his clasped hands, and the boy gasped and went white and held on.
 
 And the link braided them.
 
@@ -132,7 +132,7 @@ A scorched place on the stones at the gallery mouth, perfectly round. Some drops
 
 The ring had fallen down. All of them, at once, the moment the sun went out.
 
-Akane lay on her back in the street with Hotaru's hand still in hers and Ryō's in the other, and stared up at the silver lamps of the city, and could not feel her own fire at all. It would come back. Kakashi had said it would come back. In a week. A month.
+Akane lay on her back in the street with Hotaru's hand still in hers and Haruo's in the other, and stared up at the silver lamps of the city, and could not feel her own fire at all. It would come back. Kakashi had said it would come back. In a week. A month.
 
 Beside her, Shun said, very faintly, "That's one."
 
@@ -154,7 +154,7 @@ She turned her head on the stretcher and found Akane lying in the street in the 
 
 The Reds carried her on up the street toward the medics' terraces, and Akane lay on the stones and stared at the lamps, and found that her face was wet, and did not mind.
 
-On her right, Ryō was crying too, quietly, his hand still locked in hers. He had never been in a braid before. Akane did not think he would ever be quite the same.
+On her right, Haruo was crying too, quietly, his hand still locked in hers. He had never been in a braid before. Akane did not think he would ever be quite the same.
 
 Then Hotaru's hand went rigid in hers.
 

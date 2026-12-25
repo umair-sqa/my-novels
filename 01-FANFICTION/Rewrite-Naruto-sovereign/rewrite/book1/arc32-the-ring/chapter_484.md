@@ -22,9 +22,9 @@ Nine got the most, because Nine was the eye. Twelve Purples. Six of Akane's Reds
 
 Daisuke had heard of Tsugumi long before he met her.
 
-Everyone had. She was one of the handful Naruto and Sasuke had brought up out of the lowest cells of the Well, beyond the ice, in the summer of year three, with Akane's mother. Eleven years in the dark, in the cell beside Haruka's, learning the count through the wall.
+Everyone had. She had been carried out of the Well, beyond the ice, in the summer of year three, a month after Akane's mother. Eleven years in the dark, ten of them in the cell beside Haruka's, learning the count through the wall.
 
-Root-trained before that, as a girl. An Uchiha, one of the last of the old blood, with a Sharingan that had burned itself half out in the cells. She saw shapes and light with her right eye. The left was milky and saw nothing at all.
+Root-trained before that, as a girl. An Uchiha, one of the last of the old blood, with a Sharingan that had burned itself half out in the cells. She saw shapes and light with her right eye. The left was milky and saw nothing at all. Haruka's had gone the same way.
 
 She had taught the Reds to fight blind.
 

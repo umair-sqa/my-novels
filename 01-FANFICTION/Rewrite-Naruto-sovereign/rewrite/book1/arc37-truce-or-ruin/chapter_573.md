@@ -20,13 +20,13 @@ He did his push-ups anyway.
 
 ---
 
-The boy's letters came in the dispatch bag every Friday, through the Gate Hall arch, folded small. Lee kept them in a tin under his bunk in the barracks. There were nine of them now.
+The boy's letters came in the dispatch bag every week, through the Gate Hall arch, folded small. The ones that had come to the moon Lee kept in a tin under his bunk in the barracks. There were seven of them now.
 
-The first had said, *Dad, Mom says you are on the moon. Is it cold. Is there food. I did two hundred kicks today.* The fourth had said, *Mom says your heart stopped and then started.
+The first had said, *Dad, Mom says you are on the moon. Is it cold. Is there food. I did two hundred kicks today.* The third had said, *Mom says your heart stopped and then started.*
 
-That is very youthful.* Lee had read that one aloud to Kakashi, and Kakashi had looked out of the window for some time and then asked if he could keep it, and Lee had said no.
+*That is very youthful.* Lee had read that one aloud to Kakashi, and Kakashi had looked out of the window for some time and then asked if he could keep it, and Lee had said no.
 
-The ninth, which had come on Friday, said only: *I did one thousand kicks. It took all day. My legs are shaking. Please come home.*
+The seventh, which had come two days ago, said only: *I did one thousand kicks. It took all day. My legs are shaking. Please come home.*
 
 Lee had read it on the barracks floor between sets of push-ups. Then he had folded it back along its creases, slowly, and laid it in the tin with the others, and done the rest of his push-ups.
 
@@ -60,7 +60,7 @@ Lee lowered the tea.
 
 Kakashi came up the spiral at the half hour, hands pocketed.
 
-He looked tired. He always looked tired, these days. Lee had known him for twenty-four years and had never once seen him look rested, but this was a different tiredness.
+He looked tired. He always looked tired, these days. In twenty-three years Lee had never seen him look rested, but this was a different tiredness.
 
 Lee had seen it on him since the folded worlds. Since the ice. Since he had carried a hundred and ninety Grass soldiers out of a closing dimension five at a time with his nose bleeding.
 

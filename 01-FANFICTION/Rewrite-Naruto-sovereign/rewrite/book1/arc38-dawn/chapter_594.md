@@ -96,7 +96,7 @@ Hiruzen stopped in front of them.
 
 For a while nobody said anything. The three of them took each other in, in the green shade. Konohamaru knew the story. Everybody in the Leaf knew the story. Three children on a team under the Second Hokage. Sixty years, nearly seventy, of council meetings and arguments and war.
 
-And then Hiruzen had died, and they had gone on without him for twenty more years, getting old, and then in February he had come walking up out of a coffin at this very stone, and was young again, or younger than they were, and gray.
+And then Hiruzen had died, and they had gone on without him for more than twenty years, getting old, and then in February he had come walking up out of a coffin at this very stone, and was young again, or younger than they were, and gray.
 
 "You came," said Hiruzen.
 

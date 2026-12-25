@@ -188,7 +188,7 @@ The last coffin held a giant.
 
 He was enormous even for Cloud, broad as a door, with white hair standing up off his head and a scarred face as hard as a cliff.
 
-One arm had a deep old wound in it, a hole that went right through his chest beside the shoulder, healed over in the way the summoned bodies healed, cracked and gray. He looked out over the frosty hill and the crowd and the border stone with no expression at all.
+There was a deep old wound in him, a hole that went right through his chest beside the shoulder, healed over in the way the summoned bodies healed, cracked and gray. He looked out over the frosty hill and the crowd and the border stone with no expression at all.
 
 "Third Raikage," Mifune said. "The Dawn Council asks whether you will stand with the living in this war."
 

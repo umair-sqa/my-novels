@@ -68,7 +68,7 @@ Kurotsuchi stood at the mouth of the shaft with her hands shaking and stared bac
 
 It turned its head away again, slowly, and faced out across the bowl with the others.
 
-Shikamaru was in the long hall with his scalp stitched and his wrist strapped, bent over the war table with Ishiki and Kakashi. She came in through the door at a run rock dust in her hair, her gray hands thrust out, shaking.
+Shikamaru was in the long hall with his scalp stitched and his wrist strapped, bent over the war table with Ishiki and Kakashi. She came in through the door at a run, rock dust in her hair, her gray hands thrust out, shaking.
 
 "Cedarfall," she said. "It's drinking Cedarfall."
 
@@ -90,7 +90,7 @@ He let go of her hands and stood there, leaning on the stick.
 
 "I should have seen it," he said. "I should have known. The eldest's trees are never separate. Every one it plants, it plants from itself. They grow apart, on different worlds, but underneath they are one tree. One root, under everything, through the folds."
 
-He opened his eyes. "When it plants a new one, it feeds the new one from the old. A gardener takes cuttings from a vine so. Cedarfall's tree is feeding this one. Everything it drank on Cedarfall. The forest. The river. The people."
+He opened his eyes. "When it plants a new one, it feeds the new one from the old. It's how a gardener takes cuttings from a vine. Cedarfall's tree is feeding this one. Everything it drank on Cedarfall. The forest. The river. The people."
 
 "Can we cut it?" said Kakashi. "The root. Here, under the bowl."
 
@@ -126,7 +126,7 @@ Somebody had taken her hand in there. Near the end, when her form had nearly gon
 
 ---
 
-Sasuke came at dusk. Shikamaru sent for him. He came through his eye into the long hall with his right hand still bandaged, and listened to all of it standing at the window, arms crossed, watching at the trunk and the five white figures at its foot.
+Sasuke came at dusk. Shikamaru sent for him. He came through his eye into the long hall with his right hand still bandaged, and listened to all of it standing at the window, arms crossed, watching the trunk and the five white figures at its foot.
 
 When Kurotsuchi had finished he said nothing for a while.
 
@@ -154,7 +154,7 @@ Sasuke studied her for a moment longer. Then he unfolded his arms.
 
 They crossed to the land's Gate Hall at Kōgetsu through the moon's arch in the third hour of the night, the four of them: Sasuke, Kurotsuchi, Shikamaru with his folder, and Hiruzen, who had heard from somewhere and simply turned up at the arch with his staff and his pipe and refused to be sent back.
 
-The Gate Hall on the land was cold and empty at that hour. Lamps burned low along the walls. The great arches stood in their bays round the hall, twenty-six of them, each a gray seal-stone ring on its plinth, most of them dark. The roads to the outposts. The roads to the stations. The road to the moon.
+The Gate Hall on the land was cold and empty at that hour. Lamps burned low along the walls. The great arches stood in their bays round the hall, twenty-six of them, each a gray seal-stone ring on its plinth, most of them turned down low for the night. The roads to the outposts. The roads to the stations. The road to the moon.
 
 The ninth bay was at the far end, by itself.
 
@@ -174,4 +174,4 @@ He put his good left hand flat on the cracked stone of the arch, where the moss 
 
 Behind them, Hiruzen took the pipe out of his teeth and knocked it out against his staff, slowly, as an old man does when he means to be ready.
 
-Then he opened the ninth bay.
+Then Sasuke opened the ninth bay.

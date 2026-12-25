@@ -36,7 +36,7 @@ She didn't tell Akane. Akane would only have tried to use it.
 
 "Doing what?"
 
-"Watching. You go still. You stop breathing properly." He rolled over toward her. One tomoe in each eye, red in the dim. "How many?"
+"Watching. You go still. You stop breathing properly." He rolled over toward her. His right eye was red in the dim, two tomoe, the left one dark. "How many?"
 
 "Forty."
 
@@ -104,7 +104,7 @@ They did it all at once. Forty white figures folding down onto their knees in th
 
 Then each of them pressed a palm to the gray rock in front of its knees.
 
-Hotaru felt it happen. She felt their hard white lights go dim. All forty, together. Dimmed, and still burning. A lamp goes down so when you turn the wick.
+Hotaru felt it happen. She felt their hard white lights go dim. All forty, together. Dimmed, and still burning, forty lamps with the wicks turned down.
 
 Each of them was taking whatever it carried, whatever it was, and putting it into the stone under its palm. The crater floor drank it. She felt the rock take it in, a slow cold seeping, as if winter were going into the ground.
 
@@ -128,7 +128,7 @@ Ishiki smiled with Jigen's tired face.
 
 The Lantern stirred in front of Hotaru.
 
-It reached her sight first. A change in the cold white light of it, a gathering. In a dark room you feel someone draw a breath so, before they speak.
+It reached her sight first. A change in the cold white light of it, a gathering. In a dark room you can feel someone draw a breath before they speak. It was that.
 
 Its long white hands came up out of its lap. One of them touched its own face, gently, below the right cheek, where among the hundreds of shut eyes there was one larger than the rest.
 

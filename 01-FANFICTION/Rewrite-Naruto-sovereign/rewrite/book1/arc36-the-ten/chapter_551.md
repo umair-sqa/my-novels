@@ -44,7 +44,7 @@ It went with a long tearing crack that ran from floor to ceiling along the galle
 
 The six were up before the dust settled. Kaito had seen to that in the yard at home, a hundred mornings of it, frost on the ground and Daichi complaining. Yuzu on her feet with her spurs already out of both elbows.
 
-The two sisters, Mio and Kana, back to back. Isao, whose father fished the Water coast, with a short spear. Fusa, the quiet woman of forty, standing very still with her white knuckles at her sides.
+The two sisters, Chizuru and Kana, back to back. Kunio, whose father fished the Water coast, with a short spear. Fusa, the quiet woman of forty, standing very still with her white knuckles at her sides.
 
 At the end of the gallery, the Enjin woman on watch, a thin girl from Waterfall named Sachi, had both hands flat on the shimmer of the skin and her face gone pale with effort.
 
@@ -90,7 +90,7 @@ The second came out behind it. This one's mouth was gone. A fish's gill had grow
 
 The third had a hole in its chest, a ragged round hole the size of a fist, and fire moved inside it.
 
-"Grafted," said Isao. His spear point shook a little. "Those are the Smith's."
+"Grafted," said Kunio. His spear point shook a little. "Those are the Smith's."
 
 "Air skins up," Kaito said. "Fusa, the yellow one. Don't breathe what it breathes."
 
@@ -108,7 +108,7 @@ More came out of the crack. Five. Eight. Twelve. All different. One with a croco
 
 They came in a rush, and it was a bad fight from the first breath.
 
-The glass one went for Isao and Kaito met it. His bones came out of his forearms with the crack he had heard all his life, long and white and black at the edges, and the glass hands rang off them like knives off a grindstone.
+The glass one went for Kunio and Kaito met it. His bones came out of his forearms with the crack he had heard all his life, long and white and black at the edges, and the glass hands rang off them like knives off a grindstone.
 
 Splinters of black glass sprayed across the gallery. The Grafted pressed. It was stronger than a Zetsu should be, and faster, and its glass face had no expression at all.
 
@@ -120,7 +120,7 @@ The fire one came at Yuzu. Yuzu was twenty-three and had never been afraid of an
 
 The hole in its chest flared and a gout of flame came out of it straight at her face, and she put both elbows up and her spurs took it. They blackened. She screamed with her teeth shut and held.
 
-Mio and Kana came in from either side and opened it at the knees.
+Chizuru and Kana came in from either side and opened it at the knees.
 
 Down the gallery Fusa had the yellow one pinned against the wall with her broad bones crossed over its throat. Its gill pulsed against her shoulder. The yellow haze rolled over her. She kept her mouth shut and her face turned away and pushed, and pushed, until something in its neck gave.
 
@@ -136,13 +136,13 @@ They fought for a long time. The Grafted kept coming out of the crack, and the r
 
 Kaito began to see the pattern of it halfway through.
 
-The Grafted fought the others to kill. They went at Isao's throat and at Yuzu's eyes and at the sisters' backs. They had already laid Sachi's partner on the floor with his air skin torn.
+The Grafted fought the others to kill. They went at Kunio's throat and at Yuzu's eyes and at the sisters' backs. They had already laid Sachi's partner on the floor with his air skin torn.
 
 They came at Kaito differently.
 
 They came at his arms. Every one of them. Glass hands, gripping. Crocodile jaws closing on his wrist and pulling, without biting through.
 
-The one with eyes down its arms caught him round the waist and lifted him off the floor and tried to carry him, plainly carry him, toward the crack in the wall. It took Daichi and Mio together to pull him down.
+The one with eyes down its arms caught him round the waist and lifted him off the floor and tried to carry him, plainly carry him, toward the crack in the wall. It took Daichi and Chizuru together to pull him down.
 
 "They're trying to take you," Daichi said, panting. His steel fingers were dripping white. "They keep trying to take you."
 
@@ -156,7 +156,7 @@ Kaito dragged his bone hand across his mouth and said nothing. He knew what they
 
 The Grafted stopped.
 
-All of them, at once, in the middle of the fight. The ones on their feet stepped back from the bone clan and stood still. The jerking one went still mid-jerk. The crocodile one let go of Isao's spear.
+All of them, at once, in the middle of the fight. The ones on their feet stepped back from the bone clan and stood still. The jerking one went still mid-jerk. The crocodile one let go of Kunio's spear.
 
 They turned toward the crack in the wall and waited.
 

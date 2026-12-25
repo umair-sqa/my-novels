@@ -52,7 +52,7 @@ He hit it from below and to the right with the purple blade, aimed at the join o
 
 It went into the old man's gray robe and stopped.
 
-A blade stops so in water. There was no shock, no ring of steel on bone. The purple simply went in a little way and slowed, and slowed, and halted, and stayed there.
+It stopped as a blade stops in deep water. There was no shock, no ring of steel on bone. The purple simply went in a little way and slowed, and slowed, and halted, and stayed there.
 
 And Sasuke felt Worn Susanoo start to drain.
 
@@ -112,7 +112,7 @@ The old man had not even noticed.
 
 The old man stopped. Its white eyes moved to Sasuke slowly, and stayed there, and it tilted its head a fraction.
 
-Then it raised its right hand and opened it, palm to the sky. A beggar holds out a hand so for a coin.
+Then it raised its right hand and opened it, palm to the sky. It was how a beggar holds out a hand for a coin.
 
 ---
 
@@ -156,7 +156,7 @@ It took. The black fire came up on the white skin with its sound of a thousand m
 
 Then the old man lifted its knuckled hand, and pinched the fire out.
 
-A woman pinches a candle wick so at bedtime. Thumb and forefinger, at the brow, where the fire was thickest. The black flames went into its fingertips and were gone. All of them, from all over its face, drawn down into that small pinch in one breath and swallowed.
+He did it as a woman pinches out a candle at bedtime. Thumb and forefinger, at the brow, where the fire was thickest. The black flames went into its fingertips and were gone. All of them, from all over its face, drawn down into that small pinch in one breath and swallowed.
 
 It wiped its fingers on its robe. A small brown smudge.
 

@@ -183,7 +183,7 @@ A little before midnight, the guard at the stone came to the guardhouse door and
 
 She went out into the rain and stood beside him and looked up.
 
-The clouds had thinned. Through them, high over the northern sky, she could see the shield ring, the thin bright gold line of it running across the dark from one horizon to the other, just as she had seen it every clear night for two years.
+The clouds had thinned. Through them, high over the northern sky, she could see the shield ring, the thin bright gold line of it running across the dark from one horizon to the other, just as she had seen it every clear night for three years.
 
 Except at one place. In the north, low, where the gold went thin and pale between two bright points, a single faint thread of white light hanging across the dark.
 

@@ -146,7 +146,7 @@ He reached out, slowly, and put his hand on the back of his son's red head.
 
 Karin came over when the last of the sun was a thin gold line on the edge of the world.
 
-Rasa stood. He turned to Temari, who had come back from the cliff with her face scrubbed, and at Kankurō, who stood with his hands jammed in his sleeves and his painted face very still. His gaze stayed on the pair of them a long moment.
+Rasa stood. He turned to Temari, who had come back from the cliff with her face scrubbed, and to Kankurō, who stood with his hands jammed in his sleeves and his painted face very still. His gaze stayed on the pair of them a long moment.
 
 "Your mother would be proud," he said. "Of the three of you. I am."
 

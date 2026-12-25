@@ -22,7 +22,7 @@ Kakashi pulled his hands free of his coat.
 
 Sasuke came down the gallery a few minutes later with the bandage off his right eye.
 
-The eye was red again, Itachi's red, with the black pattern of the Mangekyō turning slowly in it. The lid was swollen and the white was shot through with blood. His left eye, the pewter one with its rings, moved over the hole in the air once, from top to bottom. He read a gate seal so.
+The eye was red again, Itachi's red, with the black pattern of the Mangekyō turning slowly in it. The lid was swollen and the white was shot through with blood. His left eye, the pewter one with its rings, moved over the hole in the air once, from top to bottom. It was how he read a gate seal.
 
 "It's a fold," he said. "Ishiki's right. Somebody built this. A long time ago." He stepped closer to the cold. "The road into it is still there under the tear. I can see it."
 

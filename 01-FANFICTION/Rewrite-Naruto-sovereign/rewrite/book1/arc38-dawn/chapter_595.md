@@ -32,11 +32,11 @@ Hashirama turned his head. His dark eyes were wet. The clay had run dry in April
 
 The post had changed.
 
-It had been Madara's for two years, since before the war in the sky began. A long room cut into the crater wall beyond the moon's rim, looking out through its open gallery over the gray waste toward the dead trunk.
+It had been Madara's since November, from a month before the war in the sky began. A long room cut into the crater wall beyond the moon's rim, looking out through its open gallery over the gray waste toward the dead trunk.
 
 A chair. A table. A shelf of books. A bed against the back wall that Madara had never slept in.
 
-The post's two keepers, sisters, Uchiha widows out of a salt town where Root had sold them forty years ago, who had cooked for him and swept for him and argued with him for two years, still lived in the back room.
+The post's two keepers, sisters, Uchiha widows out of a salt town where Root had sold them forty years ago, who had cooked for him and swept for him and argued with him all winter, still lived in the back room.
 
 They had refused to leave after the Pyre. They had refused to leave in the last battle. They had held the Enjin skin over the gallery mouth all through the sixteenth of May with their own chakra, while the fight went on outside, and nobody could make them stop.
 

@@ -24,7 +24,7 @@ He heard them before the sentries did. His insects heard them. A change in the h
 
 "Shino?" said Kozue.
 
-She had come down from Station Nine with the Leaf's supply trains, and had stayed in the city when there was no station left for her to run, and had attached herself to Shino because he was quiet and she was nervous and he raised no objection.
+She had come down from Station Nine with the Leaf's supply trains, and had stayed in the city when a new chief went up to Nine, and had attached herself to Shino because he was quiet and she was nervous and he raised no objection.
 
 She stood beside him now in the green light of the topmost glass chamber with a short spear in her hands and her eyes very wide.
 
@@ -124,9 +124,9 @@ He still had insects in him. The core of the hive. The queens. The old ones, the
 
 He had never released them. No Aburame ever released the queens. Without them, a hive did not come back. A host without a hive was only a man.
 
-He remembered the night. His father's study, lamplit, the smell of ink and cedar. Shibi kneeling in front of him so that their faces were level, dark glasses off, which Shino had never seen before. His father's eyes had been brown and tired and kind. *They will live in you,* Shibi had said. *They will eat when you eat and sleep when you sleep.
+He remembered the night. His father's study, lamplit, the smell of ink and cedar. Shibi kneeling in front of him so that their faces were level, dark glasses off, which Shino had never seen before. His father's eyes had been brown and tired and kind. *They will live in you,* Shibi had said. *They will eat when you eat and sleep when you sleep.*
 
-When you are frightened, they will be frightened. When you are brave, they will be brave. You will never be alone again for the whole of your life.* Then he had put his hand flat on Shino's small chest, and something warm had gone in under the skin.
+*When you are frightened, they will be frightened. When you are brave, they will be brave. You will never be alone again for the whole of your life.* Then he had put his hand flat on Shino's small chest, and something warm had gone in under the skin.
 
 Shino had been six. He had not been alone since.
 

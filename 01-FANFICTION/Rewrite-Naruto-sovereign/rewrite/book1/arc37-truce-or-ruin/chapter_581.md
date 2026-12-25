@@ -24,9 +24,9 @@ She had opened it at noon and not closed it since. The veins had risen at her te
 
 She saw all of it.
 
-That was what the Byakugan was for. That was what her clan had always said, in the old house in Konoha, with its rules and its seals and its main house and its branch. *We see.
+That was what the Byakugan was for. That was what her clan had always said, in the old house in Konoha, with its rules and its seals and its main house and its branch. *We see.*
 
-That is our duty. We see what others can't.* She had hated it as a girl. The weight of it. Now she stood in the bowl at the heart of the moon and saw.
+*That is our duty. We see what others can't.* She had hated it as a girl. The weight of it. Now she stood in the bowl at the heart of the moon and saw.
 
 She saw the threads.
 
@@ -60,7 +60,7 @@ She saw it go.
 
 She saw it go out of the old woman under her hand. Chakra. Life. Whatever it was that the Kindling had lit in each of them and that they had all been carrying since.
 
-It went out of the old woman's shoulder into the hand of the Uchiha man behind her, and out of him into the next, and up the row. She felt it go out of herself. Out of her chest, warm, down her arm, into the old woman's shoulder. She felt Neji's come into her through his hand, warm, and go on.
+It went out of the old woman's hand into the shoulder of the Uchiha man ahead of her, and out of him into the next, and up the row. She felt it go out of herself. Out of her chest, warm, down her arm, into the old woman's shoulder. She felt Neji's come into her through his hand, warm, and go on.
 
 She didn't hold anything back. Shikamaru's note had told them so, and called it the last thing he would ask.
 
@@ -86,7 +86,7 @@ Suna, the whole of the Sand standing in the desert outside the walls in lines th
 
 Kumo. Iwa. The stations in the ring round the world, two hundred miles up. The outposts that still had lit arches. Every one.
 
-Seventy million threads. More. Hinata couldn't count them. They came up through the land's arches to the Gate Hall at Kōgetsu and through the one arch to the moon and down the spirals of Hamura's city, a river of orange light pouring through a ring of gray stone, and across the floor of the bowl to the trunk. And up.
+Close to a hundred million threads. Hinata couldn't count them. They came up through the land's arches to the Gate Hall at Kōgetsu and through the one arch to the moon and down the spirals of Hamura's city, a river of orange light pouring through a ring of gray stone, and across the floor of the bowl to the trunk. And up.
 
 She was crying. She had not noticed when it started, and did not try to stop.
 
@@ -116,9 +116,11 @@ The east stair. A woman on a crate on the landing with her leg in splints, and a
 
 The long hall, empty except for one. Shikamaru, alone at the war table in the middle of his chalk map, with his hand flat on the floor of the hall where every chalk line met. Where the circle was that said Naruto.
 
-And the summoned. Hinata saw them. Down in the bowl, under the lamps, at the foot of the gray trunk where it came up through the city floor, where Itachi and Jiraiya had fought the last two of the hundred. Two figures standing.
+And the summoned. Hinata saw them. Down in the bowl, under the lamps, at the foot of the gray trunk where it came up through the city floor, where Itachi and Jiraiya had fought the last two of the hundred. Two figures.
 
-One in a dark cloak, cracked, and one with white hair and two old toads on his shoulders. And with them, round them, come down out of the galleries, Tobirama, Hiruzen with his staff. Hashirama, gray, enormous, with his cracked hand on the bark of the trunk itself.
+One was on his feet, in a dark cloak, cracked across the chest. One sat propped against the bark with his legs gone above the knee, white-haired, an old toad on each shoulder, one big hand up on the other's sleeve.
+
+And with them, round them, come down out of the galleries, Tobirama, Hiruzen with his staff. Hashirama, gray, enormous, with his cracked hand on the bark of the trunk itself.
 
 They had no chakra of their own. They were dust and borrowed souls. They stood at the foot of the tree, a chain of the dead, each hand on the next one's shoulder, and passed it on. Everything that came to them. Up into the bark.
 

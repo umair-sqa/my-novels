@@ -6,7 +6,7 @@ It rained on the sea off Rain as it rained on everything in that country: steadi
 
 Saeko stood at the stern rail of the *Late Payment* with her sealskin collar turned up and water running off the brim of her hat, and counted her ships. Nine, strung out behind her in a line across a mile of flat gray sea. Nine Frost hulls, black-tarred, broad in the beam, built to carry salt fish and ice through weather that would sink a Fire Country trader.
 
-Nine crews of Frost men and women who had sailed with her through the storms at Saltglass in December and pulled the crew of Station Three out of the sea in February, and who had come south again this week when she asked, because she was Saeko, and because they owed her money.
+Nine crews of Frost men and women who had sailed with her through the storms at Saltglass in December and pulled the crew of Station Three out of the sea in January, and who had come south again this week when she asked, because she was Saeko, and because they owed her money.
 
 Every one of them owed her money. She had made sure of that over twenty years. It was the only honest kind of loyalty she knew.
 

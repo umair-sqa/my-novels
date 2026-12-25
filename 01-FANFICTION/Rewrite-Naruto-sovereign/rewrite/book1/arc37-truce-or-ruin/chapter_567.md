@@ -44,7 +44,7 @@ A tall man with bandages over his mouth and a cleaver as long as a door. A sligh
 
 Zabuza and Haku.
 
-Zabuza had turned against them on the moon. The Choir had taken him with the others, and for twenty minutes he had stood on the western wall with his cleaver raised over the Enjin below him, held there only by Haku's hand on his arm, until Karin's chains brought him back.
+Zabuza had turned against them on the moon. The Choir had taken him with the others, and for twenty minutes he had stood on the western wall with his cleaver raised over the Enjin below him, held there only by Haku standing in front of him, until Karin's chains brought him back.
 
 Karin's chains were gone now. Burned out. Zabuza stayed because he said he would stay, and because Haku stayed, and nobody on the coast had dared to ask whether that was enough.
 

@@ -18,7 +18,7 @@ Akane commanded them. Tsugumi had the front rank.
 
 She had found Akane at the gallery mouth at half past five, as the Reds were forming, and stopped before her a moment, short blades in their sheaths and her milky eye catching the lamplight.
 
-Tsugumi had been brought up from the Well beyond the ice with Akane's mother, when Akane was a child. After Haruka died she had been learning to stand where Haruka would have stood, slowly, the way someone learns a language late. She was better at it now than she had been.
+Tsugumi had left the Well in the same summer as Haruka, when Akane was sixteen. After Haruka died she had been learning to stand where Haruka would have stood, slowly, the way someone learns a language late. She was better at it now than she had been.
 
 "Stay at the back," Tsugumi said. "With the nine. Whatever happens at the front, stay at the back until I call."
 

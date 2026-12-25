@@ -6,7 +6,7 @@ On Station Two there was a runner who kept staring at Nagato's eyes, and on the 
 
 They were sitting on the outer hull, in the cold dark above the world, with their backs against the curve of the stone and their boots hooked under a rope. The man had come out to check a seal on the hatch rim and stayed.
 
-His name was Toki. He was a little past thirty, with a Cloud accent and a quick, restless way of moving, a left arm gone gray to the shoulder, and a raw coin-sized pit of scar in his right palm that he kept rubbing with his thumb when he thought no one was watching.
+His name was Toki. He was a little past thirty, with a Cloud accent and a quick, restless way of moving, a left arm still gray to the elbow, and a raw coin-sized pit of scar in his right palm that he kept rubbing with his thumb when he thought no one was watching.
 
 "Sorry," Toki said. He looked away fast. "It's the rings. I had a... there was something in me. Last month. With white eyes. It looked out of my face for a while." He rubbed the scar. "Naruto pulled it out. But I keep thinking I'll see it in somebody else's eyes. I'm sorry. Yours are purple."
 
@@ -144,7 +144,7 @@ Station Two tore loose.
 
 It went slowly at first. The great stone ball of it, with its command room and its tree and its forty-two crew and its forty plates, tilting off the ring and beginning, ponderously, to fall. Behind it the line to Station One whipped back like a cut rope. The paper web at the gap shuddered and tore along one edge.
 
-Through the hull under his feet Nagato felt every person inside it. Forty-two. Toki in the command room, holding on to the plate wall with both hands. The night watch, Raiko and Ume, braced in a doorway. The Enjin still on their knees at the anchor ring, hands still pressed to the cold steel, holding on to nothing.
+Through the hull under his feet Nagato felt every person inside it. Forty-two. Toki in the command room, holding on to the plate wall with both hands. The night watch, Raiko and Shizue, braced in a doorway. The Enjin still on their knees at the anchor ring, hands still pressed to the cold steel, holding on to nothing.
 
 He spread his hands.
 

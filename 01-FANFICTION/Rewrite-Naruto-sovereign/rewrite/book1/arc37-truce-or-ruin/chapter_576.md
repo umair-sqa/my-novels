@@ -28,7 +28,7 @@ Two hundred and seventeen faces above the bark. All of them facing in. All of th
 
 Naruto stopped at the bottom of the passage and stood there.
 
-In August he had woken one. One, and it had nearly felled him. He had felt the tree pull back against the spark of the Kindling as he pushed it into Kurotsuchi, harder than he could push, and he had had to put everything into it. Everything, and seventy million threads dragging the other way.
+In August he had woken one. One, and it had nearly felled him. He had felt the tree pull back against the spark of the Kindling as he pushed it into Kurotsuchi, harder than he could push, and he had had to put everything into it. Everything, and a hundred million threads dragging the other way.
 
 Two hundred and seventeen.
 
@@ -48,7 +48,7 @@ The eyes held his.
 
 He pushed.
 
-The Kindling went out of his hand, the spark that had gone from him to seventy million people in five years, the little bit of himself that lit a fire in someone else. It went into Tamio's chest, through the bark, into the faint light deep in him. And the tree pulled back.
+The Kindling went out of his hand, the spark that had gone from him to a hundred million people in five years, the little bit of himself that lit a fire in someone else. It went into Tamio's chest, through the bark, into the faint light deep in him. And the tree pulled back.
 
 It pulled hard. It had been pulling on Tamio for nine months, and it had him, roots deep, and it did not want to let go. Naruto felt the spark start to go out under his hand, drawn away down the roots into the floor, into the dark.
 
@@ -72,7 +72,7 @@ Tamio's eyes had filled. They ran over, down onto the cracked bark, and he blink
 
 *I kept count.* Tamio's eyes closed and opened. *I kept count the whole time. So someone would know.*
 
-Two hundred and sixteen to go, and he was half-empty already, and his clones up at the door were going one by one, and the sun was going down outside.
+Two hundred and sixteen to go, and he was half-empty already, and his clones up at the door were going one by one, and outside the light was going.
 
 *Kid,* said Kurama quietly. *That won't work two hundred times.*
 

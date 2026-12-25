@@ -76,7 +76,7 @@ Rasa's gold came over the north wall like a flood.
 
 Orochimaru felt it through the rein.
 
-Felt the Fourth Kazekage's body lift its arms on the wall above the bowl, and the gold dust come up out of the gourd and the stone and the air, more of it than Orochimaru had ever seen him raise, and pour down the inside of the bowl toward the spiral streets where the Sand's own battalions were sleeping.
+Felt the Fourth Kazekage's body lift its arms on the wall above the bowl, and the gold dust come up out of the wall and the street and the air, more of it than Orochimaru had ever seen him raise, and pour down the inside of the bowl toward the spiral streets where the Sand's own battalions were sleeping.
 
 Then he felt something stop it.
 
@@ -90,7 +90,7 @@ And through the stone and the warm wind of the city, faint, from far up the side
 
 *Father. Father. It's me. It's your son. Please.*
 
-The gold did not stop. But it did not come any further either. It hung over the bowl, locked against the red sand, trembling, and Orochimaru, who had built that body out of ash and the dried blood of a dead man's coffin, felt something in it pulling against the song very hard.
+The gold did not stop. But it did not come any further either. It hung over the bowl, locked against the red sand, trembling, and Orochimaru, who had built that body out of ash and a pinch of gold from a dead man's coffin, felt something in it pulling against the song very hard.
 
 Orochimaru let out a breath that nobody heard.
 
@@ -144,7 +144,7 @@ And Jiraiya. On the land. On Myōboku. Orochimaru had lost track of where. Somew
 
 Eight.
 
-He thought, absurdly, of the three of them under the old man on the training ground forty years ago. Jiraiya loud and stupid and always falling over. Tsunade hitting him for it. Himself on the fence, watching them both, pretending he did not want to be in it.
+He thought, absurdly, of the three of them under the old man on the training ground sixty years ago. Jiraiya loud and stupid and always falling over. Tsunade hitting him for it. Himself on the fence, watching them both, pretending he did not want to be in it.
 
 The old man sitting in the shade with his pipe, watching all three, and saying to Orochimaru once, quietly, when the other two had gone: *You can come down off the fence, you know. Nobody will think less of you.*
 

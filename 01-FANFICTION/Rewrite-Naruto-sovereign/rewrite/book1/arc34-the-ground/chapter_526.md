@@ -1,6 +1,6 @@
 # Chapter 526: Both Ways Again
 
-*11 March, year nineteen. From one o'clock until first light, the register room in the bench-house.*
+*12 March, year nineteen. One to three in the morning, the register room in the bench-house.*
 
 Kirie's brand woke her an hour after the Choir began to sing.
 

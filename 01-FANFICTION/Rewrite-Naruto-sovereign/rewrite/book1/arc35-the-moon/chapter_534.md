@@ -152,7 +152,7 @@ Hinata breathed it in and it went down into her chest, thick and soft and warm, 
 
 They stood on a high step at the top of a great curving bowl. Below them, filling the bowl, was the city.
 
-The first expedition had walked only its edges, the empty square and the street of turned chairs. This was the heart. Towers of pale stone stood up out of the bowl like the stems of plants, hundreds of them, joined at their tops by long curving bridges.
+The first expedition had walked only its edges, the empty square and one street of chairs and the long hall. They had never seen how much of it there was. Towers of pale stone stood up out of the bowl like the stems of plants, hundreds of them, joined at their tops by long curving bridges.
 
 Between them, streets went down in spirals. And everywhere, on every tower and every bridge and along every street, there were lamps. Small round lamps of pale glass, thousands upon thousands of them, all dark.
 

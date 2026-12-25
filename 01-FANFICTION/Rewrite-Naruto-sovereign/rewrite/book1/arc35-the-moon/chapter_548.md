@@ -14,7 +14,7 @@ She fell into a well of mirrors. Every eye on the Lantern's body saw her, and sh
 
 A thin woman in the land's gray with white scars around her eyes. Smaller than she thought she was. Thinner. Shaking.
 
-She had not seen her own face since December, and she had not looked at it much before. The lab had taken her eyes when she was seven. The healers had given them back when she was fifteen, and this thing had burned them out again from across the sky. In all the years between, she had looked through walls and over mountains, and almost never at herself.
+She had not seen her own face since December, and she had not looked at it much before. The lab had taken her eyes when she was seven. The healers had given them back when she was nineteen, and this thing had burned them out again from across the sky. In all the years between, she had looked through walls and over mountains, and almost never at herself.
 
 She remembered the lab, a little; she had been small. A white room under the aqueduct, and a man in a mask leaning over her with a light, and the burning.
 
@@ -36,7 +36,7 @@ She held them. Nothing in her life had ever been so hard. The Lantern's gaze was
 
 It was only very large and very old and very used to seeing everything, and it pressed on her from every side, trying to look past her, around her, at the whole crater and the whole moon, as it always did. She held it on herself, a door shut against a wind.
 
-Behind her, Neji's Rotation flared, and flared. Ryō knelt behind her, the last Enjin, his hands locked. She could hear the boy breathing in quick shallow gasps.
+Behind her, Neji's Rotation flared, and flared. Haruo knelt behind her, the last Enjin, his hands locked. She could hear the boy breathing in quick shallow gasps.
 
 Through the Lantern's eyes, she saw the gray army close around them.
 
@@ -102,9 +102,11 @@ Then, slowly, it closed its own last eyes. Every one of them. On its own.
 
 The crater went dark.
 
-To the eye it was the same. The hard white sunlight still fell on the gray floor. But Hotaru felt it, and she knew everyone on the crater floor must have felt it: a great pressure that had been there for two weeks, over everything, everywhere, lifting.
+To the eye it was the same. The hard white starlight still fell on the gray floor. But Hotaru felt it, and she knew everyone on the crater floor must have felt it: a great pressure that had been there for two weeks, over everything, everywhere, lifting.
 
 The gaze was gone.
+
+Something else went with it, a long way off, on a wall behind a thin blue barrier. One small ringed sign, ninth in its row, went cold. It had been the Lantern's own door into the city, and it had shut that too.
 
 The gray army stopped.
 
@@ -114,7 +116,7 @@ Some of them turned in circles. Some of them stood with their blade-arms half ra
 
 On the rim, high above, a star came down out of the black and hit the crater floor and threw a whole battalion into the air, and none of them tried to get out of its way.
 
-Neji was holding Hotaru up by the arm. Ryō had fallen over sideways and was lying in the last of the air with his eyes shut, alive, laughing weakly at nothing. Behind them the gray army stood still as a field of stones.
+Neji was holding Hotaru up by the arm. Haruo had fallen over sideways and was lying in the last of the air with his eyes shut, alive, laughing weakly at nothing. Behind them the gray army stood still as a field of stones.
 
 "Hinata," Neji said. His voice cracked. "Hinata. Is she..."
 
@@ -128,7 +130,7 @@ It stayed round her head the whole way, steady, never slipping, and above her on
 
 At the bottom, where the gate met the crater floor, Neji was waiting. He had run the last hundred yards through the still gray army in the void, holding his own breath, and he caught her as she came off the stone, and they stood there together in the enemy's air.
 
-Then, very gently, the bubble round them thinned, and Ryō's skin of Enjin light reached them across the floor, and took them in, and the Lantern's hand above them closed and drew back.
+Then, very gently, the bubble round them thinned, and Haruo's skin of Enjin light reached them across the floor, and took them in, and the Lantern's hand above them closed and drew back.
 
 Hinata sat down in the dust beside Hotaru. Her lips were still blue at the edges. Her fingers trembled. She knotted them in her lap.
 
@@ -136,7 +138,7 @@ Hinata sat down in the dust beside Hotaru. Her lips were still blue at the edges
 
 Nobody answered her. There was nothing to say.
 
-Neji crouched beside her and put one hand on her back, between her shoulder blades, and left it there. Ryō, lying on his side in the dust with the Enjin light flickering round him, opened his eyes and looked at the three of them and closed them again, smiling.
+Neji crouched beside her and put one hand on her back, between her shoulder blades, and left it there. Haruo, lying on his side in the dust with the Enjin light flickering round him, opened his eyes and looked at the three of them and closed them again, smiling.
 
 Overhead, the stars stopped falling. Up on the rim, an old man in a chair had seen the gray army go still, and lowered his hands, and Hotaru, reaching out with her own sight now and nobody else's, saw him sit back and close his eyes, and stay like that for a long time, with the cold tea at his elbow.
 

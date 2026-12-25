@@ -28,7 +28,7 @@ Then he pulled it out, stepped back, and stood on the petal facing the old man w
 
 It looked back at him.
 
-Something had changed in its face since April. Sasuke saw it. A very small change. It had been looking at weather, on the trunk, a month ago. It was looking at him now. At him, at the dark one with the red eye and the pewter one. A man watches a dog so after it has bitten him once.
+Something had changed in its face since April. Sasuke saw it. A very small change. It had been looking at weather, on the trunk, a month ago. It was looking at him now. At him, at the dark one with the red eye and the pewter one. It was how a man watches a dog that has bitten him once.
 
 "You remember me," said Sasuke.
 
@@ -161,7 +161,7 @@ On the petal round them the Hurricane Eye faltered. The great ring of wind and l
 
 Sasuke felt it begin. Through the thread. The cold blue-black thread that Naruto had tied to his chest at dawn in the Gate Hall, the last one. He felt the pull start at the other end of it. The long slow drink. Out of Naruto, through Naruto's wrist, into the old man's hand.
 
-And behind it, through Naruto, the others. Seventy million threads. The summoned. The four thousand. All of them, tied to Naruto, and the old man reaching for all of them at once, through him, as it had in April.
+And behind it, through Naruto, the others. A hundred million threads. The summoned. The four thousand. All of them, tied to Naruto, and the old man reaching for all of them at once, through him, as it had in April.
 
 Naruto's face had gone white under the sage marks. His eyes were on Sasuke.
 

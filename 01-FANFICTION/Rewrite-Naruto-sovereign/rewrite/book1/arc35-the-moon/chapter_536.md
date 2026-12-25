@@ -10,7 +10,7 @@ Shikamaru's people had painted a white line across the floor of the gallery twen
 
 Twelve Enjin teams held it. Forty-eight people, in three rows of sixteen, kneeling on the stone in fours, each four with their hands joined in a ring. Tamaki's ring was in the middle of the front row. Kōichi on her left, square and steady, out of a fishing village on the Mist coast.
 
-The Waterfall twins, Ena and Eiko, across from her, who finished each other's breathing. Between them, out of their joined hands and the other forty-four pairs, ran the wall: a sheet of pale light from floor to roof and side to side of the gallery, humming faintly, like a struck bowl.
+The Waterfall twins, Ena and Eiko, across from her, who finished each other's breathing. Between them, out of their joined hands and the hands of the other forty-four, ran the wall: a sheet of pale light from floor to roof and side to side of the gallery, humming faintly, like a struck bowl.
 
 Behind them, in the street at the mouth, stood a battalion of the Stone with their swords out. Behind the Stone, the city.
 
@@ -31,8 +31,6 @@ He chewed. "You should come. You've never been on a boat."
 "Everyone's sick the first day. Then you're not." He passed her the flask. "Come on. A month. Nets and fish and nobody's wall."
 
 Tamaki had drunk the tea and not answered, and he had grinned at her as if she had said yes.
-
-Then the clocks on Natsu's table had said dawn.
 
 At dawn by the clocks on Natsu's table, the gallery in front of the wall filled up with Drinkers.
 
@@ -100,9 +98,9 @@ His eyes went to them. "They're fat."
 
 She had learned from an old woman in the Waterfall that a dam is not a wall.
 
-The old woman had said it while they were sitting on the edge of the great dam above the Waterfall's village, years ago, when Tamaki was fourteen and had just failed her first Enjin test. *A wall keeps things out,* the old woman had said, and spat into the water. *A dam holds things back until you choose to let them go.
+The old woman had said it while they were sitting on the edge of the great dam above the Waterfall's village, years ago, when Tamaki was fourteen and had just failed her first Enjin test. *A wall keeps things out,* the old woman had said, and spat into the water. *A dam holds things back until you choose to let them go.*
 
-Which is the stronger, girl?*
+*Which is the stronger, girl?*
 
 Tamaki had said the wall.
 

@@ -2,11 +2,11 @@
 
 *6 April, year nineteen. From six in the morning, Madara's post in the crater rim beyond the city.*
 
-Out here, behind the moon, there was no dawn. Suzu kept time by the clock on Shinjirō's wall, and by the old man's tea.
+Out here, behind the moon, dawn came once a month. Suzu kept time by the clock on Shinjirō's wall, and by the old man's tea.
 
 Madara drank it at six every morning, sitting in his chair at the mouth of the rim gallery with his stick across his knees, looking out through the Enjin skin at the crater. Shinjirō made it.
 
-Shinjirō had made it every morning since the post was first cut into the rock, years ago, when Madara came back from the wild worlds and decided this was where he would sit.
+Shinjirō had made it every morning since the gallery was cut into the rock, in November, when Madara came out from the near side and decided this was where he would sit.
 
 He made it the same way every time: in a small black iron pot, very strong, with a pinch of salt. Suzu had tried it once and nearly spat it out. Madara drank three cups.
 
@@ -58,7 +58,7 @@ At seven, the crater floor began to move.
 
 Suzu stood at the gallery mouth beside Madara's chair and looked down through the Enjin skin.
 
-A mile below, the crater floor was gray and flat and very wide, cratered itself with smaller craters, all of it silver-gray under the hard white light of the sun that never rose or set out here. In the center of the floor stood a ring of black stone, a hundred feet high, perfectly round.
+A mile below, the crater floor was gray and flat and very wide, cratered itself with smaller craters, all of it silver-gray under the hard white light of a sun that took two weeks to cross the sky. In the center of the floor stood a ring of black stone, a hundred feet high, perfectly round.
 
 Their gate.
 

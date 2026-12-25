@@ -52,7 +52,7 @@ Darui waited.
 
 "Lord Fourth," said Darui. "On the cliffs above the village. When I was twelve."
 
-"Hm." The Third's eyes went over him. The strapped arm, at the narrow tired face, at the dark skin and the white hair. "What did he teach you."
+"Hm." The Third's eyes went over him. The strapped arm, the narrow tired face, the dark skin and the white hair. "What did he teach you."
 
 "To keep it on my skin," Darui said. "The lightning. He said anything you throw away, you never get back. Keep it on your skin, and it stays yours."
 

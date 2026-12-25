@@ -38,7 +38,7 @@ Nobody turned around when they arrived. Kakashi didn't blame them.
 
 Outside the window, a long way off along the ring, something was moving.
 
-The shield ring was a line of light. Forty stations, strung around the world above the air like beads on a thread, and between each station and the next a long glowing line of gold, the thread itself, a hand's breadth wide, humming faintly.
+The shield ring was a line of light. Forty stones, three of them dead since December, strung around the world above the air like beads on a thread, and between each station and the next a long glowing line of gold, the thread itself, a hand's breadth wide, humming faintly.
 
 It was what held the shield up. It was what the Enjin poured their chakra into every day. From Nine's window you could see it curving away in both directions, gold against black, until it went around the world's edge and out of sight.
 
@@ -74,7 +74,7 @@ Sasuke had cut it four times. It had grown back each time.
 
 "Sasuke cut it four times," Kakashi said.
 
-"Sasuke cut its arms." Minato swung away from the glass, very calm. "Sasuke was standing in a road, with the road under him being eaten. He had nothing to stand on that it couldn't take." He held up his good hand. "We have forty stations. Forty places to stand. And it can't eat my marks unless it reaches them."
+"Sasuke cut its arms." Minato swung away from the glass, very calm. "Sasuke was standing in a road, with the road under him being eaten. He had nothing to stand on that it couldn't take." He held up his good hand. "We have forty stones, and my mark is in every one, the dead ones too. Forty places to stand. And it can't eat my marks unless it reaches them."
 
 ---
 

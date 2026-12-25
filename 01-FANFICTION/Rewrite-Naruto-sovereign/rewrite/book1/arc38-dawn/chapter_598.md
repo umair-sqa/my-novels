@@ -106,7 +106,7 @@ It was too dark to read. He had expected that. He had brought the lantern, and s
 
 The girl slipped her hand free.
 
-She came across the grass to the stone, in the gray light, and stood in front of Natsu. She said nothing. Her eyes came up to his, and held up her small hand, palm up, between them, under the open book. And breathed out over it, soft.
+She came across the grass to the stone, in the gray light, and stood in front of Natsu. She said nothing. Her eyes came up to his, and she held up her small hand, palm up, between them, under the open book. And breathed out over it, soft.
 
 In her palm the boy's fire rose.
 

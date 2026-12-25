@@ -12,7 +12,7 @@ All of it. Every name. Village. Battalion. Company. Where they fell.
 
 It had taken two hours. When he finished, the hall had been full.
 
-Now it was full every night. They came in from the galleries and the walls and the spiral streets, still in their armor, filthy, wounded, and stood among the turned stone seats facing the blank east wall, and listened.
+Now it was full every night. They came in from the galleries and the walls and the spiral streets, still in their armor, filthy, wounded, and stood among the stone seats facing the east wall and its hundred signs, and listened.
 
 Some of them came to hear one name. Some of them came to hear all of them. Some of them, Natsu thought, came only because it was the one hour of the day when someone was saying out loud that what was happening was happening to people.
 
@@ -44,9 +44,9 @@ A farmer from the plains battalion. Fourteen farmers from the plains battalion. 
 
 Natsu read their names, and their villages, and the name of the old man they had followed, and where they fell.
 
-He left no pause between names. He kept his voice the same for each. Okabe had taught him that, from his sickbed, in his last winter. *If you stop, they'll think the name you stopped at mattered more.
+He left no pause between names. He kept his voice the same for each. Okabe had taught him that, from his sickbed, in his last winter. *If you stop, they'll think the name you stopped at mattered more.*
 
-If your voice breaks, they'll hear the name it broke on. You don't get to choose, Natsu. Every name the same. Every one.*
+*If your voice breaks, they'll hear the name it broke on. You don't get to choose, Natsu. Every name the same. Every one.*
 
 ---
 
@@ -68,7 +68,7 @@ Shikamaru closed his eyes.
 
 "The hundred?"
 
-Shikamaru opened his eyes. "Eleven dead that we're sure of. Counting the tall one Konohamaru put through the far door, and the twins on the east stair. Maybe fifteen. Out of the hundred, minus the ones we've taken already." He turned the lighter over in his fingers. "They're testing us. Every gallery. Every wall. Looking for the one that breaks."
+Shikamaru opened his eyes. "Six dead that we're sure of, since we came up. Counting the tall one Konohamaru put through the far door, and the twins on the east stair. Maybe eight. Out of the hundred, minus the ones we've taken already." He turned the lighter over in his fingers. "They're testing us. Every gallery. Every wall. Looking for the one that breaks."
 
 "And if none breaks?"
 
@@ -96,7 +96,7 @@ He thought, while he drank, about his own three. Sae and the girls, on the land,
 
 Sae was ten years older than he was. The bench-house had eaten her cooking since its first winter, and she had come to him a widow with two small daughters, and they had started calling him Father without asking anybody. The younger one could read now.
 
-She had written him a letter that came up on the bridge with the supply trains, three lines in big careful characters, and he kept it in the front of the register where nobody would see it but him. *Father. The plum is in flower. Come home and count it.*
+She had written him a letter that came up on the bridge with the supply trains, three lines in big careful characters, and he kept it in the front of the register where nobody would see it but him. *Father. The plum has buds. Come home and count them.*
 
 At ten, Natsu went back to reading.
 

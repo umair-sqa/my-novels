@@ -174,7 +174,7 @@ Then her shoulders began to shake. Naruto put his arms around her from behind an
 
 Sasuke slid down the Greenreach arch until he sat on the stone again, and Sakura sat down next to him and wiped his chin.
 
-Naruto stayed with his mother until her shoulders came down. Then he crossed back to Sasuke, crouched, and pressed a cup of water into his good hand.
+Naruto stayed with his mother until her shoulders came down. Then he crossed back to Sasuke, crouched, and pressed a cup of water into his hand.
 
 "Drink," he said.
 

@@ -196,7 +196,7 @@ Toki was crying. His face was crumpled up and wet, and he was crying with his mo
 
 The hatch clanged. Michiko came through it, gray-faced, with two of her Enjin behind her, and stopped dead on the rim.
 
-She took it in. The boy weeping in Naruto's arm. Darui limp in the Fourth's grip, with finger marks on his throat. The forty plates, gold.
+She took it in. The boy weeping in Naruto's arm. Darui limp in the Fourth's grip, with finger marks on his throat. The plates, gold.
 
 "It's turned back," she said. Her voice cracked. "The ring. All the way back. We felt it let go." She swallowed. "Is he…"
 
@@ -230,4 +230,4 @@ Toki made a sound into Naruto's shoulder that was half a sob and half something 
 
 "I knew," Darui said. "I always knew, you little thief."
 
-Then he put his head back against Minato's shoulder and closed his eyes, and on the wall above the hatch, forty plates glowed steady and gold around the ring.
+Then he put his head back against Minato's shoulder and closed his eyes, and on the walls of the round room the plates glowed steady and gold, one after another, right round the ring.

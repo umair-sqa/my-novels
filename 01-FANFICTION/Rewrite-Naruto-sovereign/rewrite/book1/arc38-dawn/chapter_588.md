@@ -36,7 +36,7 @@ Natsu had found them when he needed them. His own hand looked wrong between thos
 
 The second and third he had ruled for himself. The fourth he had begun on the first of May, with the truce. Across the top of its fourth page, above the columns, in letters larger than the rest, was written *Ishiki. Who held.*
 
-He had written that on the fifteenth, the night Jigen opened his eyes. He had not known what else to put.
+He had written that on the fifteenth, the day after Jigen opened his eyes. He had not known what else to put.
 
 ---
 
@@ -96,11 +96,29 @@ Natsu had known they would be bad. He had read those names aloud in the long hal
 
 The north gallery alone was nine thousand names.
 
-He read them in the morning. He read them aloud, under his breath, because that was how Okabe had done it. *A name is meant to be said. Writing it down is only half.* Tadashi, who had been a battalion captain.
+He read them in the morning. He read them aloud, under his breath, because that was how Okabe had done it. *A name is meant to be said. Writing it down is only half.* Tadayoshi, who had been a battalion captain.
 
-Nobue. Ikuma. Then nine thousand others, clerks and cooks and shield crews and kindled farmers from the Fire plains who had walked up the bridge in March with their packs on their backs.
+Norie. Ikkei. Then nine thousand others, clerks and cooks and shield crews and kindled farmers from the Fire plains who had walked up the bridge in March with their packs on their backs.
 
 Hinata came at noon and took a stool at the door end of the desk without speaking, and when he lost his voice in the afternoon she took the list from him and went on, in her soft clear voice, without being asked, until it was done.
+
+---
+
+On the twenty-eighth a flat parcel came up from the Gate Hall, tied with undyed wool. It was from Kiyo.
+
+Four of the small worlds had been lit since January with nobody answering, and Shikamaru would not send people through a silent arch while there was a war on. When the roots died he sent scouts. A gray-haired shepherd had turned up that same morning with a stick and a sack of bread, and gone through ahead of them.
+
+Her list was in pencil. The second grain world, forty-four. The timber world, thirty-one. The salt flats, twenty-six. The springs, fifty-eight. She had found them all. They were gray, and most of them were on their feet, in the fields or beside their own doors. She had shut the doors.
+
+At the springs somebody had laid a table for the new year, and she had cleared it, and washed the bowls.
+
+The Oasis was on the back of the sheet. Sasuke had lifted his seal from the fourteenth arch on his way out to the river towns, with his brother beside him, and held it open for her until dark. The white tree lay across the well there, dead. *Six hundred and twelve is right,* she had written. *There is grass coming up underneath it. I thought somebody should know.*
+
+Thunderhead's sheet had come the night before in Kakashi's pocket. He had an old mark on the shelf there, and he had gone to see. It was in Hikaru's hand. *Holding. The Eel ate the last of them in April. Send bread.*
+
+Natsu took down the small book. He crossed out *No answer* four times, and wrote a number after each. Then he read a hundred and fifty-nine names aloud to the window.
+
+The wooden sheep was on the shelf above the desk. He had tried to give it back in January, and Kiyo had told him to keep it until everybody was found. He wrapped it in the wool from her parcel and sent it home.
 
 ---
 

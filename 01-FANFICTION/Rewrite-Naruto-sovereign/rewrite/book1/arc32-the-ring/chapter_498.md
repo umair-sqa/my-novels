@@ -28,7 +28,7 @@ Kanta rubbed his eye dry and turned his gaze down.
 
 He was not supposed to look down. Isshin had told him, the first week, that a boy who spent all day staring at the gaps in the shield would go mad. But he looked anyway, because he couldn't stop.
 
-The shield was a skin of faint gold light stretched between the forty stones of the ring, thinner than paper, and for a year and more it had been whole. Now there were holes in it.
+The shield was a skin of faint gold light stretched between the stones of the ring, thinner than paper, and for three years it had been whole, or close to it. Now there were holes in it.
 
 He could see them with his eye, dozens of them, ragged pale patches where the hundred stood on the stones and drank. And through the holes, falling, the Shells.
 
@@ -148,9 +148,9 @@ Then Kakashi stood up.
 
 He was very pale. His right arm was bound across his body inside the coat, and he stood carefully, a man favoring four broken ribs. The last time Kanta had seen him, he was leaving the round room on Nine with nothing in his hand but a knife.
 
-"Yamato died on Seven two days ago," Kakashi said. His voice was quiet. "He held a breach alone for nineteen minutes. When Masu got there, he was already part of the wall. He asked her to tell me one thing. That his form worked."
+"Yamato died on Seven three days ago," Kakashi said. His voice was quiet. "He held a breach alone for nineteen minutes. When Masu got there, he was already part of the wall. He asked her to tell me one thing. That his form worked."
 
-He stopped. His jaw moved. "He had worked on it for a year, by himself, in the woods. He never let anyone see it. He used it once."
+He stopped. His jaw moved. "He worked it out years ago, by himself, in the woods. He never let anyone see it. He used it once."
 
 Nobody spoke.
 

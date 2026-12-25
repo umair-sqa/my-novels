@@ -30,7 +30,7 @@ Sasuke was waiting at the foot of the trunk.
 
 He stood on the broken floor of the bowl, inside Shikamaru's chalk line, a hundred yards from the pale wall of the trunk. He had his back to it. He was facing the two.
 
-The last two of the hundred stood at the trunk's base, as they had stood for six days. Tall, white, horned, still. One with long arms crossed over its chest. One with a crown of short spiked horns, like a thornbush. Their blank white eyes were on Sasuke.
+The last two of the hundred stood at the trunk's base, as they had stood for ten days. Tall, white, horned, still. One with long arms crossed over its chest. One with a crown of short spiked horns, like a thornbush. Their blank white eyes were on Sasuke.
 
 Naruto came and stood beside him.
 
@@ -156,13 +156,13 @@ It was three miles up the outside of the trunk to the crown.
 
 They climbed it in silence, in the black, in the vacuum, with no sound but their own breath in their own air. The sun went round them as they went up, the trunk turning slowly under them, so that it was in their eyes and then behind them and then in their eyes again.
 
-The Earth was behind them, on the other side of all that rock. All the people on it, Naruto thought. All the battalions in the Gate Halls on the land, standing in their lines, each hand on a shoulder ahead, waiting. Seventy million. More.
+The Earth was behind them, on the other side of all that rock. All the people on it, Naruto thought. All the battalions in the Gate Halls on the land, standing in their lines, each hand on a shoulder ahead, waiting. Close to a hundred million.
 
 He could feel them.
 
 He had not let himself feel them all morning, because if he did he could not think about anything else. Now he let himself. The threads.
 
-All of them, tied again in the night, running back to him from everywhere, through the Gate Halls and the arches and the stations and the rows of people. Warm. Thin as spider silk. Seventy million, and the summoned, and the four thousand in the bowl.
+All of them, tied again in the night, running back to him from everywhere, through the Gate Halls and the arches and the stations and the rows of people. Warm. Thin as spider silk. A hundred million, and the summoned, and the four thousand in the bowl.
 
 And one more, closer than all the others, a cold blue-black thread running from his chest to the purple figure climbing beside him.
 

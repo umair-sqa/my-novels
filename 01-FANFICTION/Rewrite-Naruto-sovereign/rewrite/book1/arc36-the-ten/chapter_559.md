@@ -4,7 +4,7 @@
 
 Hashirama had learned to make the tea.
 
-He had not been good at it at first. For three weeks Shinjirō had brewed it every morning in the little black pot, black as tar, salted, and Madara had drunk three cups of it without a word. Hashirama had watched him do it every morning and thought nothing of it.
+He had not been good at it at first. For two months Shinjirō had brewed it every morning in the little black pot, black as tar, salted, and Madara had drunk three cups of it without a word. Hashirama had watched him do it every morning and thought nothing of it.
 
 Then Shinjirō had died against the shelter door, and the next morning the pot had sat cold on the hearth, and Madara had sat in his chair at the gallery mouth, the stick resting on his lap, and drunk nothing at all.
 

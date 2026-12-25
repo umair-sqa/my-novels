@@ -160,7 +160,7 @@ At the bud at the top of it. Pale, round, swelling. Fat with everything the root
 
 Sasuke was still looking at the tree.
 
-"The old man in the bowl drinks," he said slowly. "Chakra. Lightning. Fire. Everything. It drank my storm. It drank your sage chakra. It drank seventy million people through your wrist." He paused a while. "It's never been given more than it could drink."
+"The old man in the bowl drinks," he said slowly. "Chakra. Lightning. Fire. Everything. It drank my storm. It drank your sage chakra. It drank a hundred million people through your wrist, a sip from each." He paused a while. "It's never been given more than it could drink."
 
 Naruto twisted round and stared at him.
 
@@ -168,7 +168,7 @@ Naruto twisted round and stared at him.
 
 "I know."
 
-"That's... Sasuke, that's a hundred million people. That's everyone."
+"That's... Sasuke, that's no sip. That's all of it. That's everyone."
 
 "I know what it is," said Sasuke.
 

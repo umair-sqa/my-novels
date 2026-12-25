@@ -144,7 +144,7 @@ Goro went. Hayato took the rest he could reach and ran for Ford.
 
 He got there with thirty. Thirty Reds and Whites, against a gray tide coming through a gap in the earth fifty paces wide. They put their backs to the farmers and their spears out, and the Shells came on, and for a long time Hayato knew nothing except the shaft of his spear and the next stone face and the next.
 
-Somewhere he lost Masaki, who had sung on the night watch. Somewhere else he lost a White named Saki whom he had taught to throw a spear when she was fourteen. He heard her go down. He didn't turn.
+Somewhere he lost Masaki, who had sung on the night watch. Somewhere else he lost a Yellow named Saki whom he had taught to throw a spear when she was fourteen. He heard her go down. He didn't turn.
 
 The gap was getting wider.
 

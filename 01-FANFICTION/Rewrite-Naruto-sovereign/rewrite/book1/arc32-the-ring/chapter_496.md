@@ -62,13 +62,13 @@ Everybody in the war office had heard about the tune. The Choir's voice, sliding
 
 Karin had spent three weeks since then putting chains around people's brands one at a time, as quietly as she could. Eighty-three in sensitive posts. Ino had seen the list.
 
-Sanae had not been on it. Sanae was not a convert.
+Sanae had not been on it. Sanae had never belonged to the Count.
 
 "She's never been branded," Ino said. "I've been in her head. There's no brand."
 
 "Then how," Shikamaru said.
 
-Ino followed the thread back. Sanae's mind, quiet, dry, humming. And under it, very faint, a second hum, coming in from her left, from the next room along the harbor. A young convert boy who brought the readers their tea.
+Ino followed the thread back. Sanae's mind, quiet, dry, humming. And under it, very faint, a second hum, coming in from her left, from the next room along the harbor. A young branded boy who brought the readers their tea.
 
 His brand had no chain on it yet. He was further down the list. Sanae had been sitting near him every day for a month. She had heard him humming. She had started humming it too, without knowing, as anyone picks up a tune heard every day.
 

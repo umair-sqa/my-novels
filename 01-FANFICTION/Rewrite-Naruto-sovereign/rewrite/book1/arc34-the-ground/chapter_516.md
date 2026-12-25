@@ -42,7 +42,7 @@ It had grown in the night. She was sure of it. The white trunk was wider. The ca
 
 Around her, in a long line across the sky, hung the other platforms.
 
-Gaara had made them in the night. He had stood on the cliffs of Suna until midnight, pulling sand from the cliff faces themselves, from the city's walls, from the rock under the outer gates, from anywhere the roots had not reached.
+Gaara had made them in the night. He had stood on the cliffs of Suna from midnight until almost dawn, pulling sand from the cliff faces themselves, from the city's walls, from the rock under the outer gates, from anywhere the roots had not reached.
 
 He had poured it out across the desert in flat wide floating rafts, each one big enough to hold a hundred people, and lifted them up into the air out of reach of the gray sand below. Thirty of them. Three thousand Sand shinobi standing on them in ranks with their weapons out.
 

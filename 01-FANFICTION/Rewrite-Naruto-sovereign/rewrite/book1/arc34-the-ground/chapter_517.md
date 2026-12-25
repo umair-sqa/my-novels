@@ -58,7 +58,7 @@ Hashirama studied the gourd, and the red hair, and the mark on the young man's f
 
 "You carried the One-Tail," he said. "Didn't you. I can still feel where it was. Like a hollow in a tree where an owl used to live."
 
-Gaara's face did not change. "For sixteen years. They took it out of me in the war. It nearly killed me."
+Gaara's face did not change. "For fifteen years. The Akatsuki took it out of me, before the war. It killed me, for a while."
 
 "I caught it," Hashirama said quietly. "The One-Tail. With my own wood, when I was young. And then I gave it to Sand. At the first Kage meeting. As a gift, to keep the balance." He was silent a moment. "I thought it was a good idea. I thought I was making peace."
 
@@ -172,7 +172,7 @@ Rasa had come across to their platform on a thin bridge of his own gold while th
 
 "Lord First," he said.
 
-"Lord Fourth." Hashirama returned the bow, deeper. Then he straightened and studied the dead man's face, at the hard mouth and the cracked gray skin and the eyes that kept going to the young Kazekage. "That's your son."
+"Lord Fourth." Hashirama returned the bow, deeper. Then he straightened and studied the dead man's face, the hard mouth and the cracked gray skin and the eyes that kept going to the young Kazekage. "That's your son."
 
 "Yes."
 
@@ -182,6 +182,6 @@ Rasa's jaw moved. For a moment he seemed about to say something sharp. Then his 
 
 "Yes," he said. "He is."
 
-"You have to hold the roots."
+"You have to hold the roots," said Gaara.
 
-"I'll hold them from wherever I'm standing. Wood knows wood." He opened his eyes and turned them on the young Kazekage, and his grin came back, wide and fierce. "Get me close to her, Gaara. Wood knows wood. I'll find her heart."
+"I'll hold them from wherever I'm standing." Hashirama turned to the young Kazekage, and his grin came back, wide and fierce. "Get me close to her, Gaara. Wood knows wood. I'll find her heart."

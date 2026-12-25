@@ -16,7 +16,7 @@ So she went down into the roots with a sword.
 
 They gathered at the crack in the north wall of the west gallery an hour before the lamps. Kaito in Masu's armor, gray seal-steel from collar to hip, his bones already pushed out through the bracer slots and his face very still.
 
-Yuzu beside him, with Mio and Kana and Isao. Fusa had come up from the medics' terraces with her lips still faintly blue and refused, in eight words, to go back down.
+Yuzu beside him, with Chizuru and Kana and Kunio. Fusa had come up from the medics' terraces with her lips still faintly blue and refused, in eight words, to go back down.
 
 Masu was there too. Nobody had asked her. She waited behind the others with a heavy hammer on her shoulder and her apron off, and when Kaito turned and opened his mouth she said, "He's wearing my arm," and nobody argued.
 
@@ -46,7 +46,7 @@ The root channel was a tunnel the width of a cart, round and smooth, polished by
 
 The walls sweated the same thin milky sap. It was warm down there, much warmer than the galleries, and the warmth came from below.
 
-They went down in single file inside Sachi's green bubble. It was barely big enough for all of them. Akane felt the edge of it against her shoulder, cool and faintly springy. Beyond it the channel walls were black, and the only light was the glow of Sachi's hands and a lamp on Isao's spear.
+They went down in single file inside Sachi's green bubble. It was barely big enough for all of them. Akane felt the edge of it against her shoulder, cool and faintly springy. Beyond it the channel walls were black, and the only light was the glow of Sachi's hands and a lamp on Kunio's spear.
 
 Hotaru walked in the middle with one hand on Ren's shoulder. Her ruined eyes were open. Every so often she stopped, and everyone stopped with her, and she turned her head from side to side as if she were listening to a conversation in another room.
 
@@ -56,7 +56,7 @@ Hotaru walked in the middle with one hand on Ren's shoulder. Her ruined eyes wer
 
 "I can't tell. There are a lot of people. Most of them are wrong."
 
-Shun counted their steps aloud, under his breath. He had always counted. He had counted bodies in the lab under the aqueduct, at six years old, so somebody would know how many there had been. One tomoe in each eye, red. Four hundred and twelve. Four hundred and thirteen.
+Shun counted their steps aloud, under his breath. He had always counted. He had counted bodies in the lab under the aqueduct, at six years old, so somebody would know how many there had been. His lit eye was red in the lamplight. Four hundred and twelve. Four hundred and thirteen.
 
 ---
 
@@ -64,7 +64,7 @@ Akane thought about Tsugumi as they went down.
 
 Tsugumi lay on the medics' terraces with three ribs broken and her left side purple from armpit to hip. Sakura's people had wrapped her tight and given her something that made her sleep, and she had slept through the night Akane came to see her, and Akane had sat beside the bed on a stool for an hour without waking her.
 
-She had been there when they found Tsugumi, sixteen years ago, in the Well beyond the ice, on the seventeenth of July. A woman sitting alone in the dark with a milky left eye and two short blades across her knees, who had looked up when the lamp came into the cave and said, very quietly, *Akane?*
+She had been at the border stone when they brought Tsugumi in, sixteen years ago, in August, on the back of a Frost cart full of lamp children. A thin woman with a milky left eye, sitting very straight among the blankets, who had turned her head at the sound of boots and said, very quietly, *Akane?*
 
 The woman in the next cell had said that name through the wall every night for eleven years, and Tsugumi had kept it for her.
 
@@ -92,7 +92,7 @@ On a long bench of root, laid out in a row, were the tools. Knives of glass. Nee
 
 At the far end, under the brightest of the roots, the Smith stood at the last frame with its back to them.
 
-It was working. Its long stained hands moved over something on the frame, slowly and carefully. Masu's hands moved so over hot metal.
+It was working. Its long stained hands moved over something on the frame, slowly and carefully, just as Masu's hands moved over hot metal.
 
 Daichi was on the frame.
 
@@ -104,7 +104,7 @@ His left arm was bare.
 
 The steel was gone. It lay on the bench beside the Smith, all of it, the sleeve and the jointed fingers and the red seal at the elbow, laid out neatly on a piece of white cloth.
 
-A smith lays out another smith's work so, to study it. Without it, Daichi's arm was what the hands had left of it in the black water years ago: thin, twisted, ending at the wrist, the skin scarred white over the old breaks.
+A smith lays out another smith's work that way, to study it. Without it, Daichi's arm was what the hands had left of it in the black water years ago: thin, twisted, ending at the wrist, the skin scarred white over the old breaks.
 
 The Smith had opened it.
 
@@ -168,7 +168,7 @@ Kaito's eyes stayed on Daichi for a long moment. Daichi's face was gray. His lip
 
 Something happened to Kaito's face.
 
-It went very still, and then it settled. A man's face settles so when he stops arguing with himself. He lifted both arms, slowly, out to the sides, and unbuckled Masu's bracers, one and then the other, and let them fall clattering to the root floor.
+It went very still, and then it settled. A man's face settles that way when he stops arguing with himself. He lifted both arms, slowly, out to the sides, and unbuckled Masu's bracers, one and then the other, and let them fall clattering to the root floor.
 
 "Kaito!" Masu shouted.
 

@@ -36,7 +36,7 @@ Hotaru stood beside Hinata at the gallery mouth, very straight, very pale. Her h
 
 They went down the crater wall at two in the morning on Hashirama's wood. The trunks and roots he had grown down the inner wall of the crater three days ago were still there, a great dead brown lattice from the rim to the floor, with the frozen bodies of Shells caught in it like flies in a web.
 
-The seven went down it in the dark, hand over hand, in their little bubble of air, with the hard white stars overhead and the crater floor coming up below.
+The seven went down it in the long moon night, hand over hand, in their little bubble of air, with the hard white stars overhead and the crater floor coming up below.
 
 Hinata kept her eyes open the whole descent.
 
@@ -112,7 +112,7 @@ At a hundred and fifty, the third.
 
 The skin of air around them was a thin flickering bubble now, barely bigger than the seven of them, held by one Enjin boy from the Waterfall on his knees with his hands clasped together and blood running from his nose.
 
-His name was Ryō. He was sixteen, the youngest Enjin in the Waterfall's company, and on the walk out to the post he had told Hinata, very seriously, that he was not afraid of anything except his grandmother. He was shaking now from head to foot. He did not let go.
+His name was Haruo. He was sixteen, the youngest Enjin in the Waterfall's company, and on the walk out to the post he had told Hinata, very seriously, that he was not afraid of anything except his grandmother. He was shaking now from head to foot. He did not let go.
 
 "Hinata," said Neji.
 
@@ -154,7 +154,7 @@ The black ring of the gate stood up in front of her, a hundred feet high, violet
 
 And on top of it, the thin white candle-shape of the Lantern, all its thousand eyes turned away from her, toward a small scarred woman two hundred yards back in a bubble of air, who was staring at it with her ruined eyes and her chin up and her face set like stone.
 
-Behind her, she knew without looking, Neji was standing over Hotaru with the Rotation spinning, and Ryō was on his knees holding the last of the air, and the whole gray sea was turning on the three of them.
+Behind her, she knew without looking, Neji was standing over Hotaru with the Rotation spinning, and Haruo was on his knees holding the last of the air, and the whole gray sea was turning on the three of them.
 
 Hinata jumped.
 

@@ -1,6 +1,6 @@
 # Chapter 525: Sleepwalkers
 
-*11 March, year nineteen. Midnight to the small hours, the settlement in the valley.*
+*The night of 11 March, year nineteen, from a little before midnight, the settlement in the valley.*
 
 Kenzō's brand began to itch a little before midnight.
 

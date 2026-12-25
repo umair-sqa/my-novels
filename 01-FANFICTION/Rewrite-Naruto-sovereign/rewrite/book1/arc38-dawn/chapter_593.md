@@ -152,7 +152,7 @@ There were tiles enough. There was a stack of them round the back of the shrine 
 
 Lee went up the north wall with his bare hands and toes, the way he went up anything, and pulled away the rotten planks and the old canvas and threw them down, and the boy stood below and handed up tiles one at a time, and called out how many.
 
-Jigen sat on the stone wall and watched them. He did not offer to help, and Lee did not ask. The monk sat with his staff across his knees his chin lifted toward the roof, and his soft brown eyes followed every tile from the boy's hands to Lee's and into its place.
+Jigen sat on the stone wall and watched them. He did not offer to help, and Lee did not ask. The monk sat with his staff across his knees, his chin lifted toward the roof, and his soft brown eyes followed every tile from the boy's hands to Lee's and into its place.
 
 Twice, Lee caught him wiping his eyes.
 

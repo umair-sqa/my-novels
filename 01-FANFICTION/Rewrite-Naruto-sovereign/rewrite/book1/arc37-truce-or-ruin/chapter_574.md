@@ -4,7 +4,7 @@
 
 It took Sasuke two days to clear the road.
 
-Naruto watched him do it. He sat on the cold floor of the Gate Hall at Kōgetsu with his back against the plinth of the eighth bay and watched Sasuke stand in front of the ninth arch his left palm pressed to the cracked stone and his left eye open, for hours, without moving.
+Naruto watched him do it. He sat on the cold floor of the Gate Hall at Kōgetsu with his back against the plinth of the eighth bay and watched Sasuke stand in front of the ninth arch with his left palm pressed to the cracked stone and his left eye open, for hours, without moving.
 
 Every so often Sasuke's jaw would tighten. Every so often a thin line of blood would come out of the corner of the eye and he would wipe it on his sleeve without looking.
 
@@ -92,7 +92,7 @@ He had been in it for an hour in August. He had gone in through the roots, into 
 
 He had found them there, hundreds of them, packed together in the root dark, humming, with the bark growing up over their legs. He had put his hand on Kurotsuchi's chest and felt the light in her, faint, and the tree pulling at it.
 
-He could wake one. Only one. The Kindling went into a person through his hand like a spark into kindling, and the tree pulled back on every spark he gave, harder than he could push, and there had been seventy million threads in him then dragging him out toward the stations and the land and the war.
+He could wake one. Only one. The Kindling went into a person through his hand like a spark into kindling, and the tree pulled back on every spark he gave, harder than he could push, and there had been a hundred million threads in him then dragging him out toward the stations and the land and the war.
 
 He had woken one, and the effort had nearly put him on the floor.
 
@@ -152,7 +152,7 @@ Naruto went up the hill. Behind him, the air filled with fire.
 
 He looked back once, near the top. The whole slope below was burning. It burned with the Third's fire, the old Leaf fire, a wall of it that rolled down the hillside over the white roots and the white figures like a wave coming in. At its heart, tiny at that distance, an old man stood braced, pipe in his teeth, and the monkey king's staff whirling in his hands.
 
-He had been dead for twenty years. Orochimaru had called him back with an old pipe. He had stood at the border stone on the land in February, hands clasped behind him, and looked at Kōgetsu for a long time, and said, *They did well, didn't they.* Then he had asked where the fighting was.
+He had been dead for more than twenty years. Orochimaru had called him back with an old pipe. He had stood at the border stone on the land in February, hands clasped behind him, and looked at Kōgetsu for a long time, and said, *They did well, didn't they.* Then he had asked where the fighting was.
 
 ---
 
@@ -198,7 +198,7 @@ Naruto stepped up to the white bark.
 
 *Kid,* said Kurama. *Last time you could only wake one.*
 
-*Last time,* Naruto thought, *I had seventy million people tied to me pulling me the other way.*
+*Last time,* Naruto thought, *I had a hundred million people tied to me pulling me the other way.*
 
 *And now?*
 
