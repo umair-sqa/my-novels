@@ -212,6 +212,12 @@ Five seals went on the page. Shikamaru blew on the ink. He was the only one at t
 
 The Leaf named its three for the team that evening. Yamato, who had cleared more of Orochimaru's bases than any jōnin alive. Sai, who had grown up inside Root. Sakura, to keep the children breathing.
 
+Darui had come up to hear the names. He scratched his jaw. "Cloud asked for somebody it trusts."
+
+"Iron's magistrates sign every report before a Kage sees it," Shikamaru said. "And wherever the team goes, the people who live there pick two of their own to walk along and watch."
+
+Darui thought about it. "That'll do. For now."
+
 Naruto leaned on the desk. "And me."
 
 "No."
