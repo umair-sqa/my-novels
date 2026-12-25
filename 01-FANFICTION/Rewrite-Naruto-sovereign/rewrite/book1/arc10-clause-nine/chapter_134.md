@@ -26,7 +26,7 @@ He drew a box around the verb stand and another around the place word stone. He 
 
 He added a fourth sheet for himself and kept it off the packet: names of advisors who owed Minato a favor, names who owed Homura a warehouse, names who owed Kushina nothing and might still flinch if she spoke in a corridor. He folded it into his vest anyway.
 
-A runner brought a hawk strip from the land: forty-one still marked, night quiet since the twelfth, Kakashi drilling jumps in a ditch. Shikamaru pinned the strip to sheet two with a dab of wax and wrote *held* in the margin, then underlined it once because twice would look like he was counting on it.
+A runner brought a hawk strip from the land: forty-one marked, a second walk on the twenty-first, one broken wrist and nobody drowned, Kakashi drilling jumps in a ditch. Shikamaru pinned the strip to sheet two with a dab of wax and wrote *held* in the margin, then underlined it once because twice would look like he was counting on it.
 
 He poured cold tea, tasted dust, and kept working. Homura's motion sat at the edge of the table like a clean knife. Shikamaru left it there on purpose. He wanted every visitor to see the blade and then see the clause beside it.
 
@@ -90,7 +90,7 @@ Shikamaru sat on the stair with a ledger on his knees and listened without prete
 
 Kushina's voice stayed even. Her knuckles whitened on the cup.
 
-"I sat with marked children on that strip. I watched an heir hold a rock through a night of humming palms. If you stand up in that hall and call that land empty, you will do it knowing I will say your name in every kitchen that still feeds a genin."
+"I sat with marked children on that strip. I watched an heir who had not slept in a week go out and hold a rock. If you stand up in that hall and call that land empty, you will do it knowing I will say your name in every kitchen that still feeds a genin."
 
 The advisor's throat moved. "Lady Kushina..."
 

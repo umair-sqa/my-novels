@@ -10,7 +10,7 @@ Cicadas had started again. Somewhere a goat complained as if the dark had been a
 
 He checked the clinic step first. Feet. Hands. Doorframes.
 
-Nobody dead. Forty-one still breathing. The sealed well still barred. That was the whole report Minato would want, and Kakashi meant to give it without embroidery.
+Nobody dead. Everyone still breathing. The sealed well still barred. That was the whole report Minato would want, and Kakashi meant to give it without embroidery.
 
 Kenzō held the stone with the spear grounded and Black held under the skin in a thin plate. His right fist stayed closed. Hayato walked the Whites in a loose ring and barked soft corrections at ankles that drifted.
 
@@ -34,7 +34,7 @@ Karin's jaw set. "If they touch a marked palm without asking, I throw them out."
 
 "I'll hold the door while you throw," Kakashi said. "Ask first is still the sign."
 
-Inside, Shun sat the clinic table with a blank sheet and a dish of ink, counting rings that had already been counted. Asa's mother waited on a stool with the child's fist closed in her lap. The fisherman flexed his branded hand and stared at the wall as if the plaster owed him an apology.
+Inside, Shun sat the clinic table with a blank sheet and a dish of ink, counting rings. Asa's mother waited on a stool with the child's fist closed in her lap. The fisherman flexed his branded hand and stared at the wall as if the plaster owed him an apology.
 
 Kakashi watched their feet. Nobody pointed at the stone road. That would do for morning.
 
@@ -94,7 +94,7 @@ Kakashi leaned on a post and tracked feet. Kushina's sandals stayed planted. Aka
 
 Minato stood farther off with Mori and Okabe. Voice low. Brush ready on Okabe's side.
 
-He asked for the forty-one as ink and as bodies. He asked who held the well. He asked when the Count's soft woman last showed her branded palm at the ferry window. Mori answered twice. Okabe wrote.
+He asked for the marked as ink and as bodies. He asked who held the well. He asked when the Count's soft woman last showed her branded palm at the ferry window. Mori answered twice. Okabe wrote.
 
 "Two days," Minato said to Kakashi when the bench talk broke. "Then we ride before Homura invents a reason we stayed."
 
@@ -112,7 +112,7 @@ Minato drew three seals on three kunai with a brush so fine the marks looked lik
 
 Kakashi tipped his head. "I left ego in a drawer in Konoha. It was crowded."
 
-"Good." Minato turned a fourth kunai over in his fingers. "I'd fetch him myself. I've thought about it every night this week. But the Hokage carrying the keeper home over his shoulder is Homura's whole case, tied with a bow. It has to be you, and it has to be your own mark."
+"Good." Minato turned a fourth kunai over in his fingers. "I'd fetch him myself. I've thought about it every night this week. But the Hokage carrying the keeper home over his shoulder is Homura's whole case, tied with a bow. It has to be you, and it has to be your own feet."
 
 He put the kunai in Kakashi's palm.
 

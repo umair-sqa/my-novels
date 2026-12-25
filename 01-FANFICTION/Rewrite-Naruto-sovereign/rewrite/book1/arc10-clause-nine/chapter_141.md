@@ -40,9 +40,7 @@ The thread snapped with a sound only the eye heard. The fisherman jerked. Air sl
 
 Sasuke's left eye flooded hot. Blood ran a fresh line to his cheek. The clinic wall smeared half a shade.
 
-"One," Karin said, already on the pulse. "Alive. Breathing. Next."
-
-"Who's at home?" Karin asked him, fast.
+"One," Karin said, already on the pulse. "Alive. Breathing." She bent close to the man's face. "Who's at home?" she asked him, fast.
 
 "My wife," said the fisherman. "Oyuki. She'll be spitting." He stared at his empty palm and laughed once, rough, then covered his mouth with both hands as if the sound might bring the hum back.
 
@@ -102,7 +100,9 @@ The soft woman from the Count sat the ferry lodging stool when they reached her,
 
 "Lift it," she said. "Your land asked for clear. I keep my offers."
 
-Sasuke cut her thread harder than the others. The hitch fought a half breath longer, then died. Her shoulders loosened a fraction. Then the soft look went off her face altogether, and she put her fingers to her mouth. "Oh," she said. "Oh, he had a *lisp*." His vision grayed at the edges and the lodging doorway became a bright hole with no frame.
+Sasuke cut her thread harder than the others. The hitch fought a half breath longer, then died. Her shoulders loosened a fraction. Then the soft look went off her face altogether, and she put her fingers to her mouth. "Oh," she said. "Oh, he had a *lisp*."
+
+Sasuke's vision grayed at the edges and the lodging doorway became a bright hole with no frame.
 
 "Fourteen," Karin said from somewhere to the left of the hole.
 

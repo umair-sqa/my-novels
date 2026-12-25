@@ -44,7 +44,7 @@ Saeko's wet hand closed over his wrist. "Put it away."
 
 Sasuke met her eyes. "Even."
 
-"Even," Saeko said. "You walk south on legs. I take my hull home before Frost decides beaches are ports too."
+"Even," Saeko said. "You walk south on legs. I take my hull home before Frost decides beaches are ports too. Then I go up for your lamp children, if the wives left me any to fetch."
 
 Toma shoved with him until the keel floated free. Naruto pushed too hard and almost went in with the hull; Saeko caught his collar, dumped him back on sand, and shoved off alone for the last stretch. The sail caught a night wind. The boat became a darker shape on dark water, then gone.
 

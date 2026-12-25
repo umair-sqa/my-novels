@@ -222,7 +222,7 @@ Sasuke's left eye turned. The tomoe spun. His hand rose toward the dark, pinchin
 
 "How far."
 
-"A hundred miles. Land side." He scratched his chin with one webbed finger. "I check it."
+"A hundred miles. Land side. I check it."
 
 "Sasuke."
 

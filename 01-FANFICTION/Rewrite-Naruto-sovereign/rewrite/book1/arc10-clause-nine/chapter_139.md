@@ -28,9 +28,9 @@ Karin's glasses sat low. "Forty-one still loud," she said. "Nobody humming yet. 
 
 ---
 
-The well bell marked a quarter hour before noon.
+The well bell marked twenty minutes before noon.
 
-Twenty minutes. Kenzō counted the number once and put it away. Numbers never filled stone.
+Kenzō counted the number once and put it away. Numbers never filled stone.
 
 Black thickened a hair along his forearms without asking. He forced it back to a thin plate and kept the spear shaft vertical. Sweat ran into the closed fist. The upward ring hummed its separate note under the skin, thinner than the forty north threads, still present, still waiting for a hand that could cut.
 
@@ -158,9 +158,11 @@ Asa's mother whispered the child's name once. The child stayed silent. The shut 
 
 ---
 
-The second fold dumped Kakashi behind the stone, on his own buried mark, in a hard slap of air and a second weight under his arm.
+The second fold dumped Kakashi behind the stone, on his own buried mark, in a hard slap of air, with one weight under his arm and another hanging off his belt.
 
-Sasuke hit the stone on one knee, coat torn, dust in his hair, left eye open and bleeding a thin dark line down to his jaw. His right hand was empty. His left stayed shut until the knuckles whitened and then opened on nothing. Naruto was off the rock. Gold and sweat and road still clung to Sasuke's sleeve.
+Sasuke hit the stone on one knee, coat torn, dust in his hair, left eye open and bleeding a thin dark line down to his jaw. His right hand was empty. His left stayed shut until the knuckles whitened and then opened on nothing.
+
+Naruto had come down on his back in the lane, well clear of the rock, with a kunai in his fist and the wind knocked out of him.
 
 Kakashi's sandal skidded. He kept Sasuke upright by the elbow for one breath, then let go because keepers stood alone when paper was watching.
 

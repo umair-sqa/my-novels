@@ -1,6 +1,6 @@
 # Chapter 124: What Is Left
 
-*The Well. 18 to 19 July, year three.*
+*The Well. 19 July, year three.*
 
 ---
 
@@ -28,7 +28,7 @@ Haruka sat on a step with her back to stone, half blind, head turned toward ever
 
 He moved through the sleepers first.
 
-Gold for frost. Gold for rope burns. Gold for the shallow brand circles that still hummed a little when his sense brushed them. The hum was quieter than on the quay. Something under the Well had screamed in the night, and the threads had gone slack afterward like nets cut at the float line.
+Gold for frost. Gold for rope burns. Gold for the shallow brand circles that still hummed a little when his sense brushed them. The hum was quieter than on the quay. Something under the Well had screamed the day before, and the threads had gone slack afterward like nets cut at the float line.
 
 "Easy," he told a boy who flinched from the light. "I'm loud. The gold's quieter than me. Deal?"
 

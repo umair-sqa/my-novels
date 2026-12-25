@@ -32,7 +32,7 @@ They made a short camp in the dugout while Naruto checked the cache and Toma wra
 
 Seal fat. Dry fish. A coil of spare line. A spare coat that still smelled of someone else's smoke. A note in Saeko's hand that said only: tide turns mean after noon. Naruto read it aloud and cursed the noon they had already missed.
 
-Haruka sat with her back to the dugout wall and counted their packing by sound. Fat pot. Line coil. Kirie's bandage tug. Sasuke's sandals on crust. She did not ask for the page. She already wore it.
+Haruka sat with her back to the dugout wall and counted their packing by sound. Fat pot. Line coil. Kirie's bandage tug. Sasuke's sandals on crust. She did not ask for the page. She already wore it. The Matron sat at the back with her cord tied to a cache stake and watched the fish being shared out.
 
 "We signal," Naruto said. "Smoke. Clone shout. Toad if the toad's still speaking to me."
 

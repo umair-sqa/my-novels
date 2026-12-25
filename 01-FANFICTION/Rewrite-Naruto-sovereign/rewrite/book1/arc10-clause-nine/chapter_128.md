@@ -1,6 +1,6 @@
 # Chapter 128: Forged
 
-*Tōmi quay. 27 July, year three.*
+*Tōmi quay. 26 July, year three.*
 
 ---
 
