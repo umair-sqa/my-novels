@@ -4,7 +4,7 @@ Reviewed 24 December 2026 · 1.0.0 → 1.6.0 · **PROJECT AU**
 
 Use the [shared reference](../../../00-SHARED-UNIVERSES/naruto/README.md), [chronology](../../../00-SHARED-UNIVERSES/naruto/02-CHRONOLOGY.md) and [ability map](../../../00-SHARED-UNIVERSES/naruto/19-POWER-SYSTEM-AND-ABILITY-MAP.md) as background. The differences below are intentional or project-specific. No blocking conflict was found in the governing references. The ability categories confer no new feats. Keep sequel material, unverified intakes and other novels' decisions out of this continuity unless explicitly adopted.
 
-Use the [confirmed continuity facts](../08-CONTINUITY/CONTINUITY-LEDGER.md) with the [expanded architecture](../11-REVISION/CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.1.md) and [current chronology](../08-CONTINUITY/CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.1.md). The old 20-chapter order is historical.
+Use the [confirmed continuity facts](../08-CONTINUITY/CONTINUITY-LEDGER.md) with the [expanded architecture](../11-REVISION/CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.2.md) and [current chronology](../08-CONTINUITY/CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.2.md). The old 20-chapter order is historical.
 
 | Shared reference pressure point | Keep in this novel |
 |---|---|
@@ -15,3 +15,33 @@ Use the [confirmed continuity facts](../08-CONTINUITY/CONTINUITY-LEDGER.md) with
 | A rescue premise can be mistaken for an execution order. | Ren believes the false report. Sasuke chose to remain in custody pending the political process. |
 
 The DOTA reference stays at 1.0.0. No new cross-world mechanics, chapter approvals or restart of the paused rebuild follow from this update.
+
+## Author decisions for PR 63
+
+Approved 26 December 2026 for Ember only. These decisions govern future revisions over conflicting drafts and earlier proposals. Chapters 1–29 remain unapproved. F numbers refer to the [Arc I review](https://github.com/umair-sqa/my-novels/pull/63#issuecomment-8075851238).
+
+1. **F02 · Joint battle.** Naruto and temporarily released Sasuke fight together and ultimately overpower Ren. His unfamiliar signless attacks, aerial mobility and risk tolerance complicate containment. Both opponents protect Konoha and aim to take him alive. Sasuke must change the outcome while danger remains. A pursuit can lead into this fight.
+
+2. **F04 · Conditional cooperation.** Ren stays temporarily to get answers. Once he learns of the massacre and confiscations, permanent cooperation requires a commitment to full restitution. His demands include the district and sacred grounds, property and financial assets, clan techniques, scrolls, archives and historical records, internal clan autonomy and accountability for missing or misappropriated assets. The Arc II compact establishes enforceable obligations and an audit. Delivery can take months or years.
+
+3. **F08 · Locating Sasuke.** Intelligence narrows the location. Ren can use established sensory skills to infer which unusual, powerful presence might be Sasuke. He remains uncertain until contact. No automatic Uchiha tracking or prior signature recognition.
+
+4. **F32 · Leaving Konoha.** Sasuke releases Ren from any personal obligation to rescue him and refuses to go with him. Kakashi controls the village decision on departure. Safe passage would require separate authorization.
+
+5. **F35 · Sasuke’s revolution.** Sasuke never intended to use Infinite Tsukuyomi as his instrument of control. He intended to eliminate the Kage, control the tailed beasts, dismantle the shinobi political order, sever his bonds and unite the world by bearing its hatred indefinitely. Preserve his accountability and voluntary penance.
+
+6. **F57 · Distinct witnesses.** Ren’s Ember reacts involuntarily. Naruto senses a disturbance through Kurama. Sasuke perceives the spatial abnormality through his active Rinnegan. Establish explicitly authorized, supervised temporary unsealing for this assessment and restoration of the seal afterward. Tsunade sees physiological deterioration. Specialists record anomalous readings and instrument damage. Ordinary witnesses perceive physical effects such as vibrating objects. Record accounts separately. Nobody understands the whole event.
+
+7. **F59 · Title.** Keep *The Tremor in the Pillars* as reader-facing foreshadowing. The title conveys no knowledge to the cast. Keep the Eight Pillars and Eldwurms unnamed and unexplained in the opening narrative.
+
+8. **F70 · Childhood.** Ren remembers family, parts of home, familiar streets and ordinary clan life within the limits of his age. Trauma, panic and the uncontrolled awakening fragment his memory of the massacre and escape. The basin can trigger sensory recognition without establishing ownership. Preserve uncertainty and gradual reconstruction. No general amnesia.
+
+9. **F79 · Light Strike Array.** Ren selects a sufficiently known coordinate, briefly accumulates energy and triggers a vertical thermal eruption there. Heat and explosive displacement disrupt targets and formations. Anticipation, movement, barriers and displacement offer counterplay. Area, intensity and repetition raise the cost. No automatic internal targeting or targeting through unknown barriers.
+
+10. **F80 · Electrokinesis.** The spear is an ordinary shaped arc for tactical piercing. Basic sparks, arcs and disruption cost little. Concentrated spears and close defensive discharges cost moderately. Laguna Blade is a distinct, very high-cost concentrated finisher. Preserve that escalation and Ren’s physical limits.
+
+11. **F81 · Kurama.** During combat Kurama privately senses something ancient, unfamiliar and unsettling. Ren is human, uses the same underlying energy and presents differently from a conventional tailed beast or jinchūriki. Kurama cannot identify the origin, Slyrak, the Eldwurms or the Pillars. Carry the reaction into the later assessment.
+
+12. **F83 · Susanoo mobility.** Skeletal forms can protect, reach, brace, launch and reposition through physical contact. Sustained free flight requires a sufficiently developed winged form. Preserve Ren’s aerial advantage. Sasuke can counter with established abilities within their existing limits.
+
+13. **F84 · Authority.** Sasuke decides his cooperation and personal treatment with medical supervision. Authorized village leadership and security control temporary restraint removal. Kakashi or delegated officials control Ren’s detention and movement. Authorized administrators clear sensitive records. Both survivors can make property claims before holding office. The compact recognizes Sasuke as Clan Chief and Ren as Clan Elder. Recognized clan leadership governs internal matters. The appropriate legal and political authorities decide pardon separately. Personal influence confers no village executive power.

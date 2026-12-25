@@ -2,6 +2,14 @@
 
 > **Active planning update (2026-12-26):** The active planning references are CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.2.md and CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.2.md. The 29-chapter sequence is a working baseline, not a quota. Arc I now spans Chapters 1–8 and has been freshly rewritten as v0.2. The prior active Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`. The pre-rebuild Chapters 1–6 from main remain preserved under `10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass.
 
+## Author decisions, 26 December 2026
+
+The [13 approved AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#author-decisions-for-pr-63) govern the next revision. The chapter table below describes the unapproved manuscripts at 5ee690b. Where it differs, follow the decisions and active roadmap.
+
+- Arrival and battle (F08, F02, F79, F80, F81, F83). Ren infers the target. Naruto and Sasuke together overpower him. Track technique costs, physical support and Kurama’s limited perception.
+- Custody and terms (F32, F35, F04, F84). Separate Sasuke’s personal refusal from village authority. Preserve his revolutionary motive without an Infinite Tsukuyomi plan. Temporary cooperation precedes negotiated restitution.
+- Assessment and district (F57, F59, F70). Track Rinnegan unsealing separately from the fight, distinguish witnesses, preserve the title and use age-limited memories.
+
 ## Confirmed project facts
 
 - The opening takes place after the Fourth Great Ninja War.
@@ -15,9 +23,8 @@
 - Ren's signature abilities include Flame Cloak, Light Strike Array, and Laguna Blade. High-output attacks must not become cost-free solutions.
 - Ren believes Sasuke is facing execution and returns to extract him. The execution report is false.
 - Sasuke's confinement is not an execution sentence. He chose to remain in custody while the post-war political and pardon process was settled.
-- All previous approvals for Chapters 1–29 were revoked on 2026-12-25. The active Chapters 1–6 are fresh Arc I v0.1 drafts and remain unapproved. The immediately previous Chapters 1–6 are preserved in the pre-rebuild archive.
-- The missing Chapter 2 v0.3 prose was not recovered. The former v0.4 reconstruction is archived as source material. The active Chapter 2 v0.1 is a fresh draft and is not represented as a reproduction of v0.3.
-- Sasuke is Clan Chief; Ren is Clan Elder, as established in the provisional Restitution Compact. The practical scope of their roles is still being established.
+- All prior chapter approvals were revoked on 2026-12-25. Arc I v0.2 remains unapproved.
+- Sasuke and Ren enter the process as claimants. The Arc II compact recognizes the Clan Chief and Clan Elder roles respectively.
 - The compact begins an audit and restoration process. It is not completed restitution.
 - Sasuke's formal pardon/release is distinct from his temporary physical release in Chapter 3 and from the restitution compact. His formal pardon is granted in expanded Chapter 10 (the former v0.4 Chapter 7).
 - Sasuke's serum treatment and recovery precede Hikari's discovery and unsealing.
@@ -81,11 +88,3 @@
 - Avoid summary-like event checklists. Scenes should have immediate wants, credible resistance, turns, costs, and changed exit states.
 - Preserve quiet routines, practical work, humour, recovery, and ordinary relationships where they create character or consequence.
 - Naruto's empathy and persistence should arise from his history with Sasuke, not from generic moral speeches. Sasuke remains reserved, observant, and autonomous. Kakashi's pragmatism, Tsunade's blunt medical protectiveness, and the elders' political responsibilities should create believable friction.
-
-## Source and approval status
-
-- Chapter 1: approved and unchanged.
-- Chapter 2: the former v0.3 approval is recorded in project history, but its exact prose was not recovered. A v0.4 reconstruction candidate now replaces the stale v0.2 branch copy; it is not approved.
-- Chapters 3–4: author-approved and synchronized to this branch.
-- Chapters 5–20: revised v0.4 drafts, not yet author-approved.
-- Keep PR #15 open, draft, and unmerged until the author explicitly approves the manuscript work.

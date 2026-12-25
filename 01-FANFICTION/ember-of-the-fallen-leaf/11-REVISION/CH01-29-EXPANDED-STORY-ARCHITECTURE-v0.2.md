@@ -1,4 +1,4 @@
-# Ember of the Fallen Leaf — Expanded Opening Architecture
+ Negotiate the full restitution obligations in F04 as the price of long-term cooperation. Establish audit scope, evidence, deadlines, restricted access, disputes and oversight. Recognize Sasuke as Clan Chief and Ren as Clan Elder with internal authority. Keep pardon and actual handovers separate (F84). |
 
 **Version:** 0.2  
 **Status:** Active structural architecture; Arc I rebuilt as v0.2 on 2026-12-26; no chapter approval implied  
@@ -56,26 +56,28 @@ The current five movement boundaries are used as production arcs for manuscript 
 
 ## 3. Expanded 29-chapter sequence
 
+**Planning update, 26 December 2026.** Chapters 1–9 below describe the intended progression under the [13 approved AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#author-decisions-for-pr-63). No prose has been revised or approved by this update.
+
 ### Arc I — The Stranger in a Wounded Village (Chapters 1–8)
 **Approximate span:** arrival through the second week
 
 | Ch. | Working title | Time | Main story movement and reader experience |
 |---:|---|---|---|
-| 1 | The Stray Spark | Day 0 | **Fresh Arc I v0.2; unapproved.** Ren descends into Konoha on an unverified execution rumour and collides with Naruto before reaching the detention door. |
-| 2 | Subterranean Descent | Day 0 | **Fresh Arc I v0.2; unapproved.** Ren reaches Sasuke, learns that Sasuke chose confinement, and is forced to stop the damage caused by his breach. |
-| 3 | Fire and Lightning | Day 0–1 | **Fresh Arc I v0.2; unapproved.** The pursuit tests Ren's limits and Konoha's response. The barrier drains and delays him without containing him; Sasuke intervenes under controlled temporary release. |
-| 4 | The Cost of the Breach | Day 0–1 | **Fresh Arc I v0.2; unapproved.** Ren receives medical triage, faces the injured guard and accepts that intent does not undo damage. Sasuke agrees to a deliberate conversation. |
-| 5 | The Truth of the Night | Day 1 | **Fresh Arc I v0.2; unapproved.** Sasuke distinguishes what he knows about the coup and massacre from what he learned later and what remains uncertain. Ren explains the confirmed Temple of the Sun and Raiden facts without inventing his missing survival history. |
-| 6 | The Tremor in the Pillars | Days 2–3 | **Fresh Arc I v0.2; unapproved.** A controlled assessment is interrupted by a brief spatial distortion. The observations are recorded separately; the cause and cosmology remain unknown. |
-| 7 | A Village That Wakes | Days 3–7 | **Fresh Arc I v0.2; unapproved.** Ren experiences Konoha's ordinary routines, Naruto's independent obligations, Shikamaru's work, and Iruka's classroom. The village does not stop for Ren's arrival. |
-| 8 | The Ashes Beneath the Archive | Week 2 | **Fresh Arc I v0.2; unapproved.** One supervised district inspection exposes structural limits, fragmented property and Uchiha Police Force records, and an incomplete Warring States-era archive reference. It is not unrestricted restitution or archive access. |
+| 1 | The Stray Spark | Day 0 | Intelligence and deduction guide Ren to the vault. The execution rumour remains unverified. Establish the coordinate-based Array, Naruto’s interception and Kurama’s private unease (F08, F79, F81). |
+| 2 | Subterranean Descent | Day 0 | Confirm identity at contact. Sasuke refuses extraction and explains voluntary confinement. Track injuries, the shaped spear and why leaving the chamber still poses a threat (F80). |
+| 3 | Fire and Lightning | Day 0–1 | The barrier drains Ren. While danger persists, authorize Sasuke’s temporary release. Naruto and Sasuke coordinate to protect civilians and overpower Ren alive. Preserve his aerial edge, the limits of skeletal Susanoo and the cost difference between the spear and Laguna Blade. Restore restraints (F02, F80, F83). |
+| 4 | The Cost of the Breach | Day 0–1 | Triage and confrontation with the injured guard. Sasuke owns his revolution without claiming an Infinite Tsukuyomi plan. His personal refusal leaves departure terms to Kakashi. Track custody through the meeting (F32, F35, F84). |
+| 5 | The Truth of the Night | Day 1 | Distinguish witnessed history from later reports. Preserve Ren’s Temple upbringing, Raiden name and hidden personal loss. He stays for answers only. The massacre and confiscations motivate restitution demands (F04, F70). |
+| 6 | The Tremor in the Pillars | Days 2–3 | Separately authorize supervised Rinnegan unsealing and restore the seal afterward. Record each witness’s distinct experience under F57. Preserve Kurama’s uncertainty, the title and the unexplained cause (F59, F81). |
+| 7 | A Village That Wakes | Days 3–7 | Connect medical and security decisions to the supervised outing. Preserve the guard, Naruto’s obligations, Shikamaru’s work and Iruka’s classroom. Temporary residence leaves cooperation open (F04, F84). |
+| 8 | The Ashes Beneath the Archive | Week 2 | One authorized inspection with custody and records limits. Childhood recognition coexists with fragmented massacre memories. Unsafe structures, missing property and Uchiha Police Force transfers sharpen Ren’s conditions. Keep the incomplete Warring States clue (F04, F70, F84). |
 
 ### Arc II — Names, Decisions, and Restitution (Chapters 9–12)
 **Approximate span:** Weeks 3–8 and the first district handovers
 
 | Ch. | Working title | Time | Main story movement and reader experience |
 |---:|---|---|---|
-| 9 | A Compact of Uneasy Hands | Weeks 3–4 | A formal review turns the provisional access process into a workable compact: audit scope, evidence preservation, access limits, deadlines, dispute handling, and oversight. Sasuke's Clan Chief role and Ren's Clan Elder appointment are defined with practical limits. |
+| 9 | A Compact of Uneasy Hands | Weeks 3–4 | Negotiate the full F04 restitution obligations as the price of lasting cooperation. Define audit scope, evidence, deadlines, oversight, access and disputes. Recognize Sasuke as Clan Chief and Ren as Clan Elder with internal authority. Separate pardon and material handovers (F84). |
 | 10 | A Name Beneath the Seal | Weeks 5–6, subject to legal continuity | Sasuke's formal pardon and release are decided through the separate process already established. Pardon does not erase accountability or complete restitution. |
 | 11 | A Place at the Table | Days after release | A meal or ordinary gathering gives Sasuke a first imperfect re-entry into social life. People bring their own histories, disagreements, humour, and duties. |
 | 12 | A House Being Rebuilt | Month 2 | The district becomes a working place rather than a symbol. The first limited handovers occur, while unresolved property and record issues remain visible. Sasuke's missing arm has practical effects during work. |

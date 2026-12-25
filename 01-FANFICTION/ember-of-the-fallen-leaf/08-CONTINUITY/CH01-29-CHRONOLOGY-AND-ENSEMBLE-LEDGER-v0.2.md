@@ -5,6 +5,8 @@
 **Branch:** `rebuild/ember-arc-01`  
 **Authority:** Author-confirmed project facts and source Story Book / Character Dossier / Story Structure; new scene placements are draft-level planning decisions
 
+**26 December 2026.** Apply the [approved AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#author-decisions-for-pr-63) to these planning windows. Manuscript approval remains separate.
+
 ## 1. Chronology model
 
 The source Story Book and Character Dossier place Hikari's discovery and rescue around two years after Ren's arrival. The opening therefore needs to cover a genuine two-year interval. The earlier 20-chapter sequence stated this span but did not make it sufficiently visible. The 29-chapter sequence remains a working baseline, not a fixed quota; Arc I was revised to eight chapters in v0.2.
@@ -13,13 +15,13 @@ Use **Day 0 = Ren's arrival in Konoha** as the relative anchor. Do not assign an
 
 | Relative time | Chapter(s) | Event / state | Evidence the reader should see |
 |---|---|---|---|
-| Day 0 | 1–2 | Ren arrives, clashes with Naruto, reaches Sasuke, learns the execution rumour is false and Sasuke chose confinement | Immediate continuity, physical damage, fatigue, the night still in progress |
-| Day 0–1 | 3–4 | Pursuit, controlled intervention, medical aftermath, injured guard, and terms for a longer conversation | Injuries, disrupted routines, guards and responders still dealing with the breach |
-| Day 1 | 5 | Sasuke gives a qualified account of the coup and massacre; Ren confirms his Temple of the Sun upbringing and Raiden name | Knowledge sources remain distinct; Ren's motives and Sasuke's future remain unresolved |
-| Days 2–3 | 6 | Medical limits, controlled energy assessment, first unexplained spatial distortion | Follow-up examination, incident report, separate witness observations, no cosmological explanation |
+| Day 0 | 1–2 | Ren follows intelligence and deduction, clashes with Naruto as Kurama senses unfamiliar ancient power, reaches Sasuke, learns the execution rumour is false and Sasuke chose confinement | Immediate continuity, physical damage, fatigue, the night still in progress |
+| Day 0–1 | 3–4 | Controlled temporary release, joint nonlethal victory by Naruto and Sasuke, restraints restored, medical aftermath, injured guard, and terms for a longer conversation | Injuries, disrupted routines, guards and responders still dealing with the breach |
+| Day 1 | 5 | Sasuke gives a qualified account of the coup and massacre; Ren confirms his Temple of the Sun upbringing and Raiden name | Knowledge sources remain distinct; Ren stays for answers only. Permanent cooperation depends on restitution |
+| Days 2–3 | 6 | Medical limits, separately authorized temporary Rinnegan access and resealing, controlled energy assessment, first unexplained spatial distortion | Follow-up examination, incident report, separate witness observations, no cosmological explanation |
 | Days 3–7 | 7 | Ren experiences public Konoha under supervision | Meals, streets, repairs, academy routine, Naruto's independent duties and varied public reactions |
-| Week 2 | 8 | One supervised district inspection and first limited records review | Structural safety, Uchiha Police Force inventory, missing transfer records, incomplete Warring States-era reference |
-| Weeks 3–4 | 9 | Negotiated restitution process | Formal schedule, named responsibilities, evidence rules, objections, deadlines, restricted access |
+| Week 2 | 8 | One supervised district inspection and first limited records review | Childhood recognition without complete massacre recall, structural safety, Uchiha Police Force inventory, missing transfer records, incomplete Warring States-era reference |
+| Weeks 3–4 | 9 | Full restitution commitment and clan recognition with staged implementation | Formal schedule, named responsibilities, evidence rules, objections, deadlines, restricted access |
 | Weeks 5–6 | 10 | Sasuke's formal pardon and release | Separate legal milestone, changed movement through Konoha, no suggestion that history is erased |
 | Week 6 onward | 11 | First ordinary social gathering after release | Familiar friends bring their own history; awkwardness, interruptions, duties, and future plans |
 | Month 2 | 12 | First tangible district handovers and repair work | Changed rooms, active crews, stored materials, unresolved claims, routine decisions |
