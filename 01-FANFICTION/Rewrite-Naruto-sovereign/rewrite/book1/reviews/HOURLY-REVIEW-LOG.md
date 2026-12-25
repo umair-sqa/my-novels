@@ -46,4 +46,4 @@ Details are in section 6 of CH501-598-REVIEW-REPORT-v0.1.md.
 | 401 to 500 | 2026-12-25 10:11 | done | see the report | 83 | 82a50d4, dfed428, b7c0004 | the job 2 list above |
 | 501 to 598 | 2026-12-25 11:02 | done | see the report | 92 | cec7377 and the commit after it | the jobs 3 to 6 list above |
 | 110 to 231, second pass | 2026-12-25 12:02 | done | see CH110-231-SECOND-PASS-v0.1.md | 54, and 5 later ones | 04bcbf4, b7997d1 | the notes for job 4 above |
-| 232 to 353, second pass | 2026-12-25 13:10 | done | see CH232-353-SECOND-PASS-v0.1.md | 68, and 6 other ones | cd2c7bf and the commit after it | the notes for jobs 5 and 6 above |
+| 232 to 353, second pass | 2026-12-25 13:10 | done | see CH232-353-SECOND-PASS-v0.1.md | 66, and 7 other ones | cd2c7bf and the commit after it | the notes for jobs 5 and 6 above |
