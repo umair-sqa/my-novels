@@ -128,7 +128,7 @@ Okabe stayed behind when the others went down the hill.
 
 He sat on the grass beside the new mound with the register shut on his knees. The sun was hot on his neck. Down in the land the bells had gone quiet. Out at the field, far off, the tree stood shining.
 
-He thought about that first evening. The children had been on the land three years by then, and had stopped asking.
+He thought about that first evening. The children had been on the land nearly two years by then, and had stopped asking.
 
 She had come in with Akane four paces behind her, and Akane had stayed by the door with her fork in her hand and studied her own mother as she studied any stranger who came up the road. Haruka had known exactly how far four paces was.
 

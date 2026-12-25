@@ -108,7 +108,7 @@ It was Nao.
 
 She came into the bench house at a little after ten at night, barefoot, with her hair in her eyes. She was eight now, and still small.
 
-She had come to sit on the white roots every evening for a year and a half, and every evening one of the medics or one of Jūgo's watchers had walked her home, because the law said nobody under twelve and the law was the law.
+She had come to sit on the white roots every evening for more than a year, and every evening one of the medics or one of Jūgo's watchers had walked her home, because the law said nobody under twelve and the law was the law.
 
 She didn't knock. She came through the door and across the floor to Okabe's table, and put both muddy hands flat on his register, and said:
 

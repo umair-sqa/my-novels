@@ -28,7 +28,7 @@ Ryota looked up from his bag. "Sakura said I stay with whoever's burned."
 
 "Then stay at the frame, because that's where I'll send them." Akane didn't raise her voice. She never did.
 
-She had come out of a lab under an aqueduct at nine years old with one tomoe in each eye and a filed fork in her fist, and she had commanded the land's guard for six years, and in all that time Shun had heard her shout twice. "Nobody throws fire on that plain," she said. "Nobody here knows yet what fire does there."
+She had come out of a lab under an aqueduct at fourteen with one tomoe in each eye and a filed fork in her fist, and she had commanded the land's guard for six years, and in all that time Shun had heard her shout twice. "Nobody throws fire on that plain," she said. "Nobody here knows yet what fire does there."
 
 "What if something's eating us?" said Daichi.
 

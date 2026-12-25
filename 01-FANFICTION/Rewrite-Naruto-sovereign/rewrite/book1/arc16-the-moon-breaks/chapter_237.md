@@ -26,7 +26,7 @@ High at the top, the bud had opened almost wide. Its great pale petals stood cur
 
 Kirie said the bark was writing *home*.
 
-Hotaru turned the word over, brows knit together. She thought about it for a while, sitting on the stool. Her mother had used to say the word in a particular voice, very plain, when they came in from the yard at night, *home*, as someone else might say *there*, to mark that a count was finished. Hotaru had not thought about that in years.
+Hotaru turned the word over, brows knit together. She thought about it for a while, sitting on the stool. Her mother used to say the word in a particular voice, very plain, when they came in from the yard at night, *home*, as someone else might say *there*, to mark that a count was finished. Hotaru had not thought about that in years.
 
 She put her chin on her knees.
 
@@ -176,6 +176,6 @@ The last bead slid down the silver, and down, and touched the crown, and went in
 
 Hotaru stopped counting. Beside her Ren made the last mark on the slate and drew a line under it, straight, from edge to edge, the way Okabe closed a line in the register.
 
-For one breath the whole tree blazed, gold and white, so bright she had to shut her ruined eyes against it.
+For one breath the whole tree blazed, gold and white, so bright she had to shut her eyes against it.
 
 Then the tree's light went out.

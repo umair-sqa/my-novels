@@ -28,7 +28,7 @@ When he had finished he squared the stack with both hands and put it to one side
 
 He took a brush and drew three short lines down the left side of the page.
 
-"Three things," he said. "Here's the first. Some time after the thirtieth of December, someone walks down the eaters' road and onto the dead world, out of the east. Light, narrow boots, a small person or a slim one. They walk the rows. They pull a stake out of the ground at the middle square and look at it and put it back. Neatly. They leave."
+"Three things," he said. "Here's the first. Some time after the thirtieth of December, someone walks down the eaters' road and onto the dead world, out of the east. Light, narrow boots, a small person or a slim one. They walk the rows. They pull a stake out of the ground at the middle square and look at it and lay it down. Neatly. They leave."
 
 He wrote *stake* beside the first line.
 
@@ -36,7 +36,7 @@ He wrote *stake* beside the first line.
 
 *Sign.*
 
-"Third. Some time on the night of the nineteenth of March, one of two and a half million empty husks warms up, turns its face to the sky, and starts looking at our barley."
+"Third. Some time on the night of the nineteenth of March, one of two and a half million husks warms up, turns its face to the sky, and starts looking at our barley."
 
 *Eye.*
 
@@ -122,9 +122,15 @@ They talked to Minato at noon, upstairs, with the door shut. Minato read the thr
 
 What Shikamaru needed took eleven days.
 
-He needed to know where they would come. He couldn't know that, so he needed to know quickly when they had, anywhere. The land had four gates of its own now and eleven licensed ones: Greenreach, Saltglass, Ironfall, Amane's green world, the cold world with Hisame's ice stores, five smaller holdings in four nations, and the ring in the eighth bay that went to the dead world.
+He needed to know where they would come. He couldn't know that, so he needed to know quickly when they had, anywhere. There were eleven worlds to watch now with people on them: Greenreach, Saltglass, Ironfall, Amane's green world, the cold world with Hisame's ice stores, and six small holdings that belonged to small nations. The dead world made a twelfth, and it already had its watch.
 
 He spent two days with Shun at the drill yard. Shun was a thin quiet young man, one of the nine from the lab, who felt chakra as plainly as other people heard a noise in the next room, and he had trained eight more to do it, three of them Whites from Greenreach.
+
+A clerk sat on the yard fence and kept their hours for them. He was twenty or so, with a pale scar on one wrist where somebody had cut a ring off it. Shun had gone up to Mist to find him, the winter after the wells were quiet. His name was Riku.
+
+"We used to sit together," Shun said, when he saw Shikamaru looking. "Our first winter. He doesn't remember it." He pulled at his sleeve. "I told him everything I had. It took a week. He wrote it all down, and he reads it sometimes. He says it's a good story, and he'd like to have been there."
+
+On the fence Riku lifted his pen to them, politely, and went back to his column.
 
 "One at every outpost," Shikamaru said. "Two at Greenreach. They don't fight. They sit on the highest thing there is and they feel outward, all day, in shifts."
 

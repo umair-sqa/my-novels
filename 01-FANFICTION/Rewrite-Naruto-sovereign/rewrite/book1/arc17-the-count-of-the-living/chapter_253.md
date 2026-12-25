@@ -130,7 +130,7 @@ He was quiet a moment. Then, without turning his head: "You have a daughter."
 
 "How old?"
 
-"Two. Nearly three."
+"Five."
 
 "Does she have the eyes?"
 

@@ -48,7 +48,7 @@ Hisame took her hands out of her sleeves. Two of the fingers on the left one had
 
 Mei came through the ring on the north strand after dark, in her gray cloak with the hood back, and walked the length of the island by lantern light to the ice sheds without letting anyone carry her bag.
 
-She sat on the bench outside the long shed, where she had sat in the autumn of Hisame's first year at Kōgetsu with a letter in her hand. Hisame brought tea. They sat a while and watched the lights of the ships out on the dark water.
+She sat down on the bench outside the long shed, as she had once sat outside the cold store at Kōgetsu, two autumns ago, with a letter in her hand. Hisame brought tea. They sat a while and watched the lights of the ships out on the dark water.
 
 "Suzu tells me you've been counting," Mei said.
 

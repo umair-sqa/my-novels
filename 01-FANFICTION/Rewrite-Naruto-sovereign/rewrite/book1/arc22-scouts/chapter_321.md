@@ -16,7 +16,7 @@ He opened the door on Noriko of the watch. She had come straight from the bay. T
 
 Sasuke reached behind the door for his coat.
 
-Sakura had put her feet on the cold floor. She held his eyes across the dark room for the length of a breath. Then she lay back down on her side, facing the little bed in the corner, and pulled the blanket up over her shoulder.
+Sakura had put her feet on the cold floor. She held his eyes across the dark room for the length of a breath. Then she lay back down on her side, facing the open door and the little bed beyond it, and pulled the blanket up over her shoulder.
 
 "Come home tonight," she said into the pillow.
 
@@ -30,7 +30,7 @@ Kirie was at the desk with her blue book open and the brush held ready in her go
 
 The jar sat where Sasuke had left it on the fifth.
 
-He took it down. Even through the glass he could feel it. The black chip lay at the bottom, the size of a thumbnail, and the heat coming off it into his palm was the heat of a cup of tea left to stand for a while. Three weeks ago it had been the warmth of a pocket. Now it was more.
+He took it down. Even through the glass he could feel it. The black chip lay at the bottom, the size of a thumbnail, and the heat coming off it into his palm was the heat of a cup of tea left to stand for a while. Two weeks ago it had been the warmth of a pocket. Now it was more.
 
 "When?" he said.
 
@@ -130,7 +130,7 @@ Sasuke let the wire die. His palm stung. Toma was holding the lamp so tight that
 
 Then the husk's head moved.
 
-It went slowly, the way a sleeper turns away from a light. The chin came down, the smooth white cheek rolled, and the unfinished face settled back into its own old dent in the dust, toward the root, exactly where Toma had found it the first night.
+It went slowly, the way a sleeper turns away from a light. The chin came down, the smooth white cheek rolled, and the unfinished face settled back into its own old dent in the dust, toward the root, exactly as Toma had found it.
 
 After that it lay still.
 
@@ -172,11 +172,11 @@ Toma sat down on the bench at last, still in his coat, and held his cup in both 
 
 "They knew we were here." Sasuke put the chip back in the jar and screwed the lid down and set it in its place.
 
-"Somebody walked down that road after the Council came, pulled up a stake, and put it back neat. Somebody cut Earth's sign fresh at the fork and wrote *ripe* under it. They knew about us before we'd ever heard the word for them. Now they know we can see their thread, and that we'll cut it."
+"Somebody walked down that road after Okabe's people went home, pulled up a stake, and laid it down neat. Somebody cut Earth's sign fresh at the fork and wrote *ripe* under it. They knew about us before we'd ever heard the word for them. Now they know we can see their thread, and that we'll cut it."
 
 "Is that better?"
 
-Sasuke let the question sit. He was thinking of Sakura again, and of the little bed in the corner, and of the field of barley at Greenreach under its warm rain.
+Sasuke let the question sit. He was thinking of Sakura again, and of the little bed, and of the field of barley at Greenreach under its warm rain.
 
 "It's true," he said.
 

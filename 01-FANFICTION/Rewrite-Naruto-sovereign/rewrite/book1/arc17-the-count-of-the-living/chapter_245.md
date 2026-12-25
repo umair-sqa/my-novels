@@ -124,7 +124,7 @@ She had not moved from the seam. She stood with one hand still out toward the ba
 
 "Again," said a voice by his ear.
 
-He jumped. Kakashi was crouching beside him in the barley, one plain eye on the trunk, his mask pulled up to the bridge of his nose. He looked tired. He had carried people out of a frozen world two at a time and then sat up all night reading names, and it was all there in his face.
+He jumped. Kakashi was crouching beside him in the barley, his eyes on the trunk, his mask pulled up to the bridge of his nose. He looked tired. He had carried people out of a frozen world two at a time and then sat up all night reading names, and it was all there in his face.
 
 "She can't come past the shadow," Kakashi said. "Look at her feet."
 
@@ -163,6 +163,8 @@ Sakura pressed harder. He closed his eyes.
 Hinata ran down the east lane with Neji at her shoulder.
 
 They had been at the long-house since midnight, with Akane and the yard gate and the walkers who would not stop trying for Kaito. Naruto knew that from a clone's memory. He knew Hinata had not slept. He could see it in how she ran, a little heavy on her left foot, her hair coming loose from its tie.
+
+Their son was a year old and safe in Konoha with her father, and she had not said his name since the third.
 
 She pulled up where the barley gave way to beaten earth. The veins stood out round her eyes.
 

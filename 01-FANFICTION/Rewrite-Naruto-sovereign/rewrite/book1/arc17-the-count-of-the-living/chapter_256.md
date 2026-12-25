@@ -48,7 +48,7 @@ Sasuke made a sound that in anybody else would have been a laugh.
 
 They sat a while.
 
-Above them the moon hung low over the hills, a little past full. Even from here the two scars on its face were plain, the long pale one and the dark one, lying side by side where the old seal had held. Naruto had grown up under that moon. He had never noticed before how close the two scars ran.
+Above them the moon hung low over the hills. Even from here the two scars on its face were plain, the long pale one and the dark one, lying side by side where the old seal had held. Naruto had grown up under that moon. He had never noticed before how close the two scars ran.
 
 His right palm itched. He rubbed it on his knee.
 

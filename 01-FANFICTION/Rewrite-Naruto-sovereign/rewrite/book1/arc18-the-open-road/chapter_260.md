@@ -2,7 +2,7 @@
 
 *10 August, year twelve, at dusk, and 11 August from first light to late morning. A hot still dawn with mist lying on the grass; Greenreach, at the mouth of the seam.*
 
-It came out of the trees just as Naruto got the rope off his waist.
+It came out of the trees just as Naruto got the rope round his waist.
 
 He heard the last footstep before he saw anything. It was so close that the ground jumped under his sandals, and a fern beside him shook all its fronds at once. Then the trees at the edge of the clearing leaned apart, slowly, creaking, and something stepped between them.
 
@@ -47,6 +47,8 @@ She stopped with the kettle in her hand and turned round.
 "You never are," Sakura said. "Say it anyway."
 
 He said it. She waited until he'd said it a second time, slower, and then she lit the stove.
+
+"Then my letters wait two days," said Minato from the doorway, where he had been standing long enough to hear all of it. "Two. The moment you're all home for good, the birds go out."
 
 ---
 

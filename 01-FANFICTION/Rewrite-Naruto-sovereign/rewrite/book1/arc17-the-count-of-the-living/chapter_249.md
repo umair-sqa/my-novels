@@ -150,7 +150,7 @@ She tapped down the line and knew, by the sound of their breathing, who was tire
 
 ---
 
-Moro went next, an hour later. A Red, nineteen, who had climbed four hundred rungs blind in the Kōzan shaft three weeks before. He was walking the inside of the ring with a lamp when a sheet of ash came over the top of the wall where it was lowest, and he stepped into it to keep it off Kirie.
+Moro went next, an hour later. A Red, nineteen, who had climbed four hundred rungs blind in the Kōzan shaft ten days before. He was walking the inside of the ring with a lamp when a sheet of ash came over the top of the wall where it was lowest, and he stepped into it to keep it off Kirie.
 
 He had a mother in the north lane who baked for the guard on feast days and sent the burnt ones to Akane, because Akane liked them burnt. Akane would have to walk up that lane in the morning. She knew the door. She knew what the woman's face would do when she opened it and saw the cane.
 
@@ -162,7 +162,7 @@ Akane stopped counting the hurt after that. She made herself start again.
 
 ---
 
-The night was short. It was July, a week past midsummer. But it went on a long time, longer than any night Akane could remember.
+The night was short. It was July, two weeks past midsummer. But it went on a long time, longer than any night Akane could remember.
 
 Kaguya never tired. That was the worst of it. She stood at the edge of her shadow and turned, and turned, and the ash and the bones and the white edges came, and the Purples knelt and held and wept and held, and Kaito's ribs went up and broke and went up again, until Kaito himself was gray in the face and Masu was holding him upright from behind.
 

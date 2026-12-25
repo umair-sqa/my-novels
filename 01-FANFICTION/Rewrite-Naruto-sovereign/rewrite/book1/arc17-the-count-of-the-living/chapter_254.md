@@ -22,7 +22,7 @@ Sasuke came at sunrise, his daughter riding his shoulders and Sakura at his elbo
 
 He set the girl down on the grass and she sat there in the dew, picking at her toes, while her father walked to the middle of the trodden ground in front of the tree. His left eye was clear again. Okabe could see that even from the table. Clouded at the edges, slow, but clear.
 
-"A hundred," Sakura said. "Then you rest. Then a hundred. Then you rest. I'll tell you when you're done for the day."
+"A thousand," Sakura said. "Then you rest. Then a thousand. Then you rest. I'll tell you when you're done for the day."
 
 "I know."
 

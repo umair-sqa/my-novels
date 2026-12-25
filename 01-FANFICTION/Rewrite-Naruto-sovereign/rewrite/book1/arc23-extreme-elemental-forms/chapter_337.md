@@ -16,7 +16,7 @@ Under that, in smaller writing: *What else stays on?*
 
 "Seven things," said Akane.
 
-"Two of them are people nobody else can copy." He tapped the last two lines. "Naruto has a fox. Sasuke has those eyes. That leaves fists and blades, which everyone has and which he walked through on the plain, and Suzu, and one man from Cloud who can't tell me how he does it."
+"Two of them are people nobody else can copy." He tapped the last two lines. "Naruto has a fox. Sasuke has those eyes. That leaves fists and blades, which everyone has and which he walked through in the meadow, and Suzu, and one man from Cloud who can't tell me how he does it."
 
 Akane read it again. Below them a White lost the line, a big farm girl from Greenreach, and her corporal said her name in a flat voice and she went back to the start of the chalk without a word.
 
@@ -164,7 +164,7 @@ Naruto had been on the fence post at the north corner since the Whites came out,
 
 He hopped down and walked over with the paper twist still in his hand and stood looking down at Suzu with his head on one side.
 
-His left hand was in his pocket. It had been in his pocket a lot since the plain. Akane had seen the fingers once, at the ward: gray to the second knuckle, smooth as river stone.
+His left hand was in his pocket. It had been in his pocket a lot since the meadow. Akane had seen the fingers once, at the ward: gray to the second knuckle, smooth as river stone.
 
 "Hey," he said. "That was good."
 
@@ -180,7 +180,7 @@ Sasuke had turned his head.
 
 "What was she using?" said Kakashi.
 
-Naruto chewed his plum and thought about it, and while he thought, his face went very still in a way Akane had only seen once before, on the steps of the Gate Hall in the war, when the orange had come round his eyes.
+Naruto chewed his plum and thought about it, and while he thought, his face went very still in a way Akane had only seen once before, on the steps of the Gate Hall in April, when the orange had come round his eyes.
 
 "When you did the tide," he said to Suzu, "your feet went down. Into the yard. You pulled something up out of the ground. Just a little. That's why it got so big so fast." He swallowed. "Then you breathed out hard and let it go, because it felt weird, and the whole thing fell off you."
 

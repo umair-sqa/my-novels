@@ -14,6 +14,8 @@ He sat on the stone, the register open across his knees, and kept his thumb in t
 
 He said it for the fourth time. He stood under the trunk, both fists closed, and his shoulders up near his ears. Three of his clones stood behind him in the same stance, so it looked like four scowling young men squaring off against a tree.
 
+The walkers had come back. When the seam shut, most of them had turned round in the lane, all at once, and walked down to the field and lain down in the barley where they had lain before. A few hundred were still leaning on Akane's gate.
+
 "Into what?" said Kushina.
 
 She sat on the ground with her back against a Purple post, her red hair down and stuck to her neck with sweat. The chains had cost her. Her hands lay open in her lap, palms up, and the fingers trembled when she forgot to hold them still.
@@ -204,7 +206,7 @@ Then he came to household fourteen.
 
 ---
 
-Five names. A father, a mother, a grandmother, two sons. The Count's own kitchen staff, by the old roll. Okabe remembered entering them, eleven years ago, from the Count's own household account. He remembered the small mark beside them, which he had copied faithfully and never understood.
+Five names. A father, a mother, a grandmother, two sons. The Count's own kitchen staff, by the old roll. Okabe remembered entering them, nine years ago, from the Count's own household account. He remembered the small mark beside them, which he had copied faithfully and never understood.
 
 He read the first name.
 
@@ -228,7 +230,7 @@ She pointed.
 
 Out where the barley ended, beyond the last of the families' lamps, five figures were standing. A big man, a woman, an old woman bent nearly double, two boys. They stood very still in a row, facing the trunk. Their eyes were open. They had no threads at all.
 
-Okabe looked down at the margin. At the small old mark in the Count's hand that he had copied for eleven years without knowing what it meant.
+Okabe looked down at the margin. At the small old mark in the Count's hand that he had copied and recopied for nine years without knowing what it meant.
 
 Kirie read it for him, very quietly.
 

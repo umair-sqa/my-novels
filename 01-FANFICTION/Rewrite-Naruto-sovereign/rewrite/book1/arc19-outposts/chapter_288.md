@@ -102,9 +102,9 @@ Around midnight she stopped being able to read her own hand, and she kept writin
 
 ---
 
-Ryō squeezed in at her elbow by the window a little after one in the morning.
+Ryō squeezed in at her elbow by the window some time past two.
 
-Of everyone in the outpost, he alone had been born in the land, the first child born there after the war, and he had something of the land in him that the rest of them didn't: a feel for the ground. He was no sensor. Karin said so. But he knew when rain was coming three days off, and he knew where water lay under a field.
+Of everyone in the outpost, he alone remembered no other home than the land. He had been three when somebody carried him in, and he had something of the place in him that nobody else there did: a feel for the ground. He was no sensor. Karin said so. But he knew when rain was coming three days off, and he knew where water lay under a field.
 
 He put his palm on the window frame and stood still.
 

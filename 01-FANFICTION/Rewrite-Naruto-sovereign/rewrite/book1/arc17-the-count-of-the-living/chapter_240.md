@@ -22,7 +22,7 @@ He made himself think.
 
 That had always been the trick of it. In the years with the eye he had never needed to; the eye thought for him, faster than he could, and showed him the answer while his body was still catching up. He had let it. He had leaned on it, and grown used to leaning.
 
-Now he had two plain eyes and a head that had been working without help for twelve years. The first had been the slow one, and he had been grateful for it since.
+Now he had two plain eyes and a head that had been working without help for twelve years. It was slower. It had never once lied to him.
 
 So. Cold, and wind, with neither sun nor shelter in sight. People in light summer clothes, some barefoot. A man could last an hour out here, maybe two. A child less. The woman with the green scarf, perhaps half that, from the look of her feet.
 
@@ -84,7 +84,7 @@ The Red was named Goro. His rib was still strapped from the well, and he had com
 
 "It's strapped tight," Goro said. "That's what strapping's for."
 
-"Both," Goro said, and bent, and got one of the Purples under each arm, and straightened up with a sound like a door dragging over stone, and began to walk.
+He bent down on the ice, and got one of the Purples under each arm, and straightened up with a sound like a door dragging over stone, and began to walk.
 
 Kakashi walked beside him, ready to catch whichever one fell. Neither did. At Minato's place Goro set them down very gently on the ice, like two sacks of eggs, and Minato took them both, one in each hand, and vanished.
 

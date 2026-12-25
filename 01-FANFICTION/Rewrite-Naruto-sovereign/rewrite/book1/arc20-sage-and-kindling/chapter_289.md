@@ -1,6 +1,6 @@
 # Chapter 289: The Wall
 
-*28 June, year thirteen, from one in the morning until the hour before dawn. Greenreach: the gate ring at the edge of the clearing, the bench-house full of people, and the line of forty moon stones where the plain begins.*
+*28 June, year thirteen, from three in the morning until the hour before dawn. Greenreach: the gate ring at the edge of the clearing, the bench-house full of people, and the line of forty moon stones where the plain begins.*
 
 The ring spat Naruto out into warm air that smelled of crushed grass and wet fur, and the first thing he heard was nothing at all.
 

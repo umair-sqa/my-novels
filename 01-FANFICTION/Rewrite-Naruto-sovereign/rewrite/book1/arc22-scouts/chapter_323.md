@@ -24,7 +24,7 @@ The bell was already going by the time she reached the bench-house. Kenzō had h
 
 She pointed north.
 
-The sky was gray at the edges. The plain lay out under it flat and wide and silver with dew, all the way to where it met the dark. In June the animals had come across that grass all night in their thousands, running from something that never came. The grass had grown back. There was nothing on it.
+The sky was gray at the edges. The plain lay out under it flat and wide and silver with dew, all the way to where it met the dark. Last June the animals had come across that grass all night in their thousands, with the green tide walking behind them. The grass had grown back. There was nothing on it.
 
 Then there was.
 

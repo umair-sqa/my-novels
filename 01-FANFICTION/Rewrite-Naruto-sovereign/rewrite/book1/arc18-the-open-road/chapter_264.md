@@ -8,7 +8,7 @@ He sat at the small writing table set a little apart from the big one, in the sh
 
 It suited them both. Kirie hated sums, and he hated other people's sentences.
 
-The big table stood in the middle of the crater, ten chairs round it, all cut from the same pale limb. The bark had been left on the legs. The seats had been worn smooth already by one meeting, and the grain showed through them, white and fine.
+Kenzō's people had moved the big table down into the middle of the crater, out of the wind. Masu's boys had made ten proper chairs to go round it, cut from the same pale limb, with the bark left on the legs. The seats were sanded smooth, and they were cool to sit on, even in August.
 
 Okabe wrote the date. Under the date he wrote: *Matter: the door in the drill yard. Called by: the Hokage.*
 
@@ -26,7 +26,7 @@ The Rain envoy came last of the visitors, under her paper umbrella, which she ke
 
 Minato came with Naruto. Naruto stayed on his feet. He leaned against the white trunk behind his father's chair with his arms folded, and Okabe saw that he kept his hands tucked under his elbows, out of sight.
 
-Sasuke came up the south road on foot, with Sakura beside him carrying a covered basket, and sat down in the chair at the head of the table.
+Sasuke came up the south road on foot, with Sakura beside him carrying a covered basket, and sat down in the chair at the head of the table. Kenzō had given it up to him for the day.
 
 The monk came last of all. He came barefoot, in his gray patched robe, with his beads round his wrist, and sat in the tenth chair with his hands in his lap. He smiled at everybody. Nobody smiled back.
 

@@ -60,11 +60,11 @@ Minato sat on her other side, with his one good hand on his knee.
 
 ---
 
-Naruto and Sasuke came down the road together, near the end of the dark, with Hinata and Sakura and the girl.
+Naruto and Sasuke came down the road together, near the end of the dark, with Hinata and Sakura and the two children.
 
 The crowd moved for them. A little. A loosening, a path opening up through the people on the grass toward the stone. Natsu watched them come along it in the lantern light.
 
-Naruto had his arm in its sling, and under his good arm, held against his side, a thick handmade book with a red-thread binding. He was grinning at somebody. He was always grinning at somebody. Hinata walked beside him with her hand on his back.
+Naruto had his arm in its sling, and under his good arm, held against his side, a thick handmade book with a red-thread binding. He was grinning at somebody. He was always grinning at somebody. Hinata walked beside him with her hand on his back. Their son trotted along on his other side with his head bent round, trying to read the book upside down while it moved.
 
 Sasuke walked a pace off from the rest, hands in his pockets. In the lantern light his face was two faces. On one side, the eye that was red, three tomoe turning slowly.
 

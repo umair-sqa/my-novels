@@ -120,7 +120,7 @@ With one finger she drew a line in the ash.
 
 It was a long line. She walked it, bent over, with the coat bright on her and her finger in the hot ash, and she took it right round the ring.
 
-She went wide. She went round the frame and the four posts with Minato's kunai and the little crowd of the nine standing pressed together at the foot of the frame with their faces white, and Ryota with his bag, and Kiyomi holding Tsutomu up.
+She went wide. She went round the frame and the four posts with Minato's kunai and the little crowd of them standing pressed together at the foot of the frame with their faces white, and Ryota with his bag, and Kiyomi holding Tsutomu up.
 
 She went round a little more ground than that. Room for a hut, maybe. Room to stack crates. Room for a well, if there was water under this plain, which she doubted. The line went into the ash a finger deep and lay there, glowing faintly where her fire had touched it.
 

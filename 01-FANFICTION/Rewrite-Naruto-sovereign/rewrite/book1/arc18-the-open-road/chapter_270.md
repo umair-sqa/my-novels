@@ -114,7 +114,7 @@ Warm.
 
 Somebody had used it. Recently. He could feel it in the road itself, a kind of wear. A stone step wears hollow in the middle where people tread. And there was something else on it, very faint. A trace of chakra, laid down like a footprint in dust, dark and heavy, ringed.
 
-He knew that chakra. He had felt it at the top of the world, under a dead moon, the night the dreaming ended. He had felt it a hundred times since, in the room behind the bench-house, sitting quiet across a table while an old man ate his rice.
+He knew that chakra. He had felt it at the top of the world, under a dead moon, the night the dreaming ended. He had felt it for ten evenings in July, in the room behind the bench-house, sitting quiet across a table while an old man ate his rice.
 
 Madara.
 

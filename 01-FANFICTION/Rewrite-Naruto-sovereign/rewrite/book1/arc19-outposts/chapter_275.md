@@ -4,7 +4,7 @@
 
 The disc of wood was lying on the stone blocks when Sasuke went in to look.
 
-He had gone in before dawn, from the hut at Training Ground Three, with Minato standing over the smoking hole and the lamp burned down to a blue bead. Kamui took him the usual way, a twist behind the left eye, and then the gray quiet closed round him and there was no frost and no wind and no sound.
+He had gone in before dawn, from the hut at Training Ground Three, with Minato standing over the smoking hole and the lamp burned down to a blue bead. Kamui took him the usual way, a twist behind the right eye, and then the gray quiet closed round him and there was no frost and no wind and no sound.
 
 The disc was a hand's width across. Its edges were black and still faintly warm. On top of it, upside down, lay the clump of frozen grass and earth that had gone down the shaft after it, and beside that, burned into the face of the nearest block, was the ring.
 
@@ -150,15 +150,15 @@ Sasuke touched the corner of his left eye, wiping away a sting of blood, and kep
 
 It stayed open.
 
-People came. Word went round the land faster than Sasuke would have believed. By ten, the yard fence was lined three deep. Sakura came down from the hospital with her sleeves still rolled.
+People came. Word went round the land faster than Sasuke would have believed. By half past nine, the yard fence was lined three deep. Sakura came down from the hospital with her sleeves still rolled.
 
 Okabe came with the blue book under his arm and stood near the ring for a long time, saying nothing, and then wrote something down. Naruto came running from the north fields with mud to his knees and stopped dead ten paces off and stared through the ring at the rain coming down on Greenreach.
 
-At five past ten, a sparrow flew through it.
+At twenty to ten, a sparrow flew through it.
 
-At ten past, Kakashi walked through, from his side to theirs, and nobody held anything open for him. He just walked. He came out onto the yard dirt with rain on his shoulders and stood blinking in the cold sun.
+At ten to, Kakashi walked through, from his side to theirs, and nobody held anything open for him. He just walked. He came out onto the yard dirt with rain on his shoulders and stood blinking in the cold sun.
 
-At two minutes past ten the following hour, the green wavered and went thin and shut.
+At two minutes past ten, the green wavered and went thin and shut.
 
 The yard was silent. Then Naruto let out a yell that sent every crow off the cold-store roof.
 

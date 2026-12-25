@@ -162,7 +162,7 @@ And down through the tear, falling slowly, came a man.
 
 He landed in the dust a little way off. He landed badly. One knee went down and he caught himself with a hand flat in the dust and stayed there a moment, head hanging, breathing hard.
 
-His hair was long and black and full of gray. His shirt was torn open at the side where something had come out of him four days ago, and the skin there was still raw.
+His hair was long and black and full of gray. His shirt was torn open at the side where something had come out of him three days ago, and the skin there was still raw.
 
 He lifted his head.
 

@@ -8,7 +8,7 @@ He came through the Greenreach ring at twenty past six as the sun lifted over th
 
 Three hundred and forty-one souls on the register. A line of Whites still standing in front of the bench-house with their staves, though there was nothing left to stand in front of. Smoke from four chimneys. A medic at the bench with a basin. A girl with a blue book.
 
-One dead animal against the moon stones out where the grass began, the size of a hut, and one live one lying beside it.
+One dead animal against the moon stones out where the grass began, the size of a barn, and one live one lying beside it.
 
 He made the count twice and then put it away. It didn't matter. Whoever had come here had already gone.
 
@@ -98,7 +98,7 @@ Toki had laughed at the time. He found, going up the ramp at Ironfall with the s
 
 ---
 
-Amane's green world was raining, as it nearly always was. Rain liked it that way.
+It was raining on Amane's green world. It had been dry as bone when they came. Then in the second month the clouds had found them, and now it rained most days, and Rain's people said, with some pride, that it had followed them.
 
 Their ring stood in a hollow at the bottom of a long wet meadow, and Amane's people had built over it a kind of roof of oiled paper on bamboo poles, so that coming through it felt like stepping under an umbrella. Amane herself was there within a minute, small and wet, in her gray coat with the hood down.
 

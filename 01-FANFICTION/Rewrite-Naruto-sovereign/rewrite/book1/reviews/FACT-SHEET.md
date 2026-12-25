@@ -98,3 +98,22 @@ One short page of facts that later chapters keep forgetting. Check it before fix
 - Momoshiki's kind drink chakra that is thrown. They can't drink what stays on the body.
 - The Hatake Method stops at three tomoe (D-84).
 - The leads may say nobody can stop them once every arc or two, with the cost shown (D-81). It was used in 356, 375, 399, 442 and 463, and softly in 498.
+
+### Facts from chapters 232 to 353
+
+- **Naruto and Hinata's son** was a baby in May, year eleven. He is one in year twelve, three in year fourteen, eight in year nineteen. No name on the page. In every battle he is safe in Konoha or on the land. Don't forget him again (D-125).
+- **Sasuke's daughter** was four in March, year eleven. Five in July, year twelve. About twelve in year nineteen.
+- **Hotaru's eyes** were healed in year eleven. They are red and they work until 9 December, year eighteen.
+- **Kaguya** was awake from 3 to 7 July, year twelve. Returned: 41,207. Lost: 312. Also Sugi (Purple) and Moro (Red).
+- **Shinjirō and Hanae:** together from 22 November, year twelve.
+- **Riku** is home on the land from the winter of year twelve into thirteen. He doesn't remember Shun.
+- **Osen** keeps the hens (298, 303). **Ume** is the nine year old convert.
+- **Rings:** the first true pair held on 19 November, year twelve. The Gate Treaty was signed on 14 February, year thirteen.
+- **The green tide** crossed Greenreach on 28 June, year thirteen.
+- **Kindling:** Hibiki was the first, 7 September, year thirteen. Hiroki died on 27 November. The law was signed on 11 December.
+- **Naruto's gray (left hand):** four fingertips from August, year twelve. Second knuckle on 9 April, year fourteen. A hand's width past the wrist by 10 November, year fourteen.
+- **First scouts:** the bull fell on 2 April, year fourteen. Saltglass burned on the 3rd, 61 dead. The meadow was on the 9th, 38 dead. Momoshiki died on 22 April at 2:09 in the morning.
+- **Forms, year fourteen:** Rime (Suzu, May), Live Wire (Kakashi, May), Storm Crown (Sasuke, 15 June), Ember Coat (Akane, 6 August), Glacier (Hisame, 18 September).
+- **The first station stone** went up on 21 March, year fifteen.
+- **Lightning in Kakashi's skin** dates from the summer of clause nine.
+- **Obito's stone room** is behind Sasuke's right eye. The roads are the left.

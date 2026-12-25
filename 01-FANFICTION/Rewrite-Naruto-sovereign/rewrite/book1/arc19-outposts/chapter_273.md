@@ -124,7 +124,7 @@ His gaze passed over every face at the table. "The clan counts trees. I told you
 
 "Ours," said Kurotsuchi, very low. "The god tree."
 
-"Your tree was planted by Kaguya, the one you sealed on the moon. She came alone. She never took the fruit home." Ishiki opened his palms and set them on the table at last. "Which means that somewhere, in a book like Okabe's, your world is still written down as a tree that was planted and never harvested."
+"Your tree was mine to plant, and Kaguya's to tend. You know what she did. She ate the fruit herself, and none of it went home." Ishiki opened his palms and set them on the table at last. "Which means that somewhere, in a book like Okabe's, your world is still written down as a tree that was planted and never harvested."
 
 ---
 

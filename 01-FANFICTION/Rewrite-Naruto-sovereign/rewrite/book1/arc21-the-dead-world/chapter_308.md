@@ -14,7 +14,7 @@ Madara was already sitting up. He had his stick planted and both hands on it, an
 
 Sasuke drew breath to answer him.
 
-"I didn't walk eleven times to that hilltop," said Madara, "to sit on a blanket in a field while you read the thing I came for." He began to get up. It took him three tries. "Walk slowly. I'll keep up."
+"I didn't climb that hill three times on this knee," said Madara, "to sit on a blanket in a field while you read the thing I came for." He began to get up. It took him three tries. "Walk slowly. I'll keep up."
 
 ---
 

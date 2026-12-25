@@ -4,7 +4,7 @@
 
 Jūgo walked the land barefoot for six days looking for the place where it went down.
 
-He started at the hill farm, where he lived, at sunrise on the second of August, and walked the edges of the land in a long slow loop. Along the north lane between the barley and the woods. Up past the clinic and the drill yard and the Gate Hall, where Mio waved to him from her crate.
+He started at the hill farm, where Hiroshi's grandson had kept his bed and his goats for him, at sunrise on the second of August, and walked the edges of the land in a long slow loop. Along the north lane between the barley and the woods. Up past the clinic and the drill yard and the Gate Hall, where Mio waved to him from her crate.
 
 Down through the orchards the first camp had planted the second spring, and along the ditch, and round the old Grass camp, and back up through the hill fields. His crows came with him the first day and gave up by noon and went home.
 

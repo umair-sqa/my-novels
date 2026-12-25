@@ -150,7 +150,7 @@ He turned the stone. "Cut down. To a stump as wide as your drill yard. Cut clean
 
 "Her worlds, she ate and left, and they rotted. This one didn't rot. Somebody came, and took the fruit, and went home. Neat. Like a farmer at harvest."
 
-Sasuke thought of Ishiki at the Council table. *My people wrote worlds down too.* He thought of the other thing Ishiki had said, months ago, quietly, to nobody in particular: *the clan counts trees.*
+Sasuke thought of Ishiki at the Council table. *My people wrote worlds down too.* He thought of the other thing Ishiki had said, in July, on the lip of the crater: *they count trees.*
 
 "You think it was them," he said.
 

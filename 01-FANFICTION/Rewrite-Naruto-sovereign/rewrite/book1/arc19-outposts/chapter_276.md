@@ -16,7 +16,7 @@ She read it twice more. Then she turned round and found that she was not the fir
 
 There were eleven of them, standing in the square in the dark with their breath going up white. A man and a woman with a sleeping boy on the man's back. Two old women sharing a blanket.
 
-A young man with a hoe over his shoulder, as if he meant to start this morning. An ox, which belonged to a widow from the hill farms, and the widow, and two sons as tall as she was.
+A young man with a hoe over his shoulder, as if he meant to start this morning. An ox, which belonged to a widow from the hill farms, and the widow, and two sons, one nearly as tall as she was and one half that.
 
 They watched her pin the notice. When she stepped back, they all leaned forward together to read it.
 
@@ -137,6 +137,20 @@ He crawled out backward with frost on his knees. He turned the cup over in the l
 Hibiki wrote the next name. The ink stayed where she put it.
 
 ---
+
+A little after ten, a farmer's widow from the barley country signed the book. Her name was Hanae. She had a sack of seed on her shoulder and nobody with her. A quarter of an hour later she was back at the table with her ears red, asking how a person got her name off again.
+
+"You've changed your mind?" said Hibiki.
+
+"Somebody changed it for me," said Hanae.
+
+Shinjirō was standing two paces behind her with the sack of seed in his arms. He seemed to be studying the sky. Yuzu, over by the next table, had put both hands over her mouth.
+
+"Reason?" said Hibiki, with the pencil ready.
+
+"She's staying," Shinjirō told the sky.
+
+Hibiki ruled a line through the name, very neatly, and wrote *staying* beside it. Okabe leaned over to look. He read it twice, and he did not ask for the column to be changed.
 
 Sakura came down from the hospital a little before eleven with two of her medics and a second table, and set it up beside theirs.
 

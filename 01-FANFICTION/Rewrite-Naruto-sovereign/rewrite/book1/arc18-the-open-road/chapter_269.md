@@ -84,7 +84,7 @@ The line ran for nearly four miles along the edge of the forest, curving in and 
 
 The calf came with them.
 
-It woke up somewhere around the fifth stone and came lolloping after them along the line, huge and clumsy, its new moss shining wet. It stopped at every stone they set and smelled it. It licked the moon on the eighth stone very thoroughly, and stepped on a spade, and bent the handle.
+It woke up somewhere around the fifth stone and came lolloping after them along the line, big and clumsy, its new moss shining wet. It stopped at every stone they set and smelled it. It licked the moon on the eighth stone very thoroughly, and stepped on a spade, and bent the handle.
 
 "Shoo," said Kenzō, and flapped his hands at it.
 

@@ -146,7 +146,7 @@ Sakura let her head go back against the wall.
 
 He was quiet.
 
-Then he said it. She had known he would. She had known since four in the morning on the twentieth of March, when Noriko knocked on their door, and he had gone out with his coat.
+Then he said it. She had known he would. She had known since the dark before dawn on the twentieth of March, when Noriko knocked on their door, and he had gone out with his coat.
 
 "We were at Greenreach," he said. "Naruto and I. He told Kenzō he'd be back to see the rest, so we sat up all night beside a dead bull, waiting for him. By the time the runner found us, it was over."
 

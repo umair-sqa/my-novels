@@ -78,7 +78,7 @@ Madara kept his head down when Naruto stopped beside him.
 
 He felt Kurama go still.
 
-It was a strange stillness, heavy and very old. Naruto had felt it once or twice before, in the war, and once on the night Obito died, and he had never liked it. Under his palm Madara's back was wet with sweat burning hot under the damp cloth, every muscle jumping beneath the skin.
+It was a strange stillness, heavy and very old. Naruto had felt it once or twice before, in the war, and once on the night Obito died, and he had never liked it. Under his palm Madara's back was wet with sweat and burning hot, every muscle jumping beneath the skin.
 
 *I know whose back that is,* said Kurama.
 

@@ -18,7 +18,7 @@ He had come in at six from the moon's bay with dust on his boots and sat down to
 
 His breath came slow through parted lips, and every so often his eyebrows pulled together at something in a dream.
 
-Hinata didn't wake him. She hadn't seen him sleep in four days.
+Hinata didn't wake him. She hadn't seen him sleep in four days. Their son had stood and looked at him for a while, and then gone down to his grandmother's on tiptoe, carrying his boots.
 
 She let her Byakugan open, just a little, without the veins rising at her temples. The room went clear around her. Naruto's chakra lay in his body like a banked fire, huge and slow, the fox curled in the middle of it with its tails around its nose. The gray arm was a cold dark shape at its edge.
 

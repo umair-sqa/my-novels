@@ -4,7 +4,7 @@
 
 The plant was on the kitchen step in a cracked blue pot, and it was leaning.
 
-Naruto saw it before he saw Sasuke. He came over the last rise of the hill road at a run, with Konoha four hours behind him and his sandals white with dust.
+Naruto saw it before he saw Sasuke. He came over the last rise of the hill road at a run, with Konoha four hours behind him, his sandals white with dust and most of his son's breakfast still on his shoulder.
 
 There it was at the bottom of the yard: a pale green stem as tall as his hand, two leaves, three. Every leaf was tipped toward the drill post at the far end of the yard, as if the post had something to say.
 
@@ -66,7 +66,7 @@ Naruto had an answer ready. He let it go. Kakashi turned a page of his book with
 
 "And me?" Kakashi said mildly.
 
-"You walked her worlds with me. You know the dark between. And you're the only one at this table who reads a map before he runs off the edge of it."
+"You walked her worlds too. You sat ten days in the gray one. And you're the only one at this table who reads a map before he runs off the edge of it."
 
 Kakashi considered that. "Fair," he said.
 

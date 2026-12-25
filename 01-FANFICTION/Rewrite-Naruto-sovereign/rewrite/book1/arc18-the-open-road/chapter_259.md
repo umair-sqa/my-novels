@@ -18,6 +18,8 @@ And noise. Noise from every side, from above and below and from the grass at his
 
 Behind them the seam hung in the air, a tall dark slot with gray dawn and a wet drill post on the far side. Kakashi could see Sakura through it, small and dim, holding the lamp up. The rope ran back through the slot and down to the post. He gave it two tugs. After a moment it gave two back.
 
+Then Naruto untied himself, because no rope in the land was long enough for a day's walk, and they left the loose end knotted round a root.
+
 "Back by dark," he said, to nobody, and took out his notebook.
 
 ---
@@ -150,7 +152,7 @@ The sun went down slower than it should have, enormous and red, and the noise ch
 
 They were back at the seam with the light going. Kakashi could see the yard through the slot: dark now, a lamp lit by the bench-house door, Sakura standing beside it. He counted them again as they came in under the trees. Naruto. Jūgo. Sasuke. Shun. Himself. Five.
 
-"Back by dark," Naruto said, and grinned, and started untying the rope.
+"Back by dark," Naruto said, and grinned, and bent to pick the rope's end off its root.
 
 Shun stopped.
 

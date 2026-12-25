@@ -124,7 +124,7 @@ Once it tried to go round the whole channel and come at the island from behind, 
 
 Each time it touched the ice, it learned something. Hisame could feel it learning. Each time it came a little more slowly. A little more carefully. Like a hand feeling along a wall in the dark.
 
-Hisame's hands had gone past cold. She could not feel them at all now. When she glanced down, the skin on her fingers had gone a dull waxy gray, and there were blisters coming up along the knuckles, white and hard, the same blisters she remembered from the winter the Count had branded her and she had laid her own palm on a stove iron to take the mark off.
+Hisame's hands had gone past cold. She could not feel them at all now. When she glanced down, the skin on her fingers had gone a dull waxy gray, and there were blisters coming up along the knuckles, white and hard, the same blisters she remembered from the winter the Count had branded her and she had laid her own palm on a red-hot pan to take the mark off.
 
 She kept her hands on the ice.
 

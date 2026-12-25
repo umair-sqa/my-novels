@@ -110,7 +110,7 @@ Behind them, Kirie had begun to write as she walked.
 
 Naruto lasted another quarter of a mile. Then he lengthened his stride and caught the monk up, and walked beside him, close, with his fists in his coat pockets.
 
-"At the Council," he said. "In the spring. You said they always come back to a world for a reason."
+"At the Council," he said. "The night of the slate. You said they always come back to a world for a reason."
 
 "I did."
 

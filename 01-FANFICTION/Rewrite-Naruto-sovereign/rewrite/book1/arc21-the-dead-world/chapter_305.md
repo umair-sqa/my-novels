@@ -34,7 +34,7 @@ The old man rested twice. He didn't sit, because there was nothing to sit on, bu
 
 "You walked this alone," Sasuke said, at the second rest.
 
-"Eleven times."
+"Twice."
 
 "In the dark."
 
@@ -62,7 +62,7 @@ A well with a stone curb and a bucket still on its rope. A cart standing in the 
 
 There was nobody anywhere.
 
-He had heard Madara describe it in the spring, at the Council table, in eleven sentences. He had read the letter. He had thought he knew it.
+He had heard Madara tell it over a fire, a year ago last October, in about eleven sentences. He had read the letter. He had thought he knew it.
 
 Kirie walked to the nearest house and pressed her palm to its door, and it swung in.
 

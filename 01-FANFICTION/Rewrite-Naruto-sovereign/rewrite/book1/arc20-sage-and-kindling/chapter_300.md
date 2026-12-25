@@ -56,7 +56,7 @@ He had a paper from Darui's satchel and he spread it on the wood and pinned it u
 
 The Raikage studied him, unblinking, while the frost ticked in the roots.
 
-"I wrote to you in August," he said. "Told you not to let it eat anybody. I meant it. I've buried people who got handed chakra and burned up from the inside before anyone showed them how to hold it. I'm asking who carries it when it goes wrong out there, on a farm, at night, with no medic."
+"I wrote to you last summer, about your bull," he said. "Told you not to let it eat anybody. I'll say it about this, too. I've buried people who got handed chakra and burned up from the inside before anyone showed them how to hold it. I'm asking who carries it when it goes wrong out there, on a farm, at night, with no medic."
 
 It was a fair question. Kakashi saw Tane, at the rope, put her hand flat on the green book against her chest.
 

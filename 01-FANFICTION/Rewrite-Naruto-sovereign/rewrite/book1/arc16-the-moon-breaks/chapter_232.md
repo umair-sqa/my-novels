@@ -6,7 +6,7 @@ The thing in his belly had been turning over for three days.
 
 Madara stood at the edge of the birch wood with the mist round his ankles and let it turn. It was a slow, heavy movement, deep under his ribs, like a sleeper rolling onto its side in a bed too small for it. It had done that every night for twelve years, a little. Since the twenty-sixth it had not stopped.
 
-It wanted to go up. That was the first pull, the old one: up, toward the pale shape of the moon going down in the west. And under that, newer, it wanted to go out. Toward the field in front of him, and the long crescent of fires, and the people standing at them.
+It wanted to go up. That was the first pull, the old one: up, toward the moon, which was two days old and nowhere to be seen. And under that, newer, it wanted to go out. Toward the field in front of him, and the long crescent of fires, and the people standing at them.
 
 They had all turned to look at him.
 

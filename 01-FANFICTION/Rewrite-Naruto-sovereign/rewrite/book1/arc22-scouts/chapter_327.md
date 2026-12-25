@@ -90,7 +90,9 @@ He stood up so they could see him.
 
 He held up his own right hand.
 
-He had been doing it in the drill yard for years, on and off, since a night in a cellar when he had needed his hands to be faster than his thoughts. It came up now at the edges of his fingers, at the knuckles, a fine bright crackle of lightning that ran over the skin and stayed there, thin as a hair, never more than a hand's width out.
+He had been doing it in the drill yard for years, on and off, since the summer of clause nine, when a strike had gone out of him on the north road and a little of it had stayed behind.
+
+It came up now at the edges of his fingers, at the knuckles, a fine bright crackle of lightning that ran over the skin and stayed there, thin as a hair, never more than a hand's width out.
 
 It stayed on him. It always had. No amount of trying had ever made it leave him; that had always been its weakness.
 
@@ -175,6 +177,8 @@ Sasuke dropped his eyes to the floor. His jaw worked. When he looked up again, i
 ---
 
 The wagons for Konoha had started down the north road by then, one behind another, full of children in coats with their names pinned to them. Kakashi stood at the yard gate and watched the first ten go. He could hear Sakura's daughter in the third, asking somebody loudly whether the goat was coming.
+
+Hinata sat beside her with a sleepy boy of three in her lap, pulling his hood straight, and she looked back at the hill until the road turned.
 
 He found the monk in the drill yard at dusk.
 

@@ -126,7 +126,7 @@ He thought about Sasuke's eye.
 
 He thought about Karin, yesterday morning in Sasuke's kitchen, with her fingers on his temple. Sakura had told him at the gate what Karin said. *Barely open. There's water in it.* He had heard it and put it aside, because he had been watching Kaito.
 
-He thought about Hotaru, on her stool, with her ruined eyes, seeing a thread nobody else could see.
+He thought about Hotaru, on her stool, with her new red eyes, seeing a thread nobody else could see.
 
 He thought about the second hand. Whoever it was. Someone who had stood in that room with the children and the jars and the crosses, and seen what was wrong, and written it in the margin, and been removed.
 

@@ -64,7 +64,7 @@ Hibiki waited at the bench-house door until they had finished with him. Then he 
 
 The bull had lain where it fell for eighteen days.
 
-Nobody had been able to move it. It was the size of a hay wagon.
+Nobody had been able to move it. In the first week it had lain there as big as a barn. Then it began to go down. Every morning there was a little less of it, and the grass under it was a little greener, and nobody liked to say so aloud. By now it was the size of a hay wagon.
 
 In the first days the moon stones stood empty. Naruto and Sasuke had sat up by it the first night, with Jūgo. Toward morning Jūgo had laid his palm on the great neck and said *it isn't gone, it's gone down*, and nobody had asked him what he meant. Then a runner came from Saltglass, and they were gone too.
 
@@ -90,7 +90,7 @@ Bō was old now and lame in one hind leg, but he was the only animal at Greenrea
 
 It stood up between them and its father.
 
-It was trembling all over. It put its head down and showed them its short horns, and blew through its nose, and pawed the grass with one front hoof, and it was half the height of the old ox and less than a quarter of his weight.
+It was trembling all over. It put its head down and showed them its short horns, and blew through its nose, and pawed the grass with one front hoof. Every rib showed. A month ago it had been as big as the old ox, and now Bō would have made two of it.
 
 Bō stopped. He swung his great head round and studied the calf for a long time with his wet patient eyes.
 

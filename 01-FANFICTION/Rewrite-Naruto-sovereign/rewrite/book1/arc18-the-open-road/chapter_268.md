@@ -68,7 +68,7 @@ Jūgo halted above the hollow. The bull went on down without him, heavily, the g
 
 It was a calf.
 
-It was very small, for what it was. It was only as tall as a house. Its hide was smoother than the old bull's, and paler, and the moss on its back was thin and bright green, new, like the first fur on a kitten. Two small stubs of horn stood up from its brow.
+It was very small, for what it was. Its back came up to Jūgo's ribs. Its hide was smoother than the old bull's, and paler, and the moss on its back was thin and bright green, new, like the first fur on a kitten. Two small stubs of horn stood up from its brow.
 
 It came splashing out of the pool to the old bull and pushed its head against the great gray leg, and the old bull bent and breathed on it.
 

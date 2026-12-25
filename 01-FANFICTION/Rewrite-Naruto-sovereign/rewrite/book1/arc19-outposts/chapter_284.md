@@ -46,7 +46,7 @@ Akatsuchi swallowed hard and turned away. Kurotsuchi's jaw tightened. She looked
 
 "From whom?"
 
-"From the slate." She turned the map so he could see it. "Madara walked here for an hour. He wrote: *iron, no water, something big coming up the hill.* He didn't stay to see what." She put her finger on the mountain. "It was this."
+"From the slate." She turned the map so he could see it. "Madara walked here for an hour. He wrote: *iron, bad water, something big coming up the hill.* He didn't stay to see what." She put her finger on the mountain. "It was this."
 
 ---
 

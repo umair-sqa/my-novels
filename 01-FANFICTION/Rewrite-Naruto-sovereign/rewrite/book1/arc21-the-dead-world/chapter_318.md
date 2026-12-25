@@ -32,7 +32,7 @@ An old man in Leaf green, very straight, with a cane.
 
 "Have you seen a medic this winter?"
 
-"I've seen three." He held out his paper. It had three stamps on it. "I'd like to be able to light my own stove before I die. My granddaughter can."
+"I've seen three." He held out his paper. It had three stamps on it. "I'd like to be able to light my own stove before I die. My grandson can."
 
 Tane read the paper twice. Then she wrote him into the book, *Hidemi, Leaf, 71, three stamps, White first,* and gave him a token for the eighth night, and moved on.
 

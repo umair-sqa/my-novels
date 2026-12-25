@@ -1,6 +1,6 @@
 # Chapter 251: What Is Left
 
-*6 July, year twelve. Night, warm and clear, the stars thick over the south fields and a thin moon rising late; the roots of the split trunk.*
+*6 July, year twelve. Night, warm and clear, a big moon going over toward the west fields; the roots of the split trunk.*
 
 Madara found the boy sitting on a root.
 
@@ -16,7 +16,7 @@ Sasuke did not offer to help. Madara let out a slow breath and kept his eyes on 
 
 For a while they sat without speaking.
 
-The field in front of them was empty. Forty thousand people had lain in that barley four days ago, and now there was frost-burnt stubble and a long dent where each one had been, as far as the starlight showed.
+The field in front of them was empty. Forty thousand people had lain in that barley four days ago, and now there was frost-burnt stubble and a long dent where each one had been, as far as the moonlight showed.
 
 The families had gone home to wait. The guard's ring had broken up. Here and there a lamp burned on a post, and the Purples sat under them in pairs, keeping watch on a tree that did nothing.
 
@@ -28,7 +28,7 @@ At the far edge of the field, beyond the last lamp, five figures stood in a row.
 
 "Okabe says they were the Count's kitchen. A family. Kept by choice." Sasuke's good eye stayed on them. "They have no threads. Karin's sure. Nobody's holding them."
 
-"Then they're holding themselves." Madara turned his head toward them. A man, a woman, an old woman, two boys, standing in the stubble with the starlight on their faces, waiting. "I knew men like that in my own time. Men who would rather serve a cruel master than stand up on their own. They thought it was loyalty."
+"Then they're holding themselves." Madara turned his head toward them. A man, a woman, an old woman, two boys, standing in the stubble with the moonlight on their faces, waiting. "I knew men like that in my own time. Men who would rather serve a cruel master than stand up on their own. They thought it was loyalty."
 
 "What was it?"
 
@@ -110,7 +110,7 @@ He put his hand flat on his side, over the stitches.
 
 "And the thread goes where?"
 
-"Where she came from. Behind the door Hamura shut." He nodded at the sky, at the thin moon coming up over the east lane. "If you two push her down it, she'll go. She won't be able to help it. And the husk, if I give it up, goes with her and closes the door behind."
+"Where she came from. Behind the door Hamura shut." He nodded at the sky, at the big pale moon over the west fields. "If you two push her down it, she'll go. She won't be able to help it. And the husk, if I give it up, goes with her and closes the door behind."
 
 ---
 
@@ -170,7 +170,7 @@ He had come up through the dark without either of them hearing, which meant he h
 
 "She'll have found a village by then."
 
-"Hinata saw the root," Sasuke said. "An hour ago. It's there, Naruto. It's beating."
+"Hinata saw the root," Sasuke said. "Just now. You heard her. It's there, Naruto. It's beating."
 
 "Then we cut it some other way. Without him."
 

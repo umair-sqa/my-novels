@@ -8,6 +8,8 @@ She stood beside the stream at the bottom of the bowl, among the four thousand. 
 
 Uchiha of the post. Root's lost children, grown. Their wives and husbands. Their children, the small ones on their parents' shoulders, the bigger ones in the rows with their hands up on the shoulders ahead.
 
+Her son was eight. He was on the land with the other children, under the bench-house, and he had asked her to bring him back a moon rock. She had said yes.
+
 Neji stood at her left, his hand on her shoulder. Her own hand rested on an old Uchiha woman she didn't know, with white hair in a knot, who had turned round once when Hinata came into line and looked at her pale eyes and nodded and turned back.
 
 The monk stood at her right. Jigen. He had come down from his bed that morning and asked, very politely, if he might stand in a line too, though he did not entirely understand what it was for.

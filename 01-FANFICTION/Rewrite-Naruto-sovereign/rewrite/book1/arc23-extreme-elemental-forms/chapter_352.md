@@ -112,7 +112,7 @@ The Raikage stared at him across the snow light. At last he sat back, and his ch
 
 Toki's hand was hot.
 
-It was hotter than it had been in the prisoner's cellar, the night the young man with the broken horn had laughed on the pillow and touched his palm. It was hotter than the frosted window. It lay in his pocket against the lining of his coat like a coal. Its heat climbed his wrist into the bone.
+It was hotter than it had been in the prisoner's cellar, the night the young man with the broken horn had smiled at the ceiling and touched his palm. It was hotter than the frosted window. It lay in his pocket against the lining of his coat like a coal. Its heat climbed his wrist into the bone.
 
 It had started the moment Shikamaru said *up there* and had not stopped since.
 
@@ -180,7 +180,7 @@ So he had got up, and dressed, and climbed through the falling snow to the great
 
 The roof was very quiet. The snow lay smooth on the slates, unbroken, a soft gray in the dark.
 
-Below him, Kōgetsu lay asleep under it, the fields white to the line of the woods, a light here and there in a farmhouse window. Far off to the west he could see the dark bulk of the white roots against the sky, and a single lamp moving on them, a watcher going round.
+Below him, Kōgetsu lay asleep under it, the fields white to the line of the woods, a light here and there in a farmhouse window. Far off to the south he could see the pale bulk of the white tree against the sky, and a single lamp moving on them, a watcher going round.
 
 He sat down on the ridge, hugging his knees, with the chimney at his back.
 

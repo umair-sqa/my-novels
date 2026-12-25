@@ -58,9 +58,9 @@ Iwa's came at dusk, in a hand Okabe had seen before on treaty paper, cramped and
 
 *To the bench at the border stone. I am too old for this.*
 
-*I have sat on my own porch since your bells rang, which we heard from here, which I would like explained, and watched sixty-two of my neighbors walk past my gate toward you in their sleeping clothes.*
+*I have sat on my own porch since before it was light, which I would like explained, and watched sixty-two of my neighbors walk past my gate toward you in their sleeping clothes.*
 
-*My granddaughter has a thousand of them roped in the quarry road. She says I am to tell you nobody is hurt. Somebody will be, if this goes on. Ōnoki.*
+*My granddaughter is down a hole in Kōzan with your people. Her office has a thousand of them roped in the quarry road, and says I am to tell you nobody is hurt. Somebody will be, if this goes on. Ōnoki.*
 
 Under that, in a younger, squarer hand: *1,040 held. Kurotsuchi's office.*
 
