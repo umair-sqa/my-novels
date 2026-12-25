@@ -352,7 +352,7 @@ Chōjūrō shouted, and the blue platform came off the shelf with the cradle roc
 
 "Ropes!"
 
-Akane threw the first line over her shoulder and took the rungs. Her sandals slipped on the wet iron, and she hauled anyway, hand over hand, with the weight dragging at her collarbone. Below her Chōjūrō climbed one-armed, holding the sword flat over his head like a tray, and his glasses were gone.
+Akane threw the first line over her shoulder and took the rungs. Her boots slipped on the wet iron, and she hauled anyway, hand over hand, with the weight dragging at her collarbone. Below her Chōjūrō climbed one-armed, holding the sword flat over his head like a tray, and his glasses were gone.
 
 "Suzu!"
 

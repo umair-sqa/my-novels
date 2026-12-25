@@ -104,7 +104,7 @@ Kurogane's samurai first, filthy, some of them carrying others. Then Kurotsuchi 
 
 Then the Reds.
 
-There were ten of them. Okabe counted without meaning to. Nanami, Goro, the rest. No clone was carrying them. They had run it themselves, in a tight knot with Akane at the front, and between them they carried a litter made of two spears and a coat, and on the litter, covered to the chin with somebody's blanket, lay Haruka.
+There were eleven of them. Okabe counted without meaning to. Nanami, Goro, the rest. No clone was carrying them. They had run it themselves, in a tight knot with Akane at the front, and between them they carried a litter made of two spears and a coat, and on the litter, covered to the chin with somebody's blanket, lay Haruka.
 
 Her cane lay along her side under her right hand. Somebody had folded her fingers around it.
 

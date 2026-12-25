@@ -54,7 +54,7 @@ She moved it. He followed the smudge with the eye, slowly, and it hurt to follow
 
 Sakura stood in the doorway with her arms crossed tight over her robe. Her mouth had stayed shut since Karin came in.
 
-"He's going north tomorrow," she said now.
+"He's going north today," she said now.
 
 Karin turned on the stool toward her, then back to him.
 
@@ -98,7 +98,7 @@ He turned his head toward the yard. The girl swung her stick and missed a swift 
 
 "Yes," he said.
 
-Sakura nodded slowly, her thumb tracing the rim of the cup. Then she rose, crossed to the chest by the wall and took out the dark cloth he had worn over the eye since June, and a clean one, and laid the clean one on the table beside his bowl.
+Sakura nodded slowly, her thumb tracing the rim of the cup. Then she rose, crossed to the chest by the wall and took out the dark cloth he had worn over the eye since the fifth, and a clean one, and laid the clean one on the table beside his bowl.
 
 "Wear it in the light," she said. "Take it off in the dark. Down there, shapes are more than anyone else will have."
 

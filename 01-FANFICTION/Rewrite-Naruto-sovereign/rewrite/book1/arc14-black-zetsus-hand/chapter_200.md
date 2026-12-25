@@ -20,7 +20,7 @@ Okabe checked both seals before he broke them. Rice reported a well collar with 
 
 "Bring the house rolls. Both volumes."
 
-Natsu went to the cabinet. The two books Kirie had copied in the first winter of the land had gone soft at the corners from handling, and the spine of the older one had begun to part from its boards. Natsu carried them to the table in both arms, slowly, as if one of them might wake.
+Natsu went to the cabinet. The two books Kirie had copied in her first winter on the land had gone soft at the corners from handling, and the spine of the older one had begun to part from its boards. Natsu carried them to the table in both arms, slowly, as if one of them might wake.
 
 "Ten gone since December," Okabe said. "Counting this one."
 

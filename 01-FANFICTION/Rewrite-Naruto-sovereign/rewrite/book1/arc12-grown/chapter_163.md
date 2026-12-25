@@ -64,11 +64,11 @@ Ren nodded once. "Hands first. Papers after."
 
 "I know."
 
-She tapped the watched guests column with one ink-stained finger. "I started this column after Toki's tenth rider. Akane told me to. Guests who smile too much get a line."
+He tapped the watched guests column with one ink-stained finger. "I started this column after Toki's tenth rider. Akane told me to. Guests who smile too much get a line."
 
 "Keep the line," Ren said.
 
-She went back to Okabe. Ren went back to his place. The Grass boy watched him with wide, unblinking eyes, leaning forward on his heels. Ren gave the boy a small tip of the chin. The boy straightened until his shoulders found a soldier's line.
+Natsu went back to Okabe. Ren went back to his place. The Grass boy watched him with wide, unblinking eyes, leaning forward on his heels. Ren gave the boy a small tip of the chin. The boy straightened until his shoulders found a soldier's line.
 
 During the tea break Ren stepped to the stone path and watched a Red take a scale chalk from a White and wipe it clean for the next cart. Ordinary border work. The trader had tried to borrow that ordinary for a lie. Ren walked back under the canvas.
 

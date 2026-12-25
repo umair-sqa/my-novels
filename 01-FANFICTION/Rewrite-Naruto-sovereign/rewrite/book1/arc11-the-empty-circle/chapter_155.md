@@ -86,6 +86,14 @@ Sasuke's teeth showed. His lip curled.
 
 "Still alive," he said to the white dust. "Under that."
 
+The hollow answered him.
+
+For one breath the dark at its center thinned under the right eye, and he saw down through it, a long way, into a room with no lamp. Something white lay there. A woman. Her hair was white too, spread out wide on the stone. She had horns. Her eyes were shut, and she did not move at all.
+
+A faint ringing came up to him, distant and shut in. He had the feeling, standing there, that the room was looking back.
+
+Then the dark closed over it.
+
 Blood broke from the left eye in a hot run. It tracked his cheek and dropped onto moon stone that did not drink it. The Rinne Sharingan guttered on that side. The right held the seal a breath longer, greedy, then smeared.
 
 He staggered. The cable of thread still rose from the world below and plunged into the hollow's rim. Kenzō's palm was the far end of a single sentence written through sky.

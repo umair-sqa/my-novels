@@ -98,7 +98,7 @@ His daughter rode Sasuke's shoulders with both fists in his hair.
 
 "Higher."
 
-He hiked her a fraction and she crowed at the rafters. Her sandals knocked his chest in a rhythm borrowed from nowhere useful. She was four. Pink hair stuck to his ear. She smelled like rice and clinic soap.
+He hiked her a fraction and she crowed at the rafters. Her sandals knocked his chest in a rhythm borrowed from nowhere useful. She was four. Dark hair stuck to his ear. She smelled like rice and clinic soap.
 
 "Cold," she announced, pointing at the trough.
 

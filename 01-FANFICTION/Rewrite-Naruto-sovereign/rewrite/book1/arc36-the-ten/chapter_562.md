@@ -48,7 +48,7 @@ She was a small square woman from the barley country with flour-pale forearms. F
 
 Suzu crouched down in front of the boy.
 
-She did not know what to say to him. She had grown up on the land with eight others, and a cook, and two loud founders, and somebody had always been there to say the right thing. Then she had found a father at eighteen, and had him for seven years.
+She did not know what to say to him. She had grown up on the land with eight others, and a cook, and two loud founders, and somebody had always been there to say the right thing. Then she had found a father at nineteen, and had him for seven years.
 
 Nobody had ever told her what you say to a four-year-old with the same man on a shelf behind him.
 
@@ -160,7 +160,7 @@ Suzu looked down. The girl's face was turned up to the window, and her eyes in t
 
 They were Suzu's too. When she was eight there had been a cracked mirror over the washstand in the long-house, and Suzu had stood at it with her hair in a braid and studied her own face for a long time, trying to find in it the people nobody could tell her about.
 
-She had found one of them, in the end. She had been eighteen.
+She had found one of them, in the end. She had been nineteen.
 
 She put her arm round her sister, and the girl leaned on it, and they watched the stars come down.
 

@@ -38,7 +38,7 @@ Inside, the children were having their lessons. Three hundred and eleven of them
 
 Kozue had taught nobody anything in her life before the war, so far as Hashirama knew. She was teaching them now with a piece of chalk and a voice like a gate slamming, and they were learning.
 
-Suzu sat at the back against the wall in her Mist coat with her knees drawn up. Shinjirō's daughter sat against her side, eight years old, with her long braid over one shoulder and her father's eyes. She was writing on a slate in her lap. Suzu was watching her write.
+Suzu sat at the back against the wall in her Mist coat with her knees drawn up. Shinjirō's daughter sat against her side, five years old, with her long braid over one shoulder and her father's eyes. She was writing on a slate in her lap. Suzu was watching her write.
 
 Their mother sat at the end of Kozue's front row with the smallest ones round her, mending a child's coat, her needle going in and out without a pause. Hanae had asked Kozue for work on the second morning after the shelter door. Kozue had given her the little ones. She had not stopped since, and nobody had seen her cry.
 

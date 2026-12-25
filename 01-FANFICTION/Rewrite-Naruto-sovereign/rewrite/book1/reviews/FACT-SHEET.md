@@ -14,6 +14,21 @@ One short page of facts that later chapters keep forgetting. Check it before fix
 - **Hatsu, Ryōji and Urashiki** are dead. Hatsu and Urashiki died on 16 March, year 16.
 - **Kirie** knows her first name was Kotone. She keeps the name Kirie.
 
+### Facts from chapters 110 to 231
+
+- **The land** began after the war, in year one. The Well fell on 18 July, year three. Haruka and Kirie reached the land in September, year three.
+- **Haruka:** eleven years in the Well, then nearly nine on the land. Taken 30 March, year twelve. Died 26 June, year twelve.
+- **Ages in year twelve:** Akane 25, Kaito about 20, Daichi about 19, Suzu 19, Yuzu about 16, Hotaru about 20.
+- **Shinjirō's five:** Akane, Ren, Daichi, Yuzu, Suzu. No twins (D-121).
+- **Suzu** calls him Shinjirō, never Father, until 546.
+- **Mina** and **Hisame** are not of the nine.
+- **Koharu** is alive.
+- **Sasuke's daughter** has dark hair.
+- **Kaito's night in the woodshed** was the new moon of late January, year twelve.
+- **Branded on the north lane:** 270. Sixty had cuffs.
+- **Reds down the last well:** eleven, and Akane. All came up.
+- **Sae** cooks for the bench-house. First named in 202.
+
 ### Changes in chapters 401 to 500
 
 - **Hiyori** died at the Cedarfall mill, 19 August, year 18, hit by a Shell while standing in front of Toki. **Iori** (the Purple) died there. Tamio heard him stop.
@@ -36,7 +51,7 @@ One short page of facts that later chapters keep forgetting. Check it before fix
 - **Gai** stays dead. **Lee** is 36, with a bad heart since 29 March, year 19. His son is nine. **Kakashi** and **Tenten** are with him. Tenten's leg is in splints from mid April.
 - **Hotaru** has been blind since 9 December, year 18 (D-111). She sees far without eyes. Her hair is dark with a white streak at the end.
 - **Minato** has an empty left sleeve. **Kushina's** hair is white. **Konan** has one arm. **Jiraiya** has no legs. The summoned are gray clay and cracked.
-- **Shinjirō** died at the shelter door in 546. His wife is Hanae. Their boy is Hashi, 4. The girl is 8.
+- **Shinjirō** died at the shelter door in 546. His wife is Hanae. Their boy is Hashi, 4. The girl is 5.
 - **Madara** died in 564. His pyre is in 566. His sandals are at the lip of his post.
 - **Ishiki** died on 16 May, year 19. **Jigen** lived and went home to his shrine.
 - **Isshin** of Station Nine was a convert.

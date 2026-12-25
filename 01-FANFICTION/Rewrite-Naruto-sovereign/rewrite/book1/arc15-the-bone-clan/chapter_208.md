@@ -104,7 +104,7 @@ Ishiki looked past him, at the people on the road. At Akane with her fork. At th
 
 Sasuke's jaw set.
 
-He thought about the summit at Iron where he had told the five Kage that the Count's well worked on chakra nobody could name. He thought about Haruka's face on the porch the night she asked him not to cut the thread. He thought about the bench-house roof, eight years of nights, Naruto beside him looking up and saying nothing because there was nothing to say that would help.
+He thought about the summit at Iron where he had told the five Kage that the Count's well worked on chakra nobody could name. He thought about Haruka's face in the clinic annex the night she asked him not to cut the thread. He thought about the bench-house roof, eight years of nights, Naruto beside him looking up and saying nothing because there was nothing to say that would help.
 
 "The hollow," he said. "Behind the stone."
 

@@ -56,9 +56,9 @@ Shun bounced once on his toes and pointed at her eyes. "Red. Fancy. Do they see 
 
 "They see you thinking about it," Hotaru said.
 
-Mina lifted a hand in a small wave. The gray patch pulled at her left step even in stillness. Daichi and Yuzu stood too close together, heels almost touching, and grinned the same crooked grin at the same time.
+Suzu lifted a hand in a small wave. She carried frost smell with her, and her pale face went pink when Hotaru stared too long at the ice scrap on her cuff. Daichi and Yuzu stood too close together, heels almost touching, and grinned the same crooked grin at the same time.
 
-Behind the eight stood Suzu, carrying frost smell and a pale face that went pink when Hotaru stared too long at the ice scrap on her cuff, and Hisame beside her with scarred hands folded and dry eyes steady.
+Behind the eight stood Hisame, scarred hands folded and dry eyes steady, and Mina beside her, the gray patch pulling at her left leg even in stillness.
 
 Eight faces from the dark rooms, faces Hotaru had once traced blind with a fingertip on her own palm. The fingertip had been almost right. The light made them stranger and truer at once.
 

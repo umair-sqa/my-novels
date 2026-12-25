@@ -192,7 +192,7 @@ She kept her eyes on his hands. "That's different."
 
 He let the word sit between them.
 
-Suzu lifted her head. Her mouth had gone flat, and a small line stood between her eyebrows. "The twins. Do they know?"
+Suzu lifted her head. Her mouth had gone flat, and a small line stood between her eyebrows. "Daichi and Yuzu. Do they know?"
 
 "They know."
 
@@ -352,13 +352,13 @@ When she had gone, Suzu took her coat from the chair. "Will you teach me the res
 
 She slipped her arms into the sleeves. At the door she turned back.
 
-"Can I call you Father?"
+She had a word ready. He saw her mouth start on it, and stop.
 
-Shinjirō's hand closed around the edge of the blanket. "Yes."
+Shinjirō's hand closed around the edge of the blanket.
 
-She held the doorframe with one hand. "Father."
+"Tomorrow, then," she said. She held the doorframe with one hand. "Shinjirō."
 
-He held her eyes. "Yes."
+He held her eyes. "Tomorrow."
 
 She left with Hisame. The door closed. Shinjirō stayed against the pillows, his right hand resting on the blanket and his left held close to the bandage.
 

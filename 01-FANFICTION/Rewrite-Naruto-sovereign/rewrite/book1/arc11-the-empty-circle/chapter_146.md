@@ -66,7 +66,7 @@ Homura's eyes narrowed. "And if the land's readers invent charges Leaf cannot ve
 
 "Then Leaf verifies with its own eyes on Fire ground," Shikamaru said. "Abroad, the host Kage verifies. The reader's job is script. The Kage's job is steel. Keep those columns separate and the treaty holds."
 
-He turned a second sheet. Assignments in dry ink. Hinata for Wind with Gaara's column. Shun for Water with Mei. Karin held in reserve for Lightning or Earth as the roads opened. Kirie's writing hand stayed on the strip for paper that still needed naming. Sasuke stayed under cloth. Naruto stayed loud near the annex.
+He turned a second sheet. Assignments in dry ink. Hinata for Wind with Gaara's column. Shun for Water with Mei. Karin held in reserve for Lightning or Earth as the roads opened. Kirie to ride with Earth once the papers here were named. Sasuke stayed under cloth. Naruto stayed loud near the annex.
 
 "Troublesome," Shikamaru said, mostly to the wood. "But clean."
 

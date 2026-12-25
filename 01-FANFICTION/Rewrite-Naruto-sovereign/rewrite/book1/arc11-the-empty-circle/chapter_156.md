@@ -16,7 +16,7 @@ Sasuke stopped where the alder noise thinned and the wind carried strip talk awa
 
 Naruto's grin tried to start and failed. "You climbed a wire into the sky and found paperwork."
 
-"I found a seal," Sasuke said. "At the center a hollow. Under it, someone sleeps. Held. Alive. The sleeper. The empty circle is the cage."
+"I found a seal," Sasuke said. "At the center a hollow. Under it a woman sleeps. Held. Alive. I saw her for one breath. The empty circle is the cage."
 
 Naruto's hands opened. Closed. Opened again. Gold flickered once under the skin and died.
 

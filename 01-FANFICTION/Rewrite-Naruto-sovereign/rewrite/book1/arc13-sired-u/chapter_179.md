@@ -12,7 +12,7 @@ Behind the clerk's door, sandals scuffed the boards as Natsu muttered a sum and 
 
 Past the stacked cordwood, Kaito swung the cart gate shut without scraping a pebble. Three. Out along the north ridge ditch, gravel shifted twice in the gray fog where Shun ran the early sensor loop. Four.
 
-Daichi and Yuzu came out of the row houses with one water bucket between them, their heels nearly touching. Five, six. Mina limped behind with the second bucket. Seven.
+Daichi and Yuzu came out of the row houses with one water bucket between them, their heels nearly touching. Five, six. Suzu came up behind them from the cold store with the second bucket, ice around its rim. Seven.
 
 A pale lamp glowed behind the oiled paper of the clinic annex, where Hotaru slept under the roof. Eight.
 

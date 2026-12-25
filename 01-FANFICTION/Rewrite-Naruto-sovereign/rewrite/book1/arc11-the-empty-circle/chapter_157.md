@@ -22,7 +22,7 @@ Shikamaru turned Wind first because Wind had answered first months ago and still
 
 Gaara's packet smelled faintly of salt even in leaf country.
 
-Caravanserai taken without blood. Drivers branded small on the wrist. Courtyard well cut into black rock. Empty. Fresh tar prints going down. None coming up. Hinata's reader notes listed forty-one palms on Wind ground, threads humming north until the cutter could ride, children counted twice because Sand refused to lose a name in dust.
+Caravanserai taken without blood. Drivers branded small on the wrist. Courtyard well cut into black rock. Empty. Fresh tar prints going down. None coming up. Hinata's reader notes listed forty-one palms on Wind ground, the yard and the salt road together, threads humming north until the cutter could ride, children counted twice because Sand refused to lose a name in dust.
 
 Shikamaru tapped the empty-well line once. "Same pattern we bought in September. House falls. Well vacant. Something left through the floor before the sand closed the yard."
 
@@ -36,7 +36,7 @@ Mei's hand was warmer on the page than Gaara's, which somehow made the tide mark
 
 Sea caves. Branded children on a boat ready to sail. Kanoe in chains pointing at tunnels she had once owned. Lava glass on wet stone. A loose ledger page in the Matron's hand naming a land child never found. Well under the cave shelf: empty, tar smear, sealed by Mist iron and a land reader's chalk.
 
-Shun's notes sat in the margin, clerk-clean. Thirty-eight branded on Water ground. Two dead guards Mist claimed as theirs. No shared command line anywhere in the packet. The treaty had held because nobody shared a chain of command.
+Shun's notes sat in the margin, clerk-clean. Thirty-eight branded on Water ground, caves and quays together. Two dead guards Mist claimed as theirs. No shared command line anywhere in the packet. The treaty had held because nobody shared a chain of command.
 
 Lightning came next, Darui's lazy ink hiding a hard sweep. Mine trail house. The house had set its own sleepers to dig out the roof over their heads. Karin had written the brand pathways with her usual lack of patience for poetry. Forty-four branded. Nobody living in the shaft. Tar again.
 

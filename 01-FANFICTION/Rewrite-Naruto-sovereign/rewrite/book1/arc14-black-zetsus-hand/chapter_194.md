@@ -434,7 +434,7 @@ Naruto's eyes had gone to Sasuke. Neither of them spoke for a moment.
 
 "And Kurotsuchi's lid," said Naruto. "*Mother counts.* We all thought that was some clerk."
 
-He held the cup in both hands. The metal rattled faintly against his teeth.
+Hiro held the cup in both hands. The metal rattled faintly against his teeth.
 
 ---
 

@@ -16,7 +16,7 @@ She thought it over. The foot pressed harder.
 
 "You're talking, though."
 
-He got a hand round her ankle and turned her the right way up. She was four, and she slept like a dropped sack, and every morning she surfaced on some new part of the bed. Her hair stood up pink on one side. There was a crease from the blanket across her cheek.
+He got a hand round her ankle and turned her the right way up. She was four, and she slept like a dropped sack, and every morning she surfaced on some new part of the bed. Her dark hair stood up on one side. There was a crease from the blanket across her cheek.
 
 The other half of the bed was flat and cold. Sakura had been called down to the annex at midnight for a baby that wouldn't turn.
 
@@ -114,7 +114,7 @@ The rail creaked under Sasuke's grip.
 
 "No."
 
-He turned his head. She was twenty-six years old, and she came up to his collarbone, and she said it with her eyes on the fork.
+He turned his head. She was twenty-five years old, and she came up to his collarbone, and she said it with her eyes on the fork.
 
 "If you walk in there, it's a thing," said Akane. "It'll be all over Cloud by next week that the keeper went and stood over an envoy's breakfast. If I walk in, it's only me being rude. I'm rude to everybody." She hung the fork back. "Natsu's started a page for him. I've had Toki's papers copied. If he so much as sneezes on a well, you'll hear me shout."
 

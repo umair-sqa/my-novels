@@ -152,7 +152,7 @@ Naruto turned his head on the bench to watch her. She had Haruka's long jaw and 
 
 Akane held his gaze a long while.
 
-"So do I," she said. Then she got up and went back to the wall.
+"So have I," she said. Then she got up and went back to the wall.
 
 ---
 

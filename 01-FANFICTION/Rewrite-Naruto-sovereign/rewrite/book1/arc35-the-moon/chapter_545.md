@@ -40,13 +40,13 @@ She could not have said why, exactly. Something about the place. Something about
 
 Shinjirō had married late, a farmer's widow named Hanae, and their two had decided in the first week that a grown sister was the best thing that had ever happened to them. A boy of four called Hashi, who bit, and had bitten Hashirama on the hand the first time they met, to everyone's delight, Hashirama's most of all.
 
-And a solemn girl of eight with a long braid, who said very little and followed Suzu around the post like a shadow. One night in March, the girl had climbed into Suzu's lap at supper without a word, and fallen asleep there, and Suzu had sat very still for an hour so as not to wake her.
+And a solemn girl of five with a long braid, who said very little and followed Suzu around the post like a shadow. One night in March, the girl had climbed into Suzu's lap at supper without a word, and fallen asleep there, and Suzu had sat very still for an hour so as not to wake her.
 
 Shinjirō had come to fetch her. He had paused in the supper room's doorway, looking at the two of them, the daughter he had put to bed every night of her life and the one he had met when she was grown, and his face had done something odd. Then he had come and lifted the child off her, carefully, and carried her away.
 
 The next morning, at the tea pot, Suzu had nearly said it.
 
-*Father.* The twins called him that. The little ones called him that. She'd had the word ready for seven years. *You can call me Shinjirō,* he had told her once, in a clinic in Kiri, with a bandage round his ribs, because he had not thought he was allowed to ask for more. And she had, and after that it had been hard to stop.
+*Father.* Daichi and Yuzu called him that. The little ones called him that. She'd had the word ready for seven years. *You can call me Shinjirō,* he had told her once, in a clinic in Kiri, with a bandage round his ribs, because he had not thought he was allowed to ask for more. And she had, and after that it had been hard to stop.
 
 "Morning, Shinjirō," she had said.
 

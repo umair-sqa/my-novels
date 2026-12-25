@@ -50,7 +50,7 @@ Hotaru sat hugging her knees, lids closed, melon seeds in a neat pile on her thi
 
 Hotaru's fingers found a seed. Cracked it. Left it uneaten.
 
-Naruto sat anyway, loud about the sitting, knees wide, tray between them in salted truce. Haruka found the bench along the long-house wall by trailing her knuckles on wood, then sat where the sun still reached. Two half-blind women in one stretch of morning: one on the bench, one under the tree, both facing a boy who refused silence on principle.
+Naruto sat anyway, loud about the sitting, knees wide, tray between them in salted truce. Haruka found the bench along the long-house wall by trailing her knuckles on wood, then sat where the sun still reached. A mother and a daughter in one stretch of morning: one on the bench, one under the tree, both facing a boy who refused silence on principle.
 
 "Akane says you win at listening," Naruto told Hotaru. "I win at talking. Together we are a complete disaster. Eat."
 
@@ -154,7 +154,7 @@ He wrung the rag out on the step, apologized to nobody in particular, and checke
 
 Near dusk he brought a second smaller tray back to the alder without the theatrical clatter. Hotaru was there again. Haruka had moved from the bench to sit at the other end of the same low board Naruto dragged over, close enough that their sleeves could have touched and stayed apart.
 
-Two half-blind women on one bench-board, saying almost nothing.
+Mother and daughter on one bench-board, saying almost nothing.
 
 He set grilled fish between them and kept his own portion in his lap so nobody had to negotiate serving. The alder leaves clicked in a thin wind. Somewhere a White called the evening post change and got an answer from the sealed well.
 

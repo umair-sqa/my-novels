@@ -72,7 +72,7 @@ They sat.
 
 Wind. A fly. The distant knock of poles. Haruka's breath went slow through her nose. Hotaru matched it without meaning to.
 
-Minutes passed that asked for no words. In November of year three they had shared a bench like this, two half-blind women and Naruto's noise somewhere else, and almost nothing said. Eight years had grayed Haruka further and lengthened Hotaru's reach. The quiet had kept its shape.
+Minutes passed that asked for no words. In November of year three they had shared a bench like this, a blind woman and a girl who kept her eyes shut, with Naruto's noise somewhere else and almost nothing said. Eight years had grayed Haruka further and lengthened Hotaru's reach. The quiet had kept its shape.
 
 Haruka's sleeve brushed Hotaru's sleeve. Knuckles close. Ready hands, door-waiting angle, the mirror Akane carried without knowing.
 

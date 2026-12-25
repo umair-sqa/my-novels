@@ -86,7 +86,7 @@ Kenzō had heard it from Naruto on the road. He had heard it from Okabe at the w
 
 Sasuke did not tell it well. He told it as he did everything, short and flat, no wasted words, as if every sentence cost him something. But he told all of it.
 
-Eight years ago he had used his eye to open a road to the moon. He had gone up alone. He had walked across it. There were ruins up there, halls with no roofs, roots as thick as houses. And under the roots, deep, a room that someone had sealed with a seal he could not read.
+Eight years ago he had followed a thread of light to the moon. He had gone up alone. He had walked across it. There was a seal up there, cut into the white ground, as wide as a country. At the center of it there was a hollow, and under the hollow, deep down, a room.
 
 He had looked into the room.
 
@@ -108,7 +108,7 @@ He told them the rest.
 
 The will she had left behind. Black Zetsu, who had passed for Madara's will through the last war, then slid away into the ground when the war ended, and had not been seen since. The Count, who had been buying children with old blood in their veins, children from the old bone clan, Kaguya's own line. The wells.
 
-The new moon in February. The boy in the woodshed with bone in his arms. Haruka, who had sat for eleven years down the Count's deepest shaft and learned to hear something nobody else could hear, and who had walked into the black water on the thirtieth of March with a ring of seal-steel in her stomach.
+The new moon in January. The boy in the woodshed with bone in his arms. Haruka, who had sat for eleven years down the Count's deepest shaft and learned to hear something nobody else could hear, and who had walked into the black water on the thirtieth of March with a ring of seal-steel in her stomach.
 
 The lock. The body. The key.
 

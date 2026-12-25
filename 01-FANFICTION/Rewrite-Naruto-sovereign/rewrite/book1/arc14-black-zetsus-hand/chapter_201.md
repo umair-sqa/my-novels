@@ -54,7 +54,7 @@ Natsu caught Kirie's eye over the children's heads and lifted his chin a little.
 
 At the turn of the hour she gave them names to copy. This was the part the older ones liked best. Each child copied their own name, and then a name from the board: a guard, a cook, a smith.
 
-Kirie wrote the board names on her own teaching slate first, so they could see the strokes close. The slate was an old one, black stone in a wooden frame, smooth from twelve years of her chalk and her cloth. She had carried it out of the Well on her back. It had been the Matron's before it was hers.
+Kirie wrote the board names on her own teaching slate first, so they could see the strokes close. The slate was an old one, black stone in a wooden frame, smooth from years of her chalk and her cloth. She had carried it out of the Well on her back. It had been the Matron's before it was hers.
 
 She wrote *Masu*. She wrote *Hisame*. She wrote *Nanami*.
 
@@ -116,7 +116,7 @@ The water stopped.
 
 Kirie breathed out.
 
-The Matron of the Stairs had taught her the house forms on this same stone, by lamplight, on the fourth terrace of the Well, when Kirie was nine and her hand was still new to its burn.
+The Matron of the Stairs had taught her the house forms on this same stone, by lamplight, on the fourth terrace of the Well, when Kirie was small and her palm was still new to its ring.
 
 The Matron had a voice like dry paper and never raised it. She would write a line, wipe it, and make Kirie write it from memory, and wipe that, and do it again until the lamp went out.
 

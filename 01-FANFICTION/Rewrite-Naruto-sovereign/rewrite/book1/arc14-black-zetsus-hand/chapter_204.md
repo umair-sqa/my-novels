@@ -31,7 +31,7 @@ The rain was loud on her shawl and loud on the mud. Under it the yard was full o
 
 And in front of her, the note.
 
-She had not heard it with her ears in eleven years. She heard it now. Low, steady, in the teeth and the back of the skull. The same note the shaft's black water had given whenever the moonlight touched it. Here, in rain and dark and with no moon anywhere, it was singing for her.
+She had not heard it with her ears in nearly nine years. She heard it now. Low, steady, in the teeth and the back of the skull. The same note the shaft's black water had given whenever the moonlight touched it. Here, in rain and dark and with no moon anywhere, it was singing for her.
 
 It knew her.
 

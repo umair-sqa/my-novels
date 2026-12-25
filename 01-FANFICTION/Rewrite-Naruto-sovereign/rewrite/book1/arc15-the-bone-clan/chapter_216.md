@@ -154,7 +154,7 @@ And at the end of it, small as a spark at the bottom of a deep pit, there was so
 
 Sasuke stopped breathing.
 
-It was a person. He knew it before he could have said how. He had felt that warmth across the long-house table for eleven years. He had felt it in the drill yard and on the porch and on the steps in the rain on the thirtieth of March, the night she went down.
+It was a person. He knew it before he could have said how. He had felt that warmth across the long-house table for nine years. He had felt it in the drill yard and on the porch and on the steps in the rain on the thirtieth of March, the night she went down.
 
 It sat at the end of the line, very still, very straight, and beside it, so close they were almost one shape, was a second thing, cold and black and sealed.
 

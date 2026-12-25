@@ -70,7 +70,7 @@ Homura's mouth thinned. "And if it worsens?"
 
 Out of the gate in the rain, Naruto ran home.
 
-He had never liked horses and horses had never liked him, so he took the north road on foot at a pace that had the gate guards shading their eyes to follow him, and was across the border stones before the mud on his sandals had time to dry. The ditches by the road were full and talking. Somewhere a frog had started early.
+He had never liked horses and horses had never liked him, so he took the west road on foot at a pace that had the gate guards shading their eyes to follow him, and was across the border stones before the mud on his sandals had time to dry. The ditches by the road were full and talking. Somewhere a frog had started early.
 
 By early afternoon he came over the last rise and saw the land laid out below him: the long-house smoking, the drying sheds, the forge with its door open and its glow showing, the school on the hill with its windows shuttered since Kirie's slate.
 
@@ -200,7 +200,7 @@ Akane's arms came unfolded. She turned toward the forge and walked off without l
 
 ---
 
-That evening they ate in the bench-house with Okabe, because the long-house kitchen was full of Reds coming off the line and Sasuke wanted the register where he could reach it.
+That evening they ate in the bench-house with Okabe, because the long-house kitchen was full of Reds coming off the line and Sasuke wanted the register where he could reach it. Sae, who had cooked for the bench since its first winter, set the pot down, told Natsu he was too thin, and went home to her two girls.
 
 Okabe had laid the chalk copy of Kirie's slate at the center of the table, pinned flat by a glass weight. Nobody ate near it.
 

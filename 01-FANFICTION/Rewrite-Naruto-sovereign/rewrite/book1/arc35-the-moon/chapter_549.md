@@ -34,7 +34,7 @@ At five, before the Mirror came, they had eaten together in the street, as they 
 
 Hotaru, back from the crater floor, with her ruined eyes closed and her face turned up toward the bowl's silver lamps.
 
-Kaito and Daichi and Yuzu had walked over from the west galleries. Natsu had left a clerk reading for him and come with ink on his wrists. And Suzu had come down from the rim on the eighth with a folded coat over her arm, to tell the twins, and she had not gone back up yet.
+Kaito and Daichi and Yuzu had walked over from the west galleries. Natsu had left a clerk reading for him and come with ink on his wrists. And Suzu had come down from the rim on the eighth with a folded coat over her arm, to tell them, and she had not gone back up yet.
 
 They had come out of the same cellars eighteen years ago, numbered, small, half dead, and had been a family ever since, because nobody else had wanted to be theirs.
 

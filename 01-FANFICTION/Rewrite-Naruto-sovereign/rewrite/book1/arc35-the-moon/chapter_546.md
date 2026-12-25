@@ -158,9 +158,9 @@ Behind the door, Kozue had stopped singing. He could hear the children talking, 
 
 Suzu was holding his hand. His right hand, the one that still worked. She was holding it between her palms, which were very cold, and he thought, distantly, that it was strange that cold hands should feel so much like warm ones.
 
-He studied her face. He let himself take it in, slowly. The shape of the eyes, which were his. The line of the jaw, which was Tsurara's. He had missed eighteen years of it. He had tried not to waste a morning since.
+He studied her face. He let himself take it in, slowly. The shape of the eyes, which were his. The line of the jaw, which was Tsurara's. He had missed nineteen years of it. He had tried not to waste a morning since.
 
-"The little ones like you," he said. "Look after them. And tell the twins..." He had to stop for air. "Tell them I was in time."
+"The little ones like you," he said. "Look after them. And tell the others..." He had to stop for air. "Tell them I was in time."
 
 Suzu's mouth shook.
 
@@ -168,7 +168,7 @@ Suzu's mouth shook.
 
 He heard the word. He lay still under it for a moment, as a man does with something warm set down in his lap.
 
-"That's what the twins call me," he said.
+"That's what the others call me," he said.
 
 "Yes," said Suzu.
 

@@ -194,4 +194,4 @@ In the morning, a little after first light, Yuzu, Daichi's sister, came running 
 
 Kakashi was at the door before she reached it. Behind him, down the lane, the long-house doors opened and Masu came out with her hammer in her hand, and Kaito behind her, half dressed, his guards already on.
 
-"The back window," she said. "His bed," "He didn't sleep in it. His spear's still by the door. His bed's cold."
+"The back window," she said. "He went out the back window. His spear's still by the door. His bed's cold."

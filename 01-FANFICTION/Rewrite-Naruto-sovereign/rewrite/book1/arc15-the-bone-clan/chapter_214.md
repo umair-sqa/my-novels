@@ -22,7 +22,7 @@ He waited until the room had settled.
 
 Kirie wrote the name down. It looked strange on the page. She had copied out the account of the road and the lean-to and the voice in the monk's chest from Sasuke's own mouth two weeks ago, and she had written that name then too, and it had looked strange then.
 
-"The man you see is called Jigen," said Ishiki. "He is a monk from the southern coast. He has carried me for two winters, and he has never once complained. When I leave him, he will go home." "I am telling you so that none of you blames him for what I am about to say."
+"The man you see is called Jigen," said Ishiki. "He is a monk from the southern coast. He has carried me for two winters, and he has never once complained. When I leave him, he will go home. I am telling you so that none of you blames him for what I am about to say."
 
 "Noted," said Darui, without moving.
 
@@ -92,7 +92,7 @@ Naruto said it before Sasuke could. "The Count."
 
 Kirie's brush had stopped again.
 
-She was thinking of the Count's great ledgers, read page by page before they went to Iron. She had read every page of them. She had read the columns of names with the little hooked mark beside some of them and had thought the mark meant *sold*. She had thought it for two years. She had written a report saying so.
+She was thinking of the Count's great ledgers, read page by page before they went to Iron. She had read every page of them. She had read the columns of names with the little hooked mark beside some of them and had thought the mark meant *sold*. She had thought it for nine years. She had written a report saying so.
 
 "The mark," she said.
 

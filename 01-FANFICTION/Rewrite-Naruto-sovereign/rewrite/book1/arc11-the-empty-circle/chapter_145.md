@@ -200,4 +200,4 @@ The Matron folded her cold hands once and inclined her head, the way she might a
 
 Kanoe's voice cut the quiet before Mori could dismiss the benches.
 
-"Five houses," she said. "You took one. The other four have wells too."
+"Five houses," she said. "You took the one on the ice. These have wells too."

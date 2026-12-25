@@ -42,7 +42,7 @@ Daichi. His left arm was a mass of bone, spurs out along its whole length, white
 
 And on the ledge to Haruka's right, perfectly still, the will.
 
-Sasuke had seen it last thirteen years ago, on the ruined field after the war, a black stain slipping away into the earth. It had been small then. It was larger now. It stood up off the ledge as he came off the ladder, very thin, very black, with its one yellow eye turned on him.
+Sasuke had seen it last twelve years ago, on the ruined field after the war, a black stain slipping away into the earth. It had been small then. It was larger now. It stood up off the ledge as he came off the ladder, very thin, very black, with its one yellow eye turned on him.
 
 "Uchiha," it said. "You're late."
 

@@ -76,7 +76,7 @@ Kirie went to him. She walked round so that her face was in front of his, and sh
 
 "I had one too," she said to him. "In the palm. I know what she sounds like. She's very kind, isn't she?"
 
-Pell's lips moved. It was barely a breath.
+Matsu's lips moved. It was barely a breath.
 
 "She knows how many of us there are," he said.
 
