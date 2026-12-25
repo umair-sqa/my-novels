@@ -28,9 +28,9 @@ A Stone earth-user backed out of the ring with a boy in his arms. The boy's trou
 
 "Name?" said Natsu.
 
-"Bunta. Fourth company." The Stone man coughed grit. "Boy's Shinji."
+"Kazuma. Fourth company." The Stone man coughed grit. "Boy's Shinji."
 
-Natsu found *Bunta* on the asked-twice roster Fuki had brought down before sundown and ticked it. He found *Shinji* on Cedarfall's last slate. He printed *Shinji* under *Returned* in small upright letters.
+Natsu found *Kazuma* on the asked-twice roster Fuki had brought down before sundown and ticked it. He found *Shinji* on Cedarfall's last slate. He printed *Shinji* under *Returned* in small upright letters.
 
 The boy turned his face toward the lamps. His eyes were flat white from edge to edge. A faint hum came from behind his teeth.
 
@@ -58,9 +58,9 @@ He put a creased scrap beside Okabe's book. Fuyuko's writing slanted hard to the
 
 Sakura pressed two fingers to the neck of the man on Minato's second stretcher. She waited three breaths, then shook her head once.
 
-"Sugi," said a limping medic behind her. "Second company. Pulled two of the children clear before something gray broke his ribs."
+"Isao," said a limping medic behind her. "Second company. Pulled two of the children clear before something gray broke his ribs."
 
-Natsu printed *Sugi* under *Lost* on the rescue sheet and set a small *d* beside it in the margin.
+Natsu printed *Isao* under *Lost* on the rescue sheet and set a small *d* beside it in the margin.
 
 From the gallery Shizune leaned over the rail with an infirmary slate. "Ritsu's held past the second bell. The bark's stopped short of his breastbone."
 

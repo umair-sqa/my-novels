@@ -158,7 +158,7 @@ He tapped the stick against the cedar post, once. "The other eye learned to do t
 
 "I'm keeping both."
 
-"I know. So I'm telling you." He turned his head and met the boy's gaze. Thirty years old and he still thought of him as the boy.
+"I know. So I'm telling you." He turned his head and met the boy's gaze. Past thirty now, and Madara still thought of him as the boy.
 
 "An eye is a door. You've shut that one with something still in the room. The door will hold. Doors do. But a dam holds too, and every day a little seeps. You'll feel it in the mornings first."
 

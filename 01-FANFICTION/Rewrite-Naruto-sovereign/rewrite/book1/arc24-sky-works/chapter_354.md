@@ -4,7 +4,7 @@
 
 Kushina was making him eat.
 
-She stood at the stove with her back to him and her hair tied up in a red knot, and every time he put his chopsticks down she said "More," without turning round. She had eyes in the back of her head. In fifteen years he had never once caught her without them.
+She stood at the stove with her back to him and her white hair tied up in a hard knot, and every time he put his chopsticks down she said "More," without turning round. She had eyes in the back of her head. In fifteen years he had never once caught her without them.
 
 "I'm not hungry."
 
@@ -138,7 +138,7 @@ He put his head out of the stone.
 
 He would try to tell Kushina about it that night, and fail, and try again over the years and never quite manage.
 
-The sky was black. It was black at noon, with the sun burning in it, small and white and terrible, and stars crowded all round the sun.
+The sky was black. It was black in the middle of the morning, with the sun burning in it, small and white and terrible, and stars crowded all round the sun.
 
 There was no air to hold them back. They didn't twinkle. They stood in the black, hard and fixed.
 

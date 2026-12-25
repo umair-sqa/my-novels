@@ -104,7 +104,7 @@ Akane's corps had grown to eleven hundred over the winter. The hundred here stoo
 
 "You said that last autumn."
 
-"And I was right then too." Kakashi's eye curved. "Go on. They're waiting for you."
+"And I was right then too." Kakashi's eyes curved. "Go on. They're waiting for you."
 
 ---
 

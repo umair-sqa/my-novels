@@ -44,7 +44,7 @@ Kakashi shifted on the wet tiles. "I said no."
 
 "Then we're done."
 
-Gai tipped his head. "In thirty-five years, have you ever known me to end a conversation because somebody told me to?"
+Gai tipped his head. "In forty years, have you ever known me to end a conversation because somebody told me to?"
 
 "No."
 
@@ -236,7 +236,7 @@ Kakashi got up.
 
 He walked three tiles down toward the eaves and stopped over the courtyard. The long-house windows were dark. A lantern burned by the stable, and the night watchman went across the yard with his cloak pulled round him.
 
-Somewhere in the medical hall Sakura would be checking the Enjin runner's ribs again. Naruto would be in the corridor, pretending he hadn't been sent home. Sasuke would be in the Gate Hall with his bandaged eye, standing in front of the ninth bay as he did most nights now, as if he could keep the dark one shut by watching it.
+Somewhere in the medical hall Sakura would be checking the Mist woman's ribs again. Naruto would be in the corridor, pretending he hadn't been sent home. Sasuke would be in the Gate Hall with his bandaged eye, standing in front of the ninth bay as he did most nights now, as if he could keep the dark one shut by watching it.
 
 Kakashi turned round.
 
@@ -300,7 +300,7 @@ Gai's eyes went sharp at that one.
 
 "No," said Gai quietly. "It never is."
 
-Kakashi looked away. He had known how this would end before he climbed the ladder. Gai would listen. Gai would smile. Then Gai would do what he had decided was right. Kakashi had known him for thirty-five years, and he had never once seen it go any other way.
+Kakashi looked away. He had known how this would end before he climbed the ladder. Gai would listen. Gai would smile. Then Gai would do what he had decided was right. Kakashi had known him for more than forty years, and he had never once seen it go any other way.
 
 ---
 

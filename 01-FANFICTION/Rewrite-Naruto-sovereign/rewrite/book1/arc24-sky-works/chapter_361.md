@@ -12,7 +12,7 @@ Okabe sat over it in his coat with the lamp still lit, though it was light enoug
 
 Natsu put the tea down by his elbow and waited.
 
-"I was the witness," said Okabe, without looking up. "For the link. Three weeks ago. I wrote that Masu's anchors held." The tip of the brush trembled very slightly, just above the paper. "I didn't write that Seven's were poured in a hurry. Nobody asked me to. It was true, and I didn't write it."
+"I was the witness," said Okabe, without looking up. "For the link. Five weeks ago. I wrote that Masu's anchors held." The tip of the brush trembled very slightly, just above the paper. "I didn't write that Seven's were poured in a hurry. Nobody asked me to. It was true, and I didn't write it."
 
 "It wasn't the anchor," said Natsu. "It was a stone from the dark. Madara said so."
 

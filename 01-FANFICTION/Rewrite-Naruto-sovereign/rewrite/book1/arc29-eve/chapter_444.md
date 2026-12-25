@@ -38,7 +38,7 @@ He went in after the cart. The granary was cool and smelled of dust and husk. Sa
 
 He put his palm on a sack and felt the grain shift under the cloth, dry and heavy.
 
-The land had been his since he was sixteen, in the sense that the treaty named him heir and the knights answered to him. In every other sense it belonged to the people who had cut these fields out of empty hillside eighteen years ago, and to their children, and to the barley. He had never seen it otherwise.
+The land had been his since its first year, in the sense that six hundred people had voted him heir and the knights answered to him. In every other sense it belonged to the people who had cut these fields out of empty hillside eighteen years ago, and to their children, and to the barley. He had never seen it otherwise.
 
 "Seal the doors," he said. "Two knights on each granary from tonight. Nobody draws grain without a chit from Natsu."
 

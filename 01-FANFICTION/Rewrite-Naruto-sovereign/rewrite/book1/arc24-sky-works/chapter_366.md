@@ -12,7 +12,7 @@ Darui sat by the window with his ruined arm in a sling and a cup of barley tea i
 
 Toki grinned and perched on the corner of the desk, which Darui hated, and took the room's count in a whisper. Window, door, desk, two chairs, one sword on the wall, nine clay birds. Cloud's house on the east road was small. It had been a grain store once. It still smelled faintly of barley when the stove was hot.
 
-"Cloud has a seat up there," said Toki. "Leaf has one. Stone has one. We've had a man in ours every two weeks since September and every one of them came back begging for kitchen duty."
+"Cloud has a seat up there," said Toki. "Leaf has one. Stone has one. We've had a man in ours every two weeks since the door opened, and both of them came back begging for kitchen duty."
 
 "So?"
 
@@ -80,9 +80,9 @@ Then his palm began to warm.
 
 ---
 
-He had been hiding it since April.
+He had been hiding it since April of the year before.
 
-Since Thunderhead. Since the Eel's light had gone into the mark, and the mark had answered it, and Sasuke had stared at his closed fist on the wet stone.
+It had been worse since Thunderhead. Since the Eel's light had gone into the mark, and the mark had answered it, and Sasuke had stared at his closed fist on the wet stone.
 
 Sasuke hadn't said anything. Neither had Toki. But since then he had kept the hand in his pocket, or in a glove, or round a cup, or behind his back, and he had got very good at it.
 

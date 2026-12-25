@@ -132,7 +132,7 @@ Shikamaru had stopped dead at the top of the stair.
 
 "Warm how?"
 
-"Warm as it goes when somebody's standing on it." Minato flexed the fingers. "Or close to it. I set three of them inside the moon in November. I've felt nothing from any of them since. Five months." His eyes came up. "It started a minute ago. It's still warm."
+"Warm as it goes when somebody's standing on it." Minato flexed the fingers. "Or close to it. I set that one in November. The base crews keep to the galleries. Nobody's stood in that square since before the new year." His eyes came up. "It started a minute ago. It's still warm."
 
 "Then don't go," said Shikamaru.
 

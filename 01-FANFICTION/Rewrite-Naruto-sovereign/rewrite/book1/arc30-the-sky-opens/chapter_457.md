@@ -108,7 +108,7 @@ Fumi made a small hitching sound in her throat. Tetsuya, on her other side, bump
 
 They pushed for an hour.
 
-It was the longest hour Masu had ever spent. Her hands went numb on the steel. Her arms shook. Sweat floated off her face and drifted away in little bright beads, and she did not have a free hand to wipe her eyes. Beside her, Sora began to shake. Tetsuya's lips went gray.
+Masu measured it in breaths, because there was no other clock. Her hands went numb on the steel. Her arms shook. Sweat floated off her face and drifted away in little bright beads, and she did not have a free hand to wipe her eyes. Beside her, Sora began to shake. Tetsuya's lips went gray.
 
 Through the open hatch behind her she could see into the round room, where Eighteen's tree grew.
 

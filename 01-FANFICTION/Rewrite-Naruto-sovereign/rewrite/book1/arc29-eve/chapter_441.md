@@ -94,7 +94,7 @@ He used to say that a village that forgets a name has started to forget itself, 
 
 He died in the spring.
 
-The household found him at breakfast time. He had gone to bed in his own room the night before, complained about his back, asked for a second blanket and fallen asleep. In the morning his breathing had stopped. The doctor said his heart had simply finished, the way old hearts do. He was very old. There was no fight in it and no last word.
+The household found him at breakfast time. He had sat down in his chair by the window the night before, complained about his back, asked for a second blanket and fallen asleep. In the morning his breathing had stopped. The doctor said his heart had simply finished, the way old hearts do. He was very old. There was no fight in it and no last word.
 
 She had been at the land that week, at a meeting about gate fees. She came back to his sandals by the door and his cane leaning against the wall and a cup on the table that nobody had moved.
 

@@ -14,7 +14,7 @@ In the first month he'd fallen asleep twice. In the fourth he'd held it for an h
 
 "Again," said Kakashi, from the bench.
 
-Shun breathed out. Kakashi couldn't see chakra. He never had, without the eye he'd given back. But he could see Shun's shoulders, and his jaw, and the small muscle at his temple that jumped when he gathered, and he watched those.
+Shun breathed out. Kakashi couldn't see chakra. He never had, without the eye Madara took. But he could see Shun's shoulders, and his jaw, and the small muscle at his temple that jumped when he gathered, and he watched those.
 
 The temple jumped. Held.
 

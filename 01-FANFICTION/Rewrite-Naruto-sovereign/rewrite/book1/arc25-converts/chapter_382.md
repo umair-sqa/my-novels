@@ -68,7 +68,7 @@ He sat down. "The facts are not in dispute," he said to the hall. "They have eac
 
 Kurotsuchi stood up on the right side without being called.
 
-"Then we're done," she said. "Stone lost no one. Mist lost two swordsmen and thirty oarsmen who'll be sick till summer. Leaf lost two sensors. Those people drink from anything that has chakra in it, and in three weeks the horns on their heads have doubled." She swept a hand across the front rows. "Wall them or end it. I said so in February. I'll say it again."
+"Then we're done," she said. "Stone lost no one. Mist has two swordsmen and thirty-one oarsmen who'll be sick till summer. Leaf buried two sensors. Those people drink from anything that has chakra in it, and in three weeks the horns on their heads have doubled." She swept a hand across the front rows. "Wall them or end it. I said so in February. I'll say it again."
 
 "You threw the rock," said Mitsu.
 
@@ -186,7 +186,7 @@ Kurotsuchi started to rise.
 
 Nobody in the front rows lifted a head.
 
-"The far side of the moon has a post," he said. "Fuyuko and Gantetsu have held it two years. Nobody lives there. The rock has no chakra in it. They'll go there, all of them, under the watch of guards who wear their forms."
+"The far side of the moon has a post," he said. "Fuyuko and Gantetsu have held it since the autumn. Nobody else lives there. The rock has no chakra in it. They'll go there, all of them, under the watch of guards who wear their forms."
 
 He kept his hands flat. "They'll quarry and haul and build what the post needs. They write home once a month, through Kirie. Every spring this bench sits again and hears them."
 

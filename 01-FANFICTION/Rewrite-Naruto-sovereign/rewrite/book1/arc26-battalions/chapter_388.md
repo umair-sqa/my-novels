@@ -98,7 +98,7 @@ Gonpei turned his hat round once in his hands.
 
 "We can't," said Kenzō.
 
-He said it before he had decided to, and the headman lifted his head and held his gaze. Kenzō made himself meet them.
+He said it before he had decided to, and the headman lifted his head and looked at him. Kenzō made himself look back.
 
 "Shikamaru has the figures," he said. "Every month it takes twice the people. By winter we'll need four times the ground we're sitting on tonight. By next summer, sixteen. The land's white roots can take maybe three rings a night before the trees start dropping their leaves. That's already happening. This plain is the biggest sage ground we've got."
 

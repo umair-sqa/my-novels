@@ -132,7 +132,7 @@ Seiji considered the question, a loop in each fist.
 
 He chalked another cross on the wall and moved on.
 
-He went back up to the window instead.
+Kanta gave up on sleep and went back up to the window.
 
 Yoshie had dozed off at her post with one arm through the rope loop, her chin on her chest. Kanta left her sleeping. He hung beside her and looked out.
 

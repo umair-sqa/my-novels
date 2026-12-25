@@ -98,7 +98,7 @@ Kazue's hand stayed where it was. Her face did nothing at all. Then she straight
 
 Ishiki came at sunrise.
 
-Sakura had sent for him at midnight, after the blade. It had taken till now because he would not be carried and the stair from the lower town was long. He came in on Toma's stick with the old boatman a step behind him, and the light from the high window fell across the floor in front of them.
+Sakura had sent for him at midnight, after the blade. It had taken till now because he would not be carried and the stair from the lower town was long. He came in on Toma's stick with the big boatman a step behind him, and the light from the high window fell across the floor in front of them.
 
 He went to the foot of the table and studied Ritsu's legs.
 

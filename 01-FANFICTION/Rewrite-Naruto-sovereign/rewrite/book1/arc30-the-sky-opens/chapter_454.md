@@ -180,4 +180,4 @@ It came to the row of cellars. It walked the length of the row, past one, past t
 
 Its head lowered toward the door. The old heavy door, the first one built, standing closed now on its great hinges.
 
-Then, very slowly, the Old Bull folded its legs and lay down across the door of cellar eight, as it had every night for six years, and put its head on its hooves, and shut its eyes.
+Then, very slowly, the Old Bull folded its legs and lay down across the door of cellar eight, as it had every night for four years, and put its head on its hooves, and shut its eyes.

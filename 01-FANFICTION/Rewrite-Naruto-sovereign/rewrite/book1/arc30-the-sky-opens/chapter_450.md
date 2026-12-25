@@ -168,7 +168,7 @@ He stepped through.
 
 It was raining at Greenreach.
 
-It was always raining at Greenreach. Soft green rain, warm as bathwater, falling out of a low green-lit sky onto the silver trees. The ring stone stood in a clearing at the edge of a long valley, with fields running away from it on both sides and the forest climbing the hills beyond.
+It rained every day at Greenreach. Soft green rain, warm as bathwater, falling out of a low green-lit sky onto the silver trees. The ring stone stood in a clearing at the edge of a long valley, with fields running away from it on both sides and the forest climbing the hills beyond.
 
 The fields were empty.
 

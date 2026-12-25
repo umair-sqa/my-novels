@@ -142,9 +142,9 @@ Shikamaru read it. The muscles along his jaw tightened, then let go.
 
 "Nothing yet." Shikamaru turned to the painted world and laid a finger on the curve of the shield ring, over the east. "Hotaru's big column. The one that was going for the ring. It's still coming down. Slowly. Minato's on Station Nine with Masu. Lee and Tenten went up this morning." He took his finger away. "Hotaru says tomorrow. Maybe the day after."
 
-"Is she seeing again?"
+"Can she see again?"
 
-"With one eye. Under a cloth, like Kanta. She won't look at the Lantern's column at all now, she says. She watches the others and lets Ren tell her about that one."
+"No. Sakura says those eyes won't heal a second time." Shikamaru's voice was careful. "She says she doesn't need them for this. She sits up there with a cloth on and feels the columns moving, farther out than she ever saw. Ren checks her against the glass. She hasn't been wrong yet."
 
 Natsu nodded. He picked up his sheet. At the door he stopped.
 
@@ -170,7 +170,7 @@ The ninth name stopped him.
 
 He knew it.
 
-He had no need to look it up. He knew the hand that had written it, five days ago, at this table. A husband and wife, both Whites, standing side by side in the lamplight at nine in the evening, holding hands. They had written each other's names in the third column. Then their son's.
+He had no need to look it up. He knew the hand that had written it, four days ago, at this table. A husband and wife, both Whites, standing side by side in the lamplight at nine in the evening, holding hands. They had written each other's names in the third column. Then their son's.
 
 He leafed back to the front anyway, to the living. He found the line. It was on page seven, halfway down, in a square firm hand.
 

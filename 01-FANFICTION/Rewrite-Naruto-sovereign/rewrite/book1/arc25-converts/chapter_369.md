@@ -68,7 +68,7 @@ That was where it hit. Seven only took the echo. It landed here every time, alon
 
 "I need you to hold still," he said to Toki.
 
-"I've been holding still for nine months."
+"I've been holding still for twenty months."
 
 "Hold still for one more breath."
 

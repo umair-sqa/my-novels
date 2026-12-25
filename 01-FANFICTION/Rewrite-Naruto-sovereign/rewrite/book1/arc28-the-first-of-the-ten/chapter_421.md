@@ -144,7 +144,7 @@ Sakura folded her arms. Her voice was very even. "I treated what Naruto left. Yo
 
 "I don't," said Gai simply.
 
-He turned in his chair and grinned up at Lee, and Lee, who had been holding himself like a drawn bow, almost smiled back before he caught himself. Gai reached up without looking and patted the boy's arm twice, as he had patted it after a thousand training sessions in the rain, and turned back to the table.
+He turned in his chair and grinned up at Lee, and Lee, who had been holding himself like a drawn bow, almost smiled back before he caught himself. Gai reached up without looking and patted Lee's arm twice, as he had patted it after a thousand training sessions in the rain, and turned back to the table.
 
 The room heard it. Shikamaru saw it travel from chair to chair.
 
@@ -196,7 +196,7 @@ Shikamaru opened his mouth to say *we'll find one*, and didn't. He looked at the
 
 "We're still looking," he said.
 
-In eleven years at this table he had never once said that. He saw Mifune hear it.
+In eighteen years at this table he had never once said that. He saw Mifune hear it.
 
 ---
 

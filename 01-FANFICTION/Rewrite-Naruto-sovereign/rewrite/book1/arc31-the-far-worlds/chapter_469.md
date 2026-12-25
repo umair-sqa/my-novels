@@ -88,9 +88,9 @@ People sat on their doorsteps with their hands between their knees. Nobody was w
 
 An old miner was sitting on an upturned bucket outside the last barracks, smoking a short clay pipe. He had a crushed left hand, the two middle fingers gone, and his face was a map of fine red dust in every crease. He started to rise as she came near. She waved him down.
 
-"Gorō," he said, before she could ask. "Deep gang. Twenty years in Stone's pits before this one."
+"Gonpachi," he said, before she could ask. "Deep gang. Twenty years in Stone's pits before this one."
 
-"How deep do your galleries go here, Gorō?"
+"How deep do your galleries go here, Gonpachi?"
 
 He pulled the pipe from his teeth and pointed the stem at the ground between his boots.
 
@@ -100,7 +100,7 @@ Kurotsuchi was quiet for a moment.
 
 "How far east?"
 
-"Half a mile, the long gallery. We stopped there in the autumn because the rock went soft." Gorō put the pipe back between his teeth and drew on it. "Soft rock's easy digging. For them as can dig."
+"Half a mile, the long gallery. We stopped there in the autumn because the rock went soft." Gonpachi put the pipe back between his teeth and drew on it. "Soft rock's easy digging. For them as can dig."
 
 "Can you seal the galleries?"
 
@@ -108,7 +108,7 @@ Kurotsuchi was quiet for a moment.
 
 "If they come up through the galleries, there's no anybody when the ring comes back."
 
-Gorō studied her face for a long breath. Then he knocked his pipe out against the bucket and stood.
+Gonpachi studied her face for a long breath. Then he knocked his pipe out against the bucket and stood.
 
 "I'll get the deep gang," he said.
 
@@ -162,11 +162,11 @@ Kurotsuchi stood up slowly and pulled her glove back on, finger by finger.
 
 "They've stopped digging toward the surface," she said. "They're digging down."
 
-Kurogane's hand tightened on his spear. Tetsuji said nothing at all, but the blood had drained from his square face, and his eyes went to the black mouth of the main shaft below the tower, where lamps were moving. Gorō's deep gang was already going down, one lamp after another, into the dark.
+Kurogane's hand tightened on his spear. Tetsuji said nothing at all, but the blood had drained from his square face, and his eyes went to the black mouth of the main shaft below the tower, where lamps were moving. Gonpachi's deep gang was already going down, one lamp after another, into the dark.
 
 "How long to cave the long gallery?" Kurogane asked.
 
-"A day," Kurotsuchi said. "Gorō says a day."
+"A day," Kurotsuchi said. "Gonpachi says a day."
 
 "And how long for them to dig half a mile through soft rock?"
 

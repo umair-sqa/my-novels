@@ -6,7 +6,7 @@ Frost lay white on the packed earth of the yard, and Daichi's breath smoked as h
 
 "Out," Kaito said.
 
-Daichi's jaw set. The steel cup on the end of his left arm caught the light. He had been a Red with a spur at that wrist once, as long as a sword, and he had lost the hand and the spur in one night, and in nine years no bone had come out of that arm again.
+Daichi's jaw set. The steel cup on the end of his left arm caught the light. He had been a Red with a spur at that wrist once, as long as a sword, and he had lost the hand and the spur in one night, and in six years no bone had come out of that arm again.
 
 A spur slid from the point of the elbow, pale and curved, the length of a finger. It stopped there and shook.
 
@@ -104,7 +104,7 @@ Kaito sat with his sleeves over his hands and said nothing until the room went q
 
 Homura's eyebrows rose. "You haven't heard the plan."
 
-"I heard it. I lived it for eleven years." Kaito's voice stayed level. "A room with a lock. A man who decided where my body should be kept because of what it was worth. I've been out of that room for eighteen years. I'm not going back into one because the Council asks nicely."
+"I heard it. I lived it until I was nine." Kaito's voice stayed level. "A room with a lock. A man who decided where my body should be kept because of what it was worth. I've been out of that room for eighteen years. I'm not going back into one because the Council asks nicely."
 
 "This is for your protection."
 

@@ -256,7 +256,7 @@ The knot paused under Sasuke's fingers. Then he pulled it tight and went to slee
 
 The next morning the light lay pale and flat across the moon base. Madara sat at the narrow table with a clean sheet before him. Sleep had steadied his hands a little, though the left still shook if he held the brush too long.
 
-They had worked the order through twice. The plan grew shorter each time.
+They had worked the order through twice. The plan grew shorter each time. Ishiki had given them the day. Four days between the second weighing and the third, he said. It had always been four. That made it the twelfth.
 
 Gai meets the rod. He opens the eighth and throws Night Gai.
 

@@ -134,7 +134,7 @@ He met her at the landing on the seventh with a lantern, as he always did, and t
 
 "You're late," he said.
 
-"Thirty-two people now."
+"Forty-two people now."
 
 He held the lantern up to her face for a while, and then lowered it. He asked nothing else. He helped her out, and they walked up the bank together to the house with the plane shavings still drifting against the porch from his last job.
 

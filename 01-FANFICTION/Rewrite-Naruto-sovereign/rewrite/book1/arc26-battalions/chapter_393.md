@@ -20,7 +20,7 @@ Natsu read him the Cloud. Then the Sand, and the Mist, and the land's own, stand
 
 Natsu lowered the papers. Outside, on the Gate Hall roof, the pigeons were walking up and down the ridge tiles in the sun, and a cart was being unloaded in the yard below with a lot of shouting about a cracked wheel.
 
-Natsu blinked. "Of me?"
+Natsu blinked. "She's afraid of me?"
 
 "You've got Sasuke's eyes." Okabe smiled at the ceiling. "Everyone sits up straighter when you come in. You never noticed."
 
@@ -152,7 +152,7 @@ Then he sat looking at the name a while, because it was the first letter he'd ev
 
 Kirie was waiting for him in the register room.
 
-She was sitting at the long table with the lamps lit, though it wasn't dark yet. In front of her, on the table, was the forms book.
+She was sitting at the long table with the lamps lit against the dusk. In front of her, on the table, was the forms book.
 
 He knew it. Everybody knew it. Okabe had bought it in Tanzaku Town three years ago and ruled its first page himself.
 

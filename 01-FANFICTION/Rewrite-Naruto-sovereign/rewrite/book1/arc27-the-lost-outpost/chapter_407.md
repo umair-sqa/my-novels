@@ -146,7 +146,7 @@ She came in low and fast and hit it at the left knee, and the lightning cracked,
 
 It hit her in the side.
 
-The sound was a sound he would hear for the rest of his life. She went off her feet and across the walkway and into the mill wall beside the door, and the boards cracked, and she slid down them into a sitting heap at the clerk's feet. The blue went out of her skin all at once.
+It made a short, flat sound. She went off her feet and across the walkway and into the mill wall beside the door, and the boards cracked, and she slid down them into a sitting heap at the clerk's feet. The blue went out of her skin all at once.
 
 Somehow Toki got up.
 

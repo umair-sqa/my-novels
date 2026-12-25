@@ -6,9 +6,9 @@
 
 Kurogane had fought in tunnels once before, forty years ago, in the old war, under a Stone fortress in the hills above the Land of Iron. He had been nineteen. He had come out of it with a broken collarbone and a dislike of low ceilings that had never left him.
 
-He was under the ground again now, four hundred feet down, at the end of Gorō's western gallery, with his spear held short and his helmet scraping the roof.
+He was under the ground again now, four hundred feet down, at the end of Gonpachi's western gallery, with his spear held short and his helmet scraping the roof.
 
-"Listen," said Gorō.
+"Listen," said Gonpachi.
 
 The old miner was crouched at the gallery face with his crushed hand flat on the rock and his head cocked. The lamp beside him threw his shadow huge across the low ceiling. Behind Kurogane, six of his spears waited in single file, breathing quietly, their armor creaking.
 
@@ -18,17 +18,17 @@ At first there was only the drip of water somewhere, and the tick of the cooling
 
 "How far?" Kurogane asked.
 
-"Forty feet." Gorō took his hand off the rock. "Maybe less. Coming straight on."
+"Forty feet." Gonpachi took his hand off the rock. "Maybe less. Coming straight on."
 
 ---
 
 They had caved the long eastern gallery on the twentieth.
 
-Gorō's deep gang had worked at it for a day and a night, setting the last of the camp's blasting powder in the roof timbers, and at dawn on the twentieth Kurotsuchi had stood at the top of the main shaft and given the word.
+Gonpachi's deep gang had worked at it for a day and a night, setting the last of the camp's blasting powder in the roof timbers, and at dawn on the twentieth Kurotsuchi had stood at the top of the main shaft and given the word.
 
 The whole camp had felt it go. A long deep cough, far under their feet, and then the ground had shivered once and gone still, and red dust had come puffing up out of the shaft mouth.
 
-Half a mile of the best ore on Ironfall, gone. Gorō had stood beside the shaft afterward with his pipe in his teeth, silent, until the dust settled.
+Half a mile of the best ore on Ironfall, gone. Gonpachi had stood beside the shaft afterward with his pipe in his teeth, silent, until the dust settled.
 
 Then the Shells had found the western gallery instead.
 
@@ -42,7 +42,7 @@ Since then Kurogane's spears had held it, in shifts, day and night.
 
 His spears went back along the gallery without a word. They were good men. Iron trained them young, and it trained them to move in a narrow space without bumping elbows. He had chosen the six best for the deep watch.
 
-Gorō went back with them. Kurogane stayed at the face.
+Gonpachi went back with them. Kurogane stayed at the face.
 
 He had learned in the last six days how the Shells came through. They did not burst out of the rock. They ground through it slowly, their blade-arms working like picks, and the rock in front of them thinned and thinned until it cracked.
 
@@ -74,9 +74,9 @@ It took eleven minutes. He counted them afterward.
 
 When it was over, the Shell was dead in its hole, wedged in the rock face to the shoulders, its gray head split down the middle.
 
-Behind it, in the tunnel it had dug, there was another one, also dead, killed by the first one's thrashing. And behind that one, Gorō said, holding his lamp up to the black hole and squinting, there was solid rock again.
+Behind it, in the tunnel it had dug, there was another one, also dead, killed by the first one's thrashing. And behind that one, Gonpachi said, holding his lamp up to the black hole and squinting, there was solid rock again.
 
-"Just two," Gorō said. "This time."
+"Just two," Gonpachi said. "This time."
 
 One of Kurogane's spears was sitting against the gallery wall with his hand pressed to his thigh and blood running between his fingers. A young man named Shige, from a fishing village on the Iron coast, who had never seen a mountain before he joined.
 
@@ -102,7 +102,7 @@ Kurotsuchi nodded. She was wearing her grandfather's gloves, as she always did n
 
 "The rock behind them?" she asked.
 
-"Solid, Gorō says."
+"Solid, Gonpachi says."
 
 "Then I'll close the hole."
 
@@ -162,7 +162,7 @@ Kurogane sat at the end of the Iron table with his helmet beside his bowl. Half 
 
 His spears ate in silence around him. Shige was there, his thigh bandaged, his leg stretched out stiff under the table, eating one-handed with his bowl held up to his chin.
 
-Across the hall, the miners' children who had been too old to go home were sitting together at one table, laughing at something. Gorō sat at the head of the deep gang's table, chewing the stem of a cold pipe.
+Across the hall, the miners' children who had been too old to go home were sitting together at one table, laughing at something. Gonpachi sat at the head of the deep gang's table, chewing the stem of a cold pipe.
 
 Kurotsuchi came in late and sat down next to Kurogane without a word. She ate quickly, as if she had somewhere to be.
 

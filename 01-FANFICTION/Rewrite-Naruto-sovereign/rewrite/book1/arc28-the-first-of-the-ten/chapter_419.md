@@ -146,7 +146,7 @@ Nobody crawled.
 
 Yellow flashed at his knee.
 
-Minato grabbed two bleeding Enjin floating by the broken ring and was gone before the pebbles settled. Two breaths, and he was back by the soil box, scooping up two Mist crewmen shivering in frost steam. Yellow. Gone.
+Minato grabbed two bleeding Enjin floating by the broken ring and was gone before the pebbles settled. Two breaths, and he was back by the soil box, scooping up two Mist crewmen shivering in frost steam. Yellow. Gone. He came back again, and took two more off the bunk ropes.
 
 From the link disc at Minato's belt, as he came and went, Naruto's voice shouted over the noise of hatches: *"Four's coming through Nine, all breathing! Keep them coming!"*
 

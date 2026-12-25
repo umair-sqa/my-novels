@@ -20,7 +20,7 @@ The line kept moving. A woman at the front had stopped to stare. Her husband too
 
 ---
 
-The cellars had been Hibiki's idea, six years ago.
+The cellars had been Hibiki's idea, four years ago.
 
 Greenreach had good soil and too much rain, and in the first two winters half the barley had rotted in the barns. So she had sat down with Tane and the settlement elders and a pile of drawings.
 
@@ -176,11 +176,11 @@ Cellar eight was still open.
 
 She ran to it.
 
-Two Purples were already there, both of them heaving on the door. It was the oldest door in the row, the first one built, and it was huge and heavy and swollen with six years of Greenreach rain. It had swung half shut and stuck there, its lower edge jammed against a lip of earth that should not have been there.
+Two Purples were already there, both of them heaving on the door. It was the oldest door in the row, the first one built, and it was huge and heavy and swollen with four years of Greenreach rain. It had swung half shut and stuck there, its lower edge jammed against a lip of earth that should not have been there.
 
 Hibiki knew why the earth was there.
 
-For six years, all but the season he spent in the ground, the Old Bull had come down out of the forest every night and lain across this door. Nobody knew why. It just did. Its great weight had pressed the ground flat and hard in front of cellar eight, and the door had always swung clean.
+For four years, since the week it was hung, the Old Bull had come down out of the forest every night and lain across this door. Nobody knew why. It just did. Its great weight had pressed the ground flat and hard in front of cellar eight, and the door had always swung clean.
 
 Last night the Old Bull had not come.
 

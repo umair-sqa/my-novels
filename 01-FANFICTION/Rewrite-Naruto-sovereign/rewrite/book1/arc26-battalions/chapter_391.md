@@ -108,7 +108,7 @@ Naruto turned his head toward Hinata, by the door. She held his eyes and gave th
 
 They did it at midnight, in the yard, with the ring empty and swept and the frost white on the stones.
 
-Twelve Kindlers stood round the edge in their gray shifts with sandals held in one hand and their feet bare on the ground, as every ring did. Sakura and two medics stood behind them with lamps. Kushina sat on the fence with her arms wrapped round her knees and a shawl over her red hair, watching.
+Twelve Kindlers stood round the edge in their gray shifts with sandals held in one hand and their feet bare on the ground, as every ring did. Sakura and two medics stood behind them with lamps. Kushina sat on the fence with her arms wrapped round her knees and a shawl over her white hair, watching.
 
 Naruto sat in the middle. Karin knelt facing him.
 

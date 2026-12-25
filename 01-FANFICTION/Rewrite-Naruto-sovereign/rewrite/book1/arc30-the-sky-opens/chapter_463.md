@@ -6,17 +6,17 @@
 
 The ninth arch was cold to the touch.
 
-Kurotsuchi stood in front of it at dawn, in the empty Gate Hall, with her palm flat against the black chain. Snow had blown in through the high doors in the night and lay in a thin line along the floor between the arches. The other twenty-five rings hummed quietly in their bays, each with its own faint color.
+Kurotsuchi stood in front of it at dawn, in the empty Gate Hall, with her palm flat against the black chain. Snow had blown in through the high doors in the night and lay in a thin line along the floor between the arches. Twenty-three rings hummed quietly in their bays, each with its own faint color. The seventh and the fourteenth had been dark for five days.
 
 The ninth was dark. Sasuke's three seals sat on its stone like burn marks, and the chain hung across it in heavy loops, each link as thick as her wrist.
 
 She came here most mornings. Nobody asked her why.
 
-The sensor on night duty came up the stair from the room below, an old Stone man named Kōji who had worked her grandfather's quarries before he was kindled. He stopped a few paces away and waited.
+The sensor on night duty came up the stair from the room below, an old Stone man named Tarō who had worked her grandfather's quarries before he was kindled. He stopped a few paces away and waited.
 
 "Anything?" Kurotsuchi asked.
 
-"From the ninth? Same as always." Kōji rubbed his hands together against the cold. "Warm, deep down. Very faint. Like a stove somebody banked for the night." He hesitated. "They're still there, Tsuchikage. All of them. The stone would know if they weren't."
+"From the ninth? Same as always." Tarō rubbed his hands together against the cold. "Warm, deep down. Very faint. Like a stove somebody banked for the night." He hesitated. "They're still there, Tsuchikage. All of them. The stone would know if they weren't."
 
 "How would it know?"
 
@@ -26,7 +26,7 @@ Kurotsuchi took her hand off the chain. The cold of it stayed in her palm.
 
 "There's a vote today," she said.
 
-"I heard." Kōji looked at the floor. "They're saying in the yards that Stone will vote to close. That it's the sensible thing. That the Tsuchikage is her grandfather's girl."
+"I heard." Tarō looked at the floor. "They're saying in the yards that Stone will vote to close. That it's the sensible thing. That the Tsuchikage is her grandfather's girl."
 
 "And what do you say?"
 

@@ -202,7 +202,7 @@ Across the tree, in the red dark, someone shifted in a bag.
 
 "You're awake," said Yoshie.
 
-It was the first thing she had ever said to him that wasn't about water or shifts. He had no idea how to answer it.
+In all those months she had never once started a conversation with him. He had no idea how to answer it.
 
 "Yes."
 

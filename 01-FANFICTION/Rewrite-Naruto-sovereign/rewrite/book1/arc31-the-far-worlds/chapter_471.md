@@ -28,7 +28,7 @@ Since then nobody ate in the mess hall. They ate in their barracks, in small gro
 
 Rice was what they talked about now. Eighteen days at half ration. Akemi kept the count on a slate hung at the storehouse door, and every morning people walked past it on their way to the stream and looked at it without stopping.
 
-The Shells had not come up again. They were in the galleries now, deep, where the ore was. Gorō's deep gang and Kurogane's spears held the main shaft. Kurotsuchi went down the ladder every night and fused another wall. The camp could hear the scraping from the barracks floors in the quiet hours, very faint, like mice in a wall.
+The Shells had not come up again. They were in the galleries now, deep, where the ore was. Gonpachi's deep gang and Kurogane's spears held the main shaft. Kurotsuchi went down the ladder every night and fused another wall. The camp could hear the scraping from the barracks floors in the quiet hours, very faint, like mice in a wall.
 
 It could not go on. Everybody knew it. Nobody said it.
 
@@ -156,7 +156,7 @@ He stood at the foot of the Hive Mountain with his arm out and the gray crust on
 
 He thought of Kurotsuchi at the east gate, pulling the glove off her hand. *Any promise. I'll keep it.*
 
-He thought of the nine in the mess hall. Of Akemi's slate. Of Gorō's face when the long gallery went.
+He thought of the nine in the mess hall. Of Akemi's slate. Of Gonpachi's face when the long gallery went.
 
 Then he did something he had never done before in his life. He reached up with his free hand and took off his dark glasses.
 

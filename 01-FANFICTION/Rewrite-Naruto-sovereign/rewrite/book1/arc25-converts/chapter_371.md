@@ -10,7 +10,7 @@ Upstairs she could hear Gonzō snoring, and Mitsu turning over, and in the back 
 
 She heard the latch lift. She kept her seat.
 
-The door had been open six days. She had left it open, and Gonzō had closed it every night, and every morning she had opened it again, and he had said nothing. That was Gonzō. He was forty-four years old and as big as an ox and he had never in his life said no to her out loud.
+The door had been open three days. She had left it open, and Gonzō had closed it every night, and every morning she had opened it again, and he had said nothing. That was Gonzō. He was forty-four years old and as big as an ox and he had never in his life said no to her out loud.
 
 The fisherman came in and shut the door behind him, softly, and took off his hat.
 

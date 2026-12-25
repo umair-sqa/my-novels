@@ -84,7 +84,7 @@ Every time it happened, the room changed shape. The table stayed the same length
 
 Hayashi's brush had stopped.
 
-"The second stone goes up on the first of June," Sasuke said. "The third on the first of July. I'm not asking this table. I'm telling it so it can put its people on them, if it wants. If it doesn't want, they go up anyway." His eyes went to Hayashi. They were perfectly calm. "And they go over Fire anyway. Tell His Lordship that."
+"The second stone goes up in June," Sasuke said. "The third goes up in July. I'm not asking this table. I'm telling it so it can put its people on them, if it wants. If it doesn't want, they go up anyway." His eyes went to Hayashi. They were perfectly calm. "And they go over Fire anyway. Tell His Lordship that."
 
 "Lord Uchiha," said Hayashi faintly, "the Council..."
 
@@ -146,7 +146,7 @@ Shikamaru opened his mouth. Then he shut it again.
 
 "Probably."
 
-"And the year after, the Raikage wants a twentieth, because Fire got one." Sasuke's dark right eye moved, very slightly, toward the sky over the hills, where the second stone would be going up in thirteen days. "It doesn't stop, Shikamaru. You know it doesn't. You'd have spent the next ten years paying people rent on the sky."
+"And the year after, the Raikage wants a twentieth, because Fire got one." Sasuke's dark right eye moved, very slightly, toward the sky over the hills, where the second stone would be going up next month. "It doesn't stop, Shikamaru. You know it doesn't. You'd have spent the next ten years paying people rent on the sky."
 
 Shikamaru pressed his knuckles into his closed eyes until colors came.
 
@@ -170,9 +170,9 @@ The last clause had been Naruto's. He had put down his pencil to say it. It was 
 
 At ten past six Shikamaru read the whole thing aloud, all four pages. Nobody stopped him.
 
-Then he picked up the pen to sign it, and found that his hand was shaking.
+Then he picked up the pen to sign it, and found that his hand was shaking. He put the pen down, and waited for a slow breath, and picked it up again.
 
-His hand was not quite steady on the brush. He had sat at this table for fifteen years and watched it argue and fail and argue again and, sometimes, slowly, do something good.
+He had sat at this table for fifteen years and watched it argue and fail and argue again and, sometimes, slowly, do something good.
 
 He had just watched it agree to put forty stones in the sky in a single afternoon, because a man at the window end had stood up and told it the plain truth about itself.
 

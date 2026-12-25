@@ -16,6 +16,8 @@ It was cold. It had been warm every morning for as long as she had known it.
 
 Suzu turned. Hisame was sitting on an upturned crate inside the shed with a mug of tea between her blue-tipped fingers. Her hair was tied back in a rough knot, and there were shadows under her eyes. She had not slept either. Neither of them had said so.
 
+Suzu was meant to be up at Madara's post, behind the moon. The eight had hung over it for a week and done nothing, and on the fifteenth Madara had sent her down to see whether Hisame was eating. She had meant to stay two nights.
+
 "Let them," Suzu said. "It gives them somewhere to stand."
 
 ---

@@ -154,7 +154,7 @@ Isshin came up beside them with the message slate from the land. He had been at 
 
 Minato read it. Shikamaru wrote in short lines when he was tired, and these lines were very short.
 
-*Hokage tower. Council sits tomorrow at noon. Homura has asked that we be ready to hear terms if they are offered. Sasuke walked out of the room. Naruto went after him. Keep the ring lit. Send me numbers by dusk.*
+*Gate Hall. Council sits tomorrow at noon. Homura has asked that we be ready to hear terms if they are offered. Sasuke walked out of the room. Naruto went after him. Keep the ring lit. Send me numbers by dusk.*
 
 Minato read it twice. He gave the slate back.
 

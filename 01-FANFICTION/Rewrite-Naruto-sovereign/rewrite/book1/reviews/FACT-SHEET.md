@@ -117,3 +117,22 @@ One short page of facts that later chapters keep forgetting. Check it before fix
 - **The first station stone** went up on 21 March, year fifteen.
 - **Lightning in Kakashi's skin** dates from the summer of clause nine.
 - **Obito's stone room** is behind Sasuke's right eye. The roads are the left.
+
+### Facts from chapters 354 to 475 (second pass)
+
+- **Kushina's** hair is white from year thirteen on.
+- **Stations:** One went up on 21 March, year fifteen, Two on 18 June, Three on 14 July. The ring closed on 31 December. The first two dead were Yuuto and Rokurō, 9 October.
+- **First walk on the moon:** 6 November, year fifteen (D-134).
+- **Toki** was marked in April, year fourteen. The thread was cut on 1 January, year sixteen.
+- **Toma** is a boatman, about 40 in year eighteen. He builds boats and does carpentry too.
+- **Kenzō** was a grown man in year one. He is well past fifty in year eighteen.
+- **Kaito** was about nine when he got out of the lab.
+- **The kept families:** 103 ate, and Ryōji died on 1 March, year sixteen. 15 were left in the bay. 87 reached the tree, Hatsu one of them.
+- **The Judge** has Ishiki's old chair (D-131).
+- **Kakashi and Gai** met when they were about six.
+- **Station Four's crew** was eleven: nine lived, two died.
+- **Six names for the third trial and Station Four:** Ryō, Gorōta, Hideo, Sumi, Takeru, Gai.
+- **Hotaru** has no sight from 9 December, year eighteen (D-132).
+- **Gate Hall arches dark:** the ninth from 21 August, the seventh and fourteenth from 11 December, all of them from 18 December, year eighteen.
+- **Greenreach, 9 and 10 December:** 50 dead, then 11 of the wounded. **Oasis:** 612. **Saltglass:** 18. **Ironfall:** 19 at the gate, then 41 in the siege. **Reed marsh:** 8.
+- **Names changed:** the Grass boy in 359 is Sōji. The deep gang's leader in 469 to 472 is Gonpachi. The Stone men in 412 and 416 are Kazuma and Isao. The night sensor in 463 is Tarō.

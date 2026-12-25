@@ -28,7 +28,7 @@ Naruto was breathing. That was the first thing. She got her hands under his shou
 
 Kakashi gave her one short nod across him. His hand stayed on Naruto's back. "Kurama's spent," he said. "He'll come round. He won't be fighting for an hour."
 
-Sasuke stood ten feet off on the lip, sword drawn and the blade dirty to the hilt. The man had run into the middle of a crowd, and there was no way to him that didn't go over somebody's back. Toki was beside him. Neither of them turned. Below them, from the crater floor, came a low sound, many voices together, a hum with no words in it.
+Sasuke stood ten feet off on the lip with his sword drawn and nothing on the blade. The man had run into the middle of a crowd, and there was no way to him that didn't go over somebody's back. Toki was beside him. Neither of them turned. Below them, from the crater floor, came a low sound, many voices together, a hum with no words in it.
 
 Hinata let go of Naruto, made the sign, and opened her eyes.
 
@@ -134,7 +134,7 @@ Hinata had seen her coming in pieces between jumps, a small old woman in a brown
 
 The fisherman looked down at her. The smile stayed.
 
-"You've had them a month," said Hatsu. "Most of them were mine before that. I fed them in winter and I taught some of them their letters." She put her left hand flat on the edge of the hollow, beside the knot. "Let them go. You can have me."
+"You've had them two months," said Hatsu. "Most of them were mine before that. I fed them in winter and I taught some of them their letters." She put her left hand flat on the edge of the hollow, beside the knot. "Let them go. You can have me."
 
 "You're one cup, Hatsu."
 

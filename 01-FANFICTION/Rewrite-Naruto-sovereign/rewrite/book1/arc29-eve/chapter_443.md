@@ -166,7 +166,7 @@ Toma's face had gone gray. "Then the other names. Are they the same?"
 
 He handed it over. Nine names written out in the land's letters, and beside each one his careful drawing of the mark.
 
-Kirie read the sheet through, line by line. She read it slowly, as she had once read the Count's ledgers, when any page might be snatched from her at any moment. She read it twice more with her eyes closed, saying each name silently, setting each mark beside it. Tree. Weight. Bitten ring. Mouth. Seed. Wave. Hammer. Glass. Lantern.
+Kirie read the sheet through, line by line. She read it slowly, as she had once read the Count's ledgers, when any page might be snatched from her at any moment. She read it twice more with her eyes closed, saying each name silently, setting each mark beside it. Tree. Lantern. Wave. Mouth. Bitten ring. Seed. Weight. Hammer. Glass.
 
 Then she opened the stove door.
 

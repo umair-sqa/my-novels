@@ -38,7 +38,7 @@ She had sat in a ring herself once. She had never needed lighting, with her bloo
 
 She touched her eyes without meaning to.
 
-In January, in the dark room, after four years of Kakashi's deep stage, the three tomoe in each eye had slid together one night and joined into a ring. A plain black ring. No shape in it. Kakashi had studied it a long time with his plain eyes and said, *That's as far as the method goes. The rest isn't mine to give.*
+In January, in the dark room, after nearly three years of Kakashi's deep stage, the three tomoe in each eye had slid together one night and joined into a ring. A plain black ring. No shape in it. Kakashi had studied it a long time with his plain eyes and said, *That's as far as the method goes. The rest isn't mine to give.*
 
 She had not told the nine. She had told Sasuke, who had been silent a while too, and then put his hand once on her head, the way he did with his daughter.
 

@@ -104,7 +104,7 @@ People came to the fence at night to watch, from the lane and the town, and from
 
 Naruto came every night. He sat on the house step with Hinata, and he never said anything, and he watched every link.
 
-On the sixth night the Stone captain came over from his corner. He was a square gray man who carried a slate everywhere, and he stood beside Sakura while she wrote, close enough to read.
+On the tenth night the Stone captain came over from his corner. He was a square gray man who carried a slate everywhere, and he stood beside Sakura while she wrote, close enough to read.
 
 "The Tsuchikage wants a number," he said. "How many links before it goes bad."
 

@@ -64,7 +64,7 @@ Emi's mouth flattened. She hoisted the maul and went.
 
 At the second bell the sun was clear of the ridge, and the recruits were sweating through their collars even with the wind cutting across the pit.
 
-Bunta, an earth-user with a new scar through one eyebrow, wiped dust off his face at the water call. He had been on the slope at Cedarfall.
+Kazuma, an earth-user with a new scar through one eyebrow, wiped dust off his face at the water call. He had been on the slope at Cedarfall.
 
 "Commander. Against Drinkers, how long do we hold the stone? Ten breaths? Twenty? My feet went soft before our captain got to ten."
 
@@ -128,7 +128,7 @@ Emi dragged the maul short in a spray of dust, panting white.
 
 "That'll do," said Kurotsuchi. She picked up her cloak left-handed and folded it over her right arm. "Tora swung flat twice. Emi went stiff. Timber walls till noon."
 
-Bunta was staring at the gravel where her boot had slipped. He opened his mouth, closed it, thumped his chest once, and marched the pairs north.
+Kazuma was staring at the gravel where her boot had slipped. He opened his mouth, closed it, thumped his chest once, and marched the pairs north.
 
 ---
 
@@ -220,7 +220,7 @@ She pulled her left glove off with her teeth and laid her bare gray hand in the 
 
 Beside it, in Natsu's smallest hand, the clerk's last count.
 
-Her fingertips hovered over the name. They were shaking in the draft from the vents. She thought of forty recruits on gray shale, and Kazue's wax against her ribs, and a dry level voice counting in the dark.
+Her fingertips hovered over the name. They were shaking in the draft from the vents. She thought of sixty recruits on gray shale, and Kazue's wax against her ribs, and a dry level voice counting in the dark.
 
 She set both hands down hard on the desk's corner.
 

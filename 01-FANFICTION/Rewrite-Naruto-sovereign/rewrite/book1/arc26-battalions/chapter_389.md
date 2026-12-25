@@ -64,7 +64,7 @@ Natsu stared at him.
 
 The old man was sitting up straighter today, with the blankets off his shoulders and color in his face, and his eyes were sharp. He had Natsu's paper from the night before on his knee.
 
-"This book," Okabe said, and laid his hand flat on the great register where it lay open on the table. "This book stops being the register. It becomes the land's register. Kōgetsu's people, lit in Kōgetsu's rings. That's what it was for when Hiroki wrote clause seven. It was never meant to hold the whole world."
+"This book," Okabe said, and laid his hand flat on the great register where it lay open on the table. "This book stops being the register. It becomes the land's register. Kōgetsu's people, lit in Kōgetsu's rings. That's what it was for when we wrote clause seven, for Hiroki. It was never meant to hold the whole world."
 
 He tapped the paper. "Every nation keeps its own book. Same columns. Same rules. They send us a copy on the last day of the month, and their totals, and we keep the totals. The sum." He coughed into his fist. "The sum is ours."
 
