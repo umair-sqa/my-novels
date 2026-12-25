@@ -318,6 +318,20 @@ Added by Claude from the reviews of chapters 1 to 598. The hourly review adds to
 **Rule going forward:** Paste into the chapter, run the check, then read the whole scene and count the quote marks.
 **Verification:** The check passes and every changed paragraph has matched quotes.
 
+#### 2026-12-25: Count heads and check the clock at every chapter break
+
+**Observed problem:** A prisoner walked with the group in one chapter, vanished for two, then came back. Rescued children were healed and never mentioned again. One chapter ended after dawn and the next, minutes later, waited for dawn.
+**Why it matters:** Readers feel that somebody was forgotten, even if they can't say who. It makes kind characters look careless.
+**Rule going forward:** Before starting a chapter, write three lines from the end of the last one: who is present, who was left behind and with whom, and the date and hour. Give each person left behind one line.
+**Verification:** For each journey, the list of people leaving, on the road and arriving matches, and the hour never runs backward.
+
+#### 2026-12-25: Show how a secret got out
+
+**Observed problem:** A woman swallowed a ring in secret, in the dark. Five chapters later everybody was talking about it, and nobody had told them.
+**Why it matters:** The secret loses its weight, and the reader thinks they missed a scene.
+**Rule going forward:** When only one person knows something, note who learns it next, when and how. Two lines of speech are enough.
+**Verification:** For each secret, name the scene where each later speaker learned it.
+
 ## Lesson Entry Template
 
 Copy this template when adding a new lesson:
