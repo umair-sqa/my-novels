@@ -58,6 +58,8 @@ Mifune unfolded a slip of paper and read off it in his slow dry voice.
 
 Shikamaru wrote three words on his slate. "Numbers first. Two hundred and eleven settlers in the roots. Thirteen of ours. Two hundred and twenty-four people."
 
+"And Iori went in first," said Kurotsuchi from her blankets. "Put him under Lost. The clerk heard him stop."
+
 The cicadas filled the gap.
 
 "Fire," Shikamaru said. "That valley swallowed thirty fire lines on the slope and grew thicker for it. Everything we push through that ring, it eats. And if it didn't, burning the ground would kill two hundred and twenty-four people we know are breathing."

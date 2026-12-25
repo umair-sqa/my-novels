@@ -2,7 +2,7 @@
 
 One short page of facts that later chapters keep forgetting. Check it before fixing a chapter. Add a fact when a batch sets one. `DECISIONS.md` wins if the two disagree.
 
-## Who is alive, and in what state (at chapter 400)
+## Who is alive, and in what state (at chapter 400, with changes to chapter 500 below)
 
 - **Old Bull:** died in 323, grew back from his roots, alive from about a year and a half later. Alive in 454.
 - **Shiori:** captain of the *Kawasemi*, died at Saltglass in 325.
@@ -14,23 +14,53 @@ One short page of facts that later chapters keep forgetting. Check it before fix
 - **Hatsu, Ryōji and Urashiki** are dead. Hatsu and Urashiki died on 16 March, year 16.
 - **Kirie** knows her first name was Kotone. She keeps the name Kirie.
 
+### Changes in chapters 401 to 500
+
+- **Hiyori** died at the Cedarfall mill, 19 August, year 18, hit by a Shell while standing in front of Toki. **Iori** (the Purple) died there. Tamio heard him stop.
+- **Gai** died 12 October, year 18. Dead for good (D-103).
+- **Ōnoki** died in bed in the spring of year 18.
+- **Yamato** died on Station Seven, 1 February, year 19. He is in the wall.
+- **Kōhei** (Purple) died on Station Nine, 22 January, year 19.
+- **Minato** lost his left arm at the elbow, 23 January, year 19.
+- **Kakashi** has four broken ribs and a bitten right forearm from the same day. Two plain eyes.
+- **Hisame's** hands are badly hurt from 20 December, year 18. She keeps both hands. The fingers are not certain.
+- **Toki** has a hole in his right palm where the mark was (16 January, year 19). His left arm is gray and healing. He is from Cloud, about 32.
+- **Kurotsuchi** has gray hands and hums when the cold is bad. She can hold her form for a slow forty.
+- **Lee** stops at the sixth gate. He promised. He is on the moon later.
+- **Sasuke's** left eye gets one hour open, then three days under a cloth (from 29 January).
+- **Kanta** is twenty. His mark closed on 12 October and lit again on 8 December.
+- **Dead of the Ten:** Shiren (the Judge), Monshiki (the Gate-Eater). Eight are left, and about 76 of the rest.
+
 ## Numbers
 
 - The lost: 312.
 - Converts: 103 ate, 86 at the roots, 98 in the hall, 97 on the moon list.
 - A newly lit person can light two others within three nights. Seven links to a chain, never eight. Nobody under sixteen may light others, and nobody under twelve may be lit.
 - Muster, 21 July, year 18: 99 full battalions of a million, and a hundredth half full. Nine hundred Kindlers. The Sand has nine million people.
-- The shield has forty stones.
+- The shield has forty stones. Lost: 17, 22, 31 and 3. Four was rebuilt. 36 are standing in February, year 19.
+- Beyond the gates: 13,406 people in August, year 18 (D-105). Greenreach 3,040, Ironfall 2,012 in the siege, Saltglass 406 without the children, Thunderhead about 1,500, Rain 1,180.
+- Cedarfall: 211 settlers and 13 rescuers still in the roots (D-104).
+- Branded people on the land: 4,212.
+- Lost outposts with no answer: four (Konoha's second grain world, Grass's eastern timber world, Sand's salt flats, Waterfall's spring world). The Oasis fell with 612 dead.
+- Roads on 24 January, year 19: 23 lit. Dark: 7 (Thunderhead), 9 (Cedarfall), 14 (Oasis).
 
 ## Places
 
 - Greenreach is another world. The village by the quarry is Tōgeshita.
 - The land lies west of Konoha.
 - Outpost Nineteen is Cedarfall, and it rings in the ninth bay. Outposts are numbered in the order they were won.
+- Station Nine's tree is as wide as a house. Four's is a young cedar.
+- The old moon post is on the far side, a dome under a skin of barrier. The 97 live under it. Madara's gallery is a second place, on the rim of a dead crater. The base is on the near side. You can't see the Earth from the far side.
+- Hamura's outer door opened in year 15. The black inner door is still shut until ch 534.
+- Long Night has four sensors. The thing under the ice (the Hollow) wakes when a door opens there.
 
 ## Powers
+
+- The Judge throws back what is thrown, doubled, after one breath. Kamui counts as thrown.
+- What stays on the body can't be drunk. The foot soldiers follow the same rule as their masters. Five kinds: Drinkers, Shells, Swarmers, Void-walkers, Grafted.
+- Naruto can call back every spark at once. Kurama said once, maybe twice. Used on 3 February, year 19.
 
 - Sasuke's stone room is the right eye.
 - Momoshiki's kind drink chakra that is thrown. They can't drink what stays on the body.
 - The Hatake Method stops at three tomoe (D-84).
-- The leads may say nobody can stop them once every arc or two, with the cost shown (D-81). It was used in 356, 375 and 399.
+- The leads may say nobody can stop them once every arc or two, with the cost shown (D-81). It was used in 356, 375, 399, 442 and 463, and softly in 498.
