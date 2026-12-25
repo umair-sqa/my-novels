@@ -236,7 +236,7 @@ Added by Claude from the reviews of chapters 1 to 598. The hourly review adds to
 
 #### 2026-12-25: Do the sum before the story leans on it
 
-**Observed problem:** One person lit one other, seven times at most, and the plot called it doubling. It would have taken about 160 years to raise the army. In another scene, 43 people in 1,000 agreed to fight, and later nearly all of them had.
+**Observed problem:** One person lit one other, seven times at most, and the plot called it doubling. It would have taken about 160 years to raise the army. In another scene, 43 people in 1,000 agreed to fight, and later nearly all of them had. A council vote was called three to two, and only four hands had gone up.
 **Why it matters:** Readers of this genre check the numbers, and a whole act stood on these.
 **Rule going forward:** When a number drives the plot, work it out from the rule on the page, with dates. If it changes later, say why on the page.
 **Verification:** Write the sum in the review notes and compare it with the chapter that uses the total.
@@ -324,6 +324,13 @@ Added by Claude from the reviews of chapters 1 to 598. The hourly review adds to
 **Why it matters:** Readers feel that somebody was forgotten, even if they can't say who. It makes kind characters look careless.
 **Rule going forward:** Before starting a chapter, write three lines from the end of the last one: who is present, who was left behind and with whom, and the date and hour. Give each person left behind one line.
 **Verification:** For each journey, the list of people leaving, on the road and arriving matches, and the hour never runs backward.
+
+#### 2026-12-25: Work out every "years ago" from the date line
+
+**Observed problem:** In one stretch of 122 chapters, about twenty small lines had the wrong span of time. A post five months old had been held "two years". A mark hidden for twenty months had been hidden "for nine". Two boyhood friends had known each other for less time than their ages allowed. A student was called "the boy" at thirty-five.
+**Why it matters:** One slip is nothing. Many of them make a long story feel as if nobody is keeping the calendar, and readers stop trusting the dates that matter.
+**Rule going forward:** Keep a short list of first dates: when each place was built, each pair met, each power was learned, each wound was taken, each person was born. Before writing "six years ago", "since April" or an age, subtract it from the date line at the top of the chapter.
+**Verification:** Search the chapter for "years", "months", "since" and "ago". Each hit equals the date line minus a date on the list.
 
 #### 2026-12-25: Show how a secret got out
 
