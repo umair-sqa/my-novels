@@ -2,7 +2,7 @@
 
 This file says where the work is. Read it first, and add to it last. The task checks every hour whether the next job is free.
 
-**Next job: 3**
+**Next job: 4**
 
 ## Jobs (plan set by Umair, December 25, 2026)
 
@@ -10,7 +10,7 @@ This file says where the work is. Read it first, and add to it last. The task ch
 |---|---|---|---|---|---|
 | 1 | First review and fix | 401 to 500 | done | 2026-12-25 10:43 | finished |
 | 2 | First review and fix | 501 to 598 | done | 2026-12-25 11:38 | finished |
-| 3 | Second pass | 110 to 231 | working | 2026-12-25 12:20 | 232 |
+| 3 | Second pass | 110 to 231 | done | 2026-12-25 12:20 | finished |
 | 4 | Second pass | 232 to 353 | not started | | 232 |
 | 5 | Second pass | 354 to 475 | not started | | 354 |
 | 6 | Second pass | 476 to 598 | not started | | 476 |
@@ -45,3 +45,4 @@ Details are in section 6 of CH501-598-REVIEW-REPORT-v0.1.md.
 | 301 to 400 | 2026-12-24 | done by hand | see the report | 71 | d78e7d3 | the two items above |
 | 401 to 500 | 2026-12-25 10:11 | done | see the report | 83 | 82a50d4, dfed428, b7c0004 | the job 2 list above |
 | 501 to 598 | 2026-12-25 11:02 | done | see the report | 92 | cec7377 and the commit after it | the jobs 3 to 6 list above |
+| 110 to 231, second pass | 2026-12-25 12:02 | done | see CH110-231-SECOND-PASS-v0.1.md | 54, and 5 later ones | 04bcbf4, b7997d1 | the notes for job 4 above |

@@ -33,7 +33,7 @@ The middle of the book holds. No arc is broken. The earlier fixes mostly read as
 - **S-04. The children at the Well were forgotten.** Naruto healed them in 124 and nobody spoke of them again. *Fixed* with short lines in 125, 127 and 130.
 - **S-05. Haruka's last steps did not match.** 203 and 205 said she stopped at seven. 204 said thirteen. *Fixed.* It is thirteen everywhere (D-123).
 - **S-06. Everyone knew about the ring, but nobody had found out.** Haruka swallowed it in secret in 204. By 209 it was common talk. *Fixed.* Nanami tells Akane in 205.
-- **S-07. Naruto was in two places.** He was a day's walk off in 138, and in the clinic in 141, with no arrival. *Fixed* in 139. He lands in the lane with Sasuke.
+- **S-07. Naruto was in two places.** He was on the road half a day out, and then in the clinic in 141, with no arrival. *Fixed* in 139. He lands in the lane with Sasuke.
 - **S-08. Shinjirō's little girl was too old.** She was 8 in year nineteen, so born in year eleven, when he had no wife. *Fixed.* She is 5 in 545 and 559.
 - **S-09. The nine were ten.** 171 and 179 counted Mina as one of the nine and left Suzu out. *Fixed.*
 
