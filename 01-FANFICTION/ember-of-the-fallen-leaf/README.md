@@ -3,16 +3,16 @@
 [Shared Naruto v1.6.0 and this novel’s AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
 
 - **Folder:** `ember-of-the-fallen-leaf`
-- **Status:** ARC I REWRITE v0.2 COMPLETE — Eight fresh chapters; all chapters remain unapproved
+- **Status:** Arc I v0.3 drafted, awaiting author review.
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** The working 29-chapter baseline is organized into five production arcs under `07-CHAPTERS/`: Arc I (1–8), Arc II (9–12), Arc III (13–20), Arc IV (21–23), and Arc V (24–29). Chapter count is not a quota; arcs may expand or contract when the story requires it. Arc I has been rewritten as v0.2 on `rebuild/ember-arc-01`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass. All previous chapter approvals remain revoked. The prior active Arc I manuscripts are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`; the earlier pre-rebuild Chapters 1–6 remain in their separate archive.
+- **Current manuscript:** The working 29-chapter baseline is organized into five production arcs under `07-CHAPTERS/`: Arc I (1–8), Arc II (9–12), Arc III (13–20), Arc IV (21–23), and Arc V (24–29). Chapter count is not a quota; arcs may expand or contract when the story requires it. Arc I has been rewritten as v0.3 on `rebuild/ember-arc-01`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass. All previous chapter approvals remain revoked. The v0.2 drafts remain in Git at 137afec. The earlier drafts are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`; the earlier pre-rebuild Chapters 1–6 remain in their separate archive.
 
-- **Draft quality status:** Arc I Chapters 1–8 are fresh v0.2 drafts with a focused internal developmental and continuity review. Chapters 9–29 remain the earlier unapproved drafts (Chapter 17 has a v0.6 revision; the others retain their prior draft versions). The Arc I review is not an independent second-model review or full source-dossier verification. All Chapters 1–29 remain unapproved; the full manuscript still needs a continuous review.
+- **Review status:** Author review pending for all chapters. The v0.3 writer checks are a self-review.
 - **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
 
 ## Current work status
 
-**ARC I REWRITE v0.2 COMPLETE — Chapters 1–8 rewritten.** The rewrite uses the active architecture, continuity and chronology ledgers, Ember style guide, Naruto v1.6.0 adaptation, prior developmental reviews, and the dynamic story architecture as a diagnostic. Chapters 1–8 are fresh, unapproved drafts. Chapters 9–29 remain unapproved and were not rewritten in this pass.
+The Jōnin Council meets in Chapter 7 before the trial walk. The [v0.3 writer report](11-REVISION/ARC-01-WRITER-REPORT-v0.3.md) records scope and remaining questions.
 
 ## Current approval state (2026-12-25)
 
@@ -25,7 +25,7 @@
 - [Arc III — A Body, a Choice, and Recovery (Chapters 13–20)](07-CHAPTERS/ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/)
 - [Arc IV — The Year Between the Answers (Chapters 21–23)](07-CHAPTERS/ARC-04-THE-YEAR-BETWEEN-ANSWERS/)
 - [Arc V — Hikari, a Person Behind the Record (Chapters 24–29)](07-CHAPTERS/ARC-05-HIKARI-A-PERSON-BEHIND-THE-RECORD/)
-- [Arc I rebuild review v0.2](11-REVISION/ARC-01-REBUILD-REVIEW-v0.2.md)
+- [Historical Arc I rebuild review v0.2](11-REVISION/ARC-01-REBUILD-REVIEW-v0.2.md)
 - [Expanded Opening Architecture v0.2](11-REVISION/CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.2.md)
 - [Expanded Draft Register v0.2](11-REVISION/CH01-29-EXPANDED-DRAFT-REGISTER-v0.2.md)
 - [Chronology and Ensemble Ledger v0.2](08-CONTINUITY/CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.2.md)
@@ -39,7 +39,7 @@
 
 ## Source package status
 
-The project history identifies a supplied ZIP containing the novel brief, Story Book, world and setting notes, character dossiers, story structure, full outline, and source Chapters 1–5. That ZIP was not retrievable through Library search during the Arc I v0.2 pass. The active branch contains the manuscript revisions and project governance records, not a full migration of every source document. Until the source package is available again, do not invent missing survival history, hidden motives, or power mechanics; verify them against the authoritative package before expanding those details.
+The original planning package was recovered during the review of v0.2. Apply the author’s subsequent 13 AU decisions and council placement. Old manuscripts remain historical only.
 
 ## Writing and review methodology
 
@@ -54,7 +54,7 @@ Use the [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book) and 
 
 ## Migration notes
 
-The previous active Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) were preserved byte-for-byte in `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/` before the v0.2 rewrite. New Arc I v0.2 drafts now occupy the active Arc I folder. They are not approved. The earlier pre-rebuild Chapters 1–6 remain preserved separately. Chapters 9–29 were not rewritten in this pass. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
+The previous active Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) were preserved byte-for-byte in `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/` before the v0.2 rewrite. New Arc I v0.3 drafts now occupy the active Arc I folder. They are not approved. The earlier pre-rebuild Chapters 1–6 remain preserved separately. Chapters 9–29 were not rewritten in this pass. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
 
 
 ## Shared universe references

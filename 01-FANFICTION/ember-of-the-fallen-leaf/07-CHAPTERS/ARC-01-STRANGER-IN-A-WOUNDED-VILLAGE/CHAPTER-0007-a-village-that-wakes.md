@@ -1,335 +1,249 @@
 # Chapter 7: A Village That Wakes
 
-<small>Arc I · Draft v0.2 · Author review required · Not approved</small>
+<small>Arc I · Draft v0.3 · Unapproved</small>
 
-The village did not wait for Ren to understand it.
+By eight the next morning the Jōnin Council had given away all but six of Kakashi's chairs.
 
-A delivery cart rattled past the lodging house before the sun cleared the rooftops. Someone argued with a carpenter over replacement boards. A woman called for a child who had slipped away from her doorway. From the eastern quarter came the steady rhythm of a hammer striking stone.
+He'd lent the long benches to the hospital himself. He'd forgotten about the Academy borrowing the folding chairs for two classes displaced by a leaking roof. Now the senior jōnin of the Hidden Leaf stood shoulder to shoulder in the upstairs briefing room while a young man with a bandaged hand sat at the head of the table in the Hokage's seat.
 
-The sounds continued while Ren dressed.
+Ibiki paused in the doorway.
 
-A knock came once.
+"Have I missed an announcement?"
 
-"Uzumaki Naruto is waiting downstairs," the guard said.
+"Give it a week," Kakashi said. "He may want the job."
 
-Ren opened the door. The same shinobi who had been injured during the breach stood in the corridor. His bandaged hand rested close to his body.
+The young man started to get up. Kakashi pressed him back down. "You're here for your captain, Toma. Take your time."
 
-"Are you fit for duty?"
+Toma unfolded a letter against the table with the heel of his good hand.
 
-The guard glanced at the bandage.
+"Captain Daichi asks that the inquiry stay open. He wants the wheel and the gate kept where they are until somebody outside the ward has looked at them. He says the men on the lower landing have been reporting trouble with the brake for six weeks."
 
-"Not for close combat."
+A rustle went through the room. The jōnin in charge of the repair crews edged forward.
 
-"Then why are you here?"
+"If I leave that gate there I can't get a timber wagon down the shaft."
 
-"Because the medic cleared me for escort work."
+"How long do you need, Ibiki?" Kakashi asked.
 
-Ren considered that.
+"Until noon. I've got a man who built those things before he joined us."
 
-"I am sorry."
+"Take him. Toma, tell your captain he'll have a copy of the findings. The man who broke the door has already given us a signed account."
 
-The guard looked at him for a moment.
+"There's another bit, sir. From me."
 
-"Don't make me regret accepting the assignment."
+Kakashi had spent half an hour at Daichi's bedside last night. He'd yet to hear two words together out of the young man who'd been sitting beside it.
 
-Ren followed him downstairs.
+"Go on."
 
-Naruto waited outside with his hands behind his head. Two shinobi stood near the corner. They were not pretending to be part of the scenery.
+"He saw what the seal would do. He told me himself. If you're going to put him in another room with a seal on the door, I'd like to know who's going to be standing on the other side."
 
-"Morning," Naruto said.
+That disposed of the first recommendation on Kakashi's desk rather neatly.
 
-"Is it?"
+"Somewhere above ground, then," Ibiki said. "Keep him under guard until we've checked the ports. I've heard the stone hauler story. I'd like to hear it from the hauler."
 
-"That's what people call it when the sun comes up."
+"And if it takes a month?" Genma asked from the windowsill. "We're pulling people off the northern road tonight as it is."
 
-Ren looked past him. "Am I being escorted?"
+"How many do you suppose we'll have to pull off it if he takes another run at the ward?"
 
-"You're being watched. There's a difference."
+"Send him back to the coast. Give him a boat and let the harbour watch see him off."
 
-"Not a very large one."
+"And tell the first fisherman who asks that the Leaf had two Uchiha in the first weeks of peace and chased one of them out to sea?" The jōnin from the communications desk had come straight from the night shift. She still had the creases of her headset pressed into her cheeks.
 
-"Maybe not. Kakashi said you could walk around the central district as long as you don't disappear, start a fire, or test the village barriers."
+"My people took three requests for confirmation before dawn. One was from Cloud's liaison here in the village. They want to know if we've assigned the pair to the same unit."
 
-"I have no intention of doing any of those things."
+Kakashi put down his tea. "What did we tell them?"
 
-"Good. Then let's get breakfast."
+"That I'd wake you up."
 
-They walked toward the market. The street was already busy. Stalls had been set out beneath patched canvas. A fruit seller argued with a supplier over a missing crate. A woman swept dust from the front of a shop whose upper windows had been replaced with mismatched boards.
+"Thank you for waiting."
 
-No one stopped working when Naruto passed.
+A few people laughed. Nobody took up the suggestion of a boat again.
 
-A shopkeeper lifted a hand. An old man called him over to complain about the price of roof tiles. Naruto listened with the grave attention of someone receiving a mission briefing.
+"How sure are we that he is one?" a voice from the back asked.
 
-"I'll ask," he said.
+"Three tomoe in each eye," Kakashi said. "Sasuke recognizes details of his street. We have a name to check against the household rolls. That's as far as I'll go today."
 
-"You said that last week."
+"And yesterday's incident?"
 
-"I did ask last week."
+"One broken sensor, one patient with an irregular heartbeat and several witnesses who disagree about what happened first. The testing is suspended."
 
-"And?"
+"Can he do it again?"
 
-"They said the shipment was delayed."
+"I don't know."
 
-"Then ask again."
+This time the room stayed quiet.
 
-Naruto rubbed the back of his head. "I'll ask again."
+Kakashi took the duty roster from Shikamaru, who'd been working on the corner of the table since the meeting started. Two names had been rubbed out so often the paper was starting to pill.
 
-The old man returned to arranging his baskets.
+"If I give you the extra four you asked for," he said to Ibiki, "which section of the road do I leave unsearched?"
 
-Ren watched him. "You do this often?"
+Ibiki came round to read it. "That's a nasty way to put a question."
 
-"Listen to people complain about roof tiles?"
+"I've had a nasty week."
 
-"Yes."
+"Could ask him to stay," Genma said.
 
-"Sometimes it's roof tiles. Sometimes it's the water supply. Sometimes it's a mission request that should have gone to somebody else."
+"We did. He'll stay while we look into the clan property. He wants the whole district returned if we expect him to make a home here."
 
-"You're the village hero."
+Half the room tried to speak at once.
 
-Naruto gave him a sideways look.
+Kakashi let it run long enough to finish his tea. Then he rapped the cup on the table.
 
-"That doesn't fix a roof."
+"The property claims get their own hearing. What I need from you today is a way to keep him here that we can still afford next Thursday."
 
-They reached a noodle stand near the market crossing. The owner recognized Naruto and began preparing his order without asking. He looked at Ren.
+Toma raised his good hand.
 
-"Two bowls?"
+"There's a lodging house across the court from the station. We used it when they painted the barracks. One way in by the stairs. You can see the other side from the watchtower."
 
-"Three," Naruto said. "The guard detail can decide if they want something."
+"He flies," Ibiki reminded him.
 
-The owner glanced at the two shinobi in the street.
+"Yes, sir. That's why I'd rather see him out a window than have to open a door to find out where he's gone."
 
-"They're working."
+Shikamaru turned the roster over. "Station watch can cover the roof from their usual post. Keep the pair already on his door. Move them to the stairs. If he agrees to a route, the pair on duty can take him out when the streets are clear. That frees both trackers for the search party. The other two can go back to the ward."
 
-"They can work with lunch."
+"Your pair won't stop him," Ibiki said.
 
-One guard shook his head. The other accepted a bowl after a brief exchange with his partner.
+"They couldn't stop him in the ward either," Toma said.
 
-Ren sat across from Naruto. The counter had been repaired recently. A pale strip of wood ran along the edge where the old board had split.
+Kakashi saw the cost of that admission in the colour creeping up the young man's neck.
 
-"How long has the shop been open again?" Ren asked.
+"Then they won't be asked to," he said. "They call the station and get people clear. Keep a response team at the tower while he's outside. No closing a net over a crowd. Ibiki, keep the port inquiry moving. I'll answer Cloud myself. They can have confirmation of a breach and an investigation. Nobody's recruiting a new Uchiha unit."
 
-The owner heard him.
+He turned to the open page in front of Shikamaru.
 
-"Three weeks. We had to replace the back wall first. The roof still leaks when rain comes from the east."
+"One trial walk after Tsunade clears him. If the tower team gets called away, the walk waits. Central market and back by the Academy road, between the school bells. No techniques, no side trips. He turns back at the first sign of trouble or the walk ends. We'll review it with the escorts before we grant another."
 
-Naruto lifted his chopsticks. "I told you I'd ask about the tiles."
+"Who tells him?" Genma asked.
 
-"You told me that yesterday."
+"I do. If he won't agree, he stays in the east building and we find those four men somewhere."
 
-"Then I'm consistent."
+Ibiki took the roster and pencilled a name beside the broken gate.
 
-The owner snorted and returned to the kitchen.
+"I still want him held," he said. "Put that down too."
 
-Ren looked down at his bowl.
+Shikamaru already had.
 
-"The village is still repairing itself."
+***
 
-"Some places are. Some people are fixing their homes. Some are waiting for relatives to come back from the border. Some are trying to find work now that the war is over."
+Two mornings later Ren came down the stairs of the lodging house with the Hokage's map of the market folded into his pocket. The front room smelled of boiled milk. Through the wall he'd heard a carpenter singing the same eight bars to a teething baby until sometime close to dawn.
 
-"And the shinobi?"
+Kakashi had brought the terms to the surgery himself. Ren had wanted the route extended to the river, right up to the first of the clan houses. Kakashi had turned the map over and offered him the blank side instead.
 
-"Still have missions."
+"That's tomorrow's route if you leave the road."
 
-"After everything?"
+Ren had signed for the market. Yesterday, after Tsunade cleared him for short walks, he'd carried his few things across the service court under guard.
 
-Naruto's expression changed.
+Toma waited at the foot of the stairs with a woman named Seki.
 
-"People still need help."
+The guard's sword hand was wrapped in fresh gauze. A little brass whistle hung from his neck.
 
-He ate for a moment before continuing.
+"Did you get my statement to your captain?" Ren asked.
 
-"There's a patrol that hasn't checked in from the northern road. Two injured shinobi came back this morning. The hospital has more patients than beds. Kakashi has meetings. Shikamaru has lists. Sakura has been at the hospital since before I woke up."
+"I read it to him. He asked me to thank you for the part about the wheel."
 
-"Then why are you here?"
+"I didn't put anything about the wheel."
 
-"Because I said I'd show you the village."
+"Exactly."
 
-Ren looked toward the guards.
+Seki went outside to check the street. Ren stayed on the bottom step.
 
-"That is not the only reason."
+"I'm sorry about your hand."
 
-"No," Naruto admitted. "It isn't."
+Toma tugged the edge of the bandage down with his teeth. "I can get my thumb to the first finger now. The medic says I can walk and blow a whistle as well as anybody."
 
-A shadow fell across the counter. Shikamaru Nara stood beside Naruto with a folded schedule in his hand.
+"Did they make you come?"
 
-"You're supposed to be at the operations office."
+"I asked. Don't make me regret it."
 
-"I was going."
+Naruto was waiting at the market crossing, arguing with an old man about roof tiles.
 
-"You said that forty minutes ago."
+"You said Tuesday," the old man insisted.
 
-"I got breakfast."
+"I said I'd ask on Tuesday. I asked. They're still on a barge."
 
-"You got breakfast yesterday too."
+"Well, who's on the barge?"
 
-"People need to eat."
+Naruto looked around for help and spotted Ren. His face lit up with an enthusiasm Ren doubted he'd earned.
 
-Shikamaru's eyes moved to Ren.
+"Here he is! I've got to feed this guy before my shift."
 
-"Ren Uchiha."
+"You find out who's on that barge!"
 
-"Shikamaru Nara."
+They took four stools at a noodle stand with a patched canvas awning. Seki chose the end nearest the street and declined breakfast. Naruto ordered three bowls and paid before Ren could ask whether the owner accepted foreign coin.
 
-"At least one of us has been reading the reports."
+"How did you know where we'd be?" Ren asked.
 
-Naruto sighed. "Can you not start?"
+"Had to go see Kakashi-sensei about a patrol. He said you might like to see a friendly face."
 
-"I'm not starting anything. I need you to review the northern patrol schedule before Kakashi asks where it went."
+"And you thought of yourself?"
 
-"Why me?"
+"I was going to bring Sakura. She's been at the hospital since yesterday and I figured she'd probably fall asleep in the soup."
 
-"Because you changed it."
+Toma bent over his bowl. A snort sent broth up his nose.
 
-"I moved one team."
+For a little while Ren had the pleasure of eating something so hot and salty it made his eyes water. At the Temple the cooks had served noodles cold in summer, with shaved radish and a sauce he could never get enough of. He asked the owner what gave the broth its sweetness.
 
-"You moved three."
+The man lifted a scorched half onion out of the pot with a pair of tongs.
 
-Naruto looked away.
+"That's all?"
 
-Shikamaru turned to Ren. "The village is not going to stop working because you're here. That includes the security arrangements around you. Don't make the guards choose between following you and doing their jobs."
+"That's all I'm telling you."
 
-"I have not asked them to."
+A shadow fell across Naruto's bowl. A young man with his hair tied high held out a folded slip of paper.
 
-"Good. Then it shouldn't be a problem."
+"Shikamaru," Naruto protested. "I've got twenty minutes."
 
-Shikamaru left.
+"Keep them. We found the patrol. One stretcher's stuck at the ford and the water's up to the bearers' waists. How far upriver can you put a line of clones?"
 
-Naruto watched him go.
+Naruto was off the stool before he'd swallowed.
 
-"He's always like that."
+"Which bank?"
 
-"He appears competent."
+"West. Go by the north gate. I'll get the rope team to meet you there."
 
-"Don't tell him. He'll get worse."
+Naruto glanced at Ren and the half-finished bowl.
 
-Naruto stood and placed money on the counter. Before he could leave, a woman carrying folded cloth called his name from the opposite side of the street. He stopped, listened, and promised to send someone to look at a damaged drainage cover.
+"Go," Ren said. "I'll see if I can get the rest of the recipe out of him."
 
-A messenger arrived with a note. Naruto read it, then folded it into his jacket.
+A flash of teeth, and Naruto was gone.
 
-"What's wrong?" Ren asked.
+He'd left his chopsticks sticking up out of the noodles. Ren laid them across the rim the way his mother had always insisted and sat there with his fingers resting on the wood.
 
-"One of the patrol teams is back. They need help carrying an injured shinobi to the hospital."
+He'd forgotten she used to do that.
 
-"Then go."
+***
 
-Naruto hesitated.
+On the way back along the Academy road a boy leaned out through the railings and asked Ren if he really had burned a hole in the mountain.
 
-"I told you I'd show you the village."
+Toma turned to Seki. "How big is it this morning?"
 
-"You have."
+"Big enough to sail a ship through, according to my daughter."
 
-Naruto looked at him.
+A man with a scar across his nose appeared at the gate. "You've got ten seconds to get back to your desk before I give your place by the window to somebody else."
 
-"Not all of it."
+The boy disappeared.
 
-"Another day."
+"Iruka Umino," the teacher said. "Sorry. They saw the light from half the village. I've had six different accounts of it in their essays."
 
-The answer seemed to surprise him.
+"Which one did you believe?"
 
-"All right. The guards know where you're allowed to walk. Don't make them regret letting you out."
+"The one who said he slept through it. I've taught him for two years."
 
-"I won't."
+Through the gate Ren could see a class working on boards across their knees under a tree. Two carpenters were stripping warped planks from the roof of the nearest classroom.
 
-Naruto ran toward the eastern gate.
+A girl by the trunk was holding her board up for the teacher to see. She'd drawn the mountain with a great yellow star over it. A tiny orange figure stood underneath with both arms raised.
 
-The guards remained. One had finished his meal. The other was still eating, keeping one eye on the street.
+"He's got one arm," Ren said before he could stop himself.
 
-Ren walked west with them. The route took them past a low building with an open gate and the sound of children reciting lessons. He slowed.
+Iruka followed his gaze. "She knows. Her father's missing a leg. She draws him with two when she feels like it."
 
-A man in a green vest stood near the entrance, speaking to a group of students. One child was trying to balance a practice kunai on a finger while another whispered something that made him laugh.
+The girl waved the board impatiently. Iruka excused himself and went to her.
 
-The man noticed Ren.
+At the next corner Toma stopped to answer a call from the station. Ren waited with Seki while a line of children carrying folding chairs crossed the road in front of them.
 
-"Can I help you?"
+"Time to go back," Toma said. "The rope team's coming through with the stretchers. We'll have to take the long side of the square."
 
-"I was only passing."
+"Is that on the route?"
 
-The man glanced at the guards, then back at Ren.
+Toma put the whistle back inside his vest. "It is now. I asked."
 
-"You're the Uchiha who arrived during the night."
-
-"Yes."
-
-"I'm Iruka Umino."
-
-Ren inclined his head.
-
-Iruka did not offer a welcome. He did not ask what Ren wanted with the village.
-
-"Classes are in session," he said. "We had to move two groups while the eastern classroom was repaired."
-
-Ren looked past him. The room nearest the gate had a new section of roof. Its timber was lighter than the old frame.
-
-"Was it damaged in the war?"
-
-"Some of it. The rest needed work before the next term. The children don't care much about the difference. They want their usual room back."
-
-One student at the gate looked at Ren's eyes.
-
-"Sensei, is he an Uchiha?"
-
-Iruka turned.
-
-"Go inside."
-
-"But I only asked."
-
-"And I answered by telling you to go inside."
-
-The child hesitated, then obeyed. The others followed, still whispering.
-
-Iruka looked back at Ren.
-
-"They have questions about everything. Sometimes they don't understand what a question can do to the person hearing it."
-
-Ren said nothing.
-
-"You don't have to answer them," Iruka added.
-
-"Do you know what happened to the Uchiha?"
-
-"I know some of it."
-
-"Then you know why I came."
-
-"I know why you say you came. The rest will take more than a morning."
-
-The words were neither accusation nor comfort.
-
-A child called from inside. Iruka turned at once.
-
-"I have to get back to class."
-
-Ren stepped away from the gate.
-
-He had expected to find a village waiting to judge him. Instead, people were waiting for deliveries, repairs, medicine, patrol reports, teachers, and relatives who had not yet returned. Some watched him with suspicion. Others barely spared him a glance.
-
-Their lives had not become extensions of his arrival.
-
-At the next crossing, the guard with the bandaged hand stopped to speak with a messenger. Ren waited without being told.
-
-The messenger handed over a folded report and hurried away.
-
-"Another patrol?" Ren asked.
-
-"Medical supplies," the guard said. "The hospital requested a fresh delivery."
-
-Ren looked toward the street Naruto had taken.
-
-"Does the village always need this much?"
-
-The guard followed his gaze.
-
-"Since the war? More than it used to."
-
-He tucked the report into his vest.
-
-"Come on. We should return before the next shift."
-
-Ren turned with him.
-
-He had come back for Sasuke. For the clan. For answers that had been denied to the dead.
-
-Konoha had given him a room, a guard detail, and permission to walk a few streets.
-
-It had not given him the right to mistake the village for an empty place waiting to be reclaimed.
+Ren fell in beside him. At the far end of the square, on the stretch of road they'd have to leave clear, somebody was already moving the fruit stalls.

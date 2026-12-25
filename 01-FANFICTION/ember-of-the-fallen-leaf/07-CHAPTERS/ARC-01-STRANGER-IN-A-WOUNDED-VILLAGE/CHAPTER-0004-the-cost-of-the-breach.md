@@ -1,243 +1,189 @@
 # Chapter 4: The Cost of the Breach
 
-<small>Arc I · Draft v0.2 · Author review required · Not approved</small>
+<small>Arc I · Draft v0.3 · Unapproved</small>
 
-The east administration building had a medical room on its ground floor.
+It took Ren until dawn to get warm.
 
-Ren sat on the edge of the examination bed while a medic checked the bruising along his ribs. The room smelled of clean linen and antiseptic. A narrow window looked onto the training ground. Through it, Ren could see the barrier team dismantling the temporary lattice.
+In the ground-floor surgery of the eastern administration building, a medic put a second blanket over him and told him he'd have to wait for the shivering to pass before she could get a clean tracing of his heart.
 
-"Take a deeper breath," the medic said.
+He wanted to ask how long it had been since he'd come down burning, whether they'd had to cool him in a trough the way the monks did. His teeth were knocking together too hard to get the words out.
 
-Ren did.
+A child's sock hung over the end of the bed. White wool, a green frog stitched on the heel. He concentrated on the frog until its two black eyes stopped running together.
 
-Pain tightened beneath his left side.
+"How often does it do that?" the medic asked.
 
-"Again."
+He looked up. She was studying the strip of paper curling out of the machine by his head.
 
-He tried. The breath stopped halfway.
+"After a long flight sometimes. If I climb too fast."
 
-The medic wrote something on her chart. "You have a bruised rib, a strained wrist, and an irregular pulse. The barrier made the last one worse."
+"And the pain?"
 
-"It will settle."
+"Which one?"
 
-"You said that before."
+She pulled the blanket down, saw the bruise spreading across his ribs and sent someone for a screen.
 
-"It did."
+By the time the sun came over the wall she'd ruled out a punctured lung and found a sprain in his right wrist. She couldn't tell him how much of the trouble with his heart came from the net. She wanted to see him after a night's sleep and again before he so much as warmed a cup of tea with his hands.
 
-"Then it became irregular again."
+He ate the rice porridge she brought him, swallowed two bitter tablets and slept through the noise of a repair crew taking the surgery door off its hinges.
 
-Ren looked at the window.
+When he woke, the sock was gone. The young guard from the passage occupied the bed across the aisle. A nurse was unwinding gauze from his sword hand.
 
-The medic pressed two fingers against his wrist. "You are not cleared to fly or use high-output techniques. If you feel pressure in your chest, dizziness, or a change in your heartbeat, you tell us."
+Ren could see where the metal fitting of the hilt had left its shape in the skin.
 
-"I have a conversation to attend."
+"Can he feel his toes yet?"
 
-"Then attend it sitting down."
+The guard's head came up.
 
-She packed her instruments and left the room.
+"Your captain," Ren said. "Daichi."
 
-A guard waited in the corridor. His forearm was bandaged from the chamber incident. Ren recognized him.
+"Two of them. They had to take him over to the main hospital for the rest of the leg."
 
-"How is your hand?"
+The nurse asked him to bring his thumb and forefinger together. He got them halfway and stopped. She waited. He tried again.
 
-The guard looked at him, then down at the bandage.
+"I knew the stone would split," Ren said.
 
-"Burned. The medic says it should heal."
+The guard looked across at him.
 
-Ren nodded.
+"I could see where the seals took the force. I thought I could get the bolt out before the weight shifted."
 
-"I caused that."
-
-"You caused more than that."
-
-"I know."
-
-The guard did not offer forgiveness. He did not ask for an apology either. He simply adjusted the bandage and moved aside so Ren could pass.
-
-The meeting room was two doors down. Kakashi had chosen it because the corridor had two exits and the windows faced the open training ground. A low table stood in the centre. Four chairs had been placed around it.
-
-Sasuke sat with his back to the wall. Naruto stood near the window. Kakashi remained beside the door.
-
-Ren chose the chair that gave him a clear view of the exits.
-
-"Before we begin," Kakashi said, "Sasuke's temporary release from the restraints does not change his legal status. The ward was damaged. He agreed to intervene so we could prevent another fight. The tribunal process remains open."
-
-Ren looked at Sasuke.
-
-"You agreed to help them."
-
-"I agreed to stop the situation from getting worse."
-
-"Even after they kept you here?"
-
-"Yes."
-
-Kakashi waited until Ren sat.
-
-"You can ask questions. Sasuke can decline to answer. I will correct any statement about the process that is inaccurate."
-
-Ren looked at him.
-
-"Will you answer for the village?"
-
-"I will answer for what I know and what I am responsible for. I won't pretend to know what someone else thought."
-
-Ren turned back to Sasuke.
-
-"Why did you agree to remain in custody?"
-
-Sasuke's expression did not change.
-
-"Because I had things to answer for. I attacked the Five Kage. I tried to impose my idea of peace on the world. I planned to use the Infinite Tsukuyomi as a tool of control and make myself the enemy everyone would unite against."
-
-"You fought in the war."
-
-"At the end."
-
-"You helped save the world."
-
-"That matters. It does not cancel what came before."
-
-Ren looked at the empty sleeve.
-
-"Your arm?"
-
-"I lost it in the final battle."
-
-"Can it be restored?"
-
-"That is not why we're here."
-
-"It is part of what happened to you."
-
-"It is part of what happened to me. I will decide what to do about it."
-
-Ren's fingers moved against the table. He stopped them before the sparks could form.
-
-"I heard they were going to execute you."
-
-"You heard a rumour."
-
-"I heard it from more than one person."
-
-"That doesn't make it true."
-
-"I wasn't going to wait until it was too late."
-
-Sasuke studied him.
-
-"You didn't ask whether I wanted you to come."
-
-"I was across the sea."
-
-"You could still have asked."
-
-Ren looked away.
-
-Naruto moved from the window. "He came because he thought you were in danger. That doesn't make what he did right, but it doesn't make the reason meaningless either."
-
-"I know why he came," Sasuke said.
-
-Naruto folded his arms. "Then we're getting somewhere."
-
-"We are not," Sasuke replied.
-
-Naruto gave him a look. "You could try."
-
-"I could. I don't have to."
-
-Ren watched them. Their disagreement was familiar in a way he could not explain. Naruto pressed. Sasuke refused. Neither seemed surprised by the other's response.
-
-Kakashi moved a cup of water toward Ren.
-
-"You said you followed a trace to the detention facility. What do you know about Sasuke?"
-
-"Only what I heard. His name. That he fought in the war. That he was being held here."
-
-"Do you know why he was involved in the conflict?"
+"Did you tell him?"
 
 "No."
 
-"Do you know what he did before the war?"
+"Did you tell anybody?"
 
-"No."
+Ren shook his head.
 
-"Then we should not pretend that you do."
+The nurse lowered the guard's hand into a basin of clear fluid. He drew air through his nose until his shoulders came down.
 
-Ren looked at Sasuke.
+"He'll be asking me," he said. "He put me on the wheel. He'll want to know if I dropped the gate too hard."
 
-"I want to hear it from you."
+Ren remembered the captain dragging his partner out from under the falling chain.
 
-"Not tonight."
+"Where can I write it down?"
+
+***
+
+Kakashi read the page twice in the courtyard outside the surgery. Then he borrowed Ren's pencil and drew a rough section of the shaft on the back.
+
+"Show me which support."
+
+Ren drew it in. His wrist hurt most on the downstroke.
+
+"Have the crew look at the one opposite too. They shared a channel under the door."
+
+Kakashi passed the paper to a waiting shinobi. "Take it straight to the foreman. Have him send a copy to the ward officer and the original back to me."
+
+"Daichi should have one."
 
 "Why?"
 
-"Because you are injured, the ward is damaged, and I have already answered enough questions for one day."
+"So he knows what happened."
 
-Ren's jaw tightened.
+Kakashi added the instruction. The runner went out by the garden gate, stepping over the door laid flat on two trestles to dry.
 
-Sasuke continued. "If you want to know who I am, you can listen when I am ready to tell you. If you want to know why I am here, you can start by understanding what happened to the clan."
+"That leaves the question of how you knew where to look in the first place."
 
-Ren's attention sharpened.
+Ren told him about the stone hauler, the quarry and the power he'd seen through the inner grille. When Kakashi asked for the man's name, he gave him the port and the colour of the awning over the fish stall.
 
-"The massacre."
+"He'd be easy enough to find," he admitted. "His left shoulder sits up here."
 
-"Yes."
+"You remember a stranger's shoulder and you didn't get his name?"
 
-Kakashi looked between them. "That conversation will need time. It should not happen while everyone is exhausted."
+"He wanted the price of a meal. I wanted a drawing."
 
-"I can wait," Ren said.
+"And you made a hole through three floors of my village on the strength of it."
 
-Naruto glanced at him. "Can you?"
+"I found him."
 
-Ren did not answer immediately.
+"Yes," Kakashi said. "That's the part that worries me."
 
-The medic returned to collect her chart. She checked Ren's pulse once more, then placed the medicine beside his hand.
+Across the courtyard an escort came through the covered walk with Sasuke between them. He wore the walking chain and the black bands. A guard guided his elbow up the single step. Naruto followed carrying a bag of oranges. His jacket had a hole burned through the shoulder big enough to put a fist through.
 
-"Take this after food. No flight. No testing your limits."
+"They moved everyone out of the lower ward," Kakashi said. "He's in the secure rooms across the garden until we can get a roof over his head that stays there. You have ten minutes before he goes back."
 
-Ren looked at the tablets.
+The guards settled Sasuke on a stone bench in the shade. At his request one loosened the blindfold and folded it up over his brow, leaving the talismans in place. He blinked in the afternoon light.
 
-"I heard you."
+He looked first at Ren's eyes, then down at his hands.
 
-"Good. Then I won't have to repeat it."
+"Show me."
 
-She left.
+Ren let the three tomoe surface. Across the garden the teeth on the carpenter's saw sprang into sharp relief.
 
-Kakashi stood. "You will remain in the east administration building tonight. Two guards will stay outside. You may move between this room and the courtyard with an escort. Tomorrow, we can arrange a longer conversation with Sasuke if he agrees."
+"Enough," the medic called from the surgery.
 
-Ren looked at Sasuke.
+He let them go.
 
-"Do you?"
+Sasuke shifted on the bench. "What happened to the mulberries?"
 
-Sasuke considered him for a moment.
+"What?"
 
-"Tomorrow. After the medical staff clears me to sit in a room without the restraints."
+"Your end of the lane. Every summer."
 
-"Agreed."
+"The fruit went into the drains. My mother used to send me out with a bent spoon to get it out before the water came in under the door."
 
-Naruto opened the door.
+Naruto passed Sasuke an orange. Sasuke rolled it along his thigh under the heel of his hand.
 
-"I'll be back in the morning."
+"My father used to come home with purple soles," he said. "He hated going down there."
 
-"Why?" Ren asked.
+A police patrol stopping outside their gate. His mother making a great show of examining a pair of stained sandals while the man wearing them stood stiffly at attention.
 
-"Because I said I would."
+Ren leaned forward. "Was he the tall one with the lines here?"
 
-"You don't owe me that."
+He drew two fingers down either side of his mouth.
 
-Naruto looked at him.
+"They all looked tall to me," Sasuke said.
 
-"I didn't say I was doing it for you."
+The orange stopped rolling.
 
-He left.
+"Who got you out of the district?"
 
-Ren remained at the table. The water had gone untouched. Beyond the window, the barrier team removed the last violet tags from the training ground.
+"I don't remember anyone coming for me. There was a light. I was high enough to see the tiles on the police station. Then I remember being sick and a man trying to get me to drink from his hands."
 
-He had come to Konoha expecting to fight for Sasuke's life.
+He could remember the water running down the man's wrists, clear as glass. He couldn't remember the last thing his mother had said to him.
 
-Instead, he had been given a room, medicine, two guards, and a promise of answers.
+"How many did you get out?" he asked.
 
-The injured guard's bandage stayed in his mind longer than the chains had.
+Sasuke dug his thumbnail too deep. Juice ran down his hand.
 
-Ren took the medicine.
+"I was seven."
+
+The carpenter drew his saw back along the door. Ren waited through the long rasp of it.
+
+"I'm sorry," he said.
+
+Naruto sat down on the step and took the ruined orange when Sasuke offered it.
+
+"I saw you put the irons back on," Ren said. "I need to understand why."
+
+"I attacked the Kage. Later I meant to kill them all. Take the tailed beasts under my control. Pull down the system that put those people in charge and give every village one enemy they'd have to stand together against."
+
+"For how long?"
+
+"As long as I lived. Longer, if I could manage it."
+
+Naruto split the orange with his thumb. "Guess who he had to get rid of first."
+
+Ren looked at the pinned sleeve of Naruto's jacket. Then at Sasuke's.
+
+"Both of you?"
+
+"Same fight," Naruto said. He put half the orange back in Sasuke's hand.
+
+"I have to answer for what I did," Sasuke said. "You can go home as far as I'm concerned. You don't owe me a thing."
+
+"He's staying here tonight," Kakashi said from beside the gate. "Under guard. We'll discuss travel when I know what it would take to get him safely past the hospital."
+
+Home. Ren tried to picture getting back on the boat, walking up the white steps of the Temple and telling the men who'd raised him that he'd found one other Uchiha in the world and left him in chains.
+
+"I could go back to the coast," he said. "I'd turn round before I got there."
+
+Sasuke studied him for a long moment. Then he asked Kakashi for the use of a room the following afternoon. Somewhere they could shut the door.
+
+"How much do you know about my brother?" he asked Ren.
+
+"His name. What they said he did."
+
+The guard reached for the blindfold. Sasuke let it fall over his eye.
+
+"I'll tell you what he did," he said. "Draw me a map of your street tonight. Bring it with you."

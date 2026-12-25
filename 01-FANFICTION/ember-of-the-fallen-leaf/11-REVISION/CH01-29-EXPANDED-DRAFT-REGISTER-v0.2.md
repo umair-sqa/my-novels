@@ -8,28 +8,20 @@
 
 ## Current status
 
-The 29-chapter sequence remains a working baseline, not a quota. Arc I now spans Chapters 1–8 and has been freshly rewritten as v0.2. Chapters 9–29 remain the existing unapproved drafts and were not rewritten in this pass.
-
-- **All Chapters 1–29 are UNAPPROVED.** On 2026-12-25, the author revoked every prior chapter approval, including the earlier approvals for Chapters 1, 2 v0.3, 3, and 4. No chapter may be treated as approved until a specific version is reviewed and explicitly re-approved.
-- The former Chapter 2 v0.3 approval remains historical only and is revoked. Its exact prose was not recovered. The old v0.4 reconstruction is archived as source material; the new active Chapter 2 v0.1 is a fresh draft, not a reproduction of v0.3.
-- Chapters 1–8 are new v0.2 drafts and remain unapproved. The prior v0.1 / v0.5 drafts are preserved in the v0.2 archive; the pre-rebuild Chapters 1–6 remain in their separate archive.
-- Chapters 9–29 remain the existing unapproved drafts. Their prose was not changed in the Arc I v0.2 rewrite.
-- The original v0.4 drafts of Chapters 5–20 remain in `10-ARCHIVE/CH05-20-V0.4/`. The immediately previous active Chapters 1–6 are preserved in `10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/`.
-- The nine inserted chapter drafts are also retained in `11-REVISION/EXPANDED-CHAPTER-DRAFTS/` as staging history. The active copies are in `07-CHAPTERS/`.
-- PR #15 was merged on 2026-12-09. This rebuild and arc-folder migration are on a separate draft branch; no merge has been performed.
+All chapters remain unapproved. Arc I v0.3 replaces v0.2 at commit 137afec. See the [writer report](ARC-01-WRITER-REPORT-v0.3.md). Chapters 9–29 are unchanged. Earlier approvals were revoked and no prior drafts are creative authorities.
 
 ## Active 29-chapter sequence
 
 | Ch. | Title | Relative time | Active manuscript | Source / revision note | Approval |
 |---:|---|---|---|---|---|
-| 1 | The Stray Spark | Day 0 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0001-the-stray-spark.md` | Fresh Arc I v0.2; Ren arrives on an unverified execution rumour and collides with Naruto | Unapproved (fresh v0.2) |
-| 2 | Subterranean Descent | Day 0 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0002-subterranean-descent.md` | Fresh Arc I v0.2; Sasuke refuses extraction and Ren stops the damage his breach caused | Unapproved (fresh v0.2) |
-| 3 | Fire and Lightning | Day 0–1 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0003-fire-and-lightning.md` | Fresh Arc I v0.2; pursuit, barrier limits, and Sasuke's controlled intervention | Unapproved (fresh v0.2) |
-| 4 | The Cost of the Breach | Day 0–1 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0004-the-cost-of-the-breach.md` | Fresh Arc I v0.2; medical triage, injured guard, accountability, and terms for a conversation | Unapproved (fresh v0.2) |
-| 5 | The Truth of the Night | Day 1 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0005-the-truth-of-the-night.md` | Fresh Arc I v0.2; qualified massacre account and confirmed Temple of the Sun / Raiden facts | Unapproved (fresh v0.2) |
-| 6 | The Tremor in the Pillars | Days 2–3 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0006-the-tremor-in-the-pillars.md` | Fresh Arc I v0.2; controlled assessment and unexplained spatial distortion | Unapproved (fresh v0.2) |
-| 7 | A Village That Wakes | Days 3–7 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0007-a-village-that-wakes.md` | Fresh Arc I v0.2; public Konoha life, Naruto's duties, Shikamaru, and Iruka | Unapproved (fresh v0.2) |
-| 8 | The Ashes Beneath the Archive | Week 2 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0008-the-ashes-beneath-the-archive.md` | Fresh Arc I v0.2; supervised district visit and incomplete Warring States-era archive reference | Unapproved (fresh v0.2) |
+| 1 | The Stray Spark | Day 0 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0001-the-stray-spark.md` | v0.3. A porter’s directions and a visible signature lead Ren to a possible prisoner. Naruto denies the rumour. | Unapproved |
+| 2 | Subterranean Descent | Day 0 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0002-subterranean-descent.md` | v0.3. Sasuke refuses extraction. Daichi is pinned once. Ren helps free him, then flees a binding order by the east stair. | Unapproved |
+| 3 | Fire and Lightning | Day 0 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0003-fire-and-lightning.md` | v0.3. Naruto buys time for a supervised release. Sasuke swaps Ren into reach and the two capture him alive. | Unapproved |
+| 4 | The Cost of the Breach | Day 0 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0004-the-cost-of-the-breach.md` | v0.3. Ren records his choice at the seal. Sasuke gives his reasons and asks for a childhood map. | Unapproved |
+| 5 | The Truth of the Night | Day 1 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0005-the-truth-of-the-night.md` | v0.3. The massacre account changes the terms of staying. Ren and Sasuke agree to request the records. | Unapproved |
+| 6 | The Tremor in the Pillars | Days 2–3 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0006-the-tremor-in-the-pillars.md` | v0.3. Maki takes the request. The separately authorized assessment ends in a spatial anomaly and separate testimony. | Unapproved |
+| 7 | A Village That Wakes | Days 4–6 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0007-a-village-that-wakes.md` | v0.3. The Jōnin Council advises Kakashi. A conditional walk tests the escorts and lets Naruto leave for duty. | Unapproved |
+| 8 | The Ashes Beneath the Archive | Day 12 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0008-the-ashes-beneath-the-archive.md` | v0.3. A supervised inspection yields a police stamp trail, a disputed address and a scrap of a historical index. | Unapproved |
 | 9 | A Compact of Uneasy Hands | Weeks 3–4 | `ARC-02-NAMES-DECISIONS-AND-RESTITUTION/CHAPTER-0009-a-compact-of-uneasy-hands.md` | New prose: implementation schedule attached to the provisional compact; not completed restitution | Unapproved |
 | 10 | A Name Beneath the Seal | Weeks 5–6 | `ARC-02-NAMES-DECISIONS-AND-RESTITUTION/CHAPTER-0010-a-name-beneath-the-seal.md` | Prior v0.4 Chapter 7 remapped; sixth-week anchor added | Unapproved |
 | 11 | A Place at the Table | Days after release | `ARC-02-NAMES-DECISIONS-AND-RESTITUTION/CHAPTER-0011-a-place-at-the-table.md` | Prior v0.4 Chapter 8 remapped; post-release transition tightened to avoid duplicate meal | Unapproved |
@@ -69,7 +61,7 @@ The 29-chapter sequence remains a working baseline, not a quota. Arc I now spans
 - `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CH06-08-09-REVIEW-v0.1.md`
 - `11-REVISION/EXPANDED-CHAPTER-DRAFTS/CH12-16-19-21-23-REVIEW-v0.1.md`
 
-## Mechanical and structural checks performed
+## Historical checks before v0.3
 
 - Confirmed the source branch contains exactly 29 chapters before migration.
 - Moved the existing Chapters 7–29 into the five production arc folders without changing their blobs.
@@ -80,7 +72,7 @@ The 29-chapter sequence remains a working baseline, not a quota. Arc I now spans
 - No em dashes, en dashes, standalone three-dot ellipses, Root references, Mangekyō awakening, infertility disclosure, or explicit Eldwurm/Pillar explanations were found in the new Arc I prose.
 - This is a focused Arc I self-review and continuity pass, not a full independent beta read or a fresh review of Chapters 7–29. All 29 chapters remain unapproved.
 
-## Known limitations
+## Historical limitations before v0.3
 
 - Chapter 2's missing v0.3 text was not recovered. The previous v0.4 reconstruction is archived; the new active Chapter 2 v0.1 is an unapproved fresh draft.
 - The individual civilian recollections in Chapter 8, the maintenance assignment in Chapter 21, the light-touch supervision change, and specific restoration deadlines are draft-level additions, not independently confirmed canon.

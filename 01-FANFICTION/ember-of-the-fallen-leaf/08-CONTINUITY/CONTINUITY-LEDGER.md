@@ -1,10 +1,10 @@
 # Continuity Ledger
 
-> **Active planning update (2026-12-26):** The active planning references are CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.2.md and CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.2.md. The 29-chapter sequence is a working baseline, not a quota. Arc I now spans Chapters 1–8 and has been freshly rewritten as v0.2. The prior active Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`. The pre-rebuild Chapters 1–6 from main remain preserved under `10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass.
+> **Active planning update (2026-12-26):** The active planning references are CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.2.md and CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.2.md. The 29-chapter sequence is a working baseline, not a quota. Arc I now spans Chapters 1–8 and has been rewritten as v0.3. The v0.2 text is preserved in Git at 137afec. The earlier Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`. The pre-rebuild Chapters 1–6 from main remain preserved under `10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass.
 
 ## Author decisions, 26 December 2026
 
-The [13 approved AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#author-decisions-for-pr-63) govern the next revision. The chapter table below describes the unapproved manuscripts at 5ee690b. Where it differs, follow the decisions and active roadmap.
+The [13 approved AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#author-decisions-for-pr-63) govern the v0.3 rewrite. The author additionally approved the Jōnin Council scene before public movement. Its specific participants, deliberations and conditions are draft choices.
 
 - Arrival and battle (F08, F02, F79, F80, F81, F83). Ren infers the target. Naruto and Sasuke together overpower him. Track technique costs, physical support and Kurama’s limited perception.
 - Custody and terms (F32, F35, F04, F84). Separate Sasuke’s personal refusal from village authority. Preserve his revolutionary motive without an Infinite Tsukuyomi plan. Temporary cooperation precedes negotiated restitution.
@@ -23,7 +23,7 @@ The [13 approved AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#author
 - Ren's signature abilities include Flame Cloak, Light Strike Array, and Laguna Blade. High-output attacks must not become cost-free solutions.
 - Ren believes Sasuke is facing execution and returns to extract him. The execution report is false.
 - Sasuke's confinement is not an execution sentence. He chose to remain in custody while the post-war political and pardon process was settled.
-- All prior chapter approvals were revoked on 2026-12-25. Arc I v0.2 remains unapproved.
+- All prior chapter approvals were revoked on 2026-12-25. Arc I v0.3 remains unapproved.
 - Sasuke and Ren enter the process as claimants. The Arc II compact recognizes the Clan Chief and Clan Elder roles respectively.
 - The compact begins an audit and restoration process. It is not completed restitution.
 - Sasuke's formal pardon/release is distinct from his temporary physical release in Chapter 3 and from the restitution compact. His formal pardon is granted in expanded Chapter 10 (the former v0.4 Chapter 7).
@@ -47,19 +47,23 @@ The [13 approved AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#author
 
 | Chapters | Story state |
 |---|---|
-| 1 | Fresh Arc I v0.2; Ren descends into Konoha on an unverified execution rumour and collides with Naruto. Unapproved. |
-| 2 | Fresh Arc I v0.2; Ren reaches Sasuke, learns his confinement is voluntary, and stops the damage caused by his breach. Unapproved. |
-| 3 | Fresh Arc I v0.2; pursuit across the village, barrier delays and drains Ren without containing him, and Sasuke intervenes under controlled temporary release using Susanoo. Unapproved. |
-| 4 | Fresh Arc I v0.2; medical triage, injured guard, accountability, and terms for a deliberate conversation. Unapproved. |
-| 5 | Fresh Arc I v0.2; Sasuke gives a qualified account of the coup and massacre; Ren confirms his Temple of the Sun upbringing and Raiden name. Unapproved. |
-| 6 | Fresh Arc I v0.2; controlled assessment produces a brief, unexplained spatial distortion. No character identifies its cause. Unapproved. |
-| 7 | Fresh Arc I v0.2; Ren experiences ordinary Konoha under supervision, including Naruto's duties, Shikamaru's work, and Iruka's classroom. Unapproved. |
-| 8 | Fresh Arc I v0.2; one supervised district inspection exposes structural limits, fragmented Uchiha Police Force and property records, and an incomplete Warring States-era archive reference. Unapproved. |
+| 1 | v0.3, unapproved. A porter’s directions and a visible signature lead Ren to a possible prisoner. Naruto denies the rumour. |
+| 2 | v0.3, unapproved. Sasuke refuses extraction. Daichi is pinned once. Ren helps free him, then flees a binding order by the east stair. |
+| 3 | v0.3, unapproved. Naruto buys time for a supervised release. Sasuke swaps Ren into reach and the two capture him alive. |
+| 4 | v0.3, unapproved. Ren records his choice at the seal. Sasuke gives his reasons and asks for a childhood map. |
+| 5 | v0.3, unapproved. The massacre account changes the terms of staying. Ren and Sasuke agree to request the records. |
+| 6 | v0.3, unapproved. Maki takes the request. The separately authorized assessment ends in a spatial anomaly and separate testimony. |
+| 7 | v0.3, unapproved. The Jōnin Council advises Kakashi. A conditional walk tests the escorts and lets Naruto leave for duty. |
+| 8 | v0.3, unapproved. A supervised inspection yields a police stamp trail, a disputed address and a scrap of a historical index. |
 | 9 | Existing unapproved draft; formal restitution compact, access terms, oversight, and Clan Chief / Clan Elder roles. |
 | 10 | Existing unapproved draft; Sasuke's formal pardon and release, separate from the compact. |
 | 11 | Existing unapproved draft; first ordinary social gathering after release. |
 | 12 | Existing unapproved draft; first partial district handovers and repair work. |
 | 13–29 | Existing unapproved drafts; medical restoration, rehabilitation, Year 1 integration, and Hikari's discovery and awakening. No prose rewritten in Arc I v0.2. |
+
+## Movement and access in the v0.3 draft
+
+The Jōnin Council meets after the joint confrontation and the assessment, before Ren has any permission to circulate in Konoha. Hear the ward’s account and weigh injuries, damage, proof of identity, unfamiliar abilities, cooperation with Sasuke, foreign interest and the staffing costs of detention, expulsion or negotiation. The council advises. Kakashi decides. Preserve dissent, the open inquiry and a bounded trial walk subject to consent, medical clearance, two escorts, tower support and a return rule. The walk earns a review. District and archive access require a separate order.
 
 ## Timeline guidance
 

@@ -1,197 +1,173 @@
 # Chapter 6: The Tremor in the Pillars
 
-<small>Arc I · Draft v0.2 · Author review required · Not approved</small>
+<small>Arc I · Draft v0.3 · Unapproved</small>
 
-Tsunade examined Ren before the first assessment.
+At nine on the second morning after the breach, a records clerk named Maki came to the secure wing with two copies of a form that allowed room for one address.
 
-She did not ask whether he felt ready. She checked his pulse, listened to his heartbeat, tested the movement in his wrist, and pressed two fingers beneath his ribs. Ren sat on the examination bed and endured it without complaint.
+By ten she'd borrowed a ruler, turned both sheets over and drawn a table on the back. Sasuke had added the police headquarters to the list. Ren had added the little shrine at the river steps. Neither of them could remember which household had looked after it.
 
-"Your pulse is still irregular."
+Maki took their map away to have it copied. She promised to bring back the original even if every address on it proved wrong.
 
-"It has improved."
+Ren spent the rest of the day in the surgery with a wire taped to his chest.
 
-"That is not the same as normal."
+On the third morning Tsunade came in, looked over the long roll of paper beside his bed and said, "Which one of these is breakfast?"
 
-She wrote a note.
+He pointed.
 
-"The barrier drained you. The fight strained your chest. You are not going to prove anything by activating the Flame Cloak."
+"And this?"
 
-"I agreed to a limited assessment."
+"Stairs. They made me walk up and down twice."
 
-"Then we agree on the word limited."
+"This one here looks like you went up on your hands."
 
-Ren watched her close the folder.
+"Somebody told me what it would cost to replace the lift."
 
-"What are they trying to learn?"
+She gave him a sharp look. He kept a straight face until she caught sight of the orderly grinning behind him.
 
-"Whether the energy you use can be measured without provoking another incident. They need to understand what happened to the barrier."
+"Good. You'll be able to sit through half an hour at the barrier station. If I have to carry you back, you'll spend the next week looking at that ceiling."
 
-"They already know I crossed it."
+She peeled the tape off in one brisk pull.
 
-"They know you crossed it. They do not know how your energy interacted with the formation."
+"Did they tell you what they want me to do?" he asked.
 
-"Chakra and magic are the same energy."
+"They gave me a list. I've crossed most of it out."
 
-Tsunade looked up.
+***
 
-"That is what you told us. It does not mean our instruments can interpret how you shape it."
+Two guards took him across the enclosed service court to the barrier station. The windows of the assessment room had been bricked up except for a strip of glass at the top. Daylight fell in a narrow bar across a low table bolted to the floor.
 
-Ren said nothing.
+A woman in a grey work coat was scraping old ink off the table with a razor. She introduced herself as Nao, the specialist who'd been on the Yamanaka relay when he crossed the perimeter.
 
-She pointed toward the door.
+"I put you down as a fire bloodline I'd never seen before," she said. "My supervisor wants to know how I managed to miss the lightning."
 
-"You can attend. You cannot perform. If your pulse changes, the test stops."
+"I wasn't using it."
 
-The assessment room stood beside the barrier station. It had been cleared of furniture except for a low table, three sensor tags, and a water glass. A barrier specialist named A barrier specialist waited beside the instruments. Kakashi stood near the wall. Sasuke sat in a chair by the door, his left eye covered again by the temporary talisman seal. Naruto arrived with a report under one arm.
+"Would you mind telling him that when we're done?"
 
-Nao looked at Ren.
+She gave him the chair on the south side of the table. Tsunade pulled up a stool at his right elbow and fastened a pulse monitor around his wrist. Naruto took the bench beneath the high window. Kakashi stayed at the door with the guards.
 
-"We'll start with you at rest. No techniques. No deliberate shaping."
+The chair opposite Ren stood empty until the restraint team brought Sasuke in.
 
-"Understood."
+He sat with his right wrist secured to his belt and the dampening bands in place. One of his escorts set a padded box on the floor between his own boots.
 
-She placed the tags in a triangle on the table. Their inked surfaces faced inward. A faint hum passed between them.
+"He's here because I asked for a second reading," Nao explained. "The net at the yard measured an increase in the current going into the towers after your fire went out. I'd like to know if we're measuring what's in you or picking up something in the lines."
 
-Ren stood with his hands at his sides.
+"Why would he see anything different?"
 
-The first reading settled into a pattern. The specialist marked it on her board.
+"Because I can tell her where the chakra's going," Sasuke said. "If you sit still long enough."
 
-"Your baseline is stable."
+Kakashi crouched beside him. "You still willing?"
 
-"Good."
+"Yes."
 
-"Not ordinary. Stable."
+"Left eye only for the observation. Five minutes from the moment the last seal comes off. If either medic calls a halt, cover it immediately."
 
-Ren looked at the tags. "You wanted to measure it."
+The restraint specialist repeated the order, lifted the blindfold and began easing the paper loose with a wet brush. A second medic watched Sasuke's face. The specialist laid each strip in its own hollow in the box.
 
-"We are."
+Ren found it hard to watch the brush go so close to the eye. He was glad when Nao asked him to look down at the table.
 
-The second reading came when Nao asked Ren to let the energy gather near his palm without releasing it. He did so slowly. The air warmed. The tags brightened, then steadied.
+Three tags lay there in a triangle. A glass of water stood beside his left hand.
 
-The specialist frowned.
+"First, just breathe. Leave the fire alone."
 
-"Your output is changing the reading before you release anything."
+For a dozen breaths the ink crept along the edges of the paper at a steady pace. Then Nao slipped a fresh sheet beneath the tags and looked at Tsunade.
 
-"That is how it works."
+"Can we have the second part?"
 
-"Then we need a different baseline."
+"One breath. Warm your palm enough to dry a drop of water. Keep it against the table. If the beat changes, I stop you."
 
-She moved one tag farther from the others. The pattern shifted.
+Ren turned his palm up. Nao tipped a single drop out of the glass.
 
-Sasuke watched the instruments.
+He drew breath through his nose and let a thread of warmth run down his arm. The drop shrank. A faint tick came from the far corner of the table.
 
-"Try the same amount of energy without concentrating it in your hand."
+"Done," he said.
 
-Ren looked at him.
+"The current followed his hand," Sasuke said. "It's gone back now."
 
-"I can keep it close to my body."
+Nao bent over the paper. "Then why is this still moving?"
 
-"Do that."
+The water in the glass climbed one side.
 
-Ren drew the energy inward. The warmth around his palm faded. The readings dropped.
+Ren felt a pull deep in his chest, in the place where the first warmth of the day usually kindled when he woke. The ember rose to meet it with a slow, almost comfortable stretch.
 
-The specialist leaned closer.
+For one extraordinary moment he had the sensation of standing in a doorway, making room for somebody much larger to come in.
 
-"That's useful. It means the first measurement was picking up the concentration, not just the energy itself."
+The monitor stumbled.
 
-"Can we finish?" Ren asked.
+"Stop." Tsunade had his wrist in her hand. "Ren, look at me."
 
-"One more reading."
+He tried. Across the table Sasuke was staring past Ren's left ear.
 
-She reached for the third tag.
+"Get him away from there."
 
-The water in the glass trembled.
+Tsunade hooked a foot round the leg of Ren's chair and hauled him sideways. A single tag snapped up off the table and split down the middle. The water spilled over the rim.
 
-Ren felt the change beneath his sternum before he saw anything. A pressure, light but distinct, passed through the room. The ember inside him stirred as if something had moved close enough to disturb its stillness.
+The specialist had the first seal back over Sasuke's eye before the glass stopped rocking.
 
-A thin line appeared in the air behind Sasuke.
+"What was behind me?" Ren asked.
 
-It was no wider than a hair. The edges bent the light around it. The wall seemed to shift by a fraction, then return.
+Nobody answered. Tsunade was counting under her breath. He could feel his heart trying to fit two beats into the space of one.
 
-Naruto went still.
+The warmth sank back into him by degrees. It left him with a terrible longing to get up and stand where the chair had been.
 
-A gold flicker moved across his shoulder and vanished.
+He shut his hand round the edge of the table until the urge passed.
 
-Sasuke's visible eye fixed on the line.
+***
 
-"Stop the test."
+Naruto had been halfway off the bench when Kurama drove a pulse of chakra through him hard enough to light the room gold.
 
-The specialist pulled her hand away from the tags. One lifted from the table, turned once, and fell back with a sharp click.
+Now he sat alone on the steps inside the barrier station, a blank report balanced on his knee. Kakashi had sent them all to separate rooms to write down what they'd seen. He'd given Naruto the stairs because they'd run out of rooms.
 
-The line disappeared.
+*You nearly threw me through the ceiling.*
 
-Ren put a hand against his chest.
+*I was trying to get you away from it.*
 
-Tsunade was already moving.
+*Away from what?*
 
-"Sit down."
+Kurama took so long to answer that Naruto started to write.
 
-"I'm fine."
+*Remember the taste in the passage?*
 
-"Sit."
+The tip of Naruto's brush spread a black pool over the first square.
 
-He lowered himself into the chair. She checked his pulse. It had become fast and uneven.
+*That was Ren.*
 
-Kakashi looked at Nao.
+*I know what the boy tastes like now. This time something answered.*
 
-"What did you record?"
+*You sure?*
 
-"The tags lifted. The water moved. The third reading spiked, but I don't know whether the spike caused the distortion or followed it."
+A low growl ran through the place they shared.
 
-Sasuke looked at the empty air.
+*No.*
 
-"I saw a boundary."
+Naruto let the ink dry. Then he wrote down exactly what Kurama had said, including the last word.
 
-Naruto turned toward him. "What do you mean?"
+***
 
-"Something appeared where there was nothing. It did not behave like a normal space-time technique."
+An hour later Kakashi laid the reports side by side on the workbench in the barrier station. He had to weight the corners with tools. The paper from the pulse machine kept wanting to curl back up.
 
-Ren looked at Sasuke.
+The nearest guard had seen the water move and one tag jump. Nao had a ruined instrument and a trace that ran off the margin. Tsunade had marked the change in Ren's heartbeat with a red pencil. Naruto's report had a thumbprint in the ink.
 
-"Did you recognize it?"
+Sasuke had dictated three sentences to his medic before the escort took him back to the secure wing, both eyes covered again.
 
-"No."
+*There was a line between his left shoulder and the door. I could see the edge of the door twice through it. It closed before the seal touched my eye.*
 
-"Did it come from me?"
+Kakashi looked up at the actual door. Solid oak, a brass latch and a dent where somebody had once taken a swing at it.
 
-"I don't know."
+"Could you repeat the conditions?" he asked Nao.
 
-Tsunade kept two fingers against Ren's wrist.
+She glanced at the two halves of the tag. "Which ones?"
 
-"Then nobody is going to test it again today."
+A fair question.
 
-Nao gathered the tags. One had a hairline crack through the ink.
+Tsunade put a hand over the roll of paper. "He's back in the surgery. You can have my opinion on walking tomorrow. You can forget about another test."
 
-Kakashi looked at the damaged instrument.
+Kakashi had a request on his desk for four extra guards on each watch to cover a proposed holding site, a second from the hospital asking for the first four of them to bring in a missing patrol, and a third from the ward captain asking to be heard before anyone decided what to do with the man who'd put him in a hospital bed.
 
-"Record what each person observed. Do not combine the accounts into a conclusion."
+He took a clean sheet from Nao's stack.
 
-Naruto folded his arms.
+"Can your runner get to the hospital before they close the ward for the night?"
 
-"Could it happen again?"
+"Yes."
 
-"Possibly," Nao said. "We don't know what triggered it."
-
-Ren looked down at his hand. The warmth had faded, but the pressure beneath his sternum remained.
-
-Sasuke stood.
-
-"We should not treat it as a weapon until we know what it is."
-
-Kakashi nodded. "Agreed."
-
-Tsunade helped Ren stand.
-
-"You're finished for today."
-
-Ren looked toward the table. "The assessment is incomplete."
-
-"It can remain incomplete."
-
-He did not argue.
-
-Outside the room, the barrier station continued its work. A runner carried a report toward the Hokage's office. Two technicians replaced the cracked tag. The village had recorded another problem it did not understand, and no one had a name for it.
-
-Ren walked back toward the administration building under escort.
-
-The ember beneath his sternum had not returned to its previous stillness.
+"Tell Daichi I'll come to him. And ask the duty desk to call the Jōnin Council for eight tomorrow morning."

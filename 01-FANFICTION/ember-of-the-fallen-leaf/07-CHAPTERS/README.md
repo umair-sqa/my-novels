@@ -4,7 +4,7 @@ The active manuscript is organized by production arc. Chapter numbers remain con
 
 | Arc | Chapters | Focus | Folder |
 |---|---:|---|---|
-| Arc I — The Stranger in a Wounded Village | 1–8 | Arrival, Sasuke's agency, accountability, massacre truth, unexplained resonance, Konoha life, first district/archive investigation | [Open Arc I](ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/) |
+| Arc I — The Stranger in a Wounded Village | 1–8 | Arrival, Sasuke's agency, accountability, massacre truth, unexplained resonance, Jōnin Council and Konoha life, first district/archive investigation | [Open Arc I](ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/) |
 | Arc II — Names, Decisions, and Restitution | 9–12 | Formal compact, Sasuke's pardon, social re-entry, first district handovers | [Open Arc II](ARC-02-NAMES-DECISIONS-AND-RESTITUTION/) |
 | Arc III — A Body, a Choice, and Recovery | 13–20 | Sasuke's missing arm, medical research, informed consent, treatment, rehabilitation | [Open Arc III](ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/) |
 | Arc IV — The Year Between the Answers | 21–23 | Ren's integration, village life, accumulated restitution, approach to Year 2 | [Open Arc IV](ARC-04-THE-YEAR-BETWEEN-ANSWERS/) |
@@ -13,7 +13,7 @@ The active manuscript is organized by production arc. Chapter numbers remain con
 ## Manuscript rules
 
 - All chapters are unapproved unless the author explicitly approves the exact reviewed version.
-- Arc I Chapters 1–8 are fresh v0.2 drafts dated 2026-12-26.
+- Arc I Chapters 1–8 are fresh v0.3 drafts dated 2026-12-26.
 - The previous active Arc I drafts and the prior Chapters 7–8 are preserved under 10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/.
 - The pre-rebuild Chapters 1–6 from main remain preserved under 10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/.
 - Chapters 9–29 remain existing unapproved drafts. Their prose was not rewritten in this Arc I pass.

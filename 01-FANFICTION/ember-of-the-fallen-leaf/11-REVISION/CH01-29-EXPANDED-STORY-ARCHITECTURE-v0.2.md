@@ -1,7 +1,7 @@
  Negotiate the full restitution obligations in F04 as the price of long-term cooperation. Establish audit scope, evidence, deadlines, restricted access, disputes and oversight. Recognize Sasuke as Clan Chief and Ren as Clan Elder with internal authority. Keep pardon and actual handovers separate (F84). |
 
 **Version:** 0.2  
-**Status:** Active structural architecture; Arc I rebuilt as v0.2 on 2026-12-26; no chapter approval implied  
+**Status:** Active structural architecture; Arc I rewritten as v0.3 on 2026-12-26; no chapter approval implied  
 **Working branch:** `rebuild/ember-arc-01`  
 **Supersedes:** `CH01-20-RESTRUCTURING-PLAN-v0.2.md`, `CH02-20-DYNAMIC-STORY-ARCHITECTURE-v0.1.md`, and the earlier 20-chapter sequence for planning purposes  
 **Target:** 29 chapters for the arrival, restitution, recovery, and Hikari-awakening opening movement
@@ -25,9 +25,9 @@ The expanded structure currently uses **29 chapters** as a working sequence, not
 ## 2. Canon and approval safeguards
 
 1. All previous approvals for Chapters 1–29 were revoked by the author on 2026-12-25. No chapter in the active manuscript is approved.
-2. Chapters 1–8 have been freshly drafted as Arc I v0.2 on 2026-12-26. They remain unapproved and require author review.
-3. The immediately previous Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) are preserved byte-for-byte in `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`. The earlier pre-rebuild Chapters 1–6 and the missing Chapter 2 v0.3 history remain in `10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/` and the historical register; the v0.4 reconstruction is not represented as recovered v0.3.
-4. Chapters 9–29 remain the existing unapproved drafts. Their prose was not rewritten in this Arc I v0.2 pass; Chapter 9 begins Arc II.
+2. Chapters 1–8 have been freshly drafted as Arc I v0.3 on 2026-12-26. They remain unapproved and require author review.
+3. The v0.2 manuscript remains in Git at 137afec. The earlier Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) are preserved byte-for-byte in `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`. The earlier pre-rebuild Chapters 1–6 and the missing Chapter 2 v0.3 history remain in `10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/` and the historical register; the v0.4 reconstruction is not represented as recovered v0.3.
+4. Chapters 9–29 remain the existing unapproved drafts. Their prose was not rewritten in this Arc I v0.3 pass; Chapter 9 begins Arc II.
 5. Ren Uchiha is the protagonist's confirmed birth name; Raiden is his Temple of the Sun name. Hikari Uchiha is a separate historical character.
 6. Sasuke's detention is voluntary penance while the pardon process proceeds. The execution rumour is false. Temporary physical release, formal pardon, and restitution remain three distinct matters.
 7. Sasuke is Clan Chief; Ren is Clan Elder. The practical scope of both roles must emerge through work, consultation, and limits.
@@ -56,7 +56,7 @@ The current five movement boundaries are used as production arcs for manuscript 
 
 ## 3. Expanded 29-chapter sequence
 
-**Planning update, 26 December 2026.** Chapters 1–9 below describe the intended progression under the [13 approved AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#author-decisions-for-pr-63). No prose has been revised or approved by this update.
+**Planning update, 26 December 2026.** Apply the [13 approved AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#author-decisions-for-pr-63) and the approved Jōnin Council placement. The precise staging remains a draft. All chapters are unapproved.
 
 ### Arc I — The Stranger in a Wounded Village (Chapters 1–8)
 **Approximate span:** arrival through the second week
@@ -65,12 +65,12 @@ The current five movement boundaries are used as production arcs for manuscript 
 |---:|---|---|---|
 | 1 | The Stray Spark | Day 0 | Intelligence and deduction guide Ren to the vault. The execution rumour remains unverified. Establish the coordinate-based Array, Naruto’s interception and Kurama’s private unease (F08, F79, F81). |
 | 2 | Subterranean Descent | Day 0 | Confirm identity at contact. Sasuke refuses extraction and explains voluntary confinement. Track injuries, the shaped spear and why leaving the chamber still poses a threat (F80). |
-| 3 | Fire and Lightning | Day 0–1 | The barrier drains Ren. While danger persists, authorize Sasuke’s temporary release. Naruto and Sasuke coordinate to protect civilians and overpower Ren alive. Preserve his aerial edge, the limits of skeletal Susanoo and the cost difference between the spear and Laguna Blade. Restore restraints (F02, F80, F83). |
-| 4 | The Cost of the Breach | Day 0–1 | Triage and confrontation with the injured guard. Sasuke owns his revolution without claiming an Infinite Tsukuyomi plan. His personal refusal leaves departure terms to Kakashi. Track custody through the meeting (F32, F35, F84). |
+| 3 | Fire and Lightning | Day 0 | The barrier drains Ren. While danger persists, authorize Sasuke’s temporary release. Naruto and Sasuke coordinate to protect civilians and overpower Ren alive. Preserve his aerial edge, the limits of skeletal Susanoo and the cost difference between the spear and Laguna Blade. Restore restraints (F02, F80, F83). |
+| 4 | The Cost of the Breach | Day 0 | Triage and confrontation with the injured guard. Sasuke owns his revolution without claiming an Infinite Tsukuyomi plan. His personal refusal leaves departure terms to Kakashi. Track custody through the meeting (F32, F35, F84). |
 | 5 | The Truth of the Night | Day 1 | Distinguish witnessed history from later reports. Preserve Ren’s Temple upbringing, Raiden name and hidden personal loss. He stays for answers only. The massacre and confiscations motivate restitution demands (F04, F70). |
 | 6 | The Tremor in the Pillars | Days 2–3 | Separately authorize supervised Rinnegan unsealing and restore the seal afterward. Record each witness’s distinct experience under F57. Preserve Kurama’s uncertainty, the title and the unexplained cause (F59, F81). |
-| 7 | A Village That Wakes | Days 3–7 | Connect medical and security decisions to the supervised outing. Preserve the guard, Naruto’s obligations, Shikamaru’s work and Iruka’s classroom. Temporary residence leaves cooperation open (F04, F84). |
-| 8 | The Ashes Beneath the Archive | Week 2 | One authorized inspection with custody and records limits. Childhood recognition coexists with fragmented massacre memories. Unsafe structures, missing property and Uchiha Police Force transfers sharpen Ren’s conditions. Keep the incomplete Warring States clue (F04, F70, F84). |
+| 7 | A Village That Wakes | Days 4–6 | The Jōnin Council meets after the joint confrontation and the assessment, before Ren has any permission to circulate in Konoha. Hear the ward’s account and weigh injuries, damage, proof of identity, unfamiliar abilities, cooperation with Sasuke, foreign interest and the staffing costs of detention, expulsion or negotiation. The council advises. Kakashi decides. Preserve dissent, the open inquiry and a bounded trial walk subject to consent, medical clearance, two escorts, tower support and a return rule. The walk earns a review. District and archive access require a separate order. Preserve the patrol interruption and Iruka’s classroom.
+| 8 | The Ashes Beneath the Archive | Day 12 | One authorized inspection with custody and records limits. Childhood recognition coexists with fragmented massacre memories. Unsafe structures, missing property and Uchiha Police Force transfers sharpen Ren’s conditions. Keep the incomplete Warring States clue (F04, F70, F84). |
 
 ### Arc II — Names, Decisions, and Restitution (Chapters 9–12)
 **Approximate span:** Weeks 3–8 and the first district handovers
@@ -184,14 +184,4 @@ After drafting, check:
 
 ## 7. Revision status and next work
 
-This architecture supersedes the earlier 20-chapter plan. It does not mean the old v0.4 manuscripts have already been expanded or renumbered. Chapters 5–20 v0.4 remain unapproved source drafts and must be mapped into this structure selectively. New chapter files and revised numbering must be created in controlled batches, with old files retained or clearly marked as superseded until their replacements are complete.
-
-Recommended drafting batches:
-1. Chapters 5–9: immediate village life, documentary audit, public response, and compact.
-2. Chapters 10–12: Sasuke's formal release, social reintegration, and first physical restoration work.
-3. Chapters 13–17: Sasuke's disability, research, medical safeguards, and informed choice.
-4. Chapters 18–20: treatment and recovery in stages.
-5. Chapters 21–23: the lived first year and approach to the two-year point.
-6. Chapters 24–29: Hikari's archive trail, authorization, expedition, and awakening.
-
-Keep the PR open and draft. Do not merge or mark any new chapter approved without the author's explicit approval.
+Arc I v0.3 is ready for author review. The former v0.2 draft is preserved in Git at 137afec. Chapters 9–29 remain unchanged and unapproved. Check the Chapter 9 entry against the request for an inventory, the separate index request and the absence of a signed compact before revising Arc II. Previous chapters have no authority over approved decisions.

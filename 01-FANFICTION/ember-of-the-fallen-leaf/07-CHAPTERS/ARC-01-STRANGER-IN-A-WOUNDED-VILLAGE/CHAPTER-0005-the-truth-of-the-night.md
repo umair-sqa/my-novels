@@ -1,253 +1,219 @@
 # Chapter 5: The Truth of the Night
 
-<small>Arc I · Draft v0.2 · Author review required · Not approved</small>
+<small>Arc I · Draft v0.3 · Unapproved</small>
 
-The next afternoon, Sasuke chose the room.
+The following afternoon Ren found out he'd put his house on the wrong side of the lane.
 
-It was smaller than the one Kakashi had used the previous night. The windows opened onto an enclosed courtyard, and the table had only three chairs. A guard remained outside. No one had brought a file or a prepared statement.
+He'd stayed up drawing the district by the light over the washstand in his guarded room. At first he'd had trouble fitting the streets together. Then he'd remembered the route his mother took on market days, cutting through a neighbour's yard to save the long walk around the police wall. He'd filled in six houses after that.
 
-Ren arrived with his ribs still sore. The medic had cleared him to walk, not to use his techniques. He sat opposite Sasuke and kept his hands on the table.
+Now, in a little interview room off the secure wing of the eastern building, Sasuke turned the sheet until the police station faced him.
 
-Naruto had been invited, but he had not arrived yet.
+"If you went through here," he said, tapping the shortcut, "you'd have come out by the river."
 
-Sasuke looked at Ren.
+"We did. We bought fish there."
 
-"You wanted to know what happened to the clan."
+"Then the drain ran down this side."
+
+Ren traced the route with his finger. The water would have had to run uphill the way he'd drawn it.
+
+He rubbed out the square that was his home. The paper went thin under the eraser.
+
+"There's a family missing," Sasuke said.
+
+"The ones with the white dog?"
+
+"No. An old couple. He used to sharpen knives."
+
+Ren put the pencil down. He had no memory of them at all.
+
+The guard outside closed the little window in the door. For this meeting Kakashi had allowed Sasuke the use of his right hand, with the dampeners and ankle chain in place. The white strip over his left eye pulled slightly at the skin when he frowned.
+
+"What did they call you where you grew up?"
+
+"Raiden. There was a whole winter at the Temple of the Sun when I thought it meant come here."
+
+To his surprise Sasuke smiled.
+
+"The monks would point to a spot on the floor and say it until I stood there. Then one morning I heard them talking about me on the other side of a door."
+
+"Did you remember your own name?"
+
+"Always."
+
+He'd traced it in the steam on the bathhouse windows. On the underside of his sleeping board. Once, when the youngest novice had told him his family must be dead or they'd have come looking, he'd burnt it into the boy's door.
+
+He'd spent a month planing the wood smooth and could still have found the letters blind.
+
+"They taught you to fight like that?"
+
+"They taught me to breathe without setting fire to the bedding. The rest took longer."
+
+"Would anyone there know where you were found?"
+
+"One man might. Why?"
+
+"Because if somebody got you out, I want his name."
+
+The pencil lay between them. Sasuke picked it up.
+
+"When I came home that night the lights were out along the main street. I remember thinking I'd got back so late even the people who sold rice crackers had gone to bed. They always had a lamp burning over the tray."
+
+He marked the corner on the map.
+
+"I saw the first bodies here."
+
+Two short strokes. The pencil hovered, went a little farther down the street and stopped.
+
+"I can take you as far as my front door. After that you're going to have to take somebody else's word for most of what happened in the district."
+
+"Whose?"
+
+"My brother's, for one."
+
+Ren drew his hands off the table. "You spoke to him about it?"
+
+"Years later. By then I'd already watched him die fighting me."
+
+For a moment Ren thought he'd misunderstood the words. Sasuke waited, giving him time to make sense of them.
+
+"In the war," Ren said finally. "They brought people back."
 
 "Yes."
 
-"Then understand that I can only tell you what I know. Some of it I witnessed. Some of it I learned afterward. Some parts remain uncertain."
+"Did you ask him about us?"
 
-Ren nodded.
+The question came out so quickly it embarrassed him. Sasuke looked down at the six houses on the page.
 
-"Start where you can."
+"I asked him why he left me alive."
 
-Sasuke looked at him for a moment.
+Outside the window a woman shook out a wet towel and pegged it to a line across the yard.
 
-"Where were you raised?"
+"What did he say?"
 
-"At the Temple of the Sun. The monks who raised me called me Raiden."
+"That he'd made a bargain."
 
-"They taught you to use chakra?"
+Sasuke set the pencil beside the map, carefully, so it wouldn't roll.
 
-"The same energy. They taught me to shape it through breath, intent, and control of the body. Shinobi use their own methods."
+"The clan was planning a coup. My father was involved. I knew there were meetings. I used to hear them arguing when I was supposed to be asleep. I learned what the meetings were for long afterward."
 
-Sasuke studied him. "And you came here because you wanted to find the clan."
+"From Itachi?"
 
-"I came because I wanted to know whether anyone remained. Then I heard about you."
+"Some of it. The first person to tell me what the village had done wore a mask. He had uses for me and every reason to make me hate Konoha. I didn't get to put the question to my brother until the war."
 
-"And what do you intend to do if the clan's future is not what you imagined?"
+Ren watched the wet towel swell in the wind.
 
-Ren did not answer at once.
+"Which question?"
 
-"I don't know," he said. "I know I cannot let the name disappear without trying to build something after it."
+"Whether he'd been ordered to kill us."
 
-Sasuke looked toward the courtyard.
+The towel fell flat against the line.
 
-"Then you should listen before deciding what that something will be."
+"Yes," Sasuke said.
 
-He turned back to Ren.
+Ren found himself on his feet. The chair had gone over. Somebody tried the handle and Sasuke called, "Leave it."
 
-"The Uchiha were becoming isolated from the village leadership. The clan believed it was being watched and excluded. The village believed the clan was preparing a coup. Suspicion grew until each side treated the other's fear as proof."
+"Who?"
 
-"Was there a coup?"
+"Danzo. My brother could go down with the clan when the fighting started, or do it himself and buy my life."
 
-"There were plans. I was a child. I was not part of the discussions."
+"Who else gave the order?"
 
-"How did you learn about them?"
+"I don't know that anyone else did."
 
-"Afterward. From Itachi, from what I learned during the war, and from the records I could access. Those sources do not all cover the same things."
+"The Hokage?"
 
-"Then tell me what you know."
+"The Third wanted time to negotiate. Shisui tried to stop the coup. Danzo took one of his eyes. I know where that eye ended up. I can't tell you what the Third knew on the night, or what the other two elders knew."
 
-Sasuke continued.
+"Convenient for the Third."
 
-"Itachi was placed between the clan and the village. He was young, but he had been given responsibilities that should never have belonged to him. Shisui tried to prevent the conflict from becoming a massacre."
+"He's dead. I don't think he cares."
 
-"How?"
+"Convenient for the people still sitting in his offices, then."
 
-"I know he tried to influence the people involved. I know he lost an eye. I do not know every conversation that took place before he died."
+Sasuke's jaw worked once.
 
-Ren's fingers tightened.
+"Yes," he said. "It is."
 
-"And Itachi?"
+Ren went to the window. He could see a strip of the Hokage Monument above the eaves. As a boy he'd been able to pick out the Third from anywhere because of the hat.
 
-Sasuke lowered his gaze.
+"That man in the mask. How did he know?"
 
-"He was ordered to kill the clan. Danzo was responsible for that order. Itachi carried it out."
+"He helped Itachi. His name was Obito Uchiha. I saw him unmasked during the war. I never saw him on our street."
 
-"Why?"
+"Where is he?"
 
-"Because he believed it would prevent a wider war. He thought the village would survive if the clan disappeared. He also believed he could keep me alive."
+"Dead."
 
-Ren stared at him.
+The word came so easily to Sasuke. He must have said it a thousand times. Ren had a sudden, ugly impulse to make him say it for every house on the page.
 
-"Your brother killed your family to save you."
+He picked up the chair instead. One of the legs had split where it joined the seat. He put it against the wall.
 
-"That is one part of it."
+"What did Itachi do when he came to your room?"
 
-"One part?"
+"He didn't. I went looking for our parents."
 
-"Itachi made choices. Some were made under pressure. Some were his own. I won't turn him into a person who had no agency, and I won't pretend he had a free choice in every part of it."
+The chain under the table drew tight. Sasuke had tucked his feet back under the chair.
 
-Ren looked down at the table.
+"He was standing over them. My father was still on his knees."
 
-"And the masked man?"
+Ren had wanted the details. He'd thought if he could learn the order of things he might finally know whether his mother had been alive when he went up over the roofs.
 
-"Obito Uchiha assisted him. I learned that later. He was not acting as a village official. He had his own reasons, and I don't know all of them."
+He couldn't ask another question.
 
-"Did you see him?"
+For a long time the only sound in the room came from the pencil rolling back and forth under Sasuke's palm.
 
-"I encountered him. I learned his identity from what he told me and from what I later confirmed. I did not witness every part of the massacre."
+Then Sasuke said, "I loved him. I kept hoping he'd come home one day and have time to take me out to train. Some days I still think of something I want to ask him."
 
-Ren leaned back. The chair creaked beneath him.
+Ren heard himself say, "If he'd come to our door I'd have let him in."
 
-"How many people knew?"
+Sasuke caught the pencil and held it.
 
-"I don't know."
+"So would I."
 
-"How many of the elders?"
+***
 
-"I don't know."
+By the time the guard brought their meal the sun had left the courtyard. Ren stood at the windowsill to eat. Sasuke pushed the fish to one side of his tray and worked his way through the rice.
 
-"Did the Third Hokage know?"
+"Who's living in our houses?" Ren asked.
 
-"He knew there was a conflict. He tried to find a resolution. I do not know exactly what he was told about Danzo's decision before it happened."
+"Most of that part of the district is shut. The village took custody of the property and the police stores. I've asked for the transfer orders."
 
-Ren's expression hardened.
+"And?"
 
-"You're protecting him."
+"They sent a list of buildings too dangerous to enter."
 
-"No. I'm separating what I know from what I suspect."
+Ren turned round.
 
-"Convenient."
+"You asked them where our things went and they told you the roof might fall in?"
 
-"Maybe. But if you want the truth, you cannot make the missing parts up because you need someone to blame."
+"Three pages about the roof."
 
-Ren looked toward the window. A bird landed on the outer sill and pecked at the wood before flying away.
+A laugh got out of Ren before he could help it. It hurt all the way down his side.
 
-He had imagined the massacre as a single act, one order and one night. He had thought that finding the person responsible would give the dead a shape in his mind. Sasuke's account made it worse. There had been years of suspicion before the killing, people making decisions in rooms Ren had never seen, and gaps that remained even for the person who had survived it.
+"Tell Kakashi I'll stay while we find out what happened. If he wants me to put down roots here, I want the district back. The shrines. The money. Every scroll they took and the name of every man who helped himself to something he couldn't give back."
 
-"Why did you stay?" he asked.
+"Some of those men may be dead."
 
-Sasuke looked at him.
+"Then their names ought to be easy to get."
 
-"In custody?"
+"And if we get it all? What do you expect me to do?"
 
-"Yes."
+Come home. Live somewhere I can reach you in an afternoon. Have children who know what to call me.
 
-"Because I had tried to kill the Kage. Because I had attacked the village. Because I believed I could force the world into peace by controlling it. I had to answer for those things."
+The answers crowded so close together he nearly gave voice to the last one.
 
-"You saved the world."
+"You're the only person left who can....."
 
-"I also tried to take it from everyone."
+Sasuke waited.
 
-Ren did not reply.
+Ren put his bowl down. "I want to hear somebody call out Uchiha in the street and have to ask which one."
 
-Sasuke looked down at his remaining hand.
+For the first time since the guard had brought the trays Sasuke looked directly at him.
 
-"I don't expect the village to forgive me because I helped at the end of the war. I don't expect you to accept what I did. But I will not pretend that I was only a victim."
+"You could start by giving them your name."
 
-Ren studied him. The empty sleeve rested against the side of the chair. Sasuke did not hide it or draw attention to it.
+He slid the map across the table. Where Ren had rubbed the paper thin, Sasuke had drawn a small arrow to the opposite side of the lane.
 
-"What do you want now?" Ren asked.
+"There's a clerk coming at nine tomorrow to take my request again. I'll ask Kakashi to have her bring two copies."
 
-"To finish the process. To understand what happened to the clan. To decide what should happen to what remains."
-
-"And the clan's future?"
-
-"That depends on what we find and what the living want."
-
-"There are only two of us."
-
-"That is what you know."
-
-Ren's eyes narrowed.
-
-"Are you saying there are others?"
-
-"I'm saying we should not decide the future of a clan based on what we have not yet proved."
-
-Ren leaned forward.
-
-"I want the district restored. The records returned. The property accounted for. I want to know who gave the order and who helped carry it out. I want the name to mean something again."
-
-"Those are different goals."
-
-"They belong together."
-
-"Not necessarily."
-
-Ren's voice sharpened. "If we don't rebuild it, what is left?"
-
-Sasuke did not answer immediately.
-
-"People," he said at last. "What they remember. What they choose. What they are willing to build. A name is not enough."
-
-Ren looked away.
-
-He had carried the clan as an obligation for so long that he had never considered what it might mean to build it with someone who did not share his urgency.
-
-The door opened. Naruto entered, carrying a paper bag.
-
-"Sorry. I had to take a report to Kakashi."
-
-Sasuke glanced at the bag. "What's that?"
-
-"Food."
-
-"We already ate."
-
-"You did. Ren hasn't."
-
-Ren looked at him. "I can get my own food."
-
-"I know."
-
-Naruto placed the bag on the table. Inside were two rice balls and a small container of pickled vegetables.
-
-"I didn't know what you liked."
-
-"I didn't ask you to bring anything."
-
-"Good. Then you don't have to pretend you did."
-
-Naruto sat beside Sasuke.
-
-"Are you two finished?"
-
-Sasuke looked at Ren.
-
-"We're finished for today."
-
-Ren opened the bag. The food was still warm.
-
-"Thank you," he said, without looking at Naruto.
-
-Naruto shrugged.
-
-"Don't mention it."
-
-Sasuke stood. "Tomorrow, Kakashi will arrange the first meeting about the records. If you stay, you'll have to accept that the answers will take time."
-
-Ren looked at him.
-
-"I'll stay."
-
-"That is not the same as being allowed to do whatever you want."
-
-"I understand."
-
-"Do you?"
-
-Ren met his eyes.
-
-"I will not drag you out. I will not make decisions for you. But I will not leave the clan's history buried because the process is inconvenient."
-
-Sasuke considered him.
-
-"Then we have something to start with."
-
-Ren took one of the rice balls from the bag.
-
-Outside, the village continued its work. Somewhere beyond the courtyard, a hammer struck stone three times, paused, and began again.
+Ren wrote his name under the arrow. He had to go lightly with the pencil to keep the point from going through.

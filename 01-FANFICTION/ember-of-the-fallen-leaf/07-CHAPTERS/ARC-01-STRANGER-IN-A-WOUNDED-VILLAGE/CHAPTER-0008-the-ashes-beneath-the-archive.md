@@ -1,241 +1,243 @@
 # Chapter 8: The Ashes Beneath the Archive
 
-<small>Arc I · Draft v0.2 · Author review required · Not approved</small>
+<small>Arc I · Draft v0.3 · Unapproved</small>
 
-The Uchiha district was quieter than Ren expected.
+On the twelfth day after his return to Konoha, Ren went through the gate of the Uchiha district carrying a borrowed spoon.
 
-Kakashi had authorized one supervised visit. They could inspect the road, assess the condition of the buildings, and identify records already cleared for review. It was not an unrestricted return of the district or the archive. Maki had brought only the registers she was permitted to show.
+He'd asked the woman at the lodging house for the ugliest one she owned. She'd given him a little brass thing with a twisted handle and made him promise to bring it back.
 
-The gate stood open, but a temporary barrier blocked the road beyond it. Two workers were measuring a section of cracked wall. A third had set a stack of replacement braces beside a cart. The compound buildings beyond them showed dark patches where roofs had burned and pale rectangles where doors had been removed.
+Toma had watched him put it in his pocket. After the first walk Kakashi had heard both escorts separately, then allowed two more mornings on the same route. Yesterday Kakashi had sent a different order, good for a single day.
 
-Sasuke waited beside the barrier with Maki, a records clerk, and a village structural inspector.
+"If I have to write a report about that," he'd said, "you're doing the drawing."
 
-Ren stopped at the entrance.
+Now Toma and Seki were signing their names at a sentry box that Ren remembered as a shop selling sweet potatoes baked in hot stones. Somebody had put a shelf across the oven mouth to hold the duty books.
 
-"This is the district?"
+Beyond the box, a red rope barred the main street. Two workers were fitting a timber brace beneath the outward lean of a stone wall. A third hung a plumb line from the top and watched it swing over a chalk mark.
 
-"Part of it," Sasuke said.
+Sasuke was waiting on the safe side of the rope with his own escort. The black bands showed above his collar. His left eye was covered, his right wrist cuffed to his belt. One guard had tucked a folded cushion under his arm for the walk back, which seemed an odd kindness until Ren saw how the stiff leather of the belt dug into Sasuke's elbow.
 
-"Why is the road blocked?"
+Maki held up a sheet bearing the Hokage's seal.
 
-"The eastern wall is unstable. The inspector won't let anyone pass until the support is checked."
+"One visit. Both parties present. The western storehouse, the cleared roads and the documents on this list. Everybody out by three, including me."
 
-The inspector looked up from his measurements.
+"Can we get to the river steps?" Ren asked.
 
-"Not until the load is secured. The outer stones shifted when the old gate was cleared. If someone walks beneath that section, the wall could come down."
+"Ask the man with the string."
 
-Ren looked at the wall. A crack ran from the upper corner toward the foundation. He could see where the old mortar had separated.
+The inspector reeled in his line. "Depends how much that wall likes its new leg. You can go round the west side while we find out. Keep off the verandas. Some of them are hanging by the nails."
 
-"How long?"
+Ren could see the cut through to the river from where he stood. With one hand on the top of the wall he could have vaulted it without a spark of fire.
 
-"If the support holds, we can clear the lane this afternoon. If it doesn't, we brace it again and wait for another inspection."
+Sasuke was watching him.
 
-Ren looked at Sasuke.
+"What?" Ren said.
 
-"We could move the stones ourselves."
+"Nothing. I was wondering how long it would take you to ask if we could move the rope."
 
-"No," Sasuke said.
+He set off toward the western lane. Ren caught up with him at the first bend.
 
-The answer came without anger.
+The houses were smaller than he'd remembered. He could have reached the gutters on tiptoe. The upper storey of one leaned into its neighbour, eaves tangled like the teeth of two combs. In a yard behind a missing gate a stone basin lay on its side.
 
-"The inspector decides whether it is safe. We do not."
+There was a dark stain under the lip. Rain had collected in the hollow of the foot.
 
-Ren looked back at the wall.
+He knew, suddenly, how cold the stone would feel against his stomach if he leaned over it to float a leaf in the water.
 
-The inspector returned to his measuring cord. Maki opened the ledger she carried.
+"Did we live here?" he asked.
 
-"While we wait, we can review the property register."
+Sasuke came back a few steps. "I used to pass one like that on the way to school."
 
 "Here?"
 
-"The temporary office is inside the western storehouse. The building has been inspected. The floor is stable."
+"I don't know. There were three ways to school. Depended who I was trying to avoid."
 
-Sasuke nodded.
+Ren put his hand through the empty gate. The basin was well out of reach. He could see a shallow groove along the edge where a bucket handle might have rubbed.
 
-"Let's begin."
+For a moment he heard a woman calling him in to eat. He tried to hold on to the sound until he could tell whether she'd called him Ren or Raiden.
 
-They entered through a side gate. The path led past a row of houses with boarded windows and collapsed verandas. Some doorways had been cleared. Others remained blocked by fallen timber. Ren slowed near a small courtyard where a stone basin stood on its side.
+It went before he could be sure.
 
-He remembered no name for it. Only the shape of the basin, the worn lip, and the dark mark where water had once gathered.
+He took his hand back. "Will you help me find the drain?"
 
-Sasuke noticed him looking.
+***
 
-"Do you recognize it?"
+In the western storehouse Maki had laid their map under a sheet of clear glass. Beside it lay a survey of the district made eleven days after the massacre.
 
-"No."
+Ren put a fingertip on the arrow Sasuke had drawn.
 
-"Then don't decide what it was."
+On the survey the same plot bore a neat black stamp.
+
+*Unoccupied.*
+
+He read the next entry. The same word. And the next.
+
+"Who did they expect to answer the door?"
+
+Maki took off her spectacles. She cleaned one lens with the corner of her sleeve, looked at it and put the spectacles back on.
+
+"My job used to be counting people after evacuations," she said. "We'd put that down if we couldn't find anybody at the address. There should be a second book with the names of the people we were looking for."
+
+"Have you seen it?"
+
+"No. I found the receipt for it."
+
+She slid a narrow strip of paper onto the table, keeping a finger on the curling end. A clerk had signed for two household volumes, a bundle of tax slips and a box of personal seals. An inventory number followed the signature.
+
+"That number belongs to the village archive. I asked for the transfer register three days ago. It'll tell us which office last signed the volumes out."
+
+"Three days?" Ren said. "You had our request on the second morning."
+
+"I spent the first week looking under Uchiha. I found the receipt under abandoned property."
+
+Sasuke's chain gave a little jerk against the table.
+
+"Whose seal is that at the bottom?"
+
+"The receiving office."
+
+"I mean the one underneath."
+
+Maki passed him a magnifying lens. With his wrist fixed he couldn't bring it up to his eye. One of the guards moved the cushion under his elbow and Maki raised the slip instead.
+
+"That's the police fan," Sasuke said. "Turn it round."
+
+There it was, the fan inside the shuriken, half hidden under the newer stamp.
+
+"My father used to bring the stamp home with him when he was going straight out on patrol in the morning. My mother made him wrap it up because the ink got everywhere."
+
+He bent closer.
+
+"There's a chip in the lower point. I did that."
 
 Ren looked at him.
 
-"I wasn't going to."
+"I wanted to put it on my homework."
 
-"You were about to ask who owned it."
+"Did you?"
 
-Ren said nothing.
+"On the floor. On the mat. Everywhere except the homework."
 
-The western storehouse had a repaired roof and a new wooden door. Maki unlocked it and led them inside. Shelves lined the walls. Most were empty. A long table stood beneath the window, with two document cases and a sealed evidence box placed at one end.
+For a few seconds the three of them sat smiling over a receipt for the contents of a dead neighbourhood.
 
-"The district register is incomplete," she said. "Some volumes were moved after the massacre. Others were damaged by fire or water. We have copies of several entries, but the originals are held in different offices."
+Then Sasuke asked, "Who had it eleven days after he died?"
 
-"Who holds them?"
+Maki lowered the paper.
 
-"That is part of the review."
+The second case contained the inventory of the Uchiha Police Force. Keys, weapons, uniforms, storage scrolls, two cabinets of patrol records. The duty stamp appeared halfway down a page of office supplies. Beside it someone had written *retained for use*.
 
-Ren looked at the ledger.
+No signature. No date of return.
 
-"Then show us what you have."
+There were thirty more entries in the same hand.
 
-Maki opened the first case.
+"I want a copy of every one of these," Ren said.
 
-The property register listed household names, building numbers, and the condition of each structure after the massacre. Some entries were clear. Others had been crossed out and rewritten. Several buildings had no recorded owner.
+"I can certify the page numbers today. Copies have to go through the office holding the originals. Some of the patrol books name informants who may still be alive."
 
-Ren pointed to one.
+"Then cover the names."
 
-"Why is this house listed as unoccupied?"
+"I'll put that in the request."
 
-"Because no one was recorded as living there when the district was surveyed."
+"And the techniques? The accounts at the bank? Who took the keys to the shrines?"
 
-"That doesn't mean it was empty before."
+Maki opened her notebook to a clean page. "Slow down. I write with one hand."
 
-"No," Maki said. "It means the survey did not establish who lived there."
+"So do I," Sasuke said. "Give me a brush."
 
-Sasuke leaned over the page.
+The guard checked the order before he released the short tether from Sasuke's belt. The cuff stayed on. Maki moved the records to her side of the table and gave him a sheet of ordinary paper.
 
-"Is there an earlier household register?"
+At the top he wrote *Property held for the Uchiha clan*.
 
-"There's a reference to one. The volume itself is not in this collection."
+Under it Ren had him add *Property used up, sold or lost while in village custody*.
 
-"Where is it?"
+"Someone has to answer for that too," he said.
 
-"The transfer record points to the old archive inventory."
+Sasuke dipped the brush again. "Who settles a claim if the office that took it is the one deciding whether to give it back?"
 
-"Then we need that."
+"Somebody we both agree to."
 
-"I have requested it."
+"Put that down," Maki said. "It'll save you getting your first complaint delivered to the man you're complaining about."
 
-Ren looked at her. "When?"
+***
 
-"Three days ago."
+At half past two the inspector gave them fifteen minutes on the river lane. The guard clipped Sasuke's tether back to his belt before they left the storehouse.
 
-"Why hasn't it arrived?"
+The mulberries were gone. Their roots had lifted the paving in long ridges, and a sapling had forced its way up between two stones. Ren followed the slope until he found an iron grate choked with leaves.
 
-"Because the request is still being reviewed."
+He squatted and fished the spoon out of his pocket.
 
-Ren closed the ledger.
+Toma gave a long-suffering sigh.
 
-"How many offices have to approve a single book?"
+"I promised the landlady I'd wash it."
 
-Maki did not take offence.
+"That's between you and her."
 
-"That depends on where the book was moved, whether it was classified, and whether it is evidence in another review. I cannot tell you more until I have the transfer record."
+The first scoop brought up black mud. The second caught on something at the back of the drain. Ren turned the spoon sideways without thinking, slid it along a little ledge inside the opening and lifted.
 
-"You're asking us to wait for a record that tells us where the records are."
+A thin iron flap swung up. Stale water rushed past his fingers.
 
-"Yes."
+He sat back on his heels.
 
-Ren stared at her.
+There had been a trick to keeping the flap open. A pebble the size of a plum, wedged in at the right corner. His mother had kept one on the step so he wouldn't have to find a new one every time it rained.
 
-Maki met his eyes. "I know how that sounds. I also know that if I send you to the wrong office, the people there will refuse access and the request will start again. I'd rather get it right."
+Behind him the stone step was still there.
 
-Sasuke turned another page.
+He looked for the pebble.
 
-"Continue."
+He was still looking when Sasuke sat down beside him.
 
-The next folder contained the inventory of the Uchiha Police Force. Weapons, patrol equipment, storage keys, training materials, and records of property held by the clan's police headquarters. Several items were marked as transferred to village custody after the massacre.
+"I know," Ren said. "Anybody could have lived here."
 
-Ren read the entries twice.
+"What's her name?"
 
-"These were not returned?"
+Ren turned.
 
-"Not all of them."
+"Your mother. If we get the book, I'll need to know who to look for."
 
-"Why?"
+For days he'd been saying *the clan* to anybody who would listen to him. He'd stood in front of strangers and demanded houses, money, a strip of riverbank. He'd thought he could manage one name in front of the one man who might remember her.
 
-"Some were consumed or damaged. Some were reassigned. Some were recorded as missing."
+Sasuke waited until he could.
 
-"Who authorized the transfers?"
+Then he repeated it back to him, very softly, to get the sound right.
 
-"The original inventory refers to separate transfer slips. I don't have them."
+***
 
-Sasuke looked at Maki.
+They returned to the storehouse with mud on their sandals and ten minutes left on Maki's clock.
 
-"Are the transfer slips included in the request?"
+She'd found something folded into the back of the police inventory. A copyist had used the blank side of an old index slip to total the number of keys. The figures showed through when she held it to the light.
 
-"Yes."
+"Does either of you know why a police clerk would have a reference to a sealed register from the Warring States period?"
 
-Ren tapped the table.
+Maki held the lens up for Sasuke. "Can you read the shelf mark?"
 
-"Then we wait again."
+"The first half. The rest used to be on this corner."
 
-"We work on what we have," Sasuke said.
+The paper had torn along a fold. Under the surviving characters a small inked hand pointed to a second entry on the following leaf.
 
-Ren turned toward him.
+"The key count continues on the next sheet," Maki said. "The index doesn't. This piece came here as scrap."
 
-"How can we know what belongs to us if the records are missing?"
+Ren thought of the household rolls filed among abandoned property. A man short of paper could have torn up a whole book of their history to count keys on the back.
 
-"We can't. Not yet."
+"What happens to the other sheets when you've finished counting?"
 
-"That is the point."
+"If you're tidy? You tie them up with the keys."
 
-"Then the point is to find the records. Not to pretend we already know what they say."
+Sasuke turned to the page they'd marked that morning. Three wooden key cabinets had gone to village stores. One had been recorded as missing.
 
-Maki kept her attention on the ledger, giving them room to disagree.
+"Can we ask for the original index as well as the transfer register?" he asked.
 
-A knock sounded at the door. The structural inspector stepped inside.
+Maki wrote the second request underneath the first. She slipped the scrap into a clear sleeve, laid it flat in the case and closed both catches.
 
-"The eastern support is holding. The lane can be opened, but the upper wall remains closed to foot traffic. I want a brace left in place until the next inspection."
+Out at the gate Toma handed Ren a rag for the spoon. The workers had left the brace in place and stretched the rope across the road again.
 
-Sasuke nodded.
+"Do you still want the whole district?" Sasuke asked.
 
-"Agreed."
+"Yes. And if we settle here, we decide what happens inside our own houses. I won't have them choosing who holds that stamp again."
 
-The inspector marked the restriction on his sheet and left.
+"Good. Bring the list when we meet Kakashi."
 
-Ren looked toward the window. Beyond it, workers were moving the first cart through the cleared lane. The wheels rattled over uneven stone. A man stopped to adjust a brace before allowing the cart to pass.
+The guards opened the gate. Sasuke waited for Ren to come level with him.
 
-The district was not being returned in a single gesture. It was being made safe one section at a time.
+"I want to go through the key cabinets myself," he said.
 
-Maki turned to the last document in the case.
+"For the rest of the index?"
 
-"This is a cross-reference from the old archive inventory. The handwriting is difficult to read. It may refer to a sealed historical register."
-
-Sasuke leaned closer.
-
-"How old?"
-
-"The index dates the entry to the Warring States period. The storage location is incomplete. There is a second reference, but the page that should explain it is missing."
-
-Ren read the line.
-
-The entry did not name a person. It did not explain why the register had been sealed or who had moved it. It was only a reference to a record that should have been somewhere else.
-
-"Can we request the original index?" he asked.
-
-Maki closed the case.
-
-"That is the next request."
-
-"Then send it."
-
-"I will."
-
-Sasuke looked at the page once more.
-
-"Make a copy. Preserve the original exactly as it is. No corrections until we know who wrote it."
-
-Maki nodded and placed a protective sheet over the entry.
-
-Ren watched her secure the document.
-
-He had come to Konoha believing the truth would be hidden in one place, guarded by one person, waiting for him to break through a door. Instead, it was scattered across offices, damaged ledgers, missing transfer slips, and memories that did not always agree.
-
-The district had not been returned.
-
-The archive had not been opened.
-
-But for the first time since his arrival, they had found a record that led somewhere beyond the night of the massacre.
-
-Ren looked at the incomplete reference.
-
-"Find the next page."
+"For my father's stamp."
