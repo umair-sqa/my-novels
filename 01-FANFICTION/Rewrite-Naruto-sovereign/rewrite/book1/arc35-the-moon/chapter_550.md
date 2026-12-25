@@ -38,21 +38,23 @@ The Second Sun.
 
 ---
 
-They had found it on the Ashen Plain, by accident, four years ago.
+They had found it at the Hollow, by accident, two years ago.
 
-It was the day after the burning well.
+It was the night after the burning well.
 
-Akane had come out of the well with her new eyes and her ribs of light, and the Furnace Wolf had come for all of them across the burnt plain, a pack-mother of fire-beasts the size of a hill, and the nine had been too tired to run. So they had stood in a ring on the ash.
+Akane was lying on the sand in wet cloths with her new eyes shut. The nine were round her. And the gas under the black water had caught again, with nobody near it, and climbed the shaft in a column a hundred feet high and leaned toward the tents.
 
-And an Enjin boy from the Waterfall, who had come with them because nobody else would, had put his hands out to both sides, without thinking, and taken the hands of the two nearest, and the ring had closed hand to hand right round, nine of them and the Enjin boy, as they held hands for one breath every morning on the curb.
+The nine had been too tired to run. So they had stood up in a ring on the sand, with Akane held upright in the middle of her place.
+
+An Enjin boy from the Waterfall, who had come out with Sand's water carts, had put his hands out to both sides, without thinking, and taken the hands of the two nearest. The ring had closed hand to hand right round, nine of them and the Enjin boy, as they held hands for one breath every morning on the curb.
 
 And something had happened.
 
 Nine fires had gone up out of nine people into the Enjin's link, and the link had braided them, strand into strand, a rope.
 
-And above the ring, over the burnt plain, a sun had come up. A second sun. Small, white, terrible. It had come down on the Furnace Wolf, and there had been no more Furnace Wolf.
+And above the ring, over the black desert, a sun had come up. A second sun. Small, white, terrible. It had come down on the burning well, and there had been no more fire.
 
-They had never done it again, in four years. Kakashi had told them not to unless the world was ending.
+Temari had written one line about it to Kakashi and shown it to nobody else. They had never done it again. Kakashi had told them not to unless the world was ending.
 
 "Shun," said Akane. "Is the world ending?"
 
@@ -68,7 +70,7 @@ The Mirror came after her. Its Susanoo filled the tunnel from wall to wall, ribs
 
 Akane came out of the gallery mouth into the street on her hands and knees.
 
-The nine were waiting. In a ring, in the middle of the street, in front of the empty houses. Ren, Shun, Hotaru, the five others. And in the gap in the ring, waiting for her, a Waterfall Enjin with his hands held out to both sides.
+The nine were waiting. In a ring, in the middle of the street, in front of the empty houses. Ren, Shun, Hotaru, Natsu, Suzu, and the three from the bone clan. And in the gap in the ring, waiting for her, a Waterfall Enjin with his hands held out to both sides.
 
 Ryō. Sixteen, afraid only of his grandmother, with dried blood still under his nose from the crater floor.
 
@@ -82,7 +84,9 @@ The ring closed.
 
 It was like the curb in the mornings, and then it was not.
 
-Nine fires went up out of nine people. Akane's own fire, the Ember fire, hot enough to melt a blade. Shun's small fierce one. Ren's, which was steady. Hotaru's, which was strange and pale. The six others, each different, each known. Nine fires, going up into Ryō's link, through his clasped hands, and the boy gasped and went white and held on.
+Nine fires went up out of nine people. Akane's own fire, the Ember fire, hot enough to melt a blade. Shun's small fierce one. Ren's, which was steady. Hotaru's, which was strange and pale. Suzu's, with frost at the edge of it. Kaito's, deep down in the bone.
+
+The three others, each different, each known. Nine fires, going up into Ryō's link, through his clasped hands, and the boy gasped and went white and held on.
 
 And the link braided them.
 
@@ -92,7 +96,9 @@ A sun came up.
 
 Small. White. Silent. A ball of fire no bigger than a house, which all the city saw. On every bridge and every tower, people stopped where they stood and turned their faces up to it. At the north mouth Darui's storm riders shaded their eyes.
 
-In the long hall, Natsu stopped reading. hanging in the air above the street, brighter than the silver lamps, brighter than the hard light outside the crater, so bright that the shadows of every tower in the city swung round and pointed the other way.
+In the long hall, the clerk who was reading for Natsu stopped in the middle of a name.
+
+It hung high over the street, brighter than the silver lamps, brighter than the hard light outside the crater, so bright that the shadows of every tower in the city swung round and pointed the other way.
 
 The Mirror came out of the gallery mouth in Akane's Susanoo, and lifted its blank face to it.
 

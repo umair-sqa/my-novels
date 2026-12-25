@@ -12,15 +12,15 @@ He read every one.
 
 ---
 
-The register room had been a Hyūga counting house before the war.
+Natsu had moved the register out of the little scribes' room under the long hall when the tree came down through the stair.
 
-It was a long low room cut into the rock of the third gallery, with a window at one end that looked out over the bowl and shelves on every wall, and a desk the length of the room.
+The new room was long and low, cut into the rock of the third gallery, with a window at one end that looked out over the bowl and shelves on every wall, and a desk the length of the room.
 
 A Leaf carpenter had made it for Okabe in the bench-house years ago, out of planks from a broken cart, and in March it had come up through the arch in four pieces.
 
 In the bench-house Okabe had sat at the window end. Up here, Natsu had put the window end where the window was, and sat there.
 
-He had not meant to. In October, after the cough took Okabe, Natsu had come into the bench-house room on the first morning and sat at the other end, the door end, where he had always sat. He had sat there for a week.
+He had not meant to. Two years ago, on the morning after they buried Okabe, Natsu had come into the bench-house room and sat at the other end, the door end, where he had always sat. He had sat there for a week.
 
 And then one morning he had come in and the window end was empty and the light was on the desk there, and the register lay open where Okabe had left it, and Natsu had found himself walking down the room and sitting down in the old man's chair before he had decided anything.
 
@@ -28,11 +28,13 @@ It still creaked on the left. He had never fixed it. He was not going to.
 
 ---
 
-The register was four books now.
+The war register was four books now.
 
-The first was Okabe's. It began on the first day of the war, in Okabe's neat, upright brush, and ran to the eleventh of October, where the hand changed in the middle of a page. Natsu's hand was larger and leaned forward. He had tried for a month to make it lean less, and then had given up.
+The first began on the first night of the war, but the columns in it were older than that. Okabe had ruled them himself, the winter before he died, and left them empty, and told nobody.
 
-The second and third books were Natsu's. The fourth he had begun on the first of May, with the truce. Across the top of its fourth page, above the columns, in letters larger than the rest, was written *Ishiki. Who held.*
+Natsu had found them when he needed them. His own hand looked wrong between those lines. It was rounder, and it leaned forward. He had tried for a month to make it lean less, and then had given up.
+
+The second and third he had ruled for himself. The fourth he had begun on the first of May, with the truce. Across the top of its fourth page, above the columns, in letters larger than the rest, was written *Ishiki. Who held.*
 
 He had written that on the fifteenth, the night Jigen opened his eyes. He had not known what else to put.
 
@@ -88,15 +90,15 @@ Okabe would have done it too, Natsu was fairly sure. He would have sniffed and s
 
 ---
 
-The worst day was the twenty-seventh. Those were the station lists.
+The worst day was the twenty-seventh. Those were the moon lists.
 
-Natsu had known they would be bad. He had been in the Gate Hall that night, the third of February, when Station Three went, and watched the plates. But a number on a plate in the dark was one thing, and a list was another.
+Natsu had known they would be bad. He had read those names aloud in the long hall, a night at a time, on the evenings they fell. But a page in the evening was one thing, and a list was another.
 
-Station Three alone was nine thousand names.
+The north gallery alone was nine thousand names.
 
-He read them in the morning. He read them aloud, under his breath, because that was how Okabe had done it. *A name is meant to be said. Writing it down is only half.* Tadashi, who had been station chief.
+He read them in the morning. He read them aloud, under his breath, because that was how Okabe had done it. *A name is meant to be said. Writing it down is only half.* Tadashi, who had been a battalion captain.
 
-Nobue. Ikuma. Then nine thousand others, clerks and cooks and shield crews and kindled farmers from the Fire plains who had gone up in the first winter to keep the lamps.
+Nobue. Ikuma. Then nine thousand others, clerks and cooks and shield crews and kindled farmers from the Fire plains who had walked up the bridge in March with their packs on their backs.
 
 Hinata came at noon and took a stool at the door end of the desk without speaking, and when he lost his voice in the afternoon she took the list from him and went on, in her soft clear voice, without being asked, until it was done.
 
@@ -144,7 +146,7 @@ She looked at his face. Then at the paper in his hand. She folded the sheet slow
 
 "It's done."
 
-"He always said he'd finish it." She came down the garden to him. She was small and quick, with ink on her fingers from the girls' lessons. She had cooked for the bench-house in the first winter, and Okabe had eaten at her table every week for eighteen years.
+"He always said he'd finish it." She came down the garden to him. She was small and quick, with ink on her fingers from the girls' lessons. She had cooked for the bench-house in the first winter, and Okabe had eaten at her table every week for sixteen years.
 
 "He used to say, Sae, when it's done I'll come and sit under the tree and you can bring me tea and I'll never count anything again."
 
@@ -164,7 +166,7 @@ Sae poured the tea. She did not ask about the number. She asked about the moon, 
 
 When he left again for the arch, at the gate, she put her hand on his sleeve.
 
-The older girl had walked him down the lane that far. She was twelve or so, with Natsu's own long jaw, and she had barely spoken since lunch. Now she stood beside her mother with her arms folded.
+The older girl had walked him down the lane that far. She was twelve or so, with her mother's long jaw, and she had barely spoken since lunch. Now she stood beside her mother with her arms folded.
 
 "Can I see it?" she said. "The book. Sometime."
 

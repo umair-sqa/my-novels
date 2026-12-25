@@ -104,7 +104,7 @@ For years he had believed that was the choice. Keep it in. Keep her down.
 
 Daichi had said something to him from the frame, five minutes ago, with his arm opened and his face gray. Five words. Nobody else had heard.
 
-*It's ours. She's dead. Ours.*
+*It's ours. She's gone. Ours.*
 
 ---
 
@@ -130,7 +130,7 @@ It tried to pull its hand back. The bone held it. It tried to stab with the need
 
 "Give it," the Smith said. "That's mine, you're mine, she's mine..."
 
-"She's dead," said Kaito. "This is mine."
+"She's gone," said Kaito. "This is mine."
 
 ---
 
@@ -144,7 +144,7 @@ She had the steel sleeve in her hands, and she had it on him, there in the middl
 
 Daichi screamed, once, and drove the steel arm into the Smith's side.
 
-The arm went in. And out of the elbow, where the seal glowed, out of the last of Daichi's own bone, a spur came. The spur he had counted to thirty in the frost to hold. It came out through the slot Masu had left in the steel for it years ago, long and white and thin, black at the very tip.
+The arm went in. And out of the elbow, where the seal glowed, out of the last of Daichi's own bone, a spur came. The spur he had counted to thirty in the frost to hold. It came out through the slot Masu had left in the steel for it, long and white and thin, black at the very tip.
 
 It went into the Smith beside Kaito's.
 

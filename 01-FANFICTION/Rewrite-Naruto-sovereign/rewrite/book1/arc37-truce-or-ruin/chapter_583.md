@@ -158,7 +158,7 @@ They fell.
 
 They fell slowly, at first. Things fall so on the moon. Sasuke held Naruto against his chest with both arms and they drifted away from the falling flower, out into the black, turning.
 
-He saw the sun go past. The Earth. The crater, far below, gray and broken, with the dark gate ring in it and the gray trunk rising out of it, and on the rim the small green square of the empty post.
+He saw the sun go past. The stars. The crater, far below, gray and broken, with the dark gate ring in it and the gray trunk rising out of it, and on the rim the small green square of the empty post.
 
 Then faster.
 

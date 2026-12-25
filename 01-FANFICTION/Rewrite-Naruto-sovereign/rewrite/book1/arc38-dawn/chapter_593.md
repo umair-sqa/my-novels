@@ -60,7 +60,7 @@ Perhaps he had not. Or had, and could not remember. It came to the same thing.
 
 "It's all right," said Jigen. He was sitting on a rock with a rice ball in his hands, turning it to look at it. "I don't mind. I've been asked a great deal, these last weeks. Everybody wants to know." He took a careful bite and chewed it.
 
-"I don't remember. That's the truth. I remember the shrine. I remember being younger, and coming to it. I remember the roof leaking in the north corner over the altar every time it rained, and putting a bowl under it. 
+"I don't remember. That's the truth. I remember the shrine. I remember being younger, and coming to it. I remember the roof leaking in the north corner over the altar every time it rained, and putting a bowl under it."
 
 He paused, and balanced the rice ball on one knee.
 
@@ -78,7 +78,9 @@ Jigen turned the rice ball over in his hands for a while.
 
 Lee found his throat had gone tight. He turned toward the sea.
 
-He thought of Gai, for no reason. Gai at the foot of the east stair on the tenth of May with his chest heaving, after, saying, *The ones who hold never get thanked, Lee. It's the mark of the real thing.* And Lee had said, *That's terrible, Sensei,* and Gai had roared, and slid down the wall to the stair, still roaring.
+He thought of Gai, for no reason. Gai at the end of some long day years ago, flat on his back on a field with his chest heaving, saying, *The ones who hold never get thanked, Lee. It's the mark of the real thing.* And Lee had said, *That's terrible, Sensei,* and written it down anyway.
+
+And Gai had roared with laughter at the sky until the birds left the trees.
 
 "Then he'd want the roof fixed," said the boy suddenly. "Ishiki. If he held the moon up, he'd want your roof to not leak."
 
@@ -108,9 +110,9 @@ He went through the gap in the wall and up the path, slowly, and pushed open the
 
 ---
 
-It was a mess inside. Of course it was. Twenty years and more.
+It was a mess inside. Of course it was. Nine years and more.
 
-The north corner of the roof had come in altogether at some point and been patched by somebody, badly, with planks and a sheet of tarred canvas, and the patch had rotted too. Rain had come in for years. The floor mats were black with it and soft underfoot.
+The north corner of the roof had come in altogether at some point, and been patched by somebody, badly, with planks and a sheet of tarred canvas, and the patch had rotted too. Rain had come in for years. The floor mats were black with it and soft underfoot.
 
 The altar was there under the hole, a plain wooden shelf, with a dish on it for offerings and a little carved figure that might once have been a fox. In front of the altar, on the ruined mat, stood a wooden bowl.
 
@@ -134,7 +136,7 @@ Lee and Jigen both turned to look at him. The boy was standing in the doorway wi
 
 "We could," he said again. "Father knows how. He fixed the roof on the shelter when the hail came. In the winter. I wrote it to you, Father. In the January letter."
 
-"I remember," said Lee. He did. Every word of every letter. He had read them in the trenches on the moon by lamp, and on the stations, and in the field hospital with four broken ribs, and kept them in an oilskin inside his vest. Fifty-one letters. "It was a different roof."
+"I remember," said Lee. He did. Every word of every letter. He had read them in the trenches on the moon by lamp, and on the stations, and in the field hospital with four broken ribs, and kept them in an oilskin inside his vest. Thirty-five letters. "It was a different roof."
 
 "A roof is a roof." The boy lifted his chin. "You wrote me that. In your answer."
 
@@ -162,13 +164,13 @@ When the last tile was in, Lee came down off the roof and stood back beside his 
 
 ---
 
-Behind them the sun sank toward the hills, long and gold. The sea had gone dark blue. Out on the water the first stars were coming, and low in the east, pale and huge over the edge of the sea, the moon was rising.
+Behind them the sun sank toward the hills, long and gold. The sea had gone dark blue. Over the water the first stars were coming, and high up among them, white and half full, hung the moon.
 
 Jigen got up off the wall.
 
 He went to the bell by the door.
 
-He stood beside it with his hand on the rope and looked out at the moon coming up over the water, white and full and quiet, with a city on it now, and air, and a dead tree that the wind was taking away a flake at a time. He stayed there a long time.
+He stood beside it with his hand on the rope and looked up at the moon over the water, white and quiet, with a city on it now, and air, and a dead tree that the wind was taking away a flake at a time. He stayed there a long time.
 
 "Up there," he said. "That's where I woke."
 
@@ -178,7 +180,7 @@ He stood beside it with his hand on the rope and looked out at the moon coming u
 
 "It is now."
 
-Jigen nodded. He watched it rise a little higher. Then he turned to the boy.
+Jigen nodded. He watched it a little longer. Then he turned to the boy.
 
 "Would you like to ring it?" he said. "The bell. Somebody should. It's evening. It's been a long time since anybody rang it in the evening."
 
@@ -186,6 +188,6 @@ Lee's son looked up at his father. Lee nodded.
 
 The boy put his notebook carefully into his tunic. He took the rope in both hands. He looked up at Jigen, and Jigen smiled at him and put his own old hand on the rope too, above the boy's, and together they pulled.
 
-The bell rang out over the headland, deep and green and slow, out over the dark sea toward the rising moon. It rang again. And again.
+The bell rang out over the headland, deep and green and slow, out over the dark sea, under the moon. It rang again. And again.
 
 And the note carried over the water and was very small against all that space, and went on anyway, and Lee stood on the turf with his sleeves rolled and his hands black with moss and listened until it stopped.

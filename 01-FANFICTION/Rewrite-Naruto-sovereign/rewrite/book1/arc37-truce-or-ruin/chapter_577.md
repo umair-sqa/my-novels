@@ -46,7 +46,7 @@ For a moment she stayed silent. She glanced down the corridor toward the long ha
 
 They went down through the root channels.
 
-The roots had stopped growing on the eleventh. Hotaru had felt it, and Kurotsuchi, and Ishiki himself. Far off through the folds, one strand of the tree had chilled and gone dry when the boy woke the three hundred on Cedarfall and the old tree there died.
+The roots had stopped growing on the eleventh. Hotaru had felt it, and Kurotsuchi, and Ishiki himself. Far off through the folds, one strand of the tree had chilled and gone dry when the boy woke the two hundred on Cedarfall and the old tree there died.
 
 The moon tree had shuddered for a whole day. Then it had gone still, and drawn in on itself, and begun to drink harder from what it still had.
 
@@ -80,7 +80,7 @@ Hinata said nothing.
 
 "I came here afterward," said Ishiki. "Eventually. Thousands of years afterward. I came to this world because it was the one the eldest had always wanted most, and I thought someone ought to be here when it came."
 
-Jigen's tired face smiled. "I was very weak by then. I took the little monk because he was kind and nobody would notice. I'm sorry for that. I've been sorry for nineteen years."
+Jigen's tired face smiled. "I was very weak by then. I took the little monk because he was kind and nobody would notice. I'm sorry for that. I've been sorry for nine years."
 
 ---
 
@@ -130,11 +130,11 @@ Ishiki smiled.
 
 It was not difficult, in the end.
 
-He had been holding himself small for nineteen years. Banked down low. Folded tight inside the little monk so he wouldn't burn him up. He had grown skilled at it. He had never once let go.
+He had been holding himself small for nine years. Banked down low. Folded tight inside the little monk so he wouldn't burn him up. He had grown skilled at it. He had never once let go.
 
 He let go now.
 
-He felt himself come apart from Jigen, a hand easing out of a glove. Slowly. Finger by finger. All the old Ōtsutsuki fire he had kept down at the bottom of the monk for nineteen years, coming up, coming loose, pulling away from the tired old body and its tired old bones, and leaving them.
+He felt himself come apart from Jigen, a hand easing out of a glove. Slowly. Finger by finger. All the old Ōtsutsuki fire he had kept down at the bottom of the monk for nine years, coming up, coming loose, pulling away from the tired old body and its tired old bones, and leaving them.
 
 Leaving them alive.
 

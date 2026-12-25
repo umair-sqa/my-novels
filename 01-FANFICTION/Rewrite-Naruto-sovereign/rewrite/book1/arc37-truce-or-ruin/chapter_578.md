@@ -36,7 +36,7 @@ Then he began.
 
 ---
 
-The idea was Sasuke's. He had said it on the far side, up in Madara's empty post, ten days ago. Shikamaru had heard it from Naruto the same night. *Nobody has ever given it more than it can drink.*
+The idea was Sasuke's. He had said it on the far side, up in Madara's empty post, three weeks ago. Shikamaru had heard it from Naruto the same night. *Nobody has ever given it more than it can drink.*
 
 It was simple. That was what Shikamaru hated about it. It was so simple that a child could have thought of it, and it would cost so much that no one but those two would ever have dared.
 
@@ -52,7 +52,7 @@ The problem was the threads.
 
 ---
 
-Naruto had cut them on the nineteenth of April. Seventy million threads, eleven years of tying, cut in one moment on the trunk with the old man's hand round his wrist. The Kindling had stayed in the soldiers.
+Naruto had cut them on the nineteenth of April. Seventy million threads, five years of tying, cut in one moment on the trunk with the old man's hand round his wrist. The Kindling had stayed in the soldiers.
 
 The fire had relit from soldier to soldier, one to the next, Ino's count rising every day since. But the threads back to Naruto were gone. Seventy million people with a spark in them, and no road from the spark to him.
 
@@ -92,7 +92,7 @@ Natsu sat at the table, the great book spread before him, pen in hand, his tea g
 
 Shikamaru came round the table and looked.
 
-The register lay open at the day's page. The column for the living, long. The column for the dead, longer. The third column, for the hundred, with its strange names, eighteen of them, underlined.
+The register lay open at the day's page. The column for the living, long. The column for the dead, longer. The third column, for the hundred, with its strange names, twenty-one of them, underlined.
 
 Ishiki's name was in none of them.
 
@@ -138,7 +138,7 @@ Each of them went back through the arch, or back down the spirals, to their batt
 
 It went on all night.
 
-Shikamaru stopped counting at three hundred. The battalion heads, and then the station chiefs, and the Kage, and the clan heads. Minato and Kushina came with the Kage, his gray arm slung, her chains coiled at her wrists. The summoned came last, in a group, near dawn. Jiraiya with his hands in his sleeves. Tobirama, frowning. Hiruzen, with Enma's staff. Itachi.
+Shikamaru stopped counting at three hundred. The battalion heads, and then the station chiefs, and the Kage, and the clan heads. Minato and Kushina came with the Kage, his empty sleeve pinned, her chains coiled at her wrists. The summoned came last, in a group, near dawn. Jiraiya with his hands in his sleeves. Tobirama, frowning. Hiruzen, with Enma's staff. Itachi.
 
 The summoned had little chakra of their own to give. They were dust and borrowed souls. But they could carry it. They could pass it on. They stood in front of Naruto in the gray hour before the lamps, one after another, the dead legends of the Leaf, and let him tie them in.
 

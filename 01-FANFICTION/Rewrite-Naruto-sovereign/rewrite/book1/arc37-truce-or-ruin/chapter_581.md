@@ -78,9 +78,9 @@ Threads. Millions of them.
 
 Every Gate Hall on the land. Shikamaru's lines.
 
-Kōgetsu, where the Cedarfall settlers stood in rows on the cold stone floor of the great hall beside the ninth bay, three hundred and five of them, with Tamio at the front and Kazue beside him, and their threads, the ones Naruto had lit inside the tree five days ago, went bright with the rest. Konoha.
+Kōgetsu, where the Cedarfall settlers stood in rows on the cold stone floor of the great hall beside the ninth bay, two hundred and seventeen of them, with Tamio at the front in a borrowed chair and Kazue beside him, and their threads, the ones Naruto had lit inside the tree five days ago, went bright with the rest. Konoha.
 
-Suna, the whole of the Sand standing in the desert outside the walls in lines that went back to the dunes. Kiri, on the cliffs above the gray sea, where an old Mist woman with a blanket round her shoulders stood at the front with her hand on a young Mizukage's back.
+Suna, the whole of the Sand standing in the desert outside the walls in lines that went back to the dunes. Kiri, on the cliffs above the gray sea, where a Mist woman with a blanket round her shoulders stood at the front with her hand on a young Mizukage's back.
 
 Kumo. Iwa. The stations in the ring round the world, two hundred miles up. The outposts that still had lit arches. Every one.
 
@@ -106,11 +106,11 @@ She saw others.
 
 Through the Byakugan, across the city, faint and far. The medics' terraces, where Sakura stood among the beds of the wounded with her hand on the shoulder of a man with no legs, and the wounded lay in their beds with their hands on each other where they could reach.
 
-Tsugumi on her stool with her ribs bound, and Akane's hand on her shoulder, and the nine behind Akane in a chain, as they had stood in the street on the night of Second Sun.
+Tsugumi on her stool with her ribs bound, and Akane's hand on her shoulder, and as many of the nine as could be spared behind Akane in a chain, as they had stood in the street on the night of Second Sun.
 
 Natsu's room under the hall, where a clerk with a round hand had put down his pen, risen, and laid his palm on a girl runner's shoulder, a runner who had stopped in the door to catch her breath.
 
-The east stair. A man in a wheelchair on the landing, and a man of thirty-seven in front of him with his arm in a sling, and the man in the chair's hand on his back.
+The east stair. A woman on a crate on the landing with her leg in splints, and a man of thirty-six in front of her with his arm in a sling, and the woman's hand on his back.
 
 The long hall, empty except for one. Shikamaru, alone at the war table in the middle of his chalk map, with his hand flat on the floor of the hall where every chalk line met. Where the circle was that said Naruto.
 
@@ -142,7 +142,7 @@ The rope was bright. Brighter. It went into the gray thing at the top and the gr
 
 It only took more.
 
-She waited, and gave, and watched, and beside her the monk went on praying for a good harvest to a sea he could not see.
+She waited, and gave, and watched, and it went on.
 
 ---
 

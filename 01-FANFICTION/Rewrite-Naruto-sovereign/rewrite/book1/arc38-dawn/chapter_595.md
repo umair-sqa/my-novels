@@ -6,7 +6,7 @@ The sandals were where Sasuke had left them.
 
 He had half expected them gone. Swept off the lip by somebody's boot in the rush of the last battle, or kicked into the crater, or taken by some soldier for a keepsake. Seven weeks of war had gone through this post since the Pyre.
 
-Kakashi had carved his mark into the gallery wall, and the Leaf's entire Second had come through it in the dark of the sixteenth of May, running, and gone out over the crater rim to the trunk.
+Kakashi had carved his mark into the gallery wall, and half the medics on the moon had come through it in the days after the sixteenth of May, running, with their arms full.
 
 But the sandals were there. Paired at the lip, toes out, the straw gone gray, the heels worn dark. Exactly as Madara had stepped out of them.
 
@@ -22,21 +22,21 @@ A long split ran from his left temple down across his cheek and jaw to the colla
 
 "He left them," he said. "At the door."
 
-"He came back for them," said Sasuke. "At the end. He asked if they were still there."
+"We thought about moving them inside," said Sasuke. "They were straight."
 
-Hashirama turned his head. His dark eyes were wet. Summoned clay should not have been able to do that, and somehow it did.
+Hashirama turned his head. His dark eyes were wet. The clay had run dry in April, and somehow it had found some more.
 
-"Of course he did," he said. "He always came back for his things. You'd think he didn't care about anything, and then he'd go two days out of his way for a kunai he'd dropped."
+"He looked right past my ear for them," he said. "I'd carried him three miles. I'd climbed that stair. And he looked past my ear and said, *Are those mine?*" He laughed. "Of course he did. He always came back for his things. You'd think he didn't care about anything, and then he'd go two days out of his way for a kunai he'd dropped."
 
 ---
 
 The post had changed.
 
-It had been Madara's for seven years, since the war in the sky began. A long room cut into the crater wall beyond the moon's rim, looking out through its open gallery over the gray waste toward the dead trunk.
+It had been Madara's for two years, since before the war in the sky began. A long room cut into the crater wall beyond the moon's rim, looking out through its open gallery over the gray waste toward the dead trunk.
 
 A chair. A table. A shelf of books. A bed against the back wall that Madara had never slept in.
 
-The post's two keepers, sisters, Hyūga widows from the city, who had cooked for him and swept for him and argued with him for seven years, still lived in the back room.
+The post's two keepers, sisters, Uchiha widows out of a salt town where Root had sold them forty years ago, who had cooked for him and swept for him and argued with him for two years, still lived in the back room.
 
 They had refused to leave after the Pyre. They had refused to leave in the last battle. They had held the Enjin skin over the gallery mouth all through the sixteenth of May with their own chakra, while the fight went on outside, and nobody could make them stop.
 
@@ -58,7 +58,7 @@ Sasuke stood by the chair.
 
 It was Madara's chair. Plain wood, a little too big for the room, with a cushion on it worn flat in the middle. His stick still leaned against the arm.
 
-Sasuke had sat in it once, in April, the night before the Pyre, and Madara had come in from the gallery, found him sitting in it, said nothing at all, and gone and sat on the bed. Sasuke had never known whether that was a kindness or an insult. Probably both. Most things with Madara were.
+Sasuke had sat in it once, in March, the week of the crossing, and Madara had come in from the gallery, found him sitting in it, said nothing at all, and gone and sat on the bed. Sasuke had never known whether that was a kindness or an insult. Probably both. Most things with Madara were.
 
 He did not sit in it now. He rested his fingers on its top rail.
 
@@ -68,13 +68,19 @@ The sisters brought tea, in Madara's own cups. Hashirama drank his sitting on th
 
 He drank all of it. He held out the cup for more. The younger sister filled it, scowling, and went away pleased.
 
-"Tell me," said Hashirama, to Sasuke, without turning round. "The Pyre. I was on the moon's other side, I only heard. Tell me what it was like at the end. Did he know?"
-
 Sasuke came and sat down on the stone beside him. On the other side of the sandals.
 
-"He knew," he said. "Long before. The last night I sat in this room with him, he said some things only end when something bigger walks into them. I thought he meant the war. He meant the Weight, and himself. He'd been looking for a way to end for thirty years."
+"Tell me," he said. "I was in the city. He told me no, and I stayed there, and I saw a light go up through the rock. You were here. Tell me what it was like."
 
-He stopped. "He said it the same way he said everything. As if he were telling me the time."
+Hashirama turned the cup round in his good hand.
+
+"He made me make the tea," he said. "I made it badly. He drank all of it."
+
+He took a moment over the next part.
+
+"He told me about a pyre his father took him to see, when he was eight, and he told me what he was going to do, and he never once said it was a good thing to do, or a brave one. He said it the way you'd say how you meant to mend a fence."
+
+"The last time I sat in this room with him," said Sasuke, "he said some things only end when something bigger walks into them. I thought he meant the war." He stopped. "He said it the same way he said everything. A man telling you the time."
 
 Hashirama laughed softly.
 
@@ -86,7 +92,7 @@ They sat there a while.
 
 Naruto had sat down on Hashirama's other side, with his black arm in its sling across his chest. Kakashi stood in the doorway to the back room, leaning on the frame, talking quietly with the elder sister, who appeared to be telling him off about something. The light lay along the floor.
 
-"I asked him," said Hashirama. "In February. When I came here with Suzu and Haku and found him sitting in that chair. I asked him why he'd stayed. All these years. Out here beyond the moon's rim by himself with two old women and a stick."
+"I asked him," said Hashirama. "In February. When I came here with Suzu and Haku and found him sitting in that chair. I asked him why he'd stayed. All this time. Out here beyond the moon's rim by himself with two old women and a stick."
 
 His broken hand moved against his chest. "He said, because somebody has to watch the door. And I said, Madara, you hate watching doors. You always hated it. On guard duty as boys, you'd fall asleep. And he said..."
 
@@ -96,7 +102,7 @@ He stopped.
 
 "He said, *I'm not watching it for them.*" Hashirama turned the empty cup in his good hand. "*I'm watching it for the boy. And the other boy. And the girl with the eyes.*" He paused.
 
-"He meant Sasuke's daughter. I asked him. He wouldn't say her name, of course. He said, *The small one. She knows the boy's fire. I taught it to her father. Somebody had to.*"
+"He meant Sasuke's daughter. I asked him. He wouldn't say her name, of course. He said, *The small one. She knows the boy's fire. I told her father to start her on it. Somebody had to.*"
 
 Sasuke sat very still.
 
@@ -104,7 +110,7 @@ He had not known that. He had not known Madara had ever said a word about her to
 
 ---
 
-"He was my friend," said Hashirama. "My first friend. We met at a river, when we were boys, skipping stones. He was better at it than me. He'd never admit that I ever got one further." He smiled.
+"He was my friend," said Hashirama. "My first friend. We met at a river, when we were boys, skipping stones. He was terrible at it. Four skips. He said five." He smiled.
 
 "We were going to build a village together where children didn't have to die. And then we built one. And then everything went wrong. It all went wrong for fifty years and I killed him at the Valley and he killed everything I'd made, or tried to, and then he won."
 

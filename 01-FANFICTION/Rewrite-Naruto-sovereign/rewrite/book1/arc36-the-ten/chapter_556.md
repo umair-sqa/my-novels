@@ -20,17 +20,17 @@ They gained on it with every stride and it did not seem to matter.
 
 At a hundred feet he called Worn Susanoo down below the Harvester.
 
-It came as it had come every time since, after six years of Madara's teaching on a cold hillside. A weight first, settling on his shoulders like a hand. Then the purple, skin-close, plates folding down over his chest and back and arms and legs, locking flat with small hard clicks.
+It came as it had come every time since, since Madara taught him in the snow. A weight first, settling on his shoulders like a hand. Then the purple, skin-close, plates folding down over his chest and back and arms and legs, locking flat with small hard clicks.
 
 A ridged helm over his skull with the face left bare. The ribs of the old giant gone to armor a finger thick. In his right hand the blade of it, purple and long and burning faintly at the edge.
 
-Madara had taught him this on a hillside above a frozen lake, the winter after the Count's cells. Six winters, as it turned out.
+Madara had taught him this in one winter, behind Okabe's house, on the coldest nights of year fourteen.
 
-The old man had sat on a rock in his gray coat with the stick laid over his knees and watched Sasuke pull the purple in and lose it, pull it in and lose it, a hundred times a morning, until the snow round him was trampled to mud.
+The old man had sat on the woodpile in his gray coat with the stick laid over his knees and watched Sasuke pull the purple in and lose it, pull it in and lose it, night after night, until the snow round him was trampled to mud.
 
-*You keep trying to wear it,* Madara had said one evening late in that first winter. *It's yours. It's already on you. Stop dressing up in it.*
+*You keep trying to wear it,* Madara had said one evening in February. *It's yours. It's already on you. Stop dressing up in it.*
 
-Sasuke had told him to shut up, and the old man had laughed, and the next morning the purple had come down and stayed for a full minute.
+Sasuke had told him to shut up, and the old man had laughed, and the next night the purple had come down and stayed for a full minute.
 
 Madara held the moon's back face now, with Hashirama and the four thousand who followed him, holding the rim. Sasuke had seen him once in three weeks. The old man had been thinner. He had waved his stick from across the crater and gone back to his post.
 
@@ -48,7 +48,7 @@ Sasuke hit it.
 
 ---
 
-He hit it from below and to the right with the purple blade, aimed at the join of the neck and shoulder, everything he had behind it. The blade that had cut a Shell battalion's whole front line in two on the Ashen Plain. The blade that had held a god tree's roots off Suna's walls in the desert.
+He hit it from below and to the right with the purple blade, aimed at the join of the neck and shoulder, everything he had behind it. The blade that had held off Kinshiki for sixty seconds in a dark meadow. The blade that had opened the Hollow of Long Night from jaw to tail.
 
 It went into the old man's gray robe and stopped.
 
@@ -96,7 +96,7 @@ Sasuke stepped between them.
 
 He opened the room behind his right eye.
 
-Kamui. The stone room, gray and silent, that he had carried behind his eye since Obito's healing woke a Rinnegan in a dead man's socket.
+Kamui. The stone room, gray and silent, that he had carried behind his eye since Obito spent the last of himself and left it to him.
 
 He had put whole squads in there to carry them out of a falling front. He had put a burning Drinker in there once and closed the door on it and let it burn alone in the gray.
 

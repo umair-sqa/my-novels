@@ -28,7 +28,7 @@ The plan was Shikamaru's, and it was simple to say and very hard to do.
 
 The arches went to the stations. Each station was a stone in the ring around the world, above the air, held by Enjin barriers and Masu's seal-steel and Yamato's trees. A battalion walked through an arch on the land and came out an instant later in a station's anchor room, two hundred miles up.
 
-From the stations, there were no arches to the moon. The Gate-Eater had seen to that in the ring, before Minato and Kakashi and Tobirama killed it. It had eaten every road the land had laid toward the moon in a single night.
+From the stations, there were no arches to the moon. The Gate-Eater had seen to that in the ring, before Minato and Kakashi killed it. It had eaten every road the land had laid toward the moon in a single night.
 
 So from the stations, there were only two ways left.
 
@@ -96,7 +96,7 @@ Now it stood open. And the gray dust in front of it was moving.
 
 He let his left eye see it closer. The dust was alive. Shells. Thousands of them, crawling over the gray ground toward the door from every direction, out of the long valleys of the scar. Above them in the black, Void-walkers circled, gray and thin as kites, carrying more. They had seen the door open. They were coming to shut it.
 
-"Minato's there," said Isshin's replacement at Nine, a nervous young woman named Ume with her hand on the glass. "He went across an hour ago with the first Enjin. He's holding the door."
+"Minato's there," said Isshin's replacement at Nine, a nervous young woman named Kozue with her hand on the glass. "He went across an hour ago with the first Enjin. He's holding the door."
 
 Sasuke let the left eye reach for the door again and saw, very small in its mouth, a flash of gold.
 
@@ -114,7 +114,7 @@ Thin air, cold, with dust in it. But air.
 
 Twelve Enjin knelt across the threshold in a line, their hands joined, their faces gray with effort, holding a skin of chakra over the doorway like the surface of a bubble. Behind them the stair began, going down into the moon. In front of them, beyond the pale skin, the Shells.
 
-And at the center of the line, in the doorway itself, stood Minato, the dead arm strapped across his chest, a kunai in his good hand, and a scatter of broken gray plates on the dust all around his feet.
+And at the center of the line, in the doorway itself, stood Minato, the empty sleeve pinned across his chest, a kunai in his good hand, and a scatter of broken gray plates on the dust all around his feet.
 
 "You're early," Minato said, without turning his head.
 
@@ -158,7 +158,7 @@ By dusk the door was a fortress. The Enjin line across the threshold had grown t
 
 By full dark, Sasuke had made thirty-nine trips, and his right eye was bleeding steadily from the corner, and Itachi had stopped saying anything at all.
 
-Ume brought him a cup of water between the thirty-ninth trip and the fortieth. She held it out with both hands and her elbows locked, as people hold food out to a dog they are not sure of.
+Kozue brought him a cup of water between the thirty-ninth trip and the fortieth. She held it out with both hands and her elbows locked, as people hold food out to a dog they are not sure of.
 
 He drained it and gave it back to her empty. Her eyes went to the blood on his cheek and away. Behind her, through the glass, the moon hung enormous and gray, with a small bright spark of fighting at the door in its scar.
 

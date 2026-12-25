@@ -8,11 +8,11 @@ She sat on a rock above the beach, wrapped in a blanket, and watched the sea.
 
 The gate arch stood on the headland behind her. It was one of Sasuke's, a tall ring of gray seal-stone on a granite plinth, set into the cliff top where the old Mist lighthouse had been. Its ring was dark.
 
-It would stay dark until someone on the moon side keyed it open. For a month, since the sky opened over the Water coast, battalions had gone up through it to the stations every night and come back down fewer, and every morning the sea below it had been full of wreckage.
+It would stay dark until someone on the moon side keyed it open. All spring, since the sky opened over the Water coast, battalions had gone up through it to the stations every night and come back down fewer, and every morning the sea below it had been full of wreckage.
 
 The Tide's wreckage.
 
-Mei had watched it drown the Frost fleet's whole western line in a single afternoon, in the first week. Forty ships. She had been on the flagship's deck when the sea stood up beside it, a gray wall a hundred feet high with no wind behind it, and leaned over, and came down.
+Mei had watched it drown the Frost fleet's whole western line in a single afternoon, in the first week of the war. Forty ships. She had been on the flagship's deck when the sea stood up beside it, a gray wall a hundred feet high with no wind behind it, and leaned over, and came down.
 
 She had swum for an hour in water so cold her hands stopped working. A Mist boy of sixteen had pulled her into a skiff by her hair.
 
@@ -24,7 +24,7 @@ Now the sea was flat. Black and still under a sky going gray at the eastern edge
 
 He came and sat down on the rock beside her. He still sat as he had at twelve, with his big sword across his knees and his shoulders hunched, as if apologizing for taking up the space.
 
-He was forty-one. He had been Mizukage for eleven years. She had given him the hat herself, and he had held it in both hands and said, *Are you sure?* and she had told him that was exactly why.
+He was thirty-five. He had been Mizukage for nine years. She had given him the hat herself, and he had held it in both hands and said, *Are you sure?* and she had told him that was exactly why.
 
 "It said dawn," he said.
 
@@ -78,7 +78,7 @@ Drawing away to either side of a long straight path that ran out from the beach 
 
 Down the floor of the road lay the wrecks.
 
-Mei had known they were there. She had not known she would have to see them. The Frost fleet's western line, forty ships, lay on the seabed in a long scattered row on either side of the path, on their sides, masts snapped, hulls stove in, green with a month of weed.
+Mei had known they were there. She had not known she would have to see them. The Frost fleet's western line, forty ships, lay on the seabed in a long scattered row on either side of the path, on their sides, masts snapped, hulls stove in, green with a winter of weed.
 
 She could read names on some of the sterns. She had known the captains of most of them.
 
@@ -140,7 +140,7 @@ Up close it was very cold. The cold came off it the way heat comes off a fire. H
 
 "To stop."
 
-"You drowned forty ships of mine. You drowned the Frost fleet's whole western line. You drowned the boy who pulled me out of the water. You've been drowning us for a month."
+"You drowned forty ships of mine. You drowned the Frost fleet's whole western line. You drowned the boy who pulled me out of the water. You've been drowning us since December."
 
 "Yes."
 
@@ -148,7 +148,7 @@ Up close it was very cold. The cold came off it the way heat comes off a fire. H
 
 "The gate is dark," said the Tide. "The one on the far side. The heavy one is gone. The old man with the stars took it up into the black and burned it and himself with it, and the gate went out with them, and there will be no more of us. Ever." The stars in its chest turned.
 
-"I have been in your sea for a month. I have been in every sea on this world. I have felt every boat you sent against me and every one I put down. I am tired of it." It was quiet a moment. "I was not always this. Before the eldest found me, I was a sea. A real one. On a world with three moons. Things lived in me."
+"I have been in your sea since the winter. I have been in every sea on this world. I have felt every boat you sent against me and every one I put down. I am tired of it." It was quiet a moment. "I was not always this. Before the eldest found me, I was a sea. A real one. On a world with three moons. Things lived in me."
 
 Mei said nothing.
 
@@ -178,7 +178,7 @@ Chōjūrō was silent for a moment behind her. She heard him breathe in.
 
 "Are you sure?" he said.
 
-Mei almost smiled. She remembered him at twelve, at twenty, at thirty, asking her that same question in that same voice. Every time, she had told him the same thing.
+Mei almost smiled. She remembered him at twelve, at twenty, at twenty-six, asking her that same question in that same voice. Every time, she had told him the same thing.
 
 "That's exactly why," she said.
 
@@ -186,7 +186,7 @@ Mei almost smiled. She remembered him at twelve, at twenty, at thirty, asking he
 
 The arch lit at the sixth hour after dawn.
 
-The gray ring on the headland filled with light, pale and steady, and through it, faint, Mei could see the moon side: the Gate Hall in Hamura's city, Shikamaru's people waiting in a line, a girl with ruined eyes standing at the front with her face turned toward the arch.
+The gray ring on the headland filled with light, pale and steady, and through it, faint, Mei could see the moon side: the Gate Hall in Hamura's city, Shikamaru's people waiting in a line, a thin woman with ruined eyes standing at the front with her face turned toward the arch.
 
 The Tide went up the cliff path. It went slowly, in its rippling water body, past the four Swordsmen who stood back from it with their hands on their blades. Past Zabuza, who did not move and did not look at it. Past Haku, who bowed to it, very slightly, as it went by.
 

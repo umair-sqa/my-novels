@@ -4,7 +4,7 @@
 
 The cellar under the bench-house had been dug for turnips, the first winter, and it still smelled faintly of them under the cold.
 
-Toma carried Kirie down the steps on his back at nine in the morning on the fifth of February, the day after the Council lifted the ban. The stair was narrow and steep.
+Toma carried Kirie down the steps on his back, because her knees had not held on a stair since the night of the song in January. It was nine in the morning on the fifth of February, the day after the Council lifted the ban. The stair was narrow and steep.
 
 He took it sideways, one step at a time, his big hand on the wall, and she held his shoulders and counted the steps aloud, as Haruka had taught half the land to count. Fourteen. At the bottom he turned so she could see.
 

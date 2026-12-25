@@ -8,7 +8,7 @@ She saw everything that way. Through walls, through rock, through a thousand mil
 
 Root's lab had taken her eyes at seven years old, in a white room under the aqueduct, with a masked man and a bright light, and given her this in their place, by accident, as a thing that happened to some of the children and not to others.
 
-She had spent the first year screaming at it. She had spent the next ten learning to close it.
+The healers had given her eyes back for a few years, and the Lantern had burned them out. This had stayed. She had spent the first year screaming at it. She had spent the next ten learning to close it.
 
 This morning she left it open.
 
@@ -148,7 +148,7 @@ The Lantern saw her as she saw the hundred. Under the skin. Right through.
 
 And through the Lantern's one open eye, as she had on the ninth of April when Hinata closed all the others, Hotaru saw her own face.
 
-She was older than she remembered. That was the first thing. She had last seen it on the ninth, three weeks ago, and before that at seven, in a mirror, before the white room.
+She was older than she remembered. That was the first thing. She had last seen it on the ninth, three weeks ago, shaking, and before that in December, in a washbasin, on an ordinary morning.
 
 There was a white streak at one temple now. Fine lines at the corners of her mouth. Her ruined eyes were milky and still. Her face was lifted up toward the Lantern with its mouth a little open.
 
@@ -202,6 +202,6 @@ Beside her, Naruto let out a long breath. She felt his bonfire light flicker and
 
 "Twenty-three," said Shikamaru, and wrote it down.
 
-"Home," she said.
+"They think it's home," said Hotaru.
 
 The twenty-three had gone to the tree.

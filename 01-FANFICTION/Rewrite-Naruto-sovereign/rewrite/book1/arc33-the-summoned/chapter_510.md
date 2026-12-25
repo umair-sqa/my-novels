@@ -10,7 +10,7 @@ Rasa ran beside his children without tiring, because the body he wore did not ti
 
 On the third night, Kankurō lost his temper.
 
-"You could say something," he said, across the fire. "One word. You've had three days." "Anything. We came all the way to the border stone for you. Gaara asked the whole Council for you."
+"You could say something," he said, across the fire. "One word. Anything. You've had three days. We came all the way to the border stone for you. Gaara asked the whole Council for you."
 
 Rasa turned his head and considered him for a while.
 

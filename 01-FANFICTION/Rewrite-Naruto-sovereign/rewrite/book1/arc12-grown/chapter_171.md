@@ -66,7 +66,7 @@ Eight faces from the dark rooms, faces Hotaru had once traced blind with a finge
 
 They broke. Hotaru watched them go and kept losing their backs in the glare. She found them again by the walks she still trusted more than sight.
 
-Sakura's daughter ran past with pink hair and sticky wrists. She waved at Hotaru with sticky fingers. Hotaru waved back too late. The girl was already chasing a bird that nested in Jūgo's hair across the lane.
+Sakura's daughter ran past with dark hair and sticky wrists. She waved at Hotaru with sticky fingers. Hotaru waved back too late. The girl was already chasing a bird that nested in Jūgo's hair across the lane.
 
 ---
 

@@ -8,9 +8,9 @@ He came out of the gray room behind his right eye into the gallery mouth of the 
 
 He stood over them, still.
 
-He knew them. He had stared at them for six winters, on a cold slope over the ice, at the end of a pair of old legs stretched out on a rock while he fell over in the snow.
+He knew them. He had stared at them for a whole winter, at the end of a pair of old legs stretched out on Okabe's woodpile, while he fell over in the snow.
 
-They had been newer then. Madara had bought them in a market town in the Land of Hot Water, going north to the lake, and complained about the price for a week.
+They had been newer then. Madara had bought them from a peddler at the land's own gate, and complained about the price for a week.
 
 Naruto came out of the gray behind him and stopped.
 
@@ -110,31 +110,31 @@ Sasuke said nothing.
 
 ---
 
-He remembered the hillside.
+He remembered the woodpile.
 
-The first morning. He had been nineteen, a year after the war, with both Rinnegan newly his and no idea what to do with any of it, and he had walked for a month to find the old man.
+The first night. Year thirteen, December, the snow blue behind Okabe's house and every lamp out but one. He had two good eyes and a dead world on his mind, and he had asked an old man for something, which he did not do often.
 
-Madara had been sitting on a rock above a frozen lake in a gray coat, with his stick across his knees, watching the ice. He had not looked round when Sasuke came up the hill.
+Madara had been sitting on the split logs in his gray coat, with his stick across his knees, watching the river. He had not looked round.
 
-*You're the one with my eyes,* Madara had said. *Well. Half of them.*
+*You want to wear it,* Madara had said. *I've seen you throw it about. It's loud.*
 
-*I want to learn the Susanoo. The real one. The one you wear.*
+*I want to learn the small one. The one you wear.*
 
-*Do you.* The old man had considered the ice. *Then sit down. You'll be here a while.*
+*Do you.* The old man had considered the ice on the river. *Then stand over there. We'll be here a while.*
 
-Six winters. He had never once said he was pleased. He had said, *Again,* about ten thousand times.
+One winter. He had never once said he was pleased. He had said, *Again,* about ten thousand times.
 
-He had said, *You're thinking, stop thinking,* and *You fall over like a Senju,* and once, near the end, when the purple held at last and Sasuke had stood in it in the snow with his breath steaming through the helm, he had said nothing at all. He had only nodded, once.
+He had said, *You're thinking, stop thinking,* and *You fall over like a Senju,* and once, near the end, when the purple held at last and Sasuke had stood in it in the snow with his breath steaming through the helm, he had said nothing at all. He had only nodded, once, and turned up the collar of his gray coat.
 
-Then he had gone back to watching the ice.
+Then he had gone back to watching the river.
 
-The last morning, at the end of the sixth winter, Sasuke had come up the hill with his pack on his back to say he was going. Madara had been on his rock, as always.
+On the last night, when the snow was going soft, Sasuke had picked up his coat to go in. A lamp had come on in his own house, down the lane, and a small voice was asking somebody for water.
 
-*Your daughter,* Madara had said, before Sasuke could open his mouth. *The one who isn't born yet. You'll teach her the boy's fire first. Before anything. Before the eye.*
+*Your daughter,* Madara had said, before Sasuke could open his mouth. *You'll teach her the boy's fire first. Before anything. Before the eye.*
 
 *Why?*
 
-*Because it's small,* the old man had said. *Because she should know what the small one feels like, before she learns the big ones. So she can find her way back to it.* He had gone on looking at the ice. *Go on. You're blocking my view.*
+*Because it's small,* the old man had said. *Because she should know what the small one feels like, before she learns the big ones. So she can find her way back to it.* He had gone on looking at the river. *Go on. You're blocking my view.*
 
 ---
 

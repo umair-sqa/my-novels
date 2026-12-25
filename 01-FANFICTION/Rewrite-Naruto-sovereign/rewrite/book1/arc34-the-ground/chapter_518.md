@@ -66,6 +66,8 @@ Kankurō stared at his dead gray fingers. Then up at the sky, where his brother 
 
 He made them prop him up so he could watch. They wanted him to lie down. The medics said the gray in his hands might spread. He didn't care. He sat on the edge of Temari's platform with a medic's palms green on his chest and his gray fingers in his lap and watched his brother go to the tree.
 
+The roots were still now, and Gaara had brought the whole line of platforms in to a mile from the trunk.
+
 They went on Gaara's sand. Four of them on a single small platform, low and fast across the gray desert: Gaara in front, the dead First Hokage behind him with one hand flat on the platform's sand, Sasuke Uchiha with his bandaged eye, and their father.
 
 Kankurō's mind still slid off that. Their father, dead and cracked and standing on his brother's sand with gold dust streaming behind him.
@@ -160,7 +162,7 @@ It was dying, Kankurō thought. The canopy had stopped moving. The buds that wer
 
 "Burn it," Hashirama said. His voice was hoarse. "Before the seeds that are left get out. It has to burn from the top."
 
-Sasuke turned his face up toward the crown of the tree, ten stories above him. The bandage stayed on his left eye. It was the right one that changed, the red one, its pattern turning.
+Sasuke turned his face up toward the crown of the tree, so high above him that it had its own weather. The bandage stayed on his left eye. It was the right one that changed, the red one, its pattern turning.
 
 Black fire bloomed at the top of the tree.
 

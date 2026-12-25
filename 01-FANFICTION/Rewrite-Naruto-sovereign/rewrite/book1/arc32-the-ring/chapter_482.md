@@ -90,7 +90,7 @@ The steel under their hands was gold on the outside of the ring. On the inside, 
 
 One of the Enjin had let go. A young man, hanging limp in his harness with his eyes rolled back and blood coming from his nose. The crew chief, a thick-armed Stone woman named Michiko, had her hands on the steel beside him, and her face was gray and wet.
 
-"It's turning," she gasped, when she saw Darui. "Raikage, it's turning, we can't hold it, it's like pushing a mountain uphill."
+"It's turning," she gasped, when she saw Darui. "Captain, it's turning, we can't hold it, it's like pushing a mountain uphill."
 
 "Hold it anyway," Darui said. "Two more minutes."
 

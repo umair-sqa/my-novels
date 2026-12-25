@@ -90,7 +90,7 @@ Daichi laughed. It came out of him without warning, a short bark of a laugh, and
 
 "What does it mean?" Masu said. "*Hers.*"
 
-Kaito unbuckled the bracers slowly. He laid them on the bench side by side.
+Kaito started on the buckle of one bracer, slowly, and then left it.
 
 "Ishiki says there was a woman who came down from the sky before anyone had names," he said. "She ate from the first tree. She had sons. One of the things that grew in her, from the fruit, was the bone."
 

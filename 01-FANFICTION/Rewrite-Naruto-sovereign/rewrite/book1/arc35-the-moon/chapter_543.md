@@ -72,7 +72,7 @@ Isshin.
 
 He was not in the song. He was real. Itachi could see that.
 
-The song only showed the Gate Hall as it truly was, and in the true Gate Hall, on the land, tonight, the convert who had run Station Nine for six years was kneeling at the foot of the last arch with the Choir's hand on its stone, writing a road.
+The song only showed the Gate Hall as it truly was, and in the true Gate Hall, on the land, tonight, the convert who had run Station Nine for two years was kneeling at the foot of the last arch with the Choir's hand on its stone, writing a road.
 
 To the moon.
 
@@ -88,7 +88,7 @@ She turned her head toward Itachi across the dark of the dreaming hall, and smil
 
 "You won't finish that road," said Itachi.
 
-"Oh, I think he will. He's very careful. He's been learning the script for six years." She tilted her head.
+"Oh, I think he will. He's very careful. He's been learning the script for years." She tilted her head.
 
 "And you can't stop him. You're in here. He's out there. You can hold me in here, in my own song, as long as you like, as you did at the well. But you can't touch his hand." She smiled again. "Can you?"
 
@@ -134,7 +134,7 @@ Beneath it, Isshin knelt with his brush. And beside him, standing with her palm 
 
 Isshin heard the footsteps. His head came up.
 
-For a moment, the square-faced man who had brought tea to the tired for six years met Sasuke's eyes across the length of the Gate Hall. His face stayed the same. He bent to his brush again and painted the next character, quite calmly, a man who had expected this and no longer minded.
+For a moment, the square-faced man who had brought tea to the tired for two years met Sasuke's eyes across the length of the Gate Hall. His face stayed the same. He bent to his brush again and painted the next character, quite calmly, a man who had expected this and no longer minded.
 
 Sasuke's right eye turned.
 
@@ -152,7 +152,7 @@ Itachi heard it through the crow, which had come in after him and was perched no
 
 Isshin laid the brush beside the half-written line, carefully, as if it were still needed.
 
-"Six years on Nine," he said. "Alone, mostly. The others came and went. I stayed. Black on every side, and two hundred miles of nothing under the floor, and the world down there turning, and nobody ever looking up." He folded his square hands on his knees.
+"Two years on Nine," he said. "Alone, mostly. The others came and went. I stayed. Black on every side, and two hundred miles of nothing under the floor, and the world down there turning, and nobody ever looking up." He folded his square hands on his knees.
 
 "She sang to me on the first night. Very quietly. I'd eaten a pear from a basket at the harbor in Kiri when I was nineteen, and forgotten it. She hadn't." He looked up at Sasuke. "She was the only one who ever asked me how I was."
 

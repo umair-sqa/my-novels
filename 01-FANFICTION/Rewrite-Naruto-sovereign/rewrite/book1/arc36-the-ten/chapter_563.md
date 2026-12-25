@@ -6,7 +6,7 @@ Hashirama came back, of course.
 
 Madara heard him on the wooden stair an hour before dawn, crackling and slow, and did not turn round. He kept to his chair at the edge of the post, stick on his lap, the empty post at his back. Every lamp in the long gallery had been put out but one.
 
-The shelter's oak door stood open on a dark room. Somewhere at the back, on a shelf cut into the wall, a small lamp burned at the head of a man wrapped in a gray blanket. The Mist girl had filled it to the brim.
+The shelter's oak door stood open on a dark room. Somewhere at the back, on a shelf cut into the wall, a small lamp burned at the head of a man wrapped in a gray blanket. Suzu had seen to it that it was filled to the brim.
 
 "I told you to go with them," said Madara.
 

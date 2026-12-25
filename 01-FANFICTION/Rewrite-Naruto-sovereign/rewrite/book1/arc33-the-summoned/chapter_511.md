@@ -168,7 +168,7 @@ He raised his right hand. Four fingers, straight, together. The broken hand that
 
 The Shells were three hundred paces away.
 
-"But I just looked at that village for the first time in sixty years," he said. "And I've been walking behind you for eight days. Watching you. Listening to you talk about my son." He set his feet. "And I find I want something else more."
+"But I just looked at that village for the first time in forty years," he said. "And I've been walking behind you for eight days. Watching you. Listening to you talk about my son." He set his feet. "And I find I want something else more."
 
 The column came on. Two hundred paces.
 

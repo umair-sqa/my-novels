@@ -66,7 +66,7 @@ So he let go.
 
 Nothing he had ever done came close to it. Harder than the valley. Harder than letting Sasuke walk away at the border stone with his hood up.
 
-He had spent eleven years tying those threads, one soldier at a time, in fields and barracks and gate halls all over the land, his hand on each one's chest, the little spark of the Kindling going in. He knew some of them by name. Most of them by face.
+He had spent five years tying those threads. His hand on a farmer's chest, and the farmer's hand on a neighbor's, and so on down, seven links to a chain, in fields and barracks and gate halls all over the world. He had met perhaps one in a thousand of them. He could have told any one of them from the others in the dark.
 
 He took hold of all seventy million threads, from the inside, and cut them.
 

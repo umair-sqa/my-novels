@@ -42,11 +42,15 @@ Every one of them was new to battle.
 
 "I know, Yori."
 
-Yori shut up. Down the line, Goro shifted his weight. The big man's rib had healed crooked from the well fight two years ago and he still breathed carefully when the air was cold. He had a maul across his shoulders and his jaw set.
+Yori shut up. Down the line, Goro shifted his weight. The big man's rib had healed crooked after the well, six winters back, and he still breathed carefully when the air was cold. He had a maul across his shoulders and his jaw set.
 
 A runner came down the valley road from the land at a jog, a slate under his arm, and stopped in front of Hayato, red-faced and blowing.
 
 "From Kenzō," he said. "He's sending the Whites from the river camp. They can't be here before noon. Hold till noon."
+
+"And Naruto?"
+
+The runner shook his head. "The fox hasn't woken since the third. Karin says if he pulls on it now, he won't have it for the moon. Sasuke can't open his eyes. He carried four people up there and back yesterday." He wiped his mouth. "Naruto got as far as the gate. Lady Hinata carried him home."
 
 Hayato looked at the sun. It was barely up over the hills.
 
@@ -74,7 +78,7 @@ Up on the slope, among the oaks, something moved.
 
 The gray wave broke out of the oaks all at once.
 
-Hayato had seen Shells before. Everyone had. Kakashi's reports had drawings of them, and two of the land's Reds had fought them on Ironfall. But the drawings had been of one Shell, or three. Nobody had drawn this.
+Hayato had seen Shells before, on paper. Kakashi's reports had drawings of them, and Hibiki had sent more from Greenreach. The ones at Greenreach had blades for arms. These had fists. Diggers, the scouts called them. And the drawings had been of one Shell, or three. Nobody had drawn this.
 
 They came out of the forest along a front a mile wide, shoulder to shoulder, slow, heavy, rolling forward over the frost-bitten bracken on the slope. Each one the size of a broad man and wider.
 

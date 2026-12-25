@@ -32,7 +32,7 @@ The old man studied the two Hyūga for a long moment with his ringed eyes.
 
 Hotaru stood beside Hinata at the gallery mouth, very straight, very pale. Her hands had stopped shaking. Hinata did not know when they had stopped.
 
-"I've never been looked at back," Hotaru said, to nobody in particular. "Nothing that sees as I see has ever turned around. I've always been the one looking." She swallowed. "I want to know what it's like."
+"It looked back at me once," Hotaru said, to nobody in particular. "On the first night. For one breath. It cost me my eyes, and I let go first." She swallowed. "I want to see if I can hold on."
 
 They went down the crater wall at two in the morning on Hashirama's wood. The trunks and roots he had grown down the inner wall of the crater three days ago were still there, a great dead brown lattice from the rim to the floor, with the frozen bodies of Shells caught in it like flies in a web.
 
@@ -66,7 +66,7 @@ The gray sea in front of them shifted, all at once, every head turning. Every Sh
 
 Hinata breathed in.
 
-She had learned it on the moon, three years ago, in the empty square of Hamura's city, alone, the winter after the first expedition. She had stood in the dust among the turned chairs and let the twin lions come up out of her hands as they always did, the blue fists of chakra she had worn since she was sixteen.
+She had learned it on the moon, in the empty square of Hamura's city, alone, the winter after the first expedition. She had stood in the dust among the turned chairs and let the twin lions come up out of her hands as they always did, the blue fists of chakra she had worn since she was sixteen.
 
 Then she had kept going. She had let them grow up her arms, over her shoulders, down her back and her legs, until they were not two lions on her hands but one lion wrapped round her whole body: a coat of blue fire, shaped like a great cat, with her inside it.
 

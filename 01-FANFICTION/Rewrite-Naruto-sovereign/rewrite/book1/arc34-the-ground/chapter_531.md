@@ -42,7 +42,7 @@ Sakura kept her head down. Her hands were deep in the man's back, green light to
 
 Hibiki was already in the doorway. She was a stocky woman in a stained apron with a slate under her arm, the land's quartermaster of shelters, who had dug the first cellars into this hill six years ago with forty volunteers and a set of drawings. Her face was set.
 
-"Shells," she said. "A column came down through the shield gap east of the land in the night. Nobody saw them land. They're on the eastern plain, two miles off, walking this way." She swallowed. "The ridge watch says twenty thousand. Maybe more."
+"Shells," she said. "A column came down through the hole in the shield in the night. Naruto came off the ring at midnight to sleep. Somebody up there was waiting for him to. They're on the eastern plain, two miles off, walking this way." She swallowed. "The ridge watch says twenty thousand. Maybe more."
 
 "Who's between them and us?" Tsunade asked.
 

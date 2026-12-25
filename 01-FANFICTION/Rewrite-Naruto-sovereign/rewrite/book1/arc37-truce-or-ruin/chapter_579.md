@@ -156,7 +156,7 @@ It was three miles up the outside of the trunk to the crown.
 
 They climbed it in silence, in the black, in the vacuum, with no sound but their own breath in their own air. The sun went round them as they went up, the trunk turning slowly under them, so that it was in their eyes and then behind them and then in their eyes again.
 
-The Earth hung low on the horizon, blue and white, very small. All the people on it, Naruto thought. All the battalions in the Gate Halls on the land, standing in their lines, each hand on a shoulder ahead, waiting. Seventy million. More.
+The Earth was behind them, on the other side of all that rock. All the people on it, Naruto thought. All the battalions in the Gate Halls on the land, standing in their lines, each hand on a shoulder ahead, waiting. Seventy million. More.
 
 He could feel them.
 
@@ -182,7 +182,7 @@ At the top, under the flower, Naruto called the Hurricane Eye.
 
 He had never yet used it on the moon, where no air moved to make a wind. That didn't matter. The Hurricane Eye had never been air.
 
-It was wind chakra, the oldest of his natures, the one Kakashi had found in him at thirteen with a slip of paper that split in two. Wind chakra, gathered and spun and spun until it was a storm. A storm that cut.
+It was wind chakra, the oldest of his natures, the one Kakashi had found in him at sixteen with a slip of paper that split in two. Wind chakra, gathered and spun and spun until it was a storm. A storm that cut.
 
 It came up out of him in a ring. Out of Worn Kurama, out of the fox's orange, out of the sage chakra in his skin.
 

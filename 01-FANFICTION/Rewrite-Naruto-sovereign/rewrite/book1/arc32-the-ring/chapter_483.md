@@ -196,7 +196,7 @@ Toki was crying. His face was crumpled up and wet, and he was crying with his mo
 
 The hatch clanged. Michiko came through it, gray-faced, with two of her Enjin behind her, and stopped dead on the rim.
 
-She took it in. The boy weeping in Naruto's arm. The Raikage limp in the Fourth's grip, with finger marks on his throat. The forty plates, gold.
+She took it in. The boy weeping in Naruto's arm. Darui limp in the Fourth's grip, with finger marks on his throat. The forty plates, gold.
 
 "It's turned back," she said. Her voice cracked. "The ring. All the way back. We felt it let go." She swallowed. "Is he…"
 

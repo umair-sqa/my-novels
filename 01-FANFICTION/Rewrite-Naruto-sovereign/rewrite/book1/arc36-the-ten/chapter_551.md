@@ -10,7 +10,7 @@ Lamps on poles. Water barrels. A cracked statue of one of Hamura's people with i
 
 Daichi sat beside him with his own bowl, eating one-handed. The left arm lay across his knees in Masu's sleeve, gray seal-steel from elbow to fingertip, jointed at every finger, with a dull red seal glowing at the elbow where the steel met what was left of the bone. He could still push a spur out of that elbow when he counted to thirty.
 
-Masu had built it years ago in her forge at Kōgetsu, after the moon stone, after the night the hands had held Daichi's arm under black water until the arm stopped being an arm.
+Masu had built it that winter in her forge at Kōgetsu. Before that he had worn a steel cup on the wrist for seven years, since the night the hands had held his arm under black water until there was no hand left on the end of it.
 
 She had built it with a pencil behind her ear and her tongue between her teeth, swearing at it, and when she put it on him she had said, *Hit something,* and he had hit the forge wall and cracked a brick, and she had laughed out loud.
 
@@ -26,7 +26,7 @@ The floor trembled under the crate. The rice shifted in the bowl. Down the galle
 
 "I did. She said, *You listen.*" Daichi pulled a face. "Very helpful."
 
-Kaito ate. The rice was cold and tasted of the barrel. He had eaten worse in the room with nine cots, years ago, before anyone had a name for what he was. He kept his left sleeve pulled down over his knuckles.
+Kaito ate. The rice was cold and tasted of the barrel. He had eaten worse in the salt house, years ago, before anyone had a name for what he was. He kept his left sleeve pulled down over his knuckles.
 
 Under the cloth, the ivory had spread another finger's width since the war began. It ran now from his elbow to the second knuckle of his hand, smooth and pale and the grain of the bone showed through the skin.
 
@@ -116,7 +116,7 @@ Kaito turned its hands aside and drove his right forearm through its chest. Bone
 
 Beside him Daichi swung the steel arm into the crocodile one's head. The red seal at his elbow flared. Masu's steel caught the blow and carried it, and the Grafted's head went sideways with a crunch.
 
-The fire one came at Yuzu. Yuzu was nineteen and had never been afraid of anything in her life. Kaito saw her plant her feet.
+The fire one came at Yuzu. Yuzu was twenty-three and had never been afraid of anything in her life. Kaito saw her plant her feet.
 
 The hole in its chest flared and a gout of flame came out of it straight at her face, and she put both elbows up and her spurs took it. They blackened. She screamed with her teeth shut and held.
 

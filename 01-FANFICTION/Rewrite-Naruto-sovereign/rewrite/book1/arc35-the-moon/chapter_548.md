@@ -4,9 +4,9 @@
 
 When Hotaru turned her sight on the Lantern, the Lantern turned its sight on her, and for a moment she was inside it.
 
-She had not known that would happen.
+It had not been like this in December. In December there had been the whole sky between them. Now there was half a crater.
 
-She had only known what Neji asked: *make it look at you.* So she had lifted her face in the thin bubble of air on the crater floor and opened her scarred eyes and reached out with the sight the lab had given her, the sight that went through rock and across void, and rested it on the thin white figure on the gate.
+She had only known what Neji asked: *make it look at you.* So she had lifted her face in the thin bubble of air on the crater floor and opened her scarred eyes and reached out with the sight that was left when the eyes were gone, the sight that went through rock and across void, and rested it on the thin white figure on the gate.
 
 And a thousand eyes turned toward her.
 
@@ -14,13 +14,13 @@ She fell into a well of mirrors. Every eye on the Lantern's body saw her, and sh
 
 A thin woman in the land's gray with white scars around her eyes. Smaller than she thought she was. Thinner. Shaking.
 
-She had never seen her own face. The lab had taken her eyes when she was seven. She had seen the whole world since then, through walls, across distances, and never once at herself.
+She had not seen her own face since December, and she had not looked at it much before. The lab had taken her eyes when she was seven. The healers had given them back when she was fifteen, and this thing had burned them out again from across the sky. In all the years between, she had looked through walls and over mountains, and almost never at herself.
 
 She remembered the lab, a little; she had been small. A white room under the aqueduct, and a man in a mask leaning over her with a light, and the burning.
 
 And afterward, in the dark, the slow terrible day when she had understood that the dark was going to stay, and then the other day, weeks later, when it had begun, faintly, to fill with shapes. Walls she could see through. People in other rooms. Shun, two cells down, crying. Ren, three cells down, singing to him.
 
-They had made her to look. She had never asked whether anyone could look back.
+They had made her to look. What to do when something looked back, nobody had ever taught her.
 
 She stood very still on the crater floor and saw her own face through the enemy's eyes and could not turn from it.
 
@@ -154,7 +154,7 @@ Hotaru stood still. Her heart was going very hard.
 
 *They made me to look,* said the voice. *The eldest. Ten thousand years ago. To look at worlds and tell him where to go. I have watched nine hundred worlds. You are the first that ever watched me back.* A pause. *And her. The one with his eyes. Hamura's.*
 
-On the gate, a mile off, Hinata had lowered her hand. She was standing in the bubble of air, very still, facing the blind white figure in front of her.
+Beside her in the dust Hinata had lifted her head. She was looking up at the blind white figure on the gate, very still. She had heard it too.
 
 *I am blind now,* the voice said. *She has closed me. I do not mind. I would like to stop looking for a while.*
 
@@ -162,6 +162,6 @@ It paused again, for a long time.
 
 *I would like to talk,* the Lantern said. *To you. To her. To whoever leads you. Will you let me?*
 
-Hotaru turned her scarred face up toward the gate, and toward the thin blind figure standing on it with its hand still open beside Hinata's head, holding the air. All her life she had known what she was seeing. Now she had no idea.
+Hotaru turned her scarred face up toward the gate, and toward the thin blind figure standing on it with its long arms hanging. All her life she had known what she was seeing. Now she had no idea.
 
 The Lantern asked to talk.

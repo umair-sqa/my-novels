@@ -38,9 +38,9 @@ Sasuke looked at the hole for a moment longer.
 
 Kakashi nodded. He reached into the pouch at his hip and took out a kunai, an ordinary one, three-pronged, with a seal wound round the grip in thin black lines. He stepped to the gallery wall beside the hole and drove the kunai into a crack in the stone, hard, until it stood there humming.
 
-Minato's mark. He had learned it four years ago, in a hurry, on the land, with the Count's sleepwalkers coming down the river roads and no time to learn it well.
+Minato's mark. He had learned it sixteen years ago, in a hurry, in a ditch on the land, with the Count's people coming down the north road and no time to learn it well.
 
-Minato had stood over him in a muddy field, the gray left arm strapped across his chest, his good right hand gripping Kakashi's shoulder, and said, *Again. Faster. You're thinking about it. Stop thinking.*
+Minato had stood over him in the mud, one hand gripping Kakashi's shoulder, and said, *Again. Faster. You're thinking about it. Stop thinking.*
 
 He had stopped thinking. Now he could feel the kunai in the wall from anywhere, a small bright pin in the dark at the back of his mind.
 
@@ -104,9 +104,9 @@ Sasuke had stayed in the ice world, standing over the Enjin dome in his purple p
 
 "How many left?"
 
-"Forty."
+"Fifty."
 
-Eight more trips. Kakashi took a breath of the bitter air and put his hand on a shoulder.
+Ten more trips. Kakashi took a breath of the bitter air and put his hand on a shoulder.
 
 ---
 
@@ -122,7 +122,7 @@ Neji. Shikaku. Inoichi. Hundreds of them. Minato. Kushina last, the one that cos
 
 Kakashi had stood in the mud of the battlefield and watched him do it, watched his oldest friend spend himself down to nothing, and had not stopped him, and had never been sure since whether he should have.
 
-Orochimaru had asked him, a year ago, at the start of all this. *Obito Uchiha. Shall I call him?* With a small cold smile, a scrap of old cloth in his long white fingers. Kakashi had looked at the cloth for a long time.
+Orochimaru had asked him, in February, with the list half chalked on the wall. *Obito Uchiha. Shall I call him?* With a small cold smile, a scrap of old cloth in his long white fingers. Kakashi had looked at the cloth for a long time.
 
 *Leave him,* he had said. *He's earned the rest.*
 

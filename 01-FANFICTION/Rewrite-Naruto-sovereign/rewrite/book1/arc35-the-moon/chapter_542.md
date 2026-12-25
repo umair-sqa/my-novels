@@ -16,7 +16,7 @@ He felt them go at eleven, when the bird came: one moment there, warm and heavy 
 
 *Come home.*
 
-He had held the reins himself since then. An hour and a quarter, standing in the long hall with his hands gripping the back of a stone seat, while the farmer at the high table read the dead and the old man near the front held his own wrist down against his chest.
+He had held the reins himself since then. An hour and a quarter, standing in the long hall with his hands gripping the back of a stone seat, while the young man at the high table read the dead and the old man near the front held his own wrist down against his chest.
 
 Twelve reins, and on every one of them a soft sweet pulling.
 
@@ -90,7 +90,7 @@ And through the stone and the warm wind of the city, faint, from far up the side
 
 *Father. Father. It's me. It's your son. Please.*
 
-The gold did not stop. But it did not come any further either. It hung in the air above the bowl, locked against the red sand, trembling, and Orochimaru, who had built that body out of ash and the dried blood of a dead man's coffin, felt something in it pulling against the song very hard.
+The gold did not stop. But it did not come any further either. It hung over the bowl, locked against the red sand, trembling, and Orochimaru, who had built that body out of ash and the dried blood of a dead man's coffin, felt something in it pulling against the song very hard.
 
 Orochimaru let out a breath that nobody heard.
 
@@ -137,6 +137,8 @@ Itachi, by the hall's back door, very still, with his red eyes open and fixed on
 Konan, in the house above the bowl, beside Nagato.
 
 Haku, in front of Zabuza.
+
+The Second Mizukage, on the harbor wall at Kiri, who had been introducing himself to the song for an hour and was offended that it would not give its name.
 
 And Jiraiya. On the land. On Myōboku. Orochimaru had lost track of where. Somewhere very far away, with his rein held so tight that it hummed, laughing at something, deaf to the song.
 

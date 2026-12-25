@@ -60,15 +60,15 @@ He moved half a step to the right.
 
 At the third hour, there was a scuffle of sandals behind him on the heaped bodies, and a voice said, "General."
 
-It was Kurogane's young sergeant, Iori, with the Ironfall scar across his chin. He had crawled out over the dead Shells on the last two arches on his belly, with a water gourd tied around his neck, and now he crouched three paces behind Mifune with his face white in the torchlight.
+It was Kurogane's young sergeant, Heisuke, with the Ironfall scar across his chin. He had crawled out over the dead Shells on the last two arches on his belly, with a water gourd tied around his neck, and now he crouched three paces behind Mifune with his face white in the torchlight.
 
 "The baron says drink, sir."
 
 "The baron is right." Mifune drew and cut, and the click came. "Hold it up."
 
-Iori held the gourd up over his shoulder. Mifune leaned back between draws and drank from it, three swallows, the water cold and tasting of the gourd. Then four more Shells came and he turned back to them.
+Heisuke held the gourd up over his shoulder. Mifune leaned back between draws and drank from it, three swallows, the water cold and tasting of the gourd. Then four more Shells came and he turned back to them.
 
-"The baron says he can relieve you," Iori said behind him. "Any time you give the word."
+"The baron says he can relieve you," Heisuke said behind him. "Any time you give the word."
 
 "Tell the baron his men need sleep more than I do. Tell him I'll call him when I'm tired."
 
@@ -78,7 +78,7 @@ There was a pause.
 
 Draw, cut, return. Mifune breathed out.
 
-"Go back, Iori. Keep low."
+"Go back, Heisuke. Keep low."
 
 The sandals scuffed away over the dead.
 

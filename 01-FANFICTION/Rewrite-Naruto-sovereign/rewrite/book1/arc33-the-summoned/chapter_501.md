@@ -24,7 +24,7 @@ The Council had come, all of it, in a tight dark knot on the Leaf side of the st
 
 Sasuke stood beside Sakura, a fresh bandage across his left eye, his right one fixed on the row of husks. Kakashi had come with his arm strapped, and Minato with his sleeve pinned. Konohamaru stood near the back with his hands jammed in his pockets.
 
-On the land's side, a smaller group. Suzu, down from the far side for the day, with her pale hair braided tight. Kirie on Toma's back. Tsugumi, her bad left eye milky, her good right one narrowed against the light.
+On the land's side, a smaller group. Suzu, down from the far side for the day, with her dark hair braided tight. Kirie on Toma's back. Tsugumi, her bad left eye milky, her good right one narrowed against the light.
 
 And Orochimaru, at the head of the row, with Tobirama's notes open on a flat stone at his feet.
 
@@ -120,7 +120,7 @@ Hiruzen said yes before Mifune had finished the question.
 
 She saw the masked man from the mists, Zabuza, scowl down at Naruto from his coffin and say, "You got tall, brat," and Naruto laugh out loud, wet-faced, and say, "You didn't."
 
-She saw the slim pale boy beside Zabuza turn his head and find Suzu among the land's people, Suzu with her ice-pale hair and her eyes very wide, and the boy's face went still and wondering, a person meeting a mirror they never knew was there.
+She saw the slim pale boy beside Zabuza turn his head and find Suzu among the land's people, Suzu with her dark hair and her pale hands and her eyes very wide, and the boy's face went still and wondering, a person meeting a mirror they never knew was there.
 
 "Yuki?" Haku said softly.
 

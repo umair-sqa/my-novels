@@ -22,7 +22,7 @@ Handcarts, ox carts, a woman with a cradle tied to her back and a goat on a cord
 
 "Everyone off by noon."
 
-The sergeant was a young man named Iori with a fresh scar across his chin from Ironfall. He glanced south. Then he glanced at Kurogane.
+The sergeant was a young man named Heisuke with a fresh scar across his chin from Ironfall. He glanced south. Then he glanced at Kurogane.
 
 "Will they be here by noon, my lord?"
 
@@ -34,7 +34,9 @@ The scouts came in an hour later on tired horses, three of them, mud to the thig
 
 They had ridden all night from the edge of the Rain marshes, sixty miles south, where the long column had been moving west for two days along the old salt road. Kurogane had known about that column since the twenty-sixth. Everybody had.
 
-It was a battalion of Shells, a million of them, walking west through the marsh toward nothing in particular, and the land's planners had watched it as sailors watch a storm out at sea. It was far away. It was going somewhere else.
+When Station Two fell, it left a second hole in the shield beside the first, and for one night before Konan's paper closed it, a whole battalion of Shells had come down through it. A million of them.
+
+They had walked past Rain's walls without turning their heads and gone west through the marsh toward nothing in particular, and the land's planners had watched them as sailors watch a storm out at sea. They were far away. They were going somewhere else.
 
 "It turned in the night, my lord," the senior scout said. She was a gray-haired woman from the Rain border posts named Chiyoko, and her voice was flat with exhaustion. "At the crossroads at Ame-no-Tsuji. The whole column. It turned north and it's walking straight up the marsh road toward this bridge."
 
@@ -56,7 +58,7 @@ And north of the bridge, two days' walk across open farmland, lay the land. The 
 
 "Our rider went to the relay at Kitayama at midnight, my lord. They'll have it by now."
 
-"Then they'll send us everything they've got." Kurogane rubbed his jaw. "Which is not much, today. Half the land's Reds are on the plains. The Whites went to the desert. Sasuke is carrying people to the stations until his eye bleeds."
+"Then they'll send us everything they've got." Kurogane rubbed his jaw. "Which is not much, today. Half the land's Reds are on the plains. The Whites went to the desert. Sasuke is carrying people to the stations until his eye bleeds. Naruto is up there with his back against the hole, so that a second million doesn't follow the first."
 
 Chiyoko said nothing. Her horse shook its head and blew.
 
@@ -66,7 +68,7 @@ Chiyoko said nothing. Her horse shook its head and blew.
 
 He had three thousand men.
 
-Two thousand were Iron's samurai, down from the northern pass four days ago when the shell landings began, because Mifune had said the pass could hold itself and the river could not. The other thousand were his own spears, the ones who had come back from Ironfall with him, and some who had not been at Ironfall and wished they had.
+Two thousand were Iron's samurai, down from the northern pass four days ago when the column was first seen, because Mifune had said the pass could hold itself and the river could not. The other thousand were his own spears, the ones who had come back from Ironfall with him, and some who had not been at Ironfall and wished they had.
 
 Three thousand, against a column forty miles long.
 
@@ -174,7 +176,7 @@ Kurogane lowered his spear.
 
 The first four Shells hit the wedge at a run, and the wedge did not move.
 
-Blade-arms came down on Kurogane's helmet and his shoulder and his stone-gray forearm, and rang off. His spear went in under the first Shell's chin plate and he lifted, and the Shell went up and over the parapet and fell three hundred feet into the river. Beside him, Iori did the same. The next four hit. The next.
+Blade-arms came down on Kurogane's helmet and his shoulder and his stone-gray forearm, and rang off. His spear went in under the first Shell's chin plate and he lifted, and the Shell went up and over the parapet and fell three hundred feet into the river. Beside him, Heisuke did the same. The next four hit. The next.
 
 They came for an hour, and the wedge killed them for an hour, and the bridge filled up with gray bodies from the eighth arch back to the sixth, and the Shells behind climbed over the bodies and came on.
 

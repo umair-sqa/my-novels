@@ -4,9 +4,9 @@
 
 Sasuke came for him in the dark before the moon's long morning, and Hashirama was already awake.
 
-He had been awake for most of the night. He did not need to sleep in this body. He had kept watch by the old man's chair through the long dark and listened to the old man breathe, slow and rough and catching, and watched the blue world turn in the window.
+He had been awake for most of the night. He did not need to sleep in this body. He had kept watch by the old man's chair through the long dark and listened to the old man breathe, slow and rough and catching, and watched the stars stand still in the window.
 
-Around midnight Kanta's voice had come out of the plate on the wall, thin and far, and said the word *desert*, and the word *tree*, and then the word *god*.
+Two nights ago Kanta's voice had come out of the plate on the wall, thin and far, and said the word *desert*, and the word *tree*, and then the word *god*.
 
 Madara had opened his eyes at that.
 
@@ -15,6 +15,8 @@ Madara had opened his eyes at that.
 "I'll come back."
 
 "I know you will." Madara closed his eyes again. "You always did. It was very tiresome."
+
+But the road was Sasuke's, and Sasuke had been carrying the wounded off Station One, and it had taken him until now to have an eye left to come with.
 
 So when the black seam opened beside the lamp and Sasuke stepped out of it with his left eye bandaged and his right eye red, Hashirama was standing by the door in his armor with his hands in his sleeves.
 
@@ -46,7 +48,7 @@ Its canopy spread out flat and pale. Its branches were heavy with swollen buds, 
 
 A wall of wind stood across the sky between the seeds and the city. He could see it, faintly, a long shimmer in the air. At its center a young woman with blond hair stood on a platform with a great fan in her hands and her arms shaking.
 
-"Temari," said a quiet voice beside him. "My sister."
+"Temari," said a quiet voice beside him. "My sister. She's held that since yesterday. She sleeps when the wind drops. It doesn't drop for long."
 
 Hashirama turned.
 
@@ -116,7 +118,7 @@ Under the desert, the white roots drank and drank, and his brown roots grew and 
 
 Gaara made a small sound beside him.
 
-"They've stopped," the boy said. "The roots under Suna. They've stopped moving."
+"They've stopped," the boy said. "The roots. The ones going north to Suna. They've stopped moving."
 
 "Yes," said Hashirama, through his teeth. "They're busy."
 

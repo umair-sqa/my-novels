@@ -36,7 +36,7 @@ Small gray specks, tumbling down out of the black, through the holes, past the r
 
 He counted. He couldn't help it. Natsu had taught him the counting, down in the Hall, and it had stuck.
 
-Over the Frost coast, four thousand. Over the eastern hills of the land, nine thousand. Over the Sand country's deep desert, he lost count somewhere past twenty thousand. Over the Rain marshes, more.
+Over the Frost coast, four thousand. Over the eastern hills of the land, nine thousand. Over the Sand country's deep desert, he lost count somewhere past twenty thousand. Over the Rain marshes, three thousand, or a little more.
 
 "Shikamaru," he said, his voice high and thin. "They're falling through. Shells. Onto every land. I can't count them fast enough."
 

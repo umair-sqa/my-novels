@@ -20,11 +20,11 @@ Except that the fire had started in the one corner where the Leaf kept its copie
 
 "Yes."
 
-Behind them, filling the doorway, Toma said nothing at all. He was a big, slow, broad-shouldered man from Frost who had come to the land carrying Kirie, and who had been carrying her up and down stairs ever since.
+Behind them, filling the doorway, Toma said nothing at all. He was a big, slow, broad-shouldered man from Frost who had come to the land with Kirie, and who had been carrying her up and down stairs since January.
 
 He had never been to the Leaf before. He stood in the ash, arms loose, and let his eyes travel over the burned shelves slowly, one by one, as he read everything.
 
-Kirie had sent him with them that morning. She had been in no state to come herself; she had not left her bed since the well. *Take Toma,* she had said. *He knows the script better than anyone but me. He's seen it on my hand for nine years.*
+Kirie had sent him with them that morning. She had been in no state to come herself; she had not left her bed since the well. *Take Toma,* she had said. *He knows the script better than anyone but me. He's seen it on my hand for sixteen years.*
 
 ---
 
@@ -138,13 +138,13 @@ Someone sat down beside him.
 
 "Tea," said Isshin, and put a cup in his hands.
 
-Ren opened his eyes and smiled without meaning to. He had known Isshin for six years. Isshin had run Station Nine since the first year of the stations, a quiet square-faced man with slow square handwriting and a habit of bringing tea to whoever looked worst at the end of a meeting. He had come down from the station for the Council's report on the Choir.
+Ren opened his eyes and smiled without meaning to. He had known Isshin for two years. Isshin had run Station Nine since the first month there was a Station Nine, a quiet square-faced man with slow square handwriting and a habit of bringing tea to whoever looked worst at the end of a meeting. He had come down from the station for the Council's report on the Choir.
 
 He had sent the land three hours' warning of the Weight's coming, and Kanta's sightings of the lights beyond the moon, and a hundred other things, in that slow square hand. Ren had read every one of his reports. He had sat a dozen night watches with him on Nine, playing stones on a board between them with the shield ring glowing outside the glass.
 
 "You look terrible," Isshin said.
 
-"I feel terrible." Ren drank. The tea was hot and strong and bitter. Isshin always made it so. "Thirty-seven."
+"I feel terrible." Ren drank. The tea was hot and strong and bitter. Isshin always made it so. "Twenty-six."
 
 "I heard." Isshin shook his head slowly. "Years, they were in there. Eating at our tables. And we never saw a thing."
 

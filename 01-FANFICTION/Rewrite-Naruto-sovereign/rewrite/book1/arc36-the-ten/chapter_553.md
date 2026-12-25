@@ -20,7 +20,7 @@ Yuzu beside him, with Mio and Kana and Isao. Fusa had come up from the medics' t
 
 Masu was there too. Nobody had asked her. She waited behind the others with a heavy hammer on her shoulder and her apron off, and when Kaito turned and opened his mouth she said, "He's wearing my arm," and nobody argued.
 
-Akane had brought three of the nine. Shun, to count. Ren, to read the Grafted. Hotaru, because Hotaru could hear the roots.
+Akane had brought three more of the nine. Shun, to count. Ren, to read the Grafted. Hotaru, because Hotaru could hear the roots.
 
 And Sachi, the thin Enjin girl from Waterfall, with her lips pressed tight and both hands already glowing faint green. Her partner had died on the gallery floor two days ago. She had asked to come.
 
@@ -104,7 +104,7 @@ His left arm was bare.
 
 The steel was gone. It lay on the bench beside the Smith, all of it, the sleeve and the jointed fingers and the red seal at the elbow, laid out neatly on a piece of white cloth.
 
-A smith lays out another smith's work so, to study it. Without it, Daichi's arm was what the hands had left of it in the black water years ago: thin, twisted, gray at the elbow, the skin scarred white over the old breaks.
+A smith lays out another smith's work so, to study it. Without it, Daichi's arm was what the hands had left of it in the black water years ago: thin, twisted, ending at the wrist, the skin scarred white over the old breaks.
 
 The Smith had opened it.
 

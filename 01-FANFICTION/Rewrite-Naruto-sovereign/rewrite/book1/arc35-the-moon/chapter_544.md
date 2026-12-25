@@ -40,7 +40,7 @@ He made a sound. "And now they bring me back, for a war, to help, and the first 
 
 "My hand did."
 
-"Her song did. You were in there fighting it. I could feel you." Konan finally reached out. She took the hand he was staring at, his right, the thin cold hand of the summoned body, in her one hand, and held it. "I've known you since you were eleven years old. I know the difference between you and something wearing you."
+"Her song did. You were in there fighting it. I could feel you." Konan finally reached out. She took the hand he was staring at, his right, the thin cold hand of the summoned body, in her one hand, and held it. "I've known you since you were nine years old. I know the difference between you and something wearing you."
 
 ---
 

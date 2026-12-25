@@ -9,7 +9,7 @@ This file says where the work is. Read it first, and add to it last. The task ch
 | Job | Pass | Chapters | Status | Last update (UTC) | Next chapter |
 |---|---|---|---|---|---|
 | 1 | First review and fix | 401 to 500 | done | 2026-12-25 10:43 | finished |
-| 2 | First review and fix | 501 to 598 | working | 2026-12-25 11:02 | 501 |
+| 2 | First review and fix | 501 to 598 | working | 2026-12-25 11:36 | all chapters fixed; report and ledgers next |
 | 3 | Second pass | 110 to 231 | not started | | 110 |
 | 4 | Second pass | 232 to 353 | not started | | 232 |
 | 5 | Second pass | 354 to 475 | not started | | 354 |

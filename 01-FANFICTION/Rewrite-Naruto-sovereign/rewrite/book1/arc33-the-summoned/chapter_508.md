@@ -44,13 +44,13 @@ Zabuza grunted and cut the next one in half.
 
 All along the wall, the swords were working.
 
-He saw them in flashes, between his own swings. The girl, Nagisa, with Kiba's twin blades crackling blue, laying them flat against a Shell's chest and letting the lightning go: the stone split straight down the middle with a crack that shook the wall.
+He saw them in flashes, between his own swings. The girl, Ibara, with Kiba's twin blades crackling blue, laying them flat against a Shell's chest and letting the lightning go: the stone split straight down the middle with a crack that shook the wall.
 
 The small quiet one, Sen, sending Nuibari's long needle through five Shells in a row at the shoulder and then yanking the thread so they jerked together into a heap and fell back off the wall in a tangle.
 
 The huge one, Daikoku, cracking skulls with the hammer and splitting them with the axe, one-two, one-two, a woodcutter's rhythm.
 
-The old one, Uzushio, slapping Shibuki's blade down on the parapet where the climbers were thickest, so that the paper scrolls on its back went off all together in a roar of smoke and fire and broken rock.
+The old one, Torao, slapping Shibuki's blade down on the parapet where the climbers were thickest, so that the paper scrolls on its back went off all together in a roar of smoke and fire and broken rock.
 
 And the scarred one, Kōga, with Samehada.
 

@@ -26,17 +26,17 @@ This was different. This was close. A dry, patient scraping, very deep, coming u
 
 Shinjirō knelt and pressed a palm to the stone.
 
-He had been a farmhand for most of his life. Root had sold him at seven to a barley farm in the north of the Land of Fire, to a man who never knew what his eyes were and never cared.
+He had spent eleven years on the wrong side of walls. Root had moved him from one cellar to the next, and there had been nothing to do in any of them but put a hand on the stone and learn what was behind it.
 
-He had grown up with his hands in the earth. He knew how soil moved when there were moles under it. He knew how a field sounded when water was running under the topsoil after rain.
+He had taught other people to talk through walls. He knew how rock felt when water was running in it. He knew how it felt when somebody on the far side was working at it with a tool.
 
 The rock under his palm was trembling in a slow steady rhythm, getting stronger.
 
 He stood up and walked back to the door and knocked on it twice, softly.
 
-"Ume," he said through the wood. Ume, from Station Nine, had come out to the post with the supply trains on the sixth and been put in with the children because she was good with them. "Ume. Take them to the back wall. All of them. Away from the door. Now, please. Quietly."
+"Kozue," he said through the wood. Kozue, from Station Nine, had come out to the post with the supply trains on the sixth and been put in with the children because she was good with them. "Kozue. Take them to the back wall. All of them. Away from the door. Now, please. Quietly."
 
-Behind the door, a pause. Then Ume's voice, steady. "Yes."
+Behind the door, a pause. Then Kozue's voice, steady. "Yes."
 
 He heard the children moving. Small feet on the stone. Someone beginning to cry, and being hushed.
 
@@ -60,15 +60,15 @@ Pale knotted shapes, writhing, climbing over each other, filling the corridor fr
 
 Shinjirō stood in front of the door.
 
-He had three tomoe in each eye. He had woken them at nineteen, behind the barley barn, when the farmer's son held a knife to his throat over a stolen egg, and he had not known what they were until he was thirty.
+He had three tomoe in each eye. He had woken them at nineteen, on a night road, with somebody else's letter inside his coat and three men behind him who wanted it.
 
-He had no Mangekyō. He had no Susanoo. He had a short sword he had bought in a market town, and some fire, and a farmhand's arms. He had a wife, Hanae, asleep behind that door, beside their children, who had told him last night over supper that he snored, and that she would miss it if he ever stopped.
+He had no Mangekyō. He had no Susanoo. He had a short sword he had bought in a market town, and some fire, and an old courier's arms. He had a wife, Hanae, asleep behind that door, beside their children, who had told him last night over supper that he snored, and that she would miss it if he ever stopped.
 
-He had held a door once before. A barn door, in a storm, all night, with the cattle behind it, when he was fourteen. The wind had come off the hills like a fist and the bar had cracked at midnight.
+He had held a door once before. At Shiohama, in the lower passage, with the tide coming up the stair behind it, while other people carried the children out through the cave.
 
-He had put his back to the planks and his heels in the mud and stayed there until dawn, with the cattle lowing and shoving behind him in the dark.
+The bar had cracked. He had put his back to the planks and his heels against a step and stayed there with the water at his ribs, counting the feet going past him. Small ones. He had counted them twice, because he had never been in time for any child before.
 
-In the morning the farmer had found him asleep on his feet against the door, and had cuffed him for not feeding the pigs.
+Afterward somebody had asked him how he held it. He hadn't known what to say. There had been children on the other side.
 
 He thought about that.
 
@@ -106,9 +106,9 @@ It hurt him. It hardly seemed to be trying. It knocked him down and he got up. I
 
 It broke his left arm at about two in the morning, just above the wrist, with a casual sweep of its hand, and he heard the bone go and did not let himself look at it.
 
-Behind the door, very faintly, he could hear the children. Some of them were singing. Ume, singing to them. An old fishing song from the north coast, about a boat coming home.
+Behind the door, very faintly, he could hear the children. Some of them were singing. Kozue, singing to them. An old fishing song from the north coast, about a boat coming home.
 
-His daughter knew that song. He used to sing it to her at bedtime, badly.
+His daughter knew that song. He sang it to her at bedtime, badly.
 
 Shinjirō stood up off the corridor floor one more time, with his left arm hanging and his palms raw and blood in his eyes, and put himself in front of the door.
 
@@ -134,7 +134,7 @@ Shinjirō sat down against the oak door.
 
 He had not meant to. His legs did it.
 
-He sat propped on the wood, broken arm in his lap, and watched the ice-user from the Mist and the Mist's Fourth fight the gray one in the corridor, in the frost, slowly, until it stopped moving, frozen through, white with rime, and Suzu put both her blades into the middle of its chest, and it cracked from end to end and fell.
+He sat propped on the wood, broken arm in his lap, and watched his daughter and the Mist's Fourth fight the gray one in the corridor, in the frost, slowly, until it stopped moving, frozen through, white with rime, and Suzu put both her blades into the middle of its chest, and it cracked from end to end and fell.
 
 ---
 
@@ -148,23 +148,29 @@ Her ice was melting off her in sheets. Underneath, her face was white and fright
 
 "The children," he said. "Are they..."
 
-"They're fine. Ume's got them. They're fine. All of them. Nobody got through." Her voice broke. "Nobody got through the door, Shinjirō. Nobody."
+"They're fine. Kozue's got them. They're fine. All of them. Nobody got through." Her voice broke. "Nobody got through the door, Shinjirō. Nobody."
 
 He leaned his head back on the oak.
 
 "Good," he said. "That's good."
 
-Behind the door, Ume had stopped singing. He could hear the children talking, quiet, frightened, alive. He could hear one voice he knew, high and fierce, demanding to be let out to see, and Hanae's voice telling it to hush. Hashi.
+Behind the door, Kozue had stopped singing. He could hear the children talking, quiet, frightened, alive. He could hear one voice he knew, high and fierce, demanding to be let out to see, and Hanae's voice telling it to hush. Hashi.
 
 Suzu was holding his hand. His right hand, the one that still worked. She was holding it between her palms, which were very cold, and he thought, distantly, that it was strange that cold hands should feel so much like warm ones.
 
-He studied her face. He let himself take it in, slowly. The shape of the eyes. The line of the jaw. He had watched it every morning for three weeks over the tea pot, and he had never said anything, because he did not know, and because Root had seen to it that people like them could never know.
+He studied her face. He let himself take it in, slowly. The shape of the eyes, which were his. The line of the jaw, which was Tsurara's. He had missed eighteen years of it. He had tried not to waste a morning since.
 
-"They like you," he said. "My two. Look after them. Will you?"
+"The little ones like you," he said. "Look after them. And tell the twins..." He had to stop for air. "Tell them I was in time."
 
 Suzu's mouth shook.
 
-"Yes," she said. "Yes. I will."
+"I'll tell them," she said. "I'll look after them. Father. I will."
+
+He heard the word. He lay still under it for a moment, as a man does with something warm set down in his lap.
+
+"That's what the twins call me," he said.
+
+"Yes," said Suzu.
 
 He nodded. His eyes were closing. Somewhere far off, through the rock, he felt the great dull thud of a falling star on the crater wall, and then another, and then the rock was quiet.
 

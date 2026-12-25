@@ -6,7 +6,7 @@ The tombs stood a half day's walk west of the village, where the dunes gave way 
 
 Gaara had been there four times in his life. Once as a boy, at his uncle's funeral, holding his sister's hand because he was told to and feeling nothing at all. Once at seventeen, the year after the war, alone, at night, to stand in front of a door he had never been allowed through.
 
-Once to bury the Fourth's empty coffin, the year they found out the body had been taken. And once in February of this year, to open the coffin again, for Orochimaru's people, so that they could take a sliver of bone.
+Once to bury the Fourth's empty coffin, the year they found out the body had been taken. And once in February of this year, to open the coffin again, for Orochimaru's people, so that they could take a pinch of gold dust.
 
 This was the fifth time. He walked it with his father.
 
@@ -14,9 +14,9 @@ This was the fifth time. He walked it with his father.
 
 They left Suna after the noon heat, the five of them. Rasa and Gaara in front. Temari and Kankurō a few steps behind, side by side and silent. Karin at the back with a water skin over her shoulder and a borrowed Suna hood pulled down to keep the sun off her face.
 
-The desert was quiet. The sand had stopped moving since the war. For three months a god tree had stood out here in the deep dunes, white and enormous, with roots that went down through the sand to the rock, and the whole desert had been restless with it, shifting and whispering at night.
+The desert was quiet. In February a god tree had stood out here in the deep dunes, white and enormous, and even after the black fire took it the roots had lain under the sand, and the whole desert had been restless with them, shifting and whispering at night.
 
-Then the tree died on the sixteenth with the others. Now the sand lay still, and the gray ruin of the trunk stood on the far horizon to the south, leaning, and every day the wind took a little more of it away.
+On the sixteenth of May the roots had crumbled with all the others. Now the sand lay still, and there was a wide gray scar on the southern horizon, and every day the wind covered a little more of it.
 
 Rasa walked looking at everything. The dunes, the sky, the hard white line of the horizon. He walked like a man who had been shut indoors a long time.
 
@@ -50,7 +50,7 @@ They reached the tombs in the late afternoon, when the light had begun to go ora
 
 There were five doors in the cliff, cut into the red rock in a row, each with a Kazekage's name carved above it and a stone slab across it. The First. The Second.
 
-The Third, whose slab had a crack across it from the year Orochimaru opened it the first time, long ago, for a puppet. The Fourth. And a fifth door, cut and smooth and empty, with no name over it.
+The Third, whose slab had a crack across it from the year Sasori opened it, long ago, for a puppet. The Fourth. And a fifth door, cut and smooth and empty, with no name over it.
 
 Rasa stopped in front of his own.
 

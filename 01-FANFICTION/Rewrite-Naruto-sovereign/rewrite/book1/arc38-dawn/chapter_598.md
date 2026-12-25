@@ -22,7 +22,7 @@ Nobody had sent word. Natsu had told three people. He halted where the lanterns'
 
 It was Sae. She sat at the white table in her good coat, with ink on her fingers, and their two girls beside her, wrapped in a blanket against the dawn cold. The older one had a book of her own on her knee. A child's ledger, ruled in pencil.
 
-"He never got to do it alone either," said Sae. "In nineteen years, never once. Every time he went to read a count, half the land turned up. It used to drive him wild." She smiled. "Sit down. You've got an hour."
+"He never got to do it alone either," said Sae. "In sixteen years, never once. Every time he went to read a count, half the land turned up. It used to drive him wild." She smiled. "Sit down. You've got an hour."
 
 Natsu sat down beside her. His hands were shaking a little on the book. He put them flat on the cover to stop them.
 
@@ -30,11 +30,15 @@ Natsu sat down beside her. His hands were shaking a little on the book. He put t
 
 They kept coming, through the dark.
 
-Most of them were known to him, and that surprised him most. He had written their names. In the muster lists, thank every god, and the station rosters and the ration books and the battalion rolls, nineteen years of lists, and as they came into the lantern light one by one he found he could put a line to every face.
+Most of them were known to him, and that surprised him most. He had written their names. In the muster lists, thank every god, and the station rosters and the ration books and the battalion rolls, Okabe's and his own, and as they came into the lantern light one by one he found he could put a line to every face.
 
 Hōjō, who led the Leaf's First, bandaged round the head, and two of his captains. Konohamaru, cradling his grandfather's hat, and Mirai, and Kurenai.
 
-Lee, with his son asleep on his shoulders again, and Gai beside him. Tamio from Cedarfall, the old counter, with his tally-stick, and Kazue, and Kazue's sister Haru, and the boy Kenji, who was six and wide awake and wanted to know everything.
+Lee, with his son asleep on his shoulders again, and Tenten beside him on a crutch, and Kakashi with his hands in his pockets, a step behind them, where he could see them both.
+
+Akane, with Tsugumi leaning on her arm and pretending not to. Ren. Shun, counting.
+
+Tamio from Cedarfall, with a slate under his arm and brown eyes that still watered in the light. Kazue. Kazue's sister, who had come down from Grass with a covered pot and had not let go of her boy's sleeve in a month. And Haruki himself, with a comb sticking out of his shirt pocket, holding up old Hana on one side while Fuki held her up on the other.
 
 Suzu, with Hanae and Shinjirō's two children, the boy hugging a small black iron pot that nobody else was allowed to carry. Kurotsuchi with a line of Stone diggers, all of them carrying their picks for some reason, as if they expected to be asked to dig. Gaara and Temari and Kankurō, come in the night through the Sand arch.
 
@@ -130,9 +134,9 @@ Nobody made a sound.
 
 He went on. Water. Lightning. Earth. Rain. Grass, which had lost so much. Waterfall. Frost. Iron. The small nations, each one, in turn, none of them left out. The stations' crews, who had come down. The settlers of the far worlds. The people of Hamura's city, up on the moon, who had breathed again since the morning of the seventeenth of May.
 
-"Of Cedarfall," he read, "freed from the tree, three hundred and five."
+"Of Cedarfall," he read, "freed from the tree, two hundred and seventeen."
 
-Down in the crowd, Tamio held up his tally-stick, and Kenji beside him jumped up and down.
+Down in the crowd, Tamio held up his slate. It had the same number on it. He had written it down before he left the house, to see if they would match.
 
 "Of the dead world," Natsu read, and paused, and read on, "under treaty, forty. And one shoot of barley. As counted by Hotaru, on the fifth of June."
 

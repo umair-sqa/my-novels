@@ -74,7 +74,7 @@ His daughter came up beside him and stopped, with her hands in the pockets of he
 
 Sasuke stayed where he was. He felt the whole hill behind him go quiet.
 
-Itachi looked down at her. His red eyes went over her face slowly. Her hair, dark, cut short and blunt at the jaw, Sakura's work. Her forehead, which was Sakura's. Her eyes, which were black and narrow and steady and were nobody's but her own, and which had held three tomoe since last spring, though she wasn't showing them now.
+Itachi looked down at her. His red eyes went over her face slowly. Her hair, dark, cut short and blunt at the jaw, Sakura's work. Her forehead, which was Sakura's. Her eyes, which were black and narrow and steady and were nobody's but her own, and which had held three tomoe since the autumn, though she wasn't showing them now.
 
 She looked back at him without blinking.
 
@@ -126,7 +126,7 @@ Itachi kept his eyes on Sasuke.
 
 "She," Itachi said.
 
-"The Choir," Sasuke said. "She sings through brands. Through old marks. Through anyone who's been written on. She got into the link two days ago and spoke in Mei's voice and Kurotsuchi's. She's coming to the land. Probably soon."
+"The Choir," Sasuke said. "She sings through brands. Through old marks. Through anyone who's been written on. She got into the link six days ago and spoke in Mei's voice and Kurotsuchi's. She's coming to the land. Probably soon."
 
 Itachi was quiet for a moment.
 
@@ -176,7 +176,9 @@ He stopped a few paces from the well.
 
 Sasuke straightened slowly. Water dripped off his chin onto the well's frozen lip, and the cloth in his hand had gone pink.
 
-"It isn't his. It was a boy named Obito's, and before that it was nobody's," he said. "Madara still has both of his own. He gave up a lot of other things. He's on the moon's far side, at the post there. He's old. He held two stations against the Weight a week ago and bled from both eyes doing it, and he hasn't been on his feet much since."
+"It isn't his. The old Sage gave it to me, the last night of the war," he said. "Madara still has both of his own. He gave up a lot of other things."
+
+He looked at the cloth. "He's on the moon's far side, at the post there. He's old. He held two stations against the Weight a week ago and bled from both eyes doing it, and he hasn't been on his feet much since."
 
 Hashirama's broad cracked face went very still.
 

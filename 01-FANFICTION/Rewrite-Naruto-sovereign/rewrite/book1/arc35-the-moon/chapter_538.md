@@ -22,7 +22,7 @@ On the last day of March, the Swarmers came up the drains.
 
 He heard them before the sentries did. His insects heard them. A change in the hum inside him, a sharpening, the sound a hive makes when something has knocked against it.
 
-"Shino?" said Ume.
+"Shino?" said Kozue.
 
 She had come down from Station Nine with the Leaf's supply trains, and had stayed in the city when there was no station left for her to run, and had attached herself to Shino because he was quiet and she was nervous and he raised no objection.
 
@@ -52,7 +52,7 @@ And if the Swarmers came up through the glass levels, they came up inside the ci
 
 The runner went.
 
-"You'll hold them?" said Ume. "Alone?"
+"You'll hold them?" said Kozue. "Alone?"
 
 "With others." Shino pushed his dark glasses up his nose. "There are six of us down here from my clan. And a company of the Sand behind us with knives. And there are a great many of these."
 
@@ -76,7 +76,7 @@ The Swarmers tried to split. Shino watched them try. A pale body shuddered, and 
 
 And the insects grew.
 
-That was the part Shino had not told Ume. His clan's insects fed on chakra, and when they fed, they bred. Each beetle that drank its fill laid eggs in the hollow of its host, and the eggs hatched in minutes, hungry. The cloud over the bottom chamber thickened. It grew. It went down the ramp to the next level.
+That was the part Shino had not told Kozue. His clan's insects fed on chakra, and when they fed, they bred. Each beetle that drank its fill laid eggs in the hollow of its host, and the eggs hatched in minutes, hungry. The cloud over the bottom chamber thickened. It grew. It went down the ramp to the next level.
 
 ---
 
@@ -86,7 +86,7 @@ Shino stood at the top of the ramp with his hands open and his eyes closed behin
 
 Now there were too many. Millions. Tens of millions. Their hunger and their hum came back up into him along the thread that tied a hive to its host, and his skin crawled, and his head ached, and he kept his hands open.
 
-"Shino," said Ume. "Your nose is bleeding."
+"Shino," said Kozue. "Your nose is bleeding."
 
 He wiped it on his sleeve.
 
@@ -104,7 +104,7 @@ Every Swarmer the insects ate became food for more insects, but every insect tha
 
 Arithmetic, Shino thought. Theirs against ours.
 
-"How many are left?" Ume whispered.
+"How many are left?" Kozue whispered.
 
 Shino listened.
 
@@ -132,7 +132,7 @@ Shino had been six. He had not been alone since.
 
 Shino took his dark glasses off and folded them and put them in his pocket.
 
-"Ume," he said. "If I fall down, the Sand company is to carry me up the ramp and hold the top chamber with knives. Swarmers that are already dead do not split. They should be able to manage."
+"Kozue," he said. "If I fall down, the Sand company is to carry me up the ramp and hold the top chamber with knives. Swarmers that are already dead do not split. They should be able to manage."
 
 "Why would you fall down?"
 
@@ -158,7 +158,7 @@ And then he did not feel anything.
 
 ---
 
-He woke on the floor of the topmost chamber with his head in Ume's lap and the green light on his face.
+He woke on the floor of the topmost chamber with his head in Kozue's lap and the green light on his face.
 
 It was very quiet. Above him, through the glass roof, the city's silver lamps hung still. Around him, the Sand company sat along the walls with their knives across their knees, and none of them were fighting. Below, down the ramp, the chambers were silent.
 
@@ -166,7 +166,7 @@ He lay still and listened inside himself, out of habit.
 
 Nothing. The hum was gone, and the hunger, and the small warm weight at the base of his ribs. For the first time since he was six, his body was his alone.
 
-"Shino?" Ume said. Her face was wet. "Shino. Are you all right?"
+"Shino?" Kozue said. Her face was wet. "Shino. Are you all right?"
 
 He thought about the question for a while. He was a careful man. He did not like to answer quickly.
 

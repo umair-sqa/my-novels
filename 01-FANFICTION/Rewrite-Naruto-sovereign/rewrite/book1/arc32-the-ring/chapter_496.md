@@ -10,7 +10,7 @@ Her father had built the link in the autumn. Ino kept it now. That had been his 
 
 So she sat, with her palms on the arms of the chair and her eyes half closed, and she held it. Two hundred and eleven threads ran out of her into the dark, long and fine, every one of them ending in a mind. Kenzō on the land front. Mei on the coast.
 
-Gaara in the desert, Kurotsuchi in the quarries, Darui in the mountains, Mifune at the river. Naruto in the center of the moon, Hinata on his left, Neji on his right, Hotaru high on the gallery. The chiefs of the thirty-six stations still standing. The sensor rooms in every land.
+Gaara in the desert, Kurotsuchi in the quarries, Darui in the mountains, Mifune at the river. Naruto in the center of the moon, Hinata on his left, Neji on his right, Hotaru high on the gallery, her healed eyes burned out by the Lantern on the war's first night, seeing farther without them. The chiefs of the thirty-six stations still standing. The sensor rooms in every land.
 
 Each thread carried a voice, a picture, a feeling of where that mind stood. Together they made a sort of hum in the back of her head, low and steady, the sound of the whole war breathing.
 
