@@ -1,436 +1,217 @@
 # Chapter 3: Fire and Lightning
 
-<small>Arc I · Draft v0.1 · Author review required · Not approved</small>
+<small>Arc I · Draft v0.2 · Author review required · Not approved</small>
 
-The night air struck Ren's face as he emerged from the maintenance shaft.
+The maintenance shaft opened onto a narrow ledge above the eastern training grounds.
 
-He rose above the stone ledge, his Flame Cloak catching the cold air and carrying him toward the rooftops. Behind him, the shaft remained dark. The damaged ward groaned somewhere below, and the alarm bells continued to sound across the village.
+Ren emerged into the night with dust in his hair and pain beneath his ribs. The Flame Cloak caught the cold air. He rose above the ledge, but did not climb far. The chamber below was still being secured. He could hear the barrier team's calls through the stone.
 
-He did not look back.
+Sasuke had refused to leave.
 
-Sasuke had refused to leave. Ren had promised not to drag him out. There was nothing more he could do in that chamber without becoming the very thing Sasuke had accused him of being: another person deciding what was best for him.
+Ren had promised not to drag him out.
 
-He gained altitude.
+The promise sat badly in his chest. He had crossed the sea to reach one person. Now that he had found him, he was being asked to wait.
 
-Konoha was not asleep.
-
-Red emergency flares burned above the western quarter. Shinobi moved across the rooftops, some carrying weapons, others guiding residents away from the damaged detention complex. A few streets remained blocked by reconstruction materials. Timber frames and scaffolding crowded the lanes, reminders that the village had barely finished repairing the damage left by the war.
-
-Ren banked toward the eastern perimeter.
-
-He wanted distance. A quiet place to think. He had crossed the sea believing he was racing against an execution order. Instead, he had found Sasuke alive, restrained, and determined to remain where he was.
-
-The thought tightened his chest.
-
-He had not come this far to abandon the last of his clan.
-
-A golden streak rose from the rooftops below.
+A golden streak rose from the rooftops.
 
 "Ren!"
 
-Naruto.
+Naruto landed on a tiled roof below. The impact cracked two tiles and sent fragments into the gutter. He looked up, keeping one hand raised toward the guards who had followed them out.
 
-Ren turned.
+"Stop flying!"
 
-The blond shinobi landed on a roof several buildings behind him. His golden chakra mantle lit the tiles beneath his feet. He looked up, spotted Ren, and launched himself forward again.
+Ren gained height.
 
-Ren climbed.
+"You're not going to catch me from there."
 
-Naruto did not slow. He crossed the rooftops in enormous bounds, using chakra arms to catch tower edges and pull himself across gaps. Each landing cracked tiles or sent loose roof gravel scattering into the streets.
+"I don't have to catch you. I have to keep you from making another hole in the village."
 
-Ren gained another thirty feet.
+Naruto jumped. A chakra arm caught the corner of a watchtower and pulled him forward. He landed on the next roof, then launched again.
 
-A golden arm shot upward toward his legs. He tilted his body and slipped away. The hand closed on empty air.
+Ren moved east.
 
-Naruto landed hard enough to break the tiles.
+The rooftops were not empty. A pair of shinobi were guiding residents away from the detention complex. A woman carried a sleeping child down a narrow stairway. Two workers stood beside a stack of timber, uncertain whether to abandon it or move it out of the street.
 
-"Would you stop for one minute?"
+Ren changed his route before Naruto could drive him over the houses.
 
-Ren continued toward the eastern district.
+A violet shimmer appeared ahead.
 
-"I am not running from you."
+The barrier corps had formed a temporary lattice between two watchtowers. Sealing lines spread across the open air, overlapping in a curved wall. Ren felt the first contact against his Flame Cloak. The outer fire thinned as the formation drew energy from it.
 
-"Then stop making me chase you!"
+He angled upward.
 
-Naruto's voice followed him across the rooftops.
+A second line formed above him, slower than the first. He could force through the lower section, but the broken seals would send the remaining pressure back into the towers. He could also rise above it, though the climb would cost him.
 
-Ren glanced down. The blond shinobi was already moving again. He could not fly. On the ground, Naruto was fast enough to stay close, and his chakra arms gave him reach no ordinary shinobi could match. But every time Ren climbed beyond the rooftops, Naruto needed another surface from which to jump.
+He chose the climb.
 
-Ren could change direction in open air.
+The Flame Cloak tightened. Heat ran along his spine. His chest pulled against the effort, and the irregular beat beneath his sternum returned. The upper edge of the lattice brushed his shoulder. The fire dimmed, then flared as he cleared it.
 
-Naruto needed a place to land.
+Behind him, the barrier shuddered. One section collapsed, but the rest held.
 
-That difference was enough to keep the distance between them.
+"He's through!" someone called.
 
-A thin violet shimmer appeared ahead.
+Naruto landed on the nearest roof.
 
-Ren recognized the barrier before the lattice fully formed. Sealing frequencies rippled through the air, spreading from a cluster of shinobi positioned along the eastern watchtowers. They were building a curved section across his projected route, a temporary obstruction meant to force him down.
+"Don't follow him into the residential quarter!" Kakashi's voice carried from the watchtower. "Keep the route open."
 
-The first touch of it reached his Flame Cloak.
+"I know!"
 
-The outer edges of his fire flickered. The lattice drew at the energy radiating from his body, thinning the sheath around his shoulders. He felt the drain before the barrier closed.
+"Then act like it."
 
-He could break it.
+Naruto looked up at Ren, then toward the street below. A second team was moving a group of residents away from the eastern road. The route Ren had been taking would carry him over their heads.
 
-He could also go above it.
+He changed direction toward the training ground.
 
-Ren angled upward.
+Ren saw the adjustment. Naruto was not simply chasing him. He was trying to keep the fight away from people who could not defend themselves.
 
-A second section began to form, but the barrier corps had little time to coordinate. The violet lines overlapped unevenly, leaving gaps between the upper seals. Ren passed through before the formation could close.
+The open training ground lay between the eastern wall and a row of storage buildings. Its surface was packed earth, crossed by old practice lines. A few training posts stood near the far fence. Ren descended toward it.
 
-The barrier shuddered.
+Naruto reached the ground first.
 
-Blue-white sparks scattered across its surface. A section collapsed behind him.
+He landed hard, one knee bending under the impact. His chakra cloak brightened. The golden arms unfolded again.
 
-He heard a shout from one of the watchtowers. The barrier team was already struggling to maintain what remained.
+"Enough."
 
-Ren continued upward. The formation had slowed him and taken some of the energy holding his cloak together. It had not trapped him.
+Ren stopped several metres above him.
 
-A voice carried across the rooftops.
+"I am not attacking you."
 
-"Naruto, don't push him toward the residential quarter!"
+"You're still running."
 
-Ren turned his head.
+"Because you keep trying to stop me."
 
-A silver-haired man stood on the highest watchtower, one hand raised as he directed the scattered shinobi. Even at this distance, Ren recognized him from the stories.
+"Because you keep flying away before we can sort this out."
 
-Kakashi Hatake.
+Ren looked toward the eastern wall. More shinobi were taking positions along the fence. A barrier specialist held a set of tags, waiting for Kakashi's signal.
 
-Naruto landed on a nearby roof.
+The next move would decide whether this became a fight or an arrest.
 
-"I know!" he shouted. "I'm trying to keep him away from the houses!"
+Ren could rise above the wall. He could break the remaining barrier line and leave the village. The thought came easily. The route was clear.
 
-"Then stop trying to corner him!"
-
-Naruto's expression tightened. He looked back up at Ren.
-
-"He's not making this easy!"
-
-Ren had no intention of bringing the fight toward the houses. Warm lights remained in several windows. People were being guided through the streets, and workers had abandoned their tools as the alarms spread.
-
-He changed direction.
-
-Instead of crossing the occupied quarter, he moved over a wide training ground near the eastern wall. Its open earth offered room to maneuver, and no buildings stood directly beneath him.
-
-Naruto followed along the surrounding rooftops.
-
-The shinobi below were not forming another complete barrier. They were clearing the ground and moving people away from the training field.
-
-Kakashi had understood something the others had not.
-
-The village could not afford a prolonged fight.
-
-Ren's ribs still hurt from Naruto's earlier blow. His wrist ached from the strain of the lightning spear. The Flame Cloak consumed energy even when he kept its output low, and the barrier's interference had made the drain worse.
-
-He could leave if he stopped wasting energy on the pursuit.
-
-Naruto reached the edge of the training ground and jumped. His chakra arms extended toward the sky, one after another, giving him a brief path through the air. He nearly reached Ren's altitude before gravity pulled him down.
-
-Ren turned to face him.
-
-Naruto landed in the center of the field. Dust rolled across the ground.
-
-"You're making this harder than it needs to be!"
-
-"You are the one pursuing me."
-
-"Because you broke into a village and attacked people!"
-
-"I came for Sasuke."
-
-"And Sasuke told you to stop!"
+Then he saw the medic team carrying a stretcher across the road behind Naruto. The injured guard from the chamber was being moved to the hospital. His head was bandaged. One hand hung over the side of the stretcher.
 
 Ren's jaw tightened.
 
-Naruto took a step forward. "Look, I get that you don't trust us. But you can't fly around Konoha like you're looking for another fight."
+He had already done enough.
 
-"I am leaving."
+"Tell Kakashi to stop the barrier," he said.
 
-"Then why won't you come down and talk?"
+Naruto looked toward the watchtower. "You don't get to give orders."
 
-Ren looked at the open ground below.
+"I'm telling you what happens if they close it around me."
 
-Because he did not trust what would happen when he did.
+"Then don't make us close it."
 
-The village had already put Sasuke in chains. Its barriers had tried to drain him. Even now, shinobi watched from the rooftops, waiting for a chance to close around him.
+Ren descended another few feet.
 
-Naruto might have been willing to talk. That did not mean the others were.
+Kakashi appeared at the edge of the training ground. His visible eye moved from Ren to Naruto, then to the barrier team.
 
-A faint pressure passed through Ren's chest.
+"Hold the formation," he said. "Do not close it."
 
-His heartbeat skipped.
+The barrier specialist lowered one tag.
 
-He steadied his breathing and kept the Flame Cloak close. He had enough strength to leave the village before another barrier formation. He would not have enough if Naruto forced another exchange.
+Naruto looked at Kakashi. "He's still a threat."
 
-On the watchtower, Kakashi listened to a report from the detention ward.
+"I know."
 
-"Understood," he said.
+"Then why?"
 
-The barrier specialist beside him turned. "What happened?"
+"Because the barrier is draining him and he's already injured. If we force him into a corner, someone will make a decision they can't take back."
 
-"The chamber is damaged. The restraints are holding, but the ceiling supports need inspection."
+Ren heard the exchange.
 
-"Can we reinforce the perimeter?"
+Kakashi looked up.
 
-"With whom?"
-
-The specialist hesitated.
-
-Kakashi looked across the village. The emergency had drawn patrol units toward the eastern side. Other shinobi remained assigned to the hospital, reconstruction sites, border security, and the long list of duties left unfinished by the war.
-
-The village was short on people fit for active duty. Every shinobi he sent into the sky would be taken from another responsibility.
-
-"And the stranger is still flying," the specialist said.
-
-Kakashi's eye followed the white-gold figure above the training ground.
-
-"Keep the residents clear. No second full containment formation."
-
-"Then how do we stop him?"
-
-"We change the situation."
-
-Kakashi turned toward the communication station.
-
-"Get me the detention ward."
-
-Naruto reached the edge of the training field and jumped again. His golden chakra arms stretched toward Ren, but the distance was too great. He landed, skidded across the dirt, and looked up with an expression that mixed frustration with concern.
+"Ren Uchiha. You said you came for Sasuke. He is not being executed tonight. If you want to know what is happening, you will have to stop treating everyone who stands between you and him as an enemy."
 
 Ren held his position.
 
-The communication station on Kakashi's tower lit up.
+"How do I know you're telling the truth?"
 
-The Hokage listened for several seconds.
+"You don't. Not yet."
 
-Then he spoke.
+The answer surprised him.
 
-"Bring Sasuke to the eastern courtyard. Remove the blindfold, the dampeners, and the talismans sealing his left eye. Release the physical restraints."
+Kakashi continued. "But Sasuke can tell you what he chose. You can hear it from him, or you can keep fighting until no one can speak to you."
 
-The barrier specialist turned sharply.
+Ren's chest tightened. The Flame Cloak flickered.
 
-"You're releasing him?"
+Naruto took a step forward.
 
-"Temporarily. This is not a pardon, and it does not end the tribunal process. I'm removing him from a damaged cell so he can prevent another fight."
+"Come down."
 
-"What if he joins the intruder?"
+Ren lowered himself until his feet touched the earth.
 
-Kakashi's gaze remained on the sky.
+The barrier team did not close the formation. Two shinobi moved to either side of the training ground, keeping the route open but watching his hands.
 
-"Then we will have to trust the judgment of the two people who understand this situation better than we do."
+Kakashi spoke quietly to the medical team. Then he turned toward the detention complex.
 
-Below the monument, the guard captain received the order. The damaged chamber smelled of scorched stone and hot metal. A medic checked the restraints before giving the guard a nod.
+"Sasuke. Can you hear me?"
 
-"His chakra flow is returning. Slowly."
-
-Sasuke raised his head.
-
-"Where is he?"
-
-"Above the eastern quarter. The Hokage has ordered us to release you temporarily."
-
-Sasuke stood. His legs were stiff from the hours spent in the same position. He flexed his remaining hand and felt the familiar response of chakra beneath his skin.
-
-The blindfold came off. The talismans had left faint marks across his face. He opened his left eye carefully, allowing the light to return.
-
-"Can you summon it?" the medic asked.
+A pause followed.
 
 "Yes."
 
-The guard hesitated.
+"We need you to help prevent this from escalating. You can refuse. If you agree, the restraint team will remove the temporary dampeners and the talismans covering your left eye under medical supervision. The blindfold comes off only for the intervention. You will remain under escort."
 
-Sasuke noticed.
+Ren looked toward the wall.
 
-"I am not leaving the village."
+Naruto's expression tightened. "Kakashi....."
 
-The guard stepped aside.
+"Sasuke decides."
 
-Sasuke walked through the ruined chamber and entered the corridor. He did not look at the restraints again.
+The answer came through the communicator.
 
-The eastern courtyard was open to the night sky. Kakashi waited near its edge with a small group of shinobi. Naruto's chakra signature burned beyond the buildings.
+"I'll do it."
 
-Sasuke stopped beside the Hokage.
+A few minutes later, Sasuke appeared at the edge of the training ground. The blindfold had been removed. The talismans that sealed his left eye were held in a small evidence tray by the restraint specialist. The chakra dampeners had been disconnected and placed beside them. A medic remained within reach, and two guards walked at Sasuke's sides.
 
-"Where is he?"
+His empty sleeve moved in the night air.
 
-Kakashi pointed upward.
+Ren watched him approach.
 
-"Near the training ground. Naruto is keeping him occupied, but he can't reach him for long."
+Sasuke did not look at the guards. His Rinnegan fixed on Ren.
 
-Sasuke followed his gaze.
+"Stop," Sasuke said.
 
-Ren hovered above the rooftops, white-gold fire bright against the dark.
+Ren held still.
 
-"Don't let Naruto attack him," Sasuke said.
+Naruto moved between them, but Sasuke raised his remaining hand.
 
-"I've already told him to hold back."
+"Let me speak."
 
-"He'll listen?"
+Kakashi nodded to the guards. They stayed close but stepped back.
 
-Kakashi gave him a tired look.
+Sasuke's Susanoo formed around him in a controlled violet flare. The skeletal frame lifted him from the ground, keeping him above the training field. It was not a full manifestation. The ribs and one arm were enough to carry him.
 
-"Eventually."
+Ren rose a little to meet him.
 
-Sasuke raised his hand.
+"You're free to leave," Sasuke said. "But if you leave now, you leave without understanding anything."
 
-Purple chakra gathered around him. The first ribs of Susanoo formed, followed by the immense shape of its upper frame. The chakra expanded into an armoured figure. Great wings unfolded from its back.
+"I don't know what to believe."
 
-The shinobi around the courtyard stepped away.
+"Then ask questions."
 
-Sasuke's Susanoo rose from the ground and climbed into the night.
+"Will you answer them?"
 
-Ren felt the chakra before he saw it.
+"What I know."
 
-A vast presence emerged from the village below, powerful and unmistakably different from Naruto's golden mantle. He turned.
-
-Purple light spread across the rooftops. An armoured figure rose into the air, its wings carrying it above the buildings.
-
-Sasuke.
-
-Ren went still.
-
-The Susanoo approached without haste. Its movement was controlled, not an attack. The wings beat once, and the construct stopped a short distance from him.
-
-Sasuke stood within its chest.
-
-Ren stared at him. The blindfold was gone. The restraints were gone. His expression remained as unreadable as it had been in the chamber.
-
-"You came," Ren said.
-
-"I said I would speak with you."
-
-"You were chained to a platform."
-
-"And now I am not."
-
-Ren looked down toward the courtyard. Kakashi stood beside Naruto. Neither was attempting to reach him. The barrier team had not rebuilt its formation.
-
-"Did they release you because of me?"
-
-"They released me because I asked."
-
-"You asked them?"
-
-"I told them to."
-
-Ren frowned.
-
-Sasuke's gaze remained steady.
-
-"Do you intend to keep flying over the village?"
-
-"I intended to leave."
-
-"Then why are you still here?"
-
-Ren had no immediate answer.
-
-Sasuke looked toward the village.
-
-"You thought they were going to execute me."
-
-"That was what I heard."
-
-"From whom?"
-
-"Merchants. Travellers. People who had heard the nations were discussing what to do with you."
-
-"Rumours."
-
-"I did not know that."
-
-"Now you do."
-
-Ren's eyes narrowed.
-
-"You were in chains."
-
-"Because I chose to remain in custody."
-
-"That does not make the chains any less real."
-
-"No. It doesn't."
-
-The answer caught Ren off guard.
-
-Sasuke shifted the Susanoo slightly, keeping it level with Ren.
-
-"Come down. We can talk without the entire village watching us."
-
-"Will they put me in chains?"
-
-"No."
-
-"You cannot promise that."
-
-"I can tell Kakashi what I will accept."
-
-Ren studied him.
-
-"One conversation," he said.
+Ren glanced at the guards, then at Naruto.
 
 "One conversation."
 
-The Susanoo began its descent.
+"One conversation," Sasuke agreed. "After that, you decide what you want to do."
 
-Ren followed.
+The Susanoo lowered Sasuke to the ground. The glow faded. The medic checked his pulse before the guards guided him back toward the facility.
 
-Naruto stepped aside as they landed in the eastern courtyard. The purple construct dissolved in a wash of light. Sasuke stood beneath it, his cloak moving in the night breeze.
+Ren remained above the field for a moment longer.
 
-Ren lowered himself until his boots touched the ground. His Flame Cloak remained around his shoulders, subdued but not extinguished.
+He had wanted to take Sasuke away. Now Sasuke had chosen to meet him, and even that small choice had required an agreement Ren had not expected to make.
 
-Kakashi approached.
+Ren lowered himself to the earth.
 
-"Ren Uchiha."
+"Take me to the meeting room," he said.
 
-Ren looked at him.
+Kakashi nodded.
 
-"You know my name."
-
-"Sasuke told us."
-
-"Then you know I have no intention of attacking your village again."
-
-"I know you say that. I'll judge what happens next by your actions."
-
-Naruto glanced between them.
-
-"Can we at least agree not to start another fight tonight?"
-
-Sasuke looked at him.
-
-"That was the point."
-
-"Good. Because I'm tired."
-
-"You were the one chasing him."
-
-Naruto frowned. "Well, someone had to."
-
-Ren watched the exchange without joining in.
-
-Kakashi gestured toward the courtyard entrance.
-
-"The detention ward is damaged. Sasuke will remain outside it while the repairs are assessed. As for you, Ren, I can offer temporary supervision while we establish what happened and what you intend to do next."
-
-Ren's expression hardened.
-
-"I am not agreeing to imprisonment."
-
-"Nor am I offering it."
-
-"Then what?"
-
-"A chance to speak without another fight."
-
-Sasuke looked at Ren.
-
-"That is enough for tonight."
-
-Ren considered the offer. He had not come to Konoha to negotiate. He had come to rescue the last heir of his clan. Yet the man he had come to save was standing beside him by choice.
-
-"One conversation," Ren repeated.
-
-Sasuke nodded.
-
-"Then let's begin."
-
+"Then we start with what you know, and what you only heard."

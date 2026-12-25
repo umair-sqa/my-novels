@@ -1,170 +1,174 @@
 # Chapter 1: The Stray Spark
 
-<small>Arc I · Draft v0.1 · Author review required · Not approved</small>
+<small>Arc I · Draft v0.2 · Author review required · Not approved</small>
 
-The first alarm sounded beneath the Hokage Monument.
+The barrier rang before Ren saw the village.
 
-A sensor looked up from his desk. One of the barrier crystals had turned red. Then a second. Before he could call the watch captain, every crystal mounted along the eastern wall flashed at once.
+The sound reached him through the air as a low vibration, too steady to be thunder. Ahead, a line of pale lights woke along the eastern ridge. One after another, they flashed against the dark, tracing the boundary of a place he had spent years trying to find.
 
-"Contact above the northern ridge."
+Konohagakure.
 
-The captain leaned over the projection table. "How many?"
+Ren leaned forward inside the Flame Cloak. White-gold heat tightened around his shoulders and back, carrying him over the last stretch of open ground. Below, the village spread across the valley. Roofs crowded the slopes. New timber showed between older buildings. Scaffolds stood around a tower near the eastern quarter, and a broad section of road had been diverted around a repair site.
 
-The sensor swallowed. "One."
+The village had survived the war. It had not finished recovering from it.
 
-"Summoning?"
+Ren had no time to study the streets.
 
-"I don't know."
+The report had reached him in fragments. A merchant had heard it at a port. A traveller had repeated it at an inn. A shinobi crossing the southern islands had spoken of a tribunal and a decision that would be made in the Leaf.
 
-"Then tell me what you do know."
-
-The projection shivered. A white-gold point had appeared beyond the village boundary. It crossed the outer ring, vanished from one crystal, and reappeared closer to the monument before the tracking marks could settle.
-
-The sensor stared at the readings.
-
-"It's moving straight down."
-
-Above Konohagakure, the clouds opened around a streak of fire.
-
-The figure inside it had folded his arms across his chest. Wind dragged at his dark coat and pressed the hood against his head. The Flame Cloak wrapped his body in a narrow sheath of white-gold heat, carrying him through the last stretch of sky.
-
-Below lay the village he had spent years trying to find.
-
-Konoha was larger than the maps had suggested. New roofs interrupted old streets. Scaffolds clung to buildings near the eastern quarter. The stone faces above the village watched over a place that had survived a war and was still repairing what the war had broken.
-
-He had no time to study it.
-
-The report had reached him in fragments. A merchant had heard it in a port. A traveller had repeated it at a roadside inn. A shinobi passing through the southern islands had spoken of a tribunal and a decision that would be made in the Leaf.
-
-The name had been the same each time.
+The name had not changed.
 
 Sasuke Uchiha.
 
-The only other Uchiha heir he knew of was being held beneath the Hokage Monument. Some said the Allied Shinobi Forces wanted him dead. Others claimed the village was waiting for the right moment to make the execution look like a legal decision.
+The only other Uchiha Ren knew to be alive was being held beneath the Hokage Monument. Some said the Allied Shinobi Forces wanted him dead. Others claimed Konoha was waiting for the right moment to make an execution look like a legal decision.
 
-The details changed. The name did not.
+No one had shown Ren an order. No one had named a date. Every account ended with the same warning: Sasuke's fate would be decided soon.
 
-The descending figure narrowed his eyes. Three tomoe turned in each iris. As he pushed more energy into the Flame Cloak, a molten-gold light spread around the pupils.
+Ren had asked for proof. He had asked who had issued the sentence and which village had demanded it. The answers had dissolved into rumour.
 
-He had crossed the sea because he could not accept that the only other person he knew still carried his name might die alone in a cell.
+He had come anyway.
 
-The fortified terrace came into view.
+Three tomoe turned in each eye. The light around his pupils deepened as he narrowed his focus on the fortified terrace beneath the monument. He could feel a familiar trace somewhere below the stone, faint but distinct enough to draw him forward.
 
-He angled his body, released a measured pulse of heat, and corrected his descent. The first Light Strike Array struck the stone before him. White-gold fire punched through the surface in a concentrated column, breaking the outer security gate and opening a shaft into the earth.
+He had crossed the sea because he could not accept that the only other person who carried his name might die alone in a cell.
 
-The impact threw dust across the terrace.
+The terrace came up fast.
 
-He followed it down.
+Ren angled his body and released a measured pulse of heat. The Flame Cloak corrected his descent. He touched two fingers together, gathered a narrow line of energy, and drove it into the outer security gate.
 
-The underground passage was narrow, reinforced with stone and metal. Alarm lights pulsed along the ceiling. A line of masked shinobi came through the side corridor, kunai raised.
+The Light Strike Array struck in a white-gold column.
 
-"Halt! Identify yourself!"
+Stone burst inward. The gate split around the impact, and the force opened a shaft through the reinforced surface. Dust rolled across the terrace. A warning bell began to hammer somewhere beneath him.
 
-He did not stop.
+Ren dropped through the opening.
 
-"You're inside a restricted facility. Put your hands where we can see them."
+The passage below was narrow, with a low ceiling and walls reinforced by metal ribs. Violet sealing script ran along the floor and climbed the doorframes. Red lamps flashed at regular intervals. Two masked shinobi came around the nearest corner, kunai raised.
 
-The nearest blade began to glow. Its owner dropped it with a curse as the heat reached his fingers. The others spread out, careful not to crowd the stranger or the damaged walls.
+"Stop where you are!"
 
-He passed them.
+Ren kept moving.
 
-At the end of the passage stood a heavy door covered in sealing formulas. The metal was dark beneath the violet script. He could feel a presence beyond it, faint but familiar enough to make his stride lengthen.
+"Identify yourself!"
 
-He raised two fingers.
+"I'm here for Sasuke Uchiha."
 
-Blue-white electricity gathered between them. The charge narrowed into a spear, its light reflected in the polished metal of the door.
+The nearer guard looked at the broken ceiling behind him. "You have breached a restricted detention facility. Put your hands down."
 
-"Step aside," he said.
+Ren lowered the lightning gathering between his fingers, but did not dismiss it.
 
-The guards did not move.
+"Open the door."
 
-"I'm only here for my kinsman."
+"We cannot do that."
 
-A voice came from the broken entrance behind him.
+"Then move aside."
 
-"Sorry, but I can't let you do that!"
+The second guard shifted to block the passage. Neither attacked. They had enough sense to see the heat gathering around Ren's shoulders and the damaged stone behind him. The first guard spoke into a communicator fixed beneath his mask.
 
-Something dropped through the smoking shaft and struck the floor. The impact cracked the stone.
+Ren passed them.
 
-The stranger turned.
+At the end of the corridor stood a reinforced door. Its surface was dark metal, covered in layered formulas. The script did not merely lock the entrance. It carried into the frame and disappeared beneath the floor, where the outer channels met the foundation.
 
-A blond shinobi straightened between him and the guards. Orange and black marked his clothes. His blue eyes moved across the damaged passage, the glowing kunai, and the stranger's face.
+Ren stopped a few paces away.
 
-"Who are you?" he asked. "And what are you doing here?"
+The presence beyond it was clearer now.
 
-The stranger's attention returned to the door.
+"Sasuke."
 
-"Move."
+A muffled sound answered from the other side. Metal moved against metal.
 
-"That's not an answer."
+Ren raised his hand.
 
-"I don't have time for this."
+"Step away from the door!"
 
-"Well, you're going to have to make some." The blond shinobi shifted his stance. "You broke through the village barrier and came down here throwing fire around. I need to know why."
+The voice came from behind him. A figure dropped through the broken passage and landed between Ren and the guards. The impact cracked the floor, but the man straightened without looking down.
 
-The stranger looked at him properly.
+Blond hair. Orange and black clothes. Blue eyes fixed on the stranger's raised hand.
+
+"Sorry," he said. "I can't let you go any farther."
+
+Ren recognized him from the stories told beyond the sea.
 
 Naruto Uzumaki.
 
-He knew the name from the stories told beyond the sea. The jinchūriki who had fought beside the Allied Shinobi Forces. The shinobi credited with helping end the war.
+The shinobi who had fought beside the Allied Forces. The jinchūriki credited with helping end the war. A man whose name had travelled farther than most Kage's.
 
-That made the obstacle harder to remove.
+Ren's hand remained raised.
 
-Naruto's gaze narrowed. "Those eyes. You're an Uchiha."
+"Move."
 
-The stranger said nothing.
+Naruto looked at the damaged corridor, the guards, and the glowing lines of energy around Ren's fingers.
 
-"Some kind of Kekkei Genkai?" Naruto asked. "I don't recognize the chakra."
+"You broke through the village barrier and attacked a detention facility. I'm not moving until I know why."
 
-A muffled rattle came from beyond the sealed door.
+"I'm here for my kinsman."
 
-Chains.
+"Who?"
 
-The stranger's hand tightened around the lightning spear.
+"Sasuke Uchiha."
 
-Naruto heard it too. His expression changed, but he did not step aside.
+Naruto's expression changed, but he held his ground.
 
-"Whatever you're planning, you can't just break into the village and take someone."
+"You know he's here?"
+
+"I followed the reports."
+
+"What reports?"
+
+"The ones saying he's going to be executed."
+
+Naruto stared at him.
+
+"Who told you that?"
+
+"People who heard it from people who were there."
+
+"That isn't a report."
+
+"It was enough to get me here."
+
+"Then you came all this way without checking whether it was true?"
+
+Ren's jaw tightened. "I wasn't going to wait for someone to decide he was already dead."
+
+A sound came from behind the sealed door. One chain scraped across the restraint platform.
+
+Naruto heard it. His gaze flicked toward the entrance, then returned to Ren.
+
+"Whatever you think is happening, you can't break into the village and take him."
 
 "He's my kinsman."
 
-"That doesn't tell me why you're here."
+"That doesn't give you the right to tear through a building full of people."
 
-"It should tell you enough."
+Ren looked past him at the guards. One was holding his wrist close to his body. The skin around his fingers had reddened where the heat had reached him.
 
-Naruto exhaled through his nose. "It really doesn't."
+Ren drew the lightning back. The spear vanished, though the Flame Cloak still shimmered around his shoulders.
 
-The stranger moved first.
+"Open the door," he said again.
 
-Naruto's hands came together. Golden chakra burst around him, forming the familiar cloak of Nine-Tails Chakra Mode. Two enormous arms of energy unfolded from his sides and swept toward the corridor.
+Naruto's hands came together.
 
-The lightning spear struck the first arm.
+Golden chakra burst around him. Two enormous arms unfolded from his sides and filled the narrow corridor. The light caught on the violet script and turned the metal door bright.
 
-Blue-white light filled the passage. The collision drove a shock through the floor and shook dust from the ceiling. Naruto braced, boots sliding over broken stone. The stranger felt the resistance travel through the spear and into his shoulder.
+"Not until you stop."
 
-The golden arm bent.
+Ren shifted his stance.
 
-A second reached for him from the side.
+The first chakra arm came at him from the left. He turned and drove a narrow lightning spear into its palm. Blue-white light filled the passage. The impact pushed Naruto back half a step, but the arm held.
 
-He turned toward the sealed door, using the opening created by the clash to advance.
+A second hand swept toward Ren's ribs.
 
-Naruto's chakra arm swept across the passage.
+He slipped beneath it, shoulder scraping the wall, and advanced two paces. The sealed door was close enough now that he could feel the energy gathered behind its surface.
 
-The stranger twisted away from it, but the movement brought his shoulder close to the wall. Stone scraped his coat. The Flame Cloak flickered as he forced it through the narrow space.
-
-He had found the door.
-
-He had not reached the man beyond it.
-
-Naruto stepped between them again, golden light filling the corridor.
+Naruto moved between them again.
 
 "Stop!"
 
-The stranger raised the spear.
+Ren raised the spear.
 
-For one suspended instant, the two men held their ground beneath the Hokage Monument. Behind the sealed door, the chains moved once more.
+For one instant, neither moved. The alarms continued to sound. Dust drifted through the gold light. Behind the door, the chains moved once more.
 
-"If you stand between me and the only other heir of my clan," the stranger said, "then you are my enemy."
+"If you stand between me and the only other Uchiha I know to be alive," Ren said, "then you're choosing to stand against me."
 
 Naruto's expression settled.
 
@@ -172,4 +176,4 @@ Naruto's expression settled.
 
 The golden arms surged forward.
 
-The stranger lunged to meet them.
+Ren lunged to meet them.

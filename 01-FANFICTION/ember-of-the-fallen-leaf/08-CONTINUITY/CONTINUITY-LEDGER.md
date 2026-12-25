@@ -1,6 +1,6 @@
 # Continuity Ledger
 
-> **Active planning update (2026-12-26):** The expanded 29-chapter architecture and chronology remain the planning authority. The five movement boundaries are now used as production arc folders. All prior chapter approvals were revoked on 2026-12-25. Chapters 1–6 have been freshly drafted as Arc I v0.1; Chapters 7–29 remain existing unapproved drafts moved into their arc folders without prose changes. The pre-rebuild Chapters 1–6 are preserved under `10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/`.
+> **Active planning update (2026-12-26):** The active planning references are CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.2.md and CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.2.md. The 29-chapter sequence is a working baseline, not a quota. Arc I now spans Chapters 1–8 and has been freshly rewritten as v0.2. The prior active Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`. The pre-rebuild Chapters 1–6 from main remain preserved under `10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass.
 
 ## Confirmed project facts
 
@@ -30,8 +30,8 @@
 
 | Arc | Chapters | Active folder |
 |---|---:|---|
-| Arc I — The Stranger in a Wounded Village | 1–6 | `07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/` |
-| Arc II — Names, Decisions, and Restitution | 7–12 | `07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/` |
+| Arc I — The Stranger in a Wounded Village | 1–8 | `07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/` |
+| Arc II — Names, Decisions, and Restitution | 9–12 | `07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/` |
 | Arc III — A Body, a Choice, and Recovery | 13–20 | `07-CHAPTERS/ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/` |
 | Arc IV — The Year Between the Answers | 21–23 | `07-CHAPTERS/ARC-04-THE-YEAR-BETWEEN-ANSWERS/` |
 | Arc V — Hikari, a Person Behind the Record | 24–29 | `07-CHAPTERS/ARC-05-HIKARI-A-PERSON-BEHIND-THE-RECORD/` |
@@ -40,26 +40,19 @@
 
 | Chapters | Story state |
 |---|---|
-| 1 | Fresh Arc I v0.1; Ren descends into Konoha and collides with Naruto. Unapproved. |
-| 2 | Fresh Arc I v0.1; Ren reaches Sasuke, learns his confinement is voluntary, and accepts that he cannot decide for Sasuke. Unapproved. |
-| 3 | Fresh Arc I v0.1; Ren leaves through the maintenance shaft. Naruto pursues across rooftops and with chakra-arm reach but cannot sustain flight. A temporary barrier delays and drains Ren but does not contain him. Kakashi temporarily releases Sasuke from restraints and removes the blindfold, dampeners, and left-eye talismans for a controlled intervention. Sasuke meets Ren in the air using Susanoo. Ren agrees to one conversation. Unapproved. |
-| 4 | Fresh Arc I v0.1; Sasuke explains the coup, Itachi's role, Danzo's order, and Obito's assistance while distinguishing witnessed facts from unresolved records. Ren gives a limited account of his survival and Temple training. He chooses to stay for answers. Naruto relates to the rescue impulse through his own history. Kakashi, Tsunade, Homura, and Koharu confer privately. Unapproved. |
-| 5 | Fresh Arc I v0.1; Tsunade examines Ren. Kakashi, Tsunade, Homura, Koharu, Sasuke, and Ren establish a provisional joint audit and controlled access process. Ren is named Clan Elder; Sasuke remains Clan Chief. The compact is not completed restitution or a pardon. A limited assessment produces a brief, unexplained spatial distortion. Unapproved. |
-| 6 | Fresh Arc I v0.1; Ren experiences Konoha under supervision through its market, food stalls, academy, repair work, and public reactions. Naruto's village duties interrupt the visit. The chapter shows a living, damaged community rather than beginning the records audit. Unapproved. |
-| 7 | Sasuke's formal pardon and release are handled through a separate post-war hearing. The terms are clarified rather than accepted as vague restrictions. The pardon does not erase his past or resolve the massacre investigation. |
-| 8 | Sasuke, Naruto, Sakura, Kakashi, Ren, and Maki share an ordinary meal at the Uchiha compound. The scene gives Sasuke space to experience release without a ceremonial declaration of restored clan life. The district and archive work remain incomplete. |
-| 9 | Sasuke's missing arm affects ordinary tasks and training. Ren asks whether Sasuke wants a remedy instead of deciding for him. Sakura explains what medicine can and cannot establish. Hashirama-cell research becomes a question, not a guaranteed treatment. |
-| 10 | With Sasuke's knowledge and Kakashi's authorization, Ren consults Orochimaru about a possible unbuffered, concentrated regenerative serum. Orochimaru offers a conditional investigation, not a vial or cure. His proposed observation of Ren's energy control remains a draft-level term, subject to author review. |
-| 11 | Sakura independently reviews Orochimaru's report and challenges unverified assumptions. Kakashi addresses security and access without taking over Sasuke's medical decision. Naruto challenges both Ren's urge to carry Sasuke and Sasuke's tendency to decide alone. Evidence and safeguards remain incomplete. |
-| 12 | Sasuke weighs the treatment after separate conversations with Naruto and Sakura. He gives informed consent only after hearing the risks and stop conditions. Ren acknowledges that part of his motivation came from clan anxiety, not only Sasuke's wishes. |
-| 13 | Sakura directs the procedure. Sasuke survives the regenerative response and regrows his left arm, but the new limb is painful and not yet functional. Monitoring continues; no instant recovery or guaranteed long-term outcome is claimed. |
-| 14 | Sasuke enters rehabilitation over the following weeks and months. A small, accidental Wood Style manifestation appears but is not mastered. The wider village notices the medical and political implications. A cross-reference in the archive points toward Hikari, without explaining her history. |
-| 15 | Around two years after Ren's arrival, the archive investigation identifies the name Hikari Uchiha in a Warring States register. The entry and later annotations conflict; a catalogue label is not treated as objective truth. |
-| 16 | A second bundle supplies competing descriptions of Hikari as a person, a sealed subject, and a combat asset, but no reliable account in her own voice. The team records what is known and unknown and prepares an inspection request. |
-| 17 | Kakashi and the council authorize a limited expedition to inspect and stabilize the chamber. Sasuke coordinates; Sakura and the sealing specialists retain stop authority in their disciplines. Opening the inner chamber is not assumed to be part of the authorization. |
-| 18 | The team travels to the site with medical and sealing supplies. Route changes, weather, and a minor injury affect the journey. The team reaches the outer entrance but does not begin work until it can be safely assessed. |
-| 19 | The team maps the seal. An attempted isolation triggers a reaction and injures Tetsu slightly. Sakura detects a faint rhythm consistent with a living body. Ren refuses to use his own energy as a shortcut without evidence that it will not harm the occupant. The outer circuit is stabilized through cooperation. |
-| 20 | The team carefully opens the chamber. Hikari wakes disoriented and defensive. Ren and Sasuke do not treat her as property or assume she will return to Konoha. She refuses contact and the village, then chooses to accept water, a cloak, and temporary shelter at the nearby camp. This is first contact, not integration or trust. |
+| 1 | Fresh Arc I v0.2; Ren descends into Konoha on an unverified execution rumour and collides with Naruto. Unapproved. |
+| 2 | Fresh Arc I v0.2; Ren reaches Sasuke, learns his confinement is voluntary, and stops the damage caused by his breach. Unapproved. |
+| 3 | Fresh Arc I v0.2; pursuit across the village, barrier delays and drains Ren without containing him, and Sasuke intervenes under controlled temporary release using Susanoo. Unapproved. |
+| 4 | Fresh Arc I v0.2; medical triage, injured guard, accountability, and terms for a deliberate conversation. Unapproved. |
+| 5 | Fresh Arc I v0.2; Sasuke gives a qualified account of the coup and massacre; Ren confirms his Temple of the Sun upbringing and Raiden name. Unapproved. |
+| 6 | Fresh Arc I v0.2; controlled assessment produces a brief, unexplained spatial distortion. No character identifies its cause. Unapproved. |
+| 7 | Fresh Arc I v0.2; Ren experiences ordinary Konoha under supervision, including Naruto's duties, Shikamaru's work, and Iruka's classroom. Unapproved. |
+| 8 | Fresh Arc I v0.2; one supervised district inspection exposes structural limits, fragmented Uchiha Police Force and property records, and an incomplete Warring States-era archive reference. Unapproved. |
+| 9 | Existing unapproved draft; formal restitution compact, access terms, oversight, and Clan Chief / Clan Elder roles. |
+| 10 | Existing unapproved draft; Sasuke's formal pardon and release, separate from the compact. |
+| 11 | Existing unapproved draft; first ordinary social gathering after release. |
+| 12 | Existing unapproved draft; first partial district handovers and repair work. |
+| 13–29 | Existing unapproved drafts; medical restoration, rehabilitation, Year 1 integration, and Hikari's discovery and awakening. No prose rewritten in Arc I v0.2. |
 
 ## Timeline guidance
 
