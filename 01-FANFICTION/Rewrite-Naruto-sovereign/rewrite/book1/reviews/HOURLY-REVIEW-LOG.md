@@ -2,7 +2,7 @@
 
 This file says where the work is. Read it first, and add to it last. The task checks every hour whether the next job is free.
 
-**Next job: 6**
+**Next job: none. All six jobs are done, and the scheduled task is turned off.**
 
 ## Jobs (plan set by Umair, December 25, 2026)
 
@@ -13,7 +13,7 @@ This file says where the work is. Read it first, and add to it last. The task ch
 | 3 | Second pass | 110 to 231 | done | 2026-12-25 12:20 | finished |
 | 4 | Second pass | 232 to 353 | done | 2026-12-25 13:22 | finished |
 | 5 | Second pass | 354 to 475 | done | 2026-12-25 14:26 | finished |
-| 6 | Second pass | 476 to 598 | working | 2026-12-25 15:20 | 476 (all read, fixes being checked) |
+| 6 | Second pass | 476 to 598 | done | 2026-12-25 15:29 | finished |
 
 ## Rules for a run
 
@@ -26,8 +26,11 @@ This file says where the work is. Read it first, and add to it last. The task ch
 
 - 388 told by Naruto, and 390 told by Sasuke.
 - Homura meeting Hotaru, in 254 or 256.
+- The goodbyes in arc 38 (585 to 598) often have the same shape. Cutting or joining some would change the arc.
 
 ## Handed from job 2 to jobs 3 to 6
+
+**All of these are closed.** They stay here as a record.
 
 Details are in section 6 of CH501-598-REVIEW-REPORT-v0.1.md.
 
@@ -50,3 +53,4 @@ Details are in section 6 of CH501-598-REVIEW-REPORT-v0.1.md.
 | 110 to 231, second pass | 2026-12-25 12:02 | done | see CH110-231-SECOND-PASS-v0.1.md | 54, and 5 later ones | 04bcbf4, b7997d1 | the notes for job 4 above |
 | 232 to 353, second pass | 2026-12-25 13:10 | done | see CH232-353-SECOND-PASS-v0.1.md | 66, and 7 other ones | cd2c7bf and the commit after it | the notes for jobs 5 and 6 above |
 | 354 to 475, second pass | 2026-12-25 14:02 | done | see CH354-475-SECOND-PASS-v0.1.md | 63, and 531 | caab10b | the notes for job 6 above |
+| 476 to 598, second pass | 2026-12-25 15:06 | done | see CH476-598-SECOND-PASS-v0.1.md | 81 | b3618f1 | the goodbyes in arc 38, above |
