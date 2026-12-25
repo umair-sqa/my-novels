@@ -1,3 +1,5 @@
+> **SUPERSEDED APPROVAL RECORD — 2026-12-25:** This historical register records earlier decisions only. At the author's direction, all chapter approvals for Ember of the Fallen Leaf have since been revoked, including prior approvals for Chapters 1–4 and Chapter 2 v0.3. All chapters are currently unapproved. See `CH01-29-EXPANDED-DRAFT-REGISTER-v0.1.md` for the current status.
+
 # First 20 Chapters — Draft Register
 
 Branch: `draft/ember-of-the-fallen-leaf-ch01-20`  
