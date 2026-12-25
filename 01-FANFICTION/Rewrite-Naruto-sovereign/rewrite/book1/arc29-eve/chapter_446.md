@@ -94,7 +94,7 @@ Hinata stared at it.
 
 "It's been in the main house since before anyone wrote things down," Hanabi said quietly. "Father says his grandfather's grandfather had no idea what it did.
 
-"It sat in a box in the shrine room with the old scrolls. Nobody ever took it out except to dust it." She turned to Hinata. "Then you came back from the moon in September and drew the marks on the door in the scar. For the council. Remember?"
+"It sat in a box in the shrine room with the old scrolls. Nobody ever took it out except to dust it." She turned to Hinata. "Then you came back from the moon in September and drew the marks inside the black door. For the council. Remember?"
 
 "I remember."
 
@@ -120,7 +120,7 @@ Hinata let out a breath she hadn't known she was holding.
 
 Hanabi's eyebrows went up. Neji's hand had come to rest on the table, flat, near the stone.
 
-"Hamura's city," Hinata said. "On the moon. The door that won't open. Ishiki said only Hamura's line could open it, and we tried, Neji and I, three times. Nothing. It wanted something else." She turned the disc over in her fingers. "It wanted this."
+"Hamura's city," Hinata said. "The outer door knew us the first day. But there's the black one, at the bottom, and Shikamaru thinks the real city is behind it. We tried it in September, Neji and I, three times. Nothing. It wanted something else." She turned the disc over in her fingers. "I think it wanted us to know how to read it."
 
 Neji was silent a long moment.
 

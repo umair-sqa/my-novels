@@ -8,7 +8,7 @@ It was bigger than the old one. Heavier. The boards were oak, faced with gray cl
 
 He set it beside the old register.
 
-Okabe's register. Eighteen years of the land written in it, in two hands: Okabe's spiky old-man script on the first thousand pages, then Natsu's neater one, then the two together for a while, then only Natsu's, after the winter Okabe's cough finally took him. Births. Deaths. Marriages.
+Okabe's register. Eighteen years of the land written in it, in two hands: Okabe's spiky old-man script on the first thousand pages, then Natsu's neater one, then the two together for a while, then only Natsu's, after the March night Okabe died in his sleep. Births. Deaths. Marriages.
 
 Settlers through the bays. The dead of the shield ring in October, Might Gai's name among them, written slowly so the brush would not shake.
 
@@ -154,7 +154,7 @@ Akane came at eight, still in her mud-spattered red coat from the drill field. S
 
 Akane nodded without looking up. She blotted the line with her sleeve, though the ink was already dry, and went out.
 
-Shun and Ren came together a little after, as they had come everywhere together since they were small, Shun half a step ahead with his one-tomoe eye half-closed against the lamplight, Ren behind with his hands in his sleeves.
+Shun and Ren came together a little after, as they had come everywhere together since they were small, Shun half a step ahead with his red eye half-closed against the lamplight, Ren behind with his hands in his sleeves.
 
 Shun wrote *the east ridge, high watch*. Ren wrote *the bench, then wherever I'm sent*. Then both of them stood over the third column.
 
@@ -198,7 +198,7 @@ Then he stepped aside. One by one the six came in and wrote their lines, and eve
 
 When they had gone, Natsu sat alone with the two books and the low lamp.
 
-He counted. Four thousand, one hundred and nine lines in the new book. Ten pages full on both sides and part of an eleventh. Tomorrow there would be more.
+He counted. Four hundred and nine lines in the new book. Ten pages full on both sides and part of an eleventh. Tomorrow there would be more.
 
 He hadn't written his own.
 

@@ -48,6 +48,8 @@ Sasuke's hand went still against his hip.
 
 "Things made of chakra." Shikamaru underlined it. "That's the line."
 
+"Kamui's made of chakra too," said Sasuke, before anybody could ask it. "If I try to swallow him, he keeps the hole, and I get one back twice as wide. With the ring in it."
+
 Sasuke came off the wall. "Get to the point."
 
 "The rod holds what's thrown one breath and then gives it back. We need something that reaches him without giving the rod anything to hold." Shikamaru turned to the old man at the far end. "Ishiki. What's next?"
@@ -56,7 +58,7 @@ Sasuke came off the wall. "Get to the point."
 
 Ishiki shifted his stick between his palms.
 
-"The first trial ended when he received his answer. He has weighed your stones. He knows what they can stand and what they can't." He lifted his pale eyes. "The second trial is the ground. He will come down and weigh the strongest living things on this world. He will choose. He will measure."
+"The first trial ended when he received his answer. He has weighed your stones. He knows what they can stand and what they can't." He lifted his soft brown eyes. "The second trial is the ground. He will come down and weigh the strongest living things on this world. He will choose. He will measure."
 
 "Let him come," said Naruto. His chair scraped. "He's already picked this country. We should be standing in a line waiting when he lands."
 

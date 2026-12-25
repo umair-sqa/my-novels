@@ -42,9 +42,9 @@ Ren arrived first. He took a stool by the door, chin propped on both fists, and 
 
 The convert came down between two of Akane's Reds.
 
-Her name on the healing house list was Mio. She had come out of the crater of the white tree in the summer with a hundred others, kneeling, her eyes full of a light that took three weeks to fade. Most of the hundred still could not speak of it.
+Her name on the moon post's list was Mio. She had knelt at the white tree in the crater with the others, two years ago in March, her eyes full of a light that took three weeks to fade. When the Judge died her palms had closed by themselves, like Kanta's, and this month the bench had let the first few of them come home.
 
-Mio could, a little. She had grown up among the clan's servants on the far worlds and had seen their writing all her life.
+Most of them still could not speak of it. Mio could, a little. She had grown up in the Count's house in the north, among the copyists, and had drawn that script for years before anybody told her what it was.
 
 She had agreed to help.
 
@@ -92,7 +92,7 @@ Kirie wrote a note in the margin of her own sheet with her left hand, slowly. Th
 
 Toma wrote it. "That's the one Ishiki told the Council about. The Smith. The one who wants Kaito."
 
-"Yes." Kirie's thumb rested on the name a moment longer. Then she moved on. "Monshiki, beside the bitten ring. Something about gates. Shioshiki, the wave. Tōshiki, the lantern."
+"Yes." Kirie's thumb rested on the name a moment longer. Then she moved on. "Monshiki, beside the bitten ring. Shioshiki, the wave. Tōshiki, the lantern."
 
 Toma's brush went steadily. Ren had stopped watching the stairway. Outside, faint through the stone, the bells of the Gate Hall rang the change of the watch, and somewhere above them a cart rolled over the flagstones toward the river bay.
 
@@ -100,7 +100,7 @@ Toma's brush went steadily. Ren had stopped watching the stairway. Outside, fain
 
 She came to the fourth line.
 
-The mark beside it was a mouth, open, with three short lines coming out of it. She knew that mark. She had known it since she was nine years old, from the inside of her own wrist, from a room in the Count's stair where a lamp burned all night.
+The mark beside it was a mouth, open, with three short lines coming out of it. She knew that mark. She had known it since she was six years old, from the palm of her own hand, from a room in the Count's stair where a lamp burned all night.
 
 Her left hand went flat on the wax.
 
@@ -110,7 +110,7 @@ Her left hand went flat on the wax.
 
 The name left her mouth, and the brand under the black cloth on her right hand woke.
 
-It was a small thing. A warmth. A pull at the back of the wrist, the old feeling of a cord drawn tight from far off. She heard nothing. But the air in the room went close and heavy, as it does before a storm.
+It was a small thing. A warmth. A pull in the middle of the palm, the old feeling of a cord drawn tight from far off. She heard nothing. But the air in the room went close and heavy, as it does before a storm.
 
 She stopped reading.
 
@@ -146,7 +146,7 @@ Toma pulled a stool up beside Kirie and sat down heavily.
 
 "What was that?"
 
-"The Voice." Kirie unwound the black cloth from her hand. The brand lay on the back of her wrist, an open mouth with three short lines, faint and pink as an old burn. It was warm to the touch.
+"The Voice." Kirie unwound the black cloth from her hand. The brand sat deep in her palm, the empty ring that everybody on the land knew, faint and pink. Inside the ring, very small, was an open mouth with three short lines. For years she had taken them for cracks in the scar. It was warm to the touch.
 
 "All those years in the Count's stair, there was a voice that told the branded what to do. The elders said it came from far away. From above. We called it the Voice because it had no name."
 
@@ -190,7 +190,7 @@ Kirie closed the stove door with her left hand. She rolled the black wax back in
 
 "That goes in the iron box," she said. "Sasuke's room behind his eye, if he'll keep it. The rest of us don't need to see it again."
 
-Toma lifted the case. Then he studied her: the pale brand, the bare wrist, the shoulders drawn in.
+Toma lifted the case. Then he studied her: the pale brand, the bare hand, the shoulders drawn in.
 
 "You're tired," he said.
 

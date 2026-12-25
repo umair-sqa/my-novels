@@ -14,6 +14,8 @@ The Byakugan went into the stone as easily as into water. It was not solid.
 
 It was layered, a thousand thin sheets of black stone laid one on another, and between the sheets ran lines of chakra, fine as hair, pale as moonlight, in patterns she had seen once before in her life: carved into the oldest wall of the Hyūga compound, behind the shrine, where no one went.
 
+They were on the pale disc in her coat as well, the one her father had kept in a box with the dust. The disc had gone as warm as the door. She had spent the winter learning to follow its lines.
+
 "Neji," she said.
 
 "I see it." Her cousin stood at her shoulder with his own hand flat on the stone beside hers. His eyes were wide, the veins standing out at his temples. His forehead was bare.

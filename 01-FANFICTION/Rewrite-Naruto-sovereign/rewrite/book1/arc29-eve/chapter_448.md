@@ -14,11 +14,11 @@ He had stood watch here since sundown. The faint line behind the moon sat where 
 
 Behind him, in the round room, the station's tree rustled.
 
-It was a young pine, waist high, growing out of a ring of soil in the middle of the floor. The whole station breathed through it. When he'd first come up, he'd thought it was a joke. Now he talked to it sometimes on the long watches, when nobody was listening.
+Yamato had grown it, and it was as wide as a house now, with branches going up and down and sideways round a lamp in a cage. The whole station breathed through it. When he'd first come up, he'd thought it was a joke. Now he talked to it sometimes on the long watches, when nobody was listening.
 
 "Still nothing," he told it.
 
-The pine said nothing back, as usual. A needle came loose from one branch and floated up past his face, turning slowly, and he caught it between two fingers and tucked it into his collar. Yoshie said that was bad luck. Seiji said it was good luck. Kanta had stopped asking which.
+The tree said nothing back, as usual. A leaf came loose from one branch and floated up past his face, turning slowly, and he caught it between two fingers and tucked it into his collar. Yoshie said that was bad luck. Seiji said it was good luck. Kanta had stopped asking which.
 
 ---
 
@@ -44,11 +44,11 @@ Kanta grinned. "Tell him he'd just float."
 
 Yoshie turned in the pale glow off the clouds and studied him a moment. Then she nodded once, silent.
 
-Kanta had been a convert, once. He'd knelt in red dirt around the roots of a white tree with a hundred others and a light in his eyes, and the clan's mark had burned in the middle of his palm. He'd been fourteen.
+Kanta had been a convert, once. He'd knelt in red dirt around the roots of a white tree with a hundred others and a light in his eyes, and the clan's mark had burned in the middle of his palm. He'd been eighteen.
 
 Most of it had faded now. He remembered Tokuma's two fingers pressing into his hand the first morning, hard, and the mark going quiet under them, and Tokuma saying, *There. That's one day.*
 
-He'd said it every morning since. Four years of mornings.
+He'd pressed it every morning since. More than two years of mornings.
 
 Since October, when the Judge turned to dust, the mark had been cold. Tokuma still pressed it every morning anyway.
 

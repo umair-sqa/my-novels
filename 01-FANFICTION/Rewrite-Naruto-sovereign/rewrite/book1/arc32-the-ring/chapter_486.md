@@ -40,7 +40,7 @@ Lee opening the gates one after another to save the ash-haired Enjin girl, and s
 
 *Six. And no further.*
 
-Her hands had shaken for an hour after that minute, worse than in the old war, worse than at Gai's funeral, when the ash went out of Kakashi's hands into the wind and Lee stood beside her not making a sound.
+Her hands had shaken for an hour after that minute, worse than in the old war, worse than at Gai's funeral, when there was nothing to put under the folded vest and Lee shouted his whole speech at the sky.
 
 She had seen the seventh gate in Lee's face, the wish for it, and she had put her palm flat on his chest and kept it there.
 

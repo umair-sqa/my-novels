@@ -112,7 +112,7 @@ It was the longest hour Masu had ever spent. Her hands went numb on the steel. H
 
 Through the open hatch behind her she could see into the round room, where Eighteen's tree grew.
 
-It was a young pine, like Nine's, waist high in its ring of soil.
+It was a young pine, waist high in its ring of soil.
 
 She had carried the seedling up herself in the spring, in a clay pot tied to her harness. Now its needles were curling. The warmth that ran through the station's stone and kept the tree alive was draining out with everything else, east into the gap. As she watched, a few needles came loose and floated up into the dim air.
 

@@ -62,9 +62,9 @@ The old man had his own lap desk and his white beard tucked into his collar to k
 
 Hiroki's came up out of their tent rows by the thousand.
 
-Kurotsuchi saw faces she knew. Toki, from the live-fire world, with his hair grown out and the healed burn on his chest showing at the neck of his shirt. Behind him the woman Hiyori, with her burned ear. They gave their names one after the other and Toki looked back once to see that she had.
+Kurotsuchi saw faces she knew. Toki, from the live-fire world, with his hair grown out and the old bandage still on his right hand. Behind him the woman Hiyori, with her burned ear. They gave their names one after the other and Toki looked back once to see that she had.
 
-Akane came up from the Eye corps lines with eleven of hers behind her and gave her name first, standing very straight, and then stood beside the wheel while each of the eleven gave theirs. The last of them was a broad young man with a slow, careful face. *Shun*, he said, and Gosuke wrote it.
+Akane came up from the Eye corps lines with eleven of hers behind her and gave her name first, standing very straight, and then stood beside the wheel while each of the eleven gave theirs. The last of them was a thin young man with a quiet, careful face. *Shun*, he said, and Gosuke wrote it.
 
 At the end of the night Natsu sent the count up the hall to Shikamaru, and Shikamaru sent it to her.
 

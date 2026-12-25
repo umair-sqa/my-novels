@@ -1,10 +1,10 @@
 # Chapter 415: Closer
 
-*September, year eighteen. Nine mornings on Station Nine, the ninth stone of the shield ring, above the air.*
+*20 to 28 September, year eighteen. Nine mornings on Station Nine, the ninth stone of the shield ring, above the air.*
 
 ---
 
-On the third morning of September, Tokuma had to press twice.
+On the twenty-second of September, Tokuma had to press twice.
 
 Kanta hung in the anchor-room hatch with one boot hooked under the rope and his left hand turned up in the Hyūga's palm. The stone walls had gone cold in the night. The caged lamp over the seal-steel ring burned low and red, and through the floor and the walls and the backs of his legs came the long steady hum of the shield.
 
@@ -88,7 +88,7 @@ Isshin hung there longer. When he came down, he said only: "Keep the watch. I'll
 
 ---
 
-On the fifth morning, Seiji saw it.
+On the twenty-fourth, Seiji saw it.
 
 He had come up the shaft behind Kanta before the second bell, his hair squashed down on one side and a sleeping-bag crease still printed across his cheek. "Move over," he said, and put his face to the ice, and followed Kanta's finger.
 
@@ -152,7 +152,7 @@ Seiji floated against the wall with his arms folded. "Could be a week."
 
 It was the same evening.
 
-A flash of yellow filled the round room and the leaves of the tree streamed sideways. Minato was there, floating by the seal ring with one hand on the rope and the other already catching a loose page before it could drift into the branches. His coat was open. There was land dust on his sandals.
+A flash of yellow filled the round room and the leaves of the tree streamed sideways. Minato was there, floating by the seal ring with one hand on the rope and the other already catching a loose page before it could drift into the branches. His coat was open. There was land dust on his sandals and a barley husk in his hair.
 
 "Station Nine," he said.
 
@@ -174,13 +174,13 @@ Minato whistled softly. "That's a long watch."
 
 "Don't encourage him. He spends half his day hanging off that wall already."
 
-"He's eighteen," said Minato, and was gone in yellow.
+"He's twenty," said Minato, and was gone in yellow.
 
 ---
 
 The light came on.
 
-On the sixth morning Seiji could see a faint ring of brightness round it. On the seventh he said there was something behind the light, something with an edge. On the eighth he didn't need Kanta's finger at all. He went straight to it on the line, as you find a friend's face in a crowd once you know where to look.
+On the twenty-fifth Seiji could see a faint ring of brightness round it. On the twenty-sixth he said there was something behind the light, something with an edge. On the twenty-seventh he didn't need Kanta's finger at all. He went straight to it on the line, as you find a friend's face in a crowd once you know where to look.
 
 Minato came up the shaft that afternoon, hooked into the rope, and looked for a long time without speaking.
 
@@ -218,7 +218,7 @@ He didn't. Neither, he thought, did she.
 
 ---
 
-On the ninth morning Tokuma came down the shaft at the usual time, hooked his foot under the usual rope, and turned Kanta's left hand up in his own.
+On the twenty-eighth Tokuma came down the shaft at the usual time, hooked his foot under the usual rope, and turned Kanta's left hand up in his own.
 
 The palm was warm.
 
@@ -242,7 +242,7 @@ The light was there on the line.
 
 It wasn't moving.
 
-He laid his thumb on yesterday's scratch, and on the one before, and on the one before that. Every morning for nine days it had moved. Now it hung on the thread just past the outer edge of the shield, close enough that he could see the faint shimmer of the ring's light on whatever was behind it, and it held there, perfectly still.
+He laid his thumb on yesterday's scratch, and on the one before, and on the one before that. Every morning since December it had moved. Now it hung on the thread just past the outer edge of the shield, close enough that he could see the faint shimmer of the ring's light on whatever was behind it, and it held there, perfectly still.
 
 As if it had arrived where it was going.
 

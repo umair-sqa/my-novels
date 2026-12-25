@@ -130,7 +130,7 @@ The corner of Kakashi's mouth moved under the mask.
 
 ---
 
-The laugh went soft as it faded across the roof. Kakashi watched him. The broad shoulders. The straight back. The big scarred hands resting easy on his knee. The same boy who had challenged him to races down the Leaf's streets was sitting under a shield in the sky that took six years to build.
+The laugh went soft as it faded across the roof. Kakashi watched him. The broad shoulders. The straight back. The big scarred hands resting easy on his knee. The same boy who had challenged him to races down the Leaf's streets was sitting under a shield in the sky that every nation on earth had carried stone for.
 
 "Do you remember the first time I challenged you?" said Gai.
 

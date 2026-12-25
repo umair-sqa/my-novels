@@ -142,7 +142,7 @@ Madara nodded once. "Good."
 
 Sasuke's eyes narrowed. "You almost smiled."
 
-Madara tapped the drawing. "Someone in your country has finally understood what a weapon is." "Coat the sword in Susanoo and fling it forward, and you hand him something to catch. Keep the armor tight to your skin and the blade in your fist, and every bit of it stays yours."
+Madara tapped the drawing. "Someone in your country has finally understood what a weapon is. Coat the sword in Susanoo and fling it forward, and you hand him something to catch. Keep the armor tight to your skin and the blade in your fist, and every bit of it stays yours."
 
 "Worn Susanoo."
 
@@ -194,7 +194,7 @@ Madara was quiet. That night had cost him blood from both eyes, and he had lain 
 
 Madara's lips pressed together.
 
-"Two, then," Sasuke said.
+"One, then," Sasuke said.
 
 The answer had come too fast. Madara turned his head. "You decided before you walked in."
 

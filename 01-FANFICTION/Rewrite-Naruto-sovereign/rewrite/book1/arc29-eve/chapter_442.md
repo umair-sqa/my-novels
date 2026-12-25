@@ -6,7 +6,9 @@ Frost lay white on the packed earth of the yard, and Daichi's breath smoked as h
 
 "Out," Kaito said.
 
-Daichi's jaw set. A spur of bone slid from the point of his left elbow, pale and curved, the length of a finger. It stopped there and shook.
+Daichi's jaw set. The steel cup on the end of his left arm caught the light. He had been a Red with a spur at that wrist once, as long as a sword, and he had lost the hand and the spur in one night, and in nine years no bone had come out of that arm again.
+
+A spur slid from the point of the elbow, pale and curved, the length of a finger. It stopped there and shook.
 
 "Further."
 
@@ -22,7 +24,7 @@ Kaito waited by the yard's east fence, coat closed to the chin, sleeves pulled d
 
 Everyone on the land knew why. Nobody mentioned it anymore.
 
-Six of them trained here at first light. Daichi and Yuzu were Sayo's children. The other four had turned up in the years since: a fisherman's son from the Water coast, two sisters from a mountain village, and a quiet woman of forty who had hidden her bones her whole life and walked into the yard one October morning without a word.
+Six of them trained here at first light. Daichi and his sister Yuzu were Sayo's children. The other four had turned up in the years since: a fisherman's son from the Water coast, two sisters from a mountain village, and a quiet woman of forty who had hidden her bones her whole life and walked into the yard one October morning without a word.
 
 The yard called them the bone guards. The name had stuck before anyone chose it.
 
@@ -88,7 +90,7 @@ Ishiki told it plainly. The Smith. The bone. The ledger.
 
 When he finished, Homura folded his hands on the table.
 
-"Then the answer is simple," he said. "We keep him out of reach. There are outpost worlds the clan has never found. Greenreach. The Salt Steps. We send him and the other five through a bay, we seal it behind them, and they wait out the war."
+"Then the answer is simple," he said. "We keep him out of reach. There are outpost worlds the clan has never found. Long Barrow. The Salt Steps. We send him and the other five through a bay, we seal it behind them, and they wait out the war."
 
 "Or the room behind Sasuke's eye," Koharu said. "Nothing reaches there."
 
@@ -110,7 +112,7 @@ Homura's eyebrows rose. "You haven't heard the plan."
 
 Behind him, Akane gripped the chair rail until her knuckles stood out.
 
-Koharu leaned forward. "Kaito. Think of the others. Daichi is barely grown."
+Koharu leaned forward. "Kaito. Think of the others. Daichi has given a hand already."
 
 "Ask him. Ask Yuzu. Ask the woman who walked into my yard in October after forty years of keeping her arms covered." Kaito stood. The chair scraped. "They came to that yard to stop hiding. You want me to tell them the first thing we do with it is hide."
 
@@ -126,7 +128,7 @@ From the doorframe, Sasuke spoke.
 
 Every head turned.
 
-He pushed off the frame and came to the table. His left eye was dark. The right showed the six-ringed pattern, slow and steady, and he set his hand flat beside Homura's folded ones.
+He pushed off the frame and came to the table. His left eye was shut. The right had turned red, and the pattern that opened the stone room went round in it, slow and steady, and he set his hand flat beside Homura's folded ones.
 
 "You want to put him in a room behind my eye. My eye. That room opens when I open it." He let that sit. "You want to send him through a bay and seal it. I hold the bays. Every one of them in this hall answers to my seal."
 
@@ -134,9 +136,9 @@ He pushed off the frame and came to the table. His left eye was dark. The right 
 
 Sasuke kept his gaze on Homura.
 
-"This Council runs on two things. The old man on the moon keeps still. And Naruto and I allow it. We let you vote. We let you argue. We let you hold the Edo Tensei open and write it down twice. Most days that's good."
+"I carried forty-one thousand people in that room. It's stone, and there's no window in it. I wouldn't put a man in there who'd said no. I wouldn't put you in there."
 
-His hand stayed on the table. "Today it isn't. Kaito fights where he chooses. If the Council wants to move him, it has to move me first."
+His hand stayed on the table. "Kaito fights where he chooses. If the Council wants to move him, it has to move me first."
 
 Homura's mouth opened and closed. His knuckles had gone pale against each other.
 

@@ -40,7 +40,7 @@ Her name was Kazue. She was a tall, gaunt woman in a traveling cloak, gray in he
 
 "No."
 
-"In two years, he's never once missed." She gave the slate back. Her fingers left marks on the chalk. "What are you going to do?"
+"In four years, he's never once missed." She gave the slate back. Her fingers left marks on the chalk. "What are you going to do?"
 
 There was a rule for it. Shikamaru had written the rule himself, in the station charter, the summer the first stone went up. When a gate went silent, two Purples went through, roped, and one stayed at the ring on the far side while the other went forward. If the rope went slack for a count of a hundred, the one at the ring came home. Nobody followed.
 

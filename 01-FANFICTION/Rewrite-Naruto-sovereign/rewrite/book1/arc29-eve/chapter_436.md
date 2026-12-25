@@ -246,7 +246,9 @@ She was back on her feet before his hand arrived. She pushed off the ground and 
 
 And her eyes changed.
 
-The pupils drew tight. Red bled out through the dark of both irises, and around each one three small black commas turned, and steadied, and held.
+Since the spring of last year she had carried one red eye, with one small black comma in it, and she could hold it about as long as she could hold her breath. Sakura had got used to that one.
+
+This was something else. The pupils drew tight. Red bled out through the dark of both irises, and around each one three small black commas turned, and steadied, and held.
 
 Sakura's hands closed on the fence rail.
 
@@ -308,7 +310,7 @@ Sasuke went down onto one knee. "Because your eyes changed."
 
 Sasuke glanced up at Sakura. She nodded.
 
-"Your Sharingan," he said. "Three tomoe."
+"The other one woke up," he said. "And there are three tomoe in each."
 
 The girl turned to the polished plate hanging on the fence beside the practice racks and stared at herself in it. Her mouth fell open.
 

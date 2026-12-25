@@ -142,7 +142,9 @@ Kōsuke came back to Four in the middle of the afternoon.
 
 Masu heard the jump-lock thump in the outer ring and voices in the passage, and she scrubbed her palms down the apron and pulled herself along the rope to meet him.
 
-He had grown a beard. His hair was shorter than she remembered and there was a band of fresh linen around his right wrist. He carried a small pack on one shoulder. He signed the return slip for the gate crew without reading it. His eyes had gone past them, through the open hatch, at the new ring.
+He had grown a beard, and it grew round the long burn on his left cheek and would not cover it.
+
+His hair was shorter than she remembered and there was a band of fresh linen around his right wrist. He carried a small pack on one shoulder. He signed the return slip for the gate crew without reading it. His eyes had gone past them, through the open hatch, at the new ring.
 
 "That's Four?" he said.
 
@@ -194,9 +196,9 @@ Yoshie came across from Nine before the evening shift.
 
 Masu heard her before she saw her, her voice carrying down the passage ahead of her: "Your hatch is still too narrow!"
 
-"The hatch has been the same width for six years," said Ōta from the gauge table.
+"The hatch has been the same width for three years," said Ōta from the gauge table.
 
-"Then it's been too narrow for six years."
+"Then it's been too narrow for three years."
 
 She came through it sideways with a tool case under one arm. The skin across both her palms had healed into uneven pink patches where she had held Nine's ring through the third trial with the Judge pulling on the other end.
 

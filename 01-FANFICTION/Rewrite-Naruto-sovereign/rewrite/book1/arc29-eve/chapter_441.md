@@ -80,9 +80,9 @@ Under the letter, bound in gray board, lay the register.
 
 She turned the cover. The first entry was Cedarfall.
 
-*Ninth bay. Settled spring. Lost 14 August. Settlers on the roll: 211. Returned: 95. Still there: 116.*
+*Ninth bay. Settled spring, year fourteen. Lost 14 August, year eighteen. Settlers on the roll: 306. Returned: 95. Still there: 211. Taken from the rescue: 13.*
 
-Below that came the hundred and sixteen names, in Shikamaru's square hand. Farmers. Two carpenters. A water-seal crew. Fourteen children. Some lines had a home village after the name. Some had a trade. Seven had only a description.
+Below that came two hundred and twenty-four names, in Shikamaru's square hand. Farmers. Two carpenters. A water-seal crew. Fourteen children. Some lines had a home village after the name. Some had a trade. Seven had only a description. They had come in with the last carts, and the clerk had counted heads that night and left the names for the morning.
 
 *Woman, Stone, carter's family, eastern quarry road.*
 
@@ -176,7 +176,7 @@ Mifune opened the board and found the line. He read it and nodded once to Shikam
 
 Mifune opened his own folder.
 
-"The Council has the Lost Outpost register before it. Cedarfall is first on it. One hundred and sixteen of ours remain on that world, living or held. The ninth bay was sealed on the twenty-first of August. The question tonight is simple. When does the go-back happen?"
+"The Council has the Lost Outpost register before it. Cedarfall is first on it. Two hundred and twenty-four of ours remain on that world. The ninth bay was sealed on the twenty-first of August. The question tonight is simple. When does the go-back happen?"
 
 "After the war," Darui said. "Everyone knows that."
 
@@ -198,9 +198,9 @@ Kurotsuchi turned in her seat. "Say that again when the Council's done arguing a
 
 "It argued in August."
 
-"In August I sealed the bay without its vote." Sasuke's eyes went around the table, unhurried, and stopped on Mifune. "Nobody here stopped me then. Nobody stops me on the go-back."
+"In August I sealed the bay without its vote." Sasuke's eyes went around the table, unhurried, and stopped on Mifune. "You can have this one. Put it to them. I want it written down."
 
-Two seats down, Homura's lips thinned. Koharu put a hand on his sleeve.
+Two seats down, Homura's eyebrows went up. Koharu put a hand on his sleeve before he could say anything about it.
 
 Naruto stood up. His chair scraped.
 

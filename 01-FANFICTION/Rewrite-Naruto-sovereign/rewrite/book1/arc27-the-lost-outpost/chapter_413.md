@@ -90,7 +90,7 @@ Ishiki lifted two fingers off his stick, and the room went still.
 
 "How long?" said Mifune.
 
-"Before the next bough opens? Days. Hours, if you push more chakra into that door." The old monk's pale eyes went from face to face. "When they open, what climbs out will go to the strongest well it can smell."
+"Before the next bough opens? Days. Hours, if you push more chakra into that door." The old monk's eyes, soft and brown, moved round the table. "When they open, what climbs out will go to the strongest well it can smell."
 
 He pointed one bare knuckle at the floor.
 
@@ -126,13 +126,13 @@ Mifune's thumb stopped. Shikamaru put his chalk down slowly and rested it flat o
 
 Sasuke pushed his chair back and stood up.
 
-"Nobody here votes on my eyes," he said.
+"Nobody at this table is putting a hand up against Haruki," he said. "I'll shut it. It's my eye."
 
 ---
 
 Kazue started to rise again, chin high. Sasuke turned his head to her, and she stopped halfway, knees against the bench, fingers hooked on the edge.
 
-"There are twenty-five other doors behind this cloth," Sasuke said. "Saltglass blinked twice this morning. Long Barrow went pale in the night. There are more than a million people living on the far side of those rings. If that tree keeps drinking down this hall, they all go dark at once."
+"There are twenty-five other doors behind this cloth," Sasuke said. "Saltglass blinked twice this morning. Long Barrow went pale in the night. There are three hundred and eighty thousand people living on the far side of those rings. If that tree keeps drinking down this hall, they all go dark at once."
 
 "You don't get to decide that alone," said Naruto. He was on his feet. The stool went over behind him. "They're ours. All of them."
 
@@ -140,7 +140,7 @@ Kazue started to rise again, chin high. Sasuke turned his head to her, and she s
 
 Naruto stopped, half bent over the table. His lip came up off his teeth. On the window bench Ishiki watched them both and did not move his stick.
 
-"Madara can't stand," Sasuke said. "I'm the only one holding all twenty-six. This country keeps its Council because the two of us let it. Nobody in this room can stop me closing one."
+"Madara can't stand," Sasuke said. "I'm the only one holding all twenty-six. If it's wrong, then it's mine, and it isn't anybody else's." His eye went to Kazue. "You have to sit at this table for years with the people in these chairs. You only have to pass me in a corridor."
 
 ---
 

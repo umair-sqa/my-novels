@@ -12,11 +12,13 @@ The seal-steel under Isshin's palms hummed once.
 
 Yoshie had both hands flat on the bright steel seam. Her right thumb had started to twitch against a chalk mark, and she pressed it down. "Kōsuke's on Four's north port."
 
-"I saw the roster," said Isshin.
+"I saw the roster," said Isshin. "They were asked twice. All eleven of them said yes."
 
 Above the hatch, Naruto hung by one hooked boot from the frame with his gloved arm braced on the lintel. The pale thread across his knuckles creaked as his fist closed. "If he walks past us to hit Four, why are we sitting inside a rock?"
 
-"Because Shikamaru wants Four to fire first," said Sasuke. He pushed off the wall by the watch rope. The new skin under his left eye stung in the dry cold. "And because if this goes wrong, somebody has to be here to catch people."
+"Because Shikamaru wants Four to fire first," said Sasuke. "Ishiki says that rod throws it all back. He can't say what it does with three at once, or how long it holds them. Nobody ever lived to count it."
+
+He pushed off the wall by the watch rope. The new skin under his left eye stung in the dry cold. "And because if this goes wrong, somebody has to be here to catch people."
 
 ---
 
