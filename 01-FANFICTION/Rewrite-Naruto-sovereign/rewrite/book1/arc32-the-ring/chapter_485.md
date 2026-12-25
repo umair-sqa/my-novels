@@ -40,7 +40,7 @@ Station Nine was a much bigger room. That was all.
 
 The corridor around her was full of sounds, and she held every one of them. The Reds breathing in their threes along the rim, steady, on her count.
 
-Nanami, two paces to her left, a deep slow breath with a catch at the top of it from the old wound. The boy Daisuke behind her, breathing too fast, his spear shaft creaking in his grip. The air pulling toward the open hatches in a long thin hiss.
+Nanami, two paces to her left, a deep slow breath with a catch at the top of it. The boy Daisuke behind her, breathing too fast, his spear shaft creaking in his grip. The air pulling toward the open hatches in a long thin hiss.
 
 And under all of it, from two decks down, the door.
 

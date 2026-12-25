@@ -10,7 +10,7 @@ He took it sideways, one step at a time, his big hand on the wall, and she held 
 
 The husks lay on shelves of packed ice along both walls.
 
-Twenty of them, ten on each side, under sheets of plain undyed linen. Orochimaru had brought them through from the Dead World in November, carried on stretchers between pairs of Whites who had not liked the work, and he had kept them down here in the cold ever since, waiting for the Council to say yes.
+Twenty of them, ten on each side, under sheets of plain undyed linen. Orochimaru had brought them through from the Dead World in November, with Mifune's seal on the paper, carried on stretchers between pairs of Whites who had not liked the work, and he had kept them down here in the cold ever since, waiting for the Council to say yes.
 
 The ice was replaced every third day. The sheets were changed every week. Kirie had heard that he came down himself at night, sometimes, and sat on the lowest stair with a lamp, watching them.
 
@@ -104,7 +104,7 @@ It sat just under the grower's marks, so close that at first her sense had taken
 
 She knew that hand.
 
-It had been part of her since she was six years old, lying on a table in the Count's cellar with a soft voice singing four notes up and three down over her, while somebody's brush wrote on the inside of her wrist. A careful hand. Small. Each hook finished with a little loop at the end, almost pretty.
+It had been part of her since she was six years old, lying on a table in the Count's cellar with a soft voice singing four notes up and three down over her, while somebody's brush wrote in the palm of her hand. A careful hand. Small. Each hook finished with a little loop at the end, almost pretty.
 
 The Choir's hand.
 
@@ -182,6 +182,6 @@ Homura made a short harsh sound that was almost a laugh.
 
 Kirie stopped listening to them.
 
-She sat on her stool in the cold with her hand on the first husk's arm and read the four small words again, and again, with the little loops on their hooks, until she knew them as well as she knew the brand on her own wrist.
+She sat on her stool in the cold with her hand on the first husk's arm and read the four small words again, and again, with the little loops on their hooks, until she knew them as well as she knew the brand in her own palm.
 
 "They're empty," she said, mostly to herself. "Every one of them is empty. But somebody has written on them since."

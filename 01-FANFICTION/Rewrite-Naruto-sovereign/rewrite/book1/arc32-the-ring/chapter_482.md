@@ -62,7 +62,7 @@ Toki's shoulders twitched again.
 
 "Forty," said Toki.
 
-It came out of his mouth in his own voice. Young and Stone-flat and quick. Just the one word. Then his whole body jerked, hard, as if something had yanked on a rope inside him, and the white palm pressed harder against the plate.
+It came out of his mouth in his own voice. Young and flat and quick. Just the one word. Then his whole body jerked, hard, as if something had yanked on a rope inside him, and the white palm pressed harder against the plate.
 
 "Clever," said the slow voice. It sounded a little less pleasant. "But not enough."
 
@@ -206,7 +206,7 @@ Then his right hand came up between them.
 
 It moved slowly, as if it weighed a great deal. It came up past Darui's chest, past his collarbone, past his chin. The palm was white. The closed eye in the middle of it was open, and inside it, where a pupil should be, there was a ring.
 
-Darui saw it. He knew it. He had seen it in the dead man's hand in the cellar three years ago, when they took the body out.
+Darui saw it. He knew it. He had seen it in the dead man's hand in the cellar nearly five years ago, when they took the body out.
 
 "You are very stubborn," said the slow voice, quietly, from Toki's mouth. "He likes you for it. It is going to cost you."
 

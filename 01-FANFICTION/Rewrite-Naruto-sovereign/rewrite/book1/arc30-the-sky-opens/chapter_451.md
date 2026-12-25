@@ -100,7 +100,7 @@ Near the door an old woman sat on an upturned basket with six or seven children 
 
 "Ninety-one. Ninety. Eighty-nine."
 
-The blind count. Hibiki had learned it from Akane, who had learned it from her mother on a station high above the world: count backwards from a hundred with your eyes shut, slow, and when you reach zero, start again. It kept your breath slow. It kept your hands still. It gave you something to hold.
+The blind count. Hibiki had learned it from Akane, who had it from her mother, who had made it in a cell in the dark: count backwards from a hundred with your eyes shut, slow, and when you reach zero, start again. It kept your breath slow. It kept your hands still. It gave you something to hold.
 
 The old woman opened one eye and saw Hibiki in the doorway.
 

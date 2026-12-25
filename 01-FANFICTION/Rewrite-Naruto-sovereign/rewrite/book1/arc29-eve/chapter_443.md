@@ -48,7 +48,7 @@ Most of them still could not speak of it. Mio could, a little. She had grown up 
 
 She had agreed to help.
 
-A brand sat on the side of her neck, a mark like a closed eye. It was pale now, almost healed.
+A brand sat on her left wrist, the empty ring. It was pale now, almost healed.
 
 She bowed to Kirie. Kirie nodded back.
 
@@ -114,11 +114,11 @@ It was a small thing. A warmth. A pull in the middle of the palm, the old feelin
 
 She stopped reading.
 
-At the end of the table, Mio had gone rigid. Her eyes were fixed on the fourth line of the rubbing. They were wide and dry. Her lips had parted, and her folded hands had come apart, and one of them was rising toward the brand on her neck.
+At the end of the table, Mio had gone rigid. Her eyes were fixed on the fourth line of the rubbing. They were wide and dry. Her lips had parted, and her folded hands had come apart, and one of them was closing over the brand on her wrist.
 
 Ren was off his stool before anyone else moved.
 
-He crossed the room in three steps and caught Mio's wrist gently in his own hand before it reached her neck. He held it there. He dropped to a crouch by her chair until their eyes were level.
+He crossed the room in three steps and took hold of Mio's hands, gently, before the one could cover the other. He held them there. He dropped to a crouch by her chair until their eyes were level.
 
 "Mio," he said. "Look at me."
 
@@ -152,7 +152,7 @@ Toma pulled a stool up beside Kirie and sat down heavily.
 
 "And now it has one."
 
-"Now it has one." Her eyes went to the rubbing. "The fourth of the Ten. Utashiki. The Choir. Its mark is on my hand and on Mio's neck and on every family the Count ever branded."
+"Now it has one." Her eyes went to the rubbing. "The fourth of the Ten. Utashiki. The Choir. Its mark is on my hand and on Mio's wrist and on every family the Count ever branded."
 
 Ren had come back to the table. He stood with his arms folded, his eyes on the fourth line.
 

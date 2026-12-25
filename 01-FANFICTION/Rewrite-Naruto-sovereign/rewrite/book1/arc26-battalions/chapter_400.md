@@ -74,7 +74,7 @@ So Natsu read it, every outpost and every stone, out loud, with the carts rattli
 
 The reading went on until the fourth bell was close. When he came to the sum his voice went thin, and he stopped and cleared his throat and said it again.
 
-"Three hundred and eighty-one thousand, four hundred and six."
+"Thirteen thousand, four hundred and six."
 
 Kenzō nodded.
 

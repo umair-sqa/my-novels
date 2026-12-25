@@ -34,9 +34,9 @@ That nobody would be given to anybody. That if the enemy wanted Ironfall, the en
 
 The next afternoon the ring had flickered and died, and the plate on the quarry office wall had gone cold in the middle of a Stone clerk's sentence.
 
-The children were home. That was something. Sasuke and Kakashi had brought eight hundred of them through in the two nights before, and Tetsuji had stood at the ring and counted every one of them out and wept openly while he did it, his square face crumpled and wet, saying the numbers aloud.
+The children were home. That was something. Sasuke and Kakashi had brought two hundred and seventy of them through in the two nights before, and Tetsuji had stood at the ring and counted every one of them out and wept openly while he did it, his square face crumpled and wet, saying the numbers aloud.
 
-There were two thousand and twelve people left on Ironfall. Miners, mostly. Their wives and husbands. The old ones who had come out to keep house. Four hundred of the Stone garrison. Two hundred of Kurogane's spears. And Shino, who had come through in November to study the Hive Mountain and had not yet gone home.
+There were two thousand and twelve people left on Ironfall. Miners, mostly. Their wives and husbands. The old ones who had come out to keep house. Four hundred of the Stone garrison. Two hundred of Kurogane's spears. And Shino, who had come through in September to study the Hive Mountain and had not yet gone home.
 
 ---
 

@@ -72,7 +72,7 @@ Then she put the glove back on, carefully, over her ruined hand. The scratched l
 
 It took the Hive ten days.
 
-It was slower than she had expected. She had thought, standing on the tower that first morning, that it would all be over by dark. It was not. The stone insects worked through the rings of Shells one at a time, from the inside out, and each ring took most of a day.
+It was slower than she had expected. She had thought, standing on the tower that first morning, that it would all be over by dark. It was not. The stone insects worked through the rings of Shells one at a time, from the inside out, and four or five rings were a day's work.
 
 The trenches crept outward from the camp across the plain, ring after ring, deep raw furrows in the red dirt that steamed faintly in the morning cold.
 
@@ -156,7 +156,7 @@ She went through them name by name and wrote each one in a column on a clean she
 
 Two of Kurogane's in the first week, in the western gallery. Nine in the mess hall. Four of Gorō's deep gang, on the night the long gallery was caved, when the roof came down early.
 
-Six of the garrison on the pit heads. Three in the storehouse tunnel on the thirtieth. Old people, a few, who had stopped eating so the young ones could have more, and whom Akemi had found in their beds.
+Six of the garrison on the pit heads. Three in the storehouse tunnel on the thirtieth. And seventeen old people, who had stopped eating so the young ones could have more, and whom Akemi had found in their beds, one or two a morning, since the new year.
 
 She wrote them all down. Some of the names she knew. Most she had to copy letter by letter from Akemi's careful hand, and say quietly to herself once, so that she would have said them.
 

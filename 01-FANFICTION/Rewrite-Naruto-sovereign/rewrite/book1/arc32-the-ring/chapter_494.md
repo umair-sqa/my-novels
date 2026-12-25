@@ -22,7 +22,7 @@ He breathed out slowly and pushed. Into the roots, up through the trunk, out int
 
 She pushed off the doorframe and drifted in to hang beside him, looking up into the sick crown of the cedar. Her crew had painted small marks on its lowest branch, one for every month they had lived on Seven. There were fourteen.
 
-"Masu wants to bring you down for a rest," she said. "She sent word last night. She says you've been on the ring since September and you've stopped sleeping."
+"Masu wants to bring you down for a rest," she said. "She sent word last night. She says you've been on the ring since Seventeen went dark and you've stopped sleeping."
 
 "I sleep."
 
@@ -38,11 +38,11 @@ Ayame snorted. "She said you'd say that. She told me to tell you you're an idiot
 
 ---
 
-He had been on the ring since the autumn.
+He had been on the ring since the middle of December.
 
 Masu built the anchors and Minato held the marks and the Enjin crews kept the seal-steel turning, and Yamato kept the trees. Forty round rooms, forty trees, one in every stone, breathing out the air the crews lived on.
 
-When a tree sickened, he came. When a hull split, he grew wood into the crack and sealed it. He had stopped counting the splits in December.
+When a tree sickened, he came. When a hull split, he grew wood into the crack and sealed it. He had stopped counting the splits at New Year.
 
 It was quiet work. He liked it. He liked the green smell of the round rooms, and the crews floating in to watch him with their arms folded, and the sound of the sap when it started to run again.
 

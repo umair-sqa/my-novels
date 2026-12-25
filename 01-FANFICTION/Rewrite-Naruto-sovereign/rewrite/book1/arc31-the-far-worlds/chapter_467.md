@@ -62,7 +62,7 @@ It rose in a long smooth hump, and then higher, a ridge of clear water lifting o
 
 "The Glass Tide," Suzu whispered.
 
-Hisame had seen it once before. Four years ago, in the first spring, when it had risen out of this same sea and leaned over this same island and swallowed a ferry whole.
+Hisame had seen it once before. Nearly six years ago, in the first spring, when it had risen out of this same sea and leaned over this same island and swallowed a ferry whole.
 
 From the cold house doorway she had watched it stand up, and her mind had made nothing of it. Then she had laid a glacier across its back and frozen it in place, and it had sunk down again and left them alone.
 
@@ -172,7 +172,7 @@ The rope pulled again.
 
 She thought of the roof of the shed, the salt warm under her back on summer nights, Suzu lying beside her counting the strange stars out loud in a whisper and getting the number wrong on purpose so Hisame would correct her.
 
-She thought of the first glacier, four years ago, and how frightened she had been, and how afterward Suzu had sat by her bed for a week and read her the harbor master's dull reports in a solemn voice until she laughed. She thought of her mother's hands, which she barely remembered, cold and kind.
+She thought of the first glacier, in that first spring, and how frightened she had been, and how afterward Suzu had sat by her bed for a week and read her the harbor master's dull reports in a solemn voice until she laughed. She thought of her mother's hands, which she barely remembered, cold and kind.
 
 Above her, through the green, she could see the light of the surface. It had gone from gray to gold. The sun was coming up over Saltglass. The island was level.
 

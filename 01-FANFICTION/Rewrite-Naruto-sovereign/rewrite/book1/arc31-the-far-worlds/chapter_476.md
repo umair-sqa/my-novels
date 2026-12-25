@@ -122,6 +122,10 @@ Shikamaru dragged a stool to the table and straddled it, chin on his forearms. H
 
 "Ironfall and Saltglass are still dark," he said. "Greenreach. Thunderhead. Sasuke says they're too far for a thread. Ishiki says the only way to reach them is through the thing that ate them." He blew on his tea. "So the six great worlds wait. And your twenty are what we can do."
 
+"And Long Night," said Natsu. It had no line in either book, because nobody lived there. "Four sensors."
+
+"The thing under that ice wakes when a door opens on it. If Sasuke drops a thread down there, he kills all four." Shikamaru looked into his cup. "They've got food for a winter. I told them to sit tight. I hope they're better at it than I am."
+
 "Fifteen," Natsu said. "Fifteen we can do. Five we can't."
 
 Shikamaru was quiet for a moment.

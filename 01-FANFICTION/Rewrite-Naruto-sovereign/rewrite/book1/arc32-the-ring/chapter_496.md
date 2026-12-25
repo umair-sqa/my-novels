@@ -28,7 +28,7 @@ Shikamaru wrote something on the board. His chalk squeaked.
 
 She had felt Yamato die.
 
-She hadn't meant to. He wasn't in the link. But Ayame was, and Ayame had been standing six paces from him, and for one moment yesterday afternoon the whole of Ayame's thread had gone white and still, and through it Ino had felt a long breath going out, and stopping.
+She hadn't meant to. He wasn't in the link. But Ayame was, and Ayame had been standing six paces from him, and for one moment yesterday morning the whole of Ayame's thread had gone white and still, and through it Ino had felt a long breath going out, and stopping.
 
 She had told nobody. There was nothing to tell that Masu hadn't already said on the plate.
 
@@ -60,7 +60,7 @@ The chalk stopped.
 
 Everybody in the war office had heard about the tune. The Choir's voice, sliding in through the old brands, four up and three down. Kirie heard it in her brand. Mio had heard it and written the order to open the master stone.
 
-Karin had spent three weeks since then putting chains around converts' brands one at a time, as quietly as she could. Eighty-three in sensitive posts. Ino had seen the list.
+Karin had spent three weeks since then putting chains around people's brands one at a time, as quietly as she could. Eighty-three in sensitive posts. Ino had seen the list.
 
 Sanae had not been on it. Sanae was not a convert.
 

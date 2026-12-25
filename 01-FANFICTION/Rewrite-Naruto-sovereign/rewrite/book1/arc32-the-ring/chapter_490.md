@@ -20,13 +20,13 @@ He felt it open. He felt the lids part under the cloth. And he felt, through the
 
 What came was a pull, with no sound in it.
 
-Every road he had ever made had been a thread spun out of this eye. Twenty-six of them, over six years.
+Every road he had ever made had been a thread spun out of this eye.
 
 He had felt each one leave him, every time, a thin warm line running out of his left eye into the dark and fastening at the far end to a stone on another world. He had felt each one go cold on the eighteenth of December, eaten, swallowed into a mouth.
 
 Now he felt them again.
 
-Every one of them together. They came out of the dark above the world in a rush, burst out of something that had held them, twenty-six threads of light spilling loose into the black. He felt them as a sleeper feels a hand when the blood comes rushing back into it. Pins and needles. Fire.
+Every one of them together. They came out of the dark above the world in a rush, burst out of something that had held them, twenty-three threads of light spilling loose into the black. He felt them as a sleeper feels a hand when the blood comes rushing back into it. Pins and needles. Fire.
 
 And he felt them start to drift.
 
@@ -50,7 +50,7 @@ He put both hands flat against the Greenreach arch and leaned into it, into the 
 
 He found them.
 
-He could see them now, with the eye. Twenty-six threads of light, every color, curling loose in the black above the ring, loose ends of a net whose knot had been cut. And among them, scattered, fading, the white shreds of the thing that had held them. Monshiki. Torn open from the inside, drifting in pieces, going dark.
+He could see them now, with the eye. Twenty-three threads of light, every color, curling loose in the black above the ring, loose ends of a net whose knot had been cut. And among them, scattered, fading, the white shreds of the thing that had held them. Monshiki. Torn open from the inside, drifting in pieces, going dark.
 
 He did not stop to look.
 
@@ -96,7 +96,7 @@ The plate for Saltglass had pinged above the long table where Natsu kept the rol
 
 And Natsu had stood up from his table and gone to the plate and put his palm on it, very carefully, and said, *Yes. This is the land. This is Natsu, with the register. We hear you, Lady Mei.*
 
-And Mei had laughed. Or cried. Sasuke couldn't tell which. *Tell Suzu's mother,* she said. *Tell her Suzu's alive. And Hisame. Tell everybody. We're here. We're still here.*
+And Mei had laughed. Or cried. Sasuke couldn't tell which. *Tell Shinjirō,* she said. *Tell him Suzu's alive. And Hisame. Tell everybody. We're here. We're still here.*
 
 After that the plates kept speaking. Ironfall. Kurotsuchi's voice, flat and tired and steady, giving a number: *Two thousand and twelve came here. Forty-one dead. The rest standing. Send rice.* The grain worlds. The ice lake's captain, laughing. Rain's world, where Amane read out her list name by name until Natsu gently stopped her.
 
@@ -172,9 +172,9 @@ Nothing moved in her face. Sasuke watched it stay still. Then she handed the sla
 
 Then her shoulders began to shake. Naruto put his arms around her from behind and held on, and she let him.
 
-Then he slid down the Greenreach arch until he sat on the stone again, and Sakura sat down beside him, and Naruto sat down on his other side, and none of them said anything.
+Sasuke slid down the Greenreach arch until he sat on the stone again, and Sakura sat down next to him and wiped his chin.
 
-Naruto stayed with her until her shoulders came down. Then he crossed back to Sasuke, crouched, and pressed a cup of water into his good hand.
+Naruto stayed with his mother until her shoulders came down. Then he crossed back to Sasuke, crouched, and pressed a cup of water into his good hand.
 
 "Drink," he said.
 
@@ -184,4 +184,4 @@ Over by the register, the Greenreach plate pinged softly.
 
 Hibiki's voice came out of it, clear and calm and tired, the voice of a woman who had been counting people into cellars for five weeks.
 
-*Greenreach, morning count,* she said. *Three thousand and twenty-nine on the roll. Every name answered.*
+*Greenreach, morning count,* she said. *Two thousand four hundred and eleven on the roll, with the children gone home. Every name answered.*

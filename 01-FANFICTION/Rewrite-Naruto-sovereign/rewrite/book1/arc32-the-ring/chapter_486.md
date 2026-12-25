@@ -206,7 +206,7 @@ His shoulders had gone very stiff.
 
 He kept his back to the room. His breath had made a small fogged circle on the ice in front of his mouth, and it was growing and shrinking very fast.
 
-"It's coming," Kanta said. His voice was very quiet. "Out of the dark. Toward the ring." He swallowed. "Tall. Thin. Long arms. A mouth where its chest should be." He put his palm against the ice. "Every road we lost is inside it. I can see them. Twenty-six. Like threads in its belly."
+"It's coming," Kanta said. His voice was very quiet. "Out of the dark. Toward the ring." He swallowed. "Tall. Thin. Long arms. A mouth where its chest should be." He put his palm against the ice. "Every road we lost is inside it. I can see them. Twenty-three. Like threads in its belly."
 
 Nobody moved.
 

@@ -28,7 +28,7 @@ Minato held his gaze. He nodded slowly.
 
 Naruto was already pulling his boots on.
 
-Sasuke was in the doorway of the next room by the time Naruto had his second boot laced. His left eye was bandaged. He had been asleep in there, on Sakura's orders, for two days, since the thread to Thunderhead.
+Sasuke was in the doorway of the next room by the time Naruto had his second boot laced. His left eye was bandaged. He had been asleep in there, on Sakura's orders, most of the time since the thread to Thunderhead.
 
 "I'm coming," Sasuke said.
 
@@ -98,7 +98,7 @@ The white light went into him.
 
 Cold came first. A deep wet cold out of the bottom of a winter river, pouring up his arm from Toki's palm, into the Worn Kurama, into him. And with it, a feeling.
 
-He knew it. He had felt it in Momoshiki's cell, three years ago, when they brought the prisoner in and the old man's eyes had found his for one second through the bars.
+He knew it. He had felt it in Momoshiki's cell, nearly five years ago, when they brought the prisoner in and the white eyes had found his for one second through the bars.
 
 Hunger. Calm, patient, bottomless hunger.
 
@@ -130,7 +130,7 @@ The white eyes narrowed very slightly. It was the first expression Naruto had se
 
 He started to pull.
 
-His hand stayed still. He pulled with Kurama. With the chakra wrapped around his arm, with the Six Paths warmth that the old man had put in him on the battlefield three years ago and that had never gone away.
+His hand stayed still. He pulled with Kurama. With the chakra wrapped around his arm, with the Six Paths warmth that the Sage had put in him on the battlefield when he was seventeen and that had never gone away.
 
 He reached down through Toki's palm into the cold, slowly, gently, a hand reaching into a nest for an egg. He found the roots.
 
@@ -190,7 +190,7 @@ And it was gone.
 
 Naruto opened his hand.
 
-Toki's palm lay in it, limp. In the middle of the palm, where the mark had been for three years, there was a hole: a round shallow pit in the flesh, raw and pink at the edges, the size of a coin. The white light had gone, and the eye with it. What was left was a wound.
+Toki's palm lay in it, limp. In the middle of the palm, where the mark had been for nearly five years, there was a hole: a round shallow pit in the flesh, raw and pink at the edges, the size of a coin. The white light had gone, and the eye with it. What was left was a wound.
 
 Toki was crying. His face was crumpled up and wet, and he was crying with his mouth open, his whole body shaking. His eyes were brown.
 

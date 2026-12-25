@@ -164,7 +164,7 @@ Daisuke stayed at the ford.
 
 He walked the line in the failing light, checking each White, a hand on a shoulder here, a word there. Most of them were young. Some had kindled only in the autumn. One girl was crying without a sound, the tears running steadily down her face while she sharpened her spear.
 
- He said nothing to her. He put his hand on her head for a moment as he passed, and she nodded, and kept sharpening.
+He said nothing to her. He put his hand on her head for a moment as he passed, and she nodded, and kept sharpening.
 
 Up the valley, a runner came down from the rise with a lantern and a skin of water and a message from Kenzō. Daisuke drank half the water and passed the skin down the line.
 

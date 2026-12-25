@@ -132,7 +132,7 @@ Sasuke pushed his chair back and stood up.
 
 Kazue started to rise again, chin high. Sasuke turned his head to her, and she stopped halfway, knees against the bench, fingers hooked on the edge.
 
-"There are twenty-five other doors behind this cloth," Sasuke said. "Saltglass blinked twice this morning. Long Barrow went pale in the night. There are three hundred and eighty thousand people living on the far side of those rings. If that tree keeps drinking down this hall, they all go dark at once."
+"There are twenty-five other doors behind this cloth," Sasuke said. "Saltglass blinked twice this morning. Long Barrow went pale in the night. There are twelve thousand people living on the far side of those rings. If that tree keeps drinking down this hall, they all go dark at once."
 
 "You don't get to decide that alone," said Naruto. He was on his feet. The stool went over behind him. "They're ours. All of them."
 

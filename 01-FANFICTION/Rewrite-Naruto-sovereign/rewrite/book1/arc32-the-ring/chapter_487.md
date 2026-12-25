@@ -110,6 +110,10 @@ Minato's marks were in every anchor room on the ring. Forty marks. Minato could 
 
 "Nothing thrown. Kakashi's rule." Minato almost smiled. "Held blades. Live Wire. Fists. I've got one good arm. You've got two."
 
+"Naruto's going to ask why he's sitting in the Hall."
+
+"Because it eats roads, and he's the biggest one there is. It heard about him a week ago, through Toki's hand. I'm not putting him in front of that mouth." Minato looked at the white figure. "I told him so. He took it badly."
+
 "And if it eats you?"
 
 "Then you'll have to finish by yourself," Minato said. "Try not to take all day."

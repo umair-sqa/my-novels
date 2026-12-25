@@ -38,11 +38,11 @@ They could hold the shield against almost anything thrown at it. They could not 
 
 "Hayate," she said. "Who's on Sixteen?"
 
-"Daigo's crew. Six Enjin."
+"Genzō's crew. Six Enjin."
 
 "And on Nineteen?"
 
-"Mina's. Five."
+"Mineko's. Five."
 
 "Get to them. Both of them. Tell them to push. Everything they have goes into their rings and through them. Toward Seventeen."
 
@@ -94,7 +94,7 @@ The ring began to carry.
 
 She felt it go. A slow tide of warmth running out of her hands into the steel and along it and out through the east side of the cradle into the shield line. East, toward Seventeen. Through the dead station's section of the line, where the gold had gone gray and thin. Into the gap.
 
-And from the other side, very faint, she felt something coming back the other way. West. From Sixteen. Daigo's crew, pushing toward her.
+And from the other side, very faint, she felt something coming back the other way. West. From Sixteen. Genzō's crew, pushing toward her.
 
 The two tides met somewhere in the dark above Seventeen.
 
@@ -154,7 +154,7 @@ Hayate came back at the end of the hour.
 
 He came through the hatch with two Purples behind him, swords out, their coats torn. Behind them, through the open hatch, Masu glimpsed the airlock, and in the airlock a third Purple slumped against the wall with his face gray.
 
-"Sixteen's pushing," Hayate said. "Daigo's crew is holding. Nineteen's pushing too. Mina's lost one. She's down to four." He looked at the ice window, at the hull outside crawling with white. "Masu. They're on Eighteen."
+"Sixteen's pushing," Hayate said. "Genzō's crew is holding. Nineteen's pushing too. Mineko's lost one. She's down to four." He looked at the ice window, at the hull outside crawling with white. "Masu. They're on Eighteen."
 
 "I know."
 

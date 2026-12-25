@@ -146,7 +146,7 @@ Homura said it was Orochimaru's filth and always had been. Koharu said the Secon
 
 Then Kakashi stood up.
 
-He was very pale. His right arm was bound across his body inside the coat, and he stood carefully, a man favoring four broken ribs. Kanta had seen him only once before, from far away, on the ring.
+He was very pale. His right arm was bound across his body inside the coat, and he stood carefully, a man favoring four broken ribs. The last time Kanta had seen him, he was leaving the round room on Nine with nothing in his hand but a knife.
 
 "Yamato died on Seven two days ago," Kakashi said. His voice was quiet. "He held a breach alone for nineteen minutes. When Masu got there, he was already part of the wall. He asked her to tell me one thing. That his form worked."
 

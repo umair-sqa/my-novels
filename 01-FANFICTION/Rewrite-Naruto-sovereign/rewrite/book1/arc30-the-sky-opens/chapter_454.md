@@ -18,7 +18,7 @@ Hibiki shook her head slowly. She had felt this before.
 
 Once, six years ago, on the first night anyone from the land had slept on Greenreach. She had been lying in a tent near the ring stone, unable to sleep, and the ground under her had rolled just like this, long and deep and slow.
 
-The next morning Naruto had walked into the forest alone and come back four days later covered in sap and bruises, laughing, saying it was the strongest thing he had ever fought and he hadn't won.
+By the end of that summer Naruto had walked into the forest and laid his palm between its eyes, and come back covered in sap, laughing, saying it was the strongest thing he had ever lost an argument to.
 
 "It's the Bull," she said.
 

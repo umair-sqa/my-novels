@@ -56,6 +56,10 @@ From Iron, on the land's own world, where the samurai had built their wall acros
 
 From Frost: *Saeko's fleet is out of the ice. Ready when called.*
 
+There were two from the moon. The first was in Naruto's scrawl. *Eight of them, right on top of us, since the ninth. They don't do anything. They look at me. If I go anywhere they'll come down on the base, so I'm staying put and I hate it. Tell Akane well done.*
+
+The other came by Suzu, in a very upright old hand. *They passed over this post for nine hours. They saw us and did not stop. I do not like being saved for later. M.*
+
 He wrote the eight names from the reed marsh on page one. Then he went back to the pile and kept reading.
 
 From Thunderhead, nothing.
@@ -78,7 +82,7 @@ Darui scrubbed a palm over his nape. "The riders couldn't hold the ring stone. S
 
 Natsu wrote it down, though page one stayed untouched. He opened the front of the book instead, to the eleven pages of the living, and found the riders' lines, the ones who had written *Thunderhead* in the second column, and beside each name, in very small letters, he wrote: *cut off, 11 Dec.*
 
-There were four hundred and six of them. His wrist ached by the end.
+There were forty-six of them. The rest had been out on Thunderhead before the book was opened. He wrote those on a sheet of their own. His wrist ached by the end.
 
 ---
 

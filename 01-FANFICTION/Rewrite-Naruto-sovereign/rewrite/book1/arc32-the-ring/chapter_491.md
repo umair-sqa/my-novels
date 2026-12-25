@@ -46,7 +46,7 @@ Neither of them jumped. They had been seeing people step out of nothing for a ye
 
 He went up the ladder shaft and through the lock, and the cold outside closed over him at once, dry and total. There was nothing to breathe out here.
 
-He had a lungful from inside and the seal Ishiki had taught every station crew, the one that held a small skin of warmth close to the body, and that would have to be enough.
+He had a lungful from inside and the seal Ishiki had drawn for every station crew the night after the Eater died, the one that held a small skin of warmth close to the body, and that would have to be enough.
 
 The world turned below him, blue and white and enormous. Above him the ring ran away in both directions, a thin gold road around the whole sky, stone after stone strung along it. To his left it ran bright to Seven, Six and on. To his right it ran three hundred paces and stopped.
 
@@ -112,7 +112,7 @@ He had not fallen on a station floor in a year. Up here nothing fell. Up here pe
 
 Everything on Four lay on the floor. Ropes hung straight down from their rings. A water skin had burst and spread across the boards.
 
-Along the anchor ring, eight Enjin lay on their bellies with their palms on the seal-steel, faces red with the strain, and Sasuke knew the one at the end by his shoulders before he saw his face. Kōsuke, Yoshie's brother. Twenty, maybe.
+Along the anchor ring, eight Enjin lay on their bellies with their palms on the seal-steel, faces red with the strain, and Sasuke knew the one at the end by his shoulders before he saw his face. Kōsuke, Yoshie's brother, with the burn showing through his beard.
 
 Sweat dripped off his nose onto the steel.
 
@@ -124,9 +124,9 @@ Sweat dripped off his nose onto the steel.
 
 Sasuke knelt beside him and put his own palm on the steel. He felt what the Enjin felt: the ring turning under their hands by the width of a hair every few breaths, the bolts in the floor grinding in their seats, a deep shudder running up out of the stone each time the pull came heavier.
 
-The chief of Four was a short Sand woman named Hanami, a cloth knotted over her hair. She was on one knee by the plate, holding herself up on the wall. Her arms shook.
+The chief of Four was Ōta, broad and slow, with the old burn along his jaw. He was on one knee by the plate, holding himself up on the wall. His arms shook.
 
-"Three's worse than us," she said. She jerked her chin at the plate. Its gold had gone a sick orange, and the little chime inside it rang three notes, paused, and rang them again, the long call, the one that meant a station could not hold on its own.
+"Three's worse than us," he said. He jerked his chin at the plate. Its gold had gone a sick orange, and the little chime inside it rang three notes, paused, and rang them again, the long call, the one that meant a station could not hold on its own.
 
 "Their chief's name is Junpei. He's been ringing that for four minutes. Five's holding. What is it."
 

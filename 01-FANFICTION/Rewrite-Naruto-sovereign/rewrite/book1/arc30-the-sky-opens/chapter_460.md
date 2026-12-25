@@ -10,7 +10,7 @@ The station's tree was a young maple. It had lost half its leaves in the night. 
 
 "It's tired," Yamato said, without opening his eyes. "It gave everything it had to keep the air good while the ring pulled warmth out of the stone. It's still alive. Barely."
 
-Daigo, Sixteen's chief, hovered at the hatch. "Can you help it?"
+Genzō, Sixteen's chief, hovered at the hatch. "Can you help it?"
 
 "I can try."
 
@@ -18,7 +18,7 @@ Yamato's hands flattened against the wood of the floor. The wood answered.
 
 It was a small thing to watch. The maple's trunk shivered faintly. Then its curled leaves began to loosen and lift, slowly, the brown spots fading at their edges. A single new bud swelled at the end of one thin branch and split, and a small pale leaf unfolded.
 
-Daigo's shoulders came down from around his ears.
+Genzō's shoulders came down from around his ears.
 
 Yamato opened his eyes. His face had gone pale and damp, and he steadied himself against the wall with one hand.
 
@@ -48,7 +48,7 @@ Yamato smiled faintly. "That's a lot of trees."
 
 On Nineteen, the hull had cracked.
 
-A Shell had come down on it in the night, one of the great armored ones that had fallen out of the column and struck the station by chance. It had broken against the stone and drifted away dead, but the blow had split the outer wall of the bunk room from floor to ceiling. Mina's crew had sealed the bunk room hatch and abandoned it.
+A Shell had come down on it in the night, one of the great armored ones that had fallen out of the column and struck the station by chance. It had broken against the stone and drifted away dead, but the blow had split the outer wall of the bunk room from floor to ceiling. Mineko's crew had sealed the bunk room hatch and abandoned it.
 
 Yamato put his hands on the sealed hatch.
 
@@ -56,7 +56,7 @@ He pushed wood into the stone.
 
 Minato watched it go. Thin pale roots crept out from under Yamato's palms and along the hatch frame and into the cracks of the wall beyond, spreading, thickening, filling. The wood grew into the split and swelled until it pressed against both edges. Then it hardened. Its grain went tight and dark.
 
-"It'll hold air?" Mina asked.
+"It'll hold air?" Mineko asked.
 
 "It'll hold air." Yamato took his hands away. They were shaking. "Have Masu's people put steel over it when they can. Wood is wood. A Drinker could drink it."
 
@@ -168,7 +168,7 @@ Minato watched the white mass turning slowly against the stars. His numb arm hun
 
 "Then the Council will have to decide what we're worth," he said. "And Sasuke will have to sit in the room while they do it."
 
-Kanta's ringed eye followed the white mass. "There's fewer," he said. "A few hundred thousand fewer, maybe. Out of all that." He stopped. His jaw went tight. "And the nine never came down. They stayed back the whole time, all nine, and watched."
+Kanta's ringed eye followed the white mass. "There's fewer," he said. "A few hundred thousand fewer, maybe. Out of all that." He stopped. His jaw went tight. "And the nine never touched the ring. The one with the eye went off toward Greenreach and came back. The rest stayed over the moon the whole time and watched."
 
 ---
 
@@ -176,11 +176,11 @@ Yamato slept that afternoon in Nine's bunk room, strapped into a sleeping bag, f
 
 Minato did not sleep. He sat by the log table with Isshin and Tokuma and wrote his report for the Council in a slow scrawl, the slate pinned against the drift under his numb gray forearm.
 
-Forty stations at the start. Three lost: Seventeen, Twenty-two, Thirty-one. Thirty-seven holding. Crew dead: fourteen. Purples dead: six. Enjin dead: eight, including two from Mina's crew on Nineteen. The shield over the world unbroken.
+Forty stations at the start. Three lost: Seventeen, Twenty-two, Thirty-one. Thirty-seven holding. Crew dead: fourteen. Purples dead: six. Enjin dead: eight, including two from Mineko's crew on Nineteen. The shield over the world unbroken.
 
 He read it over twice. Then he wrote one more line at the bottom.
 
-*The nine did not come down. They watched.*
+*The nine did not touch the ring. They watched.*
 
 At dusk Yamato woke and they went on. West this time, to the stations that had felt the pull of the bridge without being touched themselves. Every tree tired. Every tree woke under Yamato's hands. Every crew watched him go with a look on their faces Minato had seen before, on the land in its first winter, when the first barley came up green out of the frozen ground.
 

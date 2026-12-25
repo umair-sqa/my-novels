@@ -46,7 +46,7 @@ Then the white eyes found him.
 
 "You're awake," Toki said. "Good."
 
-It was Toki's voice. The same young Stone voice that had said *I'll stop it trading* on Thunderhead, Hikaru had told him, and *Station Two* to Shikamaru two nights ago. But it came out of his mouth slow, unhurried, as if the words were stones being set down one at a time.
+It was Toki's voice. The same quick voice that had said *I'll stop it trading* on Thunderhead, Hikaru had told him, and *Station Two* to Shikamaru two nights ago. But it came out of his mouth slow, unhurried, as if the words were stones being set down one at a time.
 
 "Toki," Darui said.
 
@@ -62,7 +62,7 @@ He did it slowly. He did everything slowly. Cloud had made jokes about it for tw
 
 "I was." The white eyes watched him climb out of the bag. "Now I'm a small piece of him. A seed. Left in a hand, in a cellar, for whoever came." The voice was calm and almost pleasant. "Your Sasuke cut the thread. That was clever. It stopped me listening. It did not stop me growing. Seeds don't need to listen."
 
-"So you've been in there three years."
+"So you've been in there nearly five years."
 
 "Waiting. And the young one's hand drank lightning on the storm world, and a great deal of it, and the Eel's eyes rested on him, and I woke." The smile again. "He fought me for a month. He's strong. Stronger than you would think, for a boy who runs."
 
@@ -78,7 +78,7 @@ Toki's white eyes turned to the walls. To the forty plates, glowing faintly in t
 
 He moved.
 
-Darui had known Toki was fast. Everyone in the land knew it. The boy from the quarry streams who could not say how he did it. Live Wire had made him faster.
+Darui had known Toki was fast. Everyone in the land knew it. The boy from the mountain streams who could not say how he did it. He was thirty-two, and Darui still thought of him as a boy, and it was too late to stop. Live Wire had made him faster.
 
 This was faster than that.
 

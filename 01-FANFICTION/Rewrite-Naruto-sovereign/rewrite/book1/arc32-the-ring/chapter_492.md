@@ -82,7 +82,7 @@ Madara closed his eyes.
 
 Falling stars were not his best technique. They were only the one he still had.
 
-When he was young he had pulled the sky down on whole armies. He had dropped mountains on forests and laughed while Hashirama caught them. Now he was old and tired in the bones, and pulling a single rock out of the moon's path had cost him two days in bed in August.
+When he was young he had pulled the sky down on whole armies. He had dropped mountains on forests and laughed while Hashirama caught them. Now he was old and tired in the bones, and pulling a single rock out of the moon's path had cost him two days in bed in October.
 
 He reached anyway.
 
@@ -158,7 +158,7 @@ The Four-Five line steadied. It held, a hair's width and no less, bright gold, h
 
 The Weight watched them for a long moment.
 
-Then it looked away from them, down, past the ring, toward the world. Madara followed its gaze. Far below, the gray chip that was Station Three had reached the clouds over the northern sea. As he watched, it went into them, and a long white streak opened behind it where it burned the air.
+Then it looked away from them, down, past the ring, toward the world. Madara followed its gaze. Far below, the gray chip that was Station Three had shrunk to a speck over the northern sea. It was a long way to fall. It would be hours before it reached the top of the air, and then it would burn.
 
 *One,* said the Weight.
 
