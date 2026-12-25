@@ -223,6 +223,73 @@ Add a subsection only when a lesson is genuinely specific to one project. Keep p
 - Keep unapproved lore out of settled narration.
 - Follow the active Naruto pipeline instructions in `AGENTS.md` and the novel's `_pipeline/` references. The pipeline rules are authoritative for that project.
 
+### Uchiha Sovereign: lessons from the chapter reviews
+
+Added by Claude from the reviews of chapters 1 to 400. The hourly review adds to this section. Merge a new lesson into an old one when they say the same thing.
+
+#### 2026-12-25: Keep a list of who is dead, and check it before naming anyone
+
+**Observed problem:** The Old Bull was killed and buried, then stood chewing grass 53 chapters later. Captain Nagisa burned to death and sailed again 21 chapters later.
+**Why it matters:** The death scene and the later scene each make the other look like a mistake.
+**Rule going forward:** After any death or lasting injury, write it on the fact sheet and search every later chapter for that name in the same session.
+**Verification:** Search the name from the death to the last chapter. Every hit fits.
+
+#### 2026-12-25: Do the sum before the story leans on it
+
+**Observed problem:** One person lit one other, seven times at most, and the plot called it doubling. It would have taken about 160 years to raise the army. In another scene, 43 people in 1,000 agreed to fight, and later nearly all of them had.
+**Why it matters:** Readers of this genre check the numbers, and a whole act stood on these.
+**Rule going forward:** When a number drives the plot, work it out from the rule on the page, with dates. If it changes later, say why on the page.
+**Verification:** Write the sum in the review notes and compare it with the chapter that uses the total.
+
+#### 2026-12-25: Explain where the strongest characters are
+
+**Observed problem:** Two villages were attacked while the two strongest men alive were minutes away. Nobody asked why they didn't come.
+**Why it matters:** The reader stops worrying about the attack and starts arguing with the author.
+**Rule going forward:** In every crisis, give one line on where each lead is and why he can't fix it. A wrong guess that costs lives is better than silence.
+**Verification:** For each attack scene, name the page where the leads are placed.
+
+#### 2026-12-25: If the enemy's plan is known, show the defense
+
+**Observed problem:** A scout named the target, the route and the place. Three nights later the target was asleep with nobody on watch.
+**Why it matters:** Clever characters look foolish, and the danger feels arranged.
+**Rule going forward:** After any warning, show the plan made from it. Then let the enemy beat the plan.
+**Verification:** List every warning in the arc and the scene that answers it.
+
+#### 2026-12-25: Do not kill people to learn what is already known
+
+**Observed problem:** 38 people died in an attack meant to show how the enemy's power works. A witness had already explained it to the same council.
+**Why it matters:** It wastes the deaths and makes the planner look slow.
+**Rule going forward:** Before a costly test, write down what is known. The test must ask something new.
+**Verification:** The plan scene states the unknown, and the battle scene answers it.
+
+#### 2026-12-25: Finish the feeling, not only the plot
+
+**Observed problem:** An old woman kept a girl's first name for thirty years and died saying it. The chapter promised that somebody would tell her. The text never showed it.
+**Why it matters:** The best emotional setup in the arc had no payoff.
+**Rule going forward:** When a chapter ends on a promise to tell someone, write that scene within three chapters.
+**Verification:** Keep a list of open promises and check it at the end of each arc.
+
+#### 2026-12-25: One first time for each power
+
+**Observed problem:** A new armor was learned for the first time in three different places and seasons.
+**Why it matters:** Each scene is good alone. Together they cancel out.
+**Rule going forward:** Record where, when and from whom a power is learned. Later chapters may only add to it.
+**Verification:** Search the power's name and read every scene that calls it new.
+
+#### 2026-12-25: A place name means one place
+
+**Observed problem:** Greenreach was another world, and then for nine chapters it was a village two miles down the road.
+**Why it matters:** The reader loses the map.
+**Rule going forward:** Keep a place list with how to get there. Check it when a name is used in a new arc.
+**Verification:** For each place name, every chapter gives the same way to reach it.
+
+#### 2026-12-25: Test replacement lines before pasting them
+
+**Observed problem:** 15 chapters failed the style check on the first try of new lines: long paragraphs, repeated seven-word runs, or too few words after a cut. One edit also left a line of speech without its opening quote mark, and the style check did not catch it.
+**Why it matters:** A fix that breaks something else has to be found twice.
+**Rule going forward:** Paste into the chapter, run the check, then read the whole scene and count the quote marks.
+**Verification:** The check passes and every changed paragraph has matched quotes.
+
 ## Lesson Entry Template
 
 Copy this template when adding a new lesson:
@@ -261,4 +328,4 @@ Before closing a substantial writing task, ask:
 
 ---
 
-*Last updated: 2026-12-24*
+*Last updated: 2026-12-25*
