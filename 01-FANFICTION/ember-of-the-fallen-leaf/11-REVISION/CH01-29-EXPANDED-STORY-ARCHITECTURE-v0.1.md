@@ -1,8 +1,8 @@
 # Ember of the Fallen Leaf — Expanded Opening Architecture
 
 **Version:** 0.1  
-**Status:** Active structural revision for author review; not canon approval  
-**Working branch:** `draft/ember-of-the-fallen-leaf-ch01-20`  
+**Status:** Active structural architecture; Arc I rebuilt as v0.1 on 2026-12-26; no chapter approval implied  
+**Working branch:** `rebuild/ember-arc-01`  
 **Supersedes:** `CH01-20-RESTRUCTURING-PLAN-v0.2.md`, `CH02-20-DYNAMIC-STORY-ARCHITECTURE-v0.1.md`, and the earlier 20-chapter sequence for planning purposes  
 **Target:** 29 chapters for the arrival, restitution, recovery, and Hikari-awakening opening movement
 
@@ -24,38 +24,51 @@ The expanded structure uses **29 chapters**. This is a working architecture, not
 
 ## 2. Canon and approval safeguards
 
-1. Chapter 1, **"The Stray Spark,"** remains author-approved and must remain byte-for-byte unchanged unless the author explicitly requests revision.
-2. Chapters 3–4 remain author-approved and unchanged. Chapter 2 v0.3 is author-approved in conversation, but the branch copy is stale v0.2; do not treat the repository copy as the approved text or reconstruct the approved version from memory.
-3. Chapters 5–20 v0.4 are unapproved drafts under the superseded 20-chapter sequence. They are source material for selective reuse, not binding scene order.
-4. Ren Uchiha is the protagonist's confirmed birth name; Raiden is his Temple of the Sun name. Hikari Uchiha is a separate historical character.
-5. Sasuke's detention is voluntary penance while the pardon process proceeds. The execution rumour is false. Temporary physical release, formal pardon, and restitution remain three distinct matters.
-6. Sasuke is Clan Chief; Ren is Clan Elder. The practical authority of both roles must emerge through work, consultation, and limits.
-7. The Uchiha Police Force was Konoha's police force. Never invent a separate non-Uchiha Konoha Police unit for this period.
-8. The Restitution Compact initiates an audit and process. It does not mean every property, record, technique, or asset is restored immediately.
-9. Ren's infertility and the full cause of his bloodline obsession remain withheld until their established reveal point. Do not disclose them in this opening.
-10. Ren begins with a base three-tomoe Sharingan. No Mangekyō awakening in this block. Keep his ordinary human durability, sealing vulnerability, energy depletion, and cardiovascular/thermal strain.
-11. Chakra and magic are the same underlying energy. Ren's signless manipulation is a difference of mastery and method, not a separate energy source.
-12. Hikari is a person, not an asset or a solution to Ren's bloodline anxiety. Awakening does not imply trust, integration, marriage, or reproductive obligation.
-13. Sasuke's treatment and meaningful recovery precede Hikari's discovery and unsealing.
-14. White Zetsu capture, the revival method, Gaara's later agreement, Kishō Tensei, animal vitality, mass Uchiha resurrection, and the cosmic apex remain outside this opening movement.
-15. The Eight Pillars and Eldwurms remain unnamed and unexplained in the opening. Seed evidence without giving the cast knowledge they have not earned.
-16. No em dashes in active manuscript prose. Use exactly five periods (`.....`) for an intentional abrupt pause, interruption, or change of thought.
+1. All previous approvals for Chapters 1–29 were revoked by the author on 2026-12-25. No chapter in the active manuscript is approved.
+2. Chapters 1–6 have been freshly drafted as Arc I v0.1 on 2026-12-26. They remain unapproved and require author review.
+3. The immediately previous active Chapters 1–6 are preserved byte-for-byte in `10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/`. The earlier Chapter 2 v0.4 reconstruction is part of that archive; it is not the missing v0.3.
+4. Chapters 7–29 remain the existing unapproved drafts. Their prose was not changed in this Arc I rebuild; only their folder locations changed.
+5. Ren Uchiha is the protagonist's confirmed birth name; Raiden is his Temple of the Sun name. Hikari Uchiha is a separate historical character.
+6. Sasuke's detention is voluntary penance while the pardon process proceeds. The execution rumour is false. Temporary physical release, formal pardon, and restitution remain three distinct matters.
+7. Sasuke is Clan Chief; Ren is Clan Elder. The practical scope of both roles must emerge through work, consultation, and limits.
+8. The Uchiha Police Force was Konoha's police force. Never invent a separate non-Uchiha Konoha Police unit for this period.
+9. The Restitution Compact initiates an audit and process. It does not mean every property, record, technique, or asset is restored immediately.
+10. Ren's infertility and the full cause of his bloodline obsession remain withheld until their established reveal point. Do not disclose them in this opening.
+11. Ren begins with a base three-tomoe Sharingan. No Mangekyō awakening in this block. Keep his ordinary human durability, sealing vulnerability, energy depletion, and cardiovascular/thermal strain.
+12. Chakra and magic are the same underlying energy. Ren's signless manipulation is a difference of mastery and method, not a separate energy source.
+13. Hikari is a person, not an asset or a solution to Ren's bloodline anxiety. Awakening does not imply trust, integration, marriage, or reproductive obligation.
+14. Sasuke's treatment and meaningful recovery precede Hikari's discovery and unsealing.
+15. White Zetsu capture, the revival method, Gaara's later agreement, Kishō Tensei, animal vitality, mass Uchiha resurrection, and the cosmic apex remain outside this opening movement.
+16. The Eight Pillars and Eldwurms remain unnamed and unexplained in the opening. Seed evidence without giving the cast knowledge they have not earned.
+17. No em dashes in active manuscript prose. Use exactly five periods (`.....`) for an intentional abrupt pause, interruption, or change of thought.
+
+## 2A. Production arc folders
+
+The current five movement boundaries are used as production arcs for manuscript organization. This preserves the active 29-chapter sequence; it does not add or remove story events.
+
+| Production arc | Chapters | Folder |
+|---|---:|---|
+| Arc I — The Stranger in a Wounded Village | 1–6 | `07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/` |
+| Arc II — Names, Decisions, and Restitution | 7–12 | `07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/` |
+| Arc III — A Body, a Choice, and Recovery | 13–20 | `07-CHAPTERS/ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/` |
+| Arc IV — The Year Between the Answers | 21–23 | `07-CHAPTERS/ARC-04-THE-YEAR-BETWEEN-ANSWERS/` |
+| Arc V — Hikari, a Person Behind the Record | 24–29 | `07-CHAPTERS/ARC-05-HIKARI-A-PERSON-BEHIND-THE-RECORD/` |
 
 ## 3. Expanded 29-chapter sequence
 
-### Movement I — The Stranger in a Wounded Village (Chapters 1–6)
+### Arc I — The Stranger in a Wounded Village (Chapters 1–6)
 **Approximate span:** arrival through the first week
 
 | Ch. | Working title | Time | Main story movement and reader experience |
 |---:|---|---|---|
-| 1 | The Stray Spark | Day 0 | **Approved; preserve unchanged.** Ren descends into Konoha and collides with Naruto. |
-| 2 | Subterranean Descent | Day 0 | **Approved v0.3; repository sync pending.** Ren reaches Sasuke, learns that Sasuke chose confinement, and has his rescue assumption challenged. Use the exact approved text when synchronizing; do not rewrite from the stale branch copy. |
-| 3 | Fire and Lightning | Day 0–1 | **Approved; preserve unchanged.** The village pursuit and containment carry the cost of Ren's breach. Naruto protects people and tries to prevent a lethal outcome; Sasuke intervenes from the air. |
-| 4 | The Truth of the Night | Night 1 | **Approved; preserve unchanged.** Ren and Sasuke exchange the core truth of the massacre and Ren's survival. Ren chooses to remain for answers, accountability, and the living people involved. Kakashi, Tsunade, Homura, and Koharu confer privately that night. |
-| 5 | The Tremor in the Pillars | Days 2–3 | Continue directly from the private conference. Tsunade examines Ren; the leadership meeting establishes what can and cannot be confirmed; a tightly controlled assessment produces the first unexplained resonance. The compact begins a bounded audit and access process, not completed restitution. Naruto, Sakura, and the sensory/barrier personnel have independent reasons to be involved. |
-| 6 | A Village That Wakes | Days 3–7 | Give Ren his first sustained experience of Konoha outside secure rooms. He moves under supervision through ordinary streets, food stalls, repair sites, and public spaces. Residents have different reactions to the breach and to Sasuke. Naruto is repeatedly pulled away by village duties and personal obligations. A small interaction with a shopkeeper, worker, guard, or academy community should make the village feel inhabited without forcing a major incident. Ren sees that Konoha is wounded but continuing. |
+| 1 | The Stray Spark | Day 0 | **Fresh Arc I v0.1; unapproved.** Ren descends into Konoha and collides with Naruto. |
+| 2 | Subterranean Descent | Day 0 | **Fresh Arc I v0.1; unapproved.** Ren reaches Sasuke, learns that Sasuke chose confinement, and has his rescue assumption challenged. The missing v0.3 is not represented as recovered. |
+| 3 | Fire and Lightning | Day 0–1 | **Fresh Arc I v0.1; unapproved.** The village pursuit and containment carry the cost of Ren's breach. Naruto protects people and tries to prevent a lethal outcome; Sasuke intervenes from the air. |
+| 4 | The Truth of the Night | Night 1 | **Fresh Arc I v0.1; unapproved.** Ren and Sasuke exchange the core truth of the massacre and Ren's survival. Ren chooses to remain for answers, accountability, and the living people involved. Kakashi, Tsunade, Homura, and Koharu confer privately that night. |
+| 5 | The Tremor in the Pillars | Days 2–3 | **Fresh Arc I v0.1; unapproved.** Continue directly from the private conference. Tsunade examines Ren; the leadership meeting establishes what can and cannot be confirmed; a tightly controlled assessment produces the first unexplained resonance. The compact begins a bounded audit and access process, not completed restitution. Naruto, Sakura, and the sensory/barrier personnel have independent reasons to be involved. |
+| 6 | A Village That Wakes | Days 3–7 | **Fresh Arc I v0.1; unapproved.** Give Ren his first sustained experience of Konoha outside secure rooms. He moves under supervision through ordinary streets, food stalls, repair sites, and public spaces. Residents have different reactions to the breach and to Sasuke. Naruto is repeatedly pulled away by village duties and personal obligations. A small interaction with a shopkeeper, worker, guard, or academy community should make the village feel inhabited without forcing a major incident. Ren sees that Konoha is wounded but continuing. |
 
-### Movement II — Names, Decisions, and Restitution (Chapters 7–12)
+### Arc II — Names, Decisions, and Restitution (Chapters 7–12)
 **Approximate span:** weeks 2–8
 
 | Ch. | Working title | Time | Main story movement and reader experience |
@@ -67,7 +80,7 @@ The expanded structure uses **29 chapters**. This is a working architecture, not
 | 11 | A Place at the Table | Days after release | A meal or ordinary gathering gives Sasuke a first imperfect re-entry into a social life. Include more of the existing Konoha circle only where relationships justify it. Let people interrupt, disagree, joke, leave for duties, and carry their own history. Ren is an observer and participant, not the host of a forced welcome ceremony. |
 | 12 | A House Being Rebuilt | Month 2 | The district becomes a working place rather than a symbol. Sasuke and Ren inspect homes, shrines, training grounds, and archive spaces; workers, clerks, neighbours, and officials have practical needs and conflicting priorities. The first limited handovers occur, while unresolved property and record issues remain visible. Sasuke's missing arm creates small, concrete difficulties during work. |
 
-### Movement III — A Body, a Choice, and the Cost of Recovery (Chapters 13–20)
+### Arc III — A Body, a Choice, and the Cost of Recovery (Chapters 13–20)
 **Approximate span:** Months 2–10
 
 | Ch. | Working title | Time | Main story movement and reader experience |
@@ -81,7 +94,7 @@ The expanded structure uses **29 chapters**. This is a working architecture, not
 | 19 | The First Month | First month after treatment | Concentrate on the first fragile stage of recovery: pain, sleep, simple tasks, medical monitoring, frustration, and changed ways of asking for help. Naruto and Ren should not respond identically. Sakura's clinical decisions carry consequences. |
 | 20 | Two Hands, New Roots | Following months | Let recovery span a believable stretch of time. Show milestones separated by days or weeks, the first limited accidental Mokuton manifestation, rehabilitation setbacks, and the gradual return to ordinary responsibilities. Do not imply mastery or cost-free enhancement. Close with the characters and district in a visibly changed state. |
 
-### Movement IV — The Year Between the Answers (Chapters 21–23)
+### Arc IV — The Year Between the Answers (Chapters 21–23)
 **Approximate span:** Later Year 1 into the approach to Year 2
 
 | Ch. | Working title | Time | Main story movement and reader experience |
@@ -90,7 +103,7 @@ The expanded structure uses **29 chapters**. This is a working architecture, not
 | 22 | A Roof Reclaimed | Later Year 1 | Return to the district and show the cumulative result of months of work: a room reopened, records stabilized, a disputed asset still unresolved, a repair crew moving on, and the Clan Chief/Elder relationship functioning differently. Maki and workers should have opinions and agency. Restitution has advanced, but it is not frictionless or complete. |
 | 23 | The Long Way Home | Approaching the two-year point | A quieter, relationship-centred chapter demonstrates that Ren is no longer simply a stranger being escorted through Konoha. People recognize him; some trust him, some do not. Sasuke and Ren have developed habits and disagreements. Seasonal, architectural, and social changes make elapsed time tangible. The chapter must contain a concrete present-day objective, not a montage alone. |
 
-### Movement V — Hikari, a Person Behind the Record (Chapters 24–29)
+### Arc V — Hikari, a Person Behind the Record (Chapters 24–29)
 **Approximate span:** Around the two-year point and the following expedition
 
 | Ch. | Working title | Time | Main story movement and reader experience |

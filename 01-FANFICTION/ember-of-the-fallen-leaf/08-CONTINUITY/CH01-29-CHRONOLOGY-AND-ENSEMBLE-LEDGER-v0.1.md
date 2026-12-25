@@ -1,8 +1,8 @@
 # Ember of the Fallen Leaf — Chronology and Ensemble Ledger
 
 **Version:** 0.1  
-**Status:** Working control document for the expanded 29-chapter architecture  
-**Branch:** `draft/ember-of-the-fallen-leaf-ch01-20`  
+**Status:** Working control document for the expanded 29-chapter architecture and five production arc folders  
+**Branch:** `rebuild/ember-arc-01`  
 **Authority:** Author-confirmed project facts and source Story Book / Character Dossier / Story Structure; new scene placements are draft-level planning decisions
 
 ## 1. Chronology model
@@ -40,6 +40,18 @@ Use **Day 0 = Ren's arrival in Konoha** as the relative anchor. Do not assign an
 | Expedition days 1–2 | 27 | Journey to the vault | Route changes, fatigue, meals, field routine, weather and equipment consequences |
 | Expedition days 2–3 | 28 | Seal assessment | Failed approach, specialist contributions, risk to the occupant, cautious life-sign interpretation |
 | End of expedition | 29 | Hikari awakens | Disorientation, fear, refusal, a small choice, and a new set of responsibilities |
+
+## 1A. Production arc folder map
+
+The five movement boundaries are used as production arcs for file organization. This does not change the chronology or imply chapter approval.
+
+| Arc | Chapters | Active folder |
+|---|---:|---|
+| Arc I — The Stranger in a Wounded Village | 1–6 | `07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/` |
+| Arc II — Names, Decisions, and Restitution | 7–12 | `07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/` |
+| Arc III — A Body, a Choice, and Recovery | 13–20 | `07-CHAPTERS/ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/` |
+| Arc IV — The Year Between the Answers | 21–23 | `07-CHAPTERS/ARC-04-THE-YEAR-BETWEEN-ANSWERS/` |
+| Arc V — Hikari, a Person Behind the Record | 24–29 | `07-CHAPTERS/ARC-05-HIKARI-A-PERSON-BEHIND-THE-RECORD/` |
 
 ## 2. Time anchors that should recur
 
