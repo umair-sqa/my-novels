@@ -1,14 +1,26 @@
 # Hourly review log: Uchiha Sovereign
 
-Claude reviews and fixes ten chapters an hour, starting at 401 and ending at 598. This file says where the work is. Read it first, and add to it last.
+This file says where the work is. Read it first, and add to it last. The task checks every hour whether the next job is free.
 
-**Next chapter to review: 401**
+**Next job: 1**
+
+## Jobs (plan set by Umair, December 25, 2026)
+
+| Job | Pass | Chapters | Status | Last update (UTC) | Next chapter |
+|---|---|---|---|---|---|
+| 1 | First review and fix | 401 to 500 | not started | | 401 |
+| 2 | First review and fix | 501 to 598 | not started | | 501 |
+| 3 | Second pass | 110 to 231 | not started | | 110 |
+| 4 | Second pass | 232 to 353 | not started | | 232 |
+| 5 | Second pass | 354 to 475 | not started | | 354 |
+| 6 | Second pass | 476 to 598 | not started | | 476 |
 
 ## Rules for a run
 
-- One run does one batch of ten. A run that is still going has a row marked `started`. If that row is less than 90 minutes old, a new run stops without changing anything.
-- A `started` row older than 90 minutes was cut off. The next run does that batch again.
-- "Next chapter" moves forward only after the fixes are pushed.
+- One run does one job. While it works, it updates its row and pushes at least every ten chapters.
+- If a job says `working` and its last update is less than 2 hours old, another run stops without changing anything.
+- If the last update is older than 2 hours, that run was cut off. The next run carries on from "Next chapter".
+- "Next chapter" moves forward only after those fixes are pushed.
 
 ## Waiting for Umair (do not do these)
 
