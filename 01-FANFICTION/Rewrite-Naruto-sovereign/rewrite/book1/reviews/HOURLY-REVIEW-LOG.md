@@ -2,7 +2,7 @@
 
 This file says where the work is. Read it first, and add to it last. The task checks every hour whether the next job is free.
 
-**Next job: 5**
+**Next job: 6**
 
 ## Jobs (plan set by Umair, December 25, 2026)
 
@@ -12,7 +12,7 @@ This file says where the work is. Read it first, and add to it last. The task ch
 | 2 | First review and fix | 501 to 598 | done | 2026-12-25 11:38 | finished |
 | 3 | Second pass | 110 to 231 | done | 2026-12-25 12:20 | finished |
 | 4 | Second pass | 232 to 353 | done | 2026-12-25 13:22 | finished |
-| 5 | Second pass | 354 to 475 | working | 2026-12-25 14:02 | 354 |
+| 5 | Second pass | 354 to 475 | done | 2026-12-25 14:26 | finished |
 | 6 | Second pass | 476 to 598 | not started | | 476 |
 
 ## Rules for a run
@@ -37,6 +37,8 @@ Details are in section 6 of CH501-598-REVIEW-REPORT-v0.1.md.
 - Job 5: Naruto and Hinata have a son (D-125). His lines in 379, 391 and 446 are new. Read them in place, and see where else he belongs.
 - Job 6: his lines in 581 and 598 are new too. Rename the older Mist woman called Ume in 481, 513 and 514. Toki is too young in 481. More in CH232-353-SECOND-PASS-v0.1.md.
 - Job 6: give 540, 545, 546, 573, 575 and 576 a cold read. They had the biggest fixes.
+- Job 6: 595 says Madara's post had been his for two years. The gallery was cut in the autumn of year eighteen (440). Fix 595.
+- Job 6: Hotaru has no sight after 9 December, year eighteen (D-132). Two small threads could close with one line each: the seer's sign in the long hall (387) and the Kuroda boy (455). More in CH354-475-SECOND-PASS-v0.1.md.
 
 ## Runs
 
@@ -47,3 +49,4 @@ Details are in section 6 of CH501-598-REVIEW-REPORT-v0.1.md.
 | 501 to 598 | 2026-12-25 11:02 | done | see the report | 92 | cec7377 and the commit after it | the jobs 3 to 6 list above |
 | 110 to 231, second pass | 2026-12-25 12:02 | done | see CH110-231-SECOND-PASS-v0.1.md | 54, and 5 later ones | 04bcbf4, b7997d1 | the notes for job 4 above |
 | 232 to 353, second pass | 2026-12-25 13:10 | done | see CH232-353-SECOND-PASS-v0.1.md | 66, and 7 other ones | cd2c7bf and the commit after it | the notes for jobs 5 and 6 above |
+| 354 to 475, second pass | 2026-12-25 14:02 | done | see CH354-475-SECOND-PASS-v0.1.md | 63, and 531 | caab10b | the notes for job 6 above |
