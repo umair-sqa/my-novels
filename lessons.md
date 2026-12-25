@@ -332,6 +332,13 @@ Added by Claude from the reviews of chapters 1 to 598. The hourly review adds to
 **Rule going forward:** When only one person knows something, note who learns it next, when and how. Two lines of speech are enough.
 **Verification:** For each secret, name the scene where each later speaker learned it.
 
+#### 2026-12-25: Give every child and partner a line in every arc
+
+**Observed problem:** Two of the lead characters had a baby son, shown in three chapters. Then nobody mentioned him for more than 200 chapters, even on the night his father nearly died. Another child was four years old in one arc and two in a later one.
+**Why it matters:** Parents who never think of their child in danger look cold, and the reader decides the writer forgot.
+**Rule going forward:** Keep a family list with each child's birth month. When an arc starts, write down where each child is. In any crisis, give the parent one short line about them.
+**Verification:** Search each child once per arc. Every arc with the parent in it has at least one line, and the age matches the birth month.
+
 ## Lesson Entry Template
 
 Copy this template when adding a new lesson:
