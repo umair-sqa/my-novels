@@ -104,6 +104,8 @@ A small disc of dark wood, worn smooth. A mark burned into one face.
 
 "Sasuke found this," Naruto said, "on a man who was taking kids south. Little ones. To a jetty on the Rivers coast."
 
+His free hand closed on the back of his neck. "Kakashi-sensei sent two people down there the same week. The place was empty. There was a post at the end of the jetty with a black patch on it, about this big. Somebody had burned the mark off."
+
 Obito looked down at the disc. Gaara watched his face, and saw nothing on it, and then saw his cuffed hands close slowly together in his lap until the knuckles stood out.
 
 "That mark was on the crates," Obito said. "Every time."
