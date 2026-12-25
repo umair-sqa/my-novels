@@ -225,7 +225,7 @@ Add a subsection only when a lesson is genuinely specific to one project. Keep p
 
 ### Uchiha Sovereign: lessons from the chapter reviews
 
-Added by Claude from the reviews of chapters 1 to 500. The hourly review adds to this section. Merge a new lesson into an old one when they say the same thing.
+Added by Claude from the reviews of chapters 1 to 598. The hourly review adds to this section. Merge a new lesson into an old one when they say the same thing.
 
 #### 2026-12-25: Keep a list of who is dead, and check it before naming anyone
 
@@ -261,6 +261,13 @@ Added by Claude from the reviews of chapters 1 to 500. The hourly review adds to
 **Why it matters:** Grief works because the reader was there too. A wrong detail breaks that.
 **Rule going forward:** Before writing "he remembered", open the old scene and copy down who stood where, who spoke, and what was said.
 **Verification:** For each memory, name the source chapter and check three details against it.
+
+#### 2026-12-25: Reread a character's own arc before their biggest scene
+
+**Observed problem:** A father died saving his children, in a chapter that treated his grown daughter as a stranger who was slowly guessing the truth. They had met, and said it aloud, 360 chapters earlier. In the same act a clerk lost his childhood, a retired leader got her old office back, and a man with one arm had two.
+**Why it matters:** The farewell scene is where a reader remembers the most. A character who forgets their own history feels like a different person with the same name.
+**Rule going forward:** Before a death, reunion or rescue, open the chapters where that person was introduced and last seen. Write four lines: who they are to each other, what they already know, their job and age now, and any lasting injury. Build the scene on those lines.
+**Verification:** The scene plan names the two source chapters, and nobody in the scene learns something they already knew.
 
 #### 2026-12-25: One name, one person
 
