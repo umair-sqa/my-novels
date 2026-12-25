@@ -225,11 +225,11 @@ Add a subsection only when a lesson is genuinely specific to one project. Keep p
 
 ### Uchiha Sovereign: lessons from the chapter reviews
 
-Added by Claude from the reviews of chapters 1 to 400. The hourly review adds to this section. Merge a new lesson into an old one when they say the same thing.
+Added by Claude from the reviews of chapters 1 to 500. The hourly review adds to this section. Merge a new lesson into an old one when they say the same thing.
 
 #### 2026-12-25: Keep a list of who is dead, and check it before naming anyone
 
-**Observed problem:** The Old Bull was killed and buried, then stood chewing grass 53 chapters later. Captain Nagisa burned to death and sailed again 21 chapters later.
+**Observed problem:** The Old Bull was killed and buried, then stood chewing grass 53 chapters later. Captain Nagisa burned to death and sailed again 21 chapters later. Might Gai died in a great farewell battle, had a funeral, and later stood in a new battle with no word of explanation.
 **Why it matters:** The death scene and the later scene each make the other look like a mistake.
 **Rule going forward:** After any death or lasting injury, write it on the fact sheet and search every later chapter for that name in the same session.
 **Verification:** Search the name from the death to the last chapter. Every hit fits.
@@ -243,10 +243,31 @@ Added by Claude from the reviews of chapters 1 to 400. The hourly review adds to
 
 #### 2026-12-25: Explain where the strongest characters are
 
-**Observed problem:** Two villages were attacked while the two strongest men alive were minutes away. Nobody asked why they didn't come.
+**Observed problem:** Two villages were attacked while the two strongest men alive were minutes away. Nobody asked why they didn't come. Later a whole world was attacked while both of them were free, and the war room never said their names.
 **Why it matters:** The reader stops worrying about the attack and starts arguing with the author.
 **Rule going forward:** In every crisis, give one line on where each lead is and why he can't fix it. A wrong guess that costs lives is better than silence.
 **Verification:** For each attack scene, name the page where the leads are placed.
+
+#### 2026-12-25: Carry one count unchanged through every chapter that quotes it
+
+**Observed problem:** One disaster had four totals for the people left behind: 224, then 116, then 211 and 13, then 305. A graveyard also held stones for people who were still alive.
+**Why it matters:** The count was the wound the arc kept pressing on. When it changes, the reader can't tell who still needs saving.
+**Rule going forward:** Fix the sum on the fact sheet the day it happens: taken, returned, dead, still there. Every later chapter copies from that line.
+**Verification:** Search the place name and every number near it. The parts add up to the same total each time.
+
+#### 2026-12-25: Check a memory against the scene it remembers
+
+**Observed problem:** A man grieving a friend described her death in a way that didn't match the chapter where she died. A council member was remembered on her knees when she had stood up.
+**Why it matters:** Grief works because the reader was there too. A wrong detail breaks that.
+**Rule going forward:** Before writing "he remembered", open the old scene and copy down who stood where, who spoke, and what was said.
+**Verification:** For each memory, name the source chapter and check three details against it.
+
+#### 2026-12-25: One name, one person
+
+**Observed problem:** The same first name was given to two different people several times, sometimes a dead one and a living one in the same arc.
+**Why it matters:** The reader thinks a dead person came back, or misses who is speaking.
+**Rule going forward:** Search the whole book before naming anyone new, even a guard with one line.
+**Verification:** Each name on the cast list has one job, one home and one fate.
 
 #### 2026-12-25: If the enemy's plan is known, show the defense
 
