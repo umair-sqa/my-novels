@@ -20,7 +20,7 @@ The well cover stayed shut. The marked still hummed some nights. The land still 
 
 Hayato lifted his stick.
 
-"Black test," he said. "Heir asks it. Yard watches it. Leaf eyes may watch it. Fail and you stay Yellow until autumn. Pass and the land has its first skin. Begin when I say."
+"Black test," he said. "Heir asks it. Yard watches it. Leaf eyes may watch it. Fail and you wait until autumn. Pass and the land has its first skin. Begin when I say."
 
 Kenzō's mouth was dry. He nodded once.
 
@@ -86,7 +86,7 @@ The yard erupted.
 
 Whites shouted. Yellows pounded the fence rail. Genta whooped loud enough to startle his own goats into a complaint. Someone threw a sandal in the air and caught it. Someone else started a stamp that shook dust off the chalk line.
 
-Kenzō stayed on one knee until his vision widened again. Heat climbed his neck. He forced his mouth flat so the grin underneath would not make him look twelve.
+Kenzō stayed on one knee until his vision widened again. Heat climbed his neck. He forced his mouth flat so the grin underneath would not cost him his whole yard.
 
 Hayato offered a hand. Kenzō took it and stood.
 

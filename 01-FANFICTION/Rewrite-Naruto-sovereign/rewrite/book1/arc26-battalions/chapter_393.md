@@ -20,7 +20,7 @@ Natsu read him the Cloud. Then the Sand, and the Mist, and the land's own, stand
 
 Natsu lowered the papers. Outside, on the Gate Hall roof, the pigeons were walking up and down the ridge tiles in the sun, and a cart was being unloaded in the yard below with a lot of shouting about a cracked wheel.
 
-Natsu blinked. "Of me?"
+Natsu blinked. "She's afraid of me?"
 
 "You've got Sasuke's eyes." Okabe smiled at the ceiling. "Everyone sits up straighter when you come in. You never noticed."
 
@@ -80,7 +80,7 @@ The first page was in Okabe's own brushwork. The first entry, from the first win
 
 Okabe put one finger on the name.
 
-"I was a magistrate forty years," he said. "In Iron. I wrote men down when they broke the law, and when they paid their fines, and when they went to the levy, and when they hanged." He coughed weakly. "Forty years of writing down the worst day of a man's life. That was the job."
+"I've sat on a bench forty years," he said. "Twenty-six of them in Iron. I wrote men down when they broke the law, and when they paid their fines, and when they went to the levy, and when they hanged." He coughed weakly. "Twenty-six years of writing down the worst day of a man's life. That was the job."
 
 His finger moved down the page. Births. A death. A marriage, signed with two thumbprints, because neither of them could write yet.
 
@@ -152,7 +152,7 @@ Then he sat looking at the name a while, because it was the first letter he'd ev
 
 Kirie was waiting for him in the register room.
 
-She was sitting at the long table with the lamps lit, though it wasn't dark yet. In front of her, on the table, was the forms book.
+She was sitting at the long table with the lamps lit against the dusk. In front of her, on the table, was the forms book.
 
 He knew it. Everybody knew it. Okabe had bought it in Tanzaku Town three years ago and ruled its first page himself.
 
@@ -172,6 +172,4 @@ The register room was quiet. The great book lay closed down the table, where he 
 
 He sat a long time without moving. Down in the square a cart went by, and somebody called a name, and the gate bell rang the hour. Six. The register would want its evening count. The Sand bundle hadn't been opened. The Mist clerk's letter was still on the windowsill, waiting for the courier.
 
-Natsu untied the black cord.
-
-Natsu opened the gray book.
+Natsu untied the black cord and opened it.

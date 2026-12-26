@@ -92,7 +92,7 @@ He threw two kunai as he dropped off the walkway, one to the shingle and one to 
 
 He knew these people.
 
-He had run the Kindling yard on the north side for three summers. He had taught half the north lane to light a candle with their breath.
+He had run the Kindling yard on the north side for two summers. He had taught half the north lane to light a candle with their breath.
 
 There was Masao's niece, who had taken six weeks to do it and cried when she did. There was the cooper, Ichirō, whose wife had heard someone at the door in the night. There, in the middle, walking with his mother's hand on his shoulder, was a thin boy with his hood down and his face washed silver in the rain.
 

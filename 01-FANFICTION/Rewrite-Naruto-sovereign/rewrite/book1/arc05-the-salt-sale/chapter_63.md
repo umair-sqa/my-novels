@@ -16,7 +16,11 @@ Sasuke read it and tucked it under his coat with the rest. "You're with Funayama
 
 "To keep him straight." Chōjūrō frowned at the shingle. "He's mostly straight. That's what makes him so hard to argue with."
 
-He hesitated, then added, lower, "The man behind Funayama's chair. The one with the bundle. He isn't Mist's, whatever the council told Lady Mei. He came to the far spit with Mizuchi, and after the spit he stayed." He shifted his own sword strap. "I've never seen him eat."
+He hesitated, then added, lower, "The man behind Funayama's chair. The one with the bundle. You know him."
+
+"I know the needle he threw at my head."
+
+"I put him in Lady Mei's cells myself." Chōjūrō's ears had gone from pink to red. "The council had him out by the thaw. They said Kiri had its needle back in the vault, so nobody was harmed, and Funayama needed a guard who wasn't on Mist's books. He carries a blade of his own now." He shifted his sword strap. "I've never seen him eat."
 
 ---
 
@@ -28,7 +32,9 @@ Toki sat beside him with his notebook open by his bowl. He caught Sasuke's eye, 
 
 Darui held Sasuke's gaze across the room for exactly as long as manners asked. Then he went back to his supper.
 
-Mist had the back rooms over the water. Funayama came down late, big and gray and soft-spoken, and gave Sasuke a bow so correct it could have been measured with a ruler. He sat with his back to the wall. Behind his chair, standing, was the tall man from the far spit, hood up, the long canvas bundle still tied across his shoulders.
+Mist had the back rooms over the water. Funayama came down late, big and gray and soft-spoken, and gave Sasuke a bow so correct it could have been measured with a ruler. He sat with his back to the wall.
+
+Behind his chair, standing, was the tall man from the far spit, hood up, a long canvas bundle tied across his shoulders again. His eyes passed over Sasuke without stopping, the look of a man who'd been paid for that job and was done with it.
 
 At a small table near the fire, by himself, sat a man of no particular age in good plain wool. His hands were very clean.
 

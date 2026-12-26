@@ -44,7 +44,7 @@ He had been quiet all morning. He had sat up late by the fire after the monk had
 
 He laid both palms flat on its chest and shut his eyes.
 
-Kakashi watched him. He knew what Naruto could do with his hands. He had seen the boy feel a single person's chakra across a battlefield, pick one heartbeat out of a crowd, find the shut knot in a Mist fisherman and open it with a tap. He had seen him, eight days ago, pour life back into an old man on the floor of the Gate Hall.
+Kakashi watched him. He knew what Naruto could do with his hands. He had seen the boy feel a single person's chakra across a battlefield, pick one heartbeat out of a crowd, find the shut knot in a Mist fisherman and open it with a tap. He had seen him, four days ago, pour life back into an old man on the floor of the Gate Hall.
 
 Naruto's brows drew together.
 

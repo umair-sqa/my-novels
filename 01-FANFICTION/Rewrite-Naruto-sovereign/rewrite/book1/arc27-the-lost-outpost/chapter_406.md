@@ -74,6 +74,8 @@ The wall went soft under its palm. She saw it happen. The packed earth lost its 
 
 It was brighter than before. It had a faint glow in its chest now, the yellow-brown of earth chakra, warm as a coal.
 
+Momoshiki had eaten that way. It was the first lesson on the wall of every forms school, and the lesson was about him. In four years nobody had thought to ask whether the foot soldiers did it too.
+
 ---
 
 "Fire!" somebody shouted from the second line, before she could stop it.

@@ -12,7 +12,7 @@ On the fourth day he had been hungrier, and he had not put it back.
 
 They tasted of salt and mud. He cooked them on a flat stone over a fire of the twisted gray wood that grew in the cracks of the canyon walls, and he ate them with his fingers, sitting on a ledge above the water with his back against the warm rock.
 
-Sakura would have had a great deal to say about it. He had heard her through his wall, the summer he slept behind the bench-house, telling a farmer what he could and could not put in his mouth.
+Sakura would have had a great deal to say about it. He had heard her through his wall, the ten nights he slept behind the bench-house, telling a farmer what he could and could not put in his mouth.
 
 He was eighty-three years old, by his own counting, and he had not obeyed a rule set for him since he was seven.
 

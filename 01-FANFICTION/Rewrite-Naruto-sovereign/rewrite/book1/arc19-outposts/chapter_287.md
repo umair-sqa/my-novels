@@ -138,7 +138,7 @@ Sasuke's eyes went to the black stone, and stayed there.
 
 The afternoon was hot and slow.
 
-Naruto spent it in Greenreach with the calf, which was half grown now and nearly as tall as he was at the shoulder It still sucked his fingers whenever he settled beside it. He fed it beans. It ate them.
+Naruto spent it in Greenreach with the calf, which was half grown now and nearly as tall as he was at the shoulder. It still sucked his fingers whenever he settled beside it. He fed it beans. It ate them.
 
 He sat in the long grass with his back against the old bull's foreleg, and felt its steady warmth and the slow vast breathing go up and down through his back.
 

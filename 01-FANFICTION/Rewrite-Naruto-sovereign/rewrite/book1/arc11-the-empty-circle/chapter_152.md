@@ -56,6 +56,24 @@ Hotaru's lids stayed shut. Her feet were soft. She left melon seed shells in nea
 
 Haruka knew those patterns from Root stair counts she still carried in her bones. The faces that owned the patterns stayed outside her reach.
 
+A sack went down on the porch, millet by the sound of it. The man who had carried it stayed where he was. She had learned his step too, heavy on the outside edge, always gone again before she could turn her head.
+
+This time it didn't go.
+
+"S.," said a rough voice. "That's what they put on my sheet."
+
+Haruka's palms went flat on the table. There had been a wall. For four years there had been a wall, and a cough on the other side of it.
+
+"H.," she said.
+
+"Shinjirō."
+
+"Haruka."
+
+He breathed in and out. "They're good children," he said. "I came late as well." Then the weight went off the boards, and the sack was left behind.
+
+For once Ren didn't count anything at all.
+
 Akane set a bowl near Haruka's right hand with a care that refused softness and still refused to spill. "Eat. You walked thin."
 
 "I walked as I could," Haruka said. "You said that on the road. Or I did."
@@ -114,7 +132,7 @@ Akane turned. "Ren."
 
 "True is true," he said. "Cheap ink wrote us stillborn. Expensive truth is late."
 
-Haruka heard Akane's fork leave the belt and return, a habit that meant her hands needed a job. Correctness without a job became shaking, and Akane refused shaking in front of company.
+Haruka heard Akane's fork leave the belt and return, a habit that meant her hands needed a job. If they didn't have one they shook, and Akane would not shake in front of company.
 
 "Tell me what you want from this room," Akane said.
 
@@ -124,7 +142,7 @@ Haruka heard Akane's fork leave the belt and return, a habit that meant her hand
 
 "And then spring comes. Work comes. Answers that take winter to carry without breaking."
 
-Akane's sandals crossed the boards and stopped near Haruka's chair. Close enough that Haruka felt the warmth of another body and the faint oil smell of a filed tine.
+Akane's sandals crossed the boards and stopped near Haruka's chair. Close enough that Haruka felt the warmth of another body and the faint oil smell of a sharpened tine.
 
 "You talk in report lines," Akane said.
 
@@ -248,12 +266,16 @@ Ren's slate chalk paused. "True."
 
 Akane set the fork on the table with care. Metal to wood, a small finished sound.
 
-"Who was my father?"
+"Ren's sheet and mine say S. I know S. He brings the millet." Her thumb pressed the tine until it sang. "Hotaru's sheet says K. Who was K.?"
 
 The lamp wick popped. Outside, a White's sandals turned on grit and went on.
 
 Haruka's hands found each other in her lap, the old Root fold, then opened because this was not a report desk.
 
-She turned her ruined eyes toward the place Akane's breath was sharpest.
+On the far side of the shutter a melon seed had stopped halfway to being cracked.
+
+She turned her ruined eyes toward the place Akane's breath was sharpest. "That one's hers to ask for," she said. "She isn't ready to be in the room for it."
+
+"And when is she?"
 
 "Ask me in spring."

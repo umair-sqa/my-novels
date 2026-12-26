@@ -194,7 +194,9 @@ Nobody said anything to that, and she seemed glad of it.
 
 The stone stood where it always had, half sunk in the mud at the edge of the old road, with a new white rag knotted to a stick where the old one had hung. Akane had tied it there in November, the week after he took the first.
 
-Three people were waiting. Mori Tetsu in his good coat, the custody book under one arm, wrapped in oilcloth against the wet. Tane, leaning on the stone with his breath steaming. And Akane, in a coat too big for her, with mud to the knees.
+Three people were waiting. Mori Tetsu in his good coat, the custody book under one arm, wrapped in oilcloth against the wet. Tane, leaning on the stone with her breath steaming. And Akane, in a coat too big for her, with mud to the knees.
+
+Sasuke put his palm on the stone as he passed it. Two months and two days since the last time. Mori saw him do it, and nodded.
 
 Kanoe stopped on the road side of the stone and looked across at them.
 

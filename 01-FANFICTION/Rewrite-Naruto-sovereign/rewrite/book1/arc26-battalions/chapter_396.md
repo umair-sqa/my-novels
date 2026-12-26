@@ -12,7 +12,7 @@ He was thirty-one now and a captain of the Cloud and the notebook had become a h
 
 *12 Sept. Third company. 340 kindled, 60 shinobi. Nine stones.*
 
-He put it away and looked up.
+He put it away and looked up. The right hand still had its bandage. Four hundred people had seen it by now, and four hundred people had been told it was a burn.
 
 The Anvil was flat. A plain of red rock as hard as fired brick, cracked into plates, running away on every side to a horizon that shook in the heat. There was no water anywhere, and the air never moved. The sky overhead was white, a burning white with no sun in it that you could find, and the light came from everywhere at once and threw no shadows.
 
@@ -152,7 +152,7 @@ He walked across the Anvil without hurrying and stood in front of them. His eye 
 
 "I cut it wrong," he said. "The eighth. It was cracked through the middle before I took it. I should have seen." He turned his head toward the white sky. "I'm stopping."
 
-The square was quiet. Four hundred people stood in the heat with their hands at their sides, watching.
+The square was quiet. Four hundred people stood in the heat, watching.
 
 Toki got his notebook out. His fingers left red dust on the cover, and the pencil had snapped in his pocket when he fell, so he wrote with the stub. He wrote, *8. Split. Medics' tent. 1 leg, 1 head, 1 ears.* Then he closed it.
 
@@ -179,5 +179,3 @@ He set his palm on the hot rock and pushed and got his feet under him. It hurt. 
 Nobody in the square moved while he came. When he reached the edge of it, the quarry boy stepped out of the line and took his place at Toki's shoulder, and the other four came after him.
 
 On the rise, Sasuke lifted his hand.
-
-Toki went back for the ninth stone.

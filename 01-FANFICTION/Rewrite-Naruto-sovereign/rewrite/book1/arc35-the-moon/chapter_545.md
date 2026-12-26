@@ -2,11 +2,11 @@
 
 *6 April, year nineteen. From six in the morning, Madara's post in the crater rim beyond the city.*
 
-Out here, behind the moon, there was no dawn. Suzu kept time by the clock on Shinjirō's wall, and by the old man's tea.
+Out here, behind the moon, dawn came once a month. Suzu kept time by the clock on Shinjirō's wall, and by the old man's tea.
 
 Madara drank it at six every morning, sitting in his chair at the mouth of the rim gallery with his stick across his knees, looking out through the Enjin skin at the crater. Shinjirō made it.
 
-Shinjirō had made it every morning since the post was first cut into the rock, years ago, when Madara came back from the wild worlds and decided this was where he would sit.
+Shinjirō had made it every morning since the gallery was cut into the rock, in November, when Madara came out from the near side and decided this was where he would sit.
 
 He made it the same way every time: in a small black iron pot, very strong, with a pinch of salt. Suzu had tried it once and nearly spat it out. Madara drank three cups.
 
@@ -34,23 +34,23 @@ With their children. *The land isn't safe,* one of the mothers had told Suzu, at
 
 She had nodded toward Madara in his chair.
 
-Suzu had come with the Mist's Fourth Battalion, three weeks ago, to hold the rim's southern galleries. She had meant to stay a week. She had stayed.
+Suzu had come out in the winter with her father, because Madara had asked for the two of them by name. Twice the war had called her back to the sea, to Saltglass and to Kiri. Twice, when it was over, she had come here again. Three weeks ago she had brought the Mist's Fourth Battalion with her, to hold the rim's southern galleries.
 
-She could not have said why, exactly. Something about the place. Something about the old man in his chair, and the quiet square-shouldered man who made his tea, and the children running shrieking down the galleries in the evenings with nobody telling them to be quiet.
+She could not have said why, exactly. Something about the place. Something about the old man in his chair, and the quiet gray man who made his tea, and the children running shrieking down the galleries in the evenings with nobody telling them to be quiet.
 
-Shinjirō's two had found her on the second day. A boy of five called Hashi, who bit, and had bitten Hashirama on the hand the first time they met, to everyone's delight, Hashirama's most of all.
+Shinjirō had married late, a farmer's widow named Hanae, and their two had decided in the first week that a grown sister was the best thing that had ever happened to them. A boy of four called Hashi, who bit, and had bitten Hashirama on the hand the first time they met, to everyone's delight, Hashirama's most of all.
 
-And a solemn girl of eight with a long braid, who said very little and followed Suzu around the post like a shadow. On the fourth day, the girl had climbed into Suzu's lap at supper without a word, and fallen asleep there, and Suzu had sat very still for an hour so as not to wake her.
+And a solemn girl of five with a long braid, who said very little and followed Suzu around the post like a shadow. One night in March, the girl had climbed into Suzu's lap at supper without a word, and fallen asleep there, and Suzu had sat very still for an hour so as not to wake her.
 
-Shinjirō had come to fetch her. He had paused in the supper room's doorway, looking at the two of them, his daughter asleep and the ice-user from the Mist sitting under her like a chair, and his face had done something odd. Then he had come and lifted the child off her, carefully, and carried her away.
+Shinjirō had come to fetch her. He had paused in the supper room's doorway, looking at the two of them, the daughter he had put to bed every night of her life and the one he had met when she was grown, and his face had done something odd. Then he had come and lifted the child off her, carefully, and carried her away.
 
-The next morning, at the tea pot, he had asked Suzu where her family was from.
+The next morning, at the tea pot, Suzu had nearly said it.
 
-*Mist,* she had said. *My mother was Yuki. My father I never knew. Someone told me once he was Uchiha.*
+*Father.* Daichi and Yuzu called him that. The little ones called him that. She'd had the word ready for seven years. *You can call me Shinjirō,* he had told her once, in a clinic in Kiri, with a bandage round his ribs, because he had not thought he was allowed to ask for more. And she had, and after that it had been hard to stop.
 
-Shinjirō had stirred the tea for a long time without speaking.
+"Morning, Shinjirō," she had said.
 
-*A lot of us never knew,* he had said at last. *Root saw to that.* And he had poured her a cup, very strong, with a pinch of salt, and she had drunk it all without making a face, which she thought he noticed.
+"Morning," he had said, and poured her a cup, very strong, with a pinch of salt, and she had drunk it all without making a face, which she thought he noticed.
 
 ---
 
@@ -58,7 +58,7 @@ At seven, the crater floor began to move.
 
 Suzu stood at the gallery mouth beside Madara's chair and looked down through the Enjin skin.
 
-A mile below, the crater floor was gray and flat and very wide, cratered itself with smaller craters, all of it silver-gray under the hard white light of the sun that never rose or set out here. In the center of the floor stood a ring of black stone, a hundred feet high, perfectly round.
+A mile below, the crater floor was gray and flat and very wide, cratered itself with smaller craters, all of it silver-gray under the hard white light of a sun that took two weeks to cross the sky. In the center of the floor stood a ring of black stone, a hundred feet high, perfectly round.
 
 Their gate.
 
@@ -132,7 +132,7 @@ The old man looked up at her from his chair. For a moment his face held somethin
 
 She put on her Rime at noon.
 
-She had learned it on Saltglass, in the cold, the winter Hisame was hurt.
+She had learned it at Greenreach, on the root ground, five springs ago, and she had worn it at Saltglass the night Hisame was hurt.
 
 It came up out of her like frost on a window: first her hands, then her arms, then her chest and her face, a skin of hard clear ice that grew and thickened and spread until she stood inside a suit of it from crown to heel, glittering, with long ice blades growing from the backs of both wrists.
 

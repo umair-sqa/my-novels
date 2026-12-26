@@ -34,7 +34,7 @@ Minato turned from the window.
 
 He went east.
 
-He had put his marks on all forty stations over the summer and autumn, a small seal painted on the wall of every anchor room beside the seal-steel ring. He did not need to see them to find them. He closed his eyes on Station Nine, thought of the mark on Fifteen, and was there.
+He had put his marks on all forty stations while they were being built, a small seal cut into the wall of every anchor room beside the seal-steel ring. He did not need to see them to find them. He closed his eyes on Station Nine, thought of the mark on Fifteen, and was there.
 
 The anchor room on Fifteen was chaos.
 

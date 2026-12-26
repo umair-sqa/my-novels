@@ -56,7 +56,7 @@ He had a paper from Darui's satchel and he spread it on the wood and pinned it u
 
 The Raikage studied him, unblinking, while the frost ticked in the roots.
 
-"I wrote to you in the spring," he said. "Told you not to let it eat anybody. I meant it. I've buried people who got handed chakra and burned up from the inside before anyone showed them how to hold it. I'm asking who carries it when it goes wrong out there, on a farm, at night, with no medic."
+"I wrote to you last summer, about your bull," he said. "Told you not to let it eat anybody. I'll say it about this, too. I've buried people who got handed chakra and burned up from the inside before anyone showed them how to hold it. I'm asking who carries it when it goes wrong out there, on a farm, at night, with no medic."
 
 It was a fair question. Kakashi saw Tane, at the rope, put her hand flat on the green book against her chest.
 
@@ -128,7 +128,7 @@ He didn't come to the table. He stayed by the root. He said it in his ordinary v
 
 Kurotsuchi's head came round.
 
-"Anyone who asks," said Sasuke. "From anywhere. Openly, in front of you, with your watchers on the fence." He studied the table, each of them in turn, without hurry. "Your table stands because the old man in the bench-house put his eyes away, and because the two of us allow it to stand. What we decide to do here gets done."
+"Anyone who asks," said Sasuke. "From anywhere. Openly, in front of you, with your watchers on the fence." He studied the table, each of them in turn, without hurry. "I sat on a thing like this once, for eight years, because I didn't trust a table with it. Forty thousand people walked into a field. I'm not keeping another one quiet."
 
 He let that sit.
 
@@ -168,7 +168,7 @@ Kakashi sat down beside him. They watched the frost come back over the crater.
 
 Kakashi let a while go by. Then he dug into his vest and took out a book, a small, battered ledger with a black cover gone brown at the edges, and weighed it in one palm.
 
-"Kirie found these in the Count's papers in the spring," he said. "There were six. I've been reading them at night." He didn't open it. "Root had an eye lab. You know that. Hotaru knows it better than either of us. They spent twenty years trying to put Sharingan into people who weren't born with them, and they ruined every eye they touched."
+"Kirie found these in the Count's papers last June," he said. "There were six. I've been reading them at night." He didn't open it. "Root had an eye lab. You know that. Hotaru knows it better than either of us. They spent twenty years trying to put Sharingan into people who weren't born with them, and they ruined every eye they touched."
 
 Sasuke said nothing. Both his eyes had turned toward the book.
 

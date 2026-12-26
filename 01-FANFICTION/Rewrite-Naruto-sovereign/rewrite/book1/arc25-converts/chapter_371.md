@@ -10,7 +10,7 @@ Upstairs she could hear Gonzō snoring, and Mitsu turning over, and in the back 
 
 She heard the latch lift. She kept her seat.
 
-The door had been open six days. She had left it open, and Gonzō had closed it every night, and every morning she had opened it again, and he had said nothing. That was Gonzō. He was forty-four years old and as big as an ox and he had never in his life said no to her out loud.
+The door had been open three days. She had left it open, and Gonzō had closed it every night, and every morning she had opened it again, and he had said nothing. That was Gonzō. He was forty-four years old and as big as an ox and he had never in his life said no to her out loud.
 
 The fisherman came in and shut the door behind him, softly, and took off his hat.
 
@@ -82,13 +82,13 @@ It took a long time. Hatsu had known it would.
 
 Gonzō talked. He talked more than she had heard him talk in a year, standing at the table with the cleaver set down on it in front of him and his big hands flat on either side. 
 
-He talked about the Uchiha boy, who was a man now, and who had walked into this lane four years ago with his eye bleeding and cut the brand out of every wrist on it but theirs. 
+He talked about the Uchiha boy, who was a man now, and who had walked into this lane four years ago with his eye bleeding and cut the brand out of every wrist that was held out to him. 
 
 He talked about the Leaf man by the tree with his lantern. About the register, and the line in it with their number. About the market, where the stall women still wouldn't take Mitsu's coins from her hand and made her put them on the plank.
 
 "They'll come," he said. "If we do this. They'll know. He'll know. He sees everything with that eye."
 
-"He didn't see me," said the fisherman mildly. "Three years."
+"He didn't see me," said the fisherman mildly. "Two winters."
 
 Gonzō stopped. The two men faced each other across the table for a long moment, and something in Gonzō's big face went still.
 

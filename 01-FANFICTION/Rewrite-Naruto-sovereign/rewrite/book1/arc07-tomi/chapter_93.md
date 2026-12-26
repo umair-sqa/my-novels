@@ -16,7 +16,7 @@ Spray iced their jackets. Naruto pulled opposite him, breath loud, grin gone. Ki
 
 Naruto spat over the side and dug harder. "Alive. Got it. Pulling for alive."
 
-Sasuke cracked the left eye open on the wake. The Tallyman's thread ran from that distant hull north and up, taut already, trembling. The man's own brand was pulling him as hard as he pulled the oars. Good. Ink men got clumsy when their hands shook.
+Sasuke cracked the left eye open on the wake. The Tallyman's thread ran north from that distant hull, taut already, trembling. The man's own brand was pulling him as hard as he pulled the oars. Good. Ink men got clumsy when their hands shook.
 
 Naruto spat salt. "How far."
 

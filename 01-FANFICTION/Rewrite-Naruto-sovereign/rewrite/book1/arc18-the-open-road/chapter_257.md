@@ -52,7 +52,9 @@ The heat came down by mid-morning and stayed.
 
 He spent the day in the yard with the Reds. Akane had them climbing the north wall blind again, eleven of them in a line on the rough stone with strips of cloth tied over their eyes, and she walked along the foot of it with her mother's cane, tapping, calling a name now and then when somebody's hand went wrong.
 
-Nanami was the fastest. She had been the fastest since she came back out of the crack in the black world with Minato's kunai still clenched in her fist. She went up the wall fast and quiet, and at the top she sat astride it and pulled her blindfold down and grinned at nobody.
+Nanami was the fastest, on a leg that had cost her two weeks of Sakura's green light and one more of being shouted at.
+
+She had been the fastest since she came back out of the crack in the black world with Minato's kunai still clenched in her fist. She went up the wall fast and quiet, and at the top she sat astride it and pulled her blindfold down and grinned at nobody.
 
 "Down," said Akane, without looking up. "Again."
 

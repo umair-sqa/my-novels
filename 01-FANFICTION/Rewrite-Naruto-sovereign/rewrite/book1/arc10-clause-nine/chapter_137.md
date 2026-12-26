@@ -10,11 +10,11 @@ Sasuke ran point with the calendar burning under his ribs. Noon tomorrow. Stone.
 
 Homura's hall waited on an empty chair.
 
-His left eye still throbbed from the distant thread he had forced open two nights back. A dull hammer behind the lid made every tree shadow jump wrong.
+His left eye still throbbed from the distant thread he had forced open three nights back. A dull hammer behind the lid made every tree shadow jump wrong.
 
 Naruto kept pace on his right, loud even when he tried to shut up. Breath punched out in short bursts. Pack straps slapped his chest.
 
-Farm village light was already hours behind them. Haruka left with Kirie and Toma under a borrowed roof. Matron cord on Toma's palm. No spare breath for goodbyes that would slow the road.
+The farm village was days behind them now. Haruka was there, with Kirie and Toma, under a borrowed roof. Matron cord on Toma's palm. No spare breath for goodbyes that would slow the road.
 
 "Bridge by dawn if the map wasn't lying," Naruto said.
 
@@ -28,7 +28,7 @@ The land's brand net hummed south and west. He refused to open it again until he
 
 They cut off the track into wet pine when lanterns showed on a side road. Two travelers. Ordinary packs. Ordinary talk about grain prices.
 
-Sasuke held still until the light moved past a bend. Mud cooled through his remaining sandal and into the cut on his heel from the cedar crawl. Cold seeped up his calf. Naruto mouthed a complaint and got a flat stare for it.
+Sasuke held still until the light moved past a bend. Mud cooled through his sandals and into a cut on his heel. Cold seeped up his calf. Naruto mouthed a complaint and got a flat stare for it.
 
 Sasuke held Naruto's sleeve until the voices faded, then dragged them back onto the mud.
 
@@ -212,13 +212,13 @@ He put up a hand. Naruto stopped mid-stride, mouth open on a complaint that died
 
 They left the ruts and cut into wet grass. The denser thread sat under a milestone half sunk in mud. Naruto dropped to a crouch and brushed grit aside with both palms.
 
-A toad sat in the hollow of the stone, rain beading on its back, eyes half lidded. A leaf-marked kunai rode across its belly, strapped with a strip of cloth.
+A toad sat in the hollow of the stone, rain beading on its back, eyes half lidded. A leaf-marked kunai rode along its back, tied down with Leaf cord.
 
-Kakashi's seal scratched small on the steel. The same thin formula Minato had pressed into other blades for jumps. The toad blinked once, slow, as if night work bored it.
+The seal was scratched small on the steel, the thin formula Minato pressed into his blades for jumps. The knot in the cord was a soldier's knot, flat and neat. The toad blinked once, slow, as if night work bored it.
 
 Naruto's breath left him in a rush. "Kakashi."
 
-He worked the cloth free with careful fingers. The toad endured it. The kunai came loose into Naruto's fist, seal still clean under the wet.
+He worked the cord free with careful fingers. The toad endured it. The kunai came loose into Naruto's fist, seal still clean under the wet.
 
 Sasuke crouched opposite. His right eye read the mark without touching. Flying Thunder God. A place Kakashi could step into if the steel sat where he needed it. Or a message that said the land still had hands reaching north.
 

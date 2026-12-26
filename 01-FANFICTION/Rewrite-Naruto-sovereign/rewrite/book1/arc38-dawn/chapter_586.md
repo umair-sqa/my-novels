@@ -48,7 +48,7 @@ Her husband had been a cook on the *Hokuyō*.
 
 Mei watched her from the top of the beach. She had read the crew lists for the western line a hundred times since the first week of the war. She knew the cook's name.
 
-She knew all their names. Two thousand three hundred and six, across forty ships, and the sea had kept every one of them for a month and a half.
+She knew all their names. Two thousand three hundred and six, across forty ships, and the sea had kept every one of them all winter and all spring.
 
 The Mist medics went aboard in the afternoon, with masks and cloths and long hooks, and came out again one at a time with what they had found. They laid it out on the sand above the hull under clean sheets in a long row.
 

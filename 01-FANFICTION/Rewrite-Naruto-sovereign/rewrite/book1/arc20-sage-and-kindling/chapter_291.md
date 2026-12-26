@@ -26,7 +26,7 @@ Every blade of grass stood up stiff and pale with its seed head on, and the pool
 
 ---
 
-She had come through the ring at sunrise on the twenty-ninth with her sleeves still rolled from the Gate Hall, and found Naruto and Jūgo sitting on the bench-house step side by side, and Sasuke crouched in front of them.
+She had come through the ring at sunrise on the twenty-eighth with her sleeves still rolled from the Gate Hall, and found Naruto and Jūgo sitting on the bench-house step side by side, and Sasuke crouched in front of them.
 
 Jūgo's arms had been gray to the shoulder. She'd put her hands on them and pushed medical chakra in, and it had bounced. She had no better word.
 
@@ -142,7 +142,7 @@ On the fourth they replanted.
 
 Kenzō had wanted to plow the stone field, and they'd tried it, with Bō back from the land and grumbling in the harness. The share went in a hand's breadth and broke off.
 
-So they sowed the south paddock instead, the green side, where the ground was black and soft and the weeds were already waist high, and Hibiki's people cleared them by hand, and the seed went in on the afternoon of the fourth, in rows, with Kōta and Mina walking behind dropping the barley and treading it in.
+So they sowed the south paddock instead, the green side, where the ground was black and soft and the weeds were already waist high, and Hibiki's people cleared them by hand, and the seed went in on the afternoon of the fourth, in rows, with Kōta and Chie walking behind dropping the barley and treading it in.
 
 "Six weeks," said Kenzō. "Maybe seven. If it's like the beans." He wiped his face. "Then we'll know."
 

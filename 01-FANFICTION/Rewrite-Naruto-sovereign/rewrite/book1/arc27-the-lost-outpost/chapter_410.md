@@ -12,7 +12,9 @@ The Earth lay behind the moon's back. From here, nobody could see it.
 
 Fuyuko knelt by the signal table, sorting cords into coils. She had a gray scarf tied over her hair and knotted under her chin, and her breath fogged in the cold of the open platform. Gantetsu stood at the stair head with his thick arms folded, watching the empty plain as if something might come walking over it.
 
-Nothing had, in eight months. The post was new. The stone of its walls was still sharp at the corners.
+Nothing had, in three years. The post was one low dome and a platform, with a round skin of barrier over both to hold in a little thin air, and up here nothing ever wore down. The stone of its walls was still sharp at the corners.
+
+Under the floor lived ninety-seven people from the north lane, who had eaten the fruit and been sent here for it. They had been told to stay below tonight.
 
 "How long?" Fuyuko asked, without looking up.
 
@@ -79,6 +81,12 @@ She was already up.
 "Then you'll carry hundreds."
 
 She held his eyes for a moment, her chin pulled in against the scarf. Then she nodded once and went for the stretchers.
+
+She didn't have to go far. A huge man in a brown work coat was already on the stair with a pair of poles on each shoulder, and there were others behind him, all the way down. Gonzō had a son on Station Nine. He kept his fists shut tight on the wood so his palms wouldn't open.
+
+"Nobody asked you up," said Gantetsu.
+
+"No," said Gonzō, and held out a stretcher.
 
 ---
 
@@ -202,7 +210,7 @@ They kept coming. A medic with a torn sleeve and a bundle of splints strapped ac
 
 "Which moon?"
 
-He pointed straight up. She gave a short laugh that broke into coughing, and Fuyuko put an arm round her waist and led her down the stair.
+He pointed at the white dust between her feet. She gave a short laugh that broke into coughing, and Fuyuko put an arm round her waist and led her down the stair.
 
 Every body that came through took a little out of the road, and the road took it out of him. He felt it in his eyes first, and then in his shoulders, and then in the joints of his hands, a slow grinding ache, as if somebody was turning a key in each one.
 

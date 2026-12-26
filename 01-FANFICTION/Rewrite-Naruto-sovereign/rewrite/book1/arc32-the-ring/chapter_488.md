@@ -84,7 +84,7 @@ They were on Station Eleven. The crew had cleared out. Kakashi was hanging by th
 
 He knew because he could feel it.
 
-His marks were in every anchor room. Forty of them. He had cut each one himself, two winters ago, while Masu's people were bolting the rings into their cradles. He knew each one as he knew the inside of his own mouth.
+His marks were in every anchor room. Forty of them. He had cut each one himself, three winters ago, while Masu's people were bolting the rings into their cradles. He knew each one as he knew the inside of his own mouth.
 
 And he could feel, all round the ring, very faint, the line between the stations, humming, warm. It was part of what held the marks steady. He had never thought of it that way until today.
 
@@ -102,7 +102,7 @@ On the fourth time back inside, on Station Ten, he thought about Kushina.
 
 He hadn't let himself, until then. He sat on the iron floor of Ten's anchor room with his back against the cradle, breathing, and she came into his head anyway, uninvited, the way she came into rooms.
 
-She had been asleep when he left the land at dawn. In their house above the river, in the bed by the window, with her white hair spread on the pillow. It had gone white when Obito brought her back.
+She had been asleep when he left the land at dawn. In their house above the river, in the bed by the window, with her white hair spread on the pillow. It had been red until the winter they put Kaguya back to sleep, when she held the chains longer than anybody should.
 
 Every strand. She said she didn't mind. She said it made her look distinguished, and then she laughed at her own word, because nobody had ever called Uzumaki Kushina distinguished.
 
@@ -134,7 +134,7 @@ He wiped frost off his eyebrows with his wrist. "We're losing."
 
 "For now," Minato said again, and pushed himself upright beside the ring. "Everything you said is true. There's one more thing." He lifted his chin toward the anchor room wall, toward the black outside.
 
-"Ishiki said the roads are inside it. In its belly. Kanta saw them, twenty-six threads. When it eats the line, the line goes into the mouth. Where does the mouth go?"
+"Ishiki said the roads are inside it. In its belly. Kanta saw them, twenty-three threads. When it eats the line, the line goes into the mouth. Where does the mouth go?"
 
 Kakashi was silent.
 

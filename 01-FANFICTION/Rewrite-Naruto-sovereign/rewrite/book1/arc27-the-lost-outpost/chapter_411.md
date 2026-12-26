@@ -20,6 +20,8 @@ He was crouched in a space the size of a cupboard, with the orange marks of Sage
 
 He had come down through the roots with his shoulders, mostly. Twice the tree had shut round him, and twice he had broken out. His gray arm ached from the shoulder to the fingers, a deep cold ache under the black glove.
 
+Shikamaru had told him no. *You're the second biggest meal on two worlds.* Then Shun's signal had come up the rope, that she was alive and being pulled, and Shikamaru had checked the shrinking ring, and then Sasuke, who couldn't let go of it. He had opened his mouth to say no again. Naruto was already through.
+
 ---
 
 All round them, the settlers.
@@ -242,7 +244,7 @@ He came out on the side of the hill, knee-deep in white roots, and the air on hi
 
 And two doors, standing in the valley.
 
-One at the old ring by the mill, small and fierce and bright, narrowing and widening and narrowing like something breathing. Sasuke's. The other on the valley floor, a tall blue oval with moon dust blowing out of it in a pale skein. Madara's.
+One at the old ring among the cedars, small and fierce and bright, narrowing and widening and narrowing like something breathing. Sasuke's. The other on the valley floor, a tall blue oval with moon dust blowing out of it in a pale skein. Madara's.
 
 People were running toward both.
 

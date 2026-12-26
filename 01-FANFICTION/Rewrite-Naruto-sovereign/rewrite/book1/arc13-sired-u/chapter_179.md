@@ -12,7 +12,7 @@ Behind the clerk's door, sandals scuffed the boards as Natsu muttered a sum and 
 
 Past the stacked cordwood, Kaito swung the cart gate shut without scraping a pebble. Three. Out along the north ridge ditch, gravel shifted twice in the gray fog where Shun ran the early sensor loop. Four.
 
-Daichi and Yuzu came out of the row houses with one water bucket between them, their heels nearly touching. Five, six. Mina limped behind with the second bucket. Seven.
+Daichi and Yuzu came out of the row houses with one water bucket between them, their heels nearly touching. Five, six. Suzu came up behind them from the cold store with the second bucket, ice around its rim. Seven.
 
 A pale lamp glowed behind the oiled paper of the clinic annex, where Hotaru slept under the roof. Eight.
 
@@ -72,13 +72,13 @@ The bench-house door slid back along its track.
 
 Kenzō came out into the thin light, his Iron cloak hanging straight from square shoulders and a narrow calfskin ledger bound in brass in his bare hands.
 
-"Clause nine," he said.
+"Clause nine," he said. "As amended."
 
 Sasuke's lip pulled back. "Put that book down."
 
 His knuckles whitened on the wrapped hilt. The veranda board creaked under his boot.
 
-Kenzō held his stare and opened the ledger with one thumb. "You've been off this land eleven days since the first of September. Two runs north with Hotaru's catch, one to the ridge villages, the burial at the quay. The season allows you thirteen."
+Kenzō held his stare and opened the ledger with one thumb. "You've been off this land eleven days since the first of September. Two runs north with Hotaru's catch, one to the ridge villages, the burial at the quay. A season allows you thirteen. You asked for that yourself, the year the school opened. You said a whole season was too long to be gone."
 
 He turned the page so Sasuke could read his own days in Okabe's square hand.
 

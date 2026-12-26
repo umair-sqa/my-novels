@@ -66,7 +66,7 @@ Naruto took one step forward. "We're none of those."
 
 "Then you know what we did with it," said Sasuke.
 
-He had his left hand at his side, half closed. Even from where she stood Hinata could see the blood dried at the corner of his left eye, and the rings turning in both of them, slow and dark.
+He had his left hand at his side, half closed. Even from where she stood Hinata could see the rings turning in his eyes, slow and dark.
 
 Kaguya considered him.
 

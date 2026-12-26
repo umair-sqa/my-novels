@@ -4,7 +4,7 @@
 
 The plant was on the kitchen step in a cracked blue pot, and it was leaning.
 
-Naruto saw it before he saw Sasuke. He came over the last rise of the hill road at a run, with Konoha four hours behind him and his sandals white with dust.
+Naruto saw it before he saw Sasuke. He came over the last rise of the hill road at a run, with Konoha four hours behind him, his sandals white with dust and most of his son's breakfast still on his shoulder.
 
 There it was at the bottom of the yard: a pale green stem as tall as his hand, two leaves, three. Every leaf was tipped toward the drill post at the far end of the yard, as if the post had something to say.
 
@@ -50,7 +50,7 @@ When it was done and she'd been posted back out to the yard with a hen to chase,
 
 Naruto read it twice. "Shun? The Red who freezes on the ladder?"
 
-"He froze once on the ladder. In the hole under Iron he climbed it with his eyes shut and kept us alive." Sasuke tapped the name. "He feels holes. He felt the second one in the walker before anyone else. If something on the other side is hiding, he'll find it before you smell it."
+"He froze once on the ladder. In the hole under Kōzan he climbed it with his eyes shut and kept us alive." Sasuke tapped the name. "He feels holes. He felt the second one in the walker before anyone else. If something on the other side is hiding, he'll find it before you smell it."
 
 *Rude,* said Kurama.
 
@@ -66,7 +66,7 @@ Naruto had an answer ready. He let it go. Kakashi turned a page of his book with
 
 "And me?" Kakashi said mildly.
 
-"You walked her worlds with me. You know the dark between. And you're the only one at this table who reads a map before he runs off the edge of it."
+"You walked her worlds too. You sat ten days in the gray one. And you're the only one at this table who reads a map before he runs off the edge of it."
 
 Kakashi considered that. "Fair," he said.
 
@@ -96,7 +96,7 @@ The fourth finger. She picked the bandage roll up and set it down again. "Kakash
 
 "Then I pull." She folded her hands. "Somebody has to be here to count you back."
 
-Sasuke was quiet for a while. Rain began to drum on the roof, soft at first, then harder, and somewhere upstairs a shutter knocked until someone fixed it.
+Sasuke said nothing. Rain began to drum on the roof, soft at first, then harder, and somewhere upstairs a shutter knocked until someone fixed it.
 
 "Yes," he said. "All four."
 
@@ -132,9 +132,9 @@ He put one finger on the slate. "Five go. Five come back. Then I tell them what'
 
 "Together is ten chairs. This is a door in my yard."
 
-Minato didn't answer for a long time. Naruto stood by the stove with the kettle in his hand and felt the fox go very still.
+Minato was silent. Naruto stood by the stove with the kettle in his hand and felt the fox go very still.
 
-"There are villages," Sasuke said, more quietly, "because Naruto and I let them be villages. I said it at that table, in front of all of them, and none of them argued. You don't have to like it. I'm telling you what happens first."
+"I kept the moon from them for eight years," Sasuke said, more quietly. "This is one day. You don't have to like it. I'm telling you what happens first, and I'm telling you before it happens. That's new, for me."
 
 Minato turned to Naruto.
 

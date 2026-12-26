@@ -94,6 +94,8 @@ Naruto's brows shot up and stayed there. "The kid who counts?"
 
 Naruto was quiet. He pried a splinter off the wooden lip, rolled it between thumb and finger, and flicked it into the dark yard.
 
+Snow creaked at the corner of the stable. One of the Grass men came round it with an armful of firewood, nodded to them both, and went on toward the tents. Sasuke nodded back.
+
 "Someone's going to tell my dad what was in that folder," he said. "He'll sit up reading it every night for a month. I know that face."
 
 "He sent it unopened."
@@ -117,6 +119,8 @@ Natsu came out of the mist holding his pouch in both hands. He stopped at the lo
 Sasuke set the bucket down. Beside him, Naruto's head snapped round.
 
 "I went over to warm my fingers," Natsu said, twisting the drawstring around one thumb. "They didn't see me behind the logs. Akane, Ren, Hotaru. Uchiha on both sides, they said. Everybody else is a half."
+
+A man with an armful of firewood. Sasuke saw him again, nodding.
 
 He glanced down at his pouch. "Karin's sheet says my mother came from Rain. I don't remember her face." He tipped his chin up at Sasuke. "Am I a real one?"
 
@@ -194,9 +198,7 @@ Beneath every fan ran the same line in sharp brushwork:
 
 Hibiki set the kindling down on the hard ground and straightened.
 
-She knew that cloth. She had watched bolt after bolt go past the bench-house window in October on a carter's wagon, and Kaji had whistled at the cost. Red that deep came from the coast. The Grass families had spent the autumn eating wild millet and patching their boots with bark, and somebody among them had found the silver for twelve bolts.
-
-She had asked Kaji back then what the red was for. Kaji guessed weddings and went back to his saw.
+She had never seen so much red in one place. Kaji came out behind her with his saw in his hand and whistled at the cost. The Grass families had spent the autumn eating wild millet and patching their boots with bark, and somebody among them had found the silver for twelve of these.
 
 The white brushwork was practiced too. Once, behind the stable where nobody could see, Hibiki had tried painting the fan on a scrap of pine. It had come out lopsided, shaped like a fat wooden spoon, and it had taken her all afternoon. Whoever painted these twelve had done them in a single night.
 

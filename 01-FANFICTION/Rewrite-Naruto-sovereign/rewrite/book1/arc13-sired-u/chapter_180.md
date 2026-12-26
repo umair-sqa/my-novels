@@ -54,13 +54,13 @@ Three old councilors already sat along the east side, gray cuffs pressed neat ov
 
 Chōjūrō bowed at the door, glasses catching the dim brass lantern overhead. "Good morning. Thank you for coming in this weather."
 
-Councilor Hata tapped a flat ivory ring against the table grain. Wide-shouldered and thin-lipped, he spoke softly enough that listeners leaned in by reflex. "My lord Mizukage. Your hawk reached the harbor gate well after midnight. Fishermen gossip when orders move quietly in the dark."
+Councilor Hata tapped a flat ivory ring against the table grain. Thin-lipped and narrow as a post, he spoke softly enough that listeners leaned in by reflex. "My lord Mizukage. Your hawk reached the harbor gate well after midnight. Fishermen gossip when orders move quietly in the dark."
 
 "I asked the coast party to spare the town a crowd," Chōjūrō said, setting the oilskin packet squarely before his chair. "They walked hard for nine days."
 
 Councilor Noda shifted on his cushion, his hair clipped to white stubble above both ears. "Rumors climb faster than fish baskets. My grandson unloads mackerel at the south slip. Men there already whisper that red eyes came past the sea wall before sunrise."
 
-"A bloodline name carries old debt on this rock," said the third, Councilor Gōda. His knuckles clicked dryly on the wood. "Keep the packet sealed under Mist review until the full council meets next month."
+"A bloodline name carries old debt on this rock," said the third, Councilor Gōda. He filled his chair from arm to arm. His gray mustache was trimmed square, and his big knuckles clicked dryly on the wood. "Keep the packet sealed under Mist review until the full council meets next month."
 
 Chōjūrō slid one hand down to ease the strap cutting into his shoulder. He swallowed before he spoke, chin polite and low.
 

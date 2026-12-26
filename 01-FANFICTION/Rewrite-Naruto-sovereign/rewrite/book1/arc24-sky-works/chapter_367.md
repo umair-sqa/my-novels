@@ -12,9 +12,9 @@ One hole was empty. Tomorrow, if Masu's crew and the wind teams and the weather 
 
 Kakashi stood in front of it with a cup of tea and two sheets of paper and read them both again.
 
-The first was Toki's. A clean copy for the Raikage, in Toki's fast, tidy hand, of his fifteen days on the far side. The post. The stove. Gantetsu's tins of fish. The stars, the long pale smear across them, the round window that made the sky the same whichever way you lay. Four pages, every day accounted for. It was a good report. Toki's reports were always good.
+The first was Toki's. A clean copy for the Raikage, in Toki's tidy hand, of his fifteen days on the far side. The post. The stove. Gantetsu's tins of fish. The stars, the long pale smear across them, the round window that made the sky the same whichever way you lay. Four pages, every day accounted for. It was a good report. Toki's reports were always good.
 
-The second was half a page in pencil, from the Leaf sensor on the same watch. Fuyuko had sent it to Kakashi because he had asked her to, in October, in a short note that gave no reason.
+The second was half a page in pencil, from the Leaf sensor on the same watch. Fuyuko had sent it to Kakashi because he had asked her to, in November, in a short note that gave no reason.
 
 *Cloud's man doesn't sleep,* it said. *Loud inside, all the time. Right hand warm from the first night. Hotter every day after the sixth. On the fourteenth night I was gone. Gantetsu says he was on the roof till morning. Says it was the tea. It is not the tea.*
 
@@ -58,7 +58,7 @@ The Cloud man turned from the window at last. His long tired face was very still
 
 "I know," said Kakashi.
 
-He went out. On the step he stopped, and stood a moment in the cold with his hands in his vest. The moon hung over the river. It was a thin bright curve tonight, lying on its back. The rest of it was there too, very faint. You could see it if you knew where to look.
+He went out. On the step he stopped, and stood a moment in the cold with his hands in his vest. There was no moon yet. It was well past full, and it rose later every night. But it was there all the same, on the far side of the hills. You only had to know where to look.
 
 ---
 
@@ -98,7 +98,7 @@ Tears were running down Toki's face. His jaw was clenched so hard that a muscle 
 
 "How long?" said Kakashi.
 
-"Since April."
+"Since April. Last year."
 
 "The cellar."
 
@@ -160,7 +160,7 @@ He could do nothing. Let Toki keep his pocket. Keep watching him. He had done th
 
 His eyes went to the hand. The closed eye was still burning in it. In the light from it, he could see the lamps of the land through the ice, far below, and the dark line of the river.
 
-There was one man on the land whose eye could see a road where nobody else could. Who could follow a mark across a whole sky and tell you what was tied to the end of it. Who had seen this fist on the shelf in June, and stared at it, and said nothing, and had perhaps been waiting since for somebody to bring it to him.
+There was one man on the land whose eye could see a road where nobody else could. Who could follow a mark across a whole sky and tell you what was tied to the end of it. Who had seen this fist on the shelf a year ago last June, and stared at it, and said nothing, and had perhaps been waiting since for somebody to bring it to him.
 
 Kakashi turned the hand over in his and closed Toki's fingers over the mark, very gently, one at a time.
 

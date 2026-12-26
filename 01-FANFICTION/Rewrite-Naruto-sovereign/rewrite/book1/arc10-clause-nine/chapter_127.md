@@ -104,7 +104,7 @@ Tōmi.
 
 Naruto's shoulders loosened and tightened in the same breath. He knew this harbor's smell: pitch, fish guts, money that had gone mean. He also knew what they had left behind when they walked onto ice with a sledge and a date under Haruka's coat.
 
-Saeko's mouth flattened. "Home. Or what's left of the word."
+Saeko spat over the side. "Home. Or what's left of the word."
 
 "Counting house still ringing?" Naruto asked.
 
@@ -113,6 +113,14 @@ Saeko's mouth flattened. "Home. Or what's left of the word."
 Naruto's grip locked on the loom. "Soldiers."
 
 "Harbor first. Always harbor. Lords like water they can tax."
+
+"There are kids up at the Well," Naruto said. "Lamp kids. They've got stoves and food and two guards who can stand up. I told them there'd be boats."
+
+Saeko leaned on the tiller for a while. "How many boats?"
+
+"How many have you got?"
+
+"Ask the wives on the crane side," she said. "Half of them lost somebody up that ice. You won't have to ask twice."
 
 Haruka lifted her chin. "Do they wear the empty circle."
 

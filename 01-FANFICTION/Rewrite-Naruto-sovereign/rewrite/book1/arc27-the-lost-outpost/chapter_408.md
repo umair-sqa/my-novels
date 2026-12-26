@@ -164,7 +164,9 @@ It looked almost peaceful from up here. Somebody's washing was still on a line b
 
 She turned the eye back on.
 
-Akane looked at her people. Six of Hiroki's spearmen, one with his neck raw and a blanket round him. Her twelve. Nagi had burns up both wrists. One of the Mist boys had a cut on his scalp that wouldn't stop bleeding. Misao had both hands on the rope, still pulling the signal. Two, then three, then two.
+Akane looked at her people. Five of Hiroki's spearmen, one with his neck raw and a blanket round him. The sixth, Morihei, lay at the end of the line under somebody's coat. They hadn't got the fire up in time for him.
+
+She made herself go on to the rest. Her twelve. Nagi had burns up both wrists. One of the Mist boys had a cut on his scalp that wouldn't stop bleeding. Misao had both hands on the rope, still pulling the signal. Two, then three, then two.
 
 "No answer?" said Akane.
 

@@ -14,7 +14,7 @@ The woman walked past him to the hearth and crouched in front of it, palms out t
 
 "Yes."
 
-"And you spent today sweeping a floor and boiling water." She turned her head. In the firelight her face was lined and weathered, the creases round her eyes dug deep by the walk, and somewhere at the corner of the mouth a joke was trying to get out. "You have a strange way of scaring people."
+"And you spent today sweeping a floor and boiling water." She turned her head. In the firelight her face was wind-burned and tired, years older than her voice, the creases round her eyes dug deep by the walk, and somewhere at the corner of the mouth a joke was trying to get out. "You have a strange way of scaring people."
 
 "Scaring you was never the point." He tipped his chin at the dry boards across the fire. "You needed to see how close I could get. Then you needed to watch me keep my hands in my lap."
 
@@ -62,7 +62,7 @@ Sasuke thought about a cellar that smelled of old grain and lamp oil. Little cot
 
 "Bought." The woman set the cup down. "Everybody says stolen. Stolen is the easy half. One man grabs a child off a road. A different man hands over coin for her. And a third man, dry and comfortable somewhere, puts the figure in a ledger and blots it."
 
-She picked a splinter off the boards and flicked it into the fire. "The grabbers, we've had twenty years to chase. Nearly all of those are in the ground now." She glanced at him. "You did the worst one yourself, before the war, so we heard."
+She picked a splinter off the boards and flicked it into the fire. "The grabbers, other people have been chasing for twenty years. Nearly all of those are in the ground now." She glanced at him. "You did the worst one yourself, before the war, so we heard."
 
 He thought of Danzō, and a snowy bridge, a long time ago. He didn't answer.
 

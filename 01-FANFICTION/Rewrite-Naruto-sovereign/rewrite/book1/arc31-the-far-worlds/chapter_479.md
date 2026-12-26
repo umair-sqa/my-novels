@@ -4,13 +4,13 @@
 
 ---
 
-Toma carried Kirie down the ladder on his back, as he had carried her up and down every stair in the land for nine years, and she held on to his shoulders with both hands and kept her eyes shut.
+Toma carried Kirie down the ladder on his back. She had tried it on her own feet, and the tune had taken her knees away at the second rung. She held on to his shoulders with both hands and kept her eyes shut.
 
 She heard it before she saw anything. The tune. It was louder down here. It filled the round cellar, soft and steady, four notes up and three notes down, and it was not coming from anyone's mouth. It was coming from the stone.
 
-Her wrist burned.
+Her palm burned.
 
-Toma lowered her to the cold floor and propped her against the cellar wall. She had brought neither brush nor paper. Nothing but her own eyes and her own memory, and the ache in her wrist where the old ring of scar had turned an angry red.
+Toma lowered her to the cold floor and propped her against the cellar wall. She had brought neither brush nor paper. Nothing but her own eyes and her own memory, and the ache in her hand where the old ring of scar had turned an angry red.
 
 Karin was already there.
 
@@ -58,7 +58,7 @@ Karin swore.
 
 "The roads," Kirie said. "He's got them all inside him. He can't use them, because the far ends are on the outposts and the near ends are cut off here. But if the master stone opens inward, he can come through it. Here. Into the Hall. Into the land."
 
-She swallowed. "With all twenty-six roads behind him, and anything he wants to bring down them."
+She swallowed. "With all twenty-three roads behind him, and anything he wants to bring down them."
 
 Toma had gone white. Ren, behind him at the foot of the ladder, had his hand on his knife.
 
@@ -100,9 +100,9 @@ But an order could be answered.
 
 Toma picked her up without a word and carried her across the cellar, around the edge of the master stone, and set her down on the floor beside Mio's left side, close enough to touch.
 
-The tune was very loud here. It was in Kirie's teeth and her wrist and the back of her skull. Four notes up. Three down. Her own brand burned as if someone had laid a coal on it. She could feel the pull of it, the smooth patient pressure, telling her to lift her hand. To reach for the stone. To help.
+The tune was very loud here. It was in Kirie's teeth and her palm and the back of her skull. Four notes up. Three down. Her own brand burned as if someone had laid a coal on it. She could feel the pull of it, the smooth patient pressure, telling her to lift her hand. To reach for the stone. To help.
 
-She put her right hand over her left wrist and held it hard.
+She shut the burned hand and held it hard in the good one.
 
 Then she leaned over and put her lips close to Mio's ear, and spoke.
 
@@ -160,19 +160,15 @@ Shikamaru came down the ladder a little after three, in his sleeping clothes wit
 
 He stayed by the ladder a long while and took it in: Karin on her knees with the brush, the bloody stone, Mio in her blanket against the wall, Kirie beside her. Ren told him in a low voice. Shikamaru listened without interrupting.
 
-"How many converts are in the land?" Ren asked when he had finished.
+"How many people in the land have a brand?" Ren asked when he had finished.
 
-"Eleven hundred and forty," Shikamaru said. The number came without a pause. "Eighty-three in the gate corps and the sensor rooms and the war office. Places where a hand could reach something."
-
-"Every one of them with a brand."
-
-"Every one of them."
+"Four thousand two hundred and twelve," Shikamaru said. The number came without a pause. "Eighty-three in the gate corps and the sensor rooms and the war office. Places where a hand could reach something."
 
 Shikamaru crouched in front of Mio. She flinched from him and then held still.
 
 "You're safe from us," he said. "You hear me? Nobody. You didn't do this. Something used your hand." He glanced at Kirie. "Can it use it again?"
 
-"I wrote over the lines," Kirie said. "I don't know how long that holds. A day. A year." She held up her own wrist. "And it's writing to all of us, Shikamaru. I can hear it. I've been hearing it for two weeks."
+"I wrote over the lines," Kirie said. "I don't know how long that holds. A day. A year." She held up her own hand. "And it's writing to all of us, Shikamaru. I can hear it. I've been hearing it for two weeks."
 
 Shikamaru was silent. He rubbed his face with both hands.
 
@@ -180,7 +176,7 @@ Shikamaru was silent. He rubbed his face with both hands.
 
 Karin did not look up from the stone. "I can try."
 
-"Try on Kirie first," Shikamaru said. "Then Mio. Then the eighty-three." He rose, joints popping. "And nobody tells the other converts why until we know it works."
+"Try on Kirie first," Shikamaru said. "Then Mio. Then the eighty-three." He rose, joints popping. "And nobody tells the others why until we know it works."
 
 ---
 
@@ -196,7 +192,7 @@ She studied the gray lines on the skin, one more time. The tall narrow letters. 
 
 The way the stroke of each hook curled back on itself at the end, just slightly, in a small neat loop.
 
-She knew that loop. She had seen it before, a long time ago, written in black ink on the inside of her own wrist, the night the Count's people put the brand there, when she was six years old and they held her down on the table and a soft calm voice sang while they did it.
+She knew that loop. She had seen it before, a long time ago, written in black ink in the hollow of her own hand, the night the Count's people put the brand there, when she was six years old and they held her down on the table and a soft calm voice sang while they did it.
 
 Four notes up. Three down.
 

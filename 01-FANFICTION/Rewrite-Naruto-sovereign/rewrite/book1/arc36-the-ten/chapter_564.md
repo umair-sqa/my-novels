@@ -46,7 +46,7 @@ There were the broken black husks of Shells by the thousand, frozen where they f
 
 The gate was dark.
 
-The black stone ring stood bent in on itself where the gray thing had come through it three days ago. Its top sagged toward the center. Inside it, where the violet had hung and hummed for three weeks, there was nothing. Bare gray rock. A dead stone hoop standing in the crater floor, cracked through in two places.
+The black stone ring stood bent in on itself where the gray thing had come through it two days ago. Its top sagged toward the center. Inside it, where the violet had hung and hummed for three weeks, there was nothing. Bare gray rock. A dead stone hoop standing in the crater floor, cracked through in two places.
 
 Whatever the white point had been, it had reached down through the black and put the gate out.
 
@@ -154,7 +154,7 @@ He climbed faster.
 
 The green skin of the gallery mouth came up over him in the last fifty steps, a square of light in the black rock, faint and steady. The four Enjin who had held it had gone with the column.
 
-Ume had left two others in their place, two old women from the post who had refused to go, and they knelt now on either side of the opening with their hands pressed to the stone, holding the air for nobody.
+Kozue had left two others in their place, two old women from the post who had refused to go, and they knelt now on either side of the opening with their hands pressed to the stone, holding the air for nobody.
 
 They saw him coming up the stair. One of them made a sound.
 

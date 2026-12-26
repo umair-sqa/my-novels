@@ -10,22 +10,22 @@
 
 The expanded 29-chapter sequence is now installed in the active `07-CHAPTERS` directory.
 
-- Chapter 1 is author-approved and unchanged.
-- The former Chapter 2 v0.3 approval is recorded in project history, but its exact prose was lost and could not be recovered. At the author's direction, the stale v0.2 branch copy was rewritten as a v0.4 reconstruction candidate. The candidate is not approved and is not represented as the missing v0.3.
-- Chapters 3–4 are author-approved and unchanged.
-- Chapters 5–29 are active author-review drafts and remain unapproved. The expanded-sequence baseline is v0.5; Chapter 17 was subsequently revised to v0.6 after the transition review.
+- **All Chapters 1–29 are UNAPPROVED.** On 2026-12-25, the author revoked every prior chapter approval, including the earlier approvals for Chapters 1, 2 v0.3, 3, and 4. No chapter may be treated as approved until a specific version is reviewed and explicitly re-approved.
+- The former Chapter 2 v0.3 approval remains part of the historical record, but that approval is revoked. Its exact prose was lost and could not be recovered. The active v0.4 reconstruction candidate is unapproved and is not represented as the missing v0.3.
+- Chapters 3–4 were previously author-approved; those approvals are revoked. Their manuscript text is unchanged.
+- Chapters 5–29 remain unapproved, as before. The expanded-sequence baseline is v0.5; Chapter 17 was subsequently revised to v0.6 after the transition review.
 - The original v0.4 drafts of Chapters 5–20 were copied intact to `10-ARCHIVE/CH05-20-V0.4/` before their old active paths were cleared. They remain available for comparison and source reuse.
 - The nine inserted chapter drafts are also retained in `11-REVISION/EXPANDED-CHAPTER-DRAFTS/` as staging history. The active copies are in `07-CHAPTERS/`.
-- PR #15 remains open, draft, and unmerged.
+- PR #15 was merged on 2026-12-09. This approval-status reset is a separate follow-up change on `main`.
 
 ## Active 29-chapter sequence
 
 | Ch. | Title | Relative time | Active manuscript | Source / revision note | Approval |
 |---:|---|---|---|---|---|
-| 1 | The Stray Spark | Day 0 | `CHAPTER-0001-the-stray-spark.md` | Approved opening; unchanged | Approved |
-| 2 | Subterranean Descent | Day 0 | `CHAPTER-0002-subterranean-descent.md` | Reconstructed as v0.4 from recoverable v0.2 source and accepted author dialogue; new candidate, not a reproduction of v0.3 | Author review required |
-| 3 | Fire and Lightning | Day 0–1 | `CHAPTER-0003-fire-and-lightning.md` | Approved pursuit and containment | Approved |
-| 4 | The Truth of the Night | Night 1 | `CHAPTER-0004-the-truth-of-the-night.md` | Approved massacre account and Ren's decision to stay | Approved |
+| 1 | The Stray Spark | Day 0 | `CHAPTER-0001-the-stray-spark.md` | Approved opening; unchanged | Unapproved (prior approval revoked 2026-12-25) |
+| 2 | Subterranean Descent | Day 0 | `CHAPTER-0002-subterranean-descent.md` | Reconstructed as v0.4 from recoverable v0.2 source and accepted author dialogue; new candidate, not a reproduction of v0.3 | Unapproved (prior v0.3 approval revoked; active v0.4 candidate) |
+| 3 | Fire and Lightning | Day 0–1 | `CHAPTER-0003-fire-and-lightning.md` | Approved pursuit and containment | Unapproved (prior approval revoked 2026-12-25) |
+| 4 | The Truth of the Night | Night 1 | `CHAPTER-0004-the-truth-of-the-night.md` | Approved massacre account and Ren's decision to stay | Unapproved (prior approval revoked 2026-12-25) |
 | 5 | The Tremor in the Pillars | Days 2–3 | `CHAPTER-0005-the-tremor-in-the-pillars.md` | Prior v0.4 draft carried forward; now marked expanded-sequence v0.5 | Unapproved |
 | 6 | A Village That Wakes | Days 3–7 | `CHAPTER-0006-a-village-that-wakes.md` | New prose: market, village routines, Naruto's duties, Shikamaru, Iruka | Unapproved |
 | 7 | The Ashes Beneath the Archive | Week 2 | `CHAPTER-0007-the-ashes-beneath-the-archive.md` | Prior v0.4 Chapter 6 remapped; week-two anchor added | Unapproved |
@@ -54,13 +54,13 @@ The expanded 29-chapter sequence is now installed in the active `07-CHAPTERS` di
 
 ## Revision priorities
 
-1. Protect approved Chapters 1, 3, and 4. Review the Chapter 2 v0.4 reconstruction candidate before treating it as active approved prose.
+1. Treat every chapter, including Chapters 1–4, as unapproved. Re-review the active manuscript versions and obtain explicit author approval chapter by chapter.
 2. Conduct a full transition and relationship review across the active 29 chapters, especially Chapters 5–12 and 19–24.
 3. Continue widening Konoha through recurring responsibilities, public routines, friendships, residents, and village recovery rather than cameos.
 4. Keep the treatment arc chronologically distinct: investigation, consent, procedure, first month, later rehabilitation, and longer-term function.
 5. Preserve the near-two-year Hikari discovery point and do not rush the later revival/cosmic arcs into this opening.
 6. Re-run character/plot, knowledge/relationship, chronology, pacing, world/power, and storytelling-quality audits after each revision batch.
-7. Keep PR #15 open, draft, and unmerged until explicit author approval.
+7. PR #15 was merged on 2026-12-09. All approval decisions are reset; do not treat any chapter as approved until its exact current version receives explicit author approval.
 
 ## Review artifacts
 
@@ -78,7 +78,7 @@ The expanded 29-chapter sequence is now installed in the active `07-CHAPTERS` di
 - Chapter 1 remained unchanged (blob SHA `f0e2ffc82f50e66b4e9d73b885227315b9eb2e0e`).
 - Chapters 3–4 remained unchanged.
 - The old v0.4 Chapters 5–20 were copied to `10-ARCHIVE/CH05-20-V0.4/` before their old active paths were deleted.
-- This is not yet a final full-manuscript developmental or line edit. Chapters 5–29 remain unapproved, and downstream continuity still requires another complete sequential read.
+- This is not yet a final full-manuscript developmental or line edit. All Chapters 1–29 are unapproved following the author's 2026-12-25 revocation. The manuscript still requires a complete sequential read and fresh chapter-level approval.
 
 ## Known limitations
 

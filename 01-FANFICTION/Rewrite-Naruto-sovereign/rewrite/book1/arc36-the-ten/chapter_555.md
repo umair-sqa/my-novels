@@ -30,7 +30,7 @@ Naruto scratched his neck.
 
 He had felt it since dawn. A slow pull at the bottom of everything, like the tide going out. Since the war began he had been carrying the chakra of the alliance in him, a little of it, from every soldier he had ever kindled.
 
-Seventy million people, give or take, all of them with a thread back to him somewhere, thin as spider silk. He had stopped noticing it years ago, the same as he had stopped noticing his own heartbeat.
+A hundred million people, give or take, all of them with a thread back to him somewhere, thin as spider silk. He had stopped noticing it years ago, the same as he had stopped noticing his own heartbeat.
 
 This morning he noticed it. Every thread was pulling, very faintly, downward.
 
@@ -110,7 +110,7 @@ The medic stared after them with her mouth open. Then she grabbed her bag and ra
 
 *I know.*
 
-*It's drinking from the middle of the moon, and you're standing on the middle of the moon, and seventy million people are tied to you.* A low rumble went through the fox, deep in Naruto's chest. *Don't let it get a grip on you, kid. It'll drink them all through you.*
+*It's drinking from the middle of the moon, and you're standing on the middle of the moon, and a hundred million people are tied to you.* A low rumble went through the fox, deep in Naruto's chest. *Don't let it get a grip on you, kid. It'll drink them all through you.*
 
 *Then I'd better not let it,* Naruto thought.
 

@@ -428,7 +428,13 @@ His fingers moved against the blanket, one after another.
 
 "No. Until I woke up."
 
-He held the cup in both hands. The metal rattled faintly against his teeth.
+Naruto's eyes had gone to Sasuke. Neither of them spoke for a moment.
+
+"Darui wrote that down once," Sasuke said. "Year three. The mine. *One, two, three, and round again.*"
+
+"And Kurotsuchi's lid," said Naruto. "*Mother counts.* We all thought that was some clerk."
+
+Hiro held the cup in both hands. The metal rattled faintly against his teeth.
 
 ---
 

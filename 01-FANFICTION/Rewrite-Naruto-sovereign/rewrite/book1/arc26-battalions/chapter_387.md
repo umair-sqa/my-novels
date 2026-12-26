@@ -106,7 +106,7 @@ Neji didn't answer straight away. Hinata knew what he was doing. He was reading 
 
 "Something was sitting here in April," he said at last. "Something short of a body. Close enough to a body to leave a print."
 
-He let his breath out. " It came down the line and sat on this bench and looked at this city. Then it walked out to the square and stood on Lord Fourth's mark, and Lord Fourth felt it." He paused. "And then it came back here and sat down again. For a long time."
+He let his breath out. "It came down the line and sat on this bench and looked at this city. Then it walked out to the square and stood on Lord Fourth's mark, and Lord Fourth felt it." He paused. "And then it came back here and sat down again. For a long time."
 
 "And now?"
 

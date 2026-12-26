@@ -38,7 +38,7 @@ Nothing tied this one to anybody. He'd sold himself, the ordinary way, for coin.
 
 "You said four years," Sasuke said.
 
-"Since the old man with the blade died and I took it off him." The swordsman glanced down at his black fingertips. "Best thing I ever stole. Worst trade I ever made."
+"Since the old man with the blade died and I took it off him." The swordsman glanced down at his black fingertips. "The needle I threw at you was only borrowed. This one's mine. Best thing I ever stole. Worst trade I ever made."
 
 Sasuke got up to go.
 

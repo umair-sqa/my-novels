@@ -162,7 +162,7 @@ Naruto saw it.
 
 Madara lifted the staff to finish them. And then his face just broke.
 
-Naruto, flat on his back with the staff's long shadow across his chest, forgot to breathe.
+Naruto, with Sasuke's weight dragging at his shoulder and the staff's long shadow across them both, forgot to breathe.
 
 There were no tears. It was smaller than that. A crack, the kind you get in a cup. Something went across his face from the corner of one eye to the corner of his mouth, and for a second Naruto saw somebody much younger standing there. Somebody who had lost a thing he couldn't get back.
 

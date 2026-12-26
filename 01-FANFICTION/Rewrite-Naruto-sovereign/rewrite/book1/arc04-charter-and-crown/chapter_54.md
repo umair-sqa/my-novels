@@ -6,7 +6,7 @@ Sai refused to pull up a stool until Sasuke sat down first.
 
 They had the inn's back room to themselves past midnight, one tallow lamp flickering between them and the trestle scraped clear of supper bowls. Cold October air slipped through the floorboards, smelling of damp wool, lamp smoke, and dried radish.
 
-Sai had eaten two bowls of Karin's broth standing beside the stove while she glared straight at his throat. When he set the second bowl down and reached for the door, she waved the wooden ladle at him once; he shook his head at a third and walked into the back room. At least his fingers had stopped shaking against the clay.
+Sai had eaten two bowls of Karin's broth standing beside the stove while she glared at his throat. When he set the second bowl down and reached for the door, she waved the wooden ladle at him once; he shook his head at a third and walked into the back room. At least his fingers had stopped shaking against the clay.
 
 Three things sat on the scrubbed pine planks between them.
 
@@ -36,7 +36,7 @@ Sasuke leaned across the lamp and traced the dark line with his thumb. South and
 
 "Past Rain. Straight toward the coast." Sai turned the final map over, ink smudged across his wrist. "Lost him at the landing. A man wearing a gray coat stepped off the planks to meet him. Both boarded before I reached the pilings."
 
-Sasuke read all three stacks from top to bottom, one corner after another. Then he laid both forearms flat on the cold trestle and stared straight into the yellow lamp wick.
+Sasuke read all three stacks from top to bottom, one corner after another. Then he laid both forearms on the cold trestle and stared into the yellow lamp wick.
 
 Sai waited across from him without shifting his boots. Outside in the frosted yard, a goat bleated once against the gate planks.
 
@@ -46,7 +46,7 @@ Sai waited across from him without shifting his boots. Outside in the frosted ya
 
 "No."
 
-Sai gave one short nod, rose without dragging the stool, and stepped through the doorway into the dark hall. Sasuke kept both palms flat beside the red fan until tallow pooled down the brass dish.
+Sai gave one short nod, rose without dragging the stool, and stepped through the doorway into the dark hall. Sasuke kept both palms beside the red fan until tallow pooled down the brass dish.
 
 ---
 
@@ -62,7 +62,7 @@ Sasuke stood on dry straw before the bench and laid out what sat on the trestle.
 
 His eyes went from Mori's dark brows to Ukai's bent hands. "I'm going after them. You hear it first because you're the part of Kōgetsu that stays put."
 
-Ukai laid both rough palms flat across the bench wood.
+Ukai laid both rough palms across the bench wood.
 
 Mori folded his hands deep inside his gray sleeves. Sasuke watched a small muscle work along Mori's jaw, the same twitch Mori showed right before he quoted law.
 
@@ -82,15 +82,15 @@ He turned on his heel and strode out through the open stable door before either 
 
 At dusk, seven council seats filled the bench house, with the wide plank door hooked back so the crowded yard outside could hear every line. Woodsmoke drifted past the lintel, mixing cold October dirt with dry pine ash.
 
-Sasuke stood in front of the table and laid down three terms straight off the tongue. No long speech, no bargaining.
+Sasuke stood in front of the table and laid down three terms off the tongue. No long speech, no bargaining.
 
 First, pick the regency from the officers the council already held, so nobody dragged a campaign through winter snow. Second, bar judges from the regency chairs, so the court stayed free to tell them no. Third, leave Kenzō alone as heir; nobody on the regency touched the vote six hundred people cast on Founding Day.
 
-Tane shifted once on her bench and put it straight to a vote. Every hand lifted before the second lamp caught bright.
+Tane shifted once on her bench and put it to a vote. Every hand lifted before the second lamp caught bright.
 
 They brought three chairs up to the edge. Tane took the first one plain and brisk, tucked her wool shawl straight, and asked for the next item on the sheet.
 
-Asa, the Rain speaker, stepped up second with her Purple cord tucked deep inside her cuff. Red climbed up her neck to the tops of her ears while she said yes barely loud enough for the front row.
+Namie, the Rain speaker, stepped up second with her Purple cord tucked deep inside her cuff. Red climbed up her neck to the tops of her ears while she said yes barely loud enough for the front row.
 
 Karin stood up behind the third chair and shook her head hard.
 
@@ -100,7 +100,7 @@ She shoved her glasses high up her nose with one stiff finger. "No."
 
 Tane turned halfway on her stool and waited without blinking.
 
-Across the doorway, Sasuke watched Karin clamp both arms tight over her ribs, glare once at the dark ceiling beams, then blow a long gust through her nostrils. She dropped onto the third chair, slammed her knees together, and kept her mouth shut tight for the rest of the meeting.
+Across the doorway, Sasuke watched Karin clamp both arms over her ribs, glare once at the dark ceiling beams, then blow a long gust through her nostrils. She dropped onto the third chair, slammed her knees together, and kept her mouth shut tight for the rest of the meeting.
 
 Down at the far end sat Shinjirō, asked to advise with no vote and no wish for one. His weathered hands rested loose across his thighs. When Tane asked down the planks if he took the stool, Shinjirō glanced sideways toward the wide doorway.
 
@@ -140,7 +140,7 @@ Sasuke gave no answer. Both men stood silent beneath the flapping roll, watching
 
 Much later, with the moon sunk past the western ridge, Sai stepped up to the second well where Sasuke had gone to clear his head. The cold water below smelled sharp of wet slate and iron rust.
 
-Sai perched on the stone rim, sketchbook balanced flat over both knees, and kept quiet until frost dusted the edges of their cuffs. At last he turned to a sheet near the back cover, spun the book round, and held it out over the black drop.
+Sai perched on the stone rim, sketchbook balanced over both knees, and kept quiet until frost dusted the edges of their cuffs. At last he turned to a sheet near the back cover, spun the book round, and held it out over the black drop.
 
 The page lay blank.
 
@@ -164,7 +164,7 @@ He knelt beside the wooden step, testing the brass buckle on his canvas roll.
 
 The stable door creaked open behind his elbow. Bare soles hit cold boards, followed quickly by wool shuffling over straw.
 
-Natsu stepped out under the narrow overhang with a gray wool blanket dragged crooked over his shoulders and thick socks stained black with stove ash. Both fists stayed clamped tight around the drawstring of his cloth pouch.
+Natsu stepped out under the narrow overhang with a gray wool blanket dragged crooked over his shoulders and thick socks stained black with stove ash. Both fists stayed clamped around the drawstring of his cloth pouch.
 
 "Go back inside," Sasuke said, chin low over the buckle. "You'll freeze in those socks."
 
@@ -200,7 +200,7 @@ The cold bit through the step into Sasuke's palm.
 
 Sasuke turned his head for one beat toward the dark treeline in the west, where the old road ran down toward the Rivers stone. Then he swung back square to Natsu's face.
 
-"Those men sewed my clan's crest onto red cloth so they could leave it on a corpse," Sasuke said, low and hot. "If I sit on this step waiting for them to swing first, they bring fire straight over that roof before the snow melts. Going keeps them off your door."
+"Those men sewed my clan's crest onto red cloth so they could leave it on a corpse," Sasuke said, low and hot. "If I sit on this step waiting for them to swing first, they bring fire over that roof before the snow melts. Going keeps them off your door."
 
 Natsu squinted up through the dark, reading every line around Sasuke's mouth.
 
@@ -214,15 +214,23 @@ Sasuke's hand lifted off the buckle. Two fingers rose halfway toward Natsu's bro
 
 He stopped.
 
-Slowly his fingers folded back into his palm, and he set his fist down flat on his own knee.
+Slowly his fingers folded back into his palm, and he set his fist down on his own knee.
 
 "Honestly? I can't say," Sasuke said. "More than a season. Maybe longer. I can't put a day on it."
 
 Natsu blinked twice. A wet shine gathered along his lower lids, though his mouth clamped shut and not a sound got past his teeth.
 
-"Tane and Karin hold the yard while I'm gone," Sasuke said. "Asa too. Shinjirō sits behind the table, and Akane holds your door."
+"Tane and Karin hold the yard while I'm gone," Sasuke said. "Namie too. Shinjirō sits behind the table, and Akane holds your door."
 
-He unbuttoned his chest pocket and slid out two dented bottle caps onto his flat palm. Red tin beside blue tin.
+Natsu rubbed his nose on the cloak. "And you never come back in between?"
+
+"Once a season. I have to put my hand on that border stone before the season's out, or the terms break." Sasuke thought it through before he said it, because this one he could promise. "The last day of January. I'll be there for a night, wherever else I am."
+
+"The last day," Natsu said.
+
+"The last day."
+
+Sasuke unbuttoned his chest pocket and slid out two dented bottle caps onto his flat palm. Red tin beside blue tin.
 
 Natsu stared down at them, his lower lip trembling once before it went hard. "Still kept both."
 
@@ -234,7 +242,7 @@ Natsu leaned forward and pressed two small warm knuckles against Sasuke's hand, 
 
 "Never," Sasuke said. "Never once, to you."
 
-Natsu pulled his knees up tight under the borrowed cloak. "If that gray-coat guy asks where we live, tell him nowhere."
+Natsu pulled his knees up under the borrowed cloak. "If that gray-coat guy asks where we live, tell him nowhere."
 
 "I'll tell him you live here," Sasuke said. "And if he walks one step north, I'll stop him."
 
@@ -262,7 +270,7 @@ She had taken the last spot of the final row every dawn since the night of the b
 
 Every throat across six hundred people clamped shut. At the fence, both Cloud inspectors straightened off the rail.
 
-"Plain eyes," Akane said, chin lifted hard against the biting wind. "Keep the step locked away. Hide nothing from me. I want to see what's in me now."
+"Plain eyes," Akane said, chin lifted against the biting wind. "Keep the step locked away. Hide nothing from me. I want to see what's in me now."
 
 Sasuke held her stare for two long breaths. Then he bent, lowered the heavy iron rice pot onto the frozen mud, and planted both heels wide.
 
@@ -278,7 +286,7 @@ He caught the second wrist fast. Akane went with the pull, swinging her whole we
 
 For one sharp heartbeat she stood dead inside his guard.
 
-Then the metal was pinched tight in Sasuke's fingers, Akane hit the frost flat on her shoulders, and he stood straight above her. It took less time than a spilled grain of rice needs to reach the mud.
+Then the metal was pinched tight in Sasuke's fingers, Akane hit the frost on her shoulders, and he stood straight above her. It took less time than a spilled grain of rice needs to reach the mud.
 
 Over by the well rim, Naruto shifted one boot forward, eyes wide and mouth cracked open. Back near the stable line, Kenzō's jaw locked tight once.
 
@@ -290,7 +298,7 @@ Across six hundred coats, nobody drew a loud breath.
 
 "I wasn't slow," Sasuke said. "That was the art. Yours."
 
-Down on the frost, chest heaving white clouds upward, Akane stared straight into his black eyes. Then a sharp crack tore loose from her throat, loud and bright, and she laughed straight at the morning sky. Three of the nine spun round in the ranks to catch the sound.
+Down on the frost, chest heaving white clouds upward, Akane stared into his black eyes. Then a sharp crack tore loose from her throat, loud and bright, and she laughed at the morning sky. Three of the nine spun round in the ranks to catch the sound.
 
 Sasuke held his open hand down. Akane clamped onto his wrist, let him haul her upright, and held on two breaths past steady.
 
@@ -298,6 +306,6 @@ Her nails dug through his cuff wool.
 
 "Find them," Akane said, low enough that only Sasuke caught it. "Whoever waits down that river. Find them."
 
-Her grip pulled tighter, her eyes locked flat on his.
+Her grip pulled tighter, her eyes locked on his.
 
 "And come back."

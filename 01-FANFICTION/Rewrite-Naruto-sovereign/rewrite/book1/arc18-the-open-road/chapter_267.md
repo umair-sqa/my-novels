@@ -14,7 +14,9 @@ He sat at the table in the bench-house with a brush and a stack of cheap rice pa
 
 Kakashi bent close to the gap, which he could barely see. He put the brush down.
 
-For thirty years he had never had to learn a thing like this. He had watched it, once, with the eye, and the eye had kept it for him: every stroke, every pause of the hand, every flicker of chakra in the fingers. He could have watched Minato draw this formula a single time, as a boy, and drawn it perfectly ever after.
+He had jumped before, nine years ago, badly, to blades Minato had marked for him. That was walking through another man's door. Nobody had ever asked him to build one.
+
+Everything else he had, he had got by watching. He had watched it, once, with the eye, and the eye had kept it for him: every stroke, every pause of the hand, every flicker of chakra in the fingers. He could have watched Minato draw this formula a single time, as a boy, and drawn it perfectly ever after.
 
 The eye was gone. Both his eyes were his own now, plain and gray, and they saw a brush and a page and a gap the width of a hair, and that was all.
 
@@ -58,7 +60,7 @@ Kakashi threw it the length of the yard. It went into the drill post and stuck t
 
 He failed seven times in the yard before noon. On the eighth try he went.
 
-There was no warning and no movement in it, nothing like running or jumping. He was standing at one end of the yard with his hand out, reaching for the mark in the kunai as Minato had told him, listening for it the way you listen for one voice across a crowded room.
+It was nothing like the borrowed blades. Those had hauled him in by the collar. This one waited for him to find it. He was standing at one end of the yard with his hand out, reaching for the mark in the kunai as Minato had told him, listening for it the way you listen for one voice across a crowded room.
 
 And then he was at the other end of the yard, with his hand on the post, and his knees gave out, and he sat down in the dust.
 
@@ -70,7 +72,7 @@ Minato came across the yard to him, not hurrying, and crouched, and studied his 
 
 "Very."
 
-"It passes. It took me a month before I could do it without being sick." Minato put out his hand and pulled him up. "Lunch. Then the other side."
+"It passes. It's worse with your own. It took me a month before I could do it without being sick." Minato put out his hand and pulled him up. "Lunch. Then the other side."
 
 ---
 
@@ -84,7 +86,7 @@ Kakashi saw him take it in. The huge orange sun and the green sky at its edges. 
 
 The bull was lying across the door. It lifted its head and turned one heavy-lidded eye on Minato, and chewed.
 
-Minato stood still for a long moment. Then, without a word, he bowed to it. He did it properly, the full slow bow from the waist that the Hokage gave to the Daimyō at the New Year, and held it for a breath, and straightened.
+Minato stood still. Then, without a word, he bowed to it. He did it properly, the full slow bow from the waist that the Hokage gave to the Daimyō at the New Year, and held it for a breath, and straightened.
 
 The bull blinked at him. Then it laid its chin back down in the grass.
 
@@ -122,7 +124,7 @@ He was gone before Kakashi could answer. There was a soft clap of air, and the H
 
 He came back the same way, in a clap of air, with leaves in his hair.
 
-"The fortieth," he said. "The last one." "It's past the bend. You can't see it from here. Find it."
+"The fortieth," he said. "The last one. It's past the bend. You can't see it from here. Find it."
 
 Kakashi shut his eyes. He listened.
 
@@ -154,7 +156,7 @@ Kakashi raised his head.
 
 "That isn't kindness. I never was kind about jutsu, you remember." Minato smiled a little. "You've spent your whole life copying other people's work, Kakashi. You were very good at it. This one you have to make your own. That's all. It's slower. And when you've done it, it's yours, and nobody can take it out of your head."
 
-Kakashi was quiet for a long time.
+Kakashi rubbed the dirt off his knee.
 
 "Again," he said finally, and got up.
 

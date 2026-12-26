@@ -6,9 +6,9 @@
 
 The stick slid on the stone and Madara caught it before it fell.
 
-He had sat up through most of the night in the moon base's gallery, at the long table beneath its window, with three maps and two empty cups and a column of figures he had checked twice. Beyond the ice of the window the world hung blue and white and enormous, turning slowly, and somewhere on its night side a long line of lights was coming on behind it.
+He had sat up through most of the night in the moon base's gallery, at the long table beneath its window, with three maps and two empty cups and a column of figures he had checked twice. Beyond the ice of the window the world hung blue and white and enormous, turning slowly, and somewhere behind his back a long line of lights was coming on.
 
-The first map showed the near side of the moon. The second showed the far side, which no one from the land had seen with their own eyes but him and Sasuke and a handful of crews. The third showed the shield ring and its forty stones.
+The first map showed the near side of the moon. The second showed the far side, which hardly anyone from the land had seen but a few crews and the people sentenced to the old moon post. The third showed the shield ring and its forty stones.
 
 He had spent a lifetime arranging men on ground. This was the first time in all of it that the enemy would come down out of the sky.
 
@@ -108,7 +108,7 @@ Madara regarded the two of them a while.
 
 Shinjirō had come to the land years ago with a sword and a list of grievances against a clan that had been dead for a decade. Suzu had come with a question about a mark on an old record and a father's name she was not sure she wanted. Neither of them had wanted anything from him at first but answers. Neither of them had left.
 
-Children of his clan, born and grown on a country his clan had never once been allowed to have.
+Children of his clan, with a country to go home to, which was a thing his clan had never once been allowed to have.
 
 "Your places," he said.
 
@@ -178,7 +178,7 @@ Sasuke made a short sound in his throat. Then he reached inside his coat and too
 
 He laid it on the table beside the maps.
 
-"Kakashi sent this," he said. "He said to tell you something, from Gai. That it was a good throw."
+"Kakashi sent this," he said. "He said to tell you something, from Gai. That it was a good throw." He paused. "I was meant to say it in October. You were on the floor."
 
 ---
 
@@ -234,9 +234,11 @@ The young man moved his feet. The stone moved.
 
 Madara nodded once and went back to watching.
 
-When the world turned its night side to the moon, the line of lights came up behind it, faint, long, nine bright ones at its head. Madara sat in the dark gallery with the stick across his knees and watched it until his eyes ached.
+When the crews had gone in, the line of lights stood over the horizon, faint, long, nine bright ones at its head. Madara sat in the dark gallery with the stick across his knees and watched it until his eyes ached.
 
-Shinjirō found him there near midnight and stood at his shoulder without speaking.
+Then he went back through the ring frame to the near side, slowly, because from the far side there was nothing to see but enemies.
+
+Shinjirō found him near midnight at the long table, facing the big window, and stood at his shoulder without speaking.
 
 "The land, from up here," Madara said after a while, without looking round. Far down on the night side of the world a scatter of small warm lights marked Kōgetsu and its villages, a handful of sparks on a dark field. "Hashirama would have liked it."
 

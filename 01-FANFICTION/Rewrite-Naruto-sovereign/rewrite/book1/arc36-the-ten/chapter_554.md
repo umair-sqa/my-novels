@@ -76,11 +76,11 @@ Kaito heard the fight behind him without turning.
 
 Akane's sword. The high ringing scrape of steel on black glass, and her voice calling short orders, and Shun's voice counting under it. *Twenty-six. Twenty-five.* Ren calling the Grafted as they moved: *Left side, the fire one's breathing.* Yuzu's hiss and the crack of her spurs.
 
-Isao's spear. Fusa, silent. Sachi somewhere at the back, holding the green skin of air round all of them with her teeth gritted, and the skin stretched thin as paper down the aisle between the frames to where he stood.
+Kunio's spear. Fusa, silent. Sachi somewhere at the back, holding the green skin of air round all of them with her teeth gritted, and the skin stretched thin as paper down the aisle between the frames to where he stood.
 
 He kept his eyes on the Smith.
 
-The Smith came to him across the last ten paces slowly, almost shyly, with its long stained hands held out in front of it. It stopped within reach of him. It reached up and laid one hand on the white plate over his heart, very gently. Masu laid her palm on a piece of steel so, to feel if it was true.
+The Smith came to him across the last ten paces slowly, almost shyly, with its long stained hands held out in front of it. It stopped within reach of him. It reached up and laid one hand on the white plate over his heart, very gently. Masu did the same with a piece of steel, to feel if it was true.
 
 Its palm was warm. Kaito felt the long fingers spread on the bone.
 
@@ -104,7 +104,7 @@ For years he had believed that was the choice. Keep it in. Keep her down.
 
 Daichi had said something to him from the frame, five minutes ago, with his arm opened and his face gray. Five words. Nobody else had heard.
 
-*It's ours. She's dead. Ours.*
+*It's ours. She's gone. Ours.*
 
 ---
 
@@ -116,7 +116,7 @@ Kaito let it.
 
 He let it come right up to the surface, all of it, the whole thousand-year wanting, until it was under the Smith's palm and under the needle. And there, at the very last, he closed his hand on it.
 
-He had closed his hand so on every spur since he was nine. He had held Daichi's elbow so in the yard, counting to thirty. He held it. He did not push it down. He did not let it go. He held it, and it was his, and it was cold and enormous and very old, and it was his anyway.
+He had closed his hand that way on every spur since he was nine. He had held Daichi's elbow that way in the yard, counting to thirty. He held it. He did not push it down. He did not let it go. He held it, and it was his, and it was cold and enormous and very old, and it was his anyway.
 
 The bone over his heart moved.
 
@@ -130,7 +130,7 @@ It tried to pull its hand back. The bone held it. It tried to stab with the need
 
 "Give it," the Smith said. "That's mine, you're mine, she's mine..."
 
-"She's dead," said Kaito. "This is mine."
+"She's gone," said Kaito. "This is mine."
 
 ---
 
@@ -144,7 +144,7 @@ She had the steel sleeve in her hands, and she had it on him, there in the middl
 
 Daichi screamed, once, and drove the steel arm into the Smith's side.
 
-The arm went in. And out of the elbow, where the seal glowed, out of the last of Daichi's own bone, a spur came. The spur he had counted to thirty in the frost to hold. It came out through the slot Masu had left in the steel for it years ago, long and white and thin, black at the very tip.
+The arm went in. And out of the elbow, where the seal glowed, out of the last of Daichi's own bone, a spur came. The spur he had counted to thirty in the frost to hold. It came out through the slot Masu had left in the steel for it, long and white and thin, black at the very tip.
 
 It went into the Smith beside Kaito's.
 

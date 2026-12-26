@@ -176,7 +176,7 @@ The rain had cleared by noon, leaving the snow on the field gray and wet and the
 
 Tane walked out onto the field alone, with five people behind her.
 
-That was how she'd asked it. Akane on her left with the fork at her belt, a little back. Kenzō, Hayato and Asa in a line behind, Purple cords plain on their wrists and nothing in their hands. They kept ten paces off all across the snow, so that anybody watching from either line would see one Grass woman in a brown apron coming to talk, and her people waiting.
+That was how she'd asked it. Akane on her left with the fork at her belt, a little back. Kenzō, Hayato and Namie in a line behind, Purple cords plain on their wrists and nothing in their hands. They kept ten paces off all across the snow, so that anybody watching from either line would see one Grass woman in a brown apron coming to talk, and her people waiting.
 
 The red banners hung limp. Nobody had taken them down.
 
@@ -206,7 +206,7 @@ Then his eyes went past her, over her shoulder, to the three standing in the sno
 
 Kenzō walked up to stand beside Tane.
 
-"Cloud's still there." Kurogane didn't raise his voice. He didn't need to. "Sixty of them, close enough to spit in our water. And something out on that river that the envoy can't find. You three could put the barrier over us in ten breaths. Over all of us. Then nobody throws anything at anybody, and we wait for him behind it, and we all go home whole."
+"Cloud's still there." Kurogane didn't raise his voice. He didn't need to. "Sixty of them, close enough to spit in our water. And something out on that river that the envoy can't find. With me you're four. We could put the barrier over us in ten breaths. Over all of us. Then nobody throws anything at anybody, and we wait for him behind it, and we all go home whole."
 
 Kenzō's expression stayed where it was.
 
@@ -224,11 +224,11 @@ Hayato had been Kenzō's first Yellow, a ronin who'd walked onto the land with a
 
 "I'd stand with him on most things," he said. "This one I'd stand with him twice."
 
-Kurogane's gaze went to Asa last.
+Kurogane's gaze went to Namie last.
 
 She was the newest of them, the Rain speaker, nine days a Purple before Founding Day. She still wore her cord tucked half under her cuff, as if somebody might ask for it back.
 
-"We are three," Asa said. "We could raise it. We won't."
+"You'd make us four," Namie said. "We could raise it. We won't."
 
 A long breath went out of Kurogane. For a moment his shoulders dropped, and Tane saw how long he'd been holding himself up straight in the cold.
 

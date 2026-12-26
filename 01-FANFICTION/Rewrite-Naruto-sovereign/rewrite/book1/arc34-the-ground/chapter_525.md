@@ -1,6 +1,6 @@
 # Chapter 525: Sleepwalkers
 
-*11 March, year nineteen. Midnight to the small hours, the settlement in the valley.*
+*The night of 11 March, year nineteen, from a little before midnight, the settlement in the valley.*
 
 Kenzō's brand began to itch a little before midnight.
 
@@ -10,9 +10,9 @@ He had been back on the land for four days. The bridge at Hatsuse was still held
 
 The itch started on the inside of his right forearm, where the old scar was.
 
-He put the list down and turned his arm over in the lamplight. The brand was a ring with a line through it, the same closed eye that the Count's people had burned into eleven thousand wrists in Frost a lifetime ago.
+He put the list down and turned his arm over in the lamplight. The brand was an empty ring, the same one that the Count's people had burned into eleven thousand palms and wrists in the north, a lifetime ago.
 
-His was different from all the others. His had been laid crooked, by a hand that meant it to fail, and the line through the ring pointed up toward his elbow. For nineteen years it had been dead skin, pale and smooth.
+His was different from all the others. His had been laid crooked, by a hand that meant it to fail, and a line ran out of the ring and pointed up toward his elbow. For nineteen years it had been dead skin, pale and smooth.
 
 Now it was warm. As he watched, a thin bead of blood came up out of the line and sat there, red, on his skin.
 
@@ -90,7 +90,7 @@ Yoshirō went.
 
 Kenzō turned and ran north alongside the walking crowd, up the valley road toward the Gate Hall, and as he ran he looked at their faces. He knew most of them. That was the worst part. The cooper. The two sisters who ran the dye works.
 
-Old Matsuzō who swept the bench-house steps. A girl of about twenty who sang in the evenings by the well. Every one of them from Frost, or from the Count's houses, or from the Count's ships, years and years ago, every one of them with a closed eye on the wrist.
+Old Matsuzō who swept the bench-house steps. A girl of about twenty who sang in the evenings by the well. Every one of them from Frost, or from the Count's houses, or from the Count's ships, years and years ago, every one of them with an empty ring in the skin.
 
 Near the dye works, a small boy in a nightshirt was running beside the crowd, crying.
 
@@ -122,7 +122,7 @@ Akane met him at the bottom of the Gate Hall steps. She had burst through the ha
 
 "The arches," Kenzō said. "The master stone. The summoned in the cellar." He breathed. "Everything."
 
-Akane's jaw set. She turned and called over her shoulder, sharp, into the hall, and figures came out behind her: four, five, then all of the nine, the Second Sun, the land's Uchiha, red eyes turning in the dark. Akane spread her arms wide.
+Akane's jaw set. She turned and called over her shoulder, sharp, into the hall, and figures came out behind her: four, five, then most of the nine, the Second Sun, the land's Uchiha, red eyes turning in the dark. Akane spread her arms wide.
 
 Behind her, a great shape of red light rose up out of her back. Ribs. Giant ribs, each as thick as a man, curving up and over, and two vast bony arms, and the ribs came down on either side of the Gate Hall steps and grounded themselves in the earth like the posts of a fence.
 
@@ -142,7 +142,7 @@ Hotaru came out of the Gate Hall last.
 
 She came slowly, one hand on the doorframe, and stood at the top of the steps behind Akane's red ribs with her face turned up toward the dark sky.
 
-Her eyes were the ruined ones from the lab under the aqueduct, pale and scarred, and she did not see much with them, but she saw farther than anyone on the land. Kenzō had once watched her follow a fight behind the moon from a chair in the bench-house.
+Her eyes were pale and scarred. The lab had ruined them, and Sakura had healed them, and in December the Lantern had looked back at her and burned them out again. She did not see much with them, but she saw farther than anyone on the land. Kenzō had once watched her follow a fight behind the moon from a chair in the bench-house.
 
 She stood and listened. Her lips moved.
 
@@ -170,10 +170,10 @@ West. Down the valley. Toward the old fields past the children's houses, where t
 
 "He's been carrying people for nine days. He's asleep on his feet."
 
-"Wake him anyway." Kenzō did not lower his arm. The brand pulsed toward the west, steady and strong. "And wake Kirie. And tell the Council."
+"Wake him anyway. Naruto can't come. If he takes his back off that hole for an hour, we get another million." Kenzō did not lower his arm. The brand pulsed toward the west, steady and strong. "And wake Kirie. And tell the Council."
 
 "Tell them what?"
 
-Kenzō listened to the tune in the earth, soft and sweet, calling eleven thousand closed eyes home.
+Kenzō listened to the tune in the earth, soft and sweet, calling every empty ring home.
 
 "Tell them the Choir has landed," he said.

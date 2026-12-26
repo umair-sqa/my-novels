@@ -1,6 +1,6 @@
 # Chapter 289: The Wall
 
-*28 June, year thirteen, from one in the morning until the hour before dawn. Greenreach: the gate ring at the edge of the clearing, the bench-house full of people, and the line of forty moon stones where the plain begins.*
+*28 June, year thirteen, from three in the morning until the hour before dawn. Greenreach: the gate ring at the edge of the clearing, the bench-house full of people, and the line of forty moon stones where the plain begins.*
 
 The ring spat Naruto out into warm air that smelled of crushed grass and wet fur, and the first thing he heard was nothing at all.
 
@@ -114,7 +114,7 @@ It was slower than it should have been and faster than he'd guessed. The ring wa
 
 "Yamada house. Seven. The grandmother's carried. Go."
 
-"Mina, your mother's already through. Go, love."
+"Chie, your mother's already through. Go, love."
 
 Naruto's clones ran the lane between the bench-house and the ring with children on their backs and grandmothers in their arms. Two of them carried Tane's sick man through still lying in his cot, with Tane walking alongside holding his wrist. One of them carried the rooster.
 

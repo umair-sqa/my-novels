@@ -58,7 +58,7 @@ When he was done the wall had sixty-three red marks on it. Okabe counted them tw
 
 Kirie came in the afternoon with her book under her arm and stood beside Okabe in front of the wall.
 
-She stood there a long time without speaking. Okabe let her. He had learned, over four years, that Kirie read a page as he read a balance: all at once, and then again in pieces, and then all at once again, and only after the third pass would she say what she saw.
+She stood there a long time without speaking. Okabe let her. He had learned, over nine years, that Kirie read a page as he read a balance: all at once, and then again in pieces, and then all at once again, and only after the third pass would she say what she saw.
 
 At last she said, "These are road numbers."
 
@@ -82,7 +82,7 @@ Some of them. The great ledgers, the registers of debts and debtors, had gone to
 
 Road accounts. Labor rolls. The rough, ugly, practical volumes that the Count's men had carried in their packs and written in by firelight. Forty-one of them, bound in oilcloth, stacked on two shelves against the north wall.
 
-Okabe had read every one. He had read them the first winter, when the land was new and he had nothing to do at night but read. He had made an index. He knew where every road on top of the ground went.
+Okabe had read every one. He had read them the winter after the Well fell, when he had nothing to do at night but read. He had made an index. He knew where every road on top of the ground went.
 
 He did not know where any road under it went, because none of the books said so.
 

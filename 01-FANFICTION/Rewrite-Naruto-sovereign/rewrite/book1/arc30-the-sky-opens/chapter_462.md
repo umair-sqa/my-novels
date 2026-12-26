@@ -130,7 +130,7 @@ Sasuke stopped against Minato's hand. For a moment none of them moved. The Fourt
 
 Sasuke swung around to face him. He had gone white around the mouth.
 
-"They want to drain a hundred thousand people," he said. "They want Kaito's whole family."
+"They want to drain a hundred million people," he said. "They want Kaito's whole family."
 
 "I know."
 
@@ -200,9 +200,9 @@ Kaito came up beside him.
 
 "Let me finish."
 
-"You were about to tell me one man is cheaper than a hundred thousand." Shikamaru closed the notebook. "And it would be, if that were the trade. It isn't. They asked for all of you, and for every kindled network on every world. Give them you, and they'll come back for the rest of your clan next week with a new flag."
+"You were about to tell me one man is cheaper than a hundred million." Shikamaru closed the notebook. "And it would be, if that were the trade. It isn't. They asked for all of you, and for every kindled network on every world. Give them you, and they'll come back for the rest of your clan next week with a new flag."
 
-Kaito held onto the rail with his ivory hand. He was very young. Shikamaru had to remind himself of that sometimes.
+Kaito held onto the rail with his ivory hand. He wasn't thirty yet. Shikamaru had to remind himself of that sometimes.
 
 "The Smith wants it badly," Kaito said. "You heard. It's the last blood he lacks."
 

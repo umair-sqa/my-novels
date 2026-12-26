@@ -6,7 +6,7 @@ The harbor plate in Tōmi rang a little after noon on the twenty-ninth, while Sa
 
 She heard the boy shout from the harbor house. She heard her name. She finished driving the strand she had started, because a seam half caulked is worse than one left open, and then she rolled out from under the hull onto the frozen shingle and stood up.
 
-Daichi, the harbor boy, was running down the slip with his cap in his hand.
+Kisuke, the harbor boy, was running down the slip with his cap in his hand.
 
 "From the hall," he said. "From the land. They want the fleet."
 
@@ -18,7 +18,7 @@ Saeko looked up without thinking. The sky over the Frost coast was low and gray 
 
 "Falling from where," she said.
 
-Daichi swallowed. "From the ring."
+Kisuke swallowed. "From the ring."
 
 ---
 
@@ -64,11 +64,11 @@ The *Grey Widow* came around with her sails slatting and her soft seam groaning,
 
 In the deckhouse, the little plate stone the hall had given every Frost captain in the autumn began to chime. Saeko ducked in out of the sleet and put her hand on it.
 
-"Saeko?" A boy's voice, thin and far away. Kanta, from the land. "Saeko, are you out? Did you see it come down?"
+"Saeko?" A boy's voice, thin and far away. Kanta, from Station Nine. "Saeko, are you out? Did you see it come down?"
 
 "I saw it. Northwest of us. Eleven miles, maybe."
 
-"The old man pushed it north." Kanta's voice shook a little. "Madara. He pushed it off the coast as it fell, out past the fishing grounds, so it wouldn't hit the towns. Sasuke says there were sixty-four on board. Sixty-four. He says the Enjin might have kept the ring lit around them while they fell. If they did, some of them could be alive."
+"The old man pushed it north." Kanta's voice shook a little. "Madara. He pushed it off the coast this morning, when it had only started to fall, out past the fishing grounds, so it wouldn't hit the towns. Sasuke says there were sixty-four on board. Sixty-four. He says the Enjin might have kept the ring lit around them while they fell. If they did, some of them could be alive."
 
 Saeko stood with her hand on the cold stone.
 
@@ -124,7 +124,7 @@ Junpei sat by Saeko at the rail of the *Grey Widow* with a blanket on his should
 
 At fifty-seven the names stopped coming back.
 
-"Seven," Junpei said. His voice had gone thin. "There are seven missing. Tadashi. Ikuma. Nobue. Chise. Yasuhiro. The two Takeda boys."
+"Seven," Junpei said. His voice had gone thin. "There are seven missing. Tadashi. Ikuma. Nobue. Chie. Yasuhiro. The two Takeda boys."
 
 "Where were they."
 
@@ -156,7 +156,7 @@ Hands came up through the hole. Saeko caught one by the wrist and pulled.
 
 ---
 
-They got four out of the dome. Chise and Yasuhiro first, two young Enjin, a girl and a boy, holding each other so hard Isao had to pry them apart to get them over the gunwale. Then the two Takeda boys, brothers from Stone, one of them with a broken leg who did not make a sound when they hauled him across.
+They got four out of the dome. Chie and Yasuhiro first, two young Enjin, a girl and a boy, holding each other so hard Isao had to pry them apart to get them over the gunwale. Then the two Takeda boys, brothers from Stone, one of them with a broken leg who did not make a sound when they hauled him across.
 
 "The others," Saeko said into the hole. "Is there anyone else."
 

@@ -98,7 +98,7 @@ Itachi watched it burn.
 
 He kept his hands still. He kept silent. He sat, palms flat on his thighs, his eyes on the little fire in his niece's hand, and his red eyes, the clan's eyes, were wet, and the light of the small flame shook in them.
 
-"That's the one," he said at last, very low. "That's the first one. Our father taught it to me. In the yard. I was four." He swallowed. "I taught it to your father. He was three. He burned his eyebrows off."
+"That's the one," he said at last, very low. "That's the first one. Our father taught it to me, on the pier behind the old houses. I was four." He swallowed. "He taught it to your father on the same pier. Your father couldn't get it. So he came and found me, at night, and I showed him where to put his breath. He burned his eyebrows off."
 
 The girl's mouth fell open. Her head swung round to Sasuke.
 
@@ -114,7 +114,7 @@ The girl let the flame go out. Her eyes went between the two of them in the moon
 
 "Yes," said Itachi.
 
-"Then I'll teach it to mine. If I have any." She said it with great seriousness, considering it. "When they're three. And I'll tell them who taught who. All of it. So it doesn't get lost."
+"Then I'll teach it to mine. If I have any." She said it with great seriousness, considering it. "When they're old enough to have eyebrows. And I'll tell them who taught who. All of it. So it doesn't get lost."
 
 A small sound came out of Itachi. He put out his hand, slowly, gray and cracked, and laid it on top of her head, on her loose dark hair, and held it there.
 
@@ -170,7 +170,7 @@ He turned. He raised his hand, two fingers out, and touched his brother's forehe
 
 Karin came up the steps behind him and laid her palm on his back, between the shoulders, and closed her eyes.
 
-Itachi smiled at his brother. It was a real smile, the first Sasuke had seen on his face since he was seven years old. Then Karin opened her hand.
+Itachi smiled at his brother. It was a whole smile, with nothing hidden at the back of it, and Sasuke had not seen one of those on his face since he was seven years old. Then Karin opened her hand.
 
 ---
 

@@ -1,6 +1,6 @@
 # Chapter 290: Root
 
-*29 June, year thirteen, from the small hours until sunrise. Greenreach: the line of moon stones at the edge of the plain, the bull standing on it, and the empty clearing behind.*
+*28 June, year thirteen, from the small hours until sunrise. Greenreach: the line of moon stones at the edge of the plain, the bull standing on it, and the empty clearing behind.*
 
 It came through the bull's hide into Jūgo's palm, cold, sudden, from everywhere at once: water coming up through sand when you push your hand down on a wet beach.
 
@@ -144,7 +144,7 @@ Behind him the ring flared again and again, and people came through it. Kenzō f
 
 "It's all here," he shouted back. "Bō's stall and the hay and everything! It's green!"
 
-The barn stood on the south side of the clearing, and the tide had gone round it. Bean vines had climbed it in the night and come in at the window, and hung down over the empty stall where the ox had stood shaking at midnight.
+The barn stood on the south side of the clearing, and the tide had gone round it. Bean vines had climbed it in the night and come in at the window, and hung down over the empty stall where the ox had stood shaking in the night.
 
 Jūgo lowered himself onto the bench-house step. He held his gray hands out in front of him in the sun and watched the light come over them. They were already a shade less gray than they'd been at the stones. He could feel it going out of him, slowly, down, into the step, into the ground under the step.
 

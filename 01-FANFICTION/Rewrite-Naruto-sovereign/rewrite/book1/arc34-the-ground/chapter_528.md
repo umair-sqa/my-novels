@@ -54,7 +54,7 @@ He could carry it, just. He could not carry it and run.
 
 Sasuke's red right eye narrowed.
 
-"If I take it out the back," Natsu said, "I'm running with it. Somebody running with a book isn't reading it." He put his square hand flat on the open page. "And it has to be read. That's what Kirie said. Every name, aloud. I can't do that running across the yard."
+"If I take it out the back," Natsu said, "I'm running with it. Somebody running with a book isn't reading it." He put his inky hand flat on the open page. "And it has to be read. That's what Kirie said. Every name, aloud. I can't do that running across the yard."
 
 "Then read it at the scribes' house."
 
@@ -68,19 +68,19 @@ Sasuke said nothing for a long moment.
 
 ---
 
-Okabe had given him the book in October, in the little room behind the bench-house kitchen where the old man had moved his bed when the stairs got too much for him.
+Okabe had given him the book two years ago that month, in the two rooms behind the Gate Hall.
 
-He had been coughing for a year by then. That day he coughed so long that Natsu had to hold him up, and when it was over, Okabe lay back on the pillow, gray-faced, and pointed at the register on its stand by the window.
+He had been coughing since the autumn. That day he coughed so long that Natsu had to hold him up, and when it was over, Okabe lay back on the pillow, gray-faced, and pushed the register an inch toward him across the quilt.
 
 "Yours," he said. "From today."
 
-Natsu had not wanted it. He had said so. He came from cattle and barley. He had learned his letters at nineteen, from Okabe, at this same table.
+Natsu had not wanted it. He had said so. He was twenty-three. He had learned his letters at seven, from Okabe, at this same table, with a pouch of bottle caps in his lap.
 
-"That's why," Okabe said. "You learned it late, so you know what it's worth." He breathed for a while.
+"That's why," Okabe said. "You came up out of that cellar without a name on any list in the world. So you know what it's worth." He breathed for a while.
 
 "Listen. They'll tell you it's a list. Births and deaths and who owns which field. It isn't. Everything else on the land, somebody can take back. The fields, the houses. Even the gates. A name you write down, nobody takes back. That person was here. That's all the book is. Proof they were here."
 
-He had died nine days later. Natsu had written him in, in his own broad hand, under the last name Okabe wrote.
+He had died two nights later. Natsu had written him in, in his own broad hand, under the last name Okabe wrote.
 
 He had not thought, writing it, that he would ever have to shout it.
 
@@ -124,19 +124,19 @@ Sasuke was standing by it with his hands on the wood, breathing slowly. Toma cam
 
 "Start," Kirie said. "Just start. Read."
 
-Natsu sat down. He pulled the lamp closer. He looked down at the first page of the register, at Okabe's square careful characters, nineteen years old, and at the first name there.
+Natsu sat down. He pulled the lamp closer. He looked down at the first page of the register, at Okabe's square careful characters, nineteen years old, and at the first entry there. It was a birth.
 
 He cleared his throat.
 
 The first one came out quiet. Hoarse. Nobody beyond the table could have heard it.
 
-"Uchiha Sasuke," he read. "Founder. First of the land."
+"Hajime," he read. "Born at the border, in a tent, in the snow. First of the land."
 
 Across the table, Sasuke's head came up.
 
-Natsu went to the window and leaned on the sill with the book open in his arms, and he filled his chest, as he used to when calling cattle in from the far pasture on his father's farm in the Fire Country, and he read the second name out into the dark over the whole valley.
+Natsu went to the window and leaned on the sill with the book open in his arms, and he filled his chest, as he had at seven, when he was the smallest of the nine and had to shout to be counted, and he read the next names out into the dark over the whole valley.
 
-"*Uzumaki Naruto! Founder!*"
+"*Uchiha Sasuke! Founder! Uzumaki Naruto! Founder!*"
 
 The name went out over the yard, over the hill road, over the red ribs at the Gate Hall and the pale crowd in the square.
 

@@ -92,7 +92,7 @@ The Second saw her coming. He turned and bowed to her the same deep courtly bow 
 
 Mei stopped in front of him.
 
-"We have," she said. "Several times. You introduced yourself to me in February at the bench-house, and again in March on the moon, and again on the twelfth of April on the north wall at Hamura's city in the middle of a Swarmer assault."
+"We have," she said. "Several times. You introduced yourself to me in February at the border stone, and again on this harbor wall the same week, and again in March on the moon, and again on the twelfth of April on the north wall at Hamura's city in the middle of a Swarmer assault."
 
 "I remember the assault. It was very loud." He considered her. "But I'm afraid I don't remember you, my lady. Which is unforgivable. I'll have to introduce myself properly, so that I do."
 
@@ -182,7 +182,7 @@ Mei stood at the end of the breakwater a long time.
 
 Chōjūrō stood beside her. Karin had sat down on the wall with her back to the sea and her eyes shut. Five, Chōjūrō thought. Five of twelve. Seven left.
 
-"He did introduce himself to me three times," said Mei at last. "He wasn't lying about the assault, either. He did it mid-fight. A Swarmer had me by the hair."
+"He did introduce himself to me four times," said Mei at last. "He wasn't lying about the assault, either. He did it mid-fight. A Swarmer had me by the hair."
 
 "What did he do?"
 

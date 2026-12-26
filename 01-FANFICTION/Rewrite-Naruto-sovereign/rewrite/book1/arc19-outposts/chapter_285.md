@@ -34,7 +34,7 @@ Her eyes went over the faces. Miners, mostly. Big shoulders, broken nails. A few
 
 Nobody moved.
 
-Then a thin old miner near the front, Daigo, who had lost two fingers in a cave-in when Kurotsuchi was still in her cradle, spat on the dust floor.
+Then a thin old miner near the front, Genpachi, who had lost two fingers in a cave-in when Kurotsuchi was still in her cradle, spat on the dust floor.
 
 "We came to cut stone," he said. "I've not cut any yet."
 
@@ -48,7 +48,7 @@ Forty-three went back through the ring that afternoon. The rest stayed.
 
 They spent the daylight hours digging.
 
-Goro paced a new line, closer in, so the ring of the camp was smaller and the Purples could hold it with less. The miners dug a ditch along it, knee-deep, so the swarm would have to climb down before it climbed up.
+Banri paced a new line, closer in, so the ring of the camp was smaller and the Purples could hold it with less. The miners dug a ditch along it, knee-deep, so the swarm would have to climb down before it climbed up.
 
 Kurogane set his forty, and then he set the miners behind them with picks and shovels, two to each samurai, because a shovel could still knock a beetle off a man's leg.
 
@@ -100,7 +100,7 @@ Then the north post broke.
 
 Kurotsuchi saw Sachi sway, and catch herself, and sway again. Her palms came up off the dust. The violet light along that side flickered once and went out like a lamp pinched at the wick, and the swarm came over the dead heaps and down into the camp in a gray flood.
 
-It took the four Purples first. Goro was running for them, roaring. He got two of them by their collars and dragged them back. The other two went under.
+It took the four Purples first. Banri was running for them, roaring. He got two of them by their collars and dragged them back. The other two went under.
 
 Then the samurai at that post. Kurogane's spear came round in a blue circle and the flood split round him, but the men on either side went down, and the miners behind them.
 
@@ -114,11 +114,11 @@ Then it was quiet on the north side, and there were men lying in the dust.
 
 ---
 
-Sachi was sitting by the dead north post with a samurai's cloak round her shoulders. Goro had carried her there and set her down and would let no one move her. She had her hands held out in front of her, palms up, and she was turning them over, and back, and over.
+Sachi was sitting by the dead north post with a samurai's cloak round her shoulders. Banri had carried her there and set her down and would let no one move her. She had her hands held out in front of her, palms up, and she was turning them over, and back, and over.
 
 "I let go," she said, to nobody. "I felt it go out of them. I let go."
 
-Goro crouched in front of her. He took her two hands in his big ones and pressed them flat against the dust.
+Banri crouched in front of her. He took her two hands in his big ones and pressed them flat against the dust.
 
 "Feel that?"
 
@@ -166,7 +166,7 @@ They buried them on the morning of the fifteenth, on the west side of the rise, 
 
 The thirty from the first crew had no bodies to bury. Kurogane had walked out to the foot of the mountain the day before, under Naruto's guard, and the swarm had let him pass, and he had brought back sixty boots in a sack. So there were thirty graves with a pair of boots in each, and on top of the boots the miners laid the picks, scraped bright.
 
-Then the ten from the night. Two Purples. Three samurai. Five miners. Daigo was one of them. He had been standing behind the north post with a shovel.
+Then the ten from the night. Two Purples. Three samurai. Five miners. Genpachi was one of them. He had been standing behind the north post with a shovel.
 
 Kurotsuchi dug his grave herself. She did it with a pick, the old way, because quicklime would have been an insult.
 

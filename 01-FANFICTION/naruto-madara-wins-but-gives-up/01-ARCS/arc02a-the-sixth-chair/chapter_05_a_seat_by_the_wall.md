@@ -2,6 +2,8 @@
 
 "No," said the Cloud officer.
 
+Naruto stopped in the doorway of the academy music room. He'd been on his way out to lunch.
+
 "You might wait till I've said it," said Sand.
 
 "Go on."
@@ -10,7 +12,7 @@
 
 "No."
 
-Naruto felt quite badly about the second one. He'd been on his way out of the music room to lunch.
+Naruto felt quite badly about the second one.
 
 "What good would it do you," the Sand man asked, "if I gave you my word the Leaf hadn't sent those two downriver together?"
 
@@ -78,7 +80,9 @@ Upstairs the little boy had discovered a second note.
 
 ***
 
-"I can't give you my word about Sasuke," Naruto told them. "You'll have to ask him."
+Back in the music room Naruto shut the door on the beginnings of a third note.
+
+"I can't give you my word about Sasuke," he told them. "You'll have to ask him."
 
 "He's learning," said the man from Sand.
 
@@ -88,9 +92,23 @@ The man looked embarrassed. "Sorry."
 
 "How come you want me anyway? That girl you were talking about. Would she even come near me?"
 
-"I don't know. I know somebody in that loft did you the courtesy of putting an arrow in the water first. I'd like him to be able to find you afterward and ask you what the hell you meant by it."
+"I don't know. I'd like the boy in the loft to be able to find you afterward and ask you what the hell you meant by it."
 
-"And if the next order comes from Konoha," the man added, "I want to hear it from the mouth of the man who got it. I'd sooner hear him say he means to come anyway than learn it from a lookout when he's already here."
+"You heard what I told Shikaku."
+
+"I did."
+
+"I let him think she'd said I could go."
+
+"And if he'd gone to lunch with that matchbox in his pocket?" The young man nodded toward the Cloud officer.
+
+Naruto glanced at the door. "I was going to lunch too," he said.
+
+"That's a poor reason to give him a job," said Stone.
+
+The young man from Sand rubbed a trace of charcoal off the heel of his hand. "I've had six good men in here who'd have carried his answer all the way to my village. Which of them would you have thought to ask about the matchbox?"
+
+He turned back to Naruto. "If the next order comes from Konoha, I want to hear it from the mouth of the man who got it. I'd sooner hear you say you mean to come anyway than learn it from a lookout when you're already here."
 
 The Cloud officer pushed a little chair out beside Shikaku's with his foot.
 
@@ -124,7 +142,7 @@ There was a little stirring among the paper birds. Somebody had opened a window.
 
 "Would you have said so if I'd been sitting here with your father?"
 
-Naruto thought of the hat and the flat little shadow it made over the bottom half of Minato's face.
+Naruto thought of the flat little shadow the brim of his father's hat had thrown across his eyes.
 
 "I'd probably have waited till you went out."
 
@@ -138,7 +156,7 @@ He'd been expecting his father to be pleased.
 
 Instead Minato said, "I think you'd be very unhappy."
 
-It was evening, at home, and they were trying to get the photograph straight. Kushina was standing on the table with a hammer and Minato was holding her by the ankles. In the picture Naruto was looking out of the frame toward the drain. Sasuke was looking at Kushina. Kushina had her mouth open.
+It was Friday evening at home and they were trying to get the photograph straight. Kushina was standing on the table with a hammer and Minato was holding her by the ankles. In the picture Naruto was looking out of the frame toward the street where his father had gone with the shopkeeper. Sasuke was looking at Kushina. Kushina had her mouth open.
 
 "Why?"
 
@@ -180,7 +198,7 @@ Minato looked toward Kushina. She was very busy picking plaster out of the butte
 
 "So I just got you back."
 
-The people in the flat above had started moving their furniture about again. Every evening about this time they seemed to decide they liked it better the other way.
+Somebody next door had started moving furniture again. Every evening about this time they seemed to decide they liked it better the other way.
 
 Naruto reached for his bowl. The soup had gone quite cold.
 
@@ -307,6 +325,8 @@ He had to think. "I was at home."
 "Did he?"
 
 "A whole book. There's one of me hanging by the seat of my pants off that big fence at the back. I had no idea anybody even saw me do that."
+
+Naruto grinned. "I made the clone outside Iruka-sensei's gate. I was still laughing about that picture when I sent him over."
 
 "I took that one."
 

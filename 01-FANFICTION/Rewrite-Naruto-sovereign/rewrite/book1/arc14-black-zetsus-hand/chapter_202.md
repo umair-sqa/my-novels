@@ -70,7 +70,7 @@ Homura's mouth thinned. "And if it worsens?"
 
 Out of the gate in the rain, Naruto ran home.
 
-He had never liked horses and horses had never liked him, so he took the north road on foot at a pace that had the gate guards shading their eyes to follow him, and was across the border stones before the mud on his sandals had time to dry. The ditches by the road were full and talking. Somewhere a frog had started early.
+He had never liked horses and horses had never liked him, so he took the west road on foot at a pace that had the gate guards shading their eyes to follow him, and was across the border stones before the mud on his sandals had time to dry. The ditches by the road were full and talking. Somewhere a frog had started early.
 
 By early afternoon he came over the last rise and saw the land laid out below him: the long-house smoking, the drying sheds, the forge with its door open and its glow showing, the school on the hill with its windows shuttered since Kirie's slate.
 
@@ -150,7 +150,7 @@ Sasuke went down on one knee by the bench, which put him level with Haruka's fac
 
 "Your thread is open," he said. "It's moved twice since the new moon. Hotaru is watching it. If it moves again, someone has to be close enough to put a hand on you."
 
-"Hotaru may watch whatever she likes." Haruka's fingers moved along the cane. "I have been guarded, Uchiha. Twenty years. I know the sound of a man outside a door who has been told to stay there. I would like to finish my life without that sound."
+"Hotaru may watch whatever she likes." Haruka's fingers moved along the cane. "I have been guarded, Uchiha. Eleven years. I know the sound of a man outside a door who has been told to stay there. I would like to finish my life without that sound."
 
 Nobody said anything. The basin dripped.
 
@@ -200,7 +200,7 @@ Akane's arms came unfolded. She turned toward the forge and walked off without l
 
 ---
 
-That evening they ate in the bench-house with Okabe, because the long-house kitchen was full of Reds coming off the line and Sasuke wanted the register where he could reach it.
+That evening they ate in the bench-house with Okabe, because the long-house kitchen was full of Reds coming off the line and Sasuke wanted the register where he could reach it. Sae, who had cooked for the bench since its first winter, set the pot down, told Natsu he was too thin, and went home to her two girls.
 
 Okabe had laid the chalk copy of Kirie's slate at the center of the table, pinned flat by a glass weight. Nobody ate near it.
 
@@ -218,7 +218,7 @@ Naruto set his bowl down.
 
 "And you're fine with it."
 
-"No." Naruto pushed both hands back through his hair. "I'm not fine with it. But you saw her in the clinic. She's had twenty years of people deciding where she sleeps. We get to make sure she's still here. We don't get to decide for her."
+"No." Naruto pushed both hands back through his hair. "I'm not fine with it. But you saw her in the clinic. She's had eleven years of people deciding where she sleeps. We get to make sure she's still here. We don't get to decide for her."
 
 Sasuke's left fist tightened beside his bowl, then opened.
 

@@ -22,7 +22,7 @@ Lee stayed quiet for a long moment.
 
 "Where?" he said at last.
 
-"Sixteen. It's the closest. Daigo's crew is there, and the hatch on its west side faces us." She pulled the grapple scroll off her harness. "I can get a line across."
+"Sixteen. It's the closest. Genzō's crew is there, and the hatch on its west side faces us." She pulled the grapple scroll off her harness. "I can get a line across."
 
 "Across the dark?"
 
@@ -160,7 +160,7 @@ She breathed. It hurt. She breathed again.
 
 ---
 
-Ikki was alive. Daigo's crew had him on the floor of the airlock, a medic pressing on his chest. He coughed and choked and dragged in a breath and opened his eyes.
+Ikki was alive. Genzō's crew had him on the floor of the airlock, a medic pressing on his chest. He coughed and choked and dragged in a breath and opened his eyes.
 
 Sachi was alive. She sat against the wall with her knees up and her arms around them, shaking so hard her teeth clattered.
 

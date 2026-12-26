@@ -72,7 +72,13 @@ It could not keep a single sword out of its own court, she said. The Leaf's wall
 
 Mizuchi rose next. Mori expected him to withdraw. He kept his claim.
 
-"My village was badly served today, and I'll say so to my Mizukage myself, every word." His voice was quiet. "But that man didn't make our claim, and it doesn't stand on him. Suzu's mother was ours. We hunted her into a cellar. We'd like the chance to do it right." He set his papers down. "If this bench decides we haven't earned the chance, I'll understand."
+"My village was badly served today, and I'll say so to my Mizukage myself, every word." His voice was quiet. "But that man didn't make our claim, and it doesn't stand on him. Suzu's mother was ours. We hunted her into a cellar. We'd like the chance to do it right."
+
+He unfolded one more page. It was old and water-stained, and he held it by the edges. "Lady Mei asked that this be read out beside our claim. It comes from the salt woman's own ledger." He read a single line. "*Yuki woman. Hidden, lower cellar.* There's a price after it, in silver."
+
+In the front row, Suzu's humming stopped.
+
+Mizuchi set his papers down. "If this bench decides we haven't earned the chance, I'll understand."
 
 Then Kurogane got to his feet, and the Grass men by the door stopped shifting.
 

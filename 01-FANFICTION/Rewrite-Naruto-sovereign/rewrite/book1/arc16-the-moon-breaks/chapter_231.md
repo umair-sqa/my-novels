@@ -58,9 +58,9 @@ Iwa's came at dusk, in a hand Okabe had seen before on treaty paper, cramped and
 
 *To the bench at the border stone. I am too old for this.*
 
-*I have sat on my own porch since your bells rang, which we heard from here, which I would like explained, and watched sixty-two of my neighbors walk past my gate toward you in their sleeping clothes.*
+*I have sat on my own porch since before it was light, which I would like explained, and watched sixty-two of my neighbors walk past my gate toward you in their sleeping clothes.*
 
-*My granddaughter has a thousand of them roped in the quarry road. She says I am to tell you nobody is hurt. Somebody will be, if this goes on. Ōnoki.*
+*My granddaughter is down a hole in Kōzan with your people. Her office has a thousand of them roped in the quarry road, and says I am to tell you nobody is hurt. Somebody will be, if this goes on. Ōnoki.*
 
 Under that, in a younger, squarer hand: *1,040 held. Kurotsuchi's office.*
 
@@ -94,17 +94,17 @@ He wrote that down too, in the margin, small, so that later he could not pretend
 
 The column came home on the twenty-seventh, as the sun went down.
 
-The sound reached Okabe first. A crack in the air over the drill yard, like a sheet pulled tight and torn, and then voices, a great many of them at once, and someone shouting for Sakura.
+The sound reached Okabe first. Feet on the north road, hundreds of them, all coming down together, and then voices, and someone shouting for Sakura.
 
 He put the brush down across the inkstone and went out onto the bench-house steps with the register under his arm, out of habit, because he did not know how to go anywhere without it.
 
-Sasuke's gate stood open in the center of the drill yard, a ragged dark oval with the pines of Kōzan behind it and pale slag gravel on the ground there. People were coming through it in a slow line.
+They came in at a run. Naruto had made a hundred of himself at Kōzan, and the clones had carried the column down the north road on their backs, through a night and a day without stopping. They were thin gold at the edges now. They came into the drill yard in a long line and set people down on their feet.
 
 Kurogane's samurai first, filthy, some of them carrying others. Then Kurotsuchi with her sleeves burned away to the elbow. Then the seal masters from Mist in their gray, walking with great care. They had gone two days without sleep, and it showed in every step.
 
 Then the Reds.
 
-There were ten of them. Okabe counted without meaning to. Nanami, Goro, the rest. They came through in a tight knot with Akane at the front, and between them they carried a litter made of two spears and a coat, and on the litter, covered to the chin with somebody's blanket, lay Haruka.
+There were eleven of them. Okabe counted without meaning to. Nanami, Goro, the rest. No clone was carrying them. They had run it themselves, in a tight knot with Akane at the front, and between them they carried a litter made of two spears and a coat, and on the litter, covered to the chin with somebody's blanket, lay Haruka.
 
 Her cane lay along her side under her right hand. Somebody had folded her fingers around it.
 
@@ -114,15 +114,15 @@ Okabe stood on the steps and did not open the register.
 
 ---
 
-Naruto came through after the Reds with Daichi in his arms.
+Naruto came after the Reds with Daichi in his arms.
 
 The boy was awake. His face was gray and his eyes were huge and he was holding his left arm against his chest with his right hand, and the arm was bound in clean white cloth from the elbow down to where the wrist stopped. Naruto was talking to him the whole way, low, nonsense, and as they came into the lamplight Okabe saw the boy's lips move, answering.
 
 Shinjirō was already running.
 
-He came down the east lane at a pace Okabe had never seen him use, with Yuzu on his hip, and he got halfway across the drill yard and then stopped dead, ten paces off.
+He came down the east lane at a pace Okabe had never seen him use, with Yuzu running at his elbow, and he got halfway across the drill yard and then stopped dead, ten paces off.
 
-Yuzu slid down out of his arms. She stood in the dust and stared at her brother's arm.
+Yuzu stopped with him. She stood in the dust and stared at her brother's arm.
 
 For a moment nobody moved.
 
@@ -134,7 +134,7 @@ Daichi started to cry. Shinjirō came the last ten paces and put his arms around
 
 Sasuke came last.
 
-He stepped through and let the gate close behind him with a sound like a door shutting in another room. Sakura's cloth was tied over his left eye. The right one was open and red, ringed and tired, and the skin under it had gone the color of a bruise.
+He walked in off the road on his own feet, and behind him the last of the clones went out, one after another, lamps down a lane. Sakura's cloth was tied over his left eye. The right one was open and red, ringed and tired, and the skin under it had gone the color of a bruise.
 
 He stood in the drill yard and looked toward the north lane. From here you could hear the walkers at Kaito's fence, the soft endless scuff of feet in the dirt. You could see the lamps down at the border stone, a long low crescent of them in the dark.
 
@@ -146,7 +146,7 @@ Then he saw Okabe on the steps.
 
 Okabe opened the register at last. He found the right-hand column and read the pencil there, because it was all he had.
 
-"Twenty-one thousand six hundred on the roads," he said. "Four thousand three hundred at the stone. Three hundred and twelve of ours at the fence." He looked up. "That we know of. Every hour it's more."
+"Twenty-one thousand six hundred on the roads," he said. "Four thousand three hundred at the stone. Two hundred and seventy of ours at the fence." He looked up. "That we know of. Every hour it's more."
 
 Sasuke's jaw tightened.
 

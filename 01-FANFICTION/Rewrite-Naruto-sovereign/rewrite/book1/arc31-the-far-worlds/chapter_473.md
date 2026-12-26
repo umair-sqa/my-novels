@@ -54,7 +54,7 @@ He walked through the tunnels behind Hikaru with his hand in his pocket. The tun
 
 They never needed oil. In the first year the children had named every one of them.
 
-People looked up as they passed. Settlers in doorways, with blankets around their shoulders, holding cups of tea gone cold. Children, a few, the ones too old to have gone home on the sixteenth.
+People looked up as they passed. Settlers in doorways, with blankets around their shoulders, holding cups of tea gone cold. Children, more than a hundred of them. Every other world had sent its children home before the roads died. Thunderhead's had been cut off a week too soon.
 
 A man with his left arm in a sling, the hand gray and swollen, staring at nothing. The riders' quarters were at the back, in a long low chamber hung with drying lightning cloaks, and the air there smelled of ozone and wet wool.
 

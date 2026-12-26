@@ -8,15 +8,15 @@ The gallery came into the bowl of the city there through a gap in the rock eight
 
 Shikamaru's people had painted a white line across the floor of the gallery twenty yards back from the mouth. That was where the wall went.
 
-Twelve Enjin teams held it. Forty-eight people, in three rows of sixteen, kneeling on the stone in fours, each four with their hands joined in a ring. Tamaki's ring was in the middle of the front row. Daigo on her left, square and steady, out of a fishing village on the Mist coast.
+Twelve Enjin teams held it. Forty-eight people, in three rows of sixteen, kneeling on the stone in fours, each four with their hands joined in a ring. Tamaki's ring was in the middle of the front row. Kōichi on her left, square and steady, out of a fishing village on the Mist coast.
 
-The Waterfall twins, Ena and Eiko, across from her, who finished each other's breathing. Between them, out of their joined hands and the other forty-four pairs, ran the wall: a sheet of pale light from floor to roof and side to side of the gallery, humming faintly, like a struck bowl.
+The Waterfall twins, Ena and Eiko, across from her, who finished each other's breathing. Between them, out of their joined hands and the hands of the other forty-four, ran the wall: a sheet of pale light from floor to roof and side to side of the gallery, humming faintly, like a struck bowl.
 
 Behind them, in the street at the mouth, stood a battalion of the Stone with their swords out. Behind the Stone, the city.
 
-They had eaten together an hour before dawn, sitting on the cold floor of the gallery with their backs against the rock, rice balls and dried fish and tea from a flask that Daigo's mother had sent up on the bridge with a note tied round it in a fisherwoman's big hand. *Make him eat,* the note said. *He forgets.* Tamaki had read it out loud.
+They had eaten together an hour before dawn, sitting on the cold floor of the gallery with their backs against the rock, rice balls and dried fish and tea from a flask that Kōichi's mother had sent up on the bridge with a note tied round it in a fisherwoman's big hand. *Make him eat,* the note said. *He forgets.* Tamaki had read it out loud.
 
-Daigo's ears had turned scarlet.
+Kōichi's ears had turned scarlet.
 
 "She thinks I'm twelve," he said.
 
@@ -31,8 +31,6 @@ He chewed. "You should come. You've never been on a boat."
 "Everyone's sick the first day. Then you're not." He passed her the flask. "Come on. A month. Nets and fish and nobody's wall."
 
 Tamaki had drunk the tea and not answered, and he had grinned at her as if she had said yes.
-
-Then the clocks on Natsu's table had said dawn.
 
 At dawn by the clocks on Natsu's table, the gallery in front of the wall filled up with Drinkers.
 
@@ -56,7 +54,7 @@ Across the ring, Ena gasped. Eiko's hands went white on her sister's.
 
 "Hold," said Tamaki. Her voice came out thin. "Hold. Give it what it takes."
 
-"It takes everything," said Daigo, through his teeth.
+"It takes everything," said Kōichi, through his teeth.
 
 "Then give it everything slower."
 
@@ -90,7 +88,7 @@ Now their chests were swelling, their pale skin going taut and shiny over their 
 
 She stared at the nearest one, its palm flat on the wall a yard from her face, its chest round and gleaming.
 
-"Daigo," she said. "Look at them."
+"Kōichi," she said. "Look at them."
 
 His eyes went to them. "They're fat."
 
@@ -100,9 +98,9 @@ His eyes went to them. "They're fat."
 
 She had learned from an old woman in the Waterfall that a dam is not a wall.
 
-The old woman had said it while they were sitting on the edge of the great dam above the Waterfall's village, years ago, when Tamaki was fourteen and had just failed her first Enjin test. *A wall keeps things out,* the old woman had said, and spat into the water. *A dam holds things back until you choose to let them go.
+The old woman had said it while they were sitting on the edge of the great dam above the Waterfall's village, years ago, when Tamaki was fourteen and had just failed her first Enjin test. *A wall keeps things out,* the old woman had said, and spat into the water. *A dam holds things back until you choose to let them go.*
 
-Which is the stronger, girl?*
+*Which is the stronger, girl?*
 
 Tamaki had said the wall.
 
@@ -118,7 +116,7 @@ The old woman had laughed for a long time, wheezing, slapping her knee, until Ta
 
 "Some of us. Yes."
 
-Silence along the thread. Then Daigo, beside her, his big hand hard around hers.
+Silence along the thread. Then Kōichi, beside her, his big hand hard around hers.
 
 "Say when," he said.
 
@@ -146,7 +144,7 @@ Then a dozen, a hundred, all along the wall, one after another and then all toge
 
 Tamaki did not see the end of it.
 
-She was lying on her side on the stone with her cheek on the cold floor and her hands still locked in Daigo's and Ena's. She could not feel her legs. She could not feel her chakra at all. There was a hollow place in her chest where it had been, scraped clean.
+She was lying on her side on the stone with her cheek on the cold floor and her hands still locked in Kōichi's and Ena's. She could not feel her legs. She could not feel her chakra at all. There was a hollow place in her chest where it had been, scraped clean.
 
 The wall was still up. She could see it, dim, in front of her face. Thin as paper. But up.
 
@@ -162,13 +160,13 @@ A medic knelt beside her ring. A young woman from the Stone with a streak of soo
 
 She put her hand on Ena's chest. "Alive." On Eiko's. "Alive." On Tamaki's. She held it there a moment longer. "Alive. Empty, but alive. You'll sleep for two days."
 
-Then she put her hand on Daigo's chest.
+Then she put her hand on Kōichi's chest.
 
 Tamaki turned her head on the stone, slowly, toward him. He was lying on his back beside her with his eyes half open, looking up at the roof of the gallery. His big hand was still wrapped around hers. It was cool.
 
 The medic held her green palm on his chest for a long time. Then she took it away.
 
-She did not say anything. She reached over and, gently, one finger at a time, began to open Daigo's hand from around Tamaki's.
+She did not say anything. She reached over and, gently, one finger at a time, began to open Kōichi's hand from around Tamaki's.
 
 "Leave it," Tamaki said.
 

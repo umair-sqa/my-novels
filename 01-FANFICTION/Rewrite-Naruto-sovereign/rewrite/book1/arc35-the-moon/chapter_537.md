@@ -28,7 +28,7 @@ He was the biggest dog in the Inuzuka kennels and the oldest. His white coat had
 
 On cold mornings in Konoha he got up off his blanket by the stove in three stages, front legs first, then a long pause, then the back, with a groan like an old door. Hana, who was the clan's vet, had told Kiba at New Year that Akamaru should not go to the moon.
 
-Kiba had told her that Akamaru had been going where Kiba went since Kiba was four years old.
+Kiba had told her that Akamaru had been going where Kiba went since Kiba was nine years old.
 
 Hana had stared at him across the kennel table, and finally said, *I know. I know. Just bring him back.*
 
@@ -118,7 +118,7 @@ He stood up. Beside him, Akamaru got up too, front legs first, then a long pause
 
 "Stay," he said. "Akamaru. Stay. I'll go alone. I can do it alone, I've done it before. You stay with Michi."
 
-Akamaru looked up at him in the dark. Kiba could not see his eyes. He could smell him: old dog, warm fur, the old-blanket smell he had smelled every night of his life since he was four.
+Akamaru looked up at him in the dark. Kiba could not see his eyes. He could smell him: old dog, warm fur, the old-blanket smell he had smelled every night of his life since he was nine.
 
 Akamaru did not stay.
 

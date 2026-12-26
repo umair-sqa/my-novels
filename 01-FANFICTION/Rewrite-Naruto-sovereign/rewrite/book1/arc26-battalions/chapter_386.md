@@ -8,6 +8,8 @@ Sakura nailed the rules to the fence herself, at dawn, with a stone for a hammer
 
 There were eleven of them, on one sheet, in her own hand. She'd written them three times in the night and torn up the first two. The last one said that any cold hands, on anybody, ended the chain that same minute. She'd underlined *anybody* twice.
 
+The first one said one light each, for the trial. Kakashi thought the spark was good for two. She would believe in two when she had seen one.
+
 Behind her the yard was filling up. Twenty volunteers sat on the long bench by the fence in their own clothes, with numbers chalked on their sleeves.
 
 Twelve were from the Mist, oarsmen's sons and daughters and a net-mender with forearms like rope. Eight were from the land. Every one of them had done the White week and had the medic's stamp to show it. She'd checked the stamps herself. Twice.
@@ -102,7 +104,7 @@ People came to the fence at night to watch, from the lane and the town, and from
 
 Naruto came every night. He sat on the house step with Hinata, and he never said anything, and he watched every link.
 
-On the sixth night the Stone captain came over from his corner. He was a square gray man who carried a slate everywhere, and he stood beside Sakura while she wrote, close enough to read.
+On the tenth night the Stone captain came over from his corner. He was a square gray man who carried a slate everywhere, and he stood beside Sakura while she wrote, close enough to read.
 
 "The Tsuchikage wants a number," he said. "How many links before it goes bad."
 

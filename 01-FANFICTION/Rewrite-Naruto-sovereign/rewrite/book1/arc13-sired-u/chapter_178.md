@@ -88,9 +88,9 @@ Suzu's fingers dug into her knees.
 
 Shinjirō's thumb stopped on the rim.
 
-"The twins," Suzu said. "And the other two. If it's true, they're..."
+"They're always at your table," Suzu said. "And the other two. If it's true, they're..."
 
-She couldn't finish it. The word was too big for the room. She had shared bread with the twins a hundred times at his table. She had shoved Daichi off the bench for taking her side and pulled Yuzu out of the river by her collar in their first summer here.
+She couldn't finish it. The word was too big for the room. She had shared bread with those two a hundred times at that table. She had shoved Daichi off the bench for taking her side and pulled Yuzu out of the river by her collar in their first summer here.
 
 "Your brother and sister," Hisame said. "Half. Four of them."
 

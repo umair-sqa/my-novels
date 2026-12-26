@@ -38,7 +38,7 @@ She had sat in a ring herself once. She had never needed lighting, with her bloo
 
 She touched her eyes without meaning to.
 
-In January, in the dark room, after four years of Kakashi's deep stage, the three tomoe in each eye had slid together one night and joined into a ring. A plain black ring. No shape in it. Kakashi had studied it a long time with his plain eyes and said, *That's as far as the method goes. The rest isn't mine to give.*
+In January, in the dark room, after nearly three years of Kakashi's deep stage, the three tomoe in each eye had slid together one night and joined into a ring. A plain black ring. No shape in it. Kakashi had studied it a long time with his plain eyes and said, *That's as far as the method goes. The rest isn't mine to give.*
 
 She had not told the nine. She had told Sasuke, who had been silent a while too, and then put his hand once on her head, the way he did with his daughter.
 
@@ -80,7 +80,7 @@ The grandson was already on the rim. Shun had him by the collar and was holding 
 
 Somewhere above, Temari was shouting names off a list, and people were shouting back, and every time someone answered she struck a line through with her thumb and shouted the next.
 
-"Three hundred and ninety-six!" she called down. "Ninety-seven!"
+"Three hundred and ninety-seven!" she called down. "Ninety-eight!"
 
 Akane handed the old man up to Kaito and turned round, wiping the sweat out of her eyes with the back of her wrist, and counted heads on the ledges below her by habit.
 

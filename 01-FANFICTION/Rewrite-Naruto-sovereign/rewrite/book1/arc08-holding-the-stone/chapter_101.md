@@ -174,7 +174,7 @@ Hisame shook her head. "No."
 
 "I need to know."
 
-"You need to know it hurt and it worked for one person once," Hisame said. "That is all the knowing that helps. The rest is a smell I still get when iron heats in the jar rooms of my sleep."
+"You need to know it hurt and it worked for one person once," Hisame said. "That is all the knowing that helps. The rest is a smell I still get when iron heats in the jar rooms of my sleep. There is somebody in there with me, holding the door. I have never once seen who."
 
 Suzu accepted that because Hisame's face had gone the color of the milk lids, and because pushing further would be like kicking a prop out from under the hill.
 

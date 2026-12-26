@@ -62,7 +62,7 @@ Sasuke held her gaze one second longer. Then he stepped back from the arch.
 
 ---
 
-The far side smelled of cut grass and hot dust, as it always did.
+The far side smelled of cut grass and wet earth, as it always did. The day's rain had stopped an hour ago.
 
 The green light was going. The sun had dropped behind the hills, and the sky over the outpost had turned the color of old bottle glass, deep and faintly glowing. High in the middle of it, where there should have been the first stars, something pale was spreading, a white smear widening slowly from the center outward.
 
@@ -220,6 +220,6 @@ She looked around the cave, at the people sleeping and the people waking and the
 
 Above her head, her umbrella was still open. She had carried it down the tunnels and through the long night, holding it up out of habit.
 
-The cave was dry. It had always been dry. There was no rain here at all.
+The cave was dry. It had always been dry. No rain had ever found its way down here at all.
 
 Yūdachi lowered the umbrella. She found the catch with her thumb and pushed it, and the canopy folded in on itself with a soft paper sound, and she stood there holding it closed in her hand.

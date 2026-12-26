@@ -72,7 +72,7 @@ Kirie lay on her back and could not sleep.
 
 "She says they lean. A little. Toward her eyes."
 
-Toma was quiet for so long that she thought he had gone off. Then the boards creaked as he turned over.
+Toma was quiet for so long that she thought he had gone off. Then the blankets rustled as he turned over.
 
 "Lamps don't lean," he said.
 

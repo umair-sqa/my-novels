@@ -42,7 +42,7 @@ The fisherman flexed his fingers. The pale circle whitened and pinked. "Can you 
 
 He swallowed. His wife made a small sound and pressed her fist to her mouth.
 
-Okabe had come in without asking and was already writing. "I note a mark. I note a pull north. I note the clinic cannot lift it."
+Okabe had come in without asking and was already writing. "One mark," he said, as he wrote. "A pull to the north. The clinic can't lift it."
 
 "Put him on light duty," Mori said from the passage. "Ferry rope with a second man. He sleeps in the long house for three nights where somebody can hear him."
 
@@ -152,7 +152,7 @@ She almost said no. Then she opened her sensing a fraction wider, past the two b
 
 Kenzō nodded once and went to the stone.
 
-Okabe found her in the passage with a fresh sheet. "I note the child's mark. I note the long house. I note the mother's refusal of separation."
+Okabe found her in the passage with a fresh sheet. "I have the child's mark, and the long house," he said. "I've put that the mother won't be parted from her."
 
 "Note whatever you want," Karin said. "Just send another lamp."
 
@@ -162,7 +162,7 @@ The third night was hot.
 
 Karin sat on the long-house stool with her back to the wall and her glasses off and her sensing thrown out in a wide net. Asa slept curled against her mother's side, bandage pale in the lamp. The fisherman snored on a pallet at the far end with his wife sitting up beside him, eyes open, watching his hands.
 
-Hayato's chakra held steady at the door. Outside, someone walked the lane on the late round: Kenzō, spear, the particular hard brightness she had learned to pick out of four hundred sparks.
+Hayato's chakra held steady at the door. Outside, someone walked the lane on the late round: Kenzō, spear, the particular hard brightness she had learned to pick out of six hundred sparks.
 
 She counted the wrong threads one by one, pulse by pulse.
 

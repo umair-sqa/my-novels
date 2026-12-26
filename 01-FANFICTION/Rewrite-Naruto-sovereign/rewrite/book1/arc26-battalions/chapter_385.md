@@ -94,7 +94,7 @@ He let them count it in their heads. Nine children of lit people, in nine differ
 
 He put the chalk down.
 
-"The spark Naruto puts in somebody isn't used up all at once," he said. "For three nights, a little of it is still loose. Enough to light one other person." He turned round. "And that person, for three nights, has a little of it. And so on."
+"The spark Naruto puts in somebody isn't used up all at once," he said. "For three nights, a little of it is still loose. Enough to light two other people, if they're quick." He turned round. "And each of those two, for three nights, has enough for two more. And so on."
 
 ---
 
@@ -114,6 +114,12 @@ When the noise dropped, she said, "Two burned."
 
 Kurotsuchi swore under her breath. Chōjūrō shut his eyes.
 
+"How long have you known that?" said Sakura.
+
+"Nine days. I went and sat with the mother. I should have come to you first."
+
+"Yes," said Sakura. "You should."
+
 "How far down the line were they?" said Sakura. "When they burned."
 
 Kakashi held her eyes. "I can't tell you. That's the reason I came up the stair. I've got nine stories and a chalk drawing." He spread his hands. "I'm asking to find out. In a yard, with medics. Slowly."
@@ -126,7 +132,7 @@ Kakashi held her eyes. "I can't tell you. That's the reason I came up the stair.
 
 Shikamaru picked up a stub of chalk and went to the slate himself.
 
-"If it works," he said, "and every lit person can light one other. Say they do it in the first three nights. Say we wait for the week, and the soil, and the medic, so call it six weeks for a round."
+"If it works," he said, "and every lit person can light two others. Say half of them won't, or can't. Say we wait for the week, and the soil, and the medic. Then the whole count doubles, and call it six weeks."
 
 He wrote a figure. Then he doubled it. Then again. His hand knew the sum before his head did; he'd been doing it in bed since Kakashi had told him the first story in March.
 
@@ -162,7 +168,7 @@ He let his breath go. Then he turned to the bench under the window.
 
 Naruto had been quiet through all of it, which wasn't like him. Shikamaru had kept half an eye on him. He'd watched Naruto's good hand go to the sling every few minutes, and press the gray arm against his ribs, and stay there.
 
-"It starts with you," Shikamaru said. "Every chain. You know that."
+"It starts with you," Shikamaru said. "The first chain. After that any Kindler can start one. You know that."
 
 "Yeah." Naruto pulled a face. "I figured."
 
@@ -192,7 +198,7 @@ Naruto turned his head. "You volunteering?"
 
 The room went still at that.
 
-It was Ishiki who broke it. He'd sat through the whole thing with his long hands folded on his stick, eyelids lowered. Now he raised his head toward Kakashi, and said, mildly, "In the old fields, the clan had a word for this. For a fire handed on from hand to hand." He paused. "They used it when they burned a world."
+It was Ishiki who broke it. He'd sat through the whole thing with his eyelids lowered. Now he raised his head toward Kakashi, and said, mildly, "In the old fields, the clan had a word for this. For a fire handed on from hand to hand." He paused. "They used it when they burned a world."
 
 Kakashi met his eyes. "Then I'll use another one."
 

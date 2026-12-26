@@ -10,6 +10,12 @@ Kirie stood outside the eastern gate with her coat buttoned to the throat. Her b
 
 The road came down from the northern ridge before bending toward the sea. A few fishing carts had passed since dawn and left fresh tracks over the older snow. Two Whites watched the road while a third chipped ice from the drainage ditch.
 
+Nobody stood with their back to the aqueduct any more. Whatever Shun couldn't feel had come as far as the last marker, eleven nights ago, and stopped there. It had lain under the outer hills for three nights. The mules turned their backs to it.
+
+On the fourth morning it had gone off again to the north, and the only thing it left was a strip of ground a yard wide where the snow wouldn't lie.
+
+Akane had walked the strip with her fork in her hand. She said it was like a man coming up to a window to see which bed was whose.
+
 A sound came from beyond the bend.
 
 Metal scraped on stone.

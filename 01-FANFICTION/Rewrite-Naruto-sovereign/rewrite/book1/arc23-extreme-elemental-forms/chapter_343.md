@@ -88,7 +88,7 @@ The Raikage looked at him.
 
 Naruto didn't move. He sat with his gray hand on the wood and his blue eyes steady.
 
-The Raikage felt it then, the thing he always felt in this hall when one of those two chose to speak. The table was the table. The Council was the Council. And at the window end of it sat a man who could break the hall in half and had decided, today, again, to sit in a chair.
+The Raikage felt it then, the thing he always felt in this hall when one of those two chose to speak. The table was the table. The Council was the Council. And at the window end of it sat a man who could break the hall in half, and who had never once said so.
 
 "Suzu nearly went to stone," said Naruto. "Her feet were going. I had to pull it out of her with both hands and she was in bed three days. Kakashi's heart stops.
 
@@ -118,7 +118,9 @@ The Raikage stood with his fist on the table. The muscle in his jaw jumped. Down
 
 Nobody answered for a moment.
 
-"Then you'll ask Sasuke," said Naruto, "when he can stand. And he'll say no. And then you'll ask me." He smiled. It was a pleasant smile and it reached his eyes. "You've seen the gates. You know who keys them. This works because we let it work, old man. All of it. The table, the rings, the law. Don't make us stop letting it."
+"Then you'll ask Sasuke," said Naruto, "when he can stand. And he'll say no. And then you'll ask me." He smiled. It was a pleasant smile and it reached his eyes. "And I'll tell you about Hiroki, who sang on the cart. I'll tell you how long it took. Then I'll ask you which of your forty you'd like to go first."
+
+The smile went. "I've done that one, old man. I'm not doing it again so Cloud can be early."
 
 Kurotsuchi's boots came down off the chair rung.
 
@@ -187,5 +189,3 @@ The thunderhead in the east muttered. The insects in the grass went on.
 The Raikage had heard a great many men lie to him. He had heard them do it at his desk and in his cells and on the battlefield, badly and well. He had never once in thirteen years heard Toki do it, and he found that he knew exactly how it would sound, and that it sounded like this. Even. Plain. A little too fast at the end.
 
 He stood in the road and waited. Toki stood and waited with him. The right hand stayed in the coat pocket, closed round something or round nothing, and the cloth over the knuckles was very still.
-
-The Raikage looked at Toki's closed hand and said nothing.

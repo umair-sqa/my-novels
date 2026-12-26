@@ -22,15 +22,15 @@ There were two stools. She sat on one and put her bag on the other.
 
 "Where's Dad?"
 
-"Somebody's showing him a drain. Get in here, Sasuke."
+"Somebody's taken him to see about a broken water main. Get in here, Sasuke."
 
 It was a good picture of three people looking in different directions. The fourth came back just in time to pay for it.
 
 ***
 
-The next morning Sasuke went to see about the drain.
+The next morning Sasuke went to the western block to see how they were getting on with the main.
 
-He told himself he needed a hand plane. The carpenter in the western block owed him a turn with it and there were still six doors along the canal that stuck in wet weather.
+He told himself he needed a hand plane. The carpenter there owed him a turn with it and there were still six doors along the canal that stuck in wet weather.
 
 He walked straight past the shop.
 
@@ -88,7 +88,7 @@ The shopkeeper sat up.
 
 The shopkeeper considered this. Then he got his elbows under him again and took back the glass.
 
-The first man came back with a sleepy girl in his arms. He took one look at the pencil marks.
+The first man came back with a sleepy girl in his arms. From the lip of the hole he could see the pencil marks.
 
 "You're not taking that home."
 
@@ -98,11 +98,21 @@ The first man came back with a sleepy girl in his arms. He took one look at the 
 
 "I'll do it," Sasuke said.
 
-He waited until the girl was across the street with the shopkeeper. Then he cut the piece free and showed the man how to bind the ends against the grain.
+The shopkeeper wedged the mirror against a loose cobble and took the girl across the street. By the time Sasuke got down the ladder the patch of light was creeping off the second mark.
+
+"Little to your left," he called.
+
+Across the street the girl pointed at herself.
+
+"Your dad," he told her.
+
+The man at the top of the ladder nudged the mirror with his toe.
+
+He cut the piece free and showed the man how to bind the ends against the grain.
 
 ***
 
-The pipe was ruined for the length of the block. There was enough good stuff in the side streets to run a pair of standpipes, and by noon there were children lined up with buckets and a dog trying to bite the water.
+By noon the water team had run a standpipe into each end of the street from the side mains. The pipe between them was ruined for the length of the block. Children lined up with buckets and a dog kept trying to bite the water.
 
 Minato came out to try the taps. He got wet up to the elbow. The shopkeeper walked him the length of the queue, explaining what it was like to carry a full pail up three flights of stairs with bad knees.
 
@@ -186,7 +196,7 @@ For the second drawing he started with the moon.
 
 ***
 
-The two men had got the bed through the door by the time Minato came looking for them. He waited on the far side of the street while the children asked their questions. The littlest girl wanted to know if it hurt getting out. Her brother wanted to know if the man was dead.
+By the time Minato found them at the district gate, the two men had got the bed through the boardinghouse door. He waited across the street while the children asked their questions. The littlest girl wanted to know if it hurt getting out. Her brother wanted to know if the man was dead.
 
 "No," Naruto said.
 

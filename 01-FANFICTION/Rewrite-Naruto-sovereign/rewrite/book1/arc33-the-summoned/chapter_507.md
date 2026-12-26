@@ -12,7 +12,7 @@ Scraping. A great many feet, walking slowly along the bottom of the sea.
 
 "You hear it," said Mei, beside him.
 
-She stood with her arms folded inside her long blue coat and her auburn hair tied back under a scarf against the wet. She had not been Mizukage for six years, and she still stood on this wall as if she owned it. Chōjūrō had never minded. He had been grateful, mostly.
+She stood with her arms folded inside her long blue coat and her auburn hair tied back under a scarf against the wet. She had not been Mizukage for nine years, and she still stood on this wall as if she owned it. Chōjūrō had never minded. He had been grateful, mostly.
 
 "Yes," he said.
 
@@ -66,11 +66,11 @@ He had chosen them himself, over the last three years, as the war came closer. S
 
 Some had come back from the dead. Some had come back from Cloud, after a long letter and a longer argument. One had come back from a pawnshop in the Land of Rivers, and the man who sold it had cried when he found out what it was.
 
-Nagisa came first, with Kiba's twin blades crossed on her back, a sharp-faced girl of twenty from the fishing villages who had never once in her life been afraid of lightning.
+Ibara came first, with Kiba's twin blades crossed on her back, a sharp-faced girl of twenty from the fishing villages who had never once in her life been afraid of lightning.
 
 Then Sen, small and quiet, with Nuibari's long thread coiled at his hip. Then Daikoku, enormous and slow-spoken, with the axe and hammer of Kabutowari hanging from his belt.
 
-Then Uzushio, gray-haired, the oldest of them, with Shibuki strapped to his back and a pouch of fresh scrolls at his side. Then Kōga, who had walked to Cloud and back on foot to carry Samehada home, and who still had the scars on his hands from the day the sword decided whether it liked him.
+Then Torao, gray-haired, the oldest of them, with Shibuki strapped to his back and a pouch of fresh scrolls at his side. Then Kōga, who had walked to Cloud and back on foot to carry Samehada home, and who still had the scars on his hands from the day the sword decided whether it liked him.
 
 And last, Suigetsu.
 
@@ -98,7 +98,7 @@ But the sea had turned bad two days ago, cross-swells and sudden fog, and the bo
 
 Chōjūrō could not see the cliffs from here. He knew exactly where the shelters were. He had hidden in one himself, in the bad days, when he was six.
 
-"Mizukage," said Nagisa quietly, beside him. "The water."
+"Mizukage," said Ibara quietly, beside him. "The water."
 
 He looked down.
 
@@ -110,7 +110,7 @@ Moored boats tilted as their keels settled into mud. Weed hung dripping off the 
 
 "It's pulling the sea back," Mei said. Her voice was very low. "Something out there is pulling the whole sea back."
 
-"The Tide," said Uzushio. All the color had drained from the old man's cheeks. "One of the Ten. The sea one."
+"The Tide," said Torao. All the color had drained from the old man's cheeks. "One of the Ten. The sea one."
 
 "It isn't the Tide." Mei was staring into the fog. "If the Tide were here we'd be dead already. This is smaller. Something they brought with them." She swallowed. "But it's drawing the water back so the Shells can walk in on dry ground."
 

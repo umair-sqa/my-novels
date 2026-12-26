@@ -104,7 +104,7 @@ Sasuke said nothing. There was no answer to that he could find.
 
 "You've been."
 
-"I've been." Madara paused where the lantern glow began, a stooped dark shape against the lanterns. "Once. I didn't stay long. I'm going back because I want somebody with me who can bring people home." He glanced over his shoulder. "I can only walk."
+"I've been." Madara paused where the lantern glow began, a stooped dark shape against the lanterns. "Twice. I didn't stay long. I'm going back because I want somebody with me who can bring people home." He glanced over his shoulder. "I can only walk."
 
 ---
 

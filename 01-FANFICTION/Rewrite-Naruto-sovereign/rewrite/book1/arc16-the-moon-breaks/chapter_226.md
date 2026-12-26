@@ -1,6 +1,6 @@
 # Chapter 226: The Last Well
 
-*25 June, year twelve. Evening by the clock, though nobody had seen the sky in three days; the well head at the north end of road nine, under the Kōzan mountains.*
+*25 June, year twelve. Evening by the clock, though nobody had seen the sky in two days; the well head at the north end of road nine, under the Kōzan mountains.*
 
 ---
 
@@ -12,15 +12,15 @@ At the center of the room was the well.
 
 It was a black ring of iron as wide as a cart was long, set flush with the stone, with a lid of iron plates over it riveted in a pattern she knew.
 
-Her mother had drawn that pattern on the long-house wall in charcoal, in March, a week before she went down, with her blind eyes closed and her fingers walking over the plaster, so that the Reds would know it when they saw it.
+Her mother had drawn that pattern on the long-house wall in charcoal, in March, with her blind eyes closed and her fingers walking over the plaster. It was the lid of the deep shaft at the Count's Well, where they had kept her. She had never heard of this one.
 
-*Eleven plates,* Haruka had said. *The middle one lifts. The rest are a lie.*
+*He had one mason and one idea,* Haruka had said. *If you ever meet a lid of his, it will be this. Eleven plates.* *The middle one lifts. The rest are a lie.*
 
 Akane counted the plates. Eleven.
 
 "This is it," she said.
 
-Behind her she heard the column come in: boots, lamps, the clink of the Stone picks, Kurogane's low voice placing his samurai at the door. Chōjūrō and his seal masters had caught them up at the second fall, two days back, and they came in now with their boxes on poles and set them down along the curve of the wall and began, without a word, to unpack brushes.
+Behind her she heard the column come in: boots, lamps, the clink of the Stone picks, Kurogane's low voice placing his samurai at the door. Chōjūrō and his seal masters had caught them up at the second fall, the day before, and they came in now with their boxes on poles and set them down along the curve of the wall and began, without a word, to unpack brushes.
 
 Sasuke came and stood beside her. He had the cloth off his left eye. In the lamplight both his eyes were the same dark gray.
 
@@ -48,7 +48,7 @@ She set the lamp down on the floor behind her.
 
 Kurotsuchi came over. "You're climbing four hundred rungs in the dark?"
 
-"Four hundred and twelve," said Akane. "And yes. There's water at the bottom, Mother said, and something that comes out of water. A lamp shows it where you are."
+"Four hundred and twelve," said Akane. "And yes. There's water at the bottom, Hotaru says, and something that comes out of water. A lamp shows it where you are."
 
 Kurotsuchi considered that, and then nodded once, the way people nodded at a thing that made a hard kind of sense, and went back to her people.
 
@@ -134,7 +134,7 @@ Her mother had taught her the count on the long-house porch, in the last week of
 
 *Why threes?* Akane had asked, on the third night.
 
-*Because the Count's men climbed in threes,* Haruka had said. *Because the shaft was built for threes. Because when you are tired, three is a number you can still hold.* Then she had tapped it again, and Akane had counted, and the well went unspoken between them, as it had every night.
+*Because the Count's men climbed in threes,* Haruka had said. *Because his shafts were built for threes. Because when you are tired, three is a number you can still hold.* Then she had tapped it again, and Akane had counted, and the well went unspoken between them, as it had every night.
 
 ---
 
@@ -176,7 +176,7 @@ It got wetter. Warmer. She could hear water now, below her, far off: not running
 
 *Like breathing,* Sasuke had said.
 
-The lock breathed once a month, at the turn. Tonight was the turn. Kurogane's pocket clock had said six when they lifted the plate. The breath would come at the deepest part of the night, Haruka had said in March, when the moon was nowhere at all. She had perhaps six hours.
+The lock breathed once a month, at the turn. Tonight was the turn. Kurogane's pocket clock had said six when they lifted the plate. The breath would come at the deepest part of the night, the monk had said at Iron, when the moon was nowhere at all. She had perhaps six hours.
 
 *Two hundred and fifty-five. Rest.*
 

@@ -108,7 +108,9 @@ That was what he told himself on the second of January, when he woke at four in 
 
 He held no thread. Who stayed and who came home was for others to decide. He sat at a pine table and wrote down what had happened, as exactly as he could, so that it would be known.
 
-Okabe had kept it before him, in the first war. Okabe's hands had shaken by the end, he had heard. Natsu's stayed still. He had wondered for a long time whether that meant something was wrong with him.
+Okabe had kept it before him, for sixteen years. Okabe's hands had shaken by the end. Natsu's stayed still. He had wondered for a long time whether that meant something was wrong with him.
+
+He had knocked on one door since the war began. He had asked Kenzō for it, on the twelfth of December. A boy named Kuroda Haru had opened it with a spoon in his hand, and Natsu had said two names, and then sat with him on the step until it got dark. Haru ate at Sae's table now.
 
 He got up and dressed and went down to the Hall in the dark and sat at his table and read the book through from the start, by lamplight.
 
@@ -122,11 +124,15 @@ Shikamaru dragged a stool to the table and straddled it, chin on his forearms. H
 
 "Ironfall and Saltglass are still dark," he said. "Greenreach. Thunderhead. Sasuke says they're too far for a thread. Ishiki says the only way to reach them is through the thing that ate them." He blew on his tea. "So the six great worlds wait. And your twenty are what we can do."
 
+"And Long Night," said Natsu. It had no line in either book, because nobody lived there. "Four sensors."
+
+"The thing under that ice wakes when a door opens on it. If Sasuke drops a thread down there, he kills all four." Shikamaru looked into his cup. "They've got food for a winter. I told them to sit tight. I hope they're better at it than I am."
+
 "Fifteen," Natsu said. "Fifteen we can do. Five we can't."
 
 Shikamaru was quiet for a moment.
 
-"You'll read the five out," he said. "When it's time. Here, in the Hall. Okabe used to do that in the old war, my father told me. Every name, out loud, where people could hear."
+"You'll read the five out," he said. "When it's time. Here, in the Hall. Okabe used to do that. Every name, out loud, where people could hear."
 
 "Nobody will be here to hear it."
 
