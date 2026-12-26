@@ -1,5 +1,7 @@
 # Ember of Konoha — Saga I, Arc I fresh rewrite v0.4
 
+> Historical snapshot: superseded as the current reading candidate by [Arc I v0.5](ARC-01-REVISION-v0.5-INDEX.md). The original v0.4 manuscripts, plans and reports remain intact. B06 is now approved and the author authorized the v0.5 revision and applicable editorial fixes.
+
 **The Stranger in a Wounded Village · Chapters 1–8 · Days 0–12.**
 Author authorized a fresh rewrite of the entire arc; all previous manuscripts were unapproved. These are eight completely new, unapproved **review drafts**, written from the approved arc plan and AU decisions. The previous v0.3 chapter files remain unchanged as version history; do not treat their prose as current canon or promote these new drafts without author approval. Source base: `e4ca8fc2ce92fc6b65f55e97a36038fc742e737a`.
 

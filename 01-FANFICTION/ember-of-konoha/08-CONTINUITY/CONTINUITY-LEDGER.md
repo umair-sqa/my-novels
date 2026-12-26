@@ -1,6 +1,8 @@
 # Continuity Ledger
 
-> **Active planning update (2026-12-26):** The active planning references are CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.2.md and CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.2.md. The 29-chapter sequence is a working baseline, not a quota. Arc I now spans Chapters 1–8 and has been rewritten as v0.3. The v0.2 text is preserved in Git at 137afec. The earlier Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`. The pre-rebuild Chapters 1–6 from main remain preserved under `10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass.
+**Current Arc I revision controls:** B01–B07 accepted. Ren attempts actual escape after the refused rescue, selectively describes the resonance, and uses bounded negotiated access as the beginning of political leverage. No further experiment; medical/escort stop, withdraw, notify and reassess rule governs recurrence. No compact, pardon, clan appointment or proof of theft in Arc I. Chapter 9's old compact conflict (B22) remains for Arc II; no later manuscript changes.
+
+> **Active planning update (2026-12-26):** The active planning references are CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.2.md and CH01-29-CHRONOLOGY-AND-ENSEMBLE-LEDGER-v0.2.md. The 29-chapter sequence is a working baseline, not a quota. Arc I now spans Chapters 1–8; the current unapproved candidate is [v0.5](../11-REVISION/ARC-01-REVISION-v0.5-INDEX.md). Earlier v0.3 and v0.4 manuscript files remain intact. The v0.2 text is preserved in Git at 137afec. The earlier Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`. The pre-rebuild Chapters 1–6 from main remain preserved under `10-ARCHIVE/ARC-01-PRE-REBUILD-2026-12-26/`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass.
 
 ## Author decisions, 26 December 2026
 

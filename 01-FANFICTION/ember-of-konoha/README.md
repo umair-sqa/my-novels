@@ -5,16 +5,16 @@ Formerly titled *Ember of the Fallen Leaf*. This is the same Ren Uchiha crossove
 [Shared Naruto v1.6.0 and this novel’s AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
 
 - **Folder:** `ember-of-konoha`
-- **Status:** All four Saga I arc directions author-approved; all manuscripts remain unapproved. The author authorized a fresh rewrite of Arc I only. [New Chapters 1–8 v0.4 review drafts](11-REVISION/ARC-01-FRESH-REWRITE-v0.4-INDEX.md). Drafting of later arcs remains paused. Saga II's family/Year 5 milestone is restored; future arcs remain in planning. See the [master chronology](08-CONTINUITY/MASTER-CHRONOLOGY.md).
+- **Status:** All four Saga I arc directions author-approved; all manuscripts remain unapproved. The author authorized a fresh rewrite of Arc I only. [Current Chapters 1–8 v0.5 review drafts](11-REVISION/ARC-01-REVISION-v0.5-INDEX.md). Drafting of later arcs remains paused. Saga II's family/Year 5 milestone is restored; future arcs remain in planning. See the [master chronology](08-CONTINUITY/MASTER-CHRONOLOGY.md).
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** The working 29-chapter baseline is organized into five production arcs under `07-CHAPTERS/`: Arc I (1–8), Arc II (9–12), Arc III (13–20), Arc IV (21–23), and Arc V (24–29). Chapter count is not a quota; arcs may expand or contract when the story requires it. The earlier Arc I v0.3 files in `07-CHAPTERS/` remain unapproved version history; the current replacement candidate is the fresh v0.4 set in `11-REVISION/` on `rebuild/ember-arc-01`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass. All previous chapter approvals remain revoked. The v0.2 drafts remain in Git at 137afec. The earlier drafts are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`; the earlier pre-rebuild Chapters 1–6 remain in their separate archive.
+- **Current manuscript:** The working 29-chapter baseline is organized into five production arcs under `07-CHAPTERS/`: Arc I (1–8), Arc II (9–12), Arc III (13–20), Arc IV (21–23), and Arc V (24–29). Chapter count is not a quota; arcs may expand or contract when the story requires it. The earlier Arc I v0.3 files in `07-CHAPTERS/` remain unapproved version history; the current replacement candidate is the revised v0.5 set in `11-REVISION/` on `rebuild/ember-arc-01`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass. All previous chapter approvals remain revoked. The v0.2 drafts remain in Git at 137afec. The earlier drafts are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`; the earlier pre-rebuild Chapters 1–6 remain in their separate archive.
 
-- **Review status:** Author review pending for all chapters. The fresh v0.4 Arc I drafts have writer checks and no independent pass. Prior v0.3 files remain unapproved, and are preserved separately from the fresh rewrite.
+- **Review status:** Author review pending for all chapters. The revised v0.5 Arc I drafts have writer checks and no independent pass; v0.4 remains preserved as a historical candidate. Prior v0.3 files remain unapproved, and are preserved separately from the fresh rewrite.
 - **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
 
 ## Current work status
 
-Review the [fresh Arc I v0.4 draft index](11-REVISION/ARC-01-FRESH-REWRITE-v0.4-INDEX.md) for all eight replacement chapters, plans, and writer reports. The Jōnin Council meets on Day 5 in Chapter 7 before the negotiated settlement and trial walk. The previous [v0.3 writer report](11-REVISION/ARC-01-WRITER-REPORT-v0.3.md) remains a historical record.
+Review the [current Arc I v0.5 draft index](11-REVISION/ARC-01-REVISION-v0.5-INDEX.md) for all eight replacement chapters, plans, and writer reports. The Jōnin Council meets on Day 5 in Chapter 7 before the negotiated settlement and trial walk. The previous [v0.3 writer report](11-REVISION/ARC-01-WRITER-REPORT-v0.3.md) remains a historical record.
 
 ## Current approval state (2026-12-25)
 
