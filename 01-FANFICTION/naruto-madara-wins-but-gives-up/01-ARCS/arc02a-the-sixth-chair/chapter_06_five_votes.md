@@ -1,8 +1,10 @@
 # Chapter 6: Five Votes
 
-On Monday Okiku came into the music room to speak against him.
+On Monday Okiku came into the music room at the academy to speak against him.
 
-She'd come back upriver to settle the bill for the boats. Naruto had gone down to the landing on Sunday evening to offer her the fare and been told where to put it. The baby had got hold of one of the paper birds and was slowly eating its tail.
+She'd come back upriver to settle the bill for the boats. Naruto had gone down to the landing on Sunday evening to offer her the fare and been told where to put it.
+
+Now she sat under the low end of the string of paper birds. The baby had caught one by the tail and was slowly eating it.
 
 "He'll wave at you," she said. "Very friendly boy. He'll wave and wave and go right on past."
 
@@ -22,11 +24,19 @@ Okiku looked disappointed.
 
 "Everybody would," said the woman from Mist.
 
-The baby got the tail off. A little scramble followed. When Okiku had fished the paper out of his mouth, Shikaku offered to show her what the Leaf was sending down to the fork by way of an apology.
+The baby tore the bird down and got the tail off. A little scramble followed. When Okiku had fished the paper out of his mouth, Shikaku offered to show her what the Leaf was sending down to the fork by way of an apology.
 
 "I'd sooner hear it," she said. "He'll have the rest of the bird if I let go."
 
-Shikaku read it. Somebody in the commanders' office had written it, and his voice got flatter as he went. The first part was all about how Naruto had got the girls out. The next bit was about the boats getting away on time. At the end it said that on a signal from the inn Naruto had sent a shadow clone out to offer assistance and a misunderstanding had arisen.
+Shikaku read it. Somebody in the commanders' office had written it, and his voice got flatter as he went. The first part was all about how Naruto had got the girls out. The next bit was about the boats getting away on time.
+
+He stopped reading.
+
+"Go on," said Okiku.
+
+"On a signal from the inn, Naruto Uzumaki sent a shadow clone out to offer assistance. In the misunderstanding that followed..."
+
+He went back to the first page, then lifted the second to the light.
 
 "Lovely," Okiku said. "Who's going to tell my nephews?"
 
@@ -40,45 +50,89 @@ Shikaku looked at Naruto.
 
 The baby began to cry. Okiku got up and walked him back and forth, patting him very hard on the bottom.
 
-"I mean before the bell," said Naruto. "I went out there before the bell. I told you I went out to ask if they needed help."
+"I mean before the bell. I went out there before the bell."
 
-"You told me you had permission to ask."
+"I know," Shikaku said. "I wrote it down."
 
-"I thought I did."
+He opened his account beside the apology. "Read me the times, Naruto."
 
-Shikaku took his brush to the last part. "How long before?"
+"Six past midnight. Bell at thirty-four past. Twenty-eight minutes early." Naruto bent over the desk to make out Shikaku's cramped hand. "And that was for Hinata. They told me to stay where they could count me."
 
-"Twenty-eight minutes. And you can take the bit out about me getting both girls out. Hinata had the first one. I was standing on the other one's hair."
+"Who changed it?" Okiku asked.
 
-There was a laugh from the benches at the back. Naruto had been trying very hard to forget how many people were sitting behind him. Iruka was there with two of the teachers. The man from the pay office had come to see about the tow bill. Beside him in his good white coat sat Minato.
+A bench scraped at the back of the room. Naruto had been trying very hard to forget how many people were sitting behind him. Iruka was there with two of the teachers. The man from the pay office had come to see about the tow bill. Beside him in his good white coat sat Minato.
 
-"That one's got my name on it," his father said.
+"I sent it back," his father said.
 
-"Yes, Lord Fourth," said Shikaku.
+Okiku went on walking. At the end of the row she turned to come back, and the heel of her shoe squeaked on the boards.
+
+"The commanders wanted to put the whole account up at every crossing. I told them to take out the watch reports and send the inn a short apology with an offer to pay for the damage."
+
+Naruto turned round. "You knew?"
+
+"I read Shikaku's account on Friday night."
+
+"Then why?"
+
+"It says how many men Cloud had on those boats. It says the cook had to stand watch. Would you put that on a wall?"
+
+"No. I'd put the twenty-eight minutes on it."
+
+Shikaku turned back to the sheet headed *River Watch*. He set it aside and ran a finger down the next page. "Both times are in the part they took out. Here's what's left. Innkeeper, gave signal. Naruto Uzumaki, sent one shadow clone."
+
+"In that order?" Naruto asked.
+
+"Okiku's husband first. Then you. Then the ferryman."
+
+He laid the sheet flat. "I gave them a list of witnesses. They've read it as what happened."
+
+Okiku shifted the baby to her other arm. "Will you read the rest?"
+
+Shikaku did. The Leaf wanted the names of the archers.
+
+"That's my brother-in-law's house you're sending the patrol to," she said.
+
+"I asked for the names," Minato said. "I gave no order to go to his house."
+
+"How do you get the names?"
+
+His father opened his mouth. For once Naruto knew exactly what he was going to say. Somebody would go and ask.
+
+"Did you read this one too?" Naruto asked.
+
+"I read the first page. I signed the second where they showed me."
+
+"You signed it without reading what you were sorry for?"
+
+"Yes."
 
 "Has it gone?"
 
 "Yesterday."
 
-Naruto turned round. "You saw the picture!"
-
-"I did. I thought they saw you coming after they'd rung the bell."
-
-"I told you they shot at me!"
-
-"Yes. That's why I asked for the names of the men who did it."
-
 Okiku stopped patting the baby.
 
 "Give me a horse," Naruto said.
 
-"Sit down," said Minato. "I'll have the station send it on ahead. What do you want them to say?"
+"The station can beat a horse," said Minato. "Shikaku, have them hold our letter at the fork. If it's already up, I want the watch to take it down in front of the family."
+
+He looked at Naruto. "What do you want put up in its place?"
 
 Naruto looked at Okiku. She was quite white.
 
-"Say the boys let me off with a warning. Say I promised their aunt I'd wait for the bell and then I didn't. Put my name on that."
+"Say I promised their aunt I'd wait on the steps. I sent a clone out twenty-eight minutes early. When the bell did ring they took Hinata. They told me to stay put."
 
-"And mine," said Minato.
+"And the bowmen?" Shikaku asked.
+
+"First arrow hit the water at the copy's feet. I took it for a warning. That's all I know."
+
+He looked over at his father again. "Take the bit out about me getting both girls out, too. Hinata had the first one. I was standing on the other one's hair."
+
+Nobody laughed.
+
+"Put my name on that."
+
+"And mine," said Minato. "Withdraw the request for names. Make sure they know I signed the first one too."
 
 "Send me a copy," said Okiku. "I'll have it framed."
 
@@ -88,9 +142,9 @@ She sat down again. Her hands were shaking so badly that the teacher next to her
 
 The Cloud officer followed Naruto out into the passage when they broke for tea.
 
-"Your father was very decent about that."
+"Your father could have let the man who wrote it take the blame."
 
-"Yeah."
+"He could've read the damn thing."
 
 "What would you have done if he'd said to let it stand?"
 
@@ -124,7 +178,7 @@ Naruto opened the door. His father was down on his hands and knees helping Okiku
 
 ***
 
-It took the Leaf a good deal longer to say yes than Naruto had expected.
+Back in the music room, it took the Leaf a good deal longer to say yes than Naruto had expected.
 
 Shikaku wanted the Hokage to have first call on him in an emergency. The man from Stone wanted to know which of them had been enjoying a quiet spring. Minato finally asked for enough notice to tell Kushina whether to expect him home for supper.
 
@@ -142,13 +196,17 @@ Shikaku put down his brush. "You know what the commanders are going to say."
 
 "Glad to hear it. Leaf votes yes."
 
-Sand went next. The young man gave up the right to have complaints brought through his own village first. He'd have to explain to a certain captain why a girl from a well could go straight to the Mist.
+Sand went next. "That girl from the well can go straight to Mist. I'll take the complaint from their hands myself and stand beside her when the captain asks who let her in."
 
-Stone would keep the stations open to those complaints all winter. The old man made them wait while he worked out how many horses that would take. He voted yes and sent a boy to sell his carriage.
+"How long can you keep that up?" Shikaku asked.
+
+"As long as I'm here. Gaara gets to decide who does it when I'm gone."
+
+Stone could keep the relay open through winter if he paid for the extra horses out of his own travel money. The old man made them wait while he worked it out. He voted yes and sent a boy to sell his carriage.
 
 "Tell him I want the mare back," he called after him.
 
-Mist offered passage on the mail boats, even to people coming to complain about Mist. "One thing. Somebody offers to open a port if you'll tell them where a beast was seen. What do you give them?"
+Mist offered the spare berths on the mail boats she already ran, even to people coming to complain about Mist. "One thing. Somebody offers to open a port if you'll tell them where a beast was seen. What do you give them?"
 
 "Directions to another port."
 
@@ -170,7 +228,7 @@ He reached into his coat and brought out the drawing from the loft. He'd folded 
 
 He looked over at the benches.
 
-"I'd like the first complaint brought straight to whichever one of us is nearest. The stations can carry it with the medical mail. And you come back here to answer it."
+"Bring the first complaint to whichever one of us is nearest. I'll take it in my medical bag if I have to. And you come back here to answer it."
 
 "I will."
 
@@ -210,9 +268,13 @@ Naruto had meant to ask them how much it paid. He'd promised his mother he would
 
 His voice came out quite ordinarily. He'd thought it might sound different.
 
-His first trip as envoy took him downstairs to the academy gate. Okiku was still there, changing the baby on the low wall.
+His first trip as envoy took him downstairs to the academy gate. Okiku was still there, changing the baby on the low wall. The man from the pay office was counting coins into her open purse.
 
-"How do you want us to get word to you?" he asked her.
+"Both boats," she told him. "You can see both of them on the bill."
+
+He counted out a second little pile. Only then did she pull the purse shut.
+
+"How do you want us to get word to you?" Naruto asked her.
 
 She looked up. "About what?"
 
@@ -238,9 +300,17 @@ Naruto went up two steps.
 
 The boy stayed with him while the ferryman took the pipe over. He had a dirty bit of paper in his hand with a great deal of very familiar writing on it.
 
-"Did he really sign that himself?" he asked.
+"Did the Hokage really sign that himself?" he asked.
 
 "Yeah."
+
+"My dad made them read it twice."
+
+Naruto sat down on the step. "Did he see the first one?"
+
+"Everybody did. They'd got as far as our yard when the man from the station caught up. Dad made them go back and read this one where everybody could hear it."
+
+He folded the paper along a soft grey crease.
 
 "Can he beat you?"
 
