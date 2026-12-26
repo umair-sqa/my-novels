@@ -12,11 +12,11 @@ Okabe had wrapped the register in oilcloth twice and tied it with string, and he
 
 "Then I won't let go."
 
-They stood together on the mark at the center of the Gate Hall floor, a ring of black script painted into the boards. Dawn came gray through the high windows. The long table had been pushed back against the wall.
+They stood together on the mark at the center of the Gate Hall floor, a ring of black script painted onto the flagstones. Dawn came gray through the high windows. The long table had been pushed back against the wall.
 
 Sakura was there with her bag, because a medic went with every first trip. Two of Masu's boys were there with a crate of bolts. Nobody else had come to see a clerk go up.
 
-Okabe was fifty-one. He had never been higher than the roof of the bench house, and that once, to fix a slate.
+Okabe was sixty-seven. He had never been higher than the roof of the bench house, and that once, to fix a slate.
 
 "Breathe out first," said Sakura. "All the way out. Then in, when your feet are on the floor up there. Your ears will hurt. Swallow."
 
@@ -118,7 +118,7 @@ Under Okabe's boots, the rock groaned.
 
 He felt it through the rung and through his legs. A deep slow sound, like a ship's timbers in a swell, coming up from the anchor room below.
 
-Both stones were pulling on the tube now, and the tube was pulling on both stones, and the only thing holding Station Two together round that pull was a ring of black steel Masu had poured in a sand pit in Greenreach in the spring.
+Both stones were pulling on the tube now, and the tube was pulling on both stones, and the only thing holding Station Two together round that pull was a ring of black steel Masu had poured in a sand pit at Tōgeshita in the spring.
 
 The groan went on.
 
@@ -180,22 +180,20 @@ The boy stood at the end of the desk and watched him turn the pages.
 
 "Name," said Okabe.
 
-"Gorō. Of the Grass. I came over the border in the spring with my uncle."
+"Sōji. Of the Grass. I came over the border in the spring with my uncle."
 
 "Element?"
 
-"Earth. A bit." Gorō rubbed the yellow bruise. "A small bit, so far."
+"Earth. A bit." Sōji rubbed the yellow bruise. "A small bit, so far."
 
 Okabe let that pass. The law said only that a register should hold what was true, and it was true.
 
 "Why?" he said.
 
-Gorō blinked. He hadn't expected the question. He stood and thought about it with his hands hanging, and Okabe waited, as he waited for every witness.
+Sōji blinked. He hadn't expected the question. He stood and thought about it with his hands hanging, and Okabe waited, as he waited for every witness.
 
-"At home," said Gorō slowly, "everybody said the sky was the one place nobody could take off you. Then the scouts came down out of it." He swallowed. "I'd like to be standing up there next time. Where they come from."
+"At home," said Sōji slowly, "everybody said the sky was the one place nobody could take off you. Then the scouts came down out of it." He swallowed. "I'd like to be standing up there next time. Where they come from."
 
 Okabe wrote that too, small, in the margin.
 
 He dipped his brush. Out past the high window, over the quarry hill, the stars were coming out. Twelve of them, tonight, moved where no stars had been in the spring, going slowly round the world in a long bright line. He knew each of them by name. He had written every one.
-
-Okabe wrote the twelfth name and blotted it.

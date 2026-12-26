@@ -192,7 +192,7 @@ At the door he stopped on the sill and came no further.
 
 "Uzumaki," he said.
 
-Naruto was sitting up in bed eating his fourth bowl of rice. He put the bowl down.
+Naruto was sitting up in bed eating his fourth bowl of rice. The third had gone to his son, who was asleep across his feet with grains in his hair. He put the bowl down.
 
 "Old man."
 

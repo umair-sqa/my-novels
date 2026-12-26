@@ -152,7 +152,11 @@ Suzu shut her eyes. A thin white line formed under her fingertips on the iron. S
 
 "Deep."
 
-Chōjūrō studied the seal. "Kanoe said the body came here unstamped. This is the far spit."
+Chōjūrō studied the seal. "Kanoe said a shaft. Your father's prisoner said this one." He pushed his glasses up. "He asked for one thing in exchange. He wants to know if Shinjirō remembers his name."
+
+"Does he?" said Suzu.
+
+"He said it before I'd finished asking."
 
 Akane touched the fork to the iron. "Then this is the place."
 
@@ -339,3 +343,35 @@ Akane's eyes went over Chōjūrō, the girl, the rope and the rungs, and the lon
 Then she looked down.
 
 The black water rose under the shelf, found the edge of the ice, and touched it.
+
+The ice rang. It was one clear note, like a cup set down on stone.
+
+"Up," Akane said. "Now. We're not packing anything."
+
+Chōjūrō shouted, and the blue platform came off the shelf with the cradle rocking on it. The old stone broke where it had been resting and went into the black without a splash.
+
+"Ropes!"
+
+Akane threw the first line over her shoulder and took the rungs. Her boots slipped on the wet iron, and she hauled anyway, hand over hand, with the weight dragging at her collarbone. Below her Chōjūrō climbed one-armed, holding the sword flat over his head like a tray, and his glasses were gone.
+
+"Suzu!"
+
+The girl was still on the floor. The water was over her ankles. She had bent down and put both bare hands into it.
+
+"It's following her," she called up. Her voice was very steady. "It knows her. I think it's owed her for a long time."
+
+"*Suzu.*"
+
+Frost shot out from her fingers. It skated across the black and stopped, as it had stopped at her mother's ice. For one breath nothing held. Then the white caught on something, an old seam of cold low in the wall that was no work of hers, and it ran round the shaft from there and closed.
+
+Her knees folded. Akane was already coming down. She got a fist in the collar of both coats and pulled.
+
+She never could say afterward how they got to the top. She remembered the lamp going out. She remembered counting rungs aloud, and a smaller voice counting with her. She remembered gray light on Chōjūrō's bare, streaming face, and the slab grinding across, and all three of them lying on it with their hearts knocking against the stone.
+
+The cradle stood by the wall. Inside the ice, the woman's hair had not moved.
+
+Under Akane's cheek the slab was cold. She held her breath, and she felt the water arrive on the other side of it. It pushed once, gently, and went no higher.
+
+Then something down there sounded four notes, very faint: low, and up, and down, and down.
+
+Suzu shut her eyes. "That isn't her," she said.

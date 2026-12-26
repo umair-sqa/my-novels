@@ -32,7 +32,7 @@ An old man in Leaf green, very straight, with a cane.
 
 "Have you seen a medic this winter?"
 
-"I've seen three." He held out his paper. It had three stamps on it. "I'd like to be able to light my own stove before I die. My granddaughter can."
+"I've seen three." He held out his paper. It had three stamps on it. "I'd like to be able to light my own stove before I die. My grandson can."
 
 Tane read the paper twice. Then she wrote him into the book, *Hidemi, Leaf, 71, three stamps, White first,* and gave him a token for the eighth night, and moved on.
 
@@ -42,7 +42,7 @@ The numbers wore on Okabe. Tane could see it on him by the middle of the month, 
 
 There were two people in the world who could light a network. Naruto, and Karin.
 
-Naruto could do forty in a night if he was careful and Tane stood at his elbow and stopped him.
+The law said twenty. For February, and only February, the bench had signed a paper that let Naruto do forty, if he was careful and Tane stood at his elbow and stopped him.
 
 Karin could do twenty, and slept until noon afterward with her hand pressed flat over her own breastbone, and wouldn't talk to anybody before she'd eaten. Sixty a night. Four nights a week, because Tane wouldn't let either of them go more than that, and nobody, not even Naruto, argued with Tane about the green book.
 

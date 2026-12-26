@@ -148,7 +148,7 @@ He came the last two paces and put his arms around his grandfather's narrow crac
 
 Over Konohamaru's shoulder, he watched the stone wave begin to turn.
 
-It came as the end of a long fight always came: all at once, after forever. One moment the stone wave was still pushing into the spikes. The next it was going backward. Shells didn't run. They turned, slowly, rank by rank, the faceless heads swinging round, and walking away from the land and the barley, back across the trampled field.
+It came as the end of a long fight always came: all at once, after forever. One moment the stone wave was still pushing into the spikes. The next it was going backward. Shells didn't run. They turned, slowly, rank by rank, the faceless heads swinging round, and walked away from the land and the barley, back across the trampled field.
 
 Toward the south. Toward the river at the bottom of the valley.
 

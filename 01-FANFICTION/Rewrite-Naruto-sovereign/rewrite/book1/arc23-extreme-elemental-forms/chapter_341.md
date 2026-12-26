@@ -177,5 +177,3 @@ Toki sat and counted what he would have to write tonight. The shelf. The Eel. Th
 He knew already which line he would leave out.
 
 They went home in the afternoon, through the ring, with the frame carried between Shōta and Bunta and Kakashi walking slowly between Haru and Hikaru. Toki went last.
-
-He kept his right hand closed the whole way back.

@@ -26,7 +26,7 @@ The cup clicked against the saucer. "Everyone useful is. Useless people float." 
 
 "We haven't drunk," Naruto said.
 
-"A figure of speech. Forgive me. My hands are not steady tonight." The admission sat oddly clean in the polite room. "There is a hand above my hand. When it closes, I count faster. When it opens, I sleep badly. Last night it spoke through a thrall and called you Keeper. I would like to buy peace before it speaks again."
+"A figure of speech. Forgive me. My hands are not steady this morning." The admission sat oddly clean in the polite room. "There is a hand above my hand. When it closes, I count faster. When it opens, I sleep badly. Last night it spoke through a thrall and called you Keeper. I would like to buy peace before it speaks again."
 
 Sasuke's mouth flattened. "Buy."
 
@@ -166,10 +166,6 @@ Naruto's grin came back crooked. "Thieves."
 
 They cut through a side lane to avoid the chalk runners. A woman emptying fish guts watched Sasuke's bloody collar and made a sign against bad luck. Naruto waved at her. She did not wave back. She closed her shutter.
 
-"Friendly," Naruto said.
-
-"Counted," Sasuke said.
-
 At the corner by the salt houses they passed Mika's kind of tarp, empty now, board gone. Someone had chalked a fresh empty circle on the wall where the tarp had been. Sasuke touched it and felt the script whisper *ours* and pulled his hand away before the eye opened.
 
 "They're marking absences now," Naruto said.
@@ -204,6 +200,6 @@ Saeko, listening from the crane, snorted. "If you die in that cellar I keep your
 
 Toma, from his pile, lifted the boat hook in salute. "Bring me back a piece of that stone. I'll break it myself."
 
-Naruto watched the boat go until its lamp was a yellow pin on the black water. Then he turned out his pockets on the dock, two coins and a ration pill and a frog purse gone thin at the seams, and counted them twice.
+They ate what Saeko gave them, sitting on upturned crates out of the wind. It was cold rice and smoked eel. Naruto chewed and watched the light go off the water, and for once he had nothing to say about the food.
 
 The priced page crackled against Sasuke's chest when he breathed. Naruto's name was on it, written small and careful, with a number beside it.

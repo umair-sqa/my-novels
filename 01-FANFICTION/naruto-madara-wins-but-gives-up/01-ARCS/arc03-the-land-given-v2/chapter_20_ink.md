@@ -1,6 +1,6 @@
-# Chapter 18: Ink
+# Chapter 20: Ink
 
-There was one door left.
+There was one door left in the Uchiha district.
 
 He found a dry length of pine under the eaves and cut a new board to replace the one he'd split. The hinges took the screws as if they'd been waiting for them, and when he swung it, it closed with hardly a click.
 
@@ -155,67 +155,3 @@ The clerk's brush scratched.
 He signed.
 
 Nobody clapped. The ink took a long time to dry, and they all sat there and watched it.
-
-***
-
-"He left," said Minato.
-
-"I know. I walked him to the gate." Naruto was sitting on the edge of the table, among the cups. It was evening, and the lamps were coming on down the hill. He had a hammer across his lap. "He took a shovel. He took *six* shovels. They came with the Fire Daimyō's tea things. There was a bow on them."
-
-Minato lowered himself into the chair beside him. He took off the hat and set it on the treaty. Without it, you could see where it had pressed a line into his forehead.
-
-For a time they listened to the building creak.
-
-"Did we do right?" said Naruto.
-
-"I don't know."
-
-"You've got to stop hanging out with him."
-
-It surprised a breath of laughter out of his father. It didn't last. Minato was turning the hat a little, back and forth, by its brim.
-
-"I watched her strike out a clan today," he said. "There are two names on the first page of that book, side by side. The First wrote them himself. It has to be red, she told me. There's a rule about it. In eighty years nobody had ever needed to look it up."
-
-"He'd let me in," said Naruto. "He said so."
-
-"I know. I'm glad. I was thinking about who comes to read that page after me, and what they'll suppose we did." His thumb had stopped on the brim. "They won't have to suppose. I put the money in too, and the scrolls. I wrote it underneath."
-
-Naruto thought about that. He rubbed at a spot on the hammer.
-
-"That's good, Dad," he said.
-
-"It's late."
-
-He was silent for a bit.
-
-"You haven't asked me," he said. "You asked the others. That morning. You looked at each of us, and you never came back and asked me why I didn't speak."
-
-Naruto's thumb went along the handle of the hammer.
-
-"I figured you'd tell me," he said. "If it was good."
-
-A cart rattled by in the street. Minato let it pass.
-
-"Your mother was in the kitchen," he said. "That's all I had in my head. I saw that line at the bottom of the page, and I thought, she's in the kitchen, and she's singing. I had been alive for nearly eight months. I didn't have one thought about what was fair." He was speaking to the hat. "I used to believe I was braver than that."
-
-He seemed to have finished. His shoulders had come down, and he sat there like a man who'd put a load on the ground and was not certain he would be allowed to leave it.
-
-Naruto sniffed. He wiped his nose on the back of his wrist.
-
-"She's really off-key," he said thickly.
-
-"She's dreadful."
-
-"She made me eat *greens*, Dad."
-
-He shoved over along the table, cups and all, until his shoulder ran into the side of his father's head, and he left it there. Neither of them could see the other's face like that. It was probably as well.
-
-"You should've said it," Naruto told the window. "Somebody should've."
-
-"Yes."
-
-"So next time say it."
-
-"Yes," said Minato.
-
-Far down the hill, at the edge of the village, there was a street where no lamps were lit. You could just make out the doors. They were all shut, every one, and they were all quite straight.

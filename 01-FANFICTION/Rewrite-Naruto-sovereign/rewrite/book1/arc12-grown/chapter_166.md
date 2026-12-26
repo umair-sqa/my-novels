@@ -56,7 +56,7 @@ A clerk brought more. Shikamaru drifted in behind the clerk with a brush case an
 
 "You are early," Naruto said.
 
-"You are loud," Shikamaru said. "Same as always. Minato asked me to sit the land packet with you before council. Homura filed a note on the strip's winter clinic hours."
+"You are loud," Shikamaru said. "Same as always. Minato asked me to sit the land packet with you before council. Homura sent a note on the strip's winter clinic hours."
 
 "Sakura sets those hours."
 
@@ -104,7 +104,7 @@ He stole one more orange segment for the road into the hall and wiped his hands 
 
 By early afternoon, the council hall held its cool polish against the May glare and kept its long table in shadow.
 
-Minato took the chair at the far end. Beside him the hat waited on its wooden stand. Homura Mitokado filled the place on Minato's right hand, papers spread, glasses low on his nose. Hair thin and white at the temples. The seat that used to hold Koharu sat empty. Nobody put papers on it.
+Minato took the chair at the far end. Beside him the hat waited on its wooden stand. Homura Mitokado filled the place on Minato's right hand, papers spread, glasses low on his nose. Hair thin and white at the temples. Koharu's seat sat empty. She was home with a bad chest, and had sent word that she expected to read every page.
 
 Naruto took the chair two places down. Land packet under his palm. He kept his shoulders easy so the room would read calm before anyone started a fight.
 
@@ -128,7 +128,7 @@ Naruto started to answer, stopped, then nodded once. "Deal. Rider same week. Pap
 
 Homura's mouth twitched, almost a smile, gone before it settled. "Acceptable."
 
-They moved through river taxes and a border post that wanted more lanterns. Naruto answered loud when the room went soft, and short when Homura tried to stretch a sentence into a net. Minato let him. The empty chair stayed in the corner of Naruto's eye. A missing seat. A habit of talking around the gap.
+They moved through river taxes and a border post that wanted more lanterns. Naruto answered loud when the room went soft, and short when Homura tried to stretch a sentence into a net. Minato let him. The empty chair stayed in the corner of Naruto's eye. Homura kept pausing for it, out of fifty years' habit.
 
 When the last motion closed, Homura stacked his sheaf with care. The edges lined. His fingers shook once and then held still.
 

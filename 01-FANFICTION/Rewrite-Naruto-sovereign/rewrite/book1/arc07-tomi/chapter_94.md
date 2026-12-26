@@ -178,7 +178,7 @@ Later, under the lean, Naruto whispered to the dark where Kurama listened. "She'
 
 Naruto slept. He dreamed of Akane's fork and a woman with her eyes who had been missing too long, and he woke ready, boots already reaching for the ice before his mind finished the dream.
 
-They rested one noon in the lee of a pressure ridge and argued about clause nine and never once said the date out loud.
+They rested one noon in the lee of a pressure ridge and argued about clause nine.
 
 "September," Naruto said. "Border stone. You still make it if we don't marry the ice."
 
@@ -190,17 +190,17 @@ Kirie listened, head tilted. "The Count prices greed too. Bring more than greed.
 
 "Later," Sasuke agreed, jaw tight on the word.
 
-On a morning when the ice ahead went from white to a dirty glass over dark, Sasuke stopped so suddenly Naruto walked into his back.
+On a morning when the floes ahead went from white to a dirty glass over dark, Sasuke stopped so suddenly Naruto walked into his back.
 
 "What."
 
 Sasuke's eye was wide, blood dry to the jaw. "Thread field. Dense. Up."
 
-Naruto followed the line of his stare. Beyond the last plates the water opened black and still. In it, far enough to be a rumor and close enough to be a destination, something pale stood open to the sky. A ring. A mouth. A Well.
+Naruto followed the line of his stare. Beyond the last plates the water lay black and still. Past it, where the sky came down, there was a line of true ice, and on the line a light. It was yellow, and it swung a little, as a lamp does when somebody is carrying it.
 
-Kirie's breath fogged. Her wrapped hand twitched and she locked it down. "There."
+Kirie's breath fogged. Her wrapped hand twitched and she locked it down. "The lamps," she said. "The Well's behind them. Days yet."
 
-Toma planted the boat hook butt-first in the ice. "We go."
+Toma planted the boat hook butt-first in the ice. "Then we go back for the good boat."
 
 Naruto put his fist against Sasuke's shoulder, firm, warm.
 

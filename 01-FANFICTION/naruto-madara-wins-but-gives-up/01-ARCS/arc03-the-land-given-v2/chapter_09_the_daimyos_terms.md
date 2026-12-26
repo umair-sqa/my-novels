@@ -8,6 +8,8 @@ The Fire Daimyō was feeding his birds, and he did not turn round.
 
 "I was. And now you come to take away a piece of my country."
 
+He had come to the capital while the survey party went south with its string. Two men had to sign that land away, and somebody had to go and ask them.
+
 It was a long, bright room in the Daimyō's palace, and it smelled of seed and droppings. The lord of the Land of Rivers sat at the far end of it on a stool. He'd ridden three days to be here, and he was thin, sour and yellow with the journey. No one had offered him a cushion. The two rulers had each explained to Minato, privately, that they wouldn't share a table with the other.
 
 So he had put the records on the floor. He knelt beside them, and after a while they had both had to come over.

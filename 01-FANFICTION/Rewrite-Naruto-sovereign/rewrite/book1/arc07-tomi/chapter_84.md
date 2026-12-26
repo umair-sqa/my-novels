@@ -146,23 +146,25 @@ A runner went up the Stair House stair with a sealed packet and did not come dow
 
 Sasuke exhaled through his nose. The fog beaded on his lashes.
 
-He thought of the land's border stone and Kenzō standing there with a spear too tall for him. He thought of Suzu's four notes in the dawn yard. Then he put those thoughts away because this roof had no room for them, only for the door and the bell and the woman behind the curtain he had not yet seen clearly.
+Across the lane a window was lit in one of the row houses, and they could see straight down into it. A woman was putting two boys to bed. She did it like anyone. She washed their necks. She got one of them into his shirt and had to go after the other.
 
-Cold worked into his elbows. He shifted once and felt Naruto shift with him, matching without looking, the old field habit. Somewhere a dog barked at the sleepers before they had even begun to walk, then went quiet, wiser than the town.
+Then she took a length of net cord off a nail, and tied the big boy's ankle to the leg of the bed, and the little one's ankle to the big boy's.
 
-Naruto nudged his elbow. "You still bleeding."
+Naruto had stopped talking.
 
-"Stop counting my blood."
+She tested the knots with her thumb.
 
-"Somebody has to."
+She sat down against the door, on the bare boards, and wound the end of the cord three times round her own wrist. There was a pale ring on the inside of it. One of the boys said something, and she laughed. She leaned over and pinched out the lamp.
 
-Sasuke almost snapped, then held it.
+"She does that every night," said Naruto.
 
-The cloth Naruto had given him was already stiff with red. He folded a clean edge and held it to the lid.
+"Yes."
 
-Somewhere under the ache, under the letter against his chest, under clause nine and the barefoot tracks and Mika's supper warning, a cleaner thought sat. Get her out. Burn the books if he had to. Make the Tallyman explain the leashes before the ice took the ends out of reach.
+"She does that every night, and in the morning she guts fish."
 
-From the Stair House came a faint sound of chalk on slate. Children counting in their sleep, or something older teaching them. Naruto's shoulders went tight. Sasuke watched the upper door until his vision swam and made himself blink.
+Sasuke didn't answer. He was thinking of the long house, and of Suzu, who kicked off her blankets, and of how he'd stood in the door of it some nights with nothing to do there. It had never once struck him to count that as luck.
+
+From the Stair House came a faint sound of chalk on a slate. It was going very fast.
 
 "After the walkers," Naruto said. "We go for the books."
 

@@ -50,11 +50,11 @@ Kakashi tucked the slate inside his vest without a word and came to stand by the
 
 The Purples came next, six of them, in their gray coats with the purple band at the collar. Shōta and Bunta with the ring frame between them on poles, the light one, for setting a return road on the far side. Haru with the packs. Noriko with Minato's marked kunai in a roll of leather, two dozen of them.
 
-Hikaru, from the Cloud intake, a tall girl who had come through her Kindling in March and turned out to throw lightning off both hands. And Yuuto, who never said much, carrying water.
+Hikaru, from the Cloud intake, a tall woman who had thrown lightning off both hands since she was nine. And Yuuto, who never said much, carrying water.
 
 Toki came last.
 
-He came in at a run, as he came everywhere, and stopped at the bay with his breath smoking. He had been Cloud's inspector on the land since its first year and its envoy for three, a lean man with gray coming in at the edges of Cloud's fair hair, and he still moved like someone half his age.
+He came in at a run, as he came everywhere, and stopped at the bay with his breath smoking. He had been Cloud's inspector on the land since its first year and its envoy for three, a lean man a little short of thirty, all wire, and he had never learned to stand in one place.
 
 He had his pack on one shoulder. He had his right hand in his coat pocket.
 

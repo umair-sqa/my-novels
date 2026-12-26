@@ -153,7 +153,7 @@ Karin had moved upwind of the monk without seeming to think about it, and stood 
 
 "Yes I do." She pushed her hair off her face. "If it moves inside him, I want to know before you do."
 
-The monk sat by the stone with his eyes open now, gazing up the south road. His fingers rested on the beads in his lap, moving once every few breaths. His back stayed straight under the patched gray robe, and his gaze never once left the road.
+The monk sat by the stone with his eyes open now, gazing up the south road. He sat as he had sat for an hour, with his bare soles turned up to the sun. His back stayed straight, and his gaze never once left the road.
 
 "How long," Hayato said, "have you been looking for him?"
 
@@ -170,7 +170,7 @@ Karin's hand went to the cuff on her own wrist. It was a gesture Hayato had seen
 
 The monk was silent a while. Then his gaze went past Hayato, up the road, toward the land and its roofs and the thin smoke going up from the long-house chimney.
 
-"No," he said again. "But I know it. I know what it wants and I know who it serves. I have known it longer than your grandfathers' grandfathers have been in the ground." He turned the beads in his fingers once. "That is why I came. I can tell your man with the eye what it is. And what it is for. And where it is going."
+"No," he said again. "But I know it. I know what it wants and I know who it serves. I have known it longer than your grandfathers' grandfathers have been in the ground." He brushed an ant off his knee. "That is why I came. I can tell your man with the eye what it is. And what it is for. And where it is going."
 
 "Why would you?"
 

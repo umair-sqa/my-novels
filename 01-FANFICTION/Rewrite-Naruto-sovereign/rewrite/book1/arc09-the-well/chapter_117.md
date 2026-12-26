@@ -50,7 +50,11 @@ Recovered. Held. Written dead so Leaf would stop looking.
 
 She had walked north in chains that did not look like chains. Soft rope. Soft words. A brand cut into her left palm while she kept her face empty, Root-clean, eyes on the far wall.
 
-She had counted every stair of this shaft since the day they put her under it. Up meant food. Down meant questions. Middle meant the Matron's soft shoes and a winter without her daughter's name.
+She had counted every stair of this shaft since the day they put her under it. Up meant food. Down meant questions. Once a month, when the moon was round, down meant all the way down, to the black water, and a man with a lamp who asked what she had heard.
+
+Middle meant the Matron's soft shoes and a winter without her daughter's name.
+
+She would not mention the black water to rescuers. It was the sort of thing people made plans about.
 
 On quiet nights she counted the Matron's steps twice, once going and once returning, to be sure the woman had not stopped at a different cell. On loud nights she counted the branded boots that dragged sleepers past her door toward the water.
 
@@ -254,9 +258,9 @@ Sasuke did not promise. He put himself between her and the stair mouth, blade al
 
 She told them the rest while she still had time to tell it.
 
-How Root had written her mission in tidy columns that seemed kind. How the bathhouse man had paid in sealed jars and Leaf silence. How the Matron had come down each winter with a soft voice and a question she never answered, asking for a daughter's name because a name unlocked doors.
+How Root had written her mission in tidy columns that seemed kind. How the bathhouse man had paid in sealed jars and Leaf silence. How the Matron had come down each winter with a soft voice, and how Haruka had asked her, every winter, for her daughter's name.
 
-"I never gave it," Haruka said. "Names are for the living who can still walk out."
+"She never gave it," Haruka said. "Names unlock doors, she told me. They are for the living who can still walk out."
 
 Naruto's fists tightened at his sides.
 

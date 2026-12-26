@@ -14,7 +14,7 @@ It opened wide, top to bottom, and gray dust came pouring out of it in a long gr
 
 Then Sasuke came out.
 
-He came out walking. He had Madara's arm across his shoulders and Madara's weight on his hip, and he was half carrying, half dragging the old man, and his left eye was a wet red hole in his face. He took three steps onto the trodden ground and stopped.
+He came out walking. He had Madara's arm across his shoulders and Madara's weight on his hip, and he was half carrying, half dragging the old man, and his left eye was swollen shut under a crust of dust. He took three steps onto the trodden ground and stopped.
 
 "She's coming," he said.
 
@@ -46,7 +46,7 @@ The third eye at her brow was open and red, and the two pale ones were open too,
 
 Her mouth had gone thin, and the skin around her eyes had drawn tight.
 
-Behind her, the bark was split in long gray cracks where the threads had gone. Hundreds of them. The trunk had taken a night of hammering, and it showed.
+Behind her, the bark was split in long gray cracks, hundreds of them, one for every cord he had cut in the night. It showed.
 
 She laid one palm on the nearest crack.
 
@@ -124,7 +124,7 @@ She had not moved from the seam. She stood with one hand still out toward the ba
 
 "Again," said a voice by his ear.
 
-He jumped. Kakashi was crouching beside him in the barley, one plain eye on the trunk, his mask pulled up to the bridge of his nose. He looked tired. He had carried people out of a frozen world two at a time and then sat up all night reading names, and it was all there in his face.
+He jumped. Kakashi was crouching beside him in the barley, his eyes on the trunk, his mask pulled up to the bridge of his nose. He looked tired. He had carried people out of a frozen world two at a time and then sat up all night reading names, and it was all there in his face.
 
 "She can't come past the shadow," Kakashi said. "Look at her feet."
 
@@ -164,6 +164,8 @@ Hinata ran down the east lane with Neji at her shoulder.
 
 They had been at the long-house since midnight, with Akane and the yard gate and the walkers who would not stop trying for Kaito. Naruto knew that from a clone's memory. He knew Hinata had not slept. He could see it in how she ran, a little heavy on her left foot, her hair coming loose from its tie.
 
+Their son was a year old and safe in Konoha with her father, and she had not said his name since the third.
+
 She pulled up where the barley gave way to beaten earth. The veins stood out round her eyes.
 
 "Naruto. The bark is thinnest where the light is." She pointed without lowering her hand. "There, by the second root. There, above it, where the old crack is. Her chakra runs close to the surface there. She's spread too thin."
@@ -198,7 +200,7 @@ Neji stood half a step in front of her with his palms open, and every bone that 
 
 Naruto, between clones, caught sight of his face once. It was calm. It was almost happy. Naruto had known him since they were both small and angry, and had never once seen that face on him in a fight before.
 
-Out in the barley, Okabe was reading names again. Naruto could hear him between blows. Flat, clear, a clerk's voice. And Sasuke behind the border stone, kneeling over the book with his hand on the page, his bloody eye shut and his good eye open.
+Out in the barley, Okabe was reading names again. Naruto could hear him between blows. Flat, clear, a clerk's voice. And Sasuke behind the border stone, kneeling over the book with his hand on the page, his bad eye shut and his good eye open.
 
 ---
 

@@ -118,7 +118,7 @@ They were coming. They had seen the door. They were pulling themselves toward it
 
 The scream got higher.
 
-Her ears hurt. Her chest hurt. There was a pressure behind her eyes and a taste of iron at the back of her throat. The warmth was going out of the room, fast, as it had gone out of the Greenreach cold store once when the door was left open.
+Her ears hurt. Her chest hurt. There was a pressure behind her eyes and a taste of iron at the back of her throat. The warmth was going out of the room, fast, as it had gone out of the Tōgeshita cold store once when the door was left open.
 
 Below her were the middle room and the bottom room and seven more people. Behind her the rock was splitting.
 

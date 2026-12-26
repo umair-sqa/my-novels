@@ -14,6 +14,12 @@ Then Kurama said, inside him, wide awake and very quiet, *Brat. Get up.*
 
 He opened his eyes.
 
+They had known somebody was coming. Since Toki got home there had been two Purples on the porch and his father's ink on every window frame, and Sasuke had slept three nights in his boots in the house across the road. Their son had been sent to sleep at Kushina's, and had complained about it.
+
+Kakashi had said to leave the white tree standing. It was the one place they knew the man would have to sit still.
+
+Nothing had crossed the fence. Nothing had needed to.
+
 The bedroom was dark. The window was a gray square. Hinata was breathing slow against his neck. Nothing had changed, nothing was wrong, except that when he moved his left hand, the gray one, he couldn't.
 
 He tried again. The fingers stayed where they were, on the blanket, curled.

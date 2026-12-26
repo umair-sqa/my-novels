@@ -134,7 +134,7 @@ Naruto picked the unlit lantern up off the stone and turned it in his good hand,
 
 Ishiki was quiet a moment.
 
-"I have sat on your stone for two years," he said. "I've eaten your rice and taught your clerk my letters and let your medic put her hands on me. I told your Council where my people keep their fields." He moved the stick in the dust. "If they find me here, they won't ask where I'm standing. They'll know."
+"I have sat on your stone for four years," he said. "I've eaten your rice and taught your clerk my letters and let your medic put her hands on me. I told your Council where my people keep their fields." He moved the stick in the dust. "If they find me here, they won't ask where I'm standing. They'll know."
 
 Naruto nodded slowly, and set the lantern down.
 

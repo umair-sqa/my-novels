@@ -38,9 +38,9 @@ On the rear bench, three pairs of old sandals scraped the stones.
 
 Evening rain beat louder on the roof of the registry hall, and the lamp flame leaned sideways in a wet draft. Every top vent stood open.
 
-Hata stood first from the rear bench, smoothing gray cuffs across broad wrists. Noda rose behind him, white bristles cut short over both ears. Gōda pushed up last and bent his dry hands until two knuckles clicked.
+Hata stood first from the rear bench, smoothing gray cuffs across his wrists. Noda rose behind him, white bristles cut short over both ears. Gōda pushed up last and bent his big hands until two knuckles clicked.
 
-All three crossed the stones and halted on the far side of the pine counter. Hata set broad fingers near the open register. His ivory ring clicked once against the grain.
+All three crossed the stones and halted on the far side of the pine counter. Hata set two fingers near the open register. His ivory ring clicked once against the grain.
 
 "Clean writing," Hata said. "The mother's parish holds ink again. Who answers for the blank box beneath her?"
 

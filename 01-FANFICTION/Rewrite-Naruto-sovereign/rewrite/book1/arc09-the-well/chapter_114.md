@@ -154,13 +154,13 @@ Sasuke kept his eyes on the carved night and forced his feet to finish the circu
 
 Haruka was below. The great ledger was below. The date on the rim said they were already late in the only measure that mattered.
 
-He stopped at a section where five lines met in a star of grooves around the deep night. His glove hovered. He kept from touching. The Rinne Sharingan read the count down to days he could hold in one hand.
+He stopped at a section where five lines met in a star of grooves around the deep night. His glove hovered. He kept from touching. The Rinne Sharingan read the count down to a few short weeks.
 
 A flake of old oil clung to his glove tip from a groove he had brushed. He rubbed it off on his cloak and left a dark smear. The smear smelled faintly of fish lamp and iron.
 
 Naruto leaned in. "Sasuke. Talk to me. How many nights."
 
-"Few," Sasuke said. "Enough to run. Too few for comfort."
+"Under thirty," Sasuke said. "Enough to run. Too few for comfort."
 
 "I never get comfortable. It's a lifestyle."
 

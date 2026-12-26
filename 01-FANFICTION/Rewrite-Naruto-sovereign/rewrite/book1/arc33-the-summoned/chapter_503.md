@@ -4,7 +4,7 @@
 
 Madara knew he was coming before Shinjirō said a word.
 
-He had felt the binding wake the morning before, from the far side of the moon, three hundred thousand miles away. It had come to him through the floor of the post and the soles of his feet and up his spine, a faint cold pull, eleven threads lighting at once on the world below.
+He had felt the binding wake the morning before, from the far side of the moon, two hundred thousand miles away. It had come to him through the floor of the post and the soles of his feet and up his spine, a faint cold pull, eleven threads lighting at once on the world below.
 
 And among the eleven, one he knew. It had been familiar to him since he was a boy throwing stones across a river. He would have known it dead or alive, in any body, in the dark.
 
@@ -72,13 +72,13 @@ Hashirama crossed the gallery. Madara watched him in the glass. He walked to the
 
 "It's the moon."
 
-"I know it's the moon. I've never seen it from this side." He bent a little to look up through the glass. "Is that the world? The blue one?"
+"I know it's the moon. I've never seen it from this side." He bent a little to look up through the glass. "Which one is the world?"
 
-"Yes."
+"You can't see it. It never comes up on this side."
 
-"It's small."
+"Never?"
 
-"From here, everything is."
+"That's why I like it here."
 
 Hashirama was quiet. Then he said, in the same soft voice, "They told me what happened. While we came. The boy told me some, and the girl told me more. That you won. That you cast it, the great dream, over the whole world, and it worked. And then you stood in it and saw it was dead. And you let it go."
 
@@ -126,11 +126,11 @@ Outside the window the sun stood flat and white over the plain. Somewhere in the
 
 "The girl," Hashirama said. "Suzu. She's Yuki, isn't she. Like the boy."
 
-"Half. Her mother was Yuki. Her father is Uchiha." Madara dragged a sleeve across his eyes. "She rebuilt the Yuki. Out of nothing. There are thirty of them now. Children, mostly. She teaches them ice."
+"Half. Her mother was Yuki. Her father is the one who opened the door to you." Madara dragged a sleeve across his eyes. "She rebuilt the Yuki. Out of nothing. There are thirty of them now. Children, mostly. She teaches them ice."
 
-"And Shinjirō. He's Uchiha."
+"Shinjirō. He's Uchiha."
 
-"He's Uchiha. He has a wife from the barley country who argues with me, and two small ones at the post with him. The girl has the eye already." Madara's mouth moved. "He named the youngest after you, if you can believe that. I told him not to. He didn't listen. They never listen."
+"He is. He has four more grown ones on the land. He has a wife from the barley country who argues with me, and two small ones at the post with him. The little girl has the eye already." Madara's mouth moved. "He named the youngest after you, if you can believe that. I told him not to. He didn't listen. They never listen."
 
 Hashirama stared at him.
 
@@ -186,7 +186,7 @@ The silence went on and on before Madara answered.
 
 "I'm old, Hashirama," he said finally. "I've lived longer than I had any right to. I'm tired in the marrow. My chest is bad and my eyes are worse, and every time I pull a star out of the sky it costs me a day in bed."
 
-His gaze went out to the small blue world. "Yes. I'm almost done. It knows that. It's patient. It'll come back when I'm weakest and take the moon and everyone on it, and I'll be sitting in this chair."
+His gaze went out to the black sky over the plain. "Yes. I'm almost done. It knows that. It's patient. It'll come back when I'm weakest and take the moon and everyone on it, and I'll be sitting in this chair."
 
 Hashirama was silent, watching his face.
 

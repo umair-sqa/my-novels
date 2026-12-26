@@ -46,7 +46,11 @@ That was true. It was also, she thought, walking home, the least important true 
 
 By the fifth there were eleven.
 
-Okabe gave her the register's back pages, the Count's old section, with its forty households marked *kept by choice*. Shun went down the list with chalk, and Kirie went door to door. Every sign was on a house from that list. Every one was painted fresh in the night. Nobody saw the painter.
+Okabe gave her the register's back pages, the Count's old section, with its forty households marked *kept by choice*. Shun went down the list with chalk, and Kirie went door to door.
+
+Fourteen had been the first to refuse, out loud, in the street. The other thirty-nine had come to Okabe one at a time in the weeks after, by the back stair, and asked him to write it small.
+
+Every sign was on a house from that list. Every one was painted fresh in the night. Nobody saw the painter.
 
 The houses with signs went quiet.
 
@@ -130,7 +134,7 @@ He met her at the landing on the seventh with a lantern, as he always did, and t
 
 "You're late," he said.
 
-"Thirty-two people now."
+"Forty-two people now."
 
 He held the lantern up to her face for a while, and then lowered it. He asked nothing else. He helped her out, and they walked up the bank together to the house with the plane shavings still drifting against the porch from his last job.
 

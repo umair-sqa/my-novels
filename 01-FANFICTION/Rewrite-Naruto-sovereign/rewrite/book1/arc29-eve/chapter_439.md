@@ -58,7 +58,7 @@ Farmers. Carters. Two weavers from the north lanes. A fisherman from the coast w
 
 Nearly two hundred of them on this one yard. Twenty-two yards like it on the land alone, and more beyond the rings.
 
-Naruto rubbed his left shoulder. The gray reached almost to it now under the glove. Sakura had finally taken the iron strips out of the splint the day before, and the arm moved, but slowly. The fingers closed when he asked them to. They opened after a little argument.
+Naruto rubbed his left shoulder. The gray ran up past it under his jacket, to the collarbone, where Karin's seal held it. Sakura had finally let him leave the sling in a drawer, and the arm moved, but slowly. The fingers closed when he asked them to. They opened after a little argument.
 
 He flexed them once and kept walking.
 
@@ -152,7 +152,7 @@ At midday Shikamaru came down from the Gate Hall, slate tucked under one arm, an
 
 "Here? Two hundred, if nobody faints. Twenty-two yards on the land. The outposts as many again."
 
-Shikamaru wrote. "Every yard every day till the snow. That's about a million more by the first of December." He tapped the chalk on the slate. "That's the ordinary way."
+Shikamaru wrote. "Call it a hundred and forty thousand by the first of December. Each of them lights two, and those two light two more." He drew a line under it. "That's a million." He tapped the chalk on the slate. "That's the ordinary way."
 
 Naruto looked at him sideways. "You've got that face."
 
@@ -174,7 +174,7 @@ Naruto stood very still.
 
 In the afternoon the children's group came up.
 
-They ranged from six to twelve, children of shinobi and of farmers, mixed together in rows. They were not to be kindled today; the law said sixteen. They were there to learn the first step, the holding in, and to watch, so that when their turn came they would know what it looked like.
+They ranged from six to eleven, children of shinobi and of farmers, mixed together in rows. They were not to be kindled today; the law said twelve. They were there to learn the first step, the holding in, and to watch, so that when their turn came they would know what it looked like.
 
 Naruto sat cross-legged in front of them in the dirt with the gray hand in his lap.
 

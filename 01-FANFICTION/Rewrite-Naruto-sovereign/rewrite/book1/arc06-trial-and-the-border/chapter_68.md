@@ -36,7 +36,7 @@ She'd asked for work on the second morning. Tane had laughed at that. Mori had n
 
 "She's kept books for forty years," the magistrate said. "Ours are a disgrace."
 
-So now the common store's ledgers went up the ladder each morning in a basket and came down each evening corrected, every sack of millet and lamp of oil accounted for in a small slanting hand. Tane read them over his tea, scowling, and found nothing to complain about, and that made him scowl harder.
+So now the common store's ledgers went up the ladder each morning in a basket and came down each evening corrected, every sack of millet and lamp of oil accounted for in a small slanting hand. Tane read them over her tea, scowling, and found nothing to complain about, and that made her scowl harder.
 
 Sasuke climbed up on the sixth evening. She was at the window with a ledger open on her knee, the light going amber across the salt-white of her hair.
 
@@ -44,7 +44,7 @@ Sasuke climbed up on the sixth evening. She was at the window with a ledger open
 
 "I'll tell Tane."
 
-"Tane knows." She closed the book. "It's the grandmother on the east row. She reads to the little ones. He hasn't the heart to say anything."
+"Tane knows." She closed the book. "It's the grandmother on the east row. She reads to the little ones. Tane hasn't the heart to say anything."
 
 Sasuke crouched against the wall. Below, through the boards, he could hear Kenzō turning a page of something and the spear shifting on his knees.
 

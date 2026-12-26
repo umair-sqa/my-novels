@@ -46,7 +46,9 @@ Naruto let go of his collar and ran.
 
 The Gate Hall at night was lit by its rings.
 
-Seven of them stood along the two long walls, each in its own bay: tall standing circles of Masu's seal-steel, humming low, and each one glowing faintly with the color of the world on its far side. Greenreach's was green-gold. Saltglass was a shifting blue. Ironfall glowed red as a forge. The light from them lay across the stone floor in overlapping pools, so the hall was never quite dark.
+Kenzō's builders had closed in the open sides before the frosts, and laid flagstones, and moved the rings back against the walls, each on its own square of bare earth. Seven of them stood there now, each in its own bay: tall standing circles of Masu's seal-steel, humming low, and each one glowing faintly with the color of the world on its far side.
+
+Greenreach's was green-gold. Saltglass was a shifting blue. Ironfall glowed red as a forge. The light from them lay across the stone floor in overlapping pools, so the hall was never quite dark.
 
 The eighth bay, at the far end, had no ring in it. It was where Sasuke kept the floor clear for the next.
 
@@ -58,7 +60,7 @@ Mio stood ten paces from it with her clerk's lamp held high and her other hand f
 
 Sasuke came out of the gray.
 
-He came slowly. He was bent forward under a weight, and the weight was Madara: across his shoulders, the long white hair hanging down Sasuke's back, the old man's arms loose, his stick gone.
+He came slowly. He was bent forward under a weight, and the weight was Madara: across his shoulders, the long white hair hanging down Sasuke's back, the old man's arms loose, his stick pushed through the back of Sasuke's belt.
 
 Kirie came behind them, one hand on Sasuke's coat, her face the color of chalk. As they stepped onto the stone floor of the hall, the fold closed behind them with a sound like a sheet being shaken out.
 
@@ -166,7 +168,7 @@ Naruto listened to all of it without moving.
 
 "By who? To who?"
 
-"That's what I need to ask." Sasuke pushed himself off the doorframe. His left eye flicked, very briefly, toward the far side of the land, where the old priest's house stood at the edge of the barley. "There were two names on the line. Next to our tree. I couldn't read them. I think I know who can."
+"That's what I need to ask." Sasuke pushed himself off the doorframe. His left eye flicked, very briefly, toward the far side of the yard, where the monk had a small room in Okabe's house. "There were two names on the line. Next to our tree. I couldn't read them. I think I know who can."
 
 Naruto thought about it.
 

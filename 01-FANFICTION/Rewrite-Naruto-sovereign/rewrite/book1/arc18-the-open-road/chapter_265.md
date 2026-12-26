@@ -110,7 +110,7 @@ Hōki, the Mist clerk, was writing. He had been writing since they came through 
 
 Temari unfolded her fan, braced her feet, and went up.
 
-Shun felt her go: a sharp dry flicker leaving the ground, rising, the wind coming up under her in a long gust that flattened the grass round them. She went up very high, higher than the trees, until she was a dark speck against the orange sun. She stayed up there a long time, turning slowly.
+Shun felt her go: a sharp dry flicker leaving the ground, rising, the wind coming up under her in a long gust that flattened the grass round them. She went up very high, higher than the trees, until she was a dark speck against the orange sun. She stayed up there, turning slowly.
 
 When she came down she was breathing hard and her hair was all over her face.
 
@@ -126,7 +126,7 @@ They ate at the edge of the grass, out of their packs. Akatsuchi sat down heavil
 
 Shun took it. "Thank you."
 
-"The Tsuchikage told me about you." Akatsuchi chewed. "That long ladder, down under Iron. One hundred and eighty rungs with your eyes shut, she said, and something on the far end of it that could have pulled you off."
+"The Tsuchikage told me about you." Akatsuchi chewed. "That long ladder, down under Kōzan. One hundred and eighty rungs with your eyes shut, she said, and something on the far end of it that could have pulled you off."
 
 Shun didn't know what to say to that. He ate the persimmon.
 

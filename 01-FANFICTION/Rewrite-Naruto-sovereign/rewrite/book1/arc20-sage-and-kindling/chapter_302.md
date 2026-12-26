@@ -70,7 +70,7 @@ He stayed like that a long time.
 
 Tane knelt on the other side and waited. She had done this more times than she could count. There was nothing to say and you didn't say it. You stayed. You were there if they looked up.
 
-Daigo kept his head down a long time. When he did, it was at the hat on the grass.
+Daigo kept his head down a long time. When he did look up, it was at the hat on the grass.
 
 "He said he'd done it," he said. "The week. He told me at supper, the second week. Said Tane's people had passed him."
 

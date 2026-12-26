@@ -16,7 +16,7 @@ Sasuke stopped where the alder noise thinned and the wind carried strip talk awa
 
 Naruto's grin tried to start and failed. "You climbed a wire into the sky and found paperwork."
 
-"I found a seal," Sasuke said. "At the center a hollow. Under it, someone sleeps. Held. Alive. The sleeper. The empty circle is the cage."
+"I found a seal," Sasuke said. "At the center a hollow. Under it a woman sleeps. Held. Alive. I saw her for one breath. The empty circle is the cage."
 
 Naruto's hands opened. Closed. Opened again. Gold flickered once under the skin and died.
 
@@ -62,17 +62,17 @@ Okabe crossed the lane with a packet from Konoha and a mouth set for inventory. 
 
 "Homura can ask the wall," Sasuke said.
 
-Okabe's pen paused. "I note the wall's opinion."
+Okabe's pen paused. "The wall has an opinion, I see."
 
-Naruto laughed once, short. "Note mine too. Schedule is 'when the eyes stop leaking.'"
+Naruto laughed once, short. "Put mine down too. Schedule is 'when the eyes stop leaking.'"
 
 A pair of Leaf messengers watered horses at the trough and spoke too loud about clause nine coming round again. One of them glanced at Kenzō's closed fist and looked away fast. Sasuke tracked the glance. Panic lived in small places: a messenger's eye, a clerk's margin, a rider who wrote vacancies that had failed to arrive.
 
 Near the wells a woman in a Sand cloak bought rice and paid with a coin that carried a buyer mark Kakashi had copied from a desert sheet. She smiled at the seller. The smile stopped short of the corners. Shun drifted past with his sensing soft and tipped Sasuke a look that meant wrong thread, quiet.
 
-Sasuke filed the woman under Count leftover and left her alone in daylight. Daylight made martyrs and rumors. Rumors traveled faster than seals.
+One of the Count's leftovers. Sasuke left her alone in daylight. Daylight made martyrs and rumors. Rumors traveled faster than seals.
 
-Kakashi passed the annex rail with both plain eyes on the sealed well bar, then on the exits, then on Sasuke's pad. "You brought a problem home in your skull."
+Kakashi stopped at the annex rail. He studied the pad on Sasuke's eye. "You brought a problem home in your skull."
 
 "I need the yard quieter," Sasuke said.
 
@@ -84,7 +84,7 @@ Naruto found him at the wall again near late light. "You keep staring at dirt. D
 
 "Dirt holds people who would burn a country to own a key," Sasuke said.
 
-Naruto followed his gaze toward the trough, the messengers, the Sand cloak already gone. His mouth flattened. "Yeah. I see them."
+Naruto followed his gaze toward the trough, the messengers, the Sand cloak already gone. He stopped smiling. "Yeah. I see them."
 
 "Then you see why the line stays here," Sasuke said, and tapped once under his own sternum.
 
@@ -104,7 +104,7 @@ A ferry horn sounded once downriver and died. Whites changed the afternoon post.
 
 Natsu ran past with a red bottle cap held up for Naruto's inspection. Naruto saluted it with grave nonsense. Sasuke let the ritual pass without comment. Small strip laws kept the day from tipping into questions he refused to answer in open air.
 
-Akane stopped at the fence long enough to tell a White his heel was soft. Haruka, from the porch, corrected the correction by half an inch of sound. The White fixed both. Sasuke watched the exchange and filed it under proof that the land still trained living people while the sky held a sleeper.
+Akane stopped at the fence long enough to tell a White his heel was soft. Haruka, from the porch, corrected the correction by half an inch of sound. The White fixed both. Sasuke watched them. The land still trained living people while the sky held a sleeper.
 
 Sasuke walked the chalk once more and stopped where he could see both the trough and the rock. Messengers still talked too loud. Kenzō's fist stayed shut. The Sand cloak stayed gone. Homura's question sat in Okabe's packet, grit under a nail.
 
@@ -154,7 +154,9 @@ He walked past them. Children pulled aside. A White stepped off chalk. Akane's f
 
 Sasuke and Naruto fell in behind. Kakashi appeared at the chalk with plain eyes flat, lightning a rumor under skin he left unnamed.
 
-"Guest room later," Kakashi said. "Stone first. Keep the children back."
+"Is he allowed in?" said Okabe. He had come out onto the bench-house step with the terms already open across his arm.
+
+"Which clause do you want to stop him with?" Kakashi said. "Guest room later. Stone first. Keep the children back."
 
 Madara ignored the logistics. He stopped at the border rock where Kenzō stood duty and looked at the closed fist with a smith's interest in a nail.
 

@@ -124,7 +124,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 96 | The Thread | Karin | `arc08-holding-the-stone/chapter_96.md` |
 | 97 | The Cold Store | Hisame | `arc08-holding-the-stone/chapter_97.md` |
 | 98 | Toad Post | Kenzō | `arc08-holding-the-stone/chapter_98.md` |
-| 99 | Minato's Eyes | Kakashi | `arc08-holding-the-stone/chapter_99.md` |
+| 99 | The Good Boat | Sasuke | `arc08-holding-the-stone/chapter_99.md` |
 | 100 | White Eyes | Hinata | `arc08-holding-the-stone/chapter_100.md` |
 | 101 | What Hisame Burned | Suzu | `arc08-holding-the-stone/chapter_101.md` |
 | 102 | The Well | Kenzō | `arc08-holding-the-stone/chapter_102.md` |
@@ -132,7 +132,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 104 | Black | Kenzō | `arc08-holding-the-stone/chapter_104.md` |
 | 105 | The Offer | Akane | `arc08-holding-the-stone/chapter_105.md` |
 | 106 | Motion | Kakashi | `arc08-holding-the-stone/chapter_106.md` |
-| 107 | Forty Hands | Karin | `arc08-holding-the-stone/chapter_107.md` |
+| 107 | The Loan | Karin | `arc08-holding-the-stone/chapter_107.md` |
 | 108 | At the Stone | Kenzō | `arc08-holding-the-stone/chapter_108.md` |
 | 109 | Night of Threads | Hinata | `arc08-holding-the-stone/chapter_109.md` |
 | 110 | Forty-One | Shun | `arc08-holding-the-stone/chapter_110.md` |
@@ -187,7 +187,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 159 | Tracks | Naruto | `arc11-the-empty-circle/chapter_159.md` |
 | 160 | The Collection | Kaito | `arc11-the-empty-circle/chapter_160.md` |
 | 161 | Envoy | Toki | `arc12-grown/chapter_161.md` |
-| 162 | Drill | Akane | `arc12-grown/chapter_162.md` |
+| 162 | East Room | Sasuke | `arc12-grown/chapter_162.md` |
 | 163 | Five Judges | Ren | `arc12-grown/chapter_163.md` |
 | 164 | Keeper | Sasuke | `arc12-grown/chapter_164.md` |
 | 165 | The Lids | Hotaru | `arc12-grown/chapter_165.md` |
@@ -197,7 +197,7 @@ Book 1 ends at chapter 55 (Road Out). Arcs 5 and 6 come after Sasuke leaves, so 
 | 169 | Fastest | Toki | `arc12-grown/chapter_169.md` |
 | 170 | The Healing | Sakura | `arc12-grown/chapter_170.md` |
 | 171 | First Light | Hotaru | `arc12-grown/chapter_171.md` |
-| 172 | Spotter | Akane | `arc12-grown/chapter_172.md` |
+| 172 | The Quiet Job | Naruto | `arc12-grown/chapter_172.md` |
 | 173 | The Seat | Kenzō | `arc12-grown/chapter_173.md` |
 | 174 | Looking Back | Hotaru | `arc12-grown/chapter_174.md` |
 

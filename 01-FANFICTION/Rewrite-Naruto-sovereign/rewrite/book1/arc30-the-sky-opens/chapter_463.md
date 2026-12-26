@@ -6,17 +6,17 @@
 
 The ninth arch was cold to the touch.
 
-Kurotsuchi stood in front of it at dawn, in the empty Gate Hall, with her palm flat against the black chain. Snow had blown in through the high doors in the night and lay in a thin line along the floor between the arches. The other twenty-five rings hummed quietly in their bays, each with its own faint color.
+Kurotsuchi stood in front of it at dawn, in the empty Gate Hall, with her palm flat against the black chain. Snow had blown in through the high doors in the night and lay in a thin line along the floor between the arches. Twenty-three rings hummed quietly in their bays, each with its own faint color. The seventh and the fourteenth had been dark for five days.
 
 The ninth was dark. Sasuke's three seals sat on its stone like burn marks, and the chain hung across it in heavy loops, each link as thick as her wrist.
 
 She came here most mornings. Nobody asked her why.
 
-The sensor on night duty came up the stair from the room below, an old Stone man named Kōji who had worked her grandfather's quarries before he was kindled. He stopped a few paces away and waited.
+The sensor on night duty came up the stair from the room below, an old Stone man named Tarō who had worked her grandfather's quarries before he was kindled. He stopped a few paces away and waited.
 
 "Anything?" Kurotsuchi asked.
 
-"From the ninth? Same as always." Kōji rubbed his hands together against the cold. "Warm, deep down. Very faint. Like a stove somebody banked for the night." He hesitated. "They're still there, Tsuchikage. All of them. The stone would know if they weren't."
+"From the ninth? Same as always." Tarō rubbed his hands together against the cold. "Warm, deep down. Very faint. Like a stove somebody banked for the night." He hesitated. "They're still there, Tsuchikage. All of them. The stone would know if they weren't."
 
 "How would it know?"
 
@@ -26,7 +26,7 @@ Kurotsuchi took her hand off the chain. The cold of it stayed in her palm.
 
 "There's a vote today," she said.
 
-"I heard." Kōji looked at the floor. "They're saying in the yards that Stone will vote to close. That it's the sensible thing. That the Tsuchikage is her grandfather's girl."
+"I heard." Tarō looked at the floor. "They're saying in the yards that Stone will vote to close. That it's the sensible thing. That the Tsuchikage is her grandfather's girl."
 
 "And what do you say?"
 
@@ -76,7 +76,9 @@ They argued for three hours.
 
 Kurotsuchi said nothing. She listened.
 
-Mei spoke for the motion: Saltglass was on a tide world, and Mist had already lost a ferry crew in the dark between roads. Waterfall spoke for it, and Frost, and the small gray-bearded man from Grass. They were frightened and they said so, and Kurotsuchi did not think any less of them for it.
+Mei spoke for the motion: Saltglass was on a tide world, and Mist had already lost a ferry crew in the dark between roads. Waterfall spoke for it, and Frost. They were frightened and they said so, and Kurotsuchi did not think any less of them for it.
+
+Then Kazue stood up, from Grass, gaunt and very straight. "I begged this table to keep a door open once," she said. "I was wrong about what I was asking for. I should have asked you to empty the place in the spring. Bring them home while there's a door." She sat down and looked at nobody.
 
 Gaara spoke against. He did it quietly, his fingers laced in front of him.
 
@@ -120,7 +122,7 @@ Naruto turned to the room. "We vote no," he said. "Both of us. Don't close the r
 
 Mifune counted.
 
-Kurotsuchi watched the hands. Homura's went up, and Koharu's beside it. Mei's went up after a moment, and Waterfall's, and Frost's, and the Grass envoy's, slowly. Six.
+Kurotsuchi watched the hands. Homura's went up, and Koharu's beside it. Mei's went up after a moment, and Waterfall's, and Frost's, and Kazue's, slowly. Six.
 
 Against, Naruto. Sasuke. Gaara. Darui. Yūdachi. Five.
 
@@ -128,9 +130,9 @@ Then all of them were watching Stone.
 
 Kurotsuchi looked down at her grandfather's gloves on the wood in front of her. They were old and patched, the leather gone soft at the knuckles. He had worn them for forty years.
 
-He had bent and dealt and bargained in them, and he had lived. He had also, at the very end, flown up into the sky in them and stood against Madara with nothing left but his own two hands.
+He had bent and dealt and bargained in them, and he had lived. He had also, when it came to it, flown up into the sky in them and stood against Madara with nothing left but his own two hands. That was in the war. He had come home and had the gloves mended.
 
-She thought of the ninth arch in the Gate Hall, black under Sasuke's three seals and the heavy chain. Of the hundred and sixteen people on the far side of it, alive under a white tide on Cedarfall, waiting. Stone people, most of them. Her people. She had sworn on that chain in August that she would lead the go-back herself.
+She thought of the ninth arch in the Gate Hall, black under Sasuke's three seals and the heavy chain. Of the two hundred and twenty-four people on the far side of it, alive under a white tide on Cedarfall, waiting. Grass people, most of them. Some were hers. She had sworn in front of that chain that she would lead the go-back herself.
 
 Close every road. Seal the arches behind them.
 
@@ -138,7 +140,7 @@ She picked up the gloves and put them on, one finger at a time.
 
 Then she stood.
 
-"Stone already gave them a hundred and sixteen," Kurotsuchi said. Her voice came out steady and flat, and louder than she expected. "We sealed that arch ourselves to keep the tide off the road. We told ourselves we'd go back for them after. That's what closing a road means. You tell yourself you'll come back."
+"I already left two hundred and twenty-four people behind one of these," Kurotsuchi said. Her voice came out steady and flat, and louder than she expected. "We sealed that arch ourselves to keep the tide off the road. We told ourselves we'd go back for them after. That's what closing a road means. You tell yourself you'll come back."
 
 She turned to Homura.
 

@@ -70,7 +70,7 @@ The Tide turned its smooth face toward him. For a long time it said nothing at a
 
 "He's eating you."
 
-"I am eating him," said Ishiki. "I have been for nineteen years. It is the same thing, from the inside." He lowered himself onto the black stone, slowly, and sat with the stick laid flat in his lap. "Say what you came to say. I don't have long to listen to it."
+"I am eating him," said Ishiki. "I have been for nine years. It is the same thing, from the inside." He lowered himself onto the black stone, slowly, and sat with the stick laid flat in his lap. "Say what you came to say. I don't have long to listen to it."
 
 ---
 

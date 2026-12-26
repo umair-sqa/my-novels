@@ -24,7 +24,7 @@ She was alive.
 
 Suzu set her own palms on the ice, close to the buried wrists.
 
-She had learned ice late. She had come to Saltglass four years ago with nothing but the Uchiha fire her grandmother had taught her and the Sharingan her mother had died without.
+She had learned ice late. As a girl in Mist she had carried a little of it in her hands, and nobody to tell her what it was except that she should hide it.
 
 Then Hisame had shown her the cold. They had spent long nights on the roof of the shed, Hisame holding her hands and talking her through it. How to find the stillness in the water. How to ask it to hold.
 

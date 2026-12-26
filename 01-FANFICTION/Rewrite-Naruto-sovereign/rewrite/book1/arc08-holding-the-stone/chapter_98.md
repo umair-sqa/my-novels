@@ -14,9 +14,9 @@ He saw the toad before it spoke. It hopped the last three paces, sat on the flat
 
 Kenzō's free hand went to the tube. "I'm holding it."
 
-The toad eyed the spear, then Kenzō's face. "You look young for a rock."
+The toad eyed the spear, then Kenzō's face. "You look tired for a rock."
 
-"I'm the heir." The word still sat strange in his mouth. He untied the cord. "Talk."
+"I'm the heir." At his age the word still sat strange in his mouth. He untied the cord. "Talk."
 
 The toad shifted its weight.
 
@@ -130,7 +130,7 @@ Akane turned her head. "Say that again."
 
 "I know."
 
-"You don't." Akane stepped in. She was shorter. She made up for it with the angle of her shoulders. "You had a mother who stayed. Mine was written missing and sold. If the north books have her name, I go."
+"You don't." Akane stepped in. He had two heads on her. She made up for it with the angle of her shoulders. "You buried yours. Mine was written missing and sold. If the north books have her name, I go."
 
 "I can't go," Kenzō said. "And I can't spare you for a run into ice with half the lane marked and threads Karin can feel pulling the same way."
 
@@ -182,13 +182,13 @@ Kenzō stood in the shed shade until his hands stopped shaking on the spear. The
 
 At the bench house he dictated while Okabe wrote.
 
-The reply went onto a fresh scroll in Okabe's square hand: marks on the doorframes, yes; empty circles, yes; Karin counting threads north; Kenzō at the stone; Akane informed; bring her or burn the house trying. Kenzō signed under it with a spear-callused thumb and a name that still felt too large.
+The reply went onto a fresh scroll in Okabe's square hand: marks on the doorframes, yes; empty circles, yes; Karin counting threads north; Kenzō at the stone; Akane informed; bring her or burn the house trying. Kenzō signed under it with a spear-callused thumb and the name Iron had once struck off a roll.
 
 Mori read the copy once. "Harsh."
 
 "It's hers," Kenzō said.
 
-"I note that too," Okabe said, and sealed the tube.
+"That too," Okabe said, and sealed the tube.
 
 The toad took the reply at noon and left in a dusty hop that somehow still looked offended. Ukai watched it go from the ferry path and shook his head. Kenzō waited until the toad was past the north bend before he let his shoulders drop.
 
@@ -222,7 +222,7 @@ Hayato returned once more with a second waterskin and a strip of dried fish. Ken
 
 Kenzō set the spear across his knees for a stretch, then stood again. The border needed a body on it, upright, visible. He meant to be that body until the lamps came on.
 
-He was still on his feet when the Konoha hawk came in from the southwest.
+He was still on his feet when the Konoha hawk came in from the east.
 
 It was a dark bird with a message cylinder on its leg, Leaf seal clear even at distance. It circled the bench house once, then the stone, and dropped to the rail beside Kenzō with a neat, tired fold of wings.
 

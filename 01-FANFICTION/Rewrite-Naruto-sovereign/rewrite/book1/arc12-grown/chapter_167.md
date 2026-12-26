@@ -138,7 +138,7 @@ He fetched grit from the bin by the prop and spread another thin line where Hana
 
 When the wall stood true he rinsed his right hand in the melt bucket and shook water onto the grit. The left sleeve stayed glued from elbow to wrist. A dark spot had bloomed there and dried to the color of old tea. He let it.
 
-From the lane came the slap of a bucket at the wells and a woman's call for a child who answered too slowly. Ordinary hill sounds. Kaito filed them as proof the store still sat under a living place.
+From the lane came the slap of a bucket at the wells and a woman's call for a child who answered too slowly. Ordinary hill sounds. So the store still sat under a living place.
 
 He checked the chalk on the prop again. Morning draw done. Far trough for Mina. Fish row waiting on salt. The chalk marks held. Only his sleeve had changed.
 

@@ -1,6 +1,8 @@
 # Chapter 13: The Answer He Can Give
 
-He read it to them standing on a cart in the mill yard at Minase, in the dark, with Hisao beside him holding the lantern.
+Sasuke read the treaty to them standing on a cart in the mill yard at Minase, in the dark, with Hisao beside him holding the lantern.
+
+It had taken him two days to bring it here from Konoha, inside his shirt. In the morning he would have to start back.
 
 They'd come in from the fields for it. Some still had mud to the thighs. It had rained at sundown, and the whole yard smelled of wet wool.
 

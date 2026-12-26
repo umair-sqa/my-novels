@@ -26,7 +26,7 @@ High at the top, the bud had opened almost wide. Its great pale petals stood cur
 
 Kirie said the bark was writing *home*.
 
-Hotaru turned the word over, brows knit together. She thought about it for a while, sitting on the stool. Her mother had used to say the word in a particular voice, very plain, when they came in from the yard at night, *home*, as someone else might say *there*, to mark that a count was finished. Hotaru had not thought about that in years.
+Hotaru turned the word over, brows knit together. She thought about it for a while, sitting on the stool. Her mother used to say the word in a particular voice, very plain, when they came in from the yard at night, *home*, as someone else might say *there*, to mark that a count was finished. Hotaru had not thought about that in years.
 
 She put her chin on her knees.
 
@@ -138,7 +138,7 @@ Ishiki was quiet for a while. His beads clicked once in his fingers and stopped.
 
 "She cannot come down herself," he said at last.
 
-"Her body is still in the room on the moon, behind the seal your Uchiha set eight years ago, and the seal holds. But a tree grown from her own husk is a kind of body too." He let out a long breath. "So she is sending down what she can. A little at a time. Down the last thread Hamura's lock left open."
+"Her body is still in the room on the moon, behind the door your Uchiha stood in front of eight years ago, and the door holds. But a tree grown from her own husk is a kind of body too." He let out a long breath. "So she is sending down what she can. A little at a time. Down the last thread Hamura's lock left open."
 
 "What is it?" said Ren. "What's she sending?"
 
@@ -176,6 +176,6 @@ The last bead slid down the silver, and down, and touched the crown, and went in
 
 Hotaru stopped counting. Beside her Ren made the last mark on the slate and drew a line under it, straight, from edge to edge, the way Okabe closed a line in the register.
 
-For one breath the whole tree blazed, gold and white, so bright she had to shut her ruined eyes against it.
+For one breath the whole tree blazed, gold and white, so bright she had to shut her eyes against it.
 
 Then the tree's light went out.

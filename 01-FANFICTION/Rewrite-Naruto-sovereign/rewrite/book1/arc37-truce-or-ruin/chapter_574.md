@@ -4,7 +4,7 @@
 
 It took Sasuke two days to clear the road.
 
-Naruto watched him do it. He sat on the cold floor of the Gate Hall at Kōgetsu with his back against the plinth of the eighth bay and watched Sasuke stand in front of the ninth arch his left palm pressed to the cracked stone and his left eye open, for hours, without moving.
+Naruto watched him do it. He sat on the cold floor of the Gate Hall at Kōgetsu with his back against the plinth of the eighth bay and watched Sasuke stand in front of the ninth arch with his left palm pressed to the cracked stone and his left eye open, for hours, without moving.
 
 Every so often Sasuke's jaw would tighten. Every so often a thin line of blood would come out of the corner of the eye and he would wipe it on his sleeve without looking.
 
@@ -84,25 +84,23 @@ There was no bud on it. No fruit. Its crown was bare.
 
 *She's right,* said Kurama, deep in Naruto's chest. *It's nearly empty. Except for the middle. There's something in the middle still. A lot of little lights.*
 
-Three hundred and five little lights.
+Two hundred and seventeen little lights.
 
 Naruto remembered the inside of that trunk.
 
-He had been in it for an hour in August. He had gone into the roots the way Kurotsuchi had gone in, through the bark, into the dark, with the fox burning low in him so he could see.
+He had been in it for an hour in August. He had gone in through the roots, into the dark, with the fox burning low in him so he could see.
 
-He had found them there, all of them, the three hundred and twelve, standing in the white pith of the tree in rows like seedlings, with roots in their wrists and bark over their mouths and the note coming out of them.
+He had found them there, hundreds of them, packed together in the root dark, humming, with the bark growing up over their legs. He had put his hand on Kurotsuchi's chest and felt the light in her, faint, and the tree pulling at it.
 
-He had put his hand on the first one's chest and felt the little light in it, faint, and the tree pulling at it.
-
-He could wake one. Only one. The Kindling went into a person through his hand like a spark into kindling, and the tree pulled back on every spark he gave, harder than he could push, and there had been seventy million threads in him then dragging him out toward the stations and the land and the war.
+He could wake one. Only one. The Kindling went into a person through his hand like a spark into kindling, and the tree pulled back on every spark he gave, harder than he could push, and there had been a hundred million threads in him then dragging him out toward the stations and the land and the war.
 
 He had woken one, and the effort had nearly put him on the floor.
 
-He had chosen Kurotsuchi. Because she was the one who could carry the others out, if he ever came back. Because she was the one who knew what she was looking at.
+He had woken Kurotsuchi, because she was still fighting, and because she could carry the others out if he ever came back, and because she would know what she was looking at.
 
-Then he had walked down the row of the rest of them in the dark, one after another, and put his hand on each of their chests for a moment, and told each of them he would come back.
+Then he had turned round in the dark and shouted at the rest of them that he knew where they were now, and he was not going to forget it.
 
-He had promised Tamio twice. Tamio had been counting.
+He had promised Tamio the moon. The clerk had said he would have liked to see it. *You will,* Naruto had told him. Tamio had asked him not to say things like that. He had a count to keep.
 
 ---
 
@@ -154,7 +152,7 @@ Naruto went up the hill. Behind him, the air filled with fire.
 
 He looked back once, near the top. The whole slope below was burning. It burned with the Third's fire, the old Leaf fire, a wall of it that rolled down the hillside over the white roots and the white figures like a wave coming in. At its heart, tiny at that distance, an old man stood braced, pipe in his teeth, and the monkey king's staff whirling in his hands.
 
-He had been dead for twenty years. Orochimaru had called him back with a lock of white hair from the Hokage archive. He had stood at the border stone on the land in March, hands clasped behind him, and looked at Kōgetsu for a long time, and said, *They did well, didn't they.* Then he had asked where the fighting was.
+He had been dead for more than twenty years. Orochimaru had called him back with an old pipe. He had stood at the border stone on the land in February, hands clasped behind him, and looked at Kōgetsu for a long time, and said, *They did well, didn't they.* Then he had asked where the fighting was.
 
 ---
 
@@ -180,19 +178,19 @@ He heard them.
 
 Under the noise of the fire down the hill. Under Kazue's breathing, and the creak of the roots, and the rasp of the Stone soldiers' boots. Faint.
 
-A sound like a choir heard from very far off through a stone wall. Three hundred voices, humming the same flat note. And under it, low, steady, a man's voice with a northern Fire farmer's accent, counting.
+A sound like a choir heard from very far off through a stone wall. Two hundred voices, humming the same flat note. And over it, dry, steady, a clerk's voice, counting.
 
-*Three hundred and five. Three hundred and five. Three hundred and five.*
+*Two hundred and seventeen. Two hundred and seventeen. Two hundred and seventeen.*
 
 Kazue had both hands over her mouth again.
 
-"Tamio," she whispered. "That's Tamio. That's my sister's husband."
+"Tamio," she whispered. "That's Tamio. He kept my books for six years. He could count anything."
 
 Naruto turned his head.
 
-"Your sister's in there?"
+"Your nephew's in there," he said.
 
-"Haru." Kazue's voice broke on it. "Her name's Haru. She has a boy of six. They came out in the second wave, in May last year, because Tamio wrote that the river was full of fish and the timber was the best he'd ever cut."
+"Haruki." Kazue's voice broke on it. "He's fourteen. He'll be fifteen in the autumn. He went up there with two shirts and a comb. My sister packed them. She writes to me every week. She never asks. She just tells me what she's cooked."
 
 She pressed her knuckles to her mouth. "I signed the papers. I was the envoy. I signed every family's papers for Cedarfall myself."
 
@@ -200,7 +198,7 @@ Naruto stepped up to the white bark.
 
 *Kid,* said Kurama. *Last time you could only wake one.*
 
-*Last time,* Naruto thought, *I had seventy million people tied to me pulling me the other way.*
+*Last time,* Naruto thought, *I had a hundred million people tied to me pulling me the other way.*
 
 *And now?*
 

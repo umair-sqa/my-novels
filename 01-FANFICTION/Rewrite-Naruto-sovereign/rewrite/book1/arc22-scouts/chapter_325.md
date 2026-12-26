@@ -10,7 +10,7 @@ The salt under the shed held the day's sun for hours. Above her the stars of thi
 
 Then the boy on the lookout pole by the quay screamed, a short high sound with no word in it, and she was on her feet.
 
-He was one of Shun's. Riku, fifteen, from the land, two weeks on Saltglass. She saw him in the starlight fumbling at the tin on his belt, and she saw the little flame go up in his fingers, very red.
+He was one of Shun's. Tatsuo, fifteen, from the land, two weeks on Saltglass. She saw him in the starlight fumbling at the tin on his belt, and she saw the little flame go up in his fingers, very red.
 
 "Where?" she called.
 
@@ -38,9 +38,9 @@ Suzu was already watching the Mist ships.
 
 ---
 
-Captain Nagisa had six ships at Saltglass that spring, and her own, the *Kawasemi*, lay at the end of the quay, nearest the two of them. Suzu saw lamps go up on its deck. She saw Nagisa herself come up the ladder in her coat, a broad gray-haired woman who had sailed for Mei in the war, and she saw her see who was standing on her quay.
+Captain Shiori had six ships at Saltglass that spring, and her own, the *Kawasemi*, lay at the end of the quay, nearest the two of them. Suzu saw lamps go up on its deck. She saw Shiori herself come up the ladder in her coat, a broad gray-haired woman who had sailed for Mei in the war, and she saw her see who was standing on her quay.
 
-Nagisa never waited for anything in her life, and she was quick now.
+Shiori never waited for anything in her life, and she was quick now.
 
 Water rose from the sea beside the *Kawasemi* in a great gray column, twisted, and became a dragon, and the dragon came down on the end of the quay with its jaws open. Two more rose behind it from the next ship. Mist's harbor ninja were on the rails now, a dozen of them, hands going.
 
@@ -66,7 +66,7 @@ The *Kawasemi*, then the next, then the next. The tarred rigging went up first, 
 
 She heard people screaming inside it.
 
-She saw Nagisa on the deck of the *Kawasemi* in the middle of the fire, with her arms out, trying to raise the sea. Then the deck went in, and that was the last Suzu saw of her.
+She saw Shiori on the deck of the *Kawasemi* in the middle of the fire, with her arms out, trying to raise the sea. Then the deck went in, and that was the last Suzu saw of her.
 
 ---
 

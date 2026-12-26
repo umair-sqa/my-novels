@@ -44,7 +44,7 @@ Saeko's wet hand closed over his wrist. "Put it away."
 
 Sasuke met her eyes. "Even."
 
-"Even," Saeko said. "You walk south on legs. I take my hull home before Frost decides beaches are ports too."
+"Even," Saeko said. "You walk south on legs. I take my hull home before Frost decides beaches are ports too. Then I go up for your lamp children, if the wives left me any to fetch."
 
 Toma shoved with him until the keel floated free. Naruto pushed too hard and almost went in with the hull; Saeko caught his collar, dumped him back on sand, and shoved off alone for the last stretch. The sail caught a night wind. The boat became a darker shape on dark water, then gone.
 
@@ -78,7 +78,7 @@ They stopped once at a roadside spring to fill the cask. Sasuke washed the salt 
 
 "I walk as I walk," Haruka said. "You may grind your teeth at the pace. You will not leave me on a milestone."
 
-Sasuke's mouth flattened. He had not offered to leave her. The fact that she needed to say it sat in his ribs and stayed.
+Sasuke stopped what he was doing. He had not offered to leave her. The fact that she needed to say it sat in his ribs and stayed.
 
 Naruto clapped his hands once. "Nobody gets left. That's the whole joint envoy policy. Also I have rice. Policy with rice is stronger."
 
@@ -88,7 +88,7 @@ At a fork Naruto argued for the wider track. Sasuke took the narrower one becaus
 
 Haruka backed the narrow choice by ear: less cart noise, more bird, a path used by people who wanted to be late for taxes. Toma followed with the Matron's cord short enough that she had to match their pace or stumble. She matched it. Her mouth stayed shut.
 
-They ate the rice bowls walking. Naruto talked between swallows about Akane's kitchen and the fork she filed and how she fed strangers before she trusted them. Sasuke told him once to save breath for hills. Naruto saved nothing. Haruka's face stayed turned toward the talk even when her ruined eyes gave her none of it.
+They ate the rice bowls walking. Naruto talked between swallows about Akane's kitchen and the fork she sharpened and how she fed strangers before she trusted them. Sasuke told him once to save breath for hills. Naruto saved nothing. Haruka's face stayed turned toward the talk even when her ruined eyes gave her none of it.
 
 Afternoon heat stuck Sasuke's coat to his back. He welcomed the discomfort. It kept his mind on feet and road and the date. His sandals wore thin. His eye ached toward the south and west in a pull he recognized from nights on the land when brands hummed.
 
@@ -116,7 +116,7 @@ By afternoon the fisherman's cut had brought them to another stretch of beach wh
 
 They camped above the wash as the light failed. Twelve August. The date Haruka had named on ice. The date the Matron's page had set for every brand in the land.
 
-A fisherman from the village brought them a small grilled catch without asking names and left before Naruto could invent a payment. Sasuke ate because the body needed it. The food tasted of smoke and tide. He filed the taste under things that did not matter next to the clock.
+A fisherman from the village brought them a small grilled catch without asking names and left before Naruto could invent a payment. Sasuke ate because the body needed it. The food tasted of smoke and tide. He hardly tasted it.
 
 Sasuke sat on wet sand with his knees up and his coat open and both eyes open because shutting them felt like quitting.
 
@@ -134,9 +134,13 @@ Far inland, across a hundred miles of dark country he could not cross before daw
 
 Forty-one hitch points lit at once.
 
-They came on as a net from within, every hitch answering a clock the Voice had set before Sasuke burned a girl's brand out on Well stone. His breath went thin. Blood prickled at the corner of his eye. He could read every thread. His feet could reach none of them.
+They came on as a net from within, every hitch answering a clock the Voice had set before Sasuke burned a girl's brand out on Well stone. His breath went thin. Blood prickled at the corner of his eye. He could read every thread. He couldn't reach one.
 
 Naruto caught his shoulder. "Sasuke."
+
+"Where's the one you sent?"
+
+Naruto didn't answer straight off. He had sent a clone ahead at noon, running, with a message for Kenzō in its mouth. "Gone," he said. "Before supper. Some border post. It put its hands up and everything. They stuck a spear in it before it could say who it was." He rubbed his breastbone. "I'll send ten."
 
 "I see them," Sasuke said. His voice came out rough. "All of them. Now."
 

@@ -8,9 +8,9 @@ He liked it there. Small, dry, its walls lined with stone shelves that still hel
 
 Natsu had his lamp and his table and the great book of the register, and a stool, and a cup of tea that went cold every morning before he remembered it.
 
-Okabe had kept it before him. Okabe had died of his cough in October, on the land, before the war, with Natsu holding the cup to his mouth.
+Okabe had kept it before him. Okabe had died of his lungs two years ago, in March, on the land, with Natsu sleeping beside the stove.
 
-He had kept the register for nineteen years, the count of the living and the count of the dead, in his small slanting hand. Natsu's hand was rounder. He had tried for a year to make it slant like Okabe's and given up.
+He had kept the register for sixteen years, the count of the living and the count of the dead, in his careful square hand. Natsu's hand was rounder. He had tried since he was seven to make it square like Okabe's and given up.
 
 *It doesn't matter how it looks,* Okabe had told him once, coughing. *It matters that it's right. Every name. Every one. Somebody has to know.*
 
@@ -98,7 +98,7 @@ At the Gate Hall, Kurotsuchi. Quicklime, the runner said. The thing had come at 
 
 On the medics' terraces, Sakura. Natsu wrote that one twice to be sure he had it right. Sakura, alone, with one of the hundred come over the terrace wall at the beds of the wounded.
 
-Ino had been there. Ino's runner told it: Sakura had stood in front of the beds sleeves pushed to the elbow, fists closed, and when it came at her she hit it.
+Ino had been there. Ino's runner told it: Sakura had stood in front of the beds, sleeves pushed to the elbow, fists closed, and when it came at her she hit it.
 
 *She hit it,* the runner said again, as if Natsu might not have understood. *Once.*
 
@@ -142,7 +142,7 @@ Hinata and Neji. Konohamaru's sage team. Mei, come up from the coast, and her la
 
 Natsu wrote them all.
 
-Ishiki gave six more names. He gave them more slowly each time. On the seventh he gave the last of them, and then he sat on the stool for a long while without saying anything, eyes shut, both hands resting on the head of his stick.
+Ishiki gave nine more names. He gave them more slowly each time. On the seventh he gave the last of them, and then he sat on the stool for a long while without saying anything, eyes shut, both hands resting on the head of his stick.
 
 "I'm tired, Natsu," he said at last.
 
@@ -166,7 +166,7 @@ A letter came up from the land in the morning, through the Gate Hall arch, in th
 
 Sae. His wife.
 
-He didn't open it until he had written the morning's count. That was the rule he had made himself in October, when he took the register from Okabe's cold hands. Count first. Then the rest.
+He didn't open it until he had written the morning's count. That was the rule he had made himself on the first morning, the day after they buried Okabe. Count first. Then the rest.
 
 The morning's count was short. Nobody had come down the trunk in the night. Nobody had come up through the floor.
 

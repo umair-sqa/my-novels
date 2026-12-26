@@ -42,7 +42,7 @@ Afterward she was the girl with the bad hand who carried lamps. She had no famil
 
 Except now she could feel it. Just past the edge of the burn. Something warm and very large and full of other people. A lit house, heard from the snow outside.
 
-Thirty-two people in it already. Thirty-two, from her own lists. And a woman who had held her once, and kept her name for thirty years.
+Forty-two people in it already. Forty-two, from her own lists. And a woman who had held her once, and kept her name for thirty years.
 
 She picked up the slice of fruit.
 
@@ -76,7 +76,9 @@ She sat there for a long time.
 
 ---
 
-She heard the oars before she saw the light. Two oars, out of time with each other, splashing, somebody rowing in a hurry who was a carpenter and not a boatman. Then the lantern came round the bend of the bank, swinging on a pole at the bow of the ferryman's spare skiff, and Toma behind it, pulling hard with his face screwed up and his breath smoking.
+She heard the oars before she saw the light. Two oars, out of time with each other, splashing, a boatman who had rowed all his life and was rowing badly because he was frightened.
+
+Then the lantern came round the bend of the bank, swinging on a pole at the bow of the ferryman's spare skiff, and Toma behind it, pulling hard with his face screwed up and his breath smoking.
 
 He saw her and stopped rowing. The skiff drifted in sideways and bumped her boat.
 
@@ -128,7 +130,7 @@ Sasuke straightened, and the blanket dropped from his shoulder to the floor. "Th
 
 "He's sitting at the other end of a line in our river, fishing for our people." His voice stayed low, for the sleeping house, but it had an edge on it you could cut bread with. "I've cut one of his threads already. I'll cut this one with him on it."
 
-"And the thirty-two?" said Kirie.
+"And the forty-two?" said Kirie.
 
 He turned his head.
 

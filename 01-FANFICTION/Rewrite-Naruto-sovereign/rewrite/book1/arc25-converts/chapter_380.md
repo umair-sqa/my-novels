@@ -80,7 +80,7 @@ Naruto came down out of the sky and hit the rim forty yards from the fisherman a
 
 The fisherman smiled at him.
 
-"There you are," he said. "Look at you. Three years, I've had my eye on you." He took one hand off the rod, carefully, and touched the brim of his hat. "And the fox. The fox most of all."
+"There you are," he said. "Look at you. Two winters, I've had my eye on you." He took one hand off the rod, carefully, and touched the brim of his hat. "And the fox. The fox most of all."
 
 Naruto raised his head off his chest. Sweat ran down a face gone the color of ash, and his eyes had gone the fox's red at the rims, slitted, the pupils thin as cuts. His eyes went past the fisherman, down into the crater, at the tree.
 

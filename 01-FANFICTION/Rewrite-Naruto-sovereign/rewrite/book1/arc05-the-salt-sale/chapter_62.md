@@ -1,10 +1,52 @@
 # Chapter 62: The Invitation
 
-*March. The Rain border, Kōgetsu, Konoha.*
+*The last night of January, then March. The border stone, the Rain border, Kōgetsu, Konoha.*
+
+Snow lay thick on the border stone, and Sasuke swept it off with his sleeve before he put his hand down.
+
+It was the last night of January, an hour short of midnight. He'd run four days from the hill above the dam, sleeping in ditches, with the cut from the iron door still tied shut across his palm. Tomorrow would have been too late. Clause nine gave him one season off this ground, and the season went out with the month.
+
+The stone was cold enough to burn. He left his palm there anyway.
+
+"Keeper," said a dry voice.
+
+Okabe sat just past it, on the home side, under a straw rain cape, on a stool he must have carried out himself, with the custody book open on his knees and a covered lamp by his foot. A bright scarf went twice round his neck. Kenzō stood behind him, leaning on his spear, with snow on both shoulders.
+
+"You went home," Sasuke said.
+
+"I went as far as the pass. It had shut the day before." Okabe warmed the tip of his brush with his breath. "I stood in front of it for some time. Then I noticed I was relieved, and walked back." He wrote as he spoke. "Keeper at the stone, last night of January. The count starts again from here. One season."
+
+Kenzō shifted his feet, and Sasuke saw what he had on his back. Natsu was tied there in a blanket with his mouth open, fast asleep, one mitten hanging off.
+
+"He said you'd come on the last day," Kenzō said quietly. "He's been out here since supper."
+
+Sasuke's throat closed. He reached over the stone and pushed the mitten back onto the small hand. The fingers curled round his thumb and held it, and he stood there in the snow and let them.
+
+"Tell him I was early," he said. "By an hour."
+
+"There's something else." Kenzō tipped his spear toward the foot of the stone.
+
+A sapling stood there. It was no taller than a hand, with two leaves on it, bright green, and the snow had melted back from it in a neat round ring.
+
+"That came up at sundown," Kenzō said. "When you weren't here yet."
+
+Nobody said the name. Sasuke turned his head north, to where the falls were, and saw only dark hills and falling snow. The hair stood up along his arms.
+
+Under his hand the stone was warming. The two leaves folded shut. The little stem drew down into the earth, a finger's width at a time, until there was only a wet black ring in the snow, and then the snow began to cover that too.
+
+Okabe's brush had stopped.
+
+"I don't believe I'll note that," he said.
+
+"No," said Sasuke. "But he's counting."
+
+He was gone again before the midnight bell, running south.
+
+---
 
 The Rain border post, when Sasuke reached it on a cold March morning, was one stone hut built onto the middle of a footbridge, with a gorge underneath that went down into cloud. Sasuke heard the river at the bottom long before he saw the hut.
 
-He'd spent February in the Cold House with the woman, copying every page about Rain's ground into a fresh book, while the man lay on a pallet and complained about his ribs. Now the six keepers walked ahead of him on one rope, hands tied. The big smith carried the coiled chain over his shoulder without being asked.
+He'd spent the rest of the winter in the Cold House with the woman, copying every page about Rain's ground into a fresh book, while the man lay on a pallet and complained about his ribs. Now the six keepers walked ahead of him on one rope, hands tied. The big smith carried the coiled chain over his shoulder without being asked.
 
 An old man came out of the hut into the rain with no hood. He was small and bent and bald, and he took his time over the six, counting them along the rope with one crooked finger. Then he counted them again.
 
@@ -76,11 +118,11 @@ It got very quiet round the table.
 
 "Discretion," Karin said at last. She took her glasses off and folded them, very precisely.
 
-Asa was back at her post with the store accounts, though she still couldn't carry a full bucket. She set her pen down.
+Namie was back at her post with the store accounts, though she still couldn't carry a full bucket. She set her pen down.
 
 "We don't buy names," she said. "Ever. That's the entire point of us."
 
-"We don't," Tane agreed. He folded the sheet along its crease. "I'll write and tell them so."
+"We don't," Tane agreed. She folded the sheet along its crease. "I'll write and tell them so."
 
 Akane hadn't moved. She sat at the foot of the table, both palms pressed flat on the wood.
 

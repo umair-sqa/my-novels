@@ -34,6 +34,8 @@ Naruto hit the chalk line hard enough to raise dust. "Sasuke! You just got faces
 
 ---
 
+It should not have held him. Air never had, past a few breaths. But the thread had a grain to it, like rope, and it pulled one way only, and when he set his foot to it the pull took him by the eyes and lifted.
+
 Gravity loosened under the rings.
 
 The strip fell away in plates: chalk, alder, long house, sealed well bar, Whites turning faces up. Full moonlight laid a pale edge on every roof. The thread ran through all of it without touching wood or dirt, a held breath made into a line.
@@ -54,7 +56,7 @@ Clouds broke. Stars went hard. The full moon stopped being a disk and became a c
 
 The thread did not thin. It thickened into a cable of pale light that punched into the moon's face and kept going, sunk to a depth no knife on the strip could reach.
 
-Sasuke landed hard on white dust that held no wind. His knees dipped. Blood already pricked at the left lid, a warning he filed and ignored.
+Sasuke landed hard on white dust that held no wind. His knees dipped. Blood already pricked at the left lid, a warning he ignored.
 
 Ahead, carved into the moon's skin in the brand script he knew from palms and ledgers and Root wax, a seal spread as wide as Fire country.
 
@@ -84,6 +86,14 @@ Sasuke's teeth showed. His lip curled.
 
 "Still alive," he said to the white dust. "Under that."
 
+The hollow answered him.
+
+For one breath the dark at its center thinned under the right eye, and he saw down through it, a long way, into a room with no lamp. Something white lay there. A woman. Her hair was white too, spread out wide on the stone. She had horns. Her eyes were shut, and she did not move at all.
+
+A faint ringing came up to him, distant and shut in. He had the feeling, standing there, that the room was looking back.
+
+Then the dark closed over it.
+
 Blood broke from the left eye in a hot run. It tracked his cheek and dropped onto moon stone that did not drink it. The Rinne Sharingan guttered on that side. The right held the seal a breath longer, greedy, then smeared.
 
 He staggered. The cable of thread still rose from the world below and plunged into the hollow's rim. Kenzō's palm was the far end of a single sentence written through sky.
@@ -106,7 +116,7 @@ Sasuke shoved him back a step and kept his feet. The left eye still wept red. Th
 
 Kenzō remained on the rock. Palm still lit. Thread still climbing. Spear still true. He watched Sasuke with door-still patience.
 
-Kakashi stood at the chalk with both plain gray eyes on exits first, then on the blood, then on the moon. He said nothing. The nothing did work.
+Kakashi stood at the chalk. He looked over the exits first, then the blood, then the moon. He said nothing. The nothing did work.
 
 Akane's sandals stopped at the yard edge. Haruka turned her face toward the sound of Sasuke's breath. Hotaru's lids stayed shut under the alder, seed pile forgotten on her thigh.
 
@@ -150,7 +160,7 @@ Karin's bowl clicked against the side table. Hinata's compress pressed firmer. O
 
 "And," Naruto said.
 
-Sasuke's mouth flattened. The left lid stuck with drying blood. He kept the seal line behind his teeth for the room that still held too many ears: annex boards, open window, strip listening with its ordinary engine.
+Sasuke wiped his chin. The left lid stuck with drying blood. He kept the seal line behind his teeth for the room that still held too many ears: annex boards, open window, strip listening with its ordinary engine.
 
 "Tomorrow," he said. "Road. You alone."
 
@@ -197,6 +207,10 @@ He stopped at the chalk where the frost broke under his heel and tipped his face
 "You went where the thread goes," Kenzō said.
 
 "I did."
+
+"Could you go again."
+
+"On that thread, at the full moon, if it wants me." Sasuke flexed his hands. The palms were rope-burned. "It carried me. I can't do that with a road or a river. I've tried."
 
 "Can you cut it."
 

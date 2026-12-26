@@ -126,7 +126,7 @@ He went to Nanami, flickering down the slope in two short jumps because he could
 
 ---
 
-Nanami was a broad steady woman with a burn scar on her jaw who had held the south ditch for a week. She looked up at him out of the red light with her face pressed sideways to the rock.
+Nanami was a small steady woman who had held the south ditch for a week. She looked up at him out of the red light with her face pressed sideways to the rock.
 
 "Captain first," she said.
 
@@ -138,9 +138,9 @@ He took her by the wrist and reached for the door.
 
 It was harder this time. Far harder. The world was smaller now. Folding. He could feel the edges of it drawing in, and the closer they came, the heavier everything got. He pushed. He felt the formula catch and hold, and then begin to give way under him.
 
-He could carry one.
+He could carry himself.
 
-Only one. He knew it in his chest, as he had known things in the war, the bright cold certainty of a sum with no other answer.
+Only himself. He knew it in his chest, as he had known things in the war, the bright cold certainty of a sum with no other answer.
 
 He took the kunai off his own belt. His last marked one. He pressed it into Nanami's hand and folded her fingers round it.
 
@@ -156,9 +156,9 @@ He went.
 
 He came out on the bench-house step on his hands and knees.
 
-He was alone. He had carried nobody. The mark had taken him and nothing else, and he knelt there in the sun gasping, blood in his mouth, and could not at first understand why.
+He was alone. He had carried nobody. He knelt there in the sun gasping, blood in his mouth, and reached at once for the way back, the small bright tug of a mark that had his own hand in it somewhere.
 
-Then he did. He had given away his anchor. The last kunai. He had nothing on him now that was marked to that black world, no road back except through it.
+There was none. He had given away his anchor. The last kunai. He had nothing on him now that was marked to that black world, no road back except through it.
 
 Behind him, the bench-house door banged open.
 

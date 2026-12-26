@@ -126,7 +126,7 @@ Three men repeated him. Four to four.
 
 One voice remained at the far end of the front row. The man had sent a son to the war, a young officer in Mifune's division, who fell in the last days before the moon turned red.
 
-In August, the boy had walked home up the southern pass in a borrowed coat, with three hundred others who had stood up out of the river field. His father had met him at the gate and failed to speak for an hour.
+In October, the boy had walked home up the southern pass in a borrowed coat, with three hundred others who had stood up out of the river field. His father had met him at the gate and failed to speak for an hour.
 
 The old man studied the mandate.
 
@@ -190,9 +190,9 @@ Road dust had dried grey on his sandals, and his cloak smelled of cold rain. He 
 
 He turned toward the sound.
 
-Kurogane's young men stood in two lines in padded jackets, thrusting and stepping back, their feet scraping the frozen ground. At the edge of the clearing, a small Grass boy watched with a bundle of firewood clamped to his chest. Toma, the midwife's son. Eight, with a crooked fringe, always the last to be sent home from a practice.
+Kurogane's young men stood in two lines in padded jackets, thrusting and stepping back, their feet scraping the frozen ground. At the edge of the clearing, a small Grass boy watched with a bundle of firewood clamped to his chest. Heiji, the midwife's son. Eight, with a crooked fringe, always the last to be sent home from a practice.
 
-"You're late," Toma said.
+"You're late," Heiji said.
 
 "Road was long."
 
@@ -200,9 +200,9 @@ Kurogane's young men stood in two lines in padded jackets, thrusting and steppin
 
 "I know." Sasuke crouched and lifted the top log off the bundle. The boy's fingers had gone red where the bark pressed into them. "Show me your hands."
 
-Toma held them out. Sasuke turned them over, looked at the raw marks across the palms, and his mouth went flat.
+Heiji held them out. Sasuke turned them over, looked at the raw marks across the palms, and his mouth went flat.
 
-"Kurogane says we'll need spears when the judges leave," Toma said.
+"Kurogane says we'll need spears when the judges leave," Heiji said.
 
 "Who told you that?"
 
@@ -218,7 +218,7 @@ Toma held them out. Sasuke turned them over, looked at the raw marks across the 
 
 "Go home. Tell your mother I'm carrying the wood."
 
-Toma scowled and went, looking back twice. Sasuke picked up the rest of the bundle and walked it to the midwife's tent.
+Heiji scowled and went, looking back twice. Sasuke picked up the rest of the bundle and walked it to the midwife's tent.
 
 At the council house, a knot of people had gathered around a new sheet on the board. Suigetsu leaned against the post, arms crossed, and his grin spread when he saw who it was.
 

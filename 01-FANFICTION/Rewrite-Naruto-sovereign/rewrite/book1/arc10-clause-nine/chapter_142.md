@@ -30,7 +30,7 @@ Kirie sat the front board with her burned hand open on her coat and her good han
 
 Half blind. Travel thin. Hands folded in her lap the same angle Akane used when she waited on a door.
 
-Kenzō kept the spear upright. Boundaries first. Family was not a boundary he owned. He held the rock anyway, because the rock was his, and because a cart full of ice history had just entered his lane.
+Kenzō kept the spear upright. Family was no business of his. He held the rock anyway, because the rock was his, and because a cart full of ice history had just entered his lane.
 
 Naruto broke from the clinic path at a run that forgot dignity. "You're late and you're here. Both. I can live with both."
 
@@ -82,7 +82,7 @@ Natsu held up a bottle cap and put it away when Ren shook his head. Hotaru's lid
 
 Kenzō counted the cart's arrival against his morning list and found no column for it. He added one anyway in his head: road clear, prisoner held, mother returned, mark still his. The spear butt stayed true in the groove while the list grew teeth.
 
-Kenzō let them pass the stone without a challenge. He tipped the spear a fraction in acknowledgment Haruka could not see and Akane would refuse to thank. The Matron watched the heir's courtesy and filed it. Toma jerked her cord onward toward a holding shed Hayato pointed out with his stick.
+Kenzō let them pass the stone without a challenge. He tipped the spear a fraction in acknowledgment Haruka could not see and Akane would refuse to thank. The Matron watched the heir's courtesy with her head on one side. Toma jerked her cord onward toward a holding shed Hayato pointed out with his stick.
 
 Kushina met them at the long-house porch with a cup already poured and a face that knew better than to invent a speech for eleven missing years. She pressed the cup into Haruka's hands, nodded once at Akane, and left them the doorway.
 
@@ -124,7 +124,7 @@ Karin arrived with her frames low and her sensing thrown narrow as a needle.
 
 "He's right on the count," she said. "Forty clear. This one never joined them. Different pitch, and a different hand on the writing."
 
-Sasuke's mouth flattened. He kept his fingers on the ring and read what the spark had lit.
+Sasuke grunted. He kept his fingers on the ring and read what the spark had lit.
 
 Script came. It was wrong.
 
@@ -170,7 +170,7 @@ The rider looked from Sasuke's face to Naruto's grin and back down at the paper.
 
 Sasuke listened until the scratching stopped. One corner of his mouth ticked upward, then smoothed flat. He turned back to Kenzō, fingers already lifting for the mark again.
 
-Kakashi stood near the alder with both ordinary eyes on feet and hands, leaf plate crooked, lightning quiet in his skin for once. The strip held. The sealed well stayed barred. Hayato's Whites kept their ring without a speech.
+Kakashi stood near the alder watching feet and hands, his lightning quiet in his skin for once. The strip held. The sealed well stayed barred. Hayato's Whites kept their ring without a speech.
 
 Sasuke tried a third time with what spark he had left. The upward wire refused him. His hands shook once and stilled when Hinata covered them and pressed them back to his own knees.
 

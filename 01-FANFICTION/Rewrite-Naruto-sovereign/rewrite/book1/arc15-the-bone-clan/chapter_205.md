@@ -62,15 +62,19 @@ She thought about the drill yard, all winter, frost on the posts and her mother 
 
 Daisuke blinked. "Captain?"
 
-"From the bottom step. How many paces did she walk before she stopped the first time?"
+"From the bottom step. How many paces did she walk before she stopped?"
 
-Nanami's lips moved. "Six. Then seven." Her voice firmed. "Seven, and you called, and she stopped."
+Nanami's lips moved. "Twelve. Then thirteen." Her voice firmed. "Thirteen, and you called, and she stopped."
 
 "And then?"
 
-"Then she turned toward you." Daisuke's spear shaft creaked under his grip. "Then thirteen more to the well. Twenty."
+"Then she turned toward you." Daisuke's spear shaft creaked under his grip. "Then the hands had her, the last seven. Twenty."
 
-"Good," said Akane.
+Nanami wiped her nose on her wrist. "She had something in her fist all night," she said. "On the fourth step she put it in her mouth. It was a ring. Gray steel. I thought I'd seen wrong."
+
+Akane knew that steel. It was on Kaito's arms and round Kenzō's wrist. No brand could climb it. For a while she watched the flat water.
+
+"You saw right," she said.
 
 She held out the cane. After a moment Nanami understood, and took it in both hands, and held it upright as if it were another spear.
 

@@ -40,7 +40,7 @@ They carried him up to the Sage's pool, Naruto and Minato together, one-handed e
 
 It was slow going. The path was steep and slick and wound up between the pillars, and Naruto's good arm ached, and twice he had to stop. Minato did not say anything about it. He only stopped too, each time, and waited, and when Naruto was ready he picked up his end again without a word.
 
-His father's left arm was gray to the elbow and strapped in its own sling, bound to his chest with a strip of white cloth. Between them, Naruto thought, they had two arms. One each.
+His father's left sleeve hung empty, pinned flat at the elbow. Kushina had pinned it twice that morning. Between them, Naruto thought, they had two arms. One each.
 
 "We look stupid," he said, the second time they stopped.
 
@@ -148,7 +148,7 @@ Naruto laughed, wetly, into the book.
 
 "Sensei."
 
-"You did all right too. Both of you. You and Kushina." He looked at his old student, kneeling there, gray arm slung, palm on the boy's nape. "I always said you were the best thing I ever did. Then the brat came along and I had to start keeping a list."
+"You did all right too. Both of you. You and Kushina." He looked at his old student, kneeling there, one sleeve empty, palm on the boy's nape. "I always said you were the best thing I ever did. Then the brat came along and I had to start keeping a list."
 
 Minato laughed. His eyes were wet too.
 

@@ -40,7 +40,7 @@ Lee opening the gates one after another to save the ash-haired Enjin girl, and s
 
 *Six. And no further.*
 
-Her hands had shaken for an hour after that minute, worse than in the old war, worse than at Gai's funeral, when the ash went out of Kakashi's hands into the wind and Lee stood beside her not making a sound.
+Her hands had shaken for an hour after that minute, worse than in the old war, worse than at Gai's funeral, when there was nothing to put under the folded vest and Lee shouted his whole speech at the sky.
 
 She had seen the seventh gate in Lee's face, the wish for it, and she had put her palm flat on his chest and kept it there.
 
@@ -206,7 +206,7 @@ His shoulders had gone very stiff.
 
 He kept his back to the room. His breath had made a small fogged circle on the ice in front of his mouth, and it was growing and shrinking very fast.
 
-"It's coming," Kanta said. His voice was very quiet. "Out of the dark. Toward the ring." He swallowed. "Tall. Thin. Long arms. A mouth where its chest should be." He put his palm against the ice. "Every road we lost is inside it. I can see them. Twenty-six. Like threads in its belly."
+"It's coming," Kanta said. His voice was very quiet. "Out of the dark. Toward the ring." He swallowed. "Tall. Thin. Long arms. A mouth where its chest should be." He put his palm against the ice. "Every road we lost is inside it. I can see them. Twenty-three. Like threads in its belly."
 
 Nobody moved.
 

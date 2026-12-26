@@ -4,7 +4,9 @@
 
 The oasis town of Ishinaka lay forty miles south of Suna, at the place where the old salt road crossed the last line of wells before the deep desert. It had six hundred people, nine wells, a date grove, and a market that sold the best dried figs in the Sand country.
 
-Gaara had been there three times in his life. The last time, as a boy, he had sat on the edge of the biggest well with his feet hanging over the water and eaten figs until he was sick, and Temari had laughed at him.
+Gaara had been there three times in his life. The last time, the spring after they made him Kazekage, he had sat on the edge of the biggest well with his feet hanging over the water and eaten figs until he was sick, and Temari had laughed at him.
+
+Kanta had called the day before, from the sky. Something white was growing in the deep desert. Gaara had sent four scouts south to look, and by midnight not one of them had come back.
 
 At dawn on the twenty-second of February, a runner came into Suna from Ishinaka on a dying camel.
 
@@ -78,7 +80,7 @@ He kept his arms still. He was afraid that if he touched her, she would crumble.
 
 Rasa came and stood beside him. His eyes rested on the girl for a long moment.
 
-"I came here once," the dead man said quietly. "When you were a baby. Your mother wanted figs. She was sick, the last month, and she couldn't eat anything else. I rode down here on a camel in the summer heat and bought a whole basket from the market and rode back without stopping, and she ate three and fell asleep."
+"I came here once," the dead man said quietly. "The month before you were born. Your mother wanted figs. She was sick, carrying you, and she couldn't eat anything else. I rode down here on a camel in the noon heat and bought a whole basket from the market and rode back without stopping, and she ate three and fell asleep."
 
 His voice did not change. "That was the stall. There. The one with the blue awning."
 

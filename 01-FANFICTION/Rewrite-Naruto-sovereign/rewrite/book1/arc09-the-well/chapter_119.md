@@ -16,7 +16,7 @@ He kept that from the husk. The husk asked for nothing.
 
 A bell had rung in the cells below while he sat. One stroke at a time. Then the fight had started, a tight scrape of metal and breath in a space too low for proper war. He had watched the mouth of the stair without moving.
 
-The boy came up first with a woman over his shoulder and purple light cracking off his ribs.
+The boy came up first with a woman's arm dragged across his shoulders and purple light cracking off his ribs.
 
 Madara's open eyes narrowed a hair.
 

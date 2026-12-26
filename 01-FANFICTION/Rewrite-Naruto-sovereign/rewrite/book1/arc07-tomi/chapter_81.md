@@ -88,6 +88,10 @@ They walked until the light went thin and blue. That night they took a charcoal 
 
 "There's nothing else on it."
 
+"Dad could've come with us," Naruto said. "I asked him for a blade to carry. He's only got the one mark he trusts out of the village, and he put it back with Akane." He poked the fire. "He says past Frost he couldn't hear it anyway. Like listening for a cricket through a wall."
+
+"Then the land has it," Sasuke said. "Good."
+
 "Then put it away and sleep."
 
 Sasuke folded it once, twice, and slid it inside his shirt against his chest. His jaw worked once. Then he shut both eyes.

@@ -12,7 +12,7 @@ Hotaru stood in the doorway with her lids shut and both palms flat against the f
 
 "You heard," Sakura said.
 
-"Toki ran. Kakashi lost. The clerk at the Cloud post sat dead at his desk with an empty circle chalked on the ledger." Hotaru's mouth stayed even. "Ren told me. Akane told me. Natsu wrote it twice and sanded once."
+"Toki ran. Kakashi lost. The clerk at the Cloud post sat dead at his desk with an empty circle chalked on the ledger." Hotaru's mouth stayed even. "Ren told me. Akane told me. Natsu wrote it twice."
 
 "And."
 
@@ -122,7 +122,7 @@ Karin shoved her glasses higher with a knuckle and kept her other hand locked on
 
 "In an hour I get a chair that is not this stool."
 
-Hotaru's mouth tipped at one corner. Sakura filed the motion and kept working.
+Hotaru's mouth tipped at one corner. Sakura saw it and kept working.
 
 By the third watch the left eye's surface looked whole again under the lid: wet, living, no longer a mapped ruin. The right still needed the last deep knot. Sakura's fingers had gone past ache into the flat place where work lived alone. She drank water when Karin forced the cup against her lip. She did not sit.
 
@@ -148,7 +148,7 @@ Sakura sat at last on the low bench with her elbows on her knees and green still
 
 Outside, August morning found Kōgetsu early: a broom, a kettle, the school bell giving a cracked note from the lane. The heat would return. For now the air smelled of wet ash from overnight cookfires and the cold mineral of the sealed wells.
 
-Sakura flexed her fingers until the green ghost faded. She checked the chart against what she had done and found the red ink marks matched living tissue for the first time since she had drawn them. She sanded nothing. She wrote a short clinic note on a scrap: joins held, feed stable, lids stay shut until patient agrees to open on my count.
+Sakura flexed her fingers until the green ghost faded. She checked the chart against what she had done and found the red ink marks matched living tissue for the first time since she had drawn them. She wrote nothing down. She wrote a short clinic note on a scrap: joins held, feed stable, lids stay shut until patient agrees to open on my count.
 
 Karin peered over. "Poetic."
 

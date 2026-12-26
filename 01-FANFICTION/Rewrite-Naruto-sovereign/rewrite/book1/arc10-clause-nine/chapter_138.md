@@ -4,218 +4,166 @@
 
 ---
 
-Shikamaru entered the hall before the chairs filled and let his shoulders drop until the attendant nearest the door mistook it for exhaustion and offered him a cushion he waved away.
+Shikamaru had been talking for an hour and ten minutes, and he hadn't said anything yet.
 
-He set his stack square to the table's grain and checked the clock once without making a show of it. Noon was still hours off. Homura would make those hours feel shorter. Shikamaru meant to spend them on verbs and on keeping Homura's additions where everyone could see how ugly they sat.
+"Item fourteen," he read. "Goats."
 
-Morning light cut the high windows into pale bars across the long table. Polish. Ink. The faint sweet oil the tower used on wood so arguments would land on shiny surfaces.
+A groan went along the table. It was a quarter past nine. The sun had got in at the high windows, and there was a smell of floor polish and hot wool.
 
-Somewhere beyond the shutters a training yard kept its own rhythm. Ordinary Leaf noise. Under it the clock over the dais already counted toward noon as if noon were a blade and not an hour.
+Eleven advisors sat with their chins in their hands. Koharu had closed her eyes. At the head, with no vote and nothing in front of him, Minato was sitting perfectly still with his palms on the wood, looking as interested as a man can.
 
-His three sheets sat in a thin stack under his palm. Clause on top. Holding under it. Security last.
+"*The land and its neighbors agree that a goat which strays across the stone shall be returned within three days,*" Shikamaru read, "*and that no charge be made for grass eaten.* There's a footnote."
 
-Homura's motion waited at the far end of the table in a cleaner sheaf, already sanded, already smiling without a mouth.
+"Nara," said Homura.
 
-Minato took the head seat with empty hands set flat on the wood. No hat. Travel gray under a formal vest. Recusal made his chair a silent post.
+"It's quite a long footnote."
 
-He nodded once at Shikamaru and then at Koharu and then at the empty space where Kushina would have sat if she were still in the village. She was already on the land. Shikamaru had her corridor win in his chalk counts and her absence in the room's colder air.
+"We have all read the accord."
 
-Homura arrived with two allies and a slate. He set the slate where every soft yes could see it. His eyes found Minato's flat hands, then Shikamaru's stack, then the clock.
+"I'm sure you have." He turned over the page. He did it with care, because he'd once seen an old man take nine seconds to turn a page, and he'd been struck by it. "But the motion says the land has failed the accord. I'd hate for us to vote on that without knowing what's in it. Somebody might say afterward that we'd rushed."
 
-"We begin on the hour," Homura said.
+He was so tired that the letters had fur on them. Somewhere up the north road a pair of idiots were running. Or they were drowned, or they'd stopped for noodles. No bird had come in for two days. There was only one thing in the world he could do for them. He couldn't make them faster.
 
-Koharu's finger tapped once. "We begin when the room is seated. Sit."
-
----
-
-They seated.
-
-Advisors filled the long sides. Aides lined the wall with blank paper. Shikamaru kept his spine lazy and his eyes on angles.
-
-Who watched Homura's slate. Who watched Minato's stillness. Who watched the door as if a wet Uchiha might walk through it early and spoil a speech.
-
-Homura rose with the motion in both hands.
-
-"Clause nine of the border accord," Homura said. Polished. Exact.
-
-"The keeper stands at the stone when today's noon arrives. Failure to stand opens the question of vacancy. Vacancy opens Leaf ward over a strip that has already required our eyes, our steel, and our patience through two nights of marked palms."
-
-A soft murmur moved the gift-men. Shikamaru sanded nothing. He waited.
-
-"The heir held," Homura went on. "The Hokage's own visit confirmed holding. Kakashi Hatake drills jumps in that mud as we speak."
-
-"The land is not abandoned. The keeper is. I move that this council recognize provisional ward at noon if the stone stays empty of the body the clause names, and that we act on the rider's report I ordered north for that hour."
-
-He set the motion down. The slate chalk looked meaner in daylight.
-
-Koharu turned her head a fraction. "Nara."
-
-Shikamaru stood as if standing cost him a nap. He slid sheet one into the center of the table where every hand could reach it without Homura's permission.
-
-"Stand at the stone," he said. Flat. Lazy. Sharp under it.
-
-"Subject: the keeper. Verb: stand. Place: the stone. Hour: noon."
-
-"The clause never grew a proxy. It never grew a letter. It never grew an heir's spear counting as the keeper's feet."
-
-He tapped the large-hand copy.
-
-"Homura's motion adds words the accord never wrote. Provisional ward. Rider as judge. Vacancy as a tool for a boy late on a road."
-
-"Read the additions. They sit ugly next to the line you all signed."
-
-An advisor with grain contracts cleared his throat. "If the keeper fails the hour..."
-
-"Then we talk at one," Shikamaru said. "We do not invent a win at eleven because the clock makes us itch. Sheet two."
-
-He set the holding sheet down.
-
-"Twelfth night held. Living count stayed whole. Forty-one rings written into Karin's list."
-
-"Heir with spear. Clinic. Yard. Bench."
-
-"Twenty-first walk held on the same pattern. Hatake still collecting bruises on that strip. Kushina sat with marked children and came home with names."
-
-"Call that strip empty and you invent a map."
-
-Homura's mouth thinned. "Sentiment."
-
-"Ink," Shikamaru said. "Sheet three."
-
-Security. Brands as wire. Wire needing eyes and steel.
-
-Calendar locked to noon by Homura's own vote weeks ago. Shikamaru spoke it without raising his voice. Troublesome work. He did it anyway.
-
-"Votes," he finished. "On the clause as written. On the body as required. On the hour as set."
-
-"Anything else is Homura buying a vacancy with clean paper."
-
-He sat. The chair creaked. Minato's hands stayed flat. His eyes moved once from Shikamaru to Homura and back, and his mouth stayed shut as recusal demanded.
+He could make the morning longer.
 
 ---
 
-Argument ate the morning in pieces.
+He'd worked it out at four, lying on the office floor with a cushion on his face.
 
-A gift-man asked about warehouse space for orphans and got sheet one pushed at him until he read the verb twice. Koharu cut a side debate about ferry taxes with one look.
+If the council voted before noon, Homura had it. He had it by two, and they were two who'd sell. The stone would be declared empty while there were still hours left to stand on it, and after that Sasuke could turn up with a brass band.
 
-Homura's allies recited patience and Leaf duty until the words wore thin as old chalk.
+But they had to vote *before* noon. They had to do it while the place was still empty, so that nobody could point at a man on a rock and say, *What about him?* Homura knew it. He'd set the hearing for eight. He had even had the good chairs brought in, so that nobody would want to get up.
 
-Shikamaru answered when asked and rested with his eyes open when he was not. He tracked the soft yeses Kushina had cracked in the corridor. One still sat lean toward no. The other gift-man still waited for a price nobody on Shikamaru's side would name out loud today.
+Paper wouldn't stop him. He had a whole cupboard of paper of his own. The words of the clause wouldn't. Everyone at that table knew by heart what "stand" meant by this time. Shikamaru had made very sure of it in August, and it had moved exactly one vote. You couldn't win this with a better argument.
 
-"Proxy," Homura said again, later, softer, as if softness could smuggle a word past a signed line. "An invested stand-in at the rock..."
+What you wanted was a worse one, and a great deal of it.
 
-"The clause never grew that word," Shikamaru said. He skipped standing this time. "I can draw you the picture again if the line grew heavy since August."
-
-Koharu's mouth twitched. "Enough drawings. We have the sheets. We have the motion. We have a noon."
-
-Minato's fingers pressed the wood once, hard enough that the tendons showed, then flattened again.
-
-Silent. Head of the table. A post that could not vote and would not speech. The whole room watched that silence as weight that still held the doorway shut.
-
-Shikamaru poured cold tea he had no use for and tasted dust. Outside, the yard had gone quiet. Inside, the clock's tick found the gaps between sentences and filled them.
-
-An aide laid a fresh hawk scrap on the table edge: strip held, stone clear, Kushina present, Kakashi's hand still throwing a seed of light he could not shake. Shikamaru stuck the scrap to the holding page with a thumb of wax and left it where Homura could see the word held without asking.
-
-Homura saw it. His jaw shone.
-
-"Your hawk does not place an Uchiha on a rock," Homura said.
-
-"My hawk places living people on a strip you want to call empty," Shikamaru said. "Different problem. Same noon."
+"Footnote," he said. "*In the case of a goat in milk...*"
 
 ---
 
-They broke once for water and came back meaner.
+They let him finish the goats. They let him do ditches. Then one of Homura's friends, a dry stick of a man who had the salt contract, said that he moved the reading be taken as done.
 
-Chalk tallies shifted by a mark when a soft yes muttered something about kitchens and nephews and sat down red at the ears. Homura's slate lost nothing he would admit. Shikamaru counted anyway.
+"Seconded," said three people.
 
-Enough to fail the motion if nobody blinked. Enough to pass it if two men sold a warehouse before the hour.
+"All right," said Shikamaru, and he shut the book.
 
-He leaned toward Minato during the water break, voice low.
+You could hear the relief. Somebody poured water. The clock over the dais said ten minutes to ten.
 
-"Stay quiet," Shikamaru said. "You're doing the hard part already."
+"Then there's only the witnesses," he said.
 
-Minato's mouth flattened. "Kushina would talk."
+Homura's head came round slowly.
 
-"Kushina already talked. One advisor still hears her in his sleep. I'm spending that."
+"What witnesses?"
 
-Minato's hands went flat again when they reseated. The clock climbed. Midmorning light moved across the table and found Homura's papers, then Shikamaru's stack, then the empty air above the dais where a Hokage's vote would have lived.
+"The motion calls the place vacant." Shikamaru bent down, and brought up from beside his chair a wooden box, and set it on the table. It was heavy.
 
-Homura rose to restate the motion in shorter words. Vacancy. Ward. Rider. Noon.
+"It's a legal word. I looked it up. You can't declare a holding vacant in the Leaf until you've called the name of every person who might be living there, out loud, in open council, and waited to see if anybody answers. The Second wrote that. It was for houses, after the first war. There'd been some trouble with people coming home."
 
-Each noun polished until it sounded like duty.
+He took off the lid. It was full of slips of paper.
 
-Shikamaru rose with the clause card from his sleeve and set it where the grain-contract man could not pretend the verb had changed.
+"Who gave you those?" said Koharu. She had opened her eyes.
 
-"Stand," Shikamaru said. "Body. Rock. Noon."
+"Kushina. She got them from the clerk down there. It's their roll." He took out the first slip and unfolded it, and smoothed it flat. "There are six hundred and twelve."
 
-"I'm bored of inventions. Vote the line or vote your warehouse. Leave the second undressed as the first."
+There was a silence. Somebody at the end of the table began to laugh, and thought better of it.
 
-Koharu's finger tapped. "Careful, Nara."
+Minato had not moved. But he was looking at the box, and something had happened to the corner of his mouth.
 
-"I stay inside the line. Sleep can wait."
+"Aburano Tetsu," read Shikamaru, in a loud clear voice. "Ditcher."
 
-A thin laugh moved two aides and died. Homura's eyes narrowed. He kept his feet.
+He waited. He counted to five in his head. The clock ticked. Nobody in the council hall of Konoha answered to the name of Aburano Tetsu.
 
-Shikamaru watched that refusal and filed the angle. Homura wanted the room to see a man still upright while the clock climbed. Theater. Useful theater, if you were Homura. Troublesome theater, if you were the clerk holding the clause.
-
-An advisor two seats down asked whether Kakashi's jumps counted as Leaf presence enough to soften vacancy talk. Shikamaru shook his head once.
-
-"Presence is a body on a rock," he said. "Jumps are bruises Hatake collects so children stay out of ditches. Different ledger."
-
-Koharu let that stand. Homura's allies did not.
+"No answer," he said, and laid the slip to one side, and took out the next.
 
 ---
 
-By late morning the room had the dry heat of too many bodies and too little decision.
+It was meant to be a trick.
 
-Shikamaru's three sheets had been handled until the corners softed. Homura's motion had been read aloud twice. Minato kept his silence. His hands stayed on the wood except once to accept a cup he left untouched.
+He'd thought of it as sand in a gear. Five seconds each, six hundred and twelve; he had done the sum on the back of his hand. It would take him to noon with some to spare. He'd thought it would be dull. He had rather been looking forward to how dull it would be.
 
-Shikamaru watched the clock because watching faces had started to repeat.
+"Asa," he read. "Seven. Lives with her mother. There's a drawing." He held it up. It might have been a dog. "No answer."
 
-He checked his chalk counts again under the table edge. Soft yeses. Lean nos. Gift-men still hovering.
+What he hadn't allowed for was the clerk.
 
-Kushina's corridor crack still held in one man whose nephew worked upstairs. Troublesome math. He kept it. A second gift-man scratched notes and refused to meet anyone's eyes.
+The man wrote small and square, and he had put down whatever people told him. *Hisame. Fish.* No answer. *Jūgo. Asks first.* No answer. *Toma, of Little Crab, says he is only waiting for somebody. Has been told he may wait here.* No answer. *Kenzō, heir.* No answer. *Natsu. Would like it noted that he has forty-one bottle caps.*
 
-Ten. Then a quarter past. Then half. Advisors shifted.
+There was a pair of brothers who had put down the same bed. There was a man who had given his trade as *Late*. There was a family of five from Sand, and beside the smallest it said, *Has not decided on a name yet; ask again Tuesday.* There was a woman whose whole entry was *Cook. Do not let her tell you otherwise, she is very good.*
 
-Someone asked whether the vote should wait for the rider's first note. Koharu said no. Notes leave a clause alone. Hours do what hours do.
+He'd been down there once, for two days, in the rain. He had seen a lot of mud and a goat. He hadn't seen any of this. He'd gone to look at the wells and the fences, and he had written a very clear report.
 
-Shikamaru sanded a smear on sheet one with his thumb and left the smear half gone. Perfect paper made men trust polish. He preferred the clause a little worn from handling.
+By the hundredth nobody was coughing.
 
-"If he is on the road," an ally of Homura said, "the council should show mercy in the wording."
+By the hundred and fiftieth, the woman who had the timber contract had taken her glasses off. She was one of the soft ones. Her brother hadn't come back from the war. They'd never found out where. *You wait to see if anybody answers.* Shikamaru saw her lips move. She was doing the count of five along with him.
 
-"Mercy is a kitchen word," Shikamaru said. "The accord used stand. He stands or he fails the hour. We record which. We skip prewriting the failure so Homura can frame it."
+He hadn't planned that, either. He didn't enjoy it much. He slowed down. It seemed only decent.
 
-Homura's papers whispered in his hands. "You build theater for an absent keeper."
+"Sōta," he read. "Yard hand. Marked, left hand. Eiji. Brother of the above. *Underlined twice.*" He cleared his throat. "No answer."
 
-"I keep the chair the accord already cut," Shikamaru said. "You signed the cut. Minato sponsored it. Recusal keeps his brush off the vote. Your dictionary stays your own."
+"This is a farce," said Homura.
 
-Silence sat for a breath. The clock filled it.
+He'd said it quietly. He was sitting very upright. He had a slip of his own in front of him, with the motion on it, and his thumb was going back and forth along the edge.
 
-Minato's gaze stayed on the far wall, on nothing Shikamaru could use, on everything the room needed from a man who had already spent his voice in a ditch teaching Hatake to jump.
+"It's your village's law, sir."
 
-Shikamaru tipped his head back and stared at rafter dust. Troublesome. All of it. He brought his chin down when Koharu called for final statements before the hour.
+"I know whose law it is. I was in the room when he wrote it." He glanced at the box, and away. For a moment he appeared to have lost his place. "I was fourteen. He read them himself, that first time. He went on all night. There was one name he read three times."
 
-Homura took his. Shorter. Cleaner. The rider would write what the stone showed. The council would act on emptiness if emptiness arrived.
+Nobody knew what to say to that.
 
-Leaf duty. Border order. Patience spent.
+"Go on," said Koharu, after a while. She said it to Shikamaru, but she was watching Homura.
 
-Shikamaru took his. Shorter too. Clause. Body. Noon.
+He went on.
 
-Holding proven. Vacancy unearned. Vote the written line.
+---
 
-He sat. The chair creaked. Someone beyond the shutters started drills again, faint through stone. The clock's hand climbed toward the upper mark that meant the hearing and the stone shared a single edge.
+At eleven his voice cracked. An aide brought him tea, and he drank it, and it had honey in it. The aide was one of Homura's. She'd gone back to the wall before he could thank her. She was standing up very straight there, with a pencil. He saw that she was keeping the tally for him, in fives, on the back of her own agenda.
 
-An aide near the wall coughed once and swallowed it. Homura's allies watched the door. Shikamaru watched Homura watch the door. Minato's hands stayed flat, tendons quiet now, the post still holding.
+At twenty past, the man with the salt contract got up and said he wouldn't sit there and be made a monkey of. He called for the vote. He looked round for his second.
 
-A runner at the outer door shook his head at an aide's glance. The threshold stayed clean, with no mud on it and no sealed scrap from the north road.
+It took rather too long to come. When it did, it came from only one place.
 
-Koharu's eyes flicked to Minato and away again. The Hokage's hands stayed flat. Shikamaru let his own shoulders sag one more notch and kept the clause card under his fingers where the grain-contract man could still see the verb.
+"The names aren't finished," said the timber woman.
 
-Shikamaru counted three ticks of the clock and stopped. Sandals on the stone road would have to arrive on their own feet.
+"They're not *here!* That's the entire point!"
 
-Homura stood once more. He left the sheaf on the table. He lifted his face to the clock and then to the door that still held no wet traveler, no hawk with a noon note, no Uchiha with mud on his sandals.
+"Yes," she said. "I'd like to hear them, though."
 
-His voice stayed polished. The pressure under it did not.
+That was one vote. It might be only half of one. Homura's slate was lying on the table with the chalk marks on it, seven and four and three, and nobody had so much as glanced at it since ten o'clock. Shikamaru didn't look up. He unfolded the next slip with fingers that weren't quite steady, and found it was the fork girl.
 
-"It is a quarter to noon," Homura said. "Where is he?"
+"Akane," he read. "Seventeen. Captain of the guard, one of these days. *She told me to write that.*" Tick. Tick. Tick. "No answer."
+
+It went on getting hotter. Someone opened a shutter. Down in the yard the genin had been let off for their break, and one of them had a whistle.
+
+"No answer," said Shikamaru, and laid it on the pile, and did the next, and laid that on top.
+
+He glanced up the table then, only for a second. Minato's hands had not moved from the wood. They weren't flat any more, though. He'd got hold of the edge.
+
+This man had been dead for seventeen years. He'd gone out one evening and left a son a day old, and he had missed the first word and the first tooth and all the rest of it. And two autumns ago somebody had stood in a field and called, and he had been one of those who answered. Shikamaru had forgotten that. People did. He was so ordinary about it.
+
+He read the next few to the tabletop. It seemed rude to look at the head of it for a while.
+
+He'd lost count of where he was. The pile on the left was higher than the box. The sun had come right down the wall and lay along the table, and it showed up the dust.
+
+There were eleven slips left. Then there were six. He had been so careful, and he'd got it wrong; he had read too fast in the middle, when his mouth was dry, and he was going to run out.
+
+He took as long as he dared over the midwife. He took longer than that over somebody's grandmother, who had put down her age, when the clerk asked her, as *enough*.
+
+"Uzumaki Naruto," he read. "Hasn't signed. *Turns up.*"
+
+He waited. He did it properly. He found that he was listening, right down through the floor, for a pair of sandals on the stairs.
+
+"No answer," he said.
+
+There was one more. He knew what it would be. It was written on the same cheap paper as all the rest, and there was no title on it.
+
+"Uchiha Sasuke. Keeper of the stone." He laid it flat. "*Back by the first of September.*"
+
+One. Two. Three. Four.
+
+Five.
+
+The hall was so quiet that you could hear the boy with the whistle, two floors down, being told to put it away.
+
+Homura stood up. He put his knuckles on the table. He might have been angry; he'd every right to it. But there was something else in his face, something old and stiff, that had been kept a long time in a drawer.
+
+"It is a quarter to noon," he said. "I have listened to six hundred names, and I waited for every one, as I was taught to." His voice shook, and he stopped until it was level. "Where is he?"

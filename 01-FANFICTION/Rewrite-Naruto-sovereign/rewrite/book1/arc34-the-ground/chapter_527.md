@@ -1,6 +1,6 @@
 # Chapter 527: Inside the Song
 
-*11 to 12 March, year nineteen. Three in the morning to the small hours, the Gate Hall steps and inside the Choir's song.*
+*12 March, year nineteen. From three in the morning, the Gate Hall steps and inside the Choir's song.*
 
 Itachi had heard the song since it began.
 
@@ -96,7 +96,7 @@ She heard him coming and turned on the bucket. Her face was pale and smudged and
 
 Itachi stood beside her and watched her do it twice more. She did not hurry. She did not waste a turn of the eye. When she freed one, she did not watch them afterward. Her eyes were already on the next.
 
-He thought of himself at an age that was not given, standing at the edge of a field, watching other people's wars.
+He thought of himself at her age, standing at the edge of a field, watching other people's wars.
 
 "I'm going into the song," he said. "To find the one who's singing it."
 

@@ -10,9 +10,9 @@ For one breath he was a young man treading water beside a black hull in the rain
 
 He went down.
 
-He had done this in harbors and rivers since he was six years old, when his brother first showed him how. *Don't think of yourself as a boy that's melted,* Mangetsu had said, crouching on the dock with his hands in the water. *Think of yourself as water that remembers being a boy.
+He had done this in harbors and rivers since he was six years old, when his brother first showed him how. *Don't think of yourself as a boy that's melted,* Mangetsu had said, crouching on the dock with his hands in the water. *Think of yourself as water that remembers being a boy.*
 
-Then it doesn't hurt.* Mangetsu had been dead for twenty-five years. Suigetsu still heard his voice every time.
+*Then it doesn't hurt.* Mangetsu had been dead for twenty-five years. Suigetsu still heard his voice every time.
 
 Water that remembers.
 

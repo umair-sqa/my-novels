@@ -6,21 +6,21 @@ Suzu had never led anything bigger than a boat.
 
 She thought about that at midnight, standing deep in Madara's gallery with a lamp in her hand, watching four thousand people put their lives into one bag each.
 
-She had captained a Mist patrol skiff for three years on the Frost fleet's southern line. Twelve crew. A mast and a sail and a hold that leaked in a following sea. She had been good at it. She had brought them home every time but once.
+She had captained a Mist patrol skiff for three summers on the Frost fleet's southern line. Twelve crew. A mast and a sail and a hold that leaked in a following sea. She had been good at it. She had brought them home every time but once.
 
 Four thousand. Three hundred and eleven of them children. Sixty of them so old they would have to be carried.
 
-Ume came down the gallery toward her with a slate under her arm and chalk on her fingers.
+Kozue came down the gallery toward her with a slate under her arm and chalk on her fingers.
 
-"Counted," said Ume. "Four thousand and sixteen. Six more than this morning. The Hamada girl had her baby at supper. Twins." She held out the slate. Names. Rows of them, in Ume's square hand.
+"Counted," said Kozue. "Four thousand and sixteen. Six more than this morning. The Hamada girl had her baby at supper. Twins." She held out the slate. Names. Rows of them, in Kozue's square hand.
 
 "Children first and the old ones in the middle, on the carts. Every grown one carries a bag and a child or a bag and a stretcher end. The Mist's Fourth at the back with you. Hashirama's road starts at the shelter door."
 
-Suzu read down the slate. Then raised her eyes to Ume.
+Suzu read down the slate. Then raised her eyes to Kozue.
 
 "You've done this before," she said.
 
-"I've never done anything before," said Ume. "I had a husband who did everything. He's dead. Now I do things." She tucked the slate back under her arm. "The children are asking for you. Shinjirō's two. The boy won't let anyone else carry him."
+"I've never done anything before," said Kozue. "I had a husband who did everything. He's dead. Now I do things." She tucked the slate back under her arm. "The children are asking for you. Shinjirō's two. The boy won't let anyone else carry him."
 
 ---
 
@@ -44,11 +44,13 @@ His sister had no answer. She looked up at Suzu as Suzu came in, with her father
 
 Their mother was there too. Hanae knelt below the shelf's far end, one hand lifted and resting on the blanket over her husband's feet.
 
-She was a small square woman from the barley country with flour-pale forearms. For four days she had worked beside Ume from the first bell to the last, and come back here every night to sit. Her face, turned up toward the shelf, had gone very still.
+She was a small square woman from the barley country with flour-pale forearms. For two weeks she had worked beside Kozue from the first bell to the last, and come back here every night to sit. Her face, turned up toward the shelf, had gone very still.
 
 Suzu crouched down in front of the boy.
 
-She did not know what to say to children. She had never known. She had grown up in a Mist orphan house with forty others and a matron who believed in cold water and early bedtimes, and nobody had ever said anything to her that she could now repeat to a five-year-old with his father on a shelf behind him.
+She did not know what to say to him. She had grown up on the land with eight others, and a cook, and two loud founders, and somebody had always been there to say the right thing. Then she had found a father at nineteen, and had him for seven years.
+
+Nobody had ever told her what you say to a four-year-old with the same man on a shelf behind him.
 
 So she said what she would have wanted.
 
@@ -58,7 +60,7 @@ Hashi stared at her.
 
 "And then?"
 
-"And then someone will come back for him. When this is over. And take him somewhere with grass." She held out her hand. "I promised him I'd look after you. Both of you. I can't do it if you stay here."
+"And then we'll come back for him. When this is over. And take him somewhere with grass." She held out her hand. "I promised him I'd look after you. Both of you. I can't do it if you stay here."
 
 Hashi studied her hand for a long time. Then he got up off the floor, and scrubbed his face with a sleeve, and climbed into her arms, and put his face into her neck.
 
@@ -100,15 +102,15 @@ It ran through the rock from the back of the shelter, down and away from the rim
 
 The walls were trunks, pressed close and smooth, and the ceiling was roots, woven tight, and every few hundred yards a knot in the wood glowed faint green with a pocket of Enjin air caught behind it. The floor was flat and smooth and wide enough for two carts side by side.
 
-It smelled of cedar. Suzu breathed it in and found herself thinking of the Mist orphan house, which had had cedar floors, and the matron scrubbing them.
+It smelled of cedar. Suzu breathed it in and found herself thinking of the long-house, the first winter, and nine of them in a row on new cedar boards, too warm to sleep.
 
-The column went down it at a walk. Carts in the middle with the old people and the stores. Children on hips and shoulders and in slings. Ume at the front with her slate. The Mist's Fourth at the back, three hundred strong, with Suzu among them.
+The column went down it at a walk. Carts in the middle with the old people and the stores. Children on hips and shoulders and in slings. Kozue at the front with her slate. The Mist's Fourth at the back, three hundred strong, with Suzu among them.
 
 Hashirama walked beside the column for the first mile. Then he stopped, and turned back toward the rim.
 
 "Lord Hashirama?" said Suzu.
 
-"He sent me too," said Hashirama. He was gray and crackling all over. Ash drifted off him as he walked. "Did you know that? He told me to see you safe to the old galleries. Then to come back." He smiled at her, a tired smile. "I'm not going to the old galleries. Tell Ume she's in charge of the road."
+"He sent me too," said Hashirama. He was gray and crackling all over. Ash drifted off him as he walked. "Did you know that? He told me to see you safe to the old galleries. Then to come back." He smiled at her, a tired smile. "I'm not going to the old galleries. Tell Kozue she's in charge of the road."
 
 He went back up it alone, toward the rim.
 
@@ -124,7 +126,7 @@ She hit the first Shell at the side gallery's mouth and the cold went into it an
 
 It was a long fight in a narrow place. She lost four of the Fourth. She lost track of time. She remembered afterward only pieces: the boy of fourteen, standing in front of a cart full of old women with his kitchen knife held the right way and his face white, and a Shell going down in front of him with the knife in its eye.
 
-Ume at the front of the column, shouting the column forward, *Keep walking, don't look back, keep walking.* Hashi on a stranger's shoulders, staring back down the tunnel at Suzu with his mouth open.
+Kozue at the front of the column, shouting the column forward, *Keep walking, don't look back, keep walking.* Hashi on a stranger's shoulders, staring back down the tunnel at Suzu with his mouth open.
 
 And the rock shaking under all of them, every few minutes. Long slow shudders. The gray thing, pulling at the rim, a hundred miles behind them now.
 
@@ -154,19 +156,19 @@ The girl was quiet for a moment, looking through the clear stone.
 
 "He gave Hashi the pot," she said. "Our father's pot. Hashi's carrying it. He won't let anybody else."
 
-Suzu looked down. The girl's face was turned up to the window, and her eyes in the starlight were very like someone's. Suzu could not think whose. She had been trying to think whose for two weeks.
+Suzu looked down. The girl's face was turned up to the window, and her eyes in the starlight were their father's.
 
-In the orphan house in Mist there had been a cracked mirror over the washstand, and Suzu had stood in front of it at eight years old with her hair in a braid and studied her own face for a long time, trying to find in it the father nobody would tell her about.
+They were Suzu's too. When she was eight there had been a cracked mirror over the washstand in the long-house, and Suzu had stood at it with her hair in a braid and studied her own face for a long time, trying to find in it the people nobody could tell her about.
 
-The matron had found her there and slapped her and said vanity was for girls with families. Suzu had never looked in that mirror again.
+She had found one of them, in the end. She had been nineteen.
 
-She thought of it now, for no reason, with Shinjirō's daughter beside her at the window.
+She put her arm round her sister, and the girl leaned on it, and they watched the stars come down.
 
 ---
 
 They came to the first lamps of Hamura's city at dawn.
 
-Suzu was at the back still, with the Fourth. She heard the cheering start at the front of the column, Ume's voice somewhere in it, and the voices of strangers, Leaf and Stone and Sand, coming down the spiral streets with water and blankets.
+Suzu was at the back still, with the Fourth. She heard the cheering start at the front of the column, Kozue's voice somewhere in it, and the voices of strangers, Leaf and Stone and Sand, coming down the spiral streets with water and blankets.
 
 She stood in the mouth of the last gallery and let the column go past her into the light, one by one, four thousand and some, until there was only the Fourth left, and Hashi asleep on her shoulder with the black pot in his arms.
 

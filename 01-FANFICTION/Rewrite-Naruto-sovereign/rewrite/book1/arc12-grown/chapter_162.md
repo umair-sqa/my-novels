@@ -1,163 +1,195 @@
-# Chapter 162: Drill
+# Chapter 162: East Room
 
 *Kōgetsu. March, year eleven.*
 
 ---
 
-In the sharp chill of a March dawn, Akane took the yard before the school bell and before the tea stalls opened.
+An hour before the March dawn, a small cold foot landed on Sasuke's neck and stayed there.
 
-Mist hung over the beaten earth. Forty Blacks in the front ranks. Twenty Whites behind them learning the same footwork with spears still too new for swagger. She walked the line once and corrected three grips with two fingers and a look. Nobody argued. Nobody needed a speech.
+He lay still. The window over the bed was gray at one corner. Rain had gone through in the night, and the gutter by the clinic wall was still counting the last of it into the barrel.
 
-"Pairs," she said. "Slow first. Then the break. If your partner falls, you fell first in your head."
+"Papa," said his daughter. "Are you asleep?"
 
-They moved. Dust rose in thin sheets. Breath steamed. A goat complained somewhere near the wells and went quiet when a Red on lane watch clicked his tongue.
+"Yes."
 
-Akane held the far end of the rows where she could see every stance and every blind angle toward the border road. The fork rode her belt from habit.
+She thought it over. The foot pressed harder.
 
-Cloud's envoy slept at the inn with nine declared riders and one extra under a hood. She had left two Whites on that door and a Black on the back wall. Watching cost less than cleaning up after a courier who thought a land at peace had soft locks.
+"You're talking, though."
 
-Haruka sat on the low bench by the east post with her gray hair loose and her face tipped toward the sound of feet.
+He got a hand round her ankle and turned her the right way up. She was four, and she slept like a dropped sack, and every morning she surfaced on some new part of the bed. Her dark hair stood up on one side. There was a crease from the blanket across her cheek.
 
-Nearly blind now. Still exact. Shapes blurred to a gray wash in front of her. She worked off the scrape of sole on packed dirt and the hitch in a knee that meant someone was cheating the weight onto the wrong hip.
+The other half of the bed was flat and cold. Sakura had been called down to the annex at midnight for a baby that wouldn't turn.
 
-"Third pair, left side," Haruka said, mild. "Your rear foot is late. You will tip when the break comes."
+"Is Mama cutting somebody?"
 
-The left man flushed and reset. Akane kept her eyes on the line. The correction was right. It always was.
+"Helping somebody."
 
-"Again," Akane said to the yard.
+"With cutting?"
 
-They went again. Spears crossed. A White girl took a hit on the shoulder and stayed up. A Black with a quarry scar from Sand years missed a step and caught himself before Haruka could name him. Akane filed both without praise. Praise was for after the border stayed quiet.
-
----
-
-On the clinic roof, Hotaru sat with her lids shut and her back to the chimney.
-
-Akane saw her from the corner of the yard: a still shape against March sky, listening harder than most people looked. Hotaru's hands rested on her knees. When the pairs broke into the fast set, Hotaru's chin lifted a fraction toward the late foot Haruka had named.
-
-Sakura's clinic door opened below. A Leaf apprentice carried bandages out and stopped when he saw the roof. Akane lifted two fingers. He went back inside. Hotaru kept her morning work free of crowds.
-
-Shun was on sensor watch at the north post. Ren would be at the awning later when the bench sat. Natsu already had Okabe's ink table half set under the canvas. The nine had grown into jobs. Akane still counted them at dawn, same count she had kept when they were small enough to hide under a blanket.
-
-Kaito crossed from the cold store with frost on his cuffs and his sleeves tugged down. He nodded at Akane and kept walking. Mina argued with a White about a gray patch on a practice spear shaft and won the argument by holding the shaft up to the mist light until the White muttered and took it to be rewrapped.
-
-"Captain," Hayato called from the White line. "Red rotation asks for two Blacks at the stone at noon. One of theirs is sick."
-
-"Give them two who can stand still," Akane said. "Leave the talkers in the yard."
-
-Hayato nodded and peeled two names from the rear rank. The drill kept moving. Akane liked a yard that kept moving while paperwork walked through it.
-
-Haruka tipped her face toward the inn road.
-
-"Cloud boots," she said. "One set light. One set trying to be light."
-
-Akane's mouth thinned. "I know."
+"Maybe. Put your socks on."
 
 ---
 
-At midmorning, with thin March sun drying the mud on her cuffs, she left the yard on the third rest and walked to the inn.
+It was the best room in the house, and the reason there was a house.
 
-The lane held ordinary March: a rice cart, a child with a slate, a Purple coat arguing politely with a Yellow about a practice hour. Akane cut through without slowing. Envoy business belonged in the morning, before the bench filled and before Toki's grin found every soft board in the land.
+Seven years ago it had been a wall and a half. He had been sitting in the annex with his palm laid open from a slipped chisel while Sakura put in stitches, small and quick and all the same length. She came down from Konoha every month in those days. She slept on the spare cot with her sandals on. He'd found he knew the date by it.
 
-Toki sat in the common room with tea and his oilskin book. The grin was on. Nine riders ate porridge at the long table. The tenth sat by the window with the courier tube still under his coat and his hood down at last. Young. Cloud gray. Eyes that tracked exits before faces.
+"I'm building," he had told her. He'd been looking at the ceiling.
 
-"Captain," Toki said. "Your drill sounds like work that belongs to a country. I wrote it down. Darui likes countries that can count their own feet."
+"So I hear. You're also bleeding on my floor."
 
-"Your tenth," Akane said.
+"There's a room on the east side. It'll get light early." The needle went in and out. "You'd want light, for this. For sewing people."
 
-Toki's smile held. His fingers tapped the book once. "Joined at our border post. Papers clean enough for the clerk. I never asked for him."
+The needle stopped.
 
-"Then he is a courier," Akane said. "Or he wants us to think he is. He stays. He stays watched. He does not walk the wells alone. He does not stand near the cold store. He does not speak to children."
+"Sasuke-kun," she said, "are you offering me a room, or are you asking me something?"
 
-The tenth rider's jaw worked. "I carry tubes. I open nothing."
+He had faced councils. He had put a sword through a god's coat. The back of his neck had gone so hot that he was sure she could feel it through his wrist.
 
-"Good," Akane said. "Keep that habit on this land."
+"The room's got me in it," he said.
 
-She turned her head enough to catch both Whites at the door and the Black at the back wall. They were already watching. Repeating the order would have wasted breath. Toki saw the glance and raised his cup in something close to a salute.
+She hadn't laughed. He would always give her that. She had bent low over his hand, so that he only got the top of her head, and tied off the thread, and bitten it through, and her ears were red.
 
-"Fair," he said. For a breath the grin slipped and something quicker sat under it, the man who had gone overboard after porters years ago and come back wet with a report still in his head. "I will keep him in my sight. You keep him in yours. We compare notes at dusk."
+"Then make the window bigger," she'd said.
 
-"We compare notes when I say," Akane said.
-
-She left them to their tea. Outside, the school bell rang once. Children ran. A Red walked the lane with a spear and a face practiced at staring at nothing. Peace made soft edges if you let it. Akane refused those edges.
-
-On the walk back she stopped at the cold store long enough to see Kaito's stack ranks and the slate weights. Ordinary. She wanted ordinary. She also wanted the tenth rider's tube opened under her eye and his post clerk named on paper before night.
-
-A Rain grandmother passed with a ladle and three bowls and kept every bowl for the children. The grandmother still fed children first. Akane approved with a tip of her chin and kept walking.
-
-At the dawn yard fence she checked the north path again. Mist thinning. Empty ridge line. Shun's post was a dark notch against the trees. She trusted his ears more than most maps.
+He'd made it bigger. It rattled in a north wind, and he had never got it to stop. When she was away he missed the rattle, which was stupid, because it went on rattling whether she was there or not.
 
 ---
 
-Back in the yard the fast set had started without her.
+He carried the girl down to the drill yard on his shoulders, because it was the only place he could keep hold of all of her.
 
-Haruka had the third pair resetting again by sound alone. "Heel first. Then the hip. Your shoulder is writing checks your feet cannot pay."
+The sun wasn't up. Mist lay on the beaten earth, and out of it came the knock of poles. Forty Blacks stood in the front ranks, Whites behind, and at the far end was a short straight shape with a fork at her belt.
 
-A laugh ran down the White line and died when Akane's shadow crossed the packed dirt. She took her place at the end of the rows and called the break herself.
+"Pairs," Akane called. "Slow. If your partner falls down, that's you falling down."
 
-Spears up. Breath held. The first clash cracked across the mist. Dust. A grunt. Someone went to a knee and rose before she marked him down. Hotaru on the roof held steady through the noise. Her lids stayed shut. Her head tracked the late foot again, then the Red on the lane, then something farther, north, so small Akane almost missed the tip of her chin.
+He stopped by the fence. There was a groove in the top rail where he leaned. Hayato saw him there and lifted his stick an inch, and went back to work.
 
-Akane filed that for later. Hotaru heard things before names caught up.
+Nobody else looked round. It had been a long time, two years or three, since anybody had.
 
-At the second rest she walked the line with water and short corrections. A Black from Grass held his spear too high. She pushed the butt down with two fingers. A White from Rain kept glancing at Haruka. Akane stepped into the girl's sightline until the eyes came back to the partner in front of her.
+In the first years he used to walk down here and the whole yard would trip over its own feet. They'd wanted him to show them things. Now there were three captains and a rota. There was a school, with a bell he hadn't hung.
 
-"The bench is there," Akane said. "Your partner is here. Choose."
+Yesterday he had watched two farmers settle a ditch by themselves, with a string and a jug of plum wine. He had waited beside them the whole time, one palm on his sword, like a man expecting a boat.
 
-The girl chose. Haruka's mouth pulled once toward a smile, then went still again.
+He'd wanted it to run without him. He had said so out loud, more than once. Nobody had warned him what it would be like when it did.
 
-Kakashi arrived at the fence with both plain eyes and a Leaf plate that had stopped pretending to be temporary years ago. He watched one full set without speaking. When it ended he flicked two fingers at Akane.
+"That one's wobbly," said the voice above his head. A finger came down past his nose and pointed.
 
-"Cloud's extra is eating your porridge," he said.
+"Third pair, left side," said a voice from the bench under the east post. "Late on the back foot. The child's right."
 
-"Watched," Akane said.
+Haruka had her face turned to the sound of the line, and a blanket over her knees. The White on the left went pink and set his heel.
 
-"Good." His slouch stayed. His attention stayed sharp. "Minato wants the envoy's first page copied to the tower. Counts only. Leave the jokes out."
+"I *said*," the girl told her.
 
-"Toki grins and counts," Akane said. "I will send the counts."
+"You did." Haruka tipped her head. "Your father's leaning on the left leg this morning. He didn't sleep."
 
-Kakashi left toward the awning. Mori was already under it with Okabe and the Mist chair. Five seats. Spring dockets. A country that settled goat fights before noon and still kept Reds on a stone.
+"I slept," said Sasuke.
 
-Ren passed the fence with a slate and paused. "Trader came early," he said. "Smiling."
+"Four hours," said Haruka. "In two pieces."
 
-"Sit where Mori sees you," Akane said. "Read his hands."
+He didn't answer that. The moon had been two days off full. It had come in at the big window about three, and lain across the bed and the empty half of it, and he'd watched it until it reached the wall.
 
-Ren went. Akane put her eyes back on the spears. Soft peace or hard, the yard still answered to her call.
+*Asleep. Held. Alive.* Three words. He had brought them down the sky with him when he was nineteen, and told Naruto on the south road, and told Madara at the stone. That was the list. Eight years on, that was still the list.
+
+Every full moon his left eye bled a single line, and Sakura asked him about it. He told her it was the old cutting. She was the best medic alive. She had stopped writing it down.
 
 ---
 
-Haruka finished her bowl by touch and set it on the bench. "Your Whites hurry the break," she said. "Hurrying makes noise. Noise makes holes."
+Akane came over at the first rest, wiping her neck.
 
-"I know," Akane said.
+"You're early," she said. "Good. I've got a tenth rider."
 
-"Then slow them."
+"A what?"
 
-Akane slowed them on the next call by holding the first clash a breath longer than comfort. The White line settled. Haruka's chin dipped once in approval and rose again toward the sound of feet.
+"The Cloud envoy came in last night. Toki." She held up nine fingers, then one more. "He declared nine. He brought ten. The clerk at Cloud's south post let the extra one through on Toki's own seal. Toki says he never asked for him."
 
-Near midmorning the drill broke for rice.
+"You believe him?"
 
-Akane ate standing with the fork across her knees. Haruka took a bowl on the bench and found it by heat. Hotaru came down from the roof by the clinic ladder, lids still shut, and accepted a cup from Sakura's apprentice without bumping the rim.
+"He was too angry to be lying. He went on smiling the whole time, but he'd stopped blinking." She took the fork off her belt and scraped mud from a tine with her thumbnail.
 
-"You heard the late foot," Akane said.
+"The tenth carries a tube under his coat. Says he only carries it. I've put two Whites on the door and a Black behind the wall. He's not to go near the wells or the cold store, and he's not to talk to the children."
 
-"I heard three," Hotaru said. Quiet. Exact. "Haruka named one. You corrected one with your hand. The third fixed itself when Kakashi arrived."
+The rail creaked under Sasuke's grip.
 
-Akane's jaw eased a fraction. Hotaru caught what older guards missed, and she kept her voice low when she said it. She drank her rice water and put the cup down.
+"I'll go and see him myself," he said.
 
-Natsu passed toward the awning with the living-count slate tucked under one arm and ink already dark on his thumb. Behind him, a clerk hauled Okabe's brush box and two clean water bowls. Akane watched them cross the lane without slowing her chew.
+"No."
 
-"Roof again after the next set," Akane told Hotaru. "If the north goes quiet wrong, you come find me."
+He turned his head. She was twenty-five years old, and she came up to his collarbone, and she said it with her eyes on the fork.
 
-Hotaru nodded and climbed.
+"If you walk in there, it's a thing," said Akane. "It'll be all over Cloud by next week that the keeper went and stood over an envoy's breakfast. If I walk in, it's only me being rude. I'm rude to everybody." She hung the fork back. "Natsu's started a page for him. I've had Toki's papers copied. If he so much as sneezes on a well, you'll hear me shout."
 
-Akane walked the perimeter once more before the spears came up. Inn: Whites still on the door. Courier still at the window. Toki still grinning into his book. Border stone: Reds steady. North path: empty mist and the faint line of the ridge.
+"And what do I do?"
 
-Before the spears rose she spoke once to Hayato about doubling the north path walkers after noon. He nodded. She skipped any speech about Shun's empty ridge or Hotaru's tipped chin. Orders first. Reasons later if the reasons stayed.
+He had meant it to come out sharp. It came out as a question.
 
-She checked the inn once more from the fence line. Toki's grin flashed in the window. The tenth rider still sat with his tube. The Whites on the door had not moved. Good enough for now.
+Akane looked up at him then. For a moment she was the girl on the cot with the edge of a lid in her fist, asking him where her people were.
 
-The next set had just locked spears when Shun came off the north path at a run.
+"You could take her to school," she said. "It's her first week. She bit someone."
 
-Sensor watch coat open. Hair stuck with mist. Eyes wide in a face that usually stayed dry. He cut short in front of Akane hard enough to kick grit onto her boots. The yard noise fell off in rings. Haruka's head snapped toward his breathing. Hotaru on the roof went perfectly still.
+"He took my *slate*," said the girl, with great dignity.
 
-Shun swallowed once. His hands were empty. His sensing was not.
+---
 
-"North ridge," he said. "Chakra. Matches nobody on the land. One breath. Then gone."
+The sun had come over the alder by the time they went up the lane, and the puddles were too bright to look at.
+
+He walked slowly. It wasn't his usual way of getting anywhere. A Rain grandmother stopped them to give the girl a hot rice ball, and then stopped them again for giving it to a goat. Outside the clinic a knot of people stood grinning at a shut door. From behind it came a thin, furious, brand-new noise.
+
+The door opened, and Sakura came out with her sleeves pushed up. There was blood to her elbows, and her hair was stuck to her forehead. She was gray with tiredness. She saw the two of them in the road, and something behind the tiredness lit up.
+
+"It turned," she said. "Feet first, the little beast. It's a girl. They're both all right."
+
+"Did you cut?" their daughter asked.
+
+"I never touched a knife."
+
+"Oh." Her shoulders went down.
+
+Sakura laughed, and leaned her forehead on Sasuke's arm, since her hands were no use for holding on with. She smelled of soap and iron. He stood still so that she could.
+
+"You're up early," she said into his sleeve. "Was it the eye?"
+
+"No."
+
+"It's nearly full, isn't it? Tomorrow or the next day." Her voice had gone light. It was the voice she used on patients who had not yet told her where it hurt.
+
+"I've got three winters of notes on that eye. You know what they say? They say there's nothing wrong with it. No scar, no swelling. It just cries, once a month, like somebody walked past and said a name."
+
+A cart was coming up behind them, and he moved the girl to his other side, out of the wet.
+
+"It's the old cutting," he said.
+
+She raised her head. Her eyes went over his face, one side and then the other, green and very clear, and he had held his ground against the man on the rim of the world with less trouble.
+
+"All right," said Sakura.
+
+She wiped her cheek on her shoulder, and she kissed the girl, who said "Ew, blood," and she went back in. The door swung to. It didn't latch, because he'd hung that one too. He could see her through the gap, standing at the basin with her back to him and the tap running over her hands, long after they must have been clean.
+
+He had his mouth open. He found that out when the cold got to his teeth.
+
+Six steps to that door. He had once crossed a sea of ice for a woman he had never met, because somebody ought to tell her the truth. The man on the south road had said *for years*, and Sasuke had said *I wasn't going to*, and he had been proud of how fast he said it.
+
+"Papa." Somebody was pulling his thumb. "The bell."
+
+---
+
+He was on his way back down, with an empty hand he kept noticing, when the drill noise stopped.
+
+It didn't stop as it did for a rest, raggedly, with coughing. It was cut off. He ran the last of the lane.
+
+The lines had broken in the middle. Shun was standing in the gap in front of Akane, in his sensor's coat, bent over with his fists on his knees. He'd come down off the north path so hard that he had lost a sandal.
+
+On the bench Haruka had turned her head toward his breathing. Up on the clinic roof Hotaru sat with her lids shut and her chin lifted, pointing north like a needle.
+
+"Say it again," said Akane.
+
+"The north ridge." Shun gulped air. "Somebody was up there. I had him. I had him as clear as I've got you, and then there was just grass."
+
+"Who?"
+
+"That's the thing. I know everyone. I know the carters, I know their mules." His eyes found Sasuke at the fence, and he straightened up, and he looked, for the first time in years, like the small boy who used to hide behind Karin. "It doesn't match anybody on the land. It was there for one breath."
+
+Forty Blacks were looking at Sasuke. So were the Whites. Hayato was. Even Akane had turned round, with her thumb on the fork.
+
+He was ashamed, later, of how quickly his heart had lifted.
+
+"One breath," he said. He was already over the rail. "Show me where."

@@ -6,7 +6,7 @@
 
 Their mother had tapped twice with her cane when she wanted you to go on.
 
-Hotaru remembered it from the drill yard, from when she was small enough to sit on the bench beside her mother's knee while the others walked the counts. Someone would stop short in the middle of a run, feet shuffling, and look back.
+Hotaru remembered it from the drill yard, from the years when she kept her eyes shut and sat on the bench beside her mother while the others walked the counts. Someone would stop short in the middle of a run, feet shuffling, and look back.
 
 And her mother would lift the cane an inch off the ground and bring it down twice on the packed earth. *Tock, tock.* It meant *I'm here. I'm listening. Keep going.*
 
@@ -26,7 +26,7 @@ She had the top step, the fork across her knees. She had said it four times sinc
 
 It had been Sasuke's idea, and then Ishiki's, and then nobody's, because Akane had said no.
 
-"She reads the thread," Akane had said, in the yard that afternoon, with the well water still drying on Sasuke's clothes. "She reads it from here. You want her to go down it. To follow it. All the way." Her voice was flat. "Last time she tried to read up, toward the moon, she bled from the nose for an hour."
+"She reads the thread," Akane had said, in the yard two days ago, with the well water still drying on Sasuke's clothes. "She reads it from here. You want her to go down it. To follow it. All the way." Her voice was flat. "Last time she tried to read up, toward the moon, she bled from the nose for an hour."
 
 "That was up," said Ishiki mildly. "This is down. Down is kinder."
 
@@ -114,7 +114,7 @@ She sat as she had on the drill-yard bench every winter, spine straight as a spe
 
 Her lips were moving.
 
-Hotaru couldn't hear what she was saying. She didn't need to. She knew the shape of it. Her mother's lips made the same shapes they had made on the bench every morning of Hotaru's life. Numbers. Steady, small, patient numbers, under her breath.
+Hotaru couldn't hear what she was saying. She didn't need to. She knew the shape of it. Her mother's lips made the same shapes they had made on the bench every winter since the Well. Numbers. Steady, small, patient numbers, under her breath.
 
 She was counting.
 

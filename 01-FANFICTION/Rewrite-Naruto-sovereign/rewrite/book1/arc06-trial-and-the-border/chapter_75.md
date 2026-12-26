@@ -1,6 +1,6 @@
 # Chapter 75: The Hunt
 
-*Konoha, then the land and the hills to the north. 4 May.*
+*Konoha, then the land and the hills behind it. 4 May.*
 
 ---
 
@@ -32,7 +32,7 @@ The land smelled of wet charcoal and melting frost.
 
 They came down on the clinic porch, beside Akane, who was standing with a three-pronged kunai in one fist and a lantern in the other and a face that gave nothing away. The yard was full of people. Braziers burned at the corners of the building. Water dripped off every eave, and the long field below the clinic glittered and ran.
 
-Naruto had been gone seventeen days. He knew the land in spring sun, with Suzu frosting the grain bins and Kenzō showing off with his spear. He didn't know this.
+Naruto had been gone seventeen days. He knew the land in spring sun, with Suzu frosting the grain bins and Kenzō walking the rows with his spear. He didn't know this.
 
 "Suzu," Akane said, before anyone asked her anything. "Taken half an hour ago. Out of her bed. The ice woman from Rain called her and she went." Her fist tightened on the kunai. "I went after her first. I broke this when I lost her in the mist."
 
@@ -160,13 +160,13 @@ Kurama stirred in him, grumbling, and then let it go: a slow warm tide of orange
 
 Kenzō walked beside Naruto for a while after that, saying nothing, the practice spear on his shoulder.
 
-"The blade," he said finally. "It cut Mina and it went through my chakra like it wasn't there. What do I do, if it comes at me?"
+"The blade," he said finally. "Thirty years I've taught men to meet steel with steel. It went through my chakra as though I had none. What do I tell the next one who has to stand in front of it?"
 
 "Get out of the way."
 
 "Is that all?"
 
-"That's most of fighting, honestly." Naruto glanced at him. Kenzō was a head shorter than him and trying hard to look taller. "The rest is getting back up after."
+"That's most of fighting, honestly." Naruto glanced at him. There was gray in the stubble along Kenzō's jaw, and dried blood in the gray, and he was listening as hard as any White in the front row. "The rest is getting back up after."
 
 He fell into step beside the woman a little further on, because somebody had to.
 

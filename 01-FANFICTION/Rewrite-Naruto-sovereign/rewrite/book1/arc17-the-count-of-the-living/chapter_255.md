@@ -38,7 +38,7 @@ The camp woke slowly round him.
 
 Most of the families had gone home now. The fields along the south road were trampled flat and yellow, scarred with old fire pits, and only a few hundred people were left in them: the Stone tunnelers, Darui's runners, the guards the Kage had sent ahead. Somebody was already frying something. A child was crying, and then laughing.
 
-Akane came up the road with the Reds behind her in their two lines. She had her mother's cane in one hand and the iron fork through her belt. Her face was still. She put the Reds in a wide ring round the table, eleven of them, facing out, and the Purples outside them in a second ring, eight.
+Akane came up the road with the Reds behind her in their two lines. She had her mother's cane in one hand and the iron fork through her belt. Her face was still. She put the Reds in a wide ring round the table, eleven of them, facing out, and the Purples outside them in a second ring, seven, with a gap on the east side for Sugi.
 
 "Too many?" Kenzō said.
 
@@ -50,7 +50,7 @@ She went and stood at the stone with her back against it.
 
 They had come in over the last two days, and slept wherever the land could find them a roof.
 
-Gaara had come first, with four of his people, and had asked to see the grave by the plum tree before he asked for anything else. Chōjūrō had come with his boxes of paper. Kurotsuchi had come down the north road on foot, as she always came, with mud to her knees.
+Gaara had come first, with four of his people, and had asked to see the grave on the rise before he asked for anything else. Chōjūrō had come with his boxes of paper. Kurotsuchi had come down the north road on foot, as she always came, with mud to her knees.
 
 Mifune had come on a horse so old it seemed to be asleep, with Kurogane walking at its head. Saeko of Frost had come up from the coast with two of her sailors and a barrel of salt fish as a gift, and had asked twice to see the room in the air.
 
@@ -156,7 +156,7 @@ Sasuke stepped up beside Kenzō's chair.
 
 He did not raise his voice. He did not need to.
 
-"There's a table here," he said, "because a man who could have ended every village on this continent sat down in a field and went to sleep. There are villages because Naruto and I let them stand. I don't mind. I like the villages. I like your grandfather."
+"I was in that field," he said. "I know what her bones cost. I carried some of it home. And I'd have gone down the wrong hole looking for her if he hadn't walked up to my stone in his bare feet and told me which one."
 
 He put two fingers on the white wood. "He sits. If you don't want to sit with him, there are plenty of chairs in the bench-house. Kenzō will carry one out for you."
 

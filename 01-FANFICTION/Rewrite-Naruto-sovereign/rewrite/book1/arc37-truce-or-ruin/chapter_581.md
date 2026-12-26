@@ -8,6 +8,8 @@ She stood beside the stream at the bottom of the bowl, among the four thousand. 
 
 Uchiha of the post. Root's lost children, grown. Their wives and husbands. Their children, the small ones on their parents' shoulders, the bigger ones in the rows with their hands up on the shoulders ahead.
 
+Her son was eight. He was on the land with the other children, under the bench-house, and he had asked her to bring him back a moon rock. She had said yes.
+
 Neji stood at her left, his hand on her shoulder. Her own hand rested on an old Uchiha woman she didn't know, with white hair in a knot, who had turned round once when Hinata came into line and looked at her pale eyes and nodded and turned back.
 
 The monk stood at her right. Jigen. He had come down from his bed that morning and asked, very politely, if he might stand in a line too, though he did not entirely understand what it was for.
@@ -22,9 +24,9 @@ She had opened it at noon and not closed it since. The veins had risen at her te
 
 She saw all of it.
 
-That was what the Byakugan was for. That was what her clan had always said, in the old house in Konoha, with its rules and its seals and its main house and its branch. *We see.
+That was what the Byakugan was for. That was what her clan had always said, in the old house in Konoha, with its rules and its seals and its main house and its branch. *We see.*
 
-That is our duty. We see what others can't.* She had hated it as a girl. The weight of it. Now she stood in the bowl at the heart of the moon and saw.
+*That is our duty. We see what others can't.* She had hated it as a girl. The weight of it. Now she stood in the bowl at the heart of the moon and saw.
 
 She saw the threads.
 
@@ -58,7 +60,7 @@ She saw it go.
 
 She saw it go out of the old woman under her hand. Chakra. Life. Whatever it was that the Kindling had lit in each of them and that they had all been carrying since.
 
-It went out of the old woman's shoulder into the hand of the Uchiha man behind her, and out of him into the next, and up the row. She felt it go out of herself. Out of her chest, warm, down her arm, into the old woman's shoulder. She felt Neji's come into her through his hand, warm, and go on.
+It went out of the old woman's hand into the shoulder of the Uchiha man ahead of her, and out of him into the next, and up the row. She felt it go out of herself. Out of her chest, warm, down her arm, into the old woman's shoulder. She felt Neji's come into her through his hand, warm, and go on.
 
 She didn't hold anything back. Shikamaru's note had told them so, and called it the last thing he would ask.
 
@@ -78,13 +80,13 @@ Threads. Millions of them.
 
 Every Gate Hall on the land. Shikamaru's lines.
 
-Kōgetsu, where the Cedarfall settlers stood in rows on the cold stone floor of the great hall beside the ninth bay, three hundred and five of them, with Tamio at the front and Kazue beside him, and their threads, the ones Naruto had lit inside the tree five days ago, went bright with the rest. Konoha.
+Kōgetsu, where the Cedarfall settlers stood in rows on the cold stone floor of the great hall beside the ninth bay, two hundred and seventeen of them, with Tamio at the front in a borrowed chair and Kazue beside him, and their threads, the ones Naruto had lit inside the tree five days ago, went bright with the rest. Konoha.
 
-Suna, the whole of the Sand standing in the desert outside the walls in lines that went back to the dunes. Kiri, on the cliffs above the gray sea, where an old Mist woman with a blanket round her shoulders stood at the front with her hand on a young Mizukage's back.
+Suna, the whole of the Sand standing in the desert outside the walls in lines that went back to the dunes. Kiri, on the cliffs above the gray sea, where a Mist woman with a blanket round her shoulders stood at the front with her hand on a young Mizukage's back.
 
 Kumo. Iwa. The stations in the ring round the world, two hundred miles up. The outposts that still had lit arches. Every one.
 
-Seventy million threads. More. Hinata couldn't count them. They came up through the land's arches to the Gate Hall at Kōgetsu and through the one arch to the moon and down the spirals of Hamura's city, a river of orange light pouring through a ring of gray stone, and across the floor of the bowl to the trunk. And up.
+Close to a hundred million threads. Hinata couldn't count them. They came up through the land's arches to the Gate Hall at Kōgetsu and through the one arch to the moon and down the spirals of Hamura's city, a river of orange light pouring through a ring of gray stone, and across the floor of the bowl to the trunk. And up.
 
 She was crying. She had not noticed when it started, and did not try to stop.
 
@@ -106,17 +108,19 @@ She saw others.
 
 Through the Byakugan, across the city, faint and far. The medics' terraces, where Sakura stood among the beds of the wounded with her hand on the shoulder of a man with no legs, and the wounded lay in their beds with their hands on each other where they could reach.
 
-Tsugumi on her stool with her ribs bound, and Akane's hand on her shoulder, and the nine behind Akane in a chain, as they had stood in the street on the night of Second Sun.
+Tsugumi on her stool with her ribs bound, and Akane's hand on her shoulder, and as many of the nine as could be spared behind Akane in a chain, as they had stood in the street on the night of Second Sun.
 
 Natsu's room under the hall, where a clerk with a round hand had put down his pen, risen, and laid his palm on a girl runner's shoulder, a runner who had stopped in the door to catch her breath.
 
-The east stair. A man in a wheelchair on the landing, and a man of thirty-seven in front of him with his arm in a sling, and the man in the chair's hand on his back.
+The east stair. A woman on a crate on the landing with her leg in splints, and a man of thirty-six in front of her with his arm in a sling, and the woman's hand on his back.
 
 The long hall, empty except for one. Shikamaru, alone at the war table in the middle of his chalk map, with his hand flat on the floor of the hall where every chalk line met. Where the circle was that said Naruto.
 
-And the summoned. Hinata saw them. Down in the bowl, under the lamps, at the foot of the gray trunk where it came up through the city floor, where Itachi and Jiraiya had fought the last two of the hundred. Two figures standing.
+And the summoned. Hinata saw them. Down in the bowl, under the lamps, at the foot of the gray trunk where it came up through the city floor, where Itachi and Jiraiya had fought the last two of the hundred. Two figures.
 
-One in a dark cloak, cracked, and one with white hair and two old toads on his shoulders. And with them, round them, come down out of the galleries, Tobirama, Hiruzen with his staff. Hashirama, gray, enormous, with his cracked hand on the bark of the trunk itself.
+One was on his feet, in a dark cloak, cracked across the chest. One sat propped against the bark with his legs gone above the knee, white-haired, an old toad on each shoulder, one big hand up on the other's sleeve.
+
+And with them, round them, come down out of the galleries, Tobirama, Hiruzen with his staff. Hashirama, gray, enormous, with his cracked hand on the bark of the trunk itself.
 
 They had no chakra of their own. They were dust and borrowed souls. They stood at the foot of the tree, a chain of the dead, each hand on the next one's shoulder, and passed it on. Everything that came to them. Up into the bark.
 
@@ -142,7 +146,7 @@ The rope was bright. Brighter. It went into the gray thing at the top and the gr
 
 It only took more.
 
-She waited, and gave, and watched, and beside her the monk went on praying for a good harvest to a sea he could not see.
+She waited, and gave, and watched, and it went on.
 
 ---
 

@@ -1,6 +1,6 @@
 # Chapter 353: The First Stone
 
-*21 March, year fifteen. The old quarry on Tōge hill, two miles north of Greenreach, from before sunrise to an hour after dark.*
+*21 March, year fifteen. The old quarry on Tōge hill, two miles north of Tōgeshita, from before sunrise to an hour after dark.*
 
 Masu had been up since three, and she had spent two of those hours lying on her back in the bottom of a quarry with her ear against the rock.
 
@@ -8,7 +8,7 @@ It was good rock. She had known that since the autumn, when Shikamaru had come t
 
 She had walked the hills for a month. She had come back with gray dust in her hair and one word for him, which was Tōge.
 
-The quarry had been dug out a century ago for the old castle wall at Greenreach, then left. Birch trees grew on its ledges now.
+The quarry had been dug out a century ago for the old castle wall at Tōgeshita, the village under the hill, then left. The village had kept its forge. That was where Masu poured, these days. Birch trees grew on its ledges now.
 
 The floor was a flat field of broken stone with water standing in it, and at the center of the floor was the thing she had come for: a single block of dark gray granite as big as a farmhouse, still joined to the hill at its foot, that the old quarrymen had looked at and decided was too much trouble.
 
@@ -34,7 +34,7 @@ She meant Sasuke. Everyone in the land called him the boy when he wasn't there, 
 
 The boy came up the quarry road at half past five with Naruto and Minato and nobody else.
 
-That had been Sasuke's rule. Nobody on the hill but who had to be. The rest of the land was to stay a mile back and watch from the Greenreach road if it wanted to, and it did want to: Masu could already see the line of lanterns down there in the dark, strung out along the road like beads, hundreds of them.
+That had been Sasuke's rule. Nobody on the hill but who had to be. The rest of the land was to stay a mile back and watch from the Tōgeshita road if it wanted to, and it did want to: Masu could already see the line of lanterns down there in the dark, strung out along the road like beads, hundreds of them.
 
 At the lip of the quarry floor Sasuke halted and studied the block.
 
@@ -104,7 +104,7 @@ The ball went up.
 
 It went up faster than anything that big should ever move. Masu tipped her head back and watched it go, a dark round shape against the pink morning sky, getting smaller, smaller, the size of a house, a cart, a fist. A thin trail of dust hung behind it. The birds that had been singing in the quarry birches had stopped.
 
-Down on the Greenreach road a mile off, the line of lanterns had stopped moving. She could hear, faint and far, a sound like the sea, which was a thousand people shouting at once.
+Down on the Tōgeshita road a mile off, the line of lanterns had stopped moving. She could hear, faint and far, a sound like the sea, which was a thousand people shouting at once.
 
 The stone was a dot. Then it was gone into the blue.
 

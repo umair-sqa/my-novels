@@ -18,7 +18,7 @@ Hibiki shook her head slowly. She had felt this before.
 
 Once, six years ago, on the first night anyone from the land had slept on Greenreach. She had been lying in a tent near the ring stone, unable to sleep, and the ground under her had rolled just like this, long and deep and slow.
 
-The next morning Naruto had walked into the forest alone and come back four days later covered in sap and bruises, laughing, saying it was the strongest thing he had ever fought and he hadn't won.
+By the end of that summer Naruto had walked into the forest and laid his palm between its eyes, and come back covered in sap, laughing, saying it was the strongest thing he had ever lost an argument to.
 
 "It's the Bull," she said.
 
@@ -180,4 +180,4 @@ It came to the row of cellars. It walked the length of the row, past one, past t
 
 Its head lowered toward the door. The old heavy door, the first one built, standing closed now on its great hinges.
 
-Then, very slowly, the Old Bull folded its legs and lay down across the door of cellar eight, as it had every night for six years, and put its head on its hooves, and shut its eyes.
+Then, very slowly, the Old Bull folded its legs and lay down across the door of cellar eight, as it had every night for four years, and put its head on its hooves, and shut its eyes.

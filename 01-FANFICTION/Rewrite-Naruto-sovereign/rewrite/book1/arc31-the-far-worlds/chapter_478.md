@@ -16,7 +16,7 @@ They kept the seals warm. That was how Karin put it. The roads were gone, but th
 
 If the seal-work went cold and cracked, then even if the roads came back, they would have nothing to hold to. So every morning the corps went down the row with brushes and ink and their own chakra, and painted the old lines fresh.
 
-Ren had no business in the Hall in the mornings. His work was in the sensor room below, reading the couriers and the converts and anyone else Shikamaru wanted read. But the sensor room was quiet now, with no couriers coming, and he had taken to sitting on the bench at the side of the Hall near Natsu's table with a cup of tea, watching people.
+Ren had no business in the Hall in the mornings. His work was in the sensor room below, reading the couriers and the branded and anyone else Shikamaru wanted read. But the sensor room was quiet now, with no couriers coming, and he had taken to sitting on the bench at the side of the Hall near Natsu's table with a cup of tea, watching people.
 
 It was what he did. He read people. He had done it since he was small, without meaning to. A hand that moved a moment before the face did. A breath held a beat too long. A word that came out smooth when it should have caught.
 
@@ -40,7 +40,7 @@ She was standing at the fourth arch with her brush case open on the floor at her
 
 "I told you. Mio." Karin made a small irritated sound with her tongue, and bent and chose a brush.
 
-"Came out of the white tree's crater in the summer with the others. Grew up as a servant on the clan's worlds. She can read their script, a little. Better than most. Kirie wanted her. I wanted her more." She glanced up at him over her glasses. "She's the best new sealer I've had in two years. Why?"
+"One of the ninety-seven. The bench let her come home from the moon in November. Grew up copying in the Count's house. She can read their script, a little. Better than most. Kirie wanted her. I wanted her more." She glanced up at him over her glasses. "She's the best new sealer I've had in two years. Why?"
 
 Ren watched Mio across the Hall. She was painting the eleventh arch with her small steady hands. She did not look up.
 
@@ -48,7 +48,7 @@ Ren watched Mio across the Hall. She was painting the eleventh arch with her sma
 
 Karin's brush stopped.
 
-"Left wrist," she said, more slowly. "Inside. A ring scar. Same as all of them." She was watching his face now. "Ren. What did you see?"
+"Left wrist," she said, more slowly. "Inside. A ring scar. Same as all the north lane." She was watching his face now. "Ren. What did you see?"
 
 "Her hands stop," he said. "In the middle of a line. For five or six breaths. And her face doesn't move while they're stopped. Nothing moves."
 
@@ -82,7 +82,7 @@ He looked at her. She ate her rice. Her hands were still and steady.
 
 It went down. Clean and quick, a stone in clear water. He saw it go.
 
-He nodded, letting it pass, and asked about her rice, and about Karin's teaching, and about the far worlds where she had grown up. She answered all of it easily. Nothing else sank. When the bell rang she closed her box and rose and climbed back toward the Hall doors.
+He nodded, letting it pass, and asked about her rice, and about Karin's teaching, and about the north, where she had grown up. She answered all of it easily. Nothing else sank. When the bell rang she closed her box and rose and climbed back toward the Hall doors.
 
 At the top of the steps, she began to hum.
 
@@ -98,7 +98,7 @@ He went to Shikamaru in the afternoon. Shikamaru listened, chewing the end of a 
 
 "And her hands."
 
-"And her hands." Shikamaru took the brush out of his mouth. "Ren, half the converts in the land lie about where they walk at night. They walk to the old north lane. They sit outside the houses they used to live in. They don't want us to know because they think we'll take it wrong."
+"And her hands." Shikamaru took the brush out of his mouth. "Ren, half the branded in the land lie about where they walk at night. They walk to the old north lane. They sit outside the houses they used to live in. They don't want us to know because they think we'll take it wrong."
 
 "I know."
 
@@ -116,7 +116,7 @@ Shikamaru weighed it, chewing the brush again. Then he nodded once.
 
 Before dusk he found Kirie in the reading room above the war office.
 
-She was in her chair by the window, with a clan stone rubbing spread across her knees and Toma asleep on a bench against the wall. The light was going. She had not lit a lamp. She was not reading the rubbing. She was sitting with her right hand wrapped around her left wrist, holding it tight.
+She was in her chair by the window, with a clan stone rubbing spread across her knees and Toma asleep on a bench against the wall. The light was going. She had not lit a lamp. She was not reading the rubbing. She was sitting with her good hand wrapped around her burned one, holding it tight.
 
 She looked up when he came in. Her face was gray.
 
@@ -124,7 +124,7 @@ She looked up when he came in. Her face was gray.
 
 "Karin told you."
 
-"Nobody told me." Kirie loosened her grip on her wrist and turned it over in her lap, so he could see the inside. Her own brand was there, an old dead ring of scar. It had gone faintly pink around the edges.
+"Nobody told me." Kirie loosened her grip and turned the burned hand over in her lap, so he could see the palm. Her own brand was there, an old dead ring of scar. It had gone faintly pink around the edges.
 
 "It's been itching since the new year. The way it did before, years ago, when the Count's people used to call us in at night." She swallowed. "There's a sound with it. In my head. Very faint. A tune."
 
@@ -138,7 +138,7 @@ Kirie stared at him. Then she closed her eyes.
 
 "Is she hearing it too?"
 
-"If I'm hearing it, every convert in the land is hearing it." Kirie's hand closed on her wrist again. "The question is who's listening."
+"If I'm hearing it, everybody in the land with a brand is hearing it." Her good hand shut over the burned one again. "The question is who's listening."
 
 ---
 

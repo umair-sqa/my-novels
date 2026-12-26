@@ -74,6 +74,16 @@ Daichi was in the second rank. Since February he had stood in the drill line wit
 
 "Like that," Akane said. "Everybody with steel on, use it."
 
+Then the rain barrel by the eaves went black.
+
+Akane caught it at the edge of her eye, and so did somebody else. Suzu came off the clinic path at a run, barefoot, with her coat half on. She put both hands into the barrel to the wrist.
+
+It froze with a crack that split the staves. One long black finger stood up out of the ice, stuck fast.
+
+"Trough next," said Akane. "Then the puddles by the steps. Leave the well. That's too deep for you."
+
+"I know what's too deep for me," said Suzu, and ran.
+
 ---
 
 The doorway opened under the long-house porch.
@@ -150,6 +160,8 @@ They held.
 For how long, she could not afterward have said. Long enough for her shoulder to burn from the fork. Long enough for the rain to soak through to her skin and stop mattering. They bound sleepwalkers and laid them under the eaves in a row, out of the water.
 
 The hands came up from the well and the Reds cut them, and Kenzō and Daichi and Kaito burned them with steel, and the hands came again.
+
+But only from the well. Suzu had shut every other door they had. She sat on the clinic path with her arms white to the elbow and her teeth knocking, and nobody told her to go in.
 
 Twice Akane saw Kenzō's right hand clench round the spear when a hand came near him. The cuff stayed dark. The brand stayed dark under it. He did not look at his palm once, and she understood that he was not looking on purpose.
 

@@ -54,7 +54,7 @@ She moved it. He followed the smudge with the eye, slowly, and it hurt to follow
 
 Sakura stood in the doorway with her arms crossed tight over her robe. Her mouth had stayed shut since Karin came in.
 
-"He's going north tomorrow," she said now.
+"He's going north today," she said now.
 
 Karin turned on the stool toward her, then back to him.
 
@@ -98,7 +98,7 @@ He turned his head toward the yard. The girl swung her stick and missed a swift 
 
 "Yes," he said.
 
-Sakura nodded slowly, her thumb tracing the rim of the cup. Then she rose, crossed to the chest by the wall and took out the dark cloth he had worn over the eye since June, and a clean one, and laid the clean one on the table beside his bowl.
+Sakura nodded slowly, her thumb tracing the rim of the cup. Then she rose, crossed to the chest by the wall and took out the dark cloth he had worn over the eye since the fifth, and a clean one, and laid the clean one on the table beside his bowl.
 
 "Wear it in the light," she said. "Take it off in the dark. Down there, shapes are more than anyone else will have."
 
@@ -112,9 +112,11 @@ Okabe, on its step with his tea, was a dark upright shape with a pale spot at th
 
 He could tell where the walls were. He could tell where people were, and that they moved. At the gate he stood a moment with his hand on the post, then tied the cloth back on.
 
-It was smaller than any army he had marched with. Kurotsuchi had come back with them through the gate last night, she and her eight, and they sat on their packs along the wall with their picks across their knees, eating flatbread and talking in their loud Stone voices about rock.
+It was smaller than any army he had marched with. Minato had brought everyone down from Iron in the night, two at a time, to the mark he kept on the granary beam, and he was asleep under it now with his hat over his face.
 
-The Rain envoy's three stood apart, quiet, gray-cloaked. Kurogane had brought twenty of his forty through first and was drilling them in the road, and the sound of their feet came in hard, even beats.
+Kurotsuchi had come in the first trips, she and her eight, and they sat on their packs along the wall with their picks across their knees, eating flatbread and talking in their loud Stone voices about rock.
+
+The Rain envoy's three stood apart, quiet, gray-cloaked. Kurogane had twenty of his forty here, all that Minato could carry before he fell over, and was drilling them in the road, and the sound of their feet came in hard, even beats.
 
 Akane had the Reds in two lines by the gate post. Eleven of them, and Akane. They had rope coiled on their shoulders and short-hafted climbing hooks at their belts, and they stood very straight while she walked down the lines checking knots. She had the fork in her right hand, as always, and her mother's cane hung on a strap across her back.
 
@@ -166,7 +168,15 @@ Kaito's jaw worked. His eyes went to Akane's lines, to the Reds with their ropes
 
 "He's usually right."
 
-Nobody answered that.
+"Then it's Daichi," said Akane.
+
+She had not turned round from her lines.
+
+"His mother was Sayo," she said. "Same as the word my mother said at you. I said it out loud in the clinic this winter, and Sakura has known it for years, and nobody has put the two together because nobody wanted to."
+
+Kakashi was quiet for a breath.
+
+"Two doors," he said. "I can count to two."
 
 Masu stepped up on Kaito's other side, her leather apron still on and forge soot to the elbow. She folded her arms. She said nothing. She had no need to. Kaito's shoulders came down a little between the two of them.
 

@@ -4,7 +4,7 @@
 
 ---
 
-They spent the sixteenth hiding Kirie under Saeko's net shed and arguing about whether a harbor could be talked into courage.
+They spent two days hiding Kirie under Saeko's net shed and arguing about whether a harbor could be talked into courage.
 
 Naruto wanted the quay at dawn. Sasuke wanted the Stair House burned empty first, then remembered the tar and shut his mouth on the fire. Toma wanted Kirie south on the first cart. Kirie sat with her branded hand closed and said the Voice would hear a cart as easily as a bell.
 
@@ -26,7 +26,7 @@ Morning wind off the ice cut through his jacket. Gulls screamed. Below him the h
 
 Sasuke stood at the crane's base with his left eye shut and his mouth a hard line. Toma kept Kirie in the shadow of a net pile, both of them gray from two nights of running. A child near the front stood on tiptoe to see the pages and got lifted onto a fishwife's hip without a word.
 
-"Listen up," Naruto called. "Your counting house priced a whole country. Every soul on it. Kids. Midwives. A boy on a border stone with a spear he still grows into. They wrote it in stone under your bell."
+"Listen up," Naruto called. "Your counting house priced a whole country. Every soul on it. Kids. Midwives. The guard on our border stone. They wrote it in stone under your bell."
 
 A murmur rolled. Someone spat. A chalk runner at the edge of the crowd tried to leave and found Saeko's boat hook across his path. He raised both empty hands. Saeko did not move the hook until he sat on a crate where the quay could watch him.
 
@@ -76,7 +76,7 @@ Naruto dropped from the crane to the planks in front of him. Gold licked once un
 
 His eyes slid to Kirie and away. "The Matron is displeased. The Voice is curious. Curiosity from that direction kills towns."
 
-Sasuke's fire wanted up. Naruto saw the heat at his knuckles and stepped half in front of him. Wood town. Tar seams. They had already learned that lesson.
+Sasuke's fire wanted up. Naruto saw the heat at his knuckles and stepped half in front of him. The tar in the seams was soft from the sun.
 
 "Show them Mika's page," Sasuke said.
 
@@ -126,11 +126,11 @@ A fishwife with a branded thumb held her thin ledger over her head until her arm
 
 "My book stays with Saeko," she shouted, and the quay answered her, ragged and rising.
 
-Naruto climbed back onto the crane rung so the back of the crowd could see the charcoal land block. He read three more names, plain, without theater. A midwife. A border boy. A woman whose line ended in a blank the Count had not finished.
+Naruto climbed back onto the crane rung so the back of the crowd could see the charcoal land block. He read three more names, plain, without theater. A midwife. A border guard. A woman whose line ended in a blank the Count had not finished.
 
 Each name landed like a stone in still water. Faces turned. Hands rose. Someone in the rear began to clap and stopped when nobody else joined, then started again when Saeko nodded once from her post.
 
-Sasuke moved along the crane base, cold hands open, watching the counting-house door. Heat licked his knuckles and died. Wood town. Tar seams. He had already learned that lesson on the roofs.
+Sasuke moved along the crane base, cold hands open, watching the counting-house door. Heat licked his knuckles and died.
 
 "He's winding something," Sasuke said. Blood brightened on his cheek where the left eye had cracked open a slit.
 

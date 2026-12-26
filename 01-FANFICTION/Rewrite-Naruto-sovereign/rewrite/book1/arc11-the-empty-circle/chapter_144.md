@@ -20,7 +20,7 @@ The hand on it was narrow, upright, every vertical cut too deep. Night rice tall
 
 "Sori," Kirie said. "Night desk. He pressed until the nib spat. Matron kept him because he never lost a bag."
 
-Toma's mouth flattened. He stacked the sheet in the pile she had marked for the bench and waited for the next.
+Toma swore under his breath. He stacked the sheet in the pile she had marked for the bench and waited for the next.
 
 Outside, the strip went on with goats and ferry talk. Inside, history arrived as ink.
 
@@ -44,9 +44,9 @@ She took the page and set it under buyer packets. Her good thumb left no smear. 
 
 Mori passed the doorway, face that barely moved, and took in the piles without a speech. Ukai limped as far as the rail, counted stacks with his eyes, and left. Okabe returned at noon with fresh brushes and a cup of tea Kirie did not drink.
 
-"I note progress," Okabe said.
+"Progress, then," Okabe said.
 
-"I note hands," Kirie said. "Progress is a Leaf word. Hands are the charge."
+"Hands," Kirie said. "Progress is a Leaf word. Hands are the charge."
 
 Okabe's brush paused, then wrote that down anyway.
 
@@ -64,7 +64,7 @@ Akane stopped at the rail once with a list for the nine and glanced at the red c
 
 "Those go where Okabe points," Kirie said. "The stone only hears what the bench reads."
 
-Akane's mouth stayed correct. She left. Kirie filed that correctness under duties and turned another page.
+Akane gave a short nod and left. Kirie turned another page.
 
 ---
 
@@ -116,6 +116,20 @@ The Matron's mouth stayed pleasant.
 
 Kirie took the note without nodding. She had already moved the weight in her head.
 
+There was somebody waiting for her by the pump.
+
+It was the woman from the ferry lodging. She'd been asked the same questions by Okabe three days running, and she'd told him all she had, which was two roads and a drop box. She didn't look soft any more. She looked like anyone who hasn't slept.
+
+"They say you're good with the pages," she said. "I was twelve years in it. I'd a little boy when I went in, and I lent him. I never knew that I had. I only knew there was something I was supposed to be doing." She was twisting the end of her shawl. "He'll be sixteen. He couldn't say his *s*."
+
+"Who sent you here?" said Kirie. "Who gave you the offer to carry?"
+
+"A hand under a door. It was always a hand under a door. If I knew more than that I'd sell it to you. I'd sell you anything." She tried to do the smile, and it came apart. "Will you look?"
+
+Kirie looked down at the stack in her arms. It came up to her chin. There were nine more like it in the shed.
+
+"What was he wearing?" she said.
+
 ---
 
 Rain came on the tenth and turned the shed porch soft.
@@ -136,7 +150,7 @@ Sakura passed once on her way to the annex and glanced at the piles. "If your ha
 
 "It is already stopped," Kirie said, lifting the burned fingers a fraction. "This one works."
 
-Sakura's mouth thinned. She left a clean cloth on the table and went on.
+Sakura pressed her lips together. She left a clean cloth on the table and went on.
 
 Kanoe appeared between her Whites at the rail on the eleventh, salt-white hair pinned high, black coat buttoned to her throat. She watched Kirie name a page without asking leave.
 
@@ -146,7 +160,7 @@ Kanoe appeared between her Whites at the rail on the eleventh, salt-white hair p
 
 Kanoe's mouth went thin and pale. "I asked to speak. I will name what the court can carry. Keep your piles honest and I will keep my mouth useful."
 
-"I note both," Okabe said from behind them, already writing.
+"Both," Okabe said from behind them, already writing.
 
 Kanoe left with her Whites. Kirie returned to a sheet whose hand she almost missed: a soft student copy of the Matron's own letters, every curve rehearsed until it lied less than the original.
 

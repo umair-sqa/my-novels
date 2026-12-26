@@ -114,7 +114,7 @@ Sasuke held his eyes for three breaths. Then he walked off toward the stable, wh
 
 The circle met at the inn that night, since Suna's children had the stable. Rain drummed on the inn roof, and every coat on the pegs dripped.
 
-Seven sat round a table with one short leg. Tane. Kenzō. The Rain speaker, whose name was Asa. Kaji the carpenter. Old Hamada for the Rivers families. Karin, who still hadn't forgiven anybody for anything. Kurogane, his beard still wet from the river.
+Seven sat round a table with one short leg. Tane. Kenzō. The Rain speaker, whose name was Namie. Kaji the carpenter. Old Hamada for the Rivers families. Karin, who still hadn't forgiven anybody for anything. Kurogane, his beard still wet from the river.
 
 They'd roughed out the first article already, on who counted. The second had stalled them for two nights.
 

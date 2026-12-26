@@ -10,7 +10,9 @@ Ink. Dust. Polish. The long table held the accord's ninth clause face up, his th
 
 Advisors sat in the order of their warehouses. Minato sat at the head with his hands flat on the wood and his mouth shut, recusal worn like a second hat. An empty chair waited for a vote he would refuse to cast.
 
-Morning had already spent itself on Homura's reading and Shikamaru's counters. Homura's last throw still hung in the beams: a quarter to noon, and where was the keeper. Shikamaru had answered with the verb stand, the place word stone, and the date Homura himself had locked. Paper work. Necessary. Incomplete.
+All morning Shikamaru had read them names off slips, one for every living soul in Okabe's roll, until even the gift-men had stopped looking at the door. The slips lay in a heap by his elbow.
+
+Homura's last throw still hung in the beams: a quarter to noon, and where was the keeper. Shikamaru had answered with the verb stand, the place word stone, and the date Homura himself had locked. Paper work. Necessary. Incomplete.
 
 An aide hovered with a fresh brush. Shikamaru waved him down without lifting his shoulders from their slouch.
 
@@ -18,15 +20,15 @@ An aide hovered with a fresh brush. Shikamaru waved him down without lifting his
 
 "Yes, Nara."
 
-Homura stood with his papers already sanded, already ordered, a man who treated noon as a tool. His allies watched the clock with clerk faces, ledger-close tension in every jaw. Shikamaru counted without moving his head: soft yeses still soft, lean nos still lean, gift-men still waiting for a warehouse that had yet to arrive.
+Homura stood with his papers squared, a man who treated noon as a tool. His allies watched the clock with clerk faces, ledger-close tension in every jaw. Shikamaru counted without moving his head: soft yeses still soft, lean nos still lean, gift-men still waiting for a warehouse that had yet to arrive.
 
-Troublesome. All of it. He kept his breath slow and his attention on the second hand.
+He kept his breath slow and his attention on the second hand.
 
-A runner crossed the outer corridor with a hawk tube and left again empty-handed. The land sent nothing. Distance offered nothing. Shikamaru filed both facts and kept his mouth lazy.
+A runner crossed the outer corridor with a hawk tube and left again empty-handed. The land sent nothing. Distance offered nothing. Shikamaru yawned, for the look of it.
 
 Outside the shutters, a genin class cracked sticks in the yard. Ordinary Leaf noise under a noon that had been aimed at this table since August.
 
-Shikamaru sanded a corner of sheet two and pretended the chalk tally in the corridor had never existed. Soft yeses still outnumbered lean nos. Gift-men still waited for lunch. He had walked past that slate twice in the morning with cold tea and a sleepy face. The numbers stayed ugly.
+Shikamaru squared the corner of sheet two and pretended the chalk tally in the corridor had never existed. Soft yeses still outnumbered lean nos. Gift-men still waited for lunch. He had walked past that slate twice in the morning with cold tea and a sleepy face. The numbers stayed ugly.
 
 ---
 
@@ -44,7 +46,7 @@ He tapped the verb with one knuckle.
 
 "Body present. Proxy barred. Letter barred. A spear in an heir's fist fails the test. We agree on the words. We disagree on whether a road can be declared empty while the clock still has teeth."
 
-Homura's mouth flattened. "Teeth do not stand on stone."
+Homura did not blink. "Teeth do not stand on stone."
 
 "Motions that jump early also fail to stand," Shikamaru said. "You asked for noon. Noon is still arriving."
 
@@ -56,7 +58,7 @@ An advisor who owed Kushina a corridor flinch cleared his throat. "If the keeper
 
 "Late is late," Homura said. "The clause refuses to grade nearness."
 
-Shikamaru sanded a margin he had already sanded and spoke to the room without rising.
+Shikamaru picked a slip off the heap, and spoke to the room without rising.
 
 "Then we wait for the bell. If the stone is empty when it rings, Homura can read vacancy until his throat dries. If a body is there, the motion dies on the words he wrote himself. Angles matter. So does the hour he picked."
 
@@ -64,7 +66,7 @@ Homura's eyes narrowed a fraction. He sat. The packet stayed in his hands, edges
 
 The clock's minute hand crawled. Stick cracks faded in the yard. A chair creaked on the soft-yes side and went still.
 
-Shikamaru poured cold tea, tasted dust, and left the cup full. He checked the aide's sleeve cards by touch under the table. Verbs still there. Place words still there. Troublesome insurance.
+Shikamaru poured cold tea, tasted dust, and left the cup full. He checked the aide's sleeve cards by touch under the table. Verbs still there. Place words still there.
 
 Another advisor asked whether Hatake's presence on the strip counted as Leaf occupation of a vacant holding. Shikamaru shook his head once.
 
@@ -86,7 +88,7 @@ Across from him, Homura aligned a brush in its case and clicked the lid shut. Re
 
 Shikamaru ran the angles one more time in his head. Sheet one on top when the bell hit. Rider strip, if it arrived, pinned to the verb. Sheet two for the holding nights. Sheet three kept face down until somebody tried to turn brands into calendar. Minato silent. Kushina absent on the strip where faces mattered more than polish. Homura armed with a packet and a rider.
 
-Troublesome chess. He preferred naps. He got neither.
+He preferred naps. He got neither.
 
 A soft yes coughed into a sleeve. A lean no stared at the empty hawk sill. The chair clerk inked the time in the margin of the hearing record and underlined noon twice, needlessly.
 
@@ -158,7 +160,7 @@ He let that land. Advisors' eyes dropped to the strip.
 
 He sat. Hands flat again. Done.
 
-Shikamaru exhaled through his nose and left the packet open on the table for every eye that needed the angle. Sheet one. Rider strip. Failed motion. Troublesome win, the kind that bought a year and stole a nap.
+Shikamaru exhaled through his nose and left the packet open on the table for every eye that needed the angle. Sheet one. Rider strip. Failed motion. A win, the kind that bought a year and stole a nap.
 
 An aide whispered whether they should copy the rider's strip for the archive. Shikamaru nodded once.
 

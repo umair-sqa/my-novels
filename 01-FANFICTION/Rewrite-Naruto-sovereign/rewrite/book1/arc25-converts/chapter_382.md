@@ -24,9 +24,9 @@ And in the front three rows, on the floor, between two lines of Leaf guards wear
 
 ---
 
-There were a hundred and seven of them.
+There were ninety-eight of them.
 
-Three of the old ones had died in the week after the crater, quietly, in their sleep, emptied too far to come back. Kirie had read their names into the record on the first day. Everyone else who had knelt at the roots was here, and the fourteen from the infirmary with them.
+Three of the old ones had died in the week after the crater, quietly, in their sleep, emptied too far to come back. Kirie had read their names into the record on the first day. Everyone else who had knelt at the roots was here, and the fourteen from the infirmary with them, and Mitsu.
 
 They sat close together. Most had their hands in their laps, palms down, pressed against their own thighs. Hinata had closed the three points in every wrist again that morning, as she had every morning for three weeks. Even so, Kenzō could see the guards' worn armor shimmer and settle whenever a convert shifted, like grass leaning toward the wind.
 
@@ -42,13 +42,33 @@ Kenzō let his eyes go along the row, face by face, and back.
 
 Okabe stood. He read the count in the dry voice of a man reading a list of grain prices.
 
-Eating a fruit given by an enemy of the realm. Painting the sign on forty doors. Drawing chakra without leave from the north lane, the Gate Hall sensors and the east bay. Taking eleven Mist hulls. Aiding the man called the fisherman, whose name was Urashiki, now dead. The death of a Leaf sensor at the boom tower, and of a second.
+Eating a fruit given by an enemy of the realm. Painting the sign on forty doors. Drawing chakra without leave from the north lane, the Gate Hall sensors and the east bay. Taking eleven Mist hulls. Aiding the man called the fisherman, whose name was Urashiki, now dead. The death of a Leaf sensor taken in the reed beds, and of a second.
+
+He had heard them already. One at a time, every day for three weeks, in the bench house, with a witness at each elbow and the right to answer. He had said in February that he would. Today was only for the sentence.
+
+Kenzō had sat in on some of those. He kept thinking of one, the younger of the wash-house sisters, a woman of forty with cracked red knuckles.
+
+"Kirie knocked on your door on the sixth of February," Okabe had said. "What did you tell her?"
+
+"That we were well. That we had food."
+
+"Were you well?"
+
+"I was never better in my life." She had said it like a slap. Then her face had changed. "She only wanted to see my hands. She's washed at our step since she was a girl."
+
+"Who told you to say it? About the food. Nine houses said it, in the same words."
+
+"Nobody. It was just there. In my mouth."
+
+"Then whose mouth was it?" said Okabe.
+
+She had sat there until the candle needed trimming. She had opened her lips twice. In the end he had written, *Could not say*, and read it back to her, and she had put her thumb to it and cried.
 
 He sat down. "The facts are not in dispute," he said to the hall. "They have each said so."
 
 Kurotsuchi stood up on the right side without being called.
 
-"Then we're done," she said. "Stone lost no one. Mist lost two swordsmen and thirty oarsmen who'll be sick till summer. Leaf lost two sensors. Those people drink from anything that has chakra in it, and in three weeks the horns on their heads have doubled." She swept a hand across the front rows. "Wall them or end it. I said so in February. I'll say it again."
+"Then we're done," she said. "Stone lost no one. Mist has two swordsmen and thirty-one oarsmen who'll be sick till summer. Leaf buried two sensors. Those people drink from anything that has chakra in it, and in three weeks the horns on their heads have doubled." She swept a hand across the front rows. "Wall them or end it. I said so in February. I'll say it again."
 
 "You threw the rock," said Mitsu.
 
@@ -116,7 +136,19 @@ He bowed to Kenzō, very slightly, and walked back out through the side door.
 
 The lamps were lit early, because the light in the hall had gone brown.
 
-Kenzō let them all speak. He had said he would. Kurotsuchi spoke again, shorter. The Mist captain asked only that none of them be put within twenty miles of salt water, and Kenzō had Okabe write it down.
+Kenzō let them all speak. He had said he would. Kurotsuchi spoke again, shorter. This time she turned round and said it to the back wall, where Sasuke had stood since the first bell with his arms folded.
+
+"Three to two," she said. "You were on the stairs. You heard it. My people could have had the first wall up by the time that bell rang, and you told me I didn't get this one." Her voice was low. "That night we killed a boy. Chōjūrō's rowers were drained where they sat, and by morning the whole lot were out at sea. Would my wall have been worse?"
+
+Sasuke was a long time answering.
+
+"It might have been better," he said.
+
+Kurotsuchi hadn't expected that. She looked at him a moment longer. "Or not," she said. "I wanted it written down that I asked."
+
+Okabe wrote it down.
+
+The Mist captain asked only that none of them be put within twenty miles of salt water, and Kenzō had Okabe write it down.
 
 A Cloud man asked about the Kindling, whether it would take on them. Sakura said no. She'd tried that in the first week too, and it had made the hungriest of them sick for three days.
 
@@ -154,9 +186,13 @@ Kurotsuchi started to rise.
 
 Nobody in the front rows lifted a head.
 
-"The far side of the moon has a post," he said. "Fuyuko and Gantetsu have held it two years. Nobody lives there. The rock has no chakra in it. They'll go there, all of them, under the watch of guards who wear their forms."
+"The far side of the moon has a post," he said. "Fuyuko and Gantetsu have held it since the autumn. Nobody else lives there. The rock has no chakra in it. They'll go there, all of them, under the watch of guards who wear their forms."
 
 He kept his hands flat. "They'll quarry and haul and build what the post needs. They write home once a month, through Kirie. Every spring this bench sits again and hears them."
+
+There were eleven children in the rows. He made himself find each one. "Nobody goes alone who is under sixteen," he said. "Any mother or father who wants to go with them, goes. The first child whose hands the healer can close for good comes home the same day."
+
+At the back of the hall a thin woman stood up with a rag doll in her hand. It was the mother from house nine. She was silent. She only stood, so that he could see her, and Kirie wrote her down.
 
 He turned his head to the Mist captain. "No salt water on the moon."
 
@@ -185,5 +221,3 @@ Kenzō said nothing.
 "I can feel chakra a long way off now. Farther than your sensors." Kanta touched the cloth over his eye. "And I see things with this. I don't want to haul rocks on the far side where nothing happens. If they come, I want to be where I can see them."
 
 The hall was very quiet.
-
-Kanta asked to be put on a station crew.

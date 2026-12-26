@@ -18,7 +18,9 @@ Something pushed against the middle of Kanta's left palm, from the inside.
 
 He brought the hand up under the lamp.
 
-The mark sat where it always sat, a dark circle the size of a fingertip with a fine pattern of lines round it, like the rings in a cut log. The clan had put it there when he was fourteen, along with the eye. Every morning for nearly two years Tokuma had closed it with two fingers, and between mornings it lay quiet.
+The mark sat where it always sat, a dark circle the size of a fingertip with a fine pattern of lines round it, like the rings in a cut log. The fruit had put it there when he was eighteen, along with the eye. Every morning for more than two years Tokuma had closed it with two fingers, and between mornings it had lain quiet.
+
+Then it had stopped lying quiet. For three days it had taken Tokuma ten tries to shut it, and by noon it was open again. Minato had come up twice, and walked out along the shield as far as the light, and found nothing there to put a hand on.
 
 The skin round it had gone tight and shiny.
 
@@ -48,7 +50,7 @@ Kanta spread them. The mark gave one hard beat, and Tokuma took his hand away fa
 
 Isshin was already in the anchor room with a cup of hot water in one fist, reading the night's slate. The four Enjin on shift had their palms on the seal-steel ring. Yoshie was among them, her hair tied back, a strip of cloth round one wrist.
 
-"His mark won't close," said Tokuma.
+"It won't close at all now," said Tokuma.
 
 Isshin set the cup in its clip without a word and held out his hand. Kanta gave him the palm. The crew chief looked at it a long time without touching it. His thick eyebrows came down.
 
@@ -128,9 +130,9 @@ His mouth went dry. He lifted his right hand slowly and laid it flat on the ice.
 
 It knew where he was. It had always known. All those mornings, writing *Moved*, and it had been coming to the one window that was watching it.
 
-He was fourteen again for a moment. Household fourteen, his grandmother's hearth, Ryōji coughing in the back room. The winter the brand came to their door and the pale fruit with it, and the grown-ups said yes because everyone said yes.
+He was eighteen again for a moment. Household fourteen, his grandmother's hearth, Ryōji coughing on the stairs. The pale fruit in five pieces on the hearthstone, and all of them saying yes, because she had asked them.
 
-His grandmother holding his head while he was sick into a bucket for three nights. Then waking with one eye that saw too much, and a mark in his hand that wanted something he couldn't name.
+His mother holding his head while he was sick into a bucket for three nights. Then waking with one eye that saw too much, and a mark in his hand that wanted something he couldn't name.
 
 He had told the Council he wanted to be the first to see whatever came. He had meant it. He had thought, if it was coming for anyone, better that it was coming for him, who already carried its mark, than for the children on the land who carried nothing.
 

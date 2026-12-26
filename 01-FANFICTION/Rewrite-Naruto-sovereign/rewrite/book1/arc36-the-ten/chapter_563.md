@@ -6,7 +6,7 @@ Hashirama came back, of course.
 
 Madara heard him on the wooden stair an hour before dawn, crackling and slow, and did not turn round. He kept to his chair at the edge of the post, stick on his lap, the empty post at his back. Every lamp in the long gallery had been put out but one.
 
-The shelter's oak door stood open on a dark room. Somewhere at the back, on a shelf cut into the wall, a small lamp burned at the head of a man wrapped in a gray blanket. The Mist girl had filled it to the brim.
+The shelter's oak door stood open on a dark room. Somewhere at the back, on a shelf cut into the wall, a small lamp burned at the head of a man wrapped in a gray blanket. Suzu had seen to it that it was filled to the brim.
 
 "I told you to go with them," said Madara.
 
@@ -176,7 +176,7 @@ Madara let go.
 
 He was falling.
 
-He knew that much. He was falling back down out of the black toward the moon, very slowly. Things fall so on the moon. His hands had gone numb. Most of him had. The sun had come up over the crater's rim while he was busy, and it was shining full on him, and it was warm.
+He knew that much. He was falling back down out of the black toward the moon, very slowly, as everything falls up there. His hands had gone numb. Most of him had. The sun had come up over the crater's rim while he was busy, and it was shining full on him, and it was warm.
 
 Below him, small, the crater. The bent black ring of the gate, with no violet in it, dark. The tree beside it. The rim.
 

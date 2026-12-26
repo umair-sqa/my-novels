@@ -6,7 +6,7 @@
 
 The river made no sound.
 
-Toki noticed that before anything else. He had grown up beside the Stone's quarry streams, and running water always talked. This river was wide and fast and black, and it slid past the bank at his left elbow without a ripple or a murmur, as smooth as oil.
+Toki noticed that before anything else. He had grown up beside the Cloud's mountain streams, and running water always talked. This river was wide and fast and black, and it slid past the bank at his left elbow without a ripple or a murmur, as smooth as oil.
 
 Sixty of them went along the path beside it in single file. Earth users first, because the ground was where the roots were. Then medics. Then Toki's five, with the quarry boy in the middle where Toki could see him. Then Hiyori and the rest of Hiroki's, and at the back a Purple called Dōjima with a rope going back up the path into the dark toward the ring.
 
@@ -40,7 +40,7 @@ He was fourteen or so. He had a sawmill apron and bare arms and a mop of black h
 
 In the mill doorway stood a man with a slate.
 
-He was thin and stooped and gray at the temples, in a clerk's coat, and he held the slate up against his chest and a stub of chalk above it, ready to write.
+He was a slight man in a clerk's apron, with his spectacles shoved up into his hair, and he held the slate up against his chest and a stub of chalk above it, ready to write.
 
 Bark had climbed him to the shoulders. Only his arms and his head were free. His eyes were open and they were entirely white, white without pupil or iris, and they were looking straight down the path at Toki.
 
@@ -112,7 +112,7 @@ The gray figure hit the plate and the plate held.
 
 He saw her form come on as she ran. It went over her skin in a crackle, blue-white, from the hands to the shoulders, and the burned ear stood out red against it.
 
-Live Wire. She'd got it in the spring, a month before the Muster, after two years of trying, and she'd come and woken him at midnight to show him, standing in his tent door with her hair on end and sparks running off her fingertips.
+Live Wire. She'd got it in the spring, three months before the Muster, after two years of trying, and she'd come and woken him at midnight to show him, standing in his tent door with her hair on end and sparks running off her fingertips.
 
 She hit the first gray figure in the knee.
 
@@ -146,7 +146,7 @@ She came in low and fast and hit it at the left knee, and the lightning cracked,
 
 It hit her in the side.
 
-The sound was a sound he would hear for the rest of his life. She went off her feet and across the walkway and into the mill wall beside the door, and the boards cracked, and she slid down them into a sitting heap at the clerk's feet. The blue went out of her skin all at once.
+It made a short, flat sound. She went off her feet and across the walkway and into the mill wall beside the door, and the boards cracked, and she slid down them into a sitting heap at the clerk's feet. The blue went out of her skin all at once.
 
 Somehow Toki got up.
 

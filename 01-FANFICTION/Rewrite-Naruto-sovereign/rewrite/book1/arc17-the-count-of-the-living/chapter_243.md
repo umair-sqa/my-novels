@@ -86,6 +86,10 @@ She was not trying very hard. He could see that. He could see it in the light of
 
 She was waiting for him to tire.
 
+He had raised the armor in the first minute. The ribs had come up round him, violet, and the arm, and the blade in the arm, and she had held out one open hand and it had all gone to her, in a single long pull. It had left him on his knees.
+
+The black fire went the same way. Anything he made out of chakra was hers before he had finished making it. So he used steel.
+
 Once he tried the other trick, the one that had saved him in the room under the well. He marked a stone in his mind, a small gray lump half buried in the dust beside her foot, and reached for it with the left eye, and swapped. For a heartbeat he was there, at her side, the sword already swinging.
 
 The stone was gone. The dust beside her foot was smooth. He was on his back again, far off, with the taste of blood in his mouth and her voice coming to him across the plain, flat and unhurried.
@@ -158,7 +162,7 @@ And down through the tear, falling slowly, came a man.
 
 He landed in the dust a little way off. He landed badly. One knee went down and he caught himself with a hand flat in the dust and stayed there a moment, head hanging, breathing hard.
 
-His hair was long and black and full of gray. His shirt was torn open at the side where something had come out of him four days ago, and the skin there was still raw.
+His hair was long and black and full of gray. His shirt was torn open at the side where something had come out of him three days ago, and the skin there was still raw.
 
 He lifted his head.
 

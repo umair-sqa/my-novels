@@ -280,7 +280,7 @@ He stood in the open yard. His coat hung in strips from his shoulders, and both 
 
 People had come out along the paths. Workers, guards, the kitchen women with their aprons still on. Ren stood beside Natsu with a slate forgotten in one hand. Hotaru had come out of the long-house and stopped at the foot of the porch steps.
 
-The whole land had seen his spurs before, sliding out of a cuff when he was startled, and had stopped looking twice. Nobody had seen this.
+The nine had seen a spur slide out of his cuff when they were small. Sakura had seen it, and Natsu had written it down once and crossed it out. Everyone else had known a quiet man who never rolled up his sleeves.
 
 Nobody spoke.
 

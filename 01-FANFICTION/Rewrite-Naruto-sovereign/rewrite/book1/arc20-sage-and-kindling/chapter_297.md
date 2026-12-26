@@ -48,7 +48,7 @@ A grazer waited at the moon stones now. It had stood there for a week. It was on
 
 Kōta had named it. He'd named all of them, the woken ones and the still ones both, and kept the names on a slate by the barn door, and when one woke he rubbed it out of the stone column and wrote it in the other. The first one was called Grandmother. Nobody had told him it was male.
 
-And the bull. The bull came out of the forest most days around noon to drink at the ford, with the calf, which was now nearly the size of a house, and lay down afterward in the shade at the forest edge and slept, and the children went and sat near it, not too near, and talked to it.
+And the bull. The bull came out of the forest most days around noon to drink at the ford, with the calf, which was now nearly the size of Bō, and lay down afterward in the shade at the forest edge and slept, and the children went and sat near it, not too near, and talked to it.
 
 It was there now. Kenzō could see the great gray shape of it lying under the trees across the ford, and the calf asleep against its side.
 
@@ -68,7 +68,7 @@ Kenzō dropped his sickle.
 
 He'd seen that face once before in his life. Thirteen years back, at the war's end, far off over a broken field: a man in red armor walking toward the alliance lines with his hair black and wild, and the sky going dark behind him.
 
-Then again in July of last year, much closer, in the south fields on the morning the white tree died, when that same man had walked away from its roots with his hair gone white in a single night and nobody had dared speak to him.
+Then again in July of last year, much closer, in the south fields on the morning the white tree died, when that same man had been carried up from its roots asleep, with his hair gone white between one breath and the next.
 
 Madara Uchiha came down from the forest edge to the ford, slowly, leaning a little on the stick. He waded it. The water came to his knees.
 

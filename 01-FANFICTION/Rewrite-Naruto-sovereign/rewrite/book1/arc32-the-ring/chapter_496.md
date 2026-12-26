@@ -10,7 +10,7 @@ Her father had built the link in the autumn. Ino kept it now. That had been his 
 
 So she sat, with her palms on the arms of the chair and her eyes half closed, and she held it. Two hundred and eleven threads ran out of her into the dark, long and fine, every one of them ending in a mind. Kenzō on the land front. Mei on the coast.
 
-Gaara in the desert, Kurotsuchi in the quarries, Darui in the mountains, Mifune at the river. Naruto in the center of the moon, Hinata on his left, Neji on his right, Hotaru high on the gallery. The chiefs of the thirty-six stations still standing. The sensor rooms in every land.
+Gaara in the desert, Kurotsuchi in the quarries, Darui in the mountains, Mifune at the river. Naruto in the center of the moon, Hinata on his left, Neji on his right, Hotaru high on the gallery, her healed eyes burned out by the Lantern on the war's first night, seeing farther without them. The chiefs of the thirty-six stations still standing. The sensor rooms in every land.
 
 Each thread carried a voice, a picture, a feeling of where that mind stood. Together they made a sort of hum in the back of her head, low and steady, the sound of the whole war breathing.
 
@@ -28,7 +28,7 @@ Shikamaru wrote something on the board. His chalk squeaked.
 
 She had felt Yamato die.
 
-She hadn't meant to. He wasn't in the link. But Ayame was, and Ayame had been standing six paces from him, and for one moment yesterday afternoon the whole of Ayame's thread had gone white and still, and through it Ino had felt a long breath going out, and stopping.
+She hadn't meant to. He wasn't in the link. But Ayame was, and Ayame had been standing six paces from him, and for one moment yesterday morning the whole of Ayame's thread had gone white and still, and through it Ino had felt a long breath going out, and stopping.
 
 She had told nobody. There was nothing to tell that Masu hadn't already said on the plate.
 
@@ -60,15 +60,15 @@ The chalk stopped.
 
 Everybody in the war office had heard about the tune. The Choir's voice, sliding in through the old brands, four up and three down. Kirie heard it in her brand. Mio had heard it and written the order to open the master stone.
 
-Karin had spent three weeks since then putting chains around converts' brands one at a time, as quietly as she could. Eighty-three in sensitive posts. Ino had seen the list.
+Karin had spent three weeks since then putting chains around people's brands one at a time, as quietly as she could. Eighty-three in sensitive posts. Ino had seen the list.
 
-Sanae had not been on it. Sanae was not a convert.
+Sanae had not been on it. Sanae had never belonged to the Count.
 
 "She's never been branded," Ino said. "I've been in her head. There's no brand."
 
 "Then how," Shikamaru said.
 
-Ino followed the thread back. Sanae's mind, quiet, dry, humming. And under it, very faint, a second hum, coming in from her left, from the next room along the harbor. A young convert boy who brought the readers their tea.
+Ino followed the thread back. Sanae's mind, quiet, dry, humming. And under it, very faint, a second hum, coming in from her left, from the next room along the harbor. A young branded boy who brought the readers their tea.
 
 His brand had no chain on it yet. He was further down the list. Sanae had been sitting near him every day for a month. She had heard him humming. She had started humming it too, without knowing, as anyone picks up a tune heard every day.
 

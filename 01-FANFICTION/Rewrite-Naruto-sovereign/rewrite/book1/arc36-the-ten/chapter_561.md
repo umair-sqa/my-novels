@@ -22,7 +22,7 @@ The rim held.
 
 Beside him, Madara laughed.
 
-It was short and dry and it turned into a cough at the end, but it was a laugh. Hashirama had not heard him laugh in thirty years.
+It was short and dry and it turned into a cough at the end, but it was a laugh. Hashirama had not heard him laugh like that since they were boys.
 
 "You've been busy," said Madara.
 
@@ -96,7 +96,7 @@ Madara's eyes stayed fixed on the gray thing.
 
 *He says he's coming anyway.*
 
-"Tell him," said Madara, "that if he comes here, I'll put him on his back in front of his own daughter the next time I see her. Tell him the tree is his. Tell him I didn't spend six winters on a hillside teaching him to waste his eye on my errand."
+"Tell him," said Madara, "that if he comes here, I'll put him on his back in front of his own daughter the next time I see her. Tell him the tree is his. Tell him I didn't sit on a woodpile a whole winter so he could waste his eye on my errand."
 
 He coughed. The blue flickered. "Tell him to stay where he's needed."
 
@@ -104,7 +104,7 @@ A long pause.
 
 *He says,* said Shikamaru, *a word I won't repeat. And then he says all right.*
 
-"Good," said Madara, and something passed over his face that Hashirama had not seen there since they were boys skipping stones on the river. It was gone again at once.
+"Good," said Madara, and something passed over his face that Hashirama had not seen there since the days of skipping stones on the river. It was gone again at once.
 
 Hashirama looked up.
 
@@ -186,7 +186,7 @@ At the top, in the gallery mouth, the Uchiha of the post were waiting.
 
 All of them. Four thousand people filling the gallery from the mouth back to the shelter, standing in the lamplight. The sold and the returned. Root's lost children, grown, with children of their own.
 
-Spouses who had married into the clan and come to the moon with it. Old women. A boy of fourteen with a kitchen knife. Ume at the front, arms folded, face shut tight. Suzu, beside her, with Shinjirō's two children, one on each hand, and Hanae, their mother, behind them with a jar of lamp oil on her hip.
+Spouses who had married into the clan and come to the moon with it. Old women. A boy of fourteen with a kitchen knife. Kozue at the front, arms folded, face shut tight. Suzu, beside her, with Shinjirō's two children, one on each hand, and Hanae, their mother, behind them with a jar of lamp oil on her hip.
 
 They had felt the rim lurch. They knew.
 
@@ -196,7 +196,7 @@ Madara stopped in front of them. He let go of Hashirama's elbow and stood on his
 
 Nobody moved.
 
-"Lord Madara," said Ume. Her voice was flat. "This is our post."
+"Lord Madara," said Kozue. Her voice was flat. "This is our post."
 
 "It was," said Madara. "Now it's a hole in a rock that's about to fall down. Your post is wherever your children are. Pack."
 
@@ -208,6 +208,6 @@ Madara looked at her. Then past her, at the four thousand, at the boy with the k
 
 Hashi, at Suzu's side, began to cry.
 
-The gallery stayed silent for a long time. Then Ume unfolded her arms, and turned round to the people behind her, and said in her gate-slamming voice: "You heard him. Pack."
+The gallery stayed silent for a long time. Then Kozue unfolded her arms, and turned round to the people behind her, and said in her gate-slamming voice: "You heard him. Pack."
 
 Madara had sent the clan away.

@@ -70,7 +70,7 @@ They set the stone in it upright with the moon facing out toward the plain, the 
 
 Kenzō stood up and wiped his hands on his trousers and studied it. A gray stone in a green world with a moon on it, under a sky that wasn't theirs.
 
-He thought about the border stone at home. The one by the white tree, where the Dawn table stood now. He'd been fourteen when the land was founded, and he'd stood in the crowd by that stone the day Sasuke put his hand on it, and he hadn't understood then what a stone was for. He thought it was to keep people out.
+He thought about the border stone at home. The one by the white tree, where the Dawn table stood now. He'd come to it with Iron's boots still on his feet, a grown man with nowhere to stand guard, and he hadn't understood then what a stone was for. He thought it was to keep people out.
 
 He'd learned since. A stone was a promise you could see. A promise anybody could walk up to and kick.
 
@@ -84,7 +84,7 @@ The line ran for nearly four miles along the edge of the forest, curving in and 
 
 The calf came with them.
 
-It woke up somewhere around the fifth stone and came lolloping after them along the line, huge and clumsy, its new moss shining wet. It stopped at every stone they set and smelled it. It licked the moon on the eighth stone very thoroughly, and stepped on a spade, and bent the handle.
+It woke up somewhere around the fifth stone and came lolloping after them along the line, big and clumsy, its new moss shining wet. It stopped at every stone they set and smelled it. It licked the moon on the eighth stone very thoroughly, and stepped on a spade, and bent the handle.
 
 "Shoo," said Kenzō, and flapped his hands at it.
 
@@ -138,7 +138,7 @@ They came home at dusk, filthy and soaked with sweat, and Okabe counted them in.
 
 It was Sasuke.
 
-Sasuke sat down on the other end of the bench with his own cup. He didn't say anything for a long time. The wind had dropped. The leaves were still now in the yard, a wet brown carpet under the drill post, and the lamps were lit in the house behind them.
+Sasuke sat down on the other end of the bench with his own cup. He didn't say anything. The wind had dropped. The leaves were still now in the yard, a wet brown carpet under the drill post, and the lamps were lit in the house behind them.
 
 "Forty," said Kenzō, finally.
 

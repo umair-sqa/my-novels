@@ -1,6 +1,6 @@
 # Chapter 4: The Truth of the Night
 
-<small>Version 0.2 · Author-approved</small>
+<small>Version 0.2 · Previously author-approved; approval revoked 2026-12-25 · Unapproved</small>
 
 The medic had left almost an hour ago.
 

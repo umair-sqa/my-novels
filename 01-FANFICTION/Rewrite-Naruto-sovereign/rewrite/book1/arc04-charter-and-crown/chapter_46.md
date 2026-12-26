@@ -4,11 +4,11 @@
 
 Fine spring rain fell over Konoha's paper district before dawn, turning every flagstone gutter into a narrow gray channel. Cold seeped through the slate roof tiles under Sai's heels.
 
-He crouched on the ridge with both knees pulled tight against his chest and his ink stone buttoned inside his coat to keep it dry. Six hours on this crest had soaked the wool across his shoulders dark. Across a lane narrow enough to clear in one stride, yellow lamp oil glowed behind an upstairs shutter.
+He crouched on the ridge with both knees pulled against his chest and his ink stone buttoned inside his coat to keep it dry. Six hours on this crest had soaked the wool across his shoulders dark. Across a lane narrow enough to clear in one stride, yellow lamp oil glowed behind an upstairs shutter.
 
 Below stood a neat two-room house with a dwarf plum tree planted in a wooden tub by the door.
 
-Sai had tailed the handler for nine days straight. Down the Rivers road, past two border gates on papers stamped with somebody else's name, then along the dark canal towpath into Konoha without glancing back once. The man had walked up to this tub, tapped twice on the frame, slipped indoors, stayed less time than a kettle takes to boil, and left by the alley door.
+Sai had tailed the handler for four days straight. Down the Rivers road, past two border gates on papers stamped with somebody else's name, then along the dark canal towpath into Konoha without glancing back once. The man had walked up to this tub, tapped twice on the frame, slipped indoors, stayed less time than a kettle takes to boil, and left by the alley door.
 
 When the handler turned back out toward the canal a second time, Sai let him walk. One small ink sparrow fluttered down the wet eaves behind him to hold the trail. The house was far more interesting than the boots leaving it.
 
@@ -20,7 +20,7 @@ Sai knew that stoop. Any shinobi who had carried scrolls up to the council floor
 
 Tsuneo had held the first desk inside those doors for twenty-two winters. He hacked behind his cuff each January, kept barley sweets in a tin for children waiting on their parents, and laid the cleanest brush strokes in the building.
 
-Sai slid straight off the slick ridge, cleared the lane in one silent jump, and worked the upper sash open from outside.
+Sai slid off the slick ridge, cleared the lane in one silent jump, and worked the upper sash open from outside.
 
 The upstairs room sat bare and orderly. One desk beneath the casement, a rolled sleeping mat flush against the plaster, ledgers lined spine to spine across a low shelf. Nothing lay on the wood except a porcelain brush rest and a blotter strip.
 
@@ -42,13 +42,13 @@ He ran out of clear skin at nineteen.
 
 ---
 
-Rain beat steadily across the tower eaves past noon, pooling thick down the stone drains. Inside the council's long room, every cough lifted straight into the high rafters and bounced back twice as loud.
+Rain beat steadily across the tower eaves past noon, pooling thick down the stone drains. Inside the council's long room, every cough lifted into the high rafters and bounced back twice as loud.
 
 Naruto stood at the foot of the polished table, one palm resting over the neat stacks of paper and his five-seal envoy letter flattened on top. Twice before he had stood on these boards, both times braced for a lecture. Old habit kept his shoulders pulled tight near his ears.
 
 Minato sat at the head of the wood. Homura sat to his right with both hands tucked inside wide sleeves; Koharu sat across from him, palms folded still in her lap.
 
-Beneath the tall window sat a broad woman in Stone's brown traveling cloak. She had refused the low bench twice before lowering onto it. Nine days ago she had balanced a notebook across her knee under the canvas by Jūgo's table on Founding Day; now she had ridden four hundred miles through mud to hear this table speak.
+Beneath the tall window sat a broad woman in Stone's brown traveling cloak. She had refused the low bench twice before lowering onto it. Two weeks ago she had balanced a notebook across her knee under the canvas by Jūgo's table on Founding Day; now she had ridden four hundred miles through mud to hear this table speak.
 
 At the far end sat Tsuneo on a plain stool, two masked ANBU standing at his elbows. His gray coat lay neat across his knees, hands folded cleanly together, the exact posture he kept behind his desk every morning.
 
@@ -70,7 +70,7 @@ Nobody moved. One wooden chair creaked under an elder's shift, and the rafters t
 
 "All of them?"
 
-"Every sheet." Tsuneo turned his head toward the Stone woman by the glass. "Excuse me. Most of the second copies went straight to your station. I trust the strokes stayed clear enough to read."
+"Every sheet." Tsuneo turned his head toward the Stone woman by the glass. "Excuse me. Most of the second copies went to your station. I trust the strokes stayed clear enough to read."
 
 The Stone watcher's mouth pulled thin across her teeth. She offered no answer.
 
@@ -92,7 +92,7 @@ The two ANBU gripped Tsuneo's shoulders and lifted him up. He offered no pull ag
 
 The door shut behind him. Three sets of shoulders sank at once.
 
-Koharu moved first. Her fingers curled tight inside her lap, then smoothed flat.
+Koharu moved first. Her fingers curled inside her lap, then smoothed flat.
 
 "Every copy was his," she said. "I will put no excuses over that. My clerk slipped that instruction to the teacher, and I stopped checking what Tsuneo carried out months ago. Someone worked this table for four months straight, and I left the latch open. We answer for that out in the daylight."
 
@@ -102,7 +102,7 @@ The broad woman raised her chin.
 
 "The barrier over the meadow," Koharu said. "Six hundred people beneath it. Did Tsuneo invent that?"
 
-The Stone watcher held Koharu's gaze straight across the table.
+The Stone watcher held Koharu's gaze across the table.
 
 "No," she said. "That part held."
 
@@ -114,7 +114,7 @@ It sat right there between the lamps anyway. Four people had lifted a dome over 
 
 Koharu tipped her chin once. "We still ride."
 
-Homura slid his hands clear of his sleeves and laid both palms flat across the lacquer. Lines beside his eyes dug deeper than they had an hour ago.
+Homura slid his hands clear of his sleeves and laid both palms across the lacquer. Lines beside his eyes dug deeper than they had an hour ago.
 
 "I will write to Cloud myself," Homura said. "And to Stone." His eyes touched the bench beneath the glass before sliding away. "Before your own courier crosses the border. Let them hear it straight from the old fool who kept him behind the door."
 
@@ -146,7 +146,7 @@ Naruto read every word twice. Then he lowered the paper an inch and read it a th
 
 "Smarter than half the room at noon." Minato dipped his brush once, steadied his elbow on the blotter, and signed his seal clean across the lower right edge.
 
-He pressed the red wax disk flat, lifted it straight up, and blew steadily across the wet characters until the sheen dulled gray. Black ink stained the pad of his right thumb, rubbed deep into the skin ridge.
+He pressed the red wax disk flat, lifted it up, and blew steadily across the wet characters until the sheen dulled gray. Black ink stained the pad of his right thumb, rubbed deep into the skin ridge.
 
 "Done," Minato said, laying the page squarely in line with the blotter edge. "He answers to his own name from tonight on."
 
@@ -164,7 +164,7 @@ Naruto snagged it clean. "You barely kept up when I laid out the goats."
 
 "Try telling him that tomorrow morning." Minato rubbed the heel of his free palm across the ridge between his brows, then grinned faintly across the cup rim.
 
-Down the hall, quick wooden clogs clattered straight toward the office without slowing. Neither man turned his head before the latch rattled back and the door banged wide.
+Down the hall, quick wooden clogs clattered toward the office without slowing. Neither man turned his head before the latch rattled back and the door banged wide.
 
 Kushina marched inside wearing a dark home apron under a travel cape, balancing a wide square bundle tied tight in waxed linen against her ribs.
 
@@ -182,7 +182,7 @@ Two pairs of thick dyed wool socks. A tin of salted plums wedged snug inside a t
 
 "Sandals against sleet." She stopped, planted one knuckle directly into the middle of his brow, and shoved his chin upward until his eyes met hers.
 
-Her thumb brushed across the bridge of his nose, right where winter road wind had left a pale flake of peeling skin. Her fingers stayed against his jaw for two quick breaths, then dropped straight to his coat lapel. She tugged both edges smooth and adjusted the strap sitting skewed over his shoulder.
+Her thumb brushed across the bridge of his nose, right where winter road wind had left a pale flake of peeling skin. Her fingers stayed against his jaw for two quick breaths, then dropped to his coat lapel. She tugged both edges smooth and adjusted the strap sitting skewed over his shoulder.
 
 "You're tearing the left stitch again," she said, voice brisk. "I ran that thread double last month."
 
@@ -208,7 +208,7 @@ Kushina leveled one finger at Minato's ink-stained hand. "Bring him downstairs o
 
 She swung out through the doorway and pulled it neatly shut behind her clogs. Her steps faded down the stone corridor toward the front stairs.
 
-Naruto finished swallowing, wiped salt crumbs from the corner of his mouth with his sleeve, and slid back onto the wooden edge of the desk. Minato unwrapped his own rice ball slowly, folding the green leaf flat beside his ink box.
+Naruto finished swallowing, wiped salt crumbs from the corner of his mouth with his sleeve, and slid back onto the wooden edge of the desk. Minato unwrapped his own rice ball slowly, folding the green leaf beside his ink box.
 
 "She always measures my coat twice before I leave," Naruto said.
 
@@ -242,7 +242,7 @@ His knee tapped once against the desk leg. He kept his eyes on the brass pull.
 
 He stopped, pressing his lips tight together while his thumb traced a shallow scratch across the cedar wood. "He just lifted the water bucket off the well rim and walked off toward the stable. Wouldn't even turn round."
 
-Minato didn't interrupt. He set his remaining rice down on the bamboo leaf and rested both hands flat beside Shinjirō's signature.
+Minato didn't interrupt. He set his remaining rice down on the bamboo leaf and rested both hands beside Shinjirō's signature.
 
 "Shinjirō sat in Konoha's rolls for eleven years marked dead," Minato said. "Now he asks to stand outside them so nobody can use him against anyone he cares about."
 
@@ -268,7 +268,7 @@ His eyes slid smoothly from Minato's desk to Naruto's strapped pack, stopping on
 
 "I owe you the rest," Sai said. "The handler didn't turn back onto the Rivers road after he left Tsuneo's house."
 
-Minato straightened slowly against his chair back, fingertips dropping flat onto the wood.
+Minato straightened slowly against his chair back, fingertips dropping onto the wood.
 
 "My sparrow stayed on the eaves above him," Sai said. "He bought a fresh horse by the north gate and rode straight for Iron. Four days ahead of your road."
 

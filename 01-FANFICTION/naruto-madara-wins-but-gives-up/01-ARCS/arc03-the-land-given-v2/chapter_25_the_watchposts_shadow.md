@@ -1,4 +1,4 @@
-# Chapter 22: The Watchpost's Shadow
+# Chapter 25: The Watchpost's Shadow
 
 "He *waved*?" said the Raikage.
 
@@ -6,7 +6,9 @@
 
 Nobody seemed to know what to do with this. A clerk had stopped writing, and Mei motioned to her to carry on.
 
-The five Kage were back in Konoha, in the room with the seam. It was three days since the stone went in. It had turned cold again, the way it will in spring once everybody has put their coats away. Ōnoki had pulled his chair almost into the brazier.
+The five Kage were in Konoha, in the room with the seam, for the last time. They had said they would stay until the stone was in, and see whether the man on the ridge minded. That was three days ago.
+
+Now there was a row of packs along the wall. It had turned cold again, the way it will in spring once everybody has put their coats away. Ōnoki had pulled his chair almost into the brazier.
 
 "It's a trick," said the Raikage.
 
@@ -48,7 +50,9 @@ It was a little while before Minato spoke. He did it quietly, as you'd put a foo
 
 "Ask the ferryman," said the Raikage. "How many arrows did they put in his boat?"
 
-"You could get them out," said the Raikage. "You! I've chased you. I never got a hand on you. You could have that whole valley empty before he'd finished standing up."
+The Raikage had swung round in his chair to look at Minato.
+
+"You could get them out," he said. "You! I've chased you. I never got a hand on you. You could have that whole valley empty before he'd finished standing up."
 
 "If they asked me in, I could bring out two at a time." Minato had plainly done this sum before. "I might manage it ten times. Then I'd fall over."
 
@@ -153,6 +157,8 @@ One by one they put their seals on it. While Naruto waited for the ink to dry, M
 Naruto looked up at the Raikage. "You know anybody who can drive a cart?"
 
 "You just sent one up there and back," he said. "Ask him what he'd charge."
+
+Then there were only the packs. They had been away for the better part of a month, and nobody made a speech about it. Ōnoki let Gaara carry his down the stairs, and complained about how he did it.
 
 The Raikage was the last out of the door. He halted there, with his big shoulders filling up the frame. He'd just seen where he had put his hand.
 

@@ -172,6 +172,10 @@ Sasuke was there, as always, up on the ridge with an elbow propped on one knee. 
 
 "No." Sasuke was quiet a moment. "Everything's louder. That's all."
 
+"Could you do it?" Naruto kept his voice down. "What he did. For all those people."
+
+"Once. It takes all of you." Sasuke turned his bandaged wrist over on his knee. "He made me say it back to him, so I'd never lie awake over it. If I die, the land's out of my hand, and we both know who comes back."
+
 "Mom says you've got your mother's face."
 
 Sasuke went still beside him. "She told me."

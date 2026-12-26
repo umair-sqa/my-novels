@@ -6,13 +6,13 @@
 
 Kurotsuchi was at the bottom of the main shaft when the rock began to scream.
 
-She had gone down at midnight, as she did every night, with her lamp and her sling and Gorō at her back, to put another wall of fused lime across the gallery where the Shells were closest.
+She had gone down at midnight, as she did every night, with her lamp and her sling and Gonpachi at her back, to put another wall of fused lime across the gallery where the Shells were closest.
 
-She had her bare hand on the rock. Her arm in the sling ached to the shoulder, a deep burning ache that had not stopped since the twenty-sixth. Gorō held the lamp.
+She had her bare hand on the rock. Her arm in the sling ached to the shoulder, a deep burning ache that had not stopped since the twenty-sixth. Gonpachi held the lamp.
 
 She felt it first in her palm. A tremor, very fine and very fast, deep in the stone. Then a sound came up through the rock into her hand and her teeth. A high thin shriek, like steel dragged across slate, rising and rising.
 
-Gorō dropped the lamp.
+Gonpachi dropped the lamp.
 
 It rolled on the gallery floor and kept burning. In its flickering light Kurotsuchi saw the old miner's face go slack, his mouth open, his eyes fixed on the rock face in front of them.
 
@@ -22,7 +22,7 @@ She could feel it. Through her palm, through the stone, she felt the big armored
 
 Then the thrashing stopped. And she felt the next one start.
 
-"Gorō," she said, very low. "Pick up the lamp."
+"Gonpachi," she said, very low. "Pick up the lamp."
 
 ---
 
@@ -72,7 +72,7 @@ Then she put the glove back on, carefully, over her ruined hand. The scratched l
 
 It took the Hive ten days.
 
-It was slower than she had expected. She had thought, standing on the tower that first morning, that it would all be over by dark. It was not. The stone insects worked through the rings of Shells one at a time, from the inside out, and each ring took most of a day.
+It was slower than she had expected. She had thought, standing on the tower that first morning, that it would all be over by dark. It was not. The stone insects worked through the rings of Shells one at a time, from the inside out, and four or five rings were a day's work.
 
 The trenches crept outward from the camp across the plain, ring after ring, deep raw furrows in the red dirt that steamed faintly in the morning cold.
 
@@ -84,11 +84,11 @@ The camp watched. At first everyone watched, from the roofs, from the pit heads,
 
 The children who had stayed played a game in the quarry yard where one of them was a Shell and the rest were the Hive, and everybody had to fall down and make crunching noises, and Kurotsuchi heard their mothers tell them to stop it and then laugh.
 
-The galleries went quiet on the second day. Kurotsuchi went down every night anyway, with Gorō and the lamp, and put her hand on the rock and listened. Nothing scraped. The stone was heavy and still and very old.
+The galleries went quiet on the second day. Kurotsuchi went down every night anyway, with Gonpachi and the lamp, and put her hand on the rock and listened. Nothing scraped. The stone was heavy and still and very old.
 
 On the sixth night she found a hole in the gallery floor, small and round, the width of a finger. Stone insects were coming up out of it in a thin gray stream. They crawled over the rock toward the fused lime wall, and over it, and into the cracks of it, and then they stopped and turned and went back down the hole.
 
-"Checking," Gorō said softly, holding the lamp. "Checking we haven't dug."
+"Checking," Gonpachi said softly, holding the lamp. "Checking we haven't dug."
 
 "We haven't."
 
@@ -112,7 +112,7 @@ Nobody said anything. She saw faces change. Miners who had worked the long galle
 
 The yard was silent.
 
-Then Gorō stepped out of the crowd, slowly, with his crushed hand hanging at his side. He looked up at her on the cart for a long moment. He took his cold pipe out of his teeth.
+Then Gonpachi stepped out of the crowd, slowly, with his crushed hand hanging at his side. He looked up at her on the cart for a long moment. He took his cold pipe out of his teeth.
 
 "My father dug for your grandfather," he said. "In the Stone pits, forty years. When the old man made a bargain, the pits kept it. Even the bad ones." He turned his head and spat red dust. "Especially the bad ones. That's what Stone is."
 
@@ -154,9 +154,9 @@ She did it in the quarry office, alone, with the plate dark on the wall behind h
 
 She went through them name by name and wrote each one in a column on a clean sheet of paper, as Natsu did it in the land. Name. Where. Who should be told.
 
-Two of Kurogane's in the first week, in the western gallery. Nine in the mess hall. Four of Gorō's deep gang, on the night the long gallery was caved, when the roof came down early.
+Two of Kurogane's in the first week, in the western gallery. Nine in the mess hall. Four of Gonpachi's deep gang, on the night the long gallery was caved, when the roof came down early.
 
-Six of the garrison on the pit heads. Three in the storehouse tunnel on the thirtieth. Old people, a few, who had stopped eating so the young ones could have more, and whom Akemi had found in their beds.
+Six of the garrison on the pit heads. Three in the storehouse tunnel on the thirtieth. And seventeen old people, who had stopped eating so the young ones could have more, and whom Akemi had found in their beds, one or two a morning, since the new year.
 
 She wrote them all down. Some of the names she knew. Most she had to copy letter by letter from Akemi's careful hand, and say quietly to herself once, so that she would have said them.
 

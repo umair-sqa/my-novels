@@ -60,9 +60,9 @@ Masu said nothing for a while. She bent the finger joint on Daichi's steel hand 
 
 There was armor laid out on the long table under the windows.
 
-Masu had been building it for a week, since before anyone had seen the Smith. Shikamaru had come to her in the first days on the moon with his folder under his arm and his face tired, and said, *Ishiki says it will come for the bone clan.
+Masu had been building it for a week, since before anyone had seen the Smith. Shikamaru had come to her in the first days on the moon with his folder under his arm and his face tired, and said, *Ishiki says it will come for the bone clan.*
 
-Can you make them anything?* And she had said, *I can make them anything you like, if you leave me alone to do it.*
+*Can you make them anything?* And she had said, *I can make them anything you like, if you leave me alone to do it.*
 
 Six sets. Breastplates and backplates of seal-steel, thin as a fingernail and stronger than a door. Bracers that left the forearm open in long slots, so the bones could come out through them. Collars that closed high around the throat. Every plate scored with seals on the inside, small and close, in her own hand.
 
@@ -90,7 +90,7 @@ Daichi laughed. It came out of him without warning, a short bark of a laugh, and
 
 "What does it mean?" Masu said. "*Hers.*"
 
-Kaito unbuckled the bracers slowly. He laid them on the bench side by side.
+Kaito started on the buckle of one bracer, slowly, and then left it.
 
 "Ishiki says there was a woman who came down from the sky before anyone had names," he said. "She ate from the first tree. She had sons. One of the things that grew in her, from the fruit, was the bone."
 
@@ -138,7 +138,7 @@ The Smith was standing in the doorway.
 
 It had to stoop to look in. It stayed there for a moment with one long stained hand on the doorframe, and its gentle brown eyes went round the hall slowly: the six hearths, the hoods, the tools on their racks, the dark anvil, the armor on the long table.
 
-A man comes back to a house he once lived in and goes round it so, touching nothing.
+A man looks that way at a house he used to live in. It touched nothing.
 
 "This was mine," it said.
 

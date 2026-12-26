@@ -6,7 +6,7 @@
 
 Every morning on Station Nine began with a Hyūga pressing a finger into the middle of Kanta's palm.
 
-Tokuma did it this month. He was a quiet man with a narrow face and his cousin Hinata's pale eyes, and he floated in the hatch of the anchor room with one foot hooked under a rope and Kanta's left hand turned up in his own. His veins stood out at his temples.
+Tokuma did it, most months. He was a quiet man with a narrow face and his cousin Hinata's pale eyes, and he floated in the hatch of the anchor room with one foot hooked under a rope and Kanta's left hand turned up in his own. His veins stood out at his temples.
 
 He pressed with two fingers, once, hard, in the hollow of the palm, and Kanta felt the little mouth there go shut.
 
@@ -36,7 +36,7 @@ Every breath they took was the tree's, and every breath they gave back it took, 
 
 There were eleven of them on Nine.
 
-Isshin was the crew chief. He was Masu's man from the steel yards at Greenreach, short and square, with burns up both forearms and a voice that carried down three shafts.
+Isshin was the crew chief. He was Masu's man from the steel yards at Tōgeshita, short and square, with burns up both forearms and a voice that carried down three shafts.
 
 He had read the order with Kanta's name on it in the land's hall, eighteen months ago, and handed it back to the clerk without a word, and then come down from the step and shaken Kanta's hand. He'd been the first.
 
@@ -64,7 +64,7 @@ And below them, behind him, the shield.
 
 He couldn't see it from the window. He could feel it, through the stone, through the backs of his legs, a steady hum that ran round the world and came back. Forty stones and the line of light that tied them. He could have drawn it with his eyes shut.
 
-That was why he was here. He had told the Council so, on the Gate Hall floor, with his grandmother eight months dead. Whatever came, he meant to be the first to see it. And Isshin had put him at the top of the longest shaft, at the window, nine hours a day.
+That was why he was here. He had told the Council so, on the Gate Hall floor, with his grandmother three weeks dead. Whatever came, he meant to be the first to see it. And Isshin had put him at the top of the longest shaft, at the window, nine hours a day.
 
 For eighteen months he had seen nothing.
 
@@ -150,7 +150,7 @@ He thought about Ryōji.
 
 Ryōji would have laughed at him. Ryōji had always laughed, even with his chest bad, even in the back room at night with the cough. *You and your eye,* he'd have said. *Seeing lights in the sky now. Next it'll be the dead walking.* And then he'd have asked to see, and kicked the wall when he couldn't, and asked again.
 
-Ryōji was in the east bay. He had been there since the first of March of last year.
+Ryōji was in the burial ground over the river, under a stone their father had cut. He had been there since the first week of March of last year.
 
 Across the room, on the far side of the tree, someone else was awake. He could hear it in the breathing. He turned his head, and in the red glow he saw Yoshie in her bag, with her eyes open, watching him through the branches.
 

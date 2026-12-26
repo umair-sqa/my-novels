@@ -2,7 +2,7 @@
 
 *10 August, year twelve, at dusk, and 11 August from first light to late morning. A hot still dawn with mist lying on the grass; Greenreach, at the mouth of the seam.*
 
-It came out of the trees just as Naruto got the rope off his waist.
+It came out of the trees just as Naruto got the rope round his waist.
 
 He heard the last footstep before he saw anything. It was so close that the ground jumped under his sandals, and a fern beside him shook all its fronds at once. Then the trees at the edge of the clearing leaned apart, slowly, creaking, and something stepped between them.
 
@@ -20,7 +20,7 @@ It held still. It waited where the forest ended, in the red light, and breathed 
 
 Naruto didn't move. Beside him he could hear Shun breathing too fast, and Jūgo not breathing at all.
 
-Then the great head turned away. The bull lowered it, and tore up a mouthful of grass with a sound like a sheet ripping, and chewed, and walked slowly back into the trees. The ground shook under its feet for a long time after the trees had closed behind it.
+Then the great head turned away. The bull lowered it, and tore up a mouthful of grass with a sound like a sheet ripping, and chewed, and walked slowly back into the trees. The ground shook under its feet until well after the trees had closed behind it.
 
 "Home," Sasuke said quietly. "Now."
 
@@ -47,6 +47,8 @@ She stopped with the kettle in her hand and turned round.
 "You never are," Sakura said. "Say it anyway."
 
 He said it. She waited until he'd said it a second time, slower, and then she lit the stove.
+
+"Then my letters wait two days," said Minato from the doorway, where he had been standing long enough to hear all of it. "Two. The moment you're all home for good, the birds go out."
 
 ---
 
@@ -88,7 +90,7 @@ The others came through one by one behind him and stopped. Nobody spoke. Jūgo p
 
 The huge head came round. The dark wet eyes, set deep in moss, found them and held. Then, with a groan of wood and a long hiss of breath, the bull got up.
 
-It took a long time to stand. Its front legs first, and the moss on its shoulders rocking, and the two little trees on its back swaying. Then its back legs. When it was up the five of them were standing in its shadow, and the sun hadn't risen high enough yet to get over it.
+It stood in stages. Its front legs first, and the moss on its shoulders rocking, and the two little trees on its back swaying. Then its back legs. When it was up the five of them were standing in its shadow, and the sun hadn't risen high enough yet to get over it.
 
 "Hey," Naruto said. He got to his feet. He held up both his hands, open. "Hey. Big guy. We're not here to..."
 

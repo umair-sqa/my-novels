@@ -38,7 +38,7 @@ He thought about Haruka with her cane, saying *count the steps*. He thought abou
 
 ---
 
-A little after noon on the fourteenth, he climbed to where Sasuke always went.
+A little after noon on the fourteenth, he went to the bench-house roof.
 
 It was the place Sasuke went. Everyone knew it. Kaito had never climbed up there, because nobody went up there except Naruto, and he had always understood that the roof was something the two of them had that the land did not.
 
@@ -68,7 +68,7 @@ Sasuke waited.
 
 Sasuke was quiet a while. Then he unfolded himself from the chimney and stood up.
 
-He was not much taller than Kaito now. Kaito had grown over the winter. But standing on the slope of the roof with the gray sky behind him and his eyes plain and black, Sasuke seemed to take up most of the space there was.
+He was not much taller than Kaito. But standing on the slope of the roof with the gray sky behind him and his eyes plain and black, Sasuke seemed to take up most of the space there was.
 
 "Sit down," he said.
 
@@ -114,7 +114,7 @@ Masu wanted Daichi, as it turned out, and she wanted Kaito there to see it.
 
 The forge yard behind the cold store was a square of packed cinders with the forge shed on one side and the long stone trough on the other. The trough was full of rainwater going green at the edges. Daichi stood beside it in his undershirt with his left arm held out straight in front of him, and his face was the color of the ash under the grate.
 
-He was older than Kaito, nearly a man. He had worn the test cuff Masu made him since January, and he had never once let anyone see what was under it. Kaito knew. Kaito was the only one he had shown, in the clinic annex the morning after the hands first came, when he had rolled up his sleeve beside Kaito's and not said a word.
+He was a little younger than Kaito, and a head shorter. He had worn the test cuff Masu made him since January, and he had never once let anyone see what was under it. Kaito knew. Kaito was the only one he had shown, in the clinic annex the morning after the hands first came, when he had rolled up his sleeve beside Kaito's and not said a word.
 
 "Watch," said Masu, to Kaito.
 

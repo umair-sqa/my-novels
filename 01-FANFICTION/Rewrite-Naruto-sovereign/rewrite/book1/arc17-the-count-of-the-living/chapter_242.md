@@ -20,7 +20,7 @@ She dropped the cup.
 
 "Sasuke," she said, and stood up off the bucket, and it came out as a croak. She tried again. "Sasuke!"
 
-He was crouched by the border stone with Okabe and Kirie and the open book, twenty paces from the trunk. He had one hand flat on the page and the other raised in front of him, half open, and his left eye was bleeding again.
+He was crouched by the border stone with Okabe and Kirie and the open book, twenty paces from the trunk. He had one hand flat on the page and the other raised in front of him, half open, and his left eye was screwed half shut.
 
 She could feel his chakra pulled tight and thin as wire, reaching out through the air toward one particular thread among the thousands.
 
@@ -158,7 +158,7 @@ Kaguya was looking at the woman in the barley.
 
 Then she was looking at Sasuke.
 
-Karin felt the sea of chakra in the tree turn. All of it, slowly, until it was facing one place. Facing one man, kneeling in the flattened barley beside an old clerk with a book, with blood running down from his left eye.
+Karin felt the sea of chakra in the tree turn. All of it, slowly, until it was facing one place. Facing one man, kneeling in the flattened barley beside an old clerk with a book, with one palm clapped over his left eye.
 
 "Kushina," Karin said.
 

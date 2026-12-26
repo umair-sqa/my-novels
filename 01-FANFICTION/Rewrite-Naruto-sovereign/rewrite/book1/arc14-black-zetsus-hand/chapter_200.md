@@ -10,7 +10,7 @@ Okabe arrived well before the first bell of the day with the register of the liv
 
 Natsu was already at his desk.
 
-A bent red bottle cap sat beside the boy's inkstone. He had been turning it in his fingers. When Okabe came in he set it down beside the stone, in exactly its place, and picked up his pen.
+A bent red bottle cap sat beside the inkstone. He had been turning it in his fingers. When Okabe came in he set it down beside the stone, in exactly its place, and picked up his pen.
 
 "The hawks?" Okabe said.
 
@@ -20,7 +20,7 @@ Okabe checked both seals before he broke them. Rice reported a well collar with 
 
 "Bring the house rolls. Both volumes."
 
-Natsu went to the cabinet. The two books Kirie had copied in the first winter of the land had gone soft at the corners from handling, and the spine of the older one had begun to part from its boards. Natsu carried them to the table in both arms, slowly, as if one of them might wake.
+Natsu went to the cabinet. The two books Kirie had copied in her first winter on the land had gone soft at the corners from handling, and the spine of the older one had begun to part from its boards. Natsu carried them to the table in both arms, slowly, as if one of them might wake.
 
 "Ten gone since December," Okabe said. "Counting this one."
 
@@ -163,7 +163,7 @@ Natsu dipped his pen and wrote the name on the slate under *key*, in his clear s
 
 Nobody spoke. Water kept dripping off the eaves into the mud.
 
-Okabe laid the copies one more time end to end. Families. Then the body. Then the key. Ten households gone through the black water in the Count's order. A sleeping man in the annex with *the body* cut into his neck. A woman on the long-house porch who heard every footstep in the yard, who had sat twenty years at the bottom of a shaft listening to the water sing.
+Okabe laid the copies one more time end to end. Families. Then the body. Then the key. Ten households gone through the black water in the Count's order. A sleeping man in the annex with *the body* cut into his neck. A woman on the long-house porch who heard every footstep in the yard, who had sat eleven years at the bottom of a shaft listening to the water sing.
 
 "He tried for the body first," Kirie said slowly. "At the new moon. He didn't get it."
 
@@ -183,7 +183,7 @@ Down the margin of this page, beside the line about the shaft, the grit had been
 
 "Natsu," Okabe said.
 
-The boy's hand went to the red bottle cap on his desk and closed round it.
+His hand went to the red bottle cap on his desk and closed round it.
 
 "Has this page been opened since Kirie copied it?"
 

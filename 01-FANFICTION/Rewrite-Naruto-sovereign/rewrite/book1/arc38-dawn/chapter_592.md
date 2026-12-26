@@ -22,9 +22,9 @@ It was the great round hall at the heart of Kōgetsu, with twenty-six arches set
 
 Since the sixteenth the rings in Sasuke's left eye had been healing, slowly, and he had opened nothing new. The old arches held. The arches to the nations. The outposts. The stations' arch, patched. The far worlds.
 
-The dead world's arch was the last in the ring. It had been dark since the fifteenth of May.
+The dead world's arch stood apart from them, past the last in the ring, on a plinth of its own. It had been dark since the fifteenth of May.
 
-People stood round the walls between the arches, three deep, quiet. Kage and clan heads and battalion chiefs and station crews. A line of Stone diggers with Kurotsuchi's mark on their sleeves. Mei's people from Mist. A row of Purples in their gray.
+People stood round the walls between the arches, three deep, quiet. Kage and clan heads and battalion chiefs and station crews. A line of Stone diggers with Kurotsuchi's mark on their sleeves. Mei's people from Mist. A row of Purples in their gray. Hatsue, from Station Seven, with a cedar as long as her hand in a clay pot. She had grown it herself.
 
 Hotaru saw Kirie by the far wall holding her book, Toma at her shoulder, and Natsu near the door with his new register, and Ino, and Lee with his son on his shoulders, a boy of nine with a pencil behind his ear.
 
@@ -50,7 +50,7 @@ And there was the dead world.
 
 Hotaru had been there twice. In the first year of the archive, and once in the spring before the war. She knew it. A gray flat land under a gray sky, with no wind and no sound, and dust, and far off the long low rows of the husk fields running away to the horizon in lines, cradle after cradle after cradle.
 
-Close to the arch, the archive. A squat stone building with no windows. And beside it, the strip of tilled ground where Naruto had planted barley in January, with Greenreach soil hauled through in sacks, and nothing had come up.
+Close to the arch, the archive. A squat stone building with no windows. And beside it, the strip of tilled ground where Naruto had planted barley in the autumn before the war, with Greenreach soil hauled through in sacks, and nothing had come up.
 
 On the near side of the ring, a long arm and a hand from the table, the forty stood waiting.
 
@@ -72,9 +72,9 @@ And beside it, sitting cross-legged on the dust with its hands together and ever
 
 Hotaru felt the Lantern see her.
 
-It was never quite seeing. It had told her so, in May. *I have seen too much. I keep my eyes shut now.
+It was never quite seeing. It had told her so, in May. *I have seen too much. I keep my eyes shut now.*
 
-But I know where you are.* She felt it as she felt the fronts, when she looked across them, a pressure behind her own eyes, a warmth. It was there. It knew she was standing by the arch.
+*But I know where you are.* She felt it as she felt the fronts, when she looked across them, a pressure behind her own eyes, a warmth. It was there. It knew she was standing by the arch.
 
 She did not step forward. She lifted her chin a little, so that it would know she knew.
 
@@ -154,6 +154,8 @@ Kurotsuchi came over to the arch as the hall emptied. She stood beside Hotaru, f
 
 "Grandfather used to say you can grow anything on anything if you're stubborn enough and don't mind waiting. He never waited for anything in his life." Her mouth tugged sideways. "He'd have liked this lot. Forty of them, stubborn, with nothing but time."
 
+She was quiet a moment. "The Council's sent me four letters about the east of Ironfall. Best ore anybody ever found. I've sent back four noes. The Hive kept its side." She shrugged. "We're pouring next year's anchors out of slag. They're ugly. They hold."
+
 She put the pencil back and went off after her diggers.
 
 On the far side of the light the forty turned and began to walk away across the dust, toward the archive, in their two rows.
@@ -170,7 +172,7 @@ And then it looked away from her, down and to the side, at the ground beside the
 
 Hotaru looked.
 
-The strip of tilled ground. Naruto's barley rows from January, in the Greenreach soil, where nothing had grown. She leaned closer to the light, and narrowed her eyes, and reached with her sight, as she reached across fronts.
+The strip of tilled ground. Naruto's barley rows, in the Greenreach soil, where nothing had grown. She leaned closer to the light, and narrowed her eyes, and reached with her sight, as she reached across fronts.
 
 In the third row, near the end, there was a speck of green.
 

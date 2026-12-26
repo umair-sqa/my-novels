@@ -64,9 +64,11 @@ Hibiki waited at the bench-house door until they had finished with him. Then he 
 
 The bull had lain where it fell for eighteen days.
 
-Nobody had been able to move it. It was the size of a hay wagon.
+Nobody had been able to move it. In the first week it had lain there as big as a barn. Then it began to go down. Every morning there was a little less of it, and the grass under it was a little greener, and nobody liked to say so aloud. By now it was the size of a hay wagon.
 
-In the first days the moon stones stood empty. Then there had been the run, and Toki at the bench writing, and the children going off to Konoha in the wagons, and the news from the meadow coming in through the ring and then by runner, thirty-eight, forty-one.
+In the first days the moon stones stood empty. Naruto and Sasuke had sat up by it the first night, with Jūgo. Toward morning Jūgo had laid his palm on the great neck and said *it isn't gone, it's gone down*, and nobody had asked him what he meant. Then a runner came from Saltglass, and they were gone too.
+
+Then there had been the run, and Toki at the bench writing, and the children going off to Konoha in the wagons, and the news from the meadow coming in through the ring and then by runner, thirty-eight, forty-one.
 
 And in all of it the bull had lain on its side at the line where the plain began, and the calf had lain with it.
 
@@ -88,7 +90,7 @@ Bō was old now and lame in one hind leg, but he was the only animal at Greenrea
 
 It stood up between them and its father.
 
-It was trembling all over. It put its head down and showed them its short horns, and blew through its nose, and pawed the grass with one front hoof, and it was half the height of the old ox and less than a quarter of his weight.
+It was trembling all over. It put its head down and showed them its short horns, and blew through its nose, and pawed the grass with one front hoof. Every rib showed. A month ago it had been as big as the old ox, and now Bō would have made two of it.
 
 Bō stopped. He swung his great head round and studied the calf for a long time with his wet patient eyes.
 
@@ -128,11 +130,13 @@ Then she turned back through the book. Back through the eighteen days, past the 
 
 *Big beast from the forest, a bull, crossed at the ford at dawn. Ate grass at the line. Went back. Did not trouble anyone.*
 
-It had been there before any of them. It had walked through every morning of their first year and stood at the line facing the plain, and gone back into the trees. Nobody had ever known why. Kenzō had a theory that it was guarding something. Ryō thought it liked the grass. Hibiki had never had a theory. She had only written it down.
+It had been there before any of them. It had walked through every morning of their first year and stood at the line facing the plain, and gone back into the trees. For months they had only guessed why. Then came the night the green tide rolled in off the plain, and she had seen it plant its feet and hold.
+
+In the morning it had eaten grass. She had written that down too.
 
 She turned back to the end and wrote one more line.
 
-*Calf still at the grave.*
+*Calf still at the grave.* Then, because it was true and she was the clerk: *One green shoot on the mound. Same day. Nobody planted it.*
 
 ---
 

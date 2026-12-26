@@ -1,6 +1,6 @@
 # Chapter 3: Fire and Lightning
 
-<small>Version 0.2 · Author-approved</small>
+<small>Version 0.2 · Previously author-approved; approval revoked 2026-12-25 · Unapproved</small>
 
 The night air struck Ren's face as he emerged from the maintenance shaft.
 

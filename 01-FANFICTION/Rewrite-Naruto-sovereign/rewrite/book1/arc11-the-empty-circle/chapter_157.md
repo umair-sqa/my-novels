@@ -12,7 +12,7 @@ Ink. Dust. Polish. The room still held the ghost of those soft yeses and lean no
 
 He stayed loose in the seat and kept his facts harder than the ice outside.
 
-"Five houses taken," he said when Minato nodded. "Two hundred and six branded freed and waiting on the land's cutter. Five shafts standing bare. Every host Kage sealed theirs on sight. Land readers confirmed brand script in every palm counted."
+"Five houses taken," he said when Minato nodded. "Two hundred and six branded freed and waiting on the land's cutter. Three shafts standing bare, one under a landslide, one full of burnt lime. Land readers confirmed brand script in every palm counted."
 
 A tower clerk wrote as he spoke. Homura already had a twin sheet open, pen poised for the part he would hate.
 
@@ -22,11 +22,11 @@ Shikamaru turned Wind first because Wind had answered first months ago and still
 
 Gaara's packet smelled faintly of salt even in leaf country.
 
-Caravanserai taken without blood. Drivers branded small on the wrist. Courtyard well cut into black rock. Empty. Fresh tar prints going down. None coming up. Hinata's reader notes listed forty-one palms on Wind ground, threads humming north until the cutter could ride, children counted twice because Sand refused to lose a name in dust.
+Caravanserai taken without blood. Drivers branded small on the wrist. Courtyard well cut into black rock. Empty. Fresh tar prints going down. None coming up. Hinata's reader notes listed forty-one palms on Wind ground, the yard and the salt road together, threads humming north until the cutter could ride, children counted twice because Sand refused to lose a name in dust.
 
 Shikamaru tapped the empty-well line once. "Same pattern we bought in September. House falls. Well vacant. Something left through the floor before the sand closed the yard."
 
-Homura's mouth flattened. "Or Sand arrived late on purpose."
+Homura sniffed. "Or Sand arrived late on purpose."
 
 "Sand arrived early enough to catch guards and miss the floor guest," Shikamaru said. "Those are different sentences. Keep the columns honest."
 
@@ -36,15 +36,17 @@ Mei's hand was warmer on the page than Gaara's, which somehow made the tide mark
 
 Sea caves. Branded children on a boat ready to sail. Kanoe in chains pointing at tunnels she had once owned. Lava glass on wet stone. A loose ledger page in the Matron's hand naming a land child never found. Well under the cave shelf: empty, tar smear, sealed by Mist iron and a land reader's chalk.
 
-Shun's notes sat in the margin, clerk-clean. Thirty-eight branded on Water ground. Two dead guards Mist claimed as theirs. No shared command line anywhere in the packet. The treaty had held because nobody shared a chain of command.
+Shun's notes sat in the margin, clerk-clean. Thirty-eight branded on Water ground, caves and quays together. Two dead guards Mist claimed as theirs. No shared command line anywhere in the packet. The treaty had held because nobody shared a chain of command.
 
-Lightning came next, Darui's lazy ink hiding a hard sweep. Mine trail house. Quiet until it was not. Karin had ridden that column and written brand pathways with her usual lack of patience for poetry. Forty-four branded. Well empty. Tar again. A joke in the margin about coffee that Shikamaru left alone because morale was not his department and still kept people moving.
+Lightning came next, Darui's lazy ink hiding a hard sweep. Mine trail house. The house had set its own sleepers to dig out the roof over their heads. Karin had written the brand pathways with her usual lack of patience for poetry. Forty-four branded. Nobody living in the shaft. Tar again.
 
-Earth's packet arrived loud even on paper. Kurotsuchi's tallies shouted. Quarry house broken. Guards folded. Thirty-nine branded pulled from pens cut into rock. Under the quarry's new circle Kurotsuchi had copied fresh scratches in the stone: *Mother counts.*
+There was a joke in the margin about coffee. Under the joke, in the same lazy ink, one line that wasn't funny: *The hole counts. One, two, three, and round again.*
+
+Earth's packet arrived loud even on paper. Kurotsuchi's tallies shouted. Thirty-nine branded kept, three lost, and a shaft that had to be stopped with forty sacks of lime. Off the underside of the lid Kurotsuchi had copied a tally of the whole town, and two words under it: *Mother counts.*
 
 Homura leaned forward at the two words. "A second house mother."
 
-"Or the first one's open tally," Shikamaru said. He tucked Kurotsuchi's rubbing into the active folder to carry into next year's inquiry. Sai's bird sketches of the Fire house sat clipped behind Earth by accident of courier timing, Root cedar and a stamped order already known on the strip.
+"Or the same thing Darui heard," Shikamaru said. "Two countries, one mountain range between them, and something at the bottom of both that's doing sums." He tucked Kurotsuchi's rubbing into the active folder to carry into next year's inquiry. Sai's bird sketches of the Fire house sat clipped behind Earth by accident of courier timing, Root cedar and a stamped order already known on the strip.
 
 Shikamaru set Fire last because Fire still made Homura sit forward.
 
@@ -70,7 +72,7 @@ He wrote the number large on a clean slate and propped it where the curve of adv
 
 Koharu's finger tapped once. "And the wells."
 
-"Sealed. Watched. Cleared of bodies and marked by the same exit," Shikamaru said. "Five countries, five holes, one habit of leaving through the floor."
+"Sealed. Watched. Cleared of bodies and marked by the same exit," Shikamaru said. "Five countries, five holes, one habit of leaving through the floor. And two of the five aren't as empty as we'd like."
 
 An advisor from the grain desks cleared his throat. "If the absence is Zetsu, say so."
 
@@ -134,13 +136,13 @@ Minato looked at the mark a long breath. "Distribute the tracing to the land as 
 
 He gathered the rolls carefully so the gaps stayed obvious. Two hundred and six people still carried threads. Five shafts still held tar smell under seals. One buyer's mark sat at the head of five stolen pages and owned no country name.
 
-Troublesome. Clean in the wrong direction.
+It was clean in the wrong direction.
 
 Before the sitting he had copied the mark onto scrap and held it beside every crest in the tower registry: Leaf spiral, Sand gourd, Mist arc, Cloud bolt, Stone mountain. No match. He had sent the same scrap to warehouse clerks who lived on buyer seals and got shrugs back, polite and useless.
 
 The strip packet would carry the tracing to Kirie by dusk. Kirie's one good hand still knew clerk habits better than most living registries. If the hook had a cousin in the Matron's papers, she would find it. If it had none, the gap stayed a gap with a face.
 
-Shikamaru preferred gaps with faces to gaps with speeches. Homura preferred speeches. Today Homura had stacked objections and left them unfiled, which counted as weather changing.
+Shikamaru preferred gaps with faces to gaps with speeches. Homura preferred speeches. Today Homura had brought a stack of objections and never opened it. That was new.
 
 Homura stacked his objections without filing a new one. That alone told Shikamaru the room had moved. Gift-men stared at the hook inside the broken circle hard enough to tax it. Koharu's finger stayed still.
 

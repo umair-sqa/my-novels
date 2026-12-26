@@ -4,9 +4,9 @@
 
 Sasuke came for him in the dark before the moon's long morning, and Hashirama was already awake.
 
-He had been awake for most of the night. He did not need to sleep in this body. He had kept watch by the old man's chair through the long dark and listened to the old man breathe, slow and rough and catching, and watched the blue world turn in the window.
+He had been awake for most of the night. He did not need to sleep in this body. He had kept watch by the old man's chair through the long dark and listened to the old man breathe, slow and rough and catching, and watched the stars stand still in the window.
 
-Around midnight Kanta's voice had come out of the plate on the wall, thin and far, and said the word *desert*, and the word *tree*, and then the word *god*.
+Two nights ago Kanta's voice had come out of the plate on the wall, thin and far, and said the word *desert*, and the word *tree*, and then the word *god*.
 
 Madara had opened his eyes at that.
 
@@ -15,6 +15,8 @@ Madara had opened his eyes at that.
 "I'll come back."
 
 "I know you will." Madara closed his eyes again. "You always did. It was very tiresome."
+
+But the road was Sasuke's, and Sasuke had been carrying the wounded off Station One, and it had taken him until now to have an eye left to come with.
 
 So when the black seam opened beside the lamp and Sasuke stepped out of it with his left eye bandaged and his right eye red, Hashirama was standing by the door in his armor with his hands in his sleeves.
 
@@ -46,7 +48,7 @@ Its canopy spread out flat and pale. Its branches were heavy with swollen buds, 
 
 A wall of wind stood across the sky between the seeds and the city. He could see it, faintly, a long shimmer in the air. At its center a young woman with blond hair stood on a platform with a great fan in her hands and her arms shaking.
 
-"Temari," said a quiet voice beside him. "My sister."
+"Temari," said a quiet voice beside him. "My sister. She's held that since yesterday. She sleeps when the wind drops. It doesn't drop for long."
 
 Hashirama turned.
 
@@ -56,7 +58,7 @@ Hashirama studied the gourd, and the red hair, and the mark on the young man's f
 
 "You carried the One-Tail," he said. "Didn't you. I can still feel where it was. Like a hollow in a tree where an owl used to live."
 
-Gaara's face did not change. "For sixteen years. They took it out of me in the war. It nearly killed me."
+Gaara's face did not change. "For fifteen years. The Akatsuki took it out of me, before the war. It killed me, for a while."
 
 "I caught it," Hashirama said quietly. "The One-Tail. With my own wood, when I was young. And then I gave it to Sand. At the first Kage meeting. As a gift, to keep the balance." He was silent a moment. "I thought it was a good idea. I thought I was making peace."
 
@@ -116,7 +118,7 @@ Under the desert, the white roots drank and drank, and his brown roots grew and 
 
 Gaara made a small sound beside him.
 
-"They've stopped," the boy said. "The roots under Suna. They've stopped moving."
+"They've stopped," the boy said. "The roots. The ones going north to Suna. They've stopped moving."
 
 "Yes," said Hashirama, through his teeth. "They're busy."
 
@@ -170,7 +172,7 @@ Rasa had come across to their platform on a thin bridge of his own gold while th
 
 "Lord First," he said.
 
-"Lord Fourth." Hashirama returned the bow, deeper. Then he straightened and studied the dead man's face, at the hard mouth and the cracked gray skin and the eyes that kept going to the young Kazekage. "That's your son."
+"Lord Fourth." Hashirama returned the bow, deeper. Then he straightened and studied the dead man's face, the hard mouth and the cracked gray skin and the eyes that kept going to the young Kazekage. "That's your son."
 
 "Yes."
 
@@ -180,6 +182,6 @@ Rasa's jaw moved. For a moment he seemed about to say something sharp. Then his 
 
 "Yes," he said. "He is."
 
-"You have to hold the roots."
+"You have to hold the roots," said Gaara.
 
-"I'll hold them from wherever I'm standing. Wood knows wood." He opened his eyes and turned them on the young Kazekage, and his grin came back, wide and fierce. "Get me close to her, Gaara. Wood knows wood. I'll find her heart."
+"I'll hold them from wherever I'm standing." Hashirama turned to the young Kazekage, and his grin came back, wide and fierce. "Get me close to her, Gaara. Wood knows wood. I'll find her heart."

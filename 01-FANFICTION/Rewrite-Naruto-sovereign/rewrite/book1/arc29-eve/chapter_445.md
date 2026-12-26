@@ -18,7 +18,7 @@ The quarry bay. Stone's eastern quarry, the cold smell of cut rock, a launcher c
 
 The river bay. Iron. The Salt Steps. The ice lake, where the far end was so cold it bit his palm through the stone. Rain's wet meadow, with real rain falling on the other side and a shepherd's dog barking somewhere beyond the ring stone. The moon's bay, which opened onto the base under the dust and the long dark beyond the ice windows. He checked that one twice.
 
-Each road was a thread running out from his left eye. He had made them over eighteen years, one at a time, by walking to the far end and coming back. Greenreach pulled lightly. The quarry road carried the dull weight of stone. The river road always seemed to slide away under his attention. He could tell each one apart without looking at its plate.
+Each road was a thread running out from his left eye. He had made them over six years, one at a time, by walking to the far end and coming back. Greenreach pulled lightly. The quarry road carried the dull weight of stone. The river road always seemed to slide away under his attention. He could tell each one apart without looking at its plate.
 
 "Fourteen," said his daughter. "Fifteen."
 
@@ -36,7 +36,7 @@ The ninth arch stood dark at his left. He did not look at it.
 
 "Breakfast," he said.
 
-She wiped the pencil on her sleeve and tucked it back behind her ear. "Mom said to bring you home by six or she'd come get you herself."
+She wiped the pencil on her sleeve and tucked it back behind her ear. "Mother said to bring you home by six or she'd come and get you herself."
 
 "It's ten past."
 
@@ -164,7 +164,7 @@ Sakura stopped beside the lamp with her coat buttoned to the chin and her hands 
 
 "I know." Sakura came down the row of arches, past the glowing plates, and stood beside him. She looked up at the dark ninth arch and its black chain. "She knows too. She's sharp. She was waiting for you to admit it."
 
-"Say what?"
+"Admit what?"
 
 "That you check it every night."
 
@@ -184,21 +184,21 @@ He heard her steps go out into the cold, and the hall was empty again.
 
 He walked to the ninth.
 
-The black chain still hung across the mouth of the arch. His three seals still crossed the dark plate, each one written in his own hand that August day when the Council had voted against sealing it and he had sealed it anyway.
+The black chain still hung across the mouth of the arch. His three seals still crossed the dark plate, each one written in his own hand that August day when he had told the Council to keep its vote in the dish.
 
 He stood in front of the plate for a long time.
 
 He knelt and pressed his palm to the cold stone.
 
-His left eye opened the thread. It was the oldest of his roads to Cedarfall and the most broken, frayed through and knotted back together. He followed it out, slowly, through the seals, past the chain, to the end where the far ring stone stood on a hill above a valley of cedars.
+His left eye opened the thread. It was the most broken of all his roads, frayed through and knotted back together. He followed it out, slowly, through the seals, past the chain, to the end where the far ring stone stood on a hill above a valley of cedars.
 
 He felt the far side.
 
-Cold. The cedars. Something moving through them in a slow tide, white and patient. And under the moving white, very faint, scattered over the valley like coals under ash, a hundred and sixteen small warm points of chakra that were still alive.
+Cold. The cedars. Something moving through them in a slow tide, white and patient. And under the moving white, very faint, scattered over the valley like coals under ash, two hundred and twenty-four small warm points of chakra that were still alive.
 
 Sasuke kept his hand on the stone until his arm ached.
 
-Kurotsuchi's register said one hundred and sixteen. Natsume of the carters drove too fast. Somewhere among those coals was a woman who had put her own name on a settlers' list before her grandfather could tell her no.
+Kurotsuchi's register said two hundred and twenty-four. He counted them every night, and so far it was right. Natsume of the carters drove too fast. Somewhere among those coals was a woman who had put her own name on a settlers' list before her grandfather could tell her no.
 
 He could open it. One push. The seals would come away under his palm, and the road would run clean, and he could be on that hill in a breath with his sword out.
 

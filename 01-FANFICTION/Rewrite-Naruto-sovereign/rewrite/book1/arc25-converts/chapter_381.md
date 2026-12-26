@@ -1,6 +1,6 @@
 # Chapter 381: The White Tree
 
-*Early on 16 March, year sixteen. South of Kōgetsu through the barley, then the crater of the white tree beside the border stone, from the small hours until sunrise.*
+*Early on 16 March, year sixteen. South of Kōgetsu through the barley, then the crater of the white tree beside the border stone, from the small hours until sunrise, and Kirie's kitchen a little after.*
 
 ---
 
@@ -28,7 +28,7 @@ Naruto was breathing. That was the first thing. She got her hands under his shou
 
 Kakashi gave her one short nod across him. His hand stayed on Naruto's back. "Kurama's spent," he said. "He'll come round. He won't be fighting for an hour."
 
-Sasuke stood ten feet off on the lip, sword drawn and the blade dirty to the hilt. Toki was beside him. Neither of them turned. Below them, from the crater floor, came a low sound, many voices together, a hum with no words in it.
+Sasuke stood ten feet off on the lip with his sword drawn and nothing on the blade. The man had run into the middle of a crowd, and there was no way to him that didn't go over somebody's back. Toki was beside him. Neither of them turned. Below them, from the crater floor, came a low sound, many voices together, a hum with no words in it.
 
 Hinata let go of Naruto, made the sign, and opened her eyes.
 
@@ -42,7 +42,7 @@ Except one.
 
 In the hollow at the base of the trunk, where the fisherman's line had gone in through the bark in January, sat a knot of light as big as a melon. It beat slowly. Each beat pulled.
 
-Around the roots knelt the converts. She counted without meaning to. Ninety-eight. Their palms were flat on the bark, and from every palm a thread of chakra ran into the wood and down into the knot. She could see each of their networks, the bright pathways of their bodies, and she could see them going dim. The feet first. Then the legs.
+Around the roots knelt the converts. She counted without meaning to. Eighty-six. Their palms were flat on the bark, and from every palm a thread of chakra ran into the wood and down into the knot. She could see each of their networks, the bright pathways of their bodies, and she could see them going dim. The feet first. Then the legs.
 
 "They're emptying," Hinata said. "All of them. From the feet up."
 
@@ -78,9 +78,9 @@ Minato stared at her fingers.
 
 Kakashi made a small sound under the mask. Minato pulled a handful of kunai from his belt, and there were marks on all of them, she could see the seals bright as wire in her sight. He weighed them in his palm.
 
-"Ninety-eight," he said.
+"Eighty-six," he said.
 
-"Ninety-eight."
+"Eighty-six."
 
 He threw the whole handful underhand, wide and high, out over the crater. The kunai came down in a scatter among the kneeling converts and stuck upright in the red dirt between them. Then he put his hand on her shoulder.
 
@@ -120,7 +120,7 @@ His shoulders were against the bark now, his ruined eye shut, the left one open 
 
 He closed the hand.
 
-Every convert still kneeling pulled at once. Hinata felt Minato's grip go loose on her shoulder. She felt her own knees give. Fifty-odd palms were on the roots and all fifty were drinking through the tree, from her, from Minato, from the air between them. Her sight swam. Her chakra went out of her feet like water through sand.
+Every convert still kneeling pulled at once. Hinata felt Minato's grip go loose on her shoulder. She felt her own knees give. Forty-odd people had their palms on the roots and all of them were drinking through the tree, from her, from Minato, from the air between them. Her sight swam. Her chakra went out of her feet like water through sand.
 
 Then the pull stopped.
 
@@ -134,7 +134,7 @@ Hinata had seen her coming in pieces between jumps, a small old woman in a brown
 
 The fisherman looked down at her. The smile stayed.
 
-"You've had them a month," said Hatsu. "Most of them were mine before that. I fed them in winter and I taught some of them their letters." She put her left hand flat on the edge of the hollow, beside the knot. "Let them go. You can have me."
+"You've had them two months," said Hatsu. "Most of them were mine before that. I fed them in winter and I taught some of them their letters." She put her left hand flat on the edge of the hollow, beside the knot. "Let them go. You can have me."
 
 "You're one cup, Hatsu."
 
@@ -188,7 +188,7 @@ The light in the hollow had stopped beating. The pale round shape in it hung for
 
 Hatsu was sitting at the base of the trunk with her back against the bark and her left hand still inside the hollow. Her network was dark from end to end. Her eyes were open. Her chin had tipped toward the east, where the first sun stood on top of the border stone.
 
-Ninety-eight people sat in the roots around her in the first light, rubbing their wrists.
+Eighty-six people sat in the roots around her in the first light, rubbing their wrists.
 
 Hinata let the Byakugan go. Without it, the crater was red stone and dead grass and a broad white ruin of a tree, with a strip of bark hanging loose in the wind.
 
@@ -197,3 +197,39 @@ Somewhere north of here, Kirie was asleep in a house on the east bank, with Toma
 For a long while nobody stood. The light crept down the crater walls. The bark stirred and settled.
 
 The white tree stayed dead.
+
+---
+
+Hinata went herself. She washed her hands in the river first.
+
+Toma opened the door in his shirt, with a plane shaving in his hair. Kirie was at the table behind him with one boot on. She looked at Hinata's knees, which were red with crater dirt, and then she put the other boot down.
+
+"Is it done?" said Kirie.
+
+"It's done. They let go. All of them." Hinata made herself stand straight. "Hatsu put her hand in the tree so they could. She was dead before the sun was up."
+
+Kirie nodded. She went on nodding a little too long.
+
+"She was saying something at the end," said Hinata. "Nobody else saw. I read it off her lips. It was a name."
+
+The kettle ticked. Kirie's burned hand had closed on the table's edge.
+
+"She kept it thirty years," she said at last. "She could have come up any morning and told me. I carried lamps past her door until I was grown. She kept it in a drawer, and the day she needed bait, she got it out." Her voice was level. It cost her something. "And then she died saying it."
+
+"Yes," said Hinata.
+
+"I don't know what to do with that."
+
+"I don't think there's anything you have to do."
+
+Nobody spoke. Then Toma, by the stove, tried it, in the flat careful voice he used for timber.
+
+"Kotone."
+
+Kirie shut her eyes. Hinata watched her listen to it. It went up and then down, and that was all of it, and she held very still until it was gone.
+
+"No," said Kirie. She opened them again, and they were wet, and quite clear. "It's a good name. I'm glad somebody had it. But she was six, and I'm who came down the stairs." She bent and pulled on the other boot. "Which house do I write her under?"
+
+"Fourteen," said Hinata.
+
+Kirie got her coat. She let Toma do up the top button, because that one was hard with one hand, and then she went down to the boat to go to work.

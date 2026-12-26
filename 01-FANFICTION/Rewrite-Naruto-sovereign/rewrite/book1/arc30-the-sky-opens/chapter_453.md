@@ -102,7 +102,7 @@ The blade hit his arm with a sound like a bell.
 
 The Shell's blade stopped. Kaito's arm did not move. Under the skin, the ivory plate showed a long white mark, and nothing else.
 
-Then Daisuke's farm girl and the fisherman's son came in on either side of the Shell with bone spurs out of their elbows and drove them into the joints, and the Shell went down.
+Then Yuzu and the fisherman's son came in on either side of the Shell with bone spurs out of their elbows and drove them into the joints, and the Shell went down.
 
 Akane let out a breath.
 

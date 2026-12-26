@@ -118,9 +118,9 @@ When he woke, he was lying on a pallet in the medic house, the left eye bandaged
 
 His daughter looked up. Her dark eyes went to the cloth over his eye. She put the book down.
 
-"Mama says you can't do it every day," she said.
+"Mother says you can't do it every day," she said.
 
-"Mama's right."
+"Your mother's right."
 
 "She says you'll try anyway." His daughter tilted her head, considering him. "She says you're very stubborn."
 
