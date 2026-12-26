@@ -10,7 +10,7 @@
 
 All chapters remain unapproved. Arc I v0.3 replaces v0.2 at commit 137afec. See the [writer report](ARC-01-WRITER-REPORT-v0.3.md). Chapters 9–29 are unchanged. Earlier approvals were revoked and no prior drafts are creative authorities.
 
-The Arc I time column now records the author-approved planning target, not corrected manuscript dates; the original v0.3 chapter bytes and source/revision descriptions remain unchanged. See the [approved Arc I plan](../07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/README.md). The chapter-level approval column is unchanged.
+The Arc I and II time column records author-approved planning targets, not corrected manuscript dates; all original chapter bytes and source/revision descriptions remain unchanged. See the [approved Arc I plan](../07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/README.md) and [approved Arc II plan](../07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/README.md). In particular Ch9's earlier provisional compact, Ch10's panel and Ch11's older transition must be reconciled during future authorized manuscript revision; their present draft descriptions are historical, not authoritative. The chapter-level approval column is unchanged.
 
 ## Active 29-chapter sequence
 
@@ -26,7 +26,7 @@ The Arc I time column now records the author-approved planning target, not corre
 | 8 | The Ashes Beneath the Archive | Day 12 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0008-the-ashes-beneath-the-archive.md` | v0.3. A supervised inspection yields a police stamp trail, a disputed address and a scrap of a historical index. | Unapproved |
 | 9 | A Compact of Uneasy Hands | Weeks 3–4 | `ARC-02-NAMES-DECISIONS-AND-RESTITUTION/CHAPTER-0009-a-compact-of-uneasy-hands.md` | New prose: implementation schedule attached to the provisional compact; not completed restitution | Unapproved |
 | 10 | A Name Beneath the Seal | Weeks 5–6 | `ARC-02-NAMES-DECISIONS-AND-RESTITUTION/CHAPTER-0010-a-name-beneath-the-seal.md` | Prior v0.4 Chapter 7 remapped; sixth-week anchor added | Unapproved |
-| 11 | A Place at the Table | Days after release | `ARC-02-NAMES-DECISIONS-AND-RESTITUTION/CHAPTER-0011-a-place-at-the-table.md` | Prior v0.4 Chapter 8 remapped; post-release transition tightened to avoid duplicate meal | Unapproved |
+| 11 | A Place at the Table | Same evening as Ch10 | `ARC-02-NAMES-DECISIONS-AND-RESTITUTION/CHAPTER-0011-a-place-at-the-table.md` | Prior v0.4 Chapter 8 remapped; post-release transition tightened to avoid duplicate meal | Unapproved |
 | 12 | A House Being Rebuilt | Month 2 | `ARC-02-NAMES-DECISIONS-AND-RESTITUTION/CHAPTER-0012-a-house-being-rebuilt.md` | New prose: first key, partial handover, repair work, incomplete archive | Unapproved |
 | 13 | The Cost of an Empty Sleeve | Months 2–3 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0013-the-cost-of-an-empty-sleeve.md` | Prior v0.4 Chapter 9 remapped; time anchor and pause style corrected | Unapproved |
 | 14 | The Serpent's Terms | Around Month 3 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0014-the-serpents-terms.md` | Prior v0.4 Chapter 10 remapped; timing anchor added | Unapproved |

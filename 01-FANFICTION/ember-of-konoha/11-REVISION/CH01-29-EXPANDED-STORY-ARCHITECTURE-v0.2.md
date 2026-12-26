@@ -1,7 +1,7 @@
 # Ember of Konoha — Expanded Opening Architecture
 
 **Version:** 0.2  
-**Status:** Active structural architecture; Arc I plan author-approved (H01, H02, M01); Arc I v0.3 and all other manuscripts remain unapproved  
+**Status:** Active structural architecture; Arcs I–II plans author-approved (H01–H05, M01–M04); Arc I v0.3 and all other manuscripts remain unapproved  
 **Working branch:** `rebuild/ember-arc-01`  
 **Supersedes:** `CH01-20-RESTRUCTURING-PLAN-v0.2.md`, `CH02-20-DYNAMIC-STORY-ARCHITECTURE-v0.1.md`, and the earlier 20-chapter sequence for planning purposes  
 **Target:** 29 chapters for the arrival, restitution, recovery, and Hikari-awakening opening movement
@@ -77,14 +77,16 @@ The current five movement boundaries are used as production arcs for manuscript 
 **Arc I exit:** Ren's failed unilateral rescue redirects him toward political influence, using discretion, information and negotiation because Sasuke is stronger in direct combat. Naruto supports him; Kakashi's settlement concerns Ren's attack only. Ren stays provisionally and brings the restitution demands to the next arc; the compact, clan titles, Sasuke's pardon and property handovers remain separate later decisions.
 
 ### Arc II — Names, Decisions, and Restitution (Chapters 9–12)
-**Approximate span:** Weeks 3–8 and the first district handovers
+**Approved span:** Weeks 3–4 through Month 2 after Ren's arrival; see the [approved Arc II plan](../07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/README.md) and [Arc II decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#arc-ii-plan-decisions). These are targets for future authorized revision, not changes already made in Chapters 9–12.
 
 | Ch. | Working title | Time | Main story movement and reader experience |
 |---:|---|---|---|
-| 9 | A Compact of Uneasy Hands | Weeks 3–4 | Negotiate the full F04 restitution obligations as the price of lasting cooperation. Define audit scope, evidence, deadlines, oversight, access and disputes. Recognize Sasuke as Clan Chief and Ren as Clan Elder with internal authority. Separate pardon and material handovers (F84). |
-| 10 | A Name Beneath the Seal | Weeks 5–6, subject to legal continuity | Sasuke's formal pardon and release are decided through the separate process already established. Pardon does not erase accountability or complete restitution. |
-| 11 | A Place at the Table | Days after release | A meal or ordinary gathering gives Sasuke a first imperfect re-entry into social life. People bring their own histories, disagreements, humour, and duties. |
-| 12 | A House Being Rebuilt | Month 2 | The district becomes a working place rather than a symbol. The first limited handovers occur, while unresolved property and record issues remain visible. Sasuke's missing arm has practical effects during work. |
+| 9 | A Compact of Uneasy Hands | Weeks 3–4 | Ren leads the first actual full F04 restitution negotiation and signing; Sasuke has final clan decision authority and approves binding commitments. Recognize Sasuke as Clan Chief and Ren as Clan Elder in the compact. Kakashi authorizes Sasuke's temporary attendance without visible restraints under discreet supervision; formal pardon is still pending. Initiate the formal audit, preserve the 10-day catalogue and 21-day full review schedule, define scope, evidence, deadlines, access and reconstruction responsibilities. Return uncontested assets early; disputed claims require joint agreement by Kakashi and Sasuke. Ren officially pursues recovery and privately retains documented evidence as potential political leverage. Permanent cooperation is conditional on the commitment, not completed restoration. |
+| 10 | A Name Beneath the Seal | Weeks 5–6 | Kakashi formally pardons and releases Sasuke, preserving the Naruto Chapter 699 outcome and Sasuke's contribution to ending the war; Naruto advocates for him. No invented allied review panel or mandatory Five Kage vote. Unlike canon's departure, Sasuke chooses to remain in Konoha to rebuild the clan. Pardon is distinct from the compact, and does not erase accountability. Ren's surveillance continues separately. |
+| 11 | A Place at the Table | Same evening as Chapter 10 | One social gathering, not a repeated departure or invitation. Naruto, Sakura, Sasuke and Ren share a meal and develop their relationships outside political and military conflict. Distinct histories, disagreements, humour and duties remain visible. |
+| 12 | A House Being Rebuilt | Month 2 | Begin early return of uncontested territory and assets as safety and actual access permit. Show the first tangible handover, reconstruction, and the result or documented delay of the first audit reviews; return undisputed assets promptly while complicated claims remain open for months/years. Sasuke's missing arm has practical effects during clan work. Ren oversees implementation under Sasuke's final clan authority. |
+
+**Arc II exit:** The first political victory is an enforceable restitution commitment, followed by Sasuke's separate freedom and concrete restoration progress. Ren has an active long-term administrative and political role; the clan's first ordinary daily responsibilities reveal the limitations of Sasuke's missing arm, leading into Arc III. The audit continues during the medical arc. No unresolved claim is settled unilaterally.
 
 ### Arc III — A Body, a Choice, and the Cost of Recovery (Chapters 13–20)
 **Approximate span:** Months 2–10

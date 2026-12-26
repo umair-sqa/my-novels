@@ -6,7 +6,7 @@
 
 **Former title:** Ember of the Fallen Leaf. Both titles refer to the same Ren Uchiha crossover novel. PR #63 is the continuing project. The separate premise alternatives in PR #64 are superseded and have no canon authority.
 
-**Continuity:** Naruto v1.6.0 and DOTA: Dragon's Blood v1.0.0 remain pinned. Ren Uchiha (Temple name Raiden) is the protagonist. The [AU canon and approved decisions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md) govern the project. Arc I's [eight-chapter plan](07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/README.md) is author-approved; its v0.3 manuscript remains unapproved.
+**Continuity:** Naruto v1.6.0 and DOTA: Dragon's Blood v1.0.0 remain pinned. Ren Uchiha (Temple name Raiden) is the protagonist. The [AU canon and approved decisions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md) govern the project. The [Arc I](07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/README.md) and [Arc II](07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/README.md) plans are author-approved; all manuscripts remain unapproved.
 
 The author approved the four-saga and 17-arc classification. The five existing production arcs retain their chapter numbering and draft status. Arcs VI–XVII are the high-level continuation of the recovered original outline. Specific mechanics, dates, outcomes, and chapter counts beyond Chapter 29 remain provisional until developed and, where necessary, approved. No new chapters are authorized.
 
@@ -19,7 +19,7 @@ Ren arrives in a wounded Konoha believing Sasuke needs rescue. The failed extrac
 | Arc | Title | Chapters | Main story movement |
 |---|---|---:|---|
 | 1 | The Stranger in a Wounded Village | 1–8 | Days 0–12. Failed rescue and joint confrontation, accountability through negotiated settlement, massacre truth, unexplained resonance, Jōnin Council and first limited inspection of the peripheral Uchiha district. Ren shifts toward political and strategic influence; the incomplete historical reference prepares Saga II. |
-| 2 | Names, Decisions, and Restitution | 9–12 | Restitution compact, separate pardon decision, Sasuke's social re-entry and first district handovers. |
+| 2 | Names, Decisions, and Restitution | 9–12 | Weeks 3–8. Ren leads the actual restitution negotiations; Sasuke has final clan authority. Jointly agreed disputed claims, separate canon-based pardon by Kakashi, same-evening social re-entry, and early uncontested district and asset handovers. |
 | 3 | A Body, a Choice, and Recovery | 13–20 | Sasuke's medical decision, informed consent, treatment and gradual rehabilitation under Sakura's authority. |
 | 4 | The Year Between the Answers | 21–23 | Village life, cumulative restitution and changing relationships leading toward the two-year point. |
 
@@ -65,7 +65,7 @@ Ren confronts the broader consequences of the ancient cosmic mysteries. His pers
 
 ## Planning controls
 
-- The current five arcs consist of 29 existing, unapproved chapters. Arc I's plan is approved, not its v0.3 manuscript. Chapters 9–29 are existing drafts; Arcs II–IV still require plan review.
+- The current five arcs consist of 29 existing, unapproved chapters. Arc I and Arc II plans are approved, not their manuscripts. Chapters 9–29 remain existing drafts; Arcs III–IV still require plan review.
 - Chapter drafting remains paused. Keep archival versions and exact manuscript bytes intact.
 - Do not assign chapter ranges to future arcs before planning the story movement. Update the roadmap as arc-level plans and AU decisions are approved.
 - Track the consequences of major events across all later arcs, including public knowledge, institutions, relationships, power limits and changes in geography or logistics.
