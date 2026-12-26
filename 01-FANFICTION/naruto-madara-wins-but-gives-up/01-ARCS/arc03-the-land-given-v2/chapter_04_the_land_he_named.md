@@ -2,7 +2,7 @@
 
 "Go on," Madara told the Kage. "You were talking."
 
-Nobody sat. The lightning on the Raikage's arm spat and lit up one side of his face.
+Nobody sat. He had walked through the middle of Konoha and up the stairs of the Hokage's tower, and not one person had tried to stop him. The lightning on the Raikage's arm spat and lit up one side of his face.
 
 "You don't give orders here!"
 

@@ -1,6 +1,6 @@
-# Chapter 20: The Ones Who Leave
+# Chapter 23: The Ones Who Leave
 
-Jinpachi had sold his house by the south road for less than it was worth, and he'd got up before dawn to sweep it.
+Jinpachi had sold his house by the south road for less than it was worth. The morning after the stone went in, he got up before dawn to sweep it.
 
 "It's not even yours anymore," said Kinu, from the step.
 

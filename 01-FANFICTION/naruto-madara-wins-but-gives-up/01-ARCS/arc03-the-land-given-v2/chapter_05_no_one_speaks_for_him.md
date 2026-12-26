@@ -2,7 +2,7 @@
 
 "You think that was brave?" said the Raikage.
 
-He was picking splinters out of his knuckles with his teeth. The street outside had started to make noise again, too much of it, everybody talking at once.
+Madara had been gone for about a minute. The Raikage was picking splinters out of his knuckles with his teeth. The street outside had started to make noise again, too much of it, everybody talking at once.
 
 "I think somebody had to say something," said Sasuke. "You were busy with your chair."
 
