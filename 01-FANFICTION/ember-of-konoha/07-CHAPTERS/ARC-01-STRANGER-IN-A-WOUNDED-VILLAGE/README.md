@@ -28,7 +28,7 @@ The arc does not complete restitution, grant Sasuke a formal pardon, or restore 
 
 ### Author-confirmed v0.4 review decisions (26 December 2026)
 
-These five decisions supplement the approved arc plan and supersede conflicting draft staging. See the [brutal review](../../11-REVISION/ARC-01-BRUTAL-REVIEW-v0.4.md). They are approved **planning changes only**, not manuscript edits or approval of the remaining review suggestions.
+These six decisions supplement the approved arc plan and supersede conflicting draft staging. See the [brutal review](../../11-REVISION/ARC-01-BRUTAL-REVIEW-v0.4.md). They are approved **planning changes only**, not manuscript edits or approval of the remaining review suggestions.
 
 | Finding | Confirmed direction |
 |---|---|
@@ -36,9 +36,10 @@ These five decisions supplement the approved arc plan and supersede conflicting 
 | B02 | Naruto prioritizes the injured ward guards and structural stability, but sends a shadow clone to intercept Ren. Ren uses signless techniques and the cramped environment to overcome that attempt briefly. Naruto cannot safely use indiscriminate force in the damaged prison. Ren deliberately proceeds despite the structural warning; he remains accountable for Daichi's injury. |
 | B03 | After Sasuke explicitly declines rescue and confirms the execution rumour is false, Ren attempts to escape Konoha entirely. He is not waiting for Sasuke in the practice yard or fighting for negotiating leverage. Show the route, actual interception and why Naruto/barriers obstruct departure; the joint fight is an attempted live capture of a dangerous fleeing intruder. Sasuke changes the outcome decisively, with Ren's eventual conditional stay following later revelations. |
 | B04 | Ren is already cunning and politically intelligent on arrival, but unfamiliar with Konoha's present-day institutions. His defeat redirects existing intelligence toward political influence; it does not create his intelligence. He gradually learns the people, processes, alliances and pressure points in Konoha. He may use discreet methods like Danzō's without inheriting his ideology or organization. Precise political maneuver(s) remain suggestions, not locked outcomes. |
+| B05 | The Day 5 Jōnin Council genuinely compares continued detention (security and identity inquiry, scarce personnel and facilities), expulsion (removes the immediate local problem but leaves a capable, unverified individual beyond village supervision and forfeits cooperation), and negotiated temporary residence (bounded supervision, continued investigation, lower staffing burden and potential cooperation). The older advisers raise the political implications of two Uchiha rebuilding their clan; Naruto argues from Ren's good intentions and concrete actions without excusing harm. Kakashi hears objections and chooses the negotiated settlement as the most practical option, retaining the inquiry, accountability, temporary supervision, medical clearance and later review. The decision is Kakashi's, not a council vote or a clan restitution compact; no new authority or completed pardon. |
 | B07 | Ren gives a separate account of the assessment. He reports the physical sensations and involuntary Ember reaction but intentionally withholds the mysterious attraction/urge to restore the chair position, having no explanation for it and wishing to avoid unnecessary restrictions. Officials cannot know the withheld experience unless he later discloses it or they independently learn it. The resonance remains unexplained. |
 
-The other high-priority and localized review recommendations (including B05/B06) remain open for review; earlier H02/F57 instructions still apply. No chapter rewrite has been authorized by this decision update.
+The other high-priority and localized review recommendations (including B06) remain open for review; earlier H02/F57 instructions still apply. No chapter rewrite has been authorized by this decision update.
 
 ## Chapter sequence (approved plan)
 
@@ -50,7 +51,7 @@ The other high-priority and localized review recommendations (including B05/B06)
 | 4 | The Cost of the Breach | Day 1 | Medical treatment, injured guard and accountability. Sasuke gives his reasons and arranges the next afternoon's conversation; Ren draws his childhood map that night. |
 | 5 | The Truth of the Night | Day 2 | The massacre account changes the terms of staying. Ren and Sasuke agree to request the records. |
 | 6 | The Tremor in the Pillars | Days 3–4 | Maki takes the request. The separately authorized assessment ends in a spatial anomaly and separate testimony. Ren reports the physical experience but deliberately withholds the mysterious attraction. |
-| 7 | A Village That Wakes | Day 5 council; Days 6–11 movement | Council advises and Kakashi negotiates temporary conditions. Naruto advocates helping Ren. Clearance, first trial walk on Day 7, continued escorted observations and review before Day 12. |
+| 7 | A Village That Wakes | Day 5 council; Days 6–11 movement | Council debates detention, expulsion and negotiated residence; Kakashi chooses the negotiated settlement after weighing the alternatives and Naruto's advocacy. Keep dissent and the inquiry. Clearance, first trial walk on Day 7, continued escorted observations and review before Day 12. |
 | 8 | The Ashes Beneath the Archive | Day 12 | Supervised inspection identifies restitution needs and a fragment of a Warring States archive reference. Ren prepares the demands; neither the compact nor possession of the district has been established. |
 
 ## Drafting constraints carried forward
