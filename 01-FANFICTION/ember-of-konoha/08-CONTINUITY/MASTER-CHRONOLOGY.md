@@ -44,6 +44,8 @@ Author directed the inclusion of Naruto's and other friends' marriages/gifts, an
 
 The listed pairs are recognizable existing relationships; wedding timing/order and gift examples are **AU planning choices**, not sourced canon wedding facts. Use one or a few salient moments, including invitations, gifts and genuine reactions, instead of a forced parade of identical wedding chapters. Show other families/children as they change relationships only when developed. Never assign an exact age/birthdate or rush Hikari's choice to meet a quota.
 
+**Additional marriage proposals:** See the [relationship and wedding plan v0.1](../11-REVISION/RELATIONSHIP-AND-WEDDING-PLAN-v0.1.md) for proposed original adult partners for Kakashi and Guy, suggested background marriages and gifts, and an unresolved question about Sakura's place in Sasuke's family. These are under review; they do not revise the existing chronology or approved milestones.
+
 ## Deliberate canon/AU divergences and decisions
 
 | Background event | Canon/source anchor | Working Ember placement |
