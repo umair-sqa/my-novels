@@ -18,6 +18,10 @@ Author authorized a fresh rewrite of the entire arc; all previous manuscripts we
 ## Reader path and author decisions
 The rescue rumor and conditional location intelligence lead to the breach (Day 0); the joint live capture establishes Ren's relative military disadvantage (Day 0); treatment and responsibility (Day 1) lead into the massacre account (Day 2), records inquiry and unexplained assessment (Days 3–4), council and negotiated temporary supervision (Day 5, clearance Day 6, trial Day 7, reviews and additional walks Days 8–11), and the separately authorized district inspection (Day 12). Ren begins to use information, written commitments, discreet contacts and evidence as leverage. Naruto actively supports him while holding him accountable; older-generation political figures oppose resurgence for specific political reasons, and ordinary villagers are not a hostile monolith.
 
+## Subsequent author-confirmed revision decisions
+
+The [v0.4 brutal review](ARC-01-BRUTAL-REVIEW-v0.4.md) holds this manuscript for revision. After review, the author confirmed B01, B02, B03, B04 and B07 at plan level: dramatic Sharingan/name reveal; Naruto's clone interception amid the rescue; Ren attempts to escape Konoha entirely after Sasuke refuses; pre-existing political cunning with unfamiliar local institutions; and selective testimony about the resonance. See the [governing Arc I plan](../07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/README.md#author-confirmed-v04-review-decisions-26-december-2026) and AU decisions. The eight v0.4 manuscripts, original v0.4 chapter-specific plans and writer reports linked above remain historical snapshots of that exact draft; no manuscript changes or promotion have been made. Remaining review suggestions are open, not implicitly approved by these five decisions.
+
 ## Verification
 - Planner, Writer and their self-review workflow v2.2.1, using the project's style guide and approved Arc I plan.
 - Rewrote all eight chapters, not patching or promoting v0.3. Each revised draft has its own plan, exact SHA-256 and self-review report.
