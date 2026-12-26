@@ -1,10 +1,10 @@
 # Chapter 8: A Border That Holds
 
-"You'll have to walk behind," the assessor told him. "The court was very clear."
+"You'll have to walk behind," the assessor told him. "The Daimyō's court was very clear."
 
-"Then the court can come and carry the string," said Sasuke.
+"Then the Daimyō can come and carry the string," said Sasuke.
 
-Sasuke had slept two nights in a barn by the time the survey party caught up with him. They met on the southern road, at the edge of the land Madara had asked for, when it was barely light, stamping their feet: two land assessors from the Fire court with a box of old records, a surveyor from Rivers with a different box, and a couple of guards from each side who were trying not to stand near each other. Mei had a scarf over her hair. Gaara seemed not to have noticed the cold. Naruto had joined them at the last relay the night before and he was eating somebody else's rice ball.
+Sasuke had slept two nights in a barn by the time the survey party caught up with him. They met on the southern road, at the edge of the land Madara had asked for, when it was barely light, stamping their feet: two land assessors from the Fire court with a box of old records, a surveyor from Rivers with a different box, and a couple of guards from each side who were trying not to stand near each other. Mei had a scarf over her hair. She had told Minato that she wouldn't put her name to a field she'd never stood in. Gaara seemed not to have noticed the cold. Naruto had joined them at the last relay the night before and he was eating somebody else's rice ball.
 
 "Give me my coat back," he said.
 

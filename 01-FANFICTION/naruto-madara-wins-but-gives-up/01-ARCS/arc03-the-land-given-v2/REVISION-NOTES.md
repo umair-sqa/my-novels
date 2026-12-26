@@ -85,6 +85,14 @@ The withdrawal happens in Arc 3 before the treaty. It stands even if the treaty 
 - **One frightening moment:** Madara holds the whole valley still for about ten breaths. Nobody is hurt. It makes his nose bleed and his hands shake, so it has a cost. Opening of Chapter 23.
 - **Hinata:** Naruto still owes her an answer (Arc 2, Chapter 12). Chapter 23 only shows he remembers. The answer itself belongs in the next arc.
 
+## Why the Kage stay, Dec 24, 2026 (added by Claude)
+
+- Umair asked why the Kage never go home. Sending them home before the signing does not fit the calendar: the daimyō come to Konoha on day 12, and the Raikage's border is four days from the territory.
+- They now choose to stay, in a new last scene in Chapter 5. The round trip is too long, and nobody wants Madara coming to their own village for his answer. Mei and the Raikage say they want to see the land first, which is why they turn up in Chapters 8 and 10.
+- They stay until the marker is in, and go home at the end of Chapter 22, on day 23.
+- **Needs the author's yes or no:** Ōnoki's granddaughter and Kankurō are looking after Stone and Sand while the Kage are away.
+- Chapter 8 now says "the Daimyō's court", so it doesn't read as a court of law.
+
 ## Names added
 
 Sumi (treasury), Kinu (farm widow; husband Tokuzo), Gonta (hauler), Otsune (miller), Jinpachi (the old man who leaves; wife Haru), Hisao (one-armed veteran, keeps the book), Natsuki (girl who wants a school), Tota (boy), Yae (woodlot, says no to the treaty), Fumio (Rivers surveyor), Minase (mill settlement), Kaneda (town in Fire).
