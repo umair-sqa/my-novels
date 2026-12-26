@@ -1,4 +1,4 @@
-# Ember of the Fallen Leaf — Chronology and Ensemble Ledger
+# Ember of Konoha — Chronology and Ensemble Ledger
 
 **Version:** 0.2  
 **Status:** Working control document for the expanded 29-chapter planning baseline and five production arc folders; chapter counts remain adjustable  

@@ -182,9 +182,9 @@ They stayed on him a long while. On the sword on Sasuke's back, the dust on his 
 
 Madara breathed out slowly through his nose.
 
-"When they open," he said, "you'll have more to burn than a tree."
+"When they open," he said, "you'll have more to burn than a tree." He waited a breath.
 
-"And the one on the table."
+"And the one on the table?" he said.
 
 "Ritsu. Nineteen. He fed logs to a saw."
 

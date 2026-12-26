@@ -4,7 +4,7 @@
 
 Sasuke saw the leash the moment Natsu read his own name.
 
-He had been sitting at the window with his ringed left eye swollen half shut, and when the farmer's voice went out over the valley with *Uchiha Sasuke, founder*, something in him answered it.
+He had been sitting at the window with his ringed left eye swollen half shut, and when Natsu's voice went out over the valley with *Uchiha Sasuke, founder*, something in him answered it.
 
 He did not know what. It was no thread; he had never carried a brand. Something older and plainer than that, a thing that sat up when it heard its name.
 
@@ -128,13 +128,13 @@ She rose from the well into the starlight, wrapped in gold and red, and the inst
 
 It was not the lullaby. It was a single high clear note like a struck bell, and it went out over the land in every direction, and Sasuke felt it go past the sleepwalkers and the brands and the leash. It went for the summoned.
 
-Far off across the valley, from the hall and the sickrooms and the bench-house, he felt them stand up. All of them at once. Eleven summoned, their bodies answering. Hashirama. Tobirama. Nagato. And in the field of flowers, inside the red cage, the figure in the dark coat swayed.
+He felt them stand up. All of them at once. Eleven summoned, their bodies answering: in the sickrooms, in the bench-house, on the hull of a station, beside an old man's chair on the moon. Tobirama. Nagato. Hashirama. And in the field of flowers, inside the red cage, the figure in the dark coat swayed.
 
 Behind Sasuke, on the road, a woman cried out.
 
 He turned his head and saw Kushina.
 
-She was coming across the barley toward the well on Minato's good right arm, his gray left one strapped in its sling, barefoot, a coat over her nightgown, and her long hair was white. White as it had been since Obito brought her back.
+She was coming across the barley toward the well on Minato's one arm, his empty sleeve flapping loose, barefoot, a coat over her nightgown, and her long hair was white. White as it had been since the winter they sealed Kaguya.
 
 Out of her back, seven gold chains rose into the dark and ran away east toward the Gate Hall, every one of them taut, quivering, straining against the Choir's single note. Her face was wet. Her teeth were set so hard her jaw had gone square.
 

@@ -8,7 +8,7 @@ Daisuke had been on Station Nine for six days, and he still hated the floor.
 
 There wasn't one. That was the trouble. On the land a floor was a floor. You stood on it. Your spear butt rested on it. You knew where down was. On Nine, down was wherever you decided it was, and the deciding took a part of your head that, in a fight, you needed for other things.
 
-Nanami said he would get used to it. She said it while hanging upside down from a boot loop in the bunk room ceiling, eating a rice ball, with her spear tucked under one arm. Her side had healed from Greenreach into a long pink scar that she showed to anyone who asked.
+Nanami said he would get used to it. She said it while hanging upside down from a boot loop in the bunk room ceiling, eating a rice ball, with her spear tucked under one arm. Her arm had healed from Greenreach into a long pink scar that she showed to anyone who asked.
 
 "I'll get used to it when it stops trying to kill me," Daisuke said.
 
@@ -22,9 +22,9 @@ Nine got the most, because Nine was the eye. Twelve Purples. Six of Akane's Reds
 
 Daisuke had heard of Tsugumi long before he met her.
 
-Everyone had. She was one of the handful Naruto and Sasuke had brought up out of the lowest cells of the Well, beyond the ice, in the summer of year three, with Akane's mother. Eleven years in the dark, in the cell beside Haruka's, learning the count through the wall.
+Everyone had. She had been carried out of the Well, beyond the ice, in the summer of year three, a month after Akane's mother. Eleven years in the dark, ten of them in the cell beside Haruka's, learning the count through the wall.
 
-Root-trained before that, as a girl. An Uchiha, one of the last of the old blood, with a Sharingan that had burned itself half out in the cells. She saw shapes and light with her right eye. The left was milky and saw nothing at all.
+Root-trained before that, as a girl. An Uchiha, one of the last of the old blood, with a Sharingan that had burned itself half out in the cells. She saw shapes and light with her right eye. The left was milky and saw nothing at all. Haruka's had gone the same way.
 
 She had taught the Reds to fight blind.
 
@@ -168,7 +168,7 @@ He jerked. Then he knew it. Small, dry, scarred across the knuckles. Tsugumi's. 
 
 Somewhere along the corridor, a Purple screamed. Then stopped. Daisuke knew the voice. Kōhei, from the Whites' first year, who had beaten him at stones every night on the ride up and laughed about it each time. He waited for it to come again. It didn't.
 
-"Thirty-one," said Tsugumi, without a hitch in her voice. "Keep counting."
+"Fifty-one," said Tsugumi, without a hitch in her voice. "Keep counting."
 
 ---
 

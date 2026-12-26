@@ -10,7 +10,7 @@ He had watched it stop coming home. He had called Mifune's name once, at the wor
 
 Now the first sunlight lay along the deck, and the Shells were scraping back down the road on the far side, and the sword had gone home with a rattle Kurogane heard from four arches away. And Mifune was standing very still.
 
-Kurogane ran across the last arch and the eighth and the seventh, over the gray dead, his sandals slipping in the wet. Behind him he heard Iori and two others coming.
+Kurogane ran across the last arch and the eighth and the seventh, over the gray dead, his sandals slipping in the wet. Behind him he heard Heisuke and two others coming.
 
 He reached the fifth arch as Mifune sat down.
 
@@ -20,9 +20,9 @@ His gray kimono was black from the armpit to the hip on that side. There was no 
 
 Kurogane went down on one knee beside him.
 
-"Medic," he said over his shoulder, quietly. "Iori. Run."
+"Medic," he said over his shoulder, quietly. "Heisuke. Run."
 
-Iori ran.
+Heisuke ran.
 
 "Leave him," Mifune said. His voice was thin and dry, but it was his voice. "He'll fall on the bodies and break his neck. Let him walk."
 
@@ -46,7 +46,7 @@ Kurogane looked. The small window in the river shrine on the far bank showed a y
 
 ---
 
-The medic came at a run with Iori behind him, a thin young man from the Leaf posts with a green-lit palm. He knelt and opened the gray kimono and put his hand over the wound, and green light sank into the torn flesh, and after a while his face changed. He kept his hand there anyway.
+The medic came at a run with Heisuke behind him, a thin young man from the Leaf posts with a green-lit palm. He knelt and opened the gray kimono and put his hand over the wound, and green light sank into the torn flesh, and after a while his face changed. He kept his hand there anyway.
 
 Mifune opened his eyes and watched the young man's face.
 
@@ -88,7 +88,7 @@ Two thousand faces looked up at him. Behind them, his own thousand spears.
 
 "He told me the bridge is mine. He also told me to hold it like me." Kurogane lifted the old man's sword in its scabbard. "I'm not him. I can't do what he did. But I can stand on a stone and stay there, and so can sixty of you."
 
-He looked down at the front rank of his own spears. He saw Iori, and big Tetsuji with his broken nose, and old Hanbei, who had been at Ironfall with him in the long gallery.
+He looked down at the front rank of his own spears. He saw Heisuke, and big Tetsuji with his broken nose, and old Hanbei, who had been at Ironfall with him in the long gallery.
 
 "We go to the middle arch," he said. "Where he stood. The rest of you hold the north end behind us. If they push us off it, you kill whatever comes through."
 

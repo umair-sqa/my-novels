@@ -8,7 +8,7 @@ She saw everything that way. Through walls, through rock, through a thousand mil
 
 Root's lab had taken her eyes at seven years old, in a white room under the aqueduct, with a masked man and a bright light, and given her this in their place, by accident, as a thing that happened to some of the children and not to others.
 
-She had spent the first year screaming at it. She had spent the next ten learning to close it.
+The healers had given her eyes back for a few years, and the Lantern had burned them out. This had stayed. She had spent the first year screaming at it. She had spent the next ten learning to close it.
 
 This morning she left it open.
 
@@ -36,7 +36,7 @@ She didn't tell Akane. Akane would only have tried to use it.
 
 "Doing what?"
 
-"Watching. You go still. You stop breathing properly." He rolled over toward her. One tomoe in each eye, red in the dim. "How many?"
+"Watching. You go still. You stop breathing properly." He rolled over toward her. His right eye was red in the dim, two tomoe, the left one dark. "How many?"
 
 "Forty."
 
@@ -104,7 +104,7 @@ They did it all at once. Forty white figures folding down onto their knees in th
 
 Then each of them pressed a palm to the gray rock in front of its knees.
 
-Hotaru felt it happen. She felt their hard white lights go dim. All forty, together. Dimmed, and still burning. A lamp goes down so when you turn the wick.
+Hotaru felt it happen. She felt their hard white lights go dim. All forty, together. Dimmed, and still burning, forty lamps with the wicks turned down.
 
 Each of them was taking whatever it carried, whatever it was, and putting it into the stone under its palm. The crater floor drank it. She felt the rock take it in, a slow cold seeping, as if winter were going into the ground.
 
@@ -128,7 +128,7 @@ Ishiki smiled with Jigen's tired face.
 
 The Lantern stirred in front of Hotaru.
 
-It reached her sight first. A change in the cold white light of it, a gathering. In a dark room you feel someone draw a breath so, before they speak.
+It reached her sight first. A change in the cold white light of it, a gathering. In a dark room you can feel someone draw a breath before they speak. It was that.
 
 Its long white hands came up out of its lap. One of them touched its own face, gently, below the right cheek, where among the hundreds of shut eyes there was one larger than the rest.
 
@@ -148,7 +148,7 @@ The Lantern saw her as she saw the hundred. Under the skin. Right through.
 
 And through the Lantern's one open eye, as she had on the ninth of April when Hinata closed all the others, Hotaru saw her own face.
 
-She was older than she remembered. That was the first thing. She had last seen it on the ninth, three weeks ago, and before that at seven, in a mirror, before the white room.
+She was older than she remembered. That was the first thing. She had last seen it on the ninth, three weeks ago, shaking, and before that in December, in a washbasin, on an ordinary morning.
 
 There was a white streak at one temple now. Fine lines at the corners of her mouth. Her ruined eyes were milky and still. Her face was lifted up toward the Lantern with its mouth a little open.
 
@@ -202,6 +202,6 @@ Beside her, Naruto let out a long breath. She felt his bonfire light flicker and
 
 "Twenty-three," said Shikamaru, and wrote it down.
 
-"Home," she said.
+"They think it's home," said Hotaru.
 
 The twenty-three had gone to the tree.

@@ -1,9 +1,11 @@
-# Ember of the Fallen Leaf
+# Ember of Konoha
+
+Formerly titled *Ember of the Fallen Leaf*. This is the same Ren Uchiha crossover project and continuity. The author confirmed the unified title on 2026-12-26. PR #64 was a duplicate premise proposal and is superseded by PR #63.
 
 [Shared Naruto v1.6.0 and this novel’s AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
 
-- **Folder:** `ember-of-the-fallen-leaf`
-- **Status:** Arc I v0.3 drafted, awaiting author review.
+- **Folder:** `ember-of-konoha`
+- **Status:** Arc I v0.3 drafted, awaiting author review. Chapter drafting is paused.
 - **Format:** Naruto × DOTA: Dragon's Blood crossover serial
 - **Current manuscript:** The working 29-chapter baseline is organized into five production arcs under `07-CHAPTERS/`: Arc I (1–8), Arc II (9–12), Arc III (13–20), Arc IV (21–23), and Arc V (24–29). Chapter count is not a quota; arcs may expand or contract when the story requires it. Arc I has been rewritten as v0.3 on `rebuild/ember-arc-01`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass. All previous chapter approvals remain revoked. The v0.2 drafts remain in Git at 137afec. The earlier drafts are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`; the earlier pre-rebuild Chapters 1–6 remain in their separate archive.
 
@@ -19,6 +21,8 @@ The Jōnin Council meets in Chapter 7 before the trial walk. The [v0.3 writer re
 **UNAPPROVED — Chapters 1–29.** All prior chapter approvals have been revoked at the author's direction. Historical approval records are retained for audit history only; they do not confer current approval. Re-approval must apply to the exact reviewed manuscript version, chapter by chapter.
 
 ## Project files
+
+- [Master roadmap — four sagas, 17 arcs](04-ARC-ROADMAP.md). The five existing production arcs retain Chapters 1–29. Future arc beats remain planning material, and their chapter counts are open.
 
 - [Arc I — The Stranger in a Wounded Village (Chapters 1–8)](07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/)
 - [Arc II — Names, Decisions, and Restitution (Chapters 9–12)](07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/)

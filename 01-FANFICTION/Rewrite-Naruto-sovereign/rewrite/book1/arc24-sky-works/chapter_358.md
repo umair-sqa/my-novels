@@ -1,6 +1,6 @@
 # Chapter 358: Falling Stars
 
-*1 to 9 July, year fifteen. The hill above the Gate Hall by night, and Masu's yard behind the forge at Greenreach by day.*
+*1 to 9 July, year fifteen. The hill above the Gate Hall by night, and Masu's yard behind the forge at Tōgeshita by day.*
 
 The stone was three days out and still coming.
 
@@ -44,7 +44,7 @@ He had found himself looking for her whenever he came down the hill. He had told
 
 ---
 
-The crews came to the yard at Greenreach in the mornings.
+The crews came to the yard at Tōgeshita in the mornings.
 
 The yard was a square of beaten earth behind Masu's forge, with the quarry hill rising behind it. High overhead hung the hollow stone of the first station, small and pale in the daylight, a thumbprint on glass.
 
@@ -158,7 +158,7 @@ He tapped the stick against the cedar post, once. "The other eye learned to do t
 
 "I'm keeping both."
 
-"I know. So I'm telling you." He turned his head and met the boy's gaze. Thirty years old and he still thought of him as the boy.
+"I know. So I'm telling you." He turned his head and met the boy's gaze. Past thirty now, and Madara still thought of him as the boy.
 
 "An eye is a door. You've shut that one with something still in the room. The door will hold. Doors do. But a dam holds too, and every day a little seeps. You'll feel it in the mornings first."
 
@@ -188,7 +188,7 @@ Sasuke said nothing. His face did nothing either. But he kept his seat, and in a
 
 The stars came out.
 
-They sat in the dark without talking, the old man and the young one, with the warm grass under them and the lamps of Greenreach in the valley and the two white stations moving slowly overhead.
+They sat in the dark without talking, the old man and the young one, with the warm grass under them and the lamps of Tōgeshita in the valley and the two white stations moving slowly overhead.
 
 Near midnight, Madara opened the left eye and went out for it.
 

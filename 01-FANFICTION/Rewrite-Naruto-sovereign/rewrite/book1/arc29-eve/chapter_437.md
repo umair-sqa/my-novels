@@ -38,7 +38,7 @@ Along them came the line.
 
 "Shun," she said. "Count."
 
-He came over with his notebook and squinted where she pointed. His own eye had one tomoe in it, earned the hard way after a year of going half blind. It was enough to make the brightest points sharp.
+He came over with his notebook and squinted where she pointed. His own lit eye had two tomoe in it, the second one earned at Cedarfall with a swarm on his face. It was enough to make the brightest points sharp.
 
 "One. Two. Three." He went on to nine and stopped. "There's more behind them. A lot more."
 

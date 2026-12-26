@@ -8,7 +8,7 @@ Even before the shutters opened on the July morning, stale heat hung inside the 
 
 Toki sat hunched at the long timber table stitching a split corner in his oilskin book. His nine declared riders spooned morning porridge and argued over horseshoes. At the window seat, the hooded tenth kept his courier tube pressed beneath his coat.
 
-Boots struck the wooden porch outside, heel first and even. The inn door swung wide without a knock. Akane filled the frame with the filed fork riding her hip.
+Boots struck the wooden porch outside, heel first and even. The inn door swung wide without a knock. Akane filled the frame with the fork riding her hip.
 
 Ren slipped past her carrying a flat folded cloth under his left arm. The two Whites stationed beside the street step straightened their spears. July glare pooled bright across the scrubbed floorboards behind them.
 
@@ -16,7 +16,7 @@ Toki leaned back and flashed his usual wide smile. "Morning, Captain. Still coun
 
 Akane walked straight to his bowl and laid two flat fingers beside the rim. Her jaw sat square and shut.
 
-"Natsu finished her census," Akane said. "Twelve newcomers this year walk Kōgetsu with pale ring scars cut off their palms. Eleven more beside the April grain trader."
+"Natsu finished his census," Akane said. "Twelve newcomers this year walk Kōgetsu with pale ring scars cut off their palms. Eleven more beside the April grain trader."
 
 Toki's grin thinned halfway and stuck against his teeth. His thumb stopped turning the brass needle. "Ring scars?" he asked. "Brands taken off with steel?"
 
@@ -156,11 +156,11 @@ Down the street, two Blacks stopped beside the well bucket to stare. Akane flick
 
 "Four riders," she told Hayato beside the ditch fence. "Saddle and pack water. Wait for my word before crossing the stone."
 
-Hayato struck packed dirt once with his stick and strode off calling names. Natsu lifted her wet brush above a fresh sheet on Okabe's slate and held it ready.
+Hayato struck packed dirt once with his stick and strode off calling names. Natsu lifted his wet brush above a fresh sheet on Okabe's slate and held it ready.
 
 Ten minutes after the last grains settled in the bottom of the glass, Kakashi jogged up the rising grade into Kōgetsu's shade.
 
-His Leaf vest clung dark across both ribs. Road dust coated his brows above both plain eyes. He rested one forearm across his thigh, hauling steady air through his nose.
+His Leaf vest clung dark across both ribs. Road dust coated his brows. He rested one forearm across his thigh, hauling steady air through his nose.
 
 "He left me at the dry creek," Kakashi said. "I was still a mile short of the bridge when he came past me headed home. I turned around and ate his dust the whole way back."
 

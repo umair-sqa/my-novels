@@ -10,11 +10,13 @@ Suzu watched them from the doorway of the ice shed. A ferryman came up the quay 
 
 Then a boy, who reached through the window and touched the plate with one finger and snatched the finger back as if it had bitten him.
 
-It was cold. It had been warm every morning for the four years she had known it.
+It was cold. It had been warm every morning for as long as she had known it.
 
 "They'll wear a path," Hisame said behind her.
 
 Suzu turned. Hisame was sitting on an upturned crate inside the shed with a mug of tea between her blue-tipped fingers. Her hair was tied back in a rough knot, and there were shadows under her eyes. She had not slept either. Neither of them had said so.
+
+Suzu was meant to be up at Madara's post, behind the moon. The eight had hung over it for a week and done nothing, and on the fifteenth Madara had sent her down to see whether Hisame was eating. She had meant to stay two nights.
 
 "Let them," Suzu said. "It gives them somewhere to stand."
 
@@ -86,7 +88,7 @@ Hisame set her mug down on the crate very carefully.
 
 In the afternoon Suzu climbed the lookout pole by the quay.
 
-Four years ago it had been Riku up there, the boy from the land with the red flare tin. He was home now, a sensor on the ridge, grown.
+The spring the scouts came it had been Tatsuo up there, the boy from the land with the red flare tin. He was home now, a sensor on the ridge, grown.
 
 The watcher on the pole this afternoon was a Mist girl of thirteen or so whose name Suzu hadn't learned, and who had refused to go home with the children because her mother was a ferry captain and she would not leave her mother.
 
@@ -94,7 +96,7 @@ The girl made room on the platform without a word.
 
 Suzu let the Sharingan come up.
 
-The sea opened to it. Under the green surface the long slow lines of chakra moved as they always moved, deep and calm, curling around the island's roots of salt in great lazy loops. The Glass Tide breathing. She had watched it for four years.
+The sea opened to it. Under the green surface the long slow lines of chakra moved as they always moved, deep and calm, curling around the island's roots of salt in great lazy loops. The Glass Tide breathing. She had watched it for nearly six years.
 
 It had tried to eat this island once, and drowned a ferry, and frozen in place when Hisame laid a glacier across its back. Since then it had let them be. Sometimes, on quiet nights, Suzu thought it was listening to them.
 
@@ -112,7 +114,7 @@ Suzu turned her head and stared at her.
 
 Before dusk, Suzu went down into the salt caves to see them settled.
 
-The caves ran back under the north strand in long white galleries, cut square by Mist's salt cutters over four winters. The walls glittered in the lamplight. People had spread their blankets along them in family rows, and the air was close and dry and smelled of bread and lamp oil. Somebody had brought a fiddle. Nobody was playing it.
+The caves ran back under the north strand in long white galleries, cut square by Mist's salt cutters over six winters. The walls glittered in the lamplight. People had spread their blankets along them in family rows, and the air was close and dry and smelled of bread and lamp oil. Somebody had brought a fiddle. Nobody was playing it.
 
 At the end of the second gallery, a broad woman with a weathered face and a ferry captain's brass ring on her thumb was counting water jars.
 
@@ -146,7 +148,7 @@ Saeko had watched too, from the end of the quay, with her mallet hanging at her 
 
 The plank town was dark. Mei had ordered the lamps out.
 
-The four hundred and six were in the salt caves under the north strand, where Mist had stored its salt for four years, with water and bread and blankets. The Mist garrison stood on the quay in two lines. Mei stood at the end of it.
+The four hundred and six were in the salt caves under the north strand, where Mist had always stored its salt, with water and bread and blankets. The Mist garrison stood on the quay in two lines. Mei stood at the end of it.
 
 Suzu and Hisame were up on the shed.
 
@@ -160,7 +162,7 @@ The girl leaned over the rail. Her face was a pale blur in the dusk. "Who'll wat
 
 The girl considered this for a long moment, frowning. Then she nodded and pulled her head back in.
 
-The salt under them was still warm from the day. Hisame sat hugging her shins, her blue hands tucked under her arms. Suzu lay on her back beside her with her coat over her, as she had lain most nights for four years, and watched the stars come out.
+The salt under them was still warm from the day. Hisame sat hugging her shins, her blue hands tucked under her arms. Suzu lay on her back beside her with her coat over her, as she had lain most nights since the first summer, and watched the stars come out.
 
 "You could have gone," Hisame said quietly. "On the seventeenth. With the children."
 

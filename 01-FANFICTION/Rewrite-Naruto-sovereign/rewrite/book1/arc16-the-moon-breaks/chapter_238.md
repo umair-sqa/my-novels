@@ -86,7 +86,7 @@ Akane came and stood beside Sasuke.
 
 She had the cane. She was always carrying it now. Neither of them spoke. They stood side by side and watched the tree in the growing light.
 
-Hotaru came up on his other side with Ren. Her face was white. Her ruined eyes were fixed on the trunk, about twenty feet up, exactly where his own were fixed. She could see it too. He'd known she would.
+Hotaru came up on his other side with Ren. Her face was white. Her red eyes were fixed on the trunk, about twenty feet up, exactly where his own were fixed. She could see it too. He'd known she would.
 
 Ishiki came last. The monk stood a little way off, in his patched gray robe, with his beads hanging still and his face turned up. He looked very old in the gray light. Older than Sasuke had ever seen him.
 
@@ -158,7 +158,7 @@ Her hands lay folded at her waist. She wore something that might have been a rob
 
 Her eyes were closed. All three.
 
-Sasuke had seen that face once before. Eight years ago, in a room on the moon, behind glass, asleep. He had stayed there until his legs ached, and then turned and walked away and told nobody. He had seen it every night since, some nights, when he closed his eyes.
+Sasuke had seen that face once before. Eight years ago, on the moon, a long way down through black stone, asleep. It had lasted one breath. Then he had come home and kept it from the land for eight years. Some nights it was there as soon as he closed his eyes.
 
 It was the same face. Smooth, unlined, the mouth at rest. Beautiful, in a way that had nothing human in it at all.
 

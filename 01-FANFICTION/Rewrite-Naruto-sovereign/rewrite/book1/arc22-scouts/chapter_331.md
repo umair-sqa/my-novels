@@ -34,7 +34,7 @@ Sasuke stopped counting and went.
 
 ---
 
-He had learned it in the yard behind Okabe's house, all last winter, in the snow.
+He had found it on the root ground the autumn before, and lost it again the first time he tried it on ordinary dirt. So he had learned it over, in the yard behind Okabe's house, all last winter, in the snow.
 
 Madara had sat on the woodpile, the stick laid over his lap, his two ringed eyes half closed, and said *again*.
 
@@ -100,7 +100,7 @@ Twenty-two.
 
 Momoshiki's right palm came round, cracked and red, and opened at him from three paces.
 
-What came out of it was black. Sasuke knew it at once. He had seen Darui throw it in the Raikage's yard on a hundred mornings, the black panther, and here it was again, coming out of the wrong hand, wound up larger and meaner on everything else the young man had swallowed that morning.
+What came out of it was black. Sasuke knew it at once. He had seen it cross the meadow a little after seven that morning, the black panther, and here it was again, coming out of the wrong hand, wound up larger and meaner on everything else the young man had swallowed that morning.
 
 It hit the violet plate on his chest and broke over it. It ran off his shoulders in black sparks and went into the ground behind him. The plate held. Inside it his skin went hot from collarbone to belt, and he set his teeth, and kept his feet.
 
@@ -168,11 +168,11 @@ Momoshiki got one foot up off the ground and dragged himself toward the hole.
 
 And Sasuke turned his eyes on the seam.
 
-He read it with both eyes, rings and tomoe, and he saw how it was made. He saw where the edges were tied and how the knots lay and which way they were pulled to hold the door open. He had seen that tying before. He had seen it every day for thirteen years.
+He read it with both eyes, rings and tomoe, and he saw how it was made. He saw where the edges were tied and how the knots lay and which way they were pulled to hold the door open. He had seen that tying before. He had seen it every day since the first ring stood up.
 
 He did it himself.
 
-That was how he cut a gate. That was how he had tied the first gate pair, the drill yard to Greenreach, with Naruto standing beside him and Shikamaru's notebook open. Every gate the alliance had ever walked through, Greenreach and Saltglass and Ironfall and all the rest, he had tied with these knots, in this order, pulled this way.
+That was how he cut a gate. That was how he had tied the first gate pair, the drill yard to Greenreach, with Kakashi at the far ring and Karin counting by the fence. Every gate the alliance had ever walked through, Greenreach and Saltglass and Ironfall and all the rest, he had tied with these knots, in this order, pulled this way.
 
 Fifty-eight.
 

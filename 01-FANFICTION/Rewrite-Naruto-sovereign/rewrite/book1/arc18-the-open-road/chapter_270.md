@@ -114,13 +114,13 @@ Warm.
 
 Somebody had used it. Recently. He could feel it in the road itself, a kind of wear. A stone step wears hollow in the middle where people tread. And there was something else on it, very faint. A trace of chakra, laid down like a footprint in dust, dark and heavy, ringed.
 
-He knew that chakra. He had felt it at the top of the world, under a dead moon, the night the dreaming ended. He had felt it a hundred times since, in the room behind the bench-house, sitting quiet across a table while an old man ate his rice.
+He knew that chakra. He had felt it at the top of the world, under a dead moon, the night the dreaming ended. He had felt it for ten evenings in July, in the room behind the bench-house, sitting quiet across a table while an old man ate his rice.
 
 Madara.
 
 ---
 
-He hung there for a while at the branching, with the road under his attention like a hand on a warm wall, and he thought about what he was doing.
+He hung there at the branching, with the road under his attention like a hand on a warm wall, and he thought about what he was doing.
 
 He could go back. He was an hour in, maybe less; time was hard to hold here.
 
@@ -146,7 +146,7 @@ It was the only word he had for it.
 
 For a stretch of perhaps fifty paces the red was brighter, sharper, and when he looked closely with the eye he saw the reason. The old road had been dead here, gray and broken, and somebody had mended it. Somebody had taken the two broken ends and put them back together, with a seam of their own chakra down the join, thick and dark and ringed, holding it.
 
-He stopped and looked at the mend for a long time.
+He stopped and looked at the mend.
 
 He had not known that could be done. He had not thought of it. He had been finding roads all summer and walking them or not walking them. It had not once crossed his mind that a dead one could be made to carry weight again.
 

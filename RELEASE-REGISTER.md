@@ -23,7 +23,7 @@ A chapter-level PASS does not automatically satisfy the other stages. Archived o
 | [Naruto: The World Madara Could Not Control](01-FANFICTION/naruto-the-world-madara-could-not-control/) | 79 active chapter files | Chapters 78 and 79 each have 12-category PASS records with zero must-fixes and matching PROMOTED rows in the live gate ledger. | **Individual chapter releases queued.** The ledger records Jan 2 and Jan 3, 2027 target slots. No full-series 79-chapter release certification is asserted here. |
 | [The Last Winter of Wyrm](02-ORIGINAL-NOVELS/the-last-winter-of-wyrm/) | 34 chapter files; Chapters 1–20 are the active canon baseline; 21–34 remain non-canon continuation drafts | Chapters 1–20: PASS WITH SCOPE RESTRICTIONS. Chapters 21–34: PASS WITH WATCHPOINTS for continued development. PR #19 merged on 2026-12-12 with revised text for Chapters 21–34 and an updated revision log. The changed passages received a focused manual regression against the integrated audit and governing canon references; the chapters remain non-canon continuation drafts. | **Not publication-ready.** Continuation may proceed under the documented watchpoints; this does not promote Chapters 21–34 or authorize publication. |
 | [The Shadow That Cultivates](02-ORIGINAL-NOVELS/the-shadow-that-cultivates/) | 23 imported legacy chapter files; rebuild architecture and an initial rebuild candidate on main | Chapter 1 v3 exists on `rebuild/shadow-ch1-v3-focused-revision` and has an internal review PASS WITH OPEN VALIDATION ITEMS. It is not author-approved or canon-promoted. The false-claw-mark timing choice is deferred to the rebuild. | **PAUSED — REBUILD PLANNED.** Do not promote v3 or choose either historical timing yet. Reconcile the event order as part of the future rebuild and obtain author approval before updating canon. |
-| [Ember of the Fallen Leaf](01-FANFICTION/ember-of-the-fallen-leaf/) | 29 active chapter files; expanded sequence merged by PR #15 on Dec 9, 2026 | Chapters 1, 3 and 4 are author-approved. The author has authorized rebuilding Chapter 2 using the existing v0.4 reconstruction as the starting point. The rebuild is paused; current v0.4 remains unapproved. Chapters 5–29 remain unapproved. | **PAUSED — REBUILD PLANNED.** No exact v0.3 recovery is required for the next rebuild; create a fresh, canon-checked Chapter 2 from the v0.4 working source when resumed, then review and request approval. |
+| [Ember of Konoha](01-FANFICTION/ember-of-konoha/) | 29 existing chapter files; Arc I v0.3 in PR #63 | All previous chapter approvals revoked by the author on 2026-12-25; Chapters 1–29 are unapproved. | **PAUSED — AUTHOR REVIEW PENDING.** Four-saga, 17-arc roadmap approved as planning structure. No drafting or publication authorization. |
 | [Naruto: The Empty Graves](01-FANFICTION/naruto-the-empty-graves/) | 15 draft chapter files | Arc 1 (Chapters 1 to 15) is a first draft with no independent review. Added 2026-12-24, after this snapshot. | **Not release-ready.** |
 | [Wolf Sovereign](02-ORIGINAL-NOVELS/wolf-sovereign/) | 6 active chapter files | Main's Chapter 6 is the current authoritative manuscript. A separate archived rewrite Chapter 6 v1 has a historical PASS, but the review applies only to that candidate's exact text/hash and no adoption is recorded. | **Not release-ready.** The exact active Chapter 6 must be reviewed, or the author must explicitly adopt the separate candidate before its review can be used. |
 | [Science-Based Fantasy Worldbuilding](02-ORIGINAL-NOVELS/science-based-fantasy-worldbuilding/) | 0 chapter files | IDEA / planning stage. | **No manuscript to release.** |
@@ -49,10 +49,10 @@ A chapter-level PASS does not automatically satisfy the other stages. Archived o
 - The Chapter 1 v3 candidate remains separate from the active manuscript until the author accepts it.
 - **Rebuild pause:** The author has deferred the false-claw-mark timing decision to the future rebuild. Neither before-drum nor post-drum timing is selected as canon now. Keep the candidate and both archived source records unchanged.
 
-### Ember of the Fallen Leaf
-- PR #15 is merged; its body explicitly says the expansion is structural/integration work, not a final line edit or series-wide approval.
-- The original approved Chapter 2 v0.3 was not recovered. The author has now authorized a rebuild using the current v0.4 reconstruction as the working source. The rebuild is paused for now; v0.4 must not be relabelled as v0.3 or treated as approved. When resumed, create a fresh revision from the v0.4 working source and review it against the Story Book, outline, character records, and adjacent chapters.
-- Do not mark Chapters 5–29 approved based on mechanical checks or a structural review.
+### Ember of Konoha
+- Formerly Ember of the Fallen Leaf. The expanded sequence was merged by PR #15; its historical chapter approvals were revoked by the author on 2026-12-25.
+- PR #63 contains Arc I v0.3 and the existing Chapters 9–29, all unapproved. Exact historical versions remain archived. All 13 approved AU decisions remain in force.
+- The four-saga, 17-arc roadmap records the author-approved structural classification. Future arc particulars remain provisional. Chapter drafting and promotion remain paused.
 
 ### Wolf Sovereign
 - REV-33 confirms two distinct Chapter 6 texts: active main Chapter 6 (3,654 whitespace-delimited words) and archived rewrite candidate v1 (4,087).
@@ -61,7 +61,7 @@ A chapter-level PASS does not automatically satisfy the other stages. Archived o
 
 ## Decisions still requiring the author
 
-1. **Ember — resolved for planning:** The author authorizes a fresh Chapter 2 rebuild using the existing v0.4 reconstruction as its working source. Execution is paused. The current v0.4 remains unapproved; it must not be represented as the lost v0.3.
+1. **Ember of Konoha — roadmap approved, prose unapproved:** The author confirmed the title and the four-saga, 17-arc structure. Chapter drafting stays paused; review and obtain exact-version approval before promotion.
 2. **Shadow — deferred:** The author has not selected before-drum or post-drum timing for the false-claw-mark operation. Resolve the event order during the future rebuild; do not force either option into canon now.
 3. **Wolf:** No choice is required to keep current main Chapter 6 authoritative. A decision is needed only if the author wants the separate archived rewrite candidate adopted instead.
 

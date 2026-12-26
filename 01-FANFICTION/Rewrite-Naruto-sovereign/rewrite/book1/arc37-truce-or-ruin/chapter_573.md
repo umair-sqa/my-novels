@@ -8,59 +8,59 @@ He thought about it most mornings, doing his push-ups on the barracks floor. One
 
 He thought about the red steam coming off his skin on the east stair, and the noise his heart had made, and the moment at the very top of it when he had known with perfect clearness that he was going to die and had not minded.
 
-Then Gai's hand on his chest. Gai's voice. *That's enough, Lee. Close it. Close it now.*
+Then two hands on his chest, hard, and Kakashi's voice. *Close. Close. And close.*
 
-And he had closed it. Somehow.
+And it had closed. Somehow.
 
 Sakura said his heart had been stopped for eleven seconds. Sakura said nobody came back from the Eighth Gate. Sakura had said a number of other things, in the medics' terrace afterward, very loudly, with her hands on his chest and green chakra pouring into him, that he did not think it would be polite to repeat.
 
-He was thirty-seven. He had a son of nine on the land who wrote him a letter every week in very large handwriting and signed it with a drawing of a fist. He had a heart that the medics said would never be quite right again.
+He was thirty-six. He had a son of nine on the land who wrote him a letter every week in very large handwriting and signed it with a drawing of a fist. He had a heart that the medics said would never be quite right again.
 
 He did his push-ups anyway.
 
 ---
 
-The boy's letters came in the dispatch bag every Friday, through the Gate Hall arch, folded small. Lee kept them in a tin under his bunk in the barracks. There were nine of them now.
+The boy's letters came in the dispatch bag every week, through the Gate Hall arch, folded small. The ones that had come to the moon Lee kept in a tin under his bunk in the barracks. There were seven of them now.
 
-The first had said, *Dad, Mom says you are on the moon. Is it cold. Is there food. I did two hundred kicks today.* The fourth had said, *Mom says your heart stopped and then started.
+The first had said, *Dad, Mom says you are on the moon. Is it cold. Is there food. I did two hundred kicks today.* The third had said, *Mom says your heart stopped and then started.*
 
-That is very youthful.* Lee had read that one aloud to Gai, and Gai had wept for ten minutes and asked to keep it, and Lee had said no.
+*That is very youthful.* Lee had read that one aloud to Kakashi, and Kakashi had looked out of the window for some time and then asked if he could keep it, and Lee had said no.
 
-The ninth, which had come on Friday, said only: *I did one thousand kicks. It took all day. My legs are shaking. Please come home.*
+The seventh, which had come two days ago, said only: *I did one thousand kicks. It took all day. My legs are shaking. Please come home.*
 
 Lee had read it on the barracks floor between sets of push-ups. Then he had folded it back along its creases, slowly, and laid it in the tin with the others, and done the rest of his push-ups.
 
 ---
 
-Gai was on the east stair when Lee came down to it at noon on the tenth.
+Tenten was on the east stair when Lee came down to it at noon on the tenth.
 
-He was always there. He had been there every day since April.
+She was always there. She had been there every day since the middle of April, when a Shell had fallen on her leg.
 
-His chair stood on the landing at the top of the stair where Lee had opened the gate, the wide stone landing where the east stair came up out of the galleries into the city, and Gai sat in it with a blanket over his ruined leg and a flask of tea, and watched the stair.
+She sat on a crate on the wide stone landing where the east stair came up out of the galleries into the city, the landing where Lee had opened the gate. Her leg stuck out in front of her in splints. Her last four blades lay in a row on a cloth, and she had a flask of tea, and she watched the stair.
 
-"You're late," said Gai.
+"You're late," said Tenten.
 
 "I am exactly on time."
 
-"You're late by my standards. My standards are higher than yours." Gai poured tea into the lid of the flask and held it out. "Drink this. Kakashi's coming."
+"You're late by his standards. His standards were higher than yours." She poured tea into the lid of the flask and held it out. "Drink this. Kakashi's coming."
 
-Lee took the tea and drank it. It was terrible. Gai made it with a spoon of honey and a spoon of something green that he said was good for the blood. Lee had been drinking it every day for twenty-five years.
+Lee took the tea and drank it. It was terrible. Gai had made it with a spoon of honey and a spoon of something green that he said was good for the blood. Tenten had never liked it either. She had made it every day since October.
 
 "Kakashi is coming here?"
 
-"Hotaru sent a runner." Gai looked down the long stair, into the galleries. "Two of the four are moving. She thinks they're coming up from the galleries, under the bowl, by the old channels. She thinks they're coming here."
+"Hotaru sent a runner." Tenten looked down the long stair, into the galleries. "Two of the four are moving. She thinks they're coming up from the galleries, under the bowl, by the old channels. She thinks they're coming here."
 
 Lee lowered the tea.
 
 "Why here?"
 
-"Because the stair comes up two hundred yards from the Gate Hall," said Gai. "Because the Reds held the Gate Hall yesterday, and one of them died finding that out. Because this is the other way in." He smiled at Lee, the wide bright smile Lee had known since he was twelve. "And because they know who's standing on it."
+"Because the stair comes up two hundred yards from the Gate Hall," said Tenten. "Because the Reds held the Gate Hall yesterday, and one of them died finding that out. Because this is the other way in." She looked at him sideways. "And because they know who's standing on it."
 
 ---
 
 Kakashi came up the spiral at the half hour, hands pocketed.
 
-He looked tired. He always looked tired, these days. Lee had known him for twenty-five years and had never once seen him look rested, but this was a different tiredness.
+He looked tired. He always looked tired, these days. In twenty-three years Lee had never seen him look rested, but this was a different tiredness.
 
 Lee had seen it on him since the folded worlds. Since the ice. Since he had carried a hundred and ninety Grass soldiers out of a closing dimension five at a time with his nose bleeding.
 
@@ -68,19 +68,19 @@ He paused on the top step and peered down.
 
 "Two?" he said.
 
-"Two," said Gai.
+"Two," said Tenten.
 
 "And us."
 
-"And us," said Gai. "The three of us. Like the old days." He tilted his head. "Well. The two of you. I'll supervise."
+"And us," said Tenten. "The three of us. Like the old days." She knocked on her splint. "Well. The two of you. I'll supervise."
 
-Kakashi's eyes rested on him a moment, on the chair, on the blanket over the ruined leg. Something passed over his face, too fast to read.
+Kakashi's eyes rested on her a moment, and then on the empty place beside her crate, where a fourth person would have stood. Something passed over his face, too fast to read.
 
-"You always supervised," he said. "Even when you were standing up."
+"He always supervised," he said. "Even when he was supposed to be fighting."
 
-Gai laughed out loud.
+Tenten laughed out loud.
 
-It was the laugh Lee had heard first at twelve, on a training field behind the Academy, the day Gai came across him alone at dusk, kicking a post with his shins raw and bleeding, and stopped, and asked him what he thought he was doing.
+For a breath Lee heard another laugh under it. He had heard that one first at twelve, on a training field behind the Academy, the day Gai came across him alone at dusk, kicking a post with his shins raw and bleeding, and stopped, and asked him what he thought he was doing.
 
 Lee had told him. Gai had laughed, exactly like that, delighted, and taken off his own weights, and started kicking the post beside him.
 
@@ -104,7 +104,7 @@ Lee went for the broad one.
 
 He did not open a gate.
 
-He had promised Sakura. He had promised Gai. He had promised his son, in a letter, in very small handwriting so the boy would have to work to read it. *No more gates for your father. The first one too. I promise.*
+He had promised Sakura. He had promised Kakashi. He had made a promise once beside a green vest on a hill, and broken it, and he did not mean to make a habit of that. And he had promised his son, in a letter, in very small handwriting so the boy would have to work to read it. *No more gates for your father. The first one too. I promise.*
 
 He went at the broad one with his hands and his feet.
 
@@ -130,15 +130,15 @@ Down below, Kakashi and the thin one were a blur of purple and white, so fast Le
 
 The broad one came up the stair at him.
 
-"Lee," said Gai.
+"Lee," said Tenten.
 
-His voice came from the landing above. Calm. Quiet.
+Her voice came from the landing above. Calm. Quiet.
 
 "Lee. Its left knee. You hit it there first. It's favoring it. Every time it steps up, it steps with the right. Every time."
 
 Lee looked. It was true. The broad one came up the next step with its right foot, and the next, and its left leg dragged behind a fraction.
 
-"When it steps," said Gai, "be there."
+"When it steps," said Tenten, "be there."
 
 The broad one stepped up with its right foot.
 
@@ -174,15 +174,15 @@ Lee sat down on the stair. His heart had stopped stumbling. It was going hard an
 
 "I saw."
 
-At the top of the stair Gai sat in his chair with the flask in his hands, and he was crying. Openly, without any shame at all, the tears running down his face into his smile, as he had cried at every one of Lee's fights since Lee was twelve.
+At the top of the stair Tenten sat on her crate with the flask in her hands, and she was crying. Openly, furiously, the tears running down her face into her scowl.
 
-"That was beautiful," he said. "That was the most beautiful thing I've ever seen. Lee. Lee, that was youth."
+"That was beautiful," she said. "Somebody has to say it. That was the most beautiful thing I've ever seen. Lee. That was *youth.*" She wiped her nose on the back of her hand. "I can't believe I said that."
 
 Lee laughed, which hurt his shoulder. He laughed anyway, sitting on the bloody stair with his arm hanging, until the tears came.
 
-"I'm thirty-seven, Gai."
+"I'm thirty-six, Tenten."
 
-"That's the youngest you've ever been," said Gai.
+"That's the youngest you've ever been," said Tenten. "He'd have said that, too."
 
 ---
 

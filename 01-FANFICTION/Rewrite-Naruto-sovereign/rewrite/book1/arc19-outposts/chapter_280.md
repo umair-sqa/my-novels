@@ -52,7 +52,7 @@ Saeko, wrapped in her furs, smiled and said nothing.
 
 Down at the table's foot, beside the witness's chair, the Rain envoy lifted her hand an inch or two off the table, no higher, and held it there.
 
-Kurotsuchi looked at her. Amane, Mifune had called her last night in the corridor; Kurotsuchi had heard it from two pillars away. A name, at last, after four months.
+Kurotsuchi looked at her. Amane, Mifune had called her last night in the corridor; Kurotsuchi had heard it from two pillars away. A name, at last, after eight months.
 
 "Rain," said Mifune. "For the held-back seat."
 

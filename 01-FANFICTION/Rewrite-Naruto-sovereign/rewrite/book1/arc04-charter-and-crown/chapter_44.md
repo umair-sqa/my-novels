@@ -26,7 +26,7 @@ Genta glanced up the slope at the cooking smoke, then back at the goat cropping 
 
 It was Kenzō's goat. If it wandered up into those tents, it would end up in a Cloud stew pot before noon, and Kenzō was already short enough on sleep.
 
-Genta hitched his breath, stepped across the stone, and grabbed for the frayed rope halter. His fingers brushed wet wool. The goat hopped a foot sideways. He lunged a second time, balancing the light in his left palm, and thick fingers clamped tight around his right arm above the elbow.
+Genta hitched his breath, stepped across the stone, and grabbed for the frayed rope halter. His fingers brushed wet wool. The goat hopped a foot sideways. He lunged a second time, balancing the light in his left palm, and thick fingers clamped around his right arm above the elbow.
 
 "Carrying a weapon over a border," a flat voice said. "That's a poor start to your morning."
 
@@ -34,7 +34,7 @@ Three men stood on the frost-stiff path. Gray field jackets, flak vests, steel f
 
 Two more Cloud men stood two paces behind him on the dirt road. Arms loose, thumbs hooked far clear of their belts, boots planted flat.
 
-"It's light," Genta said. His voice cracked straight up into a squeak, and heat ran hot up the backs of his ears. "It's just light. It's for my hands."
+"It's light," Genta said. His voice cracked up into a squeak, and heat ran hot up the backs of his ears. "It's just light. It's for my hands."
 
 "Four days ago I watched four people weave a wall out of just light," the captain said. "Stopped a hundred arrows cold in the meadow." His eyes dropped to the glow spilling pale between Genta's crooked fingers. "Put it out, son."
 
@@ -48,11 +48,11 @@ Behind them, the goat stepped back across the border stone onto Kōgetsu soil, d
 
 Inside the clinic, the wooden shutters stayed latched against the dawn wind, and the iron brazier had only just caught on dry pine chips. Woodsmoke hung thin beneath the scent of boiled willow bark.
 
-Kurogane lay propped on two folded blankets along the east wall, explaining to Karin why he could walk straight out the door.
+Kurogane lay propped on two folded blankets along the east wall, explaining to Karin why he could walk out the door.
 
 "Had worse from a bad oyster," Kurogane said. His big hands rested flat across his chest, though his lips had gone the color of cold stove ash.
 
-One cot down, Asa slept upright against a bundle of wool, both bandaged knuckles tucked beneath her chin. Hayato had gone home the afternoon before. Across from them, Kenzō sat bolt upright on a round stool against the planks, spine straight as a post, though gray hollows had dug themselves underneath both cheekbones since Founding Day.
+One cot down, Namie slept upright against a bundle of wool, both bandaged knuckles tucked beneath her chin. Hayato had gone home the afternoon before. Across from them, Kenzō sat bolt upright on a round stool against the planks, spine straight as a post, though gray hollows had dug themselves underneath both cheekbones since Founding Day.
 
 "You walk when you lift your own boots," Karin said, tying twine around a tin of salve.
 
@@ -62,19 +62,19 @@ One cot down, Asa slept upright against a bundle of wool, both bandaged knuckles
 
 Kurogane stared across the floorboards at his boots beside the stool. Neither boot moved. He dropped the back of his head onto the folded wool and blew a long breath at the rafters.
 
-Sasuke leaned against the doorframe with both arms folded across his coat. He had walked in for one reason, and it sat folded crisp inside his left sleeve: a courier's copy of a two-page protest Minato had sent from Konoha straight to the Rivers daimyō over sixty Cloud soldiers camped a quarter mile from a Fire ally.
+Sasuke leaned against the doorframe with both arms folded across his coat. He had walked in for one reason, and it sat folded crisp inside his left sleeve: a courier's copy of a two-page protest Minato had sent from Konoha to the Rivers daimyō over sixty Cloud soldiers camped a quarter mile from a Fire ally.
 
 The final line read like a dry jab from an old clerk. Parking an armed company on a neighbor's fence during an argument over whether that neighbor kept soldiers was an unusual way to win the point. Sasuke had read it on the toll-board bench before sunrise and laughed out loud, once, loud enough that Okabe had stared across his inkstone at him.
 
 He had not laughed out loud since Founding Day. He meant to toss the sheet across Kurogane's knees and watch the big man roar.
 
-He never reached his sleeve. Small sandals pounded across the yard dirt, the clinic latch slammed back against the wall, and Natsu tore inside at a full sprint, ramming straight into Sasuke's stomach.
+He never reached his sleeve. Small sandals pounded across the yard dirt, the clinic latch slammed back against the wall, and Natsu tore inside at a full sprint, ramming into Sasuke's stomach.
 
 "They took Genta," Natsu said, fists knotted hard in Sasuke's dark coat. "At the west stone. Cloud men. Over a goat."
 
 Every shoulder in the room went hard.
 
-Kenzō shot up off his stool, one hand jumping toward his ribs before dropping flat. Karin pivoted straight to her medicine shelf and hooked a strapped satchel off the peg. Kurogane heaved his chest three inches off the wool, cursed low under his breath, and dropped back flat with teeth gritted.
+Kenzō shot up off his stool, one hand jumping toward his ribs before dropping flat. Karin pivoted to her medicine shelf and hooked a strapped satchel off the peg. Kurogane heaved his chest three inches off the wool, cursed low under his breath, and dropped back flat with teeth gritted.
 
 "Okabe," Kenzō said, stepping forward into Sasuke's path. "Send for Okabe. Let the bench handle a citizen held over the line. It's the bench's job. If you run out there right now..."
 
@@ -84,7 +84,7 @@ The doorway already sat empty. Wind stirred dust across the floorboards where Sa
 
 Sasuke ran.
 
-Cold air whipped his hair back off his brow as he tore straight down the old west road. His strides blew dry frost straight off the wagon ruts, driving two Rain women backward into a frozen ditch with water jars clutched to their chests. Behind him someone yelled out across the yard, and heavy boots thumped into motion along the track. He did not look back.
+Cold air whipped his hair back off his brow as he tore down the old west road. His strides blew dry frost off the wagon ruts, driving two Rain women backward into a frozen ditch with water jars clutched to their chests. Behind him someone yelled out across the yard, and heavy boots thumped into motion along the track. He did not look back.
 
 Ahead, the west field opened flat beneath gray spring cloud. Up the brown Rivers slope, twenty paces beyond the border stone, the Cloud captain stood with a thick fist closed on the back of Genta's collar. His two men stood wide on either flank. Four more had come down from the white tents and stood in a loose row behind them, blades sheathed.
 
@@ -100,7 +100,7 @@ He lifted one thumb toward the rising ridge path. "Your Charter gets its turn to
 
 "I saw the goat."
 
-The heavy running behind Sasuke skidded to a halt at his back. Without turning his head, he counted them by breath and boot shuffle: twenty or more, Grass men poured straight out of the south camp, wood practice spears lifted in tight fists. They spread out in a ragged panting row across the Kōgetsu turf.
+The heavy running behind Sasuke skidded to a halt at his back. Without turning his head, he counted them by breath and boot shuffle: twenty or more, Grass men poured out of the south camp, wood practice spears lifted in tight fists. They spread out in a ragged panting row across the Kōgetsu turf.
 
 "Genta," someone breathed on the left.
 
@@ -108,9 +108,9 @@ The heavy running behind Sasuke skidded to a halt at his back. Without turning h
 
 Up the slope, all six Cloud shinobi shifted their front heels an inch wider across the brown grass.
 
-Hōjō tilted his scarred chin straight toward the wooden spear tips. "Well. That's a weapon."
+Hōjō tilted his scarred chin toward the wooden spear tips. "Well. That's a weapon."
 
-Heat slammed straight into Sasuke's left eye. It pressed against the bone inside his socket like a hand shoving forward from the dark. His molars ground together. The purple rings wanted to spin open, and every wire in his arms pulled tight toward the slope.
+Heat slammed into Sasuke's left eye. It pressed against the bone inside his socket like a hand shoving forward from the dark. His molars ground together. The purple rings wanted to spin open, and every wire in his arms pulled tight toward the slope.
 
 One blink, and Genta would be down here beside the goat while Hōjō gripped a lump of mud. No blade drawn, no bruise left on the boy, finished inside one breath.
 
@@ -132,15 +132,15 @@ When his eyes snapped back open, they sat black as ditch mud.
 
 He stepped clean over the border stone.
 
-All six Cloud shinobi froze straight down to their ankles. Behind him, the Grass line surged forward half a step; from far back down the rutted lane, Kenzō yelled out a hoarse warning that broke on the wind.
+All six Cloud shinobi froze down to their ankles. Behind him, the Grass line surged forward half a step; from far back down the rutted lane, Kenzō yelled out a hoarse warning that broke on the wind.
 
-Sasuke kept his stride sharp and even, marching straight up the muddy slope without slowing for a loose pebble. His arms swung empty away from his ribs. His shoulders sat high and stiff, eyes locked dead onto Hōjō's scarred cheek, never once dropping to the six pairs of boots framing the path. Wet iron sat on his back teeth. He walked straight into it anyway.
+Sasuke kept his stride sharp and even, marching up the muddy slope without slowing for a loose pebble. His arms swung empty away from his ribs. His shoulders sat high and stiff, eyes locked dead onto Hōjō's scarred cheek, never once dropping to the six pairs of boots framing the path. Wet iron sat on his back teeth. He walked into it anyway.
 
 He stopped close enough to smell lamp oil and salt pork soaked into Hōjō's vest.
 
-His left hand snapped out and closed tight around Genta's free wrist. The boy's pulse beat fast and thin beneath the cold skin, pale glow spitting weak sparks across Sasuke's knuckles.
+His left hand snapped out and closed around Genta's free wrist. The boy's pulse beat fast and thin beneath the cold skin, pale glow spitting weak sparks across Sasuke's knuckles.
 
-Then Sasuke thrust his bare right arm straight up between Hōjō's ribs and Genta's chin, palm upward, sleeve yanked back from the pale skin of his wrist.
+Then Sasuke thrust his bare right arm up between Hōjō's ribs and Genta's chin, palm upward, sleeve yanked back from the pale skin of his wrist.
 
 "You want someone to haul to Iron," Sasuke said, "take me."
 
@@ -162,15 +162,15 @@ Hōjō's hand opened and lifted clean off Genta's collar.
 
 "Then he walks."
 
-"He walks." Hōjō dropped his gaze to the bare wrist still thrust between them, held steady and stiff. A hard crease softened near the bottom of his cheek scar. "You'd have walked straight into that tent too."
+"He walks." Hōjō dropped his gaze to the bare wrist still thrust between them, held steady and stiff. A hard crease softened near the bottom of his cheek scar. "You'd have walked into that tent too."
 
 "Try me," Sasuke said.
 
 "My captain wrote back after Iron that you were mad," Hōjō said, rocking back on his heels. "At the summit, right before the war broke loose. I'll write tonight that he got you wrong. Haven't worked out which way yet."
 
-Sasuke lowered his arm, never taking his eyes off the captain's collar, and turned sharply on his heel with Genta's wrist still anchored in his fist. He marched the boy straight down the slick bank, boots cutting deep marks in the thawing clay.
+Sasuke lowered his arm, never taking his eyes off the captain's collar, and turned sharply on his heel with Genta's wrist still anchored in his fist. He marched the boy down the slick bank, boots cutting deep marks in the thawing clay.
 
-Twenty-two Grass men crowded right behind the gray marker stone, chests heaving, dirt splattered up their calves, wooden spears angled up toward the sky. Near the front edge stood Sagi's cousin, jaw thrust forward, wooden point dipped low and aimed straight up the Cloud slope. A tight grin pulled wide across his teeth.
+Twenty-two Grass men crowded right behind the gray marker stone, chests heaving, dirt splattered up their calves, wooden spears angled up toward the sky. Near the front edge stood Sagi's cousin, jaw thrust forward, wooden point dipped low and aimed up the Cloud slope. A tight grin pulled wide across his teeth.
 
 Sasuke shoved Genta cleanly across the stone first. Then he stepped over himself and planted both boots squarely in front of the lowered spear tip.
 
@@ -180,7 +180,7 @@ Sagi's cousin blinked once. "Lord, we heard they grabbed..."
 
 "I heard too." Sasuke's voice stayed low, though his eyes hit sharp enough that the man's front foot slid back an inch. "Nobody brings steel or wood to this stone. Cloud doesn't. Stone doesn't. Konoha doesn't. You don't either."
 
-His glare swept hard down the ragged line, catching face after face until every chest went still.
+His glare swept down the ragged line, catching face after face until every chest went still.
 
 "Mine least of all. Turn around and get back to the fields."
 
@@ -188,11 +188,11 @@ The dipped spear point hit the grass first. One by one, wooden shafts slanted do
 
 ---
 
-Midmorning sunlight broke through low cloud, softening the frost along the ruts into slick brown mud. Halfway up the old road toward the yard, Kenzō stepped straight into Sasuke's path and stopped dead.
+Midmorning sunlight broke through low cloud, softening the frost along the ruts into slick brown mud. Halfway up the old road toward the yard, Kenzō stepped into Sasuke's path and stopped dead.
 
-The older man had pushed out of the clinic far too soon. His face had gone as gray as Kurogane's lips back by the stove, one palm pressed flat against his ribs beneath his coat. Chest working hard for air, he blocked the track squarely.
+The older man had pushed out of the clinic far too soon. His face had gone as gray as Kurogane's lips back by the stove, one palm pressed against his ribs beneath his coat. Chest working hard for air, he blocked the track squarely.
 
-"You walked straight into sixty Cloud shinobi," Kenzō said. "By yourself. Hands hanging open."
+"You walked into sixty Cloud shinobi," Kenzō said. "By yourself. Hands hanging open."
 
 "Six," Sasuke said.
 
@@ -202,7 +202,7 @@ The older man had pushed out of the clinic far too soon. His face had gone as gr
 
 "That isn't the point."
 
-"It's the only point!" The line ripped out loud and hot enough that two crows tore straight off the fence rails behind them. Sasuke's face flushed tight along the cheekbones, and he refused to pull back a single word.
+"It's the only point!" The line ripped out loud and hot enough that two crows tore off the fence rails behind them. Sasuke's face flushed tight along the cheekbones, and he refused to pull back a single word.
 
 "You want me sitting in the yard waiting for Okabe's ink to dry while they drag Genta uphill? If I stood there arguing with clerks, he'd still be tied in a Cloud tent by dusk. Use my eyes, and every delegate at Mifune's table inks a report saying the founder broke his own term before sunrise. Tell me what was left."
 
@@ -210,17 +210,17 @@ The older man had pushed out of the clinic far too soon. His face had gone as gr
 
 "Then you'd have been king by lunch," Sasuke spat back.
 
-Kenzō stared straight at him without blinking.
+Kenzō stared at him without blinking.
 
 Neither spoke. The wind pushed dry straw across the ruts between their boots. Beside them, Genta stared down at his raw wrists, the light gone from his palms at last, hunched small between both men. Down the lane behind them, Kenzō's goat had trailed the line home, stepped up next to Sasuke's hip, and started chewing solidly on the edge of his left sleeve.
 
-Sasuke breathed hard through his nose twice, eyes pinned on Kenzō's bruised knuckles pressed hard into his coat ribs. His own hands stayed tight fists at his hips before his fingers finally loosened a crack.
+Sasuke breathed through his nose twice, eyes pinned on Kenzō's bruised knuckles pressed into his coat ribs. His own hands stayed tight fists at his hips before his fingers finally loosened a crack.
 
 "Go lie down," Sasuke said, lower now. "Before Karin drags you back inside by your ear."
 
 Kenzō held his stare one beat longer. Then he pivoted stiffly, kept one palm against his sore side, and climbed the lane carefully toward the clinic awning. He did not glance back once.
 
-Sasuke stood alone in the mud with Genta and yanked his frayed cuff out of the goat's teeth. A crumpled ball of paper came loose along with damp thread, soggy across two folds. Minato's polite two-page letter. Sasuke shook spit off the margin and smoothed the wet corners flat against his trouser leg.
+Sasuke stood alone in the mud with Genta and yanked his frayed cuff out of the goat's teeth. A crumpled ball of paper came loose along with damp thread, soggy across two folds. Minato's polite two-page letter. Sasuke shook spit off the margin and smoothed the wet corners against his trouser leg.
 
 A flicker of gray cloth up on the ridge path snagged his eyes.
 
@@ -230,7 +230,7 @@ The man wrote rapidly, stylus flicking across stone, eyes on the field and never
 
 Hatoji. The reading teacher.
 
-He laid one neat period at the foot of the slate, brushed chalk off his thumb onto his trousers, and raised his head straight across the width of the wet field. His eyes locked squarely on Sasuke's.
+He laid one neat period at the foot of the slate, brushed chalk off his thumb onto his trousers, and raised his head across the width of the wet field. His eyes locked squarely on Sasuke's.
 
 A small, even smile curled across Hatoji's mouth.
 

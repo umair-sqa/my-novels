@@ -76,7 +76,7 @@ Sakura dried her hands and read it standing up.
 
 It was in two columns, with the Mist names on the left in Okabe's hand and the ships and the shed numbers on the right in Natsu's. Saltglass had held two hundred and eighty people the night before. One hundred and ninety-four had come through the ring to the land. Twenty-five were still on the island, by Mei's harbor master's count, digging. Sixty-one were dead or missing.
 
-At the top of the left-hand column was *Nagisa, captain of the Kawasemi*.
+At the top of the left-hand column was *Shiori, captain of the Kawasemi*.
 
 Below her were eleven of her crew.
 
@@ -106,7 +106,7 @@ At the end of the ward she came to Sakura.
 
 Her eyes went out of the window to the slope going down to the Gate Hall, gold in the evening, and the little figures still going up and down it with stretchers.
 
-"Nagisa sailed for me in the war," she said. "She took a ship through Kiri's harbor chain on a night with no moon to get eighteen children out, and she was the only one who thought it could be done." She was silent a moment. "She tried to raise the sea at him. Suzu says. In the middle of all that fire."
+"Shiori sailed for me in the war," she said. "She took a ship through Kiri's harbor chain on a night with no moon to get eighteen children out, and she was the only one who thought it could be done." She was silent a moment. "She tried to raise the sea at him. Suzu says. In the middle of all that fire."
 
 "Suzu told me."
 
@@ -142,11 +142,15 @@ Sakura let her head go back against the wall.
 
 "I know. Shikamaru showed me the list."
 
-"Nagisa took a ship through a harbor chain in the war on a night with no moon. Mei told me. For eighteen children." She held her aching hands in her lap, palms up, in the dark. "I never knew that. I set the leg of a woman from her crew at ten this morning and never knew it."
+"Shiori took a ship through a harbor chain in the war on a night with no moon. Mei told me. For eighteen children." She held her aching hands in her lap, palms up, in the dark. "I never knew that. I set the leg of a woman from her crew at ten this morning and never knew it."
 
 He was quiet.
 
-Then he said it. She had known he would. She had known since four in the morning on the twentieth of March, when Noriko knocked on their door, and he had gone out with his coat.
+Then he said it. She had known he would. She had known since the dark before dawn on the twentieth of March, when Noriko knocked on their door, and he had gone out with his coat.
+
+"We were at Greenreach," he said. "Naruto and I. He told Kenzō he'd be back to see the rest, so we sat up all night beside a dead bull, waiting for him. By the time the runner found us, it was over."
+
+She waited.
 
 "I cut the thread," he said. "They came because I cut it. He told Kenzō. *Tell whoever cut my thread.* That's me."
 

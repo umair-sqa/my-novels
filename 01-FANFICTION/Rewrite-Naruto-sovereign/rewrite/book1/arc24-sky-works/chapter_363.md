@@ -174,7 +174,7 @@ She went into the next. And the next.
 
 ---
 
-They stood in the middle of the street, the five of them, and Hinata let the Byakugan come up one more time, and looked through every wall in the city at once.
+They stood in the middle of the street, the six of them, and Hinata let the Byakugan come up one more time, and looked through every wall in the city at once.
 
 She saw the houses. She saw the tables. She saw the cushions, the stools, the low benches, the one tall carved chair in a house at the end of a lane that must have belonged to someone who mattered. She saw a long hall in the middle of the city with three hundred seats in rows.
 

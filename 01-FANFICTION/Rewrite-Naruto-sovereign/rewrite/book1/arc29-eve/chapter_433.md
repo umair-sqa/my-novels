@@ -142,7 +142,7 @@ He had once traveled with people who spoke of worlds in numbers.
 
 A world was a field. Its people were yield. Its worth was what could be gathered from it, and when the count turned poor, it was finished.
 
-He had eaten at their tables. He had watched their children learn to walk on the floors of the great ships. He had stood beside men who could split a mountain with one hand and heard them talk about a harvest the way a farmer talks about rain.
+He had eaten at their tables. He had watched their children learn to walk on the floors of the long white halls. He had stood beside men who could split a mountain with one hand and heard them talk about a harvest the way a farmer talks about rain.
 
 He had left. Leaving had taken him longer than these two had been alive.
 

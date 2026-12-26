@@ -160,6 +160,6 @@ Chise knew him. Everybody who had ever been through the nineteenth ring knew him
 
 "Tamio," she said.
 
-Her mouth moved before her head caught up. She stood in the doorway with the boy's weight dragging at her arms and said his name, and it was the only word anybody had said out loud in that valley since the birds left.
+Her mouth moved before her head caught up. She stood in the doorway with the boy's weight dragging at her arms and said his name, and nothing in the valley moved at the sound of it.
 
 Tamio opened his eyes, and they were white.

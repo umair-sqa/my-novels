@@ -1,6 +1,8 @@
-# Chapter 19: The Marker
+# Chapter 22: The Marker
 
 Fumio had put on a clean shirt to set the last border stone, and he was already lying in the dirt in it.
+
+It was three days since the signing. They were at the top of the rise, a little way out of Minase, where the road went over into Fire.
 
 "Up," he said. "Up. A hair. Now to me. *Stop!*"
 

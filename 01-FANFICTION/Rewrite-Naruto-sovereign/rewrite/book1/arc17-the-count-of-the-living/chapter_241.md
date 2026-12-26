@@ -56,7 +56,7 @@ Behind them, more were coming. The whole lane was full of them. Beyond the lane,
 
 Kirie's hand began to burn.
 
-It started in the scar across her palm, the old one, from the night in the spring when the Count's brand had woken the first time and she had pressed her hand flat against the iron to stop it. It came up through the skin, hot and slow, until the ring of script stood out on her palm in faint gold lines.
+It started in the scar across her palm, the old one, from the morning at the Well when she had asked Sasuke to burn the Count's brand out of her. It came up through the skin, hot and slow, until the ring of script stood out on her palm in faint gold lines.
 
 She looked down at it.
 
@@ -136,7 +136,7 @@ Two of the Whites at the nearest fire saw her coming and stood up with their spe
 
 He was sitting on the ground with his back against the stone, the register open on his knees and a brush in his hand, writing.
 
-Sasuke stood beside him. His sword was sheathed now. His left eye had bled again; a dark line of it ran from the corner of the eye down to his jaw, and he had not wiped it. He watched the tree without blinking.
+Sasuke stood beside him. His sword was sheathed now. His left eye was narrowed against the light, and he had not wiped it. He watched the tree without blinking.
 
 Okabe looked up when Kirie's shadow fell on the page.
 
@@ -159,6 +159,10 @@ Then he took off his spectacles and wiped them, slowly, on his shirt, and put th
 "Ours," said Okabe. "Held. Counted." He stopped. "And then a name."
 
 "Each brand was laid on a person. One person. The Count's men wrote them down when they did it, in the household books. Every one of them. I've read the books." She heard her own voice going high and fast and could not slow it. "So the brand has a name at the end of it. It always did. The thread goes from her to the name."
+
+Okabe had put his thumb on the hook. "There are two strokes here," he said. "Two names. The one she holds, and..."
+
+"And the one she holds them by," said Kirie. "A brother. A mother. That's the one you lose if you tear it off." Her voice cracked. "So nobody tears it. We read."
 
 ---
 

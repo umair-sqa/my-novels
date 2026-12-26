@@ -18,15 +18,15 @@ Karin was out. A Grass woman had gone into labor at dusk, in the middle of the s
 
 Akane followed him. Snow took footsteps well if you put your weight on the outside of the foot. She had learned that at six, in a corridor with a sleeping guard at the end of it.
 
-He was on his knees beside Karin's cot. A long thin pick glinted in his fingers, worked into the lock of the plain wooden chest that lived under the cot. Karin slept on top of that chest every night. He was taking his time with it, turning by tiny degrees, his head tilted as if he were listening to the lock.
+He was on his knees beside Karin's cot. A long thin pick lay on the boards by his knee. The plain wooden chest that lived under the cot stood open in front of him, and he had a page tipped toward the snowlight. Karin slept on top of that chest every night. He was taking his time with it, one finger moving down the lines.
 
 "She keeps the bandages on the shelf," Akane said. "In case you came for bandages."
 
-He went still for half a breath. Then he drew the pick out, unhurried, tucked it away somewhere in his sleeve, and stood up with his book-reading smile on.
+He went still for half a breath. Then he laid the page back, unhurried, let the lid down, tucked the pick away somewhere in his sleeve, and stood up with his book-reading smile on.
 
 "I thought I heard a child crying in here," he said. "One of the small ones. Sometimes they wander."
 
-"Then you'd look on the floor. You were looking in the lock."
+"Then you'd look on the floor. You were looking in the box."
 
 "Was I?" He dusted the snow from his trousers. "Sleep well, Akane."
 
@@ -98,7 +98,7 @@ Sasuke filled the doorway.
 
 "I can't do both." Sakura's voice came through her teeth. Her hands had started shaking, and she shoved them harder into the girl's ribs to stop it. "Hold the bone back and open her throat at once? I'm nearly empty."
 
-Sasuke looked at the diamond on her forehead. His hand closed around the doorframe. The wood creaked beneath his fingers.
+Sasuke looked at the diamond on her forehead. His hand closed around the doorframe.
 
 "Use it."
 

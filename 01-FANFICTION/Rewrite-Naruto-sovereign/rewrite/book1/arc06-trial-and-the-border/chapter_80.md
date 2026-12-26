@@ -126,7 +126,7 @@ Then Kirie turned and limped off down the old road, and Toma went after her with
 
 It was the first of June. He had the book open on the table in the bench-house and Sasuke standing in front of it, and Naruto leaning on the doorframe trying to look like he wasn't listening.
 
-"Your season," Okabe said. "You've been off the land seventeen days since March. You have the rest of it. A season, keeper, to the day."
+"One season," Okabe said. "It starts the hour you step over that stone. June, July, August. To the day, keeper."
 
 "I know."
 
@@ -150,13 +150,19 @@ Kenzō was in the doorway behind Naruto. He'd been there for a while.
 
 Sasuke turned round.
 
-"I stopped a road man in the hollow. I tripped him flat. I can carry, I can cook, I can..."
+"I lost that stone to three men in patched coats," Kenzō said. "On my watch. Mina bled for it. Let me come. I want to meet whoever sent them."
 
 "You can hold the stone," Sasuke said. He said it quietly. "While I'm gone, somebody stands at the border and says who crosses. It's you."
 
-Kenzō stared at him. His face went red, then white, then very set.
+Kenzō's hand closed on the spear. Iron had given him a post once, and an order with it, and had taken the post away when he refused the order. He looked at Sasuke for a good while.
 
-"Fine," he said. "Fine. Then I'll hold it."
+"And if a village sends me orders?" he said. "Bad ones?"
+
+"Then refuse them."
+
+Something in the big shoulders came down. He bowed, the short stiff bow of an Iron guardsman, and it took him a moment to straighten up.
+
+"Then I'll hold it," he said.
 
 ---
 

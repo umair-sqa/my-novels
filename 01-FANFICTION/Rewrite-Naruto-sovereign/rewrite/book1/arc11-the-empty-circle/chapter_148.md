@@ -10,7 +10,7 @@ Dawn had given them a gray sky and a tide chart Kanoe corrected twice before Mis
 
 Spray licked the black rock. Gulls argued somewhere above the cliff. The air smelled of salt, wet rope, and the faint mineral heat Mei kept ready behind her teeth. Mist curled off the water in soft sheets that answered her without being asked.
 
-Farther along the cliff a fishing buoy knocked wood on wood with every swell. Ordinary coast noise. Mei filed it as cover and as a reminder that Mist villages still ate breakfast while she walked someone else's ledger into the dark.
+Farther along the cliff a fishing buoy knocked wood on wood with every swell. Ordinary coast noise. Mei took it for cover, and for a reminder that Mist villages still ate breakfast while she walked someone else's ledger into the dark.
 
 Shun waited a pace behind with sensing thrown wide and charcoal already smeared across his palm from rewriting ranges. Two Mist jonin held the skiff line. Chōjūrō kept the rear with his blade still sheathed and his ears pink from the cold.
 
@@ -140,7 +140,7 @@ She left the page for a breath and dealt with the crew. Lava dotted the oarlocks
 
 He did. North. Shallow. Same hitch. He counted the children still in the cave against the coats in the boat and came up even enough to make his mouth flat.
 
-Mei handed Kanoe the waxed book because Kanoe's eyes already knew its spine. Kanoe opened it with chained hands and found the last written leaf torn clean. Her mouth thinned further.
+Mei handed Kanoe the waxed book because Kanoe's eyes already knew its spine. Kanoe opened it with chained hands and found the last written leaf torn clean. She sucked in her cheeks.
 
 "They took the finish," Kanoe said. "Cowards always take the finish."
 
@@ -148,7 +148,7 @@ Mei picked up the loose page that had missed the tear. Spray had freckled it. Th
 
 She held it so Shun and Kanoe could see.
 
-A child list. Dates. Ferry windows. One name near the foot underlined twice in the same mild ink. A land child, age unmarked, route marked held for well, and beside that in a smaller line the recovery column left blank for good.
+A child list. Dates. Ferry windows. One name near the foot underlined twice in the same mild ink. *Riku.* A land child, age about nine, route marked held for well, and beside that in a smaller line the recovery column left blank for good.
 
 Shun's charcoal fingers smeared the thwart. "From the strip."
 
@@ -158,6 +158,6 @@ Kanoe's chains shifted. "I carried salt. I left that name off my table. She kept
 
 Shun pulled his clean pad from his belt and copied the line, the date and the ferry window onto the top sheet. He pressed his charcoal thumb beside it.
 
-"That one's mine," Shun said, voice flat. "I carry the copy to Okabe and Kirie, and I walk every quay roll until that name has a face."
+"He used to sit by me," Shun said. "The first winter, before there was a roll. He could copy anybody's writing. One day he wasn't there, and somebody said his people had moved on." His voice had gone flat. "That one's mine. I carry the copy to Okabe and Kirie, and I walk every quay roll until I find him."
 
 Mei pinned the page flat to the thwart with two fingers so spray could not take the Matron's mild hand, listing a child from the land who was never found.

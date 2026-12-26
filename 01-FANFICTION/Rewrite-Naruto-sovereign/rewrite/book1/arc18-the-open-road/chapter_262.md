@@ -12,7 +12,7 @@ Near dawn the fog came up out of the ground and swallowed it, and he lost it. He
 
 "Is it asleep?"
 
-Shun was quiet for a moment. "I don't think it sleeps like us," he said. "It's sort of always half asleep. And always half awake."
+Shun listened. "I don't think it sleeps like us," he said. "It's sort of always half asleep. And always half awake."
 
 Naruto was awake too. He came and sat by Sasuke in the gray light with a blanket round his shoulders, turning his hands over. The tips of his fingers were still the color of old moss.
 

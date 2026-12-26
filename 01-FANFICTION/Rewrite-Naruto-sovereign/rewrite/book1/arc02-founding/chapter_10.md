@@ -68,13 +68,13 @@ The tent breathed out together, a long rustling sound from people who had braced
 
 Kakashi read the ninth clause twice to himself before shaping a word aloud. Then he read it a third time, hoping his eye had skipped a character.
 
-"Nine. The keeper named in the terms shall live within the strip," he said. "He may leave for no more than one season in any year. Longer than that, and the land counts as having left his hand."
+"Nine. The keeper named in the terms shall live within the strip," he said. "He may leave for no more than one season at a time. Longer than that, and the land counts as having left his hand."
 
 Nobody laughed.
 
 Kakashi knew how village papers worked. Some orders hid a twist behind polite phrasing. He had carried one at thirteen that meant every blunt word printed on it, nothing kinder. This sheet belonged to the second kind. The two envoys had taken Madara's sixth line and strapped a calendar to it.
 
-One season. A long mission, a bad winter fever, a chase across two countries. Any single slip, and the land dropped out of Sasuke's grip, the deal tore open, and the man in the trees walked back out.
+One season. A long mission, a bad winter fever, a chase across two countries. Any single slip past the count, and the land dropped out of Sasuke's grip, the deal tore open, and the man in the trees walked back out.
 
 Across the canvas hall, Sasuke leaned against a back support post with Naruto crowding his elbow, both squinting at the second draft over a Cloud clerk's shoulder. Sasuke's eyes hit the foot of the sheet, jumped back to the top line, and stayed there. His thumb ground a crease into the clerk's margin.
 
@@ -128,7 +128,7 @@ Naruto's shoulders snapped up toward his ears. Sasuke spun on one heel, snatched
 
 Kakashi looked at the boy's tight mouth. Two days earlier he had seen Sasuke wake in that palanquin and drive his palm out through its lacquered side. Softening bad news would buy nothing here.
 
-"It means you live there every year," Kakashi said. "You leave for one season at most. A long mission, a war over the border, a slow winter trip home, and you've let go of the land."
+"It means you live there every year," Kakashi said. "You leave for one season at most, and then you stand on that ground again and the count starts over. A long mission, a war over the border, a slow winter trip home, one day too many, and you've let go of the land."
 
 He held Sasuke's dark stare. "You don't get to leave, Sasuke. For the rest of your life."
 

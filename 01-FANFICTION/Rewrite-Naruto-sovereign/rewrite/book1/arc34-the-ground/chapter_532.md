@@ -142,7 +142,7 @@ Kenzō met them at the door.
 
 "War room," he said. "Now. All of you."
 
-The war room was upstairs, past the register room, where the great painted map of the world lay on its table beneath the slate of the summoned. The Council was there. Shikamaru and Kakashi and Minato with his gray arm strapped against his chest.
+The war room was upstairs, past the register room, where the great painted map of the world lay on its table beneath the slate of the summoned. The Council was there. Shikamaru and Kakashi and Minato with his empty sleeve pinned.
 
 Akane. Hotaru in her chair by the window, very pale, her ruined eyes turned upward. And at the table's foot, standing with his hands folded into the sleeves of his long pale robe and his soft brown eyes on the painted map, Ishiki.
 
@@ -166,9 +166,9 @@ Nobody answered. Every face turned to Ishiki.
 
 The tall pale man stood looking down at the painted moon in the middle of the map, where somebody had drawn in white ink the outline of an old city that only the Hyūga's oldest scrolls described.
 
-"Because we took three of the Ten in a month," Ishiki said. "The Gate-Eater in the ring. The Gardener in the desert. The Choir under your feet. And because we took the Choir's leash off four thousand people with nothing but their own names."
+"Because we took three of the Ten in two months," Ishiki said. "The Gate-Eater in the ring. The Gardener in the desert. The Choir under your feet. And because we took the Choir's leash off four thousand people with nothing but their own names."
 
-He lifted his brown eyes to the room. "In ten thousand years of harvesting, the eldest has never lost three of the Ten. He will not lose a fourth fighting on ground that knows our names."
+He lifted his brown eyes to the room. "With the Judge, that is four. In ten thousand years of harvesting, the eldest has never lost four of the Ten. He will not lose a fifth fighting on ground that knows our names."
 
 He put one long finger on the painted moon.
 

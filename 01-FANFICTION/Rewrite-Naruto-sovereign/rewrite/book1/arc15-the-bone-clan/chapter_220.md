@@ -48,7 +48,7 @@ He found his place. He read the rest.
 
 When he finished nobody moved. Four hundred faces stared up at him. Okabe folded the paper and stood there on the bench, holding it, because he had no idea what to do next.
 
-Then an old woman near the front, a widow from the west lane whose name he knew from the register, Fumiko, sixty-eight, lifted her chin and looked straight up at the sky.
+Then an old woman near the front, a widow from the west lane whose name he knew from the register, Itsu, sixty-eight, lifted her chin and looked straight up at the sky.
 
 It was full noon, blue and empty. There was nothing up there to see.
 
@@ -132,7 +132,7 @@ Name. Age, if known. Where they came from, if known. Where they lived now. A lin
 
 He turned to the page he had left open on the thirty-first of March.
 
-*Haruka. Born, place unknown. Twenty years in the deep shaft of the Count's Well. Freed year one. Long-house, Kōgetsu. Teacher of the drill line. Mother of Akane, Ren, Hotaru.*
+*Haruka. Born, place unknown. Eleven years in the deep shaft of the Count's Well. Freed year three. Long-house, Kōgetsu. Teacher of the drill line. Mother of Akane, Ren, Hotaru.*
 
 And under it, the line for this year. Blank.
 

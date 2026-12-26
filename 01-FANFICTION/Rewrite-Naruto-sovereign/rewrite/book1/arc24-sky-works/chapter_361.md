@@ -12,7 +12,7 @@ Okabe sat over it in his coat with the lamp still lit, though it was light enoug
 
 Natsu put the tea down by his elbow and waited.
 
-"I was the witness," said Okabe, without looking up. "For the link. Three weeks ago. I wrote that Masu's anchors held." The tip of the brush trembled very slightly, just above the paper. "I didn't write that Seven's were poured in a hurry. Nobody asked me to. It was true, and I didn't write it."
+"I was the witness," said Okabe, without looking up. "For the link. Five weeks ago. I wrote that Masu's anchors held." The tip of the brush trembled very slightly, just above the paper. "I didn't write that Seven's were poured in a hurry. Nobody asked me to. It was true, and I didn't write it."
 
 "It wasn't the anchor," said Natsu. "It was a stone from the dark. Madara said so."
 
@@ -36,7 +36,7 @@ Hisame was in the long ward at the hospital, in the end bed by the window, and s
 
 Natsu stood in the doorway with his hat in his hands until she saw him.
 
-He had never spoken to her. He knew her the way everyone knew her: the last of the Yuki, who lived in an ice shed on the cold world and came through the ring twice a month with blue blocks on sledges, and said almost nothing. Her hands lay on the blanket in front of her, bound thick in white. A smell of burn salve hung over the bed.
+He had never spoken to her. He knew her the way everyone knew her: the last grown Yuki, who lived in an ice shed on the cold world and came through the ring twice a month with blue blocks on sledges, and said almost nothing. Her hands lay on the blanket in front of her, bound thick in white. A smell of burn salve hung over the bed.
 
 "Okabe wants me to read," he said. "This afternoon. I knew Rokurō to nod to. I knew Yuuto's name." He turned the hat round once in his fingers. "I need to know what to say."
 
@@ -62,9 +62,9 @@ He went out quietly.
 
 The rise above the long-house was where the land put its dead.
 
-It was a good place. You could see the whole of the valley from it, the river and the roofs and the bench-houses and Masu's forge smoking at Greenreach, and in the other direction the gray line of the hills going north.
+It was a good place. You could see the whole of the valley from it, the river and the roofs and the bench-houses and Masu's forge smoking at Tōgeshita, and in the other direction the gray line of the hills going north.
 
-There were fourteen stones on the rise already, low and plain, each with a name cut into it by Masu's boys. Two new holes had been dug at the end of the row that morning. The earth was heaped beside them, dark and damp.
+There were long rows of stones on the rise already, low and plain, each with a name cut into it by Masu's boys. Two new holes had been dug at the end of the row that morning. The earth was heaped beside them, dark and damp.
 
 By three o'clock, there were more people on the rise than Natsu had ever seen in one place outside a Council day.
 
@@ -160,7 +160,7 @@ Temari had come to the front. She stood between the crews and the graves with he
 
 Nobody spoke.
 
-For a moment nobody moved either. Natsu could hear the wind in the grass and the faint clink of Masu's hammer, far off down in Greenreach, where somebody had kept the forge going.
+For a moment nobody moved either. Natsu could hear the wind in the grass and the faint clink of Masu's hammer, far off down in Tōgeshita, where somebody had kept the forge going.
 
 Then Hisame stood up off her stool.
 

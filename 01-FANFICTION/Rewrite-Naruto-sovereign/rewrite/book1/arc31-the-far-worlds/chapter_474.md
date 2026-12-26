@@ -104,7 +104,7 @@ Then he picked up the girl, lamp and all, with his one good arm, and carried her
 
 His shoulder ached gray and numb for the rest of the night. It was the left. He was glad of that, later, though he could not have said why.
 
-Around midnight, Toki stopped thinking.
+After that, Toki stopped thinking.
 
 It was the speed. Live Wire ran in him and through him and he ran with it, ledge to spur to ledge, calling, calling, and the valley turned around him in white flickers and black gaps.
 

@@ -4,7 +4,9 @@
 
 "I haven't said anything yet," said Sasuke.
 
-There wasn't a hall in Minase that would hold them, so they had met in the mill yard, under the long roof where the sacks were kept dry. There must have been a hundred. They sat on grain and on the wall and on each other's carts. Tota was up in the rafters with his feet dangling. In the last row, on an upturned tub, sat the Raikage, with his arm across his knee and a very old woman asleep against his shoulder.
+It was the next afternoon, and everyone who could walk had come to have a look at the man who was going to be their keeper. There wasn't a hall in Minase that would hold them, so they had met in the mill yard, under the long roof where the sacks were kept dry.
+
+There must have been a hundred. They sat on grain and on the wall and on each other's carts. Tota was up in the rafters with his feet dangling. In the last row, on an upturned tub, sat the Raikage, with his arm across his knee and a very old woman asleep against his shoulder.
 
 Sasuke stood by the table with the assessor. He'd never minded a crowd when they were all trying to kill him.
 

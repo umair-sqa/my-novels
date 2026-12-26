@@ -2,13 +2,13 @@
 
 *5 July, year twelve. Before dawn to late afternoon, a hot white haze over the fields and no wind; the border stone, the crater at the trunk's foot, and a place that was nowhere at all.*
 
-Sasuke had done it once, in the spring, on a sack of grain.
+Sasuke had gone in and out of it himself. He had put something else in it once, in the spring, and that was a sack of grain.
 
-He had put the sack in and taken it out again, in the drill yard, with nobody watching. The sack had come back cold and smelling of stone dust. He had sat down on the drill-yard bench afterward with his head in his hands for an hour, because the left eye had felt as though someone had pushed a thumb into it from behind.
+He had put the sack in and taken it out again, in the drill yard, with nobody watching. The sack had come back cold and smelling of stone dust. He had sat down on the drill-yard bench afterward with his head in his hands for an hour, because the right eye had felt as though someone had pushed a thumb into it from behind.
 
 He had told only Naruto, and made him swear to keep quiet about it.
 
-It was a stupid thing to remember now, kneeling by the border stone in the dark before dawn with forty thousand people in the barley. But it was the only time he had done it, and it was all he had.
+It was a stupid thing to remember now, kneeling by the border stone in the dark before dawn with forty thousand people in the barley. But it was the only thing he had ever sent in without going along to mind it, and it was all he had.
 
 ---
 
@@ -88,9 +88,9 @@ Kirie read her name in the low steady voice. Karin, on her knees with her hands 
 
 He found the thread among forty thousand. He found where it went into the knot in Kaguya's chest. He pulled it free.
 
-And then he turned the eye.
+And then he turned the other eye, the right, which had the room behind it.
 
-It turned in his head like a key in a stiff lock. Pain went through the back of his skull, white and bright, and his vision on the left side folded in on itself. Out in the barley, the woman from the river farms bent in the middle, and twisted, and was gone.
+It turned in his head like a key in a stiff lock. Pain went through the back of his skull, white and bright, and his vision on the right side folded in on itself. Out in the barley, the woman from the river farms bent in the middle, and twisted, and was gone.
 
 There was a dent in the barley where she had been.
 
@@ -110,7 +110,7 @@ By sunrise he had taken a hundred.
 
 He did them one at a time at first. Then he found he could reach for two threads together, if their names were read close, and turn the eye once for both. Then five. Then ten.
 
-Every turn hurt. The pain built behind his left eye as water builds behind a dam, and the blood ran steadily down his cheek, and Sakura came and sat beside him and put two green fingers on his temple and kept them there.
+Every turn hurt. The pain built behind his right eye as water builds behind a dam, and the blood ran steadily down his cheek, and Sakura came and sat beside him and put two green fingers on his temple and kept them there.
 
 "I'm not healing it," she said. "I'm only keeping it from tearing."
 
@@ -146,11 +146,7 @@ He did not say anything at first. He dipped a rag in the bucket and wiped the bl
 
 The trunk was quiet that morning.
 
-Naruto's clones were still marking it, slower now, in shifts. Sakura's crater still lay open at its foot, the broken roots in the bottom crusted over with scabs of sage chakra. Kaguya stood in the seam, arms hanging, eyes half closed. She was mending. Sasuke could see it in the bark, crack after crack drawing slowly shut.
-
-But the pull on the sleepers did not come back.
-
-She was mending with what she had left. And every time Kirie read a name and Sasuke turned the eye, she had a little less.
+Naruto's clones were still marking it, slower now, in shifts. Kaguya stood in the seam, arms hanging, eyes half closed, while crack after crack in the bark drew slowly shut. The pull on the sleepers did not come back. She was mending with what she had left. And every time Kirie read a name and Sasuke turned the eye, she had a little less.
 
 ---
 

@@ -54,7 +54,7 @@ Ren's chalk scraped. "How many?"
 
 "Three. No, four. There's a fourth, very small, at the bottom." She narrowed her eyes. The tomoe turned. "Five."
 
-Shun opened his eyes. His single tomoe was pale and slow in the left one. "They're moving?"
+Shun opened his eyes. The two tomoe were pale and slow in the right one. "They're moving?"
 
 "They're moving."
 

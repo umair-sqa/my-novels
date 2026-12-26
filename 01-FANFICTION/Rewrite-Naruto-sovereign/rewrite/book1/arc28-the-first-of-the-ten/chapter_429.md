@@ -154,7 +154,7 @@ Sasuke had turned his head toward the moon too. His left eye narrowed, following
 
 Naruto laughed out loud, and it hurt his ribs, and he kept doing it.
 
-*His chakra is gone,* Kurama said. *All of it. I can't find a scrap.*
+*And the Judge's chakra is gone,* Kurama said. *All of it. I can't find a scrap.*
 
 "He's dead?"
 

@@ -48,6 +48,8 @@ Sasuke's hand went still against his hip.
 
 "Things made of chakra." Shikamaru underlined it. "That's the line."
 
+"Kamui's made of chakra too," said Sasuke, before anybody could ask it. "If I try to swallow him, he keeps the hole, and I get one back twice as wide. With the ring in it."
+
 Sasuke came off the wall. "Get to the point."
 
 "The rod holds what's thrown one breath and then gives it back. We need something that reaches him without giving the rod anything to hold." Shikamaru turned to the old man at the far end. "Ishiki. What's next?"
@@ -56,7 +58,7 @@ Sasuke came off the wall. "Get to the point."
 
 Ishiki shifted his stick between his palms.
 
-"The first trial ended when he received his answer. He has weighed your stones. He knows what they can stand and what they can't." He lifted his pale eyes. "The second trial is the ground. He will come down and weigh the strongest living things on this world. He will choose. He will measure."
+"The first trial ended when he received his answer. He has weighed your stones. He knows what they can stand and what they can't." He lifted his soft brown eyes. "The second trial is the ground. He will come down and weigh the strongest living things on this world. He will choose. He will measure."
 
 "Let him come," said Naruto. His chair scraped. "He's already picked this country. We should be standing in a line waiting when he lands."
 
@@ -142,7 +144,7 @@ Sakura folded her arms. Her voice was very even. "I treated what Naruto left. Yo
 
 "I don't," said Gai simply.
 
-He turned in his chair and grinned up at Lee, and Lee, who had been holding himself like a drawn bow, almost smiled back before he caught himself. Gai reached up without looking and patted the boy's arm twice, as he had patted it after a thousand training sessions in the rain, and turned back to the table.
+He turned in his chair and grinned up at Lee, and Lee, who had been holding himself like a drawn bow, almost smiled back before he caught himself. Gai reached up without looking and patted Lee's arm twice, as he had patted it after a thousand training sessions in the rain, and turned back to the table.
 
 The room heard it. Shikamaru saw it travel from chair to chair.
 
@@ -194,7 +196,7 @@ Shikamaru opened his mouth to say *we'll find one*, and didn't. He looked at the
 
 "We're still looking," he said.
 
-In eleven years at this table he had never once said that. He saw Mifune hear it.
+In eighteen years at this table he had never once said that. He saw Mifune hear it.
 
 ---
 

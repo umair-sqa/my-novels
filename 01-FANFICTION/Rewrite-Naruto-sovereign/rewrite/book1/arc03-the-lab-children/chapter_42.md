@@ -52,7 +52,7 @@ Gray frost stiffened the riverbank meadow at dawn, grass crunching under wet san
 
 Sasuke stood by the willow roots with his arms in his sleeves. Kenzō took the south mark tied with a red rag, and Hayato crouched east.
 
-Asa anchored the middle. Nine days earlier she had passed Purple out here with Kenzō watching, and she still braced her shoulders as if the frost might take it back. On the north side, Kurogane stamped heavy boots and blew into red fists.
+Namie anchored the middle. Nine days earlier she had passed Purple out here with Kenzō watching, and she still braced her shoulders as if the frost might take it back. On the north side, Kurogane stamped heavy boots and blew into red fists.
 
 "On my breath," Kenzō said. "Together this time."
 
@@ -60,7 +60,7 @@ Four palms slapped down on the frost. Pale light ran out from each wrist and cre
 
 A dome climbed over the meadow anyway, shivering over the frost for two breaths. Then a seam split down the north flank, and the shell cracked apart into flying sparks.
 
-Kurogane swung a fist at the sky and swore. Hayato tipped flat onto his back. Asa pressed bleeding knuckles to her mouth where frozen dirt had torn the skin.
+Kurogane swung a fist at the sky and swore. Hayato tipped flat onto his back. Namie pressed bleeding knuckles to her mouth where frozen dirt had torn the skin.
 
 "Again," Kenzō said.
 
@@ -242,7 +242,7 @@ Sasuke turned toward the western pines. Bare rock, empty sky.
 
 Natsu trotted up with plum juice smeared across his cheek and leaned his weight on Akane's hip. His fingers tapped Sasuke's pocket over the two tin caps.
 
-Near the center fire, Asa knelt over a broth pot with linen wound round her raw knuckles, laughing hard at something a Rain neighbor told her.
+Near the center fire, Namie knelt over a broth pot with linen wound round her raw knuckles, laughing hard at something a Rain neighbor told her.
 
 Natsu straightened and yanked Sasuke's sleeve.
 

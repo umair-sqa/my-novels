@@ -102,9 +102,9 @@ Naruto grabbed Sasuke's sleeve. "There has to be a softer way. Let me try sealin
 
 "I do not have ten breaths," Kirie said. Her heel scraped. Stone chips fell into the dark and took a long time to hit water. "Sasuke. You know fire that stays. Use it."
 
-Toma's boat hook clattered on the rim. He caught her free wrist with both hands. "I will hold you. I will sit on you. We wait for morning."
+Toma's boat hook clattered on the rim. He caught her free wrist with both hands. "I will hold you. I will sit on you. We wait it out."
 
-"Morning will still have the hitch," she said. "And I will have walked in my sleep."
+"Tomorrow will still have the hitch," she said. "And I will have walked in my sleep."
 
 Sasuke's eyes flicked to her palm, to the hole, to Madara on the far rim. The man in red armor watched without moving closer. His face gave nothing. He offered no third plan.
 
@@ -166,9 +166,9 @@ She laughed once, short, and then could not stop shaking.
 
 Toma's torn shirt hit her palm. Blood soaked through at once. Naruto's gold poured in after. The flesh stayed alive. The fingers stayed open.
 
-"I can keep it from rotting," Naruto said. His grin was gone. "I cannot make it a fist again before dawn."
+"I can keep it from rotting," Naruto said. His grin was gone. "I cannot make it a fist again."
 
-"Dawn is enough," Kirie said. Her voice sounded like her own again, rough, human, missing the mild weather.
+"Keeping it is enough," Kirie said. Her voice sounded like her own again, rough, human, missing the mild weather.
 
 Madara had come closer without sound. He stood three paces off, red armor dull with frost, both eyes ringed, the third shut. He studied her ruined palm as a man studies a broken tool.
 

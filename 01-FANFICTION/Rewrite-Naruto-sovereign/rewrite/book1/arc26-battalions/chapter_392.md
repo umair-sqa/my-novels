@@ -14,7 +14,7 @@ In the first month he'd fallen asleep twice. In the fourth he'd held it for an h
 
 "Again," said Kakashi, from the bench.
 
-Shun breathed out. Kakashi couldn't see chakra. He never had, without the eye he'd given back. But he could see Shun's shoulders, and his jaw, and the small muscle at his temple that jumped when he gathered, and he watched those.
+Shun breathed out. Kakashi couldn't see chakra. He never had, without the eye Madara took. But he could see Shun's shoulders, and his jaw, and the small muscle at his temple that jumped when he gathered, and he watched those.
 
 The temple jumped. Held.
 
@@ -52,15 +52,15 @@ By the next morning there was a letter on the Council table from the Hyūga elde
 
 "I know." Minato turned a page. "I'm telling you what's in it."
 
-Kurotsuchi had her boots on the chair rung again. Temari had her chin on her fist. Darui had brought a Cloud medic with him, a stooped woman with very clean hands who said nothing and wrote everything.
+Kurotsuchi had come in out of the sleet and still had it on her shoulders. Temari had her chin on her fist. Darui had brought a Cloud medic with him, a stooped woman with very clean hands who said nothing and wrote everything.
 
-"So it works," said Kurotsuchi. "One in three, your own paper says. The ones it doesn't work on go blind for a season, and one in a hundred go blind for good." She took her boots off the rung. "And it only works if Sasuke puts his fingers on your face."
+"So it works," said Kurotsuchi. "One in three, your own paper says. The ones it doesn't work on go blind for a season, and one in a hundred go blind for good." She sat forward. "And it only works if Sasuke puts his fingers on your face."
 
 "Yes."
 
 "Then the Council decides whose face."
 
-There it was. Kakashi had known it was coming since Kōji went dark three years ago; he had seen it in Shikamaru's slate before anybody said it aloud. He sat with his hands loose on the table and his plain eyes on Kurotsuchi.
+There it was. Kakashi had known it was coming since Kōji went dark three years ago; he had seen it in Shikamaru's slate before anybody said it aloud. He kept his plain eyes on Kurotsuchi.
 
 "A license," said Temari. She said it carefully. "A list. Each nation puts forward its names. The Council approves them. Sasuke lights who's on the list."
 
@@ -90,7 +90,7 @@ That afternoon he went down to the Leaf.
 
 The Hokage's office smelled as it had when he was a boy, of old paper and dust and sun on wood. The window behind the desk still looked out over the roofs to the stone faces on the cliff, and there were five of them now and room for a sixth, and Kakashi didn't look at the empty place.
 
-Minato was behind the desk. Kushina was on the window ledge with her feet drawn up. Two elders sat in the chairs along the wall, and one of them was Hiashi, very straight, with his hands folded on his knees.
+Minato was behind the desk. Kushina was on the window ledge with her feet drawn up. Two elders sat in the chairs along the wall, and one of them was Hiashi, very straight.
 
 "You'll stand with him," Minato said.
 
@@ -98,7 +98,7 @@ Minato was behind the desk. Kushina was on the window ledge with her feet drawn 
 
 "Against the Council."
 
-"Against a list." Kakashi stood with his hands in his pockets. "If the Council wants rules, I'll write them rules. Who can try. How long they train first. How we tell them the risk." He shrugged. "Rules for the method. Nobody's name on a list of who's allowed eyes."
+"Against a list." Kakashi hadn't sat down. "If the Council wants rules, I'll write them rules. Who can try. How long they train first. How we tell them the risk." He shrugged. "Rules for the method. Nobody's name on a list of who's allowed eyes."
 
 Hiashi spoke for the first time. His voice was very level. "Root kept such lists," he said. "On the other side."
 
@@ -114,7 +114,7 @@ Minato rubbed his forehead. He looked older than he had at the last Founding Day
 
 "It's a vest." Kakashi smiled under the mask. "I've got three."
 
-Kushina got down off the window ledge. She crossed the office and planted herself before him, hands on her hips, and studied his face for a while. Then she put her arms round him, hard, briefly, and let go and went back to the window, and didn't say anything at all.
+Kushina got down off the window ledge. She crossed the office and planted herself before him and studied his face for a while. Then she put her arms round him, hard, briefly, and let go and went back to the window, and didn't say anything at all.
 
 Going out he passed his own name on the duty board in the corridor. Somebody had already drawn a neat line through it.
 
@@ -173,6 +173,10 @@ She caught him on the road below the long house after the evening drill, in the 
 Kakashi looked at her a long moment in the dusk.
 
 "Safer for her than for anybody," he said. "It's her own eye. It only needs reminding."
+
+"The law says twelve."
+
+"For lighting. She was born lit." He waited. "Okabe would say you're right to ask, though. So ask her too. Twice, a day apart."
 
 ---
 

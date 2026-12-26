@@ -44,13 +44,13 @@ Zabuza grunted and cut the next one in half.
 
 All along the wall, the swords were working.
 
-He saw them in flashes, between his own swings. The girl, Nagisa, with Kiba's twin blades crackling blue, laying them flat against a Shell's chest and letting the lightning go: the stone split straight down the middle with a crack that shook the wall.
+He saw them in flashes, between his own swings. The girl, Ibara, with Kiba's twin blades crackling blue, laying them flat against a Shell's chest and letting the lightning go: the stone split straight down the middle with a crack that shook the wall.
 
 The small quiet one, Sen, sending Nuibari's long needle through five Shells in a row at the shoulder and then yanking the thread so they jerked together into a heap and fell back off the wall in a tangle.
 
 The huge one, Daikoku, cracking skulls with the hammer and splitting them with the axe, one-two, one-two, a woodcutter's rhythm.
 
-The old one, Uzushio, slapping Shibuki's blade down on the parapet where the climbers were thickest, so that the paper scrolls on its back went off all together in a roar of smoke and fire and broken rock.
+The old one, Torao, slapping Shibuki's blade down on the parapet where the climbers were thickest, so that the paper scrolls on its back went off all together in a roar of smoke and fire and broken rock.
 
 And the scarred one, Kōga, with Samehada.
 
@@ -104,7 +104,7 @@ He turned.
 
 Two figures were coming across the bare harbor floor from the north, where the land-road met the shore. Running, light, on the black mud between the stranded boats. Both of them pale.
 
-The boy's dark hair streamed behind him, and the woman's ice-pale braid. A slim boy in a green and white kimono. A young woman beside him in a coat with frost on its shoulders and white ice already crawling up her arms to the elbow.
+The boy's hair streamed loose behind him. The woman's was in a tight dark braid. A slim boy in a green and white kimono. A young woman beside him in a coat with frost on its shoulders and white ice already crawling up her arms to the elbow.
 
 Behind them, a seam of black was just closing in the air above the shore.
 
@@ -174,7 +174,7 @@ Haku looked up.
 
 "Yes." Haku's mouth curved. "Me too."
 
-Zabuza studied him without a word. Then at the shaking girl beside him, with her pale hair and her frozen arms. Then out at the harbor, full of the sea, and the town behind it with its narrow gray streets still standing, and the cliffs, and the storm shelters with six hundred children in them.
+Zabuza studied him without a word. Then at the shaking girl beside him, with her dark braid and her frozen arms. Then out at the harbor, full of the sea, and the town behind it with its narrow gray streets still standing, and the cliffs, and the storm shelters with six hundred children in them.
 
 He sat down on the wet stone next to Haku without saying anything.
 

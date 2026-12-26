@@ -28,7 +28,7 @@ Then he pulled it out, stepped back, and stood on the petal facing the old man w
 
 It looked back at him.
 
-Something had changed in its face since April. Sasuke saw it. A very small change. It had been looking at weather, on the trunk, a month ago. It was looking at him now. At him, at the dark one with the red eye and the pewter one. A man watches a dog so after it has bitten him once.
+Something had changed in its face since April. Sasuke saw it. A very small change. It had been looking at weather, on the trunk, a month ago. It was looking at him now. At him, at the dark one with the red eye and the pewter one. It was how a man watches a dog that has bitten him once.
 
 "You remember me," said Sasuke.
 
@@ -58,11 +58,11 @@ It waited.
 
 He called the storm.
 
-He had learned the first lightning from Kakashi at twelve, on a cliff in the wind, the summer before the exams. A sound like a thousand birds. His hand burning. Kakashi watching him over the mask, saying *Again* in the same tone Madara would use, years later, over the ice.
+He had learned the first lightning from Kakashi at twelve, on a cliff in the wind, the summer before the exams. A sound like a thousand birds. His hand burning. Kakashi watching him over the mask, saying *Again* in the same tone Madara would use, years later, from a woodpile.
 
 He had learned the second at sixteen, on a roof in the rain, with his brother watching. He had pulled the lightning down out of a thunderhead that day for the first time and dropped it on Itachi, and it had been the biggest thing he had ever done, and it had not been enough.
 
-The Storm Crown had grown out of that day. Out of Kirin. Out of the rain and the roof and his brother's face, after. Ten years of growing it. Thunderhead, the storm world, the Crown Eel.
+The Storm Crown had grown out of that day. Out of Kirin. Out of the rain and the roof and his brother's face, after. Twenty years of growing it. Thunderhead, the storm world, the Crown Eel.
 
 He had called it in front of half the alliance and in front of nobody, alone on a dead world's plain at night with no reason but to see if it would come.
 
@@ -161,7 +161,7 @@ On the petal round them the Hurricane Eye faltered. The great ring of wind and l
 
 Sasuke felt it begin. Through the thread. The cold blue-black thread that Naruto had tied to his chest at dawn in the Gate Hall, the last one. He felt the pull start at the other end of it. The long slow drink. Out of Naruto, through Naruto's wrist, into the old man's hand.
 
-And behind it, through Naruto, the others. Seventy million threads. The summoned. The four thousand. All of them, tied to Naruto, and the old man reaching for all of them at once, through him, as it had in April.
+And behind it, through Naruto, the others. A hundred million threads. The summoned. The four thousand. All of them, tied to Naruto, and the old man reaching for all of them at once, through him, as it had in April.
 
 Naruto's face had gone white under the sage marks. His eyes were on Sasuke.
 

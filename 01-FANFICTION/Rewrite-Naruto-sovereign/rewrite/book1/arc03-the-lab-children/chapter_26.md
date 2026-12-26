@@ -254,7 +254,7 @@ Then he crossed two paces and knelt on the mat beside Suzu, close to the frosted
 
 Suzu blinked once. The frost crept half an inch closer to his foot.
 
-"You stay here. I said it in the cellar in Rice, and I'm saying it again. All nine stay under my roof. I don't bend that for a vote, and I don't trade a kid for ink."
+"You stay here. I said it in the cellar in Rice, and I'm saying it again. I don't bend that for a vote, and I don't trade a kid for ink."
 
 Suigetsu rubbed the back of his neck. "Mizuchi's decent enough. Funayama isn't. If Mist puts wax on a bloodline claim, they want the ice behind their own wall."
 

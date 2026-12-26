@@ -1,10 +1,14 @@
 # Chapter 8: A Border That Holds
 
-"You'll have to walk behind," the assessor told him. "The court was very clear."
+"You'll have to walk behind," the assessor told him. "The Daimyō's court was very clear."
 
-"Then the court can come and carry the string," said Sasuke.
+"Then the Daimyō can come and carry the string," said Sasuke.
 
-Sasuke had slept two nights in a barn by the time the survey party caught up with him. They met on the southern road, at the edge of the land Madara had asked for, when it was barely light, stamping their feet: two land assessors from the Fire court with a box of old records, a surveyor from Rivers with a different box, and a couple of guards from each side who were trying not to stand near each other. Mei had a scarf over her hair. Gaara seemed not to have noticed the cold. Naruto had joined them at the last relay the night before and he was eating somebody else's rice ball.
+Sasuke had slept two nights in a barn by the time the survey party caught up with him. They met on the southern road, at the edge of the land Madara had asked for, when it was barely light, stamping their feet: two land assessors from the Fire court with a box of old records, a surveyor from Rivers with a different box, and a couple of guards from each side who were trying not to stand near each other.
+
+Mei had a scarf over her hair. She had told Minato that she wouldn't put her name to a field she'd never stood in. Gaara seemed not to have noticed the cold.
+
+Naruto had joined them at the last relay the night before and he was eating somebody else's rice ball.
 
 "Give me my coat back," he said.
 
@@ -146,7 +150,113 @@ He still had the end of the line. When Fumio came to take it from him, he'd woun
 
 ***
 
-Below their feet, a hundred spans down, the thing in the dark had heard them pass.
+Naruto waited until the others had gone in.
+
+Minase had lent them a barn for the night. Mei had been given the miller's spare bed, and Gaara was sitting up with the two assessors, going over their numbers. Naruto brought two bowls of soup outside, sat down on the barn step and gave one of them to Sasuke.
+
+"So you saw him," he said.
+
+"I told you I was going to."
+
+"What's he *doing* up there?"
+
+"Not much. When I got there he was trying to light a fire. He'd laid it wrong. There wasn't any air under it."
+
+"Madara Uchiha can't light a fire?"
+
+"He can light one. He can't keep it going. I don't think he ever had to before."
+
+Naruto started to laugh. Then he looked up at the ridge and stopped.
+
+"That kid said he had a cough. Is he really sick?"
+
+"I got hold of him by the front of his robe," said Sasuke. "There's nothing there. It was like picking up a coat."
+
+"You *grabbed* him?"
+
+"He said something about my brother."
+
+"And he let you?"
+
+"Yes."
+
+That seemed to worry Naruto more than anything else had.
+
+"Is he going to do it again?" he asked. "The moon?"
+
+"I asked him that. He said the treaty wouldn't stop him."
+
+"That's not a no."
+
+"I know it isn't."
+
+"So what's it all for, then?" Naruto waved his spoon at the fields, and the cart with the measuring line on it. "If he can do it any time he wants, why does he care who gets the farm?"
+
+Sasuke had known he would ask that.
+
+*So that when I am dead there will be something in the world with your name on it that you did not have to kill anyone for.*
+
+He had lain awake on it for two nights in this barn. He still didn't know if he wanted to thank him or hit him.
+
+"Ask him yourself," he said.
+
+"So he did tell you."
+
+"Yes."
+
+"Is it bad?"
+
+"No."
+
+"Then what is it?"
+
+Sasuke scraped around the bottom of his bowl. "You've got to go back and tell the Kage what I say to you."
+
+"I'm not asking for them!"
+
+"But you'd have to tell them."
+
+Naruto opened his mouth, and thought about it, and shut it again.
+
+"Yeah," he admitted. "I would." He put his bowl down between his feet. "Can I tell them he's sick?"
+
+"Yes."
+
+"And that he didn't say no?"
+
+"Tell them that first."
+
+There was a light on top of the ridge. It was very small. They both looked at it.
+
+"That kid takes him his supper," Naruto said. "He doesn't know who it is, does he?"
+
+"No."
+
+"Somebody ought to tell him."
+
+"He's lost his front teeth, Naruto. He's about six." Sasuke rubbed his eyes. "I'll tell him. I've got to work out how to say it."
+
+A cow was moving about on the other side of the wall. Naruto yawned until his jaw cracked.
+
+"I'm going over to the bend tomorrow with one of the assessors," he said. "Half of them can't read that notice, and the other half think it's a joke. We're going to tell everyone there's a meeting. You want to come?"
+
+"The road's out, down by the river. I said I'd have a look at it."
+
+"What you told that lady with the beans. That you want a place where you can sleep." Naruto glanced at him sideways. "Did you mean it?"
+
+"Yes."
+
+"So have you? Slept?"
+
+Sasuke had to think. He'd lain awake for a long time, both nights. But after that there had been the rain on the roof, and the cow, and then it had been morning.
+
+"Yes," he said. "I did, actually."
+
+He sounded surprised.
+
+***
+
+Up under the ridge, a hundred spans down, the thing in the dark had heard them pass.
 
 So many boots. It had waited for them with its cheek against the rock.
 

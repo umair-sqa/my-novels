@@ -14,7 +14,7 @@ Suzu sat. The turf was damp. The calf was grazing on the far side of the ford wi
 
 "Now what?"
 
-"Now nothing." Naruto sat down in front of her, cross-legged, with his gray right hand on his knee. "Don't do anything. Don't make the skin. Don't think about ice. Breathe however you breathe when you're asleep."
+"Now nothing." Naruto sat down in front of her, cross-legged, with his gray left hand on his knee. "Don't do anything. Don't make the skin. Don't think about ice. Breathe however you breathe when you're asleep."
 
 "I don't know how I breathe when I'm asleep."
 

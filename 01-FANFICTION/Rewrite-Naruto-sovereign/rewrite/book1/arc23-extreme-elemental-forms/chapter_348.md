@@ -132,7 +132,9 @@ Kurama said nothing.
 
 That was the strange thing. Naruto noticed it late, long after it had begun.
 
-Kurama talked. Kurama had always talked. He grumbled when Naruto ate too much, and he grumbled when Naruto ate too little, and he had opinions about the Raikage and about Sakura's cooking and about the color of the curtains in Naruto's house. At night, when Naruto lay awake, Kurama sometimes told him about the old man, about Hagoromo, in his low rough voice, until Naruto fell asleep.
+Kurama talked. Kurama had always talked. He grumbled when Naruto ate too much, and he grumbled when Naruto ate too little, and he had opinions about the Raikage and about Sakura's cooking and about the color of the curtains in Naruto's house, and about the songs Naruto sang to get his son to sleep.
+
+At night, when Naruto lay awake, Kurama sometimes told him about the old man, about Hagoromo, in his low rough voice, until Naruto fell asleep.
 
 Since they had come through the ring Kurama hadn't said a word.
 
@@ -183,5 +185,3 @@ The note under the ice stopped.
 It broke off with the breath half drawn. The silence after it was the loudest thing Naruto had ever heard.
 
 Then, a mile down, in the dark, so big that Naruto felt it in his whole body at once like a door the size of a mountain swinging open, something moved.
-
-Under the ice, something opened an eye.

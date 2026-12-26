@@ -26,7 +26,7 @@ Ten paces along the wall, Sasuke stood with his arms folded hard across his ches
 
 "You stay on this wall," said Shikamaru beside him, with the chalk slate under his arm. "You remember the order."
 
-"He took two off Four while we stood on the ground."
+"He took two off Four with me ten breaths away."
 
 "And this time we watch him take nothing." Shikamaru didn't raise his voice. "Hinata and Neji need clear eyes on the scale. Naruto goes out alone. You hold."
 

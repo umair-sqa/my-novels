@@ -8,7 +8,7 @@ She did it slowly. The last turn stuck to the lid with dried blood, and she wet 
 
 "Open it," she said.
 
-He opened it. The room swam, then settled. The window, the kettle, Sakura's face close to his with a crease between her brows. Behind all of it, faint and steady, the roads: twenty-three warm threads running out through the hall into the dark, and the forty gold points of the ring above the world.
+He opened it. The room swam, then settled. The window, the kettle, Sakura's face close to his with a crease between her brows. Behind all of it, faint and steady, the roads: twenty-three warm threads running out through the hall into the dark, and the thirty-seven gold points of the ring above the world.
 
 Two of the gold points were dim. Eight and Ten. Nine sat between them, cut off on both sides: the whole line from Eight to Nine and half the line from Nine to Ten, the part the Eater had swallowed, was a gap of nothing.
 
@@ -38,21 +38,21 @@ He nodded once. She let go.
 
 Station Eight smelled of damp leaves and smoke from the lamps. The tree in its round room had lost a third of its leaves to the cold of the last week, and two Enjin were sweeping them into a sack as Sasuke stepped out of the dark beside the anchor ring.
 
-Neither of them jumped. They had been seeing people step out of nothing for a year.
+Neither of them jumped. They had been seeing people step out of nothing for three years.
 
 "Uchiha," one said. A Stone man, gray stubble, a burn across the back of one hand. "Chief's up top. You want the hull?"
 
 "The hull."
 
-He went up the ladder shaft and through the lock, and the cold outside closed over him at once, dry and total. There was nothing to breathe out here.
+He went up the ladder shaft and through the lock, and the cold outside closed over him at once, dry and total. There was nothing to breathe out here but what he brought.
 
-He had a lungful from inside and the seal Ishiki had taught every station crew, the one that held a small skin of warmth close to the body, and that would have to be enough.
+He had the seal Ishiki had drawn for every station crew the night after the Eater died, the one that held a thin skin of warmth and air close to the body, and that would have to be enough.
 
 The world turned below him, blue and white and enormous. Above him the ring ran away in both directions, a thin gold road around the whole sky, stone after stone strung along it. To his left it ran bright to Seven, Six and on. To his right it ran three hundred paces and stopped.
 
 He crouched on the stone at the end of it and put his left eye on the gap.
 
-He could see where the road had been. A faint print of it, the shape the gold had held for a year, printed on the dark in a thread of old warmth.
+He could see where the road had been. A faint print of it, the shape the gold had held for three years, printed on the dark in a thread of old warmth.
 
 He reached into it with the eye. He took the frayed end of the line in his mind and drew it forward, one short stretch after another, laying it down along the old print.
 
@@ -108,11 +108,11 @@ He stood, and stepped into the dark behind his right eye.
 
 He went through the Kamui room and came out in Station Four's anchor deck, and the floor hit him.
 
-He had not fallen on a station floor in a year. Up here nothing fell. Up here people pushed off walls and drifted. He came out of the dark a little above the deck, and he dropped onto his knees with a crack that jolted up into his teeth.
+He had never once fallen on a station floor. Up here nothing fell. Up here people pushed off walls and drifted. He came out of the dark a little above the deck, and he dropped onto his knees with a crack that jolted up into his teeth.
 
 Everything on Four lay on the floor. Ropes hung straight down from their rings. A water skin had burst and spread across the boards.
 
-Along the anchor ring, eight Enjin lay on their bellies with their palms on the seal-steel, faces red with the strain, and Sasuke knew the one at the end by his shoulders before he saw his face. Kōsuke, Yoshie's brother. Twenty, maybe.
+Along the anchor ring, eight Enjin lay on their bellies with their palms on the seal-steel, faces red with the strain, and Sasuke knew the one at the end by his shoulders before he saw his face. Kōsuke, Yoshie's brother, with the burn showing through his beard.
 
 Sweat dripped off his nose onto the steel.
 
@@ -124,9 +124,9 @@ Sweat dripped off his nose onto the steel.
 
 Sasuke knelt beside him and put his own palm on the steel. He felt what the Enjin felt: the ring turning under their hands by the width of a hair every few breaths, the bolts in the floor grinding in their seats, a deep shudder running up out of the stone each time the pull came heavier.
 
-The chief of Four was a short Sand woman named Hanami, a cloth knotted over her hair. She was on one knee by the plate, holding herself up on the wall. Her arms shook.
+The chief of Four was Ōta, broad and slow, with the old burn along his jaw. He was on one knee by the plate, holding himself up on the wall. His arms shook.
 
-"Three's worse than us," she said. She jerked her chin at the plate. Its gold had gone a sick orange, and the little chime inside it rang three notes, paused, and rang them again, the long call, the one that meant a station could not hold on its own.
+"Three's worse than us," he said. He jerked his chin at the plate. Its gold had gone a sick orange, and the little chime inside it rang three notes, paused, and rang them again, the long call, the one that meant a station could not hold on its own.
 
 "Their chief's name is Junpei. He's been ringing that for four minutes. Five's holding. What is it."
 
@@ -174,7 +174,7 @@ Sasuke's knee slid on the stone. Behind him, along the ring, came a sound he fel
 
 He threw his left eye along the ring to Three. He saw it. The station hung lowest of the three now, the gold line at either side of it stretched thin as a hair. Inside, a slow wheel of light that was the anchor ring was turning against its bolts, faster, faster.
 
-He reached for its thread with the eye. He got it. He felt the whole station on the end of it, sixty-four people and a tree and a year's worth of stone, and he leaned back against the pull with everything behind the eye.
+He reached for its thread with the eye. He got it. He felt the whole station on the end of it, sixty-four people and a tree and three years' worth of stone, and he leaned back against the pull with everything behind the eye.
 
 It held for three heartbeats.
 

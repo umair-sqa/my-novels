@@ -1,4 +1,4 @@
-# Ember of the Fallen Leaf — Naruto v1.6.0 adoption
+# Ember of Konoha — Naruto v1.6.0 adoption
 
 Reviewed 24 December 2026 · 1.0.0 → 1.6.0 · **PROJECT AU**
 

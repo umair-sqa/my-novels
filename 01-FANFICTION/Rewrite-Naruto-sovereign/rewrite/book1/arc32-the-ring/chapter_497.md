@@ -48,7 +48,7 @@ Some had fallen since October, one at a time, and every one had cost the allianc
 
 Now nearly ninety of them rose off the moon together and went for the shield.
 
-Naruto watched them go. They were small at this distance, white sparks against the black, spreading as they climbed into a wide thin fan. He knew where each one would land. Forty stones. Two or three to every stone.
+Naruto watched them go. They were small at this distance, white sparks against the black, spreading as they climbed into a wide thin fan. He knew where each one would land. Thirty-six stones. Two or three to every stone.
 
 "Shikamaru," he said into the plate.
 
@@ -102,9 +102,9 @@ Then the next spark reached Station Twenty-Three, and the next reached Thirty, a
 
 The plates began to ring. All of them.
 
-He stood on the trench lip and listened to them. Every station chief on every stone, calling the war office, one after another, faster than Shikamaru could answer. *Twenty-Three, our ring is cooling.
+He stood on the trench lip and listened to them. Every station chief on every stone, calling the war office, one after another, faster than Shikamaru could answer. *Twenty-Three, our ring is cooling.*
 
-Thirty-Two, the light's going. Eighteen, Eighteen, they're on the hull, we need a team.* Eleven form teams went up to meet them. He heard Kurotsuchi's voice on one plate, and Darui's on another, and Lee's, high and fierce.
+*Thirty-Two, the light's going. Eighteen, Eighteen, they're on the hull, we need a team.* Eleven form teams went up to meet them. He heard Kurotsuchi's voice on one plate, and Darui's on another, and Lee's, high and fierce.
 
 It wasn't enough. He could see that from here. The gold was thinning everywhere at once, right around the world. The shimmer of the shield between the stones was fading in patches. Where it faded, small gray specks were already dropping through, falling toward the clouds below.
 

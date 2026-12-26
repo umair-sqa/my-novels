@@ -14,29 +14,39 @@ At six in the morning on the twelfth, it came down the south gallery to the Reds
 
 The Reds held the south mouth because the south mouth was the deepest. The south gallery ran down to the city through a long sloping tunnel, a quarter of a mile of it, and Shikamaru had put three Enjin walls across it one behind another and two thousand Reds behind the third.
 
-Akane commanded them. Tsugumi, who had raised her, had the front rank.
+Akane commanded them. Tsugumi had the front rank.
 
 She had found Akane at the gallery mouth at half past five, as the Reds were forming, and stopped before her a moment, short blades in their sheaths and her milky eye catching the lamplight.
 
-Tsugumi had been brought up from the Well beyond the ice with Akane's mother, when Akane was a child. After Haruka died she had been learning to stand where Haruka would have stood, slowly, the way someone learns a language late. She was better at it now than she had been.
+Tsugumi had left the Well in the same summer as Haruka, when Akane was sixteen. After Haruka died she had been learning to stand where Haruka would have stood, slowly, the way someone learns a language late. She was better at it now than she had been.
 
 "Stay at the back," Tsugumi said. "With the nine. Whatever happens at the front, stay at the back until I call."
 
 "I command the line, Aunt."
 
-"I know you do." Tsugumi touched her cheek, once, quickly, with two fingers, which she had never done before. "Stay at the back anyway." The nine stood with Akane at the rear, in the street at the gallery mouth, because that was where the nine always stood, together, in case they were needed together.
+"I know you do." Tsugumi touched her cheek, once, quickly, with two fingers, which she had never done before. "Stay at the back anyway."
 
-They had not been needed together since the Ashen Plain, four years ago.
+The nine stood with Akane at the rear, in the street at the gallery mouth, because that was where the nine always stood, together, in case they were needed together.
 
-At five, before the Mirror came, they had eaten together in the street, as they did every morning, sitting on the curb in a row in front of an empty house. Nine of them. Shun at one end with his one-tomoe eye half shut against the lamplight. Ren beside him, sleeves pulled over his hands, counting heads out of habit.
+They had not been needed together since the Hollow, two years ago.
 
-Hotaru, back from the crater floor, with her ruined eyes closed and her face turned up toward the bowl's silver lamps. And the other five, who had come out of the same lab under the same aqueduct, numbered, small, half dead, eighteen years ago, and had been a family ever since, because nobody else had wanted to be theirs.
+At five, before the Mirror came, they had eaten together in the street, as they did every morning, sitting on the curb in a row in front of an empty house. Nine of them. Shun at one end with his lit eye half shut against the lamplight. Ren beside him, sleeves pulled over his hands, counting heads out of habit.
+
+Hotaru, back from the crater floor, with her ruined eyes closed and her face turned up toward the bowl's silver lamps.
+
+Kaito and Daichi and Yuzu had walked over from the west galleries. Natsu had left a clerk reading for him and come with ink on his wrists. And Suzu had come down from the rim on the eighth with a folded coat over her arm, to tell them, and she had not gone back up yet.
+
+They had come out of the same cellars eighteen years ago, numbered, small, half dead, and had been a family ever since, because nobody else had wanted to be theirs.
 
 Akane was the second. She had always been the second. The first had died in the lab before any of them could remember her face.
 
 They had not talked much. They never did, in the mornings.
 
-When the bowl of rice went round and came back to Akane empty, she had put it down on the curb and held out her hands, left and right, and the nine had taken hands along the curb, all of them, for one breath. It was a thing they did. Nobody had ever asked why.
+Shinjirō's coat was on the curb between Akane and Ren. It smelled of strong tea. Suzu had given them his message, four words of it, and Ren had gone away behind the empty house for an hour, and Akane had sharpened a sword that was already sharp. *Tell them I was in time.*
+
+The nine had not asked what it meant. They had all been small once, and behind a door.
+
+When the bowl of rice went round and came back to Akane empty, she had put it down on the curb and held out her hands, left and right, and the nine had taken hands along the curb, across the coat, all of them, for one breath. It was a thing they did. Nobody had ever asked why.
 
 Then she had let go and gone to the line.
 
@@ -124,7 +134,7 @@ She thought about it, lying there.
 
 She thought about what she had left. The Ember Coat, which it had. Her fire, which it had. Her eyes. She had the Mangekyō now.
 
-She had taken her pattern four years ago in a burning well, on the Ashen Plain, holding the well's mouth shut with her own body while the Furnace Wolf screamed outside and the nine climbed out of the dark past her.
+She had taken her pattern two years ago in a burning well in the Sand, with her arms round a boy who had lost hold of the fire, and the nine on the rim shouting her name.
 
 Her eyes had changed in the fire. She had come out with a pattern like a flower with six petals, and with something else.
 
@@ -132,7 +142,7 @@ The red ribs. The arms.
 
 Susanoo.
 
-She had never shown it on the moon. She had only ever used it twice. On the land, at the Gate Hall steps, the night of the sleepwalkers, to hold the crowd back. And once on the Ashen Plain.
+She had never shown it on the moon. She had only ever used it twice. On the land, at the Gate Hall steps, the night of the sleepwalkers, to hold the crowd back. And once at the Hollow, the night after.
 
 The Mirror had not seen it.
 

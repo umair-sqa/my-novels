@@ -18,7 +18,7 @@ The east wall had been mended for thirteen years, and you could still see the pl
 
 It was low down on the left, a patch of newer stone the size of a cart, a little paler than the rest, where the masons had never quite matched the color.
 
-A boy of sixteen had come through that wall once, in a storm of black fire and purple bone, with five Kage at this same table and every samurai in Iron between him and them. Mifune had been standing three paces from where the boy had come through. He remembered the dust. He remembered the boy's face, very white, and both of his eyes bleeding.
+A boy of sixteen had broken up out of this floor once and gone out through that wall, in a storm of black fire and purple bone, with five Kage at this same table and every samurai in Iron between him and them. Mifune had been standing three paces off. He remembered the dust. He remembered the boy's face, very white, and both of his eyes bleeding.
 
 He had thought, that day, that he was watching the end of the world begin.
 
@@ -150,7 +150,7 @@ She had not opened it. She was holding it closed, in both hands, and looking out
 
 "You signed one character," he said.
 
-"It's my name." She turned her head. Under the gray hood her face was younger than he had thought: thirty, perhaps, with a burn scar along her jaw that she did not hide. "Nobody's asked it. In four months, at that table, nobody's asked it once."
+"It's my name." She turned her head. Under the gray hood her face was younger than he had thought: thirty, perhaps, with a burn scar along her jaw that she did not hide. "Nobody's asked it. In eight months, at any table, nobody's asked it once."
 
 Mifune bowed to her, as he would have bowed to a Kage.
 

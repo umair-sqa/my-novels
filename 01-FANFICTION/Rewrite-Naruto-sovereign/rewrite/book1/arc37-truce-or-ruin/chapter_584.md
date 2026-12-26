@@ -70,7 +70,7 @@ The sandals, side by side at the lip of the gallery, toes out.
 
 And beside them, on the floor, the three of them.
 
-Hashirama sat with his back against the rock, gray and cracked all over, with ash pooled round him. He had come up the stair. He had carried them. He had nothing left in him to stand with, and he sat with his long legs out in front of him head resting back on the stone, eyes half shut.
+Hashirama sat with his back against the rock, gray and cracked all over, with ash pooled round him. He had come up the stair. He had carried them. He had nothing left in him to stand with, and he sat with his long legs out in front of him, head resting back on the stone, eyes half shut.
 
 Sasuke sat beside him with Naruto across his lap.
 
@@ -156,11 +156,11 @@ Hashirama breathed slowly against the rock, if a summoned body breathed. Out bey
 
 "Itachi," said Sasuke after a while, without moving. "Did you see him? Down there?"
 
-"He's in the bowl," said Kakashi, with his eyes shut. "With the others. He carried Jiraiya down. Jiraiya's legs are gone. They're both laughing about it." A pause. "His message for you is that he'll wait."
+"He's in the bowl," said Kakashi, with his eyes shut. "With the others. He carried Jiraiya in from the trunk. Jiraiya's legs are gone. They're both laughing about it." A pause. "His message for you is that he'll wait."
 
 Sasuke closed his eyes.
 
-Sakura watched his throat move once. She knew that message. Itachi had said it before the fight, in the bowl, and again from the crater floor with two fingers raised, and here it was again, carried up the spiral by Kakashi, who had brought word from the dead before.
+Sakura watched his throat move once. She didn't know what the message meant, but she could see that he did, and that he had been told it before.
 
 Wait for what, she wanted to ask. For the release. For the moment the jutsu let each of them go. Orochimaru held the thread, and Orochimaru was asleep somewhere in the bowl with his head on a rolled cloak.
 

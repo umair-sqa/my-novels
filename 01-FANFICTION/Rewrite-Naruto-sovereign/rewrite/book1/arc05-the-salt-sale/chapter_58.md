@@ -132,7 +132,7 @@ Six of them had a sealed copy strapped across their backs.
 
 The real one stood by the desk with ink on his chin.
 
-"Suna," he said, pointing. "Stone. Cloud. Mist. The land. And you stay here for Dad." The sixth clone saluted. "Noon. Everybody hands it over at noon. If one of you gets there early, sit on a wall till the bell."
+"Suna," he said, pointing. "Stone. Cloud. Mist. The land. And you stay here for Dad." The sixth clone saluted. "Noon, two days from now. Everybody hands it over at noon. If one of you gets there early, sit on a wall till the bell."
 
 "What if Cloud won't take it?" one of the clones asked.
 
@@ -140,7 +140,7 @@ The real one stood by the desk with ink on his chin.
 
 They went out of the window one after another into the snow. Minato watched them go with his tea in his hand.
 
-At noon, five clones in five countries handed over five scrolls and popped. Their memories landed in Naruto's head one after another, five strange desks and five sets of hands, and he had to sit down on the windowsill. The sixth clone handed its copy to his father across the desk, bowed badly, and popped.
+Two days later, at noon, five clones in five countries handed over five scrolls and popped. Their memories landed in Naruto's head one after another, five strange desks and five sets of hands, and he had to sit down on the windowsill. The sixth clone handed its copy to his father across the desk, bowed badly, and popped.
 
 At two, the council met. Homura stood and moved that the Leaf's seal be struck from the joint envoy's letter, for sending village records abroad without the council's leave.
 

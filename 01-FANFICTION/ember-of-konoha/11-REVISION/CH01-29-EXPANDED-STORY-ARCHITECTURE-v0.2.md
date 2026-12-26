@@ -1,10 +1,12 @@
- Negotiate the full restitution obligations in F04 as the price of long-term cooperation. Establish audit scope, evidence, deadlines, restricted access, disputes and oversight. Recognize Sasuke as Clan Chief and Ren as Clan Elder with internal authority. Keep pardon and actual handovers separate (F84). |
+# Ember of Konoha — Expanded Opening Architecture
 
 **Version:** 0.2  
 **Status:** Active structural architecture; Arc I rewritten as v0.3 on 2026-12-26; no chapter approval implied  
 **Working branch:** `rebuild/ember-arc-01`  
 **Supersedes:** `CH01-20-RESTRUCTURING-PLAN-v0.2.md`, `CH02-20-DYNAMIC-STORY-ARCHITECTURE-v0.1.md`, and the earlier 20-chapter sequence for planning purposes  
 **Target:** 29 chapters for the arrival, restitution, recovery, and Hikari-awakening opening movement
+
+**Master roadmap:** [Four sagas and 17 arcs](../04-ARC-ROADMAP.md), approved for structural classification on 2026-12-26. This document supplies the detailed plan for Arcs I–V. Arcs I–IV form Saga I, and Arc V opens Saga II. No chapter approval or drafting authorization follows from the roadmap. The detailed Chapter 9 entry and F04/F84 remain governing for the restitution compact.
 
 ## 1. Why the chapter count is expanding
 

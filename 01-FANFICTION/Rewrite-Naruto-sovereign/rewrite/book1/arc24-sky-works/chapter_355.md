@@ -1,6 +1,6 @@
 # Chapter 355: Breathing Room
 
-*28 April to 1 May, year fifteen. The old cold store under the north lane at Greenreach, sealed, for three days and three nights.*
+*28 April to 1 May, year fifteen. The old cold store under the north lane at Tōgeshita, sealed, for three days and three nights.*
 
 Temari had flown over a dozen worlds by now and fought on four, and she had never in her life counted so many bricks in one ceiling.
 
@@ -22,15 +22,15 @@ Yamato raised a hand, fingers spread, and pushed it slowly through the air in fr
 
 ---
 
-The cold store was forty feet long and twelve wide, dug into the clay under the north lane and lined with fieldstone, with a barrel roof of brick. Masu's boys had built it nine years ago for the Greenreach apples.
+The cold store was forty feet long and twelve wide, dug into the clay under the north lane and lined with fieldstone, with a barrel roof of brick. Masu's boys had built it nine years ago for the village's apples.
 
 It still smelled of them, faintly, under everything else.
 
-Yesterday morning the five of them had climbed down the ladder into it, and Masu had come down after them with a lamp and walked the length of it once, slowly, touching every seam. Then she had climbed back up and sealed the hatch. Temari had heard the bolts go home.
+That morning the five of them had climbed down the ladder into it, and Masu had come down after them with a lamp and walked the length of it once, slowly, touching every seam. Then she had climbed back up and sealed the hatch. Temari had heard the bolts go home.
 
 Then a soft thud, and another, as two of Masu's boys laid a door of seal steel over the hatch and Masu poured her own iron round its edge.
 
-"Three days," Shikamaru had said in the Council room, two weeks ago, with his feet on the table. "Five people, one room, no air from outside. If you can do three days in a cellar at Greenreach, we'll talk about a week in the sky."
+"Three days," Shikamaru had said in the Council room, two weeks ago, with his feet on the table. "Five people, one room, no air from outside. If you can do three days in a cellar at Tōgeshita, we'll talk about a week in the sky."
 
 "And if we can't?" Temari had said.
 
@@ -44,7 +44,7 @@ There were five of them.
 
 Temari, for the wind. She had brought nobody else from Sand. Gaara had wanted to send twenty. She had told him that if she couldn't do it alone, twenty of her people would just make twenty times the breathing.
 
-Yamato, for the wood. He had grown the tree the first morning, in a long wooden box of dark Greenreach soil that two of Masu's boys had lowered down the ladder on ropes. He had knelt beside the box with both palms flat on the soil and his eyes shut.
+Yamato, for the wood. He had grown the tree as soon as the hatch was shut, in a long wooden box of dark Greenreach soil that two of Masu's boys had lowered down the ladder on ropes. He had knelt beside the box with both palms flat on the soil and his eyes shut.
 
 Temari had watched the earth crack and a green shoot come up out of it, and thicken, and lift, and put out branches. By noon it was as tall as a man and as thick as a woman's wrist. It had broad flat leaves the size of her palm, glossy on top and pale underneath.
 

@@ -14,7 +14,7 @@ Karin shook the glass, wiped it on her apron and tried again under the girl's ar
 
 "Fish are fine."
 
-Eight days since the trial, and the hunt for the swordsman had come to nothing. Chōjūrō's people had dragged the river below the second ferry and walked both banks to the Rain line. Sasuke had gone out twice himself, a day each time, and come back with less of his clause left and nothing to show for it.
+Eight days since the trial, and the hunt for the swordsman had come to nothing. Chōjūrō's people had dragged the river below the second ferry and walked both banks to the Rain line. Sasuke had gone out twice himself, a day each time, and come back with mud to the knees and nothing to show for it.
 
 Shikamaru had gone home with the Leaf minute in his jacket, and word had come back four days later that Homura was confined to his house while the Hokage read it.
 
@@ -24,11 +24,11 @@ Karin put two fingers on the inside of Suzu's wrist. The pulse was steady and sl
 
 "I ate."
 
-"Hibiki ate. You sat next to him and moved the bowl." Karin let go of the wrist. "He told me. He thinks you're dying. He's started being nice to you."
+"Hibiki ate. You sat next to him and moved the bowl." Karin let go of the wrist. "She told me. She thinks you're dying. She's started being nice to you."
 
 Suzu's mouth twitched. She smoothed it away before it could get anywhere.
 
-The clinic was quiet in the middle of the day. Mio's grandson was asleep on the far cot with his broken arm splinted across his chest. Through the open shutter Karin could hear Kaji's saw down at the lockhouse and somebody laughing by the wells.
+The clinic was quiet in the middle of the day. Old Hamada's grandson was asleep on the far cot with his broken arm splinted across his chest. Through the open shutter Karin could hear Kaji's saw down at the lockhouse and somebody laughing by the wells.
 
 Suzu turned the edge of the blanket over and over in her fingers. Frost ran along the hem behind her thumb and melted.
 
@@ -170,9 +170,9 @@ He pushed off the wall.
 
 "I'm going to bring her here." Sasuke was already at the door. "As a witness. This bench can write it however it wants."
 
-"Clause nine," Okabe said sharply. "You've had four days off the land this season already."
+"Clause nine," Okabe said sharply. "The count starts the moment you cross that stone."
 
-"Then count them."
+"Then count."
 
 He went out. Kenzō scrambled up off the step to get out of his way.
 

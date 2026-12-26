@@ -40,7 +40,7 @@ Yuzu took the good one. Daichi picked up the other and turned it so the fireligh
 
 A sound came out of Shinjirō, low and rough, more cough than laugh. The spoon stopped against the side of the pot.
 
-Both twins swung around to stare at him.
+They both swung around to stare at him.
 
 "What?" Daichi said.
 
@@ -54,9 +54,9 @@ Yuzu snorted into her sleeve. Daichi pushed the chipped bowl at her and took the
 
 ---
 
-At lamp-lighting in Shinjirō's row house, the other two were out on duty, one on the east watch, one on the evening patrol with the Reds. Their bowls sat stacked against the wall with their spoons laid across the top.
+At lamp-lighting in Shinjirō's row house, the other two were out on duty, Akane on the evening patrol with the Reds and Ren at the bench. Their bowls sat stacked against the wall with their spoons laid across the top.
 
-Some nights Suzu came to eat with Hisame, when the cold store closed late and Hisame said the girl needed feeding by somebody besides herself. Then there were five at the table and two more on the bench, and the twins fought over who sat next to Suzu because her side of the table stayed cool in summer.
+Some nights Suzu came to eat with Hisame, when the cold store closed late and Hisame said the girl needed feeding by somebody besides herself. Then there were five at the table and two more on the bench, and Daichi and Yuzu fought over who sat next to Suzu because her side of the table stayed cool in summer.
 
 Shinjirō kept the extra bowls clean whether anyone came or not.
 
@@ -90,7 +90,7 @@ Shinjirō set the spoon across the pot and wiped his palms on the cloth at his b
 
 Shinjirō took the latch himself.
 
-Okabe stood on the step with a document case under his arm and his collar fastened up under his chin. Ren was a pace behind him with his hands empty. Ren's eyes went once around the room, as they always did: the fire, the table, the twins, the stacked bowls against the wall. Then they came back to Shinjirō and stayed there.
+Okabe stood on the step with a document case under his arm and his collar fastened up under his chin. Ren was a pace behind him with his hands empty. Ren's eyes went once around the room, as they always did: the fire, the table, Daichi and Yuzu, the stacked bowls against the wall. Then they came back to Shinjirō and stayed there.
 
 "May we come in?" Okabe asked.
 
@@ -186,7 +186,7 @@ His thumb went to the side of his first finger and rubbed there. The skin was th
 
 "The smell of it?"
 
-That was Ren. Shinjirō turned his head a little toward the young man, and Ren looked down at his own knees.
+That was Ren. Shinjirō turned his head a little toward his son, and Ren looked down at his own knees.
 
 "In the throat," Shinjirō said. "In the eyes. Everything tasted of it."
 
@@ -250,13 +250,13 @@ Okabe nodded and went on down the lane with his case under his arm. Ren turned o
 
 Shinjirō shut the door.
 
-He stood with his palm flat on the latch a while after it clicked. Through the boards he could hear the twins coming back up the lane, still arguing, their steps so close together they sounded like one person with too many feet.
+He stood with his palm flat on the latch a while after it clicked. Through the boards he could hear the two of them coming back up the lane, still arguing, their steps so close together they sounded like one person with too many feet.
 
 He took his hand off the latch and went to lift the lid on the millet.
 
 ---
 
-The twins came in with an armload of wood each and dropped it by the fire in two loose piles. They ate with their elbows touching and their feet going under the table, and he divided the millet into even portions and watched each one empty.
+Daichi and Yuzu came in with an armload of wood each and dropped it by the fire in two loose piles. They ate with their elbows touching and their feet going under the table, and he divided the millet into even portions and watched each one empty.
 
 "You're counting again," Daichi said.
 

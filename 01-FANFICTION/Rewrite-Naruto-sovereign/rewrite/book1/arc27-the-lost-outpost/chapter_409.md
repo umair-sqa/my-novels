@@ -142,7 +142,7 @@ He went silent. She began to think she had lost him.
 
 Kurotsuchi lay very still.
 
-*In the morning the hill was white,* said Tamio. *By noon it was a tree.*
+*In the morning the hill was white,* said Tamio. *By noon it was a tree. We all went up to look at it, the whole outpost, with the children on our shoulders. Nobody thought of the ring.*
 
 ---
 

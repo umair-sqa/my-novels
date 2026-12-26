@@ -54,7 +54,7 @@ Akane looked down at the five.
 
 Shun was quiet for a moment.
 
-"Hotaru says one of them turned its head last night," he said. "When the bay opened. On the land. A thousand miles away. One of them turned its head toward the Gate Hall."
+"Hotaru says one of them turned its head last night," he said. "When the bay opened. On the land. Two hundred thousand miles off. One of them turned its head toward our arch."
 
 ---
 
@@ -128,9 +128,9 @@ Small. Warm. Waiting.
 
 *Let it come,* Tsugumi had said.
 
-She thought of the burning well on the Ashen Plain, four years ago. She had been alone in it. The fire had risen from the earth round her, white and roaring, and she had been certain she would die there, and she had reached into the fire with her own and taken hold of it, and something in her eyes had opened like a flower.
+She thought of the burning well in the Sand, two years ago. The fire had come up round her, white and roaring, and inside it a boy had lost hold, and she had put her hand flat between his shoulders.
 
-Six petals. She had walked out of the well with her coat smoking and her eyes running blood and a new thing in them.
+*Put it down,* she had told him. *Let it go past you.* It had been good advice. She had climbed out of there with her back burned and six petals in each eye, and she had never once taken it herself.
 
 She had always reached for the fire. Grabbed it. Taken hold.
 
@@ -210,4 +210,4 @@ Tsugumi opened her good eye and looked sideways at Akane's hands, which were sha
 
 "Told you," she said. "Let it come."
 
-"Four," he said. "Four left at the trunk."
+"Four," said Shun. "Four left at the trunk."

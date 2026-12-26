@@ -26,7 +26,7 @@ Sakura closed her eyes. Behind her, at the long table, Sasuke snorted once throu
 
 The moon was gray and black and cold, and the Earth hung over it like a lamp, and he stopped short on the plain with his mouth open under his hood.
 
-He stood on the plain under the long pale scar with his hood up and his breath fogging inside Rokurō's three's dome, and looked up at the blue curve of the world, and felt himself grin so wide his face hurt in the cold.
+He stood under the long pale scar with his hood up and his breath fogging in the dome that Rokurō's three were holding, and looked up at the blue curve of the world, and felt himself grin so wide his face hurt in the cold.
 
 "Brat," said nobody, in his head.
 

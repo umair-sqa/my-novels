@@ -156,9 +156,9 @@ The flower tipped. The petal under them slid sideways. The whole crown of the tr
 
 They fell.
 
-They fell slowly, at first. Things fall so on the moon. Sasuke held Naruto against his chest with both arms and they drifted away from the falling flower, out into the black, turning.
+They fell slowly, at first. Sasuke held Naruto against his chest with both arms and they drifted away from the falling flower, out into the black, turning.
 
-He saw the sun go past. The Earth. The crater, far below, gray and broken, with the dark gate ring in it and the gray trunk rising out of it, and on the rim the small green square of the empty post.
+He saw the sun go past. The stars. The crater, far below, gray and broken, with the dark gate ring in it and the gray trunk rising out of it, and on the rim the small green square of the empty post.
 
 Then faster.
 
@@ -195,6 +195,8 @@ The hand came down slowly. Sasuke turned his head on the wood and looked over th
 Hashirama stood at the foot of his wooden arm with his cracked face turned up, and his mouth open in what might, in a living man, have been a shout. Beside him, a step back, in a torn dark cloak, a slighter figure stood with one hand on Hashirama's shoulder.
 
 Itachi.
+
+A last flicker of gold was going out behind the two of them, where somebody one-armed had set them down and gone back for more.
 
 The borrowed body had split across the chest now, from the fight at the trunk, and one arm hung wrong. He was there anyway. He was looking up at the hand with his red eyes, at Sasuke on it. When he saw Sasuke look back at him, he lifted his good hand. Two fingers together.
 

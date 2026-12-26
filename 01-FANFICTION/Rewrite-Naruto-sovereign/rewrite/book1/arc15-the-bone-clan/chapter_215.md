@@ -118,7 +118,7 @@ At the sixty-first count Nanami's boots touched stone, and she called up, "Botto
 
 By noon the eleven Reds had gone down and up once each. Two had missed a rest and gone four rungs where the sheet said three, and Akane had made them climb back to the top and start over.
 
-One, a thin boy called Shun who had come to the Reds that winter, had frozen at the fortieth rung with his face pressed against the cold iron and wouldn't move for a long time.
+One was Shun. She had tied his boots for him the first winter, when he was small enough to sleep on her feet, and now he had frozen at the fortieth rung with his face pressed against the cold iron and wouldn't move.
 
 Akane had not shouted. She had leaned over the collar and talked to him in her drill-line voice about nothing at all, the weather, the barley, the smell of the bakehouse, and counted between the words, until his boots began to move again.
 

@@ -2,7 +2,7 @@
 
 *3 September, year twelve. Fine weather at home, cool at dawn; in Greenreach, a still hot afternoon with storm clouds piling up in the west and never arriving. The clearing at the seam, then the long edge of the deep forest.*
 
-Naruto's fingertips had gone pink again on the last day of August. He'd shown Sakura, finger by finger, and she'd pressed each one with her thumbnail and nodded and gone back to her mortar without a word, and he'd taken that as the best news he'd had all month.
+The gray had gone back out of Naruto's hands by the last day of August, all but four fingertips. He'd shown Sakura, finger by finger, and she'd pressed each one with her thumbnail, and on four of them she'd pressed again. Then she'd nodded and gone back to her mortar without a word, and he'd decided to take that as good news.
 
 The knuckles were still rough. He kept rubbing them with his thumb without meaning to.
 
@@ -14,7 +14,7 @@ The knuckles were still rough. He kept rubbing them with his thumb without meani
 
 They were sitting on the bench outside the kitchen in the early morning with their tea, waiting for Jūgo to come down from the hill farm. Sasuke had the fire-ring sketch from Kakashi's notebook on his knee. He'd been looking at it since the night of the first, when the survey came home. He hadn't said much about it then.
 
-He'd stared at the drawing a long time, at the eight stones and the three fish skeletons laid out in a row, and said only, "Three fish," and gone to bed.
+He'd stared at the drawing, at the eight stones and the three fish skeletons laid out in a row, and said only, "Three fish," and gone to bed.
 
 "You think it's him," Naruto said now.
 
@@ -48,7 +48,7 @@ So he explained it again. During the war, he'd learned to reach into the tailed 
 
 Jūgo, at the end of the table, nodded once, slowly.
 
-Sakura looked from one to the other for a long time.
+Sakura looked from one to the other.
 
 "One hour," she said. "And if your fingers change color, you stop, wherever you are, and Jūgo pulls you out whether you like it or not."
 
@@ -120,7 +120,7 @@ He understood that this was the bull's. A house belongs to a man. This belonged 
 
 Then the bull showed him the yard. The drill post. Sasuke, with his eye open. The tear in the air. And through it, very faint, the land: fields, roofs, smoke, people.
 
-The pictures went cold for a moment. Something very old drew in on itself, a hand closing.
+The pictures went cold. Something very old drew in on itself, a hand closing.
 
 *It's thinking about what we'll do,* Kurama said quietly. *It's seen fields before, somewhere. It knows what fields are. Fields eat forests.*
 
@@ -134,7 +134,7 @@ Then he thought about the forest, the deep green forest at the edge of the plain
 
 Maybe it would understand. Maybe it wouldn't. He held the picture as long as he could, until his head ached.
 
-For a long time the bull didn't move.
+The bull didn't move.
 
 Then the picture came back to him, changed.
 
@@ -146,7 +146,7 @@ Those trees were in the picture very strongly, warm and bright. The line ran rig
 
 *It's bargaining,* Kurama said, and the fox's voice had a grin in it. *Look at that. It's moving your fence. It wants the spring and it wants those old trees, and it'll give you that strip by the plain for them.*
 
-Naruto studied the new line for a long time. Then he thought, as clearly as he could: *Yes.*
+Naruto went along the new line from end to end. Then he thought, as clearly as he could: *Yes.*
 
 The bull breathed out. In the warm green dark the breath went through him, and through Kurama, and away through the trees.
 
@@ -170,7 +170,7 @@ Naruto came out of the green so fast he fell over backward into the grass, and l
 
 "Naruto!" Jūgo was over him. "Your hands. Show me your hands."
 
-He held them up. They were pink. They were fine.
+He held them up. Six pink, four gray. No worse than that morning.
 
 He sat up. Across the clearing, by the seam, Sasuke had come forward three steps without seeming to notice he'd moved, and was staring at him.
 

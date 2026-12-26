@@ -1,239 +1,187 @@
-# Chapter 107: Forty Hands
+# Chapter 107: The Loan
 
 *Kōgetsu, long house. 10 August, year three.*
 
 ---
 
-Kakashi set Minato's sealed minute on Mori's plank and left his hand on the wax until the whole long house saw it.
+"I'll show you," said the soft woman. "It costs nothing to be shown."
 
-"Noon on the first of September," he said. Dust still clung to his sandals. The leaf plate sat crooked. Two plain eyes tracked faces, then hands.
+Nobody had asked her in. The long house was packed to the doors, families on the mats and the marked in front with their hands on their knees, and the noon heat under the rafters smelled of rice and feet. Mori had just called the sitting to order. Then the crowd at the south door had moved apart, politely, as people do for somebody's aunt, and there she was.
 
-"Same hour as your stone. Homura gets his hearing. Minato wrote it so nobody claims the road invented the date."
+Kakashi took his shoulder off the wall. Kenzō's spear came down across the door behind her with a clack.
 
-Karin counted wrong threads while that landed.
+"You were told to wait at the ferry," Kenzō said.
 
-The long house held August heat under its rafters. Boiled rice and wet sandals thickened the air. Marked palms sat in rows on the floor mats. Families pressed in behind them.
+"I have waited. Eight days. I heard there was a meeting about me." She had her plain brown shawl over her arm. She smiled at Asa. "I thought somebody might like to know what they were voting on."
 
-September's noon sat on the plank between the rice smell and the open hands, as solid as the wax.
+Karin was on her feet. Every thread in the room had just gone tight, all together, with a little click, as a door makes when it's latched. She was the only one who could feel it.
 
-Hayato's Whites stood at both doors with spears grounded. Mori sat on a stool with Okabe's brush ready. Ukai's arms were folded tight enough to bleach the knuckles.
+"She's not touching anybody," she said.
 
-Kenzō held the far end with the spear planted. The Black coat still sat new beneath his forearms from the first of the month. The soft woman from the Count was not in the room. She waited at the ferry lodging, as she had waited since the second, soft mouth and branded palm and an offer that had outlived its day.
+"Of course not. Somebody may touch me." The soft woman turned up her own right palm, with its pale ring. "One hand. I take the mark off, here, where you can all see. If you like it, you can talk about the rest. If you don't like it, I'll put it back. Call it a loan."
 
-Kakashi leaned on the wall near the north shutter after the minute left his fingers. He tipped his head and read the room as he read a road: feet first, then the places people looked when they did not want to look at a calendar.
+"No," said Kenzō.
 
-Karin's sensing was already a mess of fine north lines. More than four now. More than she could name without a clinic list and a quiet hour.
-
-Each brand hummed the same stolen note. While the room filled, the hum climbed a half step.
-
-She had woken three more marked palms since the second of August alone. A carter on the west ditch. A woman who sold onions by the wells. A White who had drawn night duty on the sealed well and woken with a ring that made Hayato pull him off the cover without a speech.
-
-Each new thread joined the braid. The braid pulled north. Karin had stopped promising anyone a full count until she could sit with ink and a quiet room, and the land had given her neither.
-
-She shoved her glasses up and kept her mouth shut until Mori opened the sitting.
-
-"Speak," Mori said. "Offer stands. Heir has not answered the Count yet. This house hears the marked and the people who sleep beside them."
+"Heir," said a voice from the mats. "It's my hand."
 
 ---
 
-Asa's mother stood first.
+His name was Sōta. He was a yard hand, twenty or so, with big raw wrists and a slow way of talking, and his ring was nine days old. His brother Eiji had got hold of the back of his shirt.
 
-Her shawl was clenched under her chin, the same clutch she had used on Akane's step eight nights ago. Asa sat at her knee with the bandage off for the meeting. The small pale ring showed in the center of her palm.
+"It's my hand," he said again. He'd gone red; he wasn't used to an audience. "I say we hold the stone. I've said it all week. But it's easy to say, isn't it? I want to see what I'm asking *her* to turn down." He nodded at Asa's mother. "I'd feel a fool, else."
 
-"Lift it," the mother said.
+Asa's mother had both arms round the child. Her eyes were enormous.
 
-Her voice shook, then hardened.
+"The ask is a bad shape," said Jūgo.
 
-"She offered. Brands off. Children clear. Sign the ledger and my girl sleeps with her eyes shut."
+People turned round. He was standing by the rice pots with a bird asleep on his finger. He hardly ever spoke, and he had gone pale with doing it.
 
-"I said it to the guardian. I say it here. Say yes."
+"She's holding something out in one hand," he said. "I keep looking for the other hand. I can't see it."
 
-A murmur ran the marked row. The fisherman's wife nodded hard enough to rattle the beads in her hair. The wool-carder from the east row pressed her branded hand flat on her skirt and stared at the floorboards.
+"Mistress Kanoe," said Mori. "You kept their books. What does it cost?"
 
-The ferry boy, thirteen and thin, held his own palm open on his thigh.
+Kanoe sat between two Whites on the side bench, with her white hair pinned flat and her coat buttoned in spite of the heat. She studied the soft woman for some time.
 
-"I want it off," he said. "I want to work the rope without humming. I don't care whose book it goes in."
+"I only ever saw the column for what was paid out," she said, in her dry voice. "I did ask, when I was young. I was told that what came in was kept in another book."
 
-Akane stood along the side wall with the nine kept behind her in the annex door. Her fork rode in her belt. Her jaw was a locked hinge.
+The soft woman bent her head, as if to a compliment.
 
-"You sell the stone for a soft sentence," Ukai said.
+"I don't like this," Karin said to Kakashi, through her teeth.
 
-"I sell nothing," the mother snapped. "I keep a child in a bed."
+"Nor do I," he said. "But he's right that it's his."
 
-Karin felt the threads twitch as voices rose. Fine wires pulled tighter, north, all at once. The argument itself seemed to wind a spool somewhere past the stone.
-
-She set her teeth.
-
-"Sit down before you pull them harder."
-
-Faces turned. Glasses flashed. She did not soften it.
-
-"The threads tighten when you shout," she said. "I can feel them. Keep your mouths lower or I clear this house for clinic quiet."
-
-Asa's mother sat. The ferry boy shut his mouth. The wool-carder kept staring at the boards.
-
-From the other side of the marked row a yard hand stood, ring pale in his work palm.
-
-"We hold," he said. "Keeper is north. Heir holds the stone. We refuse a circle book because a stranger smiles."
-
-His brother beside him shook his head.
-
-"Easy to say with a clean palm."
-
-The room split along that line: take the lift, keep the land. Hands opened and closed. Breath went short in throats. Karin tracked the wrong chakra climbing under every brand, a tide under planks.
-
-Hinata sat near the clinic crate with her sleeves drawn down over quiet fingers. Byakugan shut for now. She would open them when Karin asked.
-
-Shinjirō leaned on a post and said nothing. Hisame stood near the annex with Suzu half behind her skirt. Frost ghosted the girl's knuckles.
+And Sōta got up off the mat and walked across the room and held out his hand.
 
 ---
 
-Mori lifted a hand.
+She didn't do much.
 
-"Kanoe."
+She took it in both of hers, as you'd take a hand to warm it. She laid her ring against his. Karin threw her sensing open as wide as it would go, with her jaw clenched, and felt for the trick. The thread was there, thin and sour, running out of him to the north. The woman put a finger on it. She seemed to find an end.
 
-Two Whites brought her from the side bench. Salt-white hair pinned flat. Black wool coat closed to the chin even in August.
+She pulled. It slid out of him as easily as a bone out of a cooked fish.
 
-Wrists free enough for store work. Ankles still marked by the guard's cord from the custody walk over.
+"There," she said.
 
-She kept the common store books under that same watch. She stood very straight, as she had stood at her own trial.
+Sōta was gaping at his palm. It was brown and hard and seamed with dirt, and there was nothing else on it. He licked his thumb and rubbed at the place. He turned it over and over, and turned to the door to see it better.
 
-"Mistress Kanoe," Mori said. "You kept books for sales and salt. The house asks what being counted costs. Short."
+"It's gone," he said. "It's *stopped.* Oh, I can't tell you. It's like when the mill stops, at night. Eiji, it's gone quiet!"
 
-Kanoe's mouth was a thin pale line. Her eyes went over the marked palms, then to Asa, then to Kenzō's spear. They stopped on no one's face for comfort.
+A sound went through the long house. It was half a sigh. The ferry boy was up on his knees. The fisherman's wife had begun to cry without making any noise about it, with her fist against her mouth, and all along the row of marked people hands were coming up off knees and opening.
 
-"I kept counting houses," she said. Her voice was level and dry.
+"You see," the soft woman said to Asa's mother, very kindly.
 
-"A name on a ledger is not a favor. It is a line."
+Karin was still searching. There was something. It wasn't on him now; it was on *her.* The end she'd drawn out was wound round her finger, and it wasn't empty. There was something small on it, and warm.
 
-"Lines get moved. Lines get sold. Lines get closed when the ink dries and the cargo has left."
+"Ask him things," she said. "Quick. Somebody ask him things. What day is it?"
 
-The ferry boy's shoulders hunched.
+"The tenth," said Sōta, laughing. "It's my turn for the goats. Genta'll have my hide."
 
-"You enter the Count's book and you stop being a person who argues in a long house," Kanoe went on. "You become inventory the circle can call. Brands lifted is a clean palm. Clean palms still walk when a book says walk."
+"Where are you from?"
 
-She paused once for breath.
+"Grass. Hoshino, by the weir."
 
-"I carried crates for buyers. I know what a finished page does to the thing written on it."
+"What's two sevens? What did you have to eat?"
 
-Asa's mother's hands shook on the shawl.
+"Fourteen. Fish. It was a bit off, but I ate it." He was wiping his eyes. He turned round to his brother with his arms out, and his whole big face was shining. "Look at that! Look, it's as clean as..."
 
-"She said the night walks end."
+He stopped.
 
-"She said a tool can be set down," Kanoe said. "Tools get picked up again by the hand that owns them. If the hand owns your name, the tool is never far."
+He was still smiling. He stood with his arms out, and the smile stayed where it was, with nothing behind it.
 
-Silence pressed in. Crickets worked the ditch outside. A goat bell rang once and stopped.
-
-Karin's sensing flared. Every wrong thread in the room jerked north a fraction, then held, taut as wet rope. She put both palms flat on her knees. She breathed through her nose until the flare settled into a hard steady pull.
-
-"They're listening," she said. "Whoever holds the other end. Your noise feeds the wire."
-
-Kakashi's head tipped a degree more. He watched Kanoe's hands, then Karin's, then the children's annex door where Akane's arm barred the gap.
-
-Outside the south shutter a White shifted and the spear butt scraped packed dirt. Inside, Okabe's brush waited over a blank line. The heat under the rafters thickened until sweat ran at temples and still nobody moved to open a wider door.
-
-Karin kept the net open. She counted wrong notes the way she counted pulses: one, two, a cluster near the ferry folk, a bright small one at Asa's knee, older thinner ones in the east-row seats, new ones she had not bandaged yet because the nights kept writing fresh rings faster than cloth could cover them.
+"Sorry," he said politely. "I've gone blank. What was it you were called?"
 
 ---
 
-Jūgo had stood near the rice pots the whole time with a bird asleep on his finger.
+Nobody moved.
 
-He almost never spoke in a sitting. People forgot he had a voice until he used it. Now he stepped forward into the open mat, gentle as he always was, and the bird woke and resettled.
+"Don't," said Eiji. "Don't be funny."
 
-"I like asking," Jūgo said. Soft. Careful. "Somebody says yes. That is a good day."
+"I'm not. It's just gone out of my head. It's on the tip of my..." Sōta gave an embarrassed laugh. "Are you one of the yard lot?"
 
-He turned toward Asa's small open palm, then toward Kenzō, then toward the marked row.
+Eiji's mouth opened and shut. He was younger, Karin saw. He had the same ears. He had hold of the shirt again, by the front now, in both fists.
 
-"This ask is the wrong shape," he said. "Yes to sleep. Yes to a book that keeps you. Two yeses glued into one."
+"I'm your brother," he said. "I'm *Eiji.* You carried me. We came over the hills, and I'd a bad foot, and you carried me on your back for six days. You sang. You only know the one song!"
 
-"I have watched birds take seed from a closed fist. The fist opens later around the bird."
+"That was good of me," said Sōta. He was beginning to be frightened. You could see him going from room to room in his own head, trying the doors. "I'm sorry. I'm really sorry. I remember the hills. I remember my back ached. I don't remember what I was carrying."
 
-His hands stayed loose at his sides. His face held no heat. The careful set of a man who had broken rooms by accident stayed on him from mouth to shoulders. He chose each word before he let it out.
+"Give it back," said Kenzō.
 
-"Hold the stone," Jūgo said. "Hold the children. Do not hold a pen for a stranger who already owns a ring in her own hand."
+It came out quite low. The Black had come up over his arms and neck without a seal, and the mats were smoking under his heels.
 
-He stepped back. The bird preened. The room exhaled in uneven pieces.
+"It isn't lost," the soft woman said. "We keep everything. It has been entered. A brother is worth a good deal more than one brand, so he's in credit, if you care to think of it like that."
 
-Akane's mouth twitched once, almost a smile and then not. Karin's throat worked. She wanted to tell him he was right. She also wanted him to stop making her sensing spike with every soft true sentence.
+Her glance went round them, all the rows of them, and there was no malice in her face anywhere. It might have been better if there had been.
 
-The wool-carder spoke without standing.
+"It's always one thing. We never take more than one. People find they get on perfectly well."
 
-"If we refuse, she said they count us. What does count mean if the brands stay."
+Asa's mother had put her hand flat over Asa's ear and was pressing the child's head against her chest.
 
-"It means they finish what the chalk started," Karin said. "Tallies. Threads. Night walks."
+"Which one thing?" she whispered.
 
-"I already feel more wires than I can bandage." She shoved her glasses up again. "You want a number, wait for a quiet day and a list. Today you get a meeting and a pull."
-
-The fisherman rubbed his branded palm on his pant leg. His eyes were rimmed red.
-
-"I hummed four nights this week. My wife ties my ankle to the pallet post. I am tired of posts."
-
-"Then take the lift," his wife said.
-
-"Then keep the land," the yard hand said.
-
-Voices climbed again. Karin felt the threads cinch.
-
-A fine chorus of northbound lines drew into one hard braid under the long-house floor. Her stomach turned once and settled. Sweat ran at her hairline under the glasses frames.
-
-Hinata's fingers found her sleeve.
-
-"Karin."
-
-"I know." Karin kept her eyes on the marked palms. "They're winding."
-
-Kenzō had not moved from the far end. Spear butt on the mat. Shoulders square. The heir's face went flat before a Black hold, pain filed under work.
-
-Mori waited for the noise to thin. Okabe wrote. Ukai's folded arms stayed white at the knuckles.
-
-"Heir," Mori said.
+"The one the thread was tied to, my dear. What did you think was holding it?"
 
 ---
 
-Kenzō walked into the open mat.
+"Put it back," said Sōta.
 
-Sandals soft on woven reed. Spear carried upright at his side. The marked watched him. The families watched him.
+He'd pushed past Eiji. He was holding out his clean brown hand, and it shook so badly that he had to grip the wrist with the other.
 
-Akane kept her fork hand still and her nine pressed quiet behind the annex latch. Kakashi watched his feet.
+"You heard me. You said a loan. Put it back on."
 
-Karin's sensing caught the heir's own chakra, bright and held. Under it the wrong braid of brands sang tighter every step he took toward the center.
+"You'll have the noise again."
 
-He stopped where Jūgo had stood.
+"*Put it back!*"
 
-"I heard the mother," Kenzō said. "I heard Kanoe. I heard Jūgo. I heard the split."
+She was as good as her word. Karin gave her that, afterward, and it made it worse.
 
-Asa's mother opened her mouth. He lifted his free hand once, palm out, and she shut it.
+The woman unwound her finger and laid the ring against his palm, and it burned in with a hiss. Sōta screamed. The thread leaped out to the north with a snap. And in the same instant he had swung round, with the tears running into his mouth, and grabbed the boy by both ears.
 
-"The soft woman offered a day," he said. "She has waited longer."
+"Eiji!" he bellowed into his face. "Eiji, Eiji! You had a *bad foot!*"
 
-He let that land.
+Then they were both on the floor, and nobody could make out a word. Genta had got in from his goats somehow, and he was standing over the two of them with his fists up, daring anyone to come near.
 
-"The Leaf set a noon for the first of September. Same hour as our stone. Kakashi brought that home."
+It was some time before there was any order. People were holding on to each other. They were saying names. All over the long house they were saying them, under their breath, husbands and grandmothers and babies, with a hand on each head as they said it.
 
-"Homura wants a vacancy. The Count wants a signature. Both of them want this strip written into somebody else's weather."
+The ferry boy had sat down again. He'd put his branded hand inside his shirt.
 
-He planted the spear. The butt struck reed and dirt under it with a dull knock.
+"I only wanted her to sleep," Asa's mother said to nobody. "I thought, what's a book? What do I care for a book?" She was rocking. "It would've been me. She'd have woken up in the morning with her hand all better, and she'd have asked me who I was."
 
-"We keep the stone off every ledger but our own until the keeper stands here again," Kenzō said. "I said that at the bench. I say it here."
+Karin took her glasses off and cleaned them. They needed a good deal of cleaning, and she did both sides twice.
 
-Karin felt the braid jerk. Every thread in the room yanked once, hard. The other end might have heard the word stone and taken up slack.
+When she put them on, Hinata was beside her.
 
-Her breath caught. Glasses slipped. She shoved them up with a wrist that trembled, and she made the wrist still by force.
+"Did you see it?" Karin said. "When she pulled?"
 
-Asa's mother's face went gray. The ferry boy's hands curled into fists. The yard hand leaned forward on his clean knuckles.
+"I saw where the end was tied." Hinata's veins were still up, and her lips were white. "It wasn't in his hand. It was in his chest. They're all like that. I've had hold of the wrong end, Karin. We'll never get them off by the hand."
 
-Hisame's scarred fingers found Suzu's shoulder. Shun's head tipped in the annex dark, listening past the walls to whatever the wires were doing.
+"No. You'd need somebody who could cut it in the middle."
 
-Jūgo's bird went still on his finger. Kanoe's mouth stayed thin. Kakashi's mask shifted in a dry almost-nod.
+Neither of them said who that was.
 
-Mori's stool creaked. Okabe's brush hung wet over the page.
+---
 
-Karin kept her sensing open because shutting it would not stop the pull. The threads had tightened through the whole argument into a single hard cable under the long house, humming north, waiting on a refusal spoken where the keeper's hand belonged.
+The soft woman was putting on her shawl.
 
-Heat pressed the rafters. A White at the door shifted his grip. Asa turned her small branded palm up toward the rafter light. The light did nothing to the ring.
+"I'll want an answer," she said. "A proper one, from whoever speaks for you. I'm in no hurry. I only thought it was fair that you should see." She stopped by the door, where the spear still barred the way, and she waited there with her head on one side, very patient, until somebody should remember his manners.
 
-Kenzō's hands closed on the spear. The braid under Karin's sensing went so tight her molars ached. Somewhere past the north road the pull waited with the patience of a bookkeeper.
+Kakashi had something folded in his hand. It had a red seal. He'd come in with it that morning, gray with dust from the road, having run through two nights to bring it, and he had been about to read it out when she walked in.
 
-He stood.
+"While we're giving answers," he said. "The Leaf's set its date. The first of September, at noon, same as our stone. If the keeper's not standing on it, Homura says there's nobody here." He scratched his jaw. "It's been a popular week for people who want to tell you who you are."
 
-"At the stone," Kenzō said. "That's where I answer. Everyone come."
+A few people laughed. It was a shaky noise, and it did them good.
+
+Mori turned his head.
+
+"Heir," he said.
+
+Kenzō came down the room. The families pulled in their feet to let him by. He stopped by the two brothers. They hadn't got up. The big one had his arm locked round the small one's neck, and he was muttering something, the same few notes again and again, out of tune.
+
+Kenzō listened to it. He was a man who liked to know what the work was before he picked it up. Karin saw his eyes go to Sōta's palm, and to the little girl's, and then along the whole row, one hand after another, to the end.
+
+He lifted the spear away from the door.
+
+"I won't say it in here," he told the soft woman. "They've had enough of you in the place where they eat. You'll get it on the twelfth, in the morning, out of doors, with everybody looking."
+
+"Where?"
+
+"At the stone," said Kenzō. "That's where I answer." He raised his voice, though he hardly needed to. "Everyone come."

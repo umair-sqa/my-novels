@@ -8,7 +8,7 @@ An hour before dawn, the red lamp in its iron cage burned low over Station Nine'
 
 Sasuke floated beside the hatch with his right boot hooked under a cord. His thumb tapped twice on the guard of his sword. From the tree room behind the wall came a breath of wet leaves and cold soil.
 
-His healing left eyelid pulled when he blinked. Through that eye the roads lay open: forty stones strung around the world on their thin line of light, and above them the cracked moon with its scar turned outward.
+His healing left eyelid pulled when he blinked. Through that eye the roads lay open: forty stones strung around the world on their thin line of light, one of them dead, and above them the cracked moon with its scar turned outward.
 
 One silver thread ran from the moon's edge to a slab of rock drifting in the dark. It shivered. On the gray dust at the other end of it, an old man bent over his stick, both ringed eyes fixed on that stone.
 

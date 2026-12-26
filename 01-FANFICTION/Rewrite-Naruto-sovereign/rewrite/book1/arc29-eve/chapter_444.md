@@ -38,7 +38,7 @@ He went in after the cart. The granary was cool and smelled of dust and husk. Sa
 
 He put his palm on a sack and felt the grain shift under the cloth, dry and heavy.
 
-The land had been his since he was sixteen, in the sense that the treaty named him heir and the knights answered to him. In every other sense it belonged to the people who had cut these fields out of empty hillside eighteen years ago, and to their children, and to the barley. He had never seen it otherwise.
+The land had been his since its first year, in the sense that six hundred people had voted him heir and the knights answered to him. In every other sense it belonged to the people who had cut these fields out of empty hillside eighteen years ago, and to their children, and to the barley. He had never seen it otherwise.
 
 "Seal the doors," he said. "Two knights on each granary from tonight. Nobody draws grain without a chit from Natsu."
 
@@ -116,7 +116,7 @@ The war council's guests began arriving through the bays at dusk.
 
 Kenzō stood at the foot of the Gate Hall stair with two knights and greeted them as they came out of the arches. Darui, hands in his pockets. Mei, with her hair pinned up and a fur at her throat. A delegation from Frost in their sealskin coats. Mifune's second, with snow still on his hat.
 
-Naruto came through the moon's bay last, Hinata beside him, Neji a step behind, his left hand gloved in black.
+Naruto came through the moon's bay last, his left hand gloved in black, with Hinata beside him and Neji a step behind.
 
 Then, out of the twelfth arch, came the envoy from Rain.
 
@@ -148,7 +148,7 @@ Naruto stood at the table when Kenzō brought her in. He had his gloved hand res
 
 Yūdachi set her umbrella down, open, on the floor beside her. It was the first time Kenzō had seen her without it over her head.
 
-"I was eleven when your teacher came to Rain," she said. "I didn't see him fight. Nobody saw all of it. But my mother folded paper for Lady Konan, and the night after the fight, Lady Konan came to our house soaking wet and asked for a lamp and a dry sheet of paper."
+"I was twenty when your teacher came to Rain," she said. "I didn't see him fight. Nobody saw all of it. But my mother folded paper for Lady Konan, and the night after the fight, Lady Konan came to our house soaking wet and asked for a lamp and a dry sheet of paper."
 
 Naruto's face had gone very still.
 
@@ -158,7 +158,7 @@ Naruto's face had gone very still.
 
 "Lord Pain put him in the water there, my mother said. Lady Konan marked it, so somebody would know." Yūdachi stepped to the table. She searched a moment, found the coast south of Rain, and put one small finger on the sea, a hand's breadth out from the river mouth.
 
-"Here. There's a rock that shows at low tide. My mother took me to see it when I was fifteen. Every year since, on that night, the women who folded for Lady Konan float a flower there."
+"Here. There's a rock that shows at low tide. My mother took me to see it the next summer. Every year since, on that night, the women who folded for Lady Konan float a flower there."
 
 Kenzō watched Naruto. The young man's jaw was set hard. His right hand had closed into a fist on the table.
 

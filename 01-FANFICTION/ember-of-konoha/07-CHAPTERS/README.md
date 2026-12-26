@@ -1,6 +1,6 @@
 # Active Chapters
 
-The active manuscript is organized by production arc. Chapter numbers remain continuous across the novel. Arc boundaries follow the dramatic movement of the story and may be revised when the manuscript demonstrates that more or fewer chapters are needed.
+See the [master four-saga roadmap](../04-ARC-ROADMAP.md). Arcs I–IV comprise Saga I; Arc V begins Saga II. The active manuscript is organized by production arc. Chapter numbers remain continuous across the novel. Arc boundaries follow the dramatic movement of the story and may be revised when the manuscript demonstrates that more or fewer chapters are needed.
 
 | Arc | Chapters | Focus | Folder |
 |---|---:|---|---|

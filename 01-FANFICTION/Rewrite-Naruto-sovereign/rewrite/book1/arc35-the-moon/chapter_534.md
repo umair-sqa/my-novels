@@ -14,6 +14,8 @@ The Byakugan went into the stone as easily as into water. It was not solid.
 
 It was layered, a thousand thin sheets of black stone laid one on another, and between the sheets ran lines of chakra, fine as hair, pale as moonlight, in patterns she had seen once before in her life: carved into the oldest wall of the Hyūga compound, behind the shrine, where no one went.
 
+They were on the pale disc in her coat as well, the one her father had kept in a box with the dust. The disc had gone as warm as the door. She had spent the winter learning to follow its lines.
+
 "Neji," she said.
 
 "I see it." Her cousin stood at her shoulder with his own hand flat on the stone beside hers. His eyes were wide, the veins standing out at his temples. His forehead was bare.
@@ -150,7 +152,7 @@ Hinata breathed it in and it went down into her chest, thick and soft and warm, 
 
 They stood on a high step at the top of a great curving bowl. Below them, filling the bowl, was the city.
 
-The first expedition had walked only its edges, the empty square and the street of turned chairs. This was the heart. Towers of pale stone stood up out of the bowl like the stems of plants, hundreds of them, joined at their tops by long curving bridges.
+The first expedition had walked only its edges, the empty square and one street of chairs and the long hall. They had never seen how much of it there was. Towers of pale stone stood up out of the bowl like the stems of plants, hundreds of them, joined at their tops by long curving bridges.
 
 Between them, streets went down in spirals. And everywhere, on every tower and every bridge and along every street, there were lamps. Small round lamps of pale glass, thousands upon thousands of them, all dark.
 

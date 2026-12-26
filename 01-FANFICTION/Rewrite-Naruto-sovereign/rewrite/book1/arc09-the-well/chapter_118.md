@@ -168,7 +168,7 @@ They climbed the last flights with the shaft wind in their faces. Cold. Clean. T
 
 His pathways throbbed. The numb arm began to prickle. He made the fingers close on the hilt and kept them there.
 
-Naruto took more of Haruka's weight when the stair steepened. She let him for eight steps, then put her feet down again and made him stop carrying her. Her chin stayed high. Sasuke kept the point of the stair clear and did not comment.
+Sasuke took more of Haruka's weight when the stair steepened. She let him for eight steps, then put her feet down again and made him stop carrying her. Her chin stayed high. Sasuke kept the point of the stair clear and did not comment.
 
 Dust still poured from the collapse below. A timber brace gave somewhere under their heels with a long wet crack. The Count's house was eating its own throat to keep the ledger buried.
 

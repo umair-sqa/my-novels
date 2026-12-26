@@ -114,7 +114,7 @@ He stayed on his feet in front of the desk as he had stood in front of it the ye
 
 He told it in order, because Okabe had taught him that, and because out of order he would start in the middle and never get to the end. The moon eight years ago. What Sasuke had found in the room. Kaguya. The will that had worn the shape of Madara's shadow in the war and called itself Black Zetsu.
 
-The Count's wells. The new moon in February and Kaito on his knees in the woodshed with bone coming out of his arms. Haruka and the ring and the hands. The monk at the stone. Ishiki. The lock, and the body, and the key. Okabe's wall and the cut page and the last well under Kōzan.
+The Count's wells. The new moon in January and Kaito on his knees in the woodshed with bone coming out of his arms. Haruka and the ring and the hands. The monk at the stone. Ishiki. The lock, and the body, and the key. Okabe's wall and the cut page and the last well under Kōzan.
 
 It took a long time. The light went orange in the window and then red and then gray. Minato left the lamp unlit. He sat with the brush still in his hand and the reports untouched in front of him and listened, and let him finish every part.
 

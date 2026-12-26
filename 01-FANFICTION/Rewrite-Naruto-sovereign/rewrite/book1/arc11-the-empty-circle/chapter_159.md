@@ -20,7 +20,7 @@ Sasuke stood in the doorway with both eyes open and the left lid still edged dar
 
 "That is why I am going." Naruto tapped his own sternum once, hard. "Somebody has to say the part you will swallow until your teeth crack."
 
-Kakashi appeared at the chalk with both plain eyes flat. "North braid. New snow. Take a wrap. Do not start a war in a field."
+Kakashi appeared at the chalk. "North braid. New snow. Take a wrap. Do not start a war in a field."
 
 "I start conversations," Naruto said. "Wars are a side effect for other people."
 

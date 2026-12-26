@@ -4,9 +4,9 @@
 
 They burned Madara on the broken floor of Hamura's city, beside the water.
 
-Ishiki had not known that was what the Uchiha did. He had lived on the land for nineteen years in the body of a monk named Jigen, and he had learned a great many things in that time about the people who lived there. How they buried their dead in Fire and burned them in Lightning and sank them in the sea off Water.
+Ishiki had not known that was what the Uchiha did. He had lived on the land for seven years in the body of a monk named Jigen, and he had learned a great many things in that time about the people who lived there. How they buried their dead in Fire and burned them in Lightning and sank them in the sea off Water.
 
-How the Hyūga wrapped theirs in white and the Nara laid theirs under trees in the forest behind the clan house. He had never been told what the Uchiha did, because for most of those nineteen years there had been almost no Uchiha left to do it.
+How the Hyūga wrapped theirs in white and the Nara laid theirs under trees in the forest behind the clan house. He had never been told what the Uchiha did, because for most of those years there had been almost no Uchiha old enough to need it.
 
 There were four thousand now. They had come down from the medics' terraces and the barracks and the spiral streets at first light, all of them, and stood on the broken flagstones round the trunk where the black pool had been.
 
@@ -20,7 +20,7 @@ Hashirama had made the wood. Cedar, dry and straight, stacked crosswise as high 
 
 Ishiki stood at the back, with his stick, beside Shikamaru.
 
-Ume stood at the front of the four thousand with her arms folded. Suzu stood at her shoulder, Shinjirō's boy and girl in front of her. The boy held a small black iron pot against his chest in both arms and would not put it down. The girl held her braid in her fist.
+Kozue stood at the front of the four thousand with her arms folded. Suzu stood at her shoulder, Shinjirō's boy and girl in front of her. The boy held a small black iron pot against his chest in both arms and would not put it down. The girl held her braid in her fist.
 
 Sasuke stood by himself below the pyre with his right hand bandaged to the wrist.
 
@@ -38,11 +38,11 @@ It burned for a long time.
 
 Nobody spoke. The four thousand stood on the broken stones in rows while the fire climbed the cedar and reached the top and took the gray blanket and the white sheet together. The smoke went up straight in the still air of the bowl, past the spirals and the towers, up the side of the pale trunk toward the sealed ceiling.
 
-Hashirama stood beside Sasuke. He had no tears left in him. Summoned bodies could not weep, as it turned out, and Ishiki had watched him discover that the day before with something close to fury. He stood with his cracked gray hands at his sides and watched his oldest friend burn.
+Hashirama stood beside Sasuke. He had no tears left in him. The body Orochimaru had made for him had run dry in the night, and Ishiki had watched him discover that with something close to fury. He stood with his cracked gray hands at his sides and watched his oldest friend burn.
 
 Naruto stood on Sasuke's other side, close, their shoulders almost touching.
 
-At the end, when the fire had gone down to a red heap and the heat came off it in slow waves across the water, Ume unfolded her arms. She stepped forward to the bank of the stream, and bent, and scooped up a handful of the clear cold water, and threw it on the embers.
+At the end, when the fire had gone down to a red heap and the heat came off it in slow waves across the water, Kozue unfolded her arms. She stepped forward to the bank of the stream, and bent, and scooped up a handful of the clear cold water, and threw it on the embers.
 
 It hissed.
 
@@ -54,7 +54,7 @@ Ishiki went up to the long hall afterward. He took the stair slowly. He had begu
 
 He had not told anyone yet. The body he wore had been a strong one once. Jigen had walked the coast of the Land of Fire for thirty years with a begging bowl and a staff, from fishing town to fishing town, and had had the legs and lungs of a much younger man.
 
-Nineteen years of Ishiki living inside him had worn those away. Nineteen years of holding himself small, of not burning too bright, of keeping the old Ōtsutsuki fire banked down low so it would not eat the monk alive.
+Nine years of Ishiki living inside him had worn those away. Nine years of holding himself small, of not burning too bright, of keeping the old Ōtsutsuki fire banked down low so it would not eat the monk alive.
 
 It was eating him anyway. Ishiki had felt it begin in the winter. A tiredness in the bones. Then a cough. Then, in the last month on the moon, the long slow ache of a vessel that has held too much for too long and has begun, very gently, to crack.
 
@@ -80,9 +80,9 @@ There was a slate on the war table. Shikamaru had hung it there on the first day
 
 *The Harvester. The Weight. The Gate-Eater. The Choir. The Gardener. The Smith. The Mirror. The Tide. The Lantern.*
 
-And at the top, already struck through long ago, a tenth name. The first of the Ten to fall, up in the ring before the sky opened, when nobody on the land yet knew there were ten.
+And at the top, already struck through long ago, a tenth name. The first of the Ten to fall, the Judge, up in the ring, in the autumn, before the sky opened.
 
-Line after line had gone under the chalk since. The Gate-Eater, up among the stations. The Gardener, out on the sand. The Choir, in Hamura's own hall. The Mirror, under the white second sun. The Smith, three days ago, in a hollow of roots.
+Line after line had gone under the chalk since. The Gate-Eater, up among the stations. The Gardener, out on the sand. The Choir, in the land's own Gate Hall. The Mirror, under the white second sun. The Smith, ten days ago, in a hollow of roots.
 
 Shikamaru took the chalk out of his pocket, and stood over the slate, and struck through the Weight.
 
@@ -102,7 +102,7 @@ Ishiki unfolded his hands.
 
 He paused for breath. "Last night it spoke to Hotaru again. It carried a message. From the Tide."
 
-"The Tide's on the land," said Kurotsuchi. "Off the Water coast. Mei's been fighting it for a month."
+"The Tide's on the land," said Kurotsuchi. "Off the Water coast. Mei's been fighting it since December."
 
 "The Tide is wherever there is water. It reaches. It has been in every sea on your world since the sky opened." Ishiki looked down at his folded hands, the monk's old knuckled hands.
 

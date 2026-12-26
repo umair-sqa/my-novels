@@ -8,7 +8,7 @@ Before the school bell rang, early June haze warmed the awning yard in Kōgetsu.
 
 Natsu set his census ledger flat across Okabe's ink table and pinned its curled corners with two river stones. Ink darkened the pad of his left thumb before sunrise.
 
-Three hundred and forty-two names belonged inside that bound book if the east row held steady. Yesterday he had cleared the cold store shelves and clay jars. One corner of his loose slate still carried a thick black blot where he had crossed out Kaito's name.
+Eleven hundred and forty-two names belonged inside that bound book if the east row held steady. Yesterday he had cleared the cold store shelves and clay jars. One corner of his loose slate still carried a thick black blot where he had crossed out Kaito's name.
 
 He brushed the dried smear once with his knuckle and turned the page.
 
@@ -142,7 +142,7 @@ Ren glanced back toward the west gate where Fusa bent over her dry reeds. "Wait 
 
 The school bell rang dismissal down the lane as amber dusk settled over the awning yard at the close of a hot June day. Cookfire smoke drifted past the sealed wells, carrying garlic, cedar ash, and boiled rice.
 
-Natsu struck a match for Okabe's small brass lamp and spread his finished crossing ledger flat. Three hundred and forty-two living souls stood logged, house by house and jar by jar, with one blotted line dry in its corner.
+Natsu struck a match for Okabe's small brass lamp and spread his finished crossing ledger flat. Eleven hundred and forty-two living souls stood logged, house by house and jar by jar, with one blotted line dry in its corner.
 
 Ren drew two narrow columns on a fresh scrap board. "Clean palms first," he said. "Read where they crossed the border."
 

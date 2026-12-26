@@ -1,4 +1,4 @@
-# Chapter 535: Ten Battalions an Hour
+# Chapter 535: Ten Battalions a Watch
 
 *26 to 28 March, year nineteen. Three days and nights in the long hall where every seat faces east.*
 
@@ -6,7 +6,9 @@ Shikamaru set up his table in the great hall because no other room on the moon w
 
 The hall stood at the bottom of the bowl, at the city's heart, where all the spiral streets ran down to. It was long and high and full of the silver light of the lamps, and every seat in it, hundreds of stone seats in long rows, faced the east wall.
 
-The first expedition had found them that way and left them that way. Nobody knew why. On the east wall, where every seat looked, there was nothing but smooth pale stone.
+The first expedition had found them that way and left them that way. The wall was carved from floor to roof with the old script, and under that came the hundred signs, ten of them ringed.
+
+In front of all of it hung a thin blue Enjin barrier, nearly three years old, with two Purples on stools beside it and a hand bell on a cord. The bell had never rung. Neji had gone straight to the ninth sign on the first morning and laid two fingers on the barrier. "Still warm," he had said. "It just isn't using it. It's got a better window now."
 
 Shikamaru had his people drag a dozen of the seats aside and lay boards across them, and on the boards they unrolled the map Hinata and Neji had drawn in the first hours after the door opened: the moon, inside and out. The crust. The scar.
 
@@ -16,7 +18,7 @@ He stood over it with an unlit cigarette in his mouth and Asuma's old lighter in
 
 ---
 
-"Ten battalions an hour," he said on the first morning.
+"Ten battalions a watch," he said on the first morning. "Three watches a day."
 
 The officers around the table stared. There were thirty of them, from every village and the land, and most of them had not slept.
 
@@ -30,9 +32,11 @@ He tapped the stair on the map, then the door in the scar. "Which means the only
 
 Somebody laughed. Shikamaru kept a straight face.
 
-"Yamato's people," he said. "And Masu's steel. A road of trunks and seal-steel, from Nine's anchor down to the door in the scar, with Enjin skin over it like a tube. It's been growing for two months in case we needed it. It's two hundred thousand miles long and as wide as a cart road and it's ugly and it holds."
+"Yamato's people," he said. "And Masu's steel. A road of trunks and seal-steel, from Nine's anchor down to the door in the scar, with Enjin skin over it like a tube. It's been growing for two months in case we needed it. It has ten decks, and every deck is as wide as a street."
 
-He put the lighter down. "Ten battalions an hour, walking. In three days we're all here."
+He drew it in the air with the lighter. "It's two hundred thousand miles long, and Minato and Karin have folded it. There's a mark every thousand miles, and each one touches the next. You walk for an hour and you're here. It's ugly and it holds."
+
+He put the lighter down. "Ten battalions a watch, walking. In three days we're all here."
 
 Kakashi took his feet off the seat. "Two hundred thousand miles?"
 
@@ -58,7 +62,7 @@ Company. The clerks wrote them down, and the line moved on, and Natsu, at the he
 
 "And everyone who doesn't go home?"
 
-Natsu's broad square hand lay flat on the open register for a moment.
+Natsu's inky hand lay flat on the open register for a moment.
 
 "Gets read," he said. "Afterward. Every one."
 
@@ -74,7 +78,7 @@ The clerk hesitated with her brush over the page. She glanced up the table at Na
 
 "Write him," said Natsu, without looking around. "Summoned is a village. He came. He gets written."
 
-Hiruzen lowered the pipe. For a moment his face did something complicated, and then he bowed to the farmer at the head of the table, low, the bow he would once have given another Kage.
+Hiruzen lowered the pipe. For a moment his face did something complicated, and then he bowed to the young man at the head of the table, low, the bow he would once have given another Kage.
 
 "Thank you," he said.
 
@@ -92,7 +96,7 @@ On the highest bridge, he found Naruto.
 
 Naruto was sitting on the parapet with his legs over the drop, three hundred feet above the lamps, eating something out of a paper bag. He held the bag out without turning his head.
 
-"Rice crackers," he said. "Hinata's mom sent them."
+"Rice crackers," he said. "Hinata's sister sent them."
 
 Shikamaru took one and sat down beside him, more carefully.
 
@@ -104,9 +108,9 @@ They sat for a while and ate rice crackers and looked down at the city full of t
 
 Naruto turned his head.
 
-"Ninety-four million, give or take," Shikamaru said. "Against three hundred million Zetsu and what's left of the hundred. On their ground. With their gate a day's march away." He turned Asuma's lighter over in his fingers.
+"Ninety-four million, give or take," Shikamaru said. "Against three hundred million Zetsu and what's left of the hundred. On their ground. With their gate on the other side of this rock." He turned Asuma's lighter over in his fingers.
 
-"We have the city and the air and the door. We have the forms and the sage teams and the Enjin and a farmer reading names. We have you and Sasuke. It's a lot."
+"We have the city and the air and the door. We have the forms and the sage teams and the Enjin and a clerk reading names. We have you and Sasuke. It's a lot."
 
 He flicked the lighter open, watched the small flame a moment, closed it. "It's not enough. It's what we have. I've stopped asking it to be enough. I'm asking it to hold."
 
@@ -152,7 +156,7 @@ Nobody said anything after that.
 
 ---
 
-That night Hotaru sat in a stone seat at the back of the great hall facing the blank east wall, her ruined eyes closed, and watched the enemy's side of the moon through a thousand miles of rock.
+That night Hotaru sat in a stone seat at the back of the great hall facing the east wall, her ruined eyes closed, and watched the enemy's side of the moon through a thousand miles of rock.
 
 Shikamaru brought her tea at two in the morning. He sat down in the seat beside her.
 
@@ -168,8 +172,8 @@ Hotaru was silent for a long time.
 
 "The eldest," said Shikamaru.
 
-"I think so." She opened her eyes then, pale and scarred, and turned them toward him without seeing him. "They're done gathering, Shikamaru. I can feel them settle. The way an army settles the night before."
+"I think so." She opened her eyes then, pale and scarred, and turned them toward his voice. "They're done gathering, Shikamaru. I can feel them settle. The way an army settles the night before."
 
-Shikamaru sat with the tea going cold in his hands and Asuma's lighter in his pocket, and gazed at the blank east wall where every seat in the hall had been facing for a thousand years.
+Shikamaru sat with the tea going cold in his hands and Asuma's lighter in his pocket, and gazed at the blue barrier and the hundred signs behind it, where every seat in the hall had been facing for a thousand years.
 
 "Wake the city," he said quietly. "The hundred come at dawn."

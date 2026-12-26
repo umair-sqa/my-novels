@@ -22,7 +22,7 @@ He pulled the carp in. It was a good one. He knocked it on the head and put it i
 
 ---
 
-Three years he had been on this river.
+Two winters he had been on this river.
 
 He had come down with the other two, in the spring of their year fourteen. The young master with his clean hands and his clean ideas, and the big one who did everything the young master told him. 
 
@@ -32,9 +32,9 @@ The fisherman had come along to carry things, and because the young master liked
 
 He hadn't liked the look of this world from the first day.
 
-Too many people. Too many people who could do things. He had told the young master so, on the island, in the rain, and the young master had laughed at him, and gone off across the quay to drink a fire he couldn't hold.
+Too many people. Too many people who could do things. He had told the young master so, on the island, in the rain, and the young master had laughed at him, and gone off across the quay to give a farmer's fire back to a harbor.
 
-So the fisherman had stayed in the reeds.
+So the fisherman had gone through the last seam behind them, and let it close, and stayed in the reeds. There were people on this land who sat on hills and felt for strangers. He had pulled himself in as small as a carp, and they had felt a carp.
 
 He had stayed in the reeds while the young master burned a harbor and was taken. While the big one gave himself up as a last meal and was eaten and it didn't help.
 
@@ -44,7 +44,7 @@ And someone had. Or nearly.
 
 Up past every road, out where the Ten kept their count, somebody had noticed the young master's mark, the one he had left on the fast boy as he died. Somebody had leaned on it. 
 
-All week the fisherman had lain in the boat at night and felt the line go tight, and the knock land on the shield, and he had thought, *Here they come. Here they come at last. Nobody will ask me why I sat in a boat for two years.*
+All week the fisherman had lain in the boat at night and felt the line go tight. Last night he had felt the knock land on the shield, and he had thought, *Here they come. Here they come at last. Nobody will ask me why I sat in a boat for two years.*
 
 And now a man with ringed eyes had cut it.
 

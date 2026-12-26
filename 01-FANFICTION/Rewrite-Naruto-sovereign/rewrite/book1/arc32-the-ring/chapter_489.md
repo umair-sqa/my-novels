@@ -162,7 +162,7 @@ They came for Kakashi instead. They wrapped around his chest from both sides, ti
 
 He held on to the blade.
 
-Past the crushing arms, at the rim of his narrowing sight, he saw Minato. His teacher was drifting free of the Eater now, in a slow turning cloud of his own blood, one sleeve empty and ragged at the shoulder. His face was white. His eyes were open. He was looking at Kakashi.
+Past the crushing arms, at the rim of his narrowing sight, he saw Minato. His teacher was drifting free of the Eater now, in a slow turning cloud of his own blood, one sleeve ragged and empty below the elbow. His face was white. His eyes were open. He was looking at Kakashi.
 
 ---
 

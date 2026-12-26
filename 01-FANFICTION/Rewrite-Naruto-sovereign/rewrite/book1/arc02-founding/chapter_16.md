@@ -64,7 +64,7 @@ Gaara found him later, by looking for the place farthest from the sail where a p
 
 "You could come down," Gaara said from the eaves.
 
-"I wrote myself out of it." Sasuke's hand was clamped on the ridge tiles. "I come down there, I'll put somebody through a wall. Then it's the Uchiha who wrecked his kinsman's hearing." A tile cracked under his fingers. He didn't look at it. "Go sit in your chair."
+"I wrote myself out of it." Sasuke's hand was clamped on the ridge tiles. "I come down there, I'll put somebody through a wall. Then it's the Uchiha who wrecked his kinsman's hearing." "Go sit in your chair."
 
 They brought Obito out at the first hour of the afternoon.
 
@@ -103,6 +103,8 @@ Naruto had been sitting very still at the edge of the shade. Now he got up and c
 A small disc of dark wood, worn smooth. A mark burned into one face.
 
 "Sasuke found this," Naruto said, "on a man who was taking kids south. Little ones. To a jetty on the Rivers coast."
+
+His free hand closed on the back of his neck. "Kakashi-sensei sent two people down there the same week. The place was empty. There was a post at the end of the jetty with a black patch on it, about this big. Somebody had burned the mark off."
 
 Obito looked down at the disc. Gaara watched his face, and saw nothing on it, and then saw his cuffed hands close slowly together in his lap until the knuckles stood out.
 

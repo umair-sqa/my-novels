@@ -10,7 +10,7 @@ Naruto sat on a stool with his sleeves rolled and gold low in his palms. Sasuke 
 
 "Hold still," Naruto said. "You already spent your stubbornness on forty palms. Save some for walking later."
 
-Sasuke's mouth flattened. "I am holding still. You are the one talking."
+Sasuke bared his teeth. "I am holding still. You are the one talking."
 
 "Talking is free. Gold is not."
 
@@ -120,7 +120,11 @@ Kakashi drifted as far as the threshold, gaze loose on sandals and door frames.
 
 "Noted," Sakura said. "Now go watch a lane before I assign you bandage duty."
 
-Naruto finished the rice ball and started a second from the long-house basket Kushina had left on the step. Grilled fish flakes clung to the rice. He held a piece near Sasuke's mouth until Sasuke took it and chewed with his teeth showing.
+She was supposed to go back up the road at sundown. She sat down on the stool instead, to finish a note, and when the lamp was lit she was still there, with her sandals hooked over the rung. Sasuke lay with his face turned to the scratch of her pen. When it stopped, his head came up an inch. It started again, and he put his head back.
+
+Naruto saw that. He ate his rice ball very loudly and said nothing at all.
+
+Then he started a second from the long-house basket Kushina had left on the step. Grilled fish flakes clung to the rice. He held a piece near Sasuke's mouth until Sasuke took it and chewed with his teeth showing.
 
 "See?" Naruto said. "You eat. I heal. Sakura scares us. Teamwork."
 
@@ -188,7 +192,7 @@ Naruto kept his eyes on people. Sasuke's stubborn line of mouth. Kenzō's shut f
 
 A goat that had stolen a drying cloth was winning an argument with a yard hand.
 
-Food smells from the long house drifted over the fence: miso, grilled fish, something sweet Kushina had no business making on a work morning. He filed all of it as proof the land was still a place you could feed.
+Food smells from the long house drifted over the fence: miso, grilled fish, something sweet Kushina had no business making on a work morning. It was still a place you could feed.
 
 Akane passed the gate once with Haruka on her arm and did not stop. Haruka's face tipped toward the annex voices. Akane's mouth stayed correct and closed.
 
@@ -210,7 +214,7 @@ Naruto had just steered Sasuke back onto the cot and was arguing with a crust of
 
 Okabe's voice stayed flat, weight laid on each word.
 
-"I note three villages have agreed to send judges for the Matron's trial. Leaf, Mist, and Sand. The sitting is set for the fifteenth, open by the stone."
+"Three villages have agreed to send judges for the Matron's trial. Leaf, Mist, and Sand. The sitting is set for the fifteenth, open by the stone."
 
 Naruto's eyebrows went up. Bread paused halfway to his mouth. "Judges. Here. On our dirt."
 

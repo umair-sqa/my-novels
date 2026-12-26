@@ -176,6 +176,12 @@ Sasuke stayed off the jars entirely. Tane caught him on the inn step at dusk wit
 
 Tane snorted and went in. Mori wrote that down too.
 
+Karin was inside already. She had turned one of the seven chairs to face the door, and she was sitting in it with her arms folded.
+
+"Your jar didn't put me here," she told Tane. "I made up my mind on the walk over. Get that on paper."
+
+Mori got it on paper.
+
 ---
 
 Naruto was leaving at first light. The sky over the eastern hills had only just gone from black to slate, and the well rope was stiff with frost. Minato's leave said one day past the ruling, and he'd stretched it to three.

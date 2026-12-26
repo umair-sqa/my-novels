@@ -74,7 +74,7 @@ Haruka's shoulders jumped. Her mouth opened on a short sound that had not lived 
 
 Naruto froze mid-bow, then straightened with care, sudden quiet treated as a wire underfoot. He did not ask what the sound meant. He rebuilt the pine stack smaller and left it true.
 
-Kenzō watched from the rock and filed the laugh under strip weather: rare, useful, and never his to label. Heir work left mothers their own ledgers.
+Kenzō watched from the rock and kept the laugh to himself. Heir work left mothers their own ledgers.
 
 Akane passed the chalk with a White file and corrected a stance by the angle of a heel in snow. Haruka, without rising, trimmed that fix by a finger-width of sound. Akane's jaw flexed. She fixed both. The strip trained living people while white covered yesterday's mud.
 
@@ -104,7 +104,7 @@ Kirie rose, settled her burned hand on the side shelf, locked her good wrist aga
 
 "It had to," Toma said, and started gathering shavings before the snow buried them.
 
-Kakashi drifted past the chalk with both plain eyes on the exits, then on Madara's shutter, then on Kenzō's closed fist. "Guest still in?"
+Kakashi drifted past the chalk. He glanced at Madara's shutter, and at Kenzō's closed fist. "Guest still in?"
 
 "Shutter latched at dusk," Kenzō said. "I do not inventory beds."
 

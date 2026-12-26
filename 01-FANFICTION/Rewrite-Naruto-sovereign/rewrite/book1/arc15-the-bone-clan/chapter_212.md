@@ -64,7 +64,7 @@ The door opened, and Sasuke came in, and behind him two of the Leaf's jōnin bro
 
 Kenzō had seen Jigen every day for five weeks, sitting cross-legged in his lean-to at the border stone with a Red on each side of him and his beads in his lap. He had not got used to him.
 
-Nobody had. Even now, in the bright room, with the sun on his patched gray robe and his bare cracked feet, there was something about the monk that made Kenzō's skin draw tight on the back of his neck.
+Nobody had. Even now, in the bright room, with the sun on his bare cracked feet, there was something about the monk that made Kenzō's skin draw tight on the back of his neck.
 
 Around the table, everyone with chakra sense went still at once.
 
@@ -86,7 +86,7 @@ Kenzō had heard it from Naruto on the road. He had heard it from Okabe at the w
 
 Sasuke did not tell it well. He told it as he did everything, short and flat, no wasted words, as if every sentence cost him something. But he told all of it.
 
-Eight years ago he had used his eye to open a road to the moon. He had gone up alone. He had walked across it. There were ruins up there, halls with no roofs, roots as thick as houses. And under the roots, deep, a room that someone had sealed with a seal he could not read.
+Eight years ago he had followed a thread of light to the moon. He had gone up alone. He had walked across it. There was a seal up there, cut into the white ground, as wide as a country. At the center of it there was a hollow, and under the hollow, deep down, a room.
 
 He had looked into the room.
 
@@ -108,7 +108,7 @@ He told them the rest.
 
 The will she had left behind. Black Zetsu, who had passed for Madara's will through the last war, then slid away into the ground when the war ended, and had not been seen since. The Count, who had been buying children with old blood in their veins, children from the old bone clan, Kaguya's own line. The wells.
 
-The new moon in February. The boy in the woodshed with bone in his arms. Haruka, who had sat for twenty years down the Count's deepest shaft and learned to hear something nobody else could hear, and who had walked into the black water on the thirtieth of March with a ring of seal-steel in her stomach.
+The new moon in January. The boy in the woodshed with bone in his arms. Haruka, who had sat for eleven years down the Count's deepest shaft and learned to hear something nobody else could hear, and who had walked into the black water on the thirtieth of March with a ring of seal-steel in her stomach.
 
 The lock. The body. The key.
 
@@ -138,7 +138,7 @@ Gaara opened his eyes. He sat very still. When he spoke, his voice was quiet and
 
 "Yes," said Sasuke.
 
-Gaara watched him for a long time. Kenzō could not read them. They were pale and clear and set in dark rings, and they had been that way since before Kenzō was born, and they gave nothing back.
+Gaara watched him for a long time. Kenzō could not read them. They were pale and clear and set in dark rings, and they gave nothing back.
 
 Darui had unhooked his elbow from the back of his chair. He sat forward now with both forearms on the table and his chin on his fists. "You went to the moon," he said slowly, "and found the woman who started all of it, still alive, and you came home and planted turnips."
 

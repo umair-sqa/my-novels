@@ -10,7 +10,11 @@ Haruka rode under a borrowed coat that smelled of seal fat and someone else's sm
 
 She kept her ruined eyes toward the south because south was where the names lived.
 
-Sasuke pulled for a stretch beside Naruto. The boys took turns at the ropes when Toma's shoulders shook. Kirie walked. She refused the sledge seat except to sleep. Her burned hand stayed open against her coat, bandaged, useless for grip, still hers.
+They had left the children behind. One sledge could not carry them, and the Well had stoves and seal fat to last until autumn. The two guards Naruto had dug out of the low cells had their own hands back now, and they had sworn on them to keep the fires lit.
+
+Naruto had stood among the lamp poles that morning and promised boats. He said it three times. For the first mile he kept turning round. Haruka could hear it in his feet.
+
+Sasuke pulled for a stretch beside Naruto. The boys took turns at the ropes when Toma's shoulders shook. Kirie walked. She refused the sledge seat except to sleep. Her burned hand stayed open against her coat, bandaged, useless for grip, still hers. The Matron walked last on a short cord, wrists tied, her soft shoes as quiet on the snow as they had been on the stair.
 
 Haruka listened to feet. Sasuke's weight struck the ice in short hard sets, the same walk she had named from a cell floor. Fugaku's boy. The clan's sharp leftover. He breathed through his teeth when the rope bit.
 
@@ -125,7 +129,9 @@ Sasuke's rope tightened. "We move."
 
 "Moving is not arriving," Haruka said. "Root taught me the difference."
 
-They hauled through a field of broken plates where the sledge had to be lifted twice. Naruto's gold flashed under the runners. Sasuke's chakra smoked the ice for grip. Haruka held the coat closed and sorted them by sound. Three on the rope. Kirie's lighter steps beside the runners, one arm held close. And off to the east a fifth gait that never touched the rope and never fell behind.
+They hauled through a field of broken plates where the sledge had to be lifted twice. Naruto's gold flashed under the runners. Sasuke's chakra smoked the ice for grip. Haruka held the coat closed and sorted them by sound. Three on the rope. Kirie's lighter steps beside the runners, one arm held close. The Matron at the end of her cord.
+
+And off to the east a sixth gait that never touched the rope and never fell behind.
 
 ---
 

@@ -1,6 +1,6 @@
 # Chapter 526: Both Ways Again
 
-*11 March, year nineteen. From one o'clock until first light, the register room in the bench-house.*
+*12 March, year nineteen. One to three in the morning, the register room in the bench-house.*
 
 Kirie's brand woke her an hour after the Choir began to sing.
 
@@ -14,7 +14,9 @@ She set her teeth and pulled it back down against her side and pinned it there w
 
 They had burned the brand into that palm when she was six, and years later she had let Sasuke's black fire burn it out again, and it had cost her the use of the hand. A voice had sung through that scar before, and she had fought it then too. She had read the Count's ledgers until her eyes bled, and she had learned that a leash has two ends.
 
-She found her boots without letting go of her own arm, and went out. Toma was already in the passage, awake, a lamp in his fist. He looked at her hand and said nothing, and when they reached the bench-house he took her up the stair on his back. Nine years, and he had never once asked whether she could manage a stair alone.
+She found her boots without letting go of her own arm, and went out. Toma was already in the passage, awake, a lamp in his fist. He looked at her hand and said nothing.
+
+When they reached the bench-house he took her up the stair on his back. He had done it all winter, and he had not asked once whether she could manage.
 
 ---
 
@@ -22,7 +24,7 @@ The register room was on the second floor of the bench-house, at the end of the 
 
 Natsu was already there. He was on his feet by the table, a coat pulled on over his nightshirt, the great book open in front of him under two lamps.
 
-He was a broad, quiet, square-handed man of forty, out of a Fire Country farm town, and who had kept the register since old Okabe's cough had taken him in the autumn. He had Okabe's brushes in a jar at his elbow. He did not use them. He used his own.
+He was twenty-five, one of the nine, slight and quiet, with ink to both wrists and a dimple he pretended he didn't have. He had kept the register since old Okabe's lungs gave out, two years ago that month. He had Okabe's brushes in a jar at his elbow. He did not use them. He used his own.
 
 He looked up when Kirie came in, and saw her pinned arm, and his face went still.
 
@@ -33,6 +35,10 @@ She sat. She laid her bleeding hand palm up on the wood and pinned it with her r
 "How many on the land carry it?" she said.
 
 "I'm counting." Natsu turned a page. His finger went down a column of names, steadily, without hurry, just as Okabe's used to. "Every name in the book has a mark if they came with a brand. Okabe started that in the first year. I kept it up." He turned another page. "So far, four thousand and sixty. I'm not done."
+
+"And the ones Karin chained?"
+
+"Eleven hundred. The chains held for an hour. Then they got out of bed like the rest." He did not look up. "Karin's on the clinic floor with a cloth to her nose. She says not to send anyone. She says to hurry."
 
 The door opened again behind them, and Sasuke came in.
 
@@ -160,7 +166,7 @@ Sasuke lifted his head. His left eye was swollen almost shut, the pewter rings b
 
 "Then I go and kill her," he said, "and she walks four thousand people into the wells, and I live with it." His voice was very flat. "Or I sit here and cut nine an hour and Akane breaks and they walk into the wells anyway. Tell me which."
 
-Kirie looked down at her own ruined hand on the table. Red and raw, the closed eye of the brand gaping open in the middle of it.
+Kirie looked down at her own ruined hand on the table. Red and raw, the empty ring of the brand gaping open in the middle of it.
 
 Under the floor, under the hill, the tune kept on, sweet and slow and enormous. One voice. A voice that filled every thread of four thousand two hundred and twelve, and every thread in her own arm, and sang into each of them the same word. *Home.*
 

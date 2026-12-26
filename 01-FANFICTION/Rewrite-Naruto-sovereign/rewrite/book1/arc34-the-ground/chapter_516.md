@@ -2,7 +2,7 @@
 
 *22 and 23 February, year nineteen. The war room under Suna's cliffs at midnight, then the sky over the gray desert.*
 
-Temari had learned the coat from the wind itself, in the end, on a cliff above Suna when she was twenty-three, after six months of trying to learn it from Shikamaru's notes.
+Temari had learned the coat from the wind itself, in the end, on a cliff above Suna the summer before last, after six months of trying to learn it from Shikamaru's notes.
 
 The notes had been very good. Shikamaru's notes always were. They explained, in his small neat hand, how a fighter could hold an element close to the skin and keep it there, as Kakashi held lightning and Kurotsuchi held lime.
 
@@ -42,7 +42,7 @@ It had grown in the night. She was sure of it. The white trunk was wider. The ca
 
 Around her, in a long line across the sky, hung the other platforms.
 
-Gaara had made them in the night. He had stood on the cliffs of Suna until midnight, pulling sand from the cliff faces themselves, from the city's walls, from the rock under the outer gates, from anywhere the roots had not reached.
+Gaara had made them in the night. He had stood on the cliffs of Suna from midnight until almost dawn, pulling sand from the cliff faces themselves, from the city's walls, from the rock under the outer gates, from anywhere the roots had not reached.
 
 He had poured it out across the desert in flat wide floating rafts, each one big enough to hold a hundred people, and lifted them up into the air out of reach of the gray sand below. Thirty of them. Three thousand Sand shinobi standing on them in ranks with their weapons out.
 

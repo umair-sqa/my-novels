@@ -28,11 +28,13 @@ A White guard stood beside the first rope with his spear tucked under one arm. H
 
 Natsu nodded and added a mark to his slate.
 
+This was the one Sasuke had dragged the lid off in the night. The granite cover still lay on the ruts where he'd let go of it, with frost growing up its edge.
+
 The well sat inside its wooden barrier. Its granite collar was black with moisture, and the water had reached the upper edge sometime during the night. Frost covered the stones around it. The dark surface stayed open.
 
 He crouched beside the rope and examined the collar.
 
-There was no crack. The sealing pins held. The mortar had not shifted.
+There was no crack. The script was gone from the rim, peeled off by Sasuke's own eyes, and the water had come exactly to the place where the script had been, and no farther.
 
 "Does it move?" he asked.
 
@@ -264,39 +266,39 @@ Sasuke watched the empty road for a moment. Then he went back into the well yard
 
 ---
 
-By midmorning, the first hawk came in.
+The five slips from the night were pinned in a row over the desk. They were ten words apiece, and scared. By midmorning the villages had found their tempers and their rulers, and the long reports began.
 
-It flew from the Leaf with its feathers wet beneath the wings under a clear sky. The keeper at the roost bench took the tube and carried it straight to Natsu.
+The first came from the Leaf, on a hawk with its feathers wet beneath the wings under a clear sky. The keeper at the roost bench took the tube and carried it straight to Natsu.
 
 The seal bore the village mark.
 
 Natsu slit it with a small knife and flattened the paper under his palm.
 
-The report described the northern border cistern. Its water had reached the collar stone. The ground around it was frozen, and the guards had found the old sealing work whole.
+The northern border cistern had been measured. It was eleven paces deep, and dry in every record since the First. The guards had lowered a lamp on a cord. The flame went under, and it was still burning when they pulled it up.
 
 He read it twice. Then he entered the arrival time, the village and the condition.
 
 The second hawk came from Sand before the Leaf messenger had left.
 
-Its tube carried ochre wax. The report concerned an old bore east of the red ridge. The water had risen without rain. The guards had pulled back from the rim and laid a barrier across the approach.
+Its tube carried ochre wax. A goat had got past the barrier at the old bore and put its nose down to drink. It had stood like that until dawn. It would not lift its head, and nobody would go near enough to lift it.
 
 The third came from Cloud.
 
-The south gate bore had filled during the night. Two watchmen had lost the feeling in their hands after touching the stone collar and had been carried to a local medic.
+It gave the names of the two watchmen with the numb hands, and what the medic had tried. One of them kept tapping his fingers on the blanket, in fours, and said that he wasn't.
 
 Natsu added their names to the medical note and weighted the paper with a stone.
 
-Stone sent its report shortly after noon. Its western quarry shaft had reached the rim, and the iron lid was wet. The village had kept the road around it clear.
+Stone's came shortly after noon, in Kurotsuchi's own large hand. They had put a second lid on the western shaft, and a third on that. All three were wet.
 
 Mist came last.
 
-Chōjūrō's seal was pressed into blue wax. The far spit shaft had filled past its lower ledge, and the watch now stood on the upper rocks.
+Chōjūrō's seal was pressed into blue wax. He had stood the last watch at the far spit himself. The water had come up to the slab and stopped, he wrote, and he did not like how level it was.
 
 Natsu set all five reports in a row.
 
 He checked the dates. He checked the seals. He checked the written measurements.
 
-Every report described the same thing. Water at the collar. Seals whole. Frozen ground. No rain.
+Every report agreed on the bones of it. Water at the collar. Seals whole. Frozen ground. No rain. And all five had stopped rising within the same quarter hour.
 
 The messenger from Mist waited beside the bench while Natsu copied the final line.
 
@@ -342,6 +344,20 @@ Shun leaned against the timber post and looked at the stacks.
 
 Natsu shook his head.
 
+"There was one for me," said Shun.
+
+He'd been holding it for some time, by the look of it. It had gone soft along the folds. It had Mist's blue wax on it, but the writing was Chōjūrō's own, small and tilted and rubbed out in two places.
+
+*They caught the clerk who burned the register,* Natsu read. *He was sitting on the iron cabinet. I don't think he had anywhere to go.*
+
+*He has a ring cut off his wrist. He is seventeen or so and he can write in any hand you show him. He says his name is Riku and that he once lived on a strip of mud with a stone on it. You sent me that name eight years ago and asked me to look. I am sorry it took so long.*
+
+There was one more line, squeezed in at the foot. *He says there was a boy he used to sit beside. He can't tell me who.*
+
+Natsu gave it back. He couldn't think of a mark for it.
+
+"It was me," said Shun. "When the wells are quiet I'll go up there and tell him."
+
 Shun rubbed his gloved hands together. "Hotaru watched them fill before the moon went down. She said the pull came from under every shaft."
 
 "I know."
@@ -354,7 +370,7 @@ Shun watched him square another stack.
 
 "Good."
 
-He left for the eastern watch.
+He went off to the eastern watch, with the letter inside his shirt.
 
 ---
 
@@ -376,7 +392,7 @@ Kenzō lifted his chin.
 
 "How many?"
 
-"Five village reports, three from the smaller settlements, and two corrections."
+"Five long reports, three from the smaller settlements, and two corrections."
 
 "All wells?"
 
@@ -410,7 +426,7 @@ Okabe came in from the rear office carrying a narrow box of sealing wax. His squ
 
 "From the five villages?"
 
-"Five first reports. The rest are corrections and local confirmations."
+"Five full reports. The rest are corrections and local confirmations."
 
 "Separate them by place. Keep each correction behind its original."
 
@@ -466,7 +482,7 @@ Frost crept back along the eastern fence, and the last daylight faded off the sn
 
 Natsu finished the last arrival entry and sanded the page.
 
-He counted the reports again. Ten received. Five first village reports. Three local confirmations. Two corrections.
+He counted the reports again. Ten received. Five full village reports. Three local confirmations. Two corrections.
 
 He wrote the totals at the foot of the sheet and carried it to Okabe.
 

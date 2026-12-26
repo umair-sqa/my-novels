@@ -60,13 +60,13 @@ He laughed and picked the cup up and drank it himself.
 
 At dusk the loud one came.
 
-Suzu saw it from behind the log, with the woman's arm round her. He came down the slope all at once, a lot of him, shouting, and the road men threw gray cloth and the shouting ones burst into smoke wherever it touched. Then a purple light dropped out of the sky, a giant made of bones and fire, and the quiet one was inside it.
+Suzu saw it from behind the log, with the woman's arm round her. He came down the slope all at once, a lot of him, shouting, and the road men threw gray cloth and the shouting ones burst into smoke wherever it touched. Then purple light came up out of the hollow, a cage of ribs made of fire, and the quiet one was inside it.
 
 "Wait," the woman whispered in her ear. "Wait. Stay down."
 
-Suzu stayed down. She watched the tall man cut the purple giant's spear in half. She watched the bones go gray and crumble away to nothing in the smoke.
+Suzu stayed down. She watched the tall man cut the quiet one's spear in half. She watched his long blade go into the purple ribs, and the ribs go gray and crumble away to nothing in the smoke.
 
-She watched the loud one and the quiet one put the giant away and come in small and fast, side by side, and she thought, *they're winning*, right up until the tall man reached back and caught the woman by the collar.
+She watched the loud one and the quiet one stop shouting and come in small and fast, side by side, and she thought, *they're winning*, right up until the tall man reached back and caught the woman by the collar.
 
 ---
 
@@ -102,7 +102,9 @@ It came up into her knees. Into her stomach.
 
 She thought about Mina on her knees in the white stubble, too surprised to cry.
 
-She thought about her page. She'd never seen it. Karin had read it to her by the clinic fire, the night after the trial, in a voice that kept stopping. *Water stock. Girl, newborn. Mother, held. Sold by the season.* Suzu had sat very still the whole time and frosted the inside of the window so thick that Karin had to chip it off in the morning with a knife.
+She thought about her page. She'd never seen it. Karin had read it to her by the clinic fire, after the bench had sat on it, in a voice that kept stopping. *Water stock. Girl, newborn. Mother, held. Sold by the season.*
+
+Suzu had sat very still the whole time and frosted the inside of the window so thick that Karin had to chip it off in the morning with a knife.
 
 She thought about the woman, the whole long walk, holding her hand.
 

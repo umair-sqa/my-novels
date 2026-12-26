@@ -20,9 +20,9 @@ Mifune moved his left foot half a step to the right. The next four came.
 
 ---
 
-He had learned the draw at nine years old, in a cold yard in the Land of Iron, from a teacher who used to strike his knuckles with a bamboo rod every time the blade rang on the scabbard mouth going in. *A sword that rattles is a sword that is late,* the old man used to say. *Draw, cut, return.
+He had learned the draw at nine years old, in a cold yard in the Land of Iron, from a teacher who used to strike his knuckles with a bamboo rod every time the blade rang on the scabbard mouth going in. *A sword that rattles is a sword that is late,* the old man used to say. *Draw, cut, return.*
 
-The return is the cut. The sword spends its life inside its house. It comes out only to finish something.*
+*The return is the cut. The sword spends its life inside its house. It comes out only to finish something.*
 
 Draw, cut, return.
 
@@ -42,7 +42,7 @@ Mifune let himself look at that light once, between draws. Then he did not look 
 
 At the second hour of dark, he began to count.
 
-He counted as he had counted votes at the Council table for three years, without hurry, without moving his lips. Four, and four, and four. He was not fast.
+He counted as he had counted votes at the Council table for six years, without hurry, without moving his lips. Four, and four, and four. He was not fast.
 
 He had never been fast. The young ones were fast, the girls in Leaf with their wind coats and the boys in Cloud with lightning on their skin. He was only early. He drew when the Shells were still two steps away, and the blade was back home before they reached the place where he had been.
 
@@ -60,15 +60,15 @@ He moved half a step to the right.
 
 At the third hour, there was a scuffle of sandals behind him on the heaped bodies, and a voice said, "General."
 
-It was Kurogane's young sergeant, Iori, with the Ironfall scar across his chin. He had crawled out over the dead Shells on the last two arches on his belly, with a water gourd tied around his neck, and now he crouched three paces behind Mifune with his face white in the torchlight.
+It was Kurogane's young sergeant, Heisuke, with the Ironfall scar across his chin. He had crawled out over the dead Shells on the last two arches on his belly, with a water gourd tied around his neck, and now he crouched three paces behind Mifune with his face white in the torchlight.
 
 "The baron says drink, sir."
 
 "The baron is right." Mifune drew and cut, and the click came. "Hold it up."
 
-Iori held the gourd up over his shoulder. Mifune leaned back between draws and drank from it, three swallows, the water cold and tasting of the gourd. Then four more Shells came and he turned back to them.
+Heisuke held the gourd up over his shoulder. Mifune leaned back between draws and drank from it, three swallows, the water cold and tasting of the gourd. Then four more Shells came and he turned back to them.
 
-"The baron says he can relieve you," Iori said behind him. "Any time you give the word."
+"The baron says he can relieve you," Heisuke said behind him. "Any time you give the word."
 
 "Tell the baron his men need sleep more than I do. Tell him I'll call him when I'm tired."
 
@@ -78,7 +78,7 @@ There was a pause.
 
 Draw, cut, return. Mifune breathed out.
 
-"Go back, Iori. Keep low."
+"Go back, Heisuke. Keep low."
 
 The sandals scuffed away over the dead.
 

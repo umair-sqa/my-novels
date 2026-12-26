@@ -16,7 +16,7 @@ Akane stood in the long-house doorway, fork handle tucked at her hip, and counte
 
 "I'm on time for a mother who keeps a door," Kushina said. "Point me at water and at whoever slept worst."
 
-Akane's mouth thinned. She pointed. Kushina moved.
+Akane pointed. Kushina moved.
 
 ---
 
@@ -28,7 +28,7 @@ She spoke plain. Kitchen plain. No council polish.
 
 Natsu sorted bottle caps along the porch board in red and blue and yellow. Ren recited door counts under his breath. Hotaru sat with her eyes shut and her face turned toward the north road as if sound lived there.
 
-Kushina watched that turn and filed it without comment.
+Kushina watched that turn and made no comment.
 
 Kakashi crossed the yard with dust to his knees and a crackle still ghosting across the knuckles of his right hand. The light under the skin refused to finish dying. He flexed once. Sparks jumped and came back.
 
@@ -48,7 +48,7 @@ She spent an hour after that in the granary shade with Genta, sorting beans that
 
 Karin shouted once about boiled cloth and then quieter about a marked palm that hummed less in daylight. Kushina brought her a clean cup and did not ask for a lecture. Karin drank and grunted thanks, which from Karin counted as a festival.
 
-In the lane Hisame passed with a roll of bandage cloth and nodded once. Kushina nodded back. On the strip, nods carried more weight than speeches. Speeches belonged to Konoha corridors and men who sanded votes.
+In the lane Hisame passed with a roll of bandage cloth and nodded once. Kushina nodded back. On the strip, nods carried more weight than speeches. Speeches belonged to Konoha corridors and men who counted votes.
 
 Kushina checked the long-house latch because Akane's knot was a language, and languages wanted reading. The knot held. Inside, the nine's mats lay in their usual order. Outside, the north road kept offering its empty promise.
 
@@ -126,7 +126,7 @@ Kakashi's mask shifted. He almost sounded amused. "Yes, Lady Kushina."
 
 He went back to the fold. She checked the sealed well bar with her own eyes because bars liked witnesses, then returned to the long house and put rice on.
 
-Okabe passed her in the lane with a custody book under his arm and said, "I note your return." Kushina told him to note the rice too. He almost smiled. Mori, from the bench house window, tipped a cup in her direction and said nothing, which from Mori was a full greeting.
+Okabe passed her in the lane with a custody book under his arm and said, "You're back," and wrote it down. Kushina told him to note the rice too. He almost smiled. Mori, from the bench house window, tipped a cup in her direction and said nothing, which from Mori was a full greeting.
 
 Hayato drilled Whites along the ditch and barked soft corrections until ankles remembered the line. Kushina watched one drill set and then left him the ditch. Heirs and Whites and Leaf jumpers each owned a piece of the holding. Her piece was kitchens, mothers, and the road Akane refused to name.
 

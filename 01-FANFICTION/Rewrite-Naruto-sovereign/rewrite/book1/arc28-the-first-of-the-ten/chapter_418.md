@@ -30,7 +30,7 @@ Sasuke stood a little apart. The linen was off his left eye. The lid had healed 
 
 "Who?"
 
-"Ōtsutsuki Shiren." The old monk set his stick on the flagstones. "The tenth of the Ten."
+"Ōtsutsuki Shiren." The old monk set his stick on the flagstones. "The tenth of the Ten. He has my old chair."
 
 Sasuke's hand moved to the hilt at his hip and rested there.
 
@@ -44,7 +44,7 @@ Ishiki sat down on the stair beside Kakashi, carefully, because his knees were v
 
 "And if it's heavy?" said Kakashi.
 
-"Then the Ten send more than a harvest." Ishiki looked at the floor. "I have known him a very long time. In the old house his seat was the last one down the long table, the rod across his knees, and when the reports came in from the fields, he moved one finger along it. And then the rest of the table decided."
+"Then the Ten send more than a harvest." Ishiki looked at the floor. "I have known him a very long time. In the old house he stood behind me at the end of the long table, the rod across his hands, and when the reports came in from the fields, he moved one finger along it. And then the table decided."
 
 "He's called the Judge," said Minato quietly. It wasn't a question.
 
@@ -144,7 +144,7 @@ Ishiki climbed.
 
 At the top he hooked his old knees into the last rope and looked out through the cracked ice.
 
-Shiren stood in the black beyond the shield, exactly as he had sat at the foot of that table. White robes that never stirred. The short horns. The rod across both hands.
+Shiren stood in the black beyond the shield, exactly as he had stood behind that chair. White robes that never stirred. The short horns. The rod across both hands.
 
 For a moment the station, and the boy, and the years Ishiki had spent on this small green world, all fell away, and he was standing in a white room among silent servants, watching one finger move along a beam.
 

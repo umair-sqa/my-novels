@@ -1,6 +1,6 @@
 # Chapter 412: Returned and Lost
 
-*19 to 20 August, year eighteen. Past midnight into late morning. Gate Hall, ninth bay, Kōgetsu.*
+*19 August, year eighteen. Past midnight into late morning. Gate Hall, ninth bay, Kōgetsu.*
 
 ---
 
@@ -28,9 +28,9 @@ A Stone earth-user backed out of the ring with a boy in his arms. The boy's trou
 
 "Name?" said Natsu.
 
-"Bunta. Fourth company." The Stone man coughed grit. "Boy's Shinji."
+"Kazuma. Fourth company." The Stone man coughed grit. "Boy's Shinji."
 
-Natsu found *Bunta* on the asked-twice roster Fuki had brought down before sundown and ticked it. He found *Shinji* on Cedarfall's last slate. He printed *Shinji* under *Returned* in small upright letters.
+Natsu found *Kazuma* on the asked-twice roster Fuki had brought down before sundown and ticked it. He found *Shinji* on Cedarfall's last slate. He printed *Shinji* under *Returned* in small upright letters.
 
 The boy turned his face toward the lamps. His eyes were flat white from edge to edge. A faint hum came from behind his teeth.
 
@@ -58,9 +58,9 @@ He put a creased scrap beside Okabe's book. Fuyuko's writing slanted hard to the
 
 Sakura pressed two fingers to the neck of the man on Minato's second stretcher. She waited three breaths, then shook her head once.
 
-"Sugi," said a limping medic behind her. "Second company. Pulled two of the children clear before something gray broke his ribs."
+"Isao," said a limping medic behind her. "Second company. Pulled two of the children clear before something gray broke his ribs."
 
-Natsu printed *Sugi* under *Lost* on the rescue sheet and set a small *d* beside it in the margin.
+Natsu printed *Isao* under *Lost* on the rescue sheet and set a small *d* beside it in the margin.
 
 From the gallery Shizune leaned over the rail with an infirmary slate. "Ritsu's held past the second bell. The bark's stopped short of his breastbone."
 
@@ -68,7 +68,7 @@ From the gallery Shizune leaned over the rail with an infirmary slate. "Ritsu's 
 
 "He asked for a salted plum."
 
-Natsu went back to the top of the settlers' sheet. *Ritsu* was the first name there, written on the sixteenth when Chise dragged him through. He pressed the dot beside it darker.
+Natsu went back to the top of the settlers' sheet. *Ritsu* was the first name there, written on the fifteenth when Chise dragged him through. He pressed the dot beside it darker.
 
 Down the bay the ring twitched tighter, and another drop of red fell off Sasuke's chin. Behind him the fourth bay's ring flickered gray and steadied.
 
@@ -96,7 +96,7 @@ Natsu's pencil stopped.
 
 Nagi came through behind them with both forearms wrapped in oiled linen. She said the name before anyone asked. "Morihei. Before we got the fire line closed."
 
-Natsu ticked eleven names. He wrote *Morihei* under *Lost* and made his small *d*.
+Natsu ticked twelve names. He wrote *Morihei* under *Lost* and made his small *d*.
 
 ---
 
@@ -116,7 +116,7 @@ She stayed.
 
 ---
 
-An hour before dawn on the twentieth, Minato came through holding a man who would not lie down on the canvas.
+An hour before dawn, Minato came through holding a man who would not lie down on the canvas.
 
 Toki landed on the flagstones with one forearm clamped across his ribs. His shirt was torn open across the chest, and the blood there had dried black. Behind him came Saga Emi with her heavy hammer, lime packed into her knuckles, and two Stone soldiers carrying a bundle wrapped in a blanket.
 
@@ -219,6 +219,14 @@ Naruto's jaw worked until a muscle stood out under his ear.
 Natsu waited with the pencil.
 
 "Two hundred and eighty-nine," said Naruto. "That was his last number. He said to tell you the rest were humming, and he'd been counting the humming ones as living, and he wasn't sure he should. He said you'd know where to put it."
+
+Natsu looked at his own columns. Two hundred and eleven under the hill, and thirteen of theirs. The clerk's number was too big by sixty-five.
+
+Then he thought of Ritsu on Sakura's table with his root cut, still listening to the others hum.
+
+"He's counting the ones we got out as well," he said. "They're still on the line with him. He never took them off."
+
+Naruto turned his face away toward the ring.
 
 Natsu sat still for a breath. Then he wrote, in the margin beside the settlers' *Lost*, very small: *289 speaking, 19 Aug, before dawn. T.*
 

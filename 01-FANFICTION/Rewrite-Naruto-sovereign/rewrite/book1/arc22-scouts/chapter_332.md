@@ -122,7 +122,7 @@ He had both Rinnegan. They were the last of what he had once been, and they had 
 
 He used them now.
 
-He sent nothing out. He had learned that much from Ishiki in the Gate Hall three days ago, sitting at the back wall with his stick across his lap. Anything that left the body belonged to the young one. So he kept it in.
+He sent nothing out. He had learned that much from Ishiki in the Gate Hall three days ago, sitting there on a bench, holding his stick across his lap. Anything that left the body belonged to the young one. So he kept it in.
 
 He put it into the stick, down the straight gray wood he had cut on the eaten world, as far as the tip and no further. The stick was his. It had gone everywhere with him since, and it already had the shape of his hand worn into its top. It was as much his as his own arm.
 

@@ -1,10 +1,12 @@
-# Chapter 15: The Short Throw
+# Chapter 16: The Short Throw
 
 "Don't pull that."
 
 Naruto froze with his finger through the ring. "What happens if I do?"
 
 "The shelf comes out. You'll have to help me put it back."
+
+Sumi's brass key had brought them to the old police storehouse. Half of it was underground. Six scrolls had come here on the night the clan died, and the man who looked after them said there were five, so Sasuke, Naruto and Minato had come to see for themselves.
 
 They'd caught the stores keeper coming back from the bathhouse at lamplight. His hair was still wet behind the ears. He unlocked the cupboard with Sumi's key and lowered a long wooden case onto the bench.
 
@@ -217,3 +219,61 @@ Minato sealed the drawers himself and posted two men at the door.
 On the walk back Sasuke found he could remember, down to the last curl of the ribbon, what he'd got for his birthday that year.
 
 It had been a good birthday. He hated that he'd spent the walk trying to see past his father's face.
+
+***
+
+Somebody had lit the lamp in the front window of his mother's house.
+
+He thought it was probably the old woman from the tofu shop. He'd never asked her to. He stood out in the street and looked at it for a while before he went in.
+
+This was the last night. It hadn't struck him until now. In the morning he would go up to the Hokage's office and take the Uchiha out of Konoha, and after that this would be a house that he visited.
+
+He laid the four scrolls on the kitchen table, and his mother's green book beside them. He put the kettle on and forgot about it.
+
+They ought to be told. It was a stupid idea, because there was nobody here. But he was going to do it in their name, and it didn't seem right that the registrar should hear about it before they did.
+
+He stood behind his own chair and held on to the back of it.
+
+"I'm taking us out," he said. "Tomorrow. All of us."
+
+It sounded very loud. The tap was dripping.
+
+His father would have wanted to see it in writing. He would have read it twice, and grunted, and that would have meant yes. Sasuke was almost sure of that. His mother would have asked if he'd had any supper.
+
+That left one.
+
+There was a door at the end of the passage. He had oiled it, back in the winter, and he'd never opened it. He took the lamp and went and stood in front of it.
+
+"You're going to hate this," he said.
+
+Itachi had been thirteen. They'd told him it was the clan or the village, and that he had to choose, and he chose the village. He killed everyone on this street for it. Then he let his little brother hate him for the rest of his life.
+
+He'd done all that so the Leaf could go on just the way it was, with its market and its festivals, and one Uchiha left in it.
+
+*That's me. I'm the one he left.*
+
+So what right did Sasuke have to go and cross that out?
+
+He put his forehead against the door. The wood was cold.
+
+"I was going to be Hokage," he told it. "So that nobody could ever give that order again. Well, I'm not going to be. I don't want it, and they wouldn't have me."
+
+His throat hurt.
+
+"So I've got to do it some other way. If we're not theirs, then they can't order us. They can't ever get some kid in a room, and shut the door, and tell him it's his family or everybody else."
+
+Nobody answered. He hadn't expected it.
+
+"I'm not going to hurt them," he said. "I know you like the place. I'm leaving it how it was."
+
+He thought about the last time he had seen him. It was in Kabuto's cave, and Itachi was already coming apart into little pieces of light. He'd put his forehead against Sasuke's. He'd said that it didn't matter what Sasuke decided to do after this. He would love him anyway.
+
+He probably hadn't been thinking of anything like this.
+
+"You did say it didn't matter," said Sasuke.
+
+There was a smell of burning. The kettle had boiled dry. He went and took it off the stove, and he opened a window.
+
+There was a perfectly good bed in his old room. He pulled the blanket off it, brought it back down the passage, and lay down on the floor with his back against his brother's door. He used to do that when he was small, so Itachi couldn't leave on a mission without waking him.
+
+It was a hard floor. After an hour or two, he slept.

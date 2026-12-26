@@ -62,7 +62,7 @@ Kirie told them about the four small words.
 
 Kushina listened with her arms folded tighter and tighter. When Kirie described the hand, the small hooks, the little loop at the end of each one, Karin went very still beside her and pressed her right hand flat over the inside of her left wrist.
 
-Kushina knew why. She had seen the faint old scars there, the ones from the Count's cellars, under Karin's chains.
+Kushina knew why. Under that sleeve were the old bite scars, from the years when other people had used the girl's arm without asking.
 
 "So when we call them into the husks," Kushina said, "the first voice they hear is hers."
 
@@ -82,7 +82,7 @@ Karin's face had gone a shade paler. "That's thirteen souls on two sets of chain
 
 "Eleven for now," Orochimaru said. "And I'm sorry. I know what I'm asking."
 
-Kushina looked at the girl, at the dark circles under her eyes and the thin wrists. Karin had been chaining converts' brands one by one since January. Eleven hundred of them. She had stopped sleeping more than four hours a night somewhere around the four hundredth.
+Kushina looked at the girl, at the dark circles under her eyes and the thin wrists. Karin had been chaining brands one by one since January. Eleven hundred of them, out of four thousand. She had stopped sleeping more than four hours a night somewhere around the four hundredth.
 
 "Split it," Kushina said. "Seven for me. Four for her."
 

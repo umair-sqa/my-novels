@@ -58,7 +58,17 @@ Akane nodded once and went.
 
 Kenzō glanced down at the painted map. His finger came to rest on the small green crescent of the land, then moved off the edge of the table, as if he could point past the painted edge of the world to wherever Greenreach hung in its own sky.
 
-"Three hours," he said. "We have done the drill in six minutes."
+"Sasuke?" he said.
+
+"Downstairs, with both hands on the arches." Shikamaru didn't look up. "Whatever's on that road can feel him holding it. If he walks through one door he lets go of the other twenty-four, and your Reds don't come home."
+
+"Naruto."
+
+"On the moon. Eight of them stopped right over the base and they're sitting there looking at him. If he moves, they come down." His brush went on. "I think they were sent to do exactly that."
+
+Kenzō breathed out through his nose.
+
+"Three hours, then," he said. "We have done the drill in six minutes."
 
 Nobody laughed. Natsu, in the corner, wrote something in the margin of the war book and underlined it.
 
@@ -112,7 +122,7 @@ Shun stared at him.
 
 Ren was quiet a moment.
 
-"He's lying," he said. "But not for them. I watched him. His hands keep going to his collar. There's a brand under it, an old one, the closed eye. He's terrified. His eyes keep going to the first arch. He thinks if the Reds come back and the road's shut, the white ones won't come through it. Into the land. Where his wife and children are."
+"He's lying," he said. "But not for them. I watched him. His hands keep going to his collar. There's a brand under it, an old one, the empty ring. He's terrified. His eyes keep going to the first arch. He thinks if the Reds come back and the road's shut, the white ones won't come through it. Into the land. Where his wife and children are."
 
 Shun's mouth went dry.
 
@@ -158,7 +168,7 @@ He stepped through.
 
 It was raining at Greenreach.
 
-It was always raining at Greenreach. Soft green rain, warm as bathwater, falling out of a low green-lit sky onto the silver trees. The ring stone stood in a clearing at the edge of a long valley, with fields running away from it on both sides and the forest climbing the hills beyond.
+It rained every day at Greenreach. Soft green rain, warm as bathwater, falling out of a low green-lit sky onto the silver trees. The ring stone stood in a clearing at the edge of a long valley, with fields running away from it on both sides and the forest climbing the hills beyond.
 
 The fields were empty.
 
