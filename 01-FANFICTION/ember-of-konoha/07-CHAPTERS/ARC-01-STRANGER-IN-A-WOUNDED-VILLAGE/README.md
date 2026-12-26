@@ -3,7 +3,7 @@
 **Chapters:** 1–8  
 **Timeline:** Day 0 (arrival night) through Day 12 (approved)  
 **Plan status:** Author-approved, all three Arc I review findings resolved at plan level.  
-**Manuscript status:** Draft v0.3 · Unapproved · No chapter revision authorized.  
+**Manuscript status:** Fresh rewrite v0.4 · Unapproved · Author authorized rewriting all eight chapters. Read the [new v0.4 manuscript drafts, plans and writer reports](../../11-REVISION/ARC-01-FRESH-REWRITE-v0.4-INDEX.md). The v0.3 chapter files are retained as unapproved version history; no promotion has been authorized.  
 **Planning method:** Serial Chapter Planner v2.2.1 (arc-level review).
 
 ## Arc purpose
