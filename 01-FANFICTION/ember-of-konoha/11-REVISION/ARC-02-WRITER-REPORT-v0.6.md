@@ -6,10 +6,10 @@ Continues from the unapproved Arc I v0.5 candidate. Plan: `ARC-02-PLAN-v0.6.md`.
 
 | File | Words | SHA-256 |
 |---|---:|---|
-| CHAPTER-0009-draft-v0.6.md | 2139 | d10b97d898b1b26d0e217e377ddd0f0e696024f7c7af63ee4ec98f2227c4168f |
-| CHAPTER-0010-draft-v0.6.md | 1647 | 9e34497fedc266f305dc641e9be6ba4fab1a1b941f55a1275c27e17b25d757eb |
-| CHAPTER-0011-draft-v0.6.md | 1584 | aae54a01285c0aab68afaba618717f2d8a6d918af44bf179b763e990b373b396 |
-| CHAPTER-0012-draft-v0.6.md | 1686 | 3b45ac6cf01e2254d379eb335624ccf0191019a7802ff5dc98761a29f7c39dae |
+| CHAPTER-0009-draft-v0.6.md | 2123 | d10b97d898b1b26d0e217e377ddd0f0e696024f7c7af63ee4ec98f2227c4168f |
+| CHAPTER-0010-draft-v0.6.md | 1632 | 9e34497fedc266f305dc641e9be6ba4fab1a1b941f55a1275c27e17b25d757eb |
+| CHAPTER-0011-draft-v0.6.md | 1571 | aae54a01285c0aab68afaba618717f2d8a6d918af44bf179b763e990b373b396 |
+| CHAPTER-0012-draft-v0.6.md | 1670 | 3b45ac6cf01e2254d379eb335624ccf0191019a7802ff5dc98761a29f7c39dae |
 
 ## What happens
 
