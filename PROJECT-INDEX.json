@@ -80,6 +80,24 @@
       ]
     },
     {
+      "projectId": "ember-of-konoha",
+      "title": "Ember of Konoha",
+      "type": "fanfiction",
+      "status": "PLANNING",
+      "genre": "Naruto AU",
+      "path": "01-FANFICTION/ember-of-konoha",
+      "manifest": "01-FANFICTION/ember-of-konoha/project.json",
+      "legacyFolderSlug": "ember-of-konoha",
+      "stateKey": "ember-of-konoha",
+      "universes": [
+        {
+          "universeId": "naruto",
+          "version": "1.6.0",
+          "relationship": "adapted-franchise"
+        }
+      ]
+    },
+    {
       "projectId": "the-last-winter-of-wyrm",
       "title": "The Last Winter of Wyrm",
       "type": "original",

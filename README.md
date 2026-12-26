@@ -12,6 +12,7 @@ my-novels/
 ├── 01-FANFICTION/
 │   ├── naruto-the-world-madara-could-not-control/
 │   ├── naruto-madara-wins-but-gives-up/
+│   ├── ember-of-konoha/
 │   ├── ember-of-the-fallen-leaf/
 │   └── naruto-the-empty-graves/
 ├── 02-ORIGINAL-NOVELS/
