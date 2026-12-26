@@ -11,17 +11,18 @@
 
 The source Story Book and Character Dossier place Hikari's discovery and rescue around two years after Ren's arrival. The opening therefore needs to cover a genuine two-year interval. The earlier 20-chapter sequence stated this span but did not make it sufficiently visible. The 29-chapter sequence remains a working baseline, not a fixed quota; Arc I was revised to eight chapters in v0.2.
 
-Use **Day 0 = Ren's arrival in Konoha** as the relative anchor. Do not assign an absolute calendar date until the project source establishes one. The offsets below are planning windows, not immutable dates. They may move as chapters are drafted, but the causal order must remain intact.
+Use **Day 0 = the night Ren arrives in Konoha** as the relative anchor. The first dawn after arrival is Day 1. Arc I's Day 0–12 plan is author-approved (H01, H02, M01); the remaining offsets are working planning windows. Do not assign an absolute calendar date. The approved sequence governs future revision; the current v0.3 manuscript is still unapproved and unchanged.
 
 | Relative time | Chapter(s) | Event / state | Evidence the reader should see |
 |---|---|---|---|
-| Day 0 | 1–2 | Ren follows intelligence and deduction, clashes with Naruto as Kurama senses unfamiliar ancient power, reaches Sasuke, learns the execution rumour is false and Sasuke chose confinement | Immediate continuity, physical damage, fatigue, the night still in progress |
-| Day 0 | 3–4 | Controlled temporary release, joint nonlethal victory by Naruto and Sasuke, restraints restored, medical aftermath, injured guard, and terms for a longer conversation | Injuries, disrupted routines, guards and responders still dealing with the breach |
-| Day 1 | 5 | Sasuke gives a qualified account of the coup and massacre; Ren confirms his Temple of the Sun upbringing and Raiden name | Knowledge sources remain distinct; Ren stays for answers only. Permanent cooperation depends on restitution |
-| Days 2–3 | 6 | Medical limits, separately authorized temporary Rinnegan access and resealing, controlled energy assessment, first unexplained spatial distortion | Follow-up examination, incident report, separate witness observations, no cosmological explanation |
-| Day 4 | 7 | Jōnin Council, inquiry and conditional decision | Toma speaks for the ward. Ibiki objects. Kakashi reserves property and pardon decisions. |
-| Days 5–6 | 7 | Clearance and guarded lodging transfer, then one trial walk | Toma and Seki accompany Ren. Naruto can leave to help the patrol. Station clearance governs the detour. |
-| Day 12 | 8 | One supervised district inspection and first limited records review | Childhood recognition without complete massacre recall, structural safety, Uchiha Police Force inventory, missing transfer records, incomplete Warring States-era reference |
+| Day 0, night | 1–2 | Ren follows intelligence and deduction, clashes with Naruto as Kurama senses unfamiliar ancient power, reaches Sasuke, learns the execution rumour is false and Sasuke chose confinement | Immediate continuity, physical damage, fatigue, the night still in progress |
+| Day 0, night | 3 | Controlled temporary release, joint nonlethal victory by Naruto and Sasuke, restraints restored | Immediate damage and fatigue; guards and responders still dealing with the breach |
+| Day 1 | 4 | Medical treatment, injured guard, accountability, and request for a conversation the next afternoon | Injuries and disrupted routines; Ren's map is drawn that night |
+| Day 2 | 5 | Sasuke gives a qualified account of the coup and massacre; Ren confirms his Temple of the Sun upbringing and Raiden name | Knowledge sources remain distinct; Ren stays for answers only. Permanent cooperation depends on restitution |
+| Days 3–4 | 6 | Medical limits, separately authorized temporary Rinnegan access and resealing, controlled energy assessment, first unexplained spatial distortion | Follow-up examination, incident report, separate witness observations, no cosmological explanation |
+| Day 5 | 7 | Jōnin Council, inquiry and conditional decision | Toma speaks for the ward. Ibiki objects on operational grounds. Older political figures oppose Uchiha resurgence; Naruto supports helping Ren. Kakashi retains accountability through negotiated settlement with cooperation and surveillance, not financial punishment; property and pardon decisions are distinct. |
+| Days 6–11 | 7 | Clearance and guarded lodging transfer, first trial walk (Day 7), review and two further bounded outings before inspection | Toma and Seki accompany Ren. Naruto can leave to help the patrol. Station clearance governs the detour. Ren observes the village and begins preparing a political approach. No unrestricted access. |
+| Day 12 | 8 | One supervised inspection of the post-Nine-Tails peripheral district and limited records review | Childhood recognition, structural safety, restitution evidence including Uchiha Police Force assets, one incomplete Warring States archival reference. Stamp may remain emotional; missing-key-cabinet subplot dropped. No Hikari identification or cosmic explanation. |
 | Weeks 3–4 | 9 | Full restitution commitment and clan recognition with staged implementation | Formal schedule, named responsibilities, evidence rules, objections, deadlines, restricted access |
 | Weeks 5–6 | 10 | Sasuke's formal pardon and release | Separate legal milestone, changed movement through Konoha, no suggestion that history is erased |
 | Week 6 onward | 11 | First ordinary social gathering after release | Familiar friends bring their own history; awkwardness, interruptions, duties, and future plans |
@@ -76,9 +77,9 @@ Characters enter only when their role creates a meaningful connection to the cha
 
 | Character / group | Natural entry points | Continuing development |
 |---|---|---|
-| Naruto | Village aftermath; public spaces; Sasuke's release; social gatherings; training and recovery; ordinary village obligations | Must have a life and relationships independent of Ren's needs. His friendship with Sasuke should change through repeated contact, not one reunion meal. |
+| Naruto | Village aftermath; public spaces; Sasuke's release; social gatherings; training and recovery; ordinary village obligations | Supports Ren because he recognizes his sincere intention to help Sasuke and supports restitution, without excusing the harm. Must have a life and relationships independent of Ren's needs. His friendship with Sasuke should change through repeated contact, not one reunion meal. |
 | Sakura | Ren's medical follow-up; Sasuke's arm; serum review and treatment; ordinary hospital duties | Medical expertise and judgment stay independent. She can care deeply and disagree sharply. |
-| Jōnin Council | Day 4 security advice after the assessment | The council hears operational dissent. Kakashi sets movement terms. This meeting has no jurisdiction over the later compact or pardon. |
+| Jōnin Council | Day 5 security advice after the assessment | The council hears operational dissent. Kakashi sets movement terms. This meeting has no jurisdiction over the later compact or pardon. |
 | Kakashi | Security, initial accountability, restitution process, pardon, authorization for Hikari mission | Governance is constrained by manpower, records, politics, and public trust. |
 | Tsunade | Immediate medical assessment, medical oversight and consultation where useful | Do not reduce her to a single warning scene. Maintain her expertise and post-war authority. |
 | Shikamaru | Resource allocation, schedule/logistics, policy consequences, security trade-offs | Tactical intelligence is not omniscience. He should disagree for specific practical reasons. |

@@ -1,29 +1,43 @@
 # Arc I — The Stranger in a Wounded Village
 
 **Chapters:** 1–8  
-**Timeline:** Day 0 through the second week  
-**Status:** Draft v0.3 · Unapproved · 2026-12-26
+**Timeline:** Day 0 (arrival night) through Day 12 (approved)  
+**Plan status:** Author-approved, all three Arc I review findings resolved at plan level.  
+**Manuscript status:** Draft v0.3 · Unapproved · No chapter revision authorized.  
+**Planning method:** Serial Chapter Planner v2.2.1 (arc-level review).
 
 ## Arc purpose
 
 Ren arrives in Konoha believing Sasuke is about to be executed and that he must rescue the only other Uchiha he knows to be alive. The arc dismantles that assumption without dissolving Ren's underlying clan-continuity drive.
 
-The movement is from unilateral rescue to accountable participation. Ren learns that Sasuke chose to remain in custody, accepts that the breach harmed people who were not his enemies, hears the truth of the massacre with its known and unknown parts kept distinct, and chooses to remain in Konoha under supervision. A controlled assessment produces an unexplained resonance. After the Jōnin Council hears objections and Kakashi sets conditions, Ren experiences the village as a living community and begins the first limited investigation of the Uchiha district and its records.
+The movement is from unilateral rescue to accountable participation and strategic influence. Sasuke is stronger in direct combat. Ren can achieve important outcomes through discreet background political operations, intelligence, alliances, negotiation and selective disclosure, using methods comparable to Danzō's without automatically adopting his ideology or conduct. Ren learns that Sasuke chose to remain in custody, accepts that the breach harmed people who were not his enemies, hears the truth of the massacre with its known and unknown parts kept distinct, and chooses to remain in Konoha under supervision. A controlled assessment produces an unexplained resonance. After the Jōnin Council hears objections and Kakashi sets conditions, Ren experiences the village as a living community and begins the first limited investigation of the Uchiha district and its records.
 
-The arc does not complete restitution, grant Sasuke a formal pardon, or restore the district. It ends with a historical record reference that cannot yet be explained. The next arc must turn that clue and the provisional access process into a documented compact and real decisions.
+The arc does not complete restitution, grant Sasuke a formal pardon, or restore the district. It ends with restitution demands supported by the first records inspection and a historical reference that cannot yet be explained. Because the failed rescue becomes a decision to seek restitution and sustained influence, Arc II must negotiate the full compact and distinguish it from the settlement over Ren's attack.
 
-## Chapter sequence
+## Approved decisions
+
+| ID | Resolution | Carry-forward |
+|---|---|---|
+| H01 | Twelve-day plan: arrival night Day 0, first dawn Day 1. | Use the chapter sequence below and the chronology ledger; reconcile v0.3 prose only when revision is authorized. |
+| H02 | Negotiated settlement instead of financial punishment; temporary surveillance and cooperation; keep individual accountability for Ren's attack. | Record injuries, damages, inquiry, staffing and allied political concerns through later arcs. Naruto actively helps because he understands Ren's intentions. Political resistance comes primarily from old-guard figures, not blanket villager prejudice. |
+| M01 | Consolidate restitution-related details into one investigation. Police records/equipment are general audit items; Fugaku's stamp may remain an emotional detail; drop the missing key cabinet as a standalone subplot. | Retain the incomplete Warring States reference (Hikari discovery around two years after arrival) and unexplained resonance (later cosmic storyline). Do not reveal names or causes prematurely. |
+
+**Land:** Seek restitution of the Uchiha district assigned after the Nine-Tails attack, or equivalent territory at Konoha's outskirts; not central village land. Exact boundaries or alternative site remain unresolved if the original district cannot be restored. Chapter 8 confers temporary inspection access only.
+
+**Ren's role:** His immediate rescue objective fails because he acts on the false report and faces stronger opponents. Preserve his capacity to work discreetly and pragmatically against political threats to the clan; the political shift is a consequence of the failure, not unexplained authority or omniscience. He can gather evidence of confiscation and political leverage while operating within the story's access and security constraints. His formal position as Clan Elder is established in Arc II alongside Sasuke's Clan Chief recognition.
+
+## Chapter sequence (approved plan)
 
 | Ch. | Title | Timing | Exit change |
 |---:|---|---|---|
 | 1 | The Stray Spark | Day 0 | A porter’s directions and a visible signature lead Ren to a possible prisoner. Naruto denies the rumour. |
 | 2 | Subterranean Descent | Day 0 | Sasuke refuses extraction. Daichi is pinned once. Ren helps free him, then flees a binding order by the east stair. |
 | 3 | Fire and Lightning | Day 0 | Naruto buys time for a supervised release. Sasuke swaps Ren into reach and the two capture him alive. |
-| 4 | The Cost of the Breach | Day 0 | Ren records his choice at the seal. Sasuke gives his reasons and asks for a childhood map. |
-| 5 | The Truth of the Night | Day 1 | The massacre account changes the terms of staying. Ren and Sasuke agree to request the records. |
-| 6 | The Tremor in the Pillars | Days 2–3 | Maki takes the request. The separately authorized assessment ends in a spatial anomaly and separate testimony. |
-| 7 | A Village That Wakes | Days 4–6 | The Jōnin Council advises Kakashi. A conditional walk tests the escorts and lets Naruto leave for duty. |
-| 8 | The Ashes Beneath the Archive | Day 12 | A supervised inspection yields a police stamp trail, a disputed address and a scrap of a historical index. |
+| 4 | The Cost of the Breach | Day 1 | Medical treatment, injured guard and accountability. Sasuke gives his reasons and arranges the next afternoon's conversation; Ren draws his childhood map that night. |
+| 5 | The Truth of the Night | Day 2 | The massacre account changes the terms of staying. Ren and Sasuke agree to request the records. |
+| 6 | The Tremor in the Pillars | Days 3–4 | Maki takes the request. The separately authorized assessment ends in a spatial anomaly and separate testimony. |
+| 7 | A Village That Wakes | Day 5 council; Days 6–11 movement | Council advises and Kakashi negotiates temporary conditions. Naruto advocates helping Ren. Clearance, first trial walk on Day 7, continued escorted observations and review before Day 12. |
+| 8 | The Ashes Beneath the Archive | Day 12 | Supervised inspection identifies restitution needs and a fragment of a Warring States archive reference. Ren prepares the demands; neither the compact nor possession of the district has been established. |
 
 ## Drafting constraints carried forward
 
@@ -35,7 +49,7 @@ The arc does not complete restitution, grant Sasuke a formal pardon, or restore 
 - Do not reveal Ren's infertility or explain the Eldwurms / Eight Pillars in this arc.
 - Sasuke's confinement is voluntary penance, not an execution sentence. Temporary physical release is not a pardon.
 - Sasuke’s release for combat and the temporary removal of the eye seal during the assessment are separately authorized. His right wrist, ankle restraints, dampeners and eye coverings have different states during visits.
-- The provisional compact, Clan Elder appointment, formal pardon, and substantive handovers belong to the next arc. Do not imply they have already happened.
+- The full restitution compact, Clan Chief/Elder recognition, formal pardon and substantive handovers belong to Arc II. Do not imply they have already happened. Ren's attack settlement is separate from the compact.
 - The Chapter 8 visit is a single supervised inspection under Kakashi's limited authorization, not unrestricted district or archive access.
 - The Uchiha Police Force was Konoha's police force. Do not invent a separate non-Uchiha police unit for this period.
 - No Root name or Root-specific knowledge enters Ren's viewpoint before his in-story discovery.

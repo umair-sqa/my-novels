@@ -10,6 +10,8 @@
 
 All chapters remain unapproved. Arc I v0.3 replaces v0.2 at commit 137afec. See the [writer report](ARC-01-WRITER-REPORT-v0.3.md). Chapters 9–29 are unchanged. Earlier approvals were revoked and no prior drafts are creative authorities.
 
+The Arc I time column now records the author-approved planning target, not corrected manuscript dates; the original v0.3 chapter bytes and source/revision descriptions remain unchanged. See the [approved Arc I plan](../07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/README.md). The chapter-level approval column is unchanged.
+
 ## Active 29-chapter sequence
 
 | Ch. | Title | Relative time | Active manuscript | Source / revision note | Approval |
@@ -17,10 +19,10 @@ All chapters remain unapproved. Arc I v0.3 replaces v0.2 at commit 137afec. See 
 | 1 | The Stray Spark | Day 0 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0001-the-stray-spark.md` | v0.3. A porter’s directions and a visible signature lead Ren to a possible prisoner. Naruto denies the rumour. | Unapproved |
 | 2 | Subterranean Descent | Day 0 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0002-subterranean-descent.md` | v0.3. Sasuke refuses extraction. Daichi is pinned once. Ren helps free him, then flees a binding order by the east stair. | Unapproved |
 | 3 | Fire and Lightning | Day 0 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0003-fire-and-lightning.md` | v0.3. Naruto buys time for a supervised release. Sasuke swaps Ren into reach and the two capture him alive. | Unapproved |
-| 4 | The Cost of the Breach | Day 0 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0004-the-cost-of-the-breach.md` | v0.3. Ren records his choice at the seal. Sasuke gives his reasons and asks for a childhood map. | Unapproved |
-| 5 | The Truth of the Night | Day 1 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0005-the-truth-of-the-night.md` | v0.3. The massacre account changes the terms of staying. Ren and Sasuke agree to request the records. | Unapproved |
-| 6 | The Tremor in the Pillars | Days 2–3 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0006-the-tremor-in-the-pillars.md` | v0.3. Maki takes the request. The separately authorized assessment ends in a spatial anomaly and separate testimony. | Unapproved |
-| 7 | A Village That Wakes | Days 4–6 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0007-a-village-that-wakes.md` | v0.3. The Jōnin Council advises Kakashi. A conditional walk tests the escorts and lets Naruto leave for duty. | Unapproved |
+| 4 | The Cost of the Breach | Day 1 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0004-the-cost-of-the-breach.md` | v0.3. Ren records his choice at the seal. Sasuke gives his reasons and asks for a childhood map. | Unapproved |
+| 5 | The Truth of the Night | Day 2 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0005-the-truth-of-the-night.md` | v0.3. The massacre account changes the terms of staying. Ren and Sasuke agree to request the records. | Unapproved |
+| 6 | The Tremor in the Pillars | Days 3–4 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0006-the-tremor-in-the-pillars.md` | v0.3. Maki takes the request. The separately authorized assessment ends in a spatial anomaly and separate testimony. | Unapproved |
+| 7 | A Village That Wakes | Day 5; Days 6–11 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0007-a-village-that-wakes.md` | v0.3. The Jōnin Council advises Kakashi. A conditional walk tests the escorts and lets Naruto leave for duty. | Unapproved |
 | 8 | The Ashes Beneath the Archive | Day 12 | `ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/CHAPTER-0008-the-ashes-beneath-the-archive.md` | v0.3. A supervised inspection yields a police stamp trail, a disputed address and a scrap of a historical index. | Unapproved |
 | 9 | A Compact of Uneasy Hands | Weeks 3–4 | `ARC-02-NAMES-DECISIONS-AND-RESTITUTION/CHAPTER-0009-a-compact-of-uneasy-hands.md` | New prose: implementation schedule attached to the provisional compact; not completed restitution | Unapproved |
 | 10 | A Name Beneath the Seal | Weeks 5–6 | `ARC-02-NAMES-DECISIONS-AND-RESTITUTION/CHAPTER-0010-a-name-beneath-the-seal.md` | Prior v0.4 Chapter 7 remapped; sixth-week anchor added | Unapproved |

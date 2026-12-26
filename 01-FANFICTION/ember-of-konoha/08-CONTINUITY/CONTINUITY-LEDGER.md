@@ -10,6 +10,10 @@ The [13 approved AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#author
 - Custody and terms (F32, F35, F04, F84). Separate Sasuke’s personal refusal from village authority. Preserve his revolutionary motive without an Infinite Tsukuyomi plan. Temporary cooperation precedes negotiated restitution.
 - Assessment and district (F57, F59, F70). Track Rinnegan unsealing separately from the fight, distinguish witnesses, preserve the title and use age-limited memories.
 
+## Arc I plan approval
+
+All three findings H01, H02 and M01 in the [Saga I review](../11-REVISION/SAGA-I-ARC-PLAN-REVIEW-v0.1.md) have been resolved at plan level. The [Arc I plan](../07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/README.md) and [additional AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#arc-i-plan-decisions) govern the next authorized revision. The manuscript has not been revised or approved. Track the breach and negotiated settlement as individual accountability; maintain distinct political old-guard opposition, Naruto's support, and ordinary civilian reactions to events rather than clan-wide prejudice.
+
 ## Confirmed project facts
 
 - The opening takes place after the Fourth Great Ninja War.
@@ -24,7 +28,8 @@ The [13 approved AU decisions](../12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md#author
 - Ren believes Sasuke is facing execution and returns to extract him. The execution report is false.
 - Sasuke's confinement is not an execution sentence. He chose to remain in custody while the post-war political and pardon process was settled.
 - All prior chapter approvals were revoked on 2026-12-25. Arc I v0.3 remains unapproved.
-- Sasuke and Ren enter the process as claimants. The Arc II compact recognizes the Clan Chief and Clan Elder roles respectively.
+- Sasuke and Ren enter the process as claimants. The Arc II compact recognizes the Clan Chief and Clan Elder roles respectively. Sasuke is stronger than Ren in direct combat at this stage. Ren compensates through discreet political work, intelligence, negotiation and strategic influence, including behind-the-scenes methods comparable to Danzō's, without inheriting his ideology, institution or specific conduct.
+- The intended Uchiha land is the district allocated after the Nine-Tails attack or equivalent peripheral territory, not the village center. If the former site cannot be restored, the exact alternative location remains an author decision.
 - The compact begins an audit and restoration process. It is not completed restitution.
 - Sasuke's formal pardon/release is distinct from his temporary physical release in Chapter 3 and from the restitution compact. His formal pardon is granted in expanded Chapter 10 (the former v0.4 Chapter 7).
 - Sasuke's serum treatment and recovery precede Hikari's discovery and unsealing.
