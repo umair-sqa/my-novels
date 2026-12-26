@@ -6,9 +6,9 @@
 
 **Former title:** Ember of the Fallen Leaf. Both titles refer to the same Ren Uchiha crossover novel. PR #63 is the continuing project. The separate premise alternatives in PR #64 are superseded and have no canon authority.
 
-**Continuity:** Naruto v1.6.0 and DOTA: Dragon's Blood v1.0.0 remain pinned. Ren Uchiha (Temple name Raiden) is the protagonist. The [AU canon and approved decisions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md) govern the project. The [Arc I](07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/README.md) and [Arc II](07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/README.md) plans are author-approved; all manuscripts remain unapproved.
+**Continuity:** Naruto v1.6.0 and DOTA: Dragon's Blood v1.0.0 remain pinned. Ren Uchiha (Temple name Raiden) is the protagonist. The [AU canon and approved decisions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md) govern the project. All four Saga I arc directions are author-approved; the [master chronology](08-CONTINUITY/MASTER-CHRONOLOGY.md) distinguishes approved targets from proposed future-arc dates. All manuscripts remain unapproved.
 
-The author approved the four-saga and 17-arc classification. The five existing production arcs retain their chapter numbering and draft status. Arcs VI–XVII are the high-level continuation of the recovered original outline. Specific mechanics, dates, outcomes, and chapter counts beyond Chapter 29 remain provisional until developed and, where necessary, approved. No new chapters are authorized.
+The author approved the four-saga and 17-arc classification. The five existing production arcs retain their chapter numbering and draft status. Arcs VI–XVII are the high-level continuation of the recovered original outline. The firstborn-before-revival milestone and showing the friends' marriages/gifts are author-directed; the selected family count and future chronology windows are planning choices, not approved manuscripts or fully developed later arcs. Specific mechanics, dates, outcomes, and chapter counts beyond Chapter 29 remain provisional until developed and, where necessary, approved. No new chapters are authorized.
 
 Sources: [Original master narrative outline](https://docs.google.com/document/d/1TVJrDxRqpoBnqL9Djcdl--DP9Izt-fxu-4thWOtrbdQ/edit), [original story structure](https://docs.google.com/document/d/19_SEBy1hnjW1XWY9hDCrXjz3V389peyUpAPXrIEg7Rw/edit) and [active 29-chapter architecture](11-REVISION/CH01-29-EXPANDED-STORY-ARCHITECTURE-v0.2.md). The current AU decisions and approved structural changes control where the earlier sources differ.
 
@@ -20,8 +20,8 @@ Ren arrives in a wounded Konoha believing Sasuke needs rescue. The failed extrac
 |---|---|---:|---|
 | 1 | The Stranger in a Wounded Village | 1–8 | Days 0–12. Failed rescue and joint confrontation, accountability through negotiated settlement, massacre truth, unexplained resonance, Jōnin Council and first limited inspection of the peripheral Uchiha district. Ren shifts toward political and strategic influence; the incomplete historical reference prepares Saga II. |
 | 2 | Names, Decisions, and Restitution | 9–12 | Weeks 3–8. Ren leads the actual restitution negotiations; Sasuke has final clan authority. Jointly agreed disputed claims, separate canon-based pardon by Kakashi, same-evening social re-entry, and early uncontested district and asset handovers. |
-| 3 | A Body, a Choice, and Recovery | 13–20 | Sasuke's medical decision, informed consent, treatment and gradual rehabilitation under Sakura's authority. |
-| 4 | The Year Between the Answers | 21–23 | Village life, cumulative restitution and changing relationships leading toward the two-year point. |
+| 3 | A Body, a Choice, and Recovery | 13–20 | Months 2–10. Ren's covert research deal in Hidden Sound, legitimate commercial journey, serum delivery, Sasuke's voluntary treatment around Month 5 and biological arm function within 1–2 days. Sasuke learns Mokuton rapidly using his excellent chakra control; Ren develops commercial and political influence. Sakura learns after regeneration. |
+| 4 | The Year Between the Answers | 21–23 baseline | Months 10–24. Ren earns increased independence and connections beyond Sasuke's strength; meaningful commercial, reconstruction, social and archive milestones. Routine administrative work passes in the background. Chapter count follows events, not a quota. Hikari remains unidentified until Arc V. |
 
 **Handoff:** Sustained restitution and archive work make Hikari's discovery possible. The resonance remains unexplained. Ren's loyalty, losses, and desire to restore the clan remain central.
 
@@ -32,12 +32,12 @@ The recovered clan records connect Ren and Sasuke to Hikari. Her awakening shift
 | Arc | Title | Chapters | Main story movement |
 |---|---|---:|---|
 | 5 | Hikari, a Person Behind the Record | 24–29 | Archive discovery, specialist research and authorization, expedition and Hikari's awakening. |
-| 6 | The Last Survivors | TBD | Hikari's recovery and integration into the clan, with her own choices and the survivors' developing relationships. |
-| 7 | The White Zetsu Hunt | TBD | Locate and capture surviving White Zetsu remnants, subject to ethical, logistical and power-system limits. |
-| 8 | The Secret Art of Revival | TBD | Negotiate with Gaara, research the proposed revival method and establish its limits, safeguards and costs. |
-| 9 | The Fallen Clan Returns | TBD | The planned Uchiha resurrection, including Itachi and Shisui, and the immediate human consequences. |
+| 6 | The Last Survivors | TBD | Hikari's recovery, agency and integration. Develop Sasuke and Hikari's relationship and free adult choice, with marriage and firstborn planned before revival (Years 2–5). |
+| 7 | The White Zetsu Hunt | TBD | Locate and capture surviving White Zetsu remnants during the Years 2–5 window alongside relationship and clan development, subject to ethical, logistical and power-system limits. |
+| 8 | The Secret Art of Revival | TBD | Revisit Ren's working relationship with Orochimaru for Edo Tensei knowledge, negotiate with Gaara, research revival and establish its limits, safeguards and costs. Family milestones continue as warranted. |
+| 9 | The Fallen Clan Returns | TBD | Planned Year 5 Uchiha resurrection after Sasuke and Hikari's firstborn, including Itachi and Shisui, and the immediate human consequences. |
 
-**Handoff:** The return of the clan changes Konoha's demographics, relationships and political balance. The original outline proposes approximately 1,000 resurrected Uchiha and a combination of White Zetsu vessels, Edo Tensei and Kishō Tensei research. The exact number, mechanics, consent, vitality cost and ocular effects still require dedicated AU development. Hikari's awakening or integration creates no obligation to marry or have children.
+**Handoff:** The return of the clan changes Konoha's demographics, relationships and political balance. The original outline proposes approximately 1,000 resurrected Uchiha and a combination of White Zetsu vessels, Edo Tensei and Kishō Tensei research. The exact number, mechanics, consent, vitality cost and ocular effects still require dedicated AU development. Hikari's awakening or integration creates no obligation to marry or have children. The author delegated the number of children; the chosen planning target is one firstborn before the Year 5 resurrection. Adult age, free mutual consent, and sufficient development must be established; exact dates, child's details and any later children remain open.
 
 ## Saga III — Ashes of the Past
 
@@ -47,7 +47,7 @@ The returned clan forces the village and other nations to respond. The political
 |---|---|---:|---|
 | 10 | A Clan Reborn | TBD | Reintegration of resurrected Uchiha into society, family life, clan governance and the practical burden of restoration. |
 | 11 | The Great Upheaval | TBD | Political and military consequences across the Five Great Nations, driven by the return of the Uchiha. |
-| 12 | The Lunar Crisis | TBD | The planned Toneri Ōtsutsuki events. Establish their timing and relationship to the altered political state against the shared chronology. |
+| 12 | The Lunar Crisis | TBD | The planned Toneri Ōtsutsuki events. Working AU chronology defers this beyond Year 5 to retain the approved arc order and original story-book wedding-after-revival framing; Naruto and Hinata's wedding follows the crisis. Timing divergence is explicit and remains a future-arc planning choice. |
 | 13 | Fractures in Reality | TBD | Investigation of the Eight Pillars, Temple of the Sun and Eldwurms as the disturbances intensify. |
 
 **Handoff:** The political and lunar crises and the evidence of the fractures open the investigation into the cosmic order. Preserve character knowledge boundaries. The original references establish the direction of escalation but do not establish every causal link.
@@ -65,7 +65,7 @@ Ren confronts the broader consequences of the ancient cosmic mysteries. His pers
 
 ## Planning controls
 
-- The current five arcs consist of 29 existing, unapproved chapters. Arc I and Arc II plans are approved, not their manuscripts. Chapters 9–29 remain existing drafts; Arcs III–IV still require plan review.
+- The current five arcs consist of 29 existing, unapproved chapters. Saga I's four arc directions are approved, not their manuscripts. Chapters 1–29 remain existing unapproved drafts; the existing Arc IV three-chapter range is a baseline, not a quota. Later arcs remain to be planned. See the [master chronology](08-CONTINUITY/MASTER-CHRONOLOGY.md) for marriage milestones and canon/AU timing choices.
 - Chapter drafting remains paused. Keep archival versions and exact manuscript bytes intact.
 - Do not assign chapter ranges to future arcs before planning the story movement. Update the roadmap as arc-level plans and AU decisions are approved.
 - Track the consequences of major events across all later arcs, including public knowledge, institutions, relationships, power limits and changes in geography or logistics.

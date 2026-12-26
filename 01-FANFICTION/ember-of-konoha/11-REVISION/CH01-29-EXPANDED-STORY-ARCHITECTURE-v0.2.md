@@ -1,7 +1,7 @@
 # Ember of Konoha — Expanded Opening Architecture
 
 **Version:** 0.2  
-**Status:** Active structural architecture; Arcs I–II plans author-approved (H01–H05, M01–M04); Arc I v0.3 and all other manuscripts remain unapproved  
+**Status:** Active structural architecture; Saga I arc directions author-approved (H01–H10, M01–M08); H11 family milestone restored in the master chronology; all manuscripts remain unapproved  
 **Working branch:** `rebuild/ember-arc-01`  
 **Supersedes:** `CH01-20-RESTRUCTURING-PLAN-v0.2.md`, `CH02-20-DYNAMIC-STORY-ARCHITECTURE-v0.1.md`, and the earlier 20-chapter sequence for planning purposes  
 **Target:** 29 chapters for the arrival, restitution, recovery, and Hikari-awakening opening movement
@@ -88,35 +88,35 @@ The current five movement boundaries are used as production arcs for manuscript 
 
 **Arc II exit:** The first political victory is an enforceable restitution commitment, followed by Sasuke's separate freedom and concrete restoration progress. Ren has an active long-term administrative and political role; the clan's first ordinary daily responsibilities reveal the limitations of Sasuke's missing arm, leading into Arc III. The audit continues during the medical arc. No unresolved claim is settled unilaterally.
 
-### Arc III — A Body, a Choice, and the Cost of Recovery (Chapters 13–20)
-**Approximate span:** Months 2–10
+### Arc III — A Body, a Choice, and Recovery (Chapters 13–20)
+**Approved span:** Months 2–10, with rapid basic arm-function recovery after the Month 5 treatment. See the [approved Arc III plan](../07-CHAPTERS/ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/README.md). These are planning targets, not revised prose.
 
 | Ch. | Working title | Time | Main story movement and reader experience |
 |---:|---|---|---|
-| 13 | The Cost of an Empty Sleeve | Months 2–3 | Show how Sasuke's missing arm affects writing, carrying, training, seals, household work, and leadership. Sakura assesses what can and cannot be treated. Ren's wish to help begins to cross into overreach; Sasuke makes clear that his body is not a clan project. |
-| 14 | The Serpent's Terms | Around Month 3 | Ren consults Orochimaru with the necessary authorization and Sasuke's knowledge. The discussion is an uneasy negotiation, not a convenient cure. Orochimaru's research is conditional and ethically suspect; technical unknowns stay visible. |
-| 15 | A Remedy with Teeth | Months 3–4 | Sakura leads the medical assessment of the proposed unbuffered Hashirama-cell formulation. Shizune and other medical staff may contribute within established expertise. Yamato may offer relevant lived experience of Hashirama-cell effects or Wood Style, but must not become an unexplained cure or a substitute for Sakura's judgment. Kakashi handles security and consent boundaries. |
-| 16 | The Days Before an Answer | Several days within Month 4 | Sasuke does not decide immediately. Show ordinary life continuing while the question remains unresolved: training adapted to one arm, district work, visits from Naruto, Sakura's hospital responsibilities, Ren's impatience, and Sasuke's private practical reasoning. The delay must change relationships or reveal priorities, not merely postpone the procedure. |
-| 17 | The Clan Chief's Choice | Around Month 4–5 | Sasuke receives the complete known risks, unknowns, alternatives, and safeguards, then chooses freely. Naruto, Sakura, Kakashi, and Ren disagree for their own reasons. Clan continuity cannot override bodily autonomy. |
-| 18 | The Living Wood | Around Month 5 | Sakura directs the high-risk treatment. Dramatize the procedure, the body's response, the danger, the medical team's coordinated work, and the people waiting outside. Sasuke survives and the arm regrows, but this is not instant functional recovery. |
-| 19 | The First Month | First month after treatment | Concentrate on the first fragile stage of recovery: pain, sleep, simple tasks, medical monitoring, frustration, and changed ways of asking for help. Naruto and Ren should not respond identically. Sakura's clinical decisions carry consequences. |
-| 20 | Two Hands, New Roots | Following months | Let recovery span a believable stretch of time. Show milestones separated by days or weeks, the first limited accidental Mokuton manifestation, rehabilitation setbacks, and the gradual return to ordinary responsibilities. Do not imply mastery or cost-free enhancement. Close with the characters and district in a visibly changed state. |
+| 13 | The Cost of an Empty Sleeve | Months 2–3 | Ordinary, consequential missing-arm limitations show Ren a problem. Ren privately initiates research without first asking Sasuke or Sakura. Do not add an agreement to tell Sakura first. Continue the actual restitution and commercial objectives; consent to treatment will be Sasuke's own later decision. |
+| 14 | The Serpent's Terms | Around Month 3 | Ren obtains legitimate authorization for reconstruction procurement and commercial negotiations, then discreetly meets Orochimaru in Hidden Sound without disclosing his medical purpose. Plan approximately 8 days round trip (working travel estimate, not a canon distance). Ren owes Orochimaru a future favor; exact request remains open. No clan assets or Sasuke's private samples promised without consent. |
+| 15 | A Remedy with Teeth | Months 3–4 | Orochimaru privately researches the regenerative Hashirama-cell serum for approximately two months; establish risks and assumptions without rendering a village medical committee. Ren advances meaningful restitution, contracts and political relationships in Konoha while waiting. |
+| 16 | The Days Before an Answer | Month 4–5 | Focus on Ren's background work and consequential decisions while Orochimaru completes the formulation. Receive discreetly delivered serum around Month 5 through an agreed intermediary; establish credible travel/logistics and privacy without an unexplained security loophole. Sasuke has not yet been told; keep routine business in summary. |
+| 17 | The Clan Chief's Choice | Around Month 5 | Ren presents the completed serum to Sasuke, explains its intended effects, uncertainty and known risks, and suggests using it. Sasuke freely chooses; no consent from Sakura or a committee and no coercion via clan duty. Keep the decision distinct from the treatment, with preparation inside the Month 5 window. |
+| 18 | The Living Wood | Around Month 5 | Sasuke voluntarily administers the fictional serum himself. His unusual Rinnegan/Six Paths/Indra constitution allows him to survive rapid biological regrowth of the left arm; no prosthetic or village-led procedure. No practical real-world administration detail or general-purpose cure. Sakura is not aware until after regeneration. |
+| 19 | The First Month | First 1–2 days; then through Month 6 | Basic functional arm recovery within 1–2 days. After regeneration Sakura discovers what happened; give her an independent reaction, with follow-up only if appropriate. Show a decisive functional milestone and early small Mokuton manifestations; summarize routine checks. No months of disabling arm weakness. |
+| 20 | Two Hands, New Roots | Months 6–10 | Sasuke rapidly learns to shape Mokuton with the exceptional control already demonstrated in his wartime use of the nine beasts' chakra through Susanoo (Naruto Ch696). Technique-specific experience and limits remain; no instant Hashirama mastery or unapproved new ocular/regenerative immunity. Carry Ren's commercial network, audit progress and growing relationship with Orochimaru; preserve the later archival lead without identifying Hikari. |
 
-### Arc IV — The Year Between the Answers (Chapters 21–23)
-**Approximate span:** Later Year 1 into the approach to Year 2
+### Arc IV — The Year Between the Answers (Chapters 21–23 baseline)
+**Approved span:** Months 10–24. See the [approved Arc IV direction](../07-CHAPTERS/ARC-04-THE-YEAR-BETWEEN-ANSWERS/README.md). Retain the existing three chapters as a planning baseline; expand or combine only when meaningful events require it. Keep boring administrative/routine activity mostly in the background.
 
 | Ch. | Working title | Time | Main story movement and reader experience |
 |---:|---|---|---|
-| 21 | The Work of a Village | Later Year 1 | Give the wider village a chapter with its own motion. Ren participates in a bounded, supervised task that connects him to people outside the Uchiha dispute. The work may involve repair, public safety, training, or another cause already supported by the manuscript. Bring in selected peers such as Shikamaru, Ino, Sai, Hinata, Kiba, Shino, Lee, or Tenten only where their actual role matters. Naruto's independent relationships and obligations should be visible. |
-| 22 | A Roof Reclaimed | Later Year 1 | Return to the district and show the cumulative result of months of work: a room reopened, records stabilized, a disputed asset still unresolved, a repair crew moving on, and the Clan Chief/Elder relationship functioning differently. Maki and workers should have opinions and agency. Restitution has advanced, but it is not frictionless or complete. |
-| 23 | The Long Way Home | Approaching the two-year point | A quieter, relationship-centred chapter demonstrates that Ren is no longer simply a stranger being escorted through Konoha. People recognize him; some trust him, some do not. Sasuke and Ren have developed habits and disagreements. Seasonal, architectural, and social changes make elapsed time tangible. The chapter must contain a concrete present-day objective, not a montage alone. |
+| 21 | The Work of a Village | Months 10–12 (working milestone) | Show a consequential public contribution and an explicit review of Ren's temporary restrictions; no automatic freedom from the settlement. Ren's legitimate work and emerging contacts extend beyond Sasuke's reputation. Keep selected independent characters' lives and duties visible. |
+| 22 | A Roof Reclaimed | Months 15–18 (working milestone) | Show tangible clan reconstruction, wealth/commerce, an audit milestone, and a meaningful archival advance. Keep routine paperwork and contracts in background summary. Ren's independent merchant/official connections grow, while joint disputed-claim rules remain. Preserve Maki's provenance judgments and unresolved record gaps. |
+| 23 | The Long Way Home | Months 21–24 (working milestone) | Show a consequential Ren choice demonstrating earned political independence, relationships and home. Significant social and institutional changes make the second year visible without filler. Earlier catalogue/records are now available for an actionable next review; no Hikari name until Ch24. |
 
 ### Arc V — Hikari, a Person Behind the Record (Chapters 24–29)
 **Approximate span:** Around the two-year point and the following expedition
 
 | Ch. | Working title | Time | Main story movement and reader experience |
 |---:|---|---|---|
-| 24 | The Name in the Archive | Around two years after Ren's arrival | Ongoing restitution and cataloguing surface Hikari's name in conflicting Warring States records. Sasuke's arm has recovered through ordinary work but still has limitations under strain. The discovery grows from accumulated archive work, not coincidence. |
+| 24 | The Name in the Archive | Around two years after Ren's arrival | Ongoing restitution and cataloguing surface Hikari's name in conflicting Warring States records. Sasuke's restored biological arm has been functional since shortly after the Month 5 serum; his new techniques have developed through training. The discovery grows from accumulated archive work, not coincidence. |
 | 25 | The Person Behind the Record | Following days | Compare the inconsistent documents and identify what they do not establish. The source supports that Hikari came from the Warring States era and was sealed in deep stasis as a weaponized young person; her precise age, branch, motives, history, and condition remain unknown unless the records provide new evidence. Sasuke challenges language that reduces her to an asset. |
 | 26 | Permission to Open the Past | Following weeks | Obtain limited authorization, specialists, medical safeguards, and a defined stop plan. Kakashi and the council weigh risks. Medical and sealing specialists retain authority to halt unsafe work. The objective is inspection and informed rescue planning, not guaranteed success. |
 | 27 | The Road to the Forgotten Vault | Expedition days 1–2 | Make travel a lived experience: route, food, fatigue, weather, field routines, equipment, team friction, and a changed plan when geography contradicts the old map. Ren's physical limits remain relevant. Keep the team small for operational reasons, while the village continues independently off-screen and through communications. |
@@ -139,7 +139,7 @@ The narrative remains close third-person, primarily through Ren. The wider cast 
 | Ino | Sensory/barrier records and communication where justified by the Yamanaka role; social connection to the peer group | Do not give her access to memories or records without a credible process and consent. |
 | Sai | Intelligence provenance and the human consequences of classified systems, where the story reaches that material | Do not reveal the name Root to Ren before his in-story discovery. Avoid making Sai a convenient exposition source. |
 | Hinata | Naruto's life and relationships beyond the crisis; a quieter social connection to the village | Do not use her only as a romantic prop or make her responsible for fixing Naruto. |
-| Shizune | Medical coordination and continuity around Tsunade/Sakura | Preserve Sakura's lead in Sasuke's treatment. |
+| Shizune | Medical coordination and continuity around Tsunade/Sakura | No involvement in the secret serum procedure before regeneration. Preserve independent professional duties. |
 | Yamato | A potentially relevant perspective on Hashirama-cell effects and Wood Style | Advisory context only; not an instant scientific solution. |
 
 ### Rotating supporting cast
@@ -160,7 +160,7 @@ Use a small number of the existing Konoha cast according to scene needs: Kiba, S
 4. Show time through changed bodies, spaces, routines, public knowledge, responsibilities, and relationships. Do not rely on "weeks passed" as the only signal.
 5. Do not repeat the same time phrase at the start of every chapter. Vary scene-led transitions and let the evidence of elapsed time do some work.
 6. Large gaps require at least one consequential scene on each side of the gap. Avoid skipping from a procedure to a recovered body, or from a first meeting to a mature friendship.
-7. Keep treatment chronology plausible: decision, preparation, procedure, immediate aftercare, first month, later rehabilitation, and longer-term function must remain distinct.
+7. Keep fictional serum chronology consistent: covert research, delivery, Sasuke's decision, rapid regeneration and 1–2-day functional recovery, then later technique practice. Do not spend months on basic arm rehabilitation; show only significant milestones and summarize routine activity.
 8. Hikari's discovery belongs around the two-year point after Ren's arrival. Do not pull it forward to make the opening shorter.
 9. The expedition may take several days and need not conclude on a round anniversary. Make travel and field time legible.
 10. No absolute calendar date is canon until the source project establishes one. Use relative time and seasonal markers without inventing a precise calendar.

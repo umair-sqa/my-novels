@@ -10,7 +10,7 @@
 
 All chapters remain unapproved. Arc I v0.3 replaces v0.2 at commit 137afec. See the [writer report](ARC-01-WRITER-REPORT-v0.3.md). Chapters 9–29 are unchanged. Earlier approvals were revoked and no prior drafts are creative authorities.
 
-The Arc I and II time column records author-approved planning targets, not corrected manuscript dates; all original chapter bytes and source/revision descriptions remain unchanged. See the [approved Arc I plan](../07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/README.md) and [approved Arc II plan](../07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/README.md). In particular Ch9's earlier provisional compact, Ch10's panel and Ch11's older transition must be reconciled during future authorized manuscript revision; their present draft descriptions are historical, not authoritative. The chapter-level approval column is unchanged.
+The Saga I time column records approved planning targets and working milestone windows, not corrected manuscript dates; all original chapter bytes and source/revision descriptions remain unchanged. See the [approved Arc I plan](../07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/README.md) and [approved Arc II plan](../07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/README.md). In particular Ch9's earlier provisional compact, Ch10's panel and Ch11's older transition must be reconciled during future authorized manuscript revision; their present draft descriptions are historical, not authoritative. Ch13–20's previous publicly evaluated treatment and months-long rehabilitation also conflict with the approved covert research and 1–2-day arm recovery plan. Ch21–23 are a flexible baseline across Months 10–24. The chapter-level approval column is unchanged.
 
 ## Active 29-chapter sequence
 
@@ -31,14 +31,14 @@ The Arc I and II time column records author-approved planning targets, not corre
 | 13 | The Cost of an Empty Sleeve | Months 2–3 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0013-the-cost-of-an-empty-sleeve.md` | Prior v0.4 Chapter 9 remapped; time anchor and pause style corrected | Unapproved |
 | 14 | The Serpent's Terms | Around Month 3 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0014-the-serpents-terms.md` | Prior v0.4 Chapter 10 remapped; timing anchor added | Unapproved |
 | 15 | A Remedy with Teeth | Months 3–4 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0015-a-remedy-with-teeth.md` | Prior v0.4 Chapter 11 remapped; fourth-month anchor and pause style corrected | Unapproved |
-| 16 | The Days Before an Answer | Month 4 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0016-the-days-before-an-answer.md` | New prose: distinct multi-day deliberation before consent | Unapproved |
-| 17 | The Clan Chief's Choice | Months 4–5 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0017-the-clan-chiefs-choice.md` | Rewritten v0.6 to focus on informed consent; duplicate hesitation and consultation scenes removed | Unapproved |
+| 16 | The Days Before an Answer | Month 4–5 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0016-the-days-before-an-answer.md` | New prose: distinct multi-day deliberation before consent | Unapproved |
+| 17 | The Clan Chief's Choice | Around Month 5 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0017-the-clan-chiefs-choice.md` | Rewritten v0.6 to focus on informed consent; duplicate hesitation and consultation scenes removed | Unapproved |
 | 18 | The Living Wood | Around Month 5 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0018-the-living-wood.md` | Prior v0.4 Chapter 13 remapped; procedure explicitly one week after consent | Unapproved |
-| 19 | The First Month | First month after treatment | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0019-the-first-month.md` | New prose: staged immediate recovery milestones | Unapproved |
-| 20 | Two Hands, New Roots | Following months | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0020-two-hands-new-roots.md` | Rewritten from v0.4 Chapter 14; now covers later rehabilitation and limited Mokuton manifestation, not first-month repetition | Unapproved |
-| 21 | The Work of a Village | Later Year 1 | `ARC-04-THE-YEAR-BETWEEN-ANSWERS/CHAPTER-0021-the-work-of-a-village.md` | New prose: Ren's bounded contribution to public maintenance | Unapproved |
-| 22 | A Roof Reclaimed | Later Year 1 | `ARC-04-THE-YEAR-BETWEEN-ANSWERS/CHAPTER-0022-a-roof-reclaimed.md` | New prose: cumulative restoration over a season | Unapproved |
-| 23 | The Long Way Home | Approaching Year 2 | `ARC-04-THE-YEAR-BETWEEN-ANSWERS/CHAPTER-0023-the-long-way-home.md` | New prose: established routines, peer relationships, familiar Konoha | Unapproved |
+| 19 | The First Month | Days 1–2; through Month 6 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0019-the-first-month.md` | New prose: staged immediate recovery milestones | Unapproved |
+| 20 | Two Hands, New Roots | Months 6–10 | `ARC-03-A-BODY-A-CHOICE-AND-RECOVERY/CHAPTER-0020-two-hands-new-roots.md` | Rewritten from v0.4 Chapter 14; now covers later rehabilitation and limited Mokuton manifestation, not first-month repetition | Unapproved |
+| 21 | The Work of a Village | Months 10–12 (working) | `ARC-04-THE-YEAR-BETWEEN-ANSWERS/CHAPTER-0021-the-work-of-a-village.md` | New prose: Ren's bounded contribution to public maintenance | Unapproved |
+| 22 | A Roof Reclaimed | Months 15–18 (working) | `ARC-04-THE-YEAR-BETWEEN-ANSWERS/CHAPTER-0022-a-roof-reclaimed.md` | New prose: cumulative restoration over a season | Unapproved |
+| 23 | The Long Way Home | Months 21–24 (working) | `ARC-04-THE-YEAR-BETWEEN-ANSWERS/CHAPTER-0023-the-long-way-home.md` | New prose: established routines, peer relationships, familiar Konoha | Unapproved |
 | 24 | The Name in the Archive | Around Year 2 | `ARC-05-HIKARI-A-PERSON-BEHIND-THE-RECORD/CHAPTER-0024-the-name-in-the-archive.md` | Prior v0.4 Chapter 15 remapped; retains the two-year Hikari placement | Unapproved |
 | 25 | The Person Behind the Record | Following days | `ARC-05-HIKARI-A-PERSON-BEHIND-THE-RECORD/CHAPTER-0025-the-person-behind-the-record.md` | Prior v0.4 Chapter 16 remapped; unknowns about Hikari remain unknown | Unapproved |
 | 26 | Permission to Open the Past | Following weeks | `ARC-05-HIKARI-A-PERSON-BEHIND-THE-RECORD/CHAPTER-0026-permission-to-open-the-past.md` | Prior v0.4 Chapter 17 remapped; limited inspection authorization | Unapproved |
@@ -79,5 +79,5 @@ The Arc I and II time column records author-approved planning targets, not corre
 - Chapter 2's missing v0.3 text was not recovered. The previous v0.4 reconstruction is archived; the new active Chapter 2 v0.1 is an unapproved fresh draft.
 - The individual civilian recollections in Chapter 8, the maintenance assignment in Chapter 21, the light-touch supervision change, and specific restoration deadlines are draft-level additions, not independently confirmed canon.
 - The exact absolute calendar date and season sequence remain undefined; relative timing is the active model.
-- The Orochimaru exchange and detailed serum mechanics remain subject to author review.
+- Future favor is the approved exchange with Orochimaru; the request, exact fictional serum mechanics, lab route and delivery staging remain open.
 - Hikari's exact age, branch history, motive, sealing rationale, and psychological condition remain unknown unless supported by the source dossier or later evidence.

@@ -11,7 +11,7 @@
 
 The source Story Book and Character Dossier place Hikari's discovery and rescue around two years after Ren's arrival. The opening therefore needs to cover a genuine two-year interval. The earlier 20-chapter sequence stated this span but did not make it sufficiently visible. The 29-chapter sequence remains a working baseline, not a fixed quota; Arc I was revised to eight chapters in v0.2.
 
-Use **Day 0 = the night Ren arrives in Konoha** as the relative anchor. The first dawn after arrival is Day 1. Arc I's Day 0–12 plan and Arc II's Weeks 3–8 plan are author-approved (H01–H05, M01–M04); the remaining offsets are working planning windows. All saga timing is measured from Ren's arrival. The Day 12 preliminary records requests are separate from the formal restitution audit, whose clock begins when the Chapter 9 compact is signed in Weeks 3–4. The existing 10-day catalogue and 21-day full compact review intervals run from the signing. Do not assign an absolute calendar date. The approved sequence governs future revision; the current v0.3 manuscript is still unapproved and unchanged.
+Use **Day 0 = the night Ren arrives in Konoha** as the relative anchor. The first dawn after arrival is Day 1. All four Saga I arc directions are author-approved; the exact working milestone placements in Arcs III–IV remain flexible to story requirements. The [master chronology](MASTER-CHRONOLOGY.md) carries the timeline beyond Saga I and records proposed future-arc divergences. All saga timing is measured from Ren's arrival. The Day 12 preliminary records requests are separate from the formal restitution audit, whose clock begins when the Chapter 9 compact is signed in Weeks 3–4. The existing 10-day catalogue and 21-day full compact review intervals run from the signing. Do not assign an absolute calendar date. The approved sequence governs future revision; the current v0.3 manuscript is still unapproved and unchanged.
 
 | Relative time | Chapter(s) | Event / state | Evidence the reader should see |
 |---|---|---|---|
@@ -27,17 +27,17 @@ Use **Day 0 = the night Ren arrives in Konoha** as the relative anchor. The firs
 | Weeks 5–6 | 10 | Kakashi's canon-based formal pardon and release of Sasuke | Naruto supports him; war contribution acknowledged, no invented allied review panel or Five Kage vote. Separate freedom from restitution; Sasuke chooses to rebuild the clan; Ren's surveillance remains separate |
 | Same evening as Ch10 | 11 | First ordinary social gathering after release | Naruto, Sakura, Sasuke and Ren share one meal; familiar friends bring their own history; no repeated release or meal invitation |
 | Month 2 | 12 | First tangible handovers of uncontested territory/assets and reconstruction | Show first audit reviews or documented delays; changed rooms, active crews, stored materials, unresolved claims, routine decisions. Ren oversees the process; complex claims may take months/years |
-| Months 2–3 | 13 | Sasuke's missing arm affects daily clan work and personal independence | Repeated work tasks, adaptations, fatigue, private frustration, clinical observations |
-| Around Month 3 | 14 | Ren consults Orochimaru | Travel and authorization, conditional research, explicit uncertainty |
-| Months 3–4 | 15 | Medical evaluation of the proposed formulation | Multiple review steps, revised formulation, professional disagreement, safeguards |
-| Several days in Month 4 | 16 | Sasuke considers the treatment without being rushed | Ordinary routine continues while the question remains open; other characters maintain independent priorities |
-| Around Months 4–5 | 17 | Sasuke gives informed consent or declines based on a fully grounded choice | Risk discussion, alternatives, monitoring plan, consent boundaries |
-| Around Month 5 | 18 | Treatment | Preparation before dawn, extended procedure, medical crisis and immediate aftercare |
-| First month after treatment | 19 | Early recovery | Day-by-day or milestone-based changes, interrupted sleep, simple tasks, pain and monitoring |
-| Following months | 20 | Rehabilitation and consequences | Milestones separated by time, setbacks, new routines, one limited Mokuton manifestation, no instant mastery |
-| Later Year 1 | 21 | Wider Konoha life and Ren's growing place in it | A supervised contribution outside the Uchiha compound; relationships with people who are not involved in the clan dispute |
-| Later Year 1 | 22 | Accumulated restitution progress | A meaningful handover, completed repairs alongside unresolved claims, staff and workers changing assignments |
-| Approaching Year 2 | 23 | Ren's relationships and routine have matured | People recognize him; trust varies; Sasuke and Ren act with familiarity but still disagree; built spaces and public behavior have changed |
+| Months 2–3 | 13 | Missing-arm limitations prompt Ren's covert research | Daily duties, no advance discussion with Sasuke or Sakura; Ren's restitution objectives continue |
+| Around Month 3 | 14 | Genuine reconstruction/commercial journey; hidden meeting in Hidden Sound; future-favor deal | Authorization and actual route/homeward time; working 8-day round trip, no automatic freedom or unexplained access |
+| Months 3–4 | 15 | Orochimaru researches for about two months | Risks and uncertainty, significant political/commercial milestones from Ren; no public clinic/committee |
+| Month 4–5 | 16 | Research completed and serum delivered discreetly | Agreed delivery intermediary; documented transit; Ren's private work and visible clan progress |
+| Around Month 5 | 17 | Ren offers completed serum; Sasuke freely decides | Known risk/benefit and decision, private preparation; no forced intervention or committee |
+| Around Month 5 | 18 | Sasuke self-administers fictional serum; biological arm regrows rapidly | His special chakra constitution; Sakura learns only after regeneration |
+| First 1–2 days; then through Month 6 | 19 | Basic arm function within 1–2 days, first small Mokuton manifestations, Sakura's subsequent discovery | One meaningful recovery/relationship milestone; summarize routine follow-up |
+| Months 6–10 | 20 | Develop Mokuton and Ren's network, not prolonged disabling arm recovery | Sasuke's exceptional control accelerates learning; no instant Hashirama mastery; political and archive milestones continue |
+| Months 10–12 (working milestone) | 21 | Public contribution and restriction reassessment | Legitimate work, independently earned contacts and visible trust changes |
+| Months 15–18 (working milestone) | 22 | Accumulated restoration, commerce and archive work | Material and political milestones, documented disputes, short transitions for routine labor |
+| Months 21–24 (working milestone) | 23 | Ren's chosen home and political independence | A consequential decision, matured relationships and earlier catalogue available; Hikari still unidentified |
 | Around Year 2 | 24 | Hikari's name discovered | The archive work built over earlier chapters makes the discovery possible |
 | Following days | 25 | Hikari records examined | Multiple documents, provenance concerns, explicit unknowns |
 | Following weeks | 26 | Permission and expedition preparation | Council review, specialist stop authority, logistics, medical and sealing plans |
@@ -62,13 +62,13 @@ The five movement boundaries are used as production arcs for file organization. 
 Use these as evidence of elapsed time, not as mandatory checklist inserts:
 
 - **Ren's physical condition:** bruises and chest pressure after the breach; medical review; gradual return to ordinary exertion; limits remain.
-- **Sasuke's arm:** missing-arm adaptations; treatment decision; fresh regrowth; early pain and weakness; functional rehabilitation; later strength with remaining limitations.
+- **Sasuke's arm:** missing-arm adaptations, voluntary secret treatment, rapid biological regrowth and basic function within 1–2 days. Later months are for training and new Mokuton techniques, not prolonged arm disability.
 - **Restitution:** initial audit; document discrepancies; access restrictions; first work orders; partial handovers; reopened rooms; later unresolved claims.
 - **Maki's work:** initial records delivery; repeated cross-reference requests; preservation and cataloguing; growing familiarity with Ren and Sasuke; limits to what the archive can establish.
 - **Konoha's recovery:** active repairs and shortages early; work crews shifting; public routines returning; spaces reopened; people beginning to treat the crisis as part of the village's history rather than its present emergency.
 - **Ren's social position:** guarded stranger; supervised visitor; known face; disputed clan elder; person with colleagues and acquaintances; a resident whose presence changes the village's expectations.
 - **Naruto's life:** village responsibilities, friendships, time with Sasuke, personal relationships, and obligations that sometimes pull him away.
-- **Sakura's work:** clinical assessment; consultation; procedure; post-operative care; other patients and responsibilities that prevent her life from collapsing into Sasuke's case.
+- **Sakura's work:** medical work independent of Sasuke. She discovers the serum only after arm regeneration; if consulted afterward she retains independent judgment.
 - **Sasuke and Ren:** wary survivors; reluctant collaborators; co-workers with conflicting methods; people who have built habits; relatives who know each other's limits but still need to ask rather than assume.
 
 ## 3. Ensemble-use ledger
@@ -78,7 +78,7 @@ Characters enter only when their role creates a meaningful connection to the cha
 | Character / group | Natural entry points | Continuing development |
 |---|---|---|
 | Naruto | Village aftermath; public spaces; Sasuke's release; social gatherings; training and recovery; ordinary village obligations | Supports Ren because he recognizes his sincere intention to help Sasuke and supports restitution, without excusing the harm. Must have a life and relationships independent of Ren's needs. His friendship with Sasuke should change through repeated contact, not one reunion meal. |
-| Sakura | Ren's medical follow-up; Sasuke's arm; serum review and treatment; ordinary hospital duties | Medical expertise and judgment stay independent. She can care deeply and disagree sharply. |
+| Sakura | Ren's medical follow-up, discovery after Sasuke's private arm regeneration, ordinary hospital duties | Medical expertise and judgment stay independent; she is not involved in research, consent, or procedure beforehand. |
 | Jōnin Council | Day 5 security advice after the assessment | The council hears operational dissent. Kakashi sets movement terms. This meeting has no jurisdiction over the later compact or pardon. |
 | Kakashi | Security, initial accountability, restitution process, pardon, authorization for Hikari mission | Governance is constrained by manpower, records, politics, and public trust. |
 | Tsunade | Immediate medical assessment, medical oversight and consultation where useful | Do not reduce her to a single warning scene. Maintain her expertise and post-war authority. |
@@ -86,8 +86,8 @@ Characters enter only when their role creates a meaningful connection to the cha
 | Ino | Yamanaka sensory/barrier incident records, communications, peer group scenes | If memory techniques or sensitive mental access are involved, explicit consent and credible authority are required. |
 | Sai | Classified report provenance or security coordination only when the plot reaches relevant material | Do not disclose Root to Ren before Ren discovers the term himself. Sai should not exist only to reveal hidden facts. |
 | Hinata | Naruto's existing relationships, village life, peer gatherings | Give her preferences and activity beyond being Naruto's romantic counterpart. |
-| Shizune | Medical administration, coordination, documentation around Tsunade/Sakura | Do not displace Sakura as the clinical lead for Sasuke's treatment. |
-| Yamato | A cautious perspective on Hashirama-cell effects or Wood Style following the treatment proposal | He may identify limits from experience, not invent a guaranteed method. |
+| Shizune | Medical administration and ordinary coordination around Tsunade/Sakura | Do not add a committee or involvement in Sasuke's secret treatment. |
+| Yamato | A possible later perspective on Wood Style, only if story circumstances justify it after the secret treatment | Do not imply knowledge of the private proposal or invent a generic cure. |
 | Iruka / Konohamaru | Academy and community life, younger generation perspective, village routines | Use only where the timing and scene justify their presence. |
 | Kiba / Shino / Choji / Rock Lee / Tenten | Peer social scenes, training, village assignments, ordinary interactions | Rotate selectively. Do not stage a group roll call to prove the cast exists. |
 | Maki | Uchiha archive audit, provenance and cataloguing, later Hikari discovery | A skilled professional with limits, workload, and judgments; not an all-knowing plot key. |
@@ -109,7 +109,7 @@ Characters enter only when their role creates a meaningful connection to the cha
 - The exact absolute dates and seasonal order are **Unknown** until the project sets a calendar. Relative timing above is the current planning model.
 - The source specifies Hikari's Warring States origin and deep stasis as a weaponized young person. Her exact age, branch, sealing rationale, history, psychological state, and capabilities remain **Unknown** pending source evidence or deliberate author-approved development.
 - The current archive clues, exact vault geography, and seal mechanics remain provisional.
-- The current Orochimaru exchange and detailed serum mechanism remain provisional. Preserve Sakura's independent medical authority and Sasuke's informed choice.
+- Orochimaru's price is a future favor, with exact request deferred. Hidden Sound location is approved, exact lab/route and delivery intermediary are staging to establish. Sasuke's fictional treatment is private and voluntary; Sakura learns afterward. No unapproved new powers or medical mechanics.
 - Do not infer completion of Uchiha asset restitution from the first compact or a single handover.
 - Do not add a new village department, police unit, or historical institution without source support.
 - Do not use a character's presence to imply they know a secret they have not learned.
