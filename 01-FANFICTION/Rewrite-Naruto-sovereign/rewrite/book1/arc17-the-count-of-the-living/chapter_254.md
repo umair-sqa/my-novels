@@ -22,7 +22,7 @@ Sasuke came at sunrise, his daughter riding his shoulders and Sakura at his elbo
 
 He set the girl down on the grass and she sat there in the dew, picking at her toes, while her father walked to the middle of the trodden ground in front of the tree. His left eye was clear again. Okabe could see that even from the table. Clouded at the edges, slow, but clear.
 
-"A hundred," Sakura said. "Then you rest. Then a hundred. Then you rest. I'll tell you when you're done for the day."
+"A thousand," Sakura said. "Then you rest. Then a thousand. Then you rest. I'll tell you when you're done for the day."
 
 "I know."
 
@@ -42,15 +42,15 @@ Okabe dipped his pen.
 
 It went like that for ten days.
 
-A hundred at a time, five or six times a day, as much as Sakura would allow. The door would open and people would come out of it, and Kirie and Natsu and Hinata would walk among them with copies of the register pages and find each name, and send each person to Okabe's table to be written in.
+A thousand at a time, four times a day, as much as Sakura would allow. The rice carts went in first. Then people would come out, and Kirie and Natsu and Hinata would walk among them with copies of the register pages and find each name, and send each person to Okabe's table to be written in.
 
-He wrote every one himself. He let nobody else hold the pen.
+Six clerks wrote the returned, and he read every page before it was blotted. The other column he wrote himself. He let nobody else hold that pen.
 
 *Returned. Sato Hana, eleven, river farms, father Sato Jun. 10 July.*
 
 *Returned. Abe Daisuke, north lane, third house. 10 July.*
 
-Each line took less than a breath. Each one he blotted and checked before he wrote the next.
+Each line took less than a breath to read. He read each one twice.
 
 ---
 

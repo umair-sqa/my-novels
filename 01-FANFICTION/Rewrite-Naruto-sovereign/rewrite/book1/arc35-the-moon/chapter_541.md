@@ -12,13 +12,13 @@ All of it. Every name. Village. Battalion. Company. Where they fell.
 
 It had taken two hours. When he finished, the hall had been full.
 
-Now it was full every night. They came in from the galleries and the walls and the spiral streets, still in their armor, filthy, wounded, and stood among the turned stone seats facing the blank east wall, and listened.
+Now it was full every night. They came in from the galleries and the walls and the spiral streets, still in their armor, filthy, wounded, and stood among the stone seats facing the east wall and its hundred signs, and listened.
 
 Some of them came to hear one name. Some of them came to hear all of them. Some of them, Natsu thought, came only because it was the one hour of the day when someone was saying out loud that what was happening was happening to people.
 
 He kept his voice low. The hall did the rest. The great hall carried every word.
 
-"Daigo," he read. "Of the Mist coast. Enjin, the north-west mouth. Fell the twenty-ninth of March, holding the wall."
+"Kōichi," he read. "Of the Mist coast. Enjin, the north-west mouth. Fell the twenty-ninth of March, holding the wall."
 
 Somewhere in the hall, a woman made a small sound.
 
@@ -44,9 +44,9 @@ A farmer from the plains battalion. Fourteen farmers from the plains battalion. 
 
 Natsu read their names, and their villages, and the name of the old man they had followed, and where they fell.
 
-He left no pause between names. He kept his voice the same for each. Okabe had taught him that, from his sickbed, in the last autumn. *If you stop, they'll think the name you stopped at mattered more.
+He left no pause between names. He kept his voice the same for each. Okabe had taught him that, from his sickbed, in his last winter. *If you stop, they'll think the name you stopped at mattered more.*
 
-If your voice breaks, they'll hear the name it broke on. You don't get to choose, Natsu. Every name the same. Every one.*
+*If your voice breaks, they'll hear the name it broke on. You don't get to choose, Natsu. Every name the same. Every one.*
 
 ---
 
@@ -68,7 +68,7 @@ Shikamaru closed his eyes.
 
 "The hundred?"
 
-Shikamaru opened his eyes. "Eleven dead that we're sure of. Counting the tall one Konohamaru put through the far door, and the twins on the east stair. Maybe fifteen. Out of the hundred, minus the ones we've taken already." He turned the lighter over in his fingers. "They're testing us. Every gallery. Every wall. Looking for the one that breaks."
+Shikamaru opened his eyes. "Six dead that we're sure of, since we came up. Counting the tall one Konohamaru put through the far door, and the twins on the east stair. Maybe eight. Out of the hundred, minus the ones we've taken already." He turned the lighter over in his fingers. "They're testing us. Every gallery. Every wall. Looking for the one that breaks."
 
 "And if none breaks?"
 
@@ -84,7 +84,7 @@ She had a child on her hip, a boy of two or so with his thumb in his mouth, and 
 
 "Kenji," she said. "Of the east slope. The Reds, Tsugumi's company. He came across on the twenty-sixth. Is he..." She stopped. "Is he in there?"
 
-Natsu turned back through the clerks' sheets. He did not hurry. He found the east slope, and the Reds, and Tsugumi's company, and ran his square finger down it twice.
+Natsu turned back through the clerks' sheets. He did not hurry. He found the east slope, and the Reds, and Tsugumi's company, and ran his inky finger down it twice.
 
 "He's on the wounded list," he said. "Since yesterday. The east stair. A medic's note says his leg, and that he'll keep it. He's in the third tent row on the north terrace."
 
@@ -92,9 +92,11 @@ The woman's mouth opened and closed. She sat down suddenly on the nearest stone 
 
 Natsu went back to his water. Then he went back to the list.
 
-He thought, while he drank, about his own two. Sae and the girls, on the land, in the house below the bench-house with the plum tree in the yard. The younger one could read now.
+He thought, while he drank, about his own three. Sae and the girls, on the land, in the house below the bench-house with the plum tree in the yard.
 
-She had written him a letter that came up on the bridge with the supply trains, three lines in big careful characters, and he kept it in the front of the register where nobody would see it but him. *Father. The plum is in flower. Come home and count it.*
+Sae was ten years older than he was. The bench-house had eaten her cooking since its first winter, and she had come to him a widow with two small daughters, and they had started calling him Father without asking anybody. The younger one could read now.
+
+She had written him a letter that came up on the bridge with the supply trains, three lines in big careful characters, and he kept it in the front of the register where nobody would see it but him. *Father. The plum has buds. Come home and count them.*
 
 At ten, Natsu went back to reading.
 
@@ -164,7 +166,7 @@ The runners scattered.
 
 From the high table, Natsu could see the whole hall, so he saw it first.
 
-Hiruzen was there. He came every night now, since the Long Chamber, and stood near the front among his farmers, hat in hand. Now he had gone very still. As Natsu watched, the old man's right hand came up from his side. Slowly. On its own. The fingers opened, and closed, and began to shape the first sign of a seal.
+Hiruzen was there. He came every night now, since the Long Chamber, and stood near the front among his farmers, his hands folded in his sleeves. Now he had gone very still. As Natsu watched, the old man's right hand came up from his side. Slowly. On its own. The fingers opened, and closed, and began to shape the first sign of a seal.
 
 Hiruzen looked down at his own hand. His cracked face went gray.
 
@@ -174,7 +176,7 @@ He took hold of his right wrist with his left hand and pulled it down against hi
 
 Behind him, at the far door of the hall, a man in a dark coat came in out of the night with his hands already at his sides and his eyes already red, and Natsu knew without being told that Itachi had heard her too.
 
-Natsu sat down slowly at his table. He laid Kenzō's strip of paper flat on the open register and smoothed it out with his square hand. Then he picked up his brush, and dipped it, and in the margin of the day's page, in his own broad plain characters, he wrote it down.
+Natsu sat down slowly at his table. He laid Kenzō's strip of paper flat on the open register and smoothed it out with the side of his hand. Then he picked up his brush, and dipped it, and in the margin of the day's page, in his own plain characters, he wrote it down.
 
 *3 April. The seal under the Gate Hall is open.*
 

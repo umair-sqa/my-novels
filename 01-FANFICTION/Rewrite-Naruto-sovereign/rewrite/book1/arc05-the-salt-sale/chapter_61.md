@@ -8,13 +8,13 @@ Akane spotted them from the river strip, where she was on her knees with a seed 
 
 She stood up, wiped her hands down her trousers, and went to find Tane.
 
-Tane was in the stable with the well rota and a bowl of barley tea gone cold. He heard her out. His eyebrows went up, then came down again, and he set the bowl aside very carefully, the way a person sets down something he might otherwise throw.
+Tane was in the stable with the well rota and a bowl of barley tea gone cold. She heard Akane out. Her eyebrows went up, then came down again, and she set the bowl aside very carefully, the way a person sets down something she might otherwise throw.
 
-"Sixteen days early," he said.
+"Sixteen days early," she said.
 
 "They want to catch us doing something."
 
-"Then they'll catch us planting." He picked the rota back up. "Show them the tea. Show them the board. Answer what they ask and nothing they don't."
+"Then they'll catch us planting." She picked the rota back up. "Show them the tea. Show them the board. Answer what they ask and nothing they don't."
 
 ---
 
@@ -56,17 +56,21 @@ Akane woke because the ground was shaking. It was a low grinding under the stabl
 
 The gravel bed was gone. Bank to bank, the river was brown and roaring and full of white ice and black branches, and it was climbing. A whole pine went past end over end, roots and all. Beyond it, along the strip, lanterns jerked and swung and people were shouting in the flat Sand accent. Someone was screaming a child's name, over and over.
 
-Tane burst from the inn with a lamp in one hand and his boots in the other.
+Tane burst from the inn with a lamp in one hand and her boots in the other.
 
-"Court," he said. "Go."
+"Court," she said. "Go."
 
-She went.
+Akane went.
 
 ---
 
-It was still black night when the court met, and the stable lamps were already lit. Mori Tetsu sat at the bench with his collar crooked, pen in hand, one sleeve inside out. Okabe was unrolling the charter. Ukai came in through the back still knotting his belt, smelling of fish and wet rope.
+It was still black night when the court met, and the stable lamps were already lit. Mori Tetsu sat at the bench with his collar crooked, pen in hand, one sleeve inside out.
 
-Tane came last, breathing hard. Behind him, dripping, came the three Cloud inspectors. Nobody ever told Akane who had knocked on their door. Toki stopped just inside the stable and opened his notebook, and water dripped from his hood and blotted the page.
+Okabe was unrolling the charter, with the grandmothers' bright scarf wound twice round his neck over his nightshirt. He'd been back since November, when he reached the pass a day after it shut. He still told everyone it was only until the thaw.
+
+Ukai came in through the back still knotting his belt, smelling of fish and wet rope.
+
+Tane came last, breathing hard. Behind her, dripping, came the three Cloud inspectors. Nobody ever told Akane who had knocked on their door. Toki stopped just inside the stable and opened his notebook, and water dripped from his hood and blotted the page.
 
 "Sixty people on the river strip," Tane said, "and tents, and the water's over the first rows. The regency asks the court to raise the barrier."
 
@@ -94,9 +98,9 @@ Out in the dark by the roaring river, the four were already on the bank.
 
 Kenzō must have woken at the first grinding. He was standing on the gravel with his arms loose, waiting for an order he already knew was coming. Hayato stood beside him, half-dressed, his scarred forearms bare.
 
-Asa came running from the regency hut with her hair still pinned for sleep. Kurogane came last, down from the Grass tents, coat flapping. When he saw the other three he slowed, and stepped in beside Asa at the far end, and said nothing to anybody.
+Namie came running from the regency hut with her hair still pinned for sleep. Kurogane came last, down from the Grass tents, coat flapping. When he saw the other three he slowed, and stepped in beside Namie at the far end, and said nothing to anybody.
 
-Tane read them the order. He had to shout it twice over the water.
+Tane read them the order. She had to shout it twice over the water.
 
 Then they joined hands.
 
@@ -148,13 +152,13 @@ Four pairs of hands dropped.
 
 In a heartbeat the glow died, a shutter slammed on a lamp. The river roared through the gap it left, a noise like a wall falling, and rolled across the strip in one brown sheet. It took the seed rows, the tent poles, the hen's basket, the pine.
 
-Kenzō sat down where he stood. Hayato went to his knees. Asa tipped sideways, and Ukai, who had followed Tane down to the bank, caught her under the arms. Kurogane stayed on his feet longest, swaying, both arms still raised toward the water, staring at it. Then he sat down in the mud, very slowly, a man lowering himself into a hot bath.
+Kenzō sat down where he stood. Hayato went to his knees. Namie tipped sideways, and Ukai, who had followed Tane down to the bank, caught her under the arms. Kurogane stayed on his feet longest, swaying, both arms still raised toward the water, staring at it. Then he sat down in the mud, very slowly, a man lowering himself into a hot bath.
 
 Nobody drowned. The worst hurt on the land that night was Hibiki's forearm.
 
 ---
 
-Karin kept all four on cots for five days, while the river dropped back and left gray silt across the strip. Asa couldn't lift a cup for three of them. Tane did her work at the common store and complained about it to anyone in range.
+Karin kept all four on cots for five days, while the river dropped back and left gray silt across the strip. Namie couldn't lift a cup for three of them. Tane did her work at the common store and complained about it to anyone in range.
 
 The Sand families had lost their tents and their entire first planting. Tane put them up in the inn and over the stable, and the common store handed out seed. After that the store's bins showed bare boards at the bottom.
 

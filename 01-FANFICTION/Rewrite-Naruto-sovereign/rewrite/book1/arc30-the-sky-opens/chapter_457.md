@@ -38,11 +38,11 @@ They could hold the shield against almost anything thrown at it. They could not 
 
 "Hayate," she said. "Who's on Sixteen?"
 
-"Daigo's crew. Six Enjin."
+"Genzō's crew. Six Enjin."
 
 "And on Nineteen?"
 
-"Mina's. Five."
+"Mineko's. Five."
 
 "Get to them. Both of them. Tell them to push. Everything they have goes into their rings and through them. Toward Seventeen."
 
@@ -94,7 +94,7 @@ The ring began to carry.
 
 She felt it go. A slow tide of warmth running out of her hands into the steel and along it and out through the east side of the cradle into the shield line. East, toward Seventeen. Through the dead station's section of the line, where the gold had gone gray and thin. Into the gap.
 
-And from the other side, very faint, she felt something coming back the other way. West. From Sixteen. Daigo's crew, pushing toward her.
+And from the other side, very faint, she felt something coming back the other way. West. From Sixteen. Genzō's crew, pushing toward her.
 
 The two tides met somewhere in the dark above Seventeen.
 
@@ -108,11 +108,11 @@ Fumi made a small hitching sound in her throat. Tetsuya, on her other side, bump
 
 They pushed for an hour.
 
-It was the longest hour Masu had ever spent. Her hands went numb on the steel. Her arms shook. Sweat floated off her face and drifted away in little bright beads, and she did not have a free hand to wipe her eyes. Beside her, Sora began to shake. Tetsuya's lips went gray.
+Masu measured it in breaths, because there was no other clock. Her hands went numb on the steel. Her arms shook. Sweat floated off her face and drifted away in little bright beads, and she did not have a free hand to wipe her eyes. Beside her, Sora began to shake. Tetsuya's lips went gray.
 
 Through the open hatch behind her she could see into the round room, where Eighteen's tree grew.
 
-It was a young pine, like Nine's, waist high in its ring of soil.
+It was a young pine, waist high in its ring of soil.
 
 She had carried the seedling up herself in the spring, in a clay pot tied to her harness. Now its needles were curling. The warmth that ran through the station's stone and kept the tree alive was draining out with everything else, east into the gap. As she watched, a few needles came loose and floated up into the dim air.
 
@@ -154,7 +154,7 @@ Hayate came back at the end of the hour.
 
 He came through the hatch with two Purples behind him, swords out, their coats torn. Behind them, through the open hatch, Masu glimpsed the airlock, and in the airlock a third Purple slumped against the wall with his face gray.
 
-"Sixteen's pushing," Hayate said. "Daigo's crew is holding. Nineteen's pushing too. Mina's lost one. She's down to four." He looked at the ice window, at the hull outside crawling with white. "Masu. They're on Eighteen."
+"Sixteen's pushing," Hayate said. "Genzō's crew is holding. Nineteen's pushing too. Mineko's lost one. She's down to four." He looked at the ice window, at the hull outside crawling with white. "Masu. They're on Eighteen."
 
 "I know."
 

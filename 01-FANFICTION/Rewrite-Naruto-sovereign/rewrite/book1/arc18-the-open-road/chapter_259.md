@@ -18,6 +18,8 @@ And noise. Noise from every side, from above and below and from the grass at his
 
 Behind them the seam hung in the air, a tall dark slot with gray dawn and a wet drill post on the far side. Kakashi could see Sakura through it, small and dim, holding the lamp up. The rope ran back through the slot and down to the post. He gave it two tugs. After a moment it gave two back.
 
+Then Naruto untied himself, because no rope in the land was long enough for a day's walk, and they left the loose end knotted round a root.
+
 "Back by dark," he said, to nobody, and took out his notebook.
 
 ---
@@ -58,7 +60,7 @@ Small things came out to see him. A lizard the size of a cat, bright blue along 
 
 Jūgo stood still for it. He made a sound in his throat, very low.
 
-The red animal turned its nose toward Kakashi and sniffed at him too, and then at Naruto. It kept its ears forward and stayed put. When Naruto put his hand out, it licked his fingers, considered him for a moment longer, and wandered off.
+The red animal turned its nose toward Kakashi and sniffed at him too, and then at Naruto. It kept its ears forward and stayed put. When Naruto put his hand out, it licked his fingers, considered him again, and wandered off.
 
 "It's never met anybody," Jūgo said. His voice was very soft. "Nothing here has. They don't know to run."
 
@@ -114,7 +116,7 @@ Sasuke sat on a rock a little upstream and didn't eat. Kakashi went and sat besi
 
 "Next door to what?"
 
-Sasuke was quiet for a moment, watching the water run over the stones.
+Sasuke squatted on the bank and watched the water run over the stones.
 
 "To us," he said. "That's what I keep thinking. It was always here. All the years we were fighting over the border stone and the salt and who got the river, this was here, the whole time, a step away, with nobody in it."
 
@@ -130,7 +132,7 @@ Kakashi turned that over. "Madara's note."
 
 They kept to the edge of the forest all afternoon and went no further than Kakashi could pace back.
 
-He mapped as they walked. A stream with clean cold water that none of them drank. A stand of trees with blue-black fruit hanging in bunches, which Naruto stared at for a long time and did not pick, muttering "Sakura" under his breath with every step.
+He mapped as they walked. A stream with clean cold water that none of them drank. A stand of trees with blue-black fruit hanging in bunches, which Naruto stared at, walked past, came back to, and did not pick, muttering "Sakura" under his breath with every step.
 
 They found a clearing where the grass had been pressed flat in a wide circle, recently, by something heavy that had lain down there to sleep. Sasuke crouched at its edge and put his palm on the flattened stems.
 
@@ -138,7 +140,7 @@ They found a clearing where the grass had been pressed flat in a wide circle, re
 
 Kakashi drew the circle in his book. He measured it by pacing it out and wrote the number down and then crossed it out, because it didn't seem possible, and paced it again.
 
-Shun had stopped being sick. He walked behind Jūgo now, close behind, as if he'd found shelter. Every so often he would stop and turn and stare back down their trail for a long moment, and then go on.
+Shun had stopped being sick. He walked behind Jūgo now, close behind, as if he'd found shelter. Every so often he would stop and turn and stare back down their trail, and then go on.
 
 "What is it?" Kakashi asked him, the third time.
 
@@ -150,7 +152,7 @@ The sun went down slower than it should have, enormous and red, and the noise ch
 
 They were back at the seam with the light going. Kakashi could see the yard through the slot: dark now, a lamp lit by the bench-house door, Sakura standing beside it. He counted them again as they came in under the trees. Naruto. Jūgo. Sasuke. Shun. Himself. Five.
 
-"Back by dark," Naruto said, and grinned, and started untying the rope.
+"Back by dark," Naruto said, and grinned, and bent to pick the rope's end off its root.
 
 Shun stopped.
 

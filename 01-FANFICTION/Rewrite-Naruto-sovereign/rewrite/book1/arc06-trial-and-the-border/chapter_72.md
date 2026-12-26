@@ -106,7 +106,7 @@ Sasuke wiped it. "It does that."
 
 "How many days have you got left? Your clause."
 
-Sasuke had been counting since the south gate. Four before this trip. Five on the road so far. He didn't know how many more the road south would eat.
+Sasuke had been counting since the south gate. Five on the road so far, out of a season. He didn't know how many more the road south would eat.
 
 "Enough," he said.
 

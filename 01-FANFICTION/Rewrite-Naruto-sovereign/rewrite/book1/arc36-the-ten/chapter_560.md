@@ -2,7 +2,7 @@
 
 *22 April, year nineteen. Afternoon into night, the crater floor.*
 
-Madara had not stood without the stick for a year and a half.
+Madara had stood without the stick once in a year and a half. That was two weeks ago, for an afternoon, and he had paid for it every night since.
 
 He had not told anyone. Hashirama knew, because Hashirama had eyes in his head and had never once in his life known when to keep them shut. Sasuke knew, probably. The boy noticed things and said nothing about them, which was the one sensible habit Madara had ever managed to beat into him.
 
@@ -28,7 +28,7 @@ He had always thought it a crude technique. A child's shove.
 
 He pushed.
 
-He did it gently at first. A man leans so on a door to learn whether it is locked. Outward from himself, in every direction, against the pull of the thing below. He felt the weight meet the push. Felt them press on each other, his against its, two hands palm to palm.
+He did it gently at first, as a man leans on a door to learn whether it is locked. Outward from himself, in every direction, against the pull of the thing below. He felt the weight meet the push. Felt them press on each other, his against its, two hands palm to palm.
 
 Then he leaned.
 

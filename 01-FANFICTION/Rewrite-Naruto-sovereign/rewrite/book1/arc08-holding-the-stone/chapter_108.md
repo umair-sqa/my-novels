@@ -48,7 +48,7 @@ Asa's mother made a sound in her throat. Akane's fingers closed on the fork at h
 
 Kenzō kept his eyes on the woman's face. The soft mouth. The steady gaze. The branded palm open and loose, fingers uncurled.
 
-"I heard you on the second," he said. "I heard you in the long house through every mouth that carried your sentence. I heard Kanoe on what a line costs. I heard a mother ask for sleep."
+"I heard you on the second," he said. "I watched you in the long house. I saw a man forget his own brother, and I heard you call it a credit."
 
 He lifted the spear a fraction so the point stood clean above the stone.
 
@@ -147,6 +147,14 @@ She took one step closer to the rock. Whites tensed. Kenzō held up his free han
 She stopped at spear length. The gray coat hung neat. The branded palm rose in a small open show of the pale circle, the same show she had given the bench on the second. No strike in it.
 
 "You hold well," she said. "Heirs who hold well make clean entries."
+
+On the far side of the ditch something small and green came over the bank in three long, ragged hops. It fell on its face in the dust. It was a toad, no bigger than a fist, with ice burns down its back and a scroll case on its belly.
+
+Kakashi had it in his palm before it stopped rolling. He broke the case with his thumb and read the one line inside, and both his eyes went to the sun, and measured how many hours it had left.
+
+*Twelfth of August, at night. All the marked ones. Get them off the stone.*
+
+"That's tonight," he said.
 
 Karin's sensing spiked so hard she staggered a half step. Hinata caught her elbow. The wrong braid under the land yanked north as one rope.
 

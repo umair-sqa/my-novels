@@ -16,7 +16,7 @@ She was the commander of the Stone's Third. She had power over every one of them
 
 ---
 
-The girl was called Fuki. She was nineteen or twenty, ink stains to the knuckle, hair tied back in a cloth, and she had come through from the Gate Hall with a lap desk and two pots of ink and a roll of the long gray paper Natsu used. She climbed up onto the cart bed, set the desk on her knees, and unrolled the paper.
+The girl was called Fuki. She was eighteen, ink stains to the knuckle, hair tied back in a cloth, and she had come through from the Gate Hall with a lap desk and two pots of ink and a roll of the long gray paper Natsu used. She climbed up onto the cart bed, set the desk on her knees, and unrolled the paper.
 
 Below the cart, the quarry floor was full.
 
@@ -62,9 +62,9 @@ The old man had his own lap desk and his white beard tucked into his collar to k
 
 Hiroki's came up out of their tent rows by the thousand.
 
-Kurotsuchi saw faces she knew. Toki, from the live-fire world, with his hair grown out and the healed burn on his chest showing at the neck of his shirt. Behind him the woman Hiyori, with her burned ear. They gave their names one after the other and Toki looked back once to see that she had.
+Kurotsuchi saw faces she knew. Toki, from the live-fire world, with his hair grown out and the old bandage still on his right hand. Behind him the woman Hiyori, with her burned ear. They gave their names one after the other and Toki looked back once to see that she had.
 
-Akane came up from the Eye corps lines with eleven of hers behind her and gave her name first, standing very straight, and then stood beside the wheel while each of the eleven gave theirs. The last of them was a broad young man with a slow, careful face. *Shun*, he said, and Gosuke wrote it.
+Akane came up from the Eye corps lines with eleven of hers behind her and gave her name first, standing very straight, and then stood beside the wheel while each of the eleven gave theirs. The last of them was a thin young man with a quiet, careful face. *Shun*, he said, and Gosuke wrote it.
 
 At the end of the night Natsu sent the count up the hall to Shikamaru, and Shikamaru sent it to her.
 
@@ -74,7 +74,7 @@ Kurotsuchi read it standing on the plain's dark rim, where the cookfires of a mi
 
 She ate standing up at a Hiroki's cookfire, rice and pickled radish off a tin plate, among people who had no idea who she was. A girl of about seventeen next to her was telling her friends she had given her name. Her friends said she was mad. The girl said, through a mouthful of rice, that she had been mad since the Kindling and nobody had noticed till now.
 
-Kurotsuchi handed back the plate and went to bed.
+Kurotsuchi handed back the plate and went to find Shikamaru.
 
 ---
 
@@ -86,7 +86,7 @@ She put her own name at the top of the list in her own hand, and gave the list t
 
 "I know."
 
-So in the morning, in the empty quarry, with Natsu standing by as witness and nobody else, the register girl read Kurotsuchi the card. Every word of it. *Some who go will not come back.*
+So before she slept, in the empty quarry, with Natsu holding a lantern as witness and nobody else, the register girl read Kurotsuchi the card. Every word of it. *Some who go will not come back.*
 
 "Kurotsuchi," said Kurotsuchi. "Stone. Commander, the Third."
 

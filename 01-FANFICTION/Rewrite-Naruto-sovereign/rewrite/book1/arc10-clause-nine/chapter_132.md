@@ -218,7 +218,7 @@ Akane's kitchen. Ren's flat numbers. Hotaru's shut eyes.
 
 The fork. The doorway. The feeds first rule.
 
-Haruka took each scrap and filed it, then hid her face when the pile grew too tall for open trail.
+Haruka tucked each scrap inside her coat, then hid her face when the pile grew too tall for open trail.
 
 On a long downhill she walked. Her boots remembered stairs better than slopes. She kept up for an hour by counting Sasuke's heel strikes and matching them.
 

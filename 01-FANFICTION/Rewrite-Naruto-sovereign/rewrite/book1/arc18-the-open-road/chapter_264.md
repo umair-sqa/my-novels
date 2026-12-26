@@ -6,9 +6,9 @@ Okabe sharpened four pencils before anybody else arrived, because the last time 
 
 He sat at the small writing table set a little apart from the big one, in the shade of the white tree, with his ink and his pencils and a fresh book with a blue cover that Kirie had sewn for him. Kirie sat beside him with her own book. She wrote the Council's record. He wrote the numbers. It was the arrangement they had come to in July.
 
-It suited them both, because Kirie could not add and he could not spell.
+It suited them both. Kirie hated sums, and he hated other people's sentences.
 
-The big table stood in the middle of the crater, ten chairs round it, all cut from the same pale limb. The bark had been left on the legs. The seats had been worn smooth already by one meeting, and the grain showed through them, white and fine.
+Kenzō's people had moved the big table down into the middle of the crater, out of the wind. Masu's boys had made ten proper chairs to go round it, cut from the same pale limb, with the bark left on the legs. The seats were sanded smooth, and they were cool to sit on, even in August.
 
 Okabe wrote the date. Under the date he wrote: *Matter: the door in the drill yard. Called by: the Hokage.*
 
@@ -26,7 +26,7 @@ The Rain envoy came last of the visitors, under her paper umbrella, which she ke
 
 Minato came with Naruto. Naruto stayed on his feet. He leaned against the white trunk behind his father's chair with his arms folded, and Okabe saw that he kept his hands tucked under his elbows, out of sight.
 
-Sasuke came up the south road on foot, with Sakura beside him carrying a covered basket, and sat down in the chair at the head of the table.
+Sasuke came up the south road on foot, with Sakura beside him carrying a covered basket, and sat down in the chair at the head of the table. Kenzō had given it up to him for the day.
 
 The monk came last of all. He came barefoot, in his gray patched robe, with his beads round his wrist, and sat in the tenth chair with his hands in his lap. He smiled at everybody. Nobody smiled back.
 
@@ -72,7 +72,7 @@ Chōjūrō wanted numbers. How wide was the door. How many people could pass in 
 
 Gaara asked one question, quietly, in the middle of the noise. "Whose is it?"
 
-Nobody answered him for a while.
+Nobody answered him.
 
 Mifune answered first.
 
@@ -114,11 +114,11 @@ At noon they stopped for water. Sakura and Kirie carried it round in clay cups, 
 
 Okabe, going to refill his ink, passed Kurotsuchi and Sasuke at the water jar. They stood side by side, both facing the tree.
 
-"My grandfather," Kurotsuchi was saying, low, "has lain in a bed for three years because his back is broken in four places and no medic in Iwa can close it. He still writes my letters for me, lying down."
+"My grandfather," Kurotsuchi was saying, low, "has lain in a bed since June. He went out to hold up a bridge for the walkers, at his age, and it came down on him. His back is broken in four places and no medic in Iwa can close it. He still writes my letters for me, lying down.
 
 "You know what Stone is, Uchiha. We dig. We get crushed. Every family in my village has a man who can't walk." She drank, and wiped her mouth. "So yes, I sent a thief. And I'd send him again."
 
-Sasuke said nothing for a moment.
+Sasuke took that without blinking.
 
 "Then ask," he said. "Next time. Ask me."
 

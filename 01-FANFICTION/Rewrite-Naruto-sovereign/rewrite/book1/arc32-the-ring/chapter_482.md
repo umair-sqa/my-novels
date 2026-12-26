@@ -14,7 +14,7 @@ A had hit him on the back of the head hard enough to knock him off the ledge.
 
 *Idiot,* A had roared down at him, while Darui lay in the mud at the bottom with his ears ringing. *Lightning you throw is lightning you lose. Anyone can catch it. Anyone can turn it. Keep it on your skin. Lightning on your skin is lightning nobody can take.*
 
-Darui had thought about that for thirty years. He had thought it was about fighting. Later he had thought it was about A, who never in his life let anyone take anything from him, and who wore his lightning on his skin like a coat even at the dinner table.
+Darui had thought about that for more than thirty years. He had thought it was about fighting. Later he had thought it was about A, who never in his life let anyone take anything from him, and who wore his lightning on his skin like a coat even at the dinner table.
 
 He floated in the round room of Station Two with blood in his mouth and black lightning crawling over his arms, and watched Toki put his white palm against the plate for Station One, and understood for the first time that it had been about something else.
 
@@ -62,7 +62,7 @@ Toki's shoulders twitched again.
 
 "Forty," said Toki.
 
-It came out of his mouth in his own voice. Young and Stone-flat and quick. Just the one word. Then his whole body jerked, hard, as if something had yanked on a rope inside him, and the white palm pressed harder against the plate.
+It came out of his mouth in his own voice. Flat and quick. Just the one word. Then his whole body jerked, hard, as if something had yanked on a rope inside him, and the white palm pressed harder against the plate.
 
 "Clever," said the slow voice. It sounded a little less pleasant. "But not enough."
 
@@ -90,7 +90,7 @@ The steel under their hands was gold on the outside of the ring. On the inside, 
 
 One of the Enjin had let go. A young man, hanging limp in his harness with his eyes rolled back and blood coming from his nose. The crew chief, a thick-armed Stone woman named Michiko, had her hands on the steel beside him, and her face was gray and wet.
 
-"It's turning," she gasped, when she saw Darui. "Raikage, it's turning, we can't hold it, it's like pushing a mountain uphill."
+"It's turning," she gasped, when she saw Darui. "Captain, it's turning, we can't hold it, it's like pushing a mountain uphill."
 
 "Hold it anyway," Darui said. "Two more minutes."
 
@@ -144,7 +144,7 @@ He got both arms around Toki's body, chest to chest, and held on.
 
 The black lightning on his skin went into Toki everywhere at once.
 
-Toki screamed. It was both voices, the high young one and the slow calm one, twisted together, and the boy's body bucked and thrashed against Darui. Darui held. The gray arm came up and hit him in the side of the head.
+Toki screamed. It was both voices, the quick one and the slow calm one, twisted together, and the boy's body bucked and thrashed against Darui. Darui held. The gray arm came up and hit him in the side of the head.
 
 He held. The white palm came around and pressed against his back, and something cold and white went into him through the spine, and he felt his legs go numb, and he held.
 
@@ -198,7 +198,7 @@ He kept his arms around the boy.
 
 The slow voice said nothing.
 
-For one breath, two, they hung together in the middle of the round room, the old man and the boy, with the black lightning crackling over both of them, and the plates on the walls glowing gold, all forty, all of them.
+For one breath, two, they hung together in the middle of the round room, the captain and his runner, with the black lightning crackling over both of them, and the plates on the walls glowing gold, every one that still had a station behind it.
 
 "Seventeen," said Toki, very softly.
 
@@ -206,7 +206,7 @@ Then his right hand came up between them.
 
 It moved slowly, as if it weighed a great deal. It came up past Darui's chest, past his collarbone, past his chin. The palm was white. The closed eye in the middle of it was open, and inside it, where a pupil should be, there was a ring.
 
-Darui saw it. He knew it. He had seen it in the dead man's hand in the cellar three years ago, when they took the body out.
+Darui saw it. He knew it. He had seen it in the dead man's hand in the cellar nearly five years ago, when they took the body out.
 
 "You are very stubborn," said the slow voice, quietly, from Toki's mouth. "He likes you for it. It is going to cost you."
 

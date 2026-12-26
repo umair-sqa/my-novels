@@ -128,7 +128,7 @@ The carter dragged one forearm across his forehead and spat into the scrub. "Nob
 
 He jerked his chin at the sleeping boy. "Told him his aunt waits past the fork so he'd climb up without biting. You tell him the road flooded till noon, and I'll swing him on before he wakes."
 
-Sasuke crossed three steps through the dust and clamped his good hand flat onto the timber rail of the cart. Wood creaked sharp beneath his palm.
+Sasuke crossed three steps through the dust and clamped his good hand onto the timber rail of the cart.
 
 "No," he said.
 

@@ -24,7 +24,7 @@ People came to her desk at Greenreach with sacks to log and stood there not leav
 
 So now there was a table, and a line, and Okabe.
 
-The first in the line was Ume, who kept the hens behind the smithy and was sixty-eight. She sat down across from Okabe in her good blue apron, her hands folded in her lap.
+The first in the line was Osen, who kept the hens behind the smithy and was sixty-eight. She sat down across from Okabe in her good blue apron, her hands folded in her lap.
 
 "Name," said Okabe, already writing it.
 
@@ -42,11 +42,11 @@ Hibiki read it out. She had it by heart already but she read it from the page, e
 
 *Your network will be woken by another person's chakra. Nobody knows yet what this does to a body in ten years, or twenty. You may lose a fingertip if you sit too long. You will be watched by a medic the whole night. You may stop at any time before the spark and nobody will ask you why. Once it is lit, it is lit.*
 
-Ume listened with her head on one side.
+Osen listened with her head on one side.
 
 "Who's to know what anything does in twenty years," she said. "I'll be dead. Yes."
 
-Hibiki wrote *yes* and the hour and passed the brush across. Ume signed with a cross and a little hen beside it.
+Hibiki wrote *yes* and the hour and passed the brush across. Osen signed with a cross and a little hen beside it.
 
 ---
 
@@ -132,7 +132,7 @@ The ten sat down in a ring on the bare earth, with their backs to the roots and 
 
 Then Naruto went round the ring.
 
-He did it slowly. He crouched in front of each one and said their name, and something else, something small. To Ume he said he'd missed her eggs this week. To the smith he said his hands were bigger than Kurama's paws and asked him to keep them still.
+He did it slowly. He crouched in front of each one and said their name, and something else, something small. To Osen he said he'd missed her eggs this week. To the smith he said his hands were bigger than Kurama's paws and asked him to keep them still.
 
 Then he laid two fingers on their breastbone, just under the knot, and Hibiki watched the light go out of his eyes and come back orange, and something went across.
 

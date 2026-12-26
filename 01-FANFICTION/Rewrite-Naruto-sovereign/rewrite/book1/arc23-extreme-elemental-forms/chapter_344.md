@@ -6,7 +6,7 @@ The new frame in the tenth bay was still warm from Masu's forge when Shun came d
 
 Masu was polishing the last join with a rag. She nodded to Shun and went on polishing.
 
-The rest of them were already there. Akane waited below the ring, arms crossed, reading the slate in Sasuke's hand upside down. Ren and Hotaru sat on a crate, shoulder to shoulder, as they had sat on crates since they were eight. Mina and Daichi were checking straps.
+The rest of them were already there. Akane waited below the ring, arms crossed, reading the slate in Sasuke's hand upside down. Ren and Hotaru sat on a crate, shoulder to shoulder, as they had sat on crates since they were eight. Mina was checking straps. Daichi did his own, with his right hand and the slot in Masu's steel cup. He hated being helped, so nobody offered.
 
 Kaito stood a little apart, as he always did, with his sleeves down to his knuckles. Two Purples, Tsutomu and a broad woman named Kiyomi, had packs on their backs and their swords at their hips. Ryota, Sakura's medic, was counting the rolls in his bag for the third time.
 
@@ -14,7 +14,7 @@ Natsu had stayed upstairs with Okabe and the books. Somebody had to.
 
 Sasuke was standing. That was the first thing Shun noticed about him. Seven weeks ago he had been carried off Thunderhead across Kakashi's back.
 
-For three days after that he had lain flat on a cot in the infirmary with his eyes shut, and Sakura had let nobody in. Now he stood at the ring with his weight on both feet. His chakra was quieter than Shun remembered it. It was still the largest thing in the room by a long way.
+For two weeks after that he had lain flat on a cot in the infirmary, the first three days of it with his eyes shut, and Sakura had let nobody in. Now he stood at the ring with his weight on both feet. His chakra was quieter than Shun remembered it. It was still the largest thing in the room by a long way.
 
 "Madara's note," Sasuke said, and held the slate out to Akane.
 
@@ -28,7 +28,7 @@ Ryota looked up from his bag. "Sakura said I stay with whoever's burned."
 
 "Then stay at the frame, because that's where I'll send them." Akane didn't raise her voice. She never did.
 
-She had come out of a lab under an aqueduct at nine years old with one tomoe in each eye and a filed fork in her fist, and she had commanded the land's guard for six years, and in all that time Shun had heard her shout twice. "Nobody throws fire on that plain," she said. "Nobody here knows yet what fire does there."
+She had come out of a lab under an aqueduct at fourteen with one tomoe in each eye and a filed fork in her fist, and she had commanded the land's guard for six years, and in all that time Shun had heard her shout twice. "Nobody throws fire on that plain," she said. "Nobody here knows yet what fire does there."
 
 "What if something's eating us?" said Daichi.
 
@@ -68,7 +68,7 @@ It went out to the edge of sight in every direction under a sky the color of a d
 
 The heat rose through the soles of Shun's boots. It came up off the ground in slow sheets that bent the air, so that the far columns of smoke wavered and the line of the horizon shook.
 
-They set the posts. Mina and Daichi drove Minato's kunai into the ash at the four corners of the ring, and the ash was soft for a hand's depth and then hard, and under the hard it was hot enough that Daichi pulled his fingers back and shook them.
+They set the posts. Mina and Daichi drove Minato's kunai into the ash at the four corners of the ring, and the ash was soft for a hand's depth and then hard, and under the hard it was hot enough that Daichi snatched his one hand back and shook it.
 
 "Warm to the bottom," said Hotaru.
 
@@ -124,7 +124,7 @@ They walked. Shun was on the left with Kaito beside him. The wolves trotted roun
 
 Daichi broke first. He didn't throw fire. He threw water.
 
-It was a small jutsu, a palm's worth, and he threw it at the nearest wolf in a hard bright jet, and it hit the wolf on the shoulder and went to steam with a slap. The wolf staggered. The ash on its shoulder blew off in a cloud and the coal underneath went white.
+It was a small jutsu, a palm's worth. He had spent two years learning to make it with one hand. He threw it at the nearest wolf in a hard bright jet, and it hit the wolf on the shoulder and went to steam with a slap. The wolf staggered. The ash on its shoulder blew off in a cloud and the coal underneath went white.
 
 It didn't go out. It got bigger.
 
@@ -142,7 +142,7 @@ Tsutomu was left holding a hilt with a stub of glowing metal on the end of it. H
 
 Kiyomi pulled him back by his belt. A second wolf came in at her and Kaito was there.
 
-Shun had seen Kaito's bones once before, years ago, in front of half the land, the day somebody had tried to kill him. He saw them now. They came out of Kaito's forearm through the skin with a crack, white and long and sharp, and the wolf bit down on them. They smoked. They went black at the edges. They held.
+Shun had seen Kaito's bones used in earnest twice before, and both times somebody had been trying to kill him. He saw them now. They came out of Kaito's forearm through the skin with a crack, white and long and sharp, and the wolf bit down on them. They smoked. They went black at the edges. They held.
 
 "Back," said Akane. "Back. Back."
 

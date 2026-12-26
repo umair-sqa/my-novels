@@ -12,25 +12,27 @@ The third night she had counted the drops of water that fell from a crack in the
 
 After a year she had known the dark completely. After two she could hear a rat change its mind. After five she had stopped being afraid of it, because there was nothing in the dark she did not already know.
 
-When they opened the cell, in the summer of year three, Naruto had come in first.
+In her last spring there they had moved her, to a cell on the far side of the rock. Haruka had tapped on an empty wall for a month and decided she was dead. So when the rescue came, in the summer of year three, Tsugumi only heard it.
 
-She had heard them coming for a long time before they got there. Boots on the stair, two pairs, too careful to be guards. Doors. A man put to sleep with a soft gold light she could feel through the wall.
+She heard it for a long time before it got anywhere. Boots on the stair, two pairs, too careful to be guards. A young voice, loud on purpose, talking at a door that wasn't hers. Then the cell bell, one stroke at a time, and a scream that came up out of the stone itself.
 
-Then her own door, and a young voice, loud on purpose so she would hear it, saying something about being from the Leaf, and asking her to answer before his partner burned a hole in the door with his stare.
+After that there was nothing for a month but a child with a lamp, who pushed soup through the slot and did not know there had ever been a key.
 
-She had made them wait. She remembered that with something close to pleasure. After all those years in the dark, she had made two boys who could have broken the mountain wait on her answer.
+She had gone on counting. She remembered that with something close to pride.
 
-Then the second one had come in, ducking, and she had smelled the chakra of his eyes before she saw anything. Her own blood. Her own clan's fire, banked low behind closed lids.
+In August the boats came. Frost women, big and loud and smelling of tar, who had walked up the ice to fetch the lamp children home and were opening every door they passed, because you never knew. One of them put a mallet to the hinges.
+
+"There's one in here," the woman had shouted over her shoulder. "Alive, too. She's glaring at me."
 
 They had carried her up.
 
 The light had hurt. That was what she remembered most, after the counting. Lamps, only lamps, small yellow flames in niches on the stair, and they had hurt more than anything in eleven years.
 
-She had put her arm over her face. The boy carrying her, the loud one, had stopped on the stair and set her down on a step and sat beside her, and waited, saying nothing for once, until she could bear it.
+She had put her arm over her face. The woman with the mallet, whose name was Saeko, had stopped on the stair and set her down on a step and sat beside her, and waited, saying nothing for once, until she could bear it.
 
-Then he had told her to count the steps if it helped. As if she needed telling. She had counted them anyway, out loud, so he would hear, and somewhere around the fortieth step he had started counting with her, in a terrible tuneless whisper, and she had very nearly laughed.
+Then she had told her to count the steps if it helped. As if she needed telling. She had counted them anyway, out loud, so the woman would hear, and somewhere around the fortieth step Saeko had started counting with her, in a terrible hoarse whisper, and got two of them wrong, and Tsugumi had very nearly laughed.
 
-It would have been her first laugh since the box. She had held it back out of pride, and regretted it since. She had counted the steps. Sixty-one from the cell to the first lamp. She still remembered the number.
+It would have been her first laugh in eleven years. She had held it back out of pride, and regretted it since. She had counted the steps. Sixty-one from the cell to the first lamp. She still remembered the number.
 
 Station Nine was a much bigger room. That was all.
 
@@ -40,7 +42,7 @@ Station Nine was a much bigger room. That was all.
 
 The corridor around her was full of sounds, and she held every one of them. The Reds breathing in their threes along the rim, steady, on her count.
 
-Nanami, two paces to her left, a deep slow breath with a catch at the top of it from the old wound. The boy Daisuke behind her, breathing too fast, his spear shaft creaking in his grip. The air pulling toward the open hatches in a long thin hiss.
+Nanami, two paces to her left, a deep slow breath with a catch at the top of it. The boy Daisuke behind her, breathing too fast, his spear shaft creaking in his grip. The air pulling toward the open hatches in a long thin hiss.
 
 And under all of it, from two decks down, the door.
 
@@ -68,7 +70,7 @@ There was no reason not to. On Nine there was no down, and the rungs were the ru
 
 She heard the whisper of their count go down the shaft with her. One voice, six mouths.
 
-Akane had chosen these six herself. Kenji, the eldest, with his slow heavy breath. The twins from the river villages, Mai and Mei, who breathed in step without meaning to.
+Akane had chosen these six herself. Kenji, the eldest, with his slow heavy breath. The twins from the river villages, Mai and Yae, who breathed in step without meaning to.
 
 Sōta, young, whose heart always ran fast before a fight and then settled. Rin, the quiet one. And Takeshi, whose left knee clicked on every third rung, so that she always knew exactly where he was.
 
@@ -108,7 +110,7 @@ They were packed tight. Shoulder to shoulder. The front four were at the door wi
 
 She told them.
 
-It took four breaths. She said it the way she said everything, as plainly as a list. The corridor. The handholds on the left. The plate on the right at six paces. The twenty-two, packed close, facing the door, their backs to the shaft. They had not heard the Reds come down. They were too busy with the door. They were hungry.
+It took four breaths. She said it plainly, as a list. The corridor. The handholds on the left. The plate on the right at six paces. The twenty-two, packed close, facing the door, their backs to the shaft. They had not heard the Reds come down. They were too busy with the door. They were hungry.
 
 "They'll turn when we start," she said. "The back ones first. In the dark they're as blind as we are. Blinder. They don't count. They reach." She drew her two short blades.
 

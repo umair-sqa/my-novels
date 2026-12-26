@@ -40,17 +40,17 @@ He had been at the Academy that day, under a desk with twenty other children whi
 
 Afterward, they had told him in a room with a lot of grown-ups in it whose eyes kept sliding off him. He had not cried in front of them. He had cried later, in his grandfather's hat, alone, in the old man's empty study, for a very long time.
 
-And then, twenty-four years later, on the plains east of the land, in the mud and the smoke of the first Shell landing, he had seen a white-haired figure in somebody else's hat, standing behind a wall of farmers.
+And then, twenty-two years later, on the plains east of the land, in the mud and the smoke of the first Shell landing, he had seen a white-haired figure in a hat that was too big for him, standing in front of two thousand farmers.
 
 He had broken ranks. He remembered that. Most of the rest was gone.
 
-Only running, and the old man turning, and the cracks running across his grandfather's face like glaze on an old cup, and those tired eyes going wide, and Konohamaru stopping three paces off in the mud with his chest heaving and saying the first stupid thing that came into his head.
+Only running, and the old man turning, and the cracks running across his grandfather's face like glaze on an old cup, and those tired eyes going wide, and Konohamaru stopping two paces off in the mud with his chest heaving and saying the first stupid thing that came into his head.
 
 *That's my hat.*
 
-Hiruzen had laughed until his knees gave and he was sitting in the mud.
+Hiruzen had taken it off and turned it round once in his hands, and said he was afraid so.
 
-They had had two hours together that day, after the Shells were broken. Two hours, and then the plains battalion had gone one way and Konohamaru's Whites another, and in six weeks they had never once been in the same place again.
+They had had one day together after that. Then the plains battalion had gone one way and Konohamaru's Whites another, and in six weeks they had never once been in the same place again.
 
 His grandfather had never seen him fight. Never as a grown man. Never at all.
 
@@ -120,7 +120,7 @@ He never fought them. He went through them. Sage mode in his legs, sage mode in 
 
 The tall one saw him coming.
 
-It turned its long white head. Its eyes were pale gold, with no pupils. It looked at Konohamaru running at it across the half-mile of chamber with interest, as a man watches a barking dog, and lifted its singing staff.
+It turned its long white head. Its eyes were pale gold, with no pupils. It watched Konohamaru running at it across the half-mile of chamber with interest, as a man watches a barking dog, and lifted its singing staff.
 
 Hiruzen saw him too.
 

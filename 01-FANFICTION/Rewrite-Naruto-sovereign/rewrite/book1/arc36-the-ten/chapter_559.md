@@ -4,7 +4,7 @@
 
 Hashirama had learned to make the tea.
 
-He had not been good at it at first. For three weeks Shinjirō had brewed it every morning in the little black pot, black as tar, salted, and Madara had drunk three cups of it without a word. Hashirama had watched him do it every morning and thought nothing of it.
+He had not been good at it at first. For two months Shinjirō had brewed it every morning in the little black pot, black as tar, salted, and Madara had drunk three cups of it without a word. Hashirama had watched him do it every morning and thought nothing of it.
 
 Then Shinjirō had died against the shelter door, and the next morning the pot had sat cold on the hearth, and Madara had sat in his chair at the gallery mouth, the stick resting on his lap, and drunk nothing at all.
 
@@ -34,15 +34,15 @@ Hashirama took the pot back down the gallery afterward, past the sleeping rooms 
 
 The oak door stood open now. Nobody had wanted to close it since. The stain on the floor in front of it had been scrubbed and scrubbed and was still there, a darker patch on the gray stone, and people stepped round it without looking down.
 
-Inside, the children were having their lessons. Three hundred and eleven of them on the floor of the long storeroom in rows, with Ume at the front and a slate on an easel. Ume was teaching them their letters.
+Inside, the children were having their lessons. Three hundred and eleven of them on the floor of the long storeroom in rows, with Kozue at the front and a slate on an easel. Kozue was teaching them their letters.
 
-Ume had taught nobody anything in her life before the war, so far as Hashirama knew. She was teaching them now with a piece of chalk and a voice like a gate slamming, and they were learning.
+Kozue had taught nobody anything in her life before the war, so far as Hashirama knew. She was teaching them now with a piece of chalk and a voice like a gate slamming, and they were learning.
 
-Suzu sat at the back against the wall in her Mist coat with her knees drawn up. Shinjirō's daughter sat against her side, eight years old, with her long braid over one shoulder and her father's eyes. She was writing on a slate in her lap. Suzu was watching her write.
+Suzu sat at the back against the wall in her Mist coat with her knees drawn up. Shinjirō's daughter sat against her side, five years old, with her long braid over one shoulder and her father's eyes. She was writing on a slate in her lap. Suzu was watching her write.
 
-Their mother sat at the end of Ume's front row with the smallest ones round her, mending a child's coat, her needle going in and out without a pause. Hanae had asked Ume for work on the second morning after the shelter door. Ume had given her the little ones. She had not stopped since, and nobody had seen her cry.
+Their mother sat at the end of Kozue's front row with the smallest ones round her, mending a child's coat, her needle going in and out without a pause. Hanae had asked Kozue for work on the second morning after the shelter door. Kozue had given her the little ones. She had not stopped since, and nobody had seen her cry.
 
-Hashi was not at his lesson. Hashi was at the door, waiting for Hashirama, as he waited every afternoon. He was five. He had bitten Hashirama on the hand on the first day they met, hard enough to draw what passed for blood in a summoned body, and had seemed to feel that this made them friends.
+Hashi was not at his lesson. Hashi was at the door, waiting for Hashirama, as he waited every afternoon. He was four. He had bitten Hashirama on the hand on the first day they met, hard enough to draw what passed for blood in a summoned body, and had seemed to feel that this made them friends.
 
 "You have the pot," said Hashi.
 
@@ -62,7 +62,7 @@ The boy looked up at him for a long moment with Shinjirō's dark eyes. Then he t
 
 The gallery mouth was a mile above the crater floor, cut into the inside of the rim where it faced the black ring of the gate.
 
-Through the green shimmer of the Enjin skin you could see the whole crater spread below, gray and huge and pitted under the black sky. No air out there. Stars that did not twinkle. The Earth hanging blue and white low on the horizon, very small.
+Through the green shimmer of the Enjin skin you could see the whole crater spread below, gray and huge and pitted under the black sky. No air out there. Stars that did not twinkle. The Earth never rose on this side. Madara said that was the best thing about it.
 
 And at the crater floor's center, the gate.
 
@@ -94,7 +94,7 @@ Weeks of tiredness had grayed his face. It was thinner than Hashirama remembered
 
 "What is?" said Hashirama.
 
-"The heavy one." Madara reached for his stick. "Ishiki's people called it the Weight. It has been on the far side of the gate for three weeks, waiting. I felt it the day we came." He set the end of the stick on the stone. "It's coming through now."
+"The heavy one." Madara reached for his stick. "It told me it would come back when I was nearly done. It has been behind that gate for three weeks, counting my stars." He set the end of the stick on the stone. "It's coming through now."
 
 Hashirama looked out at the gate.
 
@@ -113,6 +113,12 @@ Something came through the bent gate.
 It was small. That was the first thing. After the Smith, after the Lantern, after the Harvester walking down its trunk, he had expected something huge. This was the size of a child.
 
 A gray figure, squat and thick, with a round head and no neck and short heavy arms that hung down almost to its knees. It had no face that he could see. Just a smooth gray roundness, with two black hollows where eyes would be.
+
+"You said it was a man," said Hashirama. "Sitting down. In a robe."
+
+"It was wearing a man," said Madara. "The paper woman burned him off it. That's what was underneath."
+
+*Old one,* said something, in the bones of the rock. Each word was set down separately. *I said later. It is later.*
 
 It stepped out of the gate onto the crater floor.
 

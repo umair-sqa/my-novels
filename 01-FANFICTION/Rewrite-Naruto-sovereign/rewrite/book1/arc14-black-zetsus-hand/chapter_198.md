@@ -56,7 +56,7 @@ He read. A name, a post, a year. A name, a post, a year. Most of the posts were 
 
 Near the bottom, his voice slowed.
 
-"Haruka. Shaft, lowest. Ring watch at the full moon. Twenty years." He stopped. "The line beside it isn't struck through."
+"Haruka. Shaft, lowest. Ring watch at the full moon. Eleven years." He stopped. "The line beside it isn't struck through."
 
 "No," she said. "It wouldn't be."
 
@@ -124,7 +124,7 @@ Haruka turned her face toward the drill. "Listening. At the full moon the light 
 
 Akane's glove creaked again. "Every month."
 
-"For twenty years, less the winters when the cloud never broke."
+"For eleven years, less the winters when the cloud never broke."
 
 "Did it ever change?"
 
@@ -188,7 +188,7 @@ The thing in the water wanted Kaito. It had called him by name through a sleepin
 
 But a body alone did nothing. A key opened nothing either without a door, and the Well had a door, and the door was the note. The light came down the shaft, and the water sang, and someone at the bottom had to be there to hear what it said and count.
 
-Twenty years she had sat there. The Count had needed her because nobody else could hear the change before it was gone.
+Eleven years she had sat there. The Count had needed her because nobody else could hear the change before it was gone.
 
 Whatever was in the black water now would need the same thing. It had the ledger. It had the water. It had all the Count's old wells to walk through. It did not have anyone who had sat at the bottom of that shaft and learned the note with her teeth.
 
@@ -196,7 +196,7 @@ Except one.
 
 She opened her fist and closed it again round the ring. Masu had filed the edges until there was no edge, only a curve that went on round and came back.
 
-On her left shoulder, under three layers of wool, was the Count's old brand, the first one he ever put on her. For eleven years she had felt nothing from it but the cold.
+On her left shoulder, under three layers of wool, was the Count's old brand, the first one he ever put on her. For eight years she had felt nothing from it but the cold.
 
 ---
 

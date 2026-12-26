@@ -106,13 +106,13 @@ Kakashi lit the fire. It was small, on the stones, with dry wood he'd found unde
 
 Sasuke stood over it while it caught, watching the flames as if they might walk off into the grass. They ate their own food again, rice and dried fish, and drank their own water. Naruto ate everything he was given and then ate half of Shun's, and Shun let him.
 
-Shun came and sat by Jūgo while the others ate, close, with his shoulder almost touching Jūgo's arm. He was quiet a long time.
+Shun came and sat by Jūgo while the others ate, close, with his shoulder almost touching Jūgo's arm. He picked at the moss.
 
 "When it was in him," Shun said at last, very low, "I couldn't find him. He went all one color. Same as the ground. If I'd shut my eyes I'd have said there was nobody sitting there at all."
 
 Jūgo thought about that. "And now?"
 
-Shun shut his eyes. He sat that way for a while. "Now he's loud again," he said. "Orange. Like always." Something in his narrow shoulders came down a little. "I'll tell you if it starts going green."
+Shun shut his eyes. His breathing slowed until Jūgo could hardly hear it. "Now he's loud again," he said. "Orange. Like always." Something in his narrow shoulders came down a little. "I'll tell you if it starts going green."
 
 "Thank you."
 
@@ -126,7 +126,7 @@ Jūgo nodded.
 
 "How did you know?"
 
-"I was six." Jūgo shrugged his big shoulders. "My clan takes it in. From the ground. From the air. It's why we were what we were. It's why Orochimaru wanted me." He was quiet for a while. "This place is full of it. It's the most of it I ever felt."
+"I was six." Jūgo shrugged his big shoulders. "My clan takes it in. From the ground. From the air. It's why we were what we were. It's why Orochimaru wanted me." He turned a leaf over. "This place is full of it. It's the most of it I ever felt."
 
 "Does it make you want to..."
 

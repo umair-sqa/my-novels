@@ -210,7 +210,7 @@ Kirie did not reach for it. Reaching was how finishes spread.
 
 Toma knelt to drive a peg and missed the first strike because he was watching her face. The second strike landed. He stayed on one knee a breath too long, shoulders high, breath short, eyes wet at the edges from wind he blamed out loud.
 
-"Say something Crab," he muttered. "Anything. Soup. Eels. Me falling in the harbor."
+"Say something, Crab," he muttered. "Anything. Soup. Eels. Me falling in the harbor."
 
 "You fell while showing off for the eel girl," Kirie said, and for a moment the Voice's weather thinned. "I coughed from laughing."
 

@@ -4,7 +4,7 @@
 
 ---
 
-After dark the lane to the Stair House lit up with lamps and clubs before they reached the first black step.
+In the small hours the lane to the Stair House lit up with lamps and clubs before they reached the first black step.
 
 Naruto shoved Toma behind a salt crate and counted bodies. Six men from the counting house. Three sleepers humming in front of them, clubs limp, eyes empty.
 
@@ -140,7 +140,7 @@ Sasuke nodded once. The papers crackled. "Dawn finish. We still have time if the
 
 "He never lies about hours," Saeko said. "He lies about mercy."
 
-Water slapped the hull. Far off, a gull cried once and went quiet, wiser than the men still shouting on Saeko's planks. Toma pressed his bandage and stared at the black stair until the fog took it, lips moving on a whistle he did not risk aloud.
+Water slapped the hull. Toma pressed his bandage and stared at the black stair until the fog took it, lips moving on a whistle he did not risk aloud.
 
 ---
 
@@ -211,6 +211,16 @@ Naruto rose half off the stone without meaning to. His mouth opened on her name.
 Her hands stayed on the sill. Still. Empty of any signal. She watched them with a ledger's patience, calm, eyes open and present and farther than the width of the water.
 
 Behind Naruto, Toma made a broken sound from the skiff. "Kirie. Kirie, we're here."
+
+Naruto caught Sasuke's sleeve. "You can see her. Swap her with something. An oar. Me. Anything."
+
+"I can see the thread too." Sasuke's voice was low and rough. The eye was open, and blood ran from it to his chin. "It's the thickest one in the town. That boy on the pier was one small knot, and he put twenty people on the ground. Half the street hangs off her."
+
+Naruto let go of the sleeve. He saw the old woman's red drops on the planks.
+
+"So we can't take her out," he said.
+
+"We can open a door. She has to walk through it herself."
 
 Kirie held still. She kept the branded palm flat on the glass without turning it into a sign. Someone moved in the room behind her, a thin shadow, and her shoulders settled when a lesson voice called from deeper in the house.
 

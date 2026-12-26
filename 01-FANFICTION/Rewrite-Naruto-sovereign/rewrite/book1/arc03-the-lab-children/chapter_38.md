@@ -90,6 +90,22 @@ He bowed to Akane, short and stiff. Then to Sasuke. He dragged the three out by 
 
 Sasuke stood in the doorway until their shapes faded into the dark. Then he walked back to the well, sat on the cracked lip, and tore the green tendril out of the frozen mud with his heel.
 
+After a while Shinjirō came across the yard in his borrowed coat, and stood by the well.
+
+"You felt them coming," he said.
+
+"Yes."
+
+"From the fires on." His voice was low, and still rough from the salt house. "There's a cot in pieces in there. The little ones are awake, and they'll be awake till morning."
+
+Sasuke's thumb found the crack he had put in the stone. "She could take it."
+
+"She could. She's had to since she was six." Shinjirō kept his eyes on him. "You were sitting right here. Next time, get up."
+
+It took Sasuke a moment. "Next time I'll get up," he said.
+
+Shinjirō nodded and went back in to his children.
+
 ---
 
 At dawn the five judges filed in from the inn, and Mori Tetsu held the inkstone for Okabe.

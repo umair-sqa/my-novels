@@ -58,23 +58,23 @@ He had brought the old one, the first one, with the cracked spine and the water 
 
 His voice came out thinner than he wanted. He cleared his throat and began again.
 
-"Haruka. Came to the land in the first year, in the autumn, out of the north, on foot, with three children. Blind. Gave her family name as none. Gave her trade as..." He stopped, because he remembered now what she had said, standing at his desk that first autumn with her hand on Ren's shoulder. "Gave her trade as *counting*."
+"Haruka. Came to the land on the second of September, year three, out of the north, on the front board of a cart. Blind. Held eleven years at the Count's Well. Gave her family name as none. Gave her trade as..." He stopped, because he remembered now what she had said, standing at his desk that first evening with the road still on her coat. "Gave her trade as *counting*."
 
 Someone at the back of the crowd laughed, very softly, and then stopped. It was not an unkind laugh.
 
-"Children," Okabe read. "Akane. Ren. Hotaru." He turned the page.
+"Children," Okabe read. "Akane. Ren. Hotaru. All three here before her." He turned the page.
 
-"Housed, the long-house. Fed, the long-house. Year two, taught the north lane children to find the well in the dark. Year four, mended the long-house roof, which she could not see, by feel, in a rainstorm, because the men were all at the barley."
+"Housed, the long-house. Fed, the long-house. Year four, taught the north lane children to find the well in the dark. Year five, mended the long-house roof, which she could not see, by feel, in a rainstorm, because the men were all at the barley."
 
 He heard Kenzō breathe out beside him, a long unsteady breath.
 
-"Year six, sat with the old woman Fuyu through her last three nights, and counted her breaths for her when she could not."
+"Year seven, sat with the old woman Yone through her last three nights, and counted her breaths for her when she could not."
 
 He read on. He read everything. It was all in there, in his own hand, the small plain things written down year after year because writing things down was what he did, and he had never once thought, writing them, that someday he would read them aloud over a grave.
 
 Year eight. Year ten. This spring.
 
-"Fifth of April," Okabe read. "Went down the Count's last well, alone, by her own choice, to sit by the stone and hold it. Did not come up."
+"Thirtieth of March," Okabe read. "Went down the Count's last well, alone, by her own choice, to sit by the stone and hold it. Did not come up."
 
 He stopped there. The page went on. There was a column ruled down the right side of every line in the register, and its heading was *returned*, and beside her name in that column there was nothing.
 
@@ -128,7 +128,11 @@ Okabe stayed behind when the others went down the hill.
 
 He sat on the grass beside the new mound with the register shut on his knees. The sun was hot on his neck. Down in the land the bells had gone quiet. Out at the field, far off, the tree stood shining.
 
-He thought about that first autumn. The bench-house had been half a barn then, with a table made from a door. She had come in out of the rain with her children behind her and her hand on Ren's shoulder, and had stood at the table, and when he asked her trade she had said *counting* without a flicker, and he had thought she was mocking him.
+He thought about that first evening. The children had been on the land nearly two years by then, and had stopped asking.
+
+She had come in with Akane four paces behind her, and Akane had stayed by the door with her fork in her hand and studied her own mother as she studied any stranger who came up the road. Haruka had known exactly how far four paces was.
+
+She had stood at the table, and when he asked her trade she had said *counting* without a flicker, and he had thought she was mocking him.
 
 He had written it down anyway. He wrote everything down.
 

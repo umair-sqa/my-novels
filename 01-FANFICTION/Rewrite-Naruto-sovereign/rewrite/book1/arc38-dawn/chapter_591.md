@@ -30,11 +30,13 @@ They had come through the Rain arch from the moon that morning, with Karin and T
 
 Tsuyu ran Rain now.
 
-She had been the Rain envoy in the old days, the treaty days, a sharp thin woman with a long face who had argued Rain's seat on the Dawn Council into being through four years of meetings, and when the old council of elders had died off one by one she had simply kept doing the work until everybody agreed she was in charge.
+She had been the Rain envoy in the old days, the treaty days, a sharp thin woman with a long face who had argued Rain's seat on the Dawn Council into being. In February the Shells had come up through the tunnels under the city, as she had said they would, and three of the five elders had died holding a door.
 
-She had met Konan at the border stone in February with her hands shaking.
+The tunnelers had flooded the tunnels behind the children and drowned every last one of the things. Rain had held. Somebody had to sign for the lamp oil afterward, and Tsuyu had, and she had simply kept doing the work until everybody agreed she was in charge.
 
-She had been eleven when Konan and Nagato ruled Rain. She had seen the angel on the tower every day of her childhood. She had told Konan so, in February, at the border stone, stiff and formal, and then burst into tears in front of the whole Dawn Council, and been mortified for a week.
+On a sill up here, in a teacup, stood a small white paper flower. It had never burned.
+
+She had been nine when Konan and Nagato took Rain. She had seen the angel on the tower every day of her childhood. In February, at the border stone, she had dropped to her knees at Konan's feet in the mud of the road, and she had been mortified about it ever since.
 
 Now she stood at the stair foot below them in the rain with a lantern, keeping the stair. She would let nobody up but one.
 
@@ -62,7 +64,7 @@ His right arm was in a sling under the cloak, strapped across his chest. He had 
 
 They sat there in the rain, the three of them. Nobody said anything for a while.
 
-Konan watched the boy. He was a man now. Past thirty now, broad in the chest. She had not seen him grow.
+Konan watched the boy. He was a man now. Past thirty, broad in the chest. She had not seen him grow.
 
 She had seen him at sixteen, in this village, in the wreck of his own, with Jiraiya's death in his eyes and Nagato at his mercy, and then she had died, and then she had woken in February in clay at the border stone of a land built after her death, and he had been standing there with Hinata, older, and his face had been the same face.
 
@@ -90,7 +92,7 @@ Naruto's face went still.
 
 "I remember," said Naruto quietly.
 
-"Three months I've been here," said Nagato. "I've seen it. Your land, the Dawn Council, the gates. The ninja process, anyone who wants it. The villages at one table. The moon with a city in it and a hundred million people fighting for each other's worlds."
+"Four months I've been here," said Nagato. "I've seen it. Your land, the Dawn Council, the gates. The ninja process, anyone who wants it. The villages at one table. The moon with a city in it and a hundred million people fighting for each other's worlds."
 
 He stopped. The rain ran down his face. "I was wrong. There was an answer. I missed it because I was looking from inside the rain."
 
@@ -102,7 +104,7 @@ Naruto's lips parted. He closed them again.
 
 Naruto put his good hand over his eyes.
 
-He sat there in the rain with his head down and his hand over his eyes, and his shoulders moved once, and was still. Konan looked away, out at the gray roofs, to give him that.
+He sat there in the rain with his head down and his hand over his eyes, and his shoulders moved once, and were still. Konan looked away, out at the gray roofs, to give him that.
 
 "It wasn't me," he said at last, thickly, from behind his hand. "It was everybody. Sasuke. Shikamaru. Gaara. Old Okabe with his book. Everybody did it."
 
@@ -138,7 +140,7 @@ The chūnin set the stretcher down on the stone, and bowed in four directions, a
 
 Nagato could not speak. His mouth moved. Nothing came.
 
-"I know," said Jiraiya gently. "I know, boy. We've done this. In February, on the border stone, with everybody watching. You said it then and I said it then. Let's not say it again." He reached up a hand from the stretcher. "Help me sit up. I want to see the village."
+"I know," said Jiraiya gently. "I know, boy. We've done this. In March, on the mountain, in the moss. You said it then and I said it then. Let's not say it again." He reached up a hand from the stretcher. "Help me sit up. I want to see the village."
 
 ---
 
@@ -170,7 +172,7 @@ Nagato turned to Konan.
 
 "Leave me out," said Jiraiya. "Mine's the mountain, later. You two go on." He reached out and put one big gray hand on Nagato's head, and the other on Konan's, as he had when they were children, and ruffled their wet hair. "Go on. Say hello to Yahiko for me. Tell him he still owes me a fish."
 
-Nagato laughed. It was a cracked small sound, and the first laugh Konan had had from him since they were small. Then he took her hand.
+Nagato laughed. It was a cracked small sound, and it was the laugh he had had when they were small. Then he took her hand.
 
 ---
 

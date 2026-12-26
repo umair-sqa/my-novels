@@ -14,7 +14,7 @@ Madara was already sitting up. He had his stick planted and both hands on it, an
 
 Sasuke drew breath to answer him.
 
-"I didn't walk eleven times to that hilltop," said Madara, "to sit on a blanket in a field while you read the thing I came for." He began to get up. It took him three tries. "Walk slowly. I'll keep up."
+"I didn't climb that hill three times on this knee," said Madara, "to sit on a blanket in a field while you read the thing I came for." He began to get up. It took him three tries. "Walk slowly. I'll keep up."
 
 ---
 
@@ -32,7 +32,7 @@ There was no dust here. Kirie noticed that before anything else. In the eaten wo
 
 "Older than the other," said Sasuke.
 
-There were no bowls in these houses, and no tables either. The houses stood open and empty, bare rooms of stone with stone benches built into their walls, and nothing in them at all. Whatever had been wood or cloth or bone had gone to nothing long ago.
+There were no bowls in these houses, and no wooden thing at all. The houses stood open and empty, bare rooms of stone with stone benches built into their walls, and nothing in them at all. Whatever had been wood or cloth or bone had gone to nothing long ago.
 
 Only the stone was left. And the writing on it.
 

@@ -12,13 +12,13 @@ But word had gone round.
 
 By the time they left the gate there were two hundred people on the road behind them. By the time they reached the bridge over the river there were a thousand. Farmers, most of them.
 
-Men and women from the barley country east of the land, from the three villages under the hills, in work clothes, soil ground into the knees, who had stood in a line with plows and hoes and pitchforks in February while the Shells came down out of the forest, and had held, because an old man in a hat had paced their line all afternoon, teaching.
+Men and women from the barley country east of the land, from the three villages under the hills, in work clothes, soil ground into the knees, who had stood in a line with plows and hoes and pitchforks in February while the Shells came down out of the forest, and had held, because an old man in a hat had paced their line all morning, teaching.
 
 They came quietly. Nobody had told them to. They just came.
 
 ---
 
-Hiruzen walked at the front with his pipe in his teeth and his hat on his head and Enma's staff in his hand, and glanced back at them every so often, and shook his head.
+Hiruzen walked at the front with his pipe in his teeth and Enma's staff in his hand and his hat on his head. Somebody had found it in the dust of the Long Chamber and carried it home. He walked, and glanced back at them every so often, and shook his head.
 
 "Fools," he said. "The lot of them. There's hay to get in."
 
@@ -26,11 +26,11 @@ Hiruzen walked at the front with his pipe in his teeth and his hat on his head a
 
 "Hay never waits a day. That's the first thing a farmer tells you. Ask Hayato." He jerked his chin back at the road, where Hayato walked in the front rank of the farmers with his red armband, and Yori beside him, and Goro.
 
-"He told me in February. Second day. He said, *Lord Third, with respect, if we don't win by the end of the week the barley rots.*"
+"He told me in February. Second day. He said, *Lord Third, with respect, if they come through here a second time there's no saving that field.*"
 
 "What did you say?"
 
-"I said, then we'd better win by the end of the week." His grandfather grinned round the empty pipe. "And we did. With two days to spare. And he got his barley in."
+"I said, then they'd better not come through a second time." His grandfather grinned round the empty pipe. "And they didn't. And he saved his field."
 
 Konohamaru laughed. It came out wrong, and he coughed to cover it.
 
@@ -78,13 +78,13 @@ Then Kurenai took her hand, and the two of them fell in with the farmers, and th
 
 The border stone stood on the south road where it always had, at the edge of the land, under the tree.
 
-The tree was the thing everyone saw first. Hashirama had grown it, the year the Dawn Council was founded, out of a single seed, in an afternoon. It was enormous now.
+The tree was the thing everyone saw first. Hashirama had grown it three weeks ago, with the last good wood in him, out of a single seed, in an afternoon, because he said the stone looked lonely. It was enormous.
 
 White-barked and thick as a house, with its branches spread out over the stone and the old white table and the road and half the field beyond, so that the whole place lay in a green shade that moved and flickered when the wind came through. It was June. The leaves were full.
 
 The stone itself was small under it. Gray, waist-high, square-cut. The name of the land on one face and the date of its founding on another. And on the back, where only people who walked round it ever saw, a long list of names in smaller letters, cut over years, getting newer toward the bottom.
 
-Konohamaru had never read the back. He did now, waiting, while the farmers came up the road behind them and spread out round the stone into the field. The founders. The dead of the first years. Okabe, added in November, near the bottom, new.
+Konohamaru had never read the back. He did now, waiting, while the farmers came up the road behind them and spread out round the stone into the field. The founders. The dead of the first years. Okabe, added two springs ago, near the bottom. And below him the ones from this year, so new that the dust was still in the letters.
 
 ---
 
@@ -96,7 +96,7 @@ Hiruzen stopped in front of them.
 
 For a while nobody said anything. The three of them took each other in, in the green shade. Konohamaru knew the story. Everybody in the Leaf knew the story. Three children on a team under the Second Hokage. Sixty years, nearly seventy, of council meetings and arguments and war.
 
-And then Hiruzen had died, and they had gone on without him for twenty more years, getting old, and then in February he had come walking up out of a coffin at this very stone, and was young again, or younger than they were, and gray.
+And then Hiruzen had died, and they had gone on without him for more than twenty years, getting old, and then in February he had come walking up out of a coffin at this very stone, and was young again, or younger than they were, and gray.
 
 "You came," said Hiruzen.
 
@@ -142,7 +142,7 @@ Hiruzen looked out at them all for a long time.
 
 "I was a teacher," he said finally. It was an old man's voice, not loud, but it carried in the stillness under the tree. "For seventy years. I taught children to fight, and to think, and some of them I taught well and some of them I failed. I was proud of most of them."
 
-He paused. "I was never prouder than in February. In the barley. Of farmers. Who had never fought in their lives, and learned it in an afternoon, because they had to, and held."
+He paused. "I was never prouder than in February. In the barley. Of farmers. Who had never fought in their lives, and learned it in a morning, because they had to, and held."
 
 Hayato bowed. Then the whole front rank bowed. Then the field. A thousand people, bowing in the gold light under the great tree, and staying down.
 

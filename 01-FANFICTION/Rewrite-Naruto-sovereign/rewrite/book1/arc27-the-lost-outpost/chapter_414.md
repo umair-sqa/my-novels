@@ -34,7 +34,7 @@ They had their field coats on and their helmets under their arms, and their belt
 
 A farmer's son, dead in the first year of the Kindling because his heart had been too weak for it and nobody had made him wait the medic's week. His father had been asked if the battalion could carry the boy's name. Daigo had stood at the end of a furrow with the reins in his hand and said yes.
 
-Now the battalion had twenty-four names of its own.
+Now the battalion had names of its own. There were sixteen of them, and eight of the Stone's Third beside them, because Kurotsuchi had asked for it. They had all gone in by one door, she said. They could lie on one hill.
 
 ---
 
@@ -94,7 +94,7 @@ Toki's mouth moved. It didn't get as far as a smile.
 
 ---
 
-"She was quick," Toki said after a while. "At the mill. She saw the crack in the wall before I did. She got the young ones behind her and counted them for me." He swallowed, and his jaw set. "She was still counting when it came down."
+"She was quick," Toki said after a while. "At the mill. The big one was coming for me, and I couldn't get up off the planks. She was in front of me before I'd finished looking at it." He swallowed, and his jaw set. "I asked her to count them for me. After. I hadn't seen yet."
 
 Kenzō put his hand on Toki's shoulder. Toki stood stiff under it, and then, by small degrees, straighter.
 
@@ -142,11 +142,11 @@ Her eyes stayed on the scorched plate for a long moment.
 
 Toki's fingers curled against his leg. "I meant to."
 
-"Good." She let herself down onto the low bench beside the stone, which took her two tries, and rested her wrapped hands on her knees. "She got me to the mill steps. All of us. I'd have gone into that wall without her."
+"Good." She let herself down onto the low bench beside the stone, which took her two tries, and rested her wrapped hands on her knees. "Saga Emi told me what she did. She taught sixty people where to hit a Shell in the time it takes to lace a boot. I'm going to teach it to a million."
 
 Toki's mouth went tight.
 
-"She got everybody there," he said.
+"She'd want them to shout the count," he said.
 
 Kurotsuchi gave one short nod and said nothing else.
 
@@ -164,11 +164,11 @@ Kenzō went out in front of the battalion and stood facing them.
 
 ---
 
-"Twenty-four of the First died at Cedarfall," he said.
+"Twenty-four people died at Cedarfall," he said.
 
 He waited. The wind moved in the brown grass.
 
-"Eleven came home. Thirteen were still on the other side when the ring was shut. There's a stone for every one of them."
+"Nineteen came home. Five we couldn't carry. There's a stone for every one of them." He stopped, and started again. "Thirteen more are in the roots, with the settlers. You won't find a stone for them up here. They're alive, and nobody is to cut one."
 
 He looked along the rows. Some of the faces were wet. Most were very still.
 
@@ -182,11 +182,11 @@ He turned to Natsu.
 
 Natsu read.
 
-He read the battalion and the place first, then the names, one after another, in his careful level voice. Each name went out over the grass and down toward the barley and was gone.
+He read the battalions and the place first, then the names, one after another, in his careful level voice. Each name went out over the grass and down toward the barley and was gone.
 
 A woman in the second row bowed her head when her brother's name came, and held it there. The father of a Mist carpenter had walked three days to get here and arrived at noon, and he stood with his hat crushed in both hands and his eyes shut.
 
-The eleven bodies lay in the first row, a strip of cloth tied round the base of each stone. The thirteen without bodies had their stones in the second row, bare.
+The nineteen bodies lay in the first row, a strip of cloth tied round the base of each stone. The five without bodies had their stones in the second row, bare.
 
 On the last name Natsu's voice caught on the first syllable. He stopped. His fingers pressed flat on the page.
 

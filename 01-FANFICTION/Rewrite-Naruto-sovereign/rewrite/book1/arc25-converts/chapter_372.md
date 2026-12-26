@@ -200,7 +200,7 @@ He heard Natsu's feet on the step and the door bang, and then the boy's boots go
 
 Hatsu breathed out slowly.
 
-"You'll regret that, Gensai," she said softly. It was the first time in sixteen years she had used his given name.
+"You'll regret that, Gensai," she said softly. She had never once used his given name before.
 
 Down by the wall, the hood stirred.
 

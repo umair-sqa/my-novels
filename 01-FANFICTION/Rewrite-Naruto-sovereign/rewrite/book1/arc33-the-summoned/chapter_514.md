@@ -38,13 +38,13 @@ A long moment. Then the outer hatch of Station Two opened, and the first of them
 
 ---
 
-It was the boy. Toki. He came out of the hatch in his station coat with the seal on his skin glowing faintly, and stood on the edge of the stone, and looked at the white paper road stretching out across nothing to Station One three hundred paces away.
+It was the runner. Toki. He came out of the hatch in his station coat with the seal on his skin glowing faintly, and stood on the edge of the stone, and looked at the white paper road stretching out across nothing to Station One three hundred paces away.
 
 His eyes dropped. She saw him do it. Under the paper there was only the dark and the world, very far below.
 
 Then he took a breath, and turned back to the hatch, and held out his hand.
 
-A woman came out after him. Older, Mist by her coat. Ume, the night watch. Then a young man. Then an Enjin girl, crying. Toki took each of them by the arm and walked them onto the paper, and pointed them toward One, and went back for the next.
+A woman came out after him. Gray-haired, Mist by her coat. Shizue, the night watch. Then a young man. Then an Enjin girl, crying. Toki took each of them by the arm and walked them onto the paper, and pointed them toward One, and went back for the next.
 
 They came out one by one. They walked. The paper bowed under their feet and held. Konan held it. She felt every step.
 

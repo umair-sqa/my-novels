@@ -34,6 +34,8 @@ It had not hurried. It had simply walked past him, down the trunk, and Sasuke ha
 
 Its hand was dry and warm and rough, a farmer's hand. It held his wrist the way you hold a fruit to see if it is ripe.
 
+*Two of you,* the seed in Toki's hand had said to him, in January. *Interesting.* So somebody had been listening on the far end of that thread. Here he was.
+
 And it drank.
 
 ---
@@ -42,9 +44,9 @@ He had felt it take his chakra on the trunk the first time, through the Rasengan
 
 It went out of him through his wrist in one long rush, sage chakra and Kurama's chakra and his own all together, so fast the gold of Worn Kurama blew out like a lamp in a gale. And behind his own came the others.
 
-The threads. Seventy million of them, thin as spider silk, every soldier he had ever kindled, all of them tied to him somewhere deep in the chest. He felt the old man find them.
+The threads. A hundred million of them, thin as spider silk, every soldier he had ever kindled, all of them tied to him somewhere deep in the chest. He felt the old man find them.
 
-Felt it reach through his wrist and into him and take hold of all seventy million threads at once, a man taking hold of a handful of grass, and pull.
+Felt it reach through his wrist and into him and take hold of all hundred million threads at once, a man taking hold of a handful of grass, and pull.
 
 Across the moon, people fell down.
 
@@ -66,9 +68,9 @@ So he let go.
 
 Nothing he had ever done came close to it. Harder than the valley. Harder than letting Sasuke walk away at the border stone with his hood up.
 
-He had spent eleven years tying those threads, one soldier at a time, in fields and barracks and gate halls all over the land, his hand on each one's chest, the little spark of the Kindling going in. He knew some of them by name. Most of them by face.
+He had spent five years tying those threads. His hand on a farmer's chest, and the farmer's hand on a neighbor's, and so on down, seven links to a chain, in fields and barracks and gate halls all over the world. He had met perhaps one in a thousand of them. He could have told any one of them from the others in the dark.
 
-He took hold of all seventy million threads, from the inside, and cut them.
+He took hold of all hundred million threads, from the inside, and cut them.
 
 The pain was enormous. It was all of them together, a little, and it went through him like a blade, and he heard himself shout. The old man's hand on his wrist suddenly held nothing.
 
@@ -164,7 +166,7 @@ Kakashi glanced at Sasuke, and Sasuke at Kakashi, and something passed between t
 
 "Tomorrow," said Sasuke. "I need my eye back first."
 
-"How long?" said Sasuke a moment later, to Ishiki.
+"How long until it fruits?" said Sasuke a moment later, to Ishiki.
 
 "On a small world, a month," said Ishiki. "On this one, with so much to drink..." He shook his head. "Less. I don't know how much less."
 

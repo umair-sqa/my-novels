@@ -64,6 +64,8 @@ Obito walked out to the middle of the field and knelt in the wet grass. He held 
 
 "Sakura," Obito said. "Put your hand where you had it this morning."
 
+She had told Naruto two days. She could still say no. But Obito was going to do this with her or without her, and she was the only one on that field who could start a heart again.
+
 She knelt behind him and laid her palm flat between his shoulder blades.
 
 "If my heart stops, tell me."

@@ -222,6 +222,6 @@ Sasuke breathed out through his nose. It was almost a laugh.
 
 He opened the left eye.
 
-The ripple in it was turning slowly, and the black shape in the center, the one he had taken from Obito, the one that was not like the others, was turning with it. Blood ran out from under the lid and he let it run.
+The ripple in it was turning slowly. Blood ran out from under the lid and he let it run. In the other eye, the right one, something had begun to turn too: the black shape he had taken from Obito, the one that was not like the others.
 
 "I can hide them," Sasuke said. "All of them."

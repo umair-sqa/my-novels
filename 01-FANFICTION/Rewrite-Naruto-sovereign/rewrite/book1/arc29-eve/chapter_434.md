@@ -156,7 +156,7 @@ Sasuke breathed out through his nose at the window.
 
 The old man signed. It took him three tries to keep the brush steady.
 
-Shikamaru gathered the sheets. Eleven fronts. Every one with a name.
+Shikamaru gathered the sheets. Ten fronts. Every one with a name.
 
 "One more matter," said Mifune.
 
@@ -270,7 +270,7 @@ Sasuke paused beside Shikamaru at the door.
 
 He went. Kakashi trailed after him, hands in pockets.
 
-Then it was only Shikamaru and the papers. He stacked the eleven fronts in order and checked every signature. He laid the vote under them and the old ban on top.
+Then it was only Shikamaru and the papers. He stacked the ten fronts in order and checked every signature. He laid the vote under them and the old ban on top.
 
 Beside Orochimaru's request there was a box for the Council's answer, and it was empty.
 

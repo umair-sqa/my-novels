@@ -14,7 +14,7 @@ So the nations had been asked. Each battalion would carry a name, and the names 
 
 That had been three weeks ago. Since then the names had come in by runner and by gate and by the Raikage's own voice down the length of the room, and Shikamaru had written up the ones that passed, and crossed out the ones that didn't, and the sheet on the wall had gone gray with ink.
 
-He stood in front of it now with his hands in his sleeves, before anyone else had come up the stair. The lamps were still lit. Outside the window the land was going from black to blue.
+He stood in front of it now before anyone else had come up the stair. The lamps were still lit. Outside the window the land was going from black to blue.
 
 Thirty-nine names. Some were places. *Saltglass. Wheatsea. Greenreach. Ironfall.* The Sand had named one *The Hollow*, after the well where Akane had gone down into the fire, and Temari had brought it in person and stood there until he wrote it.
 
@@ -23,6 +23,10 @@ Some were people.
 *Okabe's* was the Twelfth. Natsu had asked for that one quietly, in the corridor, holding the register against his chest, and Shikamaru hadn't put it to the Council at all. He'd written it up and waited to see if anybody would object. Nobody had.
 
 *Yuuto's* and *Rokurō's* were the Seventh and the Eighth, for the first two dead in the cold, side by side.
+
+Two in five had said yes, the winter Okabe wrote the laws. By this spring it was better than half. Natsu thought he knew why. People wouldn't go for the Council, he said. They would go because the one who had lit them was going.
+
+There had been twelve Kindlers in those days. There were nine hundred now, and sage ground on eleven worlds, and the rings at Stillwater alone sat three hundred thousand a night.
 
 He put his thumb on the First. The space beside it was empty.
 
@@ -96,7 +100,7 @@ Everyone knew why. Nobody would say it. The First was the battalion that would g
 
 He was sitting against the wall behind Kenzō with the register on his knees, where clerks sat. He had never spoken in Council. Every head turned.
 
-He went red to the ears. He didn't take it back.
+His face burned. He didn't take it back.
 
 "He was the first to die of it," Natsu said. "The Kindling. Before the laws, before anything. He's in clause seven, they read his name to every person who sits in a ring. Every one of the hundred million has heard it." He swallowed. "He wasn't anybody's. He was a farmer's son from the north paddocks. He sang on the cart."
 
@@ -171,5 +175,3 @@ Kenzō was quiet for a while. His eyes went to the forty slips, and back to the 
 "Leave it," he said. "Let them pick it. When they've been somewhere."
 
 Shikamaru turned the brush over in his fingers. Then he set it down in the dish and capped the ink.
-
-The hundredth name was left blank.

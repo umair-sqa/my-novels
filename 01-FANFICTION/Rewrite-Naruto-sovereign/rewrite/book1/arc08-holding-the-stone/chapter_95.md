@@ -34,11 +34,11 @@ They went through it twice. Then the Yellows peeled off for their own work, ligh
 
 "You are. Left foot. Fix it before somebody sticks a blade through the gap."
 
-Kenzō fixed it. Sweat ran into his eyes. He dragged a forearm across his face and went again. This time Hayato nodded once and said nothing, which from Hayato was praise.
+Kenzō fixed it. Sweat ran into his eyes. He dragged a forearm across his face and went again. This time Hayato grinned at him. He had learned that form from Kenzō, and he enjoyed this far too much.
 
 When the sun cleared the clinic roof, the yard master clapped once. Spears grounded. The line broke for water at the trough. Someone laughed. Someone cursed a blister. The yard smelled of dust and wet wood.
 
-Kenzō drank from the ladle and watched Hayato correct a White's grip with two fingers and a short word. A month ago that had been Kenzō's whole work. Now the spear on the fence was the real one, and the title that went with it sat on his shoulders whether he asked for it or not.
+Kenzō drank from the ladle and watched Hayato correct a White's grip with two fingers and a short word. A month ago that had been Kenzō's whole work. Now the spear on the fence was the real one. Eighteen years after Iron took his post away, a country had handed him its border, and some mornings the weight of it still caught him in the back.
 
 Genta came jogging up with a brown nanny on a short lead and a face already set for trouble.
 
@@ -60,9 +60,9 @@ The nanny planted herself between the benches and chewed a corner of somebody's 
 
 "She ate three plants," Genta said. "I counted too."
 
-Okabe's brush paused. "I note both counts."
+Okabe's brush paused. "Both, then."
 
-Kenzō stood where the heir stood, just off the end of the table, spear grounded. His ears felt hot. A month ago he would have spoken first. Today he waited. Mori's silence meant Mori was still listening, and interrupting Mori was how you lost a sitting before it started.
+Kenzō stood where the heir stood, just off the end of the table, spear grounded. He knew how to stand beside a table and keep his mouth shut. Iron had taught him that much. Mori's silence meant Mori was still listening, and interrupting Mori was how you lost a sitting before it started.
 
 "The nanny belongs to the common store," Mori said at last. "Genta keeps her. The beans are yours." He tipped his head at the woman. "Damage paid in seed from the store, same measure she ate. Genta digs the new row. Today."
 
@@ -118,7 +118,11 @@ Hot. Quiet. The kind of quiet that made a man check the ditch twice for no reaso
 
 At the second check he found nothing but frogs and a lost sandal. He hung the sandal on the stone's stick beside Akane's old rag and went back to sitting.
 
-A hawk turned once high over the Rain line and drifted on. Kenzō tracked it until it was a speck, then forced his eyes back to the road. Clause nine sat in his head. First of September. The keeper had to stand here by then, or Konoha could call the land vacant. Homura would like that. Homura had never liked the land.
+A hawk turned once high over the Rain line and drifted on.
+
+It bent its path wide around the falls, as every bird here did, and nobody on the land ever remarked on it. Kenzō tracked it until it was a speck, then forced his eyes back to the road.
+
+Clause nine sat in his head. First of September. The keeper had to stand here by then, or Konoha could call the land vacant. Homura would like that. Homura had never liked the land.
 
 He ate a cold rice ball from his pocket and drank from the ditch jug. Ants worked a line across the stone's base. He left them alone. Somewhere south, a hammer went on a fence rail, slow and even. The land kept making ordinary noise while he held the edge of it.
 
@@ -146,7 +150,7 @@ Kenzō's hand tightened on the spear until the grain bit his palm.
 
 Mori came to the door, took in the chalk, and did not change his face. Okabe appeared at his shoulder a breath later with a lamp, though the light was still good.
 
-"I note it," Okabe said.
+"It's down," Okabe said.
 
 "Who saw who put it there?" Kenzō kept the question short and hard.
 

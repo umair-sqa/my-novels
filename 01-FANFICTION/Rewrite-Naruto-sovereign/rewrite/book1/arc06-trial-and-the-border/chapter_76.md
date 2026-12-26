@@ -18,7 +18,7 @@ He left the road.
 
 The hills between were broken country, birch and scree and gullies full of old snow. He went straight across all of it, ignoring the paths. He jumped what he could and climbed what he had to, and twice he lit the Rinnegan to pull himself across a gap on nothing but will, and both times it bled, and he wiped it on his sleeve and kept going.
 
-Nine days on the road. Four before that. His clause had a season in it, and he had spent thirteen days of it, most of them running in the wrong direction.
+Nine days on the road. His clause had a season in it, and he had spent nine days of this one running in the wrong direction.
 
 The flare came again, closer, then went quiet. Naruto damping it down. Hunting.
 
@@ -140,11 +140,11 @@ On the lip of the hollow, one of the road men had broken away from the clones an
 
 Kenzō got there first.
 
-He came down the slope in great sliding strides with the practice spear held crossways, and he didn't try to fight the man at all. He simply put himself between the road man and the girl, and when the road man swung at him, Kenzō ducked aside, exactly as he'd been told, and tripped him with the spear shaft as he went by.
+He came down the slope in great sliding strides with the practice spear held crossways, and he didn't try to fight the man at all. He simply put himself between the road man and the girl, and when the road man swung at him, Kenzō ducked aside, exactly as Naruto had told him, and tripped him with the spear shaft as he went by.
 
 The road man went face first into the charcoal pit. Kenzō stood over him, white to the lips, the spear point an inch from the back of his neck.
 
-"Stay down," Kenzō said. His voice cracked in the middle. "Please."
+"Stay down," Kenzō said. He barely raised his voice. "Please. I'd rather not."
 
 The road man stayed down.
 

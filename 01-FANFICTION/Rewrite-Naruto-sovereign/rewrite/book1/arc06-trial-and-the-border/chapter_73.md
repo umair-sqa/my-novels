@@ -168,11 +168,11 @@ A long silence.
 
 "It's a door," the woman said at last. "Doors open both sides. When I stay in one place, the ring learns the place. The ground under me, the people near me, the chakra in the air. And whoever holds the other end feels what the ring has learned." She paused. "Some of it. Enough."
 
-Karin thought of Mori's book. Every soul who crossed the stone went into it by name and date. She thought of four hundred people who'd been sold by the lot and had come here because this was the first place nobody had bought them.
+Karin thought of Mori's book. Every soul who crossed the stone went into it by name and date. She thought of nine children who'd been bred to be sold, and who slept here because this was the first place nobody had tried to buy them.
 
 "That's why you won't cross."
 
-"I won't put your land in their hands. I won't make it easy for them." The woman's head came back against the stone with a small sound. "You've got four hundred of their stock sitting in rows of cabbages. What do you think they'd do if the ring told them where?"
+"I won't put your land in their hands. I won't make it easy for them." The woman's head came back against the stone with a small sound. "You've got nine of their stock running round a yard in the open. What do you think they'd do if the ring told them where?"
 
 Karin thought about it. She thought about Mina's red ribbon and Suzu's breath on the glass.
 

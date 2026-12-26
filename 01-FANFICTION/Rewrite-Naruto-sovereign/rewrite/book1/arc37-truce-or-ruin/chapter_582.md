@@ -6,7 +6,7 @@ Naruto had been a lot of things in his life. A prankster. A loser. A container. 
 
 He had never been a river.
 
-It came into him from everywhere at once. Down every thread. Seventy million of them, more, the summoned and the four thousand and the three hundred and five from Cedarfall, and all of it came in through his chest where the threads were tied and filled him and went on.
+It came into him from everywhere at once. Down every thread. A hundred million of them, the summoned and the four thousand and the two hundred and seventeen from Cedarfall, and all of it came in through his chest where the threads were tied and filled him and went on.
 
 Warm. Then hot. Then something past hot, something he had no word for, a roaring brightness like standing inside the sun.
 
@@ -20,9 +20,9 @@ He saw them, as it went through. That was the strange part. He had not expected 
 
 Iruka, in the Academy yard in Konoha, with forty children in a line behind him, hands on each other's backs, the smallest at the end on tiptoe. Teuchi in the doorway of the ramen stand with Ayame.
 
-Old Hōjō of the Leaf's First with his scarred eyebrow. A Sand girl on a dune. A Mist fisherman. A Grass woman on the cold floor at Kōgetsu with a copper ring on her finger and her son against her side.
+Old Hōjō of the Leaf's First with his scarred eyebrow. A Sand girl on a dune. A Mist fisherman. An old Grass woman on the cold floor at Kōgetsu with a copper ring on her finger, and a boy with a comb in his shirt pocket.
 
-Kakashi. Gai. Sakura, her sleeves rolled up, her jaw set.
+Kakashi. Lee. Sakura, her sleeves rolled up, her jaw set.
 
 Hinata.
 
@@ -34,7 +34,7 @@ And the old man drank.
 
 ---
 
-He had felt it drink in April, down in the bowl, on the bark. A flood out of him through his wrist, his own chakra and the fox's and seventy million threads behind it, pulled out by that dry warm hand faster than he could think. It had been the worst thing he had ever felt.
+He had felt it drink in April, down in the bowl, on the bark. A flood out of him through his wrist, his own chakra and the fox's and a hundred million threads behind it, pulled out by that dry warm hand faster than he could think. It had been the worst thing he had ever felt.
 
 This was not like that.
 
@@ -54,7 +54,7 @@ He was looking straight into it. Close enough to touch, in the center of the whi
 
 The eyes widened.
 
-Just slightly. A man's eyes widen so at a mouthful of soup much hotter than he thought.
+Just slightly, as a man's eyes do at a mouthful of soup much hotter than he thought.
 
 It swallowed anyway. It always swallowed. That was what it was.
 

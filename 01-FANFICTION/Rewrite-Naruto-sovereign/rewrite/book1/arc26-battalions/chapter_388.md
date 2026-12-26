@@ -14,7 +14,9 @@ Forty. Then the medics, four of them, with lamps and water skins and the folded 
 
 "Seventh. Past the bull's clearing. Stay off the barley."
 
-The boy went off with his forty behind him into the dusk. The grass of the plain was dry and pale this late in summer, and it whispered round their shins, and the old bull was a dark shape on the rise to the north, chewing, watching them go.
+The boy went off with his forty behind him into the dusk. The grass of the plain was dry and pale this late in summer, and it whispered round their shins. On the rise to the north a great dark shape stood chewing, and watched them go.
+
+The old bull had come up out of his own grave two autumns before. He rooted like a tree, and he had died like one, down to the ground and no further. Kenzō had set the stone on that mound with his elbows. The first evening he saw those horns against the sky, he had sat down in the road.
 
 Eight rings a night. Three hundred and twenty people, sitting in circles on the root ground from dusk to dawn with their palms flat on the earth, while the Kindlers walked among them and the medics watched their faces and the stars turned overhead.
 
@@ -58,7 +60,7 @@ Kenzō picked up one of the plants and turned it in his left hand. The roots wer
 
 "The goats won't graze near the rings," said a woman at Gonpei's shoulder. Kumi, she was called; she kept the goats. "They walk round the edge. They won't put a foot inside. My best nanny went in once after a lamb, and came out, and she's been dry since."
 
-"The bull doesn't come down to the river now," somebody else said from the back. "Six years he's drunk at the bend every evening. He hasn't been down since June."
+"The bull doesn't come down to the river now," somebody else said from the back. "Every evening since he came back, he's drunk at the bend. He hasn't been down since June."
 
 Kenzō set the bean plant back in the basket.
 
@@ -96,7 +98,7 @@ Gonpei turned his hat round once in his hands.
 
 "We can't," said Kenzō.
 
-He said it before he had decided to, and the headman lifted his head and held his gaze. Kenzō made himself meet them.
+He said it before he had decided to, and the headman lifted his head and looked at him. Kenzō made himself look back.
 
 "Shikamaru has the figures," he said. "Every month it takes twice the people. By winter we'll need four times the ground we're sitting on tonight. By next summer, sixteen. The land's white roots can take maybe three rings a night before the trees start dropping their leaves. That's already happening. This plain is the biggest sage ground we've got."
 
@@ -193,5 +195,3 @@ Shikamaru turned the bid round and slid it over with the brush laid on top.
 The land's heir signed bids and treaties and grain rolls. He had learned to write left-handed the year his right hand closed, and for three years he had signed that way, with the right shut under the table where no envoy could see the mark on the palm, and his name in a careful square hand that his old teacher would have called good enough.
 
 Kenzō picked up the brush.
-
-Kenzō signed the Stillwater bid with his left hand.

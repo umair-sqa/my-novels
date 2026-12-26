@@ -1,6 +1,6 @@
 # Chapter 223: Root's Paper
 
-*22 June, year twelve. A hot white afternoon and a short night, the column gone north since morning; the bench-house in Kōgetsu.*
+*22 June, year twelve. A hot white afternoon and a short night, the column a day gone up the north road; the bench-house in Kōgetsu.*
 
 ---
 
@@ -78,7 +78,7 @@ He read it that night by lamp.
 
 The bench-house had a back room with a cot in it for whoever kept the night watch on the register, and Kakashi took the night watch, because Kaito slept two doors down in the long-house with Masu across his threshold, and from the bench-house window Kakashi could see both doors.
 
-Outside, the land was very quiet. The column's lamps were half a day north by now, deep under road nine in the dark, and the moon over the cold store was thin and late, four nights short of its turn. He had stopped looking at it much since June. So had everyone on the land.
+Outside, the land was very quiet. The column would be at the shaft by now, asleep in the pines, a day and a half up the north road, and the moon over the cold store was thin and late, four nights short of its turn. He had stopped looking at it much since June. So had everyone on the land.
 
 He sat on the cot with the lamp on the floor and the book on his knee, and read every line.
 
@@ -126,7 +126,7 @@ He thought about Sasuke's eye.
 
 He thought about Karin, yesterday morning in Sasuke's kitchen, with her fingers on his temple. Sakura had told him at the gate what Karin said. *Barely open. There's water in it.* He had heard it and put it aside, because he had been watching Kaito.
 
-He thought about Hotaru, on her stool, with her ruined eyes, seeing a thread nobody else could see.
+He thought about Hotaru, on her stool, with her new red eyes, seeing a thread nobody else could see.
 
 He thought about the second hand. Whoever it was. Someone who had stood in that room with the children and the jars and the crosses, and seen what was wrong, and written it in the margin, and been removed.
 
@@ -146,9 +146,9 @@ Kakashi opened the door. Daichi stood on the step in his work clothes with both 
 
 "I want to go north," Daichi said.
 
-"The column went yesterday."
+"The column left two days ago."
 
-"I know. I can catch them. I'm fast. I can run road nine in two days if I don't sleep." He swallowed. "Haruka taught me the count too. I was in the first drill line. I can do the four hundred and twelve blind."
+"I know. I can catch them. I'm fast. I can be at the shaft in a day and a night, without sleeping." He swallowed. "Haruka taught me the count too. I was in the first drill line. I can do the four hundred and twelve blind."
 
 "Akane has eleven who can do it blind."
 
@@ -170,6 +170,10 @@ Daichi's lips parted on an answer that did not come. His right hand moved toward
 
 "Somebody else can."
 
+"There are two of you," said Kakashi. "You and Kaito. You know that. Akane said it at the gate."
+
+"I know it." Daichi's voice had dropped. "I sleep one wall away from Yuzu. If it comes up out of the floor for me, it comes up beside her."
+
 Kakashi let the silence sit for a while. Down the lane, a shutter creaked in the small wind. The long-house doors were dark and shut.
 
 "No," he said.
@@ -178,11 +182,11 @@ Daichi's face did not change, which was how Kakashi knew how much the word had c
 
 "Sasuke said nobody leaves the land who isn't on the list," Kakashi went on, more gently. "You're not on the list. Go home, Daichi. Sleep. Stand your watch tomorrow. When they come back up, you can hear all about it from Akane, and she'll tell it badly, and you can correct her."
 
-Daichi stood a moment longer on the step. Then he nodded, once, as the drill line nodded to an order, and turned, and went down the step and away up the north lane toward his family's house with his pack still on his back.
+Daichi stood a moment longer on the step. Then he nodded, once, as the drill line nodded to an order, and turned, and went down the step.
 
-Kakashi stood on the step until the lane was empty and the last sound of his feet had gone.
+Kakashi walked him home. He saw the door shut and the lamp go out, and he woke two of Masu's forge boys and put them on the front step with cuffs on both wrists. It was what he had. Every good hand he could have asked for was at Kōzan.
 
-Then he closed the door, and sat down by the window again, and watched the long-house.
+Then he went back and sat down by the window again, and watched the long-house.
 
 ---
 
@@ -190,4 +194,4 @@ In the morning, a little after first light, Yuzu, Daichi's sister, came running 
 
 Kakashi was at the door before she reached it. Behind him, down the lane, the long-house doors opened and Masu came out with her hammer in her hand, and Kaito behind her, half dressed, his guards already on.
 
-"His bed," she said. "He didn't sleep in it. His spear's still by the door. His bed's cold."
+"The back window," she said. "He went out the back window. His spear's still by the door. His bed's cold."

@@ -8,7 +8,7 @@ Night pressed cold against the cedar shutters of the medical hall, and the lamps
 
 Two stretchers scraped across the mats.
 
-"North wall," said Shizune, sleeves rolled to the shoulder, a bolt of clean cotton over one arm. "That's nine alive off Four. Two under canvas in the back washroom."
+"North wall," said Shizune, sleeves rolled to the shoulder, a bolt of clean cotton over one arm. "That's nine alive off Four. Two under canvas in the back washroom. The Fourth went back into the rubble for them."
 
 Sakura knelt by the nearest cot and cut a scorched leather guard off a shaking Enjin man. The lane between the beds smelled of pine sap and burned hair and cold stone dust. She ran green chakra down a clean split in his shin, and he hissed between his teeth.
 

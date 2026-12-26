@@ -30,7 +30,7 @@ He stayed.
 
 There had been a meeting about it the night before, in the Gate Hall, with half the Council still bandaged.
 
-Tane had gone because Sakura asked her to. She had sat at the back by the wall with the green book on her knees and listened to the Tsuchikage say *kill it* in four different ways. Kurotsuchi had a good voice for it. She said it plainly, her hands flat on the table, as a fact about weather. Thirty-eight dead on the plain. Sixty-one at Saltglass.
+Tane had gone because Sakura asked her to. She had sat at the back by the wall with the green book on her knees and listened to the Tsuchikage say *kill it* in four different ways. Kurotsuchi had a good voice for it. She said it plainly, her hands flat on the table, as a fact about weather. Thirty-eight dead in the meadow. Sixty-one at Saltglass.
 
 The thing in the cellar had killed every one of them, and if it got its hands free for one minute it would open the sky and go home and come back with more.
 

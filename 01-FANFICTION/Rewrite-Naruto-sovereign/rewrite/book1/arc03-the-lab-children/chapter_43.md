@@ -6,9 +6,9 @@ The arrows came out of a clear April sky in the middle of the Founding Day after
 
 Akane let go of Natsu and ran. Hotaru was still curled beneath Jūgo's plank table with her bowl, and Akane hit the grass beside her and dragged her deeper under the boards. The bowl tipped and broke. Hotaru opened her mouth, but Akane put a hand over it and pressed her flat against the table leg.
 
-Kenzō stood at the south end of the meadow, by the ford path. Hayato, Kenzō's first Yellow, rose from a fire on the east side. Asa came up out of the soup steam in the middle with her ladle still in her fist. And at the north edge, by the Grass tents, Kurogane came up off a bench so fast he kicked it over.
+Kenzō stood at the south end of the meadow, by the ford path. Hayato, Kenzō's first Yellow, rose from a fire on the east side. Namie came up out of the soup steam in the middle with her ladle still in her fist. And at the north edge, by the Grass tents, Kurogane came up off a bench so fast he kicked it over.
 
-Four points. Nobody gave a signal. They had drilled it every dawn since the first snow, and none of them had ever done it for real.
+Four points. Nobody gave a signal. Three of them had learned it as Yellows, every dawn since the first snow, and none of the four had ever done it for real.
 
 Light ran out of each of them along the ground, pale and quick. This time north came in on the same breath. The four lines met, and climbed.
 
@@ -112,7 +112,7 @@ The clone gave him a quick salute and turned away.
 
 The dome came down all at once over the trampled meadow, like a breath let out, and the late sun came back in.
 
-Kenzō sat on the grass where he stood and put both hands on his knees. Hayato went down onto all fours. Asa's ladle fell first. Then she slumped against the neighbor who'd been laughing with her a minute before.
+Kenzō sat on the grass where he stood and put both hands on his knees. Hayato went down onto all fours. Namie's ladle fell first. Then she slumped against the neighbor who'd been laughing with her a minute before.
 
 Kurogane stayed up longest. His men had gathered round him, close enough to catch him, and he stood there swaying with his teeth bared and his face the color of whey, refusing. Three breaths. Four. Then his knees gave, and Sagi got under his arm before he hit the dirt.
 
@@ -148,7 +148,7 @@ An hour later all four lay on cots in the clinic with the flaps tied back and ha
 
 "A week," Karin told Sasuke. "At the least. Their reserves are scraped to the floor. I want nobody lighting so much as a fingertip till I say." She shoved her glasses back into place, and her hand shook doing it. "Do you know how long they held that? About as long as it takes to say the oath twice."
 
-Sasuke stood at the foot of Asa's cot. Her eyes were shut. Her cheek still had a smear of soup on it.
+Sasuke stood at the foot of Namie's cot. Her eyes were shut. Her cheek still had a smear of soup on it.
 
 His gaze went from her to Kenzō, then to Hayato and Kurogane. Their hands lay open on the blankets. Kenzō's fingers twitched once, then went still.
 
@@ -158,7 +158,7 @@ His gaze went from her to Kenzō, then to Hayato and Kurogane. Their hands lay o
 
 "I don't know. Stop asking me questions I can't answer."
 
-Sasuke's jaw jumped. He stared down at Asa's hand, at the ladle-shaped mark pressed into her palm.
+Sasuke's jaw jumped. He stared down at Namie's hand, at the ladle-shaped mark pressed into her palm.
 
 "Tell them when they wake," he said.
 

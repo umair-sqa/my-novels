@@ -54,7 +54,7 @@ At the fourth hour, Daiki had asked whether they should run.
 
 "Back. Behind the ridge. Into the rocks. They might not look."
 
-Masaru had spoken then, for the first time that day. He was sitting by the stove mending a glove, and he did not look up from it.
+Masaru had spoken then, for the first time that day. He was an old Konoha sensor, and he almost never did. He was sitting by the stove mending a glove, and he did not look up from it.
 
 "They're not here for the rocks," he said. "Or for us. Four sensors in a hut. A battalion doesn't fall on a world for four sensors in a hut." He pulled the thread tight with his teeth.
 
@@ -80,7 +80,7 @@ Tobio put his palm on the sensor's stone in the floor.
 
 He had done it every morning for two years. He knew the feel of it. The thing under the ice was vast, vaster than he could hold in his head, a slow deep warmth spread out under the whole black plain from horizon to horizon, and it pulsed very slowly, once a minute, once every two.
 
-It was asleep. It had been asleep for two years, since the day it had nearly killed Naruto and Sasuke together, and gone back down under the ice, and the gates had been made for this world so that the land could watch it.
+It was asleep. It had been asleep for four years, since the day it had nearly killed Naruto and Sasuke together, and gone back down under the ice, and the gates had been made for this world so that the land could watch it.
 
 It woke when gates opened. That was what Shikamaru had said. That was why the land had built only one, and closed it most of the time.
 
@@ -136,7 +136,7 @@ Under Tobio's palm, the pulse slowed. Slowed. Came once a minute. Once every two
 
 It was going back to sleep.
 
-Chiyo folded down onto the cold floor and covered her white eyes with her hands. Daiki was crying, quietly, with his face in his sleeve. The fourth of them, an old Konoha sensor named Masaru who almost never spoke, got up and set the kettle on the stove again.
+Chiyo folded down onto the cold floor and covered her white eyes with her hands. Daiki was crying, quietly, with his face in his sleeve. Masaru put his glove down and got up and set the kettle on the stove again.
 
 Tobio sat with his hand on the stone and his forehead against the glass.
 
@@ -144,7 +144,7 @@ Tobio sat with his hand on the stone and his forehead against the glass.
 
 "For drinking from it," said Chiyo, behind her hands.
 
-He thought of the morning, two years ago, when Naruto and Sasuke had come back through the ring from this world, burned and bleeding, and Naruto had sat on the Gate Hall floor and laughed until he coughed, and said *we woke it up and it didn't like it.*
+He thought of the morning, four years ago, when Naruto and Sasuke had come back through the ring from this world, burned and bleeding, and Naruto had sat on the Gate Hall floor and laughed until he coughed, and said *we woke it up and it didn't like it.*
 
 He lifted his palm from the sensor's stone. It was warm.
 
@@ -158,7 +158,7 @@ Darui himself was asleep in a sleeping bag strapped to the wall behind the map t
 
 Toki was on the watch by the hatch.
 
-He had come up the day before, on Minato's back, with his left arm gray and strapped across his chest and his marked hand hidden inside his coat. Darui had grinned at him and slapped his good shoulder and told him to stand by the hatch and look useful.
+He had come up the day before, on Minato's back, with his left arm gray and strapped across his chest and his marked hand hidden inside his coat. Darui had checked the palm first, both mornings, because the board said so. It had been gray both times. Then he had grinned and slapped Toki's good shoulder and told him to stand by the hatch and look useful.
 
 Then he had shown him the plates on the wall, one for each station, and the long slate where the night watch chalked every pulse from Nine, and the bunk where Toki could sleep when he was off. Darui had a slow, scratchy way of explaining things that made them sound simple. He had stood by the hatch for two shifts.
 

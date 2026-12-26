@@ -12,7 +12,9 @@ Nanami stood on the step a moment longer. Then she went to find the others.
 
 ---
 
-There were ten Reds left on their feet. Goro had a cracked rib from the well and was strapped so tight he breathed in little sips, but he came. Daisuke came with his spear and his face still scraped from the rungs. They met at the bench-house, and Nanami walked them down the south road at a jog, out beyond the farthest strips to the ditch.
+There were ten Reds left on their feet. Shun had been asleep in the clinic since the litter came home, and Sakura would not have him woken.
+
+Goro had a cracked rib from the well and was strapped so tight he breathed in little sips, but he came. Daisuke came with his spear and his face still scraped from the rungs. They met at the bench-house, and Nanami walked them down the south road at a jog, out beyond the farthest strips to the ditch.
 
 The road on the far side of it was full.
 

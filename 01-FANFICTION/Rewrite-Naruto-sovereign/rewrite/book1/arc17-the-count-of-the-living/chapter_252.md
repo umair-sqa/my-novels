@@ -6,7 +6,7 @@ Naruto did not sleep.
 
 He sat on the broken root all night with Kurama awake in his chest, the two of them saying nothing, watching the seam.
 
-Around three the moon came up properly over the east lane, thin and pale, and he found he could see the thread. He had never been able to see it before. Now there it was, a line finer than a hair, running from the top of the trunk straight up into the dark toward that pale curve of moon.
+Around three the moon came down toward the west fields, big and pale, and he found he could see the thread. He had never been able to see it before. Now there it was, a line finer than a hair, running from the top of the trunk up into the dark toward that pale face.
 
 *That's her road home,* said Kurama.
 
@@ -234,7 +234,7 @@ Akane sat down in the grass and put her face against her second's shoulder and s
 
 Naruto looked up.
 
-The sky was clear and pale. The moon was still there, low in the west, a thin white curve going faint in the morning light. He reached for the thread with the last of the light still prickling in his palm.
+The sky was clear and pale. The moon was still there, very low in the west, going faint in the morning light. He reached for the thread with the last of the light still prickling in his palm.
 
 He found it. It ran from the white dead tree to the moon, a line finer than a hair.
 

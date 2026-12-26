@@ -8,7 +8,7 @@ Naruto woke up and couldn't find his left arm.
 
 He lay in the dark under the quilts and felt for it. The right one was there, warm, under his cheek. The left was somewhere off to the side, a weight on the mattress, and when he told it to move it moved, slowly, a beat late, a cart trailing its horse.
 
-He sat up. The room was cold. Frost on the inside of the window, gray light behind it. Hinata was asleep on her side with her hair over her face and one bare foot out of the covers.
+He sat up. The room was cold. Frost on the inside of the window, gray light behind it. Hinata was asleep on her side with her hair over her face and one bare foot out of the covers. At some point in the night their son had come in and gone to sleep across the end of the bed, where he was not allowed.
 
 He pulled his sleep shirt off over his head with the good hand and went to the little mirror by the door.
 
@@ -108,7 +108,7 @@ Naruto turned his head toward Hinata, by the door. She held his eyes and gave th
 
 They did it at midnight, in the yard, with the ring empty and swept and the frost white on the stones.
 
-Twelve Kindlers stood round the edge in their gray shifts with sandals held in one hand and their feet bare on the ground, as every ring did. Sakura and two medics stood behind them with lamps. Kushina sat on the fence with her arms wrapped round her knees and a shawl over her red hair, watching.
+Twelve Kindlers stood round the edge in their gray shifts with sandals held in one hand and their feet bare on the ground, as every ring did. Sakura and two medics stood behind them with lamps. Kushina sat on the fence with her arms wrapped round her knees and a shawl over her white hair, watching.
 
 Naruto sat in the middle. Karin knelt facing him.
 

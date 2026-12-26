@@ -4,218 +4,164 @@
 
 ---
 
-Hinata came in with two Hyūga healers and a crate of clean bandages, and the first thing she noticed was the mud.
+Someone had cut four marks into Kakashi's door, and he had hung his vest over them.
 
-It clung to the ferry boards. It darkened the old road. It rose in soft cakes around the clinic steps where too many sandals had turned in the same place. July heat sat on it and made it smell of river and goats.
+"It lets the wind in otherwise," he told Hinata.
 
-She held her hands quiet in her sleeves until Karin came out wiping her fingers on an apron.
+She hadn't asked. She had come up from the ferry in the full heat of the morning, with two healers and a crate of bandages and mud to the shins. The clinic was busy, so somebody had sent her to the long house with her bag.
 
-"You're the exchange," Karin said. "Clinic only. You don't spar, and you don't show the children the Gentle Fist, however politely they ask."
+He was sitting on the step of the last room with a book open on his knee. He moved the vest an inch to one side with his finger so that she could see.
 
-"Yes," Hinata said. Her voice came out small and she made it larger. "We're here for the sick."
+There were four strokes, neat as a tally on a flour sack. Three had been crossed through.
 
-Karin's gaze flicked over the two healers behind her, then to the crate, then to Hinata's pale eyes. She gave a short nod that meant the door was open and the welcome would arrive later, if at all.
+"What does it mean?" she said.
 
-"Put your bags in the side room. Wash. Then I show you the marked."
+"I've asked. Nobody likes to tell me." He turned a page.
 
----
+"There were three when I woke up here, on the thirteenth. One was crossed. Next morning it was four and two. I've slept against the door, I've slept on the roof, and last night I didn't sleep. I heard an owl." He sounded mildly interested. "This morning it was three. So I'd say tomorrow is when they finish the sum."
 
-The nine found her before the marked did.
+Hinata's hands had gone cold inside her sleeves.
 
-They arrived in a knot at the clinic porch while she was still rolling her sleeves. Akane stood at their back with her arms folded.
+"Shouldn't you move?" she said.
 
-Suzu stood near the front. Frost whitened the rail under her palms.
-
-Shun watched Hinata's face without blinking. Natsu held a bottle cap. Kaito kept his hands in his pockets. Hotaru's lids stayed shut.
-
-Ren, Daichi, and Yuzu filled the rest of the step, curious and quiet in different keys.
-
-"She's Leaf," Akane said. "Hyūga. Clinic exchange."
-
-"You ask her medical questions. You don't ask her to fight you."
-
-Suzu's chin came up. "Can she see through walls?"
-
-Hinata's fingers tightened on her cuff. Heat climbed her neck. She bowed, a fraction deeper than the porch required.
-
-"I can, when I open my eyes that way," she said. "I use it for patients. For finding where something is broken."
-
-"Broken how?" Shun asked.
-
-"Bones. Pathways. Things that shouldn't be tied to other things."
-
-Akane's mouth thinned. "Inside. All of you."
-
-"The porch is for waiting. Save the audience for festival day."
-
-They went, mostly. Suzu lingered until Mina tugged her sleeve and whispered something that made Suzu's frost fade. Hinata let her breath out only when the rail was empty.
-
-Karin stood in the doorway with one eyebrow up. "They're louder than Leaf academy brats. The staring fades."
-
-"With patients I don't mind eyes on me," Hinata said. She discovered that with the nine she did, a little.
+"I did. That's my third door."
 
 ---
 
-The Rain fisherman sat on the end cot with his palm open on a clean cloth. The ring in the skin was shallow and pale, a burn that had already stopped arguing with the air. Beside him, on a stool, a woman held a girl of about seven whose fist stayed closed until Karin tapped it once.
+He walked her over to the clinic himself, slowly, by way of everything. He seemed to stroll. They had crossed the whole yard before she saw that he never let a wall get behind him until he had already been round it.
 
-"Asa," Karin said. "Show her."
+"I'm the Hokage's eyes," he said. "Homura's been let out. He stood up in June and read the council what he'd signed, all of it, with his glasses on. It cost him his key to the archive. They let him keep his vote, and he's been using it."
 
-The girl opened her hand. The same ring. Smaller. The mother's shoulders locked hard over the child.
+"Using it for what?"
 
-Hinata knelt. She did not reach until the mother nodded. Then she set two fingers lightly beside the mark, never on it, and felt for heat, swelling, the ordinary story of damaged skin.
+"He wants a date put on clause nine." He tipped his head at the border stone, and the big man standing beside it with a spear. "So I'm to go home and tell them whether anybody lives here."
 
-Cool. Quiet. Finished, in the body's terms.
+A goat went by with somebody's washing. Two boys went by after the goat.
 
-"May I look deeper?" she asked. "With my clan's eyes. It won't hurt."
+"I think they do," said Hinata.
 
-Asa's mother hesitated. Karin cut in. "She's Leaf medical. I've read her papers. Let her."
+"I'll put that in. It's better than what I had."
 
-The mother nodded once, sharp.
+The nine were sitting along the clinic rail in a row, like swallows. She had meant to say something kind. They all looked at her at once, and it went out of her head.
 
-Hinata sat back on her heels and opened the Byakugan.
+"She's Hyūga," said the tall girl at the end. She had a fork through her belt. "She sees through things. Don't ask her to do it for fun."
 
-The clinic leapt into clarity. Walls thinned. Cots became outlines of breath and pulse.
+"Can she see through *you?*" asked a boy with a bottle cap.
 
-Karin's chakra sat tight and bright behind her glasses. The fisherman's pathways ran clean except at the palm, where a thin thread of foreign chakra left the brand and ran out through the north wall. The building might as well have been painted air.
+"Can you see my bones?" said another.
 
-Asa's thread did the same. Same color. Same pull. North.
+"Yes," said Hinata, and then, because that sounded dreadful, "They're very nice."
 
-Hinata turned her head slowly. Two more marked lay on the far cots.
+There was a silence. A pale girl with frost on her knuckles went off into a sudden snort, and clapped her hand over it.
 
-An older woman with a cooking burn treated beside that mark. A boy from the ferry crew who had woken with his brand three nights ago.
-
-Four threads. All north. All thin. All singing the same quiet wrong note.
-
-She closed the Byakugan. The ordinary room returned, softer on her skull.
-
-"Well?" Karin said.
-
-"Four threads," Hinata said. "All pulling north. I can't cut them. I can see where they leave the palm."
-
-Karin's knuckle found her glasses. "Same as my sensing. Good."
-
-"Write it in the book. Okabe wants leaf names on leaf findings."
-
-Hinata wrote. Her hand was steadier than her breath.
+"All right," said the one with the fork. "You can come in."
 
 ---
 
-By afternoon she had set a splint, cleaned a goat bite, and coaxed millet broth into a feverish uncle who swore he was fine until he tried to sit up. The shy part of her stayed on the porch with the nine. Inside the clinic it went quiet and useful.
+Karin had four people with a burn in the palm, and nothing left on the shelf to try.
 
-One of the Hyūga healers took the outer room. The other boiled cloth. Karin barked orders without looking up from a pulse. Hinata found she could answer without shrinking.
+She said so before the door was shut. She said it fast, with her glasses in her hand, rubbing the bridge of her nose. The ring came in the night. It didn't fester and it didn't fade. Each had a thread on it that ran away north. She could feel them, and she couldn't cut them, and at night they pulled.
 
-A woman from the east row came in with a cut palm from a sickle. Hinata washed it, packed it, and wrapped it while the woman talked about millet prices and a neighbor's goat. When the bandage was tied, the woman peered at Hinata's eyes and then away, polite.
+"I've tied the fisherman's wrist to a nail," she said. "There's slack in the string when he lies down. There's none by morning. I'd like to know what I'm tying him *against.*"
 
-"Thank you, miss."
+"May I?" Hinata asked.
 
-"Please rest it for three days," Hinata said. "Come back if the red climbs past the wrist."
+She asked the patients as well, one by one. The fisherman grunted. An old wool-carder from the east row wanted to know if it would tickle. The ferry boy went red. The last was a little girl called Asa, who sat on her mother's knee with her fist shut and wouldn't open it for anybody.
 
-The woman nodded and left a small packet of pickled plum on the stool. Karin snorted and put it in the common jar.
+Hinata knelt down on the boards.
 
-Kenzō came once, spear on his shoulder, and stopped in the doorway. The ASK FIRST sign seemed to apply to heirs too.
+"I used to do that," she said. "I had a cut, and I thought that if I didn't show it, it wouldn't be there."
 
-"Kakashi said you'd come," he said. "He also said not to crowd you."
+"Was it there?"
 
-"I'm all right," Hinata said. She kept her eyes on the bandage she was tying. "Please tell him the threads are real. And that they still run north."
+"Yes. It was still there. But my cousin blew on it, and it got smaller."
 
-Kenzō's jaw set. "I'll tell him."
+Asa thought about this for some time. She opened her hand by one finger, then two. The ring lay in the middle of her palm, pale as a thumbprint in flour.
 
-He left. The spear butt tapped the step once, a small sound that meant he had heard.
+Hinata blew on it. Then she opened her eyes.
 
-Jūgo brought a basket of clean towels and set them down without a speech. His hands were gentle. Hinata thanked him and he smiled with his eyes and went back out into the heat.
+The walls went to smoke. The people in the room became rivers, bright and branching, each with its own quick beat. And from each hurt palm came one thing that wasn't theirs at all.
 
-Okabe sent a clerk for a copy of her note. The clerk waited with a brush behind his ear and copied every line twice. "I note it," he said, practicing Okabe's flat tone, and fled when Karin glared.
+It was as thin as a hair. It went out through the north wall as though nobody had ever built one there. A bluebottle was walking along the plaster just beside the place, quite at its ease, and it knew nothing about it.
 
-Hisame came near midafternoon with a covered pail of ice for the fever shelves. Her scarred hands set the pail down without a word. Frost smoked off the lid. Suzu trailed her with a second, smaller block wrapped in cloth, chin stubborn, eyes on Hinata and then away.
+Four of them. They lay side by side in the air, perfectly straight, and every one was humming.
 
-"For the milk too," Hisame said at last. "Clinic takes what it needs first."
+"They're all tied to the same place," she said. "I can follow them past the hills. After that it's only..." She stopped. "It's like looking down a well."
 
-"Thank you," Hinata said.
-
-Suzu hovered. "Your eyes. When they're open. Do they hurt?"
-
-"Sometimes," Hinata said. "I rest them. The sight is worth the ache."
-
-Suzu nodded, filing that under work, and followed Hisame back toward the hill. Karin watched them go with her mouth flat.
-
-"Ice girl stays useful," Karin said. "You don't ask her about scars. She'll tell you when she tells you."
-
-"I wasn't going to," Hinata said.
-
-"Good. Leaf manners. Keep them."
-
-Later Mori sent a folded slip asking whether the Hyūga sight could name a direction beyond "north." Hinata wrote back in a careful hand: north and a little east, matching Karin's sensing, no village named, no face on the pull. The clerk who carried the slip away bowed too deeply and nearly spilled ink on the clinic step.
-
-Hinata cleaned the drop herself. Work stayed work.
+"Same as I get." Karin let her breath go. She wasn't a woman who showed she was relieved, but she sat down on the crate. "I thought I was going cracked. Write it in the book. Put your clan on it. They'll believe eyes."
 
 ---
 
-Near dusk Akane brought Shun back alone.
+It was a long day after that, and it was full of ordinary trouble.
 
-"He senses," Akane said. "He wants to know if your sight and his sensing match. One question. Then he goes."
+Karin showed her where the soap was, and the good scissors, and which floorboard not to step on. She showed her a shelf of jars with labels in five different hands. Leaf, Sand, Grass, Rain and one that was only a drawing of a stomach with an angry face.
 
-Shun stood very straight. "When you open them, do the threads have a sound?"
+"They all brought something," Karin said. "When they walked in. They'd nothing to eat, half of them, and they'd carried a jar." She moved the stomach a finger's width, so that it lined up with the rest.
 
-Hinata considered. "It isn't a sound I hear with ears. A pressure. A direction."
+She set a wrist. She lanced a boil. She held a basin for a man who had eaten something his wife had told him not to, while his wife stood by and told him so. Karin shouted for things without turning round, and Hinata found that if she simply put them into the hand that was sticking out, nothing more was needed. By noon they'd stopped using words.
 
-Shun nodded, satisfied in a small way. "North for me too. Since the first one."
+At one point she was handed a baby, and held it, and passed it on, and never did learn whose it was.
 
-"Thank you for telling me," Hinata said.
+A woman with scarred hands brought a pail of ice, and the pale girl came behind her with another, and stayed.
 
-He almost smiled. Then Akane steered him out by the shoulder, and the clinic's air loosened again.
+"Do they hurt?" she asked, meaning the eyes.
 
-Outside, Hayato crossed the mud court toward the practice yard with two wooden spears under his arm. Somewhere under the hill a door shut hard. The cold store, Hinata guessed, from Karin's muttered map of the strip.
+"If I leave them open too long. Then I get a headache, and I'm sick."
 
-A hawk cried once over the long house and went quiet. Kakashi's lodging shutter was already dark. Hinata did not go to find him. The threads were clinic work first.
+"Mine's my fingers," said Suzu. She held them up. They were blue to the first joint. "I go on too long, too."
 
-Karin locked the front shutters against the evening insects.
+"Does anybody tell you to stop?"
 
-"You'll sleep in the side room. Door's thin. If you hear humming in the lane that isn't a child, you wake me. Stay inside alone."
+"Everybody," said Suzu, with deep feeling, and Hinata laughed out loud, and was so surprised at the noise that she covered her mouth.
 
-"I will."
+Toward evening the heat broke. She washed her arms at the pump, and there was the vest again, further along the row, over a different door. He'd moved to his fourth. He had put a stool in front of it, and on the stool he had set a cup of tea and a plate with a rice cake.
 
-Karin's mouth twitched. "You'll want to go out. Everyone wants to help in the dark. Help in the morning instead."
+"In case they're hungry," he said, when he saw her looking. "It must be tiring work. I thought it might come up in conversation."
 
-Hinata bowed. Karin waved the bow off and shoved a bowl of rice into her hands.
+"Kakashi-sensei," said Hinata. She twisted the towel. She was thinking of a boy who would have hit the door with both fists by now, and shouted his name at the dark. "What will you do if it's four and four?"
 
-After rice she walked the cots once more with a lamp hooded low. The fisherman's ring looked the same. Asa's fist had closed again in sleep. Hinata smoothed the girl's blanket without waking the mother and felt, even without the Byakugan, that the north pull was still there, patient as weather.
+"Well," he said, "I expect I'll be very surprised." He had stopped smiling with his eyes. "There's a lad here who minds that stone. He's been on his feet since the keeper left. He thinks I haven't noticed he's counting the marks as well. If it does come out even, I'd be obliged if somebody looked at *him* first."
 
 ---
 
-Night made the clinic smaller.
+She couldn't sleep.
 
-Hinata lay on the side-room pallet and counted frog calls until her thoughts slowed.
+They had given her the side room, with a pallet and a thin door. The frogs were so loud that they seemed to be under the floor. She lay with her hands open on the blanket. Four strokes, three crossed.
 
-She did not sleep long. A patient coughed. Someone turned over on a cot. The long house bell marked a watch.
+She thought of the plate on the stool, and of somebody bending down in the dark to look at a rice cake, with a knife in his other hand. She got the giggles in the dark, and then she got gooseflesh.
 
-She rose once to check a fever and found the uncle asleep with his mouth open and his color better. She adjusted the cloth on his brow and went back to her pallet. Her hands smelled of soap and bitter clinic tea.
+Some time before dawn she got up and put her feet on the cool boards, and went in to look at the marked.
 
-In the dark she thought of Konoha's hospital corridors, of Neji's old warnings about opening the eyes too long, of Naruto's loud letters that somehow still made room for her name. She pushed those thoughts aside. The land had its own sick, and they were breathing ten paces away.
+She trod on the floorboard, and stood still until the creak had died.
 
-A moth bumped the shutter and fell quiet. Hinata turned on her side and listened to the strip settle: a cart wheel somewhere far, a dog, water poured at a trough. She kept her hands open on the blanket so she would not wake with fists.
+They were asleep. Asa had crept into her mother's bed, and somebody's grandson was snoring on the floor with his boots on, holding the old wool-carder's foot. The string from the nail to the fisherman's wrist was as tight as a bowstring. In the light from the shutter she could see it quiver.
 
-Before dawn she rose again, washed, and went into the main room on quiet feet. The marked slept. Asa's mother slept sitting up with her hand on the girl's wrist. The fisherman snored with his branded palm on his chest, pinning it there in a grip that would never hold a thread.
+She opened her eyes.
 
-Hinata took the clinic's open space and opened the Byakugan again.
+There were the four threads, just as before, going away north. She followed them until her head throbbed. She was about to stop. And something moved at the very top of what she could see, where nothing should have been, and she turned her face up.
 
-The threads woke into sight at once. Four pale lines leaving four palms, running through wall and hill and dark, all of them aiming north along the same invisible road.
+There was a fifth.
 
-She followed them with her eyes as far as the power would go.
+It was much finer. She'd have taken it for a scratch on her own sight, only it was humming a different note. It paid no heed to the north. It came in through the wall from the lane outside, about waist high. It crossed the room over the sleepers, and it climbed.
 
-North. Still north. Farther than the strip. Farther than the first hills.
+It went through the rafters, and the thatch, and on, straight up into the dark, as far as there was any up to go.
 
-Then she saw the fifth.
+Hinata didn't remember crossing the floor. She had the door open. The yard was gray and wet, and a mist lay along it as deep as her knees.
 
-It was fainter than the rest, so thin she nearly missed it against the grain of chakra in the sleeping bodies. It did not join the north road. It rose from somewhere in the room, or through the room, and climbed.
+Kakashi was standing in front of his own door in his socks. The tea had been drunk. The plate was empty, and somebody had wiped it. On the clean new wood there were four strokes, and all four had been crossed through.
 
-Up.
+He was unhurt. He was scratching his head.
 
-Through the roof beams. Through the night air. Into a height she had no name for.
+"It came out even," he said. "And here I am. So it can't have been *me* they were counting down to." His eye went to her face, and he stopped. "What is it?"
 
-Hinata's breath caught. She turned in a slow circle, tracing the faint line back down, hunting the palm or the chest or the throat it belonged to.
+She couldn't speak. She followed the thread back with her finger, down out of the sky, over the clinic roof and across the lane. She lost it in the mist. It was there, and it was humming, and it wouldn't hold still for her. Whoever it belonged to seemed to be standing half a step to one side of himself.
 
-The fisherman. Asa. The woman. The boy.
+"It isn't you," she said at last. She had searched him from his socks to his hair.
 
-The unmarked sleepers. Karin in the next room. Her own hands.
+"No?"
 
-The thread kept rising. Its root stayed blurred. Whoever carried it stood half a step out of true.
+"It's somebody here. It's somebody who hasn't been marked yet." She was shivering, and the morning was as warm as milk. "It goes *up*, Kakashi-sensei. There isn't anything up there."
+
+He put his head back. She did the same. There was a rag of cloud over the long house, going pink, and through the hole in the middle of it, small and white and very late to bed, was the moon.
+
+At the border stone the heir had turned round to see what they were staring at. He raised his hand to shade his eyes.

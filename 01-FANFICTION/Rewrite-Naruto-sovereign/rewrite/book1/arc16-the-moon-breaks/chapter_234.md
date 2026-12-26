@@ -36,7 +36,7 @@ He opened his eyes when Kakashi stopped in front of him. Both of them ringed, bo
 
 "I heard."
 
-Madara breathed out through his nose, slowly. Something under his ribs moved with it. Kakashi saw the cloth of his shirt shift over his stomach pushed outward from beneath his ribs.
+Madara breathed out through his nose, slowly. Something under his ribs moved with it. Kakashi saw the cloth of his shirt shift over his stomach, pushed outward from inside.
 
 "Clear the field," Madara said. "Two hundred paces from me, all round. Every rope, every fire. Everyone." He paused. "When it comes it will come fast, and it will come for them first."
 
@@ -136,7 +136,7 @@ And behind the blood, the rings came back.
 
 They came slowly. One, faint, pale purple through the red, and then the next, and then the tomoe, dark and sharp, turning.
 
-Sasuke straightened up. He was shoulders pumping, drawing air deep through his teeth. He lifted his head and looked out across the heaving field with both eyes open and blood running from both, and Kakashi saw his pupils move, fast, side to side, following things under the earth that nobody else could see.
+Sasuke straightened up, dragging air in through his teeth. He lifted his head and looked out across the heaving field with both eyes open and blood running from both, and Kakashi saw his pupils move, fast, side to side, following things under the earth that nobody else could see.
 
 He knew, then, what Sasuke saw. Every root. Every thread.
 

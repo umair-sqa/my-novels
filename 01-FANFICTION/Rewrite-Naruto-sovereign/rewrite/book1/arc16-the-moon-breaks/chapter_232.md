@@ -6,7 +6,7 @@ The thing in his belly had been turning over for three days.
 
 Madara stood at the edge of the birch wood with the mist round his ankles and let it turn. It was a slow, heavy movement, deep under his ribs, like a sleeper rolling onto its side in a bed too small for it. It had done that every night for twelve years, a little. Since the twenty-sixth it had not stopped.
 
-It wanted to go up. That was the first pull, the old one: up, toward the pale shape of the moon going down in the west. And under that, newer, it wanted to go out. Toward the field in front of him, and the long crescent of fires, and the people standing at them.
+It wanted to go up. That was the first pull, the old one: up, toward the moon, which was two days old and nowhere to be seen. And under that, newer, it wanted to go out. Toward the field in front of him, and the long crescent of fires, and the people standing at them.
 
 They had all turned to look at him.
 
@@ -16,7 +16,7 @@ Behind them, at the fires, the people holding them had stopped too. Farmers. A w
 
 And beside the stone, the clerk.
 
-He was a narrow man in a black coat with fogged spectacles and an open book under his arm, and he was holding Madara's own note in his fingers, and he had not run. Madara noted that. Most men ran.
+He was a square man in a black coat with fogged spectacles and an open book under his arm, and he was holding Madara's own note in his fingers, and he had not run. Madara noted that. Most men ran.
 
 "Clerk," he said.
 
@@ -114,7 +114,7 @@ Sasuke's face changed. Very slightly, around the mouth.
 
 He had sat up through a great many of those nights, on his mountain, with the turning in his belly and the counting coming up through it, small and steady. He had not expected it to matter to him. It had mattered.
 
-"On the twenty-sixth she said eighty," Madara went on, "and then the lock broke, and then I heard her counting rungs. Four hundred and some." He stopped. "Then nothing."
+"On the twenty-sixth she said eighty," Madara went on, "and the lock had seventy-seven left in it. I heard both. She had never been wrong before. Then the lock broke, and then I heard her counting rungs. Four hundred and some." He stopped. "Then nothing."
 
 Sasuke's hand had closed on the strap of his sword.
 

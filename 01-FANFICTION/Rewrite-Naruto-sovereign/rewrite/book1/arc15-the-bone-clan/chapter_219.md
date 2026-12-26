@@ -88,7 +88,7 @@ It was warm under his touch. It was faintly alive. And very far away at the end 
 
 He gathered his chakra.
 
-He didn't know how to do this. Nobody did. He had shaped chakra into fire and lightning and armor and gates between worlds, and none of it was any use here. What he needed was smaller. A knock. A cane brought down on packed earth.
+He didn't know how to do this. Nobody did. He had shaped chakra into fire and lightning and armor, and none of it was any use here. What he needed was smaller. A knock. A cane brought down on packed earth.
 
 He thought about Akane's hand on the cane.
 
@@ -230,7 +230,7 @@ Karin was beside him a moment later, kneeling in the mud, her glasses fogged fro
 
 "You said push gently," said Naruto.
 
-"He did push gently." Ishiki turned the beads once. "That was gently."
+"He did push gently." Ishiki shook his head. "That was gently."
 
 Sasuke didn't answer either of them. He kept his palm over the dark eye and listened to Hotaru on the porch, still saying *three* under her breath, over and over, as if she couldn't stop.
 

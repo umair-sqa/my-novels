@@ -82,6 +82,24 @@ A woman walked with her eyes open and a baby bound to her chest; the baby slept,
 
 They reached. A girl humming at a pier edge; Naruto turned her shoulders inland until Saeko took her hand. An old man walking toward a drop between piles; Sasuke hooked his belt and hauled him onto honest boards. Each time Sasuke's eye opened long enough to read the brand, and each time he said the same word under his breath: leash.
 
+At the last pile a boy of fourteen stepped off the edge before either of them could reach him.
+
+Sasuke's left eye flared. The air popped, and a coil of wet rope hit the water where the boy should have been. The boy stood on the planks in front of Sasuke with both feet dry.
+
+Then the whole line screamed.
+
+Every sleeper within twenty paces dropped to the boards at once, hands clawed shut, the hum gone high and ragged. An old woman's nose ran red. Across the boy's palm the ring had split open.
+
+"What did you do?" Naruto was already on his knees beside the old woman, holding her head off the wood.
+
+"Swapped him." Sasuke's face had gone gray. He held his own wrist to keep the hand still. "His thread came with him, all of it, all at once. It's knotted into theirs."
+
+It was a long time before the hum came down again. When it did, the sleepers got up, one after another, and went on walking. The old woman left red drops on the planks behind her.
+
+"Never again," Naruto said. His voice shook.
+
+"No." Sasuke turned away and wiped his cheek. "Steer them. Let them walk it on their own feet, slowly, so the knots can give. Anything faster tears the rest."
+
 Between rescues they caught breath in a doorway that smelled of smoked eel. Naruto wiped sweat and fog from his face. Sasuke pressed a cloth to his lid and glared at the Stair House hard enough to will the door open.
 
 "Kirie's still up there," Naruto said.

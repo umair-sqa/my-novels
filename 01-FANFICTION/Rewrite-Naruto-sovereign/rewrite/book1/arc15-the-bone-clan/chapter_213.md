@@ -114,7 +114,7 @@ He kept his voice level. He spoke as if he were reading out a list of supplies.
 
 Nobody answered.
 
-"After that he gave up the husk, and he walked away, and he went quiet. He's been quiet for twelve years. That's the first reason you've had peace." He held up one finger, then a second. "Here's the second. Naruto and I let you have it."
+"After that he carried what was left of it up a mountain, and sat down on it, and went quiet. He's been quiet for twelve years. That's the first reason you've had peace." He held up one finger, then a second. "Here's the second. Naruto and I let you have it."
 
 Along the wall Homura stiffened. Koharu's lips parted.
 
@@ -218,7 +218,7 @@ Homura leaned forward along the wall, ready to speak. Minato lifted one finger w
 
 Then something moved at the end of the table.
 
-The monk had sat through all of it without a sound. He sat in his chair by the door with his hands folded in his lap, the tall, thin body still in its patched gray robe, his head bowed so that his face was half in shadow. The two jōnin who had brought him in stood behind his chair with their hands near their pouches.
+The monk had sat through all of it without a sound. He sat in his chair by the door with his hands folded in his lap, the tall, thin body still in its one old robe, his head bowed so that his face was half in shadow. The two jōnin who had brought him in stood behind his chair with their hands near their pouches.
 
 Now he lifted his head.
 

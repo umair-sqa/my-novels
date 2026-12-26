@@ -44,7 +44,7 @@ He did not offer his palm for clinic light. A cut that healed with bone was a di
 
 Naruto crossed the lane with wet hair and a wrap that still smelled of north snow. He had come back the day before with a face that meant the chase had ended without a body. Sasuke walked beside him, pad in fist, eyes on faces. Neither stopped Kaito for talk. Loud people and quiet people shared a yard by leaving each other lanes.
 
-Kenzō held the rock, spear upright, right fist shut. Snow crusted the groove. The upward ring stayed a private weather under shut fingers. Kaito glanced once, filed that closed-fist shape, and carried water past without inventing a question about moons.
+Kenzō held the rock, spear upright, right fist shut. Snow crusted the groove. The upward ring stayed a private weather under shut fingers. Kaito glanced once at the closed fist, and carried water past without inventing a question about moons.
 
 On the porch Kirie's one-handed desk held the buyer tracing under a river stone. Three children still practiced empty circles on a slate gone gray with charcoal. Toma rewired a shutter cord with his boat-hook patience. Haruka sat with Hotaru and turned an empty cup. Ordinary strip engine under a pale sky.
 

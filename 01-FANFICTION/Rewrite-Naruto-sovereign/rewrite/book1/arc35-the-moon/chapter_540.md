@@ -76,9 +76,11 @@ He opened them one after another, as Gai had taught him. The Gate of Opening, an
 
 The air around him began to smoke and steam. The Gate of View, and the stone of the stair under his feet cracked in a ring around him, and the green sweat came off him in a haze.
 
-Seven gates. He had been opening seven since he was twenty.
+Six gates. He stopped there. He had promised, beside a stone on a hill, with the wind pulling at a folded green vest, and he had kept that promise every day since.
 
-He fought them with seven. He fought them up the stair and down it and across it, rail to rail, a blur of green and red on the pale steps, and every blow landed and every blow was his own body, and they could not drink a single one.
+In October he could hold the sixth for twelve breaths. He had worked on it all winter. Now he could hold it until it killed him, which would be about dusk.
+
+He fought them with six. He fought them up the stair and down it and across it, rail to rail, a blur of green and red on the pale steps, and every blow landed and every blow was his own body, and they could not drink a single one.
 
 He broke the first twin's horn off with an elbow. He put the second twin through the stair rail and halfway out over the long drop into the bowl.
 
@@ -88,13 +90,13 @@ And he did.
 
 He felt it in the sixth hour, as the light in the bowl below went toward evening. His legs began to shake. His heart was going like a drum gone mad.
 
-The seven gates were burning him from the inside, as they always did, and he had held them open longer than he had ever held them in his life, and he could feel the muscles in his back beginning to tear.
+The six gates were burning him from the inside, as they always did, and he had held them open longer than he had ever held them in his life, and he could feel the muscles in his back beginning to tear.
 
 The twins came at him together.
 
 Below him, on the steps, the Leaf was holding the Shells, but only just. He could hear Tenten's blades singing. He could hear people dying.
 
-He knew what was left.
+He knew what was left. Two more doors. He had promised not to touch them.
 
 ---
 
@@ -102,7 +104,9 @@ He had seen Gai do it once.
 
 On the night of the war, the night before the Tsukuyomi, on the field in front of Madara. Lee had been there, in the crowd, unable to move, watching. His teacher had opened the eighth gate, the Gate of Death, and had burned like a sun, and had broken Madara's body in half with his bare legs.
 
-And then he had fallen out of the sky, burning, already dead. Naruto had caught him. Naruto, with the old sage's gift in his hands, had held the burning man together long enough to stop the gate. Gai had lived. He had never walked again.
+And then he had fallen out of the sky, burning, already dead. Naruto had caught him. Naruto, with the old sage's gift in his hands, had held the burning man together long enough to stop the gate. Gai had lived. He had bragged about it for nineteen years.
+
+The second time was last October, high over the world, against the Judge. Lee had not been allowed up to see it. There had been nobody quick enough, and afterward there had been nothing to bury.
 
 The eighth gate killed whoever opened it. That was its name.
 
@@ -114,21 +118,21 @@ The voice came from below. From far below, at the bottom of the stair, where the
 
 Lee looked down.
 
-Gai was there.
-
 For one moment Lee was twelve again, flat on his back in the hospital in Konoha with his arm and leg crushed and the medics telling him he would never fight again, and Gai sitting in the chair beside the bed all night with his huge hands folded in his lap, saying nothing, simply refusing to leave.
 
 Lee had woken at dawn and found him still there, asleep sitting up, snoring.
 
-He was in his chair, the wheeled chair he had used for nineteen years, and he was coming up the stair. He had no business coming up the stair. Nobody could push a wheeled chair up two thousand steps.
+It was Kakashi.
 
-But two of the Leaf's genin had hold of the back of it and were heaving it up step by step, and Gai was pulling at the rails with his huge arms, and the chair was coming, bumping, jolting, a step at a time, and Gai's face was shining with sweat and he was shouting.
+He must have run from the war table without stopping. He was coming up the stair five steps at a stride, with purple lightning cracking at his knees and his vest hanging open, and Lee had known him for twenty-three years and had never once heard him shout.
 
-"*Lee! I see you! I see you! Open it!*"
+"*Lee! I've got your back! Open it!*"
 
 Lee stared down at him.
 
-"*Open it,*" Gai roared up the stair, "*and then come back to me! Do you hear? One breath, Lee! A breath, never a lifetime! I'll bring you back! I know the way back! Open it!*"
+"I promised!" he called. "I stop at the sixth!"
+
+"He left you four things!" Kakashi had reached the step below Tenten. His two gray eyes were very bright. "I only told you three. He said I'd know when you needed the last one. *One breath, Lee. A breath, never a lifetime.* He showed me the way back. He made me learn it! Open it, and I'll shut it behind you!"
 
 ---
 
@@ -150,26 +154,28 @@ Then he was falling.
 
 Somebody caught him.
 
-Big hands. Very strong. Lee lay across something soft that jolted under him, and the burning was everywhere, in every part of him, and he knew he was dying.
+Hard, quick hands, with lightning still ticking in the fingers. Lee lay across somebody's knees, and the burning was everywhere, in every part of him, and he knew he was dying.
 
-Then the big hands moved. One on his chest. One on his belly. Two fingers here. A thumb there. Pressing. Hard. Points in his body he had never known were points, one after another, in an order, quickly, like a man locking doors in a house he knows by heart.
+Then the hands moved. One on his chest. One on his belly. Two fingers here. A thumb there. Pressing. Hard. Points in his body he had never known were points, one after another, in an order, quickly, like a man locking doors in a house he knows by heart.
 
-"Close," said Gai's voice, very close to his ear. "Close. Close. Close. I learned this from my father, Lee, I never taught it to you, I'm sorry, I never thought I'd need to, close, close." The thumb pressed into the center of Lee's chest, hard, and held there. "And *close.*"
+"Close," said Kakashi's voice, very close to his ear. "Close. Close. Close. Gai's father taught him this, and he taught me, on a roof, every night of the week before the Judge. He never told you. He was afraid you'd count on it. Close, close." The thumb pressed into the center of Lee's chest, hard, and held there. "And *close.*"
 
 The burning stopped.
 
 Lee opened his eyes.
 
-He was lying across Gai's knees in the wheeled chair, halfway up the stair, with the Leaf's genin crouched around them and Tenten's face above him, white and wet. Above them, at the top of the stair, there was no gate. There was a hole, a great round hole torn in the rock, black and smoking. Nothing came through it.
+He was lying across Kakashi's knees, halfway up the stair, with a ring of the Leaf's genin crouched around them and Tenten's face above him, white and wet. Above them, at the top of the stair, there was no gate. There was a hole, a great round hole torn in the rock, black and smoking. Nothing came through it.
 
-Over Gai's shoulder, Tenten sat down hard on the step, her blades across her knees, and put both hands over her face. Her shoulders shook. When she took her hands away she was furious, and laughing, and she hit Lee on the shin, hard.
+Over Kakashi's shoulder, Tenten sat down hard on the step, her blades across her knees, and put both hands over her face. Her shoulders shook. When she took her hands away she was furious, and laughing, and she hit Lee on the shin, hard.
 
 "Idiot," she said. "Both of you. Idiots."
 
-Gai was looking down at him. His teacher's face was gray. His big hands were shaking on Lee's chest.
+Kakashi was looking down at him. His face was gray. His hands were shaking on Lee's chest.
 
-"Ah," said Lee. His voice came out cracked. "Gai-sensei. Did I win?"
+"It has to be in the first breath," he said. "He knew that. He spent nine on the Judge. By the time I got to him there was nothing left to close."
 
-Gai sobbed and laughed at once, and bent his head down until his forehead rested against Lee's, and stayed like that.
+"Ah," said Lee. His voice came out cracked. "Did I win?"
 
-"You came back," Gai said. "You came back. That's how you win."
+Kakashi made a sound that was half of a laugh, and bent his head down until his forehead rested against Lee's, and stayed there.
+
+"That's the fourth thing," he said. "I had to repeat it until he was satisfied. *You came back. That's how you win.*"

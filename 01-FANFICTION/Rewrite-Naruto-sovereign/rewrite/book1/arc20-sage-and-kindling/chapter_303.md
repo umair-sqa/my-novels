@@ -176,6 +176,6 @@ He got up and went to stand beside Natsu.
 
 It was not yet light. The yard was blue with frost. And along the path from the gate to the bench-house steps, already, with lanterns, in coats and shawls and blankets, people were standing one behind another, quietly, in a line.
 
-At the front of it, nearest the door, stood a Sand girl with her scarf down and a drill card held up in both hands, and her brother behind her, the quiet porter with the dry leaf on his palm, come to stand witness. Beside the steps, as if someone had posted her there, waited Ume in her good blue apron, with a basket of eggs for the clerk.
+At the front of it, nearest the door, stood a Sand girl with her scarf down and a drill card held up in both hands, and her brother behind her, the quiet porter with the dry leaf on his palm, come to stand witness. Beside the steps, as if someone had posted her there, waited Osen in her good blue apron, with a basket of eggs for the clerk.
 
 The line started at the bench.

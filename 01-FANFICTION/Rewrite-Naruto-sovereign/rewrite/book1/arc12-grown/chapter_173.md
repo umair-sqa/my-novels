@@ -20,7 +20,7 @@ Late August's ridge watcher had given them new script on a scarred palm. Akane's
 
 Inside, the hall smelled of lamp oil, wet wool, and ink. Long table. Maps under clear wax. A window that faced west toward hills still holding fog.
 
-Cloud's place held Toki's grin and a second Cloud clerk with a tube. Leaf had sent a tower man Kenzō filed only as Homura's pen. Sand, Mist, Stone, and Rain filled the remaining seats with faces practiced at staring past brand talk.
+Cloud's place held Toki's grin and a second Cloud clerk with a tube. Leaf had sent a tower man. He was Homura's pen, and Kenzō never got his name. Sand, Mist, Stone, and Rain filled the remaining seats with faces practiced at staring past brand talk.
 
 Kenzō set the spear case against his chair leg, sat, and kept his right hand under the table edge with the fingers closed.
 
@@ -68,7 +68,7 @@ He sat. He left the scrap on the table where every envoy could pretend not to se
 
 ---
 
-Noon light stood hard on the west window while the deputy read clause nine in a voice that had filed the same words for eight Septembers.
+Noon light stood hard on the west window while the deputy read clause nine in a voice that had read the same words for eight Septembers.
 
 Kenzō kept still through the reading. On the land, Sasuke would have his sandals in the groove and his face turned toward whatever Homura's rider still wrote about vacancies that failed to arrive. Here, Iron's hall treated the clause as calendar furniture. Kenzō treated it as a clock that still had teeth.
 
@@ -80,7 +80,7 @@ Toki leaned toward Kenzō's left shoulder. "Your captain's catch is real. My pos
 
 "Then keep your fist shut and your paper out," Toki said. "I will carry Cloud numbers. You carry the ugly scrap. We compare at dusk if your keeper ever walks through that door."
 
-Kenzō's mouth thinned. Sasuke was late. The stone held noon. The road from the land to Iron ate the afternoon if a man refused to hurry for Iron's pleasure.
+Sasuke was late. The stone held noon. The road from the land to Iron ate the afternoon if a man refused to hurry for Iron's pleasure.
 
 He ate bread left-handed and kept his right fist shut under the table edge until the trays left and the afternoon docket opened on border fees.
 
@@ -94,13 +94,13 @@ A Mist clerk asked whether the land still kept Reds on the border stone. Kenzō 
 
 ---
 
-Late afternoon put long shadows through the west window before the door finally banged and Sasuke walked in bleeding from the left eye.
+The west window had gone from white to copper before the door finally banged and Sasuke walked in bleeding from the left eye.
 
 Road dust on his coat. Sandals still carrying land chalk. The thread at the lid had already tracked to his jaw. He did not wipe it for the room. He took the empty chair beside Kenzō settling hard into the timber seat.
 
 "You're late," the Leaf tower man said.
 
-"I was on time for the stone," Sasuke said. "This room is the late one."
+"I was on time for the stone," Sasuke said. "Naruto dragged me here on a gold leash in six hours. This room is the late one."
 
 Kenzō kept his right hand under the table. "They classed the ridge brand a stray."
 
@@ -126,7 +126,7 @@ He thought of Kōgetsu at this hour: Blacks changing posts, Hotaru's empty roof,
 
 He checked the brand scrap still on the blotter. New strokes. Knife-scar pale around them. Sasuke's blood on the next chair. The hall wanted evening seals. Kenzō wanted a room that would admit the tune was not finished with them.
 
-A Rain clerk coughed into a sleeve. Mist sanded the same line twice. Toki wrote three numbers and underlined the Cloud post without looking at Kenzō. The shut fist under the table kept its eight-year habit while the west glass went from gold to the first thin white of moon.
+A Rain clerk coughed into a sleeve. Mist blotted the same line twice. Toki wrote three numbers and underlined the Cloud post without looking at Kenzō. The shut fist under the table kept its eight-year habit while the west glass went from gold to the first thin white of moon.
 
 Kenzō counted breaths until the count matched the climb-note. Forty. Then forty again. Iron never liked counts that were not its own. He kept counting anyway.
 

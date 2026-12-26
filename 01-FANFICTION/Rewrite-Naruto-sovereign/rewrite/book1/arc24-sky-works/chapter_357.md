@@ -154,7 +154,7 @@ She turned round.
 
 The world was coming up over the edge of the stone. It was dark on this side, the night side, a great black curve against the stars. Then, as she watched, lights. Tiny, scattered. A cluster here. A thread there, along what must be a coast. A larger patch, faint and gold, that was a city.
 
-She found the land without trying. She would have known it anywhere. A small bright scatter on the dark, with the gold dots of Greenreach to the north of it, and somewhere among them, too small to see, the bench-house where Okabe kept his register.
+She found the land without trying. She would have known it anywhere. A small bright scatter on the dark, with the gold dots of Tōgeshita to the north of it, and somewhere among them, too small to see, the bench-house where Okabe kept his register.
 
 Temari came and stood beside her. After a while Yamato did, and Hisame, and then all of them, twelve people on a stone in a bubble of light with their breath steaming, saying nothing.
 

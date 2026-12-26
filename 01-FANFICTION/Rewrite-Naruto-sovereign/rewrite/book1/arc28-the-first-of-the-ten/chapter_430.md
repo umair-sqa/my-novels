@@ -80,9 +80,9 @@ Kakashi pulled himself closer along the rope until he could hold Gai's wrist in 
 
 He thought, stupidly, of the first time Gai had challenged him.
 
-Eleven years old, a fist shoved under his nose, *Rival! I choose you!* He had said no. Gai had come back the next day, and the next, and every day after that, through the war and the founding and every winter on the land.
+Six years old, a fist shoved under his nose, *Rival! I choose you!* He had said no. Gai had come back the next day, and the next, and every day after that, through the war and the founding and every winter on the land.
 
-Somewhere in there, saying no had turned into a kind of joke between them and then into something else that neither of them had ever needed a word for. His own were shaking. He watched them do it, distantly, from somewhere behind his eyes.
+Somewhere in there, saying no had turned into a kind of joke between them and then into something else that neither of them had ever needed a word for. His hands were shaking. He watched them do it, distantly, from somewhere behind his eyes.
 
 "Well," said Gai. "Rival."
 
@@ -106,7 +106,7 @@ Kakashi's throat had closed. He waited until it opened.
 
 "You're ahead."
 
-"Ha!" Gai threw his head back, and his whole face lit, and for a moment he was eleven years old on a training ground in the Leaf, pointing across it at a silver-haired boy who had not wanted to be his friend.
+"Ha!" Gai threw his head back, and his whole face lit, and for a moment he was six years old on a road in the Leaf, pointing across it at a silver-haired boy who had not wanted to be his friend.
 
 The ash had reached his ribs.
 

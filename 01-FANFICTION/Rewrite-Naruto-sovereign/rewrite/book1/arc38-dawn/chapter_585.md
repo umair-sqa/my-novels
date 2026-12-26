@@ -6,7 +6,7 @@ The ramen was terrible.
 
 Naruto knew it the moment the bowl touched the table. The broth was gray.
 
-The noodles had been made from moon barley, which was a pale, hard grain the Hyūga cooks had been growing in the deep galleries for a year, and they came apart when he lifted them. Somebody had found a packet of dried fish flakes and put in all of it.
+The noodles had been made from moon barley, which was a pale, hard grain the Hyūga cooks had coaxed out of a thousand-year-old seed jar in the glass gardens, and they came apart when he lifted them. Somebody had found a packet of dried fish flakes and put in all of it.
 
 He ate it with his left hand, hunched over the bowl, and nothing he had ever eaten was better.
 
@@ -20,7 +20,7 @@ He ate it with his left hand, hunched over the bowl, and nothing he had ever eat
 
 Chōji sat across from him with his own bowl and watched him eat with an expression of deep professional grief. He had made it.
 
-He had been up since the second bell with a borrowed pot over a Hyūga stove, and the whole time he had told anybody who passed that it was going to be bad, that the barley was wrong for it, that you could not make a proper broth without bones and he had no bones.
+He had been up since the second bell with a borrowed pot over a borrowed stove, and the whole time he had told anybody who passed that it was going to be bad, that the barley was wrong for it, that you could not make a proper broth without bones and he had no bones.
 
 "Is it bad?" he said now.
 
@@ -56,11 +56,11 @@ The eating hall opened onto the bowl.
 
 That was what everybody called it now, the great round crater in the middle of the city, where the summoned had gathered after the fight, with the spiral streets going up its sides and the lamps hung along every street in rows.
 
-It had been the Hyūga market once, Hinata said, before the war, before her clan came back to the moon. Now the stalls were gone and the floor of it was full of people sitting in the light.
+It had been a market once, Hinata said, in Hamura's time. You could still read the signs. The gray stump of the trunk stood in the middle of it now, no taller than a house, and the floor all round it was full of people sitting in the light.
 
 Naruto finished the broth and went out to the rail with Sakura at his elbow.
 
-Below, in the middle of the bowl, the summoned sat in a loose ring on old market cushions. Twelve of them.
+Below, in the middle of the bowl, the summoned sat in a loose ring on cushions somebody had found for them. Eleven of them.
 
 From up here they were small, and gray, and very still, and around them at a respectful distance the living came and went, carrying water and bedding and bandages, and most of them looked down at the ring as they passed and looked away again fast.
 
@@ -86,7 +86,7 @@ Karin walked beside him. She wore no chains now. When she raised her wrist to pu
 
 Shikamaru gathered them. It took an hour.
 
-They met in the bowl itself, in the ring of cushions. The living sat on one side and the summoned on the other. Naruto ended up between Sakura and Kakashi, with Gaara at Kakashi's shoulder, and across the ring from him the twelve dead faces, gray and cracked and patient, waiting to hear how long they had.
+They met in the bowl itself, in the ring of cushions. The living sat on one side and the summoned on the other. Naruto ended up between Sakura and Kakashi, with Gaara at Kakashi's shoulder, and across the ring from him the eleven dead faces, gray and cracked and patient, waiting to hear how long they had.
 
 Orochimaru did not sit. He stood in the middle with Karin and tucked both hands up his sleeves.
 
@@ -102,7 +102,7 @@ Nobody spoke.
 
 ---
 
-Kushina was the first to say something, from her place at Minato's side, his gray arm slung.
+Kushina was the first to say something, from her place at Minato's side, one hand on his empty sleeve.
 
 "They choose," she said. "That was always the rule. Each of them was asked whether to come. Each of them gets asked when to go." She looked at Orochimaru. "Can you do that? Let them go one at a time, when they say?"
 
@@ -160,7 +160,7 @@ Sasuke turned round on the step and looked up at him. Naruto saw his face. It wa
 
 "What?" said Sasuke.
 
-"Walk the land with me first," said Itachi. "The clan's land. The one you built. I saw it for a day in February and then there was a war." He paused. "Show me the rest. All of it. The fields and the river and the houses. If you'll show me."
+"Walk the land with me first," said Itachi. "The clan's land. The one you built. I saw it for six weeks in the winter, in the dark, with a war on top of it." He paused. "Show me the rest. All of it. The fields and the river and the houses. If you'll show me."
 
 Sasuke's mouth opened. Closed.
 

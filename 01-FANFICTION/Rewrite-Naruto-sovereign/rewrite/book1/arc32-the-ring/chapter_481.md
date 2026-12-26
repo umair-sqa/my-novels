@@ -14,9 +14,9 @@ When it went quiet, something was wrong.
 
 He opened his eyes inside the sleeping bag and lay still.
 
-The round room of Station Two hung around him in the dim gold light from the ice window. The map table. The plates on the walls, forty of them, one for each station, each a flat square of seal-steel with a station number painted under it.
+The round room of Station Two hung around him in the dim gold light from the ice window. The map table. The plates on the walls, forty of them, one for each station, each a flat square of seal-steel with a station number painted under it. Three had been dark since December.
 
-The long slate for chalking Nine's pulses. Two of the night watch were strapped at their posts by the slate, a young Cloud chūnin named Raiko and an older Mist woman named Ume.
+The long slate for chalking Nine's pulses. Two of the night watch were strapped at their posts by the slate, a young Cloud chūnin named Raiko and an older Mist woman named Shizue.
 
 Neither of them was moving.
 
@@ -40,13 +40,13 @@ They were open and white from rim to rim, with no pupil and no color. Pale and s
 
 Toki turned his head toward the two night watch by the slate.
 
-Raiko and Ume went limp in their straps. They were breathing; Darui could see Ume's chest moving. But asleep, or something past asleep, their heads lolling.
+Raiko and Shizue went limp in their straps. They were breathing; Darui could see Shizue's chest moving. But asleep, or something past asleep, their heads lolling.
 
 Then the white eyes found him.
 
 "You're awake," Toki said. "Good."
 
-It was Toki's voice. The same young Stone voice that had said *I'll stop it trading* on Thunderhead, Hikaru had told him, and *Station Two* to Shikamaru two nights ago. But it came out of his mouth slow, unhurried, as if the words were stones being set down one at a time.
+It was Toki's voice. The same quick voice that had told him, two mornings running, that the palm was fine. But it came out of his mouth slow, unhurried, as if the words were stones being set down one at a time.
 
 "Toki," Darui said.
 
@@ -62,7 +62,7 @@ He did it slowly. He did everything slowly. Cloud had made jokes about it for tw
 
 "I was." The white eyes watched him climb out of the bag. "Now I'm a small piece of him. A seed. Left in a hand, in a cellar, for whoever came." The voice was calm and almost pleasant. "Your Sasuke cut the thread. That was clever. It stopped me listening. It did not stop me growing. Seeds don't need to listen."
 
-"So you've been in there three years."
+"So you've been in there nearly five years."
 
 "Waiting. And the young one's hand drank lightning on the storm world, and a great deal of it, and the Eel's eyes rested on him, and I woke." The smile again. "He fought me for a month. He's strong. Stronger than you would think, for a boy who runs."
 
@@ -70,7 +70,7 @@ Darui got a hand on the rope behind the map table and held himself there, floati
 
 "What do you want?" he said.
 
-Toki's white eyes turned to the walls. To the forty plates, glowing faintly in their rows.
+Toki's white eyes turned to the walls. To the plates, glowing faintly in their rows.
 
 "This room," he said.
 
@@ -78,7 +78,7 @@ Toki's white eyes turned to the walls. To the forty plates, glowing faintly in t
 
 He moved.
 
-Darui had known Toki was fast. Everyone in the land knew it. The boy from the quarry streams who could not say how he did it. Live Wire had made him faster.
+Darui had known Toki was fast. Everyone in the land knew it. The boy from the mountain streams who could not say how he did it. He was thirty-two, and Darui still thought of him as a boy, and it was too late to stop. Live Wire had made him faster.
 
 This was faster than that.
 
@@ -116,7 +116,7 @@ The black lightning went into Toki's arm.
 
 Toki screamed.
 
-It was Toki's own voice, high and young and full of pain, and for a moment the white went out of one of his eyes and Darui saw the boy's own brown iris there, wide and terrified, looking at him.
+It was Toki's own voice, cracked and full of pain, and for a moment the white went out of one of his eyes and Darui saw his own brown iris there, wide and terrified, looking at him.
 
 Then the white came back.
 
@@ -130,7 +130,7 @@ Darui went backward across the room, kicked by a horse. He hit the map table and
 
 He did not try to get up yet. He looked at the walls instead.
 
-Forty plates. Two white. Thirty-eight still gold. And across the room, below the window, the plate for Station Nine, where Kanta and Isshin and the Eye corps kept watch through the night.
+Forty plates. Three dark. Two white. Thirty-five still gold. And across the room, below the window, the plate for Station Nine, where Kanta and Isshin and the Eye corps kept watch through the night.
 
 Every station on the ring knew the alarm. Three and three. Three short pulses, a pause, three more, pushed into the plate's steel with a palm.
 
@@ -172,7 +172,7 @@ Toki was looking at his own gray hand. Turning it over. Flexing the stiff finger
 
 Darui pulled air into his lungs. His shoulder was burning. His ribs were burning. Behind him on the wall, two of the forty plates were glowing white, and the floor under his boots was trembling faintly, steadily, a low wrong hum coming up from the anchor two decks down.
 
-Raiko and Ume hung asleep in their straps.
+Raiko and Shizue hung asleep in their straps.
 
 There was nobody else in the room.
 

@@ -32,9 +32,9 @@ Taro wiped it, grinning, with his sleeve.
 
 She had taught the plain script for four winters now. The Count's script she taught to nobody under fifteen, and to them only in the afternoons, behind the shutter, with Okabe's leave. The plain script was for everyone. It was the script of the register, the ration lists, the names on the long-house doors. A child who could write it could write a letter home, if there was a home.
 
-Most of the children on these benches had been born on the land. Two had come across the ice as babies. One, Emi, the smallest, had come last summer from a Rice village with a burn on her ankle and had not spoken for a month. Now she spoke all the time, mostly to correct Taro.
+Most of the children on these benches had been born on the land. Two had come across the ice as babies. One, Nozomi, the smallest, had come last summer from a Rice village with a burn on her ankle and had not spoken for a month. Now she spoke all the time, mostly to correct Taro.
 
-"His hook is backward," Emi said.
+"His hook is backward," Nozomi said.
 
 "His hook is his own business."
 
@@ -42,11 +42,11 @@ Most of the children on these benches had been born on the land. Two had come ac
 
 "So is yours, a little. Come here."
 
-Emi came up with her slate held in both hands. Kirie took the chalk from her, set her good hand over the small fingers, and drew the stroke once with her. Down, then hook. Emi's mouth moved as she did it.
+Nozomi came up with her slate held in both hands. Kirie took the chalk from her, set her good hand over the small fingers, and drew the stroke once with her. Down, then hook. Nozomi's mouth moved as she did it.
 
 "Now alone."
 
-Emi did it alone, frowning, her tongue out at the corner, and got it right, and went back to her bench without a word, and sat very straight.
+Nozomi did it alone, frowning, her tongue out at the corner, and got it right, and went back to her bench without a word, and sat very straight.
 
 Natsu caught Kirie's eye over the children's heads and lifted his chin a little. She gave him one quick nod and went back to the board.
 
@@ -54,7 +54,7 @@ Natsu caught Kirie's eye over the children's heads and lifted his chin a little.
 
 At the turn of the hour she gave them names to copy. This was the part the older ones liked best. Each child copied their own name, and then a name from the board: a guard, a cook, a smith.
 
-Kirie wrote the board names on her own teaching slate first, so they could see the strokes close. The slate was an old one, black stone in a wooden frame, smooth from twelve years of her chalk and her cloth. She had carried it out of the Well on her back. It had been the Matron's before it was hers.
+Kirie wrote the board names on her own teaching slate first, so they could see the strokes close. The slate was an old one, black stone in a wooden frame, smooth from years of her chalk and her cloth. She had carried it out of the Well on her back. It had been the Matron's before it was hers.
 
 She wrote *Masu*. She wrote *Hisame*. She wrote *Nanami*.
 
@@ -84,13 +84,13 @@ The back row went, five of them, grumbling about logs. Kirie set the slate face 
 
 The middle row hurried out, elbowing each other for the door on their way to Cook.
 
-That left the front bench: Taro, Emi, and a quiet boy named Shō who had not said a word all morning.
+That left the front bench: Taro, Nozomi, and a quiet boy named Shō who had not said a word all morning.
 
 "You three," Kirie said, "are going to run. Downhill. To the bench-house. Tell Okabe that Kirie wants Sasuke and Naruto at the school. Say it exactly like that."
 
-Taro was up first. Emi grabbed Shō's sleeve.
+Taro was up first. Nozomi grabbed Shō's sleeve.
 
-"Is it a fire?" Emi said.
+"Is it a fire?" Nozomi said.
 
 "It's a message," said Kirie. "Run."
 
@@ -116,7 +116,7 @@ The water stopped.
 
 Kirie breathed out.
 
-The Matron of the Stairs had taught her the house forms on this same stone, by lamplight, on the fourth terrace of the Well, when Kirie was nine and her hand was still new to its burn.
+The Matron of the Stairs had taught her the house forms on this same stone, by lamplight, on the fourth terrace of the Well, when Kirie was small and her palm was still new to its ring.
 
 The Matron had a voice like dry paper and never raised it. She would write a line, wipe it, and make Kirie write it from memory, and wipe that, and do it again until the lamp went out.
 
@@ -144,7 +144,7 @@ Natsu wrapped the chalk copy in his scarf, cupping the wooden frame with both pa
 
 They came together, which she had asked for.
 
-Naruto came in first because he always came in first, stooping under the lintel with snow in his hair and his coat open, already talking. "Kirie, the kids said fire, Okabe said no fire, Emi says you made her run, what..."
+Naruto came in first because he always came in first, stooping under the lintel with snow in his hair and his coat open, already talking. "Kirie, the kids said fire, Okabe said no fire, Nozomi says you made her run, what..."
 
 He saw her face and stopped.
 

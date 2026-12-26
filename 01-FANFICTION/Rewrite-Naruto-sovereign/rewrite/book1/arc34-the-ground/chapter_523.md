@@ -6,7 +6,7 @@ It rained on the sea off Rain as it rained on everything in that country: steadi
 
 Saeko stood at the stern rail of the *Late Payment* with her sealskin collar turned up and water running off the brim of her hat, and counted her ships. Nine, strung out behind her in a line across a mile of flat gray sea. Nine Frost hulls, black-tarred, broad in the beam, built to carry salt fish and ice through weather that would sink a Fire Country trader.
 
-Nine crews of Frost men and women who had sailed with her through the storms at Saltglass in December and pulled the crew of Station Three out of the sea in February, and who had come south again this week when she asked, because she was Saeko, and because they owed her money.
+Nine crews of Frost men and women who had sailed with her through the storms at Saltglass in December and pulled the crew of Station Three out of the sea in January, and who had come south again this week when she asked, because she was Saeko, and because they owed her money.
 
 Every one of them owed her money. She had made sure of that over twenty years. It was the only honest kind of loyalty she knew.
 
@@ -54,11 +54,11 @@ The passengers were below.
 
 Saeko went down the ladder at noon, out of the rain into the warm fug of the main cabin, and found them where she had left them.
 
-The summoned woman had the far end of the table, her back very straight, and an oilcloth cape wrapped around her from her throat to her ankles. Under the cape she was paper. Everyone on the ship knew that too.
+The summoned woman had the far end of the table, her back very straight, and an oilcloth cape wrapped around her from her throat to her ankles. Under the cape she was paper. Everyone on the ship knew that too. They knew that most of her was still in the sky, stretched across the gap in the ring, and that this was only what she could spare.
 
 In the sea damp, she kept herself covered and dry, and she did not go on deck, and she did not touch the bulkheads, which sweated. Her hair was blue and her face was calm and pale, and there were dark lines across it like cracks in old glaze.
 
-Konan. Saeko had heard the name all her life, spoken on the coast in the same breath as the great storms.
+Konan. Saeko had heard the name for twenty years, spoken on the coast in the same breath as the great storms.
 
 At the other end of the table sat Orochimaru, who was green.
 
@@ -126,7 +126,7 @@ Saeko turned her head.
 
 "After Nagato slept. I came back out here alone." Konan did not look away from the water. "I went down on paper wings until there was no light. He was on the shelf, at the edge, where the trench begins. The current was moving him. I couldn't bear the thought of the fish."
 
-Her mouth did something small, a tightening at one corner. "So I wrapped him. My paper, around him, a hundred layers, as tight as I could. Then I brought stones down from the cliff and laid them on him so the current couldn't take him into the trench. Then I went home and I never told Nagato."
+Her mouth did something small, a tightening at one corner. "So I wrapped him. My paper, around him, a hundred layers, as tight as I could. Then I brought stones down from the cliff and laid them on him so the current couldn't take him into the trench. Then I went home, and I never told Nagato. He only learned it last month. He asked me to tell you."
 
 The rain fell on the sea.
 
@@ -148,13 +148,13 @@ Saeko had seen that black at Saltglass. She had watched it rise into a wall half
 
 "The Tide," she said.
 
-The lookout, a girl named Ritsu, nodded hard. She had been at Saltglass too.
+The lookout, a girl named Mizuho, nodded hard. She had been at Saltglass too.
 
 "It's coming this way, mistress. Slow. But it's coming."
 
 "How long?"
 
-Ritsu squinted. "An hour. Maybe two. Then it's here."
+Mizuho squinted. "An hour. Maybe two. Then it's here."
 
 Saeko came down the ratlines faster than she had gone up.
 
@@ -172,9 +172,9 @@ Suigetsu looked over the rail at the water.
 
 "Cold," Suigetsu said. "Dark." He rolled his shoulders. His white hair was plastered to his head with rain. He looked young, very young, and for a moment he looked frightened. Then the grin came back, every pointed tooth of it.
 
-"Somebody hold my sword," he said.
+"Somebody hold my sword," he said. "It's borrowed. Zabuza took the good one."
 
-Orochimaru let go of the mast. He took the big cleaver-shaped blade from Suigetsu's hand and held it, awkwardly, in both of his.
+Orochimaru let go of the mast. He took the plain harbor guard's blade from Suigetsu's hand and held it, awkwardly, in both of his.
 
 "Don't do anything clever down there," Orochimaru said.
 

@@ -104,7 +104,7 @@ Masu set the ring half down on the snow, where Hisame had marked a line. She loo
 
 "You cut these?"
 
-"Suzu and I. And her little sister helped." Hisame held up her gloved hands. "They're slow, now. Kiyoshi says they'll come back."
+"Suzu and I. And Yuzu helped, with a chisel." Hisame held up her gloved hands. "They're slow, now. Kiyoshi says they'll come back."
 
 Masu put her bare palm on the ice of the nearest door. It was so cold that her skin stuck to it.
 

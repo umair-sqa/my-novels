@@ -66,7 +66,7 @@ He jumped.
 
 The buckwheat plateau was white with frost. Its headman was an old Konoha farmer with a long beard who took one look at Kakashi stepping out of the dark beside the dead ring stone and sat down hard on a feed bin.
 
-"We've been eating seed," the headman said. "Since Christmas. Nothing's come near us. But we can't plant seed we've eaten."
+"We've been eating seed," the headman said. "Since midwinter night. Nothing's come near us. But we can't plant seed we've eaten."
 
 "Then you're coming home," Kakashi said.
 
@@ -154,7 +154,7 @@ She had the list ready in four minutes. Riders who wouldn't keep an arm. Settler
 
 And Toki.
 
-Toki stood last in the line on the shelf with his left arm strapped against his body, gray to the elbow, and his right hand pushed deep inside his coat. His face was thin and drawn and very young.
+Toki stood last in the line on the shelf with his left arm strapped against his body, gray to the elbow, and his right hand pushed deep inside his coat. His face was thin and drawn, and he looked a good deal younger than thirty-two.
 
 "Hikaru says I go," Toki said. "Arm."
 
@@ -191,3 +191,15 @@ Toki was silent.
 Toki nodded once. He looked down at his pocket, where his right hand was.
 
 Kakashi, in the corner, watched him do it, and put down his tea.
+
+"Show me," he said.
+
+Toki took the hand out and opened it. The closed eye in the palm was gray. Kakashi got up and laid two fingers on it, and kept them there.
+
+"It's warm."
+
+"Everything's warm. I've been running on lightning for three weeks." Toki said it easily, with a grin that came a beat late. "Sasuke cut it. You were there."
+
+"I was." Kakashi let go of the hand. "Darui looks at that palm every morning before you go on watch. If it's any color but gray, you come down. Write that on the board, Shikamaru."
+
+Shikamaru wrote it. Toki was still grinning when he went out, and he had got as far as the stair before he hid the hand in his coat again. He could have told them it itched.

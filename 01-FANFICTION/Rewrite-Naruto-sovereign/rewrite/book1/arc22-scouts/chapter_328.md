@@ -66,9 +66,11 @@ The panther went into the right palm like smoke going up a chimney. The wind ben
 
 The gold sand dropped in a dead heap on the grass. Gaara's people stood with their hands still up.
 
-Momoshiki lowered his palms. His brows drew together for a moment.
+Momoshiki lowered his palms. His brows drew together for a moment. Darui counted without meaning to. Four breaths, with both hands up, before the pale eyes came back to them. He wasn't full. He had only been busy.
 
-"That's a great deal," he said. "Thank you."
+Up on the roof a second flag went up and down again, white. Somebody else had counted too.
+
+"That's a great deal," said Momoshiki. "Thank you."
 
 The big one was already moving.
 
@@ -171,5 +173,3 @@ Darui looked up the hill. On the roof the flag was still red. On the steps Narut
 They had shown him everything. Every jutsu in five villages, once. And Momoshiki had shown them that it didn't matter.
 
 Darui looked down at his left arm. It lay on the burned grass beside him, his own arm, in its burned sleeve. He told it to move. It lay there.
-
-Darui couldn't feel his left arm, and the line was gone.

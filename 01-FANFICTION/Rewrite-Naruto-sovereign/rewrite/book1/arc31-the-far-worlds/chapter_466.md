@@ -148,7 +148,7 @@ Kaiji bent and got his arms under the boy. Ibuki's head lolled against his shoul
 
 Mei looked at the black wall hanging over the harbor, and at the soft ice, and at the white bodies pouring across it.
 
-"It's floated for four years," she said. "It'll float tonight."
+"It's floated for six years," she said. "It'll float tonight."
 
 Ibuki smiled faintly and closed his eyes. Kaiji ran with him up the wet quay toward the north strand. Mei watched them go until the dark swallowed them. Then she got up off her knees, and wiped her hand on her coat, and went back to the front of the line.
 

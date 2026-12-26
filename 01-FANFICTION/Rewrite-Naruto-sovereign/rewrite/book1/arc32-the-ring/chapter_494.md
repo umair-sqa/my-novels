@@ -22,7 +22,7 @@ He breathed out slowly and pushed. Into the roots, up through the trunk, out int
 
 She pushed off the doorframe and drifted in to hang beside him, looking up into the sick crown of the cedar. Her crew had painted small marks on its lowest branch, one for every month they had lived on Seven. There were fourteen.
 
-"Masu wants to bring you down for a rest," she said. "She sent word last night. She says you've been on the ring since September and you've stopped sleeping."
+"Masu wants to bring you down for a rest," she said. "She sent word last night. She says you've been on the ring since Seventeen went dark and you've stopped sleeping."
 
 "I sleep."
 
@@ -30,7 +30,7 @@ She pushed off the doorframe and drifted in to hang beside him, looking up into 
 
 Yamato rubbed the sap off his palms onto his knees. He thought of Masu on Six, small and fierce, with her sleeves rolled back and seal-steel dust in the creases of her knuckles, standing in the anchor rooms with her arms folded and telling men twice her age that their welds were sloppy.
 
-"Tell her I'll come down when the cedars are well," he said. "All forty."
+"Tell her I'll come down when the cedars are well," he said. "All of them."
 
 Ayame snorted. "She said you'd say that. She told me to tell you you're an idiot."
 
@@ -38,11 +38,11 @@ Ayame snorted. "She said you'd say that. She told me to tell you you're an idiot
 
 ---
 
-He had been on the ring since the autumn.
+He had been on the ring since the middle of December.
 
-Masu built the anchors and Minato held the marks and the Enjin crews kept the seal-steel turning, and Yamato kept the trees. Forty round rooms, forty trees, one in every stone, breathing out the air the crews lived on.
+Masu built the anchors and Minato held the marks and the Enjin crews kept the seal-steel turning, and Yamato kept the trees. Thirty-six round rooms, thirty-six trees, one in every stone that was left, breathing out the air the crews lived on.
 
-When a tree sickened, he came. When a hull split, he grew wood into the crack and sealed it. He had stopped counting the splits in December.
+When a tree sickened, he came. When a hull split, he grew wood into the crack and sealed it. He had stopped counting the splits at New Year.
 
 It was quiet work. He liked it. He liked the green smell of the round rooms, and the crews floating in to watch him with their arms folded, and the sound of the sap when it started to run again.
 
@@ -108,7 +108,7 @@ The wood in the hole jolted. Something on the outside hit it. Then again. Then m
 
 He had a name for the thing he did next. Only one other person had ever heard it.
 
-Kakashi had come to him in the summer, when the Council started talking about forms. He had asked what his would be. Naruto had his fox, worn close as armor. Sasuke had his Susanoo pulled tight around his bones. Kurotsuchi had her lime. Everyone was finding a way to wear their power close and keep it.
+Kakashi had come to him one summer, years ago, when the land first started talking about forms. He had asked what his would be. Naruto had his fox, worn close as armor. Sasuke had his Susanoo pulled tight around his bones. Kurotsuchi had her lime. Everyone was finding a way to wear their power close and keep it.
 
 Yamato had thought about it for a month. Then he had gone into the woods behind the Leaf on his own and tried it, and it had worked, and he had come back and told Kakashi only: "I have one. Grove."
 

@@ -12,6 +12,8 @@ There were eleven on the west field that morning. One had a rope halter and a to
 
 They had walked up from the white tents at dawn, just the two of them, with no escort and no hawk. Hōjō had argued about the escort for most of the night. Darui had let him argue, and then gone to sleep. In the morning he'd simply started walking. Captains always came after you if you walked far enough.
 
+The tents were on the south side. There was a better meadow to the north, flat and dry, with grass for the horses, and Darui had asked last night why nobody had pitched there. The men had found things to do with their hands. You could hear the falls from that meadow, Hōjō had told him at last. That was all he would say about it.
+
 Sasuke was waiting at the stone.
 
 He stood on his own side of the line with his hands empty and his coat buttoned to the throat against the cold. He was taller than Darui remembered from the summit before the war, thinner, and something about him had gone quieter. The eyes were the same, though. Gray-black, with nothing turning in them.
@@ -112,7 +114,7 @@ The boy ducked his head, trying not to smile.
 
 Afterward Kenzō opened a ledger for him on the yard bench. It was bound in old leather and full of a clean, tight hand. Every name on the land who had ever sat on a mat in that yard was in it, with the date they'd started and the date of each cord.
 
-"Whites," Kenzō said, running a finger down. "Yellows. Purple." His finger stopped. "Me. Hayato. Kurogane. Asa came up nine days before Founding Day. Four."
+"Whites," Kenzō said, running a finger down. "Yellows. Purple." His finger stopped. "Me. Hayato. Kurogane. Namie came up nine days before Founding Day. Four."
 
 "Four people made that wall over the meadow?"
 

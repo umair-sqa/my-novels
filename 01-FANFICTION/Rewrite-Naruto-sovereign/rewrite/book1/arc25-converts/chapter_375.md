@@ -14,7 +14,7 @@ A hundred and sixty-one people in the forty kept households. A hundred and three
 
 And two Leaf sensors, sent in to find them on the twentieth, carried out of the reed beds the next morning by a ferryman who had found them lying face up in the shallows, breathing, gray to the lips, too drained to lift their heads.
 
-Both were alive. Sakura said both would walk again by spring.
+Both were alive. Sakura wouldn't say for how long.
 
 Neither could say what they had seen.
 
@@ -26,7 +26,7 @@ Kirie gave the report standing. Chalk in the good hand, the bad one tucked in he
 
 "How many ate?" said Temari.
 
-"Eleven. Three brought theirs to the bench house. Five threw them in the river." Kirie's mouth tightened slightly. "I brought mine to Sasuke."
+"Eleven. The other ninety-two didn't need asking. They went up the lane at night and ate at fourteen's table, or he brought it to theirs. The leaf is for people he thinks will say no." She turned a page she wasn't reading. "Three brought theirs to the bench house. Four threw them in the river." Kirie's mouth tightened slightly. "I brought mine to Sasuke."
 
 Nobody at the table said anything to that. Kurotsuchi studied the grain of the wood in front of her.
 
@@ -88,7 +88,7 @@ It was what he always said. Shikamaru found that today it didn't make him want t
 
 They voted at a little after five.
 
-Shikamaru counted the hands himself. Stone for the wall. Mist for the wall, by a message Chōjūrō had sent up from the harbor, since the Mist were out on the river with their boats already.
+Shikamaru counted the hands himself. Stone for the wall. Mist for the wall, by a message Chōjūrō had sent up from the harbor, since the Mist were out on the river with their boats already. Grass for the wall; Grass had the small nations' seat that winter, and its envoy looked at the wood in front of her while she put her hand up.
 
 Sand for trials; Temari's arm went up hard and fast and she didn't look at him. Cloud for trials, Darui's good hand lifted a few inches and dropped. The Leaf followed the Council, which meant it waited to see what the Council was.
 

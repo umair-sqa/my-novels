@@ -110,7 +110,7 @@ He listened without moving. When she'd finished he reached out and took her hand
 
 "The bull, and the trees. And the grass, probably, and the moss, and everything that grows there." She took her hand back. "Kakashi said Shun told him the whole world has chakra in it. That the ground's loud with it. I think this is what that means, Sasuke. I think it's in everything over there. I think the place is one big wound that heals."
 
-He was quiet for a long time. Outside a nightjar was calling from the hill, the same dry rattle over and over.
+He stopped there. Outside a nightjar was calling from the hill, the same dry rattle over and over.
 
 "Then they'll all want it," he said.
 
@@ -146,7 +146,7 @@ Sakura saw it at once, because she'd measured it the night before and counted th
 
 She stood there with the rule in her hand. Then she went and found Sasuke in the drill yard, where he was shouting at the Reds, and showed him.
 
-He looked at the broken stems a long time. His left eye was open.
+He crouched over the broken stems. His left eye was open.
 
 "Somebody came in the night," he said.
 

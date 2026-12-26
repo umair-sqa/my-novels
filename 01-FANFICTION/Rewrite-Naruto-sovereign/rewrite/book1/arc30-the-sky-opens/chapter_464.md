@@ -38,7 +38,7 @@ Sasuke pushed himself off the arch and walked down the row.
 
 He did it every hour now. He put his hand on each stone as he passed, one after another, and felt the road behind it with his left eye.
 
-Twenty-three roads, open and humming, each one a thread of light running out from the eye into the dark between worlds. Greenreach. Ironfall. Saltglass. Rain's world, still lit, the ring under the ground. The grain worlds, the timber world, the ice lake, the reed marsh with its cracked far stone.
+Twenty-three roads, open and humming, each one a thread of light running out from the eye into the dark between worlds. Greenreach. Ironfall. Saltglass. Rain's world, still lit, the ring under the ground. The grain worlds, the timber world, the ice lake, the reed marsh with its mended far stone.
 
 Three arches dark: the seventh, where Thunderhead had broken its own stone; the fourteenth, the Oasis, closed by his own hand; and the ninth, under its chain.
 

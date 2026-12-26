@@ -16,7 +16,7 @@ Hayashi brought it up at a quarter past nine.
 
 Hayashi was the Fire Daimyō's man. He was small and round and very well dressed, in a gray silk coat with the Daimyō's crest picked out in thread on the breast, and he had come up from the capital three days ago with two clerks and a lacquered box of papers and an expression of permanent mild surprise. He had sat through Okabe's report and Masu's report.
 
-He had sat through the report on the cellar at Greenreach, too, where Temari described three days in the dark with a tree in a voice so flat that half the table missed the part where she nearly died. Shikamaru had not missed it. He had kept his eyes on his papers through the whole of it and his pen had gone through the paper twice.
+He had sat through the report on the cellar at Tōgeshita, too, where Temari described three days in the dark with a tree in a voice so flat that half the table missed the part where she nearly died. Shikamaru had not missed it. He had kept his eyes on his papers through the whole of it and his pen had gone through the paper twice.
 
 Then he had folded his small soft hands on the table and said:
 
@@ -84,7 +84,7 @@ Every time it happened, the room changed shape. The table stayed the same length
 
 Hayashi's brush had stopped.
 
-"The second stone goes up on the first of June," Sasuke said. "The third on the first of July. I'm not asking this table. I'm telling it so it can put its people on them, if it wants. If it doesn't want, they go up anyway." His eyes went to Hayashi. They were perfectly calm. "And they go over Fire anyway. Tell His Lordship that."
+"The second stone goes up in June," Sasuke said. "The third goes up in July. I'm not asking this table. I'm telling it so it can put its people on them, if it wants. If it doesn't want, they go up anyway." His eyes went to Hayashi. They were perfectly calm. "And they go over Fire anyway. Tell His Lordship that."
 
 "Lord Uchiha," said Hayashi faintly, "the Council..."
 
@@ -130,7 +130,7 @@ Hayashi sat with his little brush in the air and his lacquered box open in front
 
 At four the table broke for a quarter of an hour so the clerks could copy what had been agreed. Shikamaru went out onto the covered steps at the back of the hall to breathe air that nobody had argued in.
 
-Sasuke was already there. He stood with his shoulder against a pillar, watching the rain come down on the Greenreach road below, with his arms folded.
+Sasuke was already there. He stood with his shoulder against a pillar, watching the rain come down on the Tōgeshita road below, with his arms folded.
 
 Shikamaru took the next pillar. For a while the rain did all the talking.
 
@@ -146,7 +146,7 @@ Shikamaru opened his mouth. Then he shut it again.
 
 "Probably."
 
-"And the year after, the Raikage wants a twentieth, because Fire got one." Sasuke's dark right eye moved, very slightly, toward the sky over the hills, where the second stone would be going up in thirteen days. "It doesn't stop, Shikamaru. You know it doesn't. You'd have spent the next ten years paying people rent on the sky."
+"And the year after, the Raikage wants a twentieth, because Fire got one." Sasuke's dark right eye moved, very slightly, toward the sky over the hills, where the second stone would be going up next month. "It doesn't stop, Shikamaru. You know it doesn't. You'd have spent the next ten years paying people rent on the sky."
 
 Shikamaru pressed his knuckles into his closed eyes until colors came.
 
@@ -170,9 +170,9 @@ The last clause had been Naruto's. He had put down his pencil to say it. It was 
 
 At ten past six Shikamaru read the whole thing aloud, all four pages. Nobody stopped him.
 
-Then he picked up the pen to sign it, and found that his hand was shaking.
+Then he picked up the pen to sign it, and found that his hand was shaking. He put the pen down, and waited for a slow breath, and picked it up again.
 
-His hand was not quite steady on the brush. He had sat at this table for fifteen years and watched it argue and fail and argue again and, sometimes, slowly, do something good.
+He had sat at this table for fifteen years and watched it argue and fail and argue again and, sometimes, slowly, do something good.
 
 He had just watched it agree to put forty stones in the sky in a single afternoon, because a man at the window end had stood up and told it the plain truth about itself.
 
