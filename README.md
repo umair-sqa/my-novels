@@ -12,7 +12,7 @@ my-novels/
 ├── 01-FANFICTION/
 │   ├── naruto-the-world-madara-could-not-control/
 │   ├── naruto-madara-wins-but-gives-up/
-│   ├── ember-of-the-fallen-leaf/
+│   ├── ember-of-konoha/
 │   └── naruto-the-empty-graves/
 ├── 02-ORIGINAL-NOVELS/
 │   ├── the-last-winter-of-wyrm/
@@ -39,6 +39,8 @@ my-novels/
 ## Compatibility
 
 Each manifest retains the prior folder slug as a legacy alias and release-state key. The Release Manager supports both legacy root paths and the new organized paths during the compatibility period. Internal project-relative paths are preserved.
+
+Ember of Konoha (formerly Ember of the Fallen Leaf) retains its existing project ID and legacy release-state key. The current storage path is `01-FANFICTION/ember-of-konoha/`. Historical migration records and commit-pinned references retain the former path.
 
 ## Indexes
 

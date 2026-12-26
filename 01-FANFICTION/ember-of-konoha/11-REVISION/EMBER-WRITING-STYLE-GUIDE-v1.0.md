@@ -1,4 +1,4 @@
-# Ember of the Fallen Leaf — Writing Style Guide v1.0
+# Ember of Konoha — Writing Style Guide v1.0
 
 **Status:** Project-specific working style standard  
 **Applies to:** Planning, drafting, revision, and storytelling review  
@@ -400,7 +400,7 @@ Use these existing modules with this guide as the style profile:
 
 ### Reusable drafting instruction
 
-When using the Novel Prompt Book to draft or revise Ember of the Fallen Leaf, include this instruction with the relevant canon and scene plan:
+When using the Novel Prompt Book to draft or revise Ember of Konoha, include this instruction with the relevant canon and scene plan:
 
 > Follow the project-specific Writing Style Guide in 11-REVISION/EMBER-WRITING-STYLE-GUIDE-v1.0.md. Preserve author-approved canon and current continuity. Use the Novel Prompt Book's relevant Storytelling Craft modules selectively. Write grounded, character-close, solar-mythic action drama with tactical clarity, distinctive character presence, earned emotional progression, and varied serial momentum. Do not imitate the supplied WebNovel references. Do not use em dashes; use exactly five periods for intentional interruptions. Do not alter approved chapters or canon without explicit author permission.
 

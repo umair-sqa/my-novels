@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "projectId": "ember-of-the-fallen-leaf",
-  "title": "Ember of the Fallen Leaf",
+  "title": "Ember of Konoha",
   "type": "fanfiction",
-  "status": "PAUSED / REBUILD PLANNED",
+  "status": "PAUSED / AUTHOR REVIEW PENDING",
   "genre": "Naruto × DOTA: Dragon's Blood crossover / cosmic progression fantasy",
   "storage": {
-    "path": "01-FANFICTION/ember-of-the-fallen-leaf",
+    "path": "01-FANFICTION/ember-of-konoha",
     "chapterDirectory": "07-CHAPTERS"
   },
   "legacy": {

@@ -1,6 +1,6 @@
 # Expanded 29-Chapter Integration Review v0.1
 
-**Status:** Structural and continuity integration review; Chapters 5–29 remain unapproved  
+**Status:** Historical structural and continuity integration review snapshot; all chapters remain unapproved. Arc I was rewritten as v0.2 across Chapters 1–8 on 2026-12-26; see ARC-01-REBUILD-REVIEW-v0.2.md and architecture v0.2 for the active state.  
 **Branch:** `draft/ember-of-the-fallen-leaf-ch01-20`  
 **Scope:** Active chapter sequence 1–29, with close attention to chapter transitions, temporal progression, ensemble expansion, and the new insertions. The review is not a final line edit or external beta read.
 
