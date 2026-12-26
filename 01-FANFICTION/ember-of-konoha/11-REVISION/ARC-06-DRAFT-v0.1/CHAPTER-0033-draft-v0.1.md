@@ -1,0 +1,163 @@
+# Chapter 33: The Other End of the Board
+
+<small>Arc VI · Author review draft v0.1 · Unapproved</small>
+
+By the end of the sixth month since the ravine, Sasuke was holding the board at the wrong end.
+
+Ren could see the gap beneath the temporary footbridge in the Uchiha district. Rain had washed soil away from one bank. The carpenter wanted the bridge lifted before the morning carts came through, and Hikari had volunteered to help move the replacement plank.
+
+“Higher on your side,” she told Sasuke.
+
+He raised it. The end slid toward her hand.
+
+“Hold there. If you turn it now, it will catch my fingers.”
+
+Sasuke went still. She shifted her grip and guided the plank into the notch. Ren drove the first peg. When he reached for the second, Hikari asked him to hold the hammer out to her.
+
+She set the peg with three clean blows. Sasuke tested the bridge with his weight. The wood creaked and held.
+
+“Better,” he said.
+
+“You were trying to do both ends.”
+
+“I've done it before.”
+
+“Then you know why it takes two people.”
+
+Ren gathered the tools. He had asked Sasuke to come because Hikari wanted to see how the district's water reached the houses.
+
+The bridge had delayed them, and the carpenter had made use of the extra hands. Ren had another reason for bringing them together. For weeks he had watched the two of them find excuses to stay after the day's work. He wanted to see what happened when neither had an assignment.
+
+At the channel above the bridge he handed Hikari the sketch of the drainage works.
+
+“The upper channel feeds the houses. The lower one takes the rain to the village drain. Miyori's crew finished the connection last month.”
+
+Hikari followed the line with a finger. “Where do the children cross when the lower channel fills?”
+
+“There,” Sasuke said, pointing toward the bridge they had just repaired.
+
+She turned the sketch. “Then I want to see the rest of it.”
+
+Ren let them walk ahead. At each bend Sasuke showed her the houses that had stood there before the district was moved. He could remember a gate and the sound of a neighbor's dog. He could not place every roof. Hikari asked him about the dog, and he told her how it used to steal sandals from the steps.
+
+“Did you get yours back?”
+
+“Once. My father found the other one in a tree.”
+
+She laughed. Sasuke glanced at Ren, who had come up behind them.
+
+“You haven't heard the rest of that story,” Sasuke said.
+
+“I didn't know there was a tree.”
+
+“There was a very angry neighbor.”
+
+Beside the last house on the lane the sketch stopped at a patch of bare ground. Hikari asked whether the empty plot belonged to anyone. Ren explained the pending claims. She listened, then said she would like a garden if a place became available near her room. She wanted to grow the greens she had seen at the market.
+
+Sasuke offered to walk to the seed seller with her. Ren had planned to go there himself. He told them he had a meeting and took the tools back to the shop.
+
+The meeting was real. It ended early enough for him to see them returning with a paper packet between them. Hikari was explaining how deep the seeds should go. Sasuke looked skeptical.
+
+“She says the instructions on the packet are wrong,” he told Ren.
+
+“They're for a different soil.”
+
+Ren looked at the packet. “Then I hope you bought enough to find out.”
+
+On the way to the market they passed a strip of land where the rain had exposed a broken drain. Hikari stopped. She could hear water under the lane.
+
+“Who owns that?” she asked.
+
+“The village maintains the drain,” Ren said. “The land beside it is still under review.”
+
+“Then tell the crew before they lay the next stones. They'll have to lift them again.”
+
+Ren had seen the damage the day before. He had hoped to get the land question settled before sending anyone down here. Sasuke went to the edge and lifted a loose stone. Water ran through the gap beneath it.
+
+“I'll tell Kakashi,” he said. “The crew can leave this section open.”
+
+“We'll lose a week,” Ren said.
+
+“And if we close it today?”
+
+Ren looked at the dark water. He had spent the morning arguing for the crew to finish the lane before the next delivery. He took the repair slip from his pocket and marked the section.
+
+“I'll take it to the foreman.”
+
+Hikari waited until Sasuke had set the stone safely aside. “You could have told me you were trying to finish it today.”
+
+“I wanted the carts off the dirt road.”
+
+“Then we can put planks down for the carts while they work. Ask the foreman whether he has any left.”
+
+Ren folded the slip. He would have to ask the carpenter for the planks too. Hikari took Sasuke's arm to draw him away from the edge when a cart came around the bend. Ren let it pass before he followed them toward the market.
+
+At the seed seller's stall, Hikari picked out a second packet. Sasuke reached for it.
+
+“You said the first would be enough.”
+
+“For the bed beside the house. This is for the lower strip.”
+
+“That strip floods.”
+
+“Then we can see what survives.”
+
+Sasuke turned the packet over. “My mother grew these. The roots rot if the water stands too long.”
+
+Hikari put the first packet down beside the second. “Would you show me where she planted them?”
+
+He held her gaze for a moment. “I can show you where I remember her planting them.”
+
+Ren paid for the seeds when the seller asked for the coins. Hikari insisted on paying him back before they left the stall. On the walk home Sasuke told her how his mother used to lift the leaves to look for caterpillars. He had been sent out to do it one summer and had hidden in the shade until she came looking.
+
+“Did she find you?”
+
+“She put the basket beside me. I thought she'd gone inside.”
+
+Hikari tucked the packets into her sleeve. “I would have done the same thing.”
+
+At the garden she cleared a place beside the wall. Sasuke crouched across from her and loosened the earth with a small fork. Ren watched them from the gate until Hikari looked up.
+
+“Were you going somewhere?”
+
+“The hall,” he said. “I have those accounts.”
+
+“You'd better go. It's getting dark.”
+
+He left them with the fork and the two packets. On the way to the hall he found the coins she had given him warm in his palm. He had wanted to keep the afternoon for himself, though he had arranged it for them.
+
+That night he asked Sasuke to stay after the accounts were done. The hall was empty except for the lamps and a stack of chairs waiting to be carried upstairs.
+
+“I've been putting you two together,” Ren said.
+
+“I noticed.”
+
+“Would you prefer I stopped?”
+
+Sasuke leaned against the table. “I would prefer you told me what you're trying to do.”
+
+Ren had rehearsed a dozen answers. He had thought of the empty houses, the long list of dead relatives and the relief he felt whenever he heard another Uchiha say her name. None of those answers would help Sasuke decide what he wanted.
+
+“I think you like her,” he said. “I'd like you to have a chance to find out. I also want our clan to have a future. I've been thinking about that longer than I've known either of you.”
+
+“And Hikari?”
+
+“She gets to tell me to leave her alone. I haven't spoken to her about this.”
+
+“Then speak to her. After I do.”
+
+Ren nodded. “All right.”
+
+Sasuke picked up two chairs. Ren took the rest in a second trip.
+
+On the stairs he heard Hikari's voice through the open landing window. She was asking Sasuke whether he would come help plant the seeds on his next free morning.
+
+“Sunday,” he said.
+
+“I'll make breakfast.”
+
+There was a pause long enough for Ren to reach the top step.
+
+“Then I'll come,” Sasuke said.
+
+Ren set the chairs down. He could arrange the next meeting. He could also learn to recognize when the two of them had arranged one without him.
