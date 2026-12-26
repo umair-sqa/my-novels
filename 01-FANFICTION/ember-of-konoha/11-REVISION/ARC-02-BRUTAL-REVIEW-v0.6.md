@@ -19,7 +19,7 @@
 
 | ID | Severity | Where | Problem | Smallest fix |
 |---|---|---|---|---|
-| A1 | High, confirmed | Ch9 L193 | Sasuke's biggest line, "I decide who belongs to the clan. He does." reads as "he decides" as easily as "he belongs". The emotional peak misfires. | "I decide who belongs to the clan," and, with a nod at Ren, "He belongs." |
+| A1 | High, confirmed | Ch9 L197 | Sasuke's biggest line, "I decide who belongs to the clan. He does." reads as "he decides" as easily as "he belongs". The emotional peak misfires. | "I decide who belongs to the clan," and, with a nod at Ren, "He belongs." |
 | A2 | High, confirmed | Ch9 L217–223, L247 | The heirs wording "those born to it" is debated in prep and quoted on the stairs, but never appears in the signed compact on the page. "His heirs in the second" cites a clause nobody showed. | Put the clause in the clerk's copy and give one adviser a beat on it. |
 | A3 | High, confirmed | Ch9 L201–219 | The signed compact misses parts of approved H05: techniques by name, the hunt for consumed, sold and misappropriated assets, reconstruction duties, and access rules. | Add them as terms someone contests, not as a list. |
 | A4 | High, confirmed | Ch11 L99–131; Ch10 | Ren has never met Sakura on the page. Arc I v0.5 does not contain her name once. She enters Ch10 holding a file and by Ch11 he calls her "Haruno" and knows about her family's blood limits, with no source. | Introduce her in Ch10 from Ren's eyes and say what he has been told and by whom. |
@@ -32,8 +32,8 @@
 |---|---|---|---|---|
 | B1 | High, likely | Ch9 L101–163 | The village folds in about sixty lines. Kakashi has no visible reason to concede the burden of proof, and Koharu's one good argument is split off and settled at once. | Show what the village needs: Sasuke staying, the Cloud watching. Make Ren give up something he wants. |
 | B2 | High, likely | Ch11 L101–121 | Ren's interrogation is clumsy. Arc I built him as a quiet operator who got a written notice without showing his aim. Here he asks about her parents like a form. | Let him gather it indirectly and well. Sasuke alone catches it. That is more unsettling. |
-| B3 | High, likely | Ch9 L243–263; Ch11 L143–165 | The arc runs the same confrontation twice: Sasuke corners Ren about the bloodline, Ren will not answer. The second adds little. | Keep the stairs question short and unspoken until Ch11, or cut the Ch11 aftermath to four lines. |
-| B4 | High, likely | All | 6,996 words against 17,147 for Arc I. The 21-day review is one paragraph, the 43 returned items are never seen, and weeks of negotiation do not press on anyone. | Add one scene where a deadline slips and costs something, inside Ch12. |
+| B3 | High, likely | Ch9 L247–267; Ch11 L143–165 | The arc runs the same confrontation twice: Sasuke corners Ren about the bloodline, Ren will not answer. The second adds little. | Keep the stairs question short and unspoken until Ch11, or cut the Ch11 aftermath to four lines. |
+| B4 | High, likely | All | 6,996 words against about 17,200 for Arc I. The 21-day review is one paragraph, the 43 returned items are never seen, and weeks of negotiation do not press on anyone. | Add one scene where a deadline slips and costs something, inside Ch12. |
 | B5 | Medium, possible | Ch12 L97–137 | A shinobi with fine chakra control could hold a nail with chakra, a clone or a clamp. Readers will ask, and Arc III relies on this limit. | One line: he tries the chakra trick and it works, but it takes all his attention for one nail. Or use a two-handed job chakra cannot solve. |
 | B6 | Medium, confirmed | Ch10 L177–197 | Naruto disappears between the corridor plan and the front door. "They went down together" has no clear "they". | One line sending Naruto off to buy food. |
 | B7 | Medium, likely | Chapter edges | Ch9, Ch10 and Ch12 open on a line of dialogue. Ch9, Ch10 and Ch11 close on Ren refusing to look, answer or forget. | Open Ch10 on the paper. End Ch10 on Sasuke looking west. |
@@ -62,7 +62,7 @@ No em or en dashes. No paragraph over 70 words. No seven-word run shared with ac
 
 A1–A6, then B1–B3, then length (B4) and the rest, as v0.7. The v0.6 files stay unchanged.
 
-## Questions for Umar
+## Questions for the author
 
 1. How direct may Ren be about the bloodline in Arc II? B2 and B3 turn on this.
 2. Had Ren met Sakura before Sasuke's release?
