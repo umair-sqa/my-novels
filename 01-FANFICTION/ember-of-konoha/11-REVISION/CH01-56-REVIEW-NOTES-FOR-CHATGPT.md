@@ -35,3 +35,16 @@ Full review: `CH01-56-BRUTAL-REVIEW-v0.1.md` in this folder. Verdict 5/10. These
 
 ## Keep
 Ch 1-4 breach and its cost; Ch 9 stair question; Ch 10 Naruto's speech; Ch 11 fish and burned list; Ch 12 wall and nail. Match these. Do not polish them flat.
+
+## Claude's suggestions
+These are proposals, not canon and not approved by Umair. Check each against `NARUTO-1.6.0.md` before using it. Offer better ones if you have them.
+
+1. **Transfers (Ch 21-23).** A supply clerk offers Ren the name behind the half-ring seal if Ren drops one property claim. Ren wants to take it without telling Sasuke, and this time has to choose in front of the reader. The answer can stay partial: one crate traced, two still missing.
+2. **Brake (Ch 21).** The inquiry finds the lift was already faulty, which clears Toma and not Ren. Daichi still will not walk properly. Ren gets no forgiveness from him.
+3. **Arm (Ch 17-19).** Before deciding, Sasuke tries to do one small two-handed thing for someone else and cannot. After the arm grows, he drives the nail from Ch 12 alone, and does not let Ren watch.
+4. **Naruto and the arm (Ch 19).** Naruto is glad, then goes quiet: their matching injuries were something they shared, and he learns Ren went to Orochimaru for it.
+5. **Revival goal (Ch 24).** Ren counts the dead from the household rolls overnight, reaches a number, and writes it where Sasuke could find it. Sasuke finds it around Ch 44 and says nothing until the end.
+6. **Hikari (Ch 28).** The shell cracks while they are still mapping it. Waking her or losing her has to be decided in one page. She later asks who chose for her, and Ren cannot say she agreed.
+7. **Gaara (Ch 50).** Ren overstates what he can do to get the record. Gaara checks with Konoha, and Ren loses access until he says it was false.
+8. **Household.** One woman says no and means it for several chapters, over something a calendar cannot fix, such as whether her child is raised as an Uchiha heir. Keep the agreed marriage order.
+9. **Ending (Ch 56).** Ren reads the names in lane order. At one house River, or another survivor, asks whether that person would want to be woken. Sasuke says he would not call their parents back. Ren closes the register without agreeing, so the next book starts from a real split.
