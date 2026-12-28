@@ -4,25 +4,19 @@ Formerly titled *Ember of the Fallen Leaf*. This is the same Ren Uchiha crossove
 
 [Shared Naruto v1.6.0 and this novel’s AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
 
-- **Folder:** `ember-of-konoha`
-- **Status:** All four Saga I arc directions author-approved; all manuscripts remain unapproved. The author authorized a fresh rewrite of Arc I only. [Current Chapters 1–8 v0.5 review drafts](11-REVISION/ARC-01-REVISION-v0.5-INDEX.md). Drafting of later arcs remains paused. Saga II's family/Year 5 milestone is restored; future arcs remain in planning. See the [master chronology](08-CONTINUITY/MASTER-CHRONOLOGY.md).
-- **Format:** Naruto × DOTA: Dragon's Blood crossover serial
-- **Current manuscript:** The working 29-chapter baseline is organized into five production arcs under `07-CHAPTERS/`: Arc I (1–8), Arc II (9–12), Arc III (13–20), Arc IV (21–23), and Arc V (24–29). Chapter count is not a quota; arcs may expand or contract when the story requires it. The earlier Arc I v0.3 files in `07-CHAPTERS/` remain unapproved version history; the current replacement candidate is the revised v0.5 set in `11-REVISION/` on `rebuild/ember-arc-01`. Chapters 9–29 remain existing unapproved drafts and were not rewritten in this pass. All previous chapter approvals remain revoked. The v0.2 drafts remain in Git at 137afec. The earlier drafts are preserved under `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/`; the earlier pre-rebuild Chapters 1–6 remain in their separate archive.
+## Current reading draft
 
-- **Review status:** Author review pending for all chapters. The revised v0.5 Arc I drafts have writer checks and no independent pass; v0.4 remains preserved as a historical candidate. Prior v0.3 files remain unapproved, and are preserved separately from the fresh rewrite.
-- **Protagonist name:** **Ren Uchiha** (author-confirmed, 2026-12-08). Any occurrence of "Hikaru Uchiha" in source material is a naming inconsistency and must be corrected to Ren during migration.
+**[Chapters 1–56, Arcs I–VIII, v0.10](11-REVISION/CH01-56-v0.10/README.md)** · [Rebuilt Arc III](11-REVISION/CH01-56-v0.10/CHAPTER-0013.md) · [Revision notes and review responses](11-REVISION/CH01-56-v0.10/WRITER-REPORT.md) · [PR #63](https://github.com/umair-sqa/my-novels/pull/63)
 
-## Current work status
+Ren Uchiha is the protagonist of this Naruto × DOTA crossover serial. Hikari Uchiha is a separate historical character. The author confirmed Ren’s name on 8 December 2026. “Hikaru Uchiha” in older sources is a naming inconsistency.
 
-Review the [current Arc I v0.5 draft index](11-REVISION/ARC-01-REVISION-v0.5-INDEX.md) for all eight replacement chapters, plans, and writer reports. The Jōnin Council meets on Day 5 in Chapter 7 before the negotiated settlement and trial walk. The previous [v0.3 writer report](11-REVISION/ARC-01-WRITER-REPORT-v0.3.md) remains a historical record.
+**All manuscript chapters remain unapproved.** The author authorized revision through Chapter 56. Any future approval applies to the exact chapter version reviewed. Prior chapter approvals remain revoked. Approved story decisions and open questions are tracked in the [master chronology](08-CONTINUITY/MASTER-CHRONOLOGY.md) and the AU records.
 
-## Current approval state (2026-12-25)
-
-**UNAPPROVED — Chapters 1–29.** All prior chapter approvals have been revoked at the author's direction. Historical approval records are retained for audit history only; they do not confer current approval. Re-approval must apply to the exact reviewed manuscript version, chapter by chapter.
+The [v0.9 reading set](11-REVISION/CH01-56-v0.9/README.md), [Arc I v0.5](11-REVISION/ARC-01-REVISION-v0.5-INDEX.md) and [earlier writer report](11-REVISION/ARC-01-WRITER-REPORT-v0.3.md) remain available for comparison. The Jōnin Council meets on Day 5 before the trial walk in Chapter 7.
 
 ## Project files
 
-- [Master roadmap — four sagas, 17 arcs](04-ARC-ROADMAP.md). The five existing production arcs retain Chapters 1–29. Future arc beats remain planning material, and their chapter counts are open.
+- [Master roadmap — four sagas, 17 arcs](04-ARC-ROADMAP.md). The five folders below preserve the earlier Chapters 1–29. Use the reading draft above for the current manuscript. Later chapter counts remain open.
 
 - [Arc I — The Stranger in a Wounded Village (Chapters 1–8)](07-CHAPTERS/ARC-01-STRANGER-IN-A-WOUNDED-VILLAGE/)
 - [Arc II — Names, Decisions, and Restitution (Chapters 9–12)](07-CHAPTERS/ARC-02-NAMES-DECISIONS-AND-RESTITUTION/)
@@ -58,9 +52,9 @@ Use the [Novel Prompt Book](https://github.com/umair-sqa/novel-prompt-book) and 
 
 ## Migration notes
 
-The previous active Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) were preserved byte-for-byte in `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/` before the v0.2 rewrite. New Arc I v0.3 drafts now occupy the active Arc I folder. They are not approved. The earlier pre-rebuild Chapters 1–6 remain preserved separately. Chapters 9–29 were not rewritten in this pass. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
+The previous active Arc I drafts (Chapters 1–6 v0.1 and Chapters 7–8 v0.5) were preserved byte-for-byte in `10-ARCHIVE/ARC-01-PRE-V0.2-2026-12-26/` before the v0.2 rewrite. The v0.3 drafts in the Arc I folder are historical. The earlier pre-rebuild Chapters 1–6 remain preserved separately. Ren Uchiha is the confirmed protagonist name; Hikari Uchiha is a separate historical character.
 
 
 ## Shared universe references
 
-This crossover pins the shared [Naruto reference library](../../00-SHARED-UNIVERSES/naruto/README.md) and [DOTA: Dragon's Blood reference library](../../00-SHARED-UNIVERSES/dota-dragons-blood/README.md). Crossover chronology, character adaptations, cosmology, power-system interactions, cross-world travel and unresolved conflicts belong to this project's adaptation layer. Flag conflicts; do not invent automatic reconciliations.
+This crossover pins the shared [Naruto reference library](../../00-SHARED-UNIVERSES/naruto/README.md) and [DOTA: Dragon's Blood reference library](../../00-SHARED-UNIVERSES/dota-dragons-blood/README.md). Crossover chronology, character adaptations, cosmology, power-system interactions, cross-world travel and unresolved conflicts belong to this project's adaptation layer. Flag conflicts and leave reconciliation to the author.
