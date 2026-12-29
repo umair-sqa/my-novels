@@ -9,3 +9,4 @@
 - Draft v0.6 applied these, plus audit fixes (Flying Thunder God already exists, one dream rule, specialist training order), then was split into the numbered files here.
 - AUTHOR: seven-arc plan added. Uzumaki operation is theft only; specialists fight; only Madara knows the goal; the Ten-Tails emerges too fast for anyone to respond.
 - AUTHOR: Madara keeps and wields the Nine-Tails weapon, leaving eight specialists. The Senju and Uzumaki hold back because the Uchiha are no direct threat and fighting Madara is too costly.
+- AUTHOR: Nine-Tails Armour combining with Susanoo; Uchiha Sage Mode; great battle in which Tobirama dies and Hashirama is spared but loses his sage power to Madara.

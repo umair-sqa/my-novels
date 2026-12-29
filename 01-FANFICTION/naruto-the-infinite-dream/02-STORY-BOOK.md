@@ -20,6 +20,10 @@ Franchise baseline: broad Naruto lore (manga, novels, anime, databooks and other
 12. Madara keeps and wields the Nine-Tails weapon himself. Eight specialists hold the other eight beasts. This replaces the older wording about nine specialists.
 13. The Senju and Uzumaki do not act against the Uchiha because the Uchiha are not a direct threat. Only Hashirama can fight Madara, and that fight cannot be taken lightly while the Uchiha hold several tailed beasts, the Nine-Tails among them.
 
+14. The Nine-Tails weapon is an armour that Madara can combine with his Susanoo. The combined form has no eye strain, time limit or cracking.
+15. There is an Uchiha Sage Mode with its own eye stages. Other Uchiha can use it. Madara needs Hashirama's sage power for full strength.
+16. In the great battle Madara kills Tobirama, takes Hashirama's sage power and spares Hashirama.
+
 ## Not yet confirmed (PROPOSED)
 
 - Tobirama's Flying Thunder God slash is what wounds Izuna (assumed from canon).

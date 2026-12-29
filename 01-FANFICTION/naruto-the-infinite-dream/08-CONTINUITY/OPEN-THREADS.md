@@ -26,6 +26,10 @@ Nothing here is approved by implication.
 
 15. What cover story do the inner circle and specialists follow, and what are they told when the weapons are dismantled?
 
+16. How do other Uchiha gain Sage Mode without Hashirama's cells, and how many can use it?
+17. How does Madara take the sage power before he has the Rinnegan? PROPOSED: the Gunbai absorbs it.
+18. Does Hashirama lose Sage Mode for good, and why does Madara spare him?
+
 ## Remaining development tasks
 
 ## 32. Remaining Development Tasks

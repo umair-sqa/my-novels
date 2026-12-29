@@ -308,29 +308,16 @@ Capabilities:
 - Dual-weapon proficiency.
 - Strong spatial awareness.
 
-### 11.9 Kurama — Seal-Capacitor Chakra Gauntlets
+### 11.9 Kurama: The Nine-Tails Armour
 
-**AUTHOR update:** Madara wields the Nine-Tails weapon himself. No specialist is assigned to it. Where the text below speaks of the wielder, it means Madara.
+The armour and its combination with Susanoo are AUTHOR. Madara wields it himself. That it replaces the earlier Seal-Capacitor Chakra Gauntlets, and the build and forms below, are PROPOSED.
 
-**Weapon:** Seal-Capacitor Chakra Gauntlets.
+- **Build:** plate armour in the old Uchiha war style, with a Hashirama-wood core behind the breastplate, a Yin Seal capacitor on the back and sealing channels down the arms.
+- **Guarded form:** a thin Nine-Tails chakra cloak. The arm plates keep the gauntlets' compression and shockwaves.
+- **Released form:** chakra tails or arms extend from the armour.
+- **Combined form:** Kurama takes the shape of the full fox, and Madara's Perfect Susanoo forms over it as armour and blade.
 
-**Combat identity:** High-output close combat and chakra compression.
-
-Capabilities:
-
-- Chakra absorption and storage.
-- Chakra compression.
-- Controlled high-output discharge.
-- Reinforced punches.
-- Chakra shockwaves.
-- Rapid sealing-formula deployment.
-
-**Specialist requirements:**
-
-- Exceptional chakra reserves.
-- Outstanding chakra control.
-- Strong physical conditioning.
-- High compatibility with Kurama's chakra.
+**Combined form (AUTHOR):** no eye strain, because Madara has Eternal eyes. No time limit. The armour does not crack while the Nine-Tails and Susanoo are combined. This overrides the general weapon limits in section 13.
 
 ## 13. Universal Limitations
 
@@ -458,6 +445,18 @@ This prevents Madara from skipping the entire preparation period by absorbing ch
 The Gunbai is therefore a catalyst and processing instrument, not an unlimited chakra generator.
 
 ## 15. Hashirama-Cell Integration and Sage Body
+
+### Uchiha Sage Mode (AUTHOR)
+
+Other Uchiha can use it too. Madara needs Hashirama's sage power as well to reach full strength.
+
+| Stage | Eyes |
+|---|---|
+| Sage Mode | Black sclera, white iris |
+| With Sharingan | The white iris turns red, as a normal Sharingan |
+| With Mangekyo | The black sclera turns purple, an omen of the Rinnegan |
+
+PROPOSED: a faint pupil so the white eyes do not read as Byakugan; the stage senses nature energy and adds strength and durability; Madara learns it after his Sage Body stabilises in Year 11.
 
 Madara already possesses Indra's chakra.
 

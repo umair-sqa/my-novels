@@ -24,6 +24,12 @@ The Uchiha hunt the tailed beasts. Instead of creating Jinchuriki, Madara seals 
 
 The Gunbai absorbs and stores tailed-beast chakra. Combined with Hashirama's cells, it produces the Six Paths chakra that awakens the Rinnegan.
 
+#### The great battle (AUTHOR)
+
+Madara kills Tobirama in revenge for Izuna. He then fights an enraged Hashirama, takes Hashirama's sage power and does not kill him.
+
+PROPOSED: it closes Arc V, between Years 11 and 17, before the Rinnegan. Madara fights with his Sage Mode and the Nine-Tails Armour. Hashirama fights with his own Sage Mode. The loss explains why nobody can stop Madara in Arc VI, and his survival allows his dream in section 21.1.
+
 ### Arc VI: The False God (Years 19 to 20)
 
 Madara summons the Demonic Statue, transfers all nine beasts and becomes the Jinchuriki of the Ten-Tails. The Uchiha have held the beasts for years and the Rinnegan is the last missing piece, so once he has it the change is sudden and massive. The Ten-Tails emerges complete, leaving almost no time to respond. No alliance forms and no army marches. The world is divided, busy with its own wars and unaware of what is happening. The Senju and Uzumaki also hold back earlier: the Uchiha are not a direct threat, and only Hashirama could fight Madara, at great risk while the Uchiha hold the beasts.

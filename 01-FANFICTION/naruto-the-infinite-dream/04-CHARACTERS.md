@@ -241,6 +241,8 @@ Some beasts may develop grudging respect for their wielders. Others remain hosti
 
 ## 23. Hashirama Senju
 
+**AUTHOR update:** the decisive confrontation is the great battle in `05-STORY-STRUCTURE.md`. It replaces the optional late attempt to stop the Ten-Tails reconstruction described below.
+
 Hashirama evolves from an optimistic rival into a burdened guardian.
 
 His early defeat and permanent injury force him to reconsider the world around him.
@@ -256,6 +258,8 @@ A late-story confrontation may occur when Hashirama attempts to stop the Ten-Tai
 He narrowly fails.
 
 ## 24. Tobirama Senju
+
+**AUTHOR update:** Madara kills Tobirama in the great battle, in revenge for Izuna.
 
 Tobirama becomes the sharpest investigator in the AU.
 
