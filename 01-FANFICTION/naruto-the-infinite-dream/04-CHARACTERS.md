@@ -259,7 +259,7 @@ He narrowly fails.
 
 ## 24. Tobirama Senju
 
-**AUTHOR update:** Madara kills Tobirama in the great battle, in revenge for Izuna.
+**AUTHOR update:** Madara kills Tobirama in the great battle, for Izuna. He did not seek it out; he took the chance when it came.
 
 Tobirama becomes the sharpest investigator in the AU.
 
