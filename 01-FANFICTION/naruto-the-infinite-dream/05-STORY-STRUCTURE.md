@@ -26,7 +26,7 @@ The Gunbai absorbs and stores tailed-beast chakra. Combined with Hashirama's cel
 
 #### The great battle (AUTHOR)
 
-Madara kills Tobirama in revenge for Izuna. He then fights an enraged Hashirama, takes Hashirama's sage power and does not kill him.
+The encounter is unplanned. Madara kills Tobirama in revenge for Izuna. He then fights an enraged Hashirama, takes Hashirama's sage power and does not kill him.
 
 PROPOSED: it closes Arc V, between Years 11 and 17, before the Rinnegan. Madara fights with his Sage Mode and the Nine-Tails Armour. Hashirama fights with his own Sage Mode. The loss explains why nobody can stop Madara in Arc VI, and his survival allows his dream in section 21.1.
 

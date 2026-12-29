@@ -22,7 +22,7 @@ Franchise baseline: broad Naruto lore (manga, novels, anime, databooks and other
 
 14. The Nine-Tails weapon is an armour that Madara can combine with his Susanoo. The combined form has no eye strain, time limit or cracking.
 15. There is an Uchiha Sage Mode with its own eye stages. Other Uchiha can use it. Madara needs Hashirama's sage power for full strength.
-16. In the great battle Madara kills Tobirama, takes Hashirama's sage power and spares Hashirama.
+16. The great battle comes from an unplanned encounter. In it Madara kills Tobirama, takes Hashirama's sage power and spares Hashirama.
 
 ## Not yet confirmed (PROPOSED)
 
