@@ -24,6 +24,8 @@ Franchise baseline: broad Naruto lore (manga, novels, anime, databooks and other
 15. There is an Uchiha Sage Mode with its own eye stages. Other Uchiha can use it. Madara needs Hashirama's sage power for full strength.
 16. The great battle comes from an unplanned encounter. Madara does not hunt for revenge, but takes the chance when it arrives and kills Tobirama, takes Hashirama's sage power and spares Hashirama.
 
+17. The Arc I flow in `06-FULL-OUTLINE.md`.
+
 ## Not yet confirmed (PROPOSED)
 
 - Tobirama's Flying Thunder God slash is what wounds Izuna (assumed from canon).
@@ -146,7 +148,7 @@ This preserves the distinction between what Madara knows at the beginning and wh
 - The Uzumaki clan possesses exceptional sealing knowledge.
 - Madara attacks its weakened outer archive during the Hashirama–Mito wedding period.
 - The operation is a surgical infiltration rather than an assault on the entire island fortress.
-- Some Uzumaki are killed, but the clan survives.
+- The operation is theft only, and the clan survives.
 - Madara steals sealing knowledge necessary for his weapon programme.
 
 ### 2.7 Black Zetsu

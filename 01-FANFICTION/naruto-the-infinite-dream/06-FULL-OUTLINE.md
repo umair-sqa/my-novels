@@ -1,3 +1,36 @@
 # Full Outline
 
-Not started. It waits for the Arc 1 flow.
+## Arc I: The Revelation
+
+The flow is approved by Umair (AUTHOR). Chapter titles are working titles and chapter breaks may move. About 11 chapters, Year 0 to 1.
+
+| Ch | Working title | What happens | Madara's thought or turn |
+|---|---|---|---|
+| 1 | Buried Today | At home, the night of Izuna's burial. Madara sits in the dark, his new eyes still bandaged. The burial and the fight come back in pieces. | Why is Izuna dead and I am not? |
+| 2 | News from the Mine | Two feudal lords fight over an iron mine; one hired the Uchiha, the other the Senju. A smaller force still holds the war camp, and Tobirama is breaking its lines. The bandages come off. | Without Izuna, who stops Tobirama? |
+| 3 | Come Home | Madara orders everyone home and abandons the mission. The lord is furious, the clan loses pay and face, and some call their leader weak. | The clan thinks he is protecting them. |
+| 4 | Beneath the Shrine | He goes to Naka Shrine to be alone and reads the tablet. | A first glimpse of another way. |
+| 5 | The Elder's Table | A meal with a grieving elder. A boy too young to fight is being armed. | Could a strong Uchiha clan have saved Izuna? |
+| 6 | The Answer | He returns to the shrine. | A strong clan only draws stronger enemies, a village would only make bigger armies, and the tablet's way needs Senju power. |
+| 7 | Four Each | Madara travels with a team of four to end the contract in person. Hashirama hears the Uchiha are giving up the mine, hopes for peace and sets out with his own four, Tobirama among them. The angry lord learns that the Senju camp is weakly held and moves on it. Black Zetsu made sure he learned it, unseen. | |
+| 8 | The Crossing | Word of the attack reaches Tobirama, and Hashirama sends him back by Flying Thunder God. The teams meet at a river crossing. The escorts clash and pull each other away, leaving the two leaders alone. | |
+| 9 | What Peace? | Hashirama offers peace. Madara refuses, and the battle begins. | His brother is dead, the last of them. There is nothing to talk about. |
+| 10 | The Arm | Madara takes Hashirama's arm and leaves him alive. Tobirama, having beaten the raiders, returns through a mark Hashirama carries: in time to save his brother, too late for the arm. | |
+| 11 | What He Carried Home | Madara brings the arm home and begins ending the other contracts. | Only he knows why. |
+
+### Key exchange (sketch, not chapter text)
+
+- Hashirama: it can end here, and no more brothers have to die.
+- Madara: what is there to talk about, and what peace? His brothers are dead, and Izuna was the last.
+- Hashirama: he has buried brothers too.
+- Madara: Hashirama still has one, and that one killed his. Hashirama has no answer.
+
+### Keep in view
+
+- Madara does not send for Hashirama. He is too proud, and Hashirama would not come alone.
+- Black Zetsu only passes information. A later clue can be an informant nobody can name.
+- Tobirama survives this arc. He dies in the great battle.
+
+## Later arcs
+
+Not outlined yet. See `05-STORY-STRUCTURE.md`.
