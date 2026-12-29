@@ -196,7 +196,7 @@ Sasuke reached him before the samurai had loosened their grip.
 
 The samurai lowered Shinjirō into a chair. Sasuke caught his shoulder when his weight slipped sideways.
 
-"Kurogane's marching," Shinjirō said. The words came out in pieces, with breath between them. "Three days ago. A hundred with him. The man in the gray coat brought steel, spearheads, swords. The captain said the talks would sign away the land's only shield while sixty of Cloud's sat on our step."
+"Kurogane's marching," Shinjirō said. The words came out in pieces, with breath between them. "Three days ago. A hundred counting him. The man in the gray coat brought steel, spearheads, swords. The captain said the talks would sign away the land's only shield while sixty of Cloud's sat on our step."
 
 He dragged in air.
 
@@ -224,7 +224,7 @@ Darui was right.
 
 Sasuke felt the whole flight waiting behind his eyes: the armor rising, the wings opening, a long violet line across the southern sky, the border by dusk. A hundred of his own people with steel in their hands. Sixty of Cloud's. Somewhere between them, a man in a gray coat who wanted exactly this.
 
-He could be there before the first spear struck. He could put Kurogane on the ground and tear every weapon from the hands of his men. He could make the whole road quiet before the next hour.
+If the lines still held, he could reach them in time. He could put Kurogane on the ground and tear every weapon from the hands of his men. He could make the whole road quiet by dark.
 
 His fingers dug into Shinjirō's shoulder.
 

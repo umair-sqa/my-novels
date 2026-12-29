@@ -12,7 +12,7 @@ The Leaf's treaty grain was due on the third. On the third, the road north staye
 
 Gray light fell through the stable door. Karin stood by the grain stacks with her breath showing.
 
-"Seventy sacks at harvest. Fifty-six this morning. Two hundred and thirty-one mouths." She pushed her glasses up with one knuckle. "If the wagons come inside ten days, we're fine. Twenty days, people go hungry. If the passes close, we eat the seed, and then there's nothing to put in the ground in spring."
+"Seventy sacks at harvest. Fifty-six left this morning. Forty-six are for spring planting." Karin pushed her glasses up with one knuckle. "Those ten sacks of millet are all we've got to feed two hundred and thirty-one mouths. If the wagons come inside ten days, we're fine. Twenty days, people go hungry. If the passes close, we eat the seed, and then there's nothing to put in the ground in spring."
 
 Sasuke followed her eyes to the other stack. Ten sacks sat a little apart. In October the Grass families had cut wild millet off the unclaimed strips past the last tent stakes, inside the eastern treaty line, and Kurogane Hōsen had carried the sacks into the common store himself, with half the land watching.
 

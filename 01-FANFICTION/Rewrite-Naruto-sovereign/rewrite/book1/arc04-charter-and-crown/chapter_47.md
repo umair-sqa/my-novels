@@ -1,6 +1,6 @@
 # Chapter 47: Inspection
 
-*April. Kōgetsu.*
+*April. Kōgetsu, while Sai was on the Rivers road.*
 
 Darui had been told to count everything, so he started with the goats.
 
@@ -50,7 +50,7 @@ They walked the common fields first. Twenty-two Grass men were spread along the 
 
 "Those are the spearmen," Hōjō said under his breath.
 
-"I know who they are." Darui watched the nearest man put his back into the ground. "They're paying a fine for coming at you. Write that down, captain. It's a better number than sixty."
+"I know who they are." Darui watched the nearest man put his back into the ground. "They're working off their sentence for coming at you. Write that down, captain. It's a better number than sixty."
 
 One of the Grass men straightened, saw the Cloud on Hōjō's forehead plate, and went red to the ears. Then he bent back to the furrow and swung harder.
 
@@ -70,7 +70,7 @@ Darui looked over the rows. There were no spears leaning against the fence, no b
 
 "He can."
 
-"Even before the fine is paid?"
+"Even before the day's work is done?"
 
 Sasuke turned his head. "You want to keep them here?"
 
@@ -118,11 +118,11 @@ Afterward Kenzō opened a ledger for him on the yard bench. It was bound in old 
 
 "Four people made that wall over the meadow?"
 
-"Four people made it. Four people spent a week flat on their backs after."
+"Four people made it. It cost all four of us a week of training."
 
 Darui looked at the names. "How long before there are more?"
 
-"Depends who's patient. Purple takes years. I've watched men quit at Yellow because they wanted it by summer." Kenzō tucked the book under his arm. "We publish the roll. Every season. Every name. Your village can read it on the toll board like everyone else."
+"Depends who's patient. It took us months to reach Purple. I've watched men quit at Yellow because they wanted it by summer. We publish the roll. Every season. Every name. Your village can read it on the toll board like everyone else."
 
 "And the barrier?"
 
@@ -242,7 +242,7 @@ Darui leaned forward, elbows on his knees. "You know he's going to ask about the
 
 "Then tell him what you saw."
 
-"I saw four people hold it. I saw a whole meadow underneath it. I saw four people fall down afterward."
+"Our watcher saw four people hold it over a whole meadow. All four fell afterward."
 
 "That's what happened."
 
@@ -318,7 +318,7 @@ Kurogane set the lantern down. He hadn't lit it. The stranger glanced at it and 
 
 The stranger smiled and brushed apple skin from his sleeve.
 
-"Sixty Cloud on your doorstep. Your king goes north to the snow next week to sign away the wall you raised, and he'll leave you a fence and a rule that says nobody carries a spear to the stone." He patted the canvas beside him. "Somebody on this land should be able to hold a road, captain. Since nobody else seems to want to."
+"Sixty Cloud on your doorstep. Your king goes north to the snow in a few days to sign away the wall you raised, and he'll leave you a fence and a rule that says nobody carries a spear to the stone." He patted the canvas beside him. "Somebody on this land should be able to hold a road, captain. Since nobody else seems to want to."
 
 Kurogane looked past him toward the camp. The fires were low. A sentry walked the far edge with his spear held upright, keeping to the path. Nobody had called him out.
 
@@ -368,7 +368,7 @@ The captain's hand tightened on the canvas. The spearheads shifted softly in the
 
 Kurogane let the canvas fall.
 
-"Your men are in the fields tomorrow," the stranger said. "A day's labor, under a Rain woman with a stick. The founder made sure every one of them paid in public. He'll do the same to you if you stand outside his line."
+"Your men were in the fields today," the stranger said. "A day's labor, under a Rain woman with a stick. The founder made sure every one of them paid in public. He'll do the same to you if you stand outside his line."
 
 "He hasn't asked me to stand anywhere."
 

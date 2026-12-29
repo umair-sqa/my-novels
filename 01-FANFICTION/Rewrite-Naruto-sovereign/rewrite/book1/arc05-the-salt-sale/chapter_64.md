@@ -4,7 +4,7 @@
 
 On the deckhouse table of the Shiohama, under one hanging lamp in the dark of the new moon, the chest was smaller than Naruto had expected.
 
-It sat at the head of the long table under a hanging lamp, iron-banded, black with age, about the length of a little kid's sleeping mat. White wax had been pressed into every seam until the lid and the body were one lump. Forty years of names, Kanoe had written in her invitation. Every person who had ever paid one of her houses for another person.
+It sat at the head of the long table, iron-banded, black with age, about the length of a little kid's sleeping mat. White wax had been pressed into every seam until the lid and the body were one lump. Forty years of names, Kanoe had written in her invitation. Every person who had ever paid one of her houses for another person.
 
 Forty years should have needed a bigger box. Naruto kept wanting to measure it with his hands.
 
@@ -14,7 +14,7 @@ Kanoe stood beside it with her fingers laced in front of her coat. At her should
 
 She laid the rules out flat. Three rounds. Each party would write its figure on a slip, fold it, and pass it to her hand. After each round she'd announce the top figure and nothing else, no name, no other numbers. Whoever stood highest after round three took the chest, whole and sealed. Safe passage for everyone aboard until sunrise. Silence about the buyer, forever.
 
-"One more thing." She lifted a little stack of loose sheets off the chest's lid. "Before we start, every party reads one sheet from the books. Yours, and nobody else's. The corners are marked." Her mouth curved very slightly. "It helps people decide what they're worth."
+"One more thing." She lifted a little stack of loose sheets off the chest's lid. "Before we start, a sheet from the books for each village and one for our private bidder. Yours, and nobody else's. The corners are marked." Her mouth curved very slightly. "It helps people decide what they're worth."
 
 She walked the table with them herself.
 

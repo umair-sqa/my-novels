@@ -74,11 +74,11 @@ Hōjō turned his empty wooden bowl slowly between both palms.
 
 ---
 
-At Iron, a hawk dropped out of the cold sky each dusk. Mifune ordered every message slip opened aloud at the long table before a single clause moved forward.
+At Iron, the first hawk came at dawn. After that, one came each dusk. Mifune ordered every message slip opened aloud at the long table before a single clause moved forward.
 
 Sasuke listened standing by the tall window, cold glass near his shoulder, eyes tracking the white road south.
 
-On the first evening, the clerk read out the news: Grass and Cloud squared across the snow, and a bleeding envoy parked between them. Heat climbed behind Sasuke's collar. His fingers dug against the timber sill. One flash of speed down the pass, and he could scatter both lines before midnight and drag Kurogane back to the yard by his coat.
+On the first morning, the clerk read out the news: Grass and Cloud squared across the snow, and a bleeding envoy parked between them. Heat climbed behind Sasuke's collar. His fingers dug against the timber sill. One flash of speed down the pass, and he could scatter both lines before midnight and drag Kurogane back to the yard by his coat.
 
 Doing it meant showing every Kage in this hall an armed force answering to one man's fist.
 
@@ -114,7 +114,7 @@ Konoha would put no lock on Akane. Mist would never reach for Suzu or Yuzu, and 
 
 Minato signed for Konoha first in one clean, quick stroke. Beside him, Koharu pinched the brush and filled the ruled dissent box in neat small characters. She stayed bent forward after finishing, reading every word back to herself.
 
-Sasuke stepped to the table last and took the brush. He drove his seal down hard enough to dent the blotter pad beneath the paper.
+Sasuke stepped to the table last and signed his name. He drove his seal down hard enough to dent the blotter pad beneath the paper.
 
 Rolling the settlement tight, he tied the cord and marched out through the doors before a single Kage stood up.
 

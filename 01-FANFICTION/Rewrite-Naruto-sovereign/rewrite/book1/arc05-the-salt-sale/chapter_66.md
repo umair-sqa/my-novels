@@ -8,7 +8,7 @@ The sea was black and loud, and Naruto ran across it on chakra, flat out.
 
 The white boat had a fifty-stroke lead. Its oarsman was pulling hard now, no longer the patient rower of the evening, and the man in wool sat upright in the stern with his gloved hands on his knees. Between the boat and Naruto, three heads bobbed in the swell. The porters were swimming for it.
 
-The first porter reached the gunwale and got an arm over. The oarsman hauled him in by the collar without missing a stroke.
+The first porter reached the gunwale and got an arm over. The oarsman hauled him in by the collar, then took up his oars again.
 
 Naruto put on speed. Spray came off his sandals in sheets.
 
@@ -70,7 +70,7 @@ She caught sight of Naruto and lifted her free hand.
 
 The physician sat very straight. His long hands were folded inside the blanket.
 
-"You're both coming to the barge," Sakura said, more to him than to Naruto. "Then you're coming to Iron, and you're going to tell a court exactly what you fitted, and for whom, and what they paid."
+"You're coming to the barge," Sakura said, more to him than to Naruto. "Then you're coming to Iron, and you're going to tell a court exactly what you fitted, and for whom, and what they paid."
 
 "They paid. I did the work," the old man said.
 
@@ -194,7 +194,7 @@ It asked the land's bench to hear Kanoe's case in the open, at a public sitting,
 
 "My village has tried its own people in cellars for a long time," Funayama said, his eyes still on the page. "It found out what that costs. I'd like to watch it done in the daylight once."
 
-Sasuke went through it slowly, start to finish, and a second time. He creased it in half and laid it on top of the packet.
+Sasuke went through it slowly, start to finish, and a second time. He creased it in half and handed it back to Funayama.
 
 ---
 

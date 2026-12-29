@@ -66,7 +66,7 @@ Kenzō sat with his elbows on his knees and his hands loose between them. He had
 
 "Yes," said Mori. "That's what makes it hard."
 
-Mori took the pen from behind his ear. He wrote a short order, naming Kurogane and the hundred men who had crossed the border stone. They would answer before the court on the king's return. Until then, their weapons would remain sheathed, and nobody from Kōgetsu would carry steel past the stone.
+Mori took the pen from behind his ear. He wrote a short order, naming Kurogane and the other ninety-nine men who had crossed the border stone. They would answer before the court on the king's return. Until then, their weapons would remain sheathed, and nobody from Kōgetsu would carry steel past the stone.
 
 Okabe read it once and changed one word. The judges signed. Kenzō and Tane added their names as council witnesses.
 
@@ -84,7 +84,7 @@ He stared down at her.
 
 Kenzō opened his mouth, then shut it again.
 
-"Akane will want to come," said the clone from beside the stove. "She said if anybody goes to the field, she's going."
+"Akane will want to come," said the clone from beside the stove. "You know she'll come."
 
 "Of course she did," said Tane.
 
@@ -148,7 +148,7 @@ He turned back toward the field.
 
 "I know."
 
-"And sixty more across the stone."
+"And sixty more facing them."
 
 "I know that too."
 
@@ -160,7 +160,7 @@ Naruto's eyes dropped to her hand. She let go.
 
 He stared toward the field again. The two companies were still there. He could feel their chakra from the riverbank, packed close together, rising and falling with each movement. He had spent the night keeping them apart. If he left now, someone else would have to stand between them.
 
-"All right," he said. "I stay with the field. You go back and tell Sasuke what you found."
+"All right," he said. "I stay with the field. You go back and send word to Sasuke about what you found."
 
 Karin searched his face.
 
@@ -272,11 +272,11 @@ A Cloud shinobi shifted his spear.
 
 Naruto turned toward him. His jaw was tight, and the dirt on his cheek had dried in a dark streak.
 
-"And I'm looking at a hundred men who put their weapons down long enough to listen. Don't make me choose which side I stand on."
+"And I'm looking at a hundred men who kept their swords sheathed long enough to listen. Don't make me choose which side I stand on."
 
 The Cloud shinobi glanced toward Hōjō. The captain gave one short nod.
 
-Naruto turned back across the field. Kurogane's men were still in their ranks, the red banners hanging over them. Kurogane lowered himself into the slush and laid the sword across his knees. Rank by rank the men sat down with him.
+Naruto turned back across the field. Kurogane's men were still in their ranks, the red banners hanging over them. Kurogane lowered himself into the slush and laid the sword across his knees. Rank by rank the men sat down with him. Tane pointed to a strip of snow behind the ranks. "Stack your steel there before dark."
 
 "Good," Naruto said. "Keep it that way."
 
@@ -336,7 +336,7 @@ Naruto turned the slip over, hunting for more, and found nothing.
 
 "Read them," said Tane.
 
-Kurogane had come over from his line. He stood at the edge of the firelight with the sword still across his hands, because he hadn't put it down all afternoon.
+Kurogane had come over from his line. He stood at the edge of the firelight with the sword back in his hands.
 
 Naruto read it out.
 

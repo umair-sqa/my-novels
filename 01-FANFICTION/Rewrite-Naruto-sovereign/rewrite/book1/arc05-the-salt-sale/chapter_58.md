@@ -138,7 +138,7 @@ The real one stood by the desk with ink on his chin.
 
 "Then put it on the desk and leave."
 
-They went out of the window one after another into the snow. Minato watched them go with his tea in his hand.
+Five went out of the window one after another into the snow. Minato watched them go with his tea in his hand.
 
 Two days later, at noon, five clones in five countries handed over five scrolls and popped. Their memories landed in Naruto's head one after another, five strange desks and five sets of hands, and he had to sit down on the windowsill. The sixth clone handed its copy to his father across the desk, bowed badly, and popped.
 
@@ -146,7 +146,7 @@ At two, the council met. Homura stood and moved that the Leaf's seal be struck f
 
 Minato let him finish. Then he pulled a clean sheet off the pile and wrote one line on it, in front of everyone, in his clean quick hand.
 
-*The joint envoy's letter rests on the Hokage's word alone. It stays as written.*
+*The Leaf's seal on the joint envoy's letter rests on the Hokage's word alone. It stays as written.*
 
 He signed it and passed it down the table. Homura read it. He sat down.
 
