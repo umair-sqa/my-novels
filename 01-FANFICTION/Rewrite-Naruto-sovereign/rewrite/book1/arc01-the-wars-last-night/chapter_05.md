@@ -164,8 +164,8 @@ Madara's brows drew slowly together. He kept his back to it and listened, every 
 
 It rose to one knee. It wavered there.
 
-He heard, very faintly, on the still air, a voice. Hoarse. Cracked. Saying something he could not make out. Saying it again, louder, a shout meant to wake someone.
-
 Then the flame rose the rest of the way.
 
-Behind him, Naruto got up.
+He heard, very faintly, on the still air, a voice. Hoarse. Cracked. Saying something he could not make out. Saying it again, louder, a shout meant to wake someone.
+
+Behind him, Naruto was on his feet.

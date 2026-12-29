@@ -154,7 +154,7 @@ Sasuke lifted his right hand partway toward Natsu's head, stopped, and laid the 
 
 Natsu waited.
 
-"I'm keeping all nine of you here, under my roof," Sasuke said. "Akane, Ren, Hotaru, you, Kaito, Suzu, and the rest when they come home. I'm raising you on this land. Nobody at that fire decides who counts. And I'll tell you the truth about where you came from, every time you ask."
+"I'm keeping all nine of you here, under my roof," Sasuke said. "Akane, Ren, Hotaru, you, Kaito, Shun, Suzu, and the rest when they come home. I'm raising you on this land. Nobody at that fire decides who counts. And I'll tell you the truth about where you came from, every time you ask."
 
 Natsu blinked twice. His eyebrows came down, his lips pressed together, and for a long moment he stared at the front of Sasuke's coat.
 

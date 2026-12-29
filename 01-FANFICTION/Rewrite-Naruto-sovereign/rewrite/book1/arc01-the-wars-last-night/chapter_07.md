@@ -96,7 +96,7 @@ Naruto staggered. Light flared all over his body, orange and gold, so bright tha
 
 Whatever answered him, Sasuke didn't hear it. Naruto laughed, a cracked wet sound, and scrubbed his arm across his face.
 
-The other beasts lingered a moment longer in the sky. Then they broke apart, each one into a long ribbon of color, and streamed away in nine directions over the hills, and were gone.
+The other beasts lingered a moment longer in the sky. Then they broke apart, each one into a long ribbon of color, and streamed away in eight directions over the hills, and were gone.
 
 Madara opened his eyes.
 

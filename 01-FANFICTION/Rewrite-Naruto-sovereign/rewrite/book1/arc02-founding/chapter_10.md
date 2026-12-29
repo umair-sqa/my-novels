@@ -106,7 +106,7 @@ Naruto paced back and forth past a stack of flour crates, gripping the second dr
 
 Sasuke shoved hard off the pole. Before Naruto blinked, Sasuke snatched the rolled paper clean out of his fist and slammed his palm down onto the top flour crate. Dry cedar split with a sharp crack down the corner strip.
 
-Rings flashed pale across both of Sasuke's dark eyes, held one sharp heartbeat, then blinked back black. His free hand hovered off his hip, fingers stiff and curled, wanting something solid to push.
+Pale rings flashed in Sasuke's left eye. One sharp heartbeat, and the eye went black again. His free hand hovered off his hip, fingers stiff and curled, wanting something solid to push.
 
 "With what?" Sasuke said, inches from Naruto's chin. "You've got a fox half asleep. I can't hold Susanoo for ten breaths. Gai can't walk. Last time he beat us both, and you were standing right beside me."
 

@@ -228,7 +228,7 @@ Out across the gray roofs rose the stone faces carved along the cliff. Only one 
 
 ---
 
-That evening a fresh sheet went up beside the ruling. Okabe nailed it to the toll board himself while the land gathered in the dusk. Tane, Ukai, and Kenzō stood close beside him, and Mori held the lamp high.
+Back on Kōgetsu, on the evening of the ruling, a fresh sheet went up beside the ruling. Okabe nailed it to the toll board himself while the land gathered in the dusk. Tane, Ukai, and Kenzō stood close beside him, and Mori held the lamp high.
 
 It hung next to the Ordinance, the bench's nine old notes, and the trust note gone soft at the edges from snow and rain.
 
@@ -236,7 +236,7 @@ It hung next to the Ordinance, the bench's nine old notes, and the trust note go
 
 *This land is bound by the ruling only because it agreed to be. Iron lent us a year. We have started a law in it. We are a long way from done.*
 
-*A letter from Gaara of the Sand: come spring, some four hundred of his market families plan to make the walk to us. Many mean to sign the roll.*
+*A letter from Gaara of the Sand: four hundred people are wintering in his outer market. When the passes open, many mean to walk to us. Some will ask to sign the roll.*
 
 *This land needs a written law.*
 

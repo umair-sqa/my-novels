@@ -38,7 +38,7 @@ Naruto's grin flashed, crooked and fierce. One of his orbs stretched into a blac
 
 Madara turned to meet him.
 
-Sasuke chose a stone six paces behind Madara, laid his left eye on it, and traded places.
+Sasuke chose a stone a step behind Madara, laid his left eye on it, and traded places.
 
 The world jumped. Heat, wind, and Madara's spine an arm's length away. Kusanagi was already lit. He cut low and hard across the back with all his weight behind it, and felt the blade bite.
 

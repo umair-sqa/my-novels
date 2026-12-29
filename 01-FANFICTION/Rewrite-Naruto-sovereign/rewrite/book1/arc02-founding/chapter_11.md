@@ -108,7 +108,7 @@ The last one dropped his knife in the grass and put up his hands.
 
 Sasuke stood there breathing. Blood ran down his arm and off his fingers, warm, steady. The girl had landed on her backside in the dirt, and she was staring up at him with her mouth open.
 
-He knew her. He had seen that bandaged hand on the second day, in a Grass tent, holding out a question.
+He knew her. On the third day after the war, in the medical line, that small bandaged fist had landed square in his palm.
 
 "Hibiki," he said.
 

@@ -60,7 +60,7 @@ Naruto's face opened wide at the mention of the houses. When the man named four 
 
 Sasuke crossed three paces of ash before the cord settled.
 
-The man flinched back half a step, boots skidding in loose grit. Sasuke's hand slammed shut over the wooden rod at the top of the open scroll and jerked the clerk forward an inch, while hot pressure flared behind Sasuke's lids. Pale rings flickered once across both dark eyes before he blinked them black again.
+The man flinched back half a step, boots skidding in loose grit. Sasuke's hand slammed shut over the wooden rod at the top of the open scroll and jerked the clerk forward an inch, while hot pressure flared behind Sasuke's left eye. Pale rings flickered there once before he blinked them away.
 
 The four chūnin froze under the empty poles. Nobody moved a finger toward a pouch.
 

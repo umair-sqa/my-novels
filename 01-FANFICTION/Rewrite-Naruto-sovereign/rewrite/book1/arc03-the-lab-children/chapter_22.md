@@ -242,9 +242,9 @@ If he walked back through Konoha's gates, those elders would stamp their ink ove
 
 Sasuke turned his chin away from Naruto's face and let his gaze settle on the black notch down the canyon.
 
-"We haven't pulled a single kid out of Rice yet," he said.
+"We haven't pulled a single kid out of those houses yet," he said.
 
-Naruto froze with both palms over the heat. "That's it? Thirty-six hours on the mud road and you hand me Rice Country?"
+Naruto froze with both palms over the heat. "That's it? Thirty-six hours on the mud road and you want to talk about the houses?"
 
 "At sunrise we go down to Orochimaru." Sasuke picked the squashed rice ball off his knee and bit through the last of it. "Get the address. Get those kids clear. Everything else waits till their boots touch Kōgetsu."
 
