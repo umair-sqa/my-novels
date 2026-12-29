@@ -62,7 +62,7 @@ The cave was hidden behind the third fall, where the river poured over the cliff
 
 Sasuke waited at the rim of the plunge pool before dawn and watched the water. All night Sai's ink rats had run in and out. The scroll was crowded with what they'd seen.
 
-Five guards. A sixth mat with nobody on it, where the runner belonged. Four children in a rear room. A cramped shaft climbing through the stone to a shelf above the fall. Across the roof of the main hall, a line of new tags that hadn't been there at midnight.
+Five guards. A sixth mat with nobody on it, where the runner belonged. The runner was still bound at the shed below, apart from the five upstairs. Four children in a rear room. A cramped shaft climbing through the stone to a shelf above the fall. Across the roof of the main hall, a line of new tags that hadn't been there at midnight.
 
 "They know," Sai said.
 
@@ -140,7 +140,7 @@ Another ducked under and came at his ribs with a short knife. Sasuke knocked it 
 
 A black flood of ink serpents rushed past Sasuke's shoulder and wound the third guard tight from ankles to chin.
 
-The fourth bolted for the rear room. Kōhei took him from the side at full speed, and both went over the edge into the pool. Only Kōhei surfaced, hauling the guard up by the scruff.
+The fourth bolted for the fall. Kōhei caught him at the lip, and both went through the curtain of water into the pool. Only Kōhei surfaced, hauling the guard up by the scruff.
 
 "He's breathing," Kōhei called.
 
@@ -192,7 +192,7 @@ The gray man stared at the ice, then at the boy ten paces away. His mouth opened
 
 The rim crumbled under his heel. He fell backward without a sound.
 
-Sasuke threw himself forward. Too far. Natsu was between them, and the giant was the only thing that could have reached the man in time, and Sasuke had given his word to leave it behind.
+Sasuke threw himself forward. Too far. His eye hunted for another loose block of ice. Bare rock. Only the giant could reach that far now, and Sasuke had given his word to leave it behind.
 
 Something answered from his right hand.
 
@@ -224,7 +224,9 @@ Natsu studied the root, then Sasuke, then the root again.
 
 Natsu considered that. He loosened the drawstring of his pouch, picked out one bent red bottle cap, and offered it up in both hands.
 
-Sasuke took it. "Your sweet-bun money?"
+"For a sweet bun," Natsu whispered.
+
+Sasuke took it. "You sure?"
 
 Natsu nodded. His fingers were still trembling.
 
@@ -306,6 +308,8 @@ Sasuke opened his hand. The bent red cap sat in his bloody palm.
 
 Natsu took it and counted again. His shoulders shook once. Then he laughed, a clear little burst that carried over the water.
 
+He tucked the bent cap away, fished out a second red one and slipped it into Sasuke's coat pocket. He patted the pocket twice.
+
 The smaller boy, the one who had covered his ears, stood beside the tall boy staring at the open sky. His mouth trembled. He tried to press it flat, and the sound came out anyway. Hotaru leaned against him with her fingers still wrapped around the tall boy's.
 
 Sasuke watched them. His mouth went slack, and the hard line between his brows eased for one breath.
@@ -316,7 +320,7 @@ Sasuke looked down at him. "Yes."
 
 ---
 
-By midmorning the sun was on the top fall and spray glittered over the wet stones. The Lantern's papers sat in the dry niche off the shaft, and the collapse had spared them.
+By midmorning the sun was on the top fall and spray glittered over the wet stones. Yamato climbed down from the shelf above the fall, testing each step with a root. At the bottom the hall was plugged solid with rock. The arch held. He braced it with timber and called up to Seri. The papers in the niche were dry.
 
 Seri went through them first, as agreed, and took every sheet that bore a Taki name. Sai sat cross-legged at the foot of the shaft with a lamp and read the rest alone. The others tallied the rescued and wrapped burns. Sakura stayed beside the boy with the broken leg.
 

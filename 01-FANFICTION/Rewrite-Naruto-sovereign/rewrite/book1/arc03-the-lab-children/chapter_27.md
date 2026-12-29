@@ -14,7 +14,7 @@ Gray light fell through the stable door. Karin stood by the grain stacks with he
 
 "Seventy sacks at harvest. Fifty-six this morning. Two hundred and thirty-one mouths." She pushed her glasses up with one knuckle. "If the wagons come inside ten days, we're fine. Twenty days, people go hungry. If the passes close, we eat the seed, and then there's nothing to put in the ground in spring."
 
-Sasuke followed her eyes to the other stack. Ten sacks sat a little apart. In October the Grass families had cut wild millet off the unclaimed strips beyond the eastern stakes, and Kurogane Hōsen had carried the sacks into the common store himself, with half the land watching.
+Sasuke followed her eyes to the other stack. Ten sacks sat a little apart. In October the Grass families had cut wild millet off the unclaimed strips past the last tent stakes, inside the eastern treaty line, and Kurogane Hōsen had carried the sacks into the common store himself, with half the land watching.
 
 Karin had complained at the time. The strips belonged to nobody, she'd said, and cutting them gave Grass no claim.
 
@@ -56,7 +56,7 @@ Mori set his brush down. "The treaty cedes the strip. It names no owner."
 
 "To him," the Grass speaker said, with a jerk of his chin at Sasuke.
 
-"He signed as petitioner. That's the word above his name." Mori turned to the stool. "Are you a party here?"
+"Read the word above his name. Keeper. Where does it say he owns an inch of it?" Mori turned to the stool. "Are you a party here?"
 
 Sasuke had seen it coming. "Yes. It's asking whether I own the land. I stand aside."
 
@@ -64,7 +64,7 @@ He rose and took a place among the people along the back wall. The bench went on
 
 By lamplight they had it. Grass had been right to harvest for the common store, and neither camp could claim the ground for itself. Okabe read the note aloud before it went on the board.
 
-"The petitioner holds the treaty strip in trust for all who live there, until the land writes its own law. Ground no household has worked belongs to all in common."
+"The keeper holds the treaty strip in trust for all who live there, until the land writes its own law. Ground no household has worked belongs to all in common."
 
 Both speakers looked sour. Kurogane listened, his hands folded and still.
 
@@ -308,7 +308,7 @@ Three weeks earlier, Sasuke had sent his promise down that same road, because th
 
 The answer ran longer.
 
-*Sasuke-kun. Promises are promises. In the Land of Waterfalls, the Taki people bring their dead down out of the mountain villages by a single road. Above the third fall on that road there is a cave. Danzō named it the Lantern, because his men kept lamps lit there and never let a single one go dark.*
+*Sasuke-kun. Promises are promises. In the Land of Waterfalls, the Taki people bring their dead down out of the mountain villages by a single road. Above the third fall on that road there is a cave. Four of your nine were sent there. Danzō named it the Lantern, because his men kept lamps lit there and never let a single one go dark.*
 
 *Bring your medic. Bring the Root boy along. I think he should see his old masters' handiwork. I shall look forward to your visit.*
 

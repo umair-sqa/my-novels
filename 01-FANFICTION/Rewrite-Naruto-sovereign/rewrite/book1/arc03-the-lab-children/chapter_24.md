@@ -252,7 +252,7 @@ On the cot, the four notes stopped. By the wall, the boy's arms loosened an inch
 
 The girl's voice dropped nearly to the floor. "Who told you my name?"
 
-"You cut it into the rail by the door," Sasuke said. "Nine numbers on the frame. A madder-root jar on the shelf over your bed."
+"You cut it into the rail by the door," Sasuke said. "Nine numbers on the same rail. A madder-root jar on the shelf over your bed."
 
 For one breath her chin jerked, and she could not stop it.
 

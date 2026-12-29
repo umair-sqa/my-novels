@@ -112,7 +112,7 @@ Sasuke's eyes dropped once to the floorboards by the hearth, then came straight 
 
 Iron screamed somewhere under the floor. The house shook. The sacks along the walls tipped forward and burst, and men rose behind them, eight of them, two already shaping seals.
 
-Sasuke went for the trapdoor by the hearth. It was still swinging.
+Kanoe ducked through the trapdoor by the hearth. Sasuke caught the swinging lid and dropped after her. Below him a black coat whipped round the bend toward the sea gate.
 
 The cellar passage was a stone throat running the length of the spit, with doors left and right, and the sea had reached it first. Black water raced up from the far end in a low roaring lip. It hit his knees before the first door and his waist before the third, cold enough to stop his breath.
 
@@ -200,7 +200,7 @@ Sasuke kept his eyes on the shingle path climbing toward the fisher's hut, where
 
 Mizuchi turned to go, and stopped short in front of Chōjūrō.
 
-Sakura watched it land on the envoy piece by piece. The fresh cut on Chōjūrō's cheek. The twin hilts bound to his back. The Mizukage's own guard standing on this coast on the very night Mizuchi arrived.
+Sakura watched it land on the envoy piece by piece. The fresh cut on Chōjūrō's cheek. The twin hilts bound to his back. The Mizukage's own guard standing on this coast two nights into a bargain Mizuchi thought was private.
 
 "Since the gate," Mizuchi said. "Since the day I left."
 

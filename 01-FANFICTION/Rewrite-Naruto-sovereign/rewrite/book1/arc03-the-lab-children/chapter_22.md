@@ -146,7 +146,7 @@ Sasuke shoved a dead juniper branch deeper into the embers.
 
 Loose dirt burst down the ravine slope. A body slammed into the gravel at the edge of camp, rolled across its shoulders, and kicked the kettle clanging across the stones.
 
-"All right," Naruto said to the sky, spitting grit off his lip. "Before anybody starts yelling. Yes. Dad ordered me to stay in the village."
+"All right," Naruto said to the sky, spitting grit off his lip. "Before anybody starts yelling. Yes. Dad said I could come when I got the chance."
 
 Sakura was out of her blanket and smacking him above the ear before both his shins cleared the dirt.
 
@@ -154,9 +154,9 @@ Yamato sat bolt upright, pressed the heels of both hands into his brow, and groa
 
 Sai unzipped two inches of tent flap. "Hello, Naruto." He vanished again.
 
-Naruto rubbed the knot swelling behind his ear, blinking smoke out of his eyes. "Dad said stay put. Fine, he's right. There's a clone under my quilt with a note on its shirt. First light, I run back. Mom's gonna yell till the river thaws."
+Naruto rubbed the knot swelling behind his ear, blinking smoke out of his eyes. "Okay, I didn't ask him before I left. There's a clone under my quilt and a note on the pillow. First light, I run back. Mom's gonna yell till the river thaws."
 
-A wide crooked grin tore through the soot on his face. "Somebody had to watch you read that margin, dattebayo."
+A wide crooked grin tore through the soot on his face. "I wanted to know what you made of that margin, dattebayo."
 
 He had burned down the southern highway in a day and a half. Pine needles stuck out of his yellow hair, gray clay crusted past both calves, and a scrape on one cheek was already knitting shut under a faint orange glow.
 

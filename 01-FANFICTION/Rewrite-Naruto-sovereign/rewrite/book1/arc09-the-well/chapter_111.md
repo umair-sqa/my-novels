@@ -1,6 +1,6 @@
 # Chapter 111: Floe Edge
 
-*Floe edge beyond Tōmi. 9 to 10 July, year three.*
+*Six weeks earlier. Floe edge beyond Tōmi, 9 to 10 July, year three.*
 
 ---
 

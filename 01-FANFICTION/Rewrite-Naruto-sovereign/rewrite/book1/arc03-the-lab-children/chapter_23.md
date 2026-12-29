@@ -14,7 +14,7 @@ Mifune went back to his desk. Two reports lay beside his inkstone, their oilskin
 
 The elder magistrate's report ran to three pages. Okabe Gensai had sat on Iron's benches for twenty-six years, and he still wrote like a man who expected every word to be weighed.
 
-*Matters heard: three. A dispute over the first well, settled by turns. The two camps draw on alternate days, tallied with notches. A sack of millet taken by a girl of eight. The sack was returned, and the girl given to her grandmother, who was harder on her than we would have been.*
+*Matters heard: three. A dispute over the second well, settled by turns. The two camps draw on alternate days, tallied with notches. A sack of millet taken by a girl of eight. The sack was returned, and the girl given to her grandmother, who was harder on her than we would have been.*
 
 Mifune's mouth twitched. He turned the page.
 
@@ -106,7 +106,7 @@ He lifted the mandate.
 
 "And when our judges rule against him?" Kagemaru said. "When he refuses?"
 
-"Then we find out what he is. He took a milking stool to a bench of planks and let two of our men outvote him. Call them home now, out of fear, and we teach him one lesson. That he was a fool to sit down."
+"Then we find out what he is. He took a milking stool to a bench of planks and let a woman from the camps show him where his sums went wrong. Call them home now, out of fear, and we teach him one lesson. That he was a fool to sit down."
 
 "And if that land never writes a law? If it leans on our men forever?"
 

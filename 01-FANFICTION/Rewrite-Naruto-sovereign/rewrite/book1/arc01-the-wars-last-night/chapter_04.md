@@ -80,9 +80,9 @@ Naruto looked down at his right palm. The sun mark sat there, warm, faintly brig
 
 "Right. Right! Okay." He wiped his mouth. "So we just touch hands and that's it?"
 
-"He said it seals him."
+"With him between our hands." Sasuke pointed through the broken armor at Madara. "Close them on him and it seals him."
 
-"Then let's go touch hands!"
+"Then let's get him between us!"
 
 Sasuke turned his head and gave him a flat stare through the violet wall. "He's watching us right now. He knows we're planning something."
 
@@ -104,7 +104,7 @@ Madara watched them come. He made no move at all. His four shadows stepped out o
 
 The real Naruto ran in the middle of the pack and felt each one go, a little tug of memory every time. A fist in the throat. A knee. A staff across the face. He gritted his teeth and kept running.
 
-Six clones reached Sasuke. Five of them were fakes, and Madara knew it, and he ignored them. He went straight for the sixth, which was the real one, and put an orb between it and Sasuke before Naruto even knew which one he was.
+Six of them reached the foot of the ridge as Madara crossed in front of Sasuke. Five were clones. Madara ignored them. He went straight for the sixth, which was the real one, and put an orb between it and Sasuke before Naruto even knew which one he was.
 
 Sasuke came down off the ridge inside the Susanoo with the great sword raised. Naruto went low and wide, around the far side. The plan was a stupid plan. Draw Madara between them. Get close. Reach.
 

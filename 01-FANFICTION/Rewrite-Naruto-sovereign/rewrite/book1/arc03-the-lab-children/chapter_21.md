@@ -178,7 +178,7 @@ He had written a speech at the kitchen table. Kushina had heard it four times ov
 
 Koharu lifted her chin.
 
-"Those kids already had that." His voice carried to the back wall. "Somebody already had them. They got numbers scratched on a doorframe. Nobody wrote their names. Shikamaru, did you read the heights?"
+"Those kids already had that." His voice carried to the back wall. "Somebody already had them. They got their heights scratched on a doorframe and their numbers on a cot. One kid had to carve her own name. Shikamaru, did you read the heights?"
 
 "All nine."
 
@@ -316,4 +316,4 @@ His shoulder began to dissolve. Smoke swallowed the bed, and the blanket sank fl
 
 On the pillow, in Naruto's careful capitals, lay a note.
 
-*ONE NIGHT. PROMISE.*
+*ONE NIGHT WITH HIM. THEN STRAIGHT HOME. PROMISE.*
