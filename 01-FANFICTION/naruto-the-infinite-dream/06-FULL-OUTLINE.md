@@ -18,6 +18,20 @@ The flow is approved by Umair (AUTHOR). Chapter titles are working titles and ch
 | 10 | The Arm | Madara takes Hashirama's arm and leaves him alive. Tobirama, having beaten the raiders, returns through a mark Hashirama carries: in time to save his brother, too late for the arm. | |
 | 11 | What He Carried Home | Madara brings the arm home and begins ending the other contracts. | Only he knows why. |
 
+### Names and narration
+
+Chosen by Claude at Umair's request. Any of them can be changed.
+
+- **Narration:** close third person, past tense, mostly Madara. A few scenes switch to Hashirama, and one to the lord's camp in Chapter 7, with nothing that shows Black Zetsu.
+- **Iron mine:** the Kurogane mine.
+- **Lords:** Lord Tachibana hired the Uchiha. Lord Onodera hired the Senju. Tachibana is the angry lord who moves on the Senju camp.
+- **River crossing:** Heron Ford.
+- **Madara's team:** Madara, Uchiha Hikaku (canon, his closest officer), Uchiha Yae and Uchiha Tetsuo (both original).
+- **Hashirama's team:** Hashirama, Tobirama, Senju Toka (canon) and Senju Genzo (original).
+- **The elder:** Uchiha Sogen, who has lost his sons. **The boy:** Ren, his grandson (both original).
+
+**Why the Uchiha still follow him:** nobody else can protect them, Hikaku stands by him, and merchant work keeps the clan fed as the war contracts end. The doubts do not disappear.
+
 ### Key exchange (sketch, not chapter text)
 
 - Hashirama: it can end here, and no more brothers have to die.

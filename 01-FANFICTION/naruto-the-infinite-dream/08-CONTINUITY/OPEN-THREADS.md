@@ -4,11 +4,7 @@ Nothing here is approved by implication.
 
 ## Before Arc 1
 
-1. Names for the mine, the two lords, the river crossing and the escorts.
-2. Names and roles of the Uchiha who appear in it.
-3. Whether each team of four includes its leader. The outline assumes it does.
-4. Point of view and chapter length.
-5. Why the Uchiha keep following Madara after he leaves the war.
+Settled. See the names and narration notes in `06-FULL-OUTLINE.md`. Chapter writing still needs Umair's go-ahead.
 
 ## Before later arcs
 

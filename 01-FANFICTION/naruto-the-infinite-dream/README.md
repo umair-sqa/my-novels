@@ -6,8 +6,8 @@
 - **Status:** PLANNING. Chapter writing is not authorised
 - **Primary genre:** Dark fantasy / political intrigue / war / psychological drama
 - **Central character:** Madara Uchiha. **Antagonist:** Black Zetsu
-- **POV / tense:** not decided (PROPOSED: close third person, mostly Madara)
-- **Target length:** not decided
+- **POV / tense:** close third person, past tense, mostly Madara
+- **Target length:** about 2,000 words a chapter; Arc I is about 11 chapters
 
 ## Premise
 
