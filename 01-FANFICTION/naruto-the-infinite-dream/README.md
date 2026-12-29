@@ -19,7 +19,7 @@ Konoha is never founded. The story begins with Izuna's death. Madara sets out, o
 - [Story book: decisions and AU rules](02-STORY-BOOK.md)
 - [World and setting: politics, weapons, power system](03-WORLD-AND-SETTING.md)
 - [Characters](04-CHARACTERS.md)
-- [Story structure: chronology and major events](05-STORY-STRUCTURE.md)
+- [Story structure: seven arcs, chronology and major events](05-STORY-STRUCTURE.md)
 - [Full outline](06-FULL-OUTLINE.md)
 - [Chapters](07-CHAPTERS/)
 - [Open threads](08-CONTINUITY/OPEN-THREADS.md)

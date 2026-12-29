@@ -11,6 +11,12 @@ Franchise baseline: broad Naruto lore (manga, novels, anime, databooks and other
 5. The Uchiha have left the war, so the archive theft looks like defence building, not a tailed-beast hunt.
 6. The raid also takes medical ninjutsu. The Uzumaki study healing because of the constitution seen in Karin.
 
+7. The story runs in seven arcs (see `05-STORY-STRUCTURE.md`).
+8. The Uzumaki operation is theft only.
+9. The nine specialists fight with their weapons.
+10. Only Madara knows that the real goal is the Infinite Tsukuyomi.
+11. Once Madara has the Rinnegan, the Ten-Tails emerges complete so quickly that nobody can respond.
+
 ## Not yet confirmed (PROPOSED)
 
 - Tobirama's Flying Thunder God slash is what wounds Izuna (assumed from canon).

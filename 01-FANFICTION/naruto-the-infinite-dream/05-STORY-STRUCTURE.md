@@ -1,8 +1,38 @@
 # Story Structure
 
-## Arc 1 (PROPOSED)
+## Seven arcs
 
-From Izuna's death to Madara taking Hashirama's arm. The author provides the arc flow, so this is not an outline yet.
+The arcs and their events are AUTHOR. The year ranges are PROPOSED and follow the timeline in section 29.
+
+### Arc I: The Revelation (Years 0 to 1)
+
+The story begins with Izuna's death. Madara receives Izuna's eyes, finds the truth in the Uchiha stone tablet, turns away from Hashirama's dream and chooses the Infinite Tsukuyomi. The first major turning point is his confrontation with Hashirama, where he takes Hashirama's flesh.
+
+### Arc II: The Silent Uchiha (Years 1 to 3)
+
+Madara returns to the clan. The Uchiha gradually withdraw from the feudal lords' contracts. In public they are reducing conflict and protecting their people. In secret they study the tailed beasts, gather intelligence and prepare resources. Only Madara knows the real goal.
+
+### Arc III: The Uzumaki Secrets (Year 3)
+
+Capturing the beasts is not enough without the knowledge to contain them. During the Hashirama and Mito wedding, a small Uchiha team steals sealing and medical scrolls. It is theft only, and the clan is not destroyed (section 8). This is still a dark turning point: the Uchiha are now acting against another clan for Madara's vision.
+
+### Arc IV: The Hunt for the Nine (Years 3 to 14)
+
+The Uchiha hunt the tailed beasts. Instead of creating Jinchuriki, Madara seals each beast into a prepared weapon, which holds and transports it until the next stage. The nine Uchiha specialists fight with these weapons (sections 9 to 12).
+
+### Arc V: The Six Paths (Years 14 to 18)
+
+The Gunbai absorbs and stores tailed-beast chakra. Combined with Hashirama's cells, it produces the Six Paths chakra that awakens the Rinnegan.
+
+### Arc VI: The False God (Years 19 to 20)
+
+Madara summons the Demonic Statue, transfers all nine beasts and becomes the Jinchuriki of the Ten-Tails. The Uchiha have held the beasts for years and the Rinnegan is the last missing piece, so once he has it the change is sudden and massive. The Ten-Tails emerges complete, leaving almost no time to respond. No alliance forms and no army marches. The world is divided, busy with its own wars and unaware of what is happening.
+
+### Arc VII: The Last Dream (Year 20)
+
+Madara casts the Infinite Tsukuyomi and humanity falls asleep. He believes he has succeeded. Black Zetsu reveals himself, and Madara's victory becomes the final step in Kaguya's resurrection.
+
+## Draft sections
 
 Section numbers are those of the source draft (v0.6), kept so references still work.
 

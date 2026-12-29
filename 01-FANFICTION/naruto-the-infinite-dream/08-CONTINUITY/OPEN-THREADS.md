@@ -4,7 +4,7 @@ Nothing here is approved by implication.
 
 ## Before Arc 1
 
-1. Arc 1 flow.
+1. Scene and chapter flow inside Arc I.
 2. Names and roles of the Uchiha who appear in it.
 3. Chapter 1's opening: Izuna's wounding on the page, or just after his death.
 4. Point of view and chapter length.
@@ -21,6 +21,11 @@ Nothing here is approved by implication.
 12. Who the Uchiha elder in the final dream is.
 13. Magnet Release as Wind plus Earth is only suggested in canon. Label it an AU rule.
 14. Political factions missing from section 22: Chinoike, Hagoromo, Fuma.
+
+## Raised by the seven-arc plan
+
+15. Beasts vanish for more than ten years, and Mito works out what the stolen scrolls were for. Why do the Senju and Uzumaki not act before the Rinnegan?
+16. What cover story do the inner circle and specialists follow, and what are they told when the weapons are dismantled?
 
 ## Remaining development tasks
 
