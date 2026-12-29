@@ -130,7 +130,7 @@ Naruto lay in the dirt with his ears ringing.
 
 *Get up,* said a deep voice inside him. *Now.*
 
-Kurama. The half his father had pushed into him on this same field, still new, still strange. It sounded tired.
+Kurama. His father's half, passed to him through Obito on this same field. Still new, still strange. It sounded tired.
 
 Naruto got up.
 
@@ -148,7 +148,7 @@ The Susanoo was smaller now. Half of it again. The bow was gone.
 
 Naruto never saw the black thing leave.
 
-It had been there on Madara's shoulders at the start. He was sure of that. A dark lump wrapped around the man, staring up at the moon with its one yellow eye. Sasuke had mentioned it. Madara had never once looked at it.
+It had been there on Madara's shoulders at the start. He was sure of that. A dark lump wrapped around the man, staring up at the moon with its one yellow eye. Sasuke had mentioned it. Naruto hadn't seen Madara look at it once.
 
 At some point in this part of the fight, Naruto glanced up at Madara's face and the shoulders under it were bare.
 

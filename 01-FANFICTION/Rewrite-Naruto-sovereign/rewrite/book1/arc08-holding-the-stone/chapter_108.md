@@ -104,7 +104,7 @@ Hinata opened the Byakugan. Veins rose. Pale eyes swept the circle of marked pal
 
 Her mouth parted. She said nothing. The pale eyes had already spoken. Kenzō had heard enough about that upward thread to feel it in his sleep.
 
-Akane pulled the nine a half step farther under the alder. Suzu's frost whitened her knuckles. Shun listened with his eyes nearly closed. Natsu's bottle cap sat forgotten in his fist.
+Akane pulled the others a half step farther under the alder. Suzu's frost whitened her knuckles. Shun listened with his eyes nearly closed. Natsu's bottle cap sat forgotten in his fist.
 
 Ren's shoulders squared. Mina touched the smaller gray patch on her arm and kept still. Hotaru's lids stayed shut. Daichi and Yuzu pressed together. Kaito watched the soft woman's sandals.
 

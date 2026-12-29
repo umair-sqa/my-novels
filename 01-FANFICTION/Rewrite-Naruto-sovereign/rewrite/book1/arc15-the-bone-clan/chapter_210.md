@@ -58,7 +58,7 @@ When he was done the wall had sixty-three red marks on it. Okabe counted them tw
 
 Kirie came in the afternoon with her book under her arm and stood beside Okabe in front of the wall.
 
-She stood there a long time without speaking. Okabe let her. He had learned, over nine years, that Kirie read a page as he read a balance: all at once, and then again in pieces, and then all at once again, and only after the third pass would she say what she saw.
+She stood there a long time without speaking. Okabe let her. He had learned, over nearly nine years, that Kirie read a page as he read a balance: all at once, and then again in pieces, and then all at once again, and only after the third pass would she say what she saw.
 
 At last she said, "These are road numbers."
 

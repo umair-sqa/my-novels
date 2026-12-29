@@ -188,7 +188,7 @@ Sasuke didn't argue. After a while he reached up without looking and set two fin
 
 The court sat again at the third bell of the sixteenth.
 
-The benches filled even faster than the day before. The Mist stool stood in its place, the painted wave tied over its back, and nobody sat on it.
+The benches filled even faster than the day before. The Mist chair stood in its place, the painted wave tied over its back, and nobody sat on it.
 
 Mori read the verdict himself.
 

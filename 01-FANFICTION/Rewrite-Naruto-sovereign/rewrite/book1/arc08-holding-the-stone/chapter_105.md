@@ -54,7 +54,7 @@ Akane's jaw locked.
 
 "And the children," the woman went on, mild. "All of them. Clear of any claim the circle might write. Night walks end. Humming ends. The tug north in the dark ends with them."
 
-Suzu would hear that word clear and run it against Hisame's scar. Akane kept her face flat for the nine even though the nine were not in the room.
+Suzu would hear that word clear and run it against Hisame's scar. Akane kept her face flat for the others even though they were not in the room.
 
 "In exchange," Mori said.
 
@@ -148,7 +148,7 @@ Night came thick and warm over the whole lane.
 
 Akane sat on the long-house threshold with her back to the latch and the fork across her knees. Crickets. A goat bell. The well guards' soft shift change. Far off, someone in the east row coughed and settled.
 
-Inside, the nine slept or pretended. Suzu's breathing had the uneven catch of a child who had learned a new kind of stuck. Shun murmured once in a dream and went quiet.
+Inside, the other eight slept or pretended. Suzu's breathing had the uneven catch of a child who had learned a new kind of stuck. Shun murmured once in a dream and went quiet.
 
 Akane watched the lane.
 

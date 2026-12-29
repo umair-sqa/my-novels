@@ -202,13 +202,13 @@ And there she was.
 
 ---
 
-Kirie stood at an upper window with both hands on the sill.
+Kirie stood at an upper window with one hand on the sill.
 
 Her hair was tied back hard, same knot Toma had described on Saeko's dock. The ring brand on her palm pressed outward against the glass, a pale circle catching lamp light. She faced the harbor. Faced the notch where their skiff hid. Faced them.
 
 Naruto rose half off the stone without meaning to. His mouth opened on her name.
 
-Her hands stayed on the sill. Still. Empty of any signal. She watched them with a ledger's patience, calm, eyes open and present and farther than the width of the water.
+Her free hand stayed on the sill. Still. Empty of any signal. She watched them with a ledger's patience, calm, eyes open and present and farther than the width of the water.
 
 Behind Naruto, Toma made a broken sound from the skiff. "Kirie. Kirie, we're here."
 

@@ -154,7 +154,7 @@ His name stayed behind her teeth.
 
 She put her mouth near the seam of the door. "You should be in a boat."
 
-"I should be a lot of things." His voice, rough, close, stubborn. "I came along the tar gutter from the notch. Nobody watches a gutter." "Open. Or I break it and the Matron prices my bones."
+"I should be a lot of things." His voice, rough, close, stubborn. "I came along the tar gutter from the notch. Nobody watches a gutter. Open. Or I break it and the Matron prices my bones."
 
 "She already has."
 
@@ -190,4 +190,4 @@ He stood there, gray-faced, boat hook in one fist, the other pressed to his side
 
 "Quick," he whispered. "Before the bell."
 
-She left the back door unbarred for him.
+She stepped over the sill on her own two feet and took his good arm.

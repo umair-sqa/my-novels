@@ -84,7 +84,7 @@ Sasuke's jaw tightened. "One eye."
 
 "So?"
 
-"So he wants two, idiot. He wants the other one back." Sasuke's gaze was already sweeping the field. "And he knows where it is."
+"Kakashi could twist the other one out of his hand from here. Now he can't." Sasuke's gaze was already sweeping the field. "And he knows where it is."
 
 He swung around. At the bottom of the nearest crater, Obito lay on his back in the rubble, gray-faced and hollow. Something black covered half his body like a skin, glossy in the moonlight.
 
@@ -106,7 +106,7 @@ Sasuke went after it with his eyes. It moved through the stone like water throug
 
 The black hand rose at his feet and opened. In its palm lay an eye, ringed and pale.
 
-Madara took it without a word and pressed it into his right socket.
+Madara took it without a word and pressed it into his empty socket.
 
 ---
 

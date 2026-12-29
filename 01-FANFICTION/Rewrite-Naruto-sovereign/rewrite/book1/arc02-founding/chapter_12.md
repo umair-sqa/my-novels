@@ -204,7 +204,7 @@ A steady pale sheen lifted off her skin.
 
 Sasuke counted slow. At sixty he uncurled his fingers above her palms and dropped the grain.
 
-It bounced clear off the sheen. All except two grains, which settled into her palms and stayed put.
+The rice bounced. Two grains went straight up and dropped back into her palms just as she let the light go.
 
 Hibiki stared down at those two grains a long time.
 

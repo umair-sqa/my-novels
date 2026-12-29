@@ -1,6 +1,6 @@
 # Chapter 94: Held at the Well
 
-*Floe edge beyond Tōmi. 19 June to early July, year three.*
+*Floe edge beyond Tōmi. 19 to 29 June, year three.*
 
 ---
 
@@ -88,7 +88,7 @@ Spray froze on the thwarts. Saeko called the angle around a pressure ridge. Toma
 
 "Trying is our foreign policy," he said, and earned a faint real crease at the corner of her mouth.
 
-At the thicker shelf they beached again. Saeko restaked the lines and pointed with her chin at the white waste. "That way until the ice goes black. Then you trust his eye. I'll cache food here in three days if I'm alive and the town hasn't sold me."
+At the thicker shelf they beached again. Saeko restaked the lines and pointed with her chin at the white waste. "That way until the ice goes black. Then you trust his eye. I'll take the skiff round to the next shelf. Look for food there on the third day if I'm alive and the town hasn't sold me."
 
 "You'll be alive," Naruto said.
 
@@ -138,7 +138,7 @@ The second day a fog bank tried to turn them. Kirie's hand twitched toward a fal
 
 On the third day they found Saeko's first cache: dried fish, a coil of rope, a note in her square hand that said only *Dock still holds. Don't die stupid.*
 
-Naruto laughed into the wind until his eyes watered. "Marry me, Saeko," he called after her, and she threw a fish head at him.
+Naruto laughed into the wind until his eyes watered. "Marry me, Saeko," he shouted across the empty ice. Kirie dug a fish head out of the cache and threw it at him.
 
 "She'd charge you interest for saying so," Toma said.
 
@@ -146,7 +146,7 @@ Naruto laughed into the wind until his eyes watered. "Marry me, Saeko," he calle
 
 ---
 
-Early July blurred the marches into one long cold.
+By the last week of June the wind had blurred the marches into one long cold.
 
 Naruto marked time by toad silence and by Sasuke's eye, which worsened and then steadied into a permanent north ache. Kirie spoke less of weather and more of stone rings she had never seen, describing them as if the Voice were lending pictures. Toma walked stubborn at her shoulder and kept her branded hand down unless they all agreed on a reason.
 

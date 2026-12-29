@@ -154,7 +154,7 @@ Sasuke traded places with the stone.
 
 Pain went through his left eye like a nail. The world jumped, and there was Madara's spine in front of him, the black robe, the white hair streaming. Kusanagi was lit before his feet touched down. He drove it in high, through the back of the shoulder, until the guard knocked bone.
 
-At the same instant, across the field, Naruto's palm came down on the last shadow's skull and smashed it into smoke, and Naruto kept coming. He came right through the smoke, through the space where the shadow had stood, with a black orb stretched long in his fist, and he swung it two-handed into Madara's ribs from the front.
+At the same instant, across the field, Naruto's palm came down on the last shadow's skull and smashed it into smoke, and Naruto kept coming. He came right through the smoke, through the space where the shadow had stood, with a black orb stretched long in his fist, and he swung it two-handed into Madara's ribs from the front. This time a streak of gold came off the staff and stayed on Madara's skin.
 
 Madara grunted.
 

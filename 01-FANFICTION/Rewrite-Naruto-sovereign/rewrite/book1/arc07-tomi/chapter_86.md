@@ -156,7 +156,7 @@ Naruto walked ten steps before he spoke. "He priced me."
 
 "Different." Sasuke stopped in the lane and held up the creased page. "A price on paper is a threat. A brand on skin is a leash. You're still clean. Stay that way."
 
-Naruto's mouth worked. "Kirie isn't. Toma isn't. That boy last night isn't."
+Naruto's mouth worked. "Kirie isn't. That boy last night isn't. Toma hasn't got a mark and they've put a price on him anyway."
 
 "Then we stop buying their peace." Sasuke looked toward the counting house, then toward the Stair House, then down at the boards under which a cellar waited. "Tonight we read the stone he wouldn't name."
 

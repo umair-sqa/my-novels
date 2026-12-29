@@ -88,7 +88,7 @@ The foreman wet his lips.
 
 "They stop when the hill comes in," he said. "It's what the digging's for. The face is the prop wall."
 
-It took Darui one breath to see it. Fifty people, humming, each chopping at the stone that held up the roof over their own heads. They must have been at it since the woman left.
+It took Darui one breath to see it. Dozens of people, humming, each chopping at the stone that held up the roof over their own heads. They must have been at it since the woman left.
 
 Behind him Karin had stopped moving.
 

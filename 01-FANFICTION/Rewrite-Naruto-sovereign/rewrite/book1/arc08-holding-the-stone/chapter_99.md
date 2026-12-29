@@ -10,7 +10,7 @@
 
 She had one boot on the gunwale. The skiff lay on the mud at the bottom of the tide, under the last pier in Tōmi, and she was rolling stones into it, one after another, as big as loaves. Every one landed with a boom that carried along the empty mud and came back. It was the fourth of July, and barely light, and the gulls were complaining.
 
-They had walked four days across bad ice to get to a place where they could see the Well's lamps. Then they had turned round and walked four days back, because the floes ahead were rotten and the boat behind them leaked. Sasuke had not said a word about it since yesterday noon. He'd been saving them up.
+They had spent eleven days getting across bad ice to get to a place where they could see the Well's lamps. Then they had turned round and walked four days back, because the floes ahead were rotten and the boat behind them leaked. Sasuke had not said a word about it since yesterday noon. He'd been saving them up.
 
 "It took us half the night to steal that," he said.
 
@@ -174,7 +174,7 @@ It was Kirie. She was barefoot, with a blanket round her, and she had taken the 
 
 Toma had stopped three steps short of her. He wasn't touching her. His face was the color of tallow.
 
-"I'm awake," she said. She didn't turn round. " I only wanted to know if it still points north."
+"I'm awake," she said. She didn't turn round. "I only wanted to know if it still points north."
 
 "And does it?" said Sasuke.
 

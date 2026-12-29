@@ -76,7 +76,7 @@ Kaito sat. Sasuke sat beside him, a little apart.
 
 For a while Sasuke said nothing. Down below, the yard went on: a cart coming in from the drying sheds, two of the Whites changing watch at the long-house gate, Masu's hammer going behind the cold store, slow and even.
 
-"Eight years ago," Sasuke said, "I went up to the moon and found a woman asleep in a room, and I came back down, and I told no one. The Hokage never heard it. The Kage never heard it. This land never heard it. I told Naruto, and Madara already knew."
+"Eight years ago," Sasuke said, "I saw a woman asleep under the seal on the moon. I told Naruto. I told Madara. I kept it from the Kage. I kept it from this land. All those years you lived under my roof, Kaito, and I let you look up at that thing every night without telling you what was in it."
 
 He kept his eyes on the yard. "I decided that. Me. I thought, if they know, they'll lose their heads, and people who lose their heads do stupid things. So I kept it. And I watched the sky. And I thought that was enough."
 

@@ -132,9 +132,9 @@ Night thickened. Surf wrote and rewrote the same line. A village dog barked once
 
 Far inland, across a hundred miles of dark country he could not cross before dawn, the land's brands woke together. Thin pale lines flared in a script his eye had learned against his will: palms, wrists, throats, the midwife's mark, the fisherman's mark, Akane's house, the border stone's pull, Kenzō's thread running up into a clear black sky.
 
-Forty-one hitch points lit at once.
+Forty threads pulled north. One climbed straight up.
 
-They came on as a net from within, every hitch answering a clock the Voice had set before Sasuke burned a girl's brand out on Well stone. His breath went thin. Blood prickled at the corner of his eye. He could read every thread. He couldn't reach one.
+They came on as a net from within, the forty answering a clock the Voice had set before Sasuke burned a girl's brand out on Well stone. His breath went thin. Blood prickled at the corner of his eye. He could read every thread. He couldn't reach one.
 
 Naruto caught his shoulder. "Sasuke."
 
@@ -150,4 +150,4 @@ Haruka's head snapped toward him. "The count."
 
 Toma swore once under his breath. Kirie's good fingers clutched at nothing. The Matron's chalk voice did not rise; she only watched Sasuke's face and measured it.
 
-He shoved up to run and his knees dumped him back into the wash. Both fists drove into the wet sand to the wrists. Salt water filled the holes. Inland the forty-one lights held. When he dragged his hands free they came up packed with sand that ran through his fingers and left him nothing to throw.
+He shoved up to run and his knees dumped him back into the wash. Both fists drove into the wet sand to the wrists. Salt water filled the holes. Inland the forty lights held and the lone thread climbed. When he dragged his hands free they came up packed with sand that ran through his fingers and left him nothing to throw.

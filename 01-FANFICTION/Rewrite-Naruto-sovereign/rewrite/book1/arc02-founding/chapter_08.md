@@ -214,6 +214,8 @@ Naruto's gaze traveled down the glinting rows of red, stopped on a jar marked wi
 
 Sasuke stood by the desk and waited while Naruto put it together. It took several breaths. When Naruto finally did, the color drained out around his mouth. He set the scroll case down flat on the edge of the desk, pulled his fingers off the leather fast, and wiped his palm hard across his thigh.
 
+Kakashi slid the case under his arm. "I'll put this with Sakura's copies."
+
 Neither of them spoke on the climb back up into the daylight.
 
 ---

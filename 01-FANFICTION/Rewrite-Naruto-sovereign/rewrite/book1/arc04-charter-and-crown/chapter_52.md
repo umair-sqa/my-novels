@@ -92,7 +92,7 @@ On evening two, Darui laid the first field report in the middle of the table and
 
 Darui picked up the second report: Hōjō's small square hand, two full pages. Thorn scrub, white sheet, twelve paper tags, golden arms catching blasts in midair.
 
-Further down sat a midwife in an apron walking across snow holding a summons, five citizens ten paces behind her, and a hundred men sitting down in slush because she read it aloud.
+Further down sat a midwife in an apron walking across snow holding a summons, four citizens ten paces behind her, and a hundred men sitting down in slush because she read it aloud.
 
 Darui read both pages twice, then laid them slowly over the first.
 
@@ -146,7 +146,7 @@ He asked nobody's leave. The king watched him close the gap, then held the rolle
 
 He handed the roll back.
 
-Pivoting toward his sixty, Hōjō lifted one flat palm chest high. Behind him, sixty blades snapped home into sheaths in one long rasp, and gray canvas began dropping from tent poles without a second order.
+Pivoting toward his sixty, Hōjō lifted one flat palm chest high. Behind him, sixty hands came off sword hilts, and gray canvas began dropping from tent poles without a second order.
 
 ---
 

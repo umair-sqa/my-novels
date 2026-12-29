@@ -114,7 +114,7 @@ Naruto's mouth fell open, then clamped hard. For once he had nothing ready behin
 
 His eyes dropped past Sasuke's clenched knuckles to the torn paper curling over the splintered crate. Fire's red wax sat blank at the bottom, waiting for five stamps fifty paces away.
 
-Something cold settled under Naruto's ribs. Three days back, Konoha's elders had packed Sasuke into a black box while he slept, tacked four guards onto his future porch, and written a Hyūga ledger straight over his eyes. Today Tsunade sat ready to stamp a calendar chain onto his ankle and call it peace.
+Something cold settled under Naruto's ribs. Two days back, Konoha's elders had packed Sasuke into a black box while he slept, tacked four guards onto his future porch, and written a Hyūga ledger straight over his eyes. Today Tsunade sat ready to stamp a calendar chain onto his ankle and call it peace.
 
 "If I put that hat on someday," Naruto said, his voice dropping rough from the smoke, "I figured it meant I could stop people from getting jammed into boxes. Now Granny's about to sign a leash with nine lines on it."
 

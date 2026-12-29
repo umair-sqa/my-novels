@@ -24,9 +24,15 @@ Akane sat straight and still against the plank wall.
 
 Later, the stove sank to red dust while the wind tugged at the patched sail outside. Two papers lay across Akane's knees.
 
-The first was a gray folder stamped with the Hokage's seal. Sakura had carried it north on the day she rode back from Fire Country, laid it in Akane's hands with both of hers, and said one line. "He sent it to you. Nobody else has read it."
+The first was a gray folder stamped with the Hokage's seal. Sakura had carried it north on the day she rode back from Fire Country, laid it in Akane's hands with both of hers. "He sent it to you. Nobody else has read it."
 
-The Fourth had spent forty mornings asking for Root's locked rooms to be opened. On the fortieth, somebody finally brought him a key. Akane had kept the folder under her pillow for eight nights without lifting the wax.
+"Forty mornings he went down there," Sakura had said. "The day they let him into the records room he came back with this under his coat. I asked him what was in it."
+
+"What did he say?"
+
+"He asked me if I knew how to get it to you dry."
+
+Akane had kept the folder under her pillow for eight nights without lifting the wax.
 
 The second sheet came from the Lantern. Sasuke had handed it to her that afternoon at the stable door and walked off without a word. Her name sat near the top, with a dead man's letter in red beneath it.
 

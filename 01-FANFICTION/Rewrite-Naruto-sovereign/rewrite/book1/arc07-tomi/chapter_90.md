@@ -24,7 +24,7 @@ Naruto climbed onto Saeko's crane platform with the charcoal copy held high so t
 
 Morning wind off the ice cut through his jacket. Gulls screamed. Below him the honest dock was packed: fishwives, stevedores, branded wrists tucked into sleeves, widows with sailcloth books clutched to their chests.
 
-Sasuke stood at the crane's base with his left eye shut and his mouth a hard line. Toma kept Kirie in the shadow of a net pile, both of them gray from two nights of running. A child near the front stood on tiptoe to see the pages and got lifted onto a fishwife's hip without a word.
+Sasuke stood at the crane's base with his left eye shut and his mouth a hard line. Toma kept Kirie in the shadow of a net pile, both of them gray from two nights under Saeko's net shed. A child near the front stood on tiptoe to see the pages and got lifted onto a fishwife's hip without a word.
 
 "Listen up," Naruto called. "Your counting house priced a whole country. Every soul on it. Kids. Midwives. The guard on our border stone. They wrote it in stone under your bell."
 

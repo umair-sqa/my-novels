@@ -124,11 +124,11 @@ The hollow behind the border stone was a scoop in the bank where the Whites kept
 
 Ishiki sat with his back against the bank. Naruto crouched at the mouth of the hollow. Sasuke sat on the cold brazier stand and leaned forward with his forearms on his knees and kept the rings up.
 
-"Eight years ago," Ishiki said, "you opened a door into the sky, and went up through it, and stood on the moon."
+"Eight years ago," Ishiki said, "you followed a thread from a man's hand all the way to the moon."
 
 Sasuke said nothing.
 
-"You walked across it. It is not a dead place, whatever your stories say. There are halls up there. There are roots. And under all of it, deep, there is a room that someone sealed a very long time ago. You found the room. You looked into it." Ishiki's ordinary brown eyes held his. "You saw her sleeping."
+"You stood at the hollow. Deep under it there's a room that someone sealed a very long time ago. For a moment you could see straight down into it." Ishiki's ordinary brown eyes held his. "You saw her sleeping."
 
 The wind had dropped completely. Somewhere up the bank a bird was singing.
 

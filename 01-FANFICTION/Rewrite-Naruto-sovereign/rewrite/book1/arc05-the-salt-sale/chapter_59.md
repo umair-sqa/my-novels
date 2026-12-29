@@ -1,6 +1,6 @@
 # Chapter 59: Three Seals
 
-*Late December. The high country of Rain.*
+*Late December into January. The high country of Rain.*
 
 Rain's answer reached the old border fort midmorning on the twenty-fourth day, in a paper hat.
 
@@ -24,7 +24,7 @@ He went over it a second time and tucked it against Obito's page, under his coat
 
 She shook her head, then remembered something and fished in her satchel. "There's this. It came to the border post from the land. The woman who sent it said you'd be rude about it."
 
-It was a letter inside a letter. The outside one was Karin's, six words in her fast slanting hand: *He told me to be there. Sorry.*
+It was a letter inside a letter. The outside one was Karin's, seven words in her fast slanting hand: *He told me to be there. Sorry.*
 
 The inside one was Naruto's.
 

@@ -80,7 +80,7 @@ Over by the Sand delegation, Gaara closed his eyes for a moment. Darui let out a
 
 "Third. The land is the river country south of the old battlefield, from the falls to the old road. Fire and Rivers will give it up."
 
-Naruto's stomach dropped.
+Gaara had told them last night. Hearing the clerk read it out to a tent full of strangers still made Naruto's stomach drop.
 
 He knew that river. He had been there once, at twelve, in the rain.
 

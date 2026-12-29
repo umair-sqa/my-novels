@@ -202,7 +202,13 @@ Kakashi tipped his head back against the armor. "Sakura. Breathe."
 
 She dragged air in through her nose and let it out between her teeth. Her hands steadied over Obito's ribs. Kakashi gave one small nod, as if she'd passed a test he hadn't set.
 
-Sasuke let the Susanoo fall.
+The red stripes across Sakura's hands went dull. Naruto felt the pressure lift out of his teeth.
+
+"Is it over?" he asked.
+
+"The light that caught them is gone." Sasuke kept his eyes on the field. "They're still asleep."
+
+Only then did he let the Susanoo fall.
 
 It came apart from the outside in, plate by plate, and the red moonlight dropped onto them all at once. The cold hit next. Naruto stepped out onto the open rock and felt it under his sandals, gritty, still faintly warm from the fight before.
 

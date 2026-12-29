@@ -62,7 +62,7 @@ Elder Shiraito sat on a low stool under the stone roof with a quilt folded acros
 
 Sai saw it at once. So did Sasuke. A hard line set along his jaw.
 
-"Keeper," she said. "I am Shiraito. Stand or sit. Your wagon man was talking in the market a full week ahead of your scroll."
+"Keeper," she said. "I am Shiraito. Stand or sit. Your wagon man was talking in the market before your scroll got here."
 
 Sasuke stayed on his feet.
 

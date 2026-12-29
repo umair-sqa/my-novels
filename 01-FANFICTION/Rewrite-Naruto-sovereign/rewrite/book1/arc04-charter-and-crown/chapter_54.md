@@ -18,7 +18,7 @@ Hōjō's message sat beneath the fan in plain ink: *Whoever sewed this meant it 
 
 Sasuke dragged one thumb across the tight seam. The wool had never touched wash water once.
 
-Second lay three dense sheets from Kakashi. When Konoha's council broke open Danzō's sealed archive in summer, clerks found half the racks bare and the ledger corners charred black.
+Second lay three dense sheets from Kakashi. When Konoha's council opened the outer storerooms of Danzō's archive in summer, clerks found half the racks bare and the ledger corners charred black.
 
 Kakashi and Sai spent an entire season checking the remaining scraps against what the ledgers claimed belonged there. Those three sheets held every missing entry. Most lines carried names; a handful carried plain codes. Near the bottom margin sat one short code that matched no line in any book Konoha owned.
 

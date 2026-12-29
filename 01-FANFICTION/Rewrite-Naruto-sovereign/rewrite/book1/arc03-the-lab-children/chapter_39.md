@@ -12,7 +12,7 @@ Thin. Ink on his fingers. A primer open in front of him at the same page it had 
 
 Sasuke crossed the room in two steps, took him by the front of the coat, and lifted him out of the chair and into the wall. Plaster cracked behind the man's shoulders. The brush clattered onto the floor and rolled.
 
-"Two weeks ago," Sasuke said. "Karin's chest."
+"Nearly a month ago," Sasuke said. "Karin's chest."
 
 The teacher's feet hung an inch off the boards. He didn't struggle. His eyes went to Sasuke's eyes and stayed there, and Sasuke felt the rings begin to turn on their own, reaching, ready to open the man like a ledger.
 

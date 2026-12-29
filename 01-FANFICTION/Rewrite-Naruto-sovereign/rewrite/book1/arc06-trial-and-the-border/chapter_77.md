@@ -60,7 +60,7 @@ He laughed and picked the cup up and drank it himself.
 
 At dusk the loud one came.
 
-Suzu saw it from behind the log, with the woman's arm round her. He came down the slope all at once, a lot of him, shouting, and the road men threw gray cloth and the shouting ones burst into smoke wherever it touched. Then purple light came up out of the hollow, a cage of ribs made of fire, and the quiet one was inside it.
+Suzu saw it from the log, with the woman's arm round her. He walked down alone and asked for both of them. The quiet one landed by the fire. Then there were twenty of the loud one, all shouting, and the road men threw gray cloth and the shouting ones burst into smoke wherever it touched. Then purple light came up out of the hollow, a cage of ribs made of fire, and the quiet one was inside it.
 
 "Wait," the woman whispered in her ear. "Wait. Stay down."
 

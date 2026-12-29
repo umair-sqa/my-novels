@@ -4,7 +4,7 @@
 
 ---
 
-Seal fat still clung to Naruto's tongue from the supper where the Matron cleared plates and set them on the woman under the ring. A thin day of terrace walks had followed. Night put a lid on the open ring, and Kirie kept the Matron talking by the high desk.
+Naruto could still taste the seal fat. The Matron had told them about the woman under the ring while she cleared the supper plates. A thin day of terrace walks had followed. Night put a lid on the open ring, and Kirie kept the Matron talking by the high desk.
 
 Naruto waited in the terrace shadow with Sasuke until the lamp children's footsteps faded down the outer walk. Cold bit through his jacket at the wrists. Below them the shaft mouth breathed a slower cold, wet stone and old ink.
 

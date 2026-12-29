@@ -88,13 +88,13 @@ Across from him, Homura aligned a brush in its case and clicked the lid shut. Re
 
 Shikamaru ran the angles one more time in his head. Sheet one on top when the bell hit. Rider strip, if it arrived, pinned to the verb. Sheet two for the holding nights. Sheet three kept face down until somebody tried to turn brands into calendar. Minato silent. Kushina absent on the strip where faces mattered more than polish. Homura armed with a packet and a rider.
 
-He preferred naps. He got neither.
+He'd have traded all three sheets for a nap.
 
 A soft yes coughed into a sleeve. A lean no stared at the empty hawk sill. The chair clerk inked the time in the margin of the hearing record and underlined noon twice, needlessly.
 
 Shikamaru's shoulders sagged another fraction. He let them. Lazy posture bought him the right to speak sharp when the room needed cutting.
 
-He touched the sleeve cards once more. Stand. Stone. First of September. Noon. Four words Homura had tried to stretch into a vacancy. Four words Shikamaru meant to shove back down Homura's throat with Homura's own rider attached.
+He touched the sleeve cards once more. Stand. Stone. First of September. Noon. Four cues Homura had tried to stretch into a vacancy. Four cues Shikamaru meant to shove back down Homura's throat with Homura's own rider attached.
 
 If the toad failed, Homura won the hour. If the toad arrived late, Homura would call lateness a spirit reading. Shikamaru had a point of order ready for that too, ugly and small, the kind that bought thirty breaths and lost friends. He preferred a strip. He kept the ugly order in reserve.
 
@@ -118,13 +118,13 @@ The hall door banged.
 
 A chunin stumbled in with a toad the size of a melon clamped under one arm and a strip of travel paper stuck to the toad's shoulder with spit and a shaking hand. The toad blinked once, slow, offended by polish. The chunin's hitai-ate sat crooked.
 
-"From the north road," the chunin said. "Homura's own rider. The toad refused to wait for a hawk tube."
+"From the border stone," the chunin said. "Homura's own rider. The toad refused to wait for a hawk tube."
 
 Homura's packet twitched. Shikamaru's shoulders stayed down. He held out a hand. The chunin put the strip in it because Nara fingers were closer than Homura's and because toads chose whoever smelled less of traps.
 
 Shikamaru unfolded the strip. The rider's hand was neat, exact, the same hand that had taken Homura's bridle orders in the tower yard in August.
 
-*Stone at noon. Keeper present. Uchiha Sasuke on the rock with minutes left on the clock. Hatake arrived with him by marked jump. Heir held spear, then offered it. Marked count unchanged. Strip held. Vacancy refused by the scene.*
+*Stone at noon. Keeper present. Uchiha Sasuke on the rock with minutes left on the clock. Hatake arrived with him by marked jump. Heir held spear. Marked count unchanged. Strip held. Vacancy refused by the scene.*
 
 Shikamaru read it twice, once for himself and once for the hall. Then he stood, slow, and set the strip on sheet one so Homura's own ink sat on Homura's own calendar.
 

@@ -1,6 +1,6 @@
 # Chapter 26: Red Cloth
 
-*December. Kirigakure, then the Land of Grass.*
+*December. Kirigakure, the Land of Grass, then Kōgetsu.*
 
 Morning fog lay thick over Kirigakure's harbor and erased the masts three boats out. The cold air smelled of salt fish, wet rope, and tar.
 

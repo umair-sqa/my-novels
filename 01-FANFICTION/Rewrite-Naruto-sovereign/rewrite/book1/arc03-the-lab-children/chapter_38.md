@@ -274,7 +274,7 @@ Mifune's year, three months gone. Spring coming down the passes whether they wer
 
 Beside him, Naruto's grin stopped halfway. His eyes went past the ruling to the blank pine board waiting next to it, wide enough for a year of fresh sheets. He blinked once, straightened off Sasuke's shoulder, and shoved both hands back into his jacket pockets.
 
-Akane had stopped beside Sasuke with the clinic chest locked under her arm. She had carried it everywhere for two weeks. Her eyes stayed fixed on Okabe's sheet.
+Akane had stopped beside Sasuke with the clinic chest locked under her arm. She had carried it for nearly a month. The brass corner had worn a pale patch on her sleeve. Her eyes stayed fixed on Okabe's sheet.
 
 "We?" she said.
 
@@ -286,11 +286,11 @@ Naruto forced his crooked grin back on, clapped Sasuke's shoulder once, and walk
 
 When the yard emptied down to the crackle of distant fires, Akane set the wooden chest down in the snow between their boots.
 
-"The Leaf man who teaches reading," she said. "The one who never turns a page. Two weeks back he picked this lock while Karin was out delivering a Grass baby. I caught him with the lid up."
+"The Leaf man who teaches reading," she said. "The one who never turns a page. Nearly a month back he picked this lock while Karin was out delivering a Grass baby. I caught him with the lid up."
 
 Sasuke turned his head slowly.
 
-"Two weeks," he said.
+"A month," he said.
 
 "You were busy being a judge." Her eyes met his, red into ringed.
 

@@ -126,11 +126,11 @@ Then Kirie turned and limped off down the old road, and Toma went after her with
 
 It was the first of June. He had the book open on the table in the bench-house and Sasuke standing in front of it, and Naruto leaning on the doorframe trying to look like he wasn't listening.
 
-"One season," Okabe said. "It starts the hour you step over that stone. June, July, August. To the day, keeper."
+"One season," Okabe said. "June, July, August. Leave today or leave next week, you owe me the same noon at that stone."
 
 "I know."
 
-"If you're not back at that stone by the first of September, the land slips out of your hand. The terms end. Everything ends." Okabe put his pen down. "I want you to say that you understand it."
+"If you're not back at that stone by noon on the first of September, the land slips out of your hand. The terms end. Everything ends." Okabe put his pen down. "I want you to say that you understand it."
 
 Sasuke held his eyes. Then, unexpectedly, he nodded. "I understand it."
 

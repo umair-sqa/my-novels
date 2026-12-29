@@ -176,8 +176,8 @@ A White gasped. Hayato rapped the wrapping. Karin swore once at the dark line on
 
 The Leaf scribe found his brush again, slower now, and wrote a different sentence into the case. He tore the strip free and looked for a hawk.
 
-Kushina whistled through her teeth. A second travel toad, the one Fukasaku's people had left her for answers, climbed out of the clinic rain barrel. The scribe stared at it, then stuck his strip to its wet shoulder. Keeper on the stone. Body present at noon.
+Kushina whistled through her teeth. A second travel toad, the one Fukasaku's people had left her for answers, climbed out of the clinic rain barrel. The scribe stared at it, then stuck his strip to its wet shoulder. Keeper on the stone before the bell. The scribe kept his brush poised until the noon shadow touched the cut. He added two words. Still here.
 
-The toad was gone into the grass before the ink dried.
+The toad vanished with a soft pop before the ink dried.
 
 Then Kenzō held out the spear.

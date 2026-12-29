@@ -8,7 +8,7 @@ Morning found the beach already emptying of dark.
 
 Surf still wrote the same line. Gulls argued over the wash. The air smelled of salt and wet sand and last night's cold fish.
 
-Saeko's boat was gone. The burned page had paid her. The road inland waited without her tiller.
+They had left Saeko on another beach. The burned page had paid her. The road inland waited without her tiller.
 
 Haruka stood with her boots sunk an inch and counted feet by sound.
 

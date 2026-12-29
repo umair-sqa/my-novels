@@ -6,7 +6,7 @@
 
 Kakashi left the land before dawn on the fourth with dust already in his sandals and a sealed packet for Minato under his vest.
 
-The border stone stood pale behind him. Kenzō had taken the night watch with the spear and the new Black still sore under his skin. The Count's soft woman waited at the ferry lodging with her branded palm and her day running out. Akane had sat the long-house door after Asa's mother spoke.
+The border stone stood pale behind him. Kenzō had taken the night watch with the spear and the new Black still sore under his skin. At yesterday's bell Kenzō had laid his spear across the path. "You'll get your answer when the families have had their say." The woman had smiled and walked back to the ferry lodging. Kakashi liked that smile even less than he'd liked the deadline. Akane had sat the long-house door after Asa's mother spoke.
 
 The well lid stayed barred. Night walkers still hummed in the east row. Brands still pulled north. Threads still needed a room with better chairs than mud.
 
@@ -140,7 +140,7 @@ Minato's mouth twitched. He wrote. The brush moved in clean Leaf strokes, date f
 
 Kakashi drank the cold tea anyway. His legs hummed from the run. His head wanted to tilt at the map pins over the land's strip. He let it. He traced the road he had just finished and the road he would take again. The pins over Rain's edge and the land's ditch looked closer on paper than four days of dust had made them.
 
-"The Count named a day on the second," he said. "The heir will answer at the stone. I left before the answer. Whatever it is, September first is louder now."
+"The Count named a day on the second," he said. "The heir will answer at the stone. He's made her wait for the families. Whatever it is, September first is louder now."
 
 "Noon," Minato said. "Write it on your eyelids."
 

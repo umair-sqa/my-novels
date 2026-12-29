@@ -142,7 +142,7 @@ At the second well the rope ran between two posts, and the guard had hung a warn
 
 At the third, a woman stood with a bundle of washing under her arm, talking at the White posted there.
 
-"I have washed here for twelve years," she said. "The stream is too far with a full basket."
+"I've washed here since they sank this well," she said. "The stream is too far with a full basket."
 
 "The order covers this well."
 

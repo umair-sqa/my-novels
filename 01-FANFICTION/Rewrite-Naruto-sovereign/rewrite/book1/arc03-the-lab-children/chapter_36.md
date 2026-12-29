@@ -98,7 +98,7 @@ Snow kept tapping the shutters. Outside in the lane, boots crunched once toward 
 
 Naruto picked his bowl back up, still standing, and scraped the last barley out with his chopsticks. He put the bowl down hard on the wood.
 
-"Eleven days," Naruto said. "I walked beside that box from the south gate, all the way round the village and west through the hills. Four ANBU at the corners. Half the road she kept asking how deep the snow sits here, and how many men work the fences."
+"Eleven days," Naruto said. "I walked beside that box from the south gate, round the village and west through the hills. Four ANBU at the corners. Half the road she kept asking how deep the snow sits here, and how many men work the fences."
 
 He scrubbed a hand over his neck, eyes fixed on a crack running across the table. "Dad wrote his line right into the village record. Said the Leaf keeps what it signed. I watched him stamp it with his own hand, Sasuke. Thought that settled it."
 

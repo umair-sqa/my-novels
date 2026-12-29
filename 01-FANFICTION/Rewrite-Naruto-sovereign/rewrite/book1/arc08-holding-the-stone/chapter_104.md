@@ -124,7 +124,7 @@ He sat on the rail and drank. Water ran down his chin. He scrubbed it off on his
 
 It had happened. The land had a skin now, and it was his.
 
-Akane stood at the long-house end of the lane with her arms folded, nine heads bobbing behind her in various states of forbidden curiosity. Frost filmed the rail under Suzu's palms. Shun's eyes were half shut, listening. Natsu held a bottle cap up for luck. Akane's stare pinned them all in place and still let Kenzō see she had watched the test.
+Akane stood at the long-house end of the lane with her arms folded, eight heads bobbing behind her in various states of forbidden curiosity. Frost filmed the rail under Suzu's palms. Shun's eyes were half shut, listening. Natsu held a bottle cap up for luck. Akane's stare pinned them all in place and still let Kenzō see she had watched the test.
 
 He nodded to her. She nodded back, sharp. Then she herded the nine inside before Hayato could shout at them.
 

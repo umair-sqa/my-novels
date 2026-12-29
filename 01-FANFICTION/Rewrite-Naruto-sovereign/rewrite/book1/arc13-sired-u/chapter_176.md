@@ -156,7 +156,7 @@ For the third check he turned the gray sheet toward the window and counted month
 
 The months ran in order. One place to each. The Shiohama line held its month and no other. The page knew one cellar and one coast. The line after it named the far spit and a number, and Okabe kept his finger on that line longer than he needed to.
 
-He checked his own working copy, made eleven years ago, against the original. Every word matched.
+He checked his own working copy, made that first winter, against the original. Every word matched.
 
 Then he checked the dates once more, against the court's calendar table, with the salt house's way of counting seasons set aside. The answer stayed where it was.
 

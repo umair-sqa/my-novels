@@ -332,7 +332,7 @@ After the midday meal Okabe spread a clean sheet on the inn's wobbly table and l
 
 "Iron."
 
-Mifune had given the land a year to begin a written law. It had been three months.
+Mifune had given the land a year to begin a written law. Already the first winter was eating into it.
 
 Okabe wet the brush. He wrote one word, blotted it, folded the sheet in three, and pressed his seal on. Then he addressed the back: *Mifune of Iron*.
 

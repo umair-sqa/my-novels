@@ -22,9 +22,9 @@ Kaji took the nail out. "That's a number, is it?"
 
 The carpenter spat into the clay, put the nail back, and went on hammering. By the end of the week there were nineteen benches in a half ring facing the bench-house table, which Okabe had made them carry out into the open and set square under the sail.
 
-Four chairs stood behind it. Three were the court's own, worn shiny at the arms. The fourth was a plain stool Mori had bought off a Rivers family for two measures of salt, and Hibiki had painted a blue wave on a strip of canvas and tied it over the back.
+Four chairs stood behind it. Three were the court's own, worn shiny at the arms. The fourth was a plain chair Mori had bought off a Rivers family for two measures of salt, and Hibiki had painted a blue wave on a strip of canvas and tied it over the back.
 
-Sasuke lingered by the empty stool a good while, thumb running along the painted edge of the canvas.
+Sasuke lingered by the empty chair a good while, thumb running along the painted edge of the canvas.
 
 That evening he went to see the prisoner.
 
@@ -168,7 +168,7 @@ Witnesses stood under the sail's western edge, so that was where Sasuke took his
 
 At noon the bench came out of the bench-house. Mori first, collar straight for once, carrying the custody book against his chest. Okabe behind him with the charter and the ink. Ukai last, limping a little since the flood. They took their three chairs.
 
-The stool with the painted wave stayed empty.
+The chair with the painted wave stayed empty.
 
 Mori laid the custody book on the table and looked out over the floor. Then he turned to Funayama.
 

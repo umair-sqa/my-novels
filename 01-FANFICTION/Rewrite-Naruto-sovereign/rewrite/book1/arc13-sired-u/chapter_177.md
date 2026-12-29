@@ -122,7 +122,7 @@ Shinjirō sat down across from the clerk.
 
 Okabe opened the case and took out two sheets in his square hand.
 
-"This morning I laid two records side by side. One is the Shiohama packet, the Yuki family pages. The other is the chart Sasuke carried out of Root's rooms under the hill eleven years ago. The one headed with a single letter."
+"This morning I laid two records side by side. One is the Shiohama packet, the Yuki family pages. The other is the chart Sasuke carried out of Root's rooms under the hill that first winter. The one headed with a single letter."
 
 Shinjirō's right hand found the spoon on the table and picked it up.
 

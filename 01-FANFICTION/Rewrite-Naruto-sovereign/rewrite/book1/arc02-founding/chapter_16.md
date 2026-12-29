@@ -68,13 +68,19 @@ Gaara found him later, by looking for the place farthest from the sail where a p
 
 They brought Obito out at the first hour of the afternoon.
 
-He walked between Yamato and a Mist sealer, in plain gray clothes, his wrists in the dark cuffs. He was thin and he walked slowly. When he reached the edge of the shade he stopped and looked up, and the five people on the borrowed chairs saw his eye for the first time.
+He walked between Yamato and a Mist sealer, in plain gray clothes, his wrists in the dark cuffs. He was thin and he walked slowly. When he reached the edge of the shade he stopped and looked up, and the four Kage under the sail and the man sitting on the dirt saw his eye for the first time.
 
 Mei's lips parted. Ōnoki stopped complaining about his back.
 
 Gaara felt the sand in his gourd shift, very slightly, as it did near deep water.
 
-"Sit," said Tsunade, after a moment. Her voice was rough. "You asked for us. We're here."
+Obito stopped in front of Darui. "I asked for the Raikage."
+
+"If I say yes, Cloud owes you a yes. If I say no, he won't hear you twice."
+
+Obito studied him a moment. Then he nodded.
+
+"Sit," said Tsunade. "You asked for us. We're here."
 
 ---
 
@@ -102,7 +108,9 @@ Naruto had been sitting very still at the edge of the shade. Now he got up and c
 
 A small disc of dark wood, worn smooth. A mark burned into one face.
 
-"Sasuke found this," Naruto said, "on a man who was taking kids south. Little ones. To a jetty on the Rivers coast."
+"Sasuke gave me this to show you."
+
+"He found it on a man who was taking kids south. Little ones. To a jetty on the Rivers coast."
 
 His free hand closed on the back of his neck. "Kakashi-sensei sent two people down there the same week. The place was empty. There was a post at the end of the jetty with a black patch on it, about this big. Somebody had burned the mark off."
 

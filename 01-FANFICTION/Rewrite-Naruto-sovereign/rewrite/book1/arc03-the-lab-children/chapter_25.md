@@ -12,7 +12,7 @@ Which meant he was listening.
 
 Akane counted the people. She counted the weapons. She counted the gaps between the trees, and the places where the road narrowed enough to stop a cart.
 
-Late that morning, the road climbed out of a frozen gully, and the cart rolled into a crowd.
+Late that afternoon, the road climbed out of a frozen gully, and the cart rolled into a crowd.
 
 People stood along both sides of the track. People on a stable roof, people at a well with the bucket stopped halfway up, people in doorways with their coats pulled tight. A few hundred of them, and nobody had rung a bell. They had simply come.
 
@@ -30,7 +30,7 @@ Kaito folded his arms. Two little points of bone slid out through his sleeve and
 
 ---
 
-They reached the stable at the top of the yard in the late afternoon, with the low sun throwing long shadows across the frost and smoke going straight up from a dozen chimneys. A patched sail hung from the eaves. Under it stood a very large man with a crate at his feet and a sparrow on his shoulder.
+They reached the stable at the top of the yard a few minutes later, with the low sun throwing long shadows across the frost and smoke going straight up from a dozen chimneys. A patched sail hung from the eaves. Under it stood a very large man with a crate at his feet and a sparrow on his shoulder.
 
 Kaito saw him and went rigid. Suzu felt it and stopped humming. Akane was up on her knees with the fork in her hand before she had finished deciding to be.
 

@@ -32,7 +32,7 @@ Back where the barge had been, a giant stood in the sea. It rose from the water 
 
 For a breath Naruto just stood on the bow and grinned at it.
 
-Then he turned back to work.
+The third porter surfaced astern, coughing. Naruto sent the clone back to pull him in.
 
 ---
 
@@ -154,11 +154,11 @@ Then he carried them one by one, in the order the treaty named the villages.
 
 The first went into Sakura's hands, and she tucked it inside her vest unopened. Temari got the next for the Sand. Kurotsuchi weighed hers in her palm and nodded once. Darui took Cloud's and passed it straight to Toki.
 
-Funayama took Mist's packet in both hands. He looked down at it for a long moment. Then he turned and held it out to Chōjūrō. The hooded man behind him followed the packet with his eyes until it was inside Chōjūrō's coat.
+Funayama took Mist's packet in both hands. He looked down at it for a long moment. Then he turned and held it out to Chōjūrō.
 
 "For the Mizukage," he said. "From your hand to hers. Nobody else's."
 
-Chōjūrō's ears went red again. He took it.
+Chōjūrō's ears went red again. He took it. The hooded man behind Funayama followed the packet with his eyes until it was inside Chōjūrō's coat.
 
 Naruto carried the last packet to Sasuke, who was sitting against the deckhouse wall with a strip of Sakura's bandage tied over his left eye.
 

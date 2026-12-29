@@ -52,7 +52,7 @@ Ren arrived neat as his brush case, narrow nose, ink on one finger. He read her 
 
 Kaito stood with sleeves tugged down and gave her one short nod. His eyes stayed careful. Looking too long might write something that needed crossing out.
 
-Shun bounced once on his toes and pointed at her eyes. "Red. Fancy. Do they see me stealing melon."
+Shun bounced once on his toes and pointed at her eyes. "Red. Fancy. Do they see me stealing melon?"
 
 "They see you thinking about it," Hotaru said.
 
@@ -84,7 +84,7 @@ Haruka's hand found Hotaru's smallest finger, warm, no grip, same May step made 
 
 "Spend them on living things." Haruka's mouth tipped. Almost nothing, still. "The dead clerk already spent enough ink."
 
-"Akane says she asked you something once. In the winter, the first year." Hotaru kept her eyes on the clouded one and the clear one. "She says she asked again every spring, and you told her to send me."
+"Akane says she asked you something once. That first autumn, after you came home." Hotaru kept her eyes on the clouded one and the clear one. "She says she asked again every spring, and you told her to send me."
 
 "I did."
 

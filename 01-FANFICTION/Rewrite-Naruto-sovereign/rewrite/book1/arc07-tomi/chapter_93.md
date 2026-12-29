@@ -1,6 +1,6 @@
 # Chapter 93: The Floe
 
-*Ice channel off Tōmi. 19 June, year three.*
+*Ice channel off Tōmi. 18 June, year three.*
 
 ---
 

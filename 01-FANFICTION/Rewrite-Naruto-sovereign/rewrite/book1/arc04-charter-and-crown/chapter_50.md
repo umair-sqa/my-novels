@@ -4,7 +4,7 @@
 
 Naruto ran for two full days without shutting his eyes to sleep.
 
-His father could cross a country in a blink, but only to a blade he had already left there, and there was no blade of his within three days of that field.
+The kunai in his pouch had brought his father to Iron in a blink. There wasn't one waiting for them on that field.
 
 Down the north switchbacks of the Iron pass, sleet stung his cheeks while sage mode burned open behind his lids. Orange pigment ringed both eyes. The whole stone ridge hummed steady up through his soles, and he dragged mountain air into his ribs until snow turned to gray slush and slush broke into spring mud.
 
