@@ -1,0 +1,14 @@
+# Changelog
+
+## 2026-12-29
+
+- Project added from Fourth Consolidated Draft v0.5 and the planning conversations between Umair, ChatGPT and Claude. No prose drafted.
+- AUTHOR: canon scope for audits is broad Naruto lore.
+- AUTHOR: the decisive canon battle never happens; the novel begins with Izuna's death; Hashirama gets a wooden prosthesis; preparation is about 20 years.
+- AUTHOR: the archive theft reads as defence building; the raid takes medical ninjutsu; Uzumaki healing research comes from their constitution.
+- Draft v0.6 applied these, plus audit fixes (Flying Thunder God already exists, one dream rule, specialist training order), then was split into the numbered files here.
+- AUTHOR: seven-arc plan added. Uzumaki operation is theft only; specialists fight; only Madara knows the goal; the Ten-Tails emerges too fast for anyone to respond.
+- AUTHOR: Madara keeps and wields the Nine-Tails weapon, leaving eight specialists. The Senju and Uzumaki hold back because the Uchiha are no direct threat and fighting Madara is too costly.
+- AUTHOR: Nine-Tails Armour combining with Susanoo; Uchiha Sage Mode; great battle in which Tobirama dies and Hashirama is spared but loses his sage power to Madara.
+- AUTHOR: the great battle is an unplanned encounter.
+- AUTHOR: Madara does not actively seek revenge on Tobirama; he takes it when the chance arrives.
