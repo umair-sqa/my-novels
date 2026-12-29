@@ -58,11 +58,11 @@ His gaze moved down the room and stopped on Mifune.
 
 He set the mandate on his knee.
 
-"Our best men stood in a wall with their blades lit, and that boy walked through them inside a ribcage of purple light. Now he has two of those eyes and the First Hokage's wood in his hands. If our judges send one of his clan's children to the Leaf, who stops him?"
+"Our best men stood in a wall with their blades lit, and that boy walked through them inside a ribcage of purple light. Now he has two of those eyes and they say he carries the First Hokage's cells. If our judges send one of his clan's children to the Leaf, who stops him?"
 
 Nobody answered.
 
-"Two old men with ink," Kagemaru said. "I will not leave them within his reach."
+"Two men with ink," Kagemaru said. "I will not leave them within his reach."
 
 Mifune counted the nods. Five.
 
@@ -98,7 +98,7 @@ Mifune rested his palm on the sheath at his side.
 
 His fingers pressed into the lacquer.
 
-"A sensor from the Mist caught it. I never did. That boy came down the passage for Danzō, and for years I called it madness. It was the one clear sight anyone in that hall had all day."
+"A sensor from the Mist caught it. I never did. That boy came down the passage for Danzō, and I called it madness. It was the one clear sight anyone in that hall had all day."
 
 He lifted the mandate.
 
@@ -146,7 +146,7 @@ By evening, Mifune had three letters ready. The first went to Okabe and Mori.
 
 The second went to the land's council, addressed to the quiet ronin under a name nobody there had heard him use.
 
-*Eighteen years ago, my seal went on the paper that put you out. You had refused an order, and the order deserved it. I knew so at the time and sealed it regardless, because that was how Iron kept itself. Now I hear they have made you a judge. There is no room for you here. It seems there is room for you there. Serve that country well.*
+*Eighteen years ago, my seal went on the paper that put you out. You had refused an order, and the order deserved it. I knew so at the time and sealed it regardless, because that was how Iron kept itself. Now I hear they have given you a council seat. There is no room for you here. It seems there is room for you there. Serve that country well.*
 
 He signed it with his given name alone.
 

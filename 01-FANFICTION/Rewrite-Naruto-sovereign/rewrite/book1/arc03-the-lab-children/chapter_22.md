@@ -192,7 +192,7 @@ Sasuke chewed once and swallowed. "The struck line."
 
 Sasuke lowered the rest of the rice ball to his knee.
 
-"They lost," Naruto said, knuckles going pale around the twig. "The council voted it down and Dad drew that line through it himself. They still think they win down the road. They figure any judge on your bench reads Konoha's old rolls and hands the kids right back."
+"They lost," Naruto said, knuckles going pale around the twig. "All five villages voted it down and Dad drew that line through it himself. They still think they win down the road. They figure any judge on your bench reads Konoha's old rolls and hands the kids right back."
 
 Sasuke reached into his coat. He leaned across the coals and laid Shinjirō's stamped record and the gray Root sheet behind it flat on Naruto's knee.
 
@@ -278,7 +278,7 @@ At the ravine lip he dug his heels in and spun back toward Sasuke's ledge.
 
 Sasuke leaned a forearm on the cold stone shelf. "Go home."
 
-"Going." The grin dropped off Naruto, he blinked once, and it snapped back crooked over his teeth. "That's the hard part."
+"Going." Naruto's grin vanished. He blinked once and it snapped back crooked over his teeth. "That's the hard part."
 
 He shot down the dry creekbed kicking gravel high and was gone past the bend before the dawn reached the Hyūga boulder.
 

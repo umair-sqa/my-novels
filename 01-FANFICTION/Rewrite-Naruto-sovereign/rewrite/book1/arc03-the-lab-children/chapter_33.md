@@ -80,7 +80,7 @@ They sat. The lamp burned down a finger's width. The tea cooled. Orochimaru fill
 
 "You could take it out of me," he observed, "before this goes cold. One look would do it. I've kept no locks on my mind against you."
 
-"And then the pair at the gate would write it in their book, and your bench would try you for it, and you'd let them." Sasuke rotated the cup on the wood. "So you'll sit there with my tea going cold, and wait for me."
+"And then the pair at the gate would write it in their book, and your bench would try you for it, and you'd let them." Orochimaru rotated his cup on the wood. "So you'll sit there with my tea going cold, and wait for me."
 
 "Yes."
 

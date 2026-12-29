@@ -180,7 +180,7 @@ Akane listened to every word. Her teeth clamped together because it sounded good
 
 Koharu sat. Naruto got up.
 
-The stable shifted without a sound, pressure dropping the way air drops before thunder. Against the wall, four masked ANBU froze entirely. Kiri's guards drifted their hands a finger's width toward their belts and stopped. Koharu folded her own hands without moving a finger.
+The stable shifted without a sound, pressure dropping the way air drops before thunder. Against the wall, four masked ANBU froze entirely. Kiri's guards drifted their hands a finger's width toward their belts and stopped. Koharu kept her hands folded.
 
 "I'm Lord Fourth's envoy," Naruto said. "He's against this. It's on your board. So am I."
 

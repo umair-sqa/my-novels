@@ -156,7 +156,7 @@ The sealer finished his signs. Fire tore overhead into the dry thatch, and every
 
 Two gray shapes dropped off the sake house roof.
 
-Sagi never saw them land. The fire-user's hands were torn apart before his second sign, and a knee folded him over. His torch hissed out in the water trough. A third raider left his feet and hit a snowdrift hard.
+Sagi never saw them land. The fire-user's hands were torn apart before his second sign, and a knee folded him over. The man with the torch went headfirst into the trough. A third raider left his feet and hit a snowdrift hard.
 
 One breath. Both shapes went up the eaves and over the ridge, without a word, without a headband.
 
@@ -192,7 +192,7 @@ Tomo stared at the purse. "Uchiha children. On Uchiha ground."
 
 "Raised by Iron clerks," the youth snapped.
 
-Sagi weighed it all in his hand with the purse. Kurogane's mouth full of dirt. The purple light that had shaken the ridge. Three small faces jolting south in a cart.
+Sagi weighed it all in his hand with the purse. Kurogane's mouth full of dirt. The purple light that had shaken the ridge. Three small faces jolting north in a cart.
 
 "I'll send word to the captain," he said.
 

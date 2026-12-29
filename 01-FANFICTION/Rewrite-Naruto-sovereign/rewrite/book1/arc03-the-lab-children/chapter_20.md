@@ -142,7 +142,7 @@ Sasuke unfolded Obito's page across the desk. His finger tracked past *Kōzu*, p
 
 *Shiohama.*
 
-Same word. Different ink. Same careful slant.
+The same word, in Obito's careful hand this time.
 
 Karin crossed to the last cot by the door and bent low. Two fingers hovered over the pine rail.
 
@@ -254,7 +254,7 @@ Before leaving Kōgetsu, the elder magistrate from Iron had asked one thing: wha
 
 Sasuke wrote for an hour beside the tallow lamp. Brush scratching rough stock, sandal heel tapping twice under the desk.
 
-He kept every guess off the sheet. Seal, room, tanks, nine cots, doorframe marks, Shinjirō's certificate with the living chart, Sayo's red *Shiohama* stamp, nine numbers and *Akane*, the cold five-week trail, two strangers five days back.
+He kept every guess off the sheet. Seal, room, tanks, nine cots, doorframe marks, Shinjirō's certificate with the living chart, Sayo's red *Shiohama* stamp, nine numbers and *Akane*, nine eyes drawn on the chart, two with commas, the cold five-week trail, two strangers five days back.
 
 Each line noted either what he saw or what Karin sensed. His final line asked the bench to pass a copy to the team from the five villages, since the certificate carried a Leaf stamp and the Leaf had to answer for it.
 

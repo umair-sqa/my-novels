@@ -42,7 +42,7 @@ The sparrow ran down his arm and stood in his palm.
 
 "She bites loud people," he said. "Quiet ones she likes."
 
-Kaito studied the bird, then the dark lines under Jūgo's jaw. He looked at the backs of his own wrists, where the bone sometimes came through.
+Kaito studied the bird, then the dark lines under the man's jaw. He looked at the backs of his own wrists, where the bone sometimes came through.
 
 He was over the side of the cart before Akane could catch his collar.
 
@@ -62,7 +62,7 @@ He neither turned nor slowed. At the door, he held it open with one hand, walked
 
 Akane stayed on the step.
 
-Inside, an old man in gray with a face full of folds took a sealed letter off a shelf and handed it over. Mifune's seal again, the second letter since Iron. The keeper broke the wax standing up and read it twice.
+Inside, an old man in gray with a face full of folds took a sealed letter off a shelf and handed it over. The keeper broke the wax standing up and read it twice.
 
 "The lord of Iron asks favors of no one," the old man said. "I've known him since I carried his ink."
 

@@ -62,7 +62,7 @@ The light bled off Kurogane's skin slowly. His chest rose and fell hard.
 
 The stars over the second well were sharp and cold. Since midnight Sasuke had kept his seat on its stone rim, boots hanging over the edge.
 
-He had felt the three leave the fires. He had felt Shun wake, and Akane, and he had gripped the well's lip with both hands and left it to her, because she could take it. Under his right palm, the old stone cracked straight across.
+He had felt the three leave the fires. He had felt Shun move and Akane wake, and he had gripped the well's lip with both hands and left it to her, because she could take it. Under his right palm, the old stone cracked straight across.
 
 He dropped off the rim and crossed the yard in four strides.
 
@@ -88,7 +88,7 @@ He looked down at his three young men, and his mouth tightened at one corner. "I
 
 He bowed to Akane, short and stiff. Then to Sasuke. He dragged the three out by their collars and marched them back across the snow toward the Grass fires.
 
-Sasuke stood in the doorway until their shapes faded into the dark. Then he walked back to the well, sat on the cracked lip, and tore the green tendril out of the frozen mud with his heel.
+Sasuke stood in the doorway until their shapes faded into the dark. He tore the green tendril out of the frozen mud with his heel, walked back to the well and sat on the cracked lip.
 
 After a while Shinjirō came across the yard in his borrowed coat, and stood by the well.
 
@@ -264,7 +264,7 @@ Naruto propped his chin on Sasuke's shoulder to read the bottom lines, heavy wei
 
 "No."
 
-"Does anybody here?"
+"Has anybody here?"
 
 Sasuke's eyes moved down the planks. Trust note, Ordinance, ruling. Inside the stable sat a roll of names in red, green, and blue chalk, with one black line at its foot.
 

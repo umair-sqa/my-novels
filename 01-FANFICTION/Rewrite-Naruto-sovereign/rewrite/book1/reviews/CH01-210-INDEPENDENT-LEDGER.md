@@ -2,7 +2,7 @@
 
 PR #70 • Review suite 2.2.1 • 29 December 2026
 
-**Hold. Next full read starts at 20.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–210 still need full reads. No numerical gate certification. Earlier partial samples do not count toward coverage.
+**Hold. Next full read starts at 44.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–210 still need full reads. No numerical gate certification. Earlier partial samples do not count toward coverage.
 
 ## Arc 1
 
@@ -45,3 +45,40 @@ Full independent reads at ea3699e. References use pre-edit lines. Checked D-13�
 The settlement's promises now face enforcement. Check the mandate and records against the first lab recovery in 20–21.
 
 A separate reviewer checked all twelve revisions against the original scenes and found no blocking regressions.
+
+## Arc 3 · Chapters 20–43
+
+Three independent readers covered 20–27, 28–35 and 36–43 respectively. A separate reviewer checked all changes in 21 chapters against the original scenes and found no blocking regressions. The notes below describe findings at the reviewed revision and the edits applied, except for the open questions below.
+
+| Chapter | Findings |
+|---|---|
+| 20 | Karin's detour around the drain and Suigetsu's silence carry the discovery. Both eyes clear after the seal. Clarify stamp versus handwriting and include the eye chart in the report. |
+| 21 | The two death certificates earn Naruto's rejection of wardship. Iron signatures and local observers retained. Correct entrance order, raised hands, rescue status and elapsed days. |
+| 22 | Karin chooses entry and Yamato warns from experience. Green scent foreshadows Wood without using it. Align the amendment vote with 21 and smooth Naruto’s exit. |
+| 23 | The returned son earns the deciding vote. Preserve the ronin’s shaking hands. Correct premature Wood, Mori’s age implication, summit interval and council role. |
+| 24 | The collapsing roof makes restraint necessary. Sakura gives medical grounds while Akane dictates terms. Ground Karin's sensing in elapsed time and account for the witnesses. |
+| 25 | The fork test and eventual use of Sasuke’s name make trust gradual. Frost and bone remain distinct from White. Remove premature knowledge of Jūgo and Iron correspondence. |
+| 26 | Mei’s seven-to-two loss meets the charter threshold. Suzu’s frost outlasts reassurance. December cloth purchase intact. Correct torch ownership and cart direction. |
+| 27 | The recusal gives Akane a claim as a resident. Partial Susanoo and fading crescent fit the cost. Clarify wagons returning from the pass. Seed reserves remain open. |
+| 28 | Sai risks Sasuke’s anger over condemned guards. Three bows earn Taki access, six guards include the runner. Pass, reconcile his timing in 29. |
+| 29 | Visible ice swap and first raw Wood rescue honor the no-giant bargain. Fix Shun’s count, runner deadline, elapsed months and loose caps. Second red cap carries correctly into 30. |
+| 30 | Haruka’s records distinguish full and half siblings. Naruto sees permanence in the two caps. Clarify who says “my dad” after Sasuke nods. |
+| 31 | Akane tears one banner, leaving Ren a choice. Secret vote and 94–87 margin hold. Correct birth record to stillbirth, since Akane chose her name later. |
+| 32 | Gaara’s exhaustion and Kankurō’s help ground the dome. Naruto’s crossed-out fear lands. Fix Mio’s occupied hands and place the argument on night two. |
+| 33 | Southern Fire visit and sword left behind support restraint. Suigetsu’s shaking fingers pay off the warning. Correct tea dialogue attribution to Orochimaru. |
+| 34 | Police knock links the cells to Fugaku. Trapdoor pursuit, two-day bargain and eight hired men track. Rough Wood needs Yamato and Kanoe escapes. Pass. |
+| 35 | Sakura spends her reserve, Shinjirō defers to Akane, Naruto witnesses the return. Clarify hand movement and clinic staging. Three beach days plus nine on road hold. |
+| 36 | Full read. Revised envoy journey and swordsman’s 22 days align. Naruto’s private plea sharpens his public refusal. Repair Koharu’s hand movement. |
+| 37 | Full read. Salt ledger line lands through Suzu’s silence. Akane forces recusal without disarming Sasuke. Repair clone vision, hand and bench blocking, unidentified pronoun. |
+| 38 | Full read. Shun volunteers a warning, Shinjirō challenges Sasuke’s deliberate inaction, all nine sign. Repair waking, tendril location and final question. |
+| 39 | Full read. Hatoji tests restraint, Karin explicitly chooses her seat, Shun recognizes a limp. Correct number of villages hearing Akane. |
+| 40 | Full read. Sai’s seal and offered hand honor term four. Naruto chooses five seals over rank. Check missed meals and Koharu’s eleven-day return against the council scene. |
+| 41 | Full read. Pass. Gaara holds the crossing while Susanoo stops ice, no sight loss shown. Mio’s question and the boy’s choice of name give the franchise debate stakes. Three Purples need a fourth. |
+| 42 | Full read. Namie completes four, north fails, Shun watches west. Kenzō earns Mifune’s bow. Correct drafting duration and speaker of vote prediction. Confirm April birthday as AU. |
+| 43 | Full read. North synchronizes, four collapse, Shun gets reassurance. Repair Hotaru’s movement, restraint tense, prisoner ties and omission of Namie. Check eye color against established activation. |
+
+Open checks for publication
+
+- 27. Fifty-six sacks remain. The share reserved for seed is unspecified, so the ten-sack counterfactual cannot be verified. No figures changed.
+- 42. April birthday retained pending confirmation of AU intent. No explicit birthday ruling located in DECISIONS.md.
+- 43. Dark eyes have a precedent in 19. Carry the four barrier operators and their exhaustion into the check of 44.

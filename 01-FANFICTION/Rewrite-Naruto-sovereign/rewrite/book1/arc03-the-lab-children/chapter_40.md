@@ -74,7 +74,7 @@ He pinned it back up, took a nail from his pocket, and pinned a scrap beneath it
 
 ---
 
-Thin morning sun slanted across the Hokage's desk in Konoha, while the first thaw dripped loud from the roof eaves. Cedar smoke and fresh ink hung in the air. Across the blotter lay a green flak vest, still creased sharp from the quartermaster's shelf.
+Eleven days after the ruling, thin morning sun slanted across the Hokage's desk in Konoha, while the first thaw dripped loud from the roof eaves. Cedar smoke and fresh ink hung in the air. Across the blotter lay a green flak vest, still creased sharp from the quartermaster's shelf.
 
 Naruto stopped inside the doorway, one dusty boot hanging over the threshold.
 
@@ -84,7 +84,7 @@ Kushina stood beside the low tea shelf with a cloth-wrapped lunch box in her han
 
 Her fingers caught Naruto by both cheeks and tilted his face toward the bright glass. She scanned a wind-burn across his nose, checked the gray slush crusted halfway up his coat hem, and brushed her thumb over a faint smear of red chalk clinging to his left cuff.
 
-"You missed eleven bowls of broth in February," she said, voice tight across the high notes. "And you still look like you slept in a ditch."
+"I lost count of the bowls of broth you missed in February," she said, voice tight across the high notes. "And you still look like you slept in a ditch."
 
 "I'm right here, Mom, dattebayo." Naruto grabbed both her wrists gently and pulled them off his face, grinning crooked until his eyes squinted. "Road was clear past the river."
 

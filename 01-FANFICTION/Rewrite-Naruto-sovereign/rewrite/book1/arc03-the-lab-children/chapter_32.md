@@ -38,7 +38,7 @@ Gaara had gone over the wall. He had told the watch to leave the gate shut as th
 
 Outside it was still deep night, though nobody under the dome could see a sky. In the twenty-second hour, a small flame came wobbling across the dark toward him.
 
-It was a cheap clay lamp with a smoking wick, held in two hands by a girl of about eight. She stepped over sleeping legs carefully and halted in front of his sandals. Sand had dried pale in her lashes. A small cloth bag hung at her throat on a string, and she kept one fist pressed over it.
+It was a cheap clay lamp with a smoking wick, held in one hand by a girl of about eight. She stepped over sleeping legs carefully and halted in front of his sandals. Sand had dried pale in her lashes. A small cloth bag hung at her throat on a string, and she kept one fist pressed over it.
 
 "Are you holding all of it?" she said.
 
@@ -170,7 +170,7 @@ Gaara read them again, alone, following every crooked stroke.
 
 *Gaara, they voted with pebbles. Two clay jars and everybody gets one stone. That Grass captain, Kurogane, spent three straight days arguing the other side and the guy's good. Really good. Some nights I wanted to grab a pebble myself and I'm not even allowed one. Anyway ours beat his by seven.*
 
-*Sasuke kept his mouth shut the whole three days. I yelled at him after and he goes, if I decide it, the land stops being theirs. When his turn came he stood right between both jars so his back hid which one got his stone, dattebayo.*
+*Sasuke kept his mouth shut the whole three days. I yelled at him the second night and he goes, if I decide it, the land stops being theirs. When his turn came he stood right between both jars so his back hid which one got his stone, dattebayo.*
 
 Gaara's thumb stopped beside the first dark smudge, where Naruto had struck through a line hard enough to pull brown fibers up off the page.
 

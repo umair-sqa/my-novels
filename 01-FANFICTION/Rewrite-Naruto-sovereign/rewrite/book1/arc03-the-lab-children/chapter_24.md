@@ -38,11 +38,11 @@ Sasuke walked ahead toward the gate with one thumb hooked in his coat over the f
 
 By midday the cloud had gone flat and gray, and a hard wind came across the empty paddies. The house turned out to be a plain timber granary on the slope, its tile roof sagging at one end.
 
-Wet summer rice lay rotting in drifts along the walls. The sour smell hit Sakura at the doorway and closed her throat.
+Wet summer rice lay rotting in drifts along the walls. The sour smell hit Sakura at the doorway and closed her throat. Two local witnesses waited outside by the door.
 
 Karin went in first. She dropped to her knees in the husks, pressed both palms flat to the boards, and shut her eyes.
 
-"Four underneath," she said. "Three small. One grown, at the bottom of some stairs. He's been standing in the same spot for hours."
+"Four underneath," she said. "Three small. One grown, at the bottom of some stairs. He hasn't moved since we came in."
 
 "Guard," Yamato said.
 

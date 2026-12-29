@@ -124,7 +124,7 @@ She lifted her chin at him. "My face says you talk too much."
 
 On the fifteenth, a boy came down the north road alone, waist-deep in snow, his lips gone gray.
 
-Karin got him under blankets by the stable stove. He was the head driver's son. Between chattering teeth, he told them five wagons sat stuck under the high pass, snow to the hubs. Above the road hung a slope so loaded with new snow that it cracked and groaned in the dark. His father refused to drive under it. Two wagons had already turned back south.
+Karin got him under blankets by the stable stove. He was the head driver's son. Between chattering teeth, he told them five wagons sat stuck under the high pass, snow to the hubs. Above the road hung a slope so loaded with new snow that it cracked and groaned in the dark. His father refused to drive under it. Two other wagons had already turned back.
 
 Sasuke pulled on his cloak.
 

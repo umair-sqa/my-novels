@@ -102,7 +102,7 @@ Naruto was quiet. He pried a splinter off the wooden lip, rolled it between thum
 
 Snow creaked at the corner of the stable. One of the Grass men came round it with an armful of firewood, nodded to them both, and went on toward the tents. Sasuke nodded back.
 
-"Someone's going to tell my dad what was in that folder," he said. "He'll sit up reading it every night for a month. I know that face."
+"Someone's going to tell my dad what was in that folder," Naruto said. "He'll sit up reading it every night for a month. I know that face."
 
 "He sent it unopened."
 
