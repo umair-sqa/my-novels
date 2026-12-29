@@ -33,27 +33,27 @@ The origin story says it in its last line: "This is the world in which the New W
 
 ### What the videos have fixed on screen
 
-- **Made:** Short 01, "The Exile", as a narrated draft (1:49), and a 30-second battle teaser. The release log records no public release.
+- **Made:** Short 01, "The Exile", as a narrated draft (1:49), and a 30-second battle teaser. Episode 2, "The Vow", about 40 seconds, was put together on Dec 29. The release log records no public release.
 - **Approved design:** the black wolf (charcoal coat, one star on the forehead, starlight along the spine) and the eyes (pitch black, seven white stars).
-- **Fixed story beats:** the fight on broken rock, the black wolf going over the edge while the white wolf stays standing, and the line "His exile had begun."
+- **Fixed story beats:** the fight on broken rock, the black wolf going over the edge while the white wolf stays standing, and the line "His exile had begun." From Episode 2: he lost his pack, he howled and no one answered, he vowed to create his own pack of World Wolves, and he vowed to return one day for revenge. The unanswered howl is the best gift the videos give the novel, because the last arc can answer it.
 - **Not fixed yet:** the white wolf's look, the first humans, their home world, his small sleeping form, and how the energy gift and the pack bond look. All of these are stand-ins.
 
 ### The one thing this changes for the novel
 
 Short 04 tells its viewers the secret: everyone is his pack and he doesn't know. A reader who comes from the channel knows it on page one. So the novel can't use "who made this world?" as its big surprise.
 
-It can use something better. The reader knows, and the people in the book don't. What the videos still hide, and the novel can reveal, is why the wolves fought, what the exile forbids, what the white wolf wants, and what happens when the creator wakes up.
+It can use something better. The reader knows, and the people in the book don't. What the videos can't show, and the novel can, is what his people became while he slept, and what happens when he wakes up among them.
 
 ## 4. Clashes and how to settle them
 
 | # | Clash | Fix | Who decides |
 |---|---|---|---|
-| 1 | World Wolf eyes are **violet** in the novel and **sky blue** in the videos | PROPOSED: both are true, in order. Violet is the glow of the rank. When it is fully reached the glow settles, and the eyes stay sky blue for good. The creator sees the eyes he had hoped for | **Umair** |
+| 1 | World Wolf eyes are **violet** in the novel and **sky blue** in the videos | PROPOSED: both are true, in order. Violet is the glow of the rank. When it is fully reached the glow settles, and the eyes stay sky blue for good. The creator sees the eyes he had hoped for | **Umair: yes, 2026-12-30** |
 | 2 | World Wolf is **one person** in the novel and **a whole pack** in the videos | They fit. The creator hoped for a pack of them. The novel ends with the first | Settled |
 | 3 | Kings glow blue, World Wolves have sky-blue eyes | Always write Kings as deep blue, and only the last chapters as sky blue | Settled |
 | 4 | Three forms in the novel, "full-bodied wolves" in the videos | The story book wins: human, hybrid, wolf. The videos show none of it yet | Settled |
 | 5 | The Shorts plan says the creator can **feel** his pack and also that he is **unaware** of it | PROPOSED: asleep, he feels nothing. Awake, he hears a hum and takes it for the sound of the world he built | Umair, with the arc plan |
-| 6 | "Alpha" is the Yellow rank in the novel, but the video series is called "The Exiled Alpha" | In the novel, Alpha only ever means the rank. Nobody in it calls the creator an Alpha | Settled |
+| 6 | "Alpha" is the Yellow rank in the novel, but the videos call the creator an Alpha | In the novel, Alpha only ever means the rank. Nobody in it uses the word for him | Settled |
 | 7 | The video shows a small group of humans. The novel has 48,000 cities | PROPOSED: he settled people on all seven continents and the video shows one valley. About 70,000 people, growing slowly for about 10,000 years, make roughly 935 million. 48,000 cities of 20,000 on average need 960 million, so the sum works. A single group of twelve would only reach about 160,000 | Umair, with the arc plan |
 | 8 | The video files point to the novel for the "power-system documentation", but the novel only has the rank table | The gap is real. The rules the plot needs are proposed in [05-STORY-STRUCTURE.md](../05-STORY-STRUCTURE.md) | Umair, with the arc plan |
 
@@ -65,4 +65,4 @@ One warning for the videos: never show a dog, fox or wild wolf on the finished p
 
 **Missing, and proposed in this plan:** a lead, a cast, a plot, a reason nobody has reached Violet, what shifting costs, how long ago the world was made, a villain, and names for the places the plot visits.
 
-**Only Umair can supply:** why the two wolves fought and what the exile forbids. The files say not to invent these. The plan leaves the slot open and offers a suggestion.
+**Only Umair can supply:** why the two wolves fought. The files say not to invent it, and the novel no longer needs it, because the white wolf isn't in it.

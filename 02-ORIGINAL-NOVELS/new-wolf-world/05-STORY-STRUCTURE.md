@@ -1,6 +1,6 @@
 # Arc Plan
 
-**Status: PROPOSED (Claude, 2026-12-28).** Nothing here is canon until Umair approves it, and no chapters will be written before that. The fixed points come from Umair's story book: the ranks, the map, the kinds of conflict, and the lead becoming the first World Wolf at the end.
+**Status: PROPOSED (Claude, 2026-12-28, last arc reworked 2026-12-30).** Umair has approved the lead and his backstory, the eye colours and an ending about the first World Wolf only, with no white wolf. The rest is not canon until he approves it. He said the One Howl and Rusk's open bond can be decided later, so both are marked OPEN below. The fixed points come from Umair's story book: the ranks, the map, the kinds of conflict, and the lead becoming the first World Wolf at the end.
 
 ## The story in four sentences
 
@@ -14,7 +14,7 @@ A King cut a village apart and sold its people. The boy he threw away grows up c
 |---|---|---|---|
 | 1. **The Packless** | 1 to 3 | 1 to 100 | A nobody with the lowest rank brings down a King |
 | 2. **The One Howl** | 4 to 6 | 101 to 215 | War, an empire that is almost right, and the night that changes the world |
-| 3. **The First World Wolf** | 7 to 9 | 216 to 350 | A sleeping god wakes up, and his past comes looking for him |
+| 3. **The First World Wolf** | 7 to 9 | 216 to 350 | A sleeping creator wakes up, and the wrong man takes his strength |
 
 About 350 chapters of about 2,000 words. The story runs four years, from first snow to first snow. Close third person, past tense, on Rusk. One chapter at the start of Book 3 follows something small and tired that wakes under a tree and doesn't recognise the lights in the valley. It doesn't say who he is.
 
@@ -22,7 +22,7 @@ About 350 chapters of about 2,000 words. The story runs four years, from first s
 
 **The Scattering** happens eight years before Chapter 1. It gives Rusk his goal, his wound and his strange gift, and it leads him to every enemy he has in Books 1 and 2.
 
-**The One Howl** ends Book 2. For nine heartbeats, every person on seven continents feels every other person. Everyone alive throws back their head and howls. Then it stops, every oath that was taken by force is broken, and nobody knows why. Every problem in Book 3 comes out of that night:
+**The One Howl** ends Book 2. *(OPEN: Umair said "later". Book 1 doesn't depend on it.)* For nine heartbeats, every person on seven continents feels every other person. Everyone alive throws back their head and howls. Then it stops, every oath that was taken by force is broken, and nobody knows why. Every problem in Book 3 comes out of that night:
 
 | Because of the One Howl | It causes |
 |---|---|
@@ -30,7 +30,6 @@ About 350 chapters of about 2,000 words. The story runs four years, from first s
 | Everyone felt their enemies as people | Some soldiers can't fight again. Others hate it and call it an attack (Arcs 7 and 8) |
 | Three Emperors learn that one man can do this | They stop fighting each other and come for him (Arc 8) |
 | The sleeper is woken | The creator walks into his own world (Arc 7) |
-| The howl went further than the sky | The white wolf hears it (Arc 9) |
 
 ## The rules of power
 
@@ -43,7 +42,7 @@ The story book has the ranks but not how they work. The plot needs these rules, 
 5. **A forced oath leaks.** It holds, but it wears out the people under it. Their glow fades, and in the end they can't shift. The empire calls it the thinning and says it is a sickness. An oath given under a threat counts as forced, whatever the paper says.
 6. **Cutting.** A few trained wolves can cut a bond (canon: it can be severed). It takes minutes, it hurts, and the person is ill for weeks. It can't be done from far away or to a crowd.
 7. **Why nobody is Violet.** Nobody can force enough people, and nobody ever thought of asking. Most people think Violet is a children's story.
-8. **What Rusk can do.** He feels people without an oath. He can carry strength that is freely offered, up to what his body can bear. He can't command anyone, read minds, or shut it off in a crowd. He can't be sworn to anyone.
+8. **What Rusk can do** *(OPEN: a new power, to be decided before Arc 2 is outlined, because the end of Arc 2 uses it)*. He feels people without an oath. He can carry strength that is freely offered, up to what his body can bear. He can't command anyone, read minds, or shut it off in a crowd. He can't be sworn to anyone.
 
 **Numbers.** The story book leaves Kings and Emperors open. PROPOSED: a King is about 2,000 to 3,000 times a normal human (4 to 5 strong Lords), and an Emperor about 10,000 to 12,000 (4 to 5 Kings). World Wolf gets no number.
 
@@ -52,12 +51,12 @@ The story book has the ranks but not how they work. The plot needs these rules, 
 | When | Rank | Why he earns it |
 |---|---|---|
 | Start | Red | Eight years of long holds on empty roads |
-| End of Arc 1 | Orange | Ketta, who won't come home, still lends him her strength |
+| End of Arc 1 | Orange | Six hours of holding a shift past every limit he knew, and something he can't explain |
 | End of Arc 2 | Yellow | He stands in the line for people he could have left |
 | Arc 5 | Green | Three hundred worn-out workers lend him what they have left to hold up a falling mine |
 | After Arc 6 | Can't shift at all for a season | The price of the One Howl. He keeps the rank |
 | End of Arc 7 | Blue | A town chooses him without an oath |
-| End of Arc 8 | Indigo | He goes into Odran's bond and brings everyone out |
+| Arc 9, facing Odran | Indigo | Eight arcs of trained body, and the people behind him |
 | End of Arc 9 | Violet, then sky blue | The world is asked, and enough of it says yes |
 
 ## The count of 204
@@ -94,17 +93,19 @@ The village was 214: 9 died at the gate, 204 were taken, and Rusk was turned out
 5. A stray talking to a sworn woman gets noticed, and she pays for it. He leaves so that she won't pay more.
 6. Marl tells him to let it go. He takes a job to the toll house at Tolbridge, where the King's sales are copied, and goes in at night.
 7. He finds the page. 204 names. 45 went to places in Carrow. The other 159 have a seal he doesn't know.
-8. Captain Sorrel's patrol hunts him down the frozen river. He is finished. Then he feels Ketta, miles away, choosing to help. His eyes go orange and he outruns five warriors.
+8. Captain Sorrel's patrol hunts him along the frozen river. He is finished. Then he thinks he hears three notes, from much too far away. His eyes go orange and he outruns five warriors.
 
-**Turning point:** the other side of the page lists the next villages to be cut. The first is three days away. He can go looking for his own people or warn strangers.
+**Turning point:** the other side of the page lists the next villages to be cut. The first is due at midwinter. He can go looking for his own people or warn strangers.
+
+Chapter by chapter: [06-FULL-OUTLINE.md](06-FULL-OUTLINE.md).
 
 **What it causes:** he goes to warn them, and the King learns that someone has the page.
 
 ## Arc 2. Fourteen Fires (chapters 31 to 65)
 
-**Because** he has the list, he knows who is next. **Place:** the high villages of Fellside. **Time:** late winter to spring.
+**Because** he has the list, he knows who is next. **Place:** the high villages of Fellside. **Time:** midwinter to spring.
 
-1. The first village doesn't trust a stray. Its Alpha, Coll, sends his own runner to check, which costs a day.
+1. The first village doesn't trust a stray. Its Alpha, Coll, sends his own runner to check, which costs days, until Teck stumbles in with the page.
 2. They do plan. Half the village leaves by the upper pass, and Coll's line holds the road.
 3. The soldiers come by the pass. At the worst moment Coll's people reach for Rusk, and he pulls away from them. The line breaks and 61 people are cut and taken.
 4. He watches from outside what was done to him at 13. He sees that one of the cutters is weeping.
@@ -210,39 +211,41 @@ The village was 214: 9 died at the gate, 204 were taken, and Rusk was turned out
 
 **What it causes:** two Emperors who have hated Odran for thirty years sit down at a table with him.
 
-## Arc 8. The Wrong Violet (chapters 256 to 310)
+## Arc 8. The Wrong Violet (chapters 256 to 305)
 
 **Because** three Emperors now know that one man can break every oath on the planet, they march. **Place:** Carrow, from Saltgate to Oldroot. **Time:** summer to the next spring. This is the biggest war in the book.
 
 1. The Emperors tell the world that the howl was a weapon. Plenty of people believe it.
 2. Rogue Kings, rogue Alphas, freed people and strays end up on one side. They don't like each other, and they have all felt each other.
 3. Major and minor battles across the continent: Saltgate again, a river line, cities that open their gates and cities that don't, Lords against Lords, and a duel between Ulla and an Emperor. Each battle changes who can still fight. At the river Rusk meets Ivo in Odran's front line, and Ivo doesn't lower his spear.
-4. One Emperor sees Odran's own soldiers thinning under new oaths and takes her army home. Ivo watches it take his squad, one bed at a time.
+4. One Emperor sees Odran's own soldiers thinning under new oaths and takes her army home. The other goes home when his money runs out. Odran keeps coming. Ivo watches the thinning take his squad, one bed at a time.
 5. Odran works it out. The strength he touched that night didn't come from the crowd. It came from below, from one place. He turns the whole war towards a tree.
 6. The defenders see it coming and move the town out. Odran takes the last wagons, and offers Soot a trade. Soot won't fight people he brought into this world. He kneels, as Hessa did.
-7. Odran's eyes go violet and stay violet. The world bows to a World Wolf. He isn't one: the colour is the creator's own strength showing through him, and every person alive begins to thin.
-8. Lennart gets Rusk within reach and doesn't come back. Inside the bond Rusk sees everything Soot has hidden: another sky, people asleep in a meadow, and the forgetting laid over their faces. He frees him anyway, and Odran falls. Rusk's eyes are indigo.
+7. Rusk is close enough to feel it happen. Inside that bond he sees everything Soot has hidden: another sky, people asleep in a meadow, and the forgetting laid over their faces.
+8. Odran's eyes go violet and stay violet. The world bows to a World Wolf. He isn't one: the colour is the creator's own strength showing through him, and every person alive begins to thin.
 
-**Turning point:** he won the war and lost his friend. "You took us," he says. "You took it from us, and you never told me." Soot has no answer.
+**Turning point:** Rusk has lost the war, the town and his friend in one hour, and the last thing the friend showed him was a theft. "You took us," he says to nobody. "You took it from us, and you never told me."
 
-**What it causes:** a creator's strength has been torn open under the sky, and the howl has already carried. A star starts moving.
+**What it causes:** nobody on the planet can stand against Odran, and he believes he has already won.
 
-## Arc 9. A Pack of His Own (chapters 311 to 350)
+## Arc 9. The First World Wolf (chapters 306 to 350)
 
-**Because** the howl was heard, the white wolf comes. **Place:** Oldroot and the broken ridge above it. **Time:** summer to first snow.
+**Because** Odran carries a creator's strength, there is no army left that can fight him. **Place:** the roads of Carrow, then Oldroot. **Time:** summer to first snow.
 
-1. Soot sees the star before anyone. He knows who it is. He leaves in the night so that nobody will stand near him, because he still believes he is alone.
-2. Rusk tells people the truth about where they came from. Some weep, some don't care, and some want to hand Soot over.
-3. The white wolf arrives. He isn't cruel. He says what the exile's sentence was, and what it costs to break it. *(This part is Umair's. See [DECISIONS.md](DECISIONS.md), number 2.)*
-4. The price is the Scattering again, for the whole world: every person cut from every other, and the wolf taken out of all of them. They would live. They would each be alone.
-5. Nobody on the planet can refuse him. They accept that, and get ready.
-6. The black wolf fights the white wolf on broken rock, as he did at the very beginning. He goes over the edge again. This time somebody catches him.
-7. Rusk says it to him there: "You've had a pack for ten thousand years. We've been here the whole time."
-8. He doesn't command and he doesn't beg. He asks the world, and tells them they can say no. Many do. Enough say yes. Violet, and then the light goes quiet and his eyes are the blue of a clear sky.
+1. People accept it, because they have to. They kneel, go home, and wait to see what a World Wolf wants. What he wants is everybody.
+2. Rusk could walk away from Soot. He thinks about it for a whole chapter, and Hessa doesn't tell him what to do.
+3. He carries the truth instead, as he once carried parcels: where people came from, who brought them, what was taken. Some weep, some don't care, some say let the old wolf rot. The strays take it across every border.
+4. He asks for one thing. When he howls, they can answer or not.
+5. Lennart gets him inside Oldroot and doesn't come back.
+6. Rusk and Odran, on the ground where the village was cut apart. Rusk is Indigo by the end of it, and it isn't enough.
+7. He goes into the bond and cuts Soot free. Soot is nearly gone, and every wolf in the world is going with him. He lifts his head and howls once, the way he did in the dark before there was a world. He doesn't expect an answer. Nobody answered him then.
+8. Rusk answers. Then he asks the world, and tells them they can say no. Many do. Enough say yes.
 
-**The end of the fight:** Rusk doesn't beat the white wolf by force, because nobody here could. The sentence was about an exile leading a pack. This pack has its own World Wolf now, and it isn't the exile's to lose. The white wolf looks at those eyes for a long time, and goes.
+**The end:** Odran's violet was taken from one prisoner. Rusk's is given by everyone who chose to. Odran's goes out. Rusk's burns violet, then the light goes quiet, and his eyes are the blue of a clear sky. He is the first World Wolf. Soot sees the eyes he hoped for before he made anything else, and Rusk tells him: "You've had a pack for ten thousand years. We've been here the whole time."
 
-**Last chapter:** first snow at Oldroot. Ivo, 18 now, comes up the road by himself, and Rusk ticks the last name. At dusk a mother whistles three notes, and a black wolf by the fire lifts his head, because it could be for him.
+**Last chapter:** first snow at Oldroot. Ivo, 18 now, comes up the road by himself, and Rusk ticks the last name. At dusk a mother whistles three notes, and a black wolf by the fire lifts his head, because it could be for him. Later he looks up at one part of the sky for a long time. Rusk asks what is there. "Later," he says.
+
+**What stays open:** the white wolf never appears in this novel. The videos have the black wolf vow to return and take his revenge. That is another story, and the last chapter leaves the door open without promising it.
 
 ---
 
@@ -255,14 +258,14 @@ The village was 214: 9 died at the gate, 204 were taken, and Rusk was turned out
 | All the oldest songs begin on one morning | Arc 5 | Rusk |
 | The howl crossed every border and ocean | Arc 6 | The world |
 | Soot feels like everyone at once | Arc 7 | Rusk, who gets it wrong |
-| Where people came from and what was taken from them | Arc 8 | Rusk |
+| Where people came from and what was taken from them | Arc 8 | Rusk, then the world in Arc 9 |
 | That they are his pack | Arc 9 | Rusk, who puts together what he felt in Arc 7 and saw in Arc 8. Then the creator, last of all |
 
 Readers who watched the videos are ahead of everyone in the book. That is the fun of Book 3. Readers who didn't watch them get a fair mystery.
 
 ## Deaths in this plan, for Umair to approve
 
-Rusk's father and eight others at the Scattering (backstory). Brannoc in Arc 3, killed by his own Lords. Marl in Arc 6. Lennart in Arc 8. Odran at the end of Arc 8. 21 of the 204 die before Rusk finds them. Hessa, Ivo, Sorrel, Ketta, Roe, Ulla and the creator live.
+Rusk's father and eight others at the Scattering (backstory). Brannoc in Arc 3, killed by his own Lords. Marl in Arc 6. Lennart and Odran in Arc 9. 21 of the 204 die before Rusk finds them. Hessa, Ivo, Sorrel, Ketta, Roe, Ulla and the creator live.
 
 ## Harsh review of this plan
 
@@ -274,9 +277,9 @@ Read back as a hostile reviewer. What it found, and what changed:
 | A lead who is connected to everyone can solve anything | He can't command, can't shut it off and can't exceed his body. The biggest use costs him a season without shifting |
 | He looked like a chosen one | The gift is one unfinished cut made by a frightened boy, and that boy has to answer for it |
 | Odran was a plain tyrant | His empire is better to live in than most free land, and Rusk's own people choose to stay there |
-| The creator got off lightly for taking people and their memories | It breaks the friendship at the end of Arc 8 and has to be faced in Arc 9 |
-| Book 3 could feel like a new novel once a cosmic wolf arrives | He comes because of the One Howl, and asks for the Scattering again. The end is the first event, made as big as the world |
-| Friendship simply beats a god | Force doesn't win. Rusk's rank changes whose pack it is, and that ends the sentence |
+| The creator got off lightly for taking people and their memories | It breaks the friendship at the end of Arc 8, and in Arc 9 the whole world is told and may refuse him |
+| Book 3 could feel like a new novel once a cosmic enemy arrives | Umair cut the white wolf. The last enemy is the first one, on the ground where the village was cut apart |
+| Friendship simply beats an Emperor | It costs Rusk the asking. Many say no, and the plan shows who and why |
 | The videos spoil the secret | The book lets the reader know it and makes the characters late |
 | Odran, the real enemy, didn't appear until the middle | His seal is on the first page Rusk steals, and his envoy sits beside Brannoc in Arc 3 |
 | A rescue plan and a village defence where nobody thinks ahead | Both warnings now get a real plan, and the enemy beats the plan |
@@ -286,4 +289,4 @@ Read back as a hostile reviewer. What it found, and what changed:
 
 ## Next step
 
-Once the decisions are settled, Arc 1 gets a chapter-by-chapter outline and the novel gets its own style guide. Then Chapter 1.
+Umair looks at the Arc 1 outline in [06-FULL-OUTLINE.md](06-FULL-OUTLINE.md). On his yes, the novel gets its own style guide and Chapter 1 is written.

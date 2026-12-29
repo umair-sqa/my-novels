@@ -1,6 +1,6 @@
 # Characters and Backstory
 
-**Status: PROPOSED (Claude, 2026-12-28).** The documents don't say who the lead is, so everything here is a suggestion until Umair approves it. Names are working names. The creator's facts are canon from the DreamwildWorld files and are marked.
+**Status:** Rusk and his backstory are APPROVED (Umair, 2026-12-30: "Ok sure"). Everyone else is PROPOSED (Claude). Names are working names. The creator's facts are canon from the DreamwildWorld files and are marked.
 
 ## The lead: Rusk
 
@@ -51,13 +51,14 @@ It also hurts. In a crowded city he feels everyone at once, like standing in a h
 
 ## The creator: the black wolf
 
-**Canon:** a black Cosmic Wolf, beaten and exiled, with no one to depend on but himself. He made the world, brought the humans, gave them his energy, took their memories, shrank and slept. He doesn't know they are his pack.
+**Canon:** a black Cosmic Wolf, beaten and exiled, with no one to depend on but himself. He made the world, brought the humans, gave them his energy, took their memories, shrank and slept. He doesn't know they are his pack. Episode 2 of the videos, "The Vow", adds that he had a pack of his own and lost it, that he howled for them and no one answered, and that he vowed to make a pack of World Wolves and one day return for revenge.
 
 **Proposed for the novel:**
 
 - He sleeps under the tree at Oldroot. Short 04 already shows a hollow under an ancient tree below a snowy mountain, with a village in the valley.
 - He wakes in the middle of the story and walks out of the forest the size of a large wolf. In a world with no wolves, a wolf that never changes back into a person frightens everyone. The children of Oldroot name him **Soot**.
 - He is old, proud, lonely and curious. He made a world and has never seen a bakery.
+- He carries his vow. He keeps asking how strong people can become, and doesn't say why he wants to know. The novel ends before he acts on it.
 - He speaks rarely. He tells Rusk he was exiled long before he tells him anything else.
 - He did wrong as well as good. He took people from their home and took away their memory of it, and he never asked them. The book doesn't let that pass. Rusk learns it at the worst moment and is furious.
 - The hooded "Working Form" in the DreamwildWorld notes could be how he walks among people once he is stronger. Optional.
@@ -90,7 +91,7 @@ He is polite, he listens, and he keeps his word. He should be right about enough
 
 **Canon:** a Cosmic Wolf of the same class, stage and rank as the black one. He won. His motives and his future role are reserved by Umair.
 
-The arc plan gives him a place in the last arc and leaves his reasons blank. A suggestion is in [DECISIONS.md](DECISIONS.md).
+**He doesn't appear in this novel.** Umair, 2026-12-30: "No, it's only first world wolf." The story ends with Rusk becoming the first World Wolf. The black wolf's revenge belongs to a later story.
 
 ## Relationships
 
