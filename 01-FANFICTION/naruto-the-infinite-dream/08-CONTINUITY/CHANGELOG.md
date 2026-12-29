@@ -1,0 +1,9 @@
+# Changelog
+
+## 2026-12-29
+
+- Project added from Fourth Consolidated Draft v0.5 and the planning conversations between Umair, ChatGPT and Claude. No prose drafted.
+- AUTHOR: canon scope for audits is broad Naruto lore.
+- AUTHOR: the decisive canon battle never happens; the novel begins with Izuna's death; Hashirama gets a wooden prosthesis; preparation is about 20 years.
+- AUTHOR: the archive theft reads as defence building; the raid takes medical ninjutsu; Uzumaki healing research comes from their constitution.
+- Draft v0.6 applied these, plus audit fixes (Flying Thunder God already exists, one dream rule, specialist training order), then was split into the numbered files here.

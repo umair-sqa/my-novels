@@ -80,6 +80,24 @@
       ]
     },
     {
+      "projectId": "naruto-the-infinite-dream",
+      "title": "Naruto: The Infinite Dream",
+      "type": "fanfiction",
+      "status": "PLANNING",
+      "genre": "Naruto AU / dark fantasy / political intrigue",
+      "path": "01-FANFICTION/naruto-the-infinite-dream",
+      "manifest": "01-FANFICTION/naruto-the-infinite-dream/project.json",
+      "legacyFolderSlug": "naruto-the-infinite-dream",
+      "stateKey": "naruto-the-infinite-dream",
+      "universes": [
+        {
+          "universeId": "naruto",
+          "version": "1.6.0",
+          "relationship": "adapted-franchise"
+        }
+      ]
+    },
+    {
       "projectId": "the-last-winter-of-wyrm",
       "title": "The Last Winter of Wyrm",
       "type": "original",
