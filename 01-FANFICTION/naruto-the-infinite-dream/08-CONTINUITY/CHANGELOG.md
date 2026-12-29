@@ -8,3 +8,4 @@
 - AUTHOR: the archive theft reads as defence building; the raid takes medical ninjutsu; Uzumaki healing research comes from their constitution.
 - Draft v0.6 applied these, plus audit fixes (Flying Thunder God already exists, one dream rule, specialist training order), then was split into the numbered files here.
 - AUTHOR: seven-arc plan added. Uzumaki operation is theft only; specialists fight; only Madara knows the goal; the Ten-Tails emerges too fast for anyone to respond.
+- AUTHOR: Madara keeps the Nine-Tails, leaving eight specialists. The Senju and Uzumaki hold back because the Uchiha are no direct threat and fighting Madara is too costly.

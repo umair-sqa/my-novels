@@ -117,7 +117,7 @@ Responsibilities:
 
 A senior Uchiha warrior who supervises the nine weapon specialists.
 
-The individual may eventually wield Kurama's or Gyūki's weapon, but this is not yet locked.
+The individual may eventually wield Gyūki's weapon, but this is not yet locked.
 
 Responsibilities:
 
@@ -138,6 +138,8 @@ A sixth position may be added if the organisation's operational requirements jus
 These are organisational roles, not final character identities. Names, ages, personalities and relationships remain to be designed.
 
 ## 12. Nine Uchiha Specialists
+
+**AUTHOR update:** there are eight specialists. Madara keeps the Nine-Tails, so the Kurama entries below no longer describe a specialist.
 
 Each weapon is assigned to an individual Uchiha specialist.
 
@@ -208,13 +210,13 @@ Only candidates who pass the preliminary trials can approach an occupied weapon.
 
 ### 12.4 Specialist personalities
 
-The nine specialists should not be interchangeable.
+The eight specialists should not be interchangeable.
 
 Potential character archetypes include:
 
 - A scarred veteran who regards the beast as a military weapon.
 - A young prodigy who gradually begins communicating with the beast.
-- A fiercely loyal zealot assigned to Kurama's gauntlets who suffers progressive chakra damage.
+- A fiercely loyal zealot who suffers progressive chakra damage.
 - A disciplined specialist who treats the weapon as a dangerous responsibility rather than a privilege.
 - A candidate who develops an unexpected bond with their beast.
 

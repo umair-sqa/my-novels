@@ -24,7 +24,7 @@ Nothing here is approved by implication.
 
 ## Raised by the seven-arc plan
 
-15. Beasts vanish for more than ten years, and Mito works out what the stolen scrolls were for. Why do the Senju and Uzumaki not act before the Rinnegan?
+15. Does Madara use a weapon for the Nine-Tails, or control it directly?
 16. What cover story do the inner circle and specialists follow, and what are they told when the weapons are dismantled?
 
 ## Remaining development tasks
@@ -35,7 +35,7 @@ Nothing here is approved by implication.
 |---|---|
 | High | Establish exact ages and historical chronology. |
 | High | Design the five or six inner-circle members. |
-| High | Design all nine Uchiha specialists. |
+| High | Design all eight Uchiha specialists. |
 | High | Establish the exact beast acquisition locations and encounter progression. |
 | High | Develop the weapon construction and testing process. |
 | High | Verify the precise Rinnegan and Ten-Tails sealing sequence. |

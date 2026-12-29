@@ -18,7 +18,7 @@ Capturing the beasts is not enough without the knowledge to contain them. During
 
 ### Arc IV: The Hunt for the Nine (Years 3 to 14)
 
-The Uchiha hunt the tailed beasts. Instead of creating Jinchuriki, Madara seals each beast into a prepared weapon, which holds and transports it until the next stage. The nine Uchiha specialists fight with these weapons (sections 9 to 12).
+The Uchiha hunt the tailed beasts. Instead of creating Jinchuriki, Madara seals each beast into a prepared weapon, which holds and transports it until the next stage. Eight Uchiha specialists fight with these weapons, and Madara keeps the Nine-Tails himself (sections 9 to 12).
 
 ### Arc V: The Six Paths (Years 14 to 18)
 
@@ -26,7 +26,7 @@ The Gunbai absorbs and stores tailed-beast chakra. Combined with Hashirama's cel
 
 ### Arc VI: The False God (Years 19 to 20)
 
-Madara summons the Demonic Statue, transfers all nine beasts and becomes the Jinchuriki of the Ten-Tails. The Uchiha have held the beasts for years and the Rinnegan is the last missing piece, so once he has it the change is sudden and massive. The Ten-Tails emerges complete, leaving almost no time to respond. No alliance forms and no army marches. The world is divided, busy with its own wars and unaware of what is happening.
+Madara summons the Demonic Statue, transfers all nine beasts and becomes the Jinchuriki of the Ten-Tails. The Uchiha have held the beasts for years and the Rinnegan is the last missing piece, so once he has it the change is sudden and massive. The Ten-Tails emerges complete, leaving almost no time to respond. No alliance forms and no army marches. The world is divided, busy with its own wars and unaware of what is happening. The Senju and Uzumaki also hold back earlier: the Uchiha are not a direct threat, and only Hashirama could fight Madara, at great risk while the Uchiha hold the beasts.
 
 ### Arc VII: The Last Dream (Year 20)
 
