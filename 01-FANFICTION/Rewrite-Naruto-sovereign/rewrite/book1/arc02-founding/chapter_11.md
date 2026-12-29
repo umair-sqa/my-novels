@@ -4,7 +4,7 @@
 
 The old road went south out of the camp in a long pale ribbon, and Sasuke ran it until his ribs started to talk.
 
-Sakura had knit them on the third day. They held. They just had opinions about being used, and by the second hour of running they were sharing all of them, one sharp word with every breath.
+Sakura had knit them at dawn after the fight. They held. They just had opinions about being used, and by the second hour of running they were sharing all of them, one sharp word with every breath.
 
 He kept going.
 

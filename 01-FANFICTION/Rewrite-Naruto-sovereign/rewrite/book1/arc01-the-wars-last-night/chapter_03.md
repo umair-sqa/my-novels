@@ -52,11 +52,11 @@ The blow took him under the ribs and lifted him clear off the ground. He went tu
 
 "I'm fine!" Naruto was already on his hands and knees, spitting blood into the grit. "Your left or my left, you jerk?"
 
-Sasuke's ears went red. "Yours!"
+Sasuke's ears went red. "I meant your right!"
 
-"Then say mine!"
+"Then say right!"
 
-"Fine! Your left!"
+"Fine!" Sasuke caught the next pair moving. "Now your left!"
 
 Two of the shadows were already sliding toward Naruto across the stone, silent and sure. The real Madara stayed where he was. He stood with the staff floating at his shoulder and watched, his head tipped to one side.
 
@@ -154,7 +154,7 @@ Sasuke traded places with the stone.
 
 Pain went through his left eye like a nail. The world jumped, and there was Madara's spine in front of him, the black robe, the white hair streaming. Kusanagi was lit before his feet touched down. He drove it in high, through the back of the shoulder, until the guard knocked bone.
 
-At the same instant, across the field, Naruto's palm came down on the last shadow's skull and smashed it into smoke, and Naruto kept coming. He came right through the smoke, through the space where the shadow had stood, with a black orb stretched long in his fist, and he swung it two-handed into Madara's ribs from the front. This time a streak of gold came off the staff and stayed on Madara's skin.
+At the same instant, across the field, Naruto's palm came down on the last shadow's skull and smashed it into smoke, and Naruto kept coming. He came right through the smoke, through the space where the shadow had stood, with a black orb stretched long in his fist, and he swung it two-handed into Madara's ribs from the front. This time a streak of gold ran up from the ribs and caught along the edges of the cut in Madara's shoulder.
 
 Madara grunted.
 

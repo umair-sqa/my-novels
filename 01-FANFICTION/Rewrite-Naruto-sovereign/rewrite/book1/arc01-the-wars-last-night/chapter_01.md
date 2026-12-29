@@ -18,7 +18,7 @@ Madara stood under it with horns.
 
 White had run into his hair from the roots. Two horns curved up from his brow. A black staff hung in the air behind him, ringed by dark orbs, each one smaller than a fist and stiller than anything Sasuke had ever seen.
 
-The nine beasts were inside him, every one of them, sealed through the statue before Sasuke ever reached the field. One of his eyes was a Rinnegan. The other stayed shut.
+The nine beasts were inside him, every one of them, sealed through the statue before Sasuke returned to the fight. One of his eyes was a Rinnegan. The other stayed shut.
 
 Off to the left, Gai lay where Naruto had set him down, his skin still smoking from the last gate. Lee knelt over him with both hands pressed to his teacher's chest, his shoulders heaving.
 
@@ -84,7 +84,7 @@ Sasuke's jaw tightened. "One eye."
 
 "So?"
 
-"Kakashi could twist the other one out of his hand from here. Now he can't." Sasuke's gaze was already sweeping the field. "And he knows where it is."
+"Madara wants his other Rinnegan. Kakashi could've twisted it out of his hand from here. Now he can't." Sasuke's gaze was already sweeping the field. "And Madara knows where it is."
 
 He swung around. At the bottom of the nearest crater, Obito lay on his back in the rubble, gray-faced and hollow. Something black covered half his body like a skin, glossy in the moonlight.
 
@@ -222,6 +222,6 @@ Naruto set Obito down very carefully. Then he stood and stared out at the field,
 
 Nobody else on the field was awake.
 
-In the palm of his left hand, where the Sage had held it, the crescent began to burn.
+In Sasuke's left palm, where the Sage had held it, the crescent began to burn.
 
 On the broken slab, Madara lowered his chin. His three eyes found the violet armor, and one brow went up.

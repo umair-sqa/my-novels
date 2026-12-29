@@ -82,7 +82,7 @@ A great shell. A slug with steam rising from it. Wings. Horns. A coiled tail.
 
 The tailed beasts. Their chakra, at least. They hung in the morning sky over the plain, huge and half-clear, like shapes made out of colored smoke. All across the field, people stopped shouting and looked up.
 
-The last stream was red-gold. It came out of Madara slowly, reluctantly, almost the last of all. It rose into the shape of a vast fox with nine tails lashing.
+The last stream was red-gold. It came out of Madara slowly, reluctantly. It rose into the shape of a vast fox with nine tails lashing.
 
 It turned its great head and looked down at Naruto.
 

@@ -80,7 +80,7 @@ Whatever it was, it would go on.
 
 Madara glanced at the kite in the corner, with its crooked fish and its mended strut. Someone had made that badly and fixed it badly, and the child had loved it anyway. The dream would give the child a better kite. A perfect one. It would never tear. Nobody would ever have to sit up late with a needle and thread, fixing it.
 
-The child would never be five. The child would never lose another tooth, or grow tall, or come home angry from some quarrel and be ashamed of it later. The child would hang here smiling while the tree drank, for as long as the tree wished to drink.
+The child would never have another birthday. The child would never lose another tooth, or grow tall, or come home angry from some quarrel and be ashamed of it later. The child would hang here smiling while the tree drank, for as long as the tree wished to drink.
 
 He thought, for no reason he could name, of the old man from Stone.
 

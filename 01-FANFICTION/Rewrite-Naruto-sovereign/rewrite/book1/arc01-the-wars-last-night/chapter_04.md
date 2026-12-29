@@ -100,7 +100,7 @@ They went together.
 
 Twenty Narutos poured off the ridge in a roaring orange flood.
 
-Madara watched them come. He made no move at all. His four shadows stepped out of him instead, and where they passed, clones burst into smoke one after another, pop pop pop, a whole row of them gone between two heartbeats.
+Madara watched them come. He made no move at all. His four shadows stepped out of him again, and where they passed, clones burst into smoke one after another, pop pop pop, a whole row of them gone between two heartbeats.
 
 The real Naruto ran in the middle of the pack and felt each one go, a little tug of memory every time. A fist in the throat. A knee. A staff across the face. He gritted his teeth and kept running.
 
@@ -118,7 +118,7 @@ He went over the wall. Madara was waiting on the other side.
 
 "Again," Sasuke snarled, from somewhere.
 
-Again. And again. Every time they closed, something came between them. A rod. A shadow. Madara himself, stepping into the space between two reaching hands with his arms folded, eyes moving from one glowing palm to the other.
+Again. And again. Every time they closed, something came between them. A rod. A shadow. Madara himself, knocking one wrist aside just before the other palm reached him.
 
 He knew. Of course he knew. He could see chakra. He could probably see the seals burning right through their skin.
 
