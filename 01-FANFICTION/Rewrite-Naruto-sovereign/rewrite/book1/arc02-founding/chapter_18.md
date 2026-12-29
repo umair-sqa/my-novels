@@ -132,7 +132,7 @@ The eye opened. Six rings, very bright, in a face that was almost a skull. It fo
 
 "Come here."
 
-Sasuke came.
+Sasuke leaned closer.
 
 "Take it." The voice was a thread. "When I'm gone. Don't let them cut it out. Don't let them put it in a jar." The eye held him. "You've seen the jars."
 
@@ -206,7 +206,7 @@ He knew. He could feel them, the pair of them, cool and heavy and even in his he
 
 The sky was there, and the falls, and the statues. And over all of it, laid across the valley like a second map, was every thread of chakra in the field: three hundred and twenty bright knots of it in the grass, Kakashi's gray and steady, Yamato's crowded with old green, Karin's a hot red coal. Obito's was gone. Where it had been there was a stillness, cool and complete.
 
-He lifted his head and looked north.
+He lifted his head and looked east.
 
 Far up the Leaf road, a morning's march beyond the hills, a small sun was moving along it. Gold and hot and too bright to look at straight. As Sasuke watched, it stopped.
 

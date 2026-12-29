@@ -162,7 +162,7 @@ Hibiki was still looking at him.
 
 She thought about that. "Is it nice?"
 
-"I don't know," Sasuke said. "I haven't seen it."
+"I don't know," Sasuke said. "I've only seen the falls."
 
 Naruto laughed out loud. He laughed so hard he had to sit down on a cart shaft, holding his side, and the cart creaked under him. Two of the Grass children laughed too, because he had, and then a few of the adults, thin and cracked, people who had walked all day with their shoulders up round their ears and had just been told the place ahead might be terrible.
 

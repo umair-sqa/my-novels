@@ -234,7 +234,7 @@ Sasuke opened his left hand. The crescent still sat there, dimmed along both hor
 
 "Karin says months," Naruto said. "Maybe a year if we stay out of trouble. Less if we don't." A crooked grin tugged at one side of his mouth, quieter than at noon. "So we'll get less."
 
-He scratched one ankle through his sock, eyes dropping to Sasuke's clenched hand. "Those jars back there," Naruto said. "Shouldn't have pushed the main gate on you before we saw inside."
+He scratched one ankle through his sock, eyes dropping to the crescent in Sasuke's palm. "Those jars back there," Naruto said. "Shouldn't have pushed the main gate on you before we saw inside."
 
 Sasuke closed his fingers over the fading mark. "Konoha's not the only place with cellars," he said. "And I'm still not letting anyone hang my name on their fence."
 

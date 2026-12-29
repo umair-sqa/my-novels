@@ -40,7 +40,7 @@ Then he planted himself beside the sign with his pack strapped high.
 
 "I said okay."
 
-Naruto grinned. He pushed up and punched Sasuke in the good shoulder, and Sasuke stood still and let him. Then Naruto walked north up the road, turning twice to wave, and on the second wave Sasuke lifted his hand.
+Naruto grinned. He pushed up and punched Sasuke in the good shoulder, and Sasuke stood still and let him. Then Naruto took the east road home, turning twice to wave, and on the second wave Sasuke lifted his hand.
 
 Hibiki watched Sasuke watch the road until the dust settled back down. Then she walked off toward the cook fire to fetch him a rice ball.
 
@@ -146,7 +146,7 @@ The carter glared down at Sasuke's dark coat and tight jaw. "You can't keep ever
 
 For one breath the carter stared straight into Sasuke's dark eyes, weighing the straight shoulders and the flat line along his mouth. The driver fished a dry half bun from his shirt, dropped it onto the burlap, left his copper lying in the dirt, and reached for the whip.
 
-Before the oxen moved, Sasuke reached over the sacks, hooked his good arm under the boy's shoulder, and swung him down to the lane. His bandaged side pulled hard against his ribs. He set his teeth and lowered both bare feet onto packed earth.
+Before the oxen moved, Sasuke reached over the sacks, hooked his good arm under the boy's shoulder, and swung him down to the lane. His bandaged side pulled hard against his ribs. He set his teeth and sat the boy on the packed earth against his knee.
 
 The carter cracked the reins once and rolled south without looking back.
 
@@ -186,7 +186,7 @@ Sasuke pushed back to his feet, brushing gravel from his knee as dusk settled fl
 
 The dawn yard opened in week five, during the cool gray hour before the July heat climbed over the ridge.
 
-Sasuke stood on the flat stretch past the stable, near the riverbed, while the sky thinned pale overhead. He said anyone could step out, and on morning one sixty people filled the dirt.
+Sasuke stood on the flat stretch past the stable, near the riverbed, while the sky thinned pale overhead. He said anyone could step out, and on the first morning, sixty people filled the dirt.
 
 "The first step is called White," Sasuke said. "Hold your chakra over both hands, like a skin. Hold it a full minute. Then I drop rice on it, and the grain bounces."
 

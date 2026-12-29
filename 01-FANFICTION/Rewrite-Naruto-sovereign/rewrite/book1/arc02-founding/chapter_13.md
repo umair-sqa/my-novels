@@ -108,7 +108,7 @@ The scrub scratched. The riverbed was dry, which he took personally. The food wa
 
 Then one afternoon he drifted off down the empty riverbed, whistling, and strolled back at dusk to mention that there was water ten feet under the second bend, if anybody cared.
 
-Everybody cared. They dug a second well. Suigetsu supervised from a rock with the cleaver across his knees and gave advice nobody wanted.
+Everybody cared. They started digging a second well. Suigetsu supervised from a rock with the cleaver across his knees and gave advice nobody wanted.
 
 "Where'd you get that thing?" Karin asked him.
 

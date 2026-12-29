@@ -2,7 +2,7 @@
 
 *October. Kōgetsu.*
 
-Kurama woke him on the road at noon.
+At noon Kurama spoke.
 
 Naruto had been walking behind the mule, kicking a pebble, sulking about the tube on his back. Then the heat came up in his belly all at once, and the voice came with it, low and urgent, with no grumbling in it at all.
 
@@ -12,7 +12,7 @@ Naruto had been walking behind the mule, kicking a pebble, sulking about the tub
 
 *Go back, kid. Right now.*
 
-He went. He dropped the pebble and turned and ran, and Granny Tsunade shouted his name behind him, and he didn't stop. He ran down out of the hills with the mandate banging against his spine, and kept running when his legs began to burn, and when they stopped burning he ran some more. The sun went across the sky and down the other side of it.
+He went. He left the pebble in the dust and turned and ran, and Granny Tsunade shouted his name behind him, and he didn't stop. He ran down out of the hills with the mandate banging against his spine, and kept running when his legs began to burn, and when they stopped burning he ran some more. The sun went across the sky and down the other side of it.
 
 Kurama said nothing more the whole way. Naruto's mouth went dry and stayed dry. He kept asking, out loud, in gasps, what had happened, who was hurt, was it Sakura, was it Kakashi-sensei, was it Sasuke. The fox only lay curled up in the heat of his belly and kept that terrible silence, and Naruto ran harder.
 
@@ -35,6 +35,8 @@ A man sat beside it in a long white coat, with yellow hair that stuck out in eve
 Naruto stopped walking.
 
 He knew them. He had met them both before, in the dark place inside his own head where the seal lived. His father, for a few minutes, while the Leaf burned down around Pain. His mother, longer, while Kurama tried to tear him apart. Both times they had said goodbye, and both times they had gone.
+
+He'd fought beside his father in the war, too. He'd never seen them sitting together.
 
 The woman turned her head.
 
@@ -76,7 +78,7 @@ Kakashi was there before anyone else. He had dug the grave himself, by the look 
 
 "Early," he said.
 
-Nobody else understood it. Naruto did. He swallowed hard and stood next to him.
+Naruto knew what he meant. He swallowed hard and stood next to him.
 
 Yamato came. Sakura came, and Karin, and Sasuke, who stood a little apart with his arms folded and both his eyes shut. Neji came, and stood straight. Shikamaru brought his father.
 
