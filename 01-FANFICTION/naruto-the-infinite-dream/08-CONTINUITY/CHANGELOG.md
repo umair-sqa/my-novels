@@ -12,3 +12,4 @@
 - AUTHOR: Nine-Tails Armour combining with Susanoo; Uchiha Sage Mode; great battle in which Tobirama dies and Hashirama is spared but loses his sage power to Madara.
 - AUTHOR: the great battle is an unplanned encounter.
 - AUTHOR: Madara does not actively seek revenge on Tobirama; he takes it when the chance arrives.
+- AUTHOR: Arc I flow approved and added to the full outline. No prose drafted.

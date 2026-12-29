@@ -4,9 +4,9 @@ Nothing here is approved by implication.
 
 ## Before Arc 1
 
-1. Scene and chapter flow inside Arc I.
+1. Names for the mine, the two lords, the river crossing and the escorts.
 2. Names and roles of the Uchiha who appear in it.
-3. Chapter 1's opening: Izuna's wounding on the page, or just after his death.
+3. Whether each team of four includes its leader. The outline assumes it does.
 4. Point of view and chapter length.
 5. Why the Uchiha keep following Madara after he leaves the war.
 
