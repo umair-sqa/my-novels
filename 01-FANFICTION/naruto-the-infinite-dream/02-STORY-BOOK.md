@@ -17,7 +17,7 @@ Franchise baseline: broad Naruto lore (manga, novels, anime, databooks and other
 10. Only Madara knows that the real goal is the Infinite Tsukuyomi.
 11. Once Madara has the Rinnegan, the Ten-Tails emerges complete so quickly that nobody can respond.
 
-12. Madara keeps the Nine-Tails himself. Eight specialists hold the other eight beasts. This replaces the older wording about nine specialists.
+12. Madara keeps and wields the Nine-Tails weapon himself. Eight specialists hold the other eight beasts. This replaces the older wording about nine specialists.
 13. The Senju and Uzumaki do not act against the Uchiha because the Uchiha are not a direct threat. Only Hashirama can fight Madara, and that fight cannot be taken lightly while the Uchiha hold several tailed beasts, the Nine-Tails among them.
 
 ## Not yet confirmed (PROPOSED)
@@ -48,7 +48,7 @@ Section numbers are those of the source draft (v0.6), kept so references still w
 14. The nine tailed beasts are sealed into customised weapons.
 15. Each weapon contains a beast-specific chakra mechanism.
 16. The weapons use chakra metal, Hashirama-cell wood, Eight Trigrams Seals, Space-Time Sub-Seals and Yin Seal capacitors.
-17. Eight Uchiha specialists wield the weapons; Madara keeps Kurama.
+17. Eight Uchiha specialists wield the weapons; Madara wields the Nine-Tails weapon.
 18. Specialist selection requires Sharingan proficiency and elemental compatibility.
 19. Mangekyō Sharingan is not mandatory for specialist selection.
 20. The beasts remain conscious and capable of resistance.

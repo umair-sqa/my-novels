@@ -24,8 +24,7 @@ Nothing here is approved by implication.
 
 ## Raised by the seven-arc plan
 
-15. Does Madara use a weapon for the Nine-Tails, or control it directly?
-16. What cover story do the inner circle and specialists follow, and what are they told when the weapons are dismantled?
+15. What cover story do the inner circle and specialists follow, and what are they told when the weapons are dismantled?
 
 ## Remaining development tasks
 

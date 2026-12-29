@@ -310,7 +310,7 @@ Capabilities:
 
 ### 11.9 Kurama — Seal-Capacitor Chakra Gauntlets
 
-**AUTHOR update:** Madara keeps the Nine-Tails. No specialist is assigned to it. Whether he uses these gauntlets or controls Kurama without a weapon is still open, so read the design below as PROPOSED.
+**AUTHOR update:** Madara wields the Nine-Tails weapon himself. No specialist is assigned to it. Where the text below speaks of the wielder, it means Madara.
 
 **Weapon:** Seal-Capacitor Chakra Gauntlets.
 

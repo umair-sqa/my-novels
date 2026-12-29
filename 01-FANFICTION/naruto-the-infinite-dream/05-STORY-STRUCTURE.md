@@ -18,7 +18,7 @@ Capturing the beasts is not enough without the knowledge to contain them. During
 
 ### Arc IV: The Hunt for the Nine (Years 3 to 14)
 
-The Uchiha hunt the tailed beasts. Instead of creating Jinchuriki, Madara seals each beast into a prepared weapon, which holds and transports it until the next stage. Eight Uchiha specialists fight with these weapons, and Madara keeps the Nine-Tails himself (sections 9 to 12).
+The Uchiha hunt the tailed beasts. Instead of creating Jinchuriki, Madara seals each beast into a prepared weapon, which holds and transports it until the next stage. Eight Uchiha specialists fight with these weapons, and Madara wields the Nine-Tails weapon himself (sections 9 to 12).
 
 ### Arc V: The Six Paths (Years 14 to 18)
 
