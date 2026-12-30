@@ -184,3 +184,11 @@ Silver: a plain ring held to skin and tongue for an hour, worn three days: no ef
 
 ## Chapter 5 world additions (Agent 07)
 Plant effect (Kaito only): a bitter root sold at the east market for liniments gives a short surge of senses and strength, followed by sickness, shaking and a lost day. No dose or preparation stated. Review: officers with cell access must give written reasons for sign-outs beyond the district boundary. Custody wing: heavy door, short stair, long corridor, cells on the left, hanging lamp at the night desk, clerks pencil full moons on the calendar. Genzō held alone in cell nine, three bowls a day.
+
+## Chapter 6 world additions (Agent 07)
+A Bite works on a night two days past the full moon (Day 64). The bitten person has a three-day fever, vomiting and delirium; eyes appear electric blue at the fever's peak and are black and ordinary afterward. Kaito's teeth shift on demand for the Bite. A faint second pulse is felt by Kaito in the chest; first heard as a sound at the Bite. The Anchor held a minute on Moon #3. Block procedure: discrepancy found at the dawn count; every officer on the wing account in writing; block closed to visitors; a runner sent to the border post; Iori Kameda's clerk on site.
+* AF-04: teeth shift on Day 64 (after claws Day 20) before D04's "controlled". AF-05: Genzō's scar, younger brother, sandal stall in a northern town. Awaiting author confirmation.
+
+## Chapter 7 world additions (Agent 07)
+Pain Siphoning observed: drawn by touch from a feverish Bitten person; cold flow; dark lines up Kaito's forearm; tremor the next day. Roar observed: a raised voice from Kaito forces both Betas to their knees with claws and teeth out at a few paces. Second Bite (Day 79) repeats the pattern: fever three days, blue eyes at peak, black afterward. Review: scope widened after a second absence; every night staff entry since Day 57 to be reconstructed; interview room off the reception hall.
+* AF-06: Pain Siphoning and Roar appear without trained control. AF-07: Rei Senda rendered male. Awaiting author confirmation.

@@ -9,4 +9,4 @@ Naruto AU fanfiction · working title · foundation v0.3. Arc 1: The Custody Led
 - [Decision reconciliation](09-RESEARCH/Uchiha-Werewolf-Decision-Reconciliation-v0.3.md) and [canon audit](09-RESEARCH/Uchiha-Werewolf-Canon-Audit-v0.3.md).
 - [Studio living state](12-STUDIO/story-book/08-living-state-tracker.md), [character ledger](12-STUDIO/story-book/10-character-development-ledger.md), [Arc 1 brief](12-STUDIO/workspace/arc-01/arc-brief.md), [Chapter 1 QA](12-STUDIO/workspace/arc-01/chapter-001-qa-report.md), [Story Book diff](12-STUDIO/workspace/arc-01/chapter-001-story-book-diff.md).
 - Source hierarchy: approved author decisions > v0.3 foundation > authorized manuscript and reconciled living state for realized events. No existing novel files altered.
-- Next: Chapter 6, Day 63 to Day 72, "First Subject" (Chapters 1 to 5 locked; release PENDING).
+- Next: Chapter 8, Day 96 to Day 108, "Yellow" (Chapters 1 to 7 locked; release PENDING).

@@ -24,3 +24,9 @@ M01: the wooden sword as benchmark (splinter, welt). M02: notebook of "market pr
 
 ## Chapter 5 motif evidence
 M01: the granary wall time as benchmark. M02: the written statements, the register copy, the transfer book. M03: penciled moons on the wing calendar, "two days off". M04: Tadayoshi's tea in Kaito's mind when he refuses to name him. M05: warm drill shed against the cold wing.
+
+## Chapter 6 motif evidence
+M02: the count and the ledger gap; "Does not know" in Masanori's margin. M03: Moon #3 passed and a moon two nights past full. M04: the Anchor lasts a minute; Kaito cannot give it to Genzō. M05: cold chamber and one warm lamp.
+
+## Chapter 7 motif evidence
+M02: Iori's reconstruction of the night staff entries; the revised roster ending Kaito's night access; the scrap of cloth folded and set down. M03: the circled moon three days away. M04: no Anchor to give the captives. M05: the cold basin, the lamp, the ink-lined arm.

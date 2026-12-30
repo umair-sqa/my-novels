@@ -65,3 +65,9 @@ Kaito: measured, covert, plausible pretexts (situational). Sōma: real bout, gri
 
 ## Chapter 5 verified observations
 Kaito: delays risk, tests with safeguards, protects Tadayoshi (SITUATIONAL). Masanori: sees patterns, withholds (CONFIRMED). Sōma: covers for him (CONFIRMED). Genzō: blunt, counts by meals (CONFIRMED, first appearance). Matches `02`.
+
+## Chapter 6 verified observations
+Kaito: builds a flawed argument and makes the choice anyway (SITUATIONAL; moral cost visible). Genzō: orders his accounts, bargains, refuses gratitude (CONFIRMED). Masanori: writes the plain words (CONFIRMED). Sōma: frightened and honest (CONFIRMED). Matches `02`.
+
+## Chapter 7 verified observations
+Kaito: replicates, withholds, reports precisely (SITUATIONAL). Rei: dry questions, folds a scrap (CONFIRMED). Genzō: names the promise (CONFIRMED). Iori: reads for the figure that does not add up (CONFIRMED). Masanori: ends the night access (CONFIRMED). Matches `02`.

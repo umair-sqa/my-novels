@@ -23,3 +23,5 @@ Kaito accepts provisional professional obligations; Masanori's trust remains con
 Yui Amakawa: professional, cautious. She holds a written clean finding on Kaito and an open invitation to return. Not leverage yet.
 * Ch4: Sōma's trust rises after the bout. Two night officers now gossip about Kaito's speed. Masanori has posted Kaito as junior instructor, raising his visibility.
 * Ch5: Masanori suspects a pattern but accepts a written statement. Kaito refused to name Tadayoshi as cover. First contact Kaito and Genzō through the cell grill.
+* Ch6: Kaito holds Genzō against his will; Genzō's bargain (news of his brother) is unkept. Masanori has written "Does not know" and is now complicit by omission only if he chooses to be; he has not decided. Sōma is frightened.
+* Ch7: Rei cross-examines Kaito; Genzō keeps the account of the unkept promise. Iori Kameda and Kaito adversarial but procedurally fair. Masanori has ended Kaito's night access and is undecided.

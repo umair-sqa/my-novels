@@ -1,9 +1,9 @@
 # 08 — Living state tracker
 
-Last Locked Chapter: 005 (end of Day 60, small hours). Release PENDING. Foundation v0.3 is the historical pre-chapter baseline; this file supersedes its initial state.
+Last Locked Chapter: 007 (end of Day 88). Release PENDING. Foundation v0.3 is the historical pre-chapter baseline; this file supersedes its initial state.
 
 ## 1. Clock
-Current: Day 60, small hours, custody wing night desk. Cold. Moon #3 is Day 62 (two days).
+Current: Day 88, evening, kitchen above the shelter. Cold. Moon #4 is Day 91 (three days). Night desk access ends Day 90.
 
 | Chapter | In-world | Elapsed | Locations | Irreversible events |
 |---|---|---|---|---|
@@ -12,15 +12,19 @@ Current: Day 60, small hours, custody wing night desk. Cold. Moon #3 is Day 62 (
 | 3 | Day 4 late morning to Day 8 dusk | 4.5 days | Holding block, Medical Corps clinic, home washroom, shelter | Sword filed with deduction; clinic note; red eye seen twice; self-tests; Sōma at the door |
 | 4 | Day 9 dawn to Day 42 | 34 days | Holding block yard, east market, home, shelter, Tadayoshi's house | Real bout; silver test; shelter extended; Moon #2; roster posting |
 | 5 | Day 43 to Day 60 | 18 days | Drill shed, apothecary, shelter, Masanori's desk, custody wing | Class begins; plant test and crash; written statements; reassigned to the custody wing night desk; Genzō admitted Day 57 |
+| 6 | Day 63 to Day 67 | 5 days | Shelter, custody wing, reception hall, Masanori's desk | Anchor holds a minute on Moon #3; first Bite (Day 64, non-full-moon); count discrepancy; fever Days 64 to 67 |
+| 7 | Day 79 to Day 88 | 10 days | Third chamber, interview room, shelter, lane | Second Bite (Rei, Day 79); Pain Siphoning; Iori interview Day 83; Roar and the neighbour's dog Day 88 |
 
 ## 2. Character status board
 | Person | Location | Condition | Knowledge / goal | Last seen |
 |---|---|---|---|---|
-| Kaito | Custody wing night desk | Human, steady, recovered from the plant crash | Knows werewolf (his word); silver does nothing; output tracks the moon; claws with effort; the plant strengthens briefly then costs heavily; the telling where it weakens is wrong about the plant; written statements on file. Red eye held as doubtful "clan eye bleed". No rank or eye rule | Ch5 |
-| Masanori | Holding block | Baseline, bad knee | Holds Kaito's two written statements; posted him as instructor and then to the custody night desk; has noticed two sign-outs thirty days apart | Ch3 |
+| Kaito | Kitchen above the shelter | Human, tired, marks fading on his arm; two further pulses in the chest | Knows werewolf (his word); a Bite works off the full moon; blue eyes repeated on a second subject; can draw pain by touch; a raised voice forces involuntary claws; his isolated strategy has failed. Red eye held as doubtful "clan eye bleed" | Ch7 |
+| Masanori | Holding block | Baseline, bad knee | Holds Kaito's two statements; wrote "Does not know"; sat in on Iori's interview; ended Kaito's night desk access from Day 90; undecided whether he has been giving the key to the wrong man | Ch3 |
 | Yui Amakawa | Medical Corps clinic | Baseline | Wrote "Fatigue after exertion. No findings." Noted slow pulse, high temperature, no wound where blood was reported | Ch3 |
 | Sōma | Holding block / lane | Baseline | Bout held Day 9; draw improved; asked whether to leave the Police for the patrols; told to wait out the review | Ch3 |
-| Genzō Kuroda (P1) | Custody wing, cell nine | Healthy, held alone, condemned killer awaiting disposition | Counts days by meals; spoke to Kaito Day 60 | Ch5 |
+| Genzō Kuroda (P1) | Shelter | Bitten Day 64; recovered; barred in | Knows he was changed by Kaito, a sickness that comes with the moon; counting the days since his unkept promise; no word for the creature | Ch7 |
+| Rei Senda (P2) | Shelter | Bitten Day 79; recovered by Day 82; blue eyes during fever | Skeptic; asks for evidence; knows Genzō was first; tested the ladder Day 88; no word for the creature | Ch7 |
+| Iori Kameda | Interview room at the block | Baseline | Review widened; knows three nights a month apart and the moon; "very honest or very practiced" | Ch7 |
 | Tadayoshi | His house | Baseline; MS haze unrevealed | Has the table measurement; noted Kaito's thinness and earth smell; game played Day 38 | Ch4 |
 | Iori | Offstage | Baseline | Review official; no knowledge of Kaito | Ch1 |
 | Gate attendant | South Gate hut | Baseline, old | Has register lines for Day 3 to 4 | Ch2 |
@@ -42,7 +46,13 @@ Reserve entry requires signing in and out at the South Gate register; an unsigne
 | LOOP-15 | Junior instruction (class ongoing) | Ch4 | Low | Ch7 |
 | LOOP-16 | Deeper shelter: air, collapse, discovery risk | Ch4 | Med | Ch5 to Ch9 |
 | LOOP-17 | Sōma's career question | Ch4 | Med | Ch7 |
-| LOOP-18 | Moon #3 on Day 62 | Ch4 | High | Ch5 to Ch6 |
 | LOOP-19 | Kaito's written statements for Day 3 and Day 32 ("no witnesses") | Ch5 | High | Ch7 to Ch11 |
 | LOOP-20 | Masanori's pattern suspicion (sign-outs thirty days apart) | Ch5 | Med | Ch6 to Ch11 |
-| LOOP-21 | Genzō Kuroda's file and questions | Ch5 | High | Ch6 |
+| LOOP-22 | Genzō's brother promise (unkept) | Ch6 | High | Ch10 |
+| LOOP-23 | Unresolved custody breach; review response | Ch6 | High | Ch7 to Ch11 |
+| LOOP-25 | Genzō's future in the shelter | Ch6 | High | Ch7 to Ch10 |
+| LOOP-27 | Moon #4 on Day 91 | Ch6 | High | Ch7 to Ch8 |
+| LOOP-28 | Moon #4 with three wolves in a shelter built for one | Ch7 | High | Ch8 |
+| LOOP-29 | Kaito's night desk access ends Day 90 | Ch7 | High | Ch8 |
+| LOOP-30 | Iori's note: three nights a month apart match the moon | Ch7 | High | Ch8 to Ch11 |
+| LOOP-31 | The neighbour's attention (dog, vent, "a drain") | Ch7 | Med | Ch8 |
