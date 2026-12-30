@@ -2,7 +2,7 @@
 
 ## Arc I: The Revelation
 
-The flow is approved by Umair (AUTHOR). Chapter titles are working titles and chapter breaks may move. About 11 chapters, Year 0 to 1.
+The flow is approved by Umair (AUTHOR). Chapter titles are working titles and chapter breaks may move. 12 chapters, Year 0 to 1.
 
 | Ch | Working title | What happens | Madara's thought or turn |
 |---|---|---|---|
@@ -11,18 +11,19 @@ The flow is approved by Umair (AUTHOR). Chapter titles are working titles and ch
 | 3 | Come Home | Madara orders everyone home and abandons the mission. The lord is furious, the clan loses pay and face, and some call their leader weak. | The clan thinks he is protecting them. |
 | 4 | Beneath the Shrine | He goes to Naka Shrine to be alone and reads the tablet. | A first glimpse of another way. |
 | 5 | The Elder's Table | A meal with a grieving elder. A boy too young to fight is being armed. | Could a strong Uchiha clan have saved Izuna? |
-| 6 | The Answer | He returns to the shrine. | A strong clan only draws stronger enemies, a village would only make bigger armies, and the tablet's way needs Senju power. |
-| 7 | Four Each | Madara travels with a team of four to end the contract in person. Hashirama hears the Uchiha are giving up the mine, hopes for peace and sets out with his own four, Tobirama among them. The angry lord learns that the Senju camp is weakly held and moves on it. Black Zetsu made sure he learned it, unseen. | |
-| 8 | The Crossing | Word of the attack reaches Tobirama, and Hashirama sends him back by Flying Thunder God. The teams meet at a river crossing. The escorts clash and pull each other away, leaving the two leaders alone. | |
-| 9 | What Peace? | Hashirama offers peace. Madara refuses, and the battle begins. | His brother is dead, the last of them. There is nothing to talk about. |
-| 10 | The Arm | Madara takes Hashirama's arm and leaves him alive. Tobirama, having beaten the raiders, returns through a mark Hashirama carries: in time to save his brother, too late for the arm. | |
-| 11 | What He Carried Home | Madara brings the arm home and begins ending the other contracts. | Only he knows why. |
+| 6 | The Salt Road | No boy goes out. Madara walks guard on the salt road himself. Starving deserters attack, he puts them to sleep, and one begs to be put back. | What did the man see? |
+| 7 | The Answer | He returns to the shrine. | A strong clan only draws stronger enemies, a village would only make bigger armies, and the tablet's way needs Senju power. |
+| 8 | Four Each | Madara travels with a team of four to end the contract in person. Hashirama hears the Uchiha are giving up the mine, hopes for peace and sets out with his own four, Tobirama among them. The angry lord learns that the Senju camp is weakly held and moves on it. Black Zetsu made sure he learned it, unseen. | |
+| 9 | The Crossing | Word of the attack reaches Tobirama, and Hashirama sends him back by Flying Thunder God. The teams meet at a river crossing. The escorts clash and pull each other away, leaving the two leaders alone. | |
+| 10 | What Peace? | Hashirama offers peace. Madara refuses, and the battle begins. | His brother is dead, the last of them. There is nothing to talk about. |
+| 11 | The Arm | Madara takes Hashirama's arm and leaves him alive. Tobirama, having beaten the raiders, returns through a mark Hashirama carries: in time to save his brother, too late for the arm. | |
+| 12 | What He Carried Home | Madara brings the arm home and begins ending the other contracts. | Only he knows why. |
 
 ### Names and narration
 
 Chosen by Claude at Umair's request. Any of them can be changed.
 
-- **Narration:** close third person, past tense, mostly Madara. A few scenes switch to Hashirama, and one to the lord's camp in Chapter 7, with nothing that shows Black Zetsu.
+- **Narration:** close third person, past tense, mostly Madara. A few scenes switch to Hashirama, and one to the lord's camp in Chapter 8, with nothing that shows Black Zetsu.
 - **Iron mine:** the Kurogane mine.
 - **Lords:** Lord Tachibana hired the Uchiha. Lord Onodera hired the Senju. Tachibana is the angry lord who moves on the Senju camp.
 - **River crossing:** Heron Ford.
@@ -34,7 +35,7 @@ Chosen by Claude at Umair's request. Any of them can be changed.
 
 ### Draft status
 
-All 11 chapters are drafted in `11-REVISION/` (v1). New details in them are PROPOSED; see `11-REVISION/ARC-01-report-v1.md`.
+All 12 chapters are drafted in `11-REVISION/` (v2, unreviewed). The salt road chapter was added after the v1 review, and v1 Chapters 6 to 11 are now 7 to 12. New details are PROPOSED; see `11-REVISION/ARC-01-report-v2.md`.
 
 ### Key exchange (sketch, not chapter text)
 

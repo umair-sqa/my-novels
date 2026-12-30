@@ -3,11 +3,11 @@
 [Shared Naruto v1.6.0 and this novel's AU exceptions](12-UNIVERSE-ADAPTATIONS/NARUTO-1.6.0.md)
 
 - **Folder:** `naruto-the-infinite-dream/`
-- **Status:** ARC I DRAFTED (11 chapters, no review or approval yet)
+- **Status:** ARC I DRAFT v2 (12 chapters; v2 not reviewed or approved)
 - **Primary genre:** Dark fantasy / political intrigue / war / psychological drama
 - **Central character:** Madara Uchiha. **Antagonist:** Black Zetsu
 - **POV / tense:** close third person, past tense, mostly Madara
-- **Target length:** about 2,000 words a chapter; Arc I is about 11 chapters
+- **Target length:** about 2,000 words a chapter; Arc I is 12 chapters
 
 ## Premise
 
