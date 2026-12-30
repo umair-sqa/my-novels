@@ -116,7 +116,7 @@ She filled her chest. The branch shook.
 
 "*RUSK!*" bellowed Jess. "*AND ANSEL!*"
 
-It went up into the roof. It knocked the dust down. A lot of pigeons, who'd been asleep up there on the beams since Michaelmas, went off like a gun. Everybody was yelling at them, and holding their hats over their drinks, and somebody hit him on the back, and he hadn't said *here*. He'd forgotten to. He thought that he'd better say it.
+It went up into the roof. It knocked the dust down. A lot of pigeons, who'd been asleep up there on the beams since the autumn, went off like a gun. Everybody was yelling at them, and holding their hats over their drinks, and somebody hit him on the back, and he hadn't said *here*. He'd forgotten to. He thought that he'd better say it.
 
 "Here," said Rusk.
 

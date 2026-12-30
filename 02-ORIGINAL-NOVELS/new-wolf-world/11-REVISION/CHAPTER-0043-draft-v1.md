@@ -2,7 +2,9 @@
 
 The first thing that the fourteen Alphas of the high villages did, when they had all got together for the first time in forty years, was to quarrel about where to put the horses.
 
-They'd met at the Ring, because nobody owned it. It was a circle of stones on the top of Harter Moor, half a day from anywhere, with the wind going through it. There were thirteen stones standing and one that had fallen down. It was the thirty-fifth day, grey and bitter. Each of them had brought six people, and each six stood as far from all the others as they could get without going home.
+They'd met at the Ring, because nobody owned it. It was a circle of stones on the top of Harter Moor, half a day from anywhere, with the wind going through it.
+
+There were thirteen stones standing and one that had fallen down. It was the thirty-fifth day, grey and bitter. Each of them had brought six people, and each six stood as far from all the others as they could get without going home.
 
 "That's upwind," said a man in a fine blue coat. "I'm not having them upwind of mine."
 
@@ -18,13 +20,17 @@ He had said to Rusk on the way up, "I've no idea what I'm going to do with them.
 
 It took an hour to get them to sit.
 
-You weren't allowed to sit with your back to anyone. There was an order to it that went by age, and another that went by who'd been there longest, and they didn't agree. A big woman with a pipe solved it by sitting down in the snow. She'd got one stiff leg stuck out in front of her. She had cropped grey curls, a nose that had been broken in two places, and a coat with a sheep's blood on it. That was Una Birk, of Birkrigg.
+You weren't allowed to sit with your back to anyone. There was an order to it that went by age, and another that went by who'd been there longest, and they didn't agree. A big woman with a pipe solved it by sitting down in the snow.
+
+She'd got one stiff leg stuck out in front of her. She had cropped grey curls, a nose that had been broken in two places, and a coat with a sheep's blood on it. That was Una Birk, of Birkrigg.
 
 "I've been up since three with a breech lamb," she told them, round the pipe. "In *January*. I'll give you till this goes out."
 
 So they sat. They were all yellow-eyed. Rusk had never been near more than one of those at a time. It was like standing by a row of open ovens. The snow in the middle of the ring had started to go shiny.
 
-He knew who some of them were. You heard things on the road. The blue coat was Magnus of Ravenseat, who had four thousand sheep and a carpet. There were the twins from Sallow, Edda and Ott, long and pale, with the one red shawl round the pair of them. Tobias, of Upper Coombe, couldn't have been more than nineteen. He'd got his father's coat on. He kept pushing back the cuffs.
+He knew who some of them were. You heard things on the road. The blue coat was Magnus of Ravenseat, who had four thousand sheep and a carpet.
+
+There were the twins from Sallow, Edda and Ott, long and pale, with the one red shawl round the pair of them. Tobias, of Upper Coombe, couldn't have been more than nineteen. He'd got his father's coat on. He kept pushing back the cuffs.
 
 And there was somebody very old, in a chair. Four men had carried it up there. She was wrapped in so many shawls that you couldn't see anything but a beak, and two bright drops of gold. She seemed to be asleep.
 
@@ -32,7 +38,9 @@ And there was somebody very old, in a chair. Four men had carried it up there. S
 
 Coll put on his spectacles. He got out the page.
 
-He read them the back of it, just as he'd read it in the barn. He gave it all the same weight. *Fellside. Birkrigg. Upper Coombe. Sallow. Three Barns.* He read the numbers. Nobody moved, except that as he got to each name there was somebody who jumped a little, as if they had been touched on the neck. When he'd finished with that he took off the spectacles. He told them what had happened to him.
+He read them the back of it, just as he'd read it in the barn. He gave it all the same weight. *Fellside. Birkrigg. Upper Coombe. Sallow. Three Barns.* He read the numbers.
+
+Nobody moved, except that as he got to each name there was somebody who jumped a little, as if they had been touched on the neck. When he'd finished with that he took off the spectacles. He told them what had happened to him.
 
 He didn't make it out to be better than it was. He said that he'd been sat on.
 
@@ -46,7 +54,9 @@ The wind blew. Somebody's horse stamped. The boy, Tobias, had gone the colour of
 
 It went downhill after that.
 
-There were nine on the list, and five who weren't. You could have drawn a line between them in the snow. The man from Long Tarn thought that it was very sad. He said they'd be glad to take in anybody's children, within reason, for a consideration. Hag End was of the opinion that if you didn't go looking for trouble then it generally went by. Scarth wanted to know what Coll had done to upset them.
+There were nine on the list, and five who weren't. You could have drawn a line between them in the snow. The man from Long Tarn thought that it was very sad. He said they'd be glad to take in anybody's children, within reason, for a consideration.
+
+Hag End was of the opinion that if you didn't go looking for trouble then it generally went by. Scarth wanted to know what Coll had done to upset them.
 
 "I've done nothing!"
 
@@ -56,7 +66,9 @@ There were nine on the list, and five who weren't. You could have drawn a line b
 
 "If it's a question of price," Magnus began.
 
-He was a good-looking, well-fed man, with a gold pin. He'd brought a rug to sit on. He leaned forward, with his hands together. He didn't mean any harm by it, you could see that. He was a person who had never yet met a thing that couldn't be settled if people would only be sensible. "I'm thinking aloud. They want so many. All right, then. Is there a number that they'd take? Between us all? We've each of us got people who'd hardly be missed. I know that I have."
+He was a good-looking, well-fed man, with a gold pin. He'd brought a rug to sit on. He leaned forward, with his hands together. He didn't mean any harm by it, you could see that.
+
+He was a person who had never yet met a thing that couldn't be settled if people would only be sensible. "I'm thinking aloud. They want so many. All right, then. Is there a number that they'd take? Between us all? We've each of us got people who'd hardly be missed. I know that I have."
 
 It took a moment to go in.
 
@@ -66,13 +78,19 @@ Una Birk removed the pipe from her mouth. "Say that again," she said.
 
 "You say that to me again, Magnus, and I'll put this out in your *ear*."
 
-They were all up, then. It was wonderful how quickly they'd got to their feet. There were nine or ten of them shouting, and behind each stone there were six people with their hands on their knives. *Your grandfather sold us that ground! He never! Where were you, then, in the bad winter? You shut the gate! Who shut the gate? You did! There was a woman with a baby!* It was all still there. It had been lying under the snow for forty years as fresh as a daisy. Somebody had brought up a ram.
+They were all up, then. It was wonderful how quickly they'd got to their feet. There were nine or ten of them shouting, and behind each stone there were six people with their hands on their knives. *Your grandfather sold us that ground! He never!
 
-Coll had shut his eyes. He looked as though he'd got a headache.
+Where were you, then, in the bad winter? You shut the gate! Who shut the gate? You did! There was a woman with a baby!* It was all still there. It had been lying under the snow for forty years as fresh as a daisy. Somebody had brought up a ram.
+
+Coll had shut his eyes. He looked as though he'd got a headache. Over by the fallen stone, Peter and the other five from the Fellside had drawn in close round his back. They hadn't been asked.
+
+They stood with their shoulders touching, and stared straight in front of them, and there were a good many people on that moor who saw it, and stopped shouting for a moment, and then went on.
 
 Rusk stood with the pony's rope in his hand. It was a sensible pony. It had turned its tail to the lot of them.
 
 He was used to this. He'd had a good deal of practice at standing about near people who were shouting, and not being there. He looked at the sky. He looked at a bit of moss. He'd known that it wouldn't work. They'd got a fire that said *come*, and they had come, and that was the end of what they knew how to do.
+
+He had carried a letter, once, for two brothers who hadn't spoken for thirty years. It had taken him a day each way. He'd found out, after, that they lived on opposite sides of the one yard.
 
 There were the straps. There were three of them that hung down over the side.
 
@@ -80,7 +98,9 @@ There were the straps. There were three of them that hung down over the side.
 
 It was the noise. That was the only reason that he noticed. There was so much of it, and it was all coming from the one place; and at the back of it, right round the ring, was something that made none. He had been feeling it for a while, as you feel a draught. It was outside the circle, like him. It wasn't in anybody's six.
 
-There was somebody holding the horses for Ravenseat. He was a hunched-up man with a sack over his head. There was a woman by the Hag End lot who'd carried up the firewood. There was one with Scarth. There were three with Long Tarn. They'd got no glow to speak of. They were all standing at the edges, a bit behind, looking at nothing. No one had introduced them. Nobody'd counted them. If you had asked how many had come up to the Ring, you'd have been told *eighty-four*.
+There was somebody holding the horses for Ravenseat. He was a hunched-up man with a sack over his head. There was a woman by the Hag End lot who'd carried up the firewood. There was one with Scarth. There were three with Long Tarn.
+
+They'd got no glow to speak of. They were all standing at the edges, a bit behind, looking at nothing. No one had introduced them. Nobody'd counted them. If you had asked how many had come up to the Ring, you'd have been told *eighty-four*.
 
 He counted. He made it ninety-five.
 
@@ -94,7 +114,9 @@ It wasn't very loud, but it went through the soles of your feet. All of them sto
 
 The old lady was awake.
 
-She'd pushed back one of the shawls. She had a face like a winter apple. In her ear was a sheep's horn, with the tip cut off it, and she was turning it slowly from one to the next like somebody watering a row of beans. She was eighty-one years old. Her name was Pell, and she was the Alpha of Three Barns; and Rusk understood, all at once, why the snow had been melting faster on that side. He'd thought it was the sun.
+She'd pushed back one of the shawls. She had a face like a winter apple. In her ear was a sheep's horn, with the tip cut off it, and she was turning it slowly from one to the next like somebody watering a row of beans.
+
+She was eighty-one years old. Her name was Pell, and she was the Alpha of Three Barns; and Rusk understood, all at once, why the snow had been melting faster on that side. He'd thought it was the sun.
 
 She wasn't like an oven. She was like what's underneath the mountain, that comes up as hot springs.
 
@@ -112,7 +134,9 @@ Coll looked down at what he was sitting on.
 
 No one had anything to say. The wind came over the moor, and whistled in the horn. Una Birk had let go of the gold pin. She gave it a kind of pat.
 
-"So I don't care where you put the horses," said the old lady. She was tired. You could see it come up from the bottom of her, like water into a boot. "And I'm not going to be told how to vote. I've only come because I saw a light. I'd got one question, and I've been sitting here for two hours waiting for one of you to ask it, and none of you has."
+"So I don't care where you put the horses," said the old lady. She was tired. You could see it come up from the bottom of her, like water into a boot.
+
+"And I'm not going to be told how to vote. I've only come because I saw a light. I'd got one question, and I've been sitting here for two hours waiting for one of you to ask it, and none of you has."
 
 She'd raised her stick. It was a blackthorn, as crooked as she was. She held it out at arm's length, and it didn't shake at all. It went past Una Birk, and past the twins. It went by Coll. It went out between two of the stones.
 
