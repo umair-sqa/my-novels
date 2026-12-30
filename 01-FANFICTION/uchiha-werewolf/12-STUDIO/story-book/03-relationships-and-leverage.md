@@ -18,3 +18,6 @@ Debt/favor ledger initial: Elder's past care (noncontractual, no life debt owner
 
 ## Chapter 1 relationship changes
 Kaito accepts provisional professional obligations; Masanori's trust remains conditional and he notes fatigue. Sōma expects another bout on next free day, not scheduled. Tadayoshi and Kaito leave shogi unfinished; Kaito promises to return and measures loose table leg. Nobody knows transmigration. No durable new alliance.
+
+## Ch3 additions
+Yui Amakawa: professional, cautious. She holds a written clean finding on Kaito and an open invitation to return. Not leverage yet.

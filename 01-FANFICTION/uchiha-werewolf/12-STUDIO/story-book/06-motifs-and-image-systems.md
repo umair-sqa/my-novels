@@ -12,3 +12,9 @@ Opening: uniform/familiar ledger in borrowed hands; arc ending: restrictions rec
 
 ## Chapter 1 motif evidence
 M02 ledger (professional credibility and outstanding acknowledgement), M04 tea/shogi and unfinished game (belonging), M03 calendar/full moon (uncertainty). No payoff prematurely claimed.
+
+## Chapter 2 motif evidence
+M02: South Gate register, signed in with a shaking hand and signed out in steady ink, plus a note in the attendant's hand (a record of him in someone else's writing). M03: the moon as clock and force. M04: roasted tea, the click of a piece, "Your turn" as the Anchor. M05: warm house and tea against cold forest and cold snake. Kettle handle folded: warmth made fragile by his new strength.
+
+## Chapter 3 motif evidence
+M02: loss form, clinic note, notebook of mundane entries. M03: moon as "market days" code. M04: Tadayoshi's table measurement carried in string. M05: cold washroom and cold hands against the warmth of home and clinic lamp. Red eye in the mirror as a recurring image.

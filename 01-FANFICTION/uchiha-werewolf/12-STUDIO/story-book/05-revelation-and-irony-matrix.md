@@ -30,3 +30,9 @@ Clocks: C01 full Second War mobilization Day1 ~15 months remaining (12–18 mont
 
 ## Chapter 1 revelation checkpoint
 R01: physical moon schedule seen, meaning unknown; odd sound/pulse only. R07: independent review notice, Iori and approximate deadline known to Kaito; missing acknowledgement unresolved. R09: elder attachment and household obligations shown. Future lore remains private/predictive; no wolf, captive, MS or pack knowledge revealed. Exact author clocks unchanged.
+
+## Status log (updated by Agent 07)
+* R01 clues: Ch1 (pulse, sound) and Ch2 (first transformation). Recognition planned Ch3. Status: CLUES PLANTED.
+* R05 clue: Ch2, the first shift overrides even Patient Zero, with a single flicker of the Anchor. Status: CLUE PLANTED.
+* Who knows what after Ch2: Kaito knows he turns into a wolf under the full moon and nothing of rules; nobody else knows. Reader and Kaito equal.
+* Ch3 update: R01 CONFIRMED to Kaito and reader (his own word, "werewolf", no titles). R02 PLANTED: red iris without tomoe, twice; Kaito holds a doubtful "clan eye bleed" label and sets aside the crimson-as-leader telling as a sample of one. R06 mundane healing PLANTED (thumb cut closes). Who knows: Yui saw only normal eyes and no wound.

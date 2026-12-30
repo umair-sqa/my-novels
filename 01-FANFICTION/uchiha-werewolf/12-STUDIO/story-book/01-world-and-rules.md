@@ -168,3 +168,9 @@ Retain the source specifications [B] as author-facing target bands:
 - Unlimited communications: directional affect, no thought-reading, finite attention. A continent-wide alert isn't instantaneous strategic coordination.
 - Institutional reaction: public proof forces regulation and countermeasure research; guard crime can destroy trust even if clan endorses his powers.
 - Residual blockers: exact canon chronology, source of authority and custody continuity in Arc 1, rules for MS gating, Spark/harvest edges and future EMS. These are author choices; not silently solved.
+
+## Chapter 2 world additions (Agent 07)
+South Gate of the training reserve: chain fence taller than two men, a hut with a lamp and a register, one old attendant at night; sign in and out; dawn is the cutoff before a runner is sent. Inside the reserve: a patrol platform with a lantern and two watchers; a very large snake near three great roots. Walk from the holding block to the South Gate about 40 minutes. No change to rules.
+
+## Chapter 3 world additions (Agent 07)
+Medical Corps clinic: low building behind the Hokage's offices; practitioners keep short written findings. Lost shinobi kit is charged against stipend in small deductions; the armoury issues replacements; a practice blade stands in meanwhile. Observed body effects (Kaito only): slow resting pulse, raised temperature after a moon, heavy hunger, healing of a shallow cut in about a minute, hearing through packed earth, strength exceeding fine control. No rule about eyes, silver or plants is established.

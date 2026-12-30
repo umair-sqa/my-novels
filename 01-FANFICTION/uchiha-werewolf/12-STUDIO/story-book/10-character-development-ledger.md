@@ -48,3 +48,14 @@ Ledger update rule: prior pattern → chapter/scene pressure → choice → cons
 | Iori | Name on independent notice only | Offstage, personality not verified |
 | All others | Not present | No evidence; no change |
 Matches section 02. Planned changes remain projections.
+
+## Chapter 2 verified observations
+| Person | Evidence | Disposition |
+|---|---|---|
+| Kaito | Lists constraints before choosing the reserve, counts turnings, signs in and out, flees the lantern | Investigator confirmed; SITUATIONAL only |
+| Masanori | Binds him to the register, funeral line, taps desk | Rule-follower confirmed |
+| Gate attendant | Practical kindness | Incidental |
+Matches section 02.
+
+## Chapter 3 verified observations
+Kaito: private, measured testing; mundane notes only; holds a doubtful hypothesis (SITUATIONAL). Masanori: protective through procedure (CONFIRMED). Yui: cautious conditional speech, consent first (CONFIRMED). Sōma: eager (CONFIRMED). Matches `02`.

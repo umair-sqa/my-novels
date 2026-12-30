@@ -33,3 +33,7 @@ Line/style PASS (close third Kaito, past, concrete actions, zero em dashes in ma
 Agent 07 state PASS (sections 02/10 agree; 08 and README last locked 001; release pending; all 11 dispositioned). Planning scope and unresolved mechanics remain deferred; never treated as resolved by chapter.
 
 No open critical/major manuscript findings; optional above-ground wall interpretation documented. This is an editorial gate, not the author's publication consent.
+
+---
+## Studio v2 conformance note (added Chapter 2 pass)
+This report was produced under the earlier reconstructed Studio and does not follow the eight-section v2 format. Chapter 1 stays locked and is not rewritten. Its findings are not reopened; sections 6 (regression) and the Agent 08 eight-check record are recorded here as not separately performed under v2. Release remains PENDING.
