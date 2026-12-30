@@ -261,7 +261,7 @@ He narrowly fails.
 
 **AUTHOR update:** Madara kills Tobirama in the great battle, for Izuna. He did not seek it out; he took the chance when it came.
 
-Tobirama becomes the sharpest investigator in the AU.
+Tobirama becomes the sharpest investigator in the AU. At Heron Ford his brother describes the care Madara took with the arm. Tobirama suspects an attempt to transfer healing to the wounded. This is his working theory through the archive theft. See the [Arc I decisions](02-STORY-BOOK.md#arc-i-decisions).
 
 Without Konoha's bureaucracy and responsibilities, he concentrates on investigating the Uchiha's expanding commercial network.
 

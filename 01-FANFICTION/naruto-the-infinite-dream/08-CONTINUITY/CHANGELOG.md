@@ -16,3 +16,4 @@
 - AUTHOR: each team of four includes its leader. Umair left narration and names to Claude; chosen ones are in the full outline.
 - AUTHOR: Arc I drafting authorised. All 11 chapters drafted as v1 in `11-REVISION/`, unreviewed.
 - AUTHOR: asked for the review findings to be fixed. Arc I draft v2 written (12 chapters), with the salt road chapter added. Unreviewed.
+- 2026-12-30 · AUTHOR approved the Arc I recommendations and twelve-chapter structure. Draft v3 builds on 767ab39 and addresses both v1 reviews. See the story book for AU decisions and the v3 report for implementation choices. No promotion or release approval.

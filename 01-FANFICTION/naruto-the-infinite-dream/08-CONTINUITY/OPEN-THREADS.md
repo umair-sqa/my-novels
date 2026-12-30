@@ -4,7 +4,14 @@ Nothing here is approved by implication.
 
 ## Before Arc 1
 
-Settled. See the names and narration notes in `06-FULL-OUTLINE.md`. Umair authorised Arc I and it is drafted.
+Settled. See the names and narration notes in `06-FULL-OUTLINE.md`. Arc I has twelve v3 drafts awaiting independent review. The [story book](../02-STORY-BOOK.md#arc-i-decisions) governs approved changes.
+
+## Arc II handoff
+
+- Keep the arm sealed between uses. Track sample losses. The first twitch proves neither sustainable growth nor a successful graft.
+- Carry forward Madara's sword restriction, Yae's permanent limp, Genzo's broken back, Tetsuo's family and Hikaku's withdrawal. Return the borrowed cart and ox.
+- Show the first trade delivery, copper sale, food shortage and dissent. Close out Kiso and the escorts. Keep the clan's merchant network a work in progress.
+- Tobirama suspects medical use. Track actual evidence before he revises that theory. He has no knowledge of the tablet or beast programme.
 
 ## Before later arcs
 
