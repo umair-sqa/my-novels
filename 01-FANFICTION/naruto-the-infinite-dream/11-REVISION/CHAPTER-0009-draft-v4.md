@@ -102,7 +102,7 @@ It was the name that did it. Afterwards, he was certain of that. Tetsuo had held
 
 He was twenty-two years old. His cousin Kenta had died in the ring at Kurogane. Tetsuo had come within a sleeve's breadth of putting a sword into Tobirama. *Tobirama got called off.* As if it were a dinner.
 
-"He's laughing," said Tetsuo. "Look at him. He's *laughing*. He's come to have a drink on it!"
+"He's smiling," said Tetsuo. "Look at him. He's come to have a drink while Kenta's dead!"
 
 "Tetsuo," said Hikaku sharply. "Stand still."
 
