@@ -2,7 +2,9 @@
 
 **Nothing here has been done to the book.** Umair's handoff of 2026-12-30 asked for this list: for each old editorial finding, what the worry was, the exact text it is about, the evidence, what a reader would still notice, and one targeted remedy. Any change to the prose waits for his yes. The hash is the first twelve letters of the SHA-256 of the current file in `11-REVISION/`.
 
-**Already written** means that the change is in [PROPOSED-REVISION](../PROPOSED-REVISION/README.md). **Advice** is what the writing session would do. Umair decides.
+**This was written on 2026-12-30, about the text before the corrections went in,** and the hashes are of that text. Where each finding stands now is in [the register](11-FINDINGS-REGISTER.md).
+
+**Already written** means that the change is one of the [90 corrected chapters](../PROPOSED-REVISION/README.md), which are in the book since 2026-12-31. **Advice** is what the writing session would do. Umair decides.
 
 | Finding | The worry | Exact text | Evidence | What a reader still notices | Remedy | Advice |
 |---|---|---|---|---|---|---|

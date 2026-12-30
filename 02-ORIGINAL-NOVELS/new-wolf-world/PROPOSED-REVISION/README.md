@@ -1,12 +1,10 @@
-# Proposed Revision of Book 1
+# The Corrections to 90 Chapters
 
-**Nothing here is in the book.** These are 90 chapters with corrections, waiting for Umair's yes. The current text is still the one in `11-REVISION/`, and no file in there or in `07-CHAPTERS/` has been touched.
+**All of it is in the book.** On 2026-12-31 Umair said "Put them in". The 90 files moved to `11-REVISION/` byte for byte, and are the current versions. The older ones are still beside them. What follows is what changed and why, as he was shown it, and every old and new paragraph is in [CHANGES.md](CHANGES.md).
 
-**Why it is here.** The corrections were already written when the instruction came to keep `11-REVISION/` byte for byte and to bring any change to the prose as a proposal. So they were moved out before anything was saved to the repository.
+## What changed
 
-## What would change
-
-| Finding | In the current text | Here |
+| Finding | Before | After |
 |---|---|---|
 | NWW-STY-001, the narration names feelings. The writing contract says never | About 75 places | About 120 lines changed. A few short phrases are left |
 | NWW-CON-032 (13), the break-in isn't needed | Open | Fixed |
@@ -21,7 +19,7 @@
 
 ## Who has read it
 
-Each file passed an AI reader in these exact words. They are in [signoffs.json](signoffs.json), and the reports are in [../12-STUDIO/reader-reports/](../12-STUDIO/reader-reports/). Two of those readers read all of Arc 2 and all of Arc 3 in order, and scored them 8 and 8.3. **Every reader was called a separate Claude session, and nobody can prove that from here.** No person has read it.
+Each file passed an AI reader in these exact words. They are in [signoffs.json](../12-STUDIO/signoffs.json), and the reports are in [../12-STUDIO/reader-reports/](../12-STUDIO/reader-reports/). Two of those readers read all of Arc 2 and all of Arc 3 in order, and scored them 8 and 8.3. **Every reader was called a separate Claude session, and nobody can prove that from here.** No person has read it.
 
 ## How to look at it
 
@@ -120,12 +118,6 @@ Every changed paragraph, old and new, is in [CHANGES.md](CHANGES.md).
 | 99 | v3 | v4 | 4 | 32 |  |
 | 100 | v3 | v4 | 3 | 32 |  |
 
-## If the answer is yes
+## What was left to do
 
-1. Copy the chapter files into `11-REVISION/`. They have new version numbers, so nothing is overwritten.
-2. Add their lines to `12-STUDIO/protected.sha256`, and the yes to `DECISIONS.md`.
-3. Put `proofs.json` in place of the one in `12-STUDIO/tools/`, and add the rows of `signoffs.json` to the one in `12-STUDIO/`.
-4. The locked copies of the Arc 1 chapters are older then. The gate will say so, and Umair decides about them.
-5. In `08-CONTINUITY/ARC-01-STATE.md`, note Pym's pattern leaf (16) and the woman in 23.
-
-If the answer is no, this folder can go to `10-ARCHIVE/`, and the findings stay open.
+The 23 chapters of Arc 1 that changed are older in `07-CHAPTERS/`, where they were locked. Nothing overwrites a locked copy, so Arc 1 gets a new lock when the gate passes it.

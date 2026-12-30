@@ -199,7 +199,7 @@ After two rounds on the same chapter, what is left is either accepted with a rea
 | Proposed revision | `PROPOSED-REVISION/`, with the next version number | The writer. It isn't in the book until Umair says yes |
 | AI pass | The current file, with step 2 above | Nobody. One changed letter ends it |
 | Locked | A copy, byte for byte, in `07-CHAPTERS/` | Nobody. No script writes over it |
-| **Lock on hold** | The same copy. Its text is the current one, and it no longer has an AI pass. **Chapters 1 to 30 are here** | Nobody |
+| **Lock on hold** | The same copy. Its text is the current one, and it no longer has an AI pass. **Seven chapters of Arc 1 are here.** The other 23 have newer text, so their locked copies are out of date | Nobody |
 | Accepted | Locked, with outside acceptance for that hash | Nobody |
 | Published | Accepted, approved by Umair for that hash, with the date and the place it went up | Nobody. Mistakes become a note in the handover |
 
@@ -251,3 +251,5 @@ Chapters 1 to 30 had it later the same day: five separate Claude readers, fixes,
 **What that proves, and what it doesn't.** Every reader was Claude, in a session of its own. Most of those sessions showed some notes about the project, and the readers said so and set them aside. That is separate, and it isn't blind. It catches contradictions, dropped threads and dull stretches. It can't say whether a stranger on a phone would pay for Chapter 31. **No person has read Book 1 yet**, and the release checklist still asks for one.
 
 **Fourth run, that night.** Two readers read Chapters 1 to 30 cold, in the locked text. One went through everything the writer had ever ruled on alone, and found a false one. Ninety chapters were corrected and read, and then moved to a proposal when Umair asked for the drafts to stay as they were. An auditor tried to fool the scripts, and managed it four times before they were rebuilt. **The next step that means anything is somebody outside.**
+
+**Fifth run, the day after.** Umair said to put the 90 corrected chapters in. Two new readers read the result, one of them all of Arc 1. Ten of the eleven serious findings are gone or small now. The last one is his to decide.

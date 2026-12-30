@@ -92,12 +92,15 @@ Umair sent a third review on 2026-12-30, and then posted a handoff on the pull r
 
 | Proposal | Where | Needed before |
 |---|---|---|
-| Corrections to 90 chapters | [PROPOSED-REVISION](PROPOSED-REVISION/README.md) | Book 1 can be accepted |
-| What to do about each old editorial finding | [15-EDITORIAL-REMEDIES.md](12-STUDIO/15-EDITORIAL-REMEDIES.md) | The same |
+| What to do about each old editorial finding | [15-EDITORIAL-REMEDIES.md](12-STUDIO/15-EDITORIAL-REMEDIES.md) | Book 1 can be accepted |
 | How the One Howl works | [01](12-STUDIO/01-WORLD-MECHANICS.md), section 13 | Arc 6 |
 | Vigil and Concord | [04B](12-STUDIO/04B-THE-OTHER-EMPIRES.md) | Arc 7 |
 | Harder tests for Rusk, Una Birk and Sorrel | [10](12-STUDIO/10-DEVELOPMENT-AND-POWER.md), sections 4 to 6 | Arc 4 |
 | What Odran believes, what it costs him and what he wins | [04](12-STUDIO/04-ANTAGONISTS-AND-FACTIONS.md) | Arc 4 |
+
+### 2026-12-31: the 90 corrected chapters
+
+Asked "Should I put the 90 corrected chapters into the book?", Umair wrote **"Put them in"**. They are the current versions now, in `11-REVISION/`. The older versions are still there. This settles only the 90: the proposals for the One Howl, the other empires, Odran and the harder tests still wait.
 
 ## Title check (2026-12-30)
 

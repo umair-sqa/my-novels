@@ -1,0 +1,335 @@
+{
+ "reader": "Reader 37",
+ "session_id": null,
+ "arc": 1,
+ "chapters": [
+  {
+   "chapter": 1,
+   "sha256": "35980ee06e6f3e8a573548fe2ccd3723c75ec5f9fea90cd8955982b4ff95977e",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 2,
+   "sha256": "e4f065473b2b84d260c8c1e757199a88d286431a02cb464bc76bd65840de9274",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 3,
+   "sha256": "ebc306da6ad34cf1b836aa2b7f03a1d9e46c56a9502ce2c1331971b7dfd19f00",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Ketta was written down in a room, by a man with a cushion. Chapter 15 has Rusk decide Pym did it 'out in the arch', with no word on the difference.",
+     "quote": "I ended up in a room with a long table."
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "sha256": "0b7ea8bbd588ad0659fef3d21db469fe0c34467f71aa2536719b99deb4bd797a",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 5,
+   "sha256": "48698797391ad6425c5b86aaa2b858999d101f8ab268c2e3ac0974a30b148c29",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 6,
+   "sha256": "64fd515c85b6ea9ed062c6553fe1bc3f2e5f1ef59d13551dd34867a8a1894a2d",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "The narration states a want outright where the locked knees and cold spot already carried it.",
+     "quote": "He wanted to be out of this room so much that the soles of his feet hurt."
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "sha256": "4e72ffdd7c64c9292afbcee68d0f8041e29bbe20e5e4e2647f870ca7ea8e93f9",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 8,
+   "sha256": "b1a81b4f3558440c33ad2e9741f30258edc8a4db21e931117eb351bb83983686",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 9,
+   "sha256": "1b8d2c3333799ad329d1bd90ce36d7854ec9bf025c31813e843f19cd914b5aed",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "The rule everybody knows (an Alpha is needed to rise) arrives as one boy explaining it to a man who knows it.",
+     "quote": "It's got to come up through your Alpha."
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "sha256": "46ceac670ddf036de36dac2219d360ec5fa95abba5990ce6c67a6462fa0c177b",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "First of the 'I never saw it' helpers; the same move returns in chapters 18, 24 and 25.",
+     "quote": "I never saw it. I want that understood."
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "sha256": "3d045b39074a5d5f5f66d732d117c46c3b1ca4b7312a9635bb5864ac4b345622",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 12,
+   "sha256": "08103f5f5a584c24a5121a7b81b31260cb840efb76854bbdce2055d5c87dc544",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "First of six scenes built on reading the ledger or its leaf (12, 15, 16, 17, 24, 25). It is the best one and the others borrow from it.",
+     "quote": "It was the same voice as he'd had for the geese."
+    }
+   ]
+  },
+  {
+   "chapter": 13,
+   "sha256": "970f2e2619e449c4142ffe770f7e4e9441a74f4d3a8c978ee9339ec1e31c561a",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 14,
+   "sha256": "3e8f9e8ed77fea1880c92b288a8d3495d2ebe94881a996fd6e10da66d7c4d2f0",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 15,
+   "sha256": "4f935cda59068e921b5f24bc4bbd2743b0df9f592b4624aa45edc2be0d6d1786",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Rusk pictures the names being taken in the arch, although Ketta told him it was a room with a long table.",
+     "quote": "Pym must have asked, out in the arch, as each of them came by."
+    }
+   ]
+  },
+  {
+   "chapter": 16,
+   "sha256": "e99c387a593330523019a63d5ae94dd74843d025de720ef964bcb132c51a681f",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The reason the plan is on this leaf is given only at the moment of discovery; nothing earlier shows Pym going back to the old book.",
+     "quote": "He'd got the old book down every autumn, and turned to the back of this leaf"
+    },
+    {
+     "severity": "minor",
+     "what": "Second chapter running with a hurt man on the floor reading a page; the tension of the guard goes slack in the middle.",
+     "quote": "More ran on down the sheet, one under another."
+    }
+   ]
+  },
+  {
+   "chapter": 17,
+   "sha256": "8b759f8a05823c7266284ff212077aa7c988300475d875f3c227eb3a7b44adab",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 18,
+   "sha256": "3441d28550a3824333c8076f2bba0d2316f1d3b8c27480828e0834436d9e7f3e",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "These hunters are wolves, yet a whole night's search uses torches and nobody uses a nose. The captain is nine feet from two wet strays and scent never comes up.",
+     "quote": "Soldiers had gone along both banks with torches."
+    },
+    {
+     "severity": "opportunity",
+     "what": "The captain explains her whole chain of reasoning aloud to the corporal, step by step.",
+     "quote": "What does that tell you?"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "sha256": "7ad108790ccaea39db66b82511046e729a649c5d75522fd42e0650db06e6cecd",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "The narration rules a feeling out by name; the flat voice and the handed-back stone show it.",
+     "quote": "She wasn't cross."
+    }
+   ]
+  },
+  {
+   "chapter": 20,
+   "sha256": "7585d99d3e0ea8a7b650750b9f5f1d99250a657031f19f879fef153eb4073133",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Long runs of short 'He'd / She'd' sentences in the first half.",
+     "quote": "She'd done it so pleasantly, in four sentences."
+    }
+   ]
+  },
+  {
+   "chapter": 21,
+   "sha256": "1b93b298b12151f01bda24c96cad3c21c5b1c0282a1446c5e7737df38aab9d73",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 22,
+   "sha256": "d8a559cf61a2cacdf77dc76d6f14584c6292d5a320085a60356aedecde4c0e30",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 23,
+   "sha256": "6407ac4a49dfa099950a2f83b79541e54ca7565c9815c5a3f5d3b8b535cfabe0",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Teck's burned foot, which had him on the side of it two days before, is no longer mentioned while he covers thirty miles and runs.",
+     "quote": "He'd run most of the last mile, and he had done it on two legs"
+    },
+    {
+     "severity": "opportunity",
+     "what": "Everything Marl knows and the whole map come in one sitting.",
+     "quote": "There's three ways to go."
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "sha256": "1620f2e4f2f2c73d956a1eb2ded5616d2b60b65a91133a6da99a0da8d25bb9b4",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Ketta asks for 'the page', but in Chapter 7 she only pointed him to a book, and the price she quotes says nothing about a page.",
+     "quote": "Have you got it?"
+    },
+    {
+     "severity": "minor",
+     "what": "Rusk is back in Grayle, where he left the white knife, and neither he nor anybody else thinks of it.",
+     "quote": "I've come about the lower gate"
+    },
+    {
+     "severity": "opportunity",
+     "what": "The foreman's deniable help comes one chapter before Dunn's, and works the same way.",
+     "quote": "I'm not asking you whose."
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "sha256": "234f078f1e0aa5fec2d3935382ced67dc2379a19c0df2901e445e00314dd2f1f",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Ketta's choice to risk her husband is skipped, then told in a tangle of 'had' after the fact, while the lamp is already coming.",
+     "quote": "Nobody had said yes, in all of this."
+    },
+    {
+     "severity": "minor",
+     "what": "The blindfold is the fifth time somebody helps by arranging not to see.",
+     "quote": "He tied it round his eyes."
+    },
+    {
+     "severity": "opportunity",
+     "what": "Two 'like somebody' comparisons within a page.",
+     "quote": "like somebody listening at a door"
+    }
+   ]
+  },
+  {
+   "chapter": 26,
+   "sha256": "7c291f2e05a7b3dbf9df4844d42640c636962690ff8f833d6b0bb60c3f32e522",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 27,
+   "sha256": "4dc268a09c326a1bf488cdbdbbda4d70008485587edeb9b35fcefb123f4cae10",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Teck argues he can't be believed and nobody answers that part, though Chapter 30 turns on it.",
+     "quote": "They won't believe me."
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "sha256": "21aca51ad45d5b4bf5a941f8d78cf2a37d59495a52c08aadefc5ca28cb32c2bd",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Mason fell in during the first hour, and the captain then times the whole chase at five hours fifty, so six hours to brood doesn't fit.",
+     "quote": "he had had six hours to think about it"
+    },
+    {
+     "severity": "opportunity",
+     "what": "After a paragraph about Mason and the ring, 'He' opens the next one and means Rusk; the following sentence clears it up.",
+     "quote": "He dropped his good shoulder and went for the front legs."
+    },
+    {
+     "severity": "opportunity",
+     "what": "The narration steps outside the moment.",
+     "quote": "He never found out why."
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "sha256": "7282f41e6643c8b8d5979fd21633c0a996cf83f0dadd12cc545d9397d311f0ab",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The new strength mends a rib and an eye just when he is beaten. It is prepared in Chapters 4 and 20, and Chapter 30 charges for it, but in the scene it reads as free.",
+     "quote": "Nothing came to collect."
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "sha256": "15c9b1be1546b1f4d8fb730a29b980a5613e1f8cdd067a8ecf0f0a0184884e52",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Rusk told Teck to leave Marl in the shepherd's hut on the shoulder. He asks Coll about both of them and never mentions the hut, the one place to look.",
+     "quote": "He'd have come over the shoulder. He's got a paper for you."
+    }
+   ]
+  }
+ ],
+ "rulings": []
+}

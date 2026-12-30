@@ -47,11 +47,11 @@ Nobody in the drafts names the boy with the lunch tin, the gate guard, the offic
 | 9 | 9 | On the road with Teck and Berrand's letter. Teck has counted a three hour hold and promised not to tell |
 | 10 | 9, night | Forty empty sledges have gone north. The sergeant's message for Pym: "forty up and three to come" |
 | 11 to 12 | 11 | Pym has read the letter and shown Rusk the books. They go to the capital in three nights |
-| 13 to 17 | 12 to 14, before dawn | Rusk has the folded reckoning leaf in oilcloth, and a spear hole near the left hip. Pym counted to sixty before he shouted. The last line of the leaf: *Ansel. 13. Not sold. See harbour book* |
+| 13 to 17 | 12 to 14, before dawn | Rusk has the folded reckoning leaf in oilcloth, and a spear hole near the left hip. Pym counted to sixty before he shouted. The last line of the leaf: *Ansel. 13. Not sold. See harbour book*. On the back is Pym's reckoning for Oldroot, then five years of other places worked out from it (Hollin Ford, 118, is the first), then the next raids. He uses the leaf as his pattern every autumn. Rusk couldn't take the bed: it needs leave from Highmark, a month away (13) |
 | 18 to 20 | 14 | Sorrel knows it was a Red, that there were two of them, and which two. The guards have told her about the lad with the cat and the man who came to supper. Her soldier searched every pair of boots and didn't care for Rusk's sock, and she saw it. Pym said "None of these." Teck held for 15 minutes 20, Rusk 11 and a half. Teck has her gloves. The leaf is in Rusk's left boot |
 | 21 | 15 | He chooses south. A post on the road is told to let them by and write down which way they went |
 | 22 | 16 | The straps. He turns north. They cross the bridge at dusk and the guard writes it down (told in 23) |
-| 23 | 17, night | Pym has told. The horns are out. All three ways to Fellside are shut |
+| 23 | 17, night | Pym has told. The horns are out. All three ways to Fellside are shut. A woman milking sells them for the reward (one child of four, aged nine, calls the soldiers), and a spear cuts the back of Rusk's coat |
 | 24 | 18, night | Ketta has heard all 204 names. Her eyes burned red for as long as she forgot herself. She knows Jem went to the ship. There is a price of thirty on Rusk |
 | 25 | 19, before 5 | Dunn knows what the page is, and let them through with his eyes tied. Marl's coat is under his jacket. He felt Ketta's shock in the night. Rusk has promised to get him off the deep level |
 | 26 | 19 | The tunnel is blocked behind them. Marl's ankle is broken or badly turned. She had a daughter |

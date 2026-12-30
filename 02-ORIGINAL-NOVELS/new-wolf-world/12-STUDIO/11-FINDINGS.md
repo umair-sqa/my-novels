@@ -264,6 +264,27 @@ The third run closed findings or made them smaller. That takes an independent re
 
 What each old editorial finding looks like in the current text, and what could be done about it, is in [15-EDITORIAL-REMEDIES.md](15-EDITORIAL-REMEDIES.md).
 
+## Fifth run: the corrections go in, 2026-12-31
+
+Umair said "Put them in". The 90 files went into `11-REVISION/` byte for byte, and two new readers read the book as it is now.
+
+| Step | Who | Result |
+|---|---|---|
+| Chapters 1 to 30, whole and in order, with nothing but the contract beside them | Reader 37 | **8 of 10.** All 30 pass. Closest to stopping in the middle of 16 |
+| 26 chapters of 31 to 100 whole, and all 100 searched for habits | Reader 38 | All 26 pass |
+
+| ID | Was | Now | Ruling |
+|---|---|---|---|
+| NWW-CON-032, NWW-CON-033, NWW-CLR-004, NWW-STY-007, NWW-CHR-008 | Major | **Closed** | Reader 37: gone |
+| NWW-STY-001 | Major | Minor, partly fixed | Reader 38: 28 short ones left, none in a big scene. **The contract still says never** |
+| NWW-STY-002 | Major | Minor, confirmed | Reader 38: a habit, and it doesn't stop a reader |
+| NWW-STY-003 | Major | Minor, partly fixed | Reader 38: 64 last paragraphs have speech in them, 18 in a row from 77. Nearly all of them turn the story. Our own count of 42 takes only chapters whose last words are spoken |
+| NWW-PAC-002 | Major | Minor, partly fixed | Reader 38: 45, 46 and 50 still win people over in one way |
+| NWW-STY-005 | Major | Minor, partly fixed | Reader 37: thumbs only crowd 15 now. The comparisons still come from one kitchen |
+| NWW-PAC-005 | Major | **Major. For Umair** | Nobody has ruled on it. He approved the arc |
+
+**New, and all of it minor:** NWW-CON-034 (seven slips in Arc 1), NWW-CHR-020 (four people help by not looking), NWW-CLR-005 (slips out of Rusk's head, and two unclear words) and NWW-STY-008 (the leaf is read too many times). Nothing has been done about them, because Umair's yes was for the 90.
+
 ## How to add one
 
 ID, chapter, severity, the words from the text, why a reader would mind, and what you would do about it in one line. Never edit somebody else's finding. Add a line under it. The register comes first: put it in [findings.json](findings.json) with every field, then tell the story here, then run `tools/build_book.py`.
