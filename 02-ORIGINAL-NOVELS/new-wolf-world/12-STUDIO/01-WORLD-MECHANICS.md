@@ -20,7 +20,7 @@
 
 - Each number is a multiple of an ordinary human. Ranks don't multiply each other. An Alpha isn't 60 times an Orange.
 - The number is **force**: lifting, hitting, breaking, holding a line. It is for a fresh, fed, full wolf.
-- **Speed** goes up in small steps. A higher rank is a bit faster. No rank outruns a horse for a whole day, and none outruns a beacon. Rusk beats five warriors at their own rank because he lasts (29).
+- **Speed** goes up in small steps. A higher rank is a bit faster. No rank outruns a horse for a whole day, and none outruns a beacon. Rusk keeps ahead of Orange soldiers for five hours and fifty minutes while he is still Red, because he lasts. They run in relays, and in the end he loses the fight (28). In 29 he breaks the ice. He doesn't beat them.
 - **Toughness** follows force only as far as it must, so that they don't break their own bones. A blade still cuts anybody. A King with nobody behind him dies like any old man (96).
 - **Senses** get wider with each rank. They don't get magical.
 - Narration never gives a number for a fight. It says what broke, what moved and who was still standing.
@@ -45,7 +45,7 @@
 | Brannoc (84, 94) | 400,000 | Tight, for 26 years | A King, and strings that fray |
 | Odran | 60 million | Bound by force or by need | An Emperor, and flashes of violet that don't last |
 
-**Who may work it out, and when.** Rusk half sees it in 85. Madam Tell writes down "ask them" in Arc 3. Odran hears it from her and tries to imitate it in Arc 5. Rusk says it plainly only in Arc 9.
+**Who may work it out, and when.** Rusk half sees it in 85. Brannoc sees it for a minute before he dies: "You just *ask?*" (96). Madam Tell knows only that Odran is stuck on something they have all been doing the wrong way round (81). She doesn't write down "ask them" in the chapters as they stand, so Odran needs another way to it before he tries to imitate it in Arc 5. Rusk says it plainly only in Arc 9.
 
 ## 3. The three forms
 
@@ -66,9 +66,9 @@
 ## 4. What shifting costs
 
 - It burns food and heat. An ordinary Red holds a wolf for about a quarter of an hour. The best in the King's post held forty minutes (9). A soldier at Orange lasts about an hour and then has to be carried (9).
-- Rusk is a wolf from two o'clock to the bell in Chapter 1, nearly three hours, and on the road he does three (9). He held three hours in the river (14) and five hours and fifty minutes on the ice (28). That is eight years of long cold runs on little food. It is training, and it isn't the gift.
+- Rusk is a wolf from two o'clock to the bell in Chapter 1, nearly three hours, and on the road he does three (9). He held three hours in the river (14) and five hours and fifty minutes on the ice (28). That is eight years of long cold runs on little food. It is training, and it isn't the gift. But the first time came before any training. At 13 he stayed a wolf for eleven days in a lime kiln. Marl knew it was impossible, and told him only in 27 (14, 27).
 - **At the limit** the cold starts under the breastbone, the fur draws back, and the legs go (16, 28). The glow dims. Going on after that kills.
-- **Getting it back:** eat, sleep, and "give it a night" (20). After a run past every limit, two or three days. After the One Howl, a whole season.
+- **Getting it back:** eat, sleep, and "give it a night" (20). After a run past every limit, two or three days. After the rise in 29 the bill came on the second night: his heart raced, blood in both ears, black vomit, hands he had to open with his teeth, and two fingers of the left hand with no feeling (30). No chapter up to 50 says that the feeling came back. After the One Howl, a whole season.
 - Training makes it cheaper and steadier. A frightened learner shoots his bolt in minutes (9).
 
 ## 5. Wounds
@@ -83,7 +83,7 @@
 ## 6. Bonds
 
 - An oath ties a person to an Alpha, and strength goes both ways. Packmates feel each other's place and mood. They get no words and no thoughts, and nobody can be controlled (story book, 39).
-- **The chain.** People swear to an Alpha, Alphas to a Lord, Lords to a King. A city person may swear to the King through a guild or a street. Loosen the top and the rest still stand (92 to 95).
+- **The chain.** People swear to an Alpha, Alphas to a Lord, Lords to a King. A city person may swear to the King through a guild or a street. At the Breath the King gives back the Lords, and everybody sworn to a Lord goes along with that, so the whole kingdom is loose at once (75, 92). A rider from Lodd says the same the next morning: "It's all of them, everywhere" (98).
 - **A pack has an edge.** Two packs side by side have a gap between them, and that is where a line breaks (58). A person who has no pack can stand in the gap and join them, if somebody holds the other end (58 to 60).
 - **Children** are born into the pack of the people who raise them. They make their own promise when they can say it and mean it.
 
@@ -91,7 +91,7 @@
 
 1. The strength stops at once. Everyone loses their footing, for a breath or for some minutes (39, 64).
 2. The ties between the people stay. They aren't cut.
-3. Somebody rises, usually the one they already look at. Ruth does it in a day (64, 65).
+3. Somebody rises, usually the one they already look at. Ruth does it in a day (64, 65). It comes all at once and is hard on the heir. Tobias broke a pump with his new strength after his father put a foot through the roof. Una Birk lay two days under a hedge the day her mother died, until she stopped holding on and found that they were holding on to her (49).
 4. If nobody can, the ties loosen over about a month, and people drift or are taken in by a neighbour. *Not shown yet.*
 5. If somebody can catch them as it happens, as Rusk did with 230, hardly anyone falls. It costs the one who catches.
 
@@ -99,8 +99,10 @@
 
 - **Cut.** A trained cutter reaches in with a knife, turns, and draws it out. It takes about as long as boiling an egg (5, 40). It is close work, one person at a time. The person is ill for days and doesn't know their own family. It eases over weeks. What comes back is what somebody helps them find (45, 46, 77).
 - **Cut again.** After the third time people go very quiet (74).
-- **Given back.** You open your hand. It needs no knife, and anybody can do it (69, 87, 95). It feels like falling until somebody takes hold of you.
-- **The Breath.** Once a year at noon on Oath Day, the King of Stennet gives every oath back for one breath and takes them again. It is an old courtesy (76, 92).
+- **Sworn again.** Straight after a cut an oath takes (5), and Ketta was sworn at Grayle (2, 3). After years as strays it no longer does. It slides off Alder, Annis and Tolly (45, 48). They miss the jokes by half a second. Alder says why in 45: it takes in the same week, when you're raw, and Ketta was sworn within days.
+- **Cut a fourth time.** It can kill. Pol was cut a little after nine at night and was dead a little after five, and the doctor wrote "Sound" (76). Everyone who holds loose ends feels it. Nine hundred people in the yard heard it.
+- **Given back.** You open your hand. It needs no knife, and anybody can do it (69, 87, 95). It feels like falling until somebody takes hold of you. The one at the other end may only feel that a person has gone quiet: Brannoc rubbed his breastbone and thought that Sorrel had one of her heads (87, 88).
+- **The Breath.** Once a year at noon on Oath Day, the King of Stennet gives every oath back for one breath, a count of five, and takes them again, because you can't swear a thing twice. Pym explains it on day 191 (75), and it happens in 92.
 - **Nobody can cut** a person who is only holding on, because they take hold again (62, 85).
 
 ### Thinning
@@ -122,7 +124,7 @@ None of it reaches past what the ranker can see and hear, and none of it puts a 
 
 ## 8. Rusk's gift: the only specification
 
-**The cause.** A cutter stopped at twelve, with the boy half out of his pack, during his first shift (5). He has had loose ends ever since, and people can take hold of them.
+**The cause.** A cutter stopped at twelve, with the boy half out of his pack, the night after his first shift (4, 5). Rusk has told this to Coll (32) and, without the number, to all of Fellside (42). He has had loose ends ever since, and people can take hold of them.
 
 | He can | He can't |
 |---|---|
@@ -135,10 +137,11 @@ None of it reaches past what the ranker can see and hear, and none of it puts a 
 
 - **He can't be sworn** to anyone, by an officer, a cutter or a King. It slides off (5, 85). Odran learns the same thing in Arc 5.
 - **It hurts.** Pain comes in at the front, and it has to go out at the back, or he drops (49, 53). What hurts them hurts him.
-- **It can't be shut.** He had a door until Chapter 64. He used it once at midwinter, and 61 people were taken (39). He threw it away to catch Pell's people.
+- **It can't be shut.** He had a door until Chapter 64. He shut it at midwinter, and 61 people were taken (39). He shut it again to sleep at Hag End and at Scarth, and the judge, Aldous Fenn, walked out barefoot into the snow and froze his feet (47). After that he kept it open an inch. He threw it away to catch Pell's people.
 - **Crowds.** Eight in a room is easy. Fifty is hard. A city puts him on the floor (71), unless others share it, sleeve to sleeve (72 to 74). Nine hundred cut people in one yard is the worst thing he has felt (77).
+- **A pain that is too big for him** can be let go of all at once down the cord. When Pol was cut, about thirty strays in the streets took it from Teck, passed it on and it held (76). It knocked Teck off his feet.
 - **Other people learn it.** Teck can hold a net of strays without him (89 to 91). The gift isn't rare because Rusk is special. It is rare because nobody else was left half cut.
-- **He hasn't howled since he was 13.** He tried in 100 and shut his mouth. That waits for the end of Arc 6.
+- **He hasn't howled since he was 13.** He hummed the three notes against a wall for the weavers (73) and whistled them back to Benno up a lead pipe (86). That isn't a howl. He tried in 100 and shut his mouth. That waits for the end of Arc 6.
 
 **What it may grow into.** Only wider and steadier. No new kind of power is added without an entry in DECISIONS.md.
 
@@ -162,8 +165,8 @@ None of it reaches past what the ranker can see and hear, and none of it puts a 
 The word people use is for one village. The King's books call it trade, and it went on for eleven years.
 
 1. **Why.** Twelve years ago Meridian offered to leave the coast alone for a few hundred people a year. Brannoc threw the envoy out. That winter eighty ships came. He started to pay (84).
-2. **Who.** Villages with no oath to the King, and people nobody would miss. A few came from the lands of his own Lords, who were told it was a sickness (93).
-3. **The count.** A pleasant man comes weeks before, eats at their table and counts the children. At Oldroot he was Ferris. At Fellside he forgot his spectacles (10, 34, 57).
+2. **Who.** Villages with no oath to the King, and people nobody would miss. Some came off every Lord's land in the kingdom, and the Lords were told it was a sickness (74, 93). Lady Quarle knew about the ship and drew her curtains (93).
+3. **The count.** A pleasant man comes weeks before, eats at their table and counts the children. At Oldroot he was Ferris. At Fellside it was another man, small and plump, who came in the autumn, asked Coll how many they were, forgot his gold spectacles, and had been told that it was for the salt (30, 34, 57).
 4. **The order.** Written in Brannoc's own green book. Oldroot's is October 2 (99).
 5. **The raid.** On snow that will bear a sledge, and on a night when everybody is at home: the first snow at Oldroot, midwinter at Fellside (16). Soldiers, six to forty cutters, a table, a brass plate and a list. A sledge has a bench and eight straps, and somebody makes the children's straps to measure (5, 22, 40).
 6. **The road.** Every sledge goes through the toll house at Tolbridge, and Pym writes a line for each person: name or number, age, "Sound" or "Lame", and where to (12, 15).

@@ -2,109 +2,109 @@
 
 Made by `tools/check_book.py --write`. Don't edit it by hand. The states are explained in [README.md](README.md), section 5.
 
-The version here is the current one. Older versions stay in the folder and are never edited. **Nothing is verified or locked yet**, because no reader has gone through Book 1 without knowing the plan.
+The version here is the current one. Older versions stay in the folder and are never edited. **Candidate** means that a file exists and passes the mechanical rules. **Verified** means that somebody who didn't write it has read these exact words and passed them ([signoffs.json](signoffs.json)). **Locked** means that a copy is in `07-CHAPTERS/`. **Published** is Umair's to say.
 
-100 chapters, 209,055 words.
+100 chapters, 214,903 words.
 
 | Ch | Title | Version | State | Words | SHA-256 starts |
 |---|---|---|---|---|---|
-| 1 | The Box | v3 | Candidate | 2036 | `7872fcc75da5` |
-| 2 | Three Notes | v1 | Candidate | 2014 | `e4f065473b2b` |
-| 3 | Nobody Comes Home | v2 | Candidate | 2078 | `ebc306da6ad3` |
-| 4 | First Snow | v2 | Candidate | 2255 | `0b7ea8bbd588` |
-| 5 | The Cutting | v3 | Candidate | 2241 | `5e55e1fca1e1` |
-| 6 | What Was in the Box | v3 | Candidate | 2025 | `2754c5b02aaf` |
-| 7 | The Price of a Visit | v2 | Candidate | 2004 | `c65df754b558` |
-| 8 | The Strays' Shed | v2 | Candidate | 2002 | `38a64cbceee2` |
-| 9 | The Reply | v3 | Candidate | 2128 | `773bb6b524a4` |
-| 10 | Empty Sledges | v3 | Candidate | 2105 | `b43d737362ff` |
-| 11 | The Toll House | v2 | Candidate | 2007 | `4f6a0833892e` |
-| 12 | A Tidy Man | v2 | Candidate | 2030 | `ec1b94e8c5ab` |
-| 13 | Two Strays and a River | v2 | Candidate | 2010 | `59ff323cab9d` |
-| 14 | Three Hours | v2 | Candidate | 2003 | `26d2a1592bf1` |
-| 15 | The Red Book | v2 | Candidate | 2108 | `a303df3f5a52` |
-| 16 | The Other Side | v2 | Candidate | 2010 | `b5ed5002ede8` |
-| 17 | Count to a Hundred | v2 | Candidate | 2059 | `825ed56bb0c8` |
-| 18 | Captain Sorrel | v3 | Candidate | 2148 | `60cc31328c16` |
-| 19 | Every Stray in Town | v2 | Candidate | 2105 | `69f5753e05d6` |
-| 20 | A Quarter of an Hour | v2 | Candidate | 2363 | `dfafffdbc939` |
-| 21 | Two Roads | v2 | Candidate | 2037 | `c2bdd3305da0` |
-| 22 | Straps | v2 | Candidate | 2046 | `170d57f3665f` |
-| 23 | Horns | v2 | Candidate | 2153 | `da92653ac4dc` |
-| 24 | Read Them to Me | v2 | Candidate | 2099 | `1b3e76bef792` |
-| 25 | The Lower Gate | v2 | Candidate | 2139 | `d45af5d716b0` |
-| 26 | The Deep Level | v3 | Candidate | 2037 | `a111f6372bb0` |
-| 27 | One Page, Two Carriers | v2 | Candidate | 2075 | `1bac9597321d` |
-| 28 | The Cold | v2 | Candidate | 2300 | `c5f3afa363aa` |
-| 29 | Orange | v2 | Candidate | 2023 | `b24798f3280c` |
-| 30 | Nobody Sent Me | v2 | Candidate | 2041 | `d5cfbf724f1f` |
-| 31 | The Hen House | v1 | Candidate | 2068 | `11d9fe24a21d` |
-| 32 | The Shoulder | v1 | Candidate | 2008 | `5d943b51ee28` |
-| 33 | The Other End | v2 | Candidate | 2009 | `3ae05fd5c3e6` |
-| 34 | Say Forty-Three | v2 | Candidate | 2402 | `f75bf206a2a8` |
-| 35 | Door Keys | v1 | Candidate | 2016 | `193dce0899eb` |
-| 36 | The Column | v2 | Candidate | 2056 | `dab1ec1639a4` |
-| 37 | Everyone's Name | v2 | Candidate | 2064 | `2b48e760f71a` |
-| 38 | The Wrong Side of the Hill | v1 | Candidate | 2036 | `06de37214beb` |
-| 39 | Reach | v2 | Candidate | 2016 | `e66239f26322` |
-| 40 | Snap | v1 | Candidate | 2010 | `9178163ea53d` |
-| 41 | Eight Sledges | v1 | Candidate | 2055 | `460ca866f9eb` |
-| 42 | What You Did | v2 | Candidate | 2216 | `14071e322f6c` |
-| 43 | Fourteen Alphas | v1 | Candidate | 2014 | `289467fed5f6` |
-| 44 | The Ram | v1 | Candidate | 2016 | `4d3ac8e4e7c7` |
-| 45 | The Potter and the Midwife | v1 | Candidate | 2269 | `284f3dfed6ed` |
-| 46 | Would Not Let Go | v1 | Candidate | 2220 | `78da96b39e5b` |
-| 47 | The Round | v1 | Candidate | 2128 | `5c15bc31bff9` |
-| 48 | Goats | v2 | Candidate | 2053 | `004e2fbb36e6` |
-| 49 | How to Fall Down | v2 | Candidate | 2023 | `535ea6ff9f37` |
-| 50 | Ravenseat | v2 | Candidate | 2032 | `279df722c885` |
-| 51 | Nobody's Fire | v2 | Candidate | 2032 | `b39109ad96dd` |
-| 52 | The Border Stones | v1 | Candidate | 2041 | `0dcb559d16cb` |
-| 53 | Grandmother Pell | v1 | Candidate | 2129 | `93c6c84306db` |
-| 54 | The Envoy | v2 | Candidate | 2018 | `caeb7b0b44fd` |
-| 55 | A Different Shift | v1 | Candidate | 2171 | `bce622acda0e` |
-| 56 | One Step and a Whistle | v1 | Candidate | 2201 | `4b0c9d3f748b` |
-| 57 | Thaw | v2 | Candidate | 2087 | `2fdb0e0ea27a` |
-| 58 | The Seam | v1 | Candidate | 2093 | `a24fcdb226d8` |
-| 59 | If You Reach | v2 | Candidate | 2029 | `bb1c6f30691a` |
-| 60 | The Drove | v2 | Candidate | 2129 | `04cd763cb274` |
-| 61 | Water | v1 | Candidate | 2062 | `1e4b2513c071` |
-| 62 | White Knives | v1 | Candidate | 2168 | `a3a65166e1b8` |
-| 63 | Three Hundred | v2 | Candidate | 2031 | `bd584b54a1fa` |
-| 64 | Pell's Chair | v2 | Candidate | 2496 | `4479b212e52e` |
-| 65 | The Box | v1 | Candidate | 2149 | `5cc7de4f51df` |
-| 66 | The Hat | v2 | Candidate | 2018 | `47d85597441b` |
-| 67 | Best Coats | v1 | Candidate | 2081 | `dcf64a1a5858` |
-| 68 | The Cart | v1 | Candidate | 2052 | `78d0dbc55eda` |
-| 69 | Grayle's Share | v1 | Candidate | 2123 | `a06cce2172f1` |
-| 70 | The Blind Man | v2 | Candidate | 2004 | `06eb84cc2891` |
-| 71 | Nine Hundred | v1 | Candidate | 2145 | `3009f884cddc` |
-| 72 | The Coin | v1 | Candidate | 2026 | `814416012936` |
-| 73 | Madder Row | v1 | Candidate | 2001 | `f82c72c5fa1d` |
-| 74 | Gloves | v1 | Candidate | 2106 | `d8d8847f92bd` |
-| 75 | Green Wool | v2 | Candidate | 2012 | `3a586a819da2` |
-| 76 | The Fair Copy | v2 | Candidate | 2109 | `d4b32d7c891f` |
-| 77 | A Grayle Nail | v1 | Candidate | 2083 | `42f457f52c72` |
-| 78 | Sound, Lame | v2 | Candidate | 2254 | `4f70289c3394` |
-| 79 | Somebody Big | v1 | Candidate | 2036 | `f420c06cefba` |
-| 80 | By the Other Road | v1 | Candidate | 2019 | `129997fa87b6` |
-| 81 | The Good Customer | v2 | Candidate | 2064 | `0d5f52821c51` |
-| 82 | Nine Hundred and Four | v1 | Candidate | 2009 | `f298eb532b15` |
-| 83 | Stairs | v1 | Candidate | 2066 | `3c420ad6647d` |
-| 84 | Supper | v2 | Candidate | 2033 | `4288af8ba830` |
-| 85 | Which One Was That | v2 | Candidate | 2012 | `7b1d99bde735` |
-| 86 | Fourteen Beds | v2 | Candidate | 2001 | `1e7298dafbf7` |
-| 87 | The Harbour Book | v1 | Candidate | 2023 | `da7315349767` |
-| 88 | The King's Coat | v1 | Candidate | 2041 | `85c9cb58407b` |
-| 89 | Clean Sheets | v1 | Candidate | 2121 | `4fe574a0efbd` |
-| 90 | Midsummer | v1 | Candidate | 2144 | `3870598cafa8` |
-| 91 | The Door | v1 | Candidate | 2030 | `0785cf5b73af` |
-| 92 | The Breath | v2 | Candidate | 2010 | `87a42e54c5a5` |
-| 93 | From the Top | v2 | Candidate | 2050 | `d39122de91d4` |
-| 94 | Half a King | v2 | Candidate | 2006 | `94716e56d8f9` |
-| 95 | Five and Fourteen | v2 | Candidate | 2302 | `fc81e5f7f805` |
-| 96 | Please | v2 | Candidate | 2002 | `200bd88b0cc7` |
-| 97 | Which Is Mine | v1 | Candidate | 2309 | `5de5c6c841e1` |
-| 98 | The Table | v1 | Candidate | 2269 | `81541110a725` |
-| 99 | Two Lines | v2 | Candidate | 2054 | `c12f1272866a` |
-| 100 | Come | v2 | Candidate | 2212 | `943c703f547f` |
+| 1 | The Box | v3 | Locked | 2036 | `7872fcc75da5` |
+| 2 | Three Notes | v1 | Locked | 2014 | `e4f065473b2b` |
+| 3 | Nobody Comes Home | v2 | Locked | 2078 | `ebc306da6ad3` |
+| 4 | First Snow | v2 | Locked | 2255 | `0b7ea8bbd588` |
+| 5 | The Cutting | v3 | Locked | 2241 | `5e55e1fca1e1` |
+| 6 | What Was in the Box | v4 | Locked | 2023 | `64fd515c85b6` |
+| 7 | The Price of a Visit | v3 | Locked | 2042 | `bc4a29491d5a` |
+| 8 | The Strays' Shed | v3 | Locked | 2004 | `74a5ccfe4356` |
+| 9 | The Reply | v4 | Locked | 2128 | `1b8d2c333379` |
+| 10 | Empty Sledges | v4 | Locked | 2218 | `504022ec5c8f` |
+| 11 | The Toll House | v3 | Locked | 2008 | `7191e55fcc55` |
+| 12 | A Tidy Man | v3 | Locked | 2023 | `56150e9d1b98` |
+| 13 | Two Strays and a River | v3 | Locked | 2008 | `0c9c11f10ad7` |
+| 14 | Three Hours | v3 | Locked | 2000 | `6d8af7953e4c` |
+| 15 | The Red Book | v2 | Locked | 2108 | `a303df3f5a52` |
+| 16 | The Other Side | v2 | Locked | 2010 | `b5ed5002ede8` |
+| 17 | Count to a Hundred | v3 | Locked | 2136 | `8b759f8a0582` |
+| 18 | Captain Sorrel | v4 | Locked | 2301 | `08b3d8dfbdb6` |
+| 19 | Every Stray in Town | v3 | Locked | 2132 | `6a7647543300` |
+| 20 | A Quarter of an Hour | v3 | Locked | 2476 | `acc35bbc846b` |
+| 21 | Two Roads | v3 | Locked | 2084 | `1b93b298b121` |
+| 22 | Straps | v2 | Locked | 2046 | `170d57f3665f` |
+| 23 | Horns | v3 | Locked | 2152 | `c27c29f88c46` |
+| 24 | Read Them to Me | v3 | Locked | 2177 | `0cda1e9461e6` |
+| 25 | The Lower Gate | v3 | Locked | 2194 | `e249a8faa955` |
+| 26 | The Deep Level | v4 | Locked | 2099 | `23ba80366977` |
+| 27 | One Page, Two Carriers | v2 | Locked | 2075 | `1bac9597321d` |
+| 28 | The Cold | v3 | Locked | 2335 | `61e21314a242` |
+| 29 | Orange | v3 | Locked | 2007 | `294d9c8e4e1f` |
+| 30 | Nobody Sent Me | v3 | Locked | 2111 | `93873deb3c93` |
+| 31 | The Hen House | v2 | Verified | 2066 | `b3d7fe281a40` |
+| 32 | The Shoulder | v2 | Verified | 2004 | `ae931d210736` |
+| 33 | The Other End | v3 | Verified | 2009 | `354593939f8c` |
+| 34 | Say Forty-Three | v3 | Verified | 2401 | `129197bf6bff` |
+| 35 | Door Keys | v2 | Verified | 2009 | `fda946c2777a` |
+| 36 | The Column | v3 | Verified | 2074 | `5107a64d8d19` |
+| 37 | Everyone's Name | v3 | Verified | 2078 | `fa4bdf9f900b` |
+| 38 | The Wrong Side of the Hill | v2 | Verified | 2075 | `e1596fdd3376` |
+| 39 | Reach | v3 | Verified | 2042 | `ed0f16229491` |
+| 40 | Snap | v2 | Verified | 2047 | `ba955ecd1838` |
+| 41 | Eight Sledges | v2 | Verified | 2071 | `04293819b7c8` |
+| 42 | What You Did | v3 | Verified | 2212 | `a77be8d288bd` |
+| 43 | Fourteen Alphas | v2 | Verified | 2106 | `3acd43c29b5c` |
+| 44 | The Ram | v2 | Verified | 2020 | `4927fda8b1eb` |
+| 45 | The Potter and the Midwife | v2 | Verified | 2235 | `528c721fe868` |
+| 46 | Would Not Let Go | v2 | Verified | 2210 | `3368ed7365ca` |
+| 47 | The Round | v2 | Verified | 2212 | `9c2d95e2e7d0` |
+| 48 | Goats | v3 | Verified | 2048 | `679fc6c261c0` |
+| 49 | How to Fall Down | v3 | Verified | 2435 | `9d72d312e3eb` |
+| 50 | Ravenseat | v3 | Verified | 2015 | `f2bc37500fc0` |
+| 51 | Nobody's Fire | v3 | Verified | 2288 | `2e201fa80b54` |
+| 52 | The Border Stones | v2 | Verified | 2034 | `4b43a17a0602` |
+| 53 | Grandmother Pell | v2 | Verified | 2435 | `df6ab9f8bfaf` |
+| 54 | The Envoy | v3 | Verified | 2015 | `d1b123be016c` |
+| 55 | A Different Shift | v2 | Verified | 2169 | `4bf695519bc2` |
+| 56 | One Step and a Whistle | v2 | Verified | 2415 | `6a070069f2f6` |
+| 57 | Thaw | v3 | Verified | 2102 | `5b5780f67b68` |
+| 58 | The Seam | v2 | Verified | 2142 | `e60e2c1d42dd` |
+| 59 | If You Reach | v3 | Verified | 2062 | `42b17b9aedbf` |
+| 60 | The Drove | v3 | Verified | 2352 | `b3d58cedca9a` |
+| 61 | Water | v2 | Verified | 2214 | `c8ca39836fa3` |
+| 62 | White Knives | v2 | Verified | 2349 | `55fd60ee8e7f` |
+| 63 | Three Hundred | v3 | Verified | 2027 | `0d4d5e261165` |
+| 64 | Pell's Chair | v3 | Verified | 2498 | `76e61f63f102` |
+| 65 | The Box | v2 | Verified | 2311 | `d9f4b9cad678` |
+| 66 | The Hat | v3 | Verified | 2017 | `94eec55b715f` |
+| 67 | Best Coats | v2 | Verified | 2090 | `9f4afcc3ece1` |
+| 68 | The Cart | v2 | Verified | 2052 | `e5bb35918796` |
+| 69 | Grayle's Share | v2 | Verified | 2117 | `0e17023e69ef` |
+| 70 | The Blind Man | v3 | Verified | 2071 | `e710680a3f17` |
+| 71 | Nine Hundred | v2 | Verified | 2144 | `14fea9190273` |
+| 72 | The Coin | v2 | Verified | 2025 | `baeec6e6fab6` |
+| 73 | Madder Row | v2 | Verified | 2001 | `ff6d83c39122` |
+| 74 | Gloves | v2 | Verified | 2098 | `ae5384e005d5` |
+| 75 | Green Wool | v3 | Verified | 2052 | `66d995daee71` |
+| 76 | The Count at Nine | v3 | Verified | 2012 | `e7211ca0665a` |
+| 77 | A Grayle Nail | v2 | Verified | 2106 | `43a4c0ff2e1f` |
+| 78 | Sound, Lame | v3 | Verified | 2295 | `6e8b3af86269` |
+| 79 | Somebody Big | v2 | Verified | 2024 | `1b3512f97c28` |
+| 80 | By the Other Road | v2 | Verified | 2042 | `3e3361c8601d` |
+| 81 | The Good Customer | v3 | Verified | 2056 | `4f4cfa5230c9` |
+| 82 | Nine Hundred and Four | v2 | Verified | 2222 | `268166401b1c` |
+| 83 | Stairs | v2 | Verified | 2307 | `46b0c8faa2aa` |
+| 84 | Supper | v3 | Verified | 2088 | `7e3e616f060a` |
+| 85 | Which One Was That | v3 | Verified | 2011 | `f7c1b3a77a42` |
+| 86 | Fourteen Beds | v3 | Verified | 2260 | `eba5eb6914b8` |
+| 87 | The Harbour Book | v2 | Verified | 2096 | `9124ceb5a8c5` |
+| 88 | The King's Coat | v2 | Verified | 2250 | `a6df962db933` |
+| 89 | Clean Sheets | v2 | Verified | 2307 | `474ba7562e04` |
+| 90 | Midsummer | v2 | Verified | 2156 | `91afeb38f56e` |
+| 91 | The Door | v2 | Verified | 2315 | `2018e6d99222` |
+| 92 | The Breath | v3 | Verified | 2020 | `3079606890e9` |
+| 93 | From the Top | v3 | Verified | 2188 | `c90d669093df` |
+| 94 | Half a King | v3 | Verified | 2072 | `1f7b0aee04c4` |
+| 95 | Five and Fourteen | v3 | Verified | 2367 | `a073e367c64e` |
+| 96 | Please | v3 | Verified | 2089 | `b1dd03d4ae44` |
+| 97 | Which Is Mine | v2 | Verified | 2487 | `00f9eb07d829` |
+| 98 | The Table | v2 | Verified | 2476 | `ff172b6f069c` |
+| 99 | Two Lines | v3 | Verified | 2259 | `bc53af2cb580` |
+| 100 | Come | v3 | Verified | 2428 | `ae1e58ceee68` |

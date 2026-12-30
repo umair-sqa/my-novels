@@ -22,6 +22,16 @@ Nobody in the drafts names the boy with the lunch tin, the gate guard, the offic
 
 **Changed in the second versions:** the officer in Chapter 5 has a raw, newly shaved chin, and Ansel almost knows him. In Chapter 10 Josper's daughters have a skipping rhyme about the colours.
 
+**Changed in the third run, and locked:**
+
+- 10: a sergeant at the inn holds a brand near Teck's face, stands on his hand and takes Josper's mule, Duchess.
+- 18, 20, 28: **Mason**, one of Sorrel's soldiers, burns a hole in Teck's boot, finds the hole at the search, and is told by Sorrel to stop talking. He is the black wolf with the white sock.
+- 24, 25: a foreman sees two wet boots under Ketta's bench and gives her a quarter of an hour before he tells. Ketta has burnt a hole in Dunn's old boots, to have something to show. Soldiers wreck the forge. Rusk tells Dunn.
+- 26: after they are through, somebody shakes the iron gate and can't open it.
+- 28: he runs downriver, away from the sheep bridge that Teck needs. Sorrel has read the name of the village on the back of the page.
+- 29: he doesn't know the colour of his own eyes until the last line.
+- 30: the price comes on the second night: blood from both ears, and two fingers on the left hand with no feeling.
+
 ## After each chapter
 
 | Ch | Day | State at the end |

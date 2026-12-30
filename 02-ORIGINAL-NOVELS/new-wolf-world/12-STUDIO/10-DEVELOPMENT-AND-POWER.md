@@ -9,15 +9,16 @@ Only lasting changes. The baseline for each is in [02](02-CAST-PROFILES.md).
 | **Rusk** | 22 | Only his own people count | Children's straps on a sledge | Turns north for strangers | The eleven at Lodd wait | He can put a stranger first | Yes |
 | | 30 | Never gives his name | A little girl with a bucket | "I'm Ansel" | He can be found | He says it when it helps somebody | Yes |
 | | 39 | Shuts himself when it hurts | 130 people reaching | Shuts the door | 61 people | Knows exactly what he does under pressure | Yes. It is his worst thing |
-| | 42, 59 | Would have left | Hild's fist | Tells them, twice | Their good opinion, for a while | He says the bad thing first | Yes |
+| | 42, 44, 59 | Would have left | Hild's fist | Tells them, three times | Their good opinion, for a while | He says the bad thing first | Yes |
 | | 63 to 64 | Has a door | Pell's people falling | Throws the door away | He'll never be alone in a crowd again | He can't hide from anyone | Yes, for good |
+| | 76 | Would go through any door for one of his own | Pol being cut, with the key in his hand | Stays outside, because it would cost the rest | Pol | He can stand and hear it, and he tells people that he did (78) | Yes |
 | | 79 | Saves the one in front of him | Tansy's hand on his shirt | Leaves her, so as to get everybody | Fifteen nights of her arm in the air | He can wait | Yes |
 | | 83 | Lets others go ahead of him because he thinks that he matters less | Boots on the stairs | Stays so that they can run | The King has him | The same act, for a better reason | Not settled. Arc 6 asks again |
-| | 85 | Would do anything to get his people | An offer of all of his own | Doesn't take it, because of the 810 | Bettany and Hob stay in the straw | He can't be bought with the list | Yes |
+| | 85, 86 | Would do anything to get his people | An offer of all of his own | Doesn't answer. Says no to himself on the seventh night, because of the 810 | The thirty-three have eight more nights in the straw, and he tells them so (99) | He can't be bought with the list | Yes |
 | | 96 | Wants the King to feel it | The King does, and asks for help | Gives him a hand | Nobody thanks him | He can let in an enemy | Yes |
 | | 99 | Leans on "it was me" | The green book | Puts it down | Nothing to stand on | He has a new wrong idea to replace the old one: "She only asked for one" | Until Arc 6 |
 | **Marl** | 80 | Walks round one town every spring | A clothes prop | Lets go of the shawl | Eight years of hiding it from him | She has something to lose | Yes |
-| **Teck** | 33, 64, 89 | Holds on to someone | Being the one who is there | Holds everybody else | Sleep | He can be left in charge, and doesn't know it | Yes |
+| **Teck** | 33, 64, 83, 89, 97, 100 | Holds on to someone | Being the one who is there | Takes both ends of the cord and holds 380 | Sleep | He can be left in charge, and doesn't know it. He has given every key back (97). He howled for the first time and four hundred strays answered (100) | Yes |
 | **Ketta** | 69 | Keeps the life she built, at any price | Benno on the cart | Gives back the oath | An ear, and Grayle for now | She goes and gets people | Yes |
 | **Sorrel** | 22 to 28 | The page is accounts | A ladder and a stray who fell too well | Asks about the straps | Her post | She looks things up | Yes |
 | | 82, 87 | Somebody good is in charge | Linnet's line | Puts down her bar | Everything she was trained for | She has no side. It frightens her | Until Arc 4 or 5 |
@@ -28,7 +29,7 @@ Only lasting changes. The baseline for each is in [02](02-CAST-PROFILES.md).
 | **Pym** | 17, 76, 93, 98 | It isn't for him to think about | "Not sold" | Counts to a hundred, then reads it all out | His good opinion of forty years | Stands in front of the books | Yes |
 | **Harris** | 90, 98 | Does as he is told | A bun, and a saucer of milk for a kitten | Puts down the spear | A road full of doors | Answers for himself | Yes |
 | **Harrow** | 64, 96, 98 | It is only tidying | Somebody who asks him to read it | Picks up the first book | We'll see | Frightened | Open |
-| **Lennart** | 74, 89 | Is sorry, and does nothing | Tansy | Copies the keys. Sits in the window in a blue coat | A black eye, a night in the coal | He has done two things | He still hasn't said the main one |
+| **Lennart** | 74, 76, 89, 98 | Is sorry, and does nothing | Tansy, and then Pol, whom he cut so that two others wouldn't be | Copies the keys. Sits in the window in a blue coat | A black eye, a night in the coal | He has done two things | He still hasn't said the main one |
 | **Lady Quarle** | 93 | Knows, and counts ships | A list with her harbour on it | "I knew" | Her whistle | She'll hold the door until it falls on her | Yes |
 
 ### Going into Book 2 with no movement yet
@@ -39,20 +40,20 @@ Dunn, Alder and Annis, Tolly and Una Birk are the same people as when we met the
 
 | Chapter | What he can do | How it is earned | What it costs |
 |---|---|---|---|
-| 1 | Red. Holds a wolf for over an hour with a box on his back | Eight years on the roads | Ribs |
+| 1 | Red. Holds a wolf from two o'clock nearly to the bell at 4:49 with a box on his back | Eight years on the roads | Ribs |
 | 9 | Three hours on the road, counted by Teck | The same | A day's food |
 | 14 | Three hours in ice water | Makes the fire small | Nearly drowned. A hole near the hip |
 | 28 | Five hours and fifty minutes | Every trick that he has | Nothing left. A rib. One eye shut |
-| **29** | **Orange** | A trained body, and somebody at the other end. The rule he breaks is said aloud in 9, and the thing underneath stirs in 20 | Two days on foot, with nothing left in him, and eyes that won't go out (30) |
+| **29** | **Orange** | A trained body, and somebody at the other end. The rule he breaks is said aloud in 9, and the thing underneath stirs in 20 | Two days on foot, with nothing left in him, and eyes that won't go out. On the second night blood from both ears, black vomit, and two fingers with no feeling (30) |
 | 31 | Feels people without an oath | Nobody else is near | He can't sleep in company |
-| 39 | Carries part of 130 for minutes | They reach | He shuts it |
+| 39 | Carries part of 130 for a few breaths | They reach | He shuts it |
 | 45 | Joins two people, for the length of a match | He thinks about being a table | Sick afterwards |
-| 47 | Lets one stray lean on him overnight | Pain goes out at the back | A bad night |
-| 49 | Can fall over without being hurt | Una Birk, every Monday | Bruises |
+| 47 | Keeps the door open an inch and carries 43 strays' nights. Hands one of them to Teck | He had shut it, and an old man froze his feet | No sleep, and he talks to himself |
+| 49 | Lets a blow go through him and out at the back | Una Birk, every Monday | Two ribs, broken while he was still holding on |
 | 53 | Stands still under a village's feelings | Pell | He is asked to do it for real one day |
 | 58 to 60 | Holds joints through strays | Thirteen breaks | Hoarse, shaking |
 | **63** | **Yellow.** Carries 300, and can't be cut | They don't let go | The door |
-| 64 | Catches 230 as they fall | He throws the door away | It never comes back |
+| 64 | Catches 230 as they fall | He throws the door away | It never comes back. Three weeks that he hardly remembers (65), and something torn inside that hadn't mended by day 161 (66) |
 | 71 to 74 | Bears a city, when others share it | Forty strays and their sleeves | Falls down without them |
 | 85 | Slides out from under a King | He can't be sworn | Knows now what it would be like to be held |
 | 90 to 92 | Leads 904 people up a hill | 380 strays, and Teck | He can't feel his own legs |

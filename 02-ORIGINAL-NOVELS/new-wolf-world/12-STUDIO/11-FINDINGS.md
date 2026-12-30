@@ -1,10 +1,14 @@
 # Findings, Book 1
 
-First run, 2026-12-30. The states are explained in [README.md](README.md), section 4.
+Three runs, all on 2026-12-30. **The newest is at the bottom, and where two runs disagree, the newest one holds.** The states are explained in [README.md](README.md), section 4.
 
 **How it was done.** One Claude did every pass in turn. About fifty chapters were read again in full, and all hundred were searched. That isn't an independent review, and it says so in NWW-CLR-001. The fixes are in new second versions of 37 chapters. No first version was edited.
 
 **How a fix is proved.** `tools/proofs.json` holds the old words and the new ones for every change. `tools/check_book.py` opens the current chapters and fails if an old line is still there or a new one is missing. It passes. The same Claude fixed these and ran the check, so "Closed" here means that the new text was opened and searched, and not that a second reviewer agreed.
+
+# First run
+
+In this run "Closed" was set by the writer. From the third run on, that isn't allowed.
 
 ## Fixed and verified
 
@@ -112,6 +116,78 @@ The sixth reader's notes were fixed after that by the writer, who also checked t
 | 7 cancels the question that ends 6 | It answers it one night later, in front of everybody |
 
 NWW-CLR-001 (nobody has read it cold) is **partly** met for Chapters 1 to 30, and not at all for 31 to 100.
+
+## Third run: all of Book 1, 2026-12-30
+
+Umair sent a second review of the pull request, which asked for an independent check of the final Arc 1, for Arcs 2 and 3 to get the same treatment, and for stricter gates.
+
+| Step | Who | Result |
+|---|---|---|
+| Arcs 2 and 3 read, three readers an arc: cold, continuity, development | Readers 7 to 12 | 7.5 each time. Two blockers in Arc 2 and three in Arc 3 |
+| Fixes in all three arcs | The writer | New versions of most chapters. 75, 76, 78 and 90 written again |
+| Every chapter read again, with the old findings tested one by one | Reader 13, Arc 1 | **7.5.** 27 pass, 3 on hold |
+| | Reader 14, Arc 2 | **8.2.** 34 pass, 1 on hold |
+| | Reader 15, Arc 3 | **8.** 34 pass, 1 on hold. All blockers gone in both arcs |
+| Fixes, and each changed chapter read again whole | Readers 16 and 17 | 41 pass, 98 on hold |
+| The same again, until nothing had changed since its last reader | Readers 18, 19 and 20 | All pass |
+| The whole book against the studio files | Auditors 21 and 22 | 90 corrections to the notes, 14 small contradictions between chapters. All 204 people counted |
+
+They are all Claude, each in a session of its own. See section 8 of [README.md](README.md) for what that is worth. The writer closed none of the rows below. The reader named in the row did.
+
+### Old findings, ruled on by somebody else
+
+| ID | Was | Ruling | By |
+|---|---|---|---|
+| NWW-CON-014, the drain by luck | Partly | **Closed.** "Rags," said the captain. It is her choice now, and she pays for it in 28 | Reader 13 |
+| NWW-CHR-007, every enemy is mild | Open, major | **Closed.** The sergeant in 10, Mason in 18, 20 and 28, and the young soldier in 21 are nasty in different ways | Reader 13 |
+| NWW-MEC-008, going up costs nothing | Open, major | **Closed.** Blood in both ears, and two fingers with no feeling, in 30. It is still told quickly | Reader 13 |
+| NWW-CHR-008, too many people look the other way | Open, minor. Reader 13 made it a major for the arc | **Minor.** The foreman in 24 now tells the soldiers, and they wreck the forge | Reader 16 |
+| NWW-PAC-004, the same refusal | Partly | **Minor.** The names are fixed. The refusal still comes round in 16, 21 and 22 | Reader 13 |
+| NWW-PAC-005, the first rise is in 29 | Open, major | **Accepted, minor.** Teck's minutes go up and Rusk's hidden store is planted in 20. He gains nothing he can use before 29 | Reader 13 |
+| NWW-STY-004, stiff speech and endings on speech | Partly | **Minor.** More stiff lines were loosened. 11 of the 30 chapters end on speech | Reader 13 |
+| NWW-STY-005, one voice for comparisons, and thumbs | Open, major | **Minor.** Thumbs and chins are still too many | Reader 13 |
+| NWW-PAC-002, six visits in a row, 45 to 50 | Open, major | **Closed.** "The old sag at 47 to 51 is gone" | Reader 14 |
+| NWW-PAC-001, rooms and talk, 73 to 82 | Open, major | **Closed.** "The middle drags: gone." 74 and 75 were joined, and 76 is a new chapter | Reader 15 |
+| NWW-STY-002, "you could" and "it was" | Open, major | **Minor.** Listed as a habit of the prose, and no chapter is held for it | Reader 14 |
+| NWW-STY-003, chapters that end on speech | Open, major | **Minor.** 44 of 100 now, from 68. 20 of them are in Arc 3 | Counted. Nobody held a chapter for it |
+| NWW-CLR-001, nobody has read it cold | Partly | **Still open for a person.** It doesn't stop a lock. It stops publishing | |
+
+### New, fixed, and closed by a reader
+
+| ID | Chapter | Severity | What was wrong | Fix | Closed by |
+|---|---|---|---|---|---|
+| NWW-CON-021 | 64 | **Blocker** | They let Lord Harrow walk away without a word about the 61 or the knives | "They've got sixty-one of ours." He says why it won't work, and they keep the knives | 14 |
+| NWW-CON-022 | 59, 60, 63 | **Blocker** | He beat twelve offstage, four chapters before the scene where twelve matters | "I've never once done twelve." | 14 |
+| NWW-REV-006 | 53 | Major | Nobody told Hild that Tansy was alive | He tells her. She reaches for her coat | 14 |
+| NWW-CHR-009 | 62 to 65 | Major | The battle cost nobody we know | Cuddy is cut, and Abel Crook of Scarth dies | 14 |
+| NWW-PAC-006 | 47, 49 | Major | Nine chapters with nobody to fear | A man with a chain, and a map with a red line | 14 |
+| NWW-CON-023 | 65 | Major | Coll's promise to fetch the 61 was forgotten | "It's Monday" | 17 |
+| NWW-CON-024 | 89 to 91 | **Blocker** | The ship was to sail the moment anybody was missed, and nobody loaded it | They order it loaded. Mr Bright pulls the linchpins. The guard is doubled | 15 |
+| NWW-REV-007 | 75, 82 | **Blocker** | Rusk knew for nine days that the King read the book, and never told Sorrel | He tells her. She had heard it through the door | 15 |
+| NWW-REV-008 | 84 | **Blocker** | The King had known the disguise for two weeks and did nothing | He works it out that night, from the darning | 15 |
+| NWW-PAC-007 | 75, 76 | Major | Two chapters of plans | Joined into one. The new 76 is the count at nine, and Pol | 15 |
+| NWW-CHR-010 | 86, 99 | Major | He turned down freedom for thirty-three people and never told them | "I never asked you." Miss Fennel minds | 15 |
+| NWW-CHR-011 | 98 | Major | The slaver sailed off without a question | He asks. They had Ivo down as Seven | 15 |
+| NWW-CHR-012 | 100 | Major | He decided to go after Ivo and didn't mention that | "They call him Seven." | 17 |
+| NWW-CON-025 | 17, 20, 29 | Major | He could speak and didn't ask. Mason missed the hole he had burnt. The last line of 29 was given away | Each one in a few lines | 16 |
+| NWW-CON-026 | 98 | Major | Lennart was offered a plank that had been pulled in. **The writer's fix made this one** | The plank is still down | 18 |
+| NWW-MEC-009 | 3, 45, 48 | Minor | Ketta could be sworn and Alder couldn't | "It takes if you're quick" | 19 |
+| NWW-CON-027 | 16, 28, 44, 47, 49, 50, 69, 77, 79, 97, 99 | Minor | Small contradictions between chapters | Corrected | 19, 20 |
+
+### Real, and left for now
+
+| ID | Where | Severity | What it is | Look again |
+|---|---|---|---|---|
+| NWW-STY-006 | Arc 3 | Minor | A kind villain with food, seven times. Fingers opened one at a time, six times | Arc 4 uses neither |
+| NWW-CHR-013 | Arc 2 | Minor | The gruff older women love by scolding, in the same words | Only Una Birk says "great long" from now on |
+| NWW-CHR-014 | 89, 90, 93, 96 | Minor | Lord Harrow still helps four times | Arc 4 has no enemy who helps |
+| NWW-PAC-008 | 88 | Minor | The villages think that he has sold them, for about two pages | If readers say it is cheap |
+| NWW-CON-028 | 14, 17 | Minor | The guard who sings has been relieved, and sings | The next time either chapter is opened |
+| NWW-CON-029 | 74, 85 | Minor | The cutters sleep in the town, and are fetched in their nightshirts to a kitchen on the hill | The same |
+| NWW-MEC-010 | 14 to 17 | Minor | He holds the hardest shape for almost three hours when he is already tired | The same |
+| NWW-REV-009 | After 92 | Opportunity | Nobody has said if the packs swore again after the Breath | Arc 4, in its first five chapters |
+
+The other minors are in [signoffs.json](signoffs.json), beside the chapter they belong to.
 
 ## How to add one
 

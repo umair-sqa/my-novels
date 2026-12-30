@@ -3,6 +3,9 @@
 
 Run from anywhere:  python3 12-STUDIO/tools/check_book.py [--write]
 Without --write it only reports. It never edits a chapter.
+
+This is the mechanical check: length, paragraphs, dashes, quotes, and whether old mistakes have come back. It says nothing about
+whether a chapter is any good. That is release_gate.py, and it needs a reader.
 """
 import hashlib, json, re, sys
 from pathlib import Path
@@ -44,13 +47,16 @@ def problems(text):
 def main():
     write, bad, rows, total = "--write" in sys.argv, 0, [], 0
     book = {n: (v, f, f.read_text(encoding="utf-8")) for n, (v, f) in current().items()}
+    from release_gate import states  # who signed what. The mechanical check itself never verifies a chapter
+
+    verified = states()
     for n, (v, f, text) in book.items():
         issues = problems(text)
         bad += bool(issues)
         total += len(text.split())
         digest = hashlib.sha256(f.read_bytes()).hexdigest()
         lock = list(LOCKED.glob(f"CHAPTER-{n:04d}*.md")) if LOCKED.exists() else []
-        state = "Candidate"
+        state = verified.get(n, "Candidate")
         if lock:
             same = hashlib.sha256(lock[0].read_bytes()).hexdigest() == digest
             state = "Locked" if same else "LOCKED COPY DIFFERS"
@@ -75,7 +81,9 @@ def main():
         head = (
             "# Manuscript Register\n\nMade by `tools/check_book.py --write`. Don't edit it by hand. The states are explained in "
             "[README.md](README.md), section 5.\n\nThe version here is the current one. Older versions stay in the folder and are never edited. "
-            "**Nothing is verified or locked yet**, because no reader has gone through Book 1 without knowing the plan.\n\n"
+            "**Candidate** means that a file exists and passes the mechanical rules. **Verified** means that somebody who didn't write it has read "
+            "these exact words and passed them ([signoffs.json](signoffs.json)). **Locked** means that a copy is in `07-CHAPTERS/`. "
+            "**Published** is Umair's to say.\n\n"
             f"{len(book)} chapters, {total:,} words.\n\n| Ch | Title | Version | State | Words | SHA-256 starts |\n|---|---|---|---|---|---|\n"
         )
         (HERE.parent / "12-MANUSCRIPT-REGISTER.md").write_text(head + "\n".join(rows) + "\n", encoding="utf-8")

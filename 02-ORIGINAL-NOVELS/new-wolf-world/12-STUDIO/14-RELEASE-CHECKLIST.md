@@ -5,9 +5,10 @@ Umair publishes. Nobody else does. This is what has to be true before he presses
 ## The book
 
 - [ ] Every chapter in the batch is **locked** in [the register](12-MANUSCRIPT-REGISTER.md), and its hash matches the file in `07-CHAPTERS/`.
-- [ ] `tools/check_book.py` passes with no problems.
+- [ ] `tools/check_book.py` passes with no problems. That is the mechanical half.
+- [ ] `tools/release_gate.py` says READY TO LOCK for the batch. That is the reader's half.
 - [ ] No open blocker or major in [the findings](11-FINDINGS.md) for these chapters.
-- [ ] Somebody who has never seen the plan has read the first ten chapters and said where they would have stopped.
+- [ ] A person, and not Claude, who has never seen the plan has read the first ten chapters and said where they would have stopped.
 - [ ] Chapter numbers and titles run in order, with no two the same.
 - [ ] No notes, IDs, file names or comments are left in the text.
 - [ ] Italics, scene breaks and the rhyme in Chapter 10 look right on a phone, in the site's own preview.

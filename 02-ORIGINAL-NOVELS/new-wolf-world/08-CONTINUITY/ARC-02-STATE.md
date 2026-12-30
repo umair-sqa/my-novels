@@ -10,7 +10,7 @@ Kept by Claude from the drafts of Chapters 31 to 65. It follows [ARC-01-STATE.md
 - Villages and people: Birkrigg 212, Three Barns 230, Upper Coombe 95, Cold Keld about 150, Ravenseat 90 (and 41 hands). Grayle is down to 404.
 - Found so far: 7 of 204. Ketta, Alder, Annis, Marrit, Jenet (dead), Tolly, Perkin. 197 to go.
 - Eleven from Oldroot were sold to Lodd. Five walked out. Two of the others drowned themselves in the harbour. Four are not accounted for.
-- 88 people were cut at the wall on day 140. They were all taken home. Nobody on the hill side was killed there but Grandmother Pell.
+- 88 people were cut at the wall on day 140. They were all taken home. Two of the hill side died: Grandmother Pell, and Abel Crook of Scarth, the man that Harrow stood on (60, 65).
 - Forty-six keys. Ten can't be given back. Sorrel has Ellen's.
 
 ## The fourteen Alphas
@@ -48,15 +48,15 @@ A fifteenth village, Swinhope, was burned forty years ago while the others argue
 | 32 to 33 | 23 | Coll goes with him. Teck is dug out alive, with the page. He gives it to Coll himself |
 | 34 | 23, night | The village has heard all of it. Half will go over the top, half will stay |
 | 35 | 24 | Teck has forty-six keys |
-| 36 | 27, night | 179 have gone up to the sheilings with Teck in front. Marl has the baby and calls her Friday |
+| 36 | 28, night | 179 have gone up to the sheilings with Teck in front. Marl has the baby and calls her Friday |
 | 37 | 29 | He has been named in the barn as Rusk and Ansel. The soldiers have gone round to the top |
 | 38 to 39 | 30 | They hold the throat. Coll goes down, 130 people reach for Rusk, and he shuts the door. Wat is dead |
-| 40 to 41 | 30 to 31 | The seven and then all the rest sit down. 61 are cut, Tansy the fifty-second. A cutter in gloves hides Rusk |
+| 40 to 41 | 30 to 31 | Ellen, who is twelve, sits down first, and all 68 follow. 61 are cut, Tansy the fifty-second. Seven are left when the snow comes. A cutter in gloves hides Rusk |
 | 42 | 31 | He has told them. Hild has hit him and bandaged his feet. The beacon is answered |
 | 43 to 44 | 35 | The fourteen have met. Rusk will carry for all of them. His price is to see their strays |
 | 45 to 46 | 35 to 36 | Alder, Annis and Marrit come to Fellside. Jenet has a yellow tile |
 | 47 to 48 | 41 to 51 | Teck can carry one of the strays' troubles. **Tolly saw the soldiers waiting at the turn before Ansel ever changed** |
-| 49 | 56 on | Una Birk teaches him to fall |
+| 49 | 55 to 62 | Una Birk teaches him to fall. He takes a map from a man with a chain, who gets away. Two broken ribs. She gives the thaw ten weeks at the outside |
 | 50 | about 70 | Perkin found. Eleven walk out of Ravenseat |
 | 51 | 74 | 106 strays at Fellside. A place at the fire is kept for him |
 | 52 | 88 | Sorrel, on leave and still sworn, says the 61 are in the old dye works at Highmark with hundreds more, until midsummer |
@@ -82,4 +82,4 @@ A fifteenth village, Swinhope, was burned forty years ago while the others argue
 - **Sorrel** has six weeks' leave that ran out about day 120. Nobody has heard from her since.
 - **Berrand** expects to hear about the wool at the end of June. The King will want to know why thirty miners were away.
 - **Nan**, the strap maker's daughter.
-- Rusk means to leave on the Monday, and hadn't told anyone.
+- Coll, Rusk and thirty others mean to leave for Highmark on the Monday, and the whole moor knows it. The box stops them.

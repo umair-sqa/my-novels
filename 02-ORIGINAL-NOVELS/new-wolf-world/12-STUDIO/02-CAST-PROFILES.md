@@ -22,7 +22,7 @@ A type is a description of habits. It isn't a cage. If a scene makes somebody ac
 | Voice | Short, plain sentences. "I know." "All right." Says the true thing without decoration, and stops. Never makes a speech. Says sorry with an act |
 | Never | Threatens, boasts, explains his feelings, or calls himself an Alpha |
 | Sounds like | "I got lost." / "I'll stand where you want me." / "I'd only... I was so *pleased* with it..." |
-| Body | Thumb on a thing he is reading. Favours one hip since 15. Hand to the notched ear. When it is bad his hands go still first |
+| Body | Thumb on a thing he is reading. Favours the left hip since Chapter 14, where Harris's spear went in. Two fingers of the left hand lost their feeling in Chapter 30, and nobody has said it came back. Two ribs broken in 49. Hand to the notched ear. When it is bad his hands go still first |
 
 ## Marl (Marlene Agnes), 66
 
@@ -39,6 +39,7 @@ A type is a description of habits. It isn't a cage. If a scene makes somebody ac
 | Never | Says she loves anyone. Admits that something hurts |
 | Sounds like | "What did you want to happen?" / "Don't be so soft." / "They've kept my knob." |
 | Body | Leans left, chin out. Many coats. A burn like a boat on her wrist |
+| Can't | Read (23). She knows all 204 names by heart, because he said them every night for the first year (8, 24) |
 
 ## Teck, 17
 
@@ -55,6 +56,9 @@ A type is a description of habits. It isn't a cage. If a scene makes somebody ac
 | Never | Is cruel. Is cool |
 | Sounds like | "I never thought it'd be *for* anything." / "It isn't *reserved*. It's just that you weren't here." |
 | Body | A foot too tall. Knocks his head on things. Hugs his knees |
+| Afraid of | The dark, since he was put out, because there is nobody in it (26). He goes ahead with the lamp all the same (36) |
+| Wants | A shop with a bench by the stove, and the chandler's girl to work in it. He can't remember what she's called (9, 21, 27) |
+| Reads | Slowly, with a finger (21) |
 
 ## Ketta, 23
 
@@ -70,7 +74,7 @@ A type is a description of habits. It isn't a cage. If a scene makes somebody ac
 | Voice | Short. Says "daft" and "great lump". Asks the question nobody wants |
 | Never | Lets Rusk decide for her. Calls Benno a reason |
 | Sounds like | "I've got my husband down that hole. I'm making nails." / "I'm stood on the box." |
-| Body | Soot on the chin. Small burned hands. Finishes a nail with one extra tap |
+| Body | Soot on the chin. Small burned hands. Her hammer has a skip in it, like her father's: tink-tink, tink (24). Reads a little (24). Her last tap on a nail is first told in 77 |
 
 ## Sorrel, 24
 
@@ -86,7 +90,7 @@ A type is a description of habits. It isn't a cage. If a scene makes somebody ac
 | Voice | Full sentences. "I'd like each of you to..." Exact numbers |
 | Never | Shouts at people below her. Pretends she didn't do it |
 | Sounds like | "Be polite about it." / "I'm going to tell him, Rusk. I just wanted you to know first." |
-| Body | Straight back. Good grey gloves, till she gives them to Teck (20). Eats an apple down to the core and leaves it somewhere |
+| Body | Straight back. Good grey gloves. She gives them to Teck (20). He gives them back with the holes darned in bright green (52), and she wears them from then on. Eats an apple down to the core and leaves it somewhere |
 
 ## Hessa, 46 (*provisional*)
 
@@ -110,6 +114,7 @@ A type is a description of habits. It isn't a cage. If a scene makes somebody ac
 | Type | Duty-first soldier. Second: Naive innocent |
 | How he shows it | Polished boots. Tells you the rule because he thinks it will help |
 | Contradiction | He remembers one thing from before, a voice saying it is only dark, and he has never reported it |
+| On record | Madam Tell read it to Rusk in 98: they had him down as Seven. He asked for his brother every day for two years and a month, and then he stopped. "It's down here as an improvement" |
 | Voice | Clear, quick, a bit too correct. Meridian's clipped manner. Holds on to things |
 | Never | Is a brat, or a victim. He has been loved and well fed, and he knows it |
 
@@ -125,7 +130,7 @@ A type is a description of habits. It isn't a cage. If a scene makes somebody ac
 | Contradiction | The best cutter of his year, and it makes him ill |
 | Voice | Starts sentences and leaves them. "I only wanted to..." |
 | Never | Asks to be thanked. Tells the whole of it before Arc 5 |
-| Body | Gloves on, always. Bitten thumb, left-handed, thin fair hair, sore eyes |
+| Body | Gloves on, nearly always. He had left them off when he cut Pol, and sat on the ledge looking at his hands (76). Bitten thumb, left-handed, thin fair hair, sore eyes |
 
 ## Brannoc, 58 (dead, 96)
 
@@ -175,7 +180,7 @@ A type is a description of habits. It isn't a cage. If a scene makes somebody ac
 | How she shows it | Moves a chair for a blind man. Buys nine hundred people so that they'll be warm |
 | Contradiction | She was one of them at six, and it was the best thing that ever happened to her. She has never asked what it was like for someone who said no |
 | Voice | Light, clipped, amused at herself. Writes things down in front of you |
-| Sounds like | "I'd have so much rather bought. You do see that?" |
+| Sounds like | "I've nine hundred beds made up down there, and I'm taking them home cold." / "I never thought to ask." |
 
 ## Coll, 50
 
@@ -197,6 +202,8 @@ A type is a description of habits. It isn't a cage. If a scene makes somebody ac
 | Humour | Large and loud, and it comes back quickly |
 | Contradiction | The one person who has a right to hate him, and the one who walks up to a King with an empty hen coop |
 | Voice | Italics. "It's got *buttons!*" |
+| Body | Big, floury, a scorch on her apron. Her back was hurt at the pass (40, 42) |
+| Carries | She fills in the parish return, and Pym took the children's ages from it (17, 31) |
 
 ## Pym, about 70
 
@@ -219,18 +226,29 @@ A type is a description of habits. It isn't a cage. If a scene makes somebody ac
 | Tobias, 19 | Self-doubter | Says so out loud, and that is why people trust him |
 | Magnus, 45 | Show-off / Opportunist | Shows off his order, not his money. Goes first when it is his own daughter (67) |
 | Berrand, 60 | Frugal pragmatist / Creature of habit | Honest with figures, so the figures convict him (55) |
-| Dunn | Gentle giant | Coughs. Never asks who the stranger is until he can bear the answer |
-| Wendel, 56 | Workhorse | Finds himself by looking at a nail |
+| Dunn | Gentle giant | Coughs. Never asks who the stranger is until he can bear the answer. Can't read, and can't tell a lie, so he ties a cloth round his eyes (25) |
+| Wendel, 55 | Workhorse | Finds himself by looking at a nail |
 | Marrit, 69 | Deadpan realist | Ends the biggest argument in the kingdom with a basket on her arm (98) |
 | Alder and Annis | Hot-headed. Blunt truth-teller | A marriage carried on by shouting |
-| Tolly, 22 | Naive innocent | The one who got what he wanted, which was goats |
-| Perkin, 24 | Loyal sidekick | Keeps a lookout. Is owed an apology by the whole gang and takes cake |
-| Harris | Gentle giant | Didn't know that he could say no until he put a spear down |
+| Tolly, 22 | Naive innocent | The one who got what he wanted, which was goats. He can't be sworn, and laughs half a second late (48) |
+| Perkin, 24 | Loyal sidekick | Keeps a lookout. The gang always forgot to come back for him, and he had kept a bit of cake for them (50) |
+| Harris | Gentle giant | Didn't know that he could say no until he put a spear down. He is the guard on the pier whose spear made the hole in Rusk's hip, and it upset him (14, 18) |
 | Lady Quarle, 60 | Duty-first soldier | Knew, and says that she knew |
 | Edith, 43 | Caretaker | Her mother's voice, and none of her mother's guard |
+| Joss Tyler, 25, of Oldroot | Type not chosen | Not Joss of Fellside. Says the hard thing to Rusk's face, about the key (78), the King (96) and the howl (99) |
+| The elder Miss Fennel | Type not chosen | Small, neat, trembling. Tells Rusk off for refusing on her behalf (99) |
+| Kit, about 16 | Type not chosen | The girl with the bitten nails, cut for breaking a jug, a month in the yard. Holds on to the stories of the Packless Wolf. Her "Grandad", the old man with the chest, died on the Floor holding her cuff, and she never knew his name (70, 71, 97) |
+| Mr Bright and Nan | Type not chosen | A craftsman and his small daughter. Made about two thousand straps and never looked. Threw sixteen linchpins in the river, was beaten for it, and cut his own straps off (68, 90, 91) |
+| Sergeant Stott (dead) | Type not chosen | Small, purple face, likes it quiet. At Birk Dale (60, 62), then put down to the yard in May. Hanged in the first night (98) |
 | Tamsin Roe (*provisional*) | Strategist / Blunt truth-teller | Tells you she is using you, and asks if you'd like to hear the reason |
 | Ulla (*provisional*) | Deadpan realist | Came to say no in person |
 | Soot (*provisional*) | Lone wolf / Old soul | Very old, very proud, and has never seen a bakery |
+| Bryn, Coll's runner | No type yet | Small, lean, cropped hair. Out for a week, and came back with the news in one boot (37) |
+| Peter and Joss, of Fellside | No type yet | On either side of Rusk in the line when he shut the door (39). Peter talks and has an uncle who held a bridge. Joss hardly speaks. They aren't Peter Wheelwright and Joss Tyler of Oldroot |
+| Jess, 14, of Fellside | No type yet | Five foot nine. Named the whole village, and shouted "Rusk and Ansel" (37) |
+| Mason, one of Sorrel's soldiers | Cruel, and lazy about it | Burned Teck's boot in the drain (18). The black wolf with a white sock. Rusk stopped until he was pulled from the ice, and later he broke Rusk's rib (28) |
+| The colonel | No name | Led the raid at Fellside. Yellow knitted scarf, no voice left (39 to 41). Sorrel's own colonel (52) |
+| The one-eyed woman | Named only in 51 | Stood next to Rusk in the line at Tolbridge (19 to 22) |
 
 ## Before a new character gets a second scene
 

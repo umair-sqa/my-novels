@@ -13,7 +13,11 @@ Kept by Claude from the drafts of Chapters 66 to 100. It follows [ARC-02-STATE.m
 - 29 of the 33 are going to Fellside, to rough land at the top end that Coll has given them. 4 stay in Highmark: Ned Sallis, the Hendry girl, Corry's lad and Joss Tyler's cousin.
 - Lord Harrow took part in clearing 31 villages. Oldroot wasn't one of them.
 
-- **Changed in the second versions:** the King falls a little after one o'clock (96). The cooper in the crowd is Gil Aske (92 to 95, 100). The weavers' daughter is Rose, 20 now, over the water (78). Ferris had shaved off his beard (99).
+- **Changed in the later versions:** the King falls a little before three (96). The cooper in the crowd is Gil Aske (92 to 95, 100). The weavers' daughter is Rose, 20 now, over the water (78). Ferris had shaved off his beard (99).
+- **Pol** kept the bees at Oldroot. Sergeant Stott had him cut a fourth time on the evening of day 194, and he died at dawn on day 195 (76). The yard goes from 905 to 904.
+- **The boy who left the gate open** is Wilf Pike, 11, a stray (61).
+- **Kit's old man**, "Grandad", died on the Floor when the King pushed. Nobody knew his name (97).
+- **Tansy** is ten in June (57, 79). She doesn't know Hild's face yet. She has named the hen Hild (97).
 
 ## Who is where at the end
 
@@ -27,6 +31,11 @@ Kept by Claude from the drafts of Chapters 66 to 100. It follows [ARC-02-STATE.m
 | Lennart, Madam Tell, the forty cutters | On the *Kindly Light*, going home to Meridian empty |
 | Lady Quarle | In Highmark, about to go home to Saltgate. She has given up her whistle |
 | Tamsin Roe | In Lady Quarle's house at Saltgate, with three fires lit |
+| Ned Sallis | In the empty dye yard, with a kettle and two buckets |
+| Mr Bright and Nan | Highmark. He has offered to drive the twenty-nine |
+| The King's cook | Taken in by the strays at Edith's (97) |
+| The fourteen children | Back with their families since Oath Day (95) |
+| Oaths | Nobody is sworn to a King of Stennet. What the packs and the Lords' own people did with their oaths after the Breath isn't said |
 
 ## Who rules
 
@@ -51,14 +60,14 @@ Nobody. The Lords, the hill Alphas and some of the freed people sat at one table
 | 70 to 71 | 179 to 187 | On the road with a bandage on. Forty strays in a barn share the noise from the yard |
 | 72 | 188 | The King gives a blind beggar a gold coin and feels the burn on his palm |
 | 73 to 74 | 189 | The weavers, through a drain. The man in the gloves hands over four keys |
-| 75 | 191 | Sorrel guards the books and thinks the King doesn't know |
-| 76 | 193 | Pym explains the Breath |
+| 75 | 191 | Pym explains the Breath and says that the King reads the books himself. Sorrel guards the books, doesn't believe it, and means to tell the King |
+| 76 | 194 to 195 | Stott has Pol cut again. Rusk stands outside with the key. The strays share it. Pol dies, and they go in that night |
 | 77 to 79 | 196, before dawn | Inside. Wendel, the 33, and Tansy, whom he has to leave. Wendel keeps some nails |
 | 80 | 199 | Marl's daughter |
 | 81 | 200 | Madam Tell knows he can see. She paid for him in April |
 | 82 to 83 | 202, night | Sorrel has told the King, and he knew the number. Everyone gets out by the drain but Rusk |
 | 84 to 85 | 203, small hours | Soup and sums. Nobody can cut him or swear him. An offer |
-| 86 | 203 to 206 | Fourteen children on the floor below, and a pipe |
+| 86 | 203 to 209 | Fourteen children on the floor below, and a pipe. On the seventh night he decides to refuse the King |
 | 87 | 209 | Sorrel reads her cousin's line and lets go of her oath. Rusk won't hear his own line yet |
 | 88 | 210 | A blue coat. Hild knocks him down and leaves him a clothes peg |
 | 89 | 210, night | Out in the laundry. Lennart sits in the window. Harrow notices and says nothing |
@@ -74,9 +83,9 @@ Nobody. The Lords, the hill Alphas and some of the freed people sat at one table
 ## Planted for Arc 4 and later
 
 - **Three fires** mean *come*. Only Tamsin Roe has the right to them.
-- **Hessa's bargain.** Brannoc had begun to tell him. She put her sleeves down first. Rusk doesn't know if she picked, or if the King did.
-- **Lennart** called something from the ship: "I stopped, once." Rusk didn't catch what.
-- **Madam Tell** told him that the Emperor is stuck, and thinks that everyone has been doing something the wrong way round. She has written down "ask them".
+- **Hessa's bargain.** Brannoc had begun to tell him. The King said that she stood there with her sleeves rolled up (85, 99). Rusk doesn't know if she picked, or if the King did.
+- **Lennart** called something from the ship: "I stopped, once." Rusk heard that and his name, and not the rest.
+- **Madam Tell** told him that the Emperor is stuck, and thinks that everyone has been doing something the wrong way round. That was in 81. In 98 she says that she will write down that it was Rusk's doing, and says that the next ships will bring soldiers.
 - **Harrow** is on his way to read a book to the tree at Oldroot.
-- **The grey card** for a guest cabin was burnt. The offer stands.
+- **The white card** with a gold line, for a guest cabin, was burnt by Ketta (82). The offer stands.
 - **Eighty ships** by the autumn, or sooner.

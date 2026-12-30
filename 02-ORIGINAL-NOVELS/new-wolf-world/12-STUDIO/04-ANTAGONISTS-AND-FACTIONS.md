@@ -24,7 +24,7 @@ Nobody here waits for Rusk to turn up. Each of them wants something, is already 
 | Is wrong about | Why it doesn't hold. He has counted people for thirty years, and he has never counted how they are held |
 | Has | Seven kingdoms, 60 million people, 80 ships in one fleet, granaries, schools, cutters, clerks who write everything down. He is also liked |
 | Lacks | Anyone who tells him no. Trust in the other two Emperors. Time: he is 60 and the thinning gets worse each year |
-| Knows about Rusk | Up to April: only that there might be one some day. From April: Harrow's report, sold on by Brannoc to Tell. From July: Tell's own account, with "ask them" in it |
+| Knows about Rusk | Up to April: only that there might be one some day. From April: Harrow's report, sold on by Brannoc to Tell. From July: Tell's own account. She sat through Oath Day with a notebook, and she says that she will write down that the empty ship was Rusk's doing (92 to 98) |
 | Contradiction | He keeps his word and hates force, and his peace is made of forced oaths. He has the thinning figures in a drawer |
 | When it goes wrong | He isn't angry. He asks what was learned, and he changes the plan the same day |
 
@@ -49,7 +49,7 @@ Nobody here waits for Rusk to turn up. Each of them wants something, is already 
 | Wants | To be the door that never opens. To be allowed to come down |
 | Has | Twelve Lords, two thousand soldiers, forty lent cutters, Tolbridge, the book, and his own charm |
 | Plan | Pay a few hundred a year. Take them from places with no oath. Never let the Lords find out |
-| Setbacks | 14 to 17: a page is stolen. He moves the books and doubles the guard. 39 to 41: Fellside saves most of its people. He sends Harrow with an army. 64: the army walks home. He takes hostages instead. 85: Rusk can't be cut or sworn. He makes an offer. 92: the gate opens. He asks them to choose him, and half do |
+| Setbacks | 12: Meridian asks for the figures, so the books are called to Highmark and the guard is doubled. 14 to 17: a page is stolen the night before the wagon comes. 39 to 41: Fellside saves most of its people. He sends Harrow with an army. 64: the army walks home. He takes hostages instead. 85: Rusk can't be cut or sworn. He makes an offer. 92: the gate opens. He asks them to choose him, and half do |
 | Undone by | Twenty-six years of holding too tight, his own courtesy at noon, and the man who tidied up after him |
 
 ### What his death leaves behind
@@ -57,8 +57,8 @@ Nobody here waits for Rusk to turn up. Each of them wants something, is already 
 1. **Nobody holds the harbour.** Lady Quarle has a tower, a chain of beacons and about a third of the men it needs.
 2. **Meridian isn't paid.** The bargain that kept eighty ships away ended with him.
 3. **The kingdom is in two halves.** Five Lords stood up and six knelt again after the Breath. The six aren't villains. They are frightened.
-4. **People swore to nobody, or to him, and he is dead.** Highmark finds out in 100 that a street can hold itself. The country towns haven't found out yet.
-5. **The books are public.** Four thousand families can look somebody up. Some of the names who signed are neighbours. There was a hanging in the first night (98).
+4. **People swore to nobody, or to him, and he is dead.** Highmark finds out in 100 that a street can hold itself. The country has begun to: a rider from Lodd came through nine villages where they sat out in the road holding hands (98).
+5. **The books are public.** Four thousand families can look somebody up. Some of the names who signed are neighbours. There was a hanging in the first night, by the fish market. It was Sergeant Stott, who ran the yard, and nobody will say who did it (98).
 6. **Forty cutters went home** to a man who will ask them good questions.
 7. **Strays carried the day.** The old law on them hasn't been struck out. It will be the first test of whoever sits at that table.
 8. **Some people miss him.** They were safe, and nobody told them the price.
@@ -73,12 +73,13 @@ Each arc of Book 2 has to use at least two of these.
 |---|---|
 | Wants | Order. Later, an end to it |
 | Did | 31 villages. The straps for Oldroot, though he had a cold that week |
+| On Oath Day | He knew that Rusk was in the laundry basket, let it go by, and told the guards that he had looked under the lid (89, 90). At the Breath he took off his shoe and didn't kneel (93). He stabbed the King from behind while Rusk was holding him (96) |
 | Off the page in Book 2 | Walks with Harris and the red books. Oldroot and the tree first. Then the villages, in order. In some they shut the door. In one they make him stay the winter |
 | Comes back | Arc 7, at Oldroot, with one book left. He is the first person to tell Rusk that the tree is warm |
 
 ## Madam Tell
 
-She is the best argument on Odran's side, and she is honest. She goes home in June with an empty ship, forty cutters and two words in a notebook. **Off the page:** she tells Odran the truth, all of it. He takes the two words and misses the point, and she sees that he has. By Arc 5 she has begun to ask people at her desk whether they'd like to be sworn, and some of them say no, and she doesn't report it.
+She is the best argument on Odran's side, and she is honest. She goes home in June with an empty ship and forty cutters, and she is angry: next time he'll send soldiers and not stoves, and she will write down that it was Rusk (98). What may work in her is the farmer's wife with the wooden spoon. Rusk asked who it had belonged to, and she had never thought to ask (81). **Off the page:** she tells Odran the truth, all of it. By Arc 5 she has begun to ask people at her desk whether they'd like to be sworn, and some of them say no, and she doesn't report it.
 
 ## The free Kings of Carrow
 
@@ -110,17 +111,19 @@ There are seven, with Stennet. Their alliance is the main reason that no empire 
 |---|---|---|
 | Eight years ago, Oct 2 | Trying to howl behind a goat shed | Brannoc writes the order. Ferris asks to be excused |
 | 1 to 9 | Grayle, snowed in | Berrand writes to Pym. The King's books are called for, because Meridian wants to see the figures |
-| 2 | | Forty sledges set out for the north |
+| 9 | The inn at the crossroads | Forty empty sledges go by to the north track. Three more follow on day 16 (10, 22) |
 | 14 to 20 | The river | Sorrel writes three honest reports. Harrow reads them, and moves the raid to the upper pass |
-| 22 to 30 | Fellside | Bryn finds the camp empty |
+| 22 to 30 | Fellside | The camp empties about day 21. On day 27 five hundred men pass Birkrigg, and Una Birk shuts her gate (43). Bryn finds the ashes cold on day 25 (37) |
 | 31 to 60 | The first round | The 61 reach Highmark. Sorrel asks about the straps, and is sent on leave |
+| 62 | Birk Dale, on the second round | A man with a chain is measuring the old drove for carts. Rusk gets the map: a red line through Birk Dale, and Fellside marked *Part done*. The man gets away and will tell them (49) |
 | About 100 | Pell's kitchen | Harrow asks for forty cutters and two thousand men |
 | 140 | Birk Dale | Harrow goes home on foot. **He reports what he saw**, and that one can't be cut |
 | Late April | Resting | Brannoc sells Rusk to Madam Tell, on paper |
 | 161 | The box | Tell has the *Kindly Light* fitted with stoves |
-| 188 to 202 | The city | Lennart copies four keys. Lady Quarle counts ships and says nothing |
-| 202 | Goes up the stairs | Sorrel has told the King. He gives her fruit |
-| 203 to 209 | The white house | Teck learns to hold a net of a hundred strays by himself |
+| 188 to 202 | The city | Lennart copies four keys. Lady Quarle counts ships and says nothing. Every stray at the white house is paid off on day 201, because Tell knows (81, 82) |
+| 194 to 196 | On the ledge, then inside | Stott has Pol cut a fourth time. Pym is made to change 905 to 904. Wendel starts on the gate pins with a nail |
+| 202 | Goes up the stairs | Sorrel has told the King, and his guard comes down the hill after her. He gives her fruit, and a second bar |
+| 203 to 209 | The white house | Teck goes from eleven strays to 380 by himself (83, 89). The fourteen reach the horse fair on day 208 |
 | 211 | Oath Day | A signal goes to Saltgate: the King is dead |
 | 211 to 213 | The table, the book | Roe sails in on the evening tide of the 213th |
 | From 212 | | Tell is nine days or so from telling Odran everything |

@@ -5,7 +5,7 @@
 - **Title:** New Wolf World: The Packless Wolf (Umair's pick, 2026-12-30)
 - **Status:** worldbuilding, lead, style guide and Arc 1 outline approved, Book 1 drafted (Arcs 1 to 3)
 - **Type:** original novel
-- **Draft progress:** Book 1 drafted, Arcs 1 to 3, Chapters 1 to 100, about 207,000 words. Not released
+- **Draft progress:** Book 1 drafted, Arcs 1 to 3, Chapters 1 to 100, about 215,000 words. All 100 passed a reader who didn't write them, and Chapters 1 to 30 are locked. No person has read it yet. Not released
 
 ## Premise
 Every human can transform into a wolf. Eye glow color indicates rank. The completed worldbuilding from Umair (Dec 20, 2026) is recorded in the story book.
@@ -33,4 +33,4 @@ This folder is a new original novel. The lead is Rusk, a packless carrier lookin
 - **[Studio files](12-STUDIO/README.md)**: which file owns what, who reviews a chapter, and when it is finished. The world's rules, the cast, the enemies, the clues, the 204, the calendar, the findings and the release list are all there
 - [Origin, world and the DreamwildWorld videos](09-RESEARCH/ORIGIN-AND-VIDEOS.md) (what exists and how it fits)
 
-Nothing is in `07-CHAPTERS/` yet. Only author-approved details become canon. Do not invent names or fill open questions as settled fact.
+`07-CHAPTERS/` holds the locked chapters, 1 to 30. Nothing is published. Only author-approved details become canon. Do not invent names or fill open questions as settled fact.

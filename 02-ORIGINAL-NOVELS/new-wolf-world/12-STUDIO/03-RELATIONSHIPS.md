@@ -25,10 +25,11 @@
 | 31 to 36 | Alone in the hut, then with a baby on her knee. She calls it Friday |
 | 51 | She has a door of her own at Fellside, and doesn't trust it |
 | 80 | The green door. "You're *late*" |
+| 82 to 83 | Edith asks why she went round. "I should have asked." Edith wants her to move in, and she says that she has two lads to see to first |
 | 89 to 90 | She works in her daughter's yard and it is the yard that saves him |
 | 100 | Edith wants her to stay. She has given it "till Friday week". She howls three notes with her hand over her eyes |
 | **Arc 4** | She has to choose. She chooses the road once more, and this time she tells Edith the day she'll be back, and means it |
-| **Arcs 5 and 6** | She writes to Edith every Friday. The letters have to be on the page, because Arc 6 needs them |
+| **Arcs 5 and 6** | She sends Edith a letter every Friday. She can't read (23), so somebody has to write them down for her, or teach her. The letters have to be on the page, because Arc 6 needs them |
 
 ## Hessa: what has to stay true
 
@@ -46,9 +47,9 @@
 | Who | Thinks |
 |---|---|
 | Rusk, to 99 | She gave up. She wouldn't look at him because he had howled |
-| Rusk, after 99 | She had two sons and asked for one. He doesn't know if it was him, or why |
-| Ketta | She got him off, and it was a good thing |
-| Joss and some of the yard | She knelt, and never told them why |
+| Rusk, after 99 | She had two sons and asked for one. He doesn't know if it was him, or why. Marl tells him that the King may have picked, and he can't put it down (100) |
+| Ketta | She got him off, and it was a good thing. She read the line aloud, and saw what was wrong with it as she spoke (99) |
+| Joss and some of the yard | She knelt, and never told them why (78). In 99 they were all there when the line was read, so they know that she paid for one son |
 | Brannoc | The only one who ever tried to bargain. He died before he could say more |
 | Ivo | She came to Meridian with him and never told him what she had paid. He thinks that it was a normal posting |
 | Hessa | That he is alive. She has had it from nobody |
@@ -65,19 +66,24 @@
 |---|---|---|---|
 | Rusk | Coll's 61 | He shut the door | Paid by getting them home. He won't ever think so |
 | Rusk | Dunn | A different shift | Paid, 55 |
+| Rusk | Ketta | If he ever meets Jem, he is to say that she has still got the pea. He needn't bring him home (25) | Open |
 | Rusk | The 159 | Their names said to their faces | Open |
+| Rusk | Pol | Stood outside with the key in his hand while Pol was cut, and didn't go in (76) | Told the yard himself (78). Joss: "You'd have got the lot of us killed" |
+| Rusk | The thirty-three | Turned down the King's offer to free them, and didn't ask them (85, 86) | Told them, 99. Miss Fennel would have said no too, "but I'd have liked it to be *me*" |
+| Lennart | Pol | Cut him, so that Stott wouldn't have three done (76) | Open |
 | Berrand | Ketta | Six years of her wolf | He opened his hand, 69. Not even |
-| Mr Bright | Fourteen families | He made the straps | Paying it off by driving |
+| Mr Bright | Fourteen families | He made the straps | Lost the linchpins, took a beating, cut off his straps (90, 91). Has offered to drive the twenty-nine. They haven't forgiven him (100) |
 | Lord Harrow | 32 villages | Reading it aloud | Just started |
-| Lady Quarle | Four thousand people | She knew | She has offered the harbour |
-| Teck | Sorrel | A pair of gloves | Open, and she has noticed |
+| Lady Quarle | Four thousand people | She knew | Said so in front of everybody and gave her whistle to a freed boy from Saltgate, a rope maker (93). She will hold the harbour if she is let (98) |
+| Lady Quarle | Sorrel | Linnet came to her first, in a green hat, and she told her to write to the King (93) | Sorrel was standing there and heard it. They haven't spoken of it |
+| Teck | Sorrel | A pair of gloves | Paid. He gave them back darned in green (52) |
 | Tamsin Roe | Rusk | Nothing yet. She is about to run up a debt | Arc 4 |
-| Madam Tell | Rusk | An answer: they would have liked to be asked | She is carrying it to Odran |
+| Rusk | Madam Tell | She paid for him in April, and got neither him nor the nine hundred (81, 98) | She says that she will write down that it was him, and that children will die of it by Christmas |
 
 ## Pulled two ways, going into Arc 4
 
 - **Marl:** Edith's yard, or the road.
-- **Ketta:** Dunn is sworn to Berrand in Grayle, and she has no oath. Her father is in Highmark and can't yet remember her brother's name without help.
+- **Ketta:** Dunn is at home in Grayle, and she has no oath. She hung her ring round his neck when she left (69). Nobody has said if Grayle took its oath up again after the Breath. Her father is in Highmark and can't yet remember her brother's name without help.
 - **Sorrel:** she wants to serve something, and there is nothing left that deserves it. Roe will offer.
 - **Coll and the fourteen:** the harvest, or the harbour.
 - **The five Lords:** hold the door for a kingdom that has no King.

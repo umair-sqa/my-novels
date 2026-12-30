@@ -43,7 +43,7 @@ All of it is close third person on Rusk. "Day" counts from Chapter 1.
 | 33 | The Other End | 23 | Gannet ledge, bakehouse | 2 | Teck, alive, with the page | A friend |
 | 34 | Say Forty-Three | 23, night | Fellside barn | 3 | Coll reads out his own price | Choice |
 | 35 | Door Keys | 24 | Fellside | 4 | Forty-six keys | Warmth |
-| 36 | The Column | 26 to 27 | Fellside to the pass | 5 | 179 go over the top | Warmth, a clock |
+| 36 | The Column | 26 to 28 | Fellside to the pass | 5 | 179 go over the top | Warmth, a clock |
 | 37 | Everyone's Name | 29 | Fellside barn | 3 | He is named. The soldiers have gone round | The enemy |
 | 38 | The Wrong Side of the Hill | 30 | The pass | 3 | They run to get there first | A clock |
 | 39 | Reach | 30, dusk | The throat | 4 | 130 people reach, and he shuts the door | Cost |
@@ -56,7 +56,7 @@ All of it is close third person on Rusk. "Day" counts from Chapter 1.
 | 46 | Would Not Let Go | 36 | Above Three Barns | 4 | Marrit, and Jenet's tile | A name |
 | 47 | The Round | 41 to 51 | All fourteen | 5 | The strays come in at the edge of his sleep | The gift |
 | 48 | Goats | 51 | Cold Keld | 4 | Tolly stays. The soldiers were at the turn already | A name, the truth |
-| 49 | How to Fall Down | 56 on | Birkrigg | 4 | He learns to fall down | The climb |
+| 49 | How to Fall Down | 55 to 62 | Birkrigg, Birk Dale | 4 | He learns to let it go through him, and takes the enemy's map | The climb, the enemy |
 | 50 | Ravenseat | 70 | Ravenseat | 4 | Perkin, and an open door that nobody uses | A name |
 | 51 | Nobody's Fire | 74 | Fellside | 5 | A fire for strays | Warmth |
 | 52 | The Border Stones | 88 | Border stones | 4 | Sorrel knows where the 61 are | A friend |
@@ -77,15 +77,15 @@ All of it is close third person on Rusk. "Day" counts from Chapter 1.
 | 67 | Best Coats | 162 | Harter Moor | 4 | They can't refuse. Magnus goes first | Choice |
 | 68 | The Cart | 175 | Fellside | 4 | The strap maker takes thirteen children | Cost |
 | 69 | Grayle's Share | 178 | Grayle | 4 | Berrand gives an oath back. Rusk notches an ear | Choice |
-| 70 | The Blind Man | 179 to 186 | South road | 5 | A blind man on a rope | Road |
-| 71 | Nine Hundred | 186 to 187 | Barn outside Highmark | 4 | He can't get nearer. Strays share it | The gift |
+| 70 | The Blind Man | 179 to 187 | South road | 5 | A blind man on a rope | Road |
+| 71 | Nine Hundred | 187 to 188 | Barn outside Highmark | 4 | He can't get nearer. Forty strays share it by the sleeve | The gift |
 | 72 | The Coin | 188 | Highmark gate | 3 | A kind man gives him a gold coin | The enemy |
 | 73 | Madder Row | 189 | Madder Row, a drain | 3 | The weavers, through a wall | A name |
 | 74 | Gloves | 189 | Woad Lane cellar | 3 | Four keys from a man in gloves | A friend |
-| 75 | Green Wool | 191 | The white house, back steps | 3 | Sorrel will tell the King | Choice |
-| 76 | The Fair Copy | 193 | Pym's cellar | 4 | The Breath | Plan |
+| 75 | Green Wool | 191 | Pym's cellar at the white house | 4 | Pym explains the Breath. Sorrel will tell the King | Plan, choice |
+| 76 | The Count at Nine | 194, evening, to 195, dawn | The ledge outside the yard | 6 | Stott has Pol cut a fourth time. Rusk has the key and doesn't go in. Pol dies | Cost |
 | 77 | A Grayle Nail | 196, 1:30 | The yard | 4 | Wendel knows a nail | A name |
-| 78 | Sound, Lame | 196 | The yard | 4 | Thirty-three, and five who are dead | A name |
+| 78 | Sound, Lame | 196 | The yard | 5 | Thirty-three, and five who are dead. Ned Sallis covers for them. Rusk owns up about the key and the howl | A name |
 | 79 | Somebody Big | 196, before 3 | The yard | 3 | He has to leave Tansy | Cost |
 | 80 | By the Other Road | 199 | Edith's laundry | 4 | "You're *late*" | Warmth |
 | 81 | The Good Customer | 200 | The white house | 3 | The woman who buys people is kind | The enemy |
@@ -93,7 +93,7 @@ All of it is close third person on Rusk. "Day" counts from Chapter 1.
 | 83 | Stairs | 202, night | Cellar stairs | 4 | He stays so that they can go | Choice |
 | 84 | Supper | 202, night | The King's kitchen | 3 | The sum with the salt | The enemy |
 | 85 | Which One Was That | 203, small hours | The King's kitchen | 4 | Nobody can cut him or swear him | The gift |
-| 86 | Fourteen Beds | 203 to 206 | The nursery | 3 | Fourteen children and a pipe | Warmth |
+| 86 | Fourteen Beds | 203 to 209 | Under the roof of the white house | 3 | Fourteen children and a pipe. He decides to say no | Warmth, choice |
 | 87 | The Harbour Book | 209 | Under the roof | 4 | Sorrel reads her cousin's line | The truth |
 | 88 | The King's Coat | 210 | The Floor | 4 | The blue coat. Hild hits him again | Cost, plan |
 | 89 | Clean Sheets | 210, night | Laundry, Edith's yard | 5 | Out in a basket | Escape |
@@ -103,8 +103,8 @@ All of it is close third person on Rusk. "Day" counts from Chapter 1.
 | 93 | From the Top | 211 | The Floor | 4 | Pym reads | Oath Day |
 | 94 | Half a King | 211 | The Floor | 4 | Half the city kneels again | Oath Day |
 | 95 | Five and Fourteen | 211 | The Floor | 5 | The city lets go | Oath Day |
-| 96 | Please | 211, after one | The Floor | 4 | He takes the King's hand | Oath Day, cost |
-| 97 | Which Is Mine | 211, evening | Edith's yard | 4 | The hen's name | Warmth |
+| 96 | Please | 211, near three | The Floor | 4 | He takes the King's hand, though Joss asks him not to. Harrow kills the King | Oath Day, cost |
+| 97 | Which Is Mine | 211, afternoon and evening | The Floor, Edith's yard | 5 | Kit's old man is dead. Teck gives the keys back. The hen's name | Warmth, cost |
 | 98 | The Table | 212 | The King's kitchen | 4 | Harrow has to read it aloud | Win, choice |
 | 99 | Two Lines | 213 | The dye yard | 3 | The order, and *one son* | The truth |
 | 100 | Come | 213, night | The white house roof | 5 | The city says who is at home. *Come* | Win, the next book |
@@ -114,7 +114,7 @@ All of it is close third person on Rusk. "Day" counts from Chapter 1.
 - **A name off the list** comes in 2, 3, 15, 24, 45, 46, 48, 50, 73, 77 and 78. There is none between 24 and 45, or after 78. The first gap is filled by the pass. The second is filled by Oath Day.
 - **Rooms and talk.** Speech is 26 words in a hundred in Arc 1, 31 in Arc 2 and 38 in Arc 3. From 73 to 82 it is 40, and most of those chapters happen in a room or at a wall.
 - **Nights.** More than twenty chapters are at night or in the small hours. Arc 4 needs daylight, distance and weather.
-- **The last page.** 68 chapters out of 100 end on somebody speaking. Readers will start to hear it. Arc 4 should use at least one of each kind below in every ten chapters.
+- **The last page.** 68 chapters out of 100 used to end on somebody speaking. After the third run it is 44, and still 20 of the 35 in Arc 3. Readers will start to hear it. Arc 4 should use at least one of each kind below in every ten chapters.
 
 ## Part 2. The beat sheet, from Chapter 101 on
 

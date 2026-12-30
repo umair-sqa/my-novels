@@ -63,6 +63,19 @@ Umair asked "Can we get this for this novel?" about a review of the studio integ
 - **The weavers have a daughter, Rose,** who went over the water at twelve. Bettany remembers her loom, and not her. It is in Chapter 78.
 - **The contract has no exceptions.** The review suggested a way to allow a few. It is written down in 12-STUDIO/README.md, section 6, and it isn't in force unless Umair says so.
 
+## Decided by Claude in the third run
+
+Umair sent a second review and has left deaths and twists to the writers. Tell Claude to change any of these.
+
+- **Three more deaths.** Abel Crook of Scarth, under Lord Harrow, in Chapter 60. Pol, who kept the bees at Oldroot, in the yard in 76, while Rusk stands outside with the key and doesn't go in. An old man whom a girl called Kit names "Grandad", on the Floor in 94, found in 97.
+- **Rusk doesn't get to save Pol.** He tells the yard so himself in 78. It is the price of the plan.
+- **Ivo has news.** Madam Tell says in 98 that he was called Seven, and asked for his brother for two years and a month. Then he stopped. That is why Rusk goes.
+- **Lennart is asked to stay and won't.** Somebody has to be with the forty cutters who minds.
+- **Lord Harrow was let out by Harris** in 97, who used to be his guard.
+- **People who have been cut can be sworn again in the first days, and not after that.** It is why Ketta has a pack and Alder hasn't.
+- **Cuddy is cut in the battle**, in 62.
+- **Chapters 1 to 30 are locked** in 07-CHAPTERS, on the day all thirty had a pass from a reader who didn't write them. To change one, write why here first.
+
 ## Title check (2026-12-30)
 
 - **Rules:** nothing found in WebNovel's public author pages forbids it. An editor says the title is the first thing they look at and that it "needs to be engaging". WebNovel's own publishing guide says the title can't be changed once a contract has been offered, so it has to be right before applying.

@@ -23,12 +23,12 @@ Highmark, Saturday, June 24, day 214. Three fires at Saltgate were lit last nigh
 | Tamsin Roe | Saltgate, boots on the table | | Waiting |
 | Dunn | Grayle | Better lungs | |
 
-**Things people are carrying.** Rusk: the page, a pencil and a clothes peg. Teck: forty-six keys, ten of them for people who are gone, and Sorrel's gloves. Pym: the red books that Harrow didn't take. Sorrel: the green book.
+**Things people are carrying.** Rusk: the page, a pencil and a clothes peg. Teck: no keys. The last nine went back to their owners in 97, and Ellen has hers from Sorrel. Sorrel: her own gloves, darned in green. Pym: the red books that Harrow didn't take. The green book: Rusk and Ketta had it last, in the dye yard (99).
 
 ## What has to follow from Book 1
 
 1. The harbour has no King behind it, and that is Rusk's doing. Roe says so in her first scene.
-2. He knows his name wasn't on the order, and he knows that she asked for one son. He carries the second thing to war, and tells nobody but Marl.
+2. He knows his name wasn't on the order, and he knows that she asked for one son. Everybody in the dye yard heard that line read (99). What he keeps to himself is Madam Tell's news of Ivo: they call him Seven, and he stopped asking after two years and a month. Only Marl knows it (100).
 3. He can't shut people out. A siege is the second worst place in the world for him.
 4. Strays have found out that they can hold each other. That is a new thing in the world, and Kings will want it.
 5. Two of the ten consequences in [04](04-ANTAGONISTS-AND-FACTIONS.md) in every arc.
@@ -51,7 +51,7 @@ Highmark, Saturday, June 24, day 214. Three fires at Saltgate were lit last nigh
 
 ## Weaknesses to put right in the writing
 
-From [the findings](11-FINDINGS.md): a narrator who says "you could" and "it was" too often, 68 chapters in 100 that end on speech, too many rooms in 73 to 82, a middle form that nobody uses, and two empires that hardly exist yet.
+From [the findings](11-FINDINGS.md): a narrator who says "you could" and "it was" too often, 44 chapters in 100 that end on speech, kind villains who offer food, a middle form that nobody uses, and two empires that hardly exist yet.
 
 ## Before Book 2 is outlined
 
