@@ -8,7 +8,7 @@ It was early on the second day out from the Naka, and the road north was all mud
 
 So Madara walked in front with Hikaku at his shoulder. Yae ranged ahead, and Tetsuo brought up the rear with the box of gold on his back, complaining.
 
-"I'm just saying," said Tetsuo. "Two hundred. We bled for it. My cousin's in the ground for it. And we're carrying it back to him like a, like a dog with a stick."
+"I'm just saying," said Tetsuo. "Two hundred. We bled for it. My cousin's in the ground for it. And now we're carrying it back to him like it belongs to him."
 
 "You're carrying it," said Yae. "I'm scouting."
 
@@ -106,9 +106,9 @@ Hikaku picked it up. He brushed it off, checked the seal, and gave it to Madara 
 
 The doors shut.
 
-"Well," said Yae, on the steps. "I liked him."
+Yae looked back at the closed doors. "He'll send men after us."
 
-It was not much of a joke. Tetsuo began to laugh, and could not stop, and had to sit down on the mounting block with his head between his knees.
+Tetsuo let out a laugh that stopped almost at once. He had to sit on the mounting block with his head between his knees.
 
 ---
 
