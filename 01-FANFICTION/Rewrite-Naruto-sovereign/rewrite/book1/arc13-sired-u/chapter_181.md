@@ -6,7 +6,7 @@
 
 Wet slate dusk filled the Kirigakure registry hall while November rain drummed hard across the louvers. The brass lamp over the counter threw yellow light over Hisame's damp knuckles.
 
-She stood square at Suzu's left elbow, both scarred palms pressed flat against her wool coat where the healed burns pulled her fingers stiff. Twenty years had passed since Hisame last stood on Water ground.
+She stood square at Suzu's left elbow, both scarred palms pressed flat against her wool coat where the healed burns pulled her fingers stiff. She had last stood on Water ground before she went to Rain to find the books.
 
 At the lower end of the counter, the clerk in dark blue brought his loaded brush down to the ledger. His wide sleeve stayed buttoned against the table edge. His forehead stayed low over the blotter.
 
@@ -16,7 +16,7 @@ The hair tip drew clean lines down the sheet. Two characters for the family, two
 
 The margin stayed empty all the way down to the crimson binding stitch. Smooth white fiber glowed under the lamp.
 
-Chōjūrō reached across from his stool, his round glasses fogged along the bottom rims. Leather creaked as the bound sword shifted on his back. He slid a fresh bamboo brush toward Suzu.
+Chōjūrō reached past the clerk, his round glasses fogged along the bottom rims. Leather creaked as the bound sword shifted on his back. He slid a fresh bamboo brush toward Suzu.
 
 "Sign underneath," Chōjūrō said. "Bottom box."
 
@@ -30,7 +30,7 @@ Suzu bent her neck and wrote her name in stiff square strokes. Ink pooled thick 
 
 He took the heavy square Mizukage seal from a cedar case, pressed it into vermilion paste, and planted it beside Suzu's mark. When he lifted it straight up, the crest sat sharp along every edge.
 
-The clerk bowed low, wiped his brushes on linen, and carried the tray behind the cedar screen. Chōjūrō's eyes stayed half a breath on the buttoned left cuff before they went back to the sheet. Hisame watched the red seal until the wet gloss went matte.
+The clerk bowed low, wiped his brushes on linen, and carried the tray behind the cedar screen. Chōjūrō's eyes stayed half a breath on the buttoned right cuff before they went back to the sheet. Hisame watched the red seal until the wet gloss went matte.
 
 On the rear bench, three pairs of old sandals scraped the stones.
 
@@ -82,7 +82,7 @@ All down the terraced alleys, orange lanterns swung in the wet gusts. Three face
 
 First light broke pale through sleeting mist beyond Kirigakure's north harbor gate. Salt spray stung the shingle track as Hisame led Suzu away from the terraces onto the open coast.
 
-Twenty years back, Hisame had run south along these dark cliffs with raw heels and one name rattling behind her teeth. Every breath now brought back wet kelp, wood ash and the cold iron smell of the tide. Even the slick mud between the rocks smelled old enough to tighten her throat.
+When they took Tsurara, Hisame had run south along these dark cliffs with raw heels and one name rattling behind her teeth. Every breath now brought back wet kelp, wood ash and the cold iron smell of the tide. Even the slick mud between the rocks smelled old enough to tighten her throat.
 
 Tadao walked thirty paces ahead, his crimson cloak blackened by spray, watching the cliff bends and the flooded ditches. Kiku kept twenty paces behind the file, spear slanted low against her pack.
 
@@ -112,7 +112,7 @@ Suzu nodded once. Her teeth clicked twice before Shinjirō sparked the peat and 
 
 ---
 
-Early afternoon hung flat and gray over the Yuki fishing house above the shingle cove where Hisame and Tsurara grew up. The sun had barely cleared the dark ridge behind the slope, and the wet stones below still sat in shadow.
+On the third day, early afternoon hung flat and gray over the Yuki fishing house above the shingle cove where Hisame and Tsurara grew up. The sun had barely cleared the dark ridge behind the slope, and the wet stones below still sat in shadow.
 
 The house crouched crooked above the high-tide gravel. Half its cedar ridge beam sagged inward where salt gales had torn the shakes loose into clumps of gorse. Bleached plank walls leaned toward the bay.
 
@@ -140,7 +140,7 @@ Hisame pried a dry sliver loose behind the fallen shelf. Out slid a boxwood net 
 
 "She chilled the July bait buckets with two fingertips," Hisame said, turning the shuttle across her stiff knuckles. "Every chip of ice landed inside the lip. Afterward she pushed hot barley tea into my fists until my fingers burned pink again."
 
-Pale frost ticked across the damp jamb beside Suzu's cuff. Hisame set the shuttle back on the shelf, stepped closer, and closed both warm scarred hands over Suzu's elbow until the rime eased back to wood.
+Pale frost ticked across the damp jamb beside Suzu's cuff. Hisame set the shuttle on the fallen shelf, stepped closer, and closed both warm scarred hands over Suzu's elbow until the rime eased back to wood.
 
 Suzu blinked up at the broken rafters. She locked her jaw and wiped the corner of her eye with her mitten seam.
 
@@ -171,6 +171,8 @@ He picked a stray hemp fiber off his lip. "The hum? Keeps my knots even when my 
 "My grandmother," he said, shifting one shoulder under his damp smock. "She sang it over the wash kettles every winter morning. Said it kept the cold out of her wrists."
 
 "Where did she hear it?"
+
+"Isamu!" someone called from a skiff. The boy lifted one hand in answer.
 
 He glanced down at his torn mesh, bit the loose hemp tail between his front teeth, and jerked the next knot hard against his palm. A frayed scrap drifted onto his oilcloth knee.
 

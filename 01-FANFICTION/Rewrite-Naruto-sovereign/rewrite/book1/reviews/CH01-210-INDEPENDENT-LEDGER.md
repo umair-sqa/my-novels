@@ -2,7 +2,7 @@
 
 PR #70 • Review suite 2.2.1 • 29 December 2026
 
-**1–110 ready for serial publication. Next full read starts at 165.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–110 received full independent reads at 59bd53a. Chapters 111–134 received full independent reads at a2fc127. Chapters 135–140 received full independent reads at e0f5b7e. Chapters 141–164 received full independent reads at 93451b3. Chapters 165–210 await review. No numerical gate certification. Earlier partial samples do not count toward coverage.
+**1–110 ready for serial publication. Next full read starts at 189.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–110 received full independent reads at 59bd53a. Chapters 111–134 received full independent reads at a2fc127. Chapters 135–140 received full independent reads at e0f5b7e. Chapters 141–164 received full independent reads at 93451b3. Chapters 165–188 received full independent reads at 7fa6479. Chapters 189–210 await review. No numerical gate certification. Earlier partial samples do not count toward coverage.
 
 ## Arc 1
 
@@ -242,3 +242,34 @@ Rechecked 135–140 against the shared Naruto ability map and current repository
 | 162 | The proposal and the lie about his eye give the marriage stakes. Matched the disclosure at the stone, the east window and Sakura’s delivery account. Daughter remains unnamed. |
 | 163 | Ren’s reading supports the scale evidence. Corrected the loan season, the watched column and the signing sequence that exposes the ring scar. |
 | 164 | Kenzō challenges an absent keeper. Sakura defends Hotaru’s refusal. Aligned meeting time, Iron attendance, clause nine, daughter’s route and chart cover with 165. |
+
+## Chapters 165–188 · 30 December 2026
+
+Three readers covered 165–172, 173–180 and 181–188 with adjacent chapters. Each range received a separate revision check. Used current repository review guides, AU decisions and shared ability map because the installed packages remained unavailable. For 189 check the lengths of the five dispatches against 188, access to the closed wells and Riku’s recognition under D-96.
+
+| Chapter | Assessment and action |
+|---|---|
+| 165 | Hotaru recognizes people by sound and reserves the decision about light. Restored the alder conversation, separate lab histories and Naruto’s location. |
+| 166 | Homura turns a clinic compromise into a test of loyalty. Placed the letter after Sakura’s return, tracked the tray, breakfast and family departure. |
+| 167 | Kaito’s rescue tests Natsu’s loyalty. Reblocked the ice wall, stool and bone brace and clarified the private slate entry. |
+| 168 | The crossed-out name and clean tally differ. Aligned restitution, reading hands, cash and the routes of 16 clean and 12 scarred guests. |
+| 169 | Toki’s grin fails at the clerk’s desk. Preserved Kakashi’s unmarked pursuit, corrected the roster and sandglass timing, tracked the chalk and the return. |
+| 170 | Hotaru chooses treatment after refusing in April. Preserved her control of the wraps, distinguished the decoy, corrected Hinata’s eyes and the chart note. |
+| 171 | Haruka names Kagami. Hotaru’s first laugh grounds her long sight. Corrected Hinata, light and ladder staging, and established a quiet alert. |
+| 172 | Fusa’s shoes make D-93 personal. Kept Naruto’s perspective and distinguished sensing from mind reading. Aligned the ridge watch and interception with the journey to Iron. |
+| 173 | Kenzō’s concealed fist betrays him before the envoys. Distinguished the September reading from the amended thirteen-day rule. Repaired seating, moonrise and D-26. |
+| 174 | Hotaru reports only what she can read. Tracked the gold escort, the wire’s bend and the price of looking back. |
+| 175 | Suzu claims her name over her aunt’s refusal. Kept the cold hers in the school lesson and aligned the courier and bread. |
+| 176 | Okabe refuses to invent a father. Matched the chart and failed sale to 20 and 65–70, Hisame’s arrival to 78 and the register to D-94. |
+| 177 | Shinjirō’s pauses earn the four notes. Matched the siblings’ shared history, the spoon, the date evidence and the night walk. |
+| 178 | The family resemblance lands before the eyes. Preserved Hisame’s earlier humming and clarified the disclosure and doorway. |
+| 179 | Sasuke stops at the line by choice. Kept the thirteen-day limit and nine-day route. Aligned departure, the training stick and escort count. |
+| 180 | Chōjūrō quietly refuses delay. Tracked the escort’s sealed packet, the old rescue, the witness process, the clerk’s cuff and the stool. |
+| 181 | Hisame sees Tsurara in the ice and song. Corrected travel chronology, Riku’s cuff, the fallen shelf and Isamu’s introduction. |
+| 182 | Cellar evidence tests Suzu’s new eyes. Matched the ten-minute limit, travel interval, inferred memories and folded coat. |
+| 183 | Chōjūrō refuses custody without giving up the name. Aligned the fresh circle, glasses and clerk’s right wrist. |
+| 184 | Suzu stops the freeze at Shinjirō’s call. Tracked five attackers, four prisoners, clinic route, pack and blocked chain. |
+| 185 | The question of wanting a daughter earns the silence. Preserved D-121, repaired the clinic clock, lesson, knock rhythm and message count. |
+| 186 | Suzu recognizes the ice and risks her heat. Matched the original rescue, Shinjirō’s name, the seal, chakra support and rope transfer. |
+| 187 | Hisame gives the song away freely. Grounded the thaw, lid, house repairs, replacement glasses, register and hawk. |
+| 188 | Naruto holds Sasuke back under D-89. Clarified season balance, staggered couriers, Hotaru’s inference, moon position and D-134. |

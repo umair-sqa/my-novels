@@ -16,7 +16,7 @@ Hotaru kept her lids half down against it and still saw too much. Color arrived 
 
 Karin pressed a cup into her palm. Steam. Barley smell she already knew. The cup's glaze showed a blue ring she had never been told about. She traced it with a thumb and huffed once under her breath. A ring on pottery had been a secret joke for years and nobody had shared it.
 
-Hinata stood by the shutter with ordinary dark eyes again. "The joins are quiet. If the red wakes hard, close and call."
+Hinata stood by the shutter with her pale eyes free of the raised veins. "The joins are quiet. If the red wakes hard, close and call."
 
 "I hear you." Hotaru said it to Hinata's face, which was pale, with dark hollows under her eyes and the corners of her mouth softened. Having a face to aim words at nearly tipped her off the stool.
 
@@ -32,7 +32,7 @@ Sakura helped her stand. Boards under bare feet. The doorway framed a yard she h
 
 Hotaru ate rice on the porch with her eyes open and spilled twice. Grains stuck to her lip. She wiped them and watched the wipe leave a wet shine on her knuckle. Ordinary mess. New.
 
-She watched a Black walk the chalk and lose him in glare, then find him again by the spear angle she had always known by sound. Sight and hearing argued. She made them share the work.
+She watched a Black walk the chalk, lost him in glare, then found him again by the spear angle she had always known by sound. Sight and hearing argued. She made them share the work.
 
 Karin set a second cup beside the rice bowl and told her to blink on a count. Hotaru blinked. The world stuttered and came back. She practiced until the stutter shortened. Sakura watched from the doorway with arms folded and said nothing until the cup was empty.
 
@@ -84,7 +84,7 @@ Haruka's hand found Hotaru's smallest finger, warm, no grip, same May step made 
 
 "Spend them on living things." Haruka's mouth tipped. Almost nothing, still. "The dead clerk already spent enough ink."
 
-"Akane says she asked you something once. That first autumn, after you came home." Hotaru kept her eyes on the clouded one and the clear one. "She says she asked again every spring, and you told her to send me."
+"Akane says she asked you something once. That first autumn, after you came home." Hotaru kept her eyes on the cloudier eye and the one that still caught the light. "She says she asked again every spring, and you told her to send me."
 
 "I did."
 
@@ -100,7 +100,7 @@ The cicadas went on and on.
 
 She stopped for a moment.
 
-"He died the winter you were born. He asked me what color your hair was. I said I'd never been let see it. He said, *Tell her to look far.*"
+"He died the winter you were born. He asked me what color your hair was. I told him they hadn't let me see it. He said, *Tell her to look far.*"
 
 Hotaru turned her face away, toward the yard. The hill beyond the bean rows went soft and doubled, and then ran.
 
@@ -112,9 +112,9 @@ Sasuke crossed the lane at a hard pace, glanced once at the step, and kept going
 
 A kettle hissed somewhere behind the long house. Someone swore at steam. Scorched rice hung in the air and then left. Hotaru marked both as ordinary August and kept watching the lines of Haruka's face.
 
-Naruto's laugh arrived before he did, loud enough to bounce off the clinic wall. Hinata walked beside him with their son asleep against her shoulder. Naruto saw Hotaru's open lids and threw both arms up. His grin nearly split his face under the white morning glare.
+Naruto's laugh arrived before he did, loud enough to bounce off the clinic wall. Hinata walked beside him with their son asleep against her shoulder. Naruto saw Hotaru's open lids and threw both arms up. His grin nearly split his face in the noon glare.
 
-"There she is. Look at that. Official eyes. Can you see how handsome I am from there."
+"There she is. Look at that. Official eyes. Can you see how handsome I am from there?"
 
 "I see whiskers," Hotaru said. "And a man who talks with his whole shoulders."
 
@@ -156,7 +156,7 @@ A laugh broke out of her, short and ragged. The red loosened. Lids dropped. Ordi
 
 Rain arrived in warm sparse hits. They sat under it until Sakura yelled from below about infection and idiots on wet roofs. Naruto helped Hotaru down. Her feet found each rung by old habit while her eyes kept trying to invent new ones.
 
-On the last rung she paused and shut the red on purpose. Near boards only. Success. She opened again and climbed the rest into ordinary porch shade.
+On the last rung she paused and shut the red off on purpose. Near boards only. Success. She stepped down into ordinary porch shade.
 
 Sakura met them with a dry towel and a look that promised more lectures later. Hotaru took the towel. Rain water ran from her hair into her collar. She wiped her face and caught her own reflection in a rain puddle by the porch post: dark hair, open lids, a thin red still fading. She stared until the puddle broke under a drip from the eaves.
 
@@ -176,4 +176,4 @@ Two valleys out, on the north ridge, a man stood in the last light.
 
 He was only a dark shape at first, then a coat, then the angle of a head turned toward the land. He did not wave. He did not hide. He looked back across the wet folds of ground, his eyes fixed on the stone and the wells.
 
-Hotaru's hands flattened on the boards. She did not call out. She held the sight steady while dusk thickened, and the man on the ridge kept looking back at the land.
+Hotaru's hands flattened on the boards. She kept her voice down. "Get Akane," she told the White below the ladder. She held the sight steady while dusk thickened, and the man on the ridge kept looking back at the land.

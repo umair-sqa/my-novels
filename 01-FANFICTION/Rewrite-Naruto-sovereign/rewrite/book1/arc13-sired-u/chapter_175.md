@@ -108,6 +108,8 @@ Suzu lifted the sheet out in one piece, clear at the rim and cloudy at the heart
 
 She chose the smallest girl in the front row. "Two fingers. Keep your palm above the water. Let the cold go out before you push."
 
+Suzu slipped two fingers into the water on the far side. She would supply the cold. The children had to learn to guide it with their own chakra.
+
 The girl copied her. A faint white line rose around her fingertips and vanished.
 
 "Again."
@@ -130,7 +132,7 @@ The rows went loud at once.
 
 "She made a little one," Suzu said. "That counts."
 
-She let the girl carry it in both hands up and down the rows. Then she went along the basin herself, moving fingers, lifting wrists. Some managed a thin crust. Others raised only frost. The pot boy froze his cup to the rim of the basin and yanked at it until the schoolmaster said his name in a certain voice.
+She let the girl carry it in both hands up and down the rows. Then she went along the basin herself, moving fingers, lifting wrists, feeding a little more cold into the water at each stop. Some managed a thin crust. Others raised only frost. The pot boy froze his cup to the rim of the basin and yanked at it until the schoolmaster said his name in a certain voice.
 
 "Leave it," Suzu told him. "Pulling cracks the cup."
 
@@ -146,7 +148,7 @@ Suzu's fingers had gone white at the tips. She rubbed them and tucked them into 
 
 "Eat it anyway."
 
-She ate it walking down the hill, the empty basin on her hip and the ache in her hands fading by slow degrees.
+She ate half walking down the hill, the empty basin on her hip and the ache in her hands fading by slow degrees.
 
 ---
 
@@ -156,7 +158,7 @@ The troughs had been drained. The fish lay covered and stacked for the evening r
 
 "How many?" Hisame asked.
 
-"Nine made ice. Four made frost. One froze his cup to the basin."
+"Nine held the ice. Four only managed frost. One froze his cup to the basin."
 
 "The pot boy."
 
@@ -172,7 +174,7 @@ Suzu handed over the rest of the bread. Hisame broke it in half and pushed one p
 
 A knock came at the outer door.
 
-Hisame wiped her hands on her apron and opened it. A runner stood there in a Mist courier's gray coat, rain spots still dried pale on the shoulders from somewhere far to the south. He carried a flat document case under one arm.
+Hisame wiped her hands on her apron and opened it. A runner stood there in a Mist courier's gray coat, rain spots still dried pale on the shoulders from somewhere to the northeast. He carried a flat document case under one arm.
 
 "Yuki Hisame?"
 
@@ -352,7 +354,7 @@ Okabe wrote it.
 
 "One more thing. Kiri's office keeps several coast houses under one district. I need the house name exactly as the packet has it."
 
-Hisame said nothing for a moment. The ice in the back wall ticked.
+Hisame said nothing for a moment. The ice along the back wall ticked.
 
 Outside the open door, footsteps crossed the lane. A gray head under a cloth cap, a sack of millet balanced on one shoulder: Shinjirō, carrying the evening's grain from the storehouse to the row houses, the way he did every day the cart ran late.
 
