@@ -4,7 +4,7 @@
 
 ---
 
-Naruto could still taste the seal fat. The Matron had told them about the woman under the ring while she cleared the supper plates. A thin day of terrace walks had followed. Night put a lid on the open ring, and Kirie kept the Matron talking by the high desk.
+Naruto could still taste the seal fat. The Matron had told them about the woman under the ring while she cleared the supper plates. They had spent the day walking the terraces until they knew when the last clerk left the stair. Night put a lid on the open ring, and Kirie kept the Matron talking by the high desk.
 
 Naruto waited in the terrace shadow with Sasuke until the lamp children's footsteps faded down the outer walk. Cold bit through his jacket at the wrists. Below them the shaft mouth breathed a slower cold, wet stone and old ink.
 
@@ -20,7 +20,7 @@ Naruto grinned once, tight. "Race you."
 
 "Quiet race. Fine."
 
-They crossed the black rock to the shaft stair. The ring wall rose around them, moon-pale at the rim. Carved dates caught starlight in shallow cuts. Naruto did not read them. Sasuke cracked his left eye to a slit and shut it, blood already ready at the corner.
+They crossed the black rock to the shaft stair. The ring wall rose around them, moon-pale at the rim. Carved dates caught starlight in shallow cuts. Naruto did not read them. Sasuke cracked his left eye to a slit and shut it, blood gathering at the corner.
 
 Wind from the open sky pushed at their backs, then died as they stepped under the shaft lip. The Well's heart was a throat of stone. Rope marks scored the first posts where sledges and lamp poles had rubbed for years. Naruto put his palm on the rail and felt cold grit. Condensation beaded on the inner face of the rim and dropped past them into dark with soft ticks.
 
@@ -86,8 +86,6 @@ Naruto's sage sense stretched ahead, past the next turn, past a barred niche whe
 
 Lives thinned as they dropped. Sleepers. Brands pulsing faint under skin. Thread-pulled bodies that breathed without choosing it. Then, under all of that, one signature that still shoved back.
 
-One life remained at the bottom that still pushed back.
-
 Hot. Sharp. Pressed against the stone from the inside. The signature bit like wet wire on bare skin. Naruto's grin came crooked without humor. "Someone's awake down there."
 
 Sasuke's jaw set. "Move."
@@ -118,7 +116,7 @@ Sasuke's left eye leaked steadily now. Threads ran along the corridor floor in p
 
 They passed a double cell where two sleepers sat forehead to forehead, brands lit faint under the skin, mouths moving on the same three notes. Naruto's fingers twitched toward gold. Sasuke shook his head once.
 
-Farther on, water sheeted a stretch of floor. Naruto went through it on his toes and still soaked his socks. Sasuke cursed once under his breath and kept crawling.
+Farther on, water sheeted a stretch of floor. Naruto went through it on his toes and still soaked his socks. Sasuke cursed once under his breath and stayed on his toes.
 
 "Out first. Them later."
 
@@ -128,7 +126,7 @@ Naruto wiped grit from his mouth and tasted iron. He banked the gold under his s
 
 The pushing life sat past a turn where the ceiling forced Sasuke onto hands and knees.
 
-Naruto crawled the last stretch on hands and boots. Grit cut his palms. His sage sense narrowed to a point. Heartbeat. Breath. A mind that counted steps above it and shoved at every one it could not climb. Still fighting the rock. Still refusing the quiet the Count sold as sleep.
+Naruto crawled the last stretch on hands and boots. Grit cut his palms. His sage sense narrowed to a point. Heartbeat. Breath. With every step he took, the pulse surged against his sense. Still fighting the rock. Still refusing the quiet the Count sold as sleep.
 
 He stopped outside the last door and let Sasuke catch up. Blood from Sasuke's eye dotted the stone between them. Naruto pointed at the locks with his chin. The hot wire behind the wood pushed once against his sage sense, hard enough to make his teeth click.
 
@@ -146,29 +144,29 @@ The cell was a box of black rock and straw.
 
 Naruto went in on his knees first, hands open, loud on purpose so whoever sat inside would hear guest feet and not a clerk's sneak. Sasuke followed, head ducked, blade sheathed again, the leak from his eye dark on his cheek.
 
-The air inside was dryer than the corridor and somehow colder. A stone basin held a skin of ice. Straw had been raked into a pallet against the wall by hands that still cared about edges.
+The air inside was drier than the corridor and somehow colder. A stone basin held a skin of ice. Straw had been raked into a pallet against the wall by hands that still cared about edges.
 
 A woman sat against the far wall with a blanket over her legs.
 
 Half blind. The left eye milky. The right turned toward sound. Gray threaded her black hair. Uchiha lines still sat under the thinness, sharp cheekbones, a mouth used to spending silence. Her hands rested on her knees, fingers still. Eleven years of cell air had worn her down without sanding off the edge.
 
-Naruto stopped two paces in. Cold from the floor climbed his shins. Straw pricked through his pants. He kept his hands where she could hear them open.
+Naruto stopped two paces in. Cold from the floor climbed his shins. Straw pricked through his pants. He rubbed his palms together so she could place him by the sound.
 
-"Hey. We're Leaf. We're here for Uchiha Haruka. If that's you, say something before my partner starts glaring holes in the door."
+"Hey. I'm from the Leaf. We're here for Uchiha Haruka. If that's you, say something before my partner starts glaring holes in the door."
 
 Sasuke hissed through his teeth. "Idiot."
 
-The woman did not answer at once. She listened. Drip in the corridor. A faint drone from a sleeper Naruto had already quieted. Their breath. The scrape of cloth as Naruto shifted his weight. The quieter scrape as Sasuke settled under the low roof.
+The woman did not answer at once. She listened. Drip in the corridor. A faint drone from the pair in the double cell. Their breath. The scrape of cloth as Naruto shifted his weight. The quieter scrape as Sasuke settled under the low roof.
 
 Naruto's sage sense held on her. The pushing life. The hot wire. Alive and sharp and aimed at the doorway, a thrown knife that had never left the hand.
 
-He tried again, softer. "Tallyman named you on the ice. Held at the Well. Lowest cells. Half blind. Sharp. We crossed plates for days to get under this ring."
+He tried again, softer. "Tallyman named you on the ice. Held at the Well. That's all we had. We crossed plates for days to get under this ring."
 
 Still she waited. Half blind, she turned her head a fraction more, sorting the two sets of knees, the loud jacket, the quieter boots that owed the floor a path.
 
 Naruto held still for her. He could feel Sasuke's patience thinning behind him, a heat without words. Eleven years in a box, and she still made guests wait on her terms. He almost laughed and bit it back.
 
-Outside the door the dropped guard breathed once, hard, then settled. Water ticked in the corridor. Somewhere higher a lamp child laughed and was hushed. The Well kept living above them while this cell held its own clock.
+Far down the corridor a guard coughed once, then settled. Water ticked in the corridor. Somewhere higher a lamp child laughed and was hushed. The Well kept living above them while this cell held its own clock.
 
 Sasuke wiped blood from his jaw with the back of his wrist. He shifted forward half a length so his shoulders cleared the frame. One step. Soft. Careful. The step of a boy raised in a compound that taught feet before it taught words.
 

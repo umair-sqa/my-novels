@@ -6,7 +6,7 @@
 
 The brand in Kirie's palm woke before the sun did.
 
-It warmed under the wrap of sailcloth Toma still insisted on, a small circle counting north and up, matching the old Stair House bells that had once counted morning. She lay on her side in the tent smell of seal fat and damp wool and opened her eyes on white canvas gone blue with dawn.
+It warmed under the sailcloth Toma had tied around it at bedtime, a small circle counting north and up, matching the old Stair House bells that had once counted morning. She lay on her side in the tent smell of seal fat and damp wool and opened her eyes on white canvas gone blue with dawn.
 
 Outside, the ice held a soft note under the canvas. She knew that note. It was weather. It was the one who sleeps breathing through the plates.
 
@@ -36,7 +36,7 @@ Toma came out behind her with her spare coat in his hands. "Put this on."
 
 She took the coat. She did not put her arms through the sleeves. She hung it over her shoulders so he could see she had heard him, and she kept the branded palm open against her ribs where the hitch liked to sit.
 
-Sasuke's eyes went to that open circle and away again. Naruto rubbed his arms and blew into his fists and tried a grin that almost reached her.
+Sasuke's eyes went to the wrapped palm and away again. Naruto rubbed his arms and blew into his fists and tried a grin that almost reached her.
 
 "Lead," Sasuke said.
 
@@ -64,9 +64,9 @@ Naruto walked on her right and talked to the air when the quiet got too long. He
 
 Once he slipped and laughed at himself loud enough to bounce off the white, and for a breath Kirie's mouth found a real crease.
 
-Sasuke kept ahead of the sledge tracks they had made, left eye open a slit, reading threads Kirie could feel without seeing. The north pull on her palm matched the lean of his head.
+Sasuke hauled the sledge behind the three of them, left eye open a slit, reading threads Kirie could feel without seeing. The north pull on her palm matched the lean of his head.
 
-That suited the Voice. She kept the suit off her face. Suit was a kind of holding.
+The Voice liked having his eyes on her hand. Kirie tucked it closer to her ribs.
 
 At noon they ate seal fat on hard bread in the lee of a ridge. Kirie chewed because Toma watched her chew. The fat tasted of smoke and old boats. She swallowed and set her palm flat on the ice.
 
@@ -76,7 +76,7 @@ Under the wrap the circle hummed. Farther out, a thinner music rode the same wir
 
 Naruto's head came up. "Where."
 
-"Out ahead. On poles. Lamps." She stood. "They guide sledges for the Count."
+"Out ahead. Carrying lamps on poles." She stood. "They guide sledges for the Count."
 
 Toma's hand closed on the boat hook until the wood creaked. "How many."
 
@@ -168,9 +168,7 @@ Naruto crouched to her height and failed to make his voice small. "You know her 
 
 Toma stepped in close enough that his shoulder touched Kirie's. His hand shook on the hook.
 
-"You don't have to stand out here," he said. "Come south with us."
-
-"We have coats. We have food. We have a loud idiot who makes bad tea."
+"You don't have to stand out here," he said. "Come south with us. We have coats. We have food. We have a loud idiot who makes bad tea."
 
 "Hey," Naruto said.
 
@@ -210,7 +208,7 @@ Kirie did not reach for it. Reaching was how finishes spread.
 
 Toma knelt to drive a peg and missed the first strike because he was watching her face. The second strike landed. He stayed on one knee a breath too long, shoulders high, breath short, eyes wet at the edges from wind he blamed out loud.
 
-"Say something, Crab," he muttered. "Anything. Soup. Eels. Me falling in the harbor."
+"Say something, Kirie," he muttered. "Anything. Soup. Eels. Me falling in the harbor."
 
 "You fell while showing off for the eel girl," Kirie said, and for a moment the Voice's weather thinned. "I coughed from laughing."
 

@@ -26,7 +26,7 @@ He drew a box around the verb stand and another around the place word stone. He 
 
 He added a fourth sheet for himself and kept it off the packet: names of advisors who owed Minato a favor, names who owed Homura a warehouse, names who owed Kushina nothing and might still flinch if she spoke in a corridor. He folded it into his vest anyway.
 
-A runner brought a hawk strip from the land: forty-one marked, a second walk on the twenty-first, one broken wrist and nobody drowned, Kakashi drilling jumps in a ditch. Shikamaru pinned the strip to sheet two with a dab of wax and wrote *held* in the margin, then underlined it once because twice would look like he was counting on it.
+A runner brought a hawk strip from the land: forty-one marked, a second walk on the twenty-first, one broken wrist and nobody drowned, Kakashi drilling jumps in a ditch. Shikamaru copied the casualty count onto sheet two and tucked the strip into his vest and wrote *held* in the margin, then underlined it once because twice would look like he was counting on it.
 
 He poured cold tea, tasted dust, and kept working. Homura's motion sat at the edge of the table like a clean knife. Shikamaru left it there on purpose. He wanted every visitor to see the blade and then see the clause beside it.
 
@@ -42,7 +42,7 @@ Sheet one: the accord's text, clause nine isolated, place and hour underlined. T
 
 Sheet two: holding on the strip.
 
-Heir with spear. Bench. Clinic. Yard. Night of the twelfth held with nobody dead. Forty-one marked palms counted in ink. Threads north. One thread up. Count agent refused at the stone on the twelfth.
+Heir with spear. Bench. Clinic. Yard. Night of the twelfth held with nobody dead. Forty-one marks counted in ink. Forty threads north. One thread up. Count agent refused at the stone on the twelfth.
 
 Sheet three: security against vacancy. Brands were a wire problem. Wire problems took eyes and steel. They did not rewrite a calendar Homura himself had locked to noon.
 
@@ -56,7 +56,7 @@ Minato came once, hatless, hands flat at his sides.
 
 "How many," Minato asked.
 
-"Enough to fail him if nobody blinks," Shikamaru said. "Enough to pass him if two of the gift-men get a warehouse and a kind word. Homura knows which two."
+"Seven for him if nobody blinks," Shikamaru said. "Two of the gift-men get a warehouse and a kind word, he's got nine votes. Homura knows which two."
 
 Minato rubbed the bridge of his nose. "I can't vote."
 
@@ -174,7 +174,7 @@ Kushina stopped in the doorway with travel dust already on her sleeves again.
 
 She took it. Her mouth twitched. "You talk like a man who wants a nap more than a war."
 
-"I want both. I'm getting neither."
+"I want the nap. I'll settle for keeping the war off the schedule."
 
 She left. Shikamaru sealed the hall packet with ordinary wax and sent the aide to stack chairs. He had done what paper could do. Votes still lived in other men's hands. Minato still could not touch them. Homura still wanted a vacancy with a clean empty middle.
 

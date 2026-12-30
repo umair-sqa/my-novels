@@ -2,7 +2,7 @@
 
 PR #70 • Review suite 2.2.1 • 29 December 2026
 
-**1–110 ready for serial publication. Next full read starts at 111.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–110 received full independent reads at 59bd53a. Chapters 111–210 await review. No numerical gate certification. Earlier partial samples do not count toward coverage.
+**1–110 ready for serial publication. Next full read starts at 135.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–110 received full independent reads at 59bd53a. Chapters 111–134 received full independent reads at a2fc127. Chapters 135–210 await review. No numerical gate certification. Earlier partial samples do not count toward coverage.
 
 ## Arc 1
 
@@ -165,3 +165,34 @@ Three readers covered 68–80, 81–95 and 96–110. Different readers checked t
 | 108 | Kenzō refuses ownership before witnesses. Fixed the shared deadline, Mina’s place and repeated gestures. |
 | 109 | Hinata slows the knots and Suzu controls her ice. Clarified the cost of Black, bell protocol and Kenzō disappearing from view. |
 | 110 | Shun makes the heir accept being counted. Corrected the 14 August start, running tally and spear position. Forty north and one up. The 9 July departure in 111 follows 99. |
+
+## Chapters 111–134 · 30 December 2026
+
+Three independent readers covered 111–118, 119–126 and 127–134. Other readers checked revisions across the handoffs, including the 99 and 110 timelines. Track the September noon requirement, the marked kunai and the fine strand under Kirie’s burn into the next batch.
+
+| Chapter | Assessment and action |
+|---|---|
+| 111 | Kirie claims the route despite Sasuke’s objection. July 9 departure follows 99. Replaced stray war plant reference with Saeko’s dock demand and kept both eyes consistent with D-26. |
+| 112 | Toma’s need to stay useful and Naruto’s failed jokes earn Kirie’s laugh. Clarified sledge duty, camp sequence and sensing beyond the party. |
+| 113 | The clean slate gives the lamp girl a history. Clarified the hand wrap, sledge team, lamp poles and Toma addressing Kirie. |
+| 114 | Kirie wins permission to read the rim. Under thirty nights fits 12 August. Clarified the glove and traces, removed a repeated oil smear. |
+| 115 | Kirie chooses to let Toma’s refusal stand. Distinguished the Well sister from the Tōmi Matron, aligned the bed and bench, accounted for the search before the second supper. |
+| 116 | The decision to leave the sleepers costs Naruto. Distinguished sensing from mind reading, restored the limits of the Tallyman’s testimony and corrected cell geography and affiliation. |
+| 117 | Haruka tests family knowledge before asking about her children. Preserved eleven years and D-90 parentage. Aligned the stillbirth record with 30, the door demand with her knowledge and the entry with 116. |
+| 118 | Six breaths of armor carry a physical cost. Haruka bargains for the ledger even in retreat. Corrected attack direction, clone count, branded wrists and route from shaft to high rim. |
+| 119 | Madara refuses Sasuke a fight. Matched the covered ramp, shattered coat, left eye, Haruka’s known name and two suppers. |
+| 120 | Zetsu offers Madara a bargain. Naruto maps an absence rather than reading the Voice’s mind. Clarified the lightning strike and speakers. |
+| 121 | Naruto pushes for survivors. Tracked the blocked exit, Matron’s boxes, moonlight, book and climb without giving Sasuke a distant jump. |
+| 122 | Toma chooses Kirie over evidence. Repaired clone handoff, Haruka’s route, box access and distance to the seal. |
+| 123 | Kirie chooses at a lasting cost. Matched the discarded hook, Haruka’s steps and Sasuke’s control of the black fire. |
+| 124 | The lost teacher’s face supports D-93. Removed a second casual brand cut and reconciled the one-line warning with 108. |
+| 125 | Haruka insists on a daughter rather than a weapon list. Matched the folder, names, calendar handoff and Akane’s actual spar. |
+| 126 | Sasuke asks for help despite his anger. Kept Madara’s river memory without explaining his choice under D-11. The three-week warning and September deadline remain distinct. |
+| 127 | Haruka recognizes home by smell. Kirie claims the right to answer. Restored Naruto's visits to the land, corrected the outbound memory and accounted for the day before the loft. |
+| 128 | Saeko makes her husband's account her fare. Preserved the seal proof and clarified warrant handling, boarding, and when the port ban is known. |
+| 129 | Kirie insists on learning the knot herself. Corrected the work sequence, timing and Toma’s role teaching a new one-handed variation. |
+| 130 | Haruka’s refusal to be left holds the party together at a cost. Reconciled Frost’s crest, the farm shortcut, distance to the stone and Sasuke’s limited knowledge of the upward line. |
+| 131 | Kushina submits to Akane’s terms. Matched the 14–16 August visit to 110’s ongoing count, including Shun and Kenzō. Fixed nine-child staging and guest dialogue. |
+| 132 | Haruka asks to be carried before asking to be left. Corrected Kirie’s sound cue, the initial border estimate and the request that leads to 135. |
+| 133 | Kenzō takes a stranger’s offered hand. Preserved forty north and one up. Fixed linked hands, ring geometry, night count and the marked kunai required for Kakashi’s first live interception. |
+| 134 | Kagami’s road gives Homura personal stakes under D-95. Distinguished the private jump report from the public packet, clarified the vote tally and corrected Shikamaru’s reply. |

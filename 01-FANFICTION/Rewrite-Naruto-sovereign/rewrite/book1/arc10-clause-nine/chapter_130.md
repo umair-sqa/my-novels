@@ -10,19 +10,19 @@ On the ninth they raised a white cloth at a timber harbor and got a chain across
 
 Naruto shouted back something about joint envoys and fish. The clerk did not laugh. Saeko turned the bow out before Sasuke could put fire on the boom.
 
-At a second harbor the same afternoon a boom of lashed spars blocked the channel and two riders on the pier held Frost papers to the wind. Sasuke read the empty space where a crest should have been and found only the square stamp. Real lord paper this time. Real shut. He kept his fire banked and his teeth locked.
+At a second harbor the same afternoon a boom of lashed spars blocked the channel and two riders on the pier held Frost papers to the wind. Sasuke read the frost crest inside the square stamp. Real lord paper this time. Real shut. He kept his fire banked and his teeth locked.
 
 "Ports are finished," Saeko said. "We find sand."
 
 Sasuke's jaw stayed locked. Sand meant delay. Delay meant twelve August arriving while his feet were still wet. He kept the charcoal land block flat under his coat and read its smudged names when the motion of the boat allowed, script as prayer, script as threat.
 
-Night of the tenth Saeko put the tiller over without a word of warning and ran them onto a dark beach in Hot Water country where the surf broke white and the pines stood close enough to hide a mast.
+On the night of the tenth Saeko put the tiller over without a word of warning and ran them onto a dark beach in Hot Water country where the surf broke white and the pines stood close enough to hide a mast.
 
 The keel ground sand. The boat shuddered and stuck. Spray sheeted the deck. A night bird went up from the tree line and cut short.
 
 "Out," Saeko said. "Quiet. No lanterns. Carry what you can lift in one trip."
 
-Sasuke dropped into cold water that climbed his boots and found the sand with both feet. Threads along this shore were thin and local: fishermen asleep, a shrine fox, an old debt mark half washed off a post. Tōmi's web was gone. The land's brand net waited inland, still dark, still a hundred miles of road away.
+Sasuke dropped into cold water that climbed his sandals and found the sand with both feet. Threads along this shore were thin and local: fishermen asleep, a shrine fox, an old debt mark half washed off a post. Tōmi's web was gone. The land's brand net waited inland, still dark, still weeks of hard travel away.
 
 Naruto whooped once under his breath and got Saeko's glare for it. He switched to hauling packs with exaggerated care. Toma lifted the Matron down and kept her cord short.
 
@@ -46,9 +46,9 @@ Sasuke met her eyes. "Even."
 
 "Even," Saeko said. "You walk south on legs. I take my hull home before Frost decides beaches are ports too. Then I go up for your lamp children, if the wives left me any to fetch."
 
-Toma shoved with him until the keel floated free. Naruto pushed too hard and almost went in with the hull; Saeko caught his collar, dumped him back on sand, and shoved off alone for the last stretch. The sail caught a night wind. The boat became a darker shape on dark water, then gone.
+Sasuke put his shoulder to the bow. Toma shoved with him until the keel floated free. Naruto pushed too hard and almost went in with the hull; Saeko caught his collar, dumped him back on sand, and shoved off alone for the last stretch. The sail caught a night wind. The boat became a darker shape on dark water, then gone.
 
-Sasuke stood on wet sand with the land a hundred miles of road away and twelve August already pressing the calendar flat under his ribs, locked jaw, and teeth.
+Sasuke stood on wet sand with the land weeks of hard travel away and twelve August already pressing under his ribs.
 
 ---
 
@@ -100,7 +100,7 @@ The woman sold them the water anyway and told them the inland track stayed clear
 
 "Yesterday is what we have," the woman said, and shut the gate.
 
-Night of the eleventh they slept in a shrine lean-to that smelled of old cedar and mouse. An offering dish held three dry beans and a coin nobody had stolen. Sasuke set his back to the shrine post and kept both eyes open through the first watch.
+On the night of the eleventh they slept in a shrine lean-to that smelled of old cedar and mouse. An offering dish held three dry beans and a coin nobody had stolen. Sasuke set his back to the shrine post and kept both eyes open through the first watch.
 
 He dreamed, when sleep finally took him, of forty hands opening at once and woke with his fists clenched on empty air. Naruto asked if he needed the watch. Sasuke told him to sleep. Naruto slept with one eye cracked anyway.
 
@@ -108,11 +108,11 @@ He dreamed, when sleep finally took him, of forty hands opening at once and woke
 
 The twelfth came gray and warm.
 
-By afternoon the fisherman's cut had brought them to another stretch of beach where a Hot Water fishing village kept its boats above the tide line. Saeko's longer route had spit them back to salt without a port's permission. The village boom was a rope between two posts, ceremonial, thin. An old woman waved them past for a copper Naruto overpaid on purpose.
+By afternoon the fisherman's cut had brought them to another stretch of beach where a Hot Water fishing village kept its boats above the tide line. The farm woman's shortcut had spit them back to salt without a port's permission. The village boom was a rope between two posts, ceremonial, thin. An old woman waved them past for a copper Naruto overpaid on purpose.
 
-"Why beach again," Toma asked.
+"Why beach again?" Toma asked.
 
-"Because the road inland from here is shorter than the road from the pines," Sasuke said, remembering Saeko's last heading. Hot Water folded on itself. Tracks doubled. The calendar did not.
+"Because the road inland from here is shorter than the road from the pines," Sasuke said, remembering the farm woman's directions. Hot Water folded on itself. Tracks doubled. The calendar did not.
 
 They camped above the wash as the light failed. Twelve August. The date Haruka had named on ice. The date the Matron's page had set for every brand in the land.
 
@@ -130,7 +130,7 @@ He unfolded the charcoal land block once more in the last light. Names. Prices. 
 
 Night thickened. Surf wrote and rewrote the same line. A village dog barked once inland and went quiet. Sasuke's left eye throbbed once, hard, and the world of threads unfolded.
 
-Far inland, across a hundred miles of dark country he could not cross before dawn, the land's brands woke together. Thin pale lines flared in a script his eye had learned against his will: palms, wrists, throats, the midwife's mark, the fisherman's mark, Akane's house, the border stone's pull, Kenzō's thread running up into a clear black sky.
+Far inland, across a stretch of dark country he could not cross before dawn, the land's brands woke together. Thin pale lines flared in a script his eye had learned against his will: palms, wrists, throats, the fisherman's mark, a cluster by Akane's house, the border stone's pull. At the stone a thread ran up into a clear black sky.
 
 Forty threads pulled north. One climbed straight up.
 
@@ -140,7 +140,7 @@ Naruto caught his shoulder. "Sasuke."
 
 "Where's the one you sent?"
 
-Naruto didn't answer straight off. He had sent a clone ahead at noon, running, with a message for Kenzō in its mouth. "Gone," he said. "Before supper. Some border post. It put its hands up and everything. They stuck a spear in it before it could say who it was." He rubbed his breastbone. "I'll send ten."
+Naruto didn't answer straight off. He had sent a clone ahead at noon, running, with a message for Kenzō in its mouth. "Gone," he said. "Before supper. Some border post. It put its hands up and everything. They stuck a spear in it before it could say who it was." He rubbed his breastbone. "I'll send ten. The first one through can pop and give me the route."
 
 "I see them," Sasuke said. His voice came out rough. "All of them. Now."
 
