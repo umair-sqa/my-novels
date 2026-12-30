@@ -20,9 +20,9 @@ Kaito sat across from him on the hundred and seventieth day and did not say anyt
 
 "They said it had not been."
 
-Kaito looked at his own hands. He had cut his thumb on a plate in the first week and watched the wound close while he stood at the sink. He had seen a cracked rib mend in Rei in a matter of weeks.
+Kaito looked at his own hands. He had cut his thumb on a plate in the first week and watched the wound close while he stood at the sink. He had seen Rei's ribs recover after repeated strain.
 
-He had not, in a hundred and seventy days, seen anyone's eyes mended, because he had never looked. It was a hypothesis, and he did not own it yet. It had no evidence behind it, and he knew that his wanting it was not evidence.
+He knew the body's ordinary healing had changed. The Sharingan was a different question. He could not claim an answer until he had evidence of ocular recovery.
 
 "If a thing could be done," he said slowly. "A treatment that had a price. Would you take it?"
 
@@ -42,13 +42,13 @@ The words went into Kaito and lodged. He thought of a stall at an east gate, and
 
 "I understand," he said.
 
-"I do not think you do. But you will." Tadayoshi found the pawn at last, and held it up in his fingers like a coin. "Come after the next moon. I would like it if you read me the clan letters. My own eyes are not equal to the seals."
+"Kaito, look at me. Promise you won't make that choice for me." Tadayoshi found the pawn at last, and held it up in his fingers like a coin. "Come after the next moon. I would like it if you read me the clan letters. My own eyes are not equal to the seals."
 
 He said it lightly. He said it the way a man asks a small favour so that a large one will not have to be named.
 
 "I will."
 
-The sentence sat in the room as he said it, and he did not take it back.
+Kaito promised to read to him. Then he picked up the board and helped Tadayoshi put away the pieces. He did not promise a cure.
 
 ---
 
@@ -76,9 +76,9 @@ He looked at the clay between his knees and counted what was left.
 
 "A door that holds because I stand behind it. A review that will keep asking, and a moon in a week. I had a plan, once. It was a good plan for one man in a room. It does not hold for three, and it does not hold for two. I am not going to give you an answer that I have built to make you sit quietly."
 
-For a long moment Rei looked at him with his dry, attentive face. Then he put the scrap of cloth down on the clay, flat and square.
+For a moment Rei looked at him with his dry, attentive face. Then he put the scrap of cloth down on the clay, flat and square.
 
-"That is the first honest answer you have given me," he said. "I do not know what to do with it."
+"At last. An answer I can actually believe." Rei dropped the loaf into his lap. "It's a rotten one, though."
 
 "No."
 
@@ -92,7 +92,7 @@ Nao had woken. She had pushed the blanket back, and she was looking at the lamp 
 
 "I missed my hearing," said Nao.
 
-She said it to the roof, in the same level voice that she had used for a wrong date in a book.
+She pushed the blanket away and looked straight at him. "Do you even remember what they charged me with?"
 
 "It was the hundred and tenth. My mother will have waited the whole morning in the east ward, and then gone home, and I think she will have gone back every day since." She drew the blanket up. "I would like someone to tell her that I am alive. I do not ask you to do it. I only wish it had been done."
 
@@ -100,7 +100,7 @@ Nobody answered her. The lamp ticked as it burned.
 
 Rei turned the scrap of cloth over on the clay, once, and left it lying with its edge toward her. It was a small gesture, and the only one he had to give, and Kaito saw her see it.
 
-Whatever the two of them had said to each other in the corner by the door over the long weeks, it had not been a plan. It had been a way of keeping count of the days together, and it was worth more than any plan he had made.
+Whatever the two of them had said to each other in the corner by the door over the long weeks, it had not been a plan. They had found small ways to care for each other without his permission. Rei even asked Nao whether she wanted him to remember her mother's name, in case she ever had the chance to get word out.
 
 Kaito stayed another hour, and he did not promise anything. He sat with the two of them in the cold, and they ate the bread in silence, and when he climbed the ladder at last the lamp below him was still burning, small and steady, like a thing that has been told to wait.
 
@@ -110,13 +110,13 @@ Iori Kameda read the recommendation on the hundred and seventy-fifth day, standi
 
 The stranger was a spare, dry man of fifty named Takase, with a clerk's ink on his cuff, who had been sent to hold the senior post until the review closed.
 
-He had not yet learned where anything was kept, and he disliked anything that had to be decided today. He nodded at each paragraph as though it had been his own idea, and twice he reached for a pen that the clerk had already taken.
+Twice he asked the clerk to repeat the location of a file. Kaito had no idea how much the replacement officer knew. He nodded at each paragraph as though it had been his own idea, and twice he reached for a pen that the clerk had already taken.
 
 "The review has found irregularities in the custody records of the south block between the fifty-seventh and the hundred and thirty-sixth days," Iori read. "Four cells were found empty without disposition. One name was entered without a conclusion. The senior officer declined to attest the register, and has been suspended in accordance with the regulations. The review makes no finding of intent."
 
 She turned a page.
 
-"The review finds that Jōnin Uchiha Kaito, the officer on the night desk on or near each of the relevant dates, was absent from his posts on three nights at intervals of approximately thirty days, and that his written explanations for those absences are consistent with each other and unverified. The review cannot establish a connection between those absences and the empty cells. It cannot exclude one."
+"The review finds that Jōnin Uchiha Kaito, the officer assigned near each relevant date, had signed out or traded his shift on three nights at intervals of approximately thirty days, and that his written explanations for those absences are consistent with each other and unverified. The review cannot establish a connection between those absences and the empty cells. It cannot exclude one."
 
 Kaito stood with his hands behind his back. He kept his face still.
 
@@ -124,13 +124,13 @@ Kaito stood with his hands behind his back. He kept his face still.
 
 "I understand," said Kaito.
 
-"I think you understand a great deal, and say very little."
+"Your reassignment is a restriction, not an exoneration."
 
-She looked at him for a long moment. "I have no proof of anything. I would like you to hear me say that, plainly, in front of this room, so that no one can say afterward that it was left unsaid. I have a shape, and no more than that, and I have been careful not to fill it in."
+She looked at him for a long moment. "I have evidence of failures and unresolved absences. I do not have evidence sufficient to attribute the disappearances to you. Those are different conclusions. The inquiry remains open and the village's competent authorities retain the case."
 
 "I am grateful for that."
 
-"Do not be." Iori squared the pages on the table. "The shape is still there. When you are ready to put something in it, I will be at my desk."
+"Do not be." Iori squared the pages on the table. "If you learn anything that could locate those people, you are required to report it. That applies to everyone in this room."
 
 Iori gathered her papers in the order she had laid them down. She did not hurry, and she did not look back from the door.
 
@@ -160,7 +160,7 @@ He lifted the pencil off its nail, turned it over, and put it back. He took the 
 
 Five days.
 
-He was stronger than he had ever been. He had held the sixth moon with both Betas in the room and nothing on his side but a body he had paid for with a man's life. He thought, with the plain unshaken certainty of a man who has done a sum correctly, that the seventh would be easier.
+The remaining surge had settled over the preceding weeks. His chakra felt heavier than before Genzō's death. At the sixth moon he had managed to keep both Betas alive, even while exhausting himself. That experience fed his certainty. He thought, with the plain unshaken certainty of a man who has done a sum correctly, that the seventh would be easier.
 
 The strength he had was larger than the strength he had needed. It stood to reason that it would be enough.
 

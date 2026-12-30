@@ -26,7 +26,7 @@ He understood what Sōma was asking, and what it would cost to refuse. He took t
 
 It was an odd, deliberate blindness. The whole yard still pressed against his ears, a cough, a chain, the wind going through the yellowing plum by the fence, and he let it all run past him like water.
 
-This time Sōma's draw landed, a clean cut across the ribs, hard enough to send the air out of him. It would leave a welt for a day.
+This time Sōma's draw landed, a clean cut across the ribs, hard enough to send the air out of him. He expected a welt. By the time they stopped, it was already gone.
 
 "Ha!" Sōma shouted, and then, "Sorry. Was that all right?"
 
@@ -60,11 +60,11 @@ The review notice was folded in the pocket of Kaito's vest. He had read it so of
 
 Sōma thought about this for a while.
 
-"That's annoyingly sensible."
+"A month? My mother's going to have a grandchild before I get an assignment worth the pay."
 
-"Yes."
+"You don't have a wife."
 
-"You never used to be sensible."
+"Exactly!" Sōma kicked the broken oak aside. "At this rate I won't have money for one."
 
 Kaito did not answer. Across the yard, the splinter lay in the wet like a pale tooth.
 
@@ -76,7 +76,7 @@ The silversmith in the east market kept a single glass case and a dog that slept
 
 That night he sat in the shelter with the lamp turned low and pressed it into the palm of his left hand. He held it there for the count of a hundred. Nothing happened. He put it against the old cut on his thumb, then to the inside of his wrist, then, feeling like a fool, to the tip of his tongue.
 
-The metal was cold and tasted of coins. After an hour in a closed fist it had taken the heat of his skin and gone dull and warm. He wore it on a cord around his neck for three days and felt no more than the weight of a string.
+The metal was cold and tasted of coins. After an hour in a closed fist it had taken the heat of his skin and gone dull and warm. He wore it on a cord for three days. During a practice session a grip slipped, claws scratched across the ring, and he snatched his hand behind his back. No burn. Sōma laughed at his fumbled stance, unaware of what had happened.
 
 So whatever silver had done in the stories where it burned, it did nothing here. He struck it from the list.
 
@@ -88,19 +88,19 @@ The numbers took longer.
 
 He kept them in the notebook under the heading of *market prices*.
 
-There was a column for how many steps up the wall of the district's old granary he could run. A column for the heaviest sack of rice he could lift with one hand and not feel it. A column for how long a shallow cut took to close. To anyone reading, it was the ledger of a careful man who bought grain.
+There was a column for how many steps up the wall of the district's old granary he could run. A column for the heaviest sack of rice he could lift with one hand and not feel it. A column for how rapidly ordinary exertion exhausted him. To anyone reading, it was the ledger of a careful man who bought grain.
 
-By the eighteenth day the pattern was plain. The figures climbed as the moon swelled. He ran higher and lifted more, and he woke before dawn with his hands too warm. After the full moon they sagged again, sluggish, as though something had been drawn out of him and had not yet been poured back.
+By the eighteenth day the pattern was plain. The figures appeared to climb as the moon swelled. He ran higher and lifted more, and he woke before dawn with his hands too warm. He would need observations after the second moon before claiming a trend.
 
-He did not trust it. He wrote *more data needed* beside the column and underlined it twice.
+He was tracking a possible trend. Only the next moon could show whether it repeated.
 
-On the twentieth night he tried something else. Sitting in the dark, he thought about the hand he had seen in the mirror, the hand that could fold iron, and asked his nails to lengthen.
+On the twentieth night, he attempted to catch the sensation that had accompanied the red eyes. His hands curled under the pressure. He tried to hold that moment without letting it spread through his body.
 
 For a long time nothing came. Then a deep ache started in the tips of his fingers, as if each one were being pulled gently outward, and the nails thickened, darkened and curved. Five black claws, thin as a bird's, came out of his left hand and pressed into the clay of the wall.
 
 He looked at them for the length of two breaths. His grip shook, and they slid back, leaving a faint scar of grey along each nail bed.
 
-He ran to the washroom and looked in the mirror. His eyes were black. The red had not come at all. He wrote nothing down about the claws. Some entries were too clear to keep.
+He managed a second, weaker change the following evening. The third attempt failed outright. Partial transformation was possible, but he would not trust it in a fight.
 
 ***
 
@@ -108,19 +108,9 @@ The shelter was too small for what he meant to do in it.
 
 On the first full moon he had gone into a forest and been lucky. He knew better than to count on luck twice, and the reserve was gone to him now that its register had a note beside his name. So he went below.
 
-He worked at night, after the lamps along the lane were out.
+The existing house shelter had been built as a wartime refuge. He spent the next stretch of free days repairing and modestly expanding it. The work exposed damp patches and rotten timber; strength alone could not restore either. When a frame shifted he abandoned the day's work and paid for replacement material.
 
-With a spade from the tool shed and a stack of cedar posts he had bought from a timber seller on the pretext of mending a fence, he dug westward under the house.
-
-The clay came up in wet slabs. He packed it into rice sacks, shouldered four at a time and walked them through the dark to the dry bed of the stream behind the district, where he tipped them out among the stones and kicked gravel over the scars.
-
-A man with ordinary arms would have needed months. It took eleven nights. He noticed, with a feeling like standing at the edge of a drop, that he was not even breathing hard.
-
-Twice he stopped because the beams overhead creaked. He stood in the dark with a hand on a post and listened to the whole weight of the house settle, and the neighbours' sleeping, and the earth between.
-
-Before he went on he hung a plumb string from each new beam and checked it against the wall by lamplight, the way a careful man checks a joint he will have to trust with his life. Then he dug again. A second vent he drove upward under the woodpile at the back, a thin bored shaft that gave air and showed no light.
-
-By the thirtieth day there were two new chambers behind the old one, braced and dry, and a door of double planking with a bar on the inside that he had fitted himself and was not sure would hold.
+By the thirtieth day the old room and two modest adjoining spaces were usable as temporary shelter. None were built for a prolonged struggle, and the stale air made extended use uncomfortable. He bought more food than usual, too. Repairs and groceries swallowed a disturbing portion of his pay.
 
 On the evening of the thirty-second day he told Masanori he had a clan matter that could not wait, and Masanori looked at him over his spectacles for a long moment and said, "Sign out at the desk."
 
@@ -136,7 +126,7 @@ Then he was on the floor of the deepest chamber with the grey of morning in the 
 
 The inner door had five long gouges in it, each as deep as his thumb.
 
-The bar had held. Nothing outside had been touched. He lay on the clay and counted what he had lost this time. The count was a shirt and a tunic. He walked to the block at noon with clay under his nails and signed back in at the desk, and Masanori looked at the clay and wrote the hour.
+The bar had held. Nothing outside had been touched. He lay on the clay and counted what he had lost this time. The count was a shirt and a tunic. Later, at the block, Masanori took him off an early drill because he looked exhausted. Kaito accepted the order. He could stop a sword in motion; the moon still robbed him of a day.
 
 Four breaths of that click. Last month there had been one.
 
@@ -148,7 +138,7 @@ Tadayoshi's house smelled of tea, and the smell reached him a lane early. Kaito 
 
 "I've been digging. The shelter."
 
-"Ah." Tadayoshi looked at the sacks of clay dust on Kaito's sleeves with something close to approval. "I dug one myself, the winter before the border closed. Sit."
+"Ah." Tadayoshi brushed a clod from his sleeve. "I dug one myself before the border closed. My back remembers. Yours will too, if you have any sense. Sit."
 
 Kaito untied the knotted string from his cuff and laid it on the board. Tadayoshi measured it against his fingers, nodded and put it away in his sleeve, as if it were a letter.
 
@@ -162,4 +152,6 @@ They played one game. Kaito took a pawn and then a bishop, and Tadayoshi took hi
 
 On the way home Kaito passed the holding block and slowed. Beside the main door a new sheet had been pinned to the board in Masanori's square, slanting hand. *Junior instruction, dawn drill, beginning the forty-third day. Instructor: Uchiha Kaito.*
 
-Behind the sheet, in the yard, he could already hear them gathering, a dozen young voices and a dozen young heartbeats, each one a little faster than it should have been.
+Behind the sheet, children were practicing the hand seals for the clan's great fireball. A boy managed a puff of smoke; the others cheered. Kaito wanted to show them what he could do. He had no idea whether he could make a flame small enough.
+
+He volunteered to inspect the practice posts before the class. His power would be useless if he could not keep those children safe.

@@ -18,7 +18,7 @@ Rei looked at them for some time. Then he took a scrap of cloth from the clay be
 
 "Genzō."
 
-The older man unfolded his arms. His own hand came up, and the claws came out of it all at once, easily, with no strain at all. Rei's eyes moved from the one hand to the other.
+The older man unfolded his arms. His own hand came up. The claws appeared briefly before he flexed his fingers and they retreated. Rei's eyes moved from the one hand to the other.
 
 "Two reports," Rei said quietly. "From the same source."
 
@@ -28,7 +28,7 @@ The older man unfolded his arms. His own hand came up, and the claws came out of
 
 "Yes."
 
-"Then do it while I am still curious."
+"Then don't pretend I have a choice."
 
 Afterward Kaito remembered that the Bite itself was the shortest part of the night, a few seconds in a lamplit room. What he remembered longer was Genzō's face, the way it did not change.
 
@@ -40,7 +40,7 @@ When it was done, a second pulse took its place in his chest beside the first, a
 
 "Then what is this?"
 
-"Replication."
+"I needed to know if it would happen again."
 
 "That is what you call it." Genzō looked down at Rei, who had slid sideways against the post and begun to shake. "I have been counting. It is the seventy-ninth day. I asked you about my brother on the sixty-seventh. Do you want to tell me what the second Bite did for him?"
 
@@ -48,7 +48,7 @@ Kaito said nothing.
 
 ***
 
-The days before it had gone the way such days go. The search for Genzō ended without an answer, as searches do, and a line was drawn under it in the transfer book. Sōma stopped meeting his eye. Kaito told himself every night that he would not do it again, and kept no record of the nights he broke it.
+The days between the first disappearance and the second had changed the neighborhood. The initial search for Genzō had failed. His case remained open, and the families of people at the holding block were already asking what had happened. Sōma stopped meeting his eye. Kaito told himself every night that he would not do it again, and kept no record of the nights he broke it.
 
 The fever took three days again, and this time it was worse.
 
@@ -72,7 +72,7 @@ He was on his feet. He had not moved so fast in two weeks.
 
 Kaito let go. The cold went on in his arm for a long minute and then slowly drained, like water into sand. He sat back and looked at his own wrist. The lines were fading.
 
-He had not decided to do it. His hand had known how.
+He had not known what he could do until it occurred. He tried to reproduce the effect later with Rei's permission and managed only a faint easing of the pain before his arm began to shake. It was a limited ability, not a cure.
 
 In the lamplight Rei's eyes opened, glassy and wandering, and the iris was blue.
 
@@ -110,7 +110,7 @@ He thought of the hours he had spent building a calendar of his own body and the
 
 Iori Kameda was thirty-nine and wore no expression at all.
 
-He had set himself up in the small interview room off the reception hall, with a table, two chairs and a clerk in the corner, and on the eighty-third day he sent for Kaito. Masanori came in behind him and took the third seat without being asked, which Iori allowed.
+She had set herself up in the small interview room off the reception hall, with a table, two chairs and a clerk in the corner, and on the eighty-third day she sent for Kaito. Masanori came in behind him and took the third seat without being asked, which Iori allowed.
 
 "I will be plain," Iori said. "This review began as a reading of transfer documentation. After the sixty-fourth, it was a search for a missing man. After the seventy-ninth, a second missing man, and a gap of fifteen days between two absences from the same wing, I have widened the scope. Every night-staff entry since the fifty-seventh will be reconstructed from the ledger."
 
@@ -128,9 +128,9 @@ He had set himself up in the small interview room off the reception hall, with a
 
 "I made the counts I was asked to make."
 
-Iori looked at him. It was a long, unhurried look, without hostility. It had the quality of a man reading a long column of figures for the one that does not add up.
+Iori looked at him. It was a long, unhurried look, without hostility. It had the quality of someone reading a long column of figures for the one that does not add up.
 
-"That is your second statement, which is almost exactly your first. I should have liked a different sentence." He turned a page. "Tell me about Day thirty-two."
+"That is your second statement, which is almost exactly your first. I should have liked a different sentence." She turned a page. "Tell me about Day thirty-two."
 
 "Private training. At my residence."
 
@@ -138,7 +138,7 @@ Iori looked at him. It was a long, unhurried look, without hostility. It had the
 
 "Yes."
 
-"Thirty days after the first. On the third day you signed out to the training reserve. On the thirty-second you signed out to your house. On the sixty-second you did not sign out at all. You traded your shift to Uchiha Sōma." He laid the page flat. "Three nights, a month apart. Do you have an explanation for the interval?"
+"Thirty days after the first. On the third day you signed out to the training reserve. On the thirty-second you signed out to your house. On the sixty-second you did not sign out at all. You traded your shift to Uchiha Sōma." She laid the page flat. "Three nights, a month apart. Do you have an explanation for the interval?"
 
 "A superstition. I train on full moons."
 
@@ -156,17 +156,17 @@ Iori looked at him. It was a long, unhurried look, without hostility. It had the
 
 Kaito heard how thin that was. He heard Masanori's knee click once, beside him, and stop.
 
-Iori made a small note. Down the table, the clerk's pen scratched for a long moment after his had stopped.
+Iori made a small note. Down the table, the clerk's pen scratched for a long moment after hers had stopped.
 
-"You answer every question precisely and offer nothing," he said. "A man who does that is either very honest or very practiced. I do not yet know which, and I do not think you do either." He closed the folder. "I need a statement from the person responsible. That may not be you. I will find out whose it is."
+"Your statements are consistent. That establishes consistency, not truth." She set aside one page. "The village has requested a security assessment of this breach. I will not make a finding against you without evidence. I also cannot certify that the block is safe."
 
-When he had gone Masanori sat on, looking at the table. The room still smelled of Iori's paper, dry and faintly of camphor, and Masanori's breath whistled once through his teeth, an old habit, quickly smothered.
+When she had gone Masanori sat on, looking at the table. The room still smelled of Iori's paper, dry and faintly of camphor, and Masanori's breath whistled once through his teeth, an old habit, quickly smothered.
 
 "Wing duty," he said at last. "The night desk. It ends on the ninetieth."
 
 "Sir, I'm the steadiest man you have."
 
-"You are. That is why it is a loss." He did not look up. "And why I would like to know whether I have been giving the key to the wrong man for a quarter of a year."
+"You're a good officer. Or you were. Day duty from the ninetieth onward, and no unsupervised night duties. Until we have answers, I won't have either of us pretending this is normal."
 
 ***
 
@@ -180,11 +180,11 @@ It happened while Kaito was fixing the third chamber's lamp bracket. Rei walked 
 
 "Don't," Kaito said.
 
-"I have only been told what this is," Rei said, to the ladder. "I have not been told what I am for."
+"I've had enough of this room. Let me talk to someone outside." Rei did not look back.
 
 He began to climb.
 
-Kaito did not shout. He had not meant to.
+Kaito did not shout. He hadn't meant to use anything beyond his voice.
 
 The sound came out of him from somewhere below the throat, a flat, enormous bellow that rolled through the clay and rang off the posts. Rei's hand slipped from the rung and he went down on his knees. Across the chamber Genzō dropped as well, claws out against his will and teeth showing, two grown men struck down at a distance by a single note.
 
@@ -202,7 +202,7 @@ The dog barked for another minute and gave up.
 
 Rei was the first to get up. He brushed the clay from his knees as if it were an ordinary tumble and looked at the claws on his own hands, which were already sliding back.
 
-"That," he said, "was not in your report."
+"Well. That's new." He looked at Kaito, then at the ladder. "Does that happen every time you lose your temper?"
 
 "I didn't know it was there."
 

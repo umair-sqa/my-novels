@@ -49,4 +49,4 @@ R01 recognition Ch3; R02/03 Ch8–9; R04 Ch10; R07 Ch11–12; R05 carried Arc2 D
 
 ---
 
-Chapter 1 complete; later chapter plans remain unchanged and unexecuted.
+Chapters 1–12 drafted and developmentally revised; previous lock superseded, current candidate pending independent editorial QA and author release. Major outcomes and dates unchanged.

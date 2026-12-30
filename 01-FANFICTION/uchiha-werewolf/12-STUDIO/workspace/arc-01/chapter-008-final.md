@@ -4,11 +4,11 @@ The plank door of the first chamber had split from top to bottom on the night of
 
 Kaito stood in front of it at dawn on the ninety-sixth day, with the lamp low in his hand, and counted the cracks. Five claw gouges from the old nights. Eleven new ones. A seam of pale wood ran down the middle where the planks had been forced apart and had sprung back, like a jaw that had been opened too far and could not quite close.
 
-He had spent the night with his back against the bar and his voice gone to gravel, drawing the worst of the pain out of two men in turn, hand to wrist, whenever the beating on the wood let him cross the floor.
+Five nights earlier, during the fourth moon, the struggle had left his voice ragged and Rei injured. The men were recovering from repeated strain. The damage still sat in front of him.
 
 He had listened at the vent for a dog. The lane above had stayed quiet, and the old man next door had not called down about any drain.
 
-Behind him Rei Senda sat against the wall with his ribs strapped in torn linen. Genzō Kuroda sat at the far end, turning his left hand over and over, as if it belonged to someone he had lent it to.
+Behind him Rei Senda sat against the wall with his ribs sore from a recent strain. Genzō Kuroda sat at the far end, turning his left hand over and over, as if it belonged to someone he had lent it to.
 
 "Four moons," Rei said. His voice was dry and slow, the voice of a man reading a bill. "A door built for one. Two of us in one room, you at the door, and nobody to hold us but your voice, which you have now spent twice. I would like to know whether we are depending on luck."
 
@@ -24,7 +24,7 @@ Kaito did not answer. The day book lay on a desk in the holding block, a mile aw
 
 *Day 94. Furuya Nao, aged 24. Clerk at a grain merchant's. False entry in a ledger. Awaiting hearing. Cell four.*
 
-It was a small charge. It would end in a fine, or a month, or an apology on a clerk's desk. Nobody who wrote it down had ever expected to see her again.
+It was a small charge. It would end in a fine, or a month, or an apology on a clerk's desk. Nobody who wrote it down had expected her to disappear.
 
 ---
 
@@ -56,11 +56,13 @@ Masanori took out his pen and corrected the entry. He did not look at Kaito, and
 
 Kaito walked on to cell five with his face composed and his mind running in the plain, cold channel it had always used for work.
 
-A person who would not shorten her own sentence for a false date. A person with no killing in her history. A person with a mother and a brother in the east ward, whom she had named, without being asked, as the people who would be waiting.
+A person willing to risk a longer detention to correct a date. The case record showed no violent history, although it could never establish everything she had done. A person with a mother and a brother in the east ward, whom she had named, without being asked, as the people who would be waiting.
 
 It was exactly the person he needed, and he knew it.
 
-He tried to find a reason that was not the one he had already found. He could not. A colour that appeared in a killer told him very little if every subject had killed.
+There was a way out of it. He could stop now, and accept that his evidence was incomplete. He imagined finding another answer among ordinary shinobi lore. Then he remembered the coming war and how useless he had been during the moon. He had begun to resent anyone who made him wait for certainty.
+
+He knew he was targeting somebody who had never hurt anyone. This time the argument about a condemned sentence was unavailable. He proceeded anyway.
 
 Genzō had come up blue. Rei had come up blue. His own eyes, in the mirror, had burned a flat crimson twice. Three samples, and every explanation he could build for them leaned on the same missing piece. The clean way to find it was to change a single thing.
 
@@ -70,7 +72,7 @@ He signed the count at the end of the wing with a steady hand. The steadiness fr
 
 ---
 
-On the hundred and first day she was in the third chamber with the lamp on the floor and her back to the post, awake and silent, and she looked at him as she had looked at the bars.
+On the hundred and first day Nao was in the shelter. She had demanded an explanation until her throat was sore, and he had none she would accept.
 
 "I did not agree to this," said Nao.
 
@@ -78,11 +80,11 @@ On the hundred and first day she was in the third chamber with the lamp on the f
 
 "Then you should say so, at least."
 
-He said so. It was true, and it made no difference to anything that followed. The bite was brief, and she did not scream. She made a short, level sound through her teeth, as if a figure had refused to add up, and then she went white and sat down very slowly on the clay.
+He said so. It was true, and it made no difference to anything that followed. The bite was brief, and she did not scream. She gasped and backed away from him. "Get away from me."
 
 The fever took three days, and it was kinder to her than it had been to the men.
 
-Kaito sat through it in the cold with a cloth and a basin. Genzō brought water without being asked and stood outside the door.
+Kaito sat through it in the cold with a cloth and a basin. Genzō brought water and offered it to her. She would not touch it while Kaito was there. Genzō told Kaito to leave the room. Kaito did, and discovered the difference between being able to command someone and being trusted by them.
 
 Twice, when her breath went ragged and her fingers dug into the clay, Kaito took her wrist and drew the pain up into his own arm, cold and dark, and sat afterward with his hand shaking on his knee until the tremor passed.
 
@@ -130,13 +132,13 @@ Kaito sat with the old man on the hundred and sixth day and let the game go on w
 
 "Which eye?"
 
-"Ours." Kaito kept his hands flat on his knees. "Have you ever seen it turn red without the marks? A flat red, with no tomoe and no change in the pupil. The colour by itself."
+"Ours." Kaito kept his hands flat on his knees. "Have you ever seen it turn red without the marks? Red, but the marks gone. Suppose the whites changed too. Could that still be the Sharingan?"
 
 Tadayoshi did not answer at once. He reached for his tea, and his hand closed on the air an inch to the left of the cup. He corrected it without a flicker, as if he had meant it, and drank.
 
-"That would not be the clan eye," he said at last. "The clan eye shows its marks or it shows nothing. I have seen it in the dark, in the rain, and in a man's last hour. I have never seen it come without them." He turned the cup in his fingers. "Whatever you have seen, it is something else."
+"I've never seen the Sharingan do that," he said. "The tomoe are part of the eye. You would need to ask a physician about anything else. Is this about someone at the block?" He turned the cup in his fingers. "Whatever you have seen, it is something else."
 
-"Something else."
+"Possibly. I wanted to rule it out."
 
 "You will tell me what it is when you want to." The old man set the cup down. In the lamplight his own eyes were pale and a little unfocused, and they rested on a point beside Kaito's shoulder. "Your move. Or is the question still sitting on the board?"
 
@@ -164,7 +166,7 @@ Kaito sat on the stair with the notebook open on his knee. Rei had come up besid
 
 "No."
 
-"Good. One of us ought to keep to the facts." He breathed out, carefully, around the strapped ribs. "There is only one question left, and I am sure you have noticed it. You know what makes a blue. You do not know what it takes to make her one."
+"Good. One of us ought to keep to the facts." He breathed out, carefully, around his sore ribs. "You've got a difference. That is all. If you're thinking about making her prove it, stop. She's a person. She doesn't owe you an answer."
 
 Kaito looked at the page.
 

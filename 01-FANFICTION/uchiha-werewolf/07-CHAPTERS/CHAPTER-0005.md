@@ -14,7 +14,11 @@ He had never taught anything in his previous life except new hires how to read a
 
 You found the first small wrong thing and named it. Then you waited for the person to find the second one alone. Within the hour the lines had straightened. A girl with a missing front tooth had stopped gripping with her thumb, and a heavy boy at the end had discovered that his feet did most of the work.
 
-Kaito demonstrated nothing. He found that a teacher who demonstrates nothing is credited with knowing a great deal, and that this was a dangerous thing to be credited with. Rain ran down the shed's one window in long grey strings.
+When one boy's chakra surged prematurely, Kaito caught the practice blade before it reached the girl beside him. The oak creaked in his grip.
+
+"Hands off your chakra until I tell you," he snapped. "You're training together. Stop trying to beat the person on your own side."
+
+Sōma rubbed the girl's shoulder and told her to keep her chin up. Kaito had taught the movement; Sōma understood the children. Rain ran down the shed's one window in long grey strings.
 
 He kept his own movements slow and plain, almost clumsy. It was harder than any bout. His body wanted to show them what a draw could be, and he held it back the way a man holds a dog on a leash.
 
@@ -44,15 +48,13 @@ Kaito looked out at the rain. It was a good rain, a heavy one, and every drop of
 
 ***
 
-The apothecary in the east market kept dried roots in jars along the back wall, each with a paper label and a warning in red ink. Kaito walked past them twice before he bought anything.
+At the east market, Kaito recognized the name of a medicinal herb from the old werewolf stories: wolfsbane. He had no idea whether this world's plant was the same thing.
 
 He had held off for more than forty days. Of everything he remembered, the plant was the cleanest test, because the story that named it was plain about what it did.
 
 It weakened a creature of the moon. If the story was right, a little of it would drag him down and he would know which telling he was living in. If it was wrong, he would learn that too, and cheaply. He told himself the second part twice on the walk home.
 
-He did not say the plant's name aloud at the stall. He asked for a root sold for liniments, paid, and walked home with it in a twist of paper. The stallholder, a thin woman with ink on her cuffs, told him to wash his hands afterward and not to give it to children, and he said he had no children.
-
-What he did next, he did once, in the shelter, with a sand glass and a bucket and the inner door open behind him. He wrote nothing of it down.
+He tested its effect once. No familiar chakra technique could tell him what would happen to the thing inside his body. He had taken a risk he would never have permitted a trainee to take.
 
 The bitterness came first, flat and metallic on the back of his tongue. Then it was as if somebody had taken a cloth off the world.
 
@@ -70,7 +72,7 @@ Plain observations, then. The plant did not weaken him. It did the opposite, for
 
 So the story had been wrong about the plant, or he was living in a different story. He could not tell which.
 
-The telling with the blue eyes had never mentioned the plant at all. The one in which colour followed deeds had mentioned it only as a thing that burned. He laid them side by side in his head like three maps of the same river, and no two of them agreed about where the water went.
+Underworld remained a poor fit after silver failed. The other stories were imperfect too. Kaito had to stop mistaking the rules of entertainment for observed facts.
 
 He slept for most of a day. For the rest of that evening his hands would not close around a cup, and he drank from the dipper in the water jar like a sick horse, bent double on the kitchen floor with the shutters closed. When he woke the next morning, the sun had gone round the vent. The duty bell at the holding block had rung twice without him.
 
@@ -82,7 +84,9 @@ At noon on the third day he walked into the block with his sleeves pulled down a
 
 "A bad stomach."
 
-"Sōma covered for you. Thank him in a way he'll understand." The pen moved. "You have a fortnight before the next bad stomach. I recommend using it well."
+"Sōma covered for you. Thank him. If you're ill again you report to the clinic, understood?"
+
+Sōma caught him outside. "Next time you owe me dinner. Actual dinner. I don't want another lecture on my grip."
 
 ***
 
@@ -92,7 +96,7 @@ On the fifty-second day a packet came from Iori Kameda's office, sealed in the s
 
 The paper was not long, and Masanori did not sit while Kaito read it. The old knee clicked once, and the old man shifted his weight off it.
 
-The review had finished its general reading of the holding block's records and now asked that every officer with cell access supply a written reason for each sign-out beyond the district boundary during the review period. Dated, signed, and attached to the register page.
+The review had begun narrowing its general reading of the holding block's records and now asked that every officer with cell access supply a written reason for each sign-out beyond the district boundary during the review period. Dated, signed, and attached to the register page.
 
 Masanori set two blank sheets on the desk.
 
@@ -172,6 +176,8 @@ He did not wait for Kaito to say whether that was true. He turned and went back 
 
 At the end of the shift he looked at the calendar on the wall by the desk. Someone had marked the full moon in small pencil, as the clerks did, for the convenience of the night staff. Nobody in this building would be surprised that the corridor grew restless on those nights.
 
-Nobody here would be surprised if a prisoner went missing, either, said a cold voice in his head, and he got up and walked the length of the wing to put it behind him.
+He could keep studying his own body, or admit to a physician what he had become. He pictured the district's children and the war he remembered. He wanted the strength to change it before another generation was sent to die.
+
+Then he looked at the prisoner. He could hear the man's heart. That was a human being, whatever the verdict had said. Kaito walked away from the bars, but the thought followed him.
 
 The moon was two days off.

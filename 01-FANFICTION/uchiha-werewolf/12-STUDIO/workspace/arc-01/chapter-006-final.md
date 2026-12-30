@@ -10,9 +10,9 @@ The door was whole. The bar had held, and the gouges across the planks were deep
 
 So the Anchor could be trained. That was a finding. One body, three nights, a rising line on a page. It was also a thread, and a thread could break.
 
-He thought about what a man needs to understand a thing he cannot see. A second sample. A way to hold the variable still and watch what it did. In his old work the answer had always been a second machine, powered from the same bench, in the same room.
+He could continue testing himself. He could ask a physician for help, or admit to Tadayoshi that the body had changed. The thought of a physician examining him brought an uglier thought with it: the village might claim the discovery before he understood it.
 
-He made himself stop there. He knew where the next sentence led, and what kind of man stood at the end of it.
+It was easier to imagine the village as an enemy than to face his ignorance. If the Bite worked, he could understand a pack. If it failed, someone else would pay. He knew that perfectly well.
 
 He went up the ladder and washed and went back to work. He had traded the night of the moon to Sōma for two of his own, and the debt came due tonight. On the night desk the lamp swung gently from its chain. At the end of the row, in cell nine, a heart he knew was beating slow and even, counting.
 
@@ -20,17 +20,15 @@ A man condemned for killing. Awaiting disposition, which meant waiting to be put
 
 It was an argument. He heard it for what it was. It was the kind that always seemed sound until you said it aloud to the person it was about.
 
-He chose the night the way he chose everything, by reducing it to a question. Not the full moon, when anything he did would be drowned in the thing he could not control. A night two days past it, with the moon already ragged at one edge. If the change could pass without the moon, he would learn it. If it could not, he would learn that too.
+He turned the page, then closed it. He had a choice. He convinced himself that a condemned man had less to lose than anyone living in the district. Repeating it would never make it true.
 
-He told himself that this was the reason. He turned the page and entered the evening meal.
+For the first time since arriving, he wanted his old life back. He would have despised anyone who made this decision there.
 
 ***
 
 What happened between the night desk and the shelter on the sixty-fourth day, Kaito never afterward set down in words. He told himself it was because he wanted no record. That was true. It was also true that he did not want to look.
 
-There was a count at the first hour, and he made it. There was a long walk under a moon two nights past its fullness, low and lopsided over the roofs.
-
-Then there was a door, the third and innermost of the chambers he had dug, and a lamp set on a ledge, and a man on the clay floor with his back against the wall, awake and watching with a wide, steady look.
+On Day 64, Genzō was in the shelter, awake and watching him. The man had been taken unlawfully. Whatever excuses Kaito had prepared sounded ridiculous now that he stood face to face with him.
 
 Genzō Kuroda was thirty-five and broad through the shoulders, with an old scar from the corner of his mouth to his ear. His hands lay open on his knees. He was untied.
 
@@ -52,7 +50,7 @@ Kaito sat down across from him on the clay, with the light between them. He had 
 
 Genzō was silent for a while. Somewhere in the clay a single drop fell from the vent pipe into a pan.
 
-"Then you're offering me a price, and I'd like to hear it before I agree to anything." He turned one hand over.
+"So don't call it a deal." Genzō rubbed his jaw. "You've got me here. At least listen to what I want."
 
 "I have a brother. Younger. He keeps a stall in the northern town where they took me, and as far as I know he thinks I'm still at the border post. I want to know he's alive. I want somebody to tell him I was moved and that I'm well. That's all."
 
@@ -62,23 +60,23 @@ Genzō was silent for a while. Somewhere in the clay a single drop fell from the
 
 "I won't promise what I can't see."
 
-"No." Genzō gave him a long, level look. "That's the first honest thing you've said. Do it, then. I'd rather have this over than hear you lie about it."
+"Then try. Spare me the talk about how decent you've been." Genzō turned his face away. "Get it over with."
 
 Kaito made no speech. He had decided in the corridor that he would not.
 
-His hands were steady. He took the man's forearm and turned it, and something in him that had been waiting since the forest answered. He felt the shape of his own mouth change, the long ache and the sudden fullness, and then the bite was quick and deep and the taste in his mouth was copper and heat.
+Something in him answered his intent. The partial shift came unevenly, an ache in his jaw and teeth that lengthened before he could decide how to control them. The Bite itself was brief.
 
 Genzō made one short sound. His whole body went rigid, and then his head went back against the wall.
 
 Kaito sat back and wiped his mouth. The lamp swayed. In the sudden quiet he could hear both their hearts, his own slow and Genzō's racing. A heartbeat later he heard something he could not name, as though the two were briefly set to the same rhythm, one a little behind the other, like a bell and its echo.
 
-He stayed until the shaking began. He left water, a bucket and the lamp turned low, barred the door from outside, and was back at the desk before the third count.
+He stayed until the shaking began. His hands would not stop trembling when he returned to work. A successful transformation would never make this a lawful act.
 
 ***
 
 The day staff found the cell at dawn, and by the time the bell rang for the morning meal the whole block knew.
 
-Masanori called every officer on duty into the reception hall and stood before them with the transfer book open in his hands. His knee clicked. His voice was very level.
+Masanori called every officer on duty into the reception hall and stood before them with the transfer book open in his hands. He planted both feet before addressing them.
 
 "Cell nine was occupied at the evening count on the sixty-third. It was empty at the small hours on the sixty-fourth. Every officer who held a key or a pen that night will account for it in writing, and the block will be closed to visitors until we have an answer."
 
@@ -90,15 +88,15 @@ Nobody moved. Sōma stood against the wall with his mouth slightly open, and Kai
 
 It took the rest of the day. The cells were searched and the passages measured. A runner went north to the border post to ask whether the man had been moved. A clerk from Iori Kameda's office arrived at noon with a case of papers and sat at the end of the long table writing in a small, cramped hand.
 
-Kaito gave his statement standing. He had been on the desk. He had made the count at the first hour and the second. He had seen nothing at the second that he had not seen at the first.
+Kaito gave his statement standing. He had been assigned to the desk. He offered a false account of his shift and saw the clerk pause over it.
 
 The clerk looked up.
 
 "You are certain."
 
-"I made the count I was asked to make."
+"That's my statement."
 
-It was not quite a lie. It was the kind of sentence a careful man built when he had nothing true to stand on, and he heard the clerk's pen note how carefully it had been built.
+The clerk wrote the words down. Kaito had put another person's good name at risk and left the staff to explain his crime.
 
 Afterward Masanori kept him in the room.
 

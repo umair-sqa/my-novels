@@ -6,11 +6,13 @@ He tugged the cloth free and looked again at the paper on the low table beside h
 
 *Day duty. Holding block. Uchiha Kaito.*
 
-Until waking in this house before dawn, he had never been called that.
+Until that morning, he had never been called that.
 
 A broom scraped against the street outside. Whoever wore this uniform was expected at work, and somebody would come looking for him if he failed to report.
 
-He fastened his vest. His hands found the straps without hesitation.
+He fastened his vest. His hands found the straps without hesitation. A kunai pouch went onto his thigh. He checked the blade against his thumb and knew its balance before he could remember the last time it had been drawn.
+
+A stranger's body knew how to kill.
 
 In his previous life, he investigated why machines and software failed. In the time since waking, he had found plenty of records in this house. None explained how a twenty-nine-year-old man from another world had ended up in the body of a twenty-seven-year-old shinobi.
 
@@ -144,7 +146,9 @@ On his way home, Kaito bought rice and a notebook. He recorded names and obligat
 
 The dated documents at home placed him in the Third Hokage's early administration, or so he thought. The great war he remembered as the second had yet to begin. If the scraps of history were correct, there might be a year or a year and a half before it became unavoidable. There was no date he trusted enough to write down.
 
-And the destruction of the Uchiha, if that future still awaited them, belonged much further ahead.
+And the destruction of the Uchiha, if that future still awaited them, belonged much further ahead. He had watched that story from a sofa, safe enough to argue about which side had been right. Today the baker who had sold him rice wore the clan fan on her apron. Two children with the same emblem had chased each other past his knees.
+
+He could leave. They couldn't all follow him.
 
 He shut the notebook when he heard someone pass his window. No reason to leave even his ordinary notes lying open.
 
@@ -286,7 +290,9 @@ His first instinct had been to leave Konoha. He possessed a shinobi's training n
 
 Upstairs, tomorrow's duty schedule lay next to a packet of rice crackers and the length of string he had used to measure a table.
 
-He would stay for now. Go to work, return to Tadayoshi's house and learn what it meant to be an Uchiha here before trying to decide the clan's fate.
+He would stay for now. Go to work, return to Tadayoshi's house and learn what it meant to be an Uchiha here before trying to decide the clan's fate. He wasn't a savior. He had barely made it through a shift without exposing himself.
+
+But he could learn. That much belonged to him.
 
 He rose to put the blanket back on its shelf.
 

@@ -1,10 +1,8 @@
 # Chapter 11: Nothing in the Ash
 
-On the hundred and forty-third day Kaito spent the whole afternoon on his knees in the third chamber with a bucket and a trowel, laying a line of grey ash across the clay.
+On Day 143 Kaito brought mountain ash to the shelter. He remembered a barrier from the old stories, and the last moon's injuries had made the question urgent.
 
-He had burned the wood himself, at the edge of the forest where nobody came, a bundle of branches from a tree the old stories named and the Reserve's own foresters would have called a weed. It had burned white and left a fine dust, soft as flour. He had carried it down the ladder in a cloth.
-
-Now he poured it out in a circle two paces across, unbroken, and pressed the edges with the flat of the trowel until the line was as straight as a rule.
+He wanted an alternative to fighting the two Betas every moon. The ash was an uncertain theory, and Rei made sure he heard exactly what he thought of it.
 
 There were three tellings of the thing he had become, and he had gone over them so often that they had worn smooth. One said that the curse lived only in killers and could be fenced by a ring of this ash. One said that silver burned the wolf. The third said that the eyes showed what a man had done, and that the Alpha burned red.
 
@@ -12,7 +10,7 @@ The third had been right about the colours. The second had been wrong about silv
 
 Now he had a reason to find out.
 
-Rei watched from the ladder with his arms crossed. "A ring of burned wood," he said, "is a ring of burned wood."
+Rei watched from the ladder with his arms crossed. "You brought us firewood dust?" Rei pointed at the floor. "Terrific. What happens if that's all it is?"
 
 "Then it will do no harm."
 
@@ -26,9 +24,9 @@ Rei watched from the ladder with his arms crossed. "A ring of burned wood," he s
 
 "A man who needs it to work will find a way to be disappointed." Rei turned his head. "Furuya, tell him."
 
-Nao Furuya sat against the far post with her eyes lowered and said nothing. She had not spoken to Kaito in thirty days. She spoke to Rei sometimes, quietly, in the corner by the door, and Kaito had learned to be somewhere else when she did.
+Nao Furuya sat against the far post with her eyes lowered and said nothing. She had barely spoken to Kaito since Genzō's death. She spoke to Rei sometimes, quietly, in the corner by the door, and Kaito had learned to be somewhere else when she did.
 
-He set the trowel down. His hands were steady. They had been steadier since the hundred and thirty-second day, and he had stopped pretending not to notice.
+He stood up. His hands were steady. They had been steadier since the hundred and thirty-second day, and he had stopped pretending not to notice.
 
 ---
 
@@ -48,7 +46,7 @@ She tapped the margin with the end of her pen.
 
 "I would like to help," said Kaito.
 
-"I know you would. You have been very consistent." She lifted her eyes. "I have no accusation. I want that understood. I have a pattern, and I do not know what it is a pattern of."
+"I know you would. You have been very consistent." She lifted her eyes. "I have four unresolved disappearances and a security concern. The village's investigators have found no reliable location for the missing people. The review can establish the custody failures; the criminal inquiry remains a separate matter. I will not pretend these papers clear anyone."
 
 Nobody spoke. Down the hall a door opened and closed.
 
@@ -84,19 +82,19 @@ It came out as the Roar, the huge flat note that he had never yet used on purpos
 
 Both Betas dropped. Nao went down on one knee with her palms flat on the clay and her head bowed. Rei fell forward onto his hands, and the line of ash blew apart into a grey fog that hung in the lamplight and settled on all of them like snow.
 
-It took the whole night.
+It took the whole night. The first time Rei lunged, Kaito caught him and both fell against the wall. The second time Nao cried out, and his hold on the memory fractured. He could not form a useful seal with his hands occupied. Roaring cost him his voice; the effort tore at his concentration.
 
-He knew the hour only by the way the lamp sank. Twice he lost the thread and one of them lunged. Twice he caught it, with the plain brute strength he had paid for, and that now had to be paid for again.
+When the two Betas finally went still, he was scarcely able to stand. He had survived. He had not mastered them.
 
 He did not let either of them reach the door. He did not let either of them reach each other. When the grey came into the vent at last he lay on the clay with a Beta on either side of him, breathing, alive.
 
-It was the first night in five months he had held entirely by himself. He had not wanted to learn it that way.
+It was the first night in five months he had held entirely by himself. He had not wanted to learn it that way. When dawn came, his hands shook too badly to form a steady seal. The greater output had carried a real cost; whatever the harvest had changed was still settling.
 
 Nao had pulled herself up against the post. She was grey to the eyes with the settled ash and she did not look at him. She looked at the smear on the floor, and then, very slowly, at Rei, who lay on his side with one arm flung out.
 
 "Is he breathing?" she said.
 
-It was the first thing she had said to Kaito in thirty-seven days, and she had not said his name.
+It was the first thing she had said to Kaito in weeks, and she had not said his name.
 
 "Yes."
 
@@ -118,7 +116,7 @@ He had been at the reception desk since before the lamps were lit. Iori Kameda s
 
 He drew a slow breath.
 
-"I do not know where he is. I have been told not to ask, and I have not asked, and that is a thing I will answer for."
+"I do not know where he is. I cannot answer for facts I couldn't establish. I will answer for my own supervision."
 
 Iori said nothing for a moment. Then she picked up the page, and folded it once, and gave it to the clerk.
 
@@ -150,11 +148,13 @@ Sōma's notice came the same afternoon, in a sealed slip carried by a runner. He
 
 "It is a posting for a man who traded shifts and did not ask."
 
-"Yes." Sōma folded the slip. "It is also the end of my place on the roster, and the clan's good opinion, and a girl I had my eye on." His mouth twisted, quickly, and was still. "I knew what I was doing. I will not pretend I did not. Do not make a speech."
+"Three years!" Sōma folded the slip. "My mother will have to hear it from me. At least the pay is better. Don't give me that look. I got the field posting I wanted, didn't I?"
+
+He struck his fist against his thigh. "Next time someone asks me to cover a shift, I'm asking why."
 
 "I have a letter," said Kaito.
 
-He had written it the night before, in the kitchen, with the lamp turned low. It was short. It said that Kuroda Genzō of the south block had died on the thirty-second night of his confinement. It said that he had asked that his brother be told he had not forgotten him. It left out how, and it left out who, and every sentence in it was true.
+He had written it the night before, in the kitchen, with the lamp turned low. It was short. It said that Kuroda Genzō of the south block had died on Day 132. It said that he had asked that his brother be told he had not forgotten him. It left out how, and it left out who, and every sentence in it was true.
 
 He put it into Sōma's hand. Sōma looked at the name on the outside.
 

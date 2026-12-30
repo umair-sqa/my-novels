@@ -1,6 +1,6 @@
 # 10 — Character development ledger
 
-Baseline labels/confidence match §02; all are provisional, no chapters recorded. Development events below are targets only, not evidence of durable change.
+Baseline labels/confidence match §02; all type labels remain provisional; planned targets are distinct from candidate observations below.
 
 | Character | Exact type | Baseline / stress response | Intended test / stable trait |
 |---|---|---|---|
@@ -34,55 +34,21 @@ Baseline labels/confidence match §02; all are provisional, no chapters recorded
 
 All provisional type labels require earned scene evidence. Unborn or non-operational characters are excluded from current cast.
 
-Ledger update rule: prior pattern → chapter/scene pressure → choice → consequence → repeated observed behaviour; record SITUATIONAL/PROVISIONAL/DURABLE/REVERSED only after manuscript evidence. Type changes require author approval and matching §02 amendment. No completed development, reassessment or canon fidelity verdict yet.
+Ledger update rule: prior pattern → chapter/scene pressure → choice → consequence → repeated observed behaviour; record SITUATIONAL/PROVISIONAL/DURABLE/REVERSED only after manuscript evidence. Type changes require author approval and matching §02 amendment. No reassessment or independent canon fidelity verdict.
 
 ---
 
-## Chapter 1 verified observations (Last Locked Chapter: 001)
-| Person | Evidence | Disposition |
+## Ch1–12 candidate development evidence
+| Person | Baseline → trigger → choice → consequence | Classification |
 |---|---|---|
-| Kaito | Requests prior entry; keeps dangerous foreknowledge mental; measures loose table leg and commits to return; stays for now | SITUATIONAL, no durable development |
-| Masanori | Requires dated corrections; notices exhaustion; advises physician | Baseline confirmed, concern only |
-| Sōma | Complains about assignment, corrects grip, obeys instruction, seeks bout | Baseline confirmed; no durable change |
-| Tadayoshi | Tea ritual, table promise, unfinished game; asks after health | Baseline confirmed; no durable change |
-| Iori | Name on independent notice only | Offstage, personality not verified |
-| All others | Not present | No evidence; no change |
-Matches section 02. Planned changes remain projections.
-
-## Chapter 2 verified observations
-| Person | Evidence | Disposition |
-|---|---|---|
-| Kaito | Lists constraints before choosing the reserve, counts turnings, signs in and out, flees the lantern | Investigator confirmed; SITUATIONAL only |
-| Masanori | Binds him to the register, funeral line, taps desk | Rule-follower confirmed |
-| Gate attendant | Practical kindness | Incidental |
-Matches section 02.
-
-## Chapter 3 verified observations
-Kaito: private, measured testing; mundane notes only; holds a doubtful hypothesis (SITUATIONAL). Masanori: protective through procedure (CONFIRMED). Yui: cautious conditional speech, consent first (CONFIRMED). Sōma: eager (CONFIRMED). Matches `02`.
-
-## Chapter 4 verified observations
-Kaito: measured, covert, plausible pretexts (situational). Sōma: real bout, grips lower, asks about leaving (CONFIRMED). Tadayoshi: gentle noticing (CONFIRMED). Masanori: writes the hour (CONFIRMED). Matches `02`.
-
-## Chapter 5 verified observations
-Kaito: delays risk, tests with safeguards, protects Tadayoshi (SITUATIONAL). Masanori: sees patterns, withholds (CONFIRMED). Sōma: covers for him (CONFIRMED). Genzō: blunt, counts by meals (CONFIRMED, first appearance). Matches `02`.
-
-## Chapter 6 verified observations
-Kaito: builds a flawed argument and makes the choice anyway (SITUATIONAL; moral cost visible). Genzō: orders his accounts, bargains, refuses gratitude (CONFIRMED). Masanori: writes the plain words (CONFIRMED). Sōma: frightened and honest (CONFIRMED). Matches `02`.
-
-## Chapter 7 verified observations
-Kaito: replicates, withholds, reports precisely (SITUATIONAL). Rei: dry questions, folds a scrap (CONFIRMED). Genzō: names the promise (CONFIRMED). Iori: reads for the figure that does not add up (CONFIRMED). Masanori: ends the night access (CONFIRMED). Matches `02`.
-
-## Chapter 8 verified observations
-Kaito: chooses a clean test on an unwilling subject (SITUATIONAL; line crossed knowingly). Nao: refuses to lie, corrects the book (CONFIRMED). Rei: reasons the pattern aloud (CONFIRMED). Genzō: silent at the naming (CONFIRMED). Masanori, Tadayoshi: baseline (CONFIRMED). Matches \`02\`.
-
-## Chapter 9 verified observations
-Kaito: coercion, named cowardice (SITUATIONAL). Nao: refusal and truth-telling (CONFIRMED). Rei: offers himself (CONFIRMED). Genzō: "Do not do it for us" (CONFIRMED). Masanori: chooses not to know (SITUATIONAL). Sōma: not asking (CONFIRMED). Matches \`02\`.
-
-## Chapter 10 verified observations
-Kaito: honest accounting that changes nothing; does the act himself (SITUATIONAL). Genzō: refuses to be spent (CONFIRMED). Masanori: holds the letters, spares the book (SITUATIONAL). Rei, Nao, Sōma consistent (CONFIRMED). Matches \`02\`.
-
-## Chapter 11 verified observations
-Kaito: tests a remedy, keeps a promise by proxy (CONFIRMED). Masanori: refuses to sign (CONFIRMED; development). Sōma: no questions (CONFIRMED). Iori: fair and exact (CONFIRMED). Rei, Nao consistent. Matches \`02\`.
-
-## Chapter 12 verified observations
-Kaito: honest answer, wrong belief (CONFIRMED). Tadayoshi: refusal of a cure at another's cost (CONFIRMED). Iori, Masanori, Rei, Nao consistent (CONFIRMED). Matches \`02\`.
+| Kaito | Evidence-first and domestic attachment (Ch1) → lunar control failure (Ch2–5) → knowingly rejects alternatives and chooses captive experimentation (Ch6/8), coercion (Ch9), harvest (Ch10) → gains power and loses trust; still cares for Elder (Ch12) | Repeated instrumentalism, PROVISIONAL durable drift; no type change |
+| Masanori | Procedure/loyalty (Ch1) → losses and suspect statements (Ch6–9) → forwards facts, refuses attestation despite professional cost (Ch11) | Reinforced integrity; no knowing complicity |
+| Sōma | Ambitious, jokes and wants field work (Ch1/4) → covers misses (Ch5) → challenges Kaito (Ch9), accepts posting with family concerns (Ch11) | PROVISIONAL boundary against blind loyalty |
+| Tadayoshi | Care and teaching (Ch1/4) → physical decline (Ch8/12) → explicitly refuses harmful cure | Reinforced autonomy; no consent granted |
+| Iori | Investigative fairness (Ch7) → records insufficient for attribution (Ch11/12) → refuses both unsupported accusation and clearance | Baseline reinforced |
+| Genzō | Survival/family bargain (Ch6) → cares for Nao and objects (Ch8/9) → refuses death (Ch10) | Death fixes consequence; no consent |
+| Rei | Skeptic, demands evidence (Ch7) → resists continued captivity and further test (Ch8/9) → cares for Nao, asks exit question (Ch12) | Survival and separate agency persist |
+| Nao | Honor-bound record correction (Ch8) → protests/forced killing (Ch9) → refuses absolution and misses hearing (Ch12) | Harm persists; no loyalty or automatic recovery |
+| Muro | Grudge-holder believes account ignored (Ch9) → dies involuntarily | Incidental on-page development; baseline unchanged |
+| Yui | Cautious examination (Ch3) → conditional follow-up | Baseline unchanged |
+All other profiles offstage; no unsupported change. Independent personality pass pending.

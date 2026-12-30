@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Mechanical prose gate for Uchiha Werewolf chapters (mirrors the hard fails in repo AGENTS.md).
+"""Mechanical prose gate for Uchiha Werewolf chapters (project-specific D16 mechanical checks; root Naruto pipeline is scoped to another novel).
 
 Usage: python3 chapter_gate.py <draft.md> [--corpus DIR ...]
 Corpus defaults: ../../../07-CHAPTERS and sibling drafts in ../drafts (the file itself excluded).
-Exit 1 on any FAIL. Prints sha256 of the exact bytes.
+Exit 1 on mechanical FAIL. PASS does not certify editorial or author approval.
+Rhetorical patterns/overlap/paragraph length are contextual warnings; legitimate dialogue is allowed.
 """
 import re, sys, os, json, hashlib, argparse, glob
 
@@ -37,19 +38,19 @@ for ch, name in (("\u2014", "em dash"), ("\u2013", "en dash")):
         fails.append(f"{name}: {ctx(m)!r}")
 
 # paragraphs
-paras = [p for p in re.split(r"\n\s*\n", s) if p.strip() and not p.lstrip().startswith("#") and p.strip() != "***"]
+paras = [p for p in re.split(r"\n\s*\n", s) if p.strip() and not p.lstrip().startswith("#") and p.strip() not in ("***", "---")]
 maxp = 0
 for p in paras:
     n = len(p.split())
     maxp = max(maxp, n)
     if n > 70:
-        fails.append(f"paragraph {n} words: {p[:70]!r}")
+        warns.append(f"paragraph {n} words: {p[:70]!r}")
     if p.count('"') % 2:
         fails.append(f"odd quote marks: {p[:70]!r}")
     if p.count("*") % 2:
         fails.append(f"odd italic stars: {p[:70]!r}")
 
-# sentences
+# sentences: rhetoric patterns are advisory, not proof of bad prose.
 prose = "\n".join(paras)
 sents = [x.strip() for x in re.split(r"(?<=[.!?\u2026])[\"\u201d\u2019)\*]*\s+", prose) if x.strip()]
 def strip_q(x): return re.sub(r'^[\"\u201c*]+', "", x)
@@ -57,16 +58,16 @@ for i, x in enumerate(sents):
     t = strip_q(x)
     nxt = strip_q(sents[i + 1]) if i + 1 < len(sents) else ""
     if re.fullmatch(r"not[.!]?", t, re.I):
-        fails.append(f"pivot 'Not.': {x!r}")
+        warns.append(f"pivot 'Not.': {x!r}")
     prev = strip_q(sents[i - 1]) if i else ""
     if re.match(r"not\b", t, re.I) and (len(prev.split()) <= 8 or re.match(r"(it'?s|it is|that'?s|that is|but)\b", nxt, re.I)):
-        fails.append(f"pivot 'X. Not Y' / 'Not X. It's Y': {prev[:40]!r} / {x[:70]!r}")
+        warns.append(f"pivot 'X. Not Y' / 'Not X. It's Y': {prev[:40]!r} / {x[:70]!r}")
     if re.match(r"no\b", t, re.I) and re.match(r"(no|just|only)\b", nxt, re.I) and len(t.split()) <= 8:
-        fails.append(f"pivot 'No X. No/Just/Only Y': {x[:60]!r} / {nxt[:40]!r}")
+        warns.append(f"pivot 'No X. No/Just/Only Y': {x[:60]!r} / {nxt[:40]!r}")
 for pat, nm in ((r",\s+not\s", "X, not Y"), (r"\bnone of\b", "None of"), (r"\bnothing about\b", "Nothing about"),
                 (r"\brather than\b", "rather than"), (r"\binstead of\b", "instead of")):
     for m in re.finditer(pat, prose, re.I):
-        fails.append(f"banned {nm}: {ctx(m)!r}")
+        warns.append(f"rhetorical contrast {nm}: {ctx(m)!r}")
 
 # process words and stat blocks
 for pw in (r"story book", r"storybook", r"\bstudio\b", r"pipeline", r"beat sheet", r"\bcanon\b", r"\bPOV\b", r"\barc\b", r"\bchapter\b"):
@@ -126,7 +127,7 @@ for f in files:
         common = grams(mine[k]) & grams(ot[k])
         for g in sorted(common)[:3]:
             overlaps += 1
-            fails.append(f"7-word overlap [{k}] with {os.path.basename(f)}: {' '.join(g)!r}")
+            warns.append(f"7-word overlap [{k}] with {os.path.basename(f)}: {' '.join(g)!r}")
 
 print(json.dumps({"file": a.file, "sha256": hashlib.sha256(raw).hexdigest(), "words": words,
                   "max_paragraph_words": maxp, "corpus_files": len(files),

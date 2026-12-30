@@ -72,7 +72,7 @@ She lit a lamp and moved it slowly past each pupil. Kaito held still. The light 
 
 "They react correctly. The irises are quite ordinary." She wrote for some time. "If you sleep badly, or if the fever returns, or if you notice anything about your sight or hearing, I would like you to come back. If you do not, I will assume nothing."
 
-He read her note upside down as she finished it. *Fatigue after exertion. No findings.*
+He read her note upside down as she finished it. *Fatigue after exertion. No wound on examination. Elevated temperature; follow-up if persistent.*
 
 It was the cleanest thing anyone had written about him since he arrived.
 
@@ -84,9 +84,9 @@ He had meant only to wash. The water was cold enough to ache. He bent over the b
 
 His whole body jerked upright. The lamp flared, the room sharpened to a clean white edge, and he found himself looking at the mirror.
 
-The eyes looking back were red.
+Black had flooded the whites of his eyes. A bright crimson iris surrounded each pupil.
 
-They were not the red he knew. His clan's eyes, in the stories, carried one to three small commas turning inside the iris. These had none. The iris was a flat, deep crimson, as if somebody had poured wine into the black. The pupil at its centre was perfectly round.
+They were not the red he knew. His clan's eyes, in the stories, carried one to three small commas turning inside the iris. These had none. The crimson was brighter than the familiar Sharingan. Beneath the washstand, his nails grated against the porcelain; their tips had darkened. Whatever this was, it had changed more than his eyes.
 
 He did not move. After a while the red began to cool at the rim, like metal leaving a forge, and the ordinary black came back.
 
@@ -94,7 +94,7 @@ Kaito wiped his face on his sleeve and made himself think in order.
 
 First, a clinic had examined him that afternoon and found nothing. Second, the change had come with a shock and had gone when the shock went. Third, he could do it again or he could not. A single sighting explained no cause.
 
-He closed his eyes and put himself back in the hollow with the three roots, the lantern on the platform, the two men and their breath. His pulse climbed. When he looked, the red was already there, and this time the colour came up through the iris from the outer edge, like water filling a bowl.
+He closed his eyes and put himself back in the hollow with the three roots, the lantern on the platform, the two men and their breath. His pulse climbed. When he looked, the crimson had returned and the whites of his eyes darkened. The change receded when he relaxed.
 
 He thought about the sword and the tea and the table with the loose leg. The red drained away.
 
@@ -110,19 +110,21 @@ He said it aloud once, under his breath. The word sounded foolish in a tiled roo
 
 But there had not been one story. There had been several, and they disagreed about nearly everything.
 
-In one, a curse fell only on those who had killed, and a certain plant weakened the cursed and a ring of ash held them in place. In another, the creatures had blue eyes and silver burned them. In a third, the colour of a wolf's eyes followed its deeds, and the strongest of them burned crimson.
+He remembered The Vampire Diaries, Underworld and Teen Wolf. One associated the curse with killing and a plant that weakened wolves; another supplied blue eyes and silver. The last gave eye color a meaning and crimson to the Alpha. None of those stories had needed to coexist with chakra.
+
+He could use them as hypotheses. Their contradictions mattered more than their similarities.
 
 He turned that last one over for a long time.
 
-Crimson. In that telling the strongest led a pack. He had no pack. He had a locked house, a notebook and a man with a bad knee. A leader with nobody to lead was only a title, and he had seen one red eye, once, in a mirror. A sample of one proves a case. A rule needs more.
+Crimson. In that telling the strongest led a pack. He had no pack. He had a locked house, a notebook and a man with a bad knee. A leader with nobody to lead was only a title, and he had seen his own changed eyes in a mirror. A sample of one proves a case. A rule needs more.
 
-His own clan offered a simpler answer. He was an Uchiha. The body he wore might have carried an awakening that his previous owner never completed, and what he had seen could be an eye straining toward the shape it was meant to take. A bleed, perhaps. The comma marks might come later.
+His own clan offered a simpler answer. He was an Uchiha. He tightened his focus and invoked the familiar eye. The whites returned and three tomoe settled around each red pupil. He recognized the difference immediately. This body already possessed a mature Sharingan. Could the wolf change be interfering with a bloodline he barely understood? He needed evidence.
 
-He did not believe it. He wrote it down in his head anyway, under the heading of things to test, and left the other heading blank.
+His own bloodline seemed a reasonable starting point, but he could not exclude an Alpha rank. He kept both possibilities open.
 
 In the notebook on the table he wrote only what a tired man in a rented life might write. *Sword form filed. Deduction, six months. Return coat. Kettle, replace. Market days: 32, 62, 91.*
 
-The last line was a calendar of moons, and it looked exactly like a shopping list.
+The dates gave him something solid to prepare for. He would have to live through the next moon before any theory mattered.
 
 ***
 
@@ -138,11 +140,7 @@ Everything else was worse. He took a clay cup from the shelf, meaning only to ho
 
 He swept them into a rag and tried a bowl, then a spoon, then the lamp itself. By the third evening he could lift a cup without breaking it, but only by thinking about each finger in turn, like a man learning to write with the wrong hand.
 
-Then there was the matter of the cut.
-
-He had put it off for three days. It was small and clean, the length of a fingernail across the pad of his left thumb, made with a kitchen knife that he washed first. He pressed the cloth against it and counted.
-
-By the ninth breath it had stopped bleeding. By the thirtieth the edges had drawn together. By the sixtieth there was a faint pink line, and when he rubbed the dried blood away with the cloth, the skin underneath was whole.
+The cut happened while he cleared the broken cup. A shard slid against his thumb. He reached automatically for a rag, but the bleeding stopped before he could unfold it. The skin drew together under his gaze. He washed away the blood and stared at an unbroken thumb.
 
 Kaito sat for a long time and looked at his thumb.
 
@@ -158,7 +156,7 @@ On the evening of the eighth day he climbed up to the kitchen with a list in his
 
 Strength was too much and would not steady. Heat in the hands was ordinary, only louder. Hearing went through earth. Wounds closed like cloth drawn shut. Eyes went red under stress and cooled again.
 
-He had one body, one set of observations and one night in the forest. It was not a science. It was a case file with a single case. He had also measured the table at last, with the string, and knotted the length into the corner of his sleeve for Tadayoshi.
+He had one body, one set of observations and one night in the forest. His reserve felt enormous; his control remained poor. If he could not modulate the chakra he released, even somebody watching a routine exercise might see there was something wrong. He had also measured the table at last, with the string, and knotted the length into the corner of his sleeve for Tadayoshi.
 
 The knock came while he was hanging the new kettle on its hook.
 

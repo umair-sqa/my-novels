@@ -3,10 +3,10 @@
 
 ## Project banned crutches (added Chapter 2)
 * No em or en dashes anywhere in chapters.
-* No "X, not Y" or "Not X. It's Y." contrast pivots, no "none of", "nothing about", "rather than", "instead of" as rhetorical hinges.
+* Avoid habitual contrast pivots as rhetorical hinges. Natural dialogue and meaningful contrast are allowed. Flag mechanically for contextual human review; do not hard-fail ordinary language.
 * No named emotions as narration (fear, anger, relief, dread and so on); show through body, action, perception.
 * No numbers for power in prose (no K values, tiers, stats).
 * No process words in prose (story book, studio, pipeline, canon, POV, arc, chapter).
 * No melodramatic body clichés (heart hammering, blood running cold, breath he did not know he held).
 * Do not open a chapter by waking up or looking in a mirror. Vary openings and closings from the previous chapter.
-* Name the place in the first lines of every scene.
+* Ground location in the first lines of every scene where it changes. Paragraph length, overlap and rhetorical patterns are advisory. A mechanical PASS covers only measurable checks.

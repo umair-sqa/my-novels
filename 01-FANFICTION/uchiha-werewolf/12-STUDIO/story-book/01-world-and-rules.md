@@ -169,42 +169,16 @@ Retain the source specifications [B] as author-facing target bands:
 - Institutional reaction: public proof forces regulation and countermeasure research; guard crime can destroy trust even if clan endorses his powers.
 - Residual blockers: exact canon chronology, source of authority and custody continuity in Arc 1, rules for MS gating, Spark/harvest edges and future EMS. These are author choices; not silently solved.
 
-## Chapter 2 world additions (Agent 07)
-South Gate of the training reserve: chain fence taller than two men, a hut with a lamp and a register, one old attendant at night; sign in and out; dawn is the cutoff before a runner is sent. Inside the reserve: a patrol platform with a lantern and two watchers; a very large snake near three great roots. Walk from the holding block to the South Gate about 40 minutes. No change to rules.
-
-## Chapter 3 world additions (Agent 07)
-Medical Corps clinic: low building behind the Hokage's offices; practitioners keep short written findings. Lost shinobi kit is charged against stipend in small deductions; the armoury issues replacements; a practice blade stands in meanwhile. Observed body effects (Kaito only): slow resting pulse, raised temperature after a moon, heavy hunger, healing of a shallow cut in about a minute, hearing through packed earth, strength exceeding fine control. No rule about eyes, silver or plants is established.
-
-## Author-review flags (open)
-* AF-01 (Ch3): human-form eye flash shown as flat crimson, no tomoe, no black sclera, in contrast to the shifted look in D05. Awaiting author confirmation.
-
-## Chapter 4 world additions (Agent 07)
-Silver: a plain ring held to skin and tongue for an hour, worn three days: no effect (Kaito only). Output tracks the lunar phase (stronger approaching full, sagging after). Partial shift: nails to claws with effort, eyes stay black. Moon #2 spent in a purpose-dug room; Anchor held four breaths. Places: east market silversmith, district granary wall, dry stream bed behind the district, timber seller. Shelter now: old room plus two chambers west, bar-and-plank inner door, second vent under the woodpile.
-* AF-02: shelter extended by hand digging, no new ability. AF-03: claws on Day 20 may be earlier than D04's "once controlled". Awaiting author confirmation.
-
-## Chapter 5 world additions (Agent 07)
-Plant effect (Kaito only): a bitter root sold at the east market for liniments gives a short surge of senses and strength, followed by sickness, shaking and a lost day. No dose or preparation stated. Review: officers with cell access must give written reasons for sign-outs beyond the district boundary. Custody wing: heavy door, short stair, long corridor, cells on the left, hanging lamp at the night desk, clerks pencil full moons on the calendar. Genzō held alone in cell nine, three bowls a day.
-
-## Chapter 6 world additions (Agent 07)
-A Bite works on a night two days past the full moon (Day 64). The bitten person has a three-day fever, vomiting and delirium; eyes appear electric blue at the fever's peak and are black and ordinary afterward. Kaito's teeth shift on demand for the Bite. A faint second pulse is felt by Kaito in the chest; first heard as a sound at the Bite. The Anchor held a minute on Moon #3. Block procedure: discrepancy found at the dawn count; every officer on the wing account in writing; block closed to visitors; a runner sent to the border post; Iori Kameda's clerk on site.
-* AF-04: teeth shift on Day 64 (after claws Day 20) before D04's "controlled". AF-05: Genzō's scar, younger brother, sandal stall in a northern town. Awaiting author confirmation.
-
-## Chapter 7 world additions (Agent 07)
-Pain Siphoning observed: drawn by touch from a feverish Bitten person; cold flow; dark lines up Kaito's forearm; tremor the next day. Roar observed: a raised voice from Kaito forces both Betas to their knees with claws and teeth out at a few paces. Second Bite (Day 79) repeats the pattern: fever three days, blue eyes at peak, black afterward. Review: scope widened after a second absence; every night staff entry since Day 57 to be reconstructed; interview room off the reception hall.
-* AF-06: Pain Siphoning and Roar appear without trained control. AF-07: Rei Senda rendered male. Awaiting author confirmation.
-
-## Chapter 8 world additions (Agent 07)
-Gold eyes appear at the peak of the fever in an unblooded subject (Nao); blue in killers. Moon #4 passed with three wolves; the double door split but held. Elder states crimson without marks is not the clan eye.
-* AF-07 (extended): Nao Furuya rendered female. AF-08: Elder's statement about the clan eye. Awaiting author confirmation.
-
-## Chapter 9 world additions (Agent 07)
-A direct killing by a gold Beta turns the eyes blue; coercion does not change the colour. Daichi Muro (P4) is never bitten and dies Day 113. Masanori chooses not to ask. AF-09: Kaito's reason for not killing himself (unknown effect on an Anchor holder) awaits author confirmation.
-
-## Chapter 10 world additions (Agent 07)
-Harvest observed: killing a Beta bitten more than one full cycle earlier yields a sharp rush, then a lower settled gain that keeps shifting for weeks. Genzō's brother Kuroda Kōji alive in the third town (stall at the east gate). The block holds undelivered letters for prisoners awaiting disposition. AF-10: harvest mechanic and its source story awaiting author confirmation.
-
-## Chapter 11 world additions (Agent 07)
-A ring of burned mountain-ash wood ash does not restrain a Beta on a full moon. Moon #6 held by Kaito alone with the Roar and his harvested strength; nobody dies. Review procedure: registry copy to the central office; senior officer asked to attest; board recommendation due Day 175. AF-11: Masanori's tenure, suspension, Sōma's posting and the board awaiting author confirmation.
-
-## Chapter 12 world additions (Agent 07)
-Elder's sight: a grey edge, worse in lamplight. Review recommendation (Day 175): Kaito removed from the custody wing, reassigned to the South Gate day roster under supervision; no finding of fault; the review stays open. Acting senior officer Takase.
+## Arc 1 revision candidate observations (not a new canon approval)
+- Ch2: first involuntary charcoal quadruped shift, no human seals or speech; fleeting tea/shogi Anchor; equipment lost and reported. Day 3–4.
+- Ch3: partial lupine eye change (dark sclera, crimson irises, absent tomoe), separate from an ordinary mature three-tomoe Sharingan. Power exceeds precision; burns a beam, breaks pottery, accidental thumb cut heals. Clinic notes elevated temperature and no wound on examination; follow-up conditional.
+- Ch4: silver has no observed special effect in Kaito. Partial claw change Day 20 is effortful and unreliable; no hybrid mastery. Existing shelter modestly extended into two adjoining spaces, finite cost and inadequate air; no extraordinary structural ability. Day 32 Anchor lasts four breaths.
+- Ch5: remembered fictional wolfsbane response differs; transient boost and severe crash, no permanent reserve change. Day 57 admission of Genzō; custody access remains official work only.
+- Ch6: Day 64 unlawful removal and ordinary Bite; partial teeth change instinctive, not mastered. Fever, blue eyes, tether. Day 62 moon held ~one minute; Anchor incomplete.
+- Ch7: second ordinary Bite Day 79; pain-siphoning first accidental then limited repeat with permission, nerve/shock relief only; Roar accidental, finite exertion and audible disturbance. Day 83 Iori interview, night duty ends Day 90; day duties remain under supervision. No absolute authority or legal immunity.
+- Ch8: fourth moon Day 91, observed aftermath Day 96; Rei sore following strain. Day 101 Nao turns; gold observed after fever. Elder only speaks to his experience of Sharingan and refers unknown change to physician. No new ocular law.
+- Ch9: convicted condemned killer Daichi Muro, 42, admitted Day 109, absent Day 111, dies Day 113; never bitten. Nao's direct killing confirms gold-to-blue irrespective of consent, not all edge cases as character knowledge. Masanori reports facts; not intentional accomplice.
+- Ch10: Genzō dies Day 132, 68 days after Day 64 Bite, qualifies for D09; surge temporary, gradual assimilation until Day 162. Only the author ledger assigns +0.225 K permanent native yield; neither rank multiplication nor premature settled gain.
+- Ch11: mountain ash fails Day 150; Roar and physical control exhausting, no fully mastered lunar shift. Masanori refuses attestation Day 153, suspended; Sōma receives northern posting and letter.
+- Ch12: Tadayoshi's visual decline motivates hypothetical healing only; no proven MS repair yet. Day 175 custody restriction and supervised South Gate day roster, review and criminal inquiry remain open. No verdict of innocence. Day 180 not yet reached.
+- Institutional details are bounded AU working implementation under D02, not manga claims. Iori's administrative jurisdiction differs from village criminal/security inquiry; no new sensor or omniscience. Pending author review of exact long-term postings and sanctions (AF-11).

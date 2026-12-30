@@ -1,8 +1,8 @@
 # Chapter 2: The First Moon
 
-By the third morning, the Police holding block had grown too loud.
+On his third morning in Konoha, Kaito broke the nib of his brush without noticing. The crack was louder than the bell calling the Police to duty.
 
-Kaito sat at the reception desk with a pen in his hand and listened to the rest of the building. A cell door shut at the far end of the corridor. Someone dragged a bucket over stone. Two rooms away a clerk turned pages, and every page sounded like cloth tearing.
+Kaito sat at the reception desk with a pen in his hand and listened to the rest of the building. A cell door shut at the far end of the corridor. Someone dragged a bucket over stone. A trainee landed on the roof above him. Kaito tracked the scrape of both sandals before remembering that ordinary people could hardly hear the landing.
 
 He had slept in pieces. Twice in the night he had woken with his heart running ahead of his breath, and both times he had looked at the calendar before he looked at anything else.
 
@@ -94,6 +94,8 @@ He stood on four legs. He knew it the way a man knows he has fallen, all at once
 
 He ran.
 
+A hand seal flashed through his mind. Fire. He tried to bring his forelegs together and stumbled shoulder-first into a root. The body would not make the shape. There was no familiar weapon in his reach, no technique he could call on with certainty.
+
 The forest tore past him in strips. A branch whipped his flank and he barely registered it. A small thing bolted from a bush and his jaws snapped on air where it had been. He did not decide to turn left at the stream. His legs turned him, and he went with them, because there was no one else in the body to argue.
 
 Something long and pale unrolled from the roots ahead.
@@ -136,7 +138,7 @@ He was naked. Strips of his vest hung from a bush a body's length away. One boot
 
 On his shoulder there was dried blood, a great deal of it, in a smear the size of a dinner plate. Underneath it the skin was smooth. He pressed it with two fingers and found no scar and no soreness, only a faint heat.
 
-*Fractures take hours,* said a part of his mind, with no idea why it knew.
+He pressed harder, searching for the swelling that should have followed a bite that deep. A shinobi could patch a wound with medical ninjutsu. He had never learned how, and he had been alone.
 
 He sat up too quickly and the forest swung. When it steadied he gathered what the bush offered, knotted two strips of vest into a loincloth and tied the split boot to his foot with a third. He found the stream by sound and washed his face and arms until the water ran clear.
 

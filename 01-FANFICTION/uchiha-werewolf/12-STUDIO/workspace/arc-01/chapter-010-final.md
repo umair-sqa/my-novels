@@ -4,21 +4,17 @@ The fifth moon had taken eleven hours and left the shelter standing, and Kaito d
 
 He sat in the kitchen on the hundred and twenty-ninth day with the shutters closed and the notebook flat under his hand. The window frame still rattled when he breathed in. Three Betas below him, and one voice, and a night in which every door had held, because Genzō Kuroda had thrown his own shoulder against the worst of the planks and kept them shut.
 
-It had not been luck. It had been a man deciding to carry a share of the load. Kaito knew precisely what that had cost, because he had added it to the ledger the next morning, in the small neat hand, under the heading he could no longer pretend was a heading about the work.
+It had not been luck. It had been a man deciding to carry a share of the load. Kaito knew what it had cost. Genzō had been limping ever since, and Rei had spent the morning helping him stand.
 
-There was an old story, and he had known it for longer than he had known any of these people.
-
-He had read it in another life, in the careless hours before sleep.
-
-He had forgotten the author and half the plot and kept only the shape. A man at the head of a pack grew in strength by taking a life from within it. The story had called the price a sacrifice, and the gain a gift, and had been written by someone who did not have to carry either.
+He remembered Teen Wolf, and the alpha who had gained power from his own pack. The fictional precedent was not evidence for this world. The mistake he had made with silver should have taught him that.
 
 He did not believe it. He examined it with the same patient suspicion he brought to every story, and he set out the facts as he had them.
 
 One, that his chest held three pulses that were not his own and had weighed on him since the first Bite. Two, that each Beta seemed to stand in him like a post in a wall, bearing a load.
 
-Three, that the old man's eyes were failing, that a war was coming in fifteen months, and that the shelter would not hold three wolves under another full moon.
+Three, that the old man's eyes were failing, that a war might come within the next year, and that the shelter would not hold three wolves under another full moon.
 
-Four, that the only Beta who had lived through more than one full cycle of the change was a convicted killer. He had asked for one small thing in sixty-five days, and had been refused it.
+Four, that the longest-established Beta, who had adapted to several moons was a convicted killer. He had asked for one small thing in sixty-five days, and had been refused it.
 
 He read the list through twice. Then he did what he had done in every hard case of his life. He asked whether he would still do it if he had to say it aloud.
 
@@ -64,7 +60,7 @@ Genzō went very still.
 
 "He is alive, and he is well enough to talk. He was waiting for a letter."
 
-For a long time Genzō said nothing at all. Then he lifted his head, and the lamp showed his eyes, blue and level and perfectly clear.
+Genzō rubbed his face with both hands. Then he lifted his head, and the lamp showed his eyes, blue and level and perfectly clear.
 
 "You did not bring this to me because you are kind."
 
@@ -84,7 +80,9 @@ Genzō listened to the end. Then he said, in the same level voice, "I did not as
 
 "I understand it."
 
-"No." Genzō rose slowly to his feet and stood up straight under the low ceiling. The lamp made a giant of him against the wall. "I think you understand it a great deal. That is why you came yourself, and did not send the woman." His mouth moved. "I was wrong about you. I thought you were a coward. A coward would have asked someone else."
+Genzō stood. "Don't give me that." His voice rose. "I helped hold that door. I helped the girl when she was sick. And now you walk in here to take my life?"
+
+He demanded to leave. Kaito refused. Genzō stepped away, jaw clenched.
 
 "Will you take him a letter?" Genzō asked suddenly. "Carry it yourself, and say it aloud. I would like it said that I did not forget him."
 
@@ -92,11 +90,7 @@ Genzō listened to the end. Then he said, in the same level voice, "I did not as
 
 "Do not say it." The big man looked down at him with a plain, tired courtesy. "I have heard you say it. Do it, or do not, and I will not be there to see which."
 
-He did not run. That was the thing that Kaito would remember, afterward, for longer than the rest. He stood where he was and let it come, and the only sound he made before the end was one more word, a name, said to the dark.
-
-Kaito used his voice, and then he used his hands.
-
-It was not long. There was the lamp, and the weight, and a silence in which the flame bent flat as though a window had opened.
+Genzō refused to surrender his life. Kaito would remember that after everything else had blurred. The man had wanted to live, and Kaito had chosen power over him.
 
 There was a pulse in his chest that had kept a steady beat for sixty-eight days. Now there was a hollow where it had been. Then, as he knelt with his palms flat on the clay, a heat came up out of the hollow and went through him from the soles of his feet to the roots of his hair.
 
@@ -114,7 +108,7 @@ On the third day it began to fall.
 
 The heat did not go. It sank, and settled, and became something heavier and quieter than it had been, a weight he could feel in his bones.
 
-He was stronger than he had been before, and the strength sat in him like a coat cut for someone else. He was nowhere near as strong as he had been on the night. And at the edges of it there was a slow tide that did not finish, which came and went, and brought a sick, ringing hunger at odd hours of the day.
+The initial rush subsided. A deeper change continued, uneven and exhausting. He could not yet distinguish permanent growth from the lingering surge. His technique was no better; a simple chakra-control exercise failed when his concentration slipped. He would have to wait for the new reserve to settle.
 
 Rei met him on the stair. He had eaten nothing that day, and he stood with his hand on the rail.
 
@@ -162,6 +156,6 @@ The corridor was silent. Somewhere beyond the wall a bucket scraped on stone, an
 
 A man had written seven times to a block that kept the letters in a box. A promise had gone unkept for sixty-five days, and it could have been kept in an afternoon.
 
-Kaito had sent a patrol to a stranger's market. He had never once gone twenty paces down his own corridor and asked.
+Kaito had asked Sōma to look in a distant town. He had never thought to ask about letters held at the block.
 
 He folded the last letter along its old crease, and he put it into his pocket, and the weight of it went with him down the corridor like a stone.
