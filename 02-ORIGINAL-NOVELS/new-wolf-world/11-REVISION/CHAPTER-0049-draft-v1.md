@@ -14,7 +14,7 @@ She'd still got her pipe in.
 
 "You look at a thing before you do it. You always do. You look at it, and you add it up, and you think, *Now, what'll that cost me?* I could have had my dinner. Again."
 
-There were about forty people leaning on the hurdles. They'd brought their knitting.
+There were about forty people leaning on the hurdles. They'd brought their knitting. An old man at the end was keeping the score on a bit of slate, in two columns, and he had only needed to use the one.
 
 He went for her right. He kept his eyes on her left while he did it. He was quite pleased with that. The sky went by, and there was a rowan tree, upside down, and he landed on the back of his neck.
 
@@ -68,7 +68,7 @@ The twins, at Sallow, fought as a pair. They did it without a sound, in the one 
 
 At Kettlewater they threw stones at him. It was to make him look up.
 
-He was terrible. There was no getting away from it. He was slow to start, and he thought too much. He was forever leaving himself something for the walk home. The children used to come out to watch. They'd call out to him, in the lane, as he was going off with his sledge in the morning, all over bruises. "Mind that *snowflake*, Mister!"
+He was terrible. There was no getting away from it. He started slowly, and he thought too much, and he was forever leaving himself something for the walk home. The children used to come out to watch. They'd call out to him, in the lane, as he was going off with his sledge in the morning, all over bruises. "Mind that *snowflake*, Mister!"
 
 He wasn't the worst of them, though. That was Tobias.
 
@@ -134,7 +134,7 @@ He'd looked round at her. He had thought that they were born knowing how.
 
 "Nothing," said Una Birk. "They were holding on to *me*. They'd been doing it the whole time. They didn't want carrying, daft things. They only wanted to know where I was."
 
-The sun was going down, over by Harter Moor. It wasn't so early as it had been. You could have said that there was a bit of warmth in it. There was a sound, too, that he'd been hearing for some time, and hadn't placed. It was coming from the end of the byre. It was slow, and quite regular. *Tick*, it went, on a stone. *Tick.*
+The sun was going down, over by Harter Moor. It wasn't so early as it had been. You could have said that there was a bit of warmth in it. There was a sound, too, that he'd been hearing for some time, and hadn't placed. It came from the end of the byre, slow, and quite regular. *Tick*, it went, on a stone. *Tick.*
 
 He turned his head to look. It was an icicle. It hung down off the corner of the roof, as long as his arm, and there was a drop on the end of it, very bright, and getting bigger.
 

@@ -64,10 +64,10 @@ Five of them walked out of Lodd together in the third winter. Perkin was one of 
 |---|---|---|---|
 | 43 | Fourteen Alphas | A ring of stones in the snow. They have never agreed about anything | "Who's that?" |
 | 44 | The Ram | An old quarrel nearly ends it. Only one person can cross all fourteen lands | "What does he cost?" |
-| 45 | The Round | The first time round. The people nobody mentions start turning up at the edge of his sleep | Somebody is singing flat |
-| 46 | Goats | Tolly | "Who'd milk them?" |
-| 47 | The Potter and the Midwife | Alder and Annis, in one house | "Marrit's up the hill" |
-| 48 | Would Not Let Go | Marrit, and a tile | She won't let go of his sleeve |
+| 45 | The Potter and the Midwife | Alder and Annis, in one house, on the way home from the Ring | "She's up the hill" |
+| 46 | Would Not Let Go | Marrit, and a tile | She won't let go of his sleeve |
+| 47 | The Round | The first time round all fourteen. The people nobody mentions turn up at the edge of his sleep | Somebody comes in too soon |
+| 48 | Goats | Tolly stays. He says that the soldiers were already at the turn | "They were waiting for it to get dark" |
 | 49 | How to Fall Down | Una Birk teaches him to fight. He's very bad at it | "Again" |
 | 50 | Ravenseat | Magnus's barn. Perkin | Eleven of them stand up |
 | 51 | Nobody's Fire | Strays start coming in. The woman with one eye brings nine | They leave a place for him |
@@ -78,13 +78,13 @@ Five of them walked out of Lodd together in the third winter. Perkin was one of 
 | 56 | One Step and a Whistle | Ketta tells him what she was doing at dusk on the twentieth day | "I counted you" |
 | 57 | Thaw | Water everywhere. Then a man with gold spectacles comes back for them | Nine villages, one week |
 
-### The Throat (58 to 65)
+### Birk Dale (58 to 65)
 
 | Ch | Title | What happens | Ends on |
 |---|---|---|---|
 | 58 | The Seam | One line, fourteen packs, and it comes apart wherever two of them meet | Two strangers feel each other breathe |
 | 59 | If You Reach | He tells all of them what he did at midwinter, the howl too | Hild |
-| 60 | The Throat | The first day. Harrow does everything right | The beck is rising |
+| 60 | The Drove | The first day, at a wall in Birk Dale. Harrow does everything right | The beck is rising |
 | 61 | Water | The night between. The cut people and the strays go up to the dam | They hear it go |
 | 62 | White Knives | The second day. Harrow sends the cutters to the seam, and they find him | The point is cold |
 | 63 | Three Hundred | He doesn't shut it | Yellow |
@@ -93,6 +93,9 @@ Five of them walked out of Lodd together in the third winter. Perkin was one of 
 
 ## Decided for this arc
 
+- **Where the second battle is.** Birk Dale, on the drove from the west, because Harrow has carts and starts at Birkrigg.
+- **Tolly tells him early.** He hears in Chapter 48 that the soldiers knew the way. The written proof stays in Arc 3.
+- **Grayle.** Berrand learns about the thinning from his own ledgers. Arc 5 still has the bigger answer.
 - **The gift** is as the arc plan had it. It now has a cause: the cut that stopped at twelve.
 - **The three notes in Chapter 29** were real. Ketta whistled for Benno at that minute, and thought of the boy who got as far as the wood stack. The end of her that was tied to him was never cut on his side.
 - **The One Howl** stays where the plan has it, at the end of Book 2. Nothing in Arc 2 uses it.

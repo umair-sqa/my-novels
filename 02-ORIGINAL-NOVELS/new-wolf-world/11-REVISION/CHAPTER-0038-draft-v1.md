@@ -94,7 +94,7 @@ Hild had gone. She had been the first over the edge. Rusk had watched her go dow
 
 She was looking for the seventh one.
 
-The front of them got to the throat at one o'clock. It was Teck. He was walking backward by this time. He was singing at the top of his voice, and he'd no voice left. He'd hauled on so many ropes that the grey gloves had gone through.
+The front of them got to the throat at one o'clock. It was Teck, walking backward by this time. He sang at the top of his voice, and he'd no voice left. He'd hauled on so many ropes that the grey gloves had gone through.
 
 He came up between the two halves of the line with his eyes sticking out of his head, and he looked at all those people standing there with forks, and at the coat that Coll had on.
 
@@ -122,7 +122,7 @@ The boys who'd been pulling since daybreak had got no wolf left, any of them. Th
 
 "There's a gap," said Joss.
 
-He'd got long sight. It was the most that he had said yet. He was pointing with his fork.
+He had long sight, and that was the most he had said yet. He pointed with his fork.
 
 It was between the twenty-second and the twenty-third. They had got strung out. There were nine sledges in the last lot, and they were a good three hundred yards behind the others, right down at the foot of the last steep pitch.
 

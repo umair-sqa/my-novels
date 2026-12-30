@@ -72,7 +72,7 @@ She'd been wanting to ask that for some time. She was picking up peas, and dropp
 
 She stared at him. Then she'd got up. She had gone over to the back door, and pulled the sack away from the bottom, and she stood there, with it open, and the wet black wind blowing in.
 
-It was the yard at the side. It was about as big as a cart. There was a bit of snow left in it, along by the wall, where the sun didn't get. There was a moon.
+It gave on the yard at the side, which was about as big as a cart. A bit of snow was left there, along by the wall, where the sun didn't get. The moon had come out.
 
 "I was the fastest girl in the valley," said Ketta.
 
@@ -84,7 +84,7 @@ It was the yard at the side. It was about as big as a cart. There was a bit of s
 
 He turned his face to the stove.
 
-He could feel something. It was small, and it had a great deal of temper. It had come up on his left-hand side, as somebody sidles up to you at a fair. It wasn't asking for anything. It'd have died first. It was only that it was going to jump off a wall, and it'd like to know that there was somebody about.
+He could feel something. It was small, and it had a great deal of temper. It had come up on his left-hand side, as somebody sidles up to you at a fair. It wouldn't have asked for anything. It'd have died first. Only it was going to jump off a wall, and it'd like to know that there was somebody about.
 
 He put his heels on the ground. He opened it an inch.
 
@@ -94,7 +94,7 @@ There was a scuffle, and something tore.
 
 He looked. He couldn't help it.
 
-There was a wolf in the yard. It was a small, neat, dark one, with a white blaze, and there was half an apron round its neck. It was standing with all four of its feet in the one patch of snow. It was shivering from nose to tail. It lifted up a paw, and looked at that. It put it down again.
+There was a wolf in the yard. It was a small, neat, dark one, with a white blaze, and half an apron round its neck. It stood with all four of its feet in the one patch of snow, and shivered from nose to tail. It lifted up a paw, and looked at that. It put it down again.
 
 It took one step.
 

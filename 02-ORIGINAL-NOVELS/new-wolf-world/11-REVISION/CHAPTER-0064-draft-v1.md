@@ -4,7 +4,7 @@ Lord Harrow bent and picked the knife up out of the mud. He looked it over for c
 
 "That's never happened before," he said.
 
-He wasn't alarmed. He had stepped back, among his own men, and he was tapping the flat of the thing against his thumb nail. He was looking at the ring of people. He might have been looking at a horse. You could see him go over it, a leg at a time.
+He had stepped back, among his own men, and he was tapping the flat of the thing against his thumb nail. He looked at the ring of people as he might have looked at a horse. You could see him go over it, a leg at a time.
 
 "How many is that?" he asked the woman in the spectacles.
 
@@ -20,7 +20,7 @@ It was the right thing to do. Garrow said so afterward. He'd said it with his he
 
 They were on the far side of the gap. They had been there since first light. They'd not been cut; no cutter could get within ten yards of them. It was Three Barns.
 
-They were small, and brown, and rather shabby, and they hadn't got a hat between them that was worth looking at. They were standing in the wet grass, in four rows. In front of them there was a chair, with an umbrella.
+They were small, and brown, and rather shabby, and they hadn't got a hat between them that was worth looking at. They were standing in the wet grass, in four rows, every soul in the place, down to a small boy with a wooden spoon. She had told them that they needn't come. In front of them there was a chair, with an umbrella.
 
 She was awake this time. She'd got her horn on her knee. Somebody had stuck a sprig of blackthorn in the neck of it. It was in flower.
 
@@ -54,7 +54,7 @@ There were two hundred and thirty behind her with their eyes shut. They'd none o
 
 "Hurry *up*!" Teck was sobbing. "Hurry up, hurry up, oh, come on..."
 
-They were stuck. There was a wall of shields. They'd got their shoulders to it, Magnus, and Joss, and a smith the size of a door; they were heaving, and it was going back, but it was only going by inches.
+They were stuck, up against a wall of shields. They'd got their shoulders to it, Magnus, and Joss, and a smith the size of a door; they were heaving, and it was going back, but it was only going by inches.
 
 She was holding a Lord. She'd got him there like a bull at a gate. She was eighty-one. Her lips had gone from blue to grey; and her eyes were as bright as a pair of new pins.
 
@@ -78,7 +78,7 @@ And two hundred and thirty people dropped like stones.
 
 ---
 
-There wasn't time to be afraid. He was sorry about that, when he thought it over. He would've liked to be able to say that he had been, and that he'd done it anyhow.
+There wasn't time to be afraid. He was sorry about that, when he thought it over. He would've liked to say that he had been, and he'd done it anyhow.
 
 He'd got three hundred. He'd got them all round him, with their weight on him, and he didn't let go of one. He only turned. He put out the other arm.
 
@@ -86,7 +86,7 @@ He'd got three hundred. He'd got them all round him, with their weight on him, a
 
 He'd thought it would be like catching a wall. It was like catching children off a loft. They came down out of the dark with their hands out, one on top of another, howling; they'd never been let fall in their lives; they had no notion how you did it.
 
-There was a man with a cut on his thumb. There was the girl with the lamb. There was a big quiet woman of fifty, in the front row, down on her knees with her fists in the grass. It was her mother.
+There went a man with a cut on his thumb. There went the girl with the lamb. In the front row was a big quiet woman of fifty, down on her knees with her fists in the grass. It was her mother.
 
 He'd got them. It took him under the ribs like a cart. He felt something tear. *Bend your knees.* He bent them. *Let it go by. Breathe out.*
 
@@ -124,7 +124,7 @@ It took them nearly a quarter of an hour. They never touched him. They only walk
 
 Some of his men had stood aside to let him past. They'd put down their spears. They walked him in up to the knees; and it was brown, and icy, and it pulled.
 
-He was a man again. He was standing in the beck with his hair in his eyes. He was shaking all over. He seemed interested in that, too. He held up his hand and looked at it.
+He was a man again. He stood in the beck with his hair in his eyes, shaking all over. He seemed interested in that, too. He held up his hand and looked at it.
 
 "Well," said Lord Harrow. "I think that's probably enough."
 
@@ -164,7 +164,7 @@ It was still open.
 
 He tried it again. He gave it a good push. There wasn't any door. He'd had the thing off, and he'd thrown it away; there was only the hole. It was all coming in. It was nine hundred people, and they weren't leaning on him now, they weren't even thinking of him.
 
-There was somebody whose brother didn't know him. There was somebody hungry. There was a man with his leg off, over in Annis's tent. There were two people behind a cart who'd only met on Sunday, and he shouldn't have been there at all.
+Somebody's brother didn't know him. Somebody was hungry. A man had his leg off, over in Annis's tent. Behind a cart there were two people who'd only met on Sunday, and he shouldn't have been there at all.
 
 He put his arms over his head. It made no odds.
 

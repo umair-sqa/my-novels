@@ -10,7 +10,7 @@ It had whole trees in it. It had struck the rib of rock, and stood up on end, an
 
 You could hear the people on the wall. They were screaming. It took you some time to realise that they were cheering.
 
-The soldiers had heard it coming. It had given them as long as it takes to say a prayer. They'd got out of their blankets and run for it, in their shirts, in every direction. By the time that Rusk had come out above the drove there was a river where there hadn't been one.
+The soldiers had heard it coming. It had given them as long as it takes to lace a boot. They'd got out of their blankets and run for it, in their shirts, in every direction. By the time that Rusk had come out above the drove there was a river where there hadn't been one.
 
 It was a hundred yards wide. There was a tent going by, with the lamp still lit in it. The carts had been drawn up along the north side, two hundred of them, with the poles and the straps, and there wasn't one to be seen.
 
@@ -20,7 +20,7 @@ Most of the King's army was on the far bank. It was up to its knees in a bog, ho
 
 Rusk was looking at the near side.
 
-There were some who had run the right way. They were on the slope below the scree. There were perhaps six hundred. They weren't running any longer. Someone was walking up and down in front of them, in his shirt sleeves, with his trousers rolled up, and wherever he had been they stood in a row.
+Some of them had run the right way. Perhaps six hundred had got themselves on to the slope below the scree. They weren't running any longer. Someone was walking up and down in front of them, in his shirt sleeves, with his trousers rolled up, and wherever he had been they stood in a row.
 
 He'd saved an egg. He was peeling it.
 
@@ -92,7 +92,7 @@ Four.
 
 ---
 
-He'd kept looking for him. He couldn't have said why. They all had their hoods up. They all had the same grey coat.
+He'd kept looking for the one who had been sick in the snow. He couldn't have said why. They all had their hoods up. They all had the same grey coat.
 
 There was one of them who'd got gloves on.
 
@@ -156,7 +156,7 @@ Someone was being pushed forward through the soldiers. He'd dropped his head. Th
 
 They pulled open Rusk's jersey. There was the sleet on his skin. There was a knee in his back. He could see a grey coat, and a button hanging off it by a thread; and a pair of thick wet leather gloves. The fingers were shaking so much that he could hear them creak.
 
-He couldn't get his breath. He was twenty-one. He was thirteen. There'd been mud on that morning, and somebody's cow had got out.
+He couldn't get his breath. He was twenty-one. He was thirteen. He was at the end of the ninth row, and it had got to him.
 
 There was a small, hard, freezing thing that came and rested on the bone.
 

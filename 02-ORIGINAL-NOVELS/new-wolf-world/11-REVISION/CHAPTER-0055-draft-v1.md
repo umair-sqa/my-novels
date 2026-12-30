@@ -126,7 +126,7 @@ Rusk hadn't expected that. He'd thought that there'd be a slip of paper. But the
 
 You could hear the pumps. You went by a stair, and a brick tunnel, with water running along it. It was a foot deep. It'd got chunks of ice in it, turning round and round.
 
-It was ten to nine, and Dunn was at the gate. He'd got his lamp on. He was just going in. He was standing there with the key in his hand, getting ready to lift. He'd got hold of a bar with his other hand, and he had leaned his head on his arm, and shut his eyes. He was only having a minute.
+It was ten to nine, and Dunn was at the gate. His lamp was on, and he had the key in his hand, ready to lift. With the other hand he'd got hold of a bar, and he had leaned his head on his arm, and shut his eyes. He was only having a minute.
 
 He'd been such a big man. The coat hung down from his shoulders as it would have from a nail. When he breathed in you could hear it from the bottom of the stair, like someone dragging a chain through gravel.
 

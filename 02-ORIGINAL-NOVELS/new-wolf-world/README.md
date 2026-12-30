@@ -3,9 +3,9 @@
 - **Folder:** `new-wolf-world`
 - **Working name:** `new-wolf-world`
 - **Title:** New Wolf World: The Packless Wolf (Umair's pick, 2026-12-30)
-- **Status:** worldbuilding, lead, style guide and Arc 1 outline approved, Arc 1 drafted
+- **Status:** worldbuilding, lead, style guide and Arc 1 outline approved, Arcs 1 and 2 drafted
 - **Type:** original novel
-- **Draft progress:** Arc 1 drafted, Chapters 1 to 30, about 61,000 words. Arc 2 is being written. Not released
+- **Draft progress:** Arcs 1 and 2 drafted, Chapters 1 to 65, about 134,000 words. Not released
 
 ## Premise
 Every human can transform into a wolf. Eye glow color indicates rank. The completed worldbuilding from Umair (Dec 20, 2026) is recorded in the story book.
@@ -21,8 +21,10 @@ This folder is a new original novel. The lead is Rusk, a packless carrier lookin
 - [Characters and backstory](04-CHARACTERS.md) (lead approved, the rest proposed)
 - [Arc plan](05-STORY-STRUCTURE.md) (proposed)
 - [Arc 1, chapter by chapter](06-FULL-OUTLINE.md) (accepted)
-- [Arc 2, chapter by chapter](06B-ARC-02-OUTLINE.md) (being written)
+- [Arc 2, chapter by chapter](06B-ARC-02-OUTLINE.md)
 - **[Arc 1, all 30 chapters in one file](11-REVISION/ARC-01-read-in-order.md)** (for reading)
+- **[Arc 2, all 35 chapters in one file](11-REVISION/ARC-02-read-in-order.md)** (for reading)
+- [Arc 2 report](11-REVISION/ARC-02-report.md) and [state after each chapter](08-CONTINUITY/ARC-02-STATE.md)
 - [Arc 1 report](11-REVISION/ARC-01-report.md) and [state after each chapter](08-CONTINUITY/ARC-01-STATE.md)
 - Chapter files are in [11-REVISION](11-REVISION/). Chapter 1 is [v2](11-REVISION/CHAPTER-0001-draft-v2.md), Umair's pick. The others are v1
 - [Origin, world and the DreamwildWorld videos](09-RESEARCH/ORIGIN-AND-VIDEOS.md) (what exists and how it fits)

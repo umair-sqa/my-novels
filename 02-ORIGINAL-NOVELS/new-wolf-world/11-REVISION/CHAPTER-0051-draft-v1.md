@@ -2,7 +2,7 @@
 
 The woman with one eye turned up at the Fellside in a thaw wind on the seventy-fourth day, with nine people behind her, and wanted to know who was in charge of the soup.
 
-"I am," said Hild.
+"I am," said Hild. She'd got a ladle in one hand and somebody's baby in the other, and it was a fair question as to which of them she'd have hit you with.
 
 "I heard there was a place where they'd let you in at the front." She had her horse blanket round her, with TOLBRIDGE GUARD on the corner. She put her head on one side, and had a look at Hild, and the yard, and the smoke. "I said that I'd have to see it."
 
@@ -26,7 +26,7 @@ There was the judge. There'd been Sim, with no teeth, and the two brothers from 
 
 He'd got very good at it. He could see them coming from the top of the barn. He'd be down the ladder and across the yard, jangling, before they'd had time to change their minds.
 
-That made a hundred and six now, with the one-eyed woman's lot. They filled eleven houses. They'd got their feet under eleven tables that belonged to people who were tied up in a yard somewhere. Rusk had gone and said that to Coll. He'd felt that someone should.
+That made a hundred and six now, with the one-eyed woman's lot. They filled eleven houses. They'd got their feet under eleven tables that belonged to people who'd gone off over the hill with a strap round them. Rusk had gone and said that to Coll. He'd felt that someone should.
 
 "I know whose tables they are," Coll had said.
 
@@ -80,7 +80,7 @@ There was a lengthy pause.
 
 "I'll think about it," said Marl.
 
-He'd leaned there with his forehead on the wood. He could feel her, on the other side of the planks, small and scalding. She'd got both her hands pressed flat to the mattress. She was looking at the bolt. She was as frightened as he had ever known her to be. She was sixty-six years old, and it was so exactly what she'd wanted.
+He'd leaned there with his forehead on the wood. He could feel her, on the other side of the planks, small and scalding. She'd got both her hands pressed flat to the mattress. She was looking at the bolt, and he had never known her so frightened. She was sixty-six years old, and it was so exactly what she'd wanted.
 
 He heard it slide back.
 
@@ -126,7 +126,7 @@ He'd carried them all across those hills, one by one, on his back. He looked for
 
 *They're holding on to each other,* he thought. *They don't know that they're doing it. They only wanted somewhere to sit down.*
 
-He ought to go. It was late. There was no sense in standing here in a wind with wet feet. It was their fire. He'd only stopped to see what the light was. He had his weight on his front foot, and he had actually got as far as turning up his collar.
+He ought to go. It was late, and there was no sense in standing here in a wind with wet feet. The fire was theirs. He'd only stopped to see what the light was. He had his weight on his front foot, and he had actually got as far as turning up his collar.
 
 "Is that him?" somebody said.
 
@@ -136,7 +136,7 @@ They all looked round. It was only for a second. They looked as you do when you 
 
 She'd pointed with the jug.
 
-It was on the far side, by the judge. It was between Teck and the grey man. There was a hurdle, with a sack on it, folded over twice. There were seventy people squeezed in round that fire, and they'd got each other's knees in their backs. There was a woman sitting on a bucket. Nobody had sat there.
+On the far side, by the judge, between Teck and the grey man, was a hurdle with a sack on it, folded over twice. Seventy people had squeezed in round that fire, with each other's knees in their backs. One woman sat on a bucket. Nobody had sat there.
 
 It was about as wide as a man.
 

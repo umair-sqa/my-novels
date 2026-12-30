@@ -110,7 +110,7 @@ You could see it go in. There was a sigh, all along the wall, like the air comin
 
 "And there's one of him," said Ott.
 
-Nobody seemed to have anything to add to that. They were all looking out toward the west. There was nothing to be seen there but the rain. It was blowing up the dale, in long grey curtains, one behind another. It was Sunday. They'd got eight days.
+Nobody seemed to have anything to add to that. They were all looking out toward the west. You couldn't see a thing there but the rain, blowing up the dale in long grey curtains, one behind another. It was Sunday. That left eight days.
 
 Coll had taken off his cap. He was wringing it out. "Well," he said, "we'll put him in the worst place. It's one more than we had."
 

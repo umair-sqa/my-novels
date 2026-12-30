@@ -146,7 +146,7 @@ They all looked.
 
 "What did it use to mean?"
 
-There was a pause. It was one of the old women who answered. She'd got a grandchild across her knees, and she was patting it. She had two gone, on the fifth sledge.
+Nobody spoke for a bit. Then one of the old women did. She'd got a grandchild across her knees, and she was patting it. She had two gone, on the fifth sledge.
 
 "It meant *come*," she said.
 
@@ -166,7 +166,7 @@ It caught at once. It went up with a roar, and they all had to get back. It must
 
 They stood, and they looked at the dark.
 
-It was a very big dark. You could see the edges of the tops against it, one behind another, like the backs of sheep. There were thirteen villages in there. They'd got feuds going that were older than the oldest person in them. It was two o'clock on a winter's morning. They would all be in bed.
+It was a very big dark. You could see the edges of the tops against it, one behind another, like the backs of sheep. Thirteen villages lay somewhere in there, with feuds going that were older than the oldest person in them. It was two o'clock on a winter's morning. They would all be in bed.
 
 The fire settled. A hinge dropped off the cupboard. Somebody put another chair on.
 

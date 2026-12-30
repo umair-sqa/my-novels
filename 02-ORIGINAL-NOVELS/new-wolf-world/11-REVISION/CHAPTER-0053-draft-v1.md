@@ -84,7 +84,7 @@ It was just as it had been in the throat, with the snow coming down. It was some
 
 He put them down. He could feel the wet coming up through his boots. He looked at the boy's spoon. He opened it about an inch.
 
-It was mostly dinner. There was a pig. It was a very *large* pig, seen from underneath. There was somewhere warm, behind that, that went on and on, with a lot of people in it, and none of them was farther off than the end of your arm.
+It was mostly dinner. Next came a pig, a very *large* pig, seen from underneath. And there was somewhere warm, behind that, that went on and on, with a lot of people in it, and none of them was farther off than the end of your arm.
 
 It didn't hurt at all.
 

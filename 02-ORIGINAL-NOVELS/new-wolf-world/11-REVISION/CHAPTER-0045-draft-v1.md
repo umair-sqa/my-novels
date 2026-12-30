@@ -20,7 +20,7 @@ He'd been walking behind the chair for fourteen miles, and he had been hearing t
 
 He couldn't find anything to do with his hands.
 
-He'd got as far as the step. It was swept. There was a boot scraper, and a pot with a dead geranium. They had left the door open. He could see a long low room with shelves all round it, every one of them full of bowls.
+He'd got as far as the step. Somebody swept it. It had a boot scraper, and a pot with a dead geranium. They had left the door open. He could see a long low room with shelves all round it, every one of them full of bowls.
 
 There was a fire, with a table pulled up to it, and a large red-faced man in an apron was going along the floor on his hands and knees with a dustpan.
 
@@ -180,7 +180,7 @@ He got up very quietly, and took his bowl, and went to wash it.
 
 It was a long time before anybody spoke, in there. He'd dried the bowl. He had dried all of them. He was standing in the scullery with the cloth in his hand, looking out of the little window.
 
-It was starlight. There was a white hill, behind the kiln, with a wall going up. There was a very small house on it, about halfway to the top. It hadn't got a light.
+The stars were out. A white hill went up behind the kiln, with a wall on it, and about halfway to the top stood a very small house. It hadn't got a light.
 
 Somebody had come in after him. It was Annis. She'd got her spectacles on again, and her back was as straight as a ruler. She took the cloth from him, and folded it into four, and hung it on the rail.
 

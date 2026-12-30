@@ -2,7 +2,7 @@
 
 "*By order of Brannoc, King in Stennet,*" read the man on the horse.
 
-He'd halted twenty yards from the stone with the hole in it. The lamps had halted behind him. He'd got the paper in one hand and a lantern in the other, and round his neck was a long yellow scarf that somebody had knitted for him. It had a dropped stitch. He was a colonel, and he had a cold.
+He'd halted twenty yards from the stone with the hole in it. The lamps had halted behind him. He'd got the paper in one hand and a lantern in the other, and round his neck went a long yellow scarf that somebody had knitted for him, with a dropped stitch. He was a colonel, and he had a cold.
 
 "*To the persons commonly called the pack of Coll...*"
 
@@ -112,7 +112,7 @@ They took hold of him.
 
 He couldn't breathe.
 
-They'd all come in at once. It was as if he had been standing in the hall of an empty house, and a crowd had burst in at the front door. There were people in every room. He'd got a stitch, and a broken wrist. He had a son at the bottom of the hill.
+They'd all come in at once. It was as if he had been standing in the hall of an empty house, and a crowd had burst in at the front door. People filled every room. He'd got a stitch, and a broken wrist. He had a son at the bottom of the hill.
 
 He'd left the bread in. He was sixty, he was fourteen, he was so frightened that he'd wet himself, he couldn't feel his hands, somebody had hold of his shawl. They weren't asking him. They only held on. *Is that you? Have I got you? Don't let go. Don't let go. Don't let go.*
 

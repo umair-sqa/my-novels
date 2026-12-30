@@ -4,7 +4,7 @@ The first thing that the fourteen Alphas of the high villages did, when they had
 
 They'd met at the Ring, because nobody owned it. It was a circle of stones on the top of Harter Moor, half a day from anywhere, with the wind going through it.
 
-There were thirteen stones standing and one that had fallen down. It was the thirty-fifth day, grey and bitter. Each of them had brought six people, and each six stood as far from all the others as they could get without going home.
+There were fourteen stones standing and one that had fallen down. It was the thirty-fifth day, grey and bitter. Each of them had brought six people, and each six stood as far from all the others as they could get without going home.
 
 "That's upwind," said a man in a fine blue coat. "I'm not having them upwind of mine."
 
@@ -78,9 +78,9 @@ Una Birk removed the pipe from her mouth. "Say that again," she said.
 
 "You say that to me again, Magnus, and I'll put this out in your *ear*."
 
-They were all up, then. It was wonderful how quickly they'd got to their feet. There were nine or ten of them shouting, and behind each stone there were six people with their hands on their knives. *Your grandfather sold us that ground! He never!
+They were all up, then. It was wonderful how quickly they'd got to their feet. Nine or ten of them were shouting, and behind each stone there were six people with their hands on their knives. *Your grandfather sold us that ground! He never!
 
-Where were you, then, in the bad winter? You shut the gate! Who shut the gate? You did! There was a woman with a baby!* It was all still there. It had been lying under the snow for forty years as fresh as a daisy. Somebody had brought up a ram.
+Where were you, then, in the bad winter? You shut the gate! Who shut the gate? You did! There was a woman with a baby!* It was all still there. It had lain under the snow for forty years as fresh as a daisy. Somebody had brought up a ram.
 
 Coll had shut his eyes. He looked as though he'd got a headache. Over by the fallen stone, Peter and the other five from the Fellside had drawn in close round his back. They hadn't been asked.
 
@@ -98,7 +98,7 @@ There were the straps. There were three of them that hung down over the side.
 
 It was the noise. That was the only reason that he noticed. There was so much of it, and it was all coming from the one place; and at the back of it, right round the ring, was something that made none. He had been feeling it for a while, as you feel a draught. It was outside the circle, like him. It wasn't in anybody's six.
 
-There was somebody holding the horses for Ravenseat. He was a hunched-up man with a sack over his head. There was a woman by the Hag End lot who'd carried up the firewood. There was one with Scarth. There were three with Long Tarn.
+Somebody was holding the horses for Ravenseat, a hunched-up man with a sack over his head. A woman by the Hag End lot had carried up the firewood. Scarth had brought one. Long Tarn had three.
 
 They'd got no glow to speak of. They were all standing at the edges, a bit behind, looking at nothing. No one had introduced them. Nobody'd counted them. If you had asked how many had come up to the Ring, you'd have been told *eighty-four*.
 

@@ -4,7 +4,7 @@ There was a book at Ravenseat, and it lived on a table in the hall, on a lace ma
 
 "I like to have things in order," said Magnus.
 
-He'd brought Rusk in by the front. He was very civil about it. There was a carpet up the stairs, held down by brass rods, and a clock, and a fire with a screen. It was the second time that Rusk had been there.
+He'd brought Rusk in by the front. He was very civil about it. A carpet went up the stairs, held down by brass rods, and there was a clock, and a fire with a screen. Rusk had only been there once before.
 
 He hadn't been able to see him the first time. The master had been from home. He had been asked to leave the letters with the housekeeper, and he'd been halfway across Hag End before he noticed that he had never asked her his question.
 
@@ -34,9 +34,9 @@ There was a place at the end of each line where you put down what they'd had. *B
 
 You could smell it from the yard.
 
-It was a long stone barn, on two floors. It had been built to last. It had got a good door, and it wasn't locked. Rusk noticed that. He stood there with his hand on the latch and noticed it for some time.
+It was a long stone barn, on two floors, and it had been built to last. It had a good door, and the door wasn't locked. Rusk noticed that. He stood there with his hand on the latch and noticed it for some time.
 
-They were below. It was half dark, and there was steam coming off the walls. There were three rows of benches with a fleece on each, and a lantern to every six. They were picking wool. You took out the burrs, and the dung, and the bits of skin.
+They were below, in the half dark, with steam coming off the walls. Three rows of benches ran the length of the floor, with a fleece on each, and a lantern to every six. They were picking wool. You took out the burrs, and the dung, and the bits of skin.
 
 They were sitting with their heads bent, elbow to elbow. Nobody was talking. It was very well organised. It might have been the only place in all the hills where he'd never once been asked to shut the door.
 
@@ -48,7 +48,7 @@ They'd been sitting here for years, side by side, close enough to share a lanter
 
 "Don't stop," said the foreman, though nobody had.
 
-He was a Ravenseat man, with a glow. He was sitting by the stove. He'd got a stick across his knees, but it was only a stick. He used it to point with.
+He was a Ravenseat man, with a glow, and he had the place by the stove. A stick lay across his knees, but it was only a stick. He used it to point with.
 
 Rusk went along the rows. He did what he always did. He squatted down at the end of each bench, so as not to stand over them, and asked them what they were called.
 
@@ -64,7 +64,7 @@ The first of them was a grey man with a beard. His lips had come apart. You coul
 
 It was in the third row, right at the end, by the wall.
 
-He hadn't got a bench. He'd been given a box to sit on, because of his foot. It stuck out to one side in an iron boot. He was twenty-four. He was as thin as a rake, and he'd got a rash all up his arms from the grease. He was doing it faster than anyone. His fingers went like a pair of birds.
+He hadn't got a bench. He'd been given a box to sit on, because of his foot. It stuck out to one side in an iron boot. He was twenty-four, and as thin as a rake, with a rash all up his arms from the grease. He worked faster than anyone. His fingers went like a pair of birds.
 
 Rusk had crouched there, and he'd got as far as, "What do they..." He stopped.
 
@@ -148,7 +148,7 @@ It was a horrible noise. It went through your head like a skewer. It was one lon
 
 A bench creaked.
 
-It was the grey man. He'd got a handful of wool, still. He was holding on to the edge of the bench, and pushing, and his knees were shaking with it. He couldn't have told you what he was doing. He looked frightened to death. He was up. Beside him a woman raised her head, and looked at the space where he'd been. She put down her fleece.
+It was the grey man. He still had a handful of wool. He'd taken hold of the edge of the bench, and was pushing, and his knees were shaking with it. He couldn't have told you what he was doing. He looked frightened to death. He was up. Beside him a woman raised her head, and looked at the space where he'd been. She put down her fleece.
 
 There was another one, over by the wall. Then it was two, together. The foreman had half got out of his chair, and he looked across at his master. Magnus didn't say a word.
 

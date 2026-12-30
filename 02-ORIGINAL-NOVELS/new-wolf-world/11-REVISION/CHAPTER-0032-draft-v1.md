@@ -64,6 +64,8 @@ The light of his eyes went ahead of him, yellow, and made a room in the cloud ab
 
 Rusk had stayed on two legs. He'd thought it over at the last of the gates. He had put his hands down to the ground and felt it waiting there, all that weight and depth, and had taken his hands away again. He didn't know what it would do to the thread.
 
+He tried not to go too fast. The rope went slack when he did, and then Coll would stop, and look back, and wait until it was tight again. He'd never been on the end of one before. You couldn't get used to it. Every time that he put a foot wrong, somebody else knew.
+
 The wind came from the right. It leaned on you. If you stopped leaning back you fell over. In no time at all he had no face.
 
 "Which way?" said Coll. He'd come back along the rope. It was a man's mouth, right against his ear.
@@ -115,6 +117,8 @@ The wind hit the hut, and the smoke came back down the chimney.
 "I told him no," said Marl. "I got hold of his belt. I'd have tied him to the wall if I'd had the feet for it. And he undid it. He undid the belt. He left me holding it, look." She'd got it there.
 
 It was wound round and round her fist. "He said, 'You carry it, and you don't put it down.' He was so pleased. He'd found out which rule it was. And he told me that he'd send somebody up with some soup."
+
+She was looking at the end of it as if there might have been something written on it. "I called him all the names I could think of," said Marl. "He'd got the door open by then. He said, 'I'll tell him that you said that.'"
 
 Coll had gone over to the hearth. He'd crouched down, and he was feeding it bits of the stool. He had his back to them.
 

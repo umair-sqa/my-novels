@@ -80,7 +80,7 @@ The old man opened his mouth. He looked round at them all. His jaw worked. He sa
 
 After that they did shout.
 
-They went at it for two hours. It wasn't about whether. It was about how. There was the upper pass, and there was the road. You could go over the tops to Birkrigg, but Birkrigg was on the list, too, and so was Sallow.
+They went at it for two hours. Nobody argued about whether. They argued about how. There was the upper pass, and there was the road. You could go over the tops to Birkrigg, but Birkrigg was on the list, too, and so was Sallow.
 
 The Birkrigg people wouldn't open the gate to you in any case, on account of a ram. You could stop here and fight. You could put the children down the lead mine. Somebody's uncle had once held a bridge.
 

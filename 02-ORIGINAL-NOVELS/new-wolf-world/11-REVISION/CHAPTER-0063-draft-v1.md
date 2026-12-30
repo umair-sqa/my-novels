@@ -4,7 +4,7 @@ He knew how it went.
 
 It would find the last one that he'd got. It would go in behind, and feel about for the root, and lean; and there'd be nobody. He wouldn't be able to think what he had been so upset about. There'd be a boy in a hat, under someone's elbow, shouting at him.
 
-It was Teck that he'd got. It was a thin, tight, warm bit of string. It was humming.
+It was Teck that he'd got, a thin, tight, warm bit of string, humming.
 
 *Let go of me,* thought Rusk.
 
@@ -38,13 +38,15 @@ There was Edda, and there was Ott; you couldn't have got a knife in between them
 
 *Seven.*
 
+Nobody pushed. You'd have thought that they would. They came in out of the rain one behind another, with their shoulders hunched up, like people going into church when it's already started.
+
 The point was leaning on the bone. The boy in the gloves had put his head on one side. It had gone in, the thin, cold end of it. It was feeling its way. He'd shut his eyes, as they all did. His lips were moving. He was counting too.
 
-*Eight.* It was Mrs Threlkeld. It was tick, tock. *Nine* was a smith, and he didn't know the name. *Ten*. There was someone from Three Barns with a lamb down her front, there was a cut on a thumb. *Eleven.*
+*Eight.* It was Mrs Threlkeld. It was tick, tock. *Nine* was a smith, and he didn't know the name. *Ten* was a woman out of Kettlewater, who had once wanted to give him a pair of drawers. There was a man with five children. *Eleven.*
 
 He'd never got past this. He'd got it as a sort of a wall, in his mind. It had a number on it. He had walked up to that a thousand times and turned round. There'd been a boy who stopped there, and it had saved his life, and it had been the worst thing that ever happened to him.
 
-The next one was already there. It had come up quite close. It was standing on the step with its boots off. It was sore all over, and it was hard as a board, and there was a hole in it the size of a girl of nine. It had been holding on to him since midwinter. It had been waiting. It hadn't forgiven him.
+The next one was already there. It had come up quite close, and stood on the step with its boots off. It was sore all over, and hard as a board, and there was a hole in it the size of a girl of nine. It had held on to him since midwinter. It didn't forgive him.
 
 *Twelve,* thought Rusk; and he moved up, and Hild came in.
 
@@ -54,7 +56,7 @@ The knife turned.
 
 It hurt like nothing on earth.
 
-It had got hold of something. It leaned, and it drew. He could feel it going, the long fine pulling out, the tooth and the root of the tooth. He heard himself yell. He was being unpicked. It was his whole front. It was all of them, Joss, and Jess, and the woman with the clock, it had got the point in under them, and it was lifting.
+It had got hold of something. It leaned, and it drew. He could feel it going, the long fine pulling out, the tooth and the root of the tooth. He heard himself yell. He was being unpicked, all down the front. It had Joss, and Jess, and the woman with the clock, it had got the point in under the lot of them, and it was lifting.
 
 And they didn't come.
 
@@ -98,7 +100,7 @@ He'd been cut an hour ago. He couldn't tell what any of these people wanted. He 
 
 It ought to have killed him.
 
-He thought so, for a bit. It was coming at him from every side at once. There was a broken leg, and five or six broken arms. He'd got a spear through him.
+He thought so, for a bit. It came at him from every side at once. He had a broken leg, and five or six broken arms. He'd got a spear through him.
 
 He had been hit, and trodden on, and he was cold, and he'd lost a boot. There were two hundred people being frightened in his chest. He could feel his ribs begin to go, the way that a barrel does.
 
@@ -130,7 +132,7 @@ Rusk got up.
 
 There was a boot on his leg. He stood up anyhow. There seemed to be no reason not to. He did it from the knees, like picking up a sack; and as he rose there was a sound, all round him, wet, and heavy, and slow. It was three hundred people getting up out of the mud.
 
-They hadn't been told to. No one had given a signal. There was Magnus with half his coat gone, and there was Cuddy. There was a girl of fourteen with a stone in each fist. There were black aprons, and leather caps, and red shawls.
+They hadn't been told to. No one had given a signal. There was Magnus with half his coat gone, and there was Cuddy. A girl of fourteen had a stone in each fist. You could see black aprons, and leather caps, and red shawls.
 
 There were some with holes in their ears, and there were some who'd been cut that morning, and hadn't known who they were; they had been wandering about by the wall like lost sheep; and somebody had reached out sideways, in passing, and pulled them in.
 

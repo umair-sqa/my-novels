@@ -4,7 +4,7 @@ There were thirty-one goats in the byre at the end of Cold Keld, and Tolly was i
 
 "This is Duchess. She's in charge. That's Ham, and that's Little Ham, and she's called Trouble, and so's she. Mind that one. He'll have your buttons."
 
-He was twenty-two. He'd got tall, and he was as brown as a boot, with a mop of straw hair and a front tooth missing. He was going along with a lantern.
+He was twenty-two. He'd got tall, and as brown as a boot, with a mop of straw hair and a front tooth missing, and he went along the stalls with a lantern.
 
 He'd wept all down the front of Rusk's jersey, out on the wall, with the whole village looking on, and then he'd wiped his face and said, "You've got to come and see the *goats*." He had hold of him by the wrist. He'd not let go of it since.
 

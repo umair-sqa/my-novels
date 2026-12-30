@@ -100,7 +100,7 @@ Rusk thought about it for as long as it took to get down to the beck.
 
 He hadn't, as a matter of fact. He walked along for a bit. The runners hissed. You got so that you could hear that, in the end, and it was just a sledge.
 
-He couldn't have told you how he did it. It was as it had been with the table. There was that small, warm, jangling thing on his right-hand side, and he had the judge. He was the heaviest. Rusk only thought of the rope. He thought, *There's two ends.* He held it out.
+He couldn't have told you how he did it. It went as it had with the table. He had that small, warm, jangling thing on his right-hand side, and he had the judge, who was the heaviest. Rusk only thought of the rope. He thought, *There's two ends.* He held it out.
 
 Teck went three more steps, and stopped in his tracks.
 
@@ -138,7 +138,7 @@ They weren't doing it for a reason. It was just what they did, before supper. So
 
 It was the Alpha, a broad old woman called Ister. She began low. It went out over the edge, level, and it hung there. Then a man came in, up above it.
 
-They came one after another along the wall, house by house. There was a cracked one. There were two that were sisters. It wasn't a hunting howl, or a warning. They were only telling the hill who was at home.
+They came one after another along the wall, house by house. One was cracked. Two of them were sisters. Nobody was hunting, and nobody was giving a warning. They were only telling the hill who was at home.
 
 Rusk was standing by a gatepost, with his hand on the top. He'd got no feeling in his face.
 

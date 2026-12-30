@@ -38,7 +38,7 @@ They looked at one another.
 
 It ought to have been a boy called Robin, who was three. He was up at the sheilings with his mother. It ought to have been any one of sixty people.
 
-They'd got nobody down here who was under fourteen, and that was Jess, the shepherd's girl. She was five foot nine. She was sitting by the pie dish, with her sleeves too short, and she had turned a slow dark red.
+They'd got nobody down here who was under fourteen, and that was Jess, the shepherd's girl. She stood five foot nine in her socks. She'd been sitting by the pie dish, with her sleeves too short, and she had turned a slow dark red.
 
 "I can't," said Jess. "I'll go through it."
 
@@ -70,7 +70,7 @@ If they weren't there she pointed all the same. She'd point at a bit of straw wi
 
 He had known what it would be like. He'd thought that he had. They used to do it out of doors, under the tree, with the lanterns; it had been a joke, more or less; it was something that you did so that you could have the pudding.
 
-It was a village. She'd got them all in there. He was standing in the middle of another man's village, in the dark, and somebody was walking up the lane of it, and knocking at the doors.
+It was a village, and she'd got them all in there. He was standing in the middle of another man's village, in the dark, and somebody was walking up the lane of it, and knocking at the doors.
 
 *Marrit from the top house,* he thought. *Her sister, Jenet.*
 
@@ -122,7 +122,7 @@ It went up into the roof. It knocked the dust down. A lot of pigeons, who'd been
 
 No one could possibly have heard him.
 
-But something had. It was the queerest thing. It was only for a second, while they were all looking up, and laughing, and off their guard. It was like when you're standing on a landing stage, and a boat comes in, and just touches it. He'd felt the whole barn bump against his side.
+But something had. It only lasted a second, while they were all looking up, and laughing, and off their guard. You know how it is when you're standing on a landing stage, and a boat comes in, and just touches it? He'd felt the whole barn bump against his side.
 
 He got his back up against the hay. His plate was still in his hand. He held on to that.
 

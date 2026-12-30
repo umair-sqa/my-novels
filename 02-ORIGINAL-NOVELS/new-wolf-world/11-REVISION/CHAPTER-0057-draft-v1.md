@@ -76,7 +76,7 @@ He had to screw himself round to see who was speaking.
 
 He'd said it quite gently. He'd found that he could. He got down off the logs, and came over, and he squatted in front of the bench, as he always did, so as not to be standing over anybody.
 
-The little man had shrunk back. He was holding the case up under his chin with both arms. It had his initials on it. He'd got a bit of egg on his tie.
+The little man had shrunk back. He was holding the case up under his chin with both arms. It had his initials on it. Somebody had missed a bit of egg on his tie.
 
 He was frightened. He'd got every reason to be. But he was looking down through those gold rims, straight into Rusk's face; and it came to Rusk that it must be the first time that he had seen one. He'd been round the whole of the north with that case. He'd been in all their kitchens. They had always been a bit of a blur.
 
@@ -100,7 +100,7 @@ He took off the spectacles. He folded them up. He sat there and held them. He se
 
 "It isn't one at a time," said the man, to the blur. "It was, in the autumn. It took too long, you see. There was all that marching. So Lord Harrow's been given it. He's very thorough. He's to do the lot in one go."
 
-His lips were trembling so much that it was hard to make out the words. "It's a week from Monday. There's two thousand of them. They've got forty cutters, they've been training them all winter. They'll be starting at Birkrigg, and going right round, a day at each. It's nine villages," he said, "in the one week."
+His lips were trembling so much that it was hard to make out the words. "It's a week from Monday. There's two thousand of them. They've got forty cutters, they've been training them all winter. They'll be starting at Birkrigg, and going right round, as fast as the carts can follow. It's nine villages," he said, "in the one week."
 
 No one breathed.
 
@@ -124,7 +124,7 @@ He was looking at the wall.
 
 It was Birkrigg that had built it. It was twice the height that it had been. It ran from the beck right up to the crag, and it'd got a walk along the top. The rain had left off, just for a minute, as it will. A bit of wet yellow sun had come in underneath the cloud, and lay all along the stones.
 
-They had come out to see him off. They were just standing there. There was Birkrigg, in their leather caps. There was Sallow, with a red scarf on every arm. There were the Withy smiths, black as your hat. There was Magnus's lot, who'd brought a tent, and Tobias, with his cuffs rolled up.
+They had come out to see him off. They were just standing there. Birkrigg had their leather caps on, and Sallow a red scarf on every arm. The Withy smiths were as black as your hat. Magnus's lot had brought a tent, and Tobias had his cuffs rolled up.
 
 They each of them stood in their own bunch, with a space on either side of it. They weren't friends. They'd been arguing since breakfast about the latrines. And all along at the end, by the gate, there was another lot, in no kind of order, that hadn't got a scarf or a cap to their names. You could see the light through every one of their ears.
 

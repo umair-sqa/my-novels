@@ -32,7 +32,9 @@ Has she a warm hat? What'll you do about the cow?* He'd stand there, bent over l
 
 Rusk had thought that he was slow. It took him the best part of the morning to see that it had all been done.
 
-A hundred and seventy-eight were going. A hundred and sixty-two were stopping. There was a pile of sledges by the barn, the ones that they used for the hay, and boys were rubbing the runners with mutton fat. Somebody was knocking together a sort of a box, with a lid, to put the young woman in. Peter was in charge of rope.
+A hundred and seventy-eight were going. A hundred and sixty-two were stopping. There was a pile of sledges by the barn, the ones that they used for the hay, and boys were rubbing the runners with mutton fat.
+
+Somebody was knocking together a sort of a box, with a lid, to put the young woman in. Peter was in charge of rope. He had measured it three times and got three different answers, and he'd begun asking people's opinion.
 
 "I'm not going," said Old Wat.
 

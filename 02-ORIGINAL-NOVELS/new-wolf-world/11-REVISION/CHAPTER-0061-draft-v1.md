@@ -2,7 +2,7 @@
 
 "There's a dam," said Una Birk.
 
-She was lying on a door, in Annis's tent, and she was biting on her pipe. They'd set the leg. It had needed four people to hold her. There was a lantern on a pole, and every bit of the floor had somebody on it. It was eight o'clock at night, and the rain was coming down like gravel.
+She was lying on a door, in Annis's tent, and she was biting on her pipe. They'd set the leg. It had needed four people to hold her. A lantern hung on a pole, and every bit of the floor had somebody on it. It was eight o'clock at night, and the rain was coming down like gravel.
 
 "It's up at the head of the dale," she said. "It's from my grandfather's time. They had it for the lead. There's a tarn up there, and they built a bank across the end of it, and there was a gate that they'd let go.
 
@@ -22,7 +22,7 @@ Rusk had been carrying water for the wounded. He put down the bucket.
 
 "If you had something to stop up the near side of it, and you let it out by the far one, then it'd go down by the beck. It would come out *there*."
 
-It was about the middle of the drove. It was just where a man had been sitting, with an egg. "It'd want two hundred men, and a week. I'm only talking. It takes my mind off it."
+Her thumb had stopped about the middle of the drove, just where a man had been sitting, with an egg. "It'd want two hundred men, and a week. I'm only talking. It takes my mind off it."
 
 "What would you stop it up with?" said Alder.
 
@@ -58,7 +58,7 @@ They had gone about a mile when the fourth sledge stuck. They got round behind i
 
 It took them until eleven. There was a scramble at the top, and then the ground went flat, and there wasn't anything in front of you but a great cold breath. You couldn't see the water. It was black, and it went off into the black. You could hear it lapping. It was within a hand's breadth of the top of the bank.
 
-The bank was made of turf and stones. It was sixty yards long. It had bushes growing on it. It was *humming*.
+The bank was made of turf and stones. It ran for sixty yards, with bushes growing on it. It was *humming*.
 
 "I don't like the sound of that," said Bartholomew.
 
@@ -68,9 +68,9 @@ The bank was made of turf and stones. It was sixty yards long. It had bushes gro
 
 They'd all frozen. There was a click, and a shutter went up, and a yellow light came out.
 
-It was a foreman's lamp. There was a big man holding it. He'd got a pick handle over his shoulder with, this time, a pick on it. He was grey to the eyebrows.
+It was a foreman's lamp, and a big man was holding it. He'd got a pick handle over his shoulder with, this time, a pick on it. The coal had turned him grey to the eyebrows.
 
-There were others coming up behind him, over the lip of the hill, out of the south. They were all of them bent forward against the slope, in single file, with the rain streaming off their helmets. They were carrying pit props.
+There were others coming up behind him, over the lip of the hill, out of the south. They came bent forward against the slope, in single file, with the rain streaming off their helmets, and every two of them had a pit prop.
 
 "It's about some coal," said the foreman.
 
@@ -128,7 +128,7 @@ He caught himself humming. He didn't know what it was. It was some tune that wen
 
 *One for the wind,* he thought. He stopped.
 
-He'd got the next lump. It was a good song. It had been somebody's grandmother's. It wasn't its fault.
+He took the next lump. It was a good song. Somebody's grandmother used to sing it. You couldn't blame the song.
 
 *And two for the weather.*
 

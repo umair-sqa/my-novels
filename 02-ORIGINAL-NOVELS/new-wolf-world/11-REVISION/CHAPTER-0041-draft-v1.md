@@ -50,6 +50,8 @@ He pushed himself up off the rock. As he went by, he let his foot drag, and it s
 
 ---
 
+The colonel had stopped by the seven on the ground. He'd bent down from the saddle, to see what they were like. One of them was a woman with her hands in her sleeves. She looked up at him, and he touched his hat to her, and then he seemed to wonder why he had.
+
 They were very good sledges. They had come round by the drove, and they'd been waiting in the throat out of the wind, and the straw in them was dry. The buckles had been unwrapped. He heard them. *Tick, tick.*
 
 Someone was humming.
@@ -134,7 +136,7 @@ He couldn't. He took his hands away.
 
 So he ran as he was. He ran as you do in a dream, when your legs are in treacle. He'd lost the rut, and he found it, and it was only a dent.
 
-It was a place where the snow was a bit less deep. He was yelling something. He'd got a mouth full of flakes. It might have been her name. It might have been *look at me.*
+It was a place where the snow was a bit less deep. He yelled something, with his mouth full of flakes. It might have been her name. It might have been *look at me.*
 
 He saw a light. It was just the once. It was a long way down, in the grey, a yellow speck, swinging. It went behind the shoulder of the hill.
 

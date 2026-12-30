@@ -22,7 +22,7 @@ It was just as Garrow had said that it would be. They didn't waste a man on anyt
 
 There were thirteen narrow columns, and each of them came at one place, at a run, with its head down; and at each of those places, between a leather cap and a black apron, there was somebody with a hole in their ear who had got no spear, and was standing with his hands open.
 
-Rusk was at the one in the middle. He'd got Birkrigg on his right, and the Fellside on his left, and Hild's elbow in his ribs. He'd put his heels down. He had thirteen ropes in his hands.
+Rusk was at the one in the middle. He'd got the Fellside on his right, and Birkrigg on his left, and in between, where she had said that she'd be, he'd got Hild's elbow in his ribs. He'd put his heels down. He had thirteen ropes in his hands.
 
 He felt it hit all thirteen of them at once.
 
@@ -98,9 +98,9 @@ When he'd got the mud out of his eyes there was a hole. You could have put a bar
 
 They went for him.
 
-It was all of them who could stand, there were nine or ten. There was Coll, as black as a boot, and as big as a pony. There was Una Birk.
+Nine or ten of them could still stand, and they all came. Coll was as black as a boot, and as big as a pony. Una Birk was next to him.
 
-There was sad old Garrow, and Magnus, who'd never been in a fight in his life; he'd lost his gold pin. The twins came in from both sides without making a sound. They were every one of them yellow. Any one of those could have picked up a loaded wagon.
+Then it was sad old Garrow, and Magnus, who'd never been in a fight in his life; he'd lost his gold pin. The twins came in from both sides without making a sound. They were every one of them yellow. Any one of those could have picked up a loaded wagon.
 
 He swatted them. There isn't another word that you could use. He was a big grey wolf, all at once, with a narrow face, and he turned about in a circle, once, and there were people lying a long way off.
 
@@ -112,7 +112,7 @@ He'd changed back. He wasn't out of breath. He looked down at his shirt, and cli
 
 And nobody moved. They were standing there, with their forks. They had held off two thousand men since the sun came up, and they were holding still. You could feel the line. It hadn't broken. It was only that it had stopped knowing what to do. It was like a hand that's been stretched out over a fire.
 
-He'd started to walk. He was strolling along the inside of the gap. He was looking at the strays, and he had his eyebrows up. He'd got to Nan Tully. He bent down to see her ear.
+He'd started to walk. He strolled along the inside of the gap, looking at the strays, with his eyebrows up. When he got to Nan Tully he bent down to see her ear.
 
 "How *very* interesting," he said.
 

@@ -30,11 +30,11 @@ He'd had two licks of a dumpling. She'd got a man who sang when he washed his ne
 
 She might have been listening. Her thumb was going to and fro along the fringe of the shawl.
 
-He was no good at this. He had never been the one who talked. He looked about, at the four walls. It was all perfectly clean. She'd got two plates, on the shelf, and two cups. There were two pairs of clogs by the door, and one of those had gone a bit green.
+He was no good at this. He had never been the one who talked. He looked about, at the four walls. It was all perfectly clean. Two plates stood on the shelf, and two cups. There were two pairs of clogs by the door, and one of those had gone a bit green.
 
 He could feel her. He'd known where she was since halfway down the hill, the night before, and he had lain awake in the potter's kitchen with it.
 
-It wasn't like Marl. It was not like anybody that he'd met yet. It was as if you had gone into a room where someone was standing quite still, with their arm held out. They'd been like that for so long that it had set. It had hold of a sleeve. There wasn't anything in the sleeve.
+Marl hadn't been like this. Nobody that he'd met yet had been like this. You might have gone into a room where someone was standing quite still, with their arm held out. They'd been like that for so long that it had set. It had hold of a sleeve. There wasn't anything in the sleeve.
 
 "I read about you," said Rusk. "It was in a book."
 

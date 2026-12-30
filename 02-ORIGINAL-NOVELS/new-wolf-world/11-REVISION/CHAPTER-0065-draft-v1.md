@@ -38,11 +38,11 @@ She had been got up there on a pony. She was sixty-six, and she'd slept the last
 
 "I know that you are," said Marl. "I said that you're not *eating*."
 
-He ate it. It was mutton. It was a piece of the Emperor, someone said, and there was a terrible silence at two of the fires, and then it turned out to be only a joke. It was Joss who had made it. It was the first that anyone had ever heard from him. Cuddy was having to be thumped on the back.
+He ate it. It was mutton. It was a piece of the Emperor, someone said, and a terrible silence fell at two of the fires, and then it turned out to be only a joke. Joss had made it. Nobody had ever heard one from him before. Cuddy was having to be thumped on the back.
 
-He looked round at them, over the bone. There was Bartholomew, very upright, explaining to the shepherd from Hag End what was the matter with his gate. There was Perkin with his foot out in front of him. It was just a foot. The Withy smiths had got the iron off in four minutes.
+He looked round at them, over the bone. There was Bartholomew, very upright, explaining to the shepherd from Hag End what was the matter with his gate. Perkin had his foot out in front of him, and it was just a foot. The Withy smiths had got the iron off in four minutes.
 
-It was as white as a fish, and he kept on looking at it. Ketta was there. She'd walked over the tops for two days. She had got her boy with her, and he was going from one person to the next, asking each of them whether they'd ever been wolves for as long as a week.
+It had come out as white as a fish, and he kept on looking at it. Ketta was there. She'd walked over the tops for two days. She had got her boy with her, and he was going from one person to the next, asking each of them whether they'd ever been wolves for as long as a week.
 
 *Seven,* he thought. He'd got the card in his boot. There were a hundred and ninety-seven to go. He knew where some of them might be. He knew the name of a river, and a yard.
 
@@ -64,9 +64,9 @@ He came out into the middle. It was where they'd stood Rusk up to tell them abou
 
 He'd bent his neck. He was nineteen years old, and he had ninety-five people, and he'd put his chin right down on the front of that big coat.
 
-There was a rustle. It went round the ring like the wind in a barley field. It was Edda and Ott; they'd done it together. It was Garrow, very stiff, with his hand on his chest. It was Una Birk, scowling like thunder.
+There was a rustle. It went round the ring like the wind in a barley field. Edda and Ott had done it too, both together. So had Garrow, very stiff, with his hand on his chest. So had Una Birk, scowling like thunder.
 
-"*Alpha*," somebody said, from the back, trying how it sounded; and it was picked up, and it went from fire to fire. They weren't shouting. It was only a sort of murmur. There were a thousand people saying it. There were some of them that had no eyes for anything but the baby, or the mutton, and they'd said it too.
+"*Alpha*," somebody said, from the back, trying how it sounded; and it was picked up, and it went from fire to fire. They weren't shouting. It was only a sort of murmur, with a thousand people in it. Some of them had no eyes for anything but the baby, or the mutton, and they'd said it too.
 
 He felt it come. They were all leaning. It was very warm.
 
@@ -74,7 +74,7 @@ He'd got to his feet. He didn't know what to do with the bone. He was looking ab
 
 He thought of a thing with a gold collar, sitting at a table somewhere, that minded.
 
-"I can't," he said. "I'm not. I'm a *carrier*." It wasn't any use. They were all just looking at him, very kindly. It was like that time with the drawers. "I've got to go away.
+"I can't," he said. "I'm not. I'm a *carrier*." It wasn't any use. They just went on looking at him, very kindly. The woman with the drawers was nodding. "I've got to go away.
 
 "I've got people to find. I'll be gone for months." He'd turned to Coll. "Tell them. I don't know anything about it. I've never had so much as a hen. What if somebody wanted to know something?"
 
@@ -94,7 +94,7 @@ It was Coll. He'd gone scarlet. He was holding on to the edge of the log that he
 
 He put back his head and howled with it. He had a laugh like a donkey. It went right up over the moor. There were people at the Fellside fire who'd been born since anyone last heard it.
 
-It was no good, you couldn't look at him and keep your face straight; it had caught Joss, and then it had got Una Birk, she was beating on the ground with her stick. It was going round. It was fire after fire, they were lying about all over the heather. Rusk was standing there in the midst of it with a bone in his hand.
+It was no good, you couldn't look at him and keep your face straight; it had caught Joss, and then it had got Una Birk, she was beating on the ground with her stick. It went round. It took fire after fire, till they were lying about all over the heather. Rusk was standing there in the midst of it with a bone in his hand.
 
 It had got into him from every side at once. He couldn't have kept it out if he'd wanted to. He felt his own mouth begin to go.
 

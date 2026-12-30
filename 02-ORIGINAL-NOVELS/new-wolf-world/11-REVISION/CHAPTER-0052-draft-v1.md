@@ -60,6 +60,10 @@ She'd picked up one of the stones out of her row. She rubbed the dirt off it wit
 
 "I asked him what the little ones were for. He said, 'It's for the hills, ma'am.' So I asked if I could see the order. And he said that he'd have to look for it, and could I come back on the Tuesday. When I came back it was a different man."
 
+"What did he say?" said Rusk. "The different man?"
+
+"He said that they'd never had any little ones." She'd put the stone back in its place, and moved it, so that it was level with the others. "The pattern was gone off the wall. You could see the four pins."
+
 The lark had got so high that you couldn't see it. It was still going on, like something boiling.
 
 "I'm good at my job," she said. "I find things out. It's all I'm any use for. I went to the records, and they were shut for painting. I went to see my colonel, and he had a cold, he'd just come back from up here, he'd got a yellow scarf on. He said that the mountain air had been very trying.

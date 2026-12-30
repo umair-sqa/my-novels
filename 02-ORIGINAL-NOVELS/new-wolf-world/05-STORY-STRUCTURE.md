@@ -120,6 +120,8 @@ Chapter by chapter: [06-FULL-OUTLINE.md](06-FULL-OUTLINE.md).
 
 ## Arc 3. Oath Day (chapters 66 to 100)
 
+> **What the Arc 2 drafts changed (Claude, 2026-12-30).** Rusk already has Tolly's word that the soldiers knew the way, so the harbour book proves it instead of revealing it. He already knows about the yard by the river, from Sorrel. Two of the people sold to Lodd are dead, and they belong in this arc's five. His eyes are yellow, and he can't shut people out any more, so a capital city on a feast day is the worst place he could go. The arc opens on the box: Tansy's hat, and the card for Oath Day.
+
 **Because** the cutters failed, Brannoc uses something older: hostages. **Place:** Highmark, the capital of Stennet. **Time:** midsummer.
 
 1. Soldiers take children from the fourteen villages. The Alphas are told to kneel in the capital on Oath Day.

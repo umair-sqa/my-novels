@@ -96,7 +96,7 @@ Rusk listened to it. It was really rather interesting. He'd carried a parcel ove
 
 "We don't let anyone in who's come by Hag End. It's the scab."
 
-It had been going round the ring, like a cold going round a house. They were doing it on their fingers. They were quite calm about it now. Every one of them had a wall that somebody couldn't cross.
+It had been going round the ring, like a cold going round a house. They did it on their fingers. Nobody was even cross about it now. Every one of them had a wall that somebody couldn't cross.
 
 You could see it getting smaller and smaller, the sensible thing, till it was no bigger than a nut. Tobias of Upper Coombe was still standing up. He looked down at the back of his hand, and licked his thumb, and started to rub it out.
 
@@ -119,6 +119,10 @@ He could walk over every wall there was, for it didn't count as anybody coming o
 "He'd have to be fed," said Hag End.
 
 "He can have my dinner," said Tobias.
+
+"He'll want a bell," said the man from Long Tarn sadly. "So as you'd know who it was, in a fog."
+
+"He isn't a *goat*, Garrow."
 
 They had begun to talk to one another. It was in quite low voices. *If he came to us on a Tuesday, then he could be at yours by...* Edda of Sallow had got a stick and was drawing the hills in the snow.
 
@@ -176,7 +180,7 @@ They went right round. It was the only thing all day that they'd done in order. 
 
 "I'd have to look it up," he said.
 
-There was one more. They'd got to the chair. The shawls hadn't stirred. The snow had stopped settling on them, and it hissed very slightly where it touched. They thought that she had dropped off.
+That left one. They'd got to the chair. The shawls hadn't stirred. The snow had stopped settling on them, and it hissed very slightly where it touched. They thought that she had dropped off.
 
 "I've got two," said Grandmother Pell. She'd not opened her eyes. "I had five. One's dead, and one's gone up to live next to her. And there was a lad who went off after some goats. They'll tell you what they're called. You can't *stop* them telling you.
 

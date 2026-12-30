@@ -90,6 +90,14 @@ He lay down, and got up, and stood with his cheek on the slats. You could only s
 
 Tansy's washing had gone from the line. Somebody had carried it in, in a pile, still stiff, like a load of boards.
 
+Peter came by, at some point, with a bucket, and tipped it into the trough. He had a wide, worried face. He stood there and turned the empty bucket round by the rim.
+
+"They'd not really take the clock woman's boys," he said. "Would they? They're only seven."
+
+Rusk told him that he had known one of six.
+
+"Ah," said Peter. He went away. After a minute he came back for the bucket.
+
 The hens went to bed. The knots of people had come apart by now. A light was moving about in every window, and he could hear drawers.
 
 Hild, the woman with the hay fork, brought him mutton and a blanket. She pushed them under the door, stood up, and didn't go.
@@ -130,7 +138,7 @@ He put his hand there. It was warm. He had a blanket and a sheepskin, and he had
 
 He sat up. A hen said something in its sleep.
 
-He held perfectly still, as you do when you've caught a noise, and you're waiting for it to come again. It wasn't a noise. It had no more sound to it than a tooth has. It was only that he knew something, and he couldn't find out how. There was a cold place. It was old, and small, and very cross. It had one foot that hurt.
+He held perfectly still, as you do when you've caught a noise, and you're waiting for it to come again. Nothing had made a noise. This had no more sound to it than a tooth has. He knew something, that was all, and he couldn't find out how. Somewhere there was a cold place. It was old, and small, and very cross, and one of its feet hurt.
 
 It was on his left. When he turned round to face the wall, then it was on his right.
 
@@ -152,7 +160,7 @@ Nothing answered. It wasn't like that. But now that he'd found the one, he went 
 
 There was another one.
 
-It was farther off. It was a good deal farther, and he couldn't get hold of it at first. It kept sliding away. It was thin, and it was very tired, and it wasn't cross in the least. It wasn't in a place with a roof. It was out on the open side of the hill, by itself, low down, curled up as small as it would go.
+It was farther off. It was a good deal farther, and he couldn't get hold of it at first. It kept sliding away. It was thin, and very tired, and not cross in the least. No roof came into it. It lay out on the open side of the hill, by itself, low down, curled up as small as it would go.
 
 It wasn't cold any more. It had stopped being cold.
 

@@ -25,6 +25,16 @@
 | 2026-12-30 | **The three notes in Chapter 29 were real** | It pays off Ketta, and it is the first sign of the gift |
 | 2026-12-30 | **Deaths in Arc 2:** Old Wat and Grandmother Pell, both new in this arc | A raid and a battle that nobody dies in wouldn't be believed |
 
+## Decided by Claude while writing Arc 2
+
+Umair said "Write Arc 2" and has left story choices to the writers. Tell Claude to change any of these.
+
+- Tolly saw the soldiers waiting at the turn on the morning before the howl. Rusk hears it in Chapter 48. Arc 3 still holds the written proof.
+- Berrand finds the thinning in his own ledgers in Chapter 55 and tries to hold his people more loosely.
+- A stray can be the joint between two packs, as long as Rusk has hold of the stray.
+- After Chapter 64 Rusk can't shut people out. It is the price of catching Pell's 230.
+- Lord Harrow lives. Nobody on the hill side dies in the second battle but Pell.
+
 ## Title check (2026-12-30)
 
 - **Rules:** nothing found in WebNovel's public author pages forbids it. An editor says the title is the first thing they look at and that it "needs to be engaging". WebNovel's own publishing guide says the title can't be changed once a contract has been offered, so it has to be right before applying.

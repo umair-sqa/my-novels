@@ -10,7 +10,7 @@ You could tell the snow from the sky by now, if you gave it time. The cloud went
 
 Rusk didn't answer. He'd got the end of the rope round his chest. He sat down with his back to the wind, felt about with his heels, and let himself over.
 
-It was in there. It was right underneath him. It had gone so faint that he hardly dared to breathe.
+It was in there, right underneath him, and so faint by now that he hardly dared to breathe.
 
 His feet broke the crust. He went in up to his thighs, and stopped, and hung on the rope. He got down on his knees. He dug with his arms, like a badger. It was packed and dry and it squeaked. He'd made a hole as long as himself before he saw the first bit of colour.
 
@@ -22,7 +22,7 @@ There was a hollow. He'd done it properly. He'd done just what he had been shown
 
 He'd got down under the overhang and scooped himself a place about as big as a barrel, and he'd pulled the snow in after him with his feet. It had set round him like plaster. The roof of it was all ice, from his breath.
 
-He was in there, curled up on his side, with his knees to his chin. He had run out of wolf, and got back into all of his clothes, and buttoned them. He'd got both hands inside the front of his coat, and his head bent down over them. There was frost on his eyelashes. He was a sort of pale blue, like skimmed milk.
+He was in there, curled up on his side, with his knees to his chin. He had run out of wolf, and got back into all of his clothes, and buttoned them. He'd got both hands inside the front of his coat, and his head bent down over them. His eyelashes had frost on them. All of him had gone a sort of pale blue, like skimmed milk.
 
 "Teck," said Rusk.
 
@@ -30,7 +30,7 @@ There was a freckle on his ear lobe, just under the notch. It didn't seem right 
 
 "Have you *got* him?" yelled Coll.
 
-He put the backs of his fingers against the boy's neck. He couldn't feel anything there. He shut his eyes and felt for the other thing, and there it was. It hadn't gone out. It was sitting in the bottom of him like the last coal in the grate. It wasn't doing anything. It was only waiting till it was told that it could stop.
+He put the backs of his fingers against the boy's neck. He couldn't feel anything there. He shut his eyes and felt for the other thing, and there it was. It hadn't gone out. It sat in the bottom of him like the last coal in the grate, doing nothing, only waiting till it was told that it could stop.
 
 "You can't have it," said Teck.
 
@@ -84,7 +84,7 @@ She had Coll on one side of him and Rusk on the other, with all three of the coa
 
 "You were like a fish," Marl said to Rusk, over the top of Teck's head. "You were worse than a fish. You were all bones, with fur on."
 
-There was a tin pan on the hob with snow in it. She'd put in the last piece of the black sugar.
+A tin pan stood on the hob with snow in it. She'd put in the last piece of the black sugar. When it was warm she dipped her finger, and rubbed it along his gums, as you would with a lamb that had been left out.
 
 Rusk could feel him the whole time. He didn't have to try now. He might have had somebody asleep on his arm. He lay with his face in the bracken, and he paid attention to it, as you'd watch a pan of milk, and it seemed to him that when he did that, when he just kept a hand round it, it didn't burn so low.
 
