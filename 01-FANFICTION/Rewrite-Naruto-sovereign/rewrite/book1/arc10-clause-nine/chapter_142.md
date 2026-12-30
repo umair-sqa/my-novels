@@ -22,7 +22,7 @@ Kenzō's right fist stayed closed over the ring that climbed. Stone, lane, marke
 
 Cart wheels. Slow. A farm axle complaining on every rut.
 
-Kenzō turned his face toward the north track without leaving the keeper's groove. Hayato's Whites shifted. Akane stepped out of the long-house shade, fork on her hip, the nine held behind her by Ren's flat count and her own stare.
+Kenzō turned his face toward the north track without leaving the keeper's groove. Hayato's Whites shifted. Akane stepped out of the long-house shade, fork on her hip, the others held behind her by Ren's flat count and her own stare.
 
 The cart rolled into view under the alder. Borrowed farm bed. Two tired horses. Dust thick on the rails.
 
@@ -42,9 +42,9 @@ Haruka stood on the packed dirt and listened.
 
 Feet. Voices. A goat. The stone's old silence under Kenzō's sandals.
 
-Somewhere behind him Sasuke's breath came rough from the clinic mat where the forty cuts had left him sitting with blood on his jaw and sight burned down to thread-light.
+Somewhere behind him Sasuke's breath came rough from the clinic mat where the forty cuts had left him sitting with blood on his jaw and both hands shaking.
 
-Hinata's voice carried once from that mat, soft and exact, naming a pathway for a rinse that would not bring ordinary sight back. Karin answered with a short curse at wet cloth. The cutter stayed seated. The cart was the louder problem now.
+Hinata's voice carried once from that mat, soft and exact, asking for another basin of clean water. Karin answered with a short curse at wet cloth. The cutter stayed seated. The cart was the louder problem now.
 
 ---
 
@@ -76,7 +76,7 @@ Haruka found the hand by air and set her own against it. Fingers mismatched in l
 
 Akane's throat worked. "Come off the road. Eat. Then we talk where Homura's pen can't buy the words."
 
-She turned without dropping the contact until the last inch, then led toward the long house. The nine parted.
+She turned without dropping the contact until the last inch, then led toward the long house. The children parted.
 
 Natsu held up a bottle cap and put it away when Ren shook his head. Hotaru's lids stayed shut. Shun watched from the clinic step with sensing pulled in tight, braced for a mother arriving to ring as loud as a brand.
 
@@ -86,7 +86,7 @@ Kenzō let them pass the stone without a challenge. He tipped the spear a fracti
 
 Kushina met them at the long-house porch with a cup already poured and a face that knew better than to invent a speech for eleven missing years. She pressed the cup into Haruka's hands, nodded once at Akane, and left them the doorway.
 
-The cart stood empty in the lane. Morning kept going.
+The horses stood blowing in the lane. Morning kept going.
 
 A White asked Hayato if the Matron should be fed before she was locked. Hayato said yes and sent two men with rice and a bucket. Kirie sat on the cart rail a minute longer with her burned hand open to the air, then followed Toma toward water. Naruto hovered between clinic and long house until Kakashi tipped his head at the clinic mat and Naruto went back to Sasuke.
 
@@ -96,25 +96,25 @@ He checked the sealed well by eye from the stone and saw the bar hold. He checke
 
 Three checks. One problem he could not assign to a White.
 
-Kenzō shifted his weight against the Black itch along his arms and kept the spear in the groove. Reunion was not his order to give. The mark in his shut hand kept its climb-note, fainter under sun and still present, waiting for the cutter who had spent his sight on other people's palms.
+Kenzō shifted his weight against the Black itch along his arms and kept the spear in the groove. Reunion was not his order to give. The mark in his shut hand kept its climb-note, fainter under sun and still present, waiting for the cutter who had spent his last steady breath on other people's palms.
 
 ---
 
 Sasuke came to the stone while the reunion still moved inside the long-house doorway as voices and a kettle.
 
-He walked with Hinata's hand at his elbow and Naruto a step behind, a loud shadow that had learned quiet overnight. Blood had dried in two dark tracks from his eyes. Ordinary sight was gone from his face; what remained lived in the red that still tried to open on thread alone.
+He walked with Hinata's hand at his elbow and Naruto a step behind, a loud shadow that had learned quiet overnight. Blood had dried in two dark tracks from his eyes. The red in his eyes came and went as he fought to hold the thread.
 
-Kenzō stepped down from the rock because an heir did not make a blind cutter climb. He kept the spear in his left hand and opened his right.
+Kenzō stepped down from the rock because an heir did not make a stumbling cutter climb. He kept the spear in his left hand and opened his right.
 
 The ring sat pale in the palm. The upward note filled the air between them, thinner than the old north braid and brighter, a wire that refused the land road.
 
 "Last," Sasuke said. "Hold still."
 
-"I held forty nights," Kenzō said. "I can hold a minute."
+"I held through both walks," Kenzō said. "I can hold a minute."
 
 Sasuke set two fingers beside Kenzō's ring and pushed a black spark along the wire.
 
-The spark ran up the thread and found no cut point. The wire drank the fire and kept climbing. Pain punched behind Sasuke's ruined eyes hard enough that his knees dipped, and Naruto caught his shoulder while Kenzō's open palm never moved.
+The spark ran up the thread and found no cut point. The wire drank the fire and kept climbing. Pain punched behind Sasuke's aching eyes hard enough that one knee hit the dirt, and Naruto caught his shoulder while Kenzō's open palm never moved.
 
 Hinata's Byakugan lit. Her breath caught once, small.
 
@@ -144,7 +144,7 @@ Black fire crawled the upward line and failed to part it. The thread rang once, 
 
 Kenzō checked his own hand because that was a boundary he could still verify. Pale circle. Intact. Pull still there, soft as a held breath.
 
-Homura's rider wrote without lifting his eyes, pen scratching the fact into a page that would ride south: heir marked; cutter blind; thread remains.
+Homura's rider wrote without lifting his eyes, pen scratching the fact into a page that would ride east. Kenzō could guess the line. Heir marked. Cutter spent. Thread remains.
 
 The scratch of the nib carried across the packed dirt. Sasuke lifted his face toward the stool, jaw hard under the dried blood on his cheeks, and he pushed up off his knee before anyone could catch him.
 
@@ -164,11 +164,11 @@ His fists closed slowly at his sides.
 
 Naruto came up at his shoulder and folded his arms. A grin spread wide across his face while his eyes stayed level on the rider's page.
 
-"Write it neat," Naruto said. "Saves me walking south to say it myself."
+"Write it neat," Naruto said. "Saves me walking east to say it myself."
 
 The rider looked from Sasuke's face to Naruto's grin and back down at the paper. His hand shook hard enough to splash a drop of ink beside the margin, and the words went crooked across the foot of the page.
 
-Sasuke listened until the scratching stopped. One corner of his mouth ticked upward, then smoothed flat. He turned back to Kenzō, fingers already lifting for the mark again.
+Sasuke listened until the scratching stopped. One corner of his mouth ticked upward, then smoothed flat. He turned back to Kenzō, dropped to one knee beside the stone and reached for the mark again.
 
 Kakashi stood near the alder watching feet and hands, his lightning quiet in his skin for once. The strip held. The sealed well stayed barred. Hayato's Whites kept their ring without a speech.
 

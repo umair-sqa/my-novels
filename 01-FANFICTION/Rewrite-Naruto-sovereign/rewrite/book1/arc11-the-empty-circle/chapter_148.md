@@ -12,7 +12,7 @@ Spray licked the black rock. Gulls argued somewhere above the cliff. The air sme
 
 Farther along the cliff a fishing buoy knocked wood on wood with every swell. Ordinary coast noise. Mei took it for cover, and for a reminder that Mist villages still ate breakfast while she walked someone else's ledger into the dark.
 
-Shun waited a pace behind with sensing thrown wide and charcoal already smeared across his palm from rewriting ranges. Two Mist jonin held the skiff line. Chōjūrō kept the rear with his blade still sheathed and his ears pink from the cold.
+Shun waited a pace behind with sensing thrown wide and charcoal already smeared across his palm from rewriting ranges. Two Mist jonin made the skiff fast to an iron ring and followed. Chōjūrō kept the rear with his blade still sheathed and his ears pink from the cold.
 
 Kanoe's coat was buttoned to the throat. Iron linked her wrists to a short lead Mei held with hostess care. Salt-white hair stayed pinned high. Her mouth stayed thin.
 
@@ -24,7 +24,7 @@ Mei smiled. The smile reached her eyes and then went somewhere sharper.
 
 "Then we will skip the fools," she said. "Shun?"
 
-"Seven living past the turn," Shun said. Voice thin. Exact. "Four small. Three adult. Brands on all seven. North braid. One more pulse on water outside, low, boat size."
+"Seven living past the turn," Shun said. Voice thin. Exact. "Four small. Three adult. Brands on all seven. North braid. Something else on the water outside. Too close together to count."
 
 Mei squeezed Kanoe's lead once, light. "You kept good books. Walk."
 
@@ -32,19 +32,19 @@ Mei squeezed Kanoe's lead once, light. "You kept good books. Walk."
 
 They entered the low mouth with the tide pushing at their calves.
 
-Mei fed mist ahead in a warm veil that drank sound and returned the shape of rock. Lava slept under her tongue, patient. Kanoe walked without stumbling. Cave memory lived in her feet even in chains.
+Mei fed mist ahead in a warm veil and ran her free hand along the rock. Lava slept under her tongue, patient. Kanoe walked without stumbling. Cave memory lived in her feet even in chains.
 
 Chōjūrō bumped a low shelf with his shoulder and muttered an apology to stone. Mei did not turn. Mist coast work rewarded quiet feet more than loud courage, and she already had enough loud courage in the skiff's memory of his seasickness.
 
-Shun's charcoal scratched once against his palm as he rewrote a range. The north braid here sat thinner than the desert house had, or else the water muddied it. He kept both guesses and spoke neither until he had bodies to match them.
+Shun's charcoal scratched once against his palm as he rewrote a range. He held up a finger for another moment to listen.
 
 The turn came where the rock sweated cold. A lamp burned in a niche cut for it. Beyond the lamp the cave opened into a chamber the sea still claimed twice a day. Shelves of stone held dry crates above the wet line. Nets. Rope. A rack of small coats.
 
-Four children sat on a dry ledge with their knees drawn up. Three adults stood between them and the water, branded palms open in a bargain posture. Wrist rings on two. Palm rings on the rest. Shallow. Count work.
+Four children sat on a dry ledge with their knees drawn up. Three adults stood between them and the water, hands open in a bargain posture. Wrist rings on two. Palm rings on the rest. Shallow. Count work.
 
 Shun's breath caught once and then leveled.
 
-"All marked," he said. "Same hitch. Threads north. The boat outside holds two more adults and a stack of paper weight and cloth."
+"All marked," he said. "Same hitch. Threads north. Two more adults outside. Together on the water."
 
 Mei let the mist thicken until the adults' eyes watered. She kept the children clear of it with a curl of cleaner air. Warm hostess. Hard door.
 
@@ -56,7 +56,7 @@ Kanoe watched without blinking. "The tall one sold for Mist silver last spring. 
 
 "Useful," Mei said. "Shun, read."
 
-Shun moved along the line with two fingers above each brand. He named north. He named shallow. He named the empty-circle hitch without needing Kirie's paper lessons to hear it. Each name went onto charcoal and then onto the clean pad at his belt so Mist clerks could copy without inventing.
+Shun moved along the line with two fingers above each brand. He named north. He named shallow. He named the empty-circle hitch without needing Kirie's paper lessons to hear it. He copied each reading in charcoal onto the clean pad at his belt so Mist clerks could copy without inventing.
 
 "They wait for a cutter," he said. "I can hold the count. I cannot open the rings."
 
@@ -72,7 +72,7 @@ Before they left the chamber Mei had a jonin collect the small coats into a dry 
 
 Kanoe's lead chain clicked. "The well first. Then the boat. Before the tide turns full. They meant to sail on the next honest water."
 
-Mei laughed once, quiet. "Then we will be rude to their schedule."
+Mei sent Chōjūrō out to block the channel with the spare skiff. She laughed once, quiet. "Then we will be rude to their schedule."
 
 ---
 
@@ -84,17 +84,17 @@ Mei kept smiling. "He draws in sand. I draw in heat. We will compare later."
 
 The lid was a hatch of tarred planks set into a ledge above the wet line. Shun pressed his palm to it and shook his head.
 
-"Empty of living," he said. "Cold under. Deep. Something sticky on the inner ladder."
+"Empty of living," he said. "Cold under. Deep. I lose the thread below the top rung."
 
-Mei opened it with mist fingers and a nudge of heat that softened the tar without smoke enough to choke the children behind them. Air rose, mineral and old. A dry shaft dropped into black rock the sea had never owned.
+Mei pried it up with a kunai and a nudge of heat that softened the tar without smoke enough to choke the children behind them. Air rose, mineral and old. A dry shaft dropped into black rock the sea had never owned.
 
 Handholds. A rope. Tar smears fresher than the hatch.
 
-"Down prints," Shun said. His voice went flat. "I feel no return."
+"Down prints," Shun said. His voice went flat. "No heel marks coming back."
 
-Mei sealed the marked adults from the chamber in mist cuffs and set two jonin on the hatch with orders to count breaths and invent nothing. She crouched at the rim and let a thread of mist explore the first lengths. Tar. Cold. Empty. The mist came back without a pulse to name.
+Mei sealed the marked adults from the chamber with Mist cord and set two jonin on the hatch with orders to count breaths and invent nothing. She crouched at the rim and held the lamp over the opening. Tar. Cold. Empty.
 
-She sent a second ribbon farther, past the first ladder joint, and tasted pitch on the return. Fresh enough to shine if they had brought a dry lamp. Old enough that whoever wore it had already chosen a direction that did not include the cave mouth.
+She lowered the lamp on a cord past the first ladder joint. Pitch shone on the rungs. Nothing disturbed the shine on the outer edges where heels would have scraped on the way up.
 
 "We hold the house," Mei said. "We feed the small ones. We leave the shaft for the land's reading and the cutter's hands. Mist throws nobody down a throat that already swallowed its clerks."
 
@@ -108,9 +108,9 @@ Kanoe's eyes stayed on the shaft. "A gray coat left my old quay in August with t
 
 Mei's smile cooled by a degree. "Then the guest left prints and no forwarding address."
 
-Shun counted the open hatch against his charcoal ranges and wrote empty in three places. He disliked empty. Empty meant the braid still ran somewhere Mist could not yet put a boot.
+Shun counted the open hatch against his charcoal ranges and wrote empty in three places. He tapped his charcoal on the word until Mei took the pad away and handed it back clean side up.
 
-Chōjūrō returned along the wet rock with a second skiff line and a sack of dry rice. Mei pointed him at the children without raising her voice. He nodded, ears still pink, and went to work with the jonin on ordinary mercy.
+Chōjūrō returned along the wet rock with the channel blocked by his skiff, its line in his fist, and a sack of dry rice. Mei pointed him at the children without raising her voice. He nodded, ears still pink, and went to work with the jonin on ordinary mercy.
 
 Mei had him check the children's mouths for the sleepwalkers' hum and their palms for fresh ink. Both came back clean of song and wet with salt. Good enough for a skiff. Good enough for rice. Brands would wait for a cutter who could still see.
 
@@ -118,23 +118,23 @@ She had him stack the dry rice where the children could reach it without crossin
 
 Kanoe watched that work with a face that had sold quieter nights than this. Mei kept the lead in her fingers and the smile on her mouth. Warmth was a blade if you held it right.
 
-Before they left the well ledge Mei had Shun mark the hatch frame with Mist chalk and land charcoal both, so whichever village arrived next could not pretend the shaft had been a surprise.
+Before they left the well ledge Mei had the hatch sealed and Shun mark the hatch frame with Mist chalk and land charcoal both, so whichever village arrived next could not pretend the shaft had been a surprise.
 
 ---
 
 The outer water held a narrow boat nose-in to a black spur, rope already half cast.
 
-Two adults stood in it with oars ready and a canvas bundle amidships. Mist took their ankles before they understood the cave mouth had changed ownership. Mei walked the wet rock with garden-path ease and hauled the lead so Kanoe stood at the gunwale with her.
+Two adults stood in it with oars ready and a canvas bundle amidships. Chōjūrō hooked their mooring line and hauled the boat against the spur before they understood the cave mouth had changed ownership. Mei walked the wet rock with garden-path ease and hauled the lead so Kanoe stood at the gunwale with her.
 
 "Friends of yours?" Mei asked.
 
 Kanoe's eyes moved over faces and coats. "Crew. Buyers send coin and stay warm. These row."
 
-Shun boarded first, sensing tight. "Brands on both. Stack under the canvas is ledgers and small coats. The water holds no more children."
+Shun boarded first, sensing tight. He lifted one corner of the canvas. "Brands on both. There is a book under here. Small coats too. The water holds no more children."
 
 Mei tipped the canvas back with two fingers. Coats. Rope. A waxed book. A loose page that had slipped from the binding and stuck to the thwart with spray.
 
-She left the page for a breath and dealt with the crew. Lava dotted the oarlocks into slag. Mist filled their mouths and left air enough while it ended orders. They went to their knees in the bilge with branded wrists turned up.
+She left the page for a breath and dealt with the crew. Lava dotted the oarlocks into slag. A wave broke over the gunwale and cut off a shout. They went to their knees in the bilge with branded wrists turned up.
 
 "Read," Mei told Shun.
 
@@ -144,7 +144,7 @@ Mei handed Kanoe the waxed book because Kanoe's eyes already knew its spine. Kan
 
 "They took the finish," Kanoe said. "Cowards always take the finish."
 
-Mei picked up the loose page that had missed the tear. Spray had freckled it. The hand on it was mild, upright, classroom neat. Matron hand. Mei had sat through enough land paper since the trial to know that brush by sight.
+Mei picked up the loose page that had missed the tear. Spray had freckled it. Fire had eaten one corner down to a curl of ash. The hand on it was mild, upright, classroom neat. Matron hand. Mei had sat through enough land paper since the trial to know that brush by sight.
 
 She held it so Shun and Kanoe could see.
 
@@ -158,6 +158,6 @@ Kanoe's chains shifted. "I carried salt. I left that name off my table. She kept
 
 Shun pulled his clean pad from his belt and copied the line, the date and the ferry window onto the top sheet. He pressed his charcoal thumb beside it.
 
-"He used to sit by me," Shun said. "The first winter, before there was a roll. He could copy anybody's writing. One day he wasn't there, and somebody said his people had moved on." His voice had gone flat. "That one's mine. I carry the copy to Okabe and Kirie, and I walk every quay roll until I find him."
+"He used to sit by me," Shun said. "The first winter, before I knew what a roll was. He could copy anybody's writing. One day he wasn't there, and somebody said his people had moved on." His voice had gone flat. "That one's mine. I carry the copy to Okabe and Kirie, and I walk every quay roll until I find him."
 
 Mei pinned the page flat to the thwart with two fingers so spray could not take the Matron's mild hand, listing a child from the land who was never found.

@@ -128,7 +128,7 @@ It took rather too long to come. When it did, it came from only one place.
 
 "Yes," she said. "I'd like to hear them, though."
 
-That was one vote. It might be only half of one. Homura's slate was lying on the table with the chalk marks on it, seven and four and three, and nobody had so much as glanced at it since ten o'clock. Shikamaru didn't look up. He unfolded the next slip with fingers that weren't quite steady, and found it was the fork girl.
+That was one vote. It might be only half of one. Homura's slate was lying on the table with the chalk marks on it, six and five and three, and nobody had so much as glanced at it since ten o'clock. Shikamaru didn't look up. He unfolded the next slip with fingers that weren't quite steady, and found it was the fork girl.
 
 "Akane," he read. "Seventeen. Captain of the guard, one of these days. *She told me to write that.*" Tick. Tick. Tick. "No answer."
 

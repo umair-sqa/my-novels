@@ -1,6 +1,6 @@
 # Chapter 144: House Hands
 
-*Holding shed and bench-house. 6 to 12 September, year three.*
+*Holding shed and bench-house. 6 to 15 September, year three.*
 
 ---
 
@@ -34,7 +34,7 @@ By the seventh the piles had names.
 
 Kirie set buyer packets left. Wage books center. Child lists right. The Matron's own copies took a fourth stack tied with red cord, because the Matron wrote everything twice.
 
-Haruka's page from August sat alone under a clean weight so nobody's sleeve could smear it. Toma kept the cord short in his pocket even though the Matron sat in the holding shed and could not walk a lane without Whites.
+Haruka's page from August sat alone under a clean weight so nobody's sleeve could smear it. Toma kept the old lead cord coiled in his pocket even though the Matron sat in the holding shed and could not walk a lane without Whites.
 
 "This one," Toma said, and held a sheet with a soft looping signature.
 
@@ -50,7 +50,7 @@ Mori passed the doorway, face that barely moved, and took in the piles without a
 
 Okabe's brush paused, then wrote that down anyway.
 
-Naruto stuck his head in once with a rice ball and a grin meant for rooms that needed noise. Kirie took the food because the body asked. She ate standing, eyes on a ferry wage line written in a fat round hand she named before she swallowed.
+Naruto stuck his head in once with two rice balls and a grin meant for rooms that needed noise. Kirie took the food because the body asked. She ate standing, eyes on a ferry wage line written in a fat round hand she named before she swallowed.
 
 "Den," she said. "Harbor widows. He wrote names large so widows could read them without asking a man."
 
@@ -112,7 +112,7 @@ Through the window the Matron watched the burned hand with clerk interest, measu
 
 The Matron's mouth stayed pleasant.
 
-"Bring the August copy tomorrow. You have the weight on the wrong corner. Weight belongs on the date, never on the name."
+"Bring the August copy tomorrow. I saw how you set your weights through that open shutter. Weight belongs on the date, never on the name."
 
 Kirie took the note without nodding. She had already moved the weight in her head.
 
@@ -148,7 +148,7 @@ Kirie had walked those rooms. She could still smell chalk when the paper warmed 
 
 Sakura passed once on her way to the annex and glanced at the piles. "If your hand swells, stop."
 
-"It is already stopped," Kirie said, lifting the burned fingers a fraction. "This one works."
+"It is already stopped," Kirie said, lifting the burned fingers a fraction. She lifted her other hand. "This one works."
 
 Sakura pressed her lips together. She left a clean cloth on the table and went on.
 
@@ -204,7 +204,7 @@ Kirie's good fingers tightened on the page until the paper edged into her skin. 
 
 "Because filing is not the last lesson," the Matron said. "Because you still arrange my decades in the order I taught, even while you mean to hang me with them."
 
-Her ink-stained thumb tapped once on her knee, old habit with no brush to answer it.
+Her thumb tapped once on her knee, old habit with no brush to answer it.
 
 "Because a house that raised you is owed one private sum before the villages put their judges on our dirt."
 
@@ -228,4 +228,24 @@ Behind her the Matron's voice followed, soft chalk on slate.
 
 "Alone, house child. Before they sit."
 
-Kirie went to her.
+On the fourteenth Kirie went to her. Toma waited outside. The White at the door left it open a handspan.
+
+"What was he wearing?" the Matron asked.
+
+Kirie stopped just inside the sill.
+
+"You heard her."
+
+"The pump is under my window. What did she tell you?"
+
+"A blue shirt. One cuff sewn up with yellow thread."
+
+"Then you know where to look. The laundry books. A child can change names three times between the quay and the stairs. He generally keeps his shirt." The Matron leaned forward. "Bring me a brush and I can give you the shelf."
+
+Kirie nearly called to Toma for one. Her good hand had already gone to the place in her sleeve where she used to keep a spare.
+
+"Well?" the Matron said.
+
+"I can find the shelf."
+
+It took her until the lamps went out to get through the first book. In the morning she set a fresh sheet beside the buyer lists and wrote down the color of the thread.

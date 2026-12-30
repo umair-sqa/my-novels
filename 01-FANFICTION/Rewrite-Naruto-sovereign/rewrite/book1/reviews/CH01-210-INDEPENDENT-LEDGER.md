@@ -2,7 +2,7 @@
 
 PR #70 • Review suite 2.2.1 • 29 December 2026
 
-**1–110 ready for serial publication. Next full read starts at 141.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–110 received full independent reads at 59bd53a. Chapters 111–134 received full independent reads at a2fc127. Chapters 135–140 received full independent reads at e0f5b7e. Chapters 141–210 await review. No numerical gate certification. Earlier partial samples do not count toward coverage.
+**1–110 ready for serial publication. Next full read starts at 165.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–110 received full independent reads at 59bd53a. Chapters 111–134 received full independent reads at a2fc127. Chapters 135–140 received full independent reads at e0f5b7e. Chapters 141–164 received full independent reads at 93451b3. Chapters 165–210 await review. No numerical gate certification. Earlier partial samples do not count toward coverage.
 
 ## Arc 1
 
@@ -211,3 +211,34 @@ Three readers covered adjacent pairs with boundary checks through 141. The revie
 | 140 | Shikamaru waits out the vote. Kept Minato’s recusal, matched the rider’s testimony and removed the annual reset. |
 
 Different readers checked the revised passages against the original scenes. Sasuke is named explicitly in the final sight check.
+
+## Chapters 135–164 · 30 December 2026
+
+Rechecked 135–140 against the shared Naruto ability map and current repository review guides. The installed review packages remained inaccessible. Chapter 138 now uses the later 6/5/3 slate from 134. The three full reads covered 135–148, 149–156 and 157–164 with adjacent scenes. Other readers verified revisions. Carry the amended thirteen days per season, the watched guest and the private disclosure beyond the stone into 165.
+
+| Chapter | Assessment and action |
+|---|---|
+| 141 | The fisherman remembers Oyuki and Sōta remembers Eiji. Reconciled the forty cuts, Hinata’s guidance, intact sight under D-26, and interrupted summons. |
+| 142 | Akane offers a hand on her terms. Restored the family count, cart and stone blocking, failed cuts and D-81 warning without blindness. |
+| 143 | Naruto leaves Sakura’s pause unspoken. Her exam distinguishes normal vision from injured chakra pathways and the need for protective wraps. |
+| 144 | Kirie recognizes her own handwriting. Closed the private lesson before trial through the ferry mother’s request. Corrected hand and food staging. |
+| 145 | Kanoe withholds Fire while offering four routes. Corrected the failed auction, custody record and cutter restrictions. |
+| 146 | Shikamaru separates foreign command from reader oversight. Clarified packet routes, objections and medical clearance. |
+| 147 | Gaara keeps eleven marked alive. Grounded Hinata’s arrival, light source, ink evidence, guarded water duty and resealing order. |
+| 148 | Shun claims Riku’s case. Corrected sensory reach, the crew count, interception, hatch seal and burned page per D-96. |
+| 149 | Darui’s duty turns personal through the porter’s mark and Haru’s answer. Kept D-91’s counting vent. Clarified worn soles and the escape of the clerk and foreman. |
+| 150 | Kurotsuchi’s choice costs Genpei his life. Preserved the 42 and 39 count, clarified the shelf, the sled and rescue of the children. |
+| 151 | Sai and Yamato have different ways of facing Root’s betrayal. Reconciled the birds, six marked captives, neighboring list, tracks and cabinet evidence. |
+| 152 | Haruka respects Hotaru’s right to ask under D-90. Kept Shinjirō’s visit. Clarified Akane’s lapse at the door and Sasuke’s light sensitivity. |
+| 153 | Haruka earns an invitation to drill through a hard correction. Aligned the nine, daylight tolerance, wording and movement. |
+| 154 | Naruto makes space for Hotaru’s silence and Hinata notices his sacrifice. Anchored the food and bench, Haruka’s hearing and Sasuke’s time in daylight. |
+| 155 | The thread alone carries Sasuke. He reads from above the dust without walking or entering, sees the sleeper once and returns under D-89, D-122 and D-134. Preserved sight under D-26. |
+| 156 | Naruto and Sasuke choose secrecy before Madara arrives. Clarified timing, the husk’s summons, the private conversation and the one-breath disclosure. |
+| 157 | Shikamaru follows five missing pages. The totals reach 206. Matched the cave rescue and dispatch dates, cut repeated conclusions and protected the moon secret. |
+| 158 | Toma builds a useful desk without pity. Put the cut midway along the tether and retained bleeding and recovery without loss of sight. One cut leaves 205. |
+| 159 | Naruto tries to make Madara promise. Removed the unsupported pupil relationship. Kept the door an inference and sage sense local to living signatures. |
+| 160 | Kaito hides the spur to keep working. Corrected the wounded hand, axe, water duty and private moon knowledge. Preserved the buyer reveal. |
+| 161 | Toki’s jokes cover a breach of trust. Clarified nine escorts plus one unauthorized rider, the usable well, reporting time and the bell. |
+| 162 | The proposal and the lie about his eye give the marriage stakes. Matched the disclosure at the stone, the east window and Sakura’s delivery account. Daughter remains unnamed. |
+| 163 | Ren’s reading supports the scale evidence. Corrected the loan season, the watched column and the signing sequence that exposes the ring scar. |
+| 164 | Kenzō challenges an absent keeper. Sakura defends Hotaru’s refusal. Aligned meeting time, Iron attendance, clause nine, daughter’s route and chart cover with 165. |
