@@ -32,11 +32,13 @@ You could have put it down in the snow under a tree, and he would have known whi
 
 *Say 43,* he thought.
 
+The path from the hill came down behind the last of the houses. He looked for prints on that. He looked twice. It was as smooth as a sheet.
+
 The man on the step had dropped his mug.
 
 ---
 
-They came quickly. He'd give them that.
+They came quickly. He'd give them that. The goose got out of the way, and the washing was snatched down, and somebody was calling, "Who's got Robin? Has anybody got Robin?"
 
 It took about a minute, from the whistle. Then fourteen or fifteen of them were on the inside of the wall, with their boots undone. They had hayforks. Four of them had real spears, old ones, with new handles. Their eyes had come on, red mostly, with a yellow here and there. Behind them, doors were banging, and he could hear small feet going up a ladder.
 
@@ -76,7 +78,7 @@ He took his time. He looked at the smock, and at the hole in it, and the brown s
 
 "Fetch him something to stand on," said Coll.
 
-The girl with the hat pushed a sack through the bars. Rusk stepped on it. It was full of dry straw, and for a moment he couldn't have spoken to save his life.
+The girl with the hat had been waiting for somebody to say so. She was off the wall and into the barn and back before anyone else had moved, and she pushed a sack through the bars. Rusk stepped on it. It was full of dry straw, and for a moment he couldn't have spoken to save his life.
 
 "Has a boy come?" he asked. "Seventeen. He's got freckles. He's wearing grey gloves, too big for him. He'd have an old woman with him, she's hurt her foot. It would have been two days ago."
 
@@ -184,7 +186,7 @@ It lay there in the cold. He could see that it wasn't enough. It wouldn't have b
 
 The sun had got to the top of the hill. It came down over the turf roofs, and it lit up the smoke, and the five small shirts. Behind the wall somebody's baby had started to yell. Along the lane a woman had come to a door with her sleeves rolled up. She was shading her eyes to see what all the noise was about.
 
-He let go of the hurdle. He found that he could stand up without it.
+He let go of the hurdle, one hand and then the other. He found that he could stand up without it.
 
 He hadn't said it aloud to a stranger for eight years. He had not been sure that it would still be there.
 

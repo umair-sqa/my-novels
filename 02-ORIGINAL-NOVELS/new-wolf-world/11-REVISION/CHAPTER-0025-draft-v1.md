@@ -2,11 +2,21 @@
 
 At ten minutes to five in the morning a lamp came wading up out of the bottom of the mountain, and there was a cough walking along with it.
 
-They heard the cough first, a long way ahead. They were standing in the last of the brick tunnels, underneath the pump house at Grayle, where Ketta had left them. She'd had to go back. She had the nails to finish, and Benno to carry home before it got light.
+They heard the cough first, a long way ahead. They were standing in the last of the brick tunnels, underneath the pump house at Grayle, where Ketta had left them.
 
-She had looked at Rusk as if there was something else to say, and then she'd put her hand against his chest, flat, and given him a sort of push.
+She'd brought them down herself, by the coal chute and the wash-house and a stair that Rusk would never have found. She had Benno over her shoulder the whole way, asleep, with his mouth open. She went ahead with no light, and put out her free hand at each corner and touched the wall. It was how you'd go through your own kitchen.
 
-"He's not a fool," she had said. "Don't talk to him as if he is."
+At the bottom she had stopped, and felt in her apron. She'd given Marl a fistful of nails.
+
+"What are those for?" said Marl.
+
+"I don't know. I had them on me." She had given Teck a cold potato. Then there was only Rusk, and she had nothing left. She'd stood there and hitched the boy up. The pumps were going, over their heads, like somebody breathing.
+
+"He'd be nineteen," she said. "Jem. He'll be taller than me." She had thought about it. "If you ever do come across him, you needn't bring him home. I'm not asking you that. I'd just like it if somebody told him I've still got the pea."
+
+She put her hand against his chest, flat, and gave him a sort of push.
+
+"Dunn's not a fool," she'd said. "Don't talk to him as if he is."
 
 In front of them was the gate.
 
@@ -25,6 +35,8 @@ He saw three strays on the other side of the bars.
 Dunn considered them. He had plenty of time. He'd been by himself for eight hours.
 
 "Good morning," he said.
+
+It was what you'd say to anyone that you met in the lane. Then he saw Marl, down at the bottom of the light, with her skirts bunched up in her hand. He reached up and pulled off what was left of his cap.
 
 ---
 
@@ -78,6 +90,10 @@ He couldn't read. He held the page close to the lamp in his big split fingers, a
 
 "It means they've had to make some of them smaller," said Rusk.
 
+"Smaller," said Dunn.
+
+He held the paper off, and brought it close, and held it off again. A drop had got loose from his hair and was creeping down toward the end of his nose, and he let it. He was going over it slowly. It was like watching a man go down a ladder in the dark, feeling with his foot for each rung before he'd put his weight on it.
+
 The water chuckled along the wall. It was getting on for five. Somewhere far above them, somebody was sure to be sitting up in bed by now, and waiting for the gate to ring.
 
 "Under ten," Dunn repeated. "How many's that, again?"
@@ -102,7 +118,7 @@ He was working it out as he went. "But he won't ask if I let you through. He'd n
 
 He bent down and set the lamp on a ledge, on the inside of the gate. He took his time about it, and turned up the wick. A bottle of oil stood on the ledge already, and he pushed it along next to the lamp.
 
-He pulled a cloth out of his bosom, with half a loaf in it, squashed flat, and a cold potato, and he put that there as well. Then he felt in all his pockets until he'd found a lump of chalk.
+He pulled a cloth out of his bosom, with half a loaf in it, squashed flat, and a rind of bacon, and he put that there as well. Then he felt in all his pockets until he'd found a lump of chalk.
 
 "I've lost my lamp," he remarked, to the wall. "I must have put it down. I'd forget my own head." He stood the chalk on the loaf. "I leave a mark at every turning. It's a sort of a fish. My dad showed me. You keep the fish on your left hand.
 
@@ -122,7 +138,7 @@ She looked up at the big blind face, and at the cough that was starting to work 
 
 She didn't say a word. He went on humming.
 
-Teck went after her. He had to be pulled.
+Teck went after her. He had to be pulled. He'd got his eyes on the far end of the light, where it stopped, and he went in under the bars as you'd get into cold water, one part at a time.
 
 That left Rusk. He stood in front of Dunn, in the running water, with the page in his fist. He'd carried a great many things for a great many people, and he had always known what the rate was.
 

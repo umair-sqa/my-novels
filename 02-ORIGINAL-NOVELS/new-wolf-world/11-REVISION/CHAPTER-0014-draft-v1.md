@@ -72,6 +72,14 @@ What was her sister called?
 
 He'd had it a moment ago. Yellow scarf. Second row. Marrit was patting her on the face.
 
+Overhead the hatch had opened again. He hadn't noticed the light come. The bucket was going by his nose, very slowly and carefully, and it didn't go into the water. It stopped at the ledge.
+
+"It's only a bun, Harris!" called the old man's voice. "It's a poor sort of night for it. There's a hot brick under the cloth. Send the brick back up, when you've done."
+
+"You're a gentleman, sir," said the guard.
+
+You could smell it. It was a foot away, hot, with butter. The brick had been in the oven, and the cold air all round it had gone soft, and some of that came down as far as the tips of his ears. Rusk hung by his claws in the dark, and listened to a man eat a bun.
+
 Ice had formed on his eyelashes, and on the back of his neck, where the fur was out of the water. When he breathed, it crackled. The guard was singing under his breath, the same four lines. He had got the third one wrong, and he got it wrong every time.
 
 A coal fell through the bars of the brazier. It dropped past the ledge and into the river a foot away, and hissed, and for as long as it took to go out, he saw all of it, the weed, and the wet stone, and his own two paws in the crack. They looked like something that had been left there by somebody else.

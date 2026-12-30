@@ -30,6 +30,24 @@ There was a way out. He'd seen it as he came up. The north gate was shut, and th
 
 It would take five minutes. He had the page, and his boots, and half a pound of bacon. He could sleep in a rick tonight and be on the harbour road tomorrow. That was what you did. If one was taken then the others went. Nobody thought it unkind. There was no sense in making it two.
 
+He went.
+
+He was at the tanners' yard before he'd noticed. It wasn't far. There was the arch, with the hides hanging in it, and past that he could see the top of the stair, and a bit of brown river, with the light on it. It stank. No one was about. He put his hand on the rail and looked down.
+
+The way was clear all down the steps.
+
+It was a good, thick, greasy rail. Thousands of people must have used it.
+
+He stood there. He was waiting for something to stop him. He thought that somebody might shout.
+
+You could hear the square from here. It made a sort of murmur. Now and then a voice came out of it, and he couldn't get the words. Someone laughed. They'd got to the part, perhaps, where they told you to turn round and put your hands on your head.
+
+*He'll be hunting for me with his eyes,* he thought. *He won't be able to help it. He'll be so pleased that I'm not there.*
+
+He couldn't have said how long it was. When he took his hand away it had left a mark on the rail, in the grease, with all four fingers.
+
+He came back by the way he had gone. The gap between the carts was still there.
+
 Teck didn't know much. They'd ask him, though. He would tell them about a ladle.
 
 They'd ask how long he could hold his wolf for. He'd be proud of it. *A quarter of an hour*, he'd say, *I was taught*.
@@ -86,9 +104,43 @@ The captain hadn't said anything. Over by the fountain, she'd turned her head wh
 
 Down at the ninth place, somebody had made a noise like a kettle.
 
+"You want your head seeing to," said the woman with one eye. Her lips hardly moved. She was looking straight in front of her. "You were *out*. I could see your hat."
+
+"I know."
+
+"What did you do that for?"
+
+He was still trying to get his breath. "I'm with him," he said.
+
+She turned that over. The eye slid sideways, along the line, as far as the ninth, and all the way back.
+
+"Well," she said. "That's a new one."
+
 ---
 
-It took a long time. Pym did it properly.
+Something went past Rusk's ear, and burst on the bald man's shoulder. It was a snowball, packed hard, and it'd had a stone in it.
+
+There was some laughing. The bald man hadn't moved. He didn't put up his hand to brush himself off, for they didn't like it if you moved. The snow slid down his front.
+
+The grey captain had stopped.
+
+She walked across the cobbles, bent, and picked up the stone. She looked at it. Then she went over to the crowd with it lying on her palm, and people shuffled apart, and there was a boy of about ten, in a good coat, who had just stopped laughing.
+
+"Is this yours?" she asked him.
+
+He shook his head.
+
+"I only wondered. I thought that you might want it back." She wasn't cross. She waited until he had put out his hand, and she gave it to him. "I haven't found out yet if any of these people has done something. If one of them has, I'll come and tell you which, and you can have your throw. Is that fair?"
+
+"Yes, miss," whispered the boy.
+
+"Go and wipe his coat, then."
+
+He had to do it in front of everyone. He did it with his sleeve. The bald man stood and shook, and kept his eyes on the fountain. It was the first thing about the whole morning that seemed to have frightened him.
+
+---
+
+Pym took a long time. He did it properly.
 
 He stopped in front of every one of them. He looked up into their faces, with his head shaking a little on its stalk. "No," he said. And then, "No, it's not him," and "No, thank you." He said thank you to all of them. To Teck he said it twice.
 

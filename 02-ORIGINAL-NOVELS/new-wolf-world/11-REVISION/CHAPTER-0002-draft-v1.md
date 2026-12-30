@@ -20,6 +20,8 @@ She looked at his ear. She picked up her scraper, went inside, and shot the bolt
 
 He tried a man with a sack of coal on his shoulder. The man changed the sack to the other shoulder, so that it stood between them, and kept walking. He tried an open window. It closed.
 
+At the pump two girls were filling a kettle between them. He held out his hand again, open. The bigger girl put down the kettle, picked up the smaller girl, and walked backward with her as far as the corner, and then ran.
+
 Word went down the lane ahead of him from step to step, without anybody seeming to say it, and the lamps went in and the doors went shut, one, two, three, until he was walking between two rows of planks.
 
 He'd had this in every town for eight years. He walked through it with his head down and his mouth shut, and he was out again before the glass ran dry. Tonight he stopped in front of a door and lifted his fist to it.

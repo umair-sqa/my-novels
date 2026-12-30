@@ -2,7 +2,7 @@
 
 "Can you read at all?" said Pym, over the soup. "I don't mean to be rude. It's only that my eyes go, by lamplight."
 
-It was past seven. The shutters were up in the toll house, the arch was barred for the night, and the river was muttering under the floor. They were sitting at a small round table with a cloth on it. The soup was leek.
+It was past seven. The shutters were up in the toll house, the arch was barred for the night, and the river was muttering under the floor. They were sitting at a small round table with a cloth on it. The soup was leek. It had cream in it, and Pym had waited until they were both served before he picked up his spoon.
 
 There was a dish of butter, with a pattern of shells pressed into the top, and Teck hadn't taken his eyes off it.
 
@@ -74,7 +74,17 @@ A chair scraped. Teck was on his feet. All his freckles were standing out, like 
 
 The bell jangled on its spring. A slab of cold came in, and rolled across the carpet, and the lamp dipped and stood up again. Pym tutted, and went and shut the door, and tucked the draught-roll against the bottom of it with his slipper.
 
-"He's young," he said. "It's a great deal of walking, at that age. Now. Where had we got to?"
+"He's young," he said. "It's a great deal of walking, at that age."
+
+There was a tap. The guard from the stairs put his head in. He was a large, shy man, with his helmet under his arm.
+
+"He's all right, sir," he said. "He's sat down by me. I've given him my scarf." He hung there, turning red. "I only wanted to say. I had a letter back."
+
+"From your mother! And could she read it?"
+
+"She had the schoolmaster do it. She says to tell you that it's the best letter she ever had, and I'm to eat more."
+
+"We'll do another on Sunday," said Pym. "You must tell her about the stilts." When the door had shut he sat down again, rubbing his hands. "He can't write, poor fellow. He was ashamed to ask. It took me a month to find out why he used to sigh. Now. Where had we got to?"
 
 *Boy*, it said. *One. From Hollin Ford. Six years.*
 
@@ -110,6 +120,8 @@ He held out his finger so that Rusk could see. There wasn't anything on it. It h
 
 "I just try and see that it's *right*. Because if it weren't written down, nobody would know where any of them had gone, would they? They'd be lost. I sometimes think of that. I lie there and I think, well, there's one old man, at any rate, who took the trouble."
 
+Rusk's hand was still round the soup spoon. He laid it down on the cloth, straight, beside the knife.
+
 Under the floor a piece of ice had come down against the pier. It ground along the stone, and turned over, and went away.
 
 The clean pink face across the table had ink on its nose.
@@ -117,6 +129,28 @@ The clean pink face across the table had ink on its nose.
 It was only nine days since he'd first heard of a man at the end of a long table. He had carried that man all the way down the road from Grayle. He had given him a heavy jaw, and rings. He'd gone to sleep every night working out what he would do to him, and in what order, and it had kept him as warm as a stove.
 
 "Would you like the last of the butter?" said Pym.
+
+He spread it himself. He cut the slice in two, and squared off the corners. When Rusk had got it down, he brought over a clean sheet, and laid a ruler on it, and put the pen into Rusk's hand. He moved Rusk's fingers about until they were where he wanted them.
+
+"Don't grip. It isn't going anywhere. You breathe out, and you draw it toward you while you're breathing. There!"
+
+A thin blue line had gone across the page. It was very nearly straight.
+
+"Oh, that's good. My last boy never got one like that in a year." He bent over it with his glass. He had gone rather shy. "I've been asking for an assistant since the spring before last. They always say that there's no one suitable. But I could put in a word. I don't see that the ear need matter, indoors.
+
+"There's a bed goes with it. It folds down, behind the stove. It's really very snug. You'd have your own key."
+
+Rusk looked where he was pointing.
+
+He could see the hinges. It was a little plank bed with a red blanket, shut up in a cupboard, and it had a shelf over it for a candle.
+
+You'd lie there and hear the river. Nobody would come by with a sandglass. He'd be dry, and his boots would be dry in the morning. There would be soup, and a cat on his feet, and someone who said good morning.
+
+He'd slept in eight years of ditches, and he had never been offered so much as a chair.
+
+The pen had made a blot. It spread out from the end of his line, blue and shining, about as big as a pea.
+
+"Never mind," said Pym. "We all do that, at the beginning."
 
 ---
 

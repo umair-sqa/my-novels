@@ -34,7 +34,25 @@ There were two brothers from the salt coast who played some game with knuckle bo
 
 Teck talked. He'd been a chandler's boy somewhere in the south. He'd hit the chandler with a ladle. He talked about the ladle, and rope, and whether you could cross the Rime on foot, and he watched the pot with such attention that Rusk took to leaving the last inch in his bowl and going to look at the weather.
 
-On the second day Rusk waded to the gate to buy food. He stood in the snow with Berrand's money in his hand and waited to be noticed. It was the same guard. The man was a long time finding something to do with the brazier.
+On the third morning it left off for an hour. Teck went up on the roof to dig out the chimney, and forgot what he was there for.
+
+"There's a kid on the wall," he called down. "He's waving at us."
+
+Rusk was at the woodpile. He straightened up.
+
+You could see the wall for once, a long grey line with a white one on top of it. Up on the walk, where the watch went round, there was a dot. It had a hood. One of its arms was going to and fro like the handle of a pump.
+
+"He doesn't stop, does he?" said Teck. "Who's he think we are?" He put down the shovel and waved back, with both arms, so hard that a slab of snow slid off the turf and took him with it as far as the eaves.
+
+A second dot had come up behind the first. It was a good deal larger, and fair, and it moved as if it had been up all night. It bent, and stood there bent over for some time, coughing. Then it picked up the little one, and they both looked out over the snow at the shed.
+
+Rusk had a log in each hand. He couldn't have waved if he'd wanted to.
+
+"Aren't you going to?" said Teck, upside down.
+
+"Mind the chimney," said Rusk.
+
+That afternoon Rusk waded to the gate to buy food. He stood in the snow with Berrand's money in his hand and waited to be noticed. It was the same guard. The man was a long time finding something to do with the brazier.
 
 "We've had orders about selling to you," he said to it. "Not till the road's open." He poked a coal. "It's nothing to do with me. I never said a thing up there except what I was asked."
 

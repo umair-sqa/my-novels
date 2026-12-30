@@ -16,6 +16,10 @@
 
 Every chapter passes the contract's mechanical rules: no em dashes, and no narrative paragraph over 70 words.
 
+## Length
+
+Every chapter is now between 2,000 and 2,500 words, as the contract asks. 27 chapters were under 2,000 after the first draft. They were lengthened with scenes, reactions and setting, and reread. Nothing in the plot changed. The bigger additions are the stall of door keys (11), Pym's offer of a bed (12), the suet pudding (13), the notes in the margin (15), why Rusk takes the page at all (16), Harris (12, 14, 18), the tanners' stair and the snowball (19), the hay man (21), Marl and Teck by the fire (23), the foreman (24), Dunn's father's fish (26) and the night in the mine mouth (27).
+
 ## Added to the outline
 
 Small things the outline didn't have. None is a death, a new power or a change of arc.
@@ -23,11 +27,11 @@ Small things the outline didn't have. None is a death, a new power or a change o
 - The King's man always leaves something good behind. Gloves at Oldroot, spectacles at Fellside. It is what makes Coll listen.
 - Sorrel's offer on the ice includes swearing him into a pack herself.
 - Marl had a daughter.
+- Ivo gave his brother's name when he was asked for his own. Pym noted it and rubbed it out.
 - Ketta heard him say why his mother wouldn't look at him, before he quite knew that he knew it.
 
 ## Still weak
 
-- **Length.** The chapters run from about 1,360 to 2,260 words. Sixteen of them are under 1,800. They were left short where more would have been padding.
 - **Voice.** Chapter 1 is leaner than the rest. The narration gets wryer from Chapter 8 on. It suits Pym, and it may be too gentle for the ice.
 - **Sorrel** is right a great deal. She needs to be wrong about something in Arc 3.
 - **Chapters 11 and 12** are both long talks with Pym in one room.

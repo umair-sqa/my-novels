@@ -1,10 +1,48 @@
 # Chapter 27: One Page, Two Carriers
 
+They ate the last of Dunn's loaf in the mouth of the old mine, that night, in the dark, with the snow light coming in at the cracks. There were three bites each. Teck had divided it with his thumb.
+
+"What'll you do?" he said. "After."
+
+"After what?" said Marl.
+
+"After it's all right. When we've told them, and they've gone up into the hills, or wherever it is, and it's spring."
+
+No one had put it like that before. It made a kind of a gap. The wind went by outside, dragging something along the crust.
+
+"I'd want a door," said Marl. She was lying on her back with her foot up on a stone. She had let Rusk cut the boot off it, and she'd said nothing at all while he did it.
+
+"It needn't be a big room. I'd have a hook to put my coat on. And there'd be a bolt, and I'd be the one that bolted it. People would have to knock."
+
+"Would you let them in?"
+
+"I'd have to think about it."
+
+Teck laughed. He'd got his arms round his knees. "I'm going to have a shop," he said. "I've thought it out. I'd have everything.
+
+"If you wanted a thing, then I'd have it. And I'd let people sit. There'd be a bench, right by the stove, and no one'd be able to say, are you buying anything?" He was silent for about as long as he could manage. "I'd get that girl to come and work in it. If she wanted. I'd remember what she's called, if I saw her."
+
+"What about you?" Marl said to the dark.
+
+Rusk was at the hatch with his eye to the crack. It had grown a rim of ice where he'd been breathing.
+
+He tried. He could get as far as the smoke, over there on the hill. He could get himself up to a door, and he'd have something in his hand, and he would give it to somebody. He couldn't see what came next. He'd always been the one who was outside when the door shut. It was the only side that he knew.
+
+"I'd have something to eat," he said.
+
+"He's going to live over the shop," said Teck. "I've decided. He can do the letters."
+
+They heard one of the men by the river laugh. A pot clanked. It came up to them very small and clear through the frost. Somebody down there had put more wood on, and a bit of orange slid along the wall over Marl's head, and across the hook that would have been there, and went out.
+
+"Go to sleep," said Marl.
+
+---
+
 "She doesn't know that we're in here," Teck whispered. "Does she? She can't."
 
 "She knows that there's a hole," said Rusk.
 
-They had lain up in the mouth of the old mine, behind the hatch, for the rest of that day and the whole of the night after. They'd had half a loaf. It was the middle of the morning of the twentieth day, and he was lying with his eye to the crack, where he had been since it got light.
+It was the middle of the morning of the twentieth day, and he was lying with his eye to the crack, where he had been for the whole of yesterday, and since it got light.
 
 He'd got to know all of them quite well. Five of them were men, orange-eyed, big and fit, in white smocks. They had a fire going down by the river, in the shelter of a sheepfold, with a pot on it. From there you could see the whole of the slope.
 
@@ -24,7 +62,7 @@ Behind her was the river. Behind the river there was the smoke.
 
 "She's got a man sitting on it at night. I heard him sneeze."
 
-Marl was propped up against a barrel with her foot on a stone. It had gone black. She'd cut her boot off it. "You could wait," she said. "They'll get cold and go home."
+Marl was propped up against a barrel with her foot on a stone. It had gone black. "You could wait," she said. "They'll get cold and go home."
 
 "It's ten days to midwinter."
 

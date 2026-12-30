@@ -34,6 +34,16 @@ He started again with Lodd. He got through all eleven, and Highmark after it. He
 
 The bridge at Coldwell mill was only wide enough for one, so when they met the sledges there, on the morning of the sixteenth day, it was Rusk and Teck who had to get off the road.
 
+It had been a fine morning up to then. They'd left the barn before it was properly light. The woman with one eye had gone already, and she had left them half a turnip on a clean bit of sacking. The frost had made feathers on everything. There was no wind, and the smoke from the mill went up like a pencil line.
+
+"You won't know me," Rusk had been saying, under his breath, in time with his boots. "You won't know me. I'm Osmund's boy." He thought that would be better. They might have forgotten Ansel. No one had ever forgotten his father, who had once got his head stuck in a milk churn for a bet.
+
+He had thought it would make Teck laugh. He'd told him about it, twice.
+
+"That's good," said Teck.
+
+He'd been walking on the other side of the road, in the rut, by himself.
+
 They climbed up on the bank and stood in the snow to their shins. Behind them the harbour road ran on south over the hill, clean and empty, with the sun on it. You could smell the sea already, if you wanted to. Teck had said that he could smell it. It was the first thing he'd said all day.
 
 Three sledges came up out of the hollow at a walk.
@@ -92,6 +102,22 @@ It'd go round Benno, with room left over for his coat.
 
 He heard himself say it. The driver beamed.
 
+"I'll tell you who's particular," he said. "It's my Nan. She's five.
+
+"I had to do hers for the cart, last summer, for the fair, and she sat there like the Queen and said, 'Dada, it's *pinching*.' So that's how I know.
+
+"You want it two fingers off the belly, and no more than that, or else they can wriggle." He held up the two fingers, to show, and gave them a wag. "There's nobody at the depot would have told me that. They haven't any of them got girls."
+
+"No," said Rusk.
+
+"What are they for?" said Teck.
+
+It was the first loud thing that he'd said in two days. The soldiers turned their heads.
+
+The driver looked down at him. His face was just as friendly. But he'd stopped tapping, and he had a strap in his hand, and he seemed to be hunting for something, in the way that you'd pat your pockets.
+
+"Well, it's for the *hills*, isn't it," he said. "It's so they don't fall off."
+
 "Well, you can't be there to hold their hands," said the driver. "But you can do that much for them, can't you?"
 
 The horse in front had finished. Somebody whistled. He gathered up his rivets, and popped them back in between his lips, and shook the reins, and the strap slid out of Rusk's fingers. The runners began to hiss. They went by over the planks, quite slowly, with all the little buckles swinging. The humming started up once more on the far side of the bridge.
@@ -101,6 +127,8 @@ The horse in front had finished. Somebody whistled. He gathered up his rivets, a
 ---
 
 Teck had sat down on the bank. He'd got both of the grey gloves over his face.
+
+The mill had started up behind them. You could hear the wheel take hold of the ice, and crack it, and go round.
 
 Rusk got down onto the road again.
 

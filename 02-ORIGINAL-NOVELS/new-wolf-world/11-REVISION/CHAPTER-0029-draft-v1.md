@@ -10,7 +10,7 @@ You could hear it in the top pasture. You could hear it if you'd got your head u
 
 *I'm coming,* he thought.
 
-He was thirteen. He'd left his sled somewhere.
+He was thirteen. He'd left his sled somewhere. His feet were wet, and she would say something about that, and he'd stand on the mat with one hand on the wall while she pulled off his boots.
 
 "Did you say something?" said Captain Sorrel.
 
@@ -50,6 +50,12 @@ Somebody took hold of the other end.
 
 He never saw anyone. He couldn't have said that there was anybody there. He was lifting, and it had been heavy for so long, and then it was not so heavy.
 
+It didn't hurt. That was so strange that he stopped, halfway, to see if it was true. He'd been hurting in one place or another since the first day of the snow, and he had got used to leaning on it. He put out his weight, and there wasn't anything there to lean on.
+
+He could smell the hay in the sledge. He could smell the brass of the clock, and wool, and apple, and the wet stone at the bottom of the river. Each of them had an edge to it, as things have on the first morning after you have been ill.
+
+*It was like when you've been carrying something,* a boy was saying, wrapped up in somebody's coat. He was full of stew. He could hardly keep his eyes open.
+
 He put his hands flat on the ice, and he got up.
 
 ---
@@ -76,11 +82,19 @@ On the bank one of the men had stood up in the straw. "Ma'am?" he called. "Ma'am
 
 The point of the spear was wandering. It went to his chest, and his shoulder. It dipped, and came up. He saw her knuckles whiten and slacken. She was twenty-three or so. She had been told how the world was made by people she respected, and she'd learned it by heart, and got all of it right.
 
-Slowly, as if somebody else was pushing it, the spear went down. The tip of it rested on the ice.
+Slowly, as if somebody else was pushing it, the spear went down. The tip of it rested on the ice. It made a very small click. She looked at it, down there, as if she would have liked to be told who had done that.
 
 "What *are* you?" said Sorrel.
 
-He'd have liked to know.
+He'd have liked to know. He held up one of his hands, and turned it over. It was the same one. It had the burn across it, and dirt in the cracks. He could see all that very well, by a light that moved when he moved his head.
+
+"I'm a carrier," he said.
+
+She made a noise that wasn't a word.
+
+She was looking at him as she'd have looked at a door that had opened in a blank wall, in a house that she'd lived in all her life. Behind it there might have been anything. She had put out her hand a little way, the bare one, with the fingers spread. He thought that she was going to touch his face, to see if it was hot.
+
+"I'd have to report this," she said. She was talking to herself. "What would I put?"
 
 He could feel the others now, through his feet. Four wolves had come down off the bank and they were spreading out to right and left, as they'd been taught to.
 
@@ -108,11 +122,15 @@ He'd only wanted to widen it.
 
 It went off like the end of the world. It ran away from him in both directions, faster than you could look. The whole river gave a groan and let go. The stakes toppled over.
 
-Slabs as big as threshing floors tipped, and ground against one another, and stood up streaming, and the water came boiling out between them, ten feet of it, and then twenty, and then thirty, as black as a boot.
+He hadn't meant it to do that. He'd never broken anything bigger than a door. Slabs as big as threshing floors tipped, and ground against one another, and stood up streaming, and the water came boiling out between them, ten feet of it, and then twenty, and then thirty, as black as a boot.
 
 The piece that he was on had started to move. He dug his claws in. He got the smock in his teeth. He turned, and ran along it, uphill, and jumped, and there was another one. He jumped from that. They sank under him, one after the next, and he was always just gone. He'd hit gravel. He had snow up to his chest. There were willows.
 
 He was over.
+
+He lay where he had landed, with his ribs going in and out. He waited for it to be spent. It always was. You did a thing like that, and then you paid for it, and he shut his eyes and got ready. He counted up to ten.
+
+Nothing came to collect.
 
 ---
 
@@ -122,11 +140,19 @@ It was so quiet, after that. The river gulped. Little bits of ice were chiming t
 
 She hadn't gone with them. She was standing by herself, right at the edge, with her boots in the wet. She had no gloves. She'd let go of the spear, and it lay beside her. She could have thrown it. It wasn't very far.
 
-She wasn't doing anything at all. She only looked at him. Her plait had come undone.
+She wasn't doing anything at all. She only looked at him. Her plait had come undone. The wind had got into it, and she let it.
+
+One of the men called out to her from the bank. He called twice. She moved her head, but she didn't turn it round. There was a clock on the ice behind her, broken, face up, and it would be saying whatever time it had been when he was a Red.
 
 The light was almost gone. It had left the hills, and the sky was a dark, clear green, with a star in it. In between the two of them the water had begun to settle. It rocked, and flattened. It turned to black glass.
 
 He could see her eyes in it. They were lying on the surface, side by side, orange, quite steady, like two lamps on a table.
+
+He ought to go. There was a boy on that hill, and an old woman who couldn't walk. He'd got to find out what the sky was doing up there.
+
+Away down the valley, twenty miles back, the cloud had come down on the shoulder of the mountain. It had been clear at noon. It lay along the top like a bolster now, and it was getting thicker, and there was no light in it anywhere.
+
+But he was thirsty. He hadn't had anything but snow since the morning. He went down between the willows, to where the bank shelved, and the new ice was already starting to feel its way out from the stones.
 
 He bent his head to drink.
 

@@ -16,7 +16,9 @@ Teck sat down so near to the egg that he was nearly on it.
 
 "Josper," said the fat man. "Salt. You?"
 
-"Letters," said Rusk.
+"Letters," said Rusk. "For the toll house."
+
+"Ah, you'll see Pym, then. He's a lovely man. My youngest had the croup, when we were stuck this side of the river, and he sat up with her so that the wife could sleep. A King's clerk! He made her a boat out of blotting paper." Josper picked a bit of shell off his chins. "She's still got it. She won't have it put in water."
 
 "*I* did a quarter of an hour today," said Teck.
 
@@ -104,7 +106,13 @@ There was a sixth sledge, eight years ago. It'd had a folded sack on the end of 
 
 *Thirty-eight. Thirty-nine. Forty.*
 
-Two more lamps. A cart, with a cover laced down over it. A farrier's wagon. And then the road was only a road again, with the wind on it, and a lot of new lines, shining.
+Two more lamps, and then a cart, with a cover laced down over it. The lacing had come undone at one corner. As it went by, the wind got in there and folded the canvas back.
+
+A table lay underneath, upside down, with its legs in the air. Buckets had been stacked between the legs. On top of the buckets was something flat, wrapped in a blanket, and where the blanket had slipped it shone. It was brass.
+
+Rusk found that he had put his right hand behind his back. He had laid that hand on a plate like that one three times over, while a tired man watched him, and nothing had happened.
+
+A farrier's wagon. And then the road was only a road again, with the wind on it, and a lot of new lines, shining.
 
 Out at the post, one after the other, the lamps swung round and began to climb.
 

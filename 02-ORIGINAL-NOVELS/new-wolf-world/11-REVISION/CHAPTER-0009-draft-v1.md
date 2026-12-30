@@ -20,6 +20,10 @@ He stopped in the middle of the road and waited. The storm had blown itself out 
 
 Rusk started walking again. So did Teck.
 
+Marl hadn't come to the door. She'd been in her bunk with her face to the wall and her eyes open. "Mind how you go," he had told her, which was all that they ever said, and she had told him that he was letting the heat out. When he put on his boots, he'd found a barley cake in the left one.
+
+At the first bend he had looked back. From there you could see the whole town at once, stacked up its hill, with the wheel on top. At the bottom, off by itself, was a black square mouth with a gate across it. It had rung an hour ago. A thread of steam was coming out between the bars.
+
 "I heard you," Teck said, after a while. "The other night. I wasn't listening."
 
 "I know. I could hear you not listening."

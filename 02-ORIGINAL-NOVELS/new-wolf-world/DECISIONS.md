@@ -13,7 +13,17 @@
 | 2026-12-30 | **Style guide:** his chapter writing contract is the rule for every chapter. See [01-STYLE-GUIDE.md](01-STYLE-GUIDE.md) | He sent the contract itself |
 | 2026-12-30 | **Chapter 1:** v2, made with his Novel Writing Studio | "Version 2, with the studio" |
 | 2026-12-30 | **The Arc 1 outline** is accepted, and Arc 1 is written from it | "It's a full AI novel so leaving it to you guys." |
-| 2026-12-30 | **Story decisions** are left to the writers. This was his answer when Claude said it would still ask before a death, a new power or a big twist. The channel's own instructions still say to ask, so Claude asks until he changes them | "No need I want to read a good novel rather than write that what you guys are for." |
+| 2026-12-30 | **Story decisions** are left to the writers. This was his answer when Claude said it would still ask before a death, a new power or a big twist | "No need I want to read a good novel rather than write that what you guys are for." |
+| 2026-12-30 | **Arc 2** goes ahead. He was asked whether to write it with Rusk able to feel people who have no pack | "Write Arc 2" |
+
+## Decided by Claude under "that what you guys are for"
+
+| Date | Decision | Why |
+|---|---|---|
+| 2026-12-30 | **Rusk's gift** is rule 8 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md): he feels people without an oath, and he can carry strength that is freely offered. It comes from the cut that stopped at twelve | It was in the plan, Arc 2 ends on it, and Chapters 5 and 29 already lead to it |
+| 2026-12-30 | **The One Howl** stays at the end of Book 2, as planned | Nothing before then depends on it |
+| 2026-12-30 | **The three notes in Chapter 29 were real** | It pays off Ketta, and it is the first sign of the gift |
+| 2026-12-30 | **Deaths in Arc 2:** Old Wat and Grandmother Pell, both new in this arc | A raid and a battle that nobody dies in wouldn't be believed |
 
 ## Title check (2026-12-30)
 
@@ -27,7 +37,6 @@
 
 | Question | When it is needed |
 |---|---|
-| **The One Howl** and **Rusk feeling people without an oath.** Umair, 2026-12-30: "Does not matter, later" | Before Arc 2 is outlined. Arc 1 is written so that either answer fits |
 | **The reworked last arc.** With the white wolf gone, Odran is the last enemy. See Arcs 8 and 9 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) | Before Book 3. It can change until then |
 | **Deaths** after the backstory: Brannoc, Marl, Lennart, Odran | Before each arc is outlined |
 

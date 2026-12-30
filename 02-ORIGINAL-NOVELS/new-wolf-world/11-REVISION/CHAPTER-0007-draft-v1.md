@@ -130,6 +130,24 @@ Dunn put his cap back on, with care. The key wouldn't fit in his pocket, so he h
 
 "That's the way."
 
+Berrand had turned to go in. He stopped with one boot on the step.
+
+"Carrier," he said.
+
+Four hundred heads came round.
+
+"I can't fine you. You've nothing that would go in a column." He had got out a handkerchief. He wiped the drip off his nose, and folded it back along its creases. "So I'll tell you what it comes to, and you can do as you like with it.
+
+"It's four sacks. It's a good man off the face, where he cuts a ton and a half a shift, and a worse one put on in his place. There'll be a doctor. There generally is, on that level." He had it all in his head. He didn't say it to hurt. "You'll still have the letter to take. I said so, and it's written down. Stiles will send."
+
+"I'd have paid it," said Rusk.
+
+He hadn't spoken all morning, and it came out cracked.
+
+"With what?" said Berrand.
+
+He seemed really to be asking. He waited, with his head bent, as he might have waited for a slow boy to finish a sum. Then he nodded, and went up the steps, and took the book with him.
+
 ---
 
 They let the houses go by lanes, so as not to crowd the gate.

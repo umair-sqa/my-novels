@@ -1,6 +1,6 @@
 # Chapter 26: The Deep Level
 
-They had counted two hundred and six props, and passed eleven chalk fish, before Teck told them that he was afraid of the dark.
+They had counted a hundred and ninety props, and passed eight chalk fish, before Teck told them that he was afraid of the dark.
 
 He didn't put it like that. He had been walking in the middle, with one hand on Marl's shoulder and the other one wound into the tail of Rusk's coat. He'd been singing. It was the ladle song, and he had got the words wrong.
 
@@ -32,9 +32,33 @@ Rusk took off his belt. He put one end of it through Teck's, and buckled it, and
 
 ---
 
+After the ninth fish they stopped, because Marl needed to. There was a shelf cut in the rock there. Somebody had left a row of tallow stubs along it, and a tin mug on a nail, and it was all furred over with white, like the inside of a kettle.
+
+"There's two," said Teck.
+
+He was holding up the lamp. Dunn's chalk fish was where it ought to be, on the left hand. But there was another one next to it, underneath the white, that had been cut with a chisel. It was a good deal better than Dunn's. It had scales, and a cross sort of eye.
+
+Beside that was a third, quite tiny, very crooked, down at about the height of Rusk's knee, and it had been given legs.
+
+"That's his dad's," said Rusk. "The big one."
+
+"Who's the little one, then?"
+
+They all looked at it.
+
+"That'll be him," said Marl. "He'll have come down with his father's dinner." She put out one finger. She didn't touch it. "He'd have been about the size of that boy."
+
+It was very still. A long way off, something dripped. Teck had stopped shaking, or he had very nearly stopped. He stood there with the lamp held up, and his face close to the rock, and he breathed on it, and rubbed with his cuff at the place where the legs were.
+
+"He's drawn it on every one since," he said. "By himself. All the way down."
+
+"Hold that steady," said Rusk.
+
+---
+
 The second gallery had water in it from wall to wall.
 
-It lay so black and so still that they'd walked into it before they knew. The roof came down to meet it. On the last of the props that stood clear, there was a fish, and underneath the fish Dunn had drawn a small man up to his neck.
+It lay so black and so still that they'd walked into it before they knew. The roof came down to meet it. On the last of the props that stood clear, the two hundred and sixth, there was a fish, and underneath the fish Dunn had drawn a small man up to his neck.
 
 "He might have mentioned that," said Marl.
 
@@ -44,7 +68,7 @@ Nobody spoke. Rusk had the end of the belt in his teeth. He had Marl's collar in
 
 Three hours in the Tol, he told himself. This was a bath.
 
-They came up onto stones at the other side. They sat in a row with their backs against the rock and passed the potato from hand to hand.
+They came up onto stones at the other side. They sat in a row with their backs against the rock and passed the potato from hand to hand, one bite each.
 
 "What did you say to your fellow?" Marl asked him, when she could talk. "Back at the gate there. You said something."
 

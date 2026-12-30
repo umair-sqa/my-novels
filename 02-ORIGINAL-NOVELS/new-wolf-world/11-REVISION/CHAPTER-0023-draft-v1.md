@@ -6,6 +6,8 @@ Rusk had stopped with one foot in the air.
 
 It came again. It was a flat brassy note, a long way back, over toward the river. It held on, and dropped, and held. Then another one spoke up, much nearer. That was to the west. After a moment there was a third, thin as a gnat, up ahead of them in the hills.
 
+The echo went off up the valley and took a long time to finish.
+
 "Three cows," said Teck.
 
 "That's the King's post," said Rusk. "It means, *Look out for*. Wait."
@@ -54,7 +56,7 @@ Her hands had never stopped. The milk went into the pail, *hiss, hiss,* one side
 
 "They came by here in the night," she said. "A week ago. All those sledges." She spoke as if they had been in the middle of a conversation. "I got up to see to this one, and I stood in the yard. I'd got the door open. They went right past me. I've not had a proper night's sleep since."
 
-No one said anything. The cow shifted its feet.
+No one said anything. The cow shifted its feet, and blew into the manger.
 
 "I keep thinking there was something that I ought to have shouted," said the woman.
 
@@ -72,7 +74,7 @@ They went by so close that Teck's coat brushed her shoulder. She had put her for
 
 It was after midnight. They had come round the shoulder of a hill, and there was a sheepfold with a bit of roof on it, and a spark under the roof, and she was sitting beside that with her boots off. She had a hare on a stick.
 
-Teck gave a sort of sob, and fell over her feet. She pushed him to one side with her heel, and turned the hare.
+Teck gave a sort of sob, and fell over her feet. He'd run most of the last mile, and he had done it on two legs, with his mouth shut, because he had been told to. She pushed him to one side with her heel, and turned the hare.
 
 "I was at Coldwell on the sixteenth," she said to Rusk. "A man with a hay cart told me that he'd had two of you, going south, and that one was a chatterbox, and he'd gone quiet. I thought, that's not right.
 
@@ -92,11 +94,11 @@ She couldn't read. She held it to the fire all the same, and turned it round, an
 
 He showed her.
 
-"It's very small," said Marl.
+"It's very small," said Marl, after a time.
 
 "He squeezed it in."
 
-She was quiet for a time. A lump of snow slid off the roof. Then she turned the paper over. "And this is them that you don't know."
+She was quiet for a time. A lump of snow slid off the roof. She put the tip of her finger on it, on the crooked little line at the bottom, and it covered him up completely. Then she turned the paper over. "And this is them that you don't know."
 
 "Three hundred and forty. It's for midwinter. I saw the straps, Marl. They've put fur on them."
 
@@ -107,6 +109,24 @@ He'd thought that he would have to argue with her. All the way up from the mill 
 "You were about to."
 
 "I was about to say, eat that before it burns."
+
+She turned to Teck, then, who had got hold of a leg and was burning his mouth on it.
+
+"What did *you* say to him?" she said.
+
+"Me? I never said a thing."
+
+"That's what the hay man told me."
+
+"I didn't, though. I said it was a good plan." He was speaking with his mouth full, and he wouldn't look at her.
+
+"I said it about four times. I didn't know what else to do. I thought, if I say it, then he's got to do it because of me, and he'll hate me. And if I don't say it, then they'll all..." He swallowed. "So I just thought it. I sat on the back of that cart, and I thought it as loud as I could."
+
+Marl leaned across. She took his chin between her finger and thumb, and turned his face to the fire, and gave it a long look, one side and the other, as she would have looked at a coin that she had been told was a bad one.
+
+"Eight years I've been at him," she said. "With my *mouth*."
+
+She let go. She pulled the other leg off the hare and gave him that as well.
 
 ---
 

@@ -22,13 +22,25 @@ The laugh went out of the boy's face. He pulled the grey gloves up at the wrist.
 
 Rusk had been asking himself that for six miles. He didn't have the pieces. He only had her voice, under the bridge in the morning. *This one did.* "I don't know," he said. "I think she'd like to see what I do."
 
-He unlaced his left boot.
+He unlaced his left boot. It took him some time. His fingers had split again, along the same lines, and the lace had frozen into the eyes. Teck watched him for as long as he could stand it, and then he knelt down in the snow and did it for him, with the grey gloves off and held in his teeth.
 
 ---
 
 He opened it out on his knee, with his back to the wind. The oilcloth had done its work. The four columns were as sharp as the day he'd torn them out, and the small careful letters, and the little fat ships.
 
-"There's forty-five, and I know where," he said. "They're all south of here, more or less, or they're west. Look. There's eleven in Lodd. It's on the way. There's nine at Highmark. I could do the lot before the spring."
+"Which is he?" said Teck. "Your brother."
+
+Rusk showed him. Teck got down close to it. He wasn't a quick reader. He did it with his finger, and he made the shape of each letter with his mouth.
+
+"*Sound*," he said. "*Cries.*" He sat back on his heels. "Did he?"
+
+"No. He never did. He'd come off a roof, once, and he only said that it was higher than it looked." Rusk smoothed out a corner that didn't need it. "I didn't know that it was a thing you could put. I'd have thought that they all would be."
+
+"They'd have put it for me," said Teck.
+
+A few grains of snow blew along the step. They both leaned over the page, to keep them off it.
+
+"There's forty-five, and I know where," said Rusk. "They're all south of here, more or less, or they're west. Look. There's eleven in Lodd. It's on the way. There's nine at Highmark. I could do the lot before the spring."
 
 "And that's the ones with the boats," said Teck.
 
@@ -106,11 +118,19 @@ There was a bird on the pole. Rusk watched it wipe its beak.
 
 Neither of them spoke until the hut was out of sight. Then Teck said, in a small voice, "I don't think that I like being let go."
 
-A little farther on, a man with a hay wagon let them sit on the tail of it. He'd seen the ears, and he'd shrugged. He was going to Coldwell himself.
+A little farther on, a man with a hay wagon let them sit on the tail of it. He'd seen the ears, and he'd shrugged. He was going to Coldwell himself, for another load.
+
+"I can't cut it fast enough," he told them, over his shoulder. He was a cheerful man with a red nose. "I've sold every stalk I had, and my brother's, and now I'm buying it in. I've never known a winter like it. It's the King's horses. There's eighty of them stood up there on the north track with nothing to eat, and nobody'd thought to ask."
+
+"What are they there for?" said Teck.
+
+"Couldn't tell you." He clicked his tongue at his own horse. "I said to the sergeant, what's it all in aid of? He said, 'How's your family?' So I said, 'They're very well, thank you.'" He laughed, and then after a bit he stopped. "I've got the roof to do, you see," he said. "I'd never have got the roof done."
+
+He didn't talk any more after that.
 
 Rusk sat with his bad leg stretched out in front of him. He said over the eleven for Lodd. The potter would be there, and the midwife. They'd been sent to the same town. He wondered whether they had killed each other. He'd go to the potter first. *You won't know me,* he would say.
 
-He tried it out under his breath, so as to have it ready. *You won't know me. I've come to...*
+He tried it out under his breath, so as to have it ready. He would have his cap off, and he'd stand well back from the step. *You won't know me. I've come to...*
 
 He found he couldn't think what came next. He'd always had that part.
 

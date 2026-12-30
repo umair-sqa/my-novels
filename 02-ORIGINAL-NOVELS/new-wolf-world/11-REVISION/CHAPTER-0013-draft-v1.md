@@ -110,11 +110,41 @@ He had never been any good at it. Teck's face didn't change, but he began to gat
 
 ---
 
+"More," said Teck.
+
+They were behind the tripe shop on Eel Street, on the afternoon of the thirteenth, among the barrels. The woman there would serve a stray, if he came round to the back and didn't stand about. She'd put a tin plate down on the step. It had a suet pudding on it the size of a hat.
+
+"I've had two," said Rusk.
+
+"You told me yourself. You said it was like a stove, and it's what you put in it." Teck had worked it all out. He had even drawn it in the wet with his finger, a round thing with a door. "So you've got to be *full*. You've got to be so you can't bend."
+
+It was a good pudding. It had kidneys in it. The gravy had soaked right through. Rusk ate as he'd have loaded a cart, steadily, a bit at a time, packing down the corners. Sweat had come out on his forehead. He couldn't recall when that had last happened to him in the winter.
+
+Teck was counting out money on a barrel head. It was Berrand's. It came to not very much, and he pushed it into two piles, and then into one.
+
+"That's the last of it," he said. "That's all of what you got for the box."
+
+Rusk had stopped with the spoon in the air.
+
+He thought about that. It had been on his back for four days in the one shape, and now it was going to be in his stomach for three hours in another. He looked at the kidney on the end of the spoon.
+
+He ate it.
+
+"Can you bend?" said Teck.
+
+"No."
+
+"Good. Have some bread."
+
+The woman came out for the plate. She looked at how clean it was, and she looked at Rusk. She went in without a word and came back with the end of a treacle roll.
+
+---
+
 There was still the bolt.
 
 "I could do that," said Teck.
 
-They'd shared the pie by then. It was dusk on the day after, the thirteenth, and the lamps had been lit along the parapet. The wagon was due in the morning. A grey fog had begun to come up off the Tol.
+They were back under the bridge by then. It was dusk, and the lamps had been lit along the parapet. The wagon was due in the morning. A grey fog had begun to come up off the Tol.
 
 "I could go in and see the cat," he said. "I could say that I'd come to say goodbye. He'll give me a biscuit, and I'll tell him that I'll fetch the water for him. He's got a bad back.
 
@@ -132,7 +162,15 @@ Rusk had no answer to that.
 
 "There were thirty of them in that yard," said Teck. "When I got this." He put up a finger, and touched his ear. "I used to think, what if one of them had just *done* something? Even if it was something stupid. Even if it was only to throw a bun." He wiped his nose on the back of his glove.
 
-Then he stood up, and knocked his head on the bridge, and swore. "It's only a bolt. I'll do it when I hear the nine o'clock. What do I do after that?"
+"You'd have to talk to him," said Rusk. "All the time you're in there. If you go quiet he'll look at you."
+
+"I can talk," said Teck.
+
+"I know that you can."
+
+"I never thought it'd be *for* anything." He gave a sort of hiccup. "I'll do the cat. I'll do what I'd have called him, I've got a list. I could go an hour on the cat."
+
+He stood up, and knocked his head on the bridge, and swore. "It's only a bolt. I'll do it when I hear the nine o'clock. What do I do after that?"
 
 "Go back to the bank, by the willow, where the boat ties up. Stay there. When I come down I'll need the blanket. If it gets to be one o'clock, and I haven't come..."
 
@@ -141,6 +179,14 @@ Then he stood up, and knocked his head on the bridge, and swore. "It's only a bo
 "If I haven't come," said Rusk, "you go to Marl. You tell her that she was right. She'll like that."
 
 It didn't get a laugh. Up on the bridge the watchman was calling the half hour, and the fog had taken the far bank and was starting on the piers. He could still see the brazier. It was a small red smudge, a long way out over the water, and there was a shape beside it that stamped its feet.
+
+"What's he like?" said Teck. "Your brother. In case it's me that has to look for him."
+
+Rusk had to go a long way to get it. "He never lets go of things," he said. "He'd come down a hill on a tray, and you'd be shouting at him to let go, and he'd just hold on harder."
+
+"He sounds all right."
+
+"He was six."
 
 He sat down on the stones and pulled off his boots.
 

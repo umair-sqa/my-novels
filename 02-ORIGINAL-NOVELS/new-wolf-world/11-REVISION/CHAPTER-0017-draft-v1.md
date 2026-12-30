@@ -90,13 +90,29 @@ He had gone to the end window, the one that looked down the river, with the new 
 
 "I'm quite good at it," he said. "I could count to a hundred."
 
-He'd fetched the rope off the bucket. He tried to tie it to the leg of the stove, and his fingers wouldn't, and Rusk crawled over and did it with his teeth. When he looked up again Pym was standing over him with a square of yellow oilcloth, cut from some old wrapping. The ghost of a stencil on it said LENSES.
+He looked round the room, as you do when you're leaving a house and you know that you've forgotten something. His eye fell on the rope.
+
+He got it off the bucket. He tried to tie it to the leg of the stove, and his fingers wouldn't, and Rusk crawled over and did it with his teeth. When he looked up again Pym was standing over him with a square of yellow oilcloth, cut from some old wrapping. The ghost of a stencil on it said LENSES.
 
 "It'll run," said Pym. "If it gets wet. It's only pencil on that side, that's all right, but the ink would *run*."
 
-He folded the leaf himself. He did it in four, and then in eight, and he pressed the creases down with his thumbnail. He wrapped it in the oilcloth as you'd wrap a sandwich for a child, and tucked in the ends. He put it into Rusk's hand, and closed his fingers over it one by one.
+He folded the leaf himself. He did it in four, and then in eight, and he pressed the creases down with his thumbnail. He wrapped it in the oilcloth as you'd wrap a sandwich for a child, and tucked in the ends, and looked it all over for a gap. He put it into Rusk's hand, and closed his fingers over it one by one.
 
 "There," he said. "It's quite legible."
+
+He didn't let go of the fingers.
+
+"Is it with one L?" he said.
+
+"What?"
+
+"Ansel. I only had it by ear, you see. I didn't care to ask her again. I've always been afraid that it might have two."
+
+Rusk had to think. He'd never written it down. He'd been shown it once, by his mother, with a stick, in the snow behind the goat shed.
+
+"It's one," he said. "It's got a stick with a hook on it, at the end."
+
+"Oh, I *am* glad," said Pym. His whole face had begun to come to pieces, from the chin up. He gave the hand a small quick shake, and put it away from him. "Go on, now. Go on. I'm no good at this. I shall start."
 
 ---
 
@@ -124,7 +140,7 @@ The dry little voice followed him for longer than he'd have thought. It kept ver
 
 "...twenty-two. Twenty-three."
 
-He ought to swim. He moved something, an arm perhaps. The edge of the ice went by, grey, on his left side, a yard off. He watched it go. It broke away wherever he put his hand on it.
+He ought to swim. He moved something, an arm perhaps. The edge of the ice went by, grey, on his left side, a yard off. He thought that somebody ought to do something about that. It broke away wherever he put his hand on it.
 
 Up ahead the bank bent round, and the ice there was thicker, and came out farther. Under it was a sort of black mouth, that everything went into. He'd seen a fish head go in. He had seen an apple core.
 

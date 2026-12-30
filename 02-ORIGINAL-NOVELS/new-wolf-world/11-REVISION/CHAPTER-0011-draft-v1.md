@@ -18,6 +18,22 @@ People pushed by with their arms full. When they saw the ears they pushed by a l
 
 He had been looking at the faces since the gate. Brow, eyes, jaw. A woman with a basket of eels. A man on crutches. A tall girl, laughing, with the wrong teeth.
 
+Teck had stopped at a stall. He would stop at anything.
+
+It was a big stall, and cheap, and people were digging in it with both hands. It had coats in heaps, and good boots tied together by the laces. It had bolsters, clocks, a rocking horse with one ear. Somebody had pinned up a pair of sheets with two sets of letters sewn in the corner and a heart in between.
+
+"It's all sound stuff," the woman behind it was telling everyone. "It's off a farm sale, up north. They go away and they leave it, would you believe that? I'd never. Mind your fingers, my love, that's the bread knife."
+
+There was a box at the end, by itself, with a card that said ANY FOR A PENNY. Teck put his hand in it and brought up a fistful of keys.
+
+They were door keys. Some were as long as a finger and some had bits of wool tied to them, red, or blue, so as to tell which was the front. There must have been sixty. He let them run back through his fingers. They made a cheerful sort of noise.
+
+"What do people want these for?" he said.
+
+"It's for the brass," said the woman.
+
+He wiped his hand on his trousers. After that he kept close to Rusk, and he didn't stop at anything else.
+
 "You're doing it again," said Teck.
 
 "Doing what?"
@@ -98,13 +114,17 @@ He took off the spectacles and polished them. He was really moved.
 
 He gave them tea in thin white cups, with the handles turned the right way for them to pick up. He asked Teck what the cat ought to have been called, and he listened to the answer. When a drover rang, he went and wrote down forty geese, and wished him a safe road, and meant it.
 
+A little girl came in with a hen under her arm, and wanted to know what she owed. He got down on one knee to look at the hen. He told her that hens went free on market days. He wrote that down, too.
+
 Rusk drank what was in front of him. The cup rattled when he set it back on the saucer, so he held on to it.
 
 ---
 
 They were out on the bridge again before either of them spoke.
 
-It had begun to get dark. The lamplighter was coming along the parapet with his ladder. Below them the river talked and sucked at the piers. Teck was walking with his hands jammed in his armpits, very fast, and people had to step round him.
+It had begun to get dark. The lamplighter was coming along the parapet with his ladder. He touched his cap to the toll house window, as he went by, and somebody inside tapped on the glass. Below them the river talked and sucked at the piers. Teck was walking with his hands jammed in his armpits, very fast, and people had to step round him.
+
+They passed the place where the big stall had been. It was sold out. A boy was sweeping up the straw.
 
 "He's nice," said Teck. "He's *nice*, though. He gave me a biscuit. It had a cherry on. I was sat there with the cat, and I ate it."
 

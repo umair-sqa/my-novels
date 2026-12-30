@@ -72,6 +72,20 @@ Rusk came to the table and took some peas from the jar himself, and laid them ou
 
 It was the first time in eight years that the row had got shorter.
 
+Something scraped, over by the door.
+
+Benno had come out at the far end of the table. He had both arms round the box, as far as they would go, and his ear pressed to the lid.
+
+"It's cold," he told them. "It's all cold inside."
+
+They both moved. Ketta was quicker. She had him by the back of his smock and halfway across the kitchen before Rusk had got round the table. She turned his hands over, front and back, and rubbed them hard on her skirt.
+
+"We don't touch that," she said.
+
+"What is it?"
+
+Neither of them told him. She sat him down by the stove with a wooden spoon, and moved the bench across, so that it stood between the boy and the box. It took her a moment to find her place in the row of peas.
+
 "You've kept all of them," she said.
 
 "I say them when I'm running. It's a good length. It gets you up most hills."

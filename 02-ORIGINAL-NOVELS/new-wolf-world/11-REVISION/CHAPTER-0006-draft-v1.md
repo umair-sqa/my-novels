@@ -8,6 +8,10 @@ That was all. It was ten minutes ago, and he had climbed most of the hill since 
 
 She had told her son about it. It would have been a story, on a winter night, with the stove going. Once there was a boy who howled.
 
+Past the pay office he had no more lamps, and he climbed by the feel of the ruts. Halfway up, somebody had set a bench into the bank, for people coming off shift. It had a slab of slate along the back, and names scratched on the slate, two by two. It had been swept. He stood next to it and changed the box to his other shoulder.
+
+A pit pony was coming down on its own, with a lantern swinging from its collar. It stopped when it got wind of him. It had only the one eye. It blew at the box, and laid back its ears, and went by on the far side of the road, up to its knees in the drift, and trotted the rest of the way to its stable.
+
 The big square house stood at the top of the mine road with its back to the mountain. Beside it, the winding wheel turned against the stars. There were fourteen windows across the front, and not one was lit.
 
 A steward let him in. He was a thin man in two waistcoats. He looked at the box and stood well to one side of it. Then he drew a watch out of the inner waistcoat and wrote something down on his cuff.

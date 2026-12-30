@@ -22,6 +22,20 @@ They'd been shouting on the bridge for hours, and ringing bells. Soldiers had go
 
 "Hush," said Rusk.
 
+"I saw him through the window," said Teck presently. "Mr Pym. I went back up. I know that you said not to. I only went as far as the lamp."
+
+"When?"
+
+"When you'd gone off to sleep. I thought that you were dead, and then you snored."
+
+He was talking so low that it was mostly breath. "They'd sat him in the green chair. They had put a coat round him. He'd got the cat. There were about six of them, all asking him things at the same time, and he just kept stroking it, and stroking it, and he had his eyes shut.
+
+"Then *she* came in. She never said a word. She got down and put his slippers on for him. They'd been letting him sit there with his bare feet in the wet."
+
+He was quiet for a bit.
+
+"I wish she'd shouted at him," said Teck.
+
 Someone had come down the bank.
 
 It was one person. They weren't in a hurry. The boots took a few steps along the frozen mud, and halted for some time, and took a few more. They came in under the arch. They were good boots, grey, and wet to the ankle. They stopped about nine feet from the end of the drain.
@@ -74,7 +88,27 @@ The corporal breathed through his nose. You could tell that he'd been up all nig
 
 "Yes," she said. "Isn't it."
 
-Nobody spoke. The Tol went sliding by. It was light enough now for Rusk to make out her hand. It hung down at her side in a grey glove, holding the core by its stalk.
+Nobody spoke. The Tol went sliding by.
+
+"Is that Harris, up there?" said the captain. "He needn't hide. Come down, Harris."
+
+It took him some time. He was a big man, by the noise that he made, and he stopped a good way off.
+
+"It was me, ma'am," he said. "I had him on the end of my spear. I thought that it was rats. Mr Pym had sent me down a bun." His voice wobbled. "I was eating it."
+
+"What did it feel like?"
+
+"Ma'am?"
+
+"When you put the spear in. You're the only one who touched him."
+
+The big man thought about it. They could hear him doing that, too. "It was soft," he said. "It gave. I leaned on it. And he never... You'd have thought he'd shout, wouldn't you? Anybody would. I'd have shouted."
+
+"So would I," said the captain. "You did what you'd been told to do, and you'd been told wrong. We said that nobody could go in that water. I'm going to put that in the report, and it'll have my name on it and not yours. Go and get some sleep."
+
+He went back up the bank a good deal faster than he had come down. Halfway, he stopped, and said, "Thank you, ma'am," to the snow.
+
+It was light enough now for Rusk to make out her hand. It hung down at her side in a grey glove, holding the core by its stalk.
 
 "I went out there in the boat, as soon as I could see," said the captain. "There's a crack at the back of that pier. There are claw marks in the crack.
 
@@ -110,7 +144,9 @@ Teck's fingers had got hold of his wrist.
 
 She had squatted down. All at once there was a good deal more of her in the opening. A grey coat, very plain, with a captain's bar on the collar. A brown plait. She was no older than Ketta.
 
-She had her back to them. She was looking closely at the edge of the ice, where it was all smashed, and where a kind of wide smear came up out of it across the mud. Someone had scattered pebbles on that. They'd done it in the dark, and in a hurry, and they had scattered them rather too evenly.
+She had her back to them. She was looking closely at the edge of the ice, where it was all smashed, and where a kind of wide smear came up out of it across the mud. Someone had scattered pebbles on that. They'd done it in the dark, and in a hurry, and they had scattered them rather too evenly, the way that you'd put currants on a bun.
+
+It had looked all right at five in the morning. Teck had been proud of it. He'd done it on his hands and knees, by feel, walking backward, flinging them out of his hat like a man sowing barley.
 
 Rusk watched her see it.
 
@@ -141,5 +177,17 @@ The boots had started to move off, briskly, up the bank. "He's a Red. He's thin,
 There was a short silence, while the corporal thought about it.
 
 "Oh," he said.
+
+Inside the drain Teck had put up his hand, very slowly, and taken hold of his own ear.
+
+"They come through here every day of the week," said the corporal. He sounded put out. "I must have let in four yesterday, with the wood."
+
+"Did you look at them?"
+
+"I looked at the *wood*, ma'am."
+
+"So did I," she said. "I came over that bridge behind one of them. I remember the basket."
+
+She didn't speak for a moment. A gull had started up, over the water.
 
 "Shut the gates," said Captain Sorrel. "Both ends of the bridge as well. I want every stray in Tolbridge standing in the market square by noon. Be polite about it."

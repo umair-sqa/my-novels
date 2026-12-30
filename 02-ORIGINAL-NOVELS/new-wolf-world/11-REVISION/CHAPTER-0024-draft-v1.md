@@ -70,7 +70,43 @@ She rubbed her forehead with her wrist. It left a black mark. She looked at the 
 
 "Have you got it?" she said. "The page?"
 
-He took off his boot. It was getting to be a habit.
+Boots were coming up the lane.
+
+She didn't look round. She took Marl by the shoulder and Teck by the collar, and she put them down behind the bellows, one on top of the other, and dragged the sacks across. She pointed Rusk at the coal hole. He went in backward, on his stomach. It was three feet deep. He pulled a shovel over the front of it.
+
+*Tink-tink, tink.*
+
+"You're late with those," said a man.
+
+He'd stopped in the doorway, with the snow behind him. He had a foreman's lamp, and a pick handle that hadn't got a pick on it. From the coal hole you could see him to the waist.
+
+"There's four hundred there," said Ketta. "You can take them. Mind, the top ones are hot."
+
+"They want everybody that's not on shift. It's this stray. There's soldiers up at the house, and *she's* there, that captain. She's had old Berrand out of bed to look at his maps." The boots came in. They went over to the bucket, and stood by the corner where the bellows were. "What's up with your lad? He's got big."
+
+One of Teck's feet was sticking out of the end of the sacks.
+
+It was next to Benno's. It was about four times as long. There was a hole in the toe.
+
+*Tink-tink,* went the hammer. *Tink.*
+
+"That's Dunn's old boots," said Ketta. "I put them there to dry."
+
+The foreman thought about that. Rusk could see one of his hands. It was on the pick handle, and it had begun to rub up and down. He was a neighbour, you could tell. He'd have been able to feel her heart from the end of the lane.
+
+"Are you all right, lass?" he said, in a different sort of voice.
+
+"I'm tired," said Ketta. "I've got my husband down that hole. I'm making nails."
+
+It was some time before he answered.
+
+"Right you are," said the foreman. He'd picked up the bucket. He got as far as the door with it. "I'd get those boots in," he said, looking out at the snow. "If I was you. They'll be round here in an hour."
+
+She gave him time to get to the corner. Then she leaned on the anvil, with both hands, and let her head hang down.
+
+"The page," she said.
+
+Rusk crawled out of the coal. He took off his boot. It was getting to be a habit.
 
 She wiped her fingers down her apron, both sides, before she would touch it. She unfolded it on the anvil, where it was warm. She could read, a bit; her father had taught her, for the orders. But the writing was so small.
 
@@ -86,7 +122,7 @@ She held a corner of it down with one finger and her eyes went to and fro across
 
 So he read them.
 
-He stood at the anvil with the forge on one side of his face. She worked the bellows. She'd said that somebody would wonder, if the noise stopped. The fire breathed in, and out, and the page went bright and dim, and he read each name as it came up out of the dark.
+He stood at the anvil with the forge on one side of his face. She worked the bellows. She'd said that somebody would wonder, if the noise stopped. She had shut the door, though. It dragged. It had not been shut in years. The fire breathed in, and out, and the page went bright and dim, and he read each name as it came up out of the dark.
 
 "*Marrit, 61. To Lodd. Sound. Jenet, 58. To Lodd.*"
 

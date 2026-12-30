@@ -30,6 +30,8 @@ The book didn't want to come. Its neighbours had closed in on it over the years,
 
 Behind the wall the snoring caught, and whistled, and went on.
 
+*If I'm caught,* he thought, *it'll be with this in my arms.* He listened to the boots on the arch. It was fourteen steps to the parapet, and a turn, and fourteen back. There was a stop in the middle, where the man blew on his hands. He fitted the next creak to the turn, and the one after it to the cough.
+
 He couldn't carry it anywhere. He slid down with his back against the shelves and let it come down on his knees. It was cold and smelled of glue. He opened it at the middle.
 
 *Salt. Salt. Oats. Salt.*
@@ -56,6 +58,10 @@ They had names. Hollin Ford had only been ages. Someone must have given Pym a be
 
 He read them.
 
+It was slow going. He had to stop, and shut his eyes, and wait for the spot to come up again, and then find the line. Sometimes he had only got half of a name when it went.
+
+He'd sit in the dark with *Mar* or *Wen* on the end of his thumb, and he would know the rest of it, of course, but he waited until he could see it.
+
 ---
 
 He'd carried them for so long in the order that they had stood in. Here they were in a different order altogether. They came by sledges. It was like meeting people you know in a strange town. The potter had been put next to the midwife. They'd never been able to stand each other.
@@ -68,7 +74,21 @@ He had never had that. He had only ever had the end of a road, with the dark clo
 
 *112. Ketta, 15. To Grayle. Sound, thin. Reduced.*
 
-A drop of water had fallen on the page. He dried it with the fur on his wrist. The ink hadn't run. It was good ink.
+A drop of water had fallen on the page. He dried it with the fur on his wrist. The ink hadn't run. It was very good ink. He'd have made it himself.
+
+Pym had put things in the margin. He'd used a pencil for it, and he had been in two minds, you could tell, for he had rubbed some of them out. *Asked after goats,* it said, next to Tolly. *Could not tell him.* There was a line joining Marrit to her sister. *Would not let go of sleeve. Let them stand together. No harm.*
+
+Against the potter it said, *Broke cup. Apologised.*
+
+He'd been a great roaring bully of a man. He used to throw his seconds at the wall. Rusk put his thumb down on *Apologised*, and it was a while before he could move it along.
+
+*Weaver, f., 33. Weaver, m., 35. To Saltgate, both. Asks if there will be a loom.*
+
+Somebody ought to have told them. It wouldn't have cost anything.
+
+Rusk had been past the weaving sheds in Saltgate, two winters ago, with a crate of candles.
+
+He'd heard the shuttles going, *clack* and *clack*, and a man and a woman singing over the top of them, a shade flat. He had stood there in the road with his mouth open. Then he had thought, *Everyone sings flat in the winter.* He hadn't gone in. They'd had a man on the door who didn't care for strays.
 
 He tried to keep a count of them, on his claws. Eleven to Lodd. Six to the mines at Grayle, but four of those had a line through them, and *resold*. Nine to Highmark. They were all in Carrow.
 
@@ -82,13 +102,23 @@ Then he turned the leaf, and all of the rest were the same.
 
 But where it should have said where, there wasn't any town. There was a stamp, done in black, very neatly, on every single line. It went on down that page, and the next one, and the next.
 
-He held the light as near as he could get it.
+He held the light as near as he could get it. His eyes had started to water, and it swam.
 
 It was a ship. A little fat ship with one sail, and over the top of the mast a crown with seven points.
 
 He'd carried boxes for lords, and he had carried them for three different Kings. He knew most of the seals there were between the mountains and the sea. He had never seen that one before in his life.
 
 *Ivo,* said the line under his thumb. *6. Sound. Cries.*
+
+He knew the hand by now. He could tell where Pym had been comfortable, and where he had wanted to get on. The letters leaned over a little here.
+
+There was a bit of pencil by that one as well. It had been rubbed out, and rubbed out again, until the paper had gone thin. He tilted it, and the red light slid across, and the dents came up.
+
+*Would not give his name. Gave his brother's.*
+
+He read it with his lips. He read it again.
+
+He took his thumb off the page, as there was nothing the matter with his thumb, and laid it across his eyes. He kept it there. He could hear the cat washing.
 
 And then there was the ship.
 
