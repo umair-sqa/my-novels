@@ -16,7 +16,7 @@ Okabe stood up too fast and knocked the inkstone off the desk. He left it where 
 
 By the time he reached the long-house porch, half the yard was awake.
 
-Hotaru sat where she had sat for eighteen days, wrapped in two blankets, with Kirie beside her at the cracked desk and a fresh sheet already half full. Hotaru's lips were moving. Her fingers folded and unfolded in her lap.
+Hotaru sat where she had kept watch since the morning after the attack, wrapped in two blankets, with Kirie beside her at the cracked desk and a fresh sheet already half full. Hotaru's lips were moving. Her fingers folded and unfolded in her lap.
 
 Her face had gone thin over the last weeks, and there were dark marks under her eyes, but her eyes were wide open and fixed on the empty air above the well, and she was saying numbers.
 
@@ -30,13 +30,13 @@ Okabe stopped beside him.
 
 "How does it look?" Okabe said.
 
-"Warm." Sasuke did not take his eyes off it. "Same as before. Stronger. She's been resting."
+"Warm." Sasuke did not take his eyes off it. "Same as before. Stronger. Maybe she's been resting."
 
 Something in Okabe's chest that had been clenched for eighteen days let go. Then he went up the steps, took a clean sheet from the stack, sat down on the boards beside Kirie, and began to make a fair copy.
 
 ---
 
-They had all of it by the twenty-third.
+They had the last full day of walking on the twenty-third.
 
 Eighteen days of silence. Then three days of walking, long runs, short runs, stairs, halts. Then, on the morning of the twenty-fourth, silence again, but a different silence. Hotaru said the thread had not gone still the way it had before. It hummed. It was warm and it hummed, steadily, as though something at the far end were being held in one place and was listening.
 
@@ -50,7 +50,7 @@ It was a wall of numbers, floor to shoulder height, all in one hand. Columns of 
 
 "Turns," Okabe said. "Natsu. Red chalk. Every halt, a mark."
 
-Natsu took the red chalk out of the box. He had the bent red bottle cap in his other hand, as he always did when he was working, turning it over and over between his fingers. He went down the wall marking halts. It took him an hour.
+Natsu took the red chalk out of the box. He had a bent red bottle cap in his other hand, as he always did when he was working, turning it over and over between his fingers. He went down the wall marking halts. It took him an hour.
 
 When he was done the wall had sixty-three red marks on it. Okabe counted them twice and got the same number both times. Then he sent Natsu up the hill for Kirie, because the marks plainly meant something and he could not see what.
 
@@ -64,7 +64,7 @@ At last she said, "These are road numbers."
 
 "Explain."
 
-"The Count's surveyors measured everything in paces. They walked it, so they counted in paces and left the standard measures for the office." Her burned hand came out of her sleeve and pointed. "Here. Thirty-one, halt, sixty-four. He had a standard of thirty-one paces between drain stones on the old roads. Every road crew knew it. Sixty-four is two lengths and a step for the turn."
+"The Count's surveyors measured everything in paces. They walked it, so they counted in paces and left the standard measures for the office." Her burned hand came out of her sleeve and pointed. "Here. Thirty-one, halt, thirty-three. Sixty-four from the start. He had a standard of thirty-one paces between drain stones on the old roads. Every road crew knew it. Sixty-four is two lengths and two short steps around a corner."
 
 Okabe read the numbers again, slowly, with that in his head.
 
@@ -128,7 +128,7 @@ It was not on the upper slopes. It was under them.
 
 Hotaru's numbers matched it stretch for stretch. The fit was rough. A blind old woman counting her steps does not walk thirty-one paces as a surveyor does; sometimes it was thirty, sometimes thirty-three.
 
-But the halts fell where the turns fell, and the stairs fell where the shafts fell, and the long runs fell where the long straight sections fell, and after the first hundred matches Okabe stopped counting the misses.
+But the halts fell where the turns fell, and the stairs fell where the shafts fell, and the long runs fell where the long straight sections fell, and after the first dozen matches Okabe stopped counting the misses.
 
 "She's under Kōzan," he said. "Or north of it."
 
@@ -138,15 +138,15 @@ But the halts fell where the turns fell, and the stairs fell where the shafts fe
 
 On the third day she found the end.
 
-Road nine ran for six days of Hotaru's walking, and the survey log ran out three pages before the thread did. Kirie turned the last page of the log and found nothing, and turned back, and frowned, and took the book to the window, and held the last written page up against the light.
+Road nine took up the last three days of Hotaru's record, and the survey log ran out three pages before the thread did. Kirie turned the last page of the log and found nothing, and turned back, and frowned, and took the book to the window, and held the last written page up against the light.
 
-On the back of it, where the ink had bled through from a page that was no longer there, there were marks.
+On the back of it, where wet ink had pressed against it from a page that was no longer there, there were marks.
 
 "Someone cut a page out," Kirie said. "Neatly. With a knife. But the ink came through."
 
 Okabe came to the window. Natsu came with him.
 
-The bleed-through was faint and backward. Kirie read it in the reverse without seeming to try; she had been reading the Count's hand upside down and backward and through paper since she was eight. Her lips moved.
+The impression was faint and backward. Kirie read it in the reverse without seeming to try; she had been reading the Count's hand upside down and backward and through paper since she was eight. Her lips moved.
 
 "*Road nine, north end*," she read. "*Forty paces. Chamber. Collar stone set, house form.* That's the same collar as the wells here. *Shaft dropped, depth unknown, lowest ring heard*." She stopped. Her finger rested on a small mark at the end of the line.
 
@@ -162,11 +162,11 @@ Okabe stood with the book in his hands, his thumb on the cut edge where a page h
 
 He thought about the ledger order. Fixed posts. *The key*. He thought about the wells under Kōgetsu, and the long-house well, and Haruka in the dark at the end of a thread that hummed and did not move. He thought about the forty-one oilcloth books on the north shelves, which he had read and indexed and trusted, and which had been lying to him by leaving one thing out.
 
-"His maps show three shafts at Kōzan," he said. "His survey shows four. His road accounts show road nine as a goat path. This shows it ending at a well I have never seen in any register."
+"His maps show three shafts at Kōzan," he said. "His survey shows four. I took road nine for a goat path. This shows it ending at a well I have never seen in any register."
 
-Kirie set the book down on the table.
+Kirie took the book from him and set it down on the table.
 
-"He kept everything," she said. "Every debt. Every name. Every child. He wrote down the color of the cart that took them. But he cut this out, and only this."
+"He kept everything," she said. "Every debt. Every name. Every child. He wrote down the color of the cart that took them. But somebody cut this out, and only this."
 
 She looked up at Okabe, and her face was very pale.
 

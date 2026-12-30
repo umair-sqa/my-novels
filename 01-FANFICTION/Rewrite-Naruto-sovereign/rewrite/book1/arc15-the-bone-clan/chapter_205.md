@@ -1,6 +1,6 @@
 # Chapter 205: Morning After
 
-*31 March, year twelve. Dawn, the rain thinning to drizzle, the long-house yard in Kōgetsu.*
+*31 March, year twelve. Dawn after the rain, the long-house yard in Kōgetsu.*
 
 ---
 
@@ -40,9 +40,9 @@ Okabe's eyes went to her face. Then to the water. He wiped the brush dry on the 
 
 Nanami and Daisuke came down off the porch at first light.
 
-They had been up there all night. Akane had seen them there every time she looked up from the well: two shapes in the lamplight, spears across, standing exactly where they had been told to stand. At some point somebody had relieved them, Yori or Goro, and they had not gone. They had sat down on the boards with their spears across their knees and stayed.
+They had been up there all night. Akane had seen them there every time she looked up from the well: two shapes in the lamplight, spears across, standing exactly where they had been told to stand. At midnight Yori and Goro had relieved them, and they had not gone. They had sat down on the boards with their spears across their knees and stayed.
 
-Now they came down the steps, the fourth step and the fifth and the rest, and crossed the twenty paces, and stopped in front of her.
+Now they came down the steps, and crossed the twenty paces, and stopped in front of her.
 
 Daisuke was tall and young and still had a voice that cracked, at the worst moments, whenever he shouted. Now he kept it low. He held his spear upright beside him and kept his eyes on a point above her left shoulder.
 
@@ -76,7 +76,7 @@ Akane knew that steel. It was on Kaito's arms and round Kenzō's wrist. No brand
 
 "You saw right," she said.
 
-She held out the cane. After a moment Nanami understood, and took it in both hands, and held it upright as if it were another spear.
+She held out the cane. After a moment Nanami leaned her spear against the curb, took the cane in both hands, and held it upright as if it were another spear.
 
 "Take that to the long-house. Put it by her bed. Then go and sleep."
 
@@ -84,7 +84,7 @@ She held out the cane. After a moment Nanami understood, and took it in both han
 
 "That's an order," said Akane, "and you both know what orders are for now."
 
-They went. Halfway to the porch, Daisuke put his free hand over his face and kept walking.
+Daisuke collected both spears in one hand. Halfway to the porch, Daisuke put his free hand over his face and kept walking.
 
 ---
 
@@ -98,7 +98,7 @@ He had gone down twice more before Sasuke caught his arm.
 
 Now Naruto was asleep on the woodshed floor with his back against the chopping block and his mouth open, and Sasuke stood in the doorway above him, looking at the well.
 
-His gaze sat above the well, a little higher than the water. His eyes had their rings in them, both of them, and he was looking at something in the air over the water that nobody else in the yard could see.
+His gaze fixed on the air just above the water. His eyes had their rings in them, both of them, and he was looking at something in the air over the water that nobody else in the yard could see.
 
 Akane got up off the curb. Her knees had locked in the cold, and she had to stand still for a moment before they would carry her.
 
@@ -180,7 +180,7 @@ Akane looked up. Her sister had the top step to herself, a blanket around her sh
 
 Akane handed him the bowl and walked to the porch.
 
-Her boots knew the way. She counted without meaning to. One at the well curb. Seven. Thirteen. Twenty at the bottom step, where the mud was churned flat and there was still a dent where a cane had stood.
+Her boots knew the way. She counted without meaning to. Seven to the dent the cane had left. Thirteen more to the bottom step. Twenty.
 
 She climbed the steps and settled beside her sister on the damp top board.
 

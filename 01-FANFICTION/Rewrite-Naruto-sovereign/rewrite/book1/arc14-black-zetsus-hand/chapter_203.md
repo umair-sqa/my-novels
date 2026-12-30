@@ -16,7 +16,7 @@ Hotaru had come down off the clinic roof at dusk white to the lips and said one 
 
 "Reds," she said, at the end of the second walk. "Close up."
 
-They closed up. Twelve of them tonight, the whole line, in a ring three deep round the woodshed where Kaito slept. Hayato's Whites held the outer fence and the gate. Kenzō stood at the shed door with his spear grounded and Masu's cuff dark on his right wrist. Under the cuff, the brand in his palm showed no light at all.
+They closed up. Twelve of them tonight, the other two on her mother. They formed three ranks across the front of the rebuilt woodshed where Kaito slept. Hayato's Whites held the outer fence and the gate. Kenzō stood at the shed door with his spear grounded and Masu's cuff dark on his right wrist. Beyond the cuff, the brand in his palm showed no light at all.
 
 "Where are they?" Kenzō said quietly. He meant Sasuke and Naruto.
 
@@ -42,7 +42,7 @@ That night, rain drummed on the woodshed roof, and a lamp burned beside Kaito's 
 
 She listened. Rain on the roof, rain on the mud, the drip from the eaves into the barrel. A White coughing at the gate.
 
-Under it, very low, a low, held note.
+Under it, one low, held note.
 
 It came from the well.
 
@@ -56,7 +56,7 @@ Then the hands came.
 
 ---
 
-They came up out of the well as they had at the new moon, long and black and shining, too many joints in the fingers. Last time there had been six. Akane stopped counting at fourteen.
+They came up out of the well as they had at the new moon, long and black and shining, too many joints in the fingers. Last time she had seen two at the rim. Akane stopped counting at fourteen.
 
 "Low," she said. "Cut low. Go for the wrists. Leave the heads."
 
@@ -64,7 +64,7 @@ The front Reds cut low. The hands parted in wet clumps where the spears hit and 
 
 Kenzō was there before Akane could move, his spear through the black wrist and into the ground, pinning it. He leaned on the shaft. The hand writhed and could not come up.
 
-Where it touched the cuff on his wrist, it smoked.
+A long finger curled up the shaft. It smoked against the cuff on his wrist.
 
 "Seal-steel," he said through his teeth. "It hates it."
 
@@ -92,7 +92,7 @@ She had been waiting for it, and still it caught at her breath. A rectangle of b
 
 Out of it, walking, came the sleepwalkers.
 
-Last time four. Now she saw eight, ten, then lost the count in the rain. Men and women in night clothes with their eyes open and empty. Some she half knew from Okabe's lists. A woman with a quarryman's shoulders. Two boys in Rice cloth. Every one of them with the three hooked lines and the circle cut black on the side of the neck.
+Last time four had come down the path. Now she saw eight, ten, then lost the count in the rain. Men and women in night clothes with their eyes open and empty. Some she half knew from Okabe's lists. A woman with a quarryman's shoulders. Two boys in Rice cloth. Every one of them with the three hooked lines and the circle cut black on the side of the neck.
 
 "Bind them," Akane said. "Nobody strikes a head. These are people."
 
@@ -148,7 +148,7 @@ He turned. Rain ran off his chin.
 
 He went, his spear left leaning against the woodpile, his feet throwing up mud. She watched him reach the gate. A White opened it for him and shut it behind him, and he was gone into the rain.
 
-Four hundred paces to the east wells and back. Less, for a boy who ran like Ren. She did the sum in her head and did not like it, and put it away.
+Four hundred paces to the east wells and back. How many breaths would Ren need? She did the sum in her head and did not like it, and put it away.
 
 "Again," she said to the line. "They're coming again."
 
@@ -163,7 +163,7 @@ The hands came up from the well and the Reds cut them, and Kenzō and Daichi and
 
 But only from the well. Suzu had shut every other door they had. She sat on the clinic path with her arms white to the elbow and her teeth knocking, and nobody told her to go in.
 
-Twice Akane saw Kenzō's right hand clench round the spear when a hand came near him. The cuff stayed dark. The brand stayed dark under it. He did not look at his palm once, and she understood that he was not looking on purpose.
+Twice Akane saw Kenzō's right hand clench round the spear when a hand came near him. The cuff stayed dark. No light showed between his fingers. He did not look at his palm once, and she understood that he was not looking on purpose.
 
 Hayato came along the back of the line at one point with blood on his sleeve that was not his, and put his mouth by her ear.
 
@@ -173,7 +173,7 @@ Hayato came along the back of the line at one point with blood on his sleeve tha
 
 He nodded once and went back to the fence.
 
-Then, all at once, they came less.
+Then a spear went up and found nothing to strike.
 
 The hands slowed. The sleepwalkers in the doorway stopped walking forward and stood. The held note under the rain changed.
 
@@ -203,6 +203,8 @@ She began to walk.
 
 ---
 
+Twenty paces between the porch and the well. Her mother walked twelve of them. Thirteen. Steady, unhurried, the cane finding the ground before each foot, her face turned a little up into the rain.
+
 "Mother!"
 
 Akane's shout cracked over the whole yard. She did not hear herself use it. She was already running, the fork still in her hand, mud sucking at her boots, Reds turning to stare as she broke the line.
@@ -210,8 +212,6 @@ Akane's shout cracked over the whole yard. She did not hear herself use it. She 
 "Captain..."
 
 "Hold the line!" she shouted over her shoulder, and kept going.
-
-Twenty paces between the porch and the well. Her mother had walked six of them. Seven. Steady, unhurried, the cane finding the ground before each foot, her face turned a little up into the rain.
 
 Around the well, the black hands had stopped moving. They stood up out of the water like reeds, every one of them turned toward the small woman coming across the yard. Waiting.
 

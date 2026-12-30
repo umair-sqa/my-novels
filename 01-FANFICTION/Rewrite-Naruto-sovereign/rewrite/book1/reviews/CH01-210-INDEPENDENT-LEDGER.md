@@ -1,8 +1,8 @@
 # Uchiha Sovereign • independent publication review
 
-PR #70 • Review suite 2.2.1 • 29 December 2026
+PR #70 • Review suite 2.2.1 and repository guides • 29–30 December 2026
 
-**1–110 ready for serial publication. Next full read starts at 189.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–110 received full independent reads at 59bd53a. Chapters 111–134 received full independent reads at a2fc127. Chapters 135–140 received full independent reads at e0f5b7e. Chapters 141–164 received full independent reads at 93451b3. Chapters 165–188 received full independent reads at 7fa6479. Chapters 189–210 await review. No numerical gate certification. Earlier partial samples do not count toward coverage.
+**1–210 ready for serial publication. Independent editorial review complete.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–110 received full independent reads at 59bd53a. Chapters 111–134 received full independent reads at a2fc127. Chapters 135–140 received full independent reads at e0f5b7e. Chapters 141–164 received full independent reads at 93451b3. Chapters 165–188 received full independent reads at 7fa6479. Chapters 189–210 received full independent reads at 13bb995. No numerical gate certification. Earlier partial samples do not count toward coverage.
 
 ## Arc 1
 
@@ -273,3 +273,36 @@ Three readers covered 165–172, 173–180 and 181–188 with adjacent chapters.
 | 186 | Suzu recognizes the ice and risks her heat. Matched the original rescue, Shinjirō’s name, the seal, chakra support and rope transfer. |
 | 187 | Hisame gives the song away freely. Grounded the thaw, lid, house repairs, replacement glasses, register and hawk. |
 | 188 | Naruto holds Sasuke back under D-89. Clarified season balance, staggered couriers, Hotaru’s inference, moon position and D-134. |
+
+## Chapters 189–210 · 30 December 2026
+
+Full reads of 189–196, 197–203 and 204–210 included adjacent chapters, with separate checks of the revisions. The final pass reconciled the two-day journey from Konoha, the thirteenth step and the disclosure in 209. Chapter 211 takes the news to the Kage. The installed review packages were unavailable for the later batches. Reviewers used the repository guides, AU decisions and shared power map.
+
+| Chapter | Assessment and action |
+|---|---|
+| 189 | Shun offers Riku his name back without expecting recognition. Aligned D-96, water access, the single uncovered well, dispatch lengths, flight time and receipts. |
+| 190 | Okabe refuses to erase the last return. Distinguished marks on separate wells, four villages plus Rice, the order evidence and the local warning. |
+| 191 | Haruka challenges Akane’s right to keep Kaito uninformed. Restored sandals, basket and cup positions. Shun reports a blank rather than certain absence. |
+| 192 | Masu admits what her family knew. Secured Kirie’s work with her good hand, distinguished the three tests and placed the inspection at the open collar. |
+| 193 | Kurotsuchi forces the question of accountability after Sasuke’s threat. Matched the amended season, travel, D-93 and Hiro’s discovery and report. |
+| 194 | Sakura holds her ground. Both eyes track the lamp. Two days of thread strain preserve D-26. Aligned the escort, grandmother and the count from 149–150. |
+| 195 | Kaito protects the people who see his plates. Established boots and coat, tracked four sleepwalkers, three lost and one held on clean snow. |
+| 196 | Daichi rolls his sleeve up beside Kaito. Matched Sakura’s warning to 194, coat and annex movement to 195 and the Sayo account to 34. |
+| 197 | Masu shows care through fit and testing. Corrected the floating ice, cuff inventory, guard fabrication and sequence across a week. |
+| 198 | Haruka gives Akane the history of the note. Matched the watch entry, repeated reading and brand warmth to her choices in 199–200. |
+| 199 | Naruto backs Haruka’s refusal. Preserved her agency and Sasuke’s moon secret. Restored thread limits, intact sight and response to the hum. |
+| 200 | Okabe’s distrust of inference makes the discovery credible. Corrected household counts, the copied book, cap, slate and morning timing. |
+| 201 | Kirie gets the children out before reading the threat. Distinguished the hooked stroke from its secret tail and protected the chalk copy. |
+| 202 | Naruto refuses Homura while Akane orders protection. Clarified clothing, watch relief, the paper copy and timing before Hotaru’s alarm. |
+| 203 | Kaito claims the shed. Suzu stops the smaller openings. Matched the guard count, cuff contact, rebuilt shed and Haruka’s thirteen steps to 204. |
+| 204 | Haruka uses the ring and her own training to retain agency. Matched D-123’s fourth porch step, thirteen paces, seven taken, and the tunnel stops. |
+| 205 | Akane releases the guards from blame and refuses Kaito’s guilt. Aligned the relief, cane, spears, dent and dawn testimony. |
+| 206 | Hotaru reads what Sasuke misses and Ren hears the gait. Aligned the shared thread, pulse record and first two walking runs. |
+| 207 | Hayato gives away Naruto’s promise despite himself. Kept Karin’s two signatures distinct and tracked the cuff, search and watch. |
+| 208 | Ishiki’s grievance gives the warning a personal motive. Preserved the suspended viewing position, Jigen’s two winters and the private audience. |
+| 209 | Sakura makes Sasuke acknowledge the secrecy in public under D-92. Kaito challenges his refusal. Matched Daichi’s cuff and Haruka’s choice. |
+| 210 | Kirie corrects Okabe’s reading of the books. Matched eighteen days of silence, three walking days, survey distances and the missing page’s impression. |
+
+## Publication verdict
+
+Editorial and serial review pass for chapters 1–210. No outstanding author decisions identified. Haruka’s choice and the cost of Sasuke’s secrecy give the final discoveries personal stakes. Kirie’s missing page points into the next arc. The mystery remains open by design.

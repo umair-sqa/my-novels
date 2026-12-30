@@ -8,7 +8,7 @@ Wet snow slid off the school roof in long gray sheets all morning, and each time
 
 Kirie stood at the front with a stub of chalk in her good hand and her burned hand inside her sleeve. Eleven children sat on the benches with slates on their knees. The stove in the corner ticked. Through the one window she could see the drying sheds below, and past them the long-house roof, smoking.
 
-"Again," she said. "The stroke for *water*. Start at the top. Pull down, then hook."
+"Again," she said. "The stroke for *water*. Start at the top. Pull down, then hook. Stop there."
 
 Eleven pieces of chalk squeaked. One squeaked louder than the rest and kept going after the others stopped.
 
@@ -66,7 +66,7 @@ Kirie turned the slate toward herself. A bead of water sat on the stone below *N
 
 The stove was on the far side of the room. The window was shut. The roof was not dripping here; she would have heard it. She touched the frame with the back of her burned hand and found it dry.
 
-A second bead rose out of the stone beside the first. She watched it come up. It did not roll. It sat a moment, then drew itself out into a line, thin as a hair, and the line bent at the bottom into a hook.
+A second bead rose out of the stone beside the first. She watched it come up. It did not roll. It sat a moment, then drew itself out into a line, thin as a hair, and the line bent at the bottom into a hook. A tiny tail curled out beneath it.
 
 The stroke for *water*.
 
@@ -74,7 +74,7 @@ Kirie kept her face quiet.
 
 "Natsu," she said, in her ordinary voice. "Take the back row out to the woodshed and count the split logs for me. All of them. Come back with a number."
 
-Natsu was already standing. He had seen her hand go into her sleeve and stay there.
+Natsu was already standing. He had seen her burned hand go back into her sleeve.
 
 "Back row," he said. "Coats."
 
@@ -104,7 +104,7 @@ The black water had spread. It was moving now, slowly, from the bottom edge of t
 
 The strokes were in the Count's script.
 
-She had known that from the first hook. The plain script had no tail on *water*. The Count's script did.
+She had known that from the tail below the hook. The plain script had no tail on *water*. The Count's script did.
 
 She sat down on the front bench, where Taro's fish had been, and set the slate on her knees, and watched it write.
 
@@ -138,7 +138,7 @@ When he was finished, he held both slates side by side. The chalk copy was gray 
 
 "That one goes to Okabe," Kirie said. "Sanded, in the book. Whatever happens to this one."
 
-Natsu wrapped the chalk copy in his scarf, cupping the wooden frame with both palms.
+Natsu carried the copy out flat on both palms, his scarf draped over the raised wooden frame to keep the snow off the chalk.
 
 ---
 
@@ -158,7 +158,7 @@ Naruto crouched in front of the bench so his eyes were level with the slate. Bot
 
 "It is the Count's script. It is the hand from the collars. The same little hook to the left at the end of a stroke." She tilted the slate toward the window so the light lay across it. "And it is written for me. It uses the old house form, the one the Matron taught."
 
-She touched the frame. "Anyone else on the land who knows this script learned it from me, and I never taught them this form."
+She touched the frame. "None of my pupils know this form. I never taught it."
 
 Sasuke's eyes had changed. The rings stood in both, steady. He looked at the slate for a long time without moving.
 

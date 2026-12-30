@@ -1,6 +1,6 @@
 # Chapter 197: The Forge
 
-*Early February, year twelve. Morning, behind the cold store, Kōgetsu.*
+*Early February, year twelve. A week behind the cold store, Kōgetsu.*
 
 ---
 
@@ -22,7 +22,7 @@ Suzu set the bucket down by the trough. She was a young woman now, dark hair tie
 
 "Fill it."
 
-Suzu held both hands over the trough. Frost crept down its inside walls and thickened into a skin across the water. She drew her fingers apart, and the skin broke into clear plates that sank and knocked together at the bottom.
+Suzu held both hands over the trough. Frost crept down its inside walls and thickened into a skin across the water. She drew her fingers apart, and the skin broke into clear plates that knocked together on the surface.
 
 Masu put two fingers in, held them there and took them out red.
 
@@ -46,7 +46,7 @@ The hammer rang. Three blows flattened it. She turned it, struck, turned it, and
 
 She listened to it. A clean sound.
 
-She dropped it into the trough.
+She plunged it into the trough.
 
 The water shrieked. Steam rolled up over the rim and across her hands, and she held the tongs still until the sound died, then lifted the piece out.
 
@@ -54,7 +54,7 @@ A crack the width of a hair ran along one edge.
 
 "Again," she said.
 
-Suzu had come back with a second bucket. She bent to see the crack. "Bad steel?"
+Suzu had come back with a second bucket, this one full of water. She bent to see the crack. "Bad steel?"
 
 "Bad heat. Mine."
 
@@ -78,7 +78,7 @@ Masu turned back to the hearth so the girl would not see her mouth.
 
 ---
 
-By the second morning the forge had a roof. Masu had found two beams in the repair yard and cut them down herself, and a strip of old canvas hung over the open side against the wind.
+By the second morning the forge had a roof over the anvil. Masu had found two beams in the repair yard and cut them down herself, and a strip of old canvas hung over the open side against the wind.
 
 Suzu came with the first bucket while the sky was still gray. They had a rhythm now. Suzu filled the trough. Masu tested the cold with two fingers and fed the fire. When the charcoal settled, the hammer started.
 
@@ -170,7 +170,7 @@ He tried. The fingers moved a little. The thumb stayed folded, and under the ski
 
 "It's all I've got."
 
-She took his wrist and turned the hand over. The brand sat in the middle of the palm, a narrow ring, and fine black lines went up from it toward the wrist and under his sleeve.
+She took his wrist, turned the hand over and eased his fingers apart. The brand sat in the middle of the palm, a narrow ring, and fine black lines went up from it toward the wrist and under his sleeve.
 
 "This may hold it," she said, laying the cuff beside his hand.
 
@@ -222,7 +222,7 @@ Masu went back to the anvil. "Yes."
 
 Kaito came after midday with his coat fastened high and his sleeves pulled down over the knuckles. Two of Akane's Reds followed him at a distance along the path and stopped where the canvas began.
 
-Masu had been planning this one since the morning after the new moon, when she had gone to the broken woodshed and picked his torn sleeves out of the snow. She had laid them flat on her bench and marked where the plates had come through and where the spurs had torn the wool.
+Masu had been planning this one since the morning after the new moon, when she had gone to the broken woodshed and picked his torn sleeves out of the snow. She had laid them flat on her bench and marked where the plates had come through and where the spurs had torn the wool. While the second cuff cooled she had bent two guards to those measurements.
 
 He stopped by the anvil and looked at the two curved pieces on the bench.
 
@@ -294,7 +294,7 @@ Masu fed another bar into the coals.
 
 ---
 
-The days stayed short. Snow drifted against the forge wall, went soft in the afternoons and froze again at dusk. The charcoal pile shrank. Masu made three more cuffs. One twisted at the hinge under test and went back into the fire. The other two went up the yard.
+The days stayed short. Snow drifted against the forge wall, went soft in the afternoons and froze again at dusk. The charcoal pile shrank. Masu made three more cuffs. One twisted at the hinge under test and went back into the fire. One went up the yard. She kept the last for a final test.
 
 On the last evening of the week the forge burned late. The sky had gone black before she finished the last pin. Suzu had gone in with Hisame, and the cold store doors were shut for the night.
 
@@ -312,7 +312,7 @@ She had come alone, down the frozen path in the dark.
 
 "There's a stone by your left foot," Masu said.
 
-Haruka moved her foot until her sandal found its edge. "I heard it under the snow."
+Haruka moved her foot until her sandal found its edge. "I found it with my toe this morning."
 
 Masu pulled the stool toward the fire. "Sit."
 

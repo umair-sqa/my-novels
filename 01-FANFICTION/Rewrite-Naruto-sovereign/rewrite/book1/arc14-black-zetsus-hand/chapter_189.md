@@ -1,12 +1,12 @@
 # Chapter 189: Still Water
 
-*Mid December, year eleven. Morning, the sealed wells, Kōgetsu.*
+*Mid December, year eleven. The well yard and bench-house, Kōgetsu.*
 
 ---
 
 Dawn frost covered the Kōgetsu well yard, and a white sky pressed low over the eastern ridge. The water trough beside the south fence had frozen solid during the night.
 
-Natsu arrived carrying his slate, a brass lantern and the bent red bottle cap he had kept in his coat pocket since the lab years. He counted the roped wells before he reached the first one.
+Natsu arrived carrying his slate, a brass lantern and one of his old red bottle caps, bent at the rim. He counted the roped wells before he reached the first one.
 
 Three in the yard. Two along the eastern lane. One beside the old granary.
 
@@ -20,7 +20,7 @@ A White guard stood beside the first rope with his spear tucked under one arm. H
 
 "Has anyone come close?"
 
-"Two farmers. One wanted to draw water. The other wanted to see what was happening."
+"Two farmers. One wanted to know if he could draw water now the lid was off. The other wanted to see what was happening."
 
 "What did you tell them?"
 
@@ -30,9 +30,9 @@ Natsu nodded and added a mark to his slate.
 
 This was the one Sasuke had dragged the lid off in the night. The granite cover still lay on the ruts where he'd let go of it, with frost growing up its edge.
 
-The well sat inside its wooden barrier. Its granite collar was black with moisture, and the water had reached the upper edge sometime during the night. Frost covered the stones around it. The dark surface stayed open.
+The well sat inside its wooden barrier. Its granite collar was black with moisture. He had held the lantern over it in the small hours and could have sworn not a drop had moved since. Frost covered the stones around it. The dark surface stayed open.
 
-He crouched beside the rope and examined the collar.
+He crouched beside the rope, set the lantern and slate down and examined the collar.
 
 There was no crack. The script was gone from the rim, peeled off by Sasuke's own eyes, and the water had come exactly to the place where the script had been, and no farther.
 
@@ -50,7 +50,7 @@ The guard straightened. "The cutter said nobody touches it."
 
 "I'm touching the rope."
 
-He held the bucket over the collar and waited. The guard watched his hands.
+He leaned across the rope and held the bucket over the collar. The guard watched his hands.
 
 Natsu lowered it.
 
@@ -118,11 +118,11 @@ The ropes changed the paths people walked. Farmers crossed behind the storage sh
 
 Work went on.
 
-Natsu carried his slate to the second well. A pair of men were repairing a wagon wheel beside the lane. They had set their tools on a wooden box and a pot of hot water near the axle.
+Natsu left the lantern with the guard and carried his slate to the second well. A pair of men were repairing a wagon wheel beside the lane. They had set their tools on a wooden box and a pot of hot water near the axle.
 
 One of them nodded toward the rope.
 
-"Can we put a cover over it?"
+"Can we put a cover over the first one?"
 
 "Why?"
 
@@ -142,7 +142,7 @@ At the second well the rope ran between two posts, and the guard had hung a warn
 
 At the third, a woman stood with a bundle of washing under her arm, talking at the White posted there.
 
-"I've washed here since they sank this well," she said. "The stream is too far with a full basket."
+"I used to wash here before they sealed this one," she said. "The stream is too far with a full basket."
 
 "The order covers this well."
 
@@ -176,7 +176,7 @@ She pressed her lips together and walked toward the long-house.
 
 A little farther down, two children were building a wall of snow beside the granary. One had stuck a wooden soldier into the top. The other was trying to balance a stone on its head.
 
-Natsu stepped around their wall and went on toward the south yard.
+Natsu stepped around their wall. He walked the two ropes along the lane and the one beside the granary before turning back toward the south yard.
 
 ---
 
@@ -186,7 +186,7 @@ The flat morning light caught the rings in his eyes. Naruto was beside him, buck
 
 Natsu stopped at the edge of the cleared ground.
 
-"Three wells checked," he said. "All six barriers hold. The troughs have frozen. The well water hasn't."
+"Three in the yard and three beyond," he said. "All six barriers hold. The troughs have frozen. The open well hasn't."
 
 Sasuke held out his hand.
 
@@ -266,7 +266,7 @@ Sasuke watched the empty road for a moment. Then he went back into the well yard
 
 ---
 
-The five slips from the night were pinned in a row over the desk. They were ten words apiece, and scared. By midmorning the villages had found their tempers and their rulers, and the long reports began.
+The five slips from the night were pinned in a row over the desk. A line or two apiece, and scared. Over the next three days the villages found their tempers and their rulers. The long reports began.
 
 The first came from the Leaf, on a hawk with its feathers wet beneath the wings under a clear sky. The keeper at the roost bench took the tube and carried it straight to Natsu.
 
@@ -280,7 +280,7 @@ He read it twice. Then he entered the arrival time, the village and the conditio
 
 The second hawk came from Sand before the Leaf messenger had left.
 
-Its tube carried ochre wax. A goat had got past the barrier at the old bore and put its nose down to drink. It had stood like that until dawn. It would not lift its head, and nobody would go near enough to lift it.
+Its tube carried ochre wax. A goat had got past the barrier at the old bore where water seeped through the seal and put its nose down to drink. It had stood like that until dawn. It would not lift its head, and nobody would go near enough to lift it.
 
 The third came from Cloud.
 
@@ -290,7 +290,7 @@ Natsu added their names to the medical note and weighted the paper with a stone.
 
 Stone's came shortly after noon, in Kurotsuchi's own large hand. They had put a second lid on the western shaft, and a third on that. All three were wet.
 
-Mist came last.
+Mist came last, on the third morning.
 
 Chōjūrō's seal was pressed into blue wax. He had stood the last watch at the far spit himself. The water had come up to the slab and stopped, he wrote, and he did not like how level it was.
 
@@ -300,7 +300,7 @@ He checked the dates. He checked the seals. He checked the written measurements.
 
 Every report agreed on the bones of it. Water at the collar. Seals whole. Frozen ground. No rain. And all five had stopped rising within the same quarter hour.
 
-The messenger from Mist waited beside the bench while Natsu copied the final line.
+The roost keeper waited beside the bench while Natsu copied the final line.
 
 "Is there a reply?"
 
@@ -422,7 +422,7 @@ Okabe came in from the rear office carrying a narrow box of sealing wax. His squ
 
 "How many arrived?"
 
-"Ten since morning."
+"Ten in three days."
 
 "From the five villages?"
 
@@ -458,7 +458,7 @@ Natsu passed him the copies. Okabe read each one.
 
 He moved to the table's other end and uncovered the register. Its leather cover had been mended twice, and the brass corners had gone dark from years of handling.
 
-"Bring the correspondence ledger tomorrow," Okabe said. "We will check which households have sent their winter letters."
+"Bring the correspondence ledger before supper," Okabe said. "We will check which households have sent their winter letters."
 
 "All of them?"
 
@@ -488,7 +488,7 @@ He wrote the totals at the foot of the sheet and carried it to Okabe.
 
 The clerk was still at his desk. A single lamp burned beside the register, and a fresh stack of letters lay square beneath his left hand.
 
-"Today's count," Natsu said.
+"The full count," Natsu said.
 
 Okabe read the figures and signed the bottom.
 
@@ -524,7 +524,7 @@ Natsu shook his head.
 
 "None recorded."
 
-Okabe turned the register toward Natsu and laid one finger beside the three lines.
+Okabe turned the correspondence ledger toward Natsu and laid one finger beside the three lines.
 
 "Open the register of the living to the Rice country page."
 

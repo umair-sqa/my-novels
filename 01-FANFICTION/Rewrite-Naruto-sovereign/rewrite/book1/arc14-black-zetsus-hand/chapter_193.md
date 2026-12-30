@@ -1,6 +1,6 @@
 # Chapter 193: Iron Hall
 
-*Early January, year twelve. Afternoon, the council hall, the Land of Iron.*
+*A few days later, January, year twelve. Afternoon, the council hall, the Land of Iron.*
 
 ---
 
@@ -104,7 +104,7 @@ The Cloud envoy frowned. "You want the one man who can cut these marks kept away
 
 Kenzō closed his ledger.
 
-"Clause nine governs his noon at the border stone and his seasons off the land. It gives this council no say over his work."
+"Clause nine allows him thirteen days off the land each season. It gives this council no say over his work."
 
 The rider turned toward him.
 
@@ -128,7 +128,7 @@ Kenzō set his wrapped hand on the table.
 
 The outer doors opened just before the next bell.
 
-Cold air swept into the hall. Naruto came in first, slapping snow off his shoulders. Sasuke followed with his coat fastened high at the throat. His eyes went once around the table before he dropped into the seat at Kenzō's left.
+Cold air swept into the hall. Naruto came in first, slapping snow off his shoulders. Sasuke followed with his coat fastened high at the throat. Two days on the pass had left a crust of ice along the hem. His eyes went once around the table before he dropped into the seat at Kenzō's left.
 
 Naruto stayed on his feet. "Where's the latest?"
 
@@ -180,7 +180,7 @@ The Mist envoy glanced toward the samurai. The Cloud envoy lowered his eyes to t
 
 Kenzō kept his pen between his fingers.
 
-He had heard Sasuke speak with less care than that. He had also watched him cut a brand out of a living hand while blood ran from his eyes. The power in that man was real. So was the bill for letting it decide every border, and Kenzō was the one who sat here every season to pay it.
+He had heard Sasuke speak with less care than that. He had also watched him cut a thread clear of a living hand while blood ran from his eyes. The power in that man was real. So was the bill for letting it decide every border, and Kenzō was the one who sat here every season to pay it.
 
 Kurotsuchi broke the silence.
 
@@ -278,7 +278,7 @@ Kenzō entered every proposal in his ledger.
 
 In the end the council passed one measure: every village would rope its old Count wells, post guards outside the marked ground, and send word of new water, damaged stone and missing people to Okabe.
 
-The commission stayed under discussion. Sasuke's access stayed open. Clause nine stayed open. Everything else got a document number.
+The commission stayed under discussion. Access for Sasuke remained unsettled. Clause nine stood. Everything else got a document number.
 
 Kenzō signed the minutes and handed them to the samurai clerk by the wall, who sanded the ink and carried the first copy to the rider.
 
@@ -344,15 +344,15 @@ One boy had come back.
 
 Kenzō read the next lines twice.
 
-The boy had walked into his village in the middle of the afternoon without help. His eyes were open, and he answered no one. He crossed the yard of his family's empty house and went to the old well.
+The boy had walked home in the middle of the previous afternoon without help. His eyes were open, and he answered no one. He crossed the yard of his family's empty house and went to the old well.
 
-The neighbors found him lying on the snow beside the collar. His family had not come back with him.
+The neighbors found him lying on the snow beside the collar and called the guard. His family had not come back with him.
 
 He had not spoken.
 
 Kenzō folded the paper.
 
-"Send this to Sasuke. A copy to Okabe and one to the clinic in Kōgetsu."
+"Catch Sasuke before the pass. Send Okabe a receipt and tell the clinic to expect the boy."
 
 The messenger bowed and ran for the roost.
 
@@ -360,4 +360,4 @@ Kenzō stayed under the arch with the snow coming down.
 
 The council had spent the afternoon arguing over who owned the wells.
 
-A boy had walked home out of one.
+A boy had walked home to one.

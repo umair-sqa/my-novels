@@ -192,7 +192,7 @@ Haruka lifted her cup.
 
 The answer went up with the steam.
 
-Akane took the list and went back outside.
+Akane took the list, pulled on her sandals and went back outside.
 
 ---
 
@@ -210,7 +210,7 @@ He stopped.
 
 His head turned toward Nanami. Then toward Daisuke.
 
-He set the basket on the snow and went straight to Nanami.
+He took the basket straight to Nanami.
 
 "Move."
 
@@ -234,7 +234,7 @@ Nanami kept her hands at her sides.
 
 "Ask her."
 
-Kaito picked up the basket and walked toward Daisuke.
+Kaito walked toward Daisuke.
 
 The second Red stepped out from the woodpile.
 
@@ -246,7 +246,7 @@ Daisuke glanced at Nanami. "We have orders."
 
 Kaito turned and crossed the yard.
 
-Akane was beside the granary, checking the new rope across its rear door. She heard his steps and turned before he reached her.
+Akane was beside the granary, checking the new rope across its rear door. His steps reached her over the scrape of hemp. She turned.
 
 "Captain."
 
@@ -270,7 +270,7 @@ Akane put the rope down.
 
 "The next name is yours."
 
-Kaito's jaw shifted. His hands stayed inside his sleeves.
+Kaito's jaw shifted. He shifted the basket to his other hand.
 
 "Then let them come."
 
@@ -400,7 +400,7 @@ Akane's thumb rubbed the fork handle.
 
 "Okabe kept what he was given."
 
-Haruka reached for her cup, found it empty, and set it down.
+Haruka reached for her cup and found it empty.
 
 "Does Sasuke know?"
 
@@ -416,7 +416,7 @@ Haruka reached for her cup, found it empty, and set it down.
 
 Haruka set her cup down hard enough to click.
 
-"Then send a bird."
+"Then send a bird to Naruto."
 
 Akane stood. "I will."
 
@@ -474,7 +474,7 @@ Shun shook his head.
 
 "Why?"
 
-"It has no chakra."
+"I can't pick up any chakra from it."
 
 The slate shifted a fraction in Akane's grip.
 
@@ -500,7 +500,7 @@ Akane handed the slate back.
 
 "Sasuke?"
 
-"Send a bird. Now."
+"Send a bird to the eastern post. Now."
 
 Shun ran for the roost.
 

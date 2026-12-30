@@ -1,6 +1,6 @@
 # Chapter 202: Two Guards
 
-*Late March, year twelve. Morning, thaw mud, the council room in the Hokage's tower, Konoha.*
+*28 to 30 March, year twelve. Morning, thaw mud, the council room in the Hokage's tower, Konoha.*
 
 ---
 
@@ -70,11 +70,11 @@ Homura's mouth thinned. "And if it worsens?"
 
 Out of the gate in the rain, Naruto ran home.
 
-He had never liked horses and horses had never liked him, so he took the west road on foot at a pace that had the gate guards shading their eyes to follow him, and was across the border stones before the mud on his sandals had time to dry. The ditches by the road were full and talking. Somewhere a frog had started early.
+He had never liked horses and horses had never liked him, so he took the west road on foot at a pace that had the gate guards shading their eyes to follow him, and kept that pace all the way to the border stones. The ditches by the road were full and talking. Somewhere a frog had started early.
 
-By early afternoon he came over the last rise and saw the land laid out below him: the long-house smoking, the drying sheds, the forge with its door open and its glow showing, the school on the hill with its windows shuttered since Kirie's slate.
+Early on the afternoon of the thirtieth, two days out of Konoha, he came over the last rise and saw the land laid out below him: the long-house smoking, the drying sheds, the forge with its door open and its glow showing, the school on the hill with its windows shuttered since Kirie's slate.
 
-The wells had chalk rings round them now, every one. From up here they looked like a scatter of white coins on the brown ground.
+Fresh chalk circled the wells, every one. From up here they looked like a scatter of white coins on the brown ground.
 
 Sasuke was waiting at the long-house wall with a map held flat against the boards by one hand. His eyes stayed on it.
 
@@ -98,7 +98,7 @@ Naruto put his finger on the long-house porch. There was no mark there.
 
 ---
 
-Kaito was in the wood yard behind the cold store, splitting pine in the drizzle with his sleeves rolled down. Masu's sleeve guards lay on the bench beside him, blue-gray, scuffed already at the inner edge where the spurs had pushed against the channels. A neat stack of split logs leaned on the wall, sorted by length.
+Kaito was in the wood yard behind the cold store, splitting pine in the drizzle with his sleeves rolled up. Masu's sleeve guards lay on the bench beside him, blue-gray, scuffed already at the inner edge where the spurs had pushed against the channels. A neat stack of split logs leaned on the wall, sorted by length.
 
 He lowered the axe when he saw them.
 
@@ -148,7 +148,7 @@ Akane stood by the door with her fork at her hip and her arms folded. She had th
 
 Sasuke went down on one knee by the bench, which put him level with Haruka's face, though she could not see it.
 
-"Your thread is open," he said. "It's moved twice since the new moon. Hotaru is watching it. If it moves again, someone has to be close enough to put a hand on you."
+"Your thread is open," he said. "It's been humming since February. Hotaru is watching it. If it moves again, someone has to be close enough to put a hand on you."
 
 "Hotaru may watch whatever she likes." Haruka's fingers moved along the cane. "I have been guarded, Uchiha. Eleven years. I know the sound of a man outside a door who has been told to stay there. I would like to finish my life without that sound."
 
@@ -182,7 +182,7 @@ Daisuke glanced at the porch. "She'll know we're there."
 
 Nanami was already taking her spear from the rack. "Relief?"
 
-"Midnight. Yori and Goro. Go."
+"Yori and Goro at first light. Go."
 
 They went. Akane stood a moment in the mud, watching them cross the yard, and stayed away from the porch.
 
@@ -200,9 +200,9 @@ Akane's arms came unfolded. She turned toward the forge and walked off without l
 
 ---
 
-That evening they ate in the bench-house with Okabe, because the long-house kitchen was full of Reds coming off the line and Sasuke wanted the register where he could reach it. Sae, who had cooked for the bench since its first winter, set the pot down, told Natsu he was too thin, and went home to her two girls.
+Before dusk they ate in the bench-house with Okabe, because the long-house kitchen was full of Reds coming off the line and Sasuke wanted the register where he could reach it. Sae, who had cooked for the bench since its first winter, set the pot down, told Natsu he was too thin, and went home to her two girls.
 
-Okabe had laid the chalk copy of Kirie's slate at the center of the table, pinned flat by a glass weight. Nobody ate near it.
+Okabe had laid a paper copy of Kirie's slate at the center of the table, pinned flat by a glass weight. Nobody ate near it.
 
 "Two guards on Kaito," Naruto said, around rice. "Two on Haruka. Outer ring the same."
 
@@ -226,7 +226,7 @@ Sasuke's left fist tightened beside his bowl, then opened.
 
 "You'll know."
 
-Outside, in the wet dark, a spear butt knocked once on a porch board, and a whistle answered it from the gate.
+Outside, in the failing light, a spear butt knocked once on a porch board, and a whistle answered it from the gate.
 
 ---
 
