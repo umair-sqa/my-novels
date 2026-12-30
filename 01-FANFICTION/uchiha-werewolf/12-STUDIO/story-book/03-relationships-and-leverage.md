@@ -28,3 +28,4 @@ Yui Amakawa: professional, cautious. She holds a written clean finding on Kaito 
 * Ch8: Nao refuses to lie even for a shorter hold; Kaito bites her without agreement and she says so twice. Rei reasons the colour pattern aloud. Masanori corrects the day book.
 * Ch9: Kaito's lever against Nao is the book (Genzō's disposition, three absences). Nao stops using his name. Rei withdraws warmth, keeps cooperating. Masanori decides not to ask. Sōma says he is not asking.
 * Ch10: Genzō named Kaito neither coward nor kind. Rei: "I do not like it." Nao silent. Masanori holding letters and a blank in the book. Sōma knows someone is counting cells.
+* Ch11: Masanori warns Kaito that believing it necessary is dangerous. Nao's first sentence in thirty-seven days. Sōma takes the posting and the letter.

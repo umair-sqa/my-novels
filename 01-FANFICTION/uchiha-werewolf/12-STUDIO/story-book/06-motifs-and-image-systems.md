@@ -39,3 +39,6 @@ M02: the third empty cell and "Does not know" for the third time; Nao's correcti
 
 ## Chapter 10 motif evidence
 M02: the held letters; the book left unmarked. M03: Moon #5 behind, Moon #6 ahead. M04: the water jug carried to Nao earlier; Kaito sets water in front of her. M05: the bent lamp flame, cold clay.
+
+## Chapter 11 motif evidence
+M02: the attestation page and the key set beside the pen. M03: Moon #6 enormous and pale; the unmarked Day 175 square. M04: the letter carried by Sōma. M05: grey ash, cold clay, the sinking lamp.

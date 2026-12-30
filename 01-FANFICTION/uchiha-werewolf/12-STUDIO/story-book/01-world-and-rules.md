@@ -202,3 +202,6 @@ A direct killing by a gold Beta turns the eyes blue; coercion does not change th
 
 ## Chapter 10 world additions (Agent 07)
 Harvest observed: killing a Beta bitten more than one full cycle earlier yields a sharp rush, then a lower settled gain that keeps shifting for weeks. Genzō's brother Kuroda Kōji alive in the third town (stall at the east gate). The block holds undelivered letters for prisoners awaiting disposition. AF-10: harvest mechanic and its source story awaiting author confirmation.
+
+## Chapter 11 world additions (Agent 07)
+A ring of burned mountain-ash wood ash does not restrain a Beta on a full moon. Moon #6 held by Kaito alone with the Roar and his harvested strength; nobody dies. Review procedure: registry copy to the central office; senior officer asked to attest; board recommendation due Day 175. AF-11: Masanori's tenure, suspension, Sōma's posting and the board awaiting author confirmation.

@@ -80,3 +80,6 @@ Kaito: coercion, named cowardice (SITUATIONAL). Nao: refusal and truth-telling (
 
 ## Chapter 10 verified observations
 Kaito: honest accounting that changes nothing; does the act himself (SITUATIONAL). Genzō: refuses to be spent (CONFIRMED). Masanori: holds the letters, spares the book (SITUATIONAL). Rei, Nao, Sōma consistent (CONFIRMED). Matches \`02\`.
+
+## Chapter 11 verified observations
+Kaito: tests a remedy, keeps a promise by proxy (CONFIRMED). Masanori: refuses to sign (CONFIRMED; development). Sōma: no questions (CONFIRMED). Iori: fair and exact (CONFIRMED). Rei, Nao consistent. Matches \`02\`.

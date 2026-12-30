@@ -43,3 +43,4 @@ R01: physical moon schedule seen, meaning unknown; odd sound/pulse only. R07: in
 * Ch8 update: R02 PLANTED (Elder: crimson without marks is not the clan eye). R03 PLANTED (gold on an unblooded subject; blue on two killers; Kaito's working model, kill rule not yet tested). R06 PLANT (Elder misses the cup).
 * Ch9 update: R03 CONFIRMED to Kaito: a direct killing turns gold to blue, coercion does not matter. R02 unresolved.
 * Ch10 update: R04 PAYOFF: the harvest works (rush then settling lower, still changing). Genzō's brother is alive; the promise had been cheap to keep.
+* Ch11 update: R05 clue: the ash-ring telling is false. R07: the review's pattern becomes institutional (four empty cells, the unwritten line, the attestation). Kaito still lacks the rank rule.

@@ -1,9 +1,9 @@
 # 08 — Living state tracker
 
-Last Locked Chapter: 010 (end of Day 136). Release PENDING. Foundation v0.3 is the historical pre-chapter baseline; this file supersedes its initial state.
+Last Locked Chapter: 011 (end of Day 153). Release PENDING. Foundation v0.3 is the historical pre-chapter baseline; this file supersedes its initial state.
 
 ## 1. Clock
-Current: Day 136, morning, holding block corridor. Moon #6 is Day 150.
+Current: Day 153, evening, the kitchen. Day 175 recommendation due; Moon #7 is Day 180.
 
 | Chapter | In-world | Elapsed | Locations | Irreversible events |
 |---|---|---|---|---|
@@ -17,14 +17,15 @@ Current: Day 136, morning, holding block corridor. Moon #6 is Day 150.
 | 8 | Day 96 to Day 108 | 13 days | Shelter, day wing, third chamber, Tadayoshi's house | Moon #4 survived (Day 91); Nao admitted Day 94, Bitten Day 101 (gold); Elder visit Day 106 |
 | 9 | Day 109 to Day 115 | 7 days | Reception, third chamber, lane, kitchen | Muro admitted Day 109, absent Day 111, dies Day 113; Nao turns blue; Masanori chooses not to ask |
 | 10 | Day 129 to Day 136 | 8 days | Kitchen, lane, first chamber, records room | Genzō killed by Kaito's hands Day 132; the gain rises then settles; seven letters from the brother found Day 136 |
+| 11 | Day 143 to Day 153 | 11 days | Third chamber, interview room, reception desk, lane | Ash ring fails on Moon #6 (Day 150); Masanori refuses to attest and is suspended; Sōma posted north with the brother's letter |
 
 ## 2. Character status board
 | Person | Location | Condition | Knowledge / goal | Last seen |
 |---|---|---|---|---|
 | Kaito | Kitchen above the shelter | Human, tired, marks fading on his arm; two further pulses in the chest | Knows werewolf (his word); a Bite works off the full moon; blue eyes repeated on a second subject; can draw pain by touch; a raised voice forces involuntary claws; his isolated strategy has failed. Red eye held as doubtful "clan eye bleed" | Ch7 |
-| Masanori | Holding block | Baseline, bad knee | Holds Kaito's two statements; wrote "Does not know"; sat in on Iori's interview; ended Kaito's night desk access from Day 90; undecided whether he has been giving the key to the wrong man | Ch3 |
+| Masanori | Out of the senior post | Suspended pending the review | Refused to attest the books; has said Kaito's belief that he is necessary is the most dangerous thing | Ch11 |
 | Yui Amakawa | Medical Corps clinic | Baseline | Wrote "Fatigue after exertion. No findings." Noted slow pulse, high temperature, no wound where blood was reported | Ch3 |
-| Sōma | Holding block / lane | Baseline | Bout held Day 9; draw improved; asked whether to leave the Police for the patrols; told to wait out the review | Ch3 |
+| Sōma | Northern border post | Posted three years | Carries the letter to Kōji; asked nothing | Ch11 |
 | Genzō Kuroda (P1) | Dead | Killed Day 132 | Brother Kuroda Kōji alive; letters held at the block | Ch10 |
 | Nao Furuya (P3) | Shelter | Blue eyes; has killed once at Kaito's direction | Honor-bound; will answer truthfully at her hearing; no longer uses his name | Ch9 |
 | Rei Senda (P2) | Shelter | Bitten Day 79; recovered by Day 82; blue eyes during fever | Skeptic; asks for evidence; knows Genzō was first; tested the ladder Day 88; no word for the creature | Ch7 |
@@ -57,6 +58,6 @@ Reserve entry requires signing in and out at the South Gate register; an unsigne
 | LOOP-30 | Iori's note: three nights a month apart match the moon | Ch7 | High | Ch8 to Ch11 |
 | LOOP-33 | Elder misses the cup (vision) | Ch8 | Med | Ch12 |
 | LOOP-34 | Nao will tell the truth if asked at her hearing | Ch9 | High | Ch10 to Ch12 |
-| LOOP-35 | Third absence recorded in the book; Iori counting | Ch9 | High | Ch11 |
-| LOOP-36 | Seven letters from Genzō's brother and the unkept promise | Ch10 | High | Ch11 to Ch12 |
-| LOOP-37 | Genzō's name in the book with no disposition entered | Ch10 | High | Ch11 |
+| LOOP-38 | Masanori suspended; senior post vacant | Ch11 | High | Ch12 |
+| LOOP-39 | Sōma posted north for three years | Ch11 | Med | Arc 2 |
+| LOOP-40 | Iori's recommendation due Day 175 | Ch11 | High | Ch12 |
