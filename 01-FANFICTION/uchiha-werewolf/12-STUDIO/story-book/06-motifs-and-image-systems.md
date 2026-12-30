@@ -42,3 +42,6 @@ M02: the held letters; the book left unmarked. M03: Moon #5 behind, Moon #6 ahea
 
 ## Chapter 11 motif evidence
 M02: the attestation page and the key set beside the pen. M03: Moon #6 enormous and pale; the unmarked Day 175 square. M04: the letter carried by Sōma. M05: grey ash, cold clay, the sinking lamp.
+
+## Chapter 12 motif evidence
+M02: the recommendation read aloud; Masanori on the bench. M03: Day 180 circled in ink. M04: the pawn on the rim of the board; Rei turns the scrap of cloth toward Nao. M05: grey edge, lamp, cold.

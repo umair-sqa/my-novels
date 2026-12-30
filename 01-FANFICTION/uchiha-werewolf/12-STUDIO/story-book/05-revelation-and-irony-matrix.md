@@ -44,3 +44,4 @@ R01: physical moon schedule seen, meaning unknown; odd sound/pulse only. R07: in
 * Ch9 update: R03 CONFIRMED to Kaito: a direct killing turns gold to blue, coercion does not matter. R02 unresolved.
 * Ch10 update: R04 PAYOFF: the harvest works (rush then settling lower, still changing). Genzō's brother is alive; the promise had been cheap to keep.
 * Ch11 update: R05 clue: the ash-ring telling is false. R07: the review's pattern becomes institutional (four empty cells, the unwritten line, the attestation). Kaito still lacks the rank rule.
+* Ch12 update: R06 hypothesis held (healing might reach the Elder's eyes); no proof. Kaito's wrong belief that strength will make Day 180 easier (irony). R05 carried to Arc 2.

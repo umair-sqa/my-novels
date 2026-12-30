@@ -29,3 +29,4 @@ Yui Amakawa: professional, cautious. She holds a written clean finding on Kaito 
 * Ch9: Kaito's lever against Nao is the book (Genzō's disposition, three absences). Nao stops using his name. Rei withdraws warmth, keeps cooperating. Masanori decides not to ask. Sōma says he is not asking.
 * Ch10: Genzō named Kaito neither coward nor kind. Rei: "I do not like it." Nao silent. Masanori holding letters and a blank in the book. Sōma knows someone is counting cells.
 * Ch11: Masanori warns Kaito that believing it necessary is dangerous. Nao's first sentence in thirty-seven days. Sōma takes the posting and the letter.
+* Ch12: Tadayoshi will not buy a morning at another's cost. Rei and Kaito: the first honest answer. Masanori and Kaito: "I did not alter a line."

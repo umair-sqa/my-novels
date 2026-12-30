@@ -205,3 +205,6 @@ Harvest observed: killing a Beta bitten more than one full cycle earlier yields 
 
 ## Chapter 11 world additions (Agent 07)
 A ring of burned mountain-ash wood ash does not restrain a Beta on a full moon. Moon #6 held by Kaito alone with the Roar and his harvested strength; nobody dies. Review procedure: registry copy to the central office; senior officer asked to attest; board recommendation due Day 175. AF-11: Masanori's tenure, suspension, Sōma's posting and the board awaiting author confirmation.
+
+## Chapter 12 world additions (Agent 07)
+Elder's sight: a grey edge, worse in lamplight. Review recommendation (Day 175): Kaito removed from the custody wing, reassigned to the South Gate day roster under supervision; no finding of fault; the review stays open. Acting senior officer Takase.

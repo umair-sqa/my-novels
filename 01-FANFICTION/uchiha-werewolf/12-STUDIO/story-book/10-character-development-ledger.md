@@ -83,3 +83,6 @@ Kaito: honest accounting that changes nothing; does the act himself (SITUATIONAL
 
 ## Chapter 11 verified observations
 Kaito: tests a remedy, keeps a promise by proxy (CONFIRMED). Masanori: refuses to sign (CONFIRMED; development). Sōma: no questions (CONFIRMED). Iori: fair and exact (CONFIRMED). Rei, Nao consistent. Matches \`02\`.
+
+## Chapter 12 verified observations
+Kaito: honest answer, wrong belief (CONFIRMED). Tadayoshi: refusal of a cure at another's cost (CONFIRMED). Iori, Masanori, Rei, Nao consistent (CONFIRMED). Matches \`02\`.

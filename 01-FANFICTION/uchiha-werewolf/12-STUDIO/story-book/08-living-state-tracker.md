@@ -1,9 +1,9 @@
 # 08 — Living state tracker
 
-Last Locked Chapter: 011 (end of Day 153). Release PENDING. Foundation v0.3 is the historical pre-chapter baseline; this file supersedes its initial state.
+Last Locked Chapter: 012 (end of Day 175). Release PENDING. Foundation v0.3 is the historical pre-chapter baseline; this file supersedes its initial state.
 
 ## 1. Clock
-Current: Day 153, evening, the kitchen. Day 175 recommendation due; Moon #7 is Day 180.
+Current: Day 175, night, the kitchen. Moon #7 is Day 180 (Arc 2).
 
 | Chapter | In-world | Elapsed | Locations | Irreversible events |
 |---|---|---|---|---|
@@ -18,6 +18,7 @@ Current: Day 153, evening, the kitchen. Day 175 recommendation due; Moon #7 is D
 | 9 | Day 109 to Day 115 | 7 days | Reception, third chamber, lane, kitchen | Muro admitted Day 109, absent Day 111, dies Day 113; Nao turns blue; Masanori chooses not to ask |
 | 10 | Day 129 to Day 136 | 8 days | Kitchen, lane, first chamber, records room | Genzō killed by Kaito's hands Day 132; the gain rises then settles; seven letters from the brother found Day 136 |
 | 11 | Day 143 to Day 153 | 11 days | Third chamber, interview room, reception desk, lane | Ash ring fails on Moon #6 (Day 150); Masanori refuses to attest and is suspended; Sōma posted north with the brother's letter |
+| 12 | Day 170 to Day 175 | 6 days | Tadayoshi's house, third chamber, interview room, lane, kitchen | Elder's grey edge; review recommends removing Kaito from the custody wing; Day 180 circled |
 
 ## 2. Character status board
 | Person | Location | Condition | Knowledge / goal | Last seen |
@@ -30,7 +31,7 @@ Current: Day 153, evening, the kitchen. Day 175 recommendation due; Moon #7 is D
 | Nao Furuya (P3) | Shelter | Blue eyes; has killed once at Kaito's direction | Honor-bound; will answer truthfully at her hearing; no longer uses his name | Ch9 |
 | Rei Senda (P2) | Shelter | Bitten Day 79; recovered by Day 82; blue eyes during fever | Skeptic; asks for evidence; knows Genzō was first; tested the ladder Day 88; no word for the creature | Ch7 |
 | Iori Kameda | Interview room at the block | Baseline | Review widened; knows three nights a month apart and the moon; "very honest or very practiced" | Ch7 |
-| Tadayoshi | His house | Baseline; MS haze unrevealed | Has the table measurement; noted Kaito's thinness and earth smell; game played Day 38 | Ch4 |
+| Tadayoshi | His house | Grey edge in the eyes; worse by lamplight | Refuses a cure at another's cost; asks for the clan letters to be read after the next moon | Ch12 |
 | Iori | Offstage | Baseline | Review official; no knowledge of Kaito | Ch1 |
 | Gate attendant | South Gate hut | Baseline, old | Has register lines for Day 3 to 4 | Ch2 |
 | P1 to P4 | Not admitted yet | Non-wolves, alive | Dates frozen in arc ledger | none |
@@ -58,6 +59,4 @@ Reserve entry requires signing in and out at the South Gate register; an unsigne
 | LOOP-30 | Iori's note: three nights a month apart match the moon | Ch7 | High | Ch8 to Ch11 |
 | LOOP-33 | Elder misses the cup (vision) | Ch8 | Med | Ch12 |
 | LOOP-34 | Nao will tell the truth if asked at her hearing | Ch9 | High | Ch10 to Ch12 |
-| LOOP-38 | Masanori suspended; senior post vacant | Ch11 | High | Ch12 |
 | LOOP-39 | Sōma posted north for three years | Ch11 | Med | Arc 2 |
-| LOOP-40 | Iori's recommendation due Day 175 | Ch11 | High | Ch12 |
