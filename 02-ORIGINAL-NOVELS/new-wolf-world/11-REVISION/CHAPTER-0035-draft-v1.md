@@ -64,11 +64,11 @@ The old man chewed that over. He sniffed. He unfolded one of his arms, and rubbe
 
 By noon Teck was up.
 
-He wasn't meant to be. Marl had sat on his legs for as long as she could stand it. But he'd come out in the nightshirt, with his boots on, and a tablecloth round his shoulders, and he was going along the lane from heap to heap. He'd gone quite silent. He picked up a wooden spoon, looked at it, and laid it down.
+He wasn't meant to be. Marl had sat on his legs for as long as she could stand it. But he came out in the nightshirt, with his boots on, and a tablecloth round his shoulders, and he was going along the lane from heap to heap. He went quite silent. He picked up a wooden spoon, looked at it, and laid it down.
 
 Rusk watched him do it. He'd got so that he could tell what the boy was at without lifting his head. It was a small, unsteady warm patch, a bit over to the right, and there was something going round and round in it like a wasp in a jar.
 
-He came to a stop in front of the clock woman's house. She was called Mrs Threlkeld. She'd got her two boys into three coats each, and she was down on the step with her back to the lane, locking up.
+He came to a stop in front of the clock woman's house. She was called Mrs Threlkeld. She had her two boys into three coats each, and she was down on the step with her back to the lane, locking up.
 
 It was a big old key. She'd had to use both hands. She got it to turn, and pulled it out, and then she stood there with it. You could see her think. There was a ledge over the door, and it had a flowerpot on. You'd have put it under that, if you were going to market.
 
@@ -80,7 +80,7 @@ She jumped.
 
 "There was a rocking horse. And there was a box of them, there was hundreds, they were a penny, and some of them had got little bits of wool on so you'd know which was the... And I *held* them. I put my hand in, and I was playing with them. And she said that it was for the brass."
 
-He'd got his arms wrapped round himself, in the tablecloth. He was shivering, in the bright sun.
+He had his arms wrapped round himself, in the tablecloth. He was shivering, in the bright sun.
 
 "She said that people just go off and leave it," said Teck.
 
@@ -114,9 +114,9 @@ But she'd come out on her stick to see. She reached up, and tucked the green rib
 
 It was the evening before anybody sat down.
 
-They ate in the barn. No one had got a table left, or they'd got nothing but a table. Mutton had been killed that they'd been saving. There was a good deal of noise, and it was too high. The children had been allowed to run about, and they were beside themselves. It was the best day that some of them had ever had.
+They ate in the barn. No one had got a table left, or they had nothing but a table. Mutton had been killed that they'd been saving. There was a good deal of noise, and it was too high. The children had been allowed to run about, and they were beside themselves. It was the best day that some of them had ever had.
 
-Coll had lowered himself down onto the straw, next to Rusk. He'd got the slate on his knee, and two bowls. He passed one over.
+Coll had lowered himself down onto the straw, next to Rusk. He had the slate on his knee, and two bowls. He passed one over.
 
 He'd been on his feet since four, and he had a grey look round the nostrils. It was odd to sit by him. There was so much going on.
 
@@ -142,7 +142,7 @@ He didn't think he'd put that very well. But Coll had lowered his bread. He sat 
 
 "I can't promise it's any better down here," said Coll.
 
-He'd reached over and picked up the slate. He licked his thumb, and rubbed something out near the top, and held the thing off to see it. He wrote with his tongue between his teeth. He did an R and a U. He stopped.
+He reached over and picked up the slate. He licked his thumb, and rubbed something out near the top, and held the thing off to see it. He wrote with his tongue between his teeth. He did an R and a U. He stopped.
 
 "Is it Rusk you go by?" he said. "Or the other?"
 

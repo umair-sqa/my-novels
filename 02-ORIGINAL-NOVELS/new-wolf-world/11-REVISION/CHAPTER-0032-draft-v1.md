@@ -56,7 +56,7 @@ The lantern creaked on its ring. Rusk put his hand up to his chest, on the bone,
 
 "There was a man who was supposed to count," he said. "I don't know what to. He got as far as twelve. He told them that he'd finished."
 
-Coll thought about that. He'd got the button through. He gave Rusk one end of the rope, and he tied the other himself, and tested the knot, twice.
+Coll thought about that. He had the button through. He gave Rusk one end of the rope, and he tied the other himself, and tested the knot, twice.
 
 They'd tied themselves together with four yards of rope between them. Coll went in front. He had changed, and he was a great rangy black wolf, going grey about the muzzle, and he broke the trail with his chest.
 
@@ -68,7 +68,7 @@ He tried not to go too fast. The rope went slack when he did, and then Coll woul
 
 The wind came from the right. It leaned on you. If you stopped leaning back you fell over. In no time at all he had no face.
 
-"Which way?" said Coll. He'd come back along the rope. It was a man's mouth, right against his ear.
+"Which way?" said Coll. He came back along the rope. It was a man's mouth, right against his ear.
 
 Rusk pointed.
 
@@ -120,7 +120,7 @@ It was wound round and round her fist. "He said, 'You carry it, and you don't pu
 
 She was looking at the end of it as if there might have been something written on it. "I called him all the names I could think of," said Marl. "He'd got the door open by then. He said, 'I'll tell him that you said that.'"
 
-Coll had gone over to the hearth. He'd crouched down, and he was feeding it bits of the stool. He had his back to them.
+Coll had gone over to the hearth. He crouched down, and he was feeding it bits of the stool. He had his back to them.
 
 "He's been out there for two nights," he said, not very loud.
 
@@ -132,7 +132,7 @@ He showed them, with his finger and thumb. His hand was shaking so that you coul
 
 "He'd have counted," said Rusk.
 
-He had turned round while he was speaking. He'd shut his eyes. It was much harder in here. She was so near, she took up all the room.
+He turned round while he was speaking. He shut his eyes. It was much harder in here. She was so near, she took up all the room.
 
 She was old, and small, and scorching, and behind the crossness there was something that he didn't want to look at, for it wasn't any of his business. It had a gate in it, and a girl hanging on to a skirt.
 
@@ -144,7 +144,7 @@ He couldn't find him.
 
 "Hush," said Marl.
 
-She'd sat forward. She was watching Rusk's face. Her own had gone very still. He'd seen her look like that at a well once, when she'd let down a bucket and hadn't heard it land.
+She sat forward. She was watching Rusk's face. Her own had gone very still. He'd seen her look like that at a well once, when she'd let down a bucket and hadn't heard it land.
 
 He found the gully. He found the wind, and snow, and rock under it. He went to and fro, as you'd feel for a pea in a feather bed. *Teck,* he thought. *Say something. You never shut up. Now would be a good time.*
 

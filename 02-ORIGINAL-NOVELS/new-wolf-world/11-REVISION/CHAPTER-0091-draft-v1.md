@@ -8,7 +8,9 @@ It was coming from the inside. It was quite soft, and it was low down, by the hi
 
 There was one last tap, as if to say good night to it.
 
-The gate of the dye works had hung on four iron pins for ninety years. They'd been as thick as a man's wrist. Somebody had been at those pins, by the look of it, for fifteen nights, with a nail. He'd drawn them, a hair at a time, and packed the holes with straw and spit. Both of those great black leaves of oak stood there for a moment, holding each other up. Then they leaned out into the street. They came down flat, with a boom that shook the soot out of the chimneys and sent up every pigeon in Highmark.
+The gate of the dye works had hung on four iron pins for ninety years. They'd been as thick as a man's wrist. Somebody had been at those pins, by the look of it, for fifteen nights, with a nail. He'd drawn them, a hair at a time, and packed the holes with straw and spit.
+
+Both of those great black leaves of oak stood there for a moment, holding each other up. Then they leaned out into the street. They came down flat, with a boom that shook the soot out of the chimneys and sent up every pigeon in Highmark.
 
 The dust rolled away. There was a big bony man standing in the gap, with his chest going like a bellows, and a mallet made out of a vat stave. He looked at the pins in his hand.
 
@@ -20,33 +22,39 @@ Nobody came out.
 
 Rusk had known that they wouldn't. It was one thing to know it.
 
-The yard lay open. The sun had just got over the wall, and it ran in across the red stones, right up to the edge of the straw. They were all there. They were standing in rows under the sheds, as they'd been told to, nine hundred and four of them, in grey sacking. They had heard the noise, and they'd turned their heads. They were looking at the place where the gate had been. You could see a street, and chimneys, and a bit of sky.
+The yard lay open. The sun had just got over the wall, and it ran in across the red stones, right up to the edge of the straw. They were all there. They were standing in rows under the sheds, as they'd been told to, nine hundred and four of them, in grey sacking.
+
+They had heard the noise, and they'd turned their heads. They were looking at the place where the gate had been. You could see a street, and chimneys, and a bit of sky.
 
 They looked at it as you'd look at a picture.
 
 "It's *open*," Teck called out to them. His voice went round the walls. "You can come out! It's down! Look, there's nothing there!"
 
-A few of them blinked. A woman in the front row had taken half a step, and she'd glanced to either side of her, and put her foot back where it was.
+A few of them blinked. A woman in the front row had taken half a step, and she glanced to either side of her, and put her foot back where it was.
 
-He had them all. He'd got every one. *Where are you? Where are you?* It had never stopped, but it was lower, it had been getting lower for a fortnight; it was like people talking in their sleep. *Where would I go?* it said now. *There's a bowl. It's got my number on. Where would I...*
+He had them all. He had every one. *Where are you? Where are you?* It had never stopped, but it was lower, it had been getting lower for a fortnight; it was like people talking in their sleep. *Where would I go?* it said now. *There's a bowl. It's got my number on. Where would I...*
 
-"What do we do?" the girl with the bitten nails whispered. She was hanging on to the old man's sleeve. All of the others had stopped, too, in a heap, at the edge of the fallen gate. They'd come all that way. They'd got as far as a door, and they were stuck fast at it, four hundred of them, with their toes on the sill. They knew what it was like in there. They could smell the soup.
+"What do we do?" the girl with the bitten nails whispered. She was hanging on to the old man's sleeve. All of the others had stopped, too, in a heap, at the edge of the fallen gate.
+
+They'd come all that way. They'd got as far as a door, and they were stuck fast at it, four hundred of them, with their toes on the sill. They knew what it was like in there. They could smell the soup.
 
 Up on the hill they'd got to the third verse.
 
 It was very hot. A pigeon clattered down onto a gutter. And a stick rapped on the oak, and somebody went by him.
 
-She had on her black, and a clean shawl. She was seventy next month. She didn't hurry. She walked in over that gate as she'd used to walk into the shop, with a basket over her arm. Her boots crunched on the red dust. She went straight up to the first row, and along it, with her chin up, looking at one after another; and she came to a boy of fifteen or so, with a shaved head, who was staring at nothing, and swaying a bit from side to side.
+She had on her black, and a clean shawl. She was seventy next month. She didn't hurry. She walked in over that gate as she'd used to walk into the shop, with a basket over her arm. Her boots crunched on the red dust.
+
+She went straight up to the first row, and along it, with her chin up, looking at one after another; and she came to a boy of fifteen or so, with a shaved head, who was staring at nothing, and swaying a bit from side to side.
 
 "You'll do," said Marrit.
 
-She took hold of his cuff. She'd got it between her finger and thumb.
+She took hold of his cuff. She got it between her finger and thumb.
 
 "I don't know you," said the boy.
 
-"No. I don't know you from a gatepost. What's that got to do with it?" She'd given it a tweak, to straighten it. "You want a button on that," said Marrit. "Come along. Keep *up*."
+"No. I don't know you from a gatepost. What's that got to do with it?" She gave it a tweak, to straighten it. "You want a button on that," said Marrit. "Come along. Keep *up*."
 
-She set off for the street. She didn't look round. He'd stared at the hand, and the sleeve. His feet had started to move. You'd have said that nobody could have been more astonished than he was.
+She set off for the street. She didn't look round. He stared at the hand, and the sleeve. His feet had started to move. You'd have said that nobody could have been more astonished than he was.
 
 *Somebody's coming!*
 
@@ -56,17 +64,25 @@ And they went in.
 
 ---
 
-They ran, some of them. They'd dropped hold of each other, and gone pelting over the oak, and in among the rows. They were snatching at sleeves. *You. I'm Bess. What's your name? It doesn't matter. Give me your hand.* The judge had offered his arm to a mill girl, with a bow. Bartholomew had got two old brothers. "It'll come to you," he was saying. "It was a Thursday, with me. I was cutting turnips." The woman with the red hair was going along the line, touching everybody on the cheek. "Did *you* leave anything on the stove?" she said. "No? Well, then. Well, there you are."
+They ran, some of them. They'd dropped hold of each other, and gone pelting over the oak, and in among the rows. They were snatching at sleeves. *You. I'm Bess. What's your name? It doesn't matter. Give me your hand.* The judge had offered his arm to a mill girl, with a bow.
 
-It was like seeing a hard frost give. He could hear it. It would be the one voice, going round and round; and somebody took hold of it; and it stopped. It said, *Oh.* There was one, and then there were ten. It was all down the west side. It was like walking through a house at dusk, and somebody ahead of you is lighting the lamps.
+Bartholomew had got two old brothers. "It'll come to you," he was saying. "It was a Thursday, with me. I was cutting turnips." The woman with the red hair was going along the line, touching everybody on the cheek. "Did *you* leave anything on the stove?" she said. "No? Well, then. Well, there you are."
 
-"There's not enough," Sorrel was calling. She'd got a child on each arm. "There's a whole row at the back!"
+It was like seeing a hard frost give. He could hear it. It would be the one voice, going round and round; and somebody took hold of it; and it stopped. It said, *Oh.* One went, and then ten, and then it had run all down the west side. You might have been walking through a house at dusk, with somebody ahead of you lighting the lamps.
+
+"There's not enough," Sorrel was calling. She had a child on each arm. "There's a whole row at the back!"
 
 "Tell them to take the next one!" shouted Teck. He was standing on a vat. "Get hold of whoever's next to you! It's like a bucket chain! Never mind if they're ugly! *Shove up!*"
 
 They did it. They'd seen how. A hand came out of a grey sleeve, and groped about, and met another. It went from the west side to the north. It went all round the yard.
 
-Bettany and Rafe had come out arm in arm. They had old Hob between them, and they were all three crying, and they were singing something, and it was perfectly horrible. Joss Tyler came by with both the Miss Fennels. Alder was standing in the middle, with his arms held out like a man trying to stop a runaway cart. "That's the Hendry girl!" he was bawling. "Annis! It's the one with the *squint!*"
+Bettany and Rafe had come out arm in arm. They had old Hob between them, and they were all three crying, and they were singing something, and it was perfectly horrible. Joss Tyler came by with both the Miss Fennels.
+
+Alder was standing in the middle, with his arms held out like a man trying to stop a runaway cart. "That's the Hendry girl!" he was bawling. "Annis! It's the one with the *squint!*"
+
+Marl had gone in with the rest. She'd left her stick on the gate. She had always said that she'd have nothing to do with it; she'd enough on her plate.
+
+She was coming back across the stones with a very fat old man on one arm, and a girl of about twelve on the other, and she was scolding the pair of them. "I don't know what you're crying for," she said. "I've been in ditches that'd make this look like a wedding."
 
 By the pump a big silent man was sitting on his bucket. The rows had emptied round him.
 
@@ -74,7 +90,7 @@ By the pump a big silent man was sitting on his bucket. The rows had emptied rou
 
 "I know," said Rusk. "I'm not going to make you. It's only that there won't be anybody to bring the dinner."
 
-The man thought about this. He looked round the yard. He'd got a face like a shut door.
+The man thought about this. He looked round the yard. He had a face like a shut door.
 
 "I'm not holding anybody's *hand*," he said.
 
@@ -86,7 +102,9 @@ He got up, after a bit. He picked up the bucket, and followed on, about three ya
 
 She was by the gatepost, on the inside, where he'd told her to be.
 
-She had been there since it got light. She'd got the bucket over one arm. She was pressed up against the bricks, as flat as a poster, so as not to be trodden on. People were streaming by her on both sides. She'd shut her eyes. She was holding her right arm straight up over her head, and it had gone quite white, and shook, and she was propping it at the elbow with the other hand.
+She had been there since it got light. She had the bucket over one arm. She was pressed up against the bricks, as flat as a poster, so as not to be trodden on. People were streaming by her on both sides.
+
+She shut her eyes. She was holding her right arm straight up over her head, and it had gone quite white, and shook, and she was propping it at the elbow with the other hand.
 
 He had to go down on his knees to get his face underneath hers.
 
@@ -102,23 +120,27 @@ She opened one eye. She looked at him for some time.
 
 "She's at the top of the hill. She's got to stand still till it's finished. You'll see her before she sees you, I should think. She'll be the only one with an apron."
 
-She breathed in through her nose. She'd put her hand in his. It was very small, and boiling hot, and woolly.
+She breathed in through her nose. She put her hand in his. It was very small, and boiling hot, and woolly.
 
 There was a grinding of wheels outside.
 
-They'd all swung round. A cart was coming down Madder Row from the river end. There was another behind it, and another. They were long, and painted green. You couldn't have mistaken those benches. Up on the first one was a man in a white shirt; he had the reins in his fists, and he'd stood up; and he was staring at what was lying in the road, and at what was coming out over the top of it. There was a stout little girl next to him, with a coop on her lap. She was holding the lid down.
+They all swung round. A cart was coming down Madder Row from the river end. There was another behind it, and another. They were long, and painted green. You couldn't have mistaken those benches.
 
-"I was told six o'clock," said Mr Bright. "They said to come tonight, to load. I thought I'd just bring them round early." He'd let go of the reins. His brown face had fallen in. He looked ten years older than he had in May. "I went in there, with that hen. They wouldn't let me past the rope. I stood there. They were all sat in rows. I'd never seen them *after*. I'd only ever..." He stopped. He was looking at the hooks. There were eight on each side. They were all buckled up, and they swung. "What do I do?" he said. "I don't know what to do. Will somebody tell me what to do?"
+Up on the first one was a man in a white shirt; he had the reins in his fists, and he'd stood up; and he was staring at what was lying in the road, and at what was coming out over the top of it. There was a stout little girl next to him, with a coop on her lap. She was holding the lid down.
+
+"I was told six o'clock," said Mr Bright. "They said to come tonight, to load. I thought I'd just bring them round early." He let go of the reins. His brown face had fallen in. He looked ten years older than he had in May. "I went in there, with that hen. They wouldn't let me past the rope.
+
+"I stood there. They were all sat in rows. I'd never seen them *after*. I'd only ever..." He stopped. He was looking at the hooks. There were eight on each side. They were all buckled up, and they swung. "What do I do?" he said. "I don't know what to do. Will somebody tell me what to do?"
 
 Nobody answered him. A stray had spat on the ground.
 
-There was a sick bay, at the far end. There were fifty of them in it who couldn't have walked to the gate. There was a girl there called Ellen, with a chest. Rusk had been wondering about that since the morning.
+In the sick bay, at the far end, were fifty who couldn't have walked to the gate. One was a girl called Ellen, with a chest. Rusk had been wondering about that since the morning.
 
 He looked at the padding, on the seats. It was very good work.
 
 "Have you got a knife?" he said.
 
-Mr Bright had felt at his belt. He'd got it out. It was a harness maker's, short, with a hooked blade.
+Mr Bright had felt at his belt. He got it out. It was a harness maker's, short, with a hooked blade.
 
 "Cut those off," said Rusk.
 
@@ -128,4 +150,4 @@ The man gazed at him. He turned round. He took hold of the first of the straps, 
 
 The bell in the tower on the hill had begun to toll. It was slow, and it was deep. It was for the quarter. They'd have finished the last verse. A man would be coming out onto a platform, with his head bare; and he would look at a chalk cross.
 
-"Lift them on," said Rusk. He'd got up. He had a small hot mitten in one hand. He felt about behind him for the other, and there was Teck. "Lift them all on. We've got a quarter of an hour."
+"Lift them on," said Rusk. He got up. He had a small hot mitten in one hand. He felt about behind him for the other, and there was Teck. "Lift them all on. We've got a quarter of an hour."

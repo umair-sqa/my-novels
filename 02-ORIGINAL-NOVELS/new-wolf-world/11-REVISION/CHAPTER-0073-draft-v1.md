@@ -2,11 +2,23 @@
 
 You could tell where you were in that part of Highmark by what colour your boots went.
 
-Teck had it all worked out by the second evening. It was down in the crook of the river, under the third wall, where the sun didn't come. There were six streets of old dye works. Nobody had dyed anything in them for ten years; it was done cheaper at the coast. But it had got into the stones. The gutters ran red in Madder Row, and yellow in Weld Street, and in Woad Lane, where they had found a cellar, everything that you put down came up blue.
+Teck had it all worked out by the second evening. It was down in the crook of the river, under the third wall, where the sun didn't come. There were six streets of old dye works. Nobody had dyed anything in them for ten years; it was done cheaper at the coast.
+
+But it had got into the stones. The gutters ran red in Madder Row, and yellow in Weld Street, and in Woad Lane, where they had found a cellar, everything that you put down came up blue.
 
 "It's like living in a paint box," said Teck. He was tired, and his voice had gone up. They had given him a broom.
 
-It wasn't a bad cellar. There was a grating, high up, level with the road. It had been full of strays before they came, and it was fuller now. You could lie in there at night and hear feet go over. Nobody else would live so close to the yard. They said that it was the damp. They said it gave you dreams.
+It wasn't a bad cellar, as they went. A grating, high up, was level with the road. Strays had filled the place before they came, and it was fuller now. You could lie in there at night and hear the feet go over, and the wheels. Nobody else would live so close to the yard. They said that it was the damp. They said it gave you dreams.
+
+Nobody talked about it in the daytime. After dark they would, a bit. There was a woman who had the corner by the coal chute, and she'd been there since the winter. She said that there'd only been the one shed, at first. She had used to sell them bootlaces.
+
+"They'd come in on the carts of a Monday," she said. "And then it was the Thursday as well. I took them round some hot water, once, in a can. I thought, well, they'll be glad of that.
+
+"They all said thank you. They put out their cups. And there was one of them wouldn't stop looking at me, she was a big girl, she'd got a lovely thick plait, and she said, 'Do you know who I am?'
+
+"I said, 'No, my duck.' I thought she was being hoity-toity." The woman had her sack pulled up round her ears, in that heat. "She said, 'I just wondered. I thought you might.'"
+
+Nobody answered that. Someone told her, not unkindly, to go to sleep. She lay down. After some time you could hear her turn over.
 
 It was at the end of Madder Row. He could have found it with no boy, and no cord.
 
@@ -14,7 +26,9 @@ He gave himself until it was dark.
 
 ---
 
-He had one hand on the wall. It was brick, and still warm. It went up a good way, for when he stretched he couldn't find the top. He had walked the length of it, with his stick tapping, like a man who had missed his turning. A hundred and forty paces. There was a gate in the middle, wide enough for a cart, with two men sitting by it and playing cards. There were two more at the corner. They'd told him to clear off, and one of them had turned him round by the shoulders and set him going the right way.
+He had one hand on the wall. It was brick, and still warm. It went up a good way, for when he stretched he couldn't find the top. He had walked the length of it, with his stick tapping, like a man who had missed his turning. A hundred and forty paces.
+
+There was a gate in the middle, wide enough for a cart, with two men sitting by it and playing cards. There were two more at the corner. They'd told him to clear off, and one of them had turned him round by the shoulders and set him going the right way.
 
 He'd come back by the river side. There wasn't any path, just a ledge, with old iron rings in it, and the water sucking and slopping a yard below. The stink of the mud was enough to knock you down. They didn't bother with a guard there. You would have needed to be a rat.
 
@@ -26,17 +40,21 @@ They'd got quieter since the hill. There were a hundred strays asleep in the str
 
 *I'm Osmund's boy,* he thought. He felt an idiot. *I'm looking for some people. I don't know if you'd know me.*
 
-It was no good. They didn't stop to hear. They were all of them turned the wrong way, toward somebody who'd gone. He went along the wall a yard at a time, with his palms flat. He was thinking of the names. He gave each one a push, in under the noise, like a letter beneath a door. *Joss Tyler. The two Miss Fennels, who kept the shop. Wendel. Corry's lad.* There was an old man, there was a girl with toothache. There was someone who had been counting bricks. A person quite close to him, not two feet away on the other side, was lying on her back with her eyes open, trying to think of a word.
+It was no good. They didn't stop to hear. They were all of them turned the wrong way, toward somebody who'd gone. He went along the wall a yard at a time, with his palms flat. He was thinking of the names. He gave each one a push, in under the noise, like a letter beneath a door. *Joss Tyler.
+
+The two Miss Fennels, who kept the shop. Wendel. Corry's lad.* There was an old man, there was a girl with toothache. There was someone who had been counting bricks. A person quite close to him, not two feet away on the other side, was lying on her back with her eyes open, trying to think of a word.
 
 It was *ladle*. He could have told her.
 
 He'd got to the end. The wall turned a corner, and stuck out over the water, and that was that. He leaned there. His shirt was stuck to him. A rat ran over his foot.
 
-It was late by now. The city had gone to bed. A clock struck something, up on the hill, and another one contradicted it. He'd have to go back; the boy would be lying awake. He had taken his hand off the bricks.
+It was late by now. The city had gone to bed. A clock struck something, up on the hill, and another one contradicted it. He'd have to go back; the boy would be lying awake. He took his hand off the bricks.
 
 Someone was humming.
 
-It was so soft that he thought it was himself. It was coming over the top of the wall. It was a tired, cracked, wandering kind of a hum, a woman's. It wasn't meant for anyone. It was what you would do if your hands were used to being busy, and you'd nothing to put in them. It went up, and stopped, and it had missed the top note by about the thickness of a hair.
+It was so soft that he thought it was himself. Then it came again, over the top of the wall, a tired, cracked, wandering kind of a hum, a woman's, that wasn't meant for anyone.
+
+It was what you would do if your hands were used to being busy, and you'd nothing to put in them. It went up, and stopped, and it had missed the top note by about the thickness of a hair.
 
 And a man had come in underneath.
 
@@ -50,7 +68,9 @@ He knew where he was. He was in Highmark, on a ledge, with one boot in the mud. 
 
 He'd stood outside a shed in Saltgate two winters ago, with a crate of candles. He'd had his mouth open. He had listened to them for as long as it took somebody to come to the door and tell him to move along, and he had thought, *Everyone sings flat in the winter.*
 
-They wouldn't have been able to feel each other. It had been snapped off short, eight years ago, at both ends. They'd have been like two people shouting across a valley in a fog. But they had shared a loom. They had stood on either side of it since they were twenty, and thrown the shuttle back and forth, and you can't do that and not know when the other one's going to breathe.
+They wouldn't have been able to feel each other. It had been snapped off short, eight years ago, at both ends. They'd have been like two people shouting across a valley in a fog.
+
+But they had shared a loom. They had stood on either side of it since they were twenty, and thrown the shuttle back and forth, and you can't do that and not know when the other one's going to breathe.
 
 He opened his mouth. He'd a voice like a crow; it had never bothered him. He didn't sing it. He only put it in where it went, two low and one high, under his breath, against the bricks. It wasn't part of the tune. It was what you did at the end of it, when the light had gone, and there were children out.
 
@@ -70,7 +90,9 @@ There were four men playing cards within a hundred yards. He put his lips up clo
 
 "It's me," he said. "It's Ansel. I'm Osmund's. He got his head stuck in the milk churn."
 
-Nobody answered. He heard a dry sort of gulp. Then there was a scrabbling, low down, and something was scratching at the bricks on the other side, just at the height of his knee; and there he found it, with his fingertips. It was a hole for a drain, about as big as a cup. He got down on his stomach in the filth, and pushed his arm in as far as the elbow.
+Nobody answered. He heard a dry sort of gulp. Then there was a scrabbling, low down, and something was scratching at the bricks on the other side, just at the height of his knee; and there he found it, with his fingertips.
+
+It was a hole for a drain, about as big as a cup. He got down on his stomach in the filth, and pushed his arm in as far as the elbow.
 
 Another hand was in there already. It was small and bony, with a groove worn in the side of the forefinger. It got hold of his thumb and hung on to it like grim death.
 
@@ -80,11 +102,13 @@ Another hand was in there already. It was small and bony, with a groove worn in 
 
 "You wait your turn!"
 
-"How many of you?" Rusk was saying. He'd got his mouth right down in the mud. "Who's there? Who've you got with you?"
+"How many of you?" Rusk was saying. He had his mouth right down in the mud. "Who's there? Who've you got with you?"
 
-"There's a lot. They brought us all back. There's two of us from Saltgate, and Joss Tyler, and there's the smith, he's over by the vats. He doesn't... There's old Hob, he's blind now. The Fennels. There's seven or eight that came up from the coast in one cart. We didn't know one another, love, not for days. We were all sat there looking at our feet. And then I heard somebody say that it looked like snow over the Tooth."
+"There's a lot. They brought us all back. There's two of us from Saltgate, and Joss Tyler, and there's the smith, he's over by the vats. He doesn't... There's old Hob, he's blind now. The Fennels.
 
-She'd begun to cry. She didn't stop talking for it. "They're sending us on somewhere. Is it true? They say it's a ship. We've been good. We never made any fuss, and we had a room, we'd got a *geranium*. What have we done?"
+"There's seven or eight that came up from the coast in one cart. We didn't know one another, love, not for days. We were all sat there looking at our feet. And then I heard somebody say that it looked like snow over the Tooth."
+
+She began to cry. She didn't stop talking for it. "They're sending us on somewhere. Is it true? They say it's a ship. We've been good. We never made any fuss, and we had a room, we'd got a *geranium*. What have we done?"
 
 "Nothing. You've not done anything. I'm going to..."
 
@@ -98,7 +122,7 @@ He lay there, holding a weaver's hand through a drain.
 
 "Yes."
 
-"You won't be able to stand the smell," said Rafe's voice, thickly. He'd got hold of a finger. "Is that you that's humming? You've got a shocking ear. You always had. You used to..."
+"You won't be able to stand the smell," said Rafe's voice, thickly. He had hold of a finger. "Is that you that's humming? You've got a shocking ear. You always had. You used to..."
 
 He broke off. The hands had jumped, both of them. They let go, and were gone. There was a slither, and straw being pulled across, and after that there was nothing in there at all but the tired dark, and the voices going round.
 

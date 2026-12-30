@@ -8,11 +8,11 @@ It broke in thirteen places.
 
 They were in the bottom of Birk Dale, on the hundred and thirty-first day, up to their ankles in mud. It was where the old drove came up out of the west. If you were bringing two thousand men into the high villages with carts, then there was no other way that you could come.
 
-The dale was wide enough lower down; but here the hills leaned in, and it was three hundred yards from the one scree to the other, with the beck running down along the northern side. They'd had a wall there once. They'd got half of it built up again.
+The dale was wide enough lower down; but here the hills leaned in, and it was three hundred yards from the one scree to the other, with the beck running down along the northern side. They'd had a wall there once. They had half of it built up again.
 
 In front of the wall there were nine hundred people lying about in heaps.
 
-It had looked all right to start with. They'd stood in a row, all fourteen packs, with their spears and their hay forks. It was a fine sight. Then Magnus had been told to be the enemy. He'd got sixty shepherds, and they had come at it with their hats on, at a trot, rather embarrassed. They had gone through it like a fist through a paper bag.
+It had looked all right to start with. They'd stood in a row, all fourteen packs, with their spears and their hay forks. It was a fine sight. Then Magnus had been told to be the enemy. He had sixty shepherds, and they had come at it with their hats on, at a trot, rather embarrassed. They had gone through it like a fist through a paper bag.
 
 "I didn't push," said Magnus. "I hardly touched it."
 
@@ -34,17 +34,17 @@ The man in the apron went right. Neither one knew what the other was going to do
 
 "Well, you could've *looked!*"
 
-"It's no good looking," said Garrow of Long Tarn. He had pulled down the ends of his sad moustache. He had been twenty years a soldier. "Harrow will have it in five minutes. It's what I'd do. You don't go for the packs. You go for the joins."
+"It's no good looking," said Garrow of Long Tarn. He pulled down the ends of his sad moustache. He had been twenty years a soldier. "Harrow will have it in five minutes. It's what I'd do. You don't go for the packs. You go for the joins."
 
 They'd tried talking. They had tried a drum. They tied people together by the wrists, a leather cap to a black apron all down the line, and that was the time that somebody broke his collar bone.
 
-By the middle of the afternoon nobody was speaking to anybody. They sat along the wall with their backs to one another, and picked the mud out of their ears. It had begun to rain.
+By the middle of the afternoon nobody was speaking to anybody. They sat along the wall with their backs to one another, and picked the mud out of their ears. It began to rain.
 
 ---
 
 Rusk had been in the line with Coll's lot. He was at the end. He'd got Joss on his right, as he always had, and on his left hand there was a yard of nothing, and then it was Birkrigg.
 
-The first of them was a man called Cuddy. He'd got a leather cap, and ears like a bat. He'd been standing beside Joss for the whole of that day, on and off, with only Rusk in between. They hadn't exchanged one word. It turned out that they were each of them quite famous for it, in their own village.
+The first of them was a man called Cuddy. He had a leather cap, and ears like a bat. He'd been standing beside Joss for the whole of that day, on and off, with only Rusk in between. They hadn't exchanged one word. It turned out that they were each of them quite famous for it, in their own village.
 
 "His granddad drowned our ram," Joss had told Rusk, some time in the morning.
 
@@ -86,9 +86,9 @@ It was utterly silent.
 
 "You've got a bad *tooth*," said Cuddy.
 
-He'd turned his whole body round. He was gaping at Joss, past the end of Rusk's nose. The water was running off his ears.
+He turned his whole body round. He was gaping at Joss, past the end of Rusk's nose. The water was running off his ears.
 
-"It's at the back," said Joss. "It's been giving me gyp for a week." He'd put up a hand to his jaw. His eyes had got rounder and rounder. "You're wearing your brother's *boots*."
+"It's at the back," said Joss. "It's been giving me gyp for a week." He put up a hand to his jaw. His eyes had got rounder and rounder. "You're wearing your brother's *boots*."
 
 They stood there. They were each of them breathing hard; and Rusk, in the middle, could hear it, the in and the out. It took him some time to notice that there was only the one sound.
 
@@ -96,13 +96,13 @@ They stood there. They were each of them breathing hard; and Rusk, in the middle
 
 "Do that again," said Una Birk.
 
-They did it eleven times. It worked for nine. By then they'd got an audience. The whole of the line had come along to that end, and was standing on the wall, four deep, and there was a boy up a tree.
+They did it eleven times. It worked for nine. By then they had an audience. The whole of the line had come along to that end, and was standing on the wall, four deep, and there was a boy up a tree.
 
 "It's a trick," said Hag End.
 
-"I don't care if he does it with a *string!*" roared Una Birk. She'd got her pipe upside down, and hadn't noticed. "It holds! Did you see it? It never so much as creaked." She had rounded on Rusk, and got him by both arms. "How many can you do?"
+"I don't care if he does it with a *string!*" roared Una Birk. She had her pipe upside down, and hadn't noticed. "It holds! Did you see it? It never so much as creaked." She rounded on Rusk, and got him by both arms. "How many can you do?"
 
-"Two," said Rusk. He'd sat down on a stone. There was mist in front of his eyes. "Four, perhaps. If they're near enough. It's got to be where I'm standing."
+"Two," said Rusk. He sat down on a stone. There was mist in front of his eyes. "Four, perhaps. If they're near enough. It's got to be where I'm standing."
 
 You could see it go in. There was a sigh, all along the wall, like the air coming out of something.
 
@@ -116,15 +116,15 @@ Coll had taken off his cap. He was wringing it out. "Well," he said, "we'll put 
 
 "What's he *do?*" said a voice.
 
-It was Nan Tully. She'd been up on the bank with the rest of the strays. They weren't in the line. No one had known where to put them. There were a hundred and thirty or so, by that time, and they'd been fetching stones. She'd come shoving through the crowd in her horse blanket, with her one eye very bright.
+It was Nan Tully. She'd been up on the bank with the rest of the strays. They weren't in the line. No one had known where to put them. There were a hundred and thirty or so, by that time, and they'd been fetching stones. She came shoving through the crowd in her horse blanket, with her one eye very bright.
 
 "I've been watching it. I can't see that he does a thing," she said. "He's just stood there. He's not on either side. He's in the middle, and the one lot can't feel the other lot, because there's an oath on it. It's like a wall.
 
-"But they can both of them feel *him*." She'd got her finger out, and she was working it round in front of her, as you would to thread a needle. "Is that because he's special? Or is it just because he hasn't *got* one?"
+"But they can both of them feel *him*." She had her finger out, and she was working it round in front of her, as you would to thread a needle. "Is that because he's special? Or is it just because he hasn't *got* one?"
 
 "One what?"
 
-"An oath," said Nan Tully. She'd tugged at the side of her head. "Only I've not got one, either."
+"An oath," said Nan Tully. She tugged at the side of her head. "Only I've not got one, either."
 
 The rain came down.
 
@@ -132,19 +132,19 @@ Rusk had lifted his face out of his hands.
 
 *How do you know?* somebody had asked him, on the way to the beck, with a rope on his shoulder. *Have you tried?* He'd carried a judge for a mile and a half. He'd said that it was only one.
 
-He looked round for him. He hadn't far to look. The boy was sitting on the wall, just above, with his legs dangling. He'd got two pies. He had stopped with one of them halfway to his mouth.
+He looked round for him. He hadn't far to look. The boy was sitting on the wall, just above, with his legs dangling. He had two pies. He had stopped with one of them halfway to his mouth.
 
 "Teck," said Rusk. "Come down here a minute. Stand there. No. *There*. In between Withy and Birkrigg."
 
 "What do I do?"
 
-"You don't do anything. You stand there like a gatepost." He'd got up. His legs would hardly hold him.
+"You don't do anything. You stand there like a gatepost." He got up. His legs would hardly hold him.
 
 He'd put out his hand; he had felt round behind him, for that small, warm, jangling thing on his right that he always knew the way to; and he got hold of the end of it. "I've got you," he said. "All right? I'm at the other end. You're only to let them lean."
 
 There was a man in a leather cap and a man in a black apron. They looked at the boy with the notch in his ear, and at each other.
 
-"Go on," said Teck. He'd shut his eyes tight. His mouth was full of pie. "I don't bite."
+"Go on," said Teck. He shut his eyes tight. His mouth was full of pie. "I don't bite."
 
 It took a moment.
 

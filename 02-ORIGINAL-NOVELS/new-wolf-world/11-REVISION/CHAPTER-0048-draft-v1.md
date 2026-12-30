@@ -26,7 +26,7 @@ It was Ister's house. They'd made room for Rusk between a grandfather and somebo
 
 They'd all got their elbows in one another's dinners. They passed things without being asked to. Somebody would put out a hand, still talking to a person on the other side, and there'd be a plate in it. They reached round Tolly, and leaned on him. An aunt was doing something to his hair.
 
-He wasn't one of them. Rusk could tell. He could feel him, sharp and clear, across the table, like the one lit window in a street. There was nothing there. He'd got no more of an oath on him than a bird.
+He wasn't one of them. Rusk could tell. He could feel him, sharp and clear, across the table, like the one lit window in a street. There was nothing there. He had no more of an oath on him than a bird.
 
 It slid off, the potter had said. And every now and then a joke would go right round that table without a word being spoken. There'd be a sort of ripple, and they would all of them burst out laughing.
 
@@ -34,7 +34,7 @@ He'd laugh too. He was about half a second late.
 
 Nobody remarked on it. He leaned over to Bess, and she told him, behind her hand. He laughed again.
 
-"I miss a bit," he said to Rusk. He'd seen him watching. "I know that I do. I can't always tell what's up. It's like being a little bit deaf." He was mopping his plate. "They shout. They're very good about it. When the baby comes, she's going to have to tell me if it's hungry."
+"I miss a bit," he said to Rusk. He saw him watching. "I know that I do. I can't always tell what's up. It's like being a little bit deaf." He was mopping his plate. "They shout. They're very good about it. When the baby comes, she's going to have to tell me if it's hungry."
 
 "Doesn't it bother you?"
 
@@ -48,11 +48,11 @@ Rusk told him that night.
 
 They'd gone out to look at the stars, and had ended up in the byre again. It was warm in there. The goats lay about in heaps. Tolly had taken Little Ham's head on his knee, and he was picking burrs out of her ear. He was telling a story about a cheese.
 
-He was the first one of them who hadn't asked. Ketta had. The potter had asked him before he'd got his spoon in the bowl. *Who else have you found? Where's your mother? What do they say about the ships?* And here he had been sitting for four hours, and he'd told them all about Duchess.
+He was the first one of them who hadn't asked. Ketta had. The potter had asked him before he had his spoon in the bowl. *Who else have you found? Where's your mother? What do they say about the ships?* And here he had been sitting for four hours, and he'd told them all about Duchess.
 
 "I've got a place," said Rusk. "It isn't much. It's at Fellside. It's Annis, and Alder, and Marrit's come. They're all in the one house. They're driving everybody mad."
 
-"*Marrit?*" said Tolly. He'd lit up. "Is she talking? She never said a word, the last time that I went over. I took her a kid. I thought it might cheer her up."
+"*Marrit?*" said Tolly. He lit up. "Is she talking? She never said a word, the last time that I went over. I took her a kid. I thought it might cheer her up."
 
 "She's talking."
 
@@ -66,7 +66,7 @@ He had been quite angry with himself. He'd gone up the hill to Marrit and told h
 
 Tolly had stopped picking.
 
-He looked at Rusk for some time, over the top of the goat. He'd got pale blue eyes. They weren't clever, and you couldn't have hidden a thing from them.
+He looked at Rusk for some time, over the top of the goat. He had pale blue eyes. They weren't clever, and you couldn't have hidden a thing from them.
 
 "Ansel," he said. "Who'd milk them?"
 
@@ -104,7 +104,7 @@ He wasn't. He looked round for it. It was a thing that he'd have expected to fin
 
 It was late. They'd got to the point when nobody has said anything for a while. The lantern had burnt down blue.
 
-"I always do. She says that I'm to count three. I do count three. I just count it fast." He'd put his head back against the boards, and he was smiling at the roof.
+"I always do. She says that I'm to count three. I do count three. I just count it fast." He put his head back against the boards, and he was smiling at the roof.
 
 "I can't hear them, you see, not the way that they do. They feel when it's their go. So I just have a guess at it, and I jump in. I get it right about one night in ten. They all cheer."
 
@@ -116,7 +116,7 @@ It was late. They'd got to the point when nobody has said anything for a while. 
 
 He'd really wanted to know. It had sounded rougher than he had meant.
 
-Tolly didn't take it badly. He rolled his head round on the boards. He'd got straw in his hair. He looked at Rusk exactly as he had on a cold morning a long time ago, when a boy had been behind a goat shed with his fists up by his ears, and Tolly had told him, *You don't push. You sort of fall over.*
+Tolly didn't take it badly. He rolled his head round on the boards. He had straw in his hair. He looked at Rusk exactly as he had on a cold morning a long time ago, when a boy had been behind a goat shed with his fists up by his ears, and Tolly had told him, *You don't push. You sort of fall over.*
 
 "It tells them where I am," he said.
 
@@ -136,7 +136,7 @@ He had never said it to anyone. He hadn't said it to Marl. She'd worked it out f
 
 Nothing was said for so long that he had to look.
 
-Tolly had sat up. The goat had slid off his knee, and she was complaining. His forehead was all wrinkled. He'd got his mouth a bit open, on the side where the tooth was out. You could practically see the thing going round in there, like a big slow wheel, bumping at each turn on something that didn't fit.
+Tolly had sat up. The goat had slid off his knee, and she was complaining. His forehead was all wrinkled. He had his mouth a bit open, on the side where the tooth was out. You could practically see the thing going round in there, like a big slow wheel, bumping at each turn on something that didn't fit.
 
 "No, they weren't," he said.
 

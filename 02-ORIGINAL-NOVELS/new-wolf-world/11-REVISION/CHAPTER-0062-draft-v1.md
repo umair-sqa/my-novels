@@ -10,13 +10,13 @@ It had whole trees in it. It had struck the rib of rock, and stood up on end, an
 
 You could hear the people on the wall. They were screaming. It took you some time to realise that they were cheering.
 
-The soldiers had heard it coming. It had given them as long as it takes to lace a boot. They'd got out of their blankets and run for it, in their shirts, in every direction. By the time that Rusk had come out above the drove there was a river where there hadn't been one.
+The soldiers had heard it coming. It gave them as long as it takes to lace a boot. They got out of their blankets and ran for it, in their shirts, in every direction. By the time that Rusk had come out above the drove there was a river where there hadn't been one.
 
 It was a hundred yards wide. There was a tent going by, with the lamp still lit in it. The carts had been drawn up along the north side, two hundred of them, with the poles and the straps, and there wasn't one to be seen.
 
-Most of the King's army was on the far bank. It was up to its knees in a bog, hopping, and looking for its boots. It might as well have been in the next kingdom.
+Most of the King's army was on the far bank. It was up to its knees in a bog, with no boots on. It might as well have been in the next kingdom.
 
-"That's it, then," said Teck. He'd bent over with his hands on his knees. He was blue from his hat to his heels. "Is that it? Have we won?"
+"That's it, then," said Teck. He bent over with his hands on his knees. He was blue from his hat to his heels. "Is that it? Have we won?"
 
 Rusk was looking at the near side.
 
@@ -28,7 +28,7 @@ He'd saved an egg. He was peeling it.
 
 "That was extremely good," said Lord Harrow.
 
-He had come forward to the end of the wall. He'd raised his voice a little, on account of the water. He was looking up at the scree, where the strays were still pouring down, and in at the back of the wall, and running to find their places.
+He came forward to the end of the wall. He raised his voice a little, on account of the water. He was looking up at the scree, where the strays were still pouring down, and in at the back of the wall, and running to find their places.
 
 "I wouldn't have thought of it. I'd put you all down as fetching the soup." He ate the egg in two bites. He wiped his fingers. "I ought to have come to you first. I do see that. I've been hitting it with a hammer all day, and it's a piece of knitting."
 
@@ -42,7 +42,7 @@ But every one of the high villages had been told about it as children, when they
 
 They had their right hands bare. There was something white in each of them. It was no longer than your finger.
 
-"Get in close!" Coll was roaring. He'd got one arm strapped up to his chest. "Shut up! Shut up tight, don't let them get at the..."
+"Get in close!" Coll was roaring. He had one arm strapped up to his chest. "Shut up! Shut up tight, don't let them get at the..."
 
 "The joins, I think," said Lord Harrow.
 
@@ -56,15 +56,15 @@ There wasn't anything on him to cut. They looked at the man to the left of him; 
 
 You couldn't see. You would only hear a sort of scuffling. Then they'd push him out again.
 
-The first was from Thorn Gill. He was a cheerful man with a broken nose. He stood there beside the wall, where they had left him, looking about him at the people. He'd got a pitchfork in his hand. He seemed to be wondering what it was for.
+The first was from Thorn Gill. He was a cheerful man with a broken nose. He stood there beside the wall, where they had left him, looking about him at the people. He had a pitchfork in his hand. He seemed to be wondering what it was for.
 
 "Will!" they were shouting. "Will! *Here!* Get back up here!"
 
-He took a few steps away from them. He'd put up an arm in front of his face.
+He took a few steps away from them. He put up an arm in front of his face.
 
 It came down the rope and hit Rusk in the teeth.
 
-He'd run the whole way from the scree. He'd got his heels down, and his back to the stones, between Joss and Cuddy, and he had only that moment got hold of the ends. He had all thirteen.
+He'd run the whole way from the scree. He had his heels down, and his back to the stones, between Joss and Cuddy, and he had only that moment got hold of the ends. He had all thirteen.
 
 It was the seventh from the left. It was Bartholomew. The old man had been holding that cheerful, noisy fellow for ten days; and the next minute there was a cold place. It had gone out like a candle.
 
@@ -76,7 +76,7 @@ There went the fourth. There went the eleventh. He was hanging on with everythin
 
 That was a woman from Hag End. *Snip.* They were doing it so neatly. He would feel a hand slacken, and then the whole of the rope would be lying there in the wet with nobody on it.
 
-The orange line had begun to walk forward, behind the shields. They'd got their spears down. They were only strolling. They had no need to hurry.
+The orange line had begun to walk forward, behind the shields. They had their spears down. They were only strolling. They had no need to hurry.
 
 "There's a gap by Withy!" somebody screamed.
 
@@ -96,11 +96,11 @@ He'd kept looking for the one who had been sick in the snow. He couldn't have sa
 
 There was one of them who'd got gloves on.
 
-He was over to the right, by the place where Sledmoor had been. He had been put with two others. They'd done four or five by then. He'd got no hood; it had fallen back.
+He was over to the right, by the place where Sledmoor had been. He had been put with two others. They'd done four or five by then. He had no hood; it had fallen back.
 
 He had very fine, thin, fair hair, that the rain had stuck to his skull. He might have been thirty, or he might have been twenty-one. He was standing with that white thing in his fist, holding it like a spoon.
 
-He'd stopped. There was a woman being held for him. He wasn't looking at her.
+He stopped. There was a woman being held for him. He wasn't looking at her.
 
 He was looking along the wall. He had his head tilted, and his mouth had come open. His eyes were moving. He was following something, from the one side to the other, as you might follow a crack along a ceiling.
 
@@ -114,7 +114,7 @@ He gave a very small shake of the head. He might have been saying *no*. He might
 
 It was the one beside him who had noticed.
 
-She was a neat, grey, elderly person. She'd got spectacles on a cord. She'd glanced up to see what he was staring at. She took off the spectacles and rubbed them, and she put them on again. She looked all along the line. She was nodding to herself.
+She was a neat, grey, elderly person. She had spectacles on a cord. She glanced up to see what he was staring at. She took off the spectacles and rubbed them, and she put them on again. She looked all along the line. She was nodding to herself.
 
 She held up her hand. She was pointing.
 
@@ -130,27 +130,27 @@ He saw Peter go over. He saw Magnus trying to get up with a spear shaft across h
 
 They went for the last few ropes. They'd stopped trying to be neat. *Snip.* There was Kettlewater. There was Nan Tully with nobody on either side of her, turning round and round. *Snip.*
 
-He'd got Teck.
+He had Teck.
 
 A shield came round and hit him in the face. When he could see again he was on his knees. There were hands on both of his arms, and there was a boot on the back of his leg.
 
-Hild was in front of him. She'd planted herself there. She'd got the fork held out, level, and there were four men in a half circle and not one of them seemed to want to be the first.
+Hild was in front of him. She'd planted herself there. She had the fork held out, level, and there were four men in a half circle and not one of them seemed to want to be the first.
 
 "Come on, then," she was saying, very low. "Come on. You come here. I've got something for you."
 
-"Madam," said Lord Harrow. He'd come up at the side. He took hold of the end of the fork, between two fingers, and he moved it out of the way, and her with it. She went a surprising distance. She hit the wall, and slid down it. She was trying to get her hands under her.
+"Madam," said Lord Harrow. He came up at the side. He took hold of the end of the fork, between two fingers, and he moved it out of the way, and her with it. She went a surprising distance. She hit the wall, and slid down it. She was trying to get her hands under her.
 
-He had crouched down. He'd got a bit of egg shell on his cuff. He was peering into Rusk's face with those deep green eyes. He seemed to be honestly interested.
+He crouched down. He was peering into Rusk's face with those deep green eyes. He seemed to be honestly interested.
 
 "Now, what on earth *are* you?" he said. "You've got nothing on you at all. You're a messenger." He lifted the notch in the ear with the tip of his finger. "They've gone and tied nine hundred people to a man who isn't tied to anything. Whose idea was that?"
 
 "Nobody's," said Rusk. His mouth was full of blood. "It just came out like that."
 
-"I dare say." He'd stood up. He looked round. He was a careful man, and he liked to have a thing done properly. "Who's the best we've got?"
+"I dare say." He stood up. He looked round. He was a careful man, and he liked to have a thing done properly. "Who's the best we've got?"
 
 "Well, he's quickest," said the woman in the spectacles, doubtfully. "When he puts his mind to it."
 
-Someone was being pushed forward through the soldiers. He'd dropped his head. They'd got him by the elbow. He was holding on to his own right hand with his left one, as though it might get away.
+Someone was being pushed forward through the soldiers. He dropped his head. They'd got him by the elbow. He was holding on to his own right hand with his left one, as though it might get away.
 
 "You'll do," said Lord Harrow. "Come along, man. Don't stand there dripping. It's only the one."
 

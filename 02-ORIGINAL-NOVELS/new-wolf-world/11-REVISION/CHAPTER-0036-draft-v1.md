@@ -6,7 +6,7 @@ They heard it all over the Fellside. It had a voice like a rusty hinge. Out in t
 
 "That's made three hundred and forty-one," he said. "He'll have to do his sum again."
 
-It was the twenty-sixth day. They were nearly ready. They had been nearly ready since Friday, and it hadn't helped. There was nothing left to pack, so people unpacked, and looked at it, and packed it up in a different order. They'd stopped arguing. They were being extraordinarily polite to one another.
+It was the twenty-sixth day. They were nearly ready. They had been nearly ready since Friday, and it hadn't helped. There was nothing left to pack, so people unpacked, and looked at it, and packed it up in a different order. They stopped arguing. They were being extraordinarily polite to one another.
 
 Bryn ought to have been back. Nobody mentioned her. But whoever went by the bottom wall would stop there, for no reason, and have a look down the road.
 
@@ -52,7 +52,7 @@ The girl was looking over her mother's shoulder at Rusk. She had her bucket on h
 
 "Are you going to be in the line?"
 
-He hadn't thought about that. No one had said it. He'd got a hay fork of his own, now, that Peter had cut down for him, and a place at the wall between the barn end and the trough. "I expect so," he said.
+He hadn't thought about that. No one had said it. He had a hay fork of his own, now, that Peter had cut down for him, and a place at the wall between the barn end and the trough. "I expect so," he said.
 
 "You'll be all right, then," said Tansy. "They're all really good at it. They did it for the wedding." She leaned out so as to see him better. "You have to stand quite close. It's no use if you leave a gap."
 
@@ -90,7 +90,7 @@ He knew that she was frightened of the mountain, and that she would have bitten 
 
 "They want to call her Marl." She spat over the side. "I told them, you'll do nothing of the sort. It's a kind of *dirt*." She put up one finger, and moved the tuft of hair out of its own eyes. "I said to call her Friday."
 
-He'd got no idea what his face was doing. She wasn't looking at it.
+He had no idea what his face was doing. She wasn't looking at it.
 
 "You want to be careful, stood up there next to all of them," said Marl, after a time. She was speaking down into the shawl.
 
@@ -108,7 +108,7 @@ They had wanted a man for the front. They'd talked it over at the well. It shoul
 
 "I'll do it," Teck had said.
 
-He'd gone green as he said it. He had his mouth shut very tight now. They'd found a lad's coat for him that fitted, and he had the grey gloves on.
+He went green as he said it. He had his mouth shut very tight now. They'd found a lad's coat for him that fitted, and he had the grey gloves on.
 
 He held out the lamp in front of him in both hands. The clothes line was wound round and round under his scarf, forty-six keys, with a bit of rag stuffed in between each of them so that they shouldn't ring.
 
@@ -140,7 +140,7 @@ There wasn't a great deal that you could say to him. Rusk took hold of the front
 
 "Right," said Teck.
 
-He turned to face the hill. He lifted the lamp till it was level with his belt, and stepped off. The snow squeaked. He'd gone ten yards, and he hadn't looked round. He was singing. You had to listen hard, it was no more than a sort of buzzing through his nose. He'd got the words nearly right.
+He turned to face the hill. He lifted the lamp till it was level with his belt, and stepped off. The snow squeaked. He went ten yards, and he hadn't looked round. He was singing. You had to listen hard, it was no more than a sort of buzzing through his nose. He had the words nearly right.
 
 Behind him the ropes went tight, and the runners broke loose, one after another, with a small sharp crack.
 
@@ -150,7 +150,7 @@ But there was somebody pushing at the back of each, and somebody else walking al
 
 The people who were stopping had come out, and stood along both sides of the way. No one waved. They'd put out their hands, and as each sledge went by they touched it, on the rail, or on a boot, or on somebody's hat. It went on all the way up. It was like the sound of rain.
 
-Rusk was at the end of the row. He'd put his hands under his arms.
+Rusk was at the end of the row. He put his hands under his arms.
 
 The seventh sledge came up. A bucket was hanging off the back. A small person had wriggled round on the feather bed, so that she faced the wrong way, and got one arm loose. She didn't wave, for she had been told not to. She only held up her hand, flat, with the fingers spread, until they had got to the turn.
 

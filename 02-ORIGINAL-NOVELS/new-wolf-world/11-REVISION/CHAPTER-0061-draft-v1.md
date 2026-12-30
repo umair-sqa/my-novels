@@ -6,7 +6,7 @@ She was lying on a door, in Annis's tent, and she was biting on her pipe. They'd
 
 "It's up at the head of the dale," she said. "It's from my grandfather's time. They had it for the lead. There's a tarn up there, and they built a bank across the end of it, and there was a gate that they'd let go.
 
-"It was for scouring the hill. They called it a hush." She'd stopped for a moment, with her eyes shut. "It's not been touched for fifty years. It'll be full to the brim, with this lot. I was going to have it seen to."
+"It was for scouring the hill. They called it a hush." She stopped for a moment, with her eyes shut. "It's not been touched for fifty years. It'll be full to the brim, with this lot. I was going to have it seen to."
 
 Rusk had been carrying water for the wounded. He put down the bucket.
 
@@ -26,7 +26,7 @@ Her thumb had stopped about the middle of the drove, just where a man had been s
 
 "What would you stop it up with?" said Alder.
 
-He had been holding the lantern for his wife. He'd got rather an odd look on his face.
+He had been holding the lantern for his wife. He had rather an odd look on his face.
 
 "Well, clay," said Una Birk. "If you'd got any."
 
@@ -38,11 +38,11 @@ Nobody else could have. If the packs were to leave the wall then he'd have seen 
 
 Coll had got himself propped up against a wheel, and he was having them sing. But there wasn't a soul in the King's army who was counting how many people there were on that hill with a hole in their ear.
 
-A hundred and twenty of them set off up the dale in the pitch dark, with shovels. They'd got four sledges full of wet clay. Alder had thrown himself down on the first one, on his stomach, with his arms round it.
+A hundred and twenty of them set off up the dale in the pitch dark, with shovels. They had four sledges full of wet clay. Alder had thrown himself down on the first one, on his stomach, with his arms round it.
 
 "Keep it *covered*!" he was bellowing. "That's my good blue!"
 
-Rusk was on the rope. He'd got no skin left on his hands. He had been stood on that wall for fourteen hours with thirteen ropes in him, and he'd let them go one by one, when the light went, and he had felt so hollow that he'd thought he would blow away.
+Rusk was on the rope. He had no skin left on his hands. He had been stood on that wall for fourteen hours with thirteen ropes in him, and he'd let them go one by one, when the light went, and he had felt so hollow that he'd thought he would blow away.
 
 It was coming back. He could feel them. They were strung out up the path, a hundred and twenty wet, cold, stubborn little lights. They kept bumping into each other.
 
@@ -66,9 +66,9 @@ The bank was made of turf and stones. It ran for sixty yards, with bushes growin
 
 "You want to shore that," somebody said, out of the dark. "You can't just go slapping mud on it. It'll have your legs off."
 
-They'd all frozen. There was a click, and a shutter went up, and a yellow light came out.
+They all froze. There was a click, and a shutter went up, and a yellow light came out.
 
-It was a foreman's lamp, and a big man was holding it. He'd got a pick handle over his shoulder with, this time, a pick on it. The coal had turned him grey to the eyebrows.
+It was a foreman's lamp, and a big man was holding it. He had a pick handle over his shoulder with, this time, a pick on it. The coal had turned him grey to the eyebrows.
 
 There were others coming up behind him, over the lip of the hill, out of the south. They came bent forward against the slope, in single file, with the rain streaming off their helmets, and every two of them had a pit prop.
 
@@ -80,13 +80,13 @@ Nobody could speak.
 
 "He says that we're to take as long as we like, and he doesn't want to hear a word about where we've been." The lamp had come round to Rusk. "He's in the deep level," the man added, in a different tone. "He goes down there every blessed night. He's put up eleven new props. He's got a cold. He's never been so happy in his *life*."
 
-There was one at the back who'd only just got to the top. He was the size of a barn door. He had a muffler on, and he was leaning on a prop, and coughing, with his hand pressed to his ribs. He'd raised his head.
+There was one at the back who'd only just got to the top. He was the size of a barn door. He had a muffler on, and he was leaning on a prop, and coughing, with his hand pressed to his ribs. He raised his head.
 
 "Good evening," said Dunn.
 
 "You're supposed to be on the *picking* belt," said Rusk.
 
-"I am," Dunn said. "I'm on days. This is the night." He'd got his breath. He came forward and laid the flat of his hand on the bank, as you'd lay it on the side of a cow. He stood there with his head bent.
+"I am," Dunn said. "I'm on days. This is the night." He had his breath. He came forward and laid the flat of his hand on the bank, as you'd lay it on the side of a cow. He stood there with his head bent.
 
 His whole slow face was listening. "She's not happy," he said. "Is she? You can hear her. There's one there that's going to go. It's about five foot along." He was already looking round for a mallet. "Ketta says that I'm to be back by breakfast."
 
@@ -94,25 +94,25 @@ His whole slow face was listening. "She's not happy," he said. "Is she? You can 
 
 He'd remember it as the best night of his life. It was hard to explain that, later on.
 
-It was so cold. They'd got a row of lamps along the top. You couldn't hear yourself think for the rain. The miners went down over the face of it, on ropes, with the props, and you'd hear a voice shouting, "*Lift!* And turn!" There was a chain of people going from the sledges to the rib.
+It was so cold. They had a row of lamps along the top. You couldn't hear yourself think for the rain. The miners went down over the face of it, on ropes, with the props, and you'd hear a voice shouting, "*Lift!* And turn!" There was a chain of people going from the sledges to the rib.
 
 They were passing clay. It came along from hand to hand, in lumps as big as a head. It was freezing, and as slippery as a fish. You'd get it, and it would hit you in the chest, and you turned and gave it to the next one.
 
 Alder was up to his waist in the hole. He was slapping it in. He was roaring like a bull. *That's not a ball! Did I ask you for a ball? Have you never made a mud pie?*
 
-There was a woman with him, in the water, treading. She'd been a judge's cook, once. She'd got her skirts tied up, and she was laughing so much that she kept on falling over.
+There was a woman with him, in the water, treading. She'd been a judge's cook, once. She had her skirts tied up, and she was laughing so much that she kept on falling over.
 
-He'd got a place in the line between a miner and the boy who wouldn't say what he had done. They'd been at it for an hour when the boy spoke.
+He had a place in the line between a miner and the boy who wouldn't say what he had done. They'd been at it for an hour when the boy spoke.
 
 "I left a gate open," he said.
 
-He'd got a lump of clay in his arms. He had said it to that.
+He had a lump of clay in his arms. He had said it to that.
 
 "What gate?"
 
 "It was the bull. My uncle's. It got out, and there was a man coming along the road." His teeth were chattering. "I shut it. I thought that I'd shut it. I didn't hear it click."
 
-He was eleven years old. He handed on the clay. Rusk took it. He passed it along to the miner. He'd got the next one coming, and he had to turn round for it, but he had a second, in between. He bumped the boy's shoulder with his own.
+He was eleven years old. He handed on the clay. Rusk took it. He passed it along to the miner. He had the next one coming, and he had to turn round for it, but he had a second, in between. He bumped the boy's shoulder with his own.
 
 "I'd one like that," he said.
 
@@ -154,7 +154,7 @@ They all looked at one another. There was a great clearing of throats. The judge
 
 "I'll have a go," said the boy who'd left the gate open.
 
-He'd come out in front. He wiped both his hands down his trousers. He took hold of the rope, up near the knot. He'd stuck his tongue out at the side of his mouth. He was so white, under the clay, that you could have counted his freckles. He glanced round at Rusk.
+He came out in front. He wiped both his hands down his trousers. He took hold of the rope, up near the knot. He stuck his tongue out at the side of his mouth. He was so white, under the clay, that you could have counted his freckles. He glanced round at Rusk.
 
 "You'll hear this one," said Rusk.
 

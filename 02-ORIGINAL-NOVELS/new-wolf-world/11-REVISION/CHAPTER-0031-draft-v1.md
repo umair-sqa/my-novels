@@ -156,7 +156,7 @@ He had an ear with a hole in it. He hadn't got anybody. *Strays can't*, she'd to
 
 A hen fell off the perch.
 
-Nothing answered. It wasn't like that. But now that he'd found the one, he went on kneeling there, with the straw pricking his shins, and he let himself feel round it. You do it with a dark room. You put out a hand for the table that you know about, and you go on from there to the thing that you don't.
+Nothing answered. It wasn't like that. But now that he found the one, he went on kneeling there, with the straw pricking his shins, and he let himself feel round it. You do it with a dark room. You put out a hand for the table that you know about, and you go on from there to the thing that you don't.
 
 There was another one.
 

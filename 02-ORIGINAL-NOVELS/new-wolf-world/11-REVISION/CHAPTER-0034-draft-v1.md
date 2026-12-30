@@ -58,7 +58,7 @@ He was doing it in eights.
 
 "It's a list," said Old Wat loudly.
 
-He'd got up. He was eighty if he was a day, bald as an egg, in a jersey that had been darned till there wasn't any jersey left. "I can write a list! I'm not saying that he's a liar.
+He got up. He was eighty if he was a day, bald as an egg, in a jersey that had been darned till there wasn't any jersey left. "I can write a list! I'm not saying that he's a liar.
 
 "I'm saying, who writes down a thing like that, and then goes and leaves it where a lad can pick it up? It wants you to read it. It's to get us out in the snow."
 
@@ -68,7 +68,7 @@ He'd got up. He was eighty if he was a day, bald as an egg, in a jersey that had
 
 "He put in the *cat*, Wat," said Hild.
 
-She hadn't spoken loud. She had reached up, and Coll had let her have the page, and she'd got it unfolded on the tail of the cart.
+She hadn't spoken loud. She reached up, and Coll had let her have the page, and she'd got it unfolded on the tail of the cart.
 
 "What cat?"
 
@@ -86,7 +86,7 @@ The Birkrigg people wouldn't open the gate to you in any case, on account of a r
 
 "With what?" said Hild. "He held it against a *cow*, Peter."
 
-Coll let it run. He had sat down on the shaft of the cart, with his hands hanging between his knees. He didn't look as if he was listening. But every so often he'd say a name, and someone who had been trying to get a word in for ten minutes would find that there was a gap.
+Coll let it run. He sat down on the shaft of the cart, with his hands hanging between his knees. He didn't look as if he was listening. But every so often he'd say a name, and someone who had been trying to get a word in for ten minutes would find that there was a gap.
 
 A young woman stood up at the back. She was very big in front, and she had a hand under it. "I can't walk over a mountain," she said. "I'm just telling you. It's due on Sunday."
 
@@ -108,7 +108,7 @@ It took Rusk some time to see that he was meant.
 
 "Come up here. You're the only one who's seen it done."
 
-They'd turned round. There was a lane in front of him again, all the way to the cart, and faces down both sides. He'd begun to think that he would never get to walk into a room by the wall like everyone else. He went up it. They pulled in their feet.
+They turned round. There was a lane in front of him again, all the way to the cart, and faces down both sides. He'd begun to think that he would never get to walk into a room by the wall like everyone else. He went up it. They pulled in their feet.
 
 There was nowhere to stand but on the cart, so he got up on the cart.
 
@@ -144,13 +144,13 @@ He could see it. He could see their two cross red faces.
 
 "They'd got a table, and they'd got a lot of people to get past it before the sun came up. If they had all sat down... I don't know. It'd have been noon. Somebody might have come along the road."
 
-He got off the cart. He'd knocked his bad leg on the wheel.
+He got off the cart. He knocked his bad leg on the wheel.
 
 Nobody said anything for a while. But they weren't all looking at him, and they weren't looking at Coll. An old woman with a stick was measuring the barn door with her eyes. Peter, whose uncle had held the bridge, had picked up a piece of straw and was bending it backward and forward.
 
 "Half," said Coll.
 
-He'd stood up. He didn't raise his voice.
+He stood up. He didn't raise his voice.
 
 "I want the little ones out of it," he said, "and anyone that's nursing, and anybody over seventy who'll go. They go over the top pass, on Tuesday, as soon as it's dark, to the summer sheilings, and they stop there till it's done with.
 

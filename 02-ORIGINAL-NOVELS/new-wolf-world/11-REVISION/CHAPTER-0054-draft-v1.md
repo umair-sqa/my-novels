@@ -8,7 +8,7 @@ He'd had his hair cut. He was walking down the middle of the carriers' road, on 
 
 "That's far enough," said the guard.
 
-He was on his stool. It was the same brazier. He'd put on flesh over the winter. He looked at the coat first, and the flag, and he had begun to get up. Then his eyes got to the left side of Rusk's head. He sat down again, with a bump.
+He was on his stool. It was the same brazier. He'd put on flesh over the winter. He looked at the coat first, and the flag, and he began to get up. Then his eyes got to the left side of Rusk's head. He sat down again, with a bump.
 
 "No," said the guard. "No, no. I'm not having this. Not *again*."
 
@@ -40,9 +40,9 @@ He went up through the middle of them. He looked at their faces. He'd done it fo
 
 They were grey to the eyebrows. They had always been that. There was a big man with a pick handle whom he thought he knew. He had a foreman's lamp.
 
-He'd stopped by the bench that was cut into the bank, and he was resting on it, with one hand on the slate, and he was fifty at the outside. He was getting his breath. As Rusk came by he raised his head.
+He stopped by the bench that was cut into the bank, and he was resting on it, with one hand on the slate, and he was fifty at the outside. He was getting his breath. As Rusk came by he raised his head.
 
-He looked at the coat, and at the ear. He'd turned to see whether anyone was near.
+He looked at the coat, and at the ear. He turned to see whether anyone was near.
 
 "Did those boots ever get dry?" the foreman said, out of the side of his mouth.
 
@@ -54,7 +54,7 @@ The man grunted. He went off down the hill. After a few steps he had to stop aga
 
 There was still no fire in the hall.
 
-Stiles let him in. He was wearing both of the waistcoats, but they hung on him. He'd got a cough. He stood with his head bent while Rusk wiped his feet, and when he'd lifted it again there was no red in his eyes of any sort, not even at the bottom. They were just brown.
+Stiles let him in. He was wearing both of the waistcoats, but they hung on him. He had a cough. He stood with his head bent while Rusk wiped his feet, and when he'd lifted it again there was no red in his eyes of any sort, not even at the bottom. They were just brown.
 
 "He's working," said Stiles.
 
@@ -68,7 +68,7 @@ They went a bit less far than he remembered. He'd thought that it would take his
 
 "It isn't mine."
 
-"No. It's Ravenseat's. I sold him the buttons." The dry voice hadn't changed. He'd laid his pen in the tray. "I've a price on you, you know. It's not my money. I only put up the card.
+"No. It's Ravenseat's. I sold him the buttons." The dry voice hadn't changed. He laid his pen in the tray. "I've a price on you, you know. It's not my money. I only put up the card.
 
 "There was a young woman here in the winter who went through all my maps, and drank my tea, and told me that if I saw you I was to send word. I said I would." He considered him. "I don't recall that she told me what *day*."
 
@@ -110,15 +110,15 @@ There was the faintest movement at the corner of the old man's mouth.
 
 "What do they offer?" said Berrand.
 
-He'd come to it. He'd known that he would. They had argued about this for longer than they'd argued about the flag. It had gone round the hills twice, and got a bit bigger at each stop. He had been proud of them. There wasn't one of them that could have thought of it alone.
+He came to it. He'd known that he would. They had argued about this for longer than they'd argued about the flag. It had gone round the hills twice, and got a bit bigger at each stop. He had been proud of them. There wasn't one of them that could have thought of it alone.
 
 "Wool," said Rusk. "It's the clip from the whole fourteen. It's never been sold as the one lot before, they've always gone and cut each other's throats at Tolbridge. Magnus thinks that it'd be eleven thousand fleeces. You'd have the handling of it.
 
-"There's cheese, and mutton, on the hoof, at the old price, for three years. You're buying in salt beef from Highmark." He'd got to look at the ledgers. "It's nine a hundredweight. It says so on that spine. You could give them fresh meat up here, on a Sunday, for six."
+"There's cheese, and mutton, on the hoof, at the old price, for three years. You're buying in salt beef from Highmark." He had to look at the ledgers. "It's nine a hundredweight. It says so on that spine. You could give them fresh meat up here, on a Sunday, for six."
 
 "There's four of ours who used to work here," he added. It was something that Coll had thought of. "They'd come over and shear, if you had anybody who wanted to learn it. It'd be a day out of the hole for people. There's a dinner, and a fiddle. You'd not have to pay for the fiddle."
 
-He'd said all of it. He had got it in the right order. He put his hands on his knees, and waited, in the blue coat, with somebody else's cushion against his back.
+He said all of it. He had got it in the right order. He put his hands on his knees, and waited, in the blue coat, with somebody else's cushion against his back.
 
 The pen had been picked up. It had made a small dot on the corner of the blotter, and then another small dot. You could see it going on in there, like mice behind a wall.
 
@@ -148,7 +148,7 @@ The old man didn't reply. The yellow light had rested on the account book. It st
 
 "In the pack. How many are there, that could go out in the snow, and change, and run about? I don't mean you."
 
-It was colder in there than it had been. The kindling was in the grate, in its neat bundle. Berrand of Grayle was looking at him over the top of his cold hands. He'd gone very still.
+It was colder in there than it had been. The kindling was in the grate, in its neat bundle. Berrand of Grayle was looking at him over the top of his cold hands. He went very still.
 
 "They're tired," he said. "It's a mine."
 

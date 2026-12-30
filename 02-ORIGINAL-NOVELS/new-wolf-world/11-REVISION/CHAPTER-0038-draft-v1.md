@@ -8,11 +8,11 @@ Hild had come out of the bakehouse with a sack on her back. She'd put all the br
 
 Rusk was somewhere in the middle. He'd got Joss's back in front of him. The snow had been packed down by the sledges two nights ago, and there were things in it, here and there, a mitten, a bit of crust. There was a black line in the blue sky overhead, and it had a notch in it, and it wasn't getting any nearer.
 
-He'd got half of his mind on his feet. He had the rest of it on the other side of the hill.
+He had half of his mind on his feet. He had the rest of it on the other side of the hill.
 
 They were asleep. He'd found them without much trouble. There was a cross warm patch, with something very small tucked in against it. A little way off there was one that jingled. They were about three miles away, over the top and down, and they were lying close together, with their backs to a wall. They were all right.
 
-"Anything?" said Coll. He had dropped back.
+"Anything?" said Coll. He dropped back.
 
 "They're all right. They've not moved."
 
@@ -20,7 +20,7 @@ They were asleep. He'd found them without much trouble. There was a cross warm p
 
 "I don't know how you measure it," said Rusk.
 
-Coll grunted. He'd got frost in his eyebrows. He walked beside him for a bit without speaking, with his long stooping stride. "It's two hours from the throat, with a sledge," he said. "It's downhill going, so it'll be four, coming back.
+Coll grunted. He had frost in his eyebrows. He walked beside him for a bit without speaking, with his long stooping stride. "It's two hours from the throat, with a sledge," he said. "It's downhill going, so it'll be four, coming back.
 
 "If we were to get there by nine o'clock, then we could have the last of them over the top again by three. We'd be home for tea." He seemed to be telling it to his boots. "They'll have stopped for the night, too. They've got horses. You can't bring horses up that drove in the dark."
 
@@ -72,11 +72,11 @@ Rusk was looking at the front of the beads. There was a spark on it. It wasn't l
 
 "Right," said Coll.
 
-He had changed back. He stood there, naked and steaming, and a boy put a coat round him. He looked over the ground. He looked at the slot, and the stone, and the cliffs. He was taking his time, in the way that he had when he was sizing up a gap for a hurdle.
+He changed back. He stood there, naked and steaming, and a boy put a coat round him. He looked over the ground. He looked at the slot, and the stone, and the cliffs. He was taking his time, in the way that he had when he was sizing up a gap for a hurdle.
 
 "We'll have it across here," he said. "From the stone to the wall, that side, and from the stone to the wall, this. It's twenty yards apiece. It'll be three deep.
 
-"We leave it open in the middle for them to come through, and when they're through, then we shut it. That's all that it is. It's a gate." He'd raised his voice a little. "We've got to hold it until they're down. That'll be dark. After that they can have it."
+"We leave it open in the middle for them to come through, and when they're through, then we shut it. That's all that it is. It's a gate." He raised his voice a little. "We've got to hold it until they're down. That'll be dark. After that they can have it."
 
 "What do we do after that?" said Peter.
 
@@ -102,7 +102,7 @@ He came up between the two halves of the line with his eyes sticking out of his 
 
 "I know you did."
 
-"They were just *there*. We'd got the porridge on." He had started to laugh, or something like it. "There's a man on a horse, and he's got a *scarf* on. A knitted one. He said, 'Good morning.' He told us not to be alarmed."
+"They were just *there*. We'd got the porridge on." He started to laugh, or something like it. "There's a man on a horse, and he's got a *scarf* on. A knitted one. He said, 'Good morning.' He told us not to be alarmed."
 
 "Down," said Coll. "Go on. Take them down, all the way, don't stop. It's all downhill."
 
@@ -114,7 +114,7 @@ The boy went by. All his keys had come loose, and they clashed like harness. Beh
 
 "I told you it was a kind of *dirt*," said Marl, as she went through. She was hanging on to the front of her dress. Her voice shook with the jolting. "Look at you. You've got no hat."
 
-He'd have liked to go with them. He would have liked to pick up the end of a rope. He watched the back of that sledge until it had tipped over the edge into the bowl, and gone, hissing, out of his sight. He'd got two people in the world that he could feel. They were getting farther off. He counted that as something.
+He'd have liked to go with them. He would have liked to pick up the end of a rope. He watched the back of that sledge until it had tipped over the edge into the bowl, and gone, hissing, out of his sight. He had two people in the world that he could feel. They were getting farther off. He counted that as something.
 
 Three o'clock. Eighteen sledges were through. The sun was on the edge of the cliff, and one half of the throat was in shadow. When the shade reached you it was like stepping into a well.
 
@@ -132,13 +132,13 @@ One of them had lost a runner. It had slewed round, and the rest of them had sto
 
 It was too far. The wind was the wrong way.
 
-The straight line had stopped, too. It hadn't been in any hurry all day long. It had stood off at a mile, and then a half, and then a quarter, and let them come up the hill. A rider had gone out in front of it. He'd got something yellow round his neck. He took out a watch.
+The straight line had stopped, too. It hadn't been in any hurry all day long. It had stood off at a mile, and then a half, and then a quarter, and let them come up the hill. A rider had gone out in front of it. He had something yellow round his neck. He took out a watch.
 
 "What's he waiting for?" said Peter. "Why doesn't he come on? He could've had them any time since dinner."
 
 Coll didn't answer. It was Rusk who knew.
 
-He'd got a page about it. He had carried it about in his boot.
+He had a page about it. He had carried it about in his boot.
 
 "He's waiting till they're all in the one place," he said. "It says so. It goes much better when..." He had to wet his lips. "He wants us up here with them. He'd have had to go round to all the houses. We've come out to him."
 

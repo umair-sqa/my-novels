@@ -6,7 +6,7 @@ It must have weighed as much as four horses. It had been lying on its face in th
 
 They'd used ropes, and rollers, and the whole of the Withy smiths. Now there were fifteen of them, all standing round in a ring, against the last of the light. It was rather crooked. It had moss up one side.
 
-"It's for Swinhope, really," said Tobias. "We all said that somebody ought to. Only there's nobody left from there to have a fire at it. So we thought..." He'd gone red to the ears. He had got a scar on his chin, that he kept on touching to see if it was still there. "We thought that you lot might."
+"It's for Swinhope, really," said Tobias. "We all said that somebody ought to. Only there's nobody left from there to have a fire at it. So we thought..." He went red to the ears. He had got a scar on his chin, that he kept on touching to see if it was still there. "We thought that you lot might."
 
 It was the first of May, or as near as made no difference. It was the hundred and sixty-first day. The cotton grass was out. There were fourteen fires, and there was a smell of mutton; and at the foot of the crooked stone there was another heap of wood, and nobody had liked to light it.
 
@@ -26,13 +26,13 @@ There were a thousand of them up there tonight.
 
 He could tell you about most of it. There was a man at the Cold Keld fire who'd got a new daughter. Peter's arm ached. There were eighty-eight people who had been cut by the wall that morning, and they'd all of them been taken home by the hand; and some had started to know where they were, and some hadn't yet.
 
-Will of Thorn Gill was sitting next to his wife. He didn't know her. He had told her, that afternoon, that she'd got a nice laugh, and he'd asked her if there was anybody that she was walking out with. She'd had to go round behind a wall for a bit.
+Will of Thorn Gill was sitting next to his wife. He didn't know her. He had told her, that afternoon, that she had a nice laugh, and he'd asked her if there was anybody that she was walking out with. She'd had to go round behind a wall for a bit.
 
 And there was the empty place, over by the third fire. It had come with them. Ruth had brought the chair.
 
 "You're not eating," said Marl.
 
-She had been got up there on a pony. She was sixty-six, and she'd slept the last three weeks with her door on the latch. She'd got the baby over one knee, with its face down, asleep, like something that she had been darning.
+She had been got up there on a pony. She was sixty-six, and she'd slept the last three weeks with her door on the latch. She had the baby over one knee, with its face down, asleep, like something that she had been darning.
 
 "I'm all right," said Rusk.
 
@@ -44,7 +44,7 @@ He looked round at them, over the bone. There was Bartholomew, very upright, exp
 
 It had come out as white as a fish, and he kept on looking at it. Ketta was there. She'd walked over the tops for two days. She had got her boy with her, and he was going from one person to the next, asking each of them whether they'd ever been wolves for as long as a week.
 
-*Seven,* he thought. He'd got the card in his boot. There were a hundred and ninety-seven to go. He knew where some of them might be. He knew the name of a river, and a yard.
+*Seven,* he thought. He had the card in his boot. There were a hundred and ninety-seven to go. He knew where some of them might be. He knew the name of a river, and a yard.
 
 He'd leave on Monday. He hadn't told them yet.
 
@@ -52,7 +52,7 @@ He'd leave on Monday. He hadn't told them yet.
 
 They'd been putting their heads together. You could see that there was something going on. They would look over at him, and look away. Una Birk had been from one fire to the other on her stick. Tobias was being pushed.
 
-He came out into the middle. It was where they'd stood Rusk up to tell them about the list, back in the winter, when they'd argued for four hours about cheese. He'd got his father's coat on. It fitted him a bit better.
+He came out into the middle. It was where they'd stood Rusk up to tell them about the list, back in the winter, when they'd argued for four hours about cheese. He had his father's coat on. It fitted him a bit better.
 
 "It's just," said Tobias. His voice cracked. He started again. "We've had a talk. All of us have. There's fourteen of us. And that's all right for sheep. But he'll be back, won't he? Or he'll send somebody who's worse.
 
@@ -60,9 +60,9 @@ He came out into the middle. It was where they'd stood Rusk up to tell them abou
 
 "I'd be no good," said Coll. "I can't abide Hag End."
 
-"And we thought about Ruth, but she says that she's got the lambs. So then we..." He looked round for some help. There wasn't any. He'd shut his eyes, and said it all in a rush. "It isn't an oath. We know that you wouldn't have one. You'd not have to *do* anything. It'd only be so as there's a name for it. We want it to be you."
+"And we thought about Ruth, but she says that she's got the lambs. So then we..." He looked round for some help. There wasn't any. He shut his eyes, and said it all in a rush. "It isn't an oath. We know that you wouldn't have one. You'd not have to *do* anything. It'd only be so as there's a name for it. We want it to be you."
 
-He'd bent his neck. He was nineteen years old, and he had ninety-five people, and he'd put his chin right down on the front of that big coat.
+He bent his neck. He was nineteen years old, and he had ninety-five people, and he'd put his chin right down on the front of that big coat.
 
 There was a rustle. It went round the ring like the wind in a barley field. Edda and Ott had done it too, both together. So had Garrow, very stiff, with his hand on his chest. So had Una Birk, scowling like thunder.
 
@@ -70,17 +70,17 @@ There was a rustle. It went round the ring like the wind in a barley field. Edda
 
 He felt it come. They were all leaning. It was very warm.
 
-He'd got to his feet. He didn't know what to do with the bone. He was looking about for whoever it was that they meant. He had mud on him. He'd got a coat that belonged to a dead man, and a hole in his ear.
+He got to his feet. He didn't know what to do with the bone. He was looking about for whoever it was that they meant. He had mud on him. He had a coat that belonged to a dead man, and a hole in his ear.
 
 He thought of a thing with a gold collar, sitting at a table somewhere, that minded.
 
 "I can't," he said. "I'm not. I'm a *carrier*." It wasn't any use. They just went on looking at him, very kindly. The woman with the drawers was nodding. "I've got to go away.
 
-"I've got people to find. I'll be gone for months." He'd turned to Coll. "Tell them. I don't know anything about it. I've never had so much as a hen. What if somebody wanted to know something?"
+"I've got people to find. I'll be gone for months." He turned to Coll. "Tell them. I don't know anything about it. I've never had so much as a hen. What if somebody wanted to know something?"
 
 "You'd say that you didn't know," said Coll. "You're very good at that."
 
-"But it's not..." He had pushed the hair out of his eyes with his wrist. He could see that they weren't going to stop. He'd got nowhere to back away to, there was a stone in the way. He wished that they would all sit down.
+"But it's not..." He pushed the hair out of his eyes with his wrist. He could see that they weren't going to stop. He had nowhere to back away to, there was a stone in the way. He wished that they would all sit down.
 
 "Look. All right. I'll hold it. I don't mind holding it for you, if you want somebody to, but it's only until you've found someone else. You've got to be *looking*. You're to look properly. I'll want it off my hands by the winter."
 
@@ -88,7 +88,7 @@ Nobody said a word.
 
 There was a noise. It was a rusty kind of a creak, like a gate that hasn't been used. It came from the Fellside fire. People had begun to turn round. It came again. Hild had got her hand over her mouth.
 
-It was Coll. He'd gone scarlet. He was holding on to the edge of the log that he was sitting on. His big scarred face was all squeezed up, and there was water running out of his eyes; and his shoulders were going, up and down. He'd got one hand out. He was pointing it at Rusk, and he was trying to speak.
+It was Coll. He went scarlet. He was holding on to the edge of the log that he was sitting on. His big scarred face was all squeezed up, and there was water running out of his eyes; and his shoulders were going, up and down. He had one hand out. He was pointing it at Rusk, and he was trying to speak.
 
 "By the *winter!*" said Coll. "He wants it off his... *Ada*! Did you hear him? He wants a *receipt!*"
 
@@ -98,7 +98,7 @@ It was no good, you couldn't look at him and keep your face straight; it had cau
 
 It had got into him from every side at once. He couldn't have kept it out if he'd wanted to. He felt his own mouth begin to go.
 
-He sat down by the wood stack, and he laughed until he'd got a stitch.
+He sat down by the wood stack, and he laughed until he had a stitch.
 
 ---
 
@@ -122,7 +122,7 @@ It was a plain wooden box. You could have got a pair of boots in it. There was a
 
 It was funny how quiet it had got. The song had gone on by itself for a line or so, at the far side, and stopped.
 
-Rusk had gone down on his heels. He'd carried a good many of those. He'd got a feeling in the middle of his back, where the corner used to go. He didn't touch it.
+Rusk had gone down on his heels. He'd carried a good many of those. He had a feeling in the middle of his back, where the corner used to go. He didn't touch it.
 
 He bent down till his face was close to the lid. He could smell pine, and lamp oil. He could smell the road; and there was another thing, under all of it, small and stale and warm.
 

@@ -2,13 +2,15 @@
 
 Nobody answered him.
 
-He'd got a carrying voice, and it went all the way round the square and came back. He had put his hand out. It was still there, in the air, palm down. It was a yard above Lord Harrow's head.
+He had a carrying voice, and it went all the way round the square and came back. He had put his hand out. It was still there, in the air, palm down. It was a yard above Lord Harrow's head.
 
-You had only to kneel. It would have taken a moment. There'd have been twelve of them, one after another, and it would all have come down again on everybody, warm and heavy, like a blanket over a cage. Rusk had thirteen hundred people at his back, and he couldn't have stopped it. He saw the guards' faces. They wanted it. They were looking at that hand as you'd look at a door in the rain.
+You had only to kneel. It would have taken a moment. There'd have been twelve of them, one after another, and it would all have come down again on everybody, warm and heavy, like a blanket over a cage.
+
+Rusk had thirteen hundred people at his back, and he couldn't have stopped it. He saw the guards' faces. They wanted it. They were looking at that hand as you'd look at a door in the rain.
 
 "Harrow," said Brannoc again.
 
-"One moment," said Lord Harrow. He'd bent down. He was doing something to his foot. "I beg your pardon, sir. I appear to have a stone in my shoe."
+"One moment," said Lord Harrow. He bent down. He was doing something to his foot. "I beg your pardon, sir. I appear to have a stone in my shoe."
 
 He took it off. He turned it upside down, and shook it. He was in no hurry whatever.
 
@@ -18,7 +20,9 @@ He took it off. He turned it upside down, and shook it. He was in no hurry whate
 
 There was some trouble about it.
 
-He'd been walking with his eyes closed. Annis had steered him up the hill by the elbow. She let go, and he opened them; and there he was, in the middle of the Floor, on Oath Day, with the whole of Highmark in front of him, up to the chimneys. He'd got a cat in a basket. The pink fell out of his cheeks. His knees had started to go.
+He'd been walking with his eyes closed. Annis had steered him up the hill by the elbow. She let go, and he opened them; and there he was, in the middle of the Floor, on Oath Day, with the whole of Highmark in front of him, up to the chimneys.
+
+He had a cat in a basket. The pink fell out of his cheeks. His knees had started to go.
 
 "I can't," said Pym. You could barely hear it. "I'm so sorry. I did say. I can't see over anybody."
 
@@ -26,7 +30,9 @@ A thing came down on the stone beside him with a crack. It was a hen coop.
 
 "Get up on that," said Hild.
 
-She'd broken the line. She had taken three steps, and set it down, and she'd not looked to the left. She couldn't. There was a small girl over there with her arm in the air. Hild had fixed her eyes on the old man, with the water running down her face, and her voice was like a file. "It'll hold you. It's held *me*. You go on, now. You say it nice and loud."
+She'd broken the line. She took three steps, and set it down, and she'd not looked to the left. She couldn't. There was a small girl over there with her arm in the air.
+
+Hild had fixed her eyes on the old man, with the water running down her face, and her voice was like a file. "It'll hold you. It's held *me*. You go on, now. You say it nice and loud."
 
 He got up on it. He needed a hand from Teck. He was very nearly as tall as a guard. Sorrel had opened the red book, and she put it in his arms; and he settled his spectacles, and looked down, and there was a page, ruled in black and red. It was in a beautiful round hand.
 
@@ -48,33 +54,47 @@ The woman with the paper rose had got under the rope. Nobody stopped her. She wa
 
 He read for a long time.
 
-He didn't leave anything out. He'd put it all down, and he was a careful man; he read the name, and the trade, and what was wrong with them, and how much. "Lame. Taken off the land of Lady Ferrers. Four crowns." A woman said, "Here." "Has a cough. Off the land of Lord Bastin, four miles from his own door. He'd gone out to see to a cow." "Here." "Blind in one eye. One crown. I thought it was rather high," said Mr Pym, "at the time."
+They ought to have stopped him. It was the officer of the guard's place to do it, and he'd got as far as the edge of the stone. He was a young man, with a new sash.
 
-Some of them couldn't answer. There would be a gap. The one next to them would look down, and find the number, and lift up the arm that they'd got hold of. "She's here," they'd say. "I've got her."
+He had a brother who had gone off to the coast for work. He was standing there with one foot on the Floor, and his head bent, and you could see that he was counting along under his breath, to find out where they'd got to.
 
-There was a movement in the crowd by then. It was quite slow. It would be one at a time. They were coming under the ropes, from here and there. They'd hear a name, and you would see a head go up, over by the fountain, and somebody start to push. They didn't cry out. They walked along the grey line, looking into the faces. Now and then one of them stopped.
+Mr Pym didn't leave anything out. He'd put it all down, and he was a careful man; he read the name, and the trade, and what was wrong with them, and how much. "Lame. Taken off the land of Lady Ferrers. Four crowns."
+
+A woman said, "Here." "Has a cough. Off the land of Lord Bastin, four miles from his own door. He'd gone out to see to a cow." "Here." "Blind in one eye. One crown. I thought it was rather high," said Mr Pym, "at the time."
+
+Some of them couldn't answer. There would be a gap. The one next to them would look down, and find the number, and lift up the arm that they had hold of. "She's here," they'd say. "I've got her."
+
+There was a movement in the crowd by then. It was quite slow. It would be one at a time. They were coming under the ropes, from here and there.
+
+They'd hear a name, and you would see a head go up, over by the fountain, and somebody start to push. They didn't cry out. They walked along the grey line, looking into the faces. Now and then one of them stopped.
 
 Rusk was watching the Lords.
 
-It had reached them first as a kind of annoyance. They had been hot, and they'd wanted their dinner. The fat one, Bastin, had stood there with his mouth ajar, and at the first mention of his own name he'd said, "What? What's that?" quite loudly. The second time he said nothing. By the fifth he had turned right round. He was a man who told stories about pigs. He knew everybody on his land. It was the sort of Lord that he was.
+It had reached them first as a kind of annoyance. They had been hot, and they'd wanted their dinner. The fat one, Bastin, had stood there with his mouth ajar, and at the first mention of his own name he'd said, "What?
+
+"What's that?" quite loudly. The second time he said nothing. By the fifth he turned right round. He was a man who told stories about pigs. He knew everybody on his land. It was the sort of Lord that he was.
 
 "That's *Dickon Rudd*," he said. "He does my hedges. I sent him a ham."
 
 "Six crowns," read Mr Pym.
 
-"You told me it was a sickness!" Bastin's chins shook. He'd swung about to face the steps. "I *wept!* I had the bell rung! You wrote me a letter about it!"
+"You told me it was a sickness!" Bastin's chins shook. He swung about to face the steps. "I *wept!* I had the bell rung! You wrote me a letter about it!"
 
 "Bastin," said the King gently, "not now. I'll explain it all to you. Come here, and give me your hand."
 
 There had been a time when he could have done it with a word. It was a lovely voice still. You wanted to go to it. Lord Bastin had actually lifted his foot. He looked at it; he set it down again where it had been. He took two steps the other way, and stood next to a man in a grey sack.
 
-The very old lady had woken up. That was Lady Ferrers of the Vale. She'd had a page boy bring her a chair, and she had waved it off. She was counting on her fingers. The bullock breeder had his arms folded, and his jaw was going from side to side. The one with the leaves in his beard, who hardly ever left his forests, hadn't said anything. He had found a woodcutter's family, five of them, in a row. He'd got down on his hunkers in front of the smallest.
+The very old lady had woken up. That was Lady Ferrers of the Vale. She'd had a page boy bring her a chair, and she had waved it off. She was counting on her fingers. The bullock breeder had his arms folded, and his jaw was going from side to side.
 
-"There is a point," said Brannoc, "to all of this. I don't deny it. I'd have spared you if I could." He was talking to everyone. He had come to the edge of the platform. He'd got his hands open, still, and the sweat was running down into his eyes. "Do you want to know what it was for? You've got your children in bed. You've got a roof. I bought you that. I've been buying it for eleven years, out of my own... I didn't want you to have to know!"
+The one with the leaves in his beard, who hardly ever left his forests, hadn't said anything. He found a woodcutter's family, five of them, in a row. He got down on his hunkers in front of the smallest.
+
+"There is a point," said Brannoc, "to all of this. I don't deny it. I'd have spared you if I could." He was talking to everyone. He came to the edge of the platform. He had his hands open, still, and the sweat was running down into his eyes.
+
+"Do you want to know what it was for? You've got your children in bed. You've got a roof. I bought you that. I've been buying it for eleven years, out of my own... I didn't want you to have to know!"
 
 "Number three hundred and twelve," said Mr Pym.
 
-He'd begun to go hoarse. Teck had found him some water. He stood on the coop, with his thin white hair on end, and turned the page. He'd forgotten that there was anybody there. He had never read it to them before. He'd only ever read it to the cat.
+He began to go hoarse. Teck had found him some water. He stood on the coop, with his thin white hair on end, and turned the page. He'd forgotten that there was anybody there. He had never read it to them before. He'd only ever read it to the cat.
 
 ---
 
@@ -90,17 +110,21 @@ She came forward. She held out what was left of her hand for the book. She had a
 
 "I beg your pardon, my lady?"
 
-"I won't read them. I've no right to." It was a voice made for shouting to windward. She wasn't speaking to him. She'd turned herself about, so that she was facing the forty-one. "I knew," she said.
+"I won't read them. I've no right to." It was a voice made for shouting to windward. She wasn't speaking to him. She turned herself about, so that she was facing the forty-one. "I knew," she said.
 
 You could have heard a feather drop.
 
-"It goes out of my harbour. It's a white ship. She comes in on the tide, twice a year, and she lies off, at the quarantine. I've been told that it's lepers." She'd got it all by the roots, and she was hauling on it. "I never went aboard. I'm harbour master, and I've never let a herring boat by me without going over her with a lantern. I used to go up to the house, those nights, and draw the curtains. I had a governess come and tell me what she had seen. She'd got a green hat. I said, 'You'd better write to the King about it, my dear. He'll put it right.'"
+"It goes out of my harbour. It's a white ship. She comes in on the tide, twice a year, and she lies off, at the quarantine. I've been told that it's lepers." She'd got it all by the roots, and she was hauling on it.
 
-Sorrel had been standing just behind the coop. She made no noise at all. She'd only put out her hand, and taken a grip on the back of Mr Pym's coat.
+"I never went aboard. I'm harbour master, and I've never let a herring boat by me without going over her with a lantern. I used to go up to the house, those nights, and draw the curtains.
+
+"I had a governess come and tell me what she had seen. She'd got a green hat. I said, 'You'd better write to the King about it, my dear. He'll put it right.'"
+
+Sorrel had been standing just behind the coop. She made no noise at all. She only put out her hand, and took a grip on the back of Mr Pym's coat.
 
 "I'll say it to anybody who wants to hear it," said Lady Quarle. "I knew, and I drew the curtains. I'm not going to stand up there and read them out to you as if I'd just *lost* them."
 
-She'd done. She undid something from her neck. It was a whistle, on a bit of tarred string, a silver one. She walked up to a boy at the end of the row, who couldn't have been twenty. He'd got a rope maker's hands.
+She'd done. She undid something from her neck. It was a whistle, on a bit of tarred string, a silver one. She walked up to a boy at the end of the row, who couldn't have been twenty. He had a rope maker's hands.
 
 "That's Saltgate," she told him. "I haven't got the right to hold on to it. You can give it to who you like."
 
@@ -112,6 +136,8 @@ And she went and stood on the far side of him, on the outside of the line, with 
 
 There was a different sort of sound beginning. It was low. It came from up by the roofs, and from the back, where they'd been standing on stools. It hadn't got words in it as yet. It was fifty thousand people, and they had finally breathed in.
 
-Brannoc had heard it. He knew what a crowd was. He'd held this one in his hands for twenty-six years. He straightened up. He put back his shoulders, and wiped his eyes on his sleeve. There was something coming over his face that Rusk hadn't seen there yet. It was as though he'd been carrying some large, frail, awkward thing across a room, with everyone in his way; and he had at last made up his mind to run.
+Brannoc had heard it. He knew what a crowd was. He'd held this one in his hands for twenty-six years. He straightened up. He put back his shoulders, and wiped his eyes on his sleeve.
+
+There was something coming over his face that Rusk hadn't seen there yet. It was as though he'd been carrying some large, frail, awkward thing across a room, with everyone in his way; and he had at last made up his mind to run.
 
 "Very well," said the King. "Who wants to be safe?"

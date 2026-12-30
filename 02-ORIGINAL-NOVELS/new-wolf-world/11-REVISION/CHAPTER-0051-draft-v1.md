@@ -2,7 +2,7 @@
 
 The woman with one eye turned up at the Fellside in a thaw wind on the seventy-fourth day, with nine people behind her, and wanted to know who was in charge of the soup.
 
-"I am," said Hild. She'd got a ladle in one hand and somebody's baby in the other, and it was a fair question as to which of them she'd have hit you with.
+"I am," said Hild. She had a ladle in one hand and somebody's baby in the other, and it was a fair question as to which of them she'd have hit you with.
 
 "I heard there was a place where they'd let you in at the front." She had her horse blanket round her, with TOLBRIDGE GUARD on the corner. She put her head on one side, and had a look at Hild, and the yard, and the smoke. "I said that I'd have to see it."
 
@@ -26,7 +26,7 @@ There was the judge. There'd been Sim, with no teeth, and the two brothers from 
 
 He'd got very good at it. He could see them coming from the top of the barn. He'd be down the ladder and across the yard, jangling, before they'd had time to change their minds.
 
-That made a hundred and six now, with the one-eyed woman's lot. They filled eleven houses. They'd got their feet under eleven tables that belonged to people who'd gone off over the hill with a strap round them. Rusk had gone and said that to Coll. He'd felt that someone should.
+That made a hundred and six now, with the one-eyed woman's lot. They filled eleven houses. They had their feet under eleven tables that belonged to people who'd gone off over the hill with a strap round them. Rusk had gone and said that to Coll. He'd felt that someone should.
 
 "I know whose tables they are," Coll had said.
 
@@ -52,7 +52,7 @@ Alder had got his kiln going. It was in the Marsdens' pigsty. He'd put half a do
 
 The clock woman had come home, too, with one of her boys. She'd got Nan Tully in her back kitchen. She had stood on the step for a long time, the first day, with her key in her hand on its green ribbon. She could hear somebody in there singing. She'd told Hild afterward that she'd been going to say something.
 
-But when she'd got the door open the fire was lit, and the floor was scrubbed, and there was a clock pendulum hanging on a nail over the mantelpiece, as bright as gold. The one-eyed woman had found it in the snow. She'd been keeping it wound up, she said, by giving it a push.
+But when she had the door open the fire was lit, and the floor was scrubbed, and there was a clock pendulum hanging on a nail over the mantelpiece, as bright as gold. The one-eyed woman had found it in the snow. She'd been keeping it wound up, she said, by giving it a push.
 
 Then there was Perkin. He was up on the barn roof. They'd carried him up there, with his iron foot, and he had a chair, and a blanket, and a whistle that he'd cut for himself, out of ash. He could see for eleven miles. Nobody had ever had such a lookout. He'd told Rusk so.
 
@@ -80,7 +80,7 @@ There was a lengthy pause.
 
 "I'll think about it," said Marl.
 
-He'd leaned there with his forehead on the wood. He could feel her, on the other side of the planks, small and scalding. She'd got both her hands pressed flat to the mattress. She was looking at the bolt, and he had never known her so frightened. She was sixty-six years old, and it was so exactly what she'd wanted.
+He'd leaned there with his forehead on the wood. He could feel her, on the other side of the planks, small and scalding. She had both her hands pressed flat to the mattress. She was looking at the bolt, and he had never known her so frightened. She was sixty-six years old, and it was so exactly what she'd wanted.
 
 He heard it slide back.
 
@@ -108,7 +108,7 @@ He'd never heard it before. He stopped where he was, by the corner of the wall. 
 
 "I went to bed!"
 
-It was the woman with one eye. She was called Nan Tully. He had only found it out that afternoon. She'd got a jug in her hand and she was walking up and down with it. There was a roar of laughter.
+It was the woman with one eye. She was called Nan Tully. He had only found it out that afternoon. She had a jug in her hand and she was walking up and down with it. There was a roar of laughter.
 
 It went right round. The grey man had his mouth wide open. He'd remembered his name. It had come to him on the Thursday, when he was cutting turnips, all in one piece, and he'd run right down the lane to tell somebody. It was Bartholomew.
 
@@ -118,7 +118,7 @@ It came over him slowly. He had been braced for it. He'd had his foot in the doo
 
 They were there. They hadn't gone away. But they'd moved up. It was like when you pack a cart, and you've got it all wrong, and there's no room for anything; and somebody comes and takes it off and puts it on again in a different order.
 
-The judge had a chair with arms. He'd got the boy next to him, the one of eleven who wouldn't say what he had done, and they'd got a draughts board across their knees. Martha Dale had three people's stockings in her lap.
+The judge had a chair with arms. He had the boy next to him, the one of eleven who wouldn't say what he had done, and they had a draughts board across their knees. Martha Dale had three people's stockings in her lap.
 
 There was a bit of one of them stuck out, here, and another one had got hold of it. They'd no notion. They couldn't have felt it. There wasn't an oath among the lot of them. They were just sitting close, and somebody passed the jug.
 
@@ -134,7 +134,7 @@ They all looked round. It was only for a second. They looked as you do when you 
 
 "You've been there for ten minutes," said Nan Tully. "You're making a draught."
 
-She'd pointed with the jug.
+She pointed with the jug.
 
 On the far side, by the judge, between Teck and the grey man, was a hurdle with a sack on it, folded over twice. Seventy people had squeezed in round that fire, with each other's knees in their backs. One woman sat on a bucket. Nobody had sat there.
 

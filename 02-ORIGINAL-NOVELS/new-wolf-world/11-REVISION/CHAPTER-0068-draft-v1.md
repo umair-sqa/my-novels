@@ -2,13 +2,17 @@
 
 They sent the strap maker.
 
-He came up the valley road on the hundred and seventy-fifth day, a fine blowy Tuesday with cloud shadows running over the hills. He had two greys and a long green cart with sides to it. Somebody had painted a yellow line round the wheels. A small girl was sitting on the box beside him in a straw bonnet. She had the ends of the reins in her fists, and she was driving.
+He came up the valley road on the hundred and seventy-fifth day, a fine blowy Tuesday with cloud shadows running over the hills. He had two greys and a long green cart with sides to it.
+
+Somebody had painted a yellow line round the wheels. A small girl was sitting on the box beside him in a straw bonnet. She had the ends of the reins in her fists, and she was driving.
 
 "Mind the gatepost, Nan," he said.
 
 "I *am* minding it."
 
-Rusk was on the wall with Peter, putting back a stone. He'd seen the shirt first. He knew the shoulders, and the brown bare arms. He had been hearing that voice for the whole of the way from the crossroads, before the cart was any more than a dot. It was a thin, bright, pleasant thread, and it went with the horses' feet. *Three for the washing that hangs on the line.*
+Rusk was on the wall with Peter, putting back a stone. He'd seen the shirt first. He knew the shoulders, and the brown bare arms.
+
+He had been hearing that voice for the whole of the way from the crossroads, before the cart was any more than a dot. It was a thin, bright, pleasant thread, and it went with the horses' feet. *Three for the washing that hangs on the line.*
 
 "Do you know him?" said Peter.
 
@@ -18,7 +22,9 @@ Six soldiers rode behind. They had wreaths of may on their helmets. A girl at th
 
 ---
 
-The children of the fourteen had been coming in to Fellside for three days, so as to be all in the one place. They'd slept in the long barn. There had been a great deal of fighting, and a wet bed, and Una Birk's Davy had fallen in the beck twice. Now they were drawn up along the wall of the bakehouse with their faces washed. Each of them had a bundle. Behind each of them stood a grown person, or two, who had come over the tops on foot to do up a button.
+The children of the fourteen had been coming in to Fellside for three days, so as to be all in the one place. They'd slept in the long barn. There had been a great deal of fighting, and a wet bed, and Una Birk's Davy had fallen in the beck twice.
+
+Now they were drawn up along the wall of the bakehouse with their faces washed. Each of them had a bundle. Behind each of them stood a grown person, or two, who had come over the tops on foot to do up a button.
 
 Thirteen. The youngest had his trousers on, for once, and a wooden spoon stuck through his belt.
 
@@ -28,7 +34,9 @@ Mr Bright climbed down. He took off his hat to the whole yard. He had a frank, s
 
 Nobody laughed. A few of the women had moved in closer.
 
-He didn't seem to mind. He'd let down the tailboard. "I did this out special," he told Coll, who was the nearest. "They said, use one of the others. I said, no, you've got kiddies in that for four days, you want it *right*. See? It's all sprung." He thumped the bench. It had red cushions, buttoned down. He had put a rail at the height of a child's hand, and a shelf for bundles. There were hooks with tin mugs on them, a net full of apples, and an awning that rolled.
+He didn't seem to mind. He'd let down the tailboard. "I did this out special," he told Coll, who was the nearest. "They said, use one of the others. I said, no, you've got kiddies in that for four days, you want it *right*. See? It's all sprung."
+
+He thumped the bench. It had red cushions, buttoned down. He had put a rail at the height of a child's hand, and a shelf for bundles. There were hooks with tin mugs on them, a net full of apples, and an awning that rolled.
 
 Along the back of the bench, one to each cushion, hung a strap.
 
@@ -40,13 +48,15 @@ They were new. He had used a soft yellow leather, and stitched them double. The 
 
 ---
 
-She'd walked out of the bakehouse wiping her hands. She had her clean apron on. The yard went so still that you could hear the mugs chink. Annis, by the pump, took hold of her husband's sleeve.
+She walked out of the bakehouse wiping her hands. She had her clean apron on. The yard went so still that you could hear the mugs chink. Annis, by the pump, took hold of her husband's sleeve.
 
 "You certainly can," said Mr Bright.
 
 He unhooked it for her. He laid it across her palms. He was delighted. It must have been a long road, with nobody to show it to but soldiers.
 
-"That's calf," he said. "You feel the inside. That's lambswool, that is. You don't want it to rub, not in this heat. My girl tried them all, didn't you, Nan? She went up and down that street till I thought the horses would drop." He put his two brown fingers through the loop, and gave them a wag. "Two fingers off the belly. You get that right, and you could turn the whole cart over and they'd just hang there."
+"That's calf," he said. "You feel the inside. That's lambswool, that is. You don't want it to rub, not in this heat. My girl tried them all, didn't you, Nan? She went up and down that street till I thought the horses would drop."
+
+He put his two brown fingers through the loop, and gave them a wag. "Two fingers off the belly. You get that right, and you could turn the whole cart over and they'd just hang there."
 
 Hild drew the strap through her hands. When she got to the end she turned it round and drew it through again.
 
@@ -78,7 +88,7 @@ He was looking at Hild's face. He looked at her hands, big and red and floury, a
 
 He put out a hand for something to hold on to, and got the wheel. He was patting at his chest with the other one, at the pockets, up and down.
 
-"They said they were from a fever," he said. "It was for the *hills*. They'd be better off, they said, there was a place by the sea. They never told... I only do the carts." He had begun to breathe through his mouth. "I warmed a brick."
+"They said they were from a fever," he said. "It was for the *hills*. They'd be better off, they said, there was a place by the sea. They never told... I only do the carts." He began to breathe through his mouth. "I warmed a brick."
 
 "I know that you did. He saw you." She nodded toward the horse's head. "He was under a dead one. He told me about the brick."
 
@@ -92,7 +102,9 @@ He took his hat off. He'd had it off already. He looked down at it in his other 
 
 It was in the bakehouse, in a basket with a lid. It was brown, and rather bald about the neck, and in a very poor temper.
 
-Bryn had found it. She'd gone back up to the throat in the thaw, for her other boot, and there it had been, under the lee of the cairn, living on moss and spite. She had carried it home under her arm and had never been thanked. Hild had looked at it and gone out of the room. But it had been on the end of her bed every night since then, roosting on the rail.
+Bryn had found it. She'd gone back up to the throat in the thaw, for her other boot, and there it had been, under the lee of the cairn, living on moss and spite.
+
+She had carried it home under her arm and had never been thanked. Hild had looked at it and gone out of the room. But it had been on the end of her bed every night since then, roosting on the rail.
 
 "You're to give it to her," said Hild. "You'll be there, won't you? You'll go in and out of that yard. You're to say..."
 
@@ -100,13 +112,25 @@ That was as far as she got. She stood in the sun with the basket held out in fro
 
 "What's it called?" said Nan.
 
-She had slid down off the box. She was a neat fat child with a gap in her teeth. She'd got the lid up at one corner and was looking in with one eye, and something in there was looking back.
+She slid down off the box. She was a neat fat child with a gap in her teeth. She had the lid up at one corner and was looking in with one eye, and something in there was looking back.
 
 "She'll know," said Hild. "I shan't tell you. You let her tell *you*."
 
 So the hen went up on the shelf, among the bundles, and swore at everybody.
 
 They put the children in. It took a good deal less time than you'd think. Magnus had brought Cecily in a grey travelling dress with a cape. She walked to the cart by herself, and got up, and arranged her skirt, and then patted the cushion next to her. "You can sit here," she told Alfie. "I'm going to need somebody to tell me about pigs."
+
+Alfie hadn't got in yet. He was standing on Ruth's boots, holding on to two of her fingers.
+
+"Is there a pig?" said Alfie.
+
+She'd gone eleven miles on Sunday, to a farm on the low road, to ask a man who had once taken cabbages to the King's kitchens. She got down in front of him, a piece at a time. "There's three," she told him. "There's a big one, and there's two little ones. They've got a wall that you can stand on. The big one's called Duchess."
+
+He turned this over. It was plain that he had expected some sort of a catch.
+
+"All right," he said. He held up his arms to be lifted.
+
+She put him up on the bench. She hung on to his foot for a second or two after it had left the ground, as if there'd been something the matter with the shoe.
 
 Minnie of Upper Coombe wouldn't let go of the coat. It was her father's, after all. Tobias had knelt down in the mud in front of her. He was undoing her fingers one at a time, and each time he had done four the first one had taken hold again.
 
@@ -122,11 +146,11 @@ A soldier called out to him. The greys leaned into their collars.
 
 It was only a cart going down a lane, on a bright day, with a yellow line round its wheels. All of the people along the wall had put out their hands. They touched the rail as it went by, and a boot, and the end of a plait. They'd done it once before, by starlight. They didn't make any sound.
 
-Alfie had turned round on his cushion, and was waving his spoon. He'd got hold of the wrong end of Rusk, some way below the ribs, with a small, damp, sticky grip. *It's a holiday*, it said, more or less. *There's a hen.*
+Alfie had turned round on his cushion, and was waving his spoon. He had hold of the wrong end of Rusk, some way below the ribs, with a small, damp, sticky grip. *It's a holiday*, it said, more or less. *There's a hen.*
 
 He held on to that. He went along with it, inside, past the gate, and past the first bend.
 
-The cart slowed. It had come to the place where the hedge stopped. He could hear Nan's voice, as clear as a wren. She'd stood up on the box, with a hand on her father's shoulder, and she was looking back at the wall, and the road, and all those people.
+The cart slowed. It had come to the place where the hedge stopped. He could hear Nan's voice, as clear as a wren. She stood up on the box, with a hand on her father's shoulder, and she was looking back at the wall, and the road, and all those people.
 
 "Dada," she said, "why's nobody singing?"
 

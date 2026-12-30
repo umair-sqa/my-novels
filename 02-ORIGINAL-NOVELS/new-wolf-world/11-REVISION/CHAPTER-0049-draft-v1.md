@@ -10,7 +10,7 @@ She'd still got her pipe in.
 
 "I went for your left."
 
-"You went for my left, and you told me about it. You wrote me a letter." She was walking round him, with a hitch in her step. She had taken off her coat. She'd got arms like fence posts.
+"You went for my left, and you told me about it. You wrote me a letter." She was walking round him, with a hitch in her step. She took off her coat. She had arms like fence posts.
 
 "You look at a thing before you do it. You always do. You look at it, and you add it up, and you think, *Now, what'll that cost me?* I could have had my dinner. Again."
 
@@ -50,7 +50,7 @@ He had to think. There was the ice. There'd been stakes, with nets on, and a bul
 
 "I go stiff, I suppose," he said.
 
-"You go like a plank. I felt it. You see it coming, and you shut up shop, and you hold everything in as tight as you can, and then it breaks you." She'd slid down off the wall.
+"You go like a plank. I felt it. You see it coming, and you shut up shop, and you hold everything in as tight as you can, and then it breaks you." She slid down off the wall.
 
 "I'm sixty. I've been knocked down by horses. I've had a tree on me. Do you know why it hasn't killed me? I *go with* it. I let the beggar in. If something's coming through your front door, whatever you do, then you want to have the back one open."
 
@@ -60,7 +60,7 @@ She held out a hand like a shovel to help him down. He took it. She put her hip 
 
 ---
 
-He went to them all, that second time round. He'd got a day at each, with something at the end of it.
+He went to them all, that second time round. He had a day at each, with something at the end of it.
 
 They none of them agreed about anything. Garrow, of Long Tarn, was a big sad man with a moustache, and he'd been a soldier. He had him marching up and down with a pole. He taught him that you listened for the feet, and never mind the shouting.
 
@@ -74,7 +74,7 @@ He wasn't the worst of them, though. That was Tobias.
 
 They used to do it together, at Upper Coombe, behind the chapel, where nobody could see. The Alpha of ninety-five people would come out in his father's coat, with a spear. He'd hold it as if somebody had asked him to look after it for a minute. He was yellow-eyed, he was forty times as strong as Rusk was, and he said "Sorry" whenever he hit anything.
 
-"I broke the pump," he told Rusk gloomily. "On Sunday. I was only getting a drink." He'd sat down on a grave. "It came on me all at once. Dad was up on the roof, and he put his foot through. I'd never even been in charge of the *hens*."
+"I broke the pump," he told Rusk gloomily. "On Sunday. I was only getting a drink." He sat down on a grave. "It came on me all at once. Dad was up on the roof, and he put his foot through. I'd never even been in charge of the *hens*."
 
 "What's it like?"
 
@@ -84,13 +84,13 @@ Rusk had liked him from then on. They fell over one another for the whole of tha
 
 And he'd noticed that the children had begun to say it by name.
 
-He'd got a bed, too. It hadn't been anything that anybody said. It was at Withy that it began. He'd come in after dark, with his eye shut, and gone round to the back as usual. The farmer's wife had put her head out.
+He had a bed, too. It hadn't been anything that anybody said. It was at Withy that it began. He'd come in after dark, with his eye shut, and gone round to the back as usual. The farmer's wife had put her head out.
 
 "What are you doing out there?" she wanted to know. She sounded quite sharp. "It's *raining*." And there was a mattress by the kitchen fire, with a brick in it. He had lain there and looked at the ceiling. He felt like someone who's been given the wrong hat.
 
 They were all lying awake, out in the barn. There were six of them. He could tell.
 
-In the morning he'd said, "Could they come in, too?" The woman had looked at him with the porridge spoon in her hand. She'd turned very red. She said that she'd never thought. She'd supposed that they liked it.
+In the morning he'd said, "Could they come in, too?" The woman had looked at him with the porridge spoon in her hand. She turned very red. She said that she'd never thought. She'd supposed that they liked it.
 
 ---
 
@@ -108,23 +108,23 @@ There wasn't a sound from the hurdles. A woman had dropped her stitches.
 
 "I don't know."
 
-"No. You didn't, did you?" She had started to laugh. It shook her all over. She had to hold on to her ribs. "Oh, that's *lovely*. I never felt a thing. It was like walking through a door that somebody's left open for you. Give me a hand up."
+"No. You didn't, did you?" She started to laugh. It shook her all over. She had to hold on to her ribs. "Oh, that's *lovely*. I never felt a thing. It was like walking through a door that somebody's left open for you. Give me a hand up."
 
 He was sixty paces off by the time that she'd finished the sentence.
 
 "He's *learning!*" roared Una Birk.
 
-She got up by herself, in stages. She'd found the pipe. She came limping over to the wall, knocking the snow off her backside, and leaned there beside him to get her wind. All round the pen people had begun to talk at the tops of their voices. A small girl was showing another one how it went.
+She got up by herself, in stages. She found the pipe. She came limping over to the wall, knocking the snow off her backside, and leaned there beside him to get her wind. All round the pen people had begun to talk at the tops of their voices. A small girl was showing another one how it went.
 
-"Now," she said, when she'd got it lit. She'd lowered her voice. "You did that with a kick in the ribs. So you know that you can. You can have a thing come in and go right through you, and you don't have to shut it, and you don't have to keep it. You're still stood there at the end."
+"Now," she said, when she'd got it lit. She lowered her voice. "You did that with a kick in the ribs. So you know that you can. You can have a thing come in and go right through you, and you don't have to shut it, and you don't have to keep it. You're still stood there at the end."
 
-"Yes," said Rusk. He'd seen where she was going. He had started to look at his boots.
+"Yes," said Rusk. He'd seen where she was going. He started to look at his boots.
 
-"I'm not a fool. I know that it isn't your *ribs* that you're worried about." The smoke went up. "I've two hundred and twelve in here." She'd laid her hand on her jersey. "I got them the day that my mother died. I was up a ladder.
+"I'm not a fool. I know that it isn't your *ribs* that you're worried about." The smoke went up. "I've two hundred and twelve in here." She laid her hand on her jersey. "I got them the day that my mother died. I was up a ladder.
 
 "I was thirty-three, and I thought I'd broken my back. I went and got under a hedge. I was there for two days, I couldn't so much as lift my head, I'd got them all *at* me, like starlings. My husband brought me out sandwiches."
 
-He'd looked round at her. He had thought that they were born knowing how.
+He looked round at her. He had thought that they were born knowing how.
 
 "What did you do?" he said.
 

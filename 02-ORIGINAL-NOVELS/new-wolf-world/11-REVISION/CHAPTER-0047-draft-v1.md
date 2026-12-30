@@ -8,7 +8,7 @@ It was from Birkrigg to the Fellside. Una Birk had given it to him over the wall
 
 "I've got to," said Rusk. "It's a message. That's what I'm for, now."
 
-She'd taken the pipe out, and thought about that. She had a black eye. He found out later that she'd got it from her own cousin, in the course of explaining to Birkrigg about the ram. "All right," she said at last. "You can tell him it's from me. Tell him that it's a *loan*."
+She took the pipe out, and thought about that. She had a black eye. He found out later that she'd got it from her own cousin, in the course of explaining to Birkrigg about the ram. "All right," she said at last. "You can tell him it's from me. Tell him that it's a *loan*."
 
 He got the straps over his shoulders. It was the forty-first day. He had eight letters inside his shirt, a bag of arrowheads for Withy, and the cheese, and there was a dry, bright, iron sort of cold that made your nose bleed.
 
@@ -24,7 +24,7 @@ He knew the paths. He'd used them for eight years, more or less, creeping along 
 
 They never knew what to do next. They would stand there, and look at his ear, and then they'd say, "You'd better come in, then," in a loud voice, so that the neighbours could hear that it was allowed.
 
-He told them what he'd got. He stood in front of a good many fires, with his cap in his hand, and said it. *Coll's sixty-one short, but he's got wood. Sallow want to know who can spare a smith. Tobias has eleven spears, and nobody to show them which end. There's been a horseman seen on the Long Tarn road, by himself, on Thursday. He'd got a map.*
+He told them what he'd got. He stood in front of a good many fires, with his cap in his hand, and said it. *Coll's sixty-one short, but he's got wood. Sallow want to know who can spare a smith. Tobias has eleven spears, and nobody to show them which end. There's been a horseman seen on the Long Tarn road, by himself, on Thursday. He had a map.*
 
 He'd thought that it was only going to be news. But he saw their faces change when he said it. It'd be some old farmer, with his feet on the fender, who had never been over his own wall in his life.
 
@@ -48,9 +48,9 @@ There was a boy of eleven who wouldn't say what he had done. They'd been in the 
 
 Rusk would ask them what they were called.
 
-He never got used to that bit. They'd look at him, and look behind him. It was as if they were trying to find it in the straw. And when they'd got hold of it, they gave it to him as you'd give somebody your savings. *Martha. I'm Martha Dale. I used to have the school.*
+He never got used to that bit. They'd look at him, and look behind him. It was as if they were trying to find it in the straw. And when they had hold of it, they gave it to him as you'd give somebody your savings. *Martha. I'm Martha Dale. I used to have the school.*
 
-None of them were his. He wrote them down all the same. He'd got a stub of pencil from Tobias.
+None of them were his. He wrote them down all the same. He had a stub of pencil from Tobias.
 
 He would lie down among them when it got late, since that was generally where there was a space. It was a mistake. It had been a mistake from the second night. He'd be so tired that he slept at once, with his boots on; and at some point, about two in the morning, he'd be awake, and he'd have somebody's child.
 
@@ -68,7 +68,7 @@ So he left it open. He opened it about an inch. He'd got it wedged with his foot
 
 ---
 
-Teck had come out to meet him, over the top from the Fellside. He wasn't supposed to. Strictly speaking, he could have gone anywhere. He'd got the ear for it. He had never thought of that, till Bryn said so, and he'd been so struck by it that he'd set off the same afternoon.
+Teck had come out to meet him, over the top from the Fellside. He wasn't supposed to. Strictly speaking, he could have gone anywhere. He had the ear for it. He had never thought of that, till Bryn said so, and he'd been so struck by it that he'd set off the same afternoon.
 
 He took one of the ropes. He'd brought him a pair of socks from Annis.
 
@@ -106,7 +106,7 @@ Teck went three more steps, and stopped in his tracks.
 
 "*Oh*," he said.
 
-He'd put his hand on his chest. His eyes had got very large. He was looking at the snow, and there was a man in it, sitting by himself in a big dark house with all the clocks stopped.
+He put his hand on his chest. His eyes had got very large. He was looking at the snow, and there was a man in it, sitting by himself in a big dark house with all the clocks stopped.
 
 "Give it here," said Rusk. "I'll have it back."
 
@@ -140,7 +140,7 @@ It was the Alpha, a broad old woman called Ister. She began low. It went out ove
 
 They came one after another along the wall, house by house. One was cracked. Two of them were sisters. Nobody was hunting, and nobody was giving a warning. They were only telling the hill who was at home.
 
-Rusk was standing by a gatepost, with his hand on the top. He'd got no feeling in his face.
+Rusk was standing by a gatepost, with his hand on the top. He had no feeling in his face.
 
 He'd heard it, from time to time, a long way off. If you put your fingers in your ears, and hummed, you could go right past. He hadn't been as near as this for eight years. He'd forgotten that you got it in your feet.
 
@@ -148,7 +148,7 @@ He looked at the backs of their heads. There was a gap after each one, about a b
 
 Somebody came in too soon.
 
-It was at the far end of the wall. It was a young man's voice, quite strong, and it had got no sense of time at all. It went barging in on the end of the two sisters as if it couldn't hold on for another second. A few of the heads turned round. One or two of them were grinning.
+It was at the far end of the wall. It was a young man's voice, quite strong, and it got no sense of time at all. It went barging in on the end of the two sisters as if it couldn't hold on for another second. A few of the heads turned round. One or two of them were grinning.
 
 It stopped. You could tell that it had put its hand over its mouth.
 

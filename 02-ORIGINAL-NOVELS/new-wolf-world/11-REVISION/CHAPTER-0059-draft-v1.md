@@ -14,9 +14,9 @@ It had gone all the way along. Each of the packs had waited till the one before 
 
 The strays had stood about, and stared at their feet, and the only sound at that end of the line had been one young man from a goat byre, who came in too soon for all fourteen.
 
-People had turned to see if Rusk was going to. He'd bent down and done up his boot.
+People had turned to see if Rusk was going to. He bent down and did up his boot.
 
-He'd got a stone in his stomach. They kept on smiling at him.
+He had a stone in his stomach. They kept on smiling at him.
 
 "All right, lad?" they would say, and they'd shift up. They all knew him. It was "Rusk!" and "Here he is!" There was a woman from Kettlewater who wanted to give him a pair of drawers. He'd had to stop at a fire and be shown somebody's baby. They'd done it for a week.
 
@@ -28,7 +28,7 @@ He supposed it was. They were all of them holding on to a lot of strays; and eve
 
 "You're making yourself ill," said Marl.
 
-She was on a box, behind the Fellside fire, with her foot up. She'd come over in a cart, with the pots. She'd got the baby with her, and nobody had the courage to say that it ought to be in bed.
+She was on a box, behind the Fellside fire, with her foot up. She'd come over in a cart, with the pots. She had the baby with her, and nobody had the courage to say that it ought to be in bed.
 
 "They don't know," said Rusk.
 
@@ -102,11 +102,11 @@ They'd started to talk. It was a low, ugly, frightened noise, and it was getting
 
 *Thud.*
 
-It was a rolling pin. It had come down on the side of the cart.
+It was a rolling pin. It came down on the side of the cart.
 
 ---
 
-She had walked up through the lot of them. She'd got her sleeves rolled. She'd had the board off since February, but she would never be quite straight again; she had to turn herself all in the one piece.
+She walked up through the lot of them. She had her sleeves rolled. She'd had the board off since February, but she would never be quite straight again; she had to turn herself all in the one piece.
 
 She didn't get up on the cart. She stood in front of it, with her back to him.
 
@@ -114,7 +114,7 @@ She didn't get up on the cart. She stood in front of it, with her back to him.
 
 They'd most of them had some. The noise went down.
 
-"I was there," said Hild. "I was thirty yards off, on my belly, with a horse stood on me. I'd got my girl by the hood. I had hold of him, as well. I'd got him right in here." She'd struck herself with the flat of her hand, on the breastbone. It sounded like a door. "I was saying *please*. And he went."
+"I was there," said Hild. "I was thirty yards off, on my belly, with a horse stood on me. I'd got my girl by the hood. I had hold of him, as well. I'd got him right in here." She struck herself with the flat of her hand, on the breastbone. It sounded like a door. "I was saying *please*. And he went."
 
 No one so much as coughed.
 
@@ -130,11 +130,11 @@ She'd stopped to get her breath. You could see it smoke.
 
 "And in the morning he'd be out there again. I used to lie in bed, and listen to him go. I'd think, *I hope that you fall in a hole.* And then I'd think, *There he goes, though.*"
 
-She had turned round. She had to do it by shuffling her feet. She was looking up at him. The fire was on the one side of her face, and she was very tired. She had a hay fork in her other hand.
+She turned round. She had to do it by shuffling her feet. She was looking up at him. The fire was on the one side of her face, and she was very tired. She had a hay fork in her other hand.
 
 It had been cut down, and the shaft had gone dark with use. It was the one that Peter had made for him, back before midwinter. He'd lost it. He'd never known where it went.
 
-"I don't know if he'll hold," said Hild. "He doesn't know. He's just told you so. I'd sooner have that than some great lump who says that he will." She'd shifted her grip on the fork. "There's got to be somebody on his left-hand side. It's where he's weakest. He drops his shoulder. I've seen it."
+"I don't know if he'll hold," said Hild. "He doesn't know. He's just told you so. I'd sooner have that than some great lump who says that he will." She shifted her grip on the fork. "There's got to be somebody on his left-hand side. It's where he's weakest. He drops his shoulder. I've seen it."
 
 The boy on his father's neck had put his thumb in his mouth.
 

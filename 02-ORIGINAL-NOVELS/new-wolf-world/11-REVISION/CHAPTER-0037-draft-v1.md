@@ -28,7 +28,7 @@ Rusk had brought in wood. He stacked it by the wall. He took his time. When he'd
 
 It was the first thing he'd said for two days. Rusk had got so used to him that he looked round to see who it was.
 
-He sat. The bench was full, and it moved up, all the way along, like something breathing in. He found himself with an elbow on either side of him, and a plate. It was very hot. He'd got his back to the hay. If you held on to your knees under the table, it wasn't so bad.
+He sat. The bench was full, and it moved up, all the way along, like something breathing in. He found himself with an elbow on either side of him, and a plate. It was very hot. He had his back to the hay. If you held on to your knees under the table, it wasn't so bad.
 
 It was a good supper. They ate as people do who aren't tasting it. There were gaps along the benches, you could see where they'd sat down in their usual places, and left room.
 
@@ -38,7 +38,7 @@ They looked at one another.
 
 It ought to have been a boy called Robin, who was three. He was up at the sheilings with his mother. It ought to have been any one of sixty people.
 
-They'd got nobody down here who was under fourteen, and that was Jess, the shepherd's girl. She stood five foot nine in her socks. She'd been sitting by the pie dish, with her sleeves too short, and she had turned a slow dark red.
+They had nobody down here who was under fourteen, and that was Jess, the shepherd's girl. She stood five foot nine in her socks. She'd been sitting by the pie dish, with her sleeves too short, and she had turned a slow dark red.
 
 "I can't," said Jess. "I'll go through it."
 
@@ -70,7 +70,7 @@ If they weren't there she pointed all the same. She'd point at a bit of straw wi
 
 He had known what it would be like. He'd thought that he had. They used to do it out of doors, under the tree, with the lanterns; it had been a joke, more or less; it was something that you did so that you could have the pudding.
 
-It was a village, and she'd got them all in there. He was standing in the middle of another man's village, in the dark, and somebody was walking up the lane of it, and knocking at the doors.
+It was a village, and she had them all in there. He was standing in the middle of another man's village, in the dark, and somebody was walking up the lane of it, and knocking at the doors.
 
 *Marrit from the top house,* he thought. *Her sister, Jenet.*
 
@@ -82,17 +82,17 @@ It was a village, and she'd got them all in there. He was standing in the middle
 
 "Here," said Coll, for Bryn. He said it again for himself.
 
-There was a great letting out of breath. People had started to laugh, and wipe their noses. Somebody was saying that it was the first time in ten years that no one had been left out for spite. They'd begun to turn round, to get at the cider.
+There was a great letting out of breath. People had started to laugh, and wipe their noses. Somebody was saying that it was the first time in ten years that no one had been left out for spite. They began to turn round, to get at the cider.
 
 "No, it isn't," said Jess.
 
-She hadn't got down. She'd put her chin forward, and she was peering into the ring, under the lamps, at one place in the back row.
+She hadn't got down. She put her chin forward, and she was peering into the ring, under the lamps, at one place in the back row.
 
 "There's him," she said. "What do I call him?"
 
 It took them a moment. Then the elbow that was on his left dug him quite sharply in the ribs.
 
-They had all turned to look. It was just the same as it had always been, and it wasn't. A hundred and sixty people were looking at him with their cups in their hands. They only wanted to know. They wanted to get on. It was cold standing about, and there was a word that went in the gap, and he was the one who had it.
+They all turned to look. It was just the same as it had always been, and it wasn't. A hundred and sixty people were looking at him with their cups in their hands. They only wanted to know. They wanted to get on. It was cold standing about, and there was a word that went in the gap, and he was the one who had it.
 
 "If she doesn't say it, you've got to be nobody," a boy explained to him. "You've got to have a sack on your head. It's till the morning."
 
@@ -106,7 +106,7 @@ He tried to remember. There had always been one or two. His mother took in all s
 
 "So what is it?" said Jess, on the table.
 
-He'd got a mouth, and it was open. He looked at the girl's big red anxious hands. She had been put up there to do a baby's job, and she'd got through three hundred and forty, and not missed one of them. She was going to do it properly if it killed her.
+He had a mouth, and it was open. He looked at the girl's big red anxious hands. She had been put up there to do a baby's job, and she'd got through three hundred and forty, and not missed one of them. She was going to do it properly if it killed her.
 
 It was only two words. He had managed it with a wall in front of him. There wasn't anything in front of him now.
 
@@ -134,7 +134,7 @@ He was out at the trough, breaking the ice, when she came in.
 
 It was getting on for midnight. They were singing by now. He'd come out for some air. He had his fist through the ice and his face down in the water, and he straightened up to get his breath, and there was somebody holding on to the bottom gate.
 
-She was a small, lean, brown woman, with her hair cropped like a boy's. She'd got no coat. She had one boot. The other foot was wrapped in a sleeve. She'd climbed as far as the second bar, and there she'd stopped, as if she had been turned off at a tap.
+She was a small, lean, brown woman, with her hair cropped like a boy's. She had no coat. She had one boot. The other foot was wrapped in a sleeve. She'd climbed as far as the second bar, and there she'd stopped, as if she had been turned off at a tap.
 
 "You're new," she said.
 
@@ -142,7 +142,7 @@ He got the gate open. She came with it. He had to lift her off.
 
 "Are you Bryn?" said Rusk.
 
-"I'm what's left of her. Where's Coll?" Her lips were cracked down to the red. She'd got hold of his jersey, and he could feel her knuckles through it. "Are they still here? Have they gone? They haven't gone up the *hill*?"
+"I'm what's left of her. Where's Coll?" Her lips were cracked down to the red. She had hold of his jersey, and he could feel her knuckles through it. "Are they still here? Have they gone? They haven't gone up the *hill*?"
 
 "They went last night."
 
@@ -158,6 +158,6 @@ They'd reached the barn. He put his shoulder to the door. The noise and the ligh
 
 "They never came this way at all," said Bryn. "They went *west*."
 
-Coll had got up from the bench. He'd put down his cup.
+Coll had got up from the bench. He put down his cup.
 
 "I followed it for two days," she told him, over all the heads. She'd got to the end of what she'd been keeping, and she seemed to be looking for something to put it down on. The singing had begun to straggle, and stop. "They've been round by Birkrigg. They went up by the old drove. They're not coming up the road, Coll. They've gone round to the top."

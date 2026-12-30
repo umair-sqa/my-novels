@@ -2,7 +2,7 @@
 
 "*By order of Brannoc, King in Stennet,*" read the man on the horse.
 
-He'd halted twenty yards from the stone with the hole in it. The lamps had halted behind him. He'd got the paper in one hand and a lantern in the other, and round his neck went a long yellow scarf that somebody had knitted for him, with a dropped stitch. He was a colonel, and he had a cold.
+He'd halted twenty yards from the stone with the hole in it. The lamps had halted behind him. He had the paper in one hand and a lantern in the other, and round his neck went a long yellow scarf that somebody had knitted for him, with a dropped stitch. He was a colonel, and he had a cold.
 
 "*To the persons commonly called the pack of Coll...*"
 
@@ -34,7 +34,7 @@ He lifted his hand, and all the eyes behind him came on.
 
 They held them.
 
-He never quite got over that, afterward. They'd got hay forks. There were a hundred and thirty of them across forty yards, in the snow, in the dark, and most were shepherds. What came up out of the lamps at them was orange, four abreast, trained, in step, with its head down. Any one of those could have picked up a Red and broken it over his knee.
+He never quite got over that, afterward. They had hay forks. There were a hundred and thirty of them across forty yards, in the snow, in the dark, and most were shepherds. What came up out of the lamps at them was orange, four abreast, trained, in step, with its head down. Any one of those could have picked up a Red and broken it over his knee.
 
 And it hit them, and it stopped.
 
@@ -46,7 +46,7 @@ You could smell wet wool, and onions. Nobody was shouting. There was a lot of gr
 
 "Left!" said somebody.
 
-No one had said it. He thought so for a moment, and then he saw. They'd moved. The whole of the line had swung over by half a pace, all of it, from the stone to the wall, and there was a crunch as an orange wolf went shoulder first into the place where it had just thinned, and found that it was four deep.
+No one had said it. He thought so for a moment, and then he saw. They moved. The whole of the line had swung over by half a pace, all of it, from the stone to the wall, and there was a crunch as an orange wolf went shoulder first into the place where it had just thinned, and found that it was four deep.
 
 Nobody had given the word. There hadn't been time. They'd just gone, as a shoal of fish goes, as the hairs lie down on a cat.
 
@@ -54,9 +54,9 @@ Nobody had given the word. There hadn't been time. They'd just gone, as a shoal 
 
 It wasn't strength. It was that there wasn't an edge on it anywhere. When a man was hit then the next one was already taking the weight. When one slipped there was a hand.
 
-An old woman with a red shawl had been knocked flat, and six people stepped over her and shut like water, and she was up again behind them, with her cap crooked, before he'd got his breath. They'd got a hundred and thirty bodies, and the one skin.
+An old woman with a red shawl had been knocked flat, and six people stepped over her and shut like water, and she was up again behind them, with her cap crooked, before he had his breath. They had a hundred and thirty bodies, and the one skin.
 
-In the middle was Coll. He'd changed. He was as big as a pony, and his eyes lit up the whole of the throat, yellow, right up to the icicles. He went to and fro behind the front rank. Wherever he was, they seemed to stand up straighter.
+In the middle was Coll. He changed. He was as big as a pony, and his eyes lit up the whole of the throat, yellow, right up to the icicles. He went to and fro behind the front rank. Wherever he was, they seemed to stand up straighter.
 
 It was a beautiful thing. Rusk had time to think that. He was right in there among it, with somebody's elbow in his neck. He could no more feel it than you can feel the warmth of a fire that's painted on a wall.
 
@@ -92,7 +92,7 @@ It went right through them. You could see it. They'd had one skin, and it had go
 
 They were still standing in line, but they'd stopped being one. They were cold, and there were such a lot of soldiers, and each of them was all by himself, and they'd felt him go down, and he wasn't getting up.
 
-He wasn't dead. He was there. But they'd got him by the neck, two of them, and they were leaning on it.
+He wasn't dead. He was there. But they got him by the neck, two of them, and they were leaning on it.
 
 It was for about as long as it takes to breathe in.
 
@@ -112,21 +112,21 @@ They took hold of him.
 
 He couldn't breathe.
 
-They'd all come in at once. It was as if he had been standing in the hall of an empty house, and a crowd had burst in at the front door. People filled every room. He'd got a stitch, and a broken wrist. He had a son at the bottom of the hill.
+They'd all come in at once. It was as if he had been standing in the hall of an empty house, and a crowd had burst in at the front door. People filled every room. He had a stitch, and a broken wrist. He had a son at the bottom of the hill.
 
 He'd left the bread in. He was sixty, he was fourteen, he was so frightened that he'd wet himself, he couldn't feel his hands, somebody had hold of his shawl. They weren't asking him. They only held on. *Is that you? Have I got you? Don't let go. Don't let go. Don't let go.*
 
-And under it there was that slow black river, a mile wide, and it had begun to rise.
+And under it there was that slow black river, a mile wide, and it began to rise.
 
 He could do it. He knew it. He'd just got to stand there. They would hang on to him, all of them, like washing on a line, and it'd come up through him and go out along every arm, and that line would stand up again. It would shut like a gate. He could have held the throat till morning. He could have held it against five thousand.
 
 He'd only got to let them.
 
-It was warm. It was so *warm*. He'd forgotten. He had been in from the cold once, for one day, and there had been two hundred and thirteen of them, and he'd known just where each one stood. He'd filled his chest. He was so happy. He'd let them all in, he had wanted all of them to hear.
+It was warm. It was so *warm*. He'd forgotten. He had been in from the cold once, for one day, and there had been two hundred and thirteen of them, and he'd known just where each one stood. He filled his chest. He was so happy. He'd let them all in, he had wanted all of them to hear.
 
 *We'd been up and down that valley since noon with the wrong map,* the sergeant said.
 
-He could smell the thatch. He'd got it in his mouth.
+He could smell the thatch. He got it in his mouth.
 
 *There,* he thought. *That's what comes. You let them get hold of you, and then there's lamps on the road.* And they'd go out. That was how it went. He'd have them, every one. He would feel every one of them go.
 

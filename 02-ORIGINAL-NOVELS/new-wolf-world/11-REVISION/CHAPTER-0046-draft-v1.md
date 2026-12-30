@@ -26,7 +26,7 @@ He sat down on the floor. He wasn't going to take the chair.
 
 He told her who he was. He told her that he had seen Ketta. He did it as he'd have done it for anybody, one thing and then the next. The boy was called Benno.
 
-He'd had two licks of a dumpling. She'd got a man who sang when he washed his neck. He told her about the peas. *She said that you held her hand,* he said, *till they made you stop.*
+He'd had two licks of a dumpling. She had a man who sang when he washed his neck. He told her about the peas. *She said that you held her hand,* he said, *till they made you stop.*
 
 She might have been listening. Her thumb was going to and fro along the fringe of the shawl.
 
@@ -62,11 +62,11 @@ It was like a gate that hasn't been opened for a year. She seemed to be surprise
 
 ---
 
-She'd put the kettle on, by herself. She had to hold on to the shelf.
+She put the kettle on, by herself. She had to hold on to the shelf.
 
 She talked while it boiled. She talked as people eat who haven't had any food for a long time, a very little, and then a rest. Jenet had been the pretty one. She'd had a yellow scarf. She'd nearly married the weaver, the one before he was the weaver.
 
-She used to say that Marrit snored, and it was a lie. They'd had their beds side by side, in the top house, for fifty-one years, and every night, when the candle was out, she would say, "Are you there?" It was silly. They'd got no need to ask. You could *feel* that she was there.
+She used to say that Marrit snored, and it was a lie. They'd had their beds side by side, in the top house, for fifty-one years, and every night, when the candle was out, she would say, "Are you there?" It was silly. They had no need to ask. You could *feel* that she was there.
 
 "And then you couldn't, any more," said Marrit. "So it wasn't silly. I was glad that we'd got in the way of it."
 
@@ -76,7 +76,7 @@ They had said it at Lodd. They'd said it every night, under the salting tables, 
 
 "I pulled her along for the whole of that afternoon. She never said that there was anything the matter. We got down in that hole, and it was dark, and I said, 'Are you there?'"
 
-She was looking at the cup. She had put it down in front of the other chair. She turned it, so that the handle was on the left.
+She was looking at the cup. She put it down in front of the other chair. She turned it, so that the handle was on the left.
 
 "I had her sleeve," said Marrit. "I'd got it in my hand all night. I thought that she was in a mood."
 
@@ -88,7 +88,7 @@ He didn't want it. He'd have given anything to have been back on the road. It ha
 
 *You could shut it,* he thought.
 
-His hand had moved. He saw it. It had gone to his own chest.
+His hand had moved. He saw it. It went to his own chest.
 
 It would be so easy. He was an expert. She'd never know. She couldn't feel a thing, poor soul, she was as deaf as a post, there wasn't one person in all the hills who'd ever be able to say to him, *I had hold of you, and then I hadn't.* He could sit here, and look sorry, and drink his tea.
 
@@ -100,7 +100,7 @@ It was very cold. It hurt a great deal. It went on for a long time, he couldn't 
 
 "Yes," he said.
 
-She'd raised her head.
+She raised her head.
 
 "I'm here," said Rusk. "I mean, it isn't her. I'm only a lad from the village. I know it's not the same. But somebody's here. I can hear you. I heard you last night, from down there. You ask it at ten o'clock."
 
@@ -110,9 +110,9 @@ She drew in a breath, a long one. It got to the top, and it caught on something,
 
 She put out her hand. He thought that she wanted the cup.
 
-She had got hold of his sleeve.
+She got hold of his sleeve.
 
-She didn't look at it. It was the right one, just above the cuff. She had taken a pinch of it, between her finger and thumb. She was looking out of the window. She'd got her chin up.
+She didn't look at it. It was the right one, just above the cuff. She took a pinch of it, between her finger and thumb. She was looking out of the window. She had her chin up.
 
 "You've a hole in this," said Marrit presently. "You're going about like a scarecrow. I don't know what your mother would say."
 
@@ -122,7 +122,7 @@ She came down with them. It took most of the day.
 
 She'd shut the bothy up herself. She had washed the two cups. She stood in front of the thorn tree with the wind pulling at her shawl. Alder had come up from the kiln with his cap off, and he hung back by the wall, twisting it.
 
-He'd made the thing that was at the end of the mound. It was a tile, about as big as a door. It was the deep yellow of an egg yolk, all over, with a line in it. There wasn't any lettering, for he didn't have a steady enough hand. He'd put a scarf.
+He'd made the thing that was at the end of the mound. It was a tile, about as big as a door. He had glazed it the deep yellow of an egg yolk, all over, with a line in it. He hadn't tried any lettering, for he didn't have a steady enough hand. He'd put a scarf.
 
 "It's crazed a bit, there, at the corner," the potter said hoarsely. "It was the frost. I could do you another."
 
@@ -130,9 +130,9 @@ He'd made the thing that was at the end of the mound. It was a tile, about as bi
 
 She bent down, with one hand on the tree. She laid her palm on the yellow for a moment. She said something to it. It was only three words. It hadn't got a question on the end.
 
-"Where is it that we're going?" she asked, when she'd straightened up.
+"Where is it that we're going?" she asked, when she straightened up.
 
-It hadn't come into his head that they would be going anywhere. He had looked at the ground. He'd said it to one person before, and he'd had it all worked out, with the farms. *Who's there?* she had asked him. *Who's splitting the wood?*
+It hadn't come into his head that they would be going anywhere. He looked at the ground. He'd said it to one person before, and he'd had it all worked out, with the farms. *Who's there?* she had asked him. *Who's splitting the wood?*
 
 "I haven't got anywhere," said Rusk. "I'm not going to tell you that I have. There's a place called Fellside. They've got some empty houses. They lost sixty-one people, and I did it, or I didn't stop it. I've got to go there, and then I've got to go all round and come back.
 

@@ -2,7 +2,7 @@
 
 They had put the lamps in the wrong windows.
 
-He noticed that as he came down. It was the evening of the thirty-first day, or it might have been the morning; there wasn't any sun in it. The snow had gone through and left everything rounded. Down in the village they'd got lights in the houses.
+He noticed that as he came down. It was the evening of the thirty-first day, or it might have been the morning; there wasn't any sun in it. The snow had gone through and left everything rounded. Down in the village they had lights in the houses.
 
 But the people had just gone in at whichever door they came to first, a lot of them, and pulled it to behind them. From the top wall you could see the empty ones. There were too many of those in one place.
 
@@ -24,7 +24,7 @@ They were in the bakehouse, since it was warm.
 
 There were a great many of them in there. They sat on the flour sacks, and along the wall. Someone had lit the oven. It had two dozen loaves in it, that nobody had ordered, and it smelled the way it always would. Rusk had stopped just inside. He had the soldier's cloak round him, and his feet had left marks on the bricks.
 
-No one spoke. They'd moved up, on the bench by the door. They had left him a place on it.
+No one spoke. They moved up, on the bench by the door. They had left him a place on it.
 
 He couldn't have borne it if they'd thrown something.
 
@@ -34,7 +34,7 @@ Both of his hands were lying on top of the blanket, like things that belonged to
 
 And Hild was at the table.
 
-She was standing up. They hadn't been able to get her to lie down. Someone had strapped a board to her back with a roller towel. She had her sleeves rolled. She'd got a great lump of dough in front of her, and she was kneading it.
+She was standing up. They hadn't been able to get her to lie down. Someone had strapped a board to her back with a roller towel. She had her sleeves rolled. She had a great lump of dough in front of her, and she was kneading it.
 
 She pushed it out with the heel of her hand, and folded it, and turned it, and pushed it out. The board creaked each time. You'd have thought that nobody had come in.
 
@@ -68,13 +68,13 @@ There was no anger in it. It was that he still couldn't make it out.
 
 "No, you wouldn't," said the woman beside him.
 
-She was the one with five children. She'd got three of them there. Nobody took it up. It lay on the floor in the middle of the room, and people looked at it, and then they looked at other things.
+She was the one with five children. She had three of them there. Nobody took it up. It lay on the floor in the middle of the room, and people looked at it, and then they looked at other things.
 
 *Creak. Creak.* Hild had stopped.
 
 She wiped down her arms, one and then the other. She came round the end of the table. She had to go by way of the wall, holding on to it. They all drew in their knees. She stood in front of him, with the board sticking up behind her head, and she was as tall as he was.
 
-She'd got flour in her eyebrows. She looked at him for as long as it would take to read something in small print.
+She had flour in her eyebrows. She looked at him for as long as it would take to read something in small print.
 
 "I called her," said Hild. "She was looking right at me. Did you see?"
 
@@ -88,7 +88,7 @@ She hit him. It was with her open hand, and she put her shoulder into it. It wou
 
 He stayed where he was. He hoped that she'd do it again.
 
-She was standing over him. Her chest was going up and down. She was holding her own wrist. Then she had let herself down on her knees, a bit at a time, with the board, and an awful grunt.
+She was standing over him. Her chest was going up and down. She was holding her own wrist. Then she let herself down on her knees, a bit at a time, with the board, and an awful grunt.
 
 She got hold of one of his feet. She pulled it onto her lap. It was black, and split across the ball, and it had left a red print on every brick from the door.
 
@@ -114,7 +114,7 @@ Rusk had gone back to the end of the bench. He was between the door and a barrel
 
 "Come here," said Coll.
 
-It was no more than a scrape. They had thought that he was asleep. Marl said something short, and he moved his head from side to side against the sacks. He'd got his eyes on Rusk. They had gone down very low. It was like a lamp when you've turned it down to go up to bed.
+It was no more than a scrape. They thought that he was asleep. Marl said something short, and he moved his head from side to side against the sacks. He had his eyes on Rusk. They had gone down very low. It was like a lamp when you've turned it down to go up to bed.
 
 Rusk went and squatted by him. He couldn't get any closer. There was a sort of a rail there, that he couldn't have shown you.
 
@@ -132,7 +132,7 @@ He shut his eyes for so long that Rusk thought he had gone off. The baby was mak
 
 "Sixty-one," said Coll. "I've still got two hundred and seventy-nine, and one over. That's him with his pan. And the lad with the lamp. And somebody that told us we could sit down." He breathed. "I'm not saying that it comes out even."
 
-He had opened his eyes again, and he wasn't looking at Rusk now. He was looking up, at the slope of the roof, where there were some old hooks, and something long and dusty hanging from them, wrapped in a sheet.
+He opened his eyes again, and he wasn't looking at Rusk now. He was looking up, at the slope of the roof, where there were some old hooks, and something long and dusty hanging from them, wrapped in a sheet.
 
 "They'll be at Birkrigg next," he said. "And Sallow. They'll come in the thaw, it says. He'd put it in the margin." His hand had started to move on the blanket. "How many is it, on that page?"
 
@@ -146,7 +146,7 @@ They all looked.
 
 "What did it use to mean?"
 
-Nobody spoke for a bit. Then one of the old women did. She'd got a grandchild across her knees, and she was patting it. She had two gone, on the fifth sledge.
+Nobody spoke for a bit. Then one of the old women did. She had a grandchild across her knees, and she was patting it. She had two gone, on the fifth sledge.
 
 "It meant *come*," she said.
 
@@ -158,7 +158,7 @@ They went up to the crag behind the top wall. They'd brought all the wood there 
 
 Somebody had carried up a cradle, and nobody said anything about that. The basket was as high as a man. It was orange with rust. They stood it on the place where there were four old holes in the rock, and it fitted.
 
-Coll was on the hurdle. He'd got the lantern, but his hands wouldn't close on it. He looked round to see who was nearest.
+Coll was on the hurdle. He had the lantern, but his hands wouldn't close on it. He looked round to see who was nearest.
 
 "You do it," he told Rusk.
 
@@ -172,7 +172,7 @@ The fire settled. A hinge dropped off the cupboard. Somebody put another chair o
 
 "They'll think that it's a barn," said Peter.
 
-Nobody answered him. It had begun to burn down a bit. There were only a few more things to put on it. Teck had come up on Rusk's right side, and stood there with his keys in his fist to keep them quiet. He was gazing out over the hills with his mouth ajar.
+Nobody answered him. It began to burn down a bit. There were only a few more things to put on it. Teck had come up on Rusk's right side, and stood there with his keys in his fist to keep them quiet. He was gazing out over the hills with his mouth ajar.
 
 "What's that?" said Teck.
 

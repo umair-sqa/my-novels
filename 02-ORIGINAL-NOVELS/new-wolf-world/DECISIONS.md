@@ -15,6 +15,7 @@
 | 2026-12-30 | **The Arc 1 outline** is accepted, and Arc 1 is written from it | "It's a full AI novel so leaving it to you guys." |
 | 2026-12-30 | **Story decisions** are left to the writers. This was his answer when Claude said it would still ask before a death, a new power or a big twist | "No need I want to read a good novel rather than write that what you guys are for." |
 | 2026-12-30 | **Arc 2** goes ahead. He was asked whether to write it with Rusk able to feel people who have no pack | "Write Arc 2" |
+| 2026-12-30 | **Arc 3** goes ahead, to the end of Book 1 | "Write Arc 3" |
 
 ## Decided by Claude under "that what you guys are for"
 
@@ -35,6 +36,20 @@ Umair said "Write Arc 2" and has left story choices to the writers. Tell Claude 
 - After Chapter 64 Rusk can't shut people out. It is the price of catching Pell's 230.
 - Lord Harrow lives. Nobody on the hill side dies in the second battle but Pell.
 
+## Decided by Claude while writing Arc 3
+
+Umair said "Write Arc 3". Tell Claude to change any of these.
+
+- Brannoc dies in Chapter 96. Lord Harrow kills him, after Rusk has taken the King's hand. Nobody Rusk loves dies in this arc.
+- Brannoc knew all of it. He did it to keep an empire's fleet away, and he counted.
+- An oath can be given back. You open your hand. Berrand does it for Ketta in Chapter 69, and it needs no knife.
+- Every year at noon on Oath Day the King gives all the oaths back for one breath. It is an old courtesy, and it is how he loses.
+- Marl's name is Marlene Agnes. Her daughter Edith is alive, runs the big laundry, and has left the door unlocked every Friday for 38 years.
+- Lord Harrow isn't hanged. The people he sold decide it. He has to walk to every village he emptied, knock, and read the book aloud.
+- Hessa's line: *Sworn to me of her own will, and no trouble, in exchange for the life of one son.* She had two. Rusk reads it as a choice between him and Ivo.
+- Oldroot: 45 of the 204 are accounted for. 159 are over the water.
+- The howl is cleared from Rusk's name, and he still can't howl. That waits for Arc 6.
+
 ## Title check (2026-12-30)
 
 - **Rules:** nothing found in WebNovel's public author pages forbids it. An editor says the title is the first thing they look at and that it "needs to be engaging". WebNovel's own publishing guide says the title can't be changed once a contract has been offered, so it has to be right before applying.
@@ -48,7 +63,7 @@ Umair said "Write Arc 2" and has left story choices to the writers. Tell Claude 
 | Question | When it is needed |
 |---|---|
 | **The reworked last arc.** With the white wolf gone, Odran is the last enemy. See Arcs 8 and 9 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) | Before Book 3. It can change until then |
-| **Deaths** after the backstory: Brannoc, Marl, Lennart, Odran | Before each arc is outlined |
+| **Deaths** after the backstory: Marl, Lennart, Odran | Before each arc is outlined |
 
 ## Defaults used in the plan
 

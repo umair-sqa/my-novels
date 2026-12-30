@@ -14,7 +14,7 @@ He'd thought about that a good deal, since. He never forgot to ask.
 
 "Forty-one?"
 
-"Hands. Outside the pack." He had opened the book, and he'd turned it round so that Rusk could see. It was green. "I told you that I'd a good many. It's a big place. I've got four thousand ewes, and I've only ninety people of my own. It goes by the season."
+"Hands. Outside the pack." He opened the book, and he turned it round so that Rusk could see. It was green. "I told you that I'd a good many. It's a big place. I've got four thousand ewes, and I've only ninety people of my own. It goes by the season."
 
 They were in a column. There was the date they'd come, and there was a tick for each week. It didn't say what any of them were called. It said, *Man, about 40. Woman, strong. Boy, lame.*
 
@@ -28,7 +28,7 @@ There was a place at the end of each line where you put down what they'd had. *B
 
 "I'd like to see them," said Rusk.
 
-"By all means. They'll be at the clipping shed." He had taken out a watch. "You'll not keep them long? It's only that I like to get it done by five."
+"By all means. They'll be at the clipping shed." He took out a watch. "You'll not keep them long? It's only that I like to get it done by five."
 
 ---
 
@@ -64,7 +64,7 @@ The first of them was a grey man with a beard. His lips had come apart. You coul
 
 It was in the third row, right at the end, by the wall.
 
-He hadn't got a bench. He'd been given a box to sit on, because of his foot. It stuck out to one side in an iron boot. He was twenty-four, and as thin as a rake, with a rash all up his arms from the grease. He worked faster than anyone. His fingers went like a pair of birds.
+He hadn't a bench. He'd been given a box to sit on, because of his foot. It stuck out to one side in an iron boot. He was twenty-four, and as thin as a rake, with a rash all up his arms from the grease. He worked faster than anyone. His fingers went like a pair of birds.
 
 Rusk had crouched there, and he'd got as far as, "What do they..." He stopped.
 
@@ -112,7 +112,7 @@ He'd come across the yard with a scarf on. He had been told that they'd stopped 
 
 "It's on the wall," said Magnus, and he pointed. There was a card, over by the stove. It had a border round it.
 
-Rusk read it. He'd got his arm round Perkin's ribs. There was nothing of him. He was shaking, and it was coming up the bones of Rusk's arm, and he had such a rage in him that you'd have thought it would melt the iron on his foot. It was eight years old. He'd been sat upon that wall the whole time.
+Rusk read it. He had his arm round Perkin's ribs. There was nothing of him. He was shaking, and it was coming up the bones of Rusk's arm, and he had such a rage in him that you'd have thought it would melt the iron on his foot. It was eight years old. He'd been sat upon that wall the whole time.
 
 And they were all listening. The hands had stopped. There were forty of them, sitting there with their backs to him, not moving a muscle. They hadn't turned round. Whatever this was, it had nothing to do with them.
 
@@ -138,7 +138,7 @@ The wind blew in across the yard. The lanterns swung. Magnus of Ravenseat stood 
 
 No one answered him. Rusk had got the lame man as far as the door. It was slow. The iron boot scraped on the flags, and dragged, and scraped. They'd come to the step. There was snow outside, with the sun going down on it, all pink, and a sledge.
 
-Perkin had stopped. He was holding on to the post with one raw red hand. He'd turned his head, and he was looking back into the shed. His jaw was working. He looked at the grey man with the beard who had lost his name.
+Perkin had stopped. He was holding on to the post with one raw red hand. He turned his head, and he was looking back into the shed. His jaw was working. He looked at the grey man with the beard who had lost his name.
 
 He put two fingers into his mouth.
 
@@ -148,7 +148,7 @@ It was a horrible noise. It went through your head like a skewer. It was one lon
 
 A bench creaked.
 
-It was the grey man. He still had a handful of wool. He'd taken hold of the edge of the bench, and was pushing, and his knees were shaking with it. He couldn't have told you what he was doing. He looked frightened to death. He was up. Beside him a woman raised her head, and looked at the space where he'd been. She put down her fleece.
+It was the grey man. He still had a handful of wool. He took hold of the edge of the bench, and was pushing, and his knees were shaking with it. He couldn't have told you what he was doing. He looked frightened to death. He was up. Beside him a woman raised her head, and looked at the space where he'd been. She put down her fleece.
 
 There was another one, over by the wall. Then it was two, together. The foreman had half got out of his chair, and he looked across at his master. Magnus didn't say a word.
 

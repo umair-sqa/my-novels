@@ -22,21 +22,25 @@ They'd argued about who should go. There was no sense in more than two. It had t
 
 It was a long, low, open-sided shed, and it went right round the yard.
 
-There weren't any lamps, but for the one at the gate. You could make out pillars, and between them the pale edges of the straw. In the middle were the vats. They were as big as cottages, and dry, with ladders against them. The whole place reeked of old madder, and lime, and too many people. They lay along the walls in rows, side by side, so close that you'd have had trouble putting a foot down.
+There weren't any lamps, but for the one at the gate. You could make out pillars, and between them the pale edges of the straw. In the middle were the vats. They were as big as cottages, and dry, with ladders against them.
+
+The whole place reeked of old madder, and lime, and too many people. They lay along the walls in rows, side by side, so close that you'd have had trouble putting a foot down.
 
 He had taken off the bandage. He stood with his back to the wicket and his fingers dug into the wood.
 
 He'd been learning to bear it for a week, through a wall. There wasn't any wall now.
 
-Nine hundred and four. They were asleep, most of them, and it had made no difference. It was coming up from the straw like heat off a road. *Where are you? Where are you?* He was twenty feet from the nearest. He'd got a cord on his belt, and it ran back through the gap, and along the ledge, and up a drain. On the end of that was Teck, and behind him was the girl with the bitten nails, and an old man; there were thirty in that lane, sitting on the kerb in the dark with hold of one another's cuffs. He felt for them. He let it go by.
+Nine hundred and four. They were asleep, most of them, and it had made no difference. It was coming up from the straw like heat off a road. *Where are you? Where are you?* He was twenty feet from the nearest. He had a cord on his belt, and it ran back through the gap, and along the ledge, and up a drain.
+
+On the end of that was Teck, and behind him was the girl with the bitten nails, and an old man; there were thirty in that lane, sitting on the kerb in the dark with hold of one another's cuffs. He felt for them. He let it go by.
 
 "All right?" said Ketta.
 
 "In a minute."
 
-She stood next to him. She had put her hand flat in the middle of his back, as you would with a horse.
+She stood next to him. She put her hand flat in the middle of his back, as you would with a horse.
 
-There was a movement under the third pillar. Somebody had sat up. They'd got hold of somebody else's wrist, and they were both staring across the yard, with their free hands at their mouths. They were an ordinary-looking pair of people, gone grey, a little round-shouldered. The woman's hair was in a plait.
+There was a movement under the third pillar. Somebody had sat up. They had hold of somebody else's wrist, and they were both staring across the yard, with their free hands at their mouths. They were an ordinary-looking pair of people, gone grey, a little round-shouldered. The woman's hair was in a plait.
 
 He'd meant to say something. He had been putting it together all day.
 
@@ -44,9 +48,25 @@ He'd meant to say something. He had been putting it together all day.
 
 ---
 
+She got to her feet. She only came up to the middle of his chest. She felt along his sleeve, and up to the shoulder, and she gave the jersey a tug, at the hem, so that she could see the stitch.
+
+"Who made you this?" said Bettany.
+
+"She's called Mrs Garth."
+
+"She's dropped one, there. Under the arm. I could do that." Her hands were going up and down in the air, as if there'd been a frame in front of her. "I could do that if I had a hook."
+
+Rafe hadn't said anything. He came round on the other side, and stood on his toes. He held his palm out flat on the top of his own head; and he moved it across, quite level, to see where it would get to. It hit Rusk on the collarbone.
+
+"You used to go *under* the loom," said Rafe.
+
+He'd have liked to stop there. He'd have given a lot for ten minutes. But Ketta had already gone on along the row; she was looking down into the straw, at one face and then the next.
+
 The smith was over by the vats, where they had told him.
 
-He slept on his back, with his arms at his sides. He took up a good deal of room. The others had left a space round him. He'd been the biggest man in Oldroot; he used to pick up his own anvil, for the children, on feast days. All the bones were still there. It was as if they'd hung somebody's old coat on them. The beard was gone. One of his hands lay open on the straw, and it was a mass of small white scars, right up to the elbow, and two of the fingers wouldn't have closed.
+He slept on his back, with his arms at his sides. He took up a good deal of room. The others had left a space round him. He'd been the biggest man in Oldroot; he used to pick up his own anvil, for the children, on feast days.
+
+All the bones were still there. It was as if they'd hung somebody's old coat on them. The beard was gone. One of his hands lay open on the straw, and it was a mass of small white scars, right up to the elbow, and two of the fingers wouldn't have closed.
 
 *To the forges, Highmark. Half duty.*
 
@@ -64,7 +84,7 @@ He looked at the two of them. He wasn't startled. It was the way that Marrit had
 
 "No," said Rusk. "It's the middle of the night. It's all right. We're not anybody."
 
-"I can get up. I'm no trouble." He had begun to push himself up on an elbow. He'd got a big, slow, rusty voice. "I can do a full day. I told them. It's only the fine work that I can't..." He was showing them the hand, turning it over. "It was a hot shoe. It wasn't anybody's fault."
+"I can get up. I'm no trouble." He began to push himself up on an elbow. He had a big, slow, rusty voice. "I can do a full day. I told them. It's only the fine work that I can't..." He was showing them the hand, turning it over. "It was a hot shoe. It wasn't anybody's fault."
 
 "It's me, Dad," said Ketta.
 
@@ -86,27 +106,33 @@ It was one of her own. She'd made four hundred of them in a night, once, with th
 
 ---
 
-He'd sat up. He had forgotten that they were there.
+He sat up. He had forgotten that they were there.
 
-He held it by the head, and he put it to the end of his nose. He turned it between his finger and thumb. He tilted it, to catch the light from the gate, and squinted along it, and grunted. He ran the ball of his thumb down one side and up the other. It was wonderful to watch. It was like seeing somebody walk into his own house in the dark.
+He held it by the head, and he put it to the end of his nose. He turned it between his finger and thumb. He tilted it, to catch the light from the gate, and squinted along it, and grunted.
+
+He ran the ball of his thumb down one side and up the other. It was wonderful to watch. It was like seeing somebody walk into his own house in the dark.
 
 "That's a Grayle nail," said the smith.
 
 "Is it?"
 
-"We get them down here. They come on a cart. They sent us rubbish, before; you couldn't have hung your hat on it. And then all at once there was somebody." He was talking to the nail. "It's six blows. You can count them, look. There's four for the shank, and there's one, and then you turn it, and there's that little one, to finish. Tap. There isn't any need for that. It's only to say good night to it."
+"We get them down here. They come on a cart. They sent us rubbish, before; you couldn't have hung your hat on it. And then all at once there was somebody." He was talking to the nail.
 
-He had stopped. His thumb was on the flat of the head.
+"It's six blows. You can count them, look. There's four for the shank, and there's one, and then you turn it, and there's that little one, to finish. Tap. There isn't any need for that. It's only to say good night to it."
+
+He stopped. His thumb was on the flat of the head.
 
 "Who taught you to do that?" said Ketta.
 
-"Nobody did. It's mine." He'd frowned. "I used to do that. I'd a..."
+"Nobody did. It's mine." He frowned. "I used to do that. I'd a..."
 
-You could have heard a mouse breathe. All round them people were turning over in the straw. The thunder walked about, a long way off. Rusk had hold of the ladder. He could feel it. It was so far down. It was like when you have let down a bucket, and it's gone to the end of the rope, and there's no splash; and then the rope just gives a sort of a twitch.
+You could have heard a mouse breathe. All round them people were turning over in the straw. The thunder walked about, a long way off. Rusk had hold of the ladder. He could feel it.
+
+It was so far down. It was like when you have let down a bucket, and it's gone to the end of the rope, and there's no splash; and then the rope just gives a sort of a twitch.
 
 "She used to stand on a box," said the smith slowly. "She couldn't reach. She had a leather apron that went right down to the floor. She'd got to do everything six times, and she'd stick out her chin. I said, 'What's that last one for?' And she told me, 'It's so that it knows I've finished.'"
 
-He was looking at her hands. She'd laid them on her knees. They were small, and very dirty, and crossed all over with fine white burns.
+He was looking at her hands. She laid them on her knees. They were small, and very dirty, and crossed all over with fine white burns.
 
 He put out one finger. He touched the biggest of them, on the wrist.
 
@@ -114,7 +140,9 @@ He put out one finger. He touched the biggest of them, on the wrist.
 
 Ketta's mouth had opened. She couldn't have spoken.
 
-"I had butter on it. She never cried. She was so cross. She said that it was the bellows that ought to..." He lifted his face. His eyes were brown. They'd got a very small red light in the back of them that hadn't been there when he woke. He went over her a piece at a time, forehead, and nose, and chin, as he'd gone over the nail, looking for the hammer marks. "I can't find you," said Wendel. "I know it's you. I can see that it's you. I've got my hand right there, and there isn't anybody in it."
+"I had butter on it. She never cried. She was so cross. She said that it was the bellows that ought to..." He lifted his face. His eyes were brown. They had a very small red light in the back of them that hadn't been there when he woke.
+
+He went over her a piece at a time, forehead, and nose, and chin, as he'd gone over the nail, looking for the hammer marks. "I can't find you," said Wendel. "I know it's you. I can see that it's you. I've got my hand right there, and there isn't anybody in it."
 
 "I know, Dad."
 

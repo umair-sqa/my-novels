@@ -8,7 +8,7 @@ There was nobody else about. Her four men had set her down, and tucked her in, a
 
 Rusk stood there.
 
-He'd been round eight times. He could fall down as well as anyone in the hills. He'd learned to look up, and to use his back. He'd got shoulders, and three different villages had given him a scarf.
+He'd been round eight times. He could fall down as well as anyone in the hills. He'd learned to look up, and to use his back. He had shoulders, and three different villages had given him a scarf.
 
 This was the only one of the fourteen where nobody had taught him a thing. Every time he came through she would be asleep in the window. "Not yet," they used to tell him.
 
@@ -28,7 +28,7 @@ He put his heels down. It was a surprising distance.
 
 It was the hardest thing that he had ever been asked to do.
 
-He'd stood in the Tol for three hours. But he'd had something to get to, then. He'd had it to count. Here there was only a yard with a puddle in it. The sun came out, and went in. He had fifteen miles to do before dark. He'd got a sack of nails for Withy, and Tobias's letter. There was a place on his neck that itched.
+He'd stood in the Tol for three hours. But he'd had something to get to, then. He'd had it to count. Here there was only a yard with a puddle in it. The sun came out, and went in. He had fifteen miles to do before dark. He had a sack of nails for Withy, and Tobias's letter. There was a place on his neck that itched.
 
 He thought of all the roads that he'd been down. He couldn't think of one where he had stopped. He'd sat on walls, and on milestones, with his boots on. You had your hour. When the sand ran out two men came and found you.
 
@@ -78,7 +78,7 @@ It was a boy of about four. She'd beckoned him out from behind the pigsty, where
 
 The small boy thought that he would. He put his head on one side. He stuck out his stomach. And there was a sort of prod. It was quick, and damp, and rather sticky, like a finger in the ear.
 
-It was just as it had been in the throat, with the snow coming down. It was somebody putting out a hand. Rusk's whole back had gone stiff. He'd got his shoulder to the door before he knew it. He could smell thatch.
+It was just as it had been in the throat, with the snow coming down. It was somebody putting out a hand. Rusk's whole back had gone stiff. He had his shoulder to the door before he knew it. He could smell thatch.
 
 *Heels,* he thought.
 
@@ -88,7 +88,7 @@ It was mostly dinner. Next came a pig, a very *large* pig, seen from underneath.
 
 It didn't hurt at all.
 
-"He's got a river," Alfie said to Grandmother Pell. He'd put the spoon in his mouth. "It's got ice on."
+"He's got a river," Alfie said to Grandmother Pell. He put the spoon in his mouth. "It's got ice on."
 
 "Has it, now?" said the old lady.
 
@@ -100,7 +100,7 @@ They came across the yard by ones and twos, wiping their hands. There were the f
 
 It was all quite ordinary. They might have been trying a new gate. Each one of them had a toothache, or a sweetheart, or they'd left something on the stove. They leaned on him a bit, to see if he would take it, and then they'd nod.
 
-He'd got to hold each one, while the next came. That was what she had told him. He didn't have to do it by himself. *They'll hang on,* she said. *You've only to not go anywhere.*
+He had to hold each one, while the next came. That was what she had told him. He didn't have to do it by himself. *They'll hang on,* she said. *You've only to not go anywhere.*
 
 Three was all right. Five was like having your arms full. When there were eight of them the sweat had started to run into his eyes. There was such a lot going on. They would keep on noticing each other.
 
@@ -118,23 +118,23 @@ He was sitting in a puddle. There were eleven people standing about with their h
 
 "What's he sorry for?" said the man with the cut thumb.
 
-No one had fallen down. They'd rocked a bit. They were all looking at him, rather anxiously, and the girl had put down one of her lambs. She came splashing across and offered him a hand up.
+No one had fallen down. They rocked a bit. They were all looking at him, rather anxiously, and the girl had put down one of her lambs. She came splashing across and offered him a hand up.
 
 It was then that he saw how it was. There was a great warm wall behind them. They had only been leaning out over it. They'd got *her*. If he had dropped them a hundred times then they'd still have been standing there.
 
 "Again," he said.
 
-He'd got water in his boots. He looked over at the chair.
+He had water in his boots. He looked over at the chair.
 
-She had shut her eyes. She'd gone a bad colour, under all those shawls. He could see the blue in her lips. The four men had seen it, too, and they were already on their way.
+She shut her eyes. She went a bad colour, under all those shawls. He could see the blue in her lips. The four men had seen it, too, and they were already on their way.
 
 ---
 
-They had put her to bed. It was a box bed, with doors, like a cupboard. There was a stone bottle at her feet. She'd sent everyone out. She had crooked her finger at Rusk.
+They had put her to bed. It was a box bed, with doors, like a cupboard. There was a stone bottle at her feet. She sent everyone out. She crooked her finger at Rusk.
 
-He'd sat down on the step. He was all over mud. The light came in through the thick little panes, and there was a big book on the sill, with a lot of ribbons in it.
+He sat down on the step. He was all over mud. The light came in through the thick little panes, and there was a big book on the sill, with a lot of ribbons in it.
 
-"It's my heart," said Grandmother Pell. "It's quite worn through. Annis has been at me with a trumpet. I'll see the lambs out, I dare say. I'd like to see the thorn." She'd got no horn with her. She had only to look at his face. "I'm not telling the others. You can feel it, can't you?"
+"It's my heart," said Grandmother Pell. "It's quite worn through. Annis has been at me with a trumpet. I'll see the lambs out, I dare say. I'd like to see the thorn." She had no horn with her. She had only to look at his face. "I'm not telling the others. You can feel it, can't you?"
 
 He could. He'd thought that he was imagining it. The door was still open by a crack, he had forgotten about it. It was so big, it had been there for so long, you didn't think that it could have an edge. It was like looking at the sea, and noticing that it had started to go out.
 
@@ -144,7 +144,7 @@ She was picking at the quilt. "But they'll be coming, won't they? Those men. It'
 
 He knew what she was going to say. He'd have given anything for her not to. He had stared at the ribbons till he could have told you the order.
 
-"Coll never asked you," said the old lady. "He told me about it. It's been on his mind. He thinks that if he'd asked, then you'd have known what it was that you were saying yes to." She had stopped picking. She put out her hand.
+"Coll never asked you," said the old lady. "He told me about it. It's been on his mind. He thinks that if he'd asked, then you'd have known what it was that you were saying yes to." She stopped picking. She put out her hand.
 
 It weighed no more than a leaf, and it was as hot as a coal. "So I'm asking you. I'm not dead yet. You've got lots of time to say that you won't, and nobody'd ever hear about it. If I drop them, will you catch them?"
 
@@ -162,6 +162,6 @@ He tried to think what the difference was.
 
 It took some time. He could hear the blackbird. It had started again, down by the water butt; it had got through the whole of the first line, and most of the second. It came to the hard bit. There was a small silence. He found that he was holding his breath.
 
-He'd got his heels on the ground.
+He had his heels on the ground.
 
 "Yes," he said.

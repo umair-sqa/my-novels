@@ -25,7 +25,7 @@ Kept by Claude from the drafts of Chapters 31 to 65. It follows [ARC-01-STATE.md
 | Ravenseat | Magnus, 45 | Blue coat. Lost his gold pin in the battle |
 | Cold Keld | Ister | They howl on the wall every night before supper |
 | Long Tarn | Garrow | Was a soldier. Sad moustache |
-| Hag End, Scarth, Kettlewater, Withy, Thorn Gill, Sledmoor | Not named | Kettlewater's is a woman. Withy are smiths |
+| Hag End, Scarth, Kettlewater, Withy, Thorn Gill, Sledmoor | Enoch Slee, Harl Dunning, Maud Ferriby, Osric, Lettice Haw, Amos Tull | Named from Chapter 66. Withy are smiths |
 
 A fifteenth village, Swinhope, was burned forty years ago while the others argued. Its stone on Harter Moor is standing again. The strays have their fire at it.
 

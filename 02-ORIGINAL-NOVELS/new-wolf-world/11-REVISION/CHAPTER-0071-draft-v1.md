@@ -4,7 +4,9 @@ At eight miles he was sick. At six he fell down, and they put him on the pony.
 
 At four he couldn't be on the pony either.
 
-They'd got him as far as a barn. It stood by itself in a hayfield at the top of the last hill, with its doors open at both ends to let the air through. Teck said that you could see the whole of Highmark from there. He described it, squatting by Rusk's head, in a voice that kept wobbling. It sat on a rock, with the river bent round it. It had three walls, one inside another, and about a million roofs. There was a big white house on the top with flags on.
+They'd got him as far as a barn. It stood by itself in a hayfield at the top of the last hill, with its doors open at both ends to let the air through. Teck said that you could see the whole of Highmark from there.
+
+He described it, squatting by Rusk's head, in a voice that kept wobbling. It sat on a rock, with the river bent round it. It had three walls, one inside another, and about a million roofs. There was a big white house on the top with flags on.
 
 "And there's a smoke, down on the left, by the water," said Teck. "It's sort of purple."
 
@@ -14,7 +16,9 @@ Rusk was lying on his side in the hay. He had his knees up and his arms wrapped 
 
 He'd been in a room with one, once, on a hill above Three Barns. It was a small stone room with two cups in it. *Are you there?* It had been as much as he could do to sit on the floor.
 
-He tried to count these, because he couldn't help it. He got as far as fifty or sixty, and they'd slid, and he had to start again. There were too many. They came up over the bean fields in one long low moan, day and night. They never took a breath. Each of them was standing in a dark house with a hand stretched out, and every time that one of them brushed against him it shut like a trap. *Is it you? Is that you? Where...*
+He tried to count these, because he couldn't help it. He got as far as fifty or sixty, and they'd slid, and he had to start again. There were too many. They came up over the bean fields in one long low moan, day and night.
+
+They never took a breath. Each of them was standing in a dark house with a hand stretched out, and every time that one of them brushed against him it shut like a trap. *Is it you? Is that you? Where...*
 
 "I'm not," he said into the hay. "I'm not. I'm sorry. I'm not him."
 
@@ -24,7 +28,9 @@ He tried to count these, because he couldn't help it. He got as far as fifty or 
 
 Night came. It didn't get any cooler. They could hear the mice.
 
-They had tried everything that they knew. Ketta had taken as many as she could carry, and had gone out and leaned on the wall. Teck had six. His freckles were standing out like a rash. Marl had always refused to have to do with any of it, she said that she'd enough trouble carrying her own, and she sat there in the straw with a wet cloth and mopped Rusk's neck.
+They had tried everything that they knew. Ketta had taken as many as she could carry, and had gone out and leaned on the wall. Teck had six. His freckles were standing out like a rash.
+
+Marl had always refused to have to do with any of it, she said that she'd enough trouble carrying her own, and she sat there in the straw with a wet cloth and mopped Rusk's neck.
 
 "You'll not go in," she told him. "That's all about it. You can stop here. We'll go down and have a look."
 
@@ -52,7 +58,9 @@ He stopped. He took his arm away from his face.
 
 *They're holding on to each other. They don't know that they're doing it.*
 
-It was all very well. He could see it. They had needed a jug for that, and a draughts board, and somebody to say, *You're making a draught*. Those had been seventy people who'd been let in at a gate. These were in a yard. They stood in rows, close enough to touch, and every one was calling for someone who wasn't there, at the top of his voice, right in the next one's ear.
+It was all very well. He could see it. They had needed a jug for that, and a draughts board, and somebody to say, *You're making a draught*. Those had been seventy people who'd been let in at a gate.
+
+These were in a yard. They stood in rows, close enough to touch, and every one was calling for someone who wasn't there, at the top of his voice, right in the next one's ear.
 
 "They can't hear each other," said Rusk. "They're too loud."
 
@@ -60,7 +68,9 @@ It was all very well. He could see it. They had needed a jug for that, and a dra
 
 "Is he dead?" said somebody at the door.
 
-It was the girl from the hedge, the one who had broken a jug. She'd got a bundle on her head. There were others with her. You heard their feet on the dry ruts, a good many of them, coming up to the big dark barn on the hill to see if there was room in it. It would be the last stop before the city. Every stray on that road would have known about it.
+It was the girl from the hedge, the one who had broken a jug. She had a bundle on her head. There were others with her.
+
+You heard their feet on the dry ruts, a good many of them, coming up to the big dark barn on the hill to see if there was room in it. It would be the last stop before the city. Every stray on that road would have known about it.
 
 "He's got the headache," said Marl. "Mind where you're treading."
 
@@ -94,15 +104,19 @@ They went quiet. It was the blind man. They'd forgotten about him.
 
 "What *for?*" said the old man.
 
-He'd no idea how he was going to explain. He was saved the trouble. There was a scuffling, over to the left, and a clink, and somebody was going round the barn on his hands and knees in the pitch dark, talking nineteen to the dozen. "It's all right, it's only like when you do a bucket chain. You go there. You take that end. No, just his cuff, he doesn't mind, do you? I'm Teck. I've got a judge, and he's very good at draughts, and I've got six more that I don't know the names of. Shove up. What have you got in there, *bricks*? I'm afraid of the dark, so if anybody lets go of me I'm going to scream."
+He'd no idea how he was going to explain. He was saved the trouble. There was a scuffling, over to the left, and a clink, and somebody was going round the barn on his hands and knees in the pitch dark, talking nineteen to the dozen. "It's all right, it's only like when you do a bucket chain. You go there.
+
+"You take that end. No, just his cuff, he doesn't mind, do you? I'm Teck. I've got a judge, and he's very good at draughts, and I've got six more that I don't know the names of. Shove up. What have you got in there, *bricks*? I'm afraid of the dark, so if anybody lets go of me I'm going to scream."
 
 Somebody laughed. It was a thin, rusty, startled sound.
 
-He felt them do it. A hand went out, and drew back, and went out. It met a sleeve. They'd not touched anyone in so long that some of them had stopped breathing. It went along one side of the barn, and across the end by the pony, and up the other. The last of them was the girl, and she'd nobody to her right. She sat holding on to thin air.
+He felt them do it. A hand went out, and drew back, and went out. It met a sleeve. They'd not touched anyone in so long that some of them had stopped breathing.
+
+It went along one side of the barn, and across the end by the pony, and up the other. The last of them was the girl, and she'd nobody to her right. She sat holding on to thin air.
 
 "Who's this?" she said.
 
-"It's me," said Rusk. He'd found her fingers. They were hard, and dirty, and shaking, and she had bitten the nails. "I'm on the end."
+"It's me," said Rusk. He found her fingers. They were hard, and dirty, and shaking, and she had bitten the nails. "I'm on the end."
 
 He let it in.
 
@@ -120,7 +134,9 @@ Down there in the dark, one of the nine hundred had stopped calling. It was only
 
 It was still there in the morning. He could hear it. But he could hear the larks as well.
 
-He went out with a bucket and put his head in it. He stood dripping, and turned his face to where the sun was. Somebody had left him a piece of cheese on a dock leaf. They had been up for some time, all of them, and shaking the hay off, and there was a good deal of chat going on. The old man wanted to know who had been holding on to his trousers.
+He went out with a bucket and put his head in it. He stood dripping, and turned his face to where the sun was. Somebody had left him a piece of cheese on a dock leaf.
+
+They had been up for some time, all of them, and shaking the hay off, and there was a good deal of chat going on. The old man wanted to know who had been holding on to his trousers.
 
 "You look horrible," said Teck. "You look *much* better."
 
@@ -128,13 +144,17 @@ He went out with a bucket and put his head in it. He stood dripping, and turned 
 
 "All of them. They're going to queue for the drains. She says that if you get there by eight then they'll give you a broom."
 
-Rusk let the water run down inside his collar. He was working it out. There were forty from this barn. There'd be a couple of hundred more, on the other roads. And a hundred and thirty of his own would be coming in with the villages, in a month's time, to carry the boxes. They'd be all over the place. They'd be under the bridges, and in the stables, and asleep on people's steps, in every street of that city. No one would see them. It'd never enter anyone's head to look and see if they were holding hands.
+Rusk let the water run down inside his collar. He was working it out. There were forty from this barn. There'd be a couple of hundred more, on the other roads. And a hundred and thirty of his own would be coming in with the villages, in a month's time, to carry the boxes.
+
+They'd be all over the place. They'd be under the bridges, and in the stables, and asleep on people's steps, in every street of that city. No one would see them. It'd never enter anyone's head to look and see if they were holding hands.
 
 He turned round to see about the bandage, and she was there already with it, and with the egg.
 
 "I'll need you all to be near," he told Marl. "In there. I don't know if I can do it. I might go over in the middle of the street."
 
-"Then you'll be a blind man with fits," said Marl. "I've known people do very well out of that." She was tying the knot. She pulled it tight, and she didn't take her hands away. They stayed where they were, on either side of his head, dry and light. He had felt her stop breathing. She was looking past his ear, down the hill, to where the white house was, and the flags.
+"Then you'll be a blind man with fits," said Marl. "I've known people do very well out of that." She was tying the knot. She pulled it tight, and she didn't take her hands away.
+
+They stayed where they were, on either side of his head, dry and light. He had felt her stop breathing. She was looking past his ear, down the hill, to where the white house was, and the flags.
 
 "It's got bigger," she said. "They've built right over the wash house."
 
@@ -146,6 +166,6 @@ He turned round to see about the bandage, and she was there already with it, and
 
 "I've got you on one side, and I've got him on the other, and there's not a pound of sense between you." She gave the knot a last, hard, unnecessary tug. "Get up. Have you got your stick?"
 
-He'd got the cord at his belt, with the boy on the end of it. He felt behind him with his other hand. Somebody put a corner of blanket into it. She had hold of the opposite corner; she was the girl with the bitten nails; and behind her was somebody else.
+He had the cord at his belt, with the boy on the end of it. He felt behind him with his other hand. Somebody put a corner of blanket into it. She had hold of the opposite corner; she was the girl with the bitten nails; and behind her was somebody else.
 
 It was four miles, all downhill. He took a breath, and he put one foot over the edge.

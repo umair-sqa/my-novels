@@ -2,11 +2,15 @@
 
 By sunrise they had thought of nineteen plans, and Garrow had been through them one at a time and shown where each one ended.
 
-He took no pleasure in it. He drew them on the turf with a stick. If you met the cart on the road and broke it, there'd be a tide that night. If you sent him fourteen strays' children and swore they were your own, a cutter would have hold of the first of them for as long as it takes to sneeze. If you all ran, thirty-odd hundred of you, over the tops with your sheep, then you could run as far as the sea.
+He took no pleasure in it. He drew them on the turf with a stick. If you met the cart on the road and broke it, there'd be a tide that night.
+
+If you sent him fourteen strays' children and swore they were your own, a cutter would have hold of the first of them for as long as it takes to sneeze. If you all ran, thirty-odd hundred of you, over the tops with your sheep, then you could run as far as the sea.
 
 "And the ship's in the sea," said Garrow. He rubbed out the last one with the side of his boot.
 
-Mist lay in the hollows of the moor. The fires were down to white ash, with people asleep round them where they had dropped. The fourteen sat on their stones. Nobody had told them to. Coll had pulled a blanket round his shoulders. Ruth of Three Barns stood behind her mother's empty chair with a hand on the back of it, as she had stood on another morning, in the rain.
+Mist lay in the hollows of the moor. The fires were down to white ash, with people asleep round them where they had dropped. The fourteen sat on their stones. Nobody had told them to.
+
+Coll had pulled a blanket round his shoulders. Ruth of Three Barns stood behind her mother's empty chair with a hand on the back of it, as she had stood on another morning, in the rain.
 
 Rusk was up against the fifteenth stone, with a boy's head on his arm. He'd counted on being the one to go off by himself down that hill on Monday. He'd had his bag packed.
 
@@ -58,7 +62,9 @@ He stood up to say it. He had on the blue coat, with a sleeve torn off and pinne
 
 "I beg your pardon?" said Una Birk.
 
-"She's ten. She's within his limits. She has a good deal of sense, she had a governess." His hands were behind him. He seemed to be reading it off the horizon. "I said a thing to you all on this spot, in the winter. I asked if there was a number that he would take. Between us. I said that we'd each of us got people who would hardly be missed."
+"She's ten. She's within his limits. She has a good deal of sense, she had a governess." His hands were behind him. He seemed to be reading it off the horizon.
+
+"I said a thing to you all on this spot, in the winter. I asked if there was a number that he would take. Between us. I said that we'd each of us got people who would hardly be missed."
 
 "You did," said Una Birk.
 
@@ -76,7 +82,7 @@ So they went round. They'd done it before, on the first day they met, when someb
 
 "Mine's too old," said Harl Dunning of Scarth. "He's sixteen. There's my brother's girl. I'll have to go and ask my brother."
 
-"My sister," said Tobias. "There's only the two of us." He had taken hold of the cuffs of that big coat, and pulled them right down over his hands. "She's called Minnie. She's seven. She thinks that I know what I'm doing."
+"My sister," said Tobias. "There's only the two of us." He took hold of the cuffs of that big coat, and pulled them right down over his hands. "She's called Minnie. She's seven. She thinks that I know what I'm doing."
 
 Ister of Cold Keld had nobody who fitted. She had a great-grandson of four months and a grandson of twenty. She had to think. Tolly was sitting on the grass behind her, with his baby inside his shirt and a kid asleep on his feet, and he saw her look round, and saw what she was looking at. He put his hand up over the small bald head.
 
@@ -112,7 +118,9 @@ They'd called him Alpha again that morning, two or three of them, in passing. Th
 
 He bent, and did up his boot. It had been done up already.
 
-That was what nobody had said, up there. He'd felt it go round. It had come up to each of the fourteen like a beggar at a gate, and each of them had looked at it, and thought of a name, six or seven or eleven years old, and gently shut the door. You couldn't blame them. He'd done as much himself, on the harbour road, with a page in his boot. Sixty-one had faces. Hundreds hadn't.
+That was what nobody had said, up there. He'd felt it go round. It had come up to each of the fourteen like a beggar at a gate, and each of them had looked at it, and thought of a name, six or seven or eleven years old, and gently shut the door.
+
+You couldn't blame them. He'd done as much himself, on the harbour road, with a page in his boot. Sixty-one had faces. Hundreds hadn't.
 
 There were thirty-eight of them who had faces to him. He took out the list and unfolded it, though he could have said it in his sleep. *To the forges, Highmark. To Saltgate, both. Asks if there will be a loom.*
 
@@ -138,7 +146,9 @@ He did know. He'd been chewing on it since four o'clock. He put the list away. T
 
 "How d'you mean?"
 
-"Your eyes. What if there was something the matter with them?" He'd gone pink. He made a movement with one finger, round and round his head, like someone doing up a parcel. "There's a blind man does the match stall at Tolbridge. He's got a rag on. I used to watch him. He'd be there all day long, and people would put money in his cup, and I never saw one of them look at his *face*."
+"Your eyes. What if there was something the matter with them?" He went pink. He made a movement with one finger, round and round his head, like someone doing up a parcel.
+
+"There's a blind man does the match stall at Tolbridge. He's got a rag on. I used to watch him. He'd be there all day long, and people would put money in his cup, and I never saw one of them look at his *face*."
 
 Marl had opened her mouth. She shut it, and gave the boy a long, narrow, thoughtful stare.
 

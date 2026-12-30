@@ -2,9 +2,9 @@
 
 The horse had been a grey one. It was lying across his legs and most of his back, and it had been dead for about an hour.
 
-Rusk didn't remember the horse. He remembered the line going, and a lot of boots. He'd got hold of somebody's collar and pulled. There had been a hoof. After that there was a piece missing, and when it started again his face was in the snow and he couldn't move anything but his left hand.
+Rusk didn't remember the horse. He remembered the line going, and a lot of boots. He had hold of somebody's collar and pulled. There had been a hoof. After that there was a piece missing, and when it started again his face was in the snow and he couldn't move anything but his left hand.
 
-He had changed back. He was naked under there. It was quite warm, on the horse side.
+He changed back. He was naked under there. It was quite warm, on the horse side.
 
 He lay on his front, with his chin on a stone. They'd come down off the pass in the meantime. He was in the mouth of the throat, on the Fellside side, where the ground levelled out before the long white bowl. He could see about as far as you'd throw a ball. It was all lit up. There were lamps on poles.
 
@@ -34,7 +34,7 @@ It was all just as it had been. He'd told them so. He had stood up on a cart and
 
 "They've got him sat on, sir."
 
-"Leave him sat on," said the colonel. He was somewhere on the left. He'd lost his voice altogether, by now, and it was a whisper, with a whistle at the end. "I wish we'd had him kneel. It's so much tidier. Never mind. What time is it?"
+"Leave him sat on," said the colonel. He was somewhere on the left. He lost his voice altogether, by now, and it was a whisper, with a whistle at the end. "I wish we'd had him kneel. It's so much tidier. Never mind. What time is it?"
 
 "It's ten past seven. There's snow coming, sir. The drovers say it'll be on us by the morning, and we'd never get the horses down."
 
@@ -94,7 +94,7 @@ He lost his temper with a grandmother, and he hit her, and stood there looking a
 
 There was nobody on the road. There wasn't any road.
 
-But he went on listening. He'd got his cheek flat to the stone, and he listened with his whole back, for a pan, for a boot, for anything. He was thirteen. He was under the eaves. *I'll shout when you can come down.*
+But he went on listening. He had his cheek flat to the stone, and he listened with his whole back, for a pan, for a boot, for anything. He was thirteen. He was under the eaves. *I'll shout when you can come down.*
 
 ---
 
@@ -126,7 +126,7 @@ He set the point on the bone.
 
 "*Tansy!*" said a voice.
 
-It was over on the other side of the lamps, among the rocks. It wasn't loud at all. Hild had crawled as far as that on her elbows. Something was wrong with her back. She'd got one arm stretched out in front of her with the fingers spread, along the snow, as if there was only another inch.
+It was over on the other side of the lamps, among the rocks. It wasn't loud at all. Hild had crawled as far as that on her elbows. Something was wrong with her back. She had one arm stretched out in front of her with the fingers spread, along the snow, as if there was only another inch.
 
 "I'm here. Tansy. I'm here, my love. You look at me. You look at Mam. I've got you."
 
@@ -134,7 +134,7 @@ The small face had lit up all over.
 
 "*There* you are," said Tansy. "I've been looking all..."
 
-Rusk had never believed in much. He had never asked for anything. He'd got his teeth in the horse's mane. *Stop at twelve,* he said to the man in the gloves. *There was one who did. He stopped at twelve. Nobody would know. You could say that you'd finished.*
+Rusk had never believed in much. He had never asked for anything. He had his teeth in the horse's mane. *Stop at twelve,* he said to the man in the gloves. *There was one who did. He stopped at twelve. Nobody would know. You could say that you'd finished.*
 
 He was counting. He could see the man's lips move. They were both of them counting.
 
@@ -146,7 +146,7 @@ The knife stopped.
 
 It stood there. The hand was shaking right up to the shoulder. A flake of snow came down, turning over, and settled on the back of the glove.
 
-"What's the matter with that one?" said the colonel's whistle. He had come up. He had a hand on the back of the grey coat, in a friendly sort of way, and he was bending over to see. "Are you stuck? Shall I get one of the others?"
+"What's the matter with that one?" said the colonel's whistle. He came up. He had a hand on the back of the grey coat, in a friendly sort of way, and he was bending over to see. "Are you stuck? Shall I get one of the others?"
 
 The man in the gloves shut his eyes. Water ran out from under the lids. "No, sir," he said.
 
@@ -154,7 +154,7 @@ He turned it.
 
 It isn't loud. You wouldn't hear it at all, unless you were waiting for it. Even with the door shut, even from under there, Rusk heard it in his back teeth.
 
-Tansy had stopped talking. She stood with her mouth a little way open, on the end of a word. She was looking straight at the woman on the ground. She'd got her head on one side.
+Tansy had stopped talking. She stood with her mouth a little way open, on the end of a word. She was looking straight at the woman on the ground. She had her head on one side.
 
 She looked at the hand, and the big floured arm, and along it, and at the face. It was the way that you'd look at somebody who has come up to you in the market, and called you by the wrong name. You don't like to be rude.
 

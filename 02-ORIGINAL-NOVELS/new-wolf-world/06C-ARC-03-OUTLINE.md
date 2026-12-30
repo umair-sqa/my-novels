@@ -42,15 +42,15 @@
 | 77 | A Grayle Nail | 195, night | Inside. Ketta and her father | He looks at her nails |
 | 78 | Sound, Lame | 195, night | The rest of the thirty-eight | Somebody holds out a bucket |
 | 79 | Somebody Big | 196, before dawn | Tansy. He has to leave her there | The count comes out right |
-| 80 | By the Other Road | 198 | Marl's town | The door opens |
+| 80 | By the Other Road | 199 | Marl's town | The door opens |
 | 81 | The Good Customer | 200 | Madam Tell gives a blind man a chair | She has already bought him |
 | 82 | Nine Hundred and Four | 202, night | Sorrel has told the King | Boots |
 | 83 | Stairs | 202, night | He stays so that the others can go | He takes off the bandage |
-| 84 | Supper | 202, night | Brannoc cooks him an egg | "Which one was that?" |
+| 84 | Supper | 202, night | Brannoc cooks onion soup, and does his sums with the salt | "Which one was that?" |
 | 85 | Which One Was That | 203 | The sums, the cutters, and an offer | He has till midsummer |
 | 86 | Fourteen Beds | 203 to 208 | The children are on the floor below | Somebody knocks on the pipe |
 | 87 | The Harbour Book | 209, night | Sorrel reads her cousin's line. She takes off the bar | "I've read yours" |
-| 88 | The King's Coat | 210 | The fourteen see him standing next to the throne | Hild |
+| 88 | The King's Coat | 210 | A rehearsal. The fourteen see him standing next to the throne | Hild hits him, and leaves something in his shirt |
 | 89 | Clean Sheets | 210, night | Somebody has to sit there in the coat. The linen goes down to the wash | Harrow has a look at it |
 | 90 | Midsummer | 211, morning | Against the crowd, to Madder Row | The guard at the gate had a bun once |
 | 91 | The Door | 211 | It's open, and nobody gets up | Marrit takes a sleeve |
@@ -59,7 +59,7 @@
 | 94 | Half a King | 211 | Brannoc fights | He has the children behind him |
 | 95 | Five and Fourteen | 211 | What it takes to move him | The city lets go |
 | 96 | Please | 211 | The King puts out his hand | Harrow is tidy |
-| 97 | Which Is Mine | 211, evening | Teck's keys. Hild and a hen | Its name |
+| 97 | Which Is Mine | 211, evening | Teck's keys. Hild and a hen | Lord Harrow has put himself in the kitchen |
 | 98 | The Table | 212 | Who is King now, and what happens to Harrow | Thirty-three people look at Rusk |
 | 99 | Two Lines | 213 | The harbour book | *One son* |
 | 100 | Come | 213, night | The city says who is at home | The beacon |
@@ -69,5 +69,5 @@
 - **Deaths:** Brannoc, in Chapter 96. No one Rusk loves dies here.
 - **Sorrel is wrong** about the King, and it costs them.
 - **Lennart** still isn't named to Rusk as the boy who stopped at twelve. He goes over the water with the envoy.
-- **Harrow** doesn't walk away from it this time.
+- **Harrow** doesn't walk away from it this time. He has to go back on foot to every village he emptied and read the book aloud at the gate. Oldroot is first, where there is nobody but the tree.
 - **Rusk doesn't howl.** Everybody else does.

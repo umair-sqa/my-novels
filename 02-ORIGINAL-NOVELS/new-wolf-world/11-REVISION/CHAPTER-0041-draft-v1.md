@@ -12,7 +12,7 @@ Rusk had got one arm out.
 
 He'd been working on it since midnight. He had scraped away the snow from under his chest with his fingers, a spoonful at a time, till there was a hollow there. It gave him about two inches. He lay in it and got his breath. If he breathed right out, and pushed with his toes, he could shift himself by the width of a thumb.
 
-He'd got to do it on his own strength. He had gone to the door once, and put his hand on it. There was such a weight of quiet on the other side. He had taken it away again.
+He had to do it on his own strength. He had gone to the door once, and put his hand on it. There was such a weight of quiet on the other side. He had taken it away again.
 
 "Sixty-one," said a clerk. He had an umbrella tied to his shoulder with string, and he was trying to write underneath it. "I'd got it down as three hundred and forty, sir. I've ruled it for three hundred and forty."
 
@@ -20,7 +20,7 @@ He'd got to do it on his own strength. He had gone to the door once, and put his
 
 "It's what I'm to *put*, sir. In the end column. It says *Reason*."
 
-The colonel had his scarf up to his nose. He'd got one foot in the stirrup already. He looked back over the trampled place, at the pan lying there, and the seven people sitting in the snow. They hadn't gone home. They didn't appear to have heard.
+The colonel had his scarf up to his nose. He had one foot in the stirrup already. He looked back over the trampled place, at the pan lying there, and the seven people sitting in the snow. They hadn't gone home. They didn't appear to have heard.
 
 "Put, *They sat down*," he said.
 
@@ -30,13 +30,13 @@ They were bringing up the sledges.
 
 The last of the grey coats had come over to the rocks to be sick.
 
-He'd got as far away from the light as he could. He held on to a boulder, and it went on for some time. When it was finished he scooped up some snow and wiped his face, and he put some in his mouth. He was only about five yards off. He turned round, and leaned back against the stone. He saw the horse.
+He had got as far away from the light as he could. He held on to a boulder, and it went on for some time. When it was finished he scooped up some snow and wiped his face, and he put some in his mouth. He was only about five yards off. He turned round, and leaned back against the stone. He saw the horse.
 
 He saw that there were two orange lights underneath it.
 
 Neither of them moved. The snow came down between them. The man's hood had fallen right back. He had thin, fair hair, stuck to his forehead. There was nothing about him that you'd look at twice.
 
-He'd got gloves on. He was looking down into Rusk's eyes, and his own were red all round, and swollen, and there was no hope in them of any kind. He must have been able to see the ear.
+He had gloves on. He was looking down into Rusk's eyes, and his own were red all round, and swollen, and there was no hope in them of any kind. He must have been able to see the ear.
 
 *Shout, then,* thought Rusk. *Go on. I would.*
 
@@ -50,7 +50,7 @@ He pushed himself up off the rock. As he went by, he let his foot drag, and it s
 
 ---
 
-The colonel had stopped by the seven on the ground. He'd bent down from the saddle, to see what they were like. One of them was a woman with her hands in her sleeves. She looked up at him, and he touched his hat to her, and then he seemed to wonder why he had.
+The colonel had stopped by the seven on the ground. He bent down from the saddle, to see what they were like. One of them was a woman with her hands in her sleeves. She looked up at him, and he touched his hat to her, and then he seemed to wonder why he had.
 
 They were very good sledges. They had come round by the drove, and they'd been waiting in the throat out of the wind, and the straw in them was dry. The buckles had been unwrapped. He heard them. *Tick, tick.*
 
@@ -76,17 +76,17 @@ He'd been told to count, and he did it. He did seven sledges, and that was fifty
 
 *Say forty-three,* thought Rusk. *He'll be so put out.*
 
-She was on the end. She'd got the last place on the last bench, with her feet not touching anything. They'd done up her strap. She was holding the empty bucket in her lap with both arms round it.
+She was on the end. She had the last place on the last bench, with her feet not touching anything. They'd done up her strap. She was holding the empty bucket in her lap with both arms round it.
 
 She stared down into it. Every so often she gave it a little shake, as though there might have been something in the bottom that would tell her whose it was.
 
-"You've had a hen in there," said the driver. He'd bent down to have a look. "I can see a feather. What did you call it?"
+"You've had a hen in there," said the driver. He bent down to have a look. "I can see a feather. What did you call it?"
 
 She thought about that.
 
 "I don't know," said Tansy. Her voice had a crack in it. "Is it mine?"
 
-He had a frank, kind face. It had a good many lines, and for a moment the lines were all pointing the wrong way. He stood there with the snow on his eyebrows. He had four of his own. He'd got one called Nan. Then he reached up under his hat, and scratched, and hitched up the sacking round the girl's shoulders.
+He had a frank, kind face. It had a good many lines, and for a moment the lines were all pointing the wrong way. He stood there with the snow on his eyebrows. He had four of his own. He had one called Nan. Then he reached up under his hat, and scratched, and hitched up the sacking round the girl's shoulders.
 
 "You'll be warm enough when we get going," he said, and he went round to the front, and climbed up. He didn't hum for the first bit. Then he did.
 
@@ -118,13 +118,13 @@ He ran with his head down, on two feet, in the left-hand rut. *Eight,* he said. 
 
 They were in front of him. He couldn't see them, but he could hear them. It was long, and dry, and it didn't stop.
 
-He'd got a stitch. He had it on the left side, where Hild's thumb had... No. It was his own.
+He had a stitch. He had it on the left side, where Hild's thumb had... No. It was his own.
 
 *I'm coming,* he thought. *I'm coming, look, I'm right behind you. You've only got to look round.*
 
 The rut took a turn. He went straight on, and off the edge of something. It wasn't a long way down. He went into a drift up to his neck, and he had to swim out of it, and by then he had got turned round.
 
-He knew that there were six hundred of them. He wasn't a fool. He knew what they'd do, there was a sergeant in there somewhere who would give him a pat on the back. He'd got no weapon. He hadn't got any boots.
+He knew that there were six hundred of them. He wasn't a fool. He knew what they'd do, there was a sergeant in there somewhere who would give him a pat on the back. He had no weapon. He hadn't any boots.
 
 He could have gone on four legs, and he'd have caught them up in ten minutes. He could have been among them. He put his hands down into the snow, and he felt for it, and there it all was.
 

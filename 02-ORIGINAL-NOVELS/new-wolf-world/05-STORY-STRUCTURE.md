@@ -137,6 +137,8 @@ Chapter by chapter: [06-FULL-OUTLINE.md](06-FULL-OUTLINE.md).
 
 **What it causes:** the kingdom that guarded the strait has no King. Rusk has 33 people from his village behind him, and nowhere safe to put them.
 
+> **What the Arc 3 drafts changed (Claude, 2026-12-30).** Brannoc is killed by Lord Harrow alone, while Rusk is holding him, just before he can say what Hessa asked for. 29 of the 33 go to Fellside with Coll, and 4 stay in the city. The envoy, Madam Tell, sails home on the empty ship with the forty cutters, so Lennart is in Meridian when Arc 5 needs him. Rusk knows his name now, and doesn't know who he is. An oath can be given back by opening your hand, without a knife: Berrand found it, and the whole kingdom has seen it. Tamsin Roe is already at Saltgate, and she lights three fires for *come*. Rusk has had the howl cleared from his name and still can't do it.
+
 ---
 
 # Book 2: The One Howl
@@ -165,7 +167,7 @@ Chapter by chapter: [06-FULL-OUTLINE.md](06-FULL-OUTLINE.md).
 1. He expects a prison and finds granaries, schools and roads with no bandits. Nobody spits at him.
 2. He finds his people, one or two in each town. Most have homes, trades and children. Twenty-two of them thank him and stay.
 3. He begins to notice the grown men who never shift, and the class of children who don't know how. People call it the thinning and say it runs in families.
-4. In the quarry city of Lodd a gallery comes down on three hundred thinned workers. He holds it. They have almost nothing left, and they lend it to him. His eyes go green.
+4. In a quarry city (it needs a new name, because Lodd is a port in Stennet now) a gallery comes down on three hundred thinned workers. He holds it. They have almost nothing left, and they lend it to him. His eyes go green.
 5. In a scholars' house he learns that the oldest songs on every continent start on the same morning, with people waking in a meadow. No grave, tool or hearth anywhere is older than ten thousand years.
 6. He finds Ivo, 15, a cadet, proud and well fed. Ivo listens to all of it, then reports him.
 7. Odran receives him politely, with Hessa standing guard behind the chair. He offers a trade: all 204, home, for Rusk's oath.

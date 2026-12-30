@@ -58,7 +58,7 @@ There was a pause.
 
 "You missed. It went in the trough. My dad had to come over and buy it from you, because there was half a fish on it, and he said that it was the best half of a fish that he'd ever seen." It had started to come out rather fast. "He kept it. It was on our shelf. He put his pipe in it."
 
-The dustpan had begun to tilt. The bits were sliding down to one end. Alder was staring at him, and his face had gone a very odd colour, in patches. He'd opened his mouth, and nothing was happening in there.
+The dustpan had begun to tilt. The bits were sliding down to one end. Alder was staring at him, and his face had gone a very odd colour, in patches. He opened his mouth, and nothing was happening in there.
 
 "Annis," he said.
 
@@ -68,7 +68,7 @@ The dustpan had begun to tilt. The bits were sliding down to one end. Alder was 
 
 "Well, *shut* the..."
 
-She'd come round the end of the settle, with a ladle. She was a little, square, upright woman with her hair scraped back, and eyes like two black pins. She'd got spectacles on. She pushed them up, and pulled them down again.
+She came round the end of the settle, with a ladle. She was a little, square, upright woman with her hair scraped back, and eyes like two black pins. She had spectacles on. She pushed them up, and pulled them down again.
 
 She didn't look at the ear. She came straight across the room, and stopped with her nose about level with his third button. She took his chin in her hand, and turned his face to the fire. It was a hard, dry, clean hand. It smelled of carbolic.
 
@@ -78,7 +78,7 @@ The dustpan hit the floor.
 
 ---
 
-They were both talking. They'd sat him down at the table, and they had put a bowl in front of him, and then she'd taken it away because it was the wrong bowl. There were three candles. He'd got a cushion. He couldn't follow it, there was too much, it was all coming at once from both sides.
+They were both talking. They'd sat him down at the table, and they had put a bowl in front of him, and then she'd taken it away because it was the wrong bowl. There were three candles. He had a cushion. He couldn't follow it, there was too much, it was all coming at once from both sides.
 
 "He was *dead*. I said so to you, I said, they'll have finished that boy..."
 
@@ -92,15 +92,15 @@ They were both talking. They'd sat him down at the table, and they had put a bow
 
 "I am *letting* him breathe!"
 
-They'd stopped. They stood at each end of the table, puffing. They looked at one another across the top of his head.
+They stopped. They stood at each end of the table, puffing. They looked at one another across the top of his head.
 
-He was laughing. He had only just found out about it. It hurt, he hadn't got the muscles. He had his hand flat on the table, on the bare scrubbed wood, and he'd bent right down over it, and it was coming up out of him in lumps. It was some time before any of the three of them noticed that it had turned into the other thing.
+He was laughing. He had only just found out about it. It hurt, he hadn't the muscles. He had his hand flat on the table, on the bare scrubbed wood, and he bent right down over it, and it was coming up out of him in lumps. It was some time before any of the three of them noticed that it had turned into the other thing.
 
 Nobody said a word. The potter lowered himself down on the bench. He put a huge arm along the table. He didn't touch him. He left it there, near by, with the hand open, as you'd put a plank down for something that has got to climb out.
 
-"There, now," said Alder. He'd got a voice, it turned out, that wasn't a shout. It was rather a deep one. "It's all right. There. It takes you like that."
+"There, now," said Alder. He had a voice, it turned out, that wasn't a shout. It was rather a deep one. "It's all right. There. It takes you like that."
 
-"Drink your soup," said Annis. She'd turned round, and was doing something to the fire. "Both of you."
+"Drink your soup," said Annis. She turned round, and was doing something to the fire. "Both of you."
 
 ---
 
@@ -126,7 +126,7 @@ She bit off the wool.
 
 The potter had taken his pipe out. He was examining the bowl of it.
 
-It had been Marrit's idea, in the end. She was going on for seventy, and she'd got her sister with her, and she had just put down her knife one night, and said that she would like to see a hill. So there had been five of them. They'd had one coat between two. The goat boy knew the way by the smell.
+It had been Marrit's idea, in the end. She was going on for seventy, and she had her sister with her, and she had just put down her knife one night, and said that she would like to see a hill. So there had been five of them. They'd had one coat between two. The goat boy knew the way by the smell.
 
 They had gone up from Lodd by the dry river, and into the tops, in January, and it had come on to blow. They'd fought every step of the road.
 
@@ -150,11 +150,11 @@ He could feel them.
 
 He hadn't said so yet. He'd no idea how you said it. He was sitting there, on the cushion, in the warm, between the two of them, and it was like having a hot bath on the one side and a stove on the other.
 
-They'd got no names on. But there was a big, touchy, clumsy thing here, like a bull that is worried about the china. And there was one like a lamp in a sickroom.
+They had no names on. But there was a big, touchy, clumsy thing here, like a bull that is worried about the china. And there was one like a lamp in a sickroom.
 
 They went toward each other. They'd been doing it the whole evening. They did it every time that either of them shouted. They'd put out a sort of a feeler, both of them, quite blind, into where the other one was, and it would stop, about an inch short, and hang there.
 
-They'd got no idea that it wasn't reaching. They had been doing it for five years.
+They had no idea that it wasn't reaching. They had been doing it for five years.
 
 *It's only an inch,* he thought.
 
@@ -162,7 +162,7 @@ He put his own hand on the table. It was next to that great red paw with the cla
 
 "What's that?" said Annis sharply.
 
-She'd dropped the sock. She was holding on to the front of her dress. Alder had taken the pipe out of his mouth, and he was sitting bolt upright, and he had turned very white under the beard. His eyes went to the fire, and the door. They went to her.
+She'd dropped the sock. She was holding on to the front of her dress. Alder had taken the pipe out of his mouth, and he was sitting bolt upright, and he turned very white under the beard. His eyes went to the fire, and the door. They went to her.
 
 "Is that *you?*" said the potter.
 
@@ -170,18 +170,18 @@ She'd dropped the sock. She was holding on to the front of her dress. Alder had 
 
 "You're frightened," he said. "You're not cross at all. You're never... Annis. Have you been frightened the whole *time*?"
 
-She didn't answer him. Her mouth had gone all out of shape. The black pins were swimming. She'd put her fist up against her breastbone, and she was pressing it there, hard, as you'd press on a cut.
+She didn't answer him. Her mouth had gone all out of shape. The black pins were swimming. She put her fist up against her breastbone, and she was pressing it there, hard, as you'd press on a cut.
 
 "You great lump," she whispered. "It isn't *flat*. You've been doing it in *tune*."
 
-It was gone, by then. He'd only been able to do it for as long as it takes to strike a match. He'd got cold sweat all down his back, and the table was going slowly round. Neither of them had looked at him. He didn't think that they'd have noticed if the roof came off.
+It was gone, by then. He'd only been able to do it for as long as it takes to strike a match. He had cold sweat all down his back, and the table was going slowly round. Neither of them had looked at him. He didn't think that they'd have noticed if the roof came off.
 
 He got up very quietly, and took his bowl, and went to wash it.
 
-It was a long time before anybody spoke, in there. He'd dried the bowl. He had dried all of them. He was standing in the scullery with the cloth in his hand, looking out of the little window.
+It was a long time before anybody spoke, in there. He dried the bowl. He had dried all of them. He was standing in the scullery with the cloth in his hand, looking out of the little window.
 
 The stars were out. A white hill went up behind the kiln, with a wall on it, and about halfway to the top stood a very small house. It hadn't got a light.
 
-Somebody had come in after him. It was Annis. She'd got her spectacles on again, and her back was as straight as a ruler. She took the cloth from him, and folded it into four, and hung it on the rail.
+Somebody had come in after him. It was Annis. She had her spectacles on again, and her back was as straight as a ruler. She took the cloth from him, and folded it into four, and hung it on the rail.
 
 "I don't know what that was," she said. "I'm not going to ask you. I delivered you, and there wasn't a thing the matter with you that I could see." She smoothed the cloth. "But I'll tell you who you could go and do it to, if you've got any left. She's not said a word since August. She's up the hill."

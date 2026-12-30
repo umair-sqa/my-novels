@@ -8,7 +8,7 @@ He was lying on his front with his head out over the drop. He'd driven the stool
 
 You could tell the snow from the sky by now, if you gave it time. The cloud went pouring over the edge beside them like milk over the side of a pan.
 
-Rusk didn't answer. He'd got the end of the rope round his chest. He sat down with his back to the wind, felt about with his heels, and let himself over.
+Rusk didn't answer. He had the end of the rope round his chest. He sat down with his back to the wind, felt about with his heels, and let himself over.
 
 It was in there, right underneath him, and so faint by now that he hardly dared to breathe.
 
@@ -20,9 +20,9 @@ He went more slowly after that.
 
 There was a hollow. He'd done it properly. He'd done just what he had been shown, on a sunny morning, in a lane, with a frying pan by him.
 
-He'd got down under the overhang and scooped himself a place about as big as a barrel, and he'd pulled the snow in after him with his feet. It had set round him like plaster. The roof of it was all ice, from his breath.
+He got down under the overhang and scooped himself a place about as big as a barrel, and he'd pulled the snow in after him with his feet. It had set round him like plaster. The roof of it was all ice, from his breath.
 
-He was in there, curled up on his side, with his knees to his chin. He had run out of wolf, and got back into all of his clothes, and buttoned them. He'd got both hands inside the front of his coat, and his head bent down over them. His eyelashes had frost on them. All of him had gone a sort of pale blue, like skimmed milk.
+He was in there, curled up on his side, with his knees to his chin. He had run out of wolf, and got back into all of his clothes, and buttoned them. He had both hands inside the front of his coat, and his head bent down over them. His eyelashes had frost on them. All of him had gone a sort of pale blue, like skimmed milk.
 
 "Teck," said Rusk.
 
@@ -44,7 +44,7 @@ It was barely a sound. His lips hadn't moved. You'd have thought that it had com
 
 "No."
 
-He'd tightened up. It was astonishing that he could. He had nothing left to do it with, but his elbows had gone in to his sides, and his chin went down, and he rolled himself round the front of his coat like a hedgehog. Rusk got hold of one of his wrists, and pulled, and it was like trying to open a gate that had been nailed.
+He tightened up. It was astonishing that he could. He had nothing left to do it with, but his elbows had gone in to his sides, and his chin went down, and he rolled himself round the front of his coat like a hedgehog. Rusk got hold of one of his wrists, and pulled, and it was like trying to open a gate that had been nailed.
 
 "You'll have to let go of it," said Rusk. "I can't get the rope round you."
 
@@ -76,7 +76,7 @@ It came up his arms like a warm drink. His fingers went into the crack in the ro
 
 They had him in front of the fire for three hours. For the first of them he didn't shiver.
 
-It was Marl who did it. She made them strip him, and she made them strip themselves. She'd got her hand on the back of the boy's neck, and she never moved it. "Not the feet," she kept saying. "Leave the feet alone. You start with the middle."
+It was Marl who did it. She made them strip him, and she made them strip themselves. She had her hand on the back of the boy's neck, and she never moved it. "Not the feet," she kept saying. "Leave the feet alone. You start with the middle."
 
 She had Coll on one side of him and Rusk on the other, with all three of the coats on the top. The Alpha of Fellside lay on a heap of bracken, with his long grey shanks sticking out, and did as he was told.
 
@@ -84,7 +84,7 @@ She had Coll on one side of him and Rusk on the other, with all three of the coa
 
 "You were like a fish," Marl said to Rusk, over the top of Teck's head. "You were worse than a fish. You were all bones, with fur on."
 
-A tin pan stood on the hob with snow in it. She'd put in the last piece of the black sugar. When it was warm she dipped her finger, and rubbed it along his gums, as you would with a lamb that had been left out.
+A tin pan stood on the hob with snow in it. She put in the last piece of the black sugar. When it was warm she dipped her finger, and rubbed it along his gums, as you would with a lamb that had been left out.
 
 Rusk could feel him the whole time. He didn't have to try now. He might have had somebody asleep on his arm. He lay with his face in the bracken, and he paid attention to it, as you'd watch a pan of milk, and it seemed to him that when he did that, when he just kept a hand round it, it didn't burn so low.
 
@@ -112,7 +112,7 @@ It was nearly noon when the first shudder came. It went right through the boy fr
 
 "That's it," said Marl. "*That's* it. That's the way. You go on and shake."
 
-Her voice was perfectly steady. There was water dripping off the end of her nose. She hadn't got a hand free to do anything about it.
+Her voice was perfectly steady. There was water dripping off the end of her nose. She hadn't a hand free to do anything about it.
 
 Teck opened his eyes. They were pink, and they didn't look at anything. They went across the roof, and the smoke, and Marl's chin.
 

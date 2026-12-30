@@ -2,7 +2,9 @@
 
 The green cart was standing in the mine yard at Grayle when they got there, and it had an empty cushion on it.
 
-Rusk saw that from the gate. He, and Teck, and Marl on her pony had cut across by the shoulder while the cart went round by the road, and they had reckoned to be a day ahead of it. They were three hours late. It was the evening of the hundred and seventy-eighth day. The whole of the pack had been turned out into the yard, four hundred of them, black from the shift, and no one was speaking.
+Rusk saw that from the gate. He, and Teck, and Marl on her pony had cut across by the shoulder while the cart went round by the road, and they had reckoned to be a day ahead of it.
+
+They were three hours late. It was the evening of the hundred and seventy-eighth day. The whole of the pack had been turned out into the yard, four hundred of them, black from the shift, and no one was speaking.
 
 "One gentleman," said the guard on the stool, writing it down. He had stopped arguing. His hand wasn't steady. "You'd better go up. You'd better go up *quick*."
 
@@ -80,11 +82,11 @@ She was sworn. She couldn't set foot off Grayle's ground without a paper from Be
 
 "I know what he is," she said.
 
-She'd gone to stand in front of the old man. She had to look up a bit. She was a small person, with burns on her arms, and she had her hands on her hips, and she spoke to the Alpha of Grayle as she might have spoken to a coal merchant.
+She went to stand in front of the old man. She had to look up a bit. She was a small person, with burns on her arms, and she had her hands on her hips, and she spoke to the Alpha of Grayle as she might have spoken to a coal merchant.
 
 "You said that you can't unswear anybody," said Ketta. "You told him so. In the winter. You said that you'd never dropped anything in your life."
 
-Berrand didn't answer. He had taken off his spectacles.
+Berrand didn't answer. He took off his spectacles.
 
 "I've been able to go for a run," she said. "I go out most nights. We all do, there's been a wedding, there were thirty of us went right up over the tip. It's since you've been holding it loose. So I know you've been practising. I want you to do it all the way. Just for me."
 
@@ -98,7 +100,7 @@ He considered it. He was an honest man. He stood on his own hearthrug, in front 
 
 He drew off his gloves, one finger at a time, and put them in his pocket. His hands were blue and thin, and had ink on them. He held one out. She took it as though they were going to shake on something.
 
-It was so slight. Rusk wouldn't have caught it, once. He had no share in it. But the back of his neck had begun to prickle. He'd seen this done six hundred times by people who leaned on a point, and turned it, with their heads on one side. He knew the noise. He'd set his teeth ready.
+It was so slight. Rusk wouldn't have caught it, once. He had no share in it. But the back of his neck had begun to prickle. He'd seen this done six hundred times by people who leaned on a point, and turned it, with their heads on one side. He knew the noise. He set his teeth ready.
 
 Berrand of Grayle frowned, like a man with a stiff drawer. Then his whole face went slack with surprise. He opened his hand.
 
@@ -106,13 +108,15 @@ Berrand of Grayle frowned, like a man with a stiff drawer. Then his whole face w
 
 There wasn't any snap.
 
-Ketta let go of his fingers. She swayed, and got hold of the back of a chair. She turned right round, and her eyes went to the window, and the ceiling, and Dunn. She was breathing very lightly, in small sips. All that lane had gone. There were eighty houses, and a woman next door with a sock on her needles, and she'd just stepped out of the lot of them and heard the door close.
+Ketta let go of his fingers. She swayed, and got hold of the back of a chair. She turned right round, and her eyes went to the window, and the ceiling, and Dunn. She was breathing very lightly, in small sips.
+
+All that lane had gone. There were eighty houses, and a woman next door with a sock on her needles, and she'd just stepped out of the lot of them and heard the door close.
 
 "It's quiet," she said.
 
 "I know," said Marl.
 
-"It's so *big*." She had put her hand on her breastbone. "Is this what... Have you been in this the whole time? All of you? How do you *stand* it?"
+"It's so *big*." She put her hand on her breastbone. "Is this what... Have you been in this the whole time? All of you? How do you *stand* it?"
 
 Dunn had come off the wall. He'd got Benno on one arm. He put out the other, and took her by the back of the neck, and laid his forehead down on hers. His lips had gone white. He'd have felt her go. He would have had her in there for seven years, in the next room.
 
@@ -142,7 +146,7 @@ He put two fingers in his mouth. He blew. It was mostly spit, but it went two lo
 
 He thought it over. He patted her on the cheek with a sticky hand, quite kindly.
 
-Dunn went as far as the gate, walking next to the wheel, with a finger hooked over the rail. When the cart had gone, he stood in the road and coughed. He wasn't going to come. They had talked it through, in about six words. Somebody had to be at home, in case. He'd got his lamp lit, although it was still light.
+Dunn went as far as the gate, walking next to the wheel, with a finger hooked over the rail. When the cart had gone, he stood in the road and coughed. He wasn't going to come. They had talked it through, in about six words. Somebody had to be at home, in case. He had his lamp lit, although it was still light.
 
 It was a warm night, with bats. The strays' shed had its door propped open. Marl had them all in there, with a candle, and a bag of rags, and a pot of something that smelled of onions. She was trying a bandage round Rusk's head. She did it, and undid it, and did it again lower down.
 
@@ -160,7 +164,9 @@ They'd none of them mentioned it. Teck had been staring at the candle.
 
 "They will, won't they?" said Ketta.
 
-She'd brought her own bag. She had been a smith's daughter before she was anything else, and she kept her tools in a roll of oiled cloth. She undid the tapes. She ran a finger along the row, past the punches, and the little hammer, and drew out a pair of shears. They were for tin. She tried them on the air, and wiped the blades on her sleeve, and held them out to Rusk with the handles first.
+She'd brought her own bag. She had been a smith's daughter before she was anything else, and she kept her tools in a roll of oiled cloth. She undid the tapes.
+
+She ran a finger along the row, past the punches, and the little hammer, and drew out a pair of shears. They were for tin. She tried them on the air, and wiped the blades on her sleeve, and held them out to Rusk with the handles first.
 
 His arm had stopped working. He could smell the doorpost of the smithy. He could feel how cold the iron had been.
 

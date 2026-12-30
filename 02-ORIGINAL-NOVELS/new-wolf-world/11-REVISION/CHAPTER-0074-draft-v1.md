@@ -6,7 +6,9 @@ They were in the cellar in Woad Lane. It had a candle in it, stuck on a shelf, a
 
 He had come quite willingly. He'd said, "You'll want to get out of the light," and led the way. He knew every turning.
 
-You wouldn't have looked at him twice. He was thin and stooped, and had fine pale hair, going back at the temples, though he couldn't have been twenty-six. His coat was a clerk's. He'd left the grey one at home. He kept his elbows in, and both his hands between his knees. His eyes were sore. They'd gone straight to Rusk's, when the cloth came off, and looked at the yellow for a moment as you'd look into a fire, and dropped to the floor.
+You wouldn't have looked at him twice. He was thin and stooped, and had fine pale hair, going back at the temples, though he couldn't have been twenty-six. His coat was a clerk's. He'd left the grey one at home.
+
+He kept his elbows in, and both his hands between his knees. His eyes were sore. They'd gone straight to Rusk's, when the cloth came off, and looked at the yellow for a moment as you'd look into a fire, and dropped to the floor.
 
 "Yes," he said to Teck. "I did. Nineteenth of the twenty-third row." He stopped. "No. That was someone else. She was fifty-two."
 
@@ -44,7 +46,9 @@ She was on the bottom stair, with her stick between her feet. She'd been there s
 
 "I'm not after anything."
 
-"There's nobody does anything for nothing, my lad. If you give me a bun, then I want to know what's the matter with the bun." She pointed at his chest with the stick. "You could have had thirty for him, once. I should think that it's a good deal more now. You were stood right next to him in the mud, up there. You had that thing stuck in his front, and you let go of it. And you come creeping along a drain in the middle of the night with a bunch of keys. So what is it? Is it your conscience?"
+"There's nobody does anything for nothing, my lad. If you give me a bun, then I want to know what's the matter with the bun." She pointed at his chest with the stick. "You could have had thirty for him, once. I should think that it's a good deal more now.
+
+"You were stood right next to him in the mud, up there. You had that thing stuck in his front, and you let go of it. And you come creeping along a drain in the middle of the night with a bunch of keys. So what is it? Is it your conscience?"
 
 He seemed to think about the word. He moved his jaw, and winced.
 
@@ -56,7 +60,9 @@ He seemed to think about the word. He moved his jaw, and winced.
 
 "He's telling the truth," said Rusk.
 
-They looked round at him. He was leaning on the wet bricks with his arms folded, and he wished he could have said why it made his skin creep. He'd got every one of them in that cellar, as he always did now. The man on the vat was a stray like the rest. They must swear a cutter to the King, surely. But there was no oath on this one. It must have slid off, some time or other. And where there should have been somebody calling, there was a door, with everything that he owned piled up against it. Something was going on and on, behind the door, very quietly. It took Rusk some time to make out that it was counting.
+They looked round at him. He was leaning on the wet bricks with his arms folded, and he wished he could have said why it made his skin creep. He had every one of them in that cellar, as he always did now. The man on the vat was a stray like the rest. They must swear a cutter to the King, surely.
+
+But there was no oath on this one. It must have slid off, some time or other. And where there should have been somebody calling, there was a door, with everything that he owned piled up against it. Something was going on and on, behind the door, very quietly. It took Rusk some time to make out that it was counting.
 
 "You could see me," he said. "At the wall. You saw them all going into me, and you shook your head."
 
@@ -64,7 +70,9 @@ They looked round at him. He was leaning on the wet bricks with his arms folded,
 
 "Can all of you see that?"
 
-"Only if we're looking. You get to know what it looks like. It's like when you've done a lot of sewing." He had glanced up. It was very quick, and it went to the front of Rusk's jersey, and away again. "They go in at the edge, in most people, all round. It's quite neat. Yours aren't. It looks as if somebody had started to unpick it, and he got halfway, and then... It's all just hanging."
+"Only if we're looking. You get to know what it looks like. It's like when you've done a lot of sewing." He glanced up. It was very quick, and it went to the front of Rusk's jersey, and away again.
+
+"They go in at the edge, in most people, all round. It's quite neat. Yours aren't. It looks as if somebody had started to unpick it, and he got halfway, and then... It's all just hanging."
 
 "I know that," said Rusk. "He lost count."
 
@@ -74,13 +82,15 @@ A drop of blood had run down to his chin. He let it fall. The candle dipped, and
 
 "Does it hurt you?" he asked. "Where it's left like that?"
 
-It was an odd thing to want to know. He had asked it of the floor. He was sitting perfectly still. You'd have said that he had stopped breathing, and that the whole of his thin back was listening.
+It was an odd thing to want to know. He asked it of the floor. He was sitting perfectly still. You'd have said that he had stopped breathing, and that the whole of his thin back was listening.
 
-Rusk gave it some thought. Nobody had ever asked. "It did," he said. "I thought that he'd broken it. I used to think, if I ever got hold of him..." He rubbed his chest, with the flat of his hand. "I'd have been dead, though, if he'd finished. I'd have been on a ship, and I'd not have known my own name. I had people hold on to me, up there. There were nine hundred of them. There wouldn't have been anything to get hold of. So I don't know. It hurts all the time. I shouldn't like to be without it."
+Rusk gave it some thought. Nobody had ever asked. "It did," he said. "I thought that he'd broken it. I used to think, if I ever got hold of him..." He rubbed his chest, with the flat of his hand. "I'd have been dead, though, if he'd finished.
+
+"I'd have been on a ship, and I'd not have known my own name. I had people hold on to me, up there. There were nine hundred of them. There wouldn't have been anything to get hold of. So I don't know. It hurts all the time. I shouldn't like to be without it."
 
 The man had put his face down in his gloves.
 
-He didn't make any noise about it. It went on for so long that Ketta let go of Teck. The boy stood there, with his knuckles bleeding, looking uncertain. He dug about in his pocket. He'd got a rag, which was mostly blue, and he held it out at arm's length.
+He didn't make any noise about it. It went on for so long that Ketta let go of Teck. The boy stood there, with his knuckles bleeding, looking uncertain. He dug about in his pocket. He had a rag, which was mostly blue, and he held it out at arm's length.
 
 "You've got it all down your *collar*," Teck said angrily.
 
@@ -88,7 +98,9 @@ He didn't make any noise about it. It went on for so long that Ketta let go of T
 
 When he had wiped himself he told them the rest of it, one thing after another, as if he had been going over it by himself for some time.
 
-There were nine hundred and four in the yard. They had been fetched in from everywhere. There were farm hands and mill girls and debtors; there were some off every Lord's land in the kingdom, and he didn't believe that the Lords knew. It was put about that they had died, or gone to the coast for work. They were done in batches. If one was sworn already, and wouldn't settle, then he'd be done again. Some of them had been cut three times.
+There were nine hundred and four in the yard. They had been fetched in from everywhere. There were farm hands and mill girls and debtors; there were some off every Lord's land in the kingdom, and he didn't believe that the Lords knew.
+
+It was put about that they had died, or gone to the coast for work. They were done in batches. If one was sworn already, and wouldn't settle, then he'd be done again. Some of them had been cut three times.
 
 "What's that do?" said Ketta.
 
@@ -96,13 +108,15 @@ There were nine hundred and four in the yard. They had been fetched in from ever
 
 There were eighteen guards by day and ten by night. They changed at one, and at nine. The guards were all right. They were bored. One of them had been bringing in a kitten. They'd been told that it was a hospital.
 
-And there was a ship. She'd dropped anchor below the second bridge a week ago. You could see her masts from the end of the street. She was painted white, and she'd got a crown on her stern, with seven points.
+And there was a ship. She'd dropped anchor below the second bridge a week ago. You could see her masts from the end of the street. She was painted white, and she had a crown on her stern, with seven points.
 
 Rusk had come away from the wall.
 
 "Say that again," he said.
 
-"It's Meridian. It's over the water. There's an envoy, she's staying up at the house. She has a list." The cracked voice had sunk so low that they had to lean in. "She's paid for them. It's all been signed. They'll load on the night of the feast, when everyone's drunk, and they'll go down on the morning tide. It'd be the day after midsummer. And it's not only them. She has bought the cutters as well."
+"It's Meridian. It's over the water. There's an envoy, she's staying up at the house. She has a list." The cracked voice had sunk so low that they had to lean in. "She's paid for them. It's all been signed.
+
+"They'll load on the night of the feast, when everyone's drunk, and they'll go down on the morning tide. It'd be the day after midsummer. And it's not only them. She has bought the cutters as well."
 
 "All of you?"
 
@@ -124,7 +138,7 @@ Rusk looked at the keys, on the shelf. They were just some keys.
 
 "I know that it doesn't work," said the man in the gloves. "I've tried it every way I can think of. I only thought that you ought to have the keys."
 
-He'd got up. He did it in sections, like a folding rule. He seemed to be looking for his hat, and then to remember that he hadn't brought one. He was going to go back there. He'd wash his face, and lie down on his bed, and at six they would knock on his door.
+He got up. He did it in sections, like a folding rule. He seemed to be looking for his hat, and then to remember that he hadn't brought one. He was going to go back there. He'd wash his face, and lie down on his bed, and at six they would knock on his door.
 
 At the foot of the stairs he had to wait for Marl to shift her stick. She took her time.
 

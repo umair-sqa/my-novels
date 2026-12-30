@@ -12,7 +12,7 @@ Berrand of Grayle sat behind his desk and didn't say anything for as long as it 
 
 "I don't *take* it. What do you think I do? I've never asked them for a thing. I've sat in this room in my overcoat. I've had the one egg." The voice was as dry and as level as ever, but he'd taken hold of the edge of the desk. "It's an oath. They swore it. It holds them up. That's what it's for. They're safe."
 
-The steward was in the doorway. He had come to see about the lamp oil. He'd got his little book open on his palm, and he'd been standing there for some time.
+The steward was in the doorway. He had come to see about the lamp oil. He had his little book open on his palm, and he'd been standing there for some time.
 
 "Stiles," said Berrand.
 
@@ -48,15 +48,15 @@ Next to them, where the steward was, there was nothing at all.
 
 They'd lit a lamp.
 
-It was the first that Rusk had ever seen there. Stiles had needed to go to three cupboards for it. It smoked. The old man was sitting down, with his gloves off. He'd got all the ledgers off the shelf, and they were open round him on the desk and on the floor, and he was going through them with a ruler.
+It was the first that Rusk had ever seen there. Stiles had needed to go to three cupboards for it. It smoked. The old man was sitting down, with his gloves off. He had all the ledgers off the shelf, and they were open round him on the desk and on the floor, and he was going through them with a ruler.
 
 He'd stopped talking to anyone. He'd put his finger on a number, and then turn to another book, and find the place. *Lamp oil. Boots. Men on shift.* He was writing it down on the back of the fourteen Alphas' letter. He had been a very careful man, for a very long time. It was all there. It only wanted somebody to look.
 
-"It's the same line," he said at last. He'd laid the ruler across. "Do you see? That's coal raised, per man. It's been going down for nineteen years. I put it down to the seam." He moved the ruler.
+"It's the same line," he said at last. He laid the ruler across. "Do you see? That's coal raised, per man. It's been going down for nineteen years. I put it down to the seam." He moved the ruler.
 
 "That's sick days. That's how many wedding runs we've had. My mother used to put those in, she was fond of a wedding. There were twenty, in the year that I took over." He'd got to the bottom of the page. "There was one last year. He didn't get past the pay office."
 
-He took off his spectacles. He'd got little dents in his nose, too.
+He took off his spectacles. He had little dents in his nose, too.
 
 "I've had it in front of me the whole time," said Berrand.
 
@@ -76,9 +76,9 @@ You could see him write that down. He really did it. He wrote it in the margin, 
 
 "The coal," said Berrand.
 
-It was past seven. He had put on his gloves again. He'd closed the ledgers one by one, and squared them up, and he looked as he always had, or he looked like somebody who was doing it from memory.
+It was past seven. He put on his gloves again. He'd closed the ledgers one by one, and squared them up, and he looked as he always had, or he looked like somebody who was doing it from memory.
 
-"I can't sell it to you. I said so. If there was a bill, then somebody'd find it. But there's two hundred sacks up at the north tip that got wet. It's no use to anybody." He'd drawn the account book toward him.
+"I can't sell it to you. I said so. If there was a bill, then somebody'd find it. But there's two hundred sacks up at the north tip that got wet. It's no use to anybody." He drew the account book toward him.
 
 He was speaking as he wrote. "I'm having it thrown out. It's a disgrace. It's to be left on the far side of the shoulder, where people won't fall over it. I dare say that somebody will come along and steal it."
 
@@ -88,9 +88,9 @@ He ruled the line.
 
 "What do I tell them about the wool?"
 
-"I never heard anything about any wool," said Berrand. He'd put the cap on the inkwell. "I'd be a fool not to. I should think I'd hear about it, oh, around the end of June."
+"I never heard anything about any wool," said Berrand. He put the cap on the inkwell. "I'd be a fool not to. I should think I'd hear about it, oh, around the end of June."
 
-Rusk had stood up. He'd put out his hand for the broom handle. He'd done it. He had got what they had sent him for, and it was all said, and he'd be going down that hill with it, past the end of a lane.
+Rusk had stood up. He put out his hand for the broom handle. He'd done it. He had got what they had sent him for, and it was all said, and he'd be going down that hill with it, past the end of a lane.
 
 It had been in his mouth for eighty-nine days.
 
@@ -106,7 +106,7 @@ It had been in his mouth for eighty-nine days.
 
 "I know that. I heard you."
 
-"I said it in front of the whole hill. It's written down. I can't go back on it for you, or I'd have them all up here." He had opened the account book again. He'd turned back a great many pages. He'd found it. *Dunn, 31 Tin Lane. Lower gate, nights. Until the thaw.* He laid his finger on the last word, and looked at it.
+"I said it in front of the whole hill. It's written down. I can't go back on it for you, or I'd have them all up here." He opened the account book again. He turned back a great many pages. He found it. *Dunn, 31 Tin Lane. Lower gate, nights. Until the thaw.* He laid his finger on the last word, and looked at it.
 
 He got up. He went across to the window, with his hands behind him. It was one of those tall old windows that nobody had cleaned the outside of. He stood with his nose about an inch from the glass.
 
@@ -124,9 +124,9 @@ They went down to tell him together.
 
 Rusk hadn't expected that. He'd thought that there'd be a slip of paper. But the old man had put on a muffler over his overcoat, and gone out by the kitchen door with a lantern. He knew the way. He'd been down there every week, once. He'd had it all in his head for so long, he said, that he had stopped going to look.
 
-You could hear the pumps. You went by a stair, and a brick tunnel, with water running along it. It was a foot deep. It'd got chunks of ice in it, turning round and round.
+You could hear the pumps. You went by a stair, and a brick tunnel, with water running along it. It was a foot deep. It had chunks of ice in it, turning round and round.
 
-It was ten to nine, and Dunn was at the gate. His lamp was on, and he had the key in his hand, ready to lift. With the other hand he'd got hold of a bar, and he had leaned his head on his arm, and shut his eyes. He was only having a minute.
+It was ten to nine, and Dunn was at the gate. His lamp was on, and he had the key in his hand, ready to lift. With the other hand he had hold of a bar, and he had leaned his head on his arm, and shut his eyes. He was only having a minute.
 
 He'd been such a big man. The coat hung down from his shoulders as it would have from a nail. When he breathed in you could hear it from the bottom of the stair, like someone dragging a chain through gravel.
 
@@ -152,7 +152,7 @@ He undid his muffler, and folded it, and looked round for somewhere dry; and in 
 
 "I'd like to count my own props," said Berrand.
 
-He had set the key to the lock. It stuck. He frowned at it.
+He set the key to the lock. It stuck. He frowned at it.
 
 "You want to lift," said Dunn. "And then turn."
 

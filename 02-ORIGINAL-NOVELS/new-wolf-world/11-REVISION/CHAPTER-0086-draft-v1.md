@@ -2,13 +2,25 @@
 
 They gave him a room with a bed in it, and he slept on the floor.
 
-It was at the top of the house, under the leads. There was a rug, and a jug with a rose on it, and a window you could have driven a goat through. It wasn't barred. It looked straight down for ninety feet onto a paved court. By day the heat came through the ceiling like a flat iron. Two men sat outside the door. They were always very civil, and they had both been told not to look at him.
+The room was at the top of the house, under the leads. It had a rug, and a jug with a rose on it, and a window you could have driven a goat through. Nobody had barred it.
 
-He'd nothing to do. He had never in his life had nothing to do. He walked up and down, nine paces and nine paces. On the second day he unpicked the end of his sleeve, and knitted it up again on his fingers.
+It looked straight down for ninety feet onto a paved court. By day the heat came through the ceiling like a flat iron. Two men sat outside the door on kitchen chairs. They were always very civil, and they had both been told not to look at him.
 
-The King's food came up on a tray. There was a book with pictures of birds.
+He had nothing to do. He had never in his life had nothing to do. He walked up and down, nine paces and nine paces. On the second day he unpicked the end of his sleeve, and knitted it up again on his fingers. On the third he did the other one, so that they'd match.
 
-He could feel all of it from there. It was like being hung up by the heels over a fair. There was the yard; there was the net of strays, down in the wet streets, humming; there was Teck, going round it all day long with his broom like a spider. Now and again he stopped, and stood still, and leaned back on the cord. *Are you there?* it said. It was only a tug. Rusk would put his palm on the floorboards, and lean the other way.
+The King's food came up on a tray, under a cover. There was a book with pictures of birds. Some child had coloured one of them in, a long time ago, and gone over the edges.
+
+The King had come up himself, on the second afternoon, with some pears. He puffed a good deal, on the stairs.
+
+He sat down on the unused bed, and asked if the tray was all right; he looked at the rug on the floor, with the hollow in it where somebody had been lying, and said that he had slept like that himself for a month, after the army. He showed Rusk how the window opened.
+
+He turned over the pages of the bird book. "That's a dotterel," he said. "I've seen one of those." He told him about it. It had been up on the tops above Marrack. It had let him walk right up to it; it had sat there on its three eggs, and looked at him, and shivered. "They're too tame," said Brannoc. "It'll be the end of them."
+
+He never mentioned the other thing. It was only that he stopped, with his hand on the doorpost. "They've been asking me who it is upstairs," he said. "The little ones. I told them that it was a friend of mine who wasn't well." He had left the pears.
+
+He could feel all of it from there. It was like being hung up by the heels over a fair. There was the yard; there was the net of strays, down in the wet streets, humming; there was Teck, going round it all day long with his broom like a spider.
+
+Now and again he stopped, and stood still, and leaned back on the cord. *Are you there?* it said. It was only a tug. Rusk would put his palm on the floorboards, and lean the other way.
 
 And right below his feet, there were fourteen beds.
 
@@ -16,7 +28,9 @@ And right below his feet, there were fourteen beds.
 
 They'd put them in the old nursery. He had worked it out by the end of the first night. It had two windows, and somebody slept across the threshold. It went very quiet at about eight o'clock.
 
-You could see them on the lawn, if you lay on your stomach on the sill. It was all quite true about the garden. There was a swing. A maid came out with a jug, at eleven. He'd watched Una Birk's Davy walk along the top of a wall, with his arms held out, while a gardener wrung his hands. The little girl from Hag End ate everything with her own spoon. They'd got brown. They looked like any children anywhere, on a holiday.
+You could see them on the lawn, if you lay on your stomach on the sill. It was all quite true about the garden. There was a swing. A maid came out with a jug, at eleven.
+
+He'd watched Una Birk's Davy walk along the top of a wall, with his arms held out, while a gardener wrung his hands. The little girl from Hag End ate everything with her own spoon. They'd got brown. They looked like any children anywhere, on a holiday.
 
 It was at night that it came up through the floor.
 
@@ -24,9 +38,13 @@ They were sworn, all but one of them, to somebody a long way off. They could sti
 
 Alfie simply walked in, as he had the first time, and lay down. He was mostly concerned with a frog.
 
-Minnie of Upper Coombe never made a sound. She was lying with her eyes open, sucking the cuff of her nightgown. She did it every night, from eight until gone midnight. She was thinking of a coat. Rusk lay on the boards, over her head, and he thought of Tobias, breaking the pump. He thought of him sitting down on a grave, with his cuffs falling over his hands, and he let her look at that; and he heard the smallest possible snort.
+Minnie of Upper Coombe never made a sound. She was lying with her eyes open, sucking the cuff of her nightgown. She did it every night, from eight until gone midnight. She was thinking of a coat.
 
-There was Cecily, who told them all a story when the candle had gone out. She had a clear, cool, sensible voice. You could just hear it, if you put your ear to the hearth. It was about a sheep who was cleverer than anybody else. She did it every night, and she never let it get to the end. And after they had dropped off she'd turn on her face, and get the pillow in her teeth.
+Rusk lay on the boards, over her head, and he thought of Tobias, breaking the pump. He thought of him sitting down on a grave, with his cuffs falling over his hands, and he let her look at that; and he heard the smallest possible snort.
+
+There was Cecily, who told them all a story when the candle had gone out. She had a clear, cool, sensible voice. You could just hear it, if you put your ear to the hearth.
+
+It was about a sheep who was cleverer than anybody else. She did it every night, and she never let it get to the end. And after they had dropped off she'd turn on her face, and get the pillow in her teeth.
 
 He couldn't tell them anything. There weren't any words to it. He just kept the door open, and his heels on the floor. It was as Pell had told him. They had only wanted to know that somebody was there.
 
@@ -36,9 +54,13 @@ He found that he wasn't walking up and down so much.
 
 On the third night it was hotter than ever, and nobody could sleep.
 
-He was sitting with his back against the chimney breast. There was a row of old lead pipes there; they ran down behind the plaster, to the cistern, and in the evening they ticked. He'd been going over it all again. *Your thirty-three. You could have them tomorrow.* It was like having a stone in his mouth. He had only to put his head round that door, and say it to one of those two polite men. He'd got as far as standing up, on the night before.
+He was sitting with his back against the chimney breast. There was a row of old lead pipes there; they ran down behind the plaster, to the cistern, and in the evening they ticked. He'd been going over it all again. *Your thirty-three.
 
-He'd been so certain, in the kitchen. He'd had soup in him, and he had been angry. But it was a different thing at three in the morning. There was a blind man down there who wanted his gate mending. He would have to go and squat in the straw next to old Hob, and tell him that he could have been out of there, and in a bed, and that Rusk had thought that it would be better if he weren't.
+You could have them tomorrow.* It was like having a stone in his mouth. He had only to put his head round that door, and say it to one of those two polite men. He'd got as far as standing up, on the night before.
+
+He'd been so certain, in the kitchen. He'd had soup in him, and he had been angry. But it was a different thing at three in the morning. There was a blind man down there who wanted his gate mending.
+
+He would have to go and squat in the straw next to old Hob, and tell him that he could have been out of there, and in a bed, and that Rusk had thought that it would be better if he weren't.
 
 *Did you ask them?* he'd said to the King. He'd been very pleased with that.
 
@@ -54,7 +76,9 @@ There was a lot of breathing. And up the pipe, hollow and spitty, and rather out
 
 Two were low. One was high.
 
-Rusk had got both arms round the thing. He put his mouth up to the joint, where the lead was split. The plaster was coming away in his hair. He had not made that sound himself since he was a boy, on a sledge road, with his mouth full of snow. He'd hummed it into a wall. It wasn't the same as whistling it. You did that for someone who was yours.
+Rusk had got both arms round the thing. He put his mouth up to the joint, where the lead was split. The plaster was coming away in his hair.
+
+He had not made that sound himself since he was a boy, on a sledge road, with his mouth full of snow. He'd hummed it into a wall. It wasn't the same as whistling it. You did that for someone who was yours.
 
 He wet his lips. He gave it back.
 
@@ -70,7 +94,7 @@ There was a pause, while this was gone into.
 
 "She said that. She's been *ages*."
 
-"They've got a lot of laces," said Rusk. "She's down by the river. I saw her, on Friday. She's found your grandad."
+"They've got a lot of laces," said Rusk. "She's down by the river. I saw her, on Monday. She's found your grandad."
 
 "I haven't got one."
 
@@ -80,7 +104,7 @@ There was a pause, while this was gone into.
 
 "He used to be a black one, with a white foot," said Rusk. "He couldn't get through the door."
 
-He heard that being passed on. There was a whispering, and a patter; there were other feet on the boards, coming up from all round. Somebody trod on somebody. They must all have been out of bed. They were crowded in behind that washstand, in their nightgowns, with their heads together over a pipe. He could feel them bump.
+He heard that being passed on. There was a whispering, and a patter; there were other feet on the boards, coming up from all round. Somebody trod on somebody else. They must all have been out of bed. They were crowded in behind that washstand, in their nightgowns, with their heads together over a pipe. He could feel them bump.
 
 "Is it the man?" said a girl's voice. It was Cecily's. It wasn't so very cool, up close. "The one that comes in when it's dark?"
 
@@ -88,15 +112,19 @@ He heard that being passed on. There was a whispering, and a patter; there were 
 
 "Ask him if we're going home."
 
-They'd all stopped breathing. He'd shut his eyes. He pressed his forehead to the lead.
+They all stopped breathing. He shut his eyes. He pressed his forehead to the lead.
 
-He could have told them that they were. It was true, for all he knew. The King had said so. He'd said it with his hand on his heart, and he had meant it. *That was settled.* They'd have their cart, and their red cushions. They would go up that green lane, past the gate, with everyone standing there. All the fourteen had to do was to kneel down first.
+He could have told them that they were. It was true, for all he knew. The King had said so. He'd said it with his hand on his heart, and he had meant it.
+
+*That was settled.* They'd have their cart, and their red cushions. They would go up that green lane, past the gate, with everyone standing there. All the fourteen had to do was to kneel down first.
 
 "I don't know," said Rusk. "I think so. There's some people coming to get you. They'll be here in the week. They're walking. There's Tobias, and he's got his boots on the right feet. There's Coll, and there's a big cross lady with a stick."
 
 "That's my *gran!*" said Davy.
 
-"They've got to do something first, that they don't like. It's hard. They're doing it so that you'll be all right. I expect that they'll be stood in a row, in their best things, and they won't look round. You might think that they're cross with you. They're not. They're only being careful." He had to stop there, and he swallowed. "You can wave at them all the same. They'll have seen it."
+"They've got to do something first, that they don't like. It's hard. They're doing it so that you'll be all right. I expect that they'll be stood in a row, in their best things, and they won't look round.
+
+"You might think that they're cross with you. They're not. They're only being careful." He had to stop there, and he swallowed. "You can wave at them all the same. They'll have seen it."
 
 Nobody said anything. A nose was blown.
 
@@ -106,7 +134,9 @@ Nobody said anything. A nose was blown.
 
 "But what are you *for?*"
 
-It was a very good question. He thought about it, with his cheek on the pipe. The tank gurgled. It was going to get light, before long. He was up under the roof of the King's house, with his arms round some plumbing; and there were nine hundred people down there on the straw, and fourteen up here in their nightshirts. He couldn't lift so much as one of them over a wall.
+It was a very good question. He thought about it, with his cheek on the pipe. The tank gurgled. It was going to get light, before long.
+
+He was up under the roof of the King's house, with his arms round some plumbing; and there were nine hundred people down there on the straw, and fourteen up here in their nightshirts. He couldn't lift so much as one of them over a wall.
 
 "I'm not really for anything," said Rusk. "I'm just on the other end."
 
@@ -118,7 +148,7 @@ They seemed to accept that. They were settling down. He heard a blanket being pu
 
 "*No*," they all said.
 
-He sat there, and listened to it. He was so far gone, with his chin on his knees, that he took no notice, at first, of the noise at the door. It was a key. It was going round very slowly, a hair at a time, as it does when somebody's got a cloth wrapped round it. There'd been two men out there. He couldn't hear them now.
+He sat there, and listened to it. He was so far gone, with his chin on his knees, that he took no notice, at first, of the noise at the door. A key was going round, very slowly, a hair at a time, as it does when somebody's got a cloth wrapped round it. There'd been two men out there. He couldn't hear them now.
 
 The handle dipped. A thin line of light came down the edge.
 

@@ -10,7 +10,7 @@ Their owner was in bed. You could hear him through the ceiling. He'd been got ou
 
 The breath went in and dragged and came out again. It had been the only sound in the house for a quarter of an hour.
 
-She'd got her back to him. She was doing something to the pot that had been done already.
+She had her back to him. She was doing something to the pot that had been done already.
 
 "He walked in," she said. "He walked in at that door at nine o'clock at night. I thought that he was dead. I thought, they've come to tell me, and they've sent *him*."
 
@@ -26,7 +26,7 @@ Then he got up. He'd have liked somebody to tell him how. He went round by the e
 
 It was a good deal later. There were two candles. She'd had the jar down, and the table was covered in peas.
 
-He had brought his list. He'd told it from the beginning, and she had moved them for him. She put Annis and Alder in the one saucer, and sat back, and looked at them, and made a noise like a kettle. She'd had to go out into the yard for a bit after Jenet. She'd put Marrit by the salt cellar, next to the space.
+He had brought his list. He'd told it from the beginning, and she had moved them for him. She put Annis and Alder in the one saucer, and sat back, and looked at them, and made a noise like a kettle. She'd had to go out into the yard for a bit after Jenet. She put Marrit by the salt cellar, next to the space.
 
 "He's having a baby. I mean that she is. It'll be here by now."
 
@@ -44,7 +44,7 @@ She had her chin on her fist. She was looking at one pea, that she'd rolled to t
 
 "No," said Rusk.
 
-She'd put a hand in her apron pocket. She undid the button. She'd drawn it out, and it was lying there on her palm; it had gone quite dark, and it had got a shine on it. She'd been carrying it about since the first night. She didn't put it with the others. She only showed it to him.
+She put a hand in her apron pocket. She undid the button. She drew it out, and it was lying there on her palm; it had gone quite dark, and it had got a shine on it. She'd been carrying it about since the first night. She didn't put it with the others. She only showed it to him.
 
 "He's in the ship," said Rusk. "It's all of those. There's a place that they send them from, and they're keeping people there now, till midsummer. I don't know if he... It was eight years ago. He'd have gone over the water."
 
@@ -70,7 +70,7 @@ She'd been wanting to ask that for some time. She was picking up peas, and dropp
 
 "He wrote it in the margin."
 
-She stared at him. Then she'd got up. She had gone over to the back door, and pulled the sack away from the bottom, and she stood there, with it open, and the wet black wind blowing in.
+She stared at him. Then she got up. She went over to the back door, and pulled the sack away from the bottom, and she stood there, with it open, and the wet black wind blowing in.
 
 It gave on the yard at the side, which was about as big as a cart. A bit of snow was left there, along by the wall, where the sun didn't get. The moon had come out.
 
@@ -78,13 +78,13 @@ It gave on the yard at the side, which was about as big as a cart. A bit of snow
 
 "I know. You told me about it a good deal."
 
-"I beat Dan Smith, and he was nineteen." She'd put out one bare foot. She had taken her shoe off. She'd set her toes on the edge of the snow, and curled them. "I've not even tried since I had Benno. I used to go out the back, when Dunn was on lates.
+"I beat Dan Smith, and he was nineteen." She put out one bare foot. She had taken her shoe off. She set her toes on the edge of the snow, and curled them. "I've not even tried since I had Benno. I used to go out the back, when Dunn was on lates.
 
 "I'd shut my eyes, and I'd get right up to it. And it was like striking a wet match. I used to come in, and be so horrible to everyone." She was talking faster. "It's stupid. I'm only going to... You're not to look."
 
 He turned his face to the stove.
 
-He could feel something. It was small, and it had a great deal of temper. It had come up on his left-hand side, as somebody sidles up to you at a fair. It wouldn't have asked for anything. It'd have died first. Only it was going to jump off a wall, and it'd like to know that there was somebody about.
+He could feel something. It was small, and it had a great deal of temper. It came up on his left-hand side, as somebody sidles up to you at a fair. It wouldn't have asked for anything. It'd have died first. Only it was going to jump off a wall, and it'd like to know that there was somebody about.
 
 He put his heels on the ground. He opened it an inch.
 
@@ -116,7 +116,7 @@ He gave her the tablecloth.
 
 "Mam's a wolf," said a voice.
 
-Benno was on the ladder. He'd got his nightshirt on. He was four, now. He'd stopped halfway, with his mouth wide open, holding on to the rung. He looked at her for some time, and then he looked at Rusk.
+Benno was on the ladder. He had his nightshirt on. He was four, now. He'd stopped halfway, with his mouth wide open, holding on to the rung. He looked at her for some time, and then he looked at Rusk.
 
 "Is she going to do it again?" he said.
 
@@ -130,13 +130,13 @@ They'd got him back to bed. She had washed. She was in Dunn's nightshirt, with a
 
 "Hm."
 
-He ought to be going. The ponies would be at the shoulder by first light. He'd got his coat on his knee. He was so comfortable, though. He had been putting off a thing for the whole of that evening, and it had got nearly to the point where you'd have to say it, or else go home without.
+He ought to be going. The ponies would be at the shoulder by first light. He had his coat on his knee. He was so comfortable, though. He had been putting off a thing for the whole of that evening, and it had got nearly to the point where you'd have to say it, or else go home without.
 
 "I want to ask you something," said Rusk. "It's daft. It was the day after you let us through. No, it was two days after. It'd be about half past four, it was just getting dark. I was on the river.
 
 "I'd got beaten. I was flat on my back. I'd stopped, it was all finished with, and I heard..." He put it down in front of her as carefully as he could. "You'd have been calling Benno."
 
-She'd lowered the cup.
+She lowered the cup.
 
 "You'll think I was off my head," he said. "It was a day's walk, it'd got a mountain in it. I know that it couldn't have been. I've told myself that. It's only, I'd like to know. What were you doing?"
 
@@ -146,7 +146,7 @@ It was a long while before she said anything. She was looking at the candle. The
 
 "I think so."
 
-"I went out on the step, and he was under the cart. I did it the once, and he never came. I was so tired. I'd been up two nights with those nails. And I'd got my mouth all ready to do it again." She had pulled the shawl up round her.
+"I went out on the step, and he was under the cart. I did it the once, and he never came. I was so tired. I'd been up two nights with those nails. And I'd got my mouth all ready to do it again." She pulled the shawl up round her.
 
 "There'd been horns. I'd been listening to them for the whole day, they'd gone right over to the north. And I thought, *That's for him. He's out there, that great long daft boy. He's sat behind a wood stack somewhere, and he thinks that nobody knows.*
 
@@ -160,8 +160,8 @@ They looked at each other across the table. It was very quiet. The sum was sitti
 
 *She was cut,* thought Rusk. *She was cut all the way through. I saw it done.* It had been snapped off, clean, at her end. He'd never thought of there being two. He'd never once asked himself what had happened to the other.
 
-They had stopped at twelve. He'd got two hundred and four bits of string, hanging out of him. He'd been trailing them about the roads for eight years.
+They had stopped at twelve. He had two hundred and four bits of string, hanging out of him. He'd been trailing them about the roads for eight years.
 
-"I used to count us, you know," said Ketta. She'd got very little voice. "At Oldroot, when it was supper. You'd hear your mam doing it, and I'd look up from the bellows, and count who had come in. Just to see." She put out one finger.
+"I used to count us, you know," said Ketta. She had very little voice. "At Oldroot, when it was supper. You'd hear your mam doing it, and I'd look up from the bellows, and count who had come in. Just to see." She put out one finger.
 
 There was a pea by itself in the middle of the table, a bit bigger than the others. She moved it, half an inch, until it was touching hers. "I did that, too," she told him. "On the step. I didn't mean to. I counted you."

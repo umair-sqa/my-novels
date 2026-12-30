@@ -20,10 +20,11 @@
 - The second battle is at a wall in Birk Dale. The outline had it in the throat again. Harrow has carts, and there is one road for carts.
 - Tolly's news in Chapter 48 was going to wait for Arc 3. He would have said it the moment Rusk blamed himself.
 
+## Tightened after Arc 3 was asked for (2026-12-30)
+
+The plot is the same. About 220 lines that said "he'd turned" or "she'd put down" now say "he turned" and "she put down". "He'd got" is down to about a quarter of what it was. In the battle, Chapters 60 to 64, some of the jokes are gone, and Lord Harrow has two moments that make him harder to like. The six Alphas with no names have them now, from Chapter 66 on.
+
 ## Still weak
 
-- **The narrator's manner.** The voice is wry and full of comparisons. It suits the villages. In Chapters 60 to 64 a cold reader may want fewer jokes.
-- **"He'd got" and "There was"** are still the commonest openings. It is a habit of the voice, and it is better than it was, but it isn't gone.
-- **Chapters 45 to 50** are one meeting after another. Each has its own trouble, but it is the slowest stretch.
-- **Lord Harrow** is easy to like. He has taken people from their homes for years, and Arc 3 shouldn't let him off.
-- **Six Alphas have no names.** They need them if they come to Highmark.
+- **Chapters 45 to 50** are one meeting after another. Each has its own trouble, but it is the slowest stretch. Cutting it would take a change to the plot.
+- **The narrator's manner.** Arc 2 is still wordier than Arc 1, and it leans on comparisons more.

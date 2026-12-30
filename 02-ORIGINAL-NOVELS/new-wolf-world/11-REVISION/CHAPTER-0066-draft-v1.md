@@ -18,6 +18,8 @@ Hild put it to her face.
 
 She stayed like that. Her shoulders rose, and held. Rusk had it all, every scrap of it, straight through the front of his jersey, and he dug his fingers into the turf and looked at the moss on Swinhope's stone.
 
+Somebody had thrown in a handful of daisies, to fill up the corners. They'd gone brown. Una Birk leaned over on her two sticks to see. She'd come with an axe in her belt, for whatever it was that might jump out, and she stood there with her hand on it, and looked at a child's hat, and had nothing to hit.
+
 "There's a card," said Teck, very low.
 
 ---
@@ -68,7 +70,9 @@ They were a long time finding their voices, and then they all found them.
 
 "We beat them! We beat two thousand of them, we walked that long streak of misery into the river! Let him come!"
 
-That was Tobias. He had scrambled up on a stone, with the firelight on his face, and there were plenty who shouted along with him. Osric of Withy was beating one fist into the other. Rusk stood in the middle with the card in his hand and got the whole of it in the chest. They were hot, and quick, and under the heat was a drop with no floor to it, and every one of them was standing with his back to that and yelling.
+That was Tobias. He had scrambled up on a stone, with the firelight on his face, and there were plenty who shouted along with him. Osric of Withy was beating one fist into the other.
+
+Rusk stood in the middle with the card in his hand and got the whole of it in the chest. They were hot, and quick, and under the heat was a drop with no floor to it, and every one of them was standing with his back to that and yelling.
 
 He caught hold of Teck's sleeve.
 
@@ -92,7 +96,9 @@ He hadn't raised his voice. The sad man from Long Tarn had sat down on the groun
 
 The fire nearest to him settled. He waited till it had finished.
 
-"There was a street behind the gate, and it had a street behind that. He just walked. You could see the roofs going down in front of him, one after another, like something under a cloth. It took about as long as it takes to eat an apple. When he came back he'd got plaster in his hair, and he was crying. He said that he'd *asked* them." Garrow looked round at the faces. "Harrow's a strong man. Put four of him in a sack, and it might come to one leg of the King."
+"There was a street behind the gate, and it had a street behind that. He just walked. You could see the roofs going down in front of him, one after another, like something under a cloth. It took about as long as it takes to eat an apple.
+
+"When he came back he'd got plaster in his hair, and he was crying. He said that he'd *asked* them." Garrow looked round at the faces. "Harrow's a strong man. Put four of him in a sack, and it might come to one leg of the King."
 
 Tobias had climbed down from the stone.
 
@@ -106,7 +112,7 @@ He'd held nine hundred, for a quarter of an hour, and it had torn something that
 
 He heard someone let out a breath, as you do when the tooth is finally out. Una Birk was tugging at a tuft of heather, and it came up by the root.
 
-"Then there isn't any..." said Maud Ferriby of Kettlewater. She was a stout, sensible person, with six grandchildren. She didn't finish. She had begun to look over her shoulder to where her own fire was. You could see children asleep there in a heap, under a cart cover, with their boots in a row.
+"Then there isn't any..." said Maud Ferriby of Kettlewater. She was a stout, sensible person, with six grandchildren. She didn't finish. She began to look over her shoulder to where her own fire was. You could see children asleep there in a heap, under a cart cover, with their boots in a row.
 
 All over the moor, people had started doing that.
 
@@ -128,7 +134,7 @@ It was in the left-hand flap, on the inside, where the mending was. The stitches
 
 She opened it. She turned it the right way up. She held it out to Rusk, at the end of her arm, without looking at him.
 
-It was a drawing. It had been done with a burnt stick. It had a beak, and a great many legs, and beside it stood a figure with no face. The figure was all skirt and arms, and it was much larger than anything else on the paper. It went right up to the edges.
+Somebody had drawn on it with a burnt stick. The thing had a beak, and a great many legs, and beside it stood a figure with no face. The figure was all skirt and arms, and it was much larger than anything else on the paper. It went right up to the edges.
 
 Underneath, somebody had tried to write. They'd been taught how, not long ago, and they had kept hold of that. The letters leaned on one another.
 

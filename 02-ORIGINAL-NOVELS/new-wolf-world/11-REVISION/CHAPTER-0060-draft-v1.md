@@ -6,7 +6,7 @@ You could see him quite plainly from the wall. They'd come up in the first light
 
 There were no drums. There were two thousand of them, and the only noise that they made was a sort of a creak. When it was all in order a man had come forward with the chair.
 
-He sat a hundred yards off, with a napkin at his neck. He was long and pale and going grey. He might have been waiting for a coach. He'd got green eyes. They weren't at all bright. They were the green that you see when you look down into a deep place, off a jetty.
+He sat a hundred yards off, with a napkin at his neck. He was long and pale and going grey. He might have been waiting for a coach. He had green eyes. They weren't at all bright. They were the green that you see when you look down into a deep place, off a jetty.
 
 "Isn't he going to read us something?" said Peter.
 
@@ -22,11 +22,11 @@ It was just as Garrow had said that it would be. They didn't waste a man on anyt
 
 There were thirteen narrow columns, and each of them came at one place, at a run, with its head down; and at each of those places, between a leather cap and a black apron, there was somebody with a hole in their ear who had got no spear, and was standing with his hands open.
 
-Rusk was at the one in the middle. He'd got the Fellside on his right, and Birkrigg on his left, and in between, where she had said that she'd be, he'd got Hild's elbow in his ribs. He'd put his heels down. He had thirteen ropes in his hands.
+Rusk was at the one in the middle. He had the Fellside on his right, and Birkrigg on his left, and in between, where she had said that she'd be, he'd got Hild's elbow in his ribs. He'd put his heels down. He had thirteen ropes in his hands.
 
 He felt it hit all thirteen of them at once.
 
-It was like being kicked by a horse in thirteen different places. He heard himself grunt. He'd got Teck, away on the far left, with his eyes shut, singing. He had Nan Tully, and Bartholomew, and the judge.
+It was like being kicked by a horse in thirteen different places. He heard himself grunt. He had Teck, away on the far left, with his eyes shut, singing. He had Nan Tully, and Bartholomew, and the judge.
 
 They'd been frightened out of their wits. They hadn't budged. They were gateposts. And through each of them there was a man leaning, and another man, and behind those there was the whole of a village with its feet dug in.
 
@@ -58,7 +58,7 @@ By noon there wasn't one of them on that wall who hadn't got a cut on him. There
 
 It came down the ropes. They had none of them warned him about that. He had thought it would only be the weight. When the Sledmoor man was hit, the stray who was next to him had felt it; and it had gone along, and got to Rusk, right under the ribs, so that he'd doubled over.
 
-He had thirteen people's worth of toothache. He'd got a broken arm that wasn't his. It was all coming in at the front. *Then you want to have the back one open,* he thought, and he straightened himself up. He let it go by.
+He had thirteen people's worth of toothache. He had a broken arm that wasn't his. It was all coming in at the front. *Then you want to have the back one open,* he thought, and he straightened himself up. He let it go by.
 
 "You're dropping your shoulder," said Hild.
 
@@ -66,17 +66,19 @@ He had thirteen people's worth of toothache. He'd got a broken arm that wasn't h
 
 "I didn't ask you. I'm telling you that you're dropping it."
 
-She'd got mud to the eyes. She'd been hit in the mouth with something, and it had split. She had held on to that hay fork as if it was a bread paddle since six o'clock that morning, and there were four or five of the King's men who would remember it. Every so often she'd shove him with her hip.
+She had mud to the eyes. She'd been hit in the mouth with something, and it had split. She had held on to that hay fork as if it was a bread paddle since six o'clock that morning, and there were four or five of the King's men who would remember it. Every so often she'd shove him with her hip.
 
-It had started to rain again. You'd hardly have known. They were as wet as they could be.
+It had started to rain again. You'd hardly have known. They couldn't have got any wetter.
 
 ---
 
 The light was going when he stood up.
 
-They'd all seen it. There was a hush, first of all. The orange ranks had drawn off a little way, and opened. He'd folded his napkin.
+They'd all seen it. There was a hush, first of all. The orange ranks had drawn off a little way, and opened. Lord Harrow folded his napkin.
 
-He had taken off his coat, and hung it over the back of the chair, and he came toward them, across a hundred yards of churned mud and bodies, stepping from one dry place to the next. He'd got quite good shoes on. He was turning back his cuffs.
+He took off his coat, and hung it over the back of the chair, and he came toward them, across a hundred yards of churned mud and bodies, stepping from one dry place to the next. He had quite good shoes on. He was turning back his cuffs.
+
+One of the dry places was a man from Scarth, lying on his face. Lord Harrow put a shoe in the middle of his back. It moved. He waited until it had stopped, and then he stepped off on the other side.
 
 He hadn't brought anybody with him.
 
@@ -92,7 +94,7 @@ He gave it a push.
 
 There was a noise like the end of a quarry. Rusk was in the air. He'd come down on his back, on top of somebody, and there were stones raining down all round him, big ones, thudding into the ground.
 
-When he'd got the mud out of his eyes there was a hole. You could have put a barn in it. Lord Harrow was standing in the middle of the hole and looking about him with mild interest.
+When he had the mud out of his eyes there was a hole. You could have put a barn in it. Lord Harrow was standing in the middle of the hole and looking about him with mild interest.
 
 "Now, who's in charge?" he said. It was a light, tired, pleasant sort of a voice.
 
@@ -100,7 +102,7 @@ They went for him.
 
 Nine or ten of them could still stand, and they all came. Coll was as black as a boot, and as big as a pony. Una Birk was next to him.
 
-Then it was sad old Garrow, and Magnus, who'd never been in a fight in his life; he'd lost his gold pin. The twins came in from both sides without making a sound. They were every one of them yellow. Any one of those could have picked up a loaded wagon.
+Then it was sad old Garrow, and Magnus, who'd never been in a fight in his life; he'd lost his gold pin. The twins came in from both sides without making a sound. They were every one of them yellow. Any of them could have picked up a loaded wagon.
 
 He swatted them. There isn't another word that you could use. He was a big grey wolf, all at once, with a narrow face, and he turned about in a circle, once, and there were people lying a long way off.
 
@@ -112,7 +114,7 @@ He'd changed back. He wasn't out of breath. He looked down at his shirt, and cli
 
 And nobody moved. They were standing there, with their forks. They had held off two thousand men since the sun came up, and they were holding still. You could feel the line. It hadn't broken. It was only that it had stopped knowing what to do. It was like a hand that's been stretched out over a fire.
 
-He'd started to walk. He strolled along the inside of the gap, looking at the strays, with his eyebrows up. When he got to Nan Tully he bent down to see her ear.
+He started to walk. He strolled along the inside of the gap, looking at the strays, with his eyebrows up. When he got to Nan Tully he bent down to see her ear.
 
 "How *very* interesting," he said.
 
@@ -122,7 +124,7 @@ It wasn't a loud one. It came from behind the wall, where the carts were. Four m
 
 "Young man," said Grandmother Pell.
 
-He'd turned round.
+He turned round.
 
 She hadn't got up. She couldn't have. She was sitting there among her shawls with the horn in her lap. The wind had got at her bonnet. She looked like something that you'd put out for the birds.
 
@@ -132,7 +134,7 @@ The rain, that had been missing him, had begun to fall on his shoulders.
 
 "You've got egg on your chin," said the old lady.
 
-It was so still that you could hear the umbrella dripping. He'd put his hand up to his face. He had done it before he could stop himself. He looked at his fingers.
+It was so still that you could hear the umbrella dripping. He put his hand up to his face. He had done it before he could stop himself. He looked at his fingers.
 
 It might have been a minute. He was a Lord. He had sixty thousand people in the hollow of his hand. He could have crossed that bit of mud in two strides, and he'd have had her head off like the top of the egg. He knew that. He was adding it up.
 
