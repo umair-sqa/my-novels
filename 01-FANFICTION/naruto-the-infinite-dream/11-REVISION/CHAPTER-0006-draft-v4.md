@@ -16,7 +16,7 @@ Madara had worked it out on the walk up from Sogen's lane, and then again in the
 
 Somebody laughed and turned it into a cough. Kagen did not laugh. He stood with his mouth a little open, and the flakes settled on his one ear.
 
-"A clan head doesn't walk guard."
+"A clan head doesn't take guard duty."
 
 "This one does."
 
