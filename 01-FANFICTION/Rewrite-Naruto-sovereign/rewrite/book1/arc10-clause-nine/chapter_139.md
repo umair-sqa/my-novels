@@ -8,7 +8,7 @@ Kenzō took the rock at late morning with the spear upright in the keeper's groo
 
 Noon heat baked the scarred face of the border marker. Cicadas screamed from the alder. Dust, goat, and boiled clinic cloth rode a low wind up the lane.
 
-Behind him the whole strip had come out. Whites stood in a loose ring. Marked folk sat mats and stools with rings pale in daylight. Children pressed to Akane's long-house step. Ukai held a tally slate. Mori kept the bench. Okabe waited with a blank sheet for a noon that had yet to earn ink.
+Behind him the whole strip had come out. Whites stood in a loose ring. Marked folk sat on mats and stools with rings pale in daylight. Children pressed to Akane's long-house step. Ukai held a tally slate. Mori kept the bench. Okabe waited with a blank sheet for a noon that had yet to earn ink.
 
 His right hand stayed clenched on the upward ring. Work in order. Stone. Lane. Marked bodies. Skin unbroken. Heir's spear until the keeper's body filled the rock.
 
@@ -42,7 +42,7 @@ Akane checked the long-house latch twice. Ren counted heads behind her. Natsu st
 
 He kept his voice level. Heirs who shouted at calendars lost rooms. He set his feet wider in the groove and kept the spear where a keeper would take it.
 
-The rider's brush scratched. Kenzō tracked the sound as he tracked a wire under a wall. Duties first. The pen was a boundary of polish pointed at their dirt.
+The rider's brush scratched. Kenzō tracked the sound as he tracked a wire under a wall. Duties first. Every time his men moved, the brush moved too.
 
 Okabe uncapped his brush, then capped it again. "I record the watch."
 
@@ -62,9 +62,9 @@ At the sealed well, a pair of Whites kept the bar without blinking. Kenzō count
 
 Jūgo shifted in the shade when a marked carter's stool scraped. Hisame's hand found Suzu's wrist before frost could climb. Suzu nodded once, raw hands hidden in her sleeves. The strip knew its habits now. Habits beat speeches.
 
-Kenzō checked the chalk line again. Homura's horse had drifted a half step closer. Hayato saw it too and planted a White between saddle and rock without a word. The rider wrote that as well.
+Kenzō checked the chalk line again. The rider's horse had drifted a half step closer. Hayato saw it too and planted a White between saddle and rock without a word. The rider wrote that as well.
 
-Akane's nine stayed behind the latch. Ren's count drifted through the cracked door once, soft as a habit. Natsu's caps clicked once and went still. The long house held its own boundary, and Kenzō left that boundary to Akane's fork.
+Akane kept the children back from the chalk. Ren's count drifted through the cracked door once, soft as a habit. Natsu's caps clicked once and went still. The long house held its own boundary, and Kenzō left that boundary to Akane's fork.
 
 Okabe finally wrote the rider's distance from the chalk in neat figures. Mori read the figures upside down from the bench and offered no comment. Ukai scrubbed a tally mark and rewrote it darker. Ordinary strip work under an extraordinary clock.
 

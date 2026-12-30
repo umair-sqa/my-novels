@@ -10,7 +10,7 @@ Shikamaru had been talking for an hour and ten minutes, and he hadn't said anyth
 
 A groan went along the table. It was a quarter past nine. The sun had got in at the high windows, and there was a smell of floor polish and hot wool.
 
-Eleven advisors sat with their chins in their hands. Koharu had closed her eyes. At the head, with no vote and nothing in front of him, Minato was sitting perfectly still with his palms on the wood, looking as interested as a man can.
+Fourteen advisors sat with their chins in their hands. Koharu had closed her eyes. At the head, with no vote and nothing in front of him, Minato was sitting perfectly still with his palms on the wood, looking as interested as a man can.
 
 "*The land and its neighbors agree that a goat which strays across the stone shall be returned within three days,*" Shikamaru read, "*and that no charge be made for grass eaten.* There's a footnote."
 
@@ -58,13 +58,13 @@ Homura's head came round slowly.
 
 "The motion calls the place vacant." Shikamaru bent down, and brought up from beside his chair a wooden box, and set it on the table. It was heavy.
 
-"It's a legal word. I looked it up. You can't declare a holding vacant in the Leaf until you've called the name of every person who might be living there, out loud, in open council, and waited to see if anybody answers. The Second wrote that. It was for houses, after the first war. There'd been some trouble with people coming home."
+"It's a legal word. I looked it up. You can't declare a holding vacant in the Leaf until you've called the name of every person who might be living there, out loud, in open council, and waited to see if anybody answers. The Second wrote that. It was for houses, during the first war. There'd been some trouble with people coming home."
 
 He took off the lid. It was full of slips of paper.
 
 "Who gave you those?" said Koharu. She had opened her eyes.
 
-"Kushina. She got them from the clerk down there. It's their roll." He took out the first slip and unfolded it, and smoothed it flat. "There are six hundred and twelve."
+"Kushina. She brought them back from her first visit. It's their roll." He took out the first slip and unfolded it, and smoothed it flat. "There are six hundred and twelve."
 
 There was a silence. Somebody at the end of the table began to laugh, and thought better of it.
 
@@ -80,13 +80,13 @@ He waited. He counted to five in his head. The clock ticked. Nobody in the counc
 
 It was meant to be a trick.
 
-He'd thought of it as sand in a gear. Five seconds each, six hundred and twelve; he had done the sum on the back of his hand. It would take him to noon with some to spare. He'd thought it would be dull. He had rather been looking forward to how dull it would be.
+He'd thought of it as sand in a gear. Five seconds waiting, eight more to unfold, read and set aside each slip. Six hundred and twelve; he had done the sum on the back of his hand. It would take him to noon with some to spare. He'd thought it would be dull. He had rather been looking forward to how dull it would be.
 
 "Asa," he read. "Seven. Lives with her mother. There's a drawing." He held it up. It might have been a dog. "No answer."
 
 What he hadn't allowed for was the clerk.
 
-The man wrote small and square, and he had put down whatever people told him. *Hisame. Fish.* No answer. *Jūgo. Asks first.* No answer. *Toma, of Little Crab, says he is only waiting for somebody. Has been told he may wait here.* No answer. *Kenzō, heir.* No answer. *Natsu. Would like it noted that he has forty-one bottle caps.*
+The man wrote small and square, and he had put down whatever people told him. *Hisame. Fish.* No answer. *Jūgo. Asks first.* No answer. *Mio, of Sand. Wants her pebble back after the vote.* No answer. *Kenzō, heir.* No answer. *Natsu. Would like it noted that he has forty-one bottle caps.*
 
 There was a pair of brothers who had put down the same bed. There was a man who had given his trade as *Late*. There was a family of five from Sand, and beside the smallest it said, *Has not decided on a name yet; ask again Tuesday.* There was a woman whose whole entry was *Cook. Do not let her tell you otherwise, she is very good.*
 
@@ -138,7 +138,7 @@ It went on getting hotter. Someone opened a shutter. Down in the yard the genin 
 
 He glanced up the table then, only for a second. Minato's hands had not moved from the wood. They weren't flat any more, though. He'd got hold of the edge.
 
-This man had been dead for seventeen years. He'd gone out one evening and left a son a day old, and he had missed the first word and the first tooth and all the rest of it. And two autumns ago somebody had stood in a field and called, and he had been one of those who answered. Shikamaru had forgotten that. People did. He was so ordinary about it.
+This man had been dead for seventeen years. He'd gone out one evening and left a son a day old, and he had missed the first word and the first tooth and all the rest of it. And two summers ago somebody had stood in a field and called, and he had been one of those who answered. Shikamaru had forgotten that. People did. He was so ordinary about it.
 
 He read the next few to the tabletop. It seemed rude to look at the head of it for a while.
 

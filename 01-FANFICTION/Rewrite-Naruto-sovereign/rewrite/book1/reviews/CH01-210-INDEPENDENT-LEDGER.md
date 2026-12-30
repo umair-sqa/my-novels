@@ -2,7 +2,7 @@
 
 PR #70 • Review suite 2.2.1 • 29 December 2026
 
-**1–110 ready for serial publication. Next full read starts at 135.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–110 received full independent reads at 59bd53a. Chapters 111–134 received full independent reads at a2fc127. Chapters 135–210 await review. No numerical gate certification. Earlier partial samples do not count toward coverage.
+**1–110 ready for serial publication. Next full read starts at 141.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–110 received full independent reads at 59bd53a. Chapters 111–134 received full independent reads at a2fc127. Chapters 135–140 received full independent reads at e0f5b7e. Chapters 141–210 await review. No numerical gate certification. Earlier partial samples do not count toward coverage.
 
 ## Arc 1
 
@@ -196,3 +196,18 @@ Three independent readers covered 111–118, 119–126 and 127–134. Other read
 | 132 | Haruka asks to be carried before asking to be left. Corrected Kirie’s sound cue, the initial border estimate and the request that leads to 135. |
 | 133 | Kenzō takes a stranger’s offered hand. Preserved forty north and one up. Fixed linked hands, ring geometry, night count and the marked kunai required for Kakashi’s first live interception. |
 | 134 | Kagami’s road gives Homura personal stakes under D-95. Distinguished the private jump report from the public packet, clarified the vote tally and corrected Shikamaru’s reply. |
+
+## Chapters 135–140 · 30 December 2026
+
+Three readers covered adjacent pairs with boundary checks through 141. The review packages and local shared power map were unavailable. Used repository review guidance, AU decisions and chapter evidence. Recheck the six chapters against the current packages and shared ability map when available, especially D-26 and D-89. Carry blood versus actual vision loss into 141.
+
+| Chapter | Assessment and action |
+|---|---|
+| 135 | Naruto chooses the road beside Sasuke. Aligned the summoning contract, footwear, August 28 pull and loss of the thread. |
+| 136 | Kushina recognizes Akane’s vigil and sends the fourth marked blade. Separated the two evening walks and counted Akane among the nine. |
+| 137 | Naruto stays beside Sasuke. Kept Kamui’s single exit and the fourth blade. Clarified failed crossings and clear sight after strain. |
+| 138 | The delaying tactic turns personal at roll call. Preserved Homura’s memory and aligned the 612 names, speaking time, fourteen votes and war chronology. |
+| 139 | Kenzō holds back to avoid claiming the stone. Reconciled the children’s positions and the rider’s horse. |
+| 140 | Shikamaru waits out the vote. Kept Minato’s recusal, matched the rider’s testimony and removed the annual reset. |
+
+Different readers checked the revised passages against the original scenes. Sasuke is named explicitly in the final sight check.

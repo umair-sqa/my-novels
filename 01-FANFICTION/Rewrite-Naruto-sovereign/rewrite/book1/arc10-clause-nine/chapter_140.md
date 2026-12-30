@@ -60,7 +60,7 @@ An advisor who owed Kushina a corridor flinch cleared his throat. "If the keeper
 
 Shikamaru picked a slip off the heap, and spoke to the room without rising.
 
-"Then we wait for the bell. If the stone is empty when it rings, Homura can read vacancy until his throat dries. If a body is there, the motion dies on the words he wrote himself. Angles matter. So does the hour he picked."
+"Then we wait for the bell. If the stone is empty when it rings, Homura can read vacancy until his throat dries. If the keeper is there, the motion dies on the words he wrote himself. Angles matter. So does the hour he picked."
 
 Homura's eyes narrowed a fraction. He sat. The packet stayed in his hands, edges aligned, ready.
 
@@ -124,7 +124,7 @@ Homura's packet twitched. Shikamaru's shoulders stayed down. He held out a hand.
 
 Shikamaru unfolded the strip. The rider's hand was neat, exact, the same hand that had taken Homura's bridle orders in the tower yard in August.
 
-*Stone at noon. Keeper present. Uchiha Sasuke on the rock with minutes left on the clock. Hatake arrived with him by marked jump. Heir held spear. Marked count unchanged. Strip held. Vacancy refused by the scene.*
+*Keeper on the stone before the bell. Still here.*
 
 Shikamaru read it twice, once for himself and once for the hall. Then he stood, slow, and set the strip on sheet one so Homura's own ink sat on Homura's own calendar.
 
@@ -160,7 +160,7 @@ He let that land. Advisors' eyes dropped to the strip.
 
 He sat. Hands flat again. Done.
 
-Shikamaru exhaled through his nose and left the packet open on the table for every eye that needed the angle. Sheet one. Rider strip. Failed motion. A win, the kind that bought a year and stole a nap.
+Shikamaru exhaled through his nose and left the packet open on the table for every eye that needed the angle. Sheet one. Rider strip. Failed motion. A win, the kind that cost him a nap.
 
 An aide whispered whether they should copy the rider's strip for the archive. Shikamaru nodded once.
 
@@ -172,4 +172,4 @@ One soft yes asked, thin, whether provisional ward language could still be debat
 
 Homura gathered his sheaf under one arm. He paused at the edge of the light from the shutters, brush case neat at his belt, and gave the room a thin smile that never reached his eyes.
 
-"Clause nine comes round every year, Nara. Next year I won't need a rider."
+"Clause nine still stands, Nara. Next time I won't need a rider."

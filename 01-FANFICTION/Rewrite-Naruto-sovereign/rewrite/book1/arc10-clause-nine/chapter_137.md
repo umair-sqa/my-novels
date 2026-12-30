@@ -14,7 +14,7 @@ His left eye still throbbed from the distant thread he had forced open three nig
 
 Naruto kept pace on his right, loud even when he tried to shut up. Breath punched out in short bursts. Pack straps slapped his chest.
 
-The farm village was days behind them now. Haruka was there, with Kirie and Toma, under a borrowed roof. Matron cord on Toma's palm. No spare breath for goodbyes that would slow the road.
+The farm village was days behind them now. They had left Haruka there with Kirie and Toma under a borrowed roof. Matron cord on Toma's palm. No spare breath for goodbyes that would slow the road.
 
 "Bridge by dawn if the map wasn't lying," Naruto said.
 
@@ -53,6 +53,12 @@ Sasuke's teeth locked. He scanned the near shore for a ford, a ferry post, a fal
 Water. Spray. A child's sandal snagged on a root.
 
 Empty posts. Frayed line too thin to trust.
+
+Naruto set one foot on the racing water. A spinning roof beam nearly took his knee off. He sprang back and drove both palms into the mud. A span of wood grew out over the flood. The bank sheared away under its roots.
+
+"Wings?"
+
+"Light up the whole valley and tell them which road to block?" Sasuke blinked spray from his eyes. He couldn't keep the far bank in sight long enough to pick a swap target.
 
 "Swim," Naruto said.
 
@@ -124,7 +130,7 @@ An hour of bank put them at a narrower throat where water climbed white over sub
 
 Sasuke checked the far bank for a path cut, a ferry hut, any post that still held cable. Spray answered him with wet noise and nothing else useful.
 
-Naruto kicked a stone into the flood. "I could make a bridge."
+Naruto kicked a stone into the flood. "I could try another bridge."
 
 "Out of what."
 
@@ -146,7 +152,7 @@ Naruto crouched, hauled, swore. The cable rose a handspan and fought him.
 
 "Help," he said.
 
-Sasuke took the line. Together they dragged until both boots slid. The cable climbed, showed a frayed core, and snapped back under with a slap that threw spray into their faces.
+Sasuke took the line. Together they dragged until their feet slid. The cable climbed, showed a frayed core, and snapped back under with a slap that threw spray into their faces.
 
 "Dead," Sasuke said.
 
@@ -168,7 +174,7 @@ Sasuke bared his teeth and ran the ridge line south, hunting a place the river f
 
 ---
 
-They found a fallen cedar jammed between two rocks in a side channel, water chewing both ends.
+They found a fallen cedar jammed across the whole stream where the banks pinched close, water chewing both ends.
 
 Naruto tested it with one foot. The trunk shuddered and held. Spray soaked the bark to ice-slick.
 
@@ -200,7 +206,7 @@ Cart ruts. Pine giving way to broader leaf. A village dog that barked twice and 
 
 Sasuke kept the pace until his lungs scraped and Naruto's chatter thinned to grunts. Somewhere behind the rain smell, woodsmoke said people still lived ordinary nights while Homura sharpened a motion in a hall that smelled of polish.
 
-Sasuke's left eye stayed darkish, useful for little more than smear and pain. The right tracked thin threads ahead: a sleeping barn, a shrine fox again, then something denser and wrong for a roadside ditch.
+Sasuke kept his left eye shut against the ache. When he blinked it open, every pine needle stood sharp in the rain. The right tracked thin threads ahead: a sleeping barn, a shrine fox again, then something denser and wrong for a roadside ditch.
 
 Chakra. Small. Familiar from the toad contract under Naruto's skin.
 
