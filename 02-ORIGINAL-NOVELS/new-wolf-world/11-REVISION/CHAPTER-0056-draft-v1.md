@@ -142,7 +142,7 @@ She'd lowered the cup.
 
 It was a long while before she said anything. She was looking at the candle. The grin had gone away. It had left something behind it that was younger, and not so sure.
 
-"It was a Tuesday," said Ketta.
+"It was a Monday," said Ketta.
 
 "I think so."
 

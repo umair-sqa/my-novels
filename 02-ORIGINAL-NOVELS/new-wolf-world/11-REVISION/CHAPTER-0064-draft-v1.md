@@ -1,0 +1,183 @@
+# Chapter 64: Pell's Chair
+
+Lord Harrow bent and picked the knife up out of the mud. He looked it over for chips.
+
+"That's never happened before," he said.
+
+He wasn't alarmed. He had stepped back, among his own men, and he was tapping the flat of the thing against his thumb nail. He was looking at the ring of people. He might have been looking at a horse. You could see him go over it, a leg at a time.
+
+"How many is that?" he asked the woman in the spectacles.
+
+"I'd have said three hundred, sir. Or a bit over."
+
+"There were nine, this morning. Then there's six hundred of them not in it." He'd turned his head. He was looking past the ring, over the broken wall, to where the carts were. "And two hundred and thirty of those have been sitting on the one egg," said Lord Harrow. "Well, now."
+
+He gave the knife back to her. He took off his waistcoat, and folded it. He handed that to somebody as well.
+
+---
+
+It was the right thing to do. Garrow said so afterward. He'd said it with his head in his hands. If you had a net, and there was a stone in it, then you went for the stone.
+
+They were on the far side of the gap. They had been there since first light. They'd not been cut; no cutter could get within ten yards of them. It was Three Barns.
+
+They were small, and brown, and rather shabby, and they hadn't got a hat between them that was worth looking at. They were standing in the wet grass, in four rows. In front of them there was a chair, with an umbrella.
+
+She was awake this time. She'd got her horn on her knee. Somebody had stuck a sprig of blackthorn in the neck of it. It was in flower.
+
+Rusk saw where the man was going. He'd shouted, and the ring had shouted too. They had started to run. They went all together, and it was like trying to run in a sack. There were three hundred of them, over dead ground, with their arms round each other. There was the whole of the King's guard in the road.
+
+He changed as he went. He didn't trouble to do it neatly. There was a shirt, and then there was a rag of it lying on the wall. He was as long as a hay cart.
+
+He was the colour of a wet slate. He came down off the stones onto the grass on the other side; and the green light went over all their faces, like the light you get under trees.
+
+She had said something to the four men.
+
+They'd looked at each other. The one with the beard shook his head. She said it again, and she had hit him with the horn. They bent down, two on each side. They got their arms behind her back.
+
+Grandmother Pell stood up.
+
+---
+
+She came to about the middle button of the man on her left.
+
+The shawls had slid off. She'd got on a black dress, with a brooch. She stood on the planks, in her felt slippers, with her toes turned a little out. She had one hand on somebody's sleeve. The wind was blowing her white hair straight up on end. He was coming toward her over the grass, and every time that his feet came down the umbrella jumped.
+
+She didn't lift a finger. She set down her heels.
+
+He stopped.
+
+It was as if he'd run into the side of a house. There was a thump that Rusk felt in the ground. All of the wet had flown up out of the grass, in a great sheet, and hung there. He'd got his head down.
+
+His back legs were driving. You could see the turf coming up in rolls. There were ten feet of clear air between his nose and the front of her dress, and he leaned on it, and it bent, like a bough, and it didn't break.
+
+There were two hundred and thirty behind her with their eyes shut. They'd none of them got hold of each other. They were standing with their hands at their sides, like people in church.
+
+"Hurry *up*!" Teck was sobbing. "Hurry up, hurry up, oh, come on..."
+
+They were stuck. There was a wall of shields. They'd got their shoulders to it, Magnus, and Joss, and a smith the size of a door; they were heaving, and it was going back, but it was only going by inches.
+
+She was holding a Lord. She'd got him there like a bull at a gate. She was eighty-one. Her lips had gone from blue to grey; and her eyes were as bright as a pair of new pins.
+
+He could see them from there. He wasn't close. It must have been fifty yards. And she had moved her head. She was looking about. She'd passed over the shields, and Magnus, and the boy.
+
+She'd found him. She looked at him just as she had over the top of a quilt.
+
+She raised up her eyebrows.
+
+*Yes,* Rusk told her. *I said so. I'm here.*
+
+She nodded, in a satisfied sort of way. She patted the sleeve that she had hold of.
+
+He knew it before anyone. He'd felt it, back in the spring, that there was an edge. He'd thought of the sea. It was so broad, and so quiet. It'd been there since before his mother was born.
+
+It had held up all those children. It simply went on out. It didn't hurry. There was a shore, that nobody had ever seen; it was shining; and there wasn't anything on it at all.
+
+The old lady sat down in her chair.
+
+And two hundred and thirty people dropped like stones.
+
+---
+
+There wasn't time to be afraid. He was sorry about that, when he thought it over. He would've liked to be able to say that he had been, and that he'd done it anyhow.
+
+He'd got three hundred. He'd got them all round him, with their weight on him, and he didn't let go of one. He only turned. He put out the other arm.
+
+*Here,* he said. *Over here. I've got you. She told me to.*
+
+He'd thought it would be like catching a wall. It was like catching children off a loft. They came down out of the dark with their hands out, one on top of another, howling; they'd never been let fall in their lives; they had no notion how you did it.
+
+There was a man with a cut on his thumb. There was the girl with the lamb. There was a big quiet woman of fifty, in the front row, down on her knees with her fists in the grass. It was her mother.
+
+He'd got them. It took him under the ribs like a cart. He felt something tear. *Bend your knees.* He bent them. *Let it go by. Breathe out.*
+
+He held.
+
+And they weren't on two sides of anything any more. There was the ring, and there were the brown people in the grass, and they'd both got hold of the same rope. It came up tight, with a crack.
+
+You could hear it go down the dale. There was a wall of shields in between them. It just seemed to come undone. There were men in orange sitting on the ground all over the place, with looks of great surprise.
+
+There was a grey wolf in the middle of it with his nose ten feet from a chair.
+
+He'd felt it stop. He had fallen forward, as you do when someone has opened a door that you were leaning on. He'd got one foot on the planks. He would have only had to put his head down. He looked at what was in the chair. He looked up.
+
+They had got up out of the grass. They were on both sides of him. They'd got hold of each other by now, by the hands, and the coats, and by the hair, and there was no end to them. The rest had come in.
+
+There was Hag End, and Scarth, all of that six hundred, they had seen it, and they came climbing over the stones with their arms out. *Have you got room? Is it all right if we...?* They'd made a lane. There was one person walking down it.
+
+He'd got his jersey hanging open, and a round white mark on his chest. He was covered in blue clay. He had no weapon. He had his eyes on Lord Harrow, and they were like two lamps.
+
+"You'd better go," said Rusk.
+
+It was an odd thing, he hadn't raised his voice. But they had all of them breathed in when he did.
+
+The wolf leaned on him.
+
+He'd been pushed by a woman with a pipe, on some old potato sacks, all through one winter. She had gone about it just the same way. It came at the front. It was a weight such as he'd never dreamed of, it was a quarry, it was sixty thousand people who had never been asked. He let it in.
+
+He looked about for where it would like to go. There were such a lot of them behind him. It went back, and back, from one to the next, and they each of them took a bit and passed it on; and it got to a lad on the end of the last row, who shifted his feet.
+
+There was nothing left of it.
+
+He took a step. It was like walking against a river. Nine hundred people had taken it with him. The wolf's feet were sliding. He had got his claws in, and they were leaving eight long furrows down the grass, and he was looking at that; he looked down at his own feet, first the one, and then the other.
+
+It took them nearly a quarter of an hour. They never touched him. They only walked. They walked him across the grass, and over what was left of the wall, and down the drove, where his table had been.
+
+Some of his men had stood aside to let him past. They'd put down their spears. They walked him in up to the knees; and it was brown, and icy, and it pulled.
+
+He was a man again. He was standing in the beck with his hair in his eyes. He was shaking all over. He seemed interested in that, too. He held up his hand and looked at it.
+
+"Well," said Lord Harrow. "I think that's probably enough."
+
+---
+
+Somebody brought him a blanket. It was one of theirs. He'd thanked them.
+
+"I shall have to tell him about you," he said to Rusk. He had come out onto the stones. They'd let him. They had let all of them go.
+
+He'd got no carts, and no straps, he couldn't have taken a village if you'd given it to him. "I don't care for it. I'd sooner have said that it was the weather. But there are forty of the grey ones who saw it."
+
+He was wringing out the tails of his shirt. "He isn't like me, you know. I only do it because it's got to be done, and I dislike a mess. *He* minds." He had thought about that. "I believe that he's always been afraid there might be one of you."
+
+He turned round, a little farther on, and looked back. He wasn't looking at Rusk.
+
+"What was her name?" he said.
+
+"Pell," said Rusk. "It's Grandmother Pell."
+
+"Three Barns," said Lord Harrow. "It's on the list. It said, *of no importance.*" He'd bowed again, right down, in the blanket, with his bare feet in the mud.
+
+They went off down the side of the water in the rain. There was one grey coat that had dropped behind the others. He kept on looking over his shoulder. He'd still got his gloves on.
+
+---
+
+He ought to have been able to put them down.
+
+It was over. They had started letting go. You could feel them getting up off him, by ones and twos, rather shy about it, like people who'd fallen asleep on somebody's shoulder. They were going back to their own. Coll had got his; Una Birk had got hers, and was swearing at them.
+
+There was a big woman of fifty who'd walked up to a chair in the rain. She'd put the shawl straight. She had stood there for a time with her hand on the back of it. And then she'd lifted up her head. It had come into her eyes, a small, clear yellow.
+
+She had the shoulders for it. They'd gone to her, all of them, like hens. *Thank you,* somebody said to him, as they went by. He'd got a cut thumb.
+
+He'd shut the door. He was so tired.
+
+It was still open.
+
+He tried it again. He gave it a good push. There wasn't any door. He'd had the thing off, and he'd thrown it away; there was only the hole. It was all coming in. It was nine hundred people, and they weren't leaning on him now, they weren't even thinking of him.
+
+There was somebody whose brother didn't know him. There was somebody hungry. There was a man with his leg off, over in Annis's tent. There were two people behind a cart who'd only met on Sunday, and he shouldn't have been there at all.
+
+He put his arms over his head. It made no odds.
+
+"Rusk?" said Teck. "What is it? Rusk?"
+
+"Can you make them be quiet?" said Rusk.
+
+"They're not *saying* anything," said Teck.
+
+He'd sat down on the grass, with his forehead on his knees. He stopped there. It got dark. Someone had put a coat round him. It would be better in the morning, they said. Hild had come and sat herself down on his left. She didn't speak. She hurt, all down one side, and he knew just where.
+
+They'd got the lamps lit. They were taking her home. He heard the wheels go by; it was four men, with a handcart, walking very slowly so as not to jolt it. He didn't look up.
+
+He had no need to. He could have pointed to each one of them. There was the man with the beard, and the big woman. There were the two hundred and thirty, going away up the hill.
+
+And at the front of it, wherever that cart went, there was a round, still, empty place, about the size of an old lady. You could have warmed your hands at it. He could still feel where she was.
