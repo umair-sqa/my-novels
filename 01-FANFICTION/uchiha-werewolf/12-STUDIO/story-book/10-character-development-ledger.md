@@ -74,3 +74,6 @@ Kaito: replicates, withholds, reports precisely (SITUATIONAL). Rei: dry question
 
 ## Chapter 8 verified observations
 Kaito: chooses a clean test on an unwilling subject (SITUATIONAL; line crossed knowingly). Nao: refuses to lie, corrects the book (CONFIRMED). Rei: reasons the pattern aloud (CONFIRMED). Genzō: silent at the naming (CONFIRMED). Masanori, Tadayoshi: baseline (CONFIRMED). Matches \`02\`.
+
+## Chapter 9 verified observations
+Kaito: coercion, named cowardice (SITUATIONAL). Nao: refusal and truth-telling (CONFIRMED). Rei: offers himself (CONFIRMED). Genzō: "Do not do it for us" (CONFIRMED). Masanori: chooses not to know (SITUATIONAL). Sōma: not asking (CONFIRMED). Matches \`02\`.

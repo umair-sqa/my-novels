@@ -33,3 +33,6 @@ M02: Iori's reconstruction of the night staff entries; the revised roster ending
 
 ## Chapter 8 motif evidence
 M02: the day book and Nao's correction of it; the notebook with a ruled empty line. M03: Moon #4 behind him, Moon #5 ahead. M04: the second cup left at the empty place. M05: cold chamber, lamp.
+
+## Chapter 9 motif evidence
+M02: the third empty cell and "Does not know" for the third time; Nao's correction in the dust. M03: Moon #5 seven days out. M04: the water jug set down. M05: one lamp, cold clay.

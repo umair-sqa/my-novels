@@ -1,9 +1,9 @@
 # 08 — Living state tracker
 
-Last Locked Chapter: 008 (end of Day 108). Release PENDING. Foundation v0.3 is the historical pre-chapter baseline; this file supersedes its initial state.
+Last Locked Chapter: 009 (end of Day 115). Release PENDING. Foundation v0.3 is the historical pre-chapter baseline; this file supersedes its initial state.
 
 ## 1. Clock
-Current: Day 108, night, shelter stair. Moon #5 is Day 121. Next admission (P4) is Day 109.
+Current: Day 115, night, kitchen above the shelter. Moon #5 is Day 121.
 
 | Chapter | In-world | Elapsed | Locations | Irreversible events |
 |---|---|---|---|---|
@@ -15,6 +15,7 @@ Current: Day 108, night, shelter stair. Moon #5 is Day 121. Next admission (P4) 
 | 6 | Day 63 to Day 67 | 5 days | Shelter, custody wing, reception hall, Masanori's desk | Anchor holds a minute on Moon #3; first Bite (Day 64, non-full-moon); count discrepancy; fever Days 64 to 67 |
 | 7 | Day 79 to Day 88 | 10 days | Third chamber, interview room, shelter, lane | Second Bite (Rei, Day 79); Pain Siphoning; Iori interview Day 83; Roar and the neighbour's dog Day 88 |
 | 8 | Day 96 to Day 108 | 13 days | Shelter, day wing, third chamber, Tadayoshi's house | Moon #4 survived (Day 91); Nao admitted Day 94, Bitten Day 101 (gold); Elder visit Day 106 |
+| 9 | Day 109 to Day 115 | 7 days | Reception, third chamber, lane, kitchen | Muro admitted Day 109, absent Day 111, dies Day 113; Nao turns blue; Masanori chooses not to ask |
 
 ## 2. Character status board
 | Person | Location | Condition | Knowledge / goal | Last seen |
@@ -24,7 +25,7 @@ Current: Day 108, night, shelter stair. Moon #5 is Day 121. Next admission (P4) 
 | Yui Amakawa | Medical Corps clinic | Baseline | Wrote "Fatigue after exertion. No findings." Noted slow pulse, high temperature, no wound where blood was reported | Ch3 |
 | Sōma | Holding block / lane | Baseline | Bout held Day 9; draw improved; asked whether to leave the Police for the patrols; told to wait out the review | Ch3 |
 | Genzō Kuroda (P1) | Shelter | Bitten Day 64; recovered; barred in | Knows he was changed by Kaito, a sickness that comes with the moon; counting the days since his unkept promise; no word for the creature | Ch7 |
-| Nao Furuya (P3) | Shelter | Bitten Day 101; gold at the peak; awake Day 104 | Honor-bound clerk; knows she was bitten without agreement; asks for her hearing and the corrected book | Ch8 |
+| Nao Furuya (P3) | Shelter | Blue eyes; has killed once at Kaito's direction | Honor-bound; will answer truthfully at her hearing; no longer uses his name | Ch9 |
 | Rei Senda (P2) | Shelter | Bitten Day 79; recovered by Day 82; blue eyes during fever | Skeptic; asks for evidence; knows Genzō was first; tested the ladder Day 88; no word for the creature | Ch7 |
 | Iori Kameda | Interview room at the block | Baseline | Review widened; knows three nights a month apart and the moon; "very honest or very practiced" | Ch7 |
 | Tadayoshi | His house | Baseline; MS haze unrevealed | Has the table measurement; noted Kaito's thinness and earth smell; game played Day 38 | Ch4 |
@@ -54,5 +55,6 @@ Reserve entry requires signing in and out at the South Gate register; an unsigne
 | LOOP-25 | Genzō's future in the shelter | Ch6 | High | Ch7 to Ch10 |
 | LOOP-29 | Kaito's night desk access ends Day 90 | Ch7 | High | Ch8 |
 | LOOP-30 | Iori's note: three nights a month apart match the moon | Ch7 | High | Ch8 to Ch11 |
-| LOOP-32 | Nao's refusal and her family in the east ward | Ch8 | High | Ch9 |
 | LOOP-33 | Elder misses the cup (vision) | Ch8 | Med | Ch12 |
+| LOOP-34 | Nao will tell the truth if asked at her hearing | Ch9 | High | Ch10 to Ch12 |
+| LOOP-35 | Third absence recorded in the book; Iori counting | Ch9 | High | Ch11 |

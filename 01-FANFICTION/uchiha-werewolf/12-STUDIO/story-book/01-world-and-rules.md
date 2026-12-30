@@ -196,3 +196,6 @@ Pain Siphoning observed: drawn by touch from a feverish Bitten person; cold flow
 ## Chapter 8 world additions (Agent 07)
 Gold eyes appear at the peak of the fever in an unblooded subject (Nao); blue in killers. Moon #4 passed with three wolves; the double door split but held. Elder states crimson without marks is not the clan eye.
 * AF-07 (extended): Nao Furuya rendered female. AF-08: Elder's statement about the clan eye. Awaiting author confirmation.
+
+## Chapter 9 world additions (Agent 07)
+A direct killing by a gold Beta turns the eyes blue; coercion does not change the colour. Daichi Muro (P4) is never bitten and dies Day 113. Masanori chooses not to ask. AF-09: Kaito's reason for not killing himself (unknown effect on an Anchor holder) awaits author confirmation.

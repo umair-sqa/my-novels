@@ -41,3 +41,4 @@ R01: physical moon schedule seen, meaning unknown; odd sound/pulse only. R07: in
 * Ch6 update: R03 PLANTED: a killer's eyes are blue in the fever; Kaito does not link blue to killing and reads it through the blue-eyed telling. R04 PLANTED: the bond anomaly (second pulse). Kaito's Bite works off the full moon. Who knows what: Genzō knows he was changed and has no word for it.
 * Ch7 update: R03 PLANTED again (blue on a second killer, still unlinked). R04 PLANTED (two bond pulses). R05 clue: three wolves, no Anchor for two. Iori now holds the moon pattern (three nights a month apart) without understanding it.
 * Ch8 update: R02 PLANTED (Elder: crimson without marks is not the clan eye). R03 PLANTED (gold on an unblooded subject; blue on two killers; Kaito's working model, kill rule not yet tested). R06 PLANT (Elder misses the cup).
+* Ch9 update: R03 CONFIRMED to Kaito: a direct killing turns gold to blue, coercion does not matter. R02 unresolved.
