@@ -1,6 +1,6 @@
 # Chapter 1: Buried Today
 
-There was still earth under his nails.
+There was still mud under his nails.
 
 Madara sat on the floor of his brother's room with his back against the wall and worked at it with his thumb. He could not see it. He could feel it, a hard little line under each nail, and when he brought his hand near his face he could smell it. Clay and wet roots.
 
