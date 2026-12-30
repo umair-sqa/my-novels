@@ -25,3 +25,4 @@ Yui Amakawa: professional, cautious. She holds a written clean finding on Kaito 
 * Ch5: Masanori suspects a pattern but accepts a written statement. Kaito refused to name Tadayoshi as cover. First contact Kaito and Genzō through the cell grill.
 * Ch6: Kaito holds Genzō against his will; Genzō's bargain (news of his brother) is unkept. Masanori has written "Does not know" and is now complicit by omission only if he chooses to be; he has not decided. Sōma is frightened.
 * Ch7: Rei cross-examines Kaito; Genzō keeps the account of the unkept promise. Iori Kameda and Kaito adversarial but procedurally fair. Masanori has ended Kaito's night access and is undecided.
+* Ch8: Nao refuses to lie even for a shorter hold; Kaito bites her without agreement and she says so twice. Rei reasons the colour pattern aloud. Masanori corrects the day book.

@@ -192,3 +192,7 @@ A Bite works on a night two days past the full moon (Day 64). The bitten person 
 ## Chapter 7 world additions (Agent 07)
 Pain Siphoning observed: drawn by touch from a feverish Bitten person; cold flow; dark lines up Kaito's forearm; tremor the next day. Roar observed: a raised voice from Kaito forces both Betas to their knees with claws and teeth out at a few paces. Second Bite (Day 79) repeats the pattern: fever three days, blue eyes at peak, black afterward. Review: scope widened after a second absence; every night staff entry since Day 57 to be reconstructed; interview room off the reception hall.
 * AF-06: Pain Siphoning and Roar appear without trained control. AF-07: Rei Senda rendered male. Awaiting author confirmation.
+
+## Chapter 8 world additions (Agent 07)
+Gold eyes appear at the peak of the fever in an unblooded subject (Nao); blue in killers. Moon #4 passed with three wolves; the double door split but held. Elder states crimson without marks is not the clan eye.
+* AF-07 (extended): Nao Furuya rendered female. AF-08: Elder's statement about the clan eye. Awaiting author confirmation.

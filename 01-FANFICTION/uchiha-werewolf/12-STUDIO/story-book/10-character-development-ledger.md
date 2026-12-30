@@ -71,3 +71,6 @@ Kaito: builds a flawed argument and makes the choice anyway (SITUATIONAL; moral 
 
 ## Chapter 7 verified observations
 Kaito: replicates, withholds, reports precisely (SITUATIONAL). Rei: dry questions, folds a scrap (CONFIRMED). Genzō: names the promise (CONFIRMED). Iori: reads for the figure that does not add up (CONFIRMED). Masanori: ends the night access (CONFIRMED). Matches `02`.
+
+## Chapter 8 verified observations
+Kaito: chooses a clean test on an unwilling subject (SITUATIONAL; line crossed knowingly). Nao: refuses to lie, corrects the book (CONFIRMED). Rei: reasons the pattern aloud (CONFIRMED). Genzō: silent at the naming (CONFIRMED). Masanori, Tadayoshi: baseline (CONFIRMED). Matches \`02\`.

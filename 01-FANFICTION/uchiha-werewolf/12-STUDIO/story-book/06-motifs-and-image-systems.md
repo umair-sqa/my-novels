@@ -30,3 +30,6 @@ M02: the count and the ledger gap; "Does not know" in Masanori's margin. M03: Mo
 
 ## Chapter 7 motif evidence
 M02: Iori's reconstruction of the night staff entries; the revised roster ending Kaito's night access; the scrap of cloth folded and set down. M03: the circled moon three days away. M04: no Anchor to give the captives. M05: the cold basin, the lamp, the ink-lined arm.
+
+## Chapter 8 motif evidence
+M02: the day book and Nao's correction of it; the notebook with a ruled empty line. M03: Moon #4 behind him, Moon #5 ahead. M04: the second cup left at the empty place. M05: cold chamber, lamp.
