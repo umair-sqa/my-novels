@@ -27,6 +27,7 @@
 | **The One Howl** and **Rusk feeling people without an oath.** Umair, 2026-12-30: "Does not matter, later" | Before Arc 2 is outlined. Arc 1 works either way |
 | **The reworked last arc.** With the white wolf gone, Odran is the last enemy. See Arcs 8 and 9 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) | Before Book 3. It can change until then |
 | **Deaths** after the backstory: Brannoc, Marl, Lennart, Odran | Before each arc is outlined |
+| **Which Chapter 1:** v1, or v2 made with his Novel Writing Studio | Before Chapter 2 |
 | **The Arc 1 outline** in [06-FULL-OUTLINE.md](06-FULL-OUTLINE.md). He sent the contract when asked whether to draft Chapter 1 from it, so Chapter 1 is drafted. He hasn't commented on the other 29 | Before Chapter 2 |
 
 ## Defaults used in the plan

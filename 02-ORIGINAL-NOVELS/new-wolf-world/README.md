@@ -21,7 +21,7 @@ This folder is a new original novel. The lead is Rusk, a packless carrier lookin
 - [Characters and backstory](04-CHARACTERS.md) (lead approved, the rest proposed)
 - [Arc plan](05-STORY-STRUCTURE.md) (proposed)
 - [Arc 1, chapter by chapter](06-FULL-OUTLINE.md) (proposed)
-- [Chapter 1 draft](11-REVISION/CHAPTER-0001-draft-v1.md), its [plan](11-REVISION/CHAPTER-0001-plan.md) and [report](11-REVISION/CHAPTER-0001-report-v1.md)
+- Chapter 1, two versions for Umair to choose from: [v1](11-REVISION/CHAPTER-0001-draft-v1.md) and [v2, made with his studio](11-REVISION/CHAPTER-0001-draft-v2.md). See the [plan](11-REVISION/CHAPTER-0001-plan.md), [report v1](11-REVISION/CHAPTER-0001-report-v1.md) and [report v2](11-REVISION/CHAPTER-0001-report-v2.md)
 - [Origin, world and the DreamwildWorld videos](09-RESEARCH/ORIGIN-AND-VIDEOS.md) (what exists and how it fits)
 
 Nothing is in `07-CHAPTERS/` yet. Only author-approved details become canon. Do not invent names or fill open questions as settled fact.
