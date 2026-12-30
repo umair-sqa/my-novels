@@ -50,6 +50,19 @@ Umair said "Write Arc 3". Tell Claude to change any of these.
 - Oldroot: 45 of the 204 are accounted for. 159 are over the water.
 - The howl is cleared from Rusk's name, and he still can't howl. That waits for Arc 6.
 
+## Decided by Claude while building the studio files
+
+Umair asked "Can we get this for this novel?" about a review of the studio integration. The files are in [12-STUDIO](12-STUDIO/README.md). These choices came with them. Tell Claude to change any of these.
+
+- **Hessa's bargain.** She asked for one life because only one son was going to be killed. Ivo had been cut and had a number in the list. Ansel had none, so he could be left out of it. She gave her word to the officer that night and said the oath to the King's face a day or two later. The backstory that Umair approved stays as it is.
+- **Ferris.** The King's messenger who ate at their table and the officer who let Ansel go are one man. He had shaved off his beard. It is in Chapters 5 and 99.
+- **Strength adds, and an oath held tight gives very little.** A person who offers freely gives nearly all they have. That is why Pell can stop a Lord with 230 people, and why a King with 400,000 is only a King. It is also how the first World Wolf is made in Arc 9.
+- **A rank is a proven ceiling.** Food, sleep and wounds decide what somebody can do tonight.
+- **Violet is a children's joke.** Everyone knows a skipping rhyme that ends on it. It is in Chapters 10 and 81.
+- **The size of the world.** Umair's 48,000 cities stands. Most of them are small. The guess of 935 million people is dropped.
+- **The weavers have a daughter, Rose,** who went over the water at twelve. Bettany remembers her loom, and not her. It is in Chapter 78.
+- **The contract has no exceptions.** The review suggested a way to allow a few. It is written down in 12-STUDIO/README.md, section 6, and it isn't in force unless Umair says so.
+
 ## Title check (2026-12-30)
 
 - **Rules:** nothing found in WebNovel's public author pages forbids it. An editor says the title is the first thing they look at and that it "needs to be engaging". WebNovel's own publishing guide says the title can't be changed once a contract has been offered, so it has to be right before applying.
@@ -62,6 +75,7 @@ Umair said "Write Arc 3". Tell Claude to change any of these.
 
 | Question | When it is needed |
 |---|---|
+| **Exceptions to the writing contract.** Three rules could bend now and then, each time with a written reason. See [12-STUDIO, section 6](12-STUDIO/README.md) | Any time. Until then the contract holds as it is |
 | **The reworked last arc.** With the white wolf gone, Odran is the last enemy. See Arcs 8 and 9 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) | Before Book 3. It can change until then |
 | **Deaths** after the backstory: Marl, Lennart, Odran | Before each arc is outlined |
 

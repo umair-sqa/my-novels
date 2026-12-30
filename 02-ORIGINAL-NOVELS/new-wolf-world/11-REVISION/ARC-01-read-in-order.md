@@ -1,6 +1,6 @@
 # New Wolf World: The Packless Wolf
 
-Arc 1, The Stray. Chapters 1 to 30, first full draft, joined for reading. The chapter files in this folder are the originals.
+Arc 1, The Stray. Chapters 1 to 30, joined for reading from the current version of each chapter. The chapter files in this folder are the originals.
 
 
 ## Chapter 1: The Box
@@ -917,7 +917,9 @@ The big hand was on the back of his neck again. It steered him round. The sergea
 
 An officer came out of it.
 
-It was the one from the horse, the one who had done the reading. He was pulling on a pair of very good gloves. He stood in the doorway, and he studied Ansel for some time, from the boots up, like a man who has paid too much for a horse.
+It was the one from the horse, the one who had done the reading. He'd had a scarf up to his eyes all night, and it had come down. He had shaved off a beard, and not long ago. His chin was as white as an egg. Ansel had an idea that he ought to know him, and couldn't get hold of the end of it.
+
+The officer was pulling on a pair of very good gloves. He stood in the doorway, and he studied Ansel for some time, from the boots up, like a man who has paid too much for a horse.
 
 "Not this one," he said.
 
@@ -1077,7 +1079,7 @@ He counted the money out himself. He did it slowly, in one pile, and squared off
 
 "It's five minutes from the gate, with a box. I've had it timed." Berrand pushed the pile across the desk with one finger. "You'll find I'm never out. I'd have liked to pay you the other half. I'd set it aside. It upsets the page."
 
-Rusk took the money. His hand was quite steady now. He was pleased with it.
+Rusk took the money. His hand was quite steady now. He held it out in front of him a little longer than he needed to.
 
 He wanted to be out of this room so much that the soles of his feet hurt. He wanted to be a long way down a road, in the dark, on four legs, with nothing on his back. He could be at the wall in ten minutes. He could be over the ridge by midnight.
 
@@ -1567,7 +1569,7 @@ The hens muttered behind the wall. Rusk broke the last of the cheese and gave hi
 
 ---
 
-They tried it all that afternoon. Teck changed, and stood in the road with his ears flat, quivering, and burst into a gallop, and fell over. He did it again. The third time, he held it at a walk as far as a bridge, and he was so pleased that he barked, and it went off.
+They tried it all that afternoon. Teck changed, and stood in the road with his ears flat, quivering, and burst into a gallop, and fell over. He did it again. The third time, he held it at a walk as far as a bridge. He opened his mouth to tell somebody, and barked, and it went off.
 
 "A quarter of an hour!" he yelled. "Did you count? Was that a quarter of an hour?"
 
@@ -1665,7 +1667,18 @@ Teck had the egg in his mouth, shell and all. "Four," he said round it.
 
 Nobody said anything.
 
-"It's an old one," Josper admitted. "They like it in the south." He settled himself, and the sacks creaked. "My little girl asked me that. She said, 'Dada, are there any that don't change back?' I said, what do you mean?
+"It's an old one," Josper admitted. "They like it in the south." He settled himself, and the sacks creaked. "My girls have got a new one. They skip to it." He beat time with the eggshell, on his knee.
+
+"*Red's for the kitchen, orange the gate,  
+Yellow's for somebody making you wait.  
+Green's for a lord, and blue's for a king.  
+Indigo's over the water. Swing!  
+Violet, violet, who's been that?  
+Nobody! Nobody! Put on your hat.*"
+
+"And then you jump out," said Teck, with his mouth full. "We had that. Ours was, 'Nobody, nobody, bell the cat.'"
+
+"There's no such thing as violet, of course," said Josper. "It's so as it'll rhyme. The little one asked me something else. She said, 'Dada, are there any that don't change back?' I said, what do you mean?
 
 "'Any that are just wolves,' she said. 'All the time. That live in the woods, like badgers.' I laughed till I had to sit down.
 
@@ -3155,7 +3168,7 @@ She had squatted down. All at once there was a good deal more of her in the open
 
 She had her back to them. She was looking closely at the edge of the ice, where it was all smashed, and where a kind of wide smear came up out of it across the mud. Someone had scattered pebbles on that. They'd done it in the dark, and in a hurry, and they had scattered them rather too evenly, the way that you'd put currants on a bun.
 
-It had looked all right at five in the morning. Teck had been proud of it. He'd done it on his hands and knees, by feel, walking backward, flinging them out of his hat like a man sowing barley.
+It had looked all right at five in the morning. Teck had stood back to look at it. He'd done it on his hands and knees, by feel, walking backward, flinging them out of his hat like a man sowing barley.
 
 Rusk watched her see it.
 
@@ -4445,7 +4458,7 @@ The key turned.
 
 ## Chapter 26: The Deep Level
 
-They had counted a hundred and ninety props, and passed eight chalk fish, before Teck told them that he was afraid of the dark.
+They had counted a hundred and ninety props, and passed eight chalk fish, before Teck told them that he didn't like the dark. He told it to the lamp.
 
 He didn't put it like that. He had been walking in the middle, with one hand on Marl's shoulder and the other one wound into the tail of Rusk's coat. He'd been singing. It was the ladle song, and he had got the words wrong.
 

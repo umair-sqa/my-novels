@@ -129,10 +129,10 @@
     },
     {
       "projectId": "new-wolf-world",
-      "title": "Untitled (working name: new-wolf-world)",
+      "title": "New Wolf World: The Packless Wolf",
       "type": "original",
-      "status": "worldbuilding",
-      "genre": "TBD",
+      "status": "drafting",
+      "genre": "Werewolf progression fantasy",
       "path": "02-ORIGINAL-NOVELS/new-wolf-world",
       "manifest": "02-ORIGINAL-NOVELS/new-wolf-world/project.json",
       "legacyFolderSlug": "new-wolf-world",

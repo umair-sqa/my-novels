@@ -1,0 +1,128 @@
+# Antagonists and Factions
+
+Nobody here waits for Rusk to turn up. Each of them wants something, is already doing it, and changes their plan when it goes wrong.
+
+## Who is the enemy, and of what kind
+
+| Kind | Who | Where |
+|---|---|---|
+| Of the whole series | **Odran** of Meridian | His seal is in 15. His envoy is in 74 to 98. In person from Arc 5 |
+| Of Book 1 | **Brannoc** | Orders in Arc 1, reach in Arc 2, in person in Arc 3 |
+| Of an arc | 1: **Sorrel**, an honest hunter, and **Berrand**. 2: **Lord Harrow**. 3: Brannoc. 4: the fleet, and two Kings who won't share a left flank. 5: comfort. 6: Odran. 7: the hunger lords. 8: three Emperors, then Odran. 9: Odran |
+| Political | The six Lords who knelt again. Free Kings who would sell each other. The two other Emperors |
+| Of ideas | **Madam Tell** and Odran: nobody should be lonely, so nobody should be let out. Brannoc: it is one in a hundred |
+| The system | The King's law on strays, the duty, the register, the sledges, tight oaths and the thinning. It works without a villain |
+| The world | Winter, hunger, the sea, a crowd |
+
+## Odran
+
+| | |
+|---|---|
+| Wants | One pack under one will, so that there is never another war. To hold violet long enough to do it |
+| Believes | People choose war when they are left to choose. He saw his whole family die of it |
+| Is right about | Strays shouldn't exist. Children shouldn't eat grass. Free Kings do sell their people |
+| Is wrong about | Why it doesn't hold. He has counted people for thirty years, and he has never counted how they are held |
+| Has | Seven kingdoms, 60 million people, 80 ships in one fleet, granaries, schools, cutters, clerks who write everything down. He is also liked |
+| Lacks | Anyone who tells him no. Trust in the other two Emperors. Time: he is 60 and the thinning gets worse each year |
+| Knows about Rusk | Up to April: only that there might be one some day. From April: Harrow's report, sold on by Brannoc to Tell. From July: Tell's own account, with "ask them" in it |
+| Contradiction | He keeps his word and hates force, and his peace is made of forced oaths. He has the thinning figures in a drawer |
+| When it goes wrong | He isn't angry. He asks what was learned, and he changes the plan the same day |
+
+### His plan, book by book
+
+| Step | What he does | What stops it | What he does instead |
+|---|---|---|---|
+| Before the story | Buys cut people from free Kings. It is cheaper than war, and it rots the Kings | Oath Day. The seller is dead and the ship comes home empty | Goes to get them himself |
+| **Arc 4** | Lands "to restore order", with bread. He wants the harbour, the strait, and Rusk alive. He puts his newest people in the front rank, because they swim worst and he doesn't know their names yet | Roe, Ulla's ice ships, and six hundred people who should have been left behind | A truce. He has lost a harbour and learned that Rusk goes back for people. That is worth more |
+| **Arc 5** | Lets him walk through the whole empire and see it. Nothing is hidden, and that is the trap. Offers all 204 for one oath | The oath slides off | "You were left open." He has found a door |
+| **Arc 6** | Tries "asking", in his own way: he asks people who can't afford to say no. Then he pulls a million through Rusk on Oath Day | Rusk opens it outward | He loses nearly everything in nine heartbeats. He is the only person alive who felt where it came from |
+| **Arc 7** | Off the page. Feeds people. Swears whoever comes. Writes two honest letters to two Emperors | Nothing. It works | |
+| **Arc 8** | Leads the alliance until the others go home, then turns it toward the tree | Nobody. He wins | Violet, borrowed |
+| **Arc 9** | Governs the world. It goes thin under him | People who are asked, and may refuse | |
+
+**He mustn't become a fool or a brute in Book 3.** In Arc 9 he is still courteous, and he is horrified by what he is doing, and he can't put it down. That is Brannoc's roof again, with the whole world on the strings.
+
+## Brannoc
+
+| | |
+|---|---|
+| Wants | To be the door that never opens. To be allowed to come down |
+| Has | Twelve Lords, two thousand soldiers, forty lent cutters, Tolbridge, the book, and his own charm |
+| Plan | Pay a few hundred a year. Take them from places with no oath. Never let the Lords find out |
+| Setbacks | 14 to 17: a page is stolen. He moves the books and doubles the guard. 39 to 41: Fellside saves most of its people. He sends Harrow with an army. 64: the army walks home. He takes hostages instead. 85: Rusk can't be cut or sworn. He makes an offer. 92: the gate opens. He asks them to choose him, and half do |
+| Undone by | Twenty-six years of holding too tight, his own courtesy at noon, and the man who tidied up after him |
+
+### What his death leaves behind
+
+1. **Nobody holds the harbour.** Lady Quarle has a tower, a chain of beacons and about a third of the men it needs.
+2. **Meridian isn't paid.** The bargain that kept eighty ships away ended with him.
+3. **The kingdom is in two halves.** Five Lords stood up and six knelt again after the Breath. The six aren't villains. They are frightened.
+4. **People swore to nobody, or to him, and he is dead.** Highmark finds out in 100 that a street can hold itself. The country towns haven't found out yet.
+5. **The books are public.** Four thousand families can look somebody up. Some of the names who signed are neighbours. There was a hanging in the first night (98).
+6. **Forty cutters went home** to a man who will ask them good questions.
+7. **Strays carried the day.** The old law on them hasn't been struck out. It will be the first test of whoever sits at that table.
+8. **Some people miss him.** They were safe, and nobody told them the price.
+9. **Six other Kings** have learned that a Lord killed a King and got breakfast for it.
+10. **Harrow is out on the road with the books**, village by village, and he is the only one who knows where everything was kept.
+
+Each arc of Book 2 has to use at least two of these.
+
+## Lord Harrow
+
+| | |
+|---|---|
+| Wants | Order. Later, an end to it |
+| Did | 31 villages. The straps for Oldroot, though he had a cold that week |
+| Off the page in Book 2 | Walks with Harris and the red books. Oldroot and the tree first. Then the villages, in order. In some they shut the door. In one they make him stay the winter |
+| Comes back | Arc 7, at Oldroot, with one book left. He is the first person to tell Rusk that the tree is warm |
+
+## Madam Tell
+
+She is the best argument on Odran's side, and she is honest. She goes home in June with an empty ship, forty cutters and two words in a notebook. **Off the page:** she tells Odran the truth, all of it. He takes the two words and misses the point, and she sees that he has. By Arc 5 she has begun to ask people at her desk whether they'd like to be sworn, and some of them say no, and she doesn't report it.
+
+## The free Kings of Carrow
+
+There are seven, with Stennet. Their alliance is the main reason that no empire holds this continent, and they don't like one another.
+
+| Who | What they want |
+|---|---|
+| **Tamsin Roe**, head of the alliance | To hold the strait, with anybody, by any means that she can admit to |
+| Stennet's empty chair | Bastin wants a committee. Quarle wants soldiers |
+| Two who quarrel over the left flank | Each would rather lose than owe the other. They get names in the Arc 4 outline |
+| Two who will send letters | They'll come if it looks like winning |
+| One who has been selling as well | Roe suspects it. Finding out who is a thread for Arc 4 |
+
+**Ulla** isn't one of them. She is King on the ice, and she comes late.
+
+## Who stands where on June 23
+
+| | Highmark | The fourteen | Meridian | Roe | The strays |
+|---|---|---|---|---|---|
+| **Five Lords** | Hold it by day | Shy respect | At war, from the autumn | They answer her call | Embarrassed |
+| **Six Lords** | Afraid of it | Blame them | Would deal | Will wait and see | Would bring the old law back |
+| **The fourteen** | Guests | Allies who argue | Never | Have never met a King who asked | Family |
+| **The strays** | The other half of the net | A fire of their own | Curious. There are no strays there | She wants them as runners | |
+| **Meridian** | A house with the door open | Hadn't noticed them. Has now | | Respects her | Offers them all a bed, and means it |
+
+## What each side was doing while Rusk was somewhere else
+
+| Day | Rusk | Everybody else |
+|---|---|---|
+| Eight years ago, Oct 2 | Trying to howl behind a goat shed | Brannoc writes the order. Ferris asks to be excused |
+| 1 to 9 | Grayle, snowed in | Berrand writes to Pym. The King's books are called for, because Meridian wants to see the figures |
+| 2 | | Forty sledges set out for the north |
+| 14 to 20 | The river | Sorrel writes three honest reports. Harrow reads them, and moves the raid to the upper pass |
+| 22 to 30 | Fellside | Bryn finds the camp empty |
+| 31 to 60 | The first round | The 61 reach Highmark. Sorrel asks about the straps, and is sent on leave |
+| About 100 | Pell's kitchen | Harrow asks for forty cutters and two thousand men |
+| 140 | Birk Dale | Harrow goes home on foot. **He reports what he saw**, and that one can't be cut |
+| Late April | Resting | Brannoc sells Rusk to Madam Tell, on paper |
+| 161 | The box | Tell has the *Kindly Light* fitted with stoves |
+| 188 to 202 | The city | Lennart copies four keys. Lady Quarle counts ships and says nothing |
+| 202 | Goes up the stairs | Sorrel has told the King. He gives her fruit |
+| 203 to 209 | The white house | Teck learns to hold a net of a hundred strays by himself |
+| 211 | Oath Day | A signal goes to Saltgate: the King is dead |
+| 211 to 213 | The table, the book | Roe sails in on the evening tide of the 213th |
+| From 212 | | Tell is nine days or so from telling Odran everything |
+
+**The rule for every arc from here:** add the rows for this table before the outline is written. If an enemy has an empty row for more than twenty days, the outline isn't ready.

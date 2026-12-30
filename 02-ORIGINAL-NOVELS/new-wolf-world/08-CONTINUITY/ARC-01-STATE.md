@@ -20,6 +20,8 @@ Osmund* (his father, dead), Wendel* (smith, Ketta's father), Marrit*, Tolly* (go
 
 Nobody in the drafts names the boy with the lunch tin, the gate guard, the officer, the woman with one eye, the strap maker or the woman in the byre.
 
+**Changed in the second versions:** the officer in Chapter 5 has a raw, newly shaved chin, and Ansel almost knows him. In Chapter 10 Josper's daughters have a skipping rhyme about the colours.
+
 ## After each chapter
 
 | Ch | Day | State at the end |

@@ -2,6 +2,8 @@
 
 **Status: PROPOSED (Claude, 2026-12-28, last arc reworked 2026-12-30).** Umair has approved the lead and his backstory, the eye colours and an ending about the first World Wolf only, with no white wolf. The rest is not canon until he approves it. He said the One Howl and Rusk's open bond can be decided later, so both are marked OPEN below. The fixed points come from Umair's story book: the ranks, the map, the kinds of conflict, and the lead becoming the first World Wolf at the end.
 
+> **2026-12-30:** the rules of power and the clue table below are the first proposal. The current ones are in [World mechanics](12-STUDIO/01-WORLD-MECHANICS.md) and the [Revelation matrix](12-STUDIO/05-REVELATION-MATRIX.md). The arcs, the climb and the count of 204 in this file still hold.
+
 ## The story in four sentences
 
 A King cut a village apart and sold its people. The boy he threw away grows up carrying parcels between packs that won't share a fire with him, and looking for 204 names. Finding them leads him to an Emperor who is binding the world to himself one stolen village at a time. When the boy finally howls again, the whole world answers, and something that has slept under his village for ten thousand years opens its eyes.

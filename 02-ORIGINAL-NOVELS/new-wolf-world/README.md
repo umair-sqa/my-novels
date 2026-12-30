@@ -29,7 +29,8 @@ This folder is a new original novel. The lead is Rusk, a packless carrier lookin
 - [Arc 3 report](11-REVISION/ARC-03-report.md) and [state after each chapter](08-CONTINUITY/ARC-03-STATE.md)
 - [Arc 2 report](11-REVISION/ARC-02-report.md) and [state after each chapter](08-CONTINUITY/ARC-02-STATE.md)
 - [Arc 1 report](11-REVISION/ARC-01-report.md) and [state after each chapter](08-CONTINUITY/ARC-01-STATE.md)
-- Chapter files are in [11-REVISION](11-REVISION/). Chapter 1 is [v2](11-REVISION/CHAPTER-0001-draft-v2.md), Umair's pick. The others are v1
+- Chapter files are in [11-REVISION](11-REVISION/). The highest version number is the current one, and [the register](12-STUDIO/12-MANUSCRIPT-REGISTER.md) lists them all. After changing a chapter, run `python3 12-STUDIO/tools/check_book.py --write`
+- **[Studio files](12-STUDIO/README.md)**: which file owns what, who reviews a chapter, and when it is finished. The world's rules, the cast, the enemies, the clues, the 204, the calendar, the findings and the release list are all there
 - [Origin, world and the DreamwildWorld videos](09-RESEARCH/ORIGIN-AND-VIDEOS.md) (what exists and how it fits)
 
 Nothing is in `07-CHAPTERS/` yet. Only author-approved details become canon. Do not invent names or fill open questions as settled fact.

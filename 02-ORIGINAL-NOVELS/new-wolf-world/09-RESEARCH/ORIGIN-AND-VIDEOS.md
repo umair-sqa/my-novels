@@ -2,6 +2,8 @@
 
 **Status:** findings from reading both repos on 2026-12-28. This file reports what exists. Anything marked PROPOSED is not canon until Umair says yes.
 
+> **2026-12-30:** the sum of about 935 million people in clash 7 is dropped. 48,000 cities stands, and most of them are small. See [World mechanics, section 11](../12-STUDIO/01-WORLD-MECHANICS.md).
+
 ## 1. Where each piece lives
 
 | What | File | Status |

@@ -13,6 +13,8 @@ Kept by Claude from the drafts of Chapters 66 to 100. It follows [ARC-02-STATE.m
 - 29 of the 33 are going to Fellside, to rough land at the top end that Coll has given them. 4 stay in Highmark: Ned Sallis, the Hendry girl, Corry's lad and Joss Tyler's cousin.
 - Lord Harrow took part in clearing 31 villages. Oldroot wasn't one of them.
 
+- **Changed in the second versions:** the King falls a little after one o'clock (96). The cooper in the crowd is Gil Aske (92 to 95, 100). The weavers' daughter is Rose, 20 now, over the water (78). Ferris had shaved off his beard (99).
+
 ## Who is where at the end
 
 | Who | Where |
