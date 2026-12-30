@@ -13,7 +13,7 @@ The road went eleven miles round to the tin town of Grayle. This way was seven.
 
 Grayle rang its bell at dark. Full pay if the box beat the bell, half if it didn't, and the light was already draining out of the sky.
 
-He stayed on the high ground, where the wind had scraped the new snow thin. He had been a wolf since noon. The heat he ran on sat low behind his ribs, a small banked fire, and he spent it the way he spent money.
+He stayed on the high ground, where the wind had scraped the new snow thin. He had been a wolf since two. The heat he ran on sat low behind his ribs, a small banked fire, and he spent it the way he spent money.
 
 A ewe lifted her head. She got one breath of him, and the whole hillside stood up out of the snow and bolted.
 
@@ -53,7 +53,7 @@ Rusk went between the standing stones and ten yards beyond. He turned around.
 
 A man knelt in the snow on the pasture side, naked and grey-haired, fifty or so, with a nose that had been broken and left to set itself. Steam poured off his back. He got one foot under him. The leg folded, and he let it.
 
-Rusk's eyes went over his face. Brow, eyes, jaw. He took eight years off it and went over it again.
+Rusk's eyes went over his face. Brow, eyes, jaw. He tried to see it eight years younger, and went over it again.
 
 A stranger.
 
@@ -561,13 +561,21 @@ She bent down, got Benno under the arms and hauled him up onto her hip. He came 
 
 "I know you didn't. You never did." She said it quite kindly. "I'm not going anywhere, Ansel. Nobody's coming home. There isn't one. There's a hill with some roofs on it."
 
-He nodded. He went on nodding for longer than he should have. There was one pea left on the table that neither of them had claimed, and he moved it to the end of the row, and straightened it.
+He nodded. He went on nodding for longer than he should have. There was one pea left on the table that neither of them had claimed. He moved it to the end of the row, and straightened it.
+
+"Jem," he said.
+
+Her brother had been eleven. They'd put him on the fifth sledge, because there was a space.
+
+She looked up at the washing. A drop was getting ready to fall off a sleeve, and she watched it until it fell.
 
 "You ought to go," said Ketta. "How long have you got?"
 
 "Half an hour. Less."
 
 "Then go and give that man his box." She hesitated. Her free hand came out, and turned over the torn flap of his collar, and folded it down again over the cut she'd made. She did it as briskly as she did everything. It was the first time anyone had touched him, except to look at his ear, since the spring. "Keep that clean."
+
+When she took the hand away he saw the table. There was nothing now at the end of the row.
 
 Benno's head had gone down on her shoulder. His eyes were two slits. They were fixed on Rusk, on the left side of his head, on the notch.
 
@@ -629,7 +637,7 @@ He was holding on with both arms.
 
 Ansel had no idea that he'd started running. He went over the goat shed fence and he didn't remember climbing it. The sled went by in front of him, hissing, with one small boot dragging behind.
 
-He wasn't going to catch it. He could see that quite clearly. His legs were too short, there weren't enough of them, and the heat in his chest went from soup to stove to something else.
+He wasn't going to catch it. He could see that clearly. His legs were too short, there weren't enough of them, and the heat in his chest went from soup to stove to something else.
 
 He put his hands down to go faster.
 
@@ -671,7 +679,7 @@ It was very quiet there. The King's road went by at the foot of the hill, a mile
 
 He filled his chest, and put back his head.
 
-He'd practised it in the goat shed for a month, and it had come out as a cough. It came out now as if it had been waiting behind the cough all along. It went up over the kiln, and hit the mountain, and came back to him, and he was so astonished by the size of it that he nearly forgot to breathe in.
+He'd practised it in the goat shed for a month, and it had come out as a cough. It came out now as if it had been waiting behind the cough all along. It went up over the kiln, and hit the mountain, and came back to him, and there was so much of it that he nearly forgot to breathe in.
 
 Then they answered.
 
@@ -733,7 +741,7 @@ Ansel lay flat. Thirty children were breathing in the dark behind him. Ivo had h
 
 Nine of them had gone down to the gate. They stood across it in a row, wolves now, their breath going up in the light of the lamps, and he knew his father by the way he stood with one shoulder dropped.
 
-On the other side of the gate the soldiers had halted. Someone on a horse was reading aloud from a sheet of paper. It went on for quite a long time.
+On the other side of the gate the soldiers had halted. Someone on a horse was reading aloud from a sheet of paper. It went on for a long time.
 
 Then the reading stopped, and the man on the horse folded the paper up, and all the eyes behind him came on at once. They were orange. They went back down the road as far as Ansel could see.
 
@@ -821,7 +829,7 @@ He felt it draw out. It was very thin already. Ivo was six, he'd hardly had time
 
 Snap.
 
-The small arms round his arm went slack. Ivo opened his eyes. He looked at Ansel's hand, holding his, and up along the sleeve, and at Ansel's face. He was puzzled. Then his chin began to go, and he pulled back, and twisted, and looked past Ansel, and all round behind him.
+The small arms round his arm went slack. Ivo opened his eyes. He looked at Ansel's hand, holding his, and up along the sleeve, and at Ansel's face. Then his chin began to go, and he pulled back, and twisted, and looked past Ansel, and all round behind him.
 
 "Where's my brother?" he said.
 
@@ -1027,7 +1035,7 @@ Rusk breathed. "It's cold in here."
 
 Berrand picked up the knife, in a fold of the cloth, and turned it over, once. He was quick about it. He put it back in the hollow and wiped his fingers down the front of his coat, and Rusk had seen that before tonight. The guard at the gate had wiped his fingers in the same way, and he had only looked at the wax.
 
-"I don't care for it either, if that's any comfort," said Berrand. "It isn't for here. I've four hundred and six people on this hill, and there's not been one of them cut in my time, or my father's. It's stopping here a few weeks, till it's sent for. That's all. It's passing through, like you."
+"I don't care for it either, if that's any comfort," said Berrand. "It isn't for here. I've four hundred and six people on this hill, and there's not been one of them cut here, in my time or my father's. It's stopping here a few weeks, till it's sent for. That's all. It's passing through, like you."
 
 "Sent for by who?"
 
@@ -1043,7 +1051,7 @@ Rusk said nothing. There was a splinter in the floorboard by his left boot. He p
 
 "Sit down, if you like," said Berrand, writing.
 
-There was a chair. It had arms, and a cushion with a darn in it. Rusk's legs had been under him since noon, four of them and then two, and they had begun to tremble at the backs of the knees.
+There was a chair. It had arms, and a cushion with a darn in it. Rusk's legs had been under him all day, and they had begun to tremble at the backs of the knees.
 
 "I'll stand."
 
@@ -1195,7 +1203,7 @@ Dunn's cap had stopped going round in his hands.
 
 Rusk had shifted his weight onto his front foot. That was all he had done. He had the words, too, he'd had them ready since the slag heap. *I pushed in. She couldn't stop me. She had the boy to think of.* They'd take him round the back of a shed for that, but it would be him.
 
-And then someone would ask what a stray wanted so badly in a kitchen on Tin Lane. They'd ask whose names. He was in the book as lost, and she'd just said that she had never seen him before, in front of four hundred people who could feel her heart going.
+And then someone would ask what a stray wanted so badly in a kitchen on Tin Lane. They'd ask whose names. He was in the book as lost, and she'd as good as said that she had never seen him before, in front of four hundred people who could feel her heart going.
 
 Ketta still wasn't looking at him.
 
@@ -1223,7 +1231,7 @@ It was the first thing he had said. He had a soft, slow, furry voice. He plainly
 
 "So it is," said Berrand. "Thank you, Dunn. That makes it easier." He turned over a page. "A month's coal, from today. And the lower gate needs a man, since Hobb's chest went. You'll go on the deep level, nights, and you'll have the key. Till the thaw."
 
-A sound went through the houses. It wasn't loud. It was what you hear when someone slips on ice.
+A sound went through the houses. It was the one you hear when somebody slips on ice.
 
 The stout woman had shut her eyes. All round the yard, others were doing it, too, and putting a hand to their ribs, on the left side. They'd all got it at once. It had come from the front.
 
@@ -1317,7 +1325,7 @@ A head came over the edge. It had a great deal of hair and a thin, freckled, eag
 
 ---
 
-It snowed for six days.
+It snowed for seven days.
 
 You couldn't see the wall from the door, and it was forty paces off. They dug out the chimney every morning and the woodpile every night.
 
@@ -1371,7 +1379,7 @@ Marl was mending a glove. Her needle went in and came out.
 
 She put the glove down on her knee.
 
-She had pulled him out of a lime kiln by the scruff when he was thirteen and too frightened to have hands. She'd walked beside him for three years, and for the whole of the first one he had said the names over at night, all two hundred and four, and she'd never told him to stop. She knew them nearly as well as he did.
+She had pulled him out of a lime kiln by the scruff when he was thirteen and had lost the trick of having hands. She'd walked beside him for three years, and for the whole of the first one he had said the names over at night, all two hundred and four, and she'd never told him to stop. She knew them nearly as well as he did.
 
 "Ketta," said Marl. "Threw a bucket at you."
 
@@ -1433,7 +1441,7 @@ She hadn't meant to say that, about the room. She turned her face away and got v
 
 The wind leaned on the roof. In the bunk overhead somebody was holding his breath, and not doing it very well.
 
-"There's a book," said Rusk, after a time. "She told me that, too, at the end. A man wrote them all down. Where they went, and what for. It's got a red back, and it's at Tolbridge. And I've got a letter coming to me any day now, for the toll house at Tolbridge."
+"There's a book," said Rusk. "She told me that, too, at the end. A man wrote them all down. Where they went, and what for. It's got a red back, and it's at Tolbridge. And I've got a letter coming to me any day now, for the toll house at Tolbridge."
 
 "Ah," said Marl.
 
@@ -1441,7 +1449,7 @@ The wind leaned on the roof. In the bunk overhead somebody was holding his breat
 
 "Listen to me." She put her hand on his wrist. It was a rough little hand, as hard as a hoof. "Let it go, now. I'm not saying it to be cruel.
 
-"I've watched you do this for eight years. You go into a town, and you look at every face there, and you come out again greyer than you went in. I always thought, well, let him, he won't ever find one. It's only a thing that he does. It keeps him walking."
+"I've watched you do this for eight years. You go into a town, and you look at every face there, and you come out again greyer than you went in. I always thought, well, let him, he won't ever find one. It's only a thing he does. It keeps him walking."
 
 "I did find one."
 
@@ -1479,9 +1487,9 @@ Rusk started walking again. So did Teck.
 
 Marl hadn't come to the door. She'd been in her bunk with her face to the wall and her eyes open. "Mind how you go," he had told her, which was all that they ever said, and she had told him that he was letting the heat out. When he put on his boots, he'd found a barley cake in the left one.
 
-At the first bend he had looked back. From there you could see the whole town at once, stacked up its hill, with the wheel on top. At the bottom, off by itself, was a black square mouth with a gate across it. It had rung an hour ago. A thread of steam was coming out between the bars.
+At the first bend he had looked back. From there you could see the whole town at once, stacked up its hill, with the wheel on top. At the bottom, off by itself, was a black square mouth with a gate across it. It had rung hours ago. A thread of steam was coming out between the bars.
 
-"I heard you," Teck said, after a while. "The other night. I wasn't listening."
+"I heard you," Teck said. "The other night. I wasn't listening."
 
 "I know. I could hear you not listening."
 
@@ -1493,9 +1501,9 @@ The snow squeaked under their boots. A hare had crossed the road ahead of them, 
 
 ---
 
-You could walk to Tolbridge in four days. On four legs it was two, if you knew what you were doing.
+You could walk to Tolbridge in three days. On four legs it was half that, if you knew what you were doing.
 
-By noon it was quite clear that Teck didn't. He changed with a whoop, behind a tree, and came out as a rangy yellow wolf with enormous feet. Then he went off down the road like a stone out of a sling.
+By noon it was clear that Teck didn't. He changed with a whoop, behind a tree, and came out as a rangy yellow wolf with enormous feet. Then he went off down the road like a stone out of a sling.
 
 Rusk picked up the frying pan and followed at his own pace. He came upon the rest of him half an hour later, sitting in a drift, on two legs, stark naked and the colour of lard.
 
@@ -1527,7 +1535,7 @@ They waited. The sun moved along the snow. Teck's face, which was never still, h
 
 "It wants to be big. Everybody's does. You let it, because it feels grand. So don't."
 
-He hadn't said so much at one go for a long time, and he had to test each word before he put his weight on it.
+He hadn't said so much at one go for a long time. His jaw felt odd.
 
 "Change, and don't run. Stand there. It'll come up in your chest and shove at you. Push it down till it's about so big." He made a ring of his finger and thumb. "Then walk. If you feel warm, you're doing it wrong."
 
@@ -1557,11 +1565,11 @@ Rusk waited.
 
 "What happened to her?"
 
-"I don't know. They had me out of the gate by dinner time." He put the bag in his pocket, and then took it out again and looked at it. "You'd think that somebody would've come and stood next to me.
+"I don't know. They had me out of the gate by dinner time." He put the bag in his pocket, and then took it out again and looked at it. "You'd think somebody would've come and stood next to me.
 
 "There were thirty of them in the yard. I'd known them all my life. My mam was there. They just sort of looked at their feet, and it went quiet in here." He knocked on his chest with his knuckles.
 
-"They do that with a man with a stamp. It isn't what you had. It's only a word and a stamp, if you're nobody. It still goes quiet."
+"They don't bring a knife for the likes of me. It's only a word and a stamp. It still goes quiet."
 
 The hens muttered behind the wall. Rusk broke the last of the cheese and gave him the big half.
 
@@ -1569,7 +1577,15 @@ The hens muttered behind the wall. Rusk broke the last of the cheese and gave hi
 
 ---
 
-They tried it all that afternoon. Teck changed, and stood in the road with his ears flat, quivering, and burst into a gallop, and fell over. He did it again. The third time, he held it at a walk as far as a bridge. He opened his mouth to tell somebody, and barked, and it went off.
+They tried it all that afternoon. Teck changed, and stood in the road with his ears flat, quivering, and burst into a gallop, and fell over. He did it again. Once he got stuck halfway, up on two legs, all fur and elbows, with a mouth that wouldn't shut.
+
+"That's the middle one," said Rusk. "Leave it alone. It costs as much as the other two put together."
+
+"Wha's it *for?*" said Teck, round his teeth.
+
+"Getting a cart off somebody."
+
+The fifth time, he held the wolf at a walk as far as a bridge. He opened his mouth to tell somebody, and barked, and it went off.
 
 "A quarter of an hour!" he yelled. "Did you count? Was that a quarter of an hour?"
 
@@ -1603,9 +1619,15 @@ Rusk did. It took him a while to get his shirt on over the shaking. He ate a han
 
 "I've had a lot of practice."
 
-"I've had a lot of practice at *singing*," said Teck.
+"I've had a lot of practice at *singing*," said Teck. "You must be about due, then. When do you go up? To Orange?"
 
-An owl went over, low, and they both ducked. Rusk was having some trouble with a button. It had never come up before. Nobody on the road had ever kept him company long enough to count, and Marl, if she'd noticed, hadn't said.
+He heard it as he said it. His hand had gone to his ear.
+
+"Oh," he said. "You can't, can you? It's got to come up through your Alpha. There'd have to be somebody."
+
+"That's right," said Rusk.
+
+An owl went over, low, and they both ducked. Rusk was having some trouble with a button. One old man had gone on about it, on a ridge above Grayle. Rusk had thought that he was a bad loser. Nobody on the road had ever kept him company long enough to count, and Marl, if she'd noticed, hadn't said.
 
 He tried to think back. When had it been ten minutes? When had it been one hour? There must have been a winter when he had crossed over from what people did into whatever this was. He'd been looking at faces, and he had missed it.
 
@@ -1615,7 +1637,7 @@ He tried to think back. When had it been ten minutes? When had it been one hour?
 
 "Teck."
 
-"I won't." The boy got up off the stone. He was quite unlike himself for about ten paces. Then he said, "Could you teach me to do it?" and was all right again.
+"I won't." The boy got up off the stone. He was unlike himself for about ten paces. Then he said, "Could you teach me to do it?" and was all right again.
 
 They came down to the crossroads a little after that. There was a post with four arms, and beyond it the inn, with one lit window. The south road ran on past it to Tolbridge. The other way, a track turned off and climbed round behind the mountain, into the north. Nobody used that in the winter. There was nothing up there but sheep.
 
@@ -1631,9 +1653,11 @@ He ran his finger up the edge of one. It was still sharp. It had been made since
 
 "What is it?" said Teck.
 
+"Sledges," said Rusk.
+
 They had come up from the south, out of the dark, along the good road. At the post every one of them had turned. He followed them with his eyes as far as he could, past the inn, past the last wall, up onto the track that nobody used.
 
-"Sledges," said Rusk. "They're all going north."
+They were all going north.
 
 ## Chapter 10: Empty Sledges
 
@@ -1700,7 +1724,7 @@ It was only for a moment. He finished the egg. He brushed the bits of shell off 
 
 "They're runners. Not wheels."
 
-"Then I expect it's somebody with a lot of snow to cross." He pulled a sack up over his legs. He had quite a different voice now, brisk and flat. "I'll be putting that light out, lads. It's a long day tomorrow."
+"Then it'll be somebody with a lot of snow to cross." He pulled a sack up over his legs. He had a different voice now, brisk and flat. "I'll be putting that light out, lads. It's a long day tomorrow."
 
 He reached for the lantern. His hand stayed on it.
 
@@ -1780,7 +1804,9 @@ The sergeant came nearer. He had orange eyes, tired ones. They found the notches
 
 You had to tell them that. It was the law. Rusk undid his shirt, and brought out the letter, and held it so that the light fell on the brown wax. The finger he was holding it with had left a red smear on the corner.
 
-"Toll house," the sergeant read. His face cleared. "Oh, that's all right. That'll be about the other thing." He bent to look at the mare's foot, clicking his tongue at her. "You'll be seeing the clerk, then. Tell him that it's forty up and three to come, and he was right about the straps. He'll like that. He gets no thanks at all, that man."
+"Toll house," the sergeant read. His face cleared. "Oh, that's all right. That'll be about the other thing." He bent to look at the mare's foot, clicking his tongue at her.
+
+"You'll be seeing the clerk, then. Tell him the tents went up first, the way he said, and it's forty up and three to come, and he was right about the straps. He'll like that. He gets no thanks at all, that man."
 
 He tied the mare in the end stall, and rubbed her nose with his glove. On his way out he stopped, and felt in his pocket, and tossed Teck half a ginger biscuit.
 
@@ -1810,7 +1836,7 @@ They'd wrapped the buckles. Somebody had thought about that. Somebody had sat at
 
 His voice was very small, and there was nothing funny left in it.
 
-"The one you brought. The white knife. You said that it was for some place." He had come up close. Rusk could feel him shivering, all down one arm. "It's up there, isn't it? It's where they've gone. They've sent those on ahead, to wait."
+"The one you brought. The white knife. You said it was for some place." He had come up close. Rusk could feel him shivering, all down one arm. "It's up there, isn't it? It's where they've gone. They've sent those on ahead, to wait."
 
 "I don't know."
 
@@ -1944,7 +1970,7 @@ Outside the window a halberd went by, and then the man who was carrying it. He l
 
 "There!" cried Pym. He'd gone quite pink. "There, now! I said so. I said to them, if you're sending them that way round, with the gradient, you'll want them two inches shorter, or there'll be rubbing. And do you know, the quartermaster laughed at me? Well. Well! That was a kind thought. That was a nice man."
 
-He took off the spectacles and polished them. He was really moved.
+He took off the spectacles and polished them. It took him some time to get them clean.
 
 "You must both have some tea," he said.
 
@@ -1968,7 +1994,7 @@ They passed the place where the big stall had been. It was sold out. A boy was s
 
 "I know."
 
-"I thought that he'd be like a... I don't know. I thought you'd be able to *tell*."
+"I thought he'd be like a... I don't know. I thought you'd be able to *tell*."
 
 Rusk didn't say anything. He was thinking about that bright bit of gold. He was thinking about the two windows, and the side door with the bell on its spring, and how far it was from the guard on the arch to the guard at the foot of the stair. He was carrying a cup of tea in his stomach like a hot stone.
 
@@ -1978,7 +2004,7 @@ Teck stopped dead.
 
 "What did you say to him?"
 
-"Nothing. He asked me. He says that it's no weather to be sleeping in a barn." The lamplighter had climbed his ladder. A yellow flower of light opened, over their heads. "He'll have an answer for Berrand by the morning. He says there's soup, and he likes a bit of company. He wants to know if I'd care to see how it's done."
+"Nothing. He asked me. He says it's no weather to be sleeping in a barn." The lamplighter had climbed his ladder. A yellow flower of light opened, over their heads. "He'll have an answer for Berrand by the morning. He says there's soup, and he likes a bit of company. He wants to know if I'd care to see how it's done."
 
 "How what's done?"
 
@@ -2004,7 +2030,7 @@ He'd made his cross in Berrand's book without a second thought. A stray who coul
 
 "Oh, but that's *splendid*. Would you? There's a fair copy to go up to the capital, and I've been trying to do it with a glass. If you were just to say it to me, I could write it down." Pym was already up, and pulling a lamp across. "It isn't hard. It's only what's there."
 
-He went along the wall with his finger out. He ran it over the fourth row down, and Rusk forgot to swallow. The finger went on by. It stopped at a red that was still quite fresh, five years later, and hooked it out.
+He went along the wall with his finger out. He ran it over the fourth row down, and Rusk forgot to swallow. The finger went on by. It stopped at a red that was still fresh, five years later, and hooked it out.
 
 "That was a good clear year," said Pym.
 
@@ -2048,7 +2074,7 @@ The pen ran on.
 
 Teck had stopped buttering.
 
-"*Woman, one. Twenty-six. Sound. From Hollin Ford, to Saltgate.*" It was the same voice as he'd had for the geese. He could hear it going on. It was quite a pleasant voice. He held on to the edge of the table with his left hand, down where the cloth hung over. "*Infant, one.*"
+"*Woman, one. Twenty-six. Sound. From Hollin Ford, to Saltgate.*" It was the same voice as he'd had for the geese. He could hear it going on. It was a pleasant voice. He held on to the edge of the table with his left hand, down where the cloth hung over. "*Infant, one.*"
 
 "Male or female?"
 
@@ -2110,13 +2136,13 @@ He held out his finger so that Rusk could see. There wasn't anything on it. It h
 
 "I just try and see that it's *right*. Because if it weren't written down, nobody would know where any of them had gone, would they? They'd be lost. I sometimes think of that. I lie there and I think, well, there's one old man, at any rate, who took the trouble."
 
-Rusk's hand was still round the soup spoon. He laid it down on the cloth, straight, beside the knife.
+Rusk had hold of a fold of the tablecloth. He let it go, and smoothed it down flat, beside the knife.
 
 Under the floor a piece of ice had come down against the pier. It ground along the stone, and turned over, and went away.
 
 The clean pink face across the table had ink on its nose.
 
-It was only nine days since he'd first heard of a man at the end of a long table. He had carried that man all the way down the road from Grayle. He had given him a heavy jaw, and rings. He'd gone to sleep every night working out what he would do to him, and in what order, and it had kept him as warm as a stove.
+It was only ten days since he'd first heard of a man at the end of a long table. He had carried that man all the way down the road from Grayle. He had given him a heavy jaw, and rings. He'd gone to sleep every night working out what he would do to him, and in what order, and it had kept him as warm as a stove.
 
 "Would you like the last of the butter?" said Pym.
 
@@ -2136,7 +2162,7 @@ He could see the hinges. It was a little plank bed with a red blanket, shut up i
 
 You'd lie there and hear the river. Nobody would come by with a sandglass. He'd be dry, and his boots would be dry in the morning. There would be soup, and a cat on his feet, and someone who said good morning.
 
-He'd slept in eight years of ditches, and he had never been offered so much as a chair.
+He'd slept in eight years of ditches, and nobody had ever pointed at a bed.
 
 The pen had made a blot. It spread out from the end of his line, blue and shining, about as big as a pea.
 
@@ -2158,11 +2184,11 @@ He could feel it through the tips of them, as you can tell a stove is lit with y
 
 "They're going up to Highmark. Somebody's had a letter from somebody, over the water, and it seems that they'd like to see the figures. Not only this year. They want everything, right back to the beginning. I believe it's quite an honour."
 
-Rusk took his hand down.
-
-"When?" he said.
+"When?" said Rusk.
 
 "They're sending a wagon. And they've doubled the guard, did you notice? For *me*. For a lot of old sums." Pym straightened up, one hand at the small of his back. He gazed along the wall, from the pink end to the red end, and he looked rather lost. "Three nights from now. I don't know what I shall do with all that shelf."
+
+Rusk took his hand down. The book came with it, a finger's breadth, and stood out from the row. He had to put up his thumb and push it in again.
 
 ## Chapter 13: Two Strays and a River
 
@@ -2192,7 +2218,7 @@ They both looked at the place where it had been.
 
 "I know," said Rusk.
 
-Then Rusk's eyes went on out, along the grey shelf of the ice, to where it stopped.
+Rusk's eyes had gone on, along the grey shelf of the ice, to where it stopped.
 
 The nearest pier of the toll house stood up out of the current there, twenty feet from the edge. Its foot was a shelf of stone, just above the water. There was a man on it. He had a brazier and a spear, and he was stamping. An iron ladder went up past him, bolted to the pier, to a square hatch in the underside of the house.
 
@@ -2256,7 +2282,7 @@ It was very quiet in under the bridge. A cart went over.
 
 "It'd be in fur."
 
-"I put my hand in that," said Teck. "This morning, I dropped a glove. I had it in there for as long as it takes to pick up a glove, and I couldn't feel it for an hour. You'd be dead. Anybody would! They'd be dead in ten minutes. That's why there's only one man there. It's why they're not even looking. They know that nobody could possibly..."
+"I put my hand in that," said Teck. "This morning, I dropped a glove. I had it in there for as long as it takes to pick up a glove, and I couldn't feel it for an hour. You'd be dead. Anybody would! They'd be dead in ten minutes. That's why there's only one man there. It's why they're not even looking. They know nobody could possibly..."
 
 He heard what he was saying. The pebble dropped out of his fingers and rolled away among the stones.
 
@@ -2312,7 +2338,7 @@ There was still the bolt.
 
 They were back under the bridge by then. It was dusk, and the lamps had been lit along the parapet. The wagon was due in the morning. A grey fog had begun to come up off the Tol.
 
-"I could go in and see the cat," he said. "I could say that I'd come to say goodbye. He'll give me a biscuit, and I'll tell him that I'll fetch the water for him. He's got a bad back.
+"I could go in and see the cat," he said. "I could say I'd come to say goodbye. He'll give me a biscuit, and I'll tell him that I'll fetch the water for him. He's got a bad back.
 
 "And I'll pull it up, and I'll shut the hatch, and I won't..." He showed with his hand a bolt that wasn't being shot. "He'd never notice. He'd say thank you."
 
@@ -2332,7 +2358,7 @@ Rusk had no answer to that.
 
 "I can talk," said Teck.
 
-"I know that you can."
+"I know you can."
 
 "I never thought it'd be *for* anything." He gave a sort of hiccup. "I'll do the cat. I'll do what I'd have called him, I've got a list. I could go an hour on the cat."
 
@@ -2340,11 +2366,11 @@ He stood up, and knocked his head on the bridge, and swore. "It's only a bolt. I
 
 "Go back to the bank, by the willow, where the boat ties up. Stay there. When I come down I'll need the blanket. If it gets to be one o'clock, and I haven't come..."
 
-"You said that you'd come out before."
+"You said you'd come out before."
 
 "If I haven't come," said Rusk, "you go to Marl. You tell her that she was right. She'll like that."
 
-It didn't get a laugh. Up on the bridge the watchman was calling the half hour, and the fog had taken the far bank and was starting on the piers. He could still see the brazier. It was a small red smudge, a long way out over the water, and there was a shape beside it that stamped its feet.
+It didn't get a laugh. Up on the bridge the watchman was calling a quarter to nine, and the fog had taken the far bank and was starting on the piers. He could still see the brazier. It was a small red smudge, a long way out over the water, and there was a shape beside it that stamped its feet.
 
 "What's he like?" said Teck. "Your brother. In case it's me that has to look for him."
 
@@ -2398,7 +2424,7 @@ He always began with those. Then he went out of the door and up the lane.
 
 *Old Marrit from the top house. Her sister, Jenet. Wendel at the forge. Ketta.* He stopped for a second at Ketta. That window had a light in it now. He went on. *The two weavers. The weaver's girl. Tolly.*
 
-It was a good length. It got you up most hills. If you gave each of them a face, and what they had in their hands, and one thing they used to say, it came out at not quite half an hour.
+It was a good length. It got you up most hills. If you gave each of them a face, and what they had in their hands, and one thing they used to say, it came out at just short of half an hour.
 
 He went up one side of the village and down the other. He got to the end. He went back to the beginning.
 
@@ -2424,7 +2450,7 @@ Rusk listened. He put everything he had into his ears. He heard boots, and the b
 
 *One,* he thought.
 
-He meant the first hour. It took him some time to understand that he was wrong, and that it had only been half of it.
+He meant the first hour. It took him some time to work it out. It had only been the half, and that was the half with the light on.
 
 ---
 
@@ -2440,6 +2466,8 @@ Overhead the hatch had opened again. He hadn't noticed the light come. The bucke
 
 "You're a gentleman, sir," said the guard.
 
+"I'll do the hatch, sir," said Teck's voice, up above. "You mind your back."
+
 You could smell it. It was a foot away, hot, with butter. The brick had been in the oven, and the cold air all round it had gone soft, and some of that came down as far as the tips of his ears. Rusk hung by his claws in the dark, and listened to a man eat a bun.
 
 Ice had formed on his eyelashes, and on the back of his neck, where the fur was out of the water. When he breathed, it crackled. The guard was singing under his breath, the same four lines. He had got the third one wrong, and he got it wrong every time.
@@ -2450,9 +2478,9 @@ A coal fell through the bars of the brazier. It dropped past the ledge and into 
 
 He started again.
 
-The egg had shrunk to a walnut. He could feel round it, on the inside, the way you feel round a tooth. He had never been here before. On the road there was always the next thing.
+The egg had shrunk to a walnut. He could feel all round it, on the inside. He had never been here before. On the road there was always the next thing.
 
-A hill, a stone, a gate. You only found out what you had spent when you'd stopped. Here, he had nothing to get to. He had not letting go.
+A hill, a stone, a gate. You only found out what you had spent when you'd stopped. Here, there was nothing to get to. You only had to not let go, and go on doing it.
 
 He was thirteen, in the back of a lime kiln, where the ash was, curled round in a ring with his nose under his tail. He wasn't going to change. If he changed he'd have hands. He would have a face, and it would be Ansel's, and Ansel had stood on the milestone road and shouted until they came.
 
@@ -2510,7 +2538,7 @@ He came round the pier along the stone with the river dragging at him. He didn't
 
 He saw two broad backs. He saw a brazier in the air, and four hands on it, and sparks. *Nine. Ten.* The bottom rung was iron, with ice on it, a foot above the water, and wolves can't climb ladders.
 
-That left the middle shape. Nobody used it much. It was neither one thing nor the other, and it cost you like both of them together. *Fourteen.* He took hold of what he had left, that crumb, that spark on the end of a wick. He blew on it.
+That left the middle one, that you got a cart off somebody with. He'd told Teck what it cost. *Fourteen.* He took hold of what he had left, that crumb, that spark on the end of a wick. He blew on it.
 
 Fingers came. They were thick and furred and he couldn't feel them, but they bent.
 
@@ -2534,13 +2562,17 @@ He lay on a red carpet with the river running out of him. Somewhere in the dark 
 
 They stopped, right outside the door.
 
-A key rattled. Somebody tried the handle. There was a long yawn.
-
-Then the boots went away, and the boards were quiet.
+A key rattled. In the dark, the handle began to turn.
 
 ## Chapter 15: The Red Book
 
-It took him a long time to stop being a puddle on Pym's carpet.
+The door opened about the width of a boot.
+
+A lantern came round it, on the end of an arm. The light went along the counter, and over the stove. It came down the far side of the table and across the red carpet, toward the wet, and stopped a foot short of Rusk's hand. It had found the cat.
+
+"It's only you, is it?" said the guard. He yawned. The door shut, and the key went round.
+
+It took Rusk a long time after that to stop being a puddle on Pym's carpet.
 
 He lay with his cheek in the wet and gave orders to his hands. They were still the wrong shape. They had fur down the backs of them, and claws, and he let them keep it, for if he turned all the way back now he'd have bare skin and nothing to put on it. The shape was hanging from him by a thread. He didn't tug at it.
 
@@ -2550,7 +2582,7 @@ He crawled.
 
 Nothing stirred in the toll house at Tolbridge. The shutters were up.
 
-The stove gave out the last of its heat with small ticking sounds. Under the table lay the cat's saucer, and he lapped up what was in it, and found a rind of cheese by the skirting and ate that. After a while there was a little warmth in him, about as much as you'd get from a candle in the next room.
+The stove gave out the last of its heat with small ticking sounds. Under the table lay the cat's saucer, and he lapped up what was in it, and found a rind of cheese by the skirting and ate that. It put a little warmth in him, about as much as you'd get from a candle in the next room.
 
 He needed a light. In two whole days of planning, neither of them had thought of that.
 
@@ -2592,9 +2624,11 @@ He sat there in the dark with his thumb on the line, so that he wouldn't lose it
 
 He blew on what he had. It came up at last, dull and shaking, and he laid it down at the top of the page.
 
-*Marrit. 61 years. To Lodd. Sound.*
+*68. Marrit. 61 years. To Lodd. Sound.*
 
-They had names. Hollin Ford had only been ages. Someone must have given Pym a better sort of list that year, and he had put down every one.
+There had been sixty-seven others that year already, then, from somewhere else, before Pym came to Oldroot.
+
+They had names. Hollin Ford had only been ages. Pym had asked them. He'd had them say it slowly, so that he would get it right, and he had put down every one.
 
 He read them.
 
@@ -2604,7 +2638,7 @@ He'd sit in the dark with *Mar* or *Wen* on the end of his thumb, and he would k
 
 ---
 
-He'd carried them for so long in the order that they had stood in. Here they were in a different order altogether. They came by sledges. It was like meeting people you know in a strange town. The potter had been put next to the midwife. They'd never been able to stand each other.
+He'd carried them for so long in the order that they had stood in. Here they were in a different order altogether. They went by where they'd been sent. It was like meeting people you know in a strange town. The potter had been put next to the midwife. They'd never been able to stand each other.
 
 *Tolly, 14. To Lodd. Sound. Wendel, 47, smith. To the forges, Highmark. Half duty, by order.*
 
@@ -2616,7 +2650,7 @@ He had never had that. He had only ever had the end of a road, with the dark clo
 
 A drop of water had fallen on the page. He dried it with the fur on his wrist. The ink hadn't run. It was very good ink. He'd have made it himself.
 
-Pym had put things in the margin. He'd used a pencil for it, and he had been in two minds, you could tell, for he had rubbed some of them out. *Asked after goats,* it said, next to Tolly. *Could not tell him.* There was a line joining Marrit to her sister. *Would not let go of sleeve. Let them stand together. No harm.*
+Pym had put things in the margin. He'd used a pencil for it, and he had been in two minds, for he had rubbed some of them out. *Asked after goats,* it said, next to Tolly. *Could not tell him.* There was a line joining Marrit to her sister. *Would not let go of sleeve. Let them stand together. No harm.*
 
 Against the potter it said, *Broke cup. Apologised.*
 
@@ -2646,7 +2680,7 @@ He held the light as near as he could get it. His eyes had started to water, and
 
 It was a ship. A little fat ship with one sail, and over the top of the mast a crown with seven points.
 
-He'd carried boxes for lords, and he had carried them for three different Kings. He knew most of the seals there were between the mountains and the sea. He had never seen that one before in his life.
+He'd carried boxes for lords, and he had carried them for the King's own house. He knew most of the seals there were between the mountains and the sea. He had never seen that one before in his life.
 
 *Ivo,* said the line under his thumb. *6. Sound. Cries.*
 
@@ -2670,7 +2704,7 @@ A hundred and fifty-nine to the ship. Forty-five to the towns.
 
 That was all of them. Two hundred and four, and it came out right, to the last one. It would. Pym had never blotted a line.
 
-The last of all was *Hessa, 38. To the ship. By particular order. No duty.* She was by herself, with a space above. He looked at that for a good while, in the way you look at a step in the dark, when you aren't sure that it's there. *By particular order.* Then he had put his thumb over it.
+The last of all was *Hessa, 38. To the ship. By particular order. No duty.* She was by herself, with a space above. He looked at that for a good while, in the way you look at a step in the dark, when you aren't sure that it's there. *By particular order.* He put his thumb over it.
 
 So he had it, now, and he'd have to go. The boat would be coming at three, and the wagon in the morning.
 
@@ -2678,9 +2712,9 @@ He couldn't take the book. It would be missed, and he'd drown with it. He began 
 
 He couldn't trust it to his head any more.
 
-But at the end of Oldroot, Pym had cast it all up. He had given a whole big leaf to that, folded in, and when Rusk opened it out it covered both his knees. There they all were over again, very small, in four columns, with a letter after each for the town, or else a tiny ship.
+But at the end of Oldroot, Pym had cast it all up. He had given a whole big leaf to that, folded in, and when Rusk opened it out it covered both his knees. There they all were over again, very small, in four columns, line for line, with a letter at the end of each for the town, or else a tiny ship.
 
-He'd drawn every one of the ships by hand. It must have taken him an evening. You could tell that he had been pleased with it.
+He'd drawn every one of the ships by hand. It must have taken him an evening. There was a tiny flag on the last one.
 
 It was only the one leaf. If you folded it small enough, you could get it in your mouth.
 
@@ -2708,7 +2742,7 @@ He had read the seven words so often that they had come apart.
 
 "What harbour?" said Rusk.
 
-It came out as a croak. The snoring on the other side of the wall went along quite evenly, up and down, like someone sawing a very small log.
+It came out as a croak. The snoring on the other side of the wall went along evenly, up and down, like someone sawing a very small log.
 
 He leaned his head back against the shelves of the toll house. His eyes kept shutting. The thread that he was hanging by had started to turn, slowly, with a hum in it. When it went, it would go all at once, and there'd be a naked man on the clerk's carpet with a hole in his leg.
 
@@ -2768,6 +2802,10 @@ More ran on down the sheet, one under another. *Birkrigg. 212. Upper Coombe. 95.
 
 This was the whole of the coming year, set out in the way you'd set out a garden, with what to put in, and where, and when to lift it. He'd even left a bit of space at the bottom, for late additions.
 
+Rusk had been past Sallow, once, in a hard winter, with a crate of somebody's best plates. A man in a red scarf had walked beside him along the top for two miles, with a stick, to see that he went. He had talked the whole way. It was about his wife's mother.
+
+When they got to the last wall he'd put his hand in his pocket, and brought out an apple, and stood it on the capstone, and gone home without looking round. A hundred and thirty, it said here. Eight went into it sixteen times, with two over.
+
 Down the side, next to Fellside, Pym had run out of room, and turned the page, and written one more note up the edge. Rusk had to put his head right over on his shoulder.
 
 *Knife sent to Grayle, by carrier. Pd.*
@@ -2778,7 +2816,7 @@ He looked at it for a time. It had a small neat full stop after it, like the hea
 
 So they had written him down after all.
 
-He could have told them where the money went. It had gone on barley, in a bag with a hole, and six people had lived on it for a week. The rest had gone on suet.
+He could have told them where the money went. A copper of it had gone to be let in at the gate. There'd been some bread, and Teck had bought a pie, and then hadn't eaten it. The rest had gone on suet.
 
 ---
 
@@ -2786,11 +2824,7 @@ Marl had taught him what you did. You took whatever it was, and you put it in th
 
 He tried.
 
-They weren't his people. He'd never been to Fellside. It lay two days off, on the other side of the mountain, full of sheep, and they'd stone a stray there as soon as look at him. He had forty-five names, with a town to go with each. He had eleven in Lodd alone.
-
-He'd waited eight years for one line of this. A hundred and fifty-nine had gone over the water in somebody's ship, and one of those was six years old and cried. Somewhere there was a harbour book. If he went south from here, tonight, he could be on the coast in a week.
-
-The sledges had gone north.
+They weren't his people. He'd never been to Fellside. It was full of sheep.
 
 It was nothing to do with him. He had carried it and he had set it down. He'd had a receipt. *One box, sealed, received whole.* He had made a good straight cross at the bottom of it, and an honest man had told him so.
 
@@ -2804,7 +2838,7 @@ He tried to get the lid shut, and it wouldn't. Something small was in the way. I
 
 He didn't need to take it.
 
-It came to him quite slowly. He'd only to sit here for another hour, and say them over, with the towns. He'd get them.
+It came to him slowly. He'd only to sit here for another hour, and say them over, with the towns. He'd get them.
 
 He had learned two hundred and four in one night when he was thirteen. He could slide the book back into its place, and go down the ladder, and nobody would ever know that he had been. There'd be no horns. There would be a clean carpet, when it dried, and an old man who couldn't think how he had come to spill the bucket.
 
@@ -2848,11 +2882,11 @@ The door opened. The lamp came in, and behind it came a white nightshirt, and tw
 
 ## Chapter 17: Count to a Hundred
 
-Pym lifted the lamp, and saw the water first.
+Pym lifted the lamp, and the light fell on the water first.
 
 He followed it with his eyes, across the red carpet, from the hatch to the table to the shelves. Nothing in his face had caught up yet.
 
-He was still looking for the cat. Then the light got to a foot, and went up a leg with blood on it, and he found himself looking at a naked man who was sitting on the floor of the toll house with his teeth knocking together.
+"Tibb?" he said again, more doubtfully. Then the light got to a foot, and went up a leg with blood on it, and there was Rusk, sitting on the floor of the toll house with no clothes on and his teeth knocking together.
 
 "Oh, my dear fellow," he said. "You're soaked."
 
@@ -2872,7 +2906,7 @@ He was just outside the door, by the sound of it. He had a big, comfortable voic
 
 Rusk had no legs. The hatch was six feet off, with a man and a spear at the bottom of it. He looked at Pym. He didn't put anything into the look. He'd nothing left to put.
 
-The clerk's mouth had opened. He was looking at the door. Forty years of being good stood up in him, and you could see it, you could see him begin to take the breath.
+The clerk's mouth had opened. He was looking at the door. He had stood up straighter. Forty years of being good were in that back, and he had begun to take the breath.
 
 "R-read it," said Rusk.
 
@@ -2914,11 +2948,15 @@ He didn't cry. Rusk had thought that he would.
 
 He knelt there in his nightshirt and patted the page, very lightly, as if it had a cough. He looked a great deal older than seventy.
 
-"*By particular order*," he said. "I did wonder, about that one. She never made a sound. She asked me whether I would be so kind as to put the boy down, although he wasn't on the list.
+"*By particular order*," he said. "I did wonder, about that one. She never cried. She asked me whether I would be so kind as to put the boy down, although he wasn't on the list.
 
 "She said that otherwise there'd be nobody who knew. I said it was very irregular." His eyes came up. They went to Rusk's left ear, and they stayed there. "Thirteen," he said. "It's bothered me so much, that line. It didn't come out even. I used to look at it and think, well, but where did he *go?*"
 
 "Here," said Rusk.
+
+There was a thing that he had to ask. It was at the bottom of the page. He'd got it as far as his teeth, and it had an *H* in it, and it went off in there like a stick along a railing. He shook his head. He tried again.
+
+"Don't talk," said Pym. "Oh, don't. You'll bite your tongue."
 
 Pym put out his hand, small and clean, with a stain on the second finger. It hovered. He didn't seem to know whether he was allowed.
 
@@ -3038,17 +3076,17 @@ It was cold bacon, cut thick. Rusk hadn't asked where it had come from.
 
 He chewed, and swallowed, and lay and shook, and after each fit of the shaking there was a gap, and each gap was a bit longer. His hands were on fire. Somebody had tied a rag round the top of his leg. Down his front, next to the skin, was a flat square packet with a bite out of it.
 
-They'd been shouting on the bridge for hours, and ringing bells. Soldiers had gone along both banks with torches, and kicked at the stones, and one had stood so close that they'd smelled his boots. That was a good while ago. Now it was mostly people walking up and down.
+They'd been shouting on the bridge for hours, and ringing bells. Soldiers had gone along both banks with torches. One had put his torch in at the end of the drain. They'd lain with the blanket over their heads, and smelled the wool singe. "It's rags," he had told somebody. That was a good while ago. Now it was mostly people walking up and down.
 
 "He's put it in the river," Teck whispered. "That's what they'll say. It fell in and got drowned."
 
 "Hush," said Rusk.
 
-"I saw him through the window," said Teck presently. "Mr Pym. I went back up. I know that you said not to. I only went as far as the lamp."
+"I saw him through the window," said Teck presently. "Mr Pym. I went back up. I know you said not to. I only went as far as the lamp."
 
 "When?"
 
-"When you'd gone off to sleep. I thought that you were dead, and then you snored."
+"When you'd gone off to sleep. I thought you were dead, and then you snored."
 
 He was talking so low that it was mostly breath. "They'd sat him in the green chair. They had put a coat round him. He'd got the cat. There were about six of them, all asking him things at the same time, and he just kept stroking it, and stroking it, and he had his eyes shut.
 
@@ -3096,9 +3134,9 @@ There was a pause.
 
 "I know that you can't. Do it anyway."
 
-The corporal breathed through his nose. You could tell that he'd been up all night, and that he had been asked this kind of thing before. "Well, you'd need to go up the ladder. You'd have to do it when they were changing over.
+The corporal breathed through his nose. He'd been up all night, by the sound of it, and he had been asked this kind of thing before. "Well, you'd need to go up the ladder. You'd have to do it when they were changing over.
 
-"So you'd be there already. I suppose that you'd be behind the pier, where it's dark. Only you'd have to swim out there without being seen. And you'd have to do that at the change, as well." He was slowing down. "At the one before."
+"So you'd be there already. I suppose you'd be behind the pier, where it's dark. Only you'd have to swim out there without being seen. And you'd have to do that at the change, as well." He was slowing down. "At the one before."
 
 "When was that?"
 
@@ -3116,7 +3154,7 @@ Nobody spoke. The Tol went sliding by.
 
 It took him some time. He was a big man, by the noise that he made, and he stopped a good way off.
 
-"It was me, ma'am," he said. "I had him on the end of my spear. I thought that it was rats. Mr Pym had sent me down a bun." His voice wobbled. "I was eating it."
+"It was me, ma'am," he said. "I had him on the end of my spear. I thought it was rats. Mr Pym had sent me down a bun." His voice wobbled. "I was eating it."
 
 "What did it feel like?"
 
@@ -3144,9 +3182,9 @@ It was light enough now for Rusk to make out her hand. It hung down at her side 
 
 "This one did," she said.
 
-She sounded pleased.
+Her voice had gone up.
 
-She didn't sound pleased as a soldier does when he's got the scent of something. Rusk had heard that often enough. It was the way that Marl sounded when someone had made a really good knot.
+Rusk had heard soldiers sound like that before, when they'd got the scent of something. This was the way that Marl sounded when someone had made a really good knot.
 
 Teck's fingers had got hold of his wrist.
 
@@ -3154,11 +3192,13 @@ Teck's fingers had got hold of his wrist.
 
 "So what did he want?" said the corporal. "There's a cash box. It's not been touched."
 
-"He wanted a page out of a book. The clerk says that he can't tell which.
+"He wanted a page out of a book. The clerk had tidied up before I got there. He'd put it back. There are a hundred and four of them, and he says that he can't tell me which.
 
 "He's extremely upset about it. He's so upset that he can't look at me." She was silent for a moment. "I like that old man. My first year on the road he used to keep me a slice of cake.
 
-"I asked him if he had seen its face. He said that it was very big. I asked him if he'd shouted straight away, and he said that he had. And then he started to cry."
+"I asked him if he had seen its face. He said that it was very big. I asked him if he'd shouted straight away, and he said that he had. And then he started to cry.
+
+"There was a chain on that end window. It didn't break. Somebody undid it with a key."
 
 "He's had a shock, ma'am."
 
@@ -3168,7 +3208,7 @@ She had squatted down. All at once there was a good deal more of her in the open
 
 She had her back to them. She was looking closely at the edge of the ice, where it was all smashed, and where a kind of wide smear came up out of it across the mud. Someone had scattered pebbles on that. They'd done it in the dark, and in a hurry, and they had scattered them rather too evenly, the way that you'd put currants on a bun.
 
-It had looked all right at five in the morning. Teck had stood back to look at it. He'd done it on his hands and knees, by feel, walking backward, flinging them out of his hat like a man sowing barley.
+It had looked all right at five in the morning. Teck had stood back to look at it. He'd done it on his hands and knees, by feel, walking backward, flinging them out of his hat.
 
 Rusk watched her see it.
 
@@ -3176,7 +3216,17 @@ She put out a finger and moved one of the pebbles. She laid it back exactly wher
 
 "There were two of them," said the captain.
 
-Her head began to turn. It went along the mud, a foot at a time. It went over a fish head, and an old boot, and the first of the dry stones. She had a straight nose, and eyes like a good strong lamp, and they were almost at the drain.
+Her head began to turn. It went along the mud, a foot at a time. It went over a fish head, and an old boot, and the first of the dry stones. She had a straight nose, and strong clear eyes, and they came along the wall as far as the drain, and there they stopped.
+
+"What's in that?" she said.
+
+"Rags, ma'am," said the corporal. "Mason had his torch in it. He says that somebody's been sleeping there."
+
+"Did he pull them out?"
+
+"Well, no, ma'am. They were *rags*."
+
+She'd put one hand down on the mud, to lean on. Rusk could see the stitching in the glove.
 
 "Captain Sorrel!"
 
@@ -3186,21 +3236,21 @@ She shut her eyes. She let out a breath, very slowly, through her teeth. "Is he,
 
 She stood up. The coat dropped, and it was only boots again.
 
-"What'll I tell the lads, ma'am?" said the corporal. "Do we get the nets out? He could be halfway to the sea."
+The corporal went after her. "What'll I tell the lads, ma'am?" he said. "Do we get the nets out? He could be halfway to the sea."
 
 "He's not in the river. He got out here, and there was someone to meet him. So he has a friend, and he's got a coat by now."
 
-The boots had started to move off, briskly, up the bank. "He's a Red. He's thin, he can sit still, and he's used to being cold. He came here on foot, because there's no horse missing its rider. And nobody in this whole town has told me that they've seen a stranger. I've asked forty people. What does that tell you?"
+The boots had started to move off, briskly, up the bank. "He's a Red. He's thin, he can sit still, and he's used to being cold. He came here on foot, because there's no horse missing its rider. And I've asked forty people if they saw a stranger, and they've all told me no.
 
-"That no one's seen one, ma'am?"
+"I asked Harris who was in the house last night. He said, nobody. Then he said, only the lad who drew the water. I said, what lad? He had to think. He said it was just some stray, who comes in to see the cat. What does that tell you?"
+
+"That it was nobody, ma'am?"
 
 "It tells me that they've seen one and they didn't think it counted." She'd stopped. She must have been right over their heads. "Who is it that comes and goes in every town in the kingdom, and sleeps out in the snow, and nobody ever looks at?"
 
 There was a short silence, while the corporal thought about it.
 
 "Oh," he said.
-
-Inside the drain Teck had put up his hand, very slowly, and taken hold of his own ear.
 
 "They come through here every day of the week," said the corporal. He sounded put out. "I must have let in four yesterday, with the wood."
 
@@ -3214,13 +3264,15 @@ She didn't speak for a moment. A gull had started up, over the water.
 
 "Shut the gates," said Captain Sorrel. "Both ends of the bridge as well. I want every stray in Tolbridge standing in the market square by noon. Be polite about it."
 
+Inside the drain Teck had put up his hand, very slowly, and taken hold of his own ear.
+
 ## Chapter 19: Every Stray in Town
 
 Teck went out to get a pie at ten o'clock, and at noon he was standing in the market square of Tolbridge with a soldier on each side of him.
 
 Rusk saw it through a gap between two carts.
 
-He'd told him not to go. He'd said it twice, and then he'd slept, all at once, as if he had been hit on the head. When he woke up the drain was empty and there was a crust on the stone by his face. It had been set down on a clean leaf.
+He'd told him not to go. He'd said it twice. But he had left off shivering, and the last thing he'd heard was Teck, in a high sort of voice, saying, "You've stopped. Why've you stopped? You want something *hot*." When he woke up the drain was empty and there was a crust on the stone by his face. It had been set down on a clean leaf.
 
 So he'd got himself out, and up the bank, with his coat done up to the neck and his cap pulled down over both his ears.
 
@@ -3256,7 +3308,7 @@ It was a good, thick, greasy rail. Thousands of people must have used it.
 
 He stood there. He was waiting for something to stop him. He thought that somebody might shout.
 
-You could hear the square from here. It made a sort of murmur. Now and then a voice came out of it, and he couldn't get the words. Someone laughed. They'd got to the part, perhaps, where they told you to turn round and put your hands on your head.
+The square made a sort of murmur, from here. Now and then a voice came out of it, and he couldn't get the words. Someone laughed. They'd got to the part, perhaps, where they told you to turn round and put your hands on your head.
 
 *He'll be hunting for me with his eyes,* he thought. *He won't be able to help it. He'll be so pleased that I'm not there.*
 
@@ -3286,9 +3338,19 @@ She had picked it up in one night, off a wet floor. She'd do this just as well.
 
 Rusk watched the old man being led up to the end of the row. Pym was the colour of candle wax. His lips were moving. He was counting them, he couldn't help it. He'd get to fourteen, and he'd know that there was one short.
 
-You could see how it would go. He'd get to Teck, who had been twice in his house, and played with his cat. *You had a friend with you, didn't you?* she would say, quite kindly. *Where's your friend?*
+The captain had stopped behind the ninth.
 
-And she'd be looking straight at Pym's face when she said it.
+"Somebody drew the water last night, at the toll house," she said. She said it kindly, to the back of Teck's neck. "It was a lad who'd come in to see the cat. Was that you?"
+
+"He's got a bad back," said Teck. It came out as a squeak. "Mr Pym has."
+
+"It was good of you. You had your supper there on the eleventh, too. The guard on the stairs lent you his scarf. I had to ask him three times before he'd tell me. He thinks that you're a nice lad." She waited a moment. "He says there were two of you."
+
+Teck's mouth had opened. He was looking at the chimney as if it might be written there.
+
+"No one's cross," said the captain. "I only wondered where the other one had got to."
+
+She wasn't watching Teck at all. She was looking along the row, at Pym's face.
 
 The cold came up through the soles of Rusk's boots. He'd stood like this in a yard, nine days... no. It was twelve. The snow had been on his sleeve.
 
@@ -3316,9 +3378,11 @@ He walked. He couldn't do anything about the limp. His boots sounded extremely l
 
 Someone laughed. The corporal wrote it down.
 
-The captain hadn't said anything. Over by the fountain, she'd turned her head when the crowd opened, and she had watched him the whole way, from the carts, with the same bright, steady, interested look that she had given to the pebbles.
+The captain hadn't said anything. She'd turned her head when the crowd opened, and she had watched him the whole way, from the carts, with the same bright, steady, interested look that she had given to the pebbles.
 
-Down at the ninth place, somebody had made a noise like a kettle.
+"I see," she said, to the back of Teck's neck. "Thank you."
+
+Teck made a noise like a kettle.
 
 "You want your head seeing to," said the woman with one eye. Her lips hardly moved. She was looking straight in front of her. "You were *out*. I could see your hat."
 
@@ -3352,7 +3416,7 @@ He shook his head.
 
 "Go and wipe his coat, then."
 
-He had to do it in front of everyone. He did it with his sleeve. The bald man stood and shook, and kept his eyes on the fountain. It was the first thing about the whole morning that seemed to have frightened him.
+He had to do it in front of everyone. He did it with his sleeve. The bald man stood and shook, and kept his eyes on the fountain.
 
 ---
 
@@ -3366,7 +3430,7 @@ Twelve. Thirteen. Fourteen was the woman with one eye. "No, thank you, my dear,"
 
 He came to Rusk.
 
-He had cut himself shaving, and stuck a bit of paper on it. This close, you could smell the soap, and the peppermint, and beneath it something sour that hadn't been there two days ago. His eyes were red all round the rims.
+He had cut himself shaving, and stuck a bit of paper on it. This close, there was the soap, and the peppermint, and beneath it something sour that hadn't been there two days ago. His eyes were red all round the rims.
 
 He looked at Rusk's coat, and the cap that he was holding in front of him, and his hands, where every nail was split. He saw the left ear. Then he raised his eyes, slowly, as if they'd been tied to something and he had to pull them up.
 
@@ -3414,9 +3478,13 @@ It lay somewhere between ten minutes and fifteen. He'd have to get there on half
 
 ---
 
-He did eleven. He was a bald, stooping, brown wolf with a cough. When he fell over a soldier put a blanket on him and gave him a cup of soup, and he was told that he could go. He was so astonished that he tried to give back the blanket.
+He did eleven. He was a bald, stooping, brown wolf with a cough. While he was doing it a soldier turned out his pockets on the bench. He shook the man's coat. He held his boots upside down, one after the other, and banged them on the wall.
 
-The next one did nine. There was one that did thirteen. The woman with one eye couldn't manage more than six.
+"It's a sheet of paper," the captain had told him. "It'd be folded small. It might be wet."
+
+When the bald man fell over they put a blanket on him and gave him a cup of soup, and he was told that he could go. He stood there. Then he tried to give back the blanket.
+
+The next one did nine. There was one that did thirteen. The woman with one eye said that she'd go now, and get it over. She couldn't manage more than six.
 
 Sorrel got up. She walked across, and squatted, and put the back of her hand against the wolf's side while it was still a wolf. She felt along its ribs. "When did you last have a proper meal?" she asked her, when she'd changed back.
 
@@ -3424,15 +3492,17 @@ Sorrel got up. She walked across, and squatted, and put the back of her hand aga
 
 "Give her two," said the captain.
 
-That was how she did it. She had the clock, but she hardly ever looked at it. She watched their eyes, and their legs. She had seen when the bald man was going to fall at least a minute before he did. Rusk had seen it, too. Something went at the back of the knee.
+Rusk watched the boots. There were ten pairs to go before his. He'd nowhere to put his hands. There was a wall behind him, and it was smooth.
+
+The captain had the clock, but she hardly ever looked at it. She watched their eyes, and their legs. She had seen when the bald man was going to fall at least a minute before he did. Rusk had seen it, too. Something went at the back of the knee.
 
 Teck was ninth. He had a very high colour. He peeled off his shirt, and looked straight past Rusk, and went down on all fours.
 
-He didn't run. He stood there on the cobbles, yellow and shaking, with his ears flat, and pushed it down. You could see him doing it. You could practically see him make the ring with his finger and thumb.
+He didn't run. He stood there on the cobbles, yellow and shaking, with his ears flat, and pushed it down. You could practically see him make the ring with his finger and thumb.
 
 *Don't,* thought Rusk. *Not today. Let it go. You great fool.*
 
-Ten minutes went by. Then it was twelve. A soldier whistled. Fourteen. At fifteen Teck's back legs went out from under him, and he sat down, and turned into a boy with a wide, blue, triumphant smile.
+Ten minutes went by. Then it was twelve. A soldier whistled. Fourteen. At fifteen Teck's back legs went out from under him, and he sat down, and turned into a boy with blue lips and a smile that went right across.
 
 "Fifteen!" he said. "Was that fifteen?"
 
@@ -3442,7 +3512,7 @@ It had grown extraordinarily quiet. The smile was still there. Behind it, Teck h
 
 "My uncle," he said. "He's got a clock."
 
-She gave him a long look. Then she glanced at his hands. He had them clutched against his chest, and they had gone quite dead. One was in a wet woollen glove and the other was bare, with a long graze across the back of it, from ice.
+She gave him a long look. Then she glanced at his hands. He had them clutched against his chest, and they had gone dead. One was in a wet woollen glove and the other was bare, with a long graze across the back of it, from ice.
 
 She pulled off her own gloves. They were grey leather, lined with something. She dropped them in his lap.
 
@@ -3458,7 +3528,7 @@ She pulled off her own gloves. They were grey leather, lined with something. She
 
 "The grey one."
 
-He'd got his shirt off by now. He had put his boots by the wall, side by side, with the left one behind the right.
+He'd got his shirt off by now. He had taken his boots off sitting down, with his back to the bench. Both his socks had gone into the left one, wet, and he'd pushed them down as far as they would go. He'd stood it by the wall, behind the right one.
 
 He could feel her eyes going over him. They stopped at the yellow bruise on his ribs, that was a fortnight old. They stopped at his fingernails. He'd kept the rag round his thigh, and it was clean on the outside, because Teck had thought of that.
 
@@ -3481,6 +3551,8 @@ There was nothing there.
 He stayed as he was, with his head hanging. He heard the clock. He went down into the place underneath his breastbone, where it always was, and he felt around on the floor. It was like looking for a coin in a dark barn.
 
 *You eat, and you sleep, and it comes back,* Marl had told him. *You give it a night. Don't you ever go poking about in there on the same day, or you'll put it out for good.* He'd given it eleven hours.
+
+Something shifted, a long way down, underneath the boards. It was big, and it was slow, like a cow turning over in the dark. He took his hand off the floor. He let it alone.
 
 He found a bit of warm ash.
 
@@ -3510,9 +3582,15 @@ The back of a hand touched his side. She had bare fingers now. She'd given away 
 
 She didn't say anything. She stayed there, squatting next to him, with her face on a level with his.
 
-*Tolly. Tolly's gran. The boy with the bad foot.* The yard had started to go dark round the edges. Seven. He'd have settled for nine, now. The woman with one eye had done six, and she had been let go. But she'd had ribs like a boat. You could see that she'd starved. He'd had soup with the clerk.
+*Tolly. Tolly's gran. The boy with the bad foot.* The yard had started to go dark round the edges. Seven. He'd have settled for nine, now. The woman with one eye had done six, and she had been let go. But she'd had ribs like a boat. He'd had soup with the clerk.
 
-A pair of boots was standing against the wall. He put his eyes on them. The left one was behind the right.
+The soldier had come along the wall as far as his coat. He shook it. A bit of eggshell fell out. He picked up the right boot, and banged it, and put it down.
+
+He picked up the left one.
+
+He banged that, too. Nothing came. He stuck his hand in, up to the wrist. He stopped. He drew it out, and sniffed it, and looked at the sock that had come with it. It had been a fortnight on the road. He dropped it back in with two fingers, and went over to the pump.
+
+The captain had turned her head to see. She looked at the boot. She watched the soldier working the handle.
 
 Eight. *Wendel.* He'd reached the forge. The door stood open. *Go in,* he said to himself. *It's warm in there. She's got the bucket.* Nine.
 
@@ -3522,7 +3600,7 @@ He caught it. He couldn't have said how. He took it up from behind, with everyth
 
 Ten.
 
-He could fall now. Ten would do. Somebody had done nine. He was so grateful that his eyes stung. He only had to let go. He'd begun to open his fingers.
+He could fall now. Ten would do. Somebody had done nine. His eyes stung. He only had to let go. He'd begun to open his fingers.
 
 *It'd be round,* he thought. *Ten. On the stroke of it.* She'd be sitting there with her clock, and she would think, now, isn't that neat.
 
@@ -3546,7 +3624,11 @@ He drank it. When his eyes had cleared, she was still squatting there. Her elbow
 
 She was looking at his hand. It was lying on the blanket, palm up, with the fingers curled, and the old burn went straight across it.
 
-"Is that everyone?" said the corporal. He'd got his list. "It's nobody, then, ma'am. There's no one went under six or over fifteen. Shall I let them out?"
+"Is that everyone?" said the corporal. He'd got his list. "It's nobody, then, ma'am. There's no one went under six or over fifteen. There's only the lad with the cat, and this one that came in after him."
+
+"Mr Pym had a good look at both of them," said the captain. "He says not. Would you like to go and tell him that he's made a mistake?"
+
+"No, ma'am," said the corporal. "Shall I let them out?"
 
 She didn't answer at once.
 
@@ -3582,13 +3664,13 @@ It was past noon, on the fifteenth day. They'd come six miles out of Tolbridge, 
 
 The chapel had no roof. In front of it four stone arms stuck out from a stone post, and somebody had hung a wreath on that at harvest time, and the wreath had gone black.
 
-One arm said HIGHMARK. One said SALTGATE and THE HARBOUR. One pointed back the way they had come. The fourth had lost its end, and it only said FELLS.
+One arm said HIGHMARK. One said SALTGATE and THE HARBOUR. One pointed back the way they had come, to TOLBRIDGE and THE FELLS. The fourth had dropped off.
 
 "She let us go," said Rusk.
 
 "I know she did! It was the mule."
 
-"She knew, Teck. She had her hand on me."
+"She knew, Teck. She had her hand on me. She saw that man not care for my sock, and she never said a word."
 
 The laugh went out of the boy's face. He pulled the grey gloves up at the wrist. He hadn't taken them off, not even to eat.
 
@@ -3608,7 +3690,7 @@ Rusk showed him. Teck got down close to it. He wasn't a quick reader. He did it 
 
 "*Sound*," he said. "*Cries.*" He sat back on his heels. "Did he?"
 
-"No. He never did. He'd come off a roof, once, and he only said that it was higher than it looked." Rusk smoothed out a corner that didn't need it. "I didn't know that it was a thing you could put. I'd have thought that they all would be."
+"No. He never did. He'd come off a roof, once, and he only said it was higher than it looked." Rusk smoothed out a corner that didn't need it. "I didn't know it was a thing you could put. I'd have thought they all would be."
 
 "They'd have put it for me," said Teck.
 
@@ -3618,33 +3700,29 @@ A few grains of snow blew along the step. They both leaned over the page, to kee
 
 "And that's the ones with the boats," said Teck.
 
-"That's a hundred and fifty-nine. They went over the sea. Someone knows what that crown is. At Saltgate they'll know. And there's the harbour book." His finger had gone down to the bottom of the last column. It went there by itself, now. "It says that they've got me in it."
+"That's a hundred and fifty-nine. They went over the sea. Someone knows what that crown is. At Saltgate they'll know. And there's the harbour book." His finger had gone down to the bottom of the last column. It went there by itself, now. "It says they've got me in it."
 
 "Is that where we're going, then?"
 
-"It's a week. There's a carrier's barn at Coldwell, they'd let us in. I'd say that it's a week and a day, if my leg holds up."
+"It's a week. There's a carrier's barn at Coldwell, they'd let us in. I'd say it's a week and a day, if my leg holds up."
 
 "It's a good plan," said Teck.
 
 "It's eight years," said Rusk. "I've had nothing for eight years, I've been looking in people's *faces*. And it was written down."
 
-He folded one corner in, and folded it out again. "There's one on here that's six. He'll be fourteen. If I leave it till the thaw then there's no knowing. They might move him. They might burn the thing, the harbour one. They're calling them all in. You heard Pym."
+He folded one corner in, and folded it out again. "There's one on here that's six. He'll be fourteen. If I leave it till the thaw there's no knowing. They might burn the thing, the harbour one. They're calling them all in, you heard Pym. It's got to be now."
 
-"Yes."
-
-"You see that. It's got to be now."
-
-"I said that it was a good plan," said Teck.
+"I said it was a good plan," said Teck.
 
 He was picking a bit of moss off the step. He laid it down, picked it up, and turned it over.
 
-There was a cart coming along the Highmark road. It was a long way off. You could hear the axle.
+There was a cart coming along the Highmark road. It was a long way off. The axle squealed.
 
 "There's the other side," said Rusk.
 
 Teck said nothing at all.
 
-"It's three hundred and forty. I'm not going to say that it isn't." He'd begun to talk faster. "But there's their own Alpha, there. They'll have a watch on the road. They'll have seen forty sledges go by, they'd have to be blind. Someone will have told them by now. That trader. Anybody could have.
+"It's three hundred and forty. I'm not going to say it isn't. But there's their own Alpha, there." He'd begun to talk faster. "They'll have a watch on the road. They'll have seen forty sledges go by, they'd have to be blind. Someone will have told them by now. That trader. Anybody could have.
 
 "And if they haven't been told, and I walk in there, then who am I? I've got a hole in my ear. I'd be saying that the King's soldiers are coming at midwinter, and I know it because I stole it from the King. They'd set about me with a hay fork.
 
@@ -3652,11 +3730,11 @@ Teck said nothing at all.
 
 He had to stop for breath.
 
-"There isn't anything that I could do about it," he said. "I could do something about these."
+"There isn't anything I could do about it," he said. "I could do something about these."
 
 He'd laid his palm down on the names.
 
-It was all true. He had been over it since the river, back and forth, looking for the crack, and he hadn't found one. He'd have said the same to anyone who asked him. Marl would have said it, and she'd have said it in half the time.
+It was all true. Marl would have said it, and she'd have said it in half the time.
 
 "You don't have to tell me," said Teck. "I just came for the walk."
 
@@ -3682,7 +3760,11 @@ He did the right one first. He took a long time about the lace. He could feel th
 
 "It says all of them."
 
-"It says all of them, and then underneath it says, *Grey gloves, and one with a limp. Let by.* It's got her name on." He was a stout, comfortable man, and it had plainly been puzzling him since breakfast. "She only wants to know which road." He licked a pencil. "What'll I put?"
+"Read the bottom," said the older one.
+
+He was a stout, comfortable man, and it had plainly been puzzling him since breakfast. He had brought the paper back with him, pinched against his cards. Rusk had learned to read upside down at a great many gates. *Grey gloves, and one with a limp. Let by. Find out which road.* It had her name on it.
+
+The soldier licked a pencil. He looked up at the sky. "Off anywhere nice?" he said.
 
 There was a bird on the pole. Rusk watched it wipe its beak.
 
@@ -3690,7 +3772,9 @@ There was a bird on the pole. Rusk watched it wipe its beak.
 
 "South," the soldier wrote. He lifted the pole. "She says to mind that leg."
 
-Neither of them spoke until the hut was out of sight. Then Teck said, in a small voice, "I don't think that I like being let go."
+Neither of them spoke until the hut was out of sight. Then Teck said, in a small voice, "I don't think I like being let go."
+
+Rusk had looked back, before the bend. The stout one was still writing. It was a long time to take over a word like that.
 
 A little farther on, a man with a hay wagon let them sit on the tail of it. He'd seen the ears, and he'd shrugged. He was going to Coldwell himself, for another load.
 
@@ -3698,7 +3782,7 @@ A little farther on, a man with a hay wagon let them sit on the tail of it. He'd
 
 "What are they there for?" said Teck.
 
-"Couldn't tell you." He clicked his tongue at his own horse. "I said to the sergeant, what's it all in aid of? He said, 'How's your family?' So I said, 'They're very well, thank you.'" He laughed, and then after a bit he stopped. "I've got the roof to do, you see," he said. "I'd never have got the roof done."
+"Couldn't tell you." He clicked his tongue at his own horse. "I said to the sergeant, what's it all in aid of? He said, 'How's your family?' So I said, 'They're very well, thank you.'" He laughed. Nobody else did.
 
 He didn't talk any more after that.
 
@@ -3708,17 +3792,19 @@ He tried it out under his breath, so as to have it ready. He would have his cap 
 
 He found he couldn't think what came next. He'd always had that part.
 
+A small girl was sitting on a field gate with a crust. She waved to the wagon. Teck's arm went up by itself, in its big grey glove. He looked at it. He put it down again, and sat on it. The girl went on waving until they were round the bend, in case they'd only not seen her.
+
 "What's Lodd like?" he said to Teck.
 
 Nobody answered him.
 
 He looked round. The boy was sitting on the other corner of the wagon with his feet hanging down and his chin on his fists, in the big grey gloves. He was watching the road go away from under them.
 
-You could see a good way back from there. You could see the poplars, getting smaller, and the roof that the chapel hadn't got. Behind that ran a dark blue line with some white along the top of it. That was the mountain. Grayle would be at the near end of it, and round at the back...
+They'd come farther than he had thought. There was the mill, and the poplars, getting smaller, and the roof that the chapel hadn't got. Behind that ran a dark blue line with some white along the top of it. That was the mountain. Grayle would be at the near end of it, and round at the back...
 
 "It's got a clock tower," said Rusk. "I think it's got a clock."
 
-He'd known Teck for two weeks. In that time he had never once wished that the boy would say something. You could live beside a mill for years, and only hear it when it stopped.
+He'd known Teck for two weeks. In that time he had never once wished that the boy would say something.
 
 The wagon went over a stone, and creaked, and rolled on.
 
@@ -3726,7 +3812,7 @@ The wagon went over a stone, and creaked, and rolled on.
 
 "Mm?"
 
-"You think that I ought to go up there."
+"You think I ought to go up there."
 
 "I never said so."
 
@@ -3742,9 +3828,9 @@ Teck scratched his nose with a leather finger. He was considering it. He looked 
 
 "You had a plan, and I just had a ladle."
 
-He smiled, quite kindly. Then he turned up the collar of his coat, and pulled his cap down, and put his chin back on his fists.
+He smiled. Then he turned up the collar of his coat, and pulled his cap down, and put his chin back on his fists.
 
-The mill went by. The sun had got in behind a cloud. All the colour went off the fields at once, as it does in the winter, and there was only black and white. The man at the front had begun to whistle. It was just some tune.
+A barn went by. The sun had got in behind a cloud. All the colour went off the fields at once, as it does in the winter, and there was only black and white. The man at the front had begun to whistle. It was just some tune.
 
 *What did you want to happen?*
 
@@ -3800,7 +3886,7 @@ He had thought it would make Teck laugh. He'd told him about it, twice.
 
 He'd been walking on the other side of the road, in the rut, by himself.
 
-They climbed up on the bank and stood in the snow to their shins. Behind them the harbour road ran on south over the hill, clean and empty, with the sun on it. You could smell the sea already, if you wanted to. Teck had said that he could smell it. It was the first thing he'd said all day.
+They climbed up on the bank and stood in the snow to their shins. Behind them the harbour road ran on south over the hill, clean and empty, with the sun on it. Teck had said that he could smell the sea. It was the first thing he'd said all day.
 
 Three sledges came up out of the hollow at a walk.
 
@@ -3830,7 +3916,7 @@ It was a tune that Rusk knew. You sang it to get them to put their arms in their
 
 "Morning," said the driver.
 
-He had noticed them. He took the rivets out of his mouth, one at a time, and stood them up along his knee. He had a frank, sunburnt, sociable face, and he'd clearly been wanting somebody to talk to since Highmark.
+He had noticed them. He took the rivets out of his mouth, one at a time, and stood them up along his knee. He had a frank, sunburnt, sociable face, and he'd clearly been wanting somebody to talk to since the depot.
 
 "Morning," said Teck. It was only a movement of the lips.
 
@@ -3874,9 +3960,11 @@ The driver looked down at him. His face was just as friendly. But he'd stopped t
 
 "Well, it's for the *hills*, isn't it," he said. "It's so they don't fall off."
 
+"Somebody could hold on to them," said Teck.
+
 "Well, you can't be there to hold their hands," said the driver. "But you can do that much for them, can't you?"
 
-The horse in front had finished. Somebody whistled. He gathered up his rivets, and popped them back in between his lips, and shook the reins, and the strap slid out of Rusk's fingers. The runners began to hiss. They went by over the planks, quite slowly, with all the little buckles swinging. The humming started up once more on the far side of the bridge.
+The horse in front had finished. Somebody whistled. He gathered up his rivets, and popped them back in between his lips, and shook the reins, and the strap slid out of Rusk's fingers. The runners began to hiss. They went by over the planks with all the little buckles swinging. The humming started up once more on the far side of the bridge.
 
 *Three for the washing that hangs on the line.*
 
@@ -3884,7 +3972,7 @@ The horse in front had finished. Somebody whistled. He gathered up his rivets, a
 
 Teck had sat down on the bank. He'd got both of the grey gloves over his face.
 
-The mill had started up behind them. You could hear the wheel take hold of the ice, and crack it, and go round.
+The mill had started up behind them. The wheel took hold of the ice, and cracked it, and went round.
 
 Rusk got down onto the road again.
 
@@ -3907,6 +3995,10 @@ It would all go like a clock, and no one would have to get cross. By the morning
 One of them might get left. There was always one. He'd be standing on the road in his father's coat, and he'd have no idea why.
 
 He would think that it was something he'd done.
+
+He knew what he was doing. He'd have been glad if somebody else had been doing it.
+
+*Ivo, 6. Sound. Cries.* He'd be fourteen. He was down that road, if he was anywhere. *I've got you,* a boy had told him, with hold of his hand. *I'm right here.*
 
 *It's nothing to do with us,* said Marl.
 
@@ -3942,7 +4034,13 @@ He counted. Two short. One long. Two short.
 
 "Stray," said Rusk. "It means a stray, with something on him."
 
-They'd come forty miles in a day and a half, and kept to the woods since the bridge. Rusk had gone on four legs whenever he could, and when he couldn't he had walked on two, and held on to trees.
+They'd had to go back through Tolbridge. There was only the one bridge. They had walked in under the arch at dusk, behind the third of the sledges, and the guard had looked at the gloves, and at the limp, and run his thumb down his bit of paper.
+
+"What'll I put?" he'd said.
+
+"North," said Rusk, and he had written it down. There had been a lamp lit in the end window. There wasn't a cat in it.
+
+They'd come thirty miles since then, all night and all day, and kept to the woods. Rusk had gone on four legs whenever he could, and when he couldn't he had walked on two, and held on to trees.
 
 He'd eaten, and slept a bit, and the ash in his chest had turned back into something that you might call a fire, a small one, with a crack in it.
 
@@ -3952,7 +4050,7 @@ He'd eaten, and slept a bit, and the ash in his chest had turned back into somet
 
 "He was so *brave*, though."
 
-"He was," said Rusk. "That was on the fourteenth. He'll have had to go home after it, and lie there." He could see him doing it. He could see the nightcap. "He can't have a thing that's wrong and not say so. He's never learned how. I expect he held it in for three whole days."
+"He was," said Rusk. "That was on the fourteenth. He'll have had to go home after it, and lie there." He could see him doing it. He could see the nightcap. "He can't have a thing that's wrong and not say so. He's never learned how. He'll have held it in for three whole days."
 
 The horn to the west had started again. They could hear hooves under it.
 
@@ -3974,15 +4072,13 @@ A woman was sitting on a stool, milking.
 
 She had her forehead against the flank of a red cow. She'd turned her head to see. She saw a boy with straw in his hair, and a man holding on to the doorpost, and the two notches. Outside, somebody was hammering on the door of the house.
 
-There was thirty on him. It was more than the cow had cost.
+There'd be money on him by now. It might well be more than the cow had cost.
 
 Her hands had never stopped. The milk went into the pail, *hiss, hiss,* one side and then the other.
 
 "They came by here in the night," she said. "A week ago. All those sledges." She spoke as if they had been in the middle of a conversation. "I got up to see to this one, and I stood in the yard. I'd got the door open. They went right past me. I've not had a proper night's sleep since."
 
 No one said anything. The cow shifted its feet, and blew into the manger.
-
-"I keep thinking there was something that I ought to have shouted," said the woman.
 
 "Hello, in there!" called a soldier, in the yard.
 
@@ -3992,21 +4088,27 @@ They went by so close that Teck's coat brushed her shoulder. She had put her for
 
 "There's nobody been through but the cat," they heard her say. Her voice was as flat as a plate. "Mind that pail."
 
+The pail went over. They heard it roll.
+
+"What's your name, missus?" said the soldier. He had to ask her twice.
+
 ---
 
 "You took your time," said Marl.
 
-It was after midnight. They had come round the shoulder of a hill, and there was a sheepfold with a bit of roof on it, and a spark under the roof, and she was sitting beside that with her boots off. She had a hare on a stick.
+It was after midnight. They had come round the shoulder of a hill to a sheepfold with a bit of roof on it. Every carrier on that road knew it. There was a spark under the roof, and she was sitting beside that with her boots off. She had a hare on a stick.
 
 Teck gave a sort of sob, and fell over her feet. He'd run most of the last mile, and he had done it on two legs, with his mouth shut, because he had been told to. She pushed him to one side with her heel, and turned the hare.
 
 "I was at Coldwell on the sixteenth," she said to Rusk. "A man with a hay cart told me that he'd had two of you, going south, and that one was a chatterbox, and he'd gone quiet. I thought, that's not right.
 
-"So I sat down and waited to see." She peered up at him. The firelight ran about in all her creases. "And then there you went. Straight past the end of the barn, with your chin stuck out. You had a face on you like the day I met you. I couldn't have caught you up if I'd had wheels."
+"So I sat down and waited to see." She peered up at him. The firelight ran about in all her creases. "And then there you went. Straight past the end of the barn, with your chin stuck out. You had a face on you like the day I met you.
+
+"So I found some wheels. There's a man takes the bread up to that camp. He'll carry anybody that'll listen to him."
 
 "You were following us."
 
-"I was *walking*. It's a free road." She pinched the hare. "There's horns out for you from here to the sea. They know what you've got. It isn't only that there's a leaf gone. They know which one, and what's on the back of it. The old man wrote it out for them. He did them a fair copy."
+"I was *sitting*. It's a free road." She pinched the hare. "There's horns out for you from here to the sea. They know what you've got. It isn't only that there's a leaf gone. They know which one, and what's on the back of it. They were full of it at the crossroads. The old man wrote it out for them. He did them a fair copy."
 
 Rusk lowered himself down against the wall. His leg wouldn't bend, so he put it out in front of him.
 
@@ -4018,11 +4120,11 @@ She couldn't read. She held it to the fire all the same, and turned it round, an
 
 He showed her.
 
-"It's very small," said Marl, after a time.
+"It's very small," said Marl.
 
 "He squeezed it in."
 
-She was quiet for a time. A lump of snow slid off the roof. She put the tip of her finger on it, on the crooked little line at the bottom, and it covered him up completely. Then she turned the paper over. "And this is them that you don't know."
+A lump of snow slid off the roof. She put the tip of her finger on it, on the crooked little line at the bottom, and it covered him up completely. Then she turned the paper over. "And this is them that you don't know."
 
 "Three hundred and forty. It's for midwinter. I saw the straps, Marl. They've put fur on them."
 
@@ -4054,7 +4156,11 @@ She let go. She pulled the other leg off the hare and gave him that as well.
 
 ---
 
-She let them finish. She even let them lick the bones. After that she took a stick and drew on the floor of the fold, in the ash.
+She let them finish. She even let them lick the bones.
+
+"I still say you're a fool," she told Rusk. "You're not to go thinking I don't. I had three nights in that shed when you'd gone. It was lovely and quiet." She was poking at the fire. "I kept on waking up, about when you'd have got to the weavers."
+
+After that she took a stick and drew on the floor of the fold, in the ash.
 
 "That's the mountain," she said. "This is Grayle. We're here. And that's Fellside, right round at the back, d'you see? As the crow flies you could spit on it.
 
@@ -4104,7 +4210,7 @@ The boy with the lunch tin had a hole in the town wall, behind the slag heap, wh
 
 It was the eighteenth night, without a breath of wind, and the smoke went straight up. The three of them kept to the backs of the houses, one behind the other, with Marl in the middle, and each time a door opened they stood still and turned into a woodpile.
 
-You could hear the hammer from two lanes off. It was light and quick, with a skip in it. *Tink-tink, tink. Tink-tink, tink.* Rusk had been walking faster for some time before he understood why. Wendel had worked like that. It was how you could tell he was in a good mood.
+The hammer carried two lanes. It was light and quick, with a skip in it. *Tink-tink, tink. Tink-tink, tink.* Rusk had been walking faster for some time before he understood why. Wendel had worked like that. It was how you could tell he was in a good mood.
 
 The door of the smithy stood wide open to the snow.
 
@@ -4152,7 +4258,7 @@ It took her a moment.
 
 "No. You looked at the wheel." He was finding it difficult to say. He had been carrying it since the second day, and it was an awkward shape.
 
-"She did that. When they took her. I ran along beside, and I yelled at her, and she wouldn't look. I always thought that she couldn't stand the sight of me." He got a breath. "Your cheek was going. So was hers."
+"She did that. When they took her. I ran along beside, and I yelled at her, and she wouldn't look. I always thought she couldn't stand the sight of me." He got a breath. "Your cheek was going. So was hers."
 
 A coal shifted. All the light in the place moved over, and moved back.
 
@@ -4186,7 +4292,7 @@ It was next to Benno's. It was about four times as long. There was a hole in the
 
 "That's Dunn's old boots," said Ketta. "I put them there to dry."
 
-The foreman thought about that. Rusk could see one of his hands. It was on the pick handle, and it had begun to rub up and down. He was a neighbour, you could tell. He'd have been able to feel her heart from the end of the lane.
+The foreman thought about that. Rusk could see one of his hands. It was on the pick handle, and it had begun to rub up and down. He was a neighbour. He'd have been able to feel her heart from the end of the lane.
 
 "Are you all right, lass?" he said, in a different sort of voice.
 
@@ -4194,7 +4300,7 @@ The foreman thought about that. Rusk could see one of his hands. It was on the p
 
 It was some time before he answered.
 
-"Right you are," said the foreman. He'd picked up the bucket. He got as far as the door with it. "I'd get those boots in," he said, looking out at the snow. "If I was you. They'll be round here in an hour."
+"Right you are," said the foreman. He'd picked up the bucket. He got as far as the door with it. "I'd get those boots in," he said, looking out at the snow. "If I was you. I'll be back here in an hour, with them, and I'll have to look."
 
 She gave him time to get to the corner. Then she leaned on the anvil, with both hands, and let her head hang down.
 
@@ -4232,7 +4338,7 @@ She made a small sound. It could very nearly have been a laugh.
 
 He went on. He didn't do it in the voice that he had used for the geese. He gave them each what they used to have. He knew the way that people had said them, over walls, and up the stairs.
 
-Marl had sat down on an upturned tub with her chin on her stick. After the first column her lips had begun to go along with him. She was half a beat ahead, for she knew what came next. She'd had it every night for a year.
+Marl had sat down on an upturned tub with her chin on her stick. After Lodd her lips had begun to go along with him. She was half a beat ahead, for she knew what came next. She'd had it every night for a year.
 
 Teck was crouching by the sacks. He'd pulled a corner of one of them over the small boots. He was listening with his mouth open. He'd only ever had the number.
 
@@ -4244,7 +4350,7 @@ Teck was crouching by the sacks. He'd pulled a corner of one of them over the sm
 
 *Hoosh.*
 
-He'd got to the bottom of the first column. He turned the page a little, toward the light, and there was a smith at the top of the second.
+He'd got as far as Highmark. He turned the page a little, toward the light, and there was a smith.
 
 He ought to have thought. He had read it in the toll house, and in the drain, and on that wagon. He'd never once thought what it would be like to say it here.
 
@@ -4258,11 +4364,17 @@ She was standing with her two hands on the pole and her back to him. He could se
 
 She didn't go on with that.
 
-He waited. After a while the pole went slowly down, and the fire took a breath.
+He waited. The pole went slowly down, and the fire took a breath.
 
 "Go on," said Ketta.
 
-He read on. Outside, a night shift went by, boots and lamps. No one looked in. It was only the bellows, and somebody muttering. They were at eighty. They were at ninety. He read *112. Ketta, 15. To Grayle. Sound, thin. Reduced,* and she nodded, as you do when someone calls the roll.
+He read on. Outside, a night shift went by, boots and lamps. No one looked in. It was only the bellows, and somebody muttering. They were at thirty. They were at forty.
+
+"*Corry, 70. To Grayle.*"
+
+"He only saw the one winter," said Ketta.
+
+He read *112. Ketta, 15. To Grayle. Sound, thin. Reduced,* and she nodded, as you do when someone calls the roll.
 
 Then there were the ships.
 
@@ -4272,7 +4384,7 @@ He had been watching the paper. It was Teck who saw it. Rusk heard him catch his
 
 Ketta had turned round.
 
-She'd pushed the rag back off her hair. She was looking straight at Rusk, but he didn't think she saw him. She was seeing a lane.
+She'd pushed the rag back off her hair. She was looking straight at Rusk, but he didn't think she saw him. She was looking at something a long way behind his head.
 
 The fire had sunk, for the pole had stopped, and it was nearly dark in the smithy, and two red lights were burning in the middle of it. They weren't pink. There was no water in them. They were as red as the end of a rod.
 
@@ -4284,7 +4396,7 @@ His mouth had gone dry. He found his place with his thumb.
 
 "Wait," said Ketta.
 
-A boy used to follow her about, in her old coat. He used to hold the tongs for his father with both hands, and stick his tongue out while he did it. They had put him on the fifth sledge, because there was a space.
+Her brother used to follow her about, in her old coat. He used to hold the tongs for his father with both hands, and stick his tongue out while he did it. They had put him on the fifth sledge, by himself.
 
 She came round the end of the anvil. She put her finger down on the paper, and had to try twice to get it to the right line. She moved it along, past the name, and past the number, to the end, and then she held it there, under the little fat ship with the crown on its mast.
 
@@ -4309,6 +4421,10 @@ At the bottom she had stopped, and felt in her apron. She'd given Marl a fistful
 "I don't know. I had them on me." She had given Teck a cold potato. Then there was only Rusk, and she had nothing left. She'd stood there and hitched the boy up. The pumps were going, over their heads, like somebody breathing.
 
 "He'd be nineteen," she said. "Jem. He'll be taller than me." She had thought about it. "If you ever do come across him, you needn't bring him home. I'm not asking you that. I'd just like it if somebody told him I've still got the pea."
+
+She had shifted Benno to the other shoulder. "He asks for it at bedtime, this one," she said. "The boy who howled. I always stop before the lamps."
+
+Nobody had said yes, in all of this. She'd folded up the page and given it back to him, and gone to get the boy's coat.
 
 She put her hand against his chest, flat, and gave him a sort of push.
 
@@ -4342,15 +4458,19 @@ He let himself out. He lifted, and then he turned. It had been well greased. The
 
 "Yes."
 
-"I thought that it was." His voice had got hoarse, but it was just as slow. "She's all right, is she? She's not sent you because of anything?"
+"I thought it was." His voice had got hoarse, but it was just as slow. "She's all right, is she? She's not sent you because of anything?"
 
 "She's all right. She's at the forge. She brought us down."
 
-"Ah," said Dunn. He thought about it. "Then it's something that she wants me to do."
+"Ah," said Dunn. He thought about it. "I'd something off her in the night. I had to put down my end of a prop. The whole lane'll have had it, she'll have told them it was her thumb." He was frowning. "It wasn't bad, though. I couldn't make it out."
+
+"She found out where her brother went," said Rusk.
+
+The big man took that in. "Then it's something she wants me to do," he said.
 
 He looked so worn out. He had aged ten years. The creases round his eyes had been cut in with coal and then washed, over and over, till they were like the lines on a map. The wet cuffs had rubbed sores on his wrists.
 
-Rusk had made up a speech for him, in the night. It had started with *I'm sorry.* He had been quite pleased with one or two parts of it.
+Rusk had made up a speech for him, in the night. It had started with *I'm sorry.* He had been pleased with one or two parts of it.
 
 "I cost you this," he said. "I came to your house, and you've been down there ever since. I haven't got any way to pay you for it. I want something else from you as well. You ought to hit me first."
 
@@ -4430,7 +4550,7 @@ He leaned back against the bricks, with the gate held up in one hand. He put the
 
 Marl went first. She ducked in under the iron, holding up her skirts out of the wet. When she came level with him she stopped. She only reached to about his ribs.
 
-She looked up at the big blind face, and at the cough that was starting to work its way up through the tune, and she undid the top one of her three coats and hung it round his neck.
+She looked up at the big blind face, and at the cough that was starting to work its way up through the tune, and she undid her coat. She'd another under it, and a sack under that. She hung it round his neck, and did up his own jacket on top, right to the collar, so that it wouldn't show.
 
 She didn't say a word. He went on humming.
 
@@ -4472,7 +4592,7 @@ When Rusk came back, the boy was down on his hands and knees in the water with h
 
 "They're there. I'm here. Look at the lamp."
 
-"I know they're there. I *know* they are." His teeth were rattling. "I meant to say. I was going to say it at the gate, and then he was so... He had that thing tied round his eyes. I thought that I'd be all right if I sang."
+"I know they're there. I *know* they are." His teeth were rattling. "I meant to say. I was going to say it at the gate, and then he was so... He had that thing tied round his eyes. I thought I'd be all right if I sang."
 
 Marl had got down beside him. She didn't pat him. She took hold of his ear, the one with the notch in it, and held on to it firmly, as you'd hold a kettle.
 
@@ -4490,13 +4610,13 @@ Rusk took off his belt. He put one end of it through Teck's, and buckled it, and
 
 ---
 
-After the ninth fish they stopped, because Marl needed to. There was a shelf cut in the rock there. Somebody had left a row of tallow stubs along it, and a tin mug on a nail, and it was all furred over with white, like the inside of a kettle.
+After the ninth fish they stopped, because Marl needed to. There was a shelf cut in the rock there. Somebody had left a row of tallow stubs along it, and a tin mug on a nail, and it was all furred over with white.
 
 "There's two," said Teck.
 
 He was holding up the lamp. Dunn's chalk fish was where it ought to be, on the left hand. But there was another one next to it, underneath the white, that had been cut with a chisel. It was a good deal better than Dunn's. It had scales, and a cross sort of eye.
 
-Beside that was a third, quite tiny, very crooked, down at about the height of Rusk's knee, and it had been given legs.
+Beside that was a third, tiny, very crooked, down at about the height of Rusk's knee, and it had been given legs.
 
 "That's his dad's," said Rusk. "The big one."
 
@@ -4530,7 +4650,7 @@ They came up onto stones at the other side. They sat in a row with their backs a
 
 "What did you say to your fellow?" Marl asked him, when she could talk. "Back at the gate there. You said something."
 
-"I said I'd come back. I said that I'd get him off the deep level."
+"I said I'd come back. I said I'd get him off the deep level."
 
 "Did you, now."
 
@@ -4542,7 +4662,7 @@ He turned his head. In eight years she had never said it.
 
 "I was in a house with a door, then," she said. "I'd a pack.
 
-"There was a thing that went missing, and I'd been in the room. They're all very sorry. They stamp the paper. She was hanging on to my skirt. I said to her that I would be back by the Friday." She was staring straight in front of her at the black water. "She'll have been told that I was dead. It's kinder.
+"There was a thing that went missing, and I'd been in the room. They're all very sorry. They stamp the paper. She was hanging on to my skirt. I said to her that I would be back by the Friday." She was staring straight in front of her at the black water. "She'll have been told I was dead. It's kinder.
 
 "I'd have done it myself. And I've gone by that town every spring for thirty-eight years, with somebody's box on my back, and I go round by the other road."
 
@@ -4570,9 +4690,9 @@ It gave a sort of creak, and then a trickle.
 
 "*Run*," said Rusk.
 
-Teck ran. He had the lamp, and he went straight up the slope on the far side like a hare. The belt snapped tight and pulled Rusk off his feet, and he got them under him again, and ran too. The trickle had turned to a rattle. Something hit him on the shoulder.
+Teck ran. He had the lamp, and he went straight up the slope on the far side. The belt snapped tight and pulled Rusk off his feet, and he got them under him again, and ran too. The trickle had turned to a rattle. Something hit him on the shoulder.
 
-A prop went off behind him, like a cannon. The whole of the dark leaned over, and came down.
+A prop went off behind him. The whole of the dark leaned over, and came down.
 
 It seemed to go on for a very long time.
 
@@ -4598,7 +4718,7 @@ Teck had put down the lamp.
 
 He'd set it on a rock, with care, so that it wouldn't fall over. It was behind him now. He'd come down out of the light into all that roaring black dust with his eyes screwed shut, feeling in front of him along the ground with both hands. He found a wrist, and then he found another. He dug in his heels.
 
-She came out like a cork.
+She came out all at once.
 
 Rusk let go, and rolled, and the stone fell back in the place where she'd been.
 
@@ -4628,7 +4748,7 @@ He looked at that for as long as he could.
 
 Then he looked at what was nearer.
 
-There were prints in the snow, fresh that morning, with sharp edges. They went by not six feet from the hatch, and they'd gone round the trough, and stood for a time, and come back. They were good boots, five pairs of big ones, and a smaller pair that had walked a little apart from the rest.
+There were prints in the snow, fresh that morning, with sharp edges. They came up from the river to the trough. They'd gone round it, and stood for a time, and gone back down. They were good boots, five pairs of big ones, and a smaller pair that had walked a little apart from the rest.
 
 By the edge of the trough, stuck upright in the snow like a small flag, was the core of an apple.
 
@@ -4660,7 +4780,7 @@ Teck laughed. He'd got his arms round his knees. "I'm going to have a shop," he 
 
 Rusk was at the hatch with his eye to the crack. It had grown a rim of ice where he'd been breathing.
 
-He tried. He could get as far as the smoke, over there on the hill. He could get himself up to a door, and he'd have something in his hand, and he would give it to somebody. He couldn't see what came next. He'd always been the one who was outside when the door shut. It was the only side that he knew.
+He tried. He could get as far as the smoke, over there on the hill. He could get himself up to a door, and he'd have something in his hand, and he would give it to somebody. He couldn't see what came next. He'd always been the one who was outside when the door shut.
 
 "I'd have something to eat," he said.
 
@@ -4672,13 +4792,17 @@ They heard one of the men by the river laugh. A pot clanked. It came up to them 
 
 ---
 
-"She doesn't know that we're in here," Teck whispered. "Does she? She can't."
+"She doesn't know we're in here," Teck whispered. "Does she? She can't."
 
-"She knows that there's a hole," said Rusk.
+"She knows there's a hole," said Rusk. "She's seen Berrand's maps. She'd have been round by the river, on a horse, while we were counting props."
+
+"She could come up here and look in it."
+
+"They'll have heard that roof come down." He wiped the ice off the crack with his thumb. "I wouldn't send five men in after that. She'll sit there, and see if anything comes out."
 
 It was the middle of the morning of the twentieth day, and he was lying with his eye to the crack, where he had been for the whole of yesterday, and since it got light.
 
-He'd got to know all of them quite well. Five of them were men, orange-eyed, big and fit, in white smocks. They had a fire going down by the river, in the shelter of a sheepfold, with a pot on it. From there you could see the whole of the slope.
+He'd got to know all of them well. Five of them were men, orange-eyed, big and fit, in white smocks. They had a fire going down by the river, in the shelter of a sheepfold, with a pot on it. From there you could see the whole of the slope.
 
 They went out by twos, every hour, and walked along the bottom of the hill and back.
 
@@ -4686,7 +4810,7 @@ The sixth one didn't go with them. She sat on the wall with her chin on her knee
 
 Behind her was the river. Behind the river there was the smoke.
 
-"It's four miles," said Rusk. "To the first of the houses. There's a path that goes up to the left here, behind those rocks. It'd bring you round over the top. It's twice as far, but they can't see it from the fold."
+"It's four miles," said Rusk. "To the first of the houses. There's a path that goes up to the left here, behind those rocks, and over the shoulder. There's a sheep bridge, up where the river's narrow. It'd bring you down on the houses from behind. It's twice as far, but they can't see it from the fold."
 
 "Then we'll go that way," said Teck.
 
@@ -4740,7 +4864,7 @@ The boy didn't take it. He'd put his hands behind his back.
 
 Teck's mouth stayed open.
 
-"It'll take you two hours to get there," said Rusk. "With her, it's three. So someone's got to keep six of them busy for three hours." He tried to think of a way to say it that wasn't boasting. "I'm the only one who's any good at that."
+"It'll take you four hours to get there," said Rusk. "With her to get up to the hut, it's six. So someone's got to keep all of them busy for six hours." He tried to think of a way to say it that wasn't boasting. "I'm the only one who's any good at that."
 
 A cloud must have gone over. The stripe went dim, and came up again.
 
@@ -4840,7 +4964,7 @@ Rusk took him over the spring at Hallow's Mill.
 
 He had gone round it himself without seeming to. He'd bent his line by a yard or two, as you would for a puddle. The black wolf had seen a grey tail and nothing else for half a mile. He cut the corner.
 
-The ice didn't crack. It sighed. A piece the size of a cart tipped up on end, quite slowly, and he went down it backward, and it shut on top of him like a lid.
+The ice sighed. A piece the size of a cart tipped up on end and he went down it backward, and it shut on top of him.
 
 This was the moment. The other four had all sat down on their haunches, sliding and yelping. Rusk had half a mile of clear black ice in front of him, and nobody after him. He ran for ten strides. Then he found that he'd stopped.
 
@@ -4848,7 +4972,7 @@ He looked back at the place. The water was swinging to and fro in the hole.
 
 *Come on,* he thought. *Come on. It's to your left. Follow the light.*
 
-A hand came up, a man's hand, and slapped at the edge, and slid. Three of them were flat on their stomachs by then, holding one another by the ankles. They had him by the wrist. They had him by the hair. He came out bawling, as blue as a plum.
+A hand came up, a man's hand, and slapped at the edge, and slid. Three of them were flat on their stomachs by then, holding one another by the ankles. They had him by the wrist. They had him by the hair. He came out bawling, and blue.
 
 Rusk ran on. It had cost him most of the half mile.
 
@@ -4872,13 +4996,15 @@ He had seen it at once. It was how he would have done it. She'd no idea how long
 
 He used up the second hour on the islands.
 
-He counted nineteen of them, all willow and reeds, with frozen channels in between. He went in and out like a needle.
+He counted nineteen of them, all willow and reeds, with frozen channels in between. He went in and out of them.
 
 He led a red-brown wolf through a gap that was exactly as wide as a stray who hadn't been eating. It stuck. He doubled back under a fallen trunk, and lay along the bank, and let the other one go by so close that he could have counted its whiskers.
 
 The whistle blew. They changed.
 
-*Wendel. Alder. The midwife.* He'd gone up the lane four times.
+There was a watch-house on the bank after that, and then another. They were a mile apart. At each of them two more were standing by the door, stamping, with their coats undone. She put down two at every one, and she took up two.
+
+*Wendel. Alder. Annis.* He'd gone up the lane four times.
 
 In the third hour the wind got up. It came straight down the river with grit in it. He kept to the lee of the north bank, and the two behind him ran abreast, muttering to each other. They weren't hurrying any more. She must have told them not to. They kept their distance, and when he slowed they slowed.
 
@@ -4888,9 +5014,7 @@ The whistle blew.
 
 The hole in his hip had opened when he went over the weir. He was leaving a red spot by every fourth footprint. You could have followed him at night, by smell, with a cold.
 
-He ate snow. He was down to the bottom of the bag. He'd stopped feeling the heat as a fire at all. It was the size of an egg, and then a walnut. He curled himself round it and ran.
-
-*Marrit. Jenet. The boy with the...* The boy with what? He'd been on the ninth sledge. He'd known it at noon.
+He ate snow. He had all of the names. They came by, one after another, with a town after each. He could have told you what they'd had in their hands. It was the legs that had begun to leave things out. There'd be three of them, for a stride, and then there would be four.
 
 ---
 
@@ -4898,13 +5022,13 @@ They stopped playing with him a little after three.
 
 He never found out why. Perhaps the light had started to go. The whistle went twice, short, and he looked round, and all four of them were on the ice.
 
-He got to a line of stakes that somebody had put in for eel nets. He had his back against that. The first one in was the black wolf with the white sock. He'd dried off. He hadn't enjoyed himself this morning, and he came in low, without a sound, and hit Rusk in the chest.
+He got to a line of stakes that somebody had put in for eel nets. He had his back against that. The first one in was the black wolf with the white sock. He had ridden all day, and he'd dried off, and given somebody else the blanket. He hadn't enjoyed himself this morning, and he came in low, without a sound, and hit Rusk in the chest.
 
 There was a man at the cattle fair in Stennet who used to lift a bullock for a penny. He'd get underneath, and there would be a second or so when nothing happened. Rusk had always wondered what it was like for the bullock.
 
 He was in the air. He could see a lot of sky. The stakes went by, and the ice came up and smacked the breath from him, and he was sliding, spinning, with his legs all over the place. The black wolf was there already when he stopped.
 
-He bit. He got a mouthful of ruff. It was like biting a mattress. The other one simply shook him off, set its teeth in the loose skin over his shoulders, picked him up, and threw him the other way.
+He bit. He got a mouthful of ruff. The other one simply shook him off, set its teeth in the loose skin over his shoulders, picked him up, and threw him the other way.
 
 He got up.
 
@@ -4920,7 +5044,7 @@ He got up, and he couldn't see out of one eye. One of the ring had looked away. 
 
 *I'm still here,* Rusk thought. *You've got to come and do it again. That's another minute.*
 
-He got up. It hit him with its shoulder, and it was gentle about it, almost, as you'd close a door on somebody. He went over on his side.
+He got up. It hit him with its shoulder, and it was gentle about it, almost. He went over on his side.
 
 And there, with his cheek on the ice, he felt the cold come in.
 
@@ -4928,7 +5052,7 @@ And there, with his cheek on the ice, he felt the cold come in.
 
 He'd met it once before. He knew it straight away.
 
-The river was outside. This came from under the breastbone. The walnut had gone out, and a draught was blowing up through the place where it had been. It smelled of nothing. It was very quiet.
+The river was outside. This came from under the breastbone. The last of the heat had gone out, and a draught was blowing up through the place where it had been. It smelled of nothing. It was very quiet.
 
 It took his feet first. He watched it. The fur drew in along his forelegs, and there was the skin, blue white, with goose pimples.
 
@@ -4946,11 +5070,15 @@ Captain Sorrel sat down on the ice. She crossed her legs. She laid the spear acr
 
 He tried to say something. He hadn't got the lips.
 
-"You needn't. I'll say it, and you can nod." Her nose was red. She rubbed it on her sleeve. "You haven't got it on you. I can see that much. So it's the boy.
+"You needn't. I'll say it, and you can nod. I was nine feet from you under that bridge. They told me that it was rags, and I let them tell me.
+
+"And I saw my man not care for your sock." Her nose was red. She rubbed it on her sleeve. "I let you go, to see which road you'd take. That's in the report, too. It's got my name on it.
+
+"You haven't got it on you. I can see that much. So it's the boy.
 
 "I ought to have looked at the boy, you made me look at you. It was well done." She said this as she might have told a man that his buckle was undone. "He'll have to come down off that hill, sooner or later.
 
-"It's eight miles, and there's only the one road. I've a man on it. I'd rather that it was me who found him. I'd be careful."
+"It's eight miles, and there's only the one road. I'll have a man on it by dark. I'd rather that it was me who found him. I'd be careful."
 
 The light was going pink. A long way up the river, a duck was complaining.
 
@@ -4964,9 +5092,9 @@ She waited to see if he had understood.
 
 "I mean it. I'd put my name to it.
 
-"It'd have to take, with you, if you *wanted* it to. You'd be on somebody's roll. You could go into a shop. You'd have forty people who had to come out and look for you if you didn't come home." She'd stopped being a captain, for a second or so. She was leaning forward. "You can't like it. Out there. No one could."
+"You'd be on somebody's roll. You could go into a shop. You'd have forty people who had to come out and look for you if you didn't come home." She'd stopped being a captain, for a second or so. She was leaning forward. "You can't like it. Out there. No one could."
 
-He shut his eye. He was so tired. She meant every word of it, that was the worst of it. He had never had a better offer in his life.
+He shut his eye. He was so tired. She meant every word of it, that was the worst of it.
 
 "What's..." he said. It came out in a bubble. He tried again. "D'you know what's on it?"
 
@@ -5016,7 +5144,7 @@ It took him a while to get back. Ice. A boot. His own foot. The sky had gone dar
 
 It couldn't have been her. She would be calling in Benno from the lane, he supposed, if she was calling anyone, and Benno would be pretending not to hear. It might have been a hinge, or the wind in the eel stakes. It could have been one of the men on the bank. They had whistled all day.
 
-He turned that over. He was quite prepared to believe it.
+He turned that over. He was prepared to believe it.
 
 "What did he whistle for?" he said.
 
@@ -5030,7 +5158,7 @@ Sorrel glanced over at the sledge, and back. "Nobody whistled," she said.
 
 He couldn't have explained it to Pym. He went down to look, that was all.
 
-He went into the place under the breastbone, where the draught was. He knew it like his own pocket. He had been scraping about on that floor for eight years. Now even the ash was gone. It was swept, and as cold as a church.
+He went into the place under the breastbone, where the draught was. He knew it like his own pocket. He had been scraping about on that floor for eight years. Now even the ash was gone. It was swept, and cold.
 
 He'd always stopped at the floor.
 
@@ -5042,7 +5170,7 @@ He'd been braced for warmth, for the little sulky glow that you had to blow on.
 
 What came was weight. It came up under him like a river coming up under ice, black, and slow, and a mile wide. It had been going by down there the whole time, and he had been rationing himself to what leaked through the cracks.
 
-He heard the rib go back. It made the same neat little noise.
+He heard the rib go back. It made the same neat little noise. The eye that had shut came open.
 
 Somebody took hold of the other end.
 
@@ -5064,7 +5192,7 @@ She'd got the spear in both hands, at the right height, with her weight where it
 
 She stopped.
 
-He'd got one knee under him. He was a naked man in a wet smock, with a face like a dropped pie. She could have knocked him over with the butt. He couldn't understand what she was looking at. She wasn't watching his hands, which was what he would have watched. She was staring straight into his face, and her lips had come apart.
+He'd got one knee under him. He was a naked man in a wet smock, with one side of his face the size of two. She could have knocked him over with the butt. He couldn't understand what she was looking at. She wasn't watching his hands, which was what he would have watched. She was staring straight into his face, and her lips had come apart.
 
 A light was shining on the buttons of her coat. He thought it must be the sunset, except that the sunset was on the other side.
 
@@ -5072,13 +5200,13 @@ A light was shining on the buttons of her coat. He thought it must be the sunset
 
 "I haven't got one."
 
-"You must have. You've *got* to have. It goes up through the... Somebody has to be..." She'd taken a step back. She was a person who always knew where to put her feet, and she had put that one down on the clock. It crunched. She didn't notice. "Strays can't. It isn't that they don't. They *can't*. There's nobody there to rise *with*."
+"You must have. You've *got* to have. It goes up through the... Somebody has to be..." She'd taken a step back. She was a person who always knew where to put her feet, and she had put that one down on the clock. It crunched. She stood on it. "Strays can't. It isn't that they don't. They *can't*. There's nobody there to rise *with*."
 
 On the bank one of the men had stood up in the straw. "Ma'am?" he called. "Ma'am, is he..."
 
 "Stay there!" she shouted. She hadn't taken her eyes away.
 
-The point of the spear was wandering. It went to his chest, and his shoulder. It dipped, and came up. He saw her knuckles whiten and slacken. She was twenty-three or so. She had been told how the world was made by people she respected, and she'd learned it by heart, and got all of it right.
+The point of the spear was wandering. It went to his chest, and his shoulder. It dipped, and came up. He saw her knuckles whiten and slacken. She was twenty-three or so. Somebody would have told her how the world was made, in a schoolroom, with a map. She'd have put up her hand. She'd have got all of it right.
 
 Slowly, as if somebody else was pushing it, the spear went down. The tip of it rested on the ice. It made a very small click. She looked at it, down there, as if she would have liked to be told who had done that.
 
@@ -5096,7 +5224,7 @@ She was looking at him as she'd have looked at a door that had opened in a blank
 
 He could feel the others now, through his feet. Four wolves had come down off the bank and they were spreading out to right and left, as they'd been taught to.
 
-They were running, and all that weight was coming up through the soles of his feet, *tock, tock, tock.* And under that there was a slower sound. It was long and hollow. You'd have to have delivered to every mill on the river.
+They were running, and all that weight was coming up through the soles of his feet, *tock, tock, tock.* And under that there was a slower sound. It was long and hollow. You'd have to have delivered to every mill on the river to know what it was.
 
 Ice makes that sound over deep water, when it's thinking.
 
@@ -5118,7 +5246,7 @@ He reared up. He was as thin as ever, and as grey, with the same bit gone out of
 
 He'd only wanted to widen it.
 
-It went off like the end of the world. It ran away from him in both directions, faster than you could look. The whole river gave a groan and let go. The stakes toppled over.
+It ran away from him in both directions, faster than you could look. The whole river gave a groan and let go. The stakes toppled over.
 
 He hadn't meant it to do that. He'd never broken anything bigger than a door. Slabs as big as threshing floors tipped, and ground against one another, and stood up streaming, and the water came boiling out between them, ten feet of it, and then twenty, and then thirty, as black as a boot.
 
@@ -5144,7 +5272,7 @@ One of the men called out to her from the bank. He called twice. She moved her h
 
 The light was almost gone. It had left the hills, and the sky was a dark, clear green, with a star in it. In between the two of them the water had begun to settle. It rocked, and flattened. It turned to black glass.
 
-He could see her eyes in it. They were lying on the surface, side by side, orange, quite steady, like two lamps on a table.
+He could see her eyes in it. They were lying on the surface, side by side, orange, steady, like two lamps on a table.
 
 He ought to go. There was a boy on that hill, and an old woman who couldn't walk. He'd got to find out what the sky was doing up there.
 
@@ -5200,7 +5328,7 @@ The man on the step had dropped his mug.
 
 They came quickly. He'd give them that. The goose got out of the way, and the washing was snatched down, and somebody was calling, "Who's got Robin? Has anybody got Robin?"
 
-It took about a minute, from the whistle. Then fourteen or fifteen of them were on the inside of the wall, with their boots undone. They had hayforks. Four of them had real spears, old ones, with new handles. Their eyes had come on, red mostly, with a yellow here and there. Behind them, doors were banging, and he could hear small feet going up a ladder.
+It took about a minute, from the whistle. Then fourteen or fifteen of them were on the inside of the wall, with their boots undone. They had hayforks. Four of them had real spears, old ones, with new handles. Their eyes had come on, red mostly, with an orange here and there. Behind them, doors were banging, and he could hear small feet going up a ladder.
 
 "Hands," said a woman with a fork.
 
@@ -5234,7 +5362,7 @@ He'd brought it with him. He came down between the houses without any hurry, a l
 
 He looked over the wall. He had yellow eyes, set deep, with no lines at the corners of them. Nobody had used that face for laughing in a good while.
 
-He took his time. He looked at the smock, and at the hole in it, and the brown stain round the hole. He looked at Rusk's feet.
+He took his time. He looked at the smock, and at the brown stain all down one side of it. He looked at Rusk's feet.
 
 "Fetch him something to stand on," said Coll.
 
@@ -5260,7 +5388,7 @@ He hadn't got a speech. He'd had one, and it had gone, somewhere on the river. H
 
 There were soldiers coming at midwinter. That was eight days from now. They had three hundred and forty-four places on the sledges. They'd come at night, up the valley, before the drifts, with lamps, and they would stop at the wall and somebody would read to them from a paper.
 
-"You'll think that you can fight while they're doing it," he said. "There'll be some who go down to the gate. It takes less time than the reading."
+"You'll think you can fight while they're doing it," he said. "There'll be some who go down to the gate. It takes less time than the reading."
 
 No one interrupted. The snow creaked. The goose had come to look.
 
@@ -5282,17 +5410,19 @@ A mutter went along the wall. It was a perfectly good point.
 
 "Did you see these soldiers?"
 
-"No. I saw the straps."
+"I saw the sledges go by. There were forty of them, in the dark. I saw the straps."
 
 "Have you anything on you that would show it? A letter? A seal?"
 
 Rusk turned his hands over. The burn went across one. Otherwise they were empty.
 
+He could have told them how he knew about the knife. He had got as far as opening his mouth. *I had it on my back.* They'd put a fork through him for that, and who would they send up the hill then, to look for a boy?
+
 "No," he said.
 
 Coll knocked in the peg. He did it with the heel of his palm. He ran his thumb along the join. "You see how it is," he said.
 
-It wasn't unkind. "I've got three hundred and forty people here, as you say. You've counted right.
+It wasn't unkind. "I've got three hundred and forty people here. You've four places over.
 
 "I'll have to give them something to do about it, one way or the other, and it's twenty below at the top of that pass. There's nine of them who can't walk." He lifted his eyes. "Anybody could count us. We had a man in the autumn who did it. He'd come about the salt."
 
@@ -5312,7 +5442,7 @@ No one answered him. They had all begun to look at each other, sideways, as peop
 
 The woman with the fork said, "*Tansy*," under her breath.
 
-Coll had left off rubbing the wood. His thumb was quite still. He didn't look round at the woman, or at the child. He was watching Rusk, and it was a different sort of look. It had gone right in, like a man putting his arm down a well.
+Coll had left off rubbing the wood. His thumb was still. He didn't look round at the woman, or at the child. He was watching Rusk, and it was a different sort of look. It had gone right in, like a man putting his arm down a well.
 
 "That isn't proof," he said.
 
@@ -5322,7 +5452,7 @@ Coll had left off rubbing the wood. His thumb was quite still. He didn't look ro
 
 "I know. I'd do the same."
 
-"If you're one of theirs then you'd want me to think that you weren't. You would come just like this. You'd have bare feet." He was going over it a piece at a time, testing each one before he'd put his weight on it. "If you're a stray then you've no business here. We'd have paid you to carry a message. Who's paid you?"
+"If you're one of theirs then you'd want me to think you weren't. You would come just like this. You'd have bare feet." He was going over it a piece at a time, as he'd gone over the hurdle. "If you're a stray then you've no business here. We'd have paid you to carry a message. Who's paid you?"
 
 "No one."
 
@@ -5332,11 +5462,11 @@ Coll had left off rubbing the wood. His thumb was quite still. He didn't look ro
 
 "You've walked here with a hole in you, and a broken face," said Coll. "It's from Tolbridge, to go by that coat.
 
-"Somebody will have wanted it. I'd like to know who it is that I've to thank for it, or who to hang." He leaned his arms on the top of the wall. His eyes were on a level with Rusk's. All along it, forks and spears and hats, they'd bent in to hear. "It's a simple enough thing to ask a man. Who sent you?"
+"Somebody will have wanted that. I'd like to know who. Then I'd know if I was to thank them or hang them." He leaned his arms on the top of the wall. His eyes were on a level with Rusk's. All along it, forks and spears and hats, they'd bent in to hear. "It's a simple enough thing to ask a man. Who sent you?"
 
 He thought about it. He wanted to get it right.
 
-Marl had told him to let it go. Pym had counted to sixty in his nightshirt. A big fair man had tied a cloth round his eyes. *I was only thinking about that girl.* None of them had said it. They had all of them been careful not to say it. They'd looked at him, and they had waited to see what he would do.
+Marl had told him to let it go. Pym had counted to sixty in his nightshirt. A big fair man had tied a cloth round his eyes. *I was only thinking about that girl.* None of them had said it. They had all of them been careful not to say it.
 
 He'd run a great many errands, and they had always had a name on the label.
 

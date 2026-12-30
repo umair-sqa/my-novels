@@ -43,7 +43,7 @@ Dunn, Alder and Annis, Tolly and Una Birk are the same people as when we met the
 | 9 | Three hours on the road, counted by Teck | The same | A day's food |
 | 14 | Three hours in ice water | Makes the fire small | Nearly drowned. A hole near the hip |
 | 28 | Five hours and fifty minutes | Every trick that he has | Nothing left. A rib. One eye shut |
-| **29** | **Orange** | A trained body, and somebody at the other end | Two days on foot, with nothing left in him |
+| **29** | **Orange** | A trained body, and somebody at the other end. The rule he breaks is said aloud in 9, and the thing underneath stirs in 20 | Two days on foot, with nothing left in him, and eyes that won't go out (30) |
 | 31 | Feels people without an oath | Nobody else is near | He can't sleep in company |
 | 39 | Carries part of 130 for minutes | They reach | He shuts it |
 | 45 | Joins two people, for the length of a match | He thinks about being a table | Sick afterwards |

@@ -1,6 +1,6 @@
 # Arc 1 report
 
-**Claude, 2026-12-30.** Chapters 1 to 30, drafted from [06-FULL-OUTLINE.md](../06-FULL-OUTLINE.md) and reviewed with the four passes of Umair's Novel Writing Studio (continuity, development, cold read, character). The same writer did all four in one read-through. No outside reader has seen it yet.
+**Claude, 2026-12-30.** Chapters 1 to 30, drafted from [06-FULL-OUTLINE.md](../06-FULL-OUTLINE.md) and reviewed with the four passes of Umair's Novel Writing Studio (continuity, development, cold read, character). The same writer did all four in one read-through. Six separate Claude readers went over it later the same day: see "Second run" in [11-FINDINGS.md](../12-STUDIO/11-FINDINGS.md). No person has reviewed it yet.
 
 ## Fixed in review
 

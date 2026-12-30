@@ -66,7 +66,7 @@
 ## 4. What shifting costs
 
 - It burns food and heat. An ordinary Red holds a wolf for about a quarter of an hour. The best in the King's post held forty minutes (9). A soldier at Orange lasts about an hour and then has to be carried (9).
-- Rusk held three hours in the river (14) and five hours and fifty minutes on the ice (28). That is eight years of long cold runs on little food. It is training, and it isn't the gift.
+- Rusk is a wolf from two o'clock to the bell in Chapter 1, nearly three hours, and on the road he does three (9). He held three hours in the river (14) and five hours and fifty minutes on the ice (28). That is eight years of long cold runs on little food. It is training, and it isn't the gift.
 - **At the limit** the cold starts under the breastbone, the fur draws back, and the legs go (16, 28). The glow dims. Going on after that kills.
 - **Getting it back:** eat, sleep, and "give it a night" (20). After a run past every limit, two or three days. After the One Howl, a whole season.
 - Training makes it cheaper and steadier. A frightened learner shoots his bolt in minutes (9).
@@ -147,7 +147,7 @@ None of it reaches past what the ranker can see and hear, and none of it puts a 
 1. The glow comes with effort, strong feeling or a shift. It is red, orange, yellow, green, deep blue or indigo, and never a mix.
 2. It shows in the dark, through a thin cloth, and in every form. People hide it by shutting their eyes, or with a bandage (70 to 83).
 3. Hunger, cold and thinning make it dim. They don't change its colour.
-4. After Chapter 64 Rusk's stays lit nearly all the time.
+4. Rusk's stays lit for days after 29 (30, 31). After Chapter 64 it stays lit nearly all the time.
 5. **King's blue is deep.** Never sky blue, sapphire or pale.
 6. **Violet has three meanings, in this order:**
    - *A flash:* Odran, for a breath at a time, when he has pulled too much. It falls back to indigo.
@@ -165,7 +165,7 @@ The word people use is for one village. The King's books call it trade, and it w
 2. **Who.** Villages with no oath to the King, and people nobody would miss. A few came from the lands of his own Lords, who were told it was a sickness (93).
 3. **The count.** A pleasant man comes weeks before, eats at their table and counts the children. At Oldroot he was Ferris. At Fellside he forgot his spectacles (10, 34, 57).
 4. **The order.** Written in Brannoc's own green book. Oldroot's is October 2 (99).
-5. **The raid.** On the first snow that will bear a sledge. Soldiers, six to forty cutters, a table, a brass plate and a list. A sledge has a bench and eight straps, and somebody makes the children's straps to measure (5, 22, 40).
+5. **The raid.** On snow that will bear a sledge, and on a night when everybody is at home: the first snow at Oldroot, midwinter at Fellside (16). Soldiers, six to forty cutters, a table, a brass plate and a list. A sledge has a bench and eight straps, and somebody makes the children's straps to measure (5, 22, 40).
 6. **The road.** Every sledge goes through the toll house at Tolbridge, and Pym writes a line for each person: name or number, age, "Sound" or "Lame", and where to (12, 15).
 7. **Where they go.** About one in five is sold inside Stennet, which pays for the work. The rest go to Saltgate and over the water.
 8. **The story people hear.** Those villages were rebels and deserved it. The Lords hear about a fever.

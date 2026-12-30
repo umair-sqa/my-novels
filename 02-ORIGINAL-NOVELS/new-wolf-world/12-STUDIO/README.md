@@ -179,4 +179,6 @@ Nothing moves now. If Umair ever wants the folder tidied, this is the order, one
 
 ## 8. How honest the first run was
 
-Book 1 went through this on 2026-12-30. One Claude did every pass in turn. About fifty chapters were read again in full, and all hundred were searched. The reader pass wasn't cold, because the same Claude wrote the outlines. The real test, a reader who has never seen the plan, hasn't happened yet.
+Book 1 went through this on 2026-12-30. One Claude did every pass in turn. About fifty chapters were read again in full, and all hundred were searched. The reader pass wasn't cold, because the same Claude wrote the outlines. The real test, a reader who has never seen the plan, hadn't happened then.
+
+Chapters 1 to 30 had it later the same day: five separate Claude readers, fixes, and a sixth reader to check them. The scores and what is left are in [11-FINDINGS.md](11-FINDINGS.md), under "Second run". Chapters 31 to 100 haven't had it.

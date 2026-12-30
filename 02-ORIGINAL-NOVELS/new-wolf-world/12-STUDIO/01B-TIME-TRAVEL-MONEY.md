@@ -26,7 +26,7 @@ People use the ordinary months and weekdays, and count years by whoever is King.
 
 | By | In a day | Seen in |
 |---|---|---|
-| A man on foot, good road | 18 to 22 miles | 9: Grayle to Tolbridge in four days |
+| A man on foot, good road | 18 to 22 miles | 9: Grayle to Tolbridge in three days |
 | Rusk as a wolf, sensible pace | 35 to 45 miles | 9, 21 |
 | A soldier at Orange, as a wolf | An hour of running, then he walks | 9 |
 | A loaded sledge on good snow | 15 to 20 miles | 10, 22 |
@@ -41,8 +41,8 @@ Snow halves everything but the sledges. A pass in cloud counts as a day, however
 | From | To | How far |
 |---|---|---|
 | Border wall | Grayle gate | 11 miles by the road, 7 by the pasture |
-| Grayle | Tolbridge | Four days on foot, two on four legs. There is an inn 14 miles out |
-| Tolbridge | Coldwell | 40 miles |
+| Grayle | Tolbridge | About 55 miles. Three days on foot, a day and a half on four legs. There is an inn 14 miles out |
+| Tolbridge | Coldwell | 10 to 15 miles south, less than a day (21). Going north again they cross the bridge at dusk on day 16 and are above the Grayle road by dusk on day 17, about 30 miles (23) |
 | The river ice | Grayle | A day's walk, with a mountain in between |
 | Round the fourteen villages | | 9 to 11 days |
 | Grayle | Highmark | About 70 miles |

@@ -557,7 +557,41 @@ A baby had begun to grizzle. Its mother jogged it. She was staring in front of h
 
 "*To be done at Midwinter. They will all be at home.*"
 
-He folded the page along its creases. He took his time over that. When he'd finished he didn't seem to know what to do with it, and he held it against his waistcoat, flat, with his hand over it.
+There was a bit more, up the other edge. He had to put his head right over on his shoulder.
+
+"*Knife sent to Grayle*," he read. "*By carrier. P, d.*"
+
+"What's P, d?" said somebody.
+
+"Paid," said Rusk.
+
+They all looked round. He had his hand behind him, on the doorpost.
+
+"It was me," he said. "It came in a box. I had it on my back for four days. I didn't know what it was. You don't ask. And then he opened it, and I did know, and I took the money."
+
+A man had started to climb down off a beam. The woman next to him got hold of his belt.
+
+"How much?" said an old voice, from the front.
+
+"Half. I was late with it."
+
+Nobody seemed to know what came after that. Rusk moved his foot, so that he wasn't in the way of the door.
+
+Coll was looking at him over the top of the lenses. "You kept that back," he said. "At the wall."
+
+"Yes."
+
+"I'd have put a fork in you."
+
+"Yes," said Rusk.
+
+Coll turned the paper round again, and found a place near the top, and held his thumb under it.
+
+"*Three hundred and forty*," he said, to all of them. "He never counted us. He asked me. He was sitting at my table, with my mutton in front of him, and he said it was a fine big place, and how many would we be? And I told him. I was pleased to be asked."
+
+The man on the beam sat down again.
+
+Coll folded the page along its creases. He took his time over that. When he'd finished he didn't seem to know what to do with it, and he held it against his waistcoat, flat, with his hand over it.
 
 "That's a week tonight," he said.
 
@@ -663,9 +697,13 @@ Nobody said anything for a while. But they weren't all looking at him, and they 
 
 He stood up. He didn't raise his voice.
 
-"I want the little ones out of it," he said, "and anyone that's nursing, and anybody over seventy who'll go. They go over the top pass, on Tuesday, as soon as it's dark, to the summer sheilings, and they stop there till it's done with.
+"I want the little ones out of it," he said, "and anyone that's nursing, and anybody over seventy who'll go. They go over the top pass, on Tuesday, as soon as it's dark, to the summer sheilings, and they stop there till it's done with."
 
-"It'll be cold, and there's roofs. Someone's got to go with them who can pull. That's about half." He was looking round the barn, from one end to the other, and there wasn't one face that he missed out. "The rest of us'll be at home. As expected."
+"It's twenty below, up on that pass," said somebody.
+
+"It is," said Coll. "It'll be twenty below on the sledges.
+
+"But there's roofs, once you're over. Someone's got to go with them who can pull. That's about half." He was looking round the barn, from one end to the other, and there wasn't one face that he missed out. "The rest of us'll be at home. As expected."
 
 He held out his hand for the page. Hild gave it to him. He put on those delicate gold spectacles, and found the place with his thumb, and there was a look about his mouth that Rusk hadn't seen there before. You couldn't have called it a smile.
 

@@ -4,44 +4,44 @@ Made by `tools/check_book.py --write`. Don't edit it by hand. The states are exp
 
 The version here is the current one. Older versions stay in the folder and are never edited. **Nothing is verified or locked yet**, because no reader has gone through Book 1 without knowing the plan.
 
-100 chapters, 207,375 words.
+100 chapters, 209,055 words.
 
 | Ch | Title | Version | State | Words | SHA-256 starts |
 |---|---|---|---|---|---|
-| 1 | The Box | v2 | Candidate | 2034 | `6a1690f7ab6a` |
+| 1 | The Box | v3 | Candidate | 2036 | `7872fcc75da5` |
 | 2 | Three Notes | v1 | Candidate | 2014 | `e4f065473b2b` |
-| 3 | Nobody Comes Home | v1 | Candidate | 2016 | `6868cc25e667` |
-| 4 | First Snow | v1 | Candidate | 2260 | `8748bff9f69e` |
-| 5 | The Cutting | v2 | Candidate | 2244 | `27e64adb5df8` |
-| 6 | What Was in the Box | v2 | Candidate | 2030 | `5c99e8c767e5` |
-| 7 | The Price of a Visit | v1 | Candidate | 2004 | `0b1373220ef1` |
-| 8 | The Strays' Shed | v1 | Candidate | 2004 | `cf93e3b7ac88` |
-| 9 | The Reply | v2 | Candidate | 2031 | `0886bc96c11a` |
-| 10 | Empty Sledges | v2 | Candidate | 2099 | `da54297bea82` |
-| 11 | The Toll House | v1 | Candidate | 2004 | `44bb20fea603` |
-| 12 | A Tidy Man | v1 | Candidate | 2007 | `4ea4e598e93e` |
-| 13 | Two Strays and a River | v1 | Candidate | 2014 | `ff5fdf0f5061` |
-| 14 | Three Hours | v1 | Candidate | 2001 | `052444b46bb9` |
-| 15 | The Red Book | v1 | Candidate | 2004 | `f4f4c2450c5d` |
-| 16 | The Other Side | v1 | Candidate | 2002 | `a82c0f3f6f43` |
-| 17 | Count to a Hundred | v1 | Candidate | 2002 | `54ee0da338f3` |
-| 18 | Captain Sorrel | v2 | Candidate | 2003 | `f41071ea4316` |
-| 19 | Every Stray in Town | v1 | Candidate | 2001 | `c035faca563b` |
-| 20 | A Quarter of an Hour | v1 | Candidate | 2086 | `1d12596bbeb0` |
-| 21 | Two Roads | v1 | Candidate | 2000 | `bf663631339f` |
-| 22 | Straps | v1 | Candidate | 2002 | `5eae58cfc77c` |
-| 23 | Horns | v1 | Candidate | 2000 | `6ca36684f9f7` |
-| 24 | Read Them to Me | v1 | Candidate | 2099 | `f214dbb45058` |
-| 25 | The Lower Gate | v1 | Candidate | 2007 | `e67d1be0399f` |
-| 26 | The Deep Level | v2 | Candidate | 2054 | `350ad37cd896` |
-| 27 | One Page, Two Carriers | v1 | Candidate | 2003 | `95f9ca402b89` |
-| 28 | The Cold | v1 | Candidate | 2236 | `283ea9e34134` |
-| 29 | Orange | v1 | Candidate | 2018 | `0199ee91fbf0` |
-| 30 | Nobody Sent Me | v1 | Candidate | 2005 | `76e87c4c4b60` |
+| 3 | Nobody Comes Home | v2 | Candidate | 2078 | `ebc306da6ad3` |
+| 4 | First Snow | v2 | Candidate | 2255 | `0b7ea8bbd588` |
+| 5 | The Cutting | v3 | Candidate | 2241 | `5e55e1fca1e1` |
+| 6 | What Was in the Box | v3 | Candidate | 2025 | `2754c5b02aaf` |
+| 7 | The Price of a Visit | v2 | Candidate | 2004 | `c65df754b558` |
+| 8 | The Strays' Shed | v2 | Candidate | 2002 | `38a64cbceee2` |
+| 9 | The Reply | v3 | Candidate | 2128 | `773bb6b524a4` |
+| 10 | Empty Sledges | v3 | Candidate | 2105 | `b43d737362ff` |
+| 11 | The Toll House | v2 | Candidate | 2007 | `4f6a0833892e` |
+| 12 | A Tidy Man | v2 | Candidate | 2030 | `ec1b94e8c5ab` |
+| 13 | Two Strays and a River | v2 | Candidate | 2010 | `59ff323cab9d` |
+| 14 | Three Hours | v2 | Candidate | 2003 | `26d2a1592bf1` |
+| 15 | The Red Book | v2 | Candidate | 2108 | `a303df3f5a52` |
+| 16 | The Other Side | v2 | Candidate | 2010 | `b5ed5002ede8` |
+| 17 | Count to a Hundred | v2 | Candidate | 2059 | `825ed56bb0c8` |
+| 18 | Captain Sorrel | v3 | Candidate | 2148 | `60cc31328c16` |
+| 19 | Every Stray in Town | v2 | Candidate | 2105 | `69f5753e05d6` |
+| 20 | A Quarter of an Hour | v2 | Candidate | 2363 | `dfafffdbc939` |
+| 21 | Two Roads | v2 | Candidate | 2037 | `c2bdd3305da0` |
+| 22 | Straps | v2 | Candidate | 2046 | `170d57f3665f` |
+| 23 | Horns | v2 | Candidate | 2153 | `da92653ac4dc` |
+| 24 | Read Them to Me | v2 | Candidate | 2099 | `1b3e76bef792` |
+| 25 | The Lower Gate | v2 | Candidate | 2139 | `d45af5d716b0` |
+| 26 | The Deep Level | v3 | Candidate | 2037 | `a111f6372bb0` |
+| 27 | One Page, Two Carriers | v2 | Candidate | 2075 | `1bac9597321d` |
+| 28 | The Cold | v2 | Candidate | 2300 | `c5f3afa363aa` |
+| 29 | Orange | v2 | Candidate | 2023 | `b24798f3280c` |
+| 30 | Nobody Sent Me | v2 | Candidate | 2041 | `d5cfbf724f1f` |
 | 31 | The Hen House | v1 | Candidate | 2068 | `11d9fe24a21d` |
 | 32 | The Shoulder | v1 | Candidate | 2008 | `5d943b51ee28` |
 | 33 | The Other End | v2 | Candidate | 2009 | `3ae05fd5c3e6` |
-| 34 | Say Forty-Three | v1 | Candidate | 2119 | `567aa0943faa` |
+| 34 | Say Forty-Three | v2 | Candidate | 2402 | `f75bf206a2a8` |
 | 35 | Door Keys | v1 | Candidate | 2016 | `193dce0899eb` |
 | 36 | The Column | v2 | Candidate | 2056 | `dab1ec1639a4` |
 | 37 | Everyone's Name | v2 | Candidate | 2064 | `2b48e760f71a` |

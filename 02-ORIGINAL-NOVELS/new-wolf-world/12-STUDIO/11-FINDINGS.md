@@ -52,6 +52,67 @@ First run, 2026-12-30. The states are explained in [README.md](README.md), secti
 | NWW-CHR-004 | "Survivor" is too thin for Rusk | It was. He is a quiet observer first. See [02](02-CAST-PROFILES.md) |
 | NWW-PAC-003 | Chapters 2 to 100 have no plans | They had an outline line each, and no beat sheets. Writing beat sheets now for finished chapters would be paperwork, so there is a [map](09-CHAPTER-MAP.md) of what they do, and beat sheets are required from 101 |
 
+## Second run: Chapters 1 to 30, 2026-12-30
+
+Umair said "Run the review". Five separate Claude readers read Chapters 1 to 30. Two of them were asked to read cold. One of those two saw some project notes in its session, so only one was truly cold. Then the writer fixed what held up, and a sixth reader, who had no part in the first five or in the fixes, read the fixed chapters and checked 22 of the problems one by one.
+
+**They are all Claude.** Different sessions, the same kind of reader. It is a better test than the first run, and it isn't a person.
+
+| Reader | Score |
+|---|---|
+| Cold reader A | 8 |
+| Cold reader B | 7 |
+| Development editor | 7.5 |
+| Character editor | 7.5 |
+| Continuity editor | No score. One blocker, nine majors, fifteen minors |
+| Sixth reader, after the fixes | 7. Of 22 problems, 14 gone, 8 better but not gone, none untouched. Sixteen new notes |
+
+The sixth reader's notes were fixed after that by the writer, who also checked them. No second person has looked at those last lines.
+
+### Fixed
+
+| ID | Chapter | Severity | What was wrong | Fix | State |
+|---|---|---|---|---|---|
+| NWW-CON-011 | 15, 24 | **Blocker** | Ketta is number 112 and the ships start at 113, so the 45 and the 159 couldn't be right | Oldroot starts at 68. He is at forty when he comes to her | Closed |
+| NWW-CON-012 | 20, 21, 28 | **Blocker** | A clever captain never looked in anyone's boots | A soldier searches every pair. The page is under a wet sock, and he doesn't care for it. She sees that, and lets them go to see which road they take | Closed |
+| NWW-CON-013 | 18, 19, 20 | Major | Three people had seen Teck in the house and nobody said so | Harris and the guard on the stairs tell her. She asks Teck where the other one is, and that is when Rusk walks out | Closed |
+| NWW-CON-014 | 18, 28 | Major | They got away from the drain by luck | A soldier with a torch had seen rags and hadn't pulled them out. She owns it in 28. An interruption still helps | Partly |
+| NWW-MEC-006 | 9, 14, 20, 29 | Major | The rule he breaks in 29, and the middle shape he needs in 14, were never mentioned before | Both are in 9. The thing underneath stirs in 20 | Closed |
+| NWW-CON-015 | 1, 9 | Major | A three hour hold was news in 9, and he had held one longer in 1 | Two o'clock to the bell in 1, and he remembers the old man on the ridge | Closed |
+| NWW-CON-016 | 9, 10 | Major | Four days to Tolbridge in two and a half. Tracks before the sledges that made them | Three days. The tents went up first | Closed |
+| NWW-CON-017 | 23 | Major | Marl got ahead of them with news she couldn't have. Nobody said how they got back over the bridge | The bread cart and the crossroads. The guard on the arch writes down "North" | Closed |
+| NWW-CON-018 | 27, 28 | Major | Teck's walk couldn't be done in the time, and it never crossed the river | Four hours, or six with Marl. A sheep bridge | Closed |
+| NWW-MEC-007 | 28 | Major | The Orange soldiers ran for three hours each | Fresh pairs at every watch-house | Closed |
+| NWW-CON-019 | 30 | Major | Villagers with yellow eyes. Coll agreed with a number that didn't match | Orange. "You've four places over" | Closed |
+| NWW-REV-005 | 30, 34 | Major | Nobody ever learned that Rusk had carried the knife to Grayle | He nearly says it at the wall. He says it in the barn, and Coll says that he gave the spy the number | Closed |
+| NWW-PAC-004 | 16, 21, 28 | Major | He refused twice with the same reasons, and froze three times in the same words | 16 cut, 21 trimmed, and in 28 the names stay and the legs go | Partly |
+| NWW-CHR-005 | 22 | Major | A line of Teck's was missing, and the turn didn't say what it cost | Both added. The cost is Ivo | Closed |
+| NWW-CHR-006 | 3, 24, 25 | Minor | The pea, Jem and Ketta's yes weren't clear, and her house didn't feel her shock | Set up in 3, paid in 25 | Closed |
+| NWW-CLR-003 | 14, 15, 17 | Minor | The unbolted hatch, a hook that was cancelled, and Rusk never asking Pym about the harbour book | Teck does the hatch. The guard looks in and finds the cat. Rusk's jaw won't work | Closed |
+| NWW-CON-020 | 6, 8, 12, 13, 16, 26, 29, 30 | Minor | Small slips: the barley money, the chair, nine days, seven days of snow, the hole in the smock, the shut eye | Corrected | Closed |
+| NWW-STY-004 | 3 to 30 | Major | Stiff "that" in speech, "quite", "you could see", too many comparisons, endings on speech | About a hundred lines loosened. 9, 12, 14 and 18 end on an act now | Partly |
+
+### Real, and left for now
+
+| ID | Where | Severity | What it is | Why it is left | Look again |
+|---|---|---|---|---|---|
+| NWW-STY-005 | All | Major | One homely voice for every comparison, and thumbs feeling along things | About fifteen came out of 14, 18, 26, 28 and 29. The rest needs its own pass, or it will be patchy | Before Arc 1 is locked |
+| NWW-CHR-007 | 6, 10, 11, 18, 22 | Major | Nearly everybody who does harm is mild and polite. By the sixth it is a pattern | It is the idea of the book, and Lord Harrow is meant to break it | Arc 4 needs somebody who isn't polite |
+| NWW-PAC-005 | 29 | Major | He first goes up in Chapter 29, which is late for a web novel | Moving it would undo the arc. Chapter 1 has the chase and the whistle to hold a reader | Umair can say |
+| NWW-MEC-008 | 29 | Major | Going up seems to cost nothing | It does cost: his eyes won't go out in 30, and from 31 he can't keep people out. A reader learns that two chapters later | If real readers complain |
+| NWW-CHR-008 | 17 to 25 | Minor | Many strangers help for a moment | Three now risk something for it. The others only give food | With NWW-STY-005 |
+
+### Looked at and rejected
+
+| Claim | Why |
+|---|---|
+| Cut the second half of the planning in 13 | The pudding, and what it was bought with, is one of the best things in the chapter |
+| Take the gloves out of 5, because a sharp reader guesses | They are meant to. It is paid in 99 |
+| Carrow and Stennet are the same place under two names | Carrow is the land, and Stennet is one kingdom in it. See 01 |
+| 7 cancels the question that ends 6 | It answers it one night later, in front of everybody |
+
+NWW-CLR-001 (nobody has read it cold) is **partly** met for Chapters 1 to 30, and not at all for 31 to 100.
+
 ## How to add one
 
 ID, chapter, severity, the words from the text, why a reader would mind, and what you would do about it in one line. Never edit somebody else's finding. Add a line under it.

@@ -86,7 +86,7 @@ A type is a description of habits. It isn't a cage. If a scene makes somebody ac
 | Voice | Full sentences. "I'd like each of you to..." Exact numbers |
 | Never | Shouts at people below her. Pretends she didn't do it |
 | Sounds like | "Be polite about it." / "I'm going to tell him, Rusk. I just wanted you to know first." |
-| Body | Straight back. Darned gloves. Eats an apple down to the core and leaves it somewhere |
+| Body | Straight back. Good grey gloves, till she gives them to Teck (20). Eats an apple down to the core and leaves it somewhere |
 
 ## Hessa, 46 (*provisional*)
 
