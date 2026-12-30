@@ -4,9 +4,9 @@
 
 ---
 
-Toma sat Kirie on Saeko's planks and wrapped her shaking hand in a strip of sailcloth, hoping cloth could hide a circle burned into bone.
+In the cold afternoon light Toma sat Kirie on Saeko's planks and wrapped her shaking hand in a strip of sailcloth, hoping cloth could hide a circle burned into bone.
 
-The fog was lifting. Sleepers sat in rows along the dock, blinking, crying, asking for water. A fishwife moved down the line with a ladle and a cracked bucket, tipping sips into open mouths. Naruto moved among them with gold held down and jokes that almost worked. Sasuke stood apart with a cloth on his eye and his attention locked on Kirie's wrapped palm.
+The fog was lifting. Sleepers sat in rows along the dock, blinking, crying, asking for water. A fishwife moved down the line with a ladle and a cracked bucket, tipping sips into open mouths. Naruto moved among them with gold held down and jokes that almost worked. Sasuke had unwound the rope from his arm. He tracked the knot Toma tied with his uncovered eye. The glare had cleared.
 
 "Drink," Toma said.
 
@@ -44,7 +44,7 @@ A rat ran the shed beam and stopped above them, whiskers ticking. Toma stared it
 
 Outside, the quay muttered. A widow argued with a chalk runner and won by volume. Someone laughed. Someone threw up from the aftershock of walking north in their sleep. Toma listened to all of it and kept his eyes on the dark rise of the Stair House, waiting for the Matron's lamp to move. It stayed put. His shoulders stayed high longer than a chase would have kept them.
 
-Sasuke sat in the doorway with his eye shut and the charcoal pages under his shirt. Naruto wrote a toad letter by lantern: harbor turned, sleepers stalled, Tallyman gone toward ice, Kirie hearing a Voice. Toma watched the brush move and thought of Little Crab's thin beaches, of nets, of a life that had not included empty circles until he followed a burned palm north.
+Sasuke sat in the doorway with his eye shut and the charcoal pages under his shirt. Naruto wrote a toad letter by lantern: harbor turned, sleepers stalled, Tallyman missing, Kirie hearing a Voice. Toma watched the brush move and thought of Little Crab's thin beaches, of nets, of a life that had not included empty circles until he followed a burned palm north.
 
 "You should spit on me for bringing her here," Kirie murmured without opening her eyes.
 
@@ -82,7 +82,7 @@ Naruto brought dried fish and bad tea. He forced a grin for Kirie that almost re
 
 Kirie ate. She thanked him. The thanks sounded like Stair House manners, neat and thin. Toma's jaw ached from holding commentary behind his teeth.
 
-"Tell me something true from before the house," he said. "Anything. Crab boats. Your worst soup. The time I fell off the pier."
+"Tell me something true from before we came back here," he said. "Anything. Crab boats. Your worst soup. The time I fell off the pier."
 
 Kirie's eyes focused. For a breath the gentleness cracked. "You fell because you were showing off for a girl selling eels. I laughed until I coughed. You pretended you meant to swim."
 
@@ -112,7 +112,7 @@ Naruto overheard and made a face. "I'm voting we get her away from this harbor b
 
 "Agreed," Sasuke said.
 
-Toma nodded. "Boat. Ice. Wherever that polite ink-rat went. He knows more names than he told."
+Toma nodded. "Boat. Ice. If that polite ink-rat runs, we follow. He knows more names than he told."
 
 Saeko, oilskin buttoned, listened from the crane. "My skiff. My channel knowledge. You don't take my hull without me."
 
@@ -170,7 +170,7 @@ Toma helped Kirie stand. Her legs held. Her hand stayed wrapped. "We go," he sai
 
 On the crane, Saeko barked orders. Lines cast. Oars ready. The skiff bumped the piles in a hard goodbye knock. Water slapped the hull once, sharp, as if the harbor itself wanted the last word.
 
-A fishwife called after them to bring the Tallyman's cuffs back empty. Someone else called for Kirie to keep her hand down. Kirie lifted her wrapped palm in a small salute that was almost a wave and almost a lesson signal. Toma guided it back to her lap before the dock's branded wrists could turn.
+A fishwife called after them to bring the Tallyman's cuffs back empty. Someone else called for Kirie to keep her hand down. Kirie lifted her wrapped palm in a small salute that was almost a wave and almost a lesson signal. Toma eased it down before the dock's branded wrists could turn.
 
 Toma handed Kirie into the bow and took the thwart behind her, boat hook across his lap. Naruto shoved them clear of the piles. Sasuke's eye opened on the north and bled for the privilege.
 

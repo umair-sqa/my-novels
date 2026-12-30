@@ -74,7 +74,7 @@ Suzu stepped back. Mina was sitting cross-legged on the next bed with a comb and
 
 "She will not do it again." Karin put her palm on the glass. It was cold right through, the cold of deep winter, and the April sun was full on the other side of it.
 
-She took Suzu's hands. They were cold too, colder than the morning before. She'd been keeping a tally on the back of the door with charcoal, and the tally said colder every day since the trial.
+She took Suzu's hands. They were cold too, colder than the morning before. She'd been keeping a tally on the back of the door with charcoal, and the tally said colder every day since the sitting in the bench-house, except for that first night.
 
 "Stones," she said.
 
@@ -156,7 +156,7 @@ A rope with a hand on each end.
 
 Karin sat down on the road with her back against the stone, because her knees had decided it for her.
 
-On the other side, the woman sat too. They were back to back with a yard of old rock between them, and it was easier to talk that way.
+On the other side, the woman sat too. Karin shifted round to the home side. They were back to back with a yard of old rock between them, and it was easier to talk that way.
 
 "It pulls toward them," Karin said.
 
@@ -168,7 +168,7 @@ A long silence.
 
 "It's a door," the woman said at last. "Doors open both sides. When I stay in one place, the ring learns the place. The ground under me, the people near me, the chakra in the air. And whoever holds the other end feels what the ring has learned." She paused. "Some of it. Enough."
 
-Karin thought of Mori's book. Every soul who crossed the stone went into it by name and date. She thought of nine children who'd been bred to be sold, and who slept here because this was the first place nobody had tried to buy them.
+Karin thought of Mori's book. Every crossing went into it, with a name if the clerk could get one. She thought of nine children who'd been bred to be sold, and who slept here because this was the first place nobody had tried to buy them.
 
 "That's why you won't cross."
 

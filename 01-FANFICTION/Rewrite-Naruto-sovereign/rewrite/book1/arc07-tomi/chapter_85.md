@@ -56,7 +56,7 @@ His knees buckled. Naruto caught him and sat him on a coil of rope. The ring bra
 
 "We'll find her," Naruto said. "She's probably in the line. We'll get her too."
 
-The boy nodded and held the dried fish with both hands. Outside the hum rolled on, a single note made of many throats. Naruto wanted to cover the boy's ears and knew it would not help. The sound was already inside the town's bones.
+Saeko tossed a strip of dried fish through the doorway. The boy nodded and took it in both hands. Outside the hum rolled on, a single note made of many throats. Naruto wanted to cover the boy's ears and knew it would not help. The sound was already inside the town's bones.
 
 Sasuke stood in the doorway watching the river of bodies. His left eye opened a slit. "Leashes. All of them. Same script. Held." He swallowed blood. "I can read the knot on his wrist. It's a hitch. Someone farther north keeps the standing end."
 
@@ -64,13 +64,13 @@ Sasuke stood in the doorway watching the river of bodies. His left eye opened a 
 
 "Tonight I can only see it." The admission cost him. His fist hit the doorframe once, quiet. "The eye reads. Cutting comes later."
 
-Naruto's jaw worked. He tucked his jacket around the boy. "Then we keep them from the water and we go see the man with the ink when the sun's up."
+Naruto's jaw worked. He tucked a folded net around the boy. "Then we keep them from the water and we go see the man with the ink when the sun's up."
 
 ---
 
 They stayed only long enough to settle the boy.
 
-Naruto left him with a folded net for a blanket and a strip of dried fish Saeko had thrown them. Then he went back into the lane with Sasuke. The line still moved.
+Naruto sent a clone to wait with him for his mother. Then he went back into the lane with Sasuke. The line still moved.
 
 A woman walked with her eyes open and a baby bound to her chest; the baby slept, unmarked. Naruto's hands shook. He walked beside her and talked nonsense about warm rooms until Sasuke pulled him off before the pull took them both into the next street.
 
@@ -134,7 +134,7 @@ Sasuke glanced over. "Fox?"
 
 "He already hates your plans."
 
-Saeko's lantern swung at the pier end. She had three sleepers sat on her honest boards with blankets over their shoulders, humming softer now, stalled by wood that refused to be chalked. Toma watched the Stair House windows until his eyes watered, then watched again.
+Saeko's lantern swung at the pier end. She had three sleepers sat on her honest boards with blankets over their shoulders, humming softer now, their feet clear of the planks. Toma watched the Stair House windows until his eyes watered, then watched again.
 
 "Any sign," Naruto called.
 
@@ -154,7 +154,7 @@ She turned without seeing him and walked into his chest. He held her gently unti
 
 "You're going to make me owe you," Saeko said.
 
-"Good. Collect later."
+"Good. I'll collect later."
 
 Sasuke rejoined him at the corner with fresh blood on his collar and a look that said he had read something he disliked. "Threads tighten near the Stair House. Kirie's brand is in there. Brighter than the sleepers. Awake."
 
@@ -182,7 +182,7 @@ Naruto rubbed his burning eyes. "How long until they turn back."
 
 "I wasn't comforting you."
 
-On Saeko's dock the three stalled sleepers had gone quiet enough that Toma risked standing. He made it two steps before Saeko pushed him back down. Naruto saw it happen across the fog and felt something ease in his chest. Stubborn people lived longer when other stubborn people sat on them.
+On Saeko's dock the first three sleepers had gone quiet enough that Toma risked standing. He made it two steps before Saeko pushed him back down. Naruto saw it happen across the fog and felt something ease in his chest. Stubborn people lived longer when other stubborn people sat on them.
 
 He found the first boy again in the shed doorway, awake now, clutching the dried fish. "Mama went north," the boy said.
 

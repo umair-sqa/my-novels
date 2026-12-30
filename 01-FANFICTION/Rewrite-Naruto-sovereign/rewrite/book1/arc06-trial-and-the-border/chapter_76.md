@@ -6,7 +6,7 @@
 
 He felt Naruto before he saw anything.
 
-Sasuke was on the Rain road, two days out of the ford and running on nothing, when the world to the southwest lit up. A great warm flare of chakra, gold and green, rolling across the hills like a struck bell. Nature energy. Fox. It was so loud he nearly missed his footing.
+Sasuke was on the Rain road, three days out of the ford and running on nothing, when the world to the southwest lit up. A great warm flare of chakra, gold and green, rolling across the hills like a struck bell. Nature energy. Fox. It was so loud he nearly missed his footing.
 
 He stopped on the road with his chest heaving and his left eye pulsing in time with his heart.
 
@@ -16,7 +16,7 @@ Naruto. Here, in the hills, after seventeen days in Konoha. Here, half a day nor
 
 He left the road.
 
-The hills between were broken country, birch and scree and gullies full of old snow. He went straight across all of it, ignoring the paths. He jumped what he could and climbed what he had to, and twice he lit the Rinnegan to pull himself across a gap on nothing but will, and both times it bled, and he wiped it on his sleeve and kept going.
+The hills between were broken country, birch and scree and gullies full of old snow. He went straight across all of it, ignoring the paths. He jumped what he could and climbed what he had to, and twice he lit the Rinnegan to pull himself toward a tree across a gap, and both times it bled, and he wiped it on his sleeve and kept going.
 
 Nine days on the road. His clause had a season in it, and he had spent nine days of this one running in the wrong direction.
 
@@ -92,7 +92,7 @@ Naruto was already moving. Clones poured out of him, a dozen, twenty, and went f
 
 Sasuke went for the tall man.
 
-He left the fire alone. Suzu was twenty paces off with her hands in the ice woman's, and the hollow was a bowl that would hold flame like soup. The purple giant stayed down too, for the same reason. He went in with a borrowed road-man's spear and his own two hands and the Sharingan open, reading the man's shoulders.
+He left the fire alone. Suzu was twenty paces off with her hands in the ice woman's, and the hollow was a bowl that would hold flame like soup. The purple giant stayed down too, for the same reason. He went in with a spear he tore out of a road man's grip and his own two hands and the Sharingan open, reading the man's shoulders.
 
 The tall man was good.
 
@@ -140,7 +140,7 @@ On the lip of the hollow, one of the road men had broken away from the clones an
 
 Kenzō got there first.
 
-He came down the slope in great sliding strides with the practice spear held crossways, and he didn't try to fight the man at all. He simply put himself between the road man and the girl, and when the road man swung at him, Kenzō ducked aside, exactly as Naruto had told him, and tripped him with the spear shaft as he went by.
+He came down the slope in great sliding strides with the practice spear held crossways, and he didn't try to fight the man at all. He simply put himself between the road man and the girl, and when the road man swung at him, Kenzō ducked aside and tripped him with the spear shaft as he went by.
 
 The road man went face first into the charcoal pit. Kenzō stood over him, white to the lips, the spear point an inch from the back of his neck.
 
@@ -164,7 +164,7 @@ Naruto hit him in the other kidney.
 
 Neither of them said a word. Sasuke could feel where Naruto was going to be, the way he could feel his own feet.
 
-He'd forgotten that. He'd spent five months building a land and a treaty and a bench, and somewhere in all of it he'd forgotten what it was like to fight beside the only person who never needed telling.
+He'd forgotten that. He'd spent nearly two years building a land and a treaty and a bench, and somewhere in all of it he'd forgotten what it was like to fight beside the only person who never needed telling.
 
 The tall man cut a clone in half and it burst. He cut Naruto's sleeve off at the shoulder and Naruto yelped and swore. He swung the long blade at Sasuke's knees and Sasuke went over it, and in mid-air put the Rinnegan on him.
 

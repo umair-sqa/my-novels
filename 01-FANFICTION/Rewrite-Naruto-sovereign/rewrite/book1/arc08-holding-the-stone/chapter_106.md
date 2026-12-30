@@ -18,7 +18,7 @@ He kept to the old trade track through Rain's edge and into Fire country scrub. 
 
 He slept in short drops under roadside pines with one eye open, out of habit, and his sandals still tied, and the packet under his ribs where it dug in. His head tilted when a cart passed, reading feet and hands before faces.
 
-On the fifth a Rain patrol asked his business and took the Hokage seal as answer enough. He left them the dust of his sandals and nothing else. A farmer with a melon cart offered him a heel of bread at a fork; Kakashi took it, tipped the plate, and kept the packet dry under his vest while he chewed on the move.
+On the fifth a Rain patrol asked his business and took the Hokage seal as answer enough. He left them the dust of his sandals and nothing else. A farmer with a melon cart offered him a heel of bread at a fork; Kakashi took it, touched two fingers to his forehead plate, and kept the packet dry under his vest while he chewed on the move.
 
 By the sixth the road smelled of Leaf pine and cook smoke. Farm dogs barked and then thought better of it. He crossed a bridge he remembered from the war and did not stop to name the dead under it. The scrub thinned. The pin on Minato's map for this stretch had always looked short; the sandals disagreed.
 
@@ -52,9 +52,9 @@ Kakashi listened with his head tilted and counted the cuts as they came. Homura'
 
 The motion named clause nine of the border accord. The keeper of the land must stand at the stone by the first of September in the year of the accord's third summer, or Konoha may call the holding vacant and open talks for a Leaf ward.
 
-It named Sasuke Uchiha as keeper of record. It named his absence north of the ice since early June. It named Kenzō as heir on the strip without Leaf investiture.
+It named Sasuke Uchiha as keeper of record. It named his absence since the third of June and his journey to the northern ice. It named Kenzō as heir on the strip without Leaf investiture.
 
-It named four branded palms reported by clinic dispatch, empty-circle chalk, and a Count agent offering ledger entry on the second of August.
+It named the first four branded palms reported by clinic dispatch, empty-circle chalk, and a Count agent offering ledger entry on the second of August.
 
 It asked the council to set a hearing date before September first, to hear whether the land stood vacant under the clause, and to authorize provisional ward measures if the keeper failed to appear.
 
@@ -146,7 +146,7 @@ Kakashi drank the cold tea anyway. His legs hummed from the run. His head wanted
 
 "I don't have the spare lid for notes anymore," Kakashi said. "I'll write it on the spear boy's calendar instead."
 
-Minato sanded the council minute and sealed a copy for the land. Leaf red wax, solid, nothing empty in the middle. Kakashi preferred a seal that stayed full. He slid the minute under his vest beside the report grit and felt the paper sit against his ribs.
+Minato sealed a copy of the council minute for the land. Leaf red wax, solid, nothing empty in the middle. Kakashi preferred a seal that stayed full. He slid the minute under his vest beside the report grit and felt the paper sit against his ribs.
 
 "Kenzō," Minato said.
 

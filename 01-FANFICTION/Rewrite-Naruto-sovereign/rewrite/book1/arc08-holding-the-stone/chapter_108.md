@@ -18,7 +18,7 @@ Kenzō had walked the stone at dawn alone first, his morning habit, spear ground
 
 He had sent a White to the ferry lodging at sunup with a plain word: midmorning, the rock, the whole strip watching. The soft woman had come on her own feet. She had brought no escort and no second letter. The letter in clear wax had done its work on the first of August, and the offer had followed on the second. Today needed only a mouth and a crowd.
 
-Marked palms hung open at their sides. Families stood behind them. Akane held the nine in a tight knot under the alder. Mori, Okabe, and Ukai took a short plank bench. Hayato rested his stick across his knees.
+Marked palms hung open at their sides. Families stood behind them. Akane gathered the other eight under the alder. Mina tucked herself beside Ren. Mori, Okabe, and Ukai took a short plank bench. Hayato rested his stick across his knees.
 
 Karin kept her glasses low and her sensing thrown wide. Hinata stood beside her with the veins around her eyes still quiet. Jūgo stood with a sparrow asleep against his knuckle. Shinjirō kept to the shade of a fence rail. Kanoe stood between two Whites, salt-white hair pinned, coat closed to the chin.
 
@@ -52,7 +52,7 @@ Kenzō kept his eyes on the woman's face. The soft mouth. The steady gaze. The b
 
 He lifted the spear a fraction so the point stood clean above the stone.
 
-"The keeper remains north," Kenzō said. "Clause nine runs to the first of September at noon. Homura of the Leaf wants a vacancy hearing on that same hour. You want a signature before either date finishes us."
+"The keeper remains north," Kenzō said. "Clause nine runs to the first of September at noon. Homura of the Leaf wants a vacancy hearing on that same hour. You want a signature before the bell rings."
 
 The woman's head tipped a polite degree.
 
@@ -64,7 +64,7 @@ The woman kept her face toward Kenzō and away from Ukai. She kept her eyes on K
 
 A White's spear tip drifted an inch closer to her shoulder, and she held her ground. Pulse steady at her throat. Chin level. The soft mouth held its shape without a tremor.
 
-Kenzō filed the composure without blessing it. Hayato had taught him to watch what a body did under pressure. This body did nothing loud. It waited.
+Hayato had taught him to watch what a body did under pressure. This body did nothing loud. It waited.
 
 "My answer is no," Kenzō said.
 
@@ -110,7 +110,7 @@ Ren's shoulders squared. Mina touched the smaller gray patch on her arm and kept
 
 The soft woman drew a slow breath. Her shoulders stayed low. Her mouth stayed soft.
 
-Whatever moved behind her eyes stayed off her face. Heat stayed down. Her voice stayed soft. Her shoulders stayed low, and she finished the errand in the order a clerk practiced.
+She waited until the last child had stepped back.
 
 "I see," she said.
 
@@ -170,9 +170,9 @@ The bow was the same shallow exact bend she had used at the bench-house door. Ha
 
 When she rose, her eyes were clear. Her voice was still the market-price voice, gentle enough for a sick neighbor and precise enough for a ledger. The pale circle in her palm caught one more scrap of sun and threw it back toward the marked row.
 
-Kenzō's Black plate hummed under his skin. The nine under the alder went silent. Breath held across nine chests. Kakashi's weight shifted to the balls of his feet without a sound. Karin grabbed Hinata's wrist hard enough to leave a mark.
+Kenzō's Black plate hummed under his skin. The children under the alder went silent. Kakashi's weight shifted to the balls of his feet without a sound. Karin grabbed Hinata's wrist hard enough to leave a mark.
 
-The soft woman finished rising. She faced the heir and the stone and every open branded hand in the crowd. Cicadas started in the ditch grass, late and loud. A child under the alder made a thin sound and swallowed it. The bird on Jūgo's finger fluffed once and froze.
+She faced the heir and the stone and every open branded hand in the crowd. Cicadas started in the ditch grass, late and loud. A child under the alder made a thin sound and swallowed it. The bird on Jūgo's finger fluffed once and froze.
 
 Kenzō left the spear where it stood. He left Black at the thin plate and called no more. He stood in the refusal he had chosen and waited for the circle's next tool to show its edge.
 
@@ -180,4 +180,4 @@ The marked palms around the stone had begun to twitch without their owners meani
 
 Karin's glasses had fogged. She wiped them on her sleeve and threw her sensing wider anyway, jaw locked, tracking every wrong note as it climbed toward a single pitch.
 
-The soft woman bowed to him. "Then we will count you," she said, and every marked palm on the land lit at once.
+"Then we will count you," the soft woman said, and every marked palm on the land lit at once.

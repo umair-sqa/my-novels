@@ -4,7 +4,7 @@
 
 ---
 
-Tōmi smelled of fish, ice, and money that had gone mean.
+On the afternoon of the thirteenth, Tōmi smelled of fish, ice, and money that had gone mean.
 
 Naruto stood on the coast road above the roofs and took it in. Gray water. Black piers. Nets hung between poles, stiff with salt. Smoke from salt houses crawled along the lanes and would not rise. In the middle of the harbor front a square building of dark timber held a brass bell under its eaves, and even from here he could see people go in and come out thinner.
 
@@ -102,7 +102,7 @@ They went back down into the lanes.
 
 The afternoon crowd had thickened. Fishwives called prices. A man with a branded forearm sold ice from a barrow, chips flashing as he shaved them into bowls.
 
-Naruto watched a mother press her child's hand closed when they passed the counting-house steps, hiding a mark. Sasuke saw it too. His stride shortened, then lengthened. He filed the child for later and refused to stop for every wound on the street.
+Naruto watched a mother press her child's hand closed when they passed the counting-house steps, hiding a mark. Sasuke saw it too. His stride shortened, then lengthened. At the corner he glanced back. Naruto did too.
 
 A gull stole a fish from an open crate and the stevedore swore without heat, mouth flat, shoulders already turning back to the next lid. Someone laughed farther down the pier and cut the laugh short when the counting-house door opened a handspan and closed again.
 
@@ -112,7 +112,7 @@ Every page carried the empty circle stamp in the corner. Amounts. Names. A line 
 
 "They stamp even the honest books," Naruto said.
 
-"They stamp the air if you let them," Saeko said. She took the book back. "The Tallyman's copies are worse. His have the brands listed with the barrels and the nets. Now get off my shed before I remember I said one night and no questions."
+"They stamp the air if you let them," Saeko said. She took the book back. "The Tallyman's copies are worse. His have the brands listed with the barrels and the nets. Now get out of my shed before I remember I said one night and no questions."
 
 Naruto pointed at the line for the boat. "Your husband's."
 
@@ -169,7 +169,7 @@ He was on his knees, one hand pressed to his side, blood seeping between his fin
 
 Naruto skidded in beside him and got a shoulder under Toma's arm. "Hey. Hey. Stay down. What happened."
 
-"Kirie." Toma's mouth pulled. Blood on his teeth. "Ring pulled. She walked up the Stair House stair at evening bell. I went after. They put a knife in me and threw me down the steps." He laughed, once, wet. "Stubborn. She always said I was stubborn. I came here because the woman on the crane told us this dock wouldn't sell our names by morning."
+"Kirie." Toma's mouth pulled. Blood on his teeth. "Ring pulled. She walked up the Stair House stair at evening bell. They kept me at the foot of the stair two whole days. Tried again just now. They put a knife in me and threw me down the steps." He laughed, once, wet. "Stubborn. She always said I was stubborn. I came here because the woman on the crane told us this dock wouldn't sell our names by morning."
 
 Saeko's lantern shook once. She set it down hard. "I told him to sit. He won't sit."
 
@@ -191,8 +191,4 @@ Toma's breath hitched. "Deal."
 
 On the rise, a lamp went on behind one high window of the Stair House. Naruto watched it until his eyes burned, waiting for a silhouette that did not appear.
 
-Kirie had walked into the Stair House.
-
-She had not walked out.
-
-Naruto tightened his hold on Toma and met Sasuke's bloody eye over the man's hair. The next move was already theirs, and the whole cold harbor was listening for the sound of that stair.
+Against Naruto's shoulder, Toma drew his lips together to whistle. All that came out was air.

@@ -20,7 +20,7 @@ Sasuke's gaze cut to her. "You know the Matron."
 
 "I know the debt." Saeko tied the last knot hard enough to make Toma hiss. "My husband's boat still sits in their book. Interest on interest. The Stair House taught half this harbor to add and subtract until the numbers owned them. I pay. I keep my dock. That is the whole story."
 
-"Show me," Sasuke said.
+"Show me the book again," Sasuke said. "Let me read the stamp this time."
 
 Saeko wiped her hands on her oilskin. For a breath he thought she would refuse. Then she jerked her chin at the side shed. "Two minutes. Then you get off my accounts."
 
@@ -90,7 +90,7 @@ They watched. An hour. Another. Men came and went at the counting house with led
 
 Sasuke counted windows. He counted lamps. He counted the times his eye tried to open on its own and made himself stop it. Clause nine sat at the back of his mind, a second brand of a different kind: first of September, border stone, or the land slipped. He had days enough if he refused to waste them on roofs. He stayed on the roof anyway.
 
-Naruto talked in low bursts when the silence got too long. About ramen. About Minato's face when he read the toad letter. About how Kurama thought the Stair House smelled of old seals and cold ink. Sasuke let the words wash past and kept his attention on the door.
+Naruto talked in low bursts when the silence got too long. About ramen. About the face Minato must have made reading the toad letter. About how Kurama thought the Stair House smelled of old seals and cold ink. Sasuke let the words wash past and kept his attention on the door.
 
 "When we go in," Naruto said, "we go together."
 
@@ -98,7 +98,7 @@ Naruto talked in low bursts when the silence got too long. About ramen. About Mi
 
 "Together and fast. See. Compromise."
 
-Sasuke's mouth almost moved. The almost died when a child with a branded wrist walked past below them, humming, eyes open and empty, toward the counting house steps. Naruto's hand tightened on the roof edge until the shingle cracked.
+Sasuke's mouth almost moved. Then a child with a branded wrist walked past below them, humming, eyes open and empty, toward the counting house steps. Naruto's hand tightened on the roof edge until the shingle cracked.
 
 "Wait," Sasuke said.
 
@@ -106,7 +106,7 @@ Sasuke's mouth almost moved. The almost died when a child with a branded wrist w
 
 "Midnight."
 
-"I heard Saeko."
+"You told me."
 
 ---
 
@@ -160,7 +160,7 @@ She sat down against the door, on the bare boards, and wound the end of the cord
 
 "Yes."
 
-"She does that every night, and in the morning she guts fish."
+"She does that every night, and in the morning she probably gets up and guts fish."
 
 Sasuke didn't answer. He was thinking of the long house, and of Suzu, who kicked off her blankets, and of how he'd stood in the door of it some nights with nothing to do there. It had never once struck him to count that as luck.
 

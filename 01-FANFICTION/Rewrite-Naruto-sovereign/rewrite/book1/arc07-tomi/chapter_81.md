@@ -6,7 +6,7 @@
 
 Early on the third, the letter sat in Sasuke's fist, folded small, the broken seal dangling.
 
-Mud sucked at Naruto's sandals on the first ridge past the border stone. Pine needles stuck to his wet heels. Behind them the land dropped into mist; ahead the track climbed into a cold that smelled of wet bark and old snow.
+Mud sucked at Naruto's boots on the first ridge past the border stone. Pine needles stuck to his wet heels. Behind them the land dropped into mist; ahead the track climbed into a cold that smelled of wet bark and old snow.
 
 Kenzō's spear tip was still a bright pin on the stone when Naruto turned once. Then the trees closed, and the stone was gone.
 
@@ -20,7 +20,7 @@ Sasuke kept walking. The clear wax hung from the fold in scraps, the empty circl
 
 Naruto caught up on the next switchback and put a hand out. Sasuke's shoulders went tight. He shoved the letter deeper into his jacket without slowing.
 
-"It's addressed to both of us," Naruto said. "Joint envoy. Dad put it in writing."
+"It's our business, both of us," Naruto said. "Joint envoy. Dad put it in writing."
 
 "It was on my stone."
 
@@ -128,7 +128,7 @@ Sasuke watched the empty air where it had been. "He'll send three letters back."
 
 "Four," Naruto said. "And a lecture about boots."
 
-Sasuke almost smiled. Then the almost went, and his hand rose to his brow again.
+One corner of Sasuke's mouth lifted before his hand went back to his brow.
 
 They made another mile before dark and slept under a rock shelf that smelled of goat. Naruto woke twice to find Sasuke sitting up, left eye open on the black north, the letter a pale square against his chest. The third time Naruto woke, he threw a pine cone at him.
 
@@ -174,7 +174,7 @@ Naruto put the oilcloth back. His fingers left wet prints on it. "They're ahead 
 
 Naruto caught his sleeve. "Hey. When your eye starts bleeding for real, you say so. I didn't come north to carry a keeper-shaped sack of pride."
 
-Sasuke pulled free. Rain ran off his chin. "When it starts, you'll hear me swear."
+Sasuke pulled free. Rain ran off his chin. "If it gets worse, you'll hear me swear."
 
 "I'll take it."
 
@@ -192,7 +192,7 @@ Sasuke knelt. He put two fingers to the cuts. His left eye opened fully. The rip
 
 Naruto crouched beside him. Up close the scratches looked hurried, done by someone who did not care if the stone lasted another hundred years. "How fresh."
 
-"Days. Maybe less." Sasuke wiped rain from the cuts with his sleeve. Fresh blood welled at his eye's outer corner and ran with the rain into his collar. He ignored it.
+"Days. Maybe less." Sasuke wiped rain from the cuts with his sleeve. Fresh blood welled at his eye's outer corner and ran with the rain into his collar. "Damn it."
 
 Naruto's hand found the empty toad pouch at his belt and squeezed it once. "They're marking the road."
 
@@ -222,6 +222,4 @@ Sasuke rose. Rain plastered his hair to his forehead. The left eye stayed open, 
 
 "We go," Sasuke said.
 
-Naruto was already moving.
-
-Behind them the waystone kept its fresh tally in the rain. Ahead, three sets of tracks ran on into the dusk, and the bare ones never once stepped aside. Naruto put his head down and matched Sasuke stride for stride, already counting the miles to Tōmi on his fingers and coming up short.
+Naruto broke into a run. For as far as he could see up the road, the bare prints never once stepped aside.

@@ -10,7 +10,7 @@
 
 She had one boot on the gunwale. The skiff lay on the mud at the bottom of the tide, under the last pier in Tōmi, and she was rolling stones into it, one after another, as big as loaves. Every one landed with a boom that carried along the empty mud and came back. It was the fourth of July, and barely light, and the gulls were complaining.
 
-They had spent eleven days getting across bad ice to get to a place where they could see the Well's lamps. Then they had turned round and walked four days back, because the floes ahead were rotten and the boat behind them leaked. Sasuke had not said a word about it since yesterday noon. He'd been saving them up.
+They had spent eleven days crossing bad ice before they finally came within sight of the Well's lamps. Then they had turned round and walked four days back, because the floes ahead were rotten and the boat behind them leaked. Sasuke had not said a word about it since yesterday noon. He'd been saving them up.
 
 "It took us half the night to steal that," he said.
 
@@ -74,7 +74,7 @@ A fishwife gave him a ladle. He stood holding it. Nobody seemed to think it was 
 
 "I was hoping you'd know," the man said.
 
-He helped with the soup. He was clumsy at it, and he burned his thumb.
+Sasuke helped with the soup. He was clumsy at it, and he burned his thumb.
 
 Kirie was at the far end, on a coil of rope, with a slate on her knees. Toma lay asleep across the doorway, so that nobody could come in or out without stepping on him.
 
@@ -86,7 +86,7 @@ He sat. She had tied her branded hand up in a rag, and she wrote with the other.
 
 "I was Two," said Sasuke.
 
-He hadn't planned to say it. He didn't know why he had. It wasn't even true. It was Akane who had been Two; he had seen it scratched into the wood of a cot, with her name beside it, and it had stuck in him like a splinter.
+He hadn't planned to say it. He didn't know why he had. It wasn't even true. He'd seen the number scratched into the rail of Akane's cot among eight others. Of all the marks on that wood, the one that had stuck in him like a splinter was her name.
 
 The boy thought about it.
 
@@ -110,7 +110,7 @@ Kirie wrote it down. She made the letters slowly, rounder than she had to. Her m
 
 That night he tried to write to Akane.
 
-He had a board across his knees, on the end of the pier, with a lamp and a pot of Saeko's bad ink. The toad was asleep in his sandal. Naruto had sent word home already, in capitals, with drawings, but there was a thing in it that ought to come from Sasuke.
+He had a board across his knees, on the end of the pier, with a lamp and a pot of Saeko's bad ink. A second messenger toad was asleep in his sandal. Naruto had sent word home already, in capitals, with drawings, but there was a thing in it that ought to come from Sasuke.
 
 *Your mother is alive*, he wrote. He looked it over. It looked like something from a clerk.
 

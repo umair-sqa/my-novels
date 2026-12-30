@@ -46,11 +46,11 @@ Spray froze in Naruto's hair. He shook it out and laughed once at himself. "Join
 
 "Pulling." Naruto dug the blade in again. Ice water ran down both their wrists and into their sleeves, needles all the way to the elbow. Sasuke kept pulling hard anyway.
 
-A chase boat from Tōmi showed once far behind, chalk runners with more hope than hull. Saeko watched it founder on a plate and kept her mouth flat. "Town's still turned enough to chase ink. Good. They can have the leftovers. We take the man."
+A chase boat from Tōmi showed once far behind, the dock crews with more hope than hull. Saeko watched it turn back at a ridge of ice and kept her mouth flat. "Town's still turned enough to chase ink. Good. They can have the leftovers. We take the man."
 
-Sasuke marked the foundered chase in his mind anyway. If they lived through the floe, someone in Tōmi would need a story about who left and who stayed. Saeko would tell it better than he could.
+Sasuke marked the turning point in his mind anyway. If they lived through the floe, someone in Tōmi would need a story about who left and who stayed. Saeko would tell it better than he could.
 
-Morning thinned into a white noon.
+The afternoon light flattened until there was no telling ice from sky.
 
 The channel narrowed between plates that groaned under the skiff's weight. Saeko called angles. Toma shifted ballast with his good side. Kirie watched the north with that borrowed calm that made Sasuke want to shake the Voice out of her ears.
 
@@ -80,7 +80,7 @@ They closed the gap with the floe edge already under the Tallyman's keel.
 
 Ice grit rang off the hull. Saeko called one last angle and they took it hard, skiff leaping a low plate and slamming down into gray chop. Sasuke's ribs lit. He kept the oar anyway.
 
-His boat was smaller, overloaded even after the frantic rowing. He stood in the stern with a boat hook of his own, cuffs stained, cheeks bloodless from cold and worse. At their hail he attempted a smile. The smile cracked.
+The Tallyman's boat was smaller, overloaded even after the frantic rowing. He stood in the stern with a boat hook of his own, cuffs stained, cheeks bloodless from cold and worse. At their hail he attempted a smile. The smile cracked.
 
 "Keeper. Fox. Harbormaster. Stubborn meat. Finished girl." He listed them like columns. "You came farther than polite. I am prepared to bargain."
 
@@ -104,7 +104,7 @@ Naruto's fists curled. "You put my name on a page."
 
 "I put a proposal. The book stayed empty of you. For a while." The Tallyman's eyes flicked north, involuntary, always up. "The hand above me is closing. I can feel the hitch. If I die here, you lose the map. If I live, I sell you the Count's outer doors."
 
-Sasuke stepped onto the ledgers. Ice water soaked the oilcloth. Ink bled into the melt. "Sell faster."
+Sasuke planted a boot on the corner of the oilcloth before the wind could take it. "Sell faster."
 
 Naruto circled left. Toma and Kirie held right. Saeko stayed by the boats because boats were life and she trusted nobody else with the knots. The floe under them ticked and settled. Far out, open water showed black between plates, a mouth waiting.
 
@@ -112,13 +112,13 @@ Naruto circled left. Toma and Kirie held right. Saeko stayed by the boats becaus
 
 "Paper floats until it doesn't," the Tallyman said. "I preferred the metaphor when I was warm."
 
-Sasuke kicked a ledger toward the crack. "Warmth is over. Maps. Now."
+Sasuke nudged the top ledger open with his toe. "Warmth is over. Maps. Now."
 
 ---
 
 The Tallyman's throat moved.
 
-"Beyond the floe, a day's hard walk in good weather, the ice opens on black water that never freezes clean. In that water a stone ring stands open to the sky. The Well. The Count watches the moon from it. Children of the lamps. Elders. The Matron's sisters. Held stock."
+"Beyond the floe, days of hard walking even in good weather, the ice opens on black water that never freezes clean. In that water a stone ring stands open to the sky. The Well. The Count watches the moon from it. Children of the lamps. Elders. The Matron's sisters. Held stock."
 
 Kirie made a small sound. "Held."
 
@@ -128,7 +128,7 @@ Sasuke's mouth flattened. "Say the name."
 
 "Buy first." The Tallyman's branded palm twitched harder. "Gold. Silence. A boat south under Saeko's flag. Then the name. I empty no last column before the ink dries on my safety."
 
-Naruto stepped onto the ice hard enough to crack a plate. "You're dying of manners."
+Naruto stamped hard enough to crack a plate. "You're dying of manners."
 
 "I am dying of usefulness running out," the Tallyman said. "Those measure different. Both matter to me."
 

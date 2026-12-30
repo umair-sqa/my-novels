@@ -4,11 +4,11 @@
 
 ---
 
-Mist's judge came on the twenty-sixth of May, five weeks late, with his left arm still in a sling.
+Mist's judge came on the twenty-sixth of May, nearly six weeks late, with his left arm still in a sling.
 
 Naruto saw him first because he was on the bench-house roof again, fixing the same loose board he'd fixed in April. A small gray man on a hired horse, coming up the old road at a walk with two Mist guards behind him and Chōjūrō walking at his stirrup. The horse looked tired. The judge looked worse.
 
-He got down without help. He took in the mud court, and the long bench, and the empty chair at its end with the Water country's mark scratched into its back, and said nothing for a while.
+He got down without help. He took in the mud court, and the long bench, and the empty chair at its end with the painted wave still tied over its back, and said nothing for a while.
 
 "I was told it would be a barn," he said finally.
 
@@ -82,7 +82,7 @@ Hisame stood very still in the mud. Then she bent down, quite slowly, like someo
 
 That night Kanoe sent for Naruto.
 
-The loft was hot under the roof. She'd lit one lamp and spread three things on the trestle beside it: a page from the fortieth book, the slip the man in wool had written in the barge cabin back in March, and a map of the north coast with a pencil line on it.
+The loft was hot under the roof. She'd lit one lamp and spread three things on the trestle beside it: three pages from the fortieth book, a note from the questioning of the man in wool back in March, and a map of the north coast with a pencil line on it.
 
 "The man in wool told you where his gold came from," she said, without turning round.
 
@@ -176,11 +176,11 @@ It was warm. The frogs in the ditch were going like a market. Sasuke sat with hi
 
 "Since the ring?"
 
-Sasuke was quiet a while. "The script in her hand," he said at last. "I'd seen it before. On the strip from the Cold House, by the shut eye. I couldn't read it then." He pressed the heel of his hand to the closed lid. "Then this week the eye just read it. Like it had always known how and was waiting for me to ask."
+Sasuke was quiet a while. "The script in her hand," he said at last. "I'd seen it before. On the strip from the Cold House, by the shut eye. I couldn't read it then." He pressed the heel of his hand to the closed lid. "Then in May the eye just read it. Like it had always known how and was waiting for me to ask."
 
 Naruto chewed on that.
 
-Inside him, very low, the fox made a sound like a rockslide a long way off. *Those eyes came from the old man,* Kurama said. *They read what nobody taught them. If they were mine, I'd want to know why.*
+Inside him, very low, the fox made a sound like a rockslide a long way off. *The old man gave you the first of those eyes,* Kurama said. *They read what nobody taught them. If they were mine, I'd want to know why.*
 
 "Kurama says that's weird," Naruto said.
 

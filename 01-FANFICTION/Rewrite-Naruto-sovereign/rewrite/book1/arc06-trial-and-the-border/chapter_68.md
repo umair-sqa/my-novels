@@ -12,7 +12,7 @@ On the third of April he swept it with a broom of bound sorghum until the clay s
 
 Kaji built the benches. He built them long and low, out of planks from the flood wrack, and swore at every knot.
 
-"How many?" he asked on the fifth day, with a nail between his teeth.
+"How many?" he asked on the fifth, with a nail between his teeth.
 
 "Everyone."
 
@@ -20,7 +20,7 @@ Kaji took the nail out. "That's a number, is it?"
 
 "Four hundred sitting. The rest can stand."
 
-The carpenter spat into the clay, put the nail back, and went on hammering. By the end of the week there were nineteen benches in a half ring facing the bench-house table, which Okabe had made them carry out into the open and set square under the sail.
+The carpenter spat into the clay, put the nail back, and went on hammering. By dusk on the sixth there were nineteen benches in a half ring facing the bench-house table, which Okabe had made them carry out into the open and set square under the sail.
 
 Four chairs stood behind it. Three were the court's own, worn shiny at the arms. The fourth was a plain chair Mori had bought off a Rivers family for two measures of salt, and Hibiki had painted a blue wave on a strip of canvas and tied it over the back.
 
@@ -38,7 +38,7 @@ She'd asked for work on the second morning. Tane had laughed at that. Mori had n
 
 So now the common store's ledgers went up the ladder each morning in a basket and came down each evening corrected, every sack of millet and lamp of oil accounted for in a small slanting hand. Tane read them over her tea, scowling, and found nothing to complain about, and that made her scowl harder.
 
-Sasuke climbed up on the sixth evening. She was at the window with a ledger open on her knee, the light going amber across the salt-white of her hair.
+Sasuke climbed the ladder. She was at the window with a ledger open on her knee, the light going amber across the salt-white of her hair.
 
 "Your store's short eleven measures of oil since January," she said without turning. "Somebody's been taking a cup a week. I'd guess a lamp for reading. You might let them."
 
@@ -108,7 +108,7 @@ Temari first, with two Sand clerks and a crate of her own paper, because she did
 
 Darui arrived on foot with Toki, who had a new notebook, oilskin bound, and held it up at Sasuke from fifty paces away without a word.
 
-Funayama and Chōjūrō came by the coast road on the thirteenth, Funayama in his long gray coat, Chōjūrō with Hiramekarei strapped on and a guard of four behind him.
+Funayama and Chōjūrō came up from the coast guard camp on the thirteenth, Funayama in his long gray coat, Chōjūrō with Hiramekarei strapped on and a guard of four behind him.
 
 Naruto came last, at dusk on the fourteenth, with Shikamaru trailing behind him complaining about the road.
 
@@ -142,7 +142,7 @@ Sasuke had noticed. He'd noticed something else too: the four guards Chōjūrō 
 
 "Funayama's man," he said. "The one with the long bundle."
 
-"Went back with the coast guard. Chōjūrō said." Naruto's mouth tightened a fraction. "He hated that too. Said the guy never once took that thing off his back. Even sleeping."
+"Slipped away up the cliff road. Chōjūrō saw him go." Naruto's mouth tightened a fraction. "He hated that too. Said the guy never once took that thing off his back. Even sleeping."
 
 Below them, someone lit the lamps along the bench-house wall one by one. Kenzō's voice came up through the boards, reading something aloud to the loft, slow and careful. A ledger total. Kanoe's voice answered him, correcting a figure.
 

@@ -4,7 +4,7 @@
 
 ---
 
-Suzu carried the ice in a wrapped board against her chest and kept to the middle of the lane.
+Suzu carried the ice on a wrapped board against her chest and kept to the middle of the lane.
 
 The cold store door shut behind her with its soft wood thump. Heat from the day's mud rose around her ankles. Crickets worked the ditch. A dog barked once near the long house and went quiet again.
 
@@ -28,7 +28,7 @@ The lane narrowed between the clinic fence and the alder ditch. Mud sucked at he
 
 On the second night of open eyes she had watched from the cold-store slit while a woman from the east row walked past humming with her arms full of nothing. Hisame had pulled her back from the door and shut it.
 
-Tonight Hisame had sent her out anyway. The milk block for morning rounds would not grow legs. The Whites on the well left the clinic path short of hands.
+Tonight Hisame had sent her out anyway. The ice block for morning rounds would not grow legs. The Whites on the well left the clinic path short of hands.
 
 Suzu told herself the path was short. Short paths finished.
 
@@ -134,7 +134,7 @@ Four nights of open eyes. Tallies on doors. Threads Karin counted. Hinata's whit
 
 All of it pressed into this one lane with a cracked ice board in the mud and a girl sealed in white.
 
-She thought of Mina's block, dropped and ruined. She thought of Shun counting shapes in the long-house dark. She thought of Ren and Natsu and Kaito and Hotaru with lids shut and Daichi and Yuzu, all told to stay in, all sleeping or pretending to.
+She thought of the clinic block, dropped and ruined. She thought of Shun counting shapes in the long-house dark. She thought of Ren and Natsu and Kaito and Hotaru with lids shut and Daichi and Yuzu, all told to stay in, all sleeping or pretending to.
 
 She had gone out with a board of ice because the clinic asked. The clinic lamp still burned. The step was ten paces away and might as well have been the stone.
 
@@ -152,7 +152,7 @@ A goat bell rang once toward Genta's pen and stopped. From the well cover a Whit
 
 She rocked her weight to test a step toward the clinic. The plates allowed a half shuffle. The web held him with her. They were one stuck shape in the mud, girl and ferry man and ice.
 
-Her breath went ragged. Her vision narrowed to the empty eyes and the ring and the north dark beyond his shoulder. Akane's stare tried to climb into her face and failed; the wet got there first.
+Her breath went ragged. Her vision narrowed to the empty eyes and the ring and the dark beyond his shoulder. Akane's stare tried to climb into her face and failed; the wet got there first.
 
 Boots hit mud at a run from two directions at once: clinic step and cold-store end.
 
@@ -202,4 +202,4 @@ Suzu nodded once. The ice nodded with her, a stiff white bow.
 
 The lanterns hissed. The plates held. Suzu pulled again until her buried fingers tried to curl and failed.
 
-The fisherman sagged at last, and Karin caught him. Suzu tried to let her arms drop. The ice stayed on them, white and hard as shell, and would not come off.
+The web cracked away from his shirt. The fisherman sagged at last, and Karin caught him. Suzu tried to let her arms drop. The ice stayed on them, white and hard as shell, and would not come off.

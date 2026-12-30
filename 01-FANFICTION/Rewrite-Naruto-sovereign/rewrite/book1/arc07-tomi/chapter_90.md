@@ -10,7 +10,7 @@ Naruto wanted the quay at dawn. Sasuke wanted the Stair House burned empty first
 
 "Then we make the town louder than the Voice," Naruto said.
 
-Saeko had listened from the doorway with a knife in her belt and her sailcloth book under her arm. "You want loud. You get my dock at morning tally. I speak first. You bring the stone copy. If the town stays seated, we steal a boat and run. If the town stands, we stand with it."
+Saeko had listened from the doorway with a knife in her belt and her sailcloth book under her arm. "You want loud. You get my dock at morning tally. You tell them what you saw. I refuse first. You bring the stone copy. If the town stays seated, we steal a boat and run. If the town stands, we stand with it."
 
 Toma checked the shed's back slats twice and then a third time, boat hook across his knees. Outside, chalk runners passed once in the lane and did not stop. Kirie watched the cracks of light move across the nets and did not hum. Sasuke sat with his papers under his shirt and his palms open, cooling, waiting for dawn like a fight.
 
@@ -20,7 +20,7 @@ Naruto slept two hours and dreamed of empty circles filling with names. He woke 
 
 ---
 
-Naruto climbed onto Saeko's crane platform with the charcoal copy held high so the whole quay could see the empty circles and the land's names.
+Sasuke handed Naruto the two sheets at the foot of Saeko's crane. Naruto climbed onto the platform and held the charcoal copy high so the whole quay could see the empty circles and the land's names.
 
 Morning wind off the ice cut through his jacket. Gulls screamed. Below him the honest dock was packed: fishwives, stevedores, branded wrists tucked into sleeves, widows with sailcloth books clutched to their chests.
 
@@ -34,21 +34,21 @@ Saeko climbed the second rung and faced her town. "I refuse the counting house."
 
 Silence held for a breath. Then a fishwife with a branded thumb lifted her own thin ledger. "I refuse."
 
-A net-mender. A salt-house girl. An old man who sold ice from a barrow. One after another, hands rose, books opened, empty-circle stamps held up for the whole quay to see. Someone tore a circle brand off a crate lid and threw it into the harbor. The splash was small. The quiet after it was not.
+A net-mender. A salt-house girl. An old man who sold ice from a barrow. One after another, hands rose, books opened, empty-circle stamps held up for the whole quay to see. Someone pried a stamped slat off a crate lid and threw it into the harbor. The splash was small. The quiet after it was not.
 
 Naruto's grin came sharp and bright. "That's the sound. Keep going."
 
 ---
 
-Sasuke stepped up beside the crane post and unfolded the charcoal pages.
+Naruto passed the pages down to Sasuke beside the crane post.
 
-He read without flourish. Harbor debts. Mika's line. Saeko's dock held. The land block, name by name, until even the back of the crowd went still. When he reached the unfinished cut, his voice roughened.
+Sasuke read without flourish. Harbor debts. Mika's line. Saeko's dock held. The names he'd copied from the land block, one by one, until even the back of the crowd went still. When he reached the unfinished cut, his voice roughened.
 
 "Uchiha, H. Partial. Held. They're still writing her."
 
 Naruto watched faces change. Jaws. Hands. A mother pulling her child behind her skirt. The town was turning, slow, heavy, and he shoved his shoulder into the turn.
 
-"You want your kids back from midnight walks?" he shouted. "You want the Stair House to stop finishing people into circles? Then you stop feeding the bell. Saeko first. Who's second."
+"You want your kids back from midnight walks?" he shouted. "You want the Stair House to stop finishing people into circles? Then you stop feeding the bell. Saeko's spoken for her dock. Who'll speak for the people from out of town?"
 
 "I am," Toma called from the nets, boat hook raised. "Little Crab. My name comes off their paper."
 
@@ -58,7 +58,7 @@ A boy from the salt houses pushed through with a slate of his own. "My sister's 
 
 "Then say her name loud," Naruto said.
 
-The boy did. The quay repeated it. Naruto felt something in his chest loosen and tighten at once. He kept the charcoal pages high so the wind could not take them.
+The boy did. The quay repeated it. Naruto felt something in his chest loosen and tighten at once. He took the pages back from Sasuke and pinned them against the crane post with his palm.
 
 ---
 
@@ -82,7 +82,7 @@ Sasuke's fire wanted up. Naruto saw the heat at his knuckles and stepped half in
 
 Naruto took the slate Saeko had stolen from a runner at dawn and held it over his head. Twelve years old. Sold for rice. Current. Working her route. "This is your winter feed. A kid. Who else wants their name read next."
 
-The crowd surged. Almost a riot. Close enough to smell. A stevedore tore an empty-circle stamp off a crate and threw it in the water. A woman laughed once, high, then cried. The chalk runners backed toward the counting house steps.
+The crowd surged. Almost a riot. Close enough to smell. A stevedore planted his boot on a runner's chalk bag. A woman laughed once, high, then cried. The chalk runners backed toward the counting house steps.
 
 Saeko planted herself on her crane post. "Anyone who wants an honest mark writes it on my dock. Anyone who wants the bell can keep the bell. Choose."
 
@@ -126,7 +126,7 @@ A fishwife with a branded thumb held her thin ledger over her head until her arm
 
 "My book stays with Saeko," she shouted, and the quay answered her, ragged and rising.
 
-Naruto climbed back onto the crane rung so the back of the crowd could see the charcoal land block. He read three more names, plain, without theater. A midwife. A border guard. A woman whose line ended in a blank the Count had not finished.
+Naruto climbed back onto the crane rung so the back of the crowd could see the charcoal land block. He read three entries again, slowly, for the people at the back. A midwife. A border guard. A woman whose line ended in a blank the Count had not finished.
 
 Each name landed like a stone in still water. Faces turned. Hands rose. Someone in the rear began to clap and stopped when nobody else joined, then started again when Saeko nodded once from her post.
 

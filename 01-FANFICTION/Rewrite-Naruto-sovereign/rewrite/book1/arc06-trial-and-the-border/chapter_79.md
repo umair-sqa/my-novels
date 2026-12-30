@@ -32,7 +32,7 @@ The disc was the size of a big coin, cut from some heavy black wood that had bee
 
 Sasuke studied him.
 
-The left eye was quiet this morning, a dull ache behind the lid. He let the ripples come up into it anyway, slow, and let it show him the man. Chakra like any other, tired and tight. A hard little knot of old fear under the breastbone. There was no seal on him anywhere, and no thread.
+The left eye was quiet this morning, a dull ache behind the lid. He let the ripples come up into it anyway, slow, and let it show him the man. Chakra like any other, tired and tight. A hard little knot under the breastbone. Fear, Sasuke guessed. There was no seal on him anywhere, and no thread.
 
 Nothing tied this one to anybody. He'd sold himself, the ordinary way, for coin.
 
@@ -56,7 +56,7 @@ Sasuke's hand had closed round the disc so hard the edge bit. He made it open ag
 
 In the thin morning sun, the stranger woman was sitting on the clinic step when he came across the yard.
 
-She'd crossed the stone four nights ago to cover Karin in the field, and since then she'd stayed on the land's side. Somebody had brought her a cushion for the step. She hadn't used it. The man sat below her in the mud with his back against her good knee and Kenzō's coat round his shoulders, eating a rice ball and watching Sasuke come with a farmer's eye for weather.
+She'd crossed the stone three nights ago to cover Karin in the field, and since then she'd stayed on the land's side. Somebody had brought her a cushion for the step. She hadn't used it. The man sat below her in the mud with his back against her good knee and Kenzō's coat round his shoulders, eating a rice ball and watching Sasuke come with a farmer's eye for weather.
 
 Naruto was on the fence. He'd been sitting there since dawn, swinging his heels, and he hadn't said a word to anybody, which was the strangest thing Sasuke had seen all week.
 
@@ -80,7 +80,7 @@ The man stopped chewing.
 
 She turned her right hand over on her knee. The ring sat in her palm, a raised white welt.
 
-"They did this the first winter. A man held my wrist on the table and another one pressed the iron in. I was four, maybe five. It didn't hurt as much as you'd think. It went in cold." Her fingers curled once and opened. "After that I belonged to the house. You know the house. You've read its books."
+"They did this the first winter. A man held my wrist on the table and another one pressed the iron in. I was six. It didn't hurt as much as you'd think. It went in cold." Her fingers curled once and opened. "After that I belonged to the house. You know the house. You've read its books."
 
 "The forty-six," Sasuke said.
 
@@ -132,7 +132,7 @@ His hand wanted to do something. He made it stay still.
 
 "Why tell me," he said.
 
-"Because your eye reads seals." The woman held out her palm again, flat, steady, as if offering him a coin. "I've carried this for nearly twenty years and I've never known what it says. Read it."
+"Because your eye reads seals." The woman held out her palm again, flat, steady, as if offering him a coin. "I've carried this for seventeen years and I've never known what it says. Read it."
 
 ---
 
@@ -184,7 +184,7 @@ Sasuke shook it. The man's grip was stronger than he'd expected.
 
 "We haven't asked to be counted."
 
-"You crossed," Naruto said. "Four nights ago. To cover Karin." He shrugged. "That's asking."
+"You crossed," Naruto said. "Three nights ago. To cover Karin." He shrugged. "That's enough for me. You can ask when you're ready."
 
 Kirie opened her mouth to answer him.
 

@@ -28,7 +28,7 @@ Sasuke's left eye opened a slit. Blood ran. "Threads on the sleepers. If I push 
 
 "Then we go up." Naruto slapped his palms together. "Shadow Clone."
 
-Three Narutos popped into the lane with grins and fists. One charged the clubs. One grabbed a sleepwalker gently by the coat and hauled him sideways into a doorway. One boosted the real Naruto onto a roof beam sticky with old pitch.
+Three Narutos popped into the lane with grins and fists. One charged the clubs. One grabbed a sleepwalker gently by the coat and walked him sideways into a doorway. One boosted the real Naruto onto a roof beam sticky with old pitch.
 
 "Sasuke. Roof. Now."
 
@@ -40,7 +40,7 @@ Tōmi's roofs were a broken road of timber and tar.
 
 Naruto ran them in a crouch. Salt fog made every pitch seam shine. Below, men shouted. The counting-house bell gave a short hard note. Somewhere Saeko's crane chain rattled hard enough to wake the whole dock on purpose.
 
-"Boat," Naruto called over his shoulder. "Under your pier. You said you had one."
+"Boat," Naruto called over his shoulder. "Where did Saeko say she kept it?"
 
 Sasuke landed beside him on the next ridge. "She said it once. Under her pier. Low tide."
 
@@ -100,7 +100,7 @@ Naruto heard her voice rise into a dockmaster's roar, accusing runners of scratc
 
 ---
 
-They drifted in the shadow of the breakwater with the oar muffled in Naruto's jacket. Cold seeped through the thwarts into his bones.
+They drifted under the last stone steps of the quay, short of the breakwater with the oar muffled in Naruto's jacket. Cold seeped through the thwarts into his bones.
 
 Toma sat bent over his wound, eyes locked on the Stair House rise whenever the fog thinned. Sasuke held the papers flat against his chest with one hand and the gunwale with the other. His left eye stayed shut. Heat still leaked from his knuckles in little curls of steam that died on the cold water.
 
@@ -112,7 +112,7 @@ Toma sat bent over his wound, eyes locked on the Stair House rise whenever the f
 
 Sasuke's teeth showed. "I said I kept it in."
 
-Ice knocked the bow once, soft. Naruto steadied the muffled oar and watched the harbor lamps smear in the fog. He listened for Saeko. Her voice carried once more, accusing, counting lease lines out loud for anyone with ears. Then it cut off. A splash. Then her oilskin shape dropped into the skiff from a ladder hidden in fog, wet to the waist, knife still in her teeth.
+Ice knocked the bow once, soft. Naruto steadied the muffled oar and watched the harbor lamps smear in the fog. He listened for Saeko. Her voice carried once more, accusing, counting lease lines out loud for anyone with ears. Then it cut off. Running boots on stone. Then Saeko came down the steps two at a time and dropped into the skiff, knife in her teeth.
 
 She spat the knife into her palm. "Channel's clear for twenty breaths. After that the Tallyman's boatmen wake."
 
@@ -156,7 +156,7 @@ Sasuke climbed beside him, silent. Toma tried and Saeko shoved him back into the
 
 "You will, or I tie you to the thwart with your own hook."
 
-Toma's mouth shook. He stayed.
+Toma's mouth shook. He stayed. Saeko climbed up beside Naruto.
 
 Naruto scanned the upper windows. "She has to show. She has to."
 
@@ -204,7 +204,7 @@ And there she was.
 
 Kirie stood at an upper window with one hand on the sill.
 
-Her hair was tied back hard, same knot Toma had described on Saeko's dock. The ring brand on her palm pressed outward against the glass, a pale circle catching lamp light. She faced the harbor. Faced the notch where their skiff hid. Faced them.
+Her hair was tied back hard. The ring brand on her palm pressed outward against the glass, a pale circle catching lamp light. She faced the harbor. Faced the notch where their skiff hid. Faced them.
 
 Naruto rose half off the stone without meaning to. His mouth opened on her name.
 
@@ -222,6 +222,6 @@ Naruto let go of the sleeve. He saw the old woman's red drops on the planks.
 
 "We can open a door. She has to walk through it herself."
 
-Kirie held still. She kept the branded palm flat on the glass without turning it into a sign. Someone moved in the room behind her, a thin shadow, and her shoulders settled when a lesson voice called from deeper in the house.
+Kirie held still. She kept the branded palm flat on the glass without turning it into a sign. A thin shadow moved behind her. A pointer lifted, and her shoulders settled.
 
 She did not wave.

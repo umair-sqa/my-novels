@@ -2,7 +2,7 @@
 
 PR #70 • Review suite 2.2.1 • 29 December 2026
 
-**Hold. Next full read starts at 68.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–210 still need full reads. Prioritize 68–110. No numerical gate certification. Earlier partial samples do not count toward coverage.
+**1–110 ready for serial publication. Next full read starts at 111.** Chapters 1–7 received full independent reads at 76dbfa3 and 8–19 at ea3699e. Chapters 20–43 received full independent reads at 6c00185. Chapters 44–67 received full independent reads at ca5a7d7. Chapters 68–110 received full independent reads at 59bd53a. Chapters 111–210 await review. No numerical gate certification. Earlier partial samples do not count toward coverage.
 
 ## Arc 1
 
@@ -115,3 +115,53 @@ Three readers independently covered 44–51, 52–59 and 60–67 in full, includ
 | 67 | Wataru’s entry sets up Kanoe’s conditional count. Watch the coast journey against D-89. Correct guard route, bandage, bidders and sketch location. |
 
 The Cold House journey now runs from 25 December to 27 January, leaving four days for Sasuke’s return to the stone. The late March shingle departure remains undated. Allow nine days for travel under D-89 when checking the 2 April return against the hearing on the fifteenth. Carry Kanoe’s count, the signed petition and the six packets into chapter 68.
+
+## Chapters 68–110 · 30 December 2026
+
+Three readers covered 68–80, 81–95 and 96–110. Different readers checked the revisions and boundary scenes. No unresolved publication blockers. The trial gives the children agency, the Tōmi rescue preserves Kirie’s choice, and Shun’s final count sets up the return to the ice. Chapter 111 opens on 9 July in flashback, before the August count.
+
+| Chapter | Assessment and action |
+|---|---|
+| 68 | The chair repair holds and Naruto’s mixed feelings complicate the charge. Aligned April staging, Chōjūrō’s return and the missing guard’s last sighting. |
+| 69 | Akane’s question exposes the human cost of the records. Accounted for all nine, the sixth copy, witness chronology, Ren’s seat and Suzu’s separate cold episodes. |
+| 70 | Suzu’s objection changes Karin’s mind. Repaired Hibiki’s pronoun, timing, Rain route, sensory knowledge and attribution of payment. |
+| 71 | Karin pays for healing across the boundary. Aligned the stone, spear, wound and what the woman knows about the buyer. |
+| 72 | The smith’s song makes the pursuit personal. Reconciled Sasuke’s absence over winter, ford clock, water stop and route. |
+| 73 | The ring makes accepting shelter dangerous. Matched Suzu’s temperature history and clarified sides of the stone and entry records. |
+| 74 | Mina acts on her promise. Restored the Cold House encounter, marked kunai delivery, guard and attackers’ positions, singing source and injury timing. |
+| 75 | Marked travel and Wood fit D-87 and D-27. Corrected Naruto’s recognition, Kenzō’s knowledge, the chair conversation and delayed hawk. |
+| 76 | The two friends choose restraint against the draining blade. Corrected travel time, eye targeting, spear source, viewpoint and time since the war. |
+| 77 | Suzu’s first deliberate defense costs her heat. Preserved the revised entrance, matched spear and ribs order, hands, Mina’s fall, Kenzō’s position and the page reading. |
+| 78 | Hisame accepts responsibility before Suzu takes her hand. Corrected recovery duration, the source of the six years, contents of the page and request for registration. |
+| 79 | The ring’s response gives reading it a cost. Fixed the brand age under D-106, elapsed nights, inferred fear and voluntary counting. |
+| 80 | Kenzō’s refusal pays off Iron. Corrected the chair, trading records, eye origin and dates. The noon deadline and 3 June letter carry into 81. |
+| 81 | The fight over the letter establishes shared responsibility. Boots, clear wax and the promise to swear track the departure and the fresh bleeding. |
+| 82 | Mika prices the seaweed on her own terms. The fence crossing and four days to Tōmi now fit the warning about supper. |
+| 83 | Saeko’s lease explains the risk she takes. Two days at the stair account for Toma’s fresh wound. His failed whistle carries the ending. |
+| 84 | Sasuke asks to reread the stamp. Naruto infers Minato’s reaction. The mother tying the boys to herself earns Sasuke’s memory of Suzu. |
+| 85 | The fish and net now reach the child once. The clone stays with him. The failed swap establishes why forcing a rescue harms other sleepers. |
+| 86 | The clerk fears his own leash. The tea, price sheet and morning deadline align. Sasuke earns Naruto’s consent to check the cellar before the rescue. |
+| 87 | The H entry draws on the Leaf file. Selected names fit two sheets. Controlled force protects linked victims and the new first-light deadline drives the escape. |
+| 88 | Saeko can reach the skiff from the quay. Three climb up while Toma stays below. The refusal to swap Kirie honors the cost established in 85. |
+| 89 | Kirie refuses the Voice her private name and opens the door herself. Aligned notch positions, Toma’s route and what Kirie can see. |
+| 90 | Saeko’s refusal turns debt into collective action. Corrected speaking order, page handoffs, Sasuke’s attribution as reader and the repeated stamp. |
+| 91 | Saeko’s rope outperforms force. Clarified the anchor, Naruto’s rescue and temporary lightning glare under D-26 and D-27. |
+| 92 | Toma’s eel story briefly brings Kirie back. Tracked recovery, the missing clerk and the timing of the boat sighting. |
+| 93 | Sasuke protects the books he needs. Aligned afternoon pursuit, dock crews turning back, landing order and distance to the Well. |
+| 94 | Kirie chooses the march. Distinguished the Tallyman’s claim from the stone in the report sequence and anchored eleven days to 19–29 June. |
+| 95 | Hayato correcting his teacher grounds the heir’s new burden. Aligned Iron interval, the woman’s claim for her beans and Kenzō’s reply and border stone before the fisherman’s mark. |
+| 96 | Karin protects Asa without separating her from her mother. Corrected Kenzō’s location, clinic exit, fourth patient and overnight date. |
+| 97 | Hisame’s withheld praise and scar foreshadow the price. Fixed lunch portions, knife staging and the change in daylight. |
+| 98 | Akane stops her fist. Distinguished the ledger initial from the Tallyman’s testimony, restored Sakura’s file and kept the reply exact. |
+| 99 | Kai recovering his name earns Sasuke’s letter. Preserved the eleven days out, four back, four soaking. Clarified cot numbers and second messenger. |
+| 100 | Hinata earns Asa’s consent and sees a fifth line. Accounted for the clinic move, overnight date and tally count. |
+| 101 | Hisame refuses to teach a child how to burn a brand. Reconciled Suzu’s prior question, milk and four patient identities. |
+| 102 | Kakashi trusts the frightened heir with the watch. Corrected lantern, spear, patrol count and the open versus barred well. |
+| 103 | Suzu protects a walker but cannot release the shell. Corrected the clinic block, direction and separation of the ice web. |
+| 104 | Black takes a toll. Restored Purple in the progression, Kenzō’s viewpoint, eight younger children and waterskin handoff. |
+| 105 | Asa’s mother makes refusal hurt. Distinguished Mina from the nine, adjusted elapsed nights, room blocking and Akane’s fist. |
+| 106 | Shikamaru defends the deadline without denying the threat. Prior delay holds. Clarified absence from June, original four marks and sealing. |
+| 107 | Sōta chooses Eiji over silence, consistent with D-93. Clarified new patients and Kenzō’s position by the door. |
+| 108 | Kenzō refuses ownership before witnesses. Fixed the shared deadline, Mina’s place and repeated gestures. |
+| 109 | Hinata slows the knots and Suzu controls her ice. Clarified the cost of Black, bell protocol and Kenzō disappearing from view. |
+| 110 | Shun makes the heir accept being counted. Corrected the 14 August start, running tally and spear position. Forty north and one up. The 9 July departure in 111 follows 99. |

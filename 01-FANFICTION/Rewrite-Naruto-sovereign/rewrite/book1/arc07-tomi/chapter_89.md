@@ -6,7 +6,7 @@
 
 In the last black hours before dawn, high in the Stair House, the chalk dust smelled the same as it had when she was nine.
 
-Kirie kept her palms on the high sill and watched a skiff hide in the ice notch beyond the breakwater. Three shapes. One oilskin. One wound that favored the left. One left eye that leaked even shut.
+Kirie kept one hand on the high sill and watched the ice notch beyond the breakwater. Four shapes. Three up on the stone, one in the skiff. Even at that distance she knew the set of Toma's shoulders.
 
 The brand in her palm hummed against the glass. Counted. Held. Ours. She kept her fingers flat so nobody behind her would see them shake.
 
@@ -44,7 +44,7 @@ Kirie's throat worked. The name she would not say aloud sat behind her teeth lik
 
 ---
 
-Night lessons were quieter than day lessons.
+The Matron sent her to practice alone, with orders to sleep if she could get through a hundred rounds without a fault.
 
 The children downstairs slept in rows with chalk under their nails. Kirie walked the upper corridor barefoot, counting floorboards so her steps would spare the Matron's bells. Twelve to the linen closet. Nine to the small room where she had once slept with three other girls.
 
@@ -134,7 +134,7 @@ Kirie wrote. Raised. Fled. Returned. Her handwriting was still the house's handw
 
 On her way to the stair she passed the room of small slates. Yesterday's children's sums still marked the boards: rice by the bag, ice by the plate, a widow's dock lease carried forward in a neat cruel hand. Kirie wiped one board clean with her sleeve because a blank slate was the only kindness the house understood.
 
-She paused at a narrow slit window that faced the counting house. The brass bell hung still. Ink-stained men moved in the lane with chalk and clubs. Somewhere east, clone smoke would already be rising if the loud boy had started early. Kirie's mouth almost shaped a warning for them. She kept it for the columns.
+She paused at a narrow slit window that faced the counting house. The brass bell hung still. Ink-stained men moved in the lane with chalk and clubs. On the eastern roofs she spotted a flash of orange. Then another, two houses away at the same instant. Kirie's mouth almost shaped a warning for them. She kept it for the columns.
 
 The brand pulsed once toward the ice, a reminder that finishes could be collected from far away. She pressed her palm to her ribs until the pulse dulled.
 
@@ -154,7 +154,7 @@ His name stayed behind her teeth.
 
 She put her mouth near the seam of the door. "You should be in a boat."
 
-"I should be a lot of things." His voice, rough, close, stubborn. "I came along the tar gutter from the notch. Nobody watches a gutter. Open. Or I break it and the Matron prices my bones."
+"I should be a lot of things." His voice, rough, close, stubborn. "Saeko brought us in behind the piles. I took the tar gutter from there. Nobody watches a gutter. Open. Or I break it and the Matron prices my bones."
 
 "She already has."
 
@@ -182,7 +182,7 @@ She listened once more for the Matron's pointer on the upper boards. Silence. Th
 
 Kirie breathed through her nose. Raised. Fled. Returned. The soft name stayed behind her teeth, unspent, hers.
 
-She gave the bar to her own hands.
+She lifted the bar.
 
 Iron slid. Wood eased. Cold alley air rushed in with the smell of nets and blood.
 

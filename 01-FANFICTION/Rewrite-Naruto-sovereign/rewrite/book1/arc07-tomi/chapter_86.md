@@ -6,11 +6,11 @@
 
 In the gray morning light of the counting house, the Tallyman poured tea with hands that wanted to shake and refused to.
 
-Sasuke sat across the low table and watched the ink on the man's cuffs. Pale stains. Old and new. The counting house smelled of paper, wet wool, and a sweetness that did not belong near ledgers. Naruto kept to Sasuke's right and did not pretend to be calm. Gold kept threatening the edges of his skin.
+Sasuke waited across the low table and watched the ink on the man's cuffs. Pale stains. Old and new. The counting house smelled of paper, wet wool, and a sweetness that did not belong near ledgers. Naruto kept to Sasuke's right and did not pretend to be calm. Gold kept threatening the edges of his skin.
 
 "Please," the Tallyman said. "Sit. Both of you. Keeper. Envoy. The bell named you last night. I only write what it buys."
 
-Sasuke did not drink. "You write brands on children."
+Sasuke sat down. He left the tea alone. "You write brands on children."
 
 "I record them." The Tallyman's smile was polite and thin. His eyes flicked to the north wall, then back. "Recording differs from burning. The Stair House burns. I keep the sums."
 
@@ -34,7 +34,7 @@ Sasuke's mouth flattened. "Buy."
 
 Naruto laughed once, sharp. "You want us to stop seeing what you did."
 
-"I want you to stop tugging the strings that tug me," the Tallyman said. His voice stayed soft. His knuckles were white on the cloth. "And Toma's debt as well. Knife wound on Saeko's dock. Assault on Stair House men. I can clear both lines before supper."
+"I want you to stop tugging the strings that tug me," the Tallyman said. His voice stayed soft. His knuckles were white on the cloth. "And Toma's debt as well. Blood on Saeko's dock. Assault on Stair House men. I can clear both lines before supper."
 
 Sasuke leaned in. "What's the price for looking away."
 
@@ -132,13 +132,13 @@ Sasuke crushed the page in his fist, hard enough to crease it. Chakra prickled u
 
 "You put his name on your paper," Sasuke said.
 
-"I put a proposal in front of you. The book is still empty of him. For now." The Tallyman folded his stained cuffs over his wrists, hiding the faded brand. "Decide before supper. After supper the Matron finishes Kirie's sums, and the Count's next thrall will not ask for tea."
+"I put a proposal in front of you. The book is still empty of him. For now." The Tallyman folded his stained cuffs over his wrists, hiding the faded brand. "Decide before supper. At tomorrow's morning bell the Matron finishes Kirie's sums, and the Count's next thrall will not ask for tea."
 
 Naruto leaned down until his face was close to the Tallyman's. "You can't look at your own ceiling and you're still selling kids."
 
 "Yes," the Tallyman whispered. "That's a leash that learned arithmetic."
 
-Sasuke took the page. He took Kirie's ledger number in his head. He took the cellar mention and put it next to midnight's open doors.
+Sasuke smoothed the page against his thigh. He took Kirie's ledger number in his head. He took the cellar mention and put it next to midnight's open doors.
 
 "We'll be back," he said.
 
@@ -188,11 +188,11 @@ Sasuke nodded once. The left eye ached north, past the polite man, past the Stai
 
 He tucked Naruto's priced page against the clear-wax letter under his shirt. Two papers. Two claims. One of them still only a threat.
 
-Naruto bumped his shoulder. "We get Kirie. We get the stone. We make him eat that page."
+Naruto bumped his shoulder. "I want Kirie out first."
 
-"In that order," Sasuke said.
+"And if we pull her through that door and the whole street screams again?" Sasuke asked. "Give me one look at the knot from the other end."
 
-"In that order."
+Naruto stared up at the black stair. "One look. Then we get her."
 
 Saeko, listening from the crane, snorted. "If you die in that cellar I keep your packs. Fair warning."
 
