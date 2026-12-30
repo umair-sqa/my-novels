@@ -1,12 +1,44 @@
 # Chapter 22: Straps
 
+Rusk was saying the eleven for Lodd, in the carriers' barn at Coldwell, in the middle of the night, when somebody in the straw told him to shut up.
+
+"Some of us have walked," she said.
+
+It was the woman with one eye. She'd got there before them. She was sitting up against a beam with a horse blanket round her that had TOLBRIDGE GUARD sewn on the corner, and she looked very well pleased with it.
+
+"Sorry," said Rusk.
+
+"I had two bowls of soup off that girl. I'd be asleep still, if I hadn't got you two." She pointed with her chin. "He's as bad. He's been lying there counting."
+
+Teck was at the far end, with his face to the wall. He'd stopped. But the straw round him was drawn up in little bundles, side by side, in eights.
+
+"You're the one who came late," the woman said to Rusk. She had been looking at him for a while. "With your cap off. I was next to you. I thought, there's a man who's got nowhere to be." She scratched under the blanket. "Where are you off to?"
+
+"Saltgate."
+
+"What's there?"
+
+He had it ready, and it was a good answer, and it was true. He listened to the mice.
+
+"It's warmer," he said.
+
+"It is that. It's all down hill, too."
+
+She lay back, and pulled the blanket up to her chin, and stroked the wool. "I came by the Fellside once. They set a man on me with a rake. And then his wife ran after me down the road, with a cheese." She yawned till her jaw cracked. "I never did find out which of them I ought to have been cross with."
+
+She was asleep before he could have said anything. He lay down.
+
+He started again with Lodd. He got through all eleven, and Highmark after it. He got to the ships. He could hear Teck breathing, at the other end of the barn, like somebody who's trying to sound asleep, and it went on and on, until the cracks in the door turned grey.
+
+---
+
 The bridge at Coldwell mill was only wide enough for one, so when they met the sledges there, on the morning of the sixteenth day, it was Rusk and Teck who had to get off the road.
 
-They climbed up on the bank and stood in the snow to their shins. Neither of them had slept much. Behind them the harbour road ran on south over the hill, clean and empty, with the sun on it. You could smell the sea already, if you wanted to. Teck had said that he could smell it. It was the first thing he'd said all day.
+They climbed up on the bank and stood in the snow to their shins. Behind them the harbour road ran on south over the hill, clean and empty, with the sun on it. You could smell the sea already, if you wanted to. Teck had said that he could smell it. It was the first thing he'd said all day.
 
 Three sledges came up out of the hollow at a walk.
 
-They were in no hurry. It was broad daylight, and only two soldiers rode with them, chatting. Somebody had left the sacking off. The buckles twinkled. The benches had been scrubbed until they were nearly white.
+They were in no hurry. Only two soldiers rode with them, chatting in the broad daylight. Somebody had left the sacking off. The buckles twinkled. The benches had been scrubbed until they were nearly white.
 
 On the last one the driver had taken off his jacket, for it was mild down there out of the wind, and he'd wedged the reins under his knee to leave both hands free.
 
@@ -16,9 +48,7 @@ The soldiers nodded to the bank, as people do to a fence. The first sledge went 
 
 So the driver got on with his work.
 
-He had a strap across his lap. He was a middle-aged man with a thumb like a spade.
-
-He had an awl, and a mallet, and a mouth full of little brass rivets.
+He was a middle-aged man with a thumb like a spade. He had a strap across his lap, an awl, a mallet, and a mouth full of little brass rivets.
 
 He measured the strap against a stick with a notch cut in it. He punched a hole. He threaded the buckle down to the hole, and pulled, and tried it round his own fist. It went round once and a bit. He clicked his tongue. He took it off again, and measured, and punched another hole, a good two inches farther in.
 
@@ -26,7 +56,7 @@ He tried it on his fist again, and it was snug.
 
 "There we are," he said, round the rivets.
 
-He hung it on its hook. There was a row of them behind him on the bench, done already, eight on a side, no longer than a horse's nosebag. They swung when the sledge rocked. He took the next one out of the box by his feet.
+He hung it on its hook. Behind him on the bench a row of them was done already, no longer than a horse's nosebag. They swung when the sledge rocked. He took the next one out of the box by his feet.
 
 It was a tune that Rusk knew. You sang it to get them to put their arms in their sleeves. *One for the wind, and two for the weather.*
 
@@ -34,7 +64,7 @@ It was a tune that Rusk knew. You sang it to get them to put their arms in their
 
 "Morning," said the driver.
 
-He had noticed them. He took the rivets out of his mouth, one at a time, and stood them up along his knee. He had a frank, sunburnt, sociable face. He'd clearly been wanting somebody to talk to since Highmark.
+He had noticed them. He took the rivets out of his mouth, one at a time, and stood them up along his knee. He had a frank, sunburnt, sociable face, and he'd clearly been wanting somebody to talk to since Highmark.
 
 "Morning," said Teck. It was only a movement of the lips.
 
@@ -52,11 +82,11 @@ He held up the strap to let them see.
 
 He was holding it out. It hung down over the side of the sledge, a foot away from them. The brass was very bright. Someone, he himself probably, had glued a strip of rabbit fur all down the inner side.
 
-There had been a folded sack. They'd put it behind him because the strap was too big. He'd sat on the end of the bench with his hat on crooked, and looked at them all politely.
+Eight years ago it had been a folded sack. They'd put it behind him because the strap was too big. He'd sat on the end of the bench with his hat on crooked, and looked at them all politely.
 
 Rusk's hand had come up. It took hold of the strap. The fur was very soft. He ran it through between his finger and his thumb, and when he had got to the buckle he closed it, just to see, and he put two fingers inside.
 
-It'd go round Benno. There would be room left over for his coat.
+It'd go round Benno, with room left over for his coat.
 
 "That's good work," said Rusk.
 
@@ -74,7 +104,7 @@ Teck had sat down on the bank. He'd got both of the grey gloves over his face.
 
 Rusk got down onto the road again.
 
-There was no reason to. He'd only thought that he would, and then he was there, in the middle of it, with one boot in each of the fresh tracks. The sun was in his eyes. To his right was the hill, and beyond the hill was Lodd. There were eleven people there. There was the coast, and a ship with a crown over it.
+He stood in the middle of it, with one boot in each of the fresh tracks and the sun in his eyes. To his right was the hill, and beyond the hill was Lodd, and eleven people. Beyond that was the coast, and a ship with a crown over it.
 
 He had it in his boot. He'd only got to walk.
 
@@ -82,13 +112,13 @@ To the left were three sledges, getting smaller.
 
 He stood, and he watched them. They went up past the poplars. They passed the last of the mill sheds.
 
-He could make out the driver's shirt for a long time. It was very white. Then it was a dot, and then they'd gone in behind a barn. He waited. They came out on the other side, and began on the long slope up to the bridge, one, two, three, no bigger than beads.
+He could make out the driver's shirt for a long time, very white. Then it was a dot, and then they'd gone in behind a barn. He waited. They came out on the other side, and began on the long slope up to the bridge, one, two, three, no bigger than beads.
 
 He could still hear it. He couldn't have, from there. It had been going on for eight years, and he had just got used to it.
 
 They'd have it all ready. That was what kept going round in his head. They'd have thought of everything. On the night there would be lamps, and somebody with a list, and a table to swear at, and a bucket of water by for anyone who fainted. The straps would fit.
 
-They'd be good straps, and it would all go like a clock, and no one would have to get cross. By the morning there'd be nothing up there but the cups on the tables.
+It would all go like a clock, and no one would have to get cross. By the morning there'd be nothing up there but the cups on the tables.
 
 One of them might get left. There was always one. He'd be standing on the road in his father's coat, and he'd have no idea why.
 

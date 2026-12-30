@@ -8,27 +8,27 @@ He was still looking for the cat. Then the light got to a foot, and went up a le
 
 "Oh, my dear fellow," he said. "You're soaked."
 
-Rusk couldn't have answered. He'd got his arms round his knees, and they would not stay there.
+Rusk couldn't have answered. He was trying to keep his arms round his knees, and they would not stay there.
 
 Pym set down the lamp. He pulled the rug off the green chair, Mister Tibb's rug, all over white hairs, and came shuffling round the counter with it held out in front of him. He had actually got it round Rusk's shoulders before he saw the book.
 
-It was lying on its face with its back broken. There was a rough yellow edge standing up out of the middle of it.
+It was lying on its face with its back broken, and a rough yellow edge stood up out of the middle of it.
 
-The old man made a tiny noise. He got down on his knees. It took him some time. He turned the book over and closed it, and opened it again at the torn place, and tried to fit the two sides together with his fingers. There was nothing to fit them to.
+The old man made a tiny noise. He got down on his knees, first one and then the other. He turned the book over and closed it, and opened it again at the torn place, and tried to fit the two sides together with his fingers. There was nothing to fit them to.
 
 "But that's Oldroot," he said. "That's the reckoning. What have you... It took me a whole *week*." His eyes had filled. He looked from the book to Rusk, and to Rusk's fist, with the corner of paper sticking out of it. "If you'd wanted something, you had only to ask. I'd have made you a copy."
 
 "All right in there, sir?" said the guard.
 
-He was just outside the door. He had a big, comfortable voice. The handle moved.
+He was just outside the door, by the sound of it. He had a big, comfortable voice. The handle moved.
 
-Rusk had no legs. There was the hatch, and there was a man with a spear at the bottom of it. He looked at Pym. He didn't put anything into it. He'd got nothing left to put.
+Rusk had no legs. The hatch was six feet off, with a man and a spear at the bottom of it. He looked at Pym. He didn't put anything into the look. He'd nothing left to put.
 
 The clerk's mouth had opened. He was looking at the door. Forty years of being good stood up in him, and you could see it, you could see him begin to take the breath.
 
 "R-read it," said Rusk.
 
-It was hardly even words. He held out his fist. He had to use the other hand to bend back the fingers. The page came open on the carpet between them, with the names underneath, and the pencil on top.
+He held out his fist. He had to use the other hand to bend back the fingers. The page came open on the carpet between them, with the names underneath, and the pencil on top.
 
 "I know what it says. I wrote it."
 
@@ -38,9 +38,9 @@ It was hardly even words. He held out his fist. He had to use the other hand to 
 
 "It's the cat!" Pym called. It came out rather high. "He's had the milk over. I'm just seeing to it!"
 
-There was a chuckle. The boots moved off a little way.
+The guard chuckled. The boots moved off a little way.
 
-Pym pulled the lamp toward him over the floor. He felt for his spectacles, and they weren't in his hair, so he picked up the page and held it out at the full length of his arm. He was frowning. He was a man who had been asked to check a figure.
+Pym pulled the lamp toward him over the floor. He felt for his spectacles, and they weren't in his hair, so he picked up the page and held it out at the full length of his arm. He frowned at it, like any man who has been asked to check a figure.
 
 "*As Oldroot*," he read. "Yes. It's only rough, you understand. It was so as to have a pattern to go by. *Three hundred and forty.* That's right. *Forty-two and a half, say forty-three.* That's all quite..." He cleared his throat. "*Straps. At least sixty under ten years.*"
 
@@ -64,7 +64,7 @@ He turned his head. He looked along the wall, at all those books, one after the 
 
 He didn't cry. Rusk had thought that he would.
 
-He knelt there in his nightshirt, and he'd begun to pat the page, very lightly, as if it had a cough. He looked a great deal older than seventy. A long time seemed to go by. It was perhaps a minute.
+He knelt there in his nightshirt and patted the page, very lightly, as if it had a cough. He looked a great deal older than seventy.
 
 "*By particular order*," he said. "I did wonder, about that one. She never made a sound. She asked me whether I would be so kind as to put the boy down, although he wasn't on the list.
 
@@ -72,7 +72,7 @@ He knelt there in his nightshirt, and he'd begun to pat the page, very lightly, 
 
 "Here," said Rusk.
 
-Pym put out his hand. It hovered. It was the hand that he'd shaken with, two days ago, small and clean, with a stain on the second finger. He didn't seem to know whether he was allowed.
+Pym put out his hand, small and clean, with a stain on the second finger. It hovered. He didn't seem to know whether he was allowed.
 
 He took it back.
 
@@ -86,11 +86,11 @@ He had got hold of the counter, and was pulling himself up by it. He was shaking
 
 "But I can count," said Pym.
 
-He had gone to the end window, the one that looked down the river. There was a new chain across it. He took a key from round his neck, on a bit of tape, and it rattled all round the lock before it went in. The chain slid down over his arm. When he pushed back the shutter there was nothing there but fog.
+He had gone to the end window, the one that looked down the river, with the new chain across it. He took a key from round his neck, on a bit of tape, and it rattled all round the lock before it went in. The chain slid down over his arm. When he pushed back the shutter there was nothing there but fog.
 
 "I'm quite good at it," he said. "I could count to a hundred."
 
-He'd fetched the rope off the bucket. He tried to tie it to the leg of the stove, and his fingers wouldn't, and Rusk crawled over and did it with his teeth. When he looked up again Pym was standing over him with a square of yellow oilcloth. It had been cut from something. There was the ghost of a stencil on it, that said LENSES.
+He'd fetched the rope off the bucket. He tried to tie it to the leg of the stove, and his fingers wouldn't, and Rusk crawled over and did it with his teeth. When he looked up again Pym was standing over him with a square of yellow oilcloth, cut from some old wrapping. The ghost of a stencil on it said LENSES.
 
 "It'll run," said Pym. "If it gets wet. It's only pencil on that side, that's all right, but the ink would *run*."
 
@@ -102,45 +102,45 @@ He folded the leaf himself. He did it in four, and then in eight, and he pressed
 
 It was twelve feet from the sill to the river.
 
-He got the rope round under his arms. He could do that much. The rug had come off, and there was a wind over the water with needles in it, but it seemed to be blowing on some other man. He had the packet in his teeth. He sat on the edge with his feet hanging down into the fog.
+He got the rope round under his arms. He could do that much. The rug had come off, and the wind over the water had needles in it, but it seemed to be blowing on some other man. He sat on the edge with his feet hanging down into the fog and the packet in his teeth.
 
-Somewhere on his right hand there was a red smudge that stamped, and coughed, and had begun to sing.
+Somewhere on his right hand a red smudge stamped, and coughed, and began to sing.
 
 The boat hadn't come yet. It couldn't be long.
 
 He looked back once. He hadn't meant to.
 
-Pym was standing in the middle of the wet carpet with his arms at his sides. He'd taken off his nightcap. He had shut his eyes, so as not to lose his place.
+Pym was standing in the middle of the wet carpet with his arms at his sides and his nightcap in his hand. He had shut his eyes, so as not to lose his place.
 
 "One," he said, under his breath. "Two. Three."
 
 Rusk let himself go.
 
-The rope burned up through his armpits. The river took his feet, his knees, and the hole in his leg. It wasn't cold. It wasn't anything.
+The rope burned up through his armpits. The river took his feet, his knees, and the hole in his leg. He couldn't feel that it was cold.
 
 He pulled the loop over his head, and it swung away from him, up into the white, and he was going down the Tol on his back, bare as a fish, with the bridge drawing off over him like a big dark animal that hadn't noticed.
 
-He could hear it for longer than he'd have thought. It was a dry little voice, and it kept very good time.
+The dry little voice followed him for longer than he'd have thought. It kept very good time.
 
 "...twenty-two. Twenty-three."
 
-He ought to swim. He moved something. It might have been an arm. The edge of the ice went by, grey, on his left side, a yard off. He watched it go. It broke away wherever he put his hand on it.
+He ought to swim. He moved something, an arm perhaps. The edge of the ice went by, grey, on his left side, a yard off. He watched it go. It broke away wherever he put his hand on it.
 
-It was coming up to where the bank bent round, and the ice was thicker there, and it came out farther. Under it there was a sort of black mouth, that everything went into. He'd seen a fish head go in. He had seen an apple core.
+Up ahead the bank bent round, and the ice there was thicker, and came out farther. Under it was a sort of black mouth, that everything went into. He'd seen a fish head go in. He had seen an apple core.
 
 "...thirty-nine."
 
 "*Here!*" said the fog.
 
-Something hit him in the face. It was wool. It stank of mule.
+Something hit him in the face, wool, stinking of mule.
 
 "Get hold of it! Bite it! Oh, come *on*, you stupid... I can't come out any more, it's cracking, I'm lying down as it is, will you get *hold* of it..."
 
-He couldn't. His mouth was full. He got his arm over the thing, and it slid off, and he got the other one over, and rolled, so that the blanket went round him, once and then again. It pulled tight. The black mouth had him by the feet. For a moment he was stretched out between the two of them, and neither would let go.
+He couldn't. His mouth was full. He got his arm over the thing, and it slid off. He got the other one over, and rolled, so that the blanket went round him, once and then again, and pulled tight. The black mouth had him by the feet. For a moment he was stretched out between the two of them, and neither would let go.
 
 "...fifty-one," said Pym, very faintly. "Fifty-two."
 
-There was a crack like a whip. Someone was swearing and sobbing, both together. Then the edge of the ice came up under Rusk's chest, scraping, and under his belly, and he was being dragged over it by his hair, on his face, through slush, a foot, and another foot, and there was frozen mud against his cheek. He'd bitten clean through the oilcloth. He could taste the paint.
+The ice cracked like a whip. Someone was swearing and sobbing, both together. Then the edge of the ice came up under Rusk's chest, scraping, and under his belly, and he was being dragged over it by his hair, on his face, through slush, a foot, and another foot, and there was frozen mud against his cheek. He'd bitten clean through the oilcloth. He could taste the paint.
 
 "Is that it?" said Teck. He was lying flat on his back, with his chest going up and down. He'd only one boot on. "Is that what you... Have you *got* it?"
 
@@ -152,6 +152,6 @@ It had begun to wobble.
 
 "Sixty."
 
-There was a silence. It was only a very short one. Rusk counted it himself. He got as far as sixty-three.
+Then, silence. Rusk counted it himself. He got as far as sixty-three.
 
-"Help!" screamed the clerk of the toll house. There was a crash, as if someone had picked up a chair, a green one, and thrown it with all his strength at a wall of books. "Help me! Oh, help! It was a wolf! It was a great black *wolf!*"
+"Help!" screamed the clerk of the toll house. Something crashed, as if someone had picked up a chair, a green one, and thrown it with all his strength at a wall of books. "Help me! Oh, help! It was a wolf! It was a great black *wolf!*"

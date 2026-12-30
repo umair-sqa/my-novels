@@ -4,7 +4,9 @@
 
 He had been laughing about it, on and off, since the day before. It came out in hiccups. Each time, it had a bit less in it.
 
-It was past noon, on the fifteenth day. They'd come six miles out of Tolbridge, very slowly, and they were sitting on the step of the old crossroads chapel, where the road from the bridge met the road from the sea. It had no roof. The snow had been swept off the step by the wind. There were four stone arms on a stone post, and somebody had hung a wreath on it at harvest time, and the wreath had gone black.
+It was past noon, on the fifteenth day. They'd come six miles out of Tolbridge, very slowly, and they were sitting on the step of the old crossroads chapel, where the road from the bridge met the road from the sea.
+
+The chapel had no roof. In front of it four stone arms stuck out from a stone post, and somebody had hung a wreath on that at harvest time, and the wreath had gone black.
 
 One arm said HIGHMARK. One said SALTGATE and THE HARBOUR. One pointed back the way they had come. The fourth had lost its end, and it only said FELLS.
 
@@ -24,7 +26,7 @@ He unlaced his left boot.
 
 ---
 
-He opened it out on his knee, with his back to the wind. The oilcloth had done its work. The ink hadn't run. There were the four columns, and the small careful letters, and the little fat ships.
+He opened it out on his knee, with his back to the wind. The oilcloth had done its work. The four columns were as sharp as the day he'd torn them out, and the small careful letters, and the little fat ships.
 
 "There's forty-five, and I know where," he said. "They're all south of here, more or less, or they're west. Look. There's eleven in Lodd. It's on the way. There's nine at Highmark. I could do the lot before the spring."
 
@@ -38,7 +40,9 @@ He opened it out on his knee, with his back to the wind. The oilcloth had done i
 
 "It's a good plan," said Teck.
 
-"It's eight years," said Rusk. "I've had nothing for eight years, I've been looking in people's *faces*. And it was written down." He folded one corner in, and folded it out again. "There's one on here that's six. He'll be fourteen. If I leave it till the thaw then there's no knowing. They might move him. They might burn the thing, the harbour one. They're calling them all in. You heard Pym."
+"It's eight years," said Rusk. "I've had nothing for eight years, I've been looking in people's *faces*. And it was written down."
+
+He folded one corner in, and folded it out again. "There's one on here that's six. He'll be fourteen. If I leave it till the thaw then there's no knowing. They might move him. They might burn the thing, the harbour one. They're calling them all in. You heard Pym."
 
 "Yes."
 
@@ -54,7 +58,11 @@ There was a cart coming along the Highmark road. It was a long way off. You coul
 
 Teck said nothing at all.
 
-"It's three hundred and forty. I'm not going to say that it isn't." He'd begun to talk faster. "But there's their own Alpha, there. There'll be a watch on the road. They're not babies. They'll have seen forty sledges go by, they'd have to be blind. Someone will have told them by now. That trader. Anybody could have. And if they haven't been told, and I walk in there, then who am I? I've got a hole in my ear. I'd be saying that the King's soldiers are coming at midwinter, and I know it because I stole it from the King. They'd set about me with a hay fork. Or else they'd believe me, and what then? It's fifteen days. They've got babies, and old people, and it's all snow. Where would they go?"
+"It's three hundred and forty. I'm not going to say that it isn't." He'd begun to talk faster. "But there's their own Alpha, there. They'll have a watch on the road. They'll have seen forty sledges go by, they'd have to be blind. Someone will have told them by now. That trader. Anybody could have.
+
+"And if they haven't been told, and I walk in there, then who am I? I've got a hole in my ear. I'd be saying that the King's soldiers are coming at midwinter, and I know it because I stole it from the King. They'd set about me with a hay fork.
+
+"Or else they'd believe me, and what then? It's fifteen days. They've got babies, and old people, and it's all snow. Where would they go?"
 
 He had to stop for breath.
 
@@ -62,7 +70,7 @@ He had to stop for breath.
 
 He'd laid his palm down on the names.
 
-It was all true. He had been over it since the river, back and forth, looking for the crack, and there wasn't one. He'd have said the same to anyone who asked him. Marl would have said it, and she'd have said it in half the time.
+It was all true. He had been over it since the river, back and forth, looking for the crack, and he hadn't found one. He'd have said the same to anyone who asked him. Marl would have said it, and she'd have said it in half the time.
 
 "You don't have to tell me," said Teck. "I just came for the walk."
 
@@ -70,7 +78,35 @@ It was all true. He had been over it since the river, back and forth, looking fo
 
 So they went south.
 
-It was easy going. The road had been cleared as far as the mill. It ran along between white fields, with a line of poplars down one side, and the wind was behind them. After a mile or so the sun came out. A man on a hay wagon even let them sit on the tail of it. He'd seen the ears, and he'd shrugged. He was going to Coldwell himself.
+The road had been cleared as far as the mill. It ran along between white fields, with a line of poplars down one side, and the wind was behind them. The sun came out.
+
+They had a mile of it to themselves. Then they came to a pole across the road, and a hut, and two soldiers playing cards on a barrel.
+
+"Ears," said the older one, without looking up.
+
+They showed him. He laid his cards face down. He had a bit of paper nailed to the door of the hut, and he went over to it, and ran his thumbnail along a line, and came back, and studied the grey gloves on the ends of Teck's arms.
+
+"Boots off," said the younger one. "That's the order. All strays."
+
+Rusk bent down.
+
+He did the right one first. He took a long time about the lace. He could feel the square of oilcloth under his other heel, every edge of it, as big as a door. Beside him Teck had started to hum. It was the ladle song.
+
+"Not those two," said the older soldier.
+
+"It says all of them."
+
+"It says all of them, and then underneath it says, *Grey gloves, and one with a limp. Let by.* It's got her name on." He was a stout, comfortable man, and it had plainly been puzzling him since breakfast. "She only wants to know which road." He licked a pencil. "What'll I put?"
+
+There was a bird on the pole. Rusk watched it wipe its beak.
+
+"South," he said.
+
+"South," the soldier wrote. He lifted the pole. "She says to mind that leg."
+
+Neither of them spoke until the hut was out of sight. Then Teck said, in a small voice, "I don't think that I like being let go."
+
+A little farther on, a man with a hay wagon let them sit on the tail of it. He'd seen the ears, and he'd shrugged. He was going to Coldwell himself.
 
 Rusk sat with his bad leg stretched out in front of him. He said over the eleven for Lodd. The potter would be there, and the midwife. They'd been sent to the same town. He wondered whether they had killed each other. He'd go to the potter first. *You won't know me,* he would say.
 
@@ -82,11 +118,13 @@ He found he couldn't think what came next. He'd always had that part.
 
 Nobody answered him.
 
-He looked round. The boy was sitting on the other corner of the wagon with his feet hanging down. He'd got his chin on his fists, in the big grey gloves. He was watching the road go away from under them. You could see a good way back from there. You could see the poplars, getting smaller, and the roof that the chapel hadn't got. Behind that there was a dark blue line with some white along the top of it. That was the mountain. Grayle would be at the near end of it, and round at the back...
+He looked round. The boy was sitting on the other corner of the wagon with his feet hanging down and his chin on his fists, in the big grey gloves. He was watching the road go away from under them.
+
+You could see a good way back from there. You could see the poplars, getting smaller, and the roof that the chapel hadn't got. Behind that ran a dark blue line with some white along the top of it. That was the mountain. Grayle would be at the near end of it, and round at the back...
 
 "It's got a clock tower," said Rusk. "I think it's got a clock."
 
-He'd known Teck for two weeks. In that time he had never once wished that the boy would say something. He hadn't known that you could miss it. It was like when a mill stops.
+He'd known Teck for two weeks. In that time he had never once wished that the boy would say something. You could live beside a mill for years, and only hear it when it stopped.
 
 The wagon went over a stone, and creaked, and rolled on.
 
@@ -102,7 +140,9 @@ The wagon went over a stone, and creaked, and rolled on.
 
 Teck scratched his nose with a leather finger. He was considering it. He looked more serious than he was built for.
 
-"I was only thinking about that girl," he said. "In the shop. The one with the wax." He watched the road. "When they'd got me by the collar, and they were putting me out, she came running after us. She got as far as the gate. She wanted to give me something. It was only her dinner. She'd put it in a bit of paper. And they wouldn't let her come through, so she stood there. I can't remember now what she's called." He shook his head. "That's all. I don't know why I thought of it. It isn't the same thing."
+"I was only thinking about that girl," he said. "In the shop. The one with the wax." He watched the road. "When they'd got me by the collar, and they were putting me out, she came running after us. She got as far as the gate. She wanted to give me something. It was only her dinner. She'd put it in a bit of paper.
+
+"And they wouldn't let her come through, so she stood there. I can't remember now what she's called." He shook his head. "That's all. I don't know why I thought of it. It isn't the same thing."
 
 "No," said Rusk.
 
@@ -110,7 +150,7 @@ Teck scratched his nose with a leather finger. He was considering it. He looked 
 
 He smiled, quite kindly. Then he turned up the collar of his coat, and pulled his cap down, and put his chin back on his fists.
 
-The mill went by. The sun had got in behind a cloud. All the colour went off the fields at once, as it does in the winter, and there was only black and white. The man at the front had begun to whistle something. It wasn't three notes. It was just some tune.
+The mill went by. The sun had got in behind a cloud. All the colour went off the fields at once, as it does in the winter, and there was only black and white. The man at the front had begun to whistle. It was just some tune.
 
 *What did you want to happen?*
 

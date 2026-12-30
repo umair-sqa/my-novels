@@ -4,9 +4,9 @@
 
 "She knows that there's a hole," said Rusk.
 
-They had lain up in the mouth of the old mine, behind the hatch, for the rest of that day and the whole of the night after. They'd had half a loaf. It was the twentieth day now, the middle of the morning, and he was lying with his eye to the crack, where he had been since it got light.
+They had lain up in the mouth of the old mine, behind the hatch, for the rest of that day and the whole of the night after. They'd had half a loaf. It was the middle of the morning of the twentieth day, and he was lying with his eye to the crack, where he had been since it got light.
 
-He'd got to know all of them quite well. There were five men, orange-eyed, big and fit, in white smocks. They had a fire going down by the river, in the shelter of a sheepfold, and there was a pot on it. From there you could see the whole of the slope.
+He'd got to know all of them quite well. Five of them were men, orange-eyed, big and fit, in white smocks. They had a fire going down by the river, in the shelter of a sheepfold, with a pot on it. From there you could see the whole of the slope.
 
 They went out by twos, every hour, and walked along the bottom of the hill and back.
 
@@ -112,7 +112,7 @@ There was only Marl.
 
 He crouched down next to the barrel. He couldn't think how you did this. They'd parted fifty times, at one crossroads or another, and what they generally said was, *Mind how you go.*
 
-She was busy with something in her lap. She had unpicked the hem of the coat. She drew out a bit of rag that had been folded very small, and there was a piece of black sugar in it, the size of a walnut, with fluff on.
+She was busy with something in her lap. She had unpicked the hem of her coat. She drew out a bit of rag that had been folded very small, and in it was a piece of black sugar, the size of a walnut, with fluff on.
 
 "I was keeping that for when I'd got my room," she said crossly. "Open your mouth."
 
@@ -134,9 +134,9 @@ He took off his coat and gave it to her. He took off the rest, and folded it, an
 
 It was hanging by a single hinge. Down by the river, two of the smocks had just set off along the bottom of the slope. The pot was steaming. A brown head was bent over something in its lap.
 
-He looked at the smoke once more. It hadn't got anything to do with him. There was somebody up there with bread in the oven.
+He looked at the smoke once more. It hadn't got anything to do with him. Somebody up there had bread in the oven.
 
-He pushed the warmth down until it was so big. It was about like an egg. It held.
+He pushed the warmth down until it was about the size of an egg. It held.
 
 Then he put his shoulder to the hatch, and it flew off its hinge, and went clattering away down the hill, end over end, over the rocks, with a noise that you could have heard in Tolbridge.
 

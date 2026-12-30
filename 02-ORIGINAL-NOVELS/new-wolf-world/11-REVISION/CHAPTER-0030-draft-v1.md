@@ -14,15 +14,19 @@ The girl on the wall had a bucket in each hand, and she had been staring at him 
 
 It was just getting light, on the twenty-second day.
 
-He had thought that there would be a gate. He'd been thinking about it all the way. It had been a night, and a day, and then another night. The river had brought him down on the wrong side of twenty miles of hill. He had slept in the lee of a rock, once, for as long as he dared, and eaten something that he had dug out of the snow, and hadn't enquired what it was.
+He had thought that there would be a gate. He'd been thinking about it all the way.
 
-He had kept to two legs. He could have gone faster on four. But whenever he put his hands to the ground there was all that depth, waiting. He hadn't liked to lean on it again until he knew what it was for.
+It had been a night, and a day, and then another night. The river had brought him down on the wrong side of twenty miles of hill. He had slept in the lee of a rock, once, for as long as he dared, and eaten something that he had dug out of the snow, and hadn't enquired what it was.
 
-There wasn't a gate. It was only a gap in a wall, with a hurdle across it, and a village.
+He had kept to two legs. He could have gone faster on four. But his eyes hadn't gone out since the river, and whenever he put his hands to the ground there was all that depth, waiting. He hadn't liked to lean on it again until he knew what it was for.
+
+It turned out to be a gap in a wall, with a hurdle across it, and a village.
 
 He held on to the hurdle. It swam about a bit.
 
-There were stone houses, low, with turf on top. There was a well. There was washing on a line, frozen stiff, five little shirts in a row holding one another by the sleeves. Somebody was baking. A man had come out onto a step in his socks with a mug in his hand to see what sort of day it was. An old woman was telling a goose what she thought of it. All of the chimneys were smoking, straight up, dozens and dozens of them, all the way to the top.
+He saw stone houses, low, with turf on top, and a well. Washing hung on a line, frozen stiff, five little shirts in a row holding one another by the sleeves. Somebody was baking.
+
+A man had come out onto a step in his socks with a mug in his hand to see what sort of day it was. An old woman was telling a goose what she thought of it. All of the chimneys were smoking, straight up, dozens and dozens of them, all the way to the top.
 
 You could have put it down in the snow under a tree, and he would have known which door was his.
 
@@ -34,7 +38,7 @@ The man on the step had dropped his mug.
 
 They came quickly. He'd give them that.
 
-It took about a minute, from the whistle. There were fourteen or fifteen of them on the inside of the wall, with their boots undone. They had hayforks. Four of them had real spears, old ones, with new handles. Their eyes had come on, red mostly, with a yellow here and there. Behind them, doors were banging, and he could hear small feet going up a ladder.
+It took about a minute, from the whistle. Then fourteen or fifteen of them were on the inside of the wall, with their boots undone. They had hayforks. Four of them had real spears, old ones, with new handles. Their eyes had come on, red mostly, with a yellow here and there. Behind them, doors were banging, and he could hear small feet going up a ladder.
 
 "Hands," said a woman with a fork.
 
@@ -64,13 +68,15 @@ It had come out as a croak. They all heard the name. The forks went up by an inc
 
 The Alpha of the first village of the Fellside had been mending a hurdle.
 
-He'd brought it with him. He came down between the houses without any hurry, a long, stooped, grizzled man of fifty in a leather waistcoat, with a mallet stuck through his belt. The forks opened to let him by. Rusk had the odd idea that he'd have gone on walking if they hadn't. He looked over the wall. He had yellow eyes, set deep, and there were no lines at the corners of them. It wasn't a face that had been used for laughing.
+He'd brought it with him. He came down between the houses without any hurry, a long, stooped, grizzled man of fifty in a leather waistcoat, with a mallet stuck through his belt. The forks opened to let him by. Rusk had the odd idea that he'd have gone on walking if they hadn't.
+
+He looked over the wall. He had yellow eyes, set deep, with no lines at the corners of them. Nobody had used that face for laughing in a good while.
 
 He took his time. He looked at the smock, and at the hole in it, and the brown stain round the hole. He looked at Rusk's feet.
 
 "Fetch him something to stand on," said Coll.
 
-Somebody pushed a sack through the bars. It was the girl with the hat. Rusk stepped on it. It was full of straw, and it was dry, and for a moment he couldn't have spoken to save his life.
+The girl with the hat pushed a sack through the bars. Rusk stepped on it. It was full of dry straw, and for a moment he couldn't have spoken to save his life.
 
 "Has a boy come?" he asked. "Seventeen. He's got freckles. He's wearing grey gloves, too big for him. He'd have an old woman with him, she's hurt her foot. It would have been two days ago."
 
@@ -80,7 +86,7 @@ Somebody pushed a sack through the bars. It was the girl with the hat. Rusk step
 
 "There's nobody come," said Coll. "There's been snow on the shoulder since the night before last. You can't see your hand." He was fitting a peg into the end of the hurdle, by feel. "What paper?"
 
-There was a gap between two of the houses, and through the gap was the hill. It went up into cloud. Rusk looked at that. He looked at it for longer than he should have.
+Between two of the houses he could see the hill, going up into cloud. Rusk looked at that for longer than he should have.
 
 *You don't put it down till there's somebody there who'll take hold of the other end.*
 
@@ -88,7 +94,9 @@ There was a gap between two of the houses, and through the gap was the hill. It 
 
 So he told them.
 
-He hadn't got a speech. He'd had one, and it had gone, somewhere on the river. He told it as he would have given in a message at a door. There were soldiers coming at midwinter. It was eight days from now. There would be three hundred and forty-four places on the sledges. They'd come at night, up the valley, before the drifts, with lamps, and they would stop at the wall and somebody would read to them from a paper.
+He hadn't got a speech. He'd had one, and it had gone, somewhere on the river. He told it as he would have given in a message at a door.
+
+There were soldiers coming at midwinter. That was eight days from now. They had three hundred and forty-four places on the sledges. They'd come at night, up the valley, before the drifts, with lamps, and they would stop at the wall and somebody would read to them from a paper.
 
 "You'll think that you can fight while they're doing it," he said. "There'll be some who go down to the gate. It takes less time than the reading."
 
@@ -96,11 +104,11 @@ No one interrupted. The snow creaked. The goose had come to look.
 
 "They cut you," said Rusk. "It's a white knife. It doesn't bleed. After that you can be put anywhere. They've got a list, of what everybody's worth. There's to be sixty straps for the children. They've made them two inches shorter." He had to stop for a bit. "They did it to them properly this time. They've got double stitching."
 
-"God," said somebody at the back.
+"Oh, no," said somebody at the back. "Oh, no, no."
 
 The woman with the fork had put her hand over her mouth. But an old fellow next to her was shaking his head. "They tried this in my father's time," he said. "It's a tale. They send a man up to frighten you, and you all run off over the pass in the snow, and they walk in and take the sheep."
 
-There was a mutter. It went along the wall. It was a perfectly good point.
+A mutter went along the wall. It was a perfectly good point.
 
 "Where's this list?" said Coll.
 
@@ -116,13 +124,17 @@ There was a mutter. It went along the wall. It was a perfectly good point.
 
 "Have you anything on you that would show it? A letter? A seal?"
 
-Rusk turned his hands over. There was the burn, going across. There wasn't anything else in them.
+Rusk turned his hands over. The burn went across one. Otherwise they were empty.
 
 "No," he said.
 
-Coll knocked in the peg. He did it with the heel of his palm. He ran his thumb along the join. "You see how it is," he said. It wasn't unkind. "I've got three hundred and forty people here, as you say. You've counted right. I'll have to give them something to do about it, one way or the other, and it's twenty below at the top of that pass. There's nine of them who can't walk." He lifted his eyes. "Anybody could count us. We had a man in the autumn who did it. He'd come about the salt."
+Coll knocked in the peg. He did it with the heel of his palm. He ran his thumb along the join. "You see how it is," he said.
 
-It was as if someone had laid a cold spoon against the back of Rusk's neck.
+It wasn't unkind. "I've got three hundred and forty people here, as you say. You've counted right.
+
+"I'll have to give them something to do about it, one way or the other, and it's twenty below at the top of that pass. There's nine of them who can't walk." He lifted his eyes. "Anybody could count us. We had a man in the autumn who did it. He'd come about the salt."
+
+The skin tightened all down the back of Rusk's neck.
 
 "What did he leave behind?" he said.
 
@@ -156,13 +168,15 @@ Coll had left off rubbing the wood. His thumb was quite still. He didn't look ro
 
 "Nobody's."
 
-"You've walked here with a hole in you, and a broken face," said Coll. "It's from Tolbridge, to go by that coat. Somebody will have wanted it. I'd like to know who it is that I've to thank for it, or who to hang." He leaned his arms on the top of the wall. His eyes were on a level with Rusk's. All along it, forks and spears and hats, they'd bent in to hear. "It's a simple enough thing to ask a man. Who sent you?"
+"You've walked here with a hole in you, and a broken face," said Coll. "It's from Tolbridge, to go by that coat.
+
+"Somebody will have wanted it. I'd like to know who it is that I've to thank for it, or who to hang." He leaned his arms on the top of the wall. His eyes were on a level with Rusk's. All along it, forks and spears and hats, they'd bent in to hear. "It's a simple enough thing to ask a man. Who sent you?"
 
 He thought about it. He wanted to get it right.
 
-There was Marl, who'd told him to let it go. There was Pym, counting to sixty in his nightshirt. There was a big fair man with a cloth round his eyes. *I was only thinking about that girl.* None of them had said it. They had all of them been careful not to say it. They'd looked at him, and they had waited to see what he would do.
+Marl had told him to let it go. Pym had counted to sixty in his nightshirt. A big fair man had tied a cloth round his eyes. *I was only thinking about that girl.* None of them had said it. They had all of them been careful not to say it. They'd looked at him, and they had waited to see what he would do.
 
-He'd run a great many errands. There had always been a name on the label.
+He'd run a great many errands, and they had always had a name on the label.
 
 "Nobody," said Rusk. "Nobody sent me."
 

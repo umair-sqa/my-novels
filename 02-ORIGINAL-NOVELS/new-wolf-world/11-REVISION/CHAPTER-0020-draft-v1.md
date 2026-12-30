@@ -2,7 +2,7 @@
 
 "It's quite simple," said Captain Sorrel. "I'd like each of you to change, and hold it until you can't."
 
-They had been brought into the yard behind the Tolbridge guardhouse. It was a square of swept cobbles with high walls, and there was a pump in it. Along one side there was a bench, and on the bench there was a pile of horse blankets and a large can of soup. She'd had the soup sent for.
+They had been brought into the yard behind the Tolbridge guardhouse. It was a square of swept cobbles with high walls and a pump. On a bench along one side stood a pile of horse blankets and a large can of soup. She'd had the soup sent for.
 
 She was sitting on the edge of the trough, with an apple in one hand and a brass clock in the other.
 
@@ -16,11 +16,11 @@ She took a bite.
 
 "But he was in the river last night, for three hours," she said. "I don't think that there can be much left in him. So he might not be able to do it at all. I'm quite interested in that, too."
 
-Nobody had moved. Rusk went on breathing in, and then out. There was a crow on the top of the wall. He gave it his whole attention.
+Nobody had moved. Rusk went on breathing in, and then out. A crow had landed on the top of the wall. He gave it his whole attention.
 
-She had shut the door at both ends. She'd done it so pleasantly, in four sentences. If he held on for too long he was the one. If he fell too soon he was the one. There was a gap in the middle that a man could get through.
+She had shut the door at both ends. She'd done it so pleasantly, in four sentences. If he held on for too long he was the one. If he fell too soon he was the one. That left a gap in the middle that a man could get through.
 
-It was somewhere between ten minutes and fifteen. He'd have to get there on half a pound of bacon and two hours' sleep.
+It lay somewhere between ten minutes and fifteen. He'd have to get there on half a pound of bacon and two hours' sleep.
 
 "You first, please," said Sorrel to the man from the fish market.
 
@@ -72,7 +72,7 @@ She pulled off her own gloves. They were grey leather, lined with something. She
 
 He'd got his shirt off by now. He had put his boots by the wall, side by side, with the left one behind the right.
 
-He could feel her eyes going over him. There was the yellow bruise on his ribs, that was a fortnight old. There were his fingernails. He'd kept the rag round his thigh, and it was clean on the outside, because Teck had thought of that.
+He could feel her eyes going over him. They stopped at the yellow bruise on his ribs, that was a fortnight old. They stopped at his fingernails. He'd kept the rag round his thigh, and it was clean on the outside, because Teck had thought of that.
 
 "What do you carry?"
 
@@ -82,7 +82,7 @@ He could feel her eyes going over him. There was the yellow bruise on his ribs, 
 
 "A letter," said Rusk. "To Mr Pym. He gave me some soup."
 
-He had thought that he'd better say it before somebody else did. She nodded slowly. Her eyes really were like lamps. When you got close to them there was a darker ring round the outside. She didn't blink enough.
+He had thought that he'd better say it before somebody else did. She nodded slowly. Close to, her eyes had a darker ring round the outside. She didn't blink enough.
 
 "Whenever you like," she said.
 
@@ -96,9 +96,9 @@ He stayed as he was, with his head hanging. He heard the clock. He went down int
 
 He found a bit of warm ash.
 
-He blew on it, very gently. There was a glow. He got it into the palm of his hand and shut his fingers on it, and he thought of bacon, and a stove, and a cat lying on a page. *Come on,* he said to it. *Come up. You needn't do a thing. You've only got to stand there.*
+He blew on it, very gently, until it glowed. He got it into the palm of his hand and shut his fingers on it, and he thought of bacon, and a stove, and a cat lying on a page. *Come on,* he said to it. *Come up. You needn't do a thing. You've only got to stand there.*
 
-It came. It wasn't like leaning on a door this time. It was like getting an old man out of bed. It hurt in every joint. Then there were four feet on the cobbles, and a grey-brown wolf was standing at the end of them. He'd have fallen over there and then if there had been any wind.
+It came. This time it was like getting an old man out of bed. It hurt in every joint. Then there were four feet on the cobbles, and a grey-brown wolf was standing at the end of them. He'd have fallen over there and then if there had been any wind.
 
 "Start," said Sorrel, and she looked at the clock.
 
@@ -118,13 +118,13 @@ She had got up off the trough. She was coming over.
 
 *It can't be only four.*
 
-The back of a hand touched his side. She had bare fingers now. She'd given away her gloves. She held it against his ribs, and pressed, and slid it along to where the bruise was. She must have been able to feel it through the fur. There was no warmth there at all. It was like putting your hand on a wall.
+The back of a hand touched his side. She had bare fingers now. She'd given away her gloves. She held it against his ribs, and pressed, and slid it along to where the bruise was. She must have been able to feel it through the fur. She'd have had as much warmth from a wall.
 
 She didn't say anything. She stayed there, squatting next to him, with her face on a level with his.
 
 *Tolly. Tolly's gran. The boy with the bad foot.* The yard had started to go dark round the edges. Seven. He'd have settled for nine, now. The woman with one eye had done six, and she had been let go. But she'd had ribs like a boat. You could see that she'd starved. He'd had soup with the clerk.
 
-There was a pair of boots standing against the wall. He put his eyes on them. The left one was behind the right.
+A pair of boots was standing against the wall. He put his eyes on them. The left one was behind the right.
 
 Eight. *Wendel.* He'd reached the forge. The door stood open. *Go in,* he said to himself. *It's warm in there. She's got the bucket.* Nine.
 
@@ -134,7 +134,7 @@ He caught it. He couldn't have said how. He took it up from behind, with everyth
 
 Ten.
 
-He could fall now. Ten would do. There had been one who had done nine. He was so grateful that his eyes stung. He only had to let go. He'd begun to open his fingers.
+He could fall now. Ten would do. Somebody had done nine. He was so grateful that his eyes stung. He only had to let go. He'd begun to open his fingers.
 
 *It'd be round,* he thought. *Ten. On the stroke of it.* She'd be sitting there with her clock, and she would think, now, isn't that neat.
 
@@ -150,7 +150,7 @@ He didn't fall. It went out from under him, all at once, like ice. He hit the co
 
 "Eleven and a half," the soldier said.
 
-There was a blanket. Someone was trying to hold a cup against his teeth, and it rattled. He couldn't see properly. It was all brown, with sparks in it. He could hear Teck's voice, a long way off, saying that he was fine, he was always like that, he had a weak chest.
+They'd put a blanket on him. Someone was trying to hold a cup against his teeth, and it rattled. Everything was brown, with sparks in it. He could hear Teck's voice, a long way off, saying that he was fine, he was always like that, he had a weak chest.
 
 "Drink it," said Sorrel.
 
@@ -170,7 +170,7 @@ She reached across, and turned Rusk's hand over, so that the back was uppermost.
 
 "And the gates. We've had all these good people standing about in the cold for nothing." She got to her feet, and dusted off her knees. She went back to the trough and picked up the core of her apple, and looked at it as if she'd forgotten what it was for.
 
-Rusk had got his boots on. He'd got them on the right feet. Teck was holding him up on one side, and pretending that it was the other way round. The door to the street had been opened. It was ten steps away. It was six. Beyond it there was a cart going by, with cabbages in it.
+Rusk had got his boots on. He'd got them on the right feet. Teck was holding him up on one side, and pretending that it was the other way round. The door to the street had been opened. It was ten steps away. It was six. Beyond it a cart was going by, with cabbages in it.
 
 "Carrier," said the captain.
 

@@ -16,9 +16,9 @@ He counted. Two short. One long. Two short.
 
 "Stray," said Rusk. "It means a stray, with something on him."
 
-They'd come forty miles in a day and a half. They'd kept to the woods since the bridge. Rusk had gone on four legs whenever he could, and when he couldn't he had walked on two, and held on to trees.
+They'd come forty miles in a day and a half, and kept to the woods since the bridge. Rusk had gone on four legs whenever he could, and when he couldn't he had walked on two, and held on to trees.
 
-He'd eaten, and slept a bit, and the ash in his chest had turned back into something that you might call a fire. It was a small one. It had a crack in it.
+He'd eaten, and slept a bit, and the ash in his chest had turned back into something that you might call a fire, a small one, with a crack in it.
 
 "He's told them," said Teck. "Mr Pym."
 
@@ -37,6 +37,34 @@ She didn't look up. She looked at the verge. There was a place there where two p
 The brown head turned as she passed. Twenty yards farther on she lifted one hand, and the whole column came down to a walk.
 
 "I'm going to give her gloves back," said Teck, into the snow. "It isn't *fair*."
+
+---
+
+They went over the back of the hill on their stomachs, and down the other side at a run, and there was a farm in the way.
+
+It was a poor sort of place, a yard and a byre, with one lantern. A horn blew, not three fields off. The dark was full of hooves. Rusk got the byre door open with his shoulder, and they fell in.
+
+A woman was sitting on a stool, milking.
+
+She had her forehead against the flank of a red cow. She'd turned her head to see. She saw a boy with straw in his hair, and a man holding on to the doorpost, and the two notches. Outside, somebody was hammering on the door of the house.
+
+There was thirty on him. It was more than the cow had cost.
+
+Her hands had never stopped. The milk went into the pail, *hiss, hiss,* one side and then the other.
+
+"They came by here in the night," she said. "A week ago. All those sledges." She spoke as if they had been in the middle of a conversation. "I got up to see to this one, and I stood in the yard. I'd got the door open. They went right past me. I've not had a proper night's sleep since."
+
+No one said anything. The cow shifted its feet.
+
+"I keep thinking there was something that I ought to have shouted," said the woman.
+
+"Hello, in there!" called a soldier, in the yard.
+
+She lifted her chin about an inch. Behind her, between two stalls, there was a half door with a sack over it. It had a line of starlight down the side.
+
+They went by so close that Teck's coat brushed her shoulder. She had put her forehead back on the cow.
+
+"There's nobody been through but the cat," they heard her say. Her voice was as flat as a plate. "Mind that pail."
 
 ---
 
@@ -116,6 +144,6 @@ She didn't care for it. She scratched the back of her hand. Then she put down th
 
 The fire settled. A bit of the hare's fat caught, and flared up yellow.
 
-An iron gate, low down on the mountain. It groaned when it was lifted, and it rang when it shut. It was one man going in by himself, every night, at nine.
+An iron gate, low down on the mountain. It groaned when it was lifted, and it rang when it shut. One man went in by himself, every night, at nine.
 
 "Yes," said Marl. She was watching his face. "There's a way through. You won't like who has the key."

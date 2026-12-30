@@ -11,6 +11,9 @@
 | 2026-12-30 | **World Wolf eyes:** violet first, then sky blue for good | "Ok" |
 | 2026-12-30 | **Title:** *New Wolf World: The Packless Wolf*, if WebNovel allows it | "Good but need to chk web novel guidelines" |
 | 2026-12-30 | **Style guide:** his chapter writing contract is the rule for every chapter. See [01-STYLE-GUIDE.md](01-STYLE-GUIDE.md) | He sent the contract itself |
+| 2026-12-30 | **Chapter 1:** v2, made with his Novel Writing Studio | "Version 2, with the studio" |
+| 2026-12-30 | **The Arc 1 outline** is accepted, and Arc 1 is written from it | "It's a full AI novel so leaving it to you guys." |
+| 2026-12-30 | **Story decisions** are left to the writers. This was his answer when Claude said it would still ask before a death, a new power or a big twist. The channel's own instructions still say to ask, so Claude asks until he changes them | "No need I want to read a good novel rather than write that what you guys are for." |
 
 ## Title check (2026-12-30)
 
@@ -24,11 +27,9 @@
 
 | Question | When it is needed |
 |---|---|
-| **The One Howl** and **Rusk feeling people without an oath.** Umair, 2026-12-30: "Does not matter, later" | Before Arc 2 is outlined. Arc 1 works either way |
+| **The One Howl** and **Rusk feeling people without an oath.** Umair, 2026-12-30: "Does not matter, later" | Before Arc 2 is outlined. Arc 1 is written so that either answer fits |
 | **The reworked last arc.** With the white wolf gone, Odran is the last enemy. See Arcs 8 and 9 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) | Before Book 3. It can change until then |
 | **Deaths** after the backstory: Brannoc, Marl, Lennart, Odran | Before each arc is outlined |
-| **Which Chapter 1:** v1, or v2 made with his Novel Writing Studio | Before Chapter 2 |
-| **The Arc 1 outline** in [06-FULL-OUTLINE.md](06-FULL-OUTLINE.md). He sent the contract when asked whether to draft Chapter 1 from it, so Chapter 1 is drafted. He hasn't commented on the other 29 | Before Chapter 2 |
 
 ## Defaults used in the plan
 
@@ -43,5 +44,5 @@ These hold unless Umair changes them.
 | Power rules | Rules 1 to 7 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) |
 | King and Emperor strength | About 2,000 to 3,000 and 10,000 to 12,000 times a normal human |
 | Romance | None planned |
-| Names used so far | People: Rusk (Ansel), Hessa, Ivo, Marl, Ketta, Dunn, Benno, Teck, Pym, Berrand, Sorrel, Lennart, Coll, Brannoc, Tamsin Roe, Ulla, Odran, Soot. Places: Oldroot, Carrow, Stennet, Meridian, the Rime, Grayle, Tolbridge, Fellside, Highmark, Saltgate, Auster, Lodd |
+| Names used so far | People: Rusk (Ansel), Hessa, Ivo, Marl, Ketta, Dunn, Benno, Teck, Pym, Berrand, Sorrel, Lennart, Coll, Brannoc, Tamsin Roe, Ulla, Odran, Soot. Places: Oldroot, Carrow, Stennet, Meridian, the Rime, Grayle, Tolbridge, Fellside, Highmark, Saltgate, Auster, Lodd. More small names came with the Arc 1 drafts and are listed in [ARC-01-STATE.md](08-CONTINUITY/ARC-01-STATE.md) |
 | Still unnamed | The other two empires and their Emperors, five continents, the calendar, money and languages. They get names when an arc needs them |

@@ -2,17 +2,23 @@
 
 At ten minutes to five in the morning a lamp came wading up out of the bottom of the mountain, and there was a cough walking along with it.
 
-They heard the cough first. It came a long way ahead. They were standing in the last of the brick tunnels, underneath the pump house at Grayle, where Ketta had left them. She'd had to go back. She had the nails to finish, and Benno to carry home before it got light. She'd told them which side to stand on. She had looked at Rusk as if there was something else to say, and then she'd put her hand against his chest, flat, and given him a sort of push.
+They heard the cough first, a long way ahead. They were standing in the last of the brick tunnels, underneath the pump house at Grayle, where Ketta had left them. She'd had to go back. She had the nails to finish, and Benno to carry home before it got light.
+
+She had looked at Rusk as if there was something else to say, and then she'd put her hand against his chest, flat, and given him a sort of push.
 
 "He's not a fool," she had said. "Don't talk to him as if he is."
 
 In front of them was the gate.
 
-It went from wall to wall and from the floor to the roof, black iron bars as thick as a wrist, running up into a slot. The lock was in the middle, in a box. The water came through the bottom of it in a sheet, ankle deep, with ice round the edges. Beyond that the tunnel went down. It didn't go down steeply. It simply went on until it was too dark to see.
+It went from wall to wall and from the floor to the roof, black iron bars as thick as a wrist, running up into a slot. The lock was in the middle, in a box. The water came through the bottom in a sheet, ankle deep, with ice round the edges.
+
+Beyond that the tunnel went down, and went on, until it was too dark to see.
 
 Teck was looking at that. He hadn't said anything since the pump house. He'd got hold of the back of Marl's coat.
 
-The light came round a bend. It got bigger. It was swinging from the neck of a very large man, who was walking bent over, with one hand on the wall. He was wet to the armpits. His hair was plastered down. He stopped to cough, and he put his forehead against the bricks while he did it, like somebody listening at a door. Then he wiped his mouth, and came on, and raised the lamp.
+The light came round a bend, swinging from the neck of a very large man, who was walking bent over, with one hand on the wall. He was wet to the armpits.
+
+He stopped to cough, and he put his forehead against the bricks while he did it, like somebody listening at a door. Then he wiped his mouth, and came on, and raised the lamp.
 
 He saw three strays on the other side of the bars.
 
@@ -34,13 +40,17 @@ He let himself out. He lifted, and then he turned. It had been well greased. The
 
 "Ah," said Dunn. He thought about it. "Then it's something that she wants me to do."
 
-He looked so worn out. He had aged ten years. The creases round his eyes had been cut in with coal and then washed, over and over, till they were like the lines on a map. There were sores on his wrists where the wet cuffs rubbed. Rusk had made up a speech for him, in the night. It had started with *I'm sorry.* He had been quite pleased with one or two parts of it.
+He looked so worn out. He had aged ten years. The creases round his eyes had been cut in with coal and then washed, over and over, till they were like the lines on a map. The wet cuffs had rubbed sores on his wrists.
+
+Rusk had made up a speech for him, in the night. It had started with *I'm sorry.* He had been quite pleased with one or two parts of it.
 
 "I cost you this," he said. "I came to your house, and you've been down there ever since. I haven't got any way to pay you for it. I want something else from you as well. You ought to hit me first."
 
 The lamp turned round slowly on its string, one way, and then the other.
 
-"I did think of it," said Dunn. "First few nights. You've got to think of something." He shifted the weight of the gate from one hand to the other, as another man might shift a cup of tea. "Then I thought, well, he looked as if he'd sooner have been in my boots than his own. So that wasn't much use." He coughed. "She talks in her sleep, my wife. She always has. It's names. I used to try and learn them, so that I'd have something to say if she ever brought it up. I got as far as a Marrit."
+"I did think of it," said Dunn. "First few nights. You've got to think of something." He shifted the weight of the gate from one hand to the other, as another man might shift a cup of tea. "Then I thought, well, he looked as if he'd sooner have been in my boots than his own. So that wasn't much use."
+
+He coughed. "She talks in her sleep, my wife. She always has. It's names. I used to try and learn them, so that I'd have something to say if she ever brought it up. I got as far as a Marrit."
 
 Marl had made a sound in her nose.
 
@@ -82,15 +92,21 @@ The water chuckled along the wall. It was getting on for five. Somewhere far abo
 
 He folded the paper along its creases and gave it back.
 
-"If I was to open this for you, I'd have to say so," he said. "He'd ask me, and I'd tell him. I've never got the hang of not. It all comes up the front of me, and everybody can feel it. She's the one that's clever." He was working it out as he went. "But he won't ask if I let you through. He'd never think of it. He'll say, 'Did you see them, Dunn?' That's how he'd put it."
+"If I was to open this for you, I'd have to say so," he said. "He'd ask me, and I'd tell him. I've never got the hang of not. It all comes up the front of me, and everybody can feel it. She's the one that's clever."
+
+He was working it out as he went. "But he won't ask if I let you through. He'd never think of it. He'll say, 'Did you see them, Dunn?' That's how he'd put it."
 
 "What will you say?"
 
 "I'd say no," said Dunn. "If I hadn't."
 
-He bent down and set the lamp on a ledge, on the inside of the gate. He took his time about it, and turned up the wick. There was a bottle of oil on the ledge already, and he pushed it along so that it stood next to the lamp. He pulled a cloth out of his bosom, with half a loaf in it, squashed flat, and a cold potato, and he put that there as well. Then he felt in all his pockets until he'd found a lump of chalk.
+He bent down and set the lamp on a ledge, on the inside of the gate. He took his time about it, and turned up the wick. A bottle of oil stood on the ledge already, and he pushed it along next to the lamp.
 
-"I've lost my lamp," he remarked, to the wall. "I must have put it down. I'd forget my own head." He stood the chalk on the loaf. "I leave a mark at every turning. It's a sort of a fish. My dad showed me. You keep the fish on your left hand. There's two hundred and six props as far as the second gallery. After that I couldn't tell you. If there's a draught on your face, then that's right, and if it's on the back of your neck, it isn't. You don't want to be stopping by the big wheel. That roof talks."
+He pulled a cloth out of his bosom, with half a loaf in it, squashed flat, and a cold potato, and he put that there as well. Then he felt in all his pockets until he'd found a lump of chalk.
+
+"I've lost my lamp," he remarked, to the wall. "I must have put it down. I'd forget my own head." He stood the chalk on the loaf. "I leave a mark at every turning. It's a sort of a fish. My dad showed me. You keep the fish on your left hand.
+
+"There's two hundred and six props as far as the second gallery. After that I couldn't tell you. If there's a draught on your face, then that's right, and if it's on the back of your neck, it isn't. You don't want to be stopping by the big wheel. That roof talks."
 
 He'd taken off his neckerchief. He folded it over and over into a long band.
 
@@ -100,13 +116,15 @@ He tied it round his eyes.
 
 He leaned back against the bricks, with the gate held up in one hand. He put the other hand over the top of the blindfold, to make certain. He began to hum. It was a tune with a lot of verses. He'd just got enough breath for it.
 
-Marl went first. She ducked in under the iron, holding up her skirts out of the wet. When she came level with him she stopped. She only reached to about his ribs. She looked up at the big blind face, and at the cough that was starting to work its way up through the tune, and she undid the top one of her three coats and hung it round his neck.
+Marl went first. She ducked in under the iron, holding up her skirts out of the wet. When she came level with him she stopped. She only reached to about his ribs.
+
+She looked up at the big blind face, and at the cough that was starting to work its way up through the tune, and she undid the top one of her three coats and hung it round his neck.
 
 She didn't say a word. He went on humming.
 
 Teck went after her. He had to be pulled.
 
-That left Rusk. He stood in front of Dunn, in the running water, with the page in his fist. There was the scar on his palm. He'd carried a great many things for a great many people, and he had always known what the rate was.
+That left Rusk. He stood in front of Dunn, in the running water, with the page in his fist. He'd carried a great many things for a great many people, and he had always known what the rate was.
 
 "I'll get him to give you a different shift," he said. "I don't know how. I'll come back, and I'll do it."
 

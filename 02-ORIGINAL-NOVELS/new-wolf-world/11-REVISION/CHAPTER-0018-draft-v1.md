@@ -1,8 +1,8 @@
 # Chapter 18: Captain Sorrel
 
-There was a drain in the foot of the bridge at Tolbridge, on the town side, behind the dry stones. It was two feet high and it hadn't drained anything for years. Teck had found it on the first day, because he looked into things.
+In the foot of the bridge at Tolbridge, on the town side, behind the dry stones, was a drain two feet high that hadn't drained anything for years. Teck had found it on the first day, because he looked into things.
 
-They were in it now. They were packed together like spoons, with the mule blanket round the pair of them and the frying pan digging into somebody's back. It was still dark. All that Rusk could see was a ragged grey patch down past his feet. That was the river, and the fog beginning to come off it.
+They were in it now, packed together like spoons, with the mule blanket round the pair of them and the frying pan digging into somebody's back. It was still dark. All that Rusk could see was a ragged grey patch down past his feet. That was the river, and the fog beginning to come off it.
 
 He was alive. He knew, because it had started to hurt.
 
@@ -12,11 +12,11 @@ He was alive. He knew, because it had started to hurt.
 
 "Eat it again."
 
-It was cold bacon. It was cut thick.
+It was cold bacon, cut thick. Rusk hadn't asked where it had come from.
 
-Rusk hadn't asked where it had come from. He chewed, and swallowed, and lay and shook, and after each fit of the shaking there was a gap, and each gap was a bit longer. His hands were on fire. There was a rag tied round the top of his leg. Down his front, next to the skin, was a flat square packet with a bite out of it.
+He chewed, and swallowed, and lay and shook, and after each fit of the shaking there was a gap, and each gap was a bit longer. His hands were on fire. Somebody had tied a rag round the top of his leg. Down his front, next to the skin, was a flat square packet with a bite out of it.
 
-They'd been shouting on the bridge for hours. There had been bells. Soldiers had gone along both banks with torches, and kicked at the stones, and one had stood so close that they'd smelled his boots. That was a good while ago. Now it was mostly people walking up and down.
+They'd been shouting on the bridge for hours, and ringing bells. Soldiers had gone along both banks with torches, and kicked at the stones, and one had stood so close that they'd smelled his boots. That was a good while ago. Now it was mostly people walking up and down.
 
 "He's put it in the river," Teck whispered. "That's what they'll say. It fell in and got drowned."
 
@@ -32,7 +32,7 @@ An apple crunched.
 
 "Corporal," said a woman's voice. "Come down here, and bring me the rope."
 
-It was the one from the parapet. It was a young voice, low and wide awake. Rusk felt Teck stop breathing.
+It was the one from the parapet, young and low and wide awake. Rusk felt Teck stop breathing.
 
 More boots came. Somebody slid the last few feet, and swore.
 
@@ -108,9 +108,9 @@ Teck's fingers had got hold of his wrist.
 
 "He has. I'm just not certain what it was."
 
-She had squatted down. All at once there was a good deal more of her in the opening. There was a grey coat, very plain, with a captain's bar on the collar. There was a brown plait. She was no older than Ketta.
+She had squatted down. All at once there was a good deal more of her in the opening. A grey coat, very plain, with a captain's bar on the collar. A brown plait. She was no older than Ketta.
 
-She'd got her back to them. She was looking closely at the edge of the ice, where it was all smashed, and where a kind of wide smear came up out of it across the mud. Someone had scattered pebbles on that. They'd done it in the dark, and in a hurry, and they had scattered them rather too evenly.
+She had her back to them. She was looking closely at the edge of the ice, where it was all smashed, and where a kind of wide smear came up out of it across the mud. Someone had scattered pebbles on that. They'd done it in the dark, and in a hurry, and they had scattered them rather too evenly.
 
 Rusk watched her see it.
 
