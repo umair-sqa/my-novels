@@ -1,0 +1,2 @@
+# 09 — Chapter/scene templates
+Use actual Studio templates A–D: chapter header (arc, POV/distance, time/weather, locations, objective, clocks, information delta, motif, words); each of 1–3 scenes with layout, three anchors, entering state, character consistency, resistance, subtext, entry → friction → escalation → turn → exit; sequel reaction → dilemma → decision; hook type, final image and reader question. Section below applies them provisionally to Chapter 1. Original template documents not overwritten.
