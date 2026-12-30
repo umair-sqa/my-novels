@@ -33,7 +33,7 @@
 
 1. **Own strength** comes from training, food and years.
 2. **Lent strength** comes through a bond. A person who offers it freely gives nearly all of their own. A Red gives about 2.
-3. **The ceiling** is the body. Above it, the body pays. Pell carries 230 people past hers at 81 and dies of it (64). Rusk goes past his in 63 and comes out Yellow, because he was trained and rested enough to live.
+3. **The ceiling** is the body. Above it, the body pays. Pell, who is 81 years old, carries 230 people past hers in Chapter 64, and dies of it. Rusk goes past his in 63 and comes out Yellow, because he was trained and rested enough to live.
 
 **The part nobody in the world has understood.** An oath that is held tight gives almost nothing. Brannoc has 400,000 people and gets a King's strength, which is less than a hundredth of a person each. Pell has 230 who lean on her gladly, and for one minute she stops a Lord. This is why nobody is Violet. Every Emperor has gone looking for more people, and the answer was how they are held.
 
@@ -45,7 +45,7 @@
 | Brannoc (84, 94) | 400,000 | Tight, for 26 years | A King, and strings that fray |
 | Odran | 60 million | Bound by force or by need | An Emperor, and flashes of violet that don't last |
 
-**Who may work it out, and when.** Rusk half sees it in 85. Brannoc sees it for a minute before he dies: "You just *ask?*" (96). Madam Tell knows only that Odran is stuck on something they have all been doing the wrong way round (81). She doesn't write down "ask them" in the chapters as they stand, so Odran needs another way to it before he tries to imitate it in Arc 5. Rusk says it plainly only in Arc 9.
+**Who may work it out, and when.** Rusk half sees it in 85. Brannoc sees it for a minute before he dies: "You just *ask?*" (96). Madam Tell knows only that Odran is stuck on something they have all been doing the wrong way round (81). She doesn't write down "ask them" in the chapters as they stand, so Odran needs another way to it before he tries to imitate it in Arc 6. Rusk says it plainly only in Arc 9.
 
 ## 3. The three forms
 
@@ -153,7 +153,7 @@ None of it reaches past what the ranker can see and hear, and none of it puts a 
 4. Rusk's stays lit for days after 29 (30, 31). After Chapter 64 it stays lit nearly all the time.
 5. **King's blue is deep.** Never sky blue, sapphire or pale.
 6. **Violet has three meanings, in this order:**
-   - *A flash:* Odran, for a breath at a time, when he has pulled too much. It falls back to indigo.
+   - *A flash:* Odran, for a breath at a time, when he has pulled too much. It falls back to indigo. In the last pull of Arc 6 it holds for some seconds, for the first time, and goes out in the howl.
    - *A borrowed violet:* Odran in Arcs 8 and 9. It holds because it is Soot's own strength coming through him. It goes out when Soot is free.
    - *The real one:* Rusk, once, at the end, given by everybody who said yes.
 7. **Sky blue comes after the real violet, once, for good.** It isn't a glow. It is the colour of his eyes, lit or not, in all three forms. Nobody else in this novel ever has it.
@@ -185,12 +185,114 @@ Before all this there was only burning. Swinhope was burned forty years ago whil
 
 ## 12. The empires
 
-| | What is known | Shown |
+| | On the page in Book 1 | Proposed |
 |---|---|---|
-| **Meridian** | Odran, Indigo, about 60. Seven kingdoms and a capital. Granaries, schools, safe roads. Thirty years of peace after nine wars | 74, 81, 84 |
-| **The second** | An Emperor who fought Odran for years. She goes home in Arc 8 when she sees soldiers thinning | Named when Arc 7 or 8 needs it |
-| **The third** | An Emperor who fights with money. He goes home when it runs out | The same |
+| **Meridian** | Odran, Indigo, about 60 (74, 81, 84). 60 million people (84). Granaries, schools, safe roads (81). About thirty years of peace (81) | |
+| **The other two** | One line, from Brannoc: "There's two more of them, off the edge of the table" (84). No names | Vigil and Concord, in [04B-THE-OTHER-EMPIRES.md](04B-THE-OTHER-EMPIRES.md) |
 
-- The three don't trust each other. Each has kept the others off the four free continents, and that has protected the free Kings as much as their own alliance has.
-- They have one thing in common. None of them can let a man live who can loosen an oath.
-- Brannoc mentions the other two in 84. Nobody else in Book 1 does. Arc 4 has to make the reader feel that they exist, through a sailor, a coin or a prisoner.
+- Umair's facts: three empires, each with a capital and seven kingdoms, each under an Indigo Emperor. King Alliances are a main reason that they haven't taken the other four continents.
+- Proposed for Arc 8: none of the three can let a man live who can loosen an oath.
+
+## 13. The One Howl: a proposal
+
+**This isn't canon.** Umair said "Does not matter, later". It is Claude's proposal, written before Arc 6 is outlined so that nobody makes up a rule to rescue the climax. It changes no chapter. It becomes a decision when it is in DECISIONS.md with his yes, or when he leaves it to the writers in so many words. Until then NWW-MEC-011 stays open.
+
+### What it stands on
+
+| Statement | Kind | Where |
+|---|---|---|
+| World Wolf eyes are violet first, then sky blue. The novel ends with the first World Wolf | A. Umair's | DECISIONS.md |
+| It ends Book 2 | B. Decided by Claude, open to change until Arc 6 | DECISIONS.md, 05-STORY-STRUCTURE.md |
+| Nine heartbeats, everybody feels everybody, everybody howls, forced oaths break | D. Proposed here and in the outline | 05-STORY-STRUCTURE.md |
+| The cut stopped at twelve, and no oath has held him since | C. On the page | 5, 32, 85 |
+| Freely given strength is worth nearly all of a person, and held strength almost nothing | C, as an effect. Nobody in the book has put it into words | 63, 64, 84, 94. Section 2 above |
+| He can't shut people out any more | C | 64 |
+| A whole kingdom's oaths can be loose at one moment, and are taken again | C | The Breath, 75 and 92 |
+| Three notes reached him over miles when somebody took hold | C | 29, 56 |
+| He tries to howl and can't | C | 100 |
+| Every person carries a little of the sleeper's strength | D. Planned (REV-10). Hinted at in 4, 10, 20 and 29 | 05-REVELATION-MATRIX.md |
+| Everything in the rest of this section | D. Proposed | Here |
+
+### What it is
+
+Oaths are short ropes from one person to another. Under them, all of it runs back to one root, which is asleep. The One Howl is the moment when somebody opens to the root and not to a rope. It isn't a louder howl, and it isn't a stronger bond.
+
+### What it takes: all four, in one moment
+
+| | What | Already on the page | Still to plant |
+|---|---|---|---|
+| 1 | **A person who was left open.** A cut that stopped at twelve, within a day of a first shift | 5, 32, 42, 85 | Arc 5: "You were left open" |
+| 2 | **A pull bigger than anybody has made.** Odran draws about a million sworn people through him at once, at noon on the empire's Oath Day | Small versions: the Breath (75, 92), Brannoc's push (94) | Arc 5: one of Odran's flashes, seen from close by, and what it does to the people nearest |
+| 3 | **He lets it through and doesn't stop it.** If he braces, the pull tears everybody caught in it, and him | He has had no door to shut since 64. Una Birk taught him to let a blow go through him (49) | Arc 4: he holds too tightly, and it costs somebody |
+| 4 | **He howls.** Three notes, the way mothers called children in at Oldroot. It is what tells the thing which way to go | 1, 2, 29, 56, 100 | Arc 6: Hessa tells him what she did |
+
+Take one away and it doesn't happen. That is why it never has.
+
+### Did anybody agree to it?
+
+- **Rusk chose to let it through.** He didn't choose to reach the world, because he didn't know that he would.
+- **The million didn't agree to be pulled.** Odran asked people who couldn't say no.
+- **Nobody else was asked at all.** They howl because it goes through them, as you catch your breath in cold water. What each person feels is their own.
+- So this breaks the rule that the book believes in, and somebody says so. Arc 9 is the same thing done properly: everyone is asked first, and may refuse.
+
+### How far, how long, and what it can't do
+
+- **Range:** everybody alive, at the same moment. It doesn't travel through the air.
+- **Length:** nine heartbeats, Rusk's own. He can't make it longer, aim it, repeat it or choose who is in it.
+- **It can't** cure anybody, kill an enemy on purpose, change a mind, mend a cut, carry words or thoughts, or make anybody stronger afterwards.
+
+### Where the strength comes from
+
+It adds up, as in section 2, and nothing is created.
+
+| | |
+|---|---|
+| Paid in | Each person's own fire, for nine beats. Everybody on the planet is as tired afterwards as if they had run for an hour |
+| Started by | Odran's pull, which was a million people's strength going one way |
+| Spent on | Being felt. None of it is left over for anybody to use |
+| **Rank ceilings** | Nobody passes their ceiling, because nobody keeps any of it. It goes through Rusk and doesn't stay, so he is still Green when it is over. He would have died if it had stopped in him, as Pell did (64) |
+
+### What can stop it, before and during
+
+| | |
+|---|---|
+| Before | Kill him or cut him to the end. Pull fewer people. Pull one kingdom at a time, as Hessa tells Odran to. Keep him from howling, with a gag or a broken jaw |
+| During | Rusk braces. It stops at once, and the city pays. Or somebody kills him in those nine beats, and it falls on whoever is nearest |
+| It can't be stopped by | Distance, walls, a stronger ranker, or not wanting to be in it |
+
+### What it breaks
+
+| | Afterwards |
+|---|---|
+| An oath that was forced, or taken from somebody who couldn't afford to say no | Gone |
+| An oath that both ends still want when the nine beats are over | Holds. Coll's does. Ruth's does |
+| A cut | Not mended. The person has had nine heartbeats of not being alone, and knows what is missing |
+| A rank | Stays. It is a proven ceiling. What came from pulled people is gone, so Odran is an Emperor with one man's arms until people swear to him again |
+
+This is the Breath over again (92): the ropes are loose for a moment, and people find out which ones they would have picked up. The difference is that nobody is standing there to take them back.
+
+### What it costs, and how long until it is over
+
+| Who | Price | Recovery |
+|---|---|---|
+| **Rusk** | No voice. No wolf. As long as he has no wolf he feels nobody, and the silence is worse than the noise was. The one exception is Soot, who feels like everybody at once, and he takes it for an echo | Voice: forty days. Wolf: a season. The two fingers that went numb in 30, which might have mended, now never will. He is never again sure that a thought is only his |
+| **Odran** | Everything that was tied to him. He alone felt where it came from | He starts again the next morning |
+| **Other people** | Somebody was on a ladder. Somebody was at a tiller. In the capital the oldest and the thinnest don't get up. It is hundreds of deaths, and nobody was asked | None. **The Emperors' charge against him in Arc 8 is partly true,** and he knows some of the names |
+| **The sleeper** | It is awake | It isn't meant to go back to sleep |
+
+### Why it can't be used again
+
+The root is awake now, and walking about. No Emperor will pull a million people at once a second time: no more than ten thousand swear on one day, no oath ceremony within a day's march of a stray, a price on anybody whose cut "didn't take". And Rusk won't.
+
+### Rules for writing it
+
+1. No beat in Arc 6 may need something that isn't in this section. If one does, change the beat.
+2. No character explains it before it happens. Odran understands about two thirds of it, and his plan fails on the last third.
+3. Nobody calls it a victory in the chapter where it happens.
+4. Somebody whom the reader likes is angry with him for it, and is right.
+
+### What Umair may want to decide
+
+- Whether people die of it. The proposal says that they do.
+- Whether it wakes the creator. The arc plan says so.
+- Whether Rusk pays with something for good. The proposal says two fingers and his certainty.

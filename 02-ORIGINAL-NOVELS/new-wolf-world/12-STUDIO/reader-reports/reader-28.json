@@ -1,0 +1,416 @@
+{
+ "score": 8.3,
+ "chapters": [
+  {
+   "chapter": 66,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New last line: the moth is already in the lantern twice before, so it reads as a mistake, and it softens the card's threat as the hook.",
+     "quote": "The moth had gone in at the top of the lantern."
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 68,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 69,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "He seemed quite offended."
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'She' is Ketta, but the line follows Marl speaking; read twice.",
+     "quote": "She hadn't spoken for an hour after that."
+    }
+   ]
+  },
+  {
+   "chapter": 71,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 72,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'It' is the noise from the yard, but the last noun is a coat; read twice.",
+     "quote": "He had it on a rope, more or less."
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'It' is the yard, but the scene has been about the cellar and a woman in it; read twice.",
+     "quote": "It was at the end of Madder Row."
+    },
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "He felt an idiot."
+    },
+    {
+     "severity": "minor",
+     "what": "Changed line: the grip still seems to wear the glove.",
+     "quote": "It was a light grip, and it kept shifting. It was wearing a leather glove"
+    }
+   ]
+  },
+  {
+   "chapter": 74,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Right after a paragraph on what the cutter keeps behind his door, 'he' is Rusk.",
+     "quote": "\"You could see me,\" he said. \"At the wall."
+    },
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "looking uncertain"
+    }
+   ]
+  },
+  {
+   "chapter": 75,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Rusk is playing blind in the open court; nothing says the bandage is up, yet he sees this.",
+     "quote": "until the handle pointed the right way"
+    }
+   ]
+  },
+  {
+   "chapter": 76,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New scene opens on 'He' just after the cutter was sitting there; it is Pol who died.",
+     "quote": "He died a little after five, when it was getting light."
+    },
+    {
+     "severity": "minor",
+     "what": "The man has just taken the gloves off and is called 'the man in the gloves' in a new paragraph; for a second there are two men.",
+     "quote": "The man in the gloves was looking at them as if they had been left there by somebody else."
+    }
+   ]
+  },
+  {
+   "chapter": 77,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 78,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "It was short, and quick, and very put out."
+    }
+   ]
+  },
+  {
+   "chapter": 79,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 80,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Rusk is bandaged and Edith is sworn, so he can neither see nor sense this.",
+     "quote": "She glanced round, to see why he had shifted."
+    }
+   ]
+  },
+  {
+   "chapter": 81,
+   "verdict": "hold",
+   "open": [
+    {
+     "severity": "major",
+     "what": "Changed line breaks the scene: Rusk is blindfolded and knows where she stands only 'by the warmth', so he can't see her mouth. It also spoils the later question of what he can see. Use something heard.",
+     "quote": "The corner of her mouth had gone in."
+    },
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "She sounded troubled."
+    }
+   ]
+  },
+  {
+   "chapter": 82,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 83,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Nineteen people were in the room counting Rusk, so there can't be nineteen in the drain.",
+     "quote": "He'd nineteen people on their elbows in the wet"
+    },
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "he grudged every second"
+    }
+   ]
+  },
+  {
+   "chapter": 84,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator, and it is the King's.",
+     "quote": "He'd have been mortified to get it wrong."
+    }
+   ]
+  },
+  {
+   "chapter": 85,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "there was a good deal of pity there"
+    }
+   ]
+  },
+  {
+   "chapter": 86,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The King leaves in the line before; 'He' is now Rusk. Read twice.",
+     "quote": "He could feel all of it from there."
+    },
+    {
+     "severity": "minor",
+     "what": "Changed line: the old one showed he'd been proud of the question, which made the next lines bite; now it only says he repeated it.",
+     "quote": "He'd said it twice more to himself, after."
+    }
+   ]
+  },
+  {
+   "chapter": 87,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "Her face had gone wary."
+    }
+   ]
+  },
+  {
+   "chapter": 88,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: without the false sad face against the shaking ribs, Coll can be read as crying instead of laughing.",
+     "quote": "The man was standing there, with his hat in his hands, and his chin on his chest."
+    },
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "in a deep unhappy voice"
+    }
+   ]
+  },
+  {
+   "chapter": 89,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 90,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'They' is the soldiers, but the paragraph before is about the strays. Read twice.",
+     "quote": "They came to Edith's twice."
+    },
+    {
+     "severity": "minor",
+     "what": "Hard to believe: on the morning of the loading, thirty-five of the thirty-six men on the gate have run off after beggars.",
+     "quote": "They all went after you."
+    },
+    {
+     "severity": "minor",
+     "what": "Changed line repeats the coloured ears: Teck is 'scarlet to the ears' in the scene before.",
+     "quote": "He was large, and pink about the ears."
+    }
+   ]
+  },
+  {
+   "chapter": 91,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line alters the meaning: he had got hold of two old men; now he seems to have two old brothers of his own.",
+     "quote": "Bartholomew had two old brothers."
+    },
+    {
+     "severity": "minor",
+     "what": "Changed line doesn't parse: nobody else's mouth has been open.",
+     "quote": "His own mouth was as wide open as anybody's."
+    }
+   ]
+  },
+  {
+   "chapter": 92,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line repeats the King's missed stair from Chapter 85 and stacks a second comparison on it.",
+     "quote": "He looked like a man who has missed a stair."
+    }
+   ]
+  },
+  {
+   "chapter": 93,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "It had reached them first as a kind of annoyance."
+    }
+   ]
+  },
+  {
+   "chapter": 94,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 95,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "out of pure love"
+    }
+   ]
+  },
+  {
+   "chapter": 96,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 97,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The girl's old man has just died in this chapter, so 'the old man' is taken for him at first.",
+     "quote": "It was the old man who got up."
+    },
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "that enormous, unhappy young man"
+    }
+   ]
+  },
+  {
+   "chapter": 98,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed paragraph: 'He' comes straight after Rusk's own line, so Rusk seems to be the one gaping. Say 'The man'.",
+     "quote": "He opened his mouth, and shut it, and opened it."
+    },
+    {
+     "severity": "minor",
+     "what": "Hard to believe: after 'He lost count' and 'whoever he was', Rusk still doesn't guess.",
+     "quote": "Once what?"
+    },
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "They looked alarmed."
+    }
+   ]
+  },
+  {
+   "chapter": 99,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The officer, the bearded guest and the man at the bucket are one person, but the text never says so where a stranger needs it; read three times.",
+     "quote": "The man had had no reason. There'd been a bucket there all ready."
+    },
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "He'd have been content to leave it there."
+    }
+   ]
+  },
+  {
+   "chapter": 100,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: a cough by the fish market can't be heard from the white house roof, and 'him' in the blush line now points at the cougher.",
+     "quote": "and broke off, and somebody coughed"
+    },
+    {
+     "severity": "minor",
+     "what": "Feeling named by the narrator.",
+     "quote": "She was quite put out."
+    }
+   ]
+  }
+ ]
+}

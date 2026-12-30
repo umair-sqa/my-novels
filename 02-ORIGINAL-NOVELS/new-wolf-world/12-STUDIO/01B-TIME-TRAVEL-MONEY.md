@@ -4,30 +4,45 @@
 
 People use the ordinary months and weekdays, and count years by whoever is King. The story counts days from the morning of Chapter 1.
 
+**The anchor.** It is a made-up year, and it isn't any real one.
+
+| | Rule | From |
+|---|---|---|
+| Name of the year | **The twenty-sixth year of King Brannoc.** He has held the city for twenty-six years (93). It ends with him on day 211 (96), and nobody has said yet what to call the days after that | 93, 96 |
+| Months | The ordinary twelve, with the ordinary lengths. February has 28 days in this story | Chosen here. The chapters name months and hardly ever a date |
+| Leap years | Nobody has mentioned one. Until a chapter does, there aren't any | |
+| **Day 1** | **Wednesday**, which the chapters settle. **November 23**, which is chosen to fit | He says "I'm Ansel" on day 22, a Wednesday (35). Bryn gets there on day 25, a Saturday (37). The lamps go by on day 27, a Monday (43). The King's army is due on a Monday (57), and that is day 139. Pol dies on a Monday (82), and that is day 195 |
+
+Every other date is counted from day 1, and `tools/check_records.py` does the sum. The dates from eight years before have no weekday, because nobody has needed one.
+
 | Day | Date | What |
 |---|---|---|
 | Eight years before | October 2 | The order for Oldroot |
 | Eight years before | November 3, night | The raid. By the 4th it is done |
-| 1 | about November 23 | Chapter 1 |
-| 22 | a Wednesday | He reaches Coll |
+| 1 | Wednesday, November 23 | Chapter 1 |
+| 22 | Wednesday, December 14 | He reaches Coll |
 | 28 | Tuesday, December 20, night | 179 people go over the top (36) |
 | 30 | Thursday, December 22 | Midwinter. The pass |
 | 32 | Saturday, December 24, two in the morning | The beacon (42) |
 | 35 | Tuesday, December 27 | The fourteen meet (43) |
-| 55 and 62 | Mondays, January 16 and 23 | Una Birk's first lesson. The man with the chain (49) |
-| 88 | about February 18 | Sorrel at the border stones |
+| 55 | Monday, January 16 | Una Birk's first lesson (49) |
+| 62 | Monday, January 23 | The man with the chain (49) |
+| 88 | Saturday, February 18 | Sorrel at the border stones |
 | 126 | Tuesday, March 28 | The census man |
-| 139 to 140 | Monday and Tuesday, April 10 and 11 | Birk Dale |
+| 139 | Monday, April 10 | Birk Dale, the first day |
+| 140 | Tuesday, April 11 | Birk Dale, the second |
 | 161 | Tuesday, May 2 | The fourteen bow. The box |
-| 178 | about Friday, May 19 | Benno is taken |
-| 187 to 188 | Sunday and Monday, May 28 and 29 | The barn. Into Highmark |
-| 194 to 195 | Sunday evening, June 4, to Monday dawn | Pol is cut, and dies a little after five |
+| 178 | Friday, May 19 | Benno is taken |
+| 187 | Sunday, May 28 | The barn |
+| 188 | Monday, May 29 | Into Highmark |
+| 194 | Sunday, June 4, evening | Pol is cut |
+| 195 | Monday, June 5, dawn | Pol dies, a little after five |
 | 196 | Tuesday, June 6, before dawn | Inside the yard |
 | 199 | Friday, June 9 | Marl's daughter |
 | 202 | Monday, June 12, night | Rusk gives himself up |
 | 208 | Sunday, June 18 | The villages reach Highmark |
 | 211 | Wednesday, June 21 | Oath Day |
-| 212 | Thursday | The ship sails empty. The table |
+| 212 | Thursday, June 22 | The ship sails empty. The table |
 | 213 | Friday, June 23 | The harbour book, and at night the fires |
 
 **Arc 4 starts on day 214, Saturday, June 24.** The eighty ships are expected by the autumn.
@@ -43,6 +58,16 @@ People use the ordinary months and weekdays, and count years by whoever is King.
 | A pony with a slow walker | 8 to 10 miles | 70, 71 |
 | An army with carts | 8 to 12 miles | 94: nine days from Saltgate |
 | A signal fire, Saltgate to Highmark | 11 minutes | 100 |
+
+### Journeys that have been checked
+
+The script divides the miles by the days and compares that with the table above. The miles are the ones under "Distances that are fixed".
+
+| From | To | Leaves, day | Arrives, day | Miles | How | Chapters |
+|---|---|---|---|---|---|---|
+| Grayle | Tolbridge | 9 | 11 | 55 | On foot, some of it as a wolf | 9 to 11 |
+| Tolbridge | Above the Grayle road | 16 | 17 | 30 | On foot, some of it as a wolf | 22, 23 |
+| Grayle | The barn above Highmark | 178 | 187 | 87 | A pony with a slow walker | 69 to 71 |
 
 Snow halves everything but the sledges. A pass in cloud counts as a day, however short it is.
 

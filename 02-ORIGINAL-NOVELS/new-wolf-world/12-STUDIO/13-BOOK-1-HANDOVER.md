@@ -36,7 +36,7 @@ Highmark, Saturday, June 24, day 214. Three fires at Saltgate were lit last nigh
 ## Questions that stay open, on purpose
 
 - Why the two Cosmic Wolves fought. Only Umair can say.
-- How the One Howl works. He said "later".
+- How the One Howl works. There is a proposal in [01](01-WORLD-MECHANICS.md), section 13.
 - What Ferris did afterwards.
 - Who is the King of Stennet.
 - Whether Sorrel and Rusk are ever more than friends. None is planned.
@@ -51,14 +51,16 @@ Highmark, Saturday, June 24, day 214. Three fires at Saltgate were lit last nigh
 
 ## Weaknesses to put right in the writing
 
-From [the findings](11-FINDINGS.md): a narrator who says "you could" and "it was" too often, 44 chapters in 100 that end on speech, kind villains who offer food, a middle form that nobody uses, and two empires that hardly exist yet.
+From [the findings](11-FINDINGS.md): a narrator who says "you could" and "it was" too often, 44 chapters in 100 that end on speech, kind villains who offer food, a middle form that nobody uses.
 
 ## Before Book 2 is outlined
 
+- [ ] `tools/release_gate.py --outline 4` finds nothing in the way.
+- [ ] Umair has said yes or no to the proposals in [10](10-DEVELOPMENT-AND-POWER.md), sections 4 to 6, and in [04](04-ANTAGONISTS-AND-FACTIONS.md) under Odran.
 - [ ] Every open row in 05 has an arc against it.
 - [ ] The development ledger has been read against the arc plan, and nobody goes backwards without a reason.
 - [ ] The off-page table in 04 is filled in from June 24 to the last day of Arc 4.
-- [ ] Names exist for the two quarrelling Kings, the King who has been selling, the fleet commander and the other two Emperors.
+- [ ] Names exist for the two quarrelling Kings, the King who has been selling and the fleet commander. The other two Emperors have names in a proposal, [04B](04B-THE-OTHER-EMPIRES.md).
 - [ ] Umair has said yes to Arc 4.
 
 ## The same sheet for the end of every book

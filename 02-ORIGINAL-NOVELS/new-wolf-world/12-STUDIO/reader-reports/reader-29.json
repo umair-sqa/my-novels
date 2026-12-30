@@ -1,0 +1,155 @@
+{
+ "chapters": [
+  {
+   "chapter": 5,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "A feeling named flatly in narration, and the same phrase returns in 22",
+     "quote": "He'd have been glad of a wall."
+    }
+   ]
+  },
+  {
+   "chapter": 7,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The changed line has the pen stop, then it stops again seven short paragraphs later without having restarted",
+     "quote": "He had stopped moving his pen."
+    }
+   ]
+  },
+  {
+   "chapter": 8,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: the singular 'It' now follows two spots; should be 'They made her look younger'",
+     "quote": "There were two red spots on her cheeks. It made her look younger."
+    }
+   ]
+  },
+  {
+   "chapter": 10,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The narrator states the sergeant's wish as fact, a point-of-view slip and a named want",
+     "quote": "He'd have liked it if somebody had said something."
+    }
+   ]
+  },
+  {
+   "chapter": 11,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 12,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line reads clumsily: the clause about the floor splits the man from his helmet",
+     "quote": "He was a large man, who looked at the floor, with his helmet under his arm."
+    },
+    {
+     "severity": "minor",
+     "what": "The change adds a hand-rub that Pym already does later in the scene",
+     "quote": "He gave his small, dry cough, and rubbed his hands."
+    }
+   ]
+  },
+  {
+   "chapter": 14,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 15,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "In 12, on this same fourth row, a book slides in 'with a small breath of air' and comes out by itself, so 'tight' needs one word such as 'just here'",
+     "quote": "Pym packed his shelves tight, and he had to work a claw in behind the top of the spine."
+    }
+   ]
+  },
+  {
+   "chapter": 22,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The change makes her stroke the blanket twice in one short scene; the second is 'and stroked the wool'",
+     "quote": "and she was stroking it."
+    },
+    {
+     "severity": "minor",
+     "what": "A feeling named flatly in narration, repeating 5",
+     "quote": "He'd have been glad if somebody else had been doing it."
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "They now get out of the byre, but nothing says how mounted men a few yards off lost them before the lit fire at a known fold",
+     "quote": "Then they were over the wall, and into the ditch, and the dark."
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 27,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Day count: at five yesterday morning he was at the lower gate and then hours under the mountain, so he can't have watched the whole day",
+     "quote": "where he had been for the whole of yesterday, and since it got light."
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Repeats 8's 'That was the worst of it', also after a line of kindness",
+     "quote": "She meant every word of it, that was the worst of it."
+    }
+   ]
+  },
+  {
+   "chapter": 29,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 30,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The gate slip is gone, but Dunn had a lamp raised to them when Rusk told him; 'by one lamp' would be exact",
+     "quote": "and that was underground, in the dark."
+    }
+   ]
+  }
+ ]
+}

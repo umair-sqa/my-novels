@@ -1,0 +1,135 @@
+{
+ "chapters": [
+  {
+   "chapter": 5,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 7,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 8,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 10,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 12,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 15,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 22,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "With the second sentence gone, 'He' follows straight on from the boy left on the road, so for a moment it reads as the boy; 'Rusk knew' would settle it.",
+     "quote": "He knew what he was doing."
+    }
+   ]
+  },
+  {
+   "chapter": 23,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Told from the farmyard after Rusk has already gone into the dark, so it slips out of his point of view; he could hear the shouting instead.",
+     "quote": "By the time somebody had got a lantern round by the gate, there was nobody there to ride down."
+    }
+   ]
+  },
+  {
+   "chapter": 27,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The date is right now, but the sentence runs backward and has to be read twice.",
+     "quote": "where he had been since it got light, and until it got dark the night before."
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 30,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 31,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 33,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 39,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The comparison leaves out its point (that the stair is gone), so taken literally it is the look you give a familiar thing; 'look for a stair' would do it.",
+     "quote": "the way you'd look at a stair that had always been there."
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 41,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Now clearly Rusk, but nobody has told him to count these sledges; the nearest thing is calling out numbers from Coll's slate in Chapter 36.",
+     "quote": "Rusk had been told to count, and he did it."
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 43,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 44,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'It' in the next line means Rusk as runner, but now follows a sentence where 'It' is the clapping.",
+     "quote": "They came at it from every side."
+    }
+   ]
+  }
+ ]
+}

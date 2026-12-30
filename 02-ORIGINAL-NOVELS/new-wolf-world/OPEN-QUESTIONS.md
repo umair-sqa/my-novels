@@ -5,12 +5,15 @@ Updated by Claude, 2026-12-30. Settled answers live in [DECISIONS.md](DECISIONS.
 **Only Umair can answer**
 
 - Why the two Cosmic Wolves fought.
-- How the One Howl works. He said "later". It isn't needed before Arc 6.
 - Whether the writing contract may have exceptions.
+- Whether the 90 corrected chapters in [PROPOSED-REVISION](PROPOSED-REVISION/README.md) go into the book.
+- How the One Howl works. He said "later". There is a [proposal](12-STUDIO/01-WORLD-MECHANICS.md) in section 13, and it is needed before Arc 6.
+- The other two empires. There is a [proposal](12-STUDIO/04B-THE-OTHER-EMPIRES.md), and it is needed before Arc 7.
+- Whether Rusk's first rise may stay as late as Chapter 29.
 
 **Open on purpose, until an arc needs them**
 
-- Names for the other two empires and their Emperors, five of the continents, and the Ice Continent's proper name.
+- Names for five of the continents, and the Ice Continent's proper name.
 - Who becomes King of Stennet.
 - What Ferris did after the Scattering.
 - Languages.

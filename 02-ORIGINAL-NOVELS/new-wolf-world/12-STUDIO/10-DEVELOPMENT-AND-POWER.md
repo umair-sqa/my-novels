@@ -34,7 +34,7 @@ Only lasting changes. The baseline for each is in [02](02-CAST-PROFILES.md).
 
 ### Going into Book 2 with no movement yet
 
-Dunn, Alder and Annis, Tolly and Una Birk are the same people as when we met them. That is fine for three of them. **Una Birk needs something to lose.** She has a broken leg and no one to hand Birkrigg to.
+Dunn, Alder and Annis, Tolly and Una Birk are the same people as when we met them. That is fine for three of them. Una Birk isn't one of the three. Her plan is in section 5.
 
 ## 2. Rusk's body, step by step
 
@@ -92,3 +92,50 @@ Dunn, Alder and Annis, Tolly and Una Birk are the same people as when we met the
 | Harrow | Green | Everything, tidily | Going on foot, by order |
 | Roe, Ulla | Blue | | Arc 4 |
 | Odran | Indigo | Listening | |
+
+## 4. What each of Rusk's turning points is a test of
+
+**Sections 4, 5 and 6 are proposals (kind D). Umair hasn't seen them, and they change no chapter.** Up to 100 his big choices test one thing: whether he will open the door. Asking it again would be the same chapter with a bigger crowd. So each one from here tests a different weakness, and he fails at each of them once before he gets it right.
+
+| Arc | Weakness | What he does by habit | How he fails first | The turning point | What it costs, and who pays |
+|---|---|---|---|---|---|
+| 4 | **Control.** He thinks that if he holds everybody then nobody will be hurt | Holds on harder | He keeps the whole sea wall in his hands for three nights and won't let a stray join two companies without him. When he falls asleep on his feet the joint goes, and a company of Roe's that he had promised to fetch is left on the ice | He gives the net to eleven other strays, and to Teck, and goes and stands somewhere he can't feel it. It holds, worse than he would have held it | The company. In the morning one of the enemy's dead beside them turns out to be a name off his list. And he has found out what Berrand is like from the inside |
+| 5 | **Taking help.** He gives, and he can't be given to | Says "I'm all right" and does it himself | He is ill in Auster and hides it from the woman whose floor he sleeps on. She loses her place for sheltering him, and she would have known what to do if he had said | Under the quarry roof he has nothing left. Three hundred worn-out people offer, and he has to say "Yes. Please" out loud. Green | They pay with what little they have, and they were asked. Two of them never shift again, and they tell him that it was theirs to spend |
+| 6 | **Being the one in the middle** | Thinks that it depends on him | He braces and lets nothing through, and each time somebody he has never met falls down | He opens it in every direction, so that there isn't a middle | His voice, his wolf, and people he will never meet ([01](01-WORLD-MECHANICS.md), section 13) |
+| 7 | **Letting people leave.** He says that they may, and he counts them at night | Makes himself useful, so that they won't | Teck has been offered a shop with a stove, two days away. Rusk finds three good reasons why it should wait till spring. Teck stays, because he was asked to, and it is the only mean thing that Rusk ever does to him | He carries the bench to the shop himself. That week a third of the town goes as well, and he doesn't ask one of them why. In the morning the rest are still there. Blue. **This would change the outline,** where all of them are still there ([05](../05-STORY-STRUCTURE.md), Arc 7) | Teck is at his shop when Arc 8 begins, and comes late |
+| 8 | **A world that he can't protect** | Stands in the way | At the river he saves one bank, and the other bank was the one that mattered | In Arc 4 he could go back and look. Here he can't. He walks out of the gate with the first of twelve thousand people, and he has to be told afterward who held the wall for him, and which of them died of it | The town, the tree, Soot, and the notion that being brave is the same as being there |
+| 9 | **Being told no** | Doesn't ask, so that nobody can refuse | He carries the truth from door to door and tells it so that they'll say yes. An old woman says, "You've left a bit out, haven't you?" He had | He tells the world everything, the bad part about Soot too, and says that they can say no. Many do. Violet, and then sky blue | He'll never know if somebody he loved said no. He could find out, and he doesn't look |
+
+**The check for a turning point.** Cover the arc number. If the scene could be moved to another arc and still work, it is testing the wrong thing.
+
+## 5. Una Birk: what is wrong with her
+
+She has been a good teacher with nothing at stake, and that is why she hasn't changed since Chapter 43. What she is hiding is already on the page. **On day 27 five hundred men went past Birkrigg in the dark. She counted their lamps, and she shut her gate.** Three nights later sixty-one people were cut. She told it at the Ring herself, in one breath (43), and nobody has asked her about it since. She has been waiting for somebody to ask.
+
+| | |
+|---|---|
+| Wants | To hold Birkrigg till she drops, and to be needed there |
+| Can't say | That she was frightened, that she would do it again for her own people, and that she knows what that makes her |
+| Two things that can't both be true | She teaches people to let a blow go through them (49). When it was her turn she shut a gate |
+| Who she can't look at | Tansy, who likes her |
+| The heir | **Davy's mother**, 31, her son's widow (proposed. No chapter mentions her, and she has no name). She has run Birkrigg since April, while Una was on a stick in other people's kitchens. She opened the gate and left it open, and nothing bad has happened. She hasn't mentioned it in her letters |
+
+| Arc | What happens |
+|---|---|
+| 4 | She comes to Saltgate on two sticks, because it is a place with a gate. She is given the sea gate to mind, since she can't fight. On the worst night there are two hundred people outside it, some of them ours and some of them Odran's, and the order is to shut it. **This time she doesn't.** It is the right thing, and the fortress nearly falls through that gate. Eleven people die who would have lived. Nobody can tell her if it was worth it, and Rusk doesn't try |
+| 5 and 6 | She goes home and finds that they have done without her. She is foul to everybody for a month |
+| 7 | She gives Birkrigg to Davy's mother, at the Ring, badly, with a joke that isn't funny. Then she has nowhere to be on a Monday. She walks to Oldroot to teach children to fall down |
+| 8 | At the town she asks to be the last one through the gate |
+
+## 6. Sorrel: somebody she would have obeyed
+
+She has put down two bars. It is easy to be right with nothing in your hand. **From Arc 4 on somebody keeps handing her something,** and each time the honest way and the way that works are a little further apart.
+
+| Arc | What she is given | What it does to her | What she does | What it costs |
+|---|---|---|---|---|
+| 4 | Roe gives her Saltgate's bread, its gate lists and forty military police. In a siege somebody has to say who eats | In the second week she catches herself ruling a page in columns: name, age, fit for what. It is in a red-backed book, because that was what the stores had | She doesn't burn it, since people have to be fed. She nails it up in the street where everyone in it can read their own line, and she signs each page | A clerk of Odran's reads it too. He finds out how few days they have, and an attack comes a week early. She goes on nailing it up |
+| 5 | Nothing. She is a foreigner in a grey coat | She likes Meridian. It is the country she thought that she was serving | She finds Linnet, and Linnet asks her to stay | She goes, and she isn't sure that she is right |
+| 7 | They make her judge at Oldroot, because she is the only one that everybody is a bit afraid of. Harrow comes up the road with his last book, and the crowd has a rope | She could let them. Nobody would say that it was her | She holds a hearing that takes nine days and bores everyone. She sentences him to something. Half the town never forgives her | She has to use force on people who are in the right, for the first time since the ice. She breaks a man's arm |
+| 8 | A bridge, and two hundred who have agreed to stay on it | She knows what the figures say, and they don't | She tells them the figures before they choose. Forty go. She doesn't take down their names | The bridge is lost an hour sooner. She has to live on both sides of that hour |
+
+**The line that she mustn't cross:** she never writes something down about a person that the person can't read. In Arc 7 she crosses it once, for a good reason, and Pym is the one who notices.

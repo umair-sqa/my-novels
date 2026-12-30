@@ -5,10 +5,10 @@ Umair publishes. Nobody else does. This is what has to be true before he presses
 ## The book
 
 - [ ] Every chapter in the batch is **locked** in [the register](12-MANUSCRIPT-REGISTER.md), and its hash matches the file in `07-CHAPTERS/`.
-- [ ] `tools/check_book.py` passes with no problems. That is the mechanical half.
-- [ ] `tools/release_gate.py` says READY TO LOCK for the batch. That is the reader's half.
-- [ ] No open blocker or major in [the findings](11-FINDINGS.md) for these chapters.
-- [ ] A person, and not Claude, who has never seen the plan has read the first ten chapters and said where they would have stopped.
+- [ ] `tools/check_book.py` passes with no problems. That is the mechanical half, and it covers a small part of the contract.
+- [ ] `tools/release_gate.py 1-30 --publish` says READY TO PUBLISH. That takes an AI pass, a lock, outside acceptance and Umair's approval, for the same exact files. Today it says HOLD FOR PUBLICATION.
+- [ ] No open blocker or major in [the findings register](11-FINDINGS-REGISTER.md) for these chapters. The gate checks that as well.
+- [ ] A person, and not Claude, who has never seen the plan has read the first ten chapters at least and said where they would have stopped. Then there is a row for them under "outside" in [signoffs.json](signoffs.json).
 - [ ] Chapter numbers and titles run in order, with no two the same.
 - [ ] No notes, IDs, file names or comments are left in the text.
 - [ ] Italics, scene breaks and the rhyme in Chapter 10 look right on a phone, in the site's own preview.

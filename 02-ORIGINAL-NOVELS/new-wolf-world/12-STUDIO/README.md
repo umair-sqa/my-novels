@@ -1,6 +1,6 @@
-# Studio Integration Spec, v1.2
+# Studio Integration Spec, v1.3
 
-**Written by Claude, 2026-12-30.** Umair asked for it with "Can we get this for this novel?" and a review of v1.0. This is the working version. It says which file owns what, who reviews a chapter, what counts as proof of a fix, and when a chapter is locked. Version 1.2, the same day, came after a second review that he sent. It splits the mechanical check from the editor's, adds a release gate, and says what kind of authority a fact has.
+**Written by Claude, 2026-12-30.** Umair asked for it with "Can we get this for this novel?" and a review of v1.0. This is the working version. It says which file owns what, who reviews a chapter, what counts as proof of a fix, and when a chapter is locked. Version 1.2, the same day, came after a second review that he sent. It splits the mechanical check from the editor's, adds a release gate, and says what kind of authority a fact has. Version 1.3 came after a third review and the handoff that Umair posted with it. The findings register is the authority, nothing writes among the drafts, and what an AI has passed is kept apart from what somebody outside has accepted and what Umair has approved.
 
 It adds what was missing and moves nothing. The 100 drafts, the approved backstory, the writing contract, the outlines and the continuity files stay where they are.
 
@@ -18,7 +18,7 @@ One subject has one owner. Every other file links to the owner and doesn't repea
 | 02 Characters: behaviour and voice | [02-CAST-PROFILES.md](02-CAST-PROFILES.md) | New |
 | 03 Relationships and leverage | [03-RELATIONSHIPS.md](03-RELATIONSHIPS.md) | New |
 | 04 Macro plot and arcs | [../05-STORY-STRUCTURE.md](../05-STORY-STRUCTURE.md) and the 06 outlines | Existing |
-| 04 Antagonists and factions | [04-ANTAGONISTS-AND-FACTIONS.md](04-ANTAGONISTS-AND-FACTIONS.md) | New |
+| 04 Antagonists and factions | [04-ANTAGONISTS-AND-FACTIONS.md](04-ANTAGONISTS-AND-FACTIONS.md). The other two empires are a proposal, in [04B-THE-OTHER-EMPIRES.md](04B-THE-OTHER-EMPIRES.md) | New |
 | 05 Revelations | [05-REVELATION-MATRIX.md](05-REVELATION-MATRIX.md) | New. Takes over from the clue table in 05-STORY-STRUCTURE.md |
 | 06 Motifs | [06-MOTIFS.md](06-MOTIFS.md) | New |
 | 07 Style and prose contract | [../01-STYLE-GUIDE.md](../01-STYLE-GUIDE.md) | Existing. Settled. Only Umair changes it |
@@ -26,8 +26,11 @@ One subject has one owner. Every other file links to the owner and doesn't repea
 | 08 The 204 | [08-THE-204.md](08-THE-204.md) for who they are, [08B-LEDGER-OF-THE-204.md](08B-LEDGER-OF-THE-204.md) for one row a person | New |
 | 09 Chapter and scene templates | [09-CHAPTER-MAP.md](09-CHAPTER-MAP.md) | New. What Chapters 1 to 100 do, and the beat sheet that every chapter needs from 101 on |
 | 10 Development ledger | [10-DEVELOPMENT-AND-POWER.md](10-DEVELOPMENT-AND-POWER.md) | New |
-| Findings | [11-FINDINGS.md](11-FINDINGS.md) | New |
-| Which chapter file is current | [12-MANUSCRIPT-REGISTER.md](12-MANUSCRIPT-REGISTER.md) | New. Made by `tools/check_book.py` |
+| Findings | [findings.json](findings.json) is the authority. [11-FINDINGS-REGISTER.md](11-FINDINGS-REGISTER.md) is made from it, and [11-FINDINGS.md](11-FINDINGS.md) is the history | New |
+| What to do about the old editorial findings | [15-EDITORIAL-REMEDIES.md](15-EDITORIAL-REMEDIES.md) | A proposal |
+| Which reviews each arc has had | [arc-reviews.json](arc-reviews.json) | New |
+| The hash of every protected file | [protected.sha256](protected.sha256) | New |
+| Which chapter file is current | [12-MANUSCRIPT-REGISTER.md](12-MANUSCRIPT-REGISTER.md) | New. Made by `tools/build_book.py`, with the reading copies in [../READING-COPY/](../READING-COPY/) |
 | Who read and passed which exact file | [signoffs.json](signoffs.json) | New. Read by `tools/release_gate.py` |
 | Book to book | [13-BOOK-1-HANDOVER.md](13-BOOK-1-HANDOVER.md) | New |
 | Release | [14-RELEASE-CHECKLIST.md](14-RELEASE-CHECKLIST.md) | New |
@@ -51,7 +54,7 @@ Two files can agree and both be guesses. So a fact in these files is one of four
 |---|---|---|---|
 | **A. Umair's** | He said it, or said yes to it | "Settled" in DECISIONS.md, 01-STYLE-GUIDE.md, 02-STORY-BOOK.md, Rusk's part of 04-CHARACTERS.md | Only Umair |
 | **B. Decided** | A writer chose it because he left it to us | "Decided by Claude" in DECISIONS.md | A writer, with a new dated entry and a reason |
-| **C. On the page** | A locked or verified chapter says it. The chapter number stands beside it | The studio files and the continuity files | A new version of that chapter, and then the file |
+| **C. On the page** | A passed or locked chapter says it. The chapter number stands beside it | The studio files and the continuity files | A new version of that chapter, and then the file |
 | **D. Planned** | An outline, a "plan" column or anything about Arc 4 and later | 05-STORY-STRUCTURE.md, the outlines, rows marked Open | Anyone. It isn't true until it is on a page |
 
 A beats B, B beats C, C beats D. **A line with no chapter number and no entry in DECISIONS.md is kind D**, however sure it sounds. When kind C goes against kind B, that is a finding.
@@ -106,7 +109,7 @@ The agents and skills are the ones in Umair's Novel Writing Studio v2. Paths bel
 | Review D | Character audit | character personality and development audit | Draft, 02, 03, 10, the type library | Findings |
 | Edit | 11 line editor | prose style linter, subtext, show engine, info dump detector | Draft, confirmed findings, 02, contract | Candidate revision |
 | Check of the fix | 08 plus whoever raised it | the skill that found it | **The revised text itself**, and the finding | Verified or sent back |
-| State update | 07 memory and story book manager | story book diff extractor | Verified chapter | Every row in section 2 marked "A chapter" |
+| State update | 07 memory and story book manager | story book diff extractor | A chapter that has passed | Every row in section 2 marked "A chapter" |
 
 ### Keeping the reviewers honest
 
@@ -125,32 +128,62 @@ Canon and the contract come first, then what a reader can see on the page, then 
 
 ### Two checks that never stand in for each other
 
-| | Mechanical check | Editor's approval |
+| | Mechanical check | A reader's pass |
 |---|---|---|
 | Asks | Does the file obey the rules a script can count? | Is it right, and is it good? |
-| Done by | `tools/check_book.py` | A reader who didn't write it, in a session of their own |
-| Proof | It prints "0 problems" | A row in [signoffs.json](signoffs.json) with the SHA-256 of the exact file, the reader, the verdict and what is still open |
-| Gives a chapter | The state **Candidate** | The state **Verified** |
+| Done by | `tools/check_book.py` | A reader who didn't write it, in a session of their own. So far always an AI |
+| Proof | It prints "0 problems" | A row in [signoffs.json](signoffs.json) with the SHA-256 of the exact file, the reader, the verdict and what is still open, and the reader's own report in `reader-reports/`, which has to say the same |
+| Gives a chapter | Step 1 of 4 | Step 2 of 4, if nothing serious is unsettled |
 
-`tools/release_gate.py 1-30` puts the two together and says what stops each chapter. `--selftest` proves that it refuses a chapter that was signed by its writer, changed by one letter after the reading, only skimmed, put on hold, or has an open major.
+### Four steps, and none stands in for another
+
+| | Step | Evidence | Book 1 |
+|---|---|---|---|
+| 1 | Mechanical pass | `check_book.py` finds nothing | Yes |
+| 2 | AI editorial pass | A sign-off for the exact file by an AI that didn't write it, the reader's own report that says the same, and no serious finding unsettled that touches the chapter, its arc or the book | **No chapter.** The register holds all of them |
+| 3 | Outside acceptance | A row under "outside" in signoffs.json: a person, or an AI that isn't part of the writing, with a hash for each chapter | None |
+| 4 | Author's approval | A row under "author": Umair's words, with a hash for each chapter | None |
+
+**Independence is unverified.** The sign-offs name readers who are said to be Claude sessions of their own. No session IDs were kept, and none have been made up. The gate wants a reader's number and that same reader's report, and it prints that it can't prove the rest. From number 34 on, a report has to name the hash of each file, or it doesn't count. The reader writes it, with the session's ID where there is one. The gate also stops at any record that it can't read:
+
+- `reader-N.json` has a row for each chapter: chapter, sha256, verdict (pass or hold) and open. The .md beside it is for people, and a hold that is only there stops the gate.
+- A ruling on a finding is a table row in the .md, `| NWW-XXX-000 | FIXED | why |`, with GONE, FIXED, PARTLY, NOT FIXED or STILL THERE. The newest report that names the ID has the last word. The gate doesn't read running text.
+
+**What the gate can't catch:** a record that lies. The name of an outside reader proves nothing by itself, so the row has to say where the yes came from. Nineteen old findings were settled by readers who used their own labels and not our IDs. The script lists them and lets nothing join that list, and the quotes were matched by the writing session. It also can't catch somebody who changes a chapter and then types the new hash into every record. The older reports hold no hashes. Only the history in git shows it, so compare `protected.sha256` with the last commit before you trust it.
+
+### The scripts
+
+Each has a `--selftest`.
+
+| Script | Does | Writes |
+|---|---|---|
+| `check_book.py` | Files: Chapters 1 to 100 are there, the names are well formed, nothing is locked twice, every protected file has its old hash. Text: length, paragraphs, dashes, quote marks, animals that don't exist here, old mistakes that come back | Nothing |
+| `check_style.py` | Counts seven habits, such as feelings named in the narration, "it wasn't X, it was Y" and endings on speech. **It only advises** | Nothing |
+| `check_records.py` | These files: clue IDs, columns, references, clues that pay off before they are planted, dates, journeys, the sums of the 204, the register against its table, links | Nothing |
+| `release_gate.py` | Says how far a range of chapters has got, and what stops it | `07-CHAPTERS/`, only with `--lock`, only a whole arc, and never over an existing file |
+| `build_book.py` | Makes the registers and the reading copies, and compares the protected folders before and after | `READING-COPY/` and two registers |
+
+**What no script here checks,** so a reader has to: strict point of view, whether the place is clear, flat or stiff speech, tidy summing up at the end of a scene, a hook that is only a trick, whether people sound different, and whether any of it is good.
 
 ## 4. Findings
 
-Every finding has an ID and one row in [11-FINDINGS.md](11-FINDINGS.md).
+Every finding has an ID and one entry in [findings.json](findings.json), with all of these: severity now and at first, lifecycle, scope (chapters, an arc, the book, the plan, the scripts or publishing), what it is, evidence, the fix, who ruled on it and the words in their report (rulings), what it depends on, every change of severity with a reason, and who accepted it.
 
 `NWW-<type>-<number>`, where the type is CON (continuity), MEC (power or world rules), CHR (character), PAC (pacing), STY (contract), REV (who knows what), CLR (clear to a reader) or PKG (release).
 
-| State | What it means | Who can set it |
-|---|---|---|
-| Detected | Somebody saw it, with a chapter and a quote or a number | Any reviewer |
-| Classified | It has a type and a severity | The same reviewer |
-| Confirmed | A second look at the text agrees | Not the writer of the fix |
-| Rejected | It isn't a problem. **The reason and the evidence are in the row** | Anyone, with evidence |
-| Assigned | It has a chapter version to be fixed in | Coordinator |
-| Fixed | The new text exists | Line editor |
-| Verified | The new text was opened and searched. The old words are gone, the new ones are there, and nothing around them broke | Not the line editor |
-| Closed | Verified, and every dependent file in section 2 is up to date. **The one who made the fix can't set this** | State manager |
-| Accepted | A real weakness, left in for now, with the reason and when it will be looked at again | Coordinator |
+| Lifecycle | What it means | Who can set it | Stops a chapter, if it is serious |
+|---|---|---|---|
+| detected | Somebody saw it, with a chapter and a quote or a number | Any reviewer | Yes |
+| confirmed | A second look at the text agrees | Not the writer of the fix | Yes |
+| fix proposed | New words exist, and they aren't in the book | The writer | Yes |
+| partly fixed | Some of it is gone | Any reviewer | Yes |
+| fixed | The new text or script is in place, and nobody else has looked | The writer | Yes |
+| verified | A reader or an auditor with a report has looked at the new text. The old words are gone, the new ones are there, and nothing around them broke | That reader | No |
+| closed | Verified, and every file in section 2 that depends on it is up to date | That reader | No |
+| rejected | It isn't a problem, and the reason is there | A reader, for a serious one | No |
+| accepted | A real weakness, left in | **A serious one only by Umair, in his own words** | Yes, unless he said so |
+
+**Making a finding smaller** takes an independent reader, a reason and a line under "changes". Nobody does it to get past the gate.
 
 "Fixed" in a report proves nothing. A finding is verified by a search or a quote from the new file.
 
@@ -162,26 +195,28 @@ After two rounds on the same chapter, what is left is either accepted with a rea
 
 | State | File | Who can change it |
 |---|---|---|
-| Working draft | `11-REVISION/CHAPTER-NNNN-draft-vK.md` | The writer |
-| Candidate revision | The next `vK` of the same chapter. The older version is never edited | The line editor |
-| Verified revision | The same file. Its full hash is in [signoffs.json](signoffs.json) with a pass from somebody who didn't write it | Nobody. Any edit, even one letter, makes it a candidate again |
-| Locked | A copy, byte for byte, in `07-CHAPTERS/` | Nobody without a new entry in DECISIONS.md |
-| Published | Locked, with the date and the place it went up | Nobody. Mistakes become a note in the handover |
+| Working draft | `11-REVISION/CHAPTER-NNNN-draft-vK.md` | The writer, until it is saved to the repository. After that nobody |
+| Proposed revision | `PROPOSED-REVISION/`, with the next version number | The writer. It isn't in the book until Umair says yes |
+| AI pass | The current file, with step 2 above | Nobody. One changed letter ends it |
+| Locked | A copy, byte for byte, in `07-CHAPTERS/` | Nobody. No script writes over it |
+| **Lock on hold** | The same copy. Its text is the current one, and it no longer has an AI pass. **Chapters 1 to 30 are here** | Nobody |
+| Accepted | Locked, with outside acceptance for that hash | Nobody |
+| Published | Accepted, approved by Umair for that hash, with the date and the place it went up | Nobody. Mistakes become a note in the handover |
 
 The highest version number is the current one. [12-MANUSCRIPT-REGISTER.md](12-MANUSCRIPT-REGISTER.md) says which that is, with a hash.
 
-**A chapter can be verified when:**
+**What the AI pass and a lock take.** A chapter gets its AI pass from 1 and 3 here, and the reader who signs it answers for 4 and 5. A lock also takes 2 and 6:
 
 1. `tools/check_book.py` passes: 2,000 to 2,500 words, no paragraph over 69 words, no em dashes, quotes balanced, none of the animals that don't exist here.
-2. All four kinds of review have been done on the arc, and the report says how independent they were.
-3. `tools/release_gate.py` finds a sign-off for the exact file, by somebody who didn't write it, with no open blocker or major.
+2. All four kinds of review have been done on the arc, in its current words, and the reports are in the folder.
+3. `tools/release_gate.py` finds a sign-off for the exact file, by somebody who didn't write it, with no open blocker or major in the sign-off or in the problem log.
 4. The place is clear in the first few lines of every scene.
 5. Journeys fit 01B, power fits 01, and nobody says a thing they couldn't know from 05.
 6. The state update is done.
 
-**A chapter can be locked when** its whole arc is verified, the arc has been read through once in order by one reader, and Umair hasn't asked for a change. Only `release_gate.py --lock` makes the copy, and it won't write over a different one. Umair publishes. Nobody else does.
+**A chapter can be locked when** its whole arc is passed, the arc has been read through once in order by one reader, and Umair hasn't asked for a change. Only `release_gate.py --lock` makes the copy, for a whole arc, and it won't write over a different one. Umair publishes. Nobody else does.
 
-**The three copies.** `11-REVISION/` holds every draft. `07-CHAPTERS/` holds only what is locked. What has gone up on a site is recorded with its date and hash in the register, and until then there is no published version.
+**The three copies.** `11-REVISION/` holds every draft, and no script writes there. The three `ARC-0N-read-in-order.md` files in it are old and are left as they were. Read `READING-COPY/`. `07-CHAPTERS/` holds only what is locked. What has gone up on a site is recorded with its date and hash in the register, and until then there is no published version.
 
 ## 6. Exceptions to the contract (proposed, not in force)
 
@@ -214,3 +249,5 @@ Chapters 1 to 30 had it later the same day: five separate Claude readers, fixes,
 **Third run, the same evening.** Six more readers read Chapters 31 to 100, three for each arc. The writer fixed what held up. Then three new readers each read a whole arc again and tested the old findings one by one, and five more read every chapter that changed after that, until nothing had changed since its last reader. Two auditors read the whole book against these files.
 
 **What that proves, and what it doesn't.** Every reader was Claude, in a session of its own. Most of those sessions showed some notes about the project, and the readers said so and set them aside. That is separate, and it isn't blind. It catches contradictions, dropped threads and dull stretches. It can't say whether a stranger on a phone would pay for Chapter 31. **No person has read Book 1 yet**, and the release checklist still asks for one.
+
+**Fourth run, that night.** Two readers read Chapters 1 to 30 cold, in the locked text. One went through everything the writer had ever ruled on alone, and found a false one. Ninety chapters were corrected and read, and then moved to a proposal when Umair asked for the drafts to stay as they were. An auditor tried to fool the scripts, and managed it four times before they were rebuilt. **The next step that means anything is somebody outside.**

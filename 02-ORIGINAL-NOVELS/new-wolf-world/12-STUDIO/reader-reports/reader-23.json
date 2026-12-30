@@ -1,0 +1,140 @@
+{
+  "score": 8.5,
+  "stopped_at": null,
+  "want_next": {
+    "1": 4,
+    "2": 5,
+    "3": 5,
+    "4": 4,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 4,
+    "9": 5,
+    "10": 5,
+    "11": 5,
+    "12": 5,
+    "13": 4,
+    "14": 5,
+    "15": 5,
+    "16": 5,
+    "17": 5,
+    "18": 5,
+    "19": 5,
+    "20": 5,
+    "21": 4,
+    "22": 5,
+    "23": 5,
+    "24": 5,
+    "25": 5,
+    "26": 4,
+    "27": 5,
+    "28": 5,
+    "29": 5,
+    "30": 5
+  },
+  "problems": [
+    {
+      "chapter": 13,
+      "severity": "MAJOR",
+      "what": "The river heist isn't needed: Pym has offered him a bed and key beside the ledgers and he only needs to read a page; accepting or coming back another evening is never considered",
+      "quote": "He'd write it down that I'd asked."
+    },
+    {
+      "chapter": 16,
+      "severity": "MAJOR",
+      "what": "This year's secret raid plan happens to be on the back of the one eight-year-old leaf he is tearing out",
+      "quote": "And then it started again underneath, darker, and the pencil still had its shine."
+    },
+    {
+      "chapter": 23,
+      "severity": "MAJOR",
+      "what": "Run of strangers who silently risk themselves to help (chapters 23 to 25) makes a frightened country feel safe",
+      "quote": "There's nobody been through but the cat"
+    },
+    {
+      "chapter": 7,
+      "severity": "MINOR",
+      "what": "What a pack can feel is unclear: Ketta's lie nearly works in front of people who can feel her heart",
+      "quote": "in front of four hundred people who could feel her heart going"
+    },
+    {
+      "chapter": 6,
+      "severity": "MINOR",
+      "what": "The same stray brings the same kind of knife to the one town where he finds his first survivor, the same night",
+      "quote": "It was as long as a hand. It was as thin as a leaf."
+    },
+    {
+      "chapter": 9,
+      "severity": "MINOR",
+      "what": "A professional runner never noticed he lasts hours longer than anyone",
+      "quote": "He'd been looking at faces, and he had missed it."
+    },
+    {
+      "chapter": 10,
+      "severity": "MINOR",
+      "what": "Sergeant bullies witnesses into silence, then gives two strays the numbers of a secret operation",
+      "quote": "it's forty up and three to come"
+    },
+    {
+      "chapter": 19,
+      "severity": "MINOR",
+      "what": "Teck goes out for a pie in the middle of a manhunt",
+      "quote": "Teck went out to get a pie at ten o'clock"
+    },
+    {
+      "chapter": 20,
+      "severity": "MINOR",
+      "what": "The hidden page is saved only because a soldier dislikes a sock",
+      "quote": "He dropped it back in with two fingers, and went over to the pump."
+    },
+    {
+      "chapter": 21,
+      "severity": "MINOR",
+      "what": "Hay man volunteers the location of the King's horses, then turns cautious",
+      "quote": "There's eighty of them stood up there on the north track with nothing to eat"
+    },
+    {
+      "chapter": 21,
+      "severity": "MINOR",
+      "what": "Detour south stalls a decision the reader already expects",
+      "quote": "It's a good plan"
+    },
+    {
+      "chapter": 23,
+      "severity": "MINOR",
+      "what": "Marl happens to be waiting in the right sheepfold",
+      "quote": "I was *sitting*. It's a free road."
+    },
+    {
+      "chapter": 26,
+      "severity": "MINOR",
+      "what": "Rockfall straight after Marl's confession feels off the shelf",
+      "quote": "Oh, no"
+    },
+    {
+      "chapter": 29,
+      "severity": "MINOR",
+      "what": "Near-death unlocks the next rank, a familiar move though well planted",
+      "quote": "Somebody took hold of the other end."
+    },
+    {
+      "chapter": 22,
+      "severity": "MINOR",
+      "what": "Another cheerful decent man doing evil tidily; the pattern is visible by now",
+      "quote": "It's padded, too"
+    },
+    {
+      "chapter": 15,
+      "severity": "MINOR",
+      "what": "Sentence that needed a second read",
+      "quote": "as there was nothing the matter with his thumb"
+    },
+    {
+      "chapter": 30,
+      "severity": "MINOR",
+      "what": "'It' is named a paragraph late",
+      "quote": "It had come to collect on the second night."
+    }
+  ]
+}

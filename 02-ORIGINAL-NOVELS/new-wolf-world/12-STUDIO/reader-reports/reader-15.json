@@ -1,0 +1,331 @@
+{
+ "reader": "reader-15",
+ "chapters": [
+  {
+   "chapter": 66,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 67,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 68,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Named feeling in narration",
+     "quote": "He was delighted."
+    }
+   ]
+  },
+  {
+   "chapter": 69,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Named feeling in narration",
+     "quote": "his whole face went slack with surprise"
+    }
+   ]
+  },
+  {
+   "chapter": 70,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 71,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 72,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 73,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 74,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 75,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 76,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The wicket is bricked over until Chapter 77, so he can't touch the wood yet",
+     "quote": "He leaned his forehead on the wood."
+    }
+   ]
+  },
+  {
+   "chapter": 77,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 78,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The roll adds up to 28 (24, two sick, one in the laundry, Ned Sallis), but the text says thirty-three",
+     "quote": "There were twenty-four of them, by the end."
+    }
+   ]
+  },
+  {
+   "chapter": 79,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 80,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 81,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 82,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 83,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Named feeling in narration",
+     "quote": "He was surprised at how clear it was."
+    }
+   ]
+  },
+  {
+   "chapter": 84,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 85,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 86,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "It is nearly dawn, but Chapter 87 picks up the same moment at the guards' supper time",
+     "quote": "It was going to get light, before long."
+    }
+   ]
+  },
+  {
+   "chapter": 87,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The hour doesn't fit the end of Chapter 86, which is close to dawn",
+     "quote": "I've sent them down to get their supper."
+    },
+    {
+     "severity": "minor",
+     "what": "The King puts her in charge of Rusk and her broken oath costs her nothing afterward",
+     "quote": "He says he wants somebody up here that he can trust."
+    }
+   ]
+  },
+  {
+   "chapter": 88,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The hill people's belief that he betrayed them lasts about a page",
+     "quote": "he was so full of laughter that he could hardly stay upright"
+    },
+    {
+     "severity": "minor",
+     "what": "Named feeling in narration",
+     "quote": "He went red with pleasure."
+    }
+   ]
+  },
+  {
+   "chapter": 89,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Harrow again lets the plan through",
+     "quote": "I should take it out by the kitchens,"
+    }
+   ]
+  },
+  {
+   "chapter": 90,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Pym's escape from the guarded cellar is never explained",
+     "quote": "came Mr Pym. He had a cat in a basket."
+    },
+    {
+     "severity": "minor",
+     "what": "More than half the gate guard is removed offstage by Harrow",
+     "quote": "Only my lord Harrow sent for twenty, to do the bridges."
+    },
+    {
+     "severity": "minor",
+     "what": "Unclear whether this describes the wanted man or Rusk that night",
+     "quote": "He went about with his eyes tied up in a rag that had egg on it, and a boy on a string."
+    }
+   ]
+  },
+  {
+   "chapter": 91,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "She is by the gate since dawn although everyone has been stood on their numbers and counted since nine",
+     "quote": "She had been there since it got light."
+    },
+    {
+     "severity": "minor",
+     "what": "The same simile twice in the chapter and again in 96",
+     "quote": "He had a face like a shut door."
+    },
+    {
+     "severity": "minor",
+     "what": "The sergeant who had Pol killed gets a bucket on the head and is never mentioned again",
+     "quote": "He turned the bucket over, and put it on the sergeant's head."
+    }
+   ]
+  },
+  {
+   "chapter": 92,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 93,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 94,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 95,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Rusk has his back turned and can't hear this talk; only Gil's part is covered as told later",
+     "quote": "You just open it,"
+    },
+    {
+     "severity": "minor",
+     "what": "Named feeling in narration",
+     "quote": "He was sobbing with fright."
+    }
+   ]
+  },
+  {
+   "chapter": 96,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Banned contrast turn",
+     "quote": "It wasn't the nice one. It was a shaky, lopsided, astonished thing"
+    }
+   ]
+  },
+  {
+   "chapter": 97,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 98,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Rusk lets Lennart and the forty cutters sail to the buyer without a word",
+     "quote": "They were going too. No one here had a use for them."
+    },
+    {
+     "severity": "minor",
+     "what": "By Chapters 90 and 91 low water is at dawn, so there is no morning tide just after five",
+     "quote": "The white ship went out on the morning tide, with nobody in it."
+    },
+    {
+     "severity": "minor",
+     "what": "Two speakers in one paragraph",
+     "quote": "Lord Bastin had pulled up a chair. \"What's that pile there?\" said Rusk."
+    }
+   ]
+  },
+  {
+   "chapter": 99,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Rusk keeps silent about what Tell told him of Ivo the day before, while the others joke about Ivo",
+     "quote": "Do you remember when he sat on Ivo?"
+    },
+    {
+     "severity": "minor",
+     "what": "Tenses reversed",
+     "quote": "He stopped breathing. She had felt him do it."
+    }
+   ]
+  },
+  {
+   "chapter": 100,
+   "verdict": "hold",
+   "open": [
+    {
+     "severity": "major",
+     "what": "The decision to go after Ivo ignores what Tell told Rusk to his face the day before (Ivo is called Seven and asked for his brother for two years)",
+     "quote": "It says that the both of them went on the ship."
+    },
+    {
+     "severity": "minor",
+     "what": "Oldroot's meeting about where to live still happens off the page",
+     "quote": "We've had a meeting,"
+    }
+   ]
+  }
+ ]
+}

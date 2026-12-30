@@ -76,6 +76,29 @@ Umair sent a second review and has left deaths and twists to the writers. Tell C
 - **Cuddy is cut in the battle**, in 62.
 - **Chapters 1 to 30 are locked** in 07-CHAPTERS, on the day all thirty had a pass from a reader who didn't write them. To change one, write why here first.
 
+## The fourth run: what was decided, and what is only proposed
+
+Umair sent a third review on 2026-12-30, and then posted a handoff on the pull request: keep `11-REVISION/` byte for byte, change no approved canon, bring any change to the prose as a proposal, and mend the review system first.
+
+**Decided by Claude** (how the work is done, and nothing in the story)
+
+- [findings.json](12-STUDIO/findings.json) is the authority on what is wrong. A serious problem that is unsettled anywhere stops every chapter it touches.
+- Nothing that an AI passes is called accepted or approved. Those are two other steps, and both are empty.
+- No script writes in `11-REVISION/` or over a locked chapter. `protected.sha256` holds the hash of every file in both, from commit 8a829c87.
+- **Book 1 is on hold.** Chapters 1 to 30 are still locked, and the locks are on hold too: they were made without a character review or a development report that anybody can open.
+- The calendar's year is the twenty-sixth year of King Brannoc, with day 1 on Wednesday, November 23. The chapters settle the weekday. The date is chosen to fit, because no chapter gives one.
+
+**Proposed, and waiting for Umair**
+
+| Proposal | Where | Needed before |
+|---|---|---|
+| Corrections to 90 chapters | [PROPOSED-REVISION](PROPOSED-REVISION/README.md) | Book 1 can be accepted |
+| What to do about each old editorial finding | [15-EDITORIAL-REMEDIES.md](12-STUDIO/15-EDITORIAL-REMEDIES.md) | The same |
+| How the One Howl works | [01](12-STUDIO/01-WORLD-MECHANICS.md), section 13 | Arc 6 |
+| Vigil and Concord | [04B](12-STUDIO/04B-THE-OTHER-EMPIRES.md) | Arc 7 |
+| Harder tests for Rusk, Una Birk and Sorrel | [10](12-STUDIO/10-DEVELOPMENT-AND-POWER.md), sections 4 to 6 | Arc 4 |
+| What Odran believes, what it costs him and what he wins | [04](12-STUDIO/04-ANTAGONISTS-AND-FACTIONS.md) | Arc 4 |
+
 ## Title check (2026-12-30)
 
 - **Rules:** nothing found in WebNovel's public author pages forbids it. An editor says the title is the first thing they look at and that it "needs to be engaging". WebNovel's own publishing guide says the title can't be changed once a contract has been offered, so it has to be right before applying.
@@ -106,4 +129,4 @@ These hold unless Umair changes them.
 | King and Emperor strength | About 2,000 to 3,000 and 10,000 to 12,000 times a normal human |
 | Romance | None planned |
 | Names used so far | People: Rusk (Ansel), Hessa, Ivo, Marl, Ketta, Dunn, Benno, Teck, Pym, Berrand, Sorrel, Lennart, Coll, Brannoc, Tamsin Roe, Ulla, Odran, Soot. Places: Oldroot, Carrow, Stennet, Meridian, the Rime, Grayle, Tolbridge, Fellside, Highmark, Saltgate, Auster, Lodd. More small names came with the Arc 1 drafts and are listed in [ARC-01-STATE.md](08-CONTINUITY/ARC-01-STATE.md) |
-| Still unnamed | The other two empires and their Emperors, five continents, the calendar, money and languages. They get names when an arc needs them |
+| Still unnamed | The other two empires and their Emperors (names are proposed), five continents and the languages. They get names when an arc needs them |

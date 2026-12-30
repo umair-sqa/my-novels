@@ -1,0 +1,415 @@
+{
+ "score": 8,
+ "chapters": [
+  {
+   "chapter": 31,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Orphaned 'did' left by the rewrite; nothing before it is being conceded",
+     "quote": "He did look down at his boots."
+    }
+   ]
+  },
+  {
+   "chapter": 32,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 33,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The digging is Teck's, two nights ago, but the tense makes it look like Rusk doing it now",
+     "quote": "He got down under the overhang and scooped himself a place about as big as a barrel"
+    }
+   ]
+  },
+  {
+   "chapter": 34,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 35,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 36,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "What the dark bit is has to be worked out",
+     "quote": "The dark bit moved along after it, bead by bead by bead."
+    }
+   ]
+  },
+  {
+   "chapter": 37,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 38,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 39,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: joke lost, and it now says he was loud at a death",
+     "quote": "He hadn't been so loud since his second wife died."
+    },
+    {
+     "severity": "minor",
+     "what": "Changed line: Peter already stares with his mouth open a page earlier, Tansy does it in 40; Joss's bewilderment, the point of the moment, is gone",
+     "quote": "His mouth was a little open."
+    }
+   ]
+  },
+  {
+   "chapter": 40,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Reads as few people, means small children",
+     "quote": "The front row was very short."
+    }
+   ]
+  },
+  {
+   "chapter": 41,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Who is counting (driver or Rusk) isn't clear",
+     "quote": "He'd been told to count, and he did it."
+    },
+    {
+     "severity": "minor",
+     "what": "Named state",
+     "quote": "there was no hope in them of any kind"
+    }
+   ]
+  },
+  {
+   "chapter": 42,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Coll's sum can't be followed: who the one over is, and what 'that's him' points at",
+     "quote": "I've still got two hundred and seventy-nine, and one over. That's him with his pan."
+    }
+   ]
+  },
+  {
+   "chapter": 43,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "No forty has been mentioned; the line can't be parsed",
+     "quote": "It was the forty that they were short of time for."
+    },
+    {
+     "severity": "minor",
+     "what": "Changed line: a shaken head followed by an offer reads as a refusal, then not",
+     "quote": "The man from Long Tarn shook his head. He said they'd be glad"
+    }
+   ]
+  },
+  {
+   "chapter": 44,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: applause that nobody is shown giving; the original said people were pleased",
+     "quote": "It was the only time that anyone had ever clapped."
+    }
+   ]
+  },
+  {
+   "chapter": 45,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'He' jumps from Alder to Rusk",
+     "quote": "He'd had something ready for this. It was about a jug."
+    }
+   ]
+  },
+  {
+   "chapter": 46,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 47,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 48,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'There' has no place; two other hills are in play",
+     "quote": "He had kicked a gatepost, coming down from there."
+    }
+   ]
+  },
+  {
+   "chapter": 49,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: he speaks from the ground, then sits down on a grave",
+     "quote": "\"I broke the pump,\" he told Rusk, from the ground."
+    },
+    {
+     "severity": "minor",
+     "what": "Three men called 'he' in one sentence",
+     "quote": "he'd have him in half a minute, and they both knew it"
+    }
+   ]
+  },
+  {
+   "chapter": 50,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "He, him and he are Rusk, Magnus and Rusk",
+     "quote": "He hadn't been able to see him the first time. The master had been from home."
+    },
+    {
+     "severity": "minor",
+     "what": "Named feeling",
+     "quote": "He was terribly apologetic."
+    },
+    {
+     "severity": "minor",
+     "what": "Unexplained: a place in a list from Arc 1",
+     "quote": "He'd come just after Tolly's gran."
+    }
+   ]
+  },
+  {
+   "chapter": 51,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: no longer says that he spoke; reads as an object in his hand",
+     "quote": "He had it out all in one piece, in case it stuck."
+    },
+    {
+     "severity": "minor",
+     "what": "Named feeling",
+     "quote": "They all adored him."
+    }
+   ]
+  },
+  {
+   "chapter": 52,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: 'it' has nothing to point to but her hair",
+     "quote": "She'd have thrown it back."
+    },
+    {
+     "severity": "minor",
+     "what": "Contradicts the line before it, and 'she asked' is out of time",
+     "quote": "She told him without being asked"
+    }
+   ]
+  },
+  {
+   "chapter": 53,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: nobody was eating",
+     "quote": "They were all looking at him, and nobody chewed"
+    }
+   ]
+  },
+  {
+   "chapter": 54,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Named feeling",
+     "quote": "he had never felt such a fool in his life"
+    }
+   ]
+  },
+  {
+   "chapter": 55,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 56,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: she is at the table with her chin on her fist, then on her heels; joy now reads as weeping",
+     "quote": "She sat back on her heels, and her whole face shook."
+    },
+    {
+     "severity": "minor",
+     "what": "Ivo isn't named and the second sentence doesn't parse",
+     "quote": "\"He's in the ship,\" said Rusk. \"It's all of those."
+    }
+   ]
+  },
+  {
+   "chapter": 57,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 58,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Named feelings",
+     "quote": "It was sick to its stomach with fright"
+    },
+    {
+     "severity": "minor",
+     "what": "Named state",
+     "quote": "\"Here they come,\" said somebody wearily."
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 60,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: he hasn't spoken, so there is no voice to raise",
+     "quote": "He hadn't raised his voice. He was looking at her, with his head on one side."
+    },
+    {
+     "severity": "minor",
+     "what": "New section; 'he' is Harrow, the last 'he' was Rusk",
+     "quote": "The light was going when he stood up."
+    },
+    {
+     "severity": "minor",
+     "what": "That these are the Alphas comes four lines later",
+     "quote": "Nine or ten of them could still stand, and they all came."
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'He' is Harrow, not named in the scene",
+     "quote": "then he'd have seen the fires go out"
+    },
+    {
+     "severity": "minor",
+     "what": "'He' is Rusk, straight after Alder and the cook",
+     "quote": "He had a place in the line between a miner and the boy"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Doesn't parse",
+     "quote": "A man in a hay cart hat"
+    },
+    {
+     "severity": "minor",
+     "what": "Named state",
+     "quote": "He seemed to be honestly interested."
+    }
+   ]
+  },
+  {
+   "chapter": 63,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The cutter is 'the man in the gloves' everywhere else",
+     "quote": "The boy in the gloves had put his head on one side."
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Rusk is seen from outside, in his own point of view",
+     "quote": "There was one person walking down it."
+    },
+    {
+     "severity": "minor",
+     "what": "Slips inside Harrow; 'he' last meant Rusk",
+     "quote": "He'd felt it stop. He fell forward"
+    },
+    {
+     "severity": "minor",
+     "what": "'They' swaps from Three Barns to the ring",
+     "quote": "They were stuck, up against a wall of shields."
+    }
+   ]
+  },
+  {
+   "chapter": 65,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Changed line: Sim has no teeth (51) and no front teeth (65), and it is the second 'He was ...ing' in a row",
+     "quote": "He was chewing his lip."
+    },
+    {
+     "severity": "minor",
+     "what": "Hard to follow which pile was paid when",
+     "quote": "He gave me two piles for it."
+    }
+   ]
+  }
+ ]
+}

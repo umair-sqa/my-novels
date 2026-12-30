@@ -1,6 +1,8 @@
 # Findings, Book 1
 
-Three runs, all on 2026-12-30. **The newest is at the bottom, and where two runs disagree, the newest one holds.** The states are explained in [README.md](README.md), section 4.
+Four runs, all on 2026-12-30. **The newest is at the bottom, and where two runs disagree, the newest one holds.** The states are explained in [README.md](README.md), section 4.
+
+**This file is the history.** Where each problem stands now is in [findings.json](findings.json), which is the authority, and in [11-FINDINGS-REGISTER.md](11-FINDINGS-REGISTER.md), which is made from it. The word in a "State" column below is what was said at the time. If this file and the register name different IDs, the gate stops.
 
 **How it was done.** One Claude did every pass in turn. About fifty chapters were read again in full, and all hundred were searched. That isn't an independent review, and it says so in NWW-CLR-001. The fixes are in new second versions of 37 chapters. No first version was edited.
 
@@ -8,7 +10,7 @@ Three runs, all on 2026-12-30. **The newest is at the bottom, and where two runs
 
 # First run
 
-In this run "Closed" was set by the writer. From the third run on, that isn't allowed.
+In this run "Closed" was set by the writer. From the third run on, that isn't allowed. In the fourth run a reader who hadn't fixed anything went through all 31 rows that the writer had closed here and in the second run. 27 held up. What came of the other four is at the bottom.
 
 ## Fixed and verified
 
@@ -189,6 +191,79 @@ They are all Claude, each in a session of its own. See section 8 of [README.md](
 
 The other minors are in [signoffs.json](signoffs.json), beside the chapter they belong to.
 
+## Fourth run: a third review, a cold read and a handoff, 2026-12-30
+
+Umair sent a review of the pull request that put Book 1 on hold. While its points were being dealt with, he posted a handoff there: mend the review system first, keep `11-REVISION/` byte for byte, and bring any change to the prose as a proposal.
+
+| Step | Who | Result |
+|---|---|---|
+| Chapters 1 to 30 read cold, in the exact text that is locked | Readers 23 and 24 | **8.5 and 8.5.** Neither would have stopped. Both saw some project notes in their session, and set them aside. Six serious notes, below |
+| The 31 rows that the writer had ruled on alone (28 Closed, 3 Partly) | Reader 26 | 27 hold. Three are still partly there. **One was false: NWW-STY-001** |
+| Corrections to 90 chapters | The writer | Written before the handoff came. **Not in the book.** They are in [PROPOSED-REVISION](../PROPOSED-REVISION/README.md) |
+| Those corrections read | Readers 25 and 27 to 32 | Each file passed in its exact words. Arc 2 whole: 8. Arc 3 whole: 8.3 |
+| The scripts and the notes | Auditor 33 | Fooled the first version of the new gate in four ways, and found about twenty mistakes in the notes |
+| The rebuilt scripts and the notes | Auditor 34 | Seven of the ten system and notes findings are fixed. Fooled the gate again: a report only had to exist, a wrongly typed scope stopped nothing, and a later "no" didn't count. All of that is refused now |
+| Those last repairs | Auditor 35 | Found eight more ways past it, most of them odd records. The twelve corrections to the notes hold |
+| The same again | Auditor 36 | Found five more. The gate now stops at any record that isn't filled in exactly as agreed, so an odd one can't be passed over. **The writer ran the auditors' own break tests again, and nobody else has looked at this last repair** |
+
+### Where the current text stands
+
+**Everything is held.** Three serious findings touch the whole book, two touch Arc 1, and six touch a few chapters each. The list is in [11-FINDINGS-REGISTER.md](11-FINDINGS-REGISTER.md), and it is made from [findings.json](findings.json), which is the authority.
+
+### Rulings that were taken back
+
+The third run closed findings or made them smaller. That takes an independent reader who says so. Five of those had nothing like that behind them, only "partly" or a count, so they are serious again.
+
+| ID | Third run | Now | Why |
+|---|---|---|---|
+| NWW-STY-001 | Closed by the writer | **Major**, a fix is proposed | Reader 26 counted about 75 places |
+| NWW-STY-002 | Minor, "by Reader 14" | **Major** | Reader 14 lists it as a habit and gives no severity |
+| NWW-STY-003 | Minor, "counted" | **Major**, partly fixed | Nobody ruled on it |
+| NWW-STY-005 | Minor, "by Reader 13" | **Major**, partly fixed | Reader 13 wrote "partly" |
+| NWW-PAC-005 | Minor, "by Reader 13" | **Major**, for Umair to accept or not | The same. He approved the arc, and a late first rise isn't a fault in itself |
+| NWW-PAC-002 | Closed, by Reader 14 | **Major**, partly fixed | Reader 14 says that the sag is gone, and in the table, that 45 to 50 "repeat one shape", partly. One of those had been left out |
+| NWW-CHR-008 | Minor, by Reader 16 | **Major** again, a fix is proposed | Reader 23 found it cold, and the newer reader holds |
+| NWW-CON-004 | Closed by the writer | Minor, accepted | Reader 26: partly. A fortnight in the hold for 22 miles of water |
+| NWW-CON-014 | Closed | Holds | Reader 26 agrees with Reader 13 |
+
+### New findings about the book
+
+| ID | Chapter | Severity | What is wrong in the current text | State |
+|---|---|---|---|---|
+| NWW-CON-032 | 13 | Major | The break-in isn't needed. Pym has offered him a bed beside the books | Fix proposed |
+| NWW-CON-033 | 16 | Major | The next raid happens to be on the back of the page he is tearing out | Fix proposed |
+| NWW-CLR-004 | 28 | Major | Twice in the fight you can't tell who "he" is | Fix proposed |
+| NWW-STY-007 | 19 to 30 | Major | "He'd got" and "had got" take over the narration | Fix proposed, about half |
+| NWW-CHR-019 | All | Minor | Too many people in the hills talk alike | Accepted for now, for Arc 4 |
+
+### Findings about the review system
+
+| ID | Severity | What was wrong | What was done |
+|---|---|---|---|
+| NWW-PKG-001 | **Blocker** | The gate never read the findings | It reads the register and stops if it is missing, if an ID is in it twice, if this file and the register name different IDs, if a field or the evidence is missing, or if a serious finding is unsettled anywhere it applies. To settle one, the reader's own report has to say that it is gone, in words that the register quotes |
+| NWW-PKG-002 | **Blocker** | `check_book.py --write` wrote into `11-REVISION/` | The checker only reads. `build_book.py` writes elsewhere, and compares every protected file before and after. `protected.sha256` holds their hashes |
+| NWW-PKG-003 | Major | "0 problems" sounded like the whole contract | [README.md](README.md), section 3, lists what no script checks |
+| NWW-PKG-004 | Major | Two names were taken for two sessions | An alias of the writer's session is refused, and the reader's report has to agree. No session IDs were kept, so the gate prints "independence unverified". None were made up |
+| NWW-PKG-005 | Major | Three kinds of yes had one name | Mechanical pass, AI editorial pass, outside acceptance and author's approval are four lines with four kinds of evidence |
+| NWW-PKG-006 | Major | The notes ask for four kinds of review, a read of the whole arc and a state update, and the gate asked for none of them | [arc-reviews.json](arc-reviews.json) says what there is. Arc 1 has no character review or development report that anybody can open, and it was locked all the same |
+
+### Findings about the plan
+
+| ID | Severity | What was wrong | State |
+|---|---|---|---|
+| NWW-MEC-011 | **Blocker** for Arc 6 | The One Howl has no rules | A proposal: [01](01-WORLD-MECHANICS.md), section 13 |
+| NWW-MEC-012 | Major for Arc 7 | Two empires without a name | A proposal: [04B](04B-THE-OTHER-EMPIRES.md) |
+| NWW-CON-030 | Minor | No weekday to count from, and no word on how long the year is | Fixed: [01B](01B-TIME-TRAVEL-MONEY.md) |
+| NWW-REV-010 | Major | The clue table had SET-23 twice, letters nobody explained and empty cells | Fixed: [05](05-REVELATION-MATRIX.md), with a list of IDs that have changed |
+| NWW-CON-031 | Major | 175 nameless rows of the ledger looked like people whom somebody had checked | Fixed: each row in [08B](08B-LEDGER-OF-THE-204.md) is named, seen or counted. No names were made up |
+| NWW-MEC-013 | Minor | "At 81" read like a chapter. It is Pell's age (64) | Fixed: [01](01-WORLD-MECHANICS.md) |
+| NWW-CHR-015 | Major for Arc 4 | Rusk's planned turning points test one thing | A proposal: [10](10-DEVELOPMENT-AND-POWER.md), section 4 |
+| NWW-CHR-016 | Major for Arc 4 | Sorrel is never given power | A proposal: the same, section 6 |
+| NWW-CHR-017 | Major for Arc 4 | Una Birk has nothing at stake | A proposal: the same, section 5 |
+| NWW-CHR-018 | Major for Arc 4 | Odran is only somebody who is waiting to lose the argument | A proposal: [04](04-ANTAGONISTS-AND-FACTIONS.md), under Odran |
+
+What each old editorial finding looks like in the current text, and what could be done about it, is in [15-EDITORIAL-REMEDIES.md](15-EDITORIAL-REMEDIES.md).
+
 ## How to add one
 
-ID, chapter, severity, the words from the text, why a reader would mind, and what you would do about it in one line. Never edit somebody else's finding. Add a line under it.
+ID, chapter, severity, the words from the text, why a reader would mind, and what you would do about it in one line. Never edit somebody else's finding. Add a line under it. The register comes first: put it in [findings.json](findings.json) with every field, then tell the story here, then run `tools/build_book.py`.

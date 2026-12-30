@@ -9,7 +9,7 @@ Nobody here waits for Rusk to turn up. Each of them wants something, is already 
 | Of the whole series | **Odran** of Meridian | His seal is in 15. His envoy is in 74 to 98. In person from Arc 5 |
 | Of Book 1 | **Brannoc** | Orders in Arc 1, reach in Arc 2, in person in Arc 3 |
 | Of an arc | 1: **Sorrel**, an honest hunter, and **Berrand**. 2: **Lord Harrow**. 3: Brannoc. 4: the fleet, and two Kings who won't share a left flank. 5: comfort. 6: Odran. 7: the hunger lords. 8: three Emperors, then Odran. 9: Odran |
-| Political | The six Lords who knelt again. Free Kings who would sell each other. The two other Emperors |
+| Political | The six Lords who knelt again. Free Kings who would sell each other. The two other Emperors, who are in [04B](04B-THE-OTHER-EMPIRES.md) |
 | Of ideas | **Madam Tell** and Odran: nobody should be lonely, so nobody should be let out. Brannoc: it is one in a hundred |
 | The system | The King's law on strays, the duty, the register, the sledges, tight oaths and the thinning. It works without a villain |
 | The world | Winter, hunger, the sea, a crowd |
@@ -41,6 +41,52 @@ Nobody here waits for Rusk to turn up. Each of them wants something, is already 
 | **Arc 9** | Governs the world. It goes thin under him | People who are asked, and may refuse | |
 
 **He mustn't become a fool or a brute in Book 3.** In Arc 9 he is still courteous, and he is horrified by what he is doing, and he can't put it down. That is Brannoc's roof again, with the whole world on the strings.
+
+### What he believes, in his own order
+
+**From here to "How he is beaten" is a proposal (kind D), except where a chapter is given. Umair hasn't seen it.** "Bonds given freely are better" beats him once, in Arc 9, in one place. If it beats him in every argument before that, he is only somebody who is waiting to be told. So he has to have a real answer.
+
+1. **Free to choose means free to be left out.** Every free country has strays in it. His hasn't.
+2. **Consent is a thing for people who have had breakfast.** Ask a starving man if he'd like to be sworn and he will say yes. So somebody always decides who is hungry when he is asked. Odran would sooner that it was him, and that he said so.
+3. **A bond with a way out in it isn't one.** His father's pack let anybody go who wanted to. In the third winter they all wanted to.
+4. **Someone has to be the one who pays.** He thinks that it should be everybody, a little, and for ever, and not a few, to death, every thirty years.
+5. **He could be wrong.** He has said to his doctors what would make him stop: if a country without oaths gets through ten winters without a war. Nobody has ever shown him one. Rusk's town is one winter old.
+
+**Where he is right and Rusk has no answer:** number 2. Rusk's own town in Arc 7 feeds people first and doesn't ask for anything, and half of them stay because of the soup. He knows it.
+
+### What it has cost him
+
+| What | When |
+|---|---|
+| **His own wife's pack.** They wouldn't swear, and he had promised that nobody would be made an exception. She went back to them. He hasn't spoken of it since, and there is a second chair at his table | The seventh war, more than thirty years ago |
+| **Music.** He was going to be a flute player. He plays for a quarter of an hour each night, and stops in the middle if somebody knocks | Always |
+| **He takes no more than he asks.** He eats what the granary gives out. He is thinned himself on Oath Days, and he has had it measured | Every year |
+| **The truth.** He has the figures in a drawer (planned for Arc 5). It is the one thing that he has kept from people who trust him, and it is what makes him dangerous. Everything else he does is done in the open | Eleven years |
+
+### People who prefer him, and aren't fools
+
+| Who | Why |
+|---|---|
+| **Ivo**, 15 | He was fed, taught and never once hit. "What did yours do for me?" |
+| **One of the twenty-two of Oldroot who stay**, a schoolteacher. No name yet | She was a girl at Oldroot, and she wanted to teach. There are sixty children in her class, and none of them has ever been hungry. She knows about the thinning. She has worked it out herself, and she has decided that it is worth it. She is one of those who stay |
+| **The doctor** who counts the thinning for him | She thinks that he'll mend it. She has seen what there was before |
+| **A corporal** who was a free King's man and changed sides | His King sold the grain in a bad year. Odran's people came over the border with carts |
+| **A third of the people that the One Howl sets free** | In Arc 7 they line up to swear to him again, with their eyes open. Rusk stands across the road and watches the queue. Nobody is making them |
+
+### What he wins, and keeps
+
+He has to win things that aren't undone in the next arc.
+
+| Arc | What he wins | It stays won because |
+|---|---|---|
+| 4 | The two eastern ports of Carrow, and most of the winter grain | He feeds them. When the truce comes they ask him not to leave |
+| 5 | Twenty-two of Rusk's own people, by having been kind to them | It is true |
+| 6 | He is the only one who understands what happened that night | He was at the other end of it |
+| 7 | The peace. While the free towns settle scores, nobody starves where he is | He started baking the next morning |
+| 8 | The war | Nobody saves it. The town is lost, and so is Soot |
+| 9 | He governs for a season, and for most people it is quieter than before | It thins them. That is the only reason he loses |
+
+**How he is beaten.** Not by an argument, and not by love. He asked people who couldn't refuse, and so he never found out how many would have said yes. In Arc 9 somebody asks, and it turns out to be enough. He works out the sum before anyone else does. He is nearly glad.
 
 ## Brannoc
 
@@ -75,7 +121,7 @@ Each arc of Book 2 has to use at least two of these.
 | Did | 31 villages. The straps for Oldroot, though he had a cold that week |
 | On Oath Day | He knew that Rusk was in the laundry basket, let it go by, and told the guards that he had looked under the lid (89, 90). At the Breath he took off his shoe and didn't kneel (93). He stabbed the King from behind while Rusk was holding him (96) |
 | Off the page in Book 2 | Walks with Harris and the red books. Oldroot and the tree first. Then the villages, in order. In some they shut the door. In one they make him stay the winter |
-| Comes back | Arc 7, at Oldroot, with one book left. He is the first person to tell Rusk that the tree is warm |
+| Comes back | Arc 7, at Oldroot, with one book left. He puts his hand on the tree, and says aloud what the people of Oldroot take for granted: that it is warm |
 
 ## Madam Tell
 

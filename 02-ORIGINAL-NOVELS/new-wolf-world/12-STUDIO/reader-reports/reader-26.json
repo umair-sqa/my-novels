@@ -1,0 +1,252 @@
+{
+ "rulings": [
+  {
+   "id": "NWW-CON-001",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "He had shaved off a beard, and not long ago. His chin was as white as an egg. Ansel had an idea that he ought to know him, and couldn't get hold of the end of it.",
+   "chapter": 5,
+   "why": "Shaved beard, scarf and half-recognition are planted in 5; Rusk joins the officer to the bearded guest by the fire in 99, and 85 backs it up."
+  },
+  {
+   "id": "NWW-CON-002",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "Gilbert Aske, of Thornby. He's a cooper.",
+   "chapter": 93,
+   "why": "The cooper is Gil in 92, 93, 94, 95 and 100. Jem is named only in 3, 24 and 25, always as Ketta's brother."
+  },
+  {
+   "id": "NWW-CON-003",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "It was getting on for three, on the longest day.",
+   "chapter": 96,
+   "why": "Not the 'little after one' the log says, but later still, so noon plus four hundred-odd names now fits."
+  },
+  {
+   "id": "NWW-CON-004",
+   "verdict": "PARTLY",
+   "severity_now": "minor",
+   "quote": "It had been a farmer's wife, from over this way, who had been a fortnight in the hold of a boat.",
+   "chapter": 81,
+   "why": "Two months is gone, but a fortnight is still very long for 22 miles with the lights in view (84), and nothing in 81 or 84 explains it. The only help is 93, where the ship 'lies off, at the quarantine'."
+  },
+  {
+   "id": "NWW-CON-005",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "He'd got a cough, and he was sure he wouldn't make old bones. He made sixty-one.",
+   "chapter": 84,
+   "why": "Brannoc is 58 with 26 years on the throne, so King at 32; a father who lived to 61 fits."
+  },
+  {
+   "id": "NWW-CHR-001",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "\"That's Rose's,\" said Rusk. \"She was twelve. She went over the water. It said *Sound*. She'd be twenty.\"",
+   "chapter": 78,
+   "why": "A real scene: the small loom, the parents' hands, 'dropped one in ten'. 100 follows up: 'Bettany had asked him twice how far it was.'"
+  },
+  {
+   "id": "NWW-MEC-001",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "He was ten times as strong as Rusk was",
+   "chapter": 49,
+   "why": "Inside the 8 to 12 range. No other chapter gives a different ratio."
+  },
+  {
+   "id": "NWW-MEC-002",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "Put four of him in a sack, and you'd still not have the King.",
+   "chapter": 66,
+   "why": "Four Harrows now fall short of a King, which agrees with 4 or 5."
+  },
+  {
+   "id": "NWW-MEC-003",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "He's got a hundred and fifty for my one.",
+   "chapter": 84,
+   "why": "60 million to 400,000 is exactly 150; both figures are in the same scene."
+  },
+  {
+   "id": "NWW-REV-001",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "There's no such thing as violet, of course",
+   "chapter": 10,
+   "why": "The rhyme runs through all seven colours and lands on violet; it comes back in 81 with the hostages and 'the same on every coast'."
+  },
+  {
+   "id": "NWW-REV-002",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "There's two more of them, off the edge of the table. I try not to think about those.",
+   "chapter": 84,
+   "why": "Said plainly beside Meridian. It is one line, and the word 'empire' isn't used, but a reader now knows there are three."
+  },
+  {
+   "id": "NWW-CLR-002",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "The boy had a child's mitten on, a small grey one, pulled down over two of his fingers. He didn't seem to know that it was there.",
+   "chapter": 42,
+   "why": "Seen well before 74, and paid off in 74, 79, 91 and 92."
+  },
+  {
+   "id": "NWW-STY-001",
+   "verdict": "STILL THERE",
+   "severity_now": "major",
+   "quote": "He was sorry about it.",
+   "chapter": 10,
+   "why": "I read 48 chapters whole (1-34, 42, 49, 66, 78, 81, 84, 92-96, 98-100) and count about 39 plain namings in narration; a word search of the other 52 adds about 37 more. They are not idioms or speech: 'she said crossly' (27), 'He was enjoying it' (49), 'She was amused' (81), 'He looked puzzled' (92), 'with deep satisfaction' (95), 'He looked mildly surprised' (96), 'She was quite put out' (100). The log's 'each one is a body or an act now' is false."
+  },
+  {
+   "id": "NWW-CON-011",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "*68. Marrit. 61 years. To Lodd. Sound.*",
+   "chapter": 15,
+   "why": "68 to 112 is 45, and the ships run on from 113. In 24 he is past forty when he reaches 112."
+  },
+  {
+   "id": "NWW-CON-012",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "He drew it out, and sniffed it, and looked at the sock that had come with it.",
+   "chapter": 20,
+   "why": "Every pair is banged out and searched. Sorrel sees the soldier skip this one, and owns it in 28: 'I let you go, to see which road you'd take.'"
+  },
+  {
+   "id": "NWW-CON-013",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "\"He says there were two of you.\"",
+   "chapter": 19,
+   "why": "Harris gives up the lad who drew the water (18), the stair guard gives up both (19), and the question about the other one brings Rusk out."
+  },
+  {
+   "id": "NWW-CON-014",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "They had stopped on the end of a blanket, with a black hole in it, about nine feet off.",
+   "chapter": 18,
+   "why": "Better than the log's 'Partly'. No interruption is left: she looks straight at them, says 'Rags' and walks off, and admits it in 28. What remains is only that her reason for sparing them there, then rounding up every stray, is never said."
+  },
+  {
+   "id": "NWW-MEC-006",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "It's got to come up through your Alpha. There'd have to be somebody.",
+   "chapter": 9,
+   "why": "The rule broken in 29 and the middle shape ('It costs as much as the other two put together') are both in 9; something big shifts 'underneath the boards' in 20."
+  },
+  {
+   "id": "NWW-CON-015",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "One old man had gone on about it, on a ridge above Grayle. Rusk had thought that he was a bad loser.",
+   "chapter": 9,
+   "why": "In 1 he has been a wolf from two o'clock until just before a bell at 4:49, so under three hours, and in 9 he remembers being told."
+  },
+  {
+   "id": "NWW-CON-016",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "You could walk to Tolbridge in three days.",
+   "chapter": 9,
+   "why": "Out on the ninth morning, in on the eleventh day. The older tracks are accounted for in 10: 'his tents went up first'."
+  },
+  {
+   "id": "NWW-CON-017",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "There's a man takes the bread up to that camp. He'll carry anybody that'll listen to him.",
+   "chapter": 23,
+   "why": "Her lift and her source (the crossroads) are given, and the return over the bridge is told, with 'North' written down."
+  },
+  {
+   "id": "NWW-CON-018",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "There's a sheep bridge, up where the river's narrow.",
+   "chapter": 27,
+   "why": "Eight miles in four hours, or six with Marl, is possible, and there is now a crossing. It is only planned, never shown: neither Marl nor Teck mentions the bridge afterwards."
+  },
+  {
+   "id": "NWW-MEC-007",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "She put down two at every one, and she took up two.",
+   "chapter": 28,
+   "why": "Relays at each watch-house, plus the sledge."
+  },
+  {
+   "id": "NWW-CON-019",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "There's four places over, on your sledges.",
+   "chapter": 30,
+   "why": "344 places against 340 people. The villagers' eyes are 'red mostly, with an orange here and there'."
+  },
+  {
+   "id": "NWW-REV-005",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "\"It was me,\" he said. \"It came in a box. I had it on my back for four days.",
+   "chapter": 34,
+   "why": "He holds it back at the wall in 30 (*I had it on my back.*), says it to the whole barn in 34, and Coll answers with his own fault."
+  },
+  {
+   "id": "NWW-PAC-004",
+   "verdict": "PARTLY",
+   "severity_now": "minor",
+   "quote": "He began to walk up the lane in his head. The top house, with Marrit and Jenet in it. The weavers, across the well.",
+   "chapter": 28,
+   "why": "The refusals now have different reasons (16: not his people; 21: nobody would believe him) and the wording differs. But there are still two full refusals before 22, and 14, 20 and 28 are still three endurance scenes run on the same device, the walk up the lane and names that fail him."
+  },
+  {
+   "id": "NWW-CHR-005",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "*Ivo, 6. Sound. Cries.* He'd be fourteen. He was down that road, if he was anywhere.",
+   "chapter": 22,
+   "why": "The price of turning north is on the page at the moment he turns, and Teck has 'Somebody could hold on to them'."
+  },
+  {
+   "id": "NWW-CHR-006",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "I'd just like it if somebody told him I've still got the pea.",
+   "chapter": 25,
+   "why": "The vanished pea and Jem are in 3; 25 says 'Nobody had said yes, in all of this', and Dunn says the whole lane felt her shock."
+  },
+  {
+   "id": "NWW-CLR-003",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "\"I'll do the hatch, sir,\" said Teck's voice, up above.",
+   "chapter": 14,
+   "why": "All three are clear: the hatch in 14, the guard who finds the cat in 15, and in 17 the word that 'went off in there like a stick along a railing'."
+  },
+  {
+   "id": "NWW-CON-020",
+   "verdict": "GONE",
+   "severity_now": "none",
+   "quote": "It snowed for seven days.",
+   "chapter": 8,
+   "why": "The slips I can identify are right: seven days of snow and the ninth morning, the chair refused in 6, Berrand's money spent only in 13, the eye that opens in 29. One like them survives outside the listed chapters: 27 goes from the first night to 'It got light, and it got dark, and it was light again', yet calls it the twentieth day. That makes it the twenty-first."
+  },
+  {
+   "id": "NWW-STY-004",
+   "verdict": "PARTLY",
+   "severity_now": "minor",
+   "quote": "The clerk says that the thing must have got tangled up.",
+   "chapter": 18,
+   "why": "In 3 to 30, 'quite' is down to 14 and 'you could see' to 8, and stiff 'that' in speech is rare but clusters in 18 and 20. Thirteen of 28 chapters still end on speech (3, 6, 7, 8, 10, 11, 16, 17, 19, 20, 23, 24, 30). Comparisons still run at about 3.5 per thousand words, over 5 in 4 and 27."
+  }
+ ]
+}

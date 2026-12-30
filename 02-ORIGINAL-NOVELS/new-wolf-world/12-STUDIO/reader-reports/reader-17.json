@@ -1,0 +1,199 @@
+{
+ "reader": "reader-17",
+ "chapters": [
+  {
+   "chapter": 39,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "One 'It wasn't X. It was Y' turn is cut; another is left in the same chapter.",
+     "quote": "It wasn't a shout. It was a hundred and thirty people all losing their footing at the same time."
+    }
+   ]
+  },
+  {
+   "chapter": 47,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 51,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 56,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 57,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 59,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 60,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New. The King's spears stand in the gap and are never sent back, yet 61 has the strays leave behind that wall with four sledges in the night. Add a horn that calls them off.",
+     "quote": "They stood there, all along it, looking at the mud"
+    }
+   ]
+  },
+  {
+   "chapter": 61,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New name clash. The boy is eleven and is now Davy Pike; six chapters later Una Birk gives up 'our Davy', also eleven, who matters to Chapter 95. Rename the boy (Wilf Pike).",
+     "quote": "\"I'll have a go,\" said Davy Pike, the boy who'd left the gate open."
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Half mended: 'all thirteen' is gone, but thirteen is still the count later in the chapter, and Three Barns has been off the wall since first light (64), which leaves twelve.",
+     "quote": "There were thirteen ropes, or there had been."
+    }
+   ]
+  },
+  {
+   "chapter": 64,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 65,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New. Twenty men who can run are given three weeks for a road that a blind man, a pony and Marl are nearly done with on the ninth day (70), and the villages walk in nine days (88). Say 'ten days'.",
+     "quote": "We'll be there in three weeks, and we'll knock."
+    }
+   ]
+  },
+  {
+   "chapter": 67,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 68,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 69,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 73,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Contract turn left in.",
+     "quote": "It wasn't part of the tune. It was what you did at the end of it"
+    }
+   ]
+  },
+  {
+   "chapter": 76,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 78,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 83,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 86,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 88,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 90,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "New. Sorrel was put in charge of Rusk (87). Nine hours after he gets out she walks the King's clerk past the footman, and nobody asks her where her prisoner is. Take her out by the kitchens, or have the footman ask.",
+     "quote": "Sorrel had walked him out by the front door, at six, on her arm, in his good black."
+    }
+   ]
+  },
+  {
+   "chapter": 91,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 95,
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Only half mended. Rusk has his back turned and gets Gil's part later over a pie; how he hears Berrand by the fountain is still not said.",
+     "quote": "He must have been at it for some time."
+    }
+   ]
+  },
+  {
+   "chapter": 96,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 98,
+   "verdict": "hold",
+   "open": [
+    {
+     "severity": "major",
+     "what": "New, made by the fix. The plank is already up and the ship is moving away when Rusk tells Lennart that he can get off by it. The refusal is the point of the new lines, and it needs a real way off. Move the offer above 'The ship had begun to move' and have one man still holding the plank.",
+     "quote": "\"You could stop here,\" said Rusk. \"You could get off it. There's a plank.\""
+    },
+    {
+     "severity": "minor",
+     "what": "The tide is still wrong. The day before, the water was low when it got light (91) and high about noon (90), so at the next grey light it is near low again. Cut 'on the top of the tide': an empty ship can go on the ebb.",
+     "quote": "The white ship went out in the small hours, on the top of the tide, with nobody in it."
+    }
+   ]
+  },
+  {
+   "chapter": 99,
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 100,
+   "verdict": "pass",
+   "open": []
+  }
+ ]
+}

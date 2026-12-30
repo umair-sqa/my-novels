@@ -1,8 +1,26 @@
 # Arc Plan
 
-**Status: PROPOSED (Claude, 2026-12-28, last arc reworked 2026-12-30).** Umair has approved the lead and his backstory, the eye colours and an ending about the first World Wolf only, with no white wolf. The rest is not canon until he approves it. He said the One Howl and Rusk's open bond can be decided later, so both are marked OPEN below. The fixed points come from Umair's story book: the ranks, the map, the kinds of conflict, and the lead becoming the first World Wolf at the end.
+**Status: PROPOSED (Claude, 2026-12-28, last arc reworked 2026-12-30).** Umair has approved the lead and his backstory, the eye colours and an ending about the first World Wolf only, with no white wolf. The rest is a plan, and the table just below says where each part of it stands. The fixed points come from Umair's story book: the ranks, the map, the kinds of conflict, and the lead becoming the first World Wolf at the end.
 
 > **2026-12-30:** the rules of power and the clue table below are the first proposal. The current ones are in [World mechanics](12-STUDIO/01-WORLD-MECHANICS.md) and the [Revelation matrix](12-STUDIO/05-REVELATION-MATRIX.md). The arcs, the climb and the count of 204 in this file still hold.
+
+## Where each decision stands
+
+| Decision | State | Who decided | Can it still change? |
+|---|---|---|---|
+| Rusk as the lead, and his backstory | **Settled** | Umair, "Ok sure" | Only if he says so |
+| No white wolf. The end is the first World Wolf | **Settled** | Umair | Only if he says so |
+| Violet eyes first, then sky blue | **Settled** | Umair, "Ok" | Only if he says so |
+| The ranks, the map, the kinds of conflict | **Settled** | Umair's story book | Only if he says so |
+| Arcs 1 to 3 | **Written** | Umair said to write them. The events are in the chapters | By a new version of the chapter |
+| Rules of power 1 to 7 | **Decided** by Claude | He left it to the writers | With a new entry in DECISIONS.md. The current text is in [World mechanics](12-STUDIO/01-WORLD-MECHANICS.md) |
+| Rusk feels people without an oath (rule 8) | **Decided** by Claude, and used since Chapter 31 | The same | It is on the page, so hardly |
+| The One Howl ends Book 2 | **Decided** by Claude. Umair said "later" | The same | Yes, until Arc 6 |
+| How the One Howl works | **Proposed** | Claude. [World mechanics](12-STUDIO/01-WORLD-MECHANICS.md), section 13 | Yes. It isn't settled until Umair says so |
+| The other two empires | **Proposed** | Claude. [04B](12-STUDIO/04B-THE-OTHER-EMPIRES.md) | Yes |
+| Arcs 4 to 9, and the order of the climb | **Planned** | Proposed, and nobody has said yes to it | Yes. Each arc waits for his go-ahead |
+| The count of 204, arc by arc | 45 **written**, 159 **planned** | Claude | The 159, yes. The total is 204 for good |
+| Deaths after Book 1: Marl, Lennart, Odran | **Planned** | Proposed. He has left deaths to the writers | Yes, until the arc is outlined |
 
 ## The story in four sentences
 
@@ -24,7 +42,7 @@ About 350 chapters of about 2,000 words. The story runs four years, from first s
 
 **The Scattering** happens eight years before Chapter 1. It gives Rusk his goal, his wound and his strange gift, and it leads him to every enemy he has in Books 1 and 2.
 
-**The One Howl** ends Book 2. *(OPEN: Umair said "later". Book 1 doesn't depend on it.)* For nine heartbeats, every person on seven continents feels every other person. Everyone alive throws back their head and howls. Then it stops, every oath that was taken by force is broken, and nobody knows why. Every problem in Book 3 comes out of that night:
+**The One Howl** ends Book 2. *(Decided by Claude, and open to change until Arc 6. Umair said "later". A proposal for how it works is in [World mechanics](12-STUDIO/01-WORLD-MECHANICS.md), section 13.)* For nine heartbeats, every person on seven continents feels every other person. Everyone alive throws back their head and howls. Then it stops, every oath that was taken by force is broken, and nobody knows why. Every problem in Book 3 comes out of that night:
 
 | Because of the One Howl | It causes |
 |---|---|
@@ -44,7 +62,7 @@ The story book has the ranks but not how they work. The plot needs these rules, 
 5. **A forced oath leaks.** It holds, but it wears out the people under it. Their glow fades, and in the end they can't shift. The empire calls it the thinning and says it is a sickness. An oath given under a threat counts as forced, whatever the paper says.
 6. **Cutting.** A few trained wolves can cut a bond (canon: it can be severed). It takes minutes, it hurts, and the person is ill for weeks. It can't be done from far away or to a crowd.
 7. **Why nobody is Violet.** Nobody can force enough people, and nobody ever thought of asking. Most people think Violet is a children's story.
-8. **What Rusk can do** *(OPEN: a new power, to be decided before Arc 2 is outlined, because the end of Arc 2 uses it)*. He feels people without an oath. He can carry strength that is freely offered, up to what his body can bear. He can't command anyone, read minds, or shut it off in a crowd. He can't be sworn to anyone.
+8. **What Rusk can do** *(decided by Claude before Arc 2, and used from Chapter 31 on)*. He feels people without an oath. He can carry strength that is freely offered, up to what his body can bear. He can't command anyone, read minds, or shut it off in a crowd. He can't be sworn to anyone.
 
 **Numbers.** The story book leaves Kings and Emperors open. PROPOSED: a King is about 2,000 to 3,000 times a normal human (4 to 5 strong Lords), and an Emperor about 10,000 to 12,000 (4 to 5 Kings). World Wolf gets no number.
 
@@ -181,14 +199,16 @@ Chapter by chapter: [06-FULL-OUTLINE.md](06-FULL-OUTLINE.md).
 
 ## Arc 6. The One Howl (chapters 181 to 215)
 
+> **What Book 1 changed (Claude, 2026-12-30).** Rusk threw his door away in Chapter 64, so in point 1 he can't simply shut himself as he used to. What he can still do is brace, and hold what is coming through him so that it stops with him. That is what makes somebody at the other end fall down. The four things that the howl needs, and what it costs, are in [World mechanics](12-STUDIO/01-WORLD-MECHANICS.md), section 13, as a proposal.
+
 **Because** Odran needs what is wrong with Rusk, he keeps him. **Place:** the Oath Hall in Meridian's capital. **Time:** late summer to autumn.
 
-1. Odran tries to reach through him. Rusk does what he has done for eight years and shuts himself. Every time, somebody bound to Odran collapses.
+1. Odran tries to reach through him. Rusk braces, and lets nothing through. Every time, somebody bound to Odran collapses.
 2. At night Hessa sits on the other side of the door. She tells him what she did at the gate and why she didn't look at him. If she had, she would have stopped.
 3. Sorrel, Marl and a chain of stray carriers have followed him. They plan to kill Odran on the empire's Oath Day.
 4. Odran has thought of that too. The plan fails in front of everyone, and Marl is caught in it.
-5. The oath begins, with a million people in the city. Odran pulls them all through Rusk. His eyes go violet and, for the first time, they hold.
-6. Rusk can shut the door, and the pull will tear apart everyone caught in it. Or he can open it all the way, in every direction, so that nobody is at the centre.
+5. The oath begins, with a million people in the city. Odran pulls them all through Rusk. His eyes go violet and, for the first time, they hold for longer than a breath.
+6. Rusk can brace and stop it dead, and the pull will tear apart everyone caught in it. Or he can open it all the way, in every direction, so that nobody is at the centre.
 7. He is 13 again, on a road in the snow. He howls.
 8. Everyone answers. Everyone alive.
 
@@ -271,7 +291,7 @@ Readers who watched the videos are ahead of everyone in the book. That is the fu
 
 ## Deaths in this plan, for Umair to approve
 
-Rusk's father and eight others at the Scattering (backstory). Brannoc in Arc 3, killed by his own Lords. Marl in Arc 6. Lennart and Odran in Arc 9. 21 of the 204 die before Rusk finds them. Hessa, Ivo, Sorrel, Ketta, Roe, Ulla and the creator live.
+Rusk's father and eight others at the Scattering (backstory). Brannoc in Arc 3, killed by Lord Harrow (written, 96). Marl in Arc 6. Lennart and Odran in Arc 9. 21 of the 204 die before Rusk finds them. Hessa, Ivo, Sorrel, Ketta, Roe, Ulla and the creator live.
 
 ## Harsh review of this plan
 
@@ -295,4 +315,4 @@ Read back as a hostile reviewer. What it found, and what changed:
 
 ## Next step
 
-Umair looks at the Arc 1 outline in [06-FULL-OUTLINE.md](06-FULL-OUTLINE.md). On his yes, the novel gets its own style guide and Chapter 1 is written.
+Book 1 is drafted and on hold. What stops it is in [the findings register](12-STUDIO/11-FINDINGS-REGISTER.md). Arc 4 waits for Umair.

@@ -84,7 +84,7 @@
 
 - **Marl:** Edith's yard, or the road.
 - **Ketta:** Dunn is at home in Grayle, and she has no oath. She hung her ring round his neck when she left (69). Nobody has said if Grayle took its oath up again after the Breath. Her father is in Highmark and can't yet remember her brother's name without help.
-- **Sorrel:** she wants to serve something, and there is nothing left that deserves it. Roe will offer.
+- **Sorrel:** she wants to serve something, and there is nothing left that deserves it. Roe will offer. What that does to her is in [10](10-DEVELOPMENT-AND-POWER.md), section 6.
 - **Coll and the fourteen:** the harvest, or the harbour.
 - **The five Lords:** hold the door for a kingdom that has no King.
 - **Lennart:** forty cutters who trust him, or the one he left half done.
