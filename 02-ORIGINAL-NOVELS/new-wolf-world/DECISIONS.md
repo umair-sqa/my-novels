@@ -10,6 +10,7 @@
 | 2026-12-30 | **No white wolf in this novel.** It ends with the first World Wolf | "No, it's only first world wolf" |
 | 2026-12-30 | **World Wolf eyes:** violet first, then sky blue for good | "Ok" |
 | 2026-12-30 | **Title:** *New Wolf World: The Packless Wolf*, if WebNovel allows it | "Good but need to chk web novel guidelines" |
+| 2026-12-30 | **Style guide:** his chapter writing contract is the rule for every chapter. See [01-STYLE-GUIDE.md](01-STYLE-GUIDE.md) | He sent the contract itself |
 
 ## Title check (2026-12-30)
 
@@ -26,7 +27,7 @@
 | **The One Howl** and **Rusk feeling people without an oath.** Umair, 2026-12-30: "Does not matter, later" | Before Arc 2 is outlined. Arc 1 works either way |
 | **The reworked last arc.** With the white wolf gone, Odran is the last enemy. See Arcs 8 and 9 in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md) | Before Book 3. It can change until then |
 | **Deaths** after the backstory: Brannoc, Marl, Lennart, Odran | Before each arc is outlined |
-| **The Arc 1 outline** in [06-FULL-OUTLINE.md](06-FULL-OUTLINE.md) | Before Chapter 1 |
+| **The Arc 1 outline** in [06-FULL-OUTLINE.md](06-FULL-OUTLINE.md). He sent the contract when asked whether to draft Chapter 1 from it, so Chapter 1 is drafted. He hasn't commented on the other 29 | Before Chapter 2 |
 
 ## Defaults used in the plan
 

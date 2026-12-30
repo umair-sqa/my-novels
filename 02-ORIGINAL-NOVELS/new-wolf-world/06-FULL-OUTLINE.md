@@ -1,6 +1,6 @@
 # Full Outline
 
-**Status: PROPOSED (Claude, 2026-12-30).** Only Arc 1 is broken into chapters. The other arcs are in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md). No chapter is written before Umair approves this outline.
+**Status: PROPOSED (Claude, 2026-12-30).** Only Arc 1 is broken into chapters. The other arcs are in [05-STORY-STRUCTURE.md](05-STORY-STRUCTURE.md). Umair asked for Chapter 1 on 2026-12-30, and it is drafted in [11-REVISION](11-REVISION/CHAPTER-0001-draft-v1.md).
 
 ## Arc 1: The Stray
 
