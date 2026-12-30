@@ -18,3 +18,9 @@ M02: South Gate register, signed in with a shaking hand and signed out in steady
 
 ## Chapter 3 motif evidence
 M02: loss form, clinic note, notebook of mundane entries. M03: moon as "market days" code. M04: Tadayoshi's table measurement carried in string. M05: cold washroom and cold hands against the warmth of home and clinic lamp. Red eye in the mirror as a recurring image.
+
+## Chapter 4 motif evidence
+M01: the wooden sword as benchmark (splinter, welt). M02: notebook of "market prices"; the register signed out and back in; the roster notice. M03: output rises toward the full moon and sags after. M04: tea smell, shogi click on Moon #2 (four breaths), the cracker. M05: cold dew and rain against the warm chambers and Tadayoshi's veranda.
+
+## Chapter 5 motif evidence
+M01: the granary wall time as benchmark. M02: the written statements, the register copy, the transfer book. M03: penciled moons on the wing calendar, "two days off". M04: Tadayoshi's tea in Kaito's mind when he refuses to name him. M05: warm drill shed against the cold wing.

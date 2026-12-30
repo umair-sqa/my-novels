@@ -174,3 +174,13 @@ South Gate of the training reserve: chain fence taller than two men, a hut with 
 
 ## Chapter 3 world additions (Agent 07)
 Medical Corps clinic: low building behind the Hokage's offices; practitioners keep short written findings. Lost shinobi kit is charged against stipend in small deductions; the armoury issues replacements; a practice blade stands in meanwhile. Observed body effects (Kaito only): slow resting pulse, raised temperature after a moon, heavy hunger, healing of a shallow cut in about a minute, hearing through packed earth, strength exceeding fine control. No rule about eyes, silver or plants is established.
+
+## Author-review flags (open)
+* AF-01 (Ch3): human-form eye flash shown as flat crimson, no tomoe, no black sclera, in contrast to the shifted look in D05. Awaiting author confirmation.
+
+## Chapter 4 world additions (Agent 07)
+Silver: a plain ring held to skin and tongue for an hour, worn three days: no effect (Kaito only). Output tracks the lunar phase (stronger approaching full, sagging after). Partial shift: nails to claws with effort, eyes stay black. Moon #2 spent in a purpose-dug room; Anchor held four breaths. Places: east market silversmith, district granary wall, dry stream bed behind the district, timber seller. Shelter now: old room plus two chambers west, bar-and-plank inner door, second vent under the woodpile.
+* AF-02: shelter extended by hand digging, no new ability. AF-03: claws on Day 20 may be earlier than D04's "once controlled". Awaiting author confirmation.
+
+## Chapter 5 world additions (Agent 07)
+Plant effect (Kaito only): a bitter root sold at the east market for liniments gives a short surge of senses and strength, followed by sickness, shaking and a lost day. No dose or preparation stated. Review: officers with cell access must give written reasons for sign-outs beyond the district boundary. Custody wing: heavy door, short stair, long corridor, cells on the left, hanging lamp at the night desk, clerks pencil full moons on the calendar. Genzō held alone in cell nine, three bowls a day.

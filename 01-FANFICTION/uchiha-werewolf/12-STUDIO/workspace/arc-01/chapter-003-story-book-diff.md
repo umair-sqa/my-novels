@@ -42,5 +42,8 @@ Closed: LOOP-02 (sword filed), LOOP-04 (physician), LOOP-08 (wall sound), LOOP-1
 | 09 templates | UNCHANGED—CHECKED | |
 | 10 ledger | UPDATED | Ch3 observations |
 
+## 8b. Author-review flag
+AF-01: Ch3 depicts the eye flash in human form as flat crimson iris, round pupil, no tomoe, no black sclera. Section `01` (D05) describes only the shifted look (crimson iris, gold/blue tomoe, black sclera). Treated as a partial flash that precedes the shifted look. Needs author confirmation; if the flash should carry tomoe or black sclera, Ch3 and the R02 plan need a small revision.
+
 ## 9. Synchronization gate
 All boxes checked. **Readiness: READY.** Verified by same-session pass, 30 December 2026.

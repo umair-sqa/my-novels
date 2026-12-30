@@ -21,3 +21,5 @@ Kaito accepts provisional professional obligations; Masanori's trust remains con
 
 ## Ch3 additions
 Yui Amakawa: professional, cautious. She holds a written clean finding on Kaito and an open invitation to return. Not leverage yet.
+* Ch4: Sōma's trust rises after the bout. Two night officers now gossip about Kaito's speed. Masanori has posted Kaito as junior instructor, raising his visibility.
+* Ch5: Masanori suspects a pattern but accepts a written statement. Kaito refused to name Tadayoshi as cover. First contact Kaito and Genzō through the cell grill.

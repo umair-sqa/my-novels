@@ -59,3 +59,9 @@ Matches section 02.
 
 ## Chapter 3 verified observations
 Kaito: private, measured testing; mundane notes only; holds a doubtful hypothesis (SITUATIONAL). Masanori: protective through procedure (CONFIRMED). Yui: cautious conditional speech, consent first (CONFIRMED). Sōma: eager (CONFIRMED). Matches `02`.
+
+## Chapter 4 verified observations
+Kaito: measured, covert, plausible pretexts (situational). Sōma: real bout, grips lower, asks about leaving (CONFIRMED). Tadayoshi: gentle noticing (CONFIRMED). Masanori: writes the hour (CONFIRMED). Matches `02`.
+
+## Chapter 5 verified observations
+Kaito: delays risk, tests with safeguards, protects Tadayoshi (SITUATIONAL). Masanori: sees patterns, withholds (CONFIRMED). Sōma: covers for him (CONFIRMED). Genzō: blunt, counts by meals (CONFIRMED, first appearance). Matches `02`.

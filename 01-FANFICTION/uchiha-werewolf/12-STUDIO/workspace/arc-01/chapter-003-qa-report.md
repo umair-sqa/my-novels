@@ -16,6 +16,7 @@
 | CON-05 | MINOR | Shelter | Concealment | Scorched beam left visible; the arc brief calls for urgent concealment | Scrub and hang a blanket |
 | CON-06 | MINOR | Mirror scene | Blocking | He "sat on the bath" then "ate standing" | Reorder |
 | CON-07 | NOTE | Clinic | New place | Medical Corps clinic behind the Hokage's offices is a new AU detail | Log in `01` |
+| CON-08 | NOTE (author review) | Mirror scene | `01` Eyes and rank (D05): shifted Uchiha eyes show crimson iris, gold/blue tomoe and black sclera | Ch3 shows a stress-triggered flat crimson iris in human form, with no tomoe and no black sclera. This is read as a partial, unshifted eye flash and matches the arc brief ("mirror crimson when ocular state otherwise normal"), but the rules do not state what an unshifted flash looks like | Author to confirm. No text change |
 
 Eight checks: Timeline (Day 4 to Day 8, dawn spar Day 9): PASS. Physical state: PASS (healing fast and slow pulse, high temperature, hunger consistent with `01`). Inventory and blocking: PASS after CON-04/06. Hard rules: PASS (no transformation, no kill, no Anchor test, no silver or wolfsbane contact, no named source). Knowledge asymmetry: PASS (crimson held as a possible title, not accepted; no rank, no rule, no pack). POV: PASS. Character logic: PASS. Rationality: PASS (tests on himself in private, with mundane notes only).
 

@@ -36,3 +36,5 @@ R01: physical moon schedule seen, meaning unknown; odd sound/pulse only. R07: in
 * R05 clue: Ch2, the first shift overrides even Patient Zero, with a single flicker of the Anchor. Status: CLUE PLANTED.
 * Who knows what after Ch2: Kaito knows he turns into a wolf under the full moon and nothing of rules; nobody else knows. Reader and Kaito equal.
 * Ch3 update: R01 CONFIRMED to Kaito and reader (his own word, "werewolf", no titles). R02 PLANTED: red iris without tomoe, twice; Kaito holds a doubtful "clan eye bleed" label and sets aside the crimson-as-leader telling as a sample of one. R06 mundane healing PLANTED (thumb cut closes). Who knows: Yui saw only normal eyes and no wound.
+* Ch4 update: R02 clue: partial non-ocular shift (claws) with eyes unchanged. R05 clue: Moon #2 overpowers him but the Anchor lasts longer. Silver has no special effect. Output tracks the moon (M03). Nobody else knows.
+* Ch5 update: R05 clue: the plant strengthens briefly and costs heavily, so the telling where it weakens is wrong about the plant. Kaito holds three tellings "like three maps of one river". Nobody else knows his condition. Masanori has only a pattern of sign-outs.
