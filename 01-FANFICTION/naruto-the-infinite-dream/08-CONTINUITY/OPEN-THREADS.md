@@ -4,7 +4,7 @@ Nothing here is approved by implication.
 
 ## Before Arc 1
 
-Settled. See the names and narration notes in `06-FULL-OUTLINE.md`. Chapter writing still needs Umair's go-ahead.
+Settled. See the names and narration notes in `06-FULL-OUTLINE.md`. Umair authorised Arc I and it is drafted.
 
 ## Before later arcs
 

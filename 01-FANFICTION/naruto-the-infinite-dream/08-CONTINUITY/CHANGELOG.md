@@ -14,3 +14,4 @@
 - AUTHOR: Madara does not actively seek revenge on Tobirama; he takes it when the chance arrives.
 - AUTHOR: Arc I flow approved and added to the full outline. No prose drafted.
 - AUTHOR: each team of four includes its leader. Umair left narration and names to Claude; chosen ones are in the full outline.
+- AUTHOR: Arc I drafting authorised. All 11 chapters drafted as v1 in `11-REVISION/`, unreviewed.

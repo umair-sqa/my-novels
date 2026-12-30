@@ -32,6 +32,10 @@ Chosen by Claude at Umair's request. Any of them can be changed.
 
 **Why the Uchiha still follow him:** nobody else can protect them, Hikaku stands by him, and merchant work keeps the clan fed as the war contracts end. The doubts do not disappear.
 
+### Draft status
+
+All 11 chapters are drafted in `11-REVISION/` (v1). New details in them are PROPOSED; see `11-REVISION/ARC-01-report-v1.md`.
+
 ### Key exchange (sketch, not chapter text)
 
 - Hashirama: it can end here, and no more brothers have to die.
