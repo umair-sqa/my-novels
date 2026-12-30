@@ -42,7 +42,9 @@ He had come out of the weigh house in his overcoat, with the account book under 
 
 "I won't keep you. The day shift's losing money standing here."
 
-He opened the book and found his place. "Number thirty-one, Tin Lane. Yesterday, between the bell and a quarter past five, a stray was seen to go into the yard at the side of the house. He's here. You can all see him. The rule's a month's coal. I don't like doing it in the winter. If I only did it in the summer, I'd have strays in every kitchen from the harvest on, and you all know what they carry." He looked up. "Ketta. Was he in the house?"
+He opened the book and found his place. "Number thirty-one, Tin Lane. Yesterday, between the bell and a quarter past five, a stray was seen to go into the yard at the side of the house. He's here. You can all see him.
+
+"The rule's a month's coal. I don't like doing it in the winter. If I only did it in the summer, I'd have strays in every kitchen from the harvest on, and you all know what they carry." He looked up. "Ketta. Was he in the house?"
 
 "No, sir," said Ketta.
 
