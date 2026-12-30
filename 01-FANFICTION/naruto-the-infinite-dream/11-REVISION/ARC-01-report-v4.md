@@ -31,6 +31,18 @@ Read in order below. 23,470 words, excluding titles and scene dividers. SHA-256 
 
 No plot, canon or decision changes. Chapter 5 is unchanged. The [v3 notes](ARC-01-report-v3.md) still describe the structure and review follow-through.
 
+## Post-v4 character and dialogue pass
+
+Applied after the v4 readability edit:
+
+- Chapter 7: removed a joking exchange that distracted from Madara and Hikaku's serious conversation. Hikaku now expresses concern through a plain explanation and practical care.
+- Chapter 8: made Tetsuo's complaint more direct; removed Yae's forced joke after the Tachibana confrontation and replaced it with her practical assessment that retaliation is likely. Tetsuo's laugh now reads as a brief stress response, not a punchline.
+- Chapter 9: made Tetsuo's accusation at Hashirama explicit and rooted in Kenta's death, clarifying his impulsive grief rather than making him sound performatively witty.
+- Chapters 10–12: retained their existing dialogue and interactions where the voices already arise naturally from character, pressure and relationships. No extra banter was inserted into the battle, injury, grief or return-home scenes.
+- `04-CHARACTERS.md`: added an Arc I baseline for Hikaku, Tetsuo, Yae, Kagen, Mitsu, Ren, Sogen, Toka and Genzo, with voice, behavioural traits and gradual development constraints.
+
+No plot, AU-canon or outcome changes were made. The new character profiles describe observed behaviour and development direction; they do not lock characters into one-note archetypes.
+
 ## Checks
 
 Checked by hand and by script: no em or en dashes, no adjacent quotes, longest paragraph 70 words. Writing skill 2.3.0; the novel has no pipeline.
