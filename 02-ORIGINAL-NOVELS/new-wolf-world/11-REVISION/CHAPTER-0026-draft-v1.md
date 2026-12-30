@@ -2,7 +2,9 @@
 
 They had counted two hundred and six props, and passed eleven chalk fish, before Teck told them that he was afraid of the dark.
 
-He didn't put it like that. He had been walking in the middle, with one hand on Marl's shoulder and the other one wound into the tail of Rusk's coat. He'd been singing. It was the ladle song, and he had got the words wrong. Then the tunnel bent, and Rusk, who had the lamp, went round the bend ahead of him. For about as long as it takes to say it, there wasn't any light.
+He didn't put it like that. He had been walking in the middle, with one hand on Marl's shoulder and the other one wound into the tail of Rusk's coat. He'd been singing. It was the ladle song, and he had got the words wrong.
+
+Then the tunnel bent, and Rusk, who had the lamp, went round the bend ahead of him. For about as long as it takes to say it, there wasn't any light.
 
 The coat went tight. Something hit the ground.
 
@@ -36,7 +38,9 @@ It was quite black, and it lay so still that they'd walked into it before they k
 
 "He might have mentioned that," said Marl.
 
-They went in with their clothes tied up on their heads. The cold took you by the ribs and wrung. Teck held the lamp up at the full stretch of his arm, and it lit the roof, a foot above them, all hung with drops, every drop with a spark in it. Nobody spoke. Rusk had the end of the belt in his teeth. He had Marl's collar in his fist. She weighed no more than a wet cat. For ten yards in the middle, there was nothing under her feet, and he felt her not saying so.
+They went in with their clothes tied up on their heads. The cold took you by the ribs and wrung. Teck held the lamp up at the full stretch of his arm, and it lit the roof, a foot above them, all hung with drops, every drop with a spark in it.
+
+Nobody spoke. Rusk had the end of the belt in his teeth. He had Marl's collar in his fist. She weighed no more than a wet cat. For ten yards in the middle, there was nothing under her feet, and he felt her not saying so.
 
 He had been in the Tol for three hours, he told himself. This was only a bath.
 
@@ -54,7 +58,11 @@ She was wringing out her hair. It was quite white, and there was hardly any of i
 
 He turned his head. In eight years she had never said it.
 
-"I was in a house with a door, then," she said. "I'd a pack. There was a thing that went missing, and I'd been in the room. They're all very sorry. They stamp the paper. She was hanging on to my skirt. I said to her that I would be back by the Friday." She was staring straight in front of her at the black water. "She'll have been told that I was dead. It's kinder. I'd have done it myself. And I've gone by that town every spring for thirty-eight years, with somebody's box on my back, and I go round by the other road."
+"I was in a house with a door, then," she said. "I'd a pack.
+
+"There was a thing that went missing, and I'd been in the room. They're all very sorry. They stamp the paper. She was hanging on to my skirt. I said to her that I would be back by the Friday." She was staring straight in front of her at the black water. "She'll have been told that I was dead. It's kinder.
+
+"I'd have done it myself. And I've gone by that town every spring for thirty-eight years, with somebody's box on my back, and I go round by the other road."
 
 Drip, said the roof. Drip.
 
@@ -80,7 +88,9 @@ It wasn't loud. It was a sort of creak, and then a trickle.
 
 "*Run*," said Rusk.
 
-Teck ran. He had the lamp, and he went straight up the slope on the far side like a hare. The belt snapped tight and pulled Rusk off his feet, and he got them under him again, and ran too. The trickle had turned to a rattle. Something hit him on the shoulder. A prop went off behind him, like a cannon. The whole of the dark leaned over, and came down.
+Teck ran. He had the lamp, and he went straight up the slope on the far side like a hare. The belt snapped tight and pulled Rusk off his feet, and he got them under him again, and ran too. The trickle had turned to a rattle. Something hit him on the shoulder.
+
+A prop went off behind him, like a cannon. The whole of the dark leaned over, and came down.
 
 It seemed to go on for a very long time.
 
@@ -94,7 +104,11 @@ The place that they had come through wasn't there. There was a bank of broken ro
 
 The fingers moved.
 
-He didn't remember getting across to it. He was throwing stones behind him, big ones. There was one that was too big. He got his back under the edge of it. It'd have taken two men. He reached down for the fire, and it was there, not much of it, it had been a long week. He used the middle shape. It ran along his arms, and the fur came up, and he shoved with his legs until things turned red in front of his eyes. It gave an inch, and then a hand's breadth. Something in his back made a sound like cloth.
+He didn't remember getting across to it. He was throwing stones behind him, big ones. There was one that was too big.
+
+He got his back under the edge of it. It'd have taken two men. He reached down for the fire, and it was there, not much of it, it had been a long week. He used the middle shape. It ran along his arms, and the fur came up, and he shoved with his legs until things turned red in front of his eyes.
+
+It gave an inch, and then a hand's breadth. Something in his back made a sound like cloth.
 
 "*Pull* her!" he yelled. He couldn't hear himself.
 
@@ -124,7 +138,9 @@ He started forward. He'd got both hands up to push. Rusk caught hold of the belt
 
 He let Marl down against the wall. He put out the lamp. He went up the last few yards on his stomach, over old sheep droppings, and laid his eye to a crack.
 
-It was so bright that it was like being hit. It was all snow. There was a stone trough, half drifted over, and a broken pen. Beyond that a white slope ran down and down to a frozen river. On the other side were hills, the biggest that he had ever seen, blue in the hollows, one behind another. A long way up there was some smoke. It was thin and straight, and there was a lot of it. It came from a great many chimneys.
+It was so bright that it was like being hit. It was all snow. There was a stone trough, half drifted over, and a broken pen. Beyond that a white slope ran down and down to a frozen river.
+
+On the other side were hills, the biggest that he had ever seen, blue in the hollows, one behind another. A long way up there was some smoke. It was thin and straight, and there was a lot of it. It came from a great many chimneys.
 
 He looked at that for as long as he could.
 

@@ -4,9 +4,13 @@
 
 "She knows that there's a hole," said Rusk.
 
-They had lain up in the mouth of the old mine, behind the hatch, for the rest of that day and the whole of the night after. They'd had half a loaf. It was the twentieth day now, a little before noon, and he was lying with his eye to the crack, where he had been since it got light.
+They had lain up in the mouth of the old mine, behind the hatch, for the rest of that day and the whole of the night after. They'd had half a loaf. It was the twentieth day now, the middle of the morning, and he was lying with his eye to the crack, where he had been since it got light.
 
-He'd got to know all of them quite well. There were five men, orange-eyed, big and fit, in white smocks. They had a fire going down by the river, in the shelter of a sheepfold, and there was a pot on it. From there you could see the whole of the slope. They went out by twos, every hour, and walked along the bottom of the hill and back. The sixth one didn't go with them. She sat on the wall with her chin on her knees. Now and then she looked up at the mountain, along it, from one end to the other, in the way that you'd look along a shelf.
+He'd got to know all of them quite well. There were five men, orange-eyed, big and fit, in white smocks. They had a fire going down by the river, in the shelter of a sheepfold, and there was a pot on it. From there you could see the whole of the slope.
+
+They went out by twos, every hour, and walked along the bottom of the hill and back.
+
+The sixth one didn't go with them. She sat on the wall with her chin on her knees. Now and then she looked up at the mountain, along it, from one end to the other, in the way that you'd look along a shelf.
 
 Behind her was the river. Behind the river there was the smoke.
 
@@ -34,7 +38,9 @@ Nobody said anything else for a bit. A drop fell off the end of a root. They'd e
 
 Rusk had taken off his boot.
 
-He sat in the thin stripe of light from the crack and unfolded the page. He read it from the top to the bottom. He wasn't in any hurry about it. He began with Marrit and he went all the way along to the ships. When he had got to *Ivo, 6. Sound. Cries,* he shut his eyes and saw whether it was there, and it was. He went on. Behind him Marl had begun to murmur. She was on the second column.
+He sat in the thin stripe of light from the crack and unfolded the page. He read it from the top to the bottom. He wasn't in any hurry about it. He began with Marrit and he went all the way along to the ships.
+
+When he had got to *Ivo, 6. Sound. Cries,* he shut his eyes and saw whether it was there, and it was. He went on. Behind him Marl had begun to murmur. She was on the second column.
 
 He had it all, he thought. If he lost Jenet, she'd be in Marl.
 
@@ -84,7 +90,11 @@ He leaned over. He got hold of one of the big grey gloves by the cuff and brough
 
 "Don't ask what's in it," said Teck.
 
-"You know what's in it. You've known what's in it since that stable. So you can't do that one. It's no good to you." He had not thought about this before he started. It was coming to him as he went, and he had to go carefully, as if it was ice. "You carry it, and you *don't* put it down. That's all. If you get tired then you go slower. If you fall over, you get up. You don't put it down till there's somebody there who'll take hold of the other end."
+"You know what's in it. You've known what's in it since that stable. So you can't do that one. It's no good to you."
+
+He had not thought about this before he started.
+
+It was coming to him as he went, and he had to go carefully, as if it was ice. "You carry it, and you *don't* put it down. That's all. If you get tired then you go slower. If you fall over, you get up. You don't put it down till there's somebody there who'll take hold of the other end."
 
 It was some time since he'd heard those words. It had been under a tree. The beard had smelled of woodsmoke.
 
@@ -120,7 +130,9 @@ He stayed where he was. After a moment her hard little hand came up and got hold
 
 "Mind how you go," said Marl.
 
-He took off his coat and gave it to her. He took off the rest, and folded it, and laid it on top of the boots. He went to the hatch on his bare feet. It was hanging by a single hinge. Down by the river, two of the smocks had just set off along the bottom of the slope. The pot was steaming. A brown head was bent over something in its lap.
+He took off his coat and gave it to her. He took off the rest, and folded it, and laid it on top of the boots. He went to the hatch on his bare feet.
+
+It was hanging by a single hinge. Down by the river, two of the smocks had just set off along the bottom of the slope. The pot was steaming. A brown head was bent over something in its lap.
 
 He looked at the smoke once more. It hadn't got anything to do with him. There was somebody up there with bread in the oven.
 
