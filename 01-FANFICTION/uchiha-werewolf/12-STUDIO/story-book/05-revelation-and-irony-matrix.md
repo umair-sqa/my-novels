@@ -42,3 +42,4 @@ R01: physical moon schedule seen, meaning unknown; odd sound/pulse only. R07: in
 * Ch7 update: R03 PLANTED again (blue on a second killer, still unlinked). R04 PLANTED (two bond pulses). R05 clue: three wolves, no Anchor for two. Iori now holds the moon pattern (three nights a month apart) without understanding it.
 * Ch8 update: R02 PLANTED (Elder: crimson without marks is not the clan eye). R03 PLANTED (gold on an unblooded subject; blue on two killers; Kaito's working model, kill rule not yet tested). R06 PLANT (Elder misses the cup).
 * Ch9 update: R03 CONFIRMED to Kaito: a direct killing turns gold to blue, coercion does not matter. R02 unresolved.
+* Ch10 update: R04 PAYOFF: the harvest works (rush then settling lower, still changing). Genzō's brother is alive; the promise had been cheap to keep.

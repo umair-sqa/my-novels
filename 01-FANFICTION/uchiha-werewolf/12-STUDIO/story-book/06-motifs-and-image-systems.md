@@ -36,3 +36,6 @@ M02: the day book and Nao's correction of it; the notebook with a ruled empty li
 
 ## Chapter 9 motif evidence
 M02: the third empty cell and "Does not know" for the third time; Nao's correction in the dust. M03: Moon #5 seven days out. M04: the water jug set down. M05: one lamp, cold clay.
+
+## Chapter 10 motif evidence
+M02: the held letters; the book left unmarked. M03: Moon #5 behind, Moon #6 ahead. M04: the water jug carried to Nao earlier; Kaito sets water in front of her. M05: the bent lamp flame, cold clay.

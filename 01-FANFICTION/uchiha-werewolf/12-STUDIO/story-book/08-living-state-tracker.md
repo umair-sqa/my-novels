@@ -1,9 +1,9 @@
 # 08 — Living state tracker
 
-Last Locked Chapter: 009 (end of Day 115). Release PENDING. Foundation v0.3 is the historical pre-chapter baseline; this file supersedes its initial state.
+Last Locked Chapter: 010 (end of Day 136). Release PENDING. Foundation v0.3 is the historical pre-chapter baseline; this file supersedes its initial state.
 
 ## 1. Clock
-Current: Day 115, night, kitchen above the shelter. Moon #5 is Day 121.
+Current: Day 136, morning, holding block corridor. Moon #6 is Day 150.
 
 | Chapter | In-world | Elapsed | Locations | Irreversible events |
 |---|---|---|---|---|
@@ -16,6 +16,7 @@ Current: Day 115, night, kitchen above the shelter. Moon #5 is Day 121.
 | 7 | Day 79 to Day 88 | 10 days | Third chamber, interview room, shelter, lane | Second Bite (Rei, Day 79); Pain Siphoning; Iori interview Day 83; Roar and the neighbour's dog Day 88 |
 | 8 | Day 96 to Day 108 | 13 days | Shelter, day wing, third chamber, Tadayoshi's house | Moon #4 survived (Day 91); Nao admitted Day 94, Bitten Day 101 (gold); Elder visit Day 106 |
 | 9 | Day 109 to Day 115 | 7 days | Reception, third chamber, lane, kitchen | Muro admitted Day 109, absent Day 111, dies Day 113; Nao turns blue; Masanori chooses not to ask |
+| 10 | Day 129 to Day 136 | 8 days | Kitchen, lane, first chamber, records room | Genzō killed by Kaito's hands Day 132; the gain rises then settles; seven letters from the brother found Day 136 |
 
 ## 2. Character status board
 | Person | Location | Condition | Knowledge / goal | Last seen |
@@ -24,7 +25,7 @@ Current: Day 115, night, kitchen above the shelter. Moon #5 is Day 121.
 | Masanori | Holding block | Baseline, bad knee | Holds Kaito's two statements; wrote "Does not know"; sat in on Iori's interview; ended Kaito's night desk access from Day 90; undecided whether he has been giving the key to the wrong man | Ch3 |
 | Yui Amakawa | Medical Corps clinic | Baseline | Wrote "Fatigue after exertion. No findings." Noted slow pulse, high temperature, no wound where blood was reported | Ch3 |
 | Sōma | Holding block / lane | Baseline | Bout held Day 9; draw improved; asked whether to leave the Police for the patrols; told to wait out the review | Ch3 |
-| Genzō Kuroda (P1) | Shelter | Bitten Day 64; recovered; barred in | Knows he was changed by Kaito, a sickness that comes with the moon; counting the days since his unkept promise; no word for the creature | Ch7 |
+| Genzō Kuroda (P1) | Dead | Killed Day 132 | Brother Kuroda Kōji alive; letters held at the block | Ch10 |
 | Nao Furuya (P3) | Shelter | Blue eyes; has killed once at Kaito's direction | Honor-bound; will answer truthfully at her hearing; no longer uses his name | Ch9 |
 | Rei Senda (P2) | Shelter | Bitten Day 79; recovered by Day 82; blue eyes during fever | Skeptic; asks for evidence; knows Genzō was first; tested the ladder Day 88; no word for the creature | Ch7 |
 | Iori Kameda | Interview room at the block | Baseline | Review widened; knows three nights a month apart and the moon; "very honest or very practiced" | Ch7 |
@@ -52,9 +53,10 @@ Reserve entry requires signing in and out at the South Gate register; an unsigne
 | LOOP-20 | Masanori's pattern suspicion (sign-outs thirty days apart) | Ch5 | Med | Ch6 to Ch11 |
 | LOOP-22 | Genzō's brother promise (unkept) | Ch6 | High | Ch10 |
 | LOOP-23 | Unresolved custody breach; review response | Ch6 | High | Ch7 to Ch11 |
-| LOOP-25 | Genzō's future in the shelter | Ch6 | High | Ch7 to Ch10 |
 | LOOP-29 | Kaito's night desk access ends Day 90 | Ch7 | High | Ch8 |
 | LOOP-30 | Iori's note: three nights a month apart match the moon | Ch7 | High | Ch8 to Ch11 |
 | LOOP-33 | Elder misses the cup (vision) | Ch8 | Med | Ch12 |
 | LOOP-34 | Nao will tell the truth if asked at her hearing | Ch9 | High | Ch10 to Ch12 |
 | LOOP-35 | Third absence recorded in the book; Iori counting | Ch9 | High | Ch11 |
+| LOOP-36 | Seven letters from Genzō's brother and the unkept promise | Ch10 | High | Ch11 to Ch12 |
+| LOOP-37 | Genzō's name in the book with no disposition entered | Ch10 | High | Ch11 |

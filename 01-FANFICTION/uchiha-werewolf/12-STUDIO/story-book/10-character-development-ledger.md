@@ -77,3 +77,6 @@ Kaito: chooses a clean test on an unwilling subject (SITUATIONAL; line crossed k
 
 ## Chapter 9 verified observations
 Kaito: coercion, named cowardice (SITUATIONAL). Nao: refusal and truth-telling (CONFIRMED). Rei: offers himself (CONFIRMED). Genzō: "Do not do it for us" (CONFIRMED). Masanori: chooses not to know (SITUATIONAL). Sōma: not asking (CONFIRMED). Matches \`02\`.
+
+## Chapter 10 verified observations
+Kaito: honest accounting that changes nothing; does the act himself (SITUATIONAL). Genzō: refuses to be spent (CONFIRMED). Masanori: holds the letters, spares the book (SITUATIONAL). Rei, Nao, Sōma consistent (CONFIRMED). Matches \`02\`.

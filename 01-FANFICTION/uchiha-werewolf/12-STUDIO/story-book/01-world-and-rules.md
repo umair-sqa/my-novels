@@ -199,3 +199,6 @@ Gold eyes appear at the peak of the fever in an unblooded subject (Nao); blue in
 
 ## Chapter 9 world additions (Agent 07)
 A direct killing by a gold Beta turns the eyes blue; coercion does not change the colour. Daichi Muro (P4) is never bitten and dies Day 113. Masanori chooses not to ask. AF-09: Kaito's reason for not killing himself (unknown effect on an Anchor holder) awaits author confirmation.
+
+## Chapter 10 world additions (Agent 07)
+Harvest observed: killing a Beta bitten more than one full cycle earlier yields a sharp rush, then a lower settled gain that keeps shifting for weeks. Genzō's brother Kuroda Kōji alive in the third town (stall at the east gate). The block holds undelivered letters for prisoners awaiting disposition. AF-10: harvest mechanic and its source story awaiting author confirmation.
