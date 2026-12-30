@@ -46,7 +46,7 @@ He had come down the bank sideways, favouring his left leg, with a lantern and a
 
 "I told you to go home."
 
-"I went. I've been. I've kissed everyone." He held out the bundle. "She says if you die of cold, she isn't sewing the shroud."
+"I went home. My wife sent this. She said you would forget to eat if nobody brought you food." He held out the bundle.
 
 There were rice balls in it, still warm. Madara ate one. Hikaku lowered himself on to the next rock, stretching his leg out with a grimace, and set the lantern down between them. He asked no questions. He had got better at that, over the winter.
 
@@ -94,7 +94,7 @@ An old man wanted one supper. A lame man wanted burnt rice. They would not even 
 
 *That's what they were smiling at.*
 
-"It's a strange thing to ask a fellow," said Hikaku, and sniffed. "In the dark. What made you think of it?"
+"That's a hard thing to ask me," said Hikaku. He sniffed and looked down at the river. "What made you think of it?"
 
 He had only to say it. Here, of all places, to this man, who would have followed him off a roof. *There's a stone under the shrine.* He could feel the words lined up behind his teeth.
 
