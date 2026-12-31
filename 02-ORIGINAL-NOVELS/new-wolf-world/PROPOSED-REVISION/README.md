@@ -120,4 +120,4 @@ Every changed paragraph, old and new, is in [CHANGES.md](CHANGES.md).
 
 ## What was left to do
 
-The 23 chapters of Arc 1 that changed are older in `07-CHAPTERS/`, where they were locked. Nothing overwrites a locked copy, so Arc 1 gets a new lock when the gate passes it.
+The 23 chapters of Arc 1 that changed here, and three more that changed later that day ([CHANGES-2.md](CHANGES-2.md)), are older in `07-CHAPTERS/`, where they were locked. Nothing overwrites a locked copy, so Arc 1 gets a new lock when the gate passes it.

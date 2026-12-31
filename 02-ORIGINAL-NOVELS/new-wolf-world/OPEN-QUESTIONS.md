@@ -6,7 +6,6 @@ Updated by Claude, 2026-12-30. Settled answers live in [DECISIONS.md](DECISIONS.
 
 - Why the two Cosmic Wolves fought.
 - Whether the writing contract may have exceptions.
-- Whether Rusk's first rise in rank may stay in Chapter 29 (NWW-PAC-005).
 - How the One Howl works. He said "later". There is a [proposal](12-STUDIO/01-WORLD-MECHANICS.md) in section 13, and it is needed before Arc 6.
 - The other two empires. There is a [proposal](12-STUDIO/04B-THE-OTHER-EMPIRES.md), and it is needed before Arc 7.
 - Whether Rusk's first rise may stay as late as Chapter 29.

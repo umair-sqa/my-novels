@@ -52,8 +52,8 @@ Nobody in the drafts names the boy with the lunch tin, the gate guard, the offic
 | 21 | 15 | He chooses south. A post on the road is told to let them by and write down which way they went |
 | 22 | 16 | The straps. He turns north. They cross the bridge at dusk and the guard writes it down (told in 23) |
 | 23 | 17, night | Pym has told. The horns are out. All three ways to Fellside are shut. A woman milking sells them for the reward (one child of four, aged nine, calls the soldiers), and a spear cuts the back of Rusk's coat |
-| 24 | 18, night | Ketta has heard all 204 names. Her eyes burned red for as long as she forgot herself. She knows Jem went to the ship. There is a price of thirty on Rusk |
-| 25 | 19, before 5 | Dunn knows what the page is, and let them through with his eyes tied. Marl's coat is under his jacket. He felt Ketta's shock in the night. Rusk has promised to get him off the deep level |
+| 24 | 18, night | Ketta has heard all 204 names. Her eyes burned red for as long as she forgot herself. She knows Jem went to the ship. There is a price of thirty on Rusk, and it was read out that he has a page of the King's |
+| 25 | 19, before 5 | Ketta never said yes in words. She told Rusk that she had kept from Dunn who he was, because Dunn would do it for anybody. Dunn knows what the page is, and let them through with his eyes tied. Marl's coat is under his jacket. He felt Ketta's shock in the night. Rusk has promised to get him off the deep level |
 | 26 | 19 | The tunnel is blocked behind them. Marl's ankle is broken or badly turned. She had a daughter |
 | 27 | 20, morning | Teck has the page and is going over the shoulder with Marl. Rusk goes to the river with nothing |
 | 28 | 20, to 4:20 | Rusk has a broken rib, one eye shut, and no shape left. He refuses Sorrel's terms. She has heard him say "Ask them about the straps" |

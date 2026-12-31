@@ -285,6 +285,25 @@ Umair said "Put them in". The 90 files went into `11-REVISION/` byte for byte, a
 
 **New, and all of it minor:** NWW-CON-034 (seven slips in Arc 1), NWW-CHR-020 (four people help by not looking), NWW-CLR-005 (slips out of Rusk's head, and two unclear words) and NWW-STY-008 (the leaf is read too many times). Nothing has been done about them, because Umair's yes was for the 90.
 
+## Sixth run: named feelings and small slips, 2026-12-31
+
+Umair kept the first rise in Chapter 29, so **no serious finding is open in the text of Book 1.** Then 41 chapters got a new version, for the 28 named feelings and the small slips from the fifth run.
+
+| Step | Who | Result |
+|---|---|---|
+| 35 chapters | Reader 39 | 33 passed. **Two mistakes of the writer's:** Ketta gave away in 3 where she had been written down, which she only tells in 7, and Ansel had boots on in 4 while he was a wolf. Both are gone |
+| 16 of them mended | Reader 40 | All pass. A few more feelings found in chapters that hadn't been changed |
+| 15 chapters | Reader 41 | All pass |
+
+| ID | Now | Ruling |
+|---|---|---|
+| NWW-PAC-005 | **Accepted by Umair:** "Keep it in Chapter 29" | His |
+| NWW-STY-001 | Minor, partly fixed | Reader 41: the plain words are gone in all 100. Five turns of phrase still name a feeling (9, 12, 18, 56, 96) |
+| NWW-CON-034 | Closed | Reader 40 |
+| NWW-CLR-005 | Closed | Reader 41 |
+| NWW-CHR-020 | Minor, partly fixed | Reader 39: Ketta's decision is told in order. The four helpers are still alike |
+| NWW-STY-008 | Minor, open | Nothing done |
+
 ## How to add one
 
 ID, chapter, severity, the words from the text, why a reader would mind, and what you would do about it in one line. Never edit somebody else's finding. Add a line under it. The register comes first: put it in [findings.json](findings.json) with every field, then tell the story here, then run `tools/build_book.py`.

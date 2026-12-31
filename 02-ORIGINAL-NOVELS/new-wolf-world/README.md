@@ -5,7 +5,7 @@
 - **Title:** New Wolf World: The Packless Wolf (Umair's pick, 2026-12-30)
 - **Status:** worldbuilding, lead, style guide and Arc 1 outline approved, Book 1 drafted (Arcs 1 to 3)
 - **Type:** original novel
-- **Draft progress:** Book 1 drafted, Arcs 1 to 3, Chapters 1 to 100, about 215,000 words. **On hold.** The corrections to 90 chapters went in on 2026-12-31. One serious finding is open in the text, for Umair to decide: he first goes up in Chapter 29. Nobody outside the writing sessions has accepted it
+- **Draft progress:** Book 1 drafted, Arcs 1 to 3, Chapters 1 to 100, about 215,000 words. **On hold.** The corrections to 90 chapters went in on 2026-12-31. No serious finding is open in the text. Nobody outside the writing sessions has accepted it
 
 ## Premise
 Every human can transform into a wolf. Eye glow color indicates rank. The completed worldbuilding from Umair (Dec 20, 2026) is recorded in the story book.

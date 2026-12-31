@@ -2,14 +2,14 @@
 
 Made by `tools/build_book.py` from [findings.json](findings.json). Don't edit it by hand. The story behind each one is in [11-FINDINGS.md](11-FINDINGS.md).
 
-## Not settled: 39
+## Not settled: 37
 
 | ID | Severity | State | Where | What | Fix | Evidence | Ruled on by |
 |---|---|---|---|---|---|---|---|
 | NWW-PKG-001 | blocker | fixed | The scripts | The release gate never read the findings, so a chapter could be called ready with a serious problem open | findings.json is the register. release_gate.py reads it and fails closed | release_gate.py before this commit read signoffs.json only | Nobody but the writer |
 | NWW-MEC-011 | blocker | fix proposed | The plan, before Arc 6 | The One Howl has no rules | A proposal in 01-WORLD-MECHANICS.md, section 13. It is not settled | 05-STORY-STRUCTURE.md, Arc 6 | Nobody but the writer |
 | NWW-CLR-001 | major | detected | Publishing | No person has read the book. It stops publishing, and not locking | None | No row under "outside" in signoffs.json | Nobody but the writer |
-| NWW-PAC-005 | major | detected | Arc 1 | He first goes up in Chapter 29, which is late for a web novel | None. See 15-EDITORIAL-REMEDIES.md | reader-13-arc-1.md: partly, with no severity, so the smaller severity it had here is taken back. Both cold readers call it late, and neither would have stopped. The arc is approved, so this is for Umair to accept or not | Nobody but the writer |
+| NWW-PAC-005 | major | accepted | Arc 1 | He first goes up in Chapter 29, which is late for a web novel | None. Umair keeps it | reader-13-arc-1.md: partly, with no severity, so the smaller severity it had here is taken back. Both cold readers call it late, and neither would have stopped. The arc is approved, so this is for Umair to accept or not | Nobody but the writer |
 | NWW-PKG-004 | major | fixed | The scripts | The gate compared two names, and names do not prove two sessions | Same-session aliases are refused, the report has to agree, and the gate prints "independence unverified". No session IDs were kept, and none were made up | signoffs.json | Nobody but the writer |
 | NWW-PKG-005 | major | fixed | The scripts | Passed by an AI, accepted by somebody outside and approved by the author were one word | Four separate lines in the gate, each with its own evidence | README.md v1.2, section 5 | Nobody but the writer |
 | NWW-MEC-012 | major | fix proposed | The plan, before Arc 7 | The other two empires have no names, no rulers and no aims | A proposal in 04B-THE-OTHER-EMPIRES.md. It is not settled | OPEN-QUESTIONS.md before this commit | Nobody but the writer |
@@ -18,7 +18,7 @@ Made by `tools/build_book.py` from [findings.json](findings.json). Don't edit it
 | NWW-CHR-017 | major | fix proposed | The plan, before Arc 4 | Una Birk has nothing at stake | A proposal in 10, section 5. It is not settled | 05-STORY-STRUCTURE.md and 10-DEVELOPMENT-AND-POWER.md before this commit | Nobody but the writer |
 | NWW-CHR-018 | major | fix proposed | The plan, before Arc 4 | Odran has no philosophy of his own, no price, no honest supporters and no lasting wins | A proposal in 04, under Odran. It is not settled | 05-STORY-STRUCTURE.md and 10-DEVELOPMENT-AND-POWER.md before this commit | Nobody but the writer |
 | NWW-CON-004 | minor | accepted | 81 | A crossing of 22 miles took two months | None | reader-26.json, Chapter 81: "It had been a farmer's wife, from over this way, who had been a fortnight in the hold of a boat." | Reader 26 |
-| NWW-STY-001 | minor | partly fixed | The book | The narration names feelings, which the contract forbids. The first run said that this was fixed, and it was not | In the current text since 2026-12-31, when Umair said yes. 28 short ones are left, and they are listed in reader-38.md | reader-38.md: 28 left, in 24 chapters. The contract still says never | Reader 38 |
+| NWW-STY-001 | minor | partly fixed | The book | The narration names feelings, which the contract forbids. The first run said that this was fixed, and it was not | In the current text. Reader 38's 28 are gone, and a few more that Readers 39 and 40 found | reader-41.md: the plain feeling words are gone from the narration in all 100 chapters. Five turns of phrase still name one: 9, 12, 18, 56 and 96 | Reader 41 |
 | NWW-PAC-002 | minor | partly fixed | 45, 46, 47, 48, 49, 50 | Six visits in a row | 45 is turned round, and real events separate the others | reader-38.md: 47 and 49 break the shape. 45, 46 and 50 each win somebody over with something remembered from childhood | Reader 38 |
 | NWW-STY-002 | minor | confirmed | The book | The narrator leans on "you could" and "you'd", on "it was" and "there was", and on "had got". In Arc 1 "it was" opens 5 sentences in a thousand words, and in Arc 2 nearly 10 | None | reader-38.md, counted in narration: 273 "you could", 111 "you'd", 206 "had got" | Reader 38 |
 | NWW-STY-003 | minor | partly fixed | The book | 64 of 100 chapters have somebody speaking in the last paragraph, 18 of them in a row (77 to 94). 42 end on the spoken words themselves | Five chapters end differently since 2026-12-31 | reader-38.md, and counted again. 15-EDITORIAL-REMEDIES.md sorts the older 44 | Reader 38 |
@@ -36,9 +36,7 @@ Made by `tools/build_book.py` from [findings.json](findings.json). Don't edit it
 | NWW-CON-029 | minor | accepted | 74, 85 | The cutters sleep in the town, and are fetched in their nightshirts to a kitchen on the hill | None | 11-FINDINGS.md, the row with this ID | Nobody but the writer |
 | NWW-MEC-010 | minor | accepted | 14, 15, 16, 17 | He holds the hardest shape for almost three hours when he is already tired | None | 11-FINDINGS.md, the row with this ID | Nobody but the writer |
 | NWW-CHR-019 | minor | accepted | The book | Too many people in the hills talk alike | For Arc 4: two lines for each new person that nobody else could say | reader-24.md and reader-27.md | Nobody but the writer |
-| NWW-CON-034 | minor | detected | 3 to 30 | Seven small slips: a room or an arch, no scent in the search, a burnt foot that heals, the knife and the page in 24, six hours in a chase of five hours fifty, and a hut that nobody mentions to Coll | None yet. The reader gives a line for each | reader-37.md, problems 3 to 9 | Nobody but the writer |
-| NWW-CHR-020 | minor | detected | 10, 18, 24, 25 | Four people help by not looking: Josper, Sorrel, the foreman and Dunn. Ketta decides to risk her husband between two chapters, and it is told backward | None yet | reader-37.md, problems 1 and 2 | Nobody but the writer |
-| NWW-CLR-005 | minor | detected | 35, 52, 57, 62, 95 | Slips out of Rusk's head (35, 52, 95), and a "he" and an "it" that point at nothing (57, 62) | None yet | reader-38.md | Nobody but the writer |
+| NWW-CHR-020 | minor | partly fixed | 10, 18, 24, 25 | Four people help by not looking: Josper, Sorrel, the foreman and Dunn. Ketta decides to risk her husband between two chapters, and it is told backward | 25 tells Ketta's decision in order now, and says what it costs her. The four helpers are as they were | reader-39.md: partly, minor | Nobody but the writer |
 | NWW-STY-008 | minor | detected | 16, 100 | The leaf is read too many times, and the second half of 16 is the slowest place in the arc. 100 tells the reader what is coming, just before it comes | None yet | reader-37.md, problem 10. reader-38.md | Nobody but the writer |
 | NWW-MEC-004 | opportunity | accepted | 14, 26 | The middle form is used twice in a hundred chapters | None | 11-FINDINGS.md, the row with this ID | Nobody but the writer |
 | NWW-MEC-005 | opportunity | accepted | The book | The story book promises Alphas with a bent for strength, speed or senses. Only Una Birk and Pell come near it | None | 11-FINDINGS.md, the row with this ID | Nobody but the writer |
@@ -46,7 +44,7 @@ Made by `tools/build_book.py` from [findings.json](findings.json). Don't edit it
 | NWW-CHR-003 | opportunity | accepted | 78 | Twenty-two of the thirty-three from the yard have no names yet | None | 11-FINDINGS.md, the row with this ID | Nobody but the writer |
 | NWW-REV-009 | opportunity | accepted | 92 to 100 | Nobody has said if the packs swore again after the Breath | None | 11-FINDINGS.md, the row with this ID | Nobody but the writer |
 
-## Settled: 65
+## Settled: 67
 
 | ID | Severity | State | Where | What | Fix | Evidence | Ruled on by |
 |---|---|---|---|---|---|---|---|
@@ -115,3 +113,5 @@ Made by `tools/build_book.py` from [findings.json](findings.json). Don't edit it
 | NWW-CON-027 | minor | closed | 16 to 99 | Small contradictions between chapters | In the current text | The report of Reader 19, Reader 20 in reader-reports/ | Reader 19, Reader 20 |
 | NWW-CON-030 | minor | verified | The plan, before Arc 4 | The calendar never said which weekday it counts from, or how long its year is | The anchor, the months and the journeys are written down, and check_records.py checks them | auditor-34.md: Days 27, 139, 195, 202 are Mondays. 43, 57 and 82 agree | Auditor 34 |
 | NWW-MEC-013 | minor | verified | The plan, before Arc 4 | "Pell carries 230 people past hers at 81" read like Chapter 81. It is her age | 01-WORLD-MECHANICS.md | auditor-34.md: "Pell, who is 81 years old" | Auditor 34 |
+| NWW-CON-034 | minor | closed | 3 to 30 | Seven small slips: a room or an arch, no scent in the search, a burnt foot that heals, the knife and the page in 24, six hours in a chase of five hours fifty, and a hut that nobody mentions to Coll | In the current text, in 3, 18, 23, 24, 28 and 30 | reader-37.md, problems 3 to 9 | Reader 40 |
+| NWW-CLR-005 | minor | closed | 35, 52, 57, 62, 95 | Slips out of Rusk's head (35, 52, 95), and a "he" and an "it" that point at nothing (57, 62) | In the current text | reader-38.md | Reader 41 |

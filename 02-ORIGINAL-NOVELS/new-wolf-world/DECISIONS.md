@@ -102,6 +102,12 @@ Umair sent a third review on 2026-12-30, and then posted a handoff on the pull r
 
 Asked "Should I put the 90 corrected chapters into the book?", Umair wrote **"Put them in"**. They are the current versions now, in `11-REVISION/`. The older versions are still there. This settles only the 90: the proposals for the One Howl, the other empires, Odran and the harder tests still wait.
 
+### 2026-12-31: the first rise in rank
+
+Asked "Should I keep Rusk's first rise in rank in Chapter 29?", Umair wrote **"Keep it in Chapter 29"**. NWW-PAC-005 is accepted.
+
+After that, new versions of 41 chapters took out the 28 named feelings that Reader 38 had listed, because his contract says never, and mended small slips. Nothing in the plot changed. What changed is in [CHANGES-2.md](PROPOSED-REVISION/CHANGES-2.md).
+
 ## Title check (2026-12-30)
 
 - **Rules:** nothing found in WebNovel's public author pages forbids it. An editor says the title is the first thing they look at and that it "needs to be engaging". WebNovel's own publishing guide says the title can't be changed once a contract has been offered, so it has to be right before applying.

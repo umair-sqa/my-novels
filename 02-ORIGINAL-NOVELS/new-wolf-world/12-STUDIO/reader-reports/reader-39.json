@@ -1,0 +1,318 @@
+{
+ "reader": "Reader 39",
+ "session_id": null,
+ "chapters": [
+  {
+   "chapter": 3,
+   "sha256": "9475b67720bfa1a4e64253d32f855b78e3353c1fb6b3ee9ad6714b62b220948a",
+   "verdict": "hold",
+   "open": [
+    {
+     "severity": "major",
+     "what": "Ketta now tells him 'under an arch, on a bridge', eight lines before she refuses to say where it was. Rusk knows that bridge (ch 6), and she only gives the place up in ch 7 ('Tolbridge'). His question 'Where was the room?' also points at a room she no longer mentions.",
+     "quote": "I ended up under an arch, on a bridge."
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "sha256": "435a13a80f55d8aeb12604662ae5234d827e7d71339fc4bffdfa303adb7b0ad9",
+   "verdict": "hold",
+   "open": [
+    {
+     "severity": "major",
+     "what": "Ansel is a wolf with four legs at this moment and stays one until after his run. He has no boots to look at, and 'But his mother' no longer answers anything.",
+     "quote": "Ansel sat down again, in the snow, and looked at his boots."
+    }
+   ]
+  },
+  {
+   "chapter": 18,
+   "sha256": "0276c79ab6912e44b38c94e3f62884a13e9f11acb15fb314866d550f4150ab99",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The same dry stones under the same bridge smelled of old fires and fish heads in ch 13; and 'One had put his torch in' now follows 'hides' instead of the soldiers.",
+     "quote": "under the bridge there was nothing to smell but hides. One had put his torch in"
+    }
+   ]
+  },
+  {
+   "chapter": 19,
+   "sha256": "863b3cd909a02ed16f12e8b2a650848f77865f5ce361bf88fb082345e19fea17",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 22,
+   "sha256": "25eb99674941a79882a942ebc0435b8878d1482e08b054da976576eed65ff134",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 23,
+   "sha256": "366be1eda933abb30505fc2a40e13768a99e2e71e1236ac209b546beadb54bc0",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Reads as three supports: two legs and the edge of one foot.",
+     "quote": "on two legs and the outside edge of one foot"
+    }
+   ]
+  },
+  {
+   "chapter": 24,
+   "sha256": "e6f605cec185ddc429d079233963702f7aff74abf68d380a3fdc8d5ddd0a64cb",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The foreman helps by looking away, directly before Dunn does the same in ch 25; unchanged.",
+     "quote": "I'm not asking you whose."
+    }
+   ]
+  },
+  {
+   "chapter": 25,
+   "sha256": "a93372ad860708173c38d4cdc7a1bfa9cbfb2302e3e84083d8970d57afafd465",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "Dunn's blindfold repeats the look-away help of ch 24. Unchanged, and the best of the four.",
+     "quote": "He tied it round his eyes."
+    }
+   ]
+  },
+  {
+   "chapter": 28,
+   "sha256": "4832965dfef60b0b87ebd55d50c01150337d840c2a3967a0affbbf883c693b83",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "'All day' and 'the whole day' in one sentence.",
+     "quote": "He had ridden all day, and he'd dried off, and he had had the whole day to think about it."
+    },
+    {
+     "severity": "opportunity",
+     "what": "No bend has been mentioned.",
+     "quote": "lost the rest of them on the bend"
+    }
+   ]
+  },
+  {
+   "chapter": 30,
+   "sha256": "d6d7cf1656940039b680440ce97b1c0902294fbaa6e3774158378c20ae2dde30",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "One speech earlier he asks whether the boy came with the old woman; now he says he told him to leave her behind.",
+     "quote": "I told him to leave her in the hut there."
+    }
+   ]
+  },
+  {
+   "chapter": 31,
+   "sha256": "f743f5551cb60272afaf89458da2e1f5e78f0387288557cdff239d0a9a3a61d3",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 35,
+   "sha256": "b20f09e75eb8531e4d983451e1f51dee7ced5c3989303e05cace066c6c3440e3",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 40,
+   "sha256": "0bf47b4acc43cc092f103f04cc7a5b87124e01ab7730ef3e86626a22f4fcbd81",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 42,
+   "sha256": "8aed43cbcc71b1061733350220fb200577f9bd8b3745657d63fb1f78189daf18",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 44,
+   "sha256": "cc411da30590188b74b78247b9345250be0045336eb1747a89454dcb35f7e6c2",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 49,
+   "sha256": "234db25af0da16cf23bd217fd530afda128567b18d7124bc372f18605ce24041",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 52,
+   "sha256": "51eec1f671ef76122803ef6dd0376de29003d8430fe27e9ecebd5fc51b66df15",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 57,
+   "sha256": "8b84f3dd7d38394f710e840ea20485b3207a1077083a3e98499c454c4e0f5798",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "'That man' still points at the man on the donkey, and 'the one at Oldroot' reads as one of the faces.",
+     "quote": "The one at Oldroot used to sit at your table"
+    }
+   ]
+  },
+  {
+   "chapter": 59,
+   "sha256": "a1c652aca893b5b3bdc5aec57a94e7814f4e1781bd3db968f5e09cda026812bb",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 61,
+   "sha256": "930ed21b4c79e5325fd20d3b0bbb2c437d9e118bf503f7a37b23bea36cbbbfb7",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "An empty sack can't hold on to a wall; 'wall' twice in the sentence.",
+     "quote": "he'd had to hold on to the wall, like a sack with nothing in it"
+    }
+   ]
+  },
+  {
+   "chapter": 62,
+   "sha256": "dc7142b1a23035bcd0f0e932e951e6cd2da267918526b03e5c37ece449c9594b",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 66,
+   "sha256": "c58321e706e619df48a91e44402d1318efd152f7289321491d6ccd6528e17dac",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 68,
+   "sha256": "cc4ebda87f1b7464621fa1f317bdcd54a864d145b6668bd9711b7c5e3de95f20",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "The comparison hung on 'quick and glad'. Without those words 'as you'd remember somebody' has nothing to attach to.",
+     "quote": "You saw it come up all over his face, as you'd remember somebody who had been good company."
+    }
+   ]
+  },
+  {
+   "chapter": 73,
+   "sha256": "67269f8c1b8e7ef8950057a075e2665e3afa844ea872bccb91fe4c37ab476369",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "The beat stands directly before her next words and tags them as his.",
+     "quote": "He had to swallow. \"Say something."
+    }
+   ]
+  },
+  {
+   "chapter": 74,
+   "sha256": "dab370e1090e73727b8e76dd6b46b70d2b5f2bee3763fcafc645dcf0408edf4b",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 75,
+   "sha256": "3c8db57639eb6d076aceeee99eba59f9f758b41f8cc33c71f4e0460a8a50d42e",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 76,
+   "sha256": "a0fa7127fbb6113437d43aa123d92a3e8db5a766bbc7c8391355fdc5cc8d1f18",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "'Gone to sleep to it' and 'half asleep' in neighbouring sentences.",
+     "quote": "must be half asleep"
+    }
+   ]
+  },
+  {
+   "chapter": 79,
+   "sha256": "7fa03284bdd2ca0ea2aa4f8cc86760c4a265b4d3935b58071301fbe77d94a216",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 82,
+   "sha256": "6fcd77c488cf47e8499587e05c7fd0852dc1ecea6c134b846427559f1514498e",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "'As she ran, as if' stumbles.",
+     "quote": "as she ran, as if somebody was thinking about her"
+    }
+   ]
+  },
+  {
+   "chapter": 84,
+   "sha256": "acae14aec4b4c31ce1322a28bfb6ea706d756564127337e433de81cd8fcbf7d8",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 94,
+   "sha256": "d535009ba14190e5869afbf551b7bcb9e1bdf3e50314903825e4e33e3535c10e",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "minor",
+     "what": "A few lines earlier his head lifts, his eyes light up and he is crying, so his face has changed. 'He only wanted' is also inside his head.",
+     "quote": "His face hadn't changed, even then. He only wanted them to be still."
+    }
+   ]
+  },
+  {
+   "chapter": 95,
+   "sha256": "ac3aad83b143f25870d564955c83b73ba692df4023ae9963a23c50e2398625e8",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 98,
+   "sha256": "e0b57f267577454775e82051b94ef8cc0a892b2e40bc7dad4c8ff7f76471631e",
+   "verdict": "pass",
+   "open": []
+  },
+  {
+   "chapter": 99,
+   "sha256": "fb45847302d51e1d9a0ac8b56c1b7c8f22398cb7f20deb62adc2b804cf6fde01",
+   "verdict": "pass",
+   "open": [
+    {
+     "severity": "opportunity",
+     "what": "Straight after a stool, 'turning that over' can mean the stool.",
+     "quote": "Rusk had gone on turning that over for years."
+    }
+   ]
+  },
+  {
+   "chapter": 100,
+   "sha256": "1fbadfe1fcb506c3d7057309694f1aed40df22d9e67fb41a68623b7c6dbc3b30",
+   "verdict": "pass",
+   "open": []
+  }
+ ],
+ "rulings": []
+}

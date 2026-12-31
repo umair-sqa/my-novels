@@ -2,7 +2,7 @@
 
 Umair posted a handoff on pull request 69 at 18:54 UTC. This goes through it point by point. **Verified** means that an auditor who didn't make the change has checked it. The auditors are Claude sessions too. **Fixed** means that nobody else has yet. **Proposed** means that it waits for Umair.
 
-**Since then, 2026-12-31:** Umair said "Put them in" about the 90 corrected chapters, and they are the current text. Two new readers read the result. **One serious finding is left in the text, NWW-PAC-005, and it is his to decide.** Book 1 is still on hold, because nobody outside has accepted it, Arc 1 has no character review or development report, and three findings about the gate wait for a new reviewer. What came of each finding is in [11-FINDINGS.md](11-FINDINGS.md), fifth run. **The rest of this file is about commit b43a24ab, the evening before,** and is left as it was.
+**Since then, 2026-12-31:** Umair said "Put them in" about the 90 corrected chapters, and they are the current text. Two new readers read the result. Later that day he kept the first rise in Chapter 29, so **no serious finding is open in the text.** Book 1 is still on hold, because nobody outside has accepted it, Arc 1 has no character review or development report, and three findings about the gate wait for a new reviewer. What came of each finding is in [11-FINDINGS.md](11-FINDINGS.md), fifth and sixth run. **The rest of this file is about commit b43a24ab, the evening before,** and is left as it was.
 
 **Verdict on that commit: Book 1 is on hold.** Not one chapter has all the evidence that the notes ask for. That is about the evidence and eleven serious findings, and it doesn't say that the chapters are bad.
 
